@@ -219,8 +219,25 @@ async function enrichDirectory(p,content){
 
 // Unified PYQ reading and practice: source files remain the canonical record.
 // Never re-key a question by its position in this chapter or create a synthetic bank.
+// Presentation-only URL policy: never mutate canonical q.extra or attempt signatures.
+function isNonofficialProviderHref(href){
+ try{
+  const u=new URL(href),host=u.hostname.toLowerCase().replace(/\.$/,'');
+  if(!['http:','https:'].includes(u.protocol))return false;
+  const providers=['nextnurse.in','nprep.in','testbook.com','adda247.com','careers360.com','rojgarbee.com','thenursepage.com','nursingacademyhp.com','hpgeneralstudies.com'];
+  if(providers.some(domain=>host===domain||host.endsWith('.'+domain)))return true;
+  return host==='storage.googleapis.com'&&u.pathname.startsWith('/nprep-f64b1.firebasestorage.app/');
+ }catch{return false}
+}
+function providerPlainText(md){
+ return String(md||'').replace(/(?<!!)\[([^\]\n]+)\]\((https?:\/\/[^)\s]+)\)/g,(match,label,url)=>isNonofficialProviderHref(url)?label:match)
+  .replace(/<?https?:\/\/[^\s<>()[\]]+>?/g,match=>isNonofficialProviderHref(match.replace(/^</,'').replace(/>$/,''))?'third-party source locator (not linked)':match);
+}
+// Badges are text, not links: omit Markdown destinations from their visible labels.
+function metadataLabelText(md){return providerPlainText(md).replace(/(?<!!)\[([^\]\n]+)\]\((https?:\/\/[^)\s]+)\)/g,'$1')}
+
 function pyqPresentationMeta(record,sourceMeta,explicit){
- const title=cleanTitle(sourceMeta?.title||record.title||''),prefix=String(explicit||''),lines=prefix.split('\n');
+ const title=cleanTitle(sourceMeta?.title||record.title||''),prefix=metadataLabelText(explicit),lines=prefix.split('\n');
  const field=label=>{const line=lines.find(l=>new RegExp('^\\s*(?:[-*]\\s*)?\\**'+label+'\\**\\s*:','i').test(l));return line?cleanTitle(line.replace(new RegExp('^\\s*(?:[-*]\\s*)?\\**'+label+'\\**\\s*:\\s*','i'),'')):''};
  const evidenceLine=lines.find(l=>/^\s*(?:\*\*)?(?:[🟢🔵🟣⚪]|(?:Reported exam|Exam evidence|Historical source|Source exam|Exam:))/i.test(l))||'';
  const declared=field('(?:Reported exam(?: attribution pending)?|Exam|Source exam)')||cleanTitle(evidenceLine);
@@ -265,9 +282,9 @@ function pyqPromptParts(extra){
 }
 // Compact learner metadata. IDs and topics remain in the canonical question objects.
 function compactQuestionMetadata(q){
- const extra=String(q.extra||''),parts=pyqPromptParts(extra);
- const priority=extra.match(/(?:^|[|·])\s*(?:[-*]\s+)?(?:\*\*)?(?:Editorial\s+)?(?:Priority|Importance)(?:\*\*)?\s*:\s*(?:\*\*)?([^|·\n]+)/im)?.[1]?.replace(/\*\*/g,'').trim();
- const examTags=[...extra.matchAll(/[🟢🔵🟣⚪]\s+[^|·\n]+/gu)].map(m=>m[0].replace(/\*\*/g,'').trim()).filter(t=>/\b(?:NORCET|AIIMS|exam|reported|source|verification|recruitment|officer|PSC|PGIMER|JIPMER|DSSSB|RRB|ESIC)\b/i.test(t)&&!/(?:Priority|Importance|Difficulty)\s*:/i.test(t)&&!/\bpending\b/i.test(t));
+ const extra=providerPlainText(q.extra),labelExtra=metadataLabelText(extra),parts=pyqPromptParts(extra);
+ const priority=labelExtra.match(/(?:^|[|·])\s*(?:[-*]\s+)?(?:\*\*)?(?:Editorial\s+)?(?:Priority|Importance)(?:\*\*)?\s*:\s*(?:\*\*)?([^|·\n]+)/im)?.[1]?.replace(/\*\*/g,'').trim();
+ const examTags=[...labelExtra.matchAll(/[🟢🔵🟣⚪]\s+[^|·\n]+/gu)].map(m=>m[0].replace(/\*\*/g,'').trim()).filter(t=>/\b(?:NORCET|AIIMS|exam|reported|source|verification|recruitment|officer|PSC|PGIMER|JIPMER|DSSSB|RRB|ESIC)\b/i.test(t)&&!/(?:Priority|Importance|Difficulty)\s*:/i.test(t)&&!/\bpending\b/i.test(t));
  const level=questionDifficulty(q),labels={easy:'🟢 Easy',medium:'🟡 Medium',difficult:'🔴 Difficult'};
  const application=/(?:^|[|·])\s*Clinical application\s*(?:[|·\n]|$)/im.test(extra);return {level,difficulty:labels[level],priority,application,examTags:[...new Set(examTags)],prompt:parts.prompt,notes:parts.notes};
 }
@@ -303,8 +320,8 @@ function pyqNormalized(value){return cleanTitle(value).toLowerCase().replace(/[^
 function pyqRecordVerified(record,bank){
  return bank.items.length===record.scoreable&&bankSignature(bank.items)===record.signature&&Array.isArray(record.questionKeys)&&record.questionKeys.length===bank.items.length&&bank.items.every((q,i)=>practiceKey(q)===record.questionKeys[i]);
 }
-function pyqSourceItems(record,md){
- const bank=parseBank(md),verified=pyqRecordVerified(record,bank),meta=getResourceMeta(record.path),result=[];
+function pyqSourceItems(record,md,bank=parseBank(md)){
+ const verified=pyqRecordVerified(record,bank),meta=getResourceMeta(record.path),result=[];
  const sourceKey=record.path;
  if(verified)for(const q of bank.items){
   const display=pyqPresentationMeta(record,meta,q.extra),key=sourceKey+'::'+q.id;
@@ -339,6 +356,16 @@ function pyqSourceItems(record,md){
   }
  }
  return result;
+}
+
+// Prefer a verified compiled bank for fully scoreable active resources only.
+// Mixed/read-only banks and missing, stale or malformed caches retain the raw reader.
+async function loadPyqSourceItems(record,readSource=read,loadCompiled=fetchStructuredBank){
+ if(record.scoreable>0&&record.slots===record.scoreable&&record.cacheFingerprint){
+  let bank=null;try{bank=await loadCompiled(record.path,undefined,record)}catch{}
+  if(bank&&Array.isArray(bank.items)&&pyqRecordVerified(record,bank))return pyqSourceItems(record,undefined,bank);
+ }
+ return pyqSourceItems(record,await readSource(record.path));
 }
 // A bounded queue loads only the active chapter's PYQ sources, not the full site's
 // question bank. Rendering is progressive (12 cards at a time) and filters apply
@@ -424,7 +451,7 @@ async function unifiedPyqDirectory(p,content,files){
  for(const r of records)if(!existing.has(r.path)){const a=node('a',knownTitle(r.path),'unified-pyq-source');a.href=route(r.path);a.append(node('small',r.slots+' questions · '+r.scoreable+' scoreable'));archiveBody.append(a)}
  content.append(root);root.append(help,filters,summary,list,more,archive);
  const chunks=new Array(records.length),failures=[];let next=0;
- async function worker(){while(next<records.length){const i=next++,r=records[i];try{chunks[i]=pyqSourceItems(r,await read(r.path))}catch{failures.push(r);chunks[i]=[{key:r.path+'::failure',record:r,mode:'failure',display:pyqPresentationMeta(r,getResourceMeta(r.path),''),search:r.title}]}}}
+ async function worker(){while(next<records.length){const i=next++,r=records[i];try{chunks[i]=await loadPyqSourceItems(r)}catch{failures.push(r);chunks[i]=[{key:r.path+'::failure',record:r,mode:'failure',display:pyqPresentationMeta(r,getResourceMeta(r.path),''),search:r.title}]}}}
  await Promise.all(Array.from({length:Math.min(6,records.length)},worker));
  const allRows=chunks.flat().filter(Boolean),rows=allRows.filter(row=>row.mode==='interactive');
  rows.sort((a,b)=>Number(b.display.exam==='NORCET')-Number(a.display.exam==='NORCET')||(Number(b.display.year)||0)-(Number(a.display.year)||0)||a.record.path.localeCompare(b.record.path,undefined,{numeric:true}));
