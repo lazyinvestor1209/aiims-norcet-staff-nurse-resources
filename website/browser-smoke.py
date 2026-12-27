@@ -1392,8 +1392,24 @@ try:
         interactive_count=clean_pyq.get_attribute("data-interactive")
         expect(summary).to_contain_text(interactive_count+" practice questions")
         assert "matching questions" not in summary.inner_text()
+        expect(clean_pyq.locator(".unified-pyq-filters")).to_be_hidden()
+        clean_pyq.get_by_role("button",name="Show question filters").click()
         clean_pyq.get_by_role("searchbox",name="Search previous year questions").fill("no matching pyq phrase xyz")
         expect(summary).to_contain_text("0 matching questions · "+interactive_count+" practice questions")
+        page.goto(base+"?"+urlencode({"doc":"Chapters/Respiratory-System/Previous-Year-Questions/"}))
+        ready(page)
+        respiratory=page.locator("#unified-pyq")
+        first=respiratory.locator(".unified-pyq-card").first
+        expect(first).to_be_visible()
+        expect(first.locator(".pyq-exam-badge")).to_have_count(1)
+        assert first.locator(".unified-pyq-prompt").evaluate_all("els=>els.every(e=>!/^\\s*[🟢🔵🟣⚪]/u.test(e.textContent.trim()))")
+        assert page.evaluate("()=>{const p=pyqPromptParts('- 🟣 AIIMS NORCET 2026 — related practice\\nClinical detail');return p.prompt==='Clinical detail'&&p.notes.includes('AIIMS NORCET')}")
+        icon=first.locator(".unified-pyq-bookmark")
+        assert icon.inner_text() in ("☆","★") and icon.bounding_box()["width"]>=44
+        expect(respiratory.locator(".unified-pyq-filters")).to_be_hidden()
+        respiratory.locator(".unified-pyq-resources > summary").click()
+        expect(respiratory.locator('.unified-pyq-resources a[href$="README.md"]')).to_have_count(0)
+        print("Respiratory compact PYQ card height:",first.bounding_box()["height"],flush=True)
         pyq_folder="Chapters/Nursing-Foundations/Previous-Year-Questions/"
         pyq_records=[r for r in chapter["records"] if r["category"]=="pyq"]
         page.goto(base+"?"+urlencode({"doc":pyq_folder}))
@@ -1417,6 +1433,8 @@ try:
         expect(toolbar.get_by_role("button",name="Resume timer")).to_be_visible()
         expect(page.locator(".tracked-resource-card")).to_have_count(0)
         # Original unscored evidence belongs in the source archive, never normal practice.
+        expect(unified.locator(".unified-pyq-filters")).to_be_hidden()
+        unified.get_by_role("button",name="Show question filters").click()
         search=unified.get_by_role("searchbox",name="Search previous year questions")
         search.fill("Cheyne")
         expect(unified.locator('.unified-pyq-card[data-source-path$="03C-Respiration-Reported-Evidence.md"]')).to_have_count(0)
@@ -1429,7 +1447,7 @@ try:
         exams=unified.get_by_role("combobox",name="Exam")
         exams.select_option("NORCET")
         assert unified.locator(".unified-pyq-card").count()>0
-        assert unified.locator(".unified-pyq-card .unified-pyq-meta").evaluate_all("els=>els.every(e=>[...e.children].some(c=>c.textContent==='NORCET'))")
+        assert unified.locator(".unified-pyq-card .unified-pyq-meta").evaluate_all("els=>els.every(e=>[...e.children].some(c=>c.classList.contains('pyq-exam-badge')&&c.textContent.startsWith('NORCET')))")
         exams.select_option("all")
         # Check a single item from a multi-item source while keeping its other existing
         # fingerprints. The unified chapter page must never create a synthetic progress bank.
@@ -1594,7 +1612,7 @@ try:
         ready(page)
         expect(page.locator("#unified-pyq .unified-pyq-card[data-source-path='"+archive_path+"']")).to_have_count(0)
         page.locator("#unified-pyq .unified-pyq-resources > summary").click()
-        expect(page.locator('#unified-pyq .unified-pyq-resources a[href*="Biochemistry-and-Pathology-Past-Paper-Research-Register.md"]')).to_be_visible()
+        expect(page.locator('#unified-pyq .unified-pyq-resources a[href*="Biochemistry-and-Pathology-Past-Paper-Research-Register.md"]')).to_have_count(0)
         audit_path="Chapters/Nursing-Foundations/Concepts/Individual-Topic-Coverage-Audit.md"
         page.goto(base+"?"+urlencode({"doc":"Chapters/Nursing-Foundations/Concepts/"}))
         ready(page)
@@ -2423,6 +2441,7 @@ try:
                 mobile.goto(base+"?"+urlencode({"doc":"Chapters/Nursing-Foundations/Previous-Year-Questions/"}))
                 ready(mobile)
                 expect(mobile.locator("#unified-pyq")).to_be_visible()
+                mobile.locator("#unified-pyq").get_by_role("button",name="Show question filters").tap()
                 mobile.locator("#unified-pyq").get_by_role("searchbox",name="Search previous year questions").fill("Cheyne")
                 expect(mobile.locator('.unified-pyq-card[data-source-path$="03C-Respiration-Reported-Evidence.md"]')).to_have_count(0)
                 mobile.locator("#unified-pyq .unified-pyq-resources > summary").click()

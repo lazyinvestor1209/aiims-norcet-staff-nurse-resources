@@ -1651,6 +1651,8 @@ with sync_playwright() as p:
         toolbar.get_by_role("button",name="Start timer").click()
         toolbar.get_by_role("button",name="Pause timer").click()
         expect(toolbar.get_by_role("button",name="Resume timer")).to_be_visible()
+        expect(clean_pyq.locator(".unified-pyq-filters")).to_be_hidden()
+        clean_pyq.get_by_role("button",name="Show question filters").click()
         clean_pyq.get_by_role("searchbox",name="Search previous year questions").fill("no matching pyq phrase xyz")
         expect(summary).to_contain_text("0 matching questions · "+interactive_count+" practice questions")
         pyq_folder="Chapters/Nursing-Foundations/Previous-Year-Questions/"
@@ -1662,6 +1664,8 @@ with sync_playwright() as p:
         expect(unified).to_be_visible()
         expect(unified).to_have_attribute("data-source-slots",str(sum(r["slots"] for r in pyq_records)))
         expect(unified).to_have_attribute("data-interactive",str(sum(r["scoreable"] for r in pyq_records)))
+        expect(unified.locator(".unified-pyq-filters")).to_be_hidden()
+        unified.get_by_role("button",name="Show question filters").click()
         unified.get_by_role("searchbox",name="Search previous year questions").fill("Cheyne")
         expect(unified.locator('.unified-pyq-card[data-source-path$="03C-Respiration-Reported-Evidence.md"]')).to_have_count(0)
         expect(unified.locator('.unified-pyq-card:not([data-mode="interactive"])')).to_have_count(0)
