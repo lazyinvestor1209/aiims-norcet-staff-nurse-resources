@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM09-131",
+    "d": "M",
+    "chapter": "Respiratory-System",
+    "topic": "Real-life inhaler use barriers at school",
+    "stem": "A teenager demonstrates correct inhaler technique in clinic but frequently fails to take inhalations at school events. What further nursing assessment is recommended in BTS/NICE/SIGN asthma guidance?",
+    "opts": [
+      "Ask about practical and social factors affecting inhaler use outside the clinic",
+      "Repeat the same clinic demonstration without discussing daily use",
+      "Assume technique failure because symptoms persist",
+      "Recommend avoiding all school activities"
+    ],
+    "rationales": [
+      "The guideline recommends asking about real-world factors that may influence use in settings such as school or social situations. The nurse can then help address identified barriers.",
+      "A correct demonstration may not disclose barriers to using the medicine during daily life.",
+      "Poor control may have multiple causes, so assumptions about technique are insufficient.",
+      "Routine exclusion from activities is unnecessary and may impair quality of life."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng245/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-132",
+    "d": "E",
+    "chapter": "Child-Health-Nursing",
+    "topic": "School asthma education coordination",
+    "stem": "A school principal wants to introduce asthma self-management education for pupils. Which approach is supported by current asthma guidance?",
+    "opts": [
+      "Collaborate with health services and appropriately trained educators",
+      "Allow any untrained volunteer to change a pupil's medication regimen",
+      "Exclude school personnel from the education plan",
+      "Limit asthma education to children already hospitalized"
+    ],
+    "rationales": [
+      "Schools and health services should work together to provide education by trained personnel. This supports appropriate self-management within the school setting.",
+      "Medication changes require individual clinical decisions and are not delegated to untrained volunteers.",
+      "School staff are important partners when students spend much of the day there.",
+      "Preventive self-management is relevant before admission, not solely after hospitalization."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng245/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-133",
+    "d": "D",
+    "chapter": "Cardiovascular-System",
+    "topic": "Severe hypercholesterolemia referral independent of family history",
+    "stem": "A person's non-HDL cholesterol is 7.8 mmol/L. No first-degree relative has known premature coronary heart disease. Under NICE NG238, what is the appropriate follow-up?",
+    "opts": [
+      "Arrange specialist assessment despite the negative family history",
+      "Exclude inherited lipid disorders solely because family history is negative",
+      "Offer a routine review in ten years without assessment",
+      "Repeat the result only if chest pain develops"
+    ],
+    "rationales": [
+      "NICE recommends specialist assessment when non-HDL cholesterol exceeds 7.5 mmol/L, regardless of reported first-degree family history. A very elevated concentration warrants further assessment.",
+      "Family history can be absent or incomplete and is not sufficient to exclude an underlying condition.",
+      "Waiting many years delays evaluation of clinically significant lipid abnormalities.",
+      "High cholesterol may be asymptomatic, so chest pain is not required to trigger assessment."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng238/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-134",
+    "d": "M",
+    "chapter": "Obstetric-and-Midwifery-Nursing",
+    "topic": "Late gestation RSV protection alternative",
+    "stem": "A patient at 37 weeks of gestation in a U.S. setting asks to receive the maternal RSV vaccine during the recommended seasonal period. Under current CDC guidance, which plan should the nurse discuss?",
+    "opts": [
+      "Infant RSV immunization after birth because maternal vaccination is too late in gestation",
+      "Administer two maternal doses before delivery",
+      "No RSV protection is indicated for the infant",
+      "Wait until the infant has confirmed severe RSV disease"
+    ],
+    "rationales": [
+      "CDC advises against administering the maternal RSV vaccine beyond 36 weeks and 6 days because there may be insufficient time for antibody development and placental transfer. Infant immunization is the alternative prevention approach.",
+      "Two doses are not the recommended solution to insufficient time for antibody transfer.",
+      "The infant may still benefit from preventive protection.",
+      "Preventive immunization should not be withheld until severe infection develops."
+    ],
+    "src": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/pregnant-people.html"
+  },
+  {
+    "id": "NM09-135",
+    "d": "M",
+    "chapter": "Oncology-and-Palliative-Care",
+    "topic": "Breast imaging before tissue sampling",
+    "stem": "A woman is scheduled for tissue sampling immediately after a suspicious breast lump is found, but no breast imaging has been carried out. What sequence should the nurse clarify under ICMR's breast cancer workflow?",
+    "opts": [
+      "Complete indicated imaging before FNAC or core biopsy",
+      "Perform excisional biopsy routinely as the initial diagnostic test",
+      "Cancel all imaging if the lump is palpable",
+      "Arrange metastatic treatment before diagnosis"
+    ],
+    "rationales": [
+      "The ICMR workflow advises imaging before FNAC or core needle biopsy during the assessment of suspected breast cancer. Appropriate imaging helps guide subsequent diagnosis and planning.",
+      "The workflow specifically advises against routine excision biopsy for diagnosis.",
+      "Palpability does not remove the need for appropriate imaging.",
+      "Treatment decisions depend on established diagnosis and staging."
+    ],
+    "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568905_breast_cancer.pdf#page=1"
+  },
+  {
+    "id": "NM09-136",
+    "d": "E",
+    "chapter": "Biochemistry-and-Pathology",
+    "topic": "HER2 equivocal follow-up FISH",
+    "stem": "A breast biopsy report shows HER2 immunohistochemistry (IHC) 2+, indicating an equivocal result. Which test is listed in the ICMR workflow to clarify HER2 status?",
+    "opts": [
+      "Fluorescence in situ hybridization",
+      "Serum sodium measurement",
+      "Routine fecal occult blood screening",
+      "Blood grouping and crossmatching"
+    ],
+    "rationales": [
+      "Fluorescence in situ hybridization can assess HER2 gene amplification when immunohistochemistry is equivocal. This helps determine whether HER2-directed treatment may be appropriate.",
+      "Sodium testing assesses electrolyte status and does not determine the tumour's HER2 gene status.",
+      "Stool blood screening does not evaluate this tumour marker.",
+      "Blood grouping supports transfusion safety and does not clarify HER2 amplification."
+    ],
+    "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568905_breast_cancer.pdf#page=1"
+  },
+  {
+    "id": "NM09-137",
+    "d": "M",
+    "chapter": "Immunology-Allergy-and-Rheumatology",
+    "topic": "Subsequent pregnancy RSV immunization decision",
+    "stem": "A pregnant woman in a U.S. setting received the recommended maternal RSV vaccine in her previous pregnancy. She wants another dose during the current pregnancy. What does CDC guidance recommend regarding a repeat maternal dose?",
+    "opts": [
+      "Do not routinely repeat the maternal vaccine in a subsequent pregnancy; discuss infant protection instead",
+      "Give the vaccine every month during every pregnancy",
+      "Give a double dose because she was previously vaccinated",
+      "Do not discuss infant immunization if the mother has ever received the vaccine"
+    ],
+    "rationales": [
+      "CDC currently does not recommend additional maternal RSV vaccine doses in subsequent pregnancies. Infant protection should be discussed with the treating team.",
+      "Monthly repeat administration is not the recommended regimen.",
+      "Previous vaccination does not create an indication for a doubled dose.",
+      "Infant protection remains relevant because transferred maternal antibodies wane over time."
+    ],
+    "src": "https://www.cdc.gov/vaccines-pregnancy/hcp/vaccination-guidelines/"
+  },
+  {
+    "id": "NM09-138",
+    "d": "D",
+    "chapter": "Pharmacology",
+    "topic": "Asthma step-down monitoring agreement",
+    "stem": "A patient's asthma has remained controlled and the prescriber is considering reducing maintenance therapy. Before the change, which follow-up measure is emphasized by BTS/NICE/SIGN guidance?",
+    "opts": [
+      "Agree with the patient how symptoms and the effect of reduced therapy will be monitored, including planned professional follow-up",
+      "Reduce therapy without explaining how to monitor control",
+      "Stop the action plan because symptoms are currently controlled",
+      "Arrange review only if a life-threatening attack occurs"
+    ],
+    "rationales": [
+      "The guideline recommends agreeing how the effect of treatment reduction will be monitored and reviewed. Shared plans support early recognition of worsening control and safe adjustments.",
+      "Unplanned reduction can delay recognition of loss of asthma control.",
+      "An action plan remains useful even when patients are stable.",
+      "Waiting until a severe attack prevents timely management of increasing symptoms."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng245/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-139",
+    "d": "E",
+    "chapter": "Nursing-Management-and-Education",
+    "topic": "B12 follow-up initial timing",
+    "stem": "A patient has started treatment for vitamin B12 deficiency, and the clinic is arranging initial follow-up. In the absence of symptoms requiring an earlier visit, which timing does NICE recommend?",
+    "opts": [
+      "About three months after starting treatment",
+      "After ten years",
+      "Only before the first dose",
+      "Not at all unless hospital admission occurs"
+    ],
+    "rationales": [
+      "NICE recommends an initial review approximately three months after treatment begins, with an earlier review if symptoms are severe. Follow-up assesses response and ongoing treatment needs.",
+      "A ten-year delay is incompatible with monitoring early response.",
+      "A pretreatment assessment does not replace follow-up after treatment starts.",
+      "Outpatient follow-up is important even when admission is unnecessary."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng239/evidence/f-follow-up-pdf-13316000802#page=15"
+  },
+  {
+    "id": "NM09-140",
+    "d": "M",
+    "chapter": "Perioperative-Nursing",
+    "topic": "Breast conserving surgery postoperative therapy",
+    "stem": "A woman with early breast cancer undergoes breast-conserving surgery. What postoperative treatment is explicitly included in the ICMR workflow for this surgical approach?",
+    "opts": [
+      "Adjuvant radiotherapy",
+      "Routine lifelong antibiotics for every patient",
+      "Mandatory splenectomy",
+      "No further cancer assessment regardless of pathology"
+    ],
+    "rationales": [
+      "The ICMR workflow identifies radiotherapy after breast-conserving surgery, with individual treatment planning by the multidisciplinary team. Radiation helps reduce local recurrence risk.",
+      "Lifelong antibiotic treatment is not routinely indicated by breast conservation.",
+      "The spleen is not part of the usual surgical treatment pathway for breast cancer.",
+      "Pathological findings and subsequent multidisciplinary decisions remain important."
+    ],
+    "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568905_breast_cancer.pdf#page=1"
+  }
+]
