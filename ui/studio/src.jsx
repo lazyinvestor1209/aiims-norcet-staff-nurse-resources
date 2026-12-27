@@ -2,19 +2,23 @@ import React,{useState,useEffect,useLayoutEffect,useRef} from 'react';
 import {createRoot} from 'react-dom/client';
 import {flushSync} from 'react-dom';
 import {motion,MotionConfig,useReducedMotion} from 'motion/react';
-import {Home, BookOpen, ListChecks, ChartNoAxesCombined, Bookmark, History, Ellipsis, PanelLeftClose, PanelLeftOpen, Stethoscope, ArrowRight, Search, X, ChevronRight, Play} from 'lucide-react';
+import {Home, BookOpen, ListChecks, ChartNoAxesCombined, Bookmark, History, Ellipsis, PanelLeftClose, PanelLeftOpen, ArrowRight, Search, X, ChevronRight, Play} from 'lucide-react';
 
 const pages=[['home-link','./','Home',Home],['library-link','./?library=1','Library',BookOpen],['progress-link','./?progress=1','My Progress',ListChecks],['metrics-link','./?metrics=1','Metrics',ChartNoAxesCombined]];
-const extra=[['saved-link','./?saved=1','Saved',Bookmark],['resume','./?resume=1','Resume',History]];
+const mockSeries=['master-series-nav','./master-series.html','Mock series',ListChecks];
+const extra=[mockSeries,['saved-link','./?saved=1','Saved',Bookmark],['resume','./?resume=1','Resume',History]];
+// Only link implemented categories. Future exams are added here without changing the main navigation.
+const examCategories=[{id:'nursing',name:'Nursing',href:'./',label:'NORCET · HPRCA · STAFF NURSE'},{id:'ssc',name:'SSC',href:null}];
 const params=new URLSearchParams(location.search);
 const legacyLibrary=!params.get('doc')&&!params.has('progress')&&!params.has('metrics')&&location.hash==='#library',legacySaved=!params.get('doc')&&params.get('progress')!=='1'&&params.get('metrics')!=='1'&&!params.has('library')&&!params.has('resume')&&location.hash==='#bookmarks';
 const current=params.get('doc')?'Study':params.get('library')==='1'||legacyLibrary?'Library':params.get('progress')==='1'?'My progress':params.get('metrics')==='1'?'Metrics':params.get('saved')==='1'||legacySaved?'Saved questions':params.get('resume')==='1'?'Resume study':'Home';
-function NavLink({item}){const [id,href,label,Icon]=item;return <a id={id} href={href} title={label}><Icon size={19} strokeWidth={1.8} aria-hidden="true"/><span>{label}</span></a>}
+const activeNavId=current==='Study'||current==='Library'?'library-link':current==='My progress'?'progress-link':current==='Metrics'?'metrics-link':current==='Saved questions'?'saved-link':current==='Resume study'?'resume':'home-link';
+function NavLink({item}){const [id,href,label,Icon]=item;return <a id={id} href={href} title={label} aria-current={id===activeNavId?'page':undefined}><Icon size={19} strokeWidth={1.8} aria-hidden="true"/><span>{label}</span></a>}
 function QuickFind({close}){
  const [query,setQuery]=useState(''),[inventory,setInventory]=useState({chapters:[],directories:null}),reduce=useReducedMotion();
  useEffect(()=>{let active=true;if(typeof getMetrics==='function'&&typeof getCatalog==='function')Promise.all([getMetrics(),getCatalog()]).then(([data,catalog])=>{if(active)setInventory({chapters:data?.chapters||[],directories:catalog?.directories||null})});return()=>{active=false}},[]);
  const term=query.trim().toLowerCase(),routes=[...pages,...extra,['today','./#daily-study','Daily study',Play]];
- const matches=routes.filter(([, ,label])=>label.toLowerCase().includes(term));
+ const matches=routes.filter(([id, ,label])=>label.toLowerCase().includes(term)||(id==='master-series-nav'&&'norcet mains full mock test series'.includes(term)));
  const chapters=term.length>=2?inventory.chapters.filter(c=>(c.name||c.id).toLowerCase().includes(term)||c.id.toLowerCase().replace(/-/g,' ').includes(term)).slice(0,6):[];
  const chapterSections=[['MCQs','MCQs/',ListChecks],['Concepts','Concepts/',BookOpen],['Mock tests','Mock-Tests/',ChartNoAxesCombined],['PYQs','Previous-Year-Questions/',History]];
  const direct=chapters.length===1&&inventory.directories?chapterSections.filter(([,folder])=>Object.hasOwn(inventory.directories,'Chapters/'+chapters[0].id+'/'+folder.slice(0,-1))):[];
@@ -26,7 +30,8 @@ function QuickFind({close}){
  </motion.div>
 }
 function Shell(){
- const [collapsed,setCollapsed]=useState(()=>{try{return localStorage.getItem('nursing-studio-rail')==='1'}catch{return false}}),[open,setOpen]=useState(false);const dialog=useRef(null),trigger=useRef(null),opener=useRef(null);
+ const [collapsed,setCollapsed]=useState(()=>{try{return localStorage.getItem('nursing-studio-rail')==='1'}catch{return false}}),[open,setOpen]=useState(false),[wide,setWide]=useState(()=>matchMedia('(min-width:701px)').matches);const dialog=useRef(null),trigger=useRef(null),opener=useRef(null);
+ useEffect(()=>{const media=matchMedia('(min-width:701px)'),update=()=>setWide(media.matches);update();media.addEventListener('change',update);return()=>media.removeEventListener('change',update)},[]);
  useLayoutEffect(()=>{document.body.classList.toggle('studio-rail-collapsed',collapsed)},[collapsed]);
  const toggleRail=()=>{const next=!collapsed;setCollapsed(next);try{localStorage.setItem('nursing-studio-rail',next?'1':'0')}catch{}};
  const show=()=>{opener.current=document.activeElement;flushSync(()=>setOpen(true))};
@@ -35,21 +40,22 @@ function Shell(){
  useLayoutEffect(()=>{const d=dialog.current;if(open&&!d.open)d.showModal();else if(!open&&d.open)d.close()},[open]);
  return <MotionConfig reducedMotion="user">
   <div className="topbar-inner studio-topbar-inner">
-   <a className="brand studio-brand" href="./"><span className="brand-mark"><Stethoscope size={23} aria-hidden="true"/></span><span>Sarkari<span className="brand-accent">Pe</span><small>NURSING</small></span></a>
+   <a className="brand studio-brand" href="./"><span className="brand-mark"><img src="./favicon.svg?v=2-sarkaripe" alt="" width={36} height={36}/></span><span>Sarkari<span className="brand-accent">Pe</span><small>NURSING</small></span></a>
    <button className="studio-rail-toggle" type="button" aria-label={collapsed?'Expand navigation':'Collapse navigation'} aria-pressed={collapsed} onClick={toggleRail}>{collapsed?<PanelLeftOpen size={20}/>:<PanelLeftClose size={20}/>}</button>
    <div className="studio-route-title">{current}</div>
    <button ref={trigger} className="studio-find" type="button" onClick={show} aria-label="Find study destination"><Search size={18} aria-hidden="true"/><span>Find anything</span><kbd>Ctrl K</kbd></button>
    <button id="theme" className="theme-button" type="button" aria-label="Switch color theme">◐ Theme</button>
-   <nav className="studio-nav" aria-label="Main navigation">{pages.map(item=><NavLink key={item[0]} item={item}/>)}<details className="nav-more" id="nav-more"><summary title="More"><Ellipsis size={20} aria-hidden="true"/><span>More</span></summary><div className="nav-more-links">{extra.map(item=><NavLink key={item[0]} item={item}/>)}</div></details></nav>
+   <nav className="studio-nav" aria-label="Main navigation">{(wide?[...pages.slice(0,2),mockSeries,...pages.slice(2),...extra.slice(1)]:pages).map(item=><NavLink key={item[0]} item={item}/>)}{!wide&&<details className="nav-more" id="nav-more"><summary title="More"><Ellipsis size={20} aria-hidden="true"/><span>More</span></summary><div className="nav-more-links">{extra.map(item=><NavLink key={item[0]} item={item}/>)}</div></details>}</nav>
   </div>
   <dialog ref={dialog} className="studio-search-dialog" onCancel={e=>{e.preventDefault();close()}} onClick={e=>{if(e.target===e.currentTarget)close()}} aria-label="Find study destination">{open&&<QuickFind close={close}/>}</dialog>
  </MotionConfig>
 }
 function Hero(){
- const [next,setNext]=useState(null);
+ const [next,setNext]=useState(null),[seriesCount,setSeriesCount]=useState(null);
+ useEffect(()=>{const sync=()=>{const count=Number(document.documentElement.dataset.masterSeriesCount);if(Number.isInteger(count)&&count>0)setSeriesCount(count)};sync();document.addEventListener('master-series-count',sync);return()=>document.removeEventListener('master-series-count',sync)},[]);
  useEffect(()=>{const area=document.getElementById('daily-study');if(!area)return;const sync=()=>{const a=area.querySelector('[data-action-kind=continue]')||area.querySelector('[data-action-kind=quick]'),next=a?{href:a.getAttribute('href'),label:a.querySelector('strong')?.textContent}:null;setNext(previous=>previous?.href===next?.href&&previous?.label===next?.label?previous:next)};sync();const observer=new MutationObserver(sync);observer.observe(area,{childList:true,subtree:true});return()=>observer.disconnect()},[]);
- return <MotionConfig reducedMotion="user"><div className="hero-copy"><p className="eyebrow">NORCET · HPRCA · STAFF NURSE</p><p id="welcome-greeting" className="welcome-greeting">Welcome to your study space!</p><time id="welcome-date" className="welcome-date"></time><h1>Your study hub</h1><div className="hero-actions"><a className="cta" href={next?.href||'#daily-study'}>{next?.label||'Start today'} <ArrowRight size={17} aria-hidden="true"/></a><a className="hero-secondary" href="./?saved=1"><Bookmark size={16} aria-hidden="true"/> Saved questions</a></div></div>
- <motion.div className="studio-hero-side" initial={false} animate={{opacity:1,x:0}} transition={{duration:.35,ease:[.22,1,.36,1]}}><a className="hero-library" href="./?library=1"><span className="hero-library-icon"><BookOpen size={23} aria-hidden="true"/></span><span><strong>Explore chapters</strong><small>MCQs, mocks &amp; PYQs</small></span><ArrowRight size={18} aria-hidden="true"/></a><a className="studio-resume" href="./?resume=1"><History size={18} aria-hidden="true"/><span>Resume study</span><ChevronRight size={17} aria-hidden="true"/></a></motion.div></MotionConfig>
+ return <MotionConfig reducedMotion="user"><div className="hero-copy"><nav className="eyebrow hero-exam-category" aria-label="Exam categories">{examCategories.filter(category=>category.href).map(category=>category.id==='nursing'?<span key={category.id} className="hero-category-active" aria-current="page"><span>{category.name}</span><span>{category.label}</span></span>:<a key={category.id} className="hero-category-link" href={category.href}>{category.name}</a>)}</nav><p id="welcome-greeting" className="welcome-greeting">Welcome to your study space!</p><time id="welcome-date" className="welcome-date"></time><h1>Your study hub</h1><div className="hero-actions"><a className="cta" href={next?.href||'#daily-study'}>{next?.label||'Start today'} <ArrowRight size={17} aria-hidden="true"/></a><a className="hero-secondary" href="./?saved=1"><Bookmark size={16} aria-hidden="true"/> Saved questions</a></div></div>
+ <motion.div className="studio-hero-side" initial={false} animate={{opacity:1}} transition={{duration:.18}}><a className="hero-mock-series" href="./master-series.html"><ListChecks size={23} aria-hidden="true"/><span><strong>NORCET full mock series</strong><small>{seriesCount?`${seriesCount} tests · `:""}160 questions · 180 min</small></span><ArrowRight size={18} aria-hidden="true"/></a><a className="hero-library" href="./?library=1"><span className="hero-library-icon"><BookOpen size={18} aria-hidden="true"/></span><span><strong>Explore chapters</strong><small>MCQs &amp; PYQs</small></span></a><a className="studio-resume" href="./?resume=1"><History size={18} aria-hidden="true"/><span>Resume study</span></a></motion.div></MotionConfig>
 }
 function mount(){
  const shell=document.querySelector('.topbar'),hero=document.querySelector('#home .hero');if(!shell||!hero)return;
