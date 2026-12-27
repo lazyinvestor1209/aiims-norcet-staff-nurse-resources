@@ -1,0 +1,26 @@
+# Neonatal and Newborn Nursing Mock 04 — evidence and selection register
+
+Work claim 8118287236; candidate branch head ece9987bd0785f4b16625533417a746a87d0ccaa, tree 82b754d8a21b8ba0d18473bd44661c8b8fb7ae4b. This is original-exclusive chapter practice, not an authenticated past paper, and is nursing-only. Existing scored and historical banks/holds remain unchanged.
+
+## Exam-oriented discovery and limitations
+
+Search-indexed public coaching metadata indicated contemporary NORCET newborn-care, guideline-based resuscitation, KMC, growth and nutritional support coverage. NPrep Nursing Classes, video identifier Oav2p5Ddb3o, April 2026 neonatal and paediatric updates: publisher-described KMC/NRP and newborn care sections. Nursing Wallah by PW, XQqQyw_8M0o, February 2026 NORCET 11 child health session: publisher-described newborn anthropometry and growth sections. Concept RNA, hG3I_GWJ2rU, December 2026 NORCET 12 newborn care MCQ session, and Adda247 Nursing, Dg2z1Sfhsa0, June 2026 NORCET 11 paediatrics/newborn care MCQ session, had relevant public topic descriptions. Felixwala and Utkarsh targeted search did not provide a reliable exact neonatal result in this pass. These are text-only research locators; no competitor hyperlinks or contact information are included. Full playback, item-level timestamps and independently authenticated AIIMS exam/key provenance were not obtained. No coaching question wording or claims were used in the bank; clinical facts use authoritative sources instead.
+
+## Blueprint and immutable candidate checkpoints
+
+Six groups: neonatal RDS and airway support; HIE and seizures; neonatal infection and antimicrobial safety; KMC, neonatal feeding and lactation; glucose, jaundice and newborn screening; neonatal blood conservation, imaging, withdrawal and high-risk follow-up.
+
+- [Part 1](Candidates/Part-01-Original-Candidates-Q001-Q020.md): 29765f63c8a168d9146380ad34409fd7d9f48c2c
+- [Part 2](Candidates/Part-02-Original-Candidates-Q021-Q040.md): 8606d1427e7e722bc23bf0fbec6c5e6761ce331d
+- [Part 3](Candidates/Part-03-Original-Candidates-Q041-Q060.md): 766aa756244078789d89a0d89df660d383234cca
+- [Part 4](Candidates/Part-04-Original-Candidates-Q061-Q080.md): b06544098dfd0b0dc135697367e852ddad3b3f25
+- [Part 5](Candidates/Part-05-Original-Candidates-Q081-Q100.md): 2b50f48fbe4c897546c67730cf6e24236d0eb55d
+- [Part 6](Candidates/Part-06-Original-Candidates-Q101-Q120.md): 983d0b20b51707799d5cebedad4e5666941f0ee8
+
+The original six candidate blobs are retained exactly. Source-based substitutions before each original checkpoint excluded existing board objectives, including generic oxygen blending, iNO mechanism, routine caregiver first antibiotic administration, meningitis hearing follow-up and Gram-negative CSF directed therapy, prior bilirubin/deglucose dose and threshold items, NICU hearing timing, routine withdrawal environmental and clonidine taper objectives. After all 120 were durably checkpointed, final review selected replacements at Q59 (WHO critical young infant fallback parenteral regimen instead of near-overlap isolated-fast-breathing fallback), Q60 (NICE Gram-negative neonatal bloodstream infection directed coverage instead of duplicated antiseizure review), Q107 (CPS routine neonatal red-cell transfusion duration instead of an overlapping platelet threshold). Additional short distractor explanation improvements Q5, Q19, Q22 and Q37. No existing learner identifiers, bank signatures, holds or old slots were modified.
+
+## Verification
+
+Current scored exact main b08501843d7a78482468c20ac291c4f068baa093, tree 0e1315acd2c67587cc6c76a13f00f88a4ea1f51d. Canonical board includes 43,431 raw rows with Evidence, active, held and historical material. All 120 normalized stems were unique internally and unmatched on this exact board. Answer-aware token top matches and clinical learning objectives were manually reviewed; late substitutions were checked against the same board with targeted searches. Peer checks: Neuro04 120 exact head 2e0bf3ceba88e4f21626c832917c1dd7dbe6e665, ECC05 60 original candidates at 254a2e18f700c5478a0236f6f104fb3f7eb8d7b8, B61/B62 8 exact at 3ca854025773a9d72f18b57daa63d219770a63bd and 81647d2da44c6d20744c555770874b05a866f0e8, Mains007 145 originals and 40 replacement candidate records at aa786a910c4c76dc328ae6c653fb67aca8d75523 (373 total peer records). Peer owners confirm disjoint key scopes; B63 candidate-only local scope also checked by owner, with no publication. No observed material peer duplicate remained. These screens are conservative editorial checks, not an independent clinical examination or certification.
+
+Canonical parser website/quiz.js blob 2cd4b8deae5170691d93ac955397b2a87ad4382b: 120 parsed, zero rejects; signature e7dfd3ac-120; 48 Easy, 48 Medium, 24 Difficult; 30 A, 30 B, 30 C, 30 D; 480 option-specific English reasons, 120 clinical references. Minimum correct rationale 161 chars, distractor reason 65 chars. Correct option mean 45.24 chars, distractor 46.14; strictly longest 31 and strictly shortest 32. Numeric examples were recalculated, cited jurisdiction named where recommendations vary, and every final reference is primary/official or authoritative academic. The bank is staged for the normal CI and independent release checks, not declared production-published by this record.

@@ -11,21 +11,21 @@
 - **C.** Withhold the questionable dose and clarify with the prescriber or pharmacist
 - **D.** Administer it because every written order is necessarily correct
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Withhold the questionable dose and clarify with the prescriber or pharmacist**
 
 <!-- job5-rationale -->
-Unusual dose prescription error ho sakti hai, lekin kabhi patient-specific indication ki wajah se dose alag bhi ho sakti hai. Nurse questionable dose ko administration se pehle verify kare, patient ki urgency assess kare aur prescriber ya pharmacist se clarification le.
+An unusual medication dose may reflect a patient-specific indication or a prescribing error. Before administration, verify the order, medicine, dose and patient factors, assess urgency and promptly clarify with the prescriber or pharmacist. Do not independently guess a replacement dose.
 
 **Option-by-option reasoning**
 
-- **A:** Half dose khud select karne se underdose ya unauthorized dose change ho sakta hai.
-- **B:** Patient ki information useful hai, lekin dose verification trained clinical team ki responsibility hai.
-- **C:** Clarification tak questionable dose rokna preventable harm se bachata hai. Time-critical medicine ke liye immediately escalate karo.
-- **D:** Signed order bhi error-free hone ki guarantee nahi hai.
+- **A:** Giving half can cause underdosing or an unauthorized dose change.
+- **B:** A patient can provide important history but should not be asked to determine the prescribed dose.
+- **C:** Withholding the questionable dose while obtaining urgent clarification helps prevent harm.
+- **D:** A signed order can still contain an error.
 
-**Exam clue:** Questionable order ko guess mat karo, promptly clarify karo.
+**Exam clue:** Stop, verify and clarify questionable medication orders promptly.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration)
 <!-- /job5-rationale -->
@@ -47,21 +47,21 @@ Unusual dose prescription error ho sakti hai, lekin kabhi patient-specific indic
 - **C.** Match the room number to the drug label
 - **D.** Use the diagnosis alone
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Match two approved patient identifiers to the medication record**
 
 <!-- job5-rationale -->
-Right patient ka matlab actual person ko correct medication order se match karna hai. Do approved identifiers jaise full name aur unique hospital ID verify karo. Patient se active confirmation lo where possible aur wristband aur record compare karo.
+The right-patient check requires reliable identification before medication administration. Match two approved person-specific identifiers, such as full name and hospital number or birth date, against the medication administration record and resolve any mismatch.
 
 **Option-by-option reasoning**
 
-- **A:** Tablet familiar hone se patient identity prove nahi hoti.
-- **B:** Do approved person-specific identifiers wrong-patient error reduce karte hain.
-- **C:** Room number location hai, identity nahi.
-- **D:** Same diagnosis multiple patients ko ho sakta hai.
+- **A:** A visitor recognizing a tablet does not establish the intended patient's identity.
+- **B:** Two approved identifiers matched to the medication record reduce wrong-patient errors.
+- **C:** Room assignments may change and are not person-specific identifiers.
+- **D:** Several patients can have the same diagnosis.
 
-**Exam clue:** Two identifiers, never bed or room number alone.
+**Exam clue:** Confirm two approved identifiers before administering medication.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration)
 <!-- /job5-rationale -->
@@ -83,21 +83,21 @@ Right patient ka matlab actual person ko correct medication order se match karna
 - **C.** Remove the allergy entry without review
 - **D.** Give an unprescribed antihistamine and proceed
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Clarify the allergy history and order before administration**
 
 <!-- job5-rationale -->
-Severe previous reaction allergy ya another serious adverse reaction ho sakti hai. Exact medicine, symptoms aur timing assess karo. Same class ke drugs mein cross-reactivity drug-specific hoti hai, isliye pharmacist/prescriber se clarify karna zaroori hai.
+A prior severe reaction to a related drug can indicate clinically important hypersensitivity risk, although cross-reactivity varies by agent and reaction type. Clarify the history and order with the appropriate prescriber or pharmacist before administration, document the allergy information and arrange urgent alternatives where needed.
 
 **Option-by-option reasoning**
 
-- **A:** Clarification aur allergy verification potentially serious re-exposure prevent karte hain.
-- **B:** Signed prescription se allergy risk eliminate nahi hota.
-- **C:** Allergy entry bina authorized review remove karna future exposure risk badhata hai.
-- **D:** Unprescribed antihistamine serious reaction prevent karne ki guarantee nahi hai aur unsafe order ko safe nahi banata.
+- **A:** Verification can identify whether the medicine is unsafe or an acceptable alternative is needed.
+- **B:** A signed prescription does not override a serious allergy concern.
+- **C:** Removing an allergy alert without clinical review introduces preventable risk.
+- **D:** An unprescribed antihistamine does not guarantee safety or authorize administering the suspect drug.
 
-**Exam clue:** Allergy history verify before giving the drug.
+**Exam clue:** Clarify significant allergy concerns before exposing the patient.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration)
 <!-- /job5-rationale -->
@@ -117,19 +117,19 @@ Severe previous reaction allergy ya another serious adverse reaction ho sakti ha
 - **C.** Place it in the external ear canal
 - **D.** Place it under the tongue and allow it to dissolve as directed
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Place it under the tongue and allow it to dissolve as directed**
 
 <!-- job5-rationale -->
-Sublingual route mein medicine tongue ke neeche mucosa se absorb hoti hai. Isse kuch drugs ka first-pass liver metabolism avoid ho sakta hai. Product-specific instructions follow karo.
+A sublingual tablet prescribed to dissolve under the tongue is designed to contact the oral mucosa, allowing absorption according to its formulation. Follow the product-specific instructions rather than swallowing, crushing or altering the intended route.
 
 **Option-by-option reasoning**
 
-- **A:** Immediately swallow karne se intended mucosal absorption aur drug effect change ho sakta hai.
-- **B:** Crushing ya water mein mix karna prescribed formulation ka intended use change karta hai.
-- **C:** Ear canal otic route hai, sublingual nahi.
-- **D:** Tongue ke neeche dissolve hone dena prescribed route maintain karta hai.
+- **A:** Swallowing immediately may change the intended absorption and effect.
+- **B:** Crushing into water changes the prescribed administration method.
+- **C:** The ear canal is not the sublingual route.
+- **D:** Placing the tablet under the tongue to dissolve as directed uses the prescribed route.
 
 **Exam clue:** Sublingual means under the tongue.
 
@@ -151,21 +151,21 @@ Sublingual route mein medicine tongue ke neeche mucosa se absorb hoti hai. Isse 
 - **C.** Hide the intact tablet in food without discussing swallowing safety
 - **D.** Check with the pharmacist or prescriber for a suitable alternative formulation
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Check with the pharmacist or prescriber for a suitable alternative formulation**
 
 <!-- job5-rationale -->
-Extended-release tablet medicine ko gradually release karne ke liye designed hoti hai. Crushing se kuch products mein dose dumping, yani medicine ka bahut jaldi release, ho sakta hai. Swallowing difficulty assess karke approved alternative formulation arrange karo.
+Extended-release preparations are designed to release medication over time. Crushing or chewing some formulations can cause rapid drug release or alter effectiveness. For a patient with swallowing difficulty, ask the pharmacist or prescriber for a suitable formulation and safe administration method.
 
 **Option-by-option reasoning**
 
-- **A:** Har extended-release tablet crush karna unsafe hai.
-- **B:** Next dose double karne se overdose ho sakta hai aur omission compensate karna reliable nahi hai.
-- **C:** Intact tablet food mein hide karna dysphagia aur consent problems solve nahi karta.
-- **D:** Pharmacist/prescriber suitable liquid, alternative product ya route select karne mein help karte hain.
+- **A:** Automatic crushing can destroy controlled-release properties.
+- **B:** Doubling the next dose is not a safe substitute for a missed dose.
+- **C:** Concealing an intact tablet in food can expose the patient to aspiration or medication refusal issues.
+- **D:** A verified alternative can preserve safe drug delivery without altering the product inappropriately.
 
-**Exam clue:** Modified release ko routine crush mat karo.
+**Exam clue:** Do not crush modified-release medication unless explicitly approved for that product.
 
 [Clinical reference](https://sps.nhs.uk/articles/choosing-medicines-formulations-in-swallowing-difficulties/)
 <!-- /job5-rationale -->
@@ -185,21 +185,21 @@ Extended-release tablet medicine ko gradually release karne ke liye designed hot
 - **C.** Confirm tube-compatible formulation and administration guidance with pharmacy
 - **D.** Crush it routinely regardless of coating
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Confirm tube-compatible formulation and administration guidance with pharmacy**
 
 <!-- job5-rationale -->
-Enteric coating stomach acid se medicine ya stomach lining ko protect kar sakti hai. Feeding tube ka tip kahan hai, tube size aur drug formulation matter karte hain. Pharmacy se compatibility confirm karke medicines separately administer aur prescribed flush plan follow karo.
+An enteric coating protects a drug from stomach acid or delays release until a particular part of the gastrointestinal tract. Crushing can destroy that protection and some medicines can also block feeding tubes. Confirm a compatible formulation, tube site and product-specific administration plan with pharmacy.
 
 **Option-by-option reasoning**
 
-- **A:** Multiple medicines ek syringe mein mix karne se incompatibility aur blockage ka risk hai.
-- **B:** Oral formulation ko IV line mein inject karna dangerous wrong-route error hai.
-- **C:** Tube-compatible product aur technique verify karna correct action hai.
-- **D:** Routine crushing enteric coating ka intended function destroy kar sakti hai.
+- **A:** Mixing all drugs together can produce interactions, block the tube or affect dosing.
+- **B:** An oral preparation must not be injected into an IV line.
+- **C:** Pharmacy review identifies whether a safe tube-compatible preparation exists and how it should be administered.
+- **D:** Routine crushing may defeat the intended coating.
 
-**Exam clue:** Enteral route is not intravenous. Check formulation first.
+**Exam clue:** Verify enteric-coated and tube-administered formulations before altering them.
 
 [Clinical reference](https://sps.nhs.uk/articles/choosing-medicines-for-enteral-tube-administration/)
 <!-- /job5-rationale -->
@@ -219,21 +219,21 @@ Enteric coating stomach acid se medicine ya stomach lining ko protect kar sakti 
 - **C.** Intradermal
 - **D.** Oral
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Intravenous**
 
 <!-- job5-rationale -->
-IV route medicine ko venous blood mein directly deliver karti hai. Absorption step bypass hota hai, isliye effect aur adverse reaction rapidly occur kar sakte hain. Dose, dilution, rate aur compatibility verify karo.
+Intravenous administration delivers medication into a vein, entering the systemic venous circulation without the absorption step needed for most other routes. This can produce a rapid effect and requires verification of the prescribed IV formulation, rate and access.
 
 **Option-by-option reasoning**
 
-- **A:** Topical route body surface par apply hoti hai.
-- **B:** Intravenous route directly venous circulation mein jaati hai.
-- **C:** Intradermal injection dermis mein hota hai.
-- **D:** Oral medicine gastrointestinal tract se absorb hoti hai.
+- **A:** Topical medication is applied to a surface and does not enter a vein directly.
+- **B:** The intravenous route delivers the drug directly into venous circulation.
+- **C:** Intradermal medication is placed within the skin.
+- **D:** Oral medication usually requires gastrointestinal absorption.
 
-**Exam clue:** IV bypasses absorption.
+**Exam clue:** IV means into a vein.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/12-2-administering-parenteral-medications)
 <!-- /job5-rationale -->
@@ -253,21 +253,21 @@ IV route medicine ko venous blood mein directly deliver karti hai. Absorption st
 - **C.** Subcutaneous fat as the intended layer
 - **D.** Bone marrow
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Dermis**
 
 <!-- job5-rationale -->
-Dermis epidermis ke neeche skin ki layer hai. Intradermal injection superficial dermal tissue mein small amount deliver karta hai, jaise certain diagnostic tests. Product-specific technique follow karo.
+An intradermal injection places the medication within the dermis, the layer of skin beneath the epidermis. The selected site, needle and technique depend on the prescribed test or medication and applicable instructions.
 
 **Option-by-option reasoning**
 
-- **A:** Dermis intended intradermal tissue hai.
-- **B:** Skeletal muscle intramuscular route ka target hai.
-- **C:** Subcutaneous fat SC route ka target hai.
-- **D:** Bone marrow intraosseous access se related hai.
+- **A:** The dermis is the intended tissue layer for an intradermal injection.
+- **B:** Skeletal muscle is the target of an intramuscular injection.
+- **C:** Subcutaneous injection targets tissue beneath the dermis.
+- **D:** Bone marrow is not the target of intradermal injection.
 
-**Exam clue:** ID = dermis, SC = fat, IM = muscle.
+**Exam clue:** Intradermal means within the dermis, not subcutaneous fat.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/12-2-administering-parenteral-medications)
 <!-- /job5-rationale -->
@@ -287,21 +287,21 @@ Dermis epidermis ke neeche skin ki layer hai. Intradermal injection superficial 
 - **C.** Forearm dermis
 - **D.** Abdominal subcutaneous fat
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Anterolateral thigh using the vastus lateralis muscle**
 
 <!-- job5-rationale -->
-Infant mein anterolateral thigh ka vastus lateralis muscle routine IM vaccination ke liye preferred site hota hai. Muscle mass aur underlying structures ke hisaab se appropriate needle select karte hain.
+The anterolateral thigh's vastus lateralis muscle provides suitable muscle mass and avoids important nearby neurovascular structures for routine infant intramuscular vaccination. Follow age-specific immunization guidance, product instructions and suitable needle selection.
 
 **Option-by-option reasoning**
 
-- **A:** Vastus lateralis infant vaccination ke liye recommended muscle site hai.
-- **B:** Buttock routine infant vaccination ke liye preferred nahi hai, sciatic nerve injury aur fat deposition ka risk hai.
-- **C:** Forearm dermis intradermal route hai.
-- **D:** Abdominal fat subcutaneous route hai, IM vaccination site nahi.
+- **A:** The vastus lateralis is generally preferred for routine infant IM vaccination.
+- **B:** The dorsogluteal site is not the universal first choice and may pose avoidable risks.
+- **C:** Forearm dermis is used for certain intradermal procedures, not routine infant IM vaccination.
+- **D:** Abdominal fat is a subcutaneous site, not a routine IM vaccination site.
 
-**Exam clue:** Infant IM vaccination: anterolateral thigh.
+**Exam clue:** For routine infant IM vaccines, remember the anterolateral thigh.
 
 [Clinical reference](https://www.cdc.gov/vaccines/hcp/administration/during.html)
 <!-- /job5-rationale -->
@@ -321,21 +321,21 @@ Infant mein anterolateral thigh ka vastus lateralis muscle routine IM vaccinatio
 - **C.** Document administration before preparing the drug
 - **D.** Verify the insulin type, concentration, dose and required independent checks under policy
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Verify the insulin type, concentration, dose and required independent checks under policy**
 
 <!-- job5-rationale -->
-Insulin high-alert medicine hai kyunki dosing error severe hypoglycemia ya hyperglycemia cause kar sakta hai. Product type, concentration, dose units, glucose, meal timing aur correct delivery device verify karo. Independent double check local policy ke according use karo.
+Insulin is a high-alert medication because an error in formulation, concentration, dose or timing can cause severe hypoglycemia or other harm. Confirm the specific insulin, concentration, dose, appropriate delivery device and required independent checks, and assess relevant glucose and meal timing under the order.
 
 **Option-by-option reasoning**
 
-- **A:** Insulin formulations ki onset, duration aur concentration differ kar sakti hai.
-- **B:** Incompatible syringe markings incorrect volume aur dose cause kar sakti hain.
-- **C:** Administration se pehle given record karna inaccurate hai.
-- **D:** Product aur dose verification plus indicated checks high-risk error reduce karte hain.
+- **A:** Insulin formulations differ and cannot automatically be substituted.
+- **B:** Incompatible syringe markings may lead to major dosing errors.
+- **C:** Administration must be recorded accurately after the actual dose, not in advance.
+- **D:** Verifying product, concentration and dose is especially important for high-alert medications.
 
-**Exam clue:** Insulin: verify type, strength, units and device.
+**Exam clue:** Insulin requires product-specific, concentration-specific and dose verification.
 
 [Clinical reference](https://www.ismp.org/system/files/resources/2024-01/ISMP_HighAlert_AcuteCare_List_010924_MS5760.pdf)
 <!-- /job5-rationale -->
@@ -357,21 +357,21 @@ Insulin high-alert medicine hai kyunki dosing error severe hypoglycemia ya hyper
 - **C.** Assess the reason, respect refusal, communicate and document according to policy
 - **D.** Force the medication into the patient's mouth
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Assess the reason, respect refusal, communicate and document according to policy**
 
 <!-- job5-rationale -->
-Capable patient informed refusal kar sakta hai. Reason samjho, benefits aur risks explain karo, alternatives discuss karo aur responsible clinician ko inform karke actual refusal document karo. Capacity concern ho toh applicable policy follow karo.
+A capable patient may refuse a medication after receiving appropriate information. Explore their concern, assess any immediate clinical risk, explain likely consequences and alternatives within scope, respect the informed decision and notify the appropriate clinician when needed. Document what was actually done.
 
 **Option-by-option reasoning**
 
-- **A:** Secretly medicine dena consent aur formulation safety compromise kar sakta hai.
-- **B:** Given document karna jab medicine nahi di gayi false record hai.
-- **C:** Respectful assessment, communication aur documentation appropriate hai.
-- **D:** Force karne se autonomy violate aur aspiration/injury risk ho sakta hai.
+- **A:** Secretly concealing medication violates the patient's informed decision.
+- **B:** Recording a dose as given when it was refused is inaccurate.
+- **C:** Assessing the reason, respecting refusal and documenting the response supports safe patient-centered care.
+- **D:** Forcing medication is inappropriate without a specific lawful emergency or authorized framework.
 
-**Exam clue:** Refusal ko assess, respect, report and record karo.
+**Exam clue:** Respect informed refusal and document the actual outcome.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration)
 <!-- /job5-rationale -->
@@ -391,21 +391,21 @@ Capable patient informed refusal kar sakta hai. Reason samjho, benefits aur risk
 - **C.** Before the nurse confirms the patient received it
 - **D.** At an invented time if documentation is delayed
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. After actual administration according to the facility process**
 
 <!-- job5-rationale -->
-Medication administration record actual dose, route aur time reflect karna chahiye. Give karne ke baad timely document karo aur relevant response assess karo. Late entry ko facility correction procedure se clearly identify karo.
+The medication record should reflect what actually occurred, including the medicine, dose and administration time according to facility procedures. Document promptly after confirmation of administration, or record refusal or omission accurately when relevant.
 
 **Option-by-option reasoning**
 
-- **A:** Adverse effect ho ya na ho, administered medicine record karni hoti hai.
-- **B:** Actual administration ke baad entry accurate hoti hai.
-- **C:** Before receipt documentation se refusal ya missed dose falsely given dikh sakti hai.
-- **D:** Invented time record integrity compromise karta hai.
+- **A:** Routine administration also requires documentation, not only adverse events.
+- **B:** Recording after actual administration keeps the record accurate.
+- **C:** Precharting can create an incorrect record if a dose is delayed, withheld or refused.
+- **D:** An invented time misrepresents the event; follow late-entry policy if needed.
 
-**Exam clue:** Document actual administration, not intention.
+**Exam clue:** Document the confirmed administration rather than a planned future dose.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/11-3-documentation-of-medication-administration)
 <!-- /job5-rationale -->
@@ -427,21 +427,21 @@ Medication administration record actual dose, route aur time reflect karna chahi
 - **C.** Give it without assessing because PRN means unlimited doses
 - **D.** Ignore the previous sedative
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Assess pain, sedation, respiratory status and timing before giving the prescribed dose**
 
 <!-- job5-rationale -->
-PRN ka matlab as needed within prescribed indication, interval aur maximum limits hai. Sedating medicines combined effect se alertness aur breathing depress ho sakti hai. Pain score, sedation, respiration, last dose aur order check karo. Unsafe findings par dose clarify karo.
+PRN means as needed within the prescribed dose, interval and conditions. Recent sedating medication can increase respiratory depression or other adverse effects, so assess pain, alertness, breathing, last medication timing and applicable parameters before administering an indicated dose.
 
 **Option-by-option reasoning**
 
-- **A:** Double dose unauthorized hai aur sedation risk badha sakti hai.
-- **B:** Assessment se benefit aur additive sedation risk evaluate hota hai.
-- **C:** PRN unlimited frequency ya dose nahi hai.
-- **D:** Previous sedative interaction aur respiratory risk ke liye relevant hai.
+- **A:** Doubling a prescribed dose is unauthorized and can worsen sedation.
+- **B:** Assessment of symptoms and risks helps determine whether the prescribed PRN dose can be given safely.
+- **C:** PRN orders still have defined dose and timing limits.
+- **D:** Recent sedating medications are relevant to clinical safety.
 
-**Exam clue:** PRN requires assessment before and response review after.
+**Exam clue:** Check indication, timing and safety parameters before a PRN analgesic.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/11-3-documentation-of-medication-administration)
 <!-- /job5-rationale -->
@@ -461,21 +461,21 @@ PRN ka matlab as needed within prescribed indication, interval aur maximum limit
 - **C.** Cut every patch in half without guidance
 - **D.** Place a heating pad over all patches
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Locate and remove the previous patch as instructed before applying the new one**
 
 <!-- job5-rationale -->
-Transdermal patch drug ko skin ke through sustained manner mein deliver kar sakti hai. Old patch remain hone par unintended extra exposure ho sakta hai. Prescribed schedule ke according old patch locate/remove, site inspect aur disposal policy follow karo.
+A previously applied transdermal patch may continue delivering medication even when a replacement is due. Locate and remove the old patch as instructed, inspect the site, verify the new product and document placement/time to prevent duplicate exposure. Follow product-specific handling and disposal instructions.
 
 **Option-by-option reasoning**
 
-- **A:** Old patch remove karna accidental stacking prevent karta hai.
-- **B:** New patch old patch par lagane se additional dose exposure ho sakta hai.
-- **C:** Cutting kuch patches ki delivery system disrupt kar sakti hai. Product-specific approval chahiye.
-- **D:** External heat kuch patches ki absorption increase kar sakti hai.
+- **A:** Removing the old patch when instructed avoids inadvertent overlap.
+- **B:** Applying over an existing patch can increase dose or impair proper delivery.
+- **C:** Cutting patches may alter drug release and is not universally permitted.
+- **D:** External heat can increase absorption of some patch medicines and cause toxicity.
 
-**Exam clue:** Check for previous patch before replacement.
+**Exam clue:** Check for and remove prior patches as directed before replacement.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/14-introduction)
 <!-- /job5-rationale -->
@@ -495,21 +495,21 @@ Transdermal patch drug ko skin ke through sustained manner mein deliver kar sakt
 - **C.** Offer solid food before assessing breathing
 - **D.** Stop the suspected drug and activate emergency anaphylaxis management
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Stop the suspected drug and activate emergency anaphylaxis management**
 
 <!-- job5-rationale -->
-Wheezing, hypotension aur facial swelling after IV drug anaphylaxis suggest karte hain. Suspected drug stop karo, emergency help activate karo, ABC assess karo aur protocol follow karo. General anaphylaxis mein IM adrenaline first-line hoti hai. IV access ko safe manner mein maintain karna team protocol par depend karta hai.
+Wheezing, facial swelling and hypotension immediately after IV medication suggest possible anaphylaxis, which may rapidly threaten airway and circulation. Stop the suspected medication safely, call emergency help and support airway, breathing and circulation; facilitate indicated IM adrenaline and further treatment under the emergency protocol.
 
 **Option-by-option reasoning**
 
-- **A:** Infusion increase karne se trigger exposure aur deterioration badh sakti hai.
-- **B:** Patient ko alone chhodna emergency monitoring aur rescue delay karta hai.
-- **C:** Airway compromise mein solid food aspiration risk badha sakta hai.
-- **D:** Drug stop aur emergency response immediate safety priorities hain.
+- **A:** Increasing the infusion could worsen exposure to the suspected trigger.
+- **B:** The patient needs urgent assessment and support, not routine paperwork.
+- **C:** Oral food is unsafe during potential airway compromise.
+- **D:** Stopping the trigger and activating emergency anaphylaxis treatment addresses the immediate threat.
 
-**Exam clue:** Suspect anaphylaxis: stop trigger, call help, ABC and adrenaline protocol.
+**Exam clue:** Possible anaphylaxis requires urgent airway and circulation care and protocol-directed treatment.
 
 [Clinical reference](https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/special-circumstances-guidelines)
 <!-- /job5-rationale -->
@@ -529,21 +529,21 @@ Wheezing, hypotension aur facial swelling after IV drug anaphylaxis suggest kart
 - **C.** Route
 - **D.** Lot number alone
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Route**
 
 <!-- job5-rationale -->
-Route batata hai medicine body mein kis pathway se di jaayegi, jaise oral, IV ya IM. Same drug ki formulation aur dose route-specific ho sakti hai, isliye wrong route serious harm cause kar sakta hai.
+The medication route specifies how a drug enters or contacts the body, such as oral, intravenous, intramuscular or topical administration. Correct route is a core medication safety check because formulations and effects depend on their intended delivery method.
 
 **Option-by-option reasoning**
 
-- **A:** Manufacturer logo brand identity clue hai, administration route nahi.
-- **B:** Room temperature environmental condition hai, prescribed route nahi.
-- **C:** Route delivery pathway identify karta hai.
-- **D:** Lot number batch traceability ke liye hai.
+- **A:** A logo identifies the manufacturer or brand, not the administration route.
+- **B:** Room temperature does not describe how a medication is delivered.
+- **C:** The route specifies the method of drug administration.
+- **D:** Lot number supports batch traceability but does not define the route.
 
-**Exam clue:** Route is the prescribed delivery pathway.
+**Exam clue:** Right route is an essential medication administration check.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration)
 <!-- /job5-rationale -->
@@ -563,21 +563,21 @@ Route batata hai medicine body mein kis pathway se di jaayegi, jaise oral, IV ya
 - **C.** 2.5 mL
 - **D.** 5 mL
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. 2.5 mL**
 
 <!-- job5-rationale -->
-Available concentration = 250 mg / 5 mL = 50 mg/mL. Required volume = 125 mg / 50 mg/mL = 2.5 mL. Reverse check: 2.5 × 50 = 125 mg. Correct oral measuring device use karo.
+The supplied concentration is 250 mg per 5 mL, equivalently 50 mg/mL. For a prescribed dose of 125 mg, divide 125 by 50 to obtain 2.5 mL. Verify the formulation and use a suitable measuring device before administration.
 
 **Option-by-option reasoning**
 
-- **A:** 10 mL mein 500 mg milega, jo required dose se four times hai.
-- **B:** 0.5 mL mein 25 mg milega, insufficient dose.
-- **C:** 2.5 mL exactly 125 mg deliver karta hai.
-- **D:** 5 mL mein 250 mg hai, double dose.
+- **A:** 10 mL contains 500 mg, not the prescribed amount.
+- **B:** 0.5 mL contains 25 mg, which is too little.
+- **C:** 2.5 mL contains 125 mg and matches the order.
+- **D:** 5 mL contains 250 mg, twice the ordered dose.
 
-**Exam clue:** Desired dose / available dose × available volume.
+**Exam clue:** Volume = prescribed dose divided by concentration.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/12-1-administering-oral-medications)
 <!-- /job5-rationale -->
@@ -599,21 +599,21 @@ Available concentration = 250 mg / 5 mL = 50 mg/mL. Required volume = 125 mg / 5
 - **C.** .5 mg without a leading zero
 - **D.** 0.50 mg with an unnecessary trailing zero
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. 0.5 mg with a leading zero and no unnecessary trailing zero**
 
 <!-- job5-rationale -->
-Decimal miss hone se tenfold dose error ho sakta hai. Less than one dose ke pehle leading zero use karo aur unnecessary trailing zero avoid karo. Isliye 0.5 mg clearest notation hai.
+A leading zero helps readers recognize that a decimal value is less than one, while avoiding unnecessary trailing zeros reduces the chance that the decimal will be missed and the dose read ten times larger. Write 0.5 mg clearly using accepted medication notation.
 
 **Option-by-option reasoning**
 
-- **A:** 5.0 mg intended 0.5 mg ka tenfold dose hai.
-- **B:** 0.5 mg mein leading zero clear hai aur unnecessary trailing zero nahi hai.
-- **C:** .5 mg mein decimal miss ho toh 5 mg read ho sakta hai.
-- **D:** 0.50 mg ka value same hai lekin unnecessary trailing zero misreading risk badhata hai.
+- **A:** 5.0 mg represents five milligrams, ten times the intended dose.
+- **B:** 0.5 mg includes the required leading zero without an unnecessary trailing zero.
+- **C:** .5 mg may be misread as 5 mg if the dot is missed.
+- **D:** 0.50 mg adds an unnecessary trailing zero that increases misreading risk.
 
-**Exam clue:** Leading zero yes, trailing zero no.
+**Exam clue:** Use a leading zero for values below one; avoid trailing zeros.
 
 [Clinical reference](https://www.ismp.org/system/files/resources/2024-04/ISMP_ErrorProneAbbreviation_List.pdf)
 <!-- /job5-rationale -->
@@ -635,21 +635,21 @@ Decimal miss hone se tenfold dose error ho sakta hai. Less than one dose ke pehl
 - **C.** Copy old orders without checking changes
 - **D.** Replace all medicines with supplements
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Identify and resolve differences between the actual medication list and new orders**
 
 <!-- job5-rationale -->
-Medication reconciliation mein patient ki best possible current medication history collect karke new orders se compare karte hain. Unintentional omission, duplication, dose differences aur interactions identify karke responsible team ke saath resolve karte hain.
+Medication reconciliation compares a patient's actual medication history with new orders at admission, transfer or discharge. Identify omissions, duplicates, incorrect doses and unintended changes, and clarify discrepancies with the appropriate clinical team. Document an accurate updated medication list.
 
 **Option-by-option reasoning**
 
-- **A:** Actual list aur new orders reconcile karne se transition errors reduce hote hain.
-- **B:** All home drugs automatically discontinue karna needed therapy interrupt kar sakta hai.
-- **C:** Old orders blindly copy karne se changed therapy aur previous errors carry forward hote hain.
-- **D:** Supplements prescribed medicines ka universal substitute nahi hain.
+- **A:** Comparing actual medication use with new orders identifies and helps resolve discrepancies.
+- **B:** Some home medicines may need to continue, and others may be intentionally changed.
+- **C:** Copying old orders without review can perpetuate errors or miss intentional changes.
+- **D:** Supplements do not substitute for individualized prescribed treatment.
 
-**Exam clue:** Reconcile at admission, transfer and discharge.
+**Exam clue:** Reconciliation verifies actual medicines and resolves differences at transitions.
 
 [Clinical reference](https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.9)
 <!-- /job5-rationale -->
@@ -669,21 +669,21 @@ Medication reconciliation mein patient ki best possible current medication histo
 - **C.** Give an unrelated medicine to normalize the parameter without an order
 - **D.** Follow the hold instruction, assess the patient and notify the appropriate clinician
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Follow the hold instruction, assess the patient and notify the appropriate clinician**
 
 <!-- job5-rationale -->
-Hold parameter ek authorized instruction hai jo unsafe clinical finding par dose temporarily rokne ko kehta hai. Patient assess karo, measurement confirm karo if appropriate, hold instruction follow karo aur clinician ko timely notify karo. Actual decision document karo.
+A hold parameter is an instruction to withhold a medicine when a relevant measurement or clinical condition is outside specified limits. Verify the concerning finding, assess the patient, follow the authorized hold instruction and promptly notify the appropriate clinician as required, particularly for urgent therapy.
 
 **Option-by-option reasoning**
 
-- **A:** Scheduled timing safety hold criteria override nahi karti.
-- **B:** Record value change karna falsification hai aur actual risk hide karta hai.
-- **C:** Unrelated drug without authorization dena new harm cause kar sakta hai.
-- **D:** Hold, assess aur notify patient safety preserve karta hai.
+- **A:** A scheduled time does not override an explicit hold instruction.
+- **B:** Changing the documented measurement is inaccurate and unsafe.
+- **C:** Giving an unprescribed unrelated medication can cause harm.
+- **D:** Following the hold instruction, assessing and notifying protects the patient while the plan is reviewed.
 
-**Exam clue:** Check parameters before administration, not after harm.
+**Exam clue:** Check required parameters and follow prescribed hold limits.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration)
 <!-- /job5-rationale -->

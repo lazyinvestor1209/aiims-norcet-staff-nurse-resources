@@ -13,27 +13,27 @@
 - **C.** Airborne isolation for every encounter
 - **D.** Sterile gloves for all conversations
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Standard precautions**
 
 <!-- job5-rationale -->
-Standard precautions ka matlab hai ki har patient ki care mein infection spread rokne ke basic rules follow kiye jaate hain, chahe diagnosis confirm ho ya nahi. Hand hygiene, safe injection, equipment cleaning aur exposure ke according PPE inka part hain. Extra isolation suspected transmission route ke according add hoti hai.
+Standard precautions are the basic infection-prevention practices used for every patient regardless of known infection status. They include hand hygiene, safe injection practices, appropriate personal protection, cleaning and safe handling of equipment. Add specific transmission-based precautions when the suspected or confirmed infection requires them.
 
 **Option-by-option reasoning**
 
-- **A:** Diagnosis negative ya unknown hone se infection ka risk zero nahi hota. Isliye hand hygiene skip nahi karte.
-- **B:** Har patient ke liye basic precautions apply hoti hain aur PPE procedure ke exposure risk se select hoti hai.
-- **C:** Airborne isolation specific airborne infection ke suspicion ya confirmation par add hoti hai.
-- **D:** Routine conversation mein sterile gloves ki zaroorat nahi hoti. Gloves actual exposure risk ke hisaab se select hote hain.
+- **A:** Unknown or negative infection status does not mean there is no transmission risk.
+- **B:** Standard precautions apply universally, with PPE selected according to anticipated exposure.
+- **C:** Airborne precautions are added for specific indications, not every encounter.
+- **D:** Routine conversation does not require sterile gloves.
 
-**Exam clue:** Standard precautions sabke liye, additional precautions transmission route ke liye.
+**Exam clue:** Standard precautions are for everyone; additional precautions depend on transmission risk.
 
 [Clinical reference](https://www.cdc.gov/infection-control/hcp/core-practices/index.html)
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
-**Exam evidence:** [NHM Haryana CHO, 24 April 2022](https://testbook.com/question-answer/standard-precautions-are-used-__________--626aefe35525dde4abb70340/amp) — retrieved third-party report on applies to all patients; related tested concept only, not an exact match or authenticated official key.
+**Exam evidence:** NHM Haryana CHO, 24 April 2022 — retrieved third-party report on applies to all patients; related tested concept only, not an exact match or authenticated official key.
 
 **▶️ [YouTube MCQ practice — standard precautions, Health Notes & Mcqs](https://www.youtube.com/watch?v=cbSEgg0HdkU)** · Published description explicitly lists this topic in a 20-MCQ session. Exact question, transcript and playback pending. Supplementary practice, not Indian exam provenance.
 
@@ -56,21 +56,21 @@ Standard precautions ka matlab hai ki har patient ki care mein infection spread 
 - **C.** Reuse the same gloves for another patient
 - **D.** Wash the gloves for routine reuse
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Perform hand hygiene**
 
 <!-- job5-rationale -->
-Urine bag empty karte waqt gloves urine aur contaminated spigot se contact kar sakte hain. Gloves utarte waqt microorganisms hands par transfer ho sakte hain, isliye immediately hand hygiene karo. Hands visibly dirty hon toh soap aur water use karo, otherwise alcohol-based hand rub generally preferred hai.
+Gloves can become contaminated during urine drainage care, and hands can become contaminated during glove removal. Perform hand hygiene immediately afterward before touching clean surfaces, equipment or another patient.
 
 **Option-by-option reasoning**
 
-- **A:** Gloves remove karne ke turant baad hand hygiene transmission chain break karti hai.
-- **B:** Next patient ke equipment ko touch karne se organisms transfer ho sakte hain.
-- **C:** Disposable gloves ek patient se doosre patient ke liye reuse nahi karte.
-- **D:** Disposable gloves wash karne se protective integrity aur contamination control reliable nahi rehte.
+- **A:** Cleaning hands after glove removal reduces transfer of microorganisms.
+- **B:** Touching the next patient's equipment may spread pathogens.
+- **C:** Used examination gloves must not be shared between patients.
+- **D:** Disposable examination gloves are not intended for routine washing and reuse.
 
-**Exam clue:** Gloves hand hygiene ka replacement nahi hain.
+**Exam clue:** Gloves do not replace hand hygiene.
 
 [Clinical reference](https://www.cdc.gov/clean-hands/hcp/clinical-safety/)
 <!-- /job5-rationale -->
@@ -99,21 +99,21 @@ Urine bag empty karte waqt gloves urine aur contaminated spigot se contact kar s
 - **C.** Putting clean gloves over dirty hands
 - **D.** Soap and water
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Soap and water**
 
 <!-- job5-rationale -->
-Visible soil mein organic material hota hai jo effective hand cleaning mein interfere kar sakta hai. Soap aur running water friction aur rinsing ke through soil aur organisms remove karte hain. Alcohol-based hand rub most routine clinical situations mein preferred hai jab hands visibly soiled na hon.
+Visible dirt or organic material on the hands should be physically removed by washing with soap and water. Rub all hand surfaces, rinse and dry according to the facility's hand hygiene procedure.
 
 **Option-by-option reasoning**
 
-- **A:** Alcohol rub alone visible dirt physically remove nahi karta.
-- **B:** Dry tissue proper washing aur rinsing provide nahi karta.
-- **C:** Gloves pehenne se dirt aur microorganisms hands par reh jaate hain.
-- **D:** Soap aur water visible contamination remove karne ke liye appropriate hain.
+- **A:** Alcohol hand rub alone does not adequately remove visible soil.
+- **B:** Dry tissue alone does not provide effective handwashing.
+- **C:** Gloves over dirty hands do not correct contamination.
+- **D:** Soap and water remove visible material along with microorganisms.
 
-**Exam clue:** Visible dirt = soap and water.
+**Exam clue:** When visibly soiled, wash hands with soap and water.
 
 [Clinical reference](https://www.cdc.gov/clean-hands/hcp/clinical-safety/)
 <!-- /job5-rationale -->
@@ -142,21 +142,21 @@ Visible soil mein organic material hota hai jo effective hand cleaning mein inte
 - **C.** Treat the affected field as contaminated and replace it
 - **D.** Allow it to dry and continue as sterile
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Treat the affected field as contaminated and replace it**
 
 <!-- job5-rationale -->
-Wet sterile drape ke through nonsterile surface se microorganisms transfer ho sakte hain. Isko strike-through contamination kehte hain. Affected field ko replace karo aur procedure continue karne se pehle aseptic setup restore karo.
+Moisture can allow microorganisms to migrate from a nonsterile surface through a drape into the sterile field, sometimes called strike-through contamination. Consider the affected field contaminated and replace the compromised materials using aseptic technique.
 
 **Option-by-option reasoning**
 
-- **A:** Nonsterile towel contaminated barrier ko sterile nahi banata.
-- **B:** Microorganisms naked eye se dikhna zaroori nahi hai.
-- **C:** Wet compromised field ko contaminated maan kar replace karna patient exposure prevent karta hai.
-- **D:** Drape dry hone se transferred organisms remove nahi hote.
+- **A:** A nonsterile towel does not restore the sterility of the field.
+- **B:** Microbial contamination is not always visible.
+- **C:** Replacing the affected field prevents continued use of compromised materials.
+- **D:** Drying alone cannot restore validated sterility.
 
-**Exam clue:** Wet barrier touching nonsterile surface = contamination.
+**Exam clue:** Wet-through contact with a nonsterile surface compromises sterility.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/6-3-sterile-technique)
 <!-- /job5-rationale -->
@@ -184,27 +184,27 @@ Wet sterile drape ke through nonsterile surface se microorganisms transfer ho sa
 - **C.** Replace the contaminated glove using aseptic technique
 - **D.** Continue because the rail looks clean
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Replace the contaminated glove using aseptic technique**
 
 <!-- job5-rationale -->
-Bed rail routine high-touch surface hai aur sterile nahi hoti. Sterile glove rail touch kare toh glove ka contaminated part sterile field ko touch nahi karna chahiye. Procedure safely pause karo aur aseptic technique se glove replace karo, agar field bhi contaminate hui hai toh use restore karo.
+The bed rail is a nonsterile high-touch surface. Once a sterile glove contacts it, do not touch other sterile equipment with that glove; change it using approved aseptic technique and assess whether any other items were contaminated.
 
 **Option-by-option reasoning**
 
-- **A:** Sterile field par glove wipe karne se field contaminate ho sakti hai.
-- **B:** Replacement se pehle supplies touch karne se contamination spread hoti hai.
-- **C:** Contaminated glove replace karne se sterile task safe manner mein resume ho sakta hai.
-- **D:** Clean-looking rail par bhi microorganisms ho sakte hain.
+- **A:** Wiping the glove on the field can contaminate additional materials.
+- **B:** Handling other sterile supplies spreads the contamination.
+- **C:** Replacing the glove restores the appropriate barrier if performed aseptically.
+- **D:** A clean-looking rail is not sterile.
 
-**Exam clue:** Sterile glove touches nonsterile surface = replace.
+**Exam clue:** A sterile item touching a nonsterile surface is contaminated.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/6-3-sterile-technique)
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
-**Exam evidence:** [UPSC ESIC Nursing Officer, 7 July 2024](https://testbook.com/question-answer/consider-the-following-statements-regarding-the-pr--668e5c23740a221bd11bef8a) — retrieved third-party report on sterile field and nonsterile contact; related tested concept only, not an exact match or authenticated official key.
+**Exam evidence:** UPSC ESIC Nursing Officer, 7 July 2024 — retrieved third-party report on sterile field and nonsterile contact; related tested concept only, not an exact match or authenticated official key.
 
 **▶️ [YouTube MCQ practice — aseptic technique, Health Notes & Mcqs](https://www.youtube.com/watch?v=cbSEgg0HdkU)** · Published description explicitly lists this topic in a 20-MCQ session. Exact question, transcript and playback pending. Supplementary practice, not Indian exam provenance.
 
@@ -226,21 +226,21 @@ Bed rail routine high-touch surface hai aur sterile nahi hoti. Sterile glove rai
 - **C.** Routine cleaning
 - **D.** Low-level disinfection
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Sterilization**
 
 <!-- job5-rationale -->
-Sterilization validated physical ya chemical process hai jo viable microbial life including resistant bacterial spores eliminate karta hai. Cleaning pehle karna zaroori hai, kyunki soil sterilant ya heat ke access mein interfere kar sakti hai. Device aur method ke liye manufacturer instructions aur cycle monitoring follow karo.
+Sterilization is a validated process intended to eliminate viable microorganisms, including resistant bacterial spores. It requires proper cleaning, compatible processing conditions and monitoring of the cycle rather than visual confirmation alone.
 
 **Option-by-option reasoning**
 
-- **A:** Handwashing hands par microbial load kam karti hai, sterile nahi banati.
-- **B:** Validated sterilization bacterial spores tak eliminate karne ka intended process hai.
-- **C:** Cleaning soil remove karti hai, complete microbial destruction guarantee nahi karti.
-- **D:** Low-level disinfection most vegetative organisms ko target karti hai, spores reliably destroy nahi karti.
+- **A:** Handwashing reduces microorganisms and removes soil but does not sterilize hands.
+- **B:** Validated sterilization includes destruction of resistant bacterial spores.
+- **C:** Cleaning removes soil and some organisms but is not sterilization.
+- **D:** Low-level disinfection does not reliably kill all spores.
 
-**Exam clue:** Sterilization includes spores.
+**Exam clue:** Sterilization includes bacterial spores; disinfection levels differ.
 
 [Clinical reference](https://www.cdc.gov/infection-control/hcp/disinfection-and-sterilization/)
 <!-- /job5-rationale -->
@@ -266,21 +266,21 @@ Sterilization validated physical ya chemical process hai jo viable microbial lif
 - **C.** Rinsing with tap water only
 - **D.** Wiping with a dry towel
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Sterilization after appropriate cleaning**
 
 <!-- job5-rationale -->
-Spaulding classification mein critical items woh hain jo sterile tissue ya vascular system mein enter karte hain. Contaminated critical device microorganisms directly normally sterile site mein introduce kar sakta hai. Isliye compatible cleaning ke baad validated sterilization required hoti hai.
+An instrument that enters normally sterile tissue is a critical device. Clean it thoroughly, then sterilize it using a validated compatible method before reuse. This reduces the risk of directly introducing organisms into sterile tissue.
 
 **Option-by-option reasoning**
 
-- **A:** Cleaning ke baad sterilization critical device ke liye correct processing level hai.
-- **B:** Low-level disinfection noncritical items ke liye suitable ho sakti hai, sterile tissue entry ke liye nahi.
-- **C:** Tap water rinse soil ka kuch part remove kar sakta hai, sterility establish nahi karta.
-- **D:** Dry wiping microorganisms aur spores eliminate nahi karti.
+- **A:** Cleaning followed by sterilization is the appropriate general requirement for critical devices.
+- **B:** Low-level disinfection is insufficient for critical instruments.
+- **C:** Water rinsing does not sterilize instruments.
+- **D:** A dry wipe does not provide validated decontamination.
 
-**Exam clue:** Critical = sterilization, semicritical = at least high-level disinfection when appropriate.
+**Exam clue:** Critical device contacting sterile tissue requires sterilization.
 
 [Clinical reference](https://www.cdc.gov/infection-control/hcp/disinfection-and-sterilization/)
 <!-- /job5-rationale -->
@@ -306,21 +306,21 @@ Spaulding classification mein critical items woh hain jo sterile tissue ya vascu
 - **C.** Antibiotic prophylaxis
 - **D.** Cleaning
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Cleaning**
 
 <!-- job5-rationale -->
-Cleaning physical soil, blood aur organic material ko water, detergent aur appropriate friction se remove karne ka process hai. Agar soil device par rahe toh disinfectant ya sterilant ka effective contact reduce ho sakta hai. Device-specific reprocessing instructions follow karo.
+Cleaning removes visible dirt, blood, tissue residues and other material using the approved cleaning process. This helps subsequent disinfection or sterilization work effectively, because soil can obstruct antimicrobial contact.
 
 **Option-by-option reasoning**
 
-- **A:** Isolation infectious patient se transmission reduce karti hai, device soil remove nahi karti.
-- **B:** Vaccination immune protection provide karti hai, equipment clean nahi karti.
-- **C:** Antibiotic prophylaxis selected patient infection risk ko reduce kar sakti hai, instrument processing nahi karti.
-- **D:** Cleaning disinfection ya sterilization se pehle required physical soil removal hai.
+- **A:** Isolation reduces transmission between people rather than cleaning equipment.
+- **B:** Vaccination stimulates immune protection and does not remove soil.
+- **C:** Antibiotic prophylaxis is not a physical cleaning process.
+- **D:** Cleaning is the physical removal of soil before further processing.
 
-**Exam clue:** Clean first, then appropriate disinfection or sterilization.
+**Exam clue:** Cleaning comes before disinfection or sterilization when required.
 
 [Clinical reference](https://www.cdc.gov/infection-control/hcp/disinfection-and-sterilization/)
 <!-- /job5-rationale -->
@@ -346,21 +346,21 @@ Cleaning physical soil, blood aur organic material ko water, detergent aur appro
 - **C.** Sterile gloves as the sole additional measure
 - **D.** Airborne precautions with appropriate respiratory protection and room placement
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Airborne precautions with appropriate respiratory protection and room placement**
 
 <!-- job5-rationale -->
-Pulmonary TB mein infectious particles air mein remain kar sakte hain aur inhalation se infection spread ho sakta hai. Suspected infectious TB mein standard precautions ke saath airborne precautions, suitable airborne isolation room where available aur fit-tested N95 ya equivalent respirator use karo. Transport clinically necessary ho toh patient source control aur receiving team coordination ensure karo.
+Infectious pulmonary tuberculosis can spread through airborne particles. Use airborne precautions in addition to standard precautions, with appropriate patient placement and fit-tested respiratory protection under the applicable healthcare protocol.
 
 **Option-by-option reasoning**
 
-- **A:** Contact precautions alone airborne inhalation route address nahi karti.
-- **B:** Standard precautions without indicated respiratory protection insufficient hain.
-- **C:** Sterile gloves hands protect karti hain, infectious aerosol inhale hone se nahi.
-- **D:** Airborne precautions respiratory protection aur appropriate room placement se transmission risk reduce karti hain.
+- **A:** Contact precautions alone do not address airborne transmission.
+- **B:** Standard precautions without respiratory protection are insufficient for suspected infectious pulmonary TB.
+- **C:** Sterile gloves cannot protect against inhaled particles.
+- **D:** Airborne precautions address the relevant respiratory route and room containment needs.
 
-**Exam clue:** Suspected infectious pulmonary TB = airborne precautions.
+**Exam clue:** Suspected infectious pulmonary TB requires airborne precautions.
 
 [Clinical reference](https://www.cdc.gov/infection-control/hcp/isolation-precautions/recommendations.html)
 <!-- /job5-rationale -->
@@ -389,27 +389,27 @@ Pulmonary TB mein infectious particles air mein remain kar sakte hain aur inhala
 - **C.** Appropriate eye and face protection along with other indicated PPE
 - **D.** Only a head cap
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Appropriate eye and face protection along with other indicated PPE**
 
 <!-- job5-rationale -->
-Blood splash eyes, nose aur mouth ki mucous membranes tak pahunch sakta hai. Task ke risk ke according goggles plus mask ya suitable face shield and mask as indicated, gloves aur gown select karo. PPE remove karte waqt contamination avoid karo aur hand hygiene perform karo.
+When blood may splash toward the face, the eyes, nose and mouth need protection because mucous membrane exposure can transmit pathogens. Use suitable eye and face protection with other indicated PPE such as gloves and a gown based on the expected task.
 
 **Option-by-option reasoning**
 
-- **A:** Shoe covers face aur mucous membranes protect nahi karte.
-- **B:** Known diagnosis absent hone se bloodborne exposure safe nahi ho jaata.
-- **C:** Eye and face protection anticipated splash exposure ke liye relevant barrier hai.
-- **D:** Head cap eyes, nose aur mouth ko adequate splash protection nahi deta.
+- **A:** Shoe covers alone do not protect the face or eyes.
+- **B:** Risk is determined by anticipated exposure, not only by a known infection diagnosis.
+- **C:** Appropriate splash protection for eyes and face reduces mucous membrane exposure.
+- **D:** A head cap alone does not cover the eyes, mouth or nose.
 
-**Exam clue:** PPE task risk se select karo, diagnosis alone se nahi.
+**Exam clue:** Select PPE according to the actual exposure risk.
 
 [Clinical reference](https://www.cdc.gov/infection-control/hcp/core-practices/index.html)
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
-**Exam evidence:** [ESIC Staff Nurse, 26 February 2019, Shift III](https://testbook.com/question-answer/standard-precaution-requires-the-use-of-protective--619cf7c4fd740c8229c314d8) — retrieved third-party report on facial splash protection; related tested concept only, not an exact match or authenticated official key.
+**Exam evidence:** ESIC Staff Nurse, 26 February 2019, Shift III — retrieved third-party report on facial splash protection; related tested concept only, not an exact match or authenticated official key.
 
 **▶️ [YouTube MCQ practice — PPE, Health Notes & Mcqs](https://www.youtube.com/watch?v=cbSEgg0HdkU)** · Published description explicitly lists this topic in a 20-MCQ session. Exact question, transcript and playback pending. Supplementary practice, not Indian exam provenance.
 
@@ -432,21 +432,21 @@ Blood splash eyes, nose aur mouth ki mucous membranes tak pahunch sakta hai. Tas
 - **C.** Recap with both hands before walking across the ward
 - **D.** Bend the needle manually
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Activate the safety feature if present and discard directly in an appropriate sharps container**
 
 <!-- job5-rationale -->
-Used sharp skin puncture karke bloodborne pathogens transmit kar sakta hai. Device safety feature manufacturer instructions ke according activate karo aur needle ko immediately close-at-hand puncture-resistant designated sharps container mein discard karo. Indian biomedical waste segregation mein waste sharps ke liye applicable white translucent container policy follow karo.
+After use, an exposed needle can cause puncture injuries and potentially transmit bloodborne organisms. Activate the safety feature when provided and dispose of the complete device promptly into the approved sharps container near the point of use.
 
 **Option-by-option reasoning**
 
-- **A:** Bedside table par needle rakhne se accidental injury ho sakti hai.
-- **B:** Direct safe disposal unnecessary handling kam karta hai.
-- **C:** Two-handed recapping mein hand needle tip ke path mein aa sakta hai.
-- **D:** Manual bending needle puncture aur breakage risk badhata hai.
+- **A:** Leaving the needle on a table exposes patients and staff to injury.
+- **B:** Immediate protected disposal reduces handling and exposure opportunities.
+- **C:** Two-handed recapping and transporting an exposed needle create avoidable puncture risks.
+- **D:** Manual bending can cause injury or device breakage.
 
-**Exam clue:** No routine recapping, bending or manual handling.
+**Exam clue:** Activate safety protection and discard promptly without unnecessary manipulation.
 
 [Clinical reference](https://www.cdc.gov/infection-control/hcp/core-practices/index.html)
 <!-- /job5-rationale -->
@@ -475,21 +475,21 @@ Used sharp skin puncture karke bloodborne pathogens transmit kar sakta hai. Devi
 - **C.** Conceal the event until symptoms appear
 - **D.** Wait several weeks before risk assessment
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Wash the site promptly, report the exposure and seek urgent exposure assessment**
 
 <!-- job5-rationale -->
-Needlestick mein skin barrier break hota hai aur bloodborne pathogen exposure possible hai. Site ko promptly soap aur water se wash karo, supervisor aur occupational exposure service ko report karo, aur urgent HIV, HBV aur HCV risk assessment lo. Indicated HIV PEP time-sensitive hoti hai, isliye assessment delay mat karo. HBV immunization status aur follow-up testing bhi assess hote hain.
+Wash the puncture site promptly with soap and water, report the incident and obtain urgent occupational health assessment. Exposure evaluation considers the source, route, immunization status and whether time-sensitive prophylaxis or testing is indicated.
 
 **Option-by-option reasoning**
 
-- **A:** Prompt washing, reporting aur urgent assessment appropriate first response hai.
-- **B:** Aggressive squeezing aur bleach tissue injury cause kar sakte hain, reliable prevention nahi hain.
-- **C:** Symptoms ka wait karne se early prophylaxis aur baseline evaluation miss ho sakti hai.
-- **D:** Several weeks delay time-sensitive assessment aur treatment opportunity khatam kar sakta hai.
+- **A:** Prompt wound care, reporting and exposure assessment are essential.
+- **B:** Aggressive squeezing and bleach may damage tissue and do not provide appropriate first aid.
+- **C:** Concealing the incident may delay time-sensitive treatment or testing.
+- **D:** Waiting weeks can miss important prophylaxis windows.
 
-**Exam clue:** Wash, report, urgent exposure assessment.
+**Exam clue:** Wash, report and obtain immediate exposure assessment.
 
 [Clinical reference](https://www.cdc.gov/niosh/topics/bbp/controls.html)
 <!-- /job5-rationale -->
@@ -518,21 +518,21 @@ Needlestick mein skin barrier break hota hai aur bloodborne pathogen exposure po
 - **C.** Replace the need for hand hygiene
 - **D.** Allow sterile supplies to touch all clean surfaces
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Maintain a sterile field and prevent contamination by microorganisms**
 
 <!-- job5-rationale -->
-Surgical asepsis ka goal sterile field aur critical supplies ko contamination se protect karna hai. Sterile item ko sirf verified sterile item ya intended sterile field se contact karna chahiye. Agar break in technique ho toh patient contact se pehle correct karo.
+Surgical asepsis aims to maintain sterile equipment and a sterile field for procedures where microorganisms must be kept out of sterile tissue or key sites. It requires correct hand preparation, sterile handling and replacement of compromised materials.
 
 **Option-by-option reasoning**
 
-- **A:** Sterile field maintain karna surgical asepsis ka main purpose hai.
-- **B:** Visible dust remove karna enough nahi hai kyunki microorganisms microscopic hote hain.
-- **C:** Hand hygiene sterile technique ka essential preparation step hai.
-- **D:** Clean surface necessarily sterile nahi hoti.
+- **A:** Preventing contamination of the sterile field is the central purpose.
+- **B:** Removing visible dust alone does not ensure sterility.
+- **C:** Hand hygiene remains essential to aseptic care.
+- **D:** Clean surfaces are not automatically sterile.
 
-**Exam clue:** Medical asepsis reduces spread, surgical asepsis maintains sterility.
+**Exam clue:** Sterile technique protects sterile supplies, key parts and the sterile field.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/6-3-sterile-technique)
 <!-- /job5-rationale -->
@@ -560,21 +560,21 @@ Surgical asepsis ka goal sterile field aur critical supplies ko contamination se
 - **C.** Spray the outside with water and assume sterility
 - **D.** Do not use it as sterile and replace the package
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Do not use it as sterile and replace the package**
 
 <!-- job5-rationale -->
-Sterile packaging microbial barrier hoti hai. Tear se organisms enter kar sakte hain even when expiration date valid ho. Package ko sterile use ke liye reject karo aur intact replacement lo. Facility event-related sterility aur manufacturer policy follow karo.
+An intact sterile barrier is necessary to protect packaged equipment during storage and handling. A torn package is compromised regardless of the printed expiration date. Replace it with intact equipment and follow the appropriate reprocessing or disposal procedure.
 
 **Option-by-option reasoning**
 
-- **A:** Valid date intact barrier ki requirement ko replace nahi karti.
-- **B:** Ordinary tape original validated sterile seal restore nahi karti.
-- **C:** Water package ko wet karke contamination risk aur badha sakta hai.
-- **D:** Torn package ko sterile treat nahi karna chahiye.
+- **A:** A valid date does not compensate for a damaged barrier.
+- **B:** Ordinary tape cannot restore validated sterility.
+- **C:** Water spraying can worsen contamination and does not sterilize the package.
+- **D:** Do not use a torn package as sterile; replace it.
 
-**Exam clue:** Check integrity, moisture and expiry before opening.
+**Exam clue:** Packaging integrity matters as much as the valid use date.
 
 [Clinical reference](https://openstax.org/books/clinical-nursing-skills/pages/6-3-sterile-technique)
 <!-- /job5-rationale -->
@@ -602,21 +602,21 @@ Sterile packaging microbial barrier hoti hai. Tear se organisms enter kar sakte 
 - **C.** Provide tissues or a suitable mask as tolerated and encourage hand hygiene
 - **D.** Encourage coughing directly toward other patients
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Provide tissues or a suitable mask as tolerated and encourage hand hygiene**
 
 <!-- job5-rationale -->
-Respiratory hygiene ka goal cough aur sneeze se infectious secretions spread hone ko limit karna hai. Patient ko tissues, suitable mask as tolerated, hand hygiene aur appropriate separation provide karo. Suspected pathogen ke according additional precautions implement karo.
+Respiratory hygiene helps limit the spread of secretions from coughing or sneezing. Provide appropriate tissues or a mask when tolerated, encourage safe disposal and hand hygiene, and arrange separation or additional precautions when clinically indicated.
 
 **Option-by-option reasoning**
 
-- **A:** Used tissues contaminated secretions carry kar sakte hain.
-- **B:** Secretions handle karne ke baad hand hygiene zaroori hai.
-- **C:** Tissues, source control mask aur hand hygiene spread reduce karte hain.
-- **D:** Doosre patients ki direction mein coughing exposure increase karti hai.
+- **A:** Used tissues can contain infectious secretions and should not be shared.
+- **B:** Hands need cleaning after contact with respiratory secretions.
+- **C:** Tissues, suitable source control and hand hygiene reduce transmission opportunities.
+- **D:** Direct coughing toward others increases exposure risk.
 
-**Exam clue:** Source control starts at first encounter.
+**Exam clue:** Contain respiratory secretions and clean hands.
 
 [Clinical reference](https://www.cdc.gov/infection-control/hcp/core-practices/index.html)
 <!-- /job5-rationale -->
@@ -645,21 +645,21 @@ Respiratory hygiene ka goal cough aur sneeze se infectious secretions spread hon
 - **C.** Use the equipment immediately if it appears clean
 - **D.** Apply a sterile glove to the equipment and continue
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Clean and disinfect the equipment using the approved method**
 
 <!-- job5-rationale -->
-Shared equipment jaise BP cuff ya thermometer organisms ko ek patient se doosre tak carry kar sakta hai. Contact precautions mein dedicated equipment preferable hai. Agar share karna necessary ho toh compatible approved cleaning and disinfection process complete karo before next patient.
+Shared patient-care equipment can transfer microorganisms between patients even if contamination is not visible. Before reuse, clean and disinfect it using the appropriate device-compatible method and required contact time, or use dedicated equipment when indicated.
 
 **Option-by-option reasoning**
 
-- **A:** Second patient ke baad disinfection karne se pehle hi transmission ho sakti hai.
-- **B:** Approved processing before reuse cross-transmission reduce karti hai.
-- **C:** Visible cleanliness microbial contamination exclude nahi karti.
-- **D:** Sterile glove cover proper reprocessing ka substitute nahi hai.
+- **A:** Cleaning after the second patient allows possible transmission before processing.
+- **B:** Approved cleaning and disinfection before reuse reduces cross-patient contamination.
+- **C:** Visual cleanliness does not establish microbial safety.
+- **D:** A sterile glove does not process contaminated equipment.
 
-**Exam clue:** Clean and disinfect between patients.
+**Exam clue:** Reprocess shared equipment between patients.
 
 [Clinical reference](https://www.cdc.gov/infection-control/hcp/core-practices/index.html)
 <!-- /job5-rationale -->
@@ -685,21 +685,21 @@ Shared equipment jaise BP cuff ya thermometer organisms ko ek patient se doosre 
 - **C.** Sterilization of all body tissues
 - **D.** Incineration
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Antisepsis**
 
 <!-- job5-rationale -->
-Antisepsis mein living skin ya tissue par suitable antimicrobial preparation apply karte hain taaki microorganisms reduce ho. Product site, age, allergies aur procedure ke according choose hota hai. Required application aur drying instructions follow karo.
+Antisepsis uses suitable antimicrobial preparations on living tissue, commonly the skin, to reduce microorganisms before specified procedures. Products must be appropriate for the intended skin or mucosal site and applied according to instructions.
 
 **Option-by-option reasoning**
 
-- **A:** Fumigation environmental treatment hai, living skin preparation nahi.
-- **B:** Antisepsis living skin par microbial load reduce karti hai.
-- **C:** Living tissues ko sterilize karna routine clinical goal nahi hai aur tissue damage ho sakta hai.
-- **D:** Incineration waste ko burn karne ka process hai.
+- **A:** Environmental fumigation treats an environmental space, not living skin.
+- **B:** Antisepsis is the use of an appropriate antimicrobial preparation on living tissue.
+- **C:** Normal living skin cannot be sterilized in its entirety using routine preparations.
+- **D:** Incineration is a waste treatment process.
 
-**Exam clue:** Antiseptic = living tissue, disinfectant = inanimate surface.
+**Exam clue:** Antisepsis is for living tissue; disinfection generally concerns inanimate surfaces.
 
 [Clinical reference](https://www.cdc.gov/infection-control/hcp/disinfection-and-sterilization/)
 <!-- /job5-rationale -->
@@ -725,21 +725,21 @@ Antisepsis mein living skin ya tissue par suitable antimicrobial preparation app
 - **C.** Insert without hand hygiene if sterile gloves are available
 - **D.** Disconnect the drainage system routinely after insertion
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Use aseptic insertion technique and sterile equipment by trained staff**
 
 <!-- job5-rationale -->
-Indwelling catheter urethra se bladder tak route create karta hai. Acute-care insertion mein trained staff hand hygiene, aseptic technique aur sterile equipment use karte hain. Insertion ke baad closed drainage maintain karo aur daily necessity review karo taaki catheter-associated UTI risk kam ho.
+Insertion of an indwelling urinary catheter can introduce microorganisms into the urinary tract. In acute care, trained personnel should use hand hygiene, aseptic insertion and sterile equipment, then maintain the closed drainage system and reassess the need for the catheter.
 
 **Option-by-option reasoning**
 
-- **A:** Sterile equipment aur aseptic insertion critical infection prevention steps hain.
-- **B:** Previously opened catheter ki sterility reliable nahi hai.
-- **C:** Sterile gloves hand hygiene replace nahi karti.
-- **D:** Routine drainage disconnection microorganisms ke entry pathway create kar sakti hai.
+- **A:** Aseptic technique and sterile equipment reduce contamination during insertion.
+- **B:** A previously opened catheter may have lost its sterile protection.
+- **C:** Sterile gloves do not replace hand hygiene.
+- **D:** Routine disconnection creates an additional contamination route.
 
-**Exam clue:** Acute care catheter = aseptic insertion, closed drainage, early removal.
+**Exam clue:** Maintain aseptic insertion and closed drainage for catheter infection prevention.
 
 [Clinical reference](https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html)
 <!-- /job5-rationale -->
@@ -768,27 +768,27 @@ Indwelling catheter urethra se bladder tak route create karta hai. Acute-care in
 - **C.** Wear the same gloves from a previous patient
 - **D.** Clean hands immediately before preparing to access a vascular line
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Clean hands immediately before preparing to access a vascular line**
 
 <!-- job5-rationale -->
-WHO Moment 2 clean ya aseptic procedure se immediately pehle hand hygiene hai. Vascular line access mein microorganisms directly bloodstream tak pahunch sakte hain. Hand hygiene ke baad approved hub antisepsis aur no-touch technique follow karo.
+Before accessing a vascular line, hand hygiene is required to reduce microorganisms on the nurse's hands and protect the key parts of the system. Follow the specified connector disinfection and aseptic technique even if gloves are indicated.
 
 **Option-by-option reasoning**
 
-- **A:** Shift ke end mein cleaning earlier aseptic tasks protect nahi karti.
-- **B:** Contaminated dressing ke baad cleaning important hai, lekin next aseptic task se pehle bhi indicated hygiene zaroori hai.
-- **C:** Previous patient's gloves organisms carry kar sakti hain.
-- **D:** Line access se immediately pehle cleaning Moment 2 ko represent karti hai.
+- **A:** End-of-shift cleaning does not protect an immediate aseptic task.
+- **B:** Cleaning after contamination does not justify skipping indicated hand hygiene before another aseptic procedure.
+- **C:** Reusing gloves from another patient risks cross-transmission.
+- **D:** Cleaning hands immediately before vascular access meets this moment of hand hygiene.
 
-**Exam clue:** Moment 2 protects patient before an aseptic task.
+**Exam clue:** Clean hands before aseptic tasks, even when gloves will be used.
 
 [Clinical reference](https://www.who.int/publications/m/item/five-moments-for-hand-hygiene)
 <!-- /job5-rationale -->
 
 <!-- job4-metadata -->
-**Exam evidence:** [NCL Staff Nurse, November 2020](https://testbook.com/question-answer/for-infection-prevention-what-will-you-do--619d0a28c25138d98f6ce69e) — retrieved third-party report on hand hygiene around patient care; related tested concept only, not an exact match or authenticated official key.
+**Exam evidence:** NCL Staff Nurse, November 2020 — retrieved third-party report on hand hygiene around patient care; related tested concept only, not an exact match or authenticated official key.
 
 **▶️ [YouTube MCQ practice — hand hygiene, Health Notes & Mcqs](https://www.youtube.com/watch?v=cbSEgg0HdkU)** · Published description explicitly lists this topic in a 20-MCQ session. Exact question, transcript and playback pending. Supplementary practice, not Indian exam provenance.
 
@@ -811,21 +811,21 @@ WHO Moment 2 clean ya aseptic procedure se immediately pehle hand hygiene hai. V
 - **C.** Keep the surface wet for the required time according to product instructions
 - **D.** Wipe the product dry immediately regardless of directions
 
-<details><summary>Answer aur explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Keep the surface wet for the required time according to product instructions**
 
 <!-- job5-rationale -->
-Disinfectant ko organisms par effective action ke liye manufacturer-specified concentration aur wet contact time chahiye. Soil pehle remove karo as instructed aur surface required duration tak wet rakho. PPE, ventilation aur material compatibility check karo.
+Disinfectants require a validated concentration and contact time to achieve their stated microbial activity. Keep the surface sufficiently wet for the required interval using the product instructions, compatible application method and necessary precautions.
 
 **Option-by-option reasoning**
 
-- **A:** Arbitrary dilution se active concentration insufficient ho sakti hai.
-- **B:** Unapproved mixing se toxic reaction ya product inactivation ho sakti hai.
-- **C:** Required wet contact time complete karna disinfection effectiveness support karta hai.
-- **D:** Immediate wiping se disinfectant ko required action time nahi milta.
+- **A:** Unapproved dilution can reduce disinfectant effectiveness.
+- **B:** Mixing chemicals may create dangerous reactions and unvalidated activity.
+- **C:** Maintaining required wet contact permits the intended antimicrobial effect.
+- **D:** Wiping dry too soon can prevent adequate exposure.
 
-**Exam clue:** Contact time means surface remains wet for specified duration.
+**Exam clue:** Follow the labeled concentration and wet contact time.
 
 [Clinical reference](https://www.cdc.gov/infection-control/hcp/core-practices/index.html)
 <!-- /job5-rationale -->

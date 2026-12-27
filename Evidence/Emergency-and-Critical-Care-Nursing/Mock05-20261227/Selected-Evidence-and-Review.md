@@ -1,0 +1,20 @@
+# Emergency & Critical Care Nursing Mock 05 — selection and review record (non-scoring)
+
+Claim 8118573396. Independently authored, original chapter-only nursing mock. It is not an authenticated official AIIMS past paper and does not claim a verified question appearance. Six original candidate snapshots remain unchanged, stored outside active scoring banks.
+
+## Exam-pattern and topic research (internal, text-only)
+
+- Nursing Wallah by PW: Aarogyam Infinity MCQ Part 38, video ID ymdUmaON3jk; the public description identifies shock management, ARDS ventilation and clinical prioritization. NORCET 10 Mains emergency/disaster MCQ countdown video ID uQlTx__1LIk also describes emergency assessment and CPR.
+- NPrep: MSN for NORCET 10 Mains, Pooja Ma'am, video ID zPX2ytmeTWE; the public description identifies shock, emergency and critical care, and concept-based question practice.
+- Utkarsh Nursing Classes: Emergency/ICU/OT Skill Based MCQs Special Class, Raju Sir, video ID 0fI9-MJjI-s; public indexed metadata describes practical clinical scenarios.
+- Adda247 Nursing: Pari Ma'am, Shock & Its Types nursing one-shot, video ID ClHDMG5u9vY; public description lists shock classification, interventions and hemodynamic monitoring.
+- RJ Career Point Nursing (Vijay Sir): NORCET 7 Suctioning & ETT Special MCQ, video ID AurHZ_fkRDk, 9 September 2024; public title and indexed metadata identify airway-focused clinical preparation.
+
+Provider descriptions were studied for broad topic/style calibration only; no transcript, timestamp-specific recall, verbatim stem, official-paper assertion or competitor hyperlink is included. Core clinical answer support is independent: ACS 2025 chest-wall and GU injury; SCCM 2024 family centered care and 2026 adult ARDS neuromuscular blockade; RCUK 2025 resuscitation and recovery; NICE NG253 adult suspected sepsis through NCBI official publication; ESICM 2025 fluid de-escalation and conservation; FDA labeling via DailyMed; CDC CO guidance; ELSO adult ECMO mobilization, neuromonitoring and training; AARC adult tracheostomy guidance.
+
+## Selection and validation
+
+- Exact main board b08501843d7a78482468c20ac291c4f068baa093: 43,431 parsed raw rows, including historical and evidence records. Main advanced to 93e1bd1f906bfd4945c9e5fe80874f12bcf29478 with +128 scoreable (Neuro04 and B61/62); these exact banks were included in the concurrent 453-row peer screen. Peer scope includes 205 Full Mains007 original and replacement provisional records, selected Neonatal04 120, Neurological04 120, and B61/62 8. Peer B63 no publication scope; no alternate publication. No exact normalized selected match across reviewed data; nearest stem+answer and within-bank objectives manually reviewed.
+- Original candidate positions adjusted or replaced: 4, 5, 6, 14, 15, 17, 21, 22, 34, 36, 38, 48, 58, 60, 66, 67, 71, 72, 74, 76, 77, 80, 85, 104, 106, 108, 114, 120. Included a conservative exclusion of the cumulative 1 L inadequate sepsis response/senior advice objective already present in Mains007. Original candidate snapshots are evidence-only and remain identical; selected bank has independent question order and balanced keys.
+- Canonical quiz parser: 120/120 scoreable, no rejections, signature b8bfefde-120; difficulty 48 Easy / 48 Medium / 24 Difficult, 30 of each answer position A/B/C/D; all 480 option rationales in plain English; 120 distinct topic objectives, clinical references official or authoritative. No legacy or existing score identity, held items, GK/aptitude, learner history, other concurrent chapter or UI paths changed.
+- Candidate branch content/emergency-critical-care-mock05-20261227-candidates exact head 5ba2478f386ef3fe0df1530e66a49553fb1d5322. Immutable original candidate Git blobs: 7a9ff5d0a74e37ca39d86fcdeb88e67a4a3365ea, 0e4ce43c91b95849f74fd7060fe7ef86acb55d07, 7b7c75c4a9ccb09360efaf40904e5d0090569874, c9a466f0a421cb5c83c49ebdb5c8461340b5bb89, 97d4611486f9e11ddd9689a2c336b51c384c0f54, de658e7885a4e7ba8ed359c2bd226d35ed36ea6e.
