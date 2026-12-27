@@ -14,7 +14,8 @@
  function updateRing(ring,time,ms,p){
   const left=Math.max(0,ms),fraction=Math.min(1,left/(p.sectionMinutes*60000));ring.style.setProperty('--remaining',String(fraction*100)+'%');ring.dataset.urgent=String(left<=5*60000);time.textContent=clock(left)
  }
- function view(target){document.querySelector('main h1').textContent=target===exam?'NORCET timed mock':target===results?'Mock test result':'NORCET mock test series';catalog.hidden=target!==catalog;exam.hidden=target!==exam;results.hidden=target!==results;document.querySelector('main').dataset.screen=target.id;target.tabIndex=-1;target.focus({preventScroll:true});window.scrollTo(0,0)}
+ function seriesLabel(){return series?.records?.length&&series.records.every(r=>String(r.profile).startsWith('norcet-'))?'NORCET':'Exam practice'}
+ function view(target){const name=seriesLabel();document.querySelector('main h1').textContent=target===exam?name+' timed mock':target===results?'Mock test result':name==='NORCET'?'NORCET mock test series':'Full mock test series';catalog.hidden=target!==catalog;exam.hidden=target!==exam;results.hidden=target!==results;document.querySelector('main').dataset.screen=target.id;target.tabIndex=-1;target.focus({preventScroll:true});window.scrollTo(0,0)}
  function setTheme(dark){document.documentElement.dataset.theme=dark?'dark':'light';byId('theme').textContent=dark?'Light mode':'Dark mode'}
  try{setTheme(localStorage.getItem('nursing-theme')==='dark')}catch{setTheme(false)}
  byId('theme').onclick=()=>{const dark=document.documentElement.dataset.theme!=='dark';setTheme(dark);try{localStorage.setItem('nursing-theme',dark?'dark':'light')}catch{}};
@@ -55,22 +56,24 @@
  function format(r){const p=series.profiles[r.profile];return p.questions+' questions · '+p.minutes+' min · '+p.sections+' locked sections'}
  function drawCatalog(){
   if(timer)clearInterval(timer);timer=null;visit=null;say('');catalog.replaceChildren();view(catalog);
-  const list=series.records;if(!list.length){catalog.append(node('p','No full-syllabus mock papers have been released yet. All papers are reviewed before becoming available.','card'));return}
-  const mains=list.filter(r=>r.profile==='norcet-mains-practice'&&r.scoreable===160);
+  const list=series.records;byId('exam-context').textContent=seriesLabel()==='NORCET'?'NORCET · Nursing':'Exam practice';document.title=(seriesLabel()==='NORCET'?'NORCET mock test series':'Full mock test series')+' · SarkariPe';if(!list.length){catalog.append(node('p','No full-syllabus mock papers have been released yet. All papers are reviewed before becoming available.','card'));return}
+  const mains=list.filter(r=>r.profile==='norcet-mains-practice'&&r.scoreable===160),allMains=mains.length===list.length;
   const ready=node('section',undefined,'series-overview');ready.setAttribute('aria-label','Exam format');
-  const profileTitle=node('div',undefined,'overview-heading');profileTitle.append(node('span','EXAM SIMULATOR','eyebrow'),node('h2','NORCET Mains'),node('p','Nursing-only full exams · '+mains.length+' available','muted'));ready.append(profileTitle);
+  const profileTitle=node('div',undefined,'overview-heading');profileTitle.append(node('span','PRACTICE EXAM','eyebrow'),node('h2',mains.length?'NORCET Mains · Stage II':'Full exam practice'),node('p',mains.length?'Nursing-only · '+mains.length+' full tests':list.length+' available tests','muted'));ready.append(profileTitle);
   const metrics=node('div',undefined,'overview-metrics');
   const p=mains.length?series.profiles[mains[0].profile]:null;
-  if(p){for(const [value,label] of [[String(p.questions),'Questions'],[String(p.minutes)+' min','Duration'],[String(p.sections)+' × '+p.sectionQuestions,'Locked sections'],['−⅓','Wrong answer']]){const metric=node('div',undefined,'overview-metric');metric.append(node('strong',value),node('span',label));metrics.append(metric)}}
+  if(p){for(const [value,label] of [[String(p.questions),'Questions'],[String(p.minutes)+' min','Exam duration'],[String(p.sections)+' × '+p.sectionQuestions,'Locked sections'],[Math.abs(p.penalty-1/3)<1e-9?'−⅓':String(-Math.abs(p.penalty)),'Wrong answer']]){const metric=node('div',undefined,'overview-metric');metric.append(node('strong',value),node('span',label));metrics.append(metric)}}
   ready.append(metrics);
-  const rules=node('details',undefined,'series-rules');rules.append(node('summary','Exam rules'),node('p','Each section locks when its time runs out. Saving or leaving does not pause the timer. +1 correct, −⅓ incorrect, 0 unanswered.','muted'));ready.append(rules);catalog.append(ready);
+  const rules=node('details',undefined,'series-rules');rules.append(node('summary','Exam rules'),node('p',(p?'Each '+p.sectionMinutes+'-minute section locks when time runs out. ':'Each section locks when time runs out. ')+'Saving or leaving does not pause the timer. +1 correct, '+(p&&Math.abs(p.penalty-1/3)<1e-9?'−⅓':'negative marking as shown on the test')+' incorrect, 0 unanswered.','muted'));
+  if(p){const source=node('a','AIIMS NORCET-11 exam pattern (official notice)','official-pattern');source.href='https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf#page=11';source.target='_blank';source.rel='noopener noreferrer';rules.append(source)}
+  ready.append(rules);catalog.append(ready);
   const head=node('div',undefined,'catalog-heading');head.append(node('h2','Full mock tests'),node('span',list.length+' available','count-chip'));catalog.append(head);
   const grid=node('div',undefined,'cards');catalog.append(grid);
   for(const r of list){
    const card=node('article',undefined,'card'),p=series.profiles[r.profile];card.dataset.paper=r.path;
    const hist=getHistory(r),saved=get(liveKey(r),null),active=validState(saved,r)&&!saved.finishedAt,stillRunning=active&&remaining(saved,p)>0;
-   const cardHead=node('div',undefined,'card-heading'),tag=node('span',p.general?'Staff nurse':'Mains','paper-tag'),state=node('span',stillRunning?'In progress':active?'Time expired':hist.length?'Completed':'Not started',stillRunning?'card-state running':'card-state');cardHead.append(tag,state);
-   card.append(cardHead,node('h3',r.title),node('p',format(r),'card-meta'));
+   const cardHead=node('div',undefined,'card-heading'),state=node('span',stillRunning?'In progress':active?'Time expired':hist.length?'Completed':'Not started',stillRunning?'card-state running':'card-state');cardHead.append(node('h3',r.title),state);
+   card.append(cardHead);if(!allMains)card.append(node('p',format(r),'card-meta'));
    if(p.general)card.append(node('p','80 nursing + 20 general knowledge/aptitude','muted'));
    const buttons=node('div',undefined,'buttons');
    const start=btn('Start new test',()=>open(r,'new'),active?'':'primary');
@@ -119,7 +122,7 @@
   const s=sectionAt(attempt,profile);if(!s){finish();return}shownSection=s.index;
   if(current<s.first||current>s.last)current=s.first;
   startVisit(s);exam.replaceChildren();const header=node('div',undefined,'exam-header'),section=node('strong','Section '+(s.index+1)+' of '+profile.sections);
-  const clocks=node('div',undefined,'clock-group'),ring=node('div',undefined,'countdown-ring'),face=node('div',undefined,'countdown-face'),st=node('span',undefined,'timer'),tt=node('span',clock(remaining(attempt,profile)),'timer');ring.id='section-ring';ring.setAttribute('role','timer');ring.setAttribute('aria-label','Section time remaining');st.id='section-clock';tt.id='total-clock';face.append(st,node('span','SECTION','clock-caption'));ring.append(face);updateRing(ring,st,s.deadline-elapsed(attempt),profile);const total=node('div',undefined,'total-countdown');total.append(node('span','Total remaining','clock-caption'),tt);clocks.append(ring,total);
+  const clocks=node('div',undefined,'clock-group'),ring=node('div',undefined,'countdown-ring'),face=node('div',undefined,'countdown-face'),st=node('span',undefined,'timer'),tt=node('span',clock(remaining(attempt,profile)),'timer');ring.id='section-ring';ring.setAttribute('role','timer');ring.setAttribute('aria-label','Section time remaining');st.id='section-clock';tt.id='total-clock';face.append(st,node('span','Section time','clock-caption'));ring.append(face);updateRing(ring,st,s.deadline-elapsed(attempt),profile);const total=node('div',undefined,'total-countdown');total.setAttribute('role','timer');total.setAttribute('aria-label','Total exam time remaining');total.append(node('span','Total exam time','clock-caption'),tt);clocks.append(ring,total);
   const leave=node('div',undefined,'save-leave');const save=btn('Save and leave',()=>{if(!sync())return;endVisit(elapsed(attempt),true);updateAttempt();drawCatalog()});save.setAttribute('aria-describedby','leave-note');const note=node('small','Timer keeps running. Sections still lock.','muted');note.id='leave-note';leave.append(save,note);header.append(section,clocks,leave);exam.append(header);
   const q=bank[current],box=node('article',undefined,'question');box.append(node('p','Question '+(current+1)+' of '+profile.questions,'muted'),node('h3',q.stem));const choices=node('fieldset',undefined,'choices');choices.append(node('legend','Select one answer'));
   for(let i=0;i<4;i++){const lab=node('label',undefined,'choice'),input=node('input');input.type='radio';input.name='answer';input.value=labels[i];input.checked=attempt.answers[q.id]===labels[i];input.onchange=()=>edit(q=>attempt.answers[q.id]=input.value);lab.append(input,node('span',labels[i]+'. '+q.options[i]));choices.append(lab)}box.append(choices);
