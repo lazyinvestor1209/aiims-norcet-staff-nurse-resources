@@ -1,0 +1,82 @@
+[
+  {
+    "id": "NM09-053",
+    "d": "M",
+    "chapter": "Child-Health-Nursing",
+    "topic": "RBSK limited joint mobility and prayer sign",
+    "stem": "During a follow-up visit, a child with longstanding type 1 diabetes cannot fully oppose the fingers when asked to place both hands together as if praying. Which complication does India's 2026 RBSK diabetes guidance associate with this finding?",
+    "opts": [
+      "Limited joint mobility from stiffening of soft tissues",
+      "Acute hypoglycemia caused by overactivity",
+      "A normal finding that excludes chronic complications",
+      "An immediate sign of retinal hemorrhage"
+    ],
+    "rationales": [
+      "The prayer sign can identify restricted joint movement related to changes in collagen and soft tissues in long-standing diabetes. It should prompt appropriate assessment for chronic complications.",
+      "A low blood glucose episode has symptoms such as sweating, shakiness or altered awareness, not a characteristic persistent finger contracture.",
+      "A positive prayer sign should not be dismissed as a normal indicator of absence of complications.",
+      "Retinal hemorrhage is assessed through eye examination and is not directly established by this hand maneuver."
+    ],
+    "src": "https://nhm.gov.in/images/pdf/programmes/RBSK/Guidance-Document-on-Diabetes-Mellitus-in-Children-2026_English.pdf#page=69"
+  },
+  {
+    "id": "NM09-057",
+    "d": "M",
+    "chapter": "Neurological-System",
+    "topic": "Stroke return-to-work task demands",
+    "stem": "A stroke survivor wants to resume office work. Walking is now satisfactory, but the person becomes confused while responding to messages and simultaneous telephone calls. What should the rehabilitation team assess before planning return to work?",
+    "opts": [
+      "Cognitive, communication and psychological demands of the actual job as well as physical demands",
+      "Only ability to walk a fixed distance",
+      "Only the employee's age and previous salary",
+      "Only the number of hours worked before the stroke"
+    ],
+    "rationales": [
+      "NICE recommends reviewing the demands of the actual job, including attention, multitasking, communication and psychological ability, in addition to physical function. This allows individualized adaptation and staged return.",
+      "Walking ability is not enough to assess readiness for complex office tasks.",
+      "Age and pay do not determine the person's neurological capacity or workplace needs.",
+      "Previous hours alone do not identify barriers such as fatigue or attention difficulty."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng236/resources/stroke-rehabilitation-in-adults-pdf-66143899492549#page=36"
+  },
+  {
+    "id": "NM09-058",
+    "d": "D",
+    "chapter": "Renal-and-Urinary-System",
+    "topic": "Cystatin C estimation steroid confounding",
+    "stem": "A patient receiving high-dose exogenous steroids also has kidney disease. The care team notices discordance between filtration estimates based on creatinine and cystatin C. Which factor should the nurse recognize while arranging clinical review?",
+    "opts": [
+      "Steroid exposure can be a source of error even in a combined creatinine-cystatin C GFR estimate",
+      "Steroid exposure makes cystatin C entirely independent of nonrenal effects",
+      "Discordance proves that one laboratory report must be fabricated",
+      "A filtration estimate cannot be affected by severe inflammatory or catabolic states"
+    ],
+    "rationales": [
+      "KDIGO lists exogenous steroid use among clinical factors that may affect accuracy of the combined estimate. Discordant results deserve contextual interpretation and appropriate further assessment.",
+      "Cystatin C is not free from non-filtration influences; steroid exposure is specifically listed as a potential source of error.",
+      "Biological and analytical variation can explain discrepancies without implying deliberate error.",
+      "Marked inflammation and catabolism are also recognized sources of estimation uncertainty."
+    ],
+    "src": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2024-CKD-Guideline.pdf#page=36"
+  },
+  {
+    "id": "NM09-060",
+    "d": "M",
+    "chapter": "Oncology-and-Palliative-Care",
+    "topic": "Tirabrutinib severe skin toxicity safety",
+    "stem": "An adult receiving tirabrutinib for primary central nervous system lymphoma develops specialist-confirmed Stevens-Johnson syndrome. What medication plan is specified in the December 2026 U.S. prescribing information?",
+    "opts": [
+      "Discontinue tirabrutinib for confirmed Stevens-Johnson syndrome",
+      "Continue at the same dose until a second episode occurs",
+      "Restart the full dose as soon as skin discomfort decreases",
+      "Treat the rash only with a cosmetic moisturizer while continuing medication"
+    ],
+    "rationales": [
+      "Stevens-Johnson syndrome is a severe potentially life-threatening cutaneous adverse reaction. The label requires discontinuation, and urgent supportive clinical treatment is needed.",
+      "A repeat event is not necessary before discontinuation; the first occurrence is sufficient.",
+      "The label distinguishes this severe reaction from other toxicities that may allow treatment interruption and later restart.",
+      "Supportive treatment alone does not justify ongoing exposure to the suspected drug when the reaction is confirmed."
+    ],
+    "src": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219758Orig1s000lbl.pdf#page=3"
+  }
+]

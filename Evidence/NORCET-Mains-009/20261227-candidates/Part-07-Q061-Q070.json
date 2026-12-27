@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM09-061",
+    "d": "M",
+    "chapter": "Child-Health-Nursing",
+    "topic": "Exercise muscle and insulin absorption",
+    "stem": "An adolescent with type 1 diabetes injects prescribed insulin near a muscle group that will immediately be used heavily during sports. Which factor should the nurse discuss when planning exercise with the diabetes team?",
+    "opts": [
+      "Insulin may be absorbed more rapidly from the exercising region and increase hypoglycemia risk",
+      "Exercise always prevents insulin absorption from that region",
+      "Heavy muscle activity makes glucose monitoring unnecessary",
+      "The injection site can never influence absorption during exercise"
+    ],
+    "rationales": [
+      "India's RBSK diabetes guidance notes that insulin given in a region used for exercise may be absorbed rapidly and contribute to hypoglycemia. The child needs individualized exercise, dosing and monitoring advice.",
+      "Exercise can increase local blood flow and may accelerate, not prevent, insulin absorption.",
+      "Physical activity can produce glucose changes, so appropriate monitoring remains important.",
+      "Different injection areas and activity patterns can affect absorption and should be considered."
+    ],
+    "src": "https://nhm.gov.in/images/pdf/programmes/RBSK/Guidance-Document-on-Diabetes-Mellitus-in-Children-2026_English.pdf#page=69"
+  },
+  {
+    "id": "NM09-062",
+    "d": "E",
+    "chapter": "Nursing-Foundations",
+    "topic": "Cotton glove liners for irritated staff hands",
+    "stem": "A nurse experiences hand irritation during work and asks about an adjunct to maintain skin health while following required glove and hand hygiene practices. What option is described by CDC?",
+    "opts": [
+      "Cotton glove liners with appropriate laundering and disposal guidance",
+      "Wearing the same disposable glove throughout an entire shift",
+      "Using hot water repeatedly to dry and disinfect the skin",
+      "Replacing indicated protective gloves with a cloth liner alone"
+    ],
+    "rationales": [
+      "CDC includes cotton glove liners as an option for healthcare personnel with irritation. Their use requires suitable laundering or disposal and does not replace protective glove requirements.",
+      "Reusing gloves across care tasks can spread pathogens.",
+      "Very hot water can worsen skin dryness and irritation.",
+      "A cloth liner is not an adequate protective barrier for a clinical exposure."
+    ],
+    "src": "https://www.cdc.gov/clean-hands/hcp/clinical-safety/"
+  },
+  {
+    "id": "NM09-063",
+    "d": "D",
+    "chapter": "Neonatal-Nursing",
+    "topic": "NICU blanket glove policy evidence uncertainty",
+    "stem": "A NICU quality team proposes mandatory nonsterile gloves after hand hygiene before every infant contact, specifically claiming this has definitively reduced central line-associated bloodstream infection compared with hand hygiene alone. How should the nurse evaluate that claim using CDC guidance?",
+    "opts": [
+      "This specific blanket-glove strategy remains an unresolved evidence question; continue indicated hand hygiene and precautions",
+      "Definitive evidence requires universal gloves for every contact in all NICUs",
+      "The unresolved evidence means hand hygiene should be abandoned",
+      "The guideline proves glove use is harmful in every neonatal patient"
+    ],
+    "rationales": [
+      "CDC does not make a recommendation for this exact comparison because available evidence was insufficient to resolve it. Required standard and transmission-based precautions, including hand hygiene, remain applicable.",
+      "A definitive universal requirement for this specific CLABSI strategy is not supported by the cited guidance.",
+      "Hand hygiene is a core safety measure despite uncertainty about additional universal gloves.",
+      "The absence of a recommendation does not prove universal harm."
+    ],
+    "src": "https://www.cdc.gov/infection-control/hcp/nicu-clabsi/recommendations.html"
+  },
+  {
+    "id": "NM09-064",
+    "d": "M",
+    "chapter": "Eye-and-ENT-Nursing",
+    "topic": "Early cataract examination in pediatric type 1 diabetes",
+    "stem": "A newly diagnosed child with type 1 diabetes has no reported visual symptoms. Which eye-related assessment is highlighted for completion soon after diagnosis in India's 2026 RBSK diabetes guidance?",
+    "opts": [
+      "Clinical eye examination for cataract",
+      "Routine cataract surgery without examination",
+      "Immediate retinal laser therapy for all children",
+      "Permanent avoidance of all visual assessments until adulthood"
+    ],
+    "rationales": [
+      "The guidance identifies clinical cataract assessment soon after diagnosis. Early evaluation can identify relevant lens changes even when a child does not report symptoms.",
+      "Surgery depends on diagnosis, severity and specialist assessment; it is not routine for all children.",
+      "Retinal laser is a condition-specific intervention, not a universal preventive treatment.",
+      "Waiting until adulthood could delay detection of treatable eye problems."
+    ],
+    "src": "https://nhm.gov.in/images/pdf/programmes/RBSK/Guidance-Document-on-Diabetes-Mellitus-in-Children-2026_English.pdf#page=69"
+  },
+  {
+    "id": "NM09-065",
+    "d": "E",
+    "chapter": "Emergency-and-Critical-Care-Nursing",
+    "topic": "Transport ventilator trial before departure",
+    "stem": "An intubated adult is being prepared for interfacility transfer. A separate transport ventilator will be used during the journey. What check is specified in WHO's transfer checklist?",
+    "opts": [
+      "Trial the patient on the transport ventilator and optimize settings before departure",
+      "Switch to the transport ventilator for the first time after arrival",
+      "Use the transfer device without checking delivered ventilation",
+      "Turn off monitoring until the ambulance reaches the hospital"
+    ],
+    "rationales": [
+      "Testing the transport setup before departure helps verify that it supports the patient adequately, allowing clinical assessment and adjustments before leaving the facility.",
+      "Discovery of a setup problem during travel could be difficult to manage.",
+      "A new ventilator setup must be checked rather than assumed to provide equivalent support.",
+      "Monitoring during transfer is required to detect deterioration promptly."
+    ],
+    "src": "https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/prehospital/interfacility-transfer-checklist.pdf#page=1"
+  },
+  {
+    "id": "NM09-066",
+    "d": "M",
+    "chapter": "Gynecological-and-Reproductive-Nursing",
+    "topic": "ICMR heavy menstrual bleeding age referral",
+    "stem": "A 44-year-old woman presents to a primary health centre with heavy menstrual bleeding. Initial examination shows no obvious pelvic abnormality. Under ICMR's December 2025 primary-level workflow, what is the age-related management direction?",
+    "opts": [
+      "Refer to a higher centre for further assessment",
+      "Treat indefinitely without assessing for an underlying condition",
+      "Refer only after the woman turns 60",
+      "Avoid any referral because initial examination is normal"
+    ],
+    "rationales": [
+      "The primary-level workflow directs referral for women older than 40 years with heavy menstrual bleeding. A normal initial examination does not exclude causes that require further assessment.",
+      "Continued treatment without appropriate evaluation could miss important underlying pathology.",
+      "The specified referral threshold is over 40, not 60.",
+      "The algorithm separates this age group from younger patients even when examination findings are normal."
+    ],
+    "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updatedheavymenstrualbleeding.pdf#page=1"
+  },
+  {
+    "id": "NM09-067",
+    "d": "M",
+    "chapter": "Pharmacology",
+    "topic": "Urine alkalinizer and nitrofurantoin",
+    "stem": "An adult takes prescribed nitrofurantoin for uncomplicated cystitis and asks whether to add a citrate-based urine alkalinizer for symptom relief. According to ICMR's July 2026 UTI workflow, what should the nurse advise?",
+    "opts": [
+      "Avoid combining the urine alkalinizer with nitrofurantoin and seek clinician advice",
+      "Add the alkalinizer because raising urine pH always improves antibiotic action",
+      "Use the alkalinizer to replace the prescribed antibiotic",
+      "Double the nitrofurantoin dose whenever taking citrate"
+    ],
+    "rationales": [
+      "ICMR's workflow specifically advises avoiding urine alkalinizers in patients on nitrofurantoin. Medication compatibility and symptoms should be reviewed with the prescriber.",
+      "Changes in urinary pH do not uniformly improve antibiotic effectiveness; the workflow cautions against this combination.",
+      "A symptom-relief product is not an antibiotic and cannot replace indicated treatment.",
+      "Dose changes require professional review and should not be made by the patient."
+    ],
+    "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807342_nephrology_all.pdf#page=9"
+  },
+  {
+    "id": "NM09-068",
+    "d": "D",
+    "chapter": "Respiratory-System",
+    "topic": "Long-term NIV specialist referral after COPD respiratory failure",
+    "stem": "An adult with COPD has been stabilized after an exacerbation requiring assisted ventilation. Chronic hypercapnia persists despite optimized treatment. Under NICE guidance, what longer-term care pathway is appropriate?",
+    "opts": [
+      "Refer to a specialist centre for consideration of long-term noninvasive ventilation",
+      "Prescribe permanent invasive ventilation solely because acute support was needed",
+      "Stop all respiratory follow-up after discharge",
+      "Increase long-term oxygen without considering the hypercapnia"
+    ],
+    "rationales": [
+      "NICE recommends specialist consideration of long-term NIV in adequately treated people with chronic hypercapnic respiratory failure and a history of assisted ventilation during exacerbation. Selection requires expert assessment.",
+      "Previous acute assistance does not automatically justify permanent invasive ventilation.",
+      "Persistent ventilatory impairment requires ongoing specialist follow-up.",
+      "Oxygen alone does not correct every ventilation problem; inappropriate changes can worsen hypercapnia."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng115/chapter/Recommendations"
+  },
+  {
+    "id": "NM09-069",
+    "d": "E",
+    "chapter": "Nursing-Foundations",
+    "topic": "Emergency resuscitation staff identity visibility",
+    "stem": "At the beginning of a shift in a designated emergency resuscitation area, staff names and roles have changed. Which organizational check is included in the WHO area-designation tool?",
+    "opts": [
+      "Make the current resuscitation team identities visible at a central location",
+      "Keep the list known only to the shift manager",
+      "Require patients to find the correct responder themselves",
+      "Update the team list only after a resuscitation has failed"
+    ],
+    "rationales": [
+      "A visible record of the current doctors, nurses and other responders helps staff contact the appropriate people quickly during emergencies.",
+      "Restricting this information unnecessarily can delay coordinated care.",
+      "Patients should not be responsible for assembling an emergency team.",
+      "Regular shift-start updates support preparedness before emergencies occur."
+    ],
+    "src": "https://www.who.int/docs/default-source/documents/emergency-care/resuscitation-area-designation-tool.pdf#page=2"
+  },
+  {
+    "id": "NM09-070",
+    "d": "M",
+    "chapter": "Community-Health-Nursing",
+    "topic": "RBSK cochlear implant coverage age revision",
+    "stem": "A five-year-old with qualifying hearing loss is being referred under India's RBSK 2.0. The programme officer checks the 2026 update to cochlear implant coverage. Up to what age does the guidance describe the revised eligible age limit?",
+    "opts": [
+      "Up to six years",
+      "Only up to six months",
+      "Only up to two years",
+      "Up to adulthood without further eligibility assessment"
+    ],
+    "rationales": [
+      "RBSK 2.0 describes a revised cochlear implant coverage eligibility age up to six years. Actual treatment also requires clinical assessment and programme criteria.",
+      "Six months is not the age limit identified for this coverage change.",
+      "Two years is lower than the revised maximum age in the guidance.",
+      "The coverage update does not establish unconditional cochlear implantation eligibility into adulthood."
+    ],
+    "src": "https://nhm.gov.in/images/pdf/programmes/RBSK/RBSK%202.0_Operational_Guidelines_2026_English.pdf#page=23"
+  }
+]

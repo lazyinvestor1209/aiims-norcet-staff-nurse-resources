@@ -1,0 +1,142 @@
+[
+  {
+    "id": "NM09-044",
+    "d": "D",
+    "chapter": "Emergency-and-Critical-Care-Nursing",
+    "topic": "Breathing circuit connector failure alert",
+    "stem": "A mechanically ventilated adult abruptly desaturates, and staff observe that a connector has separated from an affected Intersurgical Smoothbore breathing circuit. According to the December 2026 FDA early alert, what explains the immediate danger?",
+    "opts": [
+      "The detached connector can interrupt ventilation until support is re-established",
+      "The separation always increases delivered tidal volume",
+      "The connector has no role in delivery of respiratory gases",
+      "The event causes only a nuisance alarm without clinical risk"
+    ],
+    "rationales": [
+      "Separation interrupts the route that delivers respiratory gases, leading to compromised ventilation and potential desaturation. Prompt emergency restoration of ventilation with functioning equipment is required.",
+      "Circuit disconnection generally reduces effective delivery; it does not reliably increase delivered volume.",
+      "Connectors join components in the breathing circuit and are essential to its integrity.",
+      "The FDA alert describes a potentially high-risk device issue; a patient with desaturation requires immediate clinical action."
+    ],
+    "src": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-intersurgical-removes-22mm-smoothbore-breathing-systems"
+  },
+  {
+    "id": "NM09-052",
+    "d": "M",
+    "chapter": "Integumentary-System-and-Burns",
+    "topic": "Low air loss support surface microclimate",
+    "stem": "A ward is comparing pressure redistribution mattresses for a patient whose skin becomes very warm and moist. The team considers a surface described as low air loss. Which additional design objective is associated with this type of surface?",
+    "opts": [
+      "Airflow may help manage heat and humidity near the skin",
+      "It removes all need for repositioning regardless of clinical assessment",
+      "It deliberately raises skin humidity to prevent evaporation",
+      "It is designed only to secure the patient in one position"
+    ],
+    "rationales": [
+      "Low air loss construction uses air flow to assist pressure redistribution and may help control the skin microclimate, including heat and humidity. Selection should relate to assessed patient needs.",
+      "A support surface complements, rather than universally replaces, an individualized repositioning plan.",
+      "Excessive retained moisture can damage skin; deliberately raising humidity is not the stated purpose.",
+      "The objective is pressure redistribution and potential microclimate management, not immobilization."
+    ],
+    "src": "https://www.internationalguideline.com/surfaces"
+  },
+  {
+    "id": "NM09-053",
+    "d": "M",
+    "chapter": "Child-Health-Nursing",
+    "topic": "RBSK insulin cooling without refrigerator",
+    "stem": "A rural family caring for a child with type 1 diabetes has no refrigerator during a hot season. Which alternative is described in India's 2026 RBSK guidance, provided safe storage requirements are followed?",
+    "opts": [
+      "Use an appropriate double clay-pot cooling arrangement",
+      "Place insulin in direct sunlight to keep it sterile",
+      "Freeze the insulin in ice before each injection",
+      "Leave the vial unopened in a hot metal container"
+    ],
+    "rationales": [
+      "The Indian guidance describes evaporative cooling using nested clay pots with wet sand where refrigeration is unavailable. The health team should teach the method and verify product-specific temperature requirements.",
+      "Direct sunshine exposes insulin to heat and can damage it.",
+      "Insulin must not be frozen because freezing can damage the preparation.",
+      "A hot enclosed container can expose insulin to excessive temperatures."
+    ],
+    "src": "https://nhm.gov.in/images/pdf/programmes/RBSK/Guidance-Document-on-Diabetes-Mellitus-in-Children-2026_English.pdf#page=69"
+  },
+  {
+    "id": "NM09-055",
+    "d": "E",
+    "chapter": "Pharmacology",
+    "topic": "Gabapentin urine protein dipstick interference",
+    "stem": "A patient taking gabapentin with other antiepileptic medicines has a positive urine protein result with the specific Ames N-Multistix SG method. The clinical team notes the current U.S. drug label. Which drug-related possibility warrants confirmation?",
+    "opts": [
+      "A false positive protein result can occur with that dipstick method",
+      "The result proves irreversible nephrotic syndrome",
+      "The dipstick must always underestimate protein in this situation",
+      "Gabapentin directly prevents all renal filtration"
+    ],
+    "rationales": [
+      "The prescribing information describes false positive urinary protein readings with the named method when gabapentin is added to other antiepileptic therapy. A more specific test may help clarify the result.",
+      "An abnormal screening result alone does not establish irreversible disease.",
+      "The reported issue is an apparent positive result, rather than a universal underestimate.",
+      "Gabapentin does not directly stop glomerular filtration; kidney function is assessed clinically and with appropriate tests."
+    ],
+    "src": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=772d9e7a-3811-455a-99e6-f2a3d0769b9b"
+  },
+  {
+    "id": "NM09-057",
+    "d": "M",
+    "chapter": "Neurological-System",
+    "topic": "Stroke fatigue review timing",
+    "stem": "A stroke survivor reports fatigue during early rehabilitation. The nurse plans a structured reassessment even if the patient seems improved later. Which follow-up time point is identified in NICE stroke rehabilitation guidance for standardized fatigue assessment?",
+    "opts": [
+      "At the six-month stroke review as well as early rehabilitation",
+      "Only before discharge from acute care",
+      "Only once ten years after the stroke",
+      "Only when physical paralysis becomes complete"
+    ],
+    "rationales": [
+      "NICE recommends considering standardized fatigue assessment early in rehabilitation and at the six-month review. Persistent fatigue can affect participation and recovery despite other improvements.",
+      "Limiting assessment to acute discharge misses later difficulties.",
+      "A ten-year delay would not support timely rehabilitation management.",
+      "Fatigue can occur even with mild motor impairment and does not depend on complete paralysis."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng236/resources/stroke-rehabilitation-in-adults-pdf-66143899492549#page=54"
+  },
+  {
+    "id": "NM09-058",
+    "d": "D",
+    "chapter": "Renal-and-Urinary-System",
+    "topic": "Combined creatinine cystatin C estimate limitation",
+    "stem": "A patient with severe systemic inflammation and extremely low muscle mass requires a precise estimate of kidney filtration before a high-stakes medication decision. Both creatinine and cystatin C estimates may be biased. Under KDIGO 2024, what further assessment may be appropriate when greater accuracy will alter treatment?",
+    "opts": [
+      "Measure GFR with clearance of an exogenous filtration marker if available",
+      "Use serum creatinine alone because muscle mass cannot influence it",
+      "Always assume cystatin C is free from nonrenal confounding",
+      "Treat the estimated filtration value as exact regardless of the clinical context"
+    ],
+    "rationales": [
+      "KDIGO identifies clinical settings where even combined estimates may be inaccurate, including very low muscle mass or marked inflammation. Direct measured GFR using an external filtration marker may improve important decisions.",
+      "Reduced muscle mass can change creatinine generation, making creatinine-only estimates less reliable.",
+      "Cystatin C can also be affected by non-filtration factors and should not be interpreted as infallible.",
+      "Estimates have uncertainty, and the required accuracy depends on the potential consequences of a wrong decision."
+    ],
+    "src": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2024-CKD-Guideline.pdf#page=36"
+  },
+  {
+    "id": "NM09-060",
+    "d": "M",
+    "chapter": "Oncology-and-Palliative-Care",
+    "topic": "Noisy respiratory secretions medication review interval",
+    "stem": "A dying adult receives a clinician-prescribed medicine for distressing noisy respiratory secretions. Which review frequency is described by NICE to assess benefit and effects such as dry mouth or delirium?",
+    "opts": [
+      "Ideally every four hours and at least every twelve hours",
+      "Only after death has occurred",
+      "At a single appointment a month later",
+      "Only once the patient's family asks for another dose"
+    ],
+    "rationales": [
+      "The medication requires frequent clinical review for effectiveness and adverse effects. NICE identifies an ideal four-hour interval and a minimum of twelve-hourly monitoring.",
+      "Assessment after death cannot benefit the person during care.",
+      "A monthly visit is not appropriate for rapidly changing symptoms in the last days of life.",
+      "Review should be proactive, not dependent on family requests."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng31/resources/caring-for-adults-in-their-last-days-of-life-pdf-2903829270469#page=6"
+  }
+]
