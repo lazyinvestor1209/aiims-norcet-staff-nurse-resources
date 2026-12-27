@@ -29,7 +29,7 @@
 
 **Exam clue:** CAGE is historical; its four questions cover cut down, annoyance, guilt and eye-opener.
 
-**Source locator:** [NextNurse reported Q26 (CAGE questionnaire)](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse reported Q26 (CAGE questionnaire). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported letter-name recall; independent item asks behavior represented by that historical item, and explicitly limits clinical applicability.
 

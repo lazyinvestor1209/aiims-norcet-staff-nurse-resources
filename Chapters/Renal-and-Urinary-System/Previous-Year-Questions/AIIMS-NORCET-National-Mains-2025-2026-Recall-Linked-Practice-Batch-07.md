@@ -29,7 +29,7 @@
 
 **Exam clue:** Mild symptoms can occur after cystoscopy, but painful inability to void requires urgent assessment.
 
-**Source locator:** [NextNurse reported Q13 (cystoscopy)](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse reported Q13 (cystoscopy). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported pink urine topic; adaptation tests a different warning sign and discharge instruction.
 

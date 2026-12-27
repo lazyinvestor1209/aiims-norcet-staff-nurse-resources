@@ -29,7 +29,7 @@
 
 **Exam clue:** Distinguish body impairment from participation problems caused or worsened by inaccessible surroundings.
 
-**Source locator:** [NextNurse reported Q87 (WHO disability concepts)](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse reported Q87 (WHO disability concepts). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported impairment concept; adaptation separately explores participation restriction in the current ICF model.
 

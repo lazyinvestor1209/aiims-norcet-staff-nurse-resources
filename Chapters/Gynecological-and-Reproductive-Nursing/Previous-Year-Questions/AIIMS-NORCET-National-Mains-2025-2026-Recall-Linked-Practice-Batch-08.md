@@ -29,7 +29,7 @@
 
 **Exam clue:** Increasing pain or fever after HSG requires assessment, unlike mild transient cramps.
 
-**Source locator:** [NextNurse Q106 HSG timing](https://nextnurse.in/pyq/norcet/norcet-norcet-9-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse Q106 HSG timing. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported procedure timing; adaptation addresses post-procedure safety.
 

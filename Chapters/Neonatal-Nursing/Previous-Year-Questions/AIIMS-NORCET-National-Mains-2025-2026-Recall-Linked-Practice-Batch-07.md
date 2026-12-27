@@ -29,7 +29,7 @@
 
 **Exam clue:** Exchange-level hyperbilirubinemia is a hearing risk; auditory pathway assessment and follow-up matter.
 
-**Source locator:** [NextNurse reported Q126 (bilirubin-related hearing injury)](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse reported Q126 (bilirubin-related hearing injury). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported kernicterus association; adaptation tests appropriate hearing assessment rationale.
 

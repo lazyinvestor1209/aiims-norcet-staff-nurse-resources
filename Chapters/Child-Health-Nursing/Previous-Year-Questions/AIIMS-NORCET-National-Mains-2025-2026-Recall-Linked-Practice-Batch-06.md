@@ -29,7 +29,7 @@
 
 **Exam clue:** In classic Bryant traction, slight buttock lift is a countertraction check, not proof of healing.
 
-**Source locator:** [Adda247 PDF p7 Bryant traction topic](https://www.adda247.com/jobs/wp-content/uploads/sites/22/2026/09/30134947/Aiims-NORCET-11-MAINS-Memory-Based-Paper-30-Sept.-2026-exam.pdf). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** Adda247 PDF p7 Bryant traction topic. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported indication in young children; adaptation tests nursing assessment of a prescribed setup, not selection of traction.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** A screening tool flags a possible delay and does not establish a diagnosis by itself.
 
-**Source locator:** [Careers360 reported topic table #15 Denver II](https://medicine.careers360.com/articles/norcet-11-mains-question-paper-with-answers-2026). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** Careers360 reported topic table #15 Denver II. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Careers360 identifies Denver II as an exam topic; adaptation focuses on the limitations of screening rather than memorizing test name.
 

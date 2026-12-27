@@ -29,7 +29,7 @@
 
 **Exam clue:** Postterm appearance may include peeling skin, reduced fat and long nails; do not assume lethargy is normal.
 
-**Source locator:** [NextNurse Q106](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse Q106. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported Q106 covers 42-week infant appearance; independently worded item avoids treating neonatal lethargy as a normal sign.
 

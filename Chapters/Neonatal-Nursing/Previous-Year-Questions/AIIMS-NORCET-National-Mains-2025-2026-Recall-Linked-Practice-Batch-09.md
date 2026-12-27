@@ -29,7 +29,7 @@
 
 **Exam clue:** Maternal diabetes with vascular disease may be associated with growth restriction, not just macrosomia.
 
-**Source locator:** [NextNurse Q55 infant of diabetic mother](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
+**Source locator:** NextNurse Q55 infant of diabetic mother. Third-party reporting only. Adapted answer: D; no official AIIMS key verified.
 
 **Historical qualification:** Reported neonatal complication after long-standing diabetes; adaptation tests a specific growth mechanism.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** Recognize Green-Armytage forceps by their obstetric surgical role.
 
-**Source locator:** [NextNurse Q138 cesarean uterine edge clamp](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NextNurse Q138 cesarean uterine edge clamp. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported instrument-identification topic; adaptation reverses the association and avoids procedural instruction.
 

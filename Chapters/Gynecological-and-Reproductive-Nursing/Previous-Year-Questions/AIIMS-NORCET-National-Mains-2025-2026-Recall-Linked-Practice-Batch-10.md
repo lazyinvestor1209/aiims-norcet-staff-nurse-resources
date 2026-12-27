@@ -29,7 +29,7 @@
 
 **Exam clue:** Complete mole is typically diploid and androgenetic; partial mole is commonly triploid.
 
-**Source locator:** [NextNurse Q33 molar pregnancy](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
+**Source locator:** NextNurse Q33 molar pregnancy. Third-party reporting only. Adapted answer: A; no official AIIMS key verified.
 
 **Historical qualification:** Reported villous pathology; adaptation tests nuclear genetic origin.
 

@@ -29,7 +29,7 @@
 
 **Exam clue:** ASPEN guidance supports a single 1.2 micron size for PN formulations; verify institutional instructions.
 
-**Source locator:** [NextNurse reported Q70 (parenteral filter)](https://nextnurse.in/pyq/norcet/norcet-norcet-11-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse reported Q70 (parenteral filter). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported lipid-containing filter question; adaptation concerns standardization across both formulations rather than lipid-only recognition.
 

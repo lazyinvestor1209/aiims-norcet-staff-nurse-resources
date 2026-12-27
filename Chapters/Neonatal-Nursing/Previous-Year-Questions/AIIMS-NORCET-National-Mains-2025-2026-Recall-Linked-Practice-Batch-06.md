@@ -29,7 +29,7 @@
 
 **Exam clue:** Gastric decompression can reduce additional lung compression during CDH stabilization.
 
-**Source locator:** [NextNurse Q97 congenital diaphragmatic hernia stabilization](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q97 congenital diaphragmatic hernia stabilization. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported inappropriate management choice among initial CDH actions; adaptation focuses on the physiological benefit of prescribed drainage.
 

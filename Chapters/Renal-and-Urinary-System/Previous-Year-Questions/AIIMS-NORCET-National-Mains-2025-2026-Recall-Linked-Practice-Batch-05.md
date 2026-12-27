@@ -29,7 +29,7 @@
 
 **Exam clue:** PD may allow flexibility, but dietary restrictions remain individualized.
 
-**Source locator:** [NextNurse Q15](https://nextnurse.in/pyq/norcet/norcet-norcet-10-mains). Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
+**Source locator:** NextNurse Q15. Third-party reporting only. Adapted answer: C; no official AIIMS key verified.
 
 **Historical qualification:** Reported Q15 asks advantages of PD; adaptation focuses on the reason for dietary flexibility.
 
@@ -62,7 +62,7 @@
 
 **Exam clue:** Confirmed renal vasopressin resistance: avoid inappropriate water restriction; assess losses and sodium.
 
-**Source locator:** [NPrep direct item nephrogenic DI](https://nprep.in/question-answer/a-client-passes-3-5-liters-of-urine-a-day-plasma-osmolality-4kWiTZ4VW2tUPBBgnZYZX). Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
+**Source locator:** NPrep direct item nephrogenic DI. Third-party reporting only. Adapted answer: B; no official AIIMS key verified.
 
 **Historical qualification:** Reported NORCET11 item addresses dehydration and fluid replacement in nephrogenic DI. This scenario focuses on stable routine prevention, not acute resuscitation.
 
