@@ -31,6 +31,17 @@ class PackagingTest(unittest.TestCase):
                 self.assertEqual((site / name).read_bytes(), (output / name).read_bytes())
             self.assertTrue((output / "404.html").exists())
             self.assertTrue((output / "_headers").exists())
+            headers = (output / "_headers").read_text(encoding="utf-8")
+            self.assertTrue(headers.startswith("/*\n"))
+            self.assertIn("  X-Robots-Tag: noindex\n", headers)
+            public = ("", "about", "editorial", "privacy", "terms", "contact",
+                      "study-directory", "master-series", "robots.txt", "sitemap.xml")
+            for path in public:
+                self.assertIn("https://sarkaripe.pages.dev/" + path +
+                              "\n  ! X-Robots-Tag\n", headers)
+            self.assertEqual(headers.count("! X-Robots-Tag"), len(public))
+            self.assertNotIn("https://sarkaripe.pages.dev/*\n  ! X-Robots-Tag", headers)
+            self.assertIn("https://sarkaripe.pages.dev/source-cache/*\n  X-Robots-Tag: noindex", headers)
             self.assertTrue((output / "exams/ssc/src/app.js").exists())
             for name in ("quiz.test.cjs", "build-site-data.py", ".env"):
                 self.assertFalse((output / name).exists())
