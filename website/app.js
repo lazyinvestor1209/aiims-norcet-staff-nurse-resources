@@ -168,7 +168,7 @@ function compactMobileBank(content,p){
  const clean=t=>String(t||'').replace(/\s+/g,' ').trim();
  function register(href,label,type,note='',question=''){
   let url;try{url=new URL(href,location.href);if(!['https:','http:'].includes(url.protocol))return}catch{return}
-  const local=url.origin===location.origin;if(local&&(!url.searchParams.has('doc')||!safe(url.searchParams.get('doc'))))return;
+  const local=url.origin===location.origin,localSource=type==='Original study material'&&url.href===new URL('./source-cache/'+encodeRepoPath(p),location.href).href;if(local&&!localSource&&(!url.searchParams.has('doc')||!safe(url.searchParams.get('doc'))))return;
   const key=url.href,existing=records.get(key);if(existing){if(priority[type]<priority[existing.type]){existing.type=type;existing.label=label||existing.label}if(note)existing.notes.add(note);if(question)existing.questions.add(question);return}
   records.set(key,{url,label:label||url.hostname,type,notes:new Set(note?[note]:[]),questions:new Set(question?[question]:[])});
  }
@@ -187,6 +187,7 @@ function compactMobileBank(content,p){
   if(/norcet|hprca|staff nurse|exam (?:portal|information|advertisement)/i.test(d))return 'Exam information';
   return /\.pdf$/i.test(url.pathname)?'PDF / reference':'Textbook / reference';
  }
+ register('./source-cache/'+encodeRepoPath(p),'Study source (local copy)','Original study material');
  const structured=new Set(),movedNotes=[];
  // Consume only simple, explicitly labelled reference tables; retain all original notes and question-level evidence.
  for(const t of content.querySelectorAll(':scope > table')){
