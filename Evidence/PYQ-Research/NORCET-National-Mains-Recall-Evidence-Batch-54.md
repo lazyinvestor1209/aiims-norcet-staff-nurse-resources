@@ -1,0 +1,14 @@
+# National NORCET Mains recall-linked practice — Batch 54 evidence register
+
+Four original clinical learning applications linked to topics in a third-party report of NORCET7 Mains 2024. No official wording or key established. Reported locator text only, no competitor hyperlinks.
+
+- 1. Computer-assisted burn resuscitation decisions: reported Q86 (Fluid replacement following burns). [Official reference](https://pubmed.ncbi.nlm.nih.gov/38051821/). [Bank](../../Chapters/Integumentary-System-and-Burns/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2024-Recall-Linked-Practice-Batch-54.md).
+- 2. Adult artificial airway suction vacuum limit: reported Q89 (Suction pressure in an adult). [Official reference](https://www.aarc.org/wp-content/uploads/2022/10/cpg-artificial-airway-suctioning.pdf). [Bank](../../Chapters/Respiratory-System/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2024-Recall-Linked-Practice-Batch-54.md).
+- 3. Anti-GBM disease antibody remission before transplant: reported Q83 (Anti-GBM immune disease). [Official reference](https://kdigo.org/wp-content/uploads/2021/10/KDIGO-2021-Guideline-for-the-Management-of-Glomerular-Diseases.pdf). [Bank](../../Chapters/Immunology-Allergy-and-Rheumatology/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2024-Recall-Linked-Practice-Batch-54.md).
+- 4. Patiromer separation from oral medicines: reported Q88 (Hyperkalemia medication management). [Official reference](https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/205739s038lbl.pdf). [Bank](../../Chapters/Pharmacology/Previous-Year-Questions/AIIMS-NORCET-National-Mains-2024-Recall-Linked-Practice-Batch-54.md).
+
+## Provider research
+Searched Nursing Wallah PW, Utkarsh Nursing Classes, NPrep, Adda247 Nursing and Vijay Education for reported NORCET7 Mains and suctioning, vitamin A, burns and anti-GBM disease. No specific video segment or timestamp confirmed. Provider names retained as descriptive provenance only and no playback or historical paper authentication claimed. Clinical answers are supported by official professional guidelines or regulatory labeling.
+
+## Deduplication
+41,907 raw board entries including evidence screened. Burn computer decision support distinct from albumin use and pressure measurements. High-dose vitamin C candidate excluded because an equivalent board question exists. Adult suction pressure ceiling distinct from catheter selection, technique, duration and mucosal monitoring. Anti-GBM antibody duration before transplant distinct from antibody endpoint for plasma exchange or urgent intervention. Patiromer timing distinct from magnesium monitoring. Rejected postpartum vitamin A item because Nutrition03 Q041 covered it, and rejected suction catheter ratio due broadly overlapping selection question. Mains006 confirmed all final scopes clear; peer Nutrition03 screened. B50–53 unrelated.
