@@ -1,0 +1,287 @@
+{
+  "status": "Evidence-only replacement proposals, independent clinical/source verification required; no scoring authorization",
+  "sourceBoardCommit": "06024b5a3f09821c408798446bedbe7ce71895ca",
+  "sourceBoardArtifact": 18043373147,
+  "screenedActiveArchiveKeyedOccurrences": 40629,
+  "screenedHeldPeerWithinPaperRows": 3918,
+  "originalCheckpoint": "4cd9dd3ed56ae097fb4180238699e24bda1ae86f",
+  "ownerCheckpoint": "8393ffb7d95eb205dd5098b4622643925617ba90",
+  "sourceReview": "Final exact objective weighted retrieval against all 40,629 keyed active/archive occurrences and held/peer/current-paper scope. Manual top-three review and conservative alternative rejection. Final minor source/setting and option wording polish does not alter objectives; all candidate keys are first option pending whole-paper shuffle. Q37 supply-level wastage denominator differs service-delivery opened-vial wastage; Q41 distinct ASA3 AKI risk+ECG criterion; Q51 in-person senior plus critical care+consultant escalation after1h distinct initial advice at 1000 mL; Q58 cross-ward staffing distinct transport escort; Q72 normal-hearing amplification indication distinct ear testing and hearing aid follow-up; Q86 suspected local anaesthetic allergy blocking planned procedure distinct post-general anaesthesia event; Q144 cutaneous disease public health occupation exclusion distinct patient contact precautions and exposed-worker clearance; Q149 updated removal of ferritin blanket negative recommendation distinct ferritin interpretation and full blood count.",
+  "replacements": [
+    {
+      "candidate": "NM11-035",
+      "replacesTopic": "Choice of supervised falls prevention exercise delivery",
+      "reason": "Conservative replacement of reviewer-identified objective overlap; fresh primary-source supported distinct decision.",
+      "selected": {
+        "id": "NM11-035",
+        "d": "E",
+        "chapter": "Geriatric-Nursing",
+        "topic": "Falls assessment after inability to rise",
+        "stem": "An older adult living in the community had one fall in the past year and was unable to get up independently. They did not suffer a major injury. Under NICE falls guidance, which follow-up is appropriate?",
+        "opts": [
+          "Arrange a comprehensive falls assessment and management plan.",
+          "Offer a walking aid without investigating the fall.",
+          "Wait until a second fall occurs before assessing risk.",
+          "Assess only the injury, because the person did not fracture a bone."
+        ],
+        "rationales": [
+          "Being unable to get up without help meets a criterion for a comprehensive falls assessment even after a single fall. The assessment identifies modifiable risks and supports a suitable prevention plan.",
+          "A walking aid may be helpful after assessment, but giving one alone can miss causes such as balance problems, medicines and dizziness.",
+          "A second fall is not required when the person already meets a criterion for comprehensive assessment.",
+          "Falls can reveal significant risks without causing a fracture. Injury assessment does not replace fall risk assessment."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng249/resources/falls-assessment-and-prevention-in-older-people-and-in-people-50-and-over-at-higher-risk-pdf-66143964997573#page=6"
+      }
+    },
+    {
+      "candidate": "NM11-037",
+      "replacesTopic": "Hypertension medicine stock duration from programme consumption estimate",
+      "reason": "Conservative replacement of reviewer-identified objective overlap; fresh primary-source supported distinct decision.",
+      "selected": {
+        "id": "NM11-037",
+        "d": "D",
+        "chapter": "Community-Health-Nursing",
+        "topic": "Closed vial vaccine wastage rate",
+        "stem": "A district vaccine store started the reporting period with 12,000 unopened doses and received another 8,000. It issued 10,000 usable doses and lost 500 unopened doses through breakage. Using India's supply-chain vaccine wastage assessment formula, what is the closed-vial wastage percentage?",
+        "opts": [
+          "2.5%",
+          "5%",
+          "4.17%",
+          "10%"
+        ],
+        "rationales": [
+          "At district supply level, divide doses lost by the opening balance plus received doses, then multiply by 100. Thus 500 ÷ 20,000 × 100 = 2.5%.",
+          "Dividing 500 by doses issued gives 5%, but issued doses are not the denominator for this supply-chain measure.",
+          "Using 12,000 gives approximately 4.17%, but excludes the doses received during the period.",
+          "Using doses received or doses issued alone ignores the total available stock. The stated loss is 500 doses, not 2,000."
+        ],
+        "src": "https://www.unicef.org/india/media/6686/file/National%20Vaccine%20Wastage%20Assessment.pdf#page=14"
+      }
+    },
+    {
+      "candidate": "NM11-041",
+      "replacesTopic": "Duration-triggered surgical antibiotic prophylaxis repeat dose",
+      "reason": "Conservative replacement of reviewer-identified objective overlap; fresh primary-source supported distinct decision.",
+      "selected": {
+        "id": "NM11-041",
+        "d": "D",
+        "chapter": "Perioperative-Nursing",
+        "topic": "Risk-based testing before minor elective surgery",
+        "stem": "An adult assessed as ASA physical status 3 is scheduled for minor elective surgery. The clinician identifies a risk of acute kidney injury and cannot find an ECG result from the preceding 12 months. There are no other indications for a blood count or coagulation screen. Under NICE NG45, which preoperative test plan is appropriate for consideration?",
+        "opts": [
+          "Consider kidney function testing and an ECG; do not order a routine blood count or coagulation screen solely because surgery is planned.",
+          "Order a routine blood count and coagulation screen, but omit kidney function testing and ECG.",
+          "Order arterial blood gases routinely but disregard the kidney injury risk.",
+          "Do not consider any tests because every minor operation has identical testing requirements."
+        ],
+        "rationales": [
+          "NICE's minor-surgery table allows consideration of kidney function testing in ASA 3 or 4 patients at risk of acute kidney injury and ECG when no result is available from the past year. Blood count and coagulation tests are not routinely required for minor surgery without additional clinical indications.",
+          "Routine blood count and coagulation tests are not the indicated tests in this scenario, while the individual renal risk and absence of a recent ECG matter.",
+          "Arterial blood gases are not a routine test solely for minor surgery. Ignoring renal risk would miss a relevant assessment need.",
+          "Test selection is individualized by health status, procedure and clinical indication. The minor nature of the operation does not remove all reasons to investigate."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng45/resources/routine-preoperative-tests-for-elective-surgery-pdf-1837454508997#page=11"
+      }
+    },
+    {
+      "candidate": "NM11-048",
+      "replacesTopic": "Cognitive impairment in choosing postoperative PCA versus epidural",
+      "reason": "Conservative replacement of reviewer-identified objective overlap; fresh primary-source supported distinct decision.",
+      "selected": {
+        "id": "NM11-048",
+        "d": "M",
+        "chapter": "Perioperative-Nursing",
+        "topic": "Preoperative risk score as clinical assessment adjunct",
+        "stem": "A validated surgical risk score suggests relatively low risk, but the surgical team identifies complex comorbidities not adequately represented by the score. How should the nurse support preoperative decision-making?",
+        "opts": [
+          "Use the score alongside clinical assessment and discuss individual risks and options with the patient.",
+          "Treat the calculated score as more reliable than any clinical concerns.",
+          "Discard all risk scores and estimate risk informally.",
+          "Make the decision on behalf of the patient to avoid anxiety."
+        ],
+        "rationales": [
+          "A validated score helps structure risk assessment, but it is not perfectly accurate. Clinical assessment and a discussion of personal risks and options support an informed shared decision.",
+          "A score cannot replace judgement about important conditions that are not captured by it.",
+          "A validated risk tool is useful when combined with clinical assessment, rather than being discarded.",
+          "A patient who can make decisions should be involved in discussing the benefits, risks and alternatives."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng180/resources/perioperative-care-in-adults-pdf-66142014963397#page=6"
+      }
+    },
+    {
+      "candidate": "NM11-051",
+      "replacesTopic": "Infusion pump capacity for prescribed short sepsis bolus",
+      "reason": "Conservative replacement of reviewer-identified objective overlap; fresh primary-source supported distinct decision.",
+      "selected": {
+        "id": "NM11-051",
+        "d": "D",
+        "chapter": "Emergency-and-Critical-Care-Nursing",
+        "topic": "High-risk sepsis escalation after no response",
+        "stem": "A nonpregnant adult with suspected sepsis has been assessed as high risk in an acute hospital. Despite an initial indicated intervention, there is no clinical response one hour later. The nurse has already requested senior clinical advice. Under NICE NG253, which additional escalation is required?",
+        "opts": [
+          "Arrange senior clinical decision-maker attendance in person, involve critical care, and inform the responsible consultant.",
+          "Continue routine monitoring until the next scheduled ward round.",
+          "Request another routine laboratory panel and wait for all results before escalating.",
+          "Ask only the junior ward clinician to repeat the assessment without informing critical care."
+        ],
+        "rationales": [
+          "A high-risk person who does not respond within one hour of an intervention requires senior attendance in person, involvement of critical care and notification of the responsible consultant. This is additional to immediate care, which must continue.",
+          "Waiting for a scheduled round delays access to senior decision-making and critical care in a high-risk patient.",
+          "Further tests can help clarify the problem, but should not delay urgent clinical escalation.",
+          "A repeat assessment alone is insufficient here; the specified escalation requires senior and critical care involvement."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng253/resources/managing-risk-of-severe-illness-or-death-in-acute-hospital-settings-with-news2-over-16-no-pdf-15494512000#page=1"
+      }
+    },
+    {
+      "candidate": "NM11-055",
+      "replacesTopic": "NT-proBNP optional optimization in selected specialist HFrEF patients",
+      "reason": "Conservative replacement of reviewer-identified objective overlap; fresh primary-source supported distinct decision.",
+      "selected": {
+        "id": "NM11-055",
+        "d": "D",
+        "chapter": "Cardiovascular-System",
+        "topic": "Digoxin sampling time after administration",
+        "stem": "An adult receiving digoxin for heart failure took the last dose at 08:00. They are currently stable under clinical assessment for possible toxicity. The clinician requests a timed digoxin concentration to support this assessment. Under NICE NG106, which sampling window is most useful, without delaying urgent care if needed?",
+        "opts": [
+          "16:00 to 20:00",
+          "10:00 to 12:00",
+          "12:00 to 14:00",
+          "21:00 to midnight"
+        ],
+        "rationales": [
+          "Adding eight to twelve hours to 08:00 gives 16:00 to 20:00. A timed level can support the clinical assessment of toxicity, but emergency treatment must not wait for a scheduled sample.",
+          "This is only two to four hours after the dose, before the requested interval.",
+          "This is four to six hours after the dose, earlier than the stated interval.",
+          "This window begins thirteen hours after the dose, later than the suggested interval. Interpret a measured level with the actual dose and sample times."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng106/resources/chronic-heart-failure-in-adults-diagnosis-and-managementpdf-66141541311685#page=25"
+      }
+    },
+    {
+      "candidate": "NM11-058",
+      "replacesTopic": "Family members can report nursing red flags",
+      "reason": "Conservative replacement of reviewer-identified objective overlap; fresh primary-source supported distinct decision.",
+      "selected": {
+        "id": "NM11-058",
+        "d": "E",
+        "chapter": "Nursing-Management-and-Education",
+        "topic": "Safe staffing redeployment across wards",
+        "stem": "A ward manager proposes filling a staffing shortage by moving a registered nurse from a second ward that would then have unsafe staffing. Which principle should guide the response?",
+        "opts": [
+          "Resolve the shortage without compromising safe staffing on the other ward.",
+          "Transfer the nurse regardless of the second ward's needs.",
+          "Delay action until a patient is harmed.",
+          "Use the number of available beds alone to decide staffing."
+        ],
+        "rationales": [
+          "Staffing responses should address patient needs across wards, not move an unsafe shortage from one ward to another. Escalate through the staffing contingency process to find a safe solution.",
+          "Moving a nurse without considering the receiving and sending wards can expose other patients to avoidable harm.",
+          "Staffing deficits require a timely response; harm should not be the trigger for action.",
+          "Bed numbers alone do not describe acuity, dependency or the competencies needed for care."
+        ],
+        "src": "https://www.nice.org.uk/guidance/sg1/resources/safe-staffing-for-nursing-in-adult-inpatient-wards-in-acute-hospitals-pdf-61918998469#page=12"
+      }
+    },
+    {
+      "candidate": "NM11-072",
+      "replacesTopic": "Specialist ear care referral after two unsuccessful irrigation attempts",
+      "reason": "Conservative replacement of reviewer-identified objective overlap; fresh primary-source supported distinct decision.",
+      "selected": {
+        "id": "NM11-072",
+        "d": "E",
+        "chapter": "Eye-and-ENT-Nursing",
+        "topic": "Tinnitus without hearing loss and amplification",
+        "stem": "An adult with tinnitus has normal hearing on audiological assessment. They ask if hearing aids should be offered routinely to treat their tinnitus. What is the appropriate advice under NICE NG155?",
+        "opts": [
+          "Do not offer hearing amplification solely for tinnitus in a person without hearing loss.",
+          "Offer hearing aids at maximum amplification to mask the tinnitus.",
+          "Fit hearing aids even if no audiological assessment has established a need.",
+          "Tell the person that no other tinnitus support is available."
+        ],
+        "rationales": [
+          "Hearing aids are useful for suitable people with hearing loss, but NICE advises against offering amplification devices for tinnitus in people without hearing loss. The person may still benefit from appropriate tinnitus assessment and support.",
+          "Maximum amplification may expose the ear to unnecessarily loud sound and is not an appropriate intervention for normal hearing.",
+          "A hearing aid decision should reflect assessed hearing needs, not tinnitus alone.",
+          "Tinnitus can affect sleep and daily life; information, support and appropriate treatment of its impact remain available."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng155/chapter/Recommendations"
+      }
+    },
+    {
+      "candidate": "NM11-086",
+      "replacesTopic": "Record dose-exposure chronology for new suspected drug reaction",
+      "reason": "Conservative replacement of reviewer-identified objective overlap; fresh primary-source supported distinct decision.",
+      "selected": {
+        "id": "NM11-086",
+        "d": "M",
+        "chapter": "Pharmacology",
+        "topic": "Local anaesthetic drug allergy referral",
+        "stem": "A person has a suspected allergy to a local anaesthetic and needs a planned procedure that cannot be performed without local anaesthesia. What follow-up is appropriate before the procedure proceeds?",
+        "opts": [
+          "Arrange assessment by a specialist drug-allergy service.",
+          "Use a different local anaesthetic without specialist review.",
+          "Ask the person to take an antihistamine and proceed with the same agent.",
+          "Record that every local anaesthetic is permanently contraindicated without investigation."
+        ],
+        "rationales": [
+          "A specialist allergy assessment can help clarify the suspected reaction and identify safe anaesthetic options when local anaesthesia is essential. The procedure team should plan care based on that assessment.",
+          "Changing the drug without checking the nature of the reaction or cross-reactivity is not a reliable safety measure.",
+          "An antihistamine does not make a potentially serious drug allergy safe to ignore.",
+          "An uninvestigated reaction does not prove allergy to every local anaesthetic. An accurate record and specialist advice can prevent unnecessary exclusions."
+        ],
+        "src": "https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229#page=20"
+      }
+    },
+    {
+      "candidate": "NM11-144",
+      "replacesTopic": "Uncertain asepsis emergency vascular catheter replacement deadline",
+      "reason": "Conservative replacement of reviewer-identified objective overlap; fresh primary-source supported distinct decision.",
+      "selected": {
+        "id": "NM11-144",
+        "d": "D",
+        "chapter": "Infection-Control-and-Microbiology",
+        "topic": "Occupational exclusion for cutaneous diphtheria",
+        "stem": "A healthcare worker develops confirmed cutaneous diphtheria without respiratory disease. Their hospital's return-to-work form automatically applies the respiratory diphtheria clearance schedule to every form of diphtheria. Under CDC healthcare-personnel guidance, what should the infection prevention nurse arrange?",
+        "opts": [
+          "Determine the duration of work exclusion in consultation with the appropriate public health authorities.",
+          "Clear the worker as soon as the skin lesion is covered, regardless of public health advice.",
+          "Apply the respiratory diphtheria clearance schedule automatically without review.",
+          "Allow unrestricted patient contact because respiratory symptoms are absent."
+        ],
+        "rationales": [
+          "CDC specifies that work exclusion for cutaneous diphtheria or other nonrespiratory manifestations should be determined with the relevant public health authorities. Continue appropriate infection-control and treatment measures while the return-to-work plan is established.",
+          "A covered lesion alone is not a substitute for an occupational and public health assessment in confirmed cutaneous diphtheria.",
+          "The respiratory diphtheria clearance criteria are not automatically the work exclusion rule for every clinical manifestation. The cutaneous case needs specific public health consultation.",
+          "Cutaneous disease can transmit the organism through contact with lesions, so absence of respiratory symptoms does not establish safety for unrestricted duties."
+        ],
+        "src": "https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/diphtheria.html"
+      }
+    },
+    {
+      "candidate": "NM11-149",
+      "replacesTopic": "Bladder diary initial recording duration and activity variation",
+      "reason": "Conservative replacement of reviewer-identified objective overlap; fresh primary-source supported distinct decision.",
+      "selected": {
+        "id": "NM11-149",
+        "d": "E",
+        "chapter": "Gynecological-and-Reproductive-Nursing",
+        "topic": "Heavy menstrual bleeding and iron-store assessment",
+        "stem": "A woman with heavy menstrual bleeding reports persistent fatigue. A clinician is considering a ferritin test to assess iron stores. A colleague quotes an older blanket recommendation against routine ferritin testing. What does the July 2026 NICE NG88 update clarify?",
+        "opts": [
+          "The blanket recommendation against ferritin testing was removed; assess for iron deficiency as clinically appropriate.",
+          "Ferritin testing is now prohibited for all women with heavy menstrual bleeding.",
+          "A normal haemoglobin always proves adequate iron stores.",
+          "Ferritin testing replaces assessment of the bleeding and its cause."
+        ],
+        "rationales": [
+          "NICE removed its earlier recommendation against routine ferritin testing because women with heavy menstrual bleeding are at risk of iron deficiency. The clinician should use appropriate assessment and local guidance to decide on testing; the change is not a mandate to test everyone.",
+          "The previous negative recommendation was removed, not strengthened into a prohibition.",
+          "Iron stores can be depleted before haemoglobin becomes low, so a normal haemoglobin cannot always exclude iron deficiency.",
+          "Iron assessment is only one part of care. The bleeding pattern, clinical history and possible causes still need attention."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng88/resources/heavy-menstrual-bleeding-assessment-and-management-pdf-1837701412549#page=32"
+      }
+    }
+  ]
+}
