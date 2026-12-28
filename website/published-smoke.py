@@ -1077,7 +1077,7 @@ with sync_playwright() as p:
         assert personal.locator("#recent .recent-card").first.evaluate("e=>e.getBoundingClientRect().height<=170 && e.scrollWidth<=e.clientWidth+2"), "Resume card should fit its compact row"
         personal.evaluate("localStorage.removeItem('nursing-last')")
         personal.close()
-        page.goto(base+"?build="+commit)
+        page.goto(base+"?build="+commit+"&exam=nursing")
         expect(page.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
         verify_compact_challenges(page)
         verify_daily_palette(page)
@@ -1312,7 +1312,7 @@ with sync_playwright() as p:
         expect(bank.locator(".tracked-resource-line strong")).to_have_text("100%")
         assert page.evaluate("(p)=>loadCompletion()[p].slots",sample)==44
         # Marks from any study list must count toward the daily home goal immediately.
-        page.goto(base+"?build="+commit)
+        page.goto(base+"?build="+commit+"&exam=nursing")
         expect(page.locator(".daily-progress-label strong")).to_have_text("44 / 50 MCQs",timeout=30000)
         expect(page.locator(".daily-count-breakdown")).to_contain_text("0 answered here")
         expect(page.locator(".daily-count-breakdown")).to_contain_text("44 more marked done")
@@ -1331,7 +1331,7 @@ with sync_playwright() as p:
         page.get_by_role("button",name="Check answer").click()
         page.once("dialog",lambda d:d.accept())
         page.get_by_role("button",name="Exit learning").click()
-        page.goto(base+"?build="+commit)
+        page.goto(base+"?build="+commit+"&exam=nursing")
         expect(page.locator(".daily-progress-label strong")).to_have_text("44 / 50 MCQs",timeout=30000)
         expect(page.locator(".daily-count-breakdown")).to_contain_text("1 answered here")
         expect(page.locator(".daily-count-breakdown")).to_contain_text("43 more marked done")
@@ -1347,11 +1347,11 @@ with sync_playwright() as p:
         recent=page.locator("#recent .tracked-resource-card").filter(has=page.locator("a[href*='Day-01-Complete-Respiratory-Anatomy-Physiology.md']")).first
         expect(recent.locator("input[type=checkbox]")).to_be_checked()
         recent.locator("input[type=checkbox]").uncheck()
-        page.goto(base+"?build="+commit)
+        page.goto(base+"?build="+commit+"&exam=nursing")
         expect(page.locator(".daily-progress-label strong")).to_have_text("1 / 50 MCQs")
         go({"resume":"1"})
         recent.locator("input[type=checkbox]").check()
-        page.goto(base+"?build="+commit)
+        page.goto(base+"?build="+commit+"&exam=nursing")
         expect(page.locator(".daily-progress-label strong")).to_have_text("44 / 50 MCQs")
         # Verify unmark/reset without corrupting the subsequent existing regression.
         go({"doc":sample.rsplit("/",1)[0]+"/"})
@@ -1375,7 +1375,7 @@ with sync_playwright() as p:
         page.once("dialog",lambda d:d.accept())
         page.locator(".completion-chapter-actions .completion-reset").click()
         expect(metric.locator(".completion-question-label strong")).to_have_text("0% covered")
-        page.goto(base+"?build="+commit)
+        page.goto(base+"?build="+commit+"&exam=nursing")
         expect(page.locator(".daily-progress-label strong")).to_have_text("1 / 50 MCQs",timeout=30000)
         expect(page.locator(".daily-count-breakdown")).to_contain_text("0 more marked done")
         print(f"Daily manual mark, existing answer deduplication and reset verified at {width}x{height}.",flush=True)
@@ -1753,7 +1753,7 @@ with sync_playwright() as p:
         assert page.locator(".explanation-body").text_content().strip()==page.evaluate("""async()=>{const q=parseBank(await read(new URLSearchParams(location.search).get('doc'))).items[0];const h=document.createElement('div');h.innerHTML=DOMPurify.sanitize(marked.parse(q.explanation,{gfm:true}),{ADD_TAGS:['details','summary'],FORBID_TAGS:['style','iframe','form'],FORBID_ATTR:['style','srcset']});return h.textContent.trim()}""")
         fit()
         assert page.evaluate("routineCount(loadRoutine())")==1
-        page.goto(base+"?build="+commit)
+        page.goto(base+"?build="+commit+"&exam=nursing")
         expect(page.locator(".daily-progress-label strong")).to_have_text("1 / 50 MCQs",timeout=30000)
         expect(page.locator(".daily-action.primary-daily")).to_be_visible()
         expect(page.locator(".study-day.today strong")).to_have_text("1")
@@ -1831,7 +1831,7 @@ with sync_playwright() as p:
             probe.get_by_role("button",name="Submit and see results").click()
             assert probe.evaluate("()=>performanceStudyStats(loadRoutine()).daily.solved")==1
             assert probe.evaluate("()=>performanceStudyStats(loadRoutine()).daily.unanswered")==43
-            probe.goto(base+"?build="+commit)
+            probe.goto(base+"?build="+commit+"&exam=nursing")
             expect(probe.locator(".performance-period[data-period=daily] strong")).to_have_text("1")
             expect(probe.locator(".performance-detail")).to_have_count(0)
             expect(probe.locator(".performance-period[data-period=daily] .period-wrong .period-badge-value")).to_have_text("0")
@@ -1901,7 +1901,7 @@ with sync_playwright() as p:
         go({"doc":"Chapters/Nursing-Foundations/MCQs/01-Nursing-Process-and-Clinical-Judgment-20-MCQs.md"})
         ready()
         page.locator("#reader-completion input[type=checkbox]").check()
-        page.goto(base+"?build="+commit)
+        page.goto(base+"?build="+commit+"&exam=nursing")
         expect(page.locator(".daily-target strong")).to_have_text("50 MCQs",timeout=30000)
         expect(page.locator(".daily-total strong")).to_have_text("64 MCQs")
         expect(page.locator(".daily-progress-label strong")).to_have_text("64 / 50 MCQs")
@@ -2105,7 +2105,7 @@ with sync_playwright() as p:
         expect(page.locator(".question-meta h3")).to_have_text(f"Question 1 / {insights_fixture['easy']}")
         expect(page.locator(".question-meta .difficulty-label[data-level=easy]")).to_be_visible()
         page.get_by_role("button",name="Exit learning").click()
-        page.goto(base+"?build="+commit)
+        page.goto(base+"?build="+commit+"&exam=nursing")
         for theme in ("light","dark"):
             if THEME_PRESETS_EXPECTED:
                 preset="midnight" if theme=="dark" else "sky"

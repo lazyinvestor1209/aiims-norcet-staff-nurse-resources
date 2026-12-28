@@ -292,3 +292,7 @@ html[data-theme-preset] .master-series-page #catalog .card .buttons button.prima
 .master-series-page .master-image-prompt img{display:block;max-width:100%;width:auto;height:auto;max-height:clamp(180px,48vh,440px);object-fit:contain;border-radius:8px;background:#fff}
 @media(max-width:700px){.master-series-page .countdown-face .timer{font-size:14px}.master-series-page .flex-timer-label{max-width:12ch}.master-series-page .exam-header .clock-group{gap:5px}.master-series-page .section-countdown{gap:2px}.master-series-page .section-countdown>.clock-caption{font-size:9px}}
 @media(max-width:340px){.master-series-page .countdown-face .timer{font-size:13px}.master-series-page .flex-timer-label{max-width:10ch}}
+
+/* Informational status only; never interrupt a timed attempt. */
+.master-series-page main>.rank-preview{margin:0 0 8px;line-height:1.25}
+.master-series-page main[data-screen=exam]>.rank-preview{display:none}

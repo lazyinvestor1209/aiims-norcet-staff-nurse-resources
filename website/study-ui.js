@@ -72,7 +72,7 @@ function mountStudyHistory(){
  }
  year.onchange=()=>{selected=year.value;render()};
  liveProgressRefresh(render,host);
- window.addEventListener('storage',e=>{if(e.key===routineKey||e.key===completionKey||e.key===null)render()});
+ window.addEventListener('storage',e=>{if(e.key===routineKey||e.key===completionKey||e.key===null||(typeof NursingStreak!=='undefined'&&e.key?.startsWith(NursingStreak.ANSWER_PREFIX)))render()});
  window.addEventListener('focus',render);
 }
 // Separate chapter breakdown: individual chapters deduplicate IDs; global totals remain distinct.
@@ -99,7 +99,7 @@ function mountMetricsStreak(){
  const refresh=()=>streak.refreshStudyStreak?.();
  liveProgressRefresh(refresh,streak);
  window.addEventListener('focus',refresh);
- window.addEventListener('storage',event=>{if(event.key===null||event.key===routineKey||event.key.startsWith(NursingStreak.DAY_PREFIX))refresh()});
+ window.addEventListener('storage',event=>{if(event.key===null||event.key===routineKey||(event.key.startsWith(NursingStreak.DAY_PREFIX)||event.key.startsWith(NursingStreak.ANSWER_PREFIX)))refresh()});
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
 }
 async function showMetrics(){
