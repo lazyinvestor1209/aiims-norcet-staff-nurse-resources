@@ -52,7 +52,7 @@ def eligible_facts(root,ledger,bank,allow_pair_slot=None):
     for q in compiled:
         if (not q.id.startswith("fact:") or q.path!=REL.as_posix()
                 or q.label!="NORCET-style practice" or q.exam!="NORCET-style practice"
-                or q.difficulty not in ("Easy","Medium") or by_id.get(q.id)!=q
+                or q.difficulty!="Easy" or by_id.get(q.id)!=q
                 or len(q.evidence)!=1 or q.evidence[0] not in SOURCES.values()
                 or not q.evidence[0].startswith(("https://training.seer.cancer.gov/","https://www.cdc.gov/"))
                 or q.id in used_ids or q.stem_hash in used_stems or q.id in held_ids or q.stem_hash in held_hashes
@@ -101,7 +101,8 @@ def verify_daily_preview(root,folder,ledger,bank,expected_id=None,allow_pair_slo
         q=draft
     elif e.get("source_stem_hash") is not None:
         raise RuntimeError("Unexpected AI draft evidence.")
-    if (q is None or (expected_id is not None and q.id!=expected_id)
+    if (q is None or q.difficulty!="Easy" or (expected_id is not None and q.id!=expected_id)
+            or e.get("exam")!="NORCET-style practice" or e.get("label")!="NORCET-style practice"
             or e.get("stem")!=q.stem or e.get("stem_hash")!=q.stem_hash
             or e.get("source")!=REL.as_posix() or e.get("source_blob")!=source_blob(root)
             or e.get("source_locator")!=q.id or tuple(e.get("options",[]))!=q.options
@@ -114,6 +115,7 @@ def verify_daily_preview(root,folder,ledger,bank,expected_id=None,allow_pair_slo
     caption=(folder/"caption.txt").read_text(encoding="utf-8").strip()
     if (not caption or len(caption)>2200 or "@sarkaripe.nursing" not in caption
             or "sarkaripe.pages.dev" not in caption or "Original exam-pattern practice, not an official PYQ." not in caption
+            or "Comment A, B, C or D" not in caption
             or any(ref not in caption for ref in q.evidence)):
         raise RuntimeError("Daily Reel caption/source verification failed.")
     hashes=verify_daily_assets(folder)
@@ -171,7 +173,7 @@ def paired_parent(ledger,day,bank):
         raise RuntimeError("07 Reel requires verified same-day 06 concept; no substitute.")
     from paired_topics import PAIRS
     q=next((q for q in bank if q.id==parent.get("paired_question_id")),None)
-    if (q is None or q.id not in PAIRS.get(parent["concept_id"],())
+    if (q is None or q.difficulty!="Easy" or q.id not in PAIRS.get(parent["concept_id"],())
             or q.stem_hash!=parent.get("paired_stem_hash")
             or normalized_stem(q.stem)!=normalized_stem(parent.get("paired_stem_text",""))):
         raise RuntimeError("07 Reel paired source identity changed; no substitute.")
@@ -254,9 +256,9 @@ def prepare_reel(root,folder,ledger,bank,day,hour,*,gemini=False,require_gemini=
     else:
         selected=select_daily_question(root,ledger,day)
     allowed={q.id:q for q in eligible_facts(root,ledger,bank,parent_key)}
-    if allowed.get(selected.id)!=selected:
+    if selected.difficulty!="Easy" or allowed.get(selected.id)!=selected:
         if not allowed: print("DAILY_REEL_RESERVE_LOW: 0 eligible reviewed facts; no publication.",flush=True)
-        raise RuntimeError("Selected Reel question is unreviewed, used, or held for another morning.")
+        raise RuntimeError("Selected Reel question is not explicitly Easy, unreviewed, used, or held for another morning.")
     draft,origin=gemini_draft(selected,ledger,bank,required=require_gemini) if gemini else (None,{"origin":"verified-bank","reason":"preview"})
     render_daily_reel(folder,root=root,ledger=ledger,day=day,question=selected,draft=draft)
     q,caption,hashes,remaining=verify_daily_preview(root,folder,ledger,bank,expected_id=selected.id,allow_pair_slot=parent_key,draft=draft)
