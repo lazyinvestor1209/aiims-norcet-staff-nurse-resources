@@ -70,7 +70,7 @@ assert.throws(()=>S.choose(restored,99,0,start+3600000),/closed/);
 const result=S.finish(restored,start+3600000);
 assert.equal(result.score,3.5);assert.deepEqual([result.right,result.wrong,result.blank,result.elapsedMs],[2,1,97,3600000]);
 const expectedResult=structuredClone(result);result.sections[0].right=99;assert.deepEqual(S.finish(restored,start+9000000),expectedResult);assert.throws(()=>S.choose(restored,0,1,start+1),/closed/);S.save(st,restored);
-S.save(st,strict); // stale in-progress tab cannot replace completed snapshot
+assert.throws(()=>S.save(st,strict),/another tab|completed/); // stale in-progress tab cannot replace completed snapshot
 assert.deepEqual(S.load(st)[0].result,expectedResult);aStats=S.activitySummary(st,m,day0);assert.deepEqual(aStats.daily,{solved:5,correct:3,incorrect:1,graded:4,accuracy:.75,unanswered:0,unknown:1});
 assert.equal([...st.map.keys()].every(k=>k.startsWith('sarkaripe-exam:ssc:')),true);
 const flexStore=store(),flex=S.makeAttempt(m,id,start,'flexible');
@@ -91,3 +91,26 @@ assert.equal(S.finish(legacy).score,2);assert.equal(legacy.result.elapsedMs,5000
 // No attempt or synthetic fixture is added to the real catalog.
 assert.equal(require('./ssc-catalog.json').questionCount,20);assert.equal(require('./ssc-catalog.json').mocks.length,0);
 console.log('SSC mixed catalog, exclusive membership, per-section mix, strict/flexible clocks, immutable results, legacy history and deduplicated activity passed');
+
+// Two-tab revision conflicts, malformed history retention, legacy compatibility.
+const concurrent=store(),first=S.makeAttempt(m,id,start,'flexible');S.save(concurrent,first);
+assert.equal(first.revision,1);const tab1=S.load(concurrent)[0],tab2=S.load(concurrent)[0];
+S.choose(tab1,0,0,start+1000);S.recordMockActivity(concurrent,tab1,0,start+1000);S.save(concurrent,tab1);assert.equal(tab1.revision,2);
+S.choose(tab2,1,0,start+2000);S.recordMockActivity(concurrent,tab2,1,start+2000);
+assert.throws(()=>S.save(concurrent,tab2),/another tab/);assert.deepEqual(S.load(concurrent)[0].answers,{'ssc:synthetic-0':0});
+const newest=S.load(concurrent)[0];S.choose(newest,1,1,start+3000);S.recordMockActivity(concurrent,newest,1,start+3000);S.save(concurrent,newest);
+assert.deepEqual(S.load(concurrent)[0].answers,{'ssc:synthetic-0':0,'ssc:synthetic-1':1});assert.equal(S.activitySummary(concurrent,m,day0).daily.unknown,2);
+const badSnapshot=S.load(concurrent)[0];badSnapshot.questionOrder[0].answer=1;assert.throws(()=>S.save(concurrent,badSnapshot),/snapshot cannot be changed/);
+const badFloor=S.load(concurrent)[0];badFloor.elapsedMs=0;assert.throws(()=>S.save(concurrent,badFloor),/another tab/);
+const badDayHistory=S.load(concurrent)[0];delete badDayHistory.answerDays['ssc:synthetic-0'];delete badDayHistory.lastAnswerDay['ssc:synthetic-0'];assert.throws(()=>S.save(concurrent,badDayHistory),/history cannot be removed/);
+const malformedStore=store(),malformed={schema:1,family:'ssc',id:'malformed-stored-attempt',answers:{broken:4}},foreign={family:'nursing',schema:1,id:'foreign-record'};
+malformedStore.setItem(S.storageKey,JSON.stringify([malformed,foreign]));assert.deepEqual(S.load(malformedStore),[]);
+const valid=S.makeAttempt(m,id,start);S.save(malformedStore,valid);assert.deepEqual(JSON.parse(malformedStore.getItem(S.storageKey)).slice(0,2),[malformed,foreign]);assert.equal(S.load(malformedStore).length,1);
+const collision={...valid,id:malformed.id};assert.throws(()=>S.save(malformedStore,collision),/unavailable/);
+const corruptStore=store();corruptStore.setItem(S.storageKey,'corrupted json');assert.deepEqual(S.load(corruptStore),[]);assert.throws(()=>S.save(corruptStore,valid),/Existing data was kept/);assert.equal(corruptStore.getItem(S.storageKey),'corrupted json');
+const resultStore=store(),done=S.makeAttempt(m,id,start);S.choose(done,0,0,start+1000);S.finish(done,start+2000);S.save(resultStore,done);
+const brokenResult=JSON.parse(resultStore.getItem(S.storageKey));brokenResult[0].result.score=200;resultStore.setItem(S.storageKey,JSON.stringify(brokenResult));assert.deepEqual(S.load(resultStore),[]);
+const legacyStore=store(),oldAttempt=S.makeAttempt(m,id,start);for(const k of ['mode','profileSnapshot','elapsedMs','activeSince','activeBaseMs','pausedAt','answerDays','lastAnswerDay','result','revision','updatedAt'])delete oldAttempt[k];oldAttempt.answers={'ssc:synthetic-0':0};oldAttempt.completedAt=start+2000;
+legacyStore.setItem(S.storageKey,JSON.stringify([oldAttempt]));const legacyRead=S.load(legacyStore)[0];assert.equal(legacyRead.id,oldAttempt.id);assert.equal(S.finish(legacyRead).score,2);S.save(legacyStore,legacyRead);assert.equal(S.load(legacyStore)[0].result.score,2);assert.equal(S.load(legacyStore)[0].revision,1);assert.equal(S.activitySummary(legacyStore,m,day0).daily.solved,0);
+const dayMarker=store(),markerAttempt=S.makeAttempt(m,id,start);S.choose(markerAttempt,0,0,start+10);assert.equal(S.recordMockActivity(dayMarker,markerAttempt,0,start+10),true);assert.equal(dayMarker.getItem('sarkaripe-exam:ssc:study-day-v1:2026-12-28'),null);S.save(dayMarker,markerAttempt);assert.equal(dayMarker.getItem('sarkaripe-exam:ssc:study-day-v1:2026-12-28'),'1');
+console.log('SSC stale tab rejection, immutable inputs, malformed history retention, legacy result derivation and committed activity marker passed');

@@ -67,14 +67,14 @@ function sectionAt(p,elapsed){let cumulative=0;for(let i=0;i<p.mins.length;i++){
 const copy=x=>JSON.parse(JSON.stringify(x));
 function attemptProfile(a){
  const p=a.profileSnapshot||byId(profiles,a.profileId);
- need(p&&p.id===a.profileId&&Array.isArray(p.subjects)&&Array.isArray(p.counts)&&Array.isArray(p.mins)&&Array.isArray(p.qualifying)&&p.subjects.length===p.counts.length&&p.counts.length===p.mins.length&&p.counts.every(x=>Number.isSafeInteger(x)&&x>0)&&p.mins.every(x=>Number.isFinite(x)&&x>0)&&p.counts.reduce((n,x)=>n+x,0)===a.questionOrder.length&&p.mins.reduce((n,x)=>n+x,0)===p.minutes&&Number.isFinite(p.mark)&&Number.isFinite(p.penalty),'Invalid attempt profile snapshot');return p;
+ need(p&&p.id===a.profileId&&Array.isArray(p.subjects)&&Array.isArray(p.counts)&&Array.isArray(p.mins)&&Array.isArray(p.qualifying)&&p.subjects.length===p.counts.length&&p.counts.length===p.mins.length&&p.counts.every(x=>Number.isSafeInteger(x)&&x>0)&&p.mins.every(x=>Number.isFinite(x)&&x>0)&&p.counts.reduce((n,x)=>n+x,0)===a.questionOrder.length&&p.questions===a.questionOrder.length&&p.mins.reduce((n,x)=>n+x,0)===p.minutes&&Number.isFinite(p.mark)&&Number.isFinite(p.penalty),'Invalid attempt profile snapshot');return p;
 }
 function makeAttempt(data,mockId,now=Date.now(),mode='strict'){validate(data);const m=byId(data.mocks,mockId);need(m,'Unknown mock');const p=byId(profiles,m.profileId);
  need(Number.isFinite(now)&&['strict','flexible'].includes(mode),'Invalid attempt mode or time');
  const snapshot=m.questionIds.map(id=>{const q=byId(data.questions,id);return {id:q.id,text:q.text,options:[...q.options],answer:q.answer,rationale:q.rationale,optionRationales:[...q.optionRationales],chapterId:q.chapterId,topicId:q.topicId,difficulty:q.difficulty}});
  // The timestamp is preserved for legacy recognition; a suffix prevents same-millisecond starts colliding.
  const suffix=typeof g.crypto?.randomUUID==='function'?g.crypto.randomUUID():Math.random().toString(36).slice(2);
- return {schema:1,family:'ssc',id:m.id+'-'+m.version+'-'+now+'-'+suffix,profileId:p.id,mockId:m.id,mockTitle:m.title,title:m.title,mockVersion:m.version,mode,profileSnapshot:copy(p),startedAt:now,elapsedMs:0,activeSince:now,activeBaseMs:0,pausedAt:null,lastIndex:0,questionOrder:snapshot,answers:{},marked:[],answerDays:{},lastAnswerDay:{},completedAt:null,result:null};
+ return {schema:1,family:'ssc',id:m.id+'-'+m.version+'-'+now+'-'+suffix,profileId:p.id,mockId:m.id,mockTitle:m.title,title:m.title,mockVersion:m.version,mode,profileSnapshot:copy(p),startedAt:now,revision:0,updatedAt:now,elapsedMs:0,activeSince:now,activeBaseMs:0,pausedAt:null,lastIndex:0,questionOrder:snapshot,answers:{},marked:[],answerDays:{},lastAnswerDay:{},completedAt:null,result:null};
 }
 function attemptWindow(a,now=Date.now()){
  const p=attemptProfile(a);need(Number.isFinite(now),'Invalid time');const limit=p.minutes*60000,mode=a.mode||'strict',paused=mode==='flexible'&&a.pausedAt!=null;
@@ -99,26 +99,86 @@ function choose(a,index,answer,now=Date.now()){need(canUse(a,index,now),'Section
 function mark(a,index,marked,now=Date.now()){need(canUse(a,index,now),'Section closed');need(typeof marked==='boolean','Invalid review mark');const id=a.questionOrder[index].id;a.marked=(a.marked||[]).filter(x=>x!==id);if(marked)a.marked.push(id);return a;}
 function pause(a,now=Date.now()){need(a.mode==='flexible'&&a.completedAt===null,'Pause is available only in flexible practice');const w=attemptWindow(a,now);need(!w.expired&&!w.paused,'Cannot pause this attempt');a.activeBaseMs=w.elapsedMs;a.activeSince=null;a.pausedAt=now;return a;}
 function resume(a,now=Date.now()){need(a.mode==='flexible'&&a.completedAt===null&&a.pausedAt!=null,'Cannot resume this attempt');const w=attemptWindow(a,now);need(!w.expired,'Attempt expired');a.activeBaseMs=w.elapsedMs;a.activeSince=now;a.pausedAt=null;return a;}
+function buildResult(a,p,elapsedMs){
+ const sections=[];let offset=0;
+ for(let i=0;i<p.counts.length;i++){let right=0,wrong=0,blank=0;for(const q of a.questionOrder.slice(offset,offset+p.counts[i])){const v=a.answers[q.id];if(v===undefined)blank++;else if(v===q.answer)right++;else wrong++}offset+=p.counts[i];sections.push({subject:p.subjects[i],qualifying:p.qualifying.includes(p.subjects[i]),right,wrong,blank,score:right*p.mark-wrong*p.penalty})}
+ return {sections,score:sections.filter(x=>!x.qualifying).reduce((n,x)=>n+x.score,0),qualifying:sections.filter(x=>x.qualifying),right:sections.reduce((n,x)=>n+x.right,0),wrong:sections.reduce((n,x)=>n+x.wrong,0),blank:sections.reduce((n,x)=>n+x.blank,0),elapsedMs};
+}
 function finish(a,now=Date.now()){
  if(a.completedAt!=null&&a.result)return copy(a.result);
  const p=attemptProfile(a),w=attemptWindow(a,now);
  if(a.completedAt===null)a.completedAt=Math.max(a.startedAt,now);
- const sections=[];let offset=0;
- for(let i=0;i<p.counts.length;i++){let right=0,wrong=0,blank=0;for(const q of a.questionOrder.slice(offset,offset+p.counts[i])){const v=a.answers[q.id];if(v===undefined)blank++;else if(v===q.answer)right++;else wrong++}offset+=p.counts[i];sections.push({subject:p.subjects[i],qualifying:p.qualifying.includes(p.subjects[i]),right,wrong,blank,score:right*p.mark-wrong*p.penalty})}
- a.result={sections,score:sections.filter(x=>!x.qualifying).reduce((n,x)=>n+x.score,0),qualifying:sections.filter(x=>x.qualifying),right:sections.reduce((n,x)=>n+x.right,0),wrong:sections.reduce((n,x)=>n+x.wrong,0),blank:sections.reduce((n,x)=>n+x.blank,0),elapsedMs:w.elapsedMs};
- return copy(a.result);
+ a.result=buildResult(a,p,w.elapsedMs);return copy(a.result);
 }
 const storageKey='sarkaripe-exam:ssc:attempts:v1';
-function load(storage){try{const x=JSON.parse(storage.getItem(storageKey)||'[]');return Array.isArray(x)?x.filter(a=>a&&a.family==='ssc'&&a.schema===1):[]}catch{return []}}
-function save(storage,a){need(a.family==='ssc'&&a.schema===1,'Wrong family');const previous=load(storage),prior=previous.find(x=>x.id===a.id);
- // A stale tab must not replace a completed result or reset observed elapsed time.
- if(prior?.completedAt!=null)return;
- if(Number.isFinite(prior?.elapsedMs)&&Number.isFinite(a.elapsedMs))a.elapsedMs=Math.max(a.elapsedMs,prior.elapsedMs);
- const entries=previous.filter(x=>x.id!==a.id);entries.push(a);storage.setItem(storageKey,JSON.stringify(entries))}
+const object=x=>x!==null&&typeof x==='object'&&!Array.isArray(x);
+const answerValue=x=>Number.isInteger(x)&&x>=0&&x<4;
+const optionalTime=x=>x===undefined||x===null||Number.isFinite(x);
+function sameResult(a,b){
+ const fields=['score','right','wrong','blank','elapsedMs'],sectionFields=['subject','qualifying','right','wrong','blank','score'];
+ const equalRows=(x,y)=>Array.isArray(x)&&x.length===y.length&&x.every((row,i)=>row&&sectionFields.every(k=>row[k]===y[i][k]));
+ return object(a)&&fields.every(k=>a[k]===b[k])&&equalRows(a.sections,b.sections)&&equalRows(a.qualifying,b.qualifying);
+}
+// Local-only integrity checks guard accidental corruption; they do not make a browser-stored mock a secure competition.
+function validAttempt(a){
+ try{
+  if(!a||a.family!=='ssc'||a.schema!==1||typeof a.id!=='string'||!/^[a-z0-9][a-z0-9-]{0,299}$/.test(a.id)||!safeId(a.mockId)||!safeId(a.profileId)||!Number.isSafeInteger(a.mockVersion)||a.mockVersion<1||!Number.isFinite(a.startedAt)||!Array.isArray(a.questionOrder)||!object(a.answers)||!Array.isArray(a.marked))return false;
+  if(a.mode!==undefined&&!['strict','flexible'].includes(a.mode))return false;
+  if(a.completedAt!==null&&(!Number.isFinite(a.completedAt)||a.completedAt<a.startedAt))return false;
+  const p=attemptProfile(a),limit=p.minutes*60000,ids=new Set;
+  if(!p.subjects.every(safeId)||new Set(p.subjects).size!==p.subjects.length||!p.qualifying.every(x=>p.subjects.includes(x))||p.mark<=0||p.penalty<0||typeof p.notice!=='string'||!/^https:\/\/(?:ssc\.gov\.in|sscmpr\.gov\.in)\//.test(p.notice))return false;
+  for(const q of a.questionOrder){
+   if(!q||!qid(q.id)||ids.has(q.id)||!nonempty(q.text)||!Array.isArray(q.options)||q.options.length!==4||!q.options.every(nonempty)||new Set(q.options.map(norm)).size!==4||!answerValue(q.answer)||!nonempty(q.rationale))return false;
+   if(q.chapterId!==undefined&&!safeId(q.chapterId)||q.topicId!==undefined&&!safeId(q.topicId))return false;
+   if(q.optionRationales!==undefined&&(!Array.isArray(q.optionRationales)||q.optionRationales.length!==4||!q.optionRationales.every(nonempty)))return false;
+   ids.add(q.id);
+  }
+  if(!Object.entries(a.answers).every(([id,answer])=>ids.has(id)&&answerValue(answer))||!a.marked.every(id=>ids.has(id))||new Set(a.marked).size!==a.marked.length)return false;
+  if(a.elapsedMs!==undefined&&(!Number.isFinite(a.elapsedMs)||a.elapsedMs<0||a.elapsedMs>limit))return false;
+  if(a.lastIndex!==undefined&&(!Number.isInteger(a.lastIndex)||a.lastIndex<0||a.lastIndex>=a.questionOrder.length))return false;
+  if(!optionalTime(a.activeSince)||!optionalTime(a.pausedAt)||!optionalTime(a.updatedAt)||a.activeBaseMs!==undefined&&(!Number.isFinite(a.activeBaseMs)||a.activeBaseMs<0||a.activeBaseMs>limit))return false;
+  if(a.revision!==undefined&&(!Number.isSafeInteger(a.revision)||a.revision<0))return false;
+  if(a.mode==='flexible'&&(a.pausedAt==null?!Number.isFinite(a.activeSince):a.activeSince!==null))return false;
+  if(a.answerDays!==undefined&&(!object(a.answerDays)||!Object.entries(a.answerDays).every(([id,days])=>ids.has(id)&&Array.isArray(days)&&days.length>0&&days.every(validDay)&&new Set(days).size===days.length)))return false;
+  if(a.lastAnswerDay!==undefined&&(!object(a.lastAnswerDay)||!Object.entries(a.lastAnswerDay).every(([id,day])=>ids.has(id)&&validDay(day)&&a.answerDays?.[id]?.includes(day))))return false;
+  if(a.result!=null){
+   if(a.completedAt===null||!Number.isFinite(a.elapsedMs)||!sameResult(a.result,buildResult(a,p,a.elapsedMs)))return false;
+  }
+  return true;
+ }catch{return false}
+}
+function rawAttempts(storage){const raw=storage.getItem(storageKey);if(raw===null||raw==='')return [];const x=JSON.parse(raw);need(Array.isArray(x),'Saved mock history is unavailable. Existing data was kept.');return x;}
+function load(storage){try{return rawAttempts(storage).filter(validAttempt)}catch{return []}}
+function save(storage,a){
+ need(validAttempt(a),'Invalid or unavailable SSC attempt');
+ let previous;try{previous=rawAttempts(storage)}catch{throw Error('Saved mock history is unavailable. Existing data was kept.')}
+ const matches=previous.filter(x=>x?.id===a.id),prior=matches[0];
+ need(matches.length<=1&&(!prior||validAttempt(prior)),'This saved attempt is unavailable. Existing data was kept.');
+ if(prior){
+  need((prior.revision??0)===(a.revision??0)&&(!Number.isFinite(prior.updatedAt)||Number.isFinite(a.updatedAt)&&a.updatedAt>=prior.updatedAt)&&(!Number.isFinite(prior.elapsedMs)||Number.isFinite(a.elapsedMs)&&a.elapsedMs>=prior.elapsedMs),'This attempt has changed in another tab. Reopen it before continuing.');
+  const immutable=['profileId','mockId','mockVersion','startedAt','profileSnapshot','questionOrder'];
+  need(immutable.every(k=>JSON.stringify(a[k])===JSON.stringify(prior[k]))&&(a.mode||'strict')===(prior.mode||'strict'),'Saved mock snapshot cannot be changed.');
+  need(Object.entries(prior.answerDays||{}).every(([id,days])=>days.every(day=>a.answerDays?.[id]?.includes(day))),'Saved study-day history cannot be removed.');
+  if(prior.completedAt!=null){
+   // Keep completed answers/snapshot immutable, while permitting a legacy result to be derived once from its saved inputs.
+   const sameInputs=a.completedAt===prior.completedAt&&JSON.stringify(a.questionOrder)===JSON.stringify(prior.questionOrder)&&JSON.stringify(a.answers)===JSON.stringify(prior.answers);
+   need(sameInputs&&(!prior.result||sameResult(a.result,prior.result)),'This attempt is already completed. Reopen its results.');
+   if(prior.result)return a;
+  }
+ }
+ const revision=(prior?.revision??a.revision??0)+1,updatedAt=Math.max(Date.now(),prior?.updatedAt??0,a.updatedAt??0);
+ need(Number.isSafeInteger(revision),'Invalid saved revision');
+ const row={...a,revision,updatedAt},entries=previous.filter(x=>x?.id!==a.id);entries.push(row);
+ // Commit attempt, then update the redundant study-day marker. Invalid/foreign historical rows remain byte-content preserved in the JSON array.
+ storage.setItem(storageKey,JSON.stringify(entries));a.revision=revision;a.updatedAt=updatedAt;
+ const days=new Set(Object.values(a.answerDays||{}).flat().filter(validDay));
+ for(const day of days)try{storage.setItem(dayKey+day,'1')}catch{/* Activity is reconstructed from the committed attempt even if this optional marker cannot be stored. */}
+ return a;
+}
 const practiceKey='sarkaripe-exam:ssc:practice:v1';
 const dayKey='sarkaripe-exam:ssc:study-day-v1:';
 function dayAt(d=new Date()){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')}
-const validDay=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s);
+const validDay=s=>{if(typeof s!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(s))return false;const d=new Date(s+'T00:00:00Z');return Number.isFinite(+d)&&d.toISOString().slice(0,10)===s};
 function practiceRecords(storage){try{const rows=JSON.parse(storage.getItem(practiceKey)||'[]');return Array.isArray(rows)?rows.filter(r=>r&&qid(r.id)&&validDay(r.day)&&Number.isInteger(r.answer)&&r.answer>=0&&r.answer<4&&typeof r.correct==='boolean'):[]}catch{return []}}
 function recordPractice(storage,q,answer,date=new Date()){need(qid(q.id)&&purpose(q)==='practice'&&q.reviewed===true&&Number.isInteger(answer)&&answer>=0&&answer<4,'Invalid reviewed practice answer');const day=dayAt(date),entries=practiceRecords(storage).filter(r=>!(r.id===q.id&&r.day===day));entries.push({id:q.id,day,answer,correct:answer===q.answer,chapterId:q.chapterId,topicId:q.topicId});storage.setItem(practiceKey,JSON.stringify(entries));storage.setItem(dayKey+day,'1');return entries.at(-1)}
 function summary(records,date){
@@ -129,7 +189,8 @@ function summary(records,date){
 function practiceSummary(storage,data,date=new Date()){const ids=new Set(practiceQuestions(data).map(q=>q.id));return summary(practiceRecords(storage).filter(r=>ids.has(r.id)),date)}
 function recordMockActivity(storage,a,index,now=Date.now()){
  const id=a.questionOrder?.[index]?.id,day=a.lastAnswerDay?.[id];if(a.completedAt!=null||!qid(id)||!Number.isInteger(a.answers?.[id])||!validDay(day)||!a.answerDays?.[id]?.includes(day))return false;
- storage.setItem(dayKey+day,'1');return true;
+ // The deduplicated marker is written only after the corresponding attempt save succeeds.
+ return true;
 }
 function activitySummary(storage,data,date=new Date()){
  const ids=new Set(practiceQuestions(data).map(q=>q.id)),byDay=new Map;
