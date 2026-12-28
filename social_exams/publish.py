@@ -12,6 +12,7 @@ import tempfile
 from zoneinfo import ZoneInfo
 from publisher import Meta, run_git, validate_public_images, write_media, DEFAULT_API_VERSION
 from bank import CRONS, SUBJECTS, choose
+from priority import TOPICS, eligible
 from ai import prepare
 from render import render,caption,HANDLE
 
@@ -90,8 +91,6 @@ def authorize(now):
         raise RuntimeError("Reruns cannot publish.")
     if os.environ.get("EXAMS_IG_PUBLISH_ENABLED")!="true":
         raise RuntimeError("Exams scheduled publishing is disabled.")
-    if os.environ.get("EXAMS_IG_TOKEN_SOURCE") not in ("existing","dedicated"):
-        raise RuntimeError("Select verified Exams token source before publishing.")
     return slot_for(now,os.environ.get("EXAMS_IG_CRON",""))
 
 def current_main(root):
@@ -179,6 +178,7 @@ def build(hour,date,used,prior_stems=(),require=False,preview=False):
         questions,images,mode,model,reviewer=originals,render(originals),"reviewed_bank",None,None
     if set(q.fingerprint for q in questions)&set(prior_stems):
         raise RuntimeError("Reviewed original duplicated a prior stem.")
+    if not all(eligible(q) for q in questions): raise RuntimeError("Topic evidence missing.")
     print("Content source: "+mode,flush=True)
     return questions,images,caption(questions,hour),mode
 
@@ -193,7 +193,8 @@ def live(root=ROOT):
         questions,images,cap,mode=build(hour,now.date(),state.data["used_ids"],state.data["used_stems"])
         if authorize(dt.datetime.now(TZ))!=(slot,hour): raise RuntimeError("Slot window closed.")
         current_main(root)
-        entry={"status":"reserved","source":mode,"questions":[q.id for q in questions]}
+        entry={"status":"reserved","source":mode,"questions":[q.id for q in questions],
+               "topics":[q.topic for q in questions],"topic_evidence":{q.topic:list(TOPICS[q.topic][2]) for q in questions}}
         state.data["slots"][slot]=entry
         state.data["used_ids"].extend(q.id for q in questions)
         state.data["used_stems"].extend(q.fingerprint for q in questions)

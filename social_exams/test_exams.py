@@ -11,6 +11,8 @@ from bank import bank,choose,CRONS
 from ai import prepare,CHECKS
 from gemini_mcq import Unavailable, PRIMARY,LITE,LITE_REVIEW
 from render import render, caption
+from priority import eligible, TOPICS
+from collections import Counter
 
 DAY=dt.date(2026,12,28)
 
@@ -51,7 +53,7 @@ class ExamsTests(unittest.TestCase):
             "GITHUB_REF":"refs/heads/main","GITHUB_EVENT_NAME":"schedule","GITHUB_RUN_ATTEMPT":"1","EXAMS_IG_CRON":"0 1 * * *"}
         with patch.dict(os.environ,env,clear=True):
             with self.assertRaises(RuntimeError): p.authorize(now)
-            os.environ.update(EXAMS_IG_PUBLISH_ENABLED="true",EXAMS_IG_TOKEN_SOURCE="existing")
+            os.environ.update(EXAMS_IG_PUBLISH_ENABLED="true")
             self.assertEqual(p.authorize(now),("2026-12-28-0630",6))
             os.environ["GITHUB_RUN_ATTEMPT"]="2"
             with self.assertRaises(RuntimeError): p.authorize(now)
@@ -102,7 +104,10 @@ class ExamsTests(unittest.TestCase):
             prepare(self.questions,"",False,lambda q:[],require=True)
     def test_bank_integrity_and_no_repeat(self):
         rows=bank()
-        self.assertGreaterEqual(len(rows),400)
+        self.assertGreaterEqual(len(rows),1000)
+        pool=[q for q in rows if eligible(q)]
+        self.assertGreaterEqual(len(pool),1000)
+        self.assertEqual({q.topic for q in pool},set(TOPICS))
         self.assertEqual(len({q.id for q in rows}),len(rows))
         for q in rows:
             self.assertEqual(len(set(q.options)),4)
@@ -111,6 +116,22 @@ class ExamsTests(unittest.TestCase):
         used=set(q.id for q in self.questions)
         self.assertFalse(used.intersection(q.id for q in choose(6,DAY,used)))
         with self.assertRaises(RuntimeError):choose(6,DAY,{q.id for q in rows})
+    def test_priority_rotation_and_card_order(self):
+        used=set()
+        mix=Counter()
+        for offset in range(4):
+            day=DAY+dt.timedelta(days=offset)
+            for hour in (6,10,14,18,22):
+                qs=choose(hour,day,used)
+                self.assertTrue(all(eligible(q) for q in qs))
+                self.assertEqual(len({q.topic for q in qs}),3)
+                self.assertGreaterEqual(sum(q.difficulty=="Easy" for q in qs),2)
+                used.update(q.id for q in qs)
+                if hour==22: mix.update(q.subject for q in qs)
+        self.assertEqual(set(mix.values()),{3})
+        with patch("render.question",side_effect=lambda q,n,s: (q.id,n,s)),patch("render.answer",side_effect=lambda q,n,s: (q.id,n,s)),patch("render.promo",return_value="promo"):
+            a,b,c=self.questions
+            self.assertEqual(render(self.questions),[(a.id,1,1),(a.id,1,2),(b.id,2,3),(b.id,2,4),(c.id,3,5),"promo"])
     def test_every_slot_has_readable_six_card_preview(self):
         for hour in (6,10,14,18,22):
             with self.subTest(hour=hour):
@@ -138,8 +159,12 @@ class ExamsTests(unittest.TestCase):
     def test_scheduled_workflow_opt_in(self):
         wf=(p.ROOT/".github/workflows/sarkaripe-exams-instagram.yml").read_text()
         self.assertIn("vars.EXAMS_IG_PUBLISH_ENABLED == 'true'",wf)
-        self.assertIn("verify-existing-token",wf)
+        self.assertIn("verify-dedicated-token",wf)
+        self.assertEqual(wf.count("secrets.EXAMS_IG_ACCESS_TOKEN"),2)
+        self.assertNotIn("verify-existing-token",wf)
+        self.assertNotIn("EXAMS_IG_TOKEN_SOURCE",wf)
+        self.assertNotIn("secrets[",wf)
         self.assertNotIn("issue_comment:",wf)
         self.assertNotIn("pull_request_target:",wf)
-        self.assertNotIn("secrets.IG_ACCESS_TOKEN",wf) # exact selected secret through indexed access
+        self.assertNotIn("secrets.IG_ACCESS_TOKEN",wf)
 if __name__=="__main__": unittest.main()

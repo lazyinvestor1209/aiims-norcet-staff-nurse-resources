@@ -14,6 +14,7 @@ class Question:
     explanation: str
     tip: str
     difficulty: str = "Easy"
+    topic: str = ""
 
     @property
     def correct(self):
@@ -105,6 +106,57 @@ EN = [
  ("Which word means 'not often'?", "Rarely", ["Always","Usually","Frequently"], "Rarely means something happens infrequently. Always and frequently refer to much more often.", "Rarely means infrequently."),
 ]
 
+def additions():
+    from editorial import POLITY,HISTORY,GEOGRAPHY,VOCAB,ONEWORD,GRAMMAR,BLOOD
+    rows=[]
+    for prefix,topic,items in (("polity","Indian polity",POLITY),("history","Indian history",HISTORY),("geography","Indian geography",GEOGRAPHY)):
+        rows.extend(make(f"gk-{prefix}-{i}","General awareness",*r) for i,r in enumerate(items,1))
+    for i,(word,correct,*wrong) in enumerate(VOCAB,1):
+        rows.append(make(f"en-vocab-{i}","English",f"Which word is closest in meaning to '{word}'?",correct,wrong,
+            f"'{word.capitalize()}' means {correct.lower()} in this context. The other choices describe different or opposite ideas.",
+            f"Remember: {word} = {correct.lower()}."))
+    for i,(phrase,correct,wrong,exp) in enumerate(ONEWORD,1):
+        rows.append(make(f"en-oneword-{i}","English",f"Which word best describes {phrase}?",correct,wrong,exp,
+            "Match the complete definition to the word."))
+    for i,(stem,correct,wrong,exp) in enumerate(GRAMMAR,1):
+        rows.append(make(f"en-grammar-{i}","English",stem.replace("Choose the correct form: ", "Which option completes ")+"?",correct,wrong,exp,
+            "Read the full sentence and check subject, tense and usage."))
+    for i,(stem,correct,wrong,exp) in enumerate(BLOOD,1):
+        rows.append(make(f"reason-blood-{i}","Reasoning",stem,correct,wrong,exp,
+            "Trace one family relationship at a time."))
+    for i in range(1,101):
+        # Independently generated arithmetic variants with exact formula-derived keys.
+        a,b=2+i%5,3+i%7
+        scale=i+4
+        total=(a+b)*scale; first=a*scale
+        rows.append(make(f"math-ratio-{i}","Quantitative aptitude",f"A total of {total} is divided in the ratio {a}:{b}. What is the first share?",first,
+            [first+2,first+4,first+6],f"Add the ratio parts: {a} + {b} = {a+b}. Each part is {total} divided by {a+b}, which is {scale}. Multiply by {a} to get {first}.",
+            "Individual share = total × share parts ÷ all parts."))
+        cost=100+20*i
+        pct=(5,10,15,20,25)[i%5]
+        sale=cost+cost*pct//100
+        rows.append(make(f"math-profit-{i}","Quantitative aptitude",f"An item costs ₹{cost} and sells for ₹{sale}. What is the profit percentage?",f"{pct}%",
+            [f"{pct+j}%" for j in (5,10,15)],f"Profit = {sale} − {cost} = {sale-cost}. Divide profit by cost price and multiply by 100. This gives {pct}%.",
+            "Profit percentage is calculated on the cost price."))
+        # Keep the total working days positive and exact.
+        days=2*(i+2)
+        rows.append(make(f"math-work-{i}","Quantitative aptitude",f"Two workers each take {days} days to finish a job alone. How many days do they take together?",days//2,
+            [days//2+j for j in (1,2,3)],f"Both work at the same speed. Together they complete twice as much work per day. Divide {days} by 2 to get {days//2} days.",
+            "Two equal workers halve the time."))
+        n=i+2; mult=2+i%6; other=n+3
+        rows.append(make(f"reason-analogy-{i}","Reasoning",f"If {n} is related to {n*mult} by multiplication, then {other} is related to which number using the same rule?",other*mult,
+            [other*mult+j for j in (2,4,6)],f"Divide {n*mult} by {n} to find the multiplier {mult}. Apply the same rule: {other} × {mult} = {other*mult}.",
+            "Find the rule in the first pair and apply it to the second."))
+    words=("CAT","DOG","HAT","PEN","SUN","MAP","KEY","BOX","CUP","FAN","BUS","JAR","BAG","INK","RAT","LOG","NET","PIN","TAP","VAN")
+    for i in range(1,81):
+        base=words[(i-1)%len(words)]; target=words[(i+6)%len(words)]; shift=1+(i-1)//len(words)
+        code=lambda w,k: "".join(chr(65+(ord(ch)-65+k)%26) for ch in w)
+        result=code(target,shift)
+        rows.append(make(f"reason-code-{i}","Reasoning",f"If {base} is coded as {code(base,shift)} by shifting every letter the same distance, how is {target} coded?",result,
+            [code(target,shift+j) for j in (1,2,3)],f"Every letter moves {shift} places forward in the alphabet, wrapping after Z. Shift each letter of {target} the same way to get {result}.",
+            "Use the same letter shift for every position."))
+    return rows
+
 def bank():
     rows = [make(f"gk-{i:03}", "General awareness", *r) for i,r in enumerate(GK,1)]
     rows += [make(f"en-{i:03}", "English", *r) for i,r in enumerate(EN,1)]
@@ -132,6 +184,8 @@ def bank():
         rows.append(make(f"en-agreement-{i}","English",f"In the simple present tense, which verb completes '{subject} ___ {tail} every day'?",third,
             [verb,verb+"ing",verb+"ed"],f"'{subject}' is singular. In the simple present tense, use the singular verb form '{third}' to describe a regular action.",
             "A singular subject usually takes a verb ending in s."))
+    from priority import classify
+    rows=[classify(q) for q in rows+additions()]
     ids=[q.id for q in rows]; hashes=[q.fingerprint for q in rows]
     if len(set(ids))!=len(ids) or len(set(hashes))!=len(hashes):
         raise ValueError("Duplicate original source identity.")
@@ -141,19 +195,38 @@ def bank():
 SUBJECTS={6:"General awareness",10:"Quantitative aptitude",14:"Reasoning",18:"English",22:"Mixed revision"}
 CRONS={f"0 {h-5} * * *":h for h in SUBJECTS} # 06:30/10:30/14:30/18:30/22:30 IST
 def choose(hour, day, used):
+    from collections import Counter
+    from priority import TOPICS, eligible
     rows=bank()
     rng=random.Random(f"exams-{day.isoformat()}-{hour}")
-    allowed=[q for q in rows if q.id not in used]
+    allowed=[q for q in rows if q.id not in used and eligible(q)]
     rng.shuffle(allowed)
+    # Prioritize historically observed topics using an explicit editorial
+    # weighting and consumption history, not fabricated exam-frequency scores.
+    counts=Counter(q.topic for q in rows if q.id in used and eligible(q))
+    def take(subject, selected, difficulty="Easy"):
+        candidates=[q for q in allowed if q.subject==subject and q.id not in {r.id for r in selected} and q.difficulty==difficulty]
+        if not candidates: return None
+        used_topics={q.topic for q in selected}
+        diverse=[q for q in candidates if q.topic not in used_topics]
+        candidates=diverse or candidates
+        chosen=min(candidates,key=lambda q: (counts[q.topic]/TOPICS[q.topic][1],-TOPICS[q.topic][1]))
+        counts[chosen.topic]+=1
+        return chosen
+    selected=[]
     if hour==22:
-        selected=[]
-        for subject in ("Quantitative aptitude","Reasoning","English"):
-            candidates=[q for q in allowed if q.subject==subject and q.difficulty=="Easy"]
-            if not candidates: raise RuntimeError("Reviewed mixed practice inventory exhausted.")
-            selected.append(candidates[0])
+        subjects=("General awareness","Quantitative aptitude","Reasoning","English")
+        start=day.toordinal()%len(subjects)
+        for subject in tuple(subjects[(start+i)%4] for i in range(3)):
+            q=take(subject,selected)
+            if q is None: raise RuntimeError("Reviewed mixed-topic inventory exhausted.")
+            selected.append(q)
         return selected
-    eligible=[q for q in allowed if q.subject==SUBJECTS[hour]]
-    easy=[q for q in eligible if q.difficulty=="Easy"]
-    medium=[q for q in eligible if q.difficulty=="Medium"]
-    if len(easy)<3: raise RuntimeError("Reviewed practice inventory exhausted; refill before publishing.")
-    return [easy[0],medium[0] if medium else easy[1],easy[2]]
+    subject=SUBJECTS[hour]
+    for i in range(3):
+        # Two easy posts, one medium where a different topic is available.
+        q=take(subject,selected,"Medium") if i==1 else None
+        if q is None: q=take(subject,selected)
+        if q is None: raise RuntimeError("Reviewed priority inventory exhausted; refill before publishing.")
+        selected.append(q)
+    return selected

@@ -24,7 +24,7 @@ def schema(fields, count):
         "type":"object","properties":fields,"required":list(fields),"additionalProperties":False}}
 
 def draft(client, questions):
-    records=[{"index":i,"subject":q.subject,"difficulty":q.difficulty,"source_stem":q.stem,
+    records=[{"index":i,"subject":q.subject,"topic":q.topic,"difficulty":q.difficulty,"source_stem":q.stem,
         "options":list(q.options),"source_answer":q.answer,"source_explanation":q.explanation,
         "source_tip":q.tip} for i,q in enumerate(questions,1)]
     draft_fields={"index":{"type":"integer"},"stem":{"type":"string"},"explanation":{"type":"string"}}

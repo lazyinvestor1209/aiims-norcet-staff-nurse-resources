@@ -15,21 +15,21 @@ simultaneous calls. No live scheduled posting until the owner enables it. GitHub
 may be delayed. Refuse execution outside the 90-minute delivery window or on a rerun.
 
 ## Rules
-- Use the six-card sky-blue 1080×1350 brand: question, detailed simple-English answer,
+- Use the six-card navy, ivory and amber 1080×1350 brand: question, detailed simple-English answer,
   question, detailed simple-English answer, unanswered comment challenge, promotion.
-- Put SSC-style practice and Easy/Medium at the top. No time of day printed. Use mainly
+- Put SSC CGL, PAST-EXAM TOPIC, ORIGINAL PRACTICE, the specific topic and Easy/Medium at the top. No time of day printed. Use mainly
   easy one-step questions, at most one Medium if available. Avoid misleading or
-  unverified previous-year labels; this first pool contains no authenticated PYQs.
+  unverified previous-year labels; this pool contains no authenticated PYQs. Topic sources and editorial weights are defined in priority.py; weights are not official historical question frequencies.
 - Gemini-first, using the existing secret and bounded alternate model. The model may
   draft wording/explanations only from the supplied public original practice records.
-  Keep options, answers, source IDs and difficulty immutable. Independent-model review must
+  Keep options, answers, source IDs, topic and difficulty immutable. Independent-model review must
   pass; numeric claims, basic format, duplicate history and rendering fit are checked.
   If Gemini is unavailable, rate limited, returns invalid data or review rejects it, use
   the exact original reviewed records. If the original bank is exhausted, stop safely,
   not repeat questions or invent unsupported facts. Refill and review the bank regularly.
-- The initial source bank has 442 original items (36 GK, 240 maths, 120 reasoning,
-  46 English). The relatively small GK/English pools need replenishment after about
-  11–12 full publishing days. Math/logic items are formula-generated variants.
+- The initial source bank has 1,005 eligible original items (57 GK, 540 maths, 307 reasoning,
+  101 English), spanning 16 supported topics. The GK pool needs replenishment after roughly
+  15 full publishing days; English after roughly 27. Topic-level exhaustion may arrive sooner. Math/logic items are formula-generated variants.
   Do not claim that these are unique official exam questions or that any number of SSC
   mock tests is already live on the website. Promotional card uses no unverified statistics.
 - Keep the Exams identity on every image. No unconfirmed Telegram link.
@@ -42,15 +42,14 @@ may be delayed. Refuse execution outside the 90-minute delivery window or on a r
 
 ## One-time setup
 Actions → **SarkariPe Exams Instagram automation** → Run workflow → main.
-1. Select **verify-existing-token**. This uses the existing Nursing repository
-   `IG_ACCESS_TOKEN` in a read-only account-discovery and quota check. No media creation.
-   The success marker is `EXAMS_ACCOUNT_VERIFIED`. If it succeeds, set repository
-   variable `EXAMS_IG_TOKEN_SOURCE=existing`. If it fails, do not replace/revoke Nursing's token.
-2. If existing authorization does not cover Exams, assign the professional Exams
-   Instagram asset to a suitable Meta system user with publishing permissions and generate
-   an appropriately scoped token if necessary. Store it as a GitHub Actions **secret**
-   `EXAMS_IG_ACCESS_TOKEN` (not a variable). Select **verify-dedicated-token**.
-   On success set variable `EXAMS_IG_TOKEN_SOURCE=dedicated`.
+1. Store the separate Exams Meta access token as a GitHub Actions **secret**
+   `EXAMS_IG_ACCESS_TOKEN` (not a variable). Do not reuse or revoke Nursing's token.
+   If necessary, assign the professional Exams Instagram asset to a suitable Meta
+   system user with publishing permissions and generate an appropriately scoped token.
+2. Select **verify-dedicated-token**. This is a read-only account and quota check;
+   no media creation. The success marker is `EXAMS_ACCOUNT_VERIFIED`.
+   Only the dedicated secret is available to verification and publishing; no fallback
+   to Nursing credentials. Separate tokens isolate credentials, not necessarily app quotas.
 3. Optional: set the numeric `EXAMS_IG_USER_ID` if discovery needs it; it is always checked
    against the exact Exams username. Never use Nursing's Instagram ID.
 4. Run **verify-gemini** to validate a live draft and inspect the six-card artifact.
