@@ -1,0 +1,106 @@
+/* Cross-exam discovery only. The exam engines, storage and scoring remain untouched. */
+(function(root){
+ 'use strict';
+ const AIIMS='https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf#page=11';
+ const SSC='https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=25';
+ const nursingPatterns=Object.freeze([
+  {id:'norcet-mains-practice',title:'NORCET Mains',stage:'Stage II',questions:160,minutes:180,correctMarks:1,penalty:1/3,source:AIIMS},
+  {id:'norcet-prelims-practice',title:'NORCET Prelims',stage:'Stage I',questions:100,minutes:90,correctMarks:1,penalty:1/3,source:AIIMS}
+ ]);
+ const finite=value=>Number.isFinite(value)&&value>0?value:null;
+ function nursingRows(row){
+  const series=row.data?.masterSeries,records=Array.isArray(series?.records)&&row.loaded?series.records:null;
+  return nursingPatterns.map(pattern=>{
+   // Active, scoreable records only. Historical/held versions are never counted.
+   const active=records?new Set(records.filter(r=>r.profile===pattern.id&&r.scoreable===pattern.questions&&typeof r.path==='string').map(r=>r.path)).size:null;
+   return {...pattern,family:row.f.id,familyName:row.f.name,count:active,status:active===null?'unavailable':active?'available':'upcoming',href:active?'./master-series.html':null};
+  });
+ }
+ function publishedRows(row){
+  const groups=new Map();
+  // Future manifests may group tests by stable seriesId. The current SSC
+  // manifest is deliberately absent, so nothing is promoted as published.
+  for(const test of row.catalog?.mocks||[]){
+   if(!test||typeof test.id!=='string'||typeof test.title!=='string')continue;
+   const key=typeof test.seriesId==='string'&&test.seriesId?test.seriesId:test.id;
+   if(!groups.has(key))groups.set(key,{id:key,family:row.f.id,familyName:row.f.name,title:typeof test.seriesTitle==='string'?test.seriesTitle:test.title,stage:typeof test.stage==='string'?test.stage:'Full mock',items:new Set(),questions:finite(test.questions),minutes:finite(test.minutes),correctMarks:finite(test.correctMarks),penalty:typeof test.penalty==='number'&&test.penalty>=0?test.penalty:null,href:null});
+   const g=groups.get(key);g.items.add(test.id);
+   // Only an explicitly provided local relative path can open a published series.
+   // Never accept external, protocol-relative, javascript: or traversal URLs.
+   const href=test.seriesHref;
+   if(typeof href==='string'&&/^\.\/[a-z0-9][a-z0-9_./?=&%-]*$/i.test(href)&&!href.includes('..')&&!href.includes('%2e')&&!href.includes('%2E'))g.href=href;
+   for(const field of ['questions','minutes','correctMarks'])if(g[field]!==finite(test[field]))g[field]=null;
+   if(g.penalty!==test.penalty)g.penalty=null;
+  }
+  return [...groups.values()].map(({items,...g})=>({...g,count:items.size,status:'available'}));
+ }
+ function plannedRows(row,tracks){
+  const status=row.loaded?'upcoming':'unavailable',count=row.loaded?0:null;
+  const common={family:row.f.id,familyName:row.f.name,count,status,href:null};
+  if(row.f.id!=='ssc')return [{...common,id:row.f.id+'-planned',title:row.f.name+' mock series',stage:'Planned'}];
+  const list=[];
+  for(const [short,full] of tracks){
+   if(short==='SSC CGL'){
+    list.push({...common,id:'ssc-cgl-tier1',title:'SSC CGL',stage:'Tier I',description:full,questions:100,minutes:60,correctMarks:2,penalty:.5,source:SSC});
+    list.push({...common,id:'ssc-cgl-tier2',title:'SSC CGL',stage:'Tier II',description:full});
+   }else list.push({...common,id:short.toLowerCase().replace(/[^a-z0-9]+/g,'-'),title:short,stage:'Exam series',description:full});
+  }
+  return list.length?list:[{...common,id:'ssc-planned',title:'SSC mock series',stage:'Planned'}];
+ }
+ function model(rows,tracks=[]){
+  const list=[];
+  for(const row of rows){
+   if(!row?.f)continue;
+   if(row.f.adapter==='legacy-nursing')list.push(...nursingRows(row));
+   else if(row.loaded&&Array.isArray(row.catalog?.mocks)&&row.catalog.mocks.length)list.push(...publishedRows(row));
+   else list.push(...plannedRows(row,tracks));
+  }
+  const weight={available:0,upcoming:1,unavailable:2};return list.sort((a,b)=>weight[a.status]-weight[b.status]);
+ }
+ const formatPenalty=value=>Math.abs(value-1/3)<1e-9?'⅓':String(value);
+ function render(surface,rows){
+  const tracks=root.SarkariPeSSC?.EXAM_TYPES||[],entries=model(rows,tracks),doc=surface.ownerDocument;
+  function n(tag,text='',cls=''){const el=doc.createElement(tag);if(text)el.textContent=text;if(cls)el.className=cls;return el;}
+  function link(text,href,cls=''){const a=n('a',text,cls);a.href=href;return a;}
+  const section=n('section','','ts-catalog'),hero=n('header','','ts-heading');
+  hero.append(n('p','EXPLORE TEST SERIES','kicker'),n('h1',rows.length===1&&rows[0].f.id==='ssc'?'SSC test series':'Test series'),n('p','Find full exam practice by exam and stage. Published tests are free to open; planned series are clearly labelled.','muted'));
+  section.append(hero);
+  const controls=n('div','','ts-controls'),searchLabel=n('label','Search test series','ts-search-label'),search=n('input','','ts-search');
+  search.type='search';search.placeholder='Search exam, stage or subject';search.autocomplete='off';searchLabel.append(search);controls.append(searchLabel);
+  const tabs=n('div','','ts-filters');tabs.setAttribute('aria-label','Filter by exam');
+  let selected='all';const families=[...new Map(entries.map(x=>[x.family,x.familyName])).entries()];
+  if(families.length>1){for(const [id,name] of [['all','All exams'],...families]){const b=n('button',name,'ts-filter');b.type='button';b.dataset.family=id;b.setAttribute('aria-pressed',String(id===selected));b.onclick=()=>{selected=id;for(const item of tabs.children)item.setAttribute('aria-pressed',String(item.dataset.family===selected));draw()};tabs.append(b)}controls.append(tabs)}
+  const statusLabel=n('label','Availability','ts-status-label'),statusFilter=n('select','','ts-status-filter');for(const [value,label] of [['all','All series'],['available','Available now'],['upcoming','Coming soon']]){const o=n('option',label);o.value=value;statusFilter.append(o)}statusLabel.append(statusFilter);controls.append(statusLabel);section.append(controls);
+  const result=n('p','','ts-result muted');result.setAttribute('role','status');const grid=n('div','','ts-grid');section.append(result,grid);
+  function card(item){
+   const a=n('article','','ts-card');a.dataset.seriesId=item.id;a.dataset.status=item.status;
+   const top=n('div','','ts-card-top'),badge=n('span',item.familyName,'ts-family'),state=n('span',item.status==='available'?'Free · Available':item.status==='upcoming'?'Coming soon':'Counts unavailable','ts-state');top.append(badge,state);
+   const title=n('h2',item.title),stage=n('span',item.stage,'ts-stage');a.append(top,title,stage);
+   if(item.description&&item.description!==item.title)a.append(n('p',item.description,'ts-description muted'));
+   const facts=n('div','','ts-facts'),metric=(value,label)=>{const box=n('div','','ts-fact');box.append(n('strong',value),n('span',label));return box};
+   facts.append(metric(item.count===null?'—':String(item.count),item.count===1?'published test':'published tests'));
+   if(finite(item.questions)!==null)facts.append(metric(String(item.questions),'questions/test'));
+   if(finite(item.minutes)!==null)facts.append(metric(String(item.minutes)+' min','duration'));
+   if(finite(item.questions)!==null&&finite(item.correctMarks)!==null)facts.append(metric(String(item.questions*item.correctMarks),'max marks'));
+   a.append(facts);
+   if(finite(item.correctMarks)!==null&&typeof item.penalty==='number')a.append(n('p','+'+item.correctMarks+' correct · '+(item.penalty===0?'No negative marking':'−'+formatPenalty(item.penalty)+' wrong'),'ts-marking muted'));
+   const actions=n('div','','ts-actions');
+   if(item.status==='available'&&item.href)actions.append(link('Open series ›',item.href,'ts-open'));
+   else if(item.status==='available')actions.append(n('span','Details will be available here.','muted'));
+   else if(item.status==='upcoming')actions.append(n('span','Tests not published yet.','muted'));
+   else actions.append(n('span','Try again later.','muted'));
+   if(item.source){const source=link('Official pattern',item.source,'ts-source');source.target='_blank';source.rel='noopener noreferrer';actions.append(source)}
+   a.append(actions);return a;
+  }
+  function draw(){
+   const term=search.value.trim().toLowerCase(),status=statusFilter.value;
+   const shown=entries.filter(x=>(selected==='all'||x.family===selected)&&(status==='all'||x.status===status)&&[x.title,x.stage,x.familyName,x.description||''].join(' ').toLowerCase().includes(term));
+   result.textContent=shown.length===1?'1 series':shown.length+' series';grid.replaceChildren();
+   if(!shown.length)grid.append(n('p','No test series match these filters. Try another search.','empty-state'));
+   else for(const item of shown)grid.append(card(item));
+  }
+  search.addEventListener('input',draw);statusFilter.addEventListener('change',draw);surface.replaceChildren(section);draw();return true;
+ }
+ const api=Object.freeze({model,render});
+ if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.SarkariPeTestCatalog=api;
+})(typeof window==='undefined'?globalThis:window);

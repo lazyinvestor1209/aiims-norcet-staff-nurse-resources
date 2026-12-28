@@ -24,7 +24,7 @@
   const view=master?'mocks':viewOf(p,url.hash);
   // Legacy resource URLs identify their owner, even if a different family is selected.
   if(master||doc)return {id:'nursing',view,explicit:null,legacy:true};
-  if(explicit)return {id:explicit,view:explicit==='all'&&['library','mocks'].includes(view)?'home':view,explicit,legacy:false};
+  if(explicit)return {id:explicit,view:explicit==='all'&&view==='library'?'home':view,explicit,legacy:false};
   if(view!=='home'||url.hash==='#daily-study')return {id:'nursing',view,explicit:null,legacy:true};
   if(/\/exams\.html$/.test(path))return {id:'all',view:'home',explicit:null,legacy:false};
   return {id:valid(preference)?preference:'all',view:'home',explicit:null,legacy:false};
@@ -33,7 +33,7 @@
   if(!valid(id))id='all';
   if(!pages.includes(view))view='home';
   const q=new URLSearchParams({exam:id});
-  if(id==='all'&&['library','mocks'].includes(view))view='home';
+  if(id==='all'&&view==='library')view='home';
   if(id==='nursing'&&view==='mocks')return './master-series.html';
   if(view!=='home')q.set(view,'1');
   for(const [key,value] of Object.entries(extra))if(key!=='exam'&&value!==null&&value!==undefined)q.set(key,String(value));
