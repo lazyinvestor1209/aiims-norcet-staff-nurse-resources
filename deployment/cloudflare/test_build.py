@@ -67,21 +67,26 @@ class SearchConsoleTest(unittest.TestCase):
     def test_production_only_and_idempotent(self):
         with tempfile.TemporaryDirectory() as temp:
             site = Path(temp)
-            homepage = site / "index.html"
-            original = "<html><head><title>Home</title></head><body>Practice</body></html>"
-            homepage.write_text(original, encoding="utf-8")
+            originals = {
+                "index.html": "<html><head><title>Home</title></head><body>Practice</body></html>",
+                "exams.html": "<html><head><title>Exams</title></head><body>All exams</body></html>",
+            }
+            for name, original in originals.items():
+                (site / name).write_text(original, encoding="utf-8")
             for env in ({}, {"CF_PAGES": "1", "CF_PAGES_BRANCH": "preview"},
                         {"CF_PAGES_BRANCH": "main"}):
                 with patch.dict("os.environ", env, clear=True):
                     add_search_console_verification(site)
-                self.assertEqual(homepage.read_text(encoding="utf-8"), original)
+                for name, original in originals.items():
+                    self.assertEqual((site / name).read_text(encoding="utf-8"), original)
             with patch.dict("os.environ", {"CF_PAGES": "1", "CF_PAGES_BRANCH": "main"}, clear=True):
                 add_search_console_verification(site)
                 add_search_console_verification(site)
-                result = homepage.read_text(encoding="utf-8")
-                self.assertEqual(result.count(SEARCH_CONSOLE_TAG), 1)
-                self.assertIn(SEARCH_CONSOLE_TAG, result.split("</head>")[0])
-                self.assertEqual(result.replace("  " + SEARCH_CONSOLE_TAG + "\n", ""), original)
+                for name, original in originals.items():
+                    result = (site / name).read_text(encoding="utf-8")
+                    self.assertEqual(result.count(SEARCH_CONSOLE_TAG), 1)
+                    self.assertIn(SEARCH_CONSOLE_TAG, result.split("</head>")[0])
+                    self.assertEqual(result.replace("  " + SEARCH_CONSOLE_TAG + "\n", ""), original)
 
 
 if __name__ == "__main__":
