@@ -1,0 +1,212 @@
+[
+  {
+    "id": "CHN-M05-20261228-111",
+    "difficulty": "Easy",
+    "key": "C",
+    "objective": "UV index interpretation",
+    "stem": "During a community weather-awareness session, residents ask what a higher ultraviolet index means. Which explanation is correct?",
+    "options": [
+      "The weather must be colder",
+      "Sun damage is less likely",
+      "There is greater potential for harmful ultraviolet exposure to skin and eyes",
+      "The index measures only air pollution"
+    ],
+    "rationales": [
+      "Air temperature and ultraviolet exposure are different measures.",
+      "A higher index indicates greater rather than lower potential for damage.",
+      "The UV index communicates the level of ultraviolet radiation and helps guide appropriate protection of skin and eyes.",
+      "Air pollution is measured using other indicators such as the air quality index."
+    ],
+    "source": "https://www.who.int/news-room/questions-and-answers/item/radiation-the-ultraviolet-%28uv%29-index",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-112",
+    "difficulty": "Medium",
+    "key": "D",
+    "objective": "School outdoor activity and sun protection",
+    "stem": "A school plans an outdoor event during a period when the location's UV index is high around solar noon. Which change reduces students' excessive sun exposure?",
+    "options": [
+      "Extend the event at the time of highest UV because it is convenient",
+      "Organize all activities under direct sun without protective clothing",
+      "Rely on a single application of sunscreen to extend the event",
+      "Arrange activities outside the peak UV period when practical, with shade and appropriate protective clothing"
+    ],
+    "rationales": [
+      "Increasing time at peak UV can increase exposure.",
+      "Direct exposure without protection increases the risk of sun damage.",
+      "Sunscreen is useful as part of protection but should not be used to justify staying longer in the sun.",
+      "Scheduling and shade reduce exposure, and clothing provides additional protection."
+    ],
+    "source": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-113",
+    "difficulty": "Difficult",
+    "key": "A",
+    "objective": "Cloud cover and UV advice",
+    "stem": "A local warning predicts a high UV index despite cool weather and light cloud. A teacher wants to cancel all sun-protection measures for an outdoor school activity because the children say the day feels cool. Which assessment is correct?",
+    "options": [
+      "The UV warning remains relevant because cloud and perceived temperature do not reliably indicate the amount of harmful UV; keep protection appropriate to the warning",
+      "Cool air neutralizes ultraviolet radiation so the school can ignore the index",
+      "Any cloud cover prevents significant UV from reaching the ground",
+      "The UV index is valid only when the sky is completely clear"
+    ],
+    "rationales": [
+      "UV radiation is different from warmth. Some UV passes through clouds, so the actual risk indicator should guide protection.",
+      "Cool weather does not remove the relevant radiation exposure.",
+      "Thin or broken cloud may provide limited protection.",
+      "The index remains useful under varying cloud and weather conditions."
+    ],
+    "source": "https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-114",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Protective sunglasses",
+    "stem": "A community health nurse teaches families how to select sunglasses to reduce sun exposure to the eyes. Which feature is most useful?",
+    "options": [
+      "The darkest tint regardless of protection information",
+      "Reliable protection against both UVA and UVB",
+      "The most fashionable colour of the frame",
+      "A clear lens with no UV protection"
+    ],
+    "rationales": [
+      "Tint darkness alone is not proof of UV protection.",
+      "Appropriate sunglasses filter UVA and UVB and help protect the eyes from damaging radiation.",
+      "Frame colour does not establish protection.",
+      "A lens without UV protection does not provide the intended protection from ultraviolet radiation."
+    ],
+    "source": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-115",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "Sunscreen as additional protection",
+    "stem": "A person plans a long outdoor work shift and asks whether sunscreen means shade and protective clothes are unnecessary. Which advice is accurate?",
+    "options": [
+      "Use sunscreen only to extend time spent in direct sunlight",
+      "Choose sunscreen that blocks only one type of UV radiation",
+      "Use appropriate broad-spectrum sunscreen together with shade and protective clothing",
+      "Use sunscreen instead of managing the timing and duration of outdoor exposure"
+    ],
+    "rationales": [
+      "Sunscreen should not be used to justify prolonged exposure.",
+      "Suitable broad-spectrum products protect against UVA and UVB.",
+      "Shade and clothing are important protective measures; sunscreen provides additional protection for exposed skin when used as directed.",
+      "Timing and exposure reduction remain important even with sunscreen."
+    ],
+    "source": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-116",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "Personal audio volume",
+    "stem": "A student listens to music on earphones at very high volume. What simple change helps protect hearing?",
+    "options": [
+      "Raise the volume when the music becomes quiet",
+      "Keep volume at maximum whenever using earphones",
+      "Increase the volume until people nearby cannot be heard",
+      "Keep the listening volume at a lower comfortable level"
+    ],
+    "rationales": [
+      "Increasing volume increases exposure.",
+      "Maximum settings can produce unnecessary sound exposure.",
+      "Blocking out surrounding conversation through loud playback can expose the ears to excessive sound.",
+      "Keeping volume lower is a practical way to reduce sound exposure. Duration also matters."
+    ],
+    "source": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-117",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "Headphone fit and ambient noise",
+    "stem": "A commuter repeatedly turns music louder because surrounding noise makes it difficult to hear. Which advice can help reduce the need for raising playback volume?",
+    "options": [
+      "Use well-fitted headphones with suitable noise-cancelling features where safely appropriate, and keep volume low",
+      "Use poorly fitted earphones and turn the volume higher",
+      "Choose headphones only for appearance, with no attention to fit",
+      "Raise the volume whenever background noise increases"
+    ],
+    "rationales": [
+      "Good fit and noise reduction may allow sound to be heard at lower playback levels. Stay aware of traffic and other safety hazards when needed.",
+      "Poor fit and louder playback can increase the required sound level.",
+      "The fit and sound-exposure features are relevant to safe listening.",
+      "Repeated volume increases can increase hearing risk."
+    ],
+    "source": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-118",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Quiet listening breaks",
+    "stem": "At a noisy entertainment venue, a young adult wants to reduce continuous exposure to loud sound. What simple action should the nurse recommend?",
+    "options": [
+      "Remain beside the loudspeaker throughout the event",
+      "Take periodic breaks in a quieter area",
+      "Use no breaks as long as music is enjoyable",
+      "Move closer to the loudest speaker between songs"
+    ],
+    "rationales": [
+      "Exposure can be greatest close to a sound source.",
+      "Quiet breaks reduce total time exposed to loud noise and form part of safe listening.",
+      "Enjoying music does not prevent sound-related injury.",
+      "Moving closer to a loud source increases exposure instead of reducing it."
+    ],
+    "source": "https://cdn.who.int/media/docs/default-source/documents/health-topics/deafness-and-hearing-loss/mls-brochure-english-2021.pdf#page=6",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-119",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "Recognizing potentially excessive noise",
+    "stem": "During an adolescent health session, students ask how to recognize that a recreational setting may be excessively loud when they have no sound meter. Which observation is useful?",
+    "options": [
+      "Normal conversation is easy across the room",
+      "The music sounds pleasant",
+      "People must raise their voices substantially to be heard by someone nearby",
+      "The venue's speakers are new"
+    ],
+    "rationales": [
+      "Easy conversation does not suggest the same level of concern as needing to shout.",
+      "Pleasant sound can still be loud enough to harm hearing.",
+      "Difficulty communicating at short distance is a practical warning that sound may be excessively loud. Reduce exposure and use appropriate protection.",
+      "Equipment age does not determine personal sound exposure."
+    ],
+    "source": "https://cdn.who.int/media/docs/default-source/documents/health-topics/deafness-and-hearing-loss/mls-brochure-english-2021.pdf#page=6",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-120",
+    "difficulty": "Difficult",
+    "key": "D",
+    "objective": "Sound exposure evaluation",
+    "stem": "A student says one pair of headphones is safer than another because its sound feels more comfortable. The student uses the comfortable pair for longer sessions and sometimes at higher volume. Which evaluation is most useful before drawing a safety conclusion?",
+    "options": [
+      "Compare the brand and purchase price only",
+      "Assess whether the listener prefers the sound quality",
+      "Consider the length of each listening session without measuring sound level",
+      "Consider both actual sound level and duration/frequency of exposure, using appropriate monitoring features"
+    ],
+    "rationales": [
+      "A brand or price does not establish safe personal exposure.",
+      "Sound quality and preference do not measure the sound energy reaching the ears.",
+      "Duration matters, but exposure also depends on loudness.",
+      "Both level and time, including repeated exposure, affect risk. Monitoring can help the student choose safer listening habits."
+    ],
+    "source": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  }
+]
