@@ -1,0 +1,221 @@
+{
+  "status": "Candidate only; further clinical, exact options and peer review mandatory",
+  "candidates": [
+    {
+      "position": 16,
+      "topic": "Folic acid timing in weekly low-dose methotrexate",
+      "stem": "An adult with rheumatoid arthritis has an authorized once-weekly methotrexate and once-weekly folic acid regimen. The patient asks whether both should be taken on Monday. The prescriber follows the usual NHS specialist-pharmacy regimen. What should the nurse clarify?",
+      "correct": "Give folic acid on a different day from methotrexate",
+      "distractors": [
+        "Take both together on Monday",
+        "Take folic acid only on the day methotrexate is missed",
+        "Stop folic acid once joint pain improves"
+      ],
+      "rationales": [
+        "The usual folic acid schedule deliberately uses a different day. Confirm the prescribed day rather than improvise.",
+        "The cited regimen avoids giving the supplement with methotrexate on the same day.",
+        "Folic acid is regularly prescribed to reduce adverse effects; it is not a substitute for a missed methotrexate dose.",
+        "Joint pain does not establish whether folate support is no longer needed."
+      ],
+      "source": "https://sps.nhs.uk/articles/using-folic-acid-with-methotrexate-in-rheumatoid-arthritis/"
+    },
+    {
+      "position": 19,
+      "topic": "Intact PIVC dressing renewal indication",
+      "stem": "An adult has a peripheral venous cannula that is still required. Its sterile transparent dressing is clean, dry, intact and allows inspection of the site. Under NICE site-care guidance, when is routine dressing replacement necessary?",
+      "correct": "When dressing integrity is lost rather than simply because a new day begins",
+      "distractors": [
+        "At every shift handover",
+        "Every 24 hours regardless of condition",
+        "After every medication administration"
+      ],
+      "rationales": [
+        "An intact transparent dressing may remain for the cannula's life. Inspect regularly and replace when compromised; remove the cannula when no longer needed.",
+        "Shift handover requires assessment, not automatic dressing replacement.",
+        "Daily replacement of an intact dressing is not required by this recommendation.",
+        "Medication administration does not ordinarily require a new intact dressing."
+      ],
+      "source": "https://www.nice.org.uk/guidance/cg139/chapter/Recommendations"
+    },
+    {
+      "position": 53,
+      "topic": "Alternative glycated marker when HbA1c invalid",
+      "stem": "An adult with type 2 diabetes has disturbed red-cell turnover, and the clinician confirms that HbA1c cannot reliably show the glucose trend. Serum protein concentration and turnover are suitable. Which laboratory marker can be considered instead under NICE NG28?",
+      "correct": "Fructosamine",
+      "distractors": [
+        "Serum ketones",
+        "Urinary albumin-to-creatinine ratio",
+        "Fasting C-peptide"
+      ],
+      "rationales": [
+        "Fructosamine measures glycated circulating proteins, so the clinical team can use it to assess glucose trends when HbA1c is invalid.",
+        "Ketones help assess ketosis and do not summarize the recent glucose trend.",
+        "Urinary albumin helps assess renal injury, not glycation over time.",
+        "C-peptide estimates endogenous insulin secretion and is not a substitute for glucose trend monitoring."
+      ],
+      "source": "https://www.nice.org.uk/guidance/ng28/chapter/Blood-glucose-management"
+    },
+    {
+      "position": 64,
+      "topic": "Routine immunization beneficiary list updates",
+      "stem": "At an Indian primary health centre, the annual household survey has already been completed. New births and pregnancies are being identified during routine field visits. Under the national immunization handbook for medical officers, which planned interval should be used to update the beneficiary list between annual surveys?",
+      "correct": "Every month",
+      "distractors": [
+        "Every three months",
+        "Every six months",
+        "Once annually at the next survey"
+      ],
+      "rationales": [
+        "Updating the beneficiary list monthly helps identify new eligible children and pregnant women before scheduled doses are missed.",
+        "A three-month microplan review is a different activity and should not delay list updates.",
+        "A headcount or microplan interval does not replace routine monthly list maintenance.",
+        "An annual survey is the starting population inventory; waiting for the next one could miss newly eligible families."
+      ],
+      "source": "https://www.nhm.gov.in/New_Updates_2018/NHM_Components/Immunization/Guildelines_for_immunization/Immunization_Handbook_for_Medical_Officers%202017.pdf#page=32"
+    },
+    {
+      "position": 70,
+      "topic": "Planned osteoarthritis follow-up for limited self-advocacy",
+      "stem": "A person with severe hip osteoarthritis has marked difficulty walking and cannot reliably arrange appointments because of cognitive impairment. An established treatment requires monitoring. How should the clinical team arrange follow-up according to NICE NG226?",
+      "correct": "Consider planned follow-up tailored to the person's needs",
+      "distractors": [
+        "Rely on the patient to initiate follow-up if symptoms worsen",
+        "Use the same review interval for every osteoarthritis patient",
+        "Defer review until the patient requests joint replacement"
+      ],
+      "rationales": [
+        "Difficulty seeking help, treatment monitoring needs and severe functional limitation support a planned individualized review.",
+        "Patient-initiated follow-up is suitable for many patients, but this patient's barriers make it unreliable.",
+        "Review needs differ with symptoms, treatment and ability to access care.",
+        "Follow-up supports current management, not only a later decision about surgery."
+      ],
+      "source": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations"
+    },
+    {
+      "position": 78,
+      "topic": "Lithium brand switch monitoring",
+      "stem": "A patient stable on lithium has to change to a different lithium brand. The replacement is approved by the prescriber. Which reason supports repeating initiation-like precautions and concentration monitoring?",
+      "correct": "Lithium preparations can differ in bioavailability",
+      "distractors": [
+        "Different brands necessarily have different active drug molecules",
+        "Lithium levels are unaffected by formulation changes",
+        "Brand switches prevent renal clearance of lithium completely"
+      ],
+      "rationales": [
+        "The amount of lithium reaching the circulation can differ between preparations; supervised switching requires the same precautions as starting treatment.",
+        "Lithium remains the active treatment; the concern is its delivery or absorption from different formulations.",
+        "Assuming interchangeable exposure could miss clinically significant changes.",
+        "The change does not eliminate renal clearance; monitoring considers renal function and measured concentrations."
+      ],
+      "source": "https://sps.nhs.uk/monitorings/lithium-monitoring/"
+    },
+    {
+      "position": 89,
+      "topic": "Falls exercise programme delivery choice",
+      "stem": "An older person is able to take part in supervised falls-prevention exercises but declines group sessions because they feel anxious around others. Which option may improve participation?",
+      "correct": "Offer individual supervised sessions if feasible",
+      "distractors": [
+        "Discharge the person from the programme",
+        "Ask them to attend group sessions before discussing alternatives",
+        "Replace the targeted programme with written information alone"
+      ],
+      "rationales": [
+        "NICE supports offering a choice of individual or group exercise delivery. An acceptable format can help the person continue a suitable programme.",
+        "Declining one format does not mean declining exercise altogether.",
+        "Discussing the barrier before insisting on group attendance respects patient preference.",
+        "Information can support exercise but does not replace indicated structured training."
+      ],
+      "source": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations"
+    },
+    {
+      "position": 122,
+      "topic": "Individualized target in chronic transfusion-dependent anemia",
+      "stem": "An adult with chronic anemia needs planned regular red-cell transfusions under a hematology team. Which principle applies to the hemoglobin threshold and target in this situation under NICE NG24?",
+      "correct": "Set an individualized threshold and target with the clinical team",
+      "distractors": [
+        "Use the same 70 g/L trigger for every chronic transfusion recipient",
+        "Use the acute coronary syndrome transfusion threshold without assessment",
+        "Use the same post-transfusion target regardless of chronic anemia type"
+      ],
+      "rationales": [
+        "Patients needing regular transfusions for chronic anemia form a distinct group. Their goals should reflect their condition and specialist plan.",
+        "The general restrictive threshold is not automatically suitable for this group.",
+        "A threshold for acute coronary syndrome addresses a different clinical population.",
+        "An individual's diagnosis, symptoms and treatment plan guide the target."
+      ],
+      "source": "https://www.nice.org.uk/guidance/ng24/chapter/Recommendations"
+    },
+    {
+      "position": 145,
+      "topic": "Repeated missed essential follow-up and child safeguarding",
+      "stem": "A child has a condition requiring essential scheduled follow-up. The clinic has explored access barriers, offered practical support and confirmed that appointments are available, but the child continues to miss the necessary reviews. What safeguarding concern should be considered with the team?",
+      "correct": "Possible neglect requiring appropriate assessment and support",
+      "distractors": [
+        "A diagnosis of intentional abuse is established without assessment",
+        "A specialist follow-up plan is unnecessary if the family misses visits",
+        "The child's future appointments should be withdrawn"
+      ],
+      "rationales": [
+        "Repeated absence from essential follow-up can be a warning sign of neglect. Explore the circumstances and use the local safeguarding process; a missed visit alone does not prove abuse.",
+        "A concern requires assessment, not an unsupported conclusion about intent.",
+        "The underlying need for healthcare remains despite missed appointments.",
+        "Withdrawing needed care could increase risk and is not a safeguarding response."
+      ],
+      "source": "https://www.nice.org.uk/guidance/cg89/chapter/Recommendations"
+    },
+    {
+      "position": 149,
+      "topic": "Saline infusion sonography not first-line HMB investigation",
+      "stem": "A woman presents with heavy menstrual bleeding. The gynecology team is selecting initial diagnostic investigations under NICE NG88. Which technique should not be selected routinely as a first-line diagnostic tool for heavy menstrual bleeding?",
+      "correct": "Saline infusion sonography",
+      "distractors": [
+        "Pelvic ultrasound when examination suggests larger fibroids",
+        "Outpatient hysteroscopy when history suggests an intracavity lesion",
+        "Full blood count to assess anemia"
+      ],
+      "rationales": [
+        "Saline infusion sonography is not recommended as the first diagnostic method for HMB; it may have other specific indications.",
+        "Pelvic ultrasound is appropriate in selected presentations such as suspected larger fibroids.",
+        "Hysteroscopy is an indicated initial investigation when symptoms suggest intracavity pathology.",
+        "Full blood count is part of routine HMB assessment, not a prohibited diagnostic test."
+      ],
+      "source": "https://www.nice.org.uk/guidance/ng88/chapter/recommendations"
+    },
+    {
+      "position": 151,
+      "topic": "Postoperative paracetamol oral versus IV route",
+      "stem": "A postoperative adult needs prescribed paracetamol, can swallow safely and has no indication that oral absorption is impaired. A colleague suggests IV paracetamol is necessarily more effective. Which interpretation is supported by NICE perioperative guidance?",
+      "correct": "Oral paracetamol is appropriate when the oral route can be used",
+      "distractors": [
+        "IV paracetamol is required after every operation",
+        "Oral paracetamol is appropriate only after pain has completely resolved",
+        "IV paracetamol must be continued until discharge"
+      ],
+      "rationales": [
+        "The guideline favors oral paracetamol before and after surgery and reserves IV administration for people unable to take oral medicines. It did not establish an effectiveness advantage for routine IV use.",
+        "Surgery alone is not an indication for IV administration.",
+        "Oral paracetamol can be part of active postoperative pain treatment.",
+        "Once the oral route is suitable, continuing IV therapy is not automatically required."
+      ],
+      "source": "https://www.nice.org.uk/guidance/ng180/chapter/Recommendations"
+    },
+    {
+      "position": 157,
+      "topic": "No routine urine retesting after resolved childhood UTI",
+      "stem": "A child has completed prescribed treatment for urinary tract infection and is now asymptomatic. There is no specific specialist indication for repeat infection testing. What routine urine testing approach is recommended by NICE NG224?",
+      "correct": "Do not routinely retest urine for infection in the asymptomatic child",
+      "distractors": [
+        "Repeat urine culture at every scheduled health visit",
+        "Arrange daily dipsticks for a month",
+        "Obtain a catheter urine culture before returning to school"
+      ],
+      "rationales": [
+        "After recovery, routine repeat urine testing for infection is not recommended in an asymptomatic child. New symptoms or specific follow-up indications require clinical assessment.",
+        "Universal repeated cultures after resolved UTI are not recommended.",
+        "Daily dipsticks do not add value to routine follow-up in this setting.",
+        "Catheter sampling is invasive and unnecessary without a clinical indication."
+      ],
+      "source": "https://www.nice.org.uk/guidance/ng224/chapter/Recommendations"
+    }
+  ]
+}
