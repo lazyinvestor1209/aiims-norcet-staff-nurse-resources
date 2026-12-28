@@ -1,0 +1,86 @@
+[
+  {
+    "id": "CHN-M05-20261228-016",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "Household special-care waste",
+    "stem": "During a household waste education session, a family asks which separate stream is used for expired medicines generated at home under India's Solid Waste Management Rules, 2026. What is the correct answer?",
+    "options": [
+      "Wet waste",
+      "Dry recyclables",
+      "Sanitary waste",
+      "Special care waste"
+    ],
+    "rationales": [
+      "Wet waste mainly includes biodegradable food and kitchen material.",
+      "Dry recyclables include materials such as clean paper, metal and plastic, not expired medicines.",
+      "Sanitary waste is a separate category that includes used sanitary products.",
+      "The 2026 rules include expired household medicines in special care waste. Follow local authorized collection arrangements."
+    ],
+    "source": "https://moef.gov.in/uploads/pdf-uploads/pdf_69a16e3b04c107.91022257.pdf#page=82",
+    "status": "Provisional replacement for independently flagged objective; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-042",
+    "difficulty": "Medium",
+    "key": "B",
+    "objective": "Waste collection maintains segregation",
+    "stem": "Residents separate household waste according to the 2026 solid waste rules. During collection, they notice that wet waste and dry waste are repeatedly tipped into the same section of the municipal vehicle. Which corrective action should the community nurse coordinate with the local body?",
+    "options": [
+      "Ask households to stop separating waste because collection is shared",
+      "Arrange covered compartmentalized collection that maintains separate waste streams during transport",
+      "Ask residents to dispose of wet waste into drains before collection",
+      "Record all collected waste as dry recyclables, regardless of its origin"
+    ],
+    "rationales": [
+      "Household segregation remains important and the collection process should support rather than reverse it.",
+      "The rules require local bodies to transport segregated waste without mixing the streams, using appropriate covered and compartmentalized vehicles.",
+      "Dumping waste into drains causes environmental and sanitation problems.",
+      "Incorrect classification prevents safe and appropriate processing."
+    ],
+    "source": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc2026129773501.pdf#page=108",
+    "status": "Provisional replacement for independently flagged objective; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-045",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "Material recovery facility function",
+    "stem": "A community sanitation committee is planning services for dry waste such as separated paper, plastics, metals and glass. Which facility is meant to receive these streams for further sorting and recovery under India's 2026 solid waste rules?",
+    "options": [
+      "Material Recovery Facility",
+      "Community compost pit for food waste",
+      "Sewage treatment plant",
+      "Household medicine-disposal container"
+    ],
+    "rationales": [
+      "A Material Recovery Facility sorts dry materials so recoverable items can be directed to appropriate recycling and further processing.",
+      "Compost facilities process appropriate biodegradable material rather than mixed dry recyclables.",
+      "A sewage treatment plant handles wastewater, not a municipal dry waste stream.",
+      "Special-care medicine collection is distinct from sorting ordinary recyclable materials."
+    ],
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219676&lang=1&reg=3",
+    "status": "Provisional replacement for independently flagged objective; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-055",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "Biodegradable waste processing",
+    "stem": "A village has a segregated stream of vegetable peels, leftover food and flowers. Which processing plan is most appropriate for this biodegradable stream under the 2026 solid waste framework?",
+    "options": [
+      "Burn the organic waste at the community collection site",
+      "Mix the stream with glass and metal for dry-waste sorting",
+      "Link the stream to appropriate composting or biomethanation arrangements",
+      "Send it to a landfill as the preferred routine option"
+    ],
+    "rationales": [
+      "Open burning creates pollution and wastes recoverable organic material.",
+      "Combining wet and dry streams makes recovery and processing more difficult.",
+      "The wet biodegradable stream can be processed through composting or biomethanation in suitable managed facilities.",
+      "The goal is appropriate treatment and recovery of organic material, not routine disposal of separated wet waste in landfill."
+    ],
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219676&lang=1&reg=3",
+    "status": "Provisional replacement for independently flagged objective; active and held semantic screen pending"
+  }
+]
