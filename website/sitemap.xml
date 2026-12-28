@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sarkaripe.pages.dev/</loc></url>
+  <url><loc>https://sarkaripe.pages.dev/exams?exam=all</loc></url>
+  <url><loc>https://sarkaripe.pages.dev/?exam=nursing</loc></url>
   <url><loc>https://sarkaripe.pages.dev/about</loc></url>
   <url><loc>https://sarkaripe.pages.dev/editorial</loc></url>
   <url><loc>https://sarkaripe.pages.dev/privacy</loc></url>

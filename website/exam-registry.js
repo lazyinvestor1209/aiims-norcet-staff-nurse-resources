@@ -39,12 +39,33 @@
   for(const [key,value] of Object.entries(extra))if(key!=='exam'&&value!==null&&value!==undefined)q.set(key,String(value));
   return (id==='nursing'?'./?':'./exams.html?')+q.toString();
  }
+ // Query-based exam and reader URLs share static HTML. Set one route-specific
+ // canonical after resolving the route; never modify the HTTP preview protection.
+ function applyRouteMetadata(selection,url){
+  const d=global.document,head=d.head;if(!head)return;
+  const p=url.searchParams,origin='https://sarkaripe.pages.dev',privateViews=['progress','metrics','saved','resume'];
+  const pending=selection.id==='ssc'&&!family('ssc')?.available;
+  const privateView=privateViews.includes(selection.view);
+  let canonical=new URL(selection.id==='nursing'?'/':'/exams',origin);
+  if(selection.view==='reader'){canonical.searchParams.set('doc',p.get('doc'));}
+  else{
+   canonical.searchParams.set('exam',selection.id);
+   if(selection.view!=='home'&&pages.includes(selection.view)&&!privateView)canonical.searchParams.set(selection.view,'1');
+  }
+  let link=head.querySelector('link[rel="canonical"]');if(!link){link=d.createElement('link');link.rel='canonical';head.append(link);}link.href=canonical.href;
+  let robots=head.querySelector('meta[name="robots"]');
+  if(pending||privateView){if(!robots){robots=d.createElement('meta');robots.name='robots';head.append(robots);}robots.content='noindex, follow';}
+  const desc=head.querySelector('meta[name="description"]');
+  if(desc&&selection.id==='ssc')desc.content=pending?'Explore upcoming SSC exam preparation on SarkariPe. SSC study resources are being prepared.':'Explore SSC exam preparation on SarkariPe.';
+  else if(desc&&selection.id==='all')desc.content='Choose your SarkariPe exam workspace. Free NORCET and Staff Nurse practice, with SSC preparation planned.';
+ }
  function boot(entry){
   const url=new URL(global.location.href),selection=resolve(url,getPreference()),p=url.searchParams;
   global.document.documentElement.dataset.exam=selection.id;
   // Persist only explicit valid choices, never legacy deep links or conflict URLs.
   if(selection.explicit)setPreference(selection.explicit);
   if(entry==='master')return selection;
+  applyRouteMetadata(selection,url);
   if(entry==='nursing'&&selection.id==='nursing'&&selection.view==='mocks'&&!selection.legacy){global.location.replace(new URL('./master-series.html',url).href);return selection;}
   const nursing=selection.id==='nursing';
   if((entry==='nursing'&&!nursing)||(entry==='shared'&&nursing)){
