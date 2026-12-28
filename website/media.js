@@ -43,13 +43,21 @@ function getCatalog(){if(!getCatalog.promise)getCatalog.promise=fetch('./site-ca
 function ownRepositoryUrl(url){
  try{const u=new URL(url);return ['github.com','raw.githubusercontent.com'].includes(u.hostname)&&MEDIA_REPO_ALIASES.some(repo=>u.pathname.toLowerCase().startsWith('/'+repo.toLowerCase()+'/'))}catch{return false}
 }
+// These ten reviewed local diagrams have an exact 640 × 300 intrinsic viewBox.
+// Reserve their responsive space before the catalog promise and image decoding;
+// arbitrary assets retain their existing behavior and still require the catalog.
+function pilotImageDimensions(resource){
+ return resource&&!resource.external&&/^Chapters\/Perioperative-Nursing\/Assets\/ibq-pilot-(?:00[1-9]|010)\.svg$/.test(resource.path||'')?[640,300]:null
+}
 function decorateImages(target,p){
  for(const img of target.querySelectorAll('img[src]')){
   const source=img.getAttribute('src'),r=resolveResource(source,p);
   img.removeAttribute('srcset');img.removeAttribute('sizes');img.removeAttribute('src');img.loading='lazy';img.decoding='async';
   if(!r||r.external&&(!r.url.startsWith('https:')||ownRepositoryUrl(r.url))){img.alt=img.alt||'Unsupported image';continue}
+  const dimensions=pilotImageDimensions(r);
+  if(dimensions){img.width=dimensions[0];img.height=dimensions[1];img.style.aspectRatio='auto 640 / 300';img.loading='eager'}
   const box=document.createElement('span');box.className='study-media';img.before(box);box.append(img);
-  const controls=document.createElement('span');controls.className='media-actions';box.append(controls);
+  const controls=document.createElement('span');controls.className='media-actions';if(dimensions)controls.style.minHeight='calc(44px + .7rem)';box.append(controls);
   function unavailable(){
    img.hidden=true;box.classList.add('media-unavailable');const notice=document.createElement('span');notice.className='media-notice';
    notice.textContent='Image unavailable: '+(img.alt||'study image');controls.replaceChildren(notice);
@@ -119,4 +127,4 @@ function scrollStudyFragment(root,hash){
  if(top<clearance)window.scrollBy({top:top-clearance,behavior:'instant'});
  return true;
 }
-if(typeof module!=='undefined')module.exports={resolveResource,studyDocumentPath,encodeRepoPath,diagramSource,findStudyFragment,studyFragmentTarget,scrollStudyFragment};
+if(typeof module!=='undefined')module.exports={pilotImageDimensions,resolveResource,studyDocumentPath,encodeRepoPath,diagramSource,findStudyFragment,studyFragmentTarget,scrollStudyFragment};
