@@ -10,6 +10,7 @@ from zoneinfo import ZoneInfo
 from urllib import request, parse, error
 from question_bank import load_bank, fingerprint, normalized_stem
 import approved_template as theme
+from recovery_event import event_mode
 
 ROOT=Path(__file__).resolve().parents[1]
 TZ=ZoneInfo("Asia/Kolkata")
@@ -383,10 +384,14 @@ def main():
         if event not in ("workflow_dispatch","push"): raise RuntimeError("Test publication requires manual dispatch or approved main integration push.")
         slot,h=test_slot_for(now)
     else:
-        if event!="schedule": raise RuntimeError("Live publication requires schedule or explicit test dispatch.")
+        if event not in ("schedule", "issue_comment"): raise RuntimeError("Live publication requires schedule, verified owner recovery or explicit test dispatch.")
         if os.environ.get("IG_PUBLISH_ENABLED","") not in ("","true"):
             print("Live scheduling paused; no account mutation."); return
-        slot,h=slot_for(now,os.environ.get("IG_CRON",""))
+        if event=="issue_comment":
+            if event_mode(now)!="recover": raise RuntimeError("Probe cannot publish.")
+            slot,h=slot_for(now,"30 4 * * *")
+        else:
+            slot,h=slot_for(now,os.environ.get("IG_CRON",""))
     if os.environ.get("GITHUB_RUN_ATTEMPT")!="1": raise RuntimeError("Reruns are blocked; use a new dispatch to reconcile a confirmed test.")
     repo_name=os.environ.get("GITHUB_REPOSITORY","")
     if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+",repo_name): raise RuntimeError("Invalid repository name.")
