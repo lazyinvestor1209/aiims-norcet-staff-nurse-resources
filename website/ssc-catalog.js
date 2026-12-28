@@ -17,10 +17,13 @@ profile('cgl-2026-tier2-paper1-session1',CGL+'#page=26',['quant','reasoning','en
 profile('chsl-2026-tier2-session1',CHSL+'#page=17',['quant','reasoning','english','general-awareness','computer'],[30,30,40,20,15],[30,30,40,20,15],3,1,['computer'])
 ]);
 const byId=(items,id)=>items.find(x=>x.id===id);
+const purpose=q=>q.purpose===undefined?'practice':q.purpose;
+function practiceQuestions(data){return (data?.questions||[]).filter(q=>purpose(q)==='practice')}
+function catalogCounts(data){const practice=practiceQuestions(data),mock=(data?.questions||[]).filter(q=>purpose(q)==='mock');return {total:practice.length+mock.length,practice:practice.length,mock:mock.length,chapters:(data?.chapters||[]).length,practiceChapters:new Set(practice.map(q=>q.chapterId)).size,mocks:(data?.mocks||[]).length}}
 function validate(data){
  need(data&&data.schema===1&&data.exam==='ssc','Invalid SSC schema');
  const chapters=list(data.chapters,'Missing chapters'),questions=list(data.questions,'Missing question bank'),mocks=list(data.mocks,'Missing mocks');
- const chapterIds=new Set,topicIds=new Set,questionIds=new Set,stems=new Set,mockIds=new Set;
+ const chapterIds=new Set,topicIds=new Set,questionIds=new Set,stems=new Set,mockIds=new Set,objectives=new Map,claimed=new Set;
  for(const ch of chapters){need(safeId(ch.id)&&nonempty(ch.name)&&safeId(ch.subject)&&!chapterIds.has(ch.id),'Invalid or duplicate chapter');chapterIds.add(ch.id);
  for(const t of list(ch.topics,'Missing topics')){need(safeId(t.id)&&nonempty(t.name)&&!topicIds.has(ch.id+':'+t.id),'Invalid topic');topicIds.add(ch.id+':'+t.id)}}
  for(const q of questions){need(qid(q.id)&&!questionIds.has(q.id)&&nonempty(q.text)&&!stems.has(norm(q.text)),'Invalid or duplicate question');
@@ -29,35 +32,127 @@ function validate(data){
  need(Number.isInteger(q.answer)&&q.answer>=0&&q.answer<4&&nonempty(q.rationale),'Answer/rationale required');
  need(q.reviewed===true&&q.source&&['original','official-reference','reported-adaptation'].includes(q.source.kind)&&nonempty(q.source.reference),'Unreviewed or missing provenance');
  need(Array.isArray(q.examProfiles)&&q.examProfiles.length>0&&q.examProfiles.every(x=>byId(profiles,x)?.subjects.includes(ch.subject)),'Invalid exam profile mapping');
+ need(['practice','mock'].includes(purpose(q)),'Invalid question purpose');
+ if(purpose(q)==='mock'){
+  need(safeId(q.mockId)&&q.source.kind==='original'&&nonempty(q.objective),'Mock-exclusive original and objective required');
+  need(Array.isArray(q.optionRationales)&&q.optionRationales.length===4&&q.optionRationales.every(nonempty),'Four mock option rationales required');
+  need(q.rationale===q.optionRationales.map((r,j)=>'ABCD'[j]+'. '+(j===q.answer?'Correct.':'Incorrect.')+' '+r).join('\n\n'),'Mock rationale alignment required');
+ }else need(q.mockId===undefined,'Practice question cannot have a mock owner');
+ if(nonempty(q.objective)){
+  const objective=norm(q.objective),previous=objectives.get(objective);
+  need(!previous||previous==='practice'&&purpose(q)==='practice','Duplicate mock learning objective');
+  objectives.set(objective,purpose(q));
+ }
  questionIds.add(q.id);stems.add(norm(q.text))}
  for(const m of mocks){need(safeId(m.id)&&!mockIds.has(m.id)&&nonempty(m.title)&&Number.isSafeInteger(m.version)&&m.version>=1,'Invalid mock identity');const p=byId(profiles,m.profileId);need(p,'Unknown profile');
+ need(m.seriesId===p.id&&nonempty(m.seriesTitle)&&nonempty(m.stage)&&m.questions===p.questions&&m.minutes===p.minutes&&m.correctMarks===p.mark&&m.penalty===p.penalty&&m.seriesHref==='./exams.html?exam=ssc&mocks=1&series='+p.id,'Invalid local mock manifest route or pattern');
  need(Array.isArray(m.questionIds)&&m.questionIds.length===p.questions&&new Set(m.questionIds).size===p.questions,'Incorrect mock size');
- let offset=0;for(let i=0;i<p.subjects.length;i++){for(const id of m.questionIds.slice(offset,offset+p.counts[i])){const q=byId(questions,id);need(q&&q.examProfiles.includes(p.id)&&byId(chapters,q.chapterId).subject===p.subjects[i],'Wrong fixed section question')}offset+=p.counts[i]}
+ let offset=0;for(let i=0;i<p.subjects.length;i++){
+  const histogram={easy:0,medium:0,difficult:0};
+  for(const id of m.questionIds.slice(offset,offset+p.counts[i])){
+   const q=byId(questions,id);need(q&&q.examProfiles.includes(p.id)&&byId(chapters,q.chapterId).subject===p.subjects[i],'Wrong fixed section question');
+   need(purpose(q)==='mock'&&q.mockId===m.id&&!claimed.has(q.id),'Mock-exclusive membership or reused question');claimed.add(q.id);histogram[q.difficulty]++;
+  }
+  const easy=Math.round(p.counts[i]*.4),medium=Math.round(p.counts[i]*.4);need(histogram.easy===easy&&histogram.medium===medium&&histogram.difficult===p.counts[i]-easy-medium,'Section editorial difficulty mix must be 40/40/20');offset+=p.counts[i];
+ }
  const histogram={easy:0,medium:0,difficult:0};for(const id of m.questionIds)histogram[byId(questions,id).difficulty]++;
  need(histogram.easy===Math.round(p.questions*.4)&&histogram.medium===Math.round(p.questions*.4)&&histogram.difficult===p.questions-histogram.easy-histogram.medium,'Editorial difficulty mix must be 40/40/20');
  mockIds.add(m.id)}
- need(data.questionCount===questions.length,'Question count does not match reviewed bank');
+ for(const q of questions)if(purpose(q)==='mock')need(claimed.has(q.id)&&mockIds.has(q.mockId),'Orphan mock question');
+ const counts=catalogCounts(data);need(data.questionCount===questions.length,'Question count does not match reviewed bank');
+ if(mocks.length||data.practiceQuestionCount!==undefined||data.mockQuestionCount!==undefined)need(data.practiceQuestionCount===counts.practice&&data.mockQuestionCount===counts.mock,'Practice/mock count mismatch');
  return data;
 }
 function sectionAt(p,elapsed){let cumulative=0;for(let i=0;i<p.mins.length;i++){cumulative+=p.mins[i]*60000;if(elapsed<cumulative)return i}return p.mins.length}
-function makeAttempt(data,mockId,now=Date.now()){validate(data);const m=byId(data.mocks,mockId);need(m,'Unknown mock');const p=byId(profiles,m.profileId);
- const snapshot=m.questionIds.map(id=>{const q=byId(data.questions,id);return {id:q.id,text:q.text,options:[...q.options],answer:q.answer,rationale:q.rationale}});
- return {schema:1,family:'ssc',id:m.id+'-'+m.version+'-'+now,profileId:p.id,mockId:m.id,mockVersion:m.version,startedAt:now,questionOrder:snapshot,answers:{},marked:[],completedAt:null};
+const copy=x=>JSON.parse(JSON.stringify(x));
+function attemptProfile(a){
+ const p=a.profileSnapshot||byId(profiles,a.profileId);
+ need(p&&p.id===a.profileId&&Array.isArray(p.subjects)&&Array.isArray(p.counts)&&Array.isArray(p.mins)&&Array.isArray(p.qualifying)&&p.subjects.length===p.counts.length&&p.counts.length===p.mins.length&&p.counts.every(x=>Number.isSafeInteger(x)&&x>0)&&p.mins.every(x=>Number.isFinite(x)&&x>0)&&p.counts.reduce((n,x)=>n+x,0)===a.questionOrder.length&&p.mins.reduce((n,x)=>n+x,0)===p.minutes&&Number.isFinite(p.mark)&&Number.isFinite(p.penalty),'Invalid attempt profile snapshot');return p;
 }
-function canUse(a,index,now){const p=byId(profiles,a.profileId);if(!p||a.completedAt!==null||!Number.isInteger(index)||index<0||index>=a.questionOrder.length)return false;
- const s=sectionAt(p,Math.max(0,now-a.startedAt)),start=p.counts.slice(0,s).reduce((n,x)=>n+x,0);return s<p.counts.length&&index>=start&&index<start+p.counts[s]}
-function choose(a,index,answer,now=Date.now()){need(canUse(a,index,now),'Section closed');need(answer===null||Number.isInteger(answer)&&answer>=0&&answer<4,'Invalid answer');const k=a.questionOrder[index].id;if(answer===null)delete a.answers[k];else a.answers[k]=answer;return a}
-function finish(a,now=Date.now()){if(a.completedAt===null)a.completedAt=now;const p=byId(profiles,a.profileId),sections=[];let offset=0;for(let i=0;i<p.counts.length;i++){let right=0,wrong=0,blank=0;for(const q of a.questionOrder.slice(offset,offset+p.counts[i])){const v=a.answers[q.id];if(v===undefined)blank++;else if(v===q.answer)right++;else wrong++}offset+=p.counts[i];sections.push({subject:p.subjects[i],qualifying:p.qualifying.includes(p.subjects[i]),right,wrong,blank,score:right*p.mark-wrong*p.penalty})}return {sections,score:sections.filter(x=>!x.qualifying).reduce((n,x)=>n+x.score,0),qualifying:sections.filter(x=>x.qualifying)}}
+function makeAttempt(data,mockId,now=Date.now(),mode='strict'){validate(data);const m=byId(data.mocks,mockId);need(m,'Unknown mock');const p=byId(profiles,m.profileId);
+ need(Number.isFinite(now)&&['strict','flexible'].includes(mode),'Invalid attempt mode or time');
+ const snapshot=m.questionIds.map(id=>{const q=byId(data.questions,id);return {id:q.id,text:q.text,options:[...q.options],answer:q.answer,rationale:q.rationale,optionRationales:[...q.optionRationales],chapterId:q.chapterId,topicId:q.topicId,difficulty:q.difficulty}});
+ // The timestamp is preserved for legacy recognition; a suffix prevents same-millisecond starts colliding.
+ const suffix=typeof g.crypto?.randomUUID==='function'?g.crypto.randomUUID():Math.random().toString(36).slice(2);
+ return {schema:1,family:'ssc',id:m.id+'-'+m.version+'-'+now+'-'+suffix,profileId:p.id,mockId:m.id,mockTitle:m.title,title:m.title,mockVersion:m.version,mode,profileSnapshot:copy(p),startedAt:now,elapsedMs:0,activeSince:now,activeBaseMs:0,pausedAt:null,lastIndex:0,questionOrder:snapshot,answers:{},marked:[],answerDays:{},lastAnswerDay:{},completedAt:null,result:null};
+}
+function attemptWindow(a,now=Date.now()){
+ const p=attemptProfile(a);need(Number.isFinite(now),'Invalid time');const limit=p.minutes*60000,mode=a.mode||'strict',paused=mode==='flexible'&&a.pausedAt!=null;
+ // A reload/clock adjustment must not refund any already observed elapsed time.
+ const prior=Number.isFinite(a.elapsedMs)?Math.max(0,a.elapsedMs):0;
+ let elapsed=prior;
+ if(a.completedAt!=null){if(!Number.isFinite(a.elapsedMs))elapsed=Math.max(0,a.completedAt-a.startedAt)}
+ else if(mode==='strict'){elapsed=Math.max(prior,now-a.startedAt)}
+ else if(!paused){const active=Number.isFinite(a.activeSince)?a.activeSince:a.startedAt,base=Number.isFinite(a.activeBaseMs)?a.activeBaseMs:0;elapsed=Math.max(prior,base+Math.max(0,now-active))}
+ a.elapsedMs=Math.min(limit,Math.max(0,elapsed));
+ const remainingMs=Math.max(0,limit-a.elapsedMs),expired=remainingMs===0,section=mode==='strict'?sectionAt(p,a.elapsedMs):-1;
+ const first=mode==='strict'?p.counts.slice(0,section).reduce((n,x)=>n+x,0):0,last=mode==='strict'?first+(p.counts[section]||0):a.questionOrder.length;
+ const sectionRemainingMs=mode==='strict'?Math.max(0,p.mins.slice(0,section+1).reduce((n,x)=>n+x,0)*60000-a.elapsedMs):remainingMs;
+ return {section,first,last,remainingMs,expired,paused,elapsedMs:a.elapsedMs,sectionRemainingMs};
+}
+function canUse(a,index,now=Date.now()){if(a.completedAt!==null||!Number.isInteger(index)||index<0||index>=a.questionOrder.length)return false;
+ const w=attemptWindow(a,now);return !w.expired&&!w.paused&&index>=w.first&&index<w.last;}
+function choose(a,index,answer,now=Date.now()){need(canUse(a,index,now),'Section closed');need(answer===null||Number.isInteger(answer)&&answer>=0&&answer<4,'Invalid answer');const k=a.questionOrder[index].id;a.lastIndex=index;
+ if(answer===null)delete a.answers[k];else{
+  a.answers[k]=answer;const day=dayAt(new Date(now));a.answerDays||={};a.lastAnswerDay||={};const days=a.answerDays[k]||[];if(!days.includes(day))days.push(day);a.answerDays[k]=days;a.lastAnswerDay[k]=day;
+ }return a}
+function mark(a,index,marked,now=Date.now()){need(canUse(a,index,now),'Section closed');need(typeof marked==='boolean','Invalid review mark');const id=a.questionOrder[index].id;a.marked=(a.marked||[]).filter(x=>x!==id);if(marked)a.marked.push(id);return a;}
+function pause(a,now=Date.now()){need(a.mode==='flexible'&&a.completedAt===null,'Pause is available only in flexible practice');const w=attemptWindow(a,now);need(!w.expired&&!w.paused,'Cannot pause this attempt');a.activeBaseMs=w.elapsedMs;a.activeSince=null;a.pausedAt=now;return a;}
+function resume(a,now=Date.now()){need(a.mode==='flexible'&&a.completedAt===null&&a.pausedAt!=null,'Cannot resume this attempt');const w=attemptWindow(a,now);need(!w.expired,'Attempt expired');a.activeBaseMs=w.elapsedMs;a.activeSince=now;a.pausedAt=null;return a;}
+function finish(a,now=Date.now()){
+ if(a.completedAt!=null&&a.result)return copy(a.result);
+ const p=attemptProfile(a),w=attemptWindow(a,now);
+ if(a.completedAt===null)a.completedAt=Math.max(a.startedAt,now);
+ const sections=[];let offset=0;
+ for(let i=0;i<p.counts.length;i++){let right=0,wrong=0,blank=0;for(const q of a.questionOrder.slice(offset,offset+p.counts[i])){const v=a.answers[q.id];if(v===undefined)blank++;else if(v===q.answer)right++;else wrong++}offset+=p.counts[i];sections.push({subject:p.subjects[i],qualifying:p.qualifying.includes(p.subjects[i]),right,wrong,blank,score:right*p.mark-wrong*p.penalty})}
+ a.result={sections,score:sections.filter(x=>!x.qualifying).reduce((n,x)=>n+x.score,0),qualifying:sections.filter(x=>x.qualifying),right:sections.reduce((n,x)=>n+x.right,0),wrong:sections.reduce((n,x)=>n+x.wrong,0),blank:sections.reduce((n,x)=>n+x.blank,0),elapsedMs:w.elapsedMs};
+ return copy(a.result);
+}
 const storageKey='sarkaripe-exam:ssc:attempts:v1';
 function load(storage){try{const x=JSON.parse(storage.getItem(storageKey)||'[]');return Array.isArray(x)?x.filter(a=>a&&a.family==='ssc'&&a.schema===1):[]}catch{return []}}
-function save(storage,a){need(a.family==='ssc'&&a.schema===1,'Wrong family');const entries=load(storage).filter(x=>x.id!==a.id);entries.push(a);storage.setItem(storageKey,JSON.stringify(entries))}
-
+function save(storage,a){need(a.family==='ssc'&&a.schema===1,'Wrong family');const previous=load(storage),prior=previous.find(x=>x.id===a.id);
+ // A stale tab must not replace a completed result or reset observed elapsed time.
+ if(prior?.completedAt!=null)return;
+ if(Number.isFinite(prior?.elapsedMs)&&Number.isFinite(a.elapsedMs))a.elapsedMs=Math.max(a.elapsedMs,prior.elapsedMs);
+ const entries=previous.filter(x=>x.id!==a.id);entries.push(a);storage.setItem(storageKey,JSON.stringify(entries))}
 const practiceKey='sarkaripe-exam:ssc:practice:v1';
 const dayKey='sarkaripe-exam:ssc:study-day-v1:';
 function dayAt(d=new Date()){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')}
-function practiceRecords(storage){try{const rows=JSON.parse(storage.getItem(practiceKey)||'[]');return Array.isArray(rows)?rows.filter(r=>r&&qid(r.id)&&/^\d{4}-\d{2}-\d{2}$/.test(r.day)&&Number.isInteger(r.answer)&&r.answer>=0&&r.answer<4&&typeof r.correct==='boolean'):[]}catch{return []}}
-function recordPractice(storage,q,answer,date=new Date()){need(qid(q.id)&&q.reviewed===true&&Number.isInteger(answer)&&answer>=0&&answer<4,'Invalid reviewed answer');const day=dayAt(date),entries=practiceRecords(storage).filter(r=>!(r.id===q.id&&r.day===day));entries.push({id:q.id,day,answer,correct:answer===q.answer,chapterId:q.chapterId,topicId:q.topicId});storage.setItem(practiceKey,JSON.stringify(entries));storage.setItem(dayKey+day,'1');return entries.at(-1)}
-function practiceSummary(storage,data,date=new Date()){const ids=new Set(data.questions.map(q=>q.id)),records=practiceRecords(storage).filter(r=>ids.has(r.id));const today=dayAt(date);const monday=new Date(date);monday.setDate(monday.getDate()-(monday.getDay()+6)%7);const start=dayAt(monday),month=today.slice(0,7);const stats=rows=>{const correct=rows.filter(r=>r.correct).length,solved=rows.length;return {solved,correct,incorrect:solved-correct,graded:solved,accuracy:solved?correct/solved:null,unanswered:0,unknown:0}};return {unique:new Set(records.map(r=>r.id)).size,daily:stats(records.filter(r=>r.day===today)),weekly:stats(records.filter(r=>r.day>=start&&r.day<=today)),monthly:stats(records.filter(r=>r.day.slice(0,7)===month&&r.day<=today))}}
-const api=Object.freeze({practiceKey,practiceRecords,recordPractice,practiceSummary,profiles,validate,sectionAt,makeAttempt,canUse,choose,finish,load,save,storageKey});
+const validDay=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s);
+function practiceRecords(storage){try{const rows=JSON.parse(storage.getItem(practiceKey)||'[]');return Array.isArray(rows)?rows.filter(r=>r&&qid(r.id)&&validDay(r.day)&&Number.isInteger(r.answer)&&r.answer>=0&&r.answer<4&&typeof r.correct==='boolean'):[]}catch{return []}}
+function recordPractice(storage,q,answer,date=new Date()){need(qid(q.id)&&purpose(q)==='practice'&&q.reviewed===true&&Number.isInteger(answer)&&answer>=0&&answer<4,'Invalid reviewed practice answer');const day=dayAt(date),entries=practiceRecords(storage).filter(r=>!(r.id===q.id&&r.day===day));entries.push({id:q.id,day,answer,correct:answer===q.answer,chapterId:q.chapterId,topicId:q.topicId});storage.setItem(practiceKey,JSON.stringify(entries));storage.setItem(dayKey+day,'1');return entries.at(-1)}
+function summary(records,date){
+ const today=dayAt(date),monday=new Date(date);monday.setDate(monday.getDate()-(monday.getDay()+6)%7);const start=dayAt(monday),month=today.slice(0,7);
+ const stats=rows=>{const correct=rows.filter(r=>r.correct===true).length,incorrect=rows.filter(r=>r.correct===false).length,solved=rows.length,graded=correct+incorrect;return {solved,correct,incorrect,graded,accuracy:graded?correct/graded:null,unanswered:0,unknown:solved-graded}};
+ return {unique:new Set(records.map(r=>r.id)).size,daily:stats(records.filter(r=>r.day===today)),weekly:stats(records.filter(r=>r.day>=start&&r.day<=today)),monthly:stats(records.filter(r=>r.day.slice(0,7)===month&&r.day<=today))};
+}
+function practiceSummary(storage,data,date=new Date()){const ids=new Set(practiceQuestions(data).map(q=>q.id));return summary(practiceRecords(storage).filter(r=>ids.has(r.id)),date)}
+function recordMockActivity(storage,a,index,now=Date.now()){
+ const id=a.questionOrder?.[index]?.id,day=a.lastAnswerDay?.[id];if(a.completedAt!=null||!qid(id)||!Number.isInteger(a.answers?.[id])||!validDay(day)||!a.answerDays?.[id]?.includes(day))return false;
+ storage.setItem(dayKey+day,'1');return true;
+}
+function activitySummary(storage,data,date=new Date()){
+ const ids=new Set(practiceQuestions(data).map(q=>q.id)),byDay=new Map;
+ const key=(id,day)=>id+'|'+day;
+ for(const r of practiceRecords(storage))if(ids.has(r.id))byDay.set(key(r.id,r.day),r);
+ for(const a of load(storage)){
+  if(!Array.isArray(a.questionOrder)||!a.answerDays||typeof a.answerDays!=='object')continue;
+  const completed=a.completedAt!=null;
+  for(const q of a.questionOrder){
+   if(!qid(q.id)||!Array.isArray(a.answerDays[q.id]))continue;
+   for(const day of a.answerDays[q.id]){
+    if(!validDay(day))continue;
+    let correct=null,completedAt=null;
+    // Only the final answered choice of a submitted attempt is graded; an earlier study day or cleared response remains studied but ungraded.
+    const answer=a.answers?.[q.id];
+    if(completed&&a.lastAnswerDay?.[q.id]===day&&Number.isInteger(answer)&&answer>=0&&answer<4&&Number.isInteger(q.answer)){correct=answer===q.answer;completedAt=a.completedAt}
+    const k=key(q.id,day),prev=byDay.get(k);
+    if(!prev||correct!==null&&(prev.correct===null||completedAt>=(prev.completedAt??0)))byDay.set(k,{id:q.id,day,correct,completedAt});
+   }
+  }
+ }
+ const rows=[...byDay.values()],days={};for(const r of rows)(days[r.day]??=[]).push(r.id);return {...summary(rows,date),days};
+}
+const api=Object.freeze({practiceKey,practiceRecords,recordPractice,practiceSummary,practiceQuestions,catalogCounts,activitySummary,recordMockActivity,profiles,validate,sectionAt,makeAttempt,attemptWindow,canUse,choose,mark,pause,resume,finish,load,save,storageKey});
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else g.SarkariPeSSCData=api;
 })(typeof window==='undefined'?globalThis:window);

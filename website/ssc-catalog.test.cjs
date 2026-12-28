@@ -7,9 +7,9 @@ assert.equal(reviewed.questionCount,20);assert.equal(reviewed.chapters.length,1)
 for(const q of reviewed.questions){assert.equal(q.optionRationales.length,4);assert.equal(q.optionRationales.every(x=>typeof x==='string'&&x.trim().length>0),true);assert.equal(q.rationale.includes(String.fromCharCode(65+q.answer)+'. Correct.'),true)}
 for(const p of S.profiles){
  const chapters=p.subjects.map(id=>({id,name:id,subject:id,topics:[{id:'fixture',name:'Test fixture'}]}));
- let pos=0;const questions=p.counts.flatMap((n,i)=>Array.from({length:n},()=>{const j=pos++;return {id:'ssc:q-'+j,chapterId:p.subjects[i],topicId:'fixture',text:'Synthetic fixture only '+j,difficulty:j<Math.round(p.questions*.4)?'easy':j<2*Math.round(p.questions*.4)?'medium':'difficult',options:['a','b','c','d'],answer:0,rationale:'Test fixture only',reviewed:true,source:{kind:'original',reference:'synthetic fixture'},examProfiles:[p.id]}}));
- const mock={id:'fixture',title:'Fixture',profileId:p.id,version:1,questionIds:questions.map(q=>q.id)};
- const d={...empty,chapters,questions,mocks:[mock],questionCount:questions.length};S.validate(d);
+ let pos=0;const questions=p.counts.flatMap((n,i)=>Array.from({length:n},(_,k)=>{const j=pos++,optionRationales=['synthetic correct','synthetic wrong B','synthetic wrong C','synthetic wrong D'];return {id:'ssc:q-'+j,chapterId:p.subjects[i],topicId:'fixture',text:'Synthetic fixture only '+j,objective:'Synthetic objective '+j,difficulty:k<Math.round(n*.4)?'easy':k<2*Math.round(n*.4)?'medium':'difficult',options:['a','b','c','d'],answer:0,rationale:optionRationales.map((r,l)=>'ABCD'[l]+'. '+(l===0?'Correct.':'Incorrect.')+' '+r).join('\n\n'),optionRationales,reviewed:true,source:{kind:'original',reference:'synthetic fixture'},examProfiles:[p.id],purpose:'mock',mockId:'fixture'}}));
+ const mock={id:'fixture',title:'Fixture',profileId:p.id,version:1,questionIds:questions.map(q=>q.id),seriesId:p.id,seriesTitle:'Fixture series',stage:'Fixture stage',questions:p.questions,minutes:p.minutes,correctMarks:p.mark,penalty:p.penalty,seriesHref:'./exams.html?exam=ssc&mocks=1&series='+p.id};
+ const d={...empty,chapters,questions,mocks:[mock],questionCount:questions.length,practiceQuestionCount:0,mockQuestionCount:questions.length};S.validate(d);
  const a=S.makeAttempt(d,mock.id,1000);S.choose(a,0,0,1001);S.choose(a,1,1,1002);
  assert.throws(()=>S.choose(a,p.counts[0],0,1002),/closed/);
  assert.equal(S.canUse(a,0,1000+p.mins[0]*60000),false);assert.equal(S.canUse(a,p.counts[0],1000+p.mins[0]*60000),true);
@@ -19,3 +19,75 @@ for(const p of S.profiles){
 }
 const q={id:'ssc:actual-fixture',chapterId:'a',topicId:'b',reviewed:true,answer:0};let kv=new Map,storage={getItem:k=>kv.get(k)||null,setItem:(k,v)=>kv.set(k,v)};const date=new Date(2026,11,28,12);S.recordPractice(storage,q,1,date);S.recordPractice(storage,q,0,date);assert.equal(S.practiceSummary(storage,{questions:[q]},date).unique,1);assert.equal(S.practiceSummary(storage,{questions:[q]},date).daily.correct,1);assert.equal(kv.get('sarkaripe-exam:ssc:study-day-v1:2026-12-28'),'1');assert.equal([...kv.keys()].every(k=>k.startsWith('sarkaripe-exam:ssc:')),true);
 console.log('SSC inactive schema, four official profiles, unique reviewed questions, difficulty/section gates, scoring, snapshot and namespace passed');
+
+// Isolated mixed inventory: retain the twenty original practice objects unchanged.
+const real=structuredClone(require('./ssc-catalog.json')),p=S.profiles[0],id='fixture-cgl';
+function synthetic(){
+ const data=structuredClone(real),chapters=p.subjects.map(subject=>({id:'fixture-'+subject,name:'Synthetic '+subject,subject,topics:[{id:'fixture',name:'Synthetic fixture only'}]}));
+ const questions=p.subjects.flatMap((subject,i)=>Array.from({length:25},(_,j)=>{
+  const index=i*25+j,answer=index%4,optionRationales=['Explanation A','Explanation B','Explanation C','Explanation D'];
+  return {id:'ssc:synthetic-'+index,chapterId:'fixture-'+subject,topicId:'fixture',objective:'Synthetic objective '+index,difficulty:j<10?'easy':j<20?'medium':'difficult',text:'Synthetic test question '+index,options:['A text','B text','C text','D text'],answer,rationale:optionRationales.map((r,k)=>'ABCD'[k]+'. '+(k===answer?'Correct.':'Incorrect.')+' '+r).join('\n\n'),optionRationales,reviewed:true,source:{kind:'original',reference:'Synthetic unit fixture only'},examProfiles:[p.id],purpose:'mock',mockId:id};
+ }));
+ data.chapters.push(...chapters);data.questions.push(...questions);data.mocks.push({id,title:'Synthetic test only',profileId:p.id,version:1,questionIds:questions.map(q=>q.id),seriesId:p.id,seriesTitle:'Synthetic series',stage:'Tier I',questions:100,minutes:60,correctMarks:2,penalty:.5,seriesHref:'./exams.html?exam=ssc&mocks=1&series='+p.id});data.questionCount=120;data.practiceQuestionCount=20;data.mockQuestionCount=100;return data;
+}
+const m=synthetic();S.validate(m);assert.deepEqual(S.practiceQuestions(m),real.questions);assert.deepEqual(S.catalogCounts(m),{total:120,practice:20,mock:100,chapters:5,practiceChapters:1,mocks:1});assert.deepEqual(S.catalogCounts(real),{total:20,practice:20,mock:0,chapters:1,practiceChapters:1,mocks:0});
+const invalid=(change,re)=>{const d=synthetic();change(d);assert.throws(()=>S.validate(d),re)};
+invalid(d=>d.mocks[0].questionIds[0]=d.questions[0].id,/section|exclusive/);
+invalid(d=>d.mocks[0].questionIds[1]=d.mocks[0].questionIds[0],/size/);
+invalid(d=>d.questions[20].text='  '+d.questions[0].text.toUpperCase()+'  ',/duplicate/);
+invalid(d=>d.questions[20].objective=d.questions[0].objective.toUpperCase(),/Duplicate mock learning objective/);
+invalid(d=>d.questions[20].purpose='practice',/mock owner|exclusive/);
+invalid(d=>d.questions[20].mockId='another-mock',/membership/);
+invalid(d=>{d.mocks=[]},/Orphan/);
+invalid(d=>d.questions[20].optionRationales.pop(),/Four mock option rationales/);
+invalid(d=>d.questions[20].rationale='Misaligned',/alignment/);
+invalid(d=>d.questions[20].source.kind='official-reference',/Mock-exclusive original/);
+invalid(d=>d.questions[20].reviewed=false,/Unreviewed/);
+invalid(d=>d.mocks[0].seriesHref='https://example.invalid/',/manifest route/);
+invalid(d=>d.mocks[0].minutes=59,/manifest route/);
+invalid(d=>d.mockQuestionCount=99,/count mismatch/);
+invalid(d=>d.questionCount=121,/count does not match/);
+invalid(d=>{d.questions[20].difficulty='medium';d.questions[55].difficulty='easy'},/Section editorial/);
+invalid(d=>{const a=d.mocks[0].questionIds;[a[0],a[25]]=[a[25],a[0]]},/Wrong fixed section/);
+invalid(d=>d.mocks.push({...d.mocks[0],id:'another-mock'}),/membership/);
+const store=()=>{const map=new Map;return {map,getItem:k=>map.get(k)||null,setItem:(k,v)=>map.set(k,v)}};
+const st=store(),day0=new Date(2026,11,28,12),start=+day0;
+const strict=S.makeAttempt(m,id,start,'strict');
+assert.equal(strict.mockTitle,'Synthetic test only');assert.equal(strict.result,null);assert.equal(strict.profileSnapshot.minutes,60);
+assert.deepEqual(S.attemptWindow(strict,start),{section:0,first:0,last:25,remainingMs:3600000,expired:false,paused:false,elapsedMs:0,sectionRemainingMs:900000});
+assert.throws(()=>S.choose(strict,25,0,start),/closed/);assert.throws(()=>S.mark(strict,25,true,start),/closed/);assert.throws(()=>S.pause(strict,start),/flexible/);
+S.choose(strict,0,0,start+1000);assert.equal(S.recordMockActivity(st,strict,0,start+1000),true);S.choose(strict,0,0,start+2000);S.recordMockActivity(st,strict,0,start+2000);
+S.choose(strict,1,0,start+3000);S.recordMockActivity(st,strict,1,start+3000);S.mark(strict,1,true,start+3000);assert.deepEqual(strict.marked,['ssc:synthetic-1']);S.mark(strict,1,false,start+3000);assert.deepEqual(strict.marked,[]);
+S.choose(strict,2,2,start+4000);S.recordMockActivity(st,strict,2,start+4000);S.choose(strict,2,null,start+5000);assert.equal(S.recordMockActivity(st,strict,2,start+5000),false);
+S.recordPractice(st,m.questions[0],m.questions[0].answer,day0);assert.throws(()=>S.recordPractice(st,m.questions[20],0,day0),/practice/);S.save(st,strict);
+assert.equal(S.practiceSummary(st,m,day0).daily.solved,1);let aStats=S.activitySummary(st,m,day0);assert.deepEqual(aStats.daily,{solved:4,correct:1,incorrect:0,graded:1,accuracy:1,unanswered:0,unknown:3});assert.equal(aStats.days['2026-12-28'].length,4);
+const restored=S.load(st)[0];const locked=S.attemptWindow(restored,start+900000);assert.equal(locked.section,1);assert.equal(locked.first,25);assert.equal(locked.last,50);assert.equal(locked.sectionRemainingMs,900000);
+assert.equal(S.canUse(restored,0,start+900000),false);assert.equal(S.canUse(restored,25,start+900000),true);
+assert.equal(S.attemptWindow(restored,start+1000).section,1); // clock rollback never reopens a locked section
+S.choose(restored,25,1,start+900000);S.recordMockActivity(st,restored,25,start+900000);
+assert.equal(S.attemptWindow(restored,start+1800000).section,2);assert.equal(S.attemptWindow(restored,start+2700000).section,3);assert.equal(S.attemptWindow(restored,start+3600000).expired,true);
+assert.throws(()=>S.choose(restored,99,0,start+3600000),/closed/);
+const result=S.finish(restored,start+3600000);
+assert.equal(result.score,3.5);assert.deepEqual([result.right,result.wrong,result.blank,result.elapsedMs],[2,1,97,3600000]);
+const expectedResult=structuredClone(result);result.sections[0].right=99;assert.deepEqual(S.finish(restored,start+9000000),expectedResult);assert.throws(()=>S.choose(restored,0,1,start+1),/closed/);S.save(st,restored);
+S.save(st,strict); // stale in-progress tab cannot replace completed snapshot
+assert.deepEqual(S.load(st)[0].result,expectedResult);aStats=S.activitySummary(st,m,day0);assert.deepEqual(aStats.daily,{solved:5,correct:3,incorrect:1,graded:4,accuracy:.75,unanswered:0,unknown:1});
+assert.equal([...st.map.keys()].every(k=>k.startsWith('sarkaripe-exam:ssc:')),true);
+const flexStore=store(),flex=S.makeAttempt(m,id,start,'flexible');
+assert.equal(S.attemptWindow(flex,start).section,-1);assert.equal(S.canUse(flex,99,start),true);S.choose(flex,99,3,start+120000);S.recordMockActivity(flexStore,flex,99,start+120000);
+S.pause(flex,start+120000);assert.equal(S.attemptWindow(flex,start+3600000).remainingMs,3480000);assert.throws(()=>S.choose(flex,0,0,start+3600000),/closed/);assert.throws(()=>S.mark(flex,0,true,start+3600000),/closed/);S.save(flexStore,flex);
+const fr=S.load(flexStore)[0],nextDay=new Date(2026,11,29,12),next=+nextDay;
+S.resume(fr,next);assert.equal(S.attemptWindow(fr,next+1000).elapsedMs,121000);assert.equal(S.attemptWindow(fr,next-1000).elapsedMs,121000);
+S.choose(fr,99,0,next+5000);S.recordMockActivity(flexStore,fr,99,next+5000);S.choose(fr,0,0,next+5500);S.recordMockActivity(flexStore,fr,0,next+5500);S.save(flexStore,fr);
+assert.equal(S.activitySummary(flexStore,m,day0).daily.unknown,1);assert.equal(S.activitySummary(flexStore,m,nextDay).daily.unknown,2);
+const flexResult=S.finish(fr,next+6000);S.save(flexStore,fr);assert.equal(flexResult.elapsedMs,126000);assert.equal(flexResult.score,1.5);
+assert.equal(S.activitySummary(flexStore,m,day0).daily.unknown,1);assert.equal(S.activitySummary(flexStore,m,nextDay).daily.graded,2);
+const sameDay=S.makeAttempt(m,id,next+10000,'flexible');S.choose(sameDay,0,1,next+11000);S.recordMockActivity(flexStore,sameDay,0,next+11000);S.save(flexStore,sameDay);assert.equal(S.activitySummary(flexStore,m,nextDay).daily.solved,2);assert.equal(S.activitySummary(flexStore,m,nextDay).daily.graded,2);S.finish(sameDay,next+12000);S.save(flexStore,sameDay);assert.equal(S.activitySummary(flexStore,m,nextDay).daily.incorrect,2);
+const timeout=S.makeAttempt(m,id,start,'flexible');S.pause(timeout,start+1000);S.resume(timeout,start+10000000);assert.equal(S.attemptWindow(timeout,start+10000000+3599000).expired,true);assert.throws(()=>S.resume(timeout,start+10000001),/resume/);
+// Old schema-1 attempts with no new metadata still use stored questions and original profile.
+const legacy=S.makeAttempt(m,id,start);for(const k of ['mode','profileSnapshot','elapsedMs','activeSince','activeBaseMs','pausedAt','answerDays','lastAnswerDay','result'])delete legacy[k];
+assert.equal(S.canUse(legacy,0,start+1),true);S.choose(legacy,0,0,start+1);legacy.completedAt=start+5000;delete legacy.elapsedMs;
+assert.equal(S.finish(legacy).score,2);assert.equal(legacy.result.elapsedMs,5000);assert.equal(legacy.mockId,id);
+// No attempt or synthetic fixture is added to the real catalog.
+assert.equal(require('./ssc-catalog.json').questionCount,20);assert.equal(require('./ssc-catalog.json').mocks.length,0);
+console.log('SSC mixed catalog, exclusive membership, per-section mix, strict/flexible clocks, immutable results, legacy history and deduplicated activity passed');
