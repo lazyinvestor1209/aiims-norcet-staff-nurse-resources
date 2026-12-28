@@ -1,6 +1,6 @@
 # NORCET Mains full-syllabus series
 
-**Status:** Papers 001–008 have been published and production-verified. Paper 009 v2 replaces 15 confirmed repeated objectives while retaining the other 145 question blocks unchanged. The exact earlier version remains available for existing attempts and saved results. The corrected 160-question active paper is pinned by its reviewed digest; production verification is pending. Further papers remain planned.
+**Status:** Ten 160-question Mains papers (001–010) are pinned for active release. In this correction, papers 004, 006, 007 and 008 receive versioned replacements for five confirmed repeated objectives; 635 other questions are unchanged. Paper 009 v2 had already replaced 15 repeated objectives and preserved 145 questions. All five earlier versions retain their exact source paths and signatures for genuine existing attempts and saved results only. Paper 010 retains its independently reviewed exact digest. This correction changes no active slot count; production verification of the new versioned release is pending. Further papers remain planned.
 
 ## Current exam pattern
 
@@ -27,11 +27,12 @@ Only independently authored, clinically sourced, fully reviewed and duplicate-sc
 | [NORCET-Mains-Test-Series-001-160.md](NORCET-Mains-Test-Series-001-160.md) | 160 | Published |
 | [NORCET-Mains-Test-Series-002-160.md](NORCET-Mains-Test-Series-002-160.md) | 160 | Published |
 | [NORCET-Mains-Test-Series-003-160.md](NORCET-Mains-Test-Series-003-160.md) | 160 | Published |
-| [NORCET-Mains-Test-Series-004-160.md](NORCET-Mains-Test-Series-004-160.md) | 160 | Published |
+| [NORCET-Mains-Test-Series-004-160-v2.md](NORCET-Mains-Test-Series-004-160-v2.md) | 160 | Corrected active version; 1 replacement objective, 159 unchanged questions. Original v1 retained for existing attempts and saved results only; exact digest pinned, production verification pending. |
 | [NORCET-Mains-Test-Series-005-160.md](NORCET-Mains-Test-Series-005-160.md) | 160 | Published |
-| [NORCET-Mains-Test-Series-006-160.md](NORCET-Mains-Test-Series-006-160.md) | 160 | Published |
-| [NORCET-Mains-Test-Series-007-160.md](NORCET-Mains-Test-Series-007-160.md) | 160 | Published |
-| [NORCET-Mains-Test-Series-008-160.md](NORCET-Mains-Test-Series-008-160.md) | 160 | Published and verified |
-| [NORCET-Mains-Test-Series-009-160-v2.md](NORCET-Mains-Test-Series-009-160-v2.md) | 160 | Corrected active version; 15 replacement objectives, 145 unchanged items; exact review digest pinned, production verification pending. Earlier path `NORCET-Mains-Test-Series-009-160.md` and signature `cb18662f-160` remain archived for existing attempt and review access only; no additional active question count. |
-| NORCET-Mains-Test-Series-010–050 | 160 each | Planned; 010 candidate claim reserved |
+| [NORCET-Mains-Test-Series-006-160-v2.md](NORCET-Mains-Test-Series-006-160-v2.md) | 160 | Corrected active version; 2 replacement objectives, 158 unchanged questions. Original v1 retained for existing attempts and saved results only; exact digest pinned, production verification pending. |
+| [NORCET-Mains-Test-Series-007-160-v2.md](NORCET-Mains-Test-Series-007-160-v2.md) | 160 | Corrected active version; 1 replacement objective, 159 unchanged questions. Original v1 retained for existing attempts and saved results only; exact digest pinned, production verification pending. |
+| [NORCET-Mains-Test-Series-008-160-v2.md](NORCET-Mains-Test-Series-008-160-v2.md) | 160 | Corrected active version; 1 replacement objective, 159 unchanged questions. Original v1 retained for existing attempts and saved results only; exact digest pinned, production verification pending. |
+| [NORCET-Mains-Test-Series-009-160-v2.md](NORCET-Mains-Test-Series-009-160-v2.md) | 160 | Corrected active version; 15 replacement objectives, 145 unchanged items; exact reviewed active digest retained. Earlier path `NORCET-Mains-Test-Series-009-160.md` and signature `cb18662f-160` remain archived for existing attempt and review access only; no additional active question count. |
+| [NORCET-Mains-Test-Series-010-160.md](NORCET-Mains-Test-Series-010-160.md) | 160 | Complete independently reviewed source; exact active digest retained |
+| NORCET-Mains-Test-Series-011–050 | 160 each | Planned |
 | NORCET-Mains-Test-Series-051–100 | 160 each | Stretch goal, unassigned |

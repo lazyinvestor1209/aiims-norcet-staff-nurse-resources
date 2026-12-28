@@ -1,4 +1,24 @@
 {
+  "Mock-Tests/NORCET-Mains-Test-Series-004-160.md": {
+    "digest": "e80bbb81952c897f7db99e71d15aa66c791b403cc6fb98e29be73931afdd12c7",
+    "signature": "1cfd8ec-160",
+    "successor": "Mock-Tests/NORCET-Mains-Test-Series-004-160-v2.md"
+  },
+  "Mock-Tests/NORCET-Mains-Test-Series-006-160.md": {
+    "digest": "ede910139d7515257220b86dea80f4a1d7a638412db9fdc0b6e7f4349fe9b3a7",
+    "signature": "63ef506c-160",
+    "successor": "Mock-Tests/NORCET-Mains-Test-Series-006-160-v2.md"
+  },
+  "Mock-Tests/NORCET-Mains-Test-Series-007-160.md": {
+    "digest": "996b8b6294609c56226a330b57f5ccfb5feb514f79b5da69f41fb666039d7863",
+    "signature": "e25b2e28-160",
+    "successor": "Mock-Tests/NORCET-Mains-Test-Series-007-160-v2.md"
+  },
+  "Mock-Tests/NORCET-Mains-Test-Series-008-160.md": {
+    "digest": "ab6ff78f3ae9ad769a80e8195fadbfcbc31d094688bf5db7819513f64e5455a4",
+    "signature": "2a72c777-160",
+    "successor": "Mock-Tests/NORCET-Mains-Test-Series-008-160-v2.md"
+  },
   "Mock-Tests/NORCET-Mains-Test-Series-009-160.md": {
     "digest": "a21cf97a32e54aaf590e7636d541ae35a2871982902b0ab4b4a375d791291cdd",
     "signature": "cb18662f-160",

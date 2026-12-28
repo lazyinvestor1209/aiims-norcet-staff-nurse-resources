@@ -160,7 +160,23 @@ function updateRoutine(d,p,items,answers,day=localDay(),submitted=false,streakCr
  if(answered){bank.total=items.length;bank.last=day;d.banks[p]=bank;(d.days[day]||={})[p]=[...ids]}if(changed)(outcomes[day]||={})[p]=results;
  return {changed,before,after:routineCount(d,day),goal:d.goal};
 }
-function recordRoutine(p,items,answers,submitted=false,streakCredit=true){const now=new Date(),d=loadRoutine(),marks=currentStudyMarks(),day=localDay(now),before=dailyStudyStats(d,marks,day).total,result=updateRoutine(d,p,items,answers,day,submitted,streakCredit);const saved=!result.changed||saveRoutine(d);if(streakCredit&&saved&&typeof NursingStreak!=='undefined'&&items.some(q=>['A','B','C','D'].includes(answers[q.id])))NursingStreak.recordStudyDay('answer',{now});if(result.changed&&saved&&typeof document!=='undefined')document.dispatchEvent(new CustomEvent('study-progress-change'));return {...result,goal:DAILY_MCQ_GOAL,before,after:dailyStudyStats(d,marks,day).total,saved}}
+// A completion is a real before/after crossing in the successfully saved routine.
+function challengeChecked(d,day,path,keys){return new Set((Array.isArray(d.days?.[day]?.[path])?d.days[day][path]:[]).filter(k=>keys.has(k))).size}
+function recordRoutine(p,items,answers,submitted=false,streakCredit=true,motionMode='notice'){
+ const now=new Date(),d=loadRoutine(),marks=currentStudyMarks(),day=localDay(now),before=dailyStudyStats(d,marks,day).total;
+ let challenge=null;try{if(typeof LearningInsights!=='undefined')challenge=LearningInsights.savedChallenge(localStorage)}catch{}
+ const challengeKeys=challenge?.day===day&&challenge.path===p?new Set(items.map(practiceKey)):null;
+ const beforeChallenge=challengeKeys?challengeChecked(d,day,p,challengeKeys):0;
+ const result=updateRoutine(d,p,items,answers,day,submitted,streakCredit),saved=!result.changed||saveRoutine(d),after=dailyStudyStats(d,marks,day).total;
+ const crossedGoal=saved&&result.changed&&before<DAILY_MCQ_GOAL&&after>=DAILY_MCQ_GOAL;
+ const crossedChallenge=saved&&result.changed&&challengeKeys&&beforeChallenge<5&&challengeChecked(d,day,p,challengeKeys)>=5;
+ const keys=[...(crossedGoal?['daily-goal:'+day]:[]),...(crossedChallenge?['daily-challenge:'+day+':'+p]:[])];
+ const completion=keys.length?{keys,message:crossedGoal&&crossedChallenge?'Daily challenge and 50-MCQ goal complete!':crossedChallenge?'Daily nursing challenge complete!':'50-MCQ daily goal complete!'}:null;
+ if(streakCredit&&saved&&typeof NursingStreak!=='undefined'&&items.some(q=>['A','B','C','D'].includes(answers[q.id])))NursingStreak.recordStudyDay('answer',{now});
+ if(result.changed&&saved&&typeof document!=='undefined')document.dispatchEvent(new CustomEvent('study-progress-change'));
+ if(completion&&motionMode==='notice'&&typeof showStudyCompletionNotice==='function')showStudyCompletionNotice(completion);
+ return {...result,goal:DAILY_MCQ_GOAL,before,after,saved,completion};
+}
 function bankProgress(d,p,day=localDay()){const b=d.banks[p];if(!b)return {checked:0,total:0,due:0};const entries=Object.values(b.questions||{});return {checked:entries.length,total:b.total,due:entries.filter(x=>x.due<=day).length,last:b.last}}
 function missedItems(d,p,items){const known=d.banks[p]?.questions||{};return items.filter(q=>known[practiceKey(q)]?.right===false)}
 function quickItems(d,p,items,mode,day=localDay()){
@@ -173,11 +189,11 @@ function currentRevisionCount(record,d,day=localDay()){const saved=d.banks[recor
 function topicLabel(p){const s=bankProgress(loadRoutine(),p);if(!s.checked)return '';return s.due?s.due+' due for revision':s.checked+' / '+s.total+' practised'}
 function studyLabel(p){const label=topicLabel(p);if(!label)return null;return node('span',label,'personal-topic-label')}
 function drawRoutine(data){
- const panel=document.getElementById('daily-study');if(!panel)return;const weeklyWasOpen=panel.querySelector('.daily-week-details')?.open??true,previousGoal=panel.dataset.goalReached;panel.replaceChildren();
+ const panel=document.getElementById('daily-study');if(!panel)return;const weeklyWasOpen=panel.querySelector('.daily-week-details')?.open??true;panel.replaceChildren();
  const d=loadRoutine(),marks=currentStudyMarks(),today=localDay(),daily=dailyStudyStats(d,marks,today),count=daily.total,goal=DAILY_MCQ_GOAL,completed=count>=goal,feedback=dailyGoalFeedback(count);
  const header=node('div',undefined,'daily-header'),heading=node('div');heading.append(node('p','YOUR DAILY STUDY','kicker'),node('h2',feedback.title),node('p',new Date(today+'T12:00:00').toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'}),'daily-calendar-date'),node('p',feedback.message,'muted daily-encouragement'));
  const compactCount=document.getElementById('daily-panel-count');if(compactCount)compactCount.textContent=count+' / '+goal;
- panel.dataset.goalReached=String(completed);if(completed&&typeof addStudyCelebration==='function'){heading.classList.add('daily-congratulations');addStudyCelebration(heading,previousGoal==='false')}
+ panel.dataset.goalReached=String(completed);if(completed&&typeof addStudyCelebration==='function'){heading.classList.add('daily-congratulations');addStudyCelebration(heading,false)}
  const target=node('div',undefined,'daily-target');target.append(node('span','DAILY GOAL'),node('strong','50 MCQs'));header.append(heading,target);panel.append(header);
  const stats=node('div',undefined,'daily-progress'),total=node('div',undefined,'daily-total');total.append(node('span','Total studied today'),node('strong',count.toLocaleString('en-IN')+' MCQs'));stats.append(total);
  const label=node('div',undefined,'daily-progress-label');label.append(node('strong',count+' / '+goal+' MCQs'),node('span',completed?(count===goal?'Goal reached':(count-goal)+' extra MCQs'):feedback.remaining+' remaining'));const meter=node('progress');meter.max=goal;meter.value=Math.min(count,goal);meter.setAttribute('aria-label','Daily 50-MCQ goal progress');stats.append(label,meter);
