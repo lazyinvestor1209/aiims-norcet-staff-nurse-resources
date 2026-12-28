@@ -2658,6 +2658,50 @@ try:
                 no_overflow(audit_page)
                 print(f"V11.9 chapter heading and disclosure audit {width}x{height}: {chapter_record['id']}",flush=True)
             assert audit_page.evaluate("""()=>{const host=document.createElement('div');addStudyCelebration(host,true);return host.querySelector('.study-celebration')?.getAttribute('aria-hidden')==='true'&&!host.querySelector('.study-confetti')}""")
+            # Check the original illustrated bank with a real cold image in both viewports.
+            image_path="Chapters/Perioperative-Nursing/MCQs/Image-Based-Surgical-Instrument-Recognition-10-MCQs.md"
+            if any(r["path"]==image_path for c in inventory["chapters"] for r in c["records"]):
+                img_pattern="**/media-cache/Chapters/Perioperative-Nursing/Assets/ibq-pilot-001.svg"
+                held_image_requests=[]
+                hold_image=lambda route: held_image_requests.append(route)
+                audit_page.route(img_pattern,hold_image)
+                audit_page.goto(base+"?"+urlencode({"doc":image_path}),wait_until="domcontentloaded")
+                ready(audit_page)
+                audit_page.get_by_role("button",name="Learn with instant feedback").click()
+                pilot_img=audit_page.locator('.quiz-panel img[src$="ibq-pilot-001.svg"]')
+                expect(pilot_img).to_be_visible()
+                expect(pilot_img).to_have_attribute("width","640")
+                expect(pilot_img).to_have_attribute("height","300")
+                expect(pilot_img).to_have_attribute("alt",__import__("re").compile(r".*working end.*",__import__("re").I))
+                assert pilot_img.evaluate("i=>i.naturalWidth===0"), "Cold image unexpectedly decoded before reservation check"
+                cold=pilot_img.bounding_box()
+                assert cold["height"]>80 and abs(cold["width"]/cold["height"]-640/300)<.08
+                no_overflow(audit_page)
+                audit_page.unroute(img_pattern,hold_image)
+                for request in held_image_requests:
+                    request.continue_()
+                audit_page.wait_for_function("""()=>Array.from(document.querySelectorAll('.quiz-panel img')).some(i=>i.src.endsWith('ibq-pilot-001.svg')&&i.complete&&i.naturalWidth===640)""",timeout=30000)
+                decoded=pilot_img.bounding_box()
+                assert abs(decoded["height"]-cold["height"])<=2 and abs(decoded["width"]-cold["width"])<=2, "Cold image shifted during decode"
+                audit_page.locator("input[name=learn-choice][value=B]").check()
+                audit_page.get_by_role("button",name="Check answer").click()
+                expect(audit_page.locator(".learn-feedback")).to_contain_text("Nice work")
+                expect(pilot_img).to_be_visible()
+                audit_page.once("dialog",lambda dialog:dialog.accept())
+                audit_page.get_by_role("button",name="Exit learning").click()
+                audit_page.get_by_role("button",name="Start timed practice").click()
+                expect(pilot_img).to_be_visible()
+                expect(audit_page.locator(".original-explanation")).to_have_count(0)
+                audit_page.locator(".quiz-option input[value=B]").check()
+                audit_page.get_by_role("button",name="Submit test").click()
+                audit_page.get_by_role("button",name="Submit and see results").click()
+                expect(audit_page.locator(".review-card").first.locator(".answer-comparison")).to_contain_text("Correct answer: B")
+                review_img=audit_page.locator(".review-card").first.locator('img[src$="ibq-pilot-001.svg"]')
+                expect(review_img).to_be_visible()
+                expect(review_img).to_have_attribute("alt",__import__("re").compile(r".*working end.*",__import__("re").I))
+                audit_page.wait_for_function("""()=>Array.from(document.querySelectorAll('.review-card img')).some(i=>i.src.endsWith('ibq-pilot-001.svg')&&i.complete&&i.naturalWidth===640)""",timeout=30000)
+                no_overflow(audit_page)
+                print(f"Image practice cold-load reservation, neutral alt, learning and timed review passed at {width}x{height}.",flush=True)
             # External practice: read the checked-out candidate, never unpublished main.
             external_folder="Chapters/Respiratory-System/External-Practice-MCQs/"
             audit_page.goto(base+"?"+urlencode({"doc":external_folder}),wait_until="domcontentloaded")
