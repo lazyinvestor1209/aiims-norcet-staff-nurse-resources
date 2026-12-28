@@ -44,6 +44,9 @@ def eligible_facts(root,ledger,bank,allow_pair_slot=None):
     history.update(reserved)
     held=[entry for key,entry in ledger["slots"].items() if key!=allow_pair_slot]
     held_ids={entry.get("paired_question_id") for entry in held}
+    if allow_pair_slot is None:
+        from paired_topics import future_pair_ids
+        held_ids.update(future_pair_ids(ledger))
     held_hashes={entry.get("paired_stem_hash") for entry in held}
     history.update(normalized_stem(entry["paired_stem_text"]) for entry in held if entry.get("paired_stem_text"))
     by_id={q.id:q for q in bank}
