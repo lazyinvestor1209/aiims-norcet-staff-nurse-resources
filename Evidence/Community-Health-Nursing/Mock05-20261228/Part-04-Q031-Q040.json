@@ -1,0 +1,212 @@
+[
+  {
+    "id": "CHN-M05-20261228-031",
+    "difficulty": "Easy",
+    "key": "C",
+    "objective": "Household bleach safety",
+    "stem": "During a home visit, a family member asks whether mixing bleach with acidic toilet cleaner will make bathroom cleaning more effective. Which advice should the nurse give?",
+    "options": [
+      "Mix the products in a small amount first",
+      "Use both products together if a window is open",
+      "Do not mix them; follow the individual product instructions",
+      "Add more water after mixing both products"
+    ],
+    "rationales": [
+      "Even a small mixed amount can create a dangerous chemical reaction.",
+      "Ventilation does not make mixing such cleaners safe.",
+      "The products can release a harmful gas when mixed. Use cleaners as directed without combining them.",
+      "Adding water afterward does not guarantee that a dangerous reaction is prevented."
+    ],
+    "source": "https://iris.who.int/bitstream/handle/10665/69707/WHO_CDS_EPR_2007.6_eng.pdf?sequence=1#page=73",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-032",
+    "difficulty": "Medium",
+    "key": "D",
+    "objective": "Carbon monoxide exposure prevention",
+    "stem": "A household uses a portable fuel-powered generator during frequent power cuts. The family suggests keeping it beside an open window so that the electrical cable can reach the house. What is the safest advice?",
+    "options": [
+      "Place it in a garage with the door open",
+      "Place it in the kitchen when the fan runs",
+      "Keep it directly outside the open bedroom window",
+      "Operate it outdoors well away from doors, windows and vents"
+    ],
+    "rationales": [
+      "An open garage can still accumulate exhaust gases.",
+      "A fan does not ensure safe removal of combustion gases indoors.",
+      "Exhaust can enter the home through an open window.",
+      "Outdoor operation well away from building openings reduces the chance of toxic exhaust entering occupied spaces. Follow manufacturer and local safety instructions."
+    ],
+    "source": "https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-033",
+    "difficulty": "Difficult",
+    "key": "A",
+    "objective": "Community road injury Safe System",
+    "stem": "A village has recurring road crashes near its school despite repeated education campaigns. The local safety group wants a Safe System approach. Which plan best reflects this approach?",
+    "options": [
+      "Combine safe speed management, appropriate crossing design and user education with shared responsibility among agencies",
+      "Repeat the same education campaign at shorter intervals because prevention is primarily a driver duty",
+      "Expand the road's capacity and assume pupils will adjust their crossing behaviour",
+      "Collect crash reports only and wait until the annual review to consider preventive changes"
+    ],
+    "rationales": [
+      "People will make errors. A safer road system reduces the risk and severity of those errors through infrastructure, speed, users and coordinated responsibility.",
+      "Education is useful but does not address unsafe infrastructure or high-impact forces alone.",
+      "Increasing capacity without safety assessment does not ensure safer school crossings.",
+      "Surveillance guides prevention, but collecting data alone does not reduce the identified ongoing risk."
+    ],
+    "source": "https://www.who.int/en/news-room/fact-sheets/detail/road-traffic-injuries",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-034",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Rear seat restraints",
+    "stem": "A healthy adult plans to ride in the rear seat of a car equipped with seat belts. What should the community nurse advise during a road-safety session?",
+    "options": [
+      "A seat belt is needed only on a long highway journey",
+      "Wear the correctly fitted seat belt even in the rear seat",
+      "Hold firmly to the front seat instead of wearing a belt",
+      "Wear the belt only if sitting next to a window"
+    ],
+    "rationales": [
+      "Crashes can occur on short local journeys too.",
+      "A correctly fitted belt protects rear occupants and helps reduce the risk of being thrown against others during a crash.",
+      "Holding the seat cannot restrain the body adequately during sudden impact.",
+      "The protective purpose of the belt applies to the rear seat regardless of the seating position."
+    ],
+    "source": "https://cdn.who.int/media/docs/default-source/documents/health-topics/road-traffic-injuries/seat-belt_manual_eng.pdf?download=true#page=33",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-035",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "Child restraint selection",
+    "stem": "Parents preparing for a car journey ask how to select an appropriate restraint for their small child. Which advice should the nurse provide?",
+    "options": [
+      "Use the adult belt alone because the child can sit upright",
+      "Let the child use the same restraint setting as an older sibling",
+      "Choose an approved child restraint suited to the child's size and weight and install it correctly",
+      "Let an adult hold the child in the rear seat while wearing a belt"
+    ],
+    "rationales": [
+      "Being able to sit upright does not mean an adult belt fits the child's body safely.",
+      "Children of different sizes can need different restraint arrangements.",
+      "The correct restraint must support and protect a developing child's body, fit its dimensions and be used according to the manufacturer's directions.",
+      "An adult cannot reliably hold a child against collision forces."
+    ],
+    "source": "https://cdn.who.int/media/docs/default-source/documents/health-topics/road-traffic-injuries/seat-belt_manual_eng.pdf?download=true#page=33",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-036",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "Power outage fire prevention",
+    "stem": "A family needs temporary lighting during a nighttime power cut. Which choice helps reduce the risk of an accidental household fire?",
+    "options": [
+      "A lit candle beside the curtains",
+      "An oil lamp placed on the bed",
+      "A burning torch carried through the rooms",
+      "A battery-powered flashlight or lantern"
+    ],
+    "rationales": [
+      "An open flame near fabric can start a fire.",
+      "Bedding can catch fire from a flame or spilled fuel.",
+      "An exposed flame presents a burn and fire risk indoors.",
+      "Battery-powered lighting avoids the routine need for an exposed flame."
+    ],
+    "source": "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-037",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "Shared carbon monoxide symptoms",
+    "stem": "During a cold-weather visit, a nurse learns that several household members developed headache and dizziness after a fuel-burning appliance was used in a closed room. What is the safest immediate response?",
+    "options": [
+      "Suspect carbon monoxide exposure, move people to fresh air if this can be done safely, and seek urgent emergency help",
+      "Suggest rest in the same room while monitoring symptoms",
+      "Advise that all household members should drink water and return to usual activities",
+      "Assume the simultaneous symptoms are a minor viral illness and schedule a routine visit"
+    ],
+    "rationales": [
+      "Combustion in an enclosed space can expose several people to the same toxic gas. Immediate safe escape and emergency assessment are needed; do not enter unsafe spaces.",
+      "Remaining in the affected room can prolong poisoning.",
+      "Water does not remove the exposure or treat the effects of carbon monoxide.",
+      "Shared symptoms after enclosed-space fuel burning require urgent consideration of a common toxic exposure."
+    ],
+    "source": "https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-038",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Motorcycle helmet fit",
+    "stem": "At an adolescent road-safety session, a student demonstrates using a motorcycle helmet. Which action shows correct use?",
+    "options": [
+      "Wear a loose helmet with the strap hanging free",
+      "Wear a well-fitting protective helmet with the chin strap secured",
+      "Carry the helmet on the arm during a short journey",
+      "Wear a helmet that moves freely and can come off easily"
+    ],
+    "rationales": [
+      "A loose unsecured helmet may move or come off during impact.",
+      "Correct fit and secure fastening help the helmet remain in place and protect the head.",
+      "Carrying the helmet does not protect the head.",
+      "Excess movement indicates inadequate fit."
+    ],
+    "source": "https://iris.who.int/bitstream/handle/10665/205348/B4649.pdf#page=63",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-039",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "Community drowning prevention",
+    "stem": "Children of preschool age in a waterside community are often near ponds while caregivers work. The local health worker is asked to identify an effective community-level strategy. Which should be prioritized?",
+    "options": [
+      "Rely on warning signs around the ponds to supervise the children",
+      "Expect preschool children to remember and follow instructions without adult involvement",
+      "Arrange accessible supervised childcare in a safe place away from water hazards",
+      "Ask older children to take responsibility for supervising groups of preschool children near the ponds"
+    ],
+    "rationales": [
+      "Warning signs cannot replace supervision of young children.",
+      "Preschool children generally have limited ability to recognize and manage water hazards.",
+      "Safe supervised childcare provides a protective environment while caregivers work and reduces exposure to water hazards.",
+      "Young supervisors may not have the ability or resources to manage emergencies reliably."
+    ],
+    "source": "https://www.who.int/india/news-room/feature-stories/detail/community-action-to-prevent-drowning",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-040",
+    "difficulty": "Difficult",
+    "key": "D",
+    "objective": "Road injury surveillance linkage",
+    "stem": "A district compares its police records and emergency department records after a road-safety campaign. Some injured people appear in both data sets, while others appear in only one. Which approach provides a better basis for estimating recorded injuries?",
+    "options": [
+      "Count only police records because these are administrative reports",
+      "Add all records from both databases as separate injuries",
+      "Count only records that appear in both systems",
+      "Link records using approved identifiers, remove duplicate occurrences and examine injuries missing from either source"
+    ],
+    "rationales": [
+      "Police data can miss injuries for which no police report was made.",
+      "Adding records naively counts the same injury twice when both sources captured it.",
+      "Restricting the count to the overlap excludes real injuries recorded in one source only.",
+      "Record linkage helps produce a more complete nonduplicated recorded picture and reveals gaps. Additional methods may be needed to estimate injuries recorded by neither source."
+    ],
+    "source": "https://iris.who.int/bitstream/handle/10665/44256/9789241598965_eng.pdf#page=54",
+    "status": "Provisional; active and held semantic screen pending"
+  }
+]
