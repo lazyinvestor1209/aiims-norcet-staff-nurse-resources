@@ -809,26 +809,26 @@ Clinical reference: [Source](https://www.nice.org.uk/guidance/ng115/chapter/Reco
 
 </details>
 
-## Q36. A patient has recovered from critical illness and is ready to leave intensive care. A PPI was started purely as stress-ulcer prophylaxis, with no independent long-term indication recorded. What review should the nurse facilitate?
+## Q36. An immobile adult has a healed sacral pressure injury. The scar looks intact, and the nurse is reviewing the prevention plan. Why should the previously injured site still receive particular attention?
 Chapter: Nursing-Foundations
 Difficulty: Medium
 Priority: High yield
 
-- A. Arrange automatic indefinite continuation after discharge.
-- B. Ask the prescriber to reassess whether prophylaxis is still needed.
-- C. Stop all other medicines capable of gastric symptoms.
-- D. Change to an H2 blocker without reviewing the indication.
+- A. Scar tissue has the same load tolerance as uninjured skin once closed.
+- B. Scar tissue may have lower tensile strength and tolerate pressure less well.
+- C. Scar tissue is more resistant to pressure because it contains more collagen.
+- D. A healed scar becomes vulnerable only when there is a new skin infection.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: B
 
-- A. An ICU-only indication may have resolved.
-- B. NICE advises reviewing continued acid suppression for primary prevention after recovery or discharge from critical care. Check whether an indication remains.
-- C. Other medicines need separate individualized review.
-- D. Switching drug classes without reviewing the indication can prolong unnecessary treatment.
+- A. A closed surface does not mean the tissue has regained its original mechanical strength.
+- B. A closed wound can leave scar tissue with reduced tensile strength. Continue regular skin checks and individual pressure offloading because the site remains vulnerable.
+- C. Collagen in a scar does not recreate the normal structure and strength of uninjured tissue.
+- D. Pressure-related damage can recur without infection, especially during prolonged loading.
 
-Clinical reference: [Source](https://www.nice.org.uk/guidance/cg141/chapter/Recommendations)
+Clinical reference: [Source](https://www.internationalguideline.com/assessment)
 
 </details>
 
