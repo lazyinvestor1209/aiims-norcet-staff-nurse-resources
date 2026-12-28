@@ -1120,6 +1120,7 @@ def verify_master_series(page, inventory):
             flex_ctx=page.context.browser.new_context(viewport={"width":390,"height":844},is_mobile=True,has_touch=True,reduced_motion="reduce")
             try:
                 flex_page=flex_ctx.new_page()
+                flex_page.clock.install()
                 weekly_path=exam.locator(".weekly-card-grid [data-paper]").get_attribute("data-paper")
                 flex_rec=next(r for r in records if r["path"]!=weekly_path)
                 asset="Chapters/Perioperative-Nursing/Assets/ibq-pilot-fixture.svg"
@@ -1164,7 +1165,63 @@ def verify_master_series(page, inventory):
                 expect(visual).to_have_attribute("alt","Simple circle with a diagonal line")
                 assert visual.evaluate("e=>e.complete&&e.naturalWidth>0")
                 no_overflow(flex_page)
+                # A paused flexible attempt freezes its persisted clock, not just the displayed digits.
+                pause_key="nursing-master-series-v1:flex:active:"+flex_rec["path"]
                 flex_page.locator("input[name=answer][value="+fixture["firstKey"]+"]").check()
+                flex_page.get_by_role("button",name="Mark for review",exact=True).click()
+                peer=flex_ctx.new_page()
+                try:
+                    peer.route("**/study-metrics.json",lambda route:route.fulfill(json=flex_payload))
+                    peer.route("**/source-cache/"+flex_rec["path"],lambda route:route.fulfill(content_type="text/markdown;charset=utf-8",body=flex_source["bytes"]))
+                    peer.route("**/site-catalog.json",lambda route:route.fulfill(json={"assets":[asset]}))
+                    peer.route("**/media-cache/"+asset,lambda route:route.fulfill(content_type="image/svg+xml",body='<svg xmlns="http://www.w3.org/2000/svg" width="220" height="120"><circle cx="110" cy="60" r="40" fill="none" stroke="black"/></svg>'))
+                    peer.goto(base+"master-series.html",wait_until="domcontentloaded")
+                    peer.locator('#catalog [data-paper="'+flex_rec["path"]+'"]').get_by_role("button",name="Resume flexible practice",exact=True).click()
+                    expect(peer.locator("#exam .question")).to_be_visible()
+                    flex_page.clock.fast_forward(10000)
+                    before_pause=flex_page.evaluate("k=>JSON.parse(localStorage.getItem(k))",pause_key)
+                    # Failure to persist a pause must leave the live clock and questions available.
+                    flex_page.evaluate("""k=>{const original=Storage.prototype.setItem;window.__restorePauseStorage=()=>Storage.prototype.setItem=original;Storage.prototype.setItem=function(key,val){if(key===k)throw new Error('fixture storage denial');return original.call(this,key,val)}}""",pause_key)
+                    try:
+                        flex_page.get_by_role("button",name="Pause timer",exact=True).click()
+                        expect(flex_page.locator("#exam .question")).to_be_visible()
+                        assert flex_page.evaluate("k=>JSON.parse(localStorage.getItem(k)).pausedAt===undefined",pause_key)
+                    finally:
+                        flex_page.evaluate("()=>window.__restorePauseStorage()")
+                    flex_page.get_by_role("button",name="Pause timer",exact=True).click()
+                    expect(flex_page.get_by_role("heading",name="Practice paused",exact=True)).to_be_visible()
+                    expect(flex_page.locator("#exam .question,#exam input[name=answer],#exam .palette")).to_have_count(0)
+                    # The same-origin second tab observes the stored pause and cannot answer stale questions.
+                    expect(peer.get_by_role("heading",name="Practice paused",exact=True)).to_be_visible(timeout=10000)
+                    expect(peer.locator("#exam .question,#exam input[name=answer],#exam .palette")).to_have_count(0)
+                    paused=flex_page.evaluate("k=>JSON.parse(localStorage.getItem(k))",pause_key)
+                    assert paused["id"]==before_pause["id"] and paused["start"]==before_pause["start"]
+                    assert paused["answers"]==before_pause["answers"] and paused["marked"]==before_pause["marked"]
+                    assert paused["clockRevision"]==1 and paused["pausedMs"]==0 and paused["pausedAt"]>=paused["start"]+10000
+                    frozen=flex_page.get_by_role("timer",name="Paused time remaining").inner_text()
+                    flex_page.clock.fast_forward(300000)
+                    expect(flex_page.get_by_role("timer",name="Paused time remaining")).to_have_text(frozen)
+                    expect(peer.get_by_role("timer",name="Paused time remaining")).to_have_text(frozen)
+                finally:
+                    peer.close()
+                flex_page.get_by_role("button",name="Save and leave").click()
+                expect(flex_card.get_by_role("button",name="Resume paused practice",exact=True)).to_be_visible()
+                flex_page.reload(wait_until="domcontentloaded")
+                flex_card.get_by_role("button",name="Resume paused practice",exact=True).click()
+                expect(flex_page.get_by_role("heading",name="Practice paused",exact=True)).to_be_visible()
+                expect(flex_page.get_by_role("timer",name="Paused time remaining")).to_have_text(frozen)
+                flex_page.get_by_role("button",name="Resume timer",exact=True).click()
+                expect(flex_page.locator("#exam .question>p").first).to_have_text("Question 1 of 160")
+                expect(flex_page.locator("input[name=answer][value="+fixture["firstKey"]+"]")).to_be_checked()
+                expect(flex_page.get_by_role("button",name="Remove review mark",exact=True)).to_be_visible()
+                resumed=flex_page.evaluate("k=>JSON.parse(localStorage.getItem(k))",pause_key)
+                assert resumed["start"]==paused["start"] and resumed["id"]==paused["id"]
+                assert resumed["answers"]==paused["answers"] and resumed["marked"]==paused["marked"]
+                assert resumed["clockRevision"]==2 and "pausedAt" not in resumed and resumed["pausedMs"]>=300000
+                frozen_ms=paused["start"]+180*60000+paused["pausedMs"]-paused["pausedAt"]
+                resumed_ms=flex_page.evaluate("k=>{const a=JSON.parse(localStorage.getItem(k));return a.start+180*60000+a.pausedMs-Math.max(Date.now(),a.lastSeen)}",pause_key)
+                assert 0<=frozen_ms-resumed_ms<3000, "Pause/resume must preserve the remaining duration"
+                no_overflow(flex_page)
                 flex_page.get_by_role("button",name="Next section",exact=True).click()
                 expect(flex_page.locator("#exam .question>p").first).to_have_text("Question 41 of 160")
                 expect(flex_page.get_by_role("button",name="Previous",exact=True)).to_be_enabled()
@@ -1209,6 +1266,7 @@ def verify_master_series(page, inventory):
                 flex_page.evaluate("""([k,signature])=>{const now=Date.now();localStorage.setItem(k,JSON.stringify({id:'convert-me',signature,start:now-60000,lastSeen:now,answers:{},marked:{},current:0}))}""",[strict_key,fixture["signature"]])
                 flex_page.reload(wait_until="domcontentloaded")
                 flex_card.get_by_role("button",name="Resume timed attempt").click()
+                expect(flex_page.get_by_role("button",name="Pause timer",exact=True)).to_have_count(0)
                 flex_page.locator("input[name=answer][value="+fixture["firstKey"]+"]").check()
                 before=flex_page.evaluate("k=>JSON.parse(localStorage.getItem(k))",strict_key)
                 flex_page.once("dialog",lambda dialog:dialog.accept())
@@ -1221,7 +1279,19 @@ def verify_master_series(page, inventory):
                 expect(flex_page.locator("#exam .question>p").first).to_have_text("Question 41 of 160")
                 flex_page.get_by_role("button",name="Previous section").click()
                 expect(flex_page.locator("input[name=answer][value="+fixture["firstKey"]+"]")).to_be_checked()
-                flex_page.get_by_role("button",name="Save and leave").click()
+                flex_page.get_by_role("button",name="Pause timer",exact=True).click()
+                expect(flex_page.get_by_role("heading",name="Practice paused",exact=True)).to_be_visible()
+                flex_page.clock.fast_forward(60000)
+                flex_page.get_by_role("button",name="Resume timer",exact=True).click()
+                expect(flex_page.locator("#exam .question")).to_be_visible()
+                final_remaining=flex_page.evaluate("k=>{const a=JSON.parse(localStorage.getItem(k));return a.start+180*60000+a.pausedMs-Math.max(Date.now(),a.lastSeen)}",flex_key)
+                assert final_remaining>0
+                flex_page.clock.fast_forward(int(final_remaining)+1000)
+                expect(flex_page.locator("#results")).to_be_visible()
+                expired=flex_page.evaluate("k=>JSON.parse(localStorage.getItem(k))[0]",flex_history)
+                assert expired["id"]==after["id"] and expired["timing"]["durationMs"]==180*60000
+                assert expired["pausedMs"]>=60000 and "pausedAt" not in expired
+                flex_page.get_by_role("button",name="Back to mock series").click()
                 strict_bytes=flex_page.evaluate("k=>localStorage.getItem(k)",strict_key)
                 # A syntactically parseable external image must be rejected before any attempt writes.
                 flex_payload["masterSeries"]=dict(masters,records=[dict(flex_rec,signature=fixture["badSignature"]) if r["path"]==flex_rec["path"] else r for r in masters["records"]])
@@ -1235,7 +1305,7 @@ def verify_master_series(page, inventory):
                 assert flex_page.evaluate("k=>localStorage.getItem(k)",strict_key)==strict_bytes
             finally:
                 flex_ctx.close()
-            print("Flexible practice: separate result keys, immediate section navigation, persistent overall timer, image prompt allowlist/review and strict state isolation passed.",flush=True)
+            print("Flexible practice: persistent pause/reload, cross-tab guards, storage failure, separate result keys, immediate section navigation, persistent overall timer, image prompt allowlist/review and strict state isolation passed.",flush=True)
     finally:
         ctx.close()
 
