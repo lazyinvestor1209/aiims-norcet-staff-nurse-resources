@@ -1622,7 +1622,7 @@ def verify_ssc_full_mock_fixture(browser):
     payload["mocks"]=[{"id":mock_id,"title":"TEST ONLY SSC CGL Tier I Mock","profileId":profile_id,"version":1,"questionIds":[q["id"] for q in fixture_questions],"seriesId":profile_id,"seriesTitle":"TEST ONLY SSC CGL","stage":"Tier I","questions":100,"minutes":60,"correctMarks":2,"penalty":.5,"seriesHref":"./exams.html?"+urlencode({"exam":"ssc","mocks":"1","series":profile_id})}]
     catalog_url=base+"ssc-catalog.json"
     discovery=base+"exams.html?"+urlencode({"exam":"ssc","mocks":"1"})
-    test_url=base+"exams.html?"+urlencode({"exam":"ssc","mocks":"1","series":profile_id,"mock":mock_id})
+    series_url=base+"exams.html?"+urlencode({"exam":"ssc","mocks":"1","series":profile_id})
     attempt_key="sarkaripe-exam:ssc:attempts:v1"
     practice_key="sarkaripe-exam:ssc:practice:v1"
     def attempts(page):
@@ -1729,7 +1729,7 @@ def verify_ssc_full_mock_fixture(browser):
             assert page.evaluate("k=>localStorage.getItem(k)",practice_key) is None
             # Each strict section opens only after its complete 15-minute window.
             started=strict["startedAt"]
-            tick_to(page,started+15*60*1000-3000)
+            tick_to(page,started+15*60*1000-10000)
             question(page,1)
             locked(page,25)
             for section in range(1,4):
@@ -1753,6 +1753,9 @@ def verify_ssc_full_mock_fixture(browser):
             cards=review.locator(".ssc-mock-review-card")
             expect(cards).to_have_count(10)
             expect(cards.first).to_contain_text(fixture_questions[0]["text"])
+            expect(cards.first).to_contain_text("Your answer · Correct")
+            expect(cards.nth(1)).to_contain_text("Correct answer")
+            expect(cards.nth(1)).to_contain_text("Your answer")
             explanation=cards.first.locator("details.ssc-mock-explanation")
             assert explanation.get_attribute("open") is None
             explanation.locator("summary").click()
@@ -1762,9 +1765,10 @@ def verify_ssc_full_mock_fixture(browser):
             expect(review).to_contain_text(fixture_questions[10]["text"])
             no_overflow(page)
             # A new flexible attempt has separate mode/clock and can cross sections.
-            page.goto(test_url,wait_until="domcontentloaded")
+            page.goto(series_url,wait_until="domcontentloaded")
+            expect(page.locator("[data-ssc-attempt]")).to_have_count(1,timeout=30000)
+            page.locator('[data-ssc-mock="'+mock_id+'"]').get_by_text("Open test",exact=True).click()
             expect(reader).to_be_visible(timeout=30000)
-            expect(page.locator("[data-ssc-attempt]")).to_have_count(1)
             open_preflight(page,"flexible")
             question(page,0)
             expect(page.locator("#ssc-mock-timer")).to_be_visible()
@@ -1794,9 +1798,15 @@ def verify_ssc_full_mock_fixture(browser):
             page.get_by_role("button",name="Pause timer",exact=True).click()
             paused=only_attempt(page,"flexible")
             assert paused["pausedAt"] is not None and paused["answers"]=={fixture_questions[0]["id"]:0,fixture_questions[99]["id"]:0}
-            expect(page.locator("input[name=ssc-mock-choice]:visible")).to_have_count(0)
+            pause_choices=page.locator("input[name=ssc-mock-choice]")
+            expect(pause_choices).to_have_count(4)
+            for radio in pause_choices.all():
+                expect(radio).to_be_disabled()
+            expect(page.locator('.ssc-mock-exam [data-question-index="25"]')).to_be_disabled()
             frozen=paused["elapsedMs"]
+            frozen_clock=page.locator("#ssc-mock-timer").inner_text()
             page.clock.fast_forward(5*60*1000)
+            expect(page.locator("#ssc-mock-timer")).to_have_text(frozen_clock)
             page.reload(wait_until="domcontentloaded")
             expect(reader).to_be_visible(timeout=30000)
             resume_entry=reader.get_by_text("Resume saved test",exact=True)
@@ -1805,6 +1815,7 @@ def verify_ssc_full_mock_fixture(browser):
             resume_timer=page.get_by_role("button",name="Resume timer",exact=True)
             expect(resume_timer).to_be_visible()
             assert only_attempt(page,"flexible")["elapsedMs"]==frozen
+            expect(page.locator("#ssc-mock-timer")).to_have_text(frozen_clock)
             resume_timer.click()
             question(page,99)
             expect(page.locator("input[name=ssc-mock-choice]").nth(0)).to_be_checked()
@@ -1820,7 +1831,7 @@ def verify_ssc_full_mock_fixture(browser):
             assert only_attempt(page,"strict")==strict,"Flexible test mutated strict history"
             assert activity(page)["solved"]==3 and activity(page)["graded"]==3,"Reattempt must not double-count the same question/day"
             assert page.evaluate("k=>localStorage.getItem(k)",practice_key) is None
-            page.goto(test_url,wait_until="domcontentloaded")
+            page.goto(series_url,wait_until="domcontentloaded")
             expect(page.locator("[data-ssc-attempt]")).to_have_count(2,timeout=30000)
             page.locator('[data-ssc-attempt="'+flexible["id"]+'"]').get_by_text("View result",exact=True).click()
             expect(page.locator("#ssc-mock-result")).to_be_visible(timeout=10000)
