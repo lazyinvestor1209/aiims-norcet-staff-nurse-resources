@@ -987,7 +987,19 @@ def verify_master_series(page, inventory):
                 archived_page=archived_ctx.new_page()
                 fixture=exam.evaluate("""async path=>{const old=await(await fetch('./source-cache/'+path)).text();const changed=old.replace(/^#{2,6}\\s+(?:Q(?:uestion)?\\s*)?(\\d+)[.):]\\s+(.+)$/im,m=>m+' [synthetic replacement fixture]');const b=parseBank(changed),original=parseBank(old);return {source:changed,signature:bankSignature(b.items),oldSignature:bankSignature(original.items),oldStem:original.items[0].stem,firstId:original.items[0].id,firstKey:original.items[0].key}}""",rec["path"])
                 assert fixture["oldSignature"]==rec["signature"] and fixture["signature"]!=rec["signature"]
-                v2=dict(rec,path=rec["path"].replace(".md","-v2.md"),signature=fixture["signature"])
+                # The selected active paper may itself be a reviewed v2/v3.
+                # Generate a valid unoccupied successor instead of appending "-v2"
+                # to an already-versioned basename (which the real path guard rejects).
+                parts=__import__("re").fullmatch(r"(Mock-Tests/NORCET-Mains-Test-Series-\d{3}-160)(?:-v([2-9]|[1-9]\d))?\.md",rec["path"])
+                assert parts, "Expected a valid Mains source path for archive fixture"
+                occupied={r["path"] for r in masters["records"]+masters.get("archives",[])}
+                version=int(parts.group(2) or 1)+1
+                successor=f"{parts.group(1)}-v{version}.md"
+                while successor in occupied:
+                    version+=1
+                    successor=f"{parts.group(1)}-v{version}.md"
+                assert successor not in occupied and successor!=rec["path"]
+                v2=dict(rec,path=successor,signature=fixture["signature"])
                 previous=dict(rec,archived=True,successor=v2["path"],title=rec["title"]+" (Previous version)")
                 payload=dict(inventory)
                 payload["masterSeries"]=dict(masters,records=[v2 if r["path"]==rec["path"] else r for r in masters["records"]],archives=[previous])
@@ -3169,6 +3181,56 @@ try:
             assert audit_page.evaluate("(p)=>JSON.parse(localStorage.getItem('nursing-attempt-v1:'+p)).selected['7-6']==='B'",legacy_path)
             no_overflow(audit_page)
             print(f"Informatics versioned bank history, saved attempt, bookmark, revision and inventory passed at {width}x{height}.",flush=True)
+            # Psychology difficulty-only successor: exact 120 keys, isolated learner history.
+            psychology_old="Chapters/Psychology-and-Sociology/Mock-Tests/Psychology-and-Sociology-Mock-01-120-Questions.md"
+            psychology_new=psychology_old.replace(".md","-v2.md")
+            psy_legacy=next(r for r in inventory["historicalRecords"] if r["path"]==psychology_old)
+            psy_current=next(r for c in inventory["chapters"] for r in c["records"] if r["path"]==psychology_new)
+            assert psy_legacy["signature"]=="98b074d9-120" and psy_current["signature"]=="1c93d984-120"
+            assert psy_legacy["slots"]==psy_current["slots"]==120
+            assert set(psy_legacy["questionKeys"])==set(psy_current["questionKeys"])
+            assert not any(r["path"]==psychology_old for c in inventory["chapters"] for r in c["records"])
+            psy_ctx=browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce")
+            try:
+                psy=psy_ctx.new_page()
+                psy.goto(base+"?"+urlencode({"doc":psychology_old}),wait_until="domcontentloaded")
+                ready(psy)
+                expect(psy.locator(".version-notice")).to_contain_text("Historical bank")
+                expect(psy.get_by_role("button",name="Start timed practice",exact=True)).to_have_count(0)
+                expect(psy.get_by_role("button",name="Learn with instant feedback",exact=True)).to_have_count(0)
+                seed=psy.evaluate("""async p=>{
+                  const items=parseBank(await read(p)).items,q=items[2],now=Date.now();
+                  const attempt={signature:bankSignature(items),selected:{[q.id]:q.key},at:2,deadline:now+600000,penalty:0,finished:false};
+                  localStorage.setItem('nursing-attempt-v1:'+p,JSON.stringify(attempt));
+                  return {attempt,stem:q.stem,id:q.id,key:q.key};
+                }""",psychology_old)
+                assert seed["attempt"]["signature"]==psy_legacy["signature"]
+                psy.reload(wait_until="domcontentloaded")
+                ready(psy)
+                psy.get_by_role("button",name="Resume saved attempt",exact=True).click()
+                expect(psy.locator(".question-stem")).to_contain_text(seed["stem"])
+                psy.goto(base+"?"+urlencode({"doc":psychology_new}),wait_until="domcontentloaded")
+                ready(psy)
+                expect(psy.locator(".version-notice")).to_contain_text("Current version")
+                expect(psy.get_by_role("button",name="Start timed practice",exact=True)).to_be_visible()
+                expect(psy.get_by_role("button",name="Resume saved attempt",exact=True)).to_have_count(0)
+                assert psy.evaluate("""({oldPath,newPath,seed})=>{
+                  const a=JSON.parse(localStorage.getItem('nursing-attempt-v1:'+oldPath));
+                  return a.signature===seed.attempt.signature&&a.deadline===seed.attempt.deadline&&a.selected[seed.id]===seed.key
+                    &&localStorage.getItem('nursing-attempt-v1:'+newPath)===null;
+                }""",{"oldPath":psychology_old,"newPath":psychology_new,"seed":seed})
+                psy.evaluate("""({p,seed})=>{
+                  localStorage.setItem('nursing-attempt-v1:'+p,JSON.stringify({...seed.attempt,finished:true}));
+                }""",{"p":psychology_old,"seed":seed})
+                psy.goto(base+"?"+urlencode({"doc":psychology_old}),wait_until="domcontentloaded")
+                ready(psy)
+                psy.get_by_role("button",name="Review saved result",exact=True).click()
+                expect(psy.locator(".review-card").nth(2).locator(".question-stem")).to_contain_text(seed["stem"])
+                expect(psy.locator(".review-card").nth(2).locator(".answer-comparison")).to_contain_text("Correct answer: "+seed["key"])
+                expect(psy.get_by_role("button",name="Try again",exact=True)).to_have_count(0)
+            finally:
+                psy_ctx.close()
+            print(f"Psychology exact difficulty successor, historic resume/result and separate new start passed at {width}x{height}.",flush=True)
             # Study insights: independently exercise new UI with synthetic, browser-local data.
             audit_page.goto(base+"?"+urlencode({"doc":sample}),wait_until="domcontentloaded")
             ready(audit_page)
