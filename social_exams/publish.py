@@ -15,7 +15,7 @@ import hashlib
 from urllib import request,error,parse
 from zoneinfo import ZoneInfo
 from publisher import Meta, NoRedirect, run_git, validate_public_images, write_media, DEFAULT_API_VERSION
-from bank import CRONS, SLOTS, choose
+from bank import CRONS, SLOTS, choose, history_dates
 from priority import TOPICS
 from reels import timed_plan, concept_plan, encode, reel_caption, MCQ_SECONDS, CONCEPT_SECONDS
 from ai import prepare
@@ -258,20 +258,23 @@ def verified_reel_permalink(api,user,media_id):
 def renderer_for(hour):
     return {"carousel":render,"concept_reel":concept_plan,"mcq_reel":timed_plan}[SLOTS[hour]]
 
-def build(hour,date,used,prior_stems=(),require=False,preview=False):
-    try: originals=choose(hour,date,used)
+def build(hour,date,used,prior_stems=(),require=False,preview=False,history=None):
+    try: originals=choose(hour,date,used,prior_stems,history)
     except RuntimeError:
-        print("Reviewed Exams question inventory unavailable or exhausted; refill before publishing.")
+        print("EXAMS_INVENTORY_NO_ELIGIBLE_QUESTIONS: check source coverage and cooldown.")
         raise
     key=os.environ.get("EXAMS_GEMINI_API_KEY","")
     enabled=(not preview and os.environ.get("EXAMS_GEMINI_ENABLED","true")=="true")
     renderer=renderer_for(hour)
     questions,images,mode,model,reviewer=prepare(originals,key,enabled,renderer,require)
-    if set(q.fingerprint for q in questions)&set(prior_stems):
+    if any(not q.revision_of and q.fingerprint in set(prior_stems) for q in questions):
         if require: raise RuntimeError("Gemini duplicated a prior question.")
         questions,images,mode,model,reviewer=originals,renderer(originals),"reviewed_bank",None,None
-    if set(q.fingerprint for q in questions)&set(prior_stems):
+    if any(not q.revision_of and q.fingerprint in set(prior_stems) for q in questions):
         raise RuntimeError("Reviewed original duplicated a prior stem.")
+    if mode=="reviewed_bank":
+        if any(q.revision_of for q in questions): mode="reviewed_revision"
+        elif any(q.id.startswith("renew-") for q in questions): mode="validated_generator"
     print("Content source: "+mode,flush=True)
     return questions,images,(caption(questions,hour,date) if SLOTS[hour]=="carousel" else reel_caption(questions,SLOTS[hour])),mode
 
@@ -289,7 +292,7 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule"):
             print("One-time Exams launch gate not yet eligible; no publication.");return
         api=meta(); user=verify_account(api)
         print("Exact Exams account verified; no Nursing account accepted.",flush=True)
-        questions,images,cap,mode=build(hour,now.date(),state.data["used_ids"],state.data["used_stems"])
+        questions,images,cap,mode=build(hour,now.date(),state.data["used_ids"],state.data["used_stems"],history=history_dates(state.data["slots"]))
         kind=SLOTS[hour]
         if kind!="carousel":
             folder=Path(reel_tmp.name)
@@ -342,7 +345,15 @@ def main():
         print("EXAMS_ACCOUNT_VERIFIED: exact @sarkaripe.exams; no media created.")
     elif args.mode in ("preview","verify-gemini"):
         require=args.mode=="verify-gemini"
-        if require: main_context("workflow_dispatch")
+        if require:
+            event=os.environ.get("GITHUB_EVENT_NAME")
+            if event not in ("workflow_dispatch","push"): raise RuntimeError("Unexpected Gemini verification context.")
+            main_context(event)
+            if event=="push":
+                with Path(os.environ["GITHUB_EVENT_PATH"]).open(encoding="utf-8") as f: payload=json.load(f)
+                if "[exams-gemini-check]" not in payload.get("head_commit",{}).get("message",""):
+                    raise RuntimeError("Gemini verification push marker missing.")
+                current_main(ROOT)
         q,images,cap,mode=build(args.slot,dt.datetime.now(TZ).date(),[],require=require,preview=not require)
         if SLOTS[args.slot]=="carousel":write_media(images,args.output)
         else:encode(images,args.output)

@@ -71,7 +71,7 @@ def base(q=None, section=""):
         if not eligible(q):raise ValueError("Unsupported historical topic.")
         t.rr(d,(64,302,458,352),14,AMBER)
         t.tx(d,(80,315),"CGL PAST-EXAM TOPIC",23,NAVY,True)
-        t.tx(d,(944,318),"ORIGINAL PRACTICE",22,MUTED,True,"rt")
+        t.tx(d,(944,318),("SPACED REVISION" if q.revision_of else "ORIGINAL PRACTICE"),22,MUTED,True,"rt")
         fit(d,64,374,q.topic.upper(),870,84,(30,27,24),NAVY,True,1.15)
         t.tx(d,(944,435),q.difficulty,23,GREEN,True,"rt")
     if section:t.tx(d,(64,456),section,25,AMBER_DARK,True)
@@ -220,4 +220,5 @@ def verify_video(folder,wanted):
 
 def reel_caption(qs,kind):
     what="Learn the concept, simple rule, worked example and memory trick." if kind=="concept_reel" else "You have 25 seconds to solve the first question. Read the explanation, then comment A, B, C or D for the second question."
-    return f"SSC CGL-style {qs[0].topic} | Original practice on a past-exam topic\n\n{what} Follow {HANDLE} for daily practice. Visit {DOMAIN} for the study workspace. Free SSC MCQs and mock tests are coming soon.\n\n#SSC #SSCCGL #SSCCHSL #SarkariPe #ExamPreparation"
+    provenance="Spaced revision" if any(q.revision_of for q in qs) else "Original practice"
+    return f"SSC CGL-style {qs[0].topic} | {provenance} on a past-exam topic\n\n{what} Follow {HANDLE} for daily practice. Visit {DOMAIN} for the study workspace. Free SSC MCQs and mock tests are coming soon.\n\n#SSC #SSCCGL #SSCCHSL #SarkariPe #ExamPreparation"

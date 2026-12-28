@@ -1,5 +1,7 @@
 """Original, source-bound SSC-style practice. Nothing is labelled an official PYQ."""
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
+from functools import lru_cache
+from datetime import date as Date
 from hashlib import sha256
 import random
 import re
@@ -15,6 +17,7 @@ class Question:
     tip: str
     difficulty: str = "Easy"
     topic: str = ""
+    revision_of: str = ""
 
     @property
     def correct(self):
@@ -157,6 +160,7 @@ def additions():
             "Use the same letter shift for every position."))
     return rows
 
+@lru_cache(maxsize=1)
 def bank():
     rows = [make(f"gk-{i:03}", "General awareness", *r) for i,r in enumerate(GK,1)]
     rows += [make(f"en-{i:03}", "English", *r) for i,r in enumerate(EN,1)]
@@ -189,7 +193,7 @@ def bank():
     ids=[q.id for q in rows]; hashes=[q.fingerprint for q in rows]
     if len(set(ids))!=len(ids) or len(set(hashes))!=len(hashes):
         raise ValueError("Duplicate original source identity.")
-    return rows
+    return tuple(rows)
 
 # A full cycle covers all four official SSC CGL Tier-I sections, without
 # pretending editorial topic weights are official exam frequencies.
@@ -200,22 +204,65 @@ def subject_for(hour,day):
     if hour not in SLOTS: raise ValueError("Unknown Exams slot.")
     return SUBJECTS[(day.toordinal()+list(SLOTS).index(hour))%4]
 
-def choose(hour,day,used):
+REVISION_COOLDOWN=14
+
+def original_id(qid):
+    if qid.startswith("revision--"):
+        parts=qid.split("--")
+        if len(parts)==3: return parts[1]
+    return qid
+
+def history_dates(slots):
+    seen={}
+    for slot,entry in slots.items():
+        when=Date.fromisoformat(slot[:10])
+        for qid in entry.get("questions",[]):
+            anchor=original_id(qid)
+            seen[anchor]=max(when,seen.get(anchor,when))
+    return seen
+
+@lru_cache(maxsize=1)
+def indexed_bank():
+    from priority import eligible
+    return {q.id:q for q in bank() if eligible(q) and q.difficulty=="Easy"}
+
+def choose(hour,day,used,prior_stems=(),history=None):
     from collections import Counter
-    from priority import TOPICS, eligible
-    rows=bank()
-    rng=random.Random(f"exams-v3-{day.isoformat()}-{hour}")
-    used=set(used)
+    from priority import TOPICS
+    from renewable import candidates, KEY_TOPICS
+    base=indexed_bank()
+    rng=random.Random(f"exams-v4-{day.isoformat()}-{hour}")
+    used=set(used); prior=set(prior_stems); history=history or {}
     subject=subject_for(hour,day)
     count={"carousel":3,"concept_reel":1,"mcq_reel":2}[SLOTS[hour]]
-    available=[q for q in rows if q.id not in used and eligible(q) and q.subject==subject and q.difficulty=="Easy"]
-    rng.shuffle(available)
-    consumed=Counter(q.topic for q in rows if q.id in used and eligible(q))
+    consumed=Counter()
+    for qid in used:
+        original=original_id(qid)
+        if original in base: consumed[base[original].topic]+=1
+        elif original.startswith("renew-"):
+            topic=KEY_TOPICS.get(original.split("-")[1])
+            if topic: consumed[topic]+=1
     groups={}
-    for q in available:groups.setdefault(q.topic,[]).append(q)
-    topics=[topic for topic,items in groups.items() if len(items)>=count]
-    if not topics: raise RuntimeError("Reviewed topic inventory exhausted; refill before publishing.")
-    # Weighted least-used topic; a carousel covers one chapter, the next slot
-    # covers a different subject. Do not silently lower difficulty or repeat IDs.
-    topic=min(topics,key=lambda t:(consumed[t]/TOPICS[t][1],-TOPICS[t][1],t))
-    return groups[topic][:count]
+    for topic,(section,weight,_) in TOPICS.items():
+        if section!=subject: continue
+        unused=[q for q in base.values() if q.topic==topic and q.id not in used and q.fingerprint not in prior]
+        rng.shuffle(unused)
+        # Formula/grammar examples replenish from checked rules, not a finite
+        # list. Reserve their actual parameter identity and stem as usual.
+        if len(unused)<count:
+            fresh=[q for q in candidates(topic,day,hour) if q.id not in used and q.fingerprint not in prior]
+            unused+=fresh
+        if len(unused)>=count:
+            groups[topic]=unused[:count];continue
+        # Verified fact/definition recall deliberately revisits anchors only
+        # after cooldown. A revision is never represented as a fresh fact.
+        old=[q for q in base.values() if q.topic==topic and q.id in history
+             and (day-history[q.id]).days>=REVISION_COOLDOWN
+             and "revision--"+q.id+"--"+day.isoformat() not in used]
+        old.sort(key=lambda q:(history[q.id],q.id))
+        if len(unused)+len(old)>=count:
+            groups[topic]=unused+[replace(q,id="revision--"+q.id+"--"+day.isoformat(),revision_of=q.id)
+                                  for q in old[:count-len(unused)]]
+    if not groups: raise RuntimeError("No new or cooldown-eligible reviewed topic questions.")
+    topic=min(groups,key=lambda t:(consumed[t]/TOPICS[t][1],-TOPICS[t][1],t))
+    return groups[topic]

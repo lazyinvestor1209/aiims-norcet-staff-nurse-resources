@@ -79,7 +79,7 @@ jobs:
         run: /usr/bin/python3 social_exams/publish.py verify-account
 
   verify-gemini:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && inputs.mode == 'verify-gemini'
+    if: github.ref == 'refs/heads/main' && github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && ((github.event_name == 'workflow_dispatch' && inputs.mode == 'verify-gemini') || (github.event_name == 'push' && contains(github.event.head_commit.message, '[exams-gemini-check]')))
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
@@ -91,7 +91,7 @@ jobs:
       - name: Verify Gemini source-bound draft and render (no Meta token)
         env:
           EXAMS_GEMINI_API_KEY: ${{ secrets.EXAMS_GEMINI_API_KEY }}
-          EXAMS_PREVIEW_SLOT: ${{ inputs.slot }}
+          EXAMS_PREVIEW_SLOT: ${{ inputs.slot || '6' }}
         run: /usr/bin/python3 social_exams/publish.py verify-gemini --slot "$EXAMS_PREVIEW_SLOT"
       - uses: actions/upload-artifact@v4
         with:

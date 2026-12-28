@@ -176,7 +176,11 @@ class ExamsTests(unittest.TestCase):
             self.assertIn(q.difficulty,("Easy","Medium"))
         used=set(q.id for q in self.questions)
         self.assertFalse(used.intersection(q.id for q in choose(6,DAY,used)))
-        with self.assertRaises(RuntimeError):choose(6,DAY,{q.id for q in rows})
+        # Exhaustion of the initial bank now triggers a checked numerical/grammar variant.
+        all_ids={q.id for q in rows}
+        renewable=choose(6,DAY,all_ids)
+        self.assertTrue(all(q.id.startswith("renew-") for q in renewable))
+        self.assertFalse(all_ids.intersection(q.id for q in renewable))
     def test_every_slot_has_readable_six_card_preview(self):
         for hour in (6,14):
             with self.subTest(hour=hour):

@@ -17,8 +17,7 @@ state or website. Preserve source IDs and existing confirmed ledger entries.
   in priority.py and editorial weights, not fabricated official frequencies.
 - Each carousel has exactly three easy MCQs from one chapter/topic: question, answer,
   question, answer, unanswered comment question, website promotion. Reserve Q IDs
-  across formats; never repeat a published question. Select least-used weighted topic
-  with enough eligible original questions, and stop safely if inventory runs out.
+  across formats; never repeat a published question. Select the least-used weighted topic with enough eligible questions. Formula and grammar rules generate fresh parameter combinations. When a vetted fact or vocabulary corpus is exhausted, explicitly labelled spaced revision may revisit an anchor after at least 14 days. The immutable original ID and dated revision ID stay distinct; fresh stems remain deduplicated.
 - GitHub UTC cron is 00:30, 04:30, 08:30, 12:30. Allow schedule delay up to 90 minutes,
   no rerun publication, and recognize existing legacy :30 slot entries on migration.
 
@@ -34,9 +33,7 @@ state or website. Preserve source IDs and existing confirmed ledger entries.
   concept rules/shortcuts are reviewed static teaching anchors. Render only from approved
   templates. Missing/quota-limited/rejected Gemini or unsuitable draft uses the original
   reviewed bank, never Nursing's credentials. Live verify-gemini requires actual AI success.
-- 1,005 eligible original practice items across 16 observed topics, including formula
-  variants, not 1,005 unique exam concepts or verbatim official PYQs. GK/English have a
-  smaller reserve; review and replenish regularly before topic-level exhaustion.
+- 1,005 eligible original practice items across 16 observed topics are the initial bank, not the long-term limit. Renewable checked exercises generate new parameter combinations at runtime; factual/vocabulary revision is labelled, never counted as a fresh fact. Replenish authoritative source cards regularly for genuinely new GK and vocabulary facts. The five-year inventory simulation exercises 7,308 slots and 16,443 question slots with no API calls; this is not an uptime guarantee. Keep the current subject rotation and honest provenance.
 - Approved slide 6 makes sarkaripe.pages.dev prominent, offers a daily study streak and
   accurately labels free SSC MCQs, full mocks, daily practice, accuracy and practice
   history as coming soon until actual availability is verified. No unverified claims,
@@ -52,7 +49,7 @@ state or website. Preserve source IDs and existing confirmed ledger entries.
    secrets. Set variable `EXAMS_IG_TOKEN_SOURCE=dedicated`; no Nursing/shared token fallback.
 3. Run **verify-dedicated-token** on main; exact ID/username/available publishing quota,
    no media or ledger writes. Success marker: EXAMS_ACCOUNT_VERIFIED.
-4. Run **verify-gemini** for slots 6, 10, 14, 18 as needed; requires live approved Gemini draft.
+4. Run **verify-gemini** for slots 6, 10, 14, 18 as needed; requires live approved Gemini draft. An exact-main push with [exams-gemini-check] in the commit message also performs a read-only slot-6 verification without an Instagram token. Fixed EXAMS_GEMINI_DRAFT/REVIEW/FINAL categories report safe HTTP, schema, numeric, review and layout failures. At most four API calls across primary, alternate and review; no raw responses/credentials.
    **preview** creates reviewed-bank artifacts without credentials. Inspect before enabling.
 5. `EXAMS_IG_PUBLISH_ENABLED=true` enables scheduled publishing only, `false` pauses.
    No manual live publish mode. `EXAMS_GEMINI_ENABLED=false` disables AI, not reviewed fallback.
