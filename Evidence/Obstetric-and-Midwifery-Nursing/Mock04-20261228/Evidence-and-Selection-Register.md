@@ -90,3 +90,11 @@ Cumulative 90/120 candidate-only, 36 Easy, 36 Medium,18 Difficult,360 option rat
 Mandatory coaching discovery NPrep, Nursing Wallah, Utkarsh, Adda247, Vijay on breastfeeding/mastitis. NPrep reported NORCET2 organism and NORCET11 match terms metadata not used as selected items; no copied content, no playback/timestamp claims or competitor learner references.
 
 Cumulative 100/120 candidate-only, 40 Easy,40 Medium,20 Difficult,400 option rationale lines. Claim8135210830; no scored source or PR.
+
+## Part 11 provisional Q101–110
+
+4 Easy,4 Medium,2 Difficult. Indian NHM PPIUCD original reference manual and updated 2018 IUCD service manual (linked in current 2021 RMNCAH+N counseling references). Source-specific Indian programme, not extrapolating WHO/other jurisdiction windows. Easy: voluntary contraception counseling not during intense active labour; written client device card; report suspected expulsion, no self reinsertion; routine self-check of postpartum strings not mandatory under cited manual. Medium: intra-caesarean timing after placenta and before closure; missed 48h immediate window at 72h, counsel interim and arrange six-week interval insertion if eligible; intended fundal position; prioritize emergency PPH treatment before elective contraception. Difficult: missing strings at six-week clinical review and unclear expulsion, establish location; avoid cervical string traction before uterine closure to prevent displacing fundally placed IUCD. Fresh actual main2afee artifact18012704626 canonical37,647 compiled rows keyed nearest; held10,217 plus nine Mains1,440 keyword check. Existing postplacental vaginal 10min and greater postpartum expulsion risk distinct from these clinical objectives, and interval contraception when pregnancy uncertain differs postpartum timing. No same objective retrieved provisionally. Final aggregate/peer and clinical difficulty validation pending.
+
+Mandatory coaching discovery NPrep, Nursing Wallah, Utkarsh, Adda247 and Vijay postpartum family planning; NPrep reported NORCET5 CuT380 duration and NORCET11 maternal adaptation marketing metadata not used as selected items, no copied questions or timestamp claims, no competitor learner references.
+
+Cumulative 110/120 provisional candidate-only, 44 Easy,44 Medium,22 Difficult,440 option rationale lines. Claim8135210830; no scoring source or PR.
