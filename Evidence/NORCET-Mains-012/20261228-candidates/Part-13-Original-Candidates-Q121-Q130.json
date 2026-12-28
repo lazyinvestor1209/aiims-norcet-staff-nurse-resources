@@ -1,0 +1,286 @@
+{
+  "status": "Candidate only — non-learner, no active scoring or publication.",
+  "part": "Part 13, Q121–Q130, Section 4 first ten",
+  "count": 10,
+  "difficulty": {
+    "E": 4,
+    "M": 4,
+    "D": 2
+  },
+  "cumulative": {
+    "items": 130,
+    "E": 52,
+    "M": 52,
+    "D": 26,
+    "optionRationales": 520
+  },
+  "target": {
+    "questions": 160,
+    "E": 64,
+    "M": 64,
+    "D": 32,
+    "sections": 4,
+    "sectionQuestions": 40,
+    "sectionTarget": {
+      "E": 16,
+      "M": 16,
+      "D": 8
+    },
+    "minutesPerSection": 45,
+    "marking": "+1/-1/3/0",
+    "content": "Nursing only; no GK, Aptitude, or SSC."
+  },
+  "prior": {
+    "head": "50410092f61156ed83538256a06908abdf6b701e",
+    "part01Blob": "d98d64dcd40da2606b378e2f6d775601dccabb16",
+    "part02Blob": "437da13c99bbb60a679288707d79e46a25485f97",
+    "part03Blob": "5657e93b6cdb9bbc8e937d8c7b8107d784c6e626",
+    "part04Blob": "4aba9edb15e485ee20d85809f3e204fb91975770",
+    "part05Blob": "07abc736ad7ed571ebe11061832ccb1a4663fc8c",
+    "part06Blob": "ee6b3cedc1c7fd44085a1de89a2dad679ebe6545",
+    "part07Blob": "2b0c0653a8d0530202a171edc0c0088c373549fa",
+    "part08Blob": "5a0be7257448187f29b35bbdf75bf74d0bc11f07",
+    "part09Blob": "dfafc674ad9d02c329d64bc8eebb510493c0dc9c",
+    "part10Blob": "35640be0247c1a9014e3b518c18b05522522ada2",
+    "part11Blob": "24bafdf2b9844036a1515c100ab96d5a7f3343c1",
+    "part12Blob": "c2e5e39e2e985e6bbde40014ca796e5756e58df8"
+  },
+  "finalAssembly": "Section4 first ten remain key-first Evidence. Retain exact prior three section manifests. At Section4 completion, deterministic aligned option/rationale permutation must yield 16E16M8D and A-D10 each (4E4M2D per answer key) without >2 repeated letters. All160 require final full board/peer and clinical release gate.",
+  "sourceBoard": {
+    "main": "80f9300fb5d897c289a95c8e66ae36f1e4411395",
+    "base": "bcffaabf9ee8e3e316cc3e47379262367bfe8a25",
+    "baseKeyedOccurrences": 49241,
+    "baseExportSha256": "f02022f1be53d1d52062bce3b31672a568458efb2c92913a66f94ea3d72fd797",
+    "exactDelta": {
+      "source": "Current main compare, #834 exact four files: 20 CP, 20 Hypothermia, two non-scoring release review files; canonical parser returned 40 keyed contributions",
+      "deltaExportSha256": "6eec97bfc098e42bea77bc1402432adc74d65fef1454ea9700d4d5a3b4247ce8",
+      "hypothermia": "3ddd99b646f539f1f7b6b303bc81e95401a87a44",
+      "cerebralPalsy": "59cf067e26787813309c10eec25ee672380854ab"
+    },
+    "screenedOccurrences": 49321,
+    "caveat": "Exact canonical parser keyed occurrences including active, archived, Evidence and Drafts duplicates; not unique live total.",
+    "postScreenedMainDelta": "Current comparison through f1ef6316: #841 20 Eye/Ear topical medication questions active exact bank cf12dea5416152ce2af2449e2508a9d0a1afa71a, review d1a03ab7f4a32f8b9dd2e5dcf98d49ff1e55b2a0, canonical parser 20 keyed and zero rejected; prior #838/#840 SSC/social and #839 policy gate do not change nursing questions. Four repaired Respiratory objectives screened as current peers. #843 Mains001 and Psychology01 history-safe difficulty versions, no new learning objectives; parent independently verified exact160 +120 stems/options/keys/IDs/explanations unchanged. #844 added exact 20 Rectal/Vaginal Easy questions. Fetched from actual80f9300f source, parsed question headings and answer-key markers for all20, appended to current lexical corpus; no other changed learner bank."
+  },
+  "sourceVerification": {
+    "references": "Official NICE NG211 p63, NG184 visual p1/p2, NG141 p19, NG153 visual p1, NG106 current p28, NG199 p12. India primary NHM SSBSK 2026 p129 (indexed exact text and separate p80 danger-sign pathway), NP-NCD p49, MOHFW NAFLD 2.0 p31. No recalled or official PYQ claim."
+  },
+  "screening": {
+    "active": "49,321 canonical-parser keyed occurrences active/archive/Evidence/Drafts incl exact #84420, #843 equivalent v2. Rejected preliminary eczema decolonisation, impetigo combined antibiotics, bite swab, SSBSK recurrent illness; exact Q125 MS spasticity transfer, Q128 empirical CDI stop, Q130 NTproBNP subgroup and revised HF follow-up timing (Mains001 Q129) rejected. Final top5 original and top8 replacements/revised Q123/Q130, targeted concepts reviewed. No hard equivalent.",
+    "comparisonNotes": [
+      "Q121 early post-trauma prosthetic rehab referral if not before surgery, distinct from unaffected joint exercise and fitting decisions.",
+      "Q122 exotic animal microbiologist advice, distinct from routine wound swab, PEP and dog/cat prophylaxis.",
+      "Q123 urgent ANM home outreach when family unable to reach facility, without delaying emergency transfer, distinct from newborn scheduled followup timing or postpartum JSSK transport.",
+      "Q124 direct PHC OPD screening MO with nurse for adults ≥30, distinct from programme screening age, prior positive screen/referral portal and reporting dates.",
+      "Q125 specialist prophylaxis consideration recurrent confirmed cellulitis ≥2 hospital/specialist treated episodes12mo, distinct from acute cellulitis microbiology and recurrent UTI prophylaxis.",
+      "Q126 failed topical impetigo course oral therapy + consider swab, distinct from bullous first-line therapy, combined antibiotic prohibition and recurrent infection workup.",
+      "Q127 home HF self-monitor education and clear deterioration plan, distinct from drug-specific side effect review or clinical routine interval.",
+      "Q128 record resolved CDI across transfer for future antimicrobial decisions, distinct from CDI current infection treatment, recurrence and location-specific reporting.",
+      "Q129 standard bite prophylaxis3 vs treatment5 vs7 review if significant damage, distinct from initiation criteria, swab and rabies schedules.",
+      "Q130 Indian district NAFLD v2 elastography 7.9kPa risk-based pathways, distinct from selecting elastography after FIB4/NFS, NICE ELF screening interval, other guideline 15kPa cirrhosis pathway and diagnosis. No threshold reuse."
+    ],
+    "held": "Independent urgent_mock_navigation exact4e10af97d3f271aae74cded3d9e97b0f279fec08 held/current/peer4,132 + intra130 all10 PASS. Q123 urgent ANM outreach vs P4 stable SNCU followup distinct; Q125 recurrent prophylaxis vs acute cellulitis marker; Q126 topical failure vs recurrent culture; Q128 CDI history; Q122 exotic advice vs domestic-bite duration; Q130 district Fibroscan threshold distinct from prior ELF and other advanced-fibrosis objectives. No hard equivalents or cross-cue.",
+    "clinical": "Independent release_verify final exact4e10af97d3f271aae74cded3d9e97b0f279fec08 PASS 4E4M2D and 40 rationales. Q125 NG141 ≥2 per12mo, Q128 NG199 record for future antibiotics, Q130 India MOHFW/NHM v2 p31 ≤7.9kPa vs >7.9kPa and reassess1–3y verified. Q123 index exact p129 and p80 safety, Q127 current p28. No learner scoring."
+  },
+  "items": [
+    {
+      "id": "NM12-121",
+      "d": "E",
+      "chapter": "Musculoskeletal-System",
+      "topic": "Early prosthetic and amputee rehabilitation referral after traumatic limb loss",
+      "stem": "A patient has undergone an urgent traumatic limb amputation. There was no opportunity for the specialist amputee rehabilitation service to assess the patient before surgery. Once medically appropriate, what referral should the nurse initiate?",
+      "opts": [
+        "Refer to the amputee and prosthetic rehabilitation service as soon as possible.",
+        "Wait until the residual limb has fully healed before requesting any rehabilitation service input.",
+        "Arrange only a mechanical prosthesis fitting after discharge without specialist assessment.",
+        "Delay the specialist referral until the patient can walk independently."
+      ],
+      "rationales": [
+        "Early referral allows the specialist team to plan rehabilitation, support adjustment, and assess future prosthetic needs when appropriate. A final prosthesis does not need to be fitted immediately for this assessment to begin.",
+        "Waiting for complete healing can delay useful early rehabilitation planning.",
+        "A prosthesis fitting is one possible future component; specialist assessment and support should be considered earlier.",
+        "Independent walking is not a prerequisite for specialist amputee rehabilitation."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng211/resources/rehabilitation-after-traumatic-injury-pdf-66143770162117#page=63"
+    },
+    {
+      "id": "NM12-122",
+      "d": "E",
+      "chapter": "Communicable-and-Tropical-Diseases",
+      "topic": "Specialist microbiology advice for unfamiliar exotic animal bites",
+      "stem": "A patient presents after being bitten by an exotic animal kept as a non-traditional pet. The wound has received initial assessment and care, with rabies and tetanus risk addressed separately. Which additional professional advice should the nurse seek under NICE NG184?",
+      "opts": [
+        "Specialist microbiology advice, because the animal may carry organisms unfamiliar to routine bite pathways.",
+        "Advice only from a routine dressing supplier about the type of bandage needed.",
+        "No microbiology advice because a bite from a non-traditional pet always has the same infection risk as a dog bite.",
+        "Wait for severe systemic infection before seeking any specialist advice about likely organisms."
+      ],
+      "rationales": [
+        "An unusual animal exposure may involve organisms or treatment needs different from those of common domestic bites. NICE recommends specialist microbiology advice for wild or exotic bites while wound care and urgent risk assessment continue.",
+        "Dressing advice does not identify the relevant infection risk or suitable antimicrobial pathway.",
+        "Different animals may have different organisms; the routine dog-bite pathway cannot be assumed appropriate.",
+        "Early specialist advice helps guide care before a potentially serious infection develops."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng184/resources/visual-summary-pdf-8897023117#page=1"
+    },
+    {
+      "id": "NM12-123",
+      "d": "E",
+      "chapter": "Community-Health-Nursing",
+      "topic": "Urgent ANM outreach when an at-risk newborn cannot access facility",
+      "stem": "Under India's SSBSK 2026 programme, an ASHA identifies an at-risk newborn with a newly observed danger sign needing urgent assessment at an appropriate health facility. Despite counselling, the family is presently unable to reach the facility. What additional action should the ASHA facilitate?",
+      "opts": [
+        "An urgent ANM visit to the newborn at home while supporting the needed facility assessment and referral.",
+        "Wait for the next scheduled home visit and leave the current plan unchanged.",
+        "Ask the family to wait until transport becomes convenient without informing the ANM.",
+        "Remove the newborn from the at-risk follow-up list because facility attendance is not possible."
+      ],
+      "rationales": [
+        "The operational guideline advises facilitating an urgent ANM home visit when the family cannot access the health facility. This supports early assessment and assistance, while the need for indicated facility referral and emergency transfer remains. The ANM visit must not delay emergency transfer when indicated.",
+        "Waiting for a routine visit may delay necessary assessment of an at-risk newborn.",
+        "The ANM should be informed promptly to help the family access needed care.",
+        "Difficulty reaching a facility is a reason for more support, not a reason to stop at-risk follow-up."
+      ],
+      "src": "https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf#page=129"
+    },
+    {
+      "id": "NM12-124",
+      "d": "E",
+      "chapter": "Community-Health-Nursing",
+      "topic": "Direct primary health centre OPD screening under NP-NCD",
+      "stem": "A 35-year-old person attends the primary health centre outpatient department directly and has not previously been screened for common noncommunicable diseases. Under India's NP-NCD operational guidance, who should carry out screening in this setting?",
+      "opts": [
+        "The medical officer, aided by the PHC nurse.",
+        "Only the ASHA at the person's home, irrespective of the PHC visit.",
+        "Only a district-hospital specialist, following a mandatory separate referral.",
+        "The pharmacy staff alone, without the medical officer or nurse."
+      ],
+      "rationales": [
+        "The programme specifies screening for people aged 30 years and above who report directly to PHC OPD by the medical officer with support from the PHC nurse. Relevant findings guide diagnosis, management or referral.",
+        "Community-level screening is important, but it does not replace the PHC screening opportunity for a person already attending.",
+        "Initial common NCD screening does not require a mandatory district specialist visit.",
+        "The clinical screening pathway includes appropriately trained clinical staff rather than pharmacy staff alone."
+      ],
+      "src": "https://www.mohfw.gov.in/sites/default/files/NP-NCD%20Operational%20Guidelines.pdf#page=49"
+    },
+    {
+      "id": "NM12-125",
+      "d": "M",
+      "chapter": "Integumentary-System-and-Burns",
+      "topic": "Specialist preventive antibiotic consideration after recurrent cellulitis",
+      "stem": "An adult has had two separate episodes of cellulitis requiring hospital treatment during the last 10 months. Both have resolved, and the patient is now undergoing specialist review to reduce future risk. Which prevention decision is supported by NICE NG141?",
+      "opts": [
+        "The specialist may consider a trial of antibiotic prophylaxis after discussing recurrence risk, underlying conditions, resistance and patient preference.",
+        "Begin lifelong preventive antibiotics for every patient after the first cellulitis episode.",
+        "Prescribe prophylaxis automatically after two episodes without considering the existing risk factors or patient views.",
+        "Never consider a preventive antibiotic even when repeated confirmed cellulitis has required hospital treatment."
+      ],
+      "rationales": [
+        "Two or more separate episodes treated in hospital or under specialist advice within 12 months identify a higher-risk group in whom a specialist may consider a trial. Underlying conditions and the risks and benefits should be discussed; treatment is not automatic.",
+        "Routine prophylaxis for every person after one episode is not recommended.",
+        "The episode threshold allows consideration, but not automatic treatment. Shared decision-making and assessment remain important.",
+        "The guideline permits specialist consideration of preventive treatment in this selected group rather than excluding it for everyone."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng141/resources/cellulitis-and-erysipelas-antimicrobial-prescribing-pdf-66141774778309#page=19"
+    },
+    {
+      "id": "NM12-126",
+      "d": "M",
+      "chapter": "Integumentary-System-and-Burns",
+      "topic": "Impetigo reassessment after an unsuccessful topical antibiotic course",
+      "stem": "A child has localised non-bullous impetigo that has not improved after an appropriate short course of a prescribed topical antibiotic. The child is not systemically unwell. At clinical review, what next step is supported by NICE NG153?",
+      "opts": [
+        "Offer a suitable short oral antibiotic course and consider obtaining a skin swab for microbiological testing.",
+        "Repeat the identical topical antibiotic course automatically without reassessment or consideration of resistance.",
+        "Continue the same topical antibiotic indefinitely until there is a response.",
+        "Change to a routine topical-plus-oral antibiotic combination for every child who does not improve."
+      ],
+      "rationales": [
+        "When a topical antibiotic course has not worked, NICE advises a short oral antibiotic and consideration of a skin swab. Reassess the clinical diagnosis and evidence of possible resistance or complications.",
+        "Lack of response warrants reassessment; simply repeating the previous treatment may delay effective care.",
+        "Prolonged topical antibiotic use can increase resistance and is not an appropriate routine response to treatment failure.",
+        "Routine combination of topical and oral antibiotics for impetigo is not recommended."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng153/resources/visual-summary-pdf-7084853533#page=1"
+    },
+    {
+      "id": "NM12-127",
+      "d": "M",
+      "chapter": "Cardiovascular-System",
+      "topic": "Supported self-monitoring of chronic heart failure",
+      "stem": "A stable heart-failure patient wishes to monitor their condition more actively at home. What should the nurse organise to make this safe and useful under NICE NG106?",
+      "opts": [
+        "Provide individual education, agreed monitoring support and clear instructions on whom to contact and what to do if deterioration occurs.",
+        "Provide monitoring equipment but ask the patient to independently interpret and act on all abnormal readings without guidance.",
+        "Replace all scheduled professional reviews with the patient's home-recorded observations.",
+        "Advise the patient to wait for the next routine appointment whenever new breathlessness or swelling occurs."
+      ],
+      "rationales": [
+        "Home involvement can support recognition of deterioration when the patient receives training and a clear action plan. Professional follow-up remains necessary and new concerning symptoms should be assessed promptly.",
+        "Equipment alone cannot ensure safe interpretation or escalation of changes.",
+        "Self-monitoring complements, rather than replaces, the person's agreed clinical monitoring plan.",
+        "Delaying assessment of worsening symptoms may be unsafe. The patient needs a clear way to seek timely help."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng106/resources/chronic-heart-failure-in-adults-diagnosis-andmanagement-pdf-66141541311685#page=28"
+    },
+    {
+      "id": "NM12-128",
+      "d": "M",
+      "chapter": "Infection-Control-and-Microbiology",
+      "topic": "Documenting resolved C difficile infection for future antimicrobial decisions",
+      "stem": "A patient has recovered from a confirmed Clostridioides difficile infection and is being transferred to another long-term care service. The current infection-control requirements have been separately assessed. Why should the nurse make sure the previous diagnosis is included in the transfer record even though symptoms have resolved?",
+      "opts": [
+        "It allows future prescribers to take the history into account when assessing the need for antibiotics and risk of another episode.",
+        "It means the receiving unit must refuse every future antibiotic prescription regardless of indication.",
+        "It proves that every future episode of diarrhoea has the same cause without further assessment.",
+        "It indicates the patient must automatically remain under identical infection-control restrictions indefinitely."
+      ],
+      "rationales": [
+        "A documented history of C. difficile infection helps future clinicians weigh antibiotic need, avoid unnecessary exposure and consider recurrence risk. Appropriate care and infection-control measures are separately determined for the patient's current condition.",
+        "Important infections can still require antibiotic treatment; the previous diagnosis informs, but does not universally prohibit, prescribing.",
+        "Future diarrhoea needs clinical evaluation because it can have other causes.",
+        "Documentation alone does not determine ongoing isolation or precautions; current recommendations and clinical findings guide these decisions."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng199/resources/clostridioides-difficile-infection-antimicrobial-prescribing-pdf-66142090546117#page=12"
+    },
+    {
+      "id": "NM12-129",
+      "d": "D",
+      "chapter": "Pharmacology",
+      "topic": "Course lengths for antibacterial prophylaxis versus treatment after bites",
+      "stem": "Three adult patients have had clinically assessed bites from traditional domestic pets. Patient 1 has an uninfected high-risk bite requiring antibacterial prophylaxis. Patient 2 has an uncomplicated diagnosed wound infection. Patient 3 has an infected bite with significant tissue damage and is receiving specialist care. Tetanus and rabies assessments are addressed separately. Under NICE NG184, what course lengths should the nurse anticipate when reviewing the prescribed antibacterial plans?",
+      "opts": [
+        "Usually three days for patient 1, five days for patient 2, and consider increasing treatment to seven days with review for patient 3 based on the wound assessment.",
+        "Five days for prophylaxis, three days for uncomplicated infection, and seven days without review for significant tissue damage.",
+        "Seven days routinely for all three because the wound mechanism is the same.",
+        "Three days routinely for all three, regardless of infection or tissue destruction."
+      ],
+      "rationales": [
+        "The guideline distinguishes a standard three-day prophylaxis course from five-day treatment of most infected bites. Significant tissue destruction or other serious wound features can justify extending treatment to seven days with review. The clinician sets the actual course and other required interventions.",
+        "This reverses prevention and ordinary treatment durations, and extension for significant tissue damage requires clinical review.",
+        "A single seven-day course for every bite is not the recommended approach and may unnecessarily prolong antibiotic exposure.",
+        "Confirmed infection needs a treatment course rather than routine prophylaxis duration, and significant damage may require a longer course and specialist review."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng184/resources/visual-summary-pdf-8897023117#page=2"
+    },
+    {
+      "id": "NM12-130",
+      "d": "D",
+      "chapter": "Hepatobiliary-and-Pancreatic-System",
+      "topic": "India NAFLD programme transient elastography risk and referral pathway",
+      "stem": "Two adults with non-alcoholic fatty liver disease (NAFLD) were assessed at a community health centre as having indeterminate risk of advanced fibrosis and are now evaluated by transient elastography at the district hospital. The treating team accepts technically reliable results of 7.2 kPa for patient 1 and 9.5 kPa for patient 2. Under India's named NAFLD operational guidelines version 2.0, which subsequent pathway should the nurse help coordinate?",
+      "opts": [
+        "Patient 1: refer back to primary care for metabolic risk management and reassess in one to three years; patient 2: advanced fibrosis evaluation, portal hypertension and liver cancer screening as appropriate, with tertiary referral.",
+        "Patient 1: tertiary referral for advanced fibrosis solely because the value is above 7 kPa; patient 2: routine primary care with no specialist evaluation.",
+        "Refer both back to routine primary care because neither value exceeds 10 kPa, regardless of the programme pathway.",
+        "Diagnose liver cancer in patient 2 from elastography alone and begin cancer treatment without further specialist evaluation."
+      ],
+      "rationales": [
+        "The national pathway for indeterminate fibrosis risk at CHC uses district-level transient elastography. Values at or below 7.9 kPa are placed in the low-risk pathway for primary care metabolic management and reassessment in one to three years; values above 7.9 kPa follow the higher-risk pathway for further specialist evaluation, including portal hypertension and hepatocellular carcinoma assessment when appropriate. This is risk stratification, not a definitive diagnosis.",
+        "The first patient's measurement is below the programme's risk threshold; the second is above it. The proposed directions reverse the pathways.",
+        "The stated programme threshold is 7.9 kPa, not 10 kPa. The second patient warrants further specialist evaluation.",
+        "Elastography assesses liver stiffness and risk of advanced fibrosis; it does not diagnose liver cancer. Further specialist evaluation determines the appropriate investigations and care."
+      ],
+      "src": "https://www.mohfw.gov.in/sites/default/files/Operational%20Guidelines%20for%20NALFD%20Version%2020.pdf#page=31"
+    }
+  ]
+}
