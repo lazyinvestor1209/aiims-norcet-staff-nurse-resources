@@ -150,12 +150,34 @@ def synth_focus_audio(path):
         wav.setnchannels(1);wav.setsampwidth(2);wav.setframerate(AUDIO_RATE)
         wav.writeframes(array("h",(round(s*scale*32767) for s in signal)).tobytes())
 
-def render_concept_reel(output,root=ROOT,ledger=None,day=None,lesson=None):
+def preflight_concept(lesson):
+    base=design.background()
+    for page in range(5):
+        teaching_frame(base,lesson,page,0.0)
+    # Bound the actual caption before rendering the approved video.
+    if len(concept_caption(lesson))>2200:
+        raise ValueError("Concept Reel caption exceeds approved limit.")
+
+
+def concept_caption(lesson):
+    return (f"Nursing concept revision | {lesson['topic']}\n\n"
+             +"\n".join(f"{i+1}. {card[0]}: {card[2]}" for i,card in enumerate(lesson["cards"]))
+             +f"\n\nEducational source: {lesson['source_name']}\n{lesson['source']}\n\n"
+             +"Save and share with a study friend. Follow @sarkaripe.nursing. Free practice: sarkaripe.pages.dev (link in bio).\n"
+             +"#NORCET #NursingConcepts #StaffNurse #SarkariPeNursing\n")
+
+
+def render_concept_reel(output,root=ROOT,ledger=None,day=None,lesson=None,draft=None):
     ledger=fresh_state() if ledger is None else ledger
     day=dt.date.today() if day is None else day
     selected=select_concept_reel(root,ledger,day)
     if lesson is not None and lesson!=selected:raise RuntimeError("Concept selection changed or unavailable.")
     lesson=selected
+    if draft is not None:
+        from gemini_concept import bound_to_source
+        if not bound_to_source(selected,draft,"concept_reel"):
+            raise RuntimeError("Concept Reel draft source binding failed.")
+        lesson=draft
     if len(lesson["cards"])!=5 or not lesson["source"].startswith("https://"):
         raise RuntimeError("Concept evidence or card count invalid.")
     out=Path(output);out.mkdir(parents=True,exist_ok=True);base=design.background()
@@ -193,11 +215,10 @@ def render_concept_reel(output,root=ROOT,ledger=None,day=None,lesson=None):
     evidence={"concept_id":lesson["id"],"topic":lesson["topic"],"subject":lesson["subject"],
         "source":lesson["source"],"source_name":lesson["source_name"],"duration_seconds":SECONDS,
         "audio":AUDIO_DESCRIPTION,"content_mode":"concept_reel","teaching_cards":5,"teaching_seconds_each":TEACH_SECONDS}
-    caption=(f"Nursing concept revision | {lesson['topic']}\n\n"
-             +"\n".join(f"{i+1}. {card[0]}: {card[2]}" for i,card in enumerate(lesson["cards"]))
-             +f"\n\nEducational source: {lesson['source_name']}\n{lesson['source']}\n\n"
-             +"Save and share with a study friend. Follow @sarkaripe.nursing. Free practice: sarkaripe.pages.dev (link in bio).\n"
-             +"#NORCET #NursingConcepts #StaffNurse #SarkariPeNursing\n")
+    if draft is not None:
+        # Evidence binds the rendered wording to the reviewed draft, not just its ID.
+        evidence["draft_cards"]=lesson["cards"]
+    caption=concept_caption(lesson)
     (out/"caption.txt").write_text(caption,encoding="utf-8")
     (out/"evidence.json").write_text(json.dumps(evidence,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     return evidence

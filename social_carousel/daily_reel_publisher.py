@@ -179,7 +179,7 @@ def paired_parent(ledger,day,bank):
         raise RuntimeError("07 Reel paired source identity changed; no substitute.")
     return key,parent,q
 
-def verify_concept_preview(folder,ledger,lesson,inventory):
+def verify_concept_preview(folder,ledger,lesson,inventory,draft=None):
     if lesson not in inventory:
         raise RuntimeError("Concept Reel lesson not in reviewed inventory.")
     used={entry.get(k) for entry in ledger["slots"].values() for k in
@@ -192,9 +192,19 @@ def verify_concept_preview(folder,ledger,lesson,inventory):
             or not lesson["source"].startswith("https://") or e.get("duration_seconds")!=50
             or e.get("teaching_cards")!=5 or e.get("teaching_seconds_each")!=9 or e.get("audio")!=CONCEPT_AUDIO):
         raise RuntimeError("Concept Reel evidence/source/timing mismatch.")
+    from gemini_concept import bound_to_source
+    from concept_reel_preview import concept_caption
+    expected=lesson
+    if draft is not None:
+        if not bound_to_source(lesson,draft,"concept_reel") or e.get("draft_cards")!=json.loads(json.dumps(draft["cards"])):
+            raise RuntimeError("Concept Reel AI draft evidence/source binding failed.")
+        expected=draft
+    elif "draft_cards" in e:
+        raise RuntimeError("Unexpected concept AI draft evidence.")
     caption=(folder/"caption.txt").read_text(encoding="utf-8").strip()
     if (not caption or len(caption)>2200 or "@sarkaripe.nursing" not in caption
-            or "sarkaripe.pages.dev" not in caption or lesson["source"] not in caption):
+            or "sarkaripe.pages.dev" not in caption or lesson["source"] not in caption
+            or caption!=concept_caption(expected).strip()):
         raise RuntimeError("Concept Reel caption lacks reviewed source/brand.")
     return caption,verify_daily_assets(folder,seconds=50),e
 
@@ -240,12 +250,15 @@ def gemini_draft(anchor,ledger,bank,required=False):
 
 def prepare_reel(root,folder,ledger,bank,day,hour,*,gemini=False,require_gemini=False):
     if hour==22:
-        from concept_reel_preview import select_concept_reel,render_concept_reel,REEL_LESSONS
+        from concept_reel_preview import select_concept_reel,render_concept_reel,REEL_LESSONS,preflight_concept
+        from gemini_concept import render_or_fallback
         lesson=select_concept_reel(root,ledger,day)
-        render_concept_reel(folder,root=root,ledger=ledger,day=day,lesson=lesson)
-        caption,hashes,evidence=verify_concept_preview(folder,ledger,lesson,REEL_LESSONS)
+        selected,_,origin=render_or_fallback(lesson,"concept_reel",preflight_concept,gemini=gemini,required=require_gemini)
+        draft=selected if origin["origin"]=="gemini-reviewed" else None
+        render_concept_reel(folder,root=root,ledger=ledger,day=day,lesson=lesson,draft=draft)
+        caption,hashes,evidence=verify_concept_preview(folder,ledger,lesson,REEL_LESSONS,draft=draft)
         metadata={"content_mode":"concept_reel","concept_id":lesson["id"],"concept_reel_id":lesson["id"],
-                  "topic":lesson["topic"],"questions":[],"stems":[],
+                  "topic":lesson["topic"],"questions":[],"stems":[],"content_generation":origin,
                   "evidence":[{"source":lesson["source_name"],"links":[lesson["source"]],"duration_seconds":50}]}
         return [],caption,hashes,metadata
     if hour not in (7,20): raise RuntimeError("Unknown Reel slot.")
@@ -341,6 +354,7 @@ def main():
     ap.add_argument("--preview-all",type=Path)
     ap.add_argument("--verify-gemini",type=Path,help="Read-only live API + reviewed Reel preview; never publish")
     ap.add_argument("--date",type=dt.date.fromisoformat,default=None)
+    ap.add_argument("--gemini-slot",type=int,choices=(20,22),default=20,help="Manual verification only: MCQ or concept Reel")
     opts=ap.parse_args()
     if opts.verify_gemini:
         if opts.preview_all or opts.date is not None:
@@ -348,7 +362,7 @@ def main():
         from publisher import fresh_state
         day=dt.datetime.now(TZ).date()
         bank=load_bank(ROOT)
-        prepare_reel(ROOT,opts.verify_gemini,fresh_state(),bank,day,20,gemini=True,require_gemini=True)
+        prepare_reel(ROOT,opts.verify_gemini,fresh_state(),bank,day,opts.gemini_slot,gemini=True,require_gemini=True)
         print("GEMINI_VERIFIED: reviewed source-bound draft and original template, no publishing or state mutation.")
         return
     if opts.preview_all:

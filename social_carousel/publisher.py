@@ -4,6 +4,7 @@ Credentials never enter git, captions, logs, or command-line arguments.
 Live operation is deliberately opt-in and restricted to the verified account.
 """
 import argparse, datetime as dt, json, os, re, subprocess, tempfile, time
+from http.client import HTTPException
 from difflib import SequenceMatcher
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -172,7 +173,7 @@ class NoRedirect(request.HTTPRedirectHandler):
 
 class Meta:
     def __init__(self, token, version=DEFAULT_API_VERSION, user_id=""):
-        if not token or not re.fullmatch(r"v\d+\.\d+",version): raise RuntimeError("Meta token or API version missing/invalid.")
+        if not isinstance(token,str) or not re.fullmatch(r"[!-~]+",token) or not re.fullmatch(r"v\d+\.\d+",version): raise RuntimeError("Meta token or API version missing/invalid.")
         if user_id and not user_id.isdigit(): raise RuntimeError("IG_USER_ID must be numeric.")
         self.token=token; self.base=f"https://graph.facebook.com/{version}/"; self.user_id=user_id
         self.opener=request.build_opener(NoRedirect())
@@ -180,8 +181,8 @@ class Meta:
         params=parse.urlencode(fields or {})
         url=self.base+endpoint+("?" + params if params and not post else "")
         headers={"Authorization":"Bearer "+self.token,"Accept":"application/json"}
-        req=request.Request(url,data=params.encode() if post else None,headers=headers,method="POST" if post else "GET")
         try:
+            req=request.Request(url,data=params.encode() if post else None,headers=headers,method="POST" if post else "GET")
             with self.opener.open(req,timeout=30) as resp: result=json.load(resp)
         except error.HTTPError as exc:
             # Do not print API response bodies (they may contain user data).
@@ -190,11 +191,14 @@ class Meta:
                 meta_error=json.loads(exc.read(65536)).get("error",{})
                 code="; Meta code "+str(int(meta_error["code"]))
                 if "error_subcode" in meta_error: code+="/"+str(int(meta_error["error_subcode"]))
-            except (ValueError,TypeError,KeyError,AttributeError): pass
+            except (ValueError,TypeError,KeyError,AttributeError,OSError,HTTPException): pass
             raise RuntimeError(f"Instagram API HTTP {exc.code}{code}; check authorization and platform limits.") from None
-        except (error.URLError,TimeoutError):
+        except (OSError,HTTPException,ValueError,TypeError):
+            # Invalid headers, transport failures and malformed responses can
+            # carry raw credential values or provider response bytes. Never
+            # chain their messages into a public Actions log.
             raise RuntimeError("Instagram API request outcome uncertain; inspect ledger before retrying.") from None
-        if "error" in result: raise RuntimeError("Instagram API refused the request.")
+        if not isinstance(result,dict) or "error" in result: raise RuntimeError("Instagram API refused the request.")
         return result
     def verify(self):
         # Unified Login / system-user token: /me is not the Instagram account.
@@ -232,12 +236,16 @@ class Meta:
     def verified_permalink(self,media_id):
         result=self.call(media_id,{"fields":"id,media_type,permalink"})
         link=result.get("permalink","")
-        url=parse.urlsplit(link)
+        try: url=parse.urlsplit(link)
+        except (ValueError,TypeError,AttributeError):
+            raise RuntimeError("Published carousel permalink could not be verified.") from None
         if (str(result.get("id",""))!=media_id or result.get("media_type")!="CAROUSEL_ALBUM"
             or url.scheme!="https" or url.netloc not in ("www.instagram.com","instagram.com")
             or not re.fullmatch(r"/p/[A-Za-z0-9_-]+/?",url.path)):
             raise RuntimeError("Published carousel permalink could not be verified.")
-        return link
+        # Only the validated public path is stored/printed. Strip tracking or
+        # other unexpected query/fragment values; never log them verbatim.
+        return parse.urlunsplit((url.scheme,url.netloc,url.path,"",""))
     def wait_ready(self, container):
         if not str(container).isdigit(): raise RuntimeError("Invalid Meta container ID.")
         for _ in range(24):
@@ -407,12 +415,12 @@ def prepare_legacy_slot(bank,ledger,h,day,root=ROOT):
               "evidence":[{"path":q.path,"exam":q.exam,"links":q.evidence,"difficulty":q.difficulty} for q in chosen]})
     return chosen,slides,cap,metadata,[q.__dict__ for q in chosen]
 
-def prepare_slot(bank,ledger,h,day,root=ROOT):
+def prepare_slot(bank,ledger,h,day,root=ROOT,*,gemini=False,require_gemini=False):
     """Only the approved three educational carousel formats are live."""
     if h not in SLOTS: raise ValueError("No active carousel at this hour.")
     from education_schedule import prepare_education
     promo=theme.promo(theme.SLIDE_COUNT,stats_for(day))
-    questions,slides,cap,metadata,evidence=prepare_education(bank,ledger,h,day,promo,near_duplicate,historical_stems,root)
+    questions,slides,cap,metadata,evidence=prepare_education(bank,ledger,h,day,promo,near_duplicate,historical_stems,root,gemini=gemini,require_gemini=require_gemini)
     if (questions or metadata.get("questions")!=[] or metadata.get("stems")!=[]
             or len(slides)!=theme.SLIDE_COUNT or not all(im.size==(1080,1350) for im in slides)):
         raise RuntimeError("Educational carousel must contain five teaching cards and promo, no scored MCQ.")
@@ -499,11 +507,12 @@ def main():
     ap.add_argument("--output",type=Path,default=Path("social-preview"))
     ap.add_argument("--dry-run",action="store_true")
     ap.add_argument("--verify-account",action="store_true")
+    ap.add_argument("--verify-gemini",action="store_true",help="Read-only live Gemini concept preview; no posting")
     ap.add_argument("--publish-test",action="store_true")
     ap.add_argument("--slot",type=int,choices=SLOTS,default=6)
     ap.add_argument("--date",type=dt.date.fromisoformat,default=None)
     opts=ap.parse_args(); now=dt.datetime.now(TZ)
-    if sum((opts.verify_account,opts.dry_run,opts.publish_test))>1: raise RuntimeError("Choose exactly one run mode.")
+    if sum((opts.verify_account,opts.dry_run,opts.publish_test,opts.verify_gemini))>1: raise RuntimeError("Choose exactly one run mode.")
     if opts.publish_test: raise RuntimeError("Historical bootstrap already completed; new tests are disabled.")
     if opts.verify_account:
         if os.environ.get("GITHUB_EVENT_NAME")!="workflow_dispatch" or os.environ.get("GITHUB_REF")!="refs/heads/main":
@@ -513,13 +522,20 @@ def main():
     bank=load_bank(opts.root)
     print(f"Eligible bank entries: {len(bank)}",flush=True)
     print("Classified bank entries: "+", ".join(f"{d}: {sum(q.difficulty==d for q in bank)}" for d in ("Easy","Medium","Difficult")),flush=True)
-    if opts.dry_run:
+    if opts.dry_run or opts.verify_gemini:
+        if opts.verify_gemini and (os.environ.get("GITHUB_EVENT_NAME")!="workflow_dispatch"
+                or os.environ.get("GITHUB_REF")!="refs/heads/main"
+                or os.environ.get("GITHUB_REPOSITORY")!="lazyinvestor1209/aiims-norcet-staff-nurse-resources"):
+            raise RuntimeError("Gemini verification requires manual dispatch on main.")
         day=opts.date or now.date()
-        chosen,images,cap,metadata,evidence=prepare_slot(bank,fresh_state(),opts.slot,day,root=opts.root)
+        chosen,images,cap,metadata,evidence=prepare_slot(bank,fresh_state(),opts.slot,day,root=opts.root,
+                gemini=opts.verify_gemini,require_gemini=opts.verify_gemini)
         write_media(images,opts.output)
         (opts.output/"caption.txt").write_text(cap)
         (opts.output/"evidence.json").write_text(json.dumps(evidence,indent=2))
-        print("Rendered 6 preview images; no account mutation."); return
+        print("Rendered 6 preview images; no account mutation.")
+        if opts.verify_gemini: print("GEMINI_VERIFIED: reviewed concept draft, no publishing or state mutation.")
+        return
     slot,h=authorized_carousel(now)
     check_carousel_checkout(opts.root)
     repo_name=os.environ["GITHUB_REPOSITORY"]
@@ -537,7 +553,7 @@ def main():
             return
         meta=connected_meta(); user=meta.verify(); meta.verify_quota(user)
         print("Verified exact Instagram account @"+ACCOUNT+" before publication.")
-        chosen,images,cap,metadata,_=prepare_slot(bank,state.data,h,now.date(),root=opts.root)
+        chosen,images,cap,metadata,_=prepare_slot(bank,state.data,h,now.date(),root=opts.root,gemini=True)
         if authorized_carousel(dt.datetime.now(TZ))!=(slot,h): raise RuntimeError("Carousel authorization changed before reservation.")
         check_carousel_checkout(opts.root)
         entry={"status":"reserved",**metadata,"caption":cap,"permalink_verified":False}

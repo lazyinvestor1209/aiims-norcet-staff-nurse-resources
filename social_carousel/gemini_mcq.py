@@ -8,6 +8,7 @@ uploads or unbounded retries.
 """
 import json
 import re
+from http.client import HTTPException
 from dataclasses import replace
 from urllib import request, error
 from question_bank import fingerprint, normalized_stem
@@ -57,6 +58,8 @@ class Gemini:
     def __init__(self, key):
         if not key:
             raise Unavailable("missing Gemini secret")
+        if not isinstance(key,str) or not re.fullmatch(r"[!-~]+",key):
+            raise Unavailable("invalid Gemini secret format")
         self.key = key
         self.opener = request.build_opener(NoRedirect())
 
@@ -70,18 +73,22 @@ class Gemini:
                                  "responseJsonSchema": schema,
                                  "maxOutputTokens": 4096},
         }
-        req = request.Request(URL + model + ":generateContent",
-                              data=json.dumps(body).encode(),
-                              headers={"x-goog-api-key": self.key, "Content-Type": "application/json"},
-                              method="POST")
         try:
+            req = request.Request(URL + model + ":generateContent",
+                                  data=json.dumps(body).encode(),
+                                  headers={"x-goog-api-key": self.key, "Content-Type": "application/json"},
+                                  method="POST")
             with self.opener.open(req, timeout=35) as resp:
                 raw = resp.read(MAX_RESPONSE + 1)
         except error.HTTPError as exc:
             raise Unavailable("Gemini HTTP " + str(exc.code),
                               transient=exc.code in (408, 429, 500, 502, 503, 504)) from None
-        except (error.URLError, TimeoutError, OSError):
+        except (OSError, HTTPException):
             raise Unavailable("Gemini network unavailable", transient=True) from None
+        except (ValueError, TypeError):
+            # Some HTTP libraries include the full invalid header in an
+            # exception. Emit a static reason and fail over to the bank.
+            raise Unavailable("Gemini request rejected") from None
         try:
             if len(raw) > MAX_RESPONSE:
                 raise ValueError()
@@ -105,9 +112,8 @@ def anchor_record(q, index):
             "reference_takeaway": q.tip}
 
 
-# Shared editorial style: apply to any future source-grounded concept draft as
-# well as the current original MCQ answer explanation. Existing reviewed
-# concept cards remain source-controlled; they are not sent to Gemini today.
+# Shared editorial style across the source-bound concept and MCQ drafts.
+# Reviewed source cards remain immutable.
 PLAIN_LANGUAGE_GUIDE = """Write for a first-time staff nurse exam learner in
 simple everyday English, never Hinglish. Prefer short active sentences, familiar
 words, and a natural step-by-step explanation. Keep important nursing and
