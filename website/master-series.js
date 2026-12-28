@@ -39,10 +39,17 @@
  function liveKey(r,mode='strict'){return modePrefix(mode)+'active:'+r.path}
  function historyKey(r,mode='strict'){return modePrefix(mode)+'history:'+r.path}
  function safePath(p){return /^Mock-Tests\/(?:NORCET-Mains-Test-Series-\d{3}-160(?:-v(?:[2-9]|[1-9]\d))?|NORCET-12-Staff-Nurse-Test-Series-\d{3}-100)\.md$/.test(p)}
- function validState(a,r,mode='strict'){return a&&modeOf(a)===mode&&a.signature===r.signature&&typeof a.id==='string'&&Number.isFinite(a.start)&&Number.isFinite(a.lastSeen)&&a.lastSeen>=a.start&&a.answers&&typeof a.answers==='object'&&a.marked&&typeof a.marked==='object'}
- function elapsed(attempt){const n=Date.now();return Math.max(n,attempt.lastSeen,attempt.start)}
- function sectionAt(a,p){const flex=modeOf(a)==='flexible';if(flex&&remaining(a,p)<=0)return null;const n=flex?Math.floor(Math.max(0,Math.min(p.questions-1,Number.isInteger(a.current)?a.current:0))/p.sectionQuestions):Math.floor((elapsed(a)-a.start)/(p.sectionMinutes*60000));return n>=p.sections?null:{index:n,first:n*p.sectionQuestions,last:(n+1)*p.sectionQuestions-1,deadline:a.start+(flex?p.minutes:(n+1)*p.sectionMinutes)*60000}}
- function remaining(a,p){return Math.max(0,a.start+p.minutes*60000-elapsed(a))}
+ function validPauseClock(a){if(modeOf(a)!=='flexible')return true;const total=a.pausedMs??0,revision=a.clockRevision??0,at=a.pausedAt;return Number.isFinite(total)&&total>=0&&total<=a.lastSeen-a.start&&Number.isSafeInteger(revision)&&revision>=0&&(at===undefined||Number.isFinite(at)&&at>=a.start+total&&at<=a.lastSeen)}
+ function validState(a,r,mode='strict'){return a&&modeOf(a)===mode&&a.signature===r.signature&&typeof a.id==='string'&&Number.isFinite(a.start)&&Number.isFinite(a.lastSeen)&&a.lastSeen>=a.start&&a.answers&&typeof a.answers==='object'&&a.marked&&typeof a.marked==='object'&&validPauseClock(a)}
+ function wallNow(a){return Math.max(Date.now(),a.lastSeen,a.start)}
+ function isPaused(a){return modeOf(a)==='flexible'&&Number.isFinite(a?.pausedAt)}
+ function pausedMs(a){return modeOf(a)==='flexible'&&Number.isFinite(a?.pausedMs)?a.pausedMs:0}
+ // The persisted start is immutable. Flexible pauses extend the deadline exactly once on resume.
+ function elapsed(a){return isPaused(a)?a.pausedAt:wallNow(a)}
+ function overallDeadline(a,p){return a.start+p.minutes*60000+pausedMs(a)}
+ function clockRevision(a){return modeOf(a)==='flexible'&&Number.isSafeInteger(a?.clockRevision)?a.clockRevision:0}
+ function sectionAt(a,p){const flex=modeOf(a)==='flexible';if(flex&&remaining(a,p)<=0)return null;const n=flex?Math.floor(Math.max(0,Math.min(p.questions-1,Number.isInteger(a.current)?a.current:0))/p.sectionQuestions):Math.floor((elapsed(a)-a.start)/(p.sectionMinutes*60000));return n>=p.sections?null:{index:n,first:n*p.sectionQuestions,last:(n+1)*p.sectionQuestions-1,deadline:flex?overallDeadline(a,p):a.start+(n+1)*p.sectionMinutes*60000}}
+ function remaining(a,p){return Math.max(0,overallDeadline(a,p)-elapsed(a))}
  function initTiming(a,partial=false){if(!a.timing)a.timing={version:1,partial,questionMs:{},sectionMs:{}}}
  function endVisit(now=elapsed(attempt),stop=false){
   if(!visit||!attempt?.timing)return;
@@ -50,9 +57,9 @@
   if(delta>0){const t=attempt.timing;t.questionMs[visit.id]=(t.questionMs[visit.id]||0)+delta;t.sectionMs[visit.section]=(t.sectionMs[visit.section]||0)+delta}
   if(stop||end>=visit.deadline)visit=null;else visit.since=end
  }
- function startVisit(s){visit=null;if(document.visibilityState==='hidden'||!attempt?.timing)return;visit={id:bank[current].id,section:s.index,since:elapsed(attempt),deadline:s.deadline};attempt.timing.questionMs[visit.id]??=0}
- function updateAttempt(){attempt.lastSeen=elapsed(attempt);attempt.current=current;const saved=put(liveKey(record,modeOf(attempt)),attempt);if(saved)window.NursingStreak?.persistAnswerEvents?.(record.path,bank,attempt.answerActivity,attempt.id);lastTimingSave=Date.now();return saved}
- function timeInExam(a,p){return Math.max(0,Math.min(p.minutes*60000,elapsed(a)-a.start))}
+ function startVisit(s){visit=null;if(document.visibilityState==='hidden'||!attempt?.timing||isPaused(attempt))return;visit={id:bank[current].id,section:s.index,since:elapsed(attempt),deadline:s.deadline};attempt.timing.questionMs[visit.id]??=0}
+ function updateAttempt(){attempt.lastSeen=wallNow(attempt);attempt.current=current;const saved=put(liveKey(record,modeOf(attempt)),attempt);if(saved)window.NursingStreak?.persistAnswerEvents?.(record.path,bank,attempt.answerActivity,attempt.id);lastTimingSave=Date.now();return saved}
+ function timeInExam(a,p){return Math.max(0,Math.min(p.minutes*60000,elapsed(a)-a.start-pausedMs(a)))}
  function sectionElapsed(duration,p,index){return Math.max(0,Math.min(p.sectionMinutes*60000,duration-index*p.sectionMinutes*60000))}
  function subjectResults(items,a){
   const totals=new Map(),times=a.timing?.questionMs;
@@ -98,7 +105,7 @@
   const p=mains.length?series.profiles[mains[0].profile]:null;
   if(p){for(const [value,label] of [[String(p.questions),'Questions'],[String(p.minutes)+' min','Exam duration'],[String(p.sections)+' × '+p.sectionQuestions,'Sections'],[Math.abs(p.penalty-1/3)<1e-9?'−⅓':String(-Math.abs(p.penalty)),'Wrong answer']]){const metric=node('div',undefined,'overview-metric');metric.append(node('strong',value),node('span',label));metrics.append(metric)}}
   ready.append(metrics);
-  const rules=node('details',undefined,'series-rules');rules.append(node('summary','Exam rules'),node('p','Regular practice allows free navigation between all sections. Strict simulation follows the official section limits. '+(p?'Each '+p.sectionMinutes+'-minute section stays open for its full time window. The next section opens automatically when that time ends; previous sections cannot be revisited. ':'Each section opens automatically after the previous one ends. Earlier sections cannot be revisited. ')+'Saving or leaving does not pause the timer. +1 correct, '+(p&&Math.abs(p.penalty-1/3)<1e-9?'−⅓':'negative marking as shown on the test')+' incorrect, 0 unanswered.','muted'));
+  const rules=node('details',undefined,'series-rules');rules.append(node('summary','Exam rules'),node('p','Regular practice allows free navigation between all sections. Strict simulation follows the official section limits. '+(p?'Each '+p.sectionMinutes+'-minute section stays open for its full time window. The next section opens automatically when that time ends; previous sections cannot be revisited. ':'Each section opens automatically after the previous one ends. Earlier sections cannot be revisited. ')+'Saving or leaving alone does not pause the timer. In flexible practice, Pause timer freezes time until you resume. Strict simulation never pauses. +1 correct, '+(p&&Math.abs(p.penalty-1/3)<1e-9?'−⅓':'negative marking as shown on the test')+' incorrect, 0 unanswered.','muted'));
   if(p){const source=node('a','AIIMS NORCET-11 exam pattern (official notice)','official-pattern');source.href='https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf#page=11';source.target='_blank';source.rel='noopener noreferrer';rules.append(node('p','Stage I (Prelims) is a qualifying exam: 100 questions in 90 minutes (80 nursing + 20 general knowledge and aptitude). Stage II (Mains) tests nursing knowledge and clinical application: 160 questions in 180 minutes.','muted'),source)}
   ready.append(rules);catalog.append(ready);
   const weekly=featuredWeek(mains.length?mains:list);
@@ -121,9 +128,9 @@
    if(!archived)buttons.append(btn('Start new test',()=>previewTest(r,flexibleRecord(r)?'flexible':'strict'),'primary'));
    if(flexibleRecord(r)&&!archived)buttons.append(btn('Start strict simulation',()=>previewTest(r,'strict'),'strict-simulation-button'));
    
-   if(flexActive)buttons.append(btn(flexRunning?'Resume flexible practice':'View past flexible practice',()=>open(r,'resume',null,'flexible'),'flex-practice-button'));
+   if(flexActive)buttons.append(btn(flexRunning?(isPaused(flexSaved)?'Resume paused practice':'Resume flexible practice'):'View past flexible practice',()=>open(r,'resume',null,'flexible'),'flex-practice-button'));
    if(buttons.children.length)card.append(buttons);
-   if(flexibleRecord(r)&&!archived)card.append(node('p','Start new test: move freely within the overall time limit. Strict simulation: official fixed sections. Separate results.','muted flex-mode-note'));if(flexActive)card.append(node('p',flexRunning?'Flexible practice is in progress.':'Flexible practice timer has expired.','muted flex-mode-note'));
+   if(flexibleRecord(r)&&!archived)card.append(node('p','Start new test: move freely within the overall time limit. Strict simulation: official fixed sections. Separate results.','muted flex-mode-note'));if(flexActive)card.append(node('p',flexRunning?(isPaused(flexSaved)?'Flexible practice is paused.':'Flexible practice is in progress.'):'Flexible practice timer has expired.','muted flex-mode-note'));
    if(archived)card.append(node('p','This earlier version is kept for your saved results or an existing attempt. New tests use the current version.','muted'));
    else if(saved&&!validState(saved,r))card.append(node('p','Saved attempt from an older paper version. Completed results are kept.','muted'));
    if(hist.length){const h=node('details',undefined,'history'),seen=new Set(),ordered=hist.slice().sort((a,b)=>(Number(new Date(b.finishedAt))||0)-(Number(new Date(a.finishedAt))||0)||a.id.localeCompare(b.id)).filter(row=>!seen.has(row.id)&&seen.add(row.id)),latest=ordered[0],historyBody=node('div',undefined,'master-history-body');let page=0;h.append(node('summary','Saved results · '+ordered.length),node('p','Latest: '+latest.outcome.score.toFixed(2)+' / '+latest.outcome.total+' · '+historyDuration(latest),'latest-score'),historyBody);function paintHistory(){historyBody.replaceChildren();const info=historyPageInfo(ordered.length,page);page=info.page;for(const row of ordered.slice(info.start,info.end)){const score=row.outcome.score.toFixed(2);historyBody.append(btn(new Date(row.finishedAt).toLocaleString()+' · '+score+'/'+row.outcome.total+' · '+historyDuration(row),()=>open(r,'history',row)))}const nav=historyPager(info,'saved test results',(next,control)=>{page=next;paintHistory();focusHistoryPage(historyBody,control)});if(nav)historyBody.append(nav)}h.addEventListener('toggle',()=>{if(h.open&&!historyBody.children.length)paintHistory()});card.append(h)}
@@ -142,7 +149,8 @@
   if(opening||r.archived===true)return;
   const instructions=window.SarkariPeExamInstructions,p=series.profiles[r.profile];
   if(!instructions||!p){say('Test instructions could not load. Refresh this page and try again.',true);return}
-  const modeOptions=flexibleRecord(r)?{flexible:instructions.masterRules(p,'flexible'),strict:instructions.masterRules(p,'strict')}:null;
+  const flexibleRules=flexibleRecord(r)?instructions.masterRules(p,'flexible'):null;if(flexibleRules)flexibleRules.rules=flexibleRules.rules.map(rule=>rule.startsWith('Saving and leaving')?'Use Pause timer to freeze flexible practice. Questions are hidden until you resume. Saving and leaving without pausing keeps the timer running.':rule);
+  const modeOptions=flexibleRules?{flexible:flexibleRules,strict:instructions.masterRules(p,'strict')}:null;
   const config={...instructions.masterRules(p,initialMode),title:r.title,master:true,modeOptions,initialMode,
    savedNotice(mode){const saved=get(liveKey(r,mode),null);return validState(saved,r,mode)&&!saved.finishedAt&&!saved.convertedToFlexible?'A saved unfinished attempt exists in this mode. Starting a replacement requires confirmation. Your completed results are retained.':'Your completed results are retained. The timer starts only when the approved paper opens after you are ready.'},
    onStart(mode){open(r,'new',null,mode)}
@@ -166,7 +174,7 @@
   if(validState(saved,record,modeOf(attempt))&&saved.id===attempt.id){
    if(saved.convertedToFlexible){drawCatalog();say('This attempt has moved to flexible practice. Resume it from the mock series.');return false}
    if(saved.finishedAt){attempt=saved;showSummary(attempt);return false}
-   if(saved.lastSeen>attempt.lastSeen){attempt=saved;attempt.answerActivity=window.NursingStreak?.restoreAnswerEvents?.(saved.answerActivity,bank,saved.answers)||{};initTiming(attempt,true);visit=null;if(modeOf(attempt)==='flexible'&&Number.isInteger(saved.current))current=saved.current;const s=sectionAt(attempt,profile);if(s&&current>=s.first&&current<=s.last)startVisit(s)}
+   if(clockRevision(saved)>clockRevision(attempt)||clockRevision(saved)===clockRevision(attempt)&&saved.lastSeen>attempt.lastSeen){attempt=saved;attempt.answerActivity=window.NursingStreak?.restoreAnswerEvents?.(saved.answerActivity,bank,saved.answers)||{};initTiming(attempt,true);visit=null;if(modeOf(attempt)==='flexible'&&Number.isInteger(saved.current))current=saved.current;const s=sectionAt(attempt,profile);if(s&&current>=s.first&&current<=s.last)startVisit(s)}
   }else if(saved&&saved.id!==attempt.id){clearInterval(timer);timer=null;visit=null;drawCatalog();say('This attempt was changed in another tab.',true);return false}
   return true
  }
@@ -179,14 +187,41 @@
   if(!put(liveKey(record,'strict'),{...before,convertedToFlexible:true})){try{if(prior===null)localStorage.removeItem(liveKey(record,'flexible'));else localStorage.setItem(liveKey(record,'flexible'),JSON.stringify(prior))}catch{}say('Could not safely switch modes. Your strict attempt is retained.',true);return}
   attempt=converted;activeMode='flexible';shownSection=-1;shownQuestion=-1;view(exam);drawQuestion();focusQuestion()
  }
+ function pauseFlexible(){
+  if(!sync()||modeOf(attempt)!=='flexible'||isPaused(attempt)||attempt.finishedAt)return;
+  // Check the remaining time before recording a pause. Never pause an expired attempt.
+  const now=wallNow(attempt);if(now>=overallDeadline(attempt,profile)){finish();return}
+  endVisit(now,true);const before={...attempt};
+  attempt.pausedAt=now;attempt.pausedMs=pausedMs(before);attempt.clockRevision=clockRevision(before)+1;
+  if(!updateAttempt()){attempt=before;const s=sectionAt(attempt,profile);if(s)startVisit(s);return}
+  drawPaused()
+ }
+ function resumeFlexible(){
+  if(!sync()||modeOf(attempt)!=='flexible'||!isPaused(attempt)||attempt.finishedAt)return;
+  const before={...attempt},now=wallNow(attempt);
+  attempt.pausedMs=pausedMs(before)+Math.max(0,now-before.pausedAt);delete attempt.pausedAt;attempt.clockRevision=clockRevision(before)+1;
+  if(!updateAttempt()){attempt=before;drawPaused();return}
+  shownSection=-1;shownQuestion=-1;drawQuestion();focusQuestion()
+ }
+ function drawPaused(){
+  if(!isPaused(attempt))return;
+  visit=null;shownSection=-1;shownQuestion=-1;exam.dataset.paused='true';exam.replaceChildren();
+  const panel=node('section',undefined,'result-card'),heading=node('h2','Practice paused');panel.style.gridColumn='1 / -1';heading.tabIndex=-1;
+  const time=node('p','Time remaining · '+clock(remaining(attempt,profile)),'timer');time.setAttribute('aria-label','Paused time remaining');time.setAttribute('role','timer');
+  const note=node('p','Your answers and remaining time are saved. Questions are hidden until you resume. You can leave this page while paused.','muted'),actions=node('div',undefined,'buttons');
+  actions.append(btn('Resume timer',resumeFlexible,'primary'),btn('Save and leave',()=>{if(!sync())return;drawCatalog()}));panel.append(heading,time,note,actions);exam.append(panel);
+  say('');if(document.visibilityState!=='hidden')heading.focus({preventScroll:true})
+ }
  function tick(){
   if(!attempt||!sync())return;
+  if(isPaused(attempt)){if(exam.dataset.paused!=='true')drawPaused();return}
+  if(exam.dataset.paused==='true'){drawQuestion();focusQuestion()}
   const s=sectionAt(attempt,profile);if(!s){finish();return}
   if(s.index!==shownSection||(modeOf(attempt)==='flexible'&&shownQuestion!==current)){endVisit(elapsed(attempt),true);if(modeOf(attempt)!=='flexible')current=s.first;updateAttempt();drawQuestion();if(!exam.hidden){say('Section '+(shownSection+1)+' is open.'+(modeOf(attempt)==='strict'?' Earlier sections are locked.':''));focusQuestion()}}
   const time=byId('section-clock'),ring=byId('section-ring'),total=byId('total-clock');if(time&&ring)updateRing(ring,time,s.deadline-elapsed(attempt),profile,modeOf(attempt)==='flexible');if(total)total.textContent=clock(remaining(attempt,profile));updateSectionEnd(s);if(visit&&Date.now()-lastTimingSave>=2000){endVisit();updateAttempt()}
  }
  function edit(cb,kind,expectedSection=shownSection,expectedQuestion=current){
-  if(!sync())return;
+  if(!sync()||isPaused(attempt)){if(isPaused(attempt))drawPaused();return}
   const s=sectionAt(attempt,profile);if(!s){finish();return}
   if(s.index!==shownSection||s.index!==expectedSection||current!==expectedQuestion||current<s.first||current>s.last){tick();return}
   const q=bank[current],now=kind==='answer'?new Date():null;endVisit(elapsed(attempt),true);if(!attempt.answerActivity)attempt.answerActivity=window.NursingStreak?.restoreAnswerEvents?.(null,bank,attempt.answers)||{};const hadActivity=Object.hasOwn(attempt.answerActivity,q.id),activity=now?window.NursingStreak?.captureAnswer?.(attempt.answerActivity,q,now):null;cb(q);const saved=updateAttempt();if(!saved&&!hadActivity)delete attempt.answerActivity[q.id];if(saved&&kind==='answer'&&activity?.day===window.NursingStreak?.localStudyDay?.(now)){try{window.NursingStreak?.recordStudyDay?.('master-answer',{now})}catch{/* Streak tracking must never interrupt a timed attempt. */}}startVisit(s);
@@ -197,14 +232,15 @@
  }
  function focusQuestion(){const heading=byId('master-question-heading');if(!heading)return;window.scrollTo(0,0);if(document.visibilityState!=='hidden')heading.focus({preventScroll:true})}
  function updateSectionEnd(s){const t=byId('section-end-clock'),summary=byId('section-end-count');if(!t||!summary||s.index!==shownSection)return;const left=clock(s.deadline-elapsed(attempt));if(t.textContent!==left)t.textContent=left;let answered=0,marked=0;for(let i=s.first;i<=s.last;i++){const id=bank[i].id;if(attempt.answers[id])answered++;if(attempt.marked[id])marked++}const label=answered+' / '+profile.sectionQuestions+' answered · '+marked+' marked for review';if(summary.textContent!==label)summary.textContent=label}
- function reviewSection(expectedSection){if(!sync())return;const s=sectionAt(attempt,profile);if(!s||s.index!==shownSection||s.index!==expectedSection){tick();return}const indexes=Array.from({length:s.last-s.first+1},(_,i)=>s.first+i),target=indexes.find(i=>attempt.marked[bank[i].id])??indexes.find(i=>!attempt.answers[bank[i].id])??s.first;navigate(target,s.index);if(!exam.hidden)focusQuestion()}
- function navigate(i,expectedSection=shownSection){if(!sync())return;const s=sectionAt(attempt,profile);if(s&&s.index===shownSection&&s.index===expectedSection&&Number.isInteger(i)&&(modeOf(attempt)==='flexible'?i>=0&&i<profile.questions:i>=s.first&&i<=s.last)){endVisit(elapsed(attempt),true);current=i;updateAttempt();drawQuestion();if(modeOf(attempt)==='flexible'&&!exam.hidden)focusQuestion()}else tick()}
+ function reviewSection(expectedSection){if(!sync()||isPaused(attempt))return;const s=sectionAt(attempt,profile);if(!s||s.index!==shownSection||s.index!==expectedSection){tick();return}const indexes=Array.from({length:s.last-s.first+1},(_,i)=>s.first+i),target=indexes.find(i=>attempt.marked[bank[i].id])??indexes.find(i=>!attempt.answers[bank[i].id])??s.first;navigate(target,s.index);if(!exam.hidden)focusQuestion()}
+ function navigate(i,expectedSection=shownSection){if(!sync()||isPaused(attempt))return;const s=sectionAt(attempt,profile);if(s&&s.index===shownSection&&s.index===expectedSection&&Number.isInteger(i)&&(modeOf(attempt)==='flexible'?i>=0&&i<profile.questions:i>=s.first&&i<=s.last)){endVisit(elapsed(attempt),true);current=i;updateAttempt();drawQuestion();if(modeOf(attempt)==='flexible'&&!exam.hidden)focusQuestion()}else tick()}
  function drawQuestion(){
+  if(isPaused(attempt)){drawPaused();return}delete exam.dataset.paused;
   const s=sectionAt(attempt,profile);if(!s){finish();return}shownSection=s.index;const flexible=modeOf(attempt)==='flexible';
   if(current<s.first||current>s.last)current=s.first;shownQuestion=current;
   startVisit(s);exam.replaceChildren();const header=node('div',undefined,'exam-header'),section=node('strong','Section '+(s.index+1)+' of '+profile.sections);
   const clocks=node('div',undefined,'clock-group'),ring=node('div',undefined,'countdown-ring'),face=node('div',undefined,'countdown-face'),st=node('span',undefined,'timer'),tt=node('span',clock(remaining(attempt,profile)),'timer');ring.id='section-ring';ring.setAttribute('role','timer');ring.setAttribute('aria-label',flexible?'Overall practice time remaining':'Section time remaining');st.id='section-clock';tt.id='total-clock';face.append(st);ring.append(face);updateRing(ring,st,s.deadline-elapsed(attempt),profile,flexible);const sectionTimer=node('div',undefined,'section-countdown');sectionTimer.append(ring,node('span',flexible?'Overall time':'Section time','clock-caption'));clocks.append(sectionTimer);if(!flexible){const total=node('div',undefined,'total-countdown');total.setAttribute('role','timer');total.setAttribute('aria-label','Total exam time remaining');total.append(node('span','Total exam time','clock-caption'),tt);clocks.append(total)}else clocks.append(node('span','Flexible practice · not official format','flex-timer-label'));
-  const leave=node('div',undefined,'save-leave');const save=btn('Save and leave',()=>{if(!sync())return;endVisit(elapsed(attempt),true);updateAttempt();drawCatalog()});save.setAttribute('aria-describedby','leave-note');const note=node('small',flexible?'Overall timer keeps running.':'Timer keeps running. Sections still lock.','muted');note.id='leave-note';leave.append(save,note);if(!flexible&&flexibleRecord(record))leave.append(btn('Switch to flexible practice',convertToFlexible));header.append(section,clocks,leave);exam.append(header);
+  const leave=node('div',undefined,'save-leave');const save=btn('Save and leave',()=>{if(!sync())return;endVisit(elapsed(attempt),true);updateAttempt();drawCatalog()});save.setAttribute('aria-describedby','leave-note');const note=node('small',flexible?'Overall timer keeps running.':'Timer keeps running. Sections still lock.','muted');note.id='leave-note';leave.append(save,note);if(flexible)leave.append(btn('Pause timer',pauseFlexible));if(!flexible&&flexibleRecord(record))leave.append(btn('Switch to flexible practice',convertToFlexible));header.append(section,clocks,leave);exam.append(header);
   const questionIndex=current,q=bank[questionIndex],box=node('article',undefined,'question'),questionHeading=node('h3',q.stem);questionHeading.id='master-question-heading';questionHeading.tabIndex=-1;box.append(node('p','Question '+(current+1)+' of '+profile.questions,'muted'),questionHeading);appendPromptImages(box,q);const choices=node('fieldset',undefined,'choices');choices.append(node('legend','Select one answer'));
   for(let i=0;i<4;i++){const lab=node('label',undefined,'choice'),input=node('input');input.type='radio';input.name='answer';input.value=labels[i];input.checked=attempt.answers[q.id]===labels[i];input.onchange=()=>{if(input.checked)edit(q=>attempt.answers[q.id]=input.value,'answer',s.index,questionIndex)};lab.append(input,node('span',labels[i]+'. '+q.options[i]));choices.append(lab)}box.append(choices);
   const controls=node('div',undefined,'buttons');const prev=btn('Previous',()=>navigate(questionIndex-1,s.index));prev.disabled=flexible?current===0:current===s.first;const atSectionEnd=current===s.last;const reviewAtEnd=(!flexible&&atSectionEnd)||(flexible&&current===profile.questions-1);const next=btn(reviewAtEnd?'Review section':'Next',()=>reviewAtEnd?reviewSection(s.index):navigate(questionIndex+1,s.index),'primary');if(atSectionEnd&&!flexible)next.setAttribute('aria-describedby','section-end-note');const clear=btn('Clear answer',()=>edit(q=>delete attempt.answers[q.id],undefined,s.index,questionIndex));clear.id='clear-answer';clear.disabled=!attempt.answers[q.id];const review=btn(attempt.marked[q.id]?'Remove review mark':'Mark for review',()=>edit(q=>{if(attempt.marked[q.id])delete attempt.marked[q.id];else attempt.marked[q.id]=true},undefined,s.index,questionIndex));review.id='mark-review';review.setAttribute('aria-pressed',String(!!attempt.marked[q.id]));controls.append(prev,next,clear,review);box.append(controls);
@@ -216,7 +252,8 @@
   const foot=node('div',undefined,'buttons');foot.append(btn(flexible?'Finish practice':'Finish exam',()=>{if(confirm(flexible?'Submit this flexible practice now? Unanswered questions receive zero.':'Submit the entire exam now? You cannot return to it. Unanswered questions receive zero.')&&sync())finish()},'primary'));sidebar.append(foot);exam.append(sidebar)
  }
  function finish(){
-  if(!attempt.finishedAt){endVisit(elapsed(attempt),true);if(attempt.timing){attempt.timing.durationMs=timeInExam(attempt,profile);if(modeOf(attempt)==='strict')attempt.timing.sectionElapsedMs=Object.fromEntries(Array.from({length:profile.sections},(_,i)=>[i,sectionElapsed(attempt.timing.durationMs,profile,i)]))}attempt.finishedAt=Math.min(elapsed(attempt),attempt.start+profile.minutes*60000);attempt.lastSeen=Math.max(attempt.lastSeen,attempt.finishedAt);attempt.outcome=scoreBank(bank,attempt.answers,profile.penalty);const subjects=subjectResults(bank,attempt);if(subjects)attempt.subjects=subjects;const mode=modeOf(attempt),rows=getHistory(record,mode).filter(a=>a.id!==attempt.id);const historySaved=put(historyKey(record,mode),[{...attempt},...rows]),liveSaved=put(liveKey(record,mode),attempt);if(historySaved||liveSaved)window.NursingStreak?.persistAnswerEvents?.(record.path,bank,attempt.answerActivity,attempt.id,{selected:attempt.answers,finished:true})}
+  if(isPaused(attempt)){drawPaused();return}
+  if(!attempt.finishedAt){endVisit(elapsed(attempt),true);if(attempt.timing){attempt.timing.durationMs=timeInExam(attempt,profile);if(modeOf(attempt)==='strict')attempt.timing.sectionElapsedMs=Object.fromEntries(Array.from({length:profile.sections},(_,i)=>[i,sectionElapsed(attempt.timing.durationMs,profile,i)]))}attempt.finishedAt=Math.min(elapsed(attempt),overallDeadline(attempt,profile));attempt.lastSeen=Math.max(attempt.lastSeen,attempt.finishedAt);attempt.outcome=scoreBank(bank,attempt.answers,profile.penalty);const subjects=subjectResults(bank,attempt);if(subjects)attempt.subjects=subjects;const mode=modeOf(attempt),rows=getHistory(record,mode).filter(a=>a.id!==attempt.id);const historySaved=put(historyKey(record,mode),[{...attempt},...rows]),liveSaved=put(liveKey(record,mode),attempt);if(historySaved||liveSaved)window.NursingStreak?.persistAnswerEvents?.(record.path,bank,attempt.answerActivity,attempt.id,{selected:attempt.answers,finished:true})}
   showSummary(attempt)
  }
  function resultKind(answer,key){return answer===key?'correct':answer?'incorrect':'unanswered'}
@@ -284,7 +321,7 @@
  }
  addEventListener('storage',e=>{if(record&&e.key===liveKey(record,modeOf(attempt))&&!exam.hidden)tick()});
  document.addEventListener('visibilitychange',()=>{if(!attempt||attempt.finishedAt||exam.hidden)return;if(document.visibilityState==='hidden'){if(sync()){endVisit(elapsed(attempt),true);updateAttempt()}}else{tick();const s=sectionAt(attempt,profile);if(!exam.hidden&&!visit&&s)startVisit(s)}});
- addEventListener('pagehide',()=>{if(attempt&&!attempt.finishedAt&&!exam.hidden){const saved=get(liveKey(record),null);if(!saved||saved.id===attempt.id&&!saved.finishedAt&&saved.lastSeen<=attempt.lastSeen){endVisit(elapsed(attempt),true);updateAttempt()}}});
+ addEventListener('pagehide',()=>{if(attempt&&!attempt.finishedAt&&!exam.hidden){const saved=get(liveKey(record,modeOf(attempt)),null);if(!saved||saved.id===attempt.id&&!saved.finishedAt&&clockRevision(saved)===clockRevision(attempt)&&saved.lastSeen<=attempt.lastSeen){endVisit(elapsed(attempt),true);updateAttempt()}}});
  async function init(){try{const r=await fetch('./study-metrics.json',{cache:'no-cache'});if(!r.ok)throw Error('Mock catalog unavailable.');const data=await r.json();series=data.masterSeries||{profiles:{},records:[]};drawCatalog()}catch(e){say(e.message,true)}}
  init()
 })();
