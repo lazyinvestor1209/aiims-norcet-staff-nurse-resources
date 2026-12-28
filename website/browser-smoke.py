@@ -991,7 +991,11 @@ def verify_master_series(page, inventory):
                 assert archived_page.evaluate("keys=>keys.map(k=>localStorage.getItem(k))",[old_key,old_history])==finished_bytes
                 archived_page.get_by_role("button",name="Back to mock series").click()
                 replacement.get_by_role("button",name="Start new test").click()
+                # The previous flexible exam left a hidden Section 1 header. Wait for
+                # the new paper's persisted strict attempt before inspecting its identity.
+                expect(archived_page.locator("#exam .exam-header strong")).to_be_visible()
                 expect(archived_page.locator("#exam .exam-header strong")).to_have_text("Section 1 of 4")
+                archived_page.wait_for_function("([k,sig])=>{const a=JSON.parse(localStorage.getItem(k));return a?.signature===sig}",arg=[new_key,v2["signature"]])
                 assert archived_page.evaluate("k=>JSON.parse(localStorage.getItem(k)).signature",new_key)==v2["signature"]
                 assert archived_page.evaluate("keys=>keys.map(k=>localStorage.getItem(k))",[old_key,old_history])==finished_bytes
                 no_overflow(archived_page)
