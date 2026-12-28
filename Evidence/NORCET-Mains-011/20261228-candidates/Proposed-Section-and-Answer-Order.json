@@ -1,0 +1,2724 @@
+{
+  "status": "EVIDENCE ONLY — proposed order, not scoreable or approved for release",
+  "candidateCommit": "4cd9dd3ed56ae097fb4180238699e24bda1ae86f",
+  "totalQuestions": 160,
+  "totalMinutes": 180,
+  "proposedScoring": {
+    "correct": 1,
+    "incorrect": "-1/3",
+    "skipped": 0
+  },
+  "mix": {
+    "E": 48,
+    "M": 80,
+    "D": 32
+  },
+  "orderConvention": "optionAndRationaleOrder uses zero-based indices into the original candidate arrays; index 0 is the provisional correct answer. Apply the same permutation to choices and rationales.",
+  "releaseGate": "Independent whole-board semantic and clinical review, source and visual evidence verification, cross-question cue audit, final parser/keys/section balance and historic-attempt protections are required before any activation. This map does not activate any question.",
+  "sourceParts": [
+    {
+      "path": "Part-01-Original-Candidates-Q001-Q010.json",
+      "blob": "24a86b9ca05bb835b98f47a666e06736bf902ee3"
+    },
+    {
+      "path": "Part-02-Original-Candidates-Q011-Q020.json",
+      "blob": "17b757ff2a7405741b5802d1509170e1575cb45d"
+    },
+    {
+      "path": "Part-03-Original-Candidates-Q021-Q030.json",
+      "blob": "a94e8c7db1fcb5af8f1173442f8839cdb7637c6b"
+    },
+    {
+      "path": "Part-04-Original-Candidates-Q031-Q040.json",
+      "blob": "25d34b51d42e5aa26bcdcf8822c71c24cca4b648"
+    },
+    {
+      "path": "Part-05-Original-Candidates-Q041-Q050.json",
+      "blob": "8d2f8420de7aa2fd8cd90a9085455b9aea77d349"
+    },
+    {
+      "path": "Part-06-Original-Candidates-Q051-Q060.json",
+      "blob": "9c66bcaa2cae81551784d832b414e44ab9993831"
+    },
+    {
+      "path": "Part-07-Original-Candidates-Q061-Q070.json",
+      "blob": "20f9cd98730ce5ba7c6fa22c1531b7f13e8da938"
+    },
+    {
+      "path": "Part-08-Original-Candidates-Q071-Q080.json",
+      "blob": "2eba669c65fd6fdb00f700161b78fc3c6a251461"
+    },
+    {
+      "path": "Part-09-Original-Candidates-Q081-Q090.json",
+      "blob": "b8ffb83a3cf1d64016f0c37ffc1aafd679add435"
+    },
+    {
+      "path": "Part-10-Original-Candidates-Q091-Q100.json",
+      "blob": "59f557d16c7f1af39eff85f7ec06afe15ddeac43"
+    },
+    {
+      "path": "Part-11-Original-Candidates-Q101-Q110.json",
+      "blob": "06da68de18ba183630a003cec214d3213fdc26db"
+    },
+    {
+      "path": "Part-12-Original-Candidates-Q111-Q120.json",
+      "blob": "430616e3b6b9eb7378280e36c5e838fa77c14d98"
+    },
+    {
+      "path": "Part-13-Original-Candidates-Q121-Q130.json",
+      "blob": "60e997e5e0e86b38a6d17301c147f8305232f91c"
+    },
+    {
+      "path": "Part-14-Original-Candidates-Q131-Q140.json",
+      "blob": "18d746d52834ef0cfab48a0cae4398885770528e"
+    },
+    {
+      "path": "Part-15-Original-Candidates-Q141-Q150.json",
+      "blob": "88dd63de24cd6886fe51afd78552c10a067d2d70"
+    },
+    {
+      "path": "Part-16-Original-Candidates-Q151-Q160.json",
+      "blob": "9cad5760dc776026e76cd7b8283e309184663532"
+    }
+  ],
+  "sections": [
+    {
+      "section": 1,
+      "durationMinutes": 45,
+      "difficulty": {
+        "E": 12,
+        "M": 20,
+        "D": 8
+      },
+      "keys": {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      },
+      "distinctChapters": 31,
+      "items": [
+        {
+          "position": 1,
+          "candidate": "NM11-071",
+          "difficulty": "M",
+          "chapter": "Eye-and-ENT-Nursing",
+          "sourceFile": "Part-08-Original-Candidates-Q071-Q080.json",
+          "sourceBlob": "2eba669c65fd6fdb00f700161b78fc3c6a251461",
+          "source": "https://www.nice.org.uk/guidance/ng98/chapter/recommendations",
+          "optionAndRationaleOrder": [
+            1,
+            2,
+            3,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 2,
+          "candidate": "NM11-097",
+          "difficulty": "M",
+          "chapter": "Nursing-Management-and-Education",
+          "sourceFile": "Part-10-Original-Candidates-Q091-Q100.json",
+          "sourceBlob": "59f557d16c7f1af39eff85f7ec06afe15ddeac43",
+          "source": "https://www.nice.org.uk/guidance/ng40/chapter/Recommendations",
+          "optionAndRationaleOrder": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 3,
+          "candidate": "NM11-046",
+          "difficulty": "E",
+          "chapter": "Nervous-System",
+          "sourceFile": "Part-05-Original-Candidates-Q041-Q050.json",
+          "sourceBlob": "8d2f8420de7aa2fd8cd90a9085455b9aea77d349",
+          "source": "https://www.nice.org.uk/guidance/ng236/resources/stroke-rehabilitation-in-adults-pdf-66143899492549#page=18",
+          "optionAndRationaleOrder": [
+            3,
+            1,
+            2,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 4,
+          "candidate": "NM11-138",
+          "difficulty": "M",
+          "chapter": "Biochemistry-and-Pathology",
+          "sourceFile": "Part-14-Original-Candidates-Q131-Q140.json",
+          "sourceBlob": "18d746d52834ef0cfab48a0cae4398885770528e",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/2-5-organic-compounds-essential-to-human-functioning",
+          "optionAndRationaleOrder": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 5,
+          "candidate": "NM11-158",
+          "difficulty": "D",
+          "chapter": "Pharmacology",
+          "sourceFile": "Part-16-Original-Candidates-Q151-Q160.json",
+          "sourceBlob": "9cad5760dc776026e76cd7b8283e309184663532",
+          "source": "https://www.nice.org.uk/guidance/ng238/resources/cardiovascular-disease-risk-assessment-and-reduction-including-lipid-modification-pdf-66143902851781",
+          "optionAndRationaleOrder": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 6,
+          "candidate": "NM11-022",
+          "difficulty": "M",
+          "chapter": "Renal-and-Urinary-System",
+          "sourceFile": "Part-03-Original-Candidates-Q021-Q030.json",
+          "sourceBlob": "a94e8c7db1fcb5af8f1173442f8839cdb7637c6b",
+          "source": "https://www.nice.org.uk/guidance/cg97/chapter/Recommendations",
+          "optionAndRationaleOrder": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 7,
+          "candidate": "NM11-035",
+          "difficulty": "E",
+          "chapter": "Geriatric-Nursing",
+          "sourceFile": "Part-04-Original-Candidates-Q031-Q040.json",
+          "sourceBlob": "25d34b51d42e5aa26bcdcf8822c71c24cca4b648",
+          "source": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations",
+          "optionAndRationaleOrder": [
+            1,
+            0,
+            3,
+            2
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 8,
+          "candidate": "NM11-083",
+          "difficulty": "M",
+          "chapter": "Nutrition-and-Dietetics",
+          "sourceFile": "Part-09-Original-Candidates-Q081-Q090.json",
+          "sourceBlob": "b8ffb83a3cf1d64016f0c37ffc1aafd679add435",
+          "source": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
+          "optionAndRationaleOrder": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 9,
+          "candidate": "NM11-063",
+          "difficulty": "D",
+          "chapter": "Child-Health-Nursing",
+          "sourceFile": "Part-07-Original-Candidates-Q061-Q070.json",
+          "sourceBlob": "20f9cd98730ce5ba7c6fa22c1531b7f13e8da938",
+          "source": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations",
+          "optionAndRationaleOrder": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 10,
+          "candidate": "NM11-089",
+          "difficulty": "D",
+          "chapter": "Obstetric-and-Midwifery-Nursing",
+          "sourceFile": "Part-09-Original-Candidates-Q081-Q090.json",
+          "sourceBlob": "b8ffb83a3cf1d64016f0c37ffc1aafd679add435",
+          "source": "https://iris.who.int/bitstream/handle/10665/381914/9789240112490-eng.pdf?sequence=1",
+          "optionAndRationaleOrder": [
+            3,
+            1,
+            2,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 11,
+          "candidate": "NM11-038",
+          "difficulty": "M",
+          "chapter": "Renal-and-Urinary-System",
+          "sourceFile": "Part-04-Original-Candidates-Q031-Q040.json",
+          "sourceBlob": "25d34b51d42e5aa26bcdcf8822c71c24cca4b648",
+          "source": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations",
+          "optionAndRationaleOrder": [
+            2,
+            1,
+            0,
+            3
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 12,
+          "candidate": "NM11-053",
+          "difficulty": "E",
+          "chapter": "Cardiovascular-System",
+          "sourceFile": "Part-06-Original-Candidates-Q051-Q060.json",
+          "sourceBlob": "9c66bcaa2cae81551784d832b414e44ab9993831",
+          "source": "https://www.nice.org.uk/guidance/ng106/resources/chronic-heart-failure-core-treatments-for-heart-failure-pdf-6663137725#page=1",
+          "optionAndRationaleOrder": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 13,
+          "candidate": "NM11-145",
+          "difficulty": "M",
+          "chapter": "Infection-Control-and-Microbiology",
+          "sourceFile": "Part-15-Original-Candidates-Q141-Q150.json",
+          "sourceBlob": "88dd63de24cd6886fe51afd78552c10a067d2d70",
+          "source": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+          "optionAndRationaleOrder": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 14,
+          "candidate": "NM11-043",
+          "difficulty": "M",
+          "chapter": "Neurological-System",
+          "sourceFile": "Part-05-Original-Candidates-Q041-Q050.json",
+          "sourceBlob": "8d2f8420de7aa2fd8cd90a9085455b9aea77d349",
+          "source": "https://www.nice.org.uk/guidance/ng232/resources/head-injury-assessment-and-early-management-pdf-66143892774085#page=35",
+          "optionAndRationaleOrder": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 15,
+          "candidate": "NM11-109",
+          "difficulty": "D",
+          "chapter": "Child-Health-Nursing",
+          "sourceFile": "Part-11-Original-Candidates-Q101-Q110.json",
+          "sourceBlob": "06da68de18ba183630a003cec214d3213fdc26db",
+          "source": "https://www.nice.org.uk/guidance/ng9/chapter/Recommendations",
+          "optionAndRationaleOrder": [
+            3,
+            2,
+            0,
+            1
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 16,
+          "candidate": "NM11-135",
+          "difficulty": "E",
+          "chapter": "Biochemistry-and-Pathology",
+          "sourceFile": "Part-14-Original-Candidates-Q131-Q140.json",
+          "sourceBlob": "18d746d52834ef0cfab48a0cae4398885770528e",
+          "source": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis",
+          "optionAndRationaleOrder": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 17,
+          "candidate": "NM11-100",
+          "difficulty": "M",
+          "chapter": "Emergency-and-Critical-Care-Nursing",
+          "sourceFile": "Part-10-Original-Candidates-Q091-Q100.json",
+          "sourceBlob": "59f557d16c7f1af39eff85f7ec06afe15ddeac43",
+          "source": "https://www.nice.org.uk/guidance/ng39/resources/major-trauma-assessment-and-initial-management-pdf-1837400761285",
+          "optionAndRationaleOrder": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 18,
+          "candidate": "NM11-077",
+          "difficulty": "D",
+          "chapter": "Oncology-and-Palliative-Care",
+          "sourceFile": "Part-08-Original-Candidates-Q071-Q080.json",
+          "sourceBlob": "2eba669c65fd6fdb00f700161b78fc3c6a251461",
+          "source": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+          "optionAndRationaleOrder": [
+            3,
+            1,
+            0,
+            2
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 19,
+          "candidate": "NM11-106",
+          "difficulty": "M",
+          "chapter": "Mental-Health-Nursing",
+          "sourceFile": "Part-11-Original-Candidates-Q101-Q110.json",
+          "sourceBlob": "06da68de18ba183630a003cec214d3213fdc26db",
+          "source": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations",
+          "optionAndRationaleOrder": [
+            3,
+            2,
+            1,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 20,
+          "candidate": "NM11-128",
+          "difficulty": "M",
+          "chapter": "Fluids-Electrolytes-and-Acid-Base",
+          "sourceFile": "Part-13-Original-Candidates-Q121-Q130.json",
+          "sourceBlob": "60e997e5e0e86b38a6d17301c147f8305232f91c",
+          "source": "https://www.nice.org.uk/guidance/ng29/resources/intravenous-fluid-therapy-in-children-and-young-people-in-hospital-pdf-1837340295109",
+          "optionAndRationaleOrder": [
+            3,
+            0,
+            1,
+            2
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 21,
+          "candidate": "NM11-008",
+          "difficulty": "M",
+          "chapter": "Musculoskeletal-System",
+          "sourceFile": "Part-01-Original-Candidates-Q001-Q010.json",
+          "sourceBlob": "24a86b9ca05bb835b98f47a666e06736bf902ee3",
+          "source": "https://www.nice.org.uk/guidance/ng211/resources/rehabilitation-after-traumatic-injury-pdf-66143770162117#page=53",
+          "optionAndRationaleOrder": [
+            3,
+            1,
+            2,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 22,
+          "candidate": "NM11-131",
+          "difficulty": "E",
+          "chapter": "Psychology-and-Sociology",
+          "sourceFile": "Part-14-Original-Candidates-Q131-Q140.json",
+          "sourceBlob": "18d746d52834ef0cfab48a0cae4398885770528e",
+          "source": "https://assets.openstax.org/oscms-prodcms/media/documents/Psychology2e_WEB.pdf",
+          "optionAndRationaleOrder": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 23,
+          "candidate": "NM11-142",
+          "difficulty": "M",
+          "chapter": "Nursing-Foundations",
+          "sourceFile": "Part-15-Original-Candidates-Q141-Q150.json",
+          "sourceBlob": "88dd63de24cd6886fe51afd78552c10a067d2d70",
+          "source": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+          "optionAndRationaleOrder": [
+            2,
+            0,
+            1,
+            3
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 24,
+          "candidate": "NM11-127",
+          "difficulty": "M",
+          "chapter": "Gastrointestinal-System",
+          "sourceFile": "Part-13-Original-Candidates-Q121-Q130.json",
+          "sourceBlob": "60e997e5e0e86b38a6d17301c147f8305232f91c",
+          "source": "https://www.nice.org.uk/guidance/cg184/resources/gastrooesophageal-reflux-disease-and-dyspepsia-in-adults-investigation-and-management-pdf-35109812699845",
+          "optionAndRationaleOrder": [
+            3,
+            0,
+            1,
+            2
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 25,
+          "candidate": "NM11-064",
+          "difficulty": "D",
+          "chapter": "Renal-and-Urinary-System",
+          "sourceFile": "Part-07-Original-Candidates-Q061-Q070.json",
+          "sourceBlob": "20f9cd98730ce5ba7c6fa22c1531b7f13e8da938",
+          "source": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations",
+          "optionAndRationaleOrder": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 26,
+          "candidate": "NM11-084",
+          "difficulty": "E",
+          "chapter": "Immunology-Allergy-and-Rheumatology",
+          "sourceFile": "Part-09-Original-Candidates-Q081-Q090.json",
+          "sourceBlob": "b8ffb83a3cf1d64016f0c37ffc1aafd679add435",
+          "source": "https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229",
+          "optionAndRationaleOrder": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 27,
+          "candidate": "NM11-079",
+          "difficulty": "E",
+          "chapter": "Perioperative-Nursing",
+          "sourceFile": "Part-08-Original-Candidates-Q071-Q080.json",
+          "sourceBlob": "2eba669c65fd6fdb00f700161b78fc3c6a251461",
+          "source": "https://www.nice.org.uk/guidance/ng125/resources/surgical-site-infections-preventionand-treatment-pdf-66141660564421#page=14",
+          "optionAndRationaleOrder": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 28,
+          "candidate": "NM11-103",
+          "difficulty": "M",
+          "chapter": "Pharmacology",
+          "sourceFile": "Part-11-Original-Candidates-Q101-Q110.json",
+          "sourceBlob": "06da68de18ba183630a003cec214d3213fdc26db",
+          "source": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations",
+          "optionAndRationaleOrder": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 29,
+          "candidate": "NM11-073",
+          "difficulty": "E",
+          "chapter": "Eye-and-ENT-Nursing",
+          "sourceFile": "Part-08-Original-Candidates-Q071-Q080.json",
+          "sourceBlob": "2eba669c65fd6fdb00f700161b78fc3c6a251461",
+          "source": "https://www.nice.org.uk/guidance/ng98/chapter/recommendations",
+          "optionAndRationaleOrder": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 30,
+          "candidate": "NM11-027",
+          "difficulty": "M",
+          "chapter": "Oncology-and-Palliative-Care",
+          "sourceFile": "Part-03-Original-Candidates-Q021-Q030.json",
+          "sourceBlob": "a94e8c7db1fcb5af8f1173442f8839cdb7637c6b",
+          "source": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+          "optionAndRationaleOrder": [
+            2,
+            0,
+            1,
+            3
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 31,
+          "candidate": "NM11-140",
+          "difficulty": "D",
+          "chapter": "Nursing-Research-and-Statistics",
+          "sourceFile": "Part-14-Original-Candidates-Q131-Q140.json",
+          "sourceBlob": "18d746d52834ef0cfab48a0cae4398885770528e",
+          "source": "https://extranet.who.int/lqsi/content/identify-and-start-monitoring-critical-parameters-quality-indicators",
+          "optionAndRationaleOrder": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 32,
+          "candidate": "NM11-021",
+          "difficulty": "E",
+          "chapter": "Communicable-and-Tropical-Diseases",
+          "sourceFile": "Part-03-Original-Candidates-Q021-Q030.json",
+          "sourceBlob": "a94e8c7db1fcb5af8f1173442f8839cdb7637c6b",
+          "source": "https://www.who.int/news/item/31-03-2025-who-information-notice-for-users-of-malaria-ivds-2025-1",
+          "optionAndRationaleOrder": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 33,
+          "candidate": "NM11-113",
+          "difficulty": "M",
+          "chapter": "Hematology-and-Blood-Disorders",
+          "sourceFile": "Part-12-Original-Candidates-Q111-Q120.json",
+          "sourceBlob": "430616e3b6b9eb7378280e36c5e838fa77c14d98",
+          "source": "https://www.nice.org.uk/guidance/ng203/resources/chronic-kidney-disease-assessment-and-management-pdf-66143713055173",
+          "optionAndRationaleOrder": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 34,
+          "candidate": "NM11-020",
+          "difficulty": "M",
+          "chapter": "Professional-Ethics-Law-and-Informatics",
+          "sourceFile": "Part-02-Original-Candidates-Q011-Q020.json",
+          "sourceBlob": "17b757ff2a7405741b5802d1509170e1575cb45d",
+          "source": "https://www.nice.org.uk/guidance/ng86/chapter/Recommendations",
+          "optionAndRationaleOrder": [
+            3,
+            1,
+            2,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 35,
+          "candidate": "NM11-121",
+          "difficulty": "E",
+          "chapter": "Integumentary-System-and-Burns",
+          "sourceFile": "Part-13-Original-Candidates-Q121-Q130.json",
+          "sourceBlob": "60e997e5e0e86b38a6d17301c147f8305232f91c",
+          "source": "https://www.nice.org.uk/guidance/cg179/chapter/Recommendations",
+          "optionAndRationaleOrder": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 36,
+          "candidate": "NM11-004",
+          "difficulty": "M",
+          "chapter": "Community-Health-Nursing",
+          "sourceFile": "Part-01-Original-Candidates-Q001-Q010.json",
+          "sourceBlob": "24a86b9ca05bb835b98f47a666e06736bf902ee3",
+          "source": "https://nhm.gov.in/images/pdf/programmes/family-planing/guidelines/Reference_Manual_Injectable_Contraceptives.pdf#page=55",
+          "optionAndRationaleOrder": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 37,
+          "candidate": "NM11-061",
+          "difficulty": "M",
+          "chapter": "Endocrine-System",
+          "sourceFile": "Part-07-Original-Candidates-Q061-Q070.json",
+          "sourceBlob": "20f9cd98730ce5ba7c6fa22c1531b7f13e8da938",
+          "source": "https://www.nice.org.uk/guidance/ng28/chapter/Blood-glucose-management",
+          "optionAndRationaleOrder": [
+            3,
+            0,
+            2,
+            1
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 38,
+          "candidate": "NM11-099",
+          "difficulty": "D",
+          "chapter": "Obstetric-and-Midwifery-Nursing",
+          "sourceFile": "Part-10-Original-Candidates-Q091-Q100.json",
+          "sourceBlob": "59f557d16c7f1af39eff85f7ec06afe15ddeac43",
+          "source": "https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/pph-quick-card.pdf",
+          "optionAndRationaleOrder": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 39,
+          "candidate": "NM11-002",
+          "difficulty": "E",
+          "chapter": "Anatomy-and-Physiology",
+          "sourceFile": "Part-01-Original-Candidates-Q001-Q010.json",
+          "sourceBlob": "24a86b9ca05bb835b98f47a666e06736bf902ee3",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+          "optionAndRationaleOrder": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 40,
+          "candidate": "NM11-150",
+          "difficulty": "E",
+          "chapter": "Nursing-Foundations",
+          "sourceFile": "Part-15-Original-Candidates-Q141-Q150.json",
+          "sourceBlob": "88dd63de24cd6886fe51afd78552c10a067d2d70",
+          "source": "https://www.nice.org.uk/guidance/cg174/resources/intravenous-fluid-therapy-in-adults-in-hospital-pdf-35109752233669",
+          "optionAndRationaleOrder": [
+            3,
+            0,
+            2,
+            1
+          ],
+          "answerKey": "B"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "durationMinutes": 45,
+      "difficulty": {
+        "E": 12,
+        "M": 20,
+        "D": 8
+      },
+      "keys": {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      },
+      "distinctChapters": 30,
+      "items": [
+        {
+          "position": 41,
+          "candidate": "NM11-132",
+          "difficulty": "M",
+          "chapter": "Psychology-and-Sociology",
+          "sourceFile": "Part-14-Original-Candidates-Q131-Q140.json",
+          "sourceBlob": "18d746d52834ef0cfab48a0cae4398885770528e",
+          "source": "https://assets.openstax.org/oscms-prodcms/media/documents/Psychology2e_WEB.pdf",
+          "optionAndRationaleOrder": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 42,
+          "candidate": "NM11-055",
+          "difficulty": "D",
+          "chapter": "Cardiovascular-System",
+          "sourceFile": "Part-06-Original-Candidates-Q051-Q060.json",
+          "sourceBlob": "9c66bcaa2cae81551784d832b414e44ab9993831",
+          "source": "https://www.nice.org.uk/guidance/ng106/resources/chronic-heart-failure-in-adults-diagnosis-andmanagement-pdf-66141541311685#page=21",
+          "optionAndRationaleOrder": [
+            3,
+            0,
+            2,
+            1
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 43,
+          "candidate": "NM11-157",
+          "difficulty": "E",
+          "chapter": "Pharmacology",
+          "sourceFile": "Part-16-Original-Candidates-Q151-Q160.json",
+          "sourceBlob": "9cad5760dc776026e76cd7b8283e309184663532",
+          "source": "https://www.nice.org.uk/guidance/ng238/resources/cardiovascular-disease-risk-assessment-and-reduction-including-lipid-modification-pdf-66143902851781",
+          "optionAndRationaleOrder": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 44,
+          "candidate": "NM11-094",
+          "difficulty": "M",
+          "chapter": "Emergency-and-Critical-Care-Nursing",
+          "sourceFile": "Part-10-Original-Candidates-Q091-Q100.json",
+          "sourceBlob": "59f557d16c7f1af39eff85f7ec06afe15ddeac43",
+          "source": "https://www.nice.org.uk/guidance/ng39/resources/major-trauma-assessment-and-initial-management-pdf-1837400761285",
+          "optionAndRationaleOrder": [
+            2,
+            1,
+            0,
+            3
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 45,
+          "candidate": "NM11-125",
+          "difficulty": "D",
+          "chapter": "Gastrointestinal-System",
+          "sourceFile": "Part-13-Original-Candidates-Q121-Q130.json",
+          "sourceBlob": "60e997e5e0e86b38a6d17301c147f8305232f91c",
+          "source": "https://www.nice.org.uk/guidance/ng20/resources/coeliac-disease-recognition-assessment-and-management-pdf-1837325178565",
+          "optionAndRationaleOrder": [
+            2,
+            1,
+            0,
+            3
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 46,
+          "candidate": "NM11-032",
+          "difficulty": "D",
+          "chapter": "Mental-Health-Nursing",
+          "sourceFile": "Part-04-Original-Candidates-Q031-Q040.json",
+          "sourceBlob": "25d34b51d42e5aa26bcdcf8822c71c24cca4b648",
+          "source": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations",
+          "optionAndRationaleOrder": [
+            3,
+            2,
+            1,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 47,
+          "candidate": "NM11-081",
+          "difficulty": "M",
+          "chapter": "Nutrition-and-Dietetics",
+          "sourceFile": "Part-09-Original-Candidates-Q081-Q090.json",
+          "sourceBlob": "b8ffb83a3cf1d64016f0c37ffc1aafd679add435",
+          "source": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
+          "optionAndRationaleOrder": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 48,
+          "candidate": "NM11-156",
+          "difficulty": "M",
+          "chapter": "Cardiovascular-System",
+          "sourceFile": "Part-16-Original-Candidates-Q151-Q160.json",
+          "sourceBlob": "9cad5760dc776026e76cd7b8283e309184663532",
+          "source": "https://www.nice.org.uk/guidance/ng196/resources/algorithms-for-atrial-fibrillation-diagnosis-and-management-pdf-9082104877",
+          "optionAndRationaleOrder": [
+            3,
+            1,
+            2,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 49,
+          "candidate": "NM11-120",
+          "difficulty": "E",
+          "chapter": "Hematology-and-Blood-Disorders",
+          "sourceFile": "Part-12-Original-Candidates-Q111-Q120.json",
+          "sourceBlob": "430616e3b6b9eb7378280e36c5e838fa77c14d98",
+          "source": "https://www.nice.org.uk/guidance/ng24/evidence/full-guideline-pdf-2177160733",
+          "optionAndRationaleOrder": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 50,
+          "candidate": "NM11-016",
+          "difficulty": "E",
+          "chapter": "Nutrition-and-Dietetics",
+          "sourceFile": "Part-02-Original-Candidates-Q011-Q020.json",
+          "sourceBlob": "17b757ff2a7405741b5802d1509170e1575cb45d",
+          "source": "https://www.nice.org.uk/guidance/qs24/chapter/Quality-statement-1-Screening-for-the-risk-of-malnutrition",
+          "optionAndRationaleOrder": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 51,
+          "candidate": "NM11-023",
+          "difficulty": "M",
+          "chapter": "Professional-Ethics-Law-and-Informatics",
+          "sourceFile": "Part-03-Original-Candidates-Q021-Q030.json",
+          "sourceBlob": "a94e8c7db1fcb5af8f1173442f8839cdb7637c6b",
+          "source": "https://www.nice.org.uk/guidance/ng158/chapter/Recommendations",
+          "optionAndRationaleOrder": [
+            3,
+            1,
+            2,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 52,
+          "candidate": "NM11-060",
+          "difficulty": "E",
+          "chapter": "Respiratory-System",
+          "sourceFile": "Part-06-Original-Candidates-Q051-Q060.json",
+          "sourceBlob": "9c66bcaa2cae81551784d832b414e44ab9993831",
+          "source": "https://www.nice.org.uk/guidance/ng115/chapter/Recommendations",
+          "optionAndRationaleOrder": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 53,
+          "candidate": "NM11-101",
+          "difficulty": "M",
+          "chapter": "Mental-Health-Nursing",
+          "sourceFile": "Part-11-Original-Candidates-Q101-Q110.json",
+          "sourceBlob": "06da68de18ba183630a003cec214d3213fdc26db",
+          "source": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations",
+          "optionAndRationaleOrder": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 54,
+          "candidate": "NM11-049",
+          "difficulty": "E",
+          "chapter": "Child-Health-Nursing",
+          "sourceFile": "Part-05-Original-Candidates-Q041-Q050.json",
+          "sourceBlob": "8d2f8420de7aa2fd8cd90a9085455b9aea77d349",
+          "source": "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Participant-Module-2023.pdf#page=207",
+          "optionAndRationaleOrder": [
+            1,
+            0,
+            3,
+            2
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 55,
+          "candidate": "NM11-115",
+          "difficulty": "M",
+          "chapter": "Infection-Control-and-Microbiology",
+          "sourceFile": "Part-12-Original-Candidates-Q111-Q120.json",
+          "sourceBlob": "430616e3b6b9eb7378280e36c5e838fa77c14d98",
+          "source": "https://www.nice.org.uk/guidance/ng15/resources/antimicrobial-stewardship-systems-and-processes-for-effective-antimicrobial-medicine-use-1837273110469",
+          "optionAndRationaleOrder": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 56,
+          "candidate": "NM11-013",
+          "difficulty": "M",
+          "chapter": "Neonatal-Nursing",
+          "sourceFile": "Part-02-Original-Candidates-Q011-Q020.json",
+          "sourceBlob": "17b757ff2a7405741b5802d1509170e1575cb45d",
+          "source": "https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf#page=129",
+          "optionAndRationaleOrder": [
+            3,
+            0,
+            1,
+            2
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 57,
+          "candidate": "NM11-037",
+          "difficulty": "D",
+          "chapter": "Community-Health-Nursing",
+          "sourceFile": "Part-04-Original-Candidates-Q031-Q040.json",
+          "sourceBlob": "25d34b51d42e5aa26bcdcf8822c71c24cca4b648",
+          "source": "https://cdn.who.int/media/docs/default-source/india-news/india-hypertension-control-initiative/medical-officer-training-manual-using-simple-app.pdf#page=35",
+          "optionAndRationaleOrder": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 58,
+          "candidate": "NM11-044",
+          "difficulty": "M",
+          "chapter": "Pharmacology",
+          "sourceFile": "Part-05-Original-Candidates-Q041-Q050.json",
+          "sourceBlob": "8d2f8420de7aa2fd8cd90a9085455b9aea77d349",
+          "source": "https://www.nice.org.uk/guidance/ng128/resources/stroke-and-transient-ischaemic-attack-in-over-16s-diagnosis-and-initial-management-pdf-66141665603269#page=29",
+          "optionAndRationaleOrder": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 59,
+          "candidate": "NM11-006",
+          "difficulty": "M",
+          "chapter": "Musculoskeletal-System",
+          "sourceFile": "Part-01-Original-Candidates-Q001-Q010.json",
+          "sourceBlob": "24a86b9ca05bb835b98f47a666e06736bf902ee3",
+          "source": "https://www.nice.org.uk/guidance/ng211/resources/rehabilitation-after-traumatic-injury-pdf-66143770162117#page=53",
+          "optionAndRationaleOrder": [
+            1,
+            0,
+            3,
+            2
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 60,
+          "candidate": "NM11-149",
+          "difficulty": "E",
+          "chapter": "Gynecological-and-Reproductive-Nursing",
+          "sourceFile": "Part-15-Original-Candidates-Q141-Q150.json",
+          "sourceBlob": "88dd63de24cd6886fe51afd78552c10a067d2d70",
+          "source": "https://www.nice.org.uk/guidance/ng123/resources/urinary-incontinence-and-pelvic-organ-prolapse-in-womenmanagement-pdf-66141657205189",
+          "optionAndRationaleOrder": [
+            2,
+            1,
+            0,
+            3
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 61,
+          "candidate": "NM11-010",
+          "difficulty": "M",
+          "chapter": "Renal-and-Urinary-System",
+          "sourceFile": "Part-01-Original-Candidates-Q001-Q010.json",
+          "sourceBlob": "24a86b9ca05bb835b98f47a666e06736bf902ee3",
+          "source": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations",
+          "optionAndRationaleOrder": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 62,
+          "candidate": "NM11-095",
+          "difficulty": "M",
+          "chapter": "Neurological-System",
+          "sourceFile": "Part-10-Original-Candidates-Q091-Q100.json",
+          "sourceBlob": "59f557d16c7f1af39eff85f7ec06afe15ddeac43",
+          "source": "https://www.nice.org.uk/guidance/ng41/chapter/Recommendations",
+          "optionAndRationaleOrder": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 63,
+          "candidate": "NM11-029",
+          "difficulty": "D",
+          "chapter": "Nursing-Research-and-Statistics",
+          "sourceFile": "Part-03-Original-Candidates-Q021-Q030.json",
+          "sourceBlob": "a94e8c7db1fcb5af8f1173442f8839cdb7637c6b",
+          "source": "https://www.cdc.gov/field-epi-manual/php/chapters/describing-epi-data.html",
+          "optionAndRationaleOrder": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 64,
+          "candidate": "NM11-040",
+          "difficulty": "M",
+          "chapter": "Oncology-and-Palliative-Care",
+          "sourceFile": "Part-04-Original-Candidates-Q031-Q040.json",
+          "sourceBlob": "25d34b51d42e5aa26bcdcf8822c71c24cca4b648",
+          "source": "https://www.nice.org.uk/guidance/ng12/resources/suspected-cancer-recognition-andreferral-pdf-1837268071621#page=78",
+          "optionAndRationaleOrder": [
+            3,
+            2,
+            1,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 65,
+          "candidate": "NM11-047",
+          "difficulty": "M",
+          "chapter": "Eye-and-ENT-Nursing",
+          "sourceFile": "Part-05-Original-Candidates-Q041-Q050.json",
+          "sourceBlob": "8d2f8420de7aa2fd8cd90a9085455b9aea77d349",
+          "source": "https://www.nice.org.uk/guidance/ng12/resources/suspected-cancer-recognition-andreferral-pdf-1837268071621#page=56",
+          "optionAndRationaleOrder": [
+            2,
+            0,
+            1,
+            3
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 66,
+          "candidate": "NM11-141",
+          "difficulty": "E",
+          "chapter": "Nursing-Foundations",
+          "sourceFile": "Part-15-Original-Candidates-Q141-Q150.json",
+          "sourceBlob": "88dd63de24cd6886fe51afd78552c10a067d2d70",
+          "source": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+          "optionAndRationaleOrder": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 67,
+          "candidate": "NM11-122",
+          "difficulty": "E",
+          "chapter": "Integumentary-System-and-Burns",
+          "sourceFile": "Part-13-Original-Candidates-Q121-Q130.json",
+          "sourceBlob": "60e997e5e0e86b38a6d17301c147f8305232f91c",
+          "source": "https://www.nice.org.uk/guidance/cg179/chapter/Recommendations",
+          "optionAndRationaleOrder": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 68,
+          "candidate": "NM11-153",
+          "difficulty": "M",
+          "chapter": "Musculoskeletal-System",
+          "sourceFile": "Part-16-Original-Candidates-Q151-Q160.json",
+          "sourceBlob": "9cad5760dc776026e76cd7b8283e309184663532",
+          "source": "https://www.nice.org.uk/guidance/ng38/resources/fractures-noncomplex-assessment-and-management-pdf-1837399081669",
+          "optionAndRationaleOrder": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 69,
+          "candidate": "NM11-066",
+          "difficulty": "D",
+          "chapter": "Communicable-and-Tropical-Diseases",
+          "sourceFile": "Part-07-Original-Candidates-Q061-Q070.json",
+          "sourceBlob": "20f9cd98730ce5ba7c6fa22c1531b7f13e8da938",
+          "source": "https://tbksp.who.int/sites/default/files/2025-06/3332%20HANDBOOK%20Module%204%20210525%20ACCESSIBLE%20ELECTRONIC.pdf#page=59",
+          "optionAndRationaleOrder": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 70,
+          "candidate": "NM11-031",
+          "difficulty": "M",
+          "chapter": "Renal-and-Urinary-System",
+          "sourceFile": "Part-04-Original-Candidates-Q031-Q040.json",
+          "sourceBlob": "25d34b51d42e5aa26bcdcf8822c71c24cca4b648",
+          "source": "https://www.nice.org.uk/guidance/ng203/resources/chronic-kidney-disease-assessment-andmanagement-pdf-66143713055173#page=19",
+          "optionAndRationaleOrder": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 71,
+          "candidate": "NM11-007",
+          "difficulty": "M",
+          "chapter": "Obstetric-and-Midwifery-Nursing",
+          "sourceFile": "Part-01-Original-Candidates-Q001-Q010.json",
+          "sourceBlob": "24a86b9ca05bb835b98f47a666e06736bf902ee3",
+          "source": "https://www.nice.org.uk/guidance/ng194/chapter/recommendations",
+          "optionAndRationaleOrder": [
+            3,
+            2,
+            1,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 72,
+          "candidate": "NM11-068",
+          "difficulty": "E",
+          "chapter": "Anatomy-and-Physiology",
+          "sourceFile": "Part-07-Original-Candidates-Q061-Q070.json",
+          "sourceBlob": "20f9cd98730ce5ba7c6fa22c1531b7f13e8da938",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+          "optionAndRationaleOrder": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 73,
+          "candidate": "NM11-033",
+          "difficulty": "M",
+          "chapter": "Child-Health-Nursing",
+          "sourceFile": "Part-04-Original-Candidates-Q031-Q040.json",
+          "sourceBlob": "25d34b51d42e5aa26bcdcf8822c71c24cca4b648",
+          "source": "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Participant-Module-2023.pdf#page=197",
+          "optionAndRationaleOrder": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 74,
+          "candidate": "NM11-017",
+          "difficulty": "M",
+          "chapter": "Endocrine-System",
+          "sourceFile": "Part-02-Original-Candidates-Q011-Q020.json",
+          "sourceBlob": "17b757ff2a7405741b5802d1509170e1575cb45d",
+          "source": "https://www.nice.org.uk/guidance/ng28/chapter/Blood-glucose-management",
+          "optionAndRationaleOrder": [
+            2,
+            1,
+            0,
+            3
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 75,
+          "candidate": "NM11-144",
+          "difficulty": "D",
+          "chapter": "Infection-Control-and-Microbiology",
+          "sourceFile": "Part-15-Original-Candidates-Q141-Q150.json",
+          "sourceBlob": "88dd63de24cd6886fe51afd78552c10a067d2d70",
+          "source": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+          "optionAndRationaleOrder": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 76,
+          "candidate": "NM11-129",
+          "difficulty": "M",
+          "chapter": "Fluids-Electrolytes-and-Acid-Base",
+          "sourceFile": "Part-13-Original-Candidates-Q121-Q130.json",
+          "sourceBlob": "60e997e5e0e86b38a6d17301c147f8305232f91c",
+          "source": "https://www.nice.org.uk/guidance/ng29/resources/intravenous-fluid-therapy-in-children-and-young-people-in-hospital-pdf-1837340295109",
+          "optionAndRationaleOrder": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 77,
+          "candidate": "NM11-134",
+          "difficulty": "E",
+          "chapter": "Biochemistry-and-Pathology",
+          "sourceFile": "Part-14-Original-Candidates-Q131-Q140.json",
+          "sourceBlob": "18d746d52834ef0cfab48a0cae4398885770528e",
+          "source": "https://openstax.org/books/biology-2e/pages/3-4-proteins",
+          "optionAndRationaleOrder": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 78,
+          "candidate": "NM11-058",
+          "difficulty": "E",
+          "chapter": "Nursing-Management-and-Education",
+          "sourceFile": "Part-06-Original-Candidates-Q051-Q060.json",
+          "sourceBlob": "9c66bcaa2cae81551784d832b414e44ab9993831",
+          "source": "https://www.nice.org.uk/guidance/sg1/resources/safe-staffing-for-nursing-in-adult-inpatient-wards-in-acute-hospitals-pdf-61918998469#page=12",
+          "optionAndRationaleOrder": [
+            2,
+            0,
+            1,
+            3
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 79,
+          "candidate": "NM11-026",
+          "difficulty": "E",
+          "chapter": "Obstetric-and-Midwifery-Nursing",
+          "sourceFile": "Part-03-Original-Candidates-Q021-Q030.json",
+          "sourceBlob": "a94e8c7db1fcb5af8f1173442f8839cdb7637c6b",
+          "source": "https://www.nice.org.uk/guidance/ng194/resources/postnatal-care-pdf-66142082148037#page=18",
+          "optionAndRationaleOrder": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 80,
+          "candidate": "NM11-116",
+          "difficulty": "D",
+          "chapter": "Oncology-and-Palliative-Care",
+          "sourceFile": "Part-12-Original-Candidates-Q111-Q120.json",
+          "sourceBlob": "430616e3b6b9eb7378280e36c5e838fa77c14d98",
+          "source": "https://www.nice.org.uk/guidance/cg151/resources/neutropenic-sepsis-prevention-and-management-in-people-with-cancer-pdf-35109626262469",
+          "optionAndRationaleOrder": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "answerKey": "C"
+        }
+      ]
+    },
+    {
+      "section": 3,
+      "durationMinutes": 45,
+      "difficulty": {
+        "E": 12,
+        "M": 20,
+        "D": 8
+      },
+      "keys": {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      },
+      "distinctChapters": 31,
+      "items": [
+        {
+          "position": 81,
+          "candidate": "NM11-087",
+          "difficulty": "D",
+          "chapter": "Hepatobiliary-and-Pancreatic-System",
+          "sourceFile": "Part-09-Original-Candidates-Q081-Q090.json",
+          "sourceBlob": "b8ffb83a3cf1d64016f0c37ffc1aafd679add435",
+          "source": "https://www.nice.org.uk/guidance/ng50/resources/cirrhosis-in-over-16s-assessment-and-management-pdf-1837506577093",
+          "optionAndRationaleOrder": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 82,
+          "candidate": "NM11-108",
+          "difficulty": "E",
+          "chapter": "Child-Health-Nursing",
+          "sourceFile": "Part-11-Original-Candidates-Q101-Q110.json",
+          "sourceBlob": "06da68de18ba183630a003cec214d3213fdc26db",
+          "source": "https://www.nice.org.uk/guidance/ng9/chapter/Recommendations",
+          "optionAndRationaleOrder": [
+            3,
+            0,
+            1,
+            2
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 83,
+          "candidate": "NM11-039",
+          "difficulty": "M",
+          "chapter": "Pharmacology",
+          "sourceFile": "Part-04-Original-Candidates-Q031-Q040.json",
+          "sourceBlob": "25d34b51d42e5aa26bcdcf8822c71c24cca4b648",
+          "source": "https://www.nice.org.uk/guidance/ng203/resources/chronic-kidney-disease-assessment-andmanagement-pdf-66143713055173#page=39",
+          "optionAndRationaleOrder": [
+            3,
+            0,
+            1,
+            2
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 84,
+          "candidate": "NM11-152",
+          "difficulty": "M",
+          "chapter": "Musculoskeletal-System",
+          "sourceFile": "Part-16-Original-Candidates-Q151-Q160.json",
+          "sourceBlob": "9cad5760dc776026e76cd7b8283e309184663532",
+          "source": "https://www.nice.org.uk/guidance/ng226/resources/visual-summary-on-the-management-of-osteoarthritis-pdf-11251842157",
+          "optionAndRationaleOrder": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 85,
+          "candidate": "NM11-136",
+          "difficulty": "E",
+          "chapter": "Biochemistry-and-Pathology",
+          "sourceFile": "Part-14-Original-Candidates-Q131-Q140.json",
+          "sourceBlob": "18d746d52834ef0cfab48a0cae4398885770528e",
+          "source": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+          "optionAndRationaleOrder": [
+            1,
+            0,
+            3,
+            2
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 86,
+          "candidate": "NM11-080",
+          "difficulty": "M",
+          "chapter": "Geriatric-Nursing",
+          "sourceFile": "Part-08-Original-Candidates-Q071-Q080.json",
+          "sourceBlob": "2eba669c65fd6fdb00f700161b78fc3c6a251461",
+          "source": "https://www.nice.org.uk/guidance/ng97/resources/dementia-assessment-management-and-supportfor-people-living-with-dementiaand-their-carers-pdf-1837760199109/#page=30",
+          "optionAndRationaleOrder": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 87,
+          "candidate": "NM11-130",
+          "difficulty": "D",
+          "chapter": "Fluids-Electrolytes-and-Acid-Base",
+          "sourceFile": "Part-13-Original-Candidates-Q121-Q130.json",
+          "sourceBlob": "60e997e5e0e86b38a6d17301c147f8305232f91c",
+          "source": "https://www.nice.org.uk/guidance/ng29/resources/intravenous-fluid-therapy-in-children-and-young-people-in-hospital-pdf-1837340295109",
+          "optionAndRationaleOrder": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 88,
+          "candidate": "NM11-067",
+          "difficulty": "E",
+          "chapter": "Community-Health-Nursing",
+          "sourceFile": "Part-07-Original-Candidates-Q061-Q070.json",
+          "sourceBlob": "20f9cd98730ce5ba7c6fa22c1531b7f13e8da938",
+          "source": "https://tbksp.who.int/sites/default/files/2025-06/3332%20HANDBOOK%20Module%204%20210525%20ACCESSIBLE%20ELECTRONIC.pdf#page=57",
+          "optionAndRationaleOrder": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 89,
+          "candidate": "NM11-091",
+          "difficulty": "E",
+          "chapter": "Emergency-and-Critical-Care-Nursing",
+          "sourceFile": "Part-10-Original-Candidates-Q091-Q100.json",
+          "sourceBlob": "59f557d16c7f1af39eff85f7ec06afe15ddeac43",
+          "source": "https://www.nice.org.uk/guidance/ng39/resources/major-trauma-assessment-and-initial-management-pdf-1837400761285",
+          "optionAndRationaleOrder": [
+            3,
+            1,
+            0,
+            2
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 90,
+          "candidate": "NM11-011",
+          "difficulty": "M",
+          "chapter": "Professional-Ethics-Law-and-Informatics",
+          "sourceFile": "Part-02-Original-Candidates-Q011-Q020.json",
+          "sourceBlob": "17b757ff2a7405741b5802d1509170e1575cb45d",
+          "source": "https://www.nice.org.uk/guidance/ng86/chapter/Recommendations",
+          "optionAndRationaleOrder": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 91,
+          "candidate": "NM11-001",
+          "difficulty": "E",
+          "chapter": "Nursing-Foundations",
+          "sourceFile": "Part-01-Original-Candidates-Q001-Q010.json",
+          "sourceBlob": "24a86b9ca05bb835b98f47a666e06736bf902ee3",
+          "source": "https://www.nice.org.uk/guidance/ng67/resources/managing-medicines-for-adults-receiving-social-care-in-the-community-pdf-1837578800581#page=20",
+          "optionAndRationaleOrder": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 92,
+          "candidate": "NM11-096",
+          "difficulty": "M",
+          "chapter": "Infection-Control-and-Microbiology",
+          "sourceFile": "Part-10-Original-Candidates-Q091-Q100.json",
+          "sourceBlob": "59f557d16c7f1af39eff85f7ec06afe15ddeac43",
+          "source": "https://www.cdc.gov/dialysis-safety/media/pdfs/hemodialysis-central-venous-catheter-sth-protocol-p.pdf",
+          "optionAndRationaleOrder": [
+            2,
+            1,
+            0,
+            3
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 93,
+          "candidate": "NM11-014",
+          "difficulty": "M",
+          "chapter": "Child-Health-Nursing",
+          "sourceFile": "Part-02-Original-Candidates-Q011-Q020.json",
+          "sourceBlob": "17b757ff2a7405741b5802d1509170e1575cb45d",
+          "source": "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Participant-Module-2023.pdf#page=201",
+          "optionAndRationaleOrder": [
+            1,
+            2,
+            3,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 94,
+          "candidate": "NM11-041",
+          "difficulty": "D",
+          "chapter": "Perioperative-Nursing",
+          "sourceFile": "Part-05-Original-Candidates-Q041-Q050.json",
+          "sourceBlob": "8d2f8420de7aa2fd8cd90a9085455b9aea77d349",
+          "source": "https://www.nice.org.uk/guidance/ng125/resources/surgical-site-infectionsprevention-and-treatment-pdf-66141660564421#page=8",
+          "optionAndRationaleOrder": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 95,
+          "candidate": "NM11-052",
+          "difficulty": "M",
+          "chapter": "Emergency-and-Critical-Care-Nursing",
+          "sourceFile": "Part-06-Original-Candidates-Q051-Q060.json",
+          "sourceBlob": "9c66bcaa2cae81551784d832b414e44ab9993831",
+          "source": "https://www.nice.org.uk/guidance/ng253/chapter/Managing-suspected-sepsis",
+          "optionAndRationaleOrder": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 96,
+          "candidate": "NM11-105",
+          "difficulty": "M",
+          "chapter": "Pharmacology",
+          "sourceFile": "Part-11-Original-Candidates-Q101-Q110.json",
+          "sourceBlob": "06da68de18ba183630a003cec214d3213fdc26db",
+          "source": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations",
+          "optionAndRationaleOrder": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 97,
+          "candidate": "NM11-093",
+          "difficulty": "E",
+          "chapter": "Renal-and-Urinary-System",
+          "sourceFile": "Part-10-Original-Candidates-Q091-Q100.json",
+          "sourceBlob": "59f557d16c7f1af39eff85f7ec06afe15ddeac43",
+          "source": "https://www.cdc.gov/dialysis-safety/media/pdfs/Dialysis-Core-Interventions-P.pdf",
+          "optionAndRationaleOrder": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 98,
+          "candidate": "NM11-062",
+          "difficulty": "M",
+          "chapter": "Endocrine-System",
+          "sourceFile": "Part-07-Original-Candidates-Q061-Q070.json",
+          "sourceBlob": "20f9cd98730ce5ba7c6fa22c1531b7f13e8da938",
+          "source": "https://www.nice.org.uk/guidance/NG28/chapter/reviewing-medicines",
+          "optionAndRationaleOrder": [
+            1,
+            2,
+            3,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 99,
+          "candidate": "NM11-036",
+          "difficulty": "M",
+          "chapter": "Renal-and-Urinary-System",
+          "sourceFile": "Part-04-Original-Candidates-Q031-Q040.json",
+          "sourceBlob": "25d34b51d42e5aa26bcdcf8822c71c24cca4b648",
+          "source": "https://www.nice.org.uk/guidance/ng203/resources/chronic-kidney-disease-assessment-andmanagement-pdf-66143713055173#page=44",
+          "optionAndRationaleOrder": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 100,
+          "candidate": "NM11-015",
+          "difficulty": "E",
+          "chapter": "Anatomy-and-Physiology",
+          "sourceFile": "Part-02-Original-Candidates-Q011-Q020.json",
+          "sourceBlob": "17b757ff2a7405741b5802d1509170e1575cb45d",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+          "optionAndRationaleOrder": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 101,
+          "candidate": "NM11-102",
+          "difficulty": "D",
+          "chapter": "Mental-Health-Nursing",
+          "sourceFile": "Part-11-Original-Candidates-Q101-Q110.json",
+          "sourceBlob": "06da68de18ba183630a003cec214d3213fdc26db",
+          "source": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations",
+          "optionAndRationaleOrder": [
+            3,
+            1,
+            0,
+            2
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 102,
+          "candidate": "NM11-009",
+          "difficulty": "M",
+          "chapter": "Oncology-and-Palliative-Care",
+          "sourceFile": "Part-01-Original-Candidates-Q001-Q010.json",
+          "sourceBlob": "24a86b9ca05bb835b98f47a666e06736bf902ee3",
+          "source": "https://www.nice.org.uk/guidance/cg151/resources/neutropenic-sepsis-prevention-and-management-in-people-with-cancer-pdf-35109626262469#page=14",
+          "optionAndRationaleOrder": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 103,
+          "candidate": "NM11-133",
+          "difficulty": "M",
+          "chapter": "Psychology-and-Sociology",
+          "sourceFile": "Part-14-Original-Candidates-Q131-Q140.json",
+          "sourceBlob": "18d746d52834ef0cfab48a0cae4398885770528e",
+          "source": "https://assets.openstax.org/oscms-prodcms/media/documents/Psychology2e_WEB.pdf",
+          "optionAndRationaleOrder": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 104,
+          "candidate": "NM11-072",
+          "difficulty": "E",
+          "chapter": "Eye-and-ENT-Nursing",
+          "sourceFile": "Part-08-Original-Candidates-Q071-Q080.json",
+          "sourceBlob": "2eba669c65fd6fdb00f700161b78fc3c6a251461",
+          "source": "https://www.nice.org.uk/guidance/ng98/chapter/recommendations",
+          "optionAndRationaleOrder": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 105,
+          "candidate": "NM11-012",
+          "difficulty": "M",
+          "chapter": "Respiratory-System",
+          "sourceFile": "Part-02-Original-Candidates-Q011-Q020.json",
+          "sourceBlob": "17b757ff2a7405741b5802d1509170e1575cb45d",
+          "source": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=40",
+          "optionAndRationaleOrder": [
+            2,
+            0,
+            1,
+            3
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 106,
+          "candidate": "NM11-069",
+          "difficulty": "M",
+          "chapter": "Neonatal-Nursing",
+          "sourceFile": "Part-07-Original-Candidates-Q061-Q070.json",
+          "sourceBlob": "20f9cd98730ce5ba7c6fa22c1531b7f13e8da938",
+          "source": "https://www.nice.org.uk/guidance/ng195/resources/neonatal-infection-antibiotics-for-prevention-and-treatment-pdf-66142083827653#page=34",
+          "optionAndRationaleOrder": [
+            3,
+            0,
+            1,
+            2
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 107,
+          "candidate": "NM11-119",
+          "difficulty": "M",
+          "chapter": "Hematology-and-Blood-Disorders",
+          "sourceFile": "Part-12-Original-Candidates-Q111-Q120.json",
+          "sourceBlob": "430616e3b6b9eb7378280e36c5e838fa77c14d98",
+          "source": "https://www.nice.org.uk/guidance/ng24/evidence/full-guideline-pdf-2177160733",
+          "optionAndRationaleOrder": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 108,
+          "candidate": "NM11-070",
+          "difficulty": "E",
+          "chapter": "Endocrine-System",
+          "sourceFile": "Part-07-Original-Candidates-Q061-Q070.json",
+          "sourceBlob": "20f9cd98730ce5ba7c6fa22c1531b7f13e8da938",
+          "source": "https://www.nice.org.uk/guidance/ng19/resources/diabetic-foot-problems-prevention-and-management-pdf-1837279828933#page=11",
+          "optionAndRationaleOrder": [
+            2,
+            0,
+            1,
+            3
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 109,
+          "candidate": "NM11-030",
+          "difficulty": "E",
+          "chapter": "Communicable-and-Tropical-Diseases",
+          "sourceFile": "Part-03-Original-Candidates-Q021-Q030.json",
+          "sourceBlob": "a94e8c7db1fcb5af8f1173442f8839cdb7637c6b",
+          "source": "https://www.who.int/news/item/31-03-2025-who-information-notice-for-users-of-malaria-ivds-2025-1",
+          "optionAndRationaleOrder": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 110,
+          "candidate": "NM11-098",
+          "difficulty": "D",
+          "chapter": "Nursing-Research-and-Statistics",
+          "sourceFile": "Part-10-Original-Candidates-Q091-Q100.json",
+          "sourceBlob": "59f557d16c7f1af39eff85f7ec06afe15ddeac43",
+          "source": "https://www.cdc.gov/nhsn/pdfs/dialysis/dialysis-analysis-manual.pdf",
+          "optionAndRationaleOrder": [
+            3,
+            2,
+            0,
+            1
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 111,
+          "candidate": "NM11-074",
+          "difficulty": "M",
+          "chapter": "Eye-and-ENT-Nursing",
+          "sourceFile": "Part-08-Original-Candidates-Q071-Q080.json",
+          "sourceBlob": "2eba669c65fd6fdb00f700161b78fc3c6a251461",
+          "source": "https://www.nice.org.uk/guidance/ng81/resources/glaucoma-diagnosis-and-managementpdf-1837689655237#page=7",
+          "optionAndRationaleOrder": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 112,
+          "candidate": "NM11-139",
+          "difficulty": "D",
+          "chapter": "Biochemistry-and-Pathology",
+          "sourceFile": "Part-14-Original-Candidates-Q131-Q140.json",
+          "sourceBlob": "18d746d52834ef0cfab48a0cae4398885770528e",
+          "source": "https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/factors-affecting-egfr-accuracy/clinical-measurements",
+          "optionAndRationaleOrder": [
+            3,
+            2,
+            0,
+            1
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 113,
+          "candidate": "NM11-155",
+          "difficulty": "M",
+          "chapter": "Musculoskeletal-System",
+          "sourceFile": "Part-16-Original-Candidates-Q151-Q160.json",
+          "sourceBlob": "9cad5760dc776026e76cd7b8283e309184663532",
+          "source": "https://www.nice.org.uk/guidance/ng37/chapter/recommendations",
+          "optionAndRationaleOrder": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 114,
+          "candidate": "NM11-082",
+          "difficulty": "M",
+          "chapter": "Nutrition-and-Dietetics",
+          "sourceFile": "Part-09-Original-Candidates-Q081-Q090.json",
+          "sourceBlob": "b8ffb83a3cf1d64016f0c37ffc1aafd679add435",
+          "source": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
+          "optionAndRationaleOrder": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 115,
+          "candidate": "NM11-124",
+          "difficulty": "E",
+          "chapter": "Gastrointestinal-System",
+          "sourceFile": "Part-13-Original-Candidates-Q121-Q130.json",
+          "sourceBlob": "60e997e5e0e86b38a6d17301c147f8305232f91c",
+          "source": "https://www.nice.org.uk/guidance/ng20/resources/coeliac-disease-recognition-assessment-and-management-pdf-1837325178565",
+          "optionAndRationaleOrder": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 116,
+          "candidate": "NM11-054",
+          "difficulty": "M",
+          "chapter": "Cardiovascular-System",
+          "sourceFile": "Part-06-Original-Candidates-Q051-Q060.json",
+          "sourceBlob": "9c66bcaa2cae81551784d832b414e44ab9993831",
+          "source": "https://www.nice.org.uk/guidance/ng106/resources/chronic-heart-failure-in-adults-diagnosis-andmanagement-pdf-66141541311685#page=20",
+          "optionAndRationaleOrder": [
+            2,
+            0,
+            1,
+            3
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 117,
+          "candidate": "NM11-092",
+          "difficulty": "E",
+          "chapter": "Nursing-Management-and-Education",
+          "sourceFile": "Part-10-Original-Candidates-Q091-Q100.json",
+          "sourceBlob": "59f557d16c7f1af39eff85f7ec06afe15ddeac43",
+          "source": "https://www.nice.org.uk/guidance/ng40/chapter/Recommendations",
+          "optionAndRationaleOrder": [
+            2,
+            1,
+            0,
+            3
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 118,
+          "candidate": "NM11-117",
+          "difficulty": "D",
+          "chapter": "Oncology-and-Palliative-Care",
+          "sourceFile": "Part-12-Original-Candidates-Q111-Q120.json",
+          "sourceBlob": "430616e3b6b9eb7378280e36c5e838fa77c14d98",
+          "source": "https://www.nice.org.uk/guidance/cg151/resources/neutropenic-sepsis-prevention-and-management-in-people-with-cancer-pdf-35109626262469",
+          "optionAndRationaleOrder": [
+            2,
+            0,
+            1,
+            3
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 119,
+          "candidate": "NM11-028",
+          "difficulty": "M",
+          "chapter": "Obstetric-and-Midwifery-Nursing",
+          "sourceFile": "Part-03-Original-Candidates-Q021-Q030.json",
+          "sourceBlob": "a94e8c7db1fcb5af8f1173442f8839cdb7637c6b",
+          "source": "https://www.nice.org.uk/guidance/ng235/resources/intrapartum-care-pdf-66143897812933#page=52",
+          "optionAndRationaleOrder": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 120,
+          "candidate": "NM11-076",
+          "difficulty": "D",
+          "chapter": "Gynecological-and-Reproductive-Nursing",
+          "sourceFile": "Part-08-Original-Candidates-Q071-Q080.json",
+          "sourceBlob": "2eba669c65fd6fdb00f700161b78fc3c6a251461",
+          "source": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+          "optionAndRationaleOrder": [
+            3,
+            2,
+            0,
+            1
+          ],
+          "answerKey": "C"
+        }
+      ]
+    },
+    {
+      "section": 4,
+      "durationMinutes": 45,
+      "difficulty": {
+        "E": 12,
+        "M": 20,
+        "D": 8
+      },
+      "keys": {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      },
+      "distinctChapters": 31,
+      "items": [
+        {
+          "position": 121,
+          "candidate": "NM11-056",
+          "difficulty": "M",
+          "chapter": "Community-Health-Nursing",
+          "sourceFile": "Part-06-Original-Candidates-Q051-Q060.json",
+          "sourceBlob": "9c66bcaa2cae81551784d832b414e44ab9993831",
+          "source": "https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf#page=80",
+          "optionAndRationaleOrder": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 122,
+          "candidate": "NM11-123",
+          "difficulty": "M",
+          "chapter": "Integumentary-System-and-Burns",
+          "sourceFile": "Part-13-Original-Candidates-Q121-Q130.json",
+          "sourceBlob": "60e997e5e0e86b38a6d17301c147f8305232f91c",
+          "source": "https://www.nice.org.uk/guidance/cg153/resources/psoriasis-assessment-and-managementpdf-35109629621701",
+          "optionAndRationaleOrder": [
+            2,
+            1,
+            0,
+            3
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 123,
+          "candidate": "NM11-088",
+          "difficulty": "E",
+          "chapter": "Oncology-and-Palliative-Care",
+          "sourceFile": "Part-09-Original-Candidates-Q081-Q090.json",
+          "sourceBlob": "b8ffb83a3cf1d64016f0c37ffc1aafd679add435",
+          "source": "https://www.nice.org.uk/guidance/ng50/resources/cirrhosis-in-over-16s-assessment-and-management-pdf-1837506577093",
+          "optionAndRationaleOrder": [
+            2,
+            0,
+            1,
+            3
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 124,
+          "candidate": "NM11-107",
+          "difficulty": "E",
+          "chapter": "Child-Health-Nursing",
+          "sourceFile": "Part-11-Original-Candidates-Q101-Q110.json",
+          "sourceBlob": "06da68de18ba183630a003cec214d3213fdc26db",
+          "source": "https://www.nice.org.uk/guidance/ng9/chapter/Recommendations",
+          "optionAndRationaleOrder": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 125,
+          "candidate": "NM11-118",
+          "difficulty": "M",
+          "chapter": "Community-Health-Nursing",
+          "sourceFile": "Part-12-Original-Candidates-Q111-Q120.json",
+          "sourceBlob": "430616e3b6b9eb7378280e36c5e838fa77c14d98",
+          "source": "https://www.nice.org.uk/guidance/cg151/resources/neutropenic-sepsis-prevention-and-management-in-people-with-cancer-pdf-35109626262469",
+          "optionAndRationaleOrder": [
+            3,
+            2,
+            0,
+            1
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 126,
+          "candidate": "NM11-050",
+          "difficulty": "D",
+          "chapter": "Nutrition-and-Dietetics",
+          "sourceFile": "Part-05-Original-Candidates-Q041-Q050.json",
+          "sourceBlob": "8d2f8420de7aa2fd8cd90a9085455b9aea77d349",
+          "source": "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Participant-Module-2023.pdf#page=207",
+          "optionAndRationaleOrder": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 127,
+          "candidate": "NM11-147",
+          "difficulty": "M",
+          "chapter": "Nervous-System",
+          "sourceFile": "Part-15-Original-Candidates-Q141-Q150.json",
+          "sourceBlob": "88dd63de24cd6886fe51afd78552c10a067d2d70",
+          "source": "https://www.nice.org.uk/guidance/ng127/resources/suspected-neurological-conditions-recognition-and-referral-pdf-66141663923653",
+          "optionAndRationaleOrder": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 128,
+          "candidate": "NM11-137",
+          "difficulty": "M",
+          "chapter": "Biochemistry-and-Pathology",
+          "sourceFile": "Part-14-Original-Candidates-Q131-Q140.json",
+          "sourceBlob": "18d746d52834ef0cfab48a0cae4398885770528e",
+          "source": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+          "optionAndRationaleOrder": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 129,
+          "candidate": "NM11-126",
+          "difficulty": "D",
+          "chapter": "Gastrointestinal-System",
+          "sourceFile": "Part-13-Original-Candidates-Q121-Q130.json",
+          "sourceBlob": "60e997e5e0e86b38a6d17301c147f8305232f91c",
+          "source": "https://www.nice.org.uk/guidance/ng1/resources/gastrooesophageal-reflux-disease-in-children-and-young-people-diagnosis-and-management-pdf-51035086789",
+          "optionAndRationaleOrder": [
+            2,
+            0,
+            1,
+            3
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 130,
+          "candidate": "NM11-025",
+          "difficulty": "M",
+          "chapter": "Mental-Health-Nursing",
+          "sourceFile": "Part-03-Original-Candidates-Q021-Q030.json",
+          "sourceBlob": "a94e8c7db1fcb5af8f1173442f8839cdb7637c6b",
+          "source": "https://www.nice.org.uk/guidance/ng222/resources/depression-in-adults-treatment-and-management-pdf-66143832307909#page=66",
+          "optionAndRationaleOrder": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 131,
+          "candidate": "NM11-160",
+          "difficulty": "D",
+          "chapter": "Cardiovascular-System",
+          "sourceFile": "Part-16-Original-Candidates-Q151-Q160.json",
+          "sourceBlob": "9cad5760dc776026e76cd7b8283e309184663532",
+          "source": "https://www.nice.org.uk/guidance/ng136/resources/hypertension-in-adults-diagnosis-and-management-pdf-66141722710213",
+          "optionAndRationaleOrder": [
+            3,
+            0,
+            2,
+            1
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 132,
+          "candidate": "NM11-111",
+          "difficulty": "M",
+          "chapter": "Renal-and-Urinary-System",
+          "sourceFile": "Part-12-Original-Candidates-Q111-Q120.json",
+          "sourceBlob": "430616e3b6b9eb7378280e36c5e838fa77c14d98",
+          "source": "https://www.nice.org.uk/guidance/ng203/resources/chronic-kidney-disease-assessment-and-management-pdf-66143713055173",
+          "optionAndRationaleOrder": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 133,
+          "candidate": "NM11-075",
+          "difficulty": "M",
+          "chapter": "Eye-and-ENT-Nursing",
+          "sourceFile": "Part-08-Original-Candidates-Q071-Q080.json",
+          "sourceBlob": "2eba669c65fd6fdb00f700161b78fc3c6a251461",
+          "source": "https://www.nice.org.uk/guidance/ng81/resources/glaucoma-diagnosis-and-management-pdf-1837689655237#page=17",
+          "optionAndRationaleOrder": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 134,
+          "candidate": "NM11-024",
+          "difficulty": "M",
+          "chapter": "Cardiovascular-System",
+          "sourceFile": "Part-03-Original-Candidates-Q021-Q030.json",
+          "sourceBlob": "a94e8c7db1fcb5af8f1173442f8839cdb7637c6b",
+          "source": "https://www.nice.org.uk/guidance/ng89/chapter/recommendations",
+          "optionAndRationaleOrder": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 135,
+          "candidate": "NM11-154",
+          "difficulty": "E",
+          "chapter": "Musculoskeletal-System",
+          "sourceFile": "Part-16-Original-Candidates-Q151-Q160.json",
+          "sourceBlob": "9cad5760dc776026e76cd7b8283e309184663532",
+          "source": "https://www.nice.org.uk/guidance/ng37/chapter/recommendations",
+          "optionAndRationaleOrder": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 136,
+          "candidate": "NM11-018",
+          "difficulty": "E",
+          "chapter": "Anatomy-and-Physiology",
+          "sourceFile": "Part-02-Original-Candidates-Q011-Q020.json",
+          "sourceBlob": "17b757ff2a7405741b5802d1509170e1575cb45d",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+          "optionAndRationaleOrder": [
+            3,
+            0,
+            1,
+            2
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 137,
+          "candidate": "NM11-090",
+          "difficulty": "D",
+          "chapter": "Hepatobiliary-and-Pancreatic-System",
+          "sourceFile": "Part-09-Original-Candidates-Q081-Q090.json",
+          "sourceBlob": "b8ffb83a3cf1d64016f0c37ffc1aafd679add435",
+          "source": "https://www.nice.org.uk/guidance/ng50/resources/cirrhosis-in-over-16s-assessment-and-management-pdf-1837506577093",
+          "optionAndRationaleOrder": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 138,
+          "candidate": "NM11-048",
+          "difficulty": "M",
+          "chapter": "Perioperative-Nursing",
+          "sourceFile": "Part-05-Original-Candidates-Q041-Q050.json",
+          "sourceBlob": "8d2f8420de7aa2fd8cd90a9085455b9aea77d349",
+          "source": "https://www.nice.org.uk/guidance/ng180/resources/perioperative-care-in-adults-pdf-66142014963397#page=13",
+          "optionAndRationaleOrder": [
+            3,
+            0,
+            2,
+            1
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 139,
+          "candidate": "NM11-085",
+          "difficulty": "E",
+          "chapter": "Professional-Ethics-Law-and-Informatics",
+          "sourceFile": "Part-09-Original-Candidates-Q081-Q090.json",
+          "sourceBlob": "b8ffb83a3cf1d64016f0c37ffc1aafd679add435",
+          "source": "https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229",
+          "optionAndRationaleOrder": [
+            3,
+            0,
+            1,
+            2
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 140,
+          "candidate": "NM11-045",
+          "difficulty": "M",
+          "chapter": "Neurological-System",
+          "sourceFile": "Part-05-Original-Candidates-Q041-Q050.json",
+          "sourceBlob": "8d2f8420de7aa2fd8cd90a9085455b9aea77d349",
+          "source": "https://www.nice.org.uk/guidance/ng236/chapter/Recommendations",
+          "optionAndRationaleOrder": [
+            3,
+            2,
+            1,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 141,
+          "candidate": "NM11-143",
+          "difficulty": "M",
+          "chapter": "Infection-Control-and-Microbiology",
+          "sourceFile": "Part-15-Original-Candidates-Q141-Q150.json",
+          "sourceBlob": "88dd63de24cd6886fe51afd78552c10a067d2d70",
+          "source": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+          "optionAndRationaleOrder": [
+            3,
+            1,
+            2,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 142,
+          "candidate": "NM11-112",
+          "difficulty": "E",
+          "chapter": "Renal-and-Urinary-System",
+          "sourceFile": "Part-12-Original-Candidates-Q111-Q120.json",
+          "sourceBlob": "430616e3b6b9eb7378280e36c5e838fa77c14d98",
+          "source": "https://www.nice.org.uk/guidance/ng203/resources/chronic-kidney-disease-assessment-and-management-pdf-66143713055173",
+          "optionAndRationaleOrder": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 143,
+          "candidate": "NM11-146",
+          "difficulty": "M",
+          "chapter": "Nursing-Foundations",
+          "sourceFile": "Part-15-Original-Candidates-Q141-Q150.json",
+          "sourceBlob": "88dd63de24cd6886fe51afd78552c10a067d2d70",
+          "source": "https://www.nice.org.uk/guidance/cg174/resources/intravenous-fluid-therapy-in-adults-in-hospital-pdf-35109752233669",
+          "optionAndRationaleOrder": [
+            3,
+            0,
+            1,
+            2
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 144,
+          "candidate": "NM11-059",
+          "difficulty": "M",
+          "chapter": "Nursing-Management-and-Education",
+          "sourceFile": "Part-06-Original-Candidates-Q051-Q060.json",
+          "sourceBlob": "9c66bcaa2cae81551784d832b414e44ab9993831",
+          "source": "https://www.nice.org.uk/guidance/sg1/resources/safe-staffing-for-nursing-in-adult-inpatient-wards-in-acute-hospitals-pdf-61918998469#page=22",
+          "optionAndRationaleOrder": [
+            3,
+            0,
+            2,
+            1
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 145,
+          "candidate": "NM11-110",
+          "difficulty": "D",
+          "chapter": "Obstetric-and-Midwifery-Nursing",
+          "sourceFile": "Part-11-Original-Candidates-Q101-Q110.json",
+          "sourceBlob": "06da68de18ba183630a003cec214d3213fdc26db",
+          "source": "https://www.nice.org.uk/guidance/ng235/resources/intrapartum-care-pdf-%2066143897812933",
+          "optionAndRationaleOrder": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 146,
+          "candidate": "NM11-151",
+          "difficulty": "E",
+          "chapter": "Musculoskeletal-System",
+          "sourceFile": "Part-16-Original-Candidates-Q151-Q160.json",
+          "sourceBlob": "9cad5760dc776026e76cd7b8283e309184663532",
+          "source": "https://www.nice.org.uk/guidance/ng226/resources/visual-summary-on-the-management-of-osteoarthritis-pdf-11251842157",
+          "optionAndRationaleOrder": [
+            3,
+            1,
+            2,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 147,
+          "candidate": "NM11-005",
+          "difficulty": "M",
+          "chapter": "Pharmacology",
+          "sourceFile": "Part-01-Original-Candidates-Q001-Q010.json",
+          "sourceBlob": "24a86b9ca05bb835b98f47a666e06736bf902ee3",
+          "source": "https://www.nice.org.uk/guidance/ng5/evidence/full-guideline-pdf-6775454#page=33",
+          "optionAndRationaleOrder": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 148,
+          "candidate": "NM11-114",
+          "difficulty": "E",
+          "chapter": "Child-Health-Nursing",
+          "sourceFile": "Part-12-Original-Candidates-Q111-Q120.json",
+          "sourceBlob": "430616e3b6b9eb7378280e36c5e838fa77c14d98",
+          "source": "https://www.nice.org.uk/guidance/cg151/resources/neutropenic-sepsis-prevention-and-management-in-people-with-cancer-pdf-35109626262469",
+          "optionAndRationaleOrder": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 149,
+          "candidate": "NM11-003",
+          "difficulty": "E",
+          "chapter": "Anatomy-and-Physiology",
+          "sourceFile": "Part-01-Original-Candidates-Q001-Q010.json",
+          "sourceBlob": "24a86b9ca05bb835b98f47a666e06736bf902ee3",
+          "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+          "optionAndRationaleOrder": [
+            1,
+            2,
+            3,
+            0
+          ],
+          "answerKey": "D",
+          "visualVariantAlternative": {
+            "path": "Q003-Visual-Variant.json",
+            "blob": "e84696f7ddbbe56a0bb607fecf68cce792f973da",
+            "candidateAsset": "Assets/ibq-mains011-003.svg",
+            "note": "One objective only. Default text candidate or independently approved visual alternative, never both. The alternative also has its correct option first; apply same permutation if independently accepted."
+          }
+        },
+        {
+          "position": 150,
+          "candidate": "NM11-051",
+          "difficulty": "D",
+          "chapter": "Emergency-and-Critical-Care-Nursing",
+          "sourceFile": "Part-06-Original-Candidates-Q051-Q060.json",
+          "sourceBlob": "9c66bcaa2cae81551784d832b414e44ab9993831",
+          "source": "https://www.nice.org.uk/guidance/ng253/resources/suspected-sepsis-in-people-aged-16-or-over-recognition-assessment-and-early-management-pdf-66144015386053#page=49",
+          "optionAndRationaleOrder": [
+            3,
+            1,
+            0,
+            2
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 151,
+          "candidate": "NM11-078",
+          "difficulty": "D",
+          "chapter": "Oncology-and-Palliative-Care",
+          "sourceFile": "Part-08-Original-Candidates-Q071-Q080.json",
+          "sourceBlob": "2eba669c65fd6fdb00f700161b78fc3c6a251461",
+          "source": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer",
+          "optionAndRationaleOrder": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 152,
+          "candidate": "NM11-159",
+          "difficulty": "M",
+          "chapter": "Gynecological-and-Reproductive-Nursing",
+          "sourceFile": "Part-16-Original-Candidates-Q151-Q160.json",
+          "sourceBlob": "9cad5760dc776026e76cd7b8283e309184663532",
+          "source": "https://www.nice.org.uk/guidance/ng88/resources/heavy-menstrual-bleeding-assessment-and-management-pdf-1837701412549",
+          "optionAndRationaleOrder": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "answerKey": "B"
+        },
+        {
+          "position": 153,
+          "candidate": "NM11-086",
+          "difficulty": "M",
+          "chapter": "Pharmacology",
+          "sourceFile": "Part-09-Original-Candidates-Q081-Q090.json",
+          "sourceBlob": "b8ffb83a3cf1d64016f0c37ffc1aafd679add435",
+          "source": "https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229",
+          "optionAndRationaleOrder": [
+            2,
+            1,
+            0,
+            3
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 154,
+          "candidate": "NM11-104",
+          "difficulty": "E",
+          "chapter": "Geriatric-Nursing",
+          "sourceFile": "Part-11-Original-Candidates-Q101-Q110.json",
+          "sourceBlob": "06da68de18ba183630a003cec214d3213fdc26db",
+          "source": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations",
+          "optionAndRationaleOrder": [
+            3,
+            1,
+            0,
+            2
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 155,
+          "candidate": "NM11-042",
+          "difficulty": "E",
+          "chapter": "Emergency-and-Critical-Care-Nursing",
+          "sourceFile": "Part-05-Original-Candidates-Q041-Q050.json",
+          "sourceBlob": "8d2f8420de7aa2fd8cd90a9085455b9aea77d349",
+          "source": "https://www.nice.org.uk/guidance/ng41/chapter/Recommendations",
+          "optionAndRationaleOrder": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "answerKey": "A"
+        },
+        {
+          "position": 156,
+          "candidate": "NM11-019",
+          "difficulty": "M",
+          "chapter": "Endocrine-System",
+          "sourceFile": "Part-02-Original-Candidates-Q011-Q020.json",
+          "sourceBlob": "17b757ff2a7405741b5802d1509170e1575cb45d",
+          "source": "https://www.nice.org.uk/guidance/NG28/chapter/reviewing-medicines",
+          "optionAndRationaleOrder": [
+            3,
+            1,
+            0,
+            2
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 157,
+          "candidate": "NM11-034",
+          "difficulty": "E",
+          "chapter": "Hematology-and-Blood-Disorders",
+          "sourceFile": "Part-04-Original-Candidates-Q031-Q040.json",
+          "sourceBlob": "25d34b51d42e5aa26bcdcf8822c71c24cca4b648",
+          "source": "https://cdn.who.int/media/docs/default-source/infection-prevention-and-control/injection-safety/job-aids/2card_donation_web.pdf#page=1",
+          "optionAndRationaleOrder": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "answerKey": "D"
+        },
+        {
+          "position": 158,
+          "candidate": "NM11-065",
+          "difficulty": "M",
+          "chapter": "Communicable-and-Tropical-Diseases",
+          "sourceFile": "Part-07-Original-Candidates-Q061-Q070.json",
+          "sourceBlob": "20f9cd98730ce5ba7c6fa22c1531b7f13e8da938",
+          "source": "https://tbksp.who.int/sites/default/files/2025-06/3332%20HANDBOOK%20Module%204%20210525%20ACCESSIBLE%20ELECTRONIC.pdf#page=57",
+          "optionAndRationaleOrder": [
+            3,
+            1,
+            0,
+            2
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 159,
+          "candidate": "NM11-148",
+          "difficulty": "D",
+          "chapter": "Immunology-Allergy-and-Rheumatology",
+          "sourceFile": "Part-15-Original-Candidates-Q141-Q150.json",
+          "sourceBlob": "88dd63de24cd6886fe51afd78552c10a067d2d70",
+          "source": "https://www.nice.org.uk/guidance/ng100/resources/rheumatoid-arthritis-in-adults-management-pdf-66141531233989",
+          "optionAndRationaleOrder": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "answerKey": "C"
+        },
+        {
+          "position": 160,
+          "candidate": "NM11-057",
+          "difficulty": "M",
+          "chapter": "Neonatal-Nursing",
+          "sourceFile": "Part-06-Original-Candidates-Q051-Q060.json",
+          "sourceBlob": "9c66bcaa2cae81551784d832b414e44ab9993831",
+          "source": "https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf#page=80",
+          "optionAndRationaleOrder": [
+            3,
+            2,
+            1,
+            0
+          ],
+          "answerKey": "D"
+        }
+      ]
+    }
+  ]
+}
