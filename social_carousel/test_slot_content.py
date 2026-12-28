@@ -27,8 +27,8 @@ class SlotContentTests(unittest.TestCase):
             with self.assertRaises(ValueError): validate_svg(svg+bad+b'</svg>')
     def test_verified_sources_and_exhaustion(self):
         pool=load_verified(ROOT)
-        self.assertEqual(len(pool),21)
-        self.assertEqual(full_posts(pool),6)
+        self.assertEqual(len(pool),37)
+        self.assertEqual(full_posts(pool),11)
         for q in pool:
             e=verified_evidence(q)
             self.assertTrue(e["official_paper"].startswith("https://"))
@@ -38,7 +38,7 @@ class SlotContentTests(unittest.TestCase):
             self.assertNotIn("NORCET",q.exam)
         state=fresh_state()
         with patch("publisher.render",return_value=[1,2]),patch("publisher.theme.question",return_value=5),patch("publisher.theme.promo",return_value=6):
-            for i in range(6):
+            for i in range(11):
                 selected,slides,cap,meta,evidence=prepare_slot([],state,22,date(2026,12,28),root=ROOT)
                 self.assertEqual(len(slides),6)
                 self.assertEqual(Counter(q.difficulty for q in selected),{"Easy":2,"Medium":1})

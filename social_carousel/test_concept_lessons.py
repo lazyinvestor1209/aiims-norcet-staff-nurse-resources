@@ -6,12 +6,13 @@ from concept_lessons import LESSONS, choose_lesson, remaining_lessons, render_le
 
 class TestConceptLessons(unittest.TestCase):
     def test_unique_reviewed_pool_and_five_content_cards(self):
-        self.assertGreaterEqual(len(LESSONS),10)
+        self.assertGreaterEqual(len(LESSONS),20)
+        self.assertEqual(LESSONS[0]["id"],"concept-heart-flow-v1")
         self.assertEqual(len({x["id"] for x in LESSONS}),len(LESSONS))
         for lesson in LESSONS:
             source=urlparse(lesson["source"])
             self.assertEqual(source.scheme,"https")
-            self.assertIn(source.hostname,("www.nhlbi.nih.gov","www.niddk.nih.gov","www.ahrq.gov","www.cdc.gov","cdn.who.int"))
+            self.assertIn(source.hostname,("www.nhlbi.nih.gov","www.niddk.nih.gov","www.ahrq.gov","www.cdc.gov","cdn.who.int","www.who.int","www.fda.gov","www.nice.org.uk","ipc.gov.in","www.nhs.uk","www.accessdata.fda.gov"))
             self.assertEqual(len(lesson["cards"]),5)
             for title,nodes,explanation,tip in lesson["cards"]:
                 self.assertTrue(all((title,explanation,tip)))
