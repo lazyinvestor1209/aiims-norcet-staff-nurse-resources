@@ -14,9 +14,6 @@ on:
     - cron: '30 8 * * *'
     - cron: '30 12 * * *'
     - cron: '30 16 * * *'
-    # One-time recovery test for 2026-12-28 10:55 IST; same 10:00 ledger slot.
-    # Publisher date guard rejects recurrence in future years.
-    - cron: '25 5 28 12 *'
   issue_comment:
     types: [created]
   workflow_dispatch:

@@ -35,19 +35,10 @@ class TestPublisher(unittest.TestCase):
             self.assertEqual(slot_for(t,cron),(f"2026-12-28-{h:02d}",h))
         with self.assertRaises(ValueError): slot_for(dt.datetime(2026,12,28,8,0,tzinfo=TZ),"30 0 * * *")
         with self.assertRaises(ValueError): slot_for(dt.datetime(2026,12,28,6,0,tzinfo=TZ),"unknown")
-    def test_recovery_cron_shares_logical_slot_and_expires(self):
-        recovery="25 5 28 12 *"
-        now=dt.datetime(2026,12,28,10,55,tzinfo=TZ)
+    def test_only_regular_crons(self):
         self.assertEqual(SLOTS,[6,10,14,18,22])
-        self.assertEqual(slot_for(now,recovery),slot_for(now,"30 4 * * *"))
-        self.assertEqual(slot_for(now,recovery),("2026-12-28-10",10))
-        for early_or_late in (
-            dt.datetime(2026,12,28,10,54,tzinfo=TZ),
-            dt.datetime(2026,12,28,11,31,tzinfo=TZ),
-            dt.datetime(2026,12,29,10,55,tzinfo=TZ),
-            dt.datetime(2027,12,28,10,55,tzinfo=TZ),
-        ):
-            with self.assertRaises(ValueError): slot_for(early_or_late,recovery)
+        with self.assertRaises(ValueError):
+            slot_for(dt.datetime(2026,12,28,10,55,tzinfo=TZ),"25 5 28 12 *")
     def test_fingerprints(self):
         self.assertEqual(fingerprint("Question 1?"),fingerprint("QUESTION 1"))
         self.assertEqual(len(fresh_state()["used_stems"]),2)

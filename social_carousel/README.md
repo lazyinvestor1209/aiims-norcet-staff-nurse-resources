@@ -22,8 +22,13 @@ GitHub's schedule is best-effort, not a precise real-time guarantee. The script
 skips a slot if execution starts over 90 minutes late. Reruns are blocked.
 The initial owner-approved integration ran a verified bootstrap test. Workflow
 edits now run preview only; explicit manual dispatch remains available for
-account verification. The temporary Dec 28 2026 10:55 IST scheduled recovery
-maps to the existing 10:00 slot, so it cannot publish a second carousel.
+account verification. The verified owner-only backup uses the locked issue
+#800 after a missed nominal slot. Only a newly created owner command
+`recover YYYY-MM-DD HH` for today's IST date, one of 06/10/14/18/22, and a
+slot within 90 minutes can reach publication. The command expires after ten
+minutes; `probe YYYY-MM-DD HH` validates without credentials or publication.
+The backup uses exactly the same existing nominal-slot ledger, pause and
+account gates, and concurrency group; it cannot publish a second carousel.
 The test replaces the nearest
 slot that day. Subsequent scheduled posts are gated on a durable, verified
 test permalink and are paused if `IG_PUBLISH_ENABLED` is set to `false`.

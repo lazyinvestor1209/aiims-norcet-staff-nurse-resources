@@ -1,4 +1,4 @@
-"""One-time owner-only recovery event. No secrets, no network, no shell."""
+"""Scheduled owner-only recovery event. No secrets, no network, no shell."""
 import datetime as dt
 import json
 import os
@@ -9,7 +9,7 @@ from zoneinfo import ZoneInfo
 REPOSITORY = "lazyinvestor1209/aiims-norcet-staff-nurse-resources"
 OWNER_ID = 360935507
 ISSUE = 800
-DAY = dt.date(2026, 12, 28)
+HOURS = (6, 10, 14, 18, 22)
 TZ = ZoneInfo("Asia/Kolkata")
 
 def validate(payload, now, environ):
@@ -35,8 +35,17 @@ def validate(payload, now, environ):
             or type(comment.get("id")) is not int or comment["id"] <= 0):
         raise ValueError("Recovery event authorization rejected.")
     body = comment.get("body")
-    if not isinstance(body, str) or not re.fullmatch(r"(probe|recover) 2026-12-28 10", body):
+    match = re.fullmatch(r"(probe|recover) ([0-9]{4}-[0-9]{2}-[0-9]{2}) (06|10|14|18|22)", body) if isinstance(body, str) else None
+    if match is None:
         raise ValueError("Recovery command rejected.")
+    mode, date_text, hour_text = match.groups()
+    try:
+        day = dt.date.fromisoformat(date_text)
+        hour = int(hour_text)
+    except ValueError:
+        raise ValueError("Recovery date rejected.") from None
+    if hour not in HOURS:
+        raise ValueError("Recovery hour rejected.")
     created = comment.get("created_at")
     if not isinstance(created, str) or comment.get("updated_at") != created:
         raise ValueError("Recovery comment must be newly created and unchanged.")
@@ -46,10 +55,10 @@ def validate(payload, now, environ):
     except (TypeError, ValueError):
         raise ValueError("Recovery comment timestamp rejected.") from None
     local = now.astimezone(TZ)
-    start = dt.datetime.combine(DAY, dt.time(10), tzinfo=TZ)
-    if local.date() != DAY or not 0 <= (local-start).total_seconds() <= 90*60 or not 0 <= elapsed <= 10*60:
+    start = dt.datetime.combine(day, dt.time(hour), tzinfo=TZ)
+    if local.date() != day or not 0 <= (local-start).total_seconds() <= 90*60 or not 0 <= elapsed <= 10*60:
         raise ValueError("Recovery event outside authorized time window.")
-    return body.split(" ", 1)[0]
+    return mode, hour
 
 def event_mode(now, environ=None):
     env = os.environ if environ is None else environ
@@ -57,7 +66,7 @@ def event_mode(now, environ=None):
         return validate(json.load(fh), now, env)
 
 if __name__ == "__main__":
-    mode = event_mode(dt.datetime.now(TZ))
+    mode, _hour = event_mode(dt.datetime.now(TZ))
     # Only fixed enum output, never the event body or secret.
     with Path(os.environ["GITHUB_OUTPUT"]).open("a", encoding="utf-8") as fh:
         fh.write("mode=" + mode + "\n")

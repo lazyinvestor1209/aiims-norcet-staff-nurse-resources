@@ -14,9 +14,18 @@ class TestRecoveryEvent(unittest.TestCase):
           "comment":{"id":42,"user":owner.copy(),"author_association":"OWNER","body":"probe 2026-12-28 10",
                      "created_at":"2026-12-28T05:39:00Z","updated_at":"2026-12-28T05:39:00Z"}}
     def test_probe_and_recover(self):
-        self.assertEqual(validate(self.payload,self.now,self.env),"probe")
+        self.assertEqual(validate(self.payload,self.now,self.env),("probe",10))
         self.payload["comment"]["body"]="recover 2026-12-28 10"
-        self.assertEqual(validate(self.payload,self.now,self.env),"recover")
+        self.assertEqual(validate(self.payload,self.now,self.env),("recover",10))
+    def test_all_slots_on_future_calendar_date(self):
+        for hour in (6,10,14,18,22):
+            with self.subTest(hour=hour):
+                now=dt.datetime(2027,1,1,hour,10,tzinfo=TZ)
+                candidate=copy.deepcopy(self.payload)
+                candidate["comment"]["body"]=f"recover 2027-01-01 {hour:02d}"
+                stamp=(now-dt.timedelta(minutes=1)).astimezone(dt.timezone.utc).isoformat()
+                candidate["comment"]["created_at"]=candidate["comment"]["updated_at"]=stamp
+                self.assertEqual(validate(candidate,now,self.env),("recover",hour))
     def test_reject_malformed_and_untrusted_events(self):
         for path,key,value in [
             ((),"action","edited"), (("repository",),"full_name","untrusted/repo"),
@@ -24,7 +33,8 @@ class TestRecoveryEvent(unittest.TestCase):
             (("issue",),"number",72), (("issue",),"locked",False), (("issue",),"state","closed"),
             (("issue",),"pull_request",{}), (("sender",),"id",1), (("comment","user"),"id",1),
             (("sender",),"login","other"), (("comment",),"author_association","COLLABORATOR"),
-            (("comment",),"body","recover 2026-12-28 10; echo unsafe"), (("comment",),"body","recover 2026-12-28 14"),
+            (("comment",),"body","recover 2026-12-28 10; echo unsafe"), (("comment",),"body","recover 2026-12-28 14"), (("comment",),"body","recover 2026-12-28 11"),
+            (("comment",),"body","recover 2026-12-29 10"), (("comment",),"body","recover 2026-02-30 10"),
             (("comment",),"body","recover 2026-12-28 10\n"),
             (("comment",),"updated_at","2026-12-28T05:40:00Z"), (("comment",),"id",0),
         ]:
