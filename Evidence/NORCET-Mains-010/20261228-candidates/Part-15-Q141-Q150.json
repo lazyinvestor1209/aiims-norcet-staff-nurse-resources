@@ -1,0 +1,205 @@
+{
+  "status": "Non-scoring candidate checkpoint. Preliminary active, held and standalone screen; final board and independent calibration required.",
+  "candidates": [
+    {
+      "id": "NM10-141",
+      "d": "D",
+      "chapter": "Community-Health-Nursing",
+      "topic": "Population-based screening coverage calculation",
+      "stem": "A primary-care team has 2,400 eligible adults on its NCD screening register. During the previous year, 1,800 of them were screened at least once. Three hundred screened adults were referred for further assessment. What is the screening coverage percentage?",
+      "opts": [
+        "75%",
+        "12.5%",
+        "16.7%",
+        "85.7%"
+      ],
+      "rationales": [
+        "Screening coverage is the number of eligible adults screened divided by all eligible adults, multiplied by 100. Here 1,800 ÷ 2,400 × 100 = 75%.",
+        "This is 300 ÷ 2,400, which measures the referred group as a proportion of the population rather than coverage.",
+        "This calculation uses referrals divided by those screened, a different indicator.",
+        "This could result from using an incorrect denominator. Coverage includes all eligible adults, not just patients who attended."
+      ],
+      "src": "https://nhm.gov.in/New-Update-2025-26/Whats-new/NCD-Medical-Officers.pdf#page=61"
+    },
+    {
+      "id": "NM10-142",
+      "d": "M",
+      "chapter": "Oncology-and-Palliative-Care",
+      "topic": "Oral cancer biopsy diagnostic linkage",
+      "stem": "A patient with a positive oral visual examination has been referred to hospital, and the specialist collects a biopsy of a suspicious lesion. Under the Indian NP-NCD medical officer training module, what diagnostic linkage should the care team ensure for the specimen?",
+      "opts": [
+        "Nearest medical college or NABL-certified laboratory under the Free Diagnostics initiative.",
+        "Store indefinitely at the screening centre awaiting the next campaign.",
+        "Send to a pharmacy for confirmation.",
+        "Return the specimen to the patient without a laboratory request."
+      ],
+      "rationales": [
+        "The module specifies sending biopsy specimens to the nearest medical college or accredited laboratory for confirmation. The team must also follow correct labeling, fixation and transport procedures.",
+        "Delay risks deterioration and postponed diagnosis.",
+        "A pharmacy does not perform the required histopathology.",
+        "A biopsy needs appropriate specimen handling and a linked laboratory request."
+      ],
+      "src": "https://nhm.gov.in/New-Update-2025-26/Whats-new/NCD-Medical-Officers.pdf#page=82"
+    },
+    {
+      "id": "NM10-143",
+      "d": "M",
+      "chapter": "Community-Health-Nursing",
+      "topic": "Stable NCD care returned to primary level",
+      "stem": "A patient with a noncommunicable disease was referred to a higher facility for diagnosis and treatment optimization. The specialist confirms that the condition is stable and provides a follow-up plan. Which service pathway is described in NP-NCD?",
+      "opts": [
+        "Return the patient to primary care for ongoing follow-up under the plan.",
+        "Keep every stable patient under tertiary care indefinitely.",
+        "Discharge the patient from all follow-up services.",
+        "Require a new population-screening referral before every treatment visit."
+      ],
+      "rationales": [
+        "The programme links higher-level diagnosis and complication management to continuing primary care for stable cases. This supports access and long-term follow-up.",
+        "Tertiary follow-up remains appropriate when clinically needed but is not necessary for every stable case.",
+        "Chronic disease usually requires ongoing management, not discharge from all care.",
+        "A confirmed patient needs planned follow-up rather than repeated screening before treatment."
+      ],
+      "src": "https://nhm.gov.in/New-Update-2025-26/Whats-new/NCD-Medical-Officers.pdf#page=61"
+    },
+    {
+      "id": "NM10-144",
+      "d": "M",
+      "chapter": "Geriatric-Nursing",
+      "topic": "Intergenerational links for healthy ageing",
+      "stem": "A health and wellness centre plans activities where local younger volunteers can assist older people to participate in community life. Under IPHS guidance, which role can the ASHA and multipurpose worker help carry out?",
+      "opts": [
+        "Identify suitable youth volunteers and promote intergenerational bonding.",
+        "Replace trained clinical staff with volunteers for medication administration.",
+        "Assign every older patient to the same volunteer without preference review.",
+        "Limit the activities to older people already receiving hospital care."
+      ],
+      "rationales": [
+        "The service guidance promotes activities involving older people and youth volunteers. Community workers help identify volunteers to support social participation.",
+        "Volunteers do not replace trained workers for regulated clinical duties.",
+        "Individual wishes, safety and suitable matching should be respected.",
+        "Community involvement is intended for eligible older residents, not only hospital patients."
+      ],
+      "src": "https://www.nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2022/04-SHC_HWC_UHWC_IPHS_Guidelines-2022.pdf#page=71"
+    },
+    {
+      "id": "NM10-145",
+      "d": "E",
+      "chapter": "Geriatric-Nursing",
+      "topic": "Psychosocial support for informal caregivers",
+      "stem": "A family member is caring for a dependent older adult and describes exhaustion and isolation. Apart from the older patient's clinical needs, what supportive service is emphasized in India's IPHS geriatric care package?",
+      "opts": [
+        "Ongoing psychosocial support for informal caregivers.",
+        "Clinical follow-up only for the older adult.",
+        "Advise the caregiver to manage without community support.",
+        "Restrict caregiver support to the day of initial admission."
+      ],
+      "rationales": [
+        "Informal caregivers often need sustained emotional and practical support. The geriatric package includes continuous psychosocial support for them.",
+        "The patient's needs are central, but caregiver wellbeing affects sustainable home care.",
+        "Community and health services can help reduce caregiver burden and connect families to support.",
+        "Caregiver needs may continue well after admission and discharge."
+      ],
+      "src": "https://www.nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2022/04-SHC_HWC_UHWC_IPHS_Guidelines-2022.pdf#page=71"
+    },
+    {
+      "id": "NM10-146",
+      "d": "M",
+      "chapter": "Community-Health-Nursing",
+      "topic": "Private NCD patient accessing public drug supply",
+      "stem": "A patient with hypertension is receiving care from a private practitioner but reports difficulty paying for medication. Under the cited Indian NCD operational guidance, what option may the public primary-care service discuss?",
+      "opts": [
+        "Access to suitable public-sector medicines after appropriate clinical confirmation.",
+        "Require the patient to stop treatment until switching to public care.",
+        "Refuse all medicine access because a private practitioner started treatment.",
+        "Repeat every previous diagnostic investigation irrespective of clinical need."
+      ],
+      "rationales": [
+        "The programme allows patients already under private treatment to be offered public-system medicines after suitable confirmation. Coordination prevents inappropriate interruption or duplication.",
+        "Unnecessary treatment interruption may cause harm.",
+        "Prior private care does not automatically exclude a patient from the stated option.",
+        "Clinical confirmation should be appropriate; repeating every test without indication is unnecessary."
+      ],
+      "src": "https://nhm.gov.in/images/pdf/NHM/NHM-Guidelines/Operational_Guidelines_NCDs.pdf#page=35"
+    },
+    {
+      "id": "NM10-147",
+      "d": "E",
+      "chapter": "Nutrition-and-Dietetics",
+      "topic": "AMB fortified foods in public programmes",
+      "stem": "A nurse educator is describing Anaemia Mukt Bharat measures beyond iron tablets and deworming. Which food-based system intervention is included?",
+      "opts": [
+        "Provision of iron and folic acid fortified foods in government-funded health programmes.",
+        "Remove iron-containing foods from public meals.",
+        "Replace dietary diversification with sugary drinks.",
+        "Limit food fortification to private hospitals."
+      ],
+      "rationales": [
+        "Iron and folic acid fortification of foods in government-funded programmes is one of the strategy's measures, alongside supplementation, diet education and testing.",
+        "Removal of iron-rich foods would work against anemia prevention.",
+        "Dietary diversity is complementary to fortification; sugary drinks are not an anemia control measure.",
+        "The stated provision applies to government-funded programmes."
+      ],
+      "src": "https://www.nhm.gov.in/index1.php?lang=1&level=3&lid=797&sublinkid=1448"
+    },
+    {
+      "id": "NM10-148",
+      "d": "D",
+      "chapter": "Community-Health-Nursing",
+      "topic": "Adolescent early family cardiovascular event risk",
+      "stem": "At an adolescent-friendly health visit, a 16-year-old's individual clinical assessment is normal. The father died suddenly from a cardiac cause at age 42. Which interpretation is supported by the RKSK medical officer training guide?",
+      "opts": [
+        "This is an early family cardiovascular event and should inform risk assessment.",
+        "The history is irrelevant until the adolescent turns 30.",
+        "It confirms that the adolescent already has coronary artery disease.",
+        "It is significant only when a grandparent died after age 70."
+      ],
+      "rationales": [
+        "The cited RKSK guide flags early cardiac death under age 45 in parents or grandparents as relevant family history. It supports targeted risk assessment, rather than establishing a diagnosis.",
+        "Adolescent risk assessment includes relevant family history and behaviors before routine adult screening age.",
+        "A family history alone cannot establish coronary disease in the adolescent.",
+        "The guide specifically identifies premature cardiac death, not only late-life events."
+      ],
+      "src": "https://www.nhm.gov.in/images/pdf/programmes/RKSK/Medical_Officer_Training_Manual/Facilitator%27s_Guide_Medical_Officer.pdf#page=184"
+    },
+    {
+      "id": "NM10-149",
+      "d": "M",
+      "chapter": "Community-Health-Nursing",
+      "topic": "Adolescent sedentary behavior risk assessment",
+      "stem": "A 15-year-old tells the nurse they spend several hours seated using screens after school on most days. Other clinical risk factors are being assessed. What interpretation fits the RKSK risk-assessment teaching guide?",
+      "opts": [
+        "Prolonged sedentary behavior is a modifiable NCD risk factor to discuss.",
+        "It is relevant only after diabetes has been diagnosed.",
+        "It proves the adolescent has hypertension.",
+        "It removes the need to consider diet and physical activity."
+      ],
+      "rationales": [
+        "The guide includes sedentary behavior above two hours daily on most days among risk factors for NCDs. The nurse can discuss balanced activity and individualized healthy routines.",
+        "Risk assessment is preventive and is relevant before a diagnosis.",
+        "Sedentary behavior alone does not establish blood pressure status.",
+        "Diet and activity remain important parts of the overall risk assessment."
+      ],
+      "src": "https://www.nhm.gov.in/images/pdf/programmes/RKSK/Medical_Officer_Training_Manual/Facilitator%27s_Guide_Medical_Officer.pdf#page=184"
+    },
+    {
+      "id": "NM10-150",
+      "d": "E",
+      "chapter": "Geriatric-Nursing",
+      "topic": "Link mobility-impaired elderly to assistive devices",
+      "stem": "During a home visit, an older person has reduced mobility and needs assessment for a walking aid that is unavailable at the local health and wellness centre. What action is expected within the IPHS geriatric service pathway?",
+      "opts": [
+        "Arrange linkage to a higher centre for a suitable assessed assistive device.",
+        "Advise permanent bed rest because the item is not stocked locally.",
+        "Ask the person to use any borrowed aid without fitting assessment.",
+        "Close the case because mobility equipment is outside the service pathway."
+      ],
+      "rationales": [
+        "The HWC can arrange suitable supportive devices through higher centres. Proper assessment, fitting and training help promote safe mobility.",
+        "Unnecessary bed rest increases deconditioning and dependence.",
+        "An ill-fitting device may cause falls or injury.",
+        "The service package includes linkage to assistive devices rather than abandoning the need."
+      ],
+      "src": "https://www.nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2022/04-SHC_HWC_UHWC_IPHS_Guidelines-2022.pdf#page=71"
+    }
+  ]
+}
