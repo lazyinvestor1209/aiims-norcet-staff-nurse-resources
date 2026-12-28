@@ -20,7 +20,7 @@ assert len(held_paths)==len(publication_holds["entries"])
 for row in publication_holds["entries"]:
     source=files.pop(row["path"])
     raw=source.read_bytes()
-    assert hashlib.sha1(f"blob {len(raw)}\\0".encode()+raw).hexdigest()==row["blob"], "Publication hold source changed: "+row["path"]
+    assert hashlib.sha1(f"blob {len(raw)}\0".encode()+raw).hexdigest()==row["blob"], "Publication hold source changed: "+row["path"]
 directories=collections.defaultdict(dict)
 assets=[]
 # Publish exact-digest active and archived master papers only. Archived source
@@ -74,7 +74,7 @@ def local_target(raw,doc):
 # Sanitize the learner-facing projection only; keep the canonical original README unchanged.
 respiratory=source_cache/"Chapters/Respiratory-System/README.md"
 text=respiratory.read_text(encoding="utf-8")
-text,count=re.subn(r"(?ms)^## External Practice Tests\\n.*?(?=^## Day 4)", "## External practice resources\\n\\nSome external material is temporarily unavailable while source and answer review is completed. Existing local study history is retained.\\n\\n",text,count=1)
+text,count=re.subn(r"(?ms)^## External Practice Tests\n.*?(?=^## Day 4)", "## External practice resources\n\nSome external material is temporarily unavailable while source and answer review is completed. Existing local study history is retained.\n\n",text,count=1)
 assert count==1, "Respiratory public hold notice source changed"
 respiratory.write_text(text,encoding="utf-8")
 # Remove links to exact held resources or their now-empty folder, including old Markdown cross-links.
@@ -86,7 +86,7 @@ for public_md in source_cache.rglob("*.md"):
         try: dest=local_target(match.group(2),name)
         except ValueError: return match.group(0)
         return "External resource unavailable" if dest and dest.rstrip("/") in held_routes else match.group(0)
-    projected=re.sub(r"(?<!!)\\[([^\\]\\n]*)\\]\\(\\s*(<[^>\\n]+>|[^\\s)\\n]+)\\)",remove_held_link,original)
+    projected=re.sub(r"(?<!!)\[([^\]\n]*)\]\(\s*(<[^>\n]+>|[^\s)\n]+)\)",remove_held_link,original)
     if projected!=original: public_md.write_text(projected,encoding="utf-8")
 for held in held_paths:
     assert not (source_cache/held).exists(), "Held source escaped publication"

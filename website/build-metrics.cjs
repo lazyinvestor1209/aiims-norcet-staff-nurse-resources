@@ -126,7 +126,7 @@ for(const ent of fs.readdirSync(chapterRoot,{withFileTypes:true})){
   if(heldPaths.has(rel)){
    assert(!successorBankPath(rel)&&!Object.values(historicalBankVersions).includes(rel),'Approved bank version cannot be held: '+rel);
    const hold=heldPaths.get(rel),raw=fs.readFileSync(f),md=raw.toString('utf8'),items=parseBank(md).items;
-   assert.equal(createHash('sha1').update('blob '+raw.length+'\\0').update(raw).digest('hex'),hold.blob,'Held source changed: '+rel);
+   assert.equal(createHash('sha1').update('blob '+raw.length+'\0').update(raw).digest('hex'),hold.blob,'Held source changed: '+rel);
    assert.equal(countSlots(md),hold.slots,'Held slots changed: '+rel);assert.equal(items.length,hold.scoreable,'Held scoreable count changed: '+rel);
    for(const item of items){const stem=normalizeMissionStem(item.stem);if(stem)heldStems.add(stem)}
    continue;
