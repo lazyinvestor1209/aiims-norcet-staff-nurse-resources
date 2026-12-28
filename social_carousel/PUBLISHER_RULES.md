@@ -166,3 +166,7 @@ content-only change. Report any failed gate and never bypass safeguards.
 
 
 All future lesson and question explanations use short beginner-friendly plain (layman) English sentences; explain unavoidable medical jargon, never use Hinglish, and retain clinical accuracy and source evidence. This applies equally to Reel text/captions and carousel cards/captions.
+
+
+### Optional source-bound Gemini generation
+Follow the Gemini section in [SKILL.md](SKILL.md). Only the 07 and 20 original MCQ Reels use AI-drafted wording when enabled. Preserve source binding, exact answer choices, original shared reservation and both stem hashes; no AI-generated clinical facts or PYQ claims. The six-slot schedule, exact approved carousel/Reel templates, verified bootstrap and live authorization remain unchanged. The separate manual workflow runs only a read-only Gemini preview.

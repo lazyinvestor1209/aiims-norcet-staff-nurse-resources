@@ -89,10 +89,18 @@ def verify_daily_assets(folder,seconds=27):
         raise RuntimeError("Daily Reel failed exact duration/codec checks.") from None
     return {name:sha256((folder/name).read_bytes()).hexdigest() for name in FILES}
 
-def verify_daily_preview(root,folder,ledger,bank,expected_id=None,allow_pair_slot=None):
+def verify_daily_preview(root,folder,ledger,bank,expected_id=None,allow_pair_slot=None,draft=None):
     eligible={q.id:q for q in eligible_facts(root,ledger,bank,allow_pair_slot)}
     e=json.loads((folder/"evidence.json").read_text(encoding="utf-8"))
-    q=eligible.get(e.get("id"))
+    anchor=eligible.get(e.get("id"))
+    q=anchor
+    if draft is not None:
+        from gemini_mcq import bound_to_source
+        if anchor is None or not bound_to_source(anchor,draft) or e.get("source_stem_hash")!=anchor.stem_hash:
+            raise RuntimeError("Daily Reel AI evidence/source binding failed.")
+        q=draft
+    elif e.get("source_stem_hash") is not None:
+        raise RuntimeError("Unexpected AI draft evidence.")
     if (q is None or (expected_id is not None and q.id!=expected_id)
             or e.get("stem")!=q.stem or e.get("stem_hash")!=q.stem_hash
             or e.get("source")!=REL.as_posix() or e.get("source_blob")!=source_blob(root)
@@ -188,7 +196,47 @@ def verify_concept_preview(folder,ledger,lesson,inventory):
         raise RuntimeError("Concept Reel caption lacks reviewed source/brand.")
     return caption,verify_daily_assets(folder,seconds=50),e
 
-def prepare_reel(root,folder,ledger,bank,day,hour):
+def gemini_draft(anchor,ledger,bank,required=False):
+    """Conservatively draft one eligible practice question; never change its key.
+    On invalid output, unavailable API, duplicate or overflow, retain the exact
+    reviewed source question. No state writes or publication happen here.
+    """
+    if not required and os.environ.get("IG_GEMINI_ENABLED")!="true":
+        return None,{"origin":"verified-bank","reason":"disabled"}
+    from gemini_mcq import Gemini,Rejected,generate_batch,bound_to_source
+    from daily_reel_preview import question_frame,answer_frame,design,QUESTION_SECONDS
+    from difflib import SequenceMatcher
+    history=historical_stems(ledger,bank)
+    history.update(normalized_stem(row["stem"]) for row in RESERVED_PYQ)
+    history.update(normalized_stem(v["paired_stem_text"]) for v in ledger["slots"].values()
+                   if v.get("paired_stem_text") and v.get("paired_question_id")!=anchor.id)
+    hashes=set(ledger["used_stems"])
+    def duplicate(stem):
+        from question_bank import fingerprint
+        norm=normalized_stem(stem)
+        return fingerprint(stem) in hashes or any(near_duplicate(norm,old) for old in history)
+    def previous(_q,stem):
+        norm=normalized_stem(stem)
+        return sorted(history,key=lambda old:(-SequenceMatcher(None,norm,old,autojunk=False).ratio(),old))[:16]
+    try:
+        drafts,model,reviewer=generate_batch(Gemini(os.environ.get("GEMINI_API_KEY","")),
+                                           [anchor],previous,duplicate)
+        draft=drafts[0]
+        if not bound_to_source(anchor,draft): raise Rejected("source binding failed")
+        base=design.background()
+        question_frame(base,draft,QUESTION_SECONDS)
+        answer_frame(base,draft)
+    except (Rejected,ValueError,AssertionError,RuntimeError) as exc:
+        # Never print response text or keys. No live write or retry.
+        reason=str(exc) if isinstance(exc,Rejected) else "draft does not fit approved layout"
+        print("GEMINI_FALLBACK: "+reason,flush=True)
+        if required: raise RuntimeError("Gemini read-only verification failed: "+reason) from None
+        return None,{"origin":"verified-bank","reason":reason}
+    print("GEMINI_REVIEWED: "+model+" reviewed by "+reviewer,flush=True)
+    return draft,{"origin":"gemini-reviewed","draft_model":model,"review_model":reviewer,
+                  "source_stem_hash":anchor.stem_hash}
+
+def prepare_reel(root,folder,ledger,bank,day,hour,*,gemini=False,require_gemini=False):
     if hour==22:
         from concept_reel_preview import select_concept_reel,render_concept_reel,REEL_LESSONS
         lesson=select_concept_reel(root,ledger,day)
@@ -209,13 +257,15 @@ def prepare_reel(root,folder,ledger,bank,day,hour):
     if allowed.get(selected.id)!=selected:
         if not allowed: print("DAILY_REEL_RESERVE_LOW: 0 eligible reviewed facts; no publication.",flush=True)
         raise RuntimeError("Selected Reel question is unreviewed, used, or held for another morning.")
-    render_daily_reel(folder,root=root,ledger=ledger,day=day,question=selected)
-    q,caption,hashes,remaining=verify_daily_preview(root,folder,ledger,bank,expected_id=selected.id,allow_pair_slot=parent_key)
+    draft,origin=gemini_draft(selected,ledger,bank,required=require_gemini) if gemini else (None,{"origin":"verified-bank","reason":"preview"})
+    render_daily_reel(folder,root=root,ledger=ledger,day=day,question=selected,draft=draft)
+    q,caption,hashes,remaining=verify_daily_preview(root,folder,ledger,bank,expected_id=selected.id,allow_pair_slot=parent_key,draft=draft)
     metadata={"content_mode":"paired_mcq_reel" if hour==7 else "daily_reel",
               "questions":[q.id],"stems":[q.stem_hash],"eligible_reel_candidates_remaining":remaining,
               "evidence":[{"path":q.path,"source_blob":source_blob(root),"source_locator":q.id,
                            "links":list(q.evidence),"difficulty":q.difficulty,"answer_reveal_seconds":15,
                            "duration_seconds":27}]}
+    metadata["question_generation"]=origin
     if parent_key:
         metadata.update(parent_slot=parent_key,paired_concept_id=parent["concept_id"])
     if remaining<7: print(f"DAILY_REEL_RESERVE_LOW: {remaining} unused reviewed candidate facts after selection; replenish.",flush=True)
@@ -239,7 +289,7 @@ def publish_daily(root):
         bank=load_bank(root)
         with tempfile.TemporaryDirectory() as td:
             folder=Path(td)
-            questions,caption,hashes,metadata=prepare_reel(root,folder,state.data,bank,trigger.day,trigger.hour)
+            questions,caption,hashes,metadata=prepare_reel(root,folder,state.data,bank,trigger.day,trigger.hour,gemini=True)
             if require_trigger()!=trigger or paused():raise RuntimeError("Daily Reel authorization changed before reservation.")
             check_checkout(root)
             meta=connected_meta();user=meta.verify();meta.verify_quota(user)
@@ -248,7 +298,13 @@ def publish_daily(root):
                    "owner_comment_id":trigger.comment_id,"github_run_id":trigger.run_id,
                    "caption":caption,"asset_sha256":hashes,"permalink_verified":False}
             state.data["slots"][trigger.slot]=entry
-            if questions: remember_questions(state.data,questions,bank)
+            if questions:
+                remember_questions(state.data,questions,bank)
+                if metadata.get("question_generation",{}).get("origin")=="gemini-reviewed":
+                    anchor=next(q for q in bank if q.id==questions[0].id)
+                    if anchor.stem_hash not in state.data["used_stems"]:
+                        state.data["used_stems"].append(anchor.stem_hash)
+                    state.data["used_stem_texts"]=sorted(set(state.data["used_stem_texts"])|{normalized_stem(anchor.stem)})
             state.save("Reserve fresh daily Reel "+trigger.slot)
             reservation_saved=True
             hosted=TemporaryDailyReelMedia(root,folder,trigger.slot)
@@ -281,8 +337,18 @@ def publish_daily(root):
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument("--preview-all",type=Path)
+    ap.add_argument("--verify-gemini",type=Path,help="Read-only live API + reviewed Reel preview; never publish")
     ap.add_argument("--date",type=dt.date.fromisoformat,default=None)
     opts=ap.parse_args()
+    if opts.verify_gemini:
+        if opts.preview_all or opts.date is not None:
+            raise RuntimeError("Gemini verification must run alone.")
+        from publisher import fresh_state
+        day=dt.datetime.now(TZ).date()
+        bank=load_bank(ROOT)
+        prepare_reel(ROOT,opts.verify_gemini,fresh_state(),bank,day,20,gemini=True,require_gemini=True)
+        print("GEMINI_VERIFIED: reviewed source-bound draft and original template, no publishing or state mutation.")
+        return
     if opts.preview_all:
         from publisher import fresh_state,prepare_slot
         day=opts.date or dt.datetime.now(TZ).date()

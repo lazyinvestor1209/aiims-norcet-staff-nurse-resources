@@ -145,3 +145,7 @@ Official setup references:
 
 
 All future lesson and question explanations use short beginner-friendly plain (layman) English sentences; explain unavoidable medical jargon, never use Hinglish, and retain clinical accuracy and source evidence. This applies equally to Reel text/captions and carousel cards/captions.
+
+
+### Gemini rollout (read-only acceptance first)
+The daily Reel workflow may draft original MCQ wording for the 07/20 slots with the optional repository secret `GEMINI_API_KEY` and variable `IG_GEMINI_ENABLED=true`. Use an unbilled free-tier Gemini project. Run the daily Reel workflow manually on main for a no-post preview; confirm its `GEMINI_VERIFIED` log and preview artifact, then enable the variable. The manual job has no Instagram credential or state-write permission. Gemini failures fall back to the same reviewed candidate; AI never creates new answer keys or changes paired source identity. The current three concept-carousel formats and three Reel schedule remain intact.
