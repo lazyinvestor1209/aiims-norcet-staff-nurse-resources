@@ -1,0 +1,248 @@
+{
+  "status": "non-scoring candidate-only. Q017 expressly held duplicate, not eligible. All other items still require complete active/held/peer and clinical review.",
+  "claim": 8134250113,
+  "base": "59d5562a5bbf87397775a720bcdaf79728cac90d",
+  "questions": [
+    {
+      "id": "CH-M06-20261228-013",
+      "difficulty": "Medium",
+      "objective": "atypical febrile seizure ECG for mimic",
+      "key": "A",
+      "stem": "A four-year-old with fever has an atypical brief collapse, with pallor and a history that makes the clinician suspect an event mimicking a seizure. Alongside the prescribed clinical investigations, which test helps assess a possible cardiac mimic?",
+      "options": [
+        "Electrocardiogram",
+        "Abdominal ultrasound",
+        "Routine stool microscopy",
+        "Skull radiography"
+      ],
+      "rationales": [
+        "An ECG records the electrical activity of the heart and can help identify rhythm-related causes of transient collapse that resemble a seizure. The pediatric team still evaluates the fever and neurological features.",
+        "Ultrasound of the abdomen may be relevant to abdominal illness but does not assess cardiac electrical rhythm.",
+        "Stool microscopy can investigate certain intestinal infections but cannot assess cardiac rhythm disturbances.",
+        "A skull radiograph does not evaluate cardiac conduction or rhythm and is not a routine investigation for a seizure mimic."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Febrile_seizure/"
+    },
+    {
+      "id": "CH-M06-20261228-014",
+      "difficulty": "Easy",
+      "objective": "febrile seizure persistent altered mental status more than one hour",
+      "key": "B",
+      "stem": "A child had a seizure during a febrile illness. The seizure has stopped, but more than one hour later the child remains unusually drowsy and difficult to engage. Which nursing response is appropriate?",
+      "options": [
+        "Continue routine discharge teaching because visible movements have stopped",
+        "Escalate urgently for ongoing altered mental status and possible serious illness",
+        "Wait until the next fever medicine dose before reassessing awareness",
+        "Document recovery on the basis of a lower temperature"
+      ],
+      "rationales": [
+        "The end of visible seizure activity does not show normal recovery of consciousness. Persistent alteration requires further assessment.",
+        "The RCH guideline treats persistent altered mental status beyond one hour as a red flag that may require transfer or higher-level care. Assess airway, breathing, circulation and neurological state and escalate immediately.",
+        "Waiting for another fever medicine dose may delay evaluation of serious infection or a neurological complication.",
+        "A temperature fall cannot establish neurological recovery or rule out serious illness."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Febrile_seizure/"
+    },
+    {
+      "id": "CH-M06-20261228-015",
+      "difficulty": "Difficult",
+      "objective": "nitrous oxide sedation can affect CSF opening pressure",
+      "key": "C",
+      "stem": "An older child is scheduled for lumbar puncture with cerebrospinal fluid opening-pressure measurement. The clinical team is considering nitrous oxide for procedural comfort. Which consideration should the nurse communicate to the proceduralist?",
+      "options": [
+        "Nitrous oxide eliminates the effect of the child's position on the reading",
+        "The pressure reading can be interpreted without noting sedation",
+        "Nitrous oxide may influence the measured opening pressure, so sedation and measurement conditions need to be considered",
+        "Sedation makes opening-pressure measurement unnecessary"
+      ],
+      "rationales": [
+        "Body position and other procedural conditions may influence the measured pressure even when comfort measures are used.",
+        "Knowing the sedation used helps the clinician interpret a pressure value and related measurement limitations.",
+        "RCH guidance notes that nitrous oxide may affect cerebrospinal fluid opening pressure when manometry is needed. The qualified team should consider this while choosing analgesia and interpreting the result.",
+        "Sedation provides comfort but does not replace the diagnostic measurement when it has been clinically indicated."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Lumbar_Puncture_Guideline/"
+    },
+    {
+      "id": "CH-M06-20261228-016",
+      "difficulty": "Medium",
+      "objective": "adolescent LP pencil point needle post procedure headache",
+      "key": "D",
+      "stem": "An adolescent is preparing for a nonurgent diagnostic lumbar puncture. The proceduralist reviews equipment to reduce the chance of post-procedure headache. Which spinal needle choice is reasonable to consider according to the RCH pediatric guidance?",
+      "options": [
+        "A larger cutting needle to increase the size of the dural opening",
+        "A needle without a stylet to simplify insertion",
+        "A needle chosen solely by the shortest available shaft length",
+        "A suitable fine pencil-point spinal needle selected by the proceduralist"
+      ],
+      "rationales": [
+        "A larger opening in the dura can increase cerebrospinal fluid leakage and is not selected simply to prevent headache.",
+        "Needles without stylets are associated with rare complications and should not be chosen merely for convenience.",
+        "Appropriate length is important for safe access, but it does not determine all headache-related characteristics.",
+        "RCH advises considering a fine pencil-point needle in older children and adolescents to reduce post-lumbar-puncture headache. Needle length, type and procedure are selected by qualified clinicians."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Lumbar_Puncture_Guideline/"
+    },
+    {
+      "id": "CH-M06-20261228-017",
+      "difficulty": "Easy",
+      "objective": "IgA vasculitis follow-up BP and urinalysis without renal features",
+      "key": "A",
+      "stem": "A child with IgA vasculitis (Henoch–Schönlein purpura) is ready for follow-up care. The urine result and blood pressure are currently normal. What should the nurse emphasize to the family?",
+      "options": [
+        "Attend planned blood pressure and urine checks even when the child feels well",
+        "Return only if the skin rash becomes painful",
+        "Stop follow-up once the joint pain resolves",
+        "Use home temperature records instead of kidney monitoring"
+      ],
+      "rationales": [
+        "Kidney involvement can develop after the initial illness and may produce no obvious symptoms. Blood pressure and urine monitoring are important even when initial results are normal.",
+        "A rash is one feature of IgA vasculitis, but kidney involvement may occur without painful skin changes.",
+        "Improvement of joint pain does not establish that kidney involvement will not develop later.",
+        "Temperature records can help assess fever but do not detect proteinuria, haematuria or hypertension."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/HenochSchonlein_purpura/",
+      "hold": "Known keyed-held equivalent identified in archived Child Mock01 Part01, routine urinalysis/BP follow-up in IgA vasculitis. Exclude from final selection and replace objective."
+    },
+    {
+      "id": "CH-M06-20261228-018",
+      "difficulty": "Medium",
+      "objective": "IgA vasculitis NSAID caution GI bleed or renal impairment",
+      "key": "B",
+      "stem": "A child with IgA vasculitis develops joint pain, visible blood in the stool and concern about reduced kidney function. A suggested pain-management plan includes ibuprofen. Which nursing action is most appropriate?",
+      "options": [
+        "Administer the medicine on the understanding that all vasculitic joint pain requires an NSAID",
+        "Clarify the proposed NSAID with the clinician because gastrointestinal bleeding and renal impairment are important contraindication concerns",
+        "Give the medicine with food as this removes both concerns",
+        "Replace the clinician's order with a different NSAID without review"
+      ],
+      "rationales": [
+        "NSAIDs may help selected children with joint pain, but the described bleeding and renal concerns make routine administration unsuitable without review.",
+        "RCH guidance identifies gastrointestinal bleeding and renal impairment as contraindications to NSAID use in IgA vasculitis. Escalate to the clinical team for evaluation and an appropriate pain plan.",
+        "Food may reduce stomach discomfort in some situations but cannot eliminate the risk of bleeding or impaired kidney function.",
+        "Changing to another NSAID without clinician review may preserve the same safety concerns."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/HenochSchonlein_purpura/"
+    },
+    {
+      "id": "CH-M06-20261228-019",
+      "difficulty": "Difficult",
+      "objective": "IgA vasculitis steroid symptom relief not long-term renal prevention",
+      "key": "C",
+      "stem": "A child with IgA vasculitis and moderate-to-severe joint and abdominal pain has received a specialist-prescribed short course of glucocorticoid treatment. The parents ask whether the child can now skip kidney follow-up if the pain resolves. What is the appropriate explanation?",
+      "options": [
+        "Pain improvement means the treatment has prevented future kidney disease",
+        "The follow-up is needed only if steroid treatment fails to relieve abdominal pain",
+        "Steroids may shorten painful symptoms but have not been shown to prevent long-term renal complications, so follow-up remains needed",
+        "A normal blood pressure after the first dose establishes that no renal complication will occur"
+      ],
+      "rationales": [
+        "Symptom relief does not establish protection against delayed kidney complications.",
+        "Even successful pain control does not remove the need for planned renal surveillance.",
+        "RCH guidance notes that steroids may reduce the duration of moderate or severe abdominal and joint symptoms but do not reduce long-term renal complication rates. Follow scheduled blood pressure and urine checks.",
+        "A normal early blood pressure is reassuring at that time but cannot rule out later renal involvement."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/HenochSchonlein_purpura/"
+    },
+    {
+      "id": "CH-M06-20261228-020",
+      "difficulty": "Medium",
+      "objective": "enteric-coated pediatric iron ingestion repeat level 6–8h",
+      "key": "D",
+      "stem": "A toddler with significant suspected enteric-coated iron tablet ingestion has been referred to emergency care. Initial and four-hour blood iron concentrations are being reviewed. Which additional expectation is important because absorption may be delayed?",
+      "options": [
+        "A single normal early concentration is sufficient to stop assessment",
+        "Repeat only a urine iron level when the child is ready for discharge",
+        "Assume that enteric coating prevents systemic poisoning",
+        "The toxicology team may request another serum iron measurement at six to eight hours"
+      ],
+      "rationales": [
+        "Early concentrations can be misleading when tablets release iron slowly, so medical clearance needs an appropriate monitoring plan.",
+        "Urine iron testing does not replace the indicated serial serum measurement in this poisoning assessment.",
+        "Enteric or slow-release coatings may delay absorption rather than eliminate systemic toxicity.",
+        "The RCH iron poisoning guideline recommends repeat serum iron at six to eight hours for slow-release or enteric-coated preparations because absorption can be delayed and erratic. Further management depends on the toxicologist and clinical status."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Iron_Poisoning/"
+    },
+    {
+      "id": "CH-M06-20261228-021",
+      "difficulty": "Easy",
+      "objective": "liquid iron ingestion asymptomatic imaging not indicated",
+      "key": "A",
+      "stem": "A child referred for assessment of a suspected ingestion of liquid iron medicine is currently asymptomatic. The caregiver confirms it was liquid rather than tablets. Which statement about abdominal radiography is supported by the RCH guideline?",
+      "options": [
+        "An abdominal X-ray is not indicated solely to look for ingested liquid iron",
+        "An abdominal X-ray quantifies the ingested liquid dose",
+        "The absence of tablets on X-ray establishes that the child is medically safe",
+        "Radiography replaces the need to assess the ingested amount"
+      ],
+      "rationales": [
+        "Liquid iron does not produce the tablet findings that abdominal radiography is used to assess. The clinician still evaluates the dose, symptoms and need for serum testing or observation.",
+        "Abdominal imaging cannot quantify the amount of liquid iron swallowed.",
+        "Not finding tablets says nothing about toxicity from liquid iron.",
+        "Dose and clinical assessment remain essential. Imaging is not a substitute for poisoning risk evaluation."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Iron_Poisoning/"
+    },
+    {
+      "id": "CH-M06-20261228-022",
+      "difficulty": "Easy",
+      "objective": "acute pediatric limp escalating analgesia need reassessment",
+      "key": "B",
+      "stem": "A child is being monitored for an acute limp. The pain is becoming more severe and the child now needs stronger pain relief than during the earlier assessment. What should the nurse do?",
+      "options": [
+        "Administer more analgesia without considering whether the condition has changed",
+        "Promptly reassess the child and notify the clinical team about the escalating pain",
+        "Record the additional dose and defer reassessment until the planned follow-up",
+        "Encourage the child to walk independently to establish whether the condition resolves"
+      ],
+      "rationales": [
+        "Pain relief may be appropriate, but increasing need for analgesia can indicate an evolving illness and requires review.",
+        "The RCH guideline specifically states that escalating analgesic requirements should prompt reassessment in a limping child. Assess new symptoms and weight-bearing ability, and escalate if serious disease is suspected.",
+        "Delay in reassessment can miss a changing clinical presentation.",
+        "Forcing a child to bear weight despite increasing pain may be unsafe and does not replace clinical examination."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/The_limping_or_non-weight_bearing_child/"
+    },
+    {
+      "id": "CH-M06-20261228-023",
+      "difficulty": "Medium",
+      "objective": "radial neck fracture later followup radiocapitellar alignment and range of motion",
+      "key": "C",
+      "stem": "A child attended follow-up several weeks after a radial neck fracture. The family asks what the clinical team wants to check before completing fracture follow-up. Which combination is particularly relevant?",
+      "options": [
+        "Wrist circumference and finger length",
+        "Grip strength alone without assessing elbow movement",
+        "Recovery of elbow and forearm movement with appropriate imaging of radiocapitellar alignment",
+        "Shoulder posture and foot alignment"
+      ],
+      "rationales": [
+        "These measurements do not establish recovery of the elbow and proximal forearm affected by the fracture.",
+        "Grip strength can provide useful information but cannot replace assessment of elbow and forearm motion.",
+        "Later reviews of radial neck fractures assess restoration of movement and alignment of the joint between the radial head and capitellum. Pain or deteriorating motion requires evaluation.",
+        "Shoulder and foot observations do not address alignment and function at the radial neck injury."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/fractures/Radial_neck_fractures_Outpatient_fracture_clinics/"
+    },
+    {
+      "id": "CH-M06-20261228-024",
+      "difficulty": "Easy",
+      "objective": "confirmed distal radius buckle fracture intact cortices no routine followup",
+      "key": "D",
+      "stem": "An eight-year-old has a distal radius buckle injury. A clinician confirms both cortices remain intact on the anteroposterior and lateral X-rays, with no additional injury. The child is treated according to the RCH buckle-injury pathway. What discharge advice is appropriate?",
+      "options": [
+        "Arrange routine weekly radiographs until the splint is removed",
+        "Treat every confirmed buckle fracture as a displaced fracture needing scheduled reduction",
+        "Keep the splint indefinitely until repeat imaging demonstrates complete healing",
+        "Provide the agreed splint and written care advice, with no routine follow-up imaging if the diagnosis is secure"
+      ],
+      "rationales": [
+        "Routine follow-up radiographs are not needed for a confirmed uncomplicated buckle injury under this pathway.",
+        "A buckle injury is typically stable when the diagnosis is secure and both cortices are intact. Displaced or complete fractures require a different plan.",
+        "An agreed period of splint support is used. The guideline does not require indefinite immobilization or routine repeat imaging.",
+        "RCH advises approximately three weeks of support using a removable splint or suitable backslab, parent education and no routine follow-up X-ray for a confirmed uncomplicated buckle injury. Seek review for concerning symptoms."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/fractures/Distal_radius_and_or_ulna_metaphyseal_fractures_Emergency_Department_setting/"
+    }
+  ]
+}
