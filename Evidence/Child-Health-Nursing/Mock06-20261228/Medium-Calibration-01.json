@@ -1,0 +1,848 @@
+[
+  {
+    "id": "CH-M06-20261228-005",
+    "status": "replacement candidate, previous objective retained only as held duplicate evidence",
+    "difficulty": "Medium",
+    "objective": "AOM topical analgesia intact tympanic membrane only",
+    "key": "A",
+    "stem": "A child with acute middle-ear infection has severe ear pain. Shortly before the clinician reviews a proposed topical local analgesic, new ear discharge appears. What should the nurse do before giving that preparation?",
+    "options": [
+      "Confirm the tympanic membrane is intact before using the prescribed drops",
+      "Administer the drops because drainage improves their access to the painful area",
+      "Use the drops regardless of whether the tympanic membrane is perforated",
+      "Assume the absence of antibiotic ingredients makes the drops safe in any ear"
+    ],
+    "rationales": [
+      "New discharge may indicate perforation of the tympanic membrane. RCH describes particular topical analgesics for short-term use on an intact membrane, so reassess before administering.",
+      "Discharge does not establish that a preparation is safe to place in the ear. The condition of the membrane matters.",
+      "Ear products have different indications and restrictions. A preparation intended for an intact membrane may not be suitable after perforation.",
+      "The fact that a preparation relieves pain does not remove restrictions associated with its use in a perforated ear."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/acute_otitis_media/",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-008",
+    "difficulty": "Medium",
+    "objective": "bronchiolitis relevant neuromuscular comorbidity chest physiotherapy assessment",
+    "key": "D",
+    "stem": "An infant with bronchiolitis also has spinal muscular atrophy and difficulty clearing airway secretions. A clinician does not recommend routine chest physiotherapy for uncomplicated bronchiolitis. What additional step is appropriate in this infant?",
+    "options": [
+      "Avoid a physiotherapy assessment because chest physiotherapy is not routine for bronchiolitis",
+      "Begin chest percussion using the same regimen as in children without comorbidities",
+      "Wait until all respiratory symptoms resolve before reviewing secretion clearance",
+      "Consider specialist physiotherapy assessment for impaired secretion clearance"
+    ],
+    "rationales": [
+      "Routine physiotherapy is not recommended for uncomplicated bronchiolitis, but relevant conditions can change the need for assessment.",
+      "Unassessed physical techniques may be unsuitable. A specialist should determine the safest plan.",
+      "Secretion clearance difficulties can affect the infant during the current illness, so assessment should not be postponed automatically.",
+      "NICE specifically allows chest physiotherapy assessment in children with relevant comorbidities such as spinal muscular atrophy or severe tracheomalacia because their ability to clear secretions may differ."
+    ],
+    "source": "https://www.nice.org.uk/guidance/ng9/chapter/Recommendations",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-009",
+    "status": "replacement candidate, previous objective retained only as held duplicate evidence",
+    "difficulty": "Medium",
+    "objective": "reactive cervical nodes may persist weeks months despite clinical recovery",
+    "key": "A",
+    "stem": "A school-age child had an uncomplicated upper respiratory infection four weeks ago. The child is now well, but small mobile cervical nodes remain during examination. There are no concerning systemic signs or progressive enlargement. What explanation and plan are appropriate?",
+    "options": [
+      "Observe with safety-net review; reactive nodes can persist for weeks or months",
+      "Prescribe antibiotics solely because the nodes remain palpable after viral symptoms resolve",
+      "Expect the nodes to be nonpalpable within one day of respiratory symptom improvement",
+      "Request immediate tissue sampling for all persistent small mobile nodes in a well child"
+    ],
+    "rationales": [
+      "Reactive cervical nodes often remain enlarged for weeks or months after a viral infection. In a well child, observation is often appropriate, with safety advice about enlargement, systemic symptoms or deterioration.",
+      "The duration alone does not establish a bacterial infection or a need for antibiotics.",
+      "Lymphoid tissue may remain reactive after the initial infection resolves, so one-day resolution is not expected.",
+      "Invasive investigation is not routinely indicated in an otherwise well child with benign clinical features. Concerning changes need clinical review."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/Cervical_lymphadenopathy/",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-010",
+    "difficulty": "Medium",
+    "objective": "fever amber red reassess after antipyretic irrespective response",
+    "key": "B",
+    "stem": "A four-year-old in hospital had fever and amber features on the NICE traffic-light assessment. After paracetamol, the temperature falls and the child looks slightly more comfortable. What is the appropriate planned reassessment?",
+    "options": [
+      "Reassess only if the child's temperature rises to its previous peak",
+      "Reassess within one to two hours despite the temperature response",
+      "Wait until the next scheduled routine ward assessment regardless of the initial risk features",
+      "Use the temperature reduction alone to downgrade the likelihood of serious infection"
+    ],
+    "rationales": [
+      "Serious illness can occur despite a temperature response. Clinical signs need follow-up.",
+      "NICE recommends reassessment after one to two hours for hospitalized children with amber or red features. A fall or lack of fall in temperature after fever medicine cannot distinguish serious from non-serious illness.",
+      "Routine ward schedules may be too delayed for a child with concerning features. Earlier deterioration requires immediate review.",
+      "Antipyretics reduce discomfort and fever but cannot establish the cause or severity of infection."
+    ],
+    "source": "https://www.nice.org.uk/guidance/ng143/resources/fever-in-under-5s-assessment-and-initial-management-pdf-66141778137541#page=24",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-011",
+    "difficulty": "Medium",
+    "objective": "foreign body ingestion low risk all observation criteria imaging optional",
+    "key": "C",
+    "stem": "A five-year-old swallowed a known small smooth plastic bead, 8 mm wide, that is not toxic, expandable, a magnet or a battery. The child is asymptomatic, can eat and drink, has a normal examination, no gastrointestinal abnormality and has completed a reassuring observation period. What imaging approach is supported by the RCH guideline?",
+    "options": [
+      "Obtain serial radiographs of neck, chest and abdomen following every object ingestion",
+      "Request emergency endoscopy on the basis of the ingestion history alone",
+      "Consider no imaging if all clinical low-risk criteria are confirmed",
+      "Arrange abdominal CT because the swallowed plastic material may not be radiopaque"
+    ],
+    "rationales": [
+      "Routine radiography is not required for all low-risk ingestions. The history, examination and object characteristics determine the need.",
+      "Emergency removal is reserved for particular high-risk objects or clinical circumstances, not every small low-risk object.",
+      "The guideline allows omission of imaging when all listed low-risk criteria are met, including reassuring observation, ability to eat and drink and a known safe object. Provide safety advice and arrange review if symptoms occur.",
+      "CT adds radiation exposure and is not automatically needed because a low-risk bead is radiolucent."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/Foreign_body_ingestion/",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-013",
+    "status": "replacement candidate; prior objective remains only as held duplicate evidence",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "cerebral palsy primary sleep disturbance no positioning system as sole sleep treatment",
+    "stem": "A child with cerebral palsy has persistent difficulty falling asleep. The team has assessed treatable causes and optimized bedtime habits. The caregiver asks whether a special positioning system should be started only to cure the sleep problem. What is the most appropriate response?",
+    "options": [
+      "Arrange specialist sleep review rather than a sleep positioning system alone",
+      "Start a positioning system principally to address the child's ongoing insomnia",
+      "Replace the existing bedtime routine with use of a positioning system",
+      "Withdraw prescribed postural support equipment before reassessing the sleep disturbance"
+    ],
+    "rationales": [
+      "NICE does not recommend sleep positioning systems for the sole purpose of treating a primary sleep disorder. Ongoing symptoms warrant a personalized assessment and management plan.",
+      "The evidence does not support this as standard stand-alone sleep treatment.",
+      "A positioning system cannot substitute for sleep hygiene and assessment of contributing causes.",
+      "Equipment prescribed for other reasons, such as posture or comfort, should be reviewed with the treating team rather than stopped independently."
+    ],
+    "source": "https://www.nice.org.uk/guidance/ng62/chapter/Recommendations",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-016",
+    "difficulty": "Medium",
+    "objective": "adolescent LP pencil point needle post procedure headache",
+    "key": "D",
+    "stem": "An adolescent is preparing for a nonurgent diagnostic lumbar puncture. The proceduralist reviews equipment to reduce the chance of post-procedure headache. Which spinal needle choice is reasonable to consider according to the RCH pediatric guidance?",
+    "options": [
+      "A larger spinal needle with a cutting tip to widen the dural opening",
+      "A needle without a stylet to make the insertion procedure easier",
+      "A spinal needle selected solely for its shortest shaft length",
+      "A fine pencil-point spinal needle selected by the proceduralist"
+    ],
+    "rationales": [
+      "A larger opening in the dura can increase cerebrospinal fluid leakage and is not selected simply to prevent headache.",
+      "Needles without stylets are associated with rare complications and should not be chosen merely for convenience.",
+      "Appropriate length is important for safe access, but it does not determine all headache-related characteristics.",
+      "RCH advises considering a fine pencil-point needle in older children and adolescents to reduce post-lumbar-puncture headache. Needle length, type and procedure are selected by qualified clinicians."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/Lumbar_Puncture_Guideline/",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-018",
+    "status": "replacement candidate; prior objective remains only as held duplicate evidence",
+    "difficulty": "Medium",
+    "key": "B",
+    "objective": "cerebral palsy persistent difficulty using augmentative communication device specialist individual tailoring",
+    "stem": "A child with cerebral palsy continues to have difficulty using an augmentative communication device despite training. The family reports that reaching the screen and understanding its symbols are both challenging. What should the nurse arrange?",
+    "options": [
+      "Continue the same equipment with repeated training before specialist reassessment",
+      "Request individualized specialist communication-device reassessment",
+      "Replace the screen with a larger one before assessing the child's access difficulties",
+      "Rely on verbal communication until the child's hand movements have improved"
+    ],
+    "rationales": [
+      "Repeating the same approach may not address why the device is difficult to use.",
+      "NICE recommends specialist review when difficulties continue with an augmentative or alternative communication system. The team can match access, symbols and other features to the child's abilities.",
+      "A larger screen might help some children but does not resolve every possible barrier. Assessment should guide device selection.",
+      "Speech alone may be inadequate. A child's ability to express needs should not depend on improvement in motor function."
+    ],
+    "source": "https://www.nice.org.uk/guidance/ng62/chapter/Recommendations",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-020",
+    "difficulty": "Medium",
+    "objective": "enteric-coated pediatric iron ingestion repeat level 6–8h",
+    "key": "D",
+    "stem": "A toddler with significant suspected enteric-coated iron tablet ingestion has been referred to emergency care. Initial and four-hour blood iron concentrations are being reviewed. Which additional expectation is important because absorption may be delayed?",
+    "options": [
+      "Use the single normal early iron concentration to conclude toxicology assessment",
+      "Repeat a urine iron measurement at the end of the observation interval",
+      "Assume systemic absorption is prevented by the preparation's enteric coating",
+      "Consider repeat serum iron measurement at six to eight hours"
+    ],
+    "rationales": [
+      "Early concentrations can be misleading when tablets release iron slowly, so medical clearance needs an appropriate monitoring plan.",
+      "Urine iron testing does not replace the indicated serial serum measurement in this poisoning assessment.",
+      "Enteric or slow-release coatings may delay absorption rather than eliminate systemic toxicity.",
+      "The RCH iron poisoning guideline recommends repeat serum iron at six to eight hours for slow-release or enteric-coated preparations because absorption can be delayed and erratic. Further management depends on the toxicologist and clinical status."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/Iron_Poisoning/",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-023",
+    "difficulty": "Medium",
+    "objective": "radial neck fracture later followup radiocapitellar alignment and range of motion",
+    "key": "C",
+    "stem": "A child attended follow-up several weeks after a radial neck fracture. The family asks what the clinical team wants to check before completing fracture follow-up. Which combination is particularly relevant?",
+    "options": [
+      "Measure wrist circumference and finger range of motion during the follow-up assessment",
+      "Assess grip strength without specifically examining elbow or forearm movement",
+      "Assess elbow and forearm movement and radiocapitellar alignment",
+      "Evaluate shoulder posture and alignment of the lower limb during walking"
+    ],
+    "rationales": [
+      "These measurements do not establish recovery of the elbow and proximal forearm affected by the fracture.",
+      "Grip strength can provide useful information but cannot replace assessment of elbow and forearm motion.",
+      "Later reviews of radial neck fractures assess restoration of movement and alignment of the joint between the radial head and capitellum. Pain or deteriorating motion requires evaluation.",
+      "Shoulder and foot observations do not address alignment and function at the radial neck injury."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/fractures/Radial_neck_fractures_Outpatient_fracture_clinics/",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-028",
+    "difficulty": "Medium",
+    "objective": "RBSK young child unpredictable eating and diabetes caregiver monitoring",
+    "key": "D",
+    "stem": "A toddler with type 1 diabetes eats an unpredictable amount at meals. The caregivers worry about giving the prescribed insulin and then being unable to predict the child's intake. What should age-appropriate teaching emphasize?",
+    "options": [
+      "Require the toddler to finish a fixed meal portion under the existing dietary instructions",
+      "Use urine glucose measurements alone to guide management of variable food intake",
+      "Reduce monitoring frequency when the child eats less than originally expected",
+      "Teach frequent glucose checks and an individualized insulin and meal plan"
+    ],
+    "rationales": [
+      "Forcing a toddler to finish meals does not reliably solve unpredictable intake and may increase distress.",
+      "Urine glucose cannot replace current blood glucose monitoring for these decisions.",
+      "Reduced or variable intake is a reason to continue appropriate monitoring rather than stop it.",
+      "RBSK highlights frequent glucose monitoring and insulin adjustment for unpredictable eating in younger children. Caregivers need an individualized plan agreed with the treating team rather than making unprescribed dose changes."
+    ],
+    "source": "https://nhm.gov.in/images/pdf/programmes/RBSK/Guidance-Document-on-Diabetes-Mellitus-in-Children-2026_English.pdf#page=112",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-030",
+    "difficulty": "Medium",
+    "objective": "persistent diarrhea impaired absorption worsened dehydration with ORS",
+    "key": "B",
+    "stem": "A child hospitalized with persistent diarrhea is given supervised oral rehydration solution. Stool volume rises markedly, thirst increases and dehydration signs worsen. The treating team suspects impaired glucose absorption. What should the nurse anticipate?",
+    "options": [
+      "Continue the same oral rehydration plan without reevaluating worsening dehydration",
+      "Reassess urgently and provide intravenous rehydration if indicated",
+      "Withhold oral and intravenous fluids until stool losses have decreased",
+      "Increase glucose concentration in the oral rehydration solution to improve absorption"
+    ],
+    "rationales": [
+      "The observed deterioration suggests that the current rehydration route may be ineffective, so continuing without assessment can worsen fluid loss.",
+      "F-IMNCI describes this uncommon response to ORS in persistent diarrhea due to impaired glucose absorption. These children need intravenous rehydration under a clinical plan, with close reassessment of hydration and ongoing losses.",
+      "Withholding appropriate fluids in worsening dehydration can lead to circulatory compromise.",
+      "Adding concentrated glucose is not the stated treatment for impaired absorption and may worsen osmotic losses."
+    ],
+    "source": "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Participant-Module-2023.pdf#page=134",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-032",
+    "difficulty": "Medium",
+    "objective": "persistent diarrhea no risk f/u 5d if no improvement hospitalize",
+    "key": "D",
+    "stem": "A child with persistent diarrhea has been carefully assessed and has no emergency signs, dehydration, systemic infection, severe acute malnutrition or abdominal distension. The national F-IMNCI pathway permits outpatient dietary treatment. When should the planned follow-up occur?",
+    "options": [
+      "At the next routine immunization visit without an earlier illness review",
+      "After two weeks regardless of whether diarrhea remains unchanged",
+      "After one month if there is no improvement in nutritional status",
+      "At five days; arrange hospital management if no improvement"
+    ],
+    "rationales": [
+      "A routine vaccination appointment may occur too late for review of persistent diarrhea.",
+      "The F-IMNCI follow-up interval is earlier than two weeks to identify lack of improvement.",
+      "Waiting a month may delay needed hospital assessment and nutritional support.",
+      "F-IMNCI specifies dietary management and five-day follow-up for persistent diarrhea without identified risk factors, with hospitalization if there is no improvement. Danger signs or deterioration require earlier urgent review."
+    ],
+    "source": "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Chart-Booklet-2023.pdf#page=36",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-034",
+    "difficulty": "Medium",
+    "objective": "RBSK sick day small sips carbohydrate fluid low glucose",
+    "key": "B",
+    "stem": "A child with type 1 diabetes is unwell with poor appetite and nausea but remains alert and able to drink. The prescribed sick-day plan is being followed and glucose is low. Which supportive fluid advice is consistent with the RBSK guidance while the family follows their hypoglycemia plan and seeks review as indicated?",
+    "options": [
+      "Provide plain water regardless of the child's documented low glucose concentration",
+      "Offer sugar-containing fluids in small sips under the sick-day plan",
+      "Give a large volume at once to reduce the need for repeated assessments",
+      "Avoid carbohydrate-containing drinks until the child can eat a normal meal"
+    ],
+    "rationales": [
+      "Plain water can contribute to hydration but will not supply carbohydrate when glucose is low.",
+      "RBSK recommends sugar-containing liquids when glucose is low, and small frequent sips when vomiting or poor intake makes larger volumes difficult. Follow the individual hypoglycemia plan, monitor closely and obtain urgent help for persistent vomiting, worsening hypoglycemia or inability to drink.",
+      "Large volumes may worsen nausea or vomiting and do not replace glucose monitoring.",
+      "Avoiding carbohydrates despite low glucose may contribute to worsening hypoglycemia."
+    ],
+    "source": "https://nhm.gov.in/images/pdf/programmes/RBSK/Guidance-Document-on-Diabetes-Mellitus-in-Children-2026_English.pdf#page=89",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-039",
+    "difficulty": "Medium",
+    "objective": "elective procedural sedation significant anxiety consider psychological specialist",
+    "key": "C",
+    "stem": "A child with a learning disability is due for a nonurgent scan under sedation. Even after developmentally appropriate explanation and attempts at familiarization, the child remains severely anxious. What additional preparatory support can be considered under NICE?",
+    "options": [
+      "Proceed with the elective imaging plan despite the unresolved severe procedural distress",
+      "Cancel necessary imaging permanently because distress has made preparation difficult",
+      "Consider specialist mental health support before the elective procedure",
+      "Replace procedural sedation assessment with verbal reassurance from the parent"
+    ],
+    "rationales": [
+      "Severe distress may interfere with cooperation and needs consideration in procedural planning.",
+      "Anxiety is a barrier that may be addressed, not necessarily a reason to abandon indicated imaging.",
+      "For elective procedures, NICE advises considering specialist mental health support for children who are severely anxious or have a learning disability, in addition to individualized procedural preparation.",
+      "A parent's understanding and support are useful, but neither replaces the child's clinical assessment and tailored preparation."
+    ],
+    "source": "https://www.nice.org.uk/guidance/cg112/resources/sedation-in-under-19s-using-sedation-for-diagnostic-and-therapeutic-procedures-35109386077381#page=15",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-040",
+    "difficulty": "Medium",
+    "objective": "painless diagnostic imaging avoid routine ketamine or opioids",
+    "key": "D",
+    "stem": "A child is unable to remain still for nonpainful diagnostic imaging despite preparation. The clinician is considering pharmacological sedation. Which principle is recommended by NICE?",
+    "options": [
+      "Use a potent opioid to reduce movement during an otherwise painless imaging procedure",
+      "Use ketamine routinely for every child who requires sedation for painless imaging",
+      "Use combined opioid and ketamine without assessing whether analgesia is required",
+      "Choose appropriate sedation without routine ketamine or opioids"
+    ],
+    "rationales": [
+      "Opioids treat pain and can depress breathing. They should not be selected solely to prevent movement during a painless investigation.",
+      "Ketamine has specific clinical applications, but NICE does not recommend routine use for painless imaging.",
+      "Combination treatment increases potential risks and must be justified by a clinical indication.",
+      "NICE recommends avoiding routine ketamine or opioid sedation for painless imaging. A qualified sedation team may choose another suitable technique when preparation alone is insufficient."
+    ],
+    "source": "https://www.nice.org.uk/guidance/cg112/resources/sedation-in-under-19s-using-sedation-for-diagnostic-and-therapeutic-procedures-35109386077381#page=17",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-044",
+    "difficulty": "Medium",
+    "objective": "pediatric sedation discharge control nausea vomiting pain as well as baseline",
+    "key": "D",
+    "stem": "A child recovering after procedural sedation has returned to baseline consciousness and vital signs are normal. The child is still repeatedly vomiting and has uncontrolled procedure-related pain. Is routine discharge appropriate now?",
+    "options": [
+      "Discharge now because the child's oxygen saturation is within the target range",
+      "Discharge as the child has regained the usual baseline level of consciousness",
+      "Discharge if a responsible parent is available to transport the child immediately",
+      "Control nausea, vomiting and pain before discharge"
+    ],
+    "rationales": [
+      "Normal saturation is reassuring but does not establish that all discharge criteria have been met.",
+      "Baseline consciousness is required, but uncontrolled symptoms remain relevant to safe recovery.",
+      "A caregiver is important for home support, but this does not remove the need to manage symptoms before discharge.",
+      "NICE includes satisfactory vital signs, recovery of consciousness and adequate management of nausea, vomiting and pain in the discharge criteria following pediatric sedation."
+    ],
+    "source": "https://www.nice.org.uk/guidance/cg112/resources/sedation-in-under-19s-using-sedation-for-diagnostic-and-therapeutic-procedures-35109386077381#page=17",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-047",
+    "difficulty": "Medium",
+    "objective": "pediatric chest drain suction not always needed prolonged air leak risk",
+    "key": "C",
+    "stem": "A child with a chest drain has an ongoing air leak and is under specialist review. A colleague assumes every chest drain should automatically be connected to suction. What is the appropriate nursing principle?",
+    "options": [
+      "Connect wall suction routinely after drain insertion without checking the care plan",
+      "Increase suction automatically whenever bubbling is noticed in the drainage chamber",
+      "Check the order; suction can prolong an air leak",
+      "Remove the chest drain when no suction treatment has been prescribed"
+    ],
+    "rationales": [
+      "Some chest drains can work without external suction. The clinical indication and prescribed drainage system determine the setup.",
+      "Bubbling may reflect an air leak, but increasing suction without evaluation is not an appropriate independent adjustment.",
+      "The RCH nursing guideline notes that suction may cause tissue trauma or prolong air leakage in some patients. Verify the prescribed strategy and promptly report concerning clinical changes.",
+      "A drain may remain necessary even without suction. Removal requires clinical assessment and an authorized plan."
+    ],
+    "source": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Chest_drain_management/",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-049",
+    "difficulty": "Medium",
+    "objective": "Kawasaki positive respiratory PCR does not exclude disease",
+    "key": "A",
+    "stem": "A child with persistent fever, bilateral nonpurulent conjunctival redness and mucosal changes is being assessed for Kawasaki disease. A respiratory virus PCR result is positive. Which interpretation should the nurse communicate during handover?",
+    "options": [
+      "Continue evaluation; the positive viral test does not exclude Kawasaki disease",
+      "Use the identified respiratory virus as a reason to discontinue coronary evaluation",
+      "Consider Kawasaki disease only after all respiratory viral tests are negative",
+      "Use viral test positivity as the sole indicator of whether fever is inflammatory"
+    ],
+    "rationales": [
+      "A respiratory virus can be detected in children who also meet clinical criteria for Kawasaki disease. The RCH guideline cautions against excluding Kawasaki disease because of a positive PCR result.",
+      "Coronary assessment is decided by the clinical suspicion of Kawasaki disease, not by the viral result alone.",
+      "A negative viral panel is not a diagnostic requirement for Kawasaki disease.",
+      "Detection of a virus may help evaluate the illness, but it cannot independently determine whether systemic inflammation also has another cause."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/Kawasaki_disease/",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-050",
+    "difficulty": "Medium",
+    "objective": "Kawasaki falsely elevated ESR after IVIG",
+    "key": "B",
+    "stem": "A child with Kawasaki disease has completed intravenous immunoglobulin treatment. The clinical team is reviewing inflammatory markers during follow-up. Which limitation of erythrocyte sedimentation rate (ESR) should the nurse recognize?",
+    "options": [
+      "Use ESR as a substitute for coronary artery imaging after IVIG treatment",
+      "Recognize that IVIG may falsely elevate ESR",
+      "Interpret an elevated post-treatment ESR as sufficient evidence of bacterial sepsis",
+      "Expect ESR to normalize immediately after IVIG regardless of the clinical response"
+    ],
+    "rationales": [
+      "ESR is a nonspecific inflammatory marker and does not measure coronary diameter. Imaging is needed for coronary assessment.",
+      "RCH specifically advises avoiding repeat ESR after IVIG because it may be falsely elevated. The team considers clinical response and other appropriate markers when reviewing treatment.",
+      "An elevated ESR after IVIG does not establish bacterial infection by itself.",
+      "IVIG can alter ESR measurement, so an immediate fall should not be assumed as proof of response."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/Kawasaki_disease/",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-054",
+    "difficulty": "Medium",
+    "objective": "infant reflux reduce formula volume only excessive for weight",
+    "key": "B",
+    "stem": "A formula-fed infant has frequent regurgitation and marked distress. The feeding history has been reviewed and the clinician confirms that the total milk volume is already appropriate for the infant's weight. What should guide the next step?",
+    "options": [
+      "Substantially reduce total daily milk intake before considering other feeding adjustments",
+      "Avoid reducing an already appropriate milk volume; review other steps",
+      "Replace part of the infant's milk intake with water to reduce gastric volume",
+      "Use a lower-calorie replacement drink whenever regurgitation occurs after feeding"
+    ],
+    "rationales": [
+      "Reducing adequate intake may compromise nutrition and hydration. NICE recommends volume reduction only when intake is excessive for weight.",
+      "For distressed formula-fed infants, the NICE stepped approach begins with reviewing feeding and reducing volume only if excessive. If intake is appropriate, consider subsequent measures with the clinician.",
+      "Replacing milk with water can compromise intake and may be unsafe in infants.",
+      "Low-calorie drinks are not a substitute for nutritionally appropriate infant feeding."
+    ],
+    "source": "https://www.nice.org.uk/guidance/ng1/resources/gastrooesophageal-reflux-disease-recognition-diagnosis-and-management-in-children-and-%20young-people-51035086789#page=19",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-056",
+    "difficulty": "Medium",
+    "objective": "breastfed reflux distress persists after assessment consider time-limited alginate",
+    "key": "D",
+    "stem": "A breastfed infant has frequent regurgitation with marked distress. A trained breastfeeding practitioner has completed an assessment and offered appropriate support, but significant distress persists. Which subsequent option may the clinician consider according to NICE?",
+    "options": [
+      "Discontinue breastfeeding solely because reflux symptoms persist despite initial assessment",
+      "Use ongoing medication without a planned follow-up to determine whether symptoms improve",
+      "Begin routine acid suppression without first considering other appropriate approaches",
+      "Consider an alginate trial for one to two weeks with review"
+    ],
+    "rationales": [
+      "Breastfeeding should not be stopped solely because reflux symptoms persist after advice. The infant needs individualized evaluation and support.",
+      "Even a helpful treatment should be reviewed to determine whether it remains necessary.",
+      "Routine acid-suppressing therapy is not the next automatic step described for this scenario.",
+      "NICE advises considering an alginate trial for one to two weeks when marked distress persists after breastfeeding assessment and advice. If successful, review and trial stopping at intervals."
+    ],
+    "source": "https://www.nice.org.uk/guidance/ng1/resources/gastrooesophageal-reflux-disease-recognition-diagnosis-and-management-in-children-and-%20young-people-51035086789#page=19",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-058",
+    "status": "replacement candidate; prior objective remains only as held duplicate evidence",
+    "difficulty": "Medium",
+    "key": "B",
+    "objective": "child eczema flare prompt treatment continue approximately 48h after symptoms subside",
+    "stem": "A parent using a clinician-prescribed flare plan for their child's atopic eczema sees the itching and redness improve. Which advice is consistent with NICE stepped care for flares?",
+    "options": [
+      "Wait for the next routine clinical visit before starting the prescribed flare treatment",
+      "Treat promptly; continue for about 48 hours after symptoms settle",
+      "Stop the entire skin-care regimen when the first visible improvement occurs",
+      "Maintain the same flare-strength treatment indefinitely despite resolution of symptoms"
+    ],
+    "rationales": [
+      "Delaying appropriate treatment can allow a flare to worsen.",
+      "NICE recommends recognizing flares early, treating them promptly, and continuing flare treatment for approximately 48 hours after symptoms subside. The treatment type and strength must follow the individual plan.",
+      "Improvement does not mean the ongoing emollient and maintenance plan should be stopped. The brief flare course should be completed as advised.",
+      "Potent flare treatment should not be continued indefinitely outside the prescribed stepped plan."
+    ],
+    "source": "https://www.nice.org.uk/guidance/cg57/chapter/Recommendations",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-063",
+    "difficulty": "Medium",
+    "objective": "CPP stable treatment suppression clinical monitoring not routine biochemical",
+    "key": "C",
+    "stem": "A child receiving prescribed GnRH agonist treatment for central precocious puberty has stable clinical suppression, appropriate growth trends and no evidence of pubertal progression. What monitoring approach is suggested by the 2026 Endocrine Society?",
+    "options": [
+      "Schedule repeated biochemical stimulation tests routinely despite a stable clinical response",
+      "Discontinue follow-up because treatment has already produced the intended suppression",
+      "Monitor growth, pubertal stage and bone age; test if failure suspected",
+      "Use serum glucose measurements in place of growth and pubertal stage assessments"
+    ],
+    "rationales": [
+      "Routine biochemical testing for all children is not suggested when there are no clinical signs of treatment failure.",
+      "Regular review remains necessary to assess growth and treatment response.",
+      "The 2026 guideline favors clinical monitoring, including growth velocity and pubertal staging and periodic bone-age assessment, rather than routine biochemical tests in children without evidence of inadequate suppression.",
+      "Blood glucose is not the relevant marker for pubertal suppression."
+    ],
+    "source": "https://www.endocrine.org/clinical-practice-guidelines/central-precocious-puberty",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-065",
+    "difficulty": "Medium",
+    "objective": "pediatric central DI pre-dose serum sodium requirement",
+    "key": "A",
+    "stem": "A hospitalized child with central diabetes insipidus is due for prescribed desmopressin. The unit uses the RCH pediatric administration protocol. Which safety check should the nurse confirm with the latest laboratory result before giving the dose?",
+    "options": [
+      "Recent sodium within the prescribed one-to-two-hour window at or above target",
+      "Use the serum potassium value instead of a recent sodium measurement",
+      "Accept a sodium result obtained the previous week if thirst is absent",
+      "Proceed when sodium is low because this improves the safety of treatment"
+    ],
+    "rationales": [
+      "RCH specifies confirming sodium of at least 135 mmol/L, or a higher directed threshold, within one to two hours before administration. The team also assesses urine output and other prescribed criteria.",
+      "Potassium can be important to general health, but the described pre-dose safety criterion concerns current sodium and fluid balance.",
+      "An outdated sodium value may not reflect recent fluid changes. Thirst alone does not establish safe sodium levels.",
+      "Desmopressin reduces water loss and may worsen water retention and hyponatremia. A low sodium result should be reviewed urgently before administering the dose."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/Diabetes_insipidus/",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-066",
+    "status": "replacement candidate; prior objective remains only as held duplicate evidence",
+    "difficulty": "Medium",
+    "key": "B",
+    "objective": "child scalp dog bite uncertain depth/opposing punctures skull fracture risk CT",
+    "stem": "A child presents with a dog bite to the scalp. The wound has opposing puncture marks and the depth cannot be established safely. The child is currently stable. What should the nurse anticipate in the assessment plan?",
+    "options": [
+      "Discharge after externally cleaning the wound without further review of tissue depth",
+      "Seek urgent specialist assessment and CT for possible skull injury",
+      "Receive a superficial microbiology swab as the principal test before exploring wound depth",
+      "Observe until scalp bruising resolves before considering whether imaging is needed"
+    ],
+    "rationales": [
+      "A small external puncture can conceal deeper injury; superficial appearance is not enough to exclude penetration.",
+      "RCH guidance recommends considering CT when there is uncertainty about depth of a scalp bite or opposing puncture marks, to assess underlying skull injury. Initial trauma assessment and specialist wound care remain important.",
+      "A superficial culture cannot show whether the skull has been penetrated.",
+      "Delaying evaluation risks missing a significant underlying injury."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/Animal_and_human_bites/",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-068",
+    "difficulty": "Medium",
+    "objective": "nephrogenic DI avoid ongoing sodium-containing fluids without nephrology",
+    "key": "D",
+    "stem": "A child with nephrogenic diabetes insipidus has been stabilized after emergency treatment. The ward is reviewing the ongoing fluid replacement plan. Which principle is especially important under the RCH guideline?",
+    "options": [
+      "Continue intravenous sodium-containing fluids until urine output returns to its baseline",
+      "Apply a fixed fluid restriction to reduce ongoing losses through the kidneys",
+      "Select replacement fluids using a routine maintenance plan without reviewing sodium content",
+      "Discuss fluid selection urgently with nephrology to avoid worsening hypernatremia"
+    ],
+    "rationales": [
+      "Emergency resuscitation and ongoing replacement are different decisions. Ongoing sodium-containing fluids in nephrogenic DI need specialist guidance.",
+      "Limiting water access in a child with DI can worsen dehydration and hypernatremia.",
+      "Standard fluid schedules may be inappropriate for major ongoing water losses and electrolyte abnormalities.",
+      "RCH emphasizes nephrology consultation for fluid management following emergency resuscitation. Sodium-containing fluids without specialist direction may worsen hypernatremic dehydration. Careful sodium and fluid-balance monitoring is required."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/Diabetes_insipidus/",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-074",
+    "difficulty": "Medium",
+    "objective": "faltering growth infant 6-12mo usual weight interval fortnightly",
+    "key": "B",
+    "stem": "An eight-month-old infant has stable but concerning growth. The clinical team has arranged outpatient feeding support, and there is no current acute illness or weight loss. Under NICE guidance, how frequently should weight generally be measured at most for this age group, unless closer monitoring is indicated?",
+    "options": [
+      "Measure weight daily at home regardless of the agreed clinical follow-up plan",
+      "Usually every two weeks; adjust if concerns change",
+      "Wait for the next three-monthly developmental assessment to measure weight again",
+      "Measure weight every six months despite the existing concern about growth"
+    ],
+    "rationales": [
+      "Daily weights may show minor fluctuations and can create unnecessary anxiety when there is no indication for close monitoring.",
+      "NICE advises weighing children with faltering growth usually no more often than fortnightly at six to twelve months, while taking account of the level of concern. Actual schedules should follow the child's care plan.",
+      "Three months may be too long for monitoring an infant's response to a feeding intervention.",
+      "A six-month interval would not provide timely information about a concerning growth trend during infancy."
+    ],
+    "source": "https://www.nice.org.uk/guidance/ng75/resources/faltering-growth-recognition-and-management-of-faltering-growth-in-children-pdf-1837635907525#page=13",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-076",
+    "difficulty": "Medium",
+    "objective": "unusual weight loss child faltering growth warrants increased concern frequency",
+    "key": "D",
+    "stem": "A two-year-old with faltering growth is being followed monthly. A recent measurement confirms that the child has lost weight since the last review rather than simply gaining more slowly. What change should the nurse consider in the assessment plan?",
+    "options": [
+      "Wait for the scheduled appointment because ongoing weight loss is expected at this age",
+      "Reduce the monitoring frequency because the child has stopped gaining weight",
+      "Review only linear growth without reassessing the documented loss of body weight",
+      "Notify the team and consider earlier reassessment"
+    ],
+    "rationales": [
+      "Actual weight loss is different from slower weight gain and deserves review in a young child outside the early newborn period.",
+      "Reduced monitoring may miss progression or another illness.",
+      "Height monitoring is useful but does not replace assessment of the new loss of weight.",
+      "NICE identifies weight loss, except in the early days of life, as unusual and a reason for increased concern and potentially more frequent weighing. Evaluate the cause and intervene according to the child's condition."
+    ],
+    "source": "https://www.nice.org.uk/guidance/ng75/resources/faltering-growth-recognition-and-management-of-faltering-growth-in-children-pdf-1837635907525#page=13",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-079",
+    "difficulty": "Medium",
+    "objective": "AAP persistent dietary iron risk rescreen well child until4",
+    "key": "C",
+    "stem": "A two-year-old had previous iron assessment and is currently well, but continues to consume excessive milk and very little iron-rich food. Under the AAP 2026 iron deficiency clinical report, what follow-up screening arrangement is appropriate for persistent dietary risk?",
+    "options": [
+      "Discontinue screening after the previous normal result despite the continuing dietary risk",
+      "Repeat the iron assessment only if the child develops obvious signs of severe anemia",
+      "Rescreen at subsequent well-child visits until age four while risk persists",
+      "Wait for the routine adolescent screening visit even if food choices remain unchanged"
+    ],
+    "rationales": [
+      "A previous normal result does not prevent later iron deficiency when a strong risk factor persists.",
+      "Iron deficiency may develop before obvious severe pallor appears. Screening can identify risk earlier.",
+      "AAP 2026 advises ongoing screening at subsequent well-child assessments until age four in children with excessive milk intake or inadequate iron-containing complementary foods. Counseling should also address the dietary cause.",
+      "Waiting until adolescence could allow significant preventable iron deficiency during early childhood."
+    ],
+    "source": "https://publications.aap.org/pediatrics/article/158/1/e2026077414/207901/Prevention-Screening-Diagnosis-and-Treatment-of",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-082",
+    "difficulty": "Medium",
+    "objective": "AAP pediatric persistent low ferritin after treatment additional3mo",
+    "key": "B",
+    "stem": "A child treated for iron deficiency anemia has a recovered hemoglobin level at the planned review, but serum ferritin remains below the AAP 2026 threshold appropriate for the child's age. What treatment principle should the nurse discuss with the prescriber?",
+    "options": [
+      "Discontinue iron solely on the basis that the child's hemoglobin has returned to normal",
+      "Continue the prescribed additional three months and reassess risk",
+      "Treat indefinitely without checking whether the underlying deficiency has been addressed",
+      "Replace iron-status assessment with general symptom and temperature checks"
+    ],
+    "rationales": [
+      "Hemoglobin recovery does not necessarily mean that iron stores have been restored.",
+      "The AAP report recommends an additional three months of iron supplementation when serum ferritin remains below the age-appropriate threshold, with review of continuing risk factors. Duration and monitoring should follow the prescriber's plan.",
+      "Indefinite therapy without reassessment could miss an ongoing cause or lead to unnecessary supplementation.",
+      "Temperature measurement does not establish iron status or replenish stores."
+    ],
+    "source": "https://publications.aap.org/pediatrics/article/158/1/e2026077414/207901/Prevention-Screening-Diagnosis-and-Treatment-of",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-086",
+    "difficulty": "Medium",
+    "objective": "pediatric bite fasting from arrival anticipate sedation or surgery",
+    "key": "B",
+    "stem": "A child presents with a deep bite wound that the surgical team may need to explore under sedation or anesthesia. After addressing immediate life threats, what interim preparation is advised by the RCH pediatric bite pathway?",
+    "options": [
+      "Offer a full meal to reduce discomfort during the wait for possible anesthesia",
+      "Follow fasting instructions without delaying urgent assessment or treatment",
+      "Delay emergency care until standard elective fasting requirements have been met",
+      "Allow unrestricted oral intake because initial wound care does not always involve surgery"
+    ],
+    "rationales": [
+      "Eating immediately may affect the timing and safe planning of sedation or anesthesia. The team should guide intake based on clinical needs.",
+      "The RCH pathway recommends fasting from arrival in children with bite wounds because sedation or surgical treatment may be necessary. Do not delay emergency resuscitation or other urgent care for fasting.",
+      "Fasting requirements must not delay lifesaving treatment. Emergency procedural planning considers urgency and intended technique.",
+      "Exploration and repair sometimes require anesthesia or sedation. Oral intake should follow the responsible team's plan."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/Animal_and_human_bites/",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-091",
+    "difficulty": "Medium",
+    "objective": "drowning chest x-ray findings not reliable clinical outcome predictor",
+    "key": "C",
+    "stem": "A child under observation after drowning has a reassuring chest X-ray. The caregiver asks whether this result alone proves the child will be safe without ongoing assessment. Which explanation reflects RCH guidance?",
+    "options": [
+      "Use a normal initial chest radiograph to exclude the possibility of delayed respiratory symptoms",
+      "Treat any abnormal radiographic finding as a reliable indicator of poor respiratory outcome",
+      "Base outcome assessment on clinical status, not chest radiography alone",
+      "Use chest radiograph findings as the sole criterion for stopping observation"
+    ],
+    "rationales": [
+      "A reassuring X-ray does not replace the clinical observation needed to identify respiratory symptoms.",
+      "Abnormal imaging does not by itself establish the eventual clinical outcome. The child's condition and response are important.",
+      "The RCH guideline notes that chest X-ray findings do not correlate with clinical outcomes after drowning. Monitor respiratory effort, oxygenation and other clinical findings according to the assessed risk.",
+      "The decision to continue or stop monitoring depends on the child's clinical assessment, not imaging alone."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/Drowning/",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-093",
+    "difficulty": "Medium",
+    "objective": "essential oil chemical pneumonitis fever alone no prophylactic antibiotic",
+    "key": "A",
+    "stem": "A child with suspected accidental essential oil aspiration is receiving emergency assessment and supportive respiratory care. Fever develops, but the team has not found objective evidence of bacterial infection. Which treatment principle does RCH specify?",
+    "options": [
+      "Chemical pneumonitis can cause fever; use antibiotics only when clinically indicated",
+      "Interpret new fever alone as proof of bacterial pneumonia and start empiric antibiotics",
+      "Prescribe antibiotics routinely to prevent secondary infection after every chemical aspiration",
+      "Cease monitoring for respiratory complications once a fever has been identified"
+    ],
+    "rationales": [
+      "Chemical irritation of the lungs can itself produce fever. RCH advises against routine prophylactic antibiotics in essential-oil aspiration pneumonitis without evidence of bacterial infection.",
+      "Fever can occur from inflammation caused by aspiration and does not by itself establish bacterial infection.",
+      "Routine prophylaxis is not recommended for this chemical injury. The team reassesses for bacterial infection if clinical findings change.",
+      "Fever does not remove the possibility of evolving respiratory compromise. Ongoing assessment remains important."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/Essential_Oil_Poisoning/",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-094",
+    "difficulty": "Medium",
+    "objective": "essential oil ocular exposure longer irrigation persistent symptoms",
+    "key": "B",
+    "stem": "A child accidentally gets an essential oil preparation into one eye and develops irritation. Initial irrigation has begun under the clinical team's direction. What additional consideration is identified by the RCH poisoning guideline?",
+    "options": [
+      "Stop after an initial brief rinse even if redness and irritation continue",
+      "Consider longer irrigation and ophthalmic review if symptoms persist",
+      "Instill a second oily preparation to dilute the original exposure before stopping irrigation",
+      "Delay local eye assessment until investigations for systemic poisoning are complete"
+    ],
+    "rationales": [
+      "Oily substances may remain in contact with the eye despite a brief rinse, so ongoing symptoms need reassessment.",
+      "RCH recommends usual eye irrigation with recognition that oily substances may require a longer duration. Persistent symptoms should be reviewed by ophthalmology.",
+      "Adding another oil is not an appropriate eye decontamination method and could worsen irritation.",
+      "Prompt eye care should not wait for unrelated systemic testing."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/Essential_Oil_Poisoning/",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-101",
+    "difficulty": "Medium",
+    "objective": "JIA methotrexate routine LFT timing transient elevation within2 days",
+    "key": "A",
+    "stem": "A child with juvenile idiopathic arthritis received a prescribed weekly methotrexate dose yesterday. A routine, nonurgent liver-function blood test is planned today. What consideration does the 2021 ACR guideline identify?",
+    "options": [
+      "Confirm timing; testing within two days of methotrexate may show transient elevations",
+      "Schedule testing directly after the dose to assess long-term liver toxicity",
+      "Discontinue regular liver monitoring if the child reports no symptoms",
+      "Interpret one short-term elevation as evidence of permanent hepatic injury"
+    ],
+    "rationales": [
+      "ACR notes that liver-function results can be transiently elevated during the two days after methotrexate administration and discourages routine testing within this window. The team should choose appropriate timing without delaying investigations of suspected clinical toxicity.",
+      "Immediate post-dose testing may be misleading for routine monitoring, rather than providing the only valid result.",
+      "A child may have laboratory abnormalities without symptoms, so monitoring remains important.",
+      "An isolated result needs clinical interpretation. Transient changes and other possible causes must be considered before determining the significance."
+    ],
+    "source": "https://acrjournals.onlinelibrary.wiley.com/doi/full/10.1002/acr.24839",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-102",
+    "difficulty": "Medium",
+    "objective": "JIA suspected active synovitis no routine screening radiographs before advanced imaging",
+    "key": "B",
+    "stem": "A child with juvenile idiopathic arthritis has persistent symptoms suggesting active synovitis. Advanced imaging is being considered to identify inflammation. A colleague suggests that screening plain radiographs must always be obtained before advanced imaging for this purpose. What does the ACR guideline recommend?",
+    "options": [
+      "Require screening radiographs in every patient before arranging clinically indicated advanced imaging",
+      "Use appropriate advanced imaging without obligatory preliminary radiographs",
+      "Avoid advanced imaging whenever the child's screening radiographic findings are normal",
+      "Replace detailed clinical assessment of synovial inflammation with routine radiography"
+    ],
+    "rationales": [
+      "The guideline does not recommend mandatory screening radiography for this particular purpose.",
+      "ACR strongly advises against using radiographs as a screening test before advanced imaging solely to identify active synovitis or enthesitis. Imaging is selected according to the clinical question and potential benefits.",
+      "Normal radiographs cannot rule out active inflammation that may be detected by another modality.",
+      "Plain radiography can have other clinical roles, but it does not replace examination or appropriate imaging of active inflammation."
+    ],
+    "source": "https://acrjournals.onlinelibrary.wiley.com/doi/full/10.1002/acr.24839",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-106",
+    "difficulty": "Medium",
+    "objective": "pediatric nephrotic state individualized thromboprophylaxis not routine",
+    "key": "B",
+    "stem": "A child with an acute nephrotic relapse is being assessed for thromboembolic risk. The caregiver asks whether every child receives a preventive anticoagulant during relapse. Which explanation reflects IPNA?",
+    "options": [
+      "Use the same prophylactic anticoagulation plan for every relapse irrespective of bleeding risk",
+      "Individualize prophylaxis with specialist review; routine treatment is not advised",
+      "Assume thromboembolism cannot occur because nephrotic syndrome causes urinary protein loss",
+      "Allow the caregiver to initiate anticoagulation based solely on the degree of swelling"
+    ],
+    "rationales": [
+      "A blanket regimen may expose children to unnecessary bleeding risk and is not supported by the guideline.",
+      "IPNA notes increased thrombosis risk during acute nephrosis but insufficient evidence for routine prophylaxis. Individual considerations can include dehydration, immobility, infection, vascular access and other thrombotic risks.",
+      "Nephrotic relapse can be associated with hypercoagulability and thromboembolic events.",
+      "Anticoagulation requires a prescribed individualized decision, not an unmonitored home response to edema."
+    ],
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9589698/",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-107",
+    "difficulty": "Medium",
+    "objective": "SSNS persistent low IgG plus recurrent or severe infections consider IVIG",
+    "key": "C",
+    "stem": "A child with steroid-sensitive nephrotic syndrome receiving specialist therapy has persistently low total immunoglobulin G and recurrent severe infections. The team is considering additional infection-prevention strategies. Which intervention may be discussed under IPNA guidance?",
+    "options": [
+      "Start preventive immunoglobulin whenever a single serum IgG level is below normal",
+      "Use immunoglobulin instead of appropriate antimicrobial management for an active infection",
+      "Consider specialist IVIG for persistent low IgG with significant recurrent infection",
+      "Discontinue infection-related assessment when nephrotic edema resolves"
+    ],
+    "rationales": [
+      "Low circulating IgG can occur during nephrotic relapse. An isolated low value without significant infection does not automatically establish a need for replacement.",
+      "Active infections still require appropriate diagnosis and treatment. Preventive immunoglobulin does not replace that care.",
+      "IPNA suggests consideration of preventive IVIG for persistently low total IgG accompanied by recurrent or severe infections, with specialist assessment of benefits and risks.",
+      "Resolution of edema does not remove the need to evaluate immunosuppression and recurrent infection risk."
+    ],
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9589698/",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  },
+  {
+    "id": "CH-M06-20261228-114",
+    "difficulty": "Medium",
+    "objective": "blunt abdominal stable grade I–III repeat Hb 6–12h specific protocol",
+    "key": "B",
+    "stem": "A child with a grade II blunt abdominal solid-organ injury is clinically stable on the surgical ward. Under the RCH protocol, what planned blood count monitoring is indicated after admission, in addition to vital signs and clinical reassessment?",
+    "options": [
+      "Repeat hemoglobin only in response to visible bleeding from an external injury site",
+      "Repeat full blood count including hemoglobin at six to twelve hours",
+      "Defer hemoglobin measurement until the child's next scheduled outpatient visit",
+      "Use the reported abdominal pain score as a substitute for hemoglobin monitoring"
+    ],
+    "rationales": [
+      "Internal bleeding can occur without visible external blood loss, so planned monitoring is relevant.",
+      "For grade I to III injuries, RCH specifies repeating the full blood examination including hemoglobin six to twelve hours after admission or sooner if clinically indicated. Observe circulation and symptoms between tests.",
+      "Deferring all testing to outpatient review may miss changes during early observation.",
+      "A pain score helps assess comfort but does not measure blood loss or hemoglobin concentration."
+    ],
+    "source": "https://www.rch.org.au/uploadedFiles/Main/Content/trauma-service/Solid%20Organ%20%28Abdominal%29%20Injury.pdf#page=6",
+    "calibration": "Parallel options and reduced length cues; retained original answer, objective, citation and rationale meaning."
+  }
+]
