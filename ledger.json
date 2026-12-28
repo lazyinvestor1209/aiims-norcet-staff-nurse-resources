@@ -118,11 +118,12 @@
         }
       ],
       "media_commit": "58e366b138043f86dd23fdb5c7bf0f75613406b9",
+      "media_id": "18109656401420595",
       "media_ref": "refs/heads/sarkaripe-social-media/2026-12-28-18",
       "permalink_verified": false,
       "questions": [],
       "revision_id": "concept-patient-identity-two-checks-v1",
-      "status": "publishing",
+      "status": "published",
       "stems": [],
       "topic": "Patient identification"
     },
