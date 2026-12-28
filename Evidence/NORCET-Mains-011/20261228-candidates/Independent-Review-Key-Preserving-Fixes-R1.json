@@ -1,0 +1,319 @@
+{
+  "status": "Evidence only: independent review key-preserving source and wording corrections, not activated",
+  "originalCheckpoint": "4cd9dd3ed56ae097fb4180238699e24bda1ae86f",
+  "notes": "Original candidates and original proposed order remain unmodified. Correct key remains original option index 0 for each; any future release must use independently reviewed replacement register and updated mapping.",
+  "fixes": [
+    {
+      "candidate": "NM11-089",
+      "reason": "Correct exact original WHO 2024 source; key unchanged.",
+      "selected": {
+        "id": "NM11-089",
+        "d": "D",
+        "chapter": "Obstetric-and-Midwifery-Nursing",
+        "topic": "WHO maternal HBV prophylaxis where both viral load and HBeAg testing unavailable",
+        "stem": "A rural maternity programme confirms hepatitis B surface antigen positivity in pregnant women, but neither HBV DNA testing nor hepatitis B e-antigen testing is available. The team is developing a referral protocol using WHO's 2024 HBV recommendations. Which policy is supported as a conditional option in this setting?",
+        "opts": [
+          "Consider specialist-directed tenofovir disoproxil fumarate prophylaxis for all HBsAg-positive pregnant women, in addition to timely infant vaccination.",
+          "Offer prophylaxis only after documenting a viral load of at least 200,000 IU/mL, even though the required test cannot be obtained.",
+          "Give maternal antiviral prophylaxis instead of the newborn hepatitis B vaccine.",
+          "Automatically prescribe tenofovir to every pregnant woman, including those testing negative for HBsAg."
+        ],
+        "rationales": [
+          "Where neither of the two risk-stratifying tests is available, WHO allows consideration of maternal TDF prophylaxis for all women confirmed HBsAg positive. This is a conditional programme option; maternal assessment and infant vaccination remain necessary.",
+          "The viral-load threshold applies to settings with the relevant testing capacity. Insisting on an unavailable result would defeat the specific alternative approach for limited-resource settings.",
+          "Maternal prophylaxis supplements rather than replaces the infant hepatitis B vaccination programme, including a timely birth dose.",
+          "The recommendation is limited to women with confirmed hepatitis B surface antigen positivity. It is not an instruction to give antivirals universally during pregnancy."
+        ],
+        "src": "https://iris.who.int/bitstream/handle/10665/376353/9789240090903-eng.pdf?sequence=1"
+      }
+    },
+    {
+      "candidate": "NM11-110",
+      "reason": "Normalize current NICE PDF link, same guidance and key.",
+      "selected": {
+        "id": "NM11-110",
+        "d": "D",
+        "chapter": "Obstetric-and-Midwifery-Nursing",
+        "topic": "Postnatal monitoring of motor recovery after last regional anaesthetic dose",
+        "stem": "A woman had regional anaesthesia for birth, with the last anaesthetic dose at 07:15. At 11:20, she cannot perform a straight leg raise. There are no instructions for a planned prolonged motor block. What action follows NICE NG235?",
+        "opts": [
+          "Contact the obstetric anaesthetist for urgent review because more than four hours have elapsed since the last dose without the expected motor recovery.",
+          "Wait until 13:15 because routine motor recovery assessment begins six hours after the last dose.",
+          "Calculate four hours from transfer to the postnatal ward rather than the last anaesthetic dose.",
+          "Encourage her to stand unassisted to establish whether she can walk before reporting the finding."
+        ],
+        "rationales": [
+          "By 11:15, four hours have elapsed since the final anaesthetic dose. NICE advises checking that the woman can raise a straight leg by then and contacting the obstetric anaesthetist urgently if she cannot. Delayed motor recovery needs assessment.",
+          "The specified assessment is at four hours after the last dose, not at six hours.",
+          "Transfer time may be unrelated to the anaesthetic's last administration time. The timing is calculated from the last anaesthetic dose.",
+          "Unassisted standing with impaired motor function risks falling and is not an appropriate substitute for the recommended review."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng235/resources/intrapartum-care-pdf-66143897812933#page=89"
+      }
+    },
+    {
+      "candidate": "NM11-107",
+      "reason": "Explicit immediate emergency referral for observed or reported apnoea; key unchanged.",
+      "selected": {
+        "id": "NM11-107",
+        "d": "E",
+        "chapter": "Child-Health-Nursing",
+        "topic": "Early infant bronchiolitis can present with apnoea before other signs",
+        "stem": "A four-week-old infant has episodes of apnoea. The infant has not yet developed the wheeze or cough the caregiver associates with bronchiolitis. Which interpretation should prompt appropriate urgent clinical assessment?",
+        "opts": [
+          "Very young babies with bronchiolitis may initially present with apnoea even without other typical signs.",
+          "Bronchiolitis is impossible unless wheeze is audible during every assessment.",
+          "Apnoea can be disregarded when there is no cough or fever.",
+          "A four-week-old infant cannot develop bronchiolitis before reaching six weeks of age."
+        ],
+        "rationales": [
+          "Very young infants, particularly those below six weeks, may present with pauses in breathing rather than the usual symptoms. Observed or reported apnoea is an indication for immediate emergency hospital referral and admission when bronchiolitis is present; other possible causes also require urgent assessment.",
+          "Wheeze is not a requirement for every presentation in a very young infant.",
+          "The absence of fever or cough does not make apnoea safe. Clinical assessment must address the breathing episodes themselves.",
+          "Six weeks is not a minimum age for bronchiolitis. Very young infants can develop it and may have a less typical presentation."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng9/chapter/Recommendations"
+      }
+    },
+    {
+      "candidate": "NM11-141",
+      "reason": "Clarify CDC 2.1.6 daily assessment and when to remove opaque dressing; key unchanged.",
+      "selected": {
+        "id": "NM11-141",
+        "d": "E",
+        "chapter": "Nursing-Foundations",
+        "topic": "Daily peripheral venous access assessment through opaque dressing",
+        "stem": "A patient with a functioning peripheral IV has an intact dry gauze dressing. There is no fever or local discomfort. Under CDC guidance, how should the nurse assess the site without unnecessarily disturbing the dressing?",
+        "opts": [
+          "Assess the insertion site daily for tenderness by gentle palpation through the intact dressing.",
+          "Remove the dressing at every routine assessment regardless of findings.",
+          "Do not assess the site as long as the infusion runs.",
+          "Flush the catheter forcefully to check for tenderness."
+        ],
+        "rationales": [
+          "Daily assessment can identify local tenderness through the dressing. An opaque dressing does not need removal in the absence of clinical signs of infection; tenderness or other signs of possible catheter-associated infection warrant removal for visual inspection.",
+          "Routine removal of an intact opaque dressing in an asymptomatic patient is unnecessary and can introduce contamination.",
+          "Flow through a catheter does not establish that the skin and vein around it are healthy.",
+          "Forceful flushing is unsafe if resistance is present and is not a method of assessing local tenderness."
+        ],
+        "src": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html"
+      }
+    },
+    {
+      "candidate": "NM11-143",
+      "reason": "Clarify use is clinically indicated and infection prevention contraindication; key unchanged.",
+      "selected": {
+        "id": "NM11-143",
+        "d": "M",
+        "chapter": "Infection-Control-and-Microbiology",
+        "topic": "Fresh sterile gloves at vascular guidewire exchange",
+        "stem": "An appropriately trained team is performing a clinically indicated guidewire exchange of a malfunctioning non-tunneled vascular catheter, with no evidence of infection, using sterile barrier precautions. The operator has just removed the old catheter and is preparing to handle the new one. What additional glove step is advised?",
+        "opts": [
+          "Put on a fresh pair of sterile gloves before handling the replacement catheter.",
+          "Keep the same gloves because the original procedure was sterile.",
+          "Replace the sterile gloves with clean examination gloves.",
+          "Leave the gloves off while handling only the new catheter hub."
+        ],
+        "rationales": [
+          "Handling the old device may contaminate the gloves. A new sterile pair reduces transfer of contamination to the replacement device. Guidewire exchange is not a routine infection-prevention measure and should not be used to replace a non-tunneled catheter suspected of infection.",
+          "Sterile gloves at the start do not guarantee that they remain sterile after handling the old device.",
+          "Clean examination gloves are not a replacement for the sterile technique required during guidewire exchange.",
+          "Bare hands can contaminate the new device and do not provide the required sterile barrier."
+        ],
+        "src": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html"
+      }
+    },
+    {
+      "candidate": "NM11-013",
+      "reason": "Clarify at-risk SSBSK context; source and key unchanged.",
+      "selected": {
+        "id": "NM11-013",
+        "d": "M",
+        "chapter": "Neonatal-Nursing",
+        "topic": "Paladai feeding for newborn cleft lip or palate",
+        "stem": "A home-care nurse visits an at-risk newborn enrolled in India's SSBSK care pathway who has a cleft palate and cannot feed effectively at the breast. The neonatal team has assessed swallowing and prescribed expressed breast milk by mouth. Under the SSBSK home-care guidance, what feeding aid should be taught with the approved technique?",
+        "opts": [
+          "A paladai.",
+          "A standard infant suction bottle with a small opening.",
+          "A medicine dropper used to deliver an entire feed quickly.",
+          "A nasogastric tube inserted by the caregiver without further assessment."
+        ],
+        "rationales": [
+          "The paladai is a spouted feeding cup and is specifically mentioned in the Indian pathway for infants with cleft lip or palate. Feeding must follow the individual clinical assessment and teaching.",
+          "An infant with a cleft palate may have difficulty creating effective suction. The usual bottle may not be appropriate without specialist assessment.",
+          "Quickly delivering a full feed with a dropper does not support safe paced feeding.",
+          "A nasogastric tube might be used when clinically indicated, but the caregiver should not independently insert one instead of following the assessed oral feeding plan."
+        ],
+        "src": "https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf#page=129"
+      }
+    },
+    {
+      "candidate": "NM11-029",
+      "reason": "Use direct primary CDC VAERS surveillance guidance; clarify proxy not incidence.",
+      "selected": {
+        "id": "NM11-029",
+        "d": "D",
+        "chapter": "Nursing-Research-and-Statistics",
+        "topic": "Vaccine adverse event reporting rate with proxy denominator",
+        "stem": "A surveillance unit has received 45 reports of a suspected post-vaccination event. It knows that 300,000 doses were distributed but does not know exactly how many were administered. What is an appropriate descriptive calculation and interpretation?",
+        "opts": [
+          "15 reports per 100,000 doses distributed; not a verified incidence rate.",
+          "15 confirmed adverse reactions per 100,000 doses administered.",
+          "150 reports per 100,000 doses distributed; directly comparable to incidence.",
+          "45 confirmed cases per 100,000 vaccinated individuals."
+        ],
+        "rationales": [
+          "The arithmetic is 45 divided by 300,000 multiplied by 100,000, or 15. In passive surveillance, distributed doses may provide a crude proxy denominator when actual administration counts are unavailable. These suspected reports are not confirmed adverse reactions and the result cannot establish true incidence or vaccine causation.",
+          "The calculation produces 15 reports per 100,000 distributed doses, but the numerator is not confirmed reactions and the administered denominator is unknown.",
+          "150 is ten times the arithmetic result. A report-based measure also cannot be assumed equivalent to incidence.",
+          "Neither the number of vaccinated individuals nor the number of confirmed cases is established."
+        ],
+        "src": "https://www.cdc.gov/surv-manual/php/table-of-contents/chapter-21-vaers.html"
+      }
+    },
+    {
+      "candidate": "NM11-037",
+      "reason": "Clarify IHCI programme stock formula is hypothetical, not clinical prescribing.",
+      "selected": {
+        "id": "NM11-037",
+        "d": "D",
+        "chapter": "Community-Health-Nursing",
+        "topic": "Hypertension medicine stock duration from programme consumption estimate",
+        "stem": "In a hypothetical India Hypertension Control Initiative stock-planning exercise using the AATTCC protocol, a clinic has 4,200 amlodipine 5 mg tablets on hand and 200 registered patients. The programme's planning table estimates 1.4 of these tablets per registered patient per day. Assuming stable enrollment and consumption, what stock duration should the supervisor estimate for procurement?",
+        "opts": [
+          "15 days.",
+          "21 days.",
+          "30 days.",
+          "42 days."
+        ],
+        "rationales": [
+          "Estimated daily demand is 200 × 1.4 = 280 tablets. Stock lasts 4,200/280 = 15 days. The IHCI programme estimate is for supply planning, not an individual patient's prescription or dose.",
+          "21 days would result from using one tablet per patient daily and ignoring the programme's specified average consumption.",
+          "30 days would underestimate daily consumption by half.",
+          "42 days would use 100 tablets a day and substantially underestimate consumption."
+        ],
+        "src": "https://cdn.who.int/media/docs/default-source/india-news/india-hypertension-control-initiative/medical-officer-training-manual-using-simple-app.pdf#page=35"
+      }
+    },
+    {
+      "candidate": "NM11-051",
+      "reason": "Specify clinician-assessed moderate risk context, prescribed arithmetic only.",
+      "selected": {
+        "id": "NM11-051",
+        "d": "D",
+        "chapter": "Emergency-and-Critical-Care-Nursing",
+        "topic": "Infusion pump capacity for prescribed short sepsis bolus",
+        "stem": "For an adult with suspected sepsis assessed as at moderate risk, with no identified hypoperfusion, new high-risk feature or deterioration, the treating clinician prescribes 250 mL crystalloid over 10 minutes after clinical assessment. A pump at the bedside has a maximum delivery rate of 1,200 mL/hour. Assuming steady flow, which interpretation should the nurse make before administering the fluid?",
+        "opts": [
+          "The prescription requires 1,500 mL/hour; use an appropriate delivery device under the clinical plan.",
+          "The prescription requires 1,250 mL/hour, which is within the pump's capacity.",
+          "The prescription requires 1,000 mL/hour, so the pump is adequate.",
+          "The required rate is 2,000 mL/hour for every 250-mL bolus regardless of its prescribed duration."
+        ],
+        "rationales": [
+          "Ten minutes is one-sixth of an hour. Delivering 250 mL in that time requires 250 × 6 = 1,500 mL/hour, greater than this pump's rated maximum. NICE NG253 recommends a device able to deliver the required bolus rate and gives an example capacity of 2,000 mL/hour or more. The nurse should not improvise an unsafe device setting.",
+          "At 1,250 mL/hour, 250 mL takes 12 minutes, and that setting still exceeds the stated pump limit.",
+          "A rate of 1,000 mL/hour delivers only about 167 mL in 10 minutes. It does not meet the stated prescription.",
+          "The cited 2,000 mL/hour is an example device capability, not a universal prescribed rate. The appropriate rate depends on the ordered volume and time."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng253/chapter/Managing-suspected-sepsis"
+      }
+    },
+    {
+      "candidate": "NM11-052",
+      "reason": "Clarify stable moderate-risk context; key unchanged.",
+      "selected": {
+        "id": "NM11-052",
+        "d": "M",
+        "chapter": "Emergency-and-Critical-Care-Nursing",
+        "topic": "Moderate suspected sepsis clinician review with venous lactate results",
+        "stem": "An adult in an acute hospital has been assessed under NICE NG253 as at moderate risk from suspected sepsis at 14:10. The venous blood samples, including lactate, are processed promptly; no hypoperfusion, high-risk feature or deterioration has been identified. By what time should a clinician competent in acute illness review the patient and venous lactate results?",
+        "opts": [
+          "15:10.",
+          "16:10.",
+          "17:10.",
+          "20:10."
+        ],
+        "rationales": [
+          "The guideline calls for this clinical and lactate review within one hour of moderate-risk assessment. One hour after 14:10 is 15:10. Any deterioration or new high-risk findings requires appropriate earlier escalation.",
+          "16:10 is two hours after risk assessment and exceeds the stated review interval.",
+          "The three-hour timeframe relates to a separate decision about antibiotics in selected moderate-risk patients. It is not the deadline for the initial clinician/lactate review.",
+          "A six-hour wait would not meet the moderate-risk review requirement. The patient should remain under ongoing observation and reassessment."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng253/chapter/Managing-suspected-sepsis"
+      }
+    },
+    {
+      "candidate": "NM11-065",
+      "reason": "Use exact official WHO IRIS 2025 handbook PDF, no key changes.",
+      "selected": {
+        "id": "NM11-065",
+        "d": "M",
+        "chapter": "Communicable-and-Tropical-Diseases",
+        "topic": "Persistent cough after documented TB sputum conversion may reflect residual lung damage",
+        "stem": "A person with previously extensive pulmonary drug-susceptible tuberculosis is receiving treatment. Sputum conversion has been documented, weight is improving and the treating team finds no new sign of clinical deterioration. A cough with some sputum remains. Which interpretation is consistent with the WHO 2025 treatment handbook?",
+        "opts": [
+          "Residual lung damage can cause cough or sputum after conversion; continue clinical review rather than assuming treatment failure from cough alone.",
+          "Any residual cough after sputum conversion proves that multidrug resistance has developed.",
+          "Documented sputum conversion means the patient must stop all TB medicines immediately.",
+          "Ignore any later worsening because sputum conversion guarantees that complications cannot occur."
+        ],
+        "rationales": [
+          "The WHO handbook notes that people with extensive previous lung damage may continue to cough or produce sputum even after bacteriological conversion. The team should maintain prescribed treatment and assess persistent or worsening symptoms in context rather than interpreting cough alone as proof of failure.",
+          "Drug resistance requires appropriate investigation and clinical assessment; cough alone cannot establish it.",
+          "The duration of TB therapy depends on the prescribed regimen and treatment response. Conversion does not automatically authorize early cessation.",
+          "New or worsening symptoms may indicate treatment problems, complications or another diagnosis and should be reported."
+        ],
+        "src": "https://iris.who.int/bitstream/handle/10665/381095/9789240108141-eng.pdf?sequence=1#page=57"
+      }
+    },
+    {
+      "candidate": "NM11-066",
+      "reason": "Use exact official WHO IRIS 2025 handbook PDF, no key changes.",
+      "selected": {
+        "id": "NM11-066",
+        "d": "D",
+        "chapter": "Communicable-and-Tropical-Diseases",
+        "topic": "Persistent AFB-positive sputum during pulmonary TB treatment warrants assessment for NTM",
+        "stem": "During supervised treatment for previously confirmed pulmonary TB, a person with substantial structural lung damage has persistently positive acid-fast bacillus sputum smears and mycobacterial cultures. The team is already evaluating adherence and drug susceptibility. According to the WHO 2025 treatment handbook, what additional microbiological explanation should be investigated?",
+        "opts": [
+          "Non-tuberculous mycobacteria may be present in the damaged lung, so identify the cultured organism rather than relying on acid-fast staining alone.",
+          "Persistent acid-fast positivity identifies rifampicin resistance without any susceptibility testing.",
+          "Every acid-fast organism recovered from sputum must be Mycobacterium tuberculosis.",
+          "Persistent positive cultures prove that no living organisms are present."
+        ],
+        "rationales": [
+          "WHO highlights the need to assess for non-tuberculous mycobacteria when smear and culture remain acid-fast positive, especially because these organisms may colonize or infect structurally damaged lungs. Species identification and specialist evaluation help distinguish this from ongoing TB, alongside appropriate susceptibility testing.",
+          "Acid-fast staining does not measure susceptibility to rifampicin. Appropriate molecular or culture-based susceptibility methods are needed.",
+          "Acid-fastness is not unique to Mycobacterium tuberculosis; non-tuberculous species can also show this property.",
+          "A positive mycobacterial culture indicates growth of organisms under the testing conditions. It is not evidence that all organisms are dead."
+        ],
+        "src": "https://iris.who.int/bitstream/handle/10665/381095/9789240108141-eng.pdf?sequence=1#page=59"
+      }
+    },
+    {
+      "candidate": "NM11-067",
+      "reason": "Use exact official WHO IRIS 2025 handbook PDF, no key changes.",
+      "selected": {
+        "id": "NM11-067",
+        "d": "E",
+        "chapter": "Community-Health-Nursing",
+        "topic": "Complete TB treatment card includes bacteriology and adverse events",
+        "stem": "A nurse reviews a person's drug-susceptible TB treatment card and notices that medication administration is recorded, but available sputum results and reported adverse drug reactions are missing. According to the WHO treatment handbook, which change is needed?",
+        "opts": [
+          "Record the medicines given, bacteriological response and adverse events in the treatment record.",
+          "Record medicines only, because laboratory and adverse-event details are never part of treatment monitoring.",
+          "Record only the last sputum result and discard previous treatment entries.",
+          "Record adverse events only if a medicine is permanently discontinued."
+        ],
+        "rationales": [
+          "WHO recommends documenting medicines given, bacteriological response and adverse events. Together these records let the team interpret treatment progress and detect safety or adherence problems.",
+          "Medications alone do not provide a complete view of response and adverse effects.",
+          "Previous results and treatment entries are important for establishing the trend. Deleting them can make follow-up less safe.",
+          "Adverse events should be documented and assessed even when the medicine can safely continue or the reaction is mild."
+        ],
+        "src": "https://iris.who.int/bitstream/handle/10665/381095/9789240108141-eng.pdf?sequence=1#page=57"
+      }
+    }
+  ]
+}
