@@ -692,6 +692,48 @@ def verify_video_folders(page):
     expect(page.locator(".completion-resource")).to_have_count(0)
     print("Polished YouTube folders, direct links, compact question cards and priority badges passed.",flush=True)
 
+def start_acknowledged_timed_test(page, trigger, expected_mode=None, exercise_back=False):
+    """Exercise the learner-facing two-step gate before any timed attempt starts."""
+    snapshot = """()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-attempt-v1:')||k.startsWith('nursing-master-series-v1:')).sort().map(k=>[k,localStorage.getItem(k)]))"""
+    before=page.evaluate(snapshot)
+    inactive=page.locator("#exam:visible,.quiz-timer-ring:visible,.quiz-option input:visible")
+    expect(inactive).to_have_count(0)
+    trigger.click()
+    dialog=page.locator("dialog.exam-instructions")
+    expect(dialog).to_be_visible()
+    expect(dialog.get_by_role("heading",name="General instructions",exact=True)).to_be_visible()
+    expect(dialog.get_by_text("Read these before you start. The timer has not started.",exact=True)).to_be_visible()
+    expect(inactive).to_have_count(0)
+    assert page.evaluate(snapshot)==before, "Opening instructions must not start or replace a timed attempt"
+    dialog.get_by_role("button",name="Next",exact=True).click()
+    ready_button=dialog.get_by_role("button",name="I am ready to begin",exact=True)
+    expect(ready_button).to_be_disabled()
+    expect(dialog.get_by_text("Maximum marks",exact=True)).to_be_visible()
+    if expected_mode:
+        expect(dialog.get_by_role("radio",name=expected_mode,exact=True)).to_be_checked()
+        expect(dialog.locator('input[name=exam-instructions-mode][value="strict"]')).to_be_checked()
+    if exercise_back:
+        dialog.get_by_role("button",name="Previous",exact=True).click()
+        expect(dialog.get_by_role("heading",name="General instructions",exact=True)).to_be_visible()
+        dialog.get_by_role("button",name="Next",exact=True).click()
+        expect(ready_button).to_be_disabled()
+        if expected_mode:
+            expect(dialog.get_by_role("radio",name=expected_mode,exact=True)).to_be_checked()
+            expect(dialog.locator('input[name=exam-instructions-mode][value="strict"]')).to_be_checked()
+    expect(inactive).to_have_count(0)
+    assert page.evaluate(snapshot)==before, "Reading or navigating instructions must not change a timed attempt"
+    assert page.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
+    assert dialog.evaluate("e=>e.scrollWidth<=e.clientWidth+2"), "Instructions overflow horizontally"
+    acknowledgement=dialog.get_by_role("checkbox",name="I have read and understood the instructions.")
+    expect(acknowledgement).not_to_be_checked()
+    acknowledgement.check()
+    expect(ready_button).to_be_enabled()
+    expect(inactive).to_have_count(0)
+    assert page.evaluate(snapshot)==before, "Acknowledgement alone must not start a timed attempt"
+    ready_button.click()
+    expect(dialog).to_have_count(0)
+
+
 def verify_master_series(page, inventory):
     masters=inventory.get("masterSeries", {})
     records=[r for r in masters.get("records", []) if r["profile"]=="norcet-mains-practice"]
@@ -760,7 +802,7 @@ def verify_master_series(page, inventory):
             expect(card).to_be_visible(timeout=30000)
             expect_theme_preference(exam,"#theme-slot","sky")
             expect(exam.locator("html")).to_have_attribute("data-theme-preset","sky")
-        card.get_by_role("button",name="Start strict simulation").click()
+        start_acknowledged_timed_test(exam,card.get_by_role("button",name="Start strict simulation"),expected_mode="Strict exam simulation",exercise_back=True)
         expect(exam.locator("#exam")).to_be_visible(timeout=30000)
         expect(nav).to_be_hidden()
         expect(exam.locator("#exam .exam-header strong")).to_have_text("Section 1 of 4")
@@ -1810,7 +1852,8 @@ with sync_playwright() as p:
         expect(page.locator(".quiz-bank-progress-line strong").last).to_have_text("0%")
         expect(page.locator(".quiz-bank-progress-line strong").first).to_have_text("Not started")
         # Submitted timed answers count, but tentative selections do not.
-        page.get_by_role("button",name="Start timed practice").click()
+        start_acknowledged_timed_test(page,page.get_by_role("button",name="Start timed practice"))
+        expect(page.locator(".quiz-timer-ring")).to_be_visible()
         page.locator(".quiz-option input[value=B]").check()
         expect(page.locator(".quiz-bank-progress-line strong").last).to_have_text("0%")
         page.get_by_role("button",name="Submit test").click()
@@ -1825,7 +1868,8 @@ with sync_playwright() as p:
             probe=fresh.new_page()
             probe.goto(base+"?"+urlencode({"doc":sample,"build":commit}))
             expect(probe.locator("#status")).to_have_text(__import__("re").compile(r"^Live source"),timeout=30000)
-            probe.get_by_role("button",name="Start timed practice").click()
+            start_acknowledged_timed_test(probe,probe.get_by_role("button",name="Start timed practice"))
+            expect(probe.locator(".quiz-timer-ring")).to_be_visible()
             probe.locator(".quiz-option input[value=B]").check()
             probe.get_by_role("button",name="Submit test").click()
             probe.get_by_role("button",name="Submit and see results").click()
