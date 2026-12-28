@@ -229,33 +229,41 @@ def render(q,order):
 
 def choose(bank,ledger,h,day):
     used=set(ledger["used_stems"]); ids=set(ledger["used_ids"])
-    candidates=[q for q in bank if q.stem_hash not in used and q.id not in ids
+    candidates=[q for q in bank if q.difficulty=="Easy" and q.stem_hash not in used and q.id not in ids
                 and q.subject.lower()!="cardiovascular system"]
     # Rotate chapters. Avoid a duplicate within one post and check all text fits the approved design.
     subjects=sorted({q.subject for q in candidates})
-    if not subjects: raise RuntimeError("No unused eligible source-linked questions.")
+    if not subjects: raise RuntimeError("No unused eligible Easy questions.")
     offset=(day.toordinal()+SLOTS.index(h))%len(subjects)
     order=subjects[offset:]+subjects[:offset]
-    candidates.sort(key=lambda q:(q.label=='NORCET-style practice',order.index(q.subject),q.id))
+    # Prefer actual NORCET-attributed adaptations, then other exam
+    # adaptations, then honestly labelled original NORCET-style practice.
+    def exam_rank(q):
+        if q.label=="NORCET-style practice": return 2
+        return 0 if re.search(r"\bNORCET\b",q.exam,re.I) else 1
+    candidates.sort(key=lambda q:(exam_rank(q),order.index(q.subject),q.id))
     chosen=[]; slides=[]
     for q in candidates:
         # Avoid same question, exact answer/teaching takeaway repetition in one carousel.
-        if chosen and (q.stem_hash==chosen[0].stem_hash or fingerprint(q.tip)==fingerprint(chosen[0].tip)): continue
-        try: pair=render(q,len(chosen)+1)
+        if any(q.id==old.id or q.stem_hash==old.stem_hash or fingerprint(q.tip)==fingerprint(old.tip) for old in chosen): continue
+        # A fifth-slide question is rendered separately, without ever
+        # passing its correct letter, answer title, explanation or tip.
+        try:
+            pair=render(q,len(chosen)+1) if len(chosen)<2 else [
+                theme.question(5,3,q.label,q.stem,q.options,q.subject,challenge=True)]
         except (AssertionError,ValueError): continue
         chosen.append(q); slides.extend(pair)
-        if len(chosen)==2: break
-    if len(chosen)!=2: raise RuntimeError("Insufficient eligible, unused questions that fit the design. No publication.")
-    slides.append(theme.promo(stats=stats_for(day)))
+        if len(chosen)==3: break
+    if len(chosen)!=3: raise RuntimeError("Insufficient eligible, unused Easy questions that fit the design. No publication.")
     return chosen,slides
 
 def caption(questions,slot):
     subjects=" / ".join(dict.fromkeys(q.subject for q in questions))
     provenance="\n".join(f"Q{i}: {q.exam}" + (" (independent source-based adaptation)" if q.label.endswith('Source-based') else " (recall-based adaptation)" if q.label.endswith('Recall-based') else " (original exam-pattern practice; not a PYQ)") for i,q in enumerate(questions,1))
     return (f"🩺 NORCET & Staff Nurse MCQ Practice | {subjects}\n\n"
-            "Can you score 2/2? Comment A, B, C or D before swiping.\n\n"+provenance+
+            "Two easy MCQs with answers, and one bonus challenge! Swipe to revise, then solve Q3.\n\n"+provenance+
             "\nThese are source-linked or original exam-pattern practice questions, not verbatim official exam papers.\n\n"
-            "💬 Comment your score: 0/2, 1/2 or 2/2. Save for revision.\n"
+            "💬 What's your answer to Q3? Comment A, B, C or D and tell us why. No answer revealed here. Save for revision.\n"
             "Practise more for FREE: https://sarkaripe.pages.dev/ (link in bio)\n"
             "Telegram: https://t.me/sarkaripenursing\n\n"
             f"Quiz: {slot[:-3]} · {slot[-2:]}:00 IST\n"
@@ -289,6 +297,7 @@ def main():
         print("Read-only Meta authorization verified for @"+ACCOUNT+"; no post created."); return
     bank=load_bank(opts.root)
     print(f"Eligible bank entries: {len(bank)}",flush=True)
+    print(f"Explicitly Easy bank entries: {sum(q.difficulty=='Easy' for q in bank)}",flush=True)
     if opts.dry_run:
         day=opts.date or now.date()
         chosen,images=choose(bank,fresh_state(),opts.slot,day)
@@ -332,7 +341,7 @@ def main():
         print("Verified exact Instagram account @"+ACCOUNT+" before publication.")
         chosen,images=choose(bank,state.data,h,now.date()); cap=caption(chosen,slot)
         entry={"status":"reserved","questions":[q.id for q in chosen],"stems":[q.stem_hash for q in chosen],
-               "evidence":[{"path":q.path,"exam":q.exam,"links":q.evidence} for q in chosen],"caption":cap}
+               "evidence":[{"path":q.path,"exam":q.exam,"links":q.evidence,"difficulty":q.difficulty} for q in chosen],"caption":cap}
         state.data["slots"][slot]=entry
         if opts.publish_test: state.data["test_slot"]=slot
         state.data["used_stems"].extend(q.stem_hash for q in chosen); state.data["used_ids"].extend(q.id for q in chosen)
