@@ -1,6 +1,6 @@
 # Nursing Research and Statistics Mock 01 — 120 questions
 
-**Original-exclusive chapter practice.** 120 four-option questions: 48 Easy, 48 Medium and 24 Difficult. Six practice blocks of 20, Suggested time: 135 minutes, +1 correct, −1/3 incorrect and 0 skipped. Yeh custom NORCET-style mock hai, official paper ya official marks distribution nahi hai. Detailed Roman Hinglish explanation har question ke hidden answer mein milegi. Research ethics aur study procedures mein applicable institutional approval aur protocol follow karna zaroori hai. [Evidence and source register](../Previous-Year-Questions/Nursing-Research-Statistics-Mock-01-Evidence-and-Release-Register.md).
+**Original-exclusive chapter practice.** 120 four-option questions: 48 Easy, 48 Medium and 24 Difficult. Six practice blocks of 20, Suggested time: 135 minutes, +1 correct, −1/3 incorrect and 0 skipped. This is a custom NORCET-style mock, not an official paper or official marks distribution. Each question has a hidden answer with detailed plain-English explanations. Follow applicable institutional approval requirements and protocols for research ethics and procedures. [Evidence and source register](../Previous-Year-Questions/Nursing-Research-Statistics-Mock-01-Evidence-and-Release-Register.md).
 
 ## Practice block 1 — 20 questions
 
@@ -13,20 +13,20 @@
 - **C.** Sampling frame duplication
 - **D.** Contamination between study groups
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Contamination between study groups**
 
-- **A.** Galat: Instrument drift exposure-sharing mechanism nahi hai.
-- **B.** Galat: Yahan response return ka issue nahi diya gaya.
-- **C.** Galat: Frame duplication individual selection probability affect karta hai, sharing materials contamination hai.
-- **D.** Sahi: Experimental content comparison group tak pahunchne se actual exposure contrast reduce ho sakta hai.
+- **A.** Incorrect: Calibration drift is a change in instrument readings over time. It does not explain sharing teaching materials between groups.
+- **B.** Incorrect: The situation does not concern failure to return a survey.
+- **C.** Incorrect: A duplicated sampling frame can change an individual's selection probability; it does not explain sharing intervention materials.
+- **D.** Correct: When experimental content reaches the comparison group, the actual difference between the groups' exposures may shrink. This is contamination.
 
-**Exam clue:** Contamination se intervention aur comparison exposure mix ho sakte hain.
+**Exam clue:** Contamination can mix the intervention and comparison exposures.
 
 **Academic reference:** [Direct source](https://researchmethodsresources.nih.gov/methods/additional)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -39,20 +39,20 @@
 - **C.** Replace missing nurses with invented responses
 - **D.** Declare weekend night nurses ineligible after seeing low recruitment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Add a recruitment opportunity that reaches the omitted subgroup without coercion**
 
-- **A.** Sahi: Weekend night staff eligible hain but recruitment schedule unko miss kar raha hai. Coverage improve karna chahiye.
-- **B.** Galat: Missed subgroup still excluded rahega.
-- **C.** Galat: Fabrication serious research misconduct hai.
-- **D.** Galat: Post hoc eligibility change target population distort kar sakta hai.
+- **A.** Correct: Weekend-night staff are eligible, but the existing recruitment schedule misses them. Offer a voluntary recruitment opportunity that reaches them.
+- **B.** Incorrect: More weekday visits would continue to exclude the missed subgroup.
+- **C.** Incorrect: Inventing responses is fabrication and serious research misconduct.
+- **D.** Incorrect: Changing eligibility after observing low recruitment may distort the target population.
 
 **Exam clue:** Recruitment windows should cover the intended population.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -65,20 +65,20 @@
 - **C.** Inclusion criterion
 - **D.** Adverse event
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Inclusion criterion**
 
-- **A.** Galat: Outcome measure study result quantify karta hai, enrollment rule nahi.
-- **B.** Galat: Confounder exposure-outcome relation ko distort kar sakta hai, eligibility rule hona necessary nahi.
-- **C.** Sahi: Inclusion criterion participant eligibility ki specified condition hoti hai.
-- **D.** Galat: Adverse event study mein occurring unwanted health event hai.
+- **A.** Incorrect: An outcome measure quantifies the study result rather than defining who can enroll.
+- **B.** Incorrect: A confounder can distort an exposure-outcome association; it need not serve as an enrollment criterion.
+- **C.** Correct: An inclusion criterion is a specified requirement that a participant must meet to be eligible.
+- **D.** Incorrect: An adverse event is an unwanted health event occurring during a study.
 
-**Exam clue:** Inclusion criteria batate hain kaun study join kar sakta hai.
+**Exam clue:** Inclusion criteria describe who can join the study.
 
 **Academic reference:** [Direct source](https://researchmethodsresources.nih.gov/methods/additional)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -91,20 +91,20 @@
 - **C.** Randomly assign patients to fictitious literacy categories
 - **D.** Recruit the first five volunteers without considering diversity
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Maximum variation sampling across relevant characteristics**
 
-- **A.** Galat: Homogeneous sample variation across characteristics restrict karta hai.
-- **B.** Sahi: Maximum variation deliberately diverse experiences include karta hai, jisse common patterns aur differences explore ho sakte hain.
-- **C.** Galat: Fake categories research integrity aur valid interpretation compromise karti hain.
-- **D.** Galat: Convenience recruitment target variation achieve karne ki guarantee nahi deti.
+- **A.** Incorrect: Sampling people with identical characteristics limits variation and would not serve the study's objective.
+- **B.** Correct: Maximum variation sampling deliberately includes diverse experiences so common patterns and differences can be explored.
+- **C.** Incorrect: Inventing literacy categories undermines research integrity and valid interpretation.
+- **D.** Incorrect: Convenience recruitment does not guarantee the desired range of characteristics.
 
 **Exam clue:** Qualitative variation can be intentionally sought.
 
 **Academic reference:** [Direct source](https://obssr.od.nih.gov/sites/g/files/mnhszr296/files/Best_Practices_for_Mixed_Methods_Research.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -117,20 +117,20 @@
 - **C.** Case report
 - **D.** Concurrent control design
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Concurrent control design**
 
-- **A.** Galat: Single-arm design mein separate concurrent comparison group necessarily nahi hota hai.
-- **B.** Galat: Historical control earlier period ke data se comparison karta hai.
-- **C.** Galat: Case report individual clinical observation describe karta hai, concurrent control define nahi karta.
-- **D.** Sahi: Concurrent control same general calendar period mein comparison provide karta hai, jisse era-related changes ka concern reduce ho sakta hai.
+- **A.** Incorrect: A single-arm design does not necessarily include a separate, concurrently observed comparison group.
+- **B.** Incorrect: Historical controls come from data gathered in an earlier period.
+- **C.** Incorrect: A case report describes an individual clinical observation; it does not define a concurrent control.
+- **D.** Correct: Concurrent controls are studied in the same general calendar period, helping reduce concerns about differences between time periods.
 
-**Exam clue:** Concurrent control same period mein observe hota hai.
+**Exam clue:** A concurrent control is observed during the same period as the intervention group.
 
 **Academic reference:** [Direct source](https://researchmethodsresources.nih.gov/methods/additional)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -143,20 +143,20 @@
 - **C.** First unit, 5 versus 3 per 1000, difference 2
 - **D.** Both units have 5 per 1000
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. First unit, 5 versus 3 per 1000, difference 2**
 
-- **A.** Galat: Rate difference exposure denominator use karta hai, raw count difference irrelevant hai.
-- **B.** Galat: Raw event counts follow-up exposure difference ignore karte hain.
-- **C.** Sahi: 9 divided by 1800 times 1000 is 5. Doosre mein 12 divided by 4000 times 1000 is 3. Difference 2 hai.
-- **D.** Galat: Second calculation 3 hai.
+- **A.** Incorrect: A rate difference uses the exposure denominator, not only the difference in raw event counts.
+- **B.** Incorrect: Raw event counts ignore the difference in observed time at risk.
+- **C.** Correct: Unit one: (9 ÷ 1,800) × 1,000 = 5. Unit two: (12 ÷ 4,000) × 1,000 = 3. The first has a rate higher by 2 events per 1,000 patient-days.
+- **D.** Incorrect: The second unit's calculated rate is 3 per 1,000, not 5.
 
-**Exam clue:** Incidence rate compare karte waqt person-time denominator zaroor use karo.
+**Exam clue:** Use the person-time denominator when comparing incidence rates.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -169,20 +169,20 @@
 - **C.** Reliability
 - **D.** Precision
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Temporality**
 
-- **A.** Sahi: Temporality causal reasoning mein cause ka effect se pehle hona demand karta hai.
-- **B.** Galat: Transferability findings ko other context mein judge karne ka concept hai.
-- **C.** Galat: Reliability measurement consistency hai.
-- **D.** Galat: Precision estimate ki uncertainty ko describe karti hai.
+- **A.** Correct: Temporality requires the proposed cause to precede the effect when reasoning about causation.
+- **B.** Incorrect: Transferability concerns whether findings are relevant in another context.
+- **C.** Incorrect: Reliability concerns consistency of measurement.
+- **D.** Incorrect: Precision concerns the uncertainty of an estimate.
 
-**Exam clue:** Cause ko outcome se pehle establish karna important hai.
+**Exam clue:** Establish that the proposed cause occurs before the outcome.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -195,20 +195,20 @@
 - **C.** Delete the more severe participants until groups match perfectly
 - **D.** Choose adjustment variables solely for producing a favorable p-value
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Chance imbalance is possible, use the prespecified appropriate adjustment and report baseline distributions**
 
-- **A.** Galat: Chance imbalance alone fraud establish nahi karta hai.
-- **B.** Sahi: Randomization average balance promote karta hai but every small sample mein exact equality guarantee nahi hai. Prespecified covariate approach interpretation improve kar sakti hai.
-- **C.** Galat: Postallocation deletion bias introduce kar sakti hai.
-- **D.** Galat: Outcome-driven modeling result distortion ka risk badhata hai.
+- **A.** Incorrect: A chance imbalance does not establish fraud.
+- **B.** Correct: Randomization promotes balance on average, but it cannot guarantee identical groups in every small sample. A prespecified covariate adjustment may improve interpretation.
+- **C.** Incorrect: Deleting participants after allocation can introduce bias.
+- **D.** Incorrect: Selecting models based on the desired result risks distorting findings.
 
 **Exam clue:** Random assignment does not guarantee exact finite-sample baseline balance.
 
 **Academic reference:** [Direct source](https://researchmethodsresources.nih.gov/methods/additional)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -221,20 +221,20 @@
 - **C.** Only the current prevalence on one day is measured
 - **D.** All participants must receive randomized new treatment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Previously occurring exposure and its later recorded outcome are studied**
 
-- **A.** Sahi: Retrospective cohort existing historical exposure groups aur unke later outcomes compare karta hai.
-- **B.** Galat: Yeh case-control sampling pattern describe karta hai.
-- **C.** Galat: Yeh cross-sectional measurement ho sakta hai, longitudinal relation nahi.
-- **D.** Galat: Retrospective cohort mein researcher random intervention assign nahi karta hai.
+- **A.** Correct: A retrospective cohort study compares historically defined exposure groups and their subsequently recorded outcomes.
+- **B.** Incorrect: Selecting participants based on the outcome and examining prior exposure describes a case-control pattern.
+- **C.** Incorrect: A single-time prevalence assessment may be cross-sectional, rather than investigating a longitudinal relationship.
+- **D.** Incorrect: A retrospective cohort does not involve investigator assignment of a new randomized intervention.
 
-**Exam clue:** Retrospective cohort mein past exposure ke baad recorded outcomes follow hote hain.
+**Exam clue:** A retrospective cohort follows the recorded sequence from past exposure to later outcomes.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -247,20 +247,20 @@
 - **C.** Each participant's response becomes statistically identical
 - **D.** Sampling with replacement permits the same identifier to be drawn again
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Sampling with replacement permits the same identifier to be drawn again**
 
-- **A.** Galat: No strata specified hain, replacement se stratification establish nahi hoti.
-- **B.** Galat: Yeh exact reverse procedure hai.
-- **C.** Galat: Repeated sampling design response equality guarantee nahi karta.
-- **D.** Sahi: Har draw ke baad identifier pool mein wapas hai, so repeated selection possible hai.
+- **A.** Incorrect: No strata are specified, and replacing an identifier does not establish stratification.
+- **B.** Incorrect: Sampling without replacement is the opposite procedure.
+- **C.** Incorrect: Repeated sampling cannot guarantee identical participant responses.
+- **D.** Correct: Each selected identifier returns to the pool after its draw, so it can be selected again.
 
-**Exam clue:** With replacement mein previous selection next draw se remove nahi hota.
+**Exam clue:** With replacement, a previously selected identifier remains eligible for the next draw.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -273,20 +273,20 @@
 - **C.** Interventional study
 - **D.** Historical document analysis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Interventional study**
 
-- **A.** Galat: Ecological description aggregate population data ko summarize kar sakti hai, intervention assignment mandatory nahi hai.
-- **B.** Galat: Cross-sectional observation ek time point par status record kar sakti hai, intervention assignment define nahi karti.
-- **C.** Sahi: Is design mein investigator intervention assign karta hai, jabki observation-only study mein exposure naturally occur ho sakta hai.
-- **D.** Galat: Ismein past records interpret hote hain, current intervention assign karna zaroori nahi hai.
+- **A.** Incorrect: An ecological description may summarize population-level data without assigning an intervention.
+- **B.** Incorrect: A cross-sectional observation may record status at one time point without investigator assignment.
+- **C.** Correct: In an interventional study the investigator assigns an intervention. In an observational study, exposures may occur naturally.
+- **D.** Incorrect: Historical document analysis examines earlier records and need not assign a current intervention.
 
-**Exam clue:** Interventional study mein exposure investigator assign karta hai.
+**Exam clue:** In an interventional study the investigator assigns the intervention.
 
 **Academic reference:** [Direct source](https://researchmethodsresources.nih.gov/methods/additional)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -299,20 +299,20 @@
 - **C.** Excluded candidates
 - **D.** Published participants
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Enrolled participants**
 
-- **A.** Sahi: Enrolled participants officially study cohort mein entered hote hain according to protocol.
-- **B.** Galat: Screening se eligibility assess hoti hai, candidate necessarily enroll nahi hota hai.
-- **C.** Galat: Excluded candidate enrollment criteria meet nahi karta ya enter nahi hua.
-- **D.** Galat: Published participants standard enrollment status nahi hai.
+- **A.** Correct: Enrolled participants have officially entered the study according to its protocol.
+- **B.** Incorrect: Screening assesses eligibility but does not necessarily mean enrollment has occurred.
+- **C.** Incorrect: Excluded candidates do not enter the study, such as when they fail to meet enrollment criteria.
+- **D.** Incorrect: Published participants is not a standard enrollment status.
 
-**Exam clue:** Screened aur enrolled counts alag rakho.
+**Exam clue:** Keep screened and enrolled participant counts separate.
 
 **Academic reference:** [Direct source](https://equator-network.org/reporting-guidelines/consort/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -325,20 +325,20 @@
 - **C.** Blinding automatically corrects the missing workforce
 - **D.** A larger sample of current staff necessarily represents those who left
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Healthy-worker selection may underestimate adverse effects in the full exposed workforce**
 
-- **A.** Galat: Same job title selection aur other confounders remove nahi karta hai.
-- **B.** Sahi: Currently employed group healthier survivors ko overrepresent kar sakta hai. Departed ill staff missing hain.
-- **C.** Galat: Blinding measurement bias reduce kar sakti hai, absent participants restore nahi karti hai.
-- **D.** Galat: Sample size coverage defect ko automatically fix nahi karta.
+- **A.** Incorrect: A shared job title does not remove selection bias or other confounding.
+- **B.** Correct: Current staff may overrepresent healthier workers who remained employed, while workers who left because of illness are absent.
+- **C.** Incorrect: Blinding may reduce measurement bias but cannot restore missing participants.
+- **D.** Incorrect: Increasing the sample size does not automatically correct gaps in population coverage.
 
 **Exam clue:** Selection can change which exposed workers are represented.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -351,20 +351,20 @@
 - **C.** Describing the study unit as a hospital
 - **D.** Flagging potentially different patient populations across hospitals
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Assuming each individual patient's infection risk follows the observed hospital-level relationship**
 
-- **A.** Galat: Aggregate result ko accurately level-specific report karna appropriate hai.
-- **B.** Sahi: Aggregate association individual relationship establish nahi karti. Ecological inference error possible hai.
-- **C.** Galat: Available information hospital level par hai, so yeh correct description hai.
-- **D.** Galat: Case-mix differences acknowledge karna useful hai.
+- **A.** Incorrect: Reporting an aggregate association at its appropriate level is valid.
+- **B.** Correct: An aggregate relationship does not establish individual relationships. Assuming otherwise risks an ecological inference error.
+- **C.** Incorrect: The available data are at hospital level, so describing hospitals as the study unit is accurate.
+- **D.** Incorrect: Recognizing potential case-mix differences is useful.
 
-**Exam clue:** Aggregate association ko individual causation mat samjho.
+**Exam clue:** Do not treat an aggregate association as individual causation.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -377,20 +377,20 @@
 - **C.** Explanatory trial alone
 - **D.** Cross-sectional census
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Pragmatic trial**
 
-- **A.** Sahi: Pragmatic trial real-world practice conditions mein intervention ka effect evaluate karne par focus karta hai.
-- **B.** Galat: Historical narrative past events interpret karti hai, assigned intervention trial nahi.
-- **C.** Galat: Explanatory trial typically more controlled ideal conditions under efficacy assess karta hai.
-- **D.** Galat: Cross-sectional census selected time point par population status record karta hai.
+- **A.** Correct: A pragmatic trial evaluates intervention effects under real-world practice conditions.
+- **B.** Incorrect: A historical narrative interprets past events rather than assigning an intervention in a trial.
+- **C.** Incorrect: An explanatory trial usually assesses efficacy under more controlled, ideal conditions.
+- **D.** Incorrect: A cross-sectional census records the population's status at a particular time.
 
-**Exam clue:** Pragmatic trial routine practice relevance par focus karta hai.
+**Exam clue:** Pragmatic trials emphasize relevance to routine clinical practice.
 
 **Academic reference:** [Direct source](https://www.bmj.com/content/350/bmj.h2147)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -403,20 +403,20 @@
 - **C.** Comparison group
 - **D.** Sampling frame
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Comparison group**
 
-- **A.** Galat: Data dictionary variable definitions record karta hai.
-- **B.** Galat: Pilot sample feasibility assess karne ke liye use ho sakta hai, comparison group necessarily nahi hai.
-- **C.** Sahi: Comparison group reference outcomes provide karta hai, jisse intervention group ka result contextualize hota hai.
-- **D.** Galat: Sampling frame eligible units ki list hai, treatment group nahi.
+- **A.** Incorrect: A data dictionary records definitions of variables.
+- **B.** Incorrect: A pilot sample may help assess feasibility and need not serve as a comparison group.
+- **C.** Correct: A comparison group provides reference outcomes that help interpret the intervention group's results.
+- **D.** Incorrect: A sampling frame lists eligible units; it is not a treatment group.
 
-**Exam clue:** Comparison group intervention effects interpret karne mein madad karta hai.
+**Exam clue:** A comparison group helps interpret intervention effects.
 
 **Academic reference:** [Direct source](https://researchmethodsresources.nih.gov/methods/additional)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -429,20 +429,20 @@
 - **C.** Total enrolled nurses multiplied by the maximum follow-up for everyone
 - **D.** The number of events without a denominator
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Total person-time actually observed at risk**
 
-- **A.** Galat: Early observed contributions ignore ho jayengi.
-- **B.** Sahi: Person-time variable follow-up periods account karta hai, har participant ke observed at-risk duration ko add karte hain.
-- **C.** Galat: Isse participants who left early ka unobserved time include ho jayega.
-- **D.** Galat: Count alone incidence rate per time establish nahi karta.
+- **A.** Incorrect: Counting only nurses remaining at study end omits the observation time of earlier departures.
+- **B.** Correct: Person-time accounts for varying follow-up durations by adding each participant's actual observed time at risk.
+- **C.** Incorrect: Multiplying everyone by maximum follow-up includes unobserved time for people who left early.
+- **D.** Incorrect: An event count alone does not establish an incidence rate per time.
 
-**Exam clue:** Different follow-up durations mein actual at-risk person-time use karo.
+**Exam clue:** Use actual observed person-time at risk when follow-up durations differ.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -455,20 +455,20 @@
 - **C.** Persistent learning may carry into later periods and cannot be reliably washed out
 - **D.** The workshop can be made reversible simply by changing the group labels
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Persistent learning may carry into later periods and cannot be reliably washed out**
 
-- **A.** Galat: Crossover participants multiple treatments receive kar sakte hain, comparison part hota hai.
-- **B.** Galat: Carryover comparison distort kar sakta hai.
-- **C.** Sahi: Education ka enduring effect next period mein continue reh sakta hai. Crossover reversibility assumption weak ho jati hai.
-- **D.** Galat: Label change participant learning remove nahi karta.
+- **A.** Incorrect: In crossover designs participants may receive multiple treatments in sequence, so comparisons remain central.
+- **B.** Incorrect: Carryover from one intervention period can distort the comparisons in later periods.
+- **C.** Correct: Learning from the workshop may persist into the next period, making a reliable washout unlikely and weakening the reversibility assumption.
+- **D.** Incorrect: Changing group labels cannot remove the learning that has already occurred.
 
-**Exam clue:** Crossover ke liye carryover aur reversibility assess karo.
+**Exam clue:** Assess carryover and reversibility when planning crossover studies.
 
 **Academic reference:** [Direct source](https://researchmethodsresources.nih.gov/methods/additional)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -481,20 +481,20 @@
 - **C.** 10% versus 10%, because both started with same number
 - **D.** 10% versus 30%, requiring assessment of differential missing outcome bias
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. 10% versus 30%, requiring assessment of differential missing outcome bias**
 
-- **A.** Galat: 16 aur 48 counts hain, percentages nahi. Attrition treatment benefit prove nahi karti.
-- **B.** Galat: Yeh retention percentages hain, attrition unequal hai.
-- **C.** Galat: Control loss 48 of 160 hai, not 16.
-- **D.** Sahi: Intervention mein 16 of 160 loss is 10%. Control mein 48 of 160 is 30%. Difference missing outcome bias ka concern raise karta hai.
+- **A.** Incorrect: Sixteen and 48 are event counts rather than percentages. Attrition does not demonstrate treatment benefit.
+- **B.** Incorrect: These are percentages retained, not those lost. Attrition is unequal.
+- **C.** Incorrect: The control group lost 48 of 160 rather than 16.
+- **D.** Correct: The intervention arm lost 16 of 160, or 10%. The control arm lost 48 of 160, or 30%. The difference raises concern about possible bias from missing outcomes.
 
-**Exam clue:** Loss percentages ko original arm denominators se calculate karo.
+**Exam clue:** Calculate loss-to-follow-up percentages using the original arm denominators.
 
 **Academic reference:** [Direct source](https://equator-network.org/reporting-guidelines/consort/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -507,20 +507,20 @@
 - **C.** 1/2 or 50%
 - **D.** 1/16 or 6.25%
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. 1/16 or 6.25%**
 
-- **A.** Galat: Yeh sirf ek stage ki probability hai.
-- **B.** Galat: Dono stages independent conditional probabilities ko multiply karna hai, add ya average nahi.
-- **C.** Galat: 1/4 plus 1/4 inclusion ke liye correct combination nahi hai.
-- **D.** Sahi: Facility selection 1/4 hai, conditional nurse selection 5/20 bhi 1/4 hai. Product 1/16 hai.
+- **A.** Incorrect: This gives only the selection probability for one stage.
+- **B.** Incorrect: Multiply the first-stage probability by the conditional second-stage probability, rather than adding or averaging them.
+- **C.** Incorrect: Adding 1/4 and 1/4 does not yield the overall inclusion probability for these sequential stages.
+- **D.** Correct: The facility selection probability is 1/4 and the conditional selection probability of a nurse is 5/20 = 1/4. Multiplying gives 1/16, or 6.25%.
 
-**Exam clue:** Multistage selection mein conditional probabilities multiply karo.
+**Exam clue:** Multiply the stage selection probabilities, using the conditional probability for later stages.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -535,20 +535,20 @@
 - **C.** 60% observed and 48% minimum full-enrollment if all missing were negative
 - **D.** 80% observed and 68% minimum
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. 60% observed and 48% minimum full-enrollment if all missing were negative**
 
-- **A.** Galat: Full enrollment denominator 150 hai aur lower bound 48% hai.
-- **B.** Galat: Denominators reverse hain.
-- **C.** Sahi: 72 divided by 120 is 60%. Minimum 72 of 150 is 48% if missing all negative. Yeh sensitivity bound hai, observed truth nahi.
-- **D.** Galat: Yeh percentages given counts se calculate nahi hote.
+- **A.** Incorrect: The full-enrollment denominator is 150, giving a lower bound of 48%, not 60%.
+- **B.** Incorrect: The denominators for the observed percentage and the full-enrollment minimum have been reversed.
+- **C.** Correct: The observed percentage is 72 ÷ 120 = 60%. If all missing responses were negative, the full-enrollment percentage would be 72 ÷ 150 = 48%. This is a lower sensitivity bound, not a confirmed true percentage.
+- **D.** Incorrect: Neither percentage follows from the provided counts.
 
-**Exam clue:** Observed-case percentage aur missing-data bound alag report karo.
+**Exam clue:** Report the observed percentage and the missing-data sensitivity bound separately.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -561,20 +561,20 @@
 - **C.** Replace the survey with a longer indefinite question
 - **D.** Specify a clearly defined recall period
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Specify a clearly defined recall period**
 
-- **A.** Galat: Guess se responses comparable nahi banenge.
-- **B.** Galat: More categories timeframe ambiguity resolve nahi karti.
-- **C.** Galat: Length ambiguity ko automatically solve nahi karti.
-- **D.** Sahi: Reference period clear hone se respondents same temporal construct assess karte hain.
+- **A.** Incorrect: Guessing afterward does not make the original responses comparable.
+- **B.** Incorrect: Adding response categories does not resolve ambiguity about the time frame.
+- **C.** Incorrect: A longer question is not necessarily a clearer question.
+- **D.** Correct: Defining the reference period ensures respondents assess the same time-related concept.
 
-**Exam clue:** Vague time words ko exact reference period se replace karo.
+**Exam clue:** Replace vague time words with a defined reference period.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -587,20 +587,20 @@
 - **C.** Correct affected timestamps only from verified documentation and retain an auditable change record
 - **D.** Replace all timestamps with a single convenient date
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Correct affected timestamps only from verified documentation and retain an auditable change record**
 
-- **A.** Galat: Incorrect timestamp longitudinal order affect kar sakta hai, verified correction useful hai.
-- **B.** Galat: Outcome data collection date ka reliable evidence nahi hai.
-- **C.** Sahi: Verified records se correction reconstruct ho sakti hai. Original timestamp aur reason traceable preserve karne chahiye.
-- **D.** Galat: Yeh true chronology destroy karega.
+- **A.** Incorrect: Incorrect timestamps can affect the order of events in a longitudinal study; reliable correction can help.
+- **B.** Incorrect: An outcome score does not provide reliable evidence of the date of data collection.
+- **C.** Correct: Verified records can support reconstruction of the correct dates. Keep the original timestamps and reasons for changes traceable.
+- **D.** Incorrect: Replacing all dates with one convenient date would destroy the true chronology.
 
-**Exam clue:** Data correction mein source and audit trail preserve karo.
+**Exam clue:** Preserve the correction source and an audit trail.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -613,20 +613,20 @@
 - **C.** Inter-rater agreement
 - **D.** Validity
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Resolution**
 
-- **A.** Galat: Diagnostic sensitivity actual disease cases mein positive test proportion hai.
-- **B.** Sahi: Resolution instrument ki finest displayed increment hai. Accuracy reference value se closeness ko describe karti hai.
-- **C.** Galat: Inter-rater agreement observers ke ratings ki consistency describe karta hai.
-- **D.** Galat: Validity evidence indicate karta hai ki measurement intended construct ko meaningfully assess karti hai.
+- **A.** Incorrect: Diagnostic sensitivity is the proportion of people with the condition who test positive.
+- **B.** Correct: Resolution is the smallest displayed increment, whereas accuracy concerns closeness to the reference value.
+- **C.** Incorrect: Inter-rater agreement describes consistency or agreement between observers' ratings.
+- **D.** Incorrect: Validity evidence concerns whether a measurement meaningfully assesses the intended construct.
 
-**Exam clue:** Resolution aur accuracy same property nahi hain.
+**Exam clue:** Resolution and accuracy are different properties.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -639,20 +639,20 @@
 - **C.** The instrument's standard error
 - **D.** The mean score among low-scoring participants
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. The lowest score permitted by its defined scoring rules**
 
-- **A.** Galat: Observed minimum theoretical minimum se higher ho sakti hai.
-- **B.** Sahi: Theoretical minimum scoring rules ke hisab se possible lowest value hai, observed values se independent.
-- **C.** Galat: Standard error uncertainty quantify karta hai.
-- **D.** Galat: Mean minimum possible score nahi hai.
+- **A.** Incorrect: The lowest observed score can be higher than the theoretical minimum.
+- **B.** Correct: The theoretical minimum is the lowest value possible under the scoring rules, regardless of observed values.
+- **C.** Incorrect: Standard error quantifies uncertainty.
+- **D.** Incorrect: The mean is not the lowest possible score.
 
-**Exam clue:** Possible aur observed score range alag hote hain.
+**Exam clue:** Possible and observed score ranges are different.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -665,20 +665,20 @@
 - **C.** A correlation coefficient can directly provide the average difference
 - **D.** The systematic difference is necessarily random error
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. High association does not establish agreement between measurement methods**
 
-- **A.** Galat: Correlation co-movement describe karta hai, exact agreement nahi.
-- **B.** Sahi: Dono devices same ranking follow kar sakte hain but systematic difference readings interchangeability compromise karta hai.
-- **C.** Galat: Average differences separate calculation require karte hain.
-- **D.** Galat: Consistent offset systematic error ka clue hai, random variation alone nahi.
+- **A.** Incorrect: Correlation measures how values vary together rather than their exact agreement.
+- **B.** Correct: Devices may rank people similarly while having a systematic offset that prevents interchangeable use.
+- **C.** Incorrect: The average difference must be calculated separately.
+- **D.** Incorrect: A consistent offset suggests systematic error rather than random variation alone.
 
-**Exam clue:** Correlation aur agreement ko separately assess karo.
+**Exam clue:** Assess correlation and agreement separately.
 
 **Academic reference:** [Direct source](https://pubmed.ncbi.nlm.nih.gov/2868172/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -691,20 +691,20 @@
 - **C.** The sample mean exceeds the possible maximum
 - **D.** Scores cluster at the lowest possible level, limiting ability to distinguish lower values
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Scores cluster at the lowest possible level, limiting ability to distinguish lower values**
 
-- **A.** Galat: Yeh ceiling effect hai, upper end limitation.
-- **B.** Galat: Floor effect defined score range aur distribution se related hai.
-- **C.** Galat: Yeh invalid scoring issue ho sakta hai, floor effect definition nahi.
-- **D.** Sahi: Floor effect mein low end par observations bunch ho jati hain aur lower differences detect karna difficult ho sakta hai.
+- **A.** Incorrect: This describes a ceiling effect, a limitation at the upper end of the scale.
+- **B.** Incorrect: A floor effect involves a defined score range and distribution.
+- **C.** Incorrect: An impossible value may indicate a scoring problem rather than a floor effect.
+- **D.** Correct: A floor effect occurs when observations gather at the low end, making differences at or below that end difficult to distinguish.
 
-**Exam clue:** Floor effect lower boundary par discrimination reduce karta hai.
+**Exam clue:** A floor effect reduces discrimination near the lower boundary.
 
 **Academic reference:** [Direct source](https://www.itl.nist.gov/div898/handbook/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -717,20 +717,20 @@
 - **C.** Structural outcome of zero
 - **D.** Maximum scale score
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Missing value**
 
-- **A.** Sahi: Missing value absent observation represent karta hai. Isko valid score se distinguish karna chahiye.
-- **B.** Galat: Duplicate same record repeat hone ko kehte hain.
-- **C.** Galat: Zero real measured response ho sakta hai, automatically missing nahi.
-- **D.** Galat: Maximum valid value define hai, unanswered item uske equal nahi.
+- **A.** Correct: A missing value represents an absent observation. It should be distinguished from a valid response.
+- **B.** Incorrect: A duplicate is a repeated record, not an unanswered item.
+- **C.** Incorrect: Zero can be a genuine measured value; it does not automatically mean missing.
+- **D.** Incorrect: The maximum score is a defined valid value, not an unanswered item.
 
-**Exam clue:** Missing ko valid zero ke saath confuse mat karo.
+**Exam clue:** Do not confuse missing responses with valid zero values.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -743,20 +743,20 @@
 - **C.** Reconstruct missing words and present them as exact quotations
 - **D.** Delete all participants whose first answer is missing without reporting it
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Document the recording limitation, retain contemporaneous notes and distinguish unrecorded from transcribed material**
 
-- **A.** Sahi: Unrecorded portion verbatim verify nahi ho sakta. Transparent documentation aur accurate source distinction integrity preserve karte hain.
-- **B.** Galat: Fabricated attribution scientific misconduct hai.
-- **C.** Galat: Memory-based reconstruction ko verbatim claim karna inaccurate hai.
-- **D.** Galat: Unexplained exclusions data coverage distort kar sakti hain.
+- **A.** Correct: Unrecorded words cannot be verified as verbatim. Transparent documentation and clear distinctions between sources preserve research integrity.
+- **B.** Incorrect: Attributing fabricated material to a participant is scientific misconduct.
+- **C.** Incorrect: Reconstructing words from memory and presenting them as an exact quotation is inaccurate.
+- **D.** Incorrect: Unexplained exclusions may distort data coverage.
 
-**Exam clue:** Unrecorded material ko verbatim evidence mat bolo.
+**Exam clue:** Do not describe unrecorded material as verbatim evidence.
 
 **Academic reference:** [Direct source](https://obssr.od.nih.gov/sites/g/files/mnhszr296/files/Best_Practices_for_Mixed_Methods_Research.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -769,20 +769,20 @@
 - **C.** Remove the checklist and rely solely on memory
 - **D.** Average incompatible definitions without disclosure
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Clarify operational criteria and recalibrate observers using comparable examples**
 
-- **A.** Sahi: Different event definition measurement variation create karti hai. Shared criteria aur practice agreement improve kar sakte hain.
-- **B.** Galat: Outcome-driven rule measurement integrity compromise karta hai.
-- **C.** Galat: Standardized recording absent hone se comparability reduce ho sakti hai.
-- **D.** Galat: Average se construct difference resolve nahi hota hai.
+- **A.** Correct: Different definitions create measurement differences. Shared criteria and practice on comparable examples may improve agreement.
+- **B.** Incorrect: Choosing a rule according to its outcomes compromises measurement integrity.
+- **C.** Incorrect: Without standardized recording, comparability may decrease.
+- **D.** Incorrect: Averaging incompatible measurements does not resolve differences in the constructs being measured.
 
-**Exam clue:** Operational definition ko observers ke beech align karo.
+**Exam clue:** Align operational definitions among observers.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -795,20 +795,20 @@
 - **C.** +2 to +5.88 units
 - **D.** −3.88 to +7.88 units
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. −3.88 to +7.88 units**
 
-- **A.** Galat: Yeh zero-centered range hai, mean offset +2 omit kiya.
-- **B.** Galat: Mean plus or minus one SD hai, stated 1.96 multiplier use nahi kiya.
-- **C.** Galat: Mean and margin ko endpoints directly treat karna incorrect hai.
-- **D.** Sahi: 1.96 times 3 equals 5.88. Mean 2 minus 5.88 is −3.88 and plus 5.88 is 7.88. Yeh individual differences ka approximate range hai.
+- **A.** Incorrect: This range is centered at zero and omits the +2 average difference.
+- **B.** Incorrect: These endpoints use one standard deviation rather than the specified 1.96 multiplier.
+- **C.** Incorrect: The mean and the calculated margin are not themselves the two endpoints.
+- **D.** Correct: 1.96 × 3 = 5.88. The limits are 2 − 5.88 = −3.88 and 2 + 5.88 = +7.88. They represent an approximate range for individual paired differences under the stated assumptions.
 
-**Exam clue:** Agreement limits paired differences ke mean aur SD se calculate hote hain.
+**Exam clue:** Calculate agreement limits from the mean and standard deviation of paired differences.
 
 **Academic reference:** [Direct source](https://pubmed.ncbi.nlm.nih.gov/2868172/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -821,20 +821,20 @@
 - **C.** Random allocation code
 - **D.** Participant quotation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Participant quotation**
 
-- **A.** Galat: Funding statement support source identify karta hai.
-- **B.** Galat: Effect size numerical magnitude describe karta hai.
-- **C.** Galat: Allocation code experimental grouping se related hai.
-- **D.** Sahi: Quotation participant wording provide karti hai, jisko context aur confidentiality ke saath use karna chahiye.
+- **A.** Incorrect: A funding statement identifies the source of support.
+- **B.** Incorrect: An effect size describes a numerical magnitude.
+- **C.** Incorrect: An allocation code relates to experimental grouping.
+- **D.** Correct: A quotation gives the participant's own wording. Use it with appropriate context and confidentiality.
 
-**Exam clue:** Quotation ko interpretation ka evidence banao, substitute nahi.
+**Exam clue:** A participant quotation can support an interpretation but does not replace analysis.
 
 **Academic reference:** [Direct source](https://obssr.od.nih.gov/sites/g/files/mnhszr296/files/Best_Practices_for_Mixed_Methods_Research.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -847,20 +847,20 @@
 - **C.** Ask all participants to repeat the interviewer's suggested answer
 - **D.** Replace disagreement with the dominant interpretation in the transcript
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Use neutral pauses and allow participants to complete their own responses**
 
-- **A.** Sahi: Interruptions researcher assumptions introduce kar sakti hain. Neutral listening participants ka intended meaning preserve karta hai.
-- **B.** Galat: Speed meaningful responses truncate kar sakti hai.
-- **C.** Galat: Yeh leading response aur bias badha sakta hai.
-- **D.** Galat: Transcript participant statements faithfully preserve karna chahiye.
+- **A.** Correct: Interruptions can introduce the researcher's assumptions. Neutral listening helps preserve the participant's intended meaning.
+- **B.** Incorrect: Speaking faster may cut short meaningful responses.
+- **C.** Incorrect: This may encourage leading responses and increase bias.
+- **D.** Incorrect: A transcript should faithfully retain the participant's statements, including disagreement.
 
-**Exam clue:** Interview mein participant ko apna response poora karne do.
+**Exam clue:** Allow participants to complete their own interview responses.
 
 **Academic reference:** [Direct source](https://obssr.od.nih.gov/sites/g/files/mnhszr296/files/Best_Practices_for_Mixed_Methods_Research.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -873,20 +873,20 @@
 - **C.** The missingness may depend on the symptom being measured, so complete cases can be systematically different
 - **D.** Deletion always preserves representativeness
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. The missingness may depend on the symptom being measured, so complete cases can be systematically different**
 
-- **A.** Galat: Sample size missingness mechanism prove nahi karta.
-- **B.** Galat: Unanswered item symptom absence establish nahi karta hai.
-- **C.** Sahi: Severe fatigue wale respondents missing ho sakte hain. Observed sample symptom severity underrepresent kar sakta hai.
-- **D.** Galat: Deletion selection pattern introduce kar sakti hai.
+- **A.** Incorrect: Sample size cannot establish the mechanism of missingness.
+- **B.** Incorrect: A missing answer does not demonstrate absence of fatigue.
+- **C.** Correct: Participants with severe fatigue may be more likely to have missing responses. The observed cases may therefore underrepresent symptom severity.
+- **D.** Incorrect: Deleting incomplete records may introduce a systematic selection pattern.
 
 **Exam clue:** Why data are missing can matter as much as how many are missing.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -899,20 +899,20 @@
 - **C.** 12
 - **D.** 14
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. 18**
 
-- **A.** Sahi: Items 2 and 4 become 4 and 5. Total 4 plus 4 plus 5 plus 5 equals 18.
-- **B.** Galat: All maximum scores assume karna observed responses ignore karta hai.
-- **C.** Galat: 12 uncorrected original total hai.
-- **D.** Galat: Ismein sirf ek reverse correction partial apply hui hai.
+- **A.** Correct: Items 2 and 4 reverse to 6 − 2 = 4 and 6 − 1 = 5. The total is 4 + 4 + 5 + 5 = 18.
+- **B.** Incorrect: Assuming maximum scores for every item ignores the actual responses.
+- **C.** Incorrect: Twelve is the uncorrected sum of the original responses.
+- **D.** Incorrect: Fourteen can result from applying only one reverse-scoring correction.
 
-**Exam clue:** Negative-keyed items ko prescribed rule se reverse karo before total.
+**Exam clue:** Reverse negatively keyed items according to the prescribed rule before totaling.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -925,20 +925,20 @@
 - **C.** Metadata only
 - **D.** Primary data
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Primary data**
 
-- **A.** Galat: Secondary data pehle kisi aur purpose ya study ke liye collect hua ho sakta hai.
-- **B.** Galat: Interview data individual responses ho sakte hain, aggregate census necessarily nahi.
-- **C.** Galat: Metadata data ke structure ya source ka information hai, interviews ke responses nahi.
-- **D.** Sahi: Primary data investigator current research ke liye directly collect karta hai.
+- **A.** Incorrect: Secondary data may have been collected previously for a different purpose or study.
+- **B.** Incorrect: Interview data may consist of individual responses, not an aggregate census estimate.
+- **C.** Incorrect: Metadata describes data characteristics or sources rather than the interview responses themselves.
+- **D.** Correct: Primary data are collected directly by investigators for their current research.
 
-**Exam clue:** Primary data current research ke liye directly obtained hote hain.
+**Exam clue:** Primary data are obtained directly for the current study.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -951,20 +951,20 @@
 - **C.** A written record of observations and contextual details made during fieldwork
 - **D.** A randomization block code
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. A written record of observations and contextual details made during fieldwork**
 
-- **A.** Galat: Consent signature permission record karta hai, observation narrative nahi.
-- **B.** Galat: P-value model-based inference statistic hai.
-- **C.** Sahi: Field notes observations, context aur researcher reflections capture kar sakti hain.
-- **D.** Galat: Block code treatment allocation ka planning element ho sakta hai.
+- **A.** Incorrect: A consent signature records permission rather than describing an observation.
+- **B.** Incorrect: A p-value is a statistic used in model-based inference.
+- **C.** Correct: Field notes can capture observations, context and researcher reflections during fieldwork.
+- **D.** Incorrect: A block code may be used to plan treatment allocation.
 
-**Exam clue:** Field notes actual setting aur observations record karti hain.
+**Exam clue:** Field notes record the setting and observations.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -977,20 +977,20 @@
 - **C.** 0.28
 - **D.** 0.80
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Approximately 0.58**
 
-- **A.** Galat: Yeh expected chance agreement hai, kappa nahi.
-- **B.** Sahi: Observed agreement 0.80 hai. Expected chance agreement 0.6 times 0.6 plus 0.4 times 0.4 equals 0.52. Kappa 0.28 divided by 0.48 is about 0.58.
-- **C.** Galat: Yeh observed minus expected agreement hai, denominator adjustment missing hai.
-- **D.** Galat: Yeh raw observed agreement hai, chance-adjusted statistic nahi.
+- **A.** Incorrect: 0.52 is the expected chance agreement, not kappa.
+- **B.** Correct: Observed agreement is 0.80. Expected agreement is (0.6 × 0.6) + (0.4 × 0.4) = 0.52. Kappa is (0.80 − 0.52) ÷ (1 − 0.52) = 0.28 ÷ 0.48 ≈ 0.58.
+- **C.** Incorrect: 0.28 is observed minus expected agreement, without the necessary denominator adjustment.
+- **D.** Incorrect: 0.80 is raw observed agreement, not the chance-adjusted statistic.
 
-**Exam clue:** Kappa chance agreement ko account karta hai.
+**Exam clue:** Kappa accounts for chance agreement.
 
 **Academic reference:** [Direct source](https://pmc.ncbi.nlm.nih.gov/articles/PMC3900052/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1003,20 +1003,20 @@
 - **C.** Rounding guarantees increased accuracy to tenths
 - **D.** A different graph makes the rounded values unrounded
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. The displayed resolution is too coarse for the intended measurement change**
 
-- **A.** Galat: Larger sample individual lost resolution recover nahi karta hai.
-- **B.** Sahi: Whole unit rounding tenth-unit variation hide kar sakti hai. Required precision ke liye suitable device chahiye.
-- **C.** Galat: Rounding fine detail remove karti hai, add nahi.
-- **D.** Galat: Graph presentation original measurements reconstruct nahi karti.
+- **A.** Incorrect: A larger sample cannot restore the individual fine-scale information lost through rounding.
+- **B.** Correct: Rounding to whole units can conceal tenth-unit variation. Use an instrument with resolution suited to the intended change.
+- **C.** Incorrect: Rounding removes fine detail rather than adding it.
+- **D.** Incorrect: Changing the graph cannot reconstruct the original measurement values.
 
-**Exam clue:** Instrument resolution ko intended change ke size se match karo.
+**Exam clue:** Match instrument resolution to the size of the intended change.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1029,20 +1029,20 @@
 - **C.** A written rendering of the interview's spoken words as accurately as possible
 - **D.** A future interview schedule
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. A written rendering of the interview's spoken words as accurately as possible**
 
-- **A.** Galat: Means numerical summaries hain, spoken words ka record nahi.
-- **B.** Galat: Interpretation analysis hai, verbatim transcription nahi.
-- **C.** Sahi: Transcript spoken account ko text mein preserve karta hai according to stated transcription conventions.
-- **D.** Galat: Schedule upcoming questions ka plan hai, completed speech record nahi.
+- **A.** Incorrect: Means are numerical summaries, not a written record of spoken words.
+- **B.** Incorrect: Interpretation is part of analysis, not verbatim transcription.
+- **C.** Correct: A verbatim transcript records speech in text according to the stated transcription conventions.
+- **D.** Incorrect: A schedule plans future questions rather than recording completed speech.
 
-**Exam clue:** Transcript participant ke words ko preserve karta hai.
+**Exam clue:** A transcript preserves participants' spoken words.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1057,20 +1057,20 @@
 - **C.** 30/12 or 250%
 - **D.** 30/100 or 30%
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. 12/30 or 40%**
 
-- **A.** Galat: Yeh joint percentage in whole sample hai, conditional percentage nahi.
-- **B.** Sahi: Conditional denominator night-shift records 30 hai. 12 divided by 30 equals 0.40.
-- **C.** Galat: Numerator denominator reverse ho gaye hain.
-- **D.** Galat: Yeh night-shift proportion hai, delay condition nahi.
+- **A.** Incorrect: This is the joint percentage of delayed night-shift records in the whole sample, not the conditional percentage.
+- **B.** Correct: The denominator is 30 night-shift records. Among them, 12 were delayed, so 12 ÷ 30 = 0.40, or 40%.
+- **C.** Incorrect: The numerator and denominator have been reversed.
+- **D.** Incorrect: 30% is the proportion of night-shift records, not the proportion delayed within that group.
 
-**Exam clue:** Conditional question ke specified subgroup ka denominator use karo.
+**Exam clue:** Use the specified subgroup as the denominator for a conditional question.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1083,20 +1083,20 @@
 - **C.** Variance
 - **D.** Midrange
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Trimmed mean**
 
-- **A.** Galat: Mode most frequent value hai, trimming and averaging nahi.
-- **B.** Sahi: Trimmed mean predefined fraction dono tails se exclude karke remaining observations average karta hai. Original data preserve hota hai.
-- **C.** Galat: Variance squared deviations ka measure hai.
-- **D.** Galat: Midrange minimum aur maximum ka average hai, trimmed sample average nahi.
+- **A.** Incorrect: The mode is the most frequent value, not the average after trimming.
+- **B.** Correct: The trimmed mean excludes a predefined proportion from both tails of the ordered distribution and averages the remaining observations. The original data remain preserved.
+- **C.** Incorrect: Variance measures spread using squared deviations.
+- **D.** Incorrect: The midrange is the average of the minimum and maximum, not the mean of a trimmed sample.
 
-**Exam clue:** Trimmed mean ka trimming rule pehle specify karo.
+**Exam clue:** Specify the trimming rule before calculating the trimmed mean.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1109,20 +1109,20 @@
 - **C.** 0.19
 - **D.** 0.81
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. 0.19**
 
-- **A.** Galat: Simple addition both omissions overlap ko double-count karta hai.
-- **B.** Galat: Yeh probability both records have omissions hai, at least one nahi.
-- **C.** Sahi: Neither omission probability 0.9 times 0.9 is 0.81. Complement 1 minus 0.81 equals 0.19.
-- **D.** Galat: Yeh probability neither record has omission hai.
+- **A.** Incorrect: Simply adding the two probabilities double-counts the overlap where both records contain omissions.
+- **B.** Incorrect: 0.01 is the probability both records contain omissions, not at least one.
+- **C.** Correct: The probability neither record has an omission is 0.9 × 0.9 = 0.81. The complementary probability is 1 − 0.81 = 0.19.
+- **D.** Incorrect: 0.81 is the probability neither record contains an omission.
 
-**Exam clue:** At least one ke liye none ka complement useful hai.
+**Exam clue:** For at least one event, calculating the complement of none is useful.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1135,20 +1135,20 @@
 - **C.** Scatter plot without time on either axis
 - **D.** Pie chart
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Time-series line graph**
 
-- **A.** Galat: Box plot distribution summarize karta hai, date sequence preserve nahi karta.
-- **B.** Sahi: Dates aur connected values chronological trend illustrate karte hain.
-- **C.** Galat: Scatter plot two variables ki association show kar sakta hai, dates mandatory nahi.
-- **D.** Galat: Pie chart categories ke proportion show karta hai, temporal sequence nahi.
+- **A.** Incorrect: A box plot summarizes a distribution but does not preserve the sequence of dates.
+- **B.** Correct: Connected measurements at successive dates illustrate trends in chronological order.
+- **C.** Incorrect: A scatter plot may show an association between two variables without a time sequence.
+- **D.** Incorrect: A pie chart shows category proportions rather than chronological order.
 
-**Exam clue:** Chronological points trend dekhne ke liye connect kiye ja sakte hain.
+**Exam clue:** Connect points in chronological order to illustrate a trend.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1161,20 +1161,20 @@
 - **C.** Mean 4 minutes, median 4 minutes
 - **D.** Mean 4.5 minutes, median 10 minutes
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Mean 10 minutes, median 4.5 minutes**
 
-- **A.** Galat: Largest value median nahi hai, central positions use hoti hain.
-- **B.** Sahi: New sum 60 hai, six observations ka mean 10. Middle values 4 and 5 hain, median 4.5. Mean extreme observation se more affected hai.
-- **C.** Galat: Yeh original five values ke summaries hain, new valid value omit hui.
-- **D.** Galat: Dono statistics reverse ho gaye hain.
+- **A.** Incorrect: The largest value is not the median; the middle positions determine it.
+- **B.** Correct: The new sum is 60, and dividing by six gives a mean of 10. The middle values are 4 and 5, so the median is 4.5. The extreme value has a larger effect on the mean.
+- **C.** Incorrect: These describe the original five values, omitting the verified additional observation.
+- **D.** Incorrect: The mean and median have been reversed.
 
-**Exam clue:** Extreme observation mean aur median ko different degree tak affect kar sakta hai.
+**Exam clue:** An extreme value can affect the mean and median to different degrees.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1187,20 +1187,20 @@
 - **C.** 8
 - **D.** 0.89
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. 8**
 
-- **A.** Galat: Yeh sensitivity hai, likelihood ratio nahi.
-- **B.** Galat: Yeh positive likelihood ratio ka reciprocal hai.
-- **C.** Sahi: LR+ sensitivity divided by 1 minus specificity hai. 0.80 divided by 0.10 equals 8.
-- **D.** Galat: Sensitivity divided by specificity formula nahi hai.
+- **A.** Incorrect: 0.80 is sensitivity, not the positive likelihood ratio.
+- **B.** Incorrect: 0.125 is the reciprocal of the positive likelihood ratio.
+- **C.** Correct: LR+ = sensitivity ÷ (1 − specificity) = 0.80 ÷ 0.10 = 8.
+- **D.** Incorrect: Dividing sensitivity by specificity is not the LR+ formula.
 
-**Exam clue:** LR+ sensitivity ko false-positive rate se divide karta hai.
+**Exam clue:** LR+ divides sensitivity by the false-positive rate.
 
 **Academic reference:** [Direct source](https://pmc.ncbi.nlm.nih.gov/articles/PMC4608341/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1213,20 +1213,20 @@
 - **C.** Standard deviation
 - **D.** Quartile
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Decile**
 
-- **A.** Sahi: Deciles cumulative distribution ko ten groups mein divide karne ke cut points hote hain.
-- **B.** Galat: Median halfway position hai, ten groups specify nahi karta.
-- **C.** Galat: SD observations ke spread ko quantify karta hai, ranked tenth cut points nahi.
-- **D.** Galat: Quartiles four groups ke cut points hote hain.
+- **A.** Correct: Deciles are cut points dividing the ordered distribution into ten equal-proportion groups.
+- **B.** Incorrect: The median identifies the halfway position rather than ten groups.
+- **C.** Incorrect: Standard deviation measures spread, not ranked tenth cut points.
+- **D.** Incorrect: Quartiles are four-part distribution cut points.
 
-**Exam clue:** Deciles ten-part distribution cut points hote hain.
+**Exam clue:** Deciles are ten-part distribution cut points.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1239,20 +1239,20 @@
 - **C.** Both have equal density because two classes are shown
 - **D.** 0–5 minutes, density 4 per minute versus 3
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. 0–5 minutes, density 4 per minute versus 3**
 
-- **A.** Galat: Density count divided by width hai, product nahi.
-- **B.** Galat: Unequal class widths mein simple count height comparison misleading ho sakta hai.
-- **C.** Galat: Calculated densities 4 and 3 alag hain.
-- **D.** Sahi: 20 divided by width 5 equals 4. 30 divided by width 10 equals 3. Raw count higher hone se density higher zaroori nahi.
+- **A.** Incorrect: Frequency density equals count divided by class width, not their product.
+- **B.** Incorrect: Comparing raw counts can be misleading when class widths differ.
+- **C.** Incorrect: The calculated densities are 4 and 3, so they are not equal.
+- **D.** Correct: For 0–5 minutes, density = 20 ÷ 5 = 4 per minute. For 5–15 minutes, density = 30 ÷ 10 = 3 per minute. A larger raw count does not guarantee greater density.
 
-**Exam clue:** Unequal widths ke histogram mein density use karo.
+**Exam clue:** Use frequency density when histogram class widths are unequal.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1265,20 +1265,20 @@
 - **C.** The apparent shape can change with bin choice even though underlying measurements are unchanged
 - **D.** Histogram bins must always have exactly one observation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. The apparent shape can change with bin choice even though underlying measurements are unchanged**
 
-- **A.** Galat: Graph grouping variation legitimate ho sakti hai, fabrication evidence nahi.
-- **B.** Galat: Underlying raw data mean bin grouping se change nahi hota.
-- **C.** Sahi: Bin width grouping change karti hai. Visual pattern compare karne ke liye consistent bins aur data context dekho.
-- **D.** Galat: Bins intervals represent karte hain and may contain multiple observations.
+- **A.** Incorrect: Changing graph grouping can be legitimate and does not establish fabrication.
+- **B.** Incorrect: Grouping measurements into different bins does not change the underlying raw-data mean.
+- **C.** Correct: Changing bin widths changes how values are grouped and may alter the apparent distribution shape. Compare consistent bins alongside the data context.
+- **D.** Incorrect: Bins represent intervals and may contain multiple observations.
 
-**Exam clue:** Histogram appearance bin design se influence ho sakti hai.
+**Exam clue:** Histogram appearance can be influenced by bin design.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1291,20 +1291,20 @@
 - **C.** Symmetric distribution by necessity
 - **D.** Bimodal distribution
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Bimodal distribution**
 
-- **A.** Galat: Unimodal mein ek main peak hota hai.
-- **B.** Galat: Uniform mein frequencies roughly evenly spread hoti hain.
-- **C.** Galat: Two peaks symmetric ho sakti hain, but symmetry mandatory nahi.
-- **D.** Sahi: Do distinct peaks hone par distribution bimodal ho sakti hai.
+- **A.** Incorrect: A unimodal distribution has one main peak.
+- **B.** Incorrect: A uniform distribution has frequencies spread roughly evenly.
+- **C.** Incorrect: Two peaks may be symmetrical, but symmetry is not required.
+- **D.** Correct: A distribution with two distinct prominent peaks may be bimodal.
 
-**Exam clue:** Bimodal mein do prominent peaks hote hain.
+**Exam clue:** Bimodal means having two prominent peaks.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1317,20 +1317,20 @@
 - **C.** Conditional probability
 - **D.** Sampling variance
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Marginal probability**
 
-- **A.** Sahi: Marginal probability row ya column total ko overall total se relate karti hai, without restricting other variable.
-- **B.** Galat: Joint probability dono specified events ke intersection ko assess karti hai.
-- **C.** Galat: Conditional probability specified subgroup condition ke andar calculate hoti hai.
-- **D.** Galat: Sampling variance repeated sample estimates ki variability describe karti hai.
+- **A.** Correct: Marginal probability relates a row or column total to the overall total without restricting the other variable.
+- **B.** Incorrect: Joint probability concerns the intersection of two specified events.
+- **C.** Incorrect: Conditional probability is calculated within the specified subgroup or condition.
+- **D.** Incorrect: Sampling variance describes variability of estimates across repeated samples.
 
-**Exam clue:** Marginal probability mein other variable ke across total consider karo.
+**Exam clue:** For marginal probability, consider the total across the other variable.
 
 **Academic reference:** [Direct source](https://openstax.org/books/statistics/pages/3-4-contingency-tables)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1343,20 +1343,20 @@
 - **C.** Percentage
 - **D.** Odds
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Percentage**
 
-- **A.** Galat: Raw frequency actual count hai, denominator se divide nahi hua.
-- **B.** Galat: Variance squared deviations ka spread measurement hai.
-- **C.** Sahi: Proportion ko 100 se multiply karke percentage milta hai.
-- **D.** Galat: Odds event probability ko non-event probability se compare karta hai.
+- **A.** Incorrect: Raw frequency is the actual count without division by a denominator.
+- **B.** Incorrect: Variance measures spread using squared deviations.
+- **C.** Correct: Percentage is obtained by multiplying a proportion by 100.
+- **D.** Incorrect: Odds compare the probability of an event with that of its complement.
 
-**Exam clue:** Percentage per hundred expression hai.
+**Exam clue:** A percentage is an expression per hundred.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1369,20 +1369,20 @@
 - **C.** Replace it with the mean of the remaining four without disclosure
 - **D.** Round it down to 15 because most values are shorter
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Retain the observed duration and select summaries suited to the distribution**
 
-- **A.** Sahi: Verified valid observation ko bina justification remove karna biased ho sakta hai. Distribution ke liye appropriate summary report karna chahiye.
-- **B.** Galat: Unusually long observation necessarily error nahi hai.
-- **C.** Galat: Yeh verified data ko invented value se replace karta hai.
-- **D.** Galat: Rounding actual recorded duration distort karegi.
+- **A.** Correct: Removing a verified valid observation without justification may introduce bias. Retain it and choose summaries appropriate to the distribution.
+- **B.** Incorrect: An unusually long observation is not necessarily an error.
+- **C.** Incorrect: This would replace verified data with an invented value.
+- **D.** Incorrect: Rounding the duration down would distort the original measurement.
 
-**Exam clue:** Valid extreme values ko chosen summary ke saath transparently report karo.
+**Exam clue:** Report valid extreme values transparently with suitable summary statistics.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1395,20 +1395,20 @@
 - **C.** Pie chart
 - **D.** Contingency table
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Dot plot**
 
-- **A.** Sahi: Dot plot individual observations ko marks ke form mein show karta hai.
-- **B.** Galat: Line chart typically time ya ordered value patterns connect karta hai.
-- **C.** Galat: Pie chart categories ke proportions sectors mein show karta hai.
-- **D.** Galat: Contingency table categorical variables ke joint counts display karta hai.
+- **A.** Correct: A dot plot displays individual numerical observations as marks.
+- **B.** Incorrect: A line chart typically links values across time or another ordered variable.
+- **C.** Incorrect: A pie chart displays category proportions as sectors.
+- **D.** Incorrect: A contingency table displays joint counts for categorical variables.
 
-**Exam clue:** Dot plot small numerical dataset ki individual values dikha sakta hai.
+**Exam clue:** Dot plots can show individual values in a small numerical dataset.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1421,20 +1421,20 @@
 - **C.** 7:16
 - **D.** 7:4
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. 7:4**
 
-- **A.** Galat: 25 to 20 complete-to-absent ka ratio hai.
-- **B.** Galat: Yeh absent to partially complete ka reverse ratio hai.
-- **C.** Galat: 35 to 80 sample-denominator ratio hai, absent denominator nahi.
-- **D.** Sahi: 35 to 20 ko 5 se divide karke 7:4 milta hai.
+- **A.** Incorrect: 25:20 is complete to absent, not partially complete to absent.
+- **B.** Incorrect: 4:7 reverses the requested order.
+- **C.** Incorrect: 35:80 compares partially complete records with the entire sample rather than absent records.
+- **D.** Correct: Divide the ratio 35:20 by 5 to obtain 7:4.
 
-**Exam clue:** Ratio mein named numerator aur denominator order maintain karo.
+**Exam clue:** Maintain the order of the two named categories in a ratio.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1447,20 +1447,20 @@
 - **C.** 0.36
 - **D.** 0.82
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. 0.82**
 
-- **A.** Galat: Probability 1 se greater nahi ho sakti.
-- **B.** Galat: Yeh omission event ki probability hai, complement nahi.
-- **C.** Galat: Probability double karna complement calculation nahi hai.
-- **D.** Sahi: Complement 1 minus 0.18 equals 0.82 hai.
+- **A.** Incorrect: A probability cannot exceed 1.
+- **B.** Incorrect: 0.18 is the event probability, not its complement.
+- **C.** Incorrect: Doubling the event probability does not calculate its complement.
+- **D.** Correct: The complement is 1 − 0.18 = 0.82.
 
-**Exam clue:** Complement ke liye 1 minus event probability use karo.
+**Exam clue:** Calculate a complement by subtracting the event probability from 1.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1473,20 +1473,20 @@
 - **C.** A is a subset of B
 - **D.** B is a subset of A
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. B is a subset of A**
 
-- **A.** Galat: B ke members dono courses mein overlap hain, so disjoint nahi hain.
-- **B.** Galat: Some A-only nurses indicate sets necessarily equal nahi.
-- **C.** Galat: Yeh reverse claim course A-only nurses ke against hai.
-- **D.** Sahi: B ke sab members A mein hain, lekin A ke sab B mein hona required nahi hai.
+- **A.** Incorrect: Members of B also belong to A, so the courses are not disjoint.
+- **B.** Incorrect: Some members belong only to A, so the sets are not equal.
+- **C.** Incorrect: This reverse relationship contradicts the presence of A-only members.
+- **D.** Correct: Every member of B also belongs to A, but not every member of A must belong to B.
 
-**Exam clue:** Subset relation direction ko statements se read karo.
+**Exam clue:** Determine the direction of the subset relationship from the stated facts.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1499,20 +1499,20 @@
 - **C.** 0
 - **D.** 1
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. 0**
 
-- **A.** Galat: Probability standard scale 0 to 1 ke outside nahi hoti hai.
-- **B.** Galat: 0.5 ek half chance represent karta hai.
-- **C.** Sahi: Impossible event probability zero hai.
-- **D.** Galat: Probability one certainty ko represent karti hai.
+- **A.** Incorrect: Standard probability values lie between 0 and 1.
+- **B.** Incorrect: 0.5 represents an even chance.
+- **C.** Correct: An impossible event has probability zero.
+- **D.** Incorrect: Probability one represents certainty under the model.
 
-**Exam clue:** Impossible event ki probability zero hoti hai.
+**Exam clue:** An impossible event has probability zero.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1525,20 +1525,20 @@
 - **C.** The second score because 80 exceeds 72
 - **D.** The first score is below its mean
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. The first score, z = 2 versus z = 1**
 
-- **A.** Sahi: First (72 minus 60) divided by 6 equals 2. Second (80 minus 70) divided by 10 equals 1. Standardized comparison first ko favor karti hai.
-- **B.** Galat: Above-mean distance in SD units different hai.
-- **C.** Galat: Raw values different reference distributions ko ignore karte hain.
-- **D.** Galat: 72 reference mean 60 se above hai.
+- **A.** Correct: The first z-score is (72 − 60) ÷ 6 = 2. The second is (80 − 70) ÷ 10 = 1. The first is further above its reference mean.
+- **B.** Incorrect: Their distances above their means differ in standard deviation units.
+- **C.** Incorrect: Raw scores ignore the different reference distributions.
+- **D.** Incorrect: 72 is above the reference mean of 60.
 
-**Exam clue:** Different distributions mein standardized distance compare karo.
+**Exam clue:** Compare standardized distances across different distributions.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1551,20 +1551,20 @@
 - **C.** Exclude all high-risk patients from both wards without stating it
 - **D.** Compare unadjusted overall falls only
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Direct standardization using common stratum weights**
 
-- **A.** Galat: Count alone risk groups ka size ignore karta hai.
-- **B.** Sahi: Common age ya risk weights use karne se case-mix difference ka comparison influence reduce ho sakta hai, provided stratum-specific rates valid hain.
-- **C.** Galat: Yeh target population change karega and relevant patients remove karega.
-- **D.** Galat: Crude rates case-mix variation reflect kar sakte hain.
+- **A.** Incorrect: Raw event counts ignore the size of risk groups and their denominators.
+- **B.** Correct: Using common age or risk weights can reduce the influence of case-mix differences on comparisons, provided the stratum-specific rates are valid.
+- **C.** Incorrect: Excluding high-risk patients changes the target population and removes relevant patients.
+- **D.** Incorrect: Crude rates may reflect case-mix variation rather than comparable risks.
 
-**Exam clue:** Standardization comparison ke liye common population weights use karti hai.
+**Exam clue:** Standardization uses common population weights for comparison.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/nchs/hus/sources-definitions/age-adjustment.htm)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1579,20 +1579,20 @@
 - **C.** The event definitely occurred on the last observation date
 - **D.** The event can never occur afterward
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. The event time is only known to exceed the observed follow-up time**
 
-- **A.** Sahi: Right-censoring mein exact event time unknown hai, but known event-free time contributes to appropriate analysis.
-- **B.** Galat: Identity confidentiality aur censoring of time-to-event separate concepts hain.
-- **C.** Galat: Last contact event time prove nahi karta hai.
-- **D.** Galat: Observation end future event exclude nahi karta hai.
+- **A.** Correct: For right censoring, the exact event time is unknown. The observed event-free follow-up still contributes information to an appropriate time-to-event analysis.
+- **B.** Incorrect: Confidentiality of identity and censoring of event times are distinct concepts.
+- **C.** Incorrect: The date of last contact does not establish that an event occurred on that date.
+- **D.** Incorrect: Ending observation does not rule out an event occurring later.
 
-**Exam clue:** Right censoring known follow-up tak information preserve karta hai.
+**Exam clue:** Right censoring retains information up to the known follow-up time.
 
 **Academic reference:** [Direct source](https://itl.nist.gov/div898/handbook/apr/section2/apr215.htm)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1605,20 +1605,20 @@
 - **C.** 30% and 10 percentage points
 - **D.** 25% and 15 percentage points
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. 30% and 10 percentage points**
 
-- **A.** Galat: Risk ratio 0.75 intervention absolute risk 75% nahi hai.
-- **B.** Galat: 25% relative reduction hai, absolute difference 10 points hai.
-- **C.** Sahi: Intervention risk 0.75 times 40% is 30%. ARR 40 minus 30 is 10 percentage points.
-- **D.** Galat: Relative reduction 25% hai, intervention absolute risk 25% nahi.
+- **A.** Incorrect: A risk ratio of 0.75 does not mean an intervention risk of 75%.
+- **B.** Incorrect: 25% is the relative reduction; the absolute difference is 10 percentage points.
+- **C.** Correct: The intervention risk is 0.75 × 40% = 30%. The absolute risk reduction is 40% − 30% = 10 percentage points.
+- **D.** Incorrect: The relative reduction is 25%, but the intervention's absolute risk is not 25%.
 
-**Exam clue:** Relative effect ko baseline risk se translate karo.
+**Exam clue:** Translate relative effects using the baseline risk.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1631,20 +1631,20 @@
 - **C.** 0.81
 - **D.** 0.90
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. 0.81**
 
-- **A.** Galat: 2/20 event fraction 0.10 hai, directly 0.90 minus 0.10 subtract karna product rule nahi hai.
-- **B.** Galat: Yeh conditional event fraction hai, cumulative survival estimate nahi.
-- **C.** Sahi: Conditional survival is (20 minus 2)/20 = 0.90. Previous survival 0.90 times 0.90 equals 0.81.
-- **D.** Galat: Events at this time point survival estimate reduce karte hain, previous value unchanged nahi.
+- **A.** Incorrect: 2/20 = 0.10 is the conditional event fraction. Simply subtracting this from the previous survival estimate does not follow the product rule.
+- **B.** Incorrect: 0.10 is the conditional event fraction rather than cumulative survival.
+- **C.** Correct: Conditional survival is (20 − 2) ÷ 20 = 0.90. Multiply the previous survival estimate by 0.90, giving 0.90 × 0.90 = 0.81.
+- **D.** Incorrect: Events at this time point reduce the survival estimate rather than leaving it unchanged.
 
-**Exam clue:** Kaplan–Meier mein successive conditional survival probabilities multiply hoti hain.
+**Exam clue:** Kaplan–Meier multiplies successive conditional survival probabilities.
 
 **Academic reference:** [Direct source](https://itl.nist.gov/div898/handbook/apr/section2/apr215.htm)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1657,20 +1657,20 @@
 - **C.** McNemar test
 - **D.** Kruskal–Wallis test
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Kruskal–Wallis test**
 
-- **A.** Galat: Paired mean differences aur suitable distribution chahiye, four independent groups nahi.
-- **B.** Galat: Friedman related/repeated blocks ke rank comparison ke liye hai.
-- **C.** Galat: McNemar paired binary data ka test hai.
-- **D.** Sahi: Kruskal–Wallis independent groups ke rank distributions compare kar sakta hai.
+- **A.** Incorrect: A paired t test evaluates paired mean differences under appropriate assumptions, not four independent ordinal groups.
+- **B.** Incorrect: The Friedman test compares ranks in related or repeated blocks.
+- **C.** Incorrect: McNemar's test is designed for paired binary responses.
+- **D.** Correct: Kruskal–Wallis is a rank-based test comparing independent groups.
 
-**Exam clue:** Independent multiple rank groups mein Kruskal–Wallis consider karo.
+**Exam clue:** For rank comparisons among multiple independent groups, consider Kruskal–Wallis.
 
 **Academic reference:** [Direct source](https://itl.nist.gov/div898/handbook/prc/section4/prc41.htm)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1683,20 +1683,20 @@
 - **C.** Pearson chi-square for independent groups
 - **D.** Friedman test
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Friedman test**
 
-- **A.** Galat: Ordinal repeated three-category outcome ko handle nahi karta hai.
-- **B.** Galat: Independent groups assume karta hai, same nurses repeated ratings independent nahi.
-- **C.** Galat: Repeated participant dependence ignore karega.
-- **D.** Sahi: Friedman related groups ya repeated ranks assess karta hai and participant blocks preserve karta hai.
+- **A.** Incorrect: A two-sample proportion test does not fit three related ordinal ratings.
+- **B.** Incorrect: Kruskal–Wallis assumes independent groups, whereas the same nurses provide repeated ratings.
+- **C.** Incorrect: An ordinary independence test would ignore the dependence of repeated ratings within participants.
+- **D.** Correct: The Friedman test compares related groups or repeated ranks while preserving participant blocks.
 
-**Exam clue:** Repeated ordinal conditions ke liye Friedman relevant hai.
+**Exam clue:** Friedman is aligned with repeated ordinal conditions.
 
 **Academic reference:** [Direct source](https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/friedman.htm)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1709,20 +1709,20 @@
 - **C.** The second interval proves its participants had no variability
 - **D.** Both have identical precision because the point estimates match
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. The second interval, because its width is smaller**
 
-- **A.** Sahi: First width 6 aur second width 2 hai. Narrower interval more precise estimate indicate karta hai under assumptions.
-- **B.** Galat: Endpoint position precision establish nahi karti, width important hai.
-- **C.** Galat: Narrow interval zero participant variability prove nahi karta.
-- **D.** Galat: Same estimate uncertainty differ kar sakti hai.
+- **A.** Correct: The first interval has width 6 and the second width 2. The narrower interval indicates greater precision under the stated assumptions.
+- **B.** Incorrect: An endpoint closer to zero does not establish precision; interval width matters.
+- **C.** Incorrect: A narrow interval does not establish zero variability among participants.
+- **D.** Incorrect: Identical estimates may have different uncertainty.
 
-**Exam clue:** Interval width reported uncertainty ko compare karne mein help karti hai.
+**Exam clue:** Interval width helps compare reported uncertainty.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1735,20 +1735,20 @@
 - **C.** Both ratios are 0.5
 - **D.** Risk ratio 2.67 and odds ratio 2.0
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Risk ratio 2.0 and odds ratio approximately 2.67**
 
-- **A.** Sahi: Risks 0.40 and 0.20 ka ratio 2 hai. Odds 40/60 divided by 20/80 equals 2.67 approximately.
-- **B.** Galat: Outcome common hai, odds non-event denominators use karta hai so difference hota hai.
-- **C.** Galat: Yeh inverse risk ratio hai, intervention versus control direction nahi.
-- **D.** Galat: Risk aur odds calculations reverse ho gaye hain.
+- **A.** Correct: Risk ratio = 0.40 ÷ 0.20 = 2. Odds ratio = (40/60) ÷ (20/80) ≈ 2.67.
+- **B.** Incorrect: Because the outcome is common, the use of non-event denominators makes the odds ratio differ from the risk ratio.
+- **C.** Incorrect: 0.5 is the inverse risk ratio, not the specified direction of intervention versus control.
+- **D.** Incorrect: The risk ratio and odds ratio have been reversed.
 
-**Exam clue:** Common outcomes mein odds ratio risk ratio se appreciably differ kar sakta hai.
+**Exam clue:** For common outcomes, odds ratios can differ appreciably from risk ratios.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1761,20 +1761,20 @@
 - **C.** Sampling frame
 - **D.** Confidence interval
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Point estimate**
 
-- **A.** Galat: Tool measurement obtain karta hai, numerical estimator necessarily nahi.
-- **B.** Sahi: Point estimate ek sample-based number hota hai jo unknown parameter estimate karta hai.
-- **C.** Galat: Frame selection list hai, estimator output nahi.
-- **D.** Galat: Interval multiple plausible values ka range provide karta hai, single value nahi.
+- **A.** Incorrect: A data collection tool obtains measurements but is not necessarily a numerical estimate.
+- **B.** Correct: A point estimate is a single number calculated from a sample to estimate an unknown population parameter.
+- **C.** Incorrect: A sampling frame is a selection list, not the output of an estimator.
+- **D.** Incorrect: A confidence interval expresses uncertainty through a range, not just a single estimate.
 
-**Exam clue:** Point estimate ek number hai, interval uncertainty show karta hai.
+**Exam clue:** A point estimate is one number; an interval shows its uncertainty.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1787,20 +1787,20 @@
 - **C.** One-sample t test
 - **D.** Two-sample independent t test
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. One-sample t test**
 
-- **A.** Galat: Paired test do related measurements ke differences ke liye use hota hai.
-- **B.** Galat: McNemar paired binary responses ke liye hai, continuous mean nahi.
-- **C.** Sahi: One sample mean ko specified benchmark se compare karne ke liye t statistic use ho sakta hai.
-- **D.** Galat: Do separate groups compare karne ke liye hai, yahan one sample hai.
+- **A.** Incorrect: A paired t test is used for differences between two related measurements.
+- **B.** Incorrect: McNemar's test addresses paired binary responses, not a continuous mean.
+- **C.** Correct: A one-sample t test can compare a sample mean against a specified benchmark under the given assumptions.
+- **D.** Incorrect: A two-sample independent t test compares two separate samples, but only one is present here.
 
-**Exam clue:** Test selection samples ki number aur pairing par depend karti hai.
+**Exam clue:** Test choice depends on the number of samples and whether observations are paired.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1813,20 +1813,20 @@
 - **C.** Residual variance
 - **D.** Outcome variable only
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Predictor variable**
 
-- **A.** Galat: Confidence coefficient interval procedure ka confidence level hai.
-- **B.** Sahi: Predictor explanatory information provide karta hai, outcome model karne mein use hota hai.
-- **C.** Galat: Residual variance unexplained spread describe karti hai.
-- **D.** Galat: Outcome predicted ya explained response hota hai, predictor distinct role hai.
+- **A.** Incorrect: The confidence coefficient relates to the confidence level of an interval procedure.
+- **B.** Correct: A predictor provides explanatory or predictive information for modeling the outcome.
+- **C.** Incorrect: Residual variance describes unexplained spread in the outcome.
+- **D.** Incorrect: The response or outcome is what the model predicts or explains; the predictor has a distinct role.
 
-**Exam clue:** Regression mein predictor aur response roles identify karo.
+**Exam clue:** Identify the predictor and response in a regression model.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1839,20 +1839,20 @@
 - **C.** The result is useless and should not be reported
 - **D.** The estimate is inconclusive about direction and practical importance
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. The estimate is inconclusive about direction and practical importance**
 
-- **A.** Galat: Equivalence result prespecified margin aur appropriate analysis se establish hota hai, wide interval enough nahi.
-- **B.** Galat: Harm bhi interval mein hai, direction clear nahi.
-- **C.** Galat: Uncertainty itself valuable evidence hai.
-- **D.** Sahi: Wide interval benefit aur harm dono ke compatible values contain karta hai. Uncertainty transparently report karna chahiye.
+- **A.** Incorrect: Equivalence requires a prespecified margin and appropriate analysis. A wide interval alone cannot establish it.
+- **B.** Incorrect: Clinically meaningful harm is also within the interval, so the direction is uncertain.
+- **C.** Incorrect: Uncertainty itself provides valuable information and should be reported.
+- **D.** Correct: The wide interval includes values consistent with both benefit and harm. Report the uncertainty transparently.
 
-**Exam clue:** Imprecise estimate ko no-effect proof mat samjho.
+**Exam clue:** Do not interpret an imprecise estimate as proof of no effect.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1865,20 +1865,20 @@
 - **C.** Sampling weight
 - **D.** Residual
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Fitted value**
 
-- **A.** Sahi: Fitted value regression model ka estimated outcome hai for specified predictor.
-- **B.** Galat: Prevalence condition ka population proportion hai, regression prediction necessarily nahi.
-- **C.** Galat: Weight observation representation adjust kar sakta hai, predicted value nahi.
-- **D.** Galat: Residual observed minus fitted outcome ka difference hai.
+- **A.** Correct: A fitted value is the estimated outcome from the regression model for a specified predictor value.
+- **B.** Incorrect: Prevalence is a population proportion with a condition, not necessarily a regression prediction.
+- **C.** Incorrect: A sampling weight can adjust how an observation represents a population, not predict the outcome.
+- **D.** Incorrect: A residual is the difference between observed and fitted outcomes.
 
-**Exam clue:** Predicted value aur residual alag quantities hain.
+**Exam clue:** A predicted value and a residual are distinct quantities.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1891,20 +1891,20 @@
 - **C.** Eligibility criterion
 - **D.** Test statistic
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Test statistic**
 
-- **A.** Galat: Concealment future treatment assignment ko hide karta hai.
-- **B.** Galat: Dictionary variables ke labels aur rules define karta hai.
-- **C.** Galat: Eligibility criterion participant selection rule hai.
-- **D.** Sahi: Test statistic sample information ko summarize karke specified null distribution se compare karne mein help karta hai.
+- **A.** Incorrect: Allocation concealment hides upcoming treatment assignments.
+- **B.** Incorrect: A data dictionary defines variables, their labels and coding rules.
+- **C.** Incorrect: An eligibility criterion defines participant selection requirements.
+- **D.** Correct: A test statistic summarizes sample information and can be compared with its distribution under the specified null model.
 
-**Exam clue:** Test statistic evidence ko statistical model ke context mein compare karta hai.
+**Exam clue:** A test statistic evaluates evidence within a statistical model.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1917,20 +1917,20 @@
 - **C.** Event probability multiplied by 100
 - **D.** The average of event and non-event counts
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. The probability of the event divided by the probability of its non-occurrence**
 
-- **A.** Galat: Non-event count alone ratio establish nahi karta.
-- **B.** Sahi: Odds p divided by 1 minus p hai, not the same as probability.
-- **C.** Galat: Yeh percentage hai, odds nahi.
-- **D.** Galat: Average odds definition nahi hai.
+- **A.** Incorrect: The non-event count alone cannot establish a ratio.
+- **B.** Correct: Odds equal p ÷ (1 − p) and are distinct from probability itself.
+- **C.** Incorrect: Multiplying event probability by 100 gives a percentage, not odds.
+- **D.** Incorrect: An average of counts is not the definition of odds.
 
-**Exam clue:** Odds event aur non-event chance ka ratio hai.
+**Exam clue:** Odds are the ratio of an event's probability to that of its non-occurrence.
 
 **Academic reference:** [Direct source](https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1943,20 +1943,20 @@
 - **C.** Nonconstant residual variance
 - **D.** A fixed outcome mean for all predictor values
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Nonconstant residual variance**
 
-- **A.** Galat: Residual pattern measurement validity guarantee nahi karta.
-- **B.** Galat: Residual spread pattern recruitment design prove nahi karta.
-- **C.** Sahi: Residual spread fitted level ke saath grow ho raha hai, so heteroscedasticity possible hai.
-- **D.** Galat: Fitted values predictor ke saath change ho sakte hain, variance concern distinct hai.
+- **A.** Incorrect: A residual pattern does not guarantee valid measurements.
+- **B.** Incorrect: The residual spread pattern does not establish the recruitment design.
+- **C.** Correct: Residual spread increases with fitted values, suggesting possible heteroscedasticity, or nonconstant variance.
+- **D.** Incorrect: Fitted outcome values may vary with predictors. The issue here is variation in residual spread.
 
-**Exam clue:** Residual spread plot se nonconstant variance assess kar sakte hain.
+**Exam clue:** A residual spread plot can help assess nonconstant variance.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1969,20 +1969,20 @@
 - **C.** Interquartile range of past observations alone
 - **D.** Confidence interval for mean response
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Prediction interval**
 
-- **A.** Galat: Past minimum–maximum future individual prediction procedure nahi hai.
-- **B.** Sahi: Prediction interval future observation variability aur mean estimation uncertainty ko include kar sakta hai.
-- **C.** Galat: IQR sample middle half summarize karta hai, model-based future response interval necessarily nahi.
-- **D.** Galat: Yeh model mean estimate ki uncertainty describe karta hai, individual future response ka full spread nahi.
+- **A.** Incorrect: The observed minimum and maximum are not a procedure for predicting a future individual value.
+- **B.** Correct: A prediction interval can include both future observation variability and uncertainty in the estimated mean.
+- **C.** Incorrect: An interquartile range describes the central half of a sample rather than a model-based interval for a future response.
+- **D.** Incorrect: A confidence interval for the mean describes uncertainty in the mean estimate, not the full variability of individual future observations.
 
-**Exam clue:** Prediction interval individual future response ke liye hota hai.
+**Exam clue:** A prediction interval concerns an individual future response.
 
 **Academic reference:** [Direct source](https://itl.nist.gov/div898/handbook/pmd/section5/pmd512.htm)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -1995,20 +1995,20 @@
 - **C.** Wilcoxon signed-rank test
 - **D.** Pearson correlation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Wilcoxon signed-rank test**
 
-- **A.** Galat: Repeated paired scores ko independent treat karna incorrect hai.
-- **B.** Galat: Independent samples ke ranks compare karta hai, pairing preserve nahi karta.
-- **C.** Sahi: Signed ranks paired differences ka direction aur magnitude ranks use karte hain, symmetry condition context mein relevant hai.
-- **D.** Galat: Association measure before-after systematic level change test ka direct substitute nahi.
+- **A.** Incorrect: Repeated paired scores should not be treated as independent.
+- **B.** Incorrect: Mann–Whitney U compares ranks of independent samples without preserving the pairing.
+- **C.** Correct: The signed-rank test considers the direction and ranked magnitude of paired differences. The approximate symmetry assumption matters here.
+- **D.** Incorrect: Correlation measures association and is not a direct substitute for testing a systematic before-and-after change.
 
-**Exam clue:** Pairing ko analysis mein preserve karo.
+**Exam clue:** Preserve the pairing in analysis.
 
 **Academic reference:** [Direct source](https://itl.nist.gov/div898/software/dataplot/refman1/auxillar/signrank.htm)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2021,20 +2021,20 @@
 - **C.** Only equality to the observed sample mean
 - **D.** Departures in either direction
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Departures in either direction**
 
-- **A.** Galat: Yeh one-direction alternative hai.
-- **B.** Galat: Yeh bhi one-direction alternative hai.
-- **C.** Galat: Test specified null value assess karta hai, sample mean automatically null nahi.
-- **D.** Sahi: Two-tailed test higher aur lower dono directions ke departures consider karta hai.
+- **A.** Incorrect: This is a one-direction alternative.
+- **B.** Incorrect: This is also a one-direction alternative.
+- **C.** Incorrect: The test evaluates a specified null parameter; the observed sample mean is not automatically its null value.
+- **D.** Correct: A two-tailed test considers departures above and below the specified null value.
 
-**Exam clue:** Two-tailed test dono directions cover karta hai.
+**Exam clue:** Two-tailed tests cover both directions.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2047,20 +2047,20 @@
 - **C.** Automatically exclude the group with a lower effect
 - **D.** Present only an overall average as if effects were identical
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Report and interpret group-specific effect estimates with appropriate uncertainty**
 
-- **A.** Galat: P-value effect magnitude nahi hai.
-- **B.** Sahi: Interaction effect modification suggest kar sakta hai. Group-specific estimates practical interpretation improve karte hain.
-- **C.** Galat: Post hoc exclusion bias introduce kar sakti hai.
-- **D.** Galat: Average subgroup variation hide kar sakta hai.
+- **A.** Incorrect: A p-value does not measure effect magnitude.
+- **B.** Correct: An interaction may suggest effect modification. Group-specific estimates and their uncertainty help practical interpretation.
+- **C.** Incorrect: Post hoc exclusion can introduce bias.
+- **D.** Incorrect: An overall average may conceal differences between subgroups.
 
-**Exam clue:** Interaction ko subgroup effects aur uncertainty ke saath interpret karo.
+**Exam clue:** Interpret interactions using subgroup-specific effects and uncertainty.
 
 **Academic reference:** [Direct source](https://assets.openstax.org/oscms-prodcms/media/documents/Introductory_Statistics_2e_-_WEB.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2073,20 +2073,20 @@
 - **C.** Superiority is proven because the lower limit is negative
 - **D.** Noninferiority fails because the interval includes zero
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. The upper confidence limit is below the +5-point margin, supporting the specified noninferiority criterion**
 
-- **A.** Sahi: Interval ka upper 4, margin 5 se below hai. Noninferiority criterion meet ho sakti hai, superiority automatically prove nahi hoti because zero included hai.
-- **B.** Galat: Interval different values include karta hai, exact equality proof nahi.
-- **C.** Galat: Positive values bhi possible hain, so superiority conclusion justified nahi.
-- **D.** Galat: Noninferiority margin +5 hai, zero inclusion alone failure nahi.
+- **A.** Correct: The upper confidence limit is +4 points, below the prespecified +5-point margin. This supports the specified noninferiority criterion, but does not establish superiority because zero is included.
+- **B.** Incorrect: The interval includes a range of possible effects, not proof of exact equality.
+- **C.** Incorrect: Positive differences are also compatible with the interval, so superiority is not established.
+- **D.** Incorrect: For the stated noninferiority margin, including zero is not itself a failure.
 
-**Exam clue:** Noninferiority mein prespecified margin aur effect direction check karo.
+**Exam clue:** Check the prespecified noninferiority margin and the direction of the effect.
 
 **Academic reference:** [Direct source](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/non-inferiority-clinical-trials)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2101,20 +2101,20 @@
 - **C.** Change randomized assignments privately without protocol review
 - **D.** Hide the events until the final analysis confirms causation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Provide necessary care and timely safety reporting, then follow the independent monitoring and ethics-approved review process**
 
-- **A.** Galat: Confidentiality protect karni chahiye, identification unnecessary hai.
-- **B.** Sahi: Causality uncertainty safety reporting ko delay nahi karni chahiye. Independent process accumulating data carefully assess karta hai.
-- **C.** Galat: Unapproved allocation changes trial integrity aur safety governance compromise karte hain.
-- **D.** Galat: Delayed reporting participant harm risk badha sakti hai.
+- **A.** Incorrect: Patient confidentiality must be protected. Publicly identifying affected patients is unnecessary.
+- **B.** Correct: Uncertainty about causality should not delay safety reporting. An independent process can carefully assess the accumulating evidence while necessary care is provided.
+- **C.** Incorrect: Unapproved changes to assignments can undermine trial integrity and safety governance.
+- **D.** Incorrect: Delayed reporting may increase the risk of harm to participants.
 
-**Exam clue:** Safety reporting aur causal assessment separate but coordinated hain.
+**Exam clue:** Safety reporting and causal assessment are separate but coordinated processes.
 
 **Academic reference:** [Direct source](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2127,20 +2127,20 @@
 - **C.** Assume clinical admission consent covers every unrelated research purpose
 - **D.** Collect all identifiers then seek permission only for those with favorable data
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Seek applicable ethics approval and lawful consent or justified approved waiver before the research collection, limiting identifiable data to what is necessary**
 
-- **A.** Galat: Collection itself private data use hai, analysis delay se authorization issue disappear nahi hota.
-- **B.** Sahi: Future convenience research data collection authorization establish nahi karti. Prior ethics review, consent basis and minimization assess karna zaroori hai.
-- **C.** Galat: Clinical care consent automatically unrelated research consent nahi hota.
-- **D.** Galat: Outcome-driven permission plan selection aur autonomy compromise karta hai.
+- **A.** Incorrect: Collection itself is a use of private information. Delaying analysis does not remove the need for authorization.
+- **B.** Correct: Convenience for a future project does not authorize data collection. Establish applicable ethics approval, consent or an approved justified waiver, and data minimization before collection.
+- **C.** Incorrect: Clinical admission consent does not automatically cover unrelated research.
+- **D.** Incorrect: Seeking permission based on favorable data compromises selection fairness and autonomy.
 
-**Exam clue:** Research data collection ka ethical basis collection se pehle establish karo.
+**Exam clue:** Establish the ethical basis for research collection before collecting information.
 
 **Academic reference:** [Direct source](https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Ethical_Guidelines_2017.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2153,20 +2153,20 @@
 - **C.** Exclude every design contributor automatically
 - **D.** Invite the colleague to fulfill the remaining authorship criteria before final author listing
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Invite the colleague to fulfill the remaining authorship criteria before final author listing**
 
-- **A.** Galat: Affiliation alone authorship justify nahi karti.
-- **B.** Galat: Authorship consent aur accountability bypass ho jayegi.
-- **C.** Galat: Design contribution authorship criterion ka part hai, remaining criteria assess karo.
-- **D.** Sahi: Substantive contribution important hai but author approval, critical review and accountability bhi needed hote hain.
+- **A.** Incorrect: Institutional affiliation alone does not justify authorship.
+- **B.** Incorrect: Adding a person without their knowledge bypasses author consent and accountability.
+- **C.** Incorrect: A substantial design contribution can satisfy one authorship criterion. Assess the other criteria rather than excluding the person automatically.
+- **D.** Correct: Substantive contribution is important, but critical review, final approval and accountability are also required. Invite the colleague to fulfill the remaining criteria.
 
-**Exam clue:** Authorship criteria collectively satisfy hone chahiye.
+**Exam clue:** Authorship criteria must be satisfied collectively.
 
 **Academic reference:** [Direct source](https://www.icmje.org/recommendations/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2179,20 +2179,20 @@
 - **C.** Data and Safety Monitoring Board
 - **D.** Library circulation desk
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Data and Safety Monitoring Board**
 
-- **A.** Galat: Recruitment desk enrollment support karta hai, independent accumulating results review role nahi.
-- **B.** Galat: Payroll salary administration karta hai, study safety review nahi.
-- **C.** Sahi: DSMB independent planned reviews provide kar sakta hai to protect participants and trial integrity.
-- **D.** Galat: Library records and resources manage karta hai, trial monitoring nahi.
+- **A.** Incorrect: A recruitment desk supports enrollment rather than independently reviewing accumulating trial results.
+- **B.** Incorrect: A payroll office manages salary administration, not study safety review.
+- **C.** Correct: A Data and Safety Monitoring Board can conduct independent planned reviews to protect participants and preserve trial integrity.
+- **D.** Incorrect: A library manages records and resources rather than monitoring trials.
 
-**Exam clue:** DSMB trial monitoring role charter-defined hota hai.
+**Exam clue:** The DSMB's trial monitoring role is defined in its charter.
 
 **Academic reference:** [Direct source](https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Ethical_Guidelines_2017.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2205,20 +2205,20 @@
 - **C.** Minimal risk
 - **D.** Serious adverse event
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Minimal risk**
 
-- **A.** Galat: Minimal risk ka matlab every possible harm absent nahi hota hai.
-- **B.** Galat: Benefit possible positive outcome hai, research risk level define nahi karta.
-- **C.** Sahi: Minimal risk ordinary daily life ya routine procedures ke benchmark se assessed hota hai. Applicable ethics committee determination important hai.
-- **D.** Galat: Serious event occurrence classification hai, anticipated study risk category nahi.
+- **A.** Incorrect: Minimal risk does not mean every possible harm is absent.
+- **B.** Incorrect: A benefit is a possible positive outcome, not a classification of research risk.
+- **C.** Correct: Minimal risk is assessed against the relevant ordinary daily life or routine examination benchmark. The applicable ethics committee's determination is important.
+- **D.** Incorrect: A serious adverse event is an event classification rather than a category of anticipated research risk.
 
-**Exam clue:** Minimal risk ko no-risk claim mat samjho.
+**Exam clue:** Do not interpret minimal risk as zero risk.
 
 **Academic reference:** [Direct source](https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Ethical_Guidelines_2017.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2231,20 +2231,20 @@
 - **C.** Certainty of evidence
 - **D.** Study registration number
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Certainty of evidence**
 
-- **A.** Galat: Zyada publications automatically high certainty establish nahi karte.
-- **B.** Galat: Length evidence strength establish nahi karta.
-- **C.** Sahi: Certainty estimate par confidence describe karti hai, risk of bias and other evidence limitations consider hoti hain.
-- **D.** Galat: Registration study identify karta hai, confidence assessment nahi.
+- **A.** Incorrect: A greater number of publications does not automatically establish high certainty.
+- **B.** Incorrect: Article length does not establish the strength of evidence.
+- **C.** Correct: Certainty refers to confidence in an estimated effect, considering risk of bias and other evidence limitations.
+- **D.** Incorrect: Registration identifies a study rather than assessing confidence in its findings.
 
-**Exam clue:** Certainty ko evidence quality dimensions se judge karo.
+**Exam clue:** Assess certainty using relevant evidence-quality dimensions.
 
 **Academic reference:** [Direct source](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2257,20 +2257,20 @@
 - **C.** Older patients must be excluded from clinical care because they were excluded from trials
 - **D.** Use only the most favorable confidence interval endpoint
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Consider both indirectness and imprecision before applying the evidence, and seek applicable guidance**
 
-- **A.** Sahi: Population mismatch indirectness hai aur broad intervals imprecision indicate karte hain. Consistency alone high confidence guarantee nahi karti.
-- **B.** Galat: Similar results indirectness aur imprecision resolve nahi karte.
-- **C.** Galat: Trial eligibility clinical care eligibility ka automatic rule nahi.
-- **D.** Galat: Selective endpoint reporting balanced evidence interpretation compromise karta hai.
+- **A.** Correct: A mismatch between study and target populations raises indirectness concerns. Wide intervals indicate imprecision. Similar estimates alone do not guarantee high confidence.
+- **B.** Incorrect: Similar results do not resolve indirectness or imprecision.
+- **C.** Incorrect: Eligibility for a research trial is not automatically an eligibility rule for clinical care.
+- **D.** Incorrect: Selecting only favorable endpoints undermines balanced evidence interpretation.
 
-**Exam clue:** Certainty dimensions applicability aur uncertainty dono include karti hain.
+**Exam clue:** Evidence certainty considers both applicability and uncertainty.
 
 **Academic reference:** [Direct source](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2283,20 +2283,20 @@
 - **C.** Ask an unrelated ward visitor to sign without authorization
 - **D.** Wait until the person can participate in a valid consent discussion unless a specific approved alternative applies
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Wait until the person can participate in a valid consent discussion unless a specific approved alternative applies**
 
-- **A.** Galat: Clinical treatment research consent establish nahi karta.
-- **B.** Galat: Signature alone informed decision prove nahi karti.
-- **C.** Galat: Representative authorization governed process ke according honi chahiye.
-- **D.** Sahi: Medication transient capacity affect kar sakti hai. Optional research consent ke liye understanding aur voluntary decision ensure karna zaroori hai.
+- **A.** Incorrect: Clinical sedation does not establish consent to research.
+- **B.** Incorrect: A signature alone does not establish an informed decision.
+- **C.** Incorrect: Authorization of a representative must follow the applicable process.
+- **D.** Correct: Medication may temporarily affect decision-making capacity. Ensure understanding and voluntary choice for optional research, waiting where appropriate unless an approved alternative applies.
 
-**Exam clue:** Consent timing decision-making capacity ko respect kare.
+**Exam clue:** Consent timing must respect decision-making capacity.
 
 **Academic reference:** [Direct source](https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Ethical_Guidelines_2017.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2309,20 +2309,20 @@
 - **C.** Inclusion criterion
 - **D.** Confirmed adverse reaction only
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Adverse event**
 
-- **A.** Sahi: Adverse event unwanted medical occurrence hai. Research intervention se causality separate assessment hai.
-- **B.** Galat: Objective study aim describe karta hai.
-- **C.** Galat: Criterion participation eligibility specify karta hai.
-- **D.** Galat: Adverse reaction mein causal relationship suspect ya attributable hoti hai, broader event category nahi.
+- **A.** Correct: An adverse event is an unfavorable medical occurrence. Its causal relationship to the research intervention is a separate assessment.
+- **B.** Incorrect: An objective describes the study's aim.
+- **C.** Incorrect: An inclusion criterion specifies eligibility for participation.
+- **D.** Incorrect: An adverse reaction implies a suspected or attributable causal relationship, rather than the broader event category.
 
-**Exam clue:** Adverse event report ka matlab causality automatically prove nahi hoti.
+**Exam clue:** Reporting an adverse event does not automatically prove causality.
 
 **Academic reference:** [Direct source](https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Ethical_Guidelines_2017.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2335,20 +2335,20 @@
 - **C.** Literature screening
 - **D.** Random assignment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Database lock**
 
-- **A.** Galat: Export copy create karta hai, edits prevent karna necessary nahi.
-- **B.** Sahi: Database lock verified data changes controlled karne ka milestone hai before analysis. Any authorized reopening traceable hona chahiye.
-- **C.** Galat: Screening evidence reports eligiblity assess karti hai, dataset lock nahi.
-- **D.** Galat: Randomization intervention allocation se related hai.
+- **A.** Incorrect: Exporting a database creates a copy but does not necessarily prevent routine edits.
+- **B.** Correct: A database lock is a controlled milestone that restricts changes to verified data before analysis. Authorized reopening or correction must remain traceable.
+- **C.** Incorrect: Literature screening evaluates whether evidence reports meet eligibility criteria rather than locking the dataset.
+- **D.** Incorrect: Random assignment concerns allocating interventions.
 
-**Exam clue:** Database lock analysis version ko controlled rakhta hai.
+**Exam clue:** Database lock keeps the analysis version controlled.
 
 **Academic reference:** [Direct source](https://database.ich.org/sites/default/files/ICH_E6%28R3%29_Step4_FinalGuideline_2025_0106.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2361,20 +2361,20 @@
 - **C.** Reject evidence solely because the patient has a literacy barrier
 - **D.** Transfer all decisions to the caregiver without involving the capable patient
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Adapt teaching and communication while retaining the effective safety-critical components**
 
-- **A.** Sahi: Patient literacy and support context ko consider karke accessible teaching plan banana EBP ka part hai.
-- **B.** Galat: Comprehension safety ke liye important hai, uniform wording enough nahi.
-- **C.** Galat: Adaptation possible ho sakti hai, automatic rejection appropriate nahi.
-- **D.** Galat: Patient autonomy preserve karni chahiye.
+- **A.** Correct: Evidence-based practice includes adapting education to patient literacy and support arrangements while preserving safety-critical elements.
+- **B.** Incorrect: Comprehension is important for safety; identical wording is not sufficient.
+- **C.** Incorrect: Safe adaptation may be possible, so a literacy barrier alone need not lead to rejection of evidence.
+- **D.** Incorrect: Respect the capable patient's autonomy rather than transferring all decisions to the caregiver.
 
-**Exam clue:** Evidence ko patient context ke saath safely adapt karo.
+**Exam clue:** Safely adapt evidence to the patient's context.
 
 **Academic reference:** [Direct source](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2387,20 +2387,20 @@
 - **C.** Participant information sheet
 - **D.** Study balance sheet
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Participant information sheet**
 
-- **A.** Galat: Statistical table analyzed results deta hai, prospective consent information necessarily nahi.
-- **B.** Galat: Allocation list assignments rakhti hai, general consent information ka substitute nahi.
-- **C.** Sahi: Information sheet study purpose, procedure, risks, benefits aur rights explain karti hai.
-- **D.** Galat: Financial statement budget report karti hai, participant decision info nahi.
+- **A.** Incorrect: A statistical table provides analyzed results rather than the information necessarily needed for prospective consent.
+- **B.** Incorrect: An allocation list contains assignments, not a substitute for general participant information.
+- **C.** Correct: The information sheet explains the study aim, procedures, risks, benefits and participant rights.
+- **D.** Incorrect: A financial statement concerns budgets rather than the information needed to decide about participation.
 
-**Exam clue:** Information sheet consent discussion ko support karti hai.
+**Exam clue:** The information sheet supports the consent discussion.
 
 **Academic reference:** [Direct source](https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Ethical_Guidelines_2017.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2413,20 +2413,20 @@
 - **C.** Ask participants for consent but omit institutional permissions
 - **D.** Begin recruitment immediately because the questionnaire is unchanged
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Obtain the required site permissions and ethics review or approved extension according to applicable governance**
 
-- **A.** Galat: Incorrect attribution sites aur consent documents misrepresent karega.
-- **B.** Sahi: New site responsibilities and participant protections verify karna zaroori hai. Existing approval automatically har site cover nahi karti.
-- **C.** Galat: Consent aur required site authorization separate commitments hain.
-- **D.** Galat: Site-specific governance requirements still apply kar sakte hain.
+- **A.** Incorrect: Incorrect site attribution misrepresents recruitment locations and consent documentation.
+- **B.** Correct: Verify responsibilities and participant protections at the new site. Existing approval may not automatically cover additional independent sites.
+- **C.** Incorrect: Participant consent and required site authorization are separate obligations.
+- **D.** Incorrect: Site-specific governance requirements can still apply even if the questionnaire is unchanged.
 
 **Exam clue:** Adding a research site may require an approval extension and local permissions.
 
 **Academic reference:** [Direct source](https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Ethical_Guidelines_2017.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2439,20 +2439,20 @@
 - **C.** Publish the complete dataset openly without checking consent
 - **D.** Include the linkage key in the same shared folder for convenience
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Remove direct identifiers and assess residual re-identification risk before authorized transfer**
 
-- **A.** Sahi: De-identification purposeful process hai and data-sharing scope consent aur protocol se align hona chahiye.
-- **B.** Galat: Qualification authorization restriction override nahi karti hai.
-- **C.** Galat: Sharing permissions aur privacy obligations first verify karo.
-- **D.** Galat: Linkage key identity recover karne ka risk increase kar sakta hai.
+- **A.** Correct: De-identification is a purposeful process. Confirm that the intended sharing matches the consent and protocol, and assess remaining identification risk.
+- **B.** Incorrect: The recipients' qualifications do not override restrictions on sharing identifiable data.
+- **C.** Incorrect: Verify sharing permissions and privacy obligations before publishing.
+- **D.** Incorrect: Including a linkage key increases the ability to recover identities.
 
-**Exam clue:** Permitted audience aur de-identification conditions dono honor karo.
+**Exam clue:** Respect both the permitted audience and the de-identification requirements.
 
 **Academic reference:** [Direct source](https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Ethical_Guidelines_2017.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2465,20 +2465,20 @@
 - **C.** Count the number of project posters printed only
 - **D.** Remove measurement of all other patient-care processes
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Delayed or missed medication administrations as a balancing measure**
 
-- **A.** Sahi: Discharge time improve ho sakta hai but medication timeliness suffer kar sakti hai. Balancing measure unintended impacts detect karta hai.
-- **B.** Galat: Same outcome repeat karne se medication workflow harm detect nahi hota hai.
-- **C.** Galat: Poster count clinical unintended harm ka direct measure nahi hai.
-- **D.** Galat: Other processes omit karne se trade-offs hidden reh sakte hain.
+- **A.** Correct: Discharge waiting times may improve while medication timeliness worsens. A balancing measure detects unintended impacts elsewhere in care.
+- **B.** Incorrect: Measuring the same outcome again does not reveal medication workflow harm.
+- **C.** Incorrect: The number of posters does not directly measure unintended clinical harm.
+- **D.** Incorrect: Omitting other processes might conceal trade-offs.
 
 **Exam clue:** Balancing measures check whether improvement shifts problems elsewhere.
 
 **Academic reference:** [Direct source](https://www.ihi.org/library/model-for-improvement/establishing-measures)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2491,20 +2491,20 @@
 - **C.** Treatment eliminates 30 events per 100 and causes no important harm
 - **D.** Treatment increases only 2 events per 100, so its benefit should not be mentioned
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. About 3 fewer target events and 2 additional harms per 100 treated over six months, with uncertainty and preferences discussed**
 
-- **A.** Galat: Different outcomes aur individual priorities simple subtraction se fully capture nahi hoti hain.
-- **B.** Sahi: Absolute benefit 10 minus 7 equals 3 per 100. Harm increase 3 minus 1 equals 2 per 100. Outcomes severity aur patient choices discuss karne hain.
-- **C.** Galat: 30% relative reduction ko absolute 30 per 100 samajhna incorrect hai.
-- **D.** Galat: Benefits aur harms dono meaningful decision ka part hain.
+- **A.** Incorrect: Simply subtracting different outcomes cannot fully represent their severity or individual patient priorities.
+- **B.** Correct: The target outcome decreases by 10 − 7 = 3 per 100. The other adverse outcome increases by 3 − 1 = 2 per 100. Discuss outcome severity, uncertainty and patient preferences within the same six-month period.
+- **C.** Incorrect: A relative reduction of 30% does not mean 30 fewer events per 100 treated; the absolute reduction is 3 per 100.
+- **D.** Incorrect: A meaningful shared decision requires both benefits and harms to be presented.
 
-**Exam clue:** Absolute benefits and harms ko same timeframe par present karo.
+**Exam clue:** Present absolute benefits and harms over the same time frame.
 
 **Academic reference:** [Direct source](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2517,20 +2517,20 @@
 - **C.** Cancel ordinary clinical care because storage was refused
 - **D.** Respect the separate decision and permit the main interview if eligible without the optional component
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Respect the separate decision and permit the main interview if eligible without the optional component**
 
-- **A.** Galat: Main consent optional future storage authorization establish nahi karta hai.
-- **B.** Galat: Declined consent ko reverse record karna inappropriate hai.
-- **C.** Galat: Clinical care research optional choice se improperly link nahi hona chahiye.
-- **D.** Sahi: Optional future use ka consent main study ke consent se separate hai. Refusal ko approved interview participation ke against use nahi karna chahiye.
+- **A.** Incorrect: Consent to the main study does not authorize a genuinely optional storage component.
+- **B.** Incorrect: Recording consent contrary to the participant's refusal is inappropriate.
+- **C.** Incorrect: Ordinary clinical care should not be improperly linked to optional research choices.
+- **D.** Correct: Consent to optional future use is separate from consent to the main study. Refusal should not prevent participation in an approved interview when otherwise eligible.
 
-**Exam clue:** Optional research parts ko genuinely optional rakho.
+**Exam clue:** Keep optional research components genuinely optional.
 
 **Academic reference:** [Direct source](https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Ethical_Guidelines_2017.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2543,20 +2543,20 @@
 - **C.** Evidence-based practice
 - **D.** Protocol compliance irrespective of context
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Evidence-based practice**
 
-- **A.** Galat: Experience important hai but current research aur patient preference bhi matter karte hain.
-- **B.** Galat: Research alone other two relevant components ignore karta hai.
-- **C.** Sahi: Evidence, expertise aur patient preferences combine karke individualized care decisions support hote hain.
-- **D.** Galat: Context aur preference evaluate karna evidence-based judgment ka part hai.
+- **A.** Incorrect: Clinical expertise is important, but research evidence and patient preferences also matter.
+- **B.** Incorrect: Research alone omits the other two relevant components.
+- **C.** Correct: Evidence-based practice integrates evidence, clinical expertise and patient preferences to support individualized care.
+- **D.** Incorrect: Assessing patient context and preferences is part of evidence-based judgment.
 
-**Exam clue:** EBP sirf paper padhna nahi, evidence ko patient care mein integrate karna hai.
+**Exam clue:** Evidence-based practice means integrating evidence into patient care, not simply reading research reports.
 
 **Academic reference:** [Direct source](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2569,20 +2569,20 @@
 - **C.** A parent's signature alone
 - **D.** A developmentally appropriate affirmative agreement by a child
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. A developmentally appropriate affirmative agreement by a child**
 
-- **A.** Galat: Agreement coefficient observers ya measures ki consistency assess karta hai.
-- **B.** Galat: Silence affirmative assent establish nahi karti hai.
-- **C.** Galat: Parent permission aur child assent distinct processes hain.
-- **D.** Sahi: Assent child ki understanding aur affirmative willingness ko respect karta hai. Parent permission requirements separately apply hoti hain.
+- **A.** Incorrect: An agreement coefficient concerns the consistency of observers or measurements.
+- **B.** Incorrect: Silence does not establish a child's affirmative assent.
+- **C.** Incorrect: Parent permission and the child's assent are distinct processes.
+- **D.** Correct: Assent respects a child's developmentally appropriate understanding and affirmative willingness. Requirements for parental permission apply separately.
 
-**Exam clue:** Assent child ki expressed willingness hai.
+**Exam clue:** Assent is a child's expressed willingness.
 
 **Academic reference:** [Direct source](https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Ethical_Guidelines_2017.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2595,20 +2595,20 @@
 - **C.** Attribute the quotation to a different participant
 - **D.** Review re-identification risk and use ethically approved protection of identifying details while retaining meaning
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Review re-identification risk and use ethically approved protection of identifying details while retaining meaning**
 
-- **A.** Galat: Staff identifier linkability increase kar sakta hai.
-- **B.** Galat: Indirect identifiers re-identification possible bana sakte hain.
-- **C.** Galat: Misattribution data integrity violate karta hai.
-- **D.** Sahi: Names remove karne ke baad bhi unique context identity reveal kar sakta hai. Quotation ko safe, accurate aur approved way se handle karo.
+- **A.** Incorrect: A staff identifier may make it easier to link the quotation to an individual.
+- **B.** Incorrect: Indirect identifiers can permit re-identification even after removing names.
+- **C.** Incorrect: Misattributing a quotation violates data integrity.
+- **D.** Correct: A unique context can disclose identity even without a name. Handle the quotation safely and accurately within the approved ethical safeguards.
 
-**Exam clue:** Indirect identifiers ko bhi confidentiality review mein consider karo.
+**Exam clue:** Include indirect identifiers in confidentiality reviews.
 
 **Academic reference:** [Direct source](https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Ethical_Guidelines_2017.pdf)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2623,20 +2623,20 @@
 - **C.** Edit the original article to remove problematic sentences
 - **D.** Verify the retraction reason and do not present retracted findings as reliable evidence without clear justification
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Verify the retraction reason and do not present retracted findings as reliable evidence without clear justification**
 
-- **A.** Galat: Saved copy retraction hide kar sakti hai, readers misled ho sakte hain.
-- **B.** Galat: Retraction individual record se related hoti hai, whole journal conclusion automatic nahi.
-- **C.** Galat: Researcher's own editing published record repair nahi karti.
-- **D.** Sahi: Retraction serious evidence problem indicate kar sakti hai. Citation status transparent hona chahiye and valid alternate evidence seek karo.
+- **A.** Incorrect: A saved copy can hide the current retraction status and mislead readers.
+- **B.** Incorrect: Retraction concerns a particular published record and does not automatically invalidate the entire journal.
+- **C.** Incorrect: Editing a saved copy does not correct the published scholarly record.
+- **D.** Correct: Retraction can identify a serious evidence problem. Verify the reason, disclose the status when relevant, and seek valid alternative evidence.
 
 **Exam clue:** Check current publication status before relying on a study.
 
 **Academic reference:** [Direct source](https://www.icmje.org/recommendations/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2649,20 +2649,20 @@
 - **C.** The more precise study, all else being comparable
 - **D.** The smaller study automatically because it is rarer
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. The more precise study, all else being comparable**
 
-- **A.** Galat: Article length statistical estimate precision establish nahi karti.
-- **B.** Galat: Standard inverse variance approach precision-dependent weights assign karti hai.
-- **C.** Sahi: Inverse variance weighting lower variance estimates ko higher weight deta hai. Model aur risk of bias still matter karte hain.
-- **D.** Galat: Rarity inverse variance weight determine nahi karti.
+- **A.** Incorrect: Publication length does not determine statistical precision.
+- **B.** Incorrect: Standard inverse-variance weighting assigns weights according to precision, rather than always assigning equal weights.
+- **C.** Correct: An estimate with lower variance usually receives more weight under inverse-variance weighting. The analysis model and risk of bias remain important.
+- **D.** Incorrect: Rarity does not determine inverse-variance weight.
 
-**Exam clue:** Inverse variance weighting mein precision weight influence karti hai.
+**Exam clue:** Greater precision generally contributes greater inverse-variance weight.
 
 **Academic reference:** [Direct source](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2675,20 +2675,20 @@
 - **C.** End of week 4 after clearance
 - **D.** End of week 48 after clearance
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. End of week 16 after clearance**
 
-- **A.** Galat: Recruitment end par last follow-up abhi start hoga.
-- **B.** Sahi: Last participant week 12 end par enroll hota hai, four-week follow-up week 16 end par complete hoga.
-- **C.** Galat: Four-week duration first possible participant ki hai, whole cohort completion nahi.
-- **D.** Galat: 12 weeks ko four se multiply karna necessary nahi, follow-up duration add karni hai.
+- **A.** Incorrect: The final participant's follow-up is just beginning when recruitment ends.
+- **B.** Correct: The final participant enrolls at the end of week 12 and completes the four-week follow-up at the end of week 16.
+- **C.** Incorrect: Four weeks could be the follow-up duration for one participant rather than the entire recruitment cohort.
+- **D.** Incorrect: The follow-up period is added to the last recruitment time, not multiplied by the recruitment duration.
 
-**Exam clue:** Project completion last enrollment plus required follow-up se estimate karo.
+**Exam clue:** Estimate completion as the final enrollment date plus the required follow-up.
 
 **Academic reference:** [Direct source](https://equator-network.org/reporting-guidelines/spirit/index.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2701,20 +2701,20 @@
 - **C.** Pie chart
 - **D.** Forest plot
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Forest plot**
 
-- **A.** Galat: Funnel plot study effect estimates versus precision explore karta hai, individual CI rows typical forest plot hai.
-- **B.** Galat: Flow chart recruitment and retention describe karta hai, effect intervals nahi.
-- **C.** Galat: Pie chart categorical proportions show karta hai.
-- **D.** Sahi: Forest plot study-specific effects aur uncertainty show karta hai, pooled result sometimes diamond se display hota hai.
+- **A.** Incorrect: A funnel plot explores study effects in relation to precision. Separate study rows with effect intervals are characteristic of forest plots.
+- **B.** Incorrect: A participant flow chart summarizes recruitment and retention rather than displaying effect intervals.
+- **C.** Incorrect: A pie chart shows categorical proportions.
+- **D.** Correct: A forest plot shows each study's effect and uncertainty. A pooled estimate may be displayed as a diamond.
 
-**Exam clue:** Forest plot effect estimates aur intervals compare karne mein helpful hai.
+**Exam clue:** Forest plots help compare effects and confidence intervals.
 
 **Academic reference:** [Direct source](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2727,20 +2727,20 @@
 - **C.** Change the reported result after publication
 - **D.** Determine which authors qualify for credit
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Clarify the meaning of the label for readers**
 
-- **A.** Galat: Definition outcome hide nahi karti.
-- **B.** Sahi: Footnote abbreviation expand karke result interpretation improve karta hai.
-- **C.** Galat: Footnote explanatory information hai, numerical result change karna uska purpose nahi.
-- **D.** Galat: Authorship criteria table label definitions se independent hain.
+- **A.** Incorrect: Defining an outcome does not hide it from analysis.
+- **B.** Correct: A footnote expands an abbreviated label and helps readers interpret the reported result.
+- **C.** Incorrect: A footnote provides explanatory information; it is not intended to alter numerical results.
+- **D.** Incorrect: Authorship criteria are separate from definitions of table labels.
 
-**Exam clue:** Tables ko self-explanatory banane ke liye definitions include karo.
+**Exam clue:** Include definitions to make tables self-explanatory.
 
 **Academic reference:** [Direct source](https://equator-network.org/reporting-guidelines/consort/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2753,20 +2753,20 @@
 - **C.** Screening log
 - **D.** Study site code
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Primary outcome**
 
-- **A.** Sahi: Primary outcome trial ka main prespecified result hai with defined time and measure.
-- **B.** Galat: Investigator team role hai, outcome measure nahi.
-- **C.** Galat: Log eligible or screened candidates track karta hai.
-- **D.** Galat: Site code location identify karta hai, endpoint nahi.
+- **A.** Correct: The primary outcome is the trial's main prespecified outcome, with its measure and time point defined.
+- **B.** Incorrect: An investigator is a member of the research team, not an outcome measure.
+- **C.** Incorrect: A screening log tracks screened or eligible candidates.
+- **D.** Incorrect: A site code identifies a location rather than an endpoint.
 
-**Exam clue:** Primary outcome ko clearly time aur measurement ke saath define karo.
+**Exam clue:** Define the primary outcome's measurement method and time point clearly.
 
 **Academic reference:** [Direct source](https://equator-network.org/reporting-guidelines/spirit/index.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2779,20 +2779,20 @@
 - **C.** Report only the total number of enrolled participants
 - **D.** Baseline and follow-up event counts or risks, effect definition and timeframe
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Baseline and follow-up event counts or risks, effect definition and timeframe**
 
-- **A.** Galat: Logo effect interpretation clarify nahi karta.
-- **B.** Galat: Significant phrase magnitude aur follow-up hide karti hai.
-- **C.** Galat: Total sample denominator one part hai, effect and risk details still needed hain.
-- **D.** Sahi: Percent alone ambiguous hai. Absolute risk aur relative change distinguish karke denominator and period clarify karo.
+- **A.** Incorrect: A logo does not clarify interpretation of the effect.
+- **B.** Incorrect: The word significant alone hides the effect magnitude and follow-up time.
+- **C.** Incorrect: Total sample size is only one part; event risks and the effect definition are still required.
+- **D.** Correct: A percentage alone is ambiguous. Distinguish absolute and relative changes, and clarify the denominators and time period.
 
-**Exam clue:** Magnitude, denominator aur time period clearly state karo.
+**Exam clue:** State the magnitude, denominators and time period clearly.
 
 **Academic reference:** [Direct source](https://equator-network.org/reporting-guidelines/consort/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2805,20 +2805,20 @@
 - **C.** Total number of study authors
 - **D.** Raw mean difference without checking scales
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Standardized mean difference**
 
-- **A.** Sahi: SMD mean difference ko within-study variability ke units mein express karta hai. Scales same underlying concept measure karni chahiye.
-- **B.** Galat: Continuous scale ka maximum binary event risk nahi hai.
-- **C.** Galat: Author count clinical outcome effect measure nahi.
-- **D.** Galat: Different units ka raw difference combine karna misleading ho sakta hai.
+- **A.** Correct: The standardized mean difference expresses a mean difference in units of within-study variability. The scales should measure the same underlying concept.
+- **B.** Incorrect: A continuous scale maximum is not a binary event risk.
+- **C.** Incorrect: The number of authors is not a clinical outcome effect measure.
+- **D.** Incorrect: Combining raw differences measured in different units can be misleading.
 
 **Exam clue:** Different continuous scales measuring same construct can be standardized.
 
 **Academic reference:** [Direct source](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2831,20 +2831,20 @@
 - **C.** SPIRIT
 - **D.** CONSORT
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. SPIRIT**
 
-- **A.** Galat: COREQ qualitative interviews and focus groups reporting ke liye hai.
-- **B.** Galat: STROBE observational study reports ke liye hai.
-- **C.** Sahi: SPIRIT trial protocol ke essential planned items describe karta hai.
-- **D.** Galat: CONSORT completed randomized trial reporting ke liye hai.
+- **A.** Incorrect: COREQ addresses reporting of qualitative interviews and focus groups.
+- **B.** Incorrect: STROBE addresses reporting of observational studies.
+- **C.** Correct: SPIRIT specifies essential planned items in a randomized clinical trial protocol.
+- **D.** Incorrect: CONSORT addresses reporting of completed randomized trials.
 
-**Exam clue:** Protocol ke liye SPIRIT, completed trial ke liye CONSORT yaad rakho.
+**Exam clue:** Use SPIRIT for protocols and CONSORT for completed trial reports.
 
 **Academic reference:** [Direct source](https://equator-network.org/reporting-guidelines/spirit/index.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2857,20 +2857,20 @@
 - **C.** Unstructured opinion piece
 - **D.** Bibliographic citation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Systematic review**
 
-- **A.** Sahi: Systematic review predefined transparent search aur selection methodology use karti hai, jisse bias reduce karne mein madad milti hai.
-- **B.** Galat: Case report ek patient ya small number case describe karta hai.
-- **C.** Galat: Opinion piece expert views provide kar sakta hai but systematic methods mandatory nahi.
-- **D.** Galat: Citation individual source reference deta hai, evidence synthesis nahi.
+- **A.** Correct: Systematic reviews use predefined transparent search and selection methods to help reduce bias.
+- **B.** Incorrect: A case report describes a patient or small number of cases.
+- **C.** Incorrect: An opinion piece may present expert views without requiring systematic methods.
+- **D.** Incorrect: A citation identifies an individual source rather than synthesizing evidence.
 
-**Exam clue:** Systematic review transparent planned methods use karti hai.
+**Exam clue:** Systematic reviews use transparent, planned methods.
 
 **Academic reference:** [Direct source](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2883,20 +2883,20 @@
 - **C.** Publication type alone
 - **D.** Reference link resolver alone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Author search field**
 
-- **A.** Sahi: Author field researcher surname aur initials se records retrieve karne mein help karta hai.
-- **B.** Galat: Impact factor journal citation metric hai, author search field nahi.
-- **C.** Galat: Yeh report type filter hai, author identity specifically nahi.
-- **D.** Galat: Resolver full text location help karta hai, search field author-specific function nahi.
+- **A.** Correct: The author field can help locate publications using the researcher's surname and initials.
+- **B.** Incorrect: Journal impact factor is a citation metric for a journal, not an author search field.
+- **C.** Incorrect: Publication type filters report type rather than identifying a particular author.
+- **D.** Incorrect: A link resolver can help locate full text, not specifically search by author.
 
-**Exam clue:** Author-specific records author field se search karo.
+**Exam clue:** Use the author search field to find author-specific records.
 
 **Academic reference:** [Direct source](https://pubmed.ncbi.nlm.nih.gov/help/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2909,20 +2909,20 @@
 - **C.** Prediction interval establishes that all studies were fabricated
 - **D.** The estimated average may favor benefit while effects in comparable settings remain meaningfully heterogeneous
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. The estimated average may favor benefit while effects in comparable settings remain meaningfully heterogeneous**
 
-- **A.** Galat: Selective favorable endpoint reporting uncertainty distort karti hai.
-- **B.** Galat: Between-study variability se effects different directions mein ho sakte hain.
-- **C.** Galat: Statistical heterogeneity study misconduct proof nahi hai.
-- **D.** Sahi: Average effect aur prediction interval different questions address karte hain. New setting mein effect uncertain ho sakta hai, despite favorable average.
+- **A.** Incorrect: Selecting only the favorable prediction endpoint would distort uncertainty.
+- **B.** Incorrect: Between-study variation can produce effects in different directions.
+- **C.** Incorrect: Statistical heterogeneity does not prove research misconduct.
+- **D.** Correct: The average effect and prediction interval answer different questions. The effect in a new comparable setting may remain uncertain despite a favorable pooled average.
 
-**Exam clue:** Pooled mean effect aur expected between-study variation separate interpret karo.
+**Exam clue:** Interpret the pooled average and expected between-study variation separately.
 
 **Academic reference:** [Direct source](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2935,20 +2935,20 @@
 - **C.** The missing number proves all results are fabricated
 - **D.** Forty randomized participants are unaccounted for
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Five randomized participants are not accounted for in allocation totals**
 
-- **A.** Galat: 195 and 200 unequal hain.
-- **B.** Sahi: 105 plus 90 equals 195, not reported 200. Participant flow reconcile karna chahiye before interpreting analysis.
-- **C.** Galat: Discrepancy requires investigation, alone misconduct proof nahi.
-- **D.** Galat: 40 exclusions pre-randomization explained hain.
+- **A.** Incorrect: 195 and 200 are not equal.
+- **B.** Correct: 105 + 90 = 195, rather than the 200 reported randomized. Reconcile participant flow before interpreting the analysis.
+- **C.** Incorrect: The discrepancy requires investigation but is not by itself proof of misconduct.
+- **D.** Incorrect: The 40 exclusions occurred before randomization and are already accounted for.
 
-**Exam clue:** Every randomized participant ki flow status account karo.
+**Exam clue:** Account for the flow status of every randomized participant.
 
 **Academic reference:** [Direct source](https://equator-network.org/reporting-guidelines/consort/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2961,20 +2961,20 @@
 - **C.** −5 units
 - **D.** −8 units
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. −5 units**
 
-- **A.** Galat: Yeh unweighted average hai, specified weights ignore karte hain.
-- **B.** Galat: Dono effects negative hain, sign reverse hua hai.
-- **C.** Sahi: Weighted sum is 1 times −2 plus 3 times −6 = −20. Total weight 4 se divide karne par −5 milta hai.
-- **D.** Galat: Yeh estimates ka simple sum hai, pooled weighted mean nahi.
+- **A.** Incorrect: −4 is the unweighted mean, which ignores the specified weights.
+- **B.** Incorrect: Both effects are negative, so the sign is wrong.
+- **C.** Correct: The weighted sum is (1 × −2) + (3 × −6) = −20. Dividing by the total weight of 4 gives −5 units.
+- **D.** Incorrect: −8 is the simple sum of the estimates, not the weighted pooled mean.
 
-**Exam clue:** Weighted pooling mein signed estimates ko weights se combine karo.
+**Exam clue:** Combine signed estimates using their weights when pooling.
 
 **Academic reference:** [Direct source](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -2987,20 +2987,20 @@
 - **C.** Exclude the older trial solely because its finding differs from recent results
 - **D.** Whether the date restriction is justified by the review question and excludes otherwise eligible studies
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Whether the date restriction is justified by the review question and excludes otherwise eligible studies**
 
-- **A.** Galat: Age alone validity establish nahi karta hai.
-- **B.** Galat: Relevant selection criteria retain karna search usefulness ke liye important hai.
-- **C.** Galat: Outcome-based exclusion selective reporting bias ban sakti hai.
-- **D.** Sahi: Unjustified date filter eligible evidence omit kar sakta hai. Prespecified scope and repeatable search justify karni chahiye.
+- **A.** Incorrect: Publication age alone does not determine validity.
+- **B.** Incorrect: Retaining relevant eligibility conditions helps keep the search useful.
+- **C.** Incorrect: Exclusion based on a study's result can introduce selective-reporting bias.
+- **D.** Correct: An unjustified date filter may omit eligible evidence. Justify the prespecified scope and use a reproducible search.
 
-**Exam clue:** Search restrictions ko rationale aur eligibility ke against check karo.
+**Exam clue:** Check search restrictions against their rationale and the eligibility criteria.
 
 **Academic reference:** [Direct source](https://pubmed.ncbi.nlm.nih.gov/help/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -3013,20 +3013,20 @@
 - **C.** References
 - **D.** Introduction
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Results**
 
-- **A.** Galat: Methods how study conducted explain karta hai.
-- **B.** Sahi: Results section actual analyses aur observations present karti hai. Interpretation usually discussion mein deta hai.
-- **C.** Galat: References source documents list karta hai.
-- **D.** Galat: Introduction background aur study rationale establish karti hai.
+- **A.** Incorrect: The methods section explains how the study was conducted.
+- **B.** Correct: The results section presents the observations and analyses. Broader interpretation usually occurs in the discussion.
+- **C.** Incorrect: The references list the source publications.
+- **D.** Incorrect: The introduction establishes background and rationale.
 
-**Exam clue:** Results mein findings, discussion mein interpretation.
+**Exam clue:** Results contain findings; discussion provides interpretation.
 
 **Academic reference:** [Direct source](https://equator-network.org/reporting-guidelines/consort/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -3039,20 +3039,20 @@
 - **C.** Feasibility may support a larger appropriately powered trial, not definitive efficacy claims
 - **D.** Abandon every future trial because a small study was inconclusive
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Feasibility may support a larger appropriately powered trial, not definitive efficacy claims**
 
-- **A.** Galat: Post hoc goal change study purpose misrepresent karta hai.
-- **B.** Galat: Feasible delivery benefit prove nahi karti.
-- **C.** Sahi: Feasibility objectives recruitment and follow-up test karte hain. Small exploratory effects uncertain ho sakte hain.
-- **D.** Galat: Pilot uncertainty expected ho sakti hai, feasibility information useful hai.
+- **A.** Incorrect: Changing the study goals afterward may misrepresent its original purpose.
+- **B.** Incorrect: Feasible delivery does not establish treatment benefit.
+- **C.** Correct: Feasibility objectives assess aspects such as recruitment and follow-up. The exploratory effect estimate in a small study may remain uncertain.
+- **D.** Incorrect: Uncertainty is expected in small exploratory studies, and feasibility findings may still inform later research.
 
-**Exam clue:** Feasibility success and therapeutic efficacy distinct outcomes hain.
+**Exam clue:** Feasibility and therapeutic efficacy are distinct outcomes.
 
 **Academic reference:** [Direct source](https://equator-network.org/reporting-guidelines/spirit/index.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -3065,20 +3065,20 @@
 - **C.** Asymmetry can arise from several causes and is not proof of publication bias
 - **D.** Asymmetry guarantees that the pooled estimate is unbiased
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Asymmetry can arise from several causes and is not proof of publication bias**
 
-- **A.** Galat: Outcome-driven exclusion inappropriate bias create kar sakti hai.
-- **B.** Galat: Funnel shape alone definitive proof nahi hai.
-- **C.** Sahi: Small-study effects, heterogeneity and chance bhi asymmetry generate kar sakte hain. Few studies mein inference uncertain hai.
-- **D.** Galat: Pattern concern raise kar sakta hai, unbiased estimate guarantee nahi.
+- **A.** Incorrect: Excluding studies merely to make the plot look symmetric risks introducing inappropriate bias.
+- **B.** Incorrect: A funnel plot's shape alone cannot definitively establish publication bias.
+- **C.** Correct: Small-study effects, heterogeneity and chance can also create asymmetry. With few studies, inference remains uncertain.
+- **D.** Incorrect: Asymmetry may raise concern; it does not guarantee an unbiased estimate.
 
-**Exam clue:** Funnel asymmetry ko diagnostic clue samjho, proof nahi.
+**Exam clue:** Treat funnel asymmetry as a clue, not conclusive proof.
 
 **Academic reference:** [Direct source](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-13)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -3091,20 +3091,20 @@
 - **C.** A payment receipt for journal submission
 - **D.** A list of reviewer identities
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. A short structured or unstructured summary of the main study information**
 
-- **A.** Galat: Raw dataset detailed observations contain karta hai, summary nahi.
-- **B.** Sahi: Abstract readers ko study purpose, methods and findings ka concise overview deta hai.
-- **C.** Galat: Receipt financial record hai, academic study overview nahi.
-- **D.** Galat: Reviewer identities abstract ka required content nahi.
+- **A.** Incorrect: A raw dataset contains detailed observations rather than a concise summary.
+- **B.** Correct: The abstract provides an overview of the study's aim, methods and principal findings.
+- **C.** Incorrect: A payment receipt is a financial record rather than a scholarly summary.
+- **D.** Incorrect: Reviewer identities are not required content of a manuscript abstract.
 
-**Exam clue:** Abstract concise overview hai, full article ka substitute nahi.
+**Exam clue:** An abstract is a concise overview, not a substitute for the full article.
 
 **Academic reference:** [Direct source](https://www.icmje.org/recommendations/)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
 
@@ -3117,19 +3117,19 @@
 - **C.** Delete the original protocol and replace it silently
 - **D.** Describe the 7-day outcome as originally planned without explanation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Transparently document the change, reason and timing, and distinguish prespecified from amended analyses**
 
-- **A.** Sahi: Outcome redefinition interpretation affect karti hai. Timing and reason report hona important hai, approval requirements bhi follow karo.
-- **B.** Galat: Selective reporting bias increase karta hai.
-- **C.** Galat: Protocol history conceal karna transparency compromise karta hai.
-- **D.** Galat: Yeh prespecification misrepresent karta hai.
+- **A.** Correct: Redefining an outcome affects interpretation. Report the reason and timing, and follow any applicable approval requirements.
+- **B.** Incorrect: Selective outcome reporting increases the risk of bias.
+- **C.** Incorrect: Concealing protocol history compromises transparency.
+- **D.** Incorrect: Describing an amended outcome as originally prespecified misrepresents the research plan.
 
-**Exam clue:** Outcome changes ko time aur reason ke saath disclose karo.
+**Exam clue:** Disclose outcome changes with their timing and reasons.
 
 **Academic reference:** [Direct source](https://equator-network.org/reporting-guidelines/spirit/index.html)
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Verified playback and timestamp for this exact question have not been established. See the evidence register for search coverage.
 
 </details>
