@@ -162,17 +162,39 @@ class TestPublisher(unittest.TestCase):
                    for i,d in enumerate(plan)]
         excluded=[replace(base,id="unknown",stem="Unknown",difficulty="Unclassified")]
         with patch("publisher.render",side_effect=[["q1","a1"],["q2","a2"]]) as pairs, \
-             patch("publisher.theme.question",return_value="q3") as final:
+             patch("publisher.theme.question",return_value="q3") as final, \
+             patch("publisher.theme.promo",return_value="promo") as promo:
             selected,slides=choose(excluded+questions,fresh_state(),6,day)
             self.assertEqual(selected,questions)
-            self.assertEqual(slides,["q1","a1","q2","a2","q3"])
+            self.assertEqual(slides,["q1","a1","q2","a2","q3","promo"])
+            promo.assert_called_once_with(6,stats_for(day))
             self.assertEqual(pairs.call_count,2)
             final.assert_called_once_with(5,3,questions[2].label,questions[2].stem,
                                          questions[2].options,questions[2].subject,challenge=True,difficulty="Easy")
             self.assertIn("answer to Q3",caption(selected,"2026-12-28-06"))
             self.assertNotIn("2/2",caption(selected,"2026-12-28-06"))
+            self.assertNotIn("06:00 IST",caption(selected,"2026-12-28-06"))
+            self.assertNotIn("2026-12-28",caption(selected,"2026-12-28-06"))
         with patch("publisher.render",return_value=["q","a"]):
             with self.assertRaises(RuntimeError): choose(questions[:2]+excluded,fresh_state(),6,day)
+    def test_six_carousel_children_only(self):
+        api=Meta("fake-secret")
+        urls=[f"https://example.com/{i}.jpg" for i in range(1,7)]
+        with patch.object(api,"call") as call:
+            with self.assertRaises(RuntimeError): api.build("123",urls[:5],"caption")
+            call.assert_not_called()
+        with patch.object(api,"call",side_effect=[{"id":str(i)} for i in range(1,8)]) as call, \
+             patch.object(api,"wait_ready") as ready:
+            self.assertEqual(api.build("123",urls,"caption"),"7")
+            self.assertEqual(call.call_count,7)
+            self.assertEqual(ready.call_count,7)
+            children=call.call_args_list[-1].args[1]["children"]
+            self.assertEqual(children,"1,2,3,4,5,6")
+        from publisher import theme, write_media
+        for st in (stats_for(dt.date(2026,12,28)),None):
+            self.assertEqual(theme.promo(6,st).size,(1080,1350))
+        with TemporaryDirectory() as temp:
+            with self.assertRaises(RuntimeError): write_media([],Path(temp))
     def test_legacy_ledger_blocks_near_duplicate(self):
         base=Question("old","Which vitamin is required for normal blood clotting in adults?",("A","B","C","D"),
                       "A","Explanation.","Tip","AIIMS NORCET 2026","NORCET 2026 · Recall-based",

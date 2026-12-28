@@ -1,4 +1,4 @@
-"""Safe scheduled publishing of five-card SarkariPe Nursing quizzes.
+"""Safe scheduled publishing of six-card SarkariPe Nursing quizzes.
 
 Credentials never enter git, captions, logs, or command-line arguments.
 Live operation is deliberately opt-in and restricted to the verified account.
@@ -120,7 +120,7 @@ class State:
         finally: self.tmp.cleanup()
 
 class TemporaryMedia:
-    """Publish only the current five JPEGs on a dedicated short-lived ref.
+    """Publish only the current six JPEGs on a dedicated short-lived ref.
 
     No media bytes in the permanent ledger history. Keep the ref when Meta's
     result is uncertain, and delete only our exact ref after confirmed success.
@@ -137,7 +137,7 @@ class TemporaryMedia:
         try:
             run_git(self.path,"switch","--orphan",self.ref.removeprefix("refs/heads/"))
             self.paths=write_media(images,self.path)
-            run_git(self.path,"add","--","1.jpg","2.jpg","3.jpg","4.jpg","5.jpg")
+            run_git(self.path,"add","--",*[p.name for p in self.paths])
             run_git(self.path,"-c","user.name=SarkariPe Publisher","-c","user.email=actions@users.noreply.github.com","commit","-m","[CF-Pages-Skip] Temporary carousel "+slot)
             self.commit=run_git(self.path,"rev-parse","HEAD")
             run_git(self.path,"push","origin",f"HEAD:{self.ref}")
@@ -247,6 +247,7 @@ class Meta:
             time.sleep(5)
         raise RuntimeError("Container processing exceeded two minutes.")
     def build(self,user,urls,caption):
+        if len(urls)!=theme.SLIDE_COUNT: raise RuntimeError("Expected exactly six carousel children.")
         children=[]
         for url in urls:
             result=self.call(user+"/media",{"image_url":url,"is_carousel_item":"true"},True)
@@ -328,6 +329,8 @@ def choose(bank,ledger,h,day):
             break
         else:
             raise RuntimeError(f"Insufficient unused, eligible {difficulty} questions that fit the design. No publication.")
+    slides.append(theme.promo(theme.SLIDE_COUNT,stats_for(day)))
+    if len(slides)!=theme.SLIDE_COUNT: raise RuntimeError("Incorrect carousel slide count.")
     return chosen,slides
 
 def caption(questions,slot):
@@ -339,10 +342,10 @@ def caption(questions,slot):
             "💬 What's your answer to Q3? Comment A, B, C or D and tell us why. No answer revealed here. Share with a study friend, save for future revision, and follow @sarkaripe.nursing.\n"
             "Practise more for FREE: https://sarkaripe.pages.dev/ (link in bio)\n"
             "Telegram: https://t.me/sarkaripenursing\n\n"
-            f"Quiz: {slot[:-3]} · {slot[-2:]}:00 IST\n"
             "#NORCET #AIIMSNORCET #StaffNurse #NursingOfficer #SarkariPeNursing")
 
 def write_media(slides,folder):
+    if len(slides)!=theme.SLIDE_COUNT: raise RuntimeError("Expected exactly six carousel images.")
     folder.mkdir(parents=True,exist_ok=True)
     paths=[]
     for i,im in enumerate(slides,1):
@@ -377,7 +380,7 @@ def main():
         write_media(images,opts.output)
         (opts.output/"caption.txt").write_text(caption(chosen,f"{day.isoformat()}-{opts.slot:02d}"))
         (opts.output/"evidence.json").write_text(json.dumps([q.__dict__ for q in chosen],indent=2))
-        print("Rendered 5 preview images; no account mutation."); return
+        print("Rendered 6 preview images; no account mutation."); return
     if os.environ.get("GITHUB_REF")!="refs/heads/main": raise RuntimeError("Live publication requires main.")
     event=os.environ.get("GITHUB_EVENT_NAME")
     if opts.publish_test:
@@ -427,7 +430,7 @@ def main():
         remember_questions(state.data,chosen,bank)
         state.save("Reserve "+slot+" before sending media")
         hosted=TemporaryMedia(opts.root,slot,images)
-        urls=[f"https://raw.githubusercontent.com/{repo_name}/{hosted.commit}/{i}.jpg" for i in range(1,6)]
+        urls=[f"https://raw.githubusercontent.com/{repo_name}/{hosted.commit}/{i}.jpg" for i in range(1,theme.SLIDE_COUNT+1)]
         validate_public_images(urls)
         container=meta.build(user,urls,cap)
         # Durable write-ahead intent is mandatory before the only media_publish call.
