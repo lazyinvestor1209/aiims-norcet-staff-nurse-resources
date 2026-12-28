@@ -1288,6 +1288,10 @@ def verify_exam_switcher(browser):
     for width,height in [(1440,900),(390,844),(320,720)]:
         with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce") as context:
             page=context.new_page()
+            route_diagnostics=[]
+            page.on("console",lambda message: route_diagnostics.append(f"console {message.type}: {message.text}") if message.type in ("error","warning") else None)
+            page.on("pageerror",lambda error: route_diagnostics.append(f"pageerror: {error}"))
+            page.on("requestfailed",lambda request: route_diagnostics.append(f"requestfailed: {request.url} ({request.failure})"))
             page.goto(base,wait_until="domcontentloaded")
             expect(page.locator("html")).to_have_attribute("data-exam","all")
             expect(page.get_by_role("heading",name="Choose your exam")).to_be_visible(timeout=30000)
@@ -1325,7 +1329,12 @@ def verify_exam_switcher(browser):
             assert page.evaluate("localStorage.getItem('nursing-routine-v1')")==fixture["routine"]
             page.goto(base+"?"+urlencode({"doc":sample}),wait_until="domcontentloaded")
             expect(page.locator("html")).to_have_attribute("data-exam","nursing")
-            ready(page)
+            try:
+                ready(page)
+            except Exception:
+                print("Legacy reader diagnostics:", route_diagnostics[-30:], flush=True)
+                print("Reader dependencies:", page.evaluate("()=>({marked:typeof window.marked,DOMPurify:typeof window.DOMPurify})"), flush=True)
+                raise
             assert page.evaluate("localStorage.getItem('sarkaripe-exam-v1')")=="ssc","legacy resource must not overwrite explicit preference"
             page.get_by_role("combobox",name="Switch exam").select_option("all")
             expect(page.locator("html")).to_have_attribute("data-exam","all")
