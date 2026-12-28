@@ -62,7 +62,8 @@ html[data-theme-preset="forest"] {
 }
 html[data-theme-preset] { background-color:var(--bg); }
 html[data-theme-preset] body { background-color:var(--bg);color:var(--ink); }
-html[data-theme-preset] .result-hero {
+/* Low scores use the neutral result surface and its matching ink roles. */
+html[data-theme-preset] .result-hero:not([data-performance=review]):not([data-performance=developing]) {
  background:radial-gradient(ellipse at 95% 0,var(--theme-hero-glow) 0,transparent 64%),var(--hero);color:#fff;
 }
 html[data-theme-preset] #home .hero h1 em {color:var(--accent)}
