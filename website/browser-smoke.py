@@ -1323,6 +1323,8 @@ def verify_exam_switcher(browser):
                 assert action.evaluate("a=>getComputedStyle(a,'::before').backgroundColor===getComputedStyle(a).getPropertyValue('--ds-action').trim()||getComputedStyle(a,'::before').backgroundColor!=='rgba(0, 0, 0, 0)'"),"Chooser CTA missing primary accent"
             expect(page.locator(".exam-chooser-grid .chapter[href]")).to_have_count(0)
             expect(page.locator(".exam-overview-stats")).to_have_count(0)
+            expect(page.locator(".exam-chooser-grid img.ts-family-image")).to_have_count(2)
+            page.wait_for_function("""()=>[...document.querySelectorAll('.exam-chooser-grid img.ts-family-image')].every(img=>img.complete&&img.naturalWidth>0&&img.alt==='')""")
             expect(page.get_by_text("Questions solved today",exact=True)).to_be_visible()
             expect(page.get_by_text("Daily study streak",exact=True)).to_be_visible()
             expect(page.get_by_text("Coming soon",exact=True)).to_be_visible()
@@ -1332,6 +1334,8 @@ def verify_exam_switcher(browser):
             expected_mains=page.evaluate("""async()=>{const data=await (await fetch('./study-metrics.json')).json();return new Set(data.masterSeries.records.filter(r=>r.profile==='norcet-mains-practice'&&r.scoreable===160).map(r=>r.path)).size}""")
             mains=page.locator(".ts-card[data-series-id=norcet-mains-practice]")
             expect(mains).to_be_visible()
+            expect(mains.locator("img.ts-family-image")).to_have_count(1)
+            page.wait_for_function("""()=>[...document.querySelectorAll('.ts-card img.ts-family-image')].every(img=>img.complete&&img.naturalWidth>0&&img.alt==='')""")
             expect(mains.locator(".ts-fact strong").first).to_have_text(str(expected_mains))
             expect(mains.get_by_role("link",name="Open series ›")).to_be_visible()
             expect(page.locator(".ts-card[data-status=upcoming] .ts-open")).to_have_count(0)

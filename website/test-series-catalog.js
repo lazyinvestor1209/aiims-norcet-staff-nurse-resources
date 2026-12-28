@@ -57,6 +57,10 @@
   }
   const weight={available:0,upcoming:1,unavailable:2};return list.sort((a,b)=>weight[a.status]-weight[b.status]);
  }
+ function familyIcon(doc,id){
+  if(id!=='nursing'&&id!=='ssc')return null;
+  const img=doc.createElement('img');img.className='ts-family-image';img.src='./exam-icon-'+id+'.svg';img.alt='';img.width=44;img.height=44;img.decoding='async';return img;
+ }
  const formatPenalty=value=>Math.abs(value-1/3)<1e-9?'⅓':String(value);
  function render(surface,rows){
   const tracks=root.SarkariPeSSC?.EXAM_TYPES||[],entries=model(rows,tracks),doc=surface.ownerDocument;
@@ -74,7 +78,7 @@
   const result=n('p','','ts-result muted');result.setAttribute('role','status');const grid=n('div','','ts-grid');section.append(result,grid);
   function card(item){
    const a=n('article','','ts-card');a.dataset.seriesId=item.id;a.dataset.status=item.status;
-   const top=n('div','','ts-card-top'),badge=n('span',item.familyName,'ts-family'),state=n('span',item.status==='available'?'Free · Available':item.status==='upcoming'?'Coming soon':'Counts unavailable','ts-state');top.append(badge,state);
+   const top=n('div','','ts-card-top'),identity=n('div','','ts-family-identity'),illustration=familyIcon(doc,item.family),badge=n('span',item.familyName,'ts-family'),state=n('span',item.status==='available'?'Free · Available':item.status==='upcoming'?'Coming soon':'Counts unavailable','ts-state');if(illustration)identity.append(illustration);identity.append(badge);top.append(identity,state);
    const title=n('h2',item.title),stage=n('span',item.stage,'ts-stage');a.append(top,title,stage);
    if(item.description&&item.description!==item.title)a.append(n('p',item.description,'ts-description muted'));
    const facts=n('div','','ts-facts'),metric=(value,label)=>{const box=n('div','','ts-fact');box.append(n('strong',value),n('span',label));return box};
@@ -101,6 +105,6 @@
   }
   search.addEventListener('input',draw);statusFilter.addEventListener('change',draw);surface.replaceChildren(section);draw();return true;
  }
- const api=Object.freeze({model,render});
+ const api=Object.freeze({model,render,familyIcon});
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.SarkariPeTestCatalog=api;
 })(typeof window==='undefined'?globalThis:window);

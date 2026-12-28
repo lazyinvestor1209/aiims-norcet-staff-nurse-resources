@@ -22,3 +22,13 @@
 @media(hover:hover) and (pointer:fine){.ts-card[data-status=available]:hover{transform:translateY(-2px);border-color:var(--ds-action-border,var(--accent));background:var(--surface-elevated,var(--paper))}.ts-open:hover{background:var(--ds-action-hover,var(--accent))}}
 @media(max-width:700px){.ts-controls{gap:8px}.ts-search-label{flex-basis:100%}.ts-status-label{flex:1 1 130px}.ts-filter,.ts-controls input,.ts-controls select,.ts-open,.ts-source{min-height:44px}.ts-card{padding:12px}.ts-grid{gap:10px}}
 @media(prefers-reduced-motion:reduce){.ts-card{transition:none}}
+
+/* Small local illustrations, decorative because the adjacent text names each family. */
+.ts-family-identity{display:flex;gap:6px;align-items:center;min-width:0}.ts-family-image{display:block;width:44px;height:44px;flex:0 0 44px;border-radius:10px;object-fit:contain}
+.exam-workspace-page .exam-chooser-grid .exam-family-card{box-shadow:0 2px 7px rgba(15,23,42,.07)}
+.exam-workspace-page .exam-chooser-grid .ts-chooser-illustration{padding:0;background:transparent;flex-shrink:0;display:grid;place-items:center}
+.exam-workspace-page .exam-chooser-grid .ts-chooser-illustration .ts-family-image{max-width:100%;max-height:100%;width:44px;height:44px}
+@media(hover:hover) and (pointer:fine){.exam-workspace-page .exam-chooser-grid .exam-family-card:hover,.ts-card[data-status=available]:hover{box-shadow:0 6px 14px rgba(15,23,42,.09)}}
+@media(hover:none),(pointer:coarse){.ts-card:has(.ts-open:active),.exam-workspace-page .exam-chooser-grid .exam-family-card:has(.exam-family-action:active){background:var(--ds-action-subtle,var(--accent-bg));border-color:var(--ds-action-border,var(--accent));transform:none}}
+@media(max-width:360px){.ts-family-image{width:38px;height:38px;flex-basis:38px}}
+@media(prefers-reduced-motion:reduce){.ts-card,.exam-workspace-page .exam-chooser-grid .exam-family-card{transition:none;transform:none}}

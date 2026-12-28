@@ -60,6 +60,7 @@
  function familyCards(rows){const grid=n('div','','chapter-grid exam-family-grid exam-chooser-grid');
   for(const row of rows){
    const {f}=row,article=card(f.name,f.subtitle,null,f.id==='nursing'?'library':'mocks'),body=n('div','','exam-family-body'),state=n('span',row.upcoming?'Coming soon':row.loaded?'Available':'Counts unavailable','study-tag exam-family-state');
+   const illustration=window.SarkariPeTestCatalog?.familyIcon(document,f.id),symbol=article.querySelector('.chapter-icon');if(illustration&&symbol){symbol.classList.add('ts-chooser-illustration');symbol.replaceChildren(illustration);}
    state.dataset.examStatus=row.upcoming?'upcoming':row.loaded?'available':'unavailable';
    const facts=n('div','','exam-family-facts');facts.append(state);
    if(!row.upcoming&&row.loaded){const countLine=n('strong',number(row.questions)+' questions','exam-family-count');countLine.dataset.family=f.id;facts.append(countLine,n('span',number(row.chapters)+' chapters · '+number(row.mocks)+' full mocks','muted exam-family-detail'))}
