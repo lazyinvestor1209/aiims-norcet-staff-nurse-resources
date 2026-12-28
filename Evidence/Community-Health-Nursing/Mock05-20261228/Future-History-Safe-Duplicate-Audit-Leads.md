@@ -1,0 +1,9 @@
+# Future history-safe duplicate audit leads (read-only)
+
+28 Dec 2026. Exact canonical source retrieval identified likely repeated learning objectives while screening original CHN05 candidates. No source/live question, signature or learner history change. These are separate legacy scopes that require current ownership, independent semantic review and history-safe versioning before any future repair.
+
+- CHN Mock01 parser069-68 (Question ID CHN-M01-069, C): adult recycling lead and returns in dusty clothes; protect children by separate contaminated clothing and workplace dust control. CHN Mock02 parser064-63 (embedded CHN-M02-095, B): worker arrives home dusty clothing/shoes, children play on floor; change work clothes and shoes before leaving. The same take-home contamination objective, different wording. Source paths Chapters/Community-Health-Nursing/Mock-Tests/Community-Health-Nursing-Mock-Test-01-120-Original-MCQs.md and -02-120-Original-MCQs.md. Exact original read blobs 72e6030e4e21ded6a8cb23327ad1c1405682652c and a2c0cd2744af128f7ee1f556e618c4142f77f49f.
+- Mains06 Q157 parser157-156 (C) capillary blood lead28 vs Mains07 Q011 parser11-10 (C) capillary25: confirm venous within two weeks for 20–44 µg/dL. Same source CDC clinical guidance. Paths Mock-Tests/NORCET-Mains-Test-Series-006-160.md and -007-160.md at ea0cd548 exact retrieved source reference.
+- Mains03 Q114 parser114-113 (C) severe environmental hypothermia ETCO2 9 mmHg does not alone predict survival vs Mains06 Q109 parser109-108 (C) do not use ETCO2 to predict hypothermic arrest outcome. Same AHA special-circumstances objective. Paths Mock-Tests/NORCET-Mains-Test-Series-003-160.md and -006-160.md at ea0cd548. Mains owner and parent notified.
+
+Do not incorporate these objectives into CHN05. This is not a claim of comprehensive coverage or authorization to modify earlier banks. Preserve all learner history.
