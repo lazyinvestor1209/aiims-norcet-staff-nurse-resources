@@ -13,7 +13,7 @@ Meta's official Instagram API are required.
 | IST | GitHub cron (UTC) |
 |---|---|
 | 06:00 | `30 0 * * *` |
-| 10:00 | `30 4 * * *` |
+| 11:00 | `30 5 * * *` |
 | 14:00 | `30 8 * * *` |
 | 18:00 | `30 12 * * *` |
 | 22:00 | `30 16 * * *` |
@@ -24,11 +24,14 @@ The initial owner-approved integration ran a verified bootstrap test. Workflow
 edits now run preview only; explicit manual dispatch remains available for
 account verification. The verified owner-only backup uses the locked issue
 #800 after a missed nominal slot. Only a newly created owner command
-`recover YYYY-MM-DD HH` for today's IST date, one of 06/10/14/18/22, and a
+`recover YYYY-MM-DD HH` for today's IST date, one of 06/11/14/18/22, and a
 slot within 90 minutes can reach publication. The command expires after ten
 minutes; `probe YYYY-MM-DD HH` validates without credentials or publication.
 The backup uses exactly the same existing nominal-slot ledger, pause and
 account gates, and concurrency group; it cannot publish a second carousel.
+For the December 28, 2026 transition only, the historical 10:00 ledger entry
+covers 11:00 (including any ambiguous entry); preserve it without reposting.
+Future dates use the regular 11:00 slot.
 The test replaces the nearest
 slot that day. Subsequent scheduled posts are gated on a durable, verified
 test permalink and are paused if `IG_PUBLISH_ENABLED` is set to `false`.

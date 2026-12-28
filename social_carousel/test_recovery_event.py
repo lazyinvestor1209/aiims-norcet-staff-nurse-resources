@@ -11,14 +11,14 @@ class TestRecoveryEvent(unittest.TestCase):
         owner={"id":360935507,"login":"lazyinvestor1209"}
         self.payload={"action":"created","repository":{"full_name":self.env["GITHUB_REPOSITORY"],"default_branch":"main","owner":owner.copy()},
           "issue":{"number":800,"locked":True,"state":"open"},"sender":owner.copy(),
-          "comment":{"id":42,"user":owner.copy(),"author_association":"OWNER","body":"probe 2026-12-28 10",
+          "comment":{"id":42,"user":owner.copy(),"author_association":"OWNER","body":"probe 2026-12-28 11",
                      "created_at":"2026-12-28T05:39:00Z","updated_at":"2026-12-28T05:39:00Z"}}
     def test_probe_and_recover(self):
-        self.assertEqual(validate(self.payload,self.now,self.env),("probe",10))
-        self.payload["comment"]["body"]="recover 2026-12-28 10"
-        self.assertEqual(validate(self.payload,self.now,self.env),("recover",10))
+        self.assertEqual(validate(self.payload,self.now,self.env),("probe",11))
+        self.payload["comment"]["body"]="recover 2026-12-28 11"
+        self.assertEqual(validate(self.payload,self.now,self.env),("recover",11))
     def test_all_slots_on_future_calendar_date(self):
-        for hour in (6,10,14,18,22):
+        for hour in (6,11,14,18,22):
             with self.subTest(hour=hour):
                 now=dt.datetime(2027,1,1,hour,10,tzinfo=TZ)
                 candidate=copy.deepcopy(self.payload)
@@ -33,7 +33,7 @@ class TestRecoveryEvent(unittest.TestCase):
             (("issue",),"number",72), (("issue",),"locked",False), (("issue",),"state","closed"),
             (("issue",),"pull_request",{}), (("sender",),"id",1), (("comment","user"),"id",1),
             (("sender",),"login","other"), (("comment",),"author_association","COLLABORATOR"),
-            (("comment",),"body","recover 2026-12-28 10; echo unsafe"), (("comment",),"body","recover 2026-12-28 14"), (("comment",),"body","recover 2026-12-28 11"),
+            (("comment",),"body","recover 2026-12-28 10; echo unsafe"), (("comment",),"body","recover 2026-12-28 14"), (("comment",),"body","recover 2026-12-28 10"),
             (("comment",),"body","recover 2026-12-29 10"), (("comment",),"body","recover 2026-02-30 10"),
             (("comment",),"body","recover 2026-12-28 10\n"),
             (("comment",),"updated_at","2026-12-28T05:40:00Z"), (("comment",),"id",0),
@@ -48,6 +48,6 @@ class TestRecoveryEvent(unittest.TestCase):
         for key,value in [("GITHUB_EVENT_NAME","push"),("GITHUB_REF","refs/heads/stale"),("GITHUB_REPOSITORY","other/r"),("GITHUB_RUN_ATTEMPT","2")]:
             with self.subTest(key=key), self.assertRaises(ValueError):
                 validate(self.payload,self.now,dict(self.env,**{key:value}))
-        for now in [dt.datetime(2026,12,28,11,22,tzinfo=TZ),dt.datetime(2026,12,28,11,31,tzinfo=TZ),dt.datetime(2026,12,29,11,10,tzinfo=TZ),dt.datetime(2026,12,28,11,8,tzinfo=TZ)]:
+        for now in [dt.datetime(2026,12,28,11,22,tzinfo=TZ),dt.datetime(2026,12,28,12,31,tzinfo=TZ),dt.datetime(2026,12,29,11,10,tzinfo=TZ),dt.datetime(2026,12,28,11,8,tzinfo=TZ)]:
             with self.assertRaises(ValueError):
                 validate(self.payload,now,self.env)
