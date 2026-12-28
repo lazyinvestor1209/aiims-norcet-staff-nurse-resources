@@ -4,9 +4,10 @@ from collections import Counter
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
-from publisher import (TZ, CRONS, SLOTS, slot_for, test_slot_for, test_confirmed, fresh_state,
+from publisher import (TZ, CRONS, SLOTS, LEGACY_SLOTS, slot_for, test_slot_for, test_confirmed, fresh_state,
                        Meta, stats_for, caption, choose, difficulty_plan, remember_questions,
-                       near_duplicate, simple_words, existing_slot, prepare_slot)
+                       near_duplicate, simple_words, existing_slot, prepare_legacy_slot as prepare_slot,
+                       prepare_slot as active_education_slot)
 from question_bank import extract, fingerprint, normalized_stem, Question
 
 # Synthetic, non-publishable parser fixture; no medical or real exam claim.
@@ -36,7 +37,12 @@ class TestPublisher(unittest.TestCase):
         with self.assertRaises(ValueError): slot_for(dt.datetime(2026,12,28,8,0,tzinfo=TZ),"30 0 * * *")
         with self.assertRaises(ValueError): slot_for(dt.datetime(2026,12,28,6,0,tzinfo=TZ),"unknown")
     def test_only_regular_crons(self):
-        self.assertEqual(SLOTS,[6,11,14,18,22])
+        self.assertEqual(SLOTS,[6,13,18])
+        for old in ('30 5 * * *','30 8 * * *','30 16 * * *'):
+            with self.assertRaises(ValueError): slot_for(dt.datetime(2026,12,29,13,0,tzinfo=TZ),old)
+        with self.assertRaises(ValueError): slot_for(dt.datetime(2026,12,29,6,46,tzinfo=TZ),'30 0 * * *')
+        for h in (11,14,22):
+            with self.assertRaises(ValueError): active_education_slot([],fresh_state(),h,dt.date(2026,12,29))
         with self.assertRaises(ValueError):
             slot_for(dt.datetime(2026,12,28,10,55,tzinfo=TZ),"25 5 28 12 *")
     def test_transition_slot_alias(self):
@@ -137,7 +143,7 @@ class TestPublisher(unittest.TestCase):
         counts=Counter()
         for day in (dt.date(2026,12,28),dt.date(2026,12,29)):
             daily=Counter()
-            for h in SLOTS:
+            for h in LEGACY_SLOTS:
                 plan=difficulty_plan(day,h)
                 if h==14:
                     self.assertEqual(plan,())
@@ -224,7 +230,7 @@ class TestPublisher(unittest.TestCase):
         self.assertIn(normalized_stem(base.stem),ledger["used_stem_texts"])
         # Old pre-upgrade ledger is hydrated from the existing bank as well.
         ledger.pop("used_stem_texts")
-        day=dt.date(2026,12,28); h=next(h for h in SLOTS if difficulty_plan(day,h)[0]=="Easy")
+        day=dt.date(2026,12,28); h=next(h for h in LEGACY_SLOTS if difficulty_plan(day,h)[0]=="Easy")
         with patch("publisher.render") as render:
             with self.assertRaises(RuntimeError): choose([base,changed],ledger,h,day)
             render.assert_not_called()

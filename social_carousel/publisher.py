@@ -17,8 +17,10 @@ from verified_pyq import ROWS as VERIFIED_ROWS, load_verified, verified_evidence
 
 ROOT=Path(__file__).resolve().parents[1]
 TZ=ZoneInfo("Asia/Kolkata")
-CRONS={"30 0 * * *":6,"30 5 * * *":11,"30 8 * * *":14,"30 12 * * *":18,"30 16 * * *":22}
+CRONS={"30 0 * * *":6,"30 7 * * *":13,"30 12 * * *":18}
 SLOTS=list(CRONS.values())
+# Historical formats retained for offline editorial validation only.
+LEGACY_SLOTS=(6,11,14,18,22)
 BRANCH="sarkaripe-social-publisher-state"
 ACCOUNT="sarkaripe.nursing"
 DEFAULT_API_VERSION="v25.0"
@@ -37,7 +39,7 @@ def slot_for(now,cron):
     if cron not in CRONS: raise ValueError("Unexpected schedule; no publishing.")
     h=CRONS[cron]
     target=now.replace(hour=h,minute=0,second=0,microsecond=0)
-    if not 0<=(now-target).total_seconds()<=90*60: raise ValueError("Outside the 90-minute scheduled delivery window.")
+    if not 0<=(now-target).total_seconds()<=(45 if h==6 else 90)*60: raise ValueError("Outside the scheduled delivery window.")
     return f"{target.date().isoformat()}-{h:02d}", h
 
 def existing_slot(data, slot):
@@ -90,7 +92,7 @@ def near_duplicate(a,b):
 
 def difficulty_plan(day,h):
     # Concept lessons are not MCQs. Practice is easy-first with Q3 Easy.
-    if h not in SLOTS: raise ValueError("Unknown scheduled slot.")
+    if h not in LEGACY_SLOTS: raise ValueError("Unknown historical practice slot.")
     return () if h==14 else ("Easy","Medium","Easy")
 
 class State:
@@ -303,7 +305,7 @@ def choose(bank,ledger,h,day,initial=None,verified=False,reserved=()):
     # Rotate chapters. Avoid a duplicate within one post and check all text fits the approved design.
     subjects=sorted({q.subject for q in candidates})
     if not subjects: raise RuntimeError("No unused eligible classified questions.")
-    offset=(day.toordinal()+SLOTS.index(h))%len(subjects)
+    offset=(day.toordinal()+LEGACY_SLOTS.index(h))%len(subjects)
     order=subjects[offset:]+subjects[:offset]
     # Prefer actual NORCET-attributed adaptations, then other exam
     # adaptations, then honestly labelled original NORCET-style practice.
@@ -352,8 +354,8 @@ def caption(questions,slot):
             "Telegram: https://t.me/sarkaripenursing\n\n"
             "#NORCET #AIIMSNORCET #StaffNurse #NursingOfficer #SarkariPeNursing")
 
-def prepare_slot(bank,ledger,h,day,root=ROOT):
-    """Return questions, artwork, caption, ledger metadata and preview evidence."""
+def prepare_legacy_slot(bank,ledger,h,day,root=ROOT):
+    """Offline validation of retained historical quiz/PYQ/image templates; never scheduled."""
     if h==14:
         lesson=choose_lesson(ledger)
         slides=render_lesson(lesson)
@@ -404,6 +406,41 @@ def prepare_slot(bank,ledger,h,day,root=ROOT):
     metadata.update({"questions":[q.id for q in chosen],"stems":[q.stem_hash for q in chosen],
               "evidence":[{"path":q.path,"exam":q.exam,"links":q.evidence,"difficulty":q.difficulty} for q in chosen]})
     return chosen,slides,cap,metadata,[q.__dict__ for q in chosen]
+
+def prepare_slot(bank,ledger,h,day,root=ROOT):
+    """Only the approved three educational carousel formats are live."""
+    if h not in SLOTS: raise ValueError("No active carousel at this hour.")
+    from education_schedule import prepare_education
+    promo=theme.promo(theme.SLIDE_COUNT,stats_for(day))
+    questions,slides,cap,metadata,evidence=prepare_education(bank,ledger,h,day,promo,near_duplicate,historical_stems,root)
+    if (questions or metadata.get("questions")!=[] or metadata.get("stems")!=[]
+            or len(slides)!=theme.SLIDE_COUNT or not all(im.size==(1080,1350) for im in slides)):
+        raise RuntimeError("Educational carousel must contain five teaching cards and promo, no scored MCQ.")
+    if metadata.get("content_mode")!={6:"concept",13:"image_concept",18:"revision"}[h]:
+        raise RuntimeError("Unexpected educational slot content type.")
+    identity=next((metadata.get(k) for k in ("concept_id","image_concept_id","revision_id") if metadata.get(k)),None)
+    prior_ids={entry.get(k) for entry in ledger["slots"].values() for k in
+               ("concept_id","image_concept_id","revision_id","concept_reel_id")}
+    if not identity or identity in prior_ids: raise RuntimeError("Educational lesson identity already used or missing.")
+    refs=metadata.get("evidence")
+    if not isinstance(refs,list) or not refs or any(not x.get("links") or any(not isinstance(u,str) or not u.startswith("https://") for u in x["links"]) for x in refs):
+        raise RuntimeError("Educational carousel lacks reviewed HTTPS evidence.")
+    if h==6:
+        from paired_topics import PAIRS
+        pair=next((q for q in bank if q.id==metadata.get("paired_question_id")),None)
+        held={v.get("paired_question_id") for v in ledger["slots"].values()}
+        held_hashes={v.get("paired_stem_hash") for v in ledger["slots"].values()}
+        held_stems={normalized_stem(v["paired_stem_text"]) for v in ledger["slots"].values() if v.get("paired_stem_text")}
+        history=historical_stems(ledger,bank)|held_stems|{normalized_stem(row["stem"]) for row in VERIFIED_ROWS}
+        if (pair is None or pair.id not in PAIRS.get(identity,()) or pair.difficulty not in ("Easy","Medium")
+                or pair.id in held or pair.stem_hash in held_hashes or pair.id in ledger["used_ids"]
+                or pair.stem_hash in ledger["used_stems"] or metadata.get("paired_stem_hash")!=pair.stem_hash
+                or normalized_stem(metadata.get("paired_stem_text",""))!=normalized_stem(pair.stem)
+                or any(near_duplicate(normalized_stem(pair.stem),old) for old in history)):
+            raise RuntimeError("Morning concept lacks a fresh reviewed paired Reel question.")
+    if not isinstance(cap,str) or not cap or len(cap)>2200:
+        raise RuntimeError("Educational carousel caption failed verification.")
+    return questions,slides,cap,metadata,evidence
 
 def write_media(slides,folder):
     if len(slides)!=theme.SLIDE_COUNT: raise RuntimeError("Expected exactly six carousel images.")

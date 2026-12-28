@@ -1,54 +1,21 @@
-# SarkariPe Nursing Instagram publishing skill
+# SarkariPe Nursing Instagram skill
 
-This is a project-local maintainer guide, not a system-installed ChatGPT skill.
-Read the authoritative [PUBLISHER_RULES.md](PUBLISHER_RULES.md) and [README.md](README.md)
-before changing any publisher code.
+Project-local guide. Read [PUBLISHER_RULES.md](PUBLISHER_RULES.md) and [README.md](README.md), not a system-installed skill.
 
-## Permanent content schedule
+| IST | Format | UTC |
+| --- | --- | --- |
+| 06:00 | Five concept teaching cards + promo; reserve distinct 07 quiz | 00:30 |
+| 07:00 | Paired 15-second MCQ Reel on verified 06 topic | 01:30 |
+| 13:00 | Five original visual teaching cards + promo | 07:30 |
+| 18:00 | Five detailed revision cards + promo | 12:30 |
+| 20:00 | Original source-reviewed Easy/Medium nursing MCQ Reel | 14:30 |
+| 22:00 | Animated concept Reel, original gentle focus instrumental | 16:30 |
 
-| Indian Standard Time | Content |
-| --- | --- |
-| 06:00 | Easy-first NORCET/staff nurse practice MCQs, approximately 2 Easy : 1 Medium. |
-| 11:00 | Original image-based nursing questions: reviewed, legible educational diagrams with no answer clue. |
-| 14:00 | One clear nursing concept in simple English, five visual teaching cards, no MCQs. |
-| 18:00 | Easy-focused nursing MCQs, approximately 2 Easy : 1 Medium. |
-| 22:00 | Verified previous-year NORCET/government nursing Easy or Medium practice; official paper and matching final key required. |
+Asia/Kolkata daily. The six-slot schedule supersedes the historical 06/11/14/18/22 carousel routine and single 20:15 Reel proposal. No backfill or extra tests. Historical ledger entries and approved inventories stay intact. The 06 and 07 windows are 45 minutes; other slots 90 minutes. Native cron best effort; owner-locked #800 carousel recover YYYY-MM-DD HH and #820 reel-recover YYYY-MM-DD HH only for current eligible slot, fresh <=10 min; no occupied-slot replay. Preserve shared sarkaripe-instagram-publisher lock, pause variables, verified bootstrap, exact account/quota, immutable shared used IDs/stems, durable write-ahead publishing intent, single API publish, exact permalink and no blind retry.
 
-Current state: all five modes enabled. The image and past-question reserves are finite and fail closed when insufficient; never substitute generic practice. National BHU Nursing Officer and state Kerala PSC are accurately identified, not NORCET unless verified.
-
-## Artwork and content
-
-- Use the approved blue sky/white/dark-blue SarkariPe Nursing theme, original
-  open-book logo, Inter typography, mint answer highlight and social branding.
-  Six 1080×1350 JPEG slides; same established design. No publishing time
-  on artwork or in public captions.
-- MCQ mode: Q1 / answer, Q2 / answer, Q3 easy unanswered challenge, then
-  sixth generic promotional card. Explain in learner-friendly English,
-  never expose the bonus answer. Ask readers to comment their answer,
-  save, share and follow. Concept mode: five sourced teaching cards plus
-  the same generic promotion; no invented question or exam label.
-- Promotion references actual verified benefits, counts only while fresh,
-  site link-in-bio, Instagram handle and Telegram. No copied competitor
-  artwork or questions. Independent, source-supported adaptations only.
-- Preserve explicit difficulty labels; never invent a previous-year
-  source, question number, year, answer or reference. No recalled or
-  unofficial item may be presented as a verified PYQ. If evidence is
-  missing, leave the year blank and don't assert verified PYQ status.
-  Fail closed when content is insufficient.
-
-## Safe publishing
-
-- Only verified official Meta Graph API account @sarkaripe.nursing.
-- Preserve existing cron/recovery schedule, verified test gate, pause
-  variable, account/quota checks, one shared concurrency group,
-  write-ahead reservation and publish intent, exact permalink verification,
-  and state branch. Every normal and authorized recovery route shares the
-  same dated logical slot. No duplicate live test, extra scheduler,
-  credential change, force-push or blind retry after unknown publication.
-- Do not repeat reserved/published question IDs or exact/near-duplicate
-  stems; retain historical evidence. Concept IDs are separately reserved;
-  fewer than 3 unused concepts: notify and author verified new topics.
-  No automatic recycling. Monitor IMAGE_RESERVE_LOW and PYQ_RESERVE_LOW when fewer than three eligible posts remain; replenish verified distinct material. Maintain the evidence ledger.
-- Keep `[CF-Pages-Skip]` on temporary media/state commits; no carousel
-  media in main. Test exact source, full readiness and current-base CI;
-  never bypass safety or publish as part of a content-only PR.
+## Content and artwork
+- Three carousels: 06 clear concept, 13 original clinical diagram-led concept, 18 detailed revision with application and takeaway. Five teaching cards + sixth promotional card. Approved 1080x1350 sky-blue theme, original logo, Inter, footer and handle. No posting time, copied illustrations, invented provenance or generic substitution. Include exact official/primary sources, easy plain English; use authenticated independently adapted past-question material when relevant and only with official question paper and final key. Related practice is never called a verified PYQ.
+- Three Reels: 07 linked to the same-day successfully published 06 concept; distinct reviewed question reserved before carousel publish; never substitute unrelated question. 20 original Easy/Medium theory or image-based question; 15 seconds to answer, reveal with rationale, 27 seconds total. 22 distinct animated source-reviewed concept, five 6s teaching steps + 5s promotion, 35s total. 1080x1920 H264/AAC, original soft tonal accompaniment, clear ticks on quiz only, no sampled/borrowed music. Custom branded cover. Never disclose answer before reveal.
+- Promo: free mocks, daily streak, save/share/follow, link in bio, sarkaripe.pages.dev and t.me/sarkaripenursing. Counts only from fresh verified metrics. No copyrighted competitor assets.
+- Preserve all previous question and lesson IDs. Exact and near-duplicate stem guard across all published/reserved question content, including paired reservations. Lesson IDs unique across educational formats. Never rewrite evidence or recycle exhausted material. Monitor reserve warnings below three eligible slots; replenish with independent source checks before exhaustion. Prior 20 concepts, 20 original diagrams and 37 verified PYQ adaptations retained for reviewed future uses, not silently published in old slots.
+- No production secrets in previews. Validate exact code, real artifacts, all CI; no PR/push preview publication. Temporary media refs separate from main, [CF-Pages-Skip], no forced Git updates. A confirmed pre-intent failure is still occupied and is never automatically retried. Ambiguous intent or unverified permalink requires inspection, never another publish.

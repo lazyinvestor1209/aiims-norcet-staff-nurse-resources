@@ -1,6 +1,6 @@
 name: SarkariPe Nursing Instagram carousels
 
-# UTC times correspond to 06:00, 11:00, 14:00, 18:00, 22:00 Asia/Kolkata.
+# UTC times correspond to 06:00 concept, 13:00 visual concept, 18:00 revision Asia/Kolkata.
 # Scheduled execution only occurs after this file is merged to the default branch.
 on:
   # The verified bootstrap is complete. Workflow edits run preview only.
@@ -10,10 +10,8 @@ on:
       - '.github/workflows/sarkaripe-instagram-carousels.yml'
   schedule:
     - cron: '30 0 * * *'
-    - cron: '30 5 * * *'
-    - cron: '30 8 * * *'
+    - cron: '30 7 * * *'
     - cron: '30 12 * * *'
-    - cron: '30 16 * * *'
   issue_comment:
     types: [created]
   workflow_dispatch:
@@ -23,14 +21,14 @@ on:
         type: boolean
         default: false
       publish_test:
-        description: 'Publish ONE test to @sarkaripe.nursing; after verified, allow schedules unless paused'
+        description: 'Publish ONE test to @sarkaripe.nursing; after verified, legacy verified bootstrap; no duplicate test'
         type: boolean
         default: false
       slot:
         description: 'IST slot for dry-run preview (no Instagram write)'
         type: choice
         default: '6'
-        options: ['6', '11', '14', '18', '22']
+        options: ['6', '13', '18']
   pull_request:
     paths:
       - 'social_carousel/**'
@@ -50,10 +48,11 @@ jobs:
           persist-credentials: false
       - name: Install free rendering tools
         run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape
-      - name: Unit tests and five-slot readiness check
+      - name: Unit tests and retained-format readiness check
         run: |
           /usr/bin/python3 -m unittest discover -s social_carousel -p 'test_*.py' -v
           /usr/bin/python3 social_carousel/verify_daily.py
+          /usr/bin/python3 social_carousel/verify_education_schedule.py
       - name: Render one non-publishing preview
         env:
           PREVIEW_SLOT: ${{ inputs.slot || '6' }}

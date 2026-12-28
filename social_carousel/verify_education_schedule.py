@@ -1,0 +1,27 @@
+"""Real, non-publishing readiness for the approved educational schedule."""
+import datetime as dt
+from publisher import ROOT,fresh_state,prepare_slot,remember_questions,load_bank,near_duplicate,historical_stems
+from education_schedule import paired_question_for_day
+from paired_topics import PAIRS
+
+def main():
+    bank=load_bank(ROOT);ledger=fresh_state()
+    used=set()
+    for i in range(min(3,len(PAIRS))):
+        day=dt.date(2026,12,29)+dt.timedelta(days=i)
+        for hour in (6,13,18):
+            q,slides,cap,meta,evidence=prepare_slot(bank,ledger,hour,day,ROOT)
+            assert not q and len(slides)==6 and all(im.size==(1080,1350) for im in slides)
+            assert meta["concept_id"] not in used
+            assert meta["evidence"] and len(cap)<=2200
+            used.add(meta["concept_id"])
+            ledger["slots"][f"{day.isoformat()}-{hour:02d}"]={"status":"published","permalink":"https://www.instagram.com/p/preview-only/",**meta}
+            if hour==6:
+                from daily_reel_publisher import paired_parent,eligible_facts
+                key,_,question=paired_parent(ledger,day,bank)
+                assert question in eligible_facts(ROOT,ledger,bank,key)
+                assert question not in eligible_facts(ROOT,ledger,bank)
+                remember_questions(ledger,[question],bank)
+                ledger["slots"]["reel-"+day.isoformat()+"-07"]={"status":"published","questions":[question.id],"stems":[question.stem_hash]}
+    print(f"Verified {len(used)} educational carousels and {len(ledger['used_ids'])} distinct morning pairs; no publication.")
+if __name__=="__main__":main()
