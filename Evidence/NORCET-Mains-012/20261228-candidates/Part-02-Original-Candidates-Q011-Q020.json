@@ -1,0 +1,235 @@
+{
+  "status": "Evidence-only original NORCET Mains012 candidate Part02; not active, scoring or published",
+  "part": 2,
+  "count": 10,
+  "difficulty": {
+    "E": 3,
+    "M": 5,
+    "D": 2
+  },
+  "cumulative": {
+    "count": 20,
+    "E": 6,
+    "M": 10,
+    "D": 4
+  },
+  "prior": {
+    "head": "f0f69b1f138015e681d0221f1c2ddc61d065dec9",
+    "blob": "d98d64dcd40da2606b378e2f6d775601dccabb16"
+  },
+  "sourceBoard": {
+    "artifact": 18050306169,
+    "artifactSourceCommit": "12f659ce3be1308cd08a8153cf0d2bad4051d40f",
+    "sha256": "d8af82aaa4fea24202a87fb9621a36d5a82b561809399484ebb9c32881fb4ada",
+    "keyedActiveArchiveRows": 40789,
+    "main": "7010a8be405fd2fb496f2fe635dec8dbaf7682db",
+    "delta": "social-only; no nursing question changes"
+  },
+  "screening": {
+    "active": "All 40,789 keyed current active/archive rows lexical stem+actual key top8 and targeted concept/section/threshold keyword searches. Rejected many exact objective matches including endoscope leak, B12 nitrous-oxide initial testing, meningitis repeat hearing, NCD follow-up rate, diabetes sick-day frequent glucose checks, hands-free mobility-aid carrying, contrast no renal test stable screening. Final Q012 confirmed missed eye drop distinct; Q011 cellulitis site extent vs operative marking; Q015 recurrent infected eczema skin/nasal swab vs initial no swab; Q016 initial leg ulcer no swab vs worsening on treatment after cleaned sample; Q019 ACE inhibitor CKD with contrast vs metformin and poor oral intake, etc. Q018 remission vs active cancer factor choice. Q020 failure assessment vs educational adherence. Final exact stems all clear after pre-screen. Refined Q014 benzodiazepine and Q018 remission-exclusion stems individually re-screened exact top8, no objective match.",
+    "held": "Independent literal exact affd5d8... nearest4 against 3,958 retained/peer (3,768 incl Hypo20, Mains011160, CP20 R2, Mains012 Part01 10), intra20 nearest2 all clear. Independent literal exact refined b599e85b6e07651f7dc75cbed9c3ec9ebd553299 Q014/Q018 nearest4 and intra20 nearest2 no new overlap, all correct answers unchanged. No hard duplicate or direct cross-cue found.",
+    "clinical": "Independent all10 clinical keys/rationales and 3E5M2D pass; Q014 named benzodiazepine per NG215 applicability, Q018 explicit active-cancer definition exclusions and Q020 direct current recommendation link. Keys and assessed objectives unchanged. Prior exact unattached affd5d8b39f342773f94d50d0100c0f9472b37e0. Independent release_verify exact refined b599e85b6e07651f7dc75cbed9c3ec9ebd553299 readback PASS all requested refinements, 7 other unchanged in substance, no remaining source/clinical blocker. No scoring until whole-paper gate."
+  },
+  "items": [
+    {
+      "id": "NM12-011",
+      "d": "E",
+      "chapter": "Integumentary-System-and-Burns",
+      "topic": "Marking cellulitis extent for reassessment",
+      "stem": "A clinician has assessed a patient with cellulitis of the lower leg and prescribed treatment. Before treatment starts, the nurse wants a simple way to compare the extent of inflammation at later assessments. What may be used under NICE NG141?",
+      "opts": [
+        "Draw around the affected area with a single-use surgical marker pen.",
+        "Cover all redness with an opaque dressing so it cannot be seen.",
+        "Use the same uncleaned marker on all patients in the clinic.",
+        "Record only the first temperature and omit local skin assessment."
+      ],
+      "rationales": [
+        "Marking the visible boundary permits comparison during reassessment. The nurse should also assess pain, swelling, warmth, vital signs and clinical progress because redness may be harder to see on darker skin.",
+        "A dressing may be needed for a separate clinical reason but concealing the area does not provide a way to monitor the spread.",
+        "Sharing an uncleaned marker may transfer microorganisms. A single-use marker avoids that risk.",
+        "Temperature alone cannot measure the local extent or detect all signs of deterioration."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng141/resources/cellulitis-and-erysipelas-antimicrobial-prescribingpdf-66141774778309#page=5"
+    },
+    {
+      "id": "NM12-012",
+      "d": "E",
+      "chapter": "Eye-and-ENT-Nursing",
+      "topic": "Eye drop confirmed missed during administration",
+      "stem": "A patient using prescribed eye drops sees that the drop landed entirely on the outer cheek and did not enter the eye. The patient asks whether to wait until the next scheduled dose. What should the nurse explain using Moorfields Eye Hospital guidance?",
+      "opts": [
+        "If the drop clearly missed the eye, try instilling the intended drop again immediately.",
+        "Wait until the next day even though the prescribed drop was not delivered.",
+        "Instil several extra drops on the next scheduled occasion to compensate.",
+        "Use the ointment from another patient instead of the missed prescribed drop."
+      ],
+      "rationales": [
+        "A drop that definitely did not reach the eye may be tried again immediately so the intended dose reaches the eye. This is not a reason to routinely take extra drops when a dose has already entered; if uncertain, follow the medicine-specific instructions or seek pharmacist advice.",
+        "Waiting until the next day could leave the intended dose undelivered. The specific guidance permits retry when the drop has missed.",
+        "Several additional doses may increase exposure and side effects. Give only the intended dose according to the instructions.",
+        "Another patient's medicine may be inappropriate or contaminated. Use only the prescribed product."
+      ],
+      "src": "https://www.moorfields.nhs.uk/for-patients/information-hub/how-to-use-your-eye-drops"
+    },
+    {
+      "id": "NM12-013",
+      "d": "E",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Continuity of disability equipment across relocation",
+      "stem": "A family whose child has severe complex disabilities is moving to a different district. The child uses individually adapted seating supplied through local services. Which action should the care coordinator arrange before the move?",
+      "opts": [
+        "Work with both areas to establish equipment ownership, whether it can move or requires replacement, and what new assessment is needed.",
+        "Ask the family to return the seating immediately without arranging a replacement.",
+        "Assume the receiving area will automatically have an identical device.",
+        "Wait until the family has moved before contacting any of the receiving services."
+      ],
+      "rationales": [
+        "The existing and receiving teams should coordinate to ensure the child can use necessary equipment during and after moving. Knowing ownership and replacement needs avoids a gap in practical support.",
+        "Removing necessary equipment with no replacement can compromise safe positioning and participation.",
+        "Adaptive equipment is individual and availability varies; the coordinator must check rather than assume.",
+        "Waiting may delay assessment and equipment access. Planning ahead supports continuity."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng213/resources/disabled-children-and-young-people-up-to-25-with-severe-complex-needs-integrated-service-delivery-and-organisation-across-health-social-care-and-education-pdf-66143773521349#page=50"
+    },
+    {
+      "id": "NM12-014",
+      "d": "M",
+      "chapter": "Pharmacology",
+      "topic": "Realistic initial goal during dependence-associated medication withdrawal",
+      "stem": "A stable adult wants to reduce a long-term prescribed benzodiazepine with the prescriber's support. Complete withdrawal currently feels too difficult and there is no urgent harm requiring rapid discontinuation. What initial goal may be agreed under NICE NG215?",
+      "opts": [
+        "An acceptable dose reduction with ongoing review, even if complete withdrawal is not yet achievable.",
+        "Immediate full cessation because a reduction is not a valid management goal.",
+        "Maintaining the original dose permanently without any future review.",
+        "Changing the regimen repeatedly without an agreed plan or assessment."
+      ],
+      "rationales": [
+        "A gradual, acceptable dose reduction can be a realistic first goal. The patient and clinical team can review symptoms, benefits and harms while deciding if further withdrawal is achievable.",
+        "Sudden cessation may cause withdrawal symptoms and is not required merely because complete withdrawal is difficult.",
+        "Continued treatment may sometimes be appropriate, but an unreviewed permanent decision does not address the person's wish or risks.",
+        "Unplanned repeated changes may make symptoms difficult to interpret and can increase harm. Dose changes should be agreed and recorded."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng215/resources/medicines-associated-with-dependence-or-withdrawal-symptoms-safe-prescribing-and-withdrawal-management-for-adults-pdf-66143776880581#page=17"
+    },
+    {
+      "id": "NM12-015",
+      "d": "M",
+      "chapter": "Integumentary-System-and-Burns",
+      "topic": "Recurrent bacterial infection of eczema specimen and decolonisation planning",
+      "stem": "An adult with eczema has repeated clinically diagnosed bacterial infections despite previous prescribed care. The patient is currently stable and is being reassessed for recurrent infection. What microbiology-related plan does NICE NG190 support?",
+      "opts": [
+        "Send a skin swab and consider a nasal swab and clinician-directed decolonisation.",
+        "Avoid any swab because eczema should never be sampled.",
+        "Start a repeated antibiotic course indefinitely without considering microbiology.",
+        "Send only a nasal swab and disregard the involved skin."
+      ],
+      "rationales": [
+        "Repeated infection is different from an uncomplicated initial presentation. Skin sampling may help identify the bacteria and guide treatment. A nasal sample and decolonisation, meaning treatment to reduce bacterial carriage, may be considered by the clinical team.",
+        "Avoiding routine swabs at the first uncomplicated presentation does not mean recurrent infections should never be investigated.",
+        "Repeated unnecessary antibiotics can promote resistance and may not address recurrent carriage or the underlying eczema.",
+        "Nasal carriage may be relevant, but the affected skin should also be sampled in recurrent infection."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng190/resources/visual-summary-pdf-9018190045#page=1"
+    },
+    {
+      "id": "NM12-016",
+      "d": "M",
+      "chapter": "Integumentary-System-and-Burns",
+      "topic": "Initial leg ulcer assessment without routine microbiological sample",
+      "stem": "An adult attends a clinic for the first time with a chronic leg ulcer and possible local infection. The clinician is evaluating symptoms and deciding whether antibiotics are indicated. A trainee proposes routine wound sampling before making any treatment decision. What is the NICE NG152 approach at this first presentation?",
+      "opts": [
+        "Do not take a routine microbiological sample from the ulcer at the initial presentation; assess and treat clinical infection as indicated.",
+        "Collect a sample from every newly assessed ulcer before any clinical judgement.",
+        "Start antibiotics for every leg ulcer that may contain bacteria.",
+        "Wait for laboratory results before assessing the person's symptoms or signs of infection."
+      ],
+      "rationales": [
+        "Many leg ulcers contain bacteria without an actual clinical infection. NICE advises against sampling at first presentation even if there may be infection. The clinician assesses signs such as spreading redness, warmth, new pain or fever and treats as appropriate.",
+        "A culture from every initial ulcer may detect harmless colonising bacteria and lead to unnecessary antibiotic use.",
+        "Bacterial presence alone does not justify antibiotics; clinical infection is the indication.",
+        "Clinical assessment should occur promptly. If serious illness is suspected, urgent care must not wait for a culture."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng152/resources/leg-ulcer-infection-antimicrobial-prescribing-pdf-66141836924101#page=5"
+    },
+    {
+      "id": "NM12-017",
+      "d": "M",
+      "chapter": "Community-Health-Nursing",
+      "topic": "Mobile medical unit reporting linkage with primary care",
+      "stem": "An NHM Mobile Medical Unit has completed its outreach clinics for the month. The nurse is reconciling patient, drug and diagnostic records so the local primary-care network can maintain service continuity and include activity in its reporting. According to India's revised 2026 MMU guideline, where should the recorded data be provided?",
+      "opts": [
+        "To the nearest Ayushman Arogya Mandir (SHC or PHC), with the data included in monthly block reports.",
+        "Only to the vehicle maintenance team.",
+        "Only to the MMU's independent records, with no linkage to the local health network.",
+        "To a private clinic chosen by individual staff instead of the designated public system."
+      ],
+      "rationales": [
+        "The guideline calls for uniform patient, drug and diagnostic recording, data sharing with the nearest public primary care unit and inclusion in monthly block reports. This supports continuity and monitoring. Patient information must still be handled securely.",
+        "The vehicle team may need maintenance records, not responsibility for the clinical reporting pathway.",
+        "An isolated record can make it harder for the primary care network to follow patients and assess service coverage.",
+        "The prescribed linkage is the public programme pathway, not discretionary disclosure to a private clinic."
+      ],
+      "src": "https://nhm.gov.in/New-Update-2025-26/MMU-guidelines/MMU-Guidelines%20_2026_NHM.pdf#page=34"
+    },
+    {
+      "id": "NM12-018",
+      "d": "M",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "topic": "VTE treatment pathway for cancer in remission",
+      "stem": "An adult develops confirmed proximal deep vein thrombosis. Cancer was diagnosed more than six months ago and is documented in remission. There is no current antimitotic treatment or recurrent, metastatic or inoperable cancer. Which anticoagulation pathway should the nurse expect the team to consider under NICE NG158?",
+      "opts": [
+        "The usual confirmed DVT/PE anticoagulation pathway, with individual clinical factors considered.",
+        "Automatically apply the pathway for active cancer regardless of remission status.",
+        "Avoid anticoagulation because the cancer was treated previously.",
+        "Use an identical drug and duration for all people with a past cancer diagnosis, without clinical review."
+      ],
+      "rationales": [
+        "NICE distinguishes active cancer from cancer in remission. For remission it directs the team to the general confirmed DVT or PE treatment recommendations. Medicine selection and duration still depend on the person's clinical circumstances.",
+        "A history of cancer in remission does not automatically place the patient in the active cancer treatment pathway.",
+        "Past cancer treatment is not a reason by itself to withhold treatment for a confirmed clot.",
+        "The treating team must consider renal function, bleeding risk, interacting medicines and other individual needs instead of imposing one regimen."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng158/resources/venous-thromboembolic-diseases-diagnosis-management-and-thrombophilia-testing-pdf-66141847001797#page=20"
+    },
+    {
+      "id": "NM12-019",
+      "d": "D",
+      "chapter": "Renal-and-Urinary-System",
+      "topic": "ACE inhibitor medication review before elective iodinated contrast in severe CKD",
+      "stem": "Two clinically stable adults with established chronic kidney disease take prescribed ACE inhibitors and are scheduled for non-urgent iodinated contrast CT. One has an eGFR of 24 and the other 42 mL/min/1.73 m². Neither has acute illness. Which medication-review plan reflects NICE NG148?",
+      "opts": [
+        "For the adult with eGFR 24, discuss whether temporary interruption is appropriate; do not automatically apply that specific recommendation to the adult with eGFR 42.",
+        "Temporarily stop the ACE inhibitor in both adults solely because either has CKD, without considering individual risks.",
+        "Apply the specific temporary-interruption recommendation only to the adult with eGFR 42.",
+        "Give both adults an additional ACE inhibitor dose before the contrast examination."
+      ],
+      "rationales": [
+        "NICE recommends considering temporary interruption of ACE inhibitors or ARBs in adults having iodinated contrast when chronic kidney disease has reduced eGFR below 30. The value of 24 meets that condition. The prescriber weighs benefits and risks and determines the plan; medication should not be stopped independently.",
+        "The recommendation specifies an eGFR below 30, not all chronic kidney disease. Clinical review is still appropriate for both people.",
+        "42 is above the stated eGFR threshold; selecting this patient instead would reverse the criterion.",
+        "Extra dosing is not an AKI-prevention approach and may increase clinical risk. Follow the prescribed individualized medication and hydration plan."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng148/resources/acute-kidney-injury-preventiondetection-and-management-pdf-66141786535621#page=12"
+    },
+    {
+      "id": "NM12-020",
+      "d": "D",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "topic": "Confirmed recurrent VTE during anticoagulant therapy",
+      "stem": "A clinically stable adult on prescribed anticoagulation has a newly confirmed venous thromboembolism. The treating team has assessed immediate risks and is reviewing possible treatment failure. Which nursing-supported plan is the most complete under NICE NG158?",
+      "opts": [
+        "Check actual medicine adherence, assess other reasons for increased clotting with the team, and arrange specialist review of the anticoagulant dose or mode of action.",
+        "Check adherence only, then continue the same plan without investigating or escalating the new clot.",
+        "Ask the specialist to change the drug but omit assessment of adherence and other causes of increased clotting.",
+        "Assess other causes of clotting but assume the current drug and dose are appropriate without reviewing them."
+      ],
+      "rationales": [
+        "A new clot during treatment calls for reassessment of whether the medicine has actually been taken as prescribed, whether other conditions increase clotting, and whether the clinician should alter dose or use a drug with a different mechanism. These are complementary steps. The nurse does not independently adjust anticoagulants.",
+        "Adherence matters, but checking it alone does not address all possible reasons for treatment failure or the need for a clinician-led therapy review.",
+        "A drug change may be considered, but omitting assessment may miss the reason for apparent failure.",
+        "Investigating clotting risks is valuable, yet the clinical team must also review anticoagulant effectiveness and treatment choice."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng158/chapter/Recommendations"
+    }
+  ]
+}
