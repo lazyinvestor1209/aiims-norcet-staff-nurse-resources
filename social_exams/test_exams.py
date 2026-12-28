@@ -80,6 +80,33 @@ class ExamsTests(unittest.TestCase):
         self.assertEqual([c.args[0] for c in api.call.call_args_list],["202","202/content_publishing_limit"])
         self.assertFalse(any(c.kwargs.get("post") or (len(c.args)>2 and c.args[2]) for c in api.call.call_args_list))
         state.assert_not_called();render.assert_not_called();media.assert_not_called()
+    def test_safe_fixed_diagnostic_categories_no_credential_echo(self):
+        import io
+        from contextlib import redirect_stdout
+        marker="SYNTHETIC-SECRET-OR-ID-MARKER"
+        api=p.ExamsMeta("mock-token",user_id="202")
+        examples=[
+            (RuntimeError("Instagram API HTTP 400; Meta code 200/5258005; check authorization and platform limits. "+marker),"EXAMS_DIRECT_ACCOUNT_PERMISSION_DENIED"),
+            (RuntimeError("Untrusted error "+marker),"EXAMS_DIRECT_ACCOUNT_UNAVAILABLE"),
+            ({"id":"202","username":marker},"EXAMS_ACCOUNT_IDENTITY_MISMATCH")]
+        for failure,category in examples:
+            api.call=Mock(side_effect=failure) if isinstance(failure,Exception) else Mock(return_value=failure)
+            output=io.StringIO()
+            with redirect_stdout(output),self.assertRaises(RuntimeError) as err:
+                p.verify_account(api)
+            self.assertIn(category,output.getvalue());self.assertNotIn(marker,output.getvalue()+str(err.exception))
+        api.call=Mock(side_effect=[{"id":"202","username":"sarkaripe.exams"},RuntimeError(marker)])
+        output=io.StringIO()
+        with redirect_stdout(output),self.assertRaises(RuntimeError) as err:p.verify_account(api)
+        self.assertIn("EXAMS_QUOTA_UNKNOWN_OR_EXHAUSTED",output.getvalue())
+        self.assertNotIn(marker,output.getvalue()+str(err.exception))
+    def test_dedicated_exams_gemini_secret_has_no_shared_fallback(self):
+        with patch.dict(os.environ,{"EXAMS_GEMINI_API_KEY":"dedicated-fixture","GEMINI_API_KEY":"shared-fixture"},clear=True),patch.object(p,"prepare",return_value=(self.questions,[],"reviewed_bank",None,None)) as prepare_call:
+            p.build(6,DAY,set())
+            self.assertEqual(prepare_call.call_args.args[1],"dedicated-fixture")
+        with patch.dict(os.environ,{"GEMINI_API_KEY":"shared-fixture"},clear=True),patch.object(p,"prepare",return_value=(self.questions,[],"reviewed_bank",None,None)) as prepare_call:
+            p.build(6,DAY,set())
+            self.assertEqual(prepare_call.call_args.args[1],"")
     def test_schedule_and_disabled_guards(self):
         now=dt.datetime(2026,12,28,6,30,tzinfo=p.TZ)
         self.assertEqual(p.slot_for(now,"0 1 * * *"),("2026-12-28-0630",6))
@@ -208,4 +235,6 @@ class ExamsTests(unittest.TestCase):
         self.assertNotIn("issue_comment:",wf)
         self.assertNotIn("pull_request_target:",wf)
         self.assertNotIn("secrets.IG_ACCESS_TOKEN",wf) # exact selected secret through indexed access
+        self.assertEqual(wf.count("secrets.EXAMS_GEMINI_API_KEY"),2)
+        self.assertNotIn("secrets.GEMINI_API_KEY",wf)
 if __name__=="__main__": unittest.main()
