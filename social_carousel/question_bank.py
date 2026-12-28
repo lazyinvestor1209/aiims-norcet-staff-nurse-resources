@@ -10,6 +10,7 @@ import re, hashlib, unicodedata
 HEAD = re.compile(r"^###\s+(?:PYQ|Q)\s*\d+[.)]\s+(.+)$", re.M)
 OPT = re.compile(r"^\s*(?:-\s+)?(?:\*\*)?([ABCD])[.)](?:\*\*)?\s+(.+)$", re.M)
 KEY = re.compile(r"^\*\*Correct(?: answer)?:\s*([ABCD])[.)]\s+(.+?)\*\*\s*$", re.M | re.I)
+DIFFICULTY = re.compile(r"^\s*(?:[-+\*]\s+)?(?:\*\*)?Difficulty(?:\*\*)?\s*:\s*(?:\*\*)?\s*(?:[🟢🟡🔴]\s*)?(Easy|Medium|Difficult|Hard)\b", re.M | re.I)
 URL = re.compile(r"https://[^\s)\]>]+")
 AUTH = re.compile(r"https://(?:[^/]+\.)?(?:gov\.in|gov|nic\.in|who\.int|ac\.in|edu|nhs\.uk|jointcommission\.org|sctimst\.ac\.in)(?:/|$)",re.I)
 
@@ -33,6 +34,7 @@ class Question:
     subject: str
     evidence: tuple
     path: str
+    difficulty: str = "Unclassified"
     @property
     def stem_hash(self): return fingerprint(self.stem)
 
@@ -49,6 +51,10 @@ def extract(path, root):
         opening=block.split("<details",1)
         if len(opening)!=2: continue
         before,after=opening
+        # Trust explicit question metadata only; never infer Easy from a
+        # short stem or from the difficulty of a neighbouring question.
+        difficulties={x.capitalize() for x in DIFFICULTY.findall(before)}
+        difficulty=difficulties.pop() if len(difficulties)==1 else "Unclassified"
         body=after.split("</details>",1)[0]
         if re.search(r"\b(?:hold|withdrawn|retracted|do not publish|incorrect key)\b",before,re.I): continue
         opts=OPT.findall(before); key=KEY.search(body)
@@ -108,7 +114,7 @@ def extract(path, root):
         stable=re.search(r"^\*\*Question ID:\*\*\s*(\S+)",before,re.M)
         qid=stable[1] if stable else fingerprint(rel+" "+stem)
         if len(set(fingerprint(o) for o in options))!=4: continue
-        found.append(Question(qid,stem,options,letter,explanation,tip,exam,label,subject,evidence,rel))
+        found.append(Question(qid,stem,options,letter,explanation,tip,exam,label,subject,evidence,rel,difficulty))
     return found
 
 def load_bank(root):

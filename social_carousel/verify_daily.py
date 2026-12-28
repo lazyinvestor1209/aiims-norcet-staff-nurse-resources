@@ -11,8 +11,9 @@ ledger=fresh_state()
 today=datetime.now(ZoneInfo("Asia/Kolkata")).date()
 for h in SLOTS:
     questions, images=choose(bank,ledger,h,today)
-    assert len(questions)==2 and len(images)==5
+    assert len(questions)==3 and len(images)==5
+    assert all(q.difficulty=="Easy" for q in questions)
     ledger["used_ids"].extend(q.id for q in questions)
     ledger["used_stems"].extend(q.stem_hash for q in questions)
-    print(f"{h:02d}:00 IST: two distinct eligible questions; five rendered slides.")
-print(f"Five-slot readiness check passed with {len(bank)} eligible bank questions.")
+    print(f"{h:02d}:00 IST: three distinct Easy questions; five rendered slides, final unanswered challenge.")
+print(f"Five-slot readiness check passed with {sum(q.difficulty=='Easy' for q in bank)} Easy questions out of {len(bank)} eligible bank questions.")

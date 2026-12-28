@@ -73,8 +73,15 @@ failed validation stops publication.
 
 - The delivered layout adapts the actual approved sky-blue template with
   Inter typography, original open-book logo, mint correct answer, Instagram
-  handle on question/answer slides, and the promotional end card.
-- Two independent source-based or recall-based questions are preferred,
+  handle on every slide, and a branded unanswered comment challenge on
+  slide five with the website and Telegram link.
+- Three distinct, explicitly **Easy** questions are required for every
+  carousel. Slides 1–4 contain two question/answer pairs; slide 5 is
+  question three with all four options and a comment CTA, never its
+  answer, rationale or takeaway. Missing, conflicting, Medium and
+  Difficult/Hard labels are excluded; no harder fallback or automatic
+  difficulty reassignment is allowed. This uses 15 questions a day.
+  Independent source-based or recall-based questions are preferred,
   with exam attribution from the published question-level source record.
   If insufficient, the publisher may use existing original clinical-reference
   practice marked **NORCET-style practice** (not a past-paper claim).
@@ -86,10 +93,11 @@ failed validation stops publication.
   source record without generating unsupported claims. The source links
   and question IDs are recorded for traceability, not advertised as
   official verbatim exam questions.
-- Numerical promotion uses a dated verified snapshot only for seven days,
-  then falls back to non-numerical, truthful feature descriptions until
-  updated. No invented platform counts.
-- The selection rotates chapters, prioritizes attributed practice, and
+- The compact final-slide promotion links to free website practice and
+  Telegram without numerical claims. The old promo renderer remains
+  available for historical previews but is not used by the live selector.
+- The selection rotates chapters, prioritizes NORCET-attributed practice
+  over other government exam adaptations and original practice, and
   never automatically selects a reserved/published exact stem or question
   ID again. Two previously published Pediatrics stems are seeded; the
   cardiovascular bank is excluded initially because the earlier cardiac
