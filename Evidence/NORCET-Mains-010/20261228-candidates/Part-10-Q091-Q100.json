@@ -1,0 +1,205 @@
+{
+  "status": "Non-scoring candidate checkpoint; exact final board and independent review pending",
+  "candidates": [
+    {
+      "id": "NM10-091",
+      "d": "M",
+      "chapter": "Endocrine-System",
+      "topic": "Low TSH cascading FT4 and FT3 in initial adult assessment",
+      "stem": "An adult is undergoing initial testing for suspected primary thyroid dysfunction. There is no suspicion of pituitary disease. The initial TSH is below the laboratory reference range. Which additional hormones should be assessed from the same sample under NICE NG145's cascading approach?",
+      "opts": [
+        "Free T4 and free T3.",
+        "Free T4 and serum cortisol only.",
+        "Thyroid antibodies without thyroid hormone measurements.",
+        "Calcitonin and serum calcium only."
+      ],
+      "rationales": [
+        "The guideline advises adding both FT4 and FT3 when TSH is low in the stated primary-thyroid pathway. This helps characterize thyroid hormone excess and related patterns.",
+        "Cortisol is not part of the standard low-TSH cascade described.",
+        "Thyroid antibodies may assist cause assessment, but they do not substitute for measuring circulating thyroid hormones.",
+        "Calcitonin and calcium have other specific indications and do not characterize the biochemical thyroid hormone pattern."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations"
+    },
+    {
+      "id": "NM10-092",
+      "d": "E",
+      "chapter": "Infection-Control-and-Microbiology",
+      "topic": "CAUTI microbiology request clinical context",
+      "stem": "A urine sample is sent for culture and susceptibility testing in suspected symptomatic catheter-associated UTI. The antibiotic prescription has been documented. Which information should also accompany the microbiology request?",
+      "opts": [
+        "The suspected catheter-associated infection and the antibiotic prescribed.",
+        "The patient's meal preference and room decoration.",
+        "The catheter package price and ward stock balance.",
+        "The requester's shift schedule without clinical information."
+      ],
+      "rationales": [
+        "NICE recommends noting suspected catheter-associated UTI and any antibiotic prescribed when requesting urine culture. The clinical context supports appropriate processing and interpretation.",
+        "These details have no direct relevance to interpreting the specimen for infection.",
+        "Inventory and cost do not provide clinical information about the patient or antibiotic exposure.",
+        "Contact details can help communication, but a shift schedule does not replace the clinical indication and medication information."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng113/chapter/recommendations"
+    },
+    {
+      "id": "NM10-093",
+      "d": "M",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Inactive pediatric UC during puberty growth assessment interval",
+      "stem": "A young person with ulcerative colitis is currently in remission, is not receiving systemic corticosteroids, and is undergoing pubertal growth. What routine interval for monitoring height and weight is specified in NICE NG130 for this situation?",
+      "opts": [
+        "Every six months.",
+        "Every one month.",
+        "Every twelve months.",
+        "Only if the child reports a new symptom."
+      ],
+      "rationales": [
+        "NICE identifies six-monthly height and weight monitoring during pubertal growth when disease is inactive. Growth can be affected even when obvious symptoms are controlled.",
+        "Monthly review is not the named routine interval for this stable situation.",
+        "Annual monitoring is described for children who do not meet the other listed criteria, including undergoing pubertal growth.",
+        "Scheduled growth monitoring is important to identify patterns that may not be noticed as symptoms."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng130/chapter/recommendations"
+    },
+    {
+      "id": "NM10-094",
+      "d": "D",
+      "chapter": "Gastrointestinal-System",
+      "topic": "Steroid-requiring repeated UC exacerbations maintenance immunomodulator",
+      "stem": "An adult with ulcerative colitis has two inflammatory exacerbations over the last eight months, both requiring systemic corticosteroids. The patient is now in remission and wishes to reduce repeated steroid exposure. Which maintenance option does NICE NG130 say the specialist team may consider?",
+      "opts": [
+        "Oral azathioprine or mercaptopurine.",
+        "Repeat indefinite systemic corticosteroids as routine maintenance.",
+        "Immediate IV ciclosporin despite current remission and no acute severe flare.",
+        "A short course of topical steroid alone as the only long-term maintenance option."
+      ],
+      "rationales": [
+        "NICE supports considering thiopurine maintenance after two or more exacerbations requiring systemic corticosteroids in 12 months, or when aminosalicylates do not maintain remission. Specialist initiation includes safety assessment and monitoring.",
+        "Long-term systemic steroids can cause significant harms and are not a preferred routine maintenance strategy.",
+        "IV ciclosporin has a different role in acute severe disease and is not the maintenance option described for current remission.",
+        "Topical corticosteroids may be used for selected induction situations but do not provide the specified systemic maintenance strategy for recurrent steroid-requiring flares."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng130/chapter/recommendations"
+    },
+    {
+      "id": "NM10-095",
+      "d": "M",
+      "chapter": "Integumentary-System-and-Burns",
+      "topic": "Urgent referral exception for basal cell carcinoma concerning lesion site",
+      "stem": "An adult has a skin lesion suspected to be basal cell carcinoma. The clinician is concerned that its location near an important facial structure means delayed treatment could substantially affect the outcome. What referral approach does NICE NG12 allow?",
+      "opts": [
+        "Consider a suspected cancer pathway referral due to the potential impact of delay.",
+        "Use routine nonurgent referral irrespective of lesion size or site.",
+        "Delay referral until the diagnosis is proven by a primary-care biopsy in every case.",
+        "Assume that all suspected basal cell carcinomas require emergency admission."
+      ],
+      "rationales": [
+        "Most suspected basal cell carcinomas are considered for nonurgent referral, but NICE permits a suspected cancer pathway when lesion site or size means delay could have significant impact.",
+        "The specific risk arising from a lesion's site matters; a uniform routine interval can be inappropriate.",
+        "A confirmed diagnosis from primary-care biopsy is not stated as a prerequisite for considering appropriate referral.",
+        "The pathway addresses appropriate urgency; suspected basal cell carcinoma does not automatically require emergency admission."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng12/chapter/Recommended-actions-organised-by-symptom-and-findings-of-primary-care-investigations"
+    },
+    {
+      "id": "NM10-096",
+      "d": "D",
+      "chapter": "Gastrointestinal-System",
+      "topic": "Induction of mild-moderate extensive ulcerative colitis",
+      "stem": "An adult presents with a mild-to-moderate inflammatory exacerbation of ulcerative colitis involving the extensive colon. The patient can tolerate aminosalicylates and agrees to appropriate local treatment. Which first-line induction approach is recommended by NICE NG130 for this disease extent?",
+      "opts": [
+        "Combine a topical aminosalicylate with a high-dose oral aminosalicylate.",
+        "Use topical aminosalicylate alone as the routine regimen for extensive disease.",
+        "Start IV ciclosporin as first-line treatment solely because the whole colon is affected.",
+        "Use high-dose oral corticosteroid as the only initial option despite suitability for aminosalicylates."
+      ],
+      "rationales": [
+        "For mild-to-moderate extensive UC, NICE recommends combined topical and high-dose oral aminosalicylate as first-line induction if suitable.",
+        "Topical monotherapy is more relevant for selected limited disease; extensive disease needs the stated combined approach.",
+        "IV ciclosporin is considered in selected acute severe ulcerative colitis situations, not routine first-line therapy for this severity.",
+        "Oral corticosteroids may be used when aminosalicylates are unsuitable or ineffective, but are not the named first-line combination here."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng130/chapter/recommendations"
+    },
+    {
+      "id": "NM10-097",
+      "d": "M",
+      "chapter": "Gastrointestinal-System",
+      "topic": "Counseling refusal of topical UC treatment in left-sided disease",
+      "stem": "An adult with mild-to-moderate left-sided ulcerative colitis declines topical medicine after an informed discussion. The specialist considers high-dose oral aminosalicylate alone. Which limitation should be explained under NICE NG130?",
+      "opts": [
+        "Oral treatment alone is less effective than the topical approach in this setting.",
+        "Oral medicines cannot reach any part of the colon.",
+        "Declining topical treatment means no further therapy can be offered.",
+        "Oral therapy necessarily causes a more severe exacerbation."
+      ],
+      "rationales": [
+        "NICE allows consideration of high-dose oral aminosalicylate alone when topical treatment is declined, while explaining that it is less effective than the topical approach for this presentation.",
+        "Oral formulations can reach the colon; the issue is comparative effectiveness, not complete failure of drug delivery.",
+        "An informed patient decision should be respected and suitable alternatives discussed.",
+        "There is no basis for stating that oral treatment necessarily worsens the illness; review the actual response."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng130/chapter/recommendations"
+    },
+    {
+      "id": "NM10-098",
+      "d": "E",
+      "chapter": "Endocrine-System",
+      "topic": "Incidental thyroid findings no automatic ultrasound without clinical indication",
+      "stem": "An imaging report notes an incidental thyroid finding. The treating clinician has assessed it and has no clinical suspicion of thyroid malignancy or other indication for immediate ultrasound. What diagnostic principle is highlighted in NICE thyroid guidance?",
+      "opts": [
+        "Ultrasound should not be an automatic default solely for an incidental finding.",
+        "All incidental thyroid findings must immediately undergo ultrasound.",
+        "Any incidental finding alone confirms a malignant thyroid lesion.",
+        "No clinical review of the thyroid is ever required after an incidental finding."
+      ],
+      "rationales": [
+        "NICE cautions against default ultrasound of incidental findings without an appropriate clinical indication because many are benign. Individual findings and clinical concerns should guide investigation.",
+        "Automatic imaging can lead to unnecessary investigations without corresponding benefit.",
+        "An incidental imaging change is not proof of malignancy.",
+        "Clinical review is still required to identify indications for investigation or referral if concerns arise."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng145/chapter/Rationale-and-impact"
+    },
+    {
+      "id": "NM10-099",
+      "d": "M",
+      "chapter": "Hepatobiliary-and-Pancreatic-System",
+      "topic": "Initial variceal endoscopy exception planned carvedilol or propranolol",
+      "stem": "An adult with newly diagnosed cirrhosis is being considered for carvedilol to prevent decompensation. The treating team follows NICE NG50 and there is no separate clinical indication for endoscopy. Which exception to the routine initial variceal examination does this UK guideline specify?",
+      "opts": [
+        "Initial endoscopy to detect varices need not be offered solely for this purpose if carvedilol or propranolol is planned.",
+        "Initial endoscopy can be omitted solely because liver enzymes are normal.",
+        "Initial endoscopy is unnecessary whenever a patient has never experienced bleeding.",
+        "Initial endoscopy must occur annually before any non-selective beta-blocker can be considered."
+      ],
+      "rationales": [
+        "The named NICE recommendation offers upper GI endoscopy after cirrhosis diagnosis unless carvedilol or propranolol is planned to prevent decompensation. Other indications and applicable specialist guidelines still matter.",
+        "Normal liver enzymes do not exclude portal hypertension or varices.",
+        "Varices can be present without prior bleeding; the guideline's exception is specific to the planned therapy.",
+        "The guideline does not require annual endoscopy before the named treatment in every patient."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng50/resources/cirrhosis-in-over-16s-assessment-and-management-1837506577093#page=8"
+    },
+    {
+      "id": "NM10-100",
+      "d": "E",
+      "chapter": "Oncology-and-Palliative-Care",
+      "topic": "Alcohol-induced nodal pain as additional suspected Hodgkin lymphoma clue",
+      "stem": "An adult with unexplained persistent lymph-node enlargement tells the nurse that the affected nodes sometimes become painful after drinking alcohol. Which suspected condition is this additional symptom associated with in NICE cancer-referral guidance?",
+      "opts": [
+        "Hodgkin lymphoma.",
+        "Acute cystitis.",
+        "Osteoarthritis.",
+        "Uncomplicated tension headache."
+      ],
+      "rationales": [
+        "NICE lists alcohol-induced lymph-node pain as one associated feature to consider when evaluating unexplained lymphadenopathy for suspected Hodgkin lymphoma. The symptom is not diagnostic on its own.",
+        "Cystitis typically causes urinary symptoms rather than persistent painless or alcohol-related nodal enlargement.",
+        "Osteoarthritis primarily affects joints and does not readily explain the stated lymph-node symptom.",
+        "Tension headache does not explain persistent lymphadenopathy."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng12/resources/suspected-cancer-recognition-andreferral-pdf-1837268071621#page=55"
+    }
+  ]
+}
