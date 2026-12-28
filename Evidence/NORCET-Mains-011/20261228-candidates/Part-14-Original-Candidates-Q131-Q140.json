@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM11-131",
+    "d": "E",
+    "chapter": "Psychology-and-Sociology",
+    "topic": "Tangible assistance as a form of social support",
+    "stem": "A patient is worried about attending follow-up because transport is unaffordable. A friend offers to provide a ride at the scheduled time. Which form of social support does this example most directly illustrate?",
+    "opts": [
+      "Tangible or practical assistance.",
+      "Emotional reassurance alone.",
+      "Information about the illness without practical help.",
+      "Social exclusion."
+    ],
+    "rationales": [
+      "Providing a ride is direct practical assistance that helps the person overcome a material difficulty. Social support can include this kind of tangible help as well as advice and emotional comfort.",
+      "Emotional reassurance may help with worry, but the defining action in this example is the provision of transport.",
+      "Information could be helpful, but the friend is offering a concrete service rather than only explaining or advising.",
+      "Social exclusion involves leaving someone out or denying participation. The friend is facilitating attendance instead."
+    ],
+    "src": "https://assets.openstax.org/oscms-prodcms/media/documents/Psychology2e_WEB.pdf"
+  },
+  {
+    "id": "NM11-132",
+    "d": "M",
+    "chapter": "Psychology-and-Sociology",
+    "topic": "Resistant attachment pattern in textbook separation and reunion observation",
+    "stem": "In a classroom illustration of Ainsworth's attachment classifications, a hypothetical infant shows marked distress during separation. When the caregiver returns, the infant seeks contact but also resists attempts to soothe and remains difficult to comfort. Which pattern is most consistent with this textbook description?",
+    "opts": [
+      "Resistant or ambivalent attachment.",
+      "Secure attachment.",
+      "Avoidant attachment.",
+      "An established intellectual disability diagnosis."
+    ],
+    "rationales": [
+      "The resistant or ambivalent pattern is characterised by seeking contact while also resisting comfort at reunion. This is a description from structured attachment research and is not a clinical diagnosis from one isolated observation.",
+      "Secure attachment usually involves seeking reassurance and being able to use the caregiver as a source of comfort and security.",
+      "Avoidant attachment is more strongly characterised in the textbook by apparent avoidance or reduced seeking of contact on reunion, unlike the described mixture of seeking and resistance.",
+      "An attachment observation alone cannot establish an intellectual disability. Such diagnosis needs qualified assessment across developmental and adaptive functioning domains."
+    ],
+    "src": "https://assets.openstax.org/oscms-prodcms/media/documents/Psychology2e_WEB.pdf"
+  },
+  {
+    "id": "NM11-133",
+    "d": "M",
+    "chapter": "Psychology-and-Sociology",
+    "topic": "Historical contact comfort finding beyond feeding in attachment research",
+    "stem": "A nursing lecturer discusses Harlow's historical attachment research to explain why a child's emotional relationship with a caregiver cannot be reduced to supplying food. Which conceptual conclusion is most closely associated with that research?",
+    "opts": [
+      "Comfort and contact can have attachment-related importance beyond the provision of nourishment.",
+      "Feeding is the only possible influence on attachment.",
+      "Providing food eliminates every need for emotional responsiveness.",
+      "A single feeding behavior is sufficient to diagnose the attachment pattern of any child."
+    ],
+    "rationales": [
+      "The historical work highlighted the importance of contact comfort in attachment-related behavior beyond food alone. Human infant care also requires responsive, nurturing relationships, but findings from animal research cannot directly diagnose human attachment.",
+      "The historical finding challenged a purely feeding-based explanation of attachment.",
+      "Meeting nutritional needs does not eliminate a child's social and emotional needs.",
+      "Individual attachment assessment requires context and qualified observation; no single feeding behavior can establish a pattern."
+    ],
+    "src": "https://assets.openstax.org/oscms-prodcms/media/documents/Psychology2e_WEB.pdf"
+  },
+  {
+    "id": "NM11-134",
+    "d": "E",
+    "chapter": "Biochemistry-and-Pathology",
+    "topic": "Cysteine residues form disulfide linkage supporting protein structure",
+    "stem": "A nursing student reviews protein structure and sees a covalent sulfur-to-sulfur linkage stabilising some folded proteins. Which amino acid's side chains form this type of bond?",
+    "opts": [
+      "Cysteine.",
+      "Glycine.",
+      "Alanine.",
+      "Lysine."
+    ],
+    "rationales": [
+      "Cysteine contains a sulfur-bearing thiol group. Two cysteine residues can form a disulfide linkage that helps stabilise the folded protein.",
+      "Glycine has a hydrogen as its side chain and lacks the sulfur group needed for this linkage.",
+      "Alanine has a simple methyl side chain, not a sulfur-containing thiol group.",
+      "Lysine contains a nitrogen-bearing side chain and is not the residue forming the usual disulfide linkage."
+    ],
+    "src": "https://openstax.org/books/biology-2e/pages/3-4-proteins"
+  },
+  {
+    "id": "NM11-135",
+    "d": "E",
+    "chapter": "Biochemistry-and-Pathology",
+    "topic": "Molecular chaperones assist protein folding and reduce aggregation",
+    "stem": "During protein synthesis, a newly formed polypeptide needs help folding correctly and avoiding aggregation. Which group of cellular proteins provides this assistance?",
+    "opts": [
+      "Molecular chaperones.",
+      "Haemoglobin oxygen carriers.",
+      "Antibodies circulating outside the cell.",
+      "Digestive lipases."
+    ],
+    "rationales": [
+      "Molecular chaperones assist the folding of some proteins and help prevent inappropriate aggregation while they are acquiring their functional shape.",
+      "Haemoglobin carries oxygen in red cells. It is not a general protein-folding helper.",
+      "Antibodies recognise specific targets as part of immune protection, rather than serving as general intracellular folding chaperones.",
+      "Lipases catalyse the breakdown of lipids and have a different biochemical role."
+    ],
+    "src": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis"
+  },
+  {
+    "id": "NM11-136",
+    "d": "E",
+    "chapter": "Biochemistry-and-Pathology",
+    "topic": "Organic vitamin-derived enzyme helper is a coenzyme",
+    "stem": "Two enzymes need helper substances for their reactions. One needs a zinc ion and the other needs a small organic vitamin-derived molecule. What is the more specific term for the organic helper?",
+    "opts": [
+      "Coenzyme.",
+      "Apoenzyme.",
+      "Substrate.",
+      "Isoenzyme."
+    ],
+    "rationales": [
+      "A coenzyme is an organic enzyme-assisting molecule; many are derived from vitamins. Both metal ions and organic helpers can fall under the broader category of enzyme cofactors.",
+      "An apoenzyme is the enzyme protein component without its required helper, not the organic helper itself.",
+      "A substrate is the substance on which the enzyme acts to produce a reaction product.",
+      "Isoenzymes are different molecular forms capable of catalysing the same overall reaction, not organic helper molecules."
+    ],
+    "src": "https://openstax.org/books/biology-2e/pages/6-5-enzymes"
+  },
+  {
+    "id": "NM11-137",
+    "d": "M",
+    "chapter": "Biochemistry-and-Pathology",
+    "topic": "Feedback inhibition limits excessive end-product synthesis",
+    "stem": "A simplified cellular metabolic pathway converts substance X through several steps into product Z. When Z accumulates beyond current needs, it lowers the activity of an earlier enzyme in the pathway. What regulatory mechanism best explains this?",
+    "opts": [
+      "End-product feedback inhibition.",
+      "Competitive removal of all substrates by the final enzyme.",
+      "Permanent destruction of every enzyme in the pathway.",
+      "Unregulated activation of synthesis whenever the end product increases."
+    ],
+    "rationales": [
+      "The accumulated end product reduces a pathway enzyme's activity, limiting unnecessary further production. This feedback helps regulate metabolism according to cellular needs.",
+      "Substrate competition has a different mechanism; the description specifically says the accumulated final product slows an earlier step.",
+      "Feedback regulation does not require all enzymes to be destroyed. Enzyme activity can change in response to the metabolite.",
+      "Increasing activity as product accumulates would promote further synthesis rather than explain the described slowing."
+    ],
+    "src": "https://openstax.org/books/biology-2e/pages/6-5-enzymes"
+  },
+  {
+    "id": "NM11-138",
+    "d": "M",
+    "chapter": "Biochemistry-and-Pathology",
+    "topic": "Induced-fit model involves active-site conformational change on substrate binding",
+    "stem": "A biochemical model shows an enzyme's binding site changing shape slightly when its correct substrate binds, helping orient reacting groups. After the products are released, the enzyme can bind another suitable substrate. Which model best explains the observed change?",
+    "opts": [
+      "The induced-fit model of enzyme action.",
+      "A rigid lock-and-key model in which neither molecule changes shape at binding.",
+      "Irreversible destruction of the enzyme during every catalytic event.",
+      "A model in which the enzyme becomes the reaction's final consumed product."
+    ],
+    "rationales": [
+      "Induced fit describes conformational adjustment during enzyme-substrate binding that helps catalysis. The enzyme may then release products and participate in another reaction.",
+      "A rigid lock-and-key illustration captures specificity but does not account for the observed temporary shape adjustment.",
+      "The enzyme has retained function after releasing the products, which is inconsistent with irreversible destruction in every reaction.",
+      "The enzyme catalyses the conversion of substrates rather than being consumed as the final product in each reaction."
+    ],
+    "src": "https://openstax.org/books/anatomy-and-physiology-2e/pages/2-5-organic-compounds-essential-to-human-functioning"
+  },
+  {
+    "id": "NM11-139",
+    "d": "D",
+    "chapter": "Biochemistry-and-Pathology",
+    "topic": "Equal absolute creatinine assay bias produces larger relative error at low pediatric concentration",
+    "stem": "A quality exercise compares a child's true serum creatinine concentration of 0.4 mg/dL and an adult's of 1.2 mg/dL. Assume an assay introduces the same illustrative negative bias of 0.1 mg/dL in each. Which calculation and interpretation best illustrates the pediatric concern described by NIDDK for some Jaffe-based methods?",
+    "opts": [
+      "A 25% relative decrease in the child's value and approximately 8.3% in the adult's; the child's lower concentration makes the same absolute bias proportionally larger.",
+      "An 8.3% relative decrease in the child's result and a 25% decrease in the adult's; the adult result has the larger relative error.",
+      "A 10% relative decrease in both because the bias is 0.1 mg/dL in each.",
+      "A 0.1% relative decrease in both because the absolute bias is 0.1 mg/dL."
+    ],
+    "rationales": [
+      "Divide the magnitude of the absolute bias by the true concentration: 0.1/0.4=25% and 0.1/1.2≈8.3%. A similar absolute analytical error may therefore have a proportionally larger impact at the lower concentration. Underestimation of creatinine may overestimate creatinine-based GFR; this example is not a universal assay correction.",
+      "The percentages are reversed. Dividing by the smaller reference value gives the larger proportion.",
+      "The absolute measurement difference is equal, but relative error depends on the starting value. Neither shared concentration is 1.0 mg/dL.",
+      "A concentration difference expressed in mg/dL is not itself a percentage. The relevant denominator must be used to calculate relative error."
+    ],
+    "src": "https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/factors-affecting-egfr-accuracy/clinical-measurements"
+  },
+  {
+    "id": "NM11-140",
+    "d": "D",
+    "chapter": "Nursing-Research-and-Statistics",
+    "topic": "Calculate specimen rejection percentage and interpret a declining count against changed denominator",
+    "stem": "A nursing quality committee compares two monthly laboratory reports. Month 1 records 20 rejected samples out of 1,000 received; month 2 records 15 rejected samples out of 500 received. Under the WHO laboratory quality-indicator approach, which conclusion is mathematically and operationally appropriate?",
+    "opts": [
+      "The rejection percentage increased from 2% to 3%, despite fewer rejected samples; investigate the process and reasons.",
+      "The rejection percentage fell from 2% to 1.5%, so the specimen-collection process definitely improved.",
+      "The rejection percentage is unchanged because both months had fewer than 25 rejected samples.",
+      "The percentage fell from 20% to 15%; compare counts without using the number of samples received."
+    ],
+    "rationales": [
+      "Calculate rejected samples divided by all received samples for each month: 20/1,000×100=2%, and 15/500×100=3%. Fewer rejected specimens does not establish improvement when total activity has dropped. Investigate the higher proportion and the reasons for rejection.",
+      "The second denominator is 500, not 1,000. Using the original denominator incorrectly creates an appearance of improvement.",
+      "A count threshold does not demonstrate that the proportions are equal. The total number received differs between months.",
+      "The raw counts of 20 and 15 are not percentages. Dividing by the relevant total allows a more meaningful comparison."
+    ],
+    "src": "https://extranet.who.int/lqsi/content/identify-and-start-monitoring-critical-parameters-quality-indicators"
+  }
+]
