@@ -1,0 +1,41 @@
+{
+  "status": "Replace earlier Q70 and Q151 candidate objectives due to same-paper and held duplicates",
+  "candidates": [
+    {
+      "position": 70,
+      "topic": "FRAX population calibration in first-generation migrants",
+      "stem": "A postmenopausal woman was born in India and moved to the United Kingdom as an adult. The clinical team plans a FRAX fracture-risk estimate. Both national models are available, and the team follows NOGG guidance for first-generation migrants. Which model is appropriate to consider?",
+      "correct": "The model for her country of birth",
+      "distractors": [
+        "The UK model solely because she now resides there",
+        "An average of the two national model outputs",
+        "The model for whichever country gives the lower estimate"
+      ],
+      "rationales": [
+        "NOGG advises considering a country-of-birth model for people who migrated to the UK where that model exists, because first-generation migrants may retain risk characteristics of their birth population.",
+        "Current residence alone does not establish that risk is represented best by the UK model in the named situation.",
+        "Averaging outputs is not a validated recommendation for these models.",
+        "Choosing the smaller estimate could underestimate risk and is not a valid calibration criterion."
+      ],
+      "source": "https://www.nogg.org.uk/full-guideline/section-3-fracture-risk-assessment-and-case-finding"
+    },
+    {
+      "position": 151,
+      "topic": "Theatre arrival hypothermia incident reporting",
+      "stem": "A patient arrives at the operating theatre for nonurgent surgery with core temperature 35.8°C, despite intended active warming. The clinical team is managing the temperature. In addition to appropriate warming and coordination of the anesthesia plan, which reporting action should be considered under NICE CG65?",
+      "correct": "Use the standard critical incident reporting process",
+      "distractors": [
+        "Record only the temperature in the routine anesthesia chart",
+        "Classify the finding as a normal variation unless surgery starts",
+        "Wait until the postoperative ward review before deciding whether to report"
+      ],
+      "rationales": [
+        "The guideline recommends considering standard critical incident reporting when a patient arrives at theatre below 36°C. This helps identify failures in the warming pathway while clinical care continues.",
+        "Accurate documentation is essential, but the guideline adds consideration of a safety incident report.",
+        "A temperature below 36°C is hypothermia under the pathway and should not be normalized.",
+        "Reporting should be considered at arrival; do not postpone the clinical response or necessary escalation."
+      ],
+      "source": "https://www.nice.org.uk/guidance/cg65/resources/hypothermia-prevention-and-management-in-adults-having-surgery-975569636293#page=8"
+    }
+  ]
+}
