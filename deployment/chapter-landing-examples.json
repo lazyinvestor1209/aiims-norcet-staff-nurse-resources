@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "sourceChecked": "2026-12-28",
+  "editor": "SarkariPe editorial project",
+  "examples": {
+    "Nursing-Foundations": {
+      "path": "Chapters/Nursing-Foundations/MCQs/04B-Patient-Identification-and-Procedure-Safety-28-MCQs.md",
+      "blob": "592d8c6f4e96b9575115c68ba4ec232324ea03a0",
+      "stem": "A patient changes beds after a ward transfer. Which identifier must not be used as a substitute for a person-specific identifier?",
+      "options": [
+        "Hospital record number",
+        "Bed number",
+        "Date of birth",
+        "Registered full name"
+      ],
+      "answer": "B",
+      "why": "The bed describes a location, not a person. A hospital record number, date of birth or registered name may identify the patient under an approved procedure, but a second approved identifier is still required. A bed may be reassigned after a transfer, so relying on it risks treating the wrong person.",
+      "source": "Joint Commission: two patient identifiers",
+      "url": "https://www.jointcommission.org/en/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463"
+    },
+    "Pharmacology": {
+      "path": "Chapters/Pharmacology/MCQs/01-Pharmacokinetics-Foundations-20-MCQs.md",
+      "blob": "37e76b749085ac1cfdc7ef5eecc5408e637e40eb",
+      "stem": "Two formulations contain the same drug dose. Formulation X delivers 60% of the dose unchanged into systemic circulation and formulation Y delivers 30%. Which statement is correct?",
+      "options": [
+        "X has twice the systemic bioavailability of Y",
+        "Y has twice the systemic bioavailability of X",
+        "Both have identical bioavailability",
+        "X necessarily has twice the receptor affinity"
+      ],
+      "answer": "A",
+      "why": "Compare the fraction of each equal dose reaching the bloodstream: 60 ÷ 30 = 2. X provides twice the systemic bioavailability of Y. This does not establish receptor binding or a doubled clinical response, and equal doses need not produce equal bloodstream exposure.",
+      "source": "FDA: bioavailability studies",
+      "url": "https://www.fda.gov/media/157685/download"
+    },
+    "Infection-Control-and-Microbiology": {
+      "path": "Chapters/Infection-Control-and-Microbiology/MCQs/03A-Standard-Precautions-and-Safe-Patient-Care-30-MCQs.md",
+      "blob": "71b0077d2056eb07d14cafdc32c82160e9c67a9e",
+      "stem": "A nurse prepares an IV injection beside a sink used to wash contaminated equipment. Which change addresses the main infection risk?",
+      "options": [
+        "Use sterile gloves but keep the same location",
+        "Prepare the dose earlier and store it on the sink",
+        "Move preparation to a designated clean area away from splash sources",
+        "Cover the sink with a towel during preparation"
+      ],
+      "answer": "C",
+      "why": "Splash droplets may contaminate clean supplies, syringes or vials. Preparing medicines in a separate, designated clean space away from sinks addresses that source of contamination. Gloves, early preparation and covering the sink do not establish a clean medication preparation area.",
+      "source": "CDC: preventing unsafe injection practices",
+      "url": "https://www.cdc.gov/injection-safety/hcp/clinical-safety/"
+    }
+  }
+}

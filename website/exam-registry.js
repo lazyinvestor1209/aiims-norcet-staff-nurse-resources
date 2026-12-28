@@ -65,8 +65,8 @@
   let robots=head.querySelector('meta[name="robots"]');
   if(selection.id==='ssc'||pending||privateView||privateReader){if(!robots){robots=d.createElement('meta');robots.name='robots';head.append(robots);}robots.content='noindex, follow';}
   const desc=head.querySelector('meta[name="description"]');
-  if(desc&&selection.id==='ssc')desc.content=pending?'Explore upcoming SSC exam preparation on SarkariPe. SSC study resources are being prepared.':'Explore SSC exam preparation on SarkariPe.';
-  else if(desc&&selection.id==='all')desc.content='Choose your SarkariPe exam workspace. Free NORCET and Staff Nurse practice, with SSC preparation planned.';
+  if(desc&&selection.id==='ssc')desc.content=pending?'Explore upcoming SSC exam preparation on SarkariPe. SSC study resources are being prepared.':'Practice the initial SSC arithmetic question bank on SarkariPe. Full SSC mocks are not yet published.';
+  else if(desc&&selection.id==='all')desc.content='Choose your SarkariPe exam workspace. Free NORCET and Staff Nurse practice and initial SSC arithmetic questions.';
  }
  function boot(entry){
   const url=new URL(global.location.href),selection=resolve(url,getPreference()),p=url.searchParams;

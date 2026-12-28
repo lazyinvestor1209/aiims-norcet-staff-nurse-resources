@@ -1452,14 +1452,17 @@ def verify_exam_switcher(browser):
             expect(mains.locator(".ts-fact strong").first).to_have_text(str(expected_mains))
             expect(mains.get_by_role("link",name="Open series ›")).to_be_visible()
             expect(page.locator(".ts-card[data-status=upcoming] .ts-open")).to_have_count(0)
-            expect(page.locator(".ts-card[data-series-id=ssc-cgl-tier1]")).to_contain_text("200")
+            expect(page.locator(".ts-card[data-status=upcoming]")).to_have_count(0)
+            expected_series=page.evaluate("""async()=>{const data=await (await fetch(\'./study-metrics.json\')).json();return new Set(data.masterSeries.records.map(r=>r.profile)).size}""")
+            expect(page.locator(".ts-result")).to_have_text(str(expected_series)+" available series")
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"),"Test-series catalog overflow"
             if width<600: assert mains.locator(".ts-open").bounding_box()["height"]>=44,"Catalog CTA target too small"
             page.get_by_role("button",name="SSC",exact=True).click()
             expect(page.locator(".ts-card[data-series-id=norcet-mains-practice]")).to_have_count(0)
+            expect(page.locator(".ts-result")).to_have_text("0 available series")
+            expect(page.get_by_text("No full mock tests are published for this exam yet.",exact=True)).to_be_visible()
+            expect(page.get_by_role("link",name="Practise SSC questions")).to_be_visible()
             page.get_by_role("searchbox",name="Search test series").fill("CGL")
-            expect(page.locator(".ts-card")).to_have_count(2)
-            page.get_by_role("combobox",name="Availability").select_option("available")
             expect(page.locator(".ts-card")).to_have_count(0)
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Home",exact=True).click()
             expect(page.locator(".exam-family-count[data-family=ssc]")).to_have_text("20 questions",timeout=30000)
@@ -2189,7 +2192,6 @@ try:
             ("Chapters/Nursing-Foundations/MCQs/Nursing-Foundations-Topic-Wise-MCQ-Index.md","mcq"),
             ("Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-Test-Plan.md","mock"),
             ("Chapters/Nursing-Foundations/Previous-Year-Questions/Nursing-Foundations-Previous-Year-Questions-Index.md","pyq"),
-            ("Chapters/Respiratory-System/External-Practice-MCQs/README.md","external"),
         ]:
             page.goto(base+"?"+urlencode({"doc":scoped_path}))
             ready(page)
@@ -2200,8 +2202,6 @@ try:
             group=page.locator(".index-resource-group")
             group.locator(":scope > summary").click()
             assert group.locator(".index-link-list a[href]").evaluate_all("(els,kind)=>els.every(a=>{const p=new URL(a.href).searchParams.get('doc');return p&&indexLinkKind(p,getResourceMeta(p))===kind})",kind), scoped_path
-            if kind=="external":
-                expect(group.locator(".index-link-list a[href*=Medical-Surgical-Test-01-Imported-60]")).to_be_visible()
             no_overflow(page)
         map_path="Chapters/Anatomy-and-Physiology/Concepts/Anatomy-and-Physiology-Topic-Coverage-Map.md"
         page.goto(base+"?"+urlencode({"doc":map_path}))
@@ -3183,6 +3183,23 @@ try:
         assert motion_page.evaluate("dailyStudyStats(loadRoutine(),currentStudyMarks(),localDay()).total")==50
         motion_ctx.close()
         print("Saved check-in, distinct challenge/goal crossing, no repeated answer or refresh motion passed.",flush=True)
+        # Native editorial excerpts and catalog use exact active source records.
+        native_inventory=json.loads((site/"study-metrics.json").read_text(encoding="utf-8"))
+        for chapter in ("nursing-foundations","pharmacology","infection-control-and-microbiology"):
+            page.goto(base+"nursing/"+chapter+"/",wait_until="domcontentloaded")
+            expect(page.locator(".study-example")).to_be_visible()
+            expect(page.locator(".study-example ol > li")).to_have_count(4)
+            page.locator(".study-example summary").click()
+            expect(page.locator(".study-example details p").first).to_be_visible()
+            expect(page.locator(".study-example a[href*=doc]")).to_have_count(1)
+            no_overflow(page)
+        page.goto(base+"norcet/mock-tests/",wait_until="domcontentloaded")
+        expect(page.locator("h1")).to_have_text("Free NORCET mock tests")
+        expect(page.locator("a[href*='master-series.html?paper=']")).to_have_count(native_inventory["masterSeries"]["banks"])
+        expect(page.locator('link[rel="canonical"]')).to_have_attribute("href","https://sarkaripe.pages.dev/norcet/mock-tests/")
+        no_overflow(page)
+        page.goto(base+"master-series.html",wait_until="domcontentloaded")
+        expect(page.locator(".rank-preview")).to_have_count(0)
         # Audit each chapter landing page from the checked-out candidate, not moving main.
         inventory=json.loads((site/"study-metrics.json").read_text(encoding="utf-8"))
         for width,height in [(1440,900),(390,844)]:
@@ -3260,24 +3277,44 @@ try:
                 audit_page.wait_for_function("""()=>Array.from(document.querySelectorAll('.review-card img')).some(i=>i.src.endsWith('ibq-pilot-001.svg')&&i.complete&&i.naturalWidth===640)""",timeout=30000)
                 no_overflow(audit_page)
                 print(f"Image practice cold-load reservation, neutral alt, learning and timed review passed at {width}x{height}.",flush=True)
-            # External practice: read the checked-out candidate, never unpublished main.
-            external_folder="Chapters/Respiratory-System/External-Practice-MCQs/"
-            audit_page.goto(base+"?"+urlencode({"doc":external_folder}),wait_until="domcontentloaded")
+            # Exact publication holds: retained local history; no raw source or active quiz.
+            held=inventory["publicationHolds"]
+            assert held["slots"]==90 and held["scoreable"]==30 and 0<=held["uniqueStemsExcluded"]<=30
+            assert len(held["paths"])==20 and len(held["draftPaths"])==16 and held["draftSlots"]==240
+            assert any(r["path"].endswith("/Eye-and-ENT-Nursing-Mock-Test-01-120-MCQs.md") and r["slots"]==120 for c in inventory["chapters"] for r in c["records"])
+            assert all(r["path"] not in held["paths"] for c in inventory["chapters"] for r in c["records"])
+            audit_page.goto(base+"?"+urlencode({"doc":"Chapters/Respiratory-System/README.md"}),wait_until="domcontentloaded")
             ready(audit_page)
-            expect(audit_page.locator("#reader-title")).to_have_text("External Practice Tests")
-            expect(audit_page.locator("#sections a[data-study-section=External-Practice-MCQs]")).to_have_attribute("aria-current","page")
-            expect(audit_page.locator(".file-card")).to_have_count(3)
-            no_overflow(audit_page)
-            audit_page.goto(base+"?"+urlencode({"doc":"Chapters/Respiratory-System/External-Practice-MCQs/Respiratory-High-Yield-External-Test-03-30.md"}),wait_until="domcontentloaded")
-            ready(audit_page)
-            expect(audit_page.locator("#practice[data-scoreable=true]")).to_be_visible()
-            expect(audit_page.locator("#practice")).to_contain_text("30 questions available for practice.")
-            no_overflow(audit_page)
-            audit_page.goto(base+"?"+urlencode({"doc":"Chapters/Respiratory-System/External-Practice-MCQs/New-Heights-Academy-External-Test-02-50-Answer-Companion.md"}),wait_until="domcontentloaded")
-            ready(audit_page)
-            expect(audit_page.locator("#practice")).to_have_count(0)
-            no_overflow(audit_page)
-            print(f"External practice candidate category, 30-question quiz and read-only companion passed at {width}x{height}.",flush=True)
+            expect(audit_page.locator("#content")).not_to_contain_text("60 imported MCQs")
+            expect(audit_page.locator("#sections a[data-study-section=External-Practice-MCQs]")).to_have_count(0)
+            held_test=next(p for p in held["paths"] if p.endswith("External-Test-03-30.md"))
+            audit_page.evaluate("""p=>{localStorage.setItem('nursing-attempt-v1:'+p,JSON.stringify({signature:'retained-test',selected:{Q1:'A'},finished:false}));saveHistoryRow({path:p,id:'publication-hold-fixture',mode:'timed',score:1,percentage:10,total:30,correct:2,wrong:3,skipped:25,completedAt:1})}""",held_test)
+            held_history=audit_page.evaluate("""p=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>k.includes(p)||k.includes(encodeURIComponent(p))))""",held_test)
+            assert held_history
+            eye_plan="Chapters/Eye-and-ENT-Nursing/Mock-Tests/Eye-and-ENT-Nursing-Mock-Test-Plan.md"
+            plan_source=audit_page.request.get(base+"source-cache/"+eye_plan)
+            assert plan_source.ok and "Not yet published" in plan_source.text() and "Eye-and-ENT-Nursing-Mock-Test-01-120-MCQs.md" in plan_source.text()
+            assert "Original-Only-Draft-Q" not in plan_source.text()
+            for draft_path in held["draftPaths"]:
+                assert audit_page.request.get(base+"source-cache/"+draft_path).status==404
+                assert audit_page.request.get(base+"question-bank-cache/"+draft_path+".json").status==404
+            for held_path in [p for p in held["paths"] if p not in held["draftPaths"]]+held["folderAliases"]+[p.rstrip("/") for p in held["folderAliases"]]+held["draftPaths"][:1]+held["draftPaths"][-1:]:
+                audit_page.goto(base+"?"+urlencode({"doc":held_path}),wait_until="domcontentloaded")
+                expect(audit_page.locator("#status")).to_have_text("Temporarily unavailable",timeout=30000)
+                expect(audit_page.locator("[data-publication-hold=true]")).to_be_visible()
+                expect(audit_page.locator("[data-publication-hold=true]")).to_contain_text("This resource is temporarily unavailable")
+                expect(audit_page.get_by_role("link",name="Open chapter practice MCQs")).to_be_visible()
+                expect(audit_page.locator("#reader .reader-layout")).to_be_hidden()
+                expect(audit_page.locator("#practice")).to_have_count(0)
+                if held_path==held_test:
+                    expect(audit_page.locator("[data-publication-hold=true]")).to_contain_text("2 correct")
+                    expect(audit_page.locator("[data-publication-hold=true]")).to_contain_text("unfinished attempt")
+                if held_path in held["paths"]:
+                    assert audit_page.request.get(base+"source-cache/"+held_path).status==404
+                    assert audit_page.request.get(base+"question-bank-cache/"+held_path+".json").status==404
+                no_overflow(audit_page)
+            assert audit_page.evaluate("""p=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>k.includes(p)||k.includes(encodeURIComponent(p))))""",held_test)==held_history
+            print(f"Exact publication holds: 90 slots / 30 scoreable removed from active counts; local attempt and history retained at {width}x{height}.",flush=True)
 
             # Versioned Informatics bank: preserve old path, original attempts and saved questions.
             legacy_path="Chapters/Professional-Ethics-Law-and-Informatics/MCQs/08-Electronic-Medication-Administration-and-Barcode-Safety-16-MCQs.md"

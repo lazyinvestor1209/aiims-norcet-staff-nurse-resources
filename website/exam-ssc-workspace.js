@@ -46,7 +46,7 @@
   const questionCount=ready?amount(row.questions):'Unavailable';
   const chapterCount=ready?amount(row.chapters):'Unavailable';
   const countLabel=ready&&sourceEmpty?'0 published tests · Coming soon':ready?mockCount+' published tests':'Catalog unavailable';
-  const statusCopy=sourceEmpty?'SSC questions and mock tests are coming soon.':ready?'Browse available SSC resources.':'SSC study resources could not be loaded. Try again later.';
+  const statusCopy=sourceEmpty?'SSC questions and mock tests are coming soon.':ready?(row.questions+' original practice questions available. Full mock tests '+(mockCount?'are available.':'are not yet published.')):'SSC study resources could not be loaded. Try again later.';
   surface.replaceChildren();surface.classList.add('ssc-workspace');surface.dataset.family='ssc';
   function sectionPanel(title,content,{open=true,count}={}){
    const detail=n('details','','study-panel ssc-panel');detail.open=open;const summary=n('summary');summary.append(n('span',title));if(count!==undefined)summary.append(n('small',count,'panel-count'));const body=n('div','','study-panel-body');body.append(content);detail.append(summary,body);return detail;
@@ -79,8 +79,8 @@
     return svg
    }
    const arrow=()=>vector(['M5 12h14','m12 5 7 7-7 7'],'ssc-mock-arrow');
-   const mock=link('',href('mocks'),'hero-mock-series'),mockCopy=n('span','','ssc-mock-copy');mockCopy.append(n('strong','SSC full mock series'),n('small',countLabel));mock.append(mockCopy,arrow());
-   const library=link('',href('library'),'hero-library'),libraryIcon=n('span','','hero-library-icon'),libraryCopy=n('span');libraryIcon.setAttribute('aria-hidden','true');libraryIcon.append(vector(['M12 7v14','M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z']));libraryCopy.append(n('strong','Explore chapters'),n('small',sourceEmpty?'Coming soon':'MCQs & PYQs'));library.append(libraryIcon,libraryCopy);
+   const mock=link('',href('mocks'),'hero-mock-series'),mockCopy=n('span','','ssc-mock-copy');mockCopy.append(n('strong',mockCount?'SSC full mock series':'Mock test availability'),n('small',countLabel));mock.append(mockCopy,arrow());
+   const library=link('',href('library'),'hero-library'),libraryIcon=n('span','','hero-library-icon'),libraryCopy=n('span');libraryIcon.setAttribute('aria-hidden','true');libraryIcon.append(vector(['M12 7v14','M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z']));libraryCopy.append(n('strong','Explore chapters'),n('small',sourceEmpty?'Not yet published':'Practice MCQs'));library.append(libraryIcon,libraryCopy);
    const resume=link('',href('resume'),'studio-resume');resume.append(vector(['M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8','M3 3v5h5','M12 7v5l4 2']),n('span','Resume study'));side.append(mock,library,resume);box.append(copy,side);return box;
   }
   function dailyStreak({annual=false,interactive=false}={}){

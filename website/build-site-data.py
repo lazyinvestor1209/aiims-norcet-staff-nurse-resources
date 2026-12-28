@@ -12,6 +12,15 @@ repos=("lazyinvestor1209/aiims-norcet-staff-nurse-resources","priyankaverma12-RN
 extensions={".svg",".png",".jpg",".jpeg",".gif",".webp",".avif",".bmp"}
 files={p.relative_to(root).as_posix():p for p in (root/"Chapters").rglob("*") if p.is_file()}
 files.update({p.relative_to(root).as_posix():p for p in (root/"Assets").rglob("*") if p.is_file()})
+# Review holds are exact, digest-bound and reversible. Source bytes remain in Git.
+publication_holds=json.loads((root/"deployment/publication-holds.json").read_text(encoding="utf-8"))
+assert publication_holds["schema"]==1
+held_paths={row["path"] for row in publication_holds["entries"]}
+assert len(held_paths)==len(publication_holds["entries"])
+for row in publication_holds["entries"]:
+    source=files.pop(row["path"])
+    raw=source.read_bytes()
+    assert hashlib.sha1(f"blob {len(raw)}\0".encode()+raw).hexdigest()==row["blob"], "Publication hold source changed: "+row["path"]
 directories=collections.defaultdict(dict)
 assets=[]
 # Publish exact-digest active and archived master papers only. Archived source
@@ -62,13 +71,42 @@ def local_target(raw,doc):
     if u.scheme: return None
     if path.lstrip("/").startswith("Chapters/") or path.startswith("/Assets/"): return posixpath.normpath(path.lstrip("/"))
     return posixpath.normpath(posixpath.join(posixpath.dirname(doc),path))
+# Sanitize the learner-facing projection only; keep the canonical original README unchanged.
+respiratory=source_cache/"Chapters/Respiratory-System/README.md"
+text=respiratory.read_text(encoding="utf-8")
+text,count=re.subn(r"(?ms)^## External Practice Tests\n.*?(?=^## Day 4)", "## External practice resources\n\nSome external material is temporarily unavailable while source and answer review is completed. Existing local study history is retained.\n\n",text,count=1)
+assert count==1, "Respiratory public hold notice source changed"
+respiratory.write_text(text,encoding="utf-8")
+# Keep the active assembled Mock 01 and hide unreleased Mock 02 source fragments.
+eye_plan=source_cache/"Chapters/Eye-and-ENT-Nursing/Mock-Tests/Eye-and-ENT-Nursing-Mock-Test-Plan.md"
+text=eye_plan.read_text(encoding="utf-8")
+text,count=re.subn(r"(?m)^\| 2 \| 120 \|.*$", "| 2 | 120 | Not yet published |",text,count=1)
+assert count==1, "Eye/ENT draft plan changed"
+text,marker,_=text.partition("## Mock-exclusive draft checkpoint")
+assert marker, "Eye/ENT editorial checkpoint changed"
+assert "Eye-and-ENT-Nursing-Mock-Test-01-120-MCQs.md" in text, "Assembled Mock 01 must remain available"
+eye_plan.write_text(text.rstrip()+"\n",encoding="utf-8")
+# Remove links to exact held resources or their now-empty folder, including old Markdown cross-links.
+held_routes=held_paths|{p.rstrip("/") for p in publication_holds["folderAliases"]}
+for public_md in source_cache.rglob("*.md"):
+    name=public_md.relative_to(source_cache).as_posix()
+    original=public_md.read_text(encoding="utf-8")
+    def remove_held_link(match):
+        try: dest=local_target(match.group(2),name)
+        except ValueError: return match.group(0)
+        return "External resource unavailable" if dest and dest.rstrip("/") in held_routes else match.group(0)
+    projected=re.sub(r"(?<!!)\[([^\]\n]*)\]\(\s*(<[^>\n]+>|[^\s)\n]+)\)",remove_held_link,original)
+    if projected!=original: public_md.write_text(projected,encoding="utf-8")
+for held in held_paths:
+    assert not (source_cache/held).exists(), "Held source escaped publication"
+assert not any(p.rstrip("/") in held_routes for p in directories), "Held directory escaped publication"
 missing=[];invalid_svg=[];chart_count=0;image_refs=0;link_refs=0;md_count=0;chart_samples=[];charts=[]
 for name,p in sorted(files.items()):
     if p.suffix.lower()==".svg":
         try: ET.parse(p)
         except ET.ParseError as e: invalid_svg.append({"path":name,"error":str(e)})
     if p.suffix.lower()!=".md":continue
-    md_count+=1;s=p.read_text(encoding="utf-8",errors="replace")
+    md_count+=1;s=(source_cache/name).read_text(encoding="utf-8",errors="replace") if (source_cache/name).is_file() else p.read_text(encoding="utf-8",errors="replace")
     for m in re.finditer(r"(?m)^ *\x60\x60\x60mermaid[^\n]*\n([\s\S]*?)^ *\x60\x60\x60",s):
         chart_count+=1
         charts.append({"document":name,"source":m.group(1)})

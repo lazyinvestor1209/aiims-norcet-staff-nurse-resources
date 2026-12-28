@@ -101,6 +101,9 @@ def build(site):
     catalog = json.loads((site / "site-catalog.json").read_text(encoding="utf-8"))
     directories = catalog["directories"]
     chapters = metrics["chapters"]
+    example_catalog = json.loads((site.parent/"deployment/chapter-landing-examples.json").read_text(encoding="utf-8"))
+    assert example_catalog["schema"] == 1
+    examples = example_catalog["examples"]
     ids = [c["id"] for c in chapters]
     if len(ids) != len(set(ids)) or set(ids) != set(GUIDES):
         raise ValueError("Review the editorial chapter guides before publishing a changed chapter list")
@@ -130,6 +133,27 @@ def build(site):
         if not exists(path):
             raise ValueError("Missing chapter study destination: " + path)
         return f'<a href="{e(doc_href(path))}">{e(label)}</a>'
+
+    def editorial_example(chapter):
+        item=examples.get(chapter["id"])
+        if not item:
+            return ""
+        # A static excerpt does not become a new question, scored unit or exam.
+        source=site.parent/item["path"]
+        raw=source.read_bytes()
+        from hashlib import sha1
+        assert sha1(f"blob {len(raw)}\0".encode()+raw).hexdigest()==item["blob"], "Reviewed sample source changed"
+        assert any(r["path"]==item["path"] and r["category"]=="mcq" and r["scoreable"]>0 for r in chapter["records"]), "Only active original topic practice is eligible"
+        md=raw.decode("utf-8")
+        match=re.search(r"(?ms)^### Q1\. (.+?)(?=^### Q2\.)",md)
+        assert match and item["stem"] in match.group(0)
+        assert "original" in md[:1000].lower() and len(item["options"])==4 and item["answer"] in "ABCD"
+        assert all(option in match.group(0) for option in item["options"])
+        assert re.search(r"\*\*Correct(?: answer)?:\s*"+item["answer"]+r"\.",match.group(0))
+        assert urlsplit(item["url"]).scheme=="https"
+        choices="".join("<li>"+e(option)+"</li>" for option in item["options"])
+        key=item["answer"]+". "+item["options"]["ABCD".index(item["answer"])]
+        return f'<section class="study-example"><h2>Try an original practice question</h2><p>{e(item["stem"])}</p><ol type="A">{choices}</ol><details><summary>Answer and explanation</summary><p><strong>{e(key)}</strong></p><p>{e(item["why"])}</p></details><p>Read the source guidance: <a href="{e(item["url"])}">{e(item["source"])}</a>.</p><p>{doc_link(item["path"],"Practise the full question bank")}. This is an example from the existing bank, not an additional question.</p><p><small>Source checked {e(example_catalog["sourceChecked"])} by the {e(example_catalog["editor"])}. Not a clinician certification.</small></p></section>'
 
     def section(chapter, heading, categories, folder, labels):
         records = [r for r in chapter["records"] if r["category"] in categories and r["scoreable"] > 0]
@@ -188,7 +212,7 @@ def build(site):
 <nav aria-label="Breadcrumb"><a href="../../?exam=nursing">Nursing</a> / <a href="../../study-directory.html">Chapter directory</a> / {e(name)}</nav>
 <h1>{e(name)}</h1><p>{e(intro)}</p>
 <p>{doc_link(overview, "Open interactive chapter")}</p>
-{theory}{study}{mocks}{pyq}
+{editorial_example(chapter)}{theory}{study}{mocks}{pyq}
 <h2>How to revise this chapter</h2><p>{e(revision)}</p><p>Review the explanation after each answer. Revisit mistakes before moving on to timed practice. The interactive study workspace retains your existing study progress on this browser.</p>
 <p><a href="../../master-series.html">Browse full NORCET mock series</a> · <a href="../../study-directory.html">All chapters</a></p>
 <p>Independent educational study resource, not an official examination or clinical care service. <a href="../../editorial.html">Editorial policy</a> · <a href="../../contact.html">Report a question or source concern</a>.</p>
@@ -220,7 +244,25 @@ def build(site):
         if destination.exists():
             shutil.rmtree(destination)
         stage.rename(destination)
-    print(f"STATIC CHAPTER LANDINGS: {len(ids)} distinct native HTML pages; all local links validated", flush=True)
+    # Native NORCET overview links only to exact active timed records, never draft/archived papers.
+    series=metrics["masterSeries"]
+    active=series["records"]
+    assert len(active)==series["banks"] and sum(r["slots"] for r in active)==series["slots"]
+    records=[]
+    for row in active:
+        profile=series["profiles"][row["profile"]]
+        assert row["slots"]==row["scoreable"]==profile["questions"]
+        assert (site/"source-cache"/row["path"]).is_file()
+        href="../../master-series.html?paper="+quote(row["path"],safe="")
+        records.append(f'<li><a href="{e(href)}">{e(row["title"])}</a> · {row["slots"]} questions · {profile["minutes"]} minutes</li>')
+    canonical=ORIGIN+"/norcet/mock-tests/"
+    assert canonical in locations
+    mock_page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Free NORCET mock tests | SarkariPe</title><meta name="description" content="Free full-syllabus NORCET practice with timed exams, negative marking, answer explanations and saved results."><link rel="canonical" href="{canonical}"><link rel="icon" href="../../favicon.svg?v=2-sarkaripe"><link rel="stylesheet" href="../../studio.css?v=3-studio-compact"><link rel="stylesheet" href="../../community-footer.css?v=1"></head><body class="policy-page"><header class="policy-header"><div><a class="policy-brand" href="../../?exam=nursing"><img src="../../favicon.svg?v=2-sarkaripe" width="32" height="32" alt=""><span>Sarkari<span class="brand-accent">Pe</span></span><span class="policy-brand-context">Nursing</span></a><a class="policy-navlink" href="../../study-directory.html">Chapter directory</a></div></header><main class="policy-main"><article class="policy-article"><h1>Free NORCET mock tests</h1><p>Prepare for nursing recruitment using independent, original full-syllabus practice. There are {len(active)} available full mock tests with {series["slots"]:,} question slots. No account or subscription is required.</p><h2>Available full tests</h2><ul>{"".join(records)}</ul><h2>Practise with the exam pattern</h2><p>Choose a test and read its instructions before starting. The strict timed mode uses section limits, question navigation, negative marking and saved results. Review mistakes and explanations after submission. The practice format is independent, not an official examination.</p><p><a href="../../master-series.html">Open the timed mock workspace</a> · <a href="../../study-directory.html">Revise chapter-wise questions</a></p><p>Check the applicable official AIIMS exam notice for eligibility and current examination rules. <a href="https://www.aiimsexams.ac.in/">AIIMS examination portal</a> · <a href="../../editorial.html">Editorial policy</a> · <a href="../../contact.html">Report a correction</a></p></article></main>{footer}</body></html>"""
+    parsed=OverviewParser();parsed.feed(mock_page)
+    assert parsed.headings==1 and parsed.canonicals==[canonical] and not parsed.scripts
+    native=site/"norcet"/"mock-tests";native.mkdir(parents=True,exist_ok=True)
+    (native/"index.html").write_text(mock_page,encoding="utf-8")
+    print(f"STATIC CHAPTER LANDINGS: {len(ids)} distinct native HTML pages; {len(examples)} source-checked excerpts; {len(active)} active native mock links", flush=True)
 
 
 if __name__ == "__main__":
