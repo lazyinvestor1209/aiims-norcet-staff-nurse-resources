@@ -1245,6 +1245,7 @@ def verify_exam_switcher(browser):
             fixture=page.evaluate("""p=>{const saved=JSON.stringify([{path:p,stem:'Existing saved question fixture'}]), recent=JSON.stringify([{path:p}]);localStorage.setItem('nursing-marks-v1',saved);localStorage.setItem('nursing-recent-v1',recent);localStorage.setItem('nursing-completion-v1','{}');return {saved,recent}}""",sample)
             page.reload(wait_until="domcontentloaded")
             expect(page.get_by_text("Existing saved question fixture",exact=True)).to_be_visible(timeout=30000)
+            expect(page.get_by_role("link",name="Practise saved question ›")).to_have_attribute("href",__import__("re").compile(r"session=saved"))
             page.get_by_role("combobox",name="Switch exam").select_option("ssc")
             expect(page.locator("html")).to_have_attribute("data-exam","ssc")
             expect(page.get_by_role("heading",name="SSC preparation")).to_be_visible()

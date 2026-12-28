@@ -4,7 +4,8 @@
 .exam-workspace-page .exam-family-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .exam-workspace-page .exam-overview-stats{grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 16px}
 .exam-workspace-page .exam-shared-panel{padding:12px;margin:0 0 14px}
-.exam-workspace-page .exam-shared-panel>.section-heading{margin:0 0 6px}
+.exam-workspace-page .exam-shared-panel>summary{padding:8px 6px;font-size:15px}
+.exam-workspace-page .exam-shared-panel>summary h2{font-size:inherit;line-height:1.3;margin:0}
 .exam-workspace-page .exam-shared-panel .study-panel-body{padding:6px}
 .exam-workspace-page .exam-family-card .chapter-links{align-items:center}
 .exam-workspace-page .exam-family-card progress{display:block;width:100%;accent-color:var(--accent);height:7px;margin:4px 0}
