@@ -1,0 +1,191 @@
+[
+  {
+    "id": "CH-M06-20261228-013",
+    "status": "replacement candidate; prior objective remains only as held duplicate evidence",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "cerebral palsy primary sleep disturbance no positioning system as sole sleep treatment",
+    "stem": "A child with cerebral palsy has persistent difficulty falling asleep. The team has assessed treatable causes and optimized bedtime habits. The caregiver asks whether a special positioning system should be started only to cure the sleep problem. What is the most appropriate response?",
+    "options": [
+      "Seek specialist sleep assessment rather than use a positioning system solely for the primary sleep disorder",
+      "Start a positioning system specifically as standard treatment for insomnia",
+      "Replace the bedtime routine with a positioning system alone",
+      "Stop the child's existing medically prescribed postural care to improve sleep"
+    ],
+    "rationales": [
+      "NICE does not recommend sleep positioning systems for the sole purpose of treating a primary sleep disorder. Ongoing symptoms warrant a personalized assessment and management plan.",
+      "The evidence does not support this as standard stand-alone sleep treatment.",
+      "A positioning system cannot substitute for sleep hygiene and assessment of contributing causes.",
+      "Equipment prescribed for other reasons, such as posture or comfort, should be reviewed with the treating team rather than stopped independently."
+    ],
+    "source": "https://www.nice.org.uk/guidance/ng62/chapter/Recommendations"
+  },
+  {
+    "id": "CH-M06-20261228-014",
+    "status": "replacement candidate; prior objective remains only as held duplicate evidence",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "rotavirus vaccine infant immunocompromised household diaper hand hygiene",
+    "stem": "An infant has received the scheduled oral rotavirus vaccine. A family member is taking immunosuppressive treatment. Which practical advice is most appropriate for the household?",
+    "options": [
+      "Use gloves when preparing the infant's milk but no special hand hygiene after diaper changes",
+      "Wash hands carefully after changing the infant's diaper",
+      "Separate the healthy infant from the family member for all routine contact",
+      "Request that the infant's next indicated vaccine dose be cancelled"
+    ],
+    "rationales": [
+      "The relevant transmission concern is exposure to stool, particularly during diaper changes.",
+      "After rotavirus vaccination, vaccine virus may be shed in stool. Careful handwashing after changing diapers reduces the risk of transmission to other people.",
+      "Routine complete separation is not recommended for a healthy vaccinated infant solely because another household member is immunocompromised.",
+      "Routine vaccination of eligible household contacts generally helps protect vulnerable people from natural infection. Any personal contraindication should be assessed by the vaccination team."
+    ],
+    "source": "https://www.cdc.gov/vaccines/hcp/imz-best-practices/altered-immunocompetence.html"
+  },
+  {
+    "id": "CH-M06-20261228-018",
+    "status": "replacement candidate; prior objective remains only as held duplicate evidence",
+    "difficulty": "Medium",
+    "key": "B",
+    "objective": "cerebral palsy persistent difficulty using augmentative communication device specialist individual tailoring",
+    "stem": "A child with cerebral palsy continues to have difficulty using an augmentative communication device despite training. The family reports that reaching the screen and understanding its symbols are both challenging. What should the nurse arrange?",
+    "options": [
+      "Continue the same equipment and repeat the same training until the child adapts",
+      "Refer for specialist reassessment tailored to cognitive, language, movement, hearing and vision needs",
+      "Exchange the screen for a larger device without assessing the child's individual needs",
+      "Use verbal communication alone until physical movement improves"
+    ],
+    "rationales": [
+      "Repeating the same approach may not address why the device is difficult to use.",
+      "NICE recommends specialist review when difficulties continue with an augmentative or alternative communication system. The team can match access, symbols and other features to the child's abilities.",
+      "A larger screen might help some children but does not resolve every possible barrier. Assessment should guide device selection.",
+      "Speech alone may be inadequate. A child's ability to express needs should not depend on improvement in motor function."
+    ],
+    "source": "https://www.nice.org.uk/guidance/ng62/chapter/Recommendations"
+  },
+  {
+    "id": "CH-M06-20261228-051",
+    "status": "replacement candidate; prior objective remains only as held duplicate evidence",
+    "difficulty": "Easy",
+    "key": "C",
+    "objective": "early puberty palpation glandular breast tissue vs lipomastia",
+    "stem": "A nurse assists with assessment of a seven-year-old girl with increased body weight and possible early breast development. Which physical distinction is particularly useful when deciding if true breast development has started?",
+    "options": [
+      "Change in skin pigmentation around the chest",
+      "Difference in overall chest circumference",
+      "Palpable glandular breast tissue rather than fatty tissue alone",
+      "Presence of tenderness after exercise"
+    ],
+    "rationales": [
+      "Skin color does not reliably distinguish glandular development from fat deposition.",
+      "Chest circumference is influenced by body habitus and does not establish Tanner breast stage.",
+      "A clinical examination by the appropriately trained clinician can distinguish a breast bud from adipose tissue. This is important when assessing suspected early puberty in a child with overweight.",
+      "Tenderness is nonspecific. Its absence or presence does not establish the type of tissue."
+    ],
+    "source": "https://www.endocrine.org/clinical-practice-guidelines/central-precocious-puberty"
+  },
+  {
+    "id": "CH-M06-20261228-052",
+    "status": "replacement candidate; prior objective remains only as held duplicate evidence",
+    "difficulty": "Difficult",
+    "key": "D",
+    "objective": "isolated Tanner B2 age seven to eight no progression monitor growth/tanner after 4–6 months",
+    "stem": "A seven-year-eight-month-old girl has newly recognized Tanner stage B2 breast development. The specialist confirms isolated breast development, with no rapid growth, progression or concerning neurological features. Which follow-up plan is consistent with the 2026 Endocrine Society guideline?",
+    "options": [
+      "Arrange brain MRI as routine first-line assessment and omit growth monitoring",
+      "Begin puberty-suppressing treatment before confirming progressive puberty",
+      "Perform stimulation testing immediately in every isolated case without observing progression",
+      "Plan clinical reassessment of growth and pubertal stage over the next four to six months, investigating sooner if concerning progression occurs"
+    ],
+    "rationales": [
+      "Imaging is guided by clinical circumstances rather than routine use in every isolated presentation.",
+      "Treatment decisions require a confirmed diagnosis and consideration of progression and likely benefit.",
+      "The guideline supports an initial observation period in selected children rather than immediate testing of every isolated stage B2 finding.",
+      "For girls aged seven to eight years with isolated B2 and no signs of rapid progression, the guideline suggests watchful clinical follow-up. Growth and pubertal stage help identify a child who may need earlier investigation."
+    ],
+    "source": "https://www.endocrine.org/clinical-practice-guidelines/central-precocious-puberty"
+  },
+  {
+    "id": "CH-M06-20261228-058",
+    "status": "replacement candidate; prior objective remains only as held duplicate evidence",
+    "difficulty": "Medium",
+    "key": "B",
+    "objective": "child eczema flare prompt treatment continue approximately 48h after symptoms subside",
+    "stem": "A parent using a clinician-prescribed flare plan for their child's atopic eczema sees the itching and redness improve. Which advice is consistent with NICE stepped care for flares?",
+    "options": [
+      "Wait until the next routine visit before starting the prescribed treatment for future flares",
+      "Start flare treatment promptly and continue the prescribed flare regimen for about 48 hours after symptoms settle",
+      "Stop the entire prescribed skin-care plan as soon as redness is less obvious",
+      "Continue the same flare-strength treatment indefinitely even when symptoms have resolved"
+    ],
+    "rationales": [
+      "Delaying appropriate treatment can allow a flare to worsen.",
+      "NICE recommends recognizing flares early, treating them promptly, and continuing flare treatment for approximately 48 hours after symptoms subside. The treatment type and strength must follow the individual plan.",
+      "Improvement does not mean the ongoing emollient and maintenance plan should be stopped. The brief flare course should be completed as advised.",
+      "Potent flare treatment should not be continued indefinitely outside the prescribed stepped plan."
+    ],
+    "source": "https://www.nice.org.uk/guidance/cg57/chapter/Recommendations"
+  },
+  {
+    "id": "CH-M06-20261228-066",
+    "status": "replacement candidate; prior objective remains only as held duplicate evidence",
+    "difficulty": "Medium",
+    "key": "B",
+    "objective": "child scalp dog bite uncertain depth/opposing punctures skull fracture risk CT",
+    "stem": "A child presents with a dog bite to the scalp. The wound has opposing puncture marks and the depth cannot be established safely. The child is currently stable. What should the nurse anticipate in the assessment plan?",
+    "options": [
+      "Routine discharge with wound-care advice after external cleaning alone",
+      "Urgent specialist assessment and CT to evaluate possible skull penetration or fracture",
+      "A superficial wound swab as the main investigation of depth",
+      "Observation until scalp bruising disappears before considering imaging"
+    ],
+    "rationales": [
+      "A small external puncture can conceal deeper injury; superficial appearance is not enough to exclude penetration.",
+      "RCH guidance recommends considering CT when there is uncertainty about depth of a scalp bite or opposing puncture marks, to assess underlying skull injury. Initial trauma assessment and specialist wound care remain important.",
+      "A superficial culture cannot show whether the skull has been penetrated.",
+      "Delaying evaluation risks missing a significant underlying injury."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/Animal_and_human_bites/"
+  },
+  {
+    "id": "CH-M06-20261228-069",
+    "status": "replacement candidate; prior objective remains only as held duplicate evidence",
+    "difficulty": "Easy",
+    "key": "A",
+    "objective": "clinically uninfected fresh bite no routine culture",
+    "stem": "A child has a recently sustained animal bite with no current clinical signs of infection. The wound is being assessed and cleaned. Which statement about routine microbiology testing is correct?",
+    "options": [
+      "Routine wound swabbing is not indicated solely because the fresh bite occurred",
+      "A surface swab is necessary in every fresh bite before assessment can continue",
+      "A negative early swab rules out later wound infection",
+      "An early surface swab alone determines whether the wound needs specialist care"
+    ],
+    "rationales": [
+      "RCH recommends collecting a specimen when there are clinical signs of infection rather than routine swabbing of uninfected fresh bite wounds. Subsequent infection may not be predicted by an early culture.",
+      "Initial assessment, wound cleaning and risk-based management do not depend on routine surface swabbing.",
+      "Infection may develop later, so discharge advice and follow-up remain important even if an early swab has no growth.",
+      "Depth, site, tissue damage, patient factors and infection risk guide the need for specialist assessment."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/Animal_and_human_bites/"
+  },
+  {
+    "id": "CH-M06-20261228-104",
+    "status": "replacement candidate; prior objective remains only as held duplicate evidence",
+    "difficulty": "Difficult",
+    "key": "D",
+    "objective": "JIA hydroxychloroquine annual retinal toxicity monitoring from baseline",
+    "stem": "A child with juvenile idiopathic arthritis starts long-term hydroxychloroquine. The caregiver recalls that an adult relative was told regular retinal screening could often wait several years. According to ACR pediatric JIA guidance, which monitoring schedule should the nurse reinforce?",
+    "options": [
+      "Schedule retinal assessment only if the child complains of blurred vision",
+      "Examine the eyes at the first prescription and repeat only when the drug is stopped",
+      "Use the adult five-year delay automatically before beginning retinal screening",
+      "Arrange a baseline eye assessment and annual retinal screening thereafter"
+    ],
+    "rationales": [
+      "Retinal toxicity can initially be asymptomatic, so waiting for symptoms may miss early changes.",
+      "Baseline assessment is not sufficient on its own for long-term safety monitoring.",
+      "The pediatric JIA recommendation is more cautious than applying a delayed adult schedule automatically.",
+      "ACR pediatric JIA guidance conditionally recommends baseline and annual retinal screening for children taking hydroxychloroquine. The treating team determines appropriate testing and disease-specific ophthalmic follow-up separately."
+    ],
+    "source": "https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/acr.24839"
+  }
+]
