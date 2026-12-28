@@ -1,0 +1,223 @@
+"""Original SSC teaching and timed quiz Reels. Same Exams identity, safe 9:16 layout.
+The existing project uses deterministic, original procedural sounds for reels;
+no recordings, borrowed hooks or external music assets are used.
+"""
+from dataclasses import dataclass
+from pathlib import Path
+from array import array
+import hashlib
+import json
+import math
+import subprocess
+import tempfile
+import wave
+from PIL import Image, ImageDraw
+import approved_template as t
+from render import (NAVY, IVORY, AMBER, AMBER_DARK, MINT, GREEN, WHITE, LINE, MUTED,
+                    HANDLE, DOMAIN, fit)
+from priority import eligible
+
+W,H=1080,1920
+FPS=30
+MCQ_SECONDS=51
+CONCEPT_SECONDS=48
+QUESTION_SECONDS=25
+ANSWER_SECONDS=12
+CHALLENGE_SECONDS=10
+PROMO_SECONDS=4
+RATE=44100
+# Every topic is a historically supported category in priority.py. These
+# original beginner-friendly rules are not claimed to be official PYQs.
+RULES={
+ "Indian polity":("Learn which part of the Constitution deals with each subject.","Connect each phrase with its constitutional purpose. Do not guess from the part number."),
+ "Indian history":("Connect an event with its date, place or important person.","Build a short timeline. Ask what happened, when and where."),
+ "Indian geography":("Connect a physical feature to its location and character.","Picture a map. Use rivers, ranges and neighbouring regions as landmarks."),
+ "General science":("Understand the fact and the simple principle behind it.","Link each term to what it does or measures, rather than just memorising the name."),
+ "Percentage":("A percentage is a fraction out of 100. If you score 30 out of every 100 marks, that is 30%.","Multiply the value by the percentage, then divide by 100. For 10%, simply divide by 10."),
+ "Profit and loss":("Profit is the extra money received above the cost price.","Profit = selling price − cost price. Profit % = profit ÷ cost price × 100."),
+ "Ratio and proportion":("A ratio compares shares. Each share has the same unit size.","Add the ratio parts. Divide the total by that sum, then multiply by the required share."),
+ "Time and work":("Work rate tells you how much of a job is done in one day.","For workers with equal rates, combine their rates. Two equal workers take half the time."),
+ "Averages":("The average is what each value would be if the total were shared equally.","Average = total of values ÷ number of values."),
+ "Number series":("A number series follows a rule. Find the rule before guessing the next term.","Look at the gap between nearby numbers. If the gap stays the same, add it to the last term."),
+ "Number analogy":("An analogy asks you to apply the same relationship to a new pair.","Find the multiplier, difference or other rule in the first pair. Apply exactly that rule to the second."),
+ "Coding and decoding":("A letter code changes each letter using a repeated rule.","Compare the original and coded letters. Apply the same shift, wrapping after Z when required."),
+ "Blood relations":("Describe the relationship from one person to the other.","Trace each relationship in the correct direction. Draw a tiny family tree if needed."),
+ "Vocabulary":("A synonym has a similar meaning. An antonym has an opposite meaning.","Read the wording carefully. Match the intended meaning rather than a similar sound."),
+ "Grammar and error spotting":("Read the full sentence and identify what the blank or error requires.","Check the tense, subject, verb, article or preposition before choosing an option."),
+ "One-word substitution":("A single word can express the meaning of a longer phrase.","Match every part of the definition, not just one familiar word."),
+}
+
+@dataclass
+class Plan:
+    kind:str
+    frames:list
+    durations:list
+    @property
+    def seconds(self):return sum(self.durations)
+
+def base(q=None, section=""):
+    im=Image.new("RGB",(W,H),IVORY);d=ImageDraw.Draw(im)
+    # Reserve top/bottom and right-side viewer UI safety areas; important content
+    # stays between y=155 and 1570, x=64 and 940.
+    d.rectangle((0,0,W,257),fill=NAVY)
+    d.rectangle((0,257,W,267),fill=AMBER)
+    t.paste_logo(im,66,150,67)
+    t.tx(d,(149,153),"Sarkari",46,WHITE,True)
+    t.tx(d,(149+t.tw(d,"Sarkari",46,True),153),"Pe",46,"#70B9FF",True)
+    t.tx(d,(149,211),"E X A M S",17,AMBER,True)
+    t.tx(d,(944,159),"SSC CGL · CHSL · MTS",25,WHITE,True,"rt")
+    t.tx(d,(944,208),"Government exam practice",19,"#DAE5E6",False,"rt")
+    if q:
+        if not eligible(q):raise ValueError("Unsupported historical topic.")
+        t.rr(d,(64,302,458,352),14,AMBER)
+        t.tx(d,(80,315),"CGL PAST-EXAM TOPIC",23,NAVY,True)
+        t.tx(d,(944,318),"ORIGINAL PRACTICE",22,MUTED,True,"rt")
+        fit(d,64,374,q.topic.upper(),870,84,(30,27,24),NAVY,True,1.15)
+        t.tx(d,(944,435),q.difficulty,23,GREEN,True,"rt")
+    if section:t.tx(d,(64,456),section,25,AMBER_DARK,True)
+    d.rectangle((0,1660,W,H),fill=NAVY)
+    t.icon(d,66,1690,"instagram",33,WHITE,3)
+    t.tx(d,(112,1687),HANDLE,29,WHITE,True)
+    return im,d
+
+def question_frame(q,remaining=None,challenge=False):
+    im,d=base(q,"YOUR TURN — COMMENT BELOW" if challenge else "QUICK MCQ")
+    fit(d,64,520,q.stem,872,248,(56,51,46,41,37),NAVY,True,1.18)
+    for i,opt in enumerate(q.options):
+        y=796+i*120
+        t.rr(d,(64,y,944,y+102),18,WHITE,LINE,2)
+        t.rr(d,(85,y+22,150,y+80),12,"#ECEDE7")
+        t.tx(d,(117,y+51),"ABCD"[i],32,NAVY,True,"mm")
+        fit(d,172,y+23,opt,748,75,(37,34,31,28),NAVY,True,1.12)
+    if challenge:
+        t.rr(d,(64,1320,944,1499),22,NAVY)
+        t.tx(d,(95,1362),"Comment A, B, C or D!",40,WHITE,True)
+        t.tx(d,(95,1427),"Try it before reading the comments.",26,"#DCEAF1")
+    else:
+        if remaining is None or not 1<=remaining<=QUESTION_SECONDS:raise ValueError("Invalid countdown.")
+        t.rr(d,(64,1320,944,1502),22,NAVY)
+        t.tx(d,(96,1354),"TIME LEFT",25,WHITE,True)
+        t.tx(d,(96,1391),f"00:{remaining:02d}",53,AMBER,True)
+        t.rr(d,(340,1412,908,1433),10,"#4B5F6B")
+        t.rr(d,(340,1412,340+max(15,round(568*remaining/QUESTION_SECONDS)),1433),10,AMBER)
+    return im
+
+def answer_frame(q):
+    im,d=base(q,"ANSWER REVEAL")
+    t.rr(d,(64,521,944,744),23,MINT)
+    t.tx(d,(93,549),f"CORRECT ANSWER  {q.answer}",29,GREEN,True)
+    fit(d,93,608,q.correct,816,117,(57,51,46,40,34),NAVY,True,1.16)
+    t.tx(d,(64,795),"IN SIMPLE ENGLISH",27,AMBER_DARK,True)
+    fit(d,64,848,q.explanation,872,452,(44,40,37,34,32),NAVY,False,1.26)
+    t.rr(d,(64,1330,944,1540),22,NAVY)
+    t.tx(d,(93,1357),"QUICK REVISION",26,AMBER,True)
+    fit(d,93,1410,q.tip,821,114,(36,33,30,28),WHITE,True,1.22)
+    return im
+
+def concept_frame(q,section,headline,copy,extra=None):
+    im,d=base(q,section)
+    fit(d,64,518,headline,880,220,(57,52,46,40,36),NAVY,True,1.18)
+    t.rr(d,(64,775,944,1314),25,WHITE,LINE,2)
+    fit(d,92,823,copy,822,440,(48,44,40,36,33,30),NAVY,False,1.26)
+    if extra:
+        t.rr(d,(64,1350,944,1546),21,MINT)
+        fit(d,90,1390,extra,828,139,(38,34,31,28),GREEN,True,1.23)
+    return im
+
+def promo_frame():
+    im,d=base()
+    t.rr(d,(64,382,944,874),22,WHITE,LINE,2)
+    t.paste_logo(im,397,424,130)
+    t.tx(d,(504,578),"VISIT",32,AMBER_DARK,True,"mt")
+    width=t.tw(d,"SarkariPe",82,True); t.wordmark(d,(1008-width)/2,638,82)
+    t.tx(d,(504,756),"Your free exam preparation hub",30,NAVY,True,"mt")
+    t.rr(d,(64,917,944,1050),22,t.BRAND)
+    t.tx(d,(504,952),DOMAIN,45,WHITE,True,"mt")
+    t.rr(d,(64,1092,944,1260),18,MINT)
+    t.tx(d,(90,1122),"Start your daily study streak",35,NAVY,True)
+    t.tx(d,(90,1184),"Follow for daily SSC questions.",30,GREEN,True)
+    t.rr(d,(64,1291,944,1518),18,WHITE,LINE,2)
+    t.tx(d,(90,1324),"FREE SSC PRACTICE — COMING SOON",25,AMBER_DARK,True)
+    fit(d,90,1374,"MCQs • Mock tests • Daily practice • Accuracy & history",820,113,(36,33,30),NAVY,True,1.23)
+    return im
+
+def timed_plan(qs):
+    if len(qs)!=2 or qs[0].id==qs[1].id or qs[0].topic!=qs[1].topic:raise ValueError("Expected two distinct same-topic MCQs.")
+    frames=[question_frame(qs[0],n) for n in range(QUESTION_SECONDS,0,-1)]
+    frames.extend([answer_frame(qs[0]),question_frame(qs[1],challenge=True),promo_frame()])
+    return Plan("mcq_reel",frames,[1]*QUESTION_SECONDS+[ANSWER_SECONDS,CHALLENGE_SECONDS,PROMO_SECONDS])
+
+def concept_plan(qs):
+    if len(qs)!=1:raise ValueError("Expected one reviewed concept example.")
+    q=qs[0];intro,rule=RULES[q.topic]
+    frames=[concept_frame(q,"CONCEPT IN SIMPLE ENGLISH",q.topic,intro),
+            concept_frame(q,"EASY METHOD","The rule to remember",rule),
+            concept_frame(q,"WORKED EXAMPLE",q.stem,q.explanation,f"Answer: {q.correct}"),
+            concept_frame(q,"QUICK TRICK","Before the exam",q.tip),
+            promo_frame()]
+    return Plan("concept_reel",frames,[10,12,13,9,4])
+
+def synth_audio(path,seconds,timed):
+    # New original soft mallet accompaniment, no external samples or melodies.
+    # Discrete dry ticks run only during the 25-second question.
+    samples=array("f",[0.0])*(RATE*seconds)
+    def add(at,duration,hz,volume,decay,harmonic=0.0):
+        start=round(at*RATE)
+        for j in range(min(round(duration*RATE),len(samples)-start)):
+            z=j/RATE
+            env=min(1,z/.009)*min(1,(duration-z)/.02)*math.exp(-z*decay)
+            samples[start+j]+=volume*env*(math.sin(2*math.pi*hz*z)+harmonic*math.sin(4*math.pi*hz*z))
+    chords=((48,55,62),(45,52,60),(50,57,65),(43,50,59))
+    for i,at in enumerate(range(0,seconds,3)):
+        for k,midi in enumerate(chords[i%len(chords)]):
+            add(at+k*.47,1.5,440*2**((midi-69)/12),.055,2.4,.12)
+    if timed:
+        for second in range(QUESTION_SECONDS): add(second+.03,.075,1120,.17,48,.15)
+        for second in (22,23,24):add(second+.53,.07,1120,.13,52,.12)
+        add(25,.45,784,.115,9,.18)
+    peak=max(abs(s) for s in samples);scale=min(1,.72/max(peak,.001))
+    pcm=array("h",(round(v*scale*32767*min(1,(len(samples)-i)/(RATE*.30))) for i,v in enumerate(samples)))
+    with wave.open(str(path),"wb") as out:
+        out.setnchannels(1);out.setsampwidth(2);out.setframerate(RATE);out.writeframes(pcm.tobytes())
+
+def encode(plan,folder):
+    folder=Path(folder);folder.mkdir(parents=True,exist_ok=True)
+    wanted=MCQ_SECONDS if plan.kind=="mcq_reel" else CONCEPT_SECONDS
+    if plan.seconds!=wanted or len(plan.frames)!=len(plan.durations) or any(im.size!=(W,H) for im in plan.frames):
+        raise RuntimeError("Reel timeline or resolution invalid.")
+    plan.frames[0].save(folder/"cover.jpg",quality=93,subsampling=0)
+    with tempfile.TemporaryDirectory() as td:
+        tmp=Path(td); lines=[]
+        for i,(frame,duration) in enumerate(zip(plan.frames,plan.durations)):
+            name=f"{i:02}.png";frame.save(tmp/name)
+            lines.extend([f"file '{name}'",f"duration {duration}"])
+        lines.append(f"file '{len(plan.frames)-1:02}.png'")
+        (tmp/"frames.txt").write_text("\n".join(lines)+"\n")
+        synth_audio(tmp/"audio.wav",wanted,plan.kind=="mcq_reel")
+        cmd=["ffmpeg","-hide_banner","-loglevel","error","-y","-f","concat","-safe","1","-i",str(tmp/"frames.txt"),
+             "-i",str(tmp/"audio.wav"),"-vf",f"fps={FPS}","-c:v","libx264","-preset","veryfast","-crf","23",
+             "-pix_fmt","yuv420p","-flags","+cgop","-g","60","-maxrate","8M","-bufsize","16M",
+             "-c:a","aac","-ar",str(RATE),"-b:a","128k","-movflags","+faststart","-t",str(wanted),
+             "-threads","2",str(folder/"reel.mp4")]
+        try:subprocess.run(cmd,check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,timeout=240)
+        except (subprocess.SubprocessError,OSError):raise RuntimeError("Reel encoding failed.") from None
+    return verify_video(folder,wanted)
+
+def verify_video(folder,wanted):
+    folder=Path(folder); path=folder/"reel.mp4";cover=folder/"cover.jpg"
+    if not path.is_file() or not cover.is_file() or path.stat().st_size>95_000_000:
+        raise RuntimeError("Reel files invalid.")
+    try:
+        info=json.loads(subprocess.check_output(["ffprobe","-v","error","-show_streams","-show_format","-of","json",str(path)],timeout=20))
+        video=[s for s in info["streams"] if s["codec_type"]=="video"]
+        audio=[s for s in info["streams"] if s["codec_type"]=="audio"]
+        if len(video)!=1 or len(audio)!=1 or (video[0]["width"],video[0]["height"])!=(W,H) or video[0]["codec_name"]!="h264" or audio[0]["codec_name"]!="aac" or video[0]["r_frame_rate"]!="30/1" or abs(float(info["format"]["duration"])-wanted)>.15:raise ValueError()
+        with Image.open(cover) as im:
+            if im.size!=(W,H) or im.format!="JPEG":raise ValueError()
+            im.verify()
+    except (ValueError,KeyError,TypeError,OSError,subprocess.SubprocessError):raise RuntimeError("Reel codec, timeline or cover verification failed.") from None
+    return {p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in (path,cover)}
+
+def reel_caption(qs,kind):
+    what="Learn the concept, simple rule, worked example and memory trick." if kind=="concept_reel" else "You have 25 seconds to solve the first question. Read the explanation, then comment A, B, C or D for the second question."
+    return f"SSC CGL-style {qs[0].topic} | Original practice on a past-exam topic\n\n{what} Follow {HANDLE} for daily practice. Visit {DOMAIN} for the study workspace. Free SSC MCQs and mock tests are coming soon.\n\n#SSC #SSCCGL #SSCCHSL #SarkariPe #ExamPreparation"

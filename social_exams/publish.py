@@ -9,9 +9,15 @@ import json
 import os
 import re
 import tempfile
+import time
+import shutil
+import hashlib
+from urllib import request,error,parse
 from zoneinfo import ZoneInfo
-from publisher import Meta, run_git, validate_public_images, write_media, DEFAULT_API_VERSION
-from bank import CRONS, SUBJECTS, choose
+from publisher import Meta, NoRedirect, run_git, validate_public_images, write_media, DEFAULT_API_VERSION
+from bank import CRONS, SLOTS, choose
+from priority import TOPICS
+from reels import timed_plan, concept_plan, encode, reel_caption, MCQ_SECONDS, CONCEPT_SECONDS
 from ai import prepare
 from render import render,caption,HANDLE
 
@@ -88,10 +94,10 @@ def verify_account(api,expected=None):
 def slot_for(now,cron):
     if cron not in CRONS: raise RuntimeError("Unknown Exams cron.")
     hour=CRONS[cron]
-    target=now.replace(hour=hour,minute=30,second=0,microsecond=0)
+    target=now.replace(hour=hour,minute=0,second=0,microsecond=0)
     if not 0<=(now-target).total_seconds()<=90*60:
         raise RuntimeError("Outside the scheduled delivery window.")
-    return f"{target.date().isoformat()}-{hour:02d}30",hour
+    return f"{target.date().isoformat()}-{hour:02d}00",hour
 
 def main_context(event):
     if (os.environ.get("GITHUB_REPOSITORY")!=REPOSITORY
@@ -106,7 +112,7 @@ def authorize(now):
         raise RuntimeError("Reruns cannot publish.")
     if os.environ.get("EXAMS_IG_PUBLISH_ENABLED")!="true":
         raise RuntimeError("Exams scheduled publishing is disabled.")
-    if os.environ.get("EXAMS_IG_TOKEN_SOURCE") not in ("existing","dedicated"):
+    if os.environ.get("EXAMS_IG_TOKEN_SOURCE")!="dedicated":
         raise RuntimeError("Select verified Exams token source before publishing.")
     return slot_for(now,os.environ.get("EXAMS_IG_CRON",""))
 
@@ -127,7 +133,7 @@ def validate_state(data):
     for entry in data["slots"].values():
         if (entry.get("status")!="published" or entry.get("permalink_verified") is not True
             or not str(entry.get("media_id","")).isdigit()
-            or not re.fullmatch(r"https://(?:www\.)?instagram\.com/p/[A-Za-z0-9_-]+/?",entry.get("permalink",""))):
+            or not re.fullmatch(r"https://(?:www\.)?instagram\.com/"+("reel" if entry.get("kind") in ("concept_reel","mcq_reel") else "p")+r"/[A-Za-z0-9_-]+/?",entry.get("permalink",""))):
             raise RuntimeError("Unresolved Exams publication; reconcile before another publish.")
 
 class State:
@@ -182,6 +188,76 @@ class TemporaryMedia:
         if current and current[0]==self.commit:
             run_git(self.root,"push",f"--force-with-lease={self.ref}:{self.commit}","origin",":"+self.ref)
 
+class TemporaryReelMedia(TemporaryMedia):
+    def __init__(self,root,slot,folder):
+        self.root=root; self.ref=MEDIA_PREFIX+slot
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}-\d{4}",slot):raise RuntimeError("Invalid Reel slot.")
+        if run_git(root,"ls-remote","--heads","origin",self.ref):raise RuntimeError("Exams Reel media already exists.")
+        with tempfile.TemporaryDirectory() as tmp:
+            path=Path(tmp)/"media"
+            run_git(root,"worktree","add","--detach","--no-checkout",str(path),"HEAD")
+            try:
+                run_git(path,"switch","--orphan",self.ref.removeprefix("refs/heads/"))
+                for name in ("reel.mp4","cover.jpg"):shutil.copyfile(folder/name,path/name)
+                run_git(path,"add","--","reel.mp4","cover.jpg")
+                run_git(path,"-c","user.name=SarkariPe Exams Publisher","-c","user.email=actions@users.noreply.github.com","commit","-m","[CF-Pages-Skip] Exams temporary Reel "+slot)
+                self.commit=run_git(path,"rev-parse","HEAD")
+                if not re.fullmatch("[a-f0-9]{40}",self.commit):raise RuntimeError("Invalid media commit.")
+                run_git(path,"push","origin",f"HEAD:{self.ref}")
+            finally:run_git(root,"worktree","remove","--force",str(path))
+    def urls(self):
+        return {name:f"https://raw.githubusercontent.com/{REPOSITORY}/{self.commit}/{name}" for name in ("reel.mp4","cover.jpg")}
+
+def validate_public_reel(urls,folder,hashes):
+    opener=request.build_opener(NoRedirect())
+    for name in ("reel.mp4","cover.jpg"):
+        size=(folder/name).stat().st_size
+        for attempt in range(6):
+            try:
+                with opener.open(request.Request(urls[name],method="GET"),timeout=25) as resp:
+                    allowed=("video/mp4","application/octet-stream") if name.endswith(".mp4") else ("image/jpeg","application/octet-stream")
+                    if resp.status!=200 or resp.geturl()!=urls[name] or resp.headers.get("Content-Type","").split(";")[0].lower() not in allowed:
+                        raise RuntimeError("Public media mismatch.")
+                    digest=hashlib.sha256();length=0
+                    while True:
+                        chunk=resp.read(128*1024)
+                        if not chunk:break
+                        length+=len(chunk)
+                        if length>size:raise RuntimeError("Public media size mismatch.")
+                        digest.update(chunk)
+                    if length!=size or digest.hexdigest()!=hashes[name]:raise RuntimeError("Public media hash mismatch.")
+                    break
+            except (error.HTTPError,error.URLError,TimeoutError,RuntimeError,OSError):
+                if attempt==5:raise RuntimeError("Exams public Reel assets unavailable.") from None
+                time.sleep(5)
+
+def build_reel(api,user,urls,cap):
+    result=api.call(user+"/media",{"media_type":"REELS","video_url":urls["reel.mp4"],"cover_url":urls["cover.jpg"],"caption":cap,"share_to_feed":"true"},True)
+    container=str(result.get("id",""))
+    if not container.isdigit():raise RuntimeError("Invalid Exams Reel container.")
+    for _ in range(60):
+        status=api.call(container,{"fields":"status_code"}).get("status_code")
+        if status=="FINISHED":return container
+        if status in ("ERROR","EXPIRED","PUBLISHED"):raise RuntimeError("Unexpected Exams Reel status.")
+        time.sleep(5)
+    raise RuntimeError("Exams Reel processing timed out.")
+
+def verified_reel_permalink(api,user,media_id):
+    try:result=api.call(media_id,{"fields":"id,media_type,media_product_type,permalink,owner,username"})
+    except RuntimeError:result=api.call(media_id,{"fields":"id,media_type,permalink,owner,username"})
+    url=parse.urlsplit(result.get("permalink",""))
+    owner=result.get("owner",{}).get("id") if isinstance(result.get("owner",{}),dict) else None
+    username=result.get("username")
+    owned=(str(owner)==user or isinstance(username,str) and username.lower()==ACCOUNT)
+    if owner is not None and str(owner)!=user:owned=False
+    if username is not None and (not isinstance(username,str) or username.lower()!=ACCOUNT):owned=False
+    if (str(result.get("id",""))!=media_id or result.get("media_type")!="VIDEO" or result.get("media_product_type","REELS")!="REELS" or not owned or url.scheme!="https" or url.netloc not in ("www.instagram.com","instagram.com") or not re.fullmatch(r"/reel/[A-Za-z0-9_-]+/?",url.path) or url.query or url.fragment):
+        raise RuntimeError("Exams Reel permalink/account could not be verified.")
+    return parse.urlunsplit(url)
+
+def renderer_for(hour):
+    return {"carousel":render,"concept_reel":concept_plan,"mcq_reel":timed_plan}[SLOTS[hour]]
+
 def build(hour,date,used,prior_stems=(),require=False,preview=False):
     try: originals=choose(hour,date,used)
     except RuntimeError:
@@ -189,39 +265,49 @@ def build(hour,date,used,prior_stems=(),require=False,preview=False):
         raise
     key=os.environ.get("EXAMS_GEMINI_API_KEY","")
     enabled=(not preview and os.environ.get("EXAMS_GEMINI_ENABLED","true")=="true")
-    questions,images,mode,model,reviewer=prepare(originals,key,enabled,render,require)
+    renderer=renderer_for(hour)
+    questions,images,mode,model,reviewer=prepare(originals,key,enabled,renderer,require)
     if set(q.fingerprint for q in questions)&set(prior_stems):
         if require: raise RuntimeError("Gemini duplicated a prior question.")
-        questions,images,mode,model,reviewer=originals,render(originals),"reviewed_bank",None,None
+        questions,images,mode,model,reviewer=originals,renderer(originals),"reviewed_bank",None,None
     if set(q.fingerprint for q in questions)&set(prior_stems):
         raise RuntimeError("Reviewed original duplicated a prior stem.")
     print("Content source: "+mode,flush=True)
-    return questions,images,caption(questions,hour),mode
+    return questions,images,(caption(questions,hour,date) if SLOTS[hour]=="carousel" else reel_caption(questions,SLOTS[hour])),mode
 
 def live(root=ROOT):
     now=dt.datetime.now(TZ); slot,hour=authorize(now)
     configured_exams_user_id() # reject missing or malformed ID before Git or Meta network work
     current_main(root)
     state=State(root)
+    reel_tmp=tempfile.TemporaryDirectory()
     try:
-        if slot in state.data["slots"]:
+        if slot in state.data["slots"] or slot[:-2]+"30" in state.data["slots"]:
             print("Exams slot already published; no duplicate."); return
         api=meta(); user=verify_account(api)
         print("Exact Exams account verified; no Nursing account accepted.",flush=True)
         questions,images,cap,mode=build(hour,now.date(),state.data["used_ids"],state.data["used_stems"])
+        kind=SLOTS[hour]
+        if kind!="carousel":
+            folder=Path(reel_tmp.name)
+            hashes=encode(images,folder)
         verify_account(api,user)
         if authorize(dt.datetime.now(TZ))!=(slot,hour): raise RuntimeError("Slot window closed.")
         current_main(root)
-        entry={"status":"reserved","source":mode,"questions":[q.id for q in questions]}
+        entry={"status":"reserved","kind":kind,"source":mode,"questions":[q.id for q in questions],"topics":[q.topic for q in questions],"topic_evidence":{q.topic:list(TOPICS[q.topic][2]) for q in questions}}
+        if kind!="carousel":entry["asset_sha256"]=hashes
         state.data["slots"][slot]=entry
         state.data["used_ids"].extend(q.id for q in questions)
         state.data["used_stems"].extend(q.fingerprint for q in questions)
         state.save("Reserve Exams slot "+slot)
-        hosted=TemporaryMedia(root,slot,images)
+        hosted=TemporaryMedia(root,slot,images) if kind=="carousel" else TemporaryReelMedia(root,slot,folder)
         entry.update(media_ref=hosted.ref,media_commit=hosted.commit)
         state.save("Record Exams temporary media "+slot)
-        urls=hosted.urls(); validate_public_images(urls)
-        container=api.build(user,urls,cap)
+        urls=hosted.urls()
+        if kind=="carousel":
+            validate_public_images(urls);container=api.build(user,urls,cap)
+        else:
+            validate_public_reel(urls,folder,hashes);container=build_reel(api,user,urls,cap)
         verify_account(api,user)
         if authorize(dt.datetime.now(TZ))!=(slot,hour): raise RuntimeError("Slot window closed.")
         current_main(root)
@@ -230,18 +316,19 @@ def live(root=ROOT):
         mid=api.publish(user,container)
         entry.update(status="published",media_id=mid,permalink_verified=False)
         state.save("Record Exams confirmed media "+slot)
-        link=api.verified_permalink(mid)
+        link=api.verified_permalink(mid) if kind=="carousel" else verified_reel_permalink(api,user,mid)
         entry.update(permalink=link,permalink_verified=True)
         state.save("Verify Exams permalink "+slot)
         print("Verified Exams publication: "+link,flush=True)
         try: hosted.remove_confirmed()
         except RuntimeError: print("Publication verified; temporary media cleanup requires review.")
-    finally: state.close()
+    finally:
+        reel_tmp.cleanup();state.close()
 
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument("mode",choices=["preview","verify-account","verify-gemini","publish"])
-    ap.add_argument("--slot",type=int,choices=list(SUBJECTS),default=6)
+    ap.add_argument("--slot",type=int,choices=list(SLOTS),default=6)
     ap.add_argument("--output",type=Path,default=Path("exams-preview"))
     args=ap.parse_args()
     if args.mode=="verify-account":
@@ -252,8 +339,10 @@ def main():
         require=args.mode=="verify-gemini"
         if require: main_context("workflow_dispatch")
         q,images,cap,mode=build(args.slot,dt.datetime.now(TZ).date(),[],require=require,preview=not require)
-        write_media(images,args.output); (args.output/"caption.txt").write_text(cap)
-        print("Six-card preview only; no Instagram access or state changes.")
+        if SLOTS[args.slot]=="carousel":write_media(images,args.output)
+        else:encode(images,args.output)
+        (args.output/"caption.txt").write_text(cap)
+        print("Exams preview only; no Instagram access or state changes.")
         if require: print("EXAMS_GEMINI_VERIFIED: validated live content.")
     else: live()
 
