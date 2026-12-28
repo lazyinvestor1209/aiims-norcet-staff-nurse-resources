@@ -347,7 +347,7 @@
 - **C.** Incorrect: Harder bristles do not solve reduced hand movement and may irritate gums.
 - **D.** Incorrect: Extra toothpaste cannot replace effective cleaning movements.
 
-**Clinical reference:** [Guidance](https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion).
+**Clinical reference:** [Guidance](https://www.ada.org/resources/ada-library/oral-health-topics/toothbrushes/).
 
 </details>
 
