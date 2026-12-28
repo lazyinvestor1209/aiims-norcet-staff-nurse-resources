@@ -75,6 +75,33 @@ def no_overflow(page):
     assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 2"), "Horizontal overflow"
 
 
+def acknowledge_exam_instructions(page,expected_mode=None,exercise_back=False):
+    dialog=page.locator("dialog.exam-instructions")
+    expect(dialog).to_be_visible()
+    expect(dialog.get_by_role("heading",name="General instructions",exact=True)).to_be_visible()
+    expect(dialog.get_by_text("Read these before you start. The timer has not started.",exact=True)).to_be_visible()
+    before=page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-attempt-v1:')||k.startsWith('nursing-master-series-v1:')).sort().map(k=>[k,localStorage.getItem(k)]))""")
+    expect(page.locator("#exam:visible,.quiz-timer-ring:visible")).to_have_count(0)
+    dialog.get_by_role("button",name="Next",exact=True).click()
+    ready_button=dialog.get_by_role("button",name="I am ready to begin",exact=True)
+    expect(ready_button).to_be_disabled()
+    expect(dialog.get_by_text("Maximum marks",exact=True)).to_be_visible()
+    if expected_mode:
+        expect(dialog.get_by_role("radio",name=expected_mode,exact=True)).to_be_checked()
+    if exercise_back:
+        dialog.get_by_role("button",name="Previous",exact=True).click()
+        expect(dialog.get_by_role("heading",name="General instructions",exact=True)).to_be_visible()
+        dialog.get_by_role("button",name="Next",exact=True).click()
+        expect(ready_button).to_be_disabled()
+    assert page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-attempt-v1:')||k.startsWith('nursing-master-series-v1:')).sort().map(k=>[k,localStorage.getItem(k)]))""")==before
+    no_overflow(page)
+    assert dialog.evaluate("e=>e.scrollWidth<=e.clientWidth+2"), "Instructions overflow horizontally"
+    dialog.get_by_role("checkbox",name="I have read and understood the instructions.").check()
+    expect(ready_button).to_be_enabled()
+    ready_button.click()
+    expect(dialog).to_have_count(0)
+
+
 def verify_neutral_result_theme(page):
     hero=page.locator(".result-hero")
     expect(hero).to_have_attribute("data-performance","review")
@@ -809,7 +836,15 @@ def verify_master_series(page, inventory):
             expect(exam.locator(".series-upcoming")).to_contain_text("More Mains mocks in preparation")
             expect(exam.locator(".series-upcoming a,.series-upcoming button")).to_have_count(0)
         assert exam.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
+        original_attempt=exam.evaluate("p=>localStorage.getItem('nursing-master-series-v1:active:'+p)",rec["path"])
         card.get_by_role("button",name="Start strict simulation").click()
+        expect(exam.locator("dialog.exam-instructions")).to_be_visible()
+        exam.locator("dialog.exam-instructions").get_by_role("button",name="Cancel",exact=True).click()
+        expect(exam.locator("dialog.exam-instructions")).to_have_count(0)
+        assert exam.evaluate("p=>localStorage.getItem('nursing-master-series-v1:active:'+p)",rec["path"])==original_attempt
+        expect(exam.locator("#exam")).to_be_hidden()
+        card.get_by_role("button",name="Start strict simulation").click()
+        acknowledge_exam_instructions(exam,expected_mode="Strict exam simulation",exercise_back=True)
         expect(exam.locator("#exam")).to_be_visible(timeout=30000)
         expect(nav).to_be_hidden()
         expect(exam.locator("#exam .exam-header strong")).to_have_text("Section 1 of 4")
@@ -819,6 +854,8 @@ def verify_master_series(page, inventory):
         assert exam.locator("#exam .palette button").first.bounding_box()["height"]>=44
         assert exam.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
         expect(exam.locator("#exam .palette button")).to_have_count(40)
+        expect(exam.locator("#exam .exam-guest")).to_contain_text("Guest")
+        assert exam.locator("#exam").evaluate("""e=>{const q=e.querySelector('.question').getBoundingClientRect(),p=e.querySelector('.exam-palette-sidebar').getBoundingClientRect();return innerWidth>=850?q.right<=p.left+2:p.top>=q.bottom-2}"""), "Question and palette must use the appropriate responsive layout"
         expect(exam.locator("#exam .result-card")).to_have_count(0)
         keys=exam.evaluate("""async p=>parseBank(await (await fetch('./source-cache/'+p)).text()).items.slice(0,2).map(q=>q.key)""",rec["path"])
         # Isolated local streak: merely starting, navigating, reviewing or failing to
@@ -1066,6 +1103,7 @@ def verify_master_series(page, inventory):
                 assert archived_page.evaluate("keys=>keys.map(k=>localStorage.getItem(k))",[old_key,old_history])==finished_bytes
                 archived_page.get_by_role("button",name="Back to mock series").click()
                 replacement.get_by_role("button",name="Start strict simulation").click()
+                acknowledge_exam_instructions(archived_page,expected_mode="Strict exam simulation")
                 # The previous flexible exam left a hidden Section 1 header. Wait for
                 # the new paper's persisted strict attempt before inspecting its identity.
                 expect(archived_page.locator("#exam .exam-header strong")).to_be_visible()
@@ -1099,6 +1137,7 @@ def verify_master_series(page, inventory):
                 expect(flex_card.get_by_role("button",name="Start new test",exact=True)).to_be_visible(timeout=30000)
                 expect(flex_page.locator(".weekly-card-grid").get_by_role("button",name="Start new test",exact=True)).to_be_visible()
                 flex_page.locator(".weekly-card-grid").get_by_role("button",name="Start new test",exact=True).click()
+                acknowledge_exam_instructions(flex_page,expected_mode="Flexible practice")
                 expect(flex_page.locator("main h1")).to_have_text("Flexible practice")
                 flex_page.get_by_role("button",name="Next section",exact=True).click()
                 expect(flex_page.locator("#exam .question>p").first).to_have_text("Question 41 of 160")
@@ -1114,6 +1153,7 @@ def verify_master_series(page, inventory):
                 flex_page.evaluate("""([k,signature])=>{const now=Date.now();localStorage.setItem(k,JSON.stringify({id:'strict-untouched',signature,start:now,lastSeen:now,answers:{},marked:{},current:0}))}""",[strict_key,fixture["signature"]])
                 strict_bytes=flex_page.evaluate("k=>localStorage.getItem(k)",strict_key)
                 flex_card.get_by_role("button",name="Start new test",exact=True).click()
+                acknowledge_exam_instructions(flex_page,expected_mode="Flexible practice")
                 expect(flex_page.locator("#exam")).to_be_visible(timeout=30000)
                 expect(flex_page.locator("main h1")).to_have_text("Flexible practice")
                 expect(flex_page.locator("#exam .exam-header strong")).to_have_text("Section 1 of 4")
@@ -1189,6 +1229,7 @@ def verify_master_series(page, inventory):
                 flex_bytes=flex_page.evaluate("k=>localStorage.getItem(k)",flex_key)
                 flex_page.reload(wait_until="domcontentloaded")
                 flex_card.get_by_role("button",name="Start new test",exact=True).click()
+                acknowledge_exam_instructions(flex_page,expected_mode="Flexible practice")
                 expect(flex_page.locator("#status")).to_contain_text("unsupported image prompt",timeout=10000)
                 assert flex_page.evaluate("k=>localStorage.getItem(k)",flex_key)==flex_bytes
                 assert flex_page.evaluate("k=>localStorage.getItem(k)",strict_key)==strict_bytes
@@ -2251,6 +2292,7 @@ try:
 
         page.locator(".quiz-config input[type=number]").fill("10")
         page.get_by_role("button", name="Start timed practice").click()
+        acknowledge_exam_instructions(page)
         clock_ring=page.locator(".quiz-timer-ring")
         expect(clock_ring).to_be_visible()
         expect(clock_ring).to_have_attribute("data-urgency","normal")
@@ -2264,7 +2306,8 @@ try:
         daily_after=page.evaluate("routineCount(loadRoutine())")
         assert daily_after in [daily_before,daily_before+1]
         assert page.evaluate("()=>NursingStreak.readRecordedAnswers().length")==1
-        page.locator(".question-map>summary").click()
+        if page.locator(".question-map").get_attribute("open") is None:
+            page.locator(".question-map>summary").click()
         page.get_by_role("button",name="Next →",exact=True).click()
         expect(page.locator(".question-map")).to_have_attribute("open","")
         expect(page.locator(".question-map button[data-index='1']")).to_have_attribute("aria-current","step")
@@ -2322,6 +2365,7 @@ try:
         expect(page.locator(".quiz-config input[type=checkbox]")).to_be_checked()
         page.once("dialog", lambda dialog: dialog.accept())
         page.get_by_role("button",name="Start timed practice").click()
+        acknowledge_exam_instructions(page)
         page.locator(".quiz-option input[value=A]").check()
         timing=page.evaluate("p=>{const a=JSON.parse(localStorage.getItem('nursing-attempt-v1:'+p));return [a.deadline,a.durationMs,a.startedAt]}",sample)
         page.get_by_role("button",name="Save & exit").click()
@@ -2356,6 +2400,7 @@ try:
         assert page.evaluate("(p)=>localStorage.getItem('nursing-attempt-v1:'+p)",sample)==saved_before
         page.once("dialog",lambda dialog:dialog.accept())
         page.get_by_role("button",name="Start timed practice").click()
+        acknowledge_exam_instructions(page)
         keys=page.evaluate("""async()=>parseBank(await read(new URLSearchParams(location.search).get('doc'))).items.map(q=>q.key)""")
         for i,key in enumerate(keys):
             page.locator(f".quiz-option input[value={key}]").check()
@@ -2818,6 +2863,7 @@ try:
             mobile.locator(".quiz-config input[type=number]").fill("1")
             assert mobile.get_by_role("button", name="Start timed practice").evaluate("e=>getComputedStyle(e).backgroundColor")=="rgb(160, 225, 188)"
             mobile.get_by_role("button", name="Start timed practice").tap()
+            acknowledge_exam_instructions(mobile)
             ring=mobile.locator(".quiz-timer-ring")
             expect(ring).to_be_visible()
             expect(ring).to_have_attribute("data-urgency","critical")
@@ -3097,6 +3143,7 @@ try:
                 audit_page.once("dialog",lambda dialog:dialog.accept())
                 audit_page.get_by_role("button",name="Exit learning").click()
                 audit_page.get_by_role("button",name="Start timed practice").click()
+                acknowledge_exam_instructions(audit_page)
                 expect(pilot_img).to_be_visible()
                 expect(audit_page.locator(".original-explanation")).to_have_count(0)
                 audit_page.locator(".quiz-option input[value=B]").check()
