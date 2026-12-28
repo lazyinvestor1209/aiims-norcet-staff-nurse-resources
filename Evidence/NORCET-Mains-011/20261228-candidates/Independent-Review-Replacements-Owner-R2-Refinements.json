@@ -1,0 +1,104 @@
+{
+  "status": "Evidence only; supersedes four entries of Owner-R1, no activation",
+  "priorOwnerR1Commit": "5dc49930c72347689d0fcb48711ffecc1f599ab2",
+  "priorOwnerR1Blob": "aecd94452dda7c70b123dd2ef70f9b7aa803999b",
+  "notes": "No changes to correct option, difficulty, stable candidate ID, topic or original records. Other seven owner entries unchanged. Final combined review remains required.",
+  "refinements": [
+    {
+      "candidate": "NM11-049",
+      "reason": "Independent review source precision, distractor quality or cue removal, correct answer unchanged.",
+      "selected": {
+        "id": "NM11-049",
+        "d": "E",
+        "chapter": "Child-Health-Nursing",
+        "topic": "Plan withdrawal strategy when tube feeding chosen for faltering growth",
+        "stem": "A toddler with faltering growth has a specialist-approved enteral tube-feeding plan after other measures were unsuccessful. Which planning detail should the nurse ensure is discussed with the multidisciplinary team from the outset?",
+        "opts": [
+          "How feeding support can be reduced and withdrawn when its individualized goals are reached.",
+          "A promise that tube feeding will continue permanently for every child.",
+          "Stopping all oral feeding indefinitely even if the child is assessed as safe to eat.",
+          "Removing the tube as soon as the family requests it, regardless of clinical status."
+        ],
+        "rationales": [
+          "Tube feeding is an intervention with specific goals. Planning in advance for gradual withdrawal and oral feeding promotion, where safe, supports reassessment when the child reaches those goals.",
+          "Permanent tube feeding is not automatically needed for every child; the duration depends on ongoing need.",
+          "Oral feeding can be encouraged when clinically safe; tube feeding does not automatically rule it out forever.",
+          "Withdrawal needs an agreed clinically suitable strategy rather than an abrupt independent decision."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng75/evidence/full-guideline-pdf-4602526237#page=106"
+      }
+    },
+    {
+      "candidate": "NM11-050",
+      "reason": "Independent review source precision, distractor quality or cue removal, correct answer unchanged.",
+      "selected": {
+        "id": "NM11-050",
+        "d": "D",
+        "chapter": "Nutrition-and-Dietetics",
+        "topic": "Acute-phase inflammation changes circulating zinc and copper during parenteral nutrition",
+        "stem": "An adult receiving long-term prescribed parenteral nutrition develops an acute inflammatory illness. C-reactive protein rises; plasma zinc falls below its prior value and copper rises. The available intake record has no recent change. Which interpretation should the nurse discuss with the nutrition team before trace-element adjustments?",
+        "opts": [
+          "Inflammation itself can lower circulating zinc and raise copper, so interpret the pattern with clinical status and serial results rather than assuming a new intake imbalance.",
+          "Increase prescribed zinc provision based on the low plasma result, while leaving copper unchanged pending another sample.",
+          "Interpret the rise in copper as excessive copper intake and recommend reducing copper before assessing inflammation.",
+          "Suspend further nutritional assessment until C-reactive protein has returned to normal."
+        ],
+        "rationales": [
+          "The inflammatory acute-phase response can alter measured circulating trace-element values in opposite directions. A low zinc and high copper pattern during acute inflammation is therefore not sufficient on its own to diagnose inadequate or excess intake. Review clinical status, provision and trends before changing treatment.",
+          "A low circulating zinc result during inflammation does not establish an intake deficiency. Increasing provision from this result alone risks inappropriate supplementation; review clinical status, intake and trends with the team.",
+          "Copper concentrations can rise as part of the acute-phase response, even if intake has not increased. Reducing provision based only on this value may be inappropriate.",
+          "Inflammation makes interpretation more complex, but the patient's nutrition needs still require assessment. Review existing provision, clinical context and trends now rather than suspending all assessment."
+        ],
+        "src": "https://www.nice.org.uk/guidance/cg32/resources/nutrition-support-for-adultsoral-nutrition-support-enteral-tube-feeding-and-parenteral-nutritionpdf-975383198917#page=21"
+      }
+    },
+    {
+      "candidate": "NM11-064",
+      "reason": "Independent review source precision, distractor quality or cue removal, correct answer unchanged.",
+      "selected": {
+        "id": "NM11-064",
+        "d": "D",
+        "chapter": "Cardiovascular-System",
+        "topic": "ABPM diagnostic daytime reading validity independent of nighttime readings",
+        "stem": "An adult being investigated for hypertension completes ambulatory blood-pressure monitoring under NICE NG136. The monitor has two scheduled measurements per hour, but only 12 usable measurements during the patient's usual waking hours and eight usable measurements while asleep. Which interpretation of the recording is most appropriate before confirming the diagnosis?",
+        "opts": [
+          "The daytime data set has fewer than 14 valid waking measurements; discuss repeating or obtaining an adequate recording rather than counting sleeping readings toward that minimum.",
+          "Use the average of all 20 available readings, including the eight recorded during sleep.",
+          "Combine the 12 waking measurements with two clinic readings to satisfy the minimum of 14.",
+          "Use the average of the 12 waking readings because the monitor was scheduled to record twice an hour."
+        ],
+        "rationales": [
+          "NICE uses the average of at least 14 measurements taken during usual waking hours to confirm hypertension, with two measurements per hour scheduled in those hours. This record has only 12 usable waking measurements; sleeping values cannot simply be substituted for the required daytime counts.",
+          "Adding eight sleeping measurements makes 20 values, but sleeping measurements are not the waking readings specified in the diagnostic method.",
+          "Clinic and ambulatory measurements use different collection methods and thresholds. Adding two clinic measurements does not provide 14 valid waking ambulatory values.",
+          "Scheduling at least two readings per waking hour is one criterion; the separate requirement for at least 14 usable waking readings remains unmet."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng136/resources/hypertension-in-adults-diagnosis-and-managementpdf-66141722710213#page=8"
+      }
+    },
+    {
+      "candidate": "NM11-128",
+      "reason": "Independent review source precision, distractor quality or cue removal, correct answer unchanged.",
+      "selected": {
+        "id": "NM11-128",
+        "d": "M",
+        "chapter": "Fluids-Electrolytes-and-Acid-Base",
+        "topic": "Paediatric IV fluid twelve-hour prescription and hydration reassessment",
+        "stem": "A stable child receiving IV fluids has hourly intake and output entries. The last documented reassessment of the prescription, hydration status and possibility of restarting oral fluids was 13 hours ago. Under NICE NG29, what should the nurse coordinate now?",
+        "opts": [
+          "A 12-hourly reassessment of the prescription, hydration, oral-fluid suitability and urine or other output.",
+          "Wait until 48 hours because hourly intake and output alone are enough.",
+          "Continue the same prescribed infusion permanently if one laboratory result is normal.",
+          "Stop all IV and oral fluids without clinical review."
+        ],
+        "rationales": [
+          "NICE recommends recording hourly input and output, plus 12-hourly reassessments of the prescription, current hydration, whether oral fluids can be restarted and urine or other losses. The chart alone does not replace reassessment of the treatment plan.",
+          "A complete chart is useful but does not replace the required clinical review at the relevant interval.",
+          "A single normal laboratory result does not establish that the child's fluid requirements will remain unchanged.",
+          "Stopping all fluids independently may cause harm. Coordinate prescribed changes according to the reassessment."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng29/resources/intravenous-fluid-therapy-in-children-and-young-people-in-hospital-pdf-1837340295109#page=12"
+      }
+    }
+  ]
+}
