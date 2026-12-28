@@ -4,13 +4,13 @@
 
 ## Basic idea
 
-Immune system ko hospital security ke example se samjho. Skin aur mucosa entrance barrier ki tarah hain. Innate immunity rapid general recognition and response provide karti hai. Adaptive immunity specific antigen identify karti hai aur memory develop kar sakti hai. Dono systems connected hain, independent armies nahi. Innate response microbial patterns recognize karta hai. Adaptive B and T cells diverse receptors use karte hain.
+Think of the immune system as hospital security. Skin and mucous membranes act as entrance barriers. Innate immunity recognizes common threats and responds rapidly. Adaptive immunity recognizes specific antigens and can build memory. The two systems work together, rather than as separate armies. Innate responses recognize patterns found in microbes. Adaptive B and T cells use a variety of receptors.
 
 ## Barrier and cellular defence
 
-Skin, mucus, ciliary movement, tears, gastric acidity and resident microbiota pathogens ki entry or growth limit karte hain. Lysozyme bacterial wall bonds hydrolyze karta hai. Barrier damage, devices and surgery infection risk increase kar sakte hain. Neutrophils acute inflammation mein early phagocytes hain. Macrophages tissue debris clear karte hain and cytokines release kar sakte hain. Dendritic cells antigen processing and naive T-cell activation bridge innate and adaptive responses. NK cells altered or infected cells recognize kar sakte hain without conventional antigen-specific TCR. Perforin and granzymes target-cell apoptosis support karte hain.
+Skin, mucus, movement of cilia, tears, stomach acid and resident microbiota limit the entry or growth of pathogens. Lysozyme breaks chemical bonds in bacterial cell walls. Barrier damage, devices and surgery can increase infection risk. Neutrophils are early phagocytes during acute inflammation, meaning they engulf harmful material. Macrophages remove tissue debris and can release cytokines, which are chemical messages. Dendritic cells bridge innate and adaptive responses by processing antigens and activating naive T cells. Natural killer (NK) cells can recognize altered or infected cells without a conventional antigen-specific T-cell receptor (TCR). Perforin and granzymes help trigger target-cell apoptosis, or programmed cell death.
 
-Inflammation mein vasodilation redness and warmth, increased permeability swelling, inflammatory mediators pain produce kar sakte hain. Selectins rolling, integrins firm adhesion and diapedesis tissue entry support karte hain. Chemotaxis chemical gradient ke direction mein movement hai. Phagocytosis mein particle engulf hota hai, phagosome lysosome ke saath fuse kar sakta hai. Oxidative burst microbial killing support karta hai. Chronic granulomatous disease mein NADPH oxidase dysfunction recurrent severe infection risk badhata hai. Toll-like receptors recurring microbial patterns recognize karte hain. Type I interferons nearby cells mein antiviral responses induce kar sakte hain.
+During inflammation, vasodilation can cause redness and warmth, increased permeability can cause swelling, and inflammatory mediators can cause pain. Selectins help leukocytes roll along vessel walls, integrins help them adhere firmly, and diapedesis allows them to enter tissues. Chemotaxis means movement along a chemical gradient. In phagocytosis, a particle is engulfed into a phagosome that can join with a lysosome. The oxidative burst helps kill microbes. Chronic granulomatous disease involves NADPH oxidase dysfunction and increases the risk of recurrent severe infection. Toll-like receptors recognize recurring microbial patterns. Type I interferons can trigger antiviral responses in nearby cells.
 
 ## Lymphoid organs and antigen presentation
 
@@ -22,7 +22,7 @@ Inflammation mein vasodilation redness and warmth, increased permeability swelli
 | Spleen | Blood antigen surveillance and aged RBC clearance |
 | MALT | Mucosal immune responses |
 
-MHC class I generally intracellular peptides CD8 T cells ko present karta hai. MHC class II professional APCs par extracellularly acquired peptides CD4 T cells ko present karta hai. Naive T-cell activation mein antigen recognition and costimulation important hain. CD28-B7 classic costimulatory interaction hai. IL-2 T-cell expansion support karta hai.
+MHC class I generally presents peptides from inside cells to CD8 T cells. MHC class II on professional antigen-presenting cells (APCs) presents peptides acquired from outside cells to CD4 T cells. Naive T-cell activation requires recognition of the antigen and important additional signals called costimulation. The CD28-B7 interaction is a classic example. IL-2 supports T-cell expansion.
 
 ```mermaid
 flowchart TD
@@ -47,15 +47,15 @@ flowchart TD
 | Treg | Regulation and tolerance |
 | CD8 | Cytotoxic killing of target cells |
 
-B cells antigen recognition ke baad plasma cells and memory cells form kar sakti hain. Clonal selection selected responsive clones expand karta hai. Primary response initially slower hota hai. Memory response re-exposure par faster ho sakta hai. Class switching antibody constant region and effector function alter karta hai. Affinity maturation antigen binding improve karne wale clones select karti hai. Humoral immunity antibodies se linked hai. Cell-mediated immunity infected cells and intracellular pathogen responses mein important hai.
+B cells can form plasma cells and memory cells after antigen recognition. Clonal selection allows responsive cell clones to multiply. The primary response is initially slower, while the memory response to re-exposure may be faster. Class switching changes the constant region of the antibody and its effector function. Affinity maturation selects clones that improve binding to the antigen. Humoral immunity involves antibodies. Cell-mediated immunity is important in responses to infected cells and pathogens that live inside cells.
 
 ## Active and passive immunity
 
-Natural active immunity infection ke baad host response se develop hoti hai. Artificial active immunity vaccination se develop ho sakti hai. Natural passive immunity maternal antibody transfer hai. Artificial passive immunity administered immunoglobulin hai. Passive protection immediate but temporary hoti hai and transferred antibodies khud recipient memory create nahi karti. Active response develop hone mein time lag sakta hai. Protection duration specific exposure and vaccine par depend karti hai.
+Natural active immunity develops through the person's immune response after infection. Artificial active immunity can develop after vaccination. Natural passive immunity occurs when maternal antibodies are transferred to a child. Artificial passive immunity comes from administered immunoglobulin. Passive protection is immediate but temporary, and transferred antibodies do not themselves create immune memory in the recipient. The active response may take time to develop. The duration of protection depends on the specific exposure and vaccine.
 
 ## Nursing priorities
 
-Severe neutropenia with fever emergency hai. Pus or strong fever absent hone se infection exclude nahi hoti. Immunosuppressed patients mein unusual infections, persistent thrush, diarrhea and recurrent severe disease specialist evaluation maangte hain. Live vaccine eligibility individual immune status se check karo. Asplenia mein encapsulated bacterial infection risk increase hota hai. Fever action plan, immunization review and timely care important hain. Older patients atypical infection presentation de sakte hain. CRP inflammation marker hai, organism-specific test nahi.
+Severe neutropenia with fever is an emergency. Absence of pus or a strong fever does not rule out infection. Unusual infections, persistent thrush, diarrhea or recurrent severe disease in immunosuppressed patients require specialist evaluation. Check eligibility for live vaccines against the individual's immune status. Asplenia, or absence of normal spleen function, increases the risk of infection with encapsulated bacteria. A fever action plan, immunization review and timely care are important. Older patients may have atypical signs of infection. CRP is a marker of inflammation rather than a test for a specific organism.
 
 ## Resources
 

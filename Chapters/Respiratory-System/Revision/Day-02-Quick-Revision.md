@@ -1,25 +1,29 @@
-# ⚡ Day 2 — Respiratory Assessment & Diagnostics Quick Revision (Hinglish)
+<a name="-day-2--respiratory-assessment--diagnostics-quick-revision-hinglish"></a>
+
+# ⚡ Day 2 — Respiratory Assessment & Diagnostics Quick Revision (Plain English)
 
 [🏠 Chapter](../README.md) · [📖 Day 2 Concepts](../Concepts/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) · [📝 36 MCQs](../MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) · [🏥 Previous Year Questions](../Previous-Year-Questions/README.md)
 
 ![IPPA flowchart](../Assets/assessment-map.svg)
 
-**🎬 YouTube quick revision:** [Respiratory IPPA](https://www.youtube.com/watch?v=PdbeHsh1OPM) / [ABG basics](https://www.youtube.com/watch?v=zDNYqK2epPs) · [ABG MCQ video](https://www.youtube.com/watch?v=G_2-0P9EfAg) · [Saare topic-wise videos](../Concepts/Day-02-Complete-Respiratory-Assessment-Diagnostics.md)
+**🎬 YouTube quick revision:** [Respiratory IPPA](https://www.youtube.com/watch?v=PdbeHsh1OPM) / [ABG basics](https://www.youtube.com/watch?v=zDNYqK2epPs) · [ABG MCQ video](https://www.youtube.com/watch?v=G_2-0P9EfAg) · [All topic-wise videos](../Concepts/Day-02-Complete-Respiratory-Assessment-Diagnostics.md)
 
-## 1. IPPA ko yaad rakho
+<a name="1-ippa-ko-yaad-rakho"></a>
 
-1. **Inspection = Dekho:** RR, rhythm, depth, chest symmetry, accessory muscles.
-2. **Palpation = Feel karo:** Chest expansion, trachea midline, tenderness, tactile fremitus.
-3. **Percussion = Tap karo:** Resonant = normal air; dull = fluid/solid; hyperresonant = extra air.
-4. **Auscultation = Suno:** Stethoscope se right/left side compare karo.
+## 1. Remember IPPA
 
-**Tactile fremitus** = Patient bolte waqt chest ki vibration **feel** hoti hai. Increased consolidation mein, decreased effusion/pneumothorax mein ho sakti hai.
+1. **Inspection = Look:** RR, rhythm, depth, chest symmetry, accessory muscles.
+2. **Palpation = Feel:** Chest expansion, tracheal midline position, tenderness, tactile fremitus.
+3. **Percussion = Tap:** Resonant = normal air, dull = fluid or solid tissue, hyperresonant = extra air.
+4. **Auscultation = Listen:** Compare the right and left sides with a stethoscope.
+
+**Tactile fremitus** is vibration felt on the chest when the patient speaks. It may be increased in consolidation and decreased in pleural effusion or pneumothorax.
 
 ## 2. Breath sounds
 
-| Sound | Easy yaad karne ka tareeka |
+| Sound | Easy memory clue |
 |---|---|
-| **Vesicular** | Peripheral lungs mein normal soft sound |
+| **Vesicular** | Normal soft sound over the peripheral lungs |
 | **Wheeze** | Musical whistle — narrow airway |
 | **Crackles** | Popping/crackling |
 | **Rhonchi** | Low snoring sound |
@@ -35,35 +39,39 @@
 | **HCO₃⁻** | **22–26 mEq/L** |
 | **PaO₂** | **80–100 mmHg** near sea level |
 
-**Pehle pH dekho**, fir PaCO₂ aur HCO₃⁻ compare karo:
+**Check pH first**, then compare PaCO₂ and HCO₃⁻:
 
 - pH **low** + CO₂ **high** → **Respiratory acidosis**
 - pH **high** + CO₂ **low** → **Respiratory alkalosis**
 - pH **low** + HCO₃⁻ **low** → **Metabolic acidosis**
 - pH **high** + HCO₃⁻ **high** → **Metabolic alkalosis**
 
-Ye uncomplicated teaching patterns hain; clinical ABG interpretation zyada detailed ho sakti hai.
+These are uncomplicated teaching patterns. Clinical ABG interpretation may be more detailed.
 
-## 4. Spirometry yaad rakho
+<a name="4-spirometry-yaad-rakho"></a>
 
-- **FEV₁:** Forceful expiration ka **first 1 second** volume.
-- **FVC:** Full forceful expiration ka total volume.
+## 4. Remember spirometry
+
+- **FEV₁:** Volume exhaled during the first second of forced expiration.
+- **FVC:** Total volume exhaled during full forced expiration.
 - **Ratio:** **FEV₁/FVC × 100**.
-- **Low ratio:** Airflow obstruction suggest karta hai.
-- **Low FVC alone:** Restriction **confirm nahi** karta; **TLC** chahiye.
-- **RV:** Simple spirometry se directly measure nahi hota.
+- **Low ratio:** Suggests airflow obstruction.
+- **Low FVC alone:** Does not confirm restriction. Total lung capacity (TLC) is needed.
+- **RV:** Cannot be directly measured with simple spirometry.
 
-## 5. Diagnostic tests ka basic meaning
+<a name="5-diagnostic-tests-ka-basic-meaning"></a>
+
+## 5. Basic meaning of diagnostic tests
 
 **Pulse oximetry** = SpO₂ estimate. **ABG** = oxygenation + acid-base. **Chest X-ray** = chest image. **Spirometry** = forced airflow/volume.
 
-**Status:** Investigations ka intro padha; advanced procedures abhi nahi.
+**Status:** Introductory investigations have been covered. Advanced procedures have not yet been studied.
 
 [📝 Day 2 practice MCQs](../MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md)
 
 
 ---
 
-**🔗 Aage navigate karo:** [🏠 Chapter](../README.md) · [📖 Day 2 Concepts](../Concepts/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) · [📝 36 MCQs](../MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) · [🏥 Previous Year Questions](../Previous-Year-Questions/README.md)
+**🔗 Continue studying:** [🏠 Chapter](../README.md) · [📖 Day 2 Concepts](../Concepts/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) · [📝 36 MCQs](../MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) · [🏥 Previous Year Questions](../Previous-Year-Questions/README.md)
 
 [Day 2 diagnostics Q37–51](../MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) · [25-question final mock](../MCQs/Day-02-Final-Mock-25.md).

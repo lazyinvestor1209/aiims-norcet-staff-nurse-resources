@@ -4,9 +4,9 @@
 
 ## 1. Diagnostic stewardship
 
-Diagnostic stewardship ka matlab right patient ke liye right test, right sample, right time aur correct interpretation hai. Laboratory report ki quality sample collection se hi start ho jaati hai. Agar sample wrong site se aaya, contaminated hai ya transport mein organism viability lose ho gayi, toh sophisticated test bhi misleading result de sakta hai.
+Diagnostic stewardship means choosing the right test for the right patient, using the right sample at the right time, and interpreting the results correctly. The quality of a laboratory report starts with specimen collection. Even a sophisticated test may give misleading results if the sample comes from the wrong site, becomes contaminated or loses viable organisms during transport.
 
-Collection se pehle order aur two approved patient identifiers verify karo. Procedure explain karo, required PPE use karo aur correct container, collection site, adequate volume aur aseptic technique confirm karo. Patient ke paas specimen label karo. Request par collection time, anatomic site aur relevant antimicrobial exposure mention karo. Lab-approved transport time aur temperature follow karo. Unlabelled ya mismatched sample mein identity guess mat karo. Irreplaceable specimens ke liye documented escalation policy follow karo.
+Before collection, verify the order and two approved patient identifiers. Explain the procedure, use required PPE, and confirm the correct container, collection site, adequate volume and aseptic technique. Label the specimen beside the patient. Include collection time, anatomical site and relevant antimicrobial exposure on the request. Follow laboratory-approved transport time and temperature. Never guess the identity of an unlabeled or mismatched specimen. For an irreplaceable specimen, follow the documented escalation policy.
 
 ```mermaid
 flowchart TD
@@ -20,21 +20,21 @@ flowchart TD
 
 ## 2. Blood cultures
 
-Blood culture bloodstream bacteria ya fungi detect karne mein help karti hai. Suspected sepsis mein cultures antibiotic se pehle collect karo if feasible without meaningful treatment delay. Fever spike ka wait zaroori nahi hai. CDC adult guidance mein generally at least two sets with appropriate volume are recommended. Typical adult set mein aerobic aur anaerobic bottle hoti hain. Common target around 10 mL per bottle hai, but product and lab instructions govern. Pediatric volume patient weight aur clinical safety par depend karta hai.
+Blood cultures help detect bacteria or fungi in the bloodstream. In suspected sepsis, collect cultures before antibiotics when feasible without a meaningful treatment delay. Waiting for a fever spike is unnecessary. CDC adult guidance generally recommends at least two sets with adequate volume. A typical adult set includes an aerobic and an anaerobic bottle. Around 10 mL per bottle is a common target, but product and laboratory instructions govern. Pediatric collection volume depends on the child's weight and clinical safety.
 
-Skin antiseptic aur bottle septum disinfection contamination prevent karne mein help karte hain. Antiseptic ko required contact aur drying time do. Prepared site ya septum unsterile hand se touch mat karo. Separate peripheral collections result interpretation support kar sakti hain. Suspected catheter infection mein paired peripheral and line samples clinician/lab protocol se collect ho sakte hain.
+Skin antisepsis and bottle septum disinfection help prevent contamination. Allow the required antiseptic contact and drying time. Do not touch the prepared site or septum with an unsterile hand. Separate peripheral collections can support interpretation. If a catheter infection is suspected, paired peripheral and catheter samples may be collected according to clinician and laboratory protocol.
 
-Underfilled bottle mein circulating organisms capture hone ka chance kam ho sakta hai. Skin commensal ek set mein grow ho toh contamination possible hai, lekin vascular device wale patient mein true infection bhi ho sakti hai. Positive flag aur Gram stain preliminary findings hain. Critical result prompt read-back aur clinical escalation maangta hai. Final identification aur susceptibility ka wait karke deterioration ignore mat karo.
+An underfilled bottle may reduce the chance of capturing organisms circulating in the blood. Growth of a common skin organism in just one culture set may reflect contamination, but it can also represent true infection in a patient with a vascular device. A positive culture flag and Gram stain are preliminary results. Critical results require prompt read-back and clinical escalation. Do not ignore a deteriorating patient while waiting for final identification and susceptibility results.
 
 ## 3. Urine specimens
 
-Clean-catch midstream urine external contamination reduce karne mein help karta hai. Patient ko appropriate hygiene aur approved sterile container use karne ki teaching do. Container ki inner surface touch nahi karni chahiye. Urine drainage bag se routine culture sample mat lo. Indwelling catheter mein clinically indicated specimen designated sampling port se aseptically collect karo according to protocol.
+Clean-catch midstream urine helps reduce contamination from the outside of the body. Teach the patient appropriate hygiene and use of an approved sterile container. Do not touch its inner surface. Do not collect a routine culture sample from the urine drainage bag. In a patient with an indwelling catheter, collect a clinically indicated specimen aseptically from the designated sampling port according to protocol.
 
-Delayed transport mein lab-approved preservative ya refrigeration requirements follow karo. Room temperature par prolonged storage organism counts distort kar sakti hai. Mixed flora contamination reflect kar sakti hai. Positive culture alone symptomatic UTI prove nahi karti. Asymptomatic bacteriuria usually treatment require nahi karti except specific clinical settings such as pregnancy or selected invasive urologic procedures. Clinician evaluates indication.
+If transport is delayed, follow laboratory-approved preservative or refrigeration requirements. Extended room temperature storage may distort organism counts. Mixed flora can suggest contamination. A positive culture alone does not prove a symptomatic urinary tract infection. Asymptomatic bacteriuria usually does not require treatment except in specific clinical settings, such as pregnancy or selected invasive urological procedures. The clinician determines whether treatment is indicated.
 
 ## 4. Respiratory specimens
 
-Sputum ka goal lower respiratory secretion collect karna hai, saliva nahi. Patient ko deep cough specimen approved container mein collect karna samjhao. Suspected pulmonary TB mein appropriate respiratory protection aur designated ventilated collection site use karo. Crowded ward mein unnecessary aerosol exposure avoid karo. Viral swab ke liye assay-specific site, swab material aur transport instructions follow karo. Har respiratory assay same swab accept nahi karta.
+The aim of sputum collection is to obtain lower respiratory secretions rather than saliva. Explain how to cough deeply into an approved specimen container. With suspected pulmonary TB, use appropriate respiratory protection and a designated ventilated collection area. Avoid unnecessary aerosol exposure in crowded wards. For viral swabs, follow test-specific instructions for collection site, swab material and transport. Respiratory tests do not all accept the same swab type.
 
 ## 5. Stool, tissue and sterile body fluids
 
@@ -47,17 +47,17 @@ Sputum ka goal lower respiratory secretion collect karna hai, saliva nahi. Patie
 | Biopsy | Separate culture portion from formalin-fixed histology portion |
 | CSF | Time-sensitive transport and immediate laboratory communication |
 
-Suspected meningitis emergency hai. Lumbar puncture safety clinician assesses, particularly altered consciousness or focal signs mein. Treatment clinically significant delay ke bina initiate hona chahiye. CSF ka temperature requirement requested test ke according vary karta hai. Har CSF sample freeze ya refrigerate karna correct nahi hai.
+Suspected meningitis is an emergency. The clinician assesses whether lumbar puncture is safe, particularly with altered consciousness or focal signs. Treatment should be initiated without a clinically significant delay. The temperature required for CSF transport depends on the requested test. It is not appropriate to freeze or refrigerate every CSF specimen.
 
 ## 6. Diagnostic methods and interpretation
 
-Gram stain morphology aur staining pattern ka rapid clue deta hai. Culture viable organisms ki growth detect karti hai. NAAT nucleic acid detect karta hai aur residual genetic material bhi detect kar sakta hai. Antigen tests microbial proteins detect kar sakte hain. Serology antibodies detect karti hai aur timing, past infection aur vaccination history interpretation affect karte hain. MIC standardized conditions mein growth inhibit karne wali tested concentration hai. MIC directly prescribed dose nahi hai. Phenotypic susceptibility results aur molecular resistance markers complementary information provide kar sakte hain.
+A Gram stain provides rapid clues about organism shape and staining pattern. Culture detects growth of living organisms. NAAT detects nucleic acid and can also detect remaining genetic material. Antigen tests can detect microbial proteins. Serology detects antibodies, and timing, past infection and vaccination history affect interpretation. The minimum inhibitory concentration (MIC) is the tested concentration that inhibits growth under standardized conditions. It is not the prescribed dose. Phenotypic susceptibility results and molecular resistance markers may provide complementary information.
 
 ## 7. Transport and quality improvement
 
-Leakproof primary container aur appropriate secondary containment use karo. Request form ko contamination se protect karo. Leaking specimen ko clean medication area mein open mat karo. Spill/exposure protocol activate karo aur laboratory ko inform karo. Ward-level blood culture contamination rate audit mein consistent denominator aur lab definition follow karo. Collection technique, volume aur critical-result communication ki feedback-based training karo.
+Use a leakproof primary container and appropriate secondary containment. Protect the request form from contamination. Do not open a leaking specimen in a clean medication area. Activate the spill or exposure protocol and inform the laboratory. When auditing ward-level blood culture contamination, follow a consistent denominator and laboratory definition. Use feedback to train staff in collection technique, specimen volume and critical-result communication.
 
-Clinical example: patient hypotensive hai aur cultures abhi collect nahi hui hain. Nurse urgent sepsis escalation aur prescribed therapy coordinate karti hai. Culture collection rapidly arrange karti hai, lekin emergency care ko final lab confirmation ke liye hold nahi karti.
+Clinical example: A patient is hypotensive and cultures have not yet been collected. The nurse coordinates urgent sepsis escalation and prescribed treatment, arranging culture collection promptly without holding emergency care for final laboratory confirmation.
 
 ## Sources and learning videos
 

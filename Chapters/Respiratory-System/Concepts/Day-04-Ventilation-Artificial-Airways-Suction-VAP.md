@@ -5,21 +5,21 @@
 **Theory presented 26 November 2026; practice unattempted.** Roman Hinglish, high-yield exam scope. Original chat device photos not reused.
 
 ## Mechanical ventilation
-Ventilator ek machine hai jo inadequate breathing ko support karti hai. Oxygen mask oxygen de sakta hai, lekin respiratory muscles exhaust hone par CO2 eliminate karne ke liye ventilation support chahiye. Invasive: ETT/tracheostomy; non-invasive: mask. Apnea, severe respiratory failure, inadequate airway protection, fatigue indications hain; ICU team decides.
+A ventilator is a machine that supports inadequate breathing. An oxygen mask may provide oxygen, but when respiratory muscles are exhausted, ventilation support may be needed to eliminate carbon dioxide. Invasive ventilation uses an ETT or tracheostomy, while noninvasive ventilation uses a mask. Apnea, severe respiratory failure, inadequate airway protection and fatigue are possible indications. The ICU team determines the appropriate support.
 
 | Mode | Easy meaning |
 |---|---|
-| CMV | Machine mandatory breaths deti hai |
-| A/C | Patient-triggered ya machine-triggered breaths ko preset support |
-| SIMV | Synchronized mandatory breaths ke beech spontaneous breaths |
-| PSV | Patient initiates, machine pressure support deti hai |
-| CPAP | Spontaneous breathing mein one continuous positive pressure |
+| CMV | The machine delivers mandatory breaths |
+| A/C | Preset support is provided for patient-triggered or machine-triggered breaths |
+| SIMV | Spontaneous breaths occur between synchronized mandatory breaths |
+| PSV | The patient initiates breaths and the machine provides pressure support |
+| CPAP | One continuous positive pressure during spontaneous breathing |
 | BiPAP | Higher inspiratory IPAP, lower expiratory EPAP |
 
-CPAP OSA aur selected cardiogenic edema mein; bilevel NIV acute COPD hypercapnic acidosis mein useful ho sakta hai. Inability to protect airway mein NIV inappropriate ho sakti hai.
+CPAP may be useful in OSA and selected patients with cardiogenic pulmonary edema. Bilevel NIV may be useful in acute COPD with hypercapnic acidosis. NIV may be inappropriate when the patient cannot protect the airway.
 ![CPAP and bilevel pressure pattern](../Assets/day-04-critical-care.svg)
 
-FiO2 inspired oxygen; TV delivered volume; RR breaths/min; PEEP end-expiratory pressure; plateau pressure no-flow pressure. PEEP balloon ko completely deflate hone se bachane jaisa hai: alveolar recruitment help. ARDS lung-protective TV about 6 mL/kg predicted body weight (4–8), plateau pressure ≤30 cm H2O. Actual settings team decides.
+FiO2 is the concentration of inspired oxygen, TV is the delivered volume, RR is breaths per minute, PEEP is end-expiratory pressure, and plateau pressure is pressure measured during no flow. PEEP is like keeping a balloon from fully deflating. It can help recruit alveoli. ARDS lung-protective tidal volume is about 6 mL/kg predicted body weight (range 4–8), with plateau pressure ≤30 cm H2O. The clinical team determines actual settings.
 
 | High-pressure alarm | Low-pressure/volume alarm |
 |---|---|
@@ -32,10 +32,10 @@ Complications: barotrauma (pressure injury), volutrauma (overstretch), VAP, hypo
 ETT mouth/nose via trachea; tracheostomy neck stoma into trachea. Indications upper airway obstruction, prolonged ventilation, selected secretion management. Outer cannula maintains airway, inner cannula removable in applicable models, obturator guides insertion and must be removed after insertion, cuff seals positive pressure, pilot balloon inflation system, flange secures tube. Cuff manometer commonly 20–30 cm H2O; excess pressure injures mucosa, low pressure may leak. Humidification because nose bypassed; assess stoma, skin, bleeding, infection; bedside same size + smaller replacement, obturator, suction, BVM per protocol. Continuous waveform capnography confirms tracheal ETT placement; radiograph checks depth. Fresh tracheostomy displacement: call emergency airway team, oxygenate as appropriate, avoid blind reinsertion. Suspected blockage: assess airway and patency, activate emergency algorithm. No independent invasive procedure without training.
 
 ## Suction
-Negative pressure removes mucus; use clinical indications (visible secretions, coarse sounds, suspected obstruction, rising resistance), not automatic schedule. Adult aur pediatric artificial airway suctioning se pehle preoxygenation karo. Open suction mein sterile technique use karo. Insertion ke dauran suction apply mat karo. Withdrawal par short suction do aur next pass se pehle recovery assess karo. Routine saline instillation generally avoid karo. Shallow suction pehle use karo, deep suction tab consider karo jab shallow suction ineffective ho. Max 15 s per pass/procedure; adult common teaching 100–150 mmHg suction magnitude; AARC adult upper limit below 200 mmHg magnitude, use lowest effective per local protocol. AARC ke according adult aur pediatric catheter ko ETT lumen ka 50% se kam occlude karna chahiye. Neonates ka limit alag hai. Device selection ke liye approved sizing chart use karo. Complications hypoxemia, mucosal injury, vagal bradycardia, bleeding and infection. Desaturation/bradycardia: stop and assess/oxygenate urgently.
+Negative pressure removes mucus. Assess clinical indications such as visible secretions, coarse breath sounds, suspected obstruction or rising resistance instead of suctioning automatically on a schedule. Preoxygenate adult and pediatric patients before artificial airway suctioning. Use sterile technique for open suction. Do not apply suction during catheter insertion. Apply short suction during withdrawal and assess recovery before the next pass. Generally avoid routine saline instillation. Use shallow suction first and consider deep suction only if shallow suction is ineffective. Maximum is 15 seconds per pass/procedure. Common adult teaching gives a suction magnitude of 100–150 mmHg. The AARC adult upper limit is below 200 mmHg in magnitude, and the lowest effective pressure according to local protocol should be used. AARC recommends that the catheter occlude less than 50% of the ETT lumen for adults and pediatric patients. The neonatal limit is different. Use an approved sizing chart when selecting the device. Complications include hypoxemia, mucosal injury, vagal bradycardia, bleeding and infection. If desaturation or bradycardia occurs, stop and promptly assess and support oxygenation.
 
 ## VAP
-Pneumonia generally ≥48 h after invasive ventilation. Head of bed 30–45° if appropriate, hand hygiene, regular oral care with toothbrushing, minimize sedation as clinically appropriate, assess daily readiness for liberation, secure cuff, change circuit only when indicated. 2022 SHEA adult VAP guidance routine chlorhexidine oral care recommend nahi karti. Toothbrushing-based oral care aur daily liberation assessment ko priority do. Circuit ko visibly soiled, malfunctioning ya manufacturer ke instruction par change karo.
+Pneumonia generally develops ≥48 hours after invasive ventilation. Raise the head of the bed 30–45° if appropriate, perform hand hygiene and regular oral care with toothbrushing, minimize sedation when clinically appropriate, assess readiness for liberation from ventilation daily, secure the cuff and change the circuit only when indicated. The 2022 SHEA adult VAP guidance does not recommend routine chlorhexidine oral care. Prioritize toothbrushing-based oral care and daily liberation assessment. Change the circuit when visibly soiled, malfunctioning or according to the manufacturer's instructions.
 
 ## Sources and videos
 - [Open RN tracheostomy and suction](https://www.ncbi.nlm.nih.gov/books/NBK596713/)
@@ -48,7 +48,7 @@ Pneumonia generally ≥48 h after invasive ventilation. Head of bed 30–45° if
 
 
 ## Bonus NORCET 11 reported theme — auto-PEEP
-COPD mein expiration slow hoti hai. Agar next breath previous breath fully exhale hone se pehle start ho, air trap hoti hai; intrinsic PEEP (auto-PEEP) rise, hypotension and high pressure possible. Expiratory flow waveform baseline par return na karna clue hai. ICU team evaluates longer expiratory time (e.g. lower respiratory rate/shorter inspiratory time as appropriate), not blindly increase RR or TV. Nurse assesses patient/circuit and escalates; no independent adjustment unless authorized. [NPrep memory-based Q15](https://storage.googleapis.com/nprep-f64b1.firebasestorage.app/nprep_assets/norcet11/NORCET-11-NPrep-GOLD-proof.pdf).
+In COPD, expiration is slow. If the next breath starts before the previous breath has been fully exhaled, air becomes trapped. Intrinsic PEEP (auto-PEEP) may increase, and hypotension or high airway pressure can occur. An expiratory flow waveform that does not return to baseline is a clue. The ICU team assesses whether longer expiratory time is needed (for example, a lower respiratory rate or shorter inspiratory time when appropriate), rather than blindly increasing respiratory rate or tidal volume. The nurse assesses the patient and circuit and escalates without independently adjusting settings unless authorized. [NPrep memory-based Q15](https://storage.googleapis.com/nprep-f64b1.firebasestorage.app/nprep_assets/norcet11/NORCET-11-NPrep-GOLD-proof.pdf).
 ## Completion practice
 
 [Matching MCQs](../MCQs/Day-04-Ventilation-Artificial-Airways-Suction-VAP.md) · [Day 4 quick revision](../Revision/Day-04-Quick-Revision.md) · [Grand mock](../MCQs/Respiratory-System-Grand-Mock-50.md) · [Reported Previous Year Questions](../Previous-Year-Questions/Day-04-Reported-Exam-Leads.md). New practice unattempted.
@@ -56,19 +56,29 @@ COPD mein expiration slow hoti hai. Agar next breath previous breath fully exhal
 
 ## 📚 High-yield clinical safety clarification — corrective audit
 
-### 1. Ventilator alarm par patient first
-High peak pressure ka matlab hamesha secretion nahi hota. Pehle patient ki chest movement, consciousness, SpO2, pulse aur BP dekho. Tube bite, kink, secretion, bronchospasm aur lung compliance mein change possible causes hain. Sudden hypotension aur unilateral absent sounds ke saath tension pneumothorax suspect karo aur urgent help bulao. Low pressure ke saath gas leak ho toh circuit, cuff aur tube position assess karo. Agar ventilation ineffective hai toh trained team emergency ventilation provide kare. Alarm ko bas silence karna ya blindly settings change karna safe nahi hai. [MSD ventilation](https://www.msdmanuals.com/professional/critical-care-medicine/respiratory-failure-and-mechanical-ventilation/overview-of-mechanical-ventilation?ruleredirectid=742) · [AARC patient-ventilator assessment 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11298231/).
+<a name="1-ventilator-alarm-par-patient-first"></a>
 
-### 2. SBT aur extubation ka difference
-SBT mein check karte hain ki patient minimal ya reduced assistance par breathe kar sakta hai ya nahi. AARC 2024 ke according trial pressure support ke saath ya bina bhi ho sakta hai. Rapid shallow breathing index (RSBI) mandatory prerequisite nahi hai. SBT pass karna tube remove karne ki automatic permission nahi hai. Cough, secretion handling, consciousness, airway protection aur clinical stability ka separate assessment chahiye. [AARC SBT 2024](https://pubmed.ncbi.nlm.nih.gov/38443142/).
+### 1. Ventilator alarm: assess the patient first
+High peak pressure does not always mean retained secretions. First assess the patient's chest movement, consciousness, SpO2, pulse and blood pressure. Tube biting, kinking, secretions, bronchospasm and changes in lung compliance are possible causes. Suspect tension pneumothorax when sudden hypotension occurs with unilateral absent breath sounds and obtain urgent help. With low pressure and a gas leak, assess the circuit, cuff and tube position. If ventilation is ineffective, a trained team provides emergency ventilation. Simply silencing the alarm or blindly changing settings is unsafe. [MSD ventilation](https://www.msdmanuals.com/professional/critical-care-medicine/respiratory-failure-and-mechanical-ventilation/overview-of-mechanical-ventilation?ruleredirectid=742) · [AARC patient-ventilator assessment 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11298231/).
 
-### 3. Tube placement aur fresh tracheostomy
-Sustained waveform capnography tracheal ventilation confirm karne mein help karti hai, lekin tube tip ki depth confirm nahi karti. Bilateral chest assessment, tube depth marking aur appropriate imaging bhi chahiye. Agar left breath sounds suddenly kam ho jaayen toh right mainstem migration bhi possible hai. Fresh stoma mein blind reinsertion false passage bana sakti hai. Airway emergency team ko call karo aur oxygenation ko priority do. Total laryngectomy mein mouth aur nose lungs se connected nahi hote, isliye airway anatomy verify karna zaroori hai. [Open RN airway care](https://www.ncbi.nlm.nih.gov/books/NBK596713/) · [National Tracheostomy Safety Project](https://tracheostomy.org.uk/healthcare-staff/emergency-care/ventilation-via-the-face) · [AHA 2025 adult ALS](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support).
+<a name="2-sbt-aur-extubation-ka-difference"></a>
 
-### 4. Suction aur VAP care bundle
-Suction se secretion remove hoti hai lekin oxygenation compromise ho sakti hai. Isliye need assess karo, preoxygenation aur short pass follow karo, aur desaturation ya bradycardia par stop karo. Circuit condensate ko patient ki taraf mat drain karo. Head elevation jab appropriate ho, toothbrushing, hand hygiene aur daily readiness review ek saath important hain. [AARC suction 2022](https://pubmed.ncbi.nlm.nih.gov/35078900/) · [SHEA VAP 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC10903147/).
+### 2. Difference between SBT and extubation
+A spontaneous breathing trial (SBT) assesses whether the patient can breathe with minimal or reduced assistance. Under AARC 2024 guidance, the trial may be performed with or without pressure support. A rapid shallow breathing index (RSBI) is not a mandatory prerequisite. Passing an SBT does not automatically authorize tube removal. Cough, secretion handling, consciousness, airway protection and clinical stability require separate assessment. [AARC SBT 2024](https://pubmed.ncbi.nlm.nih.gov/38443142/).
 
-### ▶️ Teaching aur question practice
+<a name="3-tube-placement-aur-fresh-tracheostomy"></a>
+
+### 3. Tube placement and fresh tracheostomy
+Sustained waveform capnography helps confirm ventilation through the trachea, but does not confirm the depth of the tube tip. Bilateral chest assessment, checking the tube depth marking and appropriate imaging are also needed. If left-sided breath sounds suddenly decrease, right mainstem tube migration is possible. Blind reinsertion into a fresh tracheostomy stoma can create a false passage. Call the airway emergency team and prioritize oxygenation. After a total laryngectomy, the mouth and nose are no longer connected to the lungs, so verifying the airway anatomy is essential. [Open RN airway care](https://www.ncbi.nlm.nih.gov/books/NBK596713/) · [National Tracheostomy Safety Project](https://tracheostomy.org.uk/healthcare-staff/emergency-care/ventilation-via-the-face) · [AHA 2025 adult ALS](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support).
+
+<a name="4-suction-aur-vap-care-bundle"></a>
+
+### 4. Suction and VAP care bundle
+Suction removes secretions but can compromise oxygenation. Assess whether suction is needed, follow preoxygenation and short-pass guidance, and stop if desaturation or bradycardia occurs. Do not drain circuit condensation toward the patient. Head elevation when appropriate, toothbrushing, hand hygiene and daily assessment of readiness for liberation from ventilation are important together. [AARC suction 2022](https://pubmed.ncbi.nlm.nih.gov/35078900/) · [SHEA VAP 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC10903147/).
+
+<a name="-teaching-aur-question-practice"></a>
+
+### ▶️ Teaching and question practice
 
 | Topic | Teaching source | MCQ practice status |
 |---|---|---|

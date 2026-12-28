@@ -2,9 +2,11 @@
 
 **Priority High. Study-ready, not studied.** [40 original MCQs](../MCQs/16-Bloodborne-and-Hepatitis-Viruses-HIV-40-MCQs.md)
 
-## Hepatitis ko basic level se samjho
+<a name="hepatitis-ko-basic-level-se-samjho"></a>
 
-Hepatitis liver inflammation hai. Liver bilirubin process karta hai, clotting proteins banata hai aur metabolism mein role rakhta hai. Inflammation se fatigue, nausea, dark urine aur jaundice ho sakte hain. Har infected person symptomatic nahi hota. Acute liver failure mein altered consciousness and coagulopathy urgent warning signs hain. Nurse mental status, hydration, intake/output, bleeding and ordered laboratory trends monitor karti hai. Viral hepatitis mein cause identify karna essential hai because transmission and treatment differ karte hain.
+## Hepatitis basics
+
+Hepatitis is inflammation of the liver. The liver processes bilirubin, produces clotting proteins and plays an important role in metabolism. Inflammation can cause fatigue, nausea, dark urine and jaundice. Not every infected person has symptoms. In acute liver failure, altered consciousness and impaired blood clotting are urgent warning signs. The nurse monitors mental status, hydration, intake and output, bleeding, and ordered laboratory trends. Identifying the cause of viral hepatitis is important because transmission and treatment differ between viruses.
 
 | Virus | Main route | Genome and key clue |
 |---|---|---|
@@ -24,19 +26,19 @@ Hepatitis liver inflammation hai. Liver bilirubin process karta hai, clotting pr
 | Positive | Positive | Negative | Current infection, assess IgM and duration |
 | Negative | Positive | Negative | Isolated core antibody, further context needed |
 
-HBsAg current infection marker ho sakta hai. Anti-HBs immunity marker hai. Total anti-HBc natural exposure indicate karta hai because vaccine surface antigen contain karti hai. IgM anti-HBc acute infection mein useful hai, especially window period. Chronic HBV mein HBsAg six months or longer persist kar sakta hai. HBeAg replication association hai but negative result active replication exclude nahi karta. HBV DNA directly viral replication assess karne mein useful hai. ALT, fibrosis and other clinical factors treatment decisions guide karte hain.
+HBsAg can indicate current hepatitis B infection. Anti-HBs indicates immunity. Total anti-HBc indicates natural exposure because the vaccine contains surface antigen but not core antigen. IgM anti-HBc helps identify acute infection, especially during the window period. In chronic hepatitis B, HBsAg may persist for six months or longer. HBeAg is associated with replication, but a negative result does not rule out active replication. HBV DNA directly helps assess viral replication. ALT, fibrosis and other clinical factors guide treatment decisions.
 
-**Case:** Patient vaccinated hai, HBsAg negative, total anti-HBc negative aur anti-HBs positive hai. Is pattern mein natural infection evidence nahi, vaccine immunity likely hai. Agar core antibody bhi positive hoti toh resolved natural infection consider karte. Immunosuppression before therapy prior HBV exposure assess karna useful hai because reactivation possible hai.
+**Case:** A patient has been vaccinated. HBsAg and total anti-HBc are negative, but anti-HBs is positive. This pattern shows no evidence of natural infection and is consistent with vaccine-induced immunity. If core antibody were also positive, previously resolved natural infection would be considered. Assessing prior HBV exposure before immunosuppressive therapy is useful because reactivation is possible.
 
 ## HBV and HCV management
 
-WHO HBV birth dose preferably 24 hours ke andar recommend karta hai. HBsAg-positive mother ke newborn ko timely prophylaxis and indicated HBIG local policy ke according arrange karo. Infant infection chronicity risk high hoti hai. Chronic HBV antiviral treatment eligibility guideline-directed hai. Cirrhosis and liver cancer surveillance clinician assess karta hai.
+WHO recommends that the hepatitis B birth dose be given preferably within 24 hours. Arrange timely prophylaxis and indicated hepatitis B immunoglobulin (HBIG) for a newborn whose mother is HBsAg-positive, according to local policy. Infection acquired in infancy has a high risk of becoming chronic. Eligibility for antiviral treatment of chronic hepatitis B is determined by the relevant guidelines. The clinician assesses the need for cirrhosis and liver cancer surveillance.
 
-HCV antibody exposure marker hai. Reactive antibody ke baad RNA current infection determine karne ke liye needed hai. Recent exposure mein antibody negative ho sakti hai. Modern DAA treatment cure achieve kar sakta hai, but reinfection possible hai. Routine available HCV vaccine nahi hai. Standard precautions and safe injection practices essential hain.
+HCV antibody indicates exposure. After a reactive antibody result, RNA testing is needed to determine whether current infection is present. The antibody may still be negative after a recent exposure. Modern direct-acting antiviral (DAA) treatment can achieve a cure, but reinfection is possible. No routine HCV vaccine is available. Standard precautions and safe injection practices are essential.
 
 ## HIV mechanism
 
-HIV CD4 helper T cells aur other susceptible cells infect kar sakta hai. gp120 CD4/coreceptor bind karta hai aur gp41 membrane fusion support karta hai. Reverse transcriptase RNA se DNA banata hai. Integrase host genome mein viral DNA insert karta hai. Protease viral proteins maturation ke liye process karta hai.
+HIV can infect CD4 helper T cells and other susceptible cells. gp120 binds to CD4 and a coreceptor, while gp41 helps the viral membrane fuse with the host cell membrane. Reverse transcriptase makes DNA from RNA. Integrase inserts viral DNA into the host genome. Protease processes viral proteins so that the new virus can mature.
 
 ```mermaid
 flowchart LR
@@ -49,9 +51,9 @@ flowchart LR
 
 ## HIV testing and nursing care
 
-Fourth-generation assay p24 antigen and antibodies detect karti hai. Reactive screen confirmatory algorithm se resolve karo. Negative test immediately after exposure rule-out nahi hai. PEP evaluation time-sensitive hai and national protocol follow karti hai. CD4 immune status assess karta hai. Viral load ART response assess karta hai. ART viral replication suppress karti hai but routine cure nahi hai. Sustained undetectable viral load sexual transmission prevent karta hai (U=U), other routes ke liye same guarantee assume mat karo.
+A fourth-generation HIV assay detects p24 antigen and antibodies. Follow the confirmatory testing algorithm after a reactive screening result. A negative test immediately after exposure does not rule out infection. Post-exposure prophylaxis (PEP) assessment is time-sensitive and follows national protocol. CD4 count helps assess immune status. Viral load helps assess response to antiretroviral therapy (ART). ART suppresses viral replication but does not routinely cure HIV. A sustained undetectable viral load prevents sexual transmission (U=U). Do not assume the same guarantee applies to other transmission routes.
 
-Advanced immunosuppression mein opportunistic infections possible hain. Pneumocystis pneumonia dyspnea, dry cough and hypoxemia de sakti hai. Severe headache may indicate CNS infection and needs urgent evaluation. Nurse adherence barriers, adverse effects, interactions, nutrition, mental health and stigma-free care address karti hai. Pregnancy mein maternal ART, infant prophylaxis and feeding guidance national protocol-based hain. HBV coinfection mein HBV-active ART changes carefully plan hote hain because withdrawal flare cause kar sakta hai.
+Opportunistic infections can occur with advanced immunosuppression. Pneumocystis pneumonia may cause shortness of breath, dry cough and low blood oxygen. Severe headache may indicate infection of the central nervous system and requires urgent evaluation. The nurse addresses barriers to treatment adherence, adverse effects, interactions, nutrition, mental health and stigma-free care. During pregnancy, maternal ART, infant prophylaxis and feeding guidance follow national protocol. In HBV coinfection, changes to ART that is active against HBV must be planned carefully because withdrawing treatment can cause a flare.
 
 ## References and video
 

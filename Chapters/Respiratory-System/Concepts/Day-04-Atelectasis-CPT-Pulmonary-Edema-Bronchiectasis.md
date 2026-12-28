@@ -10,82 +10,90 @@
 
 ## Atelectasis
 
-### 🟠 Kya hota hai aur kyun?
+<a name="-kya-hota-hai-aur-kyun"></a>
 
-Atelectasis ka matlab hai ki lung ke kuch alveoli collapse ho jaate hain ya unmein normal air nahi pahunchti. Alveoli chhoti air sacs hain jahan gas exchange hota hai. Jab unmein air kam hoti hai, toh lung ke affected part ka volume kam ho sakta hai aur oxygenation disturb ho sakti hai.
+### 🟠 What happens and why?
 
-Surgery ke baad incision pain se patient deep breath lene aur cough karne se bach sakta hai. Immobility, mucus plug, airway obstruction aur external compression bhi lung expansion ko kam kar sakte hain. Nurse respiratory rate, breath sounds, SpO2, effort aur pain assess kare. Large volume loss mein trachea affected side ki taraf shift ho sakti hai, lekin har patient mein ye sign nahi milta. Chest X-ray par opacity ke saath volume loss important clue hai.
+Atelectasis means that some alveoli in the lung collapse or do not receive normal amounts of air. Alveoli are tiny air sacs where gas exchange occurs. When they contain less air, the affected part of the lung may lose volume and oxygenation may be impaired.
 
-**Clinical example:** Abdominal surgery ke baad patient pain ki wajah se shallow breaths le raha hai. Prescribed analgesia, incision ko support karke cough, early mobilization as tolerated aur deep-breathing care bundle mein help karte hain. New severe hypoxemia ya sudden chest pain mein atelectasis assume karne ke bajay urgent assessment karo.
+After surgery, pain at the incision may make the patient avoid deep breathing and coughing. Immobility, mucus plugs, airway obstruction and external compression can also reduce lung expansion. The nurse should assess respiratory rate, breath sounds, SpO2, respiratory effort and pain. With substantial volume loss, the trachea may shift toward the affected side, but this finding is not present in every patient. An opacity together with volume loss on a chest X-ray is an important clue.
+
+**Clinical example:** A patient takes shallow breaths after abdominal surgery because of pain. Prescribed pain relief, supporting the incision when coughing, early mobilization as tolerated, and deep-breathing exercises can help as part of the care bundle. New severe hypoxemia or sudden chest pain requires urgent assessment rather than an assumption that atelectasis is the cause.
 
 ### Incentive spirometry
 
-Incentive spirometer patient ko slow sustained INHALATION karne ke liye visual feedback deta hai. Comfortable upright position mein patient normally exhale karta hai, mouthpiece seal karta hai aur slowly deep breath leta hai. Device instructions ke according 3–5 seconds breath hold as tolerated karke relax karta hai. Dizziness ya distress ho toh rest aur reassessment chahiye. Frequency prescribed postoperative plan ke according hoti hai. Nurse demonstration ke baad return demonstration le.
+An incentive spirometer provides visual feedback while the patient takes a slow, sustained INHALATION. In a comfortable upright position, the patient breathes out normally, seals the lips around the mouthpiece and takes a slow, deep breath. Follow the device instructions, holding the breath for 3–5 seconds as tolerated before relaxing. Dizziness or distress requires rest and reassessment. Use the frequency specified in the prescribed postoperative plan. After demonstration, ask the patient to demonstrate the technique back to you.
 
-**Exam distinction:** Incentive spirometer aur diagnostic spirometry alag hain. Diagnostic spirometry forced expiration se FEV1 aur FVC measure kar sakti hai. Ordinary incentive spirometer ye diagnostic values measure nahi karta. Incentive spirometry alone postoperative complications prevent karne ki guarantee nahi deta.
+**Exam distinction:** Incentive spirometry and diagnostic spirometry are different. Diagnostic spirometry can measure FEV1 and FVC during forced expiration. An ordinary incentive spirometer does not measure these diagnostic values. Incentive spirometry alone does not guarantee prevention of postoperative complications.
 
 [MedlinePlus technique](https://medlineplus.gov/ency/patientinstructions/000451.htm) · [Postoperative pulmonary care](https://www.ncbi.nlm.nih.gov/sites/books/NBK572114/) · [Practice Q1–4](../MCQs/Day-04-Atelectasis-CPT-Pulmonary-Edema-Bronchiectasis.md).
 
-**🟣 [JSSC Grade A Nurse, 16 July 2022 — related device question](https://testbook.com/question-answer/which-of-the-following-chest-physiotherapy-devices--62d97503b03e936ff40fcaff):** Third-party report incentive spirometry aur FEV1/FVC ko confuse karta hai. Clinical distinction above follow karo. Official key unverified. [Source-traced corrective practice](../Previous-Year-Questions/Day-04-Reported-Exam-Leads.md).
+**🟣 [JSSC Grade A Nurse, 16 July 2022 — related device question](https://testbook.com/question-answer/which-of-the-following-chest-physiotherapy-devices--62d97503b03e936ff40fcaff):** The third-party report confuses incentive spirometry with FEV1/FVC measurement. Follow the clinical distinction described above. Official key unverified. [Source-traced corrective practice](../Previous-Year-Questions/Day-04-Reported-Exam-Leads.md).
 
 ## Chest physiotherapy
 
-### 🟠 Secretion clearance ka mechanism
+<a name="-secretion-clearance-ka-mechanism"></a>
 
-CPT ka full form chest physiotherapy hai. Jab mucus airways mein retain hota hai, toh patient ke liye effective cough se usko bahar nikalna difficult ho sakta hai. Selected airway-clearance techniques mucus ko larger airways ki taraf move karne mein help karti hain.
+### 🟠 How secretion clearance works
 
-| Technique | Kya hota hai? | Nursing safety |
+CPT stands for chest physiotherapy. When mucus remains in the airways, the patient may struggle to clear it with an effective cough. Selected airway-clearance techniques help move mucus toward larger airways.
+
+| Technique | What happens? | Nursing safety |
 |---|---|---|
-| Percussion | Cupped hands se appropriate rhythmic tapping mucus mobilize kar sakti hai | Trained technique use karo. Painful/injured areas aur contraindications assess karo |
-| Vibration | Expiration ke dauran trained person chest wall movement support karta hai | Patient comfort aur clinical condition assess karo |
-| Postural drainage | Selected position mein gravity secretions ko move karne mein help kar sakti hai | Affected lung segment aur tolerance ke hisaab se position choose hoti hai |
-| Active cycle of breathing | Breathing control, chest expansion aur huffing ka individualized sequence | Respiratory physiotherapist patient ko technique sikhata hai |
+| Percussion | Appropriate rhythmic tapping with cupped hands may mobilize mucus | Use trained technique and assess painful or injured areas and contraindications |
+| Vibration | A trained person supports chest wall movement during expiration | Assess patient comfort and clinical condition |
+| Postural drainage | Gravity may help move secretions in selected positions | Select the position according to the affected lung segment and patient tolerance |
+| Active cycle of breathing | Individualized sequence of breathing control, chest expansion and huffing | A respiratory physiotherapist teaches the patient the technique |
 
-Bronchiectasis aur cystic fibrosis mein airway clearance useful ho sakti hai. Har uncomplicated pneumonia ya COPD patient ko routine percussion ki need nahi hoti. Large meal ke immediately baad head-down drainage se reflux aur aspiration risk badh sakta hai. Significant hemoptysis, untreated pneumothorax, unstable circulation, raised intracranial pressure aur recent injury mein specific methods or positions contraindicated ho sakte hain. Patient ko forcefully head-down mat karo.
+Airway clearance may be useful in bronchiectasis and cystic fibrosis. Not every patient with uncomplicated pneumonia or COPD needs routine percussion. Head-down drainage immediately after a large meal may increase reflux and aspiration risk. Certain methods or positions may be contraindicated with significant hemoptysis, untreated pneumothorax, unstable circulation, raised intracranial pressure or recent injury. Do not force the patient into a head-down position.
 
-**Example:** Reflux wale patient ko drainage position mein gastric contents throat tak aate hain. Respiratory physiotherapist se modified drainage without head-down tilt ya sitting technique review karwao. New blood in sputum ya worsening oxygenation mein exercise continue karne ke bajay clinical assessment karo.
+**Example:** A patient with reflux experiences gastric contents rising into the throat during postural drainage. Ask the respiratory physiotherapist to review modified drainage without a head-down tilt or a sitting technique. If new blood appears in sputum or oxygenation worsens, assess the patient rather than continuing the exercise.
 
-**🟣 [JIPMER Staff Nurse, 4 June 2013 — related reported concept](https://testbook.com/question-answer/to-do-percussion-and-postural-drainage-of-lungs-in--6221df731082657f8ea987d8):** Source selects prone positioning. Actual position har patient mein prone nahi hoti. Affected bronchopulmonary segment, contraindications aur tolerance matter karte hain. Official key unverified.
+**🟣 [JIPMER Staff Nurse, 4 June 2013 — related reported concept](https://testbook.com/question-answer/to-do-percussion-and-postural-drainage-of-lungs-in--6221df731082657f8ea987d8):** The source selects prone positioning. Patients do not all require a prone position. The affected bronchopulmonary segment, contraindications and patient tolerance matter. Official key unverified.
 
 [BTS bronchiectasis guideline](https://thorax.bmj.com/content/74/Suppl_1/1) · [Practice Q5–7](../MCQs/Day-04-Atelectasis-CPT-Pulmonary-Edema-Bronchiectasis.md).
 
 ## Pulmonary edema
 
-### 🔴 Fluid lungs mein kaise aata hai?
+<a name="-fluid-lungs-mein-kaise-aata-hai"></a>
 
-Pulmonary edema ka matlab hai ki fluid lung ke interstitium aur alveoli mein accumulate ho jaata hai. Interstitium lung cells aur small vessels ke beech ka tissue space hai. Fluid oxygen transfer ko difficult bana sakta hai.
+### 🔴 How fluid enters the lungs
+
+Pulmonary edema means fluid accumulates in the lung interstitium and alveoli. The interstitium is the tissue space between lung cells and small blood vessels. Fluid in these areas can make oxygen transfer more difficult.
 
 | Cardiogenic pulmonary edema | Non-cardiogenic permeability edema |
 |---|---|
-| Left ventricular failure mein upstream pulmonary venous aur capillary hydrostatic pressure rise ho sakta hai | ARDS jaise disorders mein alveolar-capillary barrier injured ho sakta hai |
-| Increased pressure fluid ko vessels ke bahar push karta hai | Barrier leak hone se fluid tissue aur alveoli mein aa sakta hai |
-| Cause-directed cardiac treatment aur indicated diuresis important hain | Underlying injury treatment aur appropriate lung-protective respiratory support important hain |
+| Left ventricular failure may raise pressure in the upstream pulmonary veins and capillaries | Conditions such as ARDS may injure the alveolar-capillary barrier |
+| Increased pressure pushes fluid out of blood vessels | A damaged barrier may leak fluid into the tissue and alveoli |
+| Cause-directed cardiac treatment and indicated diuresis are important | Treating the underlying injury and providing appropriate lung-protective respiratory support are important |
 
-Severe dyspnea, orthopnea (lying flat mein breathlessness), bilateral crackles, sweating aur kabhi pink frothy sputum mil sakta hai. Pink froth classic clue hai, compulsory finding nahi. Crackles edema-specific diagnosis nahi hain.
+Severe breathlessness, orthopnea (breathlessness when lying flat), bilateral crackles, sweating and sometimes pink frothy sputum may occur. Pink froth is a classic clue but is not always present. Crackles alone are not a diagnosis of pulmonary edema.
 
-**Nursing priority:** New severe respiratory distress mein ABC assess karo, urgent help lo aur upright position as tolerated do. Oxygen jab indicated ho tab prescribed target ke according do. Clinical team BP, perfusion aur cause ke hisaab se NIV, diuretic ya vasodilator decide karti hai. Hypotension mein treatment ko blindly apply nahi karna.
+**Nursing priority:** In new severe respiratory distress, assess airway, breathing and circulation, obtain urgent help and provide an upright position as tolerated. Give oxygen when indicated according to the prescribed target. The clinical team decides whether NIV, a diuretic or a vasodilator is appropriate according to blood pressure, perfusion and the cause. Do not apply these treatments automatically in a patient with hypotension.
 
-**Clinical example:** Prescribed IV diuretic ke baad nurse urine output aur blood pressure monitor karti hai. Weight trend, fluid balance, renal function, electrolytes aur breathing response bhi important hain. Sudden low BP, worsening confusion ya poor urine response report karo.
+**Clinical example:** After prescribed IV diuretic treatment, the nurse monitors urine output and blood pressure. Weight trend, fluid balance, kidney function, electrolytes and respiratory response are also important. Report sudden low blood pressure, worsening confusion or a poor urine response.
 
-**🟣 [RRB Nursing Superintendent, 29 April 2025 Shift I — related reported concept](https://testbook.com/question-answer/a-client-with-a-myocardial-infarction-develops-rap--681c8d678b9dc497585feb02):** Retrieved report tests crackles in a patient with pink frothy sputum after MI. Official paper/key independently verified nahi hai.
+**🟣 [RRB Nursing Superintendent, 29 April 2025 Shift I — related reported concept](https://testbook.com/question-answer/a-client-with-a-myocardial-infarction-develops-rap--681c8d678b9dc497585feb02):** The retrieved report tests crackles in a patient with pink frothy sputum after MI. The official paper and answer key have not been independently verified.
 
 [Merck pulmonary edema](https://www.merckmanuals.com/professional/cardiovascular-disorders/heart-failure/pulmonary-edema) · [NICE acute heart failure](https://www.nice.org.uk/guidance/cg187/chapter/recommendations) · [Practice Q8–10](../MCQs/Day-04-Atelectasis-CPT-Pulmonary-Edema-Bronchiectasis.md).
 
 ## Bronchiectasis
 
-### 🟠 Definition, causes aur vicious cycle
+<a name="-definition-causes-aur-vicious-cycle"></a>
 
-Bronchiectasis mein bronchi permanently abnormally widen ho jaati hain. Damaged wide pipe mein mucus collect hone jaisa samjho. Jab airway wall damaged hoti hai, normal mucus clearance weak ho sakti hai. Retained mucus se infection aur inflammation badh sakte hain. Inflammation further airway damage kar sakti hai. Is cycle ko todne ke liye secretion clearance aur underlying cause dono manage karne hote hain.
+### 🟠 Definition, causes and vicious cycle
 
-Past severe infections including TB, cystic fibrosis, immune deficiency aur other airway disorders possible causes hain. Patient ko chronic productive cough, purulent sputum, recurrent infections, dyspnea, crackles aur kabhi hemoptysis ya clubbing ho sakti hai. Thin-section chest CT clinical context mein diagnosis confirm karne mein help karti hai. Signet ring sign mein bronchus accompanying pulmonary artery se wider dikh sakta hai. Imaging clue ko history aur symptoms ke saath interpret karo.
+In bronchiectasis, the bronchi become permanently and abnormally widened. Imagine mucus collecting inside a damaged, wide pipe. When the airway wall is damaged, normal mucus clearance may become less effective. Retained mucus can increase infection and inflammation, and inflammation can further damage the airway. Breaking this cycle requires both secretion clearance and management of the underlying cause.
 
-**Chronic bronchitis vs bronchiectasis:** Chronic bronchitis clinical productive-cough syndrome hai. Bronchiectasis structural bronchial dilation hai. Dono mein sputum ho sakta hai, lekin dono definitions interchangeable nahi hain.
+Possible causes include previous severe infections such as TB, cystic fibrosis, immune deficiency and other airway disorders. Patients may have a chronic productive cough, purulent sputum, recurrent infections, breathlessness, crackles and sometimes hemoptysis or clubbing. Thin-section chest CT helps confirm the diagnosis in the appropriate clinical context. In the signet ring sign, a bronchus may appear wider than its accompanying pulmonary artery. Interpret the imaging clue together with the patient's history and symptoms.
+
+**Chronic bronchitis vs bronchiectasis:** Chronic bronchitis is a clinical syndrome of productive cough, whereas bronchiectasis is a structural dilation of the bronchi. Both may involve sputum production, but their definitions are not interchangeable.
 
 ### ERS 2025 guideline — nursing care
 
-ERS 2025 guideline most adult patients ke liye individualized airway-clearance teaching support karti hai. Exercise capacity impaired ho toh pulmonary rehabilitation useful hai. Sputum sample exacerbation ke time ideally antibiotics se pehle collect karo jab feasible ho, lekin emergency treatment delay mat karo. Antibiotics clinician prior cultures, resistance aur severity ke hisaab se select karta hai. Hydration patient ki fluid restrictions ke according aur vaccination local eligibility ke according discuss karo. Bronchiectasis alone mein routine inhaled corticosteroids recommended nahi hain. Coexisting asthma ya another established indication alag context hai.
+The ERS 2025 guideline supports individualized airway-clearance teaching for most adults with bronchiectasis. Pulmonary rehabilitation is useful when exercise capacity is impaired. During an exacerbation, ideally collect a sputum specimen before antibiotics when feasible, but do not delay emergency treatment. The clinician selects antibiotics based on previous cultures, resistance and illness severity. Discuss hydration according to the patient's fluid restrictions and vaccination according to local eligibility. Routine inhaled corticosteroids are not recommended for bronchiectasis alone. Coexisting asthma or another established indication is a separate clinical context.
 
-**Red flags:** New or increasing hemoptysis, significant dyspnea, hypoxemia, fever with deterioration aur confusion prompt assessment maangte hain. Significant bleeding ya unstable patient mein forceful airway-clearance exercises continue mat karo. Rapid response aur individualized escalation follow karo.
+**Red flags:** New or increasing hemoptysis, significant breathlessness, hypoxemia, fever with worsening illness and confusion require prompt assessment. Do not continue forceful airway-clearance exercises in a patient with significant bleeding or instability. Follow the rapid response and individualized escalation plan.
 
 [ERS 2025 guideline](https://doi.org/10.1183/13993003.01126-2025) · [European Lung Foundation clinical summary](https://europeanlung.org/en/information-hub/guidelines/managing-bronchiectasis-in-adults-2025/) · [Practice Q11–12](../MCQs/Day-04-Atelectasis-CPT-Pulmonary-Edema-Bronchiectasis.md).
 

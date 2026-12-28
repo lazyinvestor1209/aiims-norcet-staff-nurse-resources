@@ -29,11 +29,13 @@ Coughing blood from respiratory tract, often bright red/frothy; hematemesis is v
 
 ## 📚 Detailed nursing concepts — corrective extension
 
-### 1. Lung abscess, empyema aur pleurisy ko kaise distinguish karein?
+<a name="1-lung-abscess-empyema-aur-pleurisy-ko-kaise-distinguish-karein"></a>
 
-Lung abscess ko lung tissue ke andar infection se bani pus-filled cavity samjho. Aspiration, especially jab swallowing ya consciousness impaired ho, ek important risk factor hai. Poor oral health aur obstructed bronchus bhi risk badha sakte hain. Infection tissue ko destroy karta hai. Jab cavity airway se communicate kare toh air-fluid level dikh sakta hai. Patient mein fever, cough, foul sputum, weakness aur kabhi hemoptysis ho sakti hai. Ye sab findings suspicion badhati hain lekin akeli X-ray finding diagnosis confirm nahi karti. CT se location aur cavity ko evaluate karte hain. India mein TB aur malignancy ko bhi differential mein rakhna important hai.
+### 1. Distinguishing lung abscess, empyema and pleurisy
 
-Empyema mein infection lung tissue ke andar nahi balki pleural space mein hota hai. Pleural space ko lung aur chest wall ke beech ki patli potential space samjho. Jab pus collect ho jaata hai toh lung expansion affect ho sakta hai. Antibiotics ke saath established infected fluid ka drainage important hai. Clinician ultrasound-guided sampling aur drain ki zarurat decide karta hai. BTS guidance mein agar non-purulent fluid ka pH 7.2 ya usse kam hai, toh appropriate accessible fluid aur clinical context mein drainage consider karna important hai. Frank pus milne par pH ka wait nahi karte. Complex loculated collections mein further specialist treatment ki zarurat ho sakti hai.
+A lung abscess is a pus-filled cavity in lung tissue caused by infection. Aspiration, particularly when swallowing or consciousness is impaired, is an important risk factor. Poor oral health and obstruction of a bronchus can also increase risk. Infection destroys tissue. When the cavity communicates with an airway, an air-fluid level may appear. Patients may have fever, cough, foul-smelling sputum, weakness and sometimes hemoptysis. These findings raise suspicion, but an X-ray finding alone does not confirm the diagnosis. CT helps evaluate the location and cavity. In India, TB and malignancy are also important differential diagnoses.
+
+In empyema, infection occurs in the pleural space rather than inside the lung tissue. The pleural space is a narrow potential space between the lung and chest wall. Accumulated pus may impair lung expansion. Drainage of established infected fluid is important along with antibiotics. The clinician decides whether ultrasound-guided sampling and a drain are needed. Under BTS guidance, when non-purulent pleural fluid has a pH of 7.2 or less, consider drainage if the fluid is appropriately accessible and the clinical context supports it. If frank pus is found, do not wait for pH testing. Complex loculated collections may require further specialist treatment.
 
 | Feature | Lung abscess | Empyema | Pleurisy |
 |---|---|---|---|
@@ -41,11 +43,13 @@ Empyema mein infection lung tissue ke andar nahi balki pleural space mein hota h
 | Common clues | Fever, productive cough, cavity | Fever, pleural fluid, breathlessness | Sharp pain with inspiration or cough |
 | Care approach | Prescribed antibiotics, monitor response, selected drainage | Antibiotics and pleural source control | Evaluate cause, prescribed analgesia and treatment |
 
-**Nursing care:** RR, SpO2, temperature, pain, hydration, intake-output aur sputum changes monitor karo. Antibiotic ko prescribed timing par administer karo. Sepsis, new hypoxemia, shock aur worsening pain ko promptly report karo. Aspiration risk assess karo aur swallowing safety plan follow karo. Drain prescribed hai toh system upright aur insertion level ke neeche rakho. Routine clamp ya stripping mat karo. [Lung abscess clinical review](https://www.ncbi.nlm.nih.gov/books/NBK555920/) · [BTS pleural disease 2023](https://thorax.bmj.com/content/78/Suppl_3/s1).
+**Nursing care:** Monitor respiratory rate, SpO2, temperature, pain, hydration, intake and output, and sputum changes. Administer antibiotics at the prescribed times. Promptly report sepsis, new hypoxemia, shock and worsening pain. Assess aspiration risk and follow the swallowing safety plan. If a drain is prescribed, keep the system upright and below the insertion site. Do not routinely clamp or strip it. [Lung abscess clinical review](https://www.ncbi.nlm.nih.gov/books/NBK555920/) · [BTS pleural disease 2023](https://thorax.bmj.com/content/78/Suppl_3/s1).
 
-### 2. Lung cancer aur paraneoplastic syndromes
+<a name="2-lung-cancer-aur-paraneoplastic-syndromes"></a>
 
-Paraneoplastic syndrome ka matlab tumor ke local pressure ya direct metastasis ke bina tumor-related hormones ya other substances se door ke organs mein effects aana hai.
+### 2. Lung cancer and paraneoplastic syndromes
+
+A paraneoplastic syndrome means a tumor causes effects in distant organs through hormones or other substances rather than through local pressure or direct metastasis.
 
 | Association | Mechanism | Nurse kya assess kare |
 |---|---|---|
@@ -53,23 +57,25 @@ Paraneoplastic syndrome ka matlab tumor ke local pressure ya direct metastasis k
 | Small cell carcinoma | Inappropriate ADH can retain water and dilute sodium | Headache, confusion, seizures, sodium and prescribed fluid plan |
 | Apical tumor (Pancoast) | Nearby nerve involvement | Shoulder/arm pain and Horner signs |
 
-Ye associations characteristic hain, diagnostic proof nahi hain. Hypercalcemia bone metastases se bhi ho sakti hai. SIADH ko confirm karne se pehle other causes aur volume status evaluate karte hain. Severe symptomatic sodium disturbance emergency assessment maangti hai. Rapid sodium correction bhi harmful ho sakti hai. Nurse prescribed monitoring aur therapy follow kare.
+These associations are characteristic clues but are not diagnostic proof. Bone metastases can also cause hypercalcemia. Before confirming SIADH, assess other possible causes and volume status. Severe symptomatic sodium disturbance requires emergency assessment. Rapid sodium correction can also be harmful. The nurse follows prescribed monitoring and treatment.
 
-Lung cancer mein persistent cough, unexplained weight loss, hemoptysis ya hoarseness ko ignore mat karo. Smoking cessation aur occupational exposure reduction important prevention measures hain. CT imaging suspicion evaluate karne mein help karti hai, tissue diagnosis aur staging treatment guide karte hain. Surgery, radiotherapy, systemic therapy aur supportive care cancer type, stage aur patient fitness par depend karte hain. Lobectomy ek lobe remove karti hai, pneumonectomy ek entire lung. Wedge resection smaller nonanatomical piece remove karti hai. Postoperative breathing assessment, adequate pain control, safe mobilization aur drain monitoring surgical protocol ke according karo. Pneumonectomy ke baad positioning aur drainage instructions procedure-specific hain. Universal side-position rule mat apply karo. [MSD lung carcinoma](https://www.msdmanuals.com/professional/oncology/tumors-of-the-lungs/lung-carcinoma) · [NCI NSCLC treatment](https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq?redirect=true).
+Do not ignore persistent cough, unexplained weight loss, hemoptysis or hoarseness in possible lung cancer. Smoking cessation and reducing occupational exposure are important prevention measures. CT helps evaluate suspicion, while tissue diagnosis and staging guide treatment. Surgery, radiotherapy, systemic treatment and supportive care depend on cancer type, stage and patient fitness. A lobectomy removes one lobe, and a pneumonectomy removes an entire lung. A wedge resection removes a smaller nonanatomic piece. Follow the surgical protocol for postoperative breathing assessment, adequate pain relief, safe mobilization and drain monitoring. Positioning and drainage instructions after pneumonectomy are specific to the procedure. Do not apply a universal side-position rule. [MSD lung carcinoma](https://www.msdmanuals.com/professional/oncology/tumors-of-the-lungs/lung-carcinoma) · [NCI NSCLC treatment](https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq?redirect=true).
 
-### 3. Flail chest aur pulmonary contusion
+<a name="3-flail-chest-aur-pulmonary-contusion"></a>
 
-Flail segment mein chest wall ka part adjacent rib fractures ke kaaran unstable ho sakta hai. Spontaneous inspiration mein normal chest bahar expand hoti hai, lekin flail segment andar move kar sakta hai. Expiration mein ulta movement ho sakta hai. Positive-pressure ventilation, splinting ya severe pain ki wajah se visible paradoxical movement absent bhi ho sakti hai. Isliye absence se injury exclude mat karo.
+### 3. Flail chest and pulmonary contusion
 
-Pulmonary contusion mein blunt force se alveolar-capillary injury hoti hai. Blood aur edema alveoli mein collect hote hain. Ventilation-perfusion mismatch ki wajah se hypoxemia develop hoti hai. Patient pehle relatively stable dikh sakta hai, phir hours mein deteriorate kar sakta hai. Serial assessment important hai.
+In a flail segment, fractures of adjacent ribs can make part of the chest wall unstable. During spontaneous inspiration, the normal chest expands outward while a flail segment may move inward. The movement may reverse during expiration. Positive-pressure ventilation, splinting or severe pain may make visible paradoxical movement absent. Its absence does not exclude the injury.
 
-**Nursing priorities:** ABC assessment, oxygenation, urgent trauma-team escalation, prescribed analgesia, repeated respiratory assessment aur associated pneumothorax/hemothorax ke signs monitor karo. Chest ko tightly bind mat karo. Ventilatory support aur surgical stabilization selected cases mein team decide karti hai. Sudden shock ya respiratory collapse mein routine imaging ka wait mat karo. [MSD thoracic trauma](https://www.msdmanuals.com/professional/injuries-poisoning/thoracic-trauma/overview-of-thoracic-trauma) · [Victorian trauma guidance](https://trauma.reach.vic.gov.au/specialist/thoracic-trauma/immediately-life-threatening-injuries/).
+In pulmonary contusion, blunt force injures the alveolar-capillary structures. Blood and edema accumulate in the alveoli, and ventilation-perfusion mismatch causes hypoxemia. The patient may initially appear relatively stable and then deteriorate over the following hours. Repeated assessment is important.
+
+**Nursing priorities:** Assess airway, breathing and circulation, assess oxygenation, urgently escalate to the trauma team, provide prescribed pain relief, reassess respiratory status and monitor signs of associated pneumothorax or hemothorax. Do not bind the chest tightly. In selected cases, the team decides on ventilatory support and surgical stabilization. In sudden shock or respiratory collapse, do not wait for routine imaging. [MSD thoracic trauma](https://www.msdmanuals.com/professional/injuries-poisoning/thoracic-trauma/overview-of-thoracic-trauma) · [Victorian trauma guidance](https://trauma.reach.vic.gov.au/specialist/thoracic-trauma/immediately-life-threatening-injuries/).
 
 ### 4. Hemoptysis — nursing emergency recognition
 
-Hemoptysis lower respiratory tract se cough ke saath blood aana hai. Hematemesis gastrointestinal blood vomiting hai. Nose ya mouth bleeding bhi cough ke saath appear ho sakti hai. Color aur froth clues hain, final source proof nahi. TB, bronchiectasis, malignancy aur other causes evaluate karo.
+Hemoptysis means coughing up blood from the lower respiratory tract. Hematemesis means vomiting blood from the gastrointestinal tract. Bleeding from the nose or mouth may also appear with coughing. Color and froth are clues but do not prove the source. Evaluate for TB, bronchiectasis, malignancy and other causes.
 
-Blood quantity ka ek fixed cutoff har patient ke liye safe rule nahi hai. Agar airway obstruct ho rahi hai, oxygenation maintain nahi ho rahi, ya circulation unstable hai toh bleeding life-threatening hai, chahe measured quantity kam ho. ABC assess karo, emergency help activate karo, prescribed emergency oxygenation support arrange karo aur patient ko monitor karo. Known bleeding side mein trained team bleeding lung down position consider kar sakti hai taaki healthy lung protect ho. Unstable patient ko routine sputum testing ke liye delay mat karo. Definitive investigation aur source control specialist team karti hai. [Indian SCII consensus 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10289864/) · [Lung India review 2026](https://pubmed.ncbi.nlm.nih.gov/42377159/).
+A fixed quantity of blood is not a safe threshold for every patient. Bleeding is life-threatening if the airway is obstructed, oxygenation cannot be maintained or circulation is unstable, even when the measured quantity is small. Assess airway, breathing and circulation, activate emergency help, arrange prescribed emergency oxygenation support and monitor the patient. If the bleeding side is known, a trained team may consider positioning the bleeding lung downward to protect the healthy lung. Do not delay care of an unstable patient for routine sputum testing. Definitive investigation and control of the bleeding source are performed by the specialist team. [Indian SCII consensus 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10289864/) · [Lung India review 2026](https://pubmed.ncbi.nlm.nih.gov/42377159/).
 
 ### ▶️ Teaching and question-practice evidence
 

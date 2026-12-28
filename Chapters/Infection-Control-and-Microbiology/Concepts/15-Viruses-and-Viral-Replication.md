@@ -4,25 +4,25 @@
 
 ## 1. Basic structure
 
-Virus ko ek genetic instruction packet samjho. Iske andar DNA ya RNA genome hota hai. Genome ko protein coat protect karta hai jise capsid kehte hain. Capsid ki structural subunits capsomeres kehlati hain. Kuch viruses ke bahar lipid envelope bhi hota hai. Ye envelope host cell ki membrane se acquire ho sakta hai. Viral glycoproteins host cell ke receptor ko recognize karne aur entry mein help karte hain.
+Think of a virus as a packet of genetic instructions. It contains a genome made of DNA or RNA. A protein coat called the capsid protects the genome. The structural subunits of the capsid are called capsomeres. Some viruses also have an outer lipid envelope, which can be acquired from the host cell membrane. Viral glycoproteins help recognize receptors on host cells and assist entry into the cell.
 
-Virus apne aap normal nutrient agar par multiply nahi kar sakta. Iske paas apne ribosomes nahi hote. Isliye virus ko living host cell ki protein-making machinery chahiye. Antibacterial drugs bacterial wall aur ribosomes jaise targets par kaam karti hain, jo virus mein absent hote hain. Viral illness mein bacterial coinfection ho toh antibiotic ka decision separately clinician karta hai.
+A virus cannot multiply independently on ordinary nutrient agar. It does not have its own ribosomes, so it needs the protein-making machinery of a living host cell. Antibacterial drugs act on targets such as the bacterial cell wall and ribosomes, which viruses lack. If a viral infection occurs together with a bacterial infection, the clinician considers whether antibiotics are needed separately.
 
 | Genome | Examples | Important clue |
 |---|---|---|
-| Double-stranded DNA | Herpesvirus, adenovirus, poxvirus | Poxvirus cytoplasmic replication ka classic exception hai |
-| Single-stranded DNA | Parvovirus B19 | DNA virus hone ke bawajood genome single-stranded hai |
-| Positive-sense RNA | Poliovirus, coronavirus | Genome generally mRNA ki tarah translate ho sakta hai |
-| Negative-sense RNA | Influenza, rabies | Viral RNA polymerase se mRNA banana padta hai |
+| Double-stranded DNA | Herpesvirus, adenovirus, poxvirus | Poxvirus is a classic exception because it replicates in the cytoplasm |
+| Single-stranded DNA | Parvovirus B19 | Although it is a DNA virus, its genome is single-stranded |
+| Positive-sense RNA | Poliovirus, coronavirus | The genome can generally be translated like messenger RNA (mRNA) |
+| Negative-sense RNA | Influenza, rabies | Viral RNA polymerase is needed to make messenger RNA |
 | Double-stranded RNA | Rotavirus | Segmented genome |
-| RNA with DNA intermediate | HIV | Reverse transcriptase RNA se DNA banata hai |
-| Partially double-stranded DNA with RNA intermediate | HBV | Reverse transcription ke bawajood DNA virus hai |
+| RNA with DNA intermediate | HIV | Reverse transcriptase makes DNA from RNA |
+| Partially double-stranded DNA with RNA intermediate | HBV | HBV is a DNA virus despite using reverse transcription |
 
 ## 2. Replication step by step
 
-Attachment mein virus compatible receptor se bind karta hai. Receptor distribution tissue tropism ko influence karti hai, yani virus kis cell type ko prefer karta hai. Receptor hona alone replication guarantee nahi karta. Cell ke internal factors bhi suitable hone chahiye.
+During attachment, a virus binds to a compatible receptor. The distribution of these receptors influences tissue tropism, which means the types of cells the virus preferentially infects. The presence of a receptor alone does not guarantee replication. Factors inside the cell must also be suitable.
 
-Penetration mein virus ya uska genome cell mein enter karta hai. Kuch enveloped viruses fusion se entry karte hain. Kuch endocytosis use karte hain. Uncoating ke baad genome gene expression ke liye accessible ho jaata hai. Biosynthesis mein genome copies aur viral proteins bante hain. Assembly mein new viral components combine hote hain. Release budding, lysis ya other mechanisms se ho sakti hai.
+During penetration, the virus or its genome enters the cell. Some enveloped viruses enter by membrane fusion, while others use endocytosis. After uncoating, the genome becomes accessible for gene expression. During biosynthesis, copies of the genome and viral proteins are made. During assembly, new viral components are brought together. Release can occur through budding, cell lysis or other mechanisms.
 
 ```mermaid
 flowchart LR
@@ -33,11 +33,11 @@ flowchart LR
  E --> F[Release]
 ```
 
-Positive-sense RNA ko readable instruction samjho. Negative-sense RNA ko pehle complementary readable mRNA mein convert karna hota hai. Typical negative-sense RNA viruses required polymerase virion mein carry karte hain. Most DNA viruses nucleus use karte hain, poxvirus cytoplasm mein replicate kar sakta hai. Influenza RNA virus hai par nuclear steps use karta hai. Retrovirus DNA intermediate banata hai.
+Think of positive-sense RNA as an instruction that can generally be read directly. Negative-sense RNA must first be copied into complementary readable mRNA. Typical negative-sense RNA viruses carry the required polymerase inside the virus particle. Most DNA viruses use the nucleus, but poxvirus can replicate in the cytoplasm. Influenza is an RNA virus but uses nuclear steps. Retroviruses make a DNA intermediate.
 
 ## 3. Bacteriophage, lytic and lysogenic cycles
 
-Bacteriophage bacteria infect karne wala virus hai. Lytic cycle mein new phage particles bante hain aur bacterial cell rupture ho sakta hai. Temperate phage bacterial genome ke saath persist kar sakta hai. Integrated phage DNA ko prophage kehte hain. Induction ke baad lytic cycle start ho sakti hai. Phage genes kabhi bacterial phenotype change karte hain, jise lysogenic conversion kehte hain. Generalized transduction mein accidental bacterial DNA packaging hoti hai. Specialized transduction mein integration site ke near selected bacterial genes transfer ho sakte hain.
+A bacteriophage is a virus that infects bacteria. In the lytic cycle, new phage particles are made and the bacterial cell may rupture. A temperate phage can persist alongside the bacterial genome. Integrated phage DNA is called a prophage. After induction, the lytic cycle may begin. Phage genes may sometimes change the characteristics of a bacterium, a process called lysogenic conversion. In generalized transduction, bacterial DNA is accidentally packaged into a phage. In specialized transduction, selected bacterial genes near the integration site may be transferred.
 
 ```mermaid
 flowchart TD
@@ -50,21 +50,21 @@ flowchart TD
 
 ## 4. Latency, persistence and variation
 
-Latency ko dormant instruction samjho. Varicella-zoster infection ke baad genome sensory ganglia mein latent reh sakta hai. Reactivation par shingles ho sakta hai. Persistent infection mein viral genome ya ongoing replication extended duration tak present ho sakti hai. Dono terms har case mein interchangeable nahi hain.
+Think of latency as a dormant genetic instruction. After a varicella-zoster infection, the viral genome can remain latent in sensory ganglia. Reactivation can cause shingles. In a persistent infection, the viral genome or continued replication may remain for an extended time. These two terms are not interchangeable in every case.
 
-Influenza mein antigenic drift small accumulating mutations se related hai. Antigenic shift influenza A mein major antigen changes describe karta hai, jo reassortment se ho sakte hain. Reassortment ka matlab segmented viral genomes ke segments new combination mein aana hai. Major shift automatically pandemic guarantee nahi karta.
+In influenza, antigenic drift refers to small mutations that accumulate over time. Antigenic shift describes major antigen changes in influenza A, which may occur through reassortment. Reassortment means segments of viral genomes are combined in a new arrangement. A major shift does not automatically cause a pandemic.
 
 ## 5. Diagnostic reasoning
 
-NAAT viral nucleic acid detect karta hai. RNA testing ke liye reverse transcription PCR RNA ko complementary DNA mein convert karke amplify karti hai. Positive result residual nucleic acid bhi represent kar sakta hai. Ye alone infectiousness establish nahi karta. Rapid antigen test viral protein detect kar sakta hai. Early negative result mein timing aur sensitivity consider karo. Serology host antibodies detect karti hai. Window period mein antibodies detectable level tak nahi pahunchi ho sakti hain. Vaccine history aur test-specific interpretation important hain.
+NAAT detects viral nucleic acid. For RNA testing, reverse transcription PCR converts RNA into complementary DNA and then amplifies it. A positive result can also reflect residual nucleic acid and does not establish infectiousness on its own. A rapid antigen test may detect viral protein. When an early result is negative, consider the timing and sensitivity of the test. Serology detects antibodies produced by the host. During the window period, antibodies may not yet have reached a detectable level. Vaccine history and interpretation specific to the test are important.
 
-Cell culture living cells mein viral growth assess karti hai. Cytopathic effect infected cells ka observable structural change hai. Culture routine test har viral infection ke liye nahi hota.
+Cell culture assesses viral growth in living cells. A cytopathic effect is an observable structural change in an infected cell. Culture is not a routine test for every viral infection.
 
 ## 6. Nursing and infection prevention
 
-Virus ka DNA ya RNA classification isolation decision alone determine nahi karta. Transmission route aur disease-specific policy follow karo. Enveloped viruses lipid-disrupting agents ke liye generally susceptible ho sakte hain. Nonenveloped viruses environmental disinfection ke liye more resistant ho sakte hain. Product ki organism-specific claim, concentration aur contact time follow karna zaroori hai. Visible soil ke baad soap-water handwashing karo.
+Whether a virus has DNA or RNA does not by itself determine isolation precautions. Follow the transmission route and disease-specific policy. Enveloped viruses may generally be susceptible to agents that disrupt lipids. Nonenveloped viruses may be more resistant to environmental disinfection. Follow the product's organism-specific effectiveness claim, concentration and contact time. Wash hands with soap and water after visible contamination.
 
-Clinical example: patient ka rapid antigen test negative hai lekin breathing difficult hai aur confusion badh raha hai. Nurse pehle airway, breathing, oxygenation aur urgent escalation par focus karti hai. Test confirmation ke liye emergency assessment delay nahi karti. Vaccine protection pathogen-specific hai. Severe immunocompromise mein live vaccine contraindications check karo. Passive immunoglobulin immediate temporary antibodies provide karta hai.
+Clinical example: A patient has a negative rapid antigen test but is struggling to breathe and becoming increasingly confused. The nurse focuses first on airway, breathing, oxygenation and urgent escalation. Emergency assessment is not delayed while waiting for test confirmation. Vaccine protection is specific to the pathogen. Check contraindications to live vaccines in people with severe immunocompromise. Passive immunoglobulin provides immediate, temporary antibodies.
 
 ## Sources and videos
 

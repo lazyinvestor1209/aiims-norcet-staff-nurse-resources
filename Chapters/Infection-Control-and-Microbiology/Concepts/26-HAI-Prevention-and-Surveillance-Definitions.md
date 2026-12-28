@@ -2,24 +2,26 @@
 
 **Priority High. Study-ready, not studied.** [40 original MCQs](../MCQs/26-HAI-Prevention-and-Surveillance-Definitions-40-MCQs.md)
 
-## HAI ka meaning aur risk
+<a name="hai-ka-meaning-aur-risk"></a>
 
-Healthcare-associated infection (HAI) care delivery ke context mein develop hone wali infection hai. Hospital-acquired ya nosocomial infection inpatient setting mein common historical term hai. Infection hospital mein detect hone ka matlab automatically hospital mein acquired hona nahi hai. Incubation, preceding healthcare exposure, organism, site and standardized criteria consider karte hain. Infection own flora se bhi arise kar sakti hai. Invasive devices skin and mucosal barriers bypass karte hain. Long device exposure, surgery, immunosuppression, severe illness and antibiotic-associated microbiota changes risk increase kar sakte hain. Standard precautions, appropriate device care, environmental cleaning and timely necessary treatment combine karna important hai.
+## What HAI means and its risk factors
+
+A healthcare-associated infection (HAI) is an infection that develops in the context of healthcare delivery. Hospital-acquired or nosocomial infection is a common historical term in inpatient settings. Detecting an infection in hospital does not automatically mean it was acquired there. Consider incubation, previous healthcare exposure, the organism, site and standardized criteria. Infection can also arise from the patient's own microorganisms. Invasive devices bypass the skin and mucosal barriers. Long device exposure, surgery, immunosuppression, severe illness and antibiotic-associated changes in normal microbiota can increase risk. Combine standard precautions, appropriate device care, environmental cleaning and timely necessary treatment.
 
 ## Clinical diagnosis versus surveillance
 
-Clinical team patient ki illness, tests and severity dekhkar treatment decide karti hai. Surveillance team standardized definitions apply karti hai so reported data comparable ho. Dono purposes separate hain. Agar patient deteriorate kar raha hai toh surveillance criterion complete hone ka wait mat karo. Positive screening culture colonization bhi ho sakta hai. Every culture-positive result HAI nahi hai.
+The clinical team decides treatment based on the patient's illness, test results and severity. The surveillance team applies standardized definitions so reported data can be compared. These purposes are different. If a patient is deteriorating, do not wait for surveillance criteria to be completed. A positive screening culture can represent colonization. Not every positive culture is an HAI.
 
 ### Current NHSN example (2026 framework)
 
-Applicable site-specific event rules mein admission day calendar day 1 hai. Day 1 se preceding two days and day 2 POA period mein aate hain. Applicable event date on day 3 or later HAI classification support karti hai when full criteria met. Historical exam shortcut '48 hours after admission' exact universal rule nahi hai. SSI, VAE and LabID protocols separate rules use karte hain. India mein facility/national reporting protocol follow karo, NHSN example ko automatically Indian mandatory definition mat samjho.
+For applicable site-specific event rules, the admission day is calendar day 1. The two days before admission, day 1 and day 2 fall within the present-on-admission (POA) period. An applicable date of event on day 3 or later supports HAI classification when all relevant criteria are met. The historical exam shortcut '48 hours after admission' is not an exact universal rule. SSI, VAE and LabID protocols use separate rules. In India, follow facility and national reporting protocols rather than assuming this NHSN example is a mandatory Indian definition.
 
 | Term | Meaning |
 |---|---|
-| Infection window period | Eligible criterion elements group karne ka seven-day interval for applicable events |
+| Infection window period | Seven-day interval used to group eligible criterion elements for applicable events |
 | Date of event | First qualifying element within the window, not necessarily report date |
 | Repeat infection timeframe | Applicable fourteen-day period for repeat event counting rules |
-| Secondary BSI attribution period | Eligible primary infection se bloodstream event association assess karne ka defined interval |
+| Secondary BSI attribution period | Defined interval for assessing association of a bloodstream event with an eligible primary infection |
 | POA | Applicable criteria and admission-related timing support present-on-admission status |
 | HAI | Applicable criteria and timing support healthcare-associated classification |
 
@@ -37,13 +39,13 @@ flowchart TD
 
 ## Surveillance measures and data quality
 
-Point prevalence snapshot hai. Incidence new events over observation period describe karti hai. Incidence density appropriate time-at-risk denominator use karti hai. Raw ward counts compare karte waqt exposure duration and case mix ignore nahi karna hai. Device utilization exposure ka complementary measure hai. SIR observed versus model-predicted infections compare karta hai. Confidence interval uncertainty communicate karta hai. Full calculation practice group 30 mein separately planned hai.
+Point prevalence is a snapshot. Incidence describes new events over an observation period. Incidence density uses an appropriate time-at-risk denominator. Do not ignore exposure duration or the mix of patient cases when comparing raw ward counts. Device utilization provides a complementary measure of exposure. The standardized infection ratio (SIR) compares observed and model-predicted infections. A confidence interval communicates uncertainty. Full calculation practice is planned separately in group 30.
 
-Structure indicator resources measure karta hai, process indicator actual recommended practices and outcome indicator infection events or harm track karta hai. Example functioning hygiene stations structure hain, observed bundle adherence process hai aur new bloodstream infections outcome hain. High reported adherence with elevated HAI should trigger review of measurement, implementation, severity and data quality. Missing surveillance data ke saath zero reported events ko zero actual infection mat samjho.
+A structure indicator measures resources. A process indicator measures actual recommended practices. An outcome indicator tracks infections or harm. For example, functioning hand hygiene stations are a structure measure, observed bundle adherence is a process measure, and new bloodstream infections are an outcome measure. High reported adherence together with elevated HAI should prompt review of measurement, implementation, severity and data quality. Zero reported events with missing surveillance data does not necessarily mean zero actual infections.
 
 ## IPC programme and nursing application
 
-IPC committee multidisciplinary policy, education, surveillance, feedback and quality improvement coordinate karti hai. WHO multimodal strategy system changes, education, monitoring/feedback, reminders and safety culture combine karti hai. Nurses correct patient records, device insertion and removal dates, symptoms, samples and procedure details document karti hain. Conflicting records original source se reconcile karo. Confidential line lists authorized access mein rakho. Feedback nonpunitive and actionable rakho. Supply shortages promptly escalate karo. Necessary care delay, unsafe improvised equipment and false documentation avoid karo. Review balancing safety outcomes, not just low infection counts.
+A multidisciplinary IPC committee coordinates policy, education, surveillance, feedback and quality improvement. The WHO multimodal strategy combines system changes, education, monitoring and feedback, reminders and safety culture. Nurses document accurate patient records, device insertion and removal dates, symptoms, specimens and procedure details. Reconcile conflicting records against the original source. Restrict confidential line lists to authorized access. Make feedback nonpunitive and actionable. Escalate supply shortages promptly. Avoid delaying necessary care, unsafe improvised equipment and false documentation. Review balancing safety outcomes, not just low infection counts.
 
 ## Sources and video resources
 
