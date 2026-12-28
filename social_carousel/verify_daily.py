@@ -1,19 +1,27 @@
-"""Validate that the current bank supports five different posts without publishing."""
+"""Validate two full days of unique, correctly mixed posts without publishing."""
 from pathlib import Path
-from datetime import datetime
+from datetime import datetime,timedelta
+from collections import Counter
 from zoneinfo import ZoneInfo
-from publisher import fresh_state, choose, SLOTS
+from publisher import fresh_state, choose, SLOTS, difficulty_plan, remember_questions
 from question_bank import load_bank
 
 root=Path(__file__).resolve().parents[1]
 bank=load_bank(root)
 ledger=fresh_state()
 today=datetime.now(ZoneInfo("Asia/Kolkata")).date()
-for h in SLOTS:
-    questions, images=choose(bank,ledger,h,today)
-    assert len(questions)==3 and len(images)==5
-    assert all(q.difficulty=="Easy" for q in questions)
-    ledger["used_ids"].extend(q.id for q in questions)
-    ledger["used_stems"].extend(q.stem_hash for q in questions)
-    print(f"{h:02d}:00 IST: three distinct Easy questions; five rendered slides, final unanswered challenge.")
-print(f"Five-slot readiness check passed with {sum(q.difficulty=='Easy' for q in bank)} Easy questions out of {len(bank)} eligible bank questions.")
+counts=Counter()
+for day in (today,today+timedelta(days=1)):
+    for h in SLOTS:
+        questions, images=choose(bank,ledger,h,day)
+        assert len(questions)==3 and len(images)==5
+        assert tuple(q.difficulty for q in questions)==difficulty_plan(day,h)
+        assert questions[-1].difficulty=="Easy"
+        counts.update(q.difficulty for q in questions)
+        remember_questions(ledger,questions)
+        print(f"{day} {h:02d}:00 IST: {', '.join(q.difficulty for q in questions)}; five rendered slides, final unanswered challenge.")
+assert counts=={"Easy":18,"Medium":9,"Difficult":3},counts
+assert len(set(ledger["used_ids"]))==30
+assert len(set(ledger["used_stems"]))==32  # 30 new + 2 historical seed stems
+print(f"Two-day readiness check passed: {dict(counts)}; 30 unique questions, 60/30/10 mix.")
+print(f"Eligible bank: {len(bank)}; classified totals: {dict(Counter(q.difficulty for q in bank))}")

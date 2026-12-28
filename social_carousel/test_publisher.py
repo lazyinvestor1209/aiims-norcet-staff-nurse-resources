@@ -1,10 +1,13 @@
 import unittest, datetime as dt
 from dataclasses import replace
+from collections import Counter
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
-from publisher import TZ, CRONS, slot_for, test_slot_for, test_confirmed, fresh_state, Meta, stats_for, caption, choose
-from question_bank import extract, fingerprint, Question
+from publisher import (TZ, CRONS, SLOTS, slot_for, test_slot_for, test_confirmed, fresh_state,
+                       Meta, stats_for, caption, choose, difficulty_plan, remember_questions,
+                       near_duplicate, simple_words)
+from question_bank import extract, fingerprint, normalized_stem, Question
 
 # Synthetic, non-publishable parser fixture; no medical or real exam claim.
 SAMPLE="""# Test fixture
@@ -45,7 +48,7 @@ class TestPublisher(unittest.TestCase):
             self.assertEqual(len(result),1)
             self.assertEqual(result[0].letter,"A")
             self.assertEqual(result[0].difficulty,"Easy")
-            for label,value in (("🟡 Medium","Medium"),("🔴 Difficult","Difficult"),("Hard","Hard")):
+            for label,value in (("🟡 Medium","Medium"),("🔴 Difficult","Difficult"),("Hard","Difficult")):
                 path.write_text(SAMPLE.replace("🟢 Easy",label))
                 self.assertEqual(extract(path,root)[0].difficulty,value)
             path.write_text(SAMPLE.replace("**Difficulty:** 🟢 Easy\n",""))
@@ -116,25 +119,58 @@ class TestPublisher(unittest.TestCase):
         self.assertIsNone(stats_for(dt.date(2027,1,10)))
     def test_empty_bank_fails_closed(self):
         with self.assertRaises(RuntimeError): choose([],fresh_state(),6,dt.date(2026,12,28))
-    def test_easy_only_unanswered_challenge(self):
+    def test_two_day_ratio_and_easy_challenge(self):
+        counts=Counter()
+        for day in (dt.date(2026,12,28),dt.date(2026,12,29)):
+            daily=Counter()
+            for h in SLOTS:
+                plan=difficulty_plan(day,h)
+                self.assertEqual(plan[-1],"Easy")
+                daily.update(plan)
+            self.assertEqual(daily["Easy"],9)
+            counts.update(daily)
+        self.assertEqual(counts,{"Easy":18,"Medium":9,"Difficult":3})
+    def test_near_duplicate_history(self):
+        a=normalized_stem("Which vitamin is required for normal blood clotting in adults?")
+        b=normalized_stem("Which vitamin is required for normal blood clotting in adult patients?")
+        self.assertTrue(near_duplicate(a,b))
+        self.assertFalse(near_duplicate(a,normalized_stem("How should nurses check patient identification before giving medicine?")))
+    def test_plain_english_preserves_clinical_facts(self):
+        self.assertEqual(simple_words("Do not utilize 5 mL prior to assessment."),"Do not use 5 mL before assessment.")
+        self.assertEqual(simple_words("Administer insulin only if prescribed."),"Administer insulin only if prescribed.")
+    def test_mixed_unanswered_challenge(self):
         base=Question("test","Sample stem",("First","Second","Third","Fourth"),"A",
                       "An explanation for testing only.","First tip","AIIMS NORCET 2026",
                       "NORCET 2026 · Recall-based","Test",("https://example.gov/test",),
                       "Chapters/Test/fixture.md","Easy")
-        questions=[replace(base,id=str(i),stem=f"Question {i}",tip=f"Tip {i}") for i in range(3)]
-        excluded=[replace(base,id="medium",stem="Medium",difficulty="Medium"),
-                  replace(base,id="unknown",stem="Unknown",difficulty="Unclassified")]
+        day=dt.date(2026,12,28); plan=difficulty_plan(day,6)
+        questions=[replace(base,id=str(i),stem=f"Question {i}",tip=f"Tip {i}",difficulty=d)
+                   for i,d in enumerate(plan)]
+        excluded=[replace(base,id="unknown",stem="Unknown",difficulty="Unclassified")]
         with patch("publisher.render",side_effect=[["q1","a1"],["q2","a2"]]) as pairs, \
              patch("publisher.theme.question",return_value="q3") as final:
-            selected,slides=choose(excluded+questions,fresh_state(),6,dt.date(2026,12,28))
+            selected,slides=choose(excluded+questions,fresh_state(),6,day)
             self.assertEqual(selected,questions)
             self.assertEqual(slides,["q1","a1","q2","a2","q3"])
             self.assertEqual(pairs.call_count,2)
             final.assert_called_once_with(5,3,questions[2].label,questions[2].stem,
-                                         questions[2].options,questions[2].subject,challenge=True)
+                                         questions[2].options,questions[2].subject,challenge=True,difficulty="Easy")
             self.assertIn("answer to Q3",caption(selected,"2026-12-28-06"))
             self.assertNotIn("2/2",caption(selected,"2026-12-28-06"))
         with patch("publisher.render",return_value=["q","a"]):
-            with self.assertRaises(RuntimeError): choose(questions[:2]+excluded,fresh_state(),6,dt.date(2026,12,28))
+            with self.assertRaises(RuntimeError): choose(questions[:2]+excluded,fresh_state(),6,day)
+    def test_legacy_ledger_blocks_near_duplicate(self):
+        base=Question("old","Which vitamin is required for normal blood clotting in adults?",("A","B","C","D"),
+                      "A","Explanation.","Tip","AIIMS NORCET 2026","NORCET 2026 · Recall-based",
+                      "Test",("https://example.gov/test",),"Chapters/Test/fixture.md","Easy")
+        changed=replace(base,id="new",stem="Which vitamin is required for normal blood clotting in adult patients?")
+        ledger=fresh_state(); remember_questions(ledger,[base])
+        self.assertIn(normalized_stem(base.stem),ledger["used_stem_texts"])
+        # Old pre-upgrade ledger is hydrated from the existing bank as well.
+        ledger.pop("used_stem_texts")
+        day=dt.date(2026,12,28); h=next(h for h in SLOTS if difficulty_plan(day,h)[0]=="Easy")
+        with patch("publisher.render") as render:
+            with self.assertRaises(RuntimeError): choose([base,changed],ledger,h,day)
+            render.assert_not_called()
 
 if __name__=="__main__": unittest.main()
