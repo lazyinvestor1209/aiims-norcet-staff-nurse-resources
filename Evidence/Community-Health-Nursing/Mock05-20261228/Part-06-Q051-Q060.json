@@ -1,0 +1,212 @@
+[
+  {
+    "id": "CHN-M05-20261228-051",
+    "difficulty": "Easy",
+    "key": "C",
+    "objective": "Protective cold-weather clothing",
+    "stem": "A family asks what clothing should be used for necessary outdoor travel during a cold wave. Which is the best advice?",
+    "options": [
+      "Wear one thin cotton shirt",
+      "Wear tightly fitted clothes with exposed hands",
+      "Wear several warm loose-fitting layers and protect exposed parts",
+      "Wear light clothing to avoid perspiring"
+    ],
+    "rationales": [
+      "A thin shirt provides insufficient insulation in extreme cold.",
+      "Tight or incomplete clothing may provide poor protection and leave hands vulnerable.",
+      "Several insulating layers and coverage of exposed parts help retain body heat and protect the skin. Stay indoors when possible.",
+      "Inadequate insulation increases the risk of excessive cooling."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/uploads/pdf/state35.pdf#page=162",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-052",
+    "difficulty": "Medium",
+    "key": "D",
+    "objective": "Cold-wave vulnerability",
+    "stem": "A district outreach team has limited resources during a severe cold alert. Which resident should receive particular attention for access to warm shelter and clinical support?",
+    "options": [
+      "A healthy indoor worker in a properly heated home",
+      "An adult with warm clothing staying indoors",
+      "A healthy adult with safe heating and support available",
+      "An older person sleeping outdoors without adequate clothing or heating"
+    ],
+    "rationales": [
+      "Safe heating and indoor shelter reduce exposure, though all residents should receive alerts.",
+      "This person already has some important protective measures.",
+      "Adequate heating and support lower immediate exposure-related vulnerability.",
+      "Older age, prolonged outdoor exposure and inadequate protection together increase risk. Outreach should prioritize access to safe warm shelter and needed care."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/07/1-PUBLIC-HEALTH-ADVISORY-COLD-WAVE-FROST.pdf#page=2",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-053",
+    "difficulty": "Difficult",
+    "key": "A",
+    "objective": "Cold emergency shelter continuity",
+    "stem": "A temporary warming shelter has been opened during a prolonged cold spell. The centre is dry and warm but has no plan to supply hot meals or help residents obtain essential chronic medicines. Which improvement best supports health during a multiday stay?",
+    "options": [
+      "Coordinate safe warmth, adequate warm food and beverages, and continuity of essential health services",
+      "Focus only on increasing bed numbers because warmth alone meets medical needs",
+      "Close the shelter after each morning medication round",
+      "Ask residents to obtain meals and medicines independently even when outside travel is unsafe"
+    ],
+    "rationales": [
+      "Shelter health includes nutrition, warmth and appropriate health services. Coordination helps people remain protected without interrupting needed care.",
+      "Beds and temperature are essential but not sufficient for sustained health and well-being.",
+      "Closing the shelter can expose people to continuing hazardous cold conditions.",
+      "This approach creates a barrier for people who cannot safely obtain essentials during the event."
+    ],
+    "source": "https://iris.who.int/bitstream/handle/10665/375105/WHO-EURO-2015-8714-48486-72039-eng.pdf?sequence=1#page=1",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-054",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Wet clothing after cold exposure",
+    "stem": "A person returns safely indoors after becoming soaked by cold rain. What simple measure helps reduce further body heat loss?",
+    "options": [
+      "Keep the wet shirt on until it dries naturally",
+      "Remove wet clothing and replace it with dry warm layers",
+      "Stand in an unheated passage to dry clothing",
+      "Wear wet shoes under an additional pair of wet socks"
+    ],
+    "rationales": [
+      "Wet clothing can increase heat loss even after cold exposure has ended.",
+      "Dry insulating clothes reduce ongoing cooling. Assess symptoms and seek urgent care for signs of hypothermia.",
+      "Remaining in a cold location increases exposure.",
+      "Additional wet layers do not provide reliable insulation."
+    ],
+    "source": "https://www.cdc.gov/winter-weather/prevention/preventing-frostbite.html",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-055",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "Cold exposure fluids safety",
+    "stem": "A mildly chilled adult has been moved into warm shelter. The person is fully alert and able to swallow normally. Which beverage advice is appropriate while arranging clinical assessment as needed?",
+    "options": [
+      "Offer alcohol for its initial warming sensation",
+      "Offer alcohol mixed into a hot drink",
+      "Offer a warm nonalcoholic drink",
+      "Give a drink only when the person becomes sleepy"
+    ],
+    "rationales": [
+      "Alcohol does not safely treat cold exposure and can increase heat loss and impair judgment.",
+      "Adding alcohol to a hot beverage does not remove these risks.",
+      "A warm nonalcoholic drink may help an alert person who can safely swallow. Do not give oral fluids if consciousness or swallowing is impaired.",
+      "Sleepiness can indicate worsening hypothermia and raises swallowing safety concerns."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/07/1-PUBLIC-HEALTH-ADVISORY-COLD-WAVE-FROST.pdf#page=2",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-056",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "Frostbite avoid rubbing",
+    "stem": "A volunteer notices suspected frostbite on a person's fingers after severe cold exposure. While arranging appropriate medical assessment, which instruction should the nurse give?",
+    "options": [
+      "Rub hard to restore skin colour",
+      "Massage the fingers with snow",
+      "Press and twist the affected fingers to restore sensation",
+      "Avoid rubbing or massaging the affected skin"
+    ],
+    "rationales": [
+      "Rubbing injured frozen tissue can worsen damage.",
+      "Snow and rubbing can increase cold injury.",
+      "Manipulating damaged tissue may cause further harm.",
+      "Protect affected tissue without rubbing and seek appropriate medical care."
+    ],
+    "source": "https://www.cdc.gov/winter-weather/prevention/preventing-frostbite.html",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-057",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "Frostbite direct heat burn risk",
+    "stem": "A person has numb, pale fingers after cold exposure. A helper proposes holding the fingers directly against an electric room heater. Which concern is most important?",
+    "options": [
+      "Reduced sensation can prevent recognition of burns from direct heat",
+      "A room heater will restore normal sensation before warming the skin",
+      "The fingers should be heated as rapidly as possible using any heat source",
+      "Direct heat is needed because warm water is never appropriate"
+    ],
+    "rationales": [
+      "Numb skin may not sense excessive temperatures, so a heater can cause additional injury. Seek medical assessment and use appropriate safe warming measures.",
+      "Sensation may remain impaired; direct heat can burn tissue before discomfort is felt.",
+      "Uncontrolled heat can injure damaged tissue.",
+      "Warm, not hot, water can be used in appropriate circumstances if medical care is not immediately available and hypothermia is not present."
+    ],
+    "source": "https://www.cdc.gov/winter-weather/prevention/preventing-frostbite.html",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-058",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Recognizing frostbite",
+    "stem": "A person who spent time outdoors during severe cold shows an unusually firm, pale, numb patch on an exposed ear. Which condition should the nurse suspect?",
+    "options": [
+      "Heat rash",
+      "Frostbite",
+      "Sunburn",
+      "Contact dermatitis from soap"
+    ],
+    "rationales": [
+      "Heat rash is associated with sweating and overheating rather than freezing exposure.",
+      "Frostbite can cause numbness and pale or waxy firm skin in exposed parts. Medical assessment is important.",
+      "Sunburn usually causes redness and discomfort after ultraviolet exposure.",
+      "Contact dermatitis may cause irritation or itching, not the characteristic freezing injury pattern."
+    ],
+    "source": "https://www.cdc.gov/winter-weather/prevention/preventing-frostbite.html",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-059",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "Hypothermia priority",
+    "stem": "A cold-exposed person has suspected frostbite on the toes and is also sleepy, confused and speaks with difficulty. Which problem requires immediate emergency priority?",
+    "options": [
+      "The appearance of the toe skin only",
+      "An outpatient appointment for the toes",
+      "Possible hypothermia requiring immediate emergency assessment",
+      "Applying direct heat to restore toe sensation"
+    ],
+    "rationales": [
+      "Local tissue injury is important, but the systemic signs may indicate a life-threatening problem.",
+      "A routine appointment cannot address possible systemic hypothermia.",
+      "Confusion, sleepiness and impaired speech can occur in hypothermia. Arrange urgent emergency care and safe warming while protecting injured tissue.",
+      "Uncontrolled heat can burn numb tissue and does not address the systemic emergency."
+    ],
+    "source": "https://www.cdc.gov/winter-weather/prevention/preventing-frostbite.html",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-060",
+    "difficulty": "Difficult",
+    "key": "D",
+    "objective": "Cold housing upstream prevention",
+    "stem": "A community nurse finds that older residents have recurrent winter respiratory and cardiovascular problems in houses with poor insulation. The council currently provides winter advice but many residents cannot afford heating. Which long-term intervention addresses the underlying environmental and economic risks?",
+    "options": [
+      "Print more leaflets without evaluating access to heating",
+      "Advise residents to remain outdoors during the coldest hours",
+      "Treat each illness only after it develops",
+      "Link households to safe heating support and housing insulation or weatherization interventions"
+    ],
+    "rationales": [
+      "Education may help but cannot solve unaffordable heating or poor housing by itself.",
+      "Outdoor cold exposure can worsen risk.",
+      "Clinical treatment is necessary but does not reduce the underlying shared exposure.",
+      "Warm, adequately insulated housing and practical heating access address structural risks linked with poor health in cold homes."
+    ],
+    "source": "https://iris.who.int/bitstream/handle/10665/276001/9789241550376-eng.pdf#page=52",
+    "status": "Provisional; active and held semantic screen pending"
+  }
+]
