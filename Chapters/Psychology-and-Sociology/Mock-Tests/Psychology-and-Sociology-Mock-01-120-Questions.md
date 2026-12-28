@@ -17,16 +17,16 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Episodic memory
 - **D.** Sensory memory
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Prospective memory**
 
-- **A.** Sahi: future mein planned kaam karna yaad rehna prospective memory hai. Jaise meeting ke baad kisi ko message bhejna yaad rahe.
-- **B.** Galat: semantic memory facts aur meanings ka knowledge hai, planned action ko future mein execute karna iska defining feature nahi hai.
-- **C.** Galat: episodic memory personal past events ka recall hai, jaise kal ki class ka experience.
-- **D.** Galat: sensory memory incoming sensory information ko bahut chhote samay tak rakhti hai. Delayed intention alag process hai.
+- **A.** Correct: Prospective memory is remembering to carry out a planned action in the future, such as remembering to send someone a message after a meeting.
+- **B.** Incorrect: Semantic memory stores facts and meanings; carrying out a future planned action is not its defining feature.
+- **C.** Incorrect: Episodic memory is the recall of personal past events, such as the experience of yesterday’s class.
+- **D.** Incorrect: Sensory memory briefly retains incoming sensory information. A delayed intention involves a different process.
 
-**Basic concept and clinical importance:** Future intention ko reliably complete karne ke liye written task list aur approved reminders helpful hain. Memory alone par safety-critical nursing tasks depend nahi karne chahiye.
+**Basic concept and clinical importance:** Written task lists and approved reminders help people complete future intentions reliably. Safety-critical nursing tasks should not depend on memory alone.
 
 **Exam clue / memory trick:** Prospective = future plan.
 
@@ -45,16 +45,16 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Classical conditioning
 - **D.** Self-serving attribution
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Diffusion of responsibility**
 
-- **A.** Galat: social comparison mein insaan apni ability ya opinion ko dusron se compare karta hai. Yahan helping ki zimmedari dusron par chhodne ki assumption hai.
-- **B.** Sahi: kai log present hone par har individual ko lag sakta hai ki koi aur help karega. Isi ko responsibility ka diffusion kehte hain.
-- **C.** Galat: classical conditioning mein stimulus pairing se learned response banta hai. Scenario mein pairing nahi di gayi.
-- **D.** Galat: self-serving attribution mein success aur failure ko apne benefit ke hisab se explain karne ki tendency hoti hai. Yahan task responsibility ka issue hai.
+- **A.** Incorrect: Social comparison means comparing one’s abilities or opinions with those of others. Here, the person assumes others will take responsibility for helping.
+- **B.** Correct: When many people are present, each individual may assume someone else will help. This is diffusion of responsibility.
+- **C.** Incorrect: Classical conditioning involves a learned response through pairing stimuli. The scenario does not describe such pairing.
+- **D.** Incorrect: Self-serving attribution is the tendency to explain success and failure in ways that benefit oneself. This scenario concerns responsibility for a task.
 
-**Basic concept and clinical importance:** Emergency teamwork mein clear role assignment aur closed-loop communication se uncertainty kam hoti hai. Actual emergencies mein immediately local response protocol follow karein. Group mein rehkar help ka wait na karein.
+**Basic concept and clinical importance:** Clear role assignment and closed-loop communication reduce uncertainty during emergency teamwork. In an actual emergency, follow the local response protocol immediately rather than waiting for another group member to help.
 
 **Exam clue / memory trick:** Many observers, someone else will act = diffusion.
 
@@ -73,16 +73,16 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Ethnocentrism
 - **D.** Cultural lag
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Cultural relativism**
 
-- **A.** Sahi: Cultural relativism ka matlab custom ko uske own social context mein samajhna hai. Iska matlab harmful practice ko approve karna nahi hai.
-- **B.** Galat: Xenocentrism mein doosre culture ko apne se superior maana jata hai. Yahan superiority ka judgment nahi hai.
-- **C.** Galat: Ethnocentrism mein apne culture ke standards se doosre culture ko judge kiya jata hai. Student pehle local meaning samajh raha hai.
-- **D.** Galat: Cultural lag technology ya material culture badalne ke baad norms ke comparatively slow adjustment ko kehte hain.
+- **A.** Correct: Cultural relativism means understanding a custom in its own social context. It does not mean approving harmful practices.
+- **B.** Incorrect: Xenocentrism means regarding another culture as superior to one's own. No judgment of superiority appears here.
+- **C.** Incorrect: Ethnocentrism involves judging another culture by the standards of one's own culture. The student is first trying to understand the local meaning.
+- **D.** Incorrect: Cultural lag describes the relatively slow adjustment of norms after changes in technology or material culture.
 
-**Basic concept and clinical importance:** Patient ki cultural preference samajhne se respectful communication improve hota hai. Safety, consent aur applicable law phir bhi maintain karna hai.
+**Basic concept and clinical importance:** Understanding a patient’s cultural preferences improves respectful communication. Safety, consent and applicable law must still be maintained.
 
 **Exam clue / memory trick:** Local context first.
 
@@ -101,16 +101,16 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** The private discussion illustrates role exit as volunteers disengage from an established social identity.
 - **D.** The public interaction and private preparation illustrate front-stage and back-stage regions respectively.
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. The public interaction and private preparation illustrate front-stage and back-stage regions respectively.**
 
-- **A.** Galat: Anticipatory socialization mein future group ya status ke norms pehle se seekhe jaate hain. Yahan volunteers current role ke liye private preparation kar rahe hain, naye status ki entry ka evidence nahi hai.
-- **B.** Galat: Role conflict mein alag roles ki incompatible demands takraati hain. Yahan same volunteer role mein audience ke saamne performance aur private preparation dikhayi gayi hai, do conflicting statuses nahi.
-- **C.** Galat: Role exit mein person established role ya identity se disengage karta hai. Private discussion ke baad bhi volunteers apna role continue kar rahe hain, isliye role exit ka evidence nahi hai.
-- **D.** Sahi: Goffman social interaction ko stage se compare karte hain. Front stage audience ke samne performance hai, back stage us performance ki private preparation ka region hai.
+- **A.** Incorrect: Anticipatory socialization involves learning the norms of a future group or status in advance. The volunteers are preparing for their current role, with no evidence that they are entering a new status.
+- **B.** Incorrect: Role conflict occurs when incompatible demands from different roles clash. Here, public performance and private preparation occur within the same volunteer role.
+- **C.** Incorrect: Role exit means disengaging from an established role or identity. The volunteers continue their role after the private discussion.
+- **D.** Correct: Goffman compares social interaction to a stage. The front stage involves performance before an audience; the back stage is the region of private preparation for that performance.
 
-**Basic concept and clinical importance:** Professional demeanor aur private preparation ka difference samajhna useful hai, lekin honesty aur patient confidentiality dono settings mein compulsory hain.
+**Basic concept and clinical importance:** Understanding the difference between professional demeanor and private preparation is useful, but honesty and patient confidentiality are required in both settings.
 
 **Exam clue / memory trick:** Audience = front. Preparation = back.
 
@@ -129,16 +129,16 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Social stratification
 - **D.** Subculture
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Subculture**
 
-- **A.** Galat: Mobility social position mein movement hai, distinctive customs wale group ki classification nahi.
-- **B.** Galat: Counterculture dominant norms ya values ka active rejection karti hai. Stem mein rejection required nahi hai.
-- **C.** Galat: Stratification resources aur social positions ki hierarchical ranking hai, cultural subgroup ka naam nahi.
-- **D.** Sahi: Subculture wider society ke andar distinctive shared interests ya customs wala group hai. Dominant culture ko oppose karna necessary nahi hai.
+- **A.** Incorrect: Social mobility refers to movement in social position; it does not classify a group with distinctive customs.
+- **B.** Incorrect: A counterculture actively rejects dominant norms or values. Rejection is not required by the question.
+- **C.** Incorrect: Social stratification is the hierarchical ranking of resources and social positions, not the name of a cultural subgroup.
+- **D.** Correct: A subculture is a group within a wider society with distinctive shared interests or customs. It does not have to oppose the dominant culture.
 
-**Basic concept and clinical importance:** Patients ke group membership ke basis par fixed assumptions na banayein. Individual preference poochhein.
+**Basic concept and clinical importance:** Do not make fixed assumptions based on patients’ group membership. Ask about individual preferences.
 
 **Exam clue / memory trick:** Sub = within larger culture.
 
@@ -157,16 +157,16 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Dyad
 - **D.** Category
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Dyad**
 
-- **A.** Galat: Triad teen interacting members ka group hai, do ka nahi.
-- **B.** Galat: Aggregate ek jagah maujood logon ka collection ho sakta hai, defined two-member interaction zaroori nahi.
-- **C.** Sahi: Dyad do logon ka group hota hai. Ek member leave kare to original two-person group khatam ho jata hai.
-- **D.** Galat: Category shared characteristic ke basis par classify karti hai. Members ka interact karna zaroori nahi.
+- **A.** Incorrect: A triad consists of three interacting members, not two.
+- **B.** Incorrect: An aggregate can be a collection of people in one place without requiring defined interaction between two members.
+- **C.** Correct: A dyad is a group of two people. If one member leaves, the original two-person group ceases to exist.
+- **D.** Incorrect: A category classifies people according to a shared characteristic; its members do not have to interact.
 
-**Basic concept and clinical importance:** Two-person interaction ko samajhna nurse-patient communication ke interpersonal context mein useful hai.
+**Basic concept and clinical importance:** Understanding two-person interaction helps in the interpersonal context of nurse-patient communication.
 
 **Exam clue / memory trick:** Di/dy = two. Tri = three.
 
@@ -185,16 +185,16 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Sensory adaptation to a constant stimulus
 - **D.** Reduced visual acuity established by testing
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Inattentional blindness**
 
-- **A.** Sahi: Inattentional blindness mein attention ek task par focused hone se otherwise visible unexpected stimulus notice nahi hota.
-- **B.** Galat: Retroactive interference mein newer learning purani information ke recall ko disrupt karti hai. Is task mein recall interference demonstrate nahi hua.
-- **C.** Galat: Sensory adaptation steady stimulation ki sensitivity kam hone se related hai. Yahan unexpected visible icon ko attention nahi mila.
-- **D.** Galat: Visual acuity test ki information nahi di gayi. Missed icon alone se visual impairment diagnose nahi kar sakte.
+- **A.** Correct: In inattentional blindness, attention is focused on one task, so an otherwise visible unexpected stimulus goes unnoticed.
+- **B.** Incorrect: Retroactive interference occurs when newer learning disrupts recall of older information. This task does not demonstrate recall interference.
+- **C.** Incorrect: Sensory adaptation involves reduced sensitivity to steady stimulation. Here, the unexpected visible icon did not receive attention.
+- **D.** Incorrect: No visual acuity test information is provided. Missing an icon alone does not establish visual impairment.
 
-**Basic concept and clinical importance:** Interruptions aur narrow attention se simulated errors ho sakte hain. Standard verification steps aur interruption management use karna important hai.
+**Basic concept and clinical importance:** Interruptions and narrow attention can contribute to simulated errors. Standard verification steps and interruption management are important.
 
 **Exam clue / memory trick:** Visible but unattended.
 
@@ -213,16 +213,16 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Hierarchy of authority
 - **D.** Impersonality in rule application
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Impersonality in rule application**
 
-- **A.** Galat: Charismatic authority leader ki exceptional personal qualities mein followers ke belief par based hoti hai. Equal eligibility criteria personal charisma par based nahi hain.
-- **B.** Galat: Division of labor work ko specialized roles mein divide karta hai. Yahan admissions decision ka fairness focus hai.
-- **C.** Galat: Hierarchy authority levels aur reporting chain batati hai. Scenario mein superior-subordinate reporting ka comparison nahi hai.
-- **D.** Sahi: Impersonality ka ideal personal favoritism ke bajay consistent role-based rules apply karna hai. Iska matlab empathy ki kami nahi hai.
+- **A.** Incorrect: Charismatic authority depends on followers’ belief in a leader’s exceptional personal qualities. Applying equal eligibility criteria does not depend on personal charisma.
+- **B.** Incorrect: Division of labor divides work into specialized roles. The focus here is fairness in an admissions decision.
+- **C.** Incorrect: Hierarchy describes levels of authority and the reporting chain. The scenario does not compare superior and subordinate reporting relationships.
+- **D.** Correct: Impersonality in rule application means applying consistent role-based rules rather than personal favoritism. It does not mean lacking empathy.
 
-**Basic concept and clinical importance:** Nursing services mein consistent policy aur individualized clinical need dono ko respect karna chahiye.
+**Basic concept and clinical importance:** Nursing services should respect both consistent policy and individual clinical needs.
 
 **Exam clue / memory trick:** Same rule, no personal favoritism.
 
@@ -241,16 +241,16 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Social sanction
 - **D.** Achieved status
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Culture shock**
 
-- **A.** Sahi: Culture shock unfamiliar cultural norms ke beech confusion ya discomfort ko describe karta hai. Experience har person mein different ho sakta hai.
-- **B.** Galat: Cultural diffusion ideas ya practices ka groups ke beech spread hona hai, individual disorientation nahi.
-- **C.** Galat: Social sanction kisi behavior par social reward ya penalty hai. Unfamiliar norms ka adjustment experience alag hai.
-- **D.** Galat: Achieved status effort ya achievement se acquired position hai, adjustment difficulty ka term nahi.
+- **A.** Correct: Culture shock describes confusion or discomfort among unfamiliar cultural norms. Individual experiences may differ.
+- **B.** Incorrect: Cultural diffusion is the spread of ideas or practices between groups, not individual disorientation.
+- **C.** Incorrect: A social sanction is a social reward or penalty for behavior. Adjusting to unfamiliar norms is a different experience.
+- **D.** Incorrect: Achieved status is a position acquired through effort or achievement, not a term for adjustment difficulties.
 
-**Basic concept and clinical importance:** New environment mein orientation, interpreter support aur respectful explanation patient aur staff dono ko help kar sakte hain.
+**Basic concept and clinical importance:** Orientation, interpreter support and respectful explanations can help patients and staff adjust to a new environment.
 
 **Exam clue / memory trick:** New cultural setting, unfamiliar rules.
 
@@ -269,16 +269,16 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** False consensus in which each learner correctly estimates majority opposition
 - **D.** Social loafing in an unidentifiable group task
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Pluralistic ignorance**
 
-- **A.** Galat: Informational influence mein dusron ki information ko evidence maana jata hai, lekin yahan key fact group ki actual private opinion ka systematic wrong estimate hai.
-- **B.** Sahi: Pluralistic ignorance mein many members apne private views ko uncommon samajhte hain jabki actually others bhi similar views rakhte hain. Anonymous survey misperception reveal kar sakta hai.
-- **C.** Galat: False consensus generally apni view ko dusron mein zyada common assume karna hai. Yahan learners majority opposition ko underestimate kar rahe hain. Correct estimate bhi nahi hai.
-- **D.** Galat: Social loafing group effort kam hone ka phenomenon hai. Stem opinion distribution ki incorrect perception assess karta hai, effort nahi.
+- **A.** Incorrect: Informational influence involves treating others’ information as evidence, but the key fact here is a systematic misestimate of the group’s actual private opinions.
+- **B.** Correct: In pluralistic ignorance, many members believe their private views are uncommon even though others actually hold similar views. An anonymous survey can reveal the misperception.
+- **C.** Incorrect: False consensus generally involves assuming that one’s own view is more common among others. Here, learners underestimate majority opposition; their estimate is not accurate.
+- **D.** Incorrect: Social loafing is reduced individual effort in a group task. The question concerns incorrect perceptions of opinion distribution, not effort.
 
-**Basic concept and clinical importance:** Confidential feedback channels aur psychological safety concerns ko express karne mein support karte hain. Actual survey evidence ke bina staff opinions assume na karein.
+**Basic concept and clinical importance:** Confidential feedback channels and psychological safety support the expression of concerns. Do not assume staff opinions without actual survey evidence.
 
 **Exam clue / memory trick:** Private majority mistaken about public norm.
 
@@ -297,16 +297,16 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Intergenerational mobility
 - **D.** Role conflict
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Status inconsistency**
 
-- **A.** Galat: structural mobility mein society ki economic ya institutional structure badalne se bahut logon ki class position change hoti hai. Yahan kisi society-wide change ka description nahi hai.
-- **B.** Sahi: education, occupation aur income jaise status dimensions ek hi individual mein alag-alag rank dikha sakte hain. High educational qualification ke saath low income aur occupational prestige status inconsistency ka example hai.
-- **C.** Galat: intergenerational mobility alag family generations ki social position compare karti hai. Yahan ek hi person ki current status dimensions compare ho rahi hain.
-- **D.** Galat: role conflict do ya adhik social roles ki incompatible expectations se hota hai. Yahan conflicting duties nahi, status rankings ka mismatch hai.
+- **A.** Incorrect: Structural mobility occurs when broad economic or institutional changes alter the class positions of many people. No society-wide change is described.
+- **B.** Correct: Status dimensions such as education, occupation and income can produce different ranks for the same individual. High education alongside low income and occupational prestige illustrates status inconsistency.
+- **C.** Incorrect: Intergenerational mobility compares social positions across family generations. Here, the current status dimensions of one person are compared.
+- **D.** Incorrect: Role conflict involves incompatible expectations from two or more social roles. The issue is a mismatch in status rankings, not conflicting duties.
 
-**Basic concept and clinical importance:** Education dekhkar patient ki financial resources assume nahi karni chahiye. Affordability aur access ki individual assessment zaroori hai.
+**Basic concept and clinical importance:** Do not assume a patient’s financial resources from educational qualifications. Assess affordability and access individually.
 
 **Exam clue / memory trick:** Different ranks across status dimensions = status inconsistency.
 
@@ -325,16 +325,16 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Retrieval practice
 - **D.** Elaborative encoding through new associations
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Retrieval practice**
 
-- **A.** Galat: maintenance rehearsal information ko baar-baar repeat karke temporarily active rakh sakti hai. Closed book se learned answer actively nikalna sirf text reread karna nahi hai.
-- **B.** Galat: stimulus generalization mein learned response similar stimuli tak extend hota hai. Definitions ko memory se recall karne ka mechanism yeh nahi hai.
-- **C.** Sahi: retrieval practice mein answer ko memory se actively produce kiya jata hai. Repeated retrieval later retention ko improve kar sakta hai. Accuracy check se galat recall ko identify karke correct kar sakte hain.
-- **D.** Galat: elaborative encoding mein new information ko meaningful existing knowledge se joda jata hai. Scenario explicitly naye associations banane ke bajay already learned answers recall karne ka hai.
+- **A.** Incorrect: Maintenance rehearsal can keep information temporarily active through repeated repetition. Actively producing a learned answer with the book closed is more than rereading text.
+- **B.** Incorrect: Stimulus generalization occurs when a learned response extends to similar stimuli. This is not the mechanism for recalling definitions from memory.
+- **C.** Correct: Retrieval practice involves actively producing an answer from memory. Repeated retrieval can improve later retention, and checking accuracy helps identify and correct mistakes.
+- **D.** Incorrect: Elaborative encoding connects new information with meaningful existing knowledge. The scenario specifically describes recalling already learned answers rather than forming new associations.
 
-**Basic concept and clinical importance:** Study mein active recall useful hai, par real nursing care mein drug dose aur safety-critical steps ko approved references se independently verify karna zaroori hai.
+**Basic concept and clinical importance:** Active recall is useful for studying, but medication doses and safety-critical steps should be independently checked against approved references in real nursing care.
 
 **Exam clue / memory trick:** Close book, recall, check = retrieval practice.
 
@@ -353,16 +353,16 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Spontaneous recovery after a rest interval
 - **D.** Dishabituation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Dishabituation**
 
-- **A.** Galat: stimulus discrimination mein different stimuli par different learned responses develop hote hain. Yahan main finding original tone par response ka wapas badhna hai.
-- **B.** Galat: conditioned response ki extinction mein previously paired stimulus ko expected event ke bina present karne se learned response kam hota hai. Is demonstration mein koi conditioning pairing nahi hai.
-- **C.** Galat: spontaneous recovery mein rest interval ke baad response wapas aa sakta hai. Yahan explicitly different stimulus dene ke baad original tone par renewed response assess hua hai.
-- **D.** Sahi: habituation repeated stimulus par response kam hone ko kehte hain, jab yeh change sensory adaptation ya fatigue se explain na ho. Different stimulus ke baad original stimulus ka habituated response badhna dishabituation hai.
+- **A.** Incorrect: Stimulus discrimination involves developing different learned responses to different stimuli. The key finding here is the renewed response to the original tone.
+- **B.** Incorrect: Extinction of a conditioned response occurs when a previously paired stimulus is presented without the expected event, reducing the learned response. No conditioning pairing is described.
+- **C.** Incorrect: Spontaneous recovery can occur after a rest interval. This demonstration specifically presents another stimulus before assessing the renewed response to the original tone.
+- **D.** Correct: Habituation is a reduced response to repeated stimulation when the change cannot be explained by sensory adaptation or fatigue. An increased response to the original, habituated stimulus after another stimulus is dishabituation.
 
-**Basic concept and clinical importance:** Yeh nonclinical learning demonstration hai. Is concept ko patient alarm ignore karne ka justification nahi banana chahiye. Clinical alarms ko policy ke according assess karein.
+**Basic concept and clinical importance:** This is a nonclinical learning demonstration. It must not be used to justify ignoring patient alarms; assess clinical alarms according to policy.
 
 **Exam clue / memory trick:** New stimulus restores response to old stimulus = dishabituation.
 
@@ -381,16 +381,16 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** The result establishes that the central executive has no role in either task
 - **D.** Both interference effects demonstrate loss of information from permanent semantic memory
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Temporary verbal and spatial maintenance rely on partly separable working-memory subsystems**
 
-- **A.** Sahi: phonological loop temporary verbal aur speech-based information maintain karta hai. Visuospatial sketchpad visual patterns aur locations maintain karta hai. Matched secondary tasks ka selective interference in partly separate systems ke model ke compatible hai, par ek experiment se complete independence prove nahi hoti.
-- **B.** Galat: agar dono tasks exclusively identical verbal store par depend karte, selective spatial interference ko explain karna difficult hota. Observed pattern modality-specific maintenance ke favour mein hai.
-- **C.** Galat: central executive attention aur coordination support karta hai. Selective interference ka result yeh prove nahi karta ki executive processes bilkul involved nahi hain.
-- **D.** Galat: experiment immediate temporary recall assess karta hai. Isse established facts aur meanings wali long-term semantic memory ke permanent loss ka conclusion nahi nikal sakte.
+- **A.** Correct: The phonological loop maintains temporary verbal and speech-based information. The visuospatial sketchpad maintains visual patterns and locations. Selective interference from matched secondary tasks is consistent with partly separate systems, but one experiment does not prove complete independence.
+- **B.** Incorrect: If both tasks relied exclusively on the same verbal store, selective spatial interference would be difficult to explain. The observed pattern supports modality-specific maintenance.
+- **C.** Incorrect: The central executive supports attention and coordination. Selective interference does not prove that executive processes are entirely absent.
+- **D.** Incorrect: The experiment assesses immediate temporary recall. It does not establish permanent loss of established facts and meanings from long-term semantic memory.
 
-**Basic concept and clinical importance:** Complex instructions ko manageable steps mein present karna aur written aids use karna working-memory demand kam kar sakta hai. Individual cognitive assessment ke bina experimental result se diagnosis nahi karna chahiye.
+**Basic concept and clinical importance:** Presenting complex instructions in manageable steps and using written aids can reduce working-memory demands. Do not make a diagnosis from an experimental result without individual cognitive assessment.
 
 **Exam clue / memory trick:** Verbal loop, spatial sketchpad, executive coordination.
 
@@ -409,18 +409,18 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Role conflict
 - **D.** Anticipatory socialization
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Role exit**
 
-- **A.** Sahi: role exit mein person apne important former role se disengage karta hai aur us role ke experience ko dhyan mein rakhkar new identity develop karta hai. Ebaugh ne is process ko systematically describe kiya.
-- **B.** Galat: role strain ek hi ongoing role ki multiple demands manage karne mein difficulty hai. Yahan former role chhodkar identity rebuild ho rahi hai.
-- **C.** Galat: role conflict do ya adhik roles ki incompatible expectations se related hai. Is example mein simultaneous conflicting responsibilities nahi di gayi hain.
-- **D.** Galat: anticipatory socialization future role ke norms pehle se seekhna hai. Yahan focus former central role se exit aur identity transition par hai.
+- **A.** Correct: Role exit involves disengaging from an important former role and developing a new identity while acknowledging the experience of that role. Ebaugh systematically described this process.
+- **B.** Incorrect: Role strain involves difficulty managing multiple demands within one ongoing role. Here, the person leaves a former role and rebuilds her identity.
+- **C.** Incorrect: Role conflict concerns incompatible expectations from two or more roles. No simultaneous conflicting responsibilities are described.
+- **D.** Incorrect: Anticipatory socialization means learning future role norms in advance. The focus here is exit from a former central role and the subsequent identity transition.
 
-**Basic concept and clinical importance:** Retirement ya prolonged illness ke baad meaningful roles badal sakte hain. Patient ki preferences aur identity ko respect karke adjustment support karein.
+**Basic concept and clinical importance:** Meaningful roles can change after retirement or prolonged illness. Respect the patient’s preferences and identity while supporting adjustment.
 
-**Exam clue / memory trick:** Former central role se disengagement aur new identity = role exit.
+**Exam clue / memory trick:** Disengagement from a former central role and development of a new identity = role exit.
 
 **Reference:** https://press.uchicago.edu/ucp/books/book/chicago/B/bo5952245.html
 
@@ -437,16 +437,16 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Recency effect
 - **D.** Source-monitoring error
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Recency effect**
 
-- **A.** Galat: primacy effect list ke shuru ke items ka relatively better recall hai. Question final items ki advantage pooch raha hai.
-- **B.** Galat: retroactive interference mein baad mein seekhi information earlier learning ke recall mein interfere karti hai. Yahan list position ki recall advantage identify karni hai.
-- **C.** Sahi: immediate free recall mein list ke end ke items middle ke items se zyada yaad reh sakte hain. Is serial-position advantage ko recency effect kehte hain.
-- **D.** Galat: source-monitoring error information ke origin ko galat identify karna hai. Yahan origin attribution assess nahi hui.
+- **A.** Incorrect: The primacy effect is relatively better recall of the first items in a list. The question asks about the advantage for the last items.
+- **B.** Incorrect: Retroactive interference occurs when later learning interferes with recall of earlier learning. Here, the advantage relates to item position in a list.
+- **C.** Correct: In immediate free recall, items at the end of a list may be recalled better than middle items. This serial-position advantage is called the recency effect.
+- **D.** Incorrect: A source-monitoring error is incorrectly identifying the origin of information. The experiment does not assess source attribution.
 
-**Basic concept and clinical importance:** Patient education mein key points ko structured format mein repeat karein aur teach-back se understanding verify karein. Sirf last mein information dene se lasting retention guarantee nahi hoti.
+**Basic concept and clinical importance:** Repeat key points in a structured format during patient education and verify understanding through teach-back. Giving information only at the end does not guarantee lasting retention.
 
 **Exam clue / memory trick:** Recency = recently presented last items.
 
@@ -465,18 +465,18 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Structural mobility guarantees a higher occupational rank when a new contact is formed
 - **D.** A weak tie can connect otherwise less-connected networks and convey nonredundant information
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. A weak tie can connect otherwise less-connected networks and convey nonredundant information**
 
-- **A.** Galat: weak ties ki information access advantage ka matlab yeh nahi ki emotional support hamesha strong relationships se better hoti hai.
-- **B.** Galat: close group membership bahar ki information access ko necessarily block nahi karti. Individual ke multiple network connections ho sakte hain.
-- **C.** Galat: structural mobility economic ya institutional changes se social position movement ko describe karti hai. Ek contact job opportunity bata sakta hai par appointment ya promotion guarantee nahi karta.
-- **D.** Sahi: Granovetter ke weak ties framework mein different social circles ko connect karne wale acquaintances nayi information provide kar sakte hain. Yahan acquaintance ki network position se opportunity ki nonredundant information mili. Har weak tie bridge ho, yeh zaroori nahi.
+- **A.** Incorrect: The information-access advantage of weak ties does not mean they always provide better emotional support than stronger relationships.
+- **B.** Incorrect: Membership of a close group does not necessarily block access to outside information. Individuals can have multiple network connections.
+- **C.** Incorrect: Structural mobility describes changes in social position owing to economic or institutional changes. A contact may share an opportunity but cannot guarantee appointment or promotion.
+- **D.** Correct: In Granovetter’s weak-ties framework, acquaintances who connect different social circles can provide new information. Here, the acquaintance’s network position provided nonredundant information about an opportunity. Not every weak tie necessarily acts as a bridge.
 
-**Basic concept and clinical importance:** Community outreach mein diverse trusted contacts se information reach improve ho sakti hai. Official service eligibility aur source reliability verify karni chahiye.
+**Basic concept and clinical importance:** Diverse trusted contacts can extend the reach of information during community outreach. Verify official service eligibility and the reliability of information sources.
 
-**Exam clue / memory trick:** Different circles ko jodne wali tie nayi information la sakti hai.
+**Exam clue / memory trick:** A tie connecting different circles can bring new information.
 
 **Reference:** https://www.journals.uchicago.edu/doi/10.1086/225469 and https://www.annualreviews.org/content/journals/10.1146/annurev-soc-030921-034152
 
@@ -493,18 +493,18 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** The result demonstrates that immediate working-memory capacity is identical for every participant
 - **D.** The reversal proves that all learned information was lost from long-term memory
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Memory performance depends partly on the correspondence between encoding operations and retrieval demands**
 
-- **A.** Galat: meaningful encoding aksar retention improve karti hai, lekin experimental reversal dikhata hai ki specific retrieval demand se encoding strategy ki relative effectiveness badal sakti hai.
-- **B.** Sahi: transfer-appropriate processing ke hisaab se encoding ke time performed mental operations aur later test ki required operations ka match performance influence karta hai. Meaning-focused learning ordinary recognition mein useful ho sakti hai, jabki sound-focused learning rhyme-based test mein relative advantage de sakti hai.
-- **C.** Galat: task groups ki memory performance compare karta hai. Isse har participant ki working-memory capacity identical hone ka conclusion nahi nikal sakte.
-- **D.** Galat: dono groups test par kuch information recognize kar rahe hain. Relative performance difference complete long-term memory loss prove nahi karta.
+- **A.** Incorrect: Meaningful encoding often improves retention, but the experimental reversal shows that specific retrieval demands can change the relative effectiveness of encoding strategies.
+- **B.** Correct: Transfer-appropriate processing proposes that the match between the mental operations used during encoding and those required by the later test influences performance. Meaning-focused learning may help ordinary recognition, while sound-focused learning may provide a relative advantage on a rhyme-based test.
+- **C.** Incorrect: The experiment compares the groups’ memory performance; it does not establish identical working-memory capacity for every participant.
+- **D.** Incorrect: Both groups recognize some information during testing. The relative performance difference does not prove complete loss from long-term memory.
 
-**Basic concept and clinical importance:** Nursing exam preparation mein factual recall ke saath case interpretation aur safe skills application bhi practice karein. Ek laboratory memory result ko clinical competence ki guarantee na samjhein.
+**Basic concept and clinical importance:** In nursing exam preparation, practise factual recall, interpreting cases and applying skills safely. A laboratory memory result does not guarantee clinical competence.
 
-**Exam clue / memory trick:** Encoding task aur retrieval task ka match matters.
+**Exam clue / memory trick:** The match between encoding and retrieval tasks matters.
 
 **Reference:** https://eric.ed.gov/?id=EJ171929 and https://doi.org/10.1016/S0022-5371(77)80016-9
 
@@ -521,18 +521,18 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Role exit
 - **D.** Homophily
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Homophily**
 
-- **A.** Galat: social mobility ka matlab social position mein movement hota hai. Do logon ke similar background ki wajah se unke beech relationship banne ko mobility nahi kehte.
-- **B.** Galat: cultural diffusion mein ideas, customs ya practices ek group se doosre group tak spread hoti hain. Similar logon ke beech relationship banne ka pattern alag concept hai.
-- **C.** Galat: role exit mein person apne important former social role se disengage karta hai aur new identity develop karta hai. Yahan existing role chhodne ki baat nahi ho rahi hai.
-- **D.** Sahi: homophily mein similar characteristics wale logon ke beech social connections comparatively zyada milte hain. Jaise ek hi occupation ya educational background wale log ek network mein zyada connected ho sakte hain. Yeh pattern personal preference aur logon ko milne ke available opportunities, dono se influence ho sakta hai.
+- **A.** Incorrect: Social mobility refers to movement in social position. Forming relationships because of similar backgrounds is not social mobility.
+- **B.** Incorrect: Cultural diffusion is the spread of ideas, customs or practices from one group to another. The pattern of similar people forming relationships is a different concept.
+- **C.** Incorrect: Role exit involves disengaging from an important former social role and developing a new identity. No role departure is described.
+- **D.** Correct: Homophily is the tendency for social connections to occur relatively more often among people with similar characteristics. For example, people of the same occupation or educational background may be more connected in a network. Both personal preferences and available opportunities to meet others can influence this pattern.
 
-**Basic concept and clinical importance:** Community nurse ko sirf apne familiar social network tak health information limited nahi rakhni chahiye. Alag-alag groups tak accessible information pahunchana bhi zaroori hai.
+**Basic concept and clinical importance:** Community nurses should not limit health information to familiar social networks. Accessible information should also reach different groups.
 
-**Exam clue / memory trick:** Similar characteristics aur frequent social connections homophily ka clue hain.
+**Exam clue / memory trick:** Similar characteristics and frequent social connections are clues to homophily.
 
 **Reference:** McPherson, Smith-Lovin and Cook, Annual Review of Sociology (2001): https://doi.org/10.1146/annurev.soc.27.1.415
 
@@ -549,18 +549,18 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Foot-in-the-door technique
 - **D.** Informational social influence
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Foot-in-the-door technique**
 
-- **A.** Galat: central-route persuasion mein person arguments aur evidence ko carefully evaluate karta hai. Scenario mein arguments ki quality nahi, pehle chhoti aur phir badi request ka order important hai.
-- **B.** Galat: door-in-the-face technique mein pehle relatively badi request di jaati hai, jiske refuse hone ke baad chhoti request rakhi jaati hai. Yahan sequence iska ulta hai.
-- **C.** Sahi: foot-in-the-door technique mein pehle small request par agreement lene ke baad larger request rakhi jaati hai. Pehle agreement se kuch situations mein baad ki request accept karne ki likelihood badh sakti hai. Iska matlab yeh nahi hai ki har person badi request accept karega.
-- **D.** Galat: informational social influence mein person doosron ke judgment ko useful information maan kar apna judgment change karta hai. Yahan peers ke knowledge par depend karne ki jagah requests ka gradual sequence diya gaya hai.
+- **A.** Incorrect: Central-route persuasion involves careful evaluation of arguments and evidence. The important feature here is the sequence from a small request to a larger one, not the quality of arguments.
+- **B.** Incorrect: Door-in-the-face involves making a larger request first and then a smaller request after the first is refused. The sequence here is the reverse.
+- **C.** Correct: Foot-in-the-door involves gaining agreement to a small request before making a larger request. Initial agreement may increase the likelihood of accepting the later request in some situations, but acceptance is not guaranteed.
+- **D.** Incorrect: Informational social influence occurs when someone regards other people’s judgment as useful information and changes their own judgment. The question describes a gradual sequence of requests rather than reliance on peers’ knowledge.
 
-**Basic concept and clinical importance:** Nursing mein patient ke pehle chhote agreement ko kisi doosre procedure ki consent nahi maana ja sakta. Har relevant decision ke liye patient ko information, choice aur refuse karne ka genuine opportunity dena chahiye.
+**Basic concept and clinical importance:** A patient's initial agreement to a small request must not be treated as consent to another procedure. For each relevant decision, give the patient information, choice and a genuine opportunity to refuse.
 
-**Exam clue / memory trick:** Pehle small request aur phir larger request foot-in-the-door technique ka pattern hai.
+**Exam clue / memory trick:** A small request followed by a larger one is the foot-in-the-door pattern.
 
 **Reference:** OpenStax Psychology 2e, Attitudes and Persuasion: https://openstax.org/books/psychology-2e/pages/12-3-attitudes-and-persuasion
 
@@ -577,18 +577,18 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Stimulus generalization across similar models
 - **D.** Scaffolding with gradually reduced assistance
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Scaffolding with gradually reduced assistance**
 
-- **A.** Galat: continuous reinforcement mein target response ke har occurrence ke baad reinforcement milta hai. Yahan har response par reward nahi diya ja raha hai. Instructor task complete karne ke liye temporary assistance provide kar raha hai.
-- **B.** Galat: Piaget ke accommodation concept mein person apne existing mental framework ko new experience ke hisaab se change karta hai. Scenario specific schema revision ki jagah instructor ke support aur uske gradual reduction ko describe karta hai.
-- **C.** Galat: stimulus generalization mein learned response similar stimuli tak extend hota hai. Yahan similar models par response transfer test nahi hua hai.
-- **D.** Sahi: scaffolding mein learner ko aise task ke liye temporary guidance milti hai jo woh akela abhi complete nahi kar sakta, lekin appropriate help se kar sakta hai. Jaise-jaise competence improve hoti hai, guidance ko gradually kam kiya jata hai. Yeh Vygotsky ki zone of proximal development ke educational application se related hai.
+- **A.** Incorrect: Continuous reinforcement means providing a reinforcing consequence after every occurrence of a target response. Here the instructor is not rewarding each response; the instructor is providing temporary help to complete the task.
+- **B.** Incorrect: Piaget's accommodation involves changing an existing mental framework to fit new experience. This situation describes the instructor's support and its gradual removal, rather than a particular change in the child's mental framework.
+- **C.** Incorrect: Stimulus generalization occurs when a learned response extends to similar stimuli. The exercise does not test whether the child's response transfers to similar models.
+- **D.** Correct: Scaffolding gives learners temporary guidance for a task they cannot yet complete alone but can manage with suitable help. The support is gradually removed as their skills improve. This is an educational application of Vygotsky's zone of proximal development.
 
-**Basic concept and clinical importance:** Nurse educator skills simulation mein learner ko uski current ability ke according support de sakti hai. Patient ke saath independent procedure karne ki permission se pehle actual competence aur institutional supervision requirements verify karni chahiye.
+**Basic concept and clinical importance:** Nurse educators can adjust simulation support to the learner's current abilities. Before allowing a learner to perform procedures independently on patients, verify actual competence and institutional supervision requirements.
 
-**Exam clue / memory trick:** Temporary help jo learner ke improvement ke saath kam ho, scaffolding ka clue hai.
+**Exam clue / memory trick:** Temporary support that decreases as learning improves is the clue to scaffolding.
 
 **Reference:** OpenStax Lifespan Development, Cognition in Early Childhood: https://openstax.org/books/lifespan-development/pages/5-3-cognition-in-early-childhood
 
@@ -605,18 +605,18 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** The result demonstrates that spacing repeated study sessions caused the improvement
 - **D.** Better recognition proves that the source of every remembered target was identified accurately
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Generating a target at initial encoding can improve its later memory compared with reading that target**
 
-- **A.** Sahi: generation effect ka matlab hai ki person khud target information generate karta hai, toh kuch learning conditions mein us information ka later memory performance sirf padhne se better ho sakta hai. Yahan word fragments complete karne aur complete words padhne ke beech comparison initial learning par hua. Equal presentation time aur unexpected recognition test is interpretation ko support karte hain, lekin yeh result har educational situation mein same advantage guarantee nahi karta.
-- **B.** Galat: retrieval practice mein already learned information ko memory se dobara nikalne ki practice hoti hai. Yahan targets pehli baar presented hue aur repeated post-learning recall sessions nahi hue. Isliye specific repeated retrieval explanation experiment ke design se support nahi hoti.
-- **C.** Galat: spacing effect mein learning ya practice ko time intervals ke across distribute kiya jata hai. Yahan repeated study sessions ke timing mein difference nahi diya gaya hai.
-- **D.** Galat: recognition ka matlab previously encountered item ko identify karna hai. Source memory mein yeh yaad karna hota hai ki information kahan ya kis condition mein mili thi. Better recognition se accurate source memory automatically prove nahi hoti.
+- **A.** Correct: The generation effect means that producing information oneself can, under some learning conditions, improve later memory compared with merely reading it. This experiment compares completing word fragments with reading full words during initial learning. Equal presentation times and the unexpected recognition test support that interpretation, although the same benefit is not guaranteed in every learning situation.
+- **B.** Incorrect: Retrieval practice involves recalling information already learned. Here the targets were encountered for the first time and there were no repeated recall sessions after learning, so repeated retrieval does not explain the difference.
+- **C.** Incorrect: The spacing effect involves distributing learning or practice across time intervals. There is no difference in the timing of repeated study sessions in this experiment.
+- **D.** Incorrect: Recognition means identifying an item encountered before. Source memory means remembering where or under which conditions it was encountered. Better recognition does not automatically demonstrate accurate source memory.
 
-**Basic concept and clinical importance:** Nursing student initial learning mein active completion exercises use kar sakta hai aur phir reliable study material se answer verify kar sakta hai. Unfamiliar medicine doses ya clinical instructions guess karke patient care mein apply nahi karne chahiye.
+**Basic concept and clinical importance:** Nursing students can use active completion exercises while learning and then verify the answers against reliable material. Never guess unfamiliar medication doses or clinical instructions when providing care.
 
-**Exam clue / memory trick:** Initial learning mein khud target generate karna aur later memory advantage generation effect ka pattern hai.
+**Exam clue / memory trick:** Producing a target during initial learning and remembering it better later is the generation-effect pattern.
 
 **Reference:** Slamecka and Graf (1978), The generation effect: Delineation of a phenomenon, https://doi.org/10.1037/0278-7393.4.6.592
 
@@ -633,18 +633,18 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Retroactive interference
 - **D.** Positive transfer
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Positive transfer**
 
-- **A.** Galat: spontaneous recovery mein extinguished response ek rest interval ke baad phir se dikh sakta hai. Yeh do learning tasks ke beech helpful transfer nahi hai.
-- **B.** Galat: negative transfer mein purani learning naye task mein rukawat ban sakti hai. Question mein purani skill se new performance improve ho rahi hai.
-- **C.** Galat: retroactive interference mein baad ki learning pehle seekhi information ko recall karne mein difficulty create karti hai. Yahan pehle ki learning naye task ko improve kar rahi hai.
-- **D.** Sahi: jab pehle seekhi hui skill naya task seekhne mein help karti hai, toh ise positive transfer kehte hain. Jaise basic arithmetic samajhne se naye calculation method ko seekhna aasaan ho sakta hai.
+- **A.** Incorrect: Spontaneous recovery occurs when an extinguished response reappears after a rest interval. It is not helpful transfer between two learning tasks.
+- **B.** Incorrect: Negative transfer occurs when prior learning interferes with a new task. Here the earlier skill improves performance instead.
+- **C.** Incorrect: Retroactive interference occurs when newer learning makes older information harder to recall. Here earlier learning improves performance on a new task.
+- **D.** Correct: Positive transfer occurs when an earlier skill helps someone learn a new task. For example, understanding basic arithmetic can make it easier to learn a new calculation method.
 
-**Basic concept and clinical importance:** Nursing learner basic skills ko naye simulation tasks mein apply kar sakta hai. Lekin actual equipment aur procedure ki differences ko verify karna aur required supervision lena zaroori hai.
+**Basic concept and clinical importance:** Nursing learners can apply basic skills to new simulation tasks, but they should check equipment and procedure differences and obtain required supervision.
 
-**Exam clue:** Jab earlier learning new learning ko facilitate karti hai, toh positive transfer identify karein.
+**Exam clue:** When earlier learning helps new learning, identify positive transfer.
 
 **Reference:** APA Dictionary of Psychology, transfer of training: https://dictionary.apa.org/transfer-of-training
 
@@ -661,18 +661,18 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Cultural diffusion
 - **D.** Anomie
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Anomie**
 
-- **A.** Galat: mechanical solidarity mein common beliefs aur similar ways of life logon ko ek social group mein jodte hain. Yahan shared norms ki regulating strength kam ho rahi hai.
-- **B.** Galat: formal social sanction recognized rules ke according diya gaya reward ya penalty hota hai. Yahan kisi particular reward ya penalty ki jagah broader social condition describe hui hai.
-- **C.** Galat: cultural diffusion ideas aur practices ke ek group se doosre group mein spread hone ko kehte hain. Yeh shared moral regulation kamzor hone ka specific term nahi hai.
-- **D.** Sahi: Durkheim ke framework mein anomie aisi social condition hai jahan common norms aur moral regulation kamzor ho jaate hain. Rapid social change ke dauran purane expectations toot sakte hain aur naye stable expectations abhi develop nahi hue hote.
+- **A.** Incorrect: Mechanical solidarity unites people through shared beliefs and similar ways of life. Here the influence of shared norms is weakening.
+- **B.** Incorrect: A formal social sanction is a reward or penalty given according to recognized rules. The question describes a wider social condition, not a specific reward or penalty.
+- **C.** Incorrect: Cultural diffusion is the spread of ideas and practices between groups. It is not the specific term for weakening shared moral regulation.
+- **D.** Correct: In Durkheim's framework, anomie describes a social condition where common norms and moral regulation become weak. During rapid change, earlier expectations may break down before new stable ones develop.
 
-**Basic concept and clinical importance:** Community mein rapid change ke baad nurse ko available support systems aur communication barriers samajhne chahiye. Anomie ek sociological concept hai, kisi individual ka clinical diagnosis nahi hai.
+**Basic concept and clinical importance:** After rapid community change, nurses should understand available support systems and communication barriers. Anomie is a sociological concept, not a clinical diagnosis of an individual.
 
-**Exam clue:** Durkheim ke context mein weakened social regulation se anomie yaad karein.
+**Exam clue:** For Durkheim, weakening social regulation is a clue to anomie.
 
 **Reference:** Open Yale Courses, Durkheim's Theory of Anomie: https://oyc.yale.edu/sociology/socy-151/lecture-23
 
@@ -689,18 +689,18 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Social facilitation of dominant responses, with possible impairment on unfamiliar tasks
 - **D.** Group polarization following discussion among participants
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Social facilitation of dominant responses, with possible impairment on unfamiliar tasks**
 
-- **A.** Galat: social loafing mein group task ke dauran individual effort kam ho sakta hai, especially jab personal contribution identify nahi hoti. Yahan har participant alag task perform kar raha hai aur individual score record ho raha hai.
-- **B.** Galat: informational conformity mein person doosron ki information ya judgment ke basis par apna answer badalta hai. Silent observers koi answer ya guidance nahi de rahe hain.
-- **C.** Sahi: social facilitation ke classical explanation mein doosron ki presence dominant response ko zyada likely bana sakti hai. Familiar task mein dominant response generally correct hota hai, lekin difficult new task mein dominant response incorrect bhi ho sakta hai. Is wajah se familiar performance improve aur unfamiliar performance impair ho sakti hai.
-- **D.** Galat: group polarization mein group discussion ke baad initially shared preference aur extreme ho sakti hai. Is experiment mein group discussion ya opinion change nahi diya gaya hai.
+- **A.** Incorrect: Social loafing means reducing one's effort during a group task, especially when individual contributions cannot be identified. Here each person works separately and receives an individual score.
+- **B.** Incorrect: Informational conformity means changing one's answer based on information or judgments from others. The silent observers provide no answers or guidance.
+- **C.** Correct: The classical explanation of social facilitation proposes that the presence of others can make a dominant response more likely. On a familiar task this response is usually correct, while on a new difficult task it may be incorrect. Familiar-task performance may improve and unfamiliar-task performance may decline.
+- **D.** Incorrect: Group polarization occurs when discussion makes a group's initial preference more extreme. This experiment includes no group discussion or change in opinions.
 
-**Basic concept and clinical importance:** Nurse educator ko unfamiliar skills ke liye supportive simulation aur graded supervision deni chahiye. Audience ke saamne performance alone se clinical competence ka final conclusion nahi nikalna chahiye.
+**Basic concept and clinical importance:** Nurse educators should offer supportive simulation and graded supervision for unfamiliar skills. Performance before an audience alone should not determine clinical competence.
 
-**Exam clue:** Individual performance par observers ka task-dependent effect social facilitation aur inhibition ka clue hai.
+**Exam clue:** A task-dependent effect of observers on individual performance suggests social facilitation or inhibition.
 
 **Reference:** OpenStax Psychology, Conformity, Compliance and Obedience: https://openstax.org/books/psychology/pages/12-4-conformity-compliance-and-obedience
 
@@ -717,18 +717,18 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Behavioral self-handicapping by creating an obstacle that provides a potential explanation for failure
 - **D.** Learned helplessness demonstrated by a belief that outcomes cannot be controlled
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Behavioral self-handicapping by creating an obstacle that provides a potential explanation for failure**
 
-- **A.** Galat: self-serving attribution mein person outcome ko apne self-image ke favour mein explain kar sakta hai. Is example mein score abhi nahi mila hai. Learner outcome se pehle jaan-boojhkar ek obstacle create kar raha hai.
-- **B.** Galat: defensive pessimism mein possible poor outcome anticipate karne wala person potential problems ko sochkar unke liye preparation kar sakta hai. Yahan learner available preparation intentionally skip kar raha hai.
-- **C.** Sahi: behavioral self-handicapping mein person evaluation se pehle apni performance mein rukawat create karta hai, taaki possible failure ko obstacle se explain kar sake. Yeh future attribution ko influence karne ki strategy hai. Is hypothetical example mein intention explicitly diya gaya hai, lekin real learner ki motivation sirf missed practice dekhkar assume nahi karni chahiye.
-- **D.** Galat: learned helplessness mein repeated uncontrollable experiences ke baad person ko lag sakta hai ki uski actions outcome change nahi kar sakti. Scenario mein learner specifically future failure ki explanation create kar raha hai.
+- **A.** Incorrect: Self-serving attribution can involve explaining an outcome in a way that protects one's self-image. The score has not been received yet; the learner is deliberately creating an obstacle before the outcome.
+- **B.** Incorrect: Defensive pessimism can involve anticipating poor outcomes and preparing for potential problems. Here the learner intentionally skips available preparation.
+- **C.** Correct: In behavioral self-handicapping, a person creates an obstacle before an evaluation so that a possible failure can be explained by that obstacle. This can influence later explanations of performance. The intention is stated in this hypothetical example, but a real learner's motives should not be assumed from skipped practice alone.
+- **D.** Incorrect: Learned helplessness can occur when repeated uncontrollable experiences lead a person to believe their actions cannot change outcomes. Here the learner specifically creates a potential explanation for future failure.
 
-**Basic concept and clinical importance:** Nurse educator missed practice ke reasons nonjudgmentally explore kar sakti hai aur accessible support offer kar sakti hai. Kisi learner ko ek observation se psychological label ya diagnosis nahi dena chahiye.
+**Basic concept and clinical importance:** Nurse educators can explore reasons for missed practice without judgment and offer accessible support. Do not give someone a psychological label or diagnosis based on a single observation.
 
-**Exam clue:** Evaluation se pehle deliberately obstacle create karna behavioral self-handicapping ka distinguishing clue hai.
+**Exam clue:** Deliberately creating an obstacle before an evaluation distinguishes behavioral self-handicapping.
 
 **Reference:** Behavioral self-handicapping and reduced practice effort, PubMed: https://pubmed.ncbi.nlm.nih.gov/11307707/ and https://pubmed.ncbi.nlm.nih.gov/40972370/
 
@@ -745,18 +745,18 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Retroactive interference
 - **D.** Sensory adaptation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. State-dependent memory**
 
-- **A.** Sahi: Jab learning aur recall ke waqt internal state milti-julti ho, toh kuch information ko yaad karna aasaan ho sakta hai. Is effect ko state-dependent memory kehte hain. Yeh guarantee nahi hai ki har memory isi tarah retrieve hogi.
-- **B.** Galat: Procedural memory mein practice se seekhe gaye kaam aur skills store hote hain, jaise shoelace baandhna. Question memory ki category nahi, balki recall ko support karne wali internal condition ke baare mein hai.
-- **C.** Galat: Retroactive interference mein baad mein seekhi information purani information ke recall mein rukawat ban sakti hai. Yahan nayi information se interference ka koi evidence nahi hai.
-- **D.** Galat: Sensory adaptation mein kisi constant stimulus ke prati sensitivity kam ho sakti hai. Yeh memory retrieval ke samay internal condition ke matching effect se alag process hai.
+- **A.** Correct: When a person's internal state is similar at learning and recall, some information may be easier to retrieve. This is state-dependent memory. It does not guarantee that every memory will be retrieved this way.
+- **B.** Incorrect: Procedural memory stores practiced skills, such as tying shoelaces. This question concerns an internal condition that helps recall, not a category of stored skills.
+- **C.** Incorrect: Retroactive interference occurs when newer information makes older information harder to remember. There is no evidence of interference from new information here.
+- **D.** Incorrect: Sensory adaptation means reduced sensitivity to a constant stimulus. That is different from a match between internal states at learning and retrieval.
 
-**Basic concept and clinical importance:** Nursing education mein learner ko different safe settings mein practice ka mauka dena useful hai. Kisi specific physiological state ko artificially create karna ya medicines badalna memory improve karne ka recommended tareeka nahi hai.
+**Basic concept and clinical importance:** Nursing learners can benefit from practice in different safe settings. Artificially inducing a specific physiological state or changing medication is not a recommended memory-improvement strategy.
 
-**Exam clue:** Internal state match ko state-dependent recall se jodo. External location match ko context-dependent recall kehte hain.
+**Exam clue:** A matching internal state suggests state-dependent recall; a matching external location suggests context-dependent recall.
 
 **Reference:** https://opentextbooks.concordia.ca/psyc205/chapter/memory-models-and-systems/
 
@@ -773,18 +773,18 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Stimulus discrimination
 - **D.** Extinction burst
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Extinction burst**
 
-- **A.** Galat: Spontaneous recovery mein pehle se extinguished response ek rest period ke baad kuch samay ke liye wapas aa sakta hai. Yahan extinction abhi shuru hui hai aur response turant badh raha hai.
-- **B.** Galat: Latent learning mein knowledge acquire ho sakti hai bina turant visible performance ke. Yahan learned response pehle se visible hai aur reinforcement hatne par uski frequency badli hai.
-- **C.** Galat: Stimulus discrimination mein learner alag stimuli ke beech difference samajh kar different response deta hai. Question mein reward ki availability badli hai, stimuli ke beech distinction nahi sikhaya gaya hai.
-- **D.** Sahi: Extinction burst mein previously reinforced response reward band hone ke baad kuch samay ke liye badh sakta hai. Yeh har situation mein hona zaroori nahi hai. Is experiment mein response ka pehle badhna aur phir kam hona isi pattern ko dikhata hai.
+- **A.** Incorrect: In spontaneous recovery, a previously extinguished response briefly returns after a rest period. Here extinction has just begun and the response increases immediately.
+- **B.** Incorrect: Latent learning is learning that occurs without immediate visible performance. Here a learned response is already visible and its frequency changes when reinforcement stops.
+- **C.** Incorrect: Stimulus discrimination involves learning to respond differently to different stimuli. The availability of the reward has changed; no distinction between stimuli is being taught.
+- **D.** Correct: An extinction burst is a temporary increase in a previously reinforced response after reinforcement stops. It does not happen in every situation. The initial increase followed by decline in this experiment illustrates this pattern.
 
-**Basic concept and clinical importance:** Behavioral concepts ko patient safety se alag samajhna zaroori hai. Clinical care mein pain, distress, call bell requests aur basic needs ko ignore karne ke liye extinction ka label kabhi use nahi karna chahiye.
+**Basic concept and clinical importance:** Behavioral concepts must never override patient safety. Do not use extinction as a reason to ignore pain, distress, call-bell requests or basic needs.
 
-**Exam clue:** Reward stop hone ke immediately baad temporary response increase ko extinction burst kehte hain.
+**Exam clue:** A temporary rise in a response immediately after reward stops is an extinction burst.
 
 **Reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC9458838/
 
@@ -801,18 +801,18 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Retroactive interference
 - **D.** Role strain
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Barnum effect**
 
-- **A.** Galat: Social facilitation mein doosre logon ki presence se task performance change ho sakti hai. Is example mein performance par observers ka effect nahi, general description ko personal samajhne ki tendency hai.
-- **B.** Sahi: Barnum effect mein vague aur broadly applicable personality statements ko person apne liye specifically accurate maan sakta hai. Sabko same description milne ke bawajood usse unique assessment samajhna isi tendency ko dikhata hai.
-- **C.** Galat: Retroactive interference mein nayi learning purani information ke recall mein rukawat ban sakti hai. Yahan pehle aur baad ki learning ke beech interference nahi dikhaya gaya hai.
-- **D.** Galat: Role strain mein ek social role ke andar multiple demands manage karna difficult ho sakta hai. Is scenario mein social responsibilities ki tension nahi hai.
+- **A.** Incorrect: Social facilitation concerns changes in task performance caused by the presence of others. This example concerns treating a general description as personally specific, not the effect of observers on performance.
+- **B.** Correct: The Barnum effect occurs when people accept vague, widely applicable personality statements as specifically accurate about themselves. Everyone receives the same description, yet believes it is a unique assessment.
+- **C.** Incorrect: Retroactive interference occurs when new learning makes earlier learning harder to recall. No interference between learning experiences is shown here.
+- **D.** Incorrect: Role strain means difficulty managing multiple demands within one social role. This example does not involve conflicting demands of social responsibilities.
 
-**Basic concept and clinical importance:** Nurse ko personality assessment ki validity aur qualified interpretation par dhyan dena chahiye. General statements ko validated individual diagnosis nahi samajhna chahiye.
+**Basic concept and clinical importance:** Nurses should consider whether personality assessments are valid and interpreted by qualified professionals. General statements should not be treated as validated individual diagnoses.
 
-**Exam clue:** Sabko same vague profile milne par bhi personal accuracy ka impression Barnum effect ka clue hai.
+**Exam clue:** Believing an identical vague profile is uniquely accurate about oneself is a clue to the Barnum effect.
 
 **Reference:** https://dictionary.apa.org/barnum-effect
 
@@ -829,18 +829,18 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** The group has generalized an acquired avoidance response from the earlier task to the new task
 - **D.** A previously reinforced action has undergone extinction after its learned consequence was withdrawn
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Prior uncontrollability may have reduced attempts to act when control became available**
 
-- **A.** Galat: Habituation mein repeated stimulus par response kam hota hai. Yahan critical difference earlier outcomes par action ka control tha, aur later task naya aur solvable hai. Sirf specific cues ki repeated exposure se pattern explain karne ka evidence nahi hai.
-- **B.** Sahi: Repeated uncontrollable outcomes ke baad person kabhi-kabhi available control ko use karne ki koshish kam kar sakta hai. Yeh learned helplessness ke classical interpretation ke saath compatible pattern hai. Lekin fatigue, task understanding aur motivation jaise alternative explanations bhi evaluate karne chahiye. Isse patient ya learner ka diagnosis nahi banaya ja sakta.
-- **C.** Galat: Generalized avoidance mein pehle acquired avoidance response similar situation mein transfer ho sakta hai. Scenario mein kisi successful avoidance response ki acquisition nahi dikhayi gayi hai. Prior uncontrollability ke baad available control use na karne ka pattern zyada directly relevant hai.
-- **D.** Galat: Operant extinction mein pehle reinforced response ka consequence milna band hota hai. Earlier task mein kisi action se outcome change hi nahi hota tha. Previously effective response aur uski reinforcement withdraw hone ka evidence nahi hai.
+- **A.** Incorrect: Habituation means a reduced response to repeated stimulation. The important difference here is prior control over outcomes, and the later task is new and solvable. Repeated exposure to specific cues alone is not shown to explain the pattern.
+- **B.** Correct: After repeated uncontrollable outcomes, people may sometimes make fewer attempts even when control becomes available. This pattern is compatible with classical learned helplessness. However, fatigue, understanding and motivation should also be considered; this finding cannot diagnose a patient or learner.
+- **C.** Incorrect: Generalized avoidance occurs when an acquired avoidance response transfers to a similar situation. The scenario does not show that a successful avoidance response was acquired. Fewer attempts after prior uncontrollability are more directly relevant.
+- **D.** Incorrect: Operant extinction involves withdrawal of the consequence that previously reinforced a response. No action changed the earlier task's outcomes. There is no evidence of a previously effective response whose reinforcement was withdrawn.
 
-**Basic concept and clinical importance:** Nurse ko learner ya patient ki participation kam hone par blame karne ke bajay barriers samajhne chahiye. Safe achievable tasks, real choices aur appropriate support se person ko apni available ability use karne ka mauka mil sakta hai.
+**Basic concept and clinical importance:** Rather than blaming learners or patients for reduced participation, nurses should explore barriers. Safe achievable tasks, genuine choices and appropriate support may help people use their existing abilities.
 
-**Exam clue:** Prior uncontrollability ke baad actual control available hone par bhi attempts kam hona classical learned helplessness paradigm ka clue hai.
+**Exam clue:** Fewer attempts after prior uncontrollability, even when control is available, is a clue to the classical learned helplessness paradigm.
 
 **Reference:** https://dictionary.apa.org/learned-helplessness
 
@@ -857,21 +857,21 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Memory consolidation occurs exclusively while a person is consciously repeating material.
 - **D.** Sleep can support the stabilization and consolidation of newly learned information.
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: D. Sleep can support the stabilization and consolidation of newly learned information.**
 
-**A. Incorrect:** Sleep learning ko support karti hai, lekin kisi fact ko permanently yaad rakhne ki guarantee nahi deti. Spaced revision, understanding aur retrieval practice ko continue karna chahiye.
+**A. Incorrect:** Sleep supports learning but does not guarantee permanent recall. Spaced revision, understanding and retrieval practice remain important.
 
-**B. Incorrect:** Sleep ke dauran din bhar ki har memory erase nahi hoti. Research ke according sleep newly learned information ko retain karne mein support kar sakti hai. Har detail yaad rahegi, aisi guarantee bhi nahi hai.
+**B. Incorrect:** Sleep does not erase every memory formed during the day. Research indicates that sleep may help retain new information, but retaining every detail is not guaranteed.
 
-**C. Incorrect:** Conscious repetition learning ka ek method hai, lekin consolidation sirf repetition ke waqt nahi hoti. Learning ke baad sleep aur quiet wakeful rest bhi memory stabilization mein contribute kar sakte hain.
+**C. Incorrect:** Conscious repetition is one way to learn, but consolidation is not limited to repetition. Sleep and quiet wakeful rest after learning may also contribute to memory stabilization.
 
-**D. Correct:** Jab hum kuch naya learn karte hain, toh us memory ko time ke saath stable banane ki process ko consolidation kehte hain. Sleep is process ko support kar sakti hai. Isliye study ke baad adequate sleep ko routine ka part banana helpful hai. Regular revision aur active recall ki importance bhi bani rehti hai.
+**D. Correct:** Consolidation is the process by which newly learned information becomes more stable over time. Sleep can support this process, so adequate sleep after study is helpful. Regular revision and active recall are still important.
 
 **Exam clue:** Sleep supports consolidation after learning, but it does not replace revision.
 
-**Clinical importance:** Patient education aur nursing training mein rest, alertness aur structured revision ko support karein. Acute clinical decisions ko sirf memory par depend na karein.
+**Clinical importance:** Support rest, alertness and structured revision in patient education and nursing training. Do not rely on memory alone for urgent clinical decisions.
 
 **Academic references:** https://pubmed.ncbi.nlm.nih.gov/25227928/ and https://pubmed.ncbi.nlm.nih.gov/34011516/
 
@@ -888,17 +888,17 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Retroactive interference
 - **D.** Attentional blink during rapid target identification
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: B. Change blindness**
 
-**A. Incorrect:** Sensory adaptation mein constant stimulation ke saath sensory response kam ho sakta hai, jaise watch ka pressure kuch der baad kam notice hona. Yahan do scenes ke beech object ki position change hui hai aur learner us change ko detect nahi kar raha.
+**A. Incorrect:** Sensory adaptation reduces a response to constant stimulation, such as gradually noticing the pressure of a watch less. Here an object's position changes between two scenes, but the learner does not detect the change.
 
-**B. Correct:** Change blindness mein person visual scene ke do views ke beech ka noticeable change miss kar sakta hai, especially jab brief interruption ho. Iska matlab yeh nahi ki learner ki eyesight kharab hai. Nursing simulation mein structured comparison aur documented observations important changes miss hone ka risk kam karne mein help karte hain.
+**B. Correct:** Change blindness means missing a noticeable change between two views, especially when a brief interruption separates them. It does not necessarily indicate poor eyesight. In nursing simulation, structured comparison and documented observations can help reduce the risk of missing important changes.
 
-**C. Incorrect:** Retroactive interference mein newly learned material purani learning ko recall karna difficult bana sakta hai. Is example mein key issue learning lists ka interference nahi, visual change detect karna hai.
+**C. Incorrect:** Retroactive interference occurs when newly learned material makes older learning difficult to recall. Here the issue is detecting a visual change, not interference between lists of learned information.
 
-**D. Incorrect:** Attentional blink ek specific rapid presentation task mein pehla target identify karne ke shortly baad doosra target miss hone se related hai. Is exercise mein main task successive scenes ke beech change compare karna hai.
+**D. Incorrect:** Attentional blink involves missing a second target shortly after identifying the first in certain rapid-presentation tasks. Here the main task is comparing successive scenes for changes.
 
 **Exam clue:** Look for a change between successive views, rather than a single missed target.
 
@@ -917,17 +917,17 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Availability heuristic
 - **D.** Social desirability bias
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: A. Sunk cost effect**
 
-**A. Correct:** Sunk cost woh expenditure hai jo ab recover nahi ho sakta. Agar future benefit same hai aur new option ka additional cost kam hai, toh already spent money akela old plan continue karne ka reason nahi hona chahiye. Nursing administration mein bhi future safety, benefit aur available resources evaluate karne chahiye, na ki past expenditure ke pressure mein unsafe ya ineffective plan continue karna.
+**A. Correct:** A sunk cost is money already spent that cannot be recovered. If future benefits are equal and the new option costs less to complete, past spending alone should not justify continuing the old plan. Nursing administration should assess future safety, benefits and resources rather than continue an unsafe or ineffective plan because of past spending.
 
-**B. Incorrect:** Fundamental attribution error mein doosre person ke behaviour ko explain karte waqt personality par excessive focus aur situation ko kam importance di ja sakti hai. Yahan kisi person's behaviour ki cause judge nahi ki ja rahi.
+**B. Incorrect:** Fundamental attribution error involves overemphasizing personality and underestimating situational factors when explaining another person's behavior. This scenario does not involve judging the cause of someone else's behavior.
 
-**C. Incorrect:** Availability heuristic mein easily yaad aane wale examples ke basis par frequency ya probability estimate ki ja sakti hai. Yahan member ka reason past investment hai, memorable examples nahi.
+**C. Incorrect:** The availability heuristic involves estimating frequency or probability from examples that readily come to mind. The member's stated reason is past expenditure, not memorable examples.
 
-**D. Incorrect:** Social desirability bias mein person aisa response de sakta hai jo socially acceptable lage. Stem mein member ne explicitly past investment ko reason banaya hai, approval paane ko nahi.
+**D. Incorrect:** Social desirability bias involves giving responses that appear socially acceptable. The member explicitly cites past investment, not a desire for approval.
 
 **Exam clue:** An unrecoverable past investment alone should not determine the best future action.
 
@@ -946,19 +946,19 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Correct numerical comprehension makes a framing effect unlikely, so the difference is best attributed to stable pre-existing preferences.
 - **D.** The group-level difference supports a framing influence despite comparable comprehension, without establishing a preference reversal within individual participants.
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: D. The group-level difference supports a framing influence despite comparable comprehension, without establishing a preference reversal within individual participants.**
 
-**A. Incorrect:** Do independent groups ke choice proportions different hone se individual participant ka response dono wordings par pata nahi chalta. Har participant ne sirf ek frame dekha hai. Is design se within-person preference reversal ka proportion establish nahi kar sakte.
+**A. Incorrect:** Different choice proportions in two independent groups do not reveal how individual participants would respond to both versions. Each person saw only one frame, so the experiment cannot establish the proportion who would reverse their own choice.
 
-**B. Incorrect:** Same 100 people mein 80 intended outcome achieve karte hain aur 20 nahi karte. Population, follow-up aur intervention same hain. Dono descriptions ek hi probability distribution ke complementary parts hain, alag underlying risk estimates nahi.
+**B. Incorrect:** Among the same 100 people, 80 achieve the outcome and 20 do not. The population, follow-up and intervention are identical. These are complementary parts of the same probability distribution, not different underlying risks.
 
-**C. Incorrect:** Numerical comprehension correct hone par bhi gain ya loss wording choice ko influence kar sakti hai. Random allocation pre-existing preference differences ko balance karne mein help karti hai, lekin chance differences completely exclude nahi karti. Sirf comprehension check ke basis par framing explanation reject nahi karna chahiye.
+**C. Incorrect:** Gain or loss wording may affect choices even when numerical comprehension is correct. Random allocation helps balance existing preferences, but cannot completely exclude chance differences. A correct comprehension check alone does not rule out a framing explanation.
 
-**D. Correct:** Framing effect mein equivalent outcome information ki presentation choice ko influence kar sakti hai. Randomly assigned groups aur comparable numerical comprehension se observed group-level choice difference framing interpretation ko support karta hai. Lekin har participant ne ek hi wording dekhi, isliye individual preference reversal establish nahi hota. Actual clinical consent mein nurse benefit aur nonbenefit ko same denominator aur time period ke saath neutrally explain kare, relevant harms, alternatives aur uncertainty bataye aur teach-back se understanding check kare. Patient ki voluntary choice aur decision-making capacity ko framing response ke basis par disregard nahi karna chahiye.
+**D. Correct:** The framing effect describes how presentation of equivalent outcome information can influence choices. Random allocation and comparable numerical understanding support a framing interpretation of the group-level difference. But each person saw only one wording, so individual preference reversal is not established. In actual consent discussions, explain benefits and nonbenefits neutrally using the same denominator and time frame, include relevant harms, alternatives and uncertainty, and check understanding through teach-back. Do not disregard a patient's voluntary choice or decision-making capacity based on a framing response.
 
-**Exam clue:** Equivalent probability aur correct comprehension ke bawajood choice change framing se related ho sakta hai. Between-group difference ko within-person reversal mat samjho.
+**Exam clue:** Equivalent probabilities may produce different choices despite correct comprehension. Do not confuse between-group differences with within-person reversals.
 
 **Clinical reference:** https://doi.org/10.1126/science.7455683
 
@@ -975,18 +975,18 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Statutory law
 - **D.** Formal occupational qualification
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Folkway**
 
-- **A.** Sahi: Folkway everyday social etiquette aur customary behavior ka informal norm hota hai. Is example mein greeting miss karne ko mildly impolite maana jata hai, lekin serious moral wrongdoing nahi.
-- **B.** Galat: Moral taboo kisi strongly prohibited behavior ko refer kar sakta hai. Question mein greeting miss karna sirf minor etiquette issue hai, serious prohibition nahi.
-- **C.** Galat: Statutory law legislatively enacted legal rule hota hai. Scenario mein greeting miss karne par legal violation nahi hoti.
-- **D.** Galat: Formal occupational qualification job ya profession ke entry criteria ko refer karti hai. Customary greeting kisi professional qualification ka example nahi hai.
+- **A.** Correct: A folkway is an informal norm of customary everyday behavior and etiquette. Missing a greeting is regarded as mildly impolite, not serious moral wrongdoing.
+- **B.** Incorrect: A moral taboo can describe behavior that is strongly prohibited. Missing this greeting is a minor etiquette issue, not a serious prohibition.
+- **C.** Incorrect: Statutory law is a legal rule enacted by a legislature. Missing the greeting does not violate any law in this situation.
+- **D.** Incorrect: A formal occupational qualification is a criterion for entering a job or profession. A customary greeting is not a professional qualification.
 
-**Basic concept and clinical importance:** Nurse ko local etiquette ke baare mein patient ki preference respect karni chahiye. Minor customary differences ko moral judgment ka reason nahi banana chahiye.
+**Basic concept and clinical importance:** Nurses should respect patients' preferences concerning local etiquette. Minor differences in customs should not be treated as moral failings.
 
-**Exam clue:** Ordinary etiquette aur mild informal disapproval folkway ke clues hain.
+**Exam clue:** Ordinary etiquette and mild informal disapproval are clues to a folkway.
 
 **Reference:** https://openstax.org/books/introduction-sociology-3e/pages/3-2-elements-of-culture
 
@@ -1003,18 +1003,18 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Counterculture
 - **D.** Bureaucracy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Counterculture**
 
-- **A.** Galat: Social aggregate mein individuals ek jagah par temporarily ho sakte hain bina shared alternative values ke. Yeh dominant culture ke deliberate rejection ko describe nahi karta.
-- **B.** Galat: Primary group close aur lasting personal relationships par based hota hai. Group ki intimacy se yeh determine nahi hota ki woh dominant values reject karta hai.
-- **C.** Sahi: Counterculture dominant culture ke important values ko explicitly challenge ya reject karti hai aur alternative norms develop karti hai. Sirf alag hobbies ya clothing style hona counterculture identify karne ke liye sufficient nahi hai.
-- **D.** Galat: Bureaucracy formal roles, hierarchy aur rules ke through organization ka structure describe karti hai. Yeh cultural opposition ka term nahi hai.
+- **A.** Incorrect: A social aggregate may consist of people temporarily in one place without shared alternative values. It does not describe deliberate rejection of dominant culture.
+- **B.** Incorrect: A primary group is based on close, lasting personal relationships. The closeness of a group does not determine whether it rejects dominant values.
+- **C.** Correct: A counterculture explicitly challenges or rejects important values of the dominant culture and develops alternative norms. Different hobbies or clothing alone are not sufficient to identify one.
+- **D.** Incorrect: Bureaucracy is a form of organization based on formal roles, hierarchy and rules. It does not describe cultural opposition.
 
-**Basic concept and clinical importance:** Different beliefs wale patient ko equal respect aur clinically appropriate care milni chahiye. Sociological classification ko individual character ya treatment need ka automatic judgment nahi banana chahiye.
+**Basic concept and clinical importance:** Patients with different beliefs deserve equal respect and clinically appropriate care. A sociological classification should not become an automatic judgment of an individual's character or treatment needs.
 
-**Exam clue:** Subculture distinctive practices rakh sakti hai, counterculture dominant core values ko challenge karti hai.
+**Exam clue:** A subculture may have distinctive practices; a counterculture challenges central dominant values.
 
 **Reference:** https://openstax.org/books/introduction-sociology-3e/pages/3-3-high-low-pop-sub-counter-culture-and-cultural-change
 
@@ -1031,18 +1031,18 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** I believe exercise is useful for my health.
 - **D.** I will compare my fitness with other patients.
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. When I finish breakfast, I will do the agreed exercises in my designated chair.**
 
-- **A.** Galat: Yeh statement future improvement ki desire dikhata hai. Ismein specific situation aur us waqt ki action ko link nahi kiya gaya hai.
-- **B.** Sahi: Yahan breakfast finish hona ek clear situational cue hai aur agreed exercises karna planned response hai. Is if-then type planning ko implementation intention kehte hain. Nurse patient ke routine aur physiotherapist ki safety instructions ke hisab se cue choose karne mein support kar sakti hai.
-- **C.** Galat: Exercise ke benefits mein belief hona useful ho sakta hai. Lekin belief akela yeh specify nahi karta ki agreed activity kab aur kaise shuru hogi.
-- **D.** Galat: Doosre patients se comparison social comparison ka example ho sakta hai. Yeh apni exercise shuru karne ke liye specific cue-action plan nahi banata.
+- **A.** Incorrect: The statement expresses a desire for future improvement, but does not link a particular situation to a specific action.
+- **B.** Correct: Finishing breakfast is a clear situational cue and performing the agreed exercises is the planned response. This if-then type of plan is called an implementation intention. Nurses can help patients choose cues that fit their routines and physiotherapists' safety instructions.
+- **C.** Incorrect: Believing in the benefits of exercise may be useful, but that belief alone does not specify when or how the agreed activity will begin.
+- **D.** Incorrect: Comparing oneself with other patients may be social comparison. It does not create a specific cue-action plan for beginning exercise.
 
-**Basic concept and clinical importance:** Individualized planning goal ko daily routine mein include karne mein help kar sakti hai. Pain ya new symptoms ko ignore karke exercise karna zaroori nahi hai.
+**Basic concept and clinical importance:** Individualized planning can help include a goal in a daily routine. Patients should not ignore pain or new symptoms in order to exercise.
 
-**Exam clue:** Goal batata hai kya achieve karna hai, implementation intention specific cue ko planned action se jodta hai.
+**Exam clue:** A goal describes what to achieve; an implementation intention connects a specific cue to a planned action.
 
 **Reference:** https://cancercontrol.cancer.gov/brp/research/constructs/implementation-intentions
 
@@ -1059,18 +1059,18 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Social loafing during a collective task
 - **D.** Group-based relative deprivation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Group-based relative deprivation**
 
-- **A.** Galat: Absolute material deprivation mein basic needs meet karne ke actual resources ki kami assess ki jati hai. Question mein inability to meet basic needs establish nahi hui hai, comparative treatment ki baat hai.
-- **B.** Galat: Status inconsistency mein ek individual ke social rank ke different dimensions, jaise education aur occupation, mismatch kar sakte hain. Is scenario ka focus do professional groups ke comparative outcomes par hai.
-- **C.** Galat: Social loafing mein individual collective task mein kam effort de sakta hai. Pay comparison aur perceived group disadvantage ko yeh concept explain nahi karta.
-- **D.** Sahi: Group-based relative deprivation mein person apne group ki actual position ko relevant comparison standard se kam samajh sakta hai aur is difference ko disadvantage ke roop mein experience kar sakta hai. Is scenario mein complaint poore group ke comparative outcome par based hai. Perception ko samajhna aur actual policy fairness ko evidence se assess karna dono important hain.
+- **A.** Incorrect: Absolute material deprivation concerns an actual lack of resources needed to meet basic needs. Inability to meet those needs is not established here; the concern is comparative treatment.
+- **B.** Incorrect: Status inconsistency can occur when different aspects of one person's social rank do not match, such as education and occupation. Here the focus is on comparative outcomes for two professional groups.
+- **C.** Incorrect: Social loafing occurs when individuals contribute less effort to a collective task. It does not explain pay comparisons or perceived group disadvantage.
+- **D.** Correct: Group-based relative deprivation occurs when a person perceives their group's position as worse than a relevant comparison standard and experiences that difference as a disadvantage. Here the complaint concerns the entire group's comparative outcome. Understanding the perception and assessing actual policy fairness using evidence are both important.
 
-**Basic concept and clinical importance:** Staff grievance ko objectively document karna aur appropriate channel se review karna useful hai. Relative deprivation ka concept pay entitlement ya discrimination ka legal proof nahi hai.
+**Basic concept and clinical importance:** Staff grievances should be documented objectively and reviewed through the appropriate channel. Relative deprivation by itself is not legal proof of pay entitlement or discrimination.
 
-**Exam clue:** Basic resources ki actual kami aur comparison-based perceived group disadvantage ko alag rakho.
+**Exam clue:** Distinguish an actual shortage of basic resources from perceived group disadvantage based on comparison.
 
 **Reference:** https://dictionary.apa.org/relative-deprivation
 
@@ -1087,17 +1087,17 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Generativity
 - **D.** Conservation
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: A. Imaginary audience**
 
-**A. Correct:** Imaginary audience mein adolescent ko lag sakta hai ki doosre log uski appearance ya behavior par utna hi dhyan de rahe hain jitna woh khud deta hai. Yeh theoretical concept hai, diagnosis nahi. Nurse ko embarrassment ko dismiss nahi karna chahiye aur respectful private communication offer karni chahiye.
+**A. Correct:** The imaginary audience describes an adolescent's feeling that others are paying as much attention to their appearance or behavior as they are. It is a theoretical concept, not a diagnosis. Nurses should take embarrassment seriously and offer respectful, private communication.
 
-**B. Incorrect:** Object permanence ka matlab hai ki object nazar se gayab hone ke baad bhi exist karta hai. Yeh doosre logon ke attention ki expectation nahi batata.
+**B. Incorrect:** Object permanence is understanding that an object continues to exist when it cannot be seen. It does not describe expectations about other people's attention.
 
-**C. Incorrect:** Generativity Erikson ke adult development framework mein agli generation ki care aur contribution se related hai. Yeh imagined observers ka concept nahi hai.
+**C. Incorrect:** Generativity in Erikson's adult development framework involves caring for and contributing to the next generation. It is not the concept of imagined observers.
 
-**D. Incorrect:** Conservation Piaget ke model mein shape ya arrangement badalne ke baad bhi quantity same hone ko samajhne ki ability hai. Yeh social self-consciousness ka explanation nahi hai.
+**D. Incorrect:** In Piaget's theory, conservation is understanding that quantity remains the same despite changes in shape or arrangement. It does not explain social self-consciousness.
 
 **Exam clue:** Imaginary audience means expecting others to be closely watching oneself.
 
@@ -1116,17 +1116,17 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** A change in inherited characteristics
 - **D.** Negative reinforcement of all avoidance behavior
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: B. Goodness of fit between temperament and environment**
 
-**A. Incorrect:** Moral development ki stage theories right aur wrong ke baare mein reasoning explain karti hain. Yahan environment ko child ki response style ke hisab se adjust kiya gaya hai.
+**A. Incorrect:** Stage theories of moral development explain reasoning about right and wrong. Here the environment is adjusted to suit the child's response style.
 
-**B. Correct:** Temperament bachche ki usual emotional reaction aur regulation ki tendency hai. Goodness of fit mein environment ki expectations aur support ko individual needs ke saath match karte hain. Familiar object aur gradual introduction distress kam karne mein help kar sakte hain. Necessary assessment retain karna chahiye aur urgent care delay nahi karni chahiye.
+**B. Correct:** Temperament concerns a child's usual tendencies in emotional reactions and regulation. Goodness of fit means matching environmental expectations and support to individual needs. A familiar object and gradual introduction may reduce distress. Necessary assessments should still be completed, and urgent care must not be delayed.
 
-**C. Incorrect:** Room aur interaction style change karne se inherited characteristics directly change nahi hoti. Intervention ka target environment aur child ki needs ke beech match hai.
+**C. Incorrect:** Changing the room and interaction style does not directly alter inherited characteristics. The approach improves the match between the environment and the child's needs.
 
-**D. Incorrect:** Negative reinforcement mein behavior ke baad unpleasant stimulus remove hone se us behavior ki future probability badhti hai. Is example mein necessary assessment retain kiya gaya hai aur avoidance response par koi specific reinforcement contingency describe nahi ki gayi.
+**D. Incorrect:** Negative reinforcement occurs when an unpleasant stimulus is removed following a behavior, increasing the likelihood of that behavior in the future. Necessary assessment remains in place here, and no specific reinforcement of avoidance is described.
 
 **Exam clue:** Goodness of fit = adapt support and demands to temperament.
 
@@ -1145,17 +1145,17 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Guiding and regulating the child's own activity
 - **D.** Demonstrating loss of receptive language
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: C. Guiding and regulating the child's own activity**
 
-**A. Incorrect:** Operant reward schedule mein behavior ke baad consequences ka pattern important hota hai. Yahan external reward schedule describe nahi kiya gaya.
+**A. Incorrect:** Operant reward schedules concern patterns of consequences following behavior. No external reward schedule is described here.
 
-**B. Incorrect:** Vygotsky ke model mein social interaction learning ka important base hai. Private speech caregivers se interaction band karne ki need nahi batata.
+**B. Incorrect:** In Vygotsky's theory, social interaction is an important foundation for learning. Private speech does not mean a child no longer needs interaction with caregivers.
 
-**C. Correct:** Private speech mein bachcha khud se bolkar apne actions guide karta hai. Yahan child apne aap ko next step batati hai aur phir follow karti hai. Vygotsky ke hisab se yeh self-regulation mein help kar sakta hai aur baad mein inner speech, yaani silently sochne, ka form le sakta hai. Nurse normal self-guiding speech ko automatically disorder nahi samajhti.
+**C. Correct:** Private speech is speech directed to oneself to guide one's actions. Here the child tells herself the next step and then follows it. In Vygotsky's account, private speech can help self-regulation and later develop into inner speech, or silent thought. Nurses should not automatically treat ordinary self-guiding speech as a disorder.
 
-**D. Incorrect:** Receptive language doosron ki baat samajhne ki ability hai. Khud se task instructions bolna receptive language loss ka evidence nahi hai.
+**D. Incorrect:** Receptive language is the ability to understand what others say. Speaking task instructions to oneself is not evidence of lost receptive language.
 
 **Exam clue:** Private speech is self-guidance, distinct from adult-provided scaffolding.
 
@@ -1174,17 +1174,17 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** The response establishes a general ability to interpret other people's intentions across unfamiliar social situations and developmental tasks
 - **D.** The response primarily reflects recall of the initial toy location, without evidence that the child can distinguish current reality
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: A. The response supports understanding another person's false belief on this task, but does not establish complete social competence**
 
-**A. Correct:** Theory of mind mein samajhte hain ki doosre person ki knowledge, belief ya intention hamari knowledge se alag ho sakti hai. Pehle puppet ne transfer nahi dekha, isliye uska purana belief drawer hai. Child ne isi belief ke hisab se prediction ki. Dono locations correctly batane se kuch memory-related alternative explanations kam plausible hoti hain. Phir bhi ek task se complete developmental judgement nahi banana chahiye.
+**A. Correct:** Theory of mind involves understanding that another person's knowledge, beliefs or intentions can differ from one's own. The first puppet did not see the transfer, so it still believes the toy is in the drawer. The child predicts the puppet's behavior using that belief. Correctly identifying both locations makes some memory-based alternative explanations less plausible. A single task should not determine a complete developmental assessment.
 
-**B. Incorrect:** Object permanence mein hidden object ka existence samajhte hain. Child ne toy ki locations batayi hain, lekin drawer prediction specifically doosre puppet ke outdated belief ko use karti hai; object tracking alone best explanation nahi hai.
+**B. Incorrect:** Object permanence is understanding that an object continues to exist when hidden. The child identifies the toy's locations, but the drawer prediction specifically uses the other puppet's outdated belief; tracking the object alone is not the best explanation.
 
-**C. Incorrect:** Ek false-belief task ka result general social competence ya har situation mein intention samajhne ki ability prove nahi karta. Language, attention aur context bhi performance ko affect kar sakte hain.
+**C. Incorrect:** A single false-belief task cannot establish general social competence or the ability to understand intentions in every situation. Language, attention and context can also affect performance.
 
-**D. Incorrect:** Child ne current basket aur original drawer dono sahi bataye. Isliye sirf initial location recall kehna belief-based prediction aur current reality ke distinction ko ignore karta hai.
+**D. Incorrect:** The child correctly identifies both the current basket and the original drawer. Explaining the response only as recall of the first location ignores the distinction between another person's belief and current reality.
 
 **Exam clue:** False-belief reasoning separates what I know from what another person believes.
 
@@ -1203,18 +1203,18 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Signal detection theory
 - **D.** Feature integration theory
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Opponent-process theory**
 
-- **A.** Sahi: Opponent-process theory ke hisab se visual system mein red-green aur blue-yellow jaise opposing color channels hote hain. Red stimulus ke baad temporary adaptation ki wajah se white surface par greenish afterimage dikh sakti hai. Yeh demonstration color processing ko samjhata hai.
-- **B.** Galat: Place theory hearing mein cochlea ke different locations aur sound frequency ke relationship ko explain karti hai. Yeh visual afterimage ka mechanism nahi batati.
-- **C.** Galat: Signal detection theory mein signal aur background noise ke beech decision aur detection ko study kiya jata hai. Yeh complementary color pairing ka specific explanation nahi hai.
-- **D.** Galat: Feature integration theory attention ki madad se visual features ko ek object ke roop mein combine karne par focus karti hai. Yeh red stimulus ke baad greenish afterimage ka direct mechanism nahi hai.
+- **A.** Correct: Opponent-process theory proposes opposing color channels in the visual system, including red-green and blue-yellow. Temporary adaptation after looking at red can produce a greenish afterimage on a white surface. The demonstration illustrates color processing.
+- **B.** Incorrect: Place theory explains the relationship between different locations in the cochlea and sound frequency. It does not explain a visual afterimage.
+- **C.** Incorrect: Signal detection theory studies decisions about detecting a signal amid background noise. It does not specifically explain complementary color pairing.
+- **D.** Incorrect: Feature integration theory concerns how attention helps combine visual features into a perceived object. It is not the direct explanation for a greenish afterimage after seeing red.
 
-**Basic concept and clinical importance:** Normal temporary afterimage aur persistent new visual symptoms alag cheezein hain. Agar patient ko naye persistent visual disturbances hon, toh clinical assessment ki zaroorat ho sakti hai.
+**Basic concept and clinical importance:** A normal brief afterimage is different from persistent new visual symptoms. Patient reports of new persistent visual disturbances may need clinical assessment.
 
-**Exam clue:** Red-green opposition ko complementary color afterimage se jodo.
+**Exam clue:** Connect red-green opposition to complementary color afterimages.
 
 **Reference:** https://openstax.org/books/psychology-2e/pages/5-3-vision
 
@@ -1231,18 +1231,18 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Hindsight bias
 - **D.** Social loafing
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Hindsight bias**
 
-- **A.** Galat: Availability heuristic mein readily remembered examples ko use karke frequency ya probability estimate ki ja sakti hai. Yahan actual outcome pata chalne ke baad purani predictability ko overestimate kiya ja raha hai.
-- **B.** Galat: Sunk cost effect mein pehle se kharch ho chuke resources ki wajah se person future decision ko inappropriate tareeke se influence hone deta hai. Is scenario mein past investment ya continuation decision nahi hai.
-- **C.** Sahi: Hindsight bias mein outcome jaanne ke baad person ko lag sakta hai ki result pehle hi easily predictable tha. Earlier written prediction yahan dikhati hai ki result se pehle genuine uncertainty thi.
-- **D.** Galat: Social loafing mein collective task ke dauran individual effort kam ho sakta hai. Yahan individual ki outcome ke baare mein retrospective judgment ki baat hai.
+- **A.** Incorrect: The availability heuristic involves estimating frequency or probability from examples that readily come to mind. Here the person overestimates how predictable a result was after learning the actual outcome.
+- **B.** Incorrect: The sunk cost effect occurs when previously spent resources inappropriately influence a future decision. No past investment or decision to continue a plan is described.
+- **C.** Correct: Hindsight bias occurs when learning an outcome makes someone believe that it was easily predictable beforehand. The earlier written prediction shows genuine uncertainty before the result.
+- **D.** Incorrect: Social loafing involves reduced individual effort during a collective task. This scenario concerns a retrospective judgment about an outcome.
 
-**Basic concept and clinical importance:** Incident review mein nurse ko us waqt available information aur baad mein pata chali information alag rakhni chahiye. Isse unfair retrospective judgment kam ho sakta hai.
+**Basic concept and clinical importance:** In incident reviews, distinguish information available at the time from facts learned afterward to reduce unfair retrospective judgments.
 
-**Exam clue:** Result pata chalne ke baad maine pehle se jaan liya tha jaisa belief hindsight bias ka clue hai.
+**Exam clue:** Believing that you knew the result all along after it is revealed suggests hindsight bias.
 
 **Reference:** https://dictionary.apa.org/hindsight-bias
 
@@ -1259,18 +1259,18 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Functional fixedness
 - **D.** Stimulus generalization
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Anchoring bias**
 
-- **A.** Galat: Recency effect mein recently presented information ko recall karne ka advantage ho sakta hai. Yahan initial estimate ka influence zyada hai, latest evidence ka memory advantage nahi hai.
-- **B.** Sahi: Anchoring bias mein starting information later judgment ko disproportionate tareeke se influence kar sakti hai. Is scenario mein reliable evidence ke hisab se estimate revise karne ke bajay learner arbitrary initial number ke paas ruk gaya hai.
-- **C.** Galat: Functional fixedness mein person object ko uske familiar use se alag tarah use karne ki possibility nahi soch pata. Question numerical estimate ka hai, object use ka nahi hai.
-- **D.** Galat: Stimulus generalization mein learned response similar stimuli par bhi appear ho sakta hai. Yahan conditioned response ya similar stimuli ki baat nahi hai.
+- **A.** Incorrect: The recency effect is a memory advantage for recently presented information. Here the original estimate has a stronger influence; this is not a memory advantage for the latest evidence.
+- **B.** Correct: Anchoring bias occurs when starting information disproportionately influences later judgment. Instead of adjusting the estimate to reliable evidence, the learner remains close to the arbitrary initial number.
+- **C.** Incorrect: Functional fixedness occurs when a person struggles to imagine using an object beyond its familiar purpose. The question concerns a numerical estimate, not how an object is used.
+- **D.** Incorrect: Stimulus generalization occurs when a learned response appears in response to similar stimuli. No conditioned response or similar-stimulus comparison is shown.
 
-**Basic concept and clinical importance:** Clinical reasoning mein initial impression useful ho sakta hai, lekin naye objective findings ko ignore nahi karna chahiye. Nurse relevant changes ko document karke responsible clinician tak escalate karti hai.
+**Basic concept and clinical importance:** An initial clinical impression can be useful, but nurses should not ignore new objective findings. Document relevant changes and escalate them to the responsible clinician.
 
-**Exam clue:** Initial number se chipak kar new evidence ke baad insufficient adjustment anchoring ka clue hai.
+**Exam clue:** Clinging to an initial number despite new evidence and adjusting too little suggests anchoring.
 
 **Reference:** https://dictionary.apa.org/anchoring-bias
 
@@ -1287,18 +1287,18 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Both learners have identical confidence calibration because their accuracy is equal
 - **D.** Learner X has higher demonstrated factual accuracy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Learner Y's average confidence matches the observed accuracy more closely**
 
-- **A.** Sahi: Y ki average confidence 60% hai aur observed accuracy bhi 12 divided by 20, yani 60% hai. Is exercise mein aggregate level par Y better calibrated hai. Lekin is single exercise se long-term ability ya item-level discrimination ka conclusion nahi nikalna chahiye.
-- **B.** Galat: Average confidence ka accuracy se match hona yeh prove nahi karta ki learner har incorrect response ko individually identify kar saka. Item-level judgments ko separately check karna padega.
-- **C.** Galat: Equal accuracy ka matlab equal calibration nahi hai. Calibration mein confidence aur actual performance ke beech agreement dekha jata hai. X ka average confidence actual score se 30 percentage points higher hai.
-- **D.** Galat: Dono learners ne 20 mein se 12 questions correct kiye hain. Dono ki demonstrated accuracy 60% hai, isliye X ki factual accuracy higher nahi hai.
+- **A.** Correct: Learner Y reports 60% average confidence and achieves 12 out of 20, or 60%, accuracy. Y is better calibrated overall in this exercise. One exercise does not establish long-term ability or the ability to distinguish individual correct from incorrect answers.
+- **B.** Incorrect: Matching average confidence to accuracy does not prove the learner identified every wrong answer. Individual item judgments must be assessed separately.
+- **C.** Incorrect: Equal accuracy does not mean equal calibration. Calibration compares confidence with actual performance. Learner X's confidence exceeds the observed score by 30 percentage points.
+- **D.** Incorrect: Both learners answered 12 of 20 correctly. Their demonstrated accuracy is 60%, so learner X has not demonstrated greater factual accuracy.
 
-**Basic concept and clinical importance:** Mock test ke baad sirf score nahi, balki confidently wrong answers ko bhi review karna useful hai. Clinical task mein confidence ko demonstrated competence aur required supervision ka substitute nahi samajhna chahiye.
+**Basic concept and clinical importance:** After a mock test, review confidently wrong answers as well as the total score. Clinical confidence is not a substitute for demonstrated competence or required supervision.
 
-**Exam clue:** Calibration mein confidence aur actual accuracy compare karo. Accuracy same hone par bhi calibration different ho sakti hai.
+**Exam clue:** Compare confidence with actual accuracy. Equal accuracy can still accompany different calibration.
 
 **Reference:** https://eric.ed.gov/?id=EJ1289456
 
@@ -1315,18 +1315,18 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Retroactive interference
 - **D.** Mere exposure effect
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Mere exposure effect**
 
-- **A.** Galat: social loafing group task mein individual effort kam hone ka pattern hai. Is individual rating experiment mein group effort assess nahi hua hai.
-- **B.** Galat: negative reinforcement mein kisi aversive stimulus ko remove karne se behavior ki frequency badhti hai. Yahan koi aversive stimulus remove nahi kiya gaya hai.
-- **C.** Galat: retroactive interference mein new learning pehle seekhi information ke recall ko difficult bana sakti hai. Yahan outcome liking ki rating hai, purani information ka recall nahi.
-- **D.** Sahi: jab neutral cheez se baar-baar encounter hota hai, toh kuch conditions mein uske prati liking badh sakti hai. Is tendency ko mere exposure effect kehte hain. Familiarity se liking badhna har situation mein guaranteed nahi hota.
+- **A.** Incorrect: Social loafing occurs when individual effort decreases during a group task. No group effort is measured in this individual rating experiment.
+- **B.** Incorrect: Negative reinforcement involves removing an aversive stimulus following behavior so that the behavior becomes more frequent. No aversive stimulus was removed here.
+- **C.** Incorrect: Retroactive interference means new learning can make earlier information harder to recall. The measured outcome here is liking, not recall.
+- **D.** Correct: Repeated exposure to something neutral may increase liking under certain conditions. This tendency is called the mere exposure effect. Familiarity does not always increase liking.
 
-**Basic concept and nursing relevance:** Health message ki familiarity uski acceptance influence kar sakti hai. Nurse ko sirf repetition par depend karne ke bajay accuracy, understanding aur voluntary informed choice ensure karni chahiye.
+**Basic concept and nursing relevance:** Familiarity with a health message can influence its acceptance. Nurses should ensure accuracy, understanding and voluntary informed choice rather than rely on repetition alone.
 
-**Exam clue:** Repeated neutral exposure ke baad liking badhe, toh mere exposure effect identify karein.
+**Exam clue:** Increased liking after repeated neutral exposure suggests the mere exposure effect.
 
 **Reference:** https://pubmed.ncbi.nlm.nih.gov/28263645/
 
@@ -1343,18 +1343,18 @@ Specific question-level coaching video evidence remains incomplete. Existing sou
 - **C.** Social facilitation
 - **D.** Diffusion of responsibility for helping
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Deindividuation**
 
-- **A.** Galat: group polarization mein discussion ke baad group ki pehle se present preference aur extreme ho sakti hai. Yahan preference ki direction ya extremity measure nahi hui hai.
-- **B.** Sahi: classical deindividuation concept group situation mein anonymity ke saath individual self-awareness aur personal accountability kam feel hone ko describe karta hai. Modern social identity research batati hai ki group norms bhi behavior ko guide kar sakte hain. Anonymity se antisocial behavior automatically hona zaroori nahi hai.
-- **C.** Galat: social facilitation doosron ki presence mein individual task performance ke change se related hai. Yahan motor ya cognitive performance compare nahi ki gayi hai.
-- **D.** Galat: diffusion of responsibility mein helping ya action ki responsibility doosron ke saath shared samajhkar individual action kam ho sakta hai. Scenario mein koi helping emergency nahi hai. Individual identity aur accountability ka reported experience focus hai.
+- **A.** Incorrect: Group polarization involves a group's initial preference becoming more extreme after discussion. The direction or strength of preferences was not measured here.
+- **B.** Correct: Classical deindividuation describes reduced individual self-awareness and personal accountability in an anonymous group setting. Modern social identity research also emphasizes that group norms may guide behavior. Anonymity does not automatically lead to antisocial behavior.
+- **C.** Incorrect: Social facilitation concerns changes in individual performance in the presence of others. Motor or cognitive performance was not compared here.
+- **D.** Incorrect: Diffusion of responsibility may reduce individual action when responsibility for helping or acting is perceived as shared. There is no helping emergency here; the reported experience concerns individual identity and accountability.
 
-**Basic concept and nursing relevance:** Digital clinical communication mein identifiable responsibilities aur professional accountability important hain. Anonymity ko misconduct ka proof nahi samajhna chahiye.
+**Basic concept and nursing relevance:** Identifiable roles and professional accountability are important in digital clinical communication. Anonymity is not proof of misconduct.
 
-**Exam clue:** Classical model mein reduced individual self-awareness aur anonymity deindividuation ke clues hain.
+**Exam clue:** In the classical model, reduced self-awareness and anonymity suggest deindividuation.
 
 **References:** https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience
 https://pubmed.ncbi.nlm.nih.gov/15189604/
@@ -1372,18 +1372,18 @@ https://pubmed.ncbi.nlm.nih.gov/15189604/
 - **C.** Outgroup homogeneity effect
 - **D.** Social desirability response bias
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Outgroup homogeneity effect**
 
-- **A.** Galat: ingroup favoritism mein apne group ko preference ya favorable treatment diya ja sakta hai. Question mein resources ya treatment allocate nahi kiye gaye hain. Members kitne similar lagte hain, yeh compare hua hai.
-- **B.** Galat: fundamental attribution error mein doosre person ke behavior ko explain karte waqt situational influences ko underestimate aur personal disposition ko overestimate kiya ja sakta hai. Yahan kisi behavior ka cause assign nahi hua hai.
-- **C.** Sahi: outgroup homogeneity effect mein doosre group ke members apne group ke members se comparatively zyada similar perceive hote hain. Yeh perception actual similarity ka proof nahi hota. Context ke according effect kam, absent ya reverse bhi ho sakta hai.
-- **D.** Galat: social desirability bias mein person aise answers de sakta hai jo social approval ke liye favorable lagen. Question mein approval ke liye apna answer change karne ka evidence nahi diya gaya hai.
+- **A.** Incorrect: Ingroup favoritism involves preferring or treating one's own group more favorably. The question does not involve allocating resources or treatment; it compares perceived similarity within groups.
+- **B.** Incorrect: Fundamental attribution error involves overemphasizing personal disposition and underestimating situational influences when explaining another person's behavior. No cause of behavior is assigned here.
+- **C.** Correct: Outgroup homogeneity means perceiving members of another group as more similar to one another than members of one's own group. The perception is not proof of actual similarity. Depending on the context, this effect can be weaker, absent or reversed.
+- **D.** Incorrect: Social desirability bias involves giving answers that seem favorable for social approval. There is no evidence that the student changed an answer to gain approval.
 
-**Basic concept and nursing relevance:** Nurse ko har patient ki preferences, needs aur background individually assess karne chahiye. Group membership se sab patients ki needs same assume karna appropriate nahi hai.
+**Basic concept and nursing relevance:** Nurses should assess each patient's preferences, needs and background individually. Group membership does not justify assuming that every patient has the same needs.
 
-**Exam clue:** Apna group diverse aur doosra group comparatively similar lage, toh outgroup homogeneity effect identify karein.
+**Exam clue:** Seeing one's own group as diverse and another as more alike suggests the outgroup homogeneity effect.
 
 **References:** https://doi.org/10.1207/s15324834basp1003_3
 https://pubmed.ncbi.nlm.nih.gov/11329830/
@@ -1401,18 +1401,18 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Implementation intention alone because no alternative past outcome is being imagined
 - **D.** Downward counterfactual reasoning because the imagined alternative is worse than the actual outcome
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Upward counterfactual reasoning that may guide a future corrective action**
 
-- **A.** Sahi: counterfactual reasoning mein person past event ka aisa alternative imagine karta hai jo actually nahi hua. Jab imagined result actual outcome se better ho, toh use upward counterfactual kehte hain. Yeh future improvement ke liye useful action identify karne mein help kar sakta hai. Lekin imagined result se actual cause ya guaranteed prevention establish nahi hoti.
-- **B.** Galat: hindsight bias mein outcome jaanne ke baad person uski earlier predictability ko overestimate kar sakta hai. Is thought se yeh prove nahi hota ki student pehle se outcome predict kar sakta tha. Main task alternative past action aur better imagined result identify karna hai.
-- **C.** Galat: implementation intention mein future situation aur action ko specific if-then plan mein link kiya jaata hai. Is example mein future preparation bhi hai, lekin student clearly ek past alternative outcome imagine kar raha hai. Isliye implementation intention alone poore thought ko explain nahi karti.
-- **D.** Galat: downward counterfactual mein person imagine karta hai ki actual outcome se worse outcome kaise ho sakta tha. Yahan student better performance imagine kar raha hai, isliye direction upward hai.
+- **A.** Correct: Counterfactual reasoning means imagining an alternative to a past event that did not actually occur. An upward counterfactual imagines a better result than the real outcome. It may help identify useful actions for future improvement, but an imagined result does not establish the actual cause or guarantee prevention.
+- **B.** Incorrect: Hindsight bias involves overestimating the earlier predictability of a known outcome. The thought does not prove the student could already predict the outcome. It primarily describes a different past action and a better imagined result.
+- **C.** Incorrect: An implementation intention links a future situation and action in a specific if-then plan. The student also plans future preparation, but is clearly imagining an alternative past outcome. Implementation intention alone does not explain the whole thought.
+- **D.** Incorrect: A downward counterfactual imagines a worse outcome than what actually happened. This student imagines better performance, so the direction is upward.
 
-**Basic concept and nursing relevance:** Simulation debrief mein learner se possible improvement discuss karna useful hai. Actual safety incident ke causes ko verify kiye bina blame assign nahi karna chahiye.
+**Basic concept and nursing relevance:** Simulation debriefs can help learners discuss potential improvements. Do not assign blame for actual safety incidents without verifying the causes.
 
-**Exam clue:** Past ke better imagined alternative se future improvement plan nikle, toh upward counterfactual reasoning pehchanein.
+**Exam clue:** Imagining a better past alternative that informs a future improvement plan suggests upward counterfactual reasoning.
 
 **Reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC2408534/
 
@@ -1429,19 +1429,19 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Memory consolidation
 - **D.** Response generalization
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: A. Sensory transduction**
 
-**A. Correct:** Sensory transduction mein receptor light, pressure ya kisi aur suitable stimulus ki energy ko electrical receptor signal mein badalta hai. Is signal ki madad se nervous system ko stimulus ki information mil sakti hai.
+**A. Correct:** Sensory transduction is the conversion of stimulus energy, such as light or pressure, into an electrical receptor signal. That signal allows information about the stimulus to reach the nervous system.
 
-**B. Incorrect:** Closure mein brain incomplete visual pattern ko complete form mein perceive kar sakta hai. Yeh physical energy ko receptor signal mein badalne ka step nahi hai.
+**B. Incorrect:** Perceptual closure occurs when the brain perceives an incomplete visual pattern as complete. It is not the conversion of physical energy into a receptor signal.
 
-**C. Incorrect:** Consolidation mein nayi memory time ke saath relatively stable hoti hai. Yeh sensory receptor ke initial signal conversion se alag process hai.
+**C. Incorrect:** Memory consolidation makes a new memory relatively stable over time. It differs from the initial signal conversion in a sensory receptor.
 
-**D. Incorrect:** Response generalization mein learned response related stimuli par bhi aa sakta hai. Is example mein conditioning ka koi learning pattern nahi diya gaya.
+**D. Incorrect:** Response generalization occurs when reinforcement of one response makes similar forms of that response more likely, even if those forms were not directly reinforced. Stimulus generalization instead concerns responding to similar stimuli. Neither learning process is described here; the question asks about the conversion of physical stimulus energy into an electrical receptor signal.
 
-**Exam clue:** Sensory transduction ka focus stimulus energy se neural signal tak ke conversion par hai.
+**Exam clue:** Sensory transduction focuses on the conversion from stimulus energy to a neural signal.
 
 **Academic reference:** https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception
 
@@ -1458,19 +1458,19 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Perceptual closure
 - **D.** Auditory localization
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: B. Motion parallax**
 
-**A. Incorrect:** Convergence mein dono eyes near object par focus karte waqt andar ki taraf turn karti hain. Is example mein train ki movement se objects ki apparent relative speed change ho rahi hai.
+**A. Incorrect:** Binocular convergence involves both eyes turning inward to focus on a nearby object. Here movement of the train changes the apparent relative speed of objects.
 
-**B. Correct:** Motion parallax ek depth cue hai. Jab observer move karta hai, toh paas ke objects door ke objects se zyada tezi se visual field mein shift hote hue lag sakte hain. Is difference se relative distance ka idea milta hai.
+**B. Correct:** Motion parallax is a depth cue. When the observer moves, nearby objects can appear to move across the visual field faster than distant objects. This difference helps estimate relative distance.
 
-**C. Incorrect:** Closure mein incomplete visual shape ko complete samajhne ki tendency hoti hai. Fence aur hills ke beech apparent movement ka difference is process se explain nahi hota.
+**C. Incorrect:** Perceptual closure is the tendency to see incomplete shapes as complete. It does not explain the apparent movement difference between the fence and hills.
 
-**D. Incorrect:** Auditory localization sound ki direction identify karne se related hai. Yahan passenger visual movement ke through distance ka andaza laga raha hai.
+**D. Incorrect:** Auditory localization means identifying a sound's direction. Here the passenger estimates distance through visual motion.
 
-**Exam clue:** Motion parallax mein observer ki movement se near aur far objects ka apparent displacement alag hota hai.
+**Exam clue:** Motion parallax occurs when the observer's movement causes nearby and distant objects to appear to shift by different amounts.
 
 **Academic reference:** https://learninglink.oup.com/public/files/cdn/wolfe4e/wa06.01.html
 
@@ -1487,19 +1487,19 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Retrieval-induced forgetting
 - **D.** The spacing effect
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: C. Retrieval-induced forgetting**
 
-**A. Incorrect:** Proactive interference mein pehle seekhi hui information nayi information ko yaad karne mein interfere karti hai. Yahan initial learning matched thi aur baad ka difference selected related terms ko retrieve karne se juda hai.
+**A. Incorrect:** Proactive interference occurs when earlier learning interferes with recalling newer information. Initial learning was matched here, and the later difference is related to retrieving selected terms.
 
-**B. Incorrect:** Sensory adaptation mein continuous stimulus ke prati sensory response ya sensitivity kam ho sakti hai. Yeh experiment learned terms ki later recall measure kar raha hai, sensory response nahi.
+**B. Incorrect:** Sensory adaptation may reduce sensitivity or response to a continuous stimulus. This experiment measures later recall of learned terms, not sensory responses.
 
-**C. Correct:** Retrieval-induced forgetting mein selected information recall karne ke baad kuch related lekin unpractised information ki recall temporarily ya later test par kam ho sakti hai. Unpractised comparison group ke saath difference isi pattern ko support karta hai. Is observation se ek particular neural mechanism automatically prove nahi hota.
+**C. Correct:** Retrieval-induced forgetting occurs when recalling selected information reduces later recall of some related but unpractised material. The difference from the unpractised comparison group supports this pattern but does not automatically establish a specific neural mechanism.
 
-**D. Incorrect:** Spacing effect mein same material ko time mein distributed sessions mein study karne se retention improve ho sakti hai. Yahan focus study sessions ke intervals par nahi, related unpractised terms ki selective recall cost par hai.
+**D. Incorrect:** The spacing effect involves learning material across separated sessions, which can improve retention. This experiment concerns reduced recall of related unpractised terms, not the intervals between study sessions.
 
-**Exam clue:** Selective retrieval ke baad related unpractised items ki recall ko suitable baseline se compare karo.
+**Exam clue:** Compare recall of related unpractised items after selective retrieval with a suitable baseline.
 
 **Academic reference:** https://pubmed.ncbi.nlm.nih.gov/25180807/ and https://www.nature.com/articles/s44159-022-00115-2
 
@@ -1516,19 +1516,19 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Group X demonstrates negative transfer solely because its recordings were presented in blocks
 - **D.** Interleaved practice may support discrimination between similar categories, so consider mixed examples and assess transfer to new recordings
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: D. Interleaved practice may support discrimination between similar categories, so consider mixed examples and assess transfer to new recordings**
 
-**A. Incorrect:** Testing effect mein active retrieval se later retention improve ho sakti hai. Is exercise mein dono groups ko labelled examples aur identical feedback mile hain. Sirf ek group ne retrieval kiya aisa nahi bataya gaya. Main difference examples ke order ka hai.
+**A. Incorrect:** The testing effect involves improved later retention through active retrieval. Both groups received labelled examples and identical feedback. No evidence shows that only one group retrieved information; the main difference is the order of examples.
 
-**B. Incorrect:** Interleaving ka benefit learning material aur task par depend kar sakta hai. Ek hypothetical comparison se sabhi subjects aur learners ke liye mixed practice universally superior prove nahi hoti. Educator ko task ke hisab se learning outcomes evaluate karne chahiye.
+**B. Incorrect:** The benefits of interleaving can depend on the material and task. One hypothetical comparison does not prove that mixed practice is superior for every subject or learner. Educators should assess outcomes for the particular task.
 
-**C. Incorrect:** Negative transfer mein previously learned knowledge ya skill nayi learning mein interfere karti hai. Blocked order mein examples pesh karna apne aap negative transfer establish nahi karta. Yahan relevant comparison blocked aur interleaved category practice ka hai.
+**C. Incorrect:** Negative transfer occurs when prior learning interferes with learning something new. Blocked presentation alone does not establish negative transfer. The relevant comparison is blocked versus interleaved category practice.
 
-**D. Correct:** Interleaved practice mein different categories ke examples mixed order mein study kiye jaate hain. Similar categories ko contrast karne se learner distinguishing features par dhyan de sakta hai. Unfamiliar recordings par better classification transfer ka evidence provide karta hai. Nurse educator mixed examples ko supervised practice mein consider kar sakti hai, lekin sound recognition alone se clinical diagnosis ya independent competence establish nahi hoti.
+**D. Correct:** Interleaved practice mixes examples from different categories. Comparing similar categories may help learners notice distinguishing features. Better classification of unfamiliar recordings supports transfer. Nurse educators can consider mixed examples in supervised practice, but sound recognition alone establishes neither a clinical diagnosis nor independent competence.
 
-**Exam clue:** Blocked practice mein same category ke examples consecutive hote hain. Interleaving mein different categories alternate ya mix hoti hain. Learning benefit task par depend karta hai.
+**Exam clue:** Blocked practice presents examples of one category consecutively. Interleaving alternates or mixes categories. The learning benefit depends on the task.
 
 **Academic reference:** https://doi.org/10.1002/acp.70063 and https://pubmed.ncbi.nlm.nih.gov/31556629/ and https://doi.org/10.1002/rev3.3266
 
@@ -1545,17 +1545,17 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Actor-observer bias
 - **D.** Group polarization
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: B. Upward social comparison**
 
-**A. Incorrect:** Downward comparison mein person apni ability ko relatively lower performance wale person ke saath compare karta hai. Yahan comparison target ki skill zyada developed hai.
+**A. Incorrect:** Downward comparison means comparing oneself with a person whose performance is lower. Here the comparison target has more developed skills.
 
-**B. Correct:** Upward social comparison mein person apne se kisi specific domain mein better performance wale person ko reference banata hai. Festinger ki social comparison theory se yeh concept related hai. Isse inspiration mil sakti hai ya discouragement ho sakta hai, context par depend karta hai. Nurse educator individual progress aur attainable learning goals par bhi focus kare.
+**B. Correct:** Upward social comparison means using someone who performs better in a particular area as a reference. It relates to Festinger's social comparison theory. It may inspire or discourage the learner, depending on the context. Nurse educators should also focus on individual progress and attainable goals.
 
-**C. Incorrect:** Actor-observer bias apne aur doosre ke behavior ke causes ko alag tarah explain karne ki tendency hai. Yahan causes nahi, performance ka comparison hai.
+**C. Incorrect:** Actor-observer bias concerns differences in how people explain their own behavior and the behavior of others. Here performance, rather than its causes, is being compared.
 
-**D. Incorrect:** Group polarization discussion ke baad group ki initial preference zyada extreme ho jaane ko kehte hain. Yahan group decision nahi ho raha.
+**D. Incorrect:** Group polarization occurs when discussion makes a group's initial preference more extreme. There is no group decision here.
 
 **Exam clue:** Upward comparison is defined by the higher-performing comparison target, not by whether the learner feels encouraged.
 
@@ -1574,17 +1574,17 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** The fundamental attribution error
 - **D.** Bem's self-perception theory
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: D. Bem's self-perception theory**
 
-**A. Incorrect:** Classical conditioning mein stimuli ke association se learned response develop ho sakta hai. Question mein stimulus pairing describe nahi hui hai.
+**A. Incorrect:** Classical conditioning can produce a learned response through an association between stimuli. No pairing of stimuli is described.
 
-**B. Incorrect:** Cognitive dissonance mein incompatible beliefs ya behavior ke beech uncomfortable inconsistency ho sakti hai. Yahan student initially uncertain hai aur koi explicit conflict ya tension nahi diya gaya. Own behavior se attitude infer karna specific clue hai.
+**B. Incorrect:** Cognitive dissonance involves uncomfortable inconsistency between beliefs or behavior. The student is initially uncertain, but no explicit conflict or discomfort is stated. Inferring an attitude from one's own behavior is the distinguishing clue.
 
-**C. Incorrect:** Fundamental attribution error mein kisi doosre ke behavior ko explain karte waqt situational factors ko kam importance di ja sakti hai. Yahan student khud ke repeated voluntary actions interpret kar raha hai.
+**C. Incorrect:** Fundamental attribution error involves underestimating situational factors when explaining someone else's behavior. Here the student interprets their own repeated voluntary choices.
 
-**D. Correct:** Bem ki self-perception theory ke according jab internal attitude clear nahi ho, toh person apne behavior aur circumstances observe karke attitude infer kar sakta hai. Yahan optional activities freely choose ki gayi hain, isliye student un actions ko personal interest ka clue maanta hai. Yeh inference proof nahi hai aur external pressure ko bhi consider karna chahiye.
+**D. Correct:** Bem's self-perception theory proposes that when attitudes are unclear, people may infer them by observing their own behavior and circumstances. The activities were freely chosen, so the student interprets them as a clue to personal interest. The inference is not proof, and external pressure should also be considered.
 
 **Exam clue:** Uncertain attitude plus inference from one's freely chosen actions suggests self-perception.
 
@@ -1603,17 +1603,17 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Outgroup homogeneity bias
 - **D.** Self-handicapping
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: A. Stereotype threat**
 
-**A. Correct:** Stereotype threat mein person ko concern ho sakta hai ki uski performance ko negative group stereotype confirm karne ke roop mein dekha jayega. Aisi situational pressure attention aur performance ko affect kar sakti hai. Yeh individual ability ka fixed measure nahi hai aur effect har person ya setting mein guaranteed nahi hai. Nurse educator respectful standardized assessment aur supportive learning environment maintain kare.
+**A. Correct:** Stereotype threat occurs when someone worries that their performance will be interpreted as confirming a negative group stereotype. This situational pressure may affect attention and performance. It is not a fixed measure of individual ability, and effects are not guaranteed in every person or setting. Nurse educators should maintain respectful standardized assessments and supportive learning environments.
 
-**B. Incorrect:** Social loafing group task mein individual contribution identifiable na hone par effort kam hone ki tendency hai. Is case mein group effort pooling ka evidence nahi hai.
+**B. Incorrect:** Social loafing means contributing less effort to a group task, especially when individual contributions cannot be identified. There is no evidence of combined group effort here.
 
-**C. Incorrect:** Outgroup homogeneity bias mein person doosre group ke members ko apne group se zyada similar samajh sakta hai. Yahan concern khud ki performance par stereotype ke judgement ka hai.
+**C. Incorrect:** Outgroup homogeneity bias means perceiving other group members as more similar to one another than members of one's own group. The concern here is how one's own performance will be judged through a stereotype.
 
-**D. Incorrect:** Self-handicapping mein person assessment se pehle obstacle create ya claim kar sakta hai taaki poor result ko ability ke bajay us obstacle se explain kare. Is case mein trainee ne aisa obstacle deliberately create nahi kiya.
+**D. Incorrect:** Self-handicapping involves creating or claiming an obstacle before an assessment so that poor performance can be explained by the obstacle rather than ability. The trainee does not deliberately create such an obstacle.
 
 **Exam clue:** Fear of confirming a negative group stereotype in an evaluative situation is the key clue.
 
@@ -1632,17 +1632,17 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Both observed proportions are 20%, so the claimed stronger association with group Q illustrates illusory correlation
 - **D.** The records establish that neither group can have a late arrival in the future
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: C. Both observed proportions are 20%, so the claimed stronger association with group Q illustrates illusory correlation**
 
-**A. Incorrect:** Group Q ka denominator chhota hai, lekin smaller sample size se higher proportion automatically prove nahi hota. Q mein 4/20 hai, jo 20% hai. Dono groups ke observed ratios compare karne chahiye.
+**A. Incorrect:** Group Q has a smaller denominator, but a smaller sample does not automatically produce a higher proportion. Q has 4/20 late arrivals, or 20%. Compare the observed ratios for both groups.
 
-**B. Incorrect:** Group P mein late arrivals ki absolute count 16 hai, jo Q ki 4 count se zyada hai. Lekin P ke total observations bhi zyada hain. 16/80 bhi 20% hai, isliye observed proportion higher nahi hai.
+**B. Incorrect:** Group P has 16 late arrivals, more than Q's 4, but P also has more total observations. Since 16/80 is also 20%, P's observed proportion is not higher.
 
-**C. Correct:** Illusory correlation mein person events ya categories ke beech aisa relation perceive karta hai jo available data support nahi karte. Yahan dono groups ke late-arrival proportions equal hain. Rare group aur memorable event ki pairing observer ko disproportionate importance de sakti hai. Actual denominator check karke unsupported stereotype ko challenge karna chahiye. Yeh hypothetical sample population-level equality ka final proof nahi hai.
+**C. Correct:** Illusory correlation occurs when a person perceives an association that the available data do not support. Both groups have equal observed proportions of late arrivals. Pairing a less frequent group with a memorable event can receive disproportionate attention. Check the denominators to challenge unsupported stereotypes. This hypothetical sample does not conclusively establish equality in the wider populations.
 
-**D. Incorrect:** Observed records future ke har event ki guarantee nahi dete. Dono groups mein already late arrivals recorded hain. In data se sirf observed proportion compare ki ja sakti hai.
+**D. Incorrect:** Observed records cannot guarantee every future event. Both groups already have recorded late arrivals. These data only allow comparison of the observed proportions.
 
 **Exam clue:** Check denominators before inferring an association. Equal observed proportions do not support the asserted difference.
 
@@ -1661,18 +1661,18 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Iconic memory
 - **D.** Semantic memory
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Iconic memory**
 
-- **A.** Galat: Procedural memory learned skills ko retain karne se related hai, jaise practice se cycle chalana. Grid ke short visual trace ko learned motor skill nahi kaha jayega.
-- **B.** Galat: Echoic memory sensory memory ka auditory form hai. Yeh recently heard sounds ki short-lived information se related hai, na ki removed visual grid se.
-- **C.** Sahi: Iconic memory sensory memory ka visual form hai. Jab visual stimulus hat jata hai, toh uski information bahut thode samay ke liye available reh sakti hai. Is example mein letters ki temporary visual trace isi store ko dikhati hai.
-- **D.** Galat: Semantic memory facts aur concepts ki long-term knowledge hai. Letters ko pehchanne mein semantic knowledge help kar sakti hai, lekin grid hatne ke baad temporary visual trace iconic memory hai.
+- **A.** Incorrect: Procedural memory retains learned skills, such as cycling learned through practice. A brief visual trace of a letter grid is not a learned motor skill.
+- **B.** Incorrect: Echoic memory is the auditory form of sensory memory. It retains briefly heard sound information rather than the removed visual grid.
+- **C.** Correct: Iconic memory is the visual form of sensory memory. After a visual stimulus disappears, its information may remain available for a very short time. The temporary trace of letters illustrates this store.
+- **D.** Incorrect: Semantic memory is long-term knowledge of facts and concepts. It may help recognize the letters, but the temporary visual trace after the grid is removed is iconic memory.
 
-**Basic concept and clinical importance:** Clinical teaching mein visual information ko padhne ka sufficient samay dena chahiye. Bahut jaldi slide badalne se sensory trace ko meaningful learning mein convert karne ka mauka kam ho sakta hai.
+**Basic concept and clinical importance:** In clinical teaching, allow enough time to read visual material. Changing slides too quickly may reduce the opportunity to turn a fleeting sensory trace into meaningful learning.
 
-**Exam clue:** Iconic ko image se aur echoic ko sound se jodo.
+**Exam clue:** Connect iconic memory with images and echoic memory with sound.
 
 **Reference:** https://dictionary.apa.org/iconic-memory
 
@@ -1689,18 +1689,18 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Motor skill learning
 - **D.** Sensory adaptation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Semantic priming**
 
-- **A.** Galat: Retroactive interference mein nayi learning earlier information ke recall mein difficulty create kar sakti hai. Is experiment mein earlier related word subsequent recognition ko facilitate kar raha hai, purani learning ko block nahi kar raha.
-- **B.** Sahi: Semantic priming mein pehle presented meaningful stimulus se related concept ka processing influence ho sakta hai. Butter aur bread meaning ke level par associated hain, isliye related word ko recognize karna comparatively faster ho sakta hai.
-- **C.** Galat: Motor skill learning repeated practice se movement ya practical skill improve hone ko refer karti hai. Yahan motor movement ki improvement measure nahi ki gayi, word recognition speed measure hui hai.
-- **D.** Galat: Sensory adaptation mein constant sensory stimulus ke prati response kam ho sakta hai. Yahan meaningful association ke effect ki baat hai, continuous sensory stimulation ki nahi.
+- **A.** Incorrect: Retroactive interference occurs when newer learning makes earlier information harder to recall. This experiment shows an earlier related word helping later recognition, not blocking older learning.
+- **B.** Correct: Semantic priming occurs when an earlier meaningful stimulus influences the processing of a related concept. Butter and bread are associated in meaning, so recognition of the related word may be faster.
+- **C.** Incorrect: Motor skill learning involves improving movements or practical skills through practice. Here word-recognition speed, rather than motor improvement, is measured.
+- **D.** Incorrect: Sensory adaptation occurs when responsiveness to a constant sensory stimulus decreases. This experiment concerns the effect of meaningful association, not continuous stimulation.
 
-**Basic concept and clinical importance:** Patient education mein familiar related examples introduce karna new words samajhne mein madad kar sakta hai. Lekin faster recognition ka matlab complete understanding nahi hai, isliye teach-back useful hai.
+**Basic concept and clinical importance:** In patient education, familiar related examples can help introduce new words. Faster recognition does not guarantee full understanding, so teach-back is useful.
 
-**Exam clue:** Meaning-related earlier cue se later processing facilitate ho, toh semantic priming consider karo.
+**Exam clue:** When a meaningful earlier cue makes later processing easier, consider semantic priming.
 
 **Reference:** https://dictionary.apa.org/semantic-priming
 
@@ -1717,18 +1717,18 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Early adopters
 - **D.** Last adopters
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Early adopters**
 
-- **A.** Galat: Innovators kisi innovation ko social system ke doosre members se pehle try karte hain. Question mein first experimental group innovators ke saath fit hota hai, lekin second group ke baare mein poochha gaya hai.
-- **B.** Galat: Late majority aam taur par innovation ko comparatively late adopt karti hai jab adoption already widespread ho jata hai. Peer mentors yahan widespread adoption se pehle use kar rahe hain.
-- **C.** Sahi: Early adopters innovators ke baad relatively jaldi innovation adopt karte hain aur aksar social system mein respected opinion leaders hote hain. Scenario mein peer mentors ka example isi adopter category ko dikhata hai.
-- **D.** Galat: Last adopters model mein adoption timing ke late end par aate hain. Is classification se kisi person ki intelligence ya capability ka judgment nahi karna chahiye. Question mein second group early adoption kar raha hai.
+- **A.** Incorrect: Innovators try an innovation before other members of their social system. The first experimental group fits this category, but the question asks about the second group.
+- **B.** Incorrect: The late majority adopts relatively late, once adoption is already widespread. The peer mentors use the platform before widespread adoption.
+- **C.** Correct: Early adopters adopt an innovation relatively soon after the innovators and are often respected opinion leaders in their social system. The peer mentors illustrate this category.
+- **D.** Incorrect: Last adopters are at the later end of adoption timing in the model. The category should not be used to judge intelligence or capability. The second group here adopts early.
 
-**Basic concept and clinical importance:** Health education mein respected peer mentors approved practices samjhane mein help kar sakte hain. New practice ko adopt karna voluntary, evidence-based aur available resources ke hisab se hona chahiye. Sirf popular hona safety ka proof nahi hai.
+**Basic concept and clinical importance:** Respected peer mentors can help explain approved practices in health education. Adoption should be voluntary, evidence-based and appropriate to available resources. Popularity alone does not establish safety.
 
-**Exam clue:** Innovators pehle experiment karte hain, early adopters uske baad respected role models ho sakte hain.
+**Exam clue:** Innovators experiment first; early adopters can then become respected role models.
 
 **Reference:** https://ask.ifas.ufl.edu/publication/WC089
 
@@ -1745,18 +1745,18 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Sunk cost bias demonstrated by continuing a project because of unrecoverable expenditure
 - **D.** Belief perseverance after the original evidential basis has been discredited
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Belief perseverance after the original evidential basis has been discredited**
 
-- **A.** Galat: Confirmation bias mein existing belief ke favor mein information search ya interpret karne ki tendency ho sakti hai. Question mein new evidence search karne ka behavior establish nahi hua hai. Original evidence invalid hone ke baad belief ka persist karna zyada specific clue hai.
-- **B.** Galat: Hindsight bias mein outcome pata chalne ke baad us outcome ko pehle se predictable samajhne ki tendency hoti hai. Scenario mein earlier prediction ki retrospective accuracy ka claim nahi hai.
-- **C.** Galat: Sunk cost bias mein irrecoverable investment future decision ko inappropriate tareeke se influence kar sakta hai. Yahan kharch ho chuke money, time ya resources ki wajah se project continue karne ka decision nahi diya gaya hai.
-- **D.** Sahi: Belief perseverance mein original belief ka evidential foundation discredit hone ke baad bhi belief persist kar sakta hai. Student false report ko invalid maan chuka hai phir bhi original opinion retain karta hai. Is example se yeh tendency illustrate hoti hai, lekin har person har situation mein aisa karega, yeh conclusion nahi nikalna chahiye.
+- **A.** Incorrect: Confirmation bias involves favoring an existing belief when searching for or interpreting information. No behavior of searching for new evidence is established here. Persistence after the original evidence is invalidated is the more specific clue.
+- **B.** Incorrect: Hindsight bias means seeing an outcome as predictable after learning it. The scenario does not involve a retrospective claim about a prediction.
+- **C.** Incorrect: Sunk cost bias occurs when unrecoverable investment inappropriately influences future decisions. No decision to continue a project because of spent money, time or resources is described.
+- **D.** Correct: Belief perseverance occurs when a belief continues despite the discrediting of its original evidence. The student accepts that the report is false but keeps the original opinion. This illustrates a tendency, not a conclusion that everyone will behave this way in every situation.
 
-**Basic concept and clinical importance:** Nursing practice mein discredited information ko identify karke current verified evidence ke hisab se assessment revise karna important hai. Patient ya colleague ko blame karne ke bajay reliable explanation aur updated evidence discuss karna useful hai.
+**Basic concept and clinical importance:** In nursing, identify discredited information and revise assessments using current verified evidence. Discuss reliable explanations and updated findings rather than blaming patients or colleagues.
 
-**Exam clue:** Original evidence false establish ho chuka hai, phir bhi belief persist kar raha hai, toh belief perseverance identify karo.
+**Exam clue:** When the evidence supporting a belief has been shown to be false but the belief persists, consider belief perseverance.
 
 **Reference:** https://academic.oup.com/reference/62403/reference-article-abstract/555467114
 
@@ -1773,19 +1773,19 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Vertical social mobility
 - **D.** Mechanical solidarity
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: D. Mechanical solidarity**
 
-**A. Incorrect:** Cultural lag mein culture ke alag parts different speeds se change hote hain. Yeh shared customs ke through social unity ka specific concept nahi hai.
+**A. Incorrect:** Cultural lag means that different parts of a culture change at different speeds. It is not the specific term for social unity through shared customs.
 
-**B. Incorrect:** Organic solidarity mein alag-alag specialized roles wale log ek doosre par dependent hote hain. Yahan question similarity se aane wali unity pooch raha hai, specialization se nahi.
+**B. Incorrect:** Organic solidarity arises from interdependence among people with different specialized roles. The question asks about unity through similarity rather than specialization.
 
-**C. Incorrect:** Vertical social mobility mein person ya group ki social position upar ya neeche badalti hai. Iska focus rank mein change par hai, group ko jodne wale mechanism par nahi.
+**C. Incorrect:** Vertical social mobility means an individual's or group's social position moves upward or downward. It concerns changes in rank, not the mechanism that unites a group.
 
-**D. Correct:** Mechanical solidarity mein group ke logon ke kaam, beliefs aur customs mein similarity social unity ka important base hoti hai. Durkheim ne ise relatively less specialized societies se associate kiya tha, lekin yeh ek theoretical model hai.
+**D. Correct:** Mechanical solidarity is social unity based on similarities in people's work, beliefs and customs. Durkheim associated it with relatively less specialized societies, but it is a theoretical model.
 
-**Exam clue:** Mechanical solidarity mein similarity important hai aur organic solidarity mein specialized roles ki interdependence important hai.
+**Exam clue:** Mechanical solidarity emphasizes similarity; organic solidarity emphasizes interdependence through specialized roles.
 
 **Academic reference:** https://openstax.org/books/introduction-sociology-3e/pages/4-2-theoretical-perspectives-on-society
 
@@ -1802,19 +1802,19 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Retreatism
 - **D.** Conformity
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: B. Ritualism**
 
-**A. Incorrect:** Innovation mein socially valued goal retain kiya jaata hai, lekin us tak pahunchne ke liye conventional means accept nahi kiye jaate. Is resident ne goal chhod diya hai aur accepted procedures retain kiye hain.
+**A. Incorrect:** Innovation means retaining the socially valued goal but not accepting the conventional means of achieving it. This resident has abandoned the goal while retaining the accepted procedures.
 
-**B. Correct:** Ritualism mein conventional success goals ko lower ya abandon kar diya ja sakta hai, jabki accepted rules aur means follow hote rehte hain. Yahan resident ka behavior isi combination se match karta hai. Is classification ko kisi individual ki mental health diagnosis nahi samajhna chahiye.
+**B. Correct:** Ritualism means reducing or abandoning conventional success goals while continuing to follow accepted rules and means. This matches the resident's behavior. This sociological classification is not a mental health diagnosis.
 
-**C. Incorrect:** Retreatism mein conventional goals aur accepted means dono reject kiye jaate hain. Resident abhi bhi institutional rules follow kar raha hai, isliye dono reject nahi hue.
+**C. Incorrect:** Retreatism rejects both conventional goals and accepted means. The resident still follows institutional rules, so both have not been rejected.
 
-**D. Incorrect:** Conformity mein culturally accepted goals aur legitimate means dono retain hote hain. Yahan conventional career advancement ka goal abandon kar diya gaya hai.
+**D. Incorrect:** Conformity retains both culturally accepted goals and legitimate means. The resident has abandoned the goal of conventional career advancement.
 
-**Exam clue:** Merton ke model mein pehle dekho ki goal retain hua hai ya nahi, phir dekho ki accepted means retain hue hain ya nahi.
+**Exam clue:** In Merton's model, first ask whether the goal is retained, then whether the accepted means are retained.
 
 **Academic reference:** https://openstax.org/books/introduction-sociology-3e/pages/7-2-theoretical-perspectives-on-deviance-and-crime
 
@@ -1831,19 +1831,19 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Absolute deprivation of basic necessities as established by this description
 - **D.** Cultural assimilation
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: B. Relative poverty**
 
-**A. Incorrect:** Upward mobility mein social ya occupational rank improve hoti hai. Survey mein household ki position time ke saath improve hone ki information nahi di gayi.
+**A. Incorrect:** Upward mobility means improvement in social or occupational rank. No information shows the household's position improving over time.
 
-**B. Correct:** Relative poverty mein resources ko society ke prevailing living standards aur participation ki opportunities ke context mein samajhte hain. Household basic food aur shelter afford kar raha hai lekin ordinary social activities mein participate karne ke liye resources kam hain. Nurse ko actual needs assess karni chahiye aur suitable support identify karna chahiye.
+**B. Correct:** Relative poverty considers resources in relation to prevailing living standards and opportunities for participation in society. The household can afford basic food and shelter but lacks resources for ordinary social activities. Nurses should assess actual needs and identify suitable support.
 
-**C. Incorrect:** Absolute poverty ke concept mein essential needs meet karne ke liye minimum resources ki kami par focus hota hai. Yahan basic food aur shelter available bataye gaye hain, aur comparison ordinary local living standards se hai. Is description se household ki har essential need ke baare mein conclusion nahi nikal sakte.
+**C. Incorrect:** Absolute poverty focuses on insufficient minimum resources to meet essential needs. Here basic food and shelter are available, and the comparison is with ordinary local living standards. The description does not establish whether every essential need is met.
 
-**D. Incorrect:** Cultural assimilation mein individual ya group kisi doosre cultural environment ke patterns adopt karta hai. Yahan cultural adoption ke bajay resource disparity ka comparison diya gaya hai.
+**D. Incorrect:** Cultural assimilation involves adopting patterns of another cultural environment. This example compares resource disparities rather than cultural adoption.
 
-**Exam clue:** Relative poverty ko prevailing social living standards ke context mein samjho, sirf food availability ke basis par decide mat karo.
+**Exam clue:** Understand relative poverty in relation to prevailing social living standards, not solely food availability.
 
 **Academic reference:** https://openstax.org/books/introduction-sociology-3e/pages/10-2-global-wealth-and-poverty
 
@@ -1860,19 +1860,19 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Offer flexible appointments to patients with caregiving commitments while retaining existing transport arrangements for all patients with mobility disabilities
 - **D.** Examine how disability, economic constraints and gendered caregiving arrangements interact, then co-design accessible transport and flexible appointments with affected patients
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: D. Examine how disability, economic constraints and gendered caregiving arrangements interact, then co-design accessible transport and flexible appointments with affected patients**
 
-**A. Incorrect:** Wheelchair-accessible transport ek barrier address karta hai. Lekin same schedule impose karne se caregiving aur financial constraints ka interaction miss ho sakta hai; individual needs bhi assess karni chahiye.
+**A. Incorrect:** Wheelchair-accessible transport addresses one barrier. Imposing the same timetable may overlook the interaction with caregiving and financial constraints. Individual needs also require assessment.
 
-**B. Incorrect:** Financial support cost barrier reduce kar sakti hai, par inaccessible vehicles aur caregiving conflicts unchanged rahenge. Sirf income category dekhna interacting barriers ko address nahi karta.
+**B. Incorrect:** Financial support may reduce cost barriers, but inaccessible vehicles and caregiving conflicts remain unchanged. Considering income alone does not address interacting barriers.
 
-**C. Incorrect:** Flexible timing useful partial response hai, lekin inaccessible transport aur cost constraints unchanged ho sakte hain. Intersecting barriers ko saath mein evaluate karna zaroori hai.
+**C. Incorrect:** Flexible scheduling is a useful partial response, but inaccessible transport and cost constraints may remain. The overlapping barriers should be assessed together.
 
-**D. Correct:** Intersectional approach mein multiple social positions aur unse judi institutional barriers ke interaction ko samajhte hain. Is situation mein inaccessible vehicles, limited resources aur caregiving schedule milkar access restrict kar sakte hain. Affected patients ke saath planning karne se accessible transport aur flexible appointments jaise relevant solutions identify kiye ja sakte hain. Individual preference aur actual needs assess karna zaroori hai.
+**D. Correct:** Intersectionality involves understanding how multiple social positions and related institutional barriers interact. Here inaccessible vehicles, limited resources and caregiving schedules may combine to restrict access. Planning with affected patients can identify solutions such as accessible transport and flexible appointments. Assess individual preferences and actual needs.
 
-**Exam clue:** Intersectionality mein barriers ko isolated categories ki tarah nahi, unke interaction aur institutional context ke saath assess karte hain.
+**Exam clue:** Intersectionality assesses interacting barriers within their institutional context, rather than considering each category in isolation.
 
 **Academic reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC10644565/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC12345334/
 
@@ -1889,17 +1889,17 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Massed practice
 - **D.** Method of loci
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: D. Method of loci**
 
-**A. Incorrect:** Maintenance rehearsal mein information ko repeat karke active memory mein rakhne ki koshish hoti hai. Is example mein familiar route ke saath meaningful images associate ki gayi hain.
+**A. Incorrect:** Maintenance rehearsal involves repeating information to keep it active in memory. Here meaningful mental images are linked with a familiar route.
 
-**B. Incorrect:** Acrostic mein terms ke initial letters se phrase ya sentence banaya jata hai. Yahan initial letters ke bajay familiar spatial locations use hui hain.
+**B. Incorrect:** An acrostic forms a phrase or sentence from the initial letters of terms. Familiar locations are used here instead of initial letters.
 
-**C. Incorrect:** Massed practice mein learning ek concentrated session mein hoti hai. Question ka focus schedule nahi, spatial association hai.
+**C. Incorrect:** Massed practice concentrates learning in one session. The focus here is spatial association, not the study schedule.
 
-**D. Correct:** Method of loci mein familiar places ko retrieval cues banate hain. Student har term ki mental image ko ek particular location se associate karta hai aur recall ke waqt imagined route follow karta hai. Yeh order yaad karne mein help kar sakta hai, lekin clinical understanding aur actual skill verification ka substitute nahi hai.
+**D. Correct:** The method of loci uses familiar places as retrieval cues. The student mentally places each term at a particular location and follows the imagined route when recalling. This can help remember an order, but does not substitute for clinical understanding or actual skill verification.
 
 **Exam clue:** Memory palace = method of loci.
 
@@ -1918,17 +1918,17 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Recognition accuracy
 - **D.** Immediate sensory registration
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: B. Savings in relearning**
 
-**A. Incorrect:** Free recall mein learner bina supplied alternatives ke learned material retrieve karta hai. Is example mein initial free recall fail hua, lekin relearning ke trials kam hue.
+**A. Incorrect:** Free recall involves retrieving learned information without supplied alternatives. Initial free recall failed here, but fewer trials were needed to relearn the list.
 
-**B. Correct:** Savings method mein initial learning aur later relearning ki required effort compare karte hain. Kam trials mein same criterion reach karna previous learning ka residual benefit suggest karta hai. Yeh full conscious recall ka proof nahi hai. Equal learning conditions aur same performance criterion comparison ke liye important hain.
+**B. Correct:** The savings method compares the effort required during initial learning and later relearning. Reaching the same criterion with fewer trials suggests a remaining benefit of previous learning, but not full conscious recall. Equal learning conditions and the same performance criterion are important for comparison.
 
-**C. Incorrect:** Recognition test mein previously encountered items ko alternatives se identify karte hain. Yahan list identify karne ka recognition score nahi diya gaya, balki relearning trials compare kiye gaye hain.
+**C. Incorrect:** Recognition involves identifying previously encountered items among alternatives. No recognition score is given; instead, relearning trials are compared.
 
-**D. Incorrect:** Sensory registration stimulus ke immediately baad very brief representation se related hai. Delayed relearning ki reduced effort ko sensory registration se directly measure nahi karte.
+**D. Incorrect:** Sensory registration involves a very brief representation immediately after stimulation. Reduced effort during delayed relearning is not a direct measure of sensory registration.
 
 **Exam clue:** Faster relearning despite poor free recall suggests savings.
 
@@ -1947,17 +1947,17 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Stimulus generalization
 - **D.** Sensory adaptation
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: A. Kamin blocking**
 
-**A. Correct:** Blocking mein pehle se established predictor ki presence mein naye cue ka additional predictive value kam ho sakta hai. Blue square already outcome predict karta tha, isliye compound trials mein triangle ke saath comparatively weak association milti hai. Matched compound-only group se prior training ka role identify hota hai. Prediction-error account ek influential explanation hai, lekin har condition mein blocking guaranteed nahi hoti.
+**A. Correct:** Blocking occurs when a previously established predictor reduces the additional learning about a new cue. The blue square already predicted the outcome, so the triangle acquired a comparatively weak association during compound training. The compound-only comparison group helps identify the role of prior training. Prediction error is an influential explanation, although blocking is not guaranteed under all conditions.
 
-**B. Incorrect:** Spontaneous recovery extinction ke baad rest interval ke following learned response ke temporary return ko kehte hain. Is study mein extinction ya rest ke baad response return ka pattern nahi hai.
+**B. Incorrect:** Spontaneous recovery is the temporary return of an extinguished response following a rest interval. No such extinction or return after rest occurs here.
 
-**C. Incorrect:** Stimulus generalization mein previously learned response similar stimuli ke liye bhi appear ho sakta hai. Yahan new cue ki weak predictive learning ko prior training wale aur control group mein compare kiya gaya hai.
+**C. Incorrect:** Stimulus generalization means an earlier learned response may occur to similar stimuli. Here weak learning about a new cue is compared between prior-training and control groups.
 
-**D. Incorrect:** Sensory adaptation repeated ya constant stimulation ke response mein sensory sensitivity change hone se related hai. Question mein cue-outcome learning ki comparison hai, sensory threshold ki nahi.
+**D. Incorrect:** Sensory adaptation concerns changes in sensitivity in response to repeated or constant stimulation. The experiment compares cue-outcome learning, not sensory thresholds.
 
 **Exam clue:** Prior cue-outcome training reduces learning about a newly added cue: blocking.
 
@@ -1976,17 +1976,17 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** The scores show evidence of short-term test-retest reliability, but the intended predictive interpretation lacks adequate support from this study
 - **D.** The six-month outcome provides only evidence of test-retest reliability because the assessments occur at different times
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: C. The scores show evidence of short-term test-retest reliability, but the intended predictive interpretation lacks adequate support from this study**
 
-**A. Incorrect:** Consistent scores reliability ka evidence de sakte hain, lekin sirf consistency se intended future performance predict karne ki validity establish nahi hoti. Test ek construct consistently measure kar sakta hai jo proposed outcome se weakly related ho.
+**A. Incorrect:** Consistent scores are evidence of reliability, but consistency alone does not establish validity for predicting future performance. A test may consistently measure a construct that relates only weakly to the proposed outcome.
 
-**B. Incorrect:** Ek particular criterion aur cohort mein weak relationship se test ke har possible use ko reject nahi kar sakte. Intended use, population aur other relevant validity evidence separately review karna hota hai.
+**B. Incorrect:** A weak relationship with one criterion in one cohort cannot rule out every possible use of the test. The intended use, population and other relevant validity evidence require separate assessment.
 
-**C. Correct:** Reliability score consistency ko describe karti hai. Predictive validity intended future criterion ke saath relationship ka evidence hai. Yahan short-term reliability supported hai, lekin independent cohort mein weak prediction proposed use ko support nahi karti. Educator ko test ke basis par selection decisions justify karne se pehle stronger relevant validity evidence lena chahiye. Sample size, criterion quality aur uncertainty bhi evaluate karo.
+**C. Correct:** Reliability describes score consistency. Predictive validity concerns evidence of a relationship with a future criterion. Short-term reliability is supported here, but weak prediction in an independent cohort does not support the intended use. Educators should obtain stronger relevant evidence before justifying selection decisions using the test. Consider sample size, criterion quality and uncertainty.
 
-**D. Incorrect:** Test-retest reliability mein same construct ke comparable repeated scores ki consistency assess hoti hai. Yahan six-month independent skills assessment future criterion hai, same aptitude test ka repeat nahi. Isliye yeh proposed predictive validity se related evidence hai.
+**D. Incorrect:** Test-retest reliability concerns the consistency of comparable repeated measurements of the same construct. The independent skills assessment six months later is a future criterion, not a repeat of the aptitude test. It therefore provides evidence relating to the proposed predictive validity.
 
 **Exam clue:** Consistent measurement does not guarantee valid prediction of a specified future outcome.
 
@@ -2005,18 +2005,18 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Approach–avoidance conflict
 - **D.** Approach–approach conflict
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Approach–approach conflict**
 
-- **A.** Galat: avoidance–avoidance conflict mein person ko do undesirable alternatives mein se choose karna padta hai. Yahan dono workshops desirable hain.
-- **B.** Galat: retroactive interference mein baad ki learning pehle seekhi information ke recall ko disturb kar sakti hai. Is example mein choice ka conflict hai, memory loss nahi.
-- **C.** Galat: approach–avoidance conflict mein ek hi goal ke attractive aur unattractive aspects person ko opposite directions mein motivate karte hain. Yahan do separate attractive goals hain.
-- **D.** Sahi: approach–approach conflict mein do positive ya attractive goals available hote hain, lekin person dono ko ek saath select nahi kar sakta. Student ko dono workshops pasand hain aur timing ki wajah se ek choose karna hai.
+- **A.** Incorrect: Avoidance–avoidance conflict involves choosing between two undesirable alternatives. Both workshops here are desirable.
+- **B.** Incorrect: Retroactive interference occurs when newer learning disrupts recall of earlier information. This is a conflict between choices, not a memory problem.
+- **C.** Incorrect: Approach–avoidance conflict involves one goal with both attractive and unattractive features that pull a person in opposite directions. This problem involves two separate attractive goals.
+- **D.** Correct: Approach–approach conflict occurs when two positive goals are available but cannot both be chosen. Both workshops appeal to the student, but their timing requires choosing one.
 
-**Basic concept and nursing relevance:** Jab patient do acceptable care options mein se choose kar raha ho, toh nurse ko uski priorities samajhne aur information clearly explain karne mein help karni chahiye. Choice ko pressure se impose nahi karna chahiye.
+**Basic concept and nursing relevance:** When patients choose between two acceptable care options, nurses can help clarify their priorities and explain the information. Do not pressure them into a particular choice.
 
-**Exam clue:** Do attractive goals ke beech choice approach–approach conflict ka clue hai.
+**Exam clue:** Choosing between two attractive goals suggests approach–approach conflict.
 
 **Reference:** APA Dictionary of Psychology, https://dictionary.apa.org/approach-approach-conflict
 
@@ -2033,18 +2033,18 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Recency effect
 - **D.** Self-reference effect
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Self-reference effect**
 
-- **A.** Galat: state-dependent retrieval mein learning aur recall ke time internal state ka match memory performance ko influence kar sakta hai. Yahan internal state change nahi hua hai.
-- **B.** Galat: spacing effect mein study sessions ko time intervals mein distribute karne se retention improve ho sakti hai. Dono groups ko equal study time mila aur spacing manipulate nahi ki gayi.
-- **C.** Galat: recency effect list ke last items ki relatively better immediate recall ko describe karta hai. Is experiment mein list position compare nahi hui hai.
-- **D.** Sahi: self-reference effect mein information ko apne baare mein sochkar encode karne se later memory improve ho sakti hai. Yahan ek group ne words ko apne personal characteristics se relate kiya aur doosre ne general meaning judge kiya. Personal relevance memory organization ko support kar sakti hai.
+- **A.** Incorrect: State-dependent retrieval concerns the effect of a matching internal state during learning and recall. The experiment does not manipulate internal state.
+- **B.** Incorrect: The spacing effect involves distributing study sessions over intervals, which may improve retention. Both groups had equal study times, and spacing was not manipulated.
+- **C.** Incorrect: The recency effect describes relatively better immediate recall of the last items of a list. List position was not compared in this experiment.
+- **D.** Correct: The self-reference effect occurs when linking new material to oneself during encoding improves later memory. One group related words to personal characteristics while the other judged general meaning. Personal relevance can help organize memories.
 
-**Basic concept and nursing relevance:** Patient education mein relevant daily-life examples use karne se information meaningful ban sakti hai. Patient ki understanding ko teach-back se assess karna chahiye aur personal examples se accurate recall automatically assume nahi karna chahiye.
+**Basic concept and nursing relevance:** Relevant everyday examples can make patient education more meaningful. Use teach-back to assess understanding rather than assuming personal examples automatically ensure accurate recall.
 
-**Exam clue:** Self-related encoding ke baad better memory self-reference effect ka distinguishing clue hai.
+**Exam clue:** Better memory after self-related encoding is the distinguishing clue to the self-reference effect.
 
 **References:** https://pubmed.ncbi.nlm.nih.gov/909043/ and https://pubmed.ncbi.nlm.nih.gov/9136641/
 
@@ -2061,18 +2061,18 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Emotional suppression
 - **D.** Fundamental attribution error
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Impact bias**
 
-- **A.** Sahi: affective forecasting mein person future emotional reaction ka prediction karta hai. Impact bias mein predicted emotional intensity ya duration actual experience se zyada estimate ho sakti hai. Yahan participant ne disappointment zyada intense aur longer lasting predict ki, lekin recorded experience comparatively mild aur short tha.
-- **B.** Galat: hindsight bias mein outcome jaanne ke baad person ko lag sakta hai ki outcome pehle se predictable tha. Yahan outcome ki predictability nahi, emotional impact ka forecast aur actual experience compare hua hai.
-- **C.** Galat: emotional suppression mein person apni emotional expression ko control ya hide karta hai. Scenario mein expression chhupane ka evidence nahi hai.
-- **D.** Galat: fundamental attribution error mein doosre person ke behavior ka cause explain karte waqt personal characteristics ko excessive importance di ja sakti hai. Is question mein apni future emotional reaction ka estimate assess hua hai.
+- **A.** Correct: Affective forecasting means predicting one's future emotional reaction. Impact bias may involve overestimating how strong or prolonged that emotion will be. The participant predicted intense, prolonged disappointment but recorded less intense disappointment that resolved sooner.
+- **B.** Incorrect: Hindsight bias involves believing that an outcome was predictable after learning it. Here the forecast of emotional impact is compared with actual experience, not the predictability of the result.
+- **C.** Incorrect: Emotional suppression involves controlling or concealing emotional expression. There is no evidence of concealment here.
+- **D.** Incorrect: Fundamental attribution error involves overemphasizing personal characteristics when explaining another person's behavior. This question concerns forecasting one's own emotional reaction.
 
-**Basic concept and nursing relevance:** Patient ki future treatment-related feelings ko dismiss nahi karna chahiye. Nurse patient ke concerns acknowledge karke realistic information aur coping support de sakti hai. Har individual ki emotional adjustment alag ho sakti hai.
+**Basic concept and nursing relevance:** Do not dismiss patients' feelings about upcoming treatment. Acknowledge concerns, provide realistic information and offer coping support. Emotional adjustment differs among individuals.
 
-**Exam clue:** Future emotional intensity ya duration ko overestimate karna impact bias ka clue hai.
+**Exam clue:** Overestimating the intensity or duration of a future emotion suggests impact bias.
 
 **Reference:** Wilson and Gilbert, Affective Forecasting, https://journals.sagepub.com/doi/10.1111/j.0963-7214.2005.00355.x
 
@@ -2089,18 +2089,18 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Assessment X has SEM 4 points and assessment Y has SEM 2 points, indicating greater estimated measurement precision for Y
 - **D.** Assessment X has SEM 2 points and assessment Y has SEM 4 points, indicating greater estimated measurement precision for X
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Assessment X has SEM 4 points and assessment Y has SEM 2 points, indicating greater estimated measurement precision for Y**
 
-- **A.** Galat: Observed-score standard deviation dono mein 10 hai, par SEM reliability par bhi depend karta hai. Dono ka SEM 10 maan lena square root of (1 minus reliability) factor ignore karta hai.
-- **B.** Galat: 1.6 aur 0.4 values SD ko seedha (1 minus reliability) se multiply karne par aati hain. Formula mein square root required hai; direction sahi hone ke bawajood numerical values galat hain.
-- **C.** Sahi: X ka SEM 4 aur Y ka SEM 2 points hai. Classical test theory ke stated assumptions mein lower SEM greater estimated score precision indicate karta hai. Isse Y ki diagnostic validity, fairness ya clinical usefulness automatically prove nahi hoti.
-- **D.** Galat: X ka SEM 10 × square root of 0.16 = 4 hai; Y ka SEM 10 × square root of 0.04 = 2 hai. Values aur precision conclusion dono reverse hain.
+- **A.** Incorrect: The observed-score standard deviation is 10 for both tests, but SEM also depends on reliability. Assuming both SEMs equal 10 ignores the square-root factor involving reliability.
+- **B.** Incorrect: The values 1.6 and 0.4 result from multiplying SD directly by (1 − reliability). The formula requires a square root. The direction is correct, but the numerical values are wrong.
+- **C.** Correct: X has SEM 4 and Y has SEM 2 points. Under the stated classical test theory assumptions, a lower SEM indicates greater estimated score precision. This does not automatically establish Y's diagnostic validity, fairness or clinical usefulness.
+- **D.** Incorrect: For X, SEM = 10 × √0.16 = 4. For Y, SEM = 10 × √0.04 = 2. The values and conclusion about precision in this option are both reversed.
 
-**Basic concept and nursing relevance:** Psychological ya educational score ko exact individual ability ki guarantee nahi samajhna chahiye. Standardized assessment ke results qualified interpretation aur appropriate context ke saath use hone chahiye.
+**Basic concept and nursing relevance:** Psychological or educational scores are not guarantees of exact individual ability. Use standardized assessment results with qualified interpretation and appropriate context.
 
-**Exam clue:** Equal score spread ke saath higher reliability given formula mein lower SEM deti hai.
+**Exam clue:** For equal score variability, greater reliability produces lower SEM using the given formula.
 
 **Reference:** Principles of Psychological Assessment, Reliability, https://isaactpetersen.github.io/Principles-Psychological-Assessment/reliability.html and https://journals.sagepub.com/doi/10.1177/25152459241285885
 
@@ -2117,17 +2117,17 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Size constancy
 - **D.** Sensory adaptation
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: C. Size constancy**
 
-**A. Incorrect:** Figure-ground organization mein visual scene ka main object background se separate perceive hota hai. Yahan object-background separation nahi, perceived physical size ki stability main clue hai.
+**A. Incorrect:** Figure-ground organization means perceiving the main object separately from the background. Here the clue is stability of perceived physical size, not separating an object from its background.
 
-**B. Incorrect:** Motion parallax mein observer ki movement ke saath near aur distant objects ki apparent movement different hoti hai. Yahan distance badalne se retinal image size change ho raha hai aur person ki perceived height stable hai.
+**B. Incorrect:** Motion parallax involves differences in the apparent movement of near and distant objects as the observer moves. Here changing distance alters retinal image size while perceived height remains stable.
 
-**C. Correct:** Size constancy perceptual constancy ka form hai. Distance badhne par retinal image chhoti hoti hai, lekin depth aur distance cues ki help se brain familiar object ka physical size relatively stable perceive kar sakta hai. Iska matlab yeh nahi ki visual estimates always accurate hote hain.
+**C. Correct:** Size constancy is a form of perceptual constancy. As distance increases, the retinal image becomes smaller, but depth and distance cues can allow the brain to perceive a familiar object's physical size as relatively stable. This does not mean visual estimates are always accurate.
 
-**D. Incorrect:** Sensory adaptation constant stimulation ke response mein sensory sensitivity ya responsiveness change hone ko refer karti hai. Yeh perceived physical size ki stability ka specific explanation nahi hai.
+**D. Incorrect:** Sensory adaptation describes changes in sensitivity or responsiveness to continued stimulation. It does not specifically explain stability of perceived physical size.
 
 **Exam clue:** Retinal image changes but perceived physical size remains relatively stable.
 
@@ -2146,17 +2146,17 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Binocular disparity
 - **D.** Negative afterimage
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: A. Apparent movement**
 
-**A. Correct:** Apparent movement mein separate stationary stimuli ki suitable temporal sequence se motion ka experience ho sakta hai. Actual object ka ek location se doosri location tak travel karna zaroori nahi hai. Animation mein bhi sequential images motion perception produce kar sakti hain.
+**A. Correct:** Apparent movement occurs when a suitable sequence of separate stationary stimuli produces an experience of motion. No physical object has to move between locations. Sequential pictures in animation can also create the perception of motion.
 
-**B. Incorrect:** Color constancy mein changing illumination ke bawajood object ka perceived color relatively stable reh sakta hai. Yahan changing position ka perception focus hai.
+**B. Incorrect:** Color constancy means an object's perceived color may remain relatively stable despite changes in illumination. The focus here is perceived change in position.
 
-**C. Incorrect:** Binocular disparity dono eyes ke retinal images mein difference se depth information provide karti hai. Is demonstration ka central clue successive illumination aur perceived movement hai.
+**C. Incorrect:** Binocular disparity provides depth information from differences between the two eyes' retinal images. Here the central clue is successive illumination and perceived movement.
 
-**D. Incorrect:** Negative afterimage mein stimulus hatane ke baad complementary color ya reversed brightness ka temporary impression appear ho sakta hai. Yahan two successive positions ke beech motion perceive ho raha hai.
+**D. Incorrect:** A negative afterimage is a temporary impression of complementary color or reversed brightness after a stimulus is removed. The viewer here perceives movement between two successive positions.
 
 **Exam clue:** Successive stationary stimuli can create the illusion of motion.
 
@@ -2175,17 +2175,17 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Extinction of an established conditioned response
 - **D.** Latent inhibition
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: D. Latent inhibition**
 
-**A. Incorrect:** Blocking mein ek established predictor ke saath compound mein naya cue introduce hota hai aur naye cue ki learning comparatively weak hoti hai. Yahan koi pehle se outcome predict karne wala second cue nahi diya gaya.
+**A. Incorrect:** In blocking, a new cue is introduced alongside an established predictor, and learning about the new cue is comparatively weak. No second cue that already predicts the outcome appears here.
 
-**B. Incorrect:** Stimulus discrimination mein different cues ke liye different learned responses develop hote hain because their predictive relationships differ. Is experiment mein same target cue ki prior exposure compare ki gayi hai.
+**B. Incorrect:** Stimulus discrimination means developing different learned responses to different cues because their predictive relationships differ. This experiment compares prior exposure to the same target cue.
 
-**C. Incorrect:** Extinction mein pehle established conditioned response reduce hota hai jab conditioned stimulus ke baad expected outcome nahi aata. Group X mein initial exposure ke waqt target cue ka conditioned response established hi nahi tha.
+**C. Incorrect:** Extinction involves a reduction in an established conditioned response when the expected outcome no longer follows the conditioned stimulus. Group X had no established conditioned response to the target during initial exposure.
 
-**D. Correct:** Latent inhibition mein consequence-free stimulus preexposure ke baad subsequent associative learning comparatively slow ho sakti hai. Group X ka symbol familiar tha, lekin outcome predict nahi karta tha. Yeh defined experimental pattern hai. Isse kisi person ki clinical diagnosis ya learning ability ka general conclusion nahi nikalna chahiye.
+**D. Correct:** Latent inhibition occurs when prior exposure to a stimulus without consequences makes subsequent associative learning slower. Group X's symbol was familiar but did not predict an outcome. This is a defined experimental pattern, not a clinical diagnosis or a general measure of someone's learning ability.
 
 **Exam clue:** Unreinforced cue preexposure before acquisition distinguishes latent inhibition from blocking.
 
@@ -2204,17 +2204,17 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Reacquisition caused by renewed tone-outcome pairings
 - **D.** Evidence that the original association was completely erased during extinction
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: B. ABA renewal, consistent with context-dependent extinction learning**
 
-**A. Incorrect:** Spontaneous recovery mein extinguished response rest interval ke baad return ho sakta hai. Dono groups ka delay equal hai aur room-specific difference explain karna hai. Isliye passage of time alone best explanation nahi hai.
+**A. Incorrect:** Spontaneous recovery may occur when an extinguished response returns after a rest interval. Both groups experienced equal delays, so the room-specific difference is not best explained by the passage of time alone.
 
-**B. Correct:** ABA renewal mein acquisition context A, extinction context B aur test phir context A mein hota hai. Extinction learning context-dependent ho sakti hai, isliye original context mein conditioned response return ho sakta hai even without a new outcome. Yeh hypothetical controlled result hai, har real patient mein relapse predict karne ka rule nahi. Skills education mein context variation aur follow-up practice ke importance ko samajhne mein concept useful ho sakta hai.
+**B. Correct:** ABA renewal refers to acquisition in context A, extinction in B and testing again in A. Extinction learning can depend on context, so the conditioned response may return in the original context even without a new outcome. This hypothetical controlled result does not predict relapse in every real patient. The concept can illustrate the value of context variation and follow-up practice in skills education.
 
-**C. Incorrect:** Reacquisition mein cue aur outcome ki pairing dobara hone se response phir learn ho sakta hai. Is test mein tone alone diya gaya hai aur koi new outcome nahi diya gaya.
+**C. Incorrect:** Reacquisition occurs when renewed pairing of cue and outcome allows the response to be learned again. The test used the tone alone without any new outcome.
 
-**D. Incorrect:** Complete erasure ka claim observed return se support nahi hota. Extinction ke baad original learning ka expression context change par return ho sakta hai. Result extinction ko permanent deletion samajhne ke against evidence deta hai.
+**D. Incorrect:** The observed return does not support complete erasure. After extinction, a response reflecting original learning can return when the context changes. Extinction therefore should not be understood as permanent deletion.
 
 **Exam clue:** Acquisition A, extinction B, return to A without re-pairing = ABA renewal.
 
@@ -2233,19 +2233,19 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Obedience to authority
 - **D.** Pluralistic ignorance
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: B. Reciprocity norm**
 
-**A. Incorrect:** Social responsibility norm mein help ki need wale person ko support karne ki expectation hoti hai, chahe usne pehle hamari help ki ho ya nahi. Yahan pehle mili help ka return important clue hai.
+**A. Incorrect:** The social responsibility norm involves an expectation of helping someone in need, whether or not they have helped us before. Returning previously received help is the important clue here.
 
-**B. Correct:** Reciprocity norm mein log aksar yeh expect karte hain ki jo benefit ya help unhe mili hai, uska jawab help se diya jaaye. Is example mein learner pehle mili help return kar raha hai. Nursing care mein patient se return favor ki expectation nahi rakhni chahiye.
+**B. Correct:** The reciprocity norm involves an expectation of responding to received help or benefits with help in return. This learner is returning a favor. Nurses should not expect patients to repay care with favors.
 
-**C. Incorrect:** Obedience mein authority figure ki direct instruction follow ki jaati hai. Yahan kisi authority figure ka order nahi diya gaya hai.
+**C. Incorrect:** Obedience involves following a direct instruction from an authority figure. No such instruction appears here.
 
-**D. Incorrect:** Pluralistic ignorance mein group members apne private views se alag group ke views ko galat samajh sakte hain. Favor return karne ke example mein group beliefs ka aisa mismatch nahi hai.
+**D. Incorrect:** Pluralistic ignorance can occur when group members misunderstand collective views in relation to their private opinions. No such mismatch of group beliefs is involved in returning the favor.
 
-**Exam clue:** Jab pehle mili help ko return karna main clue ho, toh reciprocity norm socho.
+**Exam clue:** When the key clue is returning previously received help, consider the reciprocity norm.
 
 **Academic reference:** https://dictionary.apa.org/reciprocity-norm and https://dictionary.apa.org/social-responsibility-norm
 
@@ -2262,19 +2262,19 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Role conflict
 - **D.** Anticipatory socialization
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: A. Master status**
 
-**A. Correct:** Master status aisa social status hai jo particular social interactions mein doosre statuses se zyada dominant ho jaata hai. Yahan staff patient ke teaching, parenting aur community roles ko overlook kar rahe hain. Person-centered nursing mein patient ki individual identity aur preferences ko respect karna chahiye.
+**A. Correct:** A master status is a social status that dominates others in particular interactions. Staff here overlook the person's teaching, parenting and community roles. Person-centered nursing should respect the patient's individual identity and preferences.
 
-**B. Incorrect:** Status inconsistency mein person ke different status dimensions ek doosre ke saath match nahi karte, jaise education aur occupational prestige mein difference. Yahan main issue ek status ka baaki identities par dominate karna hai.
+**B. Incorrect:** Status inconsistency occurs when different dimensions of a person's status do not align, such as education and occupational prestige. The issue here is one status overshadowing other identities.
 
-**C. Incorrect:** Role conflict mein do ya zyada roles ki incompatible demands ke beech difficulty hoti hai. Is case mein patient ki conflicting role demands describe nahi ki gayi hain.
+**C. Incorrect:** Role conflict means difficulty meeting incompatible demands of two or more roles. No conflicting role demands of the patient are described.
 
-**D. Incorrect:** Anticipatory socialization mein person future role ke norms aur behavior ko pehle se seekhta hai. Yahan staff current status ke basis par person ko dekh rahe hain, future role ki preparation nahi ho rahi hai.
+**D. Incorrect:** Anticipatory socialization involves learning the norms and behavior of a future role in advance. Staff are treating the person according to a current status, not preparing for a future role.
 
-**Exam clue:** Master status ko role conflict se alag rakho. Yahan ek status doosri identities ko overshadow karta hai.
+**Exam clue:** Distinguish master status from role conflict. In this case one status overshadows other identities.
 
 **Academic reference:** https://sk.sagepub.com/ency/edvol/embed/the-sage-dictionary-of-sociology/chpt/master-status and https://pressbooks.howardcc.edu/soci101/chapter/5-1-social-structure-the-building-blocks-of-social-life/
 
@@ -2291,19 +2291,19 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Linking social capital
 - **D.** Individual occupational mobility
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: C. Linking social capital**
 
-**A. Incorrect:** Bonding social capital mein relatively similar identity ya close group ke members ke beech trust aur cooperation important hote hain. Yahan focus settlement ke andar ke close ties par nahi, officials ke saath institutional connection par hai.
+**A. Incorrect:** Bonding social capital involves trust and cooperation among people with similar identities or close group membership. The focus here is institutional connections with officials, not close ties within the settlement.
 
-**B. Incorrect:** Bridging social capital different groups ko connect karta hai jo power ya status ke hisab se relatively comparable ho sakte hain. Is case mein district officials ke paas outreach resources allocate karne ki authority hai, isliye vertical connection zyada specific clue hai.
+**B. Incorrect:** Bridging social capital connects different groups that may have relatively comparable power or status. Here district officials have authority to allocate outreach resources, so the vertical connection is the more specific clue.
 
-**C. Correct:** Linking social capital mein individuals ya groups ke relationships aise institutions aur decision makers tak pahunch bana sakte hain jinke paas different levels of authority aur resources hain. Yahan residents aur district officials ke ongoing relationship se service concerns communicate karne ka channel milta hai. Sirf connection hona equal access ki guarantee nahi hai, isliye nurse ko actual outcomes bhi evaluate karne chahiye.
+**C. Correct:** Linking social capital involves relationships that connect people or groups to institutions and decision-makers with different levels of authority and resources. The ongoing partnership provides residents with a channel for raising service concerns. Having a connection does not guarantee equal access, so nurses should evaluate actual outcomes too.
 
-**D. Incorrect:** Occupational mobility mein person ki employment ya occupational position change hoti hai. Is example mein residents ke institutional relationships strengthen ho rahe hain, unka occupation change nahi ho raha hai.
+**D. Incorrect:** Occupational mobility means a change in employment or occupational position. Here institutional relationships are strengthened rather than occupations changing.
 
-**Exam clue:** Linking social capital mein power aur institutional resources ke across vertical ties important hote hain.
+**Exam clue:** Linking social capital emphasizes vertical connections across levels of power and institutional resources.
 
 **Academic reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC5661991/ and https://onlinelibrary.wiley.com/doi/10.1111/1467-9566.12992
 
@@ -2320,19 +2320,19 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** The rating establishes that every aspect of quality of life has improved
 - **D.** The unchanged rating proves physical functioning has remained stable
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: A. A possible response shift through reprioritization warrants interpretation alongside the patient's account and functional assessment**
 
-**A. Correct:** Response shift mein patient apni health ya quality of life ko evaluate karne ka meaning, standard ya priorities change kar sakta hai. Reprioritization mein different domains ki importance change hoti hai. Is case mein independent walking ke comparison mein meaningful relationships zyada important ho gaye hain. Nurse ko patient ka account, individual domain ratings aur functional findings saath mein interpret karne chahiye. Sirf do overall scores se response shift conclusively prove nahi hota.
+**A. Correct:** A response shift happens when a patient changes how they define, judge or prioritize health or quality of life. Reprioritization is a change in the importance assigned to different areas. Here meaningful relationships have become more important than independent walking. Interpret the patient's account, each area of quality of life and functional findings together. Two overall scores alone cannot conclusively establish a response shift.
 
-**B. Incorrect:** Patient ne apni priorities change hone ki explanation di hai. Is information ke basis par deliberate inaccurate reporting ka conclusion nikalna justified nahi hai.
+**B. Incorrect:** The patient has explained a change in priorities. Deliberate inaccurate reporting cannot reasonably be inferred from this information.
 
-**C. Incorrect:** Same overall rating se har domain mein improvement prove nahi hoti. Different domains mein change alag direction mein ho sakta hai.
+**C. Incorrect:** An unchanged overall rating does not establish improvement in every area. Different areas may change in different directions.
 
-**D. Incorrect:** Quality-of-life rating aur physical functioning ek hi cheez nahi hain. Functional assessment mein change aur overall self-reported rating stable hone se physical functioning stable prove nahi hoti.
+**D. Incorrect:** Quality-of-life ratings and physical functioning are not identical. Stable overall self-reported ratings despite changed functional findings do not establish stable physical functioning.
 
-**Exam clue:** Same patient-reported score ko automatically unchanged clinical condition mat samjho. Patient ki priorities aur functional findings bhi dekho.
+**Exam clue:** Do not automatically interpret an unchanged patient-reported score as an unchanged clinical condition. Consider the patient's priorities and functional findings.
 
 **Academic reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC8048666/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC8602159/
 
@@ -2349,18 +2349,18 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Extinction
 - **D.** Retroactive interference
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Overlearning**
 
-- **A.** Sahi: jab learner initial mastery criterion achieve karne ke baad bhi us skill ya information ki practice karta hai, toh ise overlearning kehte hain. Yeh additional practice kuch conditions mein later retention improve kar sakti hai.
-- **B.** Galat: latent learning mein learning ho sakti hai, lekin uska performance par effect appropriate opportunity ya motivation milne tak clearly visible nahi hota. Yahan learner pehle hi mastery demonstrate kar chuka hai.
-- **C.** Galat: extinction mein previously learned response kam ho sakta hai jab usko maintain karne wali relevant condition ya reinforcement discontinue ho. Yahan learner established skill ki practice continue kar raha hai.
-- **D.** Galat: retroactive interference mein baad mein seekhi information pehle ki learning ke recall ko disturb kar sakti hai. Is example mein competing new material nahi diya gaya hai.
+- **A.** Correct: Overlearning means continuing to practice information or a skill after meeting the initial mastery criterion. This additional practice may improve later retention under some conditions.
+- **B.** Incorrect: Latent learning can occur without immediately visible changes in performance until an opportunity or motivation arises. Here the learner has already demonstrated mastery.
+- **C.** Incorrect: Extinction is a reduction in a learned response when the relevant condition or reinforcement that maintains it is discontinued. The learner is continuing to practice an established skill.
+- **D.** Incorrect: Retroactive interference involves newer learning disrupting recall of earlier learning. No competing new material is introduced here.
 
-**Basic concept and nursing relevance:** Simulation mein mastery ke baad additional practice helpful ho sakti hai. Lekin nurse educator ko correct technique, fatigue, feedback aur actual competence bhi assess karni chahiye.
+**Basic concept and nursing relevance:** Additional practice after mastery in simulation may help learners. Nurse educators should also assess correct technique, fatigue, feedback and actual competence.
 
-**Exam clue:** Mastery achieve karne ke baad bhi practice continue karna overlearning ka clue hai.
+**Exam clue:** Continuing to practice after achieving mastery is the clue to overlearning.
 
 **Reference:** APA Dictionary of Psychology, https://dictionary.apa.org/overlearning
 
@@ -2377,18 +2377,18 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Perceptual set
 - **D.** Figure-ground organization alone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Perceptual set**
 
-- **A.** Galat: absolute threshold woh minimum stimulus intensity hai jo defined testing conditions mein detect ki ja sakti hai. Yahan drawing ki detectability nahi, uski interpretation change hui hai.
-- **B.** Galat: sensory adaptation mein constant stimulus ke response mein sensitivity ya sensation kam ho sakti hai. Yahan repeated constant sensory stimulation se sensitivity change assess nahi hui.
-- **C.** Sahi: perceptual set ka matlab kisi stimulus ko ek particular way mein interpret karne ki readiness hai. Previous experiences aur expectations is readiness ko influence kar sakte hain. Dono groups ko same drawing dikhayi gayi, lekin preceding experiences ki wajah se interpretation different ho sakti hai.
-- **D.** Galat: figure-ground organization focal object ko background se distinguish karne ka perceptual process hai. Scenario mein specific effect preceding experience ke according ambiguous stimulus ka meaning interpret karna hai.
+- **A.** Incorrect: An absolute threshold is the minimum stimulus intensity detectable under defined testing conditions. Here interpretation changes, not the ability to detect the drawing.
+- **B.** Incorrect: Sensory adaptation involves reduced sensitivity or sensation in response to a constant stimulus. The experiment does not assess changing sensitivity through repeated constant stimulation.
+- **C.** Correct: A perceptual set is a readiness to interpret a stimulus in a particular way. Previous experiences and expectations may influence that readiness. Both groups see the same drawing, but their preceding experiences may lead to different interpretations.
+- **D.** Incorrect: Figure-ground organization separates a focal object from its background. The specific effect here is interpretation of the ambiguous stimulus according to preceding experience.
 
-**Basic concept and nursing relevance:** Clinical observations ko sirf initial expectations ke basis par interpret nahi karna chahiye. Nurse ko actual findings aur relevant assessment information verify karni chahiye.
+**Basic concept and nursing relevance:** Do not interpret clinical observations solely using initial expectations. Verify actual findings and relevant assessment information.
 
-**Exam clue:** Previous experience ki wajah se ambiguous stimulus ek specific way mein interpret ho, toh perceptual set identify karein.
+**Exam clue:** When earlier experience shapes how an ambiguous stimulus is interpreted, consider perceptual set.
 
 **Reference:** APA Dictionary of Psychology, https://dictionary.apa.org/perceptual-set
 
@@ -2405,18 +2405,18 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Psychological reactance
 - **D.** Effort justification
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Psychological reactance**
 
-- **A.** Galat: informational social influence mein person doosron ki information ya judgment ko useful maan kar apna judgment change karta hai. Is scenario mein better information milne ki jagah choice par restriction ke response ko describe kiya gaya hai.
-- **B.** Galat: learned helplessness mein uncontrollable experiences ke baad person ko lag sakta hai ki uski actions outcome change nahi kar sakti. Yahan person freedom regain karne ke liye motivated hai.
-- **C.** Sahi: psychological reactance ek motivational response hai jo tab ho sakta hai jab person ko apni behavioral freedom threatened ya restricted lagti hai. Yahan participant forbidden activity ko choose karne ki freedom restore karna chahta hai. Har restriction par har individual ka response same nahi hota.
-- **D.** Galat: effort justification mein person substantial effort invest karne ke baad outcome ko more valuable evaluate kar sakta hai. Yahan koi costly initiation ya prior effort nahi diya gaya hai.
+- **A.** Incorrect: Informational social influence involves changing a judgment because information or judgments from others seem useful. Here the response is to a restriction on choice, rather than receiving better information.
+- **B.** Incorrect: After uncontrollable experiences, learned helplessness may involve feeling that one's actions cannot change outcomes. The participant here is motivated to regain freedom.
+- **C.** Correct: Psychological reactance is a motivational response that may arise when a person's freedom to act seems threatened or restricted. The participant wants to restore freedom to choose the forbidden activity. People do not all respond identically to every restriction.
+- **D.** Incorrect: Effort justification occurs when a person values an outcome more highly after investing substantial effort. No costly initiation or prior effort is shown here.
 
-**Basic concept and nursing relevance:** Health education mein patient ko respectfully options aur reasons explain karne chahiye. Valid safety restrictions ko bhi clear reasons ke saath communicate karein. Patient ka refusal automatically reactance maan kar dismiss nahi karna chahiye.
+**Basic concept and nursing relevance:** Explain choices and reasons respectfully during health education, including the reasons for valid safety restrictions. Do not dismiss a patient's refusal by automatically assuming reactance.
 
-**Exam clue:** Threatened freedom ko regain karne ki motivation psychological reactance ka clue hai.
+**Exam clue:** Motivation to regain a threatened freedom is the clue to psychological reactance.
 
 **Reference:** APA Dictionary of Psychology, https://dictionary.apa.org/reactance-theory
 
@@ -2433,18 +2433,18 @@ https://pubmed.ncbi.nlm.nih.gov/11329830/
 - **C.** Accurate population inference because each group's estimate equals the observed proportion
 - **D.** Group polarization because discussion made their initial preferences more extreme
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. False consensus effect because both groups overestimate the prevalence of their own choice**
 
-- **A.** Galat: pluralistic ignorance ke ek common pattern mein log apni private opinion ko doosron ki actual private opinions se alag samajh sakte hain, jabki unki opinions reality mein similar hoti hain. Yahan dono groups apni choice ko zyada common samajh rahe hain, unpopular nahi.
-- **B.** Sahi: false consensus effect mein person apni choice ya belief ko doosron mein comparatively zyada prevalent samajh sakta hai. Is example mein X group aur Y group dono apni respective choice ka actual prevalence overestimate kar rahe hain. Yeh pattern false consensus ke compatible hai, lekin survey alone se bias ka exact psychological cause establish nahi hota.
-- **C.** Galat: workshop X ka observed proportion 40% hai, lekin us group ka average estimate 75% hai. Workshop Y ka observed proportion 60% hai, lekin us group ka estimate 80% hai. Dono estimates actual proportions se higher hain.
-- **D.** Galat: group polarization mein group discussion ke baad initial preference ki extremity badh sakti hai. Is survey mein participants ke beech discussion ya preference change nahi diya gaya hai.
+- **A.** Incorrect: In a common form of pluralistic ignorance, people mistakenly believe their private opinions differ from those of others, even though they are similar. Here both groups perceive their choices as more common, not less common.
+- **B.** Correct: The false consensus effect occurs when someone overestimates how common their own choice or belief is among other people. Both groups overestimate the actual prevalence of their own choice. This is compatible with false consensus, but the survey alone cannot establish the precise psychological cause.
+- **C.** Incorrect: The observed proportion choosing X is 40%, compared with the group's estimate of 75%. For Y, the observed proportion is 60%, compared with an estimate of 80%. Both estimates exceed the actual proportions.
+- **D.** Incorrect: Group polarization involves a group's initial preference becoming more extreme following discussion. There is no discussion or change of preference in this survey.
 
-**Basic concept and nursing relevance:** Nurse ko apni preferences ko patients ya colleagues ki common preference assume nahi karna chahiye. Actual preferences ko appropriate questions aur reliable data se assess karein.
+**Basic concept and nursing relevance:** Nurses should not assume their own preferences are shared by patients or colleagues. Assess actual preferences through appropriate questions and reliable data.
 
-**Exam clue:** Apni choice ko actual prevalence se zyada common samajhna false consensus effect ka clue hai.
+**Exam clue:** Overestimating how common one's own choice is suggests the false consensus effect.
 
 **References:** https://dictionary.apa.org/false-consensus-effect
 https://www.sciencedirect.com/science/article/pii/002210317790049X
@@ -2463,19 +2463,19 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC6917617/
 - **C.** Social loafing
 - **D.** Perceptual constancy
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: A. Unrealistic absolute optimism**
 
-**A. Correct:** Unrealistic absolute optimism mein person negative outcome ka personal risk available objective estimate se kam maan leta hai. Yahan participant ke paas estimate change karne ka koi naya evidence nahi hai. Positive attitude rakhna aur risk ko evidence ke bina underestimate karna alag baatein hain.
+**A. Correct:** Unrealistic absolute optimism means underestimating one's own risk of a negative outcome relative to an available objective estimate. The participant has no new evidence to revise the estimate. A positive attitude and an unsupported underestimation of risk are different.
 
-**B. Incorrect:** Retroactive interference mein baad mein seekhi hui information pehle ki information ko recall karne mein difficulty create kar sakti hai. Yahan memory interference ke bajay risk judgement ka issue hai.
+**B. Incorrect:** Retroactive interference occurs when newer learning makes older information harder to recall. This example concerns risk judgment rather than memory interference.
 
-**C. Incorrect:** Social loafing mein group task par individual contribution identify na hone se effort kam ho sakta hai. Yahan group performance ka koi comparison nahi hai.
+**C. Incorrect:** Social loafing involves reduced individual effort when contributions to a group task cannot be identified. There is no comparison of group performance here.
 
-**D. Incorrect:** Perceptual constancy mein sensory input badalne ke bawajood familiar object ki perceived property relatively stable reh sakti hai. Yeh personal risk estimate se related nahi hai.
+**D. Incorrect:** Perceptual constancy means a familiar object's perceived properties can remain relatively stable despite changing sensory input. It does not concern personal risk estimates.
 
-**Exam clue:** Unrealistic absolute optimism mein personal risk ko objective benchmark se compare karte hain.
+**Exam clue:** Compare the person's risk estimate with the objective benchmark when identifying unrealistic absolute optimism.
 
 **Academic reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC4451212/
 
@@ -2492,19 +2492,19 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC6917617/
 - **C.** Punishment of an incorrect belief
 - **D.** Obedience to an authority figure
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: B. Psychological inoculation through anticipatory refutation**
 
-**A. Incorrect:** Mere exposure mein kisi stimulus ko baar-baar encounter karne se uske prati liking change ho sakti hai. Yahan educator misleading argument ko pehchanne aur evidence se refute karne ki practice karwa raha hai.
+**A. Incorrect:** Mere exposure can influence liking through repeated encounters with a stimulus. Here the educator teaches learners to recognize and refute misleading arguments using evidence.
 
-**B. Correct:** Psychological inoculation mein person ko possible persuasive challenge ke liye pehle se prepare kiya jaata hai. Educator ek manageable misleading argument dikhata hai aur reliable evidence se uska jawab samjhata hai. Isse future misleading claims ko critically evaluate karne mein help mil sakti hai. Is approach ka matlab yeh nahi hai ki person har future misinformation se protected ho jaayega.
+**B. Correct:** Psychological inoculation prepares people in advance for a possible persuasive challenge. The educator presents a manageable misleading argument and explains how reliable evidence can refute it. This may help learners evaluate future misleading claims critically, but it does not guarantee protection from all misinformation.
 
-**C. Incorrect:** Punishment mein kisi behavior ke baad consequence diya jaata hai jisse us behavior ki future frequency kam ho. Yahan educator kisi learner ko punish nahi kar raha hai, balki critical evaluation ki skill develop karwa raha hai.
+**C. Incorrect:** Punishment involves a consequence following a behavior that reduces its future frequency. The educator is not punishing learners; they are developing critical evaluation skills.
 
-**D. Incorrect:** Obedience mein authority ki instruction follow karna central hota hai. Yahan learner ko independent evidence-based reasoning karna sikhaya ja raha hai, sirf educator ki baat accept karna nahi.
+**D. Incorrect:** Obedience concerns following instructions from an authority. Here learners are taught independent evidence-based reasoning, not simply to accept the educator's statements.
 
-**Exam clue:** Psychological inoculation mein misleading persuasion ko encounter karne se pehle counterargument ki preparation hoti hai.
+**Exam clue:** Psychological inoculation prepares a counterargument before a misleading persuasive claim is encountered.
 
 **Academic reference:** https://dictionary.apa.org/inoculation-theory and https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.00122/full
 
@@ -2521,19 +2521,19 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC6917617/
 - **C.** Randomly assign assessors to warm or neutral introductions by the same trainee, then compare ratings of identical technical footage using the same rubric
 - **D.** Show assessors both introductions and tell them which is expected to raise scores, then compare their overall ratings of the trainee
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: C. Randomly assign assessors to warm or neutral introductions by the same trainee, then compare ratings of identical technical footage using the same rubric**
 
-**A. Incorrect:** Different technical performances mein actual skill level change ho sakta hai. Isliye rating difference communication impression se aaya ya performance se, yeh isolate nahi hoga.
+**A. Incorrect:** Different technical performances may reflect actual differences in skill. A rating difference could then arise from performance or communication impressions, making it impossible to isolate the latter.
 
-**B. Incorrect:** Warmth rating se pata chal sakta hai ki introduction ka impression different tha. Lekin technical skill ki rating par us impression ka effect directly assess nahi hota.
+**B. Incorrect:** Warmth ratings may confirm that introductions made different impressions, but they do not directly assess the effect of these impressions on technical-skill ratings.
 
-**C. Correct:** Random allocation se assessors ke pre-existing differences ko balance karne mein help milti hai. Same trainee aur identical technical footage actual skill evidence constant rakhte hain. Same rubric use karne par groups ke technical scores ka systematic difference introductory impression ke possible causal effect ko support karega. Infection prevention competency ke liye independent observable evidence important hai.
+**C. Correct:** Random assignment helps balance existing differences among assessors. Using the same trainee and identical technical footage keeps the actual evidence of skill constant. A systematic group difference in technical ratings using the same rubric supports a possible causal effect of the introductory impression. Independent observable evidence matters when assessing infection prevention competency.
 
-**D. Incorrect:** Expected result bata dene se assessor expectancy ek extra influence ban sakti hai. Overall rating bhi technical competency ko separately measure nahi karti.
+**D. Incorrect:** Revealing the expected result may introduce assessor expectancy as an additional influence. Overall ratings also do not separately measure technical competency.
 
-**Exam clue:** Halo contamination test karne ke liye actual skill evidence same rakho aur introductory impression systematically vary karo.
+**Exam clue:** To test halo-effect contamination, keep actual skill evidence constant and systematically vary the introductory impression.
 
 **Academic reference:** https://dictionary.apa.org/halo-effect and https://doi.org/10.1037/0022-3514.35.4.250
 
@@ -2550,19 +2550,19 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC6917617/
 - **C.** Self-serving bias, followed by judging the team according to its members' confidence
 - **D.** Outcome bias, followed by evaluating the original reasoning using information available at the time while investigating the fault separately
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: D. Outcome bias, followed by evaluating the original reasoning using information available at the time while investigating the fault separately**
 
-**A. Incorrect:** Hindsight bias mein outcome pata chalne ke baad person ko lag sakta hai ki outcome pehle se predictable tha. Is evaluator ne predictability ki claim nahi ki hai. Usne decision quality ko solely outcome ke basis par judge kiya hai.
+**A. Incorrect:** Hindsight bias occurs when learning an outcome makes it seem predictable beforehand. The evaluator did not claim the result was predictable. The original decision was judged solely by its outcome.
 
-**B. Incorrect:** Anchoring bias mein initial information ya estimate ka later judgement par disproportionate influence hota hai. Yahan initial anchor describe nahi kiya gaya. Equipment fault ko ignore karna bhi proper safety review nahi hoga.
+**B. Incorrect:** Anchoring bias involves initial information or an estimate having a disproportionate effect on later judgment. No initial anchor is described. Ignoring the equipment fault would also undermine a proper safety review.
 
-**C. Incorrect:** Self-serving bias mein person apni success aur failure ko aise explain kar sakta hai jo apni self-image protect kare. Yahan evaluator doosri teams ke identical decisions judge kar raha hai. Confidence decision quality ka reliable substitute nahi hai.
+**C. Incorrect:** Self-serving bias involves explaining one's own successes or failures in ways that protect self-image. The evaluator here judges identical decisions of other teams. Confidence is not a reliable substitute for evaluating decision quality.
 
-**D. Correct:** Outcome bias mein decision ko sirf uske later result ke basis par better ya worse judge kiya ja sakta hai, jabki decision ke waqt available evidence aur reasoning same ho sakte hain. Yahan dono teams ki information aur procedure identical thi. Review mein original decision ki quality ko us waqt ke context se assess karna chahiye aur equipment fault aur uske consequences separately investigate karne chahiye. Poor outcome ko ignore nahi karna chahiye.
+**D. Correct:** Outcome bias involves judging a decision as better or worse because of its later result, even when the evidence and reasoning available at the time were equivalent. Both teams used identical information and procedures. Review original decision quality using the information available at the time and investigate the equipment fault and its consequences separately. The poor outcome should not be ignored.
 
-**Exam clue:** Outcome bias decision quality ko result se judge karta hai, jabki hindsight bias result ko pehle se predictable samajhne se related hai.
+**Exam clue:** Outcome bias judges decision quality by the result; hindsight bias concerns treating a known result as predictable beforehand.
 
 **Academic reference:** https://pubmed.ncbi.nlm.nih.gov/3367280/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC12372742/
 
@@ -2579,19 +2579,19 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC6917617/
 - **C.** Procedural memory
 - **D.** Episodic memory
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: A. Echoic memory**
 
-**A. Correct:** Echoic memory auditory sensory memory ka naam hai. Sound khatam hone ke turant baad uski information bahut thodi der ke liye accessible reh sakti hai. Is example mein learner sound ko consciously repeat nahi kar raha hai, isliye yeh brief auditory sensory store ka example hai.
+**A. Correct:** Echoic memory is auditory sensory memory. Shortly after a sound stops, its information may remain accessible for a very brief period. The learner is not consciously repeating the sound, so this illustrates the brief auditory sensory store.
 
-**B. Incorrect:** Semantic memory mein facts aur general knowledge store hote hain, jaise kisi medical term ka meaning. Yahan kisi established fact ko yaad karne ki baat nahi ho rahi hai.
+**B. Incorrect:** Semantic memory stores facts and general knowledge, such as the meaning of a medical term. No established fact is being recalled in this example.
 
-**C. Incorrect:** Procedural memory practiced skills se related hai, jaise kisi familiar movement ko perform karna. Brief tone ka sensory trace ek learned motor skill nahi hai.
+**C. Incorrect:** Procedural memory concerns practiced skills, such as performing a familiar movement. A brief sensory trace of a tone is not a learned motor skill.
 
-**D. Incorrect:** Episodic memory personal events ke recollection se related hoti hai. Classroom ka poora incident baad mein yaad karna episodic ho sakta hai, lekin question sound ke immediate sensory trace ke baare mein hai.
+**D. Incorrect:** Episodic memory concerns recollecting personal events. Recalling the whole classroom event later could be episodic, but this question concerns the immediate sensory trace of a sound.
 
-**Exam clue:** Sound ka short sensory trace echoic memory hota hai, jabki visual trace iconic memory hota hai.
+**Exam clue:** A brief sound trace is echoic memory; a brief visual trace is iconic memory.
 
 **Academic reference:** https://dictionary.apa.org/echoic-memory
 
@@ -2608,19 +2608,19 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC6917617/
 - **C.** Morphology
 - **D.** Syntax
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: B. Pragmatics**
 
-**A. Incorrect:** Phonology language ke sound patterns se related hoti hai. Student yahan pronunciation ya sound pattern ko assess nahi kar raha hai, balki listener aur situation ke according communication adapt kar raha hai.
+**A. Incorrect:** Phonology concerns the sound patterns of language. The student adapts communication to the listener and situation rather than assessing pronunciation or sound patterns.
 
-**B. Correct:** Pragmatics ka matlab social context mein language ko appropriately use karna hai. Patient ko simple explanation aur supervisor ko professional detail dena audience ke according communication adapt karne ka example hai. Nurse ko information accurate rakhte hue patient ki understanding aur preference ka dhyan rakhna chahiye.
+**B. Correct:** Pragmatics means using language appropriately in a social context. Giving a patient a simple explanation and a supervisor more professional detail illustrates adaptation to the audience. Keep information accurate while respecting the patient's understanding and preferences.
 
-**C. Incorrect:** Morphology words ke structure aur meaningful word parts, jaise prefixes aur suffixes, se related hai. Is scenario mein main change audience ke hisaab se language use mein hai, word structure mein nahi.
+**C. Incorrect:** Morphology concerns word structure and meaningful parts such as prefixes and suffixes. The main change is language use for the audience, not word structure.
 
-**D. Incorrect:** Syntax words ko grammatical sentence mein arrange karne ke rules se related hai. Dono explanations grammatically correct ho sakte hain, phir bhi unka social style different ho sakta hai.
+**D. Incorrect:** Syntax concerns rules for arranging words into grammatical sentences. Both explanations can be grammatically correct even when their social styles differ.
 
-**Exam clue:** Listener aur situation ke according communication adapt karna pragmatics ka example hai.
+**Exam clue:** Adapting communication to the listener and situation illustrates pragmatics.
 
 **Academic reference:** https://www.asha.org/practice-portal/clinical-topics/social-communication-disorder/components-of-social-communication/
 
@@ -2637,19 +2637,19 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC6917617/
 - **C.** Stereotype threat
 - **D.** Actor-observer bias
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: B. Just-world hypothesis**
 
-**A. Incorrect:** Upward social comparison mein person apni situation ko kisi better-performing person se compare karta hai. Yahan colleague kisi ki performance compare nahi kar raha, balki unfortunate event ko deserving punishment maan raha hai.
+**A. Incorrect:** Upward social comparison involves comparing oneself with someone performing better. The colleague treats an unfortunate event as deserved punishment rather than comparing performance.
 
-**B. Correct:** Just-world belief mein person assume kar sakta hai ki har kisi ko wahi outcome milta hai jo woh deserve karta hai. Yeh assumption kabhi kabhi innocent victim ko unfairly blame karne tak le ja sakta hai. Nurse ko evidence ke bina blame nahi karna chahiye aur patient ko respectful, nonjudgmental care deni chahiye.
+**B. Correct:** Just-world belief involves assuming people receive the outcomes they deserve. This assumption can lead to unfairly blaming innocent victims. Nurses should avoid blame without evidence and provide respectful, nonjudgmental care.
 
-**C. Incorrect:** Stereotype threat mein kisi negative group stereotype ke relevant context mein person ki performance affect ho sakti hai. Is case mein aisa performance task nahi hai.
+**C. Incorrect:** Stereotype threat concerns the possible effect of a negative group stereotype on performance in a relevant situation. No such performance task is present here.
 
-**D. Incorrect:** Actor-observer bias apne aur dusre ke behavior ke causes ko differently explain karne se related hai. Yahan koi personal versus other-person comparison nahi diya gaya hai. Specific belief yeh hai ki bad outcome zaroor deserved hoga.
+**D. Incorrect:** Actor-observer bias concerns explaining one's own behavior differently from others' behavior. No such comparison is described. The specific belief is that a bad outcome must have been deserved.
 
-**Exam clue:** Unfortunate outcome apne aap mein patient ki galti ka evidence nahi hai.
+**Exam clue:** An unfortunate outcome is not by itself evidence that a patient was at fault.
 
 **Academic reference:** https://opentextbc.ca/socialpsychology/chapter/biases-in-attribution/
 
@@ -2666,19 +2666,19 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC6917617/
 - **C.** Ask an independent reviewer to apply uniform scoring criteria to the feedback already selected by the leaflet design team
 - **D.** Invite eligible respondents using a predefined neutral method and examine both supportive and contradictory evidence against the same criteria
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: D. Invite eligible respondents using a predefined neutral method and examine both supportive and contradictory evidence against the same criteria**
 
-**A. Incorrect:** Random selection favorable-feedback list ke andar chance imbalance kam kar sakta hai, aur independent scoring reviewer bias reduce kar sakti hai. Lekin contradictory patient feedback recruitment se hi exclude rahega, isliye confirmation bias ka main source persist karega.
+**A. Incorrect:** Random selection within a list of favorable respondents may reduce chance imbalance within that list, and independent scoring may reduce reviewer bias. However, contradictory feedback remains excluded at recruitment, so the main source of confirmation bias persists.
 
-**B. Incorrect:** Anonymous feedback candor improve kar sakta hai, lekin final evaluation mein unfavorable experiences ko ignore karne se existing belief ko test karne ka purpose miss ho jaata hai. Positive aur negative evidence same predefined criteria se assess karna chahiye.
+**B. Incorrect:** Anonymous feedback may encourage honesty, but ignoring unfavorable experiences in the evaluation defeats the purpose of testing the existing belief. Evaluate positive and negative evidence using the same predefined criteria.
 
-**C. Incorrect:** Uniform scoring aur independent reviewer measurement bias reduce kar sakte hain, par pehle se favorably selected responses ko score karne se excluded contradictory evidence recover nahi hoti. Recruitment rule ko bhi neutral banana zaroori hai.
+**C. Incorrect:** Uniform scoring and independent review can reduce measurement bias, but cannot recover contradictory evidence excluded by selecting favorable responses. Recruitment must also be neutral.
 
-**D. Correct:** Confirmation bias mein person apni existing expectation ko support karne wali evidence seek kar sakta hai aur contrary evidence miss kar sakta hai. Predefined neutral recruitment aur consistent evaluation criteria se supportive aur contradictory feedback dono consider honge. Isse bias reduce karne mein help mil sakti hai, lekin study design aur nonresponse jaise limitations phir bhi assess karne honge.
+**D. Correct:** Confirmation bias can involve seeking evidence that supports an existing expectation while overlooking contradictory evidence. Predefined neutral recruitment and consistent evaluation criteria allow both supportive and contradictory feedback to be considered. This can reduce bias, but study design and limitations such as nonresponse still need assessment.
 
-**Exam clue:** Existing belief ko test karte waqt supportive aur contradictory evidence dono ke liye same criteria use karo.
+**Exam clue:** When testing an existing belief, use the same criteria for supportive and contradictory evidence.
 
 **Academic reference:** https://dictionary.apa.org/confirmation-bias
 
@@ -2695,19 +2695,19 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC6917617/
 - **C.** Sensory adaptation
 - **D.** Tip-of-the-tongue phenomenon
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: D. Tip-of-the-tongue phenomenon**
 
-**A. Incorrect:** Retrograde amnesia mein kisi illness ya injury ke pehle ki memories ko recall karne mein loss ho sakta hai. Yahan sirf ek familiar naam temporarily nahi aa raha, isliye is observation se amnesia establish nahi hoti.
+**A. Incorrect:** Retrograde amnesia involves loss of recall for memories from before an illness or injury. Temporarily forgetting one familiar name is not enough to establish amnesia.
 
-**B. Incorrect:** Procedural memory mein practice se seekhe gaye kaam karne ka tareeka yaad rehta hai, jaise cycle chalana. Yahan student ek naam yaad karne ki koshish kar raha hai, kisi motor skill ko perform nahi kar raha.
+**B. Incorrect:** Procedural memory retains how to perform practiced skills, such as riding a bicycle. The student is trying to recall a name rather than perform a motor skill.
 
-**C. Incorrect:** Sensory adaptation mein ek constant sensory stimulus ke prati sensitivity kam ho sakti hai, jaise kuch der baad watch ka pressure kam notice hona. Is case mein problem kisi ongoing stimulus ki sensitivity nahi, balki familiar word ko recall karna hai.
+**C. Incorrect:** Sensory adaptation involves reduced sensitivity to a constant stimulus, such as becoming less aware of watch pressure. Here the difficulty is recalling a familiar word, not sensitivity to ongoing stimulation.
 
-**D. Correct:** Kabhi hum kisi familiar naam ko yaad karne ki koshish karte hain aur humein strong feeling hoti hai ki naam pata hai, lekin us waqt poora naam bol nahi paate. Is temporary retrieval experience ko tip-of-the-tongue phenomenon kehte hain. Ek ordinary example se memory disorder diagnose nahi kiya jaata.
+**D. Correct:** Sometimes a person has a strong feeling of knowing a familiar name but temporarily cannot say it. This retrieval experience is called the tip-of-the-tongue phenomenon. A single ordinary example does not establish a memory disorder.
 
-**Exam clue:** Naam pata hone ka ehsaas hai lekin abhi recall nahi ho raha, toh tip-of-the-tongue phenomenon socho.
+**Exam clue:** Feeling that a name is known but being temporarily unable to recall it suggests the tip-of-the-tongue phenomenon.
 
 **Academic reference:** https://dictionary.apa.org/tip-of-the-tongue-phenomenon and https://pubmed.ncbi.nlm.nih.gov/2034750/
 
@@ -2724,17 +2724,17 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC6917617/
 - **C.** Classical conditioning
 - **D.** Sensory adaptation
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: B. Convergent thinking**
 
-**A. Incorrect:** Divergent thinking mein multiple possibilities generate ki jati hain. Woh initial phase mein hua tha, jab different solutions suggest kiye gaye.
+**A. Incorrect:** Divergent thinking generates many possible solutions. That occurred in the first phase when several different solutions were suggested.
 
-**B. Correct:** Convergent thinking mein available alternatives ko logically evaluate karke suitable answer select kiya jata hai. Yahan fixed constraints use karke ek feasible solution choose karna central task hai.
+**B. Correct:** Convergent thinking logically evaluates available alternatives to select an appropriate answer. Here the main task is to choose one feasible solution using fixed constraints.
 
-**C. Incorrect:** Classical conditioning stimuli ke association se learned response develop hone se related hai. Yahan association training nahi ho rahi.
+**C. Incorrect:** Classical conditioning involves learning a response through associations between stimuli. No association training is occurring here.
 
-**D. Incorrect:** Sensory adaptation sustained stimulus ke response mein sensitivity change hone se related hai. Problem-solving alternatives compare karne ka yeh explanation nahi hai.
+**D. Incorrect:** Sensory adaptation concerns changes in sensitivity in response to sustained stimulation. It does not explain comparing problem-solving alternatives.
 
 **Exam clue:** Generating alternatives and selecting a feasible alternative are different problem-solving phases.
 
@@ -2753,17 +2753,17 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC6917617/
 - **C.** Classical extinction
 - **D.** Psychological refractory period effect
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: D. Psychological refractory period effect**
 
-**A. Incorrect:** Motion parallax movement ke dauran near aur far objects ki apparent speed difference se depth perception explain karta hai. Yahan response timing measure ki gayi hai.
+**A. Incorrect:** Motion parallax explains depth perception through differences in the apparent speed of near and distant objects during movement. Here response timing is measured.
 
-**B. Incorrect:** Negative afterimage stimulus remove hone ke baad complementary visual impression se related hai. Is task mein second response delay main finding hai.
+**B. Incorrect:** A negative afterimage is a complementary visual impression after a stimulus has been removed. The important finding here is a delayed response to the second stimulus.
 
-**C. Incorrect:** Classical extinction mein conditioned stimulus ke saath expected outcome repeatedly absent hone par learned response reduce hota hai. Yahan aisi conditioning procedure describe nahi hui.
+**C. Incorrect:** Classical extinction occurs when an expected outcome is repeatedly absent after a conditioned stimulus and the learned response decreases. No such conditioning procedure is described.
 
-**D. Correct:** Psychological refractory period effect mein closely spaced tasks ke beech second response slow ho sakta hai. Limited simultaneous response processing is pattern ko explain kar sakti hai. Is observation ko individual clinical impairment ka diagnosis nahi banana chahiye.
+**D. Correct:** The psychological refractory period effect means that when tasks occur close together, the second response may take longer. Limited capacity for simultaneous response processing can explain this pattern. It is not a diagnosis of impairment in an individual.
 
 **Exam clue:** A delayed second response is distinct from failure to detect a second visual target.
 
@@ -2782,17 +2782,17 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC6917617/
 - **C.** The item shows possible differential item functioning and warrants a review of its content and measurement properties
 - **D.** The result demonstrates differential test functioning because the group difference affects the assessment as a whole
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: C. The item shows possible differential item functioning and warrants a review of its content and measurement properties**
 
-**A. Incorrect:** Overall group ability ka difference alag concept hai. Analyst ne intended ability par groups ko match kiya hai. Uske baad bhi ek item ke correct response ki probability alag hai, isliye sirf overall ability difference se result explain nahi hota.
+**A. Incorrect:** Differences in overall group ability are a separate concept. The analyst matched the groups on the intended ability, yet the probability of answering one item correctly differs. Overall ability alone cannot explain this result.
 
-**B. Incorrect:** Item discrimination ka matlab hai ki item intended ability ke different levels wale examinees ko kitna distinguish karta hai. Yahan same ability par group-wise response difference diya gaya hai. Is finding se item ki overall discrimination estimate nahi ki ja sakti.
+**B. Incorrect:** Item discrimination describes how well an item distinguishes people at different levels of the intended ability. The reported finding concerns group differences at the same ability; it does not establish the item's overall discrimination.
 
-**C. Correct:** Differential item functioning mein comparable intended ability par group-wise item response probabilities differ kar sakti hain. Yeh fairness investigation ka signal hai, automatically intentional bias ka proof nahi. Qualified review aur appropriate validation ke bina scoring change nahi karna chahiye.
+**C. Correct:** Differential item functioning occurs when item response probabilities differ between groups at comparable levels of the intended ability. This is a signal to investigate fairness, not automatic proof of intentional bias. Do not change scoring without qualified review and appropriate validation.
 
-**D. Incorrect:** Differential test functioning poore assessment ke expected scores par group-related item effects ka combined impact dekhta hai. Yahan ek item ka result diya hai. Total score par meaningful impact establish karne ke liye additional analysis chahiye.
+**D. Incorrect:** Differential test functioning concerns combined group-related item effects on expected scores across the entire test. This finding concerns one item. Further analysis is required to establish a meaningful impact on total scores.
 
 **Exam clue:** Item-level statistical differences after ability matching warrant review, not automatic conclusions of bias.
 
@@ -2811,19 +2811,19 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC6917617/
 - **C.** Cue to action
 - **D.** Perceived benefit
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: C. Cue to action**
 
-**A. Incorrect:** Perceived severity mein person illness ke possible consequences ko kitna serious samajhta hai, yeh dekha jaata hai. Clinic reminder illness ki seriousness ka judgement nahi hai.
+**A. Incorrect:** Perceived severity concerns how serious a person believes the possible consequences of an illness are. A reminder is not a judgment of illness severity.
 
-**B. Incorrect:** Perceived susceptibility mein person apne illness hone ke chance ko kaise samajhta hai, yeh important hota hai. Reminder ko personal risk estimate nahi kaha jaata.
+**B. Incorrect:** Perceived susceptibility concerns how a person understands their chance of developing an illness. A reminder is not a personal risk estimate.
 
-**C. Correct:** Cue to action aisa internal ya external signal hai jo person ko health-related action shuru karne ke liye prompt kar sakta hai. Yahan clinic reminder ke baad patient appointment book karta hai. Reminder action ki guarantee nahi deta, lekin usko initiate karne mein help kar sakta hai.
+**C. Correct:** A cue to action is an internal or external signal that can prompt someone to begin a health-related action. Here the patient books an appointment after receiving a reminder. A reminder can help prompt action but cannot guarantee it.
 
-**D. Incorrect:** Perceived benefit mein person ko recommended action se expected fayde par belief hota hai. Patient pehle se benefit samajhta hai, aur question specifically reminder ke function ke baare mein hai.
+**D. Incorrect:** Perceived benefit concerns believing that a recommended action will be helpful. The patient already understands the benefit; this question specifically asks how the reminder functions.
 
-**Exam clue:** Health Belief Model mein action ko prompt karne wala reminder cue to action hai.
+**Exam clue:** In the Health Belief Model, a reminder that prompts action is a cue to action.
 
 **Academic reference:** https://www.ncbi.nlm.nih.gov/books/NBK606120/
 
@@ -2840,19 +2840,19 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC6917617/
 - **C.** Attitude toward the behavior
 - **D.** Subjective norm
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: D. Subjective norm**
 
-**A. Incorrect:** Perceived behavioral control mein person ko behavior perform karna kitna easy ya difficult lagta hai, yeh assess karte hain. Appointment arrange karna easy lagna is construct ka example hai, lekin question last belief par focus karta hai.
+**A. Incorrect:** Perceived behavioral control concerns how easy or difficult a person believes performing a behavior will be. Easy appointment scheduling illustrates this construct, but the question asks about the last belief.
 
-**B. Incorrect:** Behavioral intention mein person ka specific behavior perform karne ka irada important hota hai. Doosron ki expectation ko perceive karna intention ko influence kar sakta hai, lekin dono ek hi construct nahi hain.
+**B. Incorrect:** Behavioral intention concerns an individual's intention to perform a particular behavior. Perceptions of others' expectations may influence intention but are not the same as intention.
 
-**C. Incorrect:** Attitude toward the behavior mein person recommended behavior ko favorable ya unfavorable evaluate karta hai. Vaccination beneficial lagna attitude se related hai, lekin last statement important people ki expectations batati hai.
+**C. Incorrect:** Attitude toward a behavior refers to evaluating that behavior favorably or unfavorably. Believing vaccination is beneficial represents attitude. The last statement concerns other people's expectations.
 
-**D. Correct:** Subjective norm mein person apne liye important logon ki approval ya expectation ko kaise perceive karta hai, yeh dekha jaata hai. Yahan student ko lagta hai ki important people vaccination expect karte hain. Nurse ko informed consent respect karna chahiye aur social expectation ko pressure mein convert nahi karna chahiye.
+**D. Correct:** Subjective norm is a person's perception of approval or expectations from people who matter to them. Here the student believes important people expect vaccination. Nurses must respect informed consent and avoid turning social expectation into pressure.
 
-**Exam clue:** Theory of Planned Behavior mein important others ki perceived expectation subjective norm hai.
+**Exam clue:** In the Theory of Planned Behavior, perceived expectations of important others are the subjective norm.
 
 **Academic reference:** https://www.ncbi.nlm.nih.gov/books/NBK222239/ and https://openstax.org/books/population-health/pages/10-2-theories-and-models-of-health-behavior
 
@@ -2869,19 +2869,19 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC6917617/
 - **C.** Precontemplation
 - **D.** Action
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: A. Preparation**
 
-**A. Correct:** Preparation stage mein person near future mein behavior change shuru karne ka intention rakhta hai aur kuch practical steps bhi le sakta hai. Yahan patient ne footwear aur route arrange kiya hai, lekin target routine shuru nahi kiya hai. Nurse agreed plan ko practical banane mein support kar sakti hai.
+**A. Correct:** In the preparation stage, a person intends to begin changing a behavior in the near future and may take practical steps. The patient has arranged footwear and a route but has not begun the target routine. Nurses can help make the agreed plan practical.
 
-**B. Incorrect:** Maintenance mein person target behavior ko sustained period tak continue karta hai aur old pattern mein return hone se bachne ki koshish karta hai. Patient ne walking routine abhi shuru hi nahi kiya hai.
+**B. Incorrect:** In maintenance, a person continues the target behavior over time and tries to avoid returning to the previous pattern. This patient has not yet begun the walking routine.
 
-**C. Incorrect:** Precontemplation mein person near future mein target behavior change karne ka intention nahi rakhta. Yahan patient next week start karne ka clear plan bana chuka hai.
+**C. Incorrect:** In precontemplation a person has no intention to change the target behavior in the near future. This patient has a clear plan to start next week.
 
-**D. Incorrect:** Action stage mein target behavior mein actual change shuru ho chuka hota hai. Footwear aur route arrange karna preparation hai, jabki question specifically batata hai ki agreed walking routine abhi shuru nahi hua.
+**D. Incorrect:** In the action stage, the actual change in target behavior has begun. Arranging footwear and a route is preparation because the agreed walking routine has not started.
 
-**Exam clue:** Preparation mein plan aur initial arrangements hote hain, jabki action mein target behavior actual mein shuru hota hai.
+**Exam clue:** Preparation involves planning and arrangements; action means the target behavior has actually begun.
 
 **Academic reference:** https://openstax.org/books/population-health/pages/18-1-theories-and-models-to-guide-program-planning
 
@@ -2898,19 +2898,19 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC6917617/
 - **C.** Automatic motivation is a plausible target, so redesign the routine with a timely cue and practise the revised sequence
 - **D.** Reflective motivation is the primary target, so ask staff to renew their conscious commitment without changing the habitual routine
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: C. Automatic motivation is a plausible target, so redesign the routine with a timely cue and practise the revised sequence**
 
-**A. Incorrect:** Physical capability behavior perform karne ki skill aur capacity hai. Staff already required skill demonstrate kar chuke hain. Routine se alag motor practice automatically continuing old sequence ko directly target nahi karti.
+**A. Incorrect:** Physical capability concerns the skills and capacity to perform a behavior. Staff have already demonstrated the required skills. Motor practice separated from the routine does not directly address the automatically continuing old sequence.
 
-**B. Incorrect:** Physical opportunity resources aur environment se related hai. Reliable supplies already available hain; sirf quantity badhana described habit mechanism ko directly address nahi karta. Actual clinical setting mein location aur accessibility bhi assess karni chahiye.
+**B. Incorrect:** Physical opportunity concerns resources and environment. Supplies are already available; increasing their quantity alone does not target the described habit. Supply location and accessibility still need assessment in actual clinical settings.
 
-**C. Correct:** COM-B mein automatic motivation habit aur automatic responses se related hai. Staff ka conscious intention present hai, lekin familiar old sequence automatically continue ho raha hai. Required moment par suitable cue add karke aur revised sequence practise karke new safe routine develop karne mein help mil sakti hai. Real clinical setting mein workload, layout, supplies aur adherence ko bhi assess karna zaroori hai.
+**C. Correct:** In COM-B, automatic motivation concerns habits and automatic responses. Staff report an intention to perform hand hygiene, but the old sequence continues automatically. Adding a cue at the required moment and rehearsing the revised sequence may help establish a safer routine. Actual clinical settings also require assessment of workload, layout, supplies and adherence.
 
-**D. Incorrect:** Reflective motivation conscious plans aur evaluations se related hai. Staff already intention report karte hain; commitment repeat karna automatic omission ko directly target nahi karta. Intention aur actual behavior separately assess karna useful hai.
+**D. Incorrect:** Reflective motivation concerns conscious plans and evaluations. Staff already intend to perform the behavior, so asking them to repeat their commitment does not directly address automatic omission. Assess intention separately from actual behavior.
 
-**Exam clue:** COM-B mein habit aur automatic response ko automatic motivation se relate karte hain, jabki conscious plans reflective motivation se related hote hain.
+**Exam clue:** In COM-B, habits and automatic responses relate to automatic motivation, while conscious plans relate to reflective motivation.
 
 **Academic reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC3096582/
 
@@ -2927,18 +2927,18 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC6917617/
 - **C.** Counterculture
 - **D.** Cultural diffusion
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Cultural universal**
 
-- **A.** Galat: Cultural lag mein culture ke different parts alag speed se change hote hain. Yahan change ki speed compare nahi hui hai.
-- **B.** Sahi: Cultural universal aisa broad feature hai jo human societies mein common milta hai. Language iska example hai. Iska matlab yeh nahi ki sab societies ek hi language use karti hain.
-- **C.** Galat: Counterculture dominant culture ke central values reject karne wale group ko describe karta hai. Yahan aisa group nahi diya gaya hai.
-- **D.** Galat: Cultural diffusion mein ideas aur practices groups ke beech spread hoti hain. Yahan spread ka mechanism nahi poocha gaya hai.
+- **A.** Incorrect: Cultural lag involves different aspects of culture changing at different speeds. Rates of change are not compared here.
+- **B.** Correct: A cultural universal is a broad feature found across human societies. Language is an example. This does not mean all societies use the same language.
+- **C.** Incorrect: A counterculture is a group that rejects central values of the dominant culture. No such group is described here.
+- **D.** Incorrect: Cultural diffusion is the spread of ideas or practices between groups. No mechanism of spread is being asked about.
 
-**Basic concept and nursing relevance:** Nurse ko patient ki preferred language aur communication needs assess karni chahiye. Zaroorat par appropriate interpreter arrange karein.
+**Basic concept and nursing relevance:** Nurses should assess the patient's preferred language and communication needs. Arrange an appropriate interpreter when needed.
 
-**Exam clue:** Common feature ke diverse local forms ho sakte hain.
+**Exam clue:** A shared cultural feature can have different local forms.
 
 **Reference:** https://openstax.org/books/introduction-sociology-3e/pages/3-1-what-is-culture
 
@@ -2955,18 +2955,18 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC6917617/
 - **C.** Role-set
 - **D.** Social mobility
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Role-set**
 
-- **A.** Galat: Status inconsistency mein social rank ke different dimensions match nahi karte. Is scenario mein income, education ya prestige ka mismatch nahi hai.
-- **B.** Galat: Role exit mein person previously important role se disengage karta hai. Nurse apni position continue kar rahi hai.
-- **C.** Sahi: Merton ke role-set concept mein ek status se associated role relationships ka collection aata hai. Nurse ke different professional interactions isi position se arise ho sakte hain. Focus relationships par hai, demands ke conflict par nahi.
-- **D.** Galat: Social mobility social position mein movement describe karti hai. Is example mein position change nahi hui hai.
+- **A.** Incorrect: Status inconsistency occurs when different dimensions of social rank do not align. No mismatch between income, education or prestige is shown here.
+- **B.** Incorrect: Role exit means disengaging from a formerly important role. The nurse continues in the same position.
+- **C.** Correct: Merton's role-set refers to the collection of role relationships associated with one status. Different professional relationships may arise from the nurse's position. The focus is on relationships rather than conflicting demands.
+- **D.** Incorrect: Social mobility describes movement in social position. No position change occurs here.
 
-**Basic concept and nursing relevance:** Nurse ko professional relationships aur responsibilities institutional scope aur patient safety ke according samajhni chahiye.
+**Basic concept and nursing relevance:** Nurses should understand professional relationships and responsibilities according to institutional scope and patient safety.
 
-**Exam clue:** Ek status ke saath multiple role relationships role-set ka clue hain.
+**Exam clue:** Multiple role relationships associated with one status indicate a role-set.
 
 **Reference:** https://human.libretexts.org/Bookshelves/Literature_and_Literacy/Literacy_and_Critical_Thinking/A_Theory_of_Literate_Action_-_Literate_Action_II_%28Bazerman%29/01%3A_Chapters/1.06%3A_Social_Order_-_Structural_and_Structurational_Sociology
 
@@ -2983,18 +2983,18 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC6917617/
 - **C.** Developmental regression
 - **D.** Loss of psychological plasticity
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Social clock**
 
-- **A.** Sahi: Social clock life events ki timing ke baare mein social expectations describe karta hai. Education aur employment ke expected ages communities aur generations ke across vary kar sakte hain. Perceived mismatch social expectation se related hai, ability ki kami se nahi.
-- **B.** Galat: Circadian rhythm roughly 24-hour biological cycles se related hai. Yahan daily rhythm nahi, life events ki expected timing hai.
-- **C.** Galat: Developmental regression mein previously acquired functioning ka loss ya earlier behavior ki return ho sakti hai. Is adult mein functioning loss ka evidence nahi hai.
-- **D.** Galat: Psychological plasticity experience ke response mein change ki capacity hai. Social expectations se learning capacity ka loss establish nahi hota.
+- **A.** Correct: The social clock describes social expectations about the timing of life events. Expected ages for education and employment can vary across communities and generations. The perceived mismatch reflects social expectations, not a lack of ability.
+- **B.** Incorrect: A circadian rhythm is an approximately 24-hour biological cycle. The question concerns expected timing of life events rather than daily rhythms.
+- **C.** Incorrect: Developmental regression may involve loss of previously acquired functioning or a return to earlier behavior. No loss of functioning is shown in this adult.
+- **D.** Incorrect: Psychological plasticity is the capacity to change in response to experience. Social expectations do not establish that a person has lost the capacity to learn.
 
-**Basic concept and nursing relevance:** Adult learners ko age-based assumptions se judge nahi karna chahiye. Actual ability, goals aur available support assess karein.
+**Basic concept and nursing relevance:** Do not judge adult learners based on age-related assumptions. Assess actual ability, goals and available support.
 
-**Exam clue:** Society ke expected ages aur life transitions ki timing social clock ka clue hai.
+**Exam clue:** Expected ages and timing of life transitions are clues to the social clock.
 
 **Reference:** https://dictionary.apa.org/social-clock
 
@@ -3011,18 +3011,18 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC6917617/
 - **C.** X demonstrates latent inhibition alone and the compound test is irrelevant
 - **D.** X demonstrates spontaneous recovery of an extinguished excitatory response
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. X shows evidence of conditioned inhibition through negative summation and retardation of excitatory acquisition**
 
-- **A.** Galat: Outcome na milne ki history alone se cue neutral prove nahi hota. Yahan X independent predictor B ki expectancy matched neutral cue ke comparison mein kam karta hai.
-- **B.** Sahi: Conditioned inhibition mein cue expected outcome ki absence predict karna seekh sakta hai. Summation test mein X independent excitatory predictor B ki expectancy matched control ke comparison mein kam karta hai. Retardation test mein X ke saath excitatory learning slower hoti hai. Dono findings combined interpretation support karti hain, lekin experimental controls ko bhi evaluate karna zaroori hai.
-- **C.** Galat: Latent inhibition mein prior nonreinforced exposure later learning slow kar sakti hai. Isliye retardation alone sufficient nahi hai. Summation test additional evidence provide karta hai.
-- **D.** Galat: Spontaneous recovery mein extinction aur rest interval ke baad learned response temporarily return hota hai. Is experiment mein independent predictor par X ka effect aur later acquisition assess ho rahi hai.
+- **A.** Incorrect: A history of an absent outcome does not prove a cue is neutral. Here X reduces expectancy generated by independent predictor B more than a matched neutral cue does.
+- **B.** Correct: Conditioned inhibition occurs when a cue learns to predict that an expected outcome will not occur. In the summation test, X reduces expectancy generated by independent excitatory predictor B relative to the matched control. In the retardation test, excitatory learning with X is slower. Together these findings support the interpretation, although experimental controls also need assessment.
+- **C.** Incorrect: Latent inhibition occurs when prior exposure without reinforcement slows later learning. Retardation alone is therefore insufficient. The summation test provides additional evidence.
+- **D.** Incorrect: Spontaneous recovery is a temporary return of a learned response after extinction and a rest interval. This experiment assesses X's effect on an independent predictor and its subsequent acquisition.
 
-**Basic concept and nursing relevance:** Yeh laboratory mechanism hai, direct treatment recommendation nahi. Clinical application se pehle appropriate patient evidence aur professional guidance check karein.
+**Basic concept and nursing relevance:** This is a laboratory learning mechanism, not a direct treatment recommendation. Check appropriate patient evidence and professional guidance before clinical application.
 
-**Exam clue:** Summation aur retardation combined evidence conditioned inhibition ko support karta hai.
+**Exam clue:** Combined evidence from summation and retardation tests supports conditioned inhibition.
 
 **Reference:** https://pmc.ncbi.nlm.nih.gov/articles/PMC2293975/
 https://pubmed.ncbi.nlm.nih.gov/37079822/
@@ -3040,17 +3040,17 @@ https://pubmed.ncbi.nlm.nih.gov/37079822/
 - **C.** Mere exposure effect
 - **D.** Social loafing
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: B. Door-in-the-face technique**
 
-**A. Incorrect:** Foot-in-the-door mein pehle chhoti request accept karwane ke baad larger request aati hai. Yahan order reverse hai.
+**A. Incorrect:** Foot-in-the-door begins with acceptance of a small request followed by a larger request. Here the sequence is reversed.
 
-**B. Correct:** Door-in-the-face mein pehle large request reject hone ke baad smaller request present hoti hai. Yeh compliance research ka concept hai, guaranteed result nahi. Nursing practice mein patient ki voluntary choice aur informed consent respect karna chahiye, pressure create karne ke liye technique use nahi karni chahiye.
+**B. Correct:** Door-in-the-face starts with a large request that is refused, followed by a smaller request. It is a concept in compliance research, not a guaranteed result. In nursing, respect voluntary choice and informed consent rather than using this technique to pressure patients.
 
-**C. Incorrect:** Mere exposure mein repeated exposure se familiar stimulus ke prati liking badh sakti hai. Yahan two requests ki size aur order important hain.
+**C. Incorrect:** Mere exposure can increase liking of a familiar stimulus through repetition. The size and order of two requests are important here.
 
-**D. Incorrect:** Social loafing mein group contribution individually identifiable na hone par effort kam ho sakta hai. Yahan individual request ka sequence describe hua hai.
+**D. Incorrect:** Social loafing involves reduced individual effort when group contributions are not identifiable. This example describes a sequence of requests made to an individual.
 
 **Exam clue:** Large request refused, then smaller request = door-in-the-face.
 
@@ -3069,17 +3069,17 @@ https://pubmed.ncbi.nlm.nih.gov/37079822/
 - **C.** Hindsight bias
 - **D.** Endowment effect
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: D. Endowment effect**
 
-**A. Incorrect:** Sunk cost mein already spent nonrecoverable resources future decision par undue influence daalte hain. Is example mein randomly assigned notebook ki ownership aur valuation compare ki gayi hai, past expenditure nahi.
+**A. Incorrect:** The sunk-cost effect means allowing unrecoverable past spending to exert excessive influence over a future decision. This experiment compares randomly assigned ownership and valuation rather than previous expenditure.
 
-**B. Incorrect:** Mere exposure mein repeated exposure se liking badh sakti hai. Yahan exposure frequency ka difference nahi diya gaya. Ownership aur valuation ka difference primary clue hai.
+**B. Incorrect:** Mere exposure can increase liking following repeated exposure. No difference in frequency of exposure is stated here. Ownership and valuation are the central clues.
 
-**C. Incorrect:** Hindsight bias mein known result ko pehle se predictable samajhne ki tendency hoti hai. Question mein prediction ya outcome ka retrospective judgement nahi hai.
+**C. Incorrect:** Hindsight bias means seeing a known result as predictable in advance. No retrospective judgment of a prediction or outcome is described.
 
-**D. Correct:** Endowment effect mein kisi item ko own karne ki condition mein usko give up karne ki demanded value buying valuation se zyada ho sakti hai. Random assignment aur identical notebooks comparison ko clearer banate hain. Yeh specific experimental pattern hai, har individual ki valuation ya ek single psychological mechanism ka proof nahi.
+**D. Correct:** The endowment effect involves owners demanding more to give up an item than buyers are willing to pay for it. Random assignment and identical notebooks make the comparison clearer. The observed pattern does not prove every person's valuation or establish one specific psychological mechanism.
 
 **Exam clue:** Ownership-related difference between willingness to accept and willingness to pay.
 
@@ -3098,17 +3098,17 @@ https://pubmed.ncbi.nlm.nih.gov/37079822/
 - **C.** State-dependent memory
 - **D.** Fundamental attribution error
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: A. Peak-end effect**
 
-**A. Correct:** Peak-end effect mein retrospective experience rating par episode ki highest intensity aur final part ka important influence ho sakta hai. Nurse ko patient ki ongoing aur later reported pain dono respect karne chahiye, appropriate pain relief aur comfort throughout provide karna chahiye. Is principle ke basis par painful procedure prolong karna ya other discomfort ignore karna justified nahi hai.
+**A. Correct:** The peak-end effect means that the most intense moment and the final part of an experience can strongly influence its remembered rating. Nurses should respect pain reported both during and after procedures and provide appropriate comfort and pain relief throughout. This principle never justifies prolonging a painful procedure or ignoring other discomfort.
 
-**B. Incorrect:** Primacy effect mein list ke beginning items ka recall advantage ho sakta hai. Yahan word list ya beginning-item recall test nahi diya gaya.
+**B. Incorrect:** The primacy effect involves better recall of the first items on a list. No word-list test or recall of initial items is described.
 
-**C. Incorrect:** State-dependent memory mein learning aur retrieval ke internal states ka match recall influence kar sakta hai. Yahan peak aur ending ki retrospective importance main clue hai.
+**C. Incorrect:** State-dependent memory concerns how matching internal states at learning and recall can influence memory. Here the remembered importance of the peak and ending is the key clue.
 
-**D. Incorrect:** Fundamental attribution error doosre person ke behavior ko explain karne mein dispositional causes ko zyada weight dene se related hai. Yahan remembered experience ka evaluation hai.
+**D. Incorrect:** Fundamental attribution error involves giving too much weight to dispositional causes when explaining another person's behavior. This question concerns evaluation of a remembered experience.
 
 **Exam clue:** Remembered experience can be influenced by its most intense and final moments.
 
@@ -3127,17 +3127,17 @@ https://pubmed.ncbi.nlm.nih.gov/37079822/
 - **C.** The additional plausible external cause reduces the strength of the inference that enthusiasm alone explains the first volunteer's behavior
 - **D.** The incentive warrants an augmentation inference because the first volunteer performed the task with an additional motivational influence
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: C. The additional plausible external cause reduces the strength of the inference that enthusiasm alone explains the first volunteer's behavior**
 
-**A. Incorrect:** Covariation principle mein cause aur behavior ke saath badalne ka pattern assess kiya jaata hai. Yahan incentive ki presence alag hai lekin dono volunteers ka observed behavior similar hai. Ek comparison se incentive aur performance ka covariation establish nahi hota.
+**A. Incorrect:** Covariation concerns whether a cause and behavior change together. The volunteers have different incentive conditions but similar observed behavior. One comparison does not establish covariation between incentive and performance.
 
-**B. Incorrect:** Facilitating cause add hone par ek hi personal cause ko behavior ka explanation maanane ka confidence kam ho sakta hai. Additional incentive enthusiasm ko increase hua prove nahi karta. Dono causes saath kaam kar sakte hain.
+**B. Incorrect:** An additional facilitating cause may reduce confidence in one personal cause as the sole explanation of behavior. The incentive does not establish stronger enthusiasm. Both causes could operate together.
 
-**C. Correct:** Kelley ka discounting principle kehta hai ki jab ek effect ke liye additional plausible cause present ho, toh kisi particular cause ko solely responsible samajhne ka confidence kam karna reasonable hai. Incentive ek alternative explanation hai. Intrinsic enthusiasm still possible hai. Nurse ko patient ya colleague ke motives assume karne ke bajay respectfully ask karna chahiye.
+**C. Correct:** Kelley's discounting principle proposes that when another plausible cause exists for an effect, it is reasonable to reduce confidence that one cause alone accounts for it. The incentive is an alternative explanation, but genuine enthusiasm remains possible. Nurses should ask respectfully rather than assuming patients' or colleagues' motives.
 
-**D. Incorrect:** Augmentation principle tab relevant hota hai jab behavior kisi inhibiting obstacle ya cost ke bawajood occur ho. Yahan incentive facilitating influence hai, obstacle nahi. Isliye discounting principle zyada suitable hai.
+**D. Incorrect:** Augmentation is relevant when a behavior occurs despite an inhibiting obstacle or cost. The incentive here is a facilitating influence, not an obstacle, so discounting is more appropriate.
 
 **Exam clue:** Additional plausible causes weaken a single-cause inference, not prove absence of that cause.
 
@@ -3156,19 +3156,19 @@ https://pubmed.ncbi.nlm.nih.gov/37079822/
 - **C.** Family of procreation
 - **D.** Secondary association
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: C. Family of procreation**
 
-**A. Incorrect:** Reference group woh group hota hai jiske standards se person apne behavior ki comparison karta hai. Iska matlab nayi family nahi hota.
+**A. Incorrect:** A reference group provides standards against which people compare their own behavior. It does not mean a newly formed family.
 
-**B. Incorrect:** Family of orientation woh family hoti hai jisme person ka janm ya early upbringing hoti hai. Nayi married family ko yeh naam nahi diya jaata.
+**B. Incorrect:** Family of orientation is the family into which one is born or in which one is raised. It is not the family newly formed through marriage.
 
-**C. Correct:** Family of procreation woh family hoti hai jo adult apni married life mein form karta hai. Yeh term ek traditional sociological classification hai, har family structure ki value ka judgment nahi hai.
+**C. Correct:** Family of procreation is the family an adult forms through marriage in this traditional sociological classification. The term is not a judgment about the value of different family structures.
 
-**D. Incorrect:** Secondary association usually kisi specific goal ke liye organized hoti hai. Family relationship ko is example mein goal-oriented association nahi kaha gaya.
+**D. Incorrect:** A secondary association is usually organized for a particular goal. The family relationship in the example is not described as such a goal-oriented association.
 
-**Exam clue:** Orientation purani upbringing aur procreation nayi family se connect karo.
+**Exam clue:** Link family of orientation with upbringing and family of procreation with forming a new family.
 
 **Academic reference:** https://openstax.org/books/introduction-sociology-2e/pages/14-1-what-is-marriage-what-is-a-family
 
@@ -3185,19 +3185,19 @@ https://pubmed.ncbi.nlm.nih.gov/37079822/
 - **C.** Chronemics
 - **D.** Written communication
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: B. Kinesics**
 
-**A. Incorrect:** Proxemics interpersonal distance aur physical space ke use ko study karta hai. Yeh gestures ka specific term nahi hai.
+**A. Incorrect:** Proxemics studies interpersonal distance and the use of physical space. It is not the specific term for gestures.
 
-**B. Correct:** Kinesics mein body movements, facial expressions aur gestures ko communication ke part ke roop mein samjha jaata hai. Nurse ko kisi ek gesture se patient ke emotions confirm nahi karne chahiye, balki respectfully clarify karna chahiye.
+**B. Correct:** Kinesics studies body movements, facial expressions and gestures as part of communication. Nurses should clarify patients' feelings respectfully rather than treating one gesture as proof of an emotion.
 
-**C. Incorrect:** Chronemics communication mein time aur timing ke use se related hai. Yeh body movements ki study nahi hai.
+**C. Incorrect:** Chronemics concerns the use of time and timing in communication. It is not the study of body movements.
 
-**D. Incorrect:** Written communication mein message words ko likhkar diya jaata hai. Gesture bina written words ke bhi message convey kar sakta hai.
+**D. Incorrect:** Written communication conveys a message through written words. Gestures can communicate without any written words.
 
-**Exam clue:** Kinesics ko movement se yaad rakho.
+**Exam clue:** Remember kinesics by connecting it with movement.
 
 **Academic reference:** https://dictionary.apa.org/kinesics
 
@@ -3214,19 +3214,19 @@ https://pubmed.ncbi.nlm.nih.gov/37079822/
 - **C.** Absolute poverty
 - **D.** Role strain
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: C. Absolute poverty**
 
-**A. Incorrect:** Occupational mobility ka matlab job ya occupational position mein change hota hai. Basic needs ki shortage ko yeh term directly describe nahi karta.
+**A. Incorrect:** Occupational mobility means change in employment or occupational position. It does not directly describe a shortage of essential resources.
 
-**B. Incorrect:** Cultural diffusion mein ideas aur practices ek group se doosre group tak pahunchte hain. Iska direct meaning economic deprivation nahi hai.
+**B. Incorrect:** Cultural diffusion is the spread of ideas and practices from one group to another. It does not mean economic deprivation.
 
-**C. Correct:** Absolute poverty mein person basic survival needs bhi afford nahi kar paata. Nurse ko nutrition aur housing difficulties respectfully assess karke available support se connect karna chahiye.
+**C. Correct:** Absolute poverty occurs when a person cannot afford basic survival needs. Nurses should respectfully assess nutrition and housing difficulties and connect people with available support.
 
-**D. Incorrect:** Role strain ek hi social role ki multiple demands se pressure ko describe karta hai. Yeh basic necessities afford na kar paane ki definition nahi hai.
+**D. Incorrect:** Role strain describes pressure from multiple demands within one social role. It does not define inability to afford necessities.
 
-**Exam clue:** Absolute poverty mein basic needs bhi threatened hoti hain.
+**Exam clue:** In absolute poverty, basic needs are at risk.
 
 **Academic reference:** https://openstax.org/books/introduction-sociology-3e/pages/9-2-social-stratification-and-mobility-in-the-united-states
 
@@ -3243,19 +3243,19 @@ https://pubmed.ncbi.nlm.nih.gov/37079822/
 - **C.** Inter-role conflict necessarily
 - **D.** Approach-avoidance conflict
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: D. Approach-avoidance conflict**
 
-**A. Incorrect:** Approach-approach mein do attractive choices ke beech selection karna hota hai. Yahan ek hi placement ke positive aur negative aspects hain.
+**A. Incorrect:** Approach–approach conflict involves choosing between two attractive options. Here the same placement has both a positive and a negative aspect.
 
-**B. Incorrect:** Avoidance-avoidance mein do unwanted alternatives mein se choice karni padti hai. Yahan placement ka learning opportunity attractive hai.
+**B. Incorrect:** Avoidance–avoidance conflict involves choosing between two undesirable alternatives. The learning opportunity offered by this placement is attractive.
 
-**C. Incorrect:** Inter-role conflict mein do social roles ki demands compete karti hain. Stem mein actual competing obligations establish nahi ki gayi hain, sirf ek option ki attraction aur reluctance di gayi hai.
+**C. Incorrect:** Inter-role conflict involves competing demands from two social roles. The stem does not establish competing obligations; it describes attraction to and reluctance about one option.
 
-**D. Correct:** Approach-avoidance conflict tab hota hai jab same goal ka ek aspect attract karta hai aur doosra aspect door rehne ka reason deta hai. Nurse educator student ko dono aspects discuss karne ka time de sakta hai.
+**D. Correct:** Approach–avoidance conflict occurs when one aspect of the same goal is attractive and another makes the person reluctant. Nurse educators can give students time to discuss both aspects.
 
-**Exam clue:** Ek hi goal mein attraction aur avoidance ho toh approach-avoidance.
+**Exam clue:** Attraction and avoidance within the same goal indicate approach–avoidance conflict.
 
 **Academic reference:** https://dictionary.apa.org/approach-avoidance-conflict
 
@@ -3272,19 +3272,19 @@ https://pubmed.ncbi.nlm.nih.gov/37079822/
 - **C.** Operant punishment
 - **D.** Semantic memory
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: A. Emotional contagion**
 
-**A. Correct:** Emotional contagion mein ek person ki emotion doosre logon mein spread ho sakti hai. Is scenario mein anxiety ka spread dikh raha hai. Calm debriefing aur supportive communication useful ho sakte hain.
+**A. Correct:** Emotional contagion means one person's emotional state can spread to others. The spread of anxiety here illustrates the concept. Calm debriefing and supportive communication may help.
 
-**B. Incorrect:** Formal obedience mein authority ki instruction ko follow kiya jaata hai. Yahan kisi ne anxious feel karne ka order nahi diya.
+**B. Incorrect:** Formal obedience involves following an instruction from an authority. No one instructed the learners to feel anxious.
 
-**C. Incorrect:** Operant punishment mein consequence ke baad behavior kam hota hai. Stem mein na punishment hai aur na behavior reduction ka evidence hai.
+**C. Incorrect:** Operant punishment involves a consequence followed by a decrease in behavior. No punishment or reduction in behavior is shown.
 
-**D. Incorrect:** Semantic memory general facts aur knowledge ki memory hoti hai. Yeh group mein emotion spread hone ka mechanism nahi hai.
+**D. Incorrect:** Semantic memory is memory of general facts and knowledge. It is not a mechanism for emotions spreading within a group.
 
-**Exam clue:** Emotion spread aur authority ki instruction ko alag rakho.
+**Exam clue:** Distinguish emotional spread from an instruction issued by an authority.
 
 **Academic reference:** https://dictionary.apa.org/emotional-contagion
 
@@ -3301,19 +3301,19 @@ https://pubmed.ncbi.nlm.nih.gov/37079822/
 - **C.** Response cost through loss of earned points
 - **D.** Latent learning without an arranged consequence
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: B. Premack principle**
 
-**A. Incorrect:** Classical conditioning mein stimuli ke beech association seekha jaata hai, jisse ek cue learned response produce kar sakta hai. Yahan worksheet karne ke baad ek freely chosen activity available hoti hai. Yeh stimulus pairing ki jagah behavior aur consequence ka arrangement hai.
+**A. Incorrect:** Classical conditioning involves learning associations between stimuli, so one cue can evoke a learned response. Here a freely chosen activity follows completion of a worksheet. This is an arrangement between a behavior and its consequence, rather than stimulus pairing.
 
-**B. Correct:** Premack principle ke hisab se jo activity person apni marzi se zyada frequently karta hai, us activity ka access kam frequently ki jaane wali activity ko encourage karne ke liye use kiya ja sakta hai. Student diagram drawing ko calculation practice ke baad rakhta hai. Practice sach mein badhti hai ya nahi, yeh observation se check karna hoga. Har learner ke liye same result assume nahi karna chahiye.
+**B. Correct:** The Premack principle uses access to an activity that a person freely performs more frequently to encourage an activity performed less frequently. The student places diagram drawing after calculation practice. Observe whether practice actually increases; do not assume the same result for every learner.
 
-**C. Incorrect:** Response cost mein kisi unwanted behavior ke baad earned token ya privilege hataaya jaata hai, taaki woh behavior kam ho. Is example mein koi earned point remove nahi kiya gaya. Student ek optional preferred activity ka sequence khud arrange kar raha hai.
+**C. Incorrect:** Response cost involves removing an earned token or privilege following unwanted behavior to reduce that behavior. No earned point is removed here. The student voluntarily arranges a sequence involving a preferred optional activity.
 
-**D. Incorrect:** Latent learning mein learning ho sakti hai bina immediate reinforcement ke aur baad mein performance mein dikh sakti hai. Yahan ek specific consequence intentionally worksheet ke completion se joda gaya hai, isliye latent learning best explanation nahi hai.
+**D. Incorrect:** Latent learning may occur without immediate reinforcement and appear in later performance. Here a specific consequence is deliberately linked to completing the worksheet, so latent learning is not the best explanation.
 
-**Exam clue:** High-frequency activity ko low-frequency activity ke baad rakhna Premack principle ka example ho sakta hai.
+**Exam clue:** Placing a higher-frequency activity after a lower-frequency one can illustrate the Premack principle.
 
 **Academic reference:** https://pubmed.ncbi.nlm.nih.gov/35354379/ and https://wsu.pressbooks.pub/principles-of-learning-and-behavior/chapter/module-6-operant-conditioning/
 
@@ -3330,19 +3330,19 @@ https://pubmed.ncbi.nlm.nih.gov/37079822/
 - **C.** Compare the assessor's ratings with independently established criterion-based benchmark ratings of the same low, middle and high recorded performances
 - **D.** Require the assessor to assign an equal number of low and high ratings at the next assessment, regardless of performance distribution
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: C. Compare the assessor's ratings with independently established criterion-based benchmark ratings of the same low, middle and high recorded performances**
 
-**A. Incorrect:** Do assessors ka average same ho sakta hai jab individual ratings ka pattern different ho. Average alone se low aur high performance ko midpoint par rate karne ka pattern establish nahi hota.
+**A. Incorrect:** Two assessors may have the same mean despite different individual rating patterns. An average alone cannot establish whether low and high performances were both rated near the middle.
 
-**B. Incorrect:** Middle scores ki frequency ek warning signal hai. Agar trainees sach mein middle-level performance karte hain, toh middle rating appropriate ho sakti hai. Performance evidence ke bina bias conclude nahi kar sakte.
+**B. Incorrect:** Frequent middle scores may be a warning sign. If trainees really perform at a middle level, a middle rating is appropriate. Performance evidence is required before concluding bias.
 
-**C. Correct:** Same recorded performances ke criterion-based benchmark se paired comparison karo. Agar independently assessed low aur high performance ko assessor baar-baar middle score deta hai, toh central-tendency bias ka evidence milta hai. Benchmark ko clear observable criteria aur independent review se establish karna chahiye. Isse retraining ki need better decide hoti hai.
+**C. Correct:** Compare ratings of the same recorded performances with independent, criterion-based benchmarks. If the assessor repeatedly gives middle scores to independently assessed low and high performances, this supports central-tendency bias. Establish the benchmark through clear observable criteria and independent review. This helps determine whether retraining is needed.
 
-**D. Incorrect:** Forced distribution actual competency se unrelated scores produce kar sakti hai. Fair assessment ka goal predefined quota nahi, observable criteria ke according accurate rating hai.
+**D. Incorrect:** A forced distribution can create ratings unrelated to actual competence. Fair assessment seeks accurate ratings using observable criteria, not a predefined quota.
 
-**Exam clue:** Frequent midpoint scores alone bias prove nahi karte. Same performance ko independent criterion benchmark se compare karo.
+**Exam clue:** Frequent midpoint scores alone do not prove bias; compare the same performances with an independent criterion benchmark.
 
 **Academic reference:** https://dictionary.apa.org/central-tendency-bias and https://uk.sagepub.com/sites/default/files/upm-assets/102054_book_item_102054.pdf
 
@@ -3359,19 +3359,19 @@ https://pubmed.ncbi.nlm.nih.gov/37079822/
 - **C.** The conclusion risks an ecological fallacy because group-level associations do not establish individual-level relationships
 - **D.** The result indicates a demonstrated reversal of the income association when district data are separated into household subgroups
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: C. The conclusion risks an ecological fallacy because group-level associations do not establish individual-level relationships**
 
-**A. Incorrect:** Population weighting district-level estimate ko change kar sakti hai aur precision relevant ho sakti hai. Lekin weighting se missing household-level income aur vaccination records nahi milte, isliye individual inference justified nahi hota.
+**A. Incorrect:** Population weighting may alter district-level estimates, and precision can be relevant. But weighting does not provide missing household income and vaccination records, so it cannot justify the individual inference.
 
-**B. Incorrect:** Service access important possible confounder hai aur district-level adjustment useful ho sakta hai. Lekin adjusted aggregate association bhi individual household relationship establish nahi karti, kyunki analysis aur conclusion ke levels alag hain.
+**B. Incorrect:** Service access is an important potential confounder, and district-level adjustment can be useful. However, even an adjusted aggregate association cannot establish a household-level relationship because the analysis and conclusion occur at different levels.
 
-**C. Correct:** Ecological fallacy tab hoti hai jab group-level pattern se unsupported individual-level conclusion nikalte hain. Nurse ko patient ki actual circumstances independently assess karni chahiye aur district average ko individual diagnosis nahi banana chahiye.
+**C. Correct:** An ecological fallacy arises when an unsupported individual-level conclusion is drawn from a group-level pattern. Nurses should assess each patient's actual circumstances independently rather than treating district averages as individual diagnoses.
 
-**D. Incorrect:** Aggregation ke baad association direction reverse ho sakti hai, lekin is report mein household subgroup data hi available nahi hain. Reversal establish nahi hua; specific error group-level result se individual conclusion nikalna hai.
+**D. Incorrect:** Associations can reverse after aggregation, but this report has no household subgroup data. A reversal is not established. The specific error is drawing an individual conclusion from a group-level result.
 
-**Exam clue:** Group average ko individual fact mat samjho.
+**Exam clue:** Do not treat a group average as an individual fact.
 
 **Academic reference:** https://academic.oup.com/jnci/article/115/5/488/7076612
 
@@ -3388,19 +3388,19 @@ https://pubmed.ncbi.nlm.nih.gov/37079822/
 - **C.** The result proves that every learner has a fixed visual learning style
 - **D.** The result shows that all verbal explanations should be removed from diagrams
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: A. Integrating mutually dependent information may reduce split-attention demands on working memory, so consider this layout for novices and assess learning**
 
-**A. Correct:** Working memory mein hum ek samay par limited information ko actively process kar paate hain. Jab diagram aur usko samajhne ke liye zaroori explanation alag jagah ho, toh learner ko dono ke beech baar-baar dekh kar matching karni padti hai. Yeh extra mental effort split-attention effect se related hai. Required explanation ko relevant component ke paas rakhne se unnecessary effort kam ho sakta hai. Educator ko actual understanding check karni chahiye, kyunki ek design har task ya expert learner ke liye equally useful nahi hota. Research mein integrated layout ka benefit har experiment mein nahi mila hai, aur sirf better performance se mental load kam hone ka mechanism prove nahi hota.
+**A. Correct:** Working memory can actively process only a limited amount of information at once. When a diagram and the explanation needed to understand it are in separate places, learners must repeatedly move between and match them. This extra mental effort is related to split attention. Placing necessary explanations close to their components may reduce unnecessary effort. Educators should check actual understanding, because one layout will not necessarily work equally well for every task or expert learner. Integrated layouts have not improved results in every experiment, and better performance alone cannot establish reduced mental load as the mechanism.
 
-**B. Incorrect:** Equipment ke components aur unke relationships dono groups mein same hain. Task ki underlying complexity ko badla nahi gaya. Sirf information present karne ka format badla hai, jo unnecessary processing demand ko affect kar sakta hai.
+**B. Incorrect:** The equipment components and their relationships are identical for both groups. The underlying complexity is unchanged. Only the presentation format differs, which can affect unnecessary processing demands.
 
-**C. Incorrect:** Is comparison mein kisi learner ka fixed learning style assess nahi kiya gaya. Dono groups ko same diagram aur text mila hai. Layout ke effect ko fixed visual learning preference ka proof samajhna evidence se zyada conclusion nikalna hoga.
+**C. Incorrect:** The comparison did not assess any fixed learning style. Both groups received identical diagrams and text. Treating a layout effect as proof of a fixed visual preference goes beyond the evidence.
 
-**D. Incorrect:** Scenario mein explanations equipment diagram ko samajhne ke liye essential hain. Unhe poori tarah remove karne se important information missing ho sakti hai. Better approach relevant words ko diagram ke sahi part ke paas organize karna hai aur understanding evaluate karna hai.
+**D. Incorrect:** The explanations are essential to understanding the equipment diagram in this scenario. Removing them entirely could omit important information. A better approach is organizing the relevant words near the correct diagram components and evaluating understanding.
 
-**Exam clue:** Jab do zaroori sources ko mentally jodna extra effort maangta hai, toh split-attention effect aur integrated layout ka benefit consider karo.
+**Exam clue:** When mentally combining two essential sources adds extra effort, consider split attention and a potentially helpful integrated layout.
 
 **Academic reference:** https://doi.org/10.1177/0963721420922183 and https://pmc.ncbi.nlm.nih.gov/articles/PMC7482702/ and https://eric.ed.gov/?id=EJ1240932
 
@@ -3417,19 +3417,19 @@ https://pubmed.ncbi.nlm.nih.gov/37079822/
 - **C.** The absence of random scatter rules out systematic rating error, so the two sets can be pooled directly
 - **D.** A larger sample alone will remove the observed offset, so continue using both assessors without calibration
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct answer: B. The constant 10-point offset produces one different pass decision, so assess paired absolute agreement and calibrate the rubric**
 
-**A. Incorrect:** Correlation relative ranking batata hai, absolute scores ka agreement nahi. Second recording ka score 50 vs 60 hai, isliye pass decision different hai.
+**A. Incorrect:** Correlation describes relative ranking rather than agreement in absolute scores. The second recording receives 50 from one assessor and 60 from the other, leading to different pass decisions.
 
-**B. Correct:** Har paired score mein assessor 2 ka score 10 points higher hai. Correlation +1 hone par bhi absolute agreement inadequate ho sakta hai. First assessor ke do passes aur second ke teen passes hain; second recording mein decision discordant hai. Paired differences aur agreement analysis se systematic offset evaluate karo, rubric calibration aur further verification karo.
+**B. Correct:** Every score from assessor 2 is 10 points higher than the paired score from assessor 1. Absolute agreement may be inadequate even with a +1 correlation. Assessor 1 passes two recordings and assessor 2 passes three; the second recording has a different pass decision. Evaluate the systematic offset using paired differences and agreement analysis, calibrate the rubric and verify agreement again.
 
-**C. Incorrect:** Random scatter kam hone se systematic error exclude nahi hota. Constant offset khud systematic difference ka evidence hai. Pooling se disagreement conceal ho sakta hai.
+**C. Incorrect:** Little random scatter does not exclude systematic error. The constant offset itself provides evidence of a systematic difference. Pooling could conceal disagreement.
 
-**D. Incorrect:** Larger sample estimate ko more precise bana sakta hai, lekin systematic offset automatically remove nahi karta. Calibration aur subsequent agreement assessment ki zaroorat hai.
+**D. Incorrect:** A larger sample can improve the estimate's precision but does not automatically eliminate the systematic offset. Calibration and subsequent assessment of agreement are required.
 
-**Exam clue:** Perfect correlation = same ranking, not same score. Pass threshold par paired absolute differences check karo.
+**Exam clue:** Perfect correlation means the same ranking, not the same score. Check paired absolute differences at the pass threshold.
 
 **Academic reference:** https://dictionary.apa.org/interrater-reliability and https://pmc.ncbi.nlm.nih.gov/articles/PMC4470095/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC5654219/
 
