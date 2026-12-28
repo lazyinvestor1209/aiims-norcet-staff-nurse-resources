@@ -97,7 +97,7 @@ scheduling or integration. It is the portable project playbook.
   free mocks, daily streaks, save/share CTA, website and social handles.
   Public captions omit the scheduled posting time.
 - The 14:00 slot is a concept lesson, with five original visual teaching cards and sixth generic promotional card, not a quiz. Each daily question carousel uses 2 Easy / 1 Medium. Current daily plan is 12 practice questions (8 Easy, 4 Medium) plus one concept. Unknown or conflicting classifications are excluded; no automated Difficult selection or relabelling. Fail closed if required content is exhausted.
-- Permanent slot content rules: 06:00 easy-first MCQs; 11:00 original image-based questions (dedicated mode pending); 14:00 visual concepts (enabled); 18:00 easy-focused MCQs; 22:00 verified official paper/key past-question mode (dedicated mode pending). Until those two modes are enabled, the current 11/22 cards remain explicitly generic practice, not a claim of image or verified PYQ.
+- Permanent slot content rules: 06:00 easy-first MCQs; 11:00 reviewed original image-based questions (enabled); 14:00 visual concepts (enabled); 18:00 easy-focused MCQs; 22:00 verified official paper/key past-question mode (enabled). No generic content substitute for either slot.
 - Prefer independently adapted, source-linked NORCET questions, then other
   government nursing exams, then existing original clinical-reference
   practice honestly marked **NORCET-style practice**. No guessed exam/session,
@@ -116,6 +116,8 @@ scheduling or integration. It is the portable project playbook.
   displays non-numeric benefits. It never reveals the bonus answer.
 
 ## Concept inventory and replenishment
+
+The 11:00 selector uses ten original checked SVG diagrams from the active instrument bank, pinned to exact Git blob identities. Inkscape renders only safe local vectors. The 22:00 selector uses exact reviewed official question paper/final-key evidence: national BHU Nursing Officer 2019 independent adaptations first (social only), followed by named Kerala PSC Staff Nurse adaptations pinned to active source files. It never uses generic recalled questions or invents NORCET attribution. Both reserve their stable IDs and question stems before uploading; each diagram asset blob is stored separately. Monitor IMAGE_RESERVE_LOW and PYQ_RESERVE_LOW below three eligible posts and replenish the reviewed pool before exhaustion; no auto-recycling or fallback to a different content format. PYQ readiness reports the actual complete inventory rather than pretending ten days are available.
 
 The 14:00 selector reserves each `concept_id` in the existing durable `ledger.json` slot before sending media. It never touches MCQ IDs/stems or reuses a reserved concept. `concept_lessons.py` starts with 10 reviewed, authoritative-source-linked lessons and original illustrations drawn from approved brand primitives. The 10-day readiness check renders all 50 teaching cards plus promotion. Monitor `CONCEPT_RESERVE_LOW` when fewer than three unused lessons remain, notify the maintainer/user and add new verified distinct lessons before exhaustion. Exhausted inventory fails closed; never silently recycle a lesson or pass off an unchecked AI topic as verified.
 

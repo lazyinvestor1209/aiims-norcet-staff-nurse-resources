@@ -40,16 +40,16 @@ Each post has exactly six slides. Never put the scheduled posting time on artwor
 | IST | Required format | Current implementation |
 | --- | --- | --- |
 | 06:00 | Easy-first nursing MCQ practice (approximately 2 Easy : 1 Medium). | Enabled |
-| 11:00 | Image-based nursing questions with original, clinically checked educational diagrams; no copied competitor assets or recordings. | Pending dedicated image mode; existing clearly-labelled practice temporarily |
+| 11:00 | Image-based nursing questions with original, clinically checked educational diagrams; no copied competitor assets or recordings. | Enabled: reviewed original instrument diagrams, one diagram question per carousel |
 | 14:00 | Pure visual nursing concept lesson, plain English, five original teaching cards, no MCQs. | Enabled |
 | 18:00 | Easy-focused MCQ practice, approximately 2 Easy : 1 Medium. | Enabled |
-| 22:00 | Verified previous-year NORCET / government staff nurse Easy or Medium practice only; retain official paper and final key evidence. | Pending strict official-paper/key selection; existing clearly-labelled practice temporarily |
+| 22:00 | Verified previous-year NORCET / government staff nurse Easy or Medium practice only; retain official paper and final key evidence. | Enabled: verified national first, exact active Kerala PSC state fallback |
 
 The 11:00 diagram must be original or explicitly licensed for this use, clinically checked, legible, and must not disclose the answer on the question slide. Keep source and asset identity in the audit ledger. For the 22:00 verified past-exam mode, use only independently worded source-matched questions with the official paper and final key evidence, never a competitor video or reported recall as proof.
 
-When the dedicated 11:00 or 22:00 format is implemented, never silently substitute generic content. If the required verified images or authentic past-paper material run out, stop the slot and report the gap. Do not imply historical provenance of original or reported/recall practice.
+Never silently substitute generic content at 11:00 or 22:00. If the required verified images or authentic past-paper material run out, stop the slot and report the gap. Do not imply historical provenance of original or reported/recall practice.
 
-### Standard question carousel (06:00/18:00 and temporary practice slots)
+### Standard question carousel (06:00/11:00/18:00/22:00)
 
 Three different questions:
 
@@ -72,6 +72,8 @@ Retain the logo and handle, **sarkaripe.pages.dev** (link in bio), and
 **t.me/sarkaripenursing**. Mention only verified platform benefits or
 statistics; never invent a question count, mock count or promotion.
 Prioritize readability over adding decorative elements.
+
+At 11:00 slide 1 is an original diagram question, and slide 2 explains it. The remaining cards use the standard quiz format, with Q3 Easy. At 22:00 all three questions are authenticated independent adaptations, with the exam/paper and exact source item in the caption and official paper/final key links. National nursing officer papers are prioritized; Kerala PSC is an explicitly named state-level fallback, not NORCET.
 
 For 14:00 concept lessons, slides 1–5 teach one important topic through original labelled flow diagrams and short explanations, with a memory takeaway. Slide 6 uses the same generic site promo and save/share CTA. No options, answer clues, MCQ challenge, alleged PYQ labels or posting time. Each concept must have an exact authoritative source URL in the caption and ledger. Use `concept_lessons.py` stable IDs and preserve old reservations; no repeated topic IDs or automatic recycling.
 
@@ -151,6 +153,8 @@ records when available. Never retry an ambiguous slot blindly.
 
 The concept pool has an independent stable `concept_id` recorded on reservation (including failed or ambiguous reservations); never mutate, delete or reuse a previously reserved ID. Monitor `CONCEPT_RESERVE_LOW` when fewer than three unused verified lessons remain, notify the maintainer/user and author reviewed distinct source-backed lessons before exhaustion. Never manufacture, shuffle or paraphrase old topics as new concepts. If no unused lesson exists, no publication. Keep evergreen reserve replenishment bounded to verified content and test every new card's fit.
 
+For reviewed diagram and verified PYQ reserves, monitor `IMAGE_RESERVE_LOW` (fewer than three unused diagrams) and `PYQ_RESERVE_LOW` (fewer than three complete eligible posts). Give advance warning, add reviewed distinct original diagrams or new independently checked official paper/key adaptations before exhaustion, preserve exact source pins, and never recycle. The national source-only adaptations are not new active website scoring entries.
+
 This is a conservative exact/lexical similarity safeguard, not a complete
 semantic duplicate detector. Earlier external/manual posts must be
 reconciled into the ledger to ensure that content is covered; preserve
@@ -199,6 +203,8 @@ Track implementation in:
   state and official Instagram API.
 - `social_carousel/approved_template.py` — brand and image templates.
 - `social_carousel/concept_lessons.py` — 14:00 reviewed visual lessons, stable identity and finite inventory.
+- `social_carousel/image_questions.py` — pinned exact original image sources and SVG assets.
+- `social_carousel/verified_pyq.py` — national-first authenticated paper and final key adaptations.
 - `social_carousel/verify_daily.py` and `test_publisher.py` — readiness
   and regression checks.
 - `.github/workflows/sarkaripe-instagram-carousels.yml` — existing schedule.

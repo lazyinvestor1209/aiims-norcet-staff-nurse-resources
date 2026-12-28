@@ -14,10 +14,7 @@ before changing any publisher code.
 | 18:00 | Easy-focused nursing MCQs, approximately 2 Easy : 1 Medium. |
 | 22:00 | Verified previous-year NORCET/government nursing Easy or Medium practice; official paper and matching final key required. |
 
-Current state: easy-first practice and 14:00 concept lesson enabled; dedicated
-11:00 image and 22:00 verified past-paper modes are pending their own review and
-publication gates. Until then existing 11/22 content is honestly labelled
-generic practice, never a falsely verified past-paper or image claim.
+Current state: all five modes enabled. The image and past-question reserves are finite and fail closed when insufficient; never substitute generic practice. National BHU Nursing Officer and state Kerala PSC are accurately identified, not NORCET unless verified.
 
 ## Artwork and content
 
@@ -51,7 +48,7 @@ generic practice, never a falsely verified past-paper or image claim.
 - Do not repeat reserved/published question IDs or exact/near-duplicate
   stems; retain historical evidence. Concept IDs are separately reserved;
   fewer than 3 unused concepts: notify and author verified new topics.
-  No automatic recycling. Maintain the evidence ledger.
+  No automatic recycling. Monitor IMAGE_RESERVE_LOW and PYQ_RESERVE_LOW when fewer than three eligible posts remain; replenish verified distinct material. Maintain the evidence ledger.
 - Keep `[CF-Pages-Skip]` on temporary media/state commits; no carousel
   media in main. Test exact source, full readiness and current-base CI;
   never bypass safety or publish as part of a content-only PR.
