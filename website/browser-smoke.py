@@ -1033,7 +1033,7 @@ def verify_master_series(page, inventory):
                 expect(flex_page.locator("#exam")).to_be_visible(timeout=30000)
                 expect(flex_page.locator("main h1")).to_have_text("Flexible practice")
                 expect(flex_page.locator("#exam .exam-header strong")).to_have_text("Section 1 of 4")
-                expect(flex_page.locator(".countdown-face")).to_contain_text(__import__("re").compile(r"^\\d+:\\d{2}$"))
+                expect(flex_page.locator(".countdown-face")).to_contain_text(__import__("re").compile(r"^\d+:\d{2}$"))
                 expect(flex_page.locator(".section-countdown > .clock-caption")).to_have_text("Overall time")
                 visual=flex_page.locator(".question .master-image-prompt img")
                 expect(visual).to_be_visible()
