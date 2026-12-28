@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM11-141",
+    "d": "E",
+    "chapter": "Nursing-Foundations",
+    "topic": "Daily peripheral venous access assessment through opaque dressing",
+    "stem": "A patient with a functioning peripheral IV has an intact dry gauze dressing. There is no fever or local discomfort. Under CDC guidance, how should the nurse assess the site without unnecessarily disturbing the dressing?",
+    "opts": [
+      "Gently assess for tenderness through the intact dressing.",
+      "Remove the dressing at every routine assessment regardless of findings.",
+      "Do not assess the site as long as the infusion runs.",
+      "Flush the catheter forcefully to check for tenderness."
+    ],
+    "rationales": [
+      "A regular assessment can identify local tenderness through the dressing. A clean opaque dressing need not be removed without symptoms; suspicious findings warrant closer inspection.",
+      "Routine removal of an intact opaque dressing in an asymptomatic patient is unnecessary and can introduce contamination.",
+      "Flow through a catheter does not establish that the skin and vein around it are healthy.",
+      "Forceful flushing is unsafe if resistance is present and is not a method of assessing local tenderness."
+    ],
+    "src": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html"
+  },
+  {
+    "id": "NM11-142",
+    "d": "M",
+    "chapter": "Nursing-Foundations",
+    "topic": "Change adult peripheral IV from emergency lower limb site",
+    "stem": "A stable adult arriving on a medical ward has a working peripheral IV in the foot that was placed during emergency treatment. Upper-limb access is now possible. Which plan best follows CDC guidance on peripheral site selection?",
+    "opts": [
+      "Arrange upper-limb access and replace the foot catheter as soon as possible.",
+      "Retain foot access until discharge despite an appropriate upper-limb site.",
+      "Replace the foot catheter with another foot catheter at the next scheduled change.",
+      "Remove all access immediately even though prescribed IV treatment is still needed."
+    ],
+    "rationales": [
+      "In adults, an upper-limb site is preferred for peripheral venous access. Arrange suitable replacement access before removing the lower-limb catheter when ongoing therapy requires it.",
+      "A working line still needs review of site-related risk; function alone does not make the foot optimal.",
+      "Another foot catheter does not address the site preference when an upper-limb site is feasible.",
+      "The patient still needs treatment. A coordinated replacement avoids an unnecessary interruption."
+    ],
+    "src": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html"
+  },
+  {
+    "id": "NM11-143",
+    "d": "M",
+    "chapter": "Infection-Control-and-Microbiology",
+    "topic": "Fresh sterile gloves at vascular guidewire exchange",
+    "stem": "An appropriately trained team is performing a clinically indicated vascular catheter guidewire exchange using sterile barrier precautions. The operator has just removed the old catheter and is preparing to handle the new one. What additional glove step is advised?",
+    "opts": [
+      "Put on a fresh pair of sterile gloves before handling the replacement catheter.",
+      "Keep the same gloves because the original procedure was sterile.",
+      "Replace the sterile gloves with clean examination gloves.",
+      "Leave the gloves off while handling only the new catheter hub."
+    ],
+    "rationales": [
+      "Handling the old device may contaminate the gloves. A new sterile pair reduces transfer of contamination to the replacement device.",
+      "Sterile gloves at the start do not guarantee that they remain sterile after handling the old device.",
+      "Clean examination gloves are not a replacement for the sterile technique required during guidewire exchange.",
+      "Bare hands can contaminate the new device and do not provide the required sterile barrier."
+    ],
+    "src": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html"
+  },
+  {
+    "id": "NM11-144",
+    "d": "D",
+    "chapter": "Infection-Control-and-Microbiology",
+    "topic": "Uncertain asepsis emergency vascular catheter replacement deadline",
+    "stem": "A resuscitation catheter was inserted at 06:00 on Monday while full aseptic technique could not be ensured. The patient is now stable and still requires vascular access. At 18:00 Monday replacement access can safely be obtained. Under CDC guidance, what should the clinical team arrange?",
+    "opts": [
+      "Replace it as soon as feasible now, with 06:00 Wednesday as the latest 48-hour boundary.",
+      "Keep it until 06:00 Wednesday even though replacement is feasible now.",
+      "Keep it for another 48 hours after ward arrival at 18:00 Monday.",
+      "Keep it until there is microbiological confirmation of infection."
+    ],
+    "rationales": [
+      "When asepsis during insertion could not be guaranteed, replacement should occur promptly and within 48 hours of the insertion. Monday 06:00 plus 48 hours is Wednesday 06:00; that limit is not a reason to delay when safe replacement is available.",
+      "This treats a maximum interval as a required waiting period and leaves potentially contaminated access in place needlessly.",
+      "The interval begins at insertion rather than transfer to the ward, so this proposal would exceed the recommended boundary.",
+      "Replacement for uncertain asepsis is preventive and does not require a confirmed infection."
+    ],
+    "src": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html"
+  },
+  {
+    "id": "NM11-145",
+    "d": "M",
+    "chapter": "Infection-Control-and-Microbiology",
+    "topic": "Ordinary non-dialysis catheter exit-site antibiotic ointment avoidance",
+    "stem": "A patient has a clean non-dialysis central venous catheter exit site and no evidence of infection. A trainee proposes adding antibiotic ointment routinely to every dressing change. Which explanation is appropriate?",
+    "opts": [
+      "Routine topical antibiotic ointment is not advised at this site because of fungal infection and resistance risks.",
+      "Every central line requires preventive antibiotic cream to keep it sterile.",
+      "Antibiotic cream can replace regular aseptic site care.",
+      "The nurse should use a dialysis exit-site product on all central venous catheters without checking indications."
+    ],
+    "rationales": [
+      "Routine antibiotic ointment at ordinary intravascular sites can encourage fungal infection and selection of resistant organisms. Dialysis exit sites have separate guidance; this is not a dialysis catheter.",
+      "A central catheter does require careful infection prevention, but routine antibiotic cream is not the general recommendation.",
+      "Topical medicine cannot substitute for aseptic handling, suitable dressings and appropriate monitoring.",
+      "The dialysis-specific indication does not automatically extend to other central lines; product compatibility and prescribed indications matter."
+    ],
+    "src": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html"
+  },
+  {
+    "id": "NM11-146",
+    "d": "M",
+    "chapter": "Nursing-Foundations",
+    "topic": "Fluid management plan includes monitoring as well as prescription",
+    "stem": "An adult has an IV infusion order stating the solution, rate and volume. However, the written plan for the next day contains no reassessment or monitoring arrangements. Under NICE CG174, what should the nurse request be added?",
+    "opts": [
+      "A plan for assessment and monitoring alongside the next 24-hour fluid and electrolyte prescription.",
+      "Only the manufacturer name of the IV fluid.",
+      "A rule that the infusion continues unchanged until discharge.",
+      "A replacement prescription that omits the fluid volume."
+    ],
+    "rationales": [
+      "The fluid and electrolyte prescription describes what is given, while the monitoring plan allows staff to find changing needs and harmful effects. Both are needed for coordinated care.",
+      "The manufacturer name does not address how the patient will be reassessed.",
+      "Fluid needs change with intake, losses and illness. Continuing unchanged without reassessment can cause harm.",
+      "Volume is a necessary part of the prescription; removing it would make treatment less safe."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg174/resources/intravenous-fluid-therapy-in-adults-in-hospital-pdf-35109752233669"
+  },
+  {
+    "id": "NM11-147",
+    "d": "M",
+    "chapter": "Nervous-System",
+    "topic": "Referral for brief recurrent smell hallucinations without confirmed seizure",
+    "stem": "A previously well adult reports several brief episodes of smelling burning rubber when no source is present. Every episode follows the same pattern and then resolves. There is no current acute illness and no established seizure diagnosis. Which referral should the nurse prompt under NICE NG127?",
+    "opts": [
+      "Neurological assessment for possible epilepsy.",
+      "Routine reassurance that preserved awareness excludes epilepsy.",
+      "Immediate long-term antiseizure medication without clinical assessment.",
+      "Referral only if the sense of smell is permanently lost."
+    ],
+    "rationales": [
+      "Recurrent short-lived smell experiences without an external stimulus can be a focal seizure symptom. Neurological assessment is appropriate even without a confirmed seizure or observed loss of awareness.",
+      "Some focal seizures occur with awareness preserved; this feature cannot safely exclude epilepsy.",
+      "Further assessment is needed before deciding on diagnosis and treatment; the symptoms alone do not justify starting long-term medication.",
+      "Waiting for permanent smell loss overlooks the different significance of recurrent positive smell experiences."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng127/resources/suspected-neurological-conditions-recognition-and-referral-pdf-66141663923653"
+  },
+  {
+    "id": "NM11-148",
+    "d": "D",
+    "chapter": "Immunology-Allergy-and-Rheumatology",
+    "topic": "RA structural progression versus functional outcome counselling",
+    "stem": "A newly diagnosed adult with rheumatoid arthritis has anti-CCP antibodies and early erosions on X-ray. The patient fears that these findings prove they will lose the ability to perform daily activities. Which counselling response best distinguishes structural risk from functional prognosis under NICE NG100?",
+    "opts": [
+      "The findings signal greater risk of further imaging changes, but do not by themselves establish that daily function will become poor; monitoring remains important.",
+      "The findings guarantee severe loss of function even if disease activity is controlled.",
+      "The findings establish that there is no risk of further joint damage.",
+      "Daily function can now be inferred solely from the antibody level, so functional assessment is unnecessary."
+    ],
+    "rationales": [
+      "Anti-CCP antibodies and erosions indicate a greater chance of radiological progression. Functional outcome is not determined by these markers alone, so disease monitoring and direct functional assessment remain useful.",
+      "These markers increase risk but do not establish a certain severe disability outcome.",
+      "The findings increase rather than exclude structural progression risk.",
+      "A laboratory result is not a substitute for assessing the patient's actual ability to perform daily tasks."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng100/resources/rheumatoid-arthritis-in-adults-management-pdf-66141531233989"
+  },
+  {
+    "id": "NM11-149",
+    "d": "E",
+    "chapter": "Gynecological-and-Reproductive-Nursing",
+    "topic": "Bladder diary initial recording duration and activity variation",
+    "stem": "A woman with urinary leakage works weekdays and has a different routine on weekends. She is asked to complete a bladder diary for initial assessment. Under NICE NG123, which recording plan is appropriate?",
+    "opts": [
+      "Record for at least three days that represent different usual activities.",
+      "Record a single void on one workday.",
+      "Record only the first morning void for three days.",
+      "Record for one hour during a clinic visit."
+    ],
+    "rationales": [
+      "A diary across at least three days, including different normal routines, gives the team a more representative view of voiding and leakage patterns.",
+      "One void cannot show the patient's usual pattern or changes across daily activities.",
+      "Recording only the morning void misses events later in the day and night.",
+      "A brief clinic observation is less representative of ordinary daily activities and does not meet the recommended minimum diary period."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng123/resources/urinary-incontinence-and-pelvic-organ-prolapse-in-womenmanagement-pdf-66141657205189"
+  },
+  {
+    "id": "NM11-150",
+    "d": "E",
+    "chapter": "Nursing-Foundations",
+    "topic": "Reporting clear harm caused by IV fluid mismanagement",
+    "stem": "A patient developed clinically confirmed fluid overload after an incorrect IV fluid prescription. The team has provided urgent care and corrected the prescription. Which additional action supports patient safety under NICE CG174?",
+    "opts": [
+      "Report the clear fluid-management incident using the hospital's critical-incident procedure.",
+      "Do not report it because the prescription has already been corrected.",
+      "Remove the original fluid record to avoid confusion.",
+      "Report it only if an identical event occurs again."
+    ],
+    "rationales": [
+      "A clear adverse event from fluid mismanagement should be recorded through the standard incident system after immediate clinical care. This supports review, learning and prevention.",
+      "Correction is necessary but does not replace formal reporting and review of a preventable event.",
+      "The original clinical record is important evidence for continuity and service learning; it should not be removed.",
+      "Repeated harm is not required before reporting a clear incident."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg174/resources/intravenous-fluid-therapy-in-adults-in-hospital-pdf-35109752233669"
+  }
+]
