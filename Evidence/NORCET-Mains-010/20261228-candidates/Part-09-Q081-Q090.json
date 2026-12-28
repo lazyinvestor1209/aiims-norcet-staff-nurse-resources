@@ -1,0 +1,205 @@
+{
+  "status": "Non-scoring candidate checkpoint; final source/board/clinical calibration pending",
+  "candidates": [
+    {
+      "id": "NM10-081",
+      "d": "E",
+      "chapter": "Geriatric-Nursing",
+      "topic": "Sugar-free gum oral health xylitol option",
+      "stem": "A care-home resident has natural teeth, regularly chews sugar-free gum and can chew safely. Under NICE oral-health guidance, which ingredient may staff consider in the gum?",
+      "opts": [
+        "Xylitol.",
+        "Sucrose.",
+        "Glucose syrup.",
+        "Maltose."
+      ],
+      "rationales": [
+        "NICE suggests considering xylitol-containing sugar-free gum if a resident already uses sugar-free gum. Usual brushing and oral care remain important.",
+        "Sucrose is a fermentable sugar that oral bacteria can use to produce acid.",
+        "Glucose syrup provides fermentable sugar, rather than the suggested sugar-free option.",
+        "Maltose is a sugar; it is not the specific sugar-free ingredient identified."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng48/chapter/Recommendations"
+    },
+    {
+      "id": "NM10-082",
+      "d": "M",
+      "chapter": "Geriatric-Nursing",
+      "topic": "Oral pain/infection contributing to behavior change in communication impairment",
+      "stem": "A care-home resident with dementia cannot describe pain clearly. Staff notice new irritability primarily during meals and reluctance to chew. Alongside an appropriate general assessment, which possible cause of the behavior should the nurse specifically consider?",
+      "opts": [
+        "Untreated dental pain or oral infection.",
+        "Normal adjustment to the meal routine without assessment.",
+        "Loss of hearing as the sole cause of meal-related behavior.",
+        "A need to increase sedative medicines before examining the mouth."
+      ],
+      "rationales": [
+        "NICE highlights that dental pain or infection may affect behavior in residents who cannot communicate pain. Oral examination and dental referral when indicated may identify a treatable cause.",
+        "Behavior change should not automatically be attributed to routine adjustment, particularly when linked to eating.",
+        "Hearing difficulties may affect communication but do not explain all meal-related pain behaviors.",
+        "Sedation can mask distress and add risk; assess potential causes before medication escalation."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng48/chapter/Recommendations"
+    },
+    {
+      "id": "NM10-083",
+      "d": "E",
+      "chapter": "Nursing-Foundations",
+      "topic": "Identify responsible nurse and safety contact during shift",
+      "stem": "A patient asks who to contact if they have a care or safety concern after the next change of shift. Which information should the nursing team provide according to WHO's patient handover guidance?",
+      "opts": [
+        "The responsible care provider during that shift and how to contact them.",
+        "The name of the previous shift's nurse only.",
+        "The routine discharge appointment date only.",
+        "A list of all staff working elsewhere in the hospital."
+      ],
+      "rationales": [
+        "WHO emphasizes letting patients know who is responsible for care during each shift and whom to contact about safety or quality concerns.",
+        "The previous nurse may no longer be available or responsible after handover.",
+        "A discharge appointment does not identify help during the current admission.",
+        "A general staff list does not identify the appropriate person for the patient's immediate concern."
+      ],
+      "src": "https://www.who.int/docs/default-source/patient-safety/patient-safety-solutions/ps-solution3-communication-during-patient-handovers.pdf#page=3"
+    },
+    {
+      "id": "NM10-084",
+      "d": "M",
+      "chapter": "Community-Health-Nursing",
+      "topic": "RBSK screening for problematic digital exposure",
+      "stem": "During India's RBSK 2.0 school health assessment, an adolescent reports losing interest in previously enjoyed activities away from digital screens. Which screening domain specifically includes this type of question?",
+      "opts": [
+        "Health concerns related to digital exposure.",
+        "Micronutrient deficiency testing alone.",
+        "Congenital cardiac defect diagnosis.",
+        "Routine assessment of vaccination documentation."
+      ],
+      "rationales": [
+        "RBSK 2.0 includes screening questions about concerns related to digital exposure, including loss of interest in non-screen activities. A positive concern requires further assessment, not an automatic diagnosis.",
+        "Nutrition may affect health but this question is directly included in the digital-exposure check.",
+        "The reported pattern does not by itself identify a congenital cardiac defect.",
+        "Vaccination documentation addresses a separate preventive-health task."
+      ],
+      "src": "https://nhm.gov.in/images/pdf/programmes/RBSK/RBSK%202.0_Operational_Guidelines_2026_English.pdf#page=38"
+    },
+    {
+      "id": "NM10-085",
+      "d": "D",
+      "chapter": "Endocrine-System",
+      "topic": "Longitudinal SMBG pattern informs pediatric scheduled insulin adjustment",
+      "stem": "A child with type 1 diabetes attends routine follow-up. One pre-breakfast glucose value was high, but other readings and meal and activity notes show variable values across the week. There is no current emergency or clinician-directed correction dose due. Under the 2026 Indian RBSK diabetes guidance, what should guide a planned change to the regular insulin regimen?",
+      "opts": [
+        "Systematically review the SMBG logbook and identify patterns with the diabetes team.",
+        "Increase the scheduled insulin solely because of the highest isolated reading.",
+        "Use the most recent glucose measurement without reviewing timing or activity.",
+        "Base the scheduled insulin dose exclusively on the lowest recorded value."
+      ],
+      "rationales": [
+        "The manual emphasizes reviewing glucose trends from a logbook rather than adjusting a regular dose from an isolated reading. Immediate prescribed treatment of hypoglycemia or hyperglycemia remains a separate decision.",
+        "A single unusually high value may reflect meal timing, illness, activity or other transient factors; changing the regular dose solely on that basis can cause later hypoglycemia.",
+        "Timing and context help distinguish persistent patterns from isolated values.",
+        "The lowest result alone is also an inadequate basis for changing an individualized ongoing regimen."
+      ],
+      "src": "https://nhm.gov.in/images/pdf/programmes/RBSK/Guidance-Document-on-Diabetes-Mellitus-in-Children-2026_English.pdf#page=75"
+    },
+    {
+      "id": "NM10-086",
+      "d": "E",
+      "chapter": "Pharmacology",
+      "topic": "Medication splitting support when manual dexterity limited",
+      "stem": "An adult's prescribed medicine is confirmed suitable for splitting, and the authorized dose is one-half tablet. The patient cannot safely use a tablet cutter because of severe hand stiffness. Which practical support should the nurse discuss?",
+      "opts": [
+        "Ask the pharmacy whether appropriately halved tablets can be provided.",
+        "Ask the patient to estimate half of a crushed powder by eye.",
+        "Advise taking a full tablet every other day without prescriber review.",
+        "Tell the patient to split the tablet using a kitchen knife."
+      ],
+      "rationales": [
+        "SPS notes that a pharmacy may be able to provide halved or quartered tablets when a patient cannot use a cutter, if the product is suitable. Coordinate the prescribed dose with the pharmacist.",
+        "Estimating powder visually may produce an inaccurate dose.",
+        "Changing the administration interval changes the regimen and requires prescriber assessment.",
+        "A kitchen knife may be unsafe and may not produce accurate halves."
+      ],
+      "src": "https://sps.nhs.uk/articles/swallowing-difficulties-supporting-adherence/"
+    },
+    {
+      "id": "NM10-087",
+      "d": "M",
+      "chapter": "Nursing-Management-and-Education",
+      "topic": "Adequate screening time in mobile school health team",
+      "stem": "An RBSK Mobile Health Team faces a long school queue and proposes shortening every assessment, including those of children who cannot describe symptoms clearly. Which operational quality principle should guide the team leader?",
+      "opts": [
+        "Allocate adequate time for each child's screening and adjust the workflow if necessary.",
+        "Maintain the original throughput target even if required screening items are skipped.",
+        "Complete the record before the child has been assessed to reduce waiting.",
+        "Screen only children able to describe their own symptoms quickly."
+      ],
+      "rationales": [
+        "India's RBSK 2.0 operational guidance calls for enough time for thorough screening to reduce missed or inaccurate identification. Adapt session flow to protect assessment quality.",
+        "Targets for coverage should not be met by omitting essential components.",
+        "Precompleted records can create inaccurate findings and unsafe referral decisions.",
+        "Children with communication difficulties still need appropriate screening and support."
+      ],
+      "src": "https://nhm.gov.in/images/pdf/programmes/RBSK/RBSK%202.0_Operational_Guidelines_2026_English.pdf#page=48"
+    },
+    {
+      "id": "NM10-088",
+      "d": "M",
+      "chapter": "Mental-Health-Nursing",
+      "topic": "RBSK moderate digital-related concerns referral level",
+      "stem": "An adolescent has moderate digital exposure-related behavioral concerns identified during India's RBSK 2.0 screening. Primary counseling has been completed, and the team plans further specialist counseling rather than tertiary psychiatric emergency care. Which referral level is described in the operational guidance?",
+      "opts": [
+        "District hospital clinical psychologist or counselor.",
+        "School teacher alone as the specialist treatment service.",
+        "Tertiary psychiatry admission for every moderate concern.",
+        "Routine immunization clinic for behavioral assessment."
+      ],
+      "rationales": [
+        "The guidance identifies a district hospital clinical psychologist or counselor for moderate digital-exposure concerns. Severe addiction or coexisting mental health conditions may require tertiary psychiatric care.",
+        "Teachers can support school functioning but do not replace the specified clinical referral.",
+        "Tertiary referral is reserved for appropriate severity or coexisting conditions, not automatically every moderate case.",
+        "An immunization clinic serves a different preventive-health role."
+      ],
+      "src": "https://nhm.gov.in/images/pdf/programmes/RBSK/RBSK%202.0_Operational_Guidelines_2026_English.pdf#page=38"
+    },
+    {
+      "id": "NM10-089",
+      "d": "D",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Character and composition of ongoing fluid losses",
+      "stem": "An adult with prolonged high-volume nasogastric drainage is receiving a prescribed IV replacement regimen. A second patient has a similar volume of ongoing ileostomy output. Which feature explains why the clinician should not assume that identical measured volume losses require identical electrolyte replacement?",
+      "opts": [
+        "The type and composition of the gastrointestinal losses may differ.",
+        "Equal volume losses always contain the same sodium, potassium and chloride concentrations.",
+        "Only the patient's oral water intake determines the electrolyte content of gastrointestinal losses.",
+        "The color of the drainage alone accurately provides its electrolyte concentrations."
+      ],
+      "rationales": [
+        "NICE requires assessment of both the quantity and composition of abnormal losses. Different gastrointestinal sources may lose different electrolytes; clinical and laboratory review guides the prescribed replacement.",
+        "Equal volumes from different sites do not establish identical electrolyte losses.",
+        "Oral intake is one part of fluid assessment, but the loss source and content also matter.",
+        "Appearance alone does not quantify electrolyte concentrations; use clinical information and appropriate testing."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg174/chapter/Recommendations"
+    },
+    {
+      "id": "NM10-090",
+      "d": "M",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Account for non-maintenance IV sources in total prescribed fluids",
+      "stem": "A clinician reviews the fluid plan of an adult who receives maintenance crystalloid, medicine diluents, IV nutrition and prescribed blood products. Which approach best prevents an inaccurate assessment of the total fluid and electrolyte intake?",
+      "opts": [
+        "Include all administered sources when reviewing total fluid and electrolyte input.",
+        "Count maintenance crystalloid alone because other infusions have separate indications.",
+        "Count blood products only if an adverse transfusion reaction occurs.",
+        "Exclude medicine diluents and IV nutrition from fluid review."
+      ],
+      "rationales": [
+        "NICE advises taking account of oral, enteral and all IV sources, including drugs, nutrition and blood products. This helps the prescriber tailor ongoing fluid therapy.",
+        "Separate clinical indications do not remove infused volume or electrolytes from the patient's intake.",
+        "Blood products contribute to fluid balance regardless of whether a reaction occurs.",
+        "Diluents and nutrition contain fluid and sometimes significant electrolyte loads, so excluding them can underestimate input."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg174/chapter/Recommendations"
+    }
+  ]
+}
