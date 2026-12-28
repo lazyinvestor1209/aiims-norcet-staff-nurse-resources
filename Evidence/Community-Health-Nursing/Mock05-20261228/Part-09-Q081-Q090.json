@@ -1,0 +1,212 @@
+[
+  {
+    "id": "CHN-M05-20261228-081",
+    "difficulty": "Easy",
+    "key": "A",
+    "objective": "PM POSHAN eligible school meals",
+    "stem": "A community nurse explains India's PM POSHAN scheme to caregivers. Which group is covered for hot cooked meals on school working days under the national programme?",
+    "options": [
+      "Eligible children in Bal Vatika and Classes I–VIII of government and government-aided schools",
+      "Only students in university hostels",
+      "Only children admitted to nutrition rehabilitation centres",
+      "All employees of private hospitals"
+    ],
+    "rationales": [
+      "The programme supports school nutrition by providing a hot cooked meal to eligible children in these school groups on working days.",
+      "University students are not the target group specified for PM POSHAN.",
+      "Nutrition rehabilitation centres provide a different targeted health service.",
+      "Private hospital employment is unrelated to eligibility for school meals."
+    ],
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294002&lang=1&reg=6",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-082",
+    "difficulty": "Medium",
+    "key": "B",
+    "objective": "Routine school meal tasting",
+    "stem": "A freshly prepared school meal has passed the kitchen's routine safety checks, with no evidence of spoilage or suspected contamination. The school nurse reviews the PM POSHAN service routine. Which additional step is provided in the guidelines before serving students?",
+    "options": [
+      "Ask pupils to test a portion first",
+      "Have designated teachers, school management committee members or cook-cum-helpers taste the meal in the routine process",
+      "Taste the meal only after all the students finish",
+      "Use meal tasting instead of hygiene checks and safe storage"
+    ],
+    "rationales": [
+      "Children should not be used as the initial check of the meal.",
+      "The programme includes tasting by designated adults before serving as one routine quality check. This is not a reliable test for all hazards and suspect food should not be tasted or served.",
+      "Tasting after service cannot provide this before-serving check.",
+      "Routine tasting is supplementary; it does not replace food safety practices."
+    ],
+    "source": "https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines%20on%20PM%20POSHAN%20SCHEME.pdf#page=91",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-083",
+    "difficulty": "Difficult",
+    "key": "C",
+    "objective": "School meal social audit",
+    "stem": "School records show the full grain allocation for PM POSHAN, but parents report that hot meals were repeatedly missed despite the school being open. Which social audit approach best evaluates the entitlement gap?",
+    "options": [
+      "Verify only the grain allocation documents and certify delivery",
+      "Use the number of enrolled children as proof that meals were served",
+      "Review actual meal-service days and records with community participation, including reports from children and parents, and follow up gaps",
+      "Measure only the current stock remaining in the store"
+    ],
+    "rationales": [
+      "Allocation indicates supply, not necessarily delivery of meals to children.",
+      "Enrolment does not establish whether a meal was served on a given day.",
+      "The social audit should verify timely, equitable delivery, involve stakeholders and enable identified problems to be addressed.",
+      "Stock information is useful but cannot alone establish what food was delivered or when."
+    ],
+    "source": "https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines%20on%20PM%20POSHAN%20SCHEME.pdf#page=96",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-084",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "School grain storage",
+    "stem": "During a PM POSHAN kitchen inspection, a nurse notices rice sacks placed directly on a damp floor. What storage improvement should be suggested?",
+    "options": [
+      "Move the sacks to another damp section of the floor",
+      "Stack them beside the kitchen sink for convenience",
+      "Cover the sacks but leave them on the ground",
+      "Use a clean raised platform in a dry, pest-protected storage area"
+    ],
+    "rationales": [
+      "Location alone does not remove the moisture hazard.",
+      "Storage beside a sink can increase exposure to moisture.",
+      "A cover does not prevent moisture entering through the ground.",
+      "Keeping sacks off the ground on a suitable platform helps protect food from dampness, pests and contamination."
+    ],
+    "source": "https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines%20on%20PM%20POSHAN%20SCHEME.pdf#page=49",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-085",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "School kitchen chemical segregation",
+    "stem": "A school store has food grains on one shelf and containers of disinfectants and cleaning agents beside them. What corrective action is most appropriate?",
+    "options": [
+      "Move the chemicals into designated secure storage away from food materials",
+      "Keep the chemicals nearby but transfer them into food containers",
+      "Place food grains below the cleaning agents to save space",
+      "Rely on the label alone while storing all items together"
+    ],
+    "rationales": [
+      "Cleaning chemicals, disinfectants and fuels should be stored securely away from food and its ingredients to prevent chemical contamination.",
+      "Food containers can cause dangerous confusion and cross-contamination when used for chemicals.",
+      "Leaking chemicals could contaminate food stored below.",
+      "Labels help identify chemicals but do not replace physical separation and secure storage."
+    ],
+    "source": "https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines%20on%20PM%20POSHAN%20SCHEME.pdf#page=49",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-086",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Protect served school food",
+    "stem": "Freshly prepared school food is awaiting distribution. Which action protects it from dust and flies?",
+    "options": [
+      "Leave serving containers uncovered until the children arrive",
+      "Cover food containers with suitable clean fitted lids or protective covers",
+      "Place the containers on the ground outdoors",
+      "Use a dirty cloth left beside the waste bin as a cover"
+    ],
+    "rationales": [
+      "Uncovered food is exposed to dust and insects.",
+      "A suitable clean cover protects the food from contamination during storage and serving.",
+      "The ground and outdoor surroundings can introduce additional contaminants.",
+      "A dirty cover can contaminate the food it is intended to protect."
+    ],
+    "source": "https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines%20on%20PM%20POSHAN%20SCHEME.pdf#page=91",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-087",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "Pest control during school food preparation",
+    "stem": "Flies are entering a school kitchen while the meal is being cooked. A helper proposes spraying insecticide near the work area immediately. Which action is safer?",
+    "options": [
+      "Spray during cooking and serve immediately afterward",
+      "Spray the food containers with insecticide",
+      "Avoid chemical spraying during cooking, use suitable barriers or fly-control measures, and arrange safe pest control when food is not exposed",
+      "Continue using the same kitchen without any pest-control measures"
+    ],
+    "rationales": [
+      "Spraying near active food preparation can contaminate food and surfaces.",
+      "Insecticide is not for application to food-contact containers during meal preparation.",
+      "The guidelines advise against spraying during cooking and support physical exclusion and appropriate fly control. Correct the pest access problem safely.",
+      "Pests can contaminate the food and indicate a need for preventive action."
+    ],
+    "source": "https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines%20on%20PM%20POSHAN%20SCHEME.pdf#page=56",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-088",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "School nutrition garden learning",
+    "stem": "A school plans a kitchen garden as part of PM POSHAN nutrition education. What is its main educational benefit for children?",
+    "options": [
+      "Replace all school classroom activities",
+      "Provide food for sale without involving children",
+      "Teach only the prices of agricultural crops",
+      "Give children practical experience of growing and understanding nutritious foods"
+    ],
+    "rationales": [
+      "The garden complements learning rather than replacing the curriculum.",
+      "The programme emphasizes participation and learning, not commercial sale as the main aim.",
+      "Crop prices are not the principal health and nutrition learning objective.",
+      "Children can learn how food is grown, cared for and included in healthy diets through practical participation."
+    ],
+    "source": "https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines%20on%20PM%20POSHAN%20SCHEME.pdf#page=60",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-089",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "School nutrition garden accessibility",
+    "stem": "An urban school wants a nutrition garden but has almost no open land. Which practical approach is consistent with PM POSHAN guidance?",
+    "options": [
+      "Use suitable containers in safe, available areas for growing selected foods",
+      "Cancel the activity until a large agricultural field becomes available",
+      "Ask students to observe gardens in photographs only",
+      "Use unsafe roof edges as planting locations without assessing risks"
+    ],
+    "rationales": [
+      "Container gardening allows practical learning in schools with limited land, provided the chosen site and containers are safe.",
+      "The guideline specifically recognizes alternatives to a large open plot.",
+      "Photographs can support education but do not provide the same opportunity for practical participation.",
+      "Any site should be chosen and managed with child safety in mind."
+    ],
+    "source": "https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines%20on%20PM%20POSHAN%20SCHEME.pdf#page=75",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-090",
+    "difficulty": "Difficult",
+    "key": "B",
+    "objective": "School meal independent quality assessment",
+    "stem": "A district using centralized kitchens reports regular meal delivery and adult routine tasting, but it wants evidence that the delivered meals meet prescribed nutritional standards and quality requirements. Which additional measure is strongest?",
+    "options": [
+      "Use only a survey of whether students like the taste",
+      "Arrange appropriate assessment by a government food research laboratory or legally recognized accredited laboratory",
+      "Count the number of meals prepared and assume their nutritional content is adequate",
+      "Compare the colour of meals from different kitchens without analyzing them"
+    ],
+    "rationales": [
+      "Taste preference provides useful acceptability information but does not quantify nutritional content or establish safety.",
+      "The programme guidance supports appropriate laboratory evaluation of meal nutritional standards and quality. Routine safety measures remain necessary.",
+      "Meal quantity does not establish the content or quality of each meal.",
+      "Appearance alone cannot verify nutrient content or many food-safety hazards."
+    ],
+    "source": "https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines%20on%20PM%20POSHAN%20SCHEME.pdf#page=51",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  }
+]
