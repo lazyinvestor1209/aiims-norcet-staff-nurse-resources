@@ -1,0 +1,212 @@
+[
+  {
+    "id": "CHN-M05-20261228-091",
+    "difficulty": "Easy",
+    "key": "C",
+    "objective": "Preparedness for menstruation at school",
+    "stem": "An adolescent has recently started menstruating and worries that bleeding may begin unexpectedly while she is at school. What practical preparation can the nurse suggest?",
+    "options": [
+      "Avoid attending school whenever her next period might begin",
+      "Depend on another student always having a spare product",
+      "Keep a spare suitable menstrual product in a private pouch in her school bag",
+      "Use a single product for the entire school week"
+    ],
+    "rationales": [
+      "Menstruation should not prevent regular school attendance; practical support is preferable.",
+      "A spare product from another student may not be available when needed.",
+      "Keeping a spare chosen product readily available can reduce anxiety and support timely management of unexpected bleeding.",
+      "Menstrual products should be changed appropriately rather than used for prolonged periods."
+    ],
+    "source": "https://www.unicef.org/asia-pacific/stories/how-to-talk-to-daughter-periods",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-092",
+    "difficulty": "Medium",
+    "key": "D",
+    "objective": "School menstrual product access",
+    "stem": "An Indian school cannot immediately install a sanitary napkin vending machine inside the toilet premises. Which arrangement can provide interim access under the April 2026 NHM communication on menstrual hygiene?",
+    "options": [
+      "Wait until a machine can be installed before supplying any products",
+      "Direct all students to buy products from a distant shop",
+      "Require students to wait until the end of the school day",
+      "Provide products readily through a designated place or designated person within the school"
+    ],
+    "rationales": [
+      "The communication requires ready access and gives an alternative when vending installation is not presently feasible.",
+      "Students should not have to depend on distant purchase for the entitled school supply.",
+      "Delaying access defeats the purpose of timely menstrual hygiene support.",
+      "A designated accessible place or person is permitted when installation is not immediately feasible."
+    ],
+    "source": "https://nhm.gov.in/New-Update-2025-26/Adolescent-Health/Menstrual-Hygiene-Scheme/Updated-MHS-DO-letter-fron-JS-in-line-with-SC-direction.pdf",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-093",
+    "difficulty": "Difficult",
+    "key": "A",
+    "objective": "Menstrual hygiene school entitlement scope",
+    "stem": "A district officer proposes implementing the April 2026 NHM menstrual hygiene direction only in government schools located in rural areas. Which correction reflects the Supreme Court directions reproduced in the Ministry's communication?",
+    "options": [
+      "Ensure free compliant sanitary napkins in all government-run and privately managed schools in urban and rural areas",
+      "Apply the direction only to government boarding schools",
+      "Exclude privately managed schools because all their students can purchase products",
+      "Limit the direction to schools that already have vending machines"
+    ],
+    "rationales": [
+      "The reproduced directions cover government and private schools in urban and rural areas, with ready access to free products meeting the stated standard.",
+      "The scope is broader than boarding schools.",
+      "Private management does not remove the stated entitlement.",
+      "A designated place or person can be used when vending installation is not immediately feasible."
+    ],
+    "source": "https://nhm.gov.in/New-Update-2025-26/Adolescent-Health/Menstrual-Hygiene-Scheme/Updated-MHS-DO-letter-fron-JS-in-line-with-SC-direction.pdf",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-094",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Reusable menstrual product hygiene",
+    "stem": "An adolescent uses reusable cloth pads. What cleaning advice should the nurse reinforce?",
+    "options": [
+      "Reuse them while damp after a quick rinse",
+      "Wash them with clean water and soap, and dry them completely before reuse",
+      "Store used pads together with clean underwear without washing",
+      "Use a dirty cloth to wipe and immediately reuse them"
+    ],
+    "rationales": [
+      "Damp partially cleaned material is not appropriate for reuse.",
+      "Washing with soap and clean water and allowing complete drying support hygienic reuse. Follow the product instructions.",
+      "Used and clean materials should be handled hygienically to avoid contamination.",
+      "Wiping alone does not adequately clean reusable menstrual material."
+    ],
+    "source": "https://www.unicef.org/supply/menstrual-hygiene-products",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-095",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "Reusable products and practical resources",
+    "stem": "A community programme plans to offer reusable menstrual pads in a settlement where water supply is intermittent and women have limited privacy to wash and dry items. Which assessment should guide the support plan?",
+    "options": [
+      "Assume reusable products need no other resources",
+      "Supply the same product to everyone without considering preferences",
+      "Assess access to clean water, soap, safe private drying space and users' preferences before selecting and supporting the products",
+      "Exclude adolescents who cannot currently wash pads at home"
+    ],
+    "rationales": [
+      "Reusable materials require safe cleaning and complete drying between uses.",
+      "Product choice and practical conditions vary among users.",
+      "Access to washing and private drying facilities is important for successful use, alongside the individual's preference and information about alternatives.",
+      "The programme should address barriers and offer appropriate options rather than exclude people with unmet needs."
+    ],
+    "source": "https://www.unicef.org/supply/menstrual-hygiene-products",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-096",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "Regular product changing",
+    "stem": "A student asks how long a menstrual product can be left unchanged during the day. Which general advice is appropriate?",
+    "options": [
+      "Continue using it as long as no one else notices",
+      "Wait until the end of the school day regardless of flow",
+      "Use one product for all days of menstruation",
+      "Change it regularly according to the product instructions and menstrual flow"
+    ],
+    "rationales": [
+      "Appearance to others is not a reliable guide to hygiene or comfort.",
+      "A fixed school-day delay does not account for product type or bleeding.",
+      "A single product is not intended to manage an entire period without changing.",
+      "Products have different safe-use guidance and absorbency. Regular changing according to product instructions and flow supports comfort and hygiene."
+    ],
+    "source": "https://www.unicef.org/parenting/health/talking-about-periods-at-home",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-097",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "ASHA menstrual counselling platform",
+    "stem": "An ASHA working under the Menstrual Hygiene Scheme wants to create a recurring forum where adolescent girls can discuss menstruation and other sexual and reproductive health concerns. Which arrangement aligns with the programme description?",
+    "options": [
+      "Convene monthly meetings at an Anganwadi centre or another appropriate community platform",
+      "Discuss questions only with adults and exclude adolescents",
+      "Hold one meeting at the start of each school year and avoid further discussion",
+      "Use emergency services as the routine forum for menstrual education"
+    ],
+    "rationales": [
+      "The NHM description provides for monthly adolescent meetings on menstrual hygiene and related concerns using accessible community platforms.",
+      "Adolescents are the intended beneficiaries and their questions should be heard respectfully.",
+      "An ongoing forum provides repeated counselling and support rather than a single annual opportunity.",
+      "Emergency services are not the intended routine community education setting."
+    ],
+    "source": "https://nhm.gov.in/nrhm-components/rmnch-a/adolescent-health-rksk/index1.php?lang=1&level=3&lid=391&sublinkid=1021",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-098",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Menstrual cycle preparation",
+    "stem": "An adolescent asks how she can become better prepared for the next menstrual period, even though her early cycles may be irregular. What advice is useful?",
+    "options": [
+      "Assume every cycle will begin on the exact same date",
+      "Keep a simple record of cycle dates and carry supplies as needed",
+      "Avoid making a note because the cycle must be ignored",
+      "Use the calendar to rule out any need for clinical advice"
+    ],
+    "rationales": [
+      "Early cycles can be irregular, so exact timing cannot be guaranteed.",
+      "A record can help the adolescent understand patterns and prepare for bleeding. It is not a guarantee of an exact start date.",
+      "Recording dates can support practical preparedness and understanding.",
+      "Calendar records do not replace assessment if unusual symptoms or concerns arise."
+    ],
+    "source": "https://nhm.gov.in/images/pdf/communitisation/asha/ASHA_Induction_Module_English.pdf#page=103",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-099",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "Discreet school menstrual support",
+    "stem": "A student unexpectedly begins menstruating during school and has no product available. She is embarrassed to ask for help in front of classmates. Which response by the school nurse is most appropriate?",
+    "options": [
+      "Announce the need to the class to find help",
+      "Advise her to leave school immediately without offering support",
+      "Arrange discreet access to a suitable product through the school and offer reassurance",
+      "Ask her to manage without a product until she returns home"
+    ],
+    "rationales": [
+      "Public announcement may violate privacy and increase distress.",
+      "Leaving school unnecessarily may interfere with education when practical assistance is available.",
+      "Discreet, readily accessible support helps manage menstruation with dignity and enables participation in school.",
+      "Withholding available assistance unnecessarily prolongs discomfort and distress."
+    ],
+    "source": "https://nhm.gov.in/New-Update-2025-26/Adolescent-Health/Menstrual-Hygiene-Scheme/Updated-MHS-DO-letter-fron-JS-in-line-with-SC-direction.pdf",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-100",
+    "difficulty": "Difficult",
+    "key": "D",
+    "objective": "MHS last-mile supply",
+    "stem": "A district reports enough menstrual hygiene products in its central warehouse, but schools and outreach sites repeatedly run out. Which action is most consistent with the April 2026 NHM communication?",
+    "options": [
+      "Measure only the size of the warehouse stock and declare coverage adequate",
+      "Limit distribution to a single site even when travel is a barrier",
+      "Stop using school and frontline worker distribution channels",
+      "Review actual last-mile flows through schools, ASHAs, ANMs and other community platforms and address supply gaps within approved arrangements"
+    ],
+    "rationales": [
+      "Warehouse availability does not show whether products reach the intended users.",
+      "A single remote site can increase access barriers and does not meet local needs.",
+      "The listed channels are useful for equitable last-mile access.",
+      "The communication emphasizes uninterrupted supplies and equitable access through the listed channels, within approved financial and programme arrangements."
+    ],
+    "source": "https://nhm.gov.in/New-Update-2025-26/Adolescent-Health/Menstrual-Hygiene-Scheme/Updated-MHS-DO-letter-fron-JS-in-line-with-SC-direction.pdf",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  }
+]
