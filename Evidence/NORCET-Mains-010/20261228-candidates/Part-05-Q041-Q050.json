@@ -1,0 +1,215 @@
+{
+  "status": "Non-scoring provisional candidate only; clinical/difficulty and latest full active/held/peer review pending.",
+  "base": "59d5562a5bbf87397775a720bcdaf79728cac90d",
+  "claim": 8133671603,
+  "providerResearch": {
+    "NPrep": "https://nprep.in/blogs/norcet-11-mains-mentorship-program",
+    "PW": "https://www.pw.live/nursing/exams/aiims-norcet-11-question-paper-2026",
+    "Adda247": "https://www.adda247.com/exams/nursing/aiims-norcet-11-question-paper-2026/",
+    "Utkarsh": "https://www.youtube.com/watch?v=vnqT_cmE1cw (metadata and broad recall patterns only)",
+    "Vijay": "Provider search attempted; no verified attributable source/timestamp. Not relied on for question evidence."
+  },
+  "screening": "37,167 active/cache rows and recovered keyed held/peer board, Mains009 and Mains010 prior parts. Excluded wet vaccine septum contamination, two antiseizure withdrawal items, early nutrition, vaginal exam bleeding, TB all staff training, infant weigh-repeat, preoperative anemia optimization because same/near objective already present. Replacement M items distinguish TB workflow assessment composition, 4mo red-ring tracking, stool specimen adequacy, Birth Waiting Home active labour admission divert. Source and full board must be reviewed again; no archived protected scope promoted.",
+  "questions": [
+    {
+      "id": "NM10-041",
+      "d": "E",
+      "chapter": "Community-Health-Nursing",
+      "topic": "Vaccine carrier syringe and oral dropper storage",
+      "stem": "An ANM prepares to transport vaccines to an outreach session. An assistant packs sterile syringes and oral vaccine droppers inside the cold vaccine carrier. Which correction is specified in India's immunization health worker guide?",
+      "opts": [
+        "Carry the syringes and droppers separately from the cold carrier.",
+        "Place the syringes against the conditioned ice packs.",
+        "Pack the droppers with the vaccine vials in melted ice water.",
+        "Freeze the droppers before each immunization session."
+      ],
+      "rationales": [
+        "The guide says syringes and oral vaccine droppers should not be transported in the cold carrier because cold temperatures may cause cracking. Keep supplies safely packaged separately.",
+        "Direct contact with ice packs increases cold exposure.",
+        "Meltwater can contaminate supplies and adds no benefit.",
+        "Freezing can damage the equipment and is not part of safe preparation."
+      ],
+      "src": "https://nhm.gov.in/New_Updates_2018/NHM_Components/Immunization/Guildelines_for_immunization/FAQ_on_Immunization_for_Health_Workers-English.pdf#page=37"
+    },
+    {
+      "id": "NM10-042",
+      "d": "M",
+      "chapter": "Infection-Control-and-Microbiology",
+      "topic": "Facility TB risk assessment team local workflow",
+      "stem": "A hospital is formally assessing its tuberculosis transmission risks. The appointed team consists only of central administrators who rarely enter clinical areas. Which additional team members would best improve the assessment according to WHO?",
+      "opts": [
+        "Staff familiar with actual patient flow, crowding and ventilation problems.",
+        "Only staff who have previously tested positive for TB infection.",
+        "External finance staff with no facility workflow experience.",
+        "Only staff who approve the hospital's annual expenditure."
+      ],
+      "rationales": [
+        "WHO advises involving knowledgeable facility staff familiar with practical conditions such as crowding, patient movement, ventilation and respirator fit-testing. These details support assessment and interventions.",
+        "Previous TB infection is not a requirement for relevant operational knowledge.",
+        "Financial expertise alone cannot identify clinical workflow risks.",
+        "Budget approval is not a substitute for observing transmission risks in practice."
+      ],
+      "src": "https://tbksp.who.int/en/node/2588"
+    },
+    {
+      "id": "NM10-043",
+      "d": "D",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "topic": "WHO Hb smoking adjustment with inflammation distinction",
+      "stem": "A low-altitude adult man smokes 15 cigarettes per day; measured hemoglobin is 132 g/L and he also has an inflammatory illness. The anemia cutoff for his age and sex is 130 g/L. Applying the WHO 2024 smoking adjustment of 5 g/L, which interpretation is correct?",
+      "opts": [
+        "Adjusted Hb 127 g/L is below the cutoff; investigate the cause, including inflammation.",
+        "Adjusted Hb 137 g/L is above the cutoff; no anemia assessment is needed.",
+        "Measured Hb stays 132 g/L because inflammation cancels the smoking adjustment.",
+        "Adjusted Hb 127 g/L is normal because infection requires a lower cutoff."
+      ],
+      "rationales": [
+        "Subtract the 5 g/L smoking adjustment from 132 to obtain 127 g/L, below 130. WHO does not recommend adjusting hemoglobin for infection or inflammation itself, but these may contribute to the underlying anemia.",
+        "The correction is subtracted from the observed value, not added.",
+        "Inflammation does not cancel the smoking adjustment.",
+        "Inflammation can cause anemia; WHO does not advise lowering the anemia threshold merely due to infection or inflammation."
+      ],
+      "src": "https://iris.who.int/bitstream/handle/10665/376196/9789240088542-eng.pdf"
+    },
+    {
+      "id": "NM10-044",
+      "d": "M",
+      "chapter": "Neonatal-Nursing",
+      "topic": "SSBSK infant tracking both eyes at four months",
+      "stem": "During a four-month follow-up under India's SSBSK programme, the nurse assesses an infant's visual milestones using a red ring. Which tracking observation is specified in the guidance at this age?",
+      "opts": [
+        "Whether the infant tracks the moving object with both eyes.",
+        "Whether the infant can name the color of the ring.",
+        "Whether the infant recognizes printed shapes on an eye chart.",
+        "Whether the infant distinguishes near and distant letters."
+      ],
+      "rationales": [
+        "The SSBSK tool assesses tracking of a moving red ring with both eyes by four months. Abnormal findings warrant appropriate further developmental or eye assessment.",
+        "Color naming is a later communication task and is not appropriate for this infant.",
+        "Printed-shape recognition is not the age-specific tracking observation.",
+        "Letter-based acuity testing is not appropriate at four months."
+      ],
+      "src": "https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf#page=134"
+    },
+    {
+      "id": "NM10-045",
+      "d": "D",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Blood culture pediatric sample volume limit",
+      "stem": "A 12-kg child requires blood cultures. The laboratory's specified ICMR-based collection protocol limits the total culture sample to approximately 0.7 mL/kg and uses two bottles as appropriate. What total culture sample limit should the nurse verify before coordinating collection?",
+      "opts": [
+        "8.4 mL total",
+        "8.4 mL in each of two bottles",
+        "12 mL total",
+        "17 mL total"
+      ],
+      "rationales": [
+        "The stated protocol gives 12 × 0.7 = 8.4 mL total. The clinical and laboratory team must determine the appropriate bottle allocation; the calculation is not permission for an independently chosen sample volume.",
+        "Using 8.4 mL in each bottle would double the total limit.",
+        "Twelve millilitres corresponds to 1 mL/kg rather than the stated 0.7.",
+        "Seventeen millilitres exceeds the total protocol calculation."
+      ],
+      "src": "https://www.icmr.gov.in/icmrobject/uploads/Guidelines/1795427093_sopbacteriology2026.pdf#page=23"
+    },
+    {
+      "id": "NM10-046",
+      "d": "M",
+      "chapter": "Gastrointestinal-System",
+      "topic": "Stool specimen preferred to rectal swab for comprehensive testing",
+      "stem": "A clinician requests broad microbiological investigation of a patient's diarrheal illness. The patient can provide a stool sample, but the collection assistant proposes a rectal swab instead because it is quicker. Which distinction is noted in the ICMR bacteriology SOP?",
+      "opts": [
+        "Stool is preferred because a rectal swab may not provide sufficient material for all requested tests.",
+        "Rectal swabs always provide the same sample amount as a stool specimen.",
+        "A freely passed stool sample cannot be used for bacterial testing.",
+        "Rectal swabs require no appropriate transport container."
+      ],
+      "rationales": [
+        "ICMR notes that a rectal swab may yield inadequate material for all tests and media required. If available, collect a suitable stool specimen according to the laboratory's request.",
+        "The quantity from a swab is generally limited compared with an appropriately collected stool specimen.",
+        "Correctly collected stool can be suitable for requested microbiological tests.",
+        "Swabs still require correct collection and transport according to the laboratory protocol."
+      ],
+      "src": "https://www.icmr.gov.in/icmrobject/uploads/Guidelines/1795427093_sopbacteriology2026.pdf#page=52"
+    },
+    {
+      "id": "NM10-047",
+      "d": "M",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Birth Waiting Home urgent diversion when complications",
+      "stem": "A pregnant woman from a remote village arrives at a Birth Waiting Home under India's 2026 programme. The maternity assessment confirms that she is already in active labour, and she has no other immediate danger sign. Which admission decision is appropriate?",
+      "opts": [
+        "Arrange direct admission at the linked delivery facility.",
+        "Admit to the waiting home until the second stage of labour.",
+        "Provide residential lodging until the next scheduled antenatal visit.",
+        "Observe in the waiting-home sleeping area until contractions increase."
+      ],
+      "rationales": [
+        "The 2026 guideline specifies direct health-facility admission for women in active labour. A waiting home is short-term pre-delivery accommodation, not a labour ward.",
+        "Waiting until the second stage misses appropriate skilled intrapartum care.",
+        "A scheduled antenatal visit is inappropriate after active labour has begun.",
+        "A residential sleeping area does not replace a clinical labour service."
+      ],
+      "src": "https://nhm.gov.in/pdf/2026/Guidelines-%20MH/BWH-Book.pdf#page=31"
+    },
+    {
+      "id": "NM10-048",
+      "d": "E",
+      "chapter": "Nursing-Management-and-Education",
+      "topic": "IPHS district hospital knowledge hub role",
+      "stem": "A district hospital is reviewing how it can support its role as a knowledge hub under IPHS 2022. Which service is consistent with this aim besides clinical care?",
+      "opts": [
+        "A district training resource centre and nursing or ANM education facilities.",
+        "Only a larger outpatient billing office.",
+        "A separate emergency ward with no educational role.",
+        "A medicine store without staff learning or training resources."
+      ],
+      "rationales": [
+        "IPHS describes district hospitals supporting training and education for health personnel, including nursing, ANM and resource-centre facilities, alongside clinical and public health roles.",
+        "Billing supports operations, not the stated knowledge-hub role.",
+        "Emergency treatment is clinical care; education requires additional learning resources.",
+        "Medicine storage alone does not fulfil workforce training functions."
+      ],
+      "src": "https://nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2022/01-SDH_DH_IPHS_Guidelines-2022.pdf#page=43"
+    },
+    {
+      "id": "NM10-049",
+      "d": "M",
+      "chapter": "Eye-and-ENT-Nursing",
+      "topic": "Eczematous external ear discharge pattern",
+      "stem": "An adult reports itching in the ear canal, scant watery discharge and scaling debris on examination, without marked ear tenderness. Which external ear condition corresponds most closely to the pattern described by the ICMR otorrhoea workflow?",
+      "opts": [
+        "Eczematous otitis externa",
+        "Acute purulent bacterial otitis externa",
+        "Resolving acute otitis media after rupture",
+        "Traumatic cerebrospinal-fluid leak"
+      ],
+      "rationales": [
+        "ICMR describes eczematous otitis externa with scant serous discharge, itching and desquamated debris. Clinical examination is needed to confirm diagnosis.",
+        "Bacterial otitis externa commonly causes prominent tenderness, oedema and serous or purulent discharge.",
+        "Resolving acute otitis media usually follows middle-ear symptoms and a characteristic discharge pattern.",
+        "Suspected CSF leakage is associated with relevant trauma or other concerning features rather than this itchy scaly pattern."
+      ],
+      "src": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Manual_v1.pdf#page=22"
+    },
+    {
+      "id": "NM10-050",
+      "d": "E",
+      "chapter": "Geriatric-Nursing",
+      "topic": "IPHS routine home visits bedbound elderly",
+      "stem": "A health and wellness centre prepares a routine visit plan for an older person who is bedbound. Under the cited IPHS service standard, what frequency is specified for the planned home visits?",
+      "opts": [
+        "Monthly",
+        "Every six months",
+        "Annually",
+        "Only when the person requests an ambulance"
+      ],
+      "rationales": [
+        "IPHS specifies monthly visits to bedbound older people. New symptoms or needs may require extra visits or urgent assessment.",
+        "Half-yearly visits do not meet the stated routine frequency.",
+        "Annual-only visits are too infrequent for the specified service.",
+        "The service aims at ongoing home care, not emergency transport alone."
+      ],
+      "src": "https://nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2022/04-SHC_HWC_UHWC_IPHS_Guidelines-2022.pdf#page=71"
+    }
+  ]
+}
