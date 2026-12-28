@@ -1,0 +1,65 @@
+[
+  {
+    "id": "CH-M06-20261228-024",
+    "status": "replacement proposal; active screen clear, held review pending",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "child dental trauma lift lips to identify occult gingival degloving",
+    "stem": "A young child has struck the mouth during a fall. The teeth appear aligned, but blood is visible near the gum and lip. Which examination step may reveal a significant soft-tissue injury that is otherwise easily missed?",
+    "options": [
+      "Inspect the teeth from the front without moving the lips",
+      "Observe the child drinking water only to assess the mouth",
+      "Assess the tongue and palate but avoid looking beneath the lip",
+      "Lift the lips to inspect the gingiva for degloving"
+    ],
+    "rationales": [
+      "Dental alignment is useful but does not exclude stripping of the gum or mucosal lining from the supporting bone.",
+      "Drinking ability does not reliably rule out soft-tissue injury.",
+      "A complete mouth examination includes the gums and lip attachments, as clinically tolerated.",
+      "RCH dental trauma guidance notes that oral mucosal degloving can be missed unless the lip is lifted away from the gum. Significant injury should be assessed by the dental or surgical team."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/Dental_trauma/"
+  },
+  {
+    "id": "CH-M06-20261228-088",
+    "status": "replacement proposal; active screen clear, held review pending",
+    "difficulty": "Medium",
+    "key": "D",
+    "objective": "pediatric middle ear effusion persisting more than three months audiology and ENT",
+    "stem": "A four-year-old had acute otitis media four months ago. The child is now afebrile, but middle-ear effusion remains and the family reports concerns about hearing. What referral should the nurse facilitate under the RCH guideline?",
+    "options": [
+      "Continue observation for another year because the acute infection has resolved",
+      "Begin a routine broad-spectrum antibiotic course solely for residual fluid",
+      "Arrange a hearing test only if a new episode of fever and ear pain develops",
+      "Arrange hearing assessment and ENT review"
+    ],
+    "rationales": [
+      "Residual fluid often resolves spontaneously, but persistence beyond three months warrants further assessment.",
+      "Effusion without active infection is not by itself an indication for routine antibiotics.",
+      "Hearing impairment can occur without acute infection symptoms and can affect language development.",
+      "Persistent middle-ear effusion beyond three months should lead to hearing assessment and ENT involvement. Findings and the child's communication needs help guide further care."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/Acute_otitis_media/"
+  },
+  {
+    "id": "CH-M06-20261228-092",
+    "status": "replacement proposal; active screen clear, held review pending",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "primary tooth crown discoloration without pulpal infection or abscess not sole indication for extraction",
+    "stem": "A child's primary front tooth has become discolored following an injury. The child has no pain or swelling and dental assessment has excluded pulpal infection or abscess. Which message about the tooth is most appropriate?",
+    "options": [
+      "Extraction is required whenever a primary tooth changes color after an injury",
+      "Treat discoloration with antibiotics despite the absence of clinical infection",
+      "Arrange removal only because the permanent tooth has not erupted yet",
+      "Follow dental observation; discoloration alone does not require extraction"
+    ],
+    "rationales": [
+      "Color change alone is not a reliable indication that the primary tooth requires removal.",
+      "Antibiotics are not routinely indicated for discoloration without evidence of infection.",
+      "Normal development of a permanent tooth is not by itself a reason to extract the discolored primary tooth.",
+      "RCH notes that crown discoloration may resolve with time. In this clinical context extraction is not required solely for color change. Follow dental advice and seek reassessment if pain, swelling or other new symptoms occur."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/Dental_trauma/"
+  }
+]
