@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-label="Competitive exam illustration">
+ <rect x="2" y="2" width="76" height="76" rx="20" fill="#eef0ff"/>
+ <rect x="17" y="17" width="40" height="49" rx="5" fill="#fff" stroke="#3d4fa6" stroke-width="2.6"/>
+ <rect x="29" y="12" width="16" height="10" rx="4" fill="#cdd7ff" stroke="#3d4fa6" stroke-width="2.5"/>
+ <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M24 32l3 3 5-6m-8 13l3 3 5-6m-8 13l3 3 5-6" stroke="#27816f" stroke-width="2.5"/>
+ <path d="M37 32h11m-11 10h11m-11 10h8" stroke="#6c86c8" stroke-width="2.2"/>
+ <path d="m51 61 2-10 19-19 6 6-19 19z" fill="#f6c77a" stroke="#8e5c18" stroke-width="2.1"/>
+ <path d="m69 35 6 6m-24 20 8-4-6-6z" stroke="#8e5c18" stroke-width="2.1"/></g>
+</svg>

@@ -5,7 +5,7 @@
  if(id==='nursing')return;
  const list=id==='all'?E.families:[selected];
  const main=document.getElementById('exam-main'),nav=document.getElementById('exam-navigation'),routeTitle=document.getElementById('exam-route-title');
- const labels={home:'Home',library:'Library',mocks:'Mock series',progress:'My Progress',metrics:'Metrics',saved:'Saved',resume:'Resume'};
+ const labels={home:'Home',library:'Library',mocks:id==='all'?'Test series':'Mock series',progress:'My Progress',metrics:'Metrics',saved:'Saved',resume:'Resume'};
  const checks=['m3 17 2 2 4-4','m3 7 2 2 4-4','M13 6h8','M13 12h8','M13 18h8'];
  const glyphs={home:['M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8','M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z'],library:['M12 7v14','M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z'],mocks:['M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2','M9 2h6a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1z','M9 12h6','M9 16h6'],progress:checks,metrics:['M12 16v5','M16 14v7','M20 10v11','m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15','M4 18v3','M8 14v7'],saved:['m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z'],resume:['M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8','M3 3v5h5','M12 7v5l4 2']};
  const n=(tag,text='',classes='')=>{const el=document.createElement(tag);if(text)el.textContent=text;if(classes)el.className=classes;return el};
@@ -29,7 +29,7 @@
   const wide=matchMedia('(min-width:701px)'),navLink=key=>{const a=link('',E.href(id,key));a.title=labels[key];if(view===key)a.setAttribute('aria-current','page');a.append(icon(key),n('span',labels[key]));return a};
   const drawNav=()=>{
    nav.replaceChildren();
-   const keys=id==='all'?['home','progress','metrics','saved','resume']:['home','library','mocks','progress','metrics'];
+   const keys=id==='all'?['home','mocks','progress','metrics','saved','resume']:['home','library','mocks','progress','metrics'];
    if(id!=='all'&&wide.matches)keys.push('saved','resume');
    for(const key of keys)nav.append(navLink(key));
    if(id!=='all'&&!wide.matches){const menu=n('details','','nav-more'),summary=n('summary');summary.title='More';summary.append(icon('more'),n('span','More'));const links=n('div','','nav-more-links');links.append(navLink('saved'),navLink('resume'));menu.append(summary,links);nav.append(menu)}
@@ -60,6 +60,7 @@
  function familyCards(rows){const grid=n('div','','chapter-grid exam-family-grid exam-chooser-grid');
   for(const row of rows){
    const {f}=row,article=card(f.name,f.subtitle,null,f.id==='nursing'?'library':'mocks'),body=n('div','','exam-family-body'),state=n('span',row.upcoming?'Coming soon':row.loaded?'Available':'Counts unavailable','study-tag exam-family-state');
+   const illustration=window.SarkariPeTestCatalog?.familyIcon(document,f.id),symbol=article.querySelector('.chapter-icon');if(illustration&&symbol){symbol.classList.add('ts-chooser-illustration');symbol.replaceChildren(illustration);}
    state.dataset.examStatus=row.upcoming?'upcoming':row.loaded?'available':'unavailable';
    const facts=n('div','','exam-family-facts');facts.append(state);
    if(!row.upcoming&&row.loaded){const countLine=n('strong',number(row.questions)+' questions','exam-family-count');countLine.dataset.family=f.id;facts.append(countLine,n('span',number(row.chapters)+' chapters · '+number(row.mocks)+' full mocks','muted exam-family-detail'))}
@@ -257,9 +258,13 @@
   main.replaceChildren(surface);surface.append(home?homeHeading():heading(labels[view],'Your '+(selected?selected.name:'cross-exam')+' study activity.'));
   const loading=n('p','Loading study resources…','muted');loading.setAttribute('role','status');surface.append(loading);
   const rows=await Promise.all(list.map(inventory));loading.remove();
+  if(view==='mocks'&&window.SarkariPeTestCatalog?.render(surface,rows))return;
   if(id==='ssc'&&window.SarkariPeSSC?.render(surface,rows[0],view,{E,n,link,card,stats,empty,manifestList,number,labels,resultPeriods}))return;
   if(home){
-   if(id==='all')surface.append(familyCards(rows));
+   if(id==='all'){
+    surface.append(familyCards(rows));
+    const catalogEntry=n('div','','ts-home-entry');catalogEntry.append(link('Browse test series ›',E.href('all','mocks'),'studio-action personal-preview-link'));surface.append(catalogEntry);
+   }
    else{const grid=n('div','','chapter-grid exam-family-grid');for(const key of ['library','mocks','progress','metrics'])grid.append(card(labels[key],rows[0].upcoming?'Coming soon':'Study workspace',E.href(id,key),key));surface.append(panel('Your workspace',grid))}
    surface.append(panel('Daily study',studyActivity(rows)),panel('My performance',studyPerformance(rows)),panel('Recent study',historyList(rows,'resume',3)),panel('Saved questions',historyList(rows,'saved',3)));
   }else if(view==='progress')surface.append(panel('Cross-exam activity',studyPerformance(rows)),panel('Progress by exam',progress(rows)));

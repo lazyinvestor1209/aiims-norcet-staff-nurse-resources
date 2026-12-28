@@ -99,3 +99,6 @@ import subprocess
 subprocess.run(['node',str(site/'build-metrics.cjs')],check=True)
 # Structured question presentation indexes use the same exact active parser identities.
 subprocess.run(['node',str(site/'build-question-index.cjs')],check=True)
+
+# Publish native indexable chapter landing pages from this exact inventory.
+subprocess.run(['python3',str(site/'build-chapter-landings.py')],check=True)

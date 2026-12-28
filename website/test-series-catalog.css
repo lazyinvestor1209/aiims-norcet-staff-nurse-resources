@@ -1,0 +1,34 @@
+/* Exam discovery cards are scoped to the catalog. No existing controls are restyled. */
+.ts-catalog{max-width:1200px;margin-inline:auto;min-width:0}
+.ts-heading{margin:4px 0 16px}.ts-heading h1{margin:3px 0 6px;font-size:clamp(24px,3vw,34px);line-height:1.15;color:var(--ink)}.ts-heading p{max-width:70ch;margin:4px 0}
+.ts-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;margin-bottom:8px}.ts-controls label{display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:650;color:var(--ink);margin:0}
+.ts-search-label{flex:1 1 220px}.ts-controls input,.ts-controls select{width:100%;min-height:40px;margin:0;padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:var(--paper);color:var(--ink);font:inherit}.ts-status-label{flex:0 0 155px}
+.ts-filters{display:flex;gap:5px;flex-wrap:wrap}.ts-filter{min-height:40px;padding:6px 10px;border:1px solid var(--line);border-radius:9px;background:var(--paper);color:var(--ink);font:inherit;font-size:12px;font-weight:650;cursor:pointer}
+.ts-filter[aria-pressed=true]{background:var(--ds-action,var(--accent));color:var(--ds-on-action,#fff);border-color:var(--ds-action-border,var(--accent))}
+.ts-controls :is(input,select,button):focus-visible,.ts-actions a:focus-visible{outline:2px solid var(--ds-focus,var(--accent));outline-offset:3px}
+.ts-result{margin:8px 0 10px;font-size:12px}
+.ts-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,275px),1fr));gap:12px;align-items:stretch}
+.ts-card{display:flex;flex-direction:column;gap:8px;min-width:0;padding:14px;border:1px solid var(--line);background:var(--paper);border-radius:14px;color:var(--ink);box-shadow:0 2px 7px rgba(15,23,42,.07);transition:transform 160ms ease-out,border-color 160ms ease-out,background-color 160ms ease-out}
+.ts-card-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:5px}
+.ts-family,.ts-state,.ts-stage{font-size:11px;line-height:1.3;font-weight:650;border-radius:7px;padding:4px 7px;display:inline-flex;align-self:flex-start;color:var(--muted);background:var(--bg);border:1px solid var(--line)}
+.ts-card[data-status=available] .ts-state{background:var(--accent-bg);border-color:var(--ds-action-border,var(--accent));color:var(--link)}
+.ts-card h2{font-size:18px;line-height:1.25;color:var(--ink);margin:0;overflow-wrap:anywhere}.ts-stage{background:transparent}
+.ts-description,.ts-marking{font-size:12px;line-height:1.4;margin:0}
+.ts-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.ts-fact{display:flex;flex-direction:column;gap:2px;padding:8px;border:1px solid var(--line);border-radius:9px;background:var(--bg);min-width:0}.ts-fact strong{font-variant-numeric:tabular-nums;font-size:16px;color:var(--ink)}.ts-fact span{font-size:11px;color:var(--muted)}
+.ts-actions{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:auto;padding-top:6px;font-size:12px}
+.ts-open{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:6px 12px;border-radius:8px;background:var(--ds-action,var(--accent));color:var(--ds-on-action,#fff);font-weight:700;text-decoration:none}
+.ts-source{display:inline-flex;align-items:center;min-height:36px;color:var(--link);text-decoration:underline}
+.ts-home-entry{margin:8px 0 14px}
+@media(hover:hover) and (pointer:fine){.ts-card[data-status=available]:hover{transform:translateY(-2px);border-color:var(--ds-action-border,var(--accent));background:var(--surface-elevated,var(--paper))}.ts-open:hover{background:var(--ds-action-hover,var(--accent))}}
+@media(max-width:700px){.ts-controls{gap:8px}.ts-search-label{flex-basis:100%}.ts-status-label{flex:1 1 130px}.ts-filter,.ts-controls input,.ts-controls select,.ts-open,.ts-source{min-height:44px}.ts-card{padding:12px}.ts-grid{gap:10px}}
+@media(prefers-reduced-motion:reduce){.ts-card{transition:none}}
+
+/* Small local illustrations, decorative because the adjacent text names each family. */
+.ts-family-identity{display:flex;gap:6px;align-items:center;min-width:0}.ts-family-image{display:block;width:44px;height:44px;flex:0 0 44px;border-radius:10px;object-fit:contain}
+.exam-workspace-page .exam-chooser-grid .exam-family-card{box-shadow:0 2px 7px rgba(15,23,42,.07)}
+.exam-workspace-page .exam-chooser-grid .ts-chooser-illustration{padding:0;background:transparent;flex-shrink:0;display:grid;place-items:center}
+.exam-workspace-page .exam-chooser-grid .ts-chooser-illustration .ts-family-image{max-width:100%;max-height:100%;width:44px;height:44px}
+@media(hover:hover) and (pointer:fine){.exam-workspace-page .exam-chooser-grid .exam-family-card:hover,.ts-card[data-status=available]:hover{box-shadow:0 6px 14px rgba(15,23,42,.09)}}
+@media(hover:none),(pointer:coarse){.ts-card:has(.ts-open:active),.exam-workspace-page .exam-chooser-grid .exam-family-card:has(.exam-family-action:active){background:var(--ds-action-subtle,var(--accent-bg));border-color:var(--ds-action-border,var(--accent));transform:none}}
+@media(max-width:360px){.ts-family-image{width:38px;height:38px;flex-basis:38px}}
+@media(prefers-reduced-motion:reduce){.ts-card,.exam-workspace-page .exam-chooser-grid .exam-family-card{transition:none;transform:none}}
