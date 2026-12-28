@@ -1343,6 +1343,20 @@ def verify_exam_switcher(browser):
             expect(page.locator("#metrics .study-streak-annual")).to_be_visible()
             assert page.locator("#metrics .streak-year-day").count() in (365,366)
             assert page.locator("#metrics .streak-year-day[data-status=done]").count()==1
+            # Three distinct actual study days: Nursing-only (two days ago),
+            # SSC-only (yesterday), overlapping Nursing answers + SSC today.
+            union=page.evaluate("""()=>{const today=localDay(),nursing=offsetDay(today,-2),ssc=offsetDay(today,-1);
+             localStorage.setItem('nursing-study-streak-day-v1:'+nursing,'1');
+             localStorage.setItem('sarkaripe-exam:ssc:study-day-v1:'+ssc,'1');
+             const keys=['nursing-study-streak-day-v1:'+nursing,'nursing-study-streak-day-v1:'+today,'sarkaripe-exam:ssc:study-day-v1:'+ssc,'sarkaripe-exam:ssc:study-day-v1:'+today];
+             return {today,nursing,ssc,keys,values:keys.map(k=>localStorage.getItem(k))}}""")
+            page.reload(wait_until="domcontentloaded")
+            expect(page.locator("#metrics .study-streak-annual .streak-stat strong").first).to_have_text("2 days")
+            expect(page.locator("#metrics .study-streak-annual .streak-stat strong").nth(1)).to_have_text("2 days")
+            if union["nursing"][:4]==union["today"][:4]:
+                expect(page.locator("#metrics .streak-year-day[data-day='"+union["nursing"]+"']")).to_have_attribute("data-status","empty")
+            if union["ssc"][:4]==union["today"][:4]:
+                expect(page.locator("#metrics .streak-year-day[data-day='"+union["ssc"]+"']")).to_have_attribute("data-status","done")
             expect(page.locator(".exam-family-count[data-family=nursing]")).to_have_count(0)
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Library",exact=True).click()
             expect(page.get_by_text("No published topics yet. SSC study resources are coming soon.")).to_be_visible()
@@ -1364,6 +1378,10 @@ def verify_exam_switcher(browser):
             assert page.evaluate("localStorage.getItem('sarkaripe-exam-v1')")=="ssc","legacy resource must not overwrite explicit preference"
             page.get_by_role("combobox",name="Switch exam").select_option("all")
             expect(page.locator("html")).to_have_attribute("data-exam","all")
+            expect(page.locator("#home .study-streak .streak-stat strong").first).to_have_text("3 days")
+            expect(page.locator("#home .study-streak .streak-stat strong").nth(1)).to_have_text("3 days")
+            expect(page.locator("#home .streak-day[data-status=done]")).to_have_count(3)
+            expect(page.locator("#home .exam-daily-total strong")).to_have_text("2")
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="My Progress").click()
             expect(page.get_by_role("heading",name="Progress by exam")).to_be_visible(timeout=30000)
             expect(page.get_by_role("link",name="Open Nursing progress ›")).to_be_visible()
@@ -1372,6 +1390,21 @@ def verify_exam_switcher(browser):
             assert page.locator("#metrics .streak-year-day").count() in (365,366)
             expect(page.locator("#metrics-personal")).to_be_visible()
             expect(page.get_by_text("Monthly history",exact=True)).to_be_visible()
+            expect(page.locator("#metrics .study-streak-annual .streak-stat strong").first).to_have_text("3 days")
+            expect(page.locator("#metrics .study-streak-annual .streak-stat strong").nth(1)).to_have_text("3 days")
+            expected_current_year=sum(d[:4]==union["today"][:4] for d in (union["today"],union["nursing"],union["ssc"]))
+            expect(page.locator("#metrics .streak-year-day[data-status=done]")).to_have_count(expected_current_year)
+            for day in (union["today"],union["nursing"],union["ssc"]):
+                if day[:4]==union["today"][:4]:
+                    expect(page.locator("#metrics .streak-year-day[data-day='"+day+"']")).to_have_attribute("data-status","done")
+            expect(page.locator("#metrics-personal .history-year-summary .history-month-detail")).to_contain_text("3 active days")
+            expect(page.locator("#metrics-personal .history-year-solved")).to_have_text("2 MCQs solved")
+            page.get_by_text("Monthly history",exact=True).click()
+            for month in set(d[:7] for d in (union["today"],union["nursing"],union["ssc"])):
+                distinct=sum(d[:7]==month for d in (union["today"],union["nursing"],union["ssc"]))
+                expect(page.locator("#study-month-history .history-month[data-month='"+month+"'] .history-month-detail")).to_contain_text(str(distinct)+(" active day" if distinct==1 else " active days"))
+            assert page.evaluate("ks=>ks.map(k=>localStorage.getItem(k))",union["keys"])==union["values"],"All activity must be read-only"
+            assert page.evaluate("localStorage.getItem('nursing-routine-v1')")==fixture["routine"]
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"),"All Metrics overflow"
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Saved",exact=True).click()
             expect(page.get_by_text("Existing saved question fixture",exact=True)).to_be_visible()

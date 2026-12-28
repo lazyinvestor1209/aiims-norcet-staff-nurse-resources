@@ -163,6 +163,62 @@
   if(!row){box.append(empty('Your results will appear here after study resources are published.'));return box}
   box.append(n('p','Nursing study activity on this device.','muted exam-scope-note'),resultPeriods(performanceStudyStats(loadRoutine())));return box
  }
+ // All-family activity is a read-only union of real civil-day records. No answer
+ // or check-in is synthesized, and neither family's storage keys are modified.
+ function allActivityStore(rows){
+  const S=window.NursingStreak,hasNursing=rows.some(r=>r.f.adapter==='legacy-nursing'),hasSSC=rows.some(r=>r.f.id==='ssc'),sscPrefix=window.SarkariPeSSC?.STREAK_PREFIX;
+  let storage=null;try{storage=window.localStorage}catch{}
+  let keys=[];
+  function refresh(){
+   const set=new Set();
+   if(S&&storage)try{for(let i=0;i<storage.length;i++){
+    const key=storage.key(i);if(typeof key!=='string')continue;
+    if(hasNursing&&(key.startsWith(S.DAY_PREFIX)||key.startsWith(S.ANSWER_PREFIX)))set.add(key);
+    if(hasSSC&&sscPrefix&&key.startsWith(sscPrefix))set.add(S.DAY_PREFIX+key.slice(sscPrefix.length));
+   }}catch{}
+   keys=[...set];
+  }
+  refresh();
+  return Object.freeze({refresh,get length(){return keys.length},key(i){return keys[i]??null},getItem(key){
+   if(!S||!storage||typeof key!=='string')return null;
+   try{
+    if(key.startsWith(S.ANSWER_PREFIX))return hasNursing?storage.getItem(key):null;
+    if(!key.startsWith(S.DAY_PREFIX))return null;
+    const day=key.slice(S.DAY_PREFIX.length);if(S.dayOrdinal(day)===null)return null;
+    return ((hasNursing&&storage.getItem(key)==='1')||(hasSSC&&sscPrefix&&storage.getItem(sscPrefix+day)==='1'))?'1':null;
+   }catch{return null}
+  }});
+ }
+ function additionalStudyDayKey(key){const prefix=window.SarkariPeSSC?.STREAK_PREFIX;return typeof key==='string'&&Boolean(prefix&&key.startsWith(prefix))}
+ function allStudyDates(rows,routine,today){
+  const S=window.NursingStreak;if(!S)return [];
+  const store=allActivityStore(rows),merged=S.mergeRecordedAnswers(routine,store),upper=S.dayOrdinal(today);
+  const dates=new Set(S.readRecordedDays(store));
+  for(const day of Object.keys(merged.days||{}))if(S.answerCount(merged,day,true)>0)dates.add(day);
+  return [...dates].filter(day=>S.dayOrdinal(day)!==null&&S.dayOrdinal(day)<=upper).sort();
+ }
+ function allHistoryStats(rows){
+  const routine=loadRoutine(),data=calendarStudyStats(routine,currentStudyMarks());if(!window.NursingStreak)return data;const days=allStudyDates(rows,routine,data.today);
+  const blank=()=>({answered:0,extra:0,total:0,activeDays:0,correct:0,incorrect:0,unanswered:0,unknown:0,graded:0,accuracy:null});
+  // Keep all Nursing answer/outcome/marked-done totals. Only the active-day
+  // metric uses the same union as the streak; manual SSC days add zero answers.
+  for(const month of Object.values(data.months))month.activeDays=0;
+  data.daily.activeDays=0;data.weekly.activeDays=0;data.monthly.activeDays=0;
+  for(const day of days){const month=day.slice(0,7);(data.months[month]||=(blank())).activeDays++;
+   if(day===data.today)data.daily.activeDays++;if(day>=data.monday)data.weekly.activeDays++;if(month===data.today.slice(0,7))data.monthly.activeDays++}
+  return data
+ }
+ function renderAllStreak(rows,{annual=false}={}){
+  const S=window.NursingStreak;if(!S)return null;
+  const store=allActivityStore(rows),section=S.renderStudyStreak({getRoutine:loadRoutine,store,readOnly:true,annual});if(!section)return null;
+  const original=section.refreshStudyStreak,refresh=()=>{if(section.isConnected){store.refresh();original()}};
+  section.refreshStudyStreak=()=>{store.refresh();original()};
+  liveProgressRefresh(refresh,section);
+  window.addEventListener('focus',refresh);
+  window.addEventListener('storage',event=>{const key=event.key;if(key===null||key===routineKey||additionalStudyDayKey(key)||typeof key==='string'&&(key.startsWith(S.DAY_PREFIX)||key.startsWith(S.ANSWER_PREFIX)))refresh()});
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
+  return section
+ }
  function studyActivity(rows){
   const active=nursingActivityRow(rows),box=n('div','','exam-personal-activity');
   if(!active){box.append(empty('Study resources are coming soon. Your daily study activity will appear here.'));return box}
@@ -173,8 +229,8 @@
   const meter=n('progress');meter.max=goal;meter.value=Math.min(daily.total,goal);meter.setAttribute('aria-label','Daily 50-question study goal');
   const progressLabel=n('div','','daily-progress-label');progressLabel.append(n('strong','Daily goal · '+goal+' MCQs'),n('span',daily.total>=goal?'Goal reached':number(goal-daily.total)+' remaining'));dailyBox.append(progressLabel,meter);
   if(daily.extra)dailyBox.append(n('small','+'+number(daily.extra)+' marked done (not answers)','muted'));
-  dailyBox.append(n('p',number(allTime)+' answers recorded across all study days','muted'),n('small','Nursing study activity on this device.','muted'));box.append(dailyBox);
-  if(typeof NursingStreak!=='undefined'){const streak=NursingStreak.renderStudyStreak({getRoutine:loadRoutine,readOnly:true});if(streak)box.append(streak)}
+  dailyBox.append(n('p',number(allTime)+' answers recorded across all study days','muted'),n('small','Answer totals are from Nursing; the streak includes Nursing and SSC study days.','muted'));box.append(dailyBox);
+  const streak=renderAllStreak(rows);if(streak)box.append(streak)
   return box
  }
  function metricsActivity(surface,rows){
@@ -184,9 +240,10 @@
   window.$=window.$||((key)=>document.getElementById(key));window.node=window.node||((tag,text,cls)=>n(tag,text,cls));
   const history=n('section','','history-panel');history.id='metrics-personal';history.setAttribute('aria-label','Personal study activity');
   const panelNode=panel('Personal study activity',history);panelNode.id='history-panel-toggle';
-  const note=n('p','Nursing study activity on this device.','exam-scope-note muted');
+  const note=n('p','Study days include Nursing and SSC. Answer totals currently come from Nursing.','exam-scope-note muted');
   surface.append(note,panelNode);
-  mountMetricsStreak();mountStudyHistory()
+  const streak=renderAllStreak(rows,{annual:true});if(streak){streak.classList.add('metrics-streak');panelNode.before(streak)}
+  mountStudyHistory({getStats:()=>allHistoryStats(rows),additionalStorageKey:additionalStudyDayKey,studyDayNote:'Active days count distinct Nursing and SSC study dates. Manual check-ins do not add answered questions.'})
  }
  function homeHeading(){
   const hero=n('div','','hero exam-family-hero'),copy=n('div','','hero-copy');
