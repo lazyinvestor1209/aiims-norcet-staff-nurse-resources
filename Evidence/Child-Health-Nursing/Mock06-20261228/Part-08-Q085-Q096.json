@@ -1,0 +1,247 @@
+{
+  "status": "Candidate-only non-scoring evidence. Q092 held due archive objective equivalence. All other items need active/clinical review.",
+  "claim": 8134250113,
+  "questions": [
+    {
+      "id": "CH-M06-20261228-085",
+      "difficulty": "Easy",
+      "objective": "pediatric animal bite special location surgical assessment",
+      "key": "A",
+      "stem": "A child has an animal bite involving the hand, with broken skin but no immediate circulatory compromise. Following initial wound assessment and first aid, which additional care arrangement is recommended by the RCH guideline?",
+      "options": [
+        "Arrange assessment by the relevant surgical team because the hand is a special location",
+        "Manage the injury solely as a superficial abrasion because circulation is normal",
+        "Arrange only a routine visit after complete wound healing",
+        "Close the wound without assessing possible deeper injury"
+      ],
+      "rationales": [
+        "RCH identifies bites to the face, hand, foot or genitalia as special locations requiring surgical-team assessment. Tendon, joint, nerve and other deeper injury may need evaluation.",
+        "Normal circulation is reassuring but does not establish that no deeper structures are involved or that infection risk is low.",
+        "Delayed assessment may miss injuries that benefit from early intervention.",
+        "Wound closure decisions require assessment and appropriate cleansing or exploration, especially at a special location."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Animal_and_human_bites/"
+    },
+    {
+      "id": "CH-M06-20261228-086",
+      "difficulty": "Medium",
+      "objective": "pediatric bite fasting from arrival anticipate sedation or surgery",
+      "key": "B",
+      "stem": "A child presents with a deep bite wound that the surgical team may need to explore under sedation or anesthesia. After addressing immediate life threats, what interim preparation is advised by the RCH pediatric bite pathway?",
+      "options": [
+        "Offer a full meal immediately so the child has energy for possible anesthesia",
+        "Follow the fasting plan from arrival while arranging timely assessment, analgesia and any necessary urgent treatment",
+        "Delay all emergency treatment until the child's elective fasting period has elapsed",
+        "Permit unrestricted oral intake because wound exploration never requires sedation"
+      ],
+      "rationales": [
+        "Eating immediately may affect the timing and safe planning of sedation or anesthesia. The team should guide intake based on clinical needs.",
+        "The RCH pathway recommends fasting from arrival in children with bite wounds because sedation or surgical treatment may be necessary. Do not delay emergency resuscitation or other urgent care for fasting.",
+        "Fasting requirements must not delay lifesaving treatment. Emergency procedural planning considers urgency and intended technique.",
+        "Exploration and repair sometimes require anesthesia or sedation. Oral intake should follow the responsible team's plan."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Animal_and_human_bites/"
+    },
+    {
+      "id": "CH-M06-20261228-087",
+      "difficulty": "Difficult",
+      "objective": "selected low-risk early face bite primary closure under specialist",
+      "key": "C",
+      "stem": "An otherwise healthy child presents four hours after a facial dog bite. The surgical team confirms the wound can be adequately explored and irrigated and has low local infection risk. Cosmetic outcome is important. Which general closure principle applies under RCH guidance?",
+      "options": [
+        "Close every bite primarily once the skin edges can be brought together",
+        "Leave every facial bite open even if the specialist judges primary closure appropriate",
+        "Primary closure may be considered for this selected early, well-cleaned, low-risk facial wound",
+        "Choose closure only from the child's preference, without infection-risk assessment"
+      ],
+      "rationales": [
+        "Most bite wounds should remain open because of their contamination and infection risk. Primary closure is not appropriate for every wound.",
+        "The guideline allows selected low-risk early facial or neck wounds to be considered for closure where cosmetic outcome matters.",
+        "RCH permits primary closure in selected low-infection-risk injuries that are less than 12 hours old and can be appropriately explored and irrigated, particularly on the face or neck. The clinician determines closure suitability and prophylaxis.",
+        "Preferences are important but must be weighed with wound depth, contamination, timing, anatomy and infection risk."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Animal_and_human_bites/"
+    },
+    {
+      "id": "CH-M06-20261228-088",
+      "difficulty": "Medium",
+      "objective": "clinically uninfected bite primary closure prophylactic antibiotics risk",
+      "key": "D",
+      "stem": "A child has a bite wound that has no current clinical signs of infection. After thorough washout and surgical assessment, primary closure is planned. What additional medication-related decision is identified by the RCH guideline?",
+      "options": [
+        "Avoid discussing antibiotics because the wound is not infected at present",
+        "Prescribe long-term antibiotics regardless of the closure plan",
+        "Wait until infection is established before assessing any preventive treatment",
+        "Review the indication for prescribed antibiotic prophylaxis because primary closure is a high-risk feature"
+      ],
+      "rationales": [
+        "Prophylaxis is considered to prevent infection when risk features exist, even if there is no current infection.",
+        "Antibiotic choice and duration require clinical assessment and local policy rather than a blanket long-term course.",
+        "Some higher-risk wounds benefit from prophylaxis before infection develops.",
+        "RCH lists primary closure among high-risk features warranting antibiotic prophylaxis for clinically uninfected bite wounds. The treating team selects the appropriate regimen and considers individual risks."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Animal_and_human_bites/"
+    },
+    {
+      "id": "CH-M06-20261228-089",
+      "difficulty": "Easy",
+      "objective": "drowning asymptomatic alert no routine investigations",
+      "key": "A",
+      "stem": "A child was evaluated in the emergency department after a brief submersion event. The child is alert, asymptomatic and has no abnormal clinical findings. The team has arranged appropriate observation. What investigation approach is supported by the RCH guideline?",
+      "options": [
+        "Routine investigations are not required solely because submersion occurred in an alert, asymptomatic child",
+        "Arrange serial chest X-rays in every child even if clinical observations remain normal",
+        "Perform brain imaging regardless of symptoms or trauma history",
+        "Use a blood test to replace clinical observation"
+      ],
+      "rationales": [
+        "RCH states that asymptomatic, alert children do not require routine investigations. Appropriate observation and reassessment remain essential, and any new symptoms change the plan.",
+        "Chest imaging is guided by the clinical presentation rather than performed serially in every asymptomatic child.",
+        "Brain imaging is considered when indicated by trauma or neurological features, not routinely for every submersion event.",
+        "Laboratory testing cannot replace ongoing clinical observation and assessment for deterioration."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Drowning/"
+    },
+    {
+      "id": "CH-M06-20261228-090",
+      "difficulty": "Difficult",
+      "objective": "drowning altered mental status disproportionate without hypoxia alternative causes",
+      "key": "B",
+      "stem": "A child is being treated after drowning. Oxygenation is now adequate and there is no evidence of significant hypoxia, yet the child remains unusually confused. Which additional assessment principle is important?",
+      "options": [
+        "Attribute the confusion entirely to drowning without considering other causes",
+        "Evaluate additional causes such as hypoglycemia, hypothermia, head injury or a pre-existing medical condition",
+        "Defer neurological assessment because the most recent oxygen saturation is normal",
+        "Use chest X-ray appearances as the sole measure of the cause of confusion"
+      ],
+      "rationales": [
+        "Drowning can cause neurological impairment, but the degree of confusion may be explained by another illness or associated injury when significant hypoxia is absent.",
+        "RCH recommends searching for causes other than drowning when altered mental status occurs without significant hypoxia. Prompt neurological and metabolic assessment supports treatment of reversible problems.",
+        "A normal current oxygen saturation does not make confusion unimportant. Assess ongoing neurological function and the full clinical condition.",
+        "Chest radiographs assess selected respiratory problems but cannot determine all neurological or metabolic causes of confusion."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Drowning/"
+    },
+    {
+      "id": "CH-M06-20261228-091",
+      "difficulty": "Medium",
+      "objective": "drowning chest x-ray findings not reliable clinical outcome predictor",
+      "key": "C",
+      "stem": "A child under observation after drowning has a reassuring chest X-ray. The caregiver asks whether this result alone proves the child will be safe without ongoing assessment. Which explanation reflects RCH guidance?",
+      "options": [
+        "A normal initial chest X-ray guarantees that no respiratory problem can develop",
+        "Any abnormal X-ray necessarily predicts severe respiratory deterioration",
+        "Chest X-ray findings do not reliably predict clinical outcome, so respiratory status and observation guide care",
+        "Chest X-ray findings determine whether all other monitoring can stop"
+      ],
+      "rationales": [
+        "A reassuring X-ray does not replace the clinical observation needed to identify respiratory symptoms.",
+        "Abnormal imaging does not by itself establish the eventual clinical outcome. The child's condition and response are important.",
+        "The RCH guideline notes that chest X-ray findings do not correlate with clinical outcomes after drowning. Monitor respiratory effort, oxygenation and other clinical findings according to the assessed risk.",
+        "The decision to continue or stop monitoring depends on the child's clinical assessment, not imaging alone."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Drowning/"
+    },
+    {
+      "id": "CH-M06-20261228-092",
+      "difficulty": "Easy",
+      "objective": "drowning spontaneous breathing lateral recovery position aspiration prevention",
+      "key": "D",
+      "stem": "A rescued child is breathing spontaneously, has been assessed for immediate life threats, and has no suspected cervical spine injury. The child begins to vomit. Which position helps protect the airway while appropriate monitoring and care continue?",
+      "options": [
+        "Flat on the back without turning despite vomiting",
+        "Prone with the face pressed against bedding",
+        "Sitting unsupported despite reduced alertness",
+        "Lateral recovery position, maintaining airway patency"
+      ],
+      "rationales": [
+        "Vomiting while flat on the back may increase the risk of gastric contents entering the airway.",
+        "An obstructed face position can interfere with breathing and observation.",
+        "A child with reduced alertness may be unable to maintain safe posture or airway protection.",
+        "RCH recommends placing spontaneously breathing children in the lateral recovery position initially, because vomiting and aspiration are important concerns after drowning. Continue monitoring and reassess airway and breathing."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Drowning/",
+      "hold": "Archived equivalent/general recovery position objective in ECC01, conservatively exclude."
+    },
+    {
+      "id": "CH-M06-20261228-093",
+      "difficulty": "Medium",
+      "objective": "essential oil chemical pneumonitis fever alone no prophylactic antibiotic",
+      "key": "A",
+      "stem": "A child with suspected accidental essential oil aspiration is receiving emergency assessment and supportive respiratory care. Fever develops, but the team has not found objective evidence of bacterial infection. Which treatment principle does RCH specify?",
+      "options": [
+        "Fever can occur with chemical pneumonitis, so antibiotics are not routinely given unless bacterial infection is established or clinically indicated",
+        "Fever alone confirms bacterial pneumonia requiring automatic antibiotics",
+        "All chemical aspiration cases require antibiotics to prevent later infection",
+        "Stop ongoing respiratory observation once fever is recognized"
+      ],
+      "rationales": [
+        "Chemical irritation of the lungs can itself produce fever. RCH advises against routine prophylactic antibiotics in essential-oil aspiration pneumonitis without evidence of bacterial infection.",
+        "Fever can occur from inflammation caused by aspiration and does not by itself establish bacterial infection.",
+        "Routine prophylaxis is not recommended for this chemical injury. The team reassesses for bacterial infection if clinical findings change.",
+        "Fever does not remove the possibility of evolving respiratory compromise. Ongoing assessment remains important."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Essential_Oil_Poisoning/"
+    },
+    {
+      "id": "CH-M06-20261228-094",
+      "difficulty": "Medium",
+      "objective": "essential oil ocular exposure longer irrigation persistent symptoms",
+      "key": "B",
+      "stem": "A child accidentally gets an essential oil preparation into one eye and develops irritation. Initial irrigation has begun under the clinical team's direction. What additional consideration is identified by the RCH poisoning guideline?",
+      "options": [
+        "End irrigation after the first brief rinse regardless of ongoing irritation",
+        "Oily substances may require longer irrigation, and persistent eye symptoms warrant ophthalmic review",
+        "Use another oil to dilute the preparation before stopping irrigation",
+        "Assess the eye only once a systemic poisoning blood test has been completed"
+      ],
+      "rationales": [
+        "Oily substances may remain in contact with the eye despite a brief rinse, so ongoing symptoms need reassessment.",
+        "RCH recommends usual eye irrigation with recognition that oily substances may require a longer duration. Persistent symptoms should be reviewed by ophthalmology.",
+        "Adding another oil is not an appropriate eye decontamination method and could worsen irritation.",
+        "Prompt eye care should not wait for unrelated systemic testing."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Essential_Oil_Poisoning/"
+    },
+    {
+      "id": "CH-M06-20261228-095",
+      "difficulty": "Easy",
+      "objective": "pediatric hydrocarbon inhalation injury may develop up to6h",
+      "key": "C",
+      "stem": "A child is being observed after accidental hydrocarbon exposure. The child looks comfortable on the first respiratory examination. Why should the nurse follow the clinically indicated observation period rather than relying on the first assessment alone?",
+      "options": [
+        "Respiratory problems are possible only at the moment of exposure",
+        "The absence of immediate cough rules out aspiration injury",
+        "Inhalation-related lung injury may evolve over the following six hours",
+        "Any later breathing difficulty must be unrelated to the exposure"
+      ],
+      "rationales": [
+        "Respiratory effects after aspiration can become apparent later, so the first assessment may not capture the full course.",
+        "Some respiratory injury may develop over time even when initial symptoms are minimal.",
+        "RCH notes that inhalation injury may manifest up to six hours after hydrocarbon exposure. Clinical monitoring and the toxicology plan guide safe disposition.",
+        "New respiratory symptoms within an observation period can be related to aspiration and require prompt assessment."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Hydrocarbon_poisoning/"
+    },
+    {
+      "id": "CH-M06-20261228-096",
+      "difficulty": "Easy",
+      "objective": "poison exposure inconsistent with developmental ability safeguarding",
+      "key": "D",
+      "stem": "A very young non-mobile infant is brought for suspected accidental exposure to medication. The history suggests the infant independently accessed and swallowed medicine from a closed cupboard, which does not fit their developmental abilities. What additional nursing concern should be considered?",
+      "options": [
+        "Accept the explanation without further assessment because all household exposures are accidental",
+        "Assume that one caregiver intentionally caused the illness on the basis of the history alone",
+        "Delay the medical assessment until the exact circumstances are established",
+        "Continue urgent poisoning care and involve the appropriate clinical safeguarding team because the history is inconsistent with developmental ability"
+      ],
+      "rationales": [
+        "An explanation inconsistent with the child's developmental ability needs careful further assessment, not automatic acceptance.",
+        "An inconsistent history raises concern but is not proof of deliberate harm. Objective multidisciplinary assessment is necessary.",
+        "Urgent medical treatment takes priority and should not be delayed while circumstances are investigated.",
+        "RCH advises considering non-accidental poisoning when the exposure history is inconsistent with the child's developmental age. Treat the medical condition promptly and follow appropriate local safeguarding procedures."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Poisoning_Initial_Management/"
+    }
+  ]
+}
