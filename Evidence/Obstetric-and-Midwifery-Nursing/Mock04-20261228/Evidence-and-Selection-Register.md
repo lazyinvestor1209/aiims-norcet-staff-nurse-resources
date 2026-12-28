@@ -82,3 +82,11 @@ Cumulative 80/120 provisional, 32 Easy, 32 Medium, 16 Difficult; 320 option expl
 Mandatory coaching NPrep, Nursing Wallah, Utkarsh, Adda247, Vijay prenatal diagnostic/screening discovery. NPrep NORCET11 marketing evidence on membrane testing unrelated; Aarogyam NORCET10 diagnostic procedures metadata, no content copied or exam/timestamp assertion. No learner competitor references.
 
 Cumulative 90/120 candidate-only, 36 Easy, 36 Medium,18 Difficult,360 option rationales. Claim8135210830; no scored source or PR.
+
+## Part 10 provisional Q091–100
+
+4 Easy,4 Medium,2 Difficult. NHS 2026 sore nipple, breastfeeding expressing guidance; NHS hospital pump use and reverse pressure softening patient leaflets; ABM Protocol36 clinical facts for specialist phlegmon/galactocele, original questions and paraphrased clinical rationale not copied protocol content. Easy air dry before dressing, nonconstricting support bra, avoid drying soap, release pump suction before removal. Medium fit check painful flange, arbitrarily shortened feeds do not correct nipple pain and may lower supply, reverse pressure softening purpose, persistent pain despite corrected latch requires further assessment. Difficult interval clinical/imaging follow-up breast phlegmon and infected galactocele drainage with antimicrobial treatment. Active fresh artifact18012576533 d7d17ebc canonical 37,287 keyed nearest/targeted terms, held10,217 and 1,440 historical Mains keyed search. Initial breast pads advice near existing OBG antenatal colostrum pad/change damp, excluded; hand expression behind nipple exact existing neonatal 01D excluded. Pump suction release replacement no direct named active/held objective. Prior mastitis initial diagnosis, continued breastfeeding, culture after failed antibiotics and recurrent same-site imaging differ from selected specific phlegmon surveillance and infected galactocele. Final aggregate, peer, source and difficulty reviews pending.
+
+Mandatory coaching discovery NPrep, Nursing Wallah, Utkarsh, Adda247, Vijay on breastfeeding/mastitis. NPrep reported NORCET2 organism and NORCET11 match terms metadata not used as selected items; no copied content, no playback/timestamp claims or competitor learner references.
+
+Cumulative 100/120 candidate-only, 40 Easy,40 Medium,20 Difficult,400 option rationale lines. Claim8135210830; no scored source or PR.
