@@ -7,9 +7,9 @@ from paired_topics import PAIRS
 def main():
     bank=load_bank(ROOT);ledger=fresh_state()
     used=set()
-    for i in range(min(3,len(PAIRS))):
+    for i in range(len(PAIRS)):
         day=dt.date(2026,12,29)+dt.timedelta(days=i)
-        for hour in (6,13,18):
+        for hour in ((6,13,18) if i<10 else (6,)):
             q,slides,cap,meta,evidence=prepare_slot(bank,ledger,hour,day,ROOT)
             assert not q and len(slides)==6 and all(im.size==(1080,1350) for im in slides)
             assert meta["concept_id"] not in used
@@ -23,5 +23,15 @@ def main():
                 assert question not in eligible_facts(ROOT,ledger,bank)
                 remember_questions(ledger,[question],bank)
                 ledger["slots"]["reel-"+day.isoformat()+"-07"]={"status":"published","questions":[question.id],"stems":[question.stem_hash]}
+    assert len(ledger["used_ids"])==len(PAIRS) and len(used)==len(PAIRS)+20
+    from concept_reel_preview import REEL_LESSONS,teaching_frame
+    import reel_preview as design
+    seen=set(used)
+    for lesson in REEL_LESSONS:
+        assert lesson["id"] not in seen and lesson["source"].startswith("https://")
+        seen.add(lesson["id"])
+        for page in range(5):
+            assert teaching_frame(design.background(),lesson,page,phase=0.5).size==(1080,1920)
+    assert len(REEL_LESSONS)==14
     print(f"Verified {len(used)} educational carousels and {len(ledger['used_ids'])} distinct morning pairs; no publication.")
 if __name__=="__main__":main()

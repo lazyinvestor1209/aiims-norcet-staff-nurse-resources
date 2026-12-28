@@ -7,6 +7,8 @@ from PIL import ImageDraw
 import approved_template as theme
 from concept_lessons import LESSONS, render_lesson, lesson_caption, _fitted
 from question_bank import normalized_stem
+from education_visual_reserve import VISUAL_ADDITIONS, draw_extra
+from supplemental_lessons import MORNING_LESSONS
 
 # Separate the evening revision reserve from the morning paired concept pool.
 # Each example is an independent practical cue for its corresponding reviewed card.
@@ -106,7 +108,8 @@ def _revision_caption(lesson):
     return (f"🩺 Evening nursing revision | {lesson['topic']}\n\n"
             "Five key concepts with practical nursing examples and short memory cues. "
             "Save the full lesson and use it to revise before your next practice test.\n\n"
-            f"Educational source: {lesson['source_name']}\n{lesson['source']}\n\n"
+            f"Educational source: {lesson['source_name']}\n{lesson['source']}\n"
+            + (lesson.get("extra_source","")+"\n" if lesson.get("extra_source") else "") + "\n"
             "Free nursing practice: https://sarkaripe.pages.dev/ (link in bio)\n"
             "Telegram: https://t.me/sarkaripenursing\n"
             "#NORCET #StaffNurse #NursingRevision #SarkariPeNursing")
@@ -138,6 +141,8 @@ VISUAL_LESSONS=(
   ("Marrow occupies spaces","marrow","Spaces within spongy bone can contain red bone marrow. They are not empty holes in living bone.","Marrow occupies internal spaces."),
   ("Compare tissue patterns","all","Compact and spongy bone differ in how closely their structures are packed. The network helps support loads while reducing weight.","Recognize structure, not colour."))},
 )
+
+VISUAL_LESSONS += VISUAL_ADDITIONS
 
 def _visual_diagram(d,kind,focus):
     """Original geometric schematic at a consistent scale. Colours are explanatory, not diagnostic."""
@@ -179,7 +184,7 @@ def _visual_diagram(d,kind,focus):
             y=513+i*80
             d.rounded_rectangle((646,y,696,y+42),radius=7,fill=col,outline=theme.BRAND,width=4 if focus==name else 1)
             theme.tx(d,(719,y+21),label,29,theme.NAVY,focus in (name,"all"),"lm")
-    else: raise ValueError("Unreviewed diagram.")
+    else: draw_extra(d,kind,focus)
     theme.tx(d,(540,748),"Original schematic • not to scale",20,theme.MUTED,False,"mm")
 
 def _visual(lesson):
@@ -199,10 +204,11 @@ def _visual(lesson):
     return slides
 
 def _visual_caption(lesson):
+    links="\n".join([lesson["source"]]+([lesson["extra_source"]] if lesson.get("extra_source") else []))
     return (f"🩺 Nursing visual concept | {lesson['topic']}\n\n"
             "Five illustrated teaching cards with simple labels and memory cues. "
             "Original educational schematics, not exam images or diagnostic illustrations.\n\n"
-            f"Educational source: {lesson['source_name']}\n{lesson['source']}\n\n"
+            f"Educational source: {lesson['source_name']}\n{links}\n\n"
             "Free nursing practice: https://sarkaripe.pages.dev/ (link in bio)\n"
             "Telegram: https://t.me/sarkaripenursing\n"
             "#NORCET #StaffNurse #NursingConcepts #SarkariPeNursing")
@@ -254,7 +260,7 @@ def prepare_education(bank,ledger,h,day,promo,near_duplicate,historical_stems,ro
     used=_used_concepts(ledger)
     if h==6:
         pairs,facts=_pair_facts(root)
-        eligible=[(lesson,facts[qid]) for lesson in LESSONS if lesson["id"] not in used
+        eligible=[(lesson,facts[qid]) for lesson in (*LESSONS,*MORNING_LESSONS) if lesson["id"] not in used
                   and lesson["id"] not in REVISION_EXAMPLES
                   for qid in pairs.get(lesson["id"],())
                   if _eligible_pair(facts[qid],ledger,bank,near_duplicate,historical_stems)]
@@ -282,7 +288,7 @@ def prepare_education(bank,ledger,h,day,promo,near_duplicate,historical_stems,ro
     else:
         raise ValueError("Unknown education carousel hour.")
     metadata.update({"topic":lesson["topic"],"questions":[],"stems":[],
-                     "evidence":[{"source":lesson["source_name"],"links":[lesson["source"]]}]})
+                     "evidence":[{"source":lesson["source_name"],"links":[lesson["source"]]+([lesson["extra_source"]] if lesson.get("extra_source") else [])}]})
     if len(slides)!=5 or promo.size!=(1080,1350): raise RuntimeError("Invalid six-slide education carousel.")
     slides.append(promo)
     return [],slides,cap,metadata,lesson

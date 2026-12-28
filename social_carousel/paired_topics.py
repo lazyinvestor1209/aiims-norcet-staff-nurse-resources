@@ -14,6 +14,14 @@ PAIRS = {
     "concept-hand-hygiene-v1": ("fact:ipc-visible", "fact:ipc-clean-site", "fact:ipc-gloved"),
 }
 
+from supplemental_lessons import MORNING_PAIRS
+PAIRS.update(MORNING_PAIRS)
+
+def future_pair_ids(ledger):
+    """Protect all reviewed alternatives for concepts not yet reserved."""
+    used={entry.get('concept_id') for entry in ledger.get('slots',{}).values()}
+    return {qid for concept,ids in PAIRS.items() if concept not in used for qid in ids}
+
 def reserved_pair_ids(ledger):
     """Hold paired items until explicitly consumed; never recycle on failure."""
     return {e["paired_question_id"] for e in ledger.get("slots",{}).values()

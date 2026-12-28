@@ -166,3 +166,7 @@ content-only change. Report any failed gate and never bypass safeguards.
 
 
 All future lesson and question explanations use short beginner-friendly plain (layman) English sentences; explain unavoidable medical jargon, never use Hinglish, and retain clinical accuracy and source evidence. This applies equally to Reel text/captions and carousel cards/captions.
+
+## Expanded reviewed reserve
+
+The additive reserve adds seven morning lessons with 18 previously reviewed canonical fact alternatives, seven distinct original visual teaching lessons, and seven distinct 22:00 concept lessons. The 14 morning and 14 evening-animation slots, 10 visual and 10 revision slots are finite. Ordinary evening MCQ selection protects all unused future morning-pair alternatives; same-day 07 consumes only the exact reserved pair after verified 06. Replenish before fewer than three unused reviewed packs remain; no generic fallback or recycling.

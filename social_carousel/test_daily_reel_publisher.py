@@ -102,6 +102,7 @@ class FactGuardTests(unittest.TestCase):
         cid=next(iter(PAIRS));qid=PAIRS[cid][0]
         q=next(x for x in bank if x.id==qid)
         state=fresh_state();key=DAY.isoformat()+"-06"
+        self.assertNotIn(q,p.eligible_facts(p.ROOT,state,bank))
         with self.assertRaises(RuntimeError):p.paired_parent(state,DAY,bank)
         state["slots"][key]={"status":"published","permalink_verified":True,"permalink":"https://www.instagram.com/p/morning/",
                            "content_mode":"concept","concept_id":cid,"paired_question_id":q.id,

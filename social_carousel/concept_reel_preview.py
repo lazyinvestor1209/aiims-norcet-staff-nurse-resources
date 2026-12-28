@@ -62,6 +62,9 @@ REEL_LESSONS += tuple(l for l in LESSONS if l["id"] in {
 tx,tw,wrap,rr,text_block=design.tx,design.tw,design.wrap,design.rr,design.text_block
 NAVY,BLUE,DEEP,WHITE,MINT,GREEN,BORDER=design.NAVY,design.BLUE,design.DEEP,design.WHITE,design.MINT,design.GREEN,design.BORDER
 
+from supplemental_lessons import EVENING_LESSONS
+REEL_LESSONS=(*REEL_LESSONS,*EVENING_LESSONS)
+
 def select_concept_reel(root,ledger,day):
     # Concepts also reserved by other formats must not be reused. Keep the
     # morning pair pool separate so an evening lesson cannot consume it.

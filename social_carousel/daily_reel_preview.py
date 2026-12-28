@@ -70,6 +70,9 @@ def candidates(root,ledger,base=None,allow_reserved_id=None):
     history=historical_stems(ledger,bank)
     history.update(normalized_stem(row["stem"]) for row in VERIFIED_ROWS)
     ids=set(ledger.get("used_ids",[])); hashes=set(ledger.get("used_stems",[]))
+    if allow_reserved_id is None:
+        from paired_topics import future_pair_ids
+        ids.update(future_pair_ids(ledger))
     # Allow only the specifically requested same-day reservation; all published
     # IDs remain in used_ids and can never be made eligible by the override.
     for entry in ledger.get("slots",{}).values():
