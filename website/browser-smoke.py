@@ -2317,7 +2317,14 @@ try:
         heights=page.locator("#recent .recent-entry").evaluate_all("els=>els.map(e=>e.getBoundingClientRect().height)")
         assert max(heights)-min(heights)<=2
         no_overflow(page)
-        # Actual Mermaid source, breadcrumb and source image fallback.
+        # Actual Mermaid source, breadcrumb and source image fallback. Mermaid
+        # must render from the deployed, integrity-verified same-origin runtime
+        # even when the former CDN is entirely unavailable.
+        blocked_mermaid_cdn = []
+        def block_mermaid_cdn(route):
+            blocked_mermaid_cdn.append(route.request.url)
+            route.abort()
+        page.route("https://cdn.jsdelivr.net/npm/mermaid@**", block_mermaid_cdn)
         flow = "Chapters/Nursing-Foundations/Concepts/01A-Nursing-Process-and-Care-Planning.md"
         page.goto(base + "?" + urlencode({"doc": flow}))
         ready(page)
@@ -2335,6 +2342,12 @@ try:
         chart.scroll_into_view_if_needed()
         expect(chart).to_have_attribute("data-diagram-state", "ready", timeout=90000)
         assert chart.locator(".flowchart-view img").evaluate("(i) => i.complete && i.naturalWidth > 0")
+        runtime_resources = page.evaluate("""() => performance.getEntriesByType('resource')
+            .map(e=>e.name).filter(url=>url.includes('/vendor/mermaid-12.3.0/'))""")
+        assert any(url.endswith('/mermaid.esm.min.mjs') for url in runtime_resources), "Missing local Mermaid entry"
+        assert any('/chunks/mermaid.esm.min/' in url for url in runtime_resources), "Missing local Mermaid lazy chunks"
+        assert all(url.startswith(base) for url in runtime_resources), "Mermaid runtime must be same-origin"
+        assert not blocked_mermaid_cdn, f"Unexpected Mermaid CDN requests: {blocked_mermaid_cdn}"
         no_overflow(page)
         # Validate all source Mermaid blocks and all staged image files, not just the sample.
         charts = json.loads((Path(tempfile.gettempdir())/"nursing-mermaid-audit.json").read_text(encoding="utf-8"))
