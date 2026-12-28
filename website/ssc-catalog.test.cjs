@@ -114,3 +114,24 @@ const legacyStore=store(),oldAttempt=S.makeAttempt(m,id,start);for(const k of ['
 legacyStore.setItem(S.storageKey,JSON.stringify([oldAttempt]));const legacyRead=S.load(legacyStore)[0];assert.equal(legacyRead.id,oldAttempt.id);assert.equal(S.finish(legacyRead).score,2);S.save(legacyStore,legacyRead);assert.equal(S.load(legacyStore)[0].result.score,2);assert.equal(S.load(legacyStore)[0].revision,1);assert.equal(S.activitySummary(legacyStore,m,day0).daily.solved,0);
 const dayMarker=store(),markerAttempt=S.makeAttempt(m,id,start);S.choose(markerAttempt,0,0,start+10);assert.equal(S.recordMockActivity(dayMarker,markerAttempt,0,start+10),true);assert.equal(dayMarker.getItem('sarkaripe-exam:ssc:study-day-v1:2026-12-28'),null);S.save(dayMarker,markerAttempt);assert.equal(dayMarker.getItem('sarkaripe-exam:ssc:study-day-v1:2026-12-28'),'1');
 console.log('SSC stale tab rejection, immutable inputs, malformed history retention, legacy result derivation and committed activity marker passed');
+
+// Read-only history status: partial invalid rows are retained and whole malformed history blocks new saves.
+assert.deepEqual(S.historyStatus(store()),{valid:0,unreadable:0,parseError:false,blockedNewSaves:false});
+assert.deepEqual(S.historyStatus(malformedStore),{valid:1,unreadable:2,parseError:false,blockedNewSaves:false});
+assert.deepEqual(S.historyStatus(corruptStore),{valid:0,unreadable:null,parseError:true,blockedNewSaves:true});
+assert.deepEqual(S.historyStatus(legacyStore),{valid:1,unreadable:0,parseError:false,blockedNewSaves:false});
+assert.deepEqual(S.historyStatus(resultStore),{valid:0,unreadable:1,parseError:false,blockedNewSaves:false});
+const notArray=store();notArray.setItem(S.storageKey,'{"attempts":[]}');assert.deepEqual(S.historyStatus(notArray),{valid:0,unreadable:null,parseError:true,blockedNewSaves:true});
+const inaccessible={getItem:()=>{throw Error('read denied')},setItem:()=>{throw Error('must not write')}};assert.deepEqual(S.historyStatus(inaccessible),{valid:0,unreadable:null,parseError:true,blockedNewSaves:true});assert.deepEqual(S.load(inaccessible),[]);
+const rawBefore=malformedStore.getItem(S.storageKey);S.historyStatus(malformedStore);assert.equal(malformedStore.getItem(S.storageKey),rawBefore);assert.equal(corruptStore.getItem(S.storageKey),'corrupted json');
+console.log('SSC read-only history status distinguishes retained unavailable rows and malformed storage');
+
+// New attempt snapshots avoid duplicate explanation arrays but keep every combined explanation and provenance.
+const compact=S.makeAttempt(m,id,start);assert.equal(compact.questionOrder.length,100);
+for(const q of compact.questionOrder){const original=m.questions.find(x=>x.id===q.id);assert.equal(q.rationale,original.rationale);assert.deepEqual(q.source,original.source);assert.deepEqual(q.options,original.options);assert.equal(q.optionRationales,undefined);}
+const archivedStore=store(),archived=S.makeAttempt(m,id,start);
+for(const q of archived.questionOrder){const original=m.questions.find(x=>x.id===q.id);q.optionRationales=[...original.optionRationales];}
+archivedStore.setItem(S.storageKey,JSON.stringify([archived]));const archivedRead=S.load(archivedStore)[0];
+assert.equal(archivedRead.questionOrder[0].optionRationales.length,4);S.choose(archivedRead,0,0,start+20);S.finish(archivedRead,start+30);S.save(archivedStore,archivedRead);
+assert.deepEqual(S.load(archivedStore)[0].questionOrder,archived.questionOrder);
+console.log('SSC compact new snapshots retain exact combined rationales and source; historical option arrays untouched');

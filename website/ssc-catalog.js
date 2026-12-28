@@ -71,7 +71,7 @@ function attemptProfile(a){
 }
 function makeAttempt(data,mockId,now=Date.now(),mode='strict'){validate(data);const m=byId(data.mocks,mockId);need(m,'Unknown mock');const p=byId(profiles,m.profileId);
  need(Number.isFinite(now)&&['strict','flexible'].includes(mode),'Invalid attempt mode or time');
- const snapshot=m.questionIds.map(id=>{const q=byId(data.questions,id);return {id:q.id,text:q.text,options:[...q.options],answer:q.answer,rationale:q.rationale,optionRationales:[...q.optionRationales],chapterId:q.chapterId,topicId:q.topicId,difficulty:q.difficulty}});
+ const snapshot=m.questionIds.map(id=>{const q=byId(data.questions,id);return {id:q.id,text:q.text,options:[...q.options],answer:q.answer,rationale:q.rationale,source:copy(q.source),chapterId:q.chapterId,topicId:q.topicId,difficulty:q.difficulty}});
  // The timestamp is preserved for legacy recognition; a suffix prevents same-millisecond starts colliding.
  const suffix=typeof g.crypto?.randomUUID==='function'?g.crypto.randomUUID():Math.random().toString(36).slice(2);
  return {schema:1,family:'ssc',id:m.id+'-'+m.version+'-'+now+'-'+suffix,profileId:p.id,mockId:m.id,mockTitle:m.title,title:m.title,mockVersion:m.version,mode,profileSnapshot:copy(p),startedAt:now,revision:0,updatedAt:now,elapsedMs:0,activeSince:now,activeBaseMs:0,pausedAt:null,lastIndex:0,questionOrder:snapshot,answers:{},marked:[],answerDays:{},lastAnswerDay:{},completedAt:null,result:null};
@@ -130,6 +130,7 @@ function validAttempt(a){
   for(const q of a.questionOrder){
    if(!q||!qid(q.id)||ids.has(q.id)||!nonempty(q.text)||!Array.isArray(q.options)||q.options.length!==4||!q.options.every(nonempty)||new Set(q.options.map(norm)).size!==4||!answerValue(q.answer)||!nonempty(q.rationale))return false;
    if(q.chapterId!==undefined&&!safeId(q.chapterId)||q.topicId!==undefined&&!safeId(q.topicId))return false;
+   if(q.source!==undefined&&(!object(q.source)||!['original','official-reference','reported-adaptation'].includes(q.source.kind)||!nonempty(q.source.reference)))return false;
    if(q.optionRationales!==undefined&&(!Array.isArray(q.optionRationales)||q.optionRationales.length!==4||!q.optionRationales.every(nonempty)))return false;
    ids.add(q.id);
   }
@@ -149,6 +150,8 @@ function validAttempt(a){
 }
 function rawAttempts(storage){const raw=storage.getItem(storageKey);if(raw===null||raw==='')return [];const x=JSON.parse(raw);need(Array.isArray(x),'Saved mock history is unavailable. Existing data was kept.');return x;}
 function load(storage){try{return rawAttempts(storage).filter(validAttempt)}catch{return []}}
+// Read-only status distinguishes an empty history from retained but unreadable records.
+function historyStatus(storage){try{const rows=rawAttempts(storage),valid=rows.filter(validAttempt).length;return {valid,unreadable:rows.length-valid,parseError:false,blockedNewSaves:false}}catch{return {valid:0,unreadable:null,parseError:true,blockedNewSaves:true}}}
 function save(storage,a){
  need(validAttempt(a),'Invalid or unavailable SSC attempt');
  let previous;try{previous=rawAttempts(storage)}catch{throw Error('Saved mock history is unavailable. Existing data was kept.')}
@@ -214,6 +217,6 @@ function activitySummary(storage,data,date=new Date()){
  }
  const rows=[...byDay.values()],days={};for(const r of rows)(days[r.day]??=[]).push(r.id);return {...summary(rows,date),days};
 }
-const api=Object.freeze({practiceKey,practiceRecords,recordPractice,practiceSummary,practiceQuestions,catalogCounts,activitySummary,recordMockActivity,profiles,validate,sectionAt,makeAttempt,attemptWindow,canUse,choose,mark,pause,resume,finish,load,save,storageKey});
+const api=Object.freeze({practiceKey,practiceRecords,recordPractice,practiceSummary,practiceQuestions,catalogCounts,activitySummary,recordMockActivity,profiles,validate,sectionAt,makeAttempt,attemptWindow,canUse,choose,mark,pause,resume,finish,load,historyStatus,save,storageKey});
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else g.SarkariPeSSCData=api;
 })(typeof window==='undefined'?globalThis:window);
