@@ -1,0 +1,18 @@
+/* SSC-only extensions; the shared Nursing hero, controls and theme tokens are reused. */
+html[data-exam=ssc] .exam-workspace-page .ssc-workspace .ssc-exam-tracks{display:grid;gap:5px;margin:8px 0 0;min-width:0}
+html[data-exam=ssc] .exam-workspace-page .ssc-workspace .ssc-track-caption{font-size:11px;font-weight:650;color:var(--muted);margin:0}
+html[data-exam=ssc] .exam-workspace-page #home .ssc-hero .ssc-track-caption{color:var(--studio-subhero)}
+html[data-exam=ssc] .exam-workspace-page .ssc-workspace .ssc-track-pills{display:flex;flex-wrap:wrap;gap:5px;min-width:0}
+html[data-exam=ssc] .exam-workspace-page .ssc-workspace .ssc-track-pill{display:inline-flex;align-items:center;padding:3px 8px;border:1px solid var(--line);border-radius:7px;background:var(--accent-bg);color:var(--ink);font-size:11px;font-weight:650;line-height:1.35}
+html[data-exam=ssc] .exam-workspace-page #home .ssc-hero .ssc-track-pill{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.23);color:var(--studio-onhero)}
+html[data-exam=ssc] .exam-workspace-page #home .ssc-hero-description{font-size:13px;color:var(--studio-subhero);margin:6px 0}
+html[data-exam=ssc] .exam-workspace-page .ssc-workspace .ssc-panel{margin-bottom:12px}
+html[data-exam=ssc] .exam-workspace-page .ssc-workspace .ssc-empty-history{display:grid;gap:8px}
+html[data-exam=ssc] .exam-workspace-page .ssc-workspace .ssc-progress-overview{display:grid;gap:8px}
+html[data-exam=ssc] .exam-workspace-page .ssc-progress-overview progress{width:100%;height:8px;accent-color:var(--accent)}
+html[data-exam=ssc] .exam-workspace-page .ssc-workspace .ssc-practice-status{margin:4px 0;font-size:12px}
+@media(max-width:700px){
+ html[data-exam=ssc] .exam-workspace-page .ssc-workspace .ssc-track-pill{font-size:11px;padding:3px 6px}
+ html[data-exam=ssc] .exam-workspace-page #home .ssc-hero-description{margin:4px 0;font-size:12px}
+ html[data-exam=ssc] .exam-workspace-page .ssc-workspace .ssc-exam-tracks{margin-top:5px}
+}

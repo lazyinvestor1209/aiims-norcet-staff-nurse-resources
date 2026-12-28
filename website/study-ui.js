@@ -28,13 +28,13 @@ function getMetrics(){if(!metricsPromise)metricsPromise=fetch('./study-metrics.j
 function displayTitle(s){return String(s||'').replace(/[*_\x60]/g,'').trim()}
 function studyLink(label,p){const a=node('a',label);a.href=route(p);return a}
 function metricCard(label,value){const c=node('div',undefined,'metric-tile');c.append(node('span',label),node('strong',Number(value||0).toLocaleString('en-IN')));return c}
-function mountStudyHistory(){
+function mountStudyHistory({getStats=()=>calendarStudyStats(loadRoutine(),currentStudyMarks()),additionalStorageKey=()=>false,studyDayNote=''}={}){
  const host=$('metrics-personal');if(!host)return;
  const title=node('div',undefined,'history-heading'),copy=node('div');copy.append(node('h2','Questions solved'));
  const yearLabel=node('label','History range'),year=node('select');year.id='study-history-year';yearLabel.htmlFor=year.id;yearLabel.append(year);title.append(copy);
  const periods=node('div',undefined,'history-periods'),annual=node('section',undefined,'history-year-summary'),history=node('div',undefined,'history-months');history.id='study-month-history';history.setAttribute('aria-label','Monthly study history');const legend=node('p','Solved = distinct answered questions per bank per day; total seen = solved + recorded unanswered in submitted tests. Correct and incorrect percentages use graded answers only. Unanswered percentage uses total seen. Accuracy = correct / graded answers. Marked done is separate self-reported study, never a score. Older answers without recorded results are shown as unknown.','muted history-note');
  const limits=node('p','Only saved browser history is shown. Older daily records removed by previous versions cannot be recovered. The default history covers this month and the previous 11 months. Select a calendar year to view older records. Future months in a selected year are shown as a dash.','muted history-note');
- const monthDetails=node('details',undefined,'history-disclosure');monthDetails.append(node('summary','Monthly history'),yearLabel,history);const info=node('details',undefined,'history-disclosure');info.append(node('summary','About activity counts'),legend,limits);annual.setAttribute('aria-label','Last 12 months study totals');host.replaceChildren(title,periods,annual,monthDetails,info);
+ const monthDetails=node('details',undefined,'history-disclosure');monthDetails.append(node('summary','Monthly history'),yearLabel,history);const info=node('details',undefined,'history-disclosure');info.append(node('summary','About activity counts'),legend,limits);if(studyDayNote)info.append(node('p',studyDayNote,'muted history-note'));annual.setAttribute('aria-label','Last 12 months study totals');host.replaceChildren(title,periods,annual,monthDetails,info);
  let selected='rolling';
  const fmt=n=>Number(n||0).toLocaleString('en-IN');
  function outcomeGrid(v,future=false,showSolved=false){
@@ -44,7 +44,7 @@ function mountStudyHistory(){
   return grid;
  }
  function render(){
-  const data=calendarStudyStats(loadRoutine(),currentStudyMarks()),now=data.today.slice(0,4);
+  const data=getStats(),now=data.today.slice(0,4);
   const years=[...new Set([String(Number(now)+1),now,String(Number(now)-1),String(Number(now)-2),String(Number(now)-3),...Object.keys(data.months).map(m=>m.slice(0,4))])].sort().reverse();
   const choices=['rolling',...years];if(!choices.includes(selected))selected='rolling';
   if([...year.options].map(o=>o.value).join()!==choices.join()){year.replaceChildren();for(const y of choices){const o=node('option',y==='rolling'?'Last 12 months':y);o.value=y;year.append(o)}}
@@ -72,7 +72,7 @@ function mountStudyHistory(){
  }
  year.onchange=()=>{selected=year.value;render()};
  liveProgressRefresh(render,host);
- window.addEventListener('storage',e=>{if(e.key===routineKey||e.key===completionKey||e.key===null||(typeof NursingStreak!=='undefined'&&e.key?.startsWith(NursingStreak.ANSWER_PREFIX)))render()});
+ window.addEventListener('storage',e=>{if(e.key===routineKey||e.key===completionKey||e.key===null||additionalStorageKey(e.key)||(typeof NursingStreak!=='undefined'&&e.key?.startsWith(NursingStreak.ANSWER_PREFIX)))render()});
  window.addEventListener('focus',render);
 }
 // Separate chapter breakdown: individual chapters deduplicate IDs; global totals remain distinct.

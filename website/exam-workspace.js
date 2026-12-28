@@ -7,7 +7,7 @@
  const main=document.getElementById('exam-main'),nav=document.getElementById('exam-navigation'),routeTitle=document.getElementById('exam-route-title');
  const labels={home:'Home',library:'Library',mocks:'Mock series',progress:'My Progress',metrics:'Metrics',saved:'Saved',resume:'Resume'};
  const checks=['m3 17 2 2 4-4','m3 7 2 2 4-4','M13 6h8','M13 12h8','M13 18h8'];
- const glyphs={home:['M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8','M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z'],library:['M12 7v14','M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z'],mocks:checks,progress:checks,metrics:['M12 16v5','M16 14v7','M20 10v11','m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15','M4 18v3','M8 14v7'],saved:['m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z'],resume:['M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8','M3 3v5h5','M12 7v5l4 2']};
+ const glyphs={home:['M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8','M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z'],library:['M12 7v14','M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z'],mocks:['M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2','M9 2h6a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1z','M9 12h6','M9 16h6'],progress:checks,metrics:['M12 16v5','M16 14v7','M20 10v11','m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15','M4 18v3','M8 14v7'],saved:['m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z'],resume:['M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8','M3 3v5h5','M12 7v5l4 2']};
  const n=(tag,text='',classes='')=>{const el=document.createElement(tag);if(text)el.textContent=text;if(classes)el.className=classes;return el};
  const number=x=>Number.isSafeInteger(x)&&x>=0?x.toLocaleString('en-IN'):'Unavailable';
  const count=x=>Number.isSafeInteger(x)&&x>=0?x:null;
@@ -19,7 +19,7 @@
  function heading(title,detail){const h=n('div','','section-heading personal-heading'),copy=n('div');copy.append(n('p',selected?selected.name.toUpperCase():'SARKARIPE EXAMS','kicker'),n('h1',title));if(detail)copy.append(n('p',detail));h.append(copy);return h}
  function card(title,detail,url=null,kind='library'){const article=n('article','','chapter-card exam-family-card'),body=n(url?'a':'div','','chapter');if(url)body.href=url;const symbol=n('span','','chapter-icon');symbol.append(icon(kind));const copy=n('div');copy.append(n('strong',title),n('small',detail));body.append(symbol,copy);if(url)body.append(n('span','›','chapter-arrow'));article.append(body);return article}
  function stats(items){const box=n('div','','stats exam-overview-stats');for(const [title,value,sub] of items){const item=n('div','','stat');item.append(n('span',title),n('strong',value));if(sub)item.append(n('small',sub));box.append(item)}return box}
- function panel(title,body){const box=n('details','','workspace study-panel exam-shared-panel'),head=n('summary');box.open=true;head.append(n('h2',title));const wrap=n('div','','study-panel-body');wrap.append(body);box.append(head,wrap);return box}
+ function panel(title,body){const box=n('details','','study-panel exam-shared-panel'),head=n('summary');box.open=true;head.append(n('h2',title));const wrap=n('div','','study-panel-body');wrap.append(body);box.append(head,wrap);return box}
  function empty(message){return n('p',message,'empty-state')}
  function frame(){
   document.getElementById('exam-brand-context').textContent=selected?selected.name.toUpperCase():'EXAMS';
@@ -57,13 +57,16 @@
   }catch{return {f,loaded:false,questions:null,chapters:null,mocks:null}}
  }
  function total(rows,field){const values=rows.map(r=>count(r[field]));return values.some(v=>v===null)?null:values.reduce((a,b)=>a+b,0)}
- function familyCards(rows){const grid=n('div','','chapter-grid exam-family-grid');
+ function familyCards(rows){const grid=n('div','','chapter-grid exam-family-grid exam-chooser-grid');
   for(const row of rows){
-   const {f}=row,article=card(f.name,f.subtitle,E.href(f.id)),body=n('div','','chapter-links');
-   body.append(label(row.upcoming?'Coming soon':row.loaded?'Available':'Counts unavailable'));
-   if(!row.upcoming&&row.loaded){const facts=n('span',number(row.questions)+' total questions','exam-family-count');facts.dataset.family=f.id;body.append(facts,n('span',number(row.chapters)+' chapters · '+number(row.mocks)+' full mocks','muted'))}
-   body.append(link(row.upcoming?'View exam workspace ›':'Open '+f.name+' ›',E.href(f.id)));
-   article.append(body);grid.append(article);
+   const {f}=row,article=card(f.name,f.subtitle,null,f.id==='nursing'?'library':'mocks'),body=n('div','','exam-family-body'),state=n('span',row.upcoming?'Coming soon':row.loaded?'Available':'Counts unavailable','study-tag exam-family-state');
+   state.dataset.examStatus=row.upcoming?'upcoming':row.loaded?'available':'unavailable';
+   const facts=n('div','','exam-family-facts');facts.append(state);
+   if(!row.upcoming&&row.loaded){const countLine=n('strong',number(row.questions)+' questions','exam-family-count');countLine.dataset.family=f.id;facts.append(countLine,n('span',number(row.chapters)+' chapters · '+number(row.mocks)+' full mocks','muted exam-family-detail'))}
+   else if(row.upcoming)facts.append(n('span','Study resources are being prepared.','muted exam-family-detail'));
+   else facts.append(n('span','Resource totals are temporarily unavailable.','muted exam-family-detail'));
+   const action=link(row.upcoming?'View exam workspace':'Open '+f.name,E.href(f.id),'panel-text-link personal-preview-link exam-family-action');action.append(n('span',' ›','exam-action-arrow'));
+   body.append(facts,action);article.append(body);grid.append(article);
   }return grid
  }
  function nursingHistory(kind,row){
@@ -80,46 +83,167 @@
   if(kind==='resume'){try{const p=localStorage.getItem('nursing-last');if(nursingPath(p)&&!seen.has(p)&&!isLearnerHiddenDoc(p))out.unshift({family:row.f.name,title:knownTitle(p),detail:p.split('/')[1].replace(/-/g,' '),href:E.href('nursing','home',{doc:p})})}catch{}}
   return out
  }
- function historyList(rows,kind,limit=10){
-  const grid=n('div','','recent-grid exam-history-grid');let entries=[];
-  for(const row of rows)if(row.f.adapter==='legacy-nursing')entries.push(...nursingHistory(kind,row));
-  if(!entries.length)return empty(kind==='saved'?'No saved questions yet.':'No recent study resources yet.');
-  for(const item of entries.slice(0,limit)){const a=link('',item.href,'recent-card');a.append(label(item.family),n('strong',item.title),n('small',item.detail));if(item.practice){const card=n('article','','recent-entry');card.append(a,link('Practise saved question ›',item.practice,'panel-text-link saved-practice-link'));grid.append(card)}else grid.append(a)}
-  if(entries.length>limit)grid.append(n('small','Showing the latest '+limit+' of '+entries.length+' records. Open the exam workspace for the complete history.','muted'));
-  for(const row of rows)if(row.f.adapter==='legacy-nursing')grid.append(link('Open Nursing '+(kind==='saved'?'saved questions':'resume study')+' ›',E.href(row.f.id,kind),'panel-text-link'));
-  return grid
+ function historyEntries(rows,kind){
+  const entries=[];for(const row of rows)if(row.f.adapter==='legacy-nursing')entries.push(...nursingHistory(kind,row));
+  return entries
+ }
+ function historyCard(item,kind,preview=false){
+  if(kind==='saved'){
+   const row=n('article','','mark-row exam-saved-card'),copy=n('div','','saved-question-copy'),meta=n('div','','saved-card-meta');
+   meta.append(n('span',item.family+' · '+item.detail,'saved-chapter'));
+   const stem=link(item.title,item.href,'saved-stem');copy.append(meta,stem);
+   if(item.practice)copy.append(link('Practise saved question ›',item.practice,'saved-practice-link'));
+   row.append(copy);return row
+  }
+  const wrapper=n('article','','recent-entry'),a=link('',item.href,'recent-card');
+  a.append(n('small',item.family+' · '+item.detail,'recent-chapter'),n('strong',item.title,'recent-title'),n('span','Resume study →','recent-continue'));wrapper.append(a);return wrapper
+ }
+ function historyList(rows,kind,limit=3){
+  const entries=historyEntries(rows,kind),box=n('div','','exam-history-preview'),grid=n('div','','recent-grid exam-history-grid');
+  if(entries.length)for(const item of entries.slice(0,limit))grid.append(historyCard(item,kind,true));
+  else grid.append(empty(kind==='saved'?'No saved questions yet.':'No recent study resources yet.'));
+  box.append(grid);
+  if(entries.length)box.append(link(kind==='saved'?'Open saved questions ›':'Open resume study ›',E.href(id,kind),'studio-action personal-preview-link'));
+  return box
+ }
+ function historyWorkspace(rows,kind){
+  const host=n('div','','exam-history-workspace'),grid=n('div','','recent-grid exam-history-grid'),controls=n('div','','saved-tools exam-history-tools');
+  const field=n('label',kind==='saved'?'Find a saved question':'Find recent study'),search=n('input');search.type='search';search.placeholder=kind==='saved'?'Search saved questions':'Search recent study';search.autocomplete='off';field.append(search);
+  const status=n('p','','muted');status.setAttribute('role','status');const pager=n('div','','history-pager exam-history-pager');
+  const prev=n('button','Previous','quiet-action'),next=n('button','Next','quiet-action'),pageLabel=n('span','','muted');for(const b of [prev,next])b.type='button';
+  pager.append(prev,pageLabel,next);controls.append(field,status);host.append(controls,grid,pager);
+  let page=0;const pageSize=10;
+  function draw(){
+   const entries=historyEntries(rows,kind),query=search.value.trim().toLowerCase(),filtered=entries.filter(x=>[x.family,x.detail,x.title].join(' ').toLowerCase().includes(query));
+   const pageCount=Math.max(1,Math.ceil(filtered.length/pageSize));page=Math.max(0,Math.min(page,pageCount-1));
+   field.hidden=!entries.length;status.textContent=filtered.length+' of '+entries.length+(kind==='saved'?' saved questions':' recent resources');
+   grid.replaceChildren();if(!filtered.length)grid.append(empty(entries.length?'No records match your search.':kind==='saved'?'No saved questions yet.':'No recent study resources yet.'));
+   else for(const item of filtered.slice(page*pageSize,(page+1)*pageSize))grid.append(historyCard(item,kind));
+   pager.hidden=pageCount<=1;prev.disabled=page===0;next.disabled=page>=pageCount-1;pageLabel.textContent='Page '+(page+1)+' of '+pageCount;
+  }
+  search.oninput=()=>{page=0;draw()};prev.onclick=()=>{page--;draw();if(prev.disabled)next.focus()};next.onclick=()=>{page++;draw();if(next.disabled)prev.focus()};
+  const nursing=rows.find(row=>row.f.adapter==='legacy-nursing');
+  if(nursing)host.append(link(kind==='saved'?'Manage Nursing saved questions ›':'Open Nursing resume study ›',E.href(nursing.f.id,kind),'panel-text-link'));
+  draw();return host
  }
  function progress(rows){
-  const grid=n('div','','chapter-grid exam-family-grid');for(const row of rows){
-   const c=row.completion,article=card(row.f.name,row.upcoming?'No published study resources yet.':c?number(c.checked)+' answerable questions checked in chapter banks':row.loaded?'Progress will appear when study records are available.':'Progress unavailable');
-   if(c){const body=n('div','','study-panel-body');const total=row.records.reduce((sum,r)=>sum+Math.max(0,Math.min(Number(r.scoreable)||0,Number(r.slots)||0)),0),percent=total?Math.min(100,Math.round(c.checked*1000/total)/10):0;const meter=n('progress');meter.max=100;meter.value=percent;meter.setAttribute('aria-label',row.f.name+' answerable chapter question progress');body.append(n('strong',percent+'% of answerable chapter questions checked'),meter,n('small',number(row.performance?.daily?.solved)+' answers recorded today','muted'),link('Open Nursing progress ›',E.href(row.f.id,'progress'),'panel-text-link'));article.append(body)}
-   grid.append(article)
-  }return grid
+  const grid=n('div','','chapter-grid exam-family-grid exam-progress-grid');
+  for(const row of rows){
+   const article=card(row.f.name,row.f.subtitle,null,'progress'),body=n('div','','exam-progress-card-body');
+   if(row.f.adapter==='legacy-nursing'&&row.loaded){
+    const summary=progressLearningSummary(row.records,loadCompletion(),loadRoutine()),percent=completionPercent(summary.checked,summary.scoreable);
+    const item=n('div','','exam-progress-count');item.append(n('span','Answerable chapter questions checked'),n('strong',number(summary.checked)+' / '+number(summary.scoreable)));
+    const meter=n('progress','','completion-meter');meter.max=100;meter.value=percent;meter.setAttribute('aria-label',row.f.name+' answerable chapter questions checked');
+    body.append(item,meter,n('small',percent+'% checked','muted'));
+    if(summary.mockTotal)body.append(n('small',number(summary.mockComplete)+' / '+number(summary.mockTotal)+' chapter mock banks complete','muted'));
+    body.append(link('Open Nursing progress ›',E.href(row.f.id,'progress'),'studio-action'));
+   }else if(row.upcoming){body.append(label('Coming soon'),empty('No published study resources yet.'))}
+   else body.append(empty(row.loaded?'Progress will appear when study records are available.':'Progress unavailable. Your saved activity is unchanged.'));
+   article.append(body);grid.append(article)
+  }
+  return grid
  }
  function manifestList(row,kind){if(!row.loaded)return empty('This exam catalog is unavailable. Try again later.');const values=row.catalog?.[kind]||[];if(!values.length)return empty(kind==='chapters'?'No published topics yet. '+row.f.name+' study resources are coming soon.':'No published mock tests yet.');const grid=n('div','','chapter-grid exam-family-grid');for(const entry of values){if(!entry||typeof entry.id!=='string'||typeof entry.title!=='string')continue;grid.append(card(entry.title,entry.description||'Study resource'))}return grid}
  function resultPeriods(performance){
   const grid=n('div','','performance-periods');for(const [key,name] of [['daily','Today'],['weekly','This week'],['monthly','This month']]){
    const row=performance[key],item=n('div','','performance-period');item.dataset.period=key;
-   item.append(n('span',name,'period-title'),n('strong',number(row.solved)),n('small','Questions solved','period-solved-label'));
-   const badges=n('span','','period-badges');
-   for(const [kind,title,value] of [['correct','Correct',row.correct],['wrong','Incorrect',row.incorrect],['accuracy','Accuracy',row.graded?Math.round(row.accuracy)+'%':'—']]){
-    const badge=n('span','','period-badge period-'+kind);badge.append(n('span',title,'period-badge-label'),n('b',typeof value==='number'?number(value):value,'period-badge-value'));badges.append(badge)
-   }item.append(badges);grid.append(item)
+   item.append(n('span',name,'period-title'),n('strong',number(row.solved)),n('small','MCQs solved','period-solved-label'));
+   const badges=n('span','','period-badges'),gradeNote=row.unknown?'Not recorded':'No results';
+   const values=[['accuracy','Accuracy',outcomePercent(row.correct,row.graded),row.graded?number(row.graded)+' checked':gradeNote],
+    ['correct','Correct',row.graded?number(row.correct)+' / '+number(row.graded):row.unknown?'—':'0',row.graded?outcomePercent(row.correct,row.graded):gradeNote],
+    ['wrong','Incorrect',row.graded?number(row.incorrect):row.unknown?'—':'0',row.graded?outcomePercent(row.incorrect,row.graded):gradeNote],
+    ['skips','Unanswered',number(row.unanswered),row.solved+row.unanswered?outcomePercent(row.unanswered,row.solved+row.unanswered)+' skipped':'No tests yet']];
+   for(const [kind,title,value,sub] of values){const badge=n('span','','period-badge period-'+kind);badge.append(n('span',title,'period-badge-label'),n('b',value,'period-badge-value'),n('small',sub,'period-badge-sub'));badges.append(badge)}
+   item.append(badges);grid.append(item)
   }return grid
  }
+ function nursingActivityRow(rows){return rows.find(r=>r.f.adapter==='legacy-nursing')}
+ function studyPerformance(rows){
+  const row=nursingActivityRow(rows),box=n('div','','exam-performance-body');
+  if(!row){box.append(empty('Your results will appear here after study resources are published.'));return box}
+  box.append(n('p','Nursing study activity on this device.','muted exam-scope-note'),resultPeriods(performanceStudyStats(loadRoutine())));return box
+ }
+ // All-family activity is a read-only union of real civil-day records. No answer
+ // or check-in is synthesized, and neither family's storage keys are modified.
+ function allActivityStore(rows){
+  const S=window.NursingStreak,hasNursing=rows.some(r=>r.f.adapter==='legacy-nursing'),hasSSC=rows.some(r=>r.f.id==='ssc'),sscPrefix=window.SarkariPeSSC?.STREAK_PREFIX;
+  let storage=null;try{storage=window.localStorage}catch{}
+  let keys=[];
+  function refresh(){
+   const set=new Set();
+   if(S&&storage)try{for(let i=0;i<storage.length;i++){
+    const key=storage.key(i);if(typeof key!=='string')continue;
+    if(hasNursing&&(key.startsWith(S.DAY_PREFIX)||key.startsWith(S.ANSWER_PREFIX)))set.add(key);
+    if(hasSSC&&sscPrefix&&key.startsWith(sscPrefix))set.add(S.DAY_PREFIX+key.slice(sscPrefix.length));
+   }}catch{}
+   keys=[...set];
+  }
+  refresh();
+  return Object.freeze({refresh,get length(){return keys.length},key(i){return keys[i]??null},getItem(key){
+   if(!S||!storage||typeof key!=='string')return null;
+   try{
+    if(key.startsWith(S.ANSWER_PREFIX))return hasNursing?storage.getItem(key):null;
+    if(!key.startsWith(S.DAY_PREFIX))return null;
+    const day=key.slice(S.DAY_PREFIX.length);if(S.dayOrdinal(day)===null)return null;
+    return ((hasNursing&&storage.getItem(key)==='1')||(hasSSC&&sscPrefix&&storage.getItem(sscPrefix+day)==='1'))?'1':null;
+   }catch{return null}
+  }});
+ }
+ function additionalStudyDayKey(key){const prefix=window.SarkariPeSSC?.STREAK_PREFIX;return typeof key==='string'&&Boolean(prefix&&key.startsWith(prefix))}
+ function allStudyDates(rows,routine,today){
+  const S=window.NursingStreak;if(!S)return [];
+  const store=allActivityStore(rows),merged=S.mergeRecordedAnswers(routine,store),upper=S.dayOrdinal(today);
+  const dates=new Set(S.readRecordedDays(store));
+  for(const day of Object.keys(merged.days||{}))if(S.answerCount(merged,day,true)>0)dates.add(day);
+  return [...dates].filter(day=>S.dayOrdinal(day)!==null&&S.dayOrdinal(day)<=upper).sort();
+ }
+ function allHistoryStats(rows){
+  const routine=loadRoutine(),data=calendarStudyStats(routine,currentStudyMarks());if(!window.NursingStreak)return data;const days=allStudyDates(rows,routine,data.today);
+  const blank=()=>({answered:0,extra:0,total:0,activeDays:0,correct:0,incorrect:0,unanswered:0,unknown:0,graded:0,accuracy:null});
+  // Keep all Nursing answer/outcome/marked-done totals. Only the active-day
+  // metric uses the same union as the streak; manual SSC days add zero answers.
+  for(const month of Object.values(data.months))month.activeDays=0;
+  data.daily.activeDays=0;data.weekly.activeDays=0;data.monthly.activeDays=0;
+  for(const day of days){const month=day.slice(0,7);(data.months[month]||=(blank())).activeDays++;
+   if(day===data.today)data.daily.activeDays++;if(day>=data.monday)data.weekly.activeDays++;if(month===data.today.slice(0,7))data.monthly.activeDays++}
+  return data
+ }
+ function renderAllStreak(rows,{annual=false}={}){
+  const S=window.NursingStreak;if(!S)return null;
+  const store=allActivityStore(rows),section=S.renderStudyStreak({getRoutine:loadRoutine,store,readOnly:true,annual});if(!section)return null;
+  const original=section.refreshStudyStreak,refresh=()=>{if(section.isConnected){store.refresh();original()}};
+  section.refreshStudyStreak=()=>{store.refresh();original()};
+  liveProgressRefresh(refresh,section);
+  window.addEventListener('focus',refresh);
+  window.addEventListener('storage',event=>{const key=event.key;if(key===null||key===routineKey||additionalStudyDayKey(key)||typeof key==='string'&&(key.startsWith(S.DAY_PREFIX)||key.startsWith(S.ANSWER_PREFIX)))refresh()});
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
+  return section
+ }
  function studyActivity(rows){
-  const active=rows.find(r=>r.f.adapter==='legacy-nursing'&&r.routine&&r.performance);
-  const box=n('div','','exam-personal-activity');
-  if(!active&&!rows.every(r=>r.upcoming)){box.append(empty('Study activity is unavailable.'));return box}
-  const zero={solved:0,correct:0,incorrect:0,graded:0,accuracy:null};const performance=active?active.performance:{daily:zero,weekly:zero,monthly:zero};
-  const today=performance.daily.solved,allTime=active?Object.entries(active.routine.days||{}).filter(([d])=>/^\d{4}-\d{2}-\d{2}$/.test(d)&&d<=localDay()&&localDay(new Date(d+'T12:00:00'))===d).reduce((sum,[,banks])=>sum+Object.values(banks||{}).reduce((n,ids)=>n+(Array.isArray(ids)?new Set(ids).size:0),0),0):0;
-  const daily=n('div','','daily-progress'),total=n('div','','exam-daily-total');total.append(n('span','Questions solved today'),n('strong',number(today)));daily.append(total);
-  const meter=n('progress');meter.max=50;meter.value=Math.min(today,50);meter.setAttribute('aria-label','Daily 50-question goal');
-  const progressLabel=n('div','','daily-progress-label');progressLabel.append(n('strong',number(today)+' / 50'),n('span',today>=50?'Goal reached':number(50-today)+' remaining'));daily.append(progressLabel,meter,n('p',number(allTime)+' answers recorded across all study days','muted'));
-  box.append(daily);
-  if(active&&typeof NursingStreak!=='undefined'){const streak=NursingStreak.renderStudyStreak({routine:active.routine,readOnly:true});if(streak)box.append(streak)}else if(!active)box.append(empty('Study resources are coming soon. Your results will appear here.'));
-  box.append(resultPeriods(performance));
+  const active=nursingActivityRow(rows),box=n('div','','exam-personal-activity');
+  if(!active){box.append(empty('Study resources are coming soon. Your daily study activity will appear here.'));return box}
+  const routine=loadRoutine(),marks=loadCompletion(),daily=dailyStudyStats(routine,marks),performance=performanceStudyStats(routine),today=performance.daily.solved,goal=DAILY_MCQ_GOAL;
+  const allTime=Object.keys(routine.days||{}).filter(d=>/^\d{4}-\d{2}-\d{2}$/.test(d)&&d<=localDay()&&localDay(new Date(d+'T12:00:00'))===d).reduce((sum,d)=>sum+datedOutcomeStats(routine,d).solved,0);
+  const dailyBox=n('div','','daily-progress'),total=n('div','','exam-daily-total');
+  total.append(n('span','Questions solved today'),n('strong',number(today)));dailyBox.append(total);
+  const meter=n('progress');meter.max=goal;meter.value=Math.min(daily.total,goal);meter.setAttribute('aria-label','Daily 50-question study goal');
+  const progressLabel=n('div','','daily-progress-label');progressLabel.append(n('strong','Daily goal · '+goal+' MCQs'),n('span',daily.total>=goal?'Goal reached':number(goal-daily.total)+' remaining'));dailyBox.append(progressLabel,meter);
+  if(daily.extra)dailyBox.append(n('small','+'+number(daily.extra)+' marked done (not answers)','muted'));
+  dailyBox.append(n('p',number(allTime)+' answers recorded across all study days','muted'),n('small','Answer totals are from Nursing; the streak includes Nursing and SSC study days.','muted'));box.append(dailyBox);
+  const streak=renderAllStreak(rows);if(streak)box.append(streak)
   return box
+ }
+ function metricsActivity(surface,rows){
+  const active=nursingActivityRow(rows);
+  if(!active){surface.append(panel('Personal study activity',empty('Your results will appear here when study resources are published.')));return}
+  // Exact Nursing read-only history/streak components; no second ledger or fabricated totals.
+  window.$=window.$||((key)=>document.getElementById(key));window.node=window.node||((tag,text,cls)=>n(tag,text,cls));
+  const history=n('section','','history-panel');history.id='metrics-personal';history.setAttribute('aria-label','Personal study activity');
+  const panelNode=panel('Personal study activity',history);panelNode.id='history-panel-toggle';
+  const note=n('p','Study days include Nursing and SSC. Answer totals currently come from Nursing.','exam-scope-note muted');
+  surface.append(note,panelNode);
+  const streak=renderAllStreak(rows,{annual:true});if(streak){streak.classList.add('metrics-streak');panelNode.before(streak)}
+  mountStudyHistory({getStats:()=>allHistoryStats(rows),additionalStorageKey:additionalStudyDayKey,studyDayNote:'Active days count distinct Nursing and SSC study dates. Manual check-ins do not add answered questions.'})
  }
  function homeHeading(){
   const hero=n('div','','hero exam-family-hero'),copy=n('div','','hero-copy');
@@ -127,19 +251,22 @@
   hero.append(copy);return hero
  }
  async function render(){
-  const home=view==='home',surface=n('section');if(home)surface.id='home';
+  const home=view==='home',surface=n('section');
+  surface.id=home?'home':view==='progress'?'progress-page':view==='metrics'?'metrics':view==='saved'?'saved-page':view==='resume'?'resume-page':'';
+  if(view==='saved'||view==='resume')surface.classList.add('personal-page');
   main.replaceChildren(surface);surface.append(home?homeHeading():heading(labels[view],'Your '+(selected?selected.name:'cross-exam')+' study activity.'));
   const loading=n('p','Loading study resources…','muted');loading.setAttribute('role','status');surface.append(loading);
   const rows=await Promise.all(list.map(inventory));loading.remove();
+  if(id==='ssc'&&window.SarkariPeSSC?.render(surface,rows[0],view,{E,n,link,card,stats,empty,manifestList,number,labels,resultPeriods}))return;
   if(home){
    if(id==='all')surface.append(familyCards(rows));
    else{const grid=n('div','','chapter-grid exam-family-grid');for(const key of ['library','mocks','progress','metrics'])grid.append(card(labels[key],rows[0].upcoming?'Coming soon':'Study workspace',E.href(id,key),key));surface.append(panel('Your workspace',grid))}
-   surface.append(panel('Your study activity',studyActivity(rows)),panel('Recent study',historyList(rows,'resume',3)),panel('Saved questions',historyList(rows,'saved',3)));
-  }else if(view==='progress')surface.append(panel('Progress by exam',progress(rows)));
-  else if(view==='metrics')surface.append(panel('Exam resources',familyCards(rows)),panel('Your study activity',studyActivity(rows)));
-  else if(view==='saved'||view==='resume')surface.append(panel(labels[view],historyList(rows,view)));
+   surface.append(panel('Daily study',studyActivity(rows)),panel('My performance',studyPerformance(rows)),panel('Recent study',historyList(rows,'resume',3)),panel('Saved questions',historyList(rows,'saved',3)));
+  }else if(view==='progress')surface.append(panel('Cross-exam activity',studyPerformance(rows)),panel('Progress by exam',progress(rows)));
+  else if(view==='metrics'){metricsActivity(surface,rows);surface.append(panel('Exam resources',familyCards(rows)))}
+  else if(view==='saved'||view==='resume')surface.append(panel(view==='saved'?'Saved questions':'Recent study',historyWorkspace(rows,view)));
   else if(view==='library'||view==='mocks')surface.append(panel(labels[view],manifestList(rows[0],view==='library'?'chapters':'mocks')));
  }
  frame();render().catch(()=>main.append(empty('Study resources could not load. Your saved progress is safe.')));
- window.addEventListener('pageshow',event=>{if(event.persisted)render()});
+ window.addEventListener('pageshow',event=>{if(event.persisted){if(id==='all'&&view==='metrics'&&document.getElementById('metrics-personal'))document.dispatchEvent(new CustomEvent('study-progress-change'));else render()}});
 })();
