@@ -1,0 +1,154 @@
+{
+  "status": "non-scoring candidate replacements only, preserve original drafts as held duplicates",
+  "claim": 8134250113,
+  "screen": "Independent Mains owner active37,167 and keyed archive/peer proposal screening found no equivalent for these seven replacement objectives. Exact final text, clinical and difficulty review still pending.",
+  "questions": [
+    {
+      "id": "CH-M06-20261228-003",
+      "status": "replacement candidate, previous objective retained only as held duplicate evidence",
+      "difficulty": "Easy",
+      "objective": "enuresis alarm suitability caregiver anger blame burden",
+      "key": "C",
+      "stem": "A seven-year-old with bedwetting is being considered for an alarm. During assessment the caregiver repeatedly expresses anger and blame toward the child and says they cannot manage interrupted sleep. Which step should the nurse recommend?",
+      "options": [
+        "Start the alarm immediately and leave the family to manage independently",
+        "Use the alarm primarily to enforce consequences when the bed is wet",
+        "Review suitability of the alarm and arrange supportive, nonpunitive care before starting",
+        "Insist that the child is solely responsible for responding without adult involvement"
+      ],
+      "rationales": [
+        "Alarm therapy often requires a motivated child and supportive caregiver, so starting without the family being able to manage may be ineffective or distressing.",
+        "Bedwetting is not deliberate misbehavior. Punitive use can increase distress and interfere with treatment.",
+        "RCH guidance identifies caregiver anger, blame or inability to manage sleep disruption as reasons alarm therapy may be unsuitable. Offer appropriate support and revisit the management plan together.",
+        "Younger children may need caregiver assistance during alarm therapy. Responsibility should be matched to the child's ability and the family's circumstances."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Enuresis_-_Bed_wetting_and_Monosymptomatic_Enuresis/"
+    },
+    {
+      "id": "CH-M06-20261228-004",
+      "status": "replacement candidate, previous objective retained only as held duplicate evidence",
+      "difficulty": "Difficult",
+      "objective": "stable prolonged fever investigation before empiric antibiotics",
+      "key": "D",
+      "stem": "An immunized, previously healthy eight-year-old has fever for nine days without an identified source. The child is clinically stable after assessment, has no sepsis features and has not recently traveled internationally. What approach is supported by the RCH prolonged-fever guideline?",
+      "options": [
+        "Start broad-spectrum antibiotics immediately before taking any relevant samples in all prolonged fever cases",
+        "Use one negative blood test to establish that the illness requires no follow-up",
+        "Order the same exhaustive investigation panel for every child regardless of examination findings",
+        "Use planned observation and a tiered clinical investigation before antibiotics, with ongoing assessment and escalation if the child deteriorates"
+      ],
+      "rationales": [
+        "Empirical antibiotics may be crucial in an unstable child, but the described stable child can undergo appropriate diagnostic evaluation first.",
+        "A single result cannot rule out the range of causes of prolonged fever. The clinical assessment and follow-up plan remain important.",
+        "A tiered approach selects investigations based on findings and reduces unnecessary tests.",
+        "The RCH prolonged-fever guidance favors observation and investigation before antibiotics in a stable child without sepsis. Serial examination and targeted investigation help determine the cause, and new signs of serious illness require prompt treatment."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Prolonged_fever/"
+    },
+    {
+      "id": "CH-M06-20261228-005",
+      "status": "replacement candidate, previous objective retained only as held duplicate evidence",
+      "difficulty": "Medium",
+      "objective": "AOM topical analgesia intact tympanic membrane only",
+      "key": "A",
+      "stem": "A child with acute middle-ear infection has severe ear pain. Shortly before the clinician reviews a proposed topical local analgesic, new ear discharge appears. What should the nurse do before giving that preparation?",
+      "options": [
+        "Ask the clinician to reassess the tympanic membrane and confirm topical analgesic suitability",
+        "Administer it because the presence of discharge makes contact with the painful area easier",
+        "Assume that all ear preparations are appropriate whether the eardrum is intact or perforated",
+        "Use the preparation on the basis that it is a pain reliever rather than an antibiotic"
+      ],
+      "rationales": [
+        "New discharge may indicate perforation of the tympanic membrane. RCH describes particular topical analgesics for short-term use on an intact membrane, so reassess before administering.",
+        "Discharge does not establish that a preparation is safe to place in the ear. The condition of the membrane matters.",
+        "Ear products have different indications and restrictions. A preparation intended for an intact membrane may not be suitable after perforation.",
+        "The fact that a preparation relieves pain does not remove restrictions associated with its use in a perforated ear."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/acute_otitis_media/"
+    },
+    {
+      "id": "CH-M06-20261228-006",
+      "status": "replacement candidate, previous objective retained only as held duplicate evidence",
+      "difficulty": "Easy",
+      "objective": "AOM perforation otorrhea and pain relief not cure",
+      "key": "B",
+      "stem": "A child being treated for acute otitis media suddenly reports less ear pain, but fluid begins draining from the ear. How should the nurse interpret this change?",
+      "options": [
+        "Improved pain confirms that the infection has resolved",
+        "Possible tympanic membrane perforation can relieve pressure and cause discharge, so arrange assessment",
+        "The discharge shows the original diagnosis must have been incorrect",
+        "Pain improvement means no further ear examination is useful"
+      ],
+      "rationales": [
+        "Less pressure or pain does not prove that infection has resolved. New discharge is a clinical change that needs assessment.",
+        "The RCH guideline explains that acute otitis media with eardrum perforation can cause otorrhoea and pain relief. Reassessment helps distinguish this from external ear infection and guides appropriate care.",
+        "Ear discharge can be a complication of acute otitis media rather than proof that the original diagnosis was wrong.",
+        "Clinical examination remains relevant even if pain is reduced, especially when a new symptom appears."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/acute_otitis_media/"
+    },
+    {
+      "id": "CH-M06-20261228-009",
+      "status": "replacement candidate, previous objective retained only as held duplicate evidence",
+      "difficulty": "Medium",
+      "objective": "reactive cervical nodes may persist weeks months despite clinical recovery",
+      "key": "A",
+      "stem": "A school-age child had an uncomplicated upper respiratory infection four weeks ago. The child is now well, but small mobile cervical nodes remain during examination. There are no concerning systemic signs or progressive enlargement. What explanation and plan are appropriate?",
+      "options": [
+        "Reactive nodes may remain palpable for weeks to months after infection, with observation and review for persistence or new concerns",
+        "Persistent nodes establish bacterial infection requiring an antibiotic solely on the basis of duration",
+        "The nodes should have disappeared within one day of respiratory symptom resolution",
+        "A well child with small mobile nodes requires immediate invasive tissue sampling in every case"
+      ],
+      "rationales": [
+        "Reactive cervical nodes often remain enlarged for weeks or months after a viral infection. In a well child, observation is often appropriate, with safety advice about enlargement, systemic symptoms or deterioration.",
+        "The duration alone does not establish a bacterial infection or a need for antibiotics.",
+        "Lymphoid tissue may remain reactive after the initial infection resolves, so one-day resolution is not expected.",
+        "Invasive investigation is not routinely indicated in an otherwise well child with benign clinical features. Concerning changes need clinical review."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Cervical_lymphadenopathy/"
+    },
+    {
+      "id": "CH-M06-20261228-012",
+      "status": "replacement candidate, previous objective retained only as held duplicate evidence",
+      "difficulty": "Easy",
+      "objective": "suspected cervical lymphadenitis abscess neck ultrasound",
+      "key": "D",
+      "stem": "A child being treated for unilateral bacterial cervical lymphadenitis develops increasing swelling and a fluctuant area on clinical review, raising concern for an abscess. Which investigation may the clinician consider to evaluate the neck swelling?",
+      "options": [
+        "Routine abdominal radiography",
+        "Spirometry during the current illness",
+        "A screening hearing test",
+        "Neck ultrasound"
+      ],
+      "rationales": [
+        "An abdominal radiograph does not assess a suspected collection of pus in a cervical lymph node.",
+        "Spirometry measures lung function and does not characterize the neck swelling.",
+        "Hearing assessment cannot establish whether a cervical collection is present.",
+        "The RCH guideline recommends considering neck ultrasound when an abscess is suspected. The child needs prompt clinical review to decide drainage or antimicrobial care and assess deeper infection risk."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Cervical_lymphadenopathy/"
+    },
+    {
+      "id": "CH-M06-20261228-017",
+      "status": "replacement candidate, previous objective retained only as held duplicate evidence",
+      "difficulty": "Easy",
+      "objective": "early pediatric burn shock assess other trauma hemorrhage",
+      "key": "A",
+      "stem": "Shortly after a child suffers burns in a traumatic accident, signs of circulatory shock appear. What important consideration should guide the initial emergency assessment?",
+      "options": [
+        "Assess for other causes of early shock, including associated traumatic bleeding, while continuing resuscitation",
+        "Attribute the shock to burn fluid loss alone without assessing associated injury",
+        "Focus exclusively on the burn surface before evaluating circulation",
+        "Wait for a full-depth burn assessment before addressing shock"
+      ],
+      "rationales": [
+        "RCH pediatric burn guidance specifically advises considering other causes when shock appears very early. Associated injuries or bleeding may need urgent recognition alongside burn management.",
+        "Burn injury can cause major fluid losses, but another injury may explain shock immediately after trauma. Assuming one cause could delay lifesaving treatment.",
+        "Primary trauma assessment prioritizes airway, breathing and circulation rather than the visible burn alone.",
+        "Shock requires immediate assessment and management. Determining burn depth is important but must not delay resuscitation."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/burns/"
+    }
+  ]
+}
