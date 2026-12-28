@@ -201,29 +201,12 @@ class Meta:
         if not isinstance(result,dict) or "error" in result: raise RuntimeError("Instagram API refused the request.")
         return result
     def verify(self):
-        # Unified Login / system-user token: /me is not the Instagram account.
-        # Discover permitted IGUser nodes, unless the owner supplied a Graph ID.
-        user=self.user_id
-        if not user:
-            matches=set()
-            params={"fields":"id,username","limit":"100"}
-            cursors=set()
-            for _ in range(20):
-                result=self.call("me/assigned_instagram_accounts",params)
-                for account in result.get("data",[]):
-                    candidate=str(account.get("id",""))
-                    if account.get("username","").lower()==ACCOUNT and candidate.isdigit():
-                        matches.add(candidate)
-                paging=result.get("paging",{})
-                if not paging.get("next"): break
-                after=paging.get("cursors",{}).get("after")
-                if not after or after in cursors: raise RuntimeError("Account discovery pagination incomplete.")
-                cursors.add(after); params["after"]=after
-            else: raise RuntimeError("Account discovery pagination limit reached.")
-            if len(matches)!=1: raise RuntimeError("Expected exactly one assigned @"+ACCOUNT+" account. Check asset roles or set IG_USER_ID.")
-            user=matches.pop()
+        # The Nursing account is explicitly configured. Never depend on the
+        # system-user account-discovery edge, whose permission can be revoked.
+        user=required_nursing_user_id(self.user_id)
         result=self.call(user,{"fields":"id,username"})
-        if str(result.get("id",""))!=user or result.get("username","").lower()!=ACCOUNT:
+        name=result.get("username")
+        if str(result.get("id",""))!=user or not isinstance(name,str) or name.lower()!=ACCOUNT:
             raise RuntimeError("Token is not for @"+ACCOUNT)
         return user
     def verify_quota(self,user):
@@ -270,9 +253,21 @@ class Meta:
         if not media.isdigit(): raise RuntimeError("Publish response lacks media ID; reconcile before retry.")
         return media
 
+def required_nursing_user_id(value):
+    if not isinstance(value,str) or not re.fullmatch(r"[1-9][0-9]*",value):
+        raise RuntimeError("Set repository Actions variable IG_USER_ID to the numeric Instagram Graph account ID for @"+ACCOUNT+". Account discovery is disabled.")
+    return value
+
 def connected_meta():
-    return Meta(os.environ.get("IG_ACCESS_TOKEN",""),os.environ.get("IG_API_VERSION") or DEFAULT_API_VERSION,
-                os.environ.get("IG_USER_ID",""))
+    user=required_nursing_user_id(os.environ.get("IG_USER_ID",""))
+    return Meta(os.environ.get("IG_ACCESS_TOKEN",""),os.environ.get("IG_API_VERSION") or DEFAULT_API_VERSION,user)
+
+def verify_nursing_account(meta,expected=None):
+    user=meta.verify()
+    if expected is not None and user!=expected:
+        raise RuntimeError("Instagram Nursing account changed; no publication.")
+    meta.verify_quota(user)
+    return user
 
 def stats_for(date):
     data=json.loads((Path(__file__).parent/"brand_stats.json").read_text())
@@ -515,9 +510,10 @@ def main():
     if sum((opts.verify_account,opts.dry_run,opts.publish_test,opts.verify_gemini))>1: raise RuntimeError("Choose exactly one run mode.")
     if opts.publish_test: raise RuntimeError("Historical bootstrap already completed; new tests are disabled.")
     if opts.verify_account:
-        if os.environ.get("GITHUB_EVENT_NAME")!="workflow_dispatch" or os.environ.get("GITHUB_REF")!="refs/heads/main":
+        if (os.environ.get("GITHUB_EVENT_NAME")!="workflow_dispatch" or os.environ.get("GITHUB_REF")!="refs/heads/main"
+                or os.environ.get("GITHUB_REPOSITORY")!="lazyinvestor1209/aiims-norcet-staff-nurse-resources"):
             raise RuntimeError("Account verification requires manual dispatch on main.")
-        meta=connected_meta(); user=meta.verify(); meta.verify_quota(user)
+        meta=connected_meta(); verify_nursing_account(meta)
         print("Read-only Meta authorization verified for @"+ACCOUNT+"; no post created."); return
     bank=load_bank(opts.root)
     print(f"Eligible bank entries: {len(bank)}",flush=True)
@@ -537,6 +533,7 @@ def main():
         if opts.verify_gemini: print("GEMINI_VERIFIED: reviewed concept draft, no publishing or state mutation.")
         return
     slot,h=authorized_carousel(now)
+    meta=connected_meta() # fail before any Git/Meta/media network work for missing configuration
     check_carousel_checkout(opts.root)
     repo_name=os.environ["GITHUB_REPOSITORY"]
     state=State(opts.root)
@@ -551,9 +548,10 @@ def main():
             print(f"Slot {slot} covered by {occupied} ({prior['status']}); will not publish again.")
             if prior["status"]!="published": raise RuntimeError("Prior incomplete/ambiguous slot must be reconciled manually.")
             return
-        meta=connected_meta(); user=meta.verify(); meta.verify_quota(user)
+        user=verify_nursing_account(meta)
         print("Verified exact Instagram account @"+ACCOUNT+" before publication.")
         chosen,images,cap,metadata,_=prepare_slot(bank,state.data,h,now.date(),root=opts.root,gemini=True)
+        verify_nursing_account(meta,user)
         if authorized_carousel(dt.datetime.now(TZ))!=(slot,h): raise RuntimeError("Carousel authorization changed before reservation.")
         check_carousel_checkout(opts.root)
         entry={"status":"reserved",**metadata,"caption":cap,"permalink_verified":False}
@@ -566,6 +564,7 @@ def main():
         urls=[f"https://raw.githubusercontent.com/{repo_name}/{hosted.commit}/{i}.jpg" for i in range(1,theme.SLIDE_COUNT+1)]
         validate_public_images(urls)
         container=meta.build(user,urls,cap)
+        verify_nursing_account(meta,user)
         if authorized_carousel(dt.datetime.now(TZ))!=(slot,h): raise RuntimeError("Carousel authorization changed before publish intent.")
         check_carousel_checkout(opts.root)
         # Durable write-ahead intent is mandatory before the only media_publish call.
