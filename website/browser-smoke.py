@@ -1590,10 +1590,266 @@ def verify_exam_switcher(browser):
             expect(page.locator("html")).to_have_attribute("data-exam","nursing")
             print(f"Exam selection {width}x{height}: neutral first visit, exact count, isolated SSC, saved state, legacy URL ownership and Nursing switch passed.",flush=True)
 
+
+def verify_ssc_full_mock_fixture(browser):
+    """Exercise an isolated 100-item SSC simulation without publishing fixture questions."""
+    from datetime import datetime, timezone
+    catalog_path=site/"ssc-catalog.json"
+    live_bytes=catalog_path.read_bytes()
+    live=json.loads(live_bytes)
+    assert live["questionCount"]==len(live["questions"])==20 and live["mocks"]==[]
+    payload=json.loads(live_bytes)
+    profile_id="cgl-2026-tier1"
+    mock_id="cgl-2026-tier1-mock-01"
+    subjects=("reasoning","general-awareness","quant","english")
+    fixture_questions=[]
+    for section,subject in enumerate(subjects):
+        chapter="qa-ssc-"+subject
+        payload["chapters"].append({"id":chapter,"name":"TEST ONLY "+subject,"subject":subject,"topics":[{"id":"fixture","name":"TEST ONLY"}]})
+        for pos in range(25):
+            number=section*25+pos+1
+            # These numbered prompts exercise the engine, not the editorial bank.
+            # All IDs, stems, objectives and option strings are distinct.
+            options=[f"TEST ONLY {number} option {letter}" for letter in "ABCD"]
+            answer=(number-1)%4
+            rationales=[f"TEST ONLY {number}: option {letter} is "+("the fixture key." if i==answer else "not the fixture key.") for i,letter in enumerate("ABCD")]
+            rationale="\n\n".join(f"{letter}. "+("Correct. " if i==answer else "Incorrect. ")+rationales[i] for i,letter in enumerate("ABCD"))
+            fixture_questions.append({"id":f"ssc:qa-full-mock-{number:03d}","chapterId":chapter,"topicId":"fixture","objective":f"TEST ONLY navigation objective {number}","difficulty":"easy" if pos<10 else "medium" if pos<20 else "difficult","text":f"TEST ONLY question {number}: choose the designated fixture option.","options":options,"answer":answer,"rationale":rationale,"optionRationales":rationales,"reviewed":True,"source":{"kind":"original","reference":"Synthetic in-memory browser test fixture only. Not learner content or a published exam."},"examProfiles":[profile_id],"purpose":"mock","mockId":mock_id})
+    payload["questions"].extend(fixture_questions)
+    payload["questionCount"]=120
+    payload["practiceQuestionCount"]=20
+    payload["mockQuestionCount"]=100
+    payload["mocks"]=[{"id":mock_id,"title":"TEST ONLY SSC CGL Tier I Mock","profileId":profile_id,"version":1,"questionIds":[q["id"] for q in fixture_questions],"seriesId":profile_id,"seriesTitle":"TEST ONLY SSC CGL","stage":"Tier I","questions":100,"minutes":60,"correctMarks":2,"penalty":.5,"seriesHref":"./exams.html?"+urlencode({"exam":"ssc","mocks":"1","series":profile_id})}]
+    catalog_url=base+"ssc-catalog.json"
+    discovery=base+"exams.html?"+urlencode({"exam":"ssc","mocks":"1"})
+    test_url=base+"exams.html?"+urlencode({"exam":"ssc","mocks":"1","series":profile_id,"mock":mock_id})
+    attempt_key="sarkaripe-exam:ssc:attempts:v1"
+    practice_key="sarkaripe-exam:ssc:practice:v1"
+    def attempts(page):
+        return page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)
+    def only_attempt(page,mode):
+        records=[a for a in attempts(page) if a.get("mode")==mode]
+        assert len(records)==1,f"Expected one {mode} attempt"
+        return records[0]
+    def nursing_bytes(page):
+        return page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).sort().map(k=>[k,localStorage.getItem(k)]))""")
+    def activity(page):
+        return page.evaluate("(data)=>SarkariPeSSCData.activitySummary(localStorage,data)",payload)["daily"]
+    def open_preflight(page,mode,decline=False):
+        page.get_by_role("button",name="Start test",exact=True).click()
+        dialog=page.locator("dialog.exam-instructions[open]")
+        expect(dialog.get_by_role("heading",name="General instructions",exact=True)).to_be_visible()
+        before=attempts(page)
+        expect(page.locator(".ssc-mock-exam:visible,#ssc-mock-timer:visible")).to_have_count(0)
+        dialog.get_by_role("button",name="Next",exact=True).click()
+        modal_mode=dialog.locator('input[name="exam-instructions-mode"][value="'+mode+'"]')
+        if not modal_mode.is_checked():
+            modal_mode.check()
+        expect(modal_mode).to_be_checked()
+        for label,value in [("Questions","100"),("Time limit","60 min"),("Maximum marks","200"),("Correct answer","+2"),("Incorrect answer","−0.5")]:
+            fact=dialog.locator(".exam-instructions-facts > div").filter(has=page.get_by_text(label,exact=True))
+            expect(fact.locator("dd")).to_have_text(value)
+        ready_button=dialog.get_by_role("button",name="I am ready to begin",exact=True)
+        expect(ready_button).to_be_disabled()
+        assert attempts(page)==before
+        no_overflow(page)
+        if decline:
+            dialog.get_by_role("button",name="Cancel",exact=True).click()
+            expect(dialog).to_have_count(0)
+            assert attempts(page)==before
+            expect(page.locator(".ssc-mock-exam:visible,#ssc-mock-timer:visible")).to_have_count(0)
+            return
+        dialog.get_by_role("checkbox",name="I have read and understood the instructions.").check()
+        expect(ready_button).to_be_enabled()
+        assert attempts(page)==before
+        ready_at=page.evaluate("Date.now()")
+        ready_button.click()
+        expect(dialog).to_have_count(0)
+        active=page.locator(".ssc-mock-exam")
+        expect(active).to_be_visible(timeout=30000)
+        expect(active).to_have_attribute("data-ssc-mode",mode)
+        assert only_attempt(page,mode)["startedAt"]>=ready_at,"Attempt clock started before Ready"
+    def question(page,index):
+        active=page.locator(".ssc-mock-exam")
+        expect(active).to_have_attribute("data-ssc-question-index",str(index),timeout=10000)
+        expect(active.locator(".ssc-mock-stem")).to_have_text(fixture_questions[index]["text"])
+        expect(active.locator("input[name=ssc-mock-choice]")).to_have_count(4)
+        # A distinctive full rationale must not appear in the live question UI.
+        expect(active).not_to_contain_text(f"TEST ONLY {index+1}: option ")
+        no_overflow(page)
+    def locked(page,index):
+        locator=page.locator(f'.ssc-mock-exam [data-question-index="{index}"]')
+        if locator.count():
+            expect(locator).to_be_disabled()
+    def tick_to(page,timestamp):
+        delay=max(0,int(timestamp-page.evaluate("Date.now()"))+1100)
+        page.clock.fast_forward(delay)
+    for width,height in [(1440,900),(390,844)]:
+        with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce",service_workers="block",timezone_id="Asia/Kolkata") as context:
+            page=context.new_page()
+            # Exact same-origin catalog interception. Never serve or write the
+            # synthetic material to a real website, file, or persistent profile.
+            page.route(catalog_url,lambda route:route.fulfill(json=payload))
+            page.clock.install(time=datetime(2026,12,29,12,0,tzinfo=timezone.utc))
+            page.goto(discovery,wait_until="domcontentloaded")
+            series=page.locator('.ts-card[data-series-id="'+profile_id+'"]')
+            expect(series).to_be_visible(timeout=30000)
+            expect(series).to_contain_text("TEST ONLY SSC CGL")
+            expect(series).to_contain_text("60 min")
+            expect(series).to_contain_text("+2 correct")
+            expect(series).to_contain_text("−0.5 wrong")
+            expect(page.locator(".ts-result")).to_have_text("1 available series")
+            page.evaluate("""()=>{localStorage.setItem('nursing-routine-v1','{"days":{},"banks":{},"outcomes":{}}');localStorage.setItem('nursing-marks-v1','[]');localStorage.setItem('nursing-recent-v1','[]')}""")
+            nursing=nursing_bytes(page)
+            series.get_by_role("link",name="Open series ›",exact=True).click()
+            expect(page.locator('[data-ssc-series="'+profile_id+'"]')).to_be_visible(timeout=30000)
+            series_test=page.locator('[data-ssc-mock="'+mock_id+'"]')
+            expect(series_test).to_be_visible()
+            series_test.get_by_text("Open test",exact=True).click()
+            reader=page.locator("#ssc-mock-reader")
+            expect(reader).to_be_visible(timeout=30000)
+            open_preflight(page,"strict",decline=True)
+            assert attempts(page)==[]
+            open_preflight(page,"strict")
+            question(page,0)
+            locked(page,25)
+            expect(page.locator("#ssc-mock-timer")).to_be_visible()
+            expect(page.locator("#ssc-mock-section-timer")).to_be_visible()
+            expect(page.get_by_role("button",name="Pause timer",exact=True)).to_have_count(0)
+            page.locator("input[name=ssc-mock-choice]").nth(0).check()
+            page.get_by_role("button",name="Mark for review",exact=True).click()
+            expect(page.get_by_role("button",name="Remove review mark",exact=True)).to_be_visible()
+            page.get_by_role("button",name="Next question",exact=True).click()
+            question(page,1)
+            page.locator("input[name=ssc-mock-choice]").nth(2).check()
+            strict=only_attempt(page,"strict")
+            assert strict["answers"]=={fixture_questions[0]["id"]:0,fixture_questions[1]["id"]:2}
+            assert fixture_questions[0]["id"] in strict["marked"]
+            assert activity(page)["solved"]==2 and activity(page)["graded"]==0 and activity(page)["unknown"]==2
+            assert page.evaluate("k=>localStorage.getItem(k)",practice_key) is None
+            # Each strict section opens only after its complete 15-minute window.
+            started=strict["startedAt"]
+            tick_to(page,started+15*60*1000-3000)
+            question(page,1)
+            locked(page,25)
+            for section in range(1,4):
+                tick_to(page,started+section*15*60*1000)
+                question(page,section*25)
+                locked(page,section*25-1)
+                if section<3:
+                    locked(page,(section+1)*25)
+            tick_to(page,started+60*60*1000)
+            expect(page.locator("#ssc-mock-result")).to_be_visible(timeout=10000)
+            strict=only_attempt(page,"strict")
+            assert strict["completedAt"] is not None
+            assert {key:strict["result"][key] for key in ("right","wrong","blank","score")}=={"right":1,"wrong":1,"blank":98,"score":1.5}
+            assert strict["result"]["elapsedMs"]==60*60*1000
+            assert activity(page)["solved"]==2 and activity(page)["graded"]==2 and activity(page)["unknown"]==0
+            result=page.locator("#ssc-mock-result")
+            for key,value in [("right","1"),("wrong","1"),("blank","98"),("score","1.5")]:
+                expect(result).to_have_attribute("data-"+key,value)
+            review=page.locator(".ssc-mock-review")
+            expect(review).to_be_visible()
+            cards=review.locator(".ssc-mock-review-card")
+            expect(cards).to_have_count(10)
+            expect(cards.first).to_contain_text(fixture_questions[0]["text"])
+            explanation=cards.first.locator("details.ssc-mock-explanation")
+            assert explanation.get_attribute("open") is None
+            explanation.locator("summary").click()
+            expect(explanation).to_contain_text(fixture_questions[0]["rationale"])
+            expect(review).not_to_contain_text(fixture_questions[10]["text"])
+            page.get_by_role("button",name="Next review page",exact=True).click()
+            expect(review).to_contain_text(fixture_questions[10]["text"])
+            no_overflow(page)
+            # A new flexible attempt has separate mode/clock and can cross sections.
+            page.goto(test_url,wait_until="domcontentloaded")
+            expect(reader).to_be_visible(timeout=30000)
+            expect(page.locator("[data-ssc-attempt]")).to_have_count(1)
+            open_preflight(page,"flexible")
+            question(page,0)
+            expect(page.locator("#ssc-mock-timer")).to_be_visible()
+            expect(page.locator("#ssc-mock-section-timer:visible")).to_have_count(0)
+            page.locator("input[name=ssc-mock-choice]").nth(0).check()
+            page.locator('.ssc-mock-exam [data-question-index="99"]').click()
+            question(page,99)
+            page.locator("input[name=ssc-mock-choice]").nth(0).check()
+            page.get_by_role("button",name="Clear answer",exact=True).click()
+            assert fixture_questions[99]["id"] not in only_attempt(page,"flexible")["answers"]
+            page.locator("input[name=ssc-mock-choice]").nth(0).check()
+            page.get_by_role("button",name="Mark for review",exact=True).click()
+            page.locator('.ssc-mock-exam [data-question-index="25"]').click()
+            question(page,25)
+            page.locator('.ssc-mock-exam [data-question-index="99"]').click()
+            question(page,99)
+            before_leave=only_attempt(page,"flexible")
+            page.get_by_role("button",name="Save and leave",exact=True).click()
+            saved_entry=page.locator('[data-ssc-attempt="'+before_leave["id"]+'"]')
+            expect(saved_entry).to_be_visible(timeout=30000)
+            saved_entry.get_by_text("Resume saved test",exact=True).click()
+            question(page,99)
+            after_leave=only_attempt(page,"flexible")
+            assert after_leave["id"]==before_leave["id"] and after_leave["startedAt"]==before_leave["startedAt"]
+            assert after_leave["answers"]==before_leave["answers"] and after_leave["marked"]==before_leave["marked"]
+            assert after_leave["elapsedMs"]>=before_leave["elapsedMs"]
+            page.get_by_role("button",name="Pause timer",exact=True).click()
+            paused=only_attempt(page,"flexible")
+            assert paused["pausedAt"] is not None and paused["answers"]=={fixture_questions[0]["id"]:0,fixture_questions[99]["id"]:0}
+            expect(page.locator("input[name=ssc-mock-choice]:visible")).to_have_count(0)
+            frozen=paused["elapsedMs"]
+            page.clock.fast_forward(5*60*1000)
+            page.reload(wait_until="domcontentloaded")
+            expect(reader).to_be_visible(timeout=30000)
+            resume_entry=reader.get_by_text("Resume saved test",exact=True)
+            if resume_entry.count():
+                resume_entry.click()
+            resume_timer=page.get_by_role("button",name="Resume timer",exact=True)
+            expect(resume_timer).to_be_visible()
+            assert only_attempt(page,"flexible")["elapsedMs"]==frozen
+            resume_timer.click()
+            question(page,99)
+            expect(page.locator("input[name=ssc-mock-choice]").nth(0)).to_be_checked()
+            expect(page.get_by_role("button",name="Remove review mark",exact=True)).to_be_visible()
+            resumed=only_attempt(page,"flexible")
+            assert resumed["id"]==paused["id"] and resumed["startedAt"]==paused["startedAt"] and resumed["pausedAt"] is None
+            assert resumed["elapsedMs"]-frozen<3000,"Paused time unexpectedly counted after resume"
+            page.once("dialog",lambda dialog:dialog.accept())
+            page.get_by_role("button",name="Submit test",exact=True).click()
+            expect(page.locator("#ssc-mock-result")).to_be_visible(timeout=10000)
+            flexible=only_attempt(page,"flexible")
+            assert {key:flexible["result"][key] for key in ("right","wrong","blank","score")}=={"right":1,"wrong":1,"blank":98,"score":1.5}
+            assert only_attempt(page,"strict")==strict,"Flexible test mutated strict history"
+            assert activity(page)["solved"]==3 and activity(page)["graded"]==3,"Reattempt must not double-count the same question/day"
+            assert page.evaluate("k=>localStorage.getItem(k)",practice_key) is None
+            page.goto(test_url,wait_until="domcontentloaded")
+            expect(page.locator("[data-ssc-attempt]")).to_have_count(2,timeout=30000)
+            page.locator('[data-ssc-attempt="'+flexible["id"]+'"]').get_by_text("View result",exact=True).click()
+            expect(page.locator("#ssc-mock-result")).to_be_visible(timeout=10000)
+            assert only_attempt(page,"flexible")==flexible,"Opening history changed submitted result"
+            page.goto(base+"exams.html?exam=ssc",wait_until="domcontentloaded")
+            expect(page.locator(".ssc-hero-description")).to_contain_text("20 original practice questions",timeout=30000)
+            expect(page.locator("#daily-study .daily-total strong")).to_have_text("3 MCQs")
+            expect(page.locator(".hero-mock-series")).to_contain_text("1 published test")
+            # Mock-only chapters and records must never appear in the real practice bank.
+            page.goto(base+"exams.html?exam=ssc&library=1",wait_until="domcontentloaded")
+            expect(page.get_by_role("link",name="Arithmetic",exact=False).first).to_be_visible(timeout=30000)
+            expect(page.get_by_text("TEST ONLY",exact=False)).to_have_count(0)
+            page.goto(base+"exams.html?"+urlencode({"exam":"ssc","library":"1","chapter":"quant-arithmetic"}),wait_until="domcontentloaded")
+            expect(page.locator("#ssc-question-reader")).to_contain_text("Question 1 / 20",timeout=30000)
+            expect(page.locator("#ssc-question-reader")).not_to_contain_text("TEST ONLY")
+            assert page.evaluate("k=>localStorage.getItem(k)",practice_key) is None
+            assert nursing_bytes(page)==nursing,"SSC mocks changed Nursing storage"
+            no_overflow(page)
+            page.unroute(catalog_url)
+            actual=page.evaluate("async()=>await(await fetch('./ssc-catalog.json',{cache:'no-store'})).json()")
+            assert actual==live,"Synthetic fixture escaped its isolated catalog route"
+            assert catalog_path.read_bytes()==live_bytes,"Browser test rewrote live catalog"
+            print(f"SSC synthetic 100-question mock {width}x{height}: discovery/instructions, strict sections/expiry, flexible pause/resume, score/history, unique activity and practice isolation passed.",flush=True)
+
 try:
     with sync_playwright() as p:
         browser = p.chromium.launch()
         verify_exam_switcher(browser)
+        verify_ssc_full_mock_fixture(browser)
         verify_study_backup(browser)
         desktop = browser.new_context(viewport={"width": 1440, "height": 900})
         page = desktop.new_page()
