@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-label="Nursing study illustration">
+ <rect x="2" y="2" width="76" height="76" rx="20" fill="#e9f4fa"/>
+ <path d="M13 26c8-3 17-2 27 4 10-6 19-7 27-4v32c-9-3-18-2-27 3-10-5-18-6-27-3z" fill="#fff" stroke="#315c9a" stroke-width="2.5" stroke-linejoin="round"/>
+ <path d="M40 31v30M19 39c5-1 10 0 15 2m-15 5c5-1 10 0 15 2m12-7c5-2 10-3 15-2m-15 9c5-2 10-3 15-2" fill="none" stroke="#6898be" stroke-width="2.2" stroke-linecap="round"/>
+ <path d="M27 18v10c0 8 6 12 12 12s12-4 12-12V18" fill="none" stroke="#1e6f72" stroke-width="3.2" stroke-linecap="round"/>
+ <circle cx="27" cy="17" r="3" fill="#1e6f72"/><circle cx="51" cy="17" r="3" fill="#1e6f72"/>
+ <path d="M39 40v8c0 9 6 15 13 15 5 0 8-3 8-8" fill="none" stroke="#1e6f72" stroke-width="3.2" stroke-linecap="round"/>
+ <circle cx="60" cy="51" r="4.6" fill="#c4e5dd" stroke="#1e6f72" stroke-width="2.5"/>
+</svg>

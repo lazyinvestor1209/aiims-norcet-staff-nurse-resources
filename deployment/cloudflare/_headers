@@ -45,6 +45,115 @@ https://sarkaripe.pages.dev/robots.txt
 https://sarkaripe.pages.dev/sitemap.xml
   ! X-Robots-Tag
 
+# Native chapter overview pages, exact canonical host and paths only.
+https://sarkaripe.pages.dev/nursing/anatomy-and-physiology/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/biochemistry-and-pathology/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/cardiovascular-system/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/child-health-nursing/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/communicable-and-tropical-diseases/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/community-health-nursing/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/emergency-and-critical-care-nursing/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/endocrine-system/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/eye-and-ent-nursing/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/fluids-electrolytes-and-acid-base/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/gastrointestinal-system/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/general-knowledge-and-aptitude/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/geriatric-nursing/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/gynecological-and-reproductive-nursing/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/hematology-and-blood-disorders/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/hepatobiliary-and-pancreatic-system/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/immunology-allergy-and-rheumatology/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/infection-control-and-microbiology/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/integumentary-system-and-burns/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/mental-health-nursing/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/musculoskeletal-system/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/neonatal-nursing/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/nervous-system/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/neurological-system/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/nursing-foundations/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/nursing-management-and-education/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/nursing-research-and-statistics/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/nutrition-and-dietetics/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/obstetric-and-midwifery-nursing/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/oncology-and-palliative-care/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/perioperative-nursing/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/pharmacology/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/professional-ethics-law-and-informatics/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/psychology-and-sociology/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/renal-and-urinary-system/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/nursing/respiratory-system/
+  ! X-Robots-Tag
+
 # The reader needs these assets for rendering, but raw copies are not landing pages.
 https://sarkaripe.pages.dev/source-cache/*
   X-Robots-Tag: noindex

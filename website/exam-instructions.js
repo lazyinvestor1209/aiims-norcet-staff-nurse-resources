@@ -1,0 +1,69 @@
+'use strict';
+/* Shared, read-only pre-test instructions. Starting a timed attempt remains the caller's job. */
+(()=>{
+ const NORCET_NOTICE='https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf';
+ const SSC_CGL_TIER1=Object.freeze({id:'ssc-cgl-2026-tier1',questions:100,minutes:60,sections:4,sectionQuestions:25,sectionMinutes:15,correctMarks:2,penalty:.5,subjects:Object.freeze(['General Intelligence and Reasoning','General Awareness','Quantitative Aptitude','English Comprehension']),notice:'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=25',noticeLabel:'SSC CGL 2026 notice, section 13.8',available:false});
+ function marks(n){return Math.abs(n-1/3)<1e-9?'⅓':String(n)}
+ function masterRules(p,mode){
+  const flexible=mode==='flexible',norcet=/^norcet-/.test(p.id||'');
+  const stage=p.id==='norcet-mains-practice'?'NORCET Mains · Stage II':p.id==='norcet-prelims-practice'?'NORCET Preliminary · Stage I':'Full mock test';
+  const rules=[
+   flexible?'Move between all questions and sections in either direction until the overall timer runs out. This mode is flexible practice, not the official sectional exam.':'You may navigate and change answers within the currently active section. Its time window runs in full; the next section opens automatically and earlier sections cannot be reopened.',
+   'Choose one answer per question. You may clear it or mark the question for review. The question navigator indicates answered and marked questions.',
+   'Saving and leaving does not pause the clock. Resume the same saved attempt from the mock series.',
+   'Submit when you are ready, or the test submits automatically when the overall time ends. Answers and explanations appear after submission.'
+  ];
+  return {modeLabel:flexible?'Flexible practice':'Strict exam simulation',stage,questions:p.questions,minutes:p.minutes,correctMarks:p.correctMarks??1,penalty:p.penalty,sections:p.sections,sectionQuestions:p.sectionQuestions,sectionMinutes:p.sectionMinutes,flexible,rules,notice:norcet?NORCET_NOTICE+(p.id==='norcet-mains-practice'?'#page=11':'#page=10'):null,noticeLabel:norcet?'AIIMS NORCET-11 Notice 103/2026 · exam pattern':null,disclaimer:'Independent exam-style practice by SarkariPe, not an official exam or official rank result.'};
+ }
+ function chapterRules(questions,minutes,penalty){
+  return {modeLabel:'Timed chapter practice',questions,minutes,correctMarks:1,penalty,flexible:true,rules:['All questions in this bank are available. Navigate freely, skip questions and change answers before you submit.','Choose one answer per question. You may clear it or bookmark a question for later revision.','Saving and exiting keeps your attempt, but the timer continues.','Submit manually or let the timer end; the test then shows your score, answers and explanations.'],disclaimer:'This is a timed practice bank with your selected duration and marking settings, not an official exam simulation.'};
+ }
+ function node(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n}
+ function open(config){
+  if(document.querySelector('dialog.exam-instructions[open]'))return;
+  const trigger=document.activeElement,dialog=node('dialog',undefined,'exam-instructions'),panel=node('div',undefined,'exam-instructions-panel');
+  dialog.setAttribute('aria-labelledby','exam-instructions-title');dialog.setAttribute('aria-describedby','exam-instructions-summary');
+  let started=false,page=1,chosen=config.initialMode||'default',current=config.modeOptions?.[chosen]||config;
+  const heading=(title,subtitle)=>{const head=node('header',undefined,'exam-instructions-head');head.append(node('span','Step '+page+' of 2','exam-instructions-badge'));const h=node('h2',title,'exam-instructions-title');h.id='exam-instructions-title';h.tabIndex=-1;const desc=node('p',subtitle,'exam-instructions-paper');desc.id='exam-instructions-summary';head.append(h,desc);panel.append(head);return h};
+  const button=(label,callback,cls)=>{const b=node('button',label,cls);b.type='button';b.addEventListener('click',callback);return b};
+  function render(){
+   panel.replaceChildren();current=config.modeOptions?.[chosen]||config;
+   let h;
+   if(page===1){
+    h=heading('General instructions','Read these before you start. The timer has not started.');
+    const rules=node('section',undefined,'exam-instructions-rules');rules.append(node('h3','How to answer'));
+    const list=node('ol');const steps=['Choose one option for each question. Your selection is saved automatically; use Clear answer if you change your mind.','Use Previous, Next or the question navigator to revisit questions permitted by your chosen mode.','Leave questions unanswered if you are unsure. You can review before submitting.',config.master?'Use Mark for review to flag a question. You can remove the mark at any time while the question is available.':'Use the bookmark icon to save a question for later revision.'];
+    for(const s of steps)list.append(node('li',s));rules.append(list);panel.append(rules);
+    const palette=node('section',undefined,'exam-instructions-rules');palette.append(node('h3','Question navigator'));
+    const legend=node('ul',undefined,'exam-instructions-legend');const examples=[['1','unanswered','Unanswered'],['2','answered','Answered'],...(config.master?[['3','review','Marked for review']]:[]),['4','current','Current question']];
+    for(const [number,state,label] of examples){const item=node('li'),sample=node('span',number,'exam-instructions-sample '+state);sample.setAttribute('aria-hidden','true');item.append(sample,node('span',label));legend.append(item)}
+    palette.append(legend);panel.append(palette);
+    const foot=node('div',undefined,'exam-instructions-buttons');foot.append(button('Cancel',()=>dialog.close()),button('Next',()=>{page=2;render()},'exam-instructions-start'));panel.append(foot);
+   }else{
+    h=heading(config.title||'Timed test',current.stage||current.modeLabel);
+    if(config.modeOptions){const modes=node('fieldset',undefined,'exam-instructions-modes');modes.append(node('legend','Test mode'));for(const [key,mode] of Object.entries(config.modeOptions)){const label=node('label'),input=node('input');input.type='radio';input.name='exam-instructions-mode';input.value=key;input.checked=key===chosen;input.addEventListener('change',()=>{chosen=key;render();panel.querySelector('input[name=exam-instructions-mode]:checked')?.focus()});label.append(input,node('span',mode.modeLabel));modes.append(label)}panel.append(modes)}
+    const facts=node('dl',undefined,'exam-instructions-facts');
+    const fact=(label,value)=>{const cell=node('div');cell.append(node('dt',label),node('dd',value));facts.append(cell)};
+    fact('Questions',String(current.questions));fact('Time limit',current.minutes+' min');fact('Maximum marks',String(current.questions*current.correctMarks));fact('Correct answer','+'+marks(current.correctMarks));fact('Incorrect answer',current.penalty>0?'−'+marks(current.penalty):'0');fact('Unanswered','0');
+    panel.append(facts);
+    if(current.sections)panel.append(node('p',current.sections+' sections × '+current.sectionQuestions+' questions'+(current.flexible?' · one overall timer':' · '+current.sectionMinutes+' minutes per section'),'exam-instructions-format'));
+    const rules=node('section',undefined,'exam-instructions-rules');rules.append(node('h3','Timing and navigation'));const list=node('ul');for(const rule of current.rules||[])list.append(node('li',rule));rules.append(list);panel.append(rules);
+    if(current.notice){const ref=node('a',current.noticeLabel||'Official exam notice');ref.href=current.notice;ref.target='_blank';ref.rel='noopener noreferrer';panel.append(ref)}
+    const saved=typeof config.savedNotice==='function'?config.savedNotice(chosen):config.savedNotice;
+    if(saved)panel.append(node('p',saved,'exam-instructions-saved'));
+    panel.append(node('p',current.disclaimer,'exam-instructions-disclaimer'));
+    const controls=node('div',undefined,'exam-instructions-actions'),label=node('label',undefined,'exam-instructions-ack'),check=node('input'),ack=node('span','I have read and understood the instructions.');check.type='checkbox';label.append(check,ack);controls.append(label);
+    const actionRow=node('div',undefined,'exam-instructions-buttons'),start=button('I am ready to begin',()=>{if(started||!check.checked)return;started=true;start.disabled=true;dialog.close();config.onStart(chosen)},'exam-instructions-start');start.disabled=true;check.addEventListener('change',()=>{start.disabled=!check.checked});
+    actionRow.append(button('Previous',()=>{page=1;render()}),button('Cancel',()=>dialog.close()),start);controls.append(actionRow);panel.append(controls);
+   }
+   panel.scrollTop=0;dialog.scrollTop=0;h.focus({preventScroll:true});
+  }
+  dialog.append(panel);document.body.append(dialog);
+  dialog.addEventListener('close',()=>{dialog.remove();if(!started&&trigger?.isConnected)trigger.focus({preventScroll:true})},{once:true});
+  dialog.showModal();render();
+ }
+ function guest(){
+  const box=node('div',undefined,'exam-guest'),avatar=node('span',undefined,'exam-guest-avatar');avatar.setAttribute('aria-hidden','true');avatar.textContent='G';const label=node('div');label.append(node('strong','Guest'),node('small','Practice session'));box.append(avatar,label);return box;
+ }
+ window.SarkariPeExamInstructions=Object.freeze({open,masterRules,chapterRules,guest,SSC_CGL_TIER1});
+})();

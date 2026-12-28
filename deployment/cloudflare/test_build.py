@@ -26,8 +26,12 @@ class PackagingTest(unittest.TestCase):
             p = site / "exams" / "ssc" / "src" / "app.js"
             p.parent.mkdir(parents=True)
             p.write_text("SSC runtime")
+            landing=site / "nursing" / "nursing-foundations" / "index.html"
+            landing.parent.mkdir(parents=True)
+            landing.write_text("<h1>Nursing Foundations</h1>", encoding="utf-8")
+            (site / "nursing" / ".generated-chapter-landings").write_text("internal marker")
             count, size = package(site, output, "candidate")
-            self.assertEqual(count, len(REQUIRED) + 4)
+            self.assertEqual(count, len(REQUIRED) + 5)
             self.assertGreater(size, 0)
             for name in REQUIRED:
                 self.assertEqual((site / name).read_bytes(), (output / name).read_bytes())
@@ -38,11 +42,16 @@ class PackagingTest(unittest.TestCase):
             self.assertIn("  X-Robots-Tag: noindex\n", headers)
             public = ("", "exams", "about", "editorial", "privacy", "terms", "contact",
                       "study-directory", "master-series", "robots.txt", "sitemap.xml")
+            chapter_ids = ["anatomy-and-physiology","biochemistry-and-pathology","cardiovascular-system","child-health-nursing","communicable-and-tropical-diseases","community-health-nursing","emergency-and-critical-care-nursing","endocrine-system","eye-and-ent-nursing","fluids-electrolytes-and-acid-base","gastrointestinal-system","general-knowledge-and-aptitude","geriatric-nursing","gynecological-and-reproductive-nursing","hematology-and-blood-disorders","hepatobiliary-and-pancreatic-system","immunology-allergy-and-rheumatology","infection-control-and-microbiology","integumentary-system-and-burns","mental-health-nursing","musculoskeletal-system","neonatal-nursing","nervous-system","neurological-system","nursing-foundations","nursing-management-and-education","nursing-research-and-statistics","nutrition-and-dietetics","obstetric-and-midwifery-nursing","oncology-and-palliative-care","perioperative-nursing","pharmacology","professional-ethics-law-and-informatics","psychology-and-sociology","renal-and-urinary-system","respiratory-system"]
+            public += tuple("nursing/" + chapter + "/" for chapter in chapter_ids)
+            self.assertTrue((output / "nursing/nursing-foundations/index.html").is_file())
+            self.assertFalse((output / "nursing/.generated-chapter-landings").exists())
             for path in public:
                 self.assertIn("https://sarkaripe.pages.dev/" + path +
                               "\n  ! X-Robots-Tag\n", headers)
             self.assertEqual(headers.count("! X-Robots-Tag"), len(public))
             self.assertNotIn("https://sarkaripe.pages.dev/*\n  ! X-Robots-Tag", headers)
+            self.assertNotIn("https://sarkaripe.pages.dev/nursing/*\n  ! X-Robots-Tag", headers)
             self.assertIn("https://sarkaripe.pages.dev/source-cache/*\n  X-Robots-Tag: noindex", headers)
             self.assertTrue((output / "exams/ssc/src/app.js").exists())
             for name in ("quiz.test.cjs", "build-site-data.py", ".env"):

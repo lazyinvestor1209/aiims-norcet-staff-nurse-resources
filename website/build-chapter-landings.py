@@ -1,0 +1,227 @@
+"""Generate useful, crawlable chapter overview HTML from the exact published inventory.
+
+The Markdown and compiled banks retain their historical identifiers. These pages
+are real public HTML, not per-question doorway pages or duplicate answer banks.
+"""
+from html import escape
+from pathlib import Path
+from urllib.parse import quote, urlsplit, parse_qs
+from html.parser import HTMLParser
+import json
+import re
+import shutil
+import tempfile
+from xml.etree import ElementTree as ET
+
+ORIGIN = "https://sarkaripe.pages.dev"
+# Editorially written study guidance, not clinical treatment instructions.
+GUIDES = {
+    "Anatomy-and-Physiology": ("Revise the structures and functions of the body together, from cells and tissues to organ systems. Relate normal physiology to changes you may observe while assessing a patient.", "Draw a simple organ-system pathway, identify its normal function, then explain how an abnormal finding might arise."),
+    "Biochemistry-and-Pathology": ("Connect basic biochemistry with disease processes. Organize revision around metabolism, cellular injury, inflammation and laboratory findings rather than treating every biochemical term as a separate fact.", "Compare the normal process with the abnormal process and record which test or symptom would help distinguish them."),
+    "Cardiovascular-System": ("Study circulation, cardiac assessment, common heart disorders and patient monitoring as connected topics. Give attention to recognizing deterioration and the nursing priorities behind cardiovascular observations.", "Practise separating a patient's symptoms, measured observations and the immediate nursing priority; review common rhythm and circulation terms."),
+    "Child-Health-Nursing": ("Build revision around child development, age-appropriate assessment, family-centred care and common pediatric conditions. Adapt nursing decisions to the child's developmental stage, not just an adult care plan scaled down.", "For each condition, identify the age group, signs requiring urgent assessment, family education and follow-up priorities."),
+    "Communicable-and-Tropical-Diseases": ("Study transmission, prevention, recognition and management principles for infections relevant to nursing practice. Keep disease-specific public health guidance separate from general infection-control principles.", "Create a comparison sheet of transmission routes, prevention measures and the need for referral or reporting."),
+    "Community-Health-Nursing": ("Review the work of nurses in primary care, community assessment, prevention, health promotion and Indian public health programmes. Connect programme knowledge to practical service delivery and referral.", "For each programme, identify the eligible population, the service offered and the responsibilities of the community health worker or nurse."),
+    "Emergency-and-Critical-Care-Nursing": ("Focus on the priorities of urgent assessment, resuscitation principles, close monitoring and escalation of deteriorating patients. Distinguish immediate safety actions from investigations and later treatment decisions.", "Use short scenarios to practise identifying the most urgent concern, calling for help and checking the patient's response."),
+    "Endocrine-System": ("Study hormone function, feedback mechanisms, diabetes care and other endocrine disorders together. Connect changes in assessment findings with the underlying condition and monitoring needs.", "Compare the signs of hormone excess and deficiency, then review which observation or test informs the next step."),
+    "Eye-and-ENT-Nursing": ("Revise assessment of the eye, ear, nose and throat alongside common disorders, sensory impairment and safe support for patients. Distinguish routine care from symptoms needing urgent specialist review.", "Compare symptoms across related conditions and note the purpose of each assessment or nursing intervention."),
+    "Fluids-Electrolytes-and-Acid-Base": ("Learn how fluid balance, electrolyte changes and acid-base interpretation relate to clinical monitoring. Use calculations in context rather than memorizing numbers without understanding their purpose.", "Work through fluid balance and interpretation examples step by step, noting units and the need to reassess abnormal findings."),
+    "Gastrointestinal-System": ("Study digestion and absorption, common gastrointestinal disorders, nutritional implications and nursing assessment. Connect the location of a problem with symptoms, investigations and supportive care.", "Compare fluid losses, abdominal symptoms and nutrition needs across common conditions; practise recognizing when further assessment is required."),
+    "General-Knowledge-and-Aptitude": ("Review general knowledge and aptitude separately from clinical nursing topics. Use this collection for examinations with a general component and check the applicable official exam notice before allocating study time.", "Practise short reasoning, calculation and general-awareness sets; review the method rather than memorizing a guessed option."),
+    "Geriatric-Nursing": ("Revise care of older adults with attention to functional ability, medicines, nutrition, mobility, communication and safety. Consider independence and individual preferences alongside medical conditions.", "For each scenario, identify what changed from the person's usual function and the support needed to maintain dignity and safety."),
+    "Gynecological-and-Reproductive-Nursing": ("Study reproductive health, common gynecological conditions, counselling and appropriate assessment. Keep prevention, symptom recognition and referral decisions distinct.", "Compare reproductive health conditions by presentation, the purpose of assessment and the patient's education needs."),
+    "Hematology-and-Blood-Disorders": ("Connect the function of blood cells and clotting with common hematological conditions, monitoring and transfusion-related nursing responsibilities. Pay attention to the meaning of laboratory findings.", "Build a comparison of anemia, bleeding and clotting disorders, including the reason for monitoring and safety checks."),
+    "Hepatobiliary-and-Pancreatic-System": ("Revise the roles of the liver, bile ducts, gallbladder and pancreas, then connect those functions to common disease presentations and supportive nursing care.", "Organize revision by organ, symptom pattern, nutritional concern and assessment findings instead of learning isolated terms."),
+    "Immunology-Allergy-and-Rheumatology": ("Study immune responses, allergic disorders, inflammatory and rheumatological conditions with a focus on assessment, observation and the effect of disease on everyday function.", "Compare different immune mechanisms and the nursing observations that would prompt review, particularly when symptoms change."),
+    "Infection-Control-and-Microbiology": ("Learn the relationship between microorganisms, routes of spread, standard precautions, hand hygiene and safe clinical practice. Review why each preventive action is appropriate for a particular situation.", "Use clinical scenarios to distinguish routine precautions, added precautions and correct handling of equipment or specimens."),
+    "Integumentary-System-and-Burns": ("Revise skin assessment, wound care, pressure injury and burns together. Understand the role of assessment, prevention, monitoring and patient comfort in maintaining skin integrity.", "Compare wound descriptions, risk factors and observation priorities; focus on what should be assessed before selecting a care approach."),
+    "Mental-Health-Nursing": ("Study therapeutic communication, mental health assessment, common psychiatric conditions, safety and recovery-oriented support. Keep a person's experience and individual needs central to revision.", "Practise choosing supportive communication and distinguishing routine care from a situation requiring urgent risk assessment."),
+    "Musculoskeletal-System": ("Revise the structure and function of bones, joints and muscles, common injuries and mobility-related nursing care. Connect assessment findings with safe movement and rehabilitation.", "Compare typical presentations of bone, joint and soft-tissue disorders and review the purpose of neurovascular checks."),
+    "Neonatal-Nursing": ("Focus on transition after birth, newborn assessment, feeding, thermoregulation and common neonatal concerns. Relate the newborn's age and condition to appropriate monitoring and support.", "Practise identifying newborn observations, developmental context, family education and when specialist assessment is needed."),
+    "Nervous-System": ("Start with neurons, central and peripheral nervous system organization, cranial nerves and normal sensory and motor function. Use these foundations to support later neurological nursing revision.", "Trace a normal signal pathway and identify the function of the related structure before reviewing a clinical scenario."),
+    "Neurological-System": ("Review neurological disorders, changes in consciousness, seizure care and neurological assessment. Connect findings with changes in function and the need for monitoring or escalation.", "Practise describing neurological findings clearly, distinguishing baseline from a new change and identifying the next nursing priority."),
+    "Nursing-Foundations": ("Study the principles underpinning safe nursing care: assessment, care planning, communication, medication and procedure safety, documentation and daily patient support. Build confident fundamentals before tackling complex clinical scenarios.", "For each skill, explain its purpose, the safety checks before it begins, and the observations or documentation needed afterward."),
+    "Nursing-Management-and-Education": ("Review organization of nursing services, leadership, delegation, supervision and learning principles. Connect professional responsibilities to safe team work and patient education.", "Use workplace examples to distinguish planning, coordination, accountability and evaluation."),
+    "Nursing-Research-and-Statistics": ("Study research designs, sampling, basic statistics, evidence interpretation and ethical research practice. Learn why a method is selected and what conclusions its results support.", "Work through examples of variable types, study design selection and simple calculations; explain the interpretation in your own words."),
+    "Nutrition-and-Dietetics": ("Review nutrients, balanced intake, nutritional assessment and dietary support in common clinical conditions. Link a person's nutritional needs to their age, health and ability to eat safely.", "Compare dietary goals and monitoring needs across conditions, and practise simple nutrition calculations when relevant."),
+    "Obstetric-and-Midwifery-Nursing": ("Study antenatal, intrapartum and postnatal care alongside maternal assessment, newborn considerations and safe referral. Organize revision by stage of pregnancy and birth.", "For each stage, identify routine observations, warning signs, support for the woman and the appropriate escalation pathway."),
+    "Oncology-and-Palliative-Care": ("Review cancer care, treatment-related nursing observations, comfort, communication and palliative support. Keep symptom management and the person's preferences alongside disease knowledge.", "Compare treatment side effects and monitoring needs; include comfort measures, coordination and communication in scenario revision."),
+    "Perioperative-Nursing": ("Study care before, during and after procedures, including preparation, verification, infection prevention, monitoring and recovery. Understand the reason for each safety step.", "Separate preoperative checks, intraoperative responsibilities and postoperative observations; review how information is handed over."),
+    "Pharmacology": ("Focus on medicine classes, their purpose, adverse effects, administration and the nursing checks that support safe use. Connect medication knowledge to assessment and monitoring.", "For each medicine class, revise its usual indication, important safety considerations and the observation that would prompt clarification or review."),
+    "Professional-Ethics-Law-and-Informatics": ("Study professional accountability, informed consent, confidentiality, ethical decisions, documentation and safe handling of clinical information. Keep legal duties and clinical responsibilities distinct.", "Use scenarios to identify whose decision is required, what information should be protected and the correct escalation or documentation pathway."),
+    "Psychology-and-Sociology": ("Review human behaviour, learning, memory, motivation, development and social influences on health. Connect the terms to patient communication, education and care.", "Use everyday examples to distinguish similar psychological or social concepts, then explain them in your own words."),
+    "Renal-and-Urinary-System": ("Study kidney function, urinary assessment, fluid balance and common renal or urinary conditions. Connect changes in output and laboratory findings to nursing monitoring and referral.", "Compare renal and urinary presentations, record the purpose of each observation and practise interpreting trends rather than isolated measurements."),
+    "Respiratory-System": ("Review breathing mechanics, gas exchange, common respiratory disorders and nursing assessment. Connect oxygenation and ventilation findings with supportive care, monitoring and escalation.", "Use scenarios to distinguish impaired oxygenation from ventilation problems, review respiratory observations, and identify the priority for reassessment."),
+}
+ROUTE_PREFIX = "../../"
+MARKER = ".generated-chapter-landings"
+
+
+def e(value):
+    return escape(str(value), quote=True)
+
+
+def slug(chapter):
+    if not re.fullmatch(r"[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*", chapter):
+        raise ValueError("Invalid chapter identifier")
+    return chapter.lower()
+
+
+def doc_href(path):
+    # Legacy interactive source identities continue to work; clean public URLs
+    # belong to the static overview pages. No raw file URL is exposed.
+    return ROUTE_PREFIX + "?doc=" + quote(path, safe="")
+
+
+class OverviewParser(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.links = []
+        self.canonicals = []
+        self.headings = 0
+        self.description = []
+        self.scripts = 0
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "a":
+            self.links.append(a.get("href", ""))
+        elif tag == "link" and a.get("rel") == "canonical":
+            self.canonicals.append(a.get("href"))
+        elif tag == "h1":
+            self.headings += 1
+        elif tag == "meta" and a.get("name") == "description":
+            self.description.append(a.get("content"))
+        elif tag == "script":
+            self.scripts += 1
+
+
+def build(site):
+    metrics = json.loads((site / "study-metrics.json").read_text(encoding="utf-8"))
+    catalog = json.loads((site / "site-catalog.json").read_text(encoding="utf-8"))
+    directories = catalog["directories"]
+    chapters = metrics["chapters"]
+    ids = [c["id"] for c in chapters]
+    if len(ids) != len(set(ids)) or set(ids) != set(GUIDES):
+        raise ValueError("Review the editorial chapter guides before publishing a changed chapter list")
+    if len({slug(c) for c in ids}) != len(ids):
+        raise ValueError("Duplicate public chapter URL")
+    directory = (site / "study-directory.html").read_text(encoding="utf-8")
+    footer = re.search(r"<footer\b[\s\S]*?</footer>", directory).group()
+    footer = re.sub(r'(href|src)="\./', r'\1="../../', footer)
+    directory_parser = OverviewParser()
+    directory_parser.feed(directory)
+    wanted = { "./nursing/" + slug(c) + "/" for c in ids }
+    if not wanted.issubset(set(directory_parser.links)):
+        raise ValueError("A public chapter page is missing its directory link")
+    locations = [p.text for p in ET.parse(site/"sitemap.xml").iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
+    chapter_locations = {ORIGIN + "/nursing/" + slug(c) + "/" for c in ids}
+    if len(locations) != len(set(locations)) or {p for p in locations if p.startswith(ORIGIN+"/nursing/")} != chapter_locations or any("?doc=" in p for p in locations):
+        raise ValueError("Canonical chapter sitemap does not match the static landing inventory")
+
+    def exists(path):
+        if not path.startswith("Chapters/") or any(part in (".", "..") for part in path.split("/")):
+            return False
+        if path.endswith("/"):
+            return path.rstrip("/") in directories
+        return path.endswith(".md") and (site/"source-cache"/path).is_file()
+
+    def doc_link(path, label):
+        if not exists(path):
+            raise ValueError("Missing chapter study destination: " + path)
+        return f'<a href="{e(doc_href(path))}">{e(label)}</a>'
+
+    def section(chapter, heading, categories, folder, labels):
+        records = [r for r in chapter["records"] if r["category"] in categories and r["scoreable"] > 0]
+        if not records:
+            return ""
+        count = sum(r["scoreable"] for r in records)
+        lead = f'<h2>{e(heading)}</h2><p>{count:,} scoreable question slots in {len(records):,} available {e(labels)}.</p>'
+        direct = "Chapters/" + chapter["id"] + "/" + folder + "/"
+        if exists(direct):
+            lead += "<p>" + doc_link(direct, "Browse " + heading.lower()) + "</p>"
+        # A few representative *active* banks help a visitor choose what to study.
+        # Imported source titles are excluded from these examples.
+        samples = [r for r in records if r["category"] not in ("imported", "embedded")][:5]
+        if not samples:
+            samples = records[:1]
+        lead += "<ul>" + "".join("<li>" + doc_link(r["path"], r["title"]) + f' <small>({r["scoreable"]:,} questions)</small></li>' for r in samples) + "</ul>"
+        return lead
+
+    destination = site / "nursing"
+    if destination.is_symlink():
+        raise ValueError("Unsafe generated page destination")
+    if destination.exists() and not (destination/MARKER).is_file():
+        raise ValueError("Refusing to overwrite a non-generated nursing directory")
+
+    canonical_seen = set()
+    with tempfile.TemporaryDirectory(prefix="chapter-landings-", dir=site) as tmp:
+        stage = Path(tmp) / "nursing"
+        stage.mkdir()
+        (stage/MARKER).write_text("Generated by build-chapter-landings.py\n", encoding="utf-8")
+        for chapter in chapters:
+            ident, name = chapter["id"], chapter["name"]
+            intro, revision = GUIDES[ident]
+            canonical = ORIGIN + "/nursing/" + slug(ident) + "/"
+            description = f"{name} revision for NORCET and Staff Nurse preparation. " + intro.split(". ")[0] + "."
+            overview = "Chapters/" + ident + "/README.md"
+            video_ids = {v["id"] for v in metrics["videoCatalog"].get(ident, []) if v["kind"] == "theory"}
+            theory_path = "Chapters/" + ident + "/Concepts/"
+            theory = ""
+            if exists(theory_path):
+                text = f"{len(video_ids)} linked theory videos. " if video_ids else ""
+                theory = "<h2>Theory and revision</h2><p>" + text + "Start with the available learning resources and make short revision notes.</p><p>" + doc_link(theory_path, "Browse theory and revision resources") + "</p>"
+            study = section(chapter, "Practice MCQs", ("mcq","imported","embedded"), "MCQs", "practice collections")
+            mocks = section(chapter, "Chapter mock tests", ("mock",), "Mock-Tests", "mock tests")
+            pyq = section(chapter, "Previous-year question practice", ("pyq",), "Previous-Year-Questions", "collections")
+            if pyq:
+                pyq += '<p>Reported previous-year practice is labelled according to its evidence; not every item is an authenticated official paper.</p>'
+            if not any((theory, study, mocks, pyq)):
+                raise ValueError("No meaningful chapter resources: " + ident)
+            html = f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{e(name)} | Nursing MCQs &amp; Revision | SarkariPe</title>
+<meta name="description" content="{e(description)}"><link rel="canonical" href="{e(canonical)}">
+<link rel="icon" href="../../favicon.svg?v=2-sarkaripe"><link rel="stylesheet" href="../../studio.css?v=3-studio-compact"><link rel="stylesheet" href="../../community-footer.css?v=1">
+</head><body class="policy-page"><header class="policy-header"><div><a class="policy-brand" href="../../?exam=nursing"><img src="../../favicon.svg?v=2-sarkaripe" width="32" height="32" alt=""><span>Sarkari<span class="brand-accent">Pe</span></span><span class="policy-brand-context">Nursing</span></a><a class="policy-navlink" href="../../study-directory.html">Chapter directory</a></div></header>
+<main class="policy-main"><article class="policy-article">
+<nav aria-label="Breadcrumb"><a href="../../?exam=nursing">Nursing</a> / <a href="../../study-directory.html">Chapter directory</a> / {e(name)}</nav>
+<h1>{e(name)}</h1><p>{e(intro)}</p>
+<p>{doc_link(overview, "Open interactive chapter")}</p>
+{theory}{study}{mocks}{pyq}
+<h2>How to revise this chapter</h2><p>{e(revision)}</p><p>Review the explanation after each answer. Revisit mistakes before moving on to timed practice. The interactive study workspace retains your existing study progress on this browser.</p>
+<p><a href="../../master-series.html">Browse full NORCET mock series</a> · <a href="../../study-directory.html">All chapters</a></p>
+<p>Independent educational study resource, not an official examination or clinical care service. <a href="../../editorial.html">Editorial policy</a> · <a href="../../contact.html">Report a question or source concern</a>.</p>
+</article></main>{footer}</body></html>
+"""
+            p = OverviewParser()
+            p.feed(html)
+            if p.headings != 1 or p.canonicals != [canonical] or canonical in canonical_seen or p.description != [description] or p.scripts:
+                raise ValueError("Invalid static HTML landing metadata: " + ident)
+            canonical_seen.add(canonical)
+            for href in p.links:
+                url = urlsplit(href)
+                if url.netloc:
+                    if url.scheme != "https":
+                        raise ValueError("Unsafe external link")
+                    continue
+                if url.query:
+                    params = parse_qs(url.query)
+                    if "doc" in params and not exists(params["doc"][0]):
+                        raise ValueError("Invalid interactive link: " + href)
+                if url.path and url.path != "../../":
+                    if not url.path.startswith("../../") or not (site / url.path[6:]).is_file():
+                        raise ValueError("Invalid static link: " + href)
+            out = stage / slug(ident)
+            out.mkdir()
+            (out/"index.html").write_text(html, encoding="utf-8")
+        if len(canonical_seen) != len(ids):
+            raise ValueError("Unexpected static chapter count")
+        if destination.exists():
+            shutil.rmtree(destination)
+        stage.rename(destination)
+    print(f"STATIC CHAPTER LANDINGS: {len(ids)} distinct native HTML pages; all local links validated", flush=True)
+
+
+if __name__ == "__main__":
+    build(Path(__file__).resolve().parent)

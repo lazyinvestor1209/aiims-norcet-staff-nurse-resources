@@ -11,6 +11,12 @@
  const getPreference=()=>{try{const id=global.localStorage.getItem(preferenceKey);return valid(id)?id:'all'}catch{return 'all'}};
  function setPreference(id){if(!valid(id))return false;try{global.localStorage.setItem(preferenceKey,id)}catch{}return true}
  const pages=['home','library','mocks','progress','metrics','saved','resume'];
+ // Only known chapter overviews consolidate to the real public HTML pages.
+ const publicChapters=new Set(["Anatomy-and-Physiology","Biochemistry-and-Pathology","Cardiovascular-System","Child-Health-Nursing","Communicable-and-Tropical-Diseases","Community-Health-Nursing","Emergency-and-Critical-Care-Nursing","Endocrine-System","Eye-and-ENT-Nursing","Fluids-Electrolytes-and-Acid-Base","Gastrointestinal-System","General-Knowledge-and-Aptitude","Geriatric-Nursing","Gynecological-and-Reproductive-Nursing","Hematology-and-Blood-Disorders","Hepatobiliary-and-Pancreatic-System","Immunology-Allergy-and-Rheumatology","Infection-Control-and-Microbiology","Integumentary-System-and-Burns","Mental-Health-Nursing","Musculoskeletal-System","Neonatal-Nursing","Nervous-System","Neurological-System","Nursing-Foundations","Nursing-Management-and-Education","Nursing-Research-and-Statistics","Nutrition-and-Dietetics","Obstetric-and-Midwifery-Nursing","Oncology-and-Palliative-Care","Perioperative-Nursing","Pharmacology","Professional-Ethics-Law-and-Informatics","Psychology-and-Sociology","Renal-and-Urinary-System","Respiratory-System"]);
+ function overviewCanonical(path){
+  const m=/^Chapters\/([^/]+)\/README\.md$/.exec(path||'');
+  return m&&publicChapters.has(m[1])?'/nursing/'+m[1].toLowerCase()+'/':null;
+ }
  function viewOf(params,hash=''){
   if(params.get('doc'))return 'reader';
   for(const key of ['progress','metrics','library','saved','resume','mocks'])if(params.get(key)==='1')return key;
@@ -24,7 +30,7 @@
   const view=master?'mocks':viewOf(p,url.hash);
   // Legacy resource URLs identify their owner, even if a different family is selected.
   if(master||doc)return {id:'nursing',view,explicit:null,legacy:true};
-  if(explicit)return {id:explicit,view:explicit==='all'&&['library','mocks'].includes(view)?'home':view,explicit,legacy:false};
+  if(explicit)return {id:explicit,view:explicit==='all'&&view==='library'?'home':view,explicit,legacy:false};
   if(view!=='home'||url.hash==='#daily-study')return {id:'nursing',view,explicit:null,legacy:true};
   if(/\/exams\.html$/.test(path))return {id:'all',view:'home',explicit:null,legacy:false};
   return {id:valid(preference)?preference:'all',view:'home',explicit:null,legacy:false};
@@ -33,7 +39,7 @@
   if(!valid(id))id='all';
   if(!pages.includes(view))view='home';
   const q=new URLSearchParams({exam:id});
-  if(id==='all'&&['library','mocks'].includes(view))view='home';
+  if(id==='all'&&view==='library')view='home';
   if(id==='nursing'&&view==='mocks')return './master-series.html';
   if(view!=='home')q.set(view,'1');
   for(const [key,value] of Object.entries(extra))if(key!=='exam'&&value!==null&&value!==undefined)q.set(key,String(value));
@@ -47,14 +53,17 @@
   const pending=selection.id==='ssc'&&!family('ssc')?.available;
   const privateView=privateViews.includes(selection.view);
   let canonical=new URL(selection.id==='nursing'?'/':'/exams',origin);
-  if(selection.view==='reader'){canonical.searchParams.set('doc',p.get('doc'));}
+  const chapterLanding=selection.view==='reader'?overviewCanonical(p.get('doc')):null;
+  const privateReader=selection.view==='reader'&&!chapterLanding;
+  if(chapterLanding)canonical=new URL(chapterLanding,origin);
+  else if(selection.view==='reader'){canonical.searchParams.set('doc',p.get('doc'));}
   else{
    canonical.searchParams.set('exam',selection.id);
    if(selection.view!=='home'&&pages.includes(selection.view)&&!privateView)canonical.searchParams.set(selection.view,'1');
   }
   let link=head.querySelector('link[rel="canonical"]');if(!link){link=d.createElement('link');link.rel='canonical';head.append(link);}link.href=canonical.href;
   let robots=head.querySelector('meta[name="robots"]');
-  if(pending||privateView){if(!robots){robots=d.createElement('meta');robots.name='robots';head.append(robots);}robots.content='noindex, follow';}
+  if(pending||privateView||privateReader){if(!robots){robots=d.createElement('meta');robots.name='robots';head.append(robots);}robots.content='noindex, follow';}
   const desc=head.querySelector('meta[name="description"]');
   if(desc&&selection.id==='ssc')desc.content=pending?'Explore upcoming SSC exam preparation on SarkariPe. SSC study resources are being prepared.':'Explore SSC exam preparation on SarkariPe.';
   else if(desc&&selection.id==='all')desc.content='Choose your SarkariPe exam workspace. Free NORCET and Staff Nurse practice, with SSC preparation planned.';

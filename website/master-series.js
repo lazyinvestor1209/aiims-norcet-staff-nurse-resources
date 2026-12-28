@@ -118,8 +118,8 @@
    if(p.general)card.append(node('p','80 nursing + 20 general knowledge/aptitude','muted'));
    const buttons=node('div',undefined,'buttons');
    if(active)buttons.append(btn(stillRunning?'Resume timed attempt':'View past attempt',()=>open(r,'resume'),'primary'));
-   if(!archived)buttons.append(btn('Start new test',()=>open(r,'new',null,flexibleRecord(r)?'flexible':'strict'),'primary'));
-   if(flexibleRecord(r)&&!archived)buttons.append(btn('Start strict simulation',()=>open(r,'new'),'strict-simulation-button'));
+   if(!archived)buttons.append(btn('Start new test',()=>previewTest(r,flexibleRecord(r)?'flexible':'strict'),'primary'));
+   if(flexibleRecord(r)&&!archived)buttons.append(btn('Start strict simulation',()=>previewTest(r,'strict'),'strict-simulation-button'));
    
    if(flexActive)buttons.append(btn(flexRunning?'Resume flexible practice':'View past flexible practice',()=>open(r,'resume',null,'flexible'),'flex-practice-button'));
    if(buttons.children.length)card.append(buttons);
@@ -137,6 +137,17 @@
   // Upcoming is an editorial status only: never add held/pending papers to the grid.
   const plannedMore=mains.length>0&&mains.length<100,heldMains=Array.isArray(series.held)&&series.held.some(r=>typeof r?.path==='string'&&/^Mock-Tests\/NORCET-Mains-Test-Series-\d{3}-160(?:-v(?:[2-9]|[1-9]\d))?\.md$/.test(r.path)&&!list.some(p=>p.path===r.path));
   if(plannedMore||heldMains){const upcoming=node('p',undefined,'series-upcoming');upcoming.append(node('strong','Upcoming'),node('span','More Mains mocks in preparation.'));catalog.append(upcoming)}
+ }
+ function previewTest(r,initialMode){
+  if(opening||r.archived===true)return;
+  const instructions=window.SarkariPeExamInstructions,p=series.profiles[r.profile];
+  if(!instructions||!p){say('Test instructions could not load. Refresh this page and try again.',true);return}
+  const modeOptions=flexibleRecord(r)?{flexible:instructions.masterRules(p,'flexible'),strict:instructions.masterRules(p,'strict')}:null;
+  const config={...instructions.masterRules(p,initialMode),title:r.title,master:true,modeOptions,initialMode,
+   savedNotice(mode){const saved=get(liveKey(r,mode),null);return validState(saved,r,mode)&&!saved.finishedAt&&!saved.convertedToFlexible?'A saved unfinished attempt exists in this mode. Starting a replacement requires confirmation. Your completed results are retained.':'Your completed results are retained. The timer starts only when the approved paper opens after you are ready.'},
+   onStart(mode){open(r,'new',null,mode)}
+  };
+  instructions.open(config)
  }
  async function open(r,mode,row,practiceMode='strict'){
   if(opening)return;
@@ -200,8 +211,9 @@
   if(flexible){const sectionNav=node('div',undefined,'buttons flex-section-controls');const back=btn('Previous section',()=>navigate(s.first-profile.sectionQuestions,s.index));back.disabled=s.index===0;const forward=btn('Next section',()=>navigate(s.last+1,s.index));forward.disabled=s.index===profile.sections-1;sectionNav.append(back,forward);box.append(sectionNav)}
   if(atSectionEnd&&!flexible){const finalSection=s.index===profile.sections-1,boundary=node('section',undefined,'section-end-note');boundary.id='section-end-note';boundary.setAttribute('aria-label','End of current section');const title=node('strong',finalSection?'Last question of the final section':'End of section '+(s.index+1)),count=node('p',undefined,'section-end-count');count.id='section-end-count';const message=node('p'),endClock=node('span',undefined,'section-end-clock');endClock.id='section-end-clock';endClock.setAttribute('role','timer');endClock.setAttribute('aria-label',finalSection?'Time until automatic exam submission':'Time until next section opens');message.append(node('span',finalSection?'The exam submits automatically in ':'Section '+(s.index+2)+' opens automatically in '),endClock,node('span','. Earlier sections stay locked. You can review this section until the timer ends.'));boundary.append(title,count,message);box.append(boundary)}
   exam.append(box);updateSectionEnd(s);
-  const nav=node('details',undefined,'review-panel');nav.open=true;nav.append(node('summary',flexible?'Question navigation · section '+(s.index+1)+' of '+profile.sections:'Question navigation · current section only'),node('p','Green: answered · Dashed: marked for review.','muted'));const palette=node('div',undefined,'palette');for(let i=s.first;i<=s.last;i++){const qi=bank[i],b=btn(String(i+1),()=>navigate(i,s.index));b.dataset.state=attempt.marked[qi.id]?'review':attempt.answers[qi.id]?'answered':'unanswered';b.setAttribute('aria-label','Question '+(i+1)+' '+b.dataset.state);if(i===current)b.setAttribute('aria-current','true');palette.append(b)}nav.append(palette);exam.append(nav);
-  const foot=node('div',undefined,'buttons');foot.append(btn(flexible?'Finish practice':'Finish exam',()=>{if(confirm(flexible?'Submit this flexible practice now? Unanswered questions receive zero.':'Submit the entire exam now? You cannot return to it. Unanswered questions receive zero.')&&sync())finish()},'primary'));exam.append(foot)
+  const sidebar=node('aside',undefined,'exam-palette-sidebar');sidebar.setAttribute('aria-label','Question navigation and submission');const guest=window.SarkariPeExamInstructions?.guest();if(guest)sidebar.append(guest);
+  const nav=node('details',undefined,'review-panel');nav.open=true;nav.append(node('summary',flexible?'Question navigation · section '+(s.index+1)+' of '+profile.sections:'Question navigation · current section only'),node('p','Green: answered · Dashed: marked for review.','muted'));const palette=node('div',undefined,'palette');for(let i=s.first;i<=s.last;i++){const qi=bank[i],b=btn(String(i+1),()=>navigate(i,s.index));b.dataset.state=attempt.marked[qi.id]?'review':attempt.answers[qi.id]?'answered':'unanswered';b.setAttribute('aria-label','Question '+(i+1)+' '+b.dataset.state);if(i===current)b.setAttribute('aria-current','true');palette.append(b)}nav.append(palette);sidebar.append(nav);
+  const foot=node('div',undefined,'buttons');foot.append(btn(flexible?'Finish practice':'Finish exam',()=>{if(confirm(flexible?'Submit this flexible practice now? Unanswered questions receive zero.':'Submit the entire exam now? You cannot return to it. Unanswered questions receive zero.')&&sync())finish()},'primary'));sidebar.append(foot);exam.append(sidebar)
  }
  function finish(){
   if(!attempt.finishedAt){endVisit(elapsed(attempt),true);if(attempt.timing){attempt.timing.durationMs=timeInExam(attempt,profile);if(modeOf(attempt)==='strict')attempt.timing.sectionElapsedMs=Object.fromEntries(Array.from({length:profile.sections},(_,i)=>[i,sectionElapsed(attempt.timing.durationMs,profile,i)]))}attempt.finishedAt=Math.min(elapsed(attempt),attempt.start+profile.minutes*60000);attempt.lastSeen=Math.max(attempt.lastSeen,attempt.finishedAt);attempt.outcome=scoreBank(bank,attempt.answers,profile.penalty);const subjects=subjectResults(bank,attempt);if(subjects)attempt.subjects=subjects;const mode=modeOf(attempt),rows=getHistory(record,mode).filter(a=>a.id!==attempt.id);const historySaved=put(historyKey(record,mode),[{...attempt},...rows]),liveSaved=put(liveKey(record,mode),attempt);if(historySaved||liveSaved)window.NursingStreak?.persistAnswerEvents?.(record.path,bank,attempt.answerActivity,attempt.id,{selected:attempt.answers,finished:true})}
