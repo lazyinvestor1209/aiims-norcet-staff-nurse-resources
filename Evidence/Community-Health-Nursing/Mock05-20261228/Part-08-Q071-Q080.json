@@ -1,0 +1,212 @@
+[
+  {
+    "id": "CHN-M05-20261228-071",
+    "difficulty": "Easy",
+    "key": "C",
+    "objective": "Brucellosis occupational protection",
+    "stem": "A worker helps with deliveries of farm animals in an area where brucellosis occurs. Which protective practice should the community nurse reinforce?",
+    "options": [
+      "Handle reproductive tissues with bare hands",
+      "Use the same cloth for animal work and preparing food",
+      "Use suitable gloves and protective clothing when handling birth tissues",
+      "Wash equipment only at the end of the week"
+    ],
+    "rationales": [
+      "Infected reproductive tissues may expose workers to Brucella organisms.",
+      "Using contaminated material in food preparation can transfer infection risks.",
+      "Animal placenta and birth secretions can carry infection. Appropriate protective barriers help reduce occupational exposure.",
+      "Hygiene should be maintained during animal work according to approved procedures rather than postponed for prolonged periods."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/uploads/pdf/COH2.pdf#page=68",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-072",
+    "difficulty": "Medium",
+    "key": "D",
+    "objective": "Brucellosis exposure history",
+    "stem": "A livestock worker reports prolonged unexplained fever and joint pain. The worker recently assisted with animal births. What is the best community nursing action?",
+    "options": [
+      "Assume the symptoms are due to hard physical work",
+      "Wait for another worker to develop similar symptoms",
+      "Provide nutritional advice only",
+      "Arrange clinical assessment and communicate the specific livestock exposure history"
+    ],
+    "rationales": [
+      "Joint symptoms do not exclude a zoonotic infection when fever and relevant exposure are present.",
+      "Delay may postpone diagnosis and treatment.",
+      "Nutrition advice is not an adequate response to prolonged fever.",
+      "Unexplained fever, joint pain and occupational contact with birth tissues warrant assessment for brucellosis and other causes."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/uploads/pdf/COH2.pdf#page=68",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-073",
+    "difficulty": "Difficult",
+    "key": "A",
+    "objective": "Brucellosis animal reservoir control",
+    "stem": "A dairy community reports repeated human brucellosis cases despite education about personal protection. Veterinary teams find infection among local livestock. Which coordinated intervention addresses the underlying reservoir?",
+    "options": [
+      "Support authorized veterinary vaccination and infection-control measures for livestock alongside ongoing human prevention",
+      "Introduce routine human brucellosis vaccination as the sole strategy",
+      "Stop livestock surveillance because human education is already established",
+      "Treat human cases only and assume animal infection will disappear"
+    ],
+    "rationales": [
+      "Reducing infection among livestock lowers the source of human exposure. Occupational hygiene and food safety should continue.",
+      "No routine approved human brucellosis vaccine is available to replace these prevention measures.",
+      "Animal disease information is central to controlling the reservoir.",
+      "Human treatment is important but does not itself remove infection from livestock."
+    ],
+    "source": "https://www.who.int/news-room/fact-sheets/detail/brucellosis",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-074",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Scrub typhus protective clothing",
+    "stem": "A community nurse gives practical advice to workers entering scrub vegetation in a scrub typhus risk area. Which clothing choice helps reduce contact with the vector?",
+    "options": [
+      "Shorts and open sandals",
+      "Long trousers, full-sleeved clothing, socks and suitable shoes",
+      "Bare feet to avoid sweating",
+      "A head cover with the legs and arms exposed"
+    ],
+    "rationales": [
+      "Exposed skin and feet are more accessible to mites.",
+      "Covering the body reduces exposed skin during work in mite-infested vegetation. Other recommended precautions remain important.",
+      "Bare feet increase contact with vegetation and ground surfaces.",
+      "A head cover alone leaves other body areas exposed."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/uploads/pdf/COH2.pdf#page=48",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-075",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "KFD monkey mortality surveillance signal",
+    "stem": "A frontline health worker in a Kyasanur forest disease risk area learns that several monkeys have been found dead near a village-used forest patch. What public health response is appropriate?",
+    "options": [
+      "Wait for laboratory-confirmed human illness before alerting the surveillance team",
+      "Investigate only the village water supply",
+      "Notify the appropriate authorities so targeted monkey and human surveillance can be initiated in the surrounding area",
+      "Assume the event is unrelated to human health because it affects wildlife"
+    ],
+    "rationales": [
+      "Monkey deaths can precede or accompany human KFD risk and warrant timely attention.",
+      "KFD is a tick-borne infection; water investigation alone does not address the warning signal.",
+      "Unusual monkey deaths in a risk area are a surveillance trigger under national guidance. Coordinated animal and human health action is appropriate.",
+      "Wildlife events may signal shared environmental risk for people."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/NCDC_MOHFW/uploads/resource/1769335263_ZDPHI_Manual_2025_V2_06.11.2025.pdf#page=98",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-076",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "KFD high-risk forest area avoidance",
+    "stem": "A recent monkey death has been reported in a known Kyasanur forest disease risk area. What immediate advice should the community nurse give residents who routinely visit that location?",
+    "options": [
+      "Visit the area to see what happened",
+      "Take children there to observe the wildlife",
+      "Allow routine visits until human cases occur",
+      "Avoid the affected forest patch and follow official risk advice"
+    ],
+    "rationales": [
+      "Unnecessary entry may expose people to infected ticks.",
+      "Children should not be brought into a suspected high-risk location.",
+      "Prevention should not wait until human illness occurs.",
+      "Avoiding the reported hotspot helps reduce exposure while authorities assess the risk."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/04/Kyasanur-Forest-Disease-A-public-health-concern.pdf#page=8",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-077",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "Suspected anthrax carcass prevention",
+    "stem": "A farm animal dies suddenly in a community where anthrax is suspected. A resident proposes opening and butchering the animal. Which message should the nurse give?",
+    "options": [
+      "Do not open or butcher it; keep people away and report the event to the appropriate veterinary or health authorities",
+      "Open the animal first and report only if it looks infected",
+      "Allow residents to distribute the meat if they cook it",
+      "Ask residents to handle the carcass before the authorities arrive"
+    ],
+    "rationales": [
+      "Suspected infected carcasses can be a serious source of exposure. Leave assessment and appropriate management to authorized professionals.",
+      "Opening a suspected carcass can expose residents and increase environmental contamination.",
+      "Meat from a sick or unexpectedly dead animal should not be consumed.",
+      "Unnecessary handling increases exposure risk; trained authorities should manage the situation."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/uploads/pdf/COH2.pdf#page=83",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-078",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Avian influenza safe food preparation",
+    "stem": "During an avian influenza awareness session, a resident asks how eggs and poultry from healthy sources should be prepared. Which advice is appropriate?",
+    "options": [
+      "Consume raw eggs if they look fresh",
+      "Cook eggs and poultry thoroughly and follow safe food handling",
+      "Eat partially cooked poultry if it smells normal",
+      "Use poultry from sick animals if the skin is removed"
+    ],
+    "rationales": [
+      "A fresh appearance does not establish that a raw animal product is safe.",
+      "Proper handling and thorough cooking reduce foodborne hazards. Obtain food from suitable healthy sources.",
+      "Smell cannot establish the safety of inadequately cooked poultry.",
+      "Sick animals should not be used for human consumption."
+    ],
+    "source": "https://www.who.int/news-room/questions-and-answers/item/influenza-avian",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-079",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "Zoonotic influenza symptom reporting",
+    "stem": "A poultry worker develops fever and cough after recent contact with sick birds during a local avian influenza outbreak. Which advice should the community nurse give?",
+    "options": [
+      "Wait at home until several other workers also become ill",
+      "Attend the market as usual and seek help only if symptoms persist for a week",
+      "Seek medical care promptly and inform the clinician of the recent bird exposure",
+      "Request treatment for ordinary seasonal influenza without mentioning the animal contact"
+    ],
+    "rationales": [
+      "Possible zoonotic influenza requires timely assessment rather than waiting for more cases.",
+      "Delaying assessment and mixing with others may increase risks.",
+      "Symptoms after relevant animal exposure require prompt assessment. Exposure information helps guide appropriate infection control, testing and treatment.",
+      "Omitting the animal exposure may hinder recognition of a potentially important zoonotic illness."
+    ],
+    "source": "https://www.who.int/news-room/questions-and-answers/item/influenza-avian",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-080",
+    "difficulty": "Difficult",
+    "key": "D",
+    "objective": "One Health brucellosis cross-reporting",
+    "stem": "A block receives reports of unusual livestock abortions from veterinary field staff and prolonged febrile illness among workers from the same farms. Laboratory confirmation is still pending. Which surveillance action is the most useful?",
+    "options": [
+      "Keep each sector's information separate until all reports have laboratory confirmation",
+      "Treat the animal and human reports as unrelated because they come from different services",
+      "Record the animal reports only and stop human surveillance",
+      "Share relevant alert information through authorized human and animal health channels and coordinate investigation and referral"
+    ],
+    "rationales": [
+      "Waiting for every laboratory result can delay recognition of a potentially linked event.",
+      "The shared farm history warrants consideration of a zoonotic connection.",
+      "Both human and animal data are relevant and should be examined together.",
+      "Authorized cross-reporting helps connect the signals, support exposure control and ensure appropriate patient assessment without prematurely declaring a confirmed cause."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/uploads/pdf/NOHP2.pdf#page=35",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  }
+]
