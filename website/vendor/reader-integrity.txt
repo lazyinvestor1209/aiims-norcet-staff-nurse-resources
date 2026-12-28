@@ -1,0 +1,18 @@
+SarkariPe reader dependencies — exact pinned npm release bytes
+These files replace remote script URLs only. The existing marked/DOMPurify versions and sanitizer call/configuration are unchanged.
+For each package the downloaded official npm tarball matched its published SHA-512 integrity before extraction. Runtime JS SHA-256 also matched the formerly referenced jsDelivr asset byte-for-byte.
+
+marked 15.0.12 (MIT)
+Official tarball: https://registry.npmjs.org/marked/-/marked-15.0.12.tgz
+npm dist.integrity: sha512-8dD6FusOQSrpv9Z1rdNMdlSgQOIP880DHqnohobOmYLElGEqAL/JvxvuxZO16r4HtjTlfPRDC1hbvxC9dPN2nA==
+marked.min.js: SHA-256 3e7e7d7feb3e5d58cb6c804f68ab5c24cc7e5eb6270fd6e5cbb9124739217d0c; 39903 bytes
+LICENSE.md: SHA-256 8e3a3f82f59a60958f56ca08f445647c32a4733dc7ca6c2c46f6eb898471ab9c; 2942 bytes
+
+dompurify 3.4.17 ((MPL-2.0 OR Apache-2.0))
+Official tarball: https://registry.npmjs.org/dompurify/-/dompurify-3.4.17.tgz
+npm dist.integrity: sha512-B/pSlYVHQ58kqISD/yDjuJ1yfzI34m1gF4lAod2bwSRhiN4K5Cl3H8Af7hqB2PmTL911tdEudnnXn5FnhRoz0w==
+dist/purify.min.js: SHA-256 cd37898f9782adf54820c413191b5691803f0f137c799d6edcfd38523b4c2c31; 29828 bytes
+LICENSE: SHA-256 cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30; 11358 bytes
+LICENSE-MPL: SHA-256 fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85; 16726 bytes
+
+DOMPurify is dual-licensed; both official license texts are retained. Existing reader configuration sanitizes a string in default HTML mode; it does not use IN_PLACE, hooks, or PARSER_MEDIA_TYPE XHTML mode. Version upgrades are separate from this availability correction.
