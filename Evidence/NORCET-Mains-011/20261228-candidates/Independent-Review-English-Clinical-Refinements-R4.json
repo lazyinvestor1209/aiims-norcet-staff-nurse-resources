@@ -1,0 +1,84 @@
+{
+  "status": "Evidence-only clinical/source refinements to final English round-three candidates; unchanged correct index, candidate identity, difficulty and question objective. Independent clinical reviewer confirmed all10 keys; no scoring.",
+  "previousEnglishR3Blob": "ca1465750949e3a86a018e54855e4046a6bb5f57",
+  "replacements": [
+    {
+      "candidate": "NM11-129",
+      "reason": "Current July2026 UKKA exact same schedule; explicit baseline and at least6h plus higher-risk clinical qualifier without changing assessed hours3–6.",
+      "selected": {
+        "id": "NM11-129",
+        "d": "M",
+        "chapter": "Fluids-Electrolytes-and-Acid-Base",
+        "topic": "Glucose monitoring duration after insulin-glucose for acute hyperkalaemia",
+        "stem": "An adult has received a single prescribed insulin-glucose infusion for acute hyperkalaemia. Blood glucose values have been normal through the first two hours. Under the UK Kidney Association July 2026 guideline, which subsequent glucose monitoring plan should the nurse verify?",
+        "opts": [
+          "Continue hourly glucose checks at 3, 4, 5 and 6 hours.",
+          "Stop glucose checks at two hours because all early values were normal.",
+          "Repeat glucose only at 24 hours, unless the potassium rises.",
+          "Measure potassium hourly instead of glucose, because potassium predicts hypoglycaemia."
+        ],
+        "rationales": [
+          "Insulin can lower blood glucose for several hours. The UKKA July 2026 guideline requires glucose monitoring for at least six hours: baseline and every 30 minutes through the first two hours, then hourly through hour six. Normal early readings do not exclude delayed hypoglycaemia. A higher-risk patient, such as one receiving repeated insulin-glucose, may need longer monitoring as a separate clinical decision.",
+          "Hypoglycaemia can develop after the first two hours; initial normal glucose readings cannot exclude later events.",
+          "A single 24-hour check misses the period when delayed hypoglycaemia can occur.",
+          "Potassium and glucose answer different safety questions. A falling potassium does not establish that glucose remains safe."
+        ],
+        "src": "https://guidelines.ukkidney.org/wp-content/uploads/2026/06/FINAL-VERSION-UKKA-CLINICAL-PRACTICE-GUIDELINE-MANAGEMENT-OF-HYPERKALAEMIA-IN-ADULTS-UPDATED-JULY-2026.pdf#page=117",
+        "key": "A",
+        "position": 129
+      }
+    },
+    {
+      "candidate": "NM11-159",
+      "reason": "Exact NICE recommendation all visible lesions with consent and specialist plan; verified full guideline p311.",
+      "selected": {
+        "id": "NM11-159",
+        "d": "M",
+        "chapter": "Gynecological-and-Reproductive-Nursing",
+        "topic": "Excise visible endometriotic lesions with clinically indicated hysterectomy",
+        "stem": "A woman has confirmed endometriosis and refractory adenomyosis. After specialist assessment, hysterectomy has been recommended and she is discussing operative management. According to NICE NG73, what surgical plan should the nurse expect the specialist to discuss regarding the coexisting endometriosis?",
+        "opts": [
+          "Excise all visible endometriotic lesions during the same operation, with informed consent and individualized specialist planning.",
+          "Leave all visible lesions because removing the uterus always eliminates endometriosis.",
+          "Remove both ovaries in every patient regardless of preferences or risks.",
+          "Cancel hysterectomy because coexistence of endometriosis makes it contraindicated."
+        ],
+        "rationales": [
+          "If hysterectomy is clinically indicated, NICE recommends excision of all visible endometriotic lesions at the same operation. Endometriosis may exist outside the uterus; surgical planning and consent remain individualized.",
+          "Removing the uterus does not remove disease outside it. Visible lesions require consideration within the agreed plan.",
+          "Ovary removal is not automatic. Discuss its risks, benefits, alternatives and the patient's preferences with the surgical team.",
+          "Endometriosis does not itself contraindicate a clinically indicated hysterectomy. The specialist plans how to manage both conditions safely."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng73/evidence/full-guideline-pdf-4550371315#page=311",
+        "key": "A",
+        "position": 159
+      }
+    },
+    {
+      "candidate": "NM11-160",
+      "reason": "Exact NICE NG185 PDF page22 and lower-risk subsequent ischaemia/unstable distinction; same correct 72h threshold.",
+      "selected": {
+        "id": "NM11-160",
+        "d": "D",
+        "chapter": "Cardiovascular-System",
+        "topic": "Interpret predicted six-month mortality above 3% as early invasive assessment consideration in stable NSTEMI",
+        "stem": "The cardiology team has confirmed NSTEMI in two haemodynamically stable adults. Their established risk scores predict six-month mortality of 2.5% and 3.5%, respectively. Neither has an identified contraindication to angiography. Under NICE NG185, which planned approach reflects the risk threshold for invasive management?",
+        "opts": [
+          "For the adult at 3.5%, consider coronary angiography with follow-on PCI if indicated within 72 hours of first admission; individualize the plan for the lower-risk adult.",
+          "Both automatically require immediate angiography solely because any predicted mortality risk is present.",
+          "Only the adult at 2.5% meets the intermediate-or-higher risk threshold of more than 3%.",
+          "Wait at least two weeks for both adults before considering coronary angiography, regardless of changing clinical status."
+        ],
+        "rationales": [
+          "NICE suggests considering angiography within 72 hours from first admission for intermediate or higher risk, defined here as predicted six-month mortality above 3%, with no contraindication. The 3.5% score meets that threshold. The actual decision considers clinical status and treatment risks. For the lower-risk adult, subsequent or demonstrable myocardial ischaemia may support angiography; instability requires immediate reassessment and appropriate urgent management.",
+          "Very urgent invasive management can be indicated with clinical instability, but the question describes stable adults and a different risk-based timing recommendation.",
+          "2.5% is below the stated threshold; 3.5% is above it.",
+          "A fixed two-week wait could delay indicated treatment. Any clinical instability also requires urgent reassessment."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng185/resources/acute-coronary-syndromespdf-66142023361477#page=22",
+        "key": "A",
+        "position": 160
+      }
+    }
+  ]
+}
