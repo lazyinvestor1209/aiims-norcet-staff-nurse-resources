@@ -1,0 +1,85 @@
+{
+  "status": "Non-scoring replacement proposals; original candidate files unchanged",
+  "candidates": [
+    {
+      "id": "NM10-039",
+      "d": "M",
+      "chapter": "Integumentary-System-and-Burns",
+      "topic": "Localized edema technology adjunct standard skin assessment",
+      "stem": "A ward uses a device that detects focal edema in patients at risk of pressure injury. A nurse asks whether the device result can replace routine inspection and palpation. What is recommended by the 2026 International Guideline?",
+      "opts": [
+        "Use its findings alongside visual and tactile skin assessment.",
+        "Use the device findings as the sole assessment of pressure risk.",
+        "Reserve routine skin assessment until the device detects edema.",
+        "Use the device only after the skin has already broken down."
+      ],
+      "rationales": [
+        "The guideline supports using focal edema measurements as an additional tool when feasible. A device can identify early changes but does not replace clinical assessment.",
+        "Device results need clinical interpretation and are not a complete pressure-risk assessment.",
+        "Early inspection and palpation remain important even without a device alert.",
+        "The technology may detect early tissue changes before visible injury, so waiting for skin breakdown misses its prevention role."
+      ],
+      "src": "https://www.internationalguideline.com/advancedtech"
+    },
+    {
+      "id": "NM10-047",
+      "d": "M",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Birth Waiting Home scheduled ANC linkage",
+      "stem": "A clinically stable pregnant woman stays at an Indian Birth Waiting Home several days before her expected delivery. Her planned antenatal appointment falls during the stay. What should the BWH coordinator arrange under the 2026 operational guidelines?",
+      "opts": [
+        "Arrange attendance at the associated health facility for the planned ANC visit.",
+        "Replace the planned clinical appointment with a residential vital-sign check.",
+        "Defer routine ANC until the woman is transferred for delivery.",
+        "Ask the woman to return to her distant home solely for the existing appointment."
+      ],
+      "rationales": [
+        "A BWH provides accommodation and supportive monitoring. The coordinator ensures scheduled ANC is accessible at the linked health facility.",
+        "Residential monitoring supports but does not automatically replace clinical antenatal care.",
+        "The woman should continue planned care and seek earlier assessment if a danger sign develops.",
+        "Returning to a remote home can recreate transport barriers the BWH is designed to reduce."
+      ],
+      "src": "https://nhm.gov.in/pdf/2026/Guidelines-%20MH/BWH-Book.pdf#page=37"
+    },
+    {
+      "id": "NM10-056",
+      "d": "E",
+      "chapter": "Eye-and-ENT-Nursing",
+      "topic": "Tinnitus routine acoustic discomfort testing excluded",
+      "stem": "An adult with tinnitus is undergoing a routine initial audiological investigation under NICE NG155. Which proposed test is specifically not recommended as part of the tinnitus investigation?",
+      "opts": [
+        "Uncomfortable loudness level testing.",
+        "Audiological assessment of hearing.",
+        "Tympanometry when middle-ear dysfunction is suspected.",
+        "A clinical history and examination."
+      ],
+      "rationales": [
+        "The guideline advises against uncomfortable loudness testing and acoustic reflex tests as routine investigations of tinnitus.",
+        "Audiological assessment helps identify related hearing difficulties.",
+        "Tympanometry may help assess suspected middle-ear or Eustachian tube dysfunction.",
+        "History and examination help identify causes, warning signs and suitable referral pathways."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng155/chapter/Recommendations"
+    },
+    {
+      "id": "NM10-057",
+      "d": "M",
+      "chapter": "Eye-and-ENT-Nursing",
+      "topic": "Non-synchronous pulsatile tinnitus imaging",
+      "stem": "An adult reports intermittent rhythmic tinnitus that is not synchronized to the heartbeat. The clinician suspects palatal myoclonus and arranges imaging under NICE NG155. Which approach is appropriate?",
+      "opts": [
+        "Consider head MRI, or contrast-enhanced head CT if MRI is unsuitable.",
+        "No imaging because the tinnitus is not heartbeat-synchronous.",
+        "Routine plain radiograph of the mastoid as the preferred test.",
+        "Consider temporal-bone CT solely because an osseous middle-ear lesion is assumed."
+      ],
+      "rationales": [
+        "For non-synchronous pulsatile tinnitus such as suspected palatal myoclonus, NICE advises considering MRI of the head, with contrast-enhanced CT if MRI cannot be used.",
+        "Pulsatile tinnitus merits imaging assessment; lack of synchronization does not remove this indication.",
+        "Plain radiography is not the recommended approach for this presentation.",
+        "Temporal-bone CT has a different specific role when an osseous or middle-ear abnormality is suspected; no such finding is stated."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng155/chapter/Recommendations"
+    }
+  ]
+}
