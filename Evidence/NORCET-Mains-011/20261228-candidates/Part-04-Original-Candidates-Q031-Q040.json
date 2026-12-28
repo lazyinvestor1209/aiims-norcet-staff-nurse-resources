@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM11-031",
+    "d": "M",
+    "chapter": "Renal-and-Urinary-System",
+    "topic": "Counselling before renal ultrasound in hereditary kidney disease",
+    "stem": "An adult with a family history of hereditary kidney disease is considering an ultrasound scan. Which discussion should take place before the clinician arranges the scan, according to NICE NG203?",
+    "opts": [
+      "Discuss what an abnormal result could mean for the person.",
+      "Discuss the possible implications only if the ultrasound proves abnormal.",
+      "Assume that the family history confirms the patient's diagnosis.",
+      "Use an ultrasound result to decide which relatives need testing without informed discussion."
+    ],
+    "rationales": [
+      "The possible implications of a result should be understood before testing, especially where hereditary disease could affect treatment, family concerns or future plans. The clinician should support informed decisions.",
+      "Waiting until after an abnormal result loses the opportunity for informed pre-test counselling.",
+      "Family history can indicate risk but is not itself confirmation that the patient has the disease.",
+      "Results can have family implications, but testing and communication should follow consent and clinical guidance."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng203/resources/chronic-kidney-disease-assessment-andmanagement-pdf-66143713055173#page=19"
+  },
+  {
+    "id": "NM11-032",
+    "d": "D",
+    "chapter": "Mental-Health-Nursing",
+    "topic": "Combined scheduled and PRN antipsychotic dose safety",
+    "stem": "A patient with bipolar disorder has an antipsychotic medication order with a prescriber-specified combined maximum of 10 mg per 24 hours. The record shows 6 mg scheduled and 2 mg as-needed already given within the current 24-hour interval. A further as-needed dose of 3 mg is requested. What should the nurse do?",
+    "opts": [
+      "Clarify the dose with the prescriber because the combined total would be 11 mg.",
+      "Administer 3 mg because the as-needed doses alone total 5 mg.",
+      "Administer 3 mg because only the 6 mg scheduled doses count toward the maximum.",
+      "Administer 3 mg and reset the recorded total at the beginning of the next nursing shift."
+    ],
+    "rationales": [
+      "Scheduled and as-needed doses count together toward the authorized maximum: 6 + 2 + 3 = 11 mg, above 10 mg. NICE recommends reviewing as-needed antipsychotic prescriptions to prevent exceeding the stated dose limits. The example is a hypothetical order, not a standard drug dose.",
+      "The as-needed subtotal does not represent the total exposure to the same antipsychotic.",
+      "Scheduled and as-needed administration both contribute to total exposure.",
+      "A nursing shift change does not reset a specified 24-hour maximum; accurate administration history must be retained."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations"
+  },
+  {
+    "id": "NM11-033",
+    "d": "M",
+    "chapter": "Child-Health-Nursing",
+    "topic": "Severe malnutrition edema does not exclude dehydration",
+    "stem": "A child with severe acute malnutrition has bilateral nutritional oedema and has developed frequent watery stools. A colleague assumes that dehydration is impossible because swelling is present. What principle from India's F-IMNCI module is important?",
+    "opts": [
+      "Dehydration can coexist with nutritional oedema and requires careful assessment.",
+      "Oedema proves there is an adequate circulating fluid volume.",
+      "Dehydration assessment should wait until the oedema has completely resolved.",
+      "The total body water excess means the child must be given a diuretic before evaluation."
+    ],
+    "rationales": [
+      "Oedema represents fluid in tissues and can coexist with reduced effective circulating volume or other fluid deficits. In severe malnutrition, dehydration is difficult to assess and requires careful history, examination and protocol-directed management.",
+      "Swelling does not establish intravascular volume status.",
+      "Ongoing watery stool losses require timely assessment, not delayed review after oedema resolves.",
+      "A diuretic is not an automatic treatment for nutritional oedema and may worsen fluid or electrolyte problems."
+    ],
+    "src": "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Participant-Module-2023.pdf#page=197"
+  },
+  {
+    "id": "NM11-034",
+    "d": "E",
+    "chapter": "Hematology-and-Blood-Disorders",
+    "topic": "Blood donor readiness to leave donation room",
+    "stem": "After blood donation, a donor feels well while sitting but becomes dizzy when standing. What is appropriate before the donor leaves the collection room?",
+    "opts": [
+      "Keep the donor under observation until safe standing without dizziness or blood pressure drop is confirmed.",
+      "Advise the donor to leave while seated in a wheelchair without reassessment.",
+      "Discharge immediately because sitting comfort confirms complete recovery.",
+      "Ask the donor to stand repeatedly without supervision until the dizziness stops."
+    ],
+    "rationales": [
+      "WHO donor-care guidance includes checking that the donor can stand without dizziness or a blood-pressure drop before departure. A symptomatic donor needs appropriate assessment, support and recovery monitoring.",
+      "A wheelchair alone would not establish that the donor's symptoms have resolved or that safe departure is appropriate.",
+      "Feeling well while sitting does not demonstrate safe standing tolerance.",
+      "Repeated unsupported standing can lead to a fall or injury; reassessment should be supervised."
+    ],
+    "src": "https://cdn.who.int/media/docs/default-source/infection-prevention-and-control/injection-safety/job-aids/2card_donation_web.pdf#page=1"
+  },
+  {
+    "id": "NM11-035",
+    "d": "E",
+    "chapter": "Geriatric-Nursing",
+    "topic": "Choice of supervised falls prevention exercise delivery",
+    "stem": "An older adult wants to join a clinically advised falls-prevention exercise programme but is uncomfortable exercising in front of a group. Which adjustment can support participation?",
+    "opts": [
+      "Offer an appropriate choice between individual and group supervised exercise.",
+      "Require group attendance before the assessment can continue.",
+      "Replace supervised exercise with a leaflet without discussing alternatives.",
+      "Ask the person to avoid movement until willing to attend a group."
+    ],
+    "rationales": [
+      "NICE recommends offering a choice in supervised exercise delivery, such as individual or group formats, where suitable. This can improve participation and respect preferences.",
+      "Mandatory group delivery can create an unnecessary barrier.",
+      "Written advice may be useful, but should not replace a suitable agreed programme solely because group exercise is uncomfortable.",
+      "Avoiding activity may worsen strength and balance. Appropriate individualized support is preferable."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng249/chapter/Recommendations"
+  },
+  {
+    "id": "NM11-036",
+    "d": "M",
+    "chapter": "Renal-and-Urinary-System",
+    "topic": "Routine erythropoietin level testing in CKD anaemia not required",
+    "stem": "A patient with established CKD is being assessed for anaemia. The team has requested appropriate blood count and iron-status tests. A colleague suggests measuring circulating erythropoietin routinely to diagnose renal anaemia. Which view is supported by NICE?",
+    "opts": [
+      "Erythropoietin levels are not routinely needed for diagnosing or managing anaemia of CKD.",
+      "Erythropoietin is the only laboratory test needed to diagnose CKD anaemia.",
+      "Erythropoietin measurement should be repeated each day before routine treatment decisions.",
+      "Iron-status assessment can be replaced with an erythropoietin result."
+    ],
+    "rationales": [
+      "NICE does not recommend routine measurement of erythropoietin levels to diagnose or manage anaemia in CKD. Blood count, iron status and other tests based on clinical findings guide assessment.",
+      "No single erythropoietin test establishes all causes of anaemia in a patient with CKD.",
+      "Daily routine measurement is not part of the recommended pathway.",
+      "Iron deficiency or reduced iron availability can coexist with CKD anaemia, so iron assessment remains relevant."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng203/resources/chronic-kidney-disease-assessment-andmanagement-pdf-66143713055173#page=44"
+  },
+  {
+    "id": "NM11-037",
+    "d": "D",
+    "chapter": "Community-Health-Nursing",
+    "topic": "Hypertension medicine stock duration from programme consumption estimate",
+    "stem": "A clinic has 4,200 tablets on hand and 200 registered patients. Its programme planning table estimates an average consumption of 1.4 tablets per registered patient per day for this medicine. Assuming stable enrollment and consumption, what stock duration should the supervisor use for planning?",
+    "opts": [
+      "15 days.",
+      "21 days.",
+      "30 days.",
+      "42 days."
+    ],
+    "rationales": [
+      "Estimated daily consumption is 200 × 1.4 = 280 tablets. The stock lasts 4,200/280 = 15 days. The IHCI manual emphasizes days of stock remaining rather than quantity alone to guide procurement and redistribution.",
+      "21 days would result from using one tablet per patient daily and ignoring the programme's specified average consumption.",
+      "30 days would underestimate daily consumption by half.",
+      "42 days would use 100 tablets a day and substantially underestimate consumption."
+    ],
+    "src": "https://cdn.who.int/media/docs/default-source/india-news/india-hypertension-control-initiative/medical-officer-training-manual-using-simple-app.pdf#page=35"
+  },
+  {
+    "id": "NM11-038",
+    "d": "M",
+    "chapter": "Renal-and-Urinary-System",
+    "topic": "Early shared discussion of renal replacement treatment in AKI",
+    "stem": "An adult with acute kidney injury now has clinician-confirmed indications for renal replacement treatment. The patient's condition permits an immediate discussion without delaying necessary care. Who should explain the proposed treatment and its implications?",
+    "opts": [
+      "The nephrologist or critical-care specialist should discuss it with the patient as soon as possible before starting treatment.",
+      "The discussion should routinely occur only after the first dialysis session.",
+      "The nurse should independently select the type of renal replacement treatment before contacting the specialist.",
+      "The patient should receive only a generic leaflet without an opportunity for discussion."
+    ],
+    "rationales": [
+      "NICE recommends timely specialist discussion with the patient or relevant caregiver before renal replacement therapy when indicated. Emergency treatment should not be dangerously delayed, and information should support informed decisions.",
+      "Postponing every discussion until after treatment ignores the recommendation when timely discussion is feasible.",
+      "Treatment selection requires specialist clinical assessment and authorization.",
+      "A leaflet may help but cannot replace an individualized discussion of the proposed treatment and concerns."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations"
+  },
+  {
+    "id": "NM11-039",
+    "d": "M",
+    "chapter": "Pharmacology",
+    "topic": "Elevated pretreatment potassium before starting RAAS antagonist CKD",
+    "stem": "An adult with CKD is being assessed for a new renin-angiotensin system antagonist. Today's potassium result is confirmed at 5.4 mmol/L. Under NICE NG203, what should the nurse do before the first dose?",
+    "opts": [
+      "Clarify the plan with the prescriber because routine initiation is not advised above 5.0 mmol/L.",
+      "Administer the first dose and plan potassium monitoring only after one month.",
+      "Assume potassium elevation is protective against medication-related adverse effects.",
+      "Recommend a potassium supplement before treatment to stabilize the electrolyte level."
+    ],
+    "rationales": [
+      "NICE advises against routinely offering a renin-angiotensin system antagonist when pretreatment potassium exceeds 5.0 mmol/L. The prescriber should assess the result and individual risks before starting.",
+      "The existing potassium elevation needs timely review before medication administration, not delayed assessment.",
+      "Elevated potassium is a safety concern because these medicines may increase potassium further.",
+      "Giving extra potassium without an indication could worsen hyperkalaemia."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng203/resources/chronic-kidney-disease-assessment-andmanagement-pdf-66143713055173#page=39"
+  },
+  {
+    "id": "NM11-040",
+    "d": "M",
+    "chapter": "Oncology-and-Palliative-Care",
+    "topic": "Thrombocytosis and chest radiography in suspected lung cancer evaluation",
+    "stem": "A 55-year-old adult has unexplained persistent thrombocytosis on repeated blood counts. The clinician has not identified an alternative cause. Which urgent initial investigation is specifically considered in the NICE suspected lung cancer pathway for this finding in adults aged 40 and above?",
+    "opts": [
+      "Chest radiography.",
+      "Routine mammography.",
+      "Routine abdominal ultrasound instead of chest imaging.",
+      "A repeat blood count in one year without other assessment."
+    ],
+    "rationales": [
+      "A raised platelet count can be associated with several conditions, including malignancy. NICE considers urgent chest X-ray for people aged 40 or older with thrombocytosis as part of lung cancer assessment, not as diagnostic proof.",
+      "Mammography addresses a different clinical pathway and is not the specified investigation for this finding.",
+      "Abdominal ultrasound may be appropriate for other findings but is not the named lung assessment.",
+      "An unexplained persistent finding merits assessment. Waiting a year solely for another test could delay diagnosis."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng12/resources/suspected-cancer-recognition-andreferral-pdf-1837268071621#page=78"
+  }
+]
