@@ -12,21 +12,30 @@ files={p.relative_to(root).as_posix():p for p in (root/"Chapters").rglob("*") if
 files.update({p.relative_to(root).as_posix():p for p in (root/"Assets").rglob("*") if p.is_file()})
 directories=collections.defaultdict(dict)
 assets=[]
-# Publish the existing Chapters Markdown and exclusively exact-digest approved master papers.
+# Publish exact-digest active and archived master papers only. Archived source
+# bytes remain available for saved attempts and their original answer review.
 # Unreleased master papers, Drafts, repository metadata and non-Markdown attachments stay excluded.
 master_releases=json.loads((site/"master-mock-releases.json").read_text(encoding="utf-8"))
-for name,digest in master_releases.items():
-    if not re.fullmatch(r"Mock-Tests/(?:NORCET-12-Staff-Nurse-Test-Series-[0-9]{3}-100|NORCET-Mains-Test-Series-[0-9]{3}-160)\.md",name):
+master_archives=json.loads((site/"master-mock-archives.json").read_text(encoding="utf-8"))
+if not isinstance(master_releases,dict) or not isinstance(master_archives,dict):
+    raise ValueError("Invalid master release or archive manifest")
+master_sources=dict(master_releases)
+for name,entry in master_archives.items():
+    if name in master_sources or not isinstance(entry,dict) or set(entry)!={"digest","signature","successor"}:
+        raise ValueError("Invalid or simultaneously active master archive: "+name)
+    master_sources[name]=entry["digest"]
+for name,digest in master_sources.items():
+    if not re.fullmatch(r"Mock-Tests/(?:NORCET-12-Staff-Nurse-Test-Series-[0-9]{3}-100|NORCET-Mains-Test-Series-[0-9]{3}-160(?:-v(?:[2-9]|[1-9][0-9]))?)\.md",name):
         raise ValueError("Invalid master release path: "+name)
     p=root/name
-    if p.is_symlink() or not p.is_file() or hashlib.sha256(p.read_bytes()).hexdigest()!=digest:
+    if not isinstance(digest,str) or p.is_symlink() or not p.is_file() or hashlib.sha256(p.read_bytes()).hexdigest()!=digest:
         raise ValueError("Master release digest mismatch: "+name)
     files[name]=p
 source_cache=site/"source-cache"
 if source_cache.exists(): shutil.rmtree(source_cache)
 source_count=0
 for name,p in sorted(files.items()):
-    if (name.startswith("Chapters/") or name in master_releases) and p.suffix.lower()==".md" and not p.is_symlink():
+    if (name.startswith("Chapters/") or name in master_sources) and p.suffix.lower()==".md" and not p.is_symlink():
         dest=source_cache/name
         dest.parent.mkdir(parents=True,exist_ok=True)
         shutil.copyfile(p,dest)
