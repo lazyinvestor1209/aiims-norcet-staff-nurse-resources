@@ -1,0 +1,15 @@
+/* Shared community footer. No change to global navigation, theme, or exam controls. */
+footer.sarkaripe-footer {
+  display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between;
+  gap:4px 16px; border-top:1px solid var(--border,rgba(15,23,42,.12)); font-size:12px;
+}
+footer.sarkaripe-footer .footer-brand-line { line-height:1.5; }
+footer.sarkaripe-footer .footer-wordmark .brand-accent { color:var(--ds-action,var(--sarkaripe-brand-blue,#635bff)); }
+footer.sarkaripe-footer .site-policy-links, .site-community-links { display:flex; flex-wrap:wrap; align-items:center; gap:0 14px; }
+footer.sarkaripe-footer a, .site-community-links a, #home .home-community-links a {
+  display:inline-flex; align-items:center; gap:5px; min-height:44px; text-decoration:none;
+}
+.site-community-links svg, #home .home-community-links svg { width:17px; height:17px; flex:none; }
+footer.sarkaripe-footer a:hover, .site-community-links a:hover { text-decoration:underline; }
+main:has(#weekly-exam:not([hidden])) + footer.sarkaripe-footer { display:none; }
+@media(max-width:540px){footer.sarkaripe-footer { gap:2px 12px; }.site-community-links,footer.sarkaripe-footer .site-policy-links {gap:0 12px;}}
