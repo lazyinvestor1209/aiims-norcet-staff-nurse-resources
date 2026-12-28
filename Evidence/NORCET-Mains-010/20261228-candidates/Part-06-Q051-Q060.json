@@ -1,0 +1,215 @@
+{
+  "status": "Non-scoring provisional candidate only; final clinical/difficulty and latest full active/held/peer review pending.",
+  "base": "59d5562a5bbf87397775a720bcdaf79728cac90d",
+  "claim": 8133671603,
+  "providerResearch": {
+    "NPrep": "https://storage.googleapis.com/nprep-f64b1.firebasestorage.app/nprep_assets/norcet11/NORCET-11-NPrep-GOLD-proof.pdf#page=3",
+    "PW": "https://www.pw.live/nursing/exams/aiims-norcet-11-question-paper-2026",
+    "Adda247": "https://www.adda247.com/exams/nursing/aiims-norcet-11-question-paper-2026/",
+    "Utkarsh": "https://www.youtube.com/watch?v=vnqT_cmE1cw",
+    "Vijay": "Targeted source search attempted; no verified direct provider-attributable video/timestamp. No recall wording used."
+  },
+  "screening": "37,167 prior approved cache rows plus exact final released Mains09 160 and Foundations06 120 and 10,217 recovered keyed held/archive rows. Checked active nearest and focused key terms for clinical indications. Q051 trial finding versus triage rationale, Q052 family-HCC surveillance specific risk, Q058 pediatric target exists but adult evidence specific no threshold: distinct objectives. Final independent clinical and editorial calibration required.",
+  "questions": [
+    {
+      "id": "NM10-051",
+      "d": "D",
+      "chapter": "Nursing-Research-and-Statistics",
+      "topic": "Cervical screening trial triage interpretation",
+      "stem": "A randomized non-inferiority trial in Indian women living with HIV compares HPV screen-and-treat with screen-triage-and-treat. Triage provides similar one-year HPV clearance and may reduce unnecessary treatment. Which interpretation is most appropriate?",
+      "opts": [
+        "Triage can improve targeting without materially worsening the measured clearance outcome.",
+        "The trial establishes that HPV-positive women never need treatment.",
+        "Similar clearance proves that both pathways have identical lifetime cancer outcomes.",
+        "Triage changes the sensitivity of every HPV laboratory assay."
+      ],
+      "rationales": [
+        "The IARC report describes comparable HPV clearance with triage and potential reduction in overtreatment due to low HPV test specificity in women with HIV. This supports better targeting within the studied pathway.",
+        "Positive findings require appropriate risk assessment and treatment when indicated.",
+        "One-year clearance alone cannot demonstrate identical lifetime cancer outcomes.",
+        "Triage guides subsequent management; it does not change intrinsic laboratory assay accuracy."
+      ],
+      "src": "https://www.iarc.who.int/news-events/a-randomised-controlled-non-inferiority-trial-to-compare-the-efficacy-of-hpv-screen-triage-and-treat-with-hpv-screen-and-treat-approach-for-cervical-cancer-prevent/"
+    },
+    {
+      "id": "NM10-052",
+      "d": "E",
+      "chapter": "Hepatobiliary-and-Pancreatic-System",
+      "topic": "HBV family history HCC surveillance without cirrhosis",
+      "stem": "A 32-year-old man with chronic hepatitis B has no diagnosed cirrhosis. His father died from hepatocellular carcinoma. Which additional care should the nurse encourage discussing with the specialist?",
+      "opts": [
+        "Whether regular HCC surveillance is indicated because of the family history.",
+        "Wait until cirrhosis develops before mentioning surveillance.",
+        "Arrange screening only after abdominal symptoms appear.",
+        "Replace HBV follow-up with one normal liver function test."
+      ],
+      "rationales": [
+        "ICMR identifies chronic HBV with a family history of HCC as a surveillance risk group regardless of age; the specialist individualizes surveillance.",
+        "Cirrhosis is not the only risk factor that can justify surveillance.",
+        "Surveillance aims to detect disease before symptoms occur.",
+        "A normal liver test does not remove the need for HBV follow-up or risk assessment."
+      ],
+      "src": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Consensus_Document_1.pdf#page=18"
+    },
+    {
+      "id": "NM10-053",
+      "d": "M",
+      "chapter": "Cardiovascular-System",
+      "topic": "Post-infarction new angina high risk",
+      "stem": "A patient recovering from a recent myocardial infarction develops a new episode of chest pressure during rest. Which interpretation is important for the nurse's urgent escalation under the Indian ICMR acute coronary syndrome workflow?",
+      "opts": [
+        "Post-infarction angina may represent recurrent acute coronary ischemia.",
+        "Chest discomfort is expected during recovery and can await routine follow-up.",
+        "Recurrent pain establishes only musculoskeletal strain.",
+        "The earlier infarction excludes another ischemic event."
+      ],
+      "rationales": [
+        "ICMR includes post-infarction angina among acute coronary syndrome presentations. New rest pain needs urgent assessment and appropriate monitoring.",
+        "Waiting can delay recognition of recurrent ischemia.",
+        "The symptoms cannot be attributed to strain without evaluation.",
+        "An earlier infarction does not prevent recurrent ischemic complications."
+      ],
+      "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-4.pdf#page=1"
+    },
+    {
+      "id": "NM10-054",
+      "d": "M",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "topic": "NSTE ACS new systolic murmur escalation",
+      "stem": "A patient with suspected NSTE-ACS arrives at a community health centre. During assessment, the clinician identifies a new systolic murmur. Under the ICMR workflow, what escalation should the team anticipate?",
+      "opts": [
+        "Prompt referral to a PCI-capable centre after appropriate initial stabilization.",
+        "Routine discharge for an outpatient exercise test if pain improves.",
+        "Observation until the next scheduled clinic ECG regardless of other findings.",
+        "Referral only if the initial troponin is above the laboratory reference range."
+      ],
+      "rationales": [
+        "ICMR lists a systolic murmur in suspected NSTE-ACS among indications for referral to a PCI-capable centre. A new murmur may represent an important cardiac complication and requires clinical review.",
+        "Improvement in pain does not establish that the patient is low risk.",
+        "Routine delayed review is not appropriate when a referral risk sign is present.",
+        "Risk findings can warrant escalation even before troponin confirms myocardial injury."
+      ],
+      "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-4.pdf#page=1"
+    },
+    {
+      "id": "NM10-055",
+      "d": "M",
+      "chapter": "Cardiovascular-System",
+      "topic": "Acute heart failure beta blocker initiation after decongestion",
+      "stem": "A patient with newly recognized acute decompensated heart failure has significant pulmonary congestion and is receiving prescribed decongestive therapy. The team plans to initiate a beta blocker under the ICMR pathway. Which timing principle should the nurse understand?",
+      "opts": [
+        "Consider initiation after decongestion and suitable clinical stabilization.",
+        "Initiate a high dose before treating the congestion.",
+        "Delay treatment of congestion until heart rate falls.",
+        "Use a beta blocker in place of prescribed decongestive therapy."
+      ],
+      "rationales": [
+        "ICMR advises considering beta blockers after decongestion in the acute heart-failure pathway. The clinician also checks hemodynamic stability and contraindications. Existing prescribed therapy requires individual review.",
+        "A high first dose during acute instability may worsen hemodynamics.",
+        "Congestion needs appropriate treatment without waiting for heart rate to change.",
+        "Beta blockers and decongestive medicines have different purposes."
+      ],
+      "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823345_cardiology_1-3.pdf#page=1"
+    },
+    {
+      "id": "NM10-056",
+      "d": "E",
+      "chapter": "Eye-and-ENT-Nursing",
+      "topic": "Learning disability hearing review transition and periodic",
+      "stem": "A young adult with a diagnosed learning disability is transferring from paediatric to adult services. Under NICE hearing-loss guidance, what ongoing hearing assessment interval should the nurse help arrange after transition?",
+      "opts": [
+        "Every two years, with earlier assessment if concerns arise.",
+        "Every five years regardless of changes.",
+        "Only after hearing loss becomes obvious to caregivers.",
+        "No further assessment unless an ear infection occurs."
+      ],
+      "rationales": [
+        "NICE advises considering audiology assessment during transition and then every two years for people with diagnosed learning disability. Earlier concerns warrant appropriate review.",
+        "Five-year intervals are less frequent than the stated recommendation.",
+        "Waiting for obvious hearing loss can delay identification.",
+        "Hearing loss may have causes other than ear infection."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng98/chapter/recommendations"
+    },
+    {
+      "id": "NM10-057",
+      "d": "M",
+      "chapter": "Eye-and-ENT-Nursing",
+      "topic": "Follow-up non-hearing-aid strategy",
+      "stem": "An adult with hearing impairment chooses an appropriate assistive listening device and communication strategies rather than a hearing aid. How should the audiology follow-up be arranged under NICE?",
+      "opts": [
+        "Offer an appointment when the chosen strategy's effectiveness can be assessed.",
+        "Omit follow-up because no hearing aid was fitted.",
+        "Use the same fixed reassessment timing for every strategy regardless of use.",
+        "Schedule another hearing-aid fitting without checking whether the chosen device helps."
+      ],
+      "rationales": [
+        "NICE recommends follow-up for non-hearing-aid strategies when their effectiveness can be evaluated. This allows adjustment based on actual benefit and individual goals.",
+        "Choosing a non-hearing-aid option does not remove the need to assess benefit.",
+        "Timing should allow the particular strategy to be evaluated.",
+        "The person has chosen another appropriate strategy; review its effectiveness before introducing an unwanted alternative."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng98/chapter/recommendations"
+    },
+    {
+      "id": "NM10-058",
+      "d": "D",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "topic": "Adult CPR invasive arterial diastolic pressure evidence",
+      "stem": "During adult cardiac arrest, an arterial line already in place shows a low diastolic pressure despite ongoing chest compressions. A member of the team proposes using one specified pediatric pressure target as the sole adult CPR quality endpoint. What does the 2025 AHA ALS evidence support?",
+      "opts": [
+        "Assess CPR and perfusion using available trends without assuming a validated specific adult diastolic target.",
+        "Use the pediatric pressure target unchanged as a universal adult endpoint.",
+        "Stop CPR once the observed diastolic pressure falls below the pediatric value.",
+        "Ignore the arterial pressure monitoring entirely and use only pulse oximetry."
+      ],
+      "rationales": [
+        "AHA notes that diastolic pressure monitoring during arrest is associated with higher ROSC, but adult evidence is insufficient to prescribe a specific pressure target. Use available monitoring alongside CPR assessment and team judgment.",
+        "Pediatric evidence does not automatically establish an adult threshold.",
+        "A pressure reading alone should not determine termination of CPR.",
+        "Arterial monitoring may provide useful physiologic information; pulse oximetry alone is inadequate during arrest."
+      ],
+      "src": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+    },
+    {
+      "id": "NM10-059",
+      "d": "M",
+      "chapter": "Mental-Health-Nursing",
+      "topic": "Multicomponent safety planning with ongoing support",
+      "stem": "A patient who recently experienced a mental-health crisis has been assessed by the clinical team and is developing a collaborative safety plan before discharge. Which addition is supported by WHO mhGAP guidance?",
+      "opts": [
+        "Arrange ongoing follow-up or support to accompany the safety plan.",
+        "Replace the plan with a single reassurance statement.",
+        "Ask the patient to devise a plan alone without clinical support.",
+        "Use the plan in place of all subsequent clinical assessment."
+      ],
+      "rationales": [
+        "WHO supports considering safety-planning interventions that include multiple components or ongoing follow-up and support. The team should also assess current safety and clinical needs.",
+        "Reassurance alone is not a structured safety plan.",
+        "Planning together supports practical implementation and access to help.",
+        "A plan complements rather than replaces appropriate follow-up and risk assessment."
+      ],
+      "src": "https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/self-harm-and-suicide/safety-planning-interventions"
+    },
+    {
+      "id": "NM10-060",
+      "d": "E",
+      "chapter": "Nursing-Management-and-Education",
+      "topic": "NPPC palliative education across professions",
+      "stem": "A health education committee plans training to implement India's National Programme for Palliative Care. Which approach reflects the programme's curriculum objective?",
+      "opts": [
+        "Include long-term care and palliative care principles in nursing, medical, pharmacy and social-work education.",
+        "Limit palliative education to medical specialists in oncology.",
+        "Teach palliative care only as a final-week inpatient procedure.",
+        "Exclude community and interdisciplinary professions from palliative education."
+      ],
+      "rationales": [
+        "NPPC aims to strengthen long-term and palliative-care principles across professional curricula, encouraging interdisciplinary care.",
+        "Palliative care is not confined to oncology specialists.",
+        "It can support patients and families throughout serious illness, not only during the final week.",
+        "Community and interdisciplinary professionals contribute to palliative care."
+      ],
+      "src": "https://www.nhm.gov.in/index1.php?lang=1&level=2&lid=609&sublinkid=1047"
+    }
+  ]
+}
