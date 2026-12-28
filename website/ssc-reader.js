@@ -13,10 +13,10 @@ function mountPractice(host,data,chapterId,topicId,difficulty='all'){
   const q=qs[index];selected=null;
   const head=el('div','','ssc-practice-heading'),title=el('h2','Practice questions'),meta=el('div','','ssc-practice-meta');
   const badge=el('span','','difficulty-label'),icon=el('span','','difficulty-icon');icon.setAttribute('aria-hidden','true');for(let i=0;i<3;i++)icon.append(el('i'));badge.dataset.level=q.difficulty;badge.append(icon,el('span',q.difficulty[0].toUpperCase()+q.difficulty.slice(1)));
-  meta.append(el('span','Question '+(index+1)+' of '+qs.length,'ssc-practice-count'),badge);head.append(title,meta);
+  meta.append(el('span','Question '+(index+1)+' / '+qs.length,'ssc-practice-count'),badge);head.append(title,meta);
   const stem=el('h3',q.text,'ssc-question-stem');stem.tabIndex=-1;
   const field=el('fieldset','','ssc-practice-options');field.append(el('legend','Choose one answer'));
-  const feedback=el('div','','ssc-practice-feedback');feedback.setAttribute('role','status');
+  const feedback=el('div','','quiz-feedback ssc-practice-feedback');feedback.setAttribute('role','status');
   const options=[],inputs=[],outcomes=[];
   const actions=el('div','','ssc-practice-actions');
   const check=button('Check answer',()=>{
