@@ -1,0 +1,288 @@
+{
+  "status": "Candidate only — non-learner, no active scoring or publication.",
+  "part": "Part 15, Q141–Q150, Section 4 third ten",
+  "count": 10,
+  "difficulty": {
+    "E": 4,
+    "M": 4,
+    "D": 2
+  },
+  "cumulative": {
+    "items": 150,
+    "E": 60,
+    "M": 60,
+    "D": 30,
+    "optionRationales": 600
+  },
+  "target": {
+    "questions": 160,
+    "E": 64,
+    "M": 64,
+    "D": 32,
+    "sections": 4,
+    "sectionQuestions": 40,
+    "sectionTarget": {
+      "E": 16,
+      "M": 16,
+      "D": 8
+    },
+    "minutesPerSection": 45,
+    "marking": "+1/-1/3/0",
+    "content": "Nursing only; no GK, Aptitude, or SSC."
+  },
+  "prior": {
+    "head": "0a18f7a0c6ecbe4fe5b9f31d6cbb6cae53315873",
+    "part01Blob": "d98d64dcd40da2606b378e2f6d775601dccabb16",
+    "part02Blob": "437da13c99bbb60a679288707d79e46a25485f97",
+    "part03Blob": "5657e93b6cdb9bbc8e937d8c7b8107d784c6e626",
+    "part04Blob": "4aba9edb15e485ee20d85809f3e204fb91975770",
+    "part05Blob": "07abc736ad7ed571ebe11061832ccb1a4663fc8c",
+    "part06Blob": "ee6b3cedc1c7fd44085a1de89a2dad679ebe6545",
+    "part07Blob": "2b0c0653a8d0530202a171edc0c0088c373549fa",
+    "part08Blob": "5a0be7257448187f29b35bbdf75bf74d0bc11f07",
+    "part09Blob": "dfafc674ad9d02c329d64bc8eebb510493c0dc9c",
+    "part10Blob": "35640be0247c1a9014e3b518c18b05522522ada2",
+    "part11Blob": "24bafdf2b9844036a1515c100ab96d5a7f3343c1",
+    "part12Blob": "c2e5e39e2e985e6bbde40014ca796e5756e58df8",
+    "part13Blob": "0b2b18019dbc13b92b386f077e30303934689c13",
+    "part14Blob": "2f145450da4655fa57725e42e6a1299955ba25e1"
+  },
+  "finalAssembly": "Section4 first thirty remain key-first evidence. Retain exact prior3 section manifests; final Section4 16E16M8D and A-D10 each, each answer slot4E4M2D, no run >2. All160 require final board/clinical/held release gate.",
+  "sourceBoard": {
+    "main": "80f9300fb5d897c289a95c8e66ae36f1e4411395",
+    "base": "bcffaabf9ee8e3e316cc3e47379262367bfe8a25",
+    "baseKeyedOccurrences": 49241,
+    "baseExportSha256": "f02022f1be53d1d52062bce3b31672a568458efb2c92913a66f94ea3d72fd797",
+    "exactDelta": {
+      "source": "Current main compare, #834 exact four files: 20 CP, 20 Hypothermia, two non-scoring release review files; canonical parser returned 40 keyed contributions",
+      "deltaExportSha256": "6eec97bfc098e42bea77bc1402432adc74d65fef1454ea9700d4d5a3b4247ce8",
+      "hypothermia": "3ddd99b646f539f1f7b6b303bc81e95401a87a44",
+      "cerebralPalsy": "59cf067e26787813309c10eec25ee672380854ab"
+    },
+    "screenedOccurrences": 49321,
+    "caveat": "Exact canonical parser keyed occurrences including active, archived, Evidence and Drafts duplicates; not unique live total.",
+    "postScreenedMainDelta": "Current comparison through f1ef6316: #841 20 Eye/Ear topical medication questions active exact bank cf12dea5416152ce2af2449e2508a9d0a1afa71a, review d1a03ab7f4a32f8b9dd2e5dcf98d49ff1e55b2a0, canonical parser 20 keyed and zero rejected; prior #838/#840 SSC/social and #839 policy gate do not change nursing questions. Four repaired Respiratory objectives screened as current peers. #843 Mains001 and Psychology01 history-safe difficulty versions, no new learning objectives; parent independently verified exact160 +120 stems/options/keys/IDs/explanations unchanged. #844 added exact 20 Rectal/Vaginal Easy questions. Fetched from actual80f9300f source, parsed question headings and answer-key markers for all20, appended to current lexical corpus; no other changed learner bank."
+  },
+  "sourceVerification": {
+    "references": "Official NICE NG69 p32, p28, p35; NG157 p12, p17, p11; NG31 p14; CG115 p28; NG154 term algorithm p2 and main p14. No official PYQ claim."
+  },
+  "screening": {
+    "active": "Full49,321 canonical parser keyed active/archive/Evidence incl #84420; current80f9300 unchanged at last check. Preliminary rejects joint preop education, laryngeal dystonia, upper limb >90min anaesthesia VTE, eating disorder DXA threshold (held), T1D periodontitis (held T2D equivalent). Top5 all10 and targeted exact concepts reviewed. Q145 second formal stop after insertion before closure distinct from initial compatibility before insertion; Q149 prior repeated dose renal risk not this route/combined max; Q150 stable lab monitoring distinct from dose and age thresholds.",
+    "comparisonNotes": [
+      "Q141 anorexia bone density central weight restoration, distinct from screening intervals and generic binge-eating target.",
+      "Q142 named elective joint replacement ultra-clean theatre ventilation distinct from warming/OT warning light.",
+      "Q143 pediatric growth faltering specialist assessment distinct from comorbid diabetes management and oral care.",
+      "Q144 last-days existing medicines review symptomatic benefit/harm distinct from route adjustment and anticipatory prescribing.",
+      "Q145 formal second stop before closure after initial check distinct from individual component preimplantation compatibility.",
+      "Q146 consider supervised outpatient joint rehab with cognition impairment distinct from self-directed ICU rehabilitation timing.",
+      "Q147 moderate/severe persistent Wernicke-Korsakoff 24h supported placement distinct from acute thiamine and general cognitive assessment.",
+      "Q148 inpatient eating disorder time-based joint review within1mo regardless medically stable distinct from admission BMI and treatment decisions.",
+      "Q149 renal branch TXA and combined dose cap, distinct from trauma timing or repeated-dose renal risk.",
+      "Q150 term neonatal PN early vs later calcium/phosphate daily doses and arithmetic distinct from stable PN lab frequency or compatibility."
+    ],
+    "held": "Independent urgent_mock_navigation final exact74f992a18f5685887dcaf4c583879f831b58dbe7 held/current/peer4,152 and intra150 all10 PASS. Q145 distinct second stage; Q146 distinct care phase; Q149/150 separate dose decisions, no hard equivalents.",
+    "clinical": "Independent release_verify exact74f992a18f5685887dcaf4c583879f831b58dbe7 clinical/key/calibration all10 PASS 4E4M2D 40 rationales; Q149 explicit total component and severe renal contraindication, Q148 indexed current page. No scoring."
+  },
+  "items": [
+    {
+      "id": "NM12-141",
+      "d": "E",
+      "chapter": "Mental-Health-Nursing",
+      "topic": "Bone health support in anorexia nervosa",
+      "stem": "An adult receiving specialist treatment for anorexia nervosa asks what is most important to help prevent further loss of bone density. What should the nurse reinforce as the central long-term measure under NICE NG69?",
+      "opts": [
+        "Work with the eating disorder team to restore and maintain a healthy body weight.",
+        "Rely only on calcium tablets without addressing nutrition or low weight.",
+        "Avoid weight restoration once low bone density has been identified.",
+        "Treat low bone density as unrelated to prolonged inadequate energy intake."
+      ],
+      "rationales": [
+        "Restoring adequate nutrition and achieving a healthy weight are central to protecting bone health in anorexia nervosa. The specialist team should support this safely, with nutritional rehabilitation and other assessment or treatment when appropriate.",
+        "Calcium may be relevant to a person's individual needs, but tablets alone do not address prolonged undernutrition and hormonal effects on bones.",
+        "Low bone density is an additional reason for appropriate weight restoration, not a reason to prevent it.",
+        "Long-term inadequate intake and low body weight can affect hormone function and bone strength. Bone health is therefore part of eating disorder care."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng69/resources/eating-disorders-recognition-and-treatment-pdf-1837582159813#page=32"
+    },
+    {
+      "id": "NM12-142",
+      "d": "E",
+      "chapter": "Perioperative-Nursing",
+      "topic": "Operating theatre ventilation for elective joint replacement",
+      "stem": "The theatre nurse is preparing a room for a primary elective shoulder replacement. Under NICE NG157, which ventilation arrangement should be used for this type of operation as part of infection prevention?",
+      "opts": [
+        "An ultra-clean air ventilation system appropriate to the operating theatre.",
+        "Ordinary room air supplied by a portable domestic fan directed at the operating field.",
+        "Switching off the theatre ventilation during implantation to reduce air movement.",
+        "An open window for natural air exchange in place of controlled theatre ventilation."
+      ],
+      "rationales": [
+        "Ultra-clean ventilation is recommended by this guideline for primary elective shoulder, hip and knee replacement. Its controlled supply of highly filtered air supports contamination control alongside sterile technique and other infection prevention measures.",
+        "A domestic fan does not provide validated clean-air conditions and may disturb the controlled environment.",
+        "Disabling the approved ventilation would remove an important element of the theatre's environmental infection control.",
+        "Natural ventilation cannot replace the controlled, maintained theatre air system specified for this procedure."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng157/resources/joint-replacement-primary-hip-knee-and-shoulder-pdf-66141845322181#page=12"
+    },
+    {
+      "id": "NM12-143",
+      "d": "E",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Faltering growth in a child with an eating disorder",
+      "stem": "A 12-year-old receiving treatment for an eating disorder has stopped growing as expected on repeated height measurements. Alongside ongoing eating disorder care, which additional specialist advice should the nurse help obtain under NICE NG69?",
+      "opts": [
+        "Advice from a paediatric or endocrinology specialist.",
+        "Postpone growth assessment until adulthood.",
+        "Use only a routine eyesight check to explain the change in growth.",
+        "Arrange no further assessment because delayed growth is an expected harmless effect."
+      ],
+      "rationales": [
+        "Faltering growth or delayed physical development in a child with an eating disorder needs specialist assessment. A paediatrician or endocrine specialist can evaluate growth, puberty, nutrition and possible hormonal factors in collaboration with the treating team.",
+        "Childhood growth and development are time-sensitive. Waiting until adulthood may miss important opportunities for recovery and treatment.",
+        "An eyesight assessment does not evaluate slowed height gain or delayed physical development.",
+        "The condition may explain the change, but that does not make it harmless. It should be assessed and monitored instead of ignored."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng69/resources/eating-disorders-recognition-and-treatment-pdf-1837582159813#page=28"
+    },
+    {
+      "id": "NM12-144",
+      "d": "E",
+      "chapter": "Oncology-and-Palliative-Care",
+      "topic": "Review of longstanding medicines in the last days of life",
+      "stem": "A patient is recognised by the clinical team as likely to be in the last days of life. Their medicine chart includes longstanding preventive medicines and current symptom-relief medicines. What should the nurse request as part of the care plan?",
+      "opts": [
+        "An individual medicine review, with discussion and agreement, to stop medicines that offer no symptom benefit or may cause harm.",
+        "Stop every medicine immediately, including medicines that relieve distress.",
+        "Continue every previous medicine unchanged without considering benefit, burden or harm.",
+        "Allow the family to decide independently which medicines to stop, without involving the patient or clinical team."
+      ],
+      "rationales": [
+        "The aim in the last days of life is comfort and care aligned with the person's preferences. Review existing medicines and agree with the patient and relevant people which do not provide symptom benefit or may cause harm. Keep useful symptom-relief treatment as appropriate.",
+        "Some medicines remain important for pain, breathlessness and other symptoms. Stopping everything could cause avoidable distress.",
+        "A previous long-term prevention plan might no longer suit the person's goals or ability to take medicines. Review benefit and harm instead of continuing automatically.",
+        "The patient should be involved whenever possible and decisions made by the clinical team through appropriate shared decision-making, taking family input into account as appropriate."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng31/resources/care-of-dying-adults-in-the-last-days-of-life-pdf-1837387324357#page=14"
+    },
+    {
+      "id": "NM12-145",
+      "d": "M",
+      "chapter": "Perioperative-Nursing",
+      "topic": "Two separate intraoperative implant verification stages",
+      "stem": "During a primary elective knee replacement, the theatre team has already checked the implant details and component compatibility immediately before implantation. Under NICE NG157, which further check must the circulating nurse ensure is included before the operation finishes?",
+      "opts": [
+        "A second formal pause to recheck implant details and compatibility before wound closure.",
+        "A check of the replacement component packaging only after the patient has reached the recovery unit.",
+        "A final surgical count in place of any second implant compatibility check.",
+        "A second check of the patient's identity at discharge instead of rechecking implant details during the procedure."
+      ],
+      "rationales": [
+        "The two specified checks occur before implantation and again before closure. A second formal pause gives the team another chance to detect a mismatch while it can still be corrected during the operation. Implant verification complements, not replaces, other surgical safety checks.",
+        "A packaging check in recovery is too late to identify and correct an intraoperative selection error before closure.",
+        "Instrument and swab counts are essential, but do not establish whether the components actually implanted are compatible.",
+        "Patient identity verification is also necessary, but it tests a different safety concern. It does not replace intraoperative compatibility checks."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng157/resources/joint-replacement-primary-hip-knee-and-shoulder-pdf-66141845322181#page=12"
+    },
+    {
+      "id": "NM12-146",
+      "d": "M",
+      "chapter": "Musculoskeletal-System",
+      "topic": "Rehabilitation support after joint replacement with cognitive impairment",
+      "stem": "A medically stable patient is ready to leave hospital after elective knee replacement. The patient has cognitive impairment, although physical ability and immediate discharge safety have been assessed. The rehabilitation team is deciding on the best way to deliver outpatient exercises. Which approach should be considered under NICE NG157?",
+      "opts": [
+        "Supervised group or individual outpatient rehabilitation tailored to the patient's needs.",
+        "Use an identical unsupervised exercise handout as the only option regardless of cognitive ability.",
+        "Delay all rehabilitation until the cognitive impairment has resolved.",
+        "Arrange caregiver education alone as a substitute for assessing the patient's own rehabilitation needs."
+      ],
+      "rationales": [
+        "Cognitive impairment can make it difficult to remember or carry out an exercise plan independently. Supervised sessions are an option to consider and can be tailored to the patient's abilities, preferences and support requirements.",
+        "A written programme may suit some people, but cognitive impairment may make it insufficient as the only support.",
+        "Rehabilitation should not automatically be delayed until cognitive recovery, which may not occur. Adapt the delivery and coordinate safe support.",
+        "A caregiver may help where appropriate, but their education does not replace assessing the person's own functional goals and choosing suitable rehabilitation."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng157/resources/joint-replacement-primary-hip-knee-and-shoulder-pdf-66141845322181#page=17"
+    },
+    {
+      "id": "NM12-147",
+      "d": "M",
+      "chapter": "Mental-Health-Nursing",
+      "topic": "Long-term support in Wernicke–Korsakoff syndrome",
+      "stem": "An adult with confirmed Wernicke–Korsakoff syndrome has completed acute medical assessment but continues to have moderate to severe cognitive impairment. The multidisciplinary team is considering a longer-term placement. Under NICE CG115, which level of provision should the nurse anticipate discussing?",
+      "opts": [
+        "A supported environment with 24-hour care adapted to cognitive needs and support to maintain abstinence.",
+        "Independent accommodation with only occasional support because acute treatment has finished.",
+        "A standard short-term alcohol treatment course as the sole plan despite persistent cognitive impairment.",
+        "Unadapted accommodation without assessment of cognitive or abstinence-support needs."
+      ],
+      "rationales": [
+        "The guideline distinguishes persistent moderate or severe impairment from mild impairment. Long-term supported 24-hour care can provide supervision, adapted routines and help with maintaining abstinence. Placement must be planned with the person and care team according to actual needs.",
+        "Supported independent living may be appropriate for mild impairment, but occasional support may not be adequate for persistent moderate or severe impairment.",
+        "The person needs ongoing cognitive and functional support. Completing acute alcohol treatment does not automatically remove those needs.",
+        "Cognitive impairment can affect daily functioning and safety. The living environment and support plan should be adapted rather than chosen without assessment."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg115/resources/alcoholuse-disorders-diagnosis-assessment-and-management-of-harmful-drinking-and-alcohol-dependence-pdf-35109391116229#page=28"
+    },
+    {
+      "id": "NM12-148",
+      "d": "M",
+      "chapter": "Mental-Health-Nursing",
+      "topic": "Formal review of an eating disorder inpatient admission",
+      "stem": "A patient has been receiving inpatient multidisciplinary eating disorder treatment for 25 days. Some admission goals have been achieved, but medical and psychological recovery remains incomplete. When should the nurse ensure the team formally reviews whether inpatient care should continue or step down under NICE NG69?",
+      "opts": [
+        "Within one month of admission, involving the patient, appropriate carers and the referring team.",
+        "After two months by default, even if the first month's goals and care needs have changed.",
+        "Only after the patient is completely medically stable, regardless of admission length.",
+        "Only when a predefined target body weight is reached."
+      ],
+      "rationales": [
+        "A decision review is due within one month of admission whether or not the person is medically stable. Evaluate progress and current risks, and plan ongoing inpatient or less intensive care with the patient and relevant teams. Review does not mean automatic discharge.",
+        "Waiting two months would miss the recommended early review point. A timely reassessment can identify whether current care remains useful and safe.",
+        "Medical stability is important when deciding the safest setting, but it is not a reason to postpone the review beyond one month.",
+        "Weight is only one aspect of recovery. The care setting should reflect medical and psychological needs and the wider treatment plan."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng69/resources/eating-disorders-re-cognition-and-treatment-pdf-1837582159813#page=35"
+    },
+    {
+      "id": "NM12-149",
+      "d": "D",
+      "chapter": "Pharmacology",
+      "topic": "Tranexamic acid route and combined dose in elective joint replacement",
+      "stem": "An elective total hip replacement patient with normal renal function has a proposed total IV tranexamic acid component of 1.5 g; the clinician also proposes 2 g intra-articularly. A second hip replacement patient has mild-to-moderate renal impairment. Under NICE NG157, and assuming no other contraindication, which paired medication-plan check should the nurse raise with the prescriber?",
+      "opts": [
+        "Patient 1: review the topical proposal because the combined dose would be 3.5 g, above the 3 g cap; patient 2: reduced IV dose alone.",
+        "Patient 1: accept the 3.5 g combined dose because each separate route is below 3 g; patient 2: reduced IV dose alone.",
+        "Patient 1: review the 3.5 g combined dose; patient 2: give full routine IV and topical doses despite renal impairment.",
+        "Patient 1: topical tranexamic acid should replace all IV treatment because renal function is normal; patient 2: give topical tranexamic acid alone."
+      ],
+      "rationales": [
+        "The normal-renal-function regimen can include IV tranexamic acid plus 1–2 g topical drug after final wash-out and before closure, but the combined amount must not exceed 3 g. 1.5 + 2 = 3.5 g. In mild-to-moderate renal impairment, use the prescriber-adjusted reduced IV dose alone as specified by the guidance. The question excludes severe renal impairment, in which tranexamic acid is contraindicated under this named guidance.",
+        "The maximum is for the sum of both routes, not for each route separately. The second patient's reduced IV-only plan is appropriate but the first plan needs review.",
+        "The combined-dose concern is correct, but impaired renal clearance can increase drug exposure and adverse effects; the named guideline uses reduced IV alone in this group.",
+        "For normal renal function the guideline includes IV treatment, with topical addition rather than automatic replacement. For mild-to-moderate impairment it specifies reduced IV alone, not topical alone."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng157/resources/joint-replacement-primary-hip-knee-and-shoulder-pdf-66141845322181#page=11"
+    },
+    {
+      "id": "NM12-150",
+      "d": "D",
+      "chapter": "Neonatal-Nursing",
+      "topic": "Time-dependent calcium and phosphate prescription checks for neonatal PN",
+      "stem": "Two term newborns each weigh 2 kg for this teaching calculation and require parenteral nutrition. Baby A starts PN at 24 hours of age, and Baby B starts at 72 hours. Neither has renal impairment or individual abnormalities requiring adjustment. Under standard NICE NG154 starting ranges, which daily calcium and phosphate amounts should the nurse verify with the neonatal team?",
+      "opts": [
+        "Baby A: calcium 1.6–2 mmol and phosphate 2 mmol; Baby B: calcium 3–4 mmol and phosphate 4 mmol.",
+        "Baby A: calcium 3–4 mmol and phosphate 4 mmol; Baby B: calcium 1.6–2 mmol and phosphate 2 mmol.",
+        "Both babies: calcium 1.6–2 mmol and phosphate 2 mmol.",
+        "Both babies: calcium 3–4 mmol and phosphate 4 mmol."
+      ],
+      "rationales": [
+        "In the first 48 hours, the starting calcium range is 0.8–1 mmol/kg/day and phosphate 1 mmol/kg/day. At 2 kg these equal 1.6–2 and 2 mmol/day. Starting after 48 hours, the ranges are calcium 1.5–2 and phosphate 2 mmol/kg/day, yielding 3–4 and 4 mmol/day. Individual prescription, compatibility and biochemical monitoring remain essential.",
+        "This reverses the early and later starting ranges. The baby starting at 24 hours belongs to the lower starting intake category, while the 72-hour baby belongs to the later category.",
+        "The smaller values apply to the earlier start, not to both babies. The later start has a higher usual calcium and phosphate provision.",
+        "The larger values apply to the later start. They do not match the standard early-start range for the 24-hour baby."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng154/resources/term-babies-algorithm-pdf-7084678574#page=2"
+    }
+  ]
+}
