@@ -2763,6 +2763,9 @@ try:
             expect(score_history).to_contain_text("Date not recorded")
             expect(score_history).to_contain_text("Duration unavailable")
             expect(score_history).to_contain_text("Score 1.00 / 44")
+            result_filter=score_history.locator("#test-history-filter")
+            assert result_filter.bounding_box()["width"]<200
+            assert result_filter.bounding_box()["height"] >= (44 if width<=600 else 34)
             score_history.locator(":scope > .study-panel-body > .insight-filter select").select_option("Mock test")
             expect(score_history).to_contain_text("No saved session scores yet")
             score_history.locator(":scope > .study-panel-body > .insight-filter select").select_option("MCQ practice")
@@ -2812,6 +2815,8 @@ try:
         timing.locator('[data-history-page="next"]').click()
         expect(timing.locator(".timing-history-row").first).to_contain_text("Question 190")
         expect(timing.locator(".history-page-range")).to_have_text("Page 2 / 20 · 11–20 of 200")
+        assert timing.locator("#question-timing-filter").bounding_box()["height"]>=44
+        assert timing.locator("#question-timing-filter").bounding_box()["width"]<200
         timing.locator("#question-timing-filter").select_option("correct")
         expect(timing.locator(".timing-history-row")).to_have_count(10)
         expect(timing.locator(".history-page-range")).to_have_text("Page 1 / 7 · 1–10 of 67")
