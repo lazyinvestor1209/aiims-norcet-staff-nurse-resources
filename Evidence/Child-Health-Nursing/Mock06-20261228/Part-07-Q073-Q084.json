@@ -1,0 +1,246 @@
+{
+  "status": "Non-scoring candidate evidence, full active/held/peer and clinical review pending.",
+  "claim": 8134250113,
+  "questions": [
+    {
+      "id": "CH-M06-20261228-073",
+      "difficulty": "Difficult",
+      "objective": "faltering growth enteral tube plan withdrawal strategy",
+      "key": "A",
+      "stem": "A child with faltering growth has had a thorough assessment and other nutritional interventions have not improved growth. The multidisciplinary team now agrees that enteral tube feeding is indicated. Which additional element of the initial feeding plan is particularly important for later care?",
+      "options": [
+        "Set the treatment goals and a plan to reduce and withdraw tube feeding when goals are achieved, supporting oral intake where appropriate",
+        "Plan only the starting feed rate and postpone all discussion of goals until discharge",
+        "Continue tube feeding at the initial rate after the child's goal weight is reached without reviewing oral intake",
+        "Stop the tube feeding immediately after the first increase in body weight"
+      ],
+      "rationales": [
+        "NICE advises planning both goals of tube feeding and how to withdraw it once goals are reached, such as progressive reduction alongside support for oral intake. This avoids unnecessarily prolonged dependence while maintaining adequate nutrition.",
+        "The starting rate matters, but the intended outcome and withdrawal plan should be addressed at the start of treatment.",
+        "Achieving a planned goal warrants review rather than automatic continuation. The multidisciplinary team assesses intake and safety before making changes.",
+        "An initial weight increase may not show that the nutrition goal is achieved or that oral intake is sufficient. Withdrawal is individualized and planned."
+      ],
+      "source": "https://www.nice.org.uk/guidance/ng75/resources/faltering-growth-recognition-and-management-of-faltering-growth-in-children-pdf-1837635907525#page=13"
+    },
+    {
+      "id": "CH-M06-20261228-074",
+      "difficulty": "Medium",
+      "objective": "faltering growth infant 6-12mo usual weight interval fortnightly",
+      "key": "B",
+      "stem": "An eight-month-old infant has stable but concerning growth. The clinical team has arranged outpatient feeding support, and there is no current acute illness or weight loss. Under NICE guidance, how frequently should weight generally be measured at most for this age group, unless closer monitoring is indicated?",
+      "options": [
+        "Daily at home regardless of the clinical plan",
+        "Fortnightly, with review earlier if the clinical concern changes",
+        "Only every three months",
+        "Every six months irrespective of growth trend"
+      ],
+      "rationales": [
+        "Daily weights may show minor fluctuations and can create unnecessary anxiety when there is no indication for close monitoring.",
+        "NICE advises weighing children with faltering growth usually no more often than fortnightly at six to twelve months, while taking account of the level of concern. Actual schedules should follow the child's care plan.",
+        "Three months may be too long for monitoring an infant's response to a feeding intervention.",
+        "A six-month interval would not provide timely information about a concerning growth trend during infancy."
+      ],
+      "source": "https://www.nice.org.uk/guidance/ng75/resources/faltering-growth-recognition-and-management-of-faltering-growth-in-children-pdf-1837635907525#page=13"
+    },
+    {
+      "id": "CH-M06-20261228-075",
+      "difficulty": "Easy",
+      "objective": "faltering growth usual height length measurement interval no more3mo",
+      "key": "C",
+      "stem": "A child with faltering growth has a care plan with regular weight checks. The caregiver also requests weekly height measurements to detect growth. What routine interval is specified by NICE for measuring length or height in this context?",
+      "options": [
+        "Every day",
+        "Every week",
+        "No more often than every three months",
+        "Only once in the child's lifetime"
+      ],
+      "rationales": [
+        "Short-term height changes can be too small to measure reliably. Daily measurements are not advised for routine faltering-growth monitoring.",
+        "A weekly measurement may reflect ordinary measurement variation rather than meaningful linear growth.",
+        "NICE recommends monitoring length or height at intervals no more often than every three months in children with faltering growth. Weight may need more frequent assessment.",
+        "Linear growth should still be monitored over time. A single measurement does not establish the pattern."
+      ],
+      "source": "https://www.nice.org.uk/guidance/ng75/resources/faltering-growth-recognition-and-management-of-faltering-growth-in-children-pdf-1837635907525#page=13"
+    },
+    {
+      "id": "CH-M06-20261228-076",
+      "difficulty": "Medium",
+      "objective": "unusual weight loss child faltering growth warrants increased concern frequency",
+      "key": "D",
+      "stem": "A two-year-old with faltering growth is being followed monthly. A recent measurement confirms that the child has lost weight since the last review rather than simply gaining more slowly. What change should the nurse consider in the assessment plan?",
+      "options": [
+        "Wait for the scheduled appointment because all weight loss is expected in young children",
+        "Reduce follow-up because the child is no longer gaining weight",
+        "Change only the height measurement schedule and ignore the weight change",
+        "Notify the team because weight loss beyond early infancy is unusual and may justify more frequent reassessment"
+      ],
+      "rationales": [
+        "Actual weight loss is different from slower weight gain and deserves review in a young child outside the early newborn period.",
+        "Reduced monitoring may miss progression or another illness.",
+        "Height monitoring is useful but does not replace assessment of the new loss of weight.",
+        "NICE identifies weight loss, except in the early days of life, as unusual and a reason for increased concern and potentially more frequent weighing. Evaluate the cause and intervene according to the child's condition."
+      ],
+      "source": "https://www.nice.org.uk/guidance/ng75/resources/faltering-growth-recognition-and-management-of-faltering-growth-in-children-pdf-1837635907525#page=13"
+    },
+    {
+      "id": "CH-M06-20261228-077",
+      "difficulty": "Easy",
+      "objective": "supplemented breastfed faltering infant breastmilk first maintain supply",
+      "key": "A",
+      "stem": "A breastfed infant with faltering growth has a clinician-approved temporary formula supplementation plan. The mother can express some milk. Which teaching supports continued breastfeeding during supplementation?",
+      "options": [
+        "Offer available breast milk before the prescribed formula supplement and support regular expression",
+        "Give formula before breast milk at every feed irrespective of the plan",
+        "Stop expressing as soon as formula supplementation starts",
+        "Use formula alone until the infant reaches the target weight"
+      ],
+      "rationales": [
+        "NICE recommends supporting continued breastfeeding, expressing milk to maintain supply and giving available breast milk before the formula. Individual supplementation instructions still apply.",
+        "Providing formula first may reduce the opportunity to use available breast milk and may undermine the breastfeeding plan.",
+        "Milk expression helps stimulate supply when supplementation is required. Stopping it can reduce milk production.",
+        "Supplementation does not automatically mean breastfeeding should cease. Support the mother to continue where desired and safe."
+      ],
+      "source": "https://www.nice.org.uk/guidance/ng75/resources/faltering-growth-recognition-and-management-of-faltering-growth-in-children-pdf-1837635907525#page=11"
+    },
+    {
+      "id": "CH-M06-20261228-078",
+      "difficulty": "Easy",
+      "objective": "faltering growth toddler self-feeding avoid coercion mess",
+      "key": "B",
+      "stem": "A toddler with faltering growth is interested in feeding themselves, but the caregiver becomes upset when food spills and tries to take over every feed. Which advice supports a positive feeding environment?",
+      "options": [
+        "Require the child to keep the table clean before being allowed to eat",
+        "Encourage developmentally appropriate self-feeding, allow some mess and maintain relaxed mealtimes",
+        "Punish refusal of a spoonful to increase intake",
+        "Prevent all interaction with food outside the caregiver's feeding attempts"
+      ],
+      "rationales": [
+        "Expecting a toddler to eat without spills can create unrealistic pressure and interfere with positive feeding.",
+        "NICE encourages allowing young children to be messy with food, supporting self-feeding and keeping meals relaxed. Respectful structure can support nutrition without coercion.",
+        "Punitive methods may create distress and conflict around feeding.",
+        "Healthy exploration of food can help a child develop feeding skills and become more involved in meals."
+      ],
+      "source": "https://www.nice.org.uk/guidance/ng75/resources/faltering-growth-recognition-and-management-of-faltering-growth-in-children-pdf-1837635907525#page=11"
+    },
+    {
+      "id": "CH-M06-20261228-079",
+      "difficulty": "Medium",
+      "objective": "AAP persistent dietary iron risk rescreen well child until4",
+      "key": "C",
+      "stem": "A two-year-old had previous iron assessment and is currently well, but continues to consume excessive milk and very little iron-rich food. Under the AAP 2026 iron deficiency clinical report, what follow-up screening arrangement is appropriate for persistent dietary risk?",
+      "options": [
+        "No further screening after an earlier normal result",
+        "Repeat only if the child develops visible severe pallor",
+        "Rescreen for iron deficiency anemia at subsequent well-child assessments until four years of age while the risk continues",
+        "Wait until routine adolescent screening even if the diet remains unchanged"
+      ],
+      "rationales": [
+        "A previous normal result does not prevent later iron deficiency when a strong risk factor persists.",
+        "Iron deficiency may develop before obvious severe pallor appears. Screening can identify risk earlier.",
+        "AAP 2026 advises ongoing screening at subsequent well-child assessments until age four in children with excessive milk intake or inadequate iron-containing complementary foods. Counseling should also address the dietary cause.",
+        "Waiting until adolescence could allow significant preventable iron deficiency during early childhood."
+      ],
+      "source": "https://publications.aap.org/pediatrics/article/158/1/e2026077414/207901/Prevention-Screening-Diagnosis-and-Treatment-of"
+    },
+    {
+      "id": "CH-M06-20261228-080",
+      "difficulty": "Medium",
+      "objective": "AAP child IV iron follow-up 4–6w sustained response cause",
+      "key": "D",
+      "stem": "A child has received clinician-prescribed intravenous iron after oral treatment could not produce a sufficient response. Under the AAP 2026 report, when should follow-up be planned to confirm a sustained response and review the underlying cause?",
+      "options": [
+        "After one day, with no further review if the child looks well",
+        "After six months regardless of severity or ongoing risks",
+        "Only at the time of the next routine vaccination",
+        "Four to six weeks after the infusion course"
+      ],
+      "rationales": [
+        "A next-day check alone is too early to demonstrate a complete and sustained response to the treatment.",
+        "Waiting six months could delay identification of persistent or recurrent anemia and the underlying cause.",
+        "Vaccination appointments are not designed to assess iron therapy response or causes of anemia.",
+        "AAP recommends review four to six weeks after intravenous iron infusion to assess a sustained response and ensure that the underlying cause has been appropriately investigated."
+      ],
+      "source": "https://publications.aap.org/pediatrics/article/158/1/e2026077414/207901/Prevention-Screening-Diagnosis-and-Treatment-of"
+    },
+    {
+      "id": "CH-M06-20261228-081",
+      "difficulty": "Difficult",
+      "objective": "persistent recurrent pediatric microcytic anemia assess prior treatment etiology",
+      "key": "A",
+      "stem": "A child has persistent microcytic anemia despite a reported oral iron course. The caregiver says the medicine was sometimes withheld because of stomach upset. The team is considering escalation of treatment. Which review is most appropriate first under the 2026 AAP clinical report?",
+      "options": [
+        "Confirm the diagnosis, review the prior formulation and dose, assess barriers to adherence and investigate the underlying cause",
+        "Assume that every persistent anemia after a prescription is iron-refractory and proceed without reviewing treatment delivery",
+        "Consider symptoms alone sufficient to determine whether oral iron absorption has failed",
+        "Repeat the original plan indefinitely without addressing the reported difficulty taking the medicine"
+      ],
+      "rationales": [
+        "Persistent microcytic anemia or recurrent iron deficiency requires confirmation and review of treatment details, adherence, absorption and possible ongoing blood loss or other causes. This informs whether escalation is appropriate.",
+        "True refractory disease is only one possible explanation. Incomplete treatment, a different diagnosis or ongoing loss may also cause persistence.",
+        "Symptoms cannot establish whether the medicine was taken, absorbed or given in an appropriate therapeutic course.",
+        "Repeating a plan without resolving known barriers may lead to continued poor response and unnecessary delay in diagnosis."
+      ],
+      "source": "https://publications.aap.org/pediatrics/article/158/1/e2026077414/207901/Prevention-Screening-Diagnosis-and-Treatment-of"
+    },
+    {
+      "id": "CH-M06-20261228-082",
+      "difficulty": "Medium",
+      "objective": "AAP pediatric persistent low ferritin after treatment additional3mo",
+      "key": "B",
+      "stem": "A child treated for iron deficiency anemia has a recovered hemoglobin level at the planned review, but serum ferritin remains below the AAP 2026 threshold appropriate for the child's age. What treatment principle should the nurse discuss with the prescriber?",
+      "options": [
+        "Stop iron solely because hemoglobin has normalized",
+        "Continue prescribed iron for the additional three-month period and reassess ongoing deficiency risks as advised",
+        "Give lifelong iron without reviewing the underlying cause",
+        "Replace further iron assessment with a repeat temperature check"
+      ],
+      "rationales": [
+        "Hemoglobin recovery does not necessarily mean that iron stores have been restored.",
+        "The AAP report recommends an additional three months of iron supplementation when serum ferritin remains below the age-appropriate threshold, with review of continuing risk factors. Duration and monitoring should follow the prescriber's plan.",
+        "Indefinite therapy without reassessment could miss an ongoing cause or lead to unnecessary supplementation.",
+        "Temperature measurement does not establish iron status or replenish stores."
+      ],
+      "source": "https://publications.aap.org/pediatrics/article/158/1/e2026077414/207901/Prevention-Screening-Diagnosis-and-Treatment-of"
+    },
+    {
+      "id": "CH-M06-20261228-083",
+      "difficulty": "Easy",
+      "objective": "vitamin D risk screening add PTH low calcium multiple risks",
+      "key": "C",
+      "stem": "A child with several risk factors for vitamin D deficiency also has very low dietary calcium intake. Serum 25-hydroxyvitamin D, calcium, phosphate and alkaline phosphatase are being arranged. What additional test does RCH specifically suggest considering in this situation?",
+      "options": [
+        "Hepatitis B surface antigen",
+        "Urine glucose only",
+        "Parathyroid hormone",
+        "A stool occult blood test"
+      ],
+      "rationales": [
+        "This test screens for hepatitis B infection rather than hormonal responses to calcium availability.",
+        "Urine glucose can support assessment of glucose disorders but does not assess calcium regulation.",
+        "RCH advises adding parathyroid hormone when calcium intake is low, symptoms are present or multiple risk factors exist. PTH helps interpret the body's response to calcium and vitamin D status.",
+        "Stool occult blood can help investigate gastrointestinal bleeding but does not assess parathyroid responses."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Vitamin_D_deficiency/"
+    },
+    {
+      "id": "CH-M06-20261228-084",
+      "difficulty": "Easy",
+      "objective": "vitamin D severe rickets symptomatic hypocalcemia admission",
+      "key": "D",
+      "stem": "A child under assessment for nutritional rickets develops abnormal muscle spasms and stridor, with a laboratory result suggesting symptomatic hypocalcemia. Which response is appropriate?",
+      "options": [
+        "Arrange routine outpatient vitamin D review and defer assessment of stridor",
+        "Provide general dietary advice and wait for spasms to settle",
+        "Start an unsupervised high-dose supplement at home",
+        "Arrange emergency assessment and consider inpatient care for symptomatic hypocalcemia"
+      ],
+      "rationales": [
+        "Stridor and muscle spasms may represent significant hypocalcemia and require urgent assessment, not a routine future appointment.",
+        "Dietary advice is useful for prevention and recovery but does not treat an acute potentially serious presentation.",
+        "Unsupervised supplementation is not an appropriate treatment for an acute airway or electrolyte problem.",
+        "RCH recommends considering admission for symptomatic hypocalcemia or severe rickets. Immediate airway, breathing and circulation assessment and prescribed correction of electrolyte problems are priorities."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Vitamin_D_deficiency/"
+    }
+  ]
+}
