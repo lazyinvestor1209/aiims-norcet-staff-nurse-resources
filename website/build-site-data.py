@@ -77,6 +77,15 @@ text=respiratory.read_text(encoding="utf-8")
 text,count=re.subn(r"(?ms)^## External Practice Tests\n.*?(?=^## Day 4)", "## External practice resources\n\nSome external material is temporarily unavailable while source and answer review is completed. Existing local study history is retained.\n\n",text,count=1)
 assert count==1, "Respiratory public hold notice source changed"
 respiratory.write_text(text,encoding="utf-8")
+# Keep the active assembled Mock 01 and hide unreleased Mock 02 source fragments.
+eye_plan=source_cache/"Chapters/Eye-and-ENT-Nursing/Mock-Tests/Eye-and-ENT-Nursing-Mock-Test-Plan.md"
+text=eye_plan.read_text(encoding="utf-8")
+text,count=re.subn(r"(?m)^\| 2 \| 120 \|.*$", "| 2 | 120 | Not yet published |",text,count=1)
+assert count==1, "Eye/ENT draft plan changed"
+text,marker,_=text.partition("## Mock-exclusive draft checkpoint")
+assert marker, "Eye/ENT editorial checkpoint changed"
+assert "Eye-and-ENT-Nursing-Mock-Test-01-120-MCQs.md" in text, "Assembled Mock 01 must remain available"
+eye_plan.write_text(text.rstrip()+"\n",encoding="utf-8")
 # Remove links to exact held resources or their now-empty folder, including old Markdown cross-links.
 held_routes=held_paths|{p.rstrip("/") for p in publication_holds["folderAliases"]}
 for public_md in source_cache.rglob("*.md"):

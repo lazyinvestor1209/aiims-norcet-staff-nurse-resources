@@ -103,6 +103,7 @@ assert.equal(publicationHolds.schema,1);
 const heldPaths=new Map(publicationHolds.entries.map(row=>[row.path,row]));
 assert.equal(heldPaths.size,publicationHolds.entries.length);
 const heldStems=new Set();
+let heldDraftSlots=0,heldDraftScoreable=0;
 function normalizeMissionStem(stem){return String(stem).normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim()}
 assert.equal(normalizeMissionStem('  ABC—１２! '),'abc 12');
 // Whole-replacement versions have a stronger exact-stem invariant: every stem must appear just once in active content.
@@ -127,8 +128,16 @@ for(const ent of fs.readdirSync(chapterRoot,{withFileTypes:true})){
    assert(!successorBankPath(rel)&&!Object.values(historicalBankVersions).includes(rel),'Approved bank version cannot be held: '+rel);
    const hold=heldPaths.get(rel),raw=fs.readFileSync(f),md=raw.toString('utf8'),items=parseBank(md).items;
    assert.equal(createHash('sha1').update('blob '+raw.length+'\0').update(raw).digest('hex'),hold.blob,'Held source changed: '+rel);
-   assert.equal(countSlots(md),hold.slots,'Held slots changed: '+rel);assert.equal(items.length,hold.scoreable,'Held scoreable count changed: '+rel);
-   for(const item of items){const stem=normalizeMissionStem(item.stem);if(stem)heldStems.add(stem)}
+   assert.equal(countSlots(md),hold.slots,'Held slots changed: '+rel);
+   if(hold.draft){
+    const meta=resourceMeta(rel,md.match(/^#\s+(.+)$/m)?.[1]||'',hold.slots);
+    assert(meta.draft&&meta.type==='Draft question set','Hold must not remove an active bank: '+rel);
+    assert(/\bstaged\b/i.test(md.slice(0,1500))&&/\bnot\b/i.test(md.slice(0,1500)),'Explicit unreleased status missing: '+rel);
+    heldDraftSlots+=hold.slots;heldDraftScoreable+=items.length;
+   }else{
+    assert.equal(items.length,hold.scoreable,'Held scoreable count changed: '+rel);
+    for(const item of items){const stem=normalizeMissionStem(item.stem);if(stem)heldStems.add(stem)}
+   }
    continue;
   }
   const projected=path.join(__dirname,'source-cache',rel),md=fs.readFileSync(fs.existsSync(projected)?projected:f,'utf8'),kind=category(rel),slots=countSlots(md);
@@ -158,9 +167,8 @@ for(const ent of fs.readdirSync(chapterRoot,{withFileTypes:true})){if(!ent.isFil
 const totals=blank(),banks=blank();for(const c of chapters)for(const k of cats){totals[k]+=c.totals[k];banks[k]+=c.banks[k];assert.equal(c.totals[k],c.records.filter(x=>x.category===k).reduce((s,x)=>s+x.slots,0))}
 assert(chapters.every(c=>c.records.every(r=>!resources[r.path].draft&&resources[r.path].type!=='Draft question set')),'Draft question records must not inflate published inventory');
 assert.equal(draftRecords.reduce((n,r)=>n+r.slots,0),Object.values(resources).filter(m=>m.draft||m.type==='Draft question set').reduce((n,m)=>n+m.slots,0),'Draft slots remain separately recorded');
-const respiratory=chapters.find(c=>c.id==='Respiratory-System');
 for(const hold of publicationHolds.entries){
- assert(!respiratory.records.some(f=>f.path===hold.path)&&!resources[hold.path],'Held resource escaped active inventory: '+hold.path);
+ assert(!chapters.some(c=>c.records.some(f=>f.path===hold.path))&&!resources[hold.path],'Held resource escaped active inventory: '+hold.path);
  assert(!fs.existsSync(path.join(questionCache,hold.path+'.json')),'Held question bank escaped compiled cache: '+hold.path);
 }
 for(const [legacy,current] of Object.entries(historicalBankVersions)){
@@ -267,7 +275,11 @@ assert.deepEqual(missionProgress(0),{targetQuestions:48000,distinctStems:0,remai
 assert.equal(missionProgress(48001).remainingQuestions,0);
 assert(missionStems.size<=scoreableOccurrences&&distinctParserKeys<=scoreableOccurrences&&scoreableOccurrences<=activeSlots,'Mission and slot inventory consistency');
 const missionGoal={...missionProgress(missionStems.size),activeSlots,scoreableOccurrences,distinctParserKeys};
-const heldSummary={paths:[...heldPaths.keys()],folderAliases:publicationHolds.folderAliases,slots:publicationHolds.entries.reduce((n,r)=>n+r.slots,0),scoreable:publicationHolds.entries.reduce((n,r)=>n+r.scoreable,0),uniqueStemsExcluded:[...heldStems].filter(s=>!missionStems.has(s)).length};
+const heldActive=publicationHolds.entries.filter(x=>!x.draft);
+const heldDraftPaths=publicationHolds.entries.filter(x=>x.draft).map(x=>x.path);
+const heldSummary={paths:[...heldPaths.keys()],folderAliases:publicationHolds.folderAliases,slots:heldActive.reduce((n,r)=>n+r.slots,0),scoreable:heldActive.reduce((n,r)=>n+r.scoreable,0),uniqueStemsExcluded:[...heldStems].filter(s=>!missionStems.has(s)).length,draftPaths:heldDraftPaths,draftSlots:heldDraftSlots,draftScoreable:heldDraftScoreable};
+assert.equal(heldDraftSlots,240,'Only explicitly reviewed draft fragments are held');
+assert(chapters.some(c=>c.records.some(r=>r.path==='Chapters/Eye-and-ENT-Nursing/Mock-Tests/Eye-and-ENT-Nursing-Mock-Test-01-120-MCQs.md'&&r.slots===120)),'Assembled Mock 01 must remain active');
 assert(heldSummary.uniqueStemsExcluded<=heldSummary.scoreable);
 console.log('PUBLICATION HOLD:',JSON.stringify(heldSummary));
 console.log('MISSION GOAL:',JSON.stringify(missionGoal));

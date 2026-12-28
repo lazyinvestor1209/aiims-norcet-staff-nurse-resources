@@ -3180,7 +3180,8 @@ try:
             # Exact publication holds: retained local history; no raw source or active quiz.
             held=inventory["publicationHolds"]
             assert held["slots"]==90 and held["scoreable"]==30 and 0<=held["uniqueStemsExcluded"]<=30
-            assert len(held["paths"])==4
+            assert len(held["paths"])==20 and len(held["draftPaths"])==16 and held["draftSlots"]==240
+            assert any(r["path"].endswith("/Eye-and-ENT-Nursing-Mock-Test-01-120-MCQs.md") and r["slots"]==120 for c in inventory["chapters"] for r in c["records"])
             assert all(r["path"] not in held["paths"] for c in inventory["chapters"] for r in c["records"])
             audit_page.goto(base+"?"+urlencode({"doc":"Chapters/Respiratory-System/README.md"}),wait_until="domcontentloaded")
             ready(audit_page)
@@ -3190,7 +3191,14 @@ try:
             audit_page.evaluate("""p=>{localStorage.setItem('nursing-attempt-v1:'+p,JSON.stringify({signature:'retained-test',selected:{Q1:'A'},finished:false}));saveHistoryRow({path:p,id:'publication-hold-fixture',mode:'timed',score:1,percentage:10,total:30,correct:2,wrong:3,skipped:25,completedAt:1})}""",held_test)
             held_history=audit_page.evaluate("""p=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>k.includes(p)||k.includes(encodeURIComponent(p))))""",held_test)
             assert held_history
-            for held_path in held["paths"]+held["folderAliases"]:
+            eye_plan="Chapters/Eye-and-ENT-Nursing/Mock-Tests/Eye-and-ENT-Nursing-Mock-Test-Plan.md"
+            plan_source=audit_page.request.get(base+"source-cache/"+eye_plan)
+            assert plan_source.ok and "Not yet published" in plan_source.text() and "Eye-and-ENT-Nursing-Mock-Test-01-120-MCQs.md" in plan_source.text()
+            assert "Original-Only-Draft-Q" not in plan_source.text()
+            for draft_path in held["draftPaths"]:
+                assert audit_page.request.get(base+"source-cache/"+draft_path).status==404
+                assert audit_page.request.get(base+"question-bank-cache/"+draft_path+".json").status==404
+            for held_path in [p for p in held["paths"] if p not in held["draftPaths"]]+held["folderAliases"]+held["draftPaths"][:1]+held["draftPaths"][-1:]:
                 audit_page.goto(base+"?"+urlencode({"doc":held_path}),wait_until="domcontentloaded")
                 expect(audit_page.locator("#status")).to_have_text("Temporarily unavailable",timeout=30000)
                 expect(audit_page.locator("[data-publication-hold=true]")).to_be_visible()

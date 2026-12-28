@@ -28,6 +28,118 @@
       "slots": 0,
       "scoreable": 0,
       "reason": "catalog-of-held-resources"
+    },
+    {
+      "path": "Chapters/Eye-and-ENT-Nursing/Mock-Tests/Mock-01-Original-Only-Draft-Q001-Q030.md",
+      "blob": "93ec8f572d994adff9462ff25afb97389def70ca",
+      "slots": 30,
+      "draft": true,
+      "reason": "explicitly-unreleased-fragment"
+    },
+    {
+      "path": "Chapters/Eye-and-ENT-Nursing/Mock-Tests/Mock-01-Original-Only-Draft-Q031-Q060.md",
+      "blob": "207d8f7fd7588d3e40739b705784ca2de5cdafd3",
+      "slots": 30,
+      "draft": true,
+      "reason": "explicitly-unreleased-fragment"
+    },
+    {
+      "path": "Chapters/Eye-and-ENT-Nursing/Mock-Tests/Mock-01-Original-Only-Draft-Q061-Q090.md",
+      "blob": "edeb7c7af40e2700f5c41d4d53f62125037b8d94",
+      "slots": 30,
+      "draft": true,
+      "reason": "explicitly-unreleased-fragment"
+    },
+    {
+      "path": "Chapters/Eye-and-ENT-Nursing/Mock-Tests/Mock-01-Original-Only-Draft-Q091-Q120.md",
+      "blob": "6d2f4b3e27e934465bbea2a5c55ad7d92e86e0fa",
+      "slots": 30,
+      "draft": true,
+      "reason": "explicitly-unreleased-fragment"
+    },
+    {
+      "path": "Chapters/Eye-and-ENT-Nursing/Mock-Tests/Mock-02-Original-Only-Draft-Q001-Q010.md",
+      "blob": "4697fcae7cc77d1af2b4ca66dda77c774744c947",
+      "slots": 10,
+      "draft": true,
+      "reason": "explicitly-unreleased-fragment"
+    },
+    {
+      "path": "Chapters/Eye-and-ENT-Nursing/Mock-Tests/Mock-02-Original-Only-Draft-Q011-Q020.md",
+      "blob": "8296b9ccf0f22da52dd4d042431abe92e76c9b28",
+      "slots": 10,
+      "draft": true,
+      "reason": "explicitly-unreleased-fragment"
+    },
+    {
+      "path": "Chapters/Eye-and-ENT-Nursing/Mock-Tests/Mock-02-Original-Only-Draft-Q021-Q030.md",
+      "blob": "47e6b45e7cdd965c6924d59397d06b90d32b02e9",
+      "slots": 10,
+      "draft": true,
+      "reason": "explicitly-unreleased-fragment"
+    },
+    {
+      "path": "Chapters/Eye-and-ENT-Nursing/Mock-Tests/Mock-02-Original-Only-Draft-Q031-Q040.md",
+      "blob": "a37eef773db3621dc9bf46db093cbb0db39dd15d",
+      "slots": 10,
+      "draft": true,
+      "reason": "explicitly-unreleased-fragment"
+    },
+    {
+      "path": "Chapters/Eye-and-ENT-Nursing/Mock-Tests/Mock-02-Original-Only-Draft-Q041-Q050.md",
+      "blob": "11d77d4f662f66cb5c7c32d103d04ffb56eb58c0",
+      "slots": 10,
+      "draft": true,
+      "reason": "explicitly-unreleased-fragment"
+    },
+    {
+      "path": "Chapters/Eye-and-ENT-Nursing/Mock-Tests/Mock-02-Original-Only-Draft-Q051-Q060.md",
+      "blob": "63c130040c6f6e159b6a426becaab9db55561f74",
+      "slots": 10,
+      "draft": true,
+      "reason": "explicitly-unreleased-fragment"
+    },
+    {
+      "path": "Chapters/Eye-and-ENT-Nursing/Mock-Tests/Mock-02-Original-Only-Draft-Q061-Q070.md",
+      "blob": "ffcf911f3ce69938f43bfb72de19e48389d4c714",
+      "slots": 10,
+      "draft": true,
+      "reason": "explicitly-unreleased-fragment"
+    },
+    {
+      "path": "Chapters/Eye-and-ENT-Nursing/Mock-Tests/Mock-02-Original-Only-Draft-Q071-Q080.md",
+      "blob": "963ec354143116fd7728db09c488f50e3a3f1b4f",
+      "slots": 10,
+      "draft": true,
+      "reason": "explicitly-unreleased-fragment"
+    },
+    {
+      "path": "Chapters/Eye-and-ENT-Nursing/Mock-Tests/Mock-02-Original-Only-Draft-Q081-Q090.md",
+      "blob": "687b2eb60f95d4e1402e12fa866ad138742d4b97",
+      "slots": 10,
+      "draft": true,
+      "reason": "explicitly-unreleased-fragment"
+    },
+    {
+      "path": "Chapters/Eye-and-ENT-Nursing/Mock-Tests/Mock-02-Original-Only-Draft-Q091-Q100.md",
+      "blob": "dd92f203af3c9a7fa1e23bf4cc5340a0ef435d9c",
+      "slots": 10,
+      "draft": true,
+      "reason": "explicitly-unreleased-fragment"
+    },
+    {
+      "path": "Chapters/Eye-and-ENT-Nursing/Mock-Tests/Mock-02-Original-Only-Draft-Q101-Q110.md",
+      "blob": "01d9b0a6a088cf36ac040d96ba3281472c91cb02",
+      "slots": 10,
+      "draft": true,
+      "reason": "explicitly-unreleased-fragment"
+    },
+    {
+      "path": "Chapters/Eye-and-ENT-Nursing/Mock-Tests/Mock-02-Original-Only-Draft-Q111-Q120.md",
+      "blob": "781feb370caaf0f8ac791a78cf7e270cd114814b",
+      "slots": 10,
+      "draft": true,
+      "reason": "explicitly-unreleased-fragment"
     }
   ],
   "folderAliases": [
