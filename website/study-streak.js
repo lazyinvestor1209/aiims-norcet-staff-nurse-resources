@@ -249,9 +249,12 @@
    const result=recordStudyDay('check-in',{store,now:typeof now==='function'?now():now||new Date()});
    refresh();
    if(!result.saved)status.textContent='Could not save your check-in on this device. Your study answers are unchanged.';
-   else if(!result.already&&state.todayDone&&!(typeof matchMedia==='function'&&matchMedia('(prefers-reduced-motion: reduce)').matches)){
-    action.classList?.add('streak-check-in-success');
-    action.addEventListener?.('animationend',()=>action.classList?.remove('streak-check-in-success'),{once:true});
+   else if(!result.already&&state.todayDone){
+    if(!(typeof matchMedia==='function'&&matchMedia('(prefers-reduced-motion: reduce)').matches)){
+     action.classList?.add('streak-check-in-success');
+     action.addEventListener?.('animationend',()=>action.classList?.remove('streak-check-in-success'),{once:true});
+    }
+    if(typeof addStudyCelebration==='function')addStudyCelebration(section,true,['check-in:'+result.day]);
    }
   };
   // Exposed for an existing page lifecycle refresh; no global listeners are attached per render.
