@@ -734,6 +734,27 @@ def start_acknowledged_timed_test(page, trigger, expected_mode=None, exercise_ba
     expect(dialog).to_have_count(0)
 
 
+def verify_publication_hold_notice(page, path):
+    """Require a neutral notice for an exact held resource or folder alias."""
+    page.goto(base+"?"+urlencode({"doc":path,"build":commit}),wait_until="domcontentloaded")
+    expect(page.locator("#status")).to_have_text("Temporarily unavailable",timeout=30000)
+    expect(page.locator("#reader-title")).to_have_text("Study resource unavailable")
+    notice=page.locator("[data-publication-hold=true]")
+    expect(notice).to_be_visible()
+    expect(notice.locator(":scope > p").first).to_be_visible()
+    expect(notice).to_contain_text("This resource is temporarily unavailable while its source or answers are reviewed.")
+    expect(notice).to_contain_text("New practice is not available.")
+    expect(notice).to_contain_text("Your previous local study records and bookmarks remain saved.")
+    expect(page.locator("#reader .reader-layout")).to_be_hidden()
+    expect(page.locator("#practice,.quiz-option,.file-card")).to_have_count(0)
+    assert page.locator("#source").get_attribute("href") is None, path
+    expect(page.locator("meta[name=robots]")).to_have_attribute("content",re.compile(r"\bnoindex\b"))
+    back=notice.get_by_role("link",name="Open chapter practice MCQs",exact=True)
+    expect(back).to_be_visible()
+    assert parse_qs(urlsplit(back.get_attribute("href")).query).get("doc")==["Chapters/"+path.split("/")[1]+"/MCQs/"], path
+    return back
+
+
 def verify_master_series(page, inventory):
     masters=inventory.get("masterSeries", {})
     records=[r for r in masters.get("records", []) if r["profile"]=="norcet-mains-practice"]
@@ -990,6 +1011,29 @@ with sync_playwright() as p:
         response=api.get(urljoin(base,"source-cache/"+source)+"?build="+commit,headers={"Cache-Control":"no-cache"})
         assert response.ok and response.body()==(site.parent/source).read_bytes(), "Published chapter source differs: "+source
         print("Published chapter source exact readback:",source,flush=True)
+    # Verify exact public holds from the trusted checkout, not a live claim.
+    publication_holds=expected["publicationHolds"]
+    hold_manifest=json.loads((site.parent/"deployment/publication-holds.json").read_text(encoding="utf-8"))
+    held_entries=hold_manifest["entries"]
+    held_paths={row["path"] for row in held_entries}
+    held_active=[row for row in held_entries if not row.get("draft")]
+    held_drafts=[row for row in held_entries if row.get("draft")]
+    assert len(held_paths)==len(held_entries)==len(publication_holds["paths"])
+    assert set(publication_holds["paths"])==held_paths
+    assert set(publication_holds["draftPaths"])=={row["path"] for row in held_drafts}
+    assert publication_holds["folderAliases"]==hold_manifest["folderAliases"]
+    assert publication_holds["slots"]==sum(row["slots"] for row in held_active)==90
+    assert publication_holds["scoreable"]==sum(row["scoreable"] for row in held_active)==30
+    assert publication_holds["draftSlots"]==sum(row["slots"] for row in held_drafts)==240
+    assert len(held_drafts)==16 and 0<=publication_holds["uniqueStemsExcluded"]<=30
+    assert all(r["path"] not in held_paths for c in expected["chapters"] for r in c["records"])
+    assert all(r["path"] not in held_paths for r in expected.get("historicalRecords",[]))
+    assert any(r["path"].endswith("/Eye-and-ENT-Nursing-Mock-Test-01-120-MCQs.md") and r["slots"]==120 for c in expected["chapters"] for r in c["records"])
+    for path in sorted(held_paths):
+        for public_path in ("source-cache/"+path,"question-bank-cache/"+path+".json"):
+            response=api.get(urljoin(base,public_path)+"?build="+commit,headers={"Cache-Control":"no-cache"})
+            assert response.status==404, f"Held resource unexpectedly served ({response.status}): {public_path}"
+    print("Published exact holds excluded from inventory and raw/compiled distribution: 90 slots, 30 scoreable, 240 held draft slots",flush=True)
     # Verify the generated presentation index was published from the same parser
     # snapshot, without adding answer keys or a second scoring identity.
     response=api.get(urljoin(base,"question-index/manifest.json")+"?build="+commit,headers={"Cache-Control":"no-cache"})
@@ -1662,7 +1706,6 @@ with sync_playwright() as p:
             ("Chapters/Nursing-Foundations/MCQs/Nursing-Foundations-Topic-Wise-MCQ-Index.md","mcq"),
             ("Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-Test-Plan.md","mock"),
             ("Chapters/Nursing-Foundations/Previous-Year-Questions/Nursing-Foundations-Previous-Year-Questions-Index.md","pyq"),
-            ("Chapters/Respiratory-System/External-Practice-MCQs/README.md","external"),
         ]:
             go({"doc":scoped_path})
             ready()
@@ -1673,9 +1716,18 @@ with sync_playwright() as p:
             group=page.locator(".index-resource-group")
             group.locator(":scope > summary").click()
             assert group.locator(".index-link-list a[href]").evaluate_all("(els,kind)=>els.every(a=>{const p=new URL(a.href).searchParams.get('doc');return p&&indexLinkKind(p,getResourceMeta(p))===kind})",kind), scoped_path
-            if kind=="external":
-                expect(group.locator(".index-link-list a[href*=Medical-Surgical-Test-01-Imported-60]")).to_be_visible()
             fit()
+            print("Published active section scope passed:",scoped_path,kind,flush=True)
+        # This precise legacy external index is held, not an active study scope.
+        held_index="Chapters/Respiratory-System/External-Practice-MCQs/README.md"
+        assert held_index in publication_holds["paths"]
+        back=verify_publication_hold_notice(page,held_index)
+        back.click()
+        ready()
+        assert page.evaluate("new URL(location.href).searchParams.get('doc')")=="Chapters/Respiratory-System/MCQs/"
+        expect(page.locator("#unified-mcq")).to_be_visible()
+        expect(page.locator("a[href*=Medical-Surgical-Test-01-Imported-60]")).to_have_count(0)
+        fit()
         map_path="Chapters/Anatomy-and-Physiology/Concepts/Anatomy-and-Physiology-Topic-Coverage-Map.md"
         go({"doc":map_path})
         ready()
@@ -2112,21 +2164,22 @@ with sync_playwright() as p:
 
         print(f"Automatic bank completion, cumulative coverage, remaining questions, reload, chapter tracker and reset passed at {width}x{height}.",flush=True)
         print(f"Published V8 UI {width}x{height}: chapter metrics, compact index, original source links, PYQ answers, reduced motion and responsive layout passed.",flush=True)
-        go({"doc":"Chapters/Respiratory-System/External-Practice-MCQs/"})
+        # Held resources are absent from active chapter navigation and counts.
+        go({"doc":"Chapters/Respiratory-System/README.md"})
         ready()
-        expect(page.locator("#reader-title")).to_have_text("External Practice Tests")
-        expect(page.locator(".file-card")).to_have_count(3)
+        expect(page.locator("#content")).not_to_contain_text("60 imported MCQs")
+        expect(page.locator("#sections a[data-study-section=External-Practice-MCQs]")).to_have_count(0)
+        expect(page.locator("a[href*=Medical-Surgical-Test-01-Imported-60]")).to_have_count(0)
         fit()
-        go({"doc":"Chapters/Respiratory-System/External-Practice-MCQs/Respiratory-High-Yield-External-Test-03-30.md"})
-        ready()
-        expect(page.locator("#practice[data-scoreable=true]")).to_be_visible()
-        expect(page.locator("#practice")).to_contain_text("30 questions available for practice.")
-        fit()
-        go({"doc":"Chapters/Respiratory-System/External-Practice-MCQs/New-Heights-Academy-External-Test-02-50-Answer-Companion.md"})
-        ready()
-        expect(page.locator("#practice")).to_have_count(0)
-        fit()
-        print(f"Published external practice catalog and separate 30-question bank passed at {width}x{height}.",flush=True)
+        # The old external catalog aliases, imported bank, external test and
+        # unfinished companion must fail closed with a visible neutral notice.
+        held_routes=[p for p in publication_holds["paths"] if p not in publication_holds["draftPaths"] and p!=held_index]
+        held_routes+=publication_holds["folderAliases"]+[p.rstrip("/") for p in publication_holds["folderAliases"]]
+        held_routes+=publication_holds["draftPaths"][:1]+publication_holds["draftPaths"][-1:]
+        for held_path in held_routes:
+            verify_publication_hold_notice(page,held_path)
+            fit()
+        print(f"Published holds at {width}x{height}: neutral notices and active chapter return, no active quiz or external catalog.",flush=True)
         # Published-only study insights check, using isolated synthetic learner data.
         go({"doc":sample})
         ready()
