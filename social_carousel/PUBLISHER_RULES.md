@@ -9,9 +9,9 @@ installed ChatGPT skill or a replacement for executable validation.
 
 - Only publish to **@sarkaripe.nursing**, verified by the official Meta Graph
   API immediately before every live publication; never select a different account.
-- Publish five carousels daily at **06:00, 10:00, 14:00, 18:00, 22:00 IST**
+- Publish five carousels daily at **06:00, 11:00, 14:00, 18:00, 22:00 IST**
   (Asia/Kolkata). The existing GitHub Actions cron expressions in UTC are
-  `30 0 * * *`, `30 4 * * *`, `30 8 * * *`, `30 12 * * *`,
+  `30 0 * * *`, `30 5 * * *`, `30 8 * * *`, `30 12 * * *`,
   `30 16 * * *`. GitHub's scheduler is best effort; skip executions more
   than 90 minutes late. Do not create an additional scheduler or publish
   duplicate review drafts.

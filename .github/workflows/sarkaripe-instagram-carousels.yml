@@ -1,6 +1,6 @@
 name: SarkariPe Nursing Instagram carousels
 
-# UTC times correspond to 06:00, 10:00, 14:00, 18:00, 22:00 Asia/Kolkata.
+# UTC times correspond to 06:00, 11:00, 14:00, 18:00, 22:00 Asia/Kolkata.
 # Scheduled execution only occurs after this file is merged to the default branch.
 on:
   # The verified bootstrap is complete. Workflow edits run preview only.
@@ -10,13 +10,10 @@ on:
       - '.github/workflows/sarkaripe-instagram-carousels.yml'
   schedule:
     - cron: '30 0 * * *'
-    - cron: '30 4 * * *'
+    - cron: '30 5 * * *'
     - cron: '30 8 * * *'
     - cron: '30 12 * * *'
     - cron: '30 16 * * *'
-    # One-time recovery test for 2026-12-28 10:55 IST; same 10:00 ledger slot.
-    # Publisher date guard rejects recurrence in future years.
-    - cron: '25 5 28 12 *'
   issue_comment:
     types: [created]
   workflow_dispatch:
@@ -33,7 +30,7 @@ on:
         description: 'IST slot for dry-run preview (no Instagram write)'
         type: choice
         default: '6'
-        options: ['6', '10', '14', '18', '22']
+        options: ['6', '11', '14', '18', '22']
   pull_request:
     paths:
       - 'social_carousel/**'

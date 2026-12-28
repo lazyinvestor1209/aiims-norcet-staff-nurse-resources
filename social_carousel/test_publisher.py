@@ -6,7 +6,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 from publisher import (TZ, CRONS, SLOTS, slot_for, test_slot_for, test_confirmed, fresh_state,
                        Meta, stats_for, caption, choose, difficulty_plan, remember_questions,
-                       near_duplicate, simple_words)
+                       near_duplicate, simple_words, existing_slot)
 from question_bank import extract, fingerprint, normalized_stem, Question
 
 # Synthetic, non-publishable parser fixture; no medical or real exam claim.
@@ -35,19 +35,20 @@ class TestPublisher(unittest.TestCase):
             self.assertEqual(slot_for(t,cron),(f"2026-12-28-{h:02d}",h))
         with self.assertRaises(ValueError): slot_for(dt.datetime(2026,12,28,8,0,tzinfo=TZ),"30 0 * * *")
         with self.assertRaises(ValueError): slot_for(dt.datetime(2026,12,28,6,0,tzinfo=TZ),"unknown")
-    def test_recovery_cron_shares_logical_slot_and_expires(self):
-        recovery="25 5 28 12 *"
-        now=dt.datetime(2026,12,28,10,55,tzinfo=TZ)
-        self.assertEqual(SLOTS,[6,10,14,18,22])
-        self.assertEqual(slot_for(now,recovery),slot_for(now,"30 4 * * *"))
-        self.assertEqual(slot_for(now,recovery),("2026-12-28-10",10))
-        for early_or_late in (
-            dt.datetime(2026,12,28,10,54,tzinfo=TZ),
-            dt.datetime(2026,12,28,11,31,tzinfo=TZ),
-            dt.datetime(2026,12,29,10,55,tzinfo=TZ),
-            dt.datetime(2027,12,28,10,55,tzinfo=TZ),
-        ):
-            with self.assertRaises(ValueError): slot_for(early_or_late,recovery)
+    def test_only_regular_crons(self):
+        self.assertEqual(SLOTS,[6,11,14,18,22])
+        with self.assertRaises(ValueError):
+            slot_for(dt.datetime(2026,12,28,10,55,tzinfo=TZ),"25 5 28 12 *")
+    def test_transition_slot_alias(self):
+        data=fresh_state()
+        self.assertIsNone(existing_slot(data,"2026-12-28-11"))
+        for status in ("published","reserved","publishing"):
+            data["slots"]["2026-12-28-10"]={"status":status}
+            self.assertEqual(existing_slot(data,"2026-12-28-11"),"2026-12-28-10")
+            self.assertIsNone(existing_slot(data,"2026-12-29-11"))
+            self.assertIsNone(existing_slot(data,"2026-12-28-14"))
+        data["slots"]["2026-12-28-11"]={"status":"published"}
+        self.assertEqual(existing_slot(data,"2026-12-28-11"),"2026-12-28-11")
     def test_fingerprints(self):
         self.assertEqual(fingerprint("Question 1?"),fingerprint("QUESTION 1"))
         self.assertEqual(len(fresh_state()["used_stems"]),2)

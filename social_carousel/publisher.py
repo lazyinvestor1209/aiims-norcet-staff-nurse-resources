@@ -14,9 +14,7 @@ from recovery_event import event_mode
 
 ROOT=Path(__file__).resolve().parents[1]
 TZ=ZoneInfo("Asia/Kolkata")
-CRONS={"30 0 * * *":6,"30 4 * * *":10,"30 8 * * *":14,"30 12 * * *":18,"30 16 * * *":22}
-RECOVERY_CRON="25 5 28 12 *"
-RECOVERY_DATE=dt.date(2026,12,28)
+CRONS={"30 0 * * *":6,"30 5 * * *":11,"30 8 * * *":14,"30 12 * * *":18,"30 16 * * *":22}
 SLOTS=list(CRONS.values())
 BRANCH="sarkaripe-social-publisher-state"
 ACCOUNT="sarkaripe.nursing"
@@ -33,18 +31,20 @@ def run_git(root,*args, capture=True):
     return p.stdout.strip() if capture else ""
 
 def slot_for(now,cron):
-    if cron == RECOVERY_CRON:
-        # One-time date-bound test shares the normal morning ledger identity.
-        # A delayed normal cron and this recovery cannot both publish it.
-        if now.date()!=RECOVERY_DATE or (now.hour,now.minute)<(10,55):
-            raise ValueError("Outside the one-time recovery test window.")
-        h=10
-    else:
-        if cron not in CRONS: raise ValueError("Unexpected schedule; no publishing.")
-        h=CRONS[cron]
+    if cron not in CRONS: raise ValueError("Unexpected schedule; no publishing.")
+    h=CRONS[cron]
     target=now.replace(hour=h,minute=0,second=0,microsecond=0)
     if not 0<=(now-target).total_seconds()<=90*60: raise ValueError("Outside the 90-minute scheduled delivery window.")
     return f"{target.date().isoformat()}-{h:02d}", h
+
+def existing_slot(data, slot):
+    """Preserve the verified 10 AM publication for the schedule transition day."""
+    slots=data["slots"]
+    if slot in slots:
+        return slot
+    if slot=="2026-12-28-11" and "2026-12-28-10" in slots:
+        return "2026-12-28-10"
+    return None
 
 def test_slot_for(now):
     # The first test replaces today's nearest scheduled slot, avoiding a
@@ -388,8 +388,10 @@ def main():
         if os.environ.get("IG_PUBLISH_ENABLED","") not in ("","true"):
             print("Live scheduling paused; no account mutation."); return
         if event=="issue_comment":
-            if event_mode(now)!="recover": raise RuntimeError("Probe cannot publish.")
-            slot,h=slot_for(now,"30 4 * * *")
+            mode,hour=event_mode(now)
+            if mode!="recover": raise RuntimeError("Probe cannot publish.")
+            cron=next((c for c,h in CRONS.items() if h==hour),None)
+            slot,h=slot_for(now,cron)
         else:
             slot,h=slot_for(now,os.environ.get("IG_CRON",""))
     if os.environ.get("GITHUB_RUN_ATTEMPT")!="1": raise RuntimeError("Reruns are blocked; use a new dispatch to reconcile a confirmed test.")
@@ -407,9 +409,10 @@ def main():
                 prior.update(permalink=meta.verified_permalink(prior["media_id"]),test_verified=True)
                 state.save("Verify confirmed test carousel permalink")
             print("Test already published; no duplicate. Post:",prior["permalink"]); return
-        if slot in state.data["slots"]:
-            prior=state.data["slots"][slot]
-            print(f"Slot {slot} already {prior['status']}; will not publish again.")
+        occupied=existing_slot(state.data,slot)
+        if occupied is not None:
+            prior=state.data["slots"][occupied]
+            print(f"Slot {slot} covered by {occupied} ({prior['status']}); will not publish again.")
             if prior["status"]!="published": raise RuntimeError("Prior incomplete/ambiguous slot must be reconciled manually.")
             return
         if any(entry["status"]=="publishing" for entry in state.data["slots"].values()):
