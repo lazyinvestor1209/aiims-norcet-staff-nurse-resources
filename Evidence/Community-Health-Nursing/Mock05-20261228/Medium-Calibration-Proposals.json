@@ -1,0 +1,926 @@
+[
+  {
+    "id": "CHN-M05-20261228-002",
+    "difficulty": "Medium",
+    "key": "B",
+    "objective": "CASPER selected cluster not substitute convenience cluster preserves representativeness",
+    "stem": "After flooding, two trained teams are conducting a household rapid needs survey. One preselected village cluster is inconvenient to visit, but it remains safely accessible. A team proposes substituting a nearer village of its own choice. Which approach preserves the survey design?",
+    "options": [
+      "Replace it with a similar-sized village after recording the change",
+      "Visit the selected cluster according to the original survey design",
+      "Use a nearby cluster with a similar estimated response rate",
+      "Exclude it and adjust the population estimate using the remaining clusters"
+    ],
+    "rationales": [
+      "A similar village is not necessarily equivalent to the randomly selected cluster and changing it without a valid protocol can distort the findings.",
+      "The NCDC CASPER method uses selected clusters and randomly sampled households. Substituting a convenient cluster changes the sample design and may reduce representativeness. Report genuine safety or access concerns to study leadership.",
+      "A nearby cluster with a similar response rate is not the randomly selected cluster; substitution can alter representativeness.",
+      "Excluding a safely accessible chosen cluster changes the sample design and cannot be justified by convenience."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/08/PUBLIC-HEALTH-GUIDELINES-FOR-FLOOD-EVENT.pdf#page=8",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-005",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "CASPER unsafe downed power lines pause and contact assessment leadership rather than force access",
+    "stem": "A community survey team reaches a flood-affected locality where fallen electricity wires block the planned route to a household. The safety of the wires cannot be established. What is the most appropriate next action?",
+    "options": [
+      "Pause at a safe distance and notify the assessment lead",
+      "Ask the local survey contact whether the wire is usually live",
+      "Look for another route through standing water away from the homes",
+      "Proceed if a nearby resident has crossed the route without injury"
+    ],
+    "rationales": [
+      "NCDC emphasizes field-team safety. Stop, avoid the electrical hazard and contact the leadership to arrange a safe route or document the problem. Completing a survey does not justify exposing anyone to a serious hazard.",
+      "A resident's recollection does not confirm that a fallen wire is de-energized; only authorized safety assessment should establish that.",
+      "Standing water may be energized and is not a safe bypass route.",
+      "Another person's successful crossing does not establish that electricity exposure is safe."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/08/PUBLIC-HEALTH-GUIDELINES-FOR-FLOOD-EVENT.pdf#page=9",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-009",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "community mental health CIDT role MPW/ASHA facilitator case identification not diagnosis",
+    "stem": "A multipurpose worker and ASHA facilitator are trained to use the Community Informant Decision Tool for identifying possible mental health problems. A person is identified and asks whether this means they have received a psychiatric diagnosis. What should the nurse explain?",
+    "options": [
+      "Use it to identify concerns and facilitate assessment, not diagnose",
+      "Treat it as a preliminary diagnosis that permits independent medication initiation",
+      "Use the result to establish eligibility for a disability certificate directly",
+      "Use it to confirm mild mental disorders without another clinical assessment"
+    ],
+    "rationales": [
+      "Under the NHM service framework, the tool helps frontline workers identify people needing screening, referral and follow-up. The CHO provides further screening and medical diagnosis and treatment are arranged through the appropriate clinician.",
+      "Identification by an informant is not equivalent to clinical diagnosis or authority to prescribe.",
+      "Certification needs an appropriate formal assessment according to its own criteria and process.",
+      "Even mild concerns can have different causes. Use the tool as part of the appropriate care pathway rather than a substitute for clinical assessment."
+    ],
+    "source": "https://nhm.gov.in/uhc-day/Session%202/Operational%20Guidelines_Mental%2C%20Neurological%20%26%20Substance%20Use_HWC%20.pdf#page=12",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-012",
+    "difficulty": "Medium",
+    "key": "D",
+    "objective": "primary eye CHO compile and validate ASHA visual impairment lists before register update",
+    "stem": "An ASHA submits a village list of suspected eye disorders. Some names have incomplete assessment details, and a few may already appear in the community register. What should the CHO do before updating the verified visual-impairment register?",
+    "options": [
+      "Enter all names as new suspected cases and reconcile them at the annual review",
+      "Discard the list and request a new household survey in the next cycle",
+      "Ask the ASHA to replace screening findings with definitive specialist diagnoses",
+      "Validate the list and reconcile records before updating the verified register"
+    ],
+    "rationales": [
+      "The list may contain duplicate or incomplete records, so entering every item before validation risks inaccurate reporting.",
+      "The existing community work should be used and any missing information resolved rather than unnecessarily repeating all screening.",
+      "An ASHA facilitates identification and referral within training, not specialist diagnosis.",
+      "The NHM primary eye-care guideline assigns compilation and validation of ASHA-collected data and maintenance of the register to the CHO. Verify entries and follow the appropriate assessment pathway."
+    ],
+    "source": "https://nhm.gov.in/uhc-day/Session%202/Operational_Guidelines%20for%20Eye%20Care_HWC.pdf#page=18",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-015",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "CHO otoscopy for ear discharge only after training in device use",
+    "stem": "A newly posted CHO has not yet received training in otoscopy. A resident with ear discharge attends the community health facility. What is the correct principle when deciding whether to use the otoscope?",
+    "options": [
+      "Begin examination under informal guidance from another untrained worker",
+      "Use the otoscope if the resident has previously undergone an ear examination",
+      "Arrange qualified assessment and use otoscopy after appropriate training",
+      "Defer all ear examination until the resident has a confirmed surgical indication"
+    ],
+    "rationales": [
+      "Informal support from another untrained worker does not establish competence.",
+      "A resident's previous examination does not establish the current worker's competency or the safety of a procedure.",
+      "NHM primary ENT guidance permits ear examination with an otoscope after the CHO has been trained in its use. Until then, arrange assessment by an appropriately trained provider and refer urgent concerns promptly.",
+      "Common ear problems can often be evaluated in primary care. Appropriate assessment does not need to wait for surgery."
+    ],
+    "source": "https://nhm.gov.in/uhc-day/Session%202/Operational_Guidelines_ENT_HWC.pdf#page=11",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-017",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "mental neurological substance use community referral link traditional faith healers to evidence-based government services while avoiding delay/harm",
+    "stem": "A respected local faith healer is the first person some families approach when a relative develops severe psychological distress. The community team wants to improve timely access to mental health services without alienating residents. Which strategy is appropriate?",
+    "options": [
+      "Build a respectful link to qualified mental health assessment",
+      "Require the family to discontinue all traditional support before starting clinical care",
+      "Ask the faith healer to manage the clinical problem and report any worsening",
+      "Offer referral after the planned traditional course has been completed"
+    ],
+    "rationales": [
+      "The NHM mental health primary-care guidance describes referral links with community faith healers to help connect people to government mental health services. Respect traditions while promoting safe, timely professional care and addressing harm if present.",
+      "Excluding cultural support can discourage engagement. Supportive beliefs may coexist with evidence-based care when they do not cause harm or delay.",
+      "Traditional support is not a substitute for qualified clinical assessment and appropriate treatment.",
+      "Severe distress can require urgent assessment. Community engagement should facilitate prompt care, not postpone it."
+    ],
+    "source": "https://nhm.gov.in/uhc-day/Session%202/Operational%20Guidelines_Mental%2C%20Neurological%20%26%20Substance%20Use_HWC%20.pdf#page=18",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-019",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "community HWC outreach scheduling must retain general OPD and chronic care availability",
+    "stem": "A primary-care team plans its monthly home visits and village outreach. Every health worker is scheduled outside the AAM during the same hours, leaving no one available to manage routine clinic visits or chronic-disease follow-up. Which revision best supports service continuity?",
+    "options": [
+      "Reschedule outreach for the following month without reviewing clinic demand",
+      "Continue the schedule and provide a notice about a later return time",
+      "Stagger duties to retain routine AAM service access",
+      "Redirect routine follow-ups to the district facility on all outreach days"
+    ],
+    "rationales": [
+      "Postponing all outreach without assessing clinic demand does not address the scheduling conflict.",
+      "Routine care access still needs staffing; a notice alone may not meet ongoing patient needs.",
+      "India's comprehensive primary health-care operational guideline advises scheduling outreach and home visits so routine OPD and chronic-illness follow-up are still available at the centre.",
+      "Sending routine primary-care needs to distant hospitals would create unnecessary access barriers and burdens on higher-level facilities."
+    ],
+    "source": "https://nhm.gov.in/New_Updates_2018/NHM_Components/Health_System_Stregthening/Comprehensive_primary_health_care/letter/Operational_Guidelines_For_CPHC.pdf#page=30",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-022",
+    "difficulty": "Medium",
+    "key": "B",
+    "objective": "School allergen label check",
+    "stem": "A student with a known peanut allergy arrives at a school event. A teacher offers a new packaged snack that appears similar to the student's usual snack. What is the best action?",
+    "options": [
+      "Offer the snack if a similar package was previously approved by the family",
+      "Check the exact allergen label and agreed safe-food plan",
+      "Ask the parent by phone and offer a small amount while waiting for a response",
+      "Separate visible nuts and offer the remainder from a clean serving container"
+    ],
+    "rationales": [
+      "A similar package or brand can have a different ingredient list or allergen warning.",
+      "Reading the specific label and following the agreed plan helps avoid hidden allergens. Do not offer the food if its safety is uncertain.",
+      "The child should not consume uncertain food while waiting for confirmation; even a small amount may trigger a reaction.",
+      "Removing visible pieces does not remove allergen already present in the food."
+    ],
+    "source": "https://www.cdc.gov/school-health-conditions/media/pdfs/20_316712-a_fa_guide_508tag.pdf#page=44",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-025",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "Tobacco-free school contact signage",
+    "stem": "A school displays a no-tobacco sign, but students cannot identify the person responsible for receiving concerns about tobacco use. Which ToFEI improvement helps make reporting accessible?",
+    "options": [
+      "Display up-to-date designated monitor details on the sign",
+      "Replace the sign with a general message about health effects of tobacco",
+      "Ask students to report concerns only during the term-end review",
+      "Record concerns internally without explaining who students should contact"
+    ],
+    "rationales": [
+      "The ToFEI guidelines include named or designated monitors and relevant contact details so stakeholders know how to seek help.",
+      "A general health message does not tell students who can receive concerns.",
+      "Delayed term-end reporting can leave concerns unresolved and does not establish an accessible monitor contact.",
+      "Keeping records is useful, but students need to know the designated contact point."
+    ],
+    "source": "https://www.ntcp.mohfw.gov.in/assets/document/TEFI-Guidelines.pdf#page=16",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-027",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "Observed tobacco-free compliance",
+    "stem": "A school reports full tobacco-free compliance because signs are displayed. During a visit, a nurse notices multiple discarded tobacco pouches and tobacco-spitting marks on campus. Which conclusion is most appropriate?",
+    "options": [
+      "Record compliance as complete because signage meets the display requirement",
+      "Review the materials only if a current tobacco user can be identified",
+      "Investigate the evidence as a possible implementation gap",
+      "Retain signage scores and omit the physical evidence from the review"
+    ],
+    "rationales": [
+      "Signage is one indicator, not proof of actual behaviour.",
+      "Physical evidence can reveal tobacco use that was not observed directly.",
+      "The ToFEI scorecard includes evidence of tobacco use such as pouches and spitting marks. Review implementation and address gaps.",
+      "The scorecard includes observed physical signs of use, not just signage. The evidence should remain in the compliance review."
+    ],
+    "source": "https://www.ntcp.mohfw.gov.in/assets/document/TEFI-Guidelines.pdf#page=16",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-029",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "Mouldy nuts and mycotoxins",
+    "stem": "During a nutrition education session, a family asks whether visibly mouldy peanuts can be made safe by wiping off the surface growth. Which advice is most appropriate?",
+    "options": [
+      "Discard visibly affected nuts; toxins can extend below the surface",
+      "Wash the nuts well and use them once their external colour is restored",
+      "Separate the visible mould and retain the rest of the same affected nuts",
+      "Roast the affected nuts before adding them to food for the family"
+    ],
+    "rationales": [
+      "Some moulds produce harmful substances that can reach deeper into food. Surface cleaning does not reliably remove this risk.",
+      "An improved appearance is not evidence of safe food.",
+      "Removing visible mould does not reliably eliminate toxins that have penetrated affected nuts.",
+      "Ordinary roasting and changes in smell cannot assure removal of the relevant toxins."
+    ],
+    "source": "https://www.who.int/news-room/fact-sheets/detail/mycotoxins",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-032",
+    "difficulty": "Medium",
+    "key": "D",
+    "objective": "Carbon monoxide exposure prevention",
+    "stem": "A household uses a portable fuel-powered generator during frequent power cuts. The family suggests keeping it beside an open window so that the electrical cable can reach the house. What is the safest advice?",
+    "options": [
+      "Use the open garage while leaving its door fully raised during operation",
+      "Place it outside near an open kitchen window to allow access to the cable",
+      "Use an enclosed ground-floor room with its exhaust fan running",
+      "Operate outdoors well away from building openings"
+    ],
+    "rationales": [
+      "An open garage can still accumulate exhaust gases.",
+      "An open kitchen window may allow the generator exhaust to enter the occupied space.",
+      "An exhaust fan in an enclosed ground-floor room cannot make portable generator operation safe.",
+      "Outdoor operation well away from building openings reduces the chance of toxic exhaust entering occupied spaces. Follow manufacturer and local safety instructions."
+    ],
+    "source": "https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-035",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "Child restraint selection",
+    "stem": "Parents preparing for a car journey ask how to select an appropriate restraint for their small child. Which advice should the nurse provide?",
+    "options": [
+      "Use the adult belt if the child can stay seated upright for the journey",
+      "Select the same restraint used by an older child in the household",
+      "Choose and correctly fit a restraint matching the child's size",
+      "Have an adult wear a belt while holding the child securely in the rear seat"
+    ],
+    "rationales": [
+      "Being able to sit upright does not mean an adult belt fits the child's body safely.",
+      "Children of different sizes can need different restraint arrangements.",
+      "The correct restraint must support and protect a developing child's body, fit its dimensions and be used according to the manufacturer's directions.",
+      "An adult cannot reliably hold a child against collision forces."
+    ],
+    "source": "https://cdn.who.int/media/docs/default-source/documents/health-topics/road-traffic-injuries/seat-belt_manual_eng.pdf?download=true#page=33",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-037",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "Shared carbon monoxide symptoms",
+    "stem": "During a cold-weather visit, a nurse learns that several household members developed headache and dizziness after a fuel-burning appliance was used in a closed room. What is the safest immediate response?",
+    "options": [
+      "Move people safely to fresh air and seek urgent help for possible CO exposure",
+      "Open an internal door and reassess the symptoms within the same room",
+      "Arrange a routine medical review after the household has stopped using the appliance",
+      "Support hydration and rest while monitoring for worsening symptoms indoors"
+    ],
+    "rationales": [
+      "Combustion in an enclosed space can expose several people to the same toxic gas. Immediate safe escape and emergency assessment are needed; do not enter unsafe spaces.",
+      "An internal door does not remove the people from the affected environment and may allow exposure to continue.",
+      "Stopping the appliance is important, but shared symptoms after exposure need prompt emergency assessment rather than a routine appointment.",
+      "Hydration and continued indoor monitoring do not stop toxic gas exposure or treat possible CO poisoning."
+    ],
+    "source": "https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-039",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "Community drowning prevention",
+    "stem": "Children of preschool age in a waterside community are often near ponds while caregivers work. The local health worker is asked to identify an effective community-level strategy. Which should be prioritized?",
+    "options": [
+      "Provide pond warning signs and regular water-safety talks for preschool children",
+      "Ask caregivers to teach individual children to avoid ponds before leaving for work",
+      "Arrange supervised childcare in a place away from water hazards",
+      "Recruit schoolchildren to supervise the preschool group beside the pond during work hours"
+    ],
+    "rationales": [
+      "Warning signs cannot replace supervision of young children.",
+      "Teaching can help, but preschool children need reliable adult supervision and cannot be expected to manage water hazards alone.",
+      "Safe supervised childcare provides a protective environment while caregivers work and reduces exposure to water hazards.",
+      "Young supervisors may not have the ability or resources to manage emergencies reliably."
+    ],
+    "source": "https://www.who.int/india/news-room/feature-stories/detail/community-action-to-prevent-drowning",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-042",
+    "difficulty": "Medium",
+    "key": "B",
+    "objective": "Waste collection maintains segregation",
+    "stem": "Residents separate household waste according to the 2026 solid waste rules. During collection, they notice that wet waste and dry waste are repeatedly tipped into the same section of the municipal vehicle. Which corrective action should the community nurse coordinate with the local body?",
+    "options": [
+      "Ask residents to sort the waste again after the mixed load reaches the facility",
+      "Use covered separated collection compartments through transport",
+      "Change all household collection to dry-waste bags and sort at the destination",
+      "Record separate quantities before mixing both streams into the vehicle"
+    ],
+    "rationales": [
+      "The goal is to preserve separate streams through collection and transport, not require segregation again after remixing.",
+      "The rules require local bodies to transport segregated waste without mixing the streams, using appropriate covered and compartmentalized vehicles.",
+      "Treating every stream as dry waste before collection undermines separation and appropriate processing.",
+      "Separate quantity records do not prevent the actual physical mixing of wastes."
+    ],
+    "source": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc2026129773501.pdf#page=108",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-047",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "School tobacco monitor participation",
+    "stem": "A school head plans to assign tobacco-control duties solely to external inspectors. Which arrangement better reflects the ToFEI approach?",
+    "options": [
+      "Ask outside inspectors to monitor the school and send findings to the head periodically",
+      "Give all monitoring duties to the local vendor subject to annual school oversight",
+      "Designate monitors and involve school stakeholders including students",
+      "Assign school administrators to review complaints without identifying monitor roles"
+    ],
+    "rationales": [
+      "External monitoring can assist, but internal designated school responsibility and student participation support implementation.",
+      "Retailers are not the school's appropriate tobacco monitors.",
+      "The guidance emphasizes designated monitors and participation of key stakeholders, including secondary-school students as appropriate.",
+      "Reviewing complaints without designated accessible monitor roles weakens accountability."
+    ],
+    "source": "https://www.ntcp.mohfw.gov.in/assets/document/TEFI-Guidelines.pdf#page=7",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-049",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "Regional geriatric centre functions",
+    "stem": "A district health team asks what additional role NPHCE regional geriatric centres have beyond providing specialist referrals. Which activity matches their purpose?",
+    "options": [
+      "Provide geriatric workforce training and support research",
+      "Schedule routine PHC geriatric health checks directly at tertiary centres",
+      "Offer practical rehabilitation at home while replacing other community services",
+      "Coordinate local primary care stock records and routine village outreach calendars"
+    ],
+    "rationales": [
+      "The centres support specialist care and strengthen geriatric knowledge and skilled health personnel through training and research.",
+      "Routine community services remain necessary and should not be replaced by distant tertiary visits.",
+      "Community rehabilitation is one part of the programme but is not the additional tertiary centre workforce-training and research function.",
+      "Stock records and village outreach calendars are local operational functions, not the special role of regional centres."
+    ],
+    "source": "https://www.mohfw.gov.in/sites/default/files/NPHCE.pdf#page=3",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-052",
+    "difficulty": "Medium",
+    "key": "D",
+    "objective": "Cold-wave vulnerability",
+    "stem": "A district outreach team has limited resources during a severe cold alert. Which resident should receive particular attention for access to warm shelter and clinical support?",
+    "options": [
+      "A healthy worker who can access a warm home after the shift",
+      "A resident with warm clothing and family support available indoors",
+      "An adult who uses suitable heating and has regular contact with neighbours",
+      "An older person outdoors without adequate shelter or warmth"
+    ],
+    "rationales": [
+      "Safe heating and indoor shelter reduce exposure, though all residents should receive alerts.",
+      "This person already has some important protective measures.",
+      "Adequate heating and support lower immediate exposure-related vulnerability.",
+      "Older age, prolonged outdoor exposure and inadequate protection together increase risk. Outreach should prioritize access to safe warm shelter and needed care."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/07/1-PUBLIC-HEALTH-ADVISORY-COLD-WAVE-FROST.pdf#page=2",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-055",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "Biodegradable waste processing",
+    "stem": "A village has a segregated stream of vegetable peels, leftover food and flowers. Which processing plan is most appropriate for this biodegradable stream under the 2026 solid waste framework?",
+    "options": [
+      "Send segregated food waste with dry recyclables for further manual sorting",
+      "Store the food waste for periodic disposal through general landfill collection",
+      "Use managed composting or biomethanation for wet waste",
+      "Mix biodegradable waste with general waste before roadside collection"
+    ],
+    "rationales": [
+      "Wet organic material should not be mixed into dry recyclables because that reduces recovery and increases contamination.",
+      "Separated biodegradable food and plant waste should be directed to appropriate treatment or recovery, not routine landfill.",
+      "The wet biodegradable stream can be processed through composting or biomethanation in suitable managed facilities.",
+      "Mixing waste streams undermines the segregation system; roadside collection is not the intended treatment method."
+    ],
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219676&lang=1&reg=3",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-059",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "School health corner tobacco education",
+    "stem": "A school wants students to access accurate tobacco-prevention material between scheduled health lectures. Which measure is described in NHM tobacco-control operational guidance?",
+    "options": [
+      "Offer the material only during the scheduled teacher-led lecture period",
+      "Use notices containing brand examples of products sold near the institution",
+      "Maintain a health corner with tobacco-prevention materials",
+      "Keep one set of teaching materials at the office for staff use"
+    ],
+    "rationales": [
+      "A scheduled lecture can reinforce learning, but the health corner provides access between sessions.",
+      "Displaying brand examples as a promotional resource does not provide suitable tobacco prevention education.",
+      "The guideline describes a health corner where students can access tobacco-related and other health education material.",
+      "Material restricted to staff does not give students the stated ongoing access."
+    ],
+    "source": "https://nhm.gov.in/NTCP/Manuals_Guidelines/Operational_Guidelines-NTCP.pdf#page=43",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-062",
+    "difficulty": "Medium",
+    "key": "B",
+    "objective": "Interim kitchen smoke reduction",
+    "stem": "A household still relies on a traditional smoky cooking stove because a cleaner option is temporarily unavailable. Outdoor air is suitable for ventilation. What interim action should the nurse encourage while supporting a transition to clean cooking?",
+    "options": [
+      "Keep kitchen doors closed until cooking is finished and open them later",
+      "Improve cross-ventilation and suitable exhaust to outdoors",
+      "Move the stove into a smaller room with less household traffic",
+      "Use a recirculating fan directed toward the people working at the stove"
+    ],
+    "rationales": [
+      "Keeping openings closed during smoky cooking can concentrate pollutants before ventilation is restored.",
+      "Ventilation and exhaust can reduce indoor smoke accumulation under suitable conditions, although clean fuel or technology remains preferable for source control.",
+      "A smaller closed space can concentrate harmful emissions.",
+      "A recirculating fan directed toward people can move smoke through the occupied area rather than removing it."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/wp-content/uploads/2025/11/Handbook-for-ASHA_Air-Pollution-and-its-impact-on-Health_2024.pdf#page=14",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-065",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "Mould-contaminated porous material",
+    "stem": "After a household water leak, a carpet has extensive visible mould growth and remains contaminated despite attempts at cleaning. The leak has been fixed. Which next advice is appropriate?",
+    "options": [
+      "Assess whether contaminated porous carpet needs safe removal",
+      "Keep the carpet and review it later now that the moisture source is corrected",
+      "Cover the affected portion with clean material and continue using the room",
+      "Treat recurring odour with household fragrance and monitor the surface"
+    ],
+    "rationales": [
+      "Mould can reach deep into absorbent material. Extensive contamination may need professional handling and material replacement.",
+      "Stopping the leak prevents further exposure to moisture but does not necessarily remove existing contamination.",
+      "Covering mouldy material does not resolve the hazard.",
+      "A fragrance changes the smell, not the underlying contamination."
+    ],
+    "source": "https://www.epa.gov/mold/what-are-basic-mold-cleanup-steps",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-067",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "Persistent damp housing respiratory risk",
+    "stem": "Several residents of a damp house report recurrent respiratory irritation and allergy symptoms. The nurse identifies visible mould and persistent moisture. Which explanation best supports further action?",
+    "options": [
+      "The risk is mainly cosmetic unless visible mould is present throughout the whole dwelling",
+      "A strong mould odour is necessary before considering environmental respiratory risk",
+      "Persistent damp and mould are linked to respiratory symptoms and asthma",
+      "Visible mould is sufficient by itself to confirm asthma in symptomatic residents"
+    ],
+    "rationales": [
+      "Damp buildings can affect respiratory health as well as appearance.",
+      "Absence of a strong smell does not establish that a damp building is safe.",
+      "Evidence links persistent dampness and mould to adverse respiratory outcomes. Arrange appropriate environmental correction and clinical assessment when symptoms warrant.",
+      "An environmental risk factor cannot establish an individual clinical diagnosis by itself."
+    ],
+    "source": "https://www.who.int/publications/i/item/9789289041683",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-069",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "Household smoke exposure pattern",
+    "stem": "A household with a smoky cooking stove includes adults who work outside during the day and a caregiver who spends several hours near the stove with a young child. Which exposure assessment is most useful?",
+    "options": [
+      "Assess the longer exposure of caregiver and child near the stove",
+      "Assign the same exposure estimate to all residents since they share the house",
+      "Estimate exposure only among the adults who actively operate the cooking stove",
+      "Record occupational exposures and omit nearby children from the household assessment"
+    ],
+    "rationales": [
+      "People spending longer near the source may inhale more pollutants. Women and children often experience high exposure in homes relying on smoky cooking fuels.",
+      "Exposure varies with proximity, duration, ventilation and other sources.",
+      "People who stay near the stove can be exposed even when they do not operate it.",
+      "Occupational exposures may matter, but the child's household smoke exposure also needs to be included."
+    ],
+    "source": "https://www.who.int/news-room/fact-sheets/detail/household-air-pollution-and-health",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-072",
+    "difficulty": "Medium",
+    "key": "D",
+    "objective": "Brucellosis exposure history",
+    "stem": "A livestock worker reports prolonged unexplained fever and joint pain. The worker recently assisted with animal births. What is the best community nursing action?",
+    "options": [
+      "Arrange routine review for joint strain if the worker's physical duties continue",
+      "Advise nutrition and rest while monitoring whether the fever resolves over the next weeks",
+      "Review whether other farm employees report fever before considering individual referral",
+      "Arrange clinical assessment and convey the recent birth-tissue exposure"
+    ],
+    "rationales": [
+      "Prolonged fever and exposure to animal birth tissues require more than a routine review for joint strain.",
+      "Nutrition and rest do not replace assessment of unexplained persistent fever.",
+      "The worker needs appropriate evaluation even if no one else has become ill.",
+      "Unexplained fever, joint pain and occupational contact with birth tissues warrant assessment for brucellosis and other causes."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/uploads/pdf/COH2.pdf#page=68",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-075",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "KFD monkey mortality surveillance signal",
+    "stem": "A frontline health worker in a Kyasanur forest disease risk area learns that several monkeys have been found dead near a village-used forest patch. What public health response is appropriate?",
+    "options": [
+      "Monitor human symptoms first and notify authorities once KFD is laboratory confirmed",
+      "Review other seasonal infections in nearby households before alerting wildlife authorities",
+      "Alert authorities to initiate targeted human and monkey surveillance",
+      "Record the monkey deaths for periodic review without treating them as a current risk signal"
+    ],
+    "rationales": [
+      "Monkey deaths can precede or accompany human KFD risk and warrant timely attention.",
+      "KFD is a tick-borne infection; water investigation alone does not address the warning signal.",
+      "Unusual monkey deaths in a risk area are a surveillance trigger under national guidance. Coordinated animal and human health action is appropriate.",
+      "A reported monkey mortality event in a KFD risk area is a timely surveillance signal; periodic recording alone can delay appropriate assessment."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/NCDC_MOHFW/uploads/resource/1769335263_ZDPHI_Manual_2025_V2_06.11.2025.pdf#page=98",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-077",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "Suspected anthrax carcass prevention",
+    "stem": "A farm animal dies suddenly in a community where anthrax is suspected. A resident proposes opening and butchering the animal. Which message should the nurse give?",
+    "options": [
+      "Keep people away, avoid opening the carcass and alert authorities",
+      "Have residents photograph the opened carcass to assist veterinary consultation",
+      "Arrange household cooking of the meat as an interim measure before assessment",
+      "Ask the farm team to inspect and move the animal before reporting the death"
+    ],
+    "rationales": [
+      "Suspected infected carcasses can be a serious source of exposure. Leave assessment and appropriate management to authorized professionals.",
+      "Opening a suspected infected animal for documentation exposes people and should not be attempted by residents.",
+      "Meat from an animal that died suddenly of unknown cause should not be used for consumption.",
+      "Unnecessary handling or moving a suspected carcass can expose people; authorities should direct management."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/uploads/pdf/COH2.pdf#page=83",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-079",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "Zoonotic influenza symptom reporting",
+    "stem": "A poultry worker develops fever and cough after recent contact with sick birds during a local avian influenza outbreak. Which advice should the community nurse give?",
+    "options": [
+      "Monitor symptoms at home initially and report if colleagues also become ill",
+      "Attend routine outpatient care without mentioning poultry work unless specifically asked",
+      "Seek prompt assessment and disclose the sick-bird exposure",
+      "Treat the case as ordinary influenza and revisit exposure concerns if treatment fails"
+    ],
+    "rationales": [
+      "The worker's relevant animal exposure and symptoms require prompt assessment even if colleagues are not ill.",
+      "Exposure history is important information for clinical triage and should be given proactively.",
+      "Symptoms after relevant animal exposure require prompt assessment. Exposure information helps guide appropriate infection control, testing and treatment.",
+      "Ordinary seasonal diagnosis should not be assumed without assessment of the relevant animal exposure."
+    ],
+    "source": "https://www.who.int/news-room/questions-and-answers/item/influenza-avian",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-082",
+    "difficulty": "Medium",
+    "key": "B",
+    "objective": "Routine school meal tasting",
+    "stem": "A freshly prepared school meal has passed the kitchen's routine safety checks, with no evidence of spoilage or suspected contamination. The school nurse reviews the PM POSHAN service routine. Which additional step is provided in the guidelines before serving students?",
+    "options": [
+      "Request feedback from the first students to receive food at the scheduled meal service",
+      "Arrange designated adult tasting before normal meal service",
+      "Ask adults to taste remaining portions after the last students have been served",
+      "Use tasting to replace the food safety inspection on days when staff are busy"
+    ],
+    "rationales": [
+      "Students should not be used as the meal's initial check.",
+      "The programme includes tasting by designated adults before serving as one routine quality check. This is not a reliable test for all hazards and suspect food should not be tasted or served.",
+      "A check after distribution cannot support the intended before-serving quality process.",
+      "Routine tasting is supplementary; it does not replace food safety practices."
+    ],
+    "source": "https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines%20on%20PM%20POSHAN%20SCHEME.pdf#page=91",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-085",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "School kitchen chemical segregation",
+    "stem": "A school store has food grains on one shelf and containers of disinfectants and cleaning agents beside them. What corrective action is most appropriate?",
+    "options": [
+      "Move chemicals into separate secure storage away from food",
+      "Use marked storage containers for chemicals adjacent to the food sacks",
+      "Place cleaning agents on a higher shelf above sealed food containers",
+      "Maintain the same area and strengthen labels and stock checking procedures"
+    ],
+    "rationales": [
+      "Cleaning chemicals, disinfectants and fuels should be stored securely away from food and its ingredients to prevent chemical contamination.",
+      "Labels help identification but adjacent storage creates a contamination risk. Keep chemicals separate.",
+      "Leaking chemicals could contaminate food stored below.",
+      "Better labels and stock checks do not replace secure physical separation."
+    ],
+    "source": "https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines%20on%20PM%20POSHAN%20SCHEME.pdf#page=49",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-087",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "Pest control during school food preparation",
+    "stem": "Flies are entering a school kitchen while the meal is being cooked. A helper proposes spraying insecticide near the work area immediately. Which action is safer?",
+    "options": [
+      "Complete meal preparation while applying a small amount of insecticide at the nearby windows",
+      "Move uncovered food to one side, spray the work area, then return it for serving",
+      "Avoid spraying during cooking; use suitable barriers and safely scheduled pest control",
+      "Finish cooking before reviewing any measures to prevent flies entering the kitchen"
+    ],
+    "rationales": [
+      "Spraying near active food preparation can contaminate food and surfaces.",
+      "Moving uncovered food temporarily does not assure prevention of chemical exposure; avoid spraying while cooking and schedule safe pest control.",
+      "The guidelines advise against spraying during cooking and support physical exclusion and appropriate fly control. Correct the pest access problem safely.",
+      "The entrance of flies is a present food-hygiene concern; address it using appropriate physical barriers and safe controls."
+    ],
+    "source": "https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines%20on%20PM%20POSHAN%20SCHEME.pdf#page=56",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-089",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "School nutrition garden accessibility",
+    "stem": "An urban school wants a nutrition garden but has almost no open land. Which practical approach is consistent with PM POSHAN guidance?",
+    "options": [
+      "Use suitable containers in safe available school areas",
+      "Arrange an off-site garden and allow students to observe it on occasional excursions only",
+      "Limit the programme to pictures of food-growing methods until land becomes available",
+      "Use all available roof space before assessing access and student safety"
+    ],
+    "rationales": [
+      "Container gardening allows practical learning in schools with limited land, provided the chosen site and containers are safe.",
+      "An off-site visit can supplement learning, but the guideline provides a practical option within schools lacking open land.",
+      "Photographs can support education but do not provide the same opportunity for practical participation.",
+      "Any site should be chosen and managed with child safety in mind."
+    ],
+    "source": "https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines%20on%20PM%20POSHAN%20SCHEME.pdf#page=75",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-092",
+    "difficulty": "Medium",
+    "key": "D",
+    "objective": "School menstrual product access",
+    "stem": "An Indian school cannot immediately install a sanitary napkin vending machine inside the toilet premises. Which arrangement can provide interim access under the April 2026 NHM communication on menstrual hygiene?",
+    "options": [
+      "Delay school distribution until the approved vending installation is completed",
+      "Refer students to the nearest outside distribution point during school hours",
+      "Schedule collection from a school authority only after the final lesson",
+      "Provide ready access through a designated in-school place or person"
+    ],
+    "rationales": [
+      "The communication requires ready access and gives an alternative when vending installation is not presently feasible.",
+      "The communication allows readily accessible in-school supply; sending students outside during classes adds a barrier.",
+      "Delaying access defeats the purpose of timely menstrual hygiene support.",
+      "A designated accessible place or person is permitted when installation is not immediately feasible."
+    ],
+    "source": "https://nhm.gov.in/New-Update-2025-26/Adolescent-Health/Menstrual-Hygiene-Scheme/Updated-MHS-DO-letter-fron-JS-in-line-with-SC-direction.pdf",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-095",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "Reusable products and practical resources",
+    "stem": "A community programme plans to offer reusable menstrual pads in a settlement where water supply is intermittent and women have limited privacy to wash and dry items. Which assessment should guide the support plan?",
+    "options": [
+      "Choose the reusable product first and assess the settlement's water situation after distribution",
+      "Provide uniform products because managing individual preferences is administratively difficult",
+      "Assess clean water, soap, private drying and users' preferences",
+      "Base selection on the purchase cost and number of reusable products available"
+    ],
+    "rationales": [
+      "Water and drying access should be reviewed before selection and distribution.",
+      "Product choice and practical conditions vary among users.",
+      "Access to washing and private drying facilities is important for successful use, alongside the individual's preference and information about alternatives.",
+      "Purchase cost alone does not establish feasibility, safe use or user preference."
+    ],
+    "source": "https://www.unicef.org/supply/menstrual-hygiene-products",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-097",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "ASHA menstrual counselling platform",
+    "stem": "An ASHA working under the Menstrual Hygiene Scheme wants to create a recurring forum where adolescent girls can discuss menstruation and other sexual and reproductive health concerns. Which arrangement aligns with the programme description?",
+    "options": [
+      "Convene monthly adolescent meetings at suitable community platforms",
+      "Offer a single large session for parents and family members every school year",
+      "Hold general health lectures for all residents instead of a regular adolescent forum",
+      "Use emergency health services as the usual location for discussing menstrual health"
+    ],
+    "rationales": [
+      "The NHM description provides for monthly adolescent meetings on menstrual hygiene and related concerns using accessible community platforms.",
+      "The programme provides direct regular adolescent peer access rather than relying only on annual meetings for adults.",
+      "General lectures may be useful but do not replace the monthly forum designed for adolescent girls.",
+      "Emergency services are not the intended routine community education setting."
+    ],
+    "source": "https://nhm.gov.in/nrhm-components/rmnch-a/adolescent-health-rksk/index1.php?lang=1&level=3&lid=391&sublinkid=1021",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-099",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "Discreet school menstrual support",
+    "stem": "A student unexpectedly begins menstruating during school and has no product available. She is embarrassed to ask for help in front of classmates. Which response by the school nurse is most appropriate?",
+    "options": [
+      "Ask classmates to arrange help after explaining the student's situation to the group",
+      "Advise departure from school until the student's family can provide a product",
+      "Arrange discreet product access and reassurance within school",
+      "Offer a routine afternoon appointment rather than addressing the immediate need"
+    ],
+    "rationales": [
+      "Public announcement may violate privacy and increase distress.",
+      "Leaving school unnecessarily may interfere with education when practical assistance is available.",
+      "Discreet, readily accessible support helps manage menstruation with dignity and enables participation in school.",
+      "The student's immediate practical need should be addressed discreetly; delaying to a later appointment prolongs distress."
+    ],
+    "source": "https://nhm.gov.in/New-Update-2025-26/Adolescent-Health/Menstrual-Hygiene-Scheme/Updated-MHS-DO-letter-fron-JS-in-line-with-SC-direction.pdf",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-102",
+    "difficulty": "Medium",
+    "key": "B",
+    "objective": "Mercury-free thermometer choice",
+    "stem": "A village health worker is replacing old household thermometers that contain mercury. Which choice addresses the risk of future mercury release when a device breaks?",
+    "options": [
+      "Buy a replacement mercury thermometer and reinforce careful storage practices",
+      "Use a suitable mercury-free measurement device",
+      "Retain mercury thermometers in regularly used areas and strengthen warning labels",
+      "Wait for the old device to break before reviewing replacement options"
+    ],
+    "rationales": [
+      "This preserves the same hazardous material in the home.",
+      "A suitable mercury-free thermometer removes the source of a possible mercury spill for that device. Use and disposal should follow appropriate instructions.",
+      "Warning labels do not remove mercury from the device or eliminate the risk of a spill.",
+      "Replacement before breakage can prevent the exposure rather than waiting until it occurs."
+    ],
+    "source": "https://www.epa.gov/mercury/mercury-thermometers",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-105",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "Poison information for emergency care",
+    "stem": "A family is arranging urgent help after a suspected accidental ingestion of a chemical. They know the product but are unsure what information is useful. Which advice should the nurse give?",
+    "options": [
+      "Share the product label or identity without delaying urgent care",
+      "Determine the exact chemical composition before requesting emergency assessment",
+      "Describe the product as a type of cleaning liquid without its identifying details",
+      "Report the colour and shape of the container while discarding the original label"
+    ],
+    "rationales": [
+      "The product identity helps qualified professionals assess risk and determine appropriate care. Immediate emergency assistance must not be delayed to gather information.",
+      "Waiting can postpone urgent assessment and treatment.",
+      "A product category alone may be insufficient for a case-specific assessment; share exact available identifying information.",
+      "Colour is not a reliable identifier, so retain available product details for professionals."
+    ],
+    "source": "https://cdn.who.int/media/docs/default-source/chemical-safety/intox/soundmanagementpesticides_resourcetool.pdf#page=157",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-107",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "Chemical safety during household tasks",
+    "stem": "A caregiver usually locks cleaning products away but sometimes leaves an open container on a low surface while answering the door during cleaning. A toddler is in the house. What advice addresses this remaining risk?",
+    "options": [
+      "Move the open product just beyond the toddler's immediate reach before leaving briefly",
+      "Give the toddler clear verbal instructions and return the product to storage later",
+      "Secure the product whenever leaving it, even briefly",
+      "Keep the product visible from another room to continue monitoring it during the interruption"
+    ],
+    "rationales": [
+      "A low or only slightly higher surface can remain accessible; secure the material every time it is left.",
+      "A verbal warning is not a reliable protection for a toddler.",
+      "Secure handling during active use is important because hazardous materials may be outside their usual locked storage.",
+      "Visibility does not make an accessible chemical safe for a toddler."
+    ],
+    "source": "https://iris.who.int/bitstream/handle/10665/104772/9789241506823_Module-9_eng.pdf?isAllowed=y&sequence=11#page=67",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-109",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "Childcare toothbrush storage",
+    "stem": "After supervised toothbrushing, staff place all the wet brushes together in one container so the heads touch. What storage improvement is appropriate?",
+    "options": [
+      "Air-dry separate brushes with heads kept apart",
+      "Place the brushes together in a sealed holder after rinsing them",
+      "Stand all cleaned brushes together in a shared water-filled container",
+      "Store labeled brushes in one crowded holder where the heads can touch"
+    ],
+    "rationales": [
+      "Separation reduces contact between individual brushes and air-drying helps keep them from remaining unnecessarily wet.",
+      "A sealed wet environment can retain moisture and does not prevent brush contact.",
+      "Standing water can share contamination between brushes.",
+      "Labels identify owners but touching wet brush heads can still transfer contamination."
+    ],
+    "source": "https://stacks.cdc.gov/view/cdc/23148/cdc_23148_DS1.pdf#page=59",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-112",
+    "difficulty": "Medium",
+    "key": "D",
+    "objective": "School outdoor activity and sun protection",
+    "stem": "A school plans an outdoor event during a period when the location's UV index is high around solar noon. Which change reduces students' excessive sun exposure?",
+    "options": [
+      "Keep the midday schedule and increase access to drinking water during the event",
+      "Use direct-sun spaces and advise students to bring protective clothing independently",
+      "Apply sunscreen before a prolonged midday event without changing the plan",
+      "Schedule away from peak UV; provide shade and protective clothing"
+    ],
+    "rationales": [
+      "Water helps prevent heat problems but does not directly protect against ultraviolet radiation.",
+      "Clothing is useful, but avoid or reduce exposure during peak UV rather than relying on students to bring their own protection.",
+      "A single sunscreen application is not an adequate substitute for timing and other protective measures.",
+      "Scheduling and shade reduce exposure, and clothing provides additional protection."
+    ],
+    "source": "https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-117",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "Headphone fit and ambient noise",
+    "stem": "A commuter repeatedly turns music louder because surrounding noise makes it difficult to hear. Which advice can help reduce the need for raising playback volume?",
+    "options": [
+      "Use suitable fitted noise-cancelling headphones and maintain low volume",
+      "Use loosely fitting earphones and raise playback until train noise cannot be heard",
+      "Select headphones by sound quality and keep the previous high volume setting",
+      "Increase volume in noisy settings and reduce it only in quiet rooms"
+    ],
+    "rationales": [
+      "Good fit and noise reduction may allow sound to be heard at lower playback levels. Stay aware of traffic and other safety hazards when needed.",
+      "Poor fit and raising playback volume to overcome ambient noise can increase exposure.",
+      "Sound quality does not assure a safe volume; fit and safe listening settings are relevant.",
+      "Noise-related increases in volume can expose the listener to high sound levels."
+    ],
+    "source": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  },
+  {
+    "id": "CHN-M05-20261228-119",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "Recognizing potentially excessive noise",
+    "stem": "During an adolescent health session, students ask how to recognize that a recreational setting may be excessively loud when they have no sound meter. Which observation is useful?",
+    "options": [
+      "Normal conversation can be heard without raising one's voice",
+      "The listener reports pleasant music at the recreational venue",
+      "Nearby people need to raise their voices to communicate",
+      "Recently serviced equipment produces clear sound with little distortion"
+    ],
+    "rationales": [
+      "Easy conversation does not suggest the same level of concern as needing to shout.",
+      "Pleasant sound can still be loud enough to harm hearing.",
+      "Difficulty communicating at short distance is a practical warning that sound may be excessively loud. Reduce exposure and use appropriate protection.",
+      "Clear sound from recently serviced equipment does not establish a safe loudness."
+    ],
+    "source": "https://cdn.who.int/media/docs/default-source/documents/health-topics/deafness-and-hearing-loss/mls-brochure-english-2021.pdf#page=6",
+    "status": "Provisional medium calibration; same learning objective and correct key; final readback gates pending"
+  }
+]
