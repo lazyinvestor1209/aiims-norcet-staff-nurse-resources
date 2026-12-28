@@ -1,0 +1,212 @@
+[
+  {
+    "id": "CHN-M05-20261228-001",
+    "difficulty": "Easy",
+    "key": "A",
+    "objective": "food soaked in floodwater discard not cook/reuse",
+    "stem": "After a flood, a family finds open sacks of grain that have been soaked in floodwater. The family asks if they can dry and cook the grain. What advice should the community nurse give?",
+    "options": [
+      "Discard the soaked grain",
+      "Dry the grain in direct sunlight before cooking",
+      "Wash the grain until the water appears clear",
+      "Mix the grain with uncontaminated rice before cooking"
+    ],
+    "rationales": [
+      "Floodwater may carry sewage, microorganisms and chemical pollutants. NCDC advises against using food that has been soaked by floodwater. Discard the affected grain and arrange access to safe food.",
+      "Drying does not reliably remove contamination introduced by floodwater.",
+      "Clear rinse water is not evidence that microbial or chemical contamination has been removed.",
+      "Mixing contaminated and safe grain spreads the risk and does not make it safe."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/08/PUBLIC-HEALTH-GUIDELINES-FOR-FLOOD-EVENT.pdf#page=29",
+    "status": "original candidate; active/held/peer review pending"
+  },
+  {
+    "id": "CHN-M05-20261228-002",
+    "difficulty": "Medium",
+    "key": "B",
+    "objective": "CASPER selected cluster not substitute convenience cluster preserves representativeness",
+    "stem": "After flooding, two trained teams are conducting a household rapid needs survey. One preselected village cluster is inconvenient to visit, but it remains safely accessible. A team proposes substituting a nearer village of its own choice. Which approach preserves the survey design?",
+    "options": [
+      "Replace the selected cluster with any similar-sized village",
+      "Visit the original randomly selected cluster rather than a convenient substitute",
+      "Choose a cluster whose residents appear most likely to answer questions",
+      "Exclude the cluster from the population frame without documenting the decision"
+    ],
+    "rationales": [
+      "A similar village is not necessarily equivalent to the randomly selected cluster and changing it without a valid protocol can distort the findings.",
+      "The NCDC CASPER method uses selected clusters and randomly sampled households. Substituting a convenient cluster changes the sample design and may reduce representativeness. Report genuine safety or access concerns to study leadership.",
+      "Selecting participants expected to cooperate introduces selection bias.",
+      "Unrecorded exclusions prevent assessment of whether the survey results can be generalized."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/08/PUBLIC-HEALTH-GUIDELINES-FOR-FLOOD-EVENT.pdf#page=8",
+    "status": "original candidate; active/held/peer review pending"
+  },
+  {
+    "id": "CHN-M05-20261228-003",
+    "difficulty": "Difficult",
+    "key": "C",
+    "objective": "CASPER unweighted household summary not representative population use sampling weights",
+    "stem": "A post-flood CASPER team interviews households in sampled clusters. Because of differing cluster sizes and completed interviews, the epidemiologist explains that households have different sampling weights. A trainee proposes reporting the simple unweighted proportion as the population estimate. What correction is appropriate?",
+    "options": [
+      "Treat every completed interview as representing the same number of households",
+      "Calculate the percentage from the largest cluster and apply it to every village",
+      "Apply the specified survey weights when estimating the population proportion",
+      "Report the total number of interviews as the number of affected households"
+    ],
+    "rationales": [
+      "When the sampling design provides different weights, equal contributions may not represent the underlying household population correctly.",
+      "A single cluster may differ from the rest of the affected area. Its result cannot be applied to all other clusters by assumption.",
+      "The NCDC rapid needs assessment guidance describes weighted estimates and confidence intervals for population projections. Weights reflect how many households each interview represents under the sampling design.",
+      "The number of people interviewed describes the sample, not the total number of households affected."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/08/PUBLIC-HEALTH-GUIDELINES-FOR-FLOOD-EVENT.pdf#page=8",
+    "status": "original candidate; active/held/peer review pending"
+  },
+  {
+    "id": "CHN-M05-20261228-004",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "drinking water after boiling cool naturally no addition ice and protect from recontamination",
+    "stem": "A family in a flood relief shelter has safely boiled drinking water. They want to cool it quickly and offer to add ice made from an unverified local water source. Which advice is safest?",
+    "options": [
+      "Add the ice, as the water has already been boiled",
+      "Pour the water into a shared unwashed bucket to cool",
+      "Add a little untreated water to lower its temperature",
+      "Let the boiled water cool naturally and avoid the unverified ice"
+    ],
+    "rationales": [
+      "Ice can introduce microorganisms after water has been treated if its source or handling is unsafe.",
+      "An unwashed shared container can contaminate previously treated water.",
+      "Adding untreated water introduces the same risk as unsafe ice.",
+      "NCDC advises allowing boiled water to cool without adding ice and protecting it from new contamination during storage. Use a clean, covered container to preserve safety."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/08/PUBLIC-HEALTH-GUIDELINES-FOR-FLOOD-EVENT.pdf#page=17",
+    "status": "original candidate; active/held/peer review pending"
+  },
+  {
+    "id": "CHN-M05-20261228-005",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "CASPER unsafe downed power lines pause and contact assessment leadership rather than force access",
+    "stem": "A community survey team reaches a flood-affected locality where fallen electricity wires block the planned route to a household. The safety of the wires cannot be established. What is the most appropriate next action?",
+    "options": [
+      "Stop at a safe distance and contact the assessment leadership for guidance",
+      "Walk around the wire through nearby standing water to finish the interview",
+      "Ask a household member to move the wire before entering",
+      "Cross quickly so the selected interview is not missed"
+    ],
+    "rationales": [
+      "NCDC emphasizes field-team safety. Stop, avoid the electrical hazard and contact the leadership to arrange a safe route or document the problem. Completing a survey does not justify exposing anyone to a serious hazard.",
+      "Water may conduct electricity and the route cannot be assumed safe.",
+      "A resident should not be asked to handle potentially live equipment. The hazard belongs with authorized services.",
+      "A rapid crossing does not reduce the possibility of electric shock. Safety takes priority over reaching a sampled household."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/08/PUBLIC-HEALTH-GUIDELINES-FOR-FLOOD-EVENT.pdf#page=9",
+    "status": "original candidate; active/held/peer review pending"
+  },
+  {
+    "id": "CHN-M05-20261228-006",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "temporary early warning disease surveillance when routine reporting disrupted after flood",
+    "stem": "Following severe flooding, the regular disease-reporting network is disrupted. Several relief shelters report new clusters of diarrhea and fever. Which community health response supports early detection while routine surveillance is restored?",
+    "options": [
+      "Wait for the normal monthly reports to resume",
+      "Set up an interim early warning and response surveillance system",
+      "Collect outcome data only after the relief shelters close",
+      "Continue reporting only cases already confirmed by specialized laboratories"
+    ],
+    "rationales": [
+      "Delay could allow an outbreak to spread during the emergency before it is detected.",
+      "NCDC recommends an early warning, alert and response network when routine surveillance is disrupted during humanitarian emergencies. The temporary system helps identify and respond to priority health events as regular reporting recovers.",
+      "Data are needed during the response to guide preventive action and allocate services, not only retrospectively.",
+      "Early alerts can rely on agreed suspected or syndromic case definitions. Laboratory confirmation remains important but should not block reporting of urgent clusters."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/08/PUBLIC-HEALTH-GUIDELINES-FOR-FLOOD-EVENT.pdf#page=10",
+    "status": "original candidate; active/held/peer review pending"
+  },
+  {
+    "id": "CHN-M05-20261228-007",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "water-borne outbreak state RRT includes PHED officer investigate water and remedial measures",
+    "stem": "A suspected water-borne outbreak is investigated by the State Rapid Response Team under the Integrated Disease Surveillance Programme. The team needs technical assessment of the implicated public drinking-water supply and corrective action. Under India's January 2025 joint SOP, which representation is required?",
+    "options": [
+      "School education officer without water-system responsibilities",
+      "District pharmacy procurement representative",
+      "Public Health Engineering Department representative",
+      "Civil registration data clerk alone"
+    ],
+    "rationales": [
+      "Education workers can support public messages, but they do not have the technical water-supply role specified here.",
+      "Medicine procurement staff support treatment supply but are not responsible for testing and correcting drinking-water systems.",
+      "The joint water-quality and health SOP provides for PHED representation on the State RRT for water-borne outbreaks. Their technical role includes investigating water sources and coordinating necessary remedial measures.",
+      "Civil registration supports vital statistics but does not replace environmental health and engineering expertise."
+    ],
+    "source": "https://jaljeevanmission.gov.in/sites/default/files/2025-04/SOP-for-Joint-Action-on-Water-Quality-Monitoring-Health-Outcomes.pdf#page=7",
+    "status": "original candidate; active/held/peer review pending"
+  },
+  {
+    "id": "CHN-M05-20261228-008",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "joint water health block level correlate water testing with disease indicators for prevention",
+    "stem": "A block receives reports of unsafe water in several villages and increasing diarrheal illness at local clinics. What should the water and health teams do together before planning preventive measures?",
+    "options": [
+      "Review water test results alone without clinic reports",
+      "Count only hospital admissions and omit water-quality information",
+      "Wait for an annual report before comparing the two sources",
+      "Compare water-quality findings with local disease surveillance reports"
+    ],
+    "rationales": [
+      "Water test results matter, but alone they may not show which populations are experiencing illness.",
+      "Hospital reports may miss people treated in primary care or the community and do not establish the environmental exposure.",
+      "Waiting for annual review delays prevention and response when health risks may be present.",
+      "India's joint water-quality and health SOP supports linking water testing with health indicators. Comparing the findings helps teams identify affected areas, investigate possible transmission and plan preventive action."
+    ],
+    "source": "https://jaljeevanmission.gov.in/sites/default/files/2025-04/SOP-for-Joint-Action-on-Water-Quality-Monitoring-Health-Outcomes.pdf#page=9",
+    "status": "original candidate; active/held/peer review pending"
+  },
+  {
+    "id": "CHN-M05-20261228-009",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "community mental health CIDT role MPW/ASHA facilitator case identification not diagnosis",
+    "stem": "A multipurpose worker and ASHA facilitator are trained to use the Community Informant Decision Tool for identifying possible mental health problems. A person is identified and asks whether this means they have received a psychiatric diagnosis. What should the nurse explain?",
+    "options": [
+      "The tool supports early identification and linkage for further assessment, not a definitive diagnosis",
+      "The tool confirms a diagnosis and permits independent prescribing by the informant",
+      "The result is sufficient for disability certification",
+      "The tool replaces professional assessment if the person's symptoms are mild"
+    ],
+    "rationales": [
+      "Under the NHM service framework, the tool helps frontline workers identify people needing screening, referral and follow-up. The CHO provides further screening and medical diagnosis and treatment are arranged through the appropriate clinician.",
+      "Identification by an informant is not equivalent to clinical diagnosis or authority to prescribe.",
+      "Certification needs an appropriate formal assessment according to its own criteria and process.",
+      "Even mild concerns can have different causes. Use the tool as part of the appropriate care pathway rather than a substitute for clinical assessment."
+    ],
+    "source": "https://nhm.gov.in/uhc-day/Session%202/Operational%20Guidelines_Mental%2C%20Neurological%20%26%20Substance%20Use_HWC%20.pdf#page=12",
+    "status": "original candidate; active/held/peer review pending"
+  },
+  {
+    "id": "CHN-M05-20261228-010",
+    "difficulty": "Difficult",
+    "key": "B",
+    "objective": "air pollution sentinel surveillance respiratory emergency visits proportion total ED attendance day-specific AQI, avoid raw count conclusion",
+    "stem": "A sentinel hospital reports 80 respiratory emergency visits out of 400 total emergency visits on Day 1 and 100 respiratory emergency visits out of 800 total emergency visits on Day 2. The district officer is comparing these data with air quality. Which interpretation is most appropriate?",
+    "options": [
+      "The proportion increased because respiratory visits rose from 80 to 100",
+      "The proportion fell from 20% to 12.5%; compare with the corresponding daily AQI",
+      "The proportion stayed unchanged because both days are from the same hospital",
+      "The proportion fell from 20% to 10%; the figures prove air pollution caused the change"
+    ],
+    "rationales": [
+      "The absolute number rose, but total emergency attendance doubled. A raw count alone does not show the proportion of respiratory visits.",
+      "Day 1: 80 ÷ 400 = 20%. Day 2: 100 ÷ 800 = 12.5%. NCDC's air-pollution surveillance approach compares respiratory emergencies with total daily emergency attendance and relates the data to corresponding AQI values. This association alone cannot establish causation.",
+      "Reporting from one hospital does not make the denominators or proportions identical.",
+      "Day 2 is 12.5%, not 10%. Two daily observations cannot establish that air pollution caused the change."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/uploads/pdf/air7.pdf#page=35",
+    "status": "original candidate; active/held/peer review pending"
+  }
+]
