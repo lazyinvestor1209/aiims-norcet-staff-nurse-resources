@@ -117,8 +117,14 @@ reuse because of a shortage.
   verified Instagram professional asset and required publishing permissions.
   Store tokens only in repository Actions secret `IG_ACCESS_TOKEN`. Never
   reveal, log, paste into chat, or commit them.
-- Existing `IG_USER_ID` (optional) and `IG_API_VERSION` (optional) variables
-  configure official Graph API identity and version. Pause regular publishing
+- Required repository Actions variable `IG_USER_ID` must contain the numeric
+  Instagram Graph account ID for `@sarkaripe.nursing` (not a Page ID). `IG_API_VERSION`
+  remains optional. Direct `GET /{ig-user-id}?fields=id,username` and quota checks
+  are mandatory before Gemini/render, again before reservation, and again before
+  publish intent. Missing/invalid IDs or wrong accounts fail closed without
+  account discovery; do not use `me/assigned_instagram_accounts` in Nursing automation.
+  A later token/asset permission revocation can still stop publication; reauthorize
+  and use the read-only verification before any eligible recovery. Pause regular publishing
   with repository variable `IG_PUBLISH_ENABLED=false`; the verified-test gate
   and identity/quota guard remain mandatory. Preserve the existing verified
   test record, including its permalink.
@@ -183,3 +189,7 @@ The original scheduled 07 and 20 MCQ Reels use **only explicitly classified Easy
 
 ### Public workflow log hygiene
 Never print secrets or raw request/response bodies, headers, environment dumps or exception messages from provider HTTP clients. Use GitHub Actions Secrets for API keys/access tokens; `IG_GEMINI_ENABLED` is a nonsecret boolean variable. Credential header values must be printable non-whitespace ASCII; malformed credentials and transport/response errors use static safe diagnostics, with no exception chain. Log only verified public post URLs (strip query/fragment from a validated carousel URL), public brand handle, nonsecret status/counts/model names and numeric provider error codes. Public repo identifiers may appear in standard GitHub runner logs; never store passwords or sensitive values in Actions variables. Regression tests use synthetic credential markers and assert their absence from formatted errors.
+
+## Expanded reviewed reserve
+
+The additive reserve adds seven morning lessons with 18 previously reviewed canonical fact alternatives plus two independently reviewed Easy anchors, seven distinct original visual lessons, and seven distinct 22:00 concept lessons. All 14 morning slots require unique explicitly Easy paired facts; 14 evening-animation, 10 visual and 10 revision packs remain finite. Ordinary 20:00 selection protects all unused future morning-pair alternatives; same-day 07:00 consumes only the exact reserved Easy pair after verified 06:00. Replenish before fewer than three unused reviewed packs remain; no generic fallback, relabeling or recycling.

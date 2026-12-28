@@ -18,6 +18,7 @@ SOURCES = {
     "bodyfunctions": SEER + "body/functions.html",
     "cells": SEER + "cells_tissues_membranes/review.html",
     "skeletal": SEER + "skeletal/review.html",
+    "articulations": SEER + "skeletal/articulations.html",
     "muscular": SEER + "muscular/review.html",
     "nervous": SEER + "nervous/review.html",
     "cns": SEER + "nervous/organization/cns.html",

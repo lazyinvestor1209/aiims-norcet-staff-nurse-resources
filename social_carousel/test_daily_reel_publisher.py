@@ -104,6 +104,7 @@ class FactGuardTests(unittest.TestCase):
         cid=next(iter(PAIRS));qid=PAIRS[cid][0]
         q=next(x for x in bank if x.id==qid)
         state=fresh_state();key=DAY.isoformat()+"-06"
+        self.assertNotIn(q,p.eligible_facts(p.ROOT,state,bank))
         with self.assertRaises(RuntimeError):p.paired_parent(state,DAY,bank)
         state["slots"][key]={"status":"published","permalink_verified":True,"permalink":"https://www.instagram.com/p/morning/",
                            "content_mode":"concept","concept_id":cid,"paired_question_id":q.id,
@@ -203,6 +204,43 @@ class DailyPublisherTests(unittest.TestCase):
         patcher=patch("daily_reel_preview.select_daily_question",return_value=self.q);self.select=patcher.start();self.addCleanup(patcher.stop)
         patcher=patch("daily_reel_preview.render_daily_reel");self.render=patcher.start();self.addCleanup(patcher.stop)
         patcher=patch.dict(os.environ,{"IG_PUBLISH_ENABLED":"true","IG_REEL_PUBLISH_ENABLED":"true"});patcher.start();self.addCleanup(patcher.stop)
+    def test_account_configuration_and_identity_fail_before_render(self):
+        from publisher import connected_meta
+        p.connected_meta.side_effect=connected_meta
+        with patch.dict(os.environ,{"IG_USER_ID":"","IG_ACCESS_TOKEN":"synthetic-token"}),patch("publisher.request.build_opener") as network:
+            with self.assertRaisesRegex(RuntimeError,"IG_USER_ID"):
+                p.publish_daily(p.ROOT)
+            network.assert_not_called();p.check_checkout.assert_not_called();p.State.assert_not_called()
+        p.connected_meta.side_effect=None
+        self.meta.verify.side_effect=RuntimeError("Token is not for expected account")
+        with self.assertRaisesRegex(RuntimeError,"Token is not for"):
+            p.publish_daily(p.ROOT)
+        p.load_bank.assert_not_called();self.render.assert_not_called()
+        self.meta.publish.assert_not_called();p.TemporaryDailyReelMedia.assert_not_called()
+        self.assertEqual(self.state.saved,[])
+    def test_preflight_and_quota_rechecks_before_reservation_and_intent(self):
+        def rendering(*args,**kwargs):
+            self.assertEqual(self.meta.verify.call_count,1)
+            self.assertEqual(self.meta.verify_quota.call_count,1)
+            self.assertEqual(self.state.saved,[])
+        self.render.side_effect=rendering
+        p.publish_daily(p.ROOT)
+        self.assertEqual(self.meta.verify.call_count,3)
+        self.assertEqual(self.meta.verify_quota.call_count,3)
+        self.meta.publish.assert_called_once()
+    def test_account_change_before_reservation_does_not_host_or_publish(self):
+        self.meta.verify.side_effect=["9","8"]
+        with self.assertRaisesRegex(RuntimeError,"account changed"):
+            p.publish_daily(p.ROOT)
+        self.render.assert_called_once();p.TemporaryDailyReelMedia.assert_not_called()
+        self.meta.publish.assert_not_called();self.assertEqual(self.state.saved,[])
+    def test_lost_quota_before_intent_preserves_failure_no_publish(self):
+        self.meta.verify_quota.side_effect=[None,None,RuntimeError("quota unavailable")]
+        with self.assertRaisesRegex(RuntimeError,"quota unavailable"):
+            p.publish_daily(p.ROOT)
+        self.assertEqual(self.state.data["slots"][TRIGGER.slot]["status"],"failed_before_publish")
+        self.meta.publish.assert_not_called()
+        self.host.remove_confirmed.assert_not_called()
     def test_shared_durable_intent_one_publish_no_change_to_old_slots(self):
         def post(user,container):
             durable=self.state.saved[-1]
