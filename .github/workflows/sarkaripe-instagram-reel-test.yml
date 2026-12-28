@@ -1,0 +1,77 @@
+name: SarkariPe Nursing one-time Reel test
+
+# No cron, push, or workflow_dispatch publication route. This is separate
+# from the existing five scheduled carousel slots and recovery issue.
+on:
+  issue_comment:
+    types: [created]
+  pull_request:
+    paths:
+      - 'social_carousel/reel*.py'
+      - 'social_carousel/test_reel*.py'
+      - '.github/workflows/sarkaripe-instagram-reel-test.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install free local rendering tools
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape ffmpeg
+      - name: Test owner gate, publication guards and preview renderer without credentials
+        run: |
+          /usr/bin/python3 -m unittest discover -s social_carousel -p 'test_reel*.py' -v
+          /usr/bin/python3 social_carousel/reel_preview.py --output reel-preview
+          /usr/bin/python3 social_carousel/reel_test_publisher.py --verify-preview reel-preview
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sarkaripe-one-time-reel-preview
+          path: reel-preview/
+          retention-days: 2
+
+  owner-gate:
+    if: github.event_name == 'issue_comment' && github.ref == 'refs/heads/main' && github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && github.event.issue.number == 812 && github.event.issue.locked && !github.event.issue.pull_request && github.event.sender.id == 360935507 && github.event.comment.user.id == 360935507 && github.event.comment.author_association == 'OWNER'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      contents: read
+    outputs:
+      authorized: ${{ steps.event.outputs.authorized }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify fixed dated command without credentials
+        id: event
+        run: /usr/bin/python3 social_carousel/reel_test_event.py
+
+  publish:
+    needs: owner-gate
+    if: github.event_name == 'issue_comment' && github.ref == 'refs/heads/main' && needs.owner-gate.result == 'success' && needs.owner-gate.outputs.authorized == 'true' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')
+    concurrency:
+      group: sarkaripe-instagram-publisher
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Install free local rendering tools
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape ffmpeg
+      - name: Publish at most one verified one-time Reel
+        env:
+          IG_PUBLISH_ENABLED: ${{ vars.IG_PUBLISH_ENABLED }}
+          IG_API_VERSION: ${{ vars.IG_API_VERSION }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: /usr/bin/python3 social_carousel/reel_test_publisher.py
