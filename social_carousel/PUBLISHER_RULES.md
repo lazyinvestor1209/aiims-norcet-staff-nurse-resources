@@ -117,8 +117,14 @@ reuse because of a shortage.
   verified Instagram professional asset and required publishing permissions.
   Store tokens only in repository Actions secret `IG_ACCESS_TOKEN`. Never
   reveal, log, paste into chat, or commit them.
-- Existing `IG_USER_ID` (optional) and `IG_API_VERSION` (optional) variables
-  configure official Graph API identity and version. Pause regular publishing
+- Required repository Actions variable `IG_USER_ID` must contain the numeric
+  Instagram Graph account ID for `@sarkaripe.nursing` (not a Page ID). `IG_API_VERSION`
+  remains optional. Direct `GET /{ig-user-id}?fields=id,username` and quota checks
+  are mandatory before Gemini/render, again before reservation, and again before
+  publish intent. Missing/invalid IDs or wrong accounts fail closed without
+  account discovery; do not use `me/assigned_instagram_accounts` in Nursing automation.
+  A later token/asset permission revocation can still stop publication; reauthorize
+  and use the read-only verification before any eligible recovery. Pause regular publishing
   with repository variable `IG_PUBLISH_ENABLED=false`; the verified-test gate
   and identity/quota guard remain mandatory. Preserve the existing verified
   test record, including its permalink.

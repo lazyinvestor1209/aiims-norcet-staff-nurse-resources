@@ -18,7 +18,7 @@ import tempfile
 
 from PIL import Image
 from publisher import (ROOT,State,run_git,connected_meta,test_confirmed,historical_stems,
-                       near_duplicate,remember_questions,unresolved_publication)
+                       near_duplicate,remember_questions,unresolved_publication,verify_nursing_account)
 from question_bank import load_bank,normalized_stem
 from fact_bank import load_facts,REL,SOURCES
 from verified_pyq import ROWS as RESERVED_PYQ
@@ -289,6 +289,7 @@ def prepare_reel(root,folder,ledger,bank,day,hour,*,gemini=False,require_gemini=
 def publish_daily(root):
     trigger=require_trigger()
     if paused(): print("Daily Reel publishing paused; no changes.");return
+    meta=connected_meta() # validate explicit ID before Git/Meta/media network work
     check_checkout(root)
     state=State(root);entry=None;reservation_saved=False;intent_started=False
     try:
@@ -301,13 +302,14 @@ def publish_daily(root):
             raise RuntimeError("Daily Reel nominal slot already occupied; never retry automatically.")
         if unresolved_publication(state.data):
             raise RuntimeError("Prior ambiguous or unverified publication requires reconciliation.")
+        user=verify_nursing_account(meta)
         bank=load_bank(root)
         with tempfile.TemporaryDirectory() as td:
             folder=Path(td)
             questions,caption,hashes,metadata=prepare_reel(root,folder,state.data,bank,trigger.day,trigger.hour,gemini=True)
+            verify_nursing_account(meta,user)
             if require_trigger()!=trigger or paused():raise RuntimeError("Daily Reel authorization changed before reservation.")
             check_checkout(root)
-            meta=connected_meta();user=meta.verify();meta.verify_quota(user)
             entry={"status":"reserved",**metadata,"nominal_slot":False,
                    "nominal_ist":f"{trigger.hour:02d}:00","local_date":trigger.day.isoformat(),"trigger":trigger.mode,
                    "owner_comment_id":trigger.comment_id,"github_run_id":trigger.run_id,
@@ -327,6 +329,7 @@ def publish_daily(root):
             state.save("Record exact temporary daily Reel media ref")
             urls=hosted.urls();verify_public_media(urls,hashes,folder)
             container=build_reel(meta,user,urls,caption)
+            verify_nursing_account(meta,user)
             if require_trigger()!=trigger or paused():raise RuntimeError("Daily Reel authorization changed before intent.")
             check_checkout(root)
             entry.update(status="publishing",creation_id=container)

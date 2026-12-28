@@ -39,11 +39,15 @@ The six-slot schedule supersedes the historical 06/11/14/18/22 carousel routine 
    `v25.0`; override with the repository variable `IG_API_VERSION` if Meta
    indicates another supported version. Leave `IG_PUBLISH_ENABLED` unset
    (the verified-test gate prevents scheduling) or set it to `false` to pause
-   even after a verified test. Account discovery uses
-   `graph.facebook.com/{version}/me/assigned_instagram_accounts`. If discovery
-   is unavailable, set repository variable `IG_USER_ID` to the actual
-   Graph Instagram account ID from the Meta asset, not a Facebook Page ID
-   or third-party app's scoped ID. Every run checks its exact username.
+   even after a verified test. Required: set repository variable `IG_USER_ID`
+   to the numeric Graph Instagram account ID from the actual Nursing Meta asset,
+   not a Facebook Page ID or third-party scoped ID. The Nursing scheduler never
+   falls back to account discovery (`me/assigned_instagram_accounts`), because
+   permission for that edge may be unavailable even when direct publishing is
+   authorized. Exact account ID and username plus quota are read before any
+   Gemini generation or rendering, then reverified before reservation and
+   publish intent. Missing/invalid configuration fails closed. If Meta revokes
+   token/asset permissions, restore authorization and run read-only verification.
 4. Merge the reviewed workflow only after PR CI and preview validation pass.
    The narrowly scoped main push workflow runs another preview, then
    independently verifies the token's exact account and publishing quota.
@@ -138,7 +142,8 @@ It also renders every reserve fact as a question/answer pair and every Easy
 fact as an unanswered bonus card.
 
 Official setup references:
-- https://developers.facebook.com/docs/graph-api/reference/user/assigned_instagram_accounts/
+- https://developers.facebook.com/docs/graph-api/reference/shadow-ig-user/
+- https://developers.facebook.com/docs/graph-api/reference/shadow-ig-user/content_publishing_limit/
 - https://developers.facebook.com/docs/business-management-apis/system-users/install-apps-and-generate-tokens/
 - https://developers.facebook.com/docs/graph-api/reference/shadow-ig-user/content_publishing_limit/
 - https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#onschedule
