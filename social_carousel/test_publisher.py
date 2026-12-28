@@ -1,14 +1,16 @@
 import unittest, datetime as dt
+from dataclasses import replace
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 from publisher import TZ, CRONS, slot_for, test_slot_for, test_confirmed, fresh_state, Meta, stats_for, caption, choose
-from question_bank import extract, fingerprint
+from question_bank import extract, fingerprint, Question
 
 # Synthetic, non-publishable parser fixture; no medical or real exam claim.
 SAMPLE="""# Test fixture
 ### Q001. Which sample item belongs to this test fixture?
 **Question ID:** TEST-1
+**Difficulty:** 🟢 Easy
 **🟣 Example Exam, 2020 — Source-based adaptation of official item 1**
 - **A.** First
 - **B.** Second
@@ -42,6 +44,14 @@ class TestPublisher(unittest.TestCase):
             result=extract(path,root)
             self.assertEqual(len(result),1)
             self.assertEqual(result[0].letter,"A")
+            self.assertEqual(result[0].difficulty,"Easy")
+            for label,value in (("🟡 Medium","Medium"),("🔴 Difficult","Difficult"),("Hard","Hard")):
+                path.write_text(SAMPLE.replace("🟢 Easy",label))
+                self.assertEqual(extract(path,root)[0].difficulty,value)
+            path.write_text(SAMPLE.replace("**Difficulty:** 🟢 Easy\n",""))
+            self.assertEqual(extract(path,root)[0].difficulty,"Unclassified")
+            path.write_text(SAMPLE.replace("**Difficulty:** 🟢 Easy","**Difficulty:** 🟢 Easy\n**Difficulty:** Medium"))
+            self.assertEqual(extract(path,root)[0].difficulty,"Unclassified")
             path.write_text(SAMPLE.replace("Correct: A. First","Correct: C. First"))
             self.assertEqual(extract(path,root),[])
             path.write_text(SAMPLE.replace("https://example.gov.in/test.pdf","https://example.com/test"))
@@ -106,5 +116,25 @@ class TestPublisher(unittest.TestCase):
         self.assertIsNone(stats_for(dt.date(2027,1,10)))
     def test_empty_bank_fails_closed(self):
         with self.assertRaises(RuntimeError): choose([],fresh_state(),6,dt.date(2026,12,28))
+    def test_easy_only_unanswered_challenge(self):
+        base=Question("test","Sample stem",("First","Second","Third","Fourth"),"A",
+                      "An explanation for testing only.","First tip","AIIMS NORCET 2026",
+                      "NORCET 2026 · Recall-based","Test",("https://example.gov/test",),
+                      "Chapters/Test/fixture.md","Easy")
+        questions=[replace(base,id=str(i),stem=f"Question {i}",tip=f"Tip {i}") for i in range(3)]
+        excluded=[replace(base,id="medium",stem="Medium",difficulty="Medium"),
+                  replace(base,id="unknown",stem="Unknown",difficulty="Unclassified")]
+        with patch("publisher.render",side_effect=[["q1","a1"],["q2","a2"]]) as pairs, \
+             patch("publisher.theme.question",return_value="q3") as final:
+            selected,slides=choose(excluded+questions,fresh_state(),6,dt.date(2026,12,28))
+            self.assertEqual(selected,questions)
+            self.assertEqual(slides,["q1","a1","q2","a2","q3"])
+            self.assertEqual(pairs.call_count,2)
+            final.assert_called_once_with(5,3,questions[2].label,questions[2].stem,
+                                         questions[2].options,questions[2].subject,challenge=True)
+            self.assertIn("answer to Q3",caption(selected,"2026-12-28-06"))
+            self.assertNotIn("2/2",caption(selected,"2026-12-28-06"))
+        with patch("publisher.render",return_value=["q","a"]):
+            with self.assertRaises(RuntimeError): choose(questions[:2]+excluded,fresh_state(),6,dt.date(2026,12,28))
 
 if __name__=="__main__": unittest.main()

@@ -117,7 +117,8 @@ def exam_label(d,exam,y=188,dark=False):
     assert width<=735, ('exam label too long', exam)
     rr(d,(64,y,64+width,y+49),24,fill)
     tx(d,(85,y+13),exam,size,txt,True)
-def question(page,num,exam,stem,opts,subject):
+def question(page,num,exam,stem,opts,subject,challenge=False):
+    if challenge and (page,num)!=(5,3): raise ValueError("Comment challenge must be question 3 on slide 5.")
     im=bg();d=ImageDraw.Draw(im);header(im,d,subject)
     exam_label(d,exam)
     tx(d,(1016,202),f'QUESTION {num:02}',22,MUTED,True,'rt')
@@ -136,8 +137,13 @@ def question(page,num,exam,stem,opts,subject):
         para(d,174,y+int((105-len(lines)*z*1.12)/2)+3,o,z,790,INK,True,1.12)
         y+=rowh+gap
     assert y<=1095,(y,stem)
-    tx(d,(64,1114),'Comment A, B, C or D, then swipe.',27,BRAND,True)
-    icon(d,978,1111,'arrow',34,BRAND,4)
+    if challenge:
+        tx(d,(64,1114),'Your turn! Comment Q3: A, B, C or D.',31,BRAND,True)
+        tx(d,(64,1158),'Free practice: '+DOMAIN+' · Link in bio',24,BRAND,True)
+        tx(d,(64,1190),'Telegram: '+TG,20,MUTED)
+    else:
+        tx(d,(64,1114),'Think of your answer, then swipe.',27,BRAND,True)
+        icon(d,978,1111,'arrow',34,BRAND,4)
     footer(d,page)
     return im
 def answer(page,num,exam,letter,title,explain,tip,subject):
