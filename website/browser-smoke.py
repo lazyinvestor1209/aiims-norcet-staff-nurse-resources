@@ -1368,7 +1368,7 @@ def verify_exam_switcher(browser):
             page.wait_for_function("""()=>[...document.querySelectorAll('.exam-chooser-grid img.ts-family-image')].every(img=>img.complete&&img.naturalWidth>0&&img.alt==='')""")
             expect(page.get_by_text("Questions solved today",exact=True)).to_be_visible()
             expect(page.get_by_text("Daily study streak",exact=True)).to_be_visible()
-            expect(page.get_by_text("Coming soon",exact=True)).to_be_visible()
+            expect(page.locator(".exam-family-count[data-family=ssc]")).to_have_text("20 questions")
             # Cross-exam discovery uses real active records and remains read-only.
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Test series",exact=True).click()
             expect(page.get_by_role("heading",name="Test series",exact=True)).to_be_visible(timeout=30000)
@@ -1390,7 +1390,7 @@ def verify_exam_switcher(browser):
             page.get_by_role("combobox",name="Availability").select_option("available")
             expect(page.locator(".ts-card")).to_have_count(0)
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Home",exact=True).click()
-            expect(page.get_by_text("Coming soon",exact=True)).to_be_visible(timeout=30000)
+            expect(page.locator(".exam-family-count[data-family=ssc]")).to_have_text("20 questions",timeout=30000)
             fixture=page.evaluate("""p=>{const saved=JSON.stringify([{path:p,stem:'Existing saved question fixture'}]), recent=JSON.stringify([{path:p}]);localStorage.setItem('nursing-marks-v1',saved);localStorage.setItem('nursing-recent-v1',recent);localStorage.setItem('nursing-completion-v1','{}');const day=localDay(),routine=JSON.stringify({days:{[day]:{[p]:['fixture-one','fixture-two']}},banks:{},outcomes:{[day]:{[p]:{'fixture-one':'correct','fixture-two':'incorrect'}}}});localStorage.setItem('nursing-routine-v1',routine);return {saved,recent,routine}}""",sample)
             page.reload(wait_until="domcontentloaded")
             expect(page.get_by_text("Existing saved question fixture",exact=True)).to_be_visible(timeout=30000)
@@ -1402,7 +1402,7 @@ def verify_exam_switcher(browser):
             expect(page.get_by_role("heading",name="SSC Preparation")).to_be_visible()
             expect(page.get_by_text("Existing saved question fixture",exact=True)).to_have_count(0)
             expect(page.locator("#daily-study .daily-total strong")).to_have_text("0 MCQs")
-            expect(page.locator(".hero-mock-series")).to_contain_text("0 published tests · Coming soon")
+            expect(page.locator(".hero-mock-series")).to_contain_text("0 published tests")
             # The SSC mock card must sit below the title with a normal-width text column.
             geometry=page.evaluate("""()=>{const hero=document.querySelector('.ssc-hero'),heading=hero.querySelector('h1'),mock=hero.querySelector('.hero-mock-series'),copy=mock.querySelector('.ssc-mock-copy'),arrow=mock.querySelector('.ssc-mock-arrow'),side=hero.querySelector('.studio-hero-side'),r=e=>{const b=e.getBoundingClientRect();return {x:b.x,y:b.y,w:b.width,h:b.height,right:b.right,bottom:b.bottom}};return {heading:r(heading),hero:r(hero),mock:r(mock),copy:r(copy),arrow:r(arrow),side:r(side),children:mock.children.length,columns:getComputedStyle(mock).gridTemplateColumns}}""")
             assert geometry["children"]==2,"Duplicate mock icon displaced SSC hero text"
@@ -1444,7 +1444,15 @@ def verify_exam_switcher(browser):
                 expect(page.locator("#metrics .streak-year-day[data-day='"+union["ssc"]+"']")).to_have_attribute("data-status","done")
             expect(page.locator(".exam-family-count[data-family=nursing]")).to_have_count(0)
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Library",exact=True).click()
-            expect(page.get_by_text("No published topics yet. SSC study resources are coming soon.")).to_be_visible()
+            expect(page.get_by_role("link",name="Arithmetic",exact=False).first).to_be_visible()
+            page.get_by_role("link",name="Arithmetic",exact=False).first.click()
+            expect(page.locator("#ssc-question-reader")).to_be_visible()
+            expect(page.locator("#ssc-question-reader")).to_contain_text("Question 1 / 20")
+            page.locator("#ssc-question-reader input[type=radio]").nth(2).check()
+            page.get_by_role("button",name="Check answer",exact=True).click()
+            expect(page.locator("#ssc-question-reader .quiz-feedback")).to_contain_text("Correct")
+            assert page.evaluate("()=>JSON.parse(localStorage.getItem('sarkaripe-exam:ssc:practice:v1')).some(r=>r.id==='ssc:arith-p01-001'&&r.correct)")
+            assert page.evaluate("localStorage.getItem('nursing-routine-v1')")==fixture["routine"]
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"),"SSC workspace overflow"
             page.goto(base,wait_until="domcontentloaded")
             expect(page.locator("html")).to_have_attribute("data-exam","ssc")

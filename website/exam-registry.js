@@ -4,7 +4,7 @@
  const preferenceKey='sarkaripe-exam-v1';
  const families=Object.freeze([
   Object.freeze({id:'nursing',name:'Nursing',subtitle:'NORCET · Staff Nurse',adapter:'legacy-nursing',available:true,metrics:'./study-metrics.json',storagePrefix:'nursing-',chapterPrefix:'Chapters/'}),
-  Object.freeze({id:'ssc',name:'SSC',subtitle:'Staff Selection Commission',adapter:'manifest',available:false,manifest:null,storagePrefix:'sarkaripe-exam:ssc:'})
+  Object.freeze({id:'ssc',name:'SSC',subtitle:'Staff Selection Commission',adapter:'manifest',available:true,manifest:'./ssc-catalog.json',storagePrefix:'sarkaripe-exam:ssc:'})
  ]);
  const family=id=>families.find(f=>f.id===id)||null;
  const valid=id=>id==='all'||Boolean(family(id));
@@ -63,7 +63,7 @@
   }
   let link=head.querySelector('link[rel="canonical"]');if(!link){link=d.createElement('link');link.rel='canonical';head.append(link);}link.href=canonical.href;
   let robots=head.querySelector('meta[name="robots"]');
-  if(pending||privateView||privateReader){if(!robots){robots=d.createElement('meta');robots.name='robots';head.append(robots);}robots.content='noindex, follow';}
+  if(selection.id==='ssc'||pending||privateView||privateReader){if(!robots){robots=d.createElement('meta');robots.name='robots';head.append(robots);}robots.content='noindex, follow';}
   const desc=head.querySelector('meta[name="description"]');
   if(desc&&selection.id==='ssc')desc.content=pending?'Explore upcoming SSC exam preparation on SarkariPe. SSC study resources are being prepared.':'Explore SSC exam preparation on SarkariPe.';
   else if(desc&&selection.id==='all')desc.content='Choose your SarkariPe exam workspace. Free NORCET and Staff Nurse practice, with SSC preparation planned.';

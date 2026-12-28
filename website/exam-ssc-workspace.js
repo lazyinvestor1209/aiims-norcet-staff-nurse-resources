@@ -37,8 +37,10 @@
   const amount=x=>Number.isSafeInteger(x)&&x>=0?number(x):'Unavailable';
   const sourceEmpty=row.upcoming===true,ready=row.loaded===true;
   const zero={solved:0,correct:0,incorrect:0,graded:0,accuracy:null,unanswered:0,unknown:0};
+  const dataAPI=root.SarkariPeSSCData;const hasBank=Boolean(ready&&!sourceEmpty&&dataAPI&&row.catalog?.questions?.length);
   let storage=null;try{storage=root.localStorage}catch{}
   const store=streakStore(storage),routine=emptyRoutine(),S=root.NursingStreak;
+  const practice=()=>hasBank?dataAPI.practiceSummary(storage,row.catalog):{unique:0,daily:zero,weekly:zero,monthly:zero};
   const label=ready?(sourceEmpty?'Coming soon':'Study workspace'):'Catalog unavailable';
   const mockCount=ready?amount(row.mocks):'Unavailable';
   const questionCount=ready?amount(row.questions):'Unavailable';
@@ -97,17 +99,17 @@
    return section;
   }
   function daily(){
-   const panel=n('details','','study-panel daily-panel ssc-panel');panel.open=true;const headerSummary=n('summary');headerSummary.append(n('span','Daily study'),n('small','0 / 50','panel-count'));panel.append(headerSummary);
-   const body=n('section','','daily-study ssc-daily-study');body.id='daily-study';body.setAttribute('aria-label','SSC daily study routine');body.dataset.goalReached='false';
+   const panel=n('details','','study-panel daily-panel ssc-panel');panel.open=true;const headerSummary=n('summary');const solved=practice().daily.solved;headerSummary.append(n('span','Daily study'),n('small',solved+' / 50','panel-count'));panel.append(headerSummary);
+   const body=n('section','','daily-study ssc-daily-study');body.id='daily-study';body.setAttribute('aria-label','SSC daily study routine');body.dataset.goalReached=String(solved>=50);
    const head=n('div','','daily-header'),copy=n('div');copy.append(n('p','YOUR DAILY STUDY','kicker'),n('h2','Start your SSC study routine'),n('p',new Date().toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'}),'daily-calendar-date'),n('p',sourceEmpty?'Questions are coming soon. Check in after studying on your own to build your SSC streak.':statusCopy,'muted daily-encouragement'));
    const target=n('div','','daily-target');target.append(n('span','DAILY GOAL'),n('strong','50 MCQs'));head.append(copy,target);body.append(head);
-   const progress=n('div','','daily-progress'),total=n('div','','daily-total');total.append(n('span','Total studied today'),n('strong','0 MCQs'));progress.append(total);
-   const progressLabel=n('div','','daily-progress-label');progressLabel.append(n('strong','0 / 50 MCQs'),n('span','50 remaining'));const meter=n('progress');meter.max=50;meter.value=0;meter.setAttribute('aria-label','SSC daily 50-MCQ goal progress');progress.append(progressLabel,meter);
-   const milestones=n('div','','daily-milestones');for(const m of [10,25,40,50]){const item=n('span',m+' MCQs','daily-milestone');item.dataset.reached='false';item.dataset.milestone=String(m);milestones.append(item)}progress.append(milestones,n('p','0% of daily goal','daily-goal-status'));
-   const quick=n('p',sourceEmpty?'Quick practice · Coming soon':'Practice opens with the SSC study resources.','muted ssc-practice-status');progress.append(quick,link('View my chapter and topic progress',href('progress'),'panel-text-link daily-progress-link'));body.append(progress,dailyStreak({interactive:true}));panel.append(body);return panel;
+   const progress=n('div','','daily-progress'),total=n('div','','daily-total');total.append(n('span','Total studied today'),n('strong',solved+' MCQs'));progress.append(total);
+   const progressLabel=n('div','','daily-progress-label');progressLabel.append(n('strong',solved+' / 50 MCQs'),n('span',Math.max(0,50-solved)+' remaining'));const meter=n('progress');meter.max=50;meter.value=Math.min(50,solved);meter.setAttribute('aria-label','SSC daily 50-MCQ goal progress');progress.append(progressLabel,meter);
+   const milestones=n('div','','daily-milestones');for(const m of [10,25,40,50]){const item=n('span',m+' MCQs','daily-milestone');item.dataset.reached=String(solved>=m);item.dataset.milestone=String(m);milestones.append(item)}progress.append(milestones,n('p',Math.round(solved/50*100)+'% of daily goal','daily-goal-status'));
+   const quick=hasBank?link('Quick practice → SSC library',href('library'),'panel-text-link'):n('p','Quick practice · Coming soon','muted ssc-practice-status');progress.append(quick,link('View my chapter and topic progress',href('progress'),'panel-text-link daily-progress-link'));body.append(progress,dailyStreak({interactive:true}));panel.append(body);return panel;
   }
   function performance(){
-   const data={daily:zero,weekly:zero,monthly:zero};
+   const data=practice();
    // Use the established performance period cards; no Nursing records or fabricated accuracy.
    if(typeof resultPeriods==='function')return resultPeriods(data);
    const grid=n('div','','performance-periods');
@@ -122,7 +124,9 @@
    const host=n('div','','ssc-empty-history');host.append(empty(kind==='saved'?'No SSC saved questions yet.':'No recent SSC study resources yet.'),link(kind==='saved'?'Open Saved questions →':'Open Resume study →',href(kind),'panel-text-link personal-preview-link'));return host;
   }
   function catalog(kind){
-   const host=n('div');host.append(manifestList(row,kind));
+   const host=n('div');
+   if(kind==='chapters'&&hasBank){const p=new URLSearchParams(location.search),chapter=row.catalog.chapters.find(c=>c.id===p.get('chapter')),topic=p.get('topic');if(chapter){host.append(link('← All SSC chapters',href('library'),'panel-text-link'),n('h2',chapter.name));const topics=n('div','','chapter-grid exam-family-grid');topics.append(card('All topics',row.catalog.questions.filter(q=>q.chapterId===chapter.id).length+' reviewed questions',E.href('ssc','library',{chapter:chapter.id}),'library'));for(const t of chapter.topics){const count=row.catalog.questions.filter(q=>q.chapterId===chapter.id&&q.topicId===t.id).length;if(count)topics.append(card(t.name,count+' reviewed questions',E.href('ssc','library',{chapter:chapter.id,topic:t.id}),'library'))}host.append(topics);const reader=n('div');reader.id='ssc-question-reader';host.append(reader);root.SarkariPeSSCReader.mountPractice(reader,row.catalog,chapter.id,topic);return host}const grid=n('div','','chapter-grid exam-family-grid');for(const c of row.catalog.chapters){const count=row.catalog.questions.filter(q=>q.chapterId===c.id).length;if(count)grid.append(card(c.name,c.subject+' · '+count+' reviewed practice questions',E.href('ssc','library',{chapter:c.id}),'library'))}host.append(grid);return host}
+   host.append(manifestList(row,kind));
    if(sourceEmpty)host.append(tracks());
    return host;
   }
@@ -131,7 +135,7 @@
   }
   function progressOverview(){
    const host=n('div','','ssc-progress-overview');host.append(resources(),n('p',sourceEmpty?'No published SSC resources to complete yet.':statusCopy,'muted'));
-   const meter=n('progress');meter.max=100;meter.value=0;meter.setAttribute('aria-label','SSC question completion');host.append(n('strong','0% completed'),meter);return host;
+   const meter=n('progress');meter.max=100;const pct=hasBank?Math.round(100*practice().unique/row.catalog.questionCount):0;meter.value=pct;meter.setAttribute('aria-label','SSC question completion');host.append(n('strong',pct+'% completed · '+practice().unique+' reviewed questions practised'),meter);return host;
   }
   if(view==='home'){
    surface.id='home';
