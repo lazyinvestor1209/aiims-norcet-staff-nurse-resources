@@ -79,7 +79,7 @@
     return svg
    }
    const arrow=()=>vector(['M5 12h14','m12 5 7 7-7 7'],'ssc-mock-arrow');
-   const mock=link('',href('mocks'),'hero-mock-series'),mockCopy=n('span','','ssc-mock-copy');mockCopy.append(n('strong',mockCount?'SSC full mock series':'Mock test availability'),n('small',countLabel));mock.append(mockCopy,arrow());
+   const mock=link('',href('mocks'),'hero-mock-series'),mockCopy=n('span','','ssc-mock-copy');mockCopy.append(n('strong',Number.isSafeInteger(row.mocks)&&row.mocks>0?'SSC full mock series':'Mock test availability'),n('small',countLabel));mock.append(mockCopy,arrow());
    const library=link('',href('library'),'hero-library'),libraryIcon=n('span','','hero-library-icon'),libraryCopy=n('span');libraryIcon.setAttribute('aria-hidden','true');libraryIcon.append(vector(['M12 7v14','M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z']));libraryCopy.append(n('strong','Explore chapters'),n('small',sourceEmpty?'Not yet published':'Practice MCQs'));library.append(libraryIcon,libraryCopy);
    const resume=link('',href('resume'),'studio-resume');resume.append(vector(['M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8','M3 3v5h5','M12 7v5l4 2']),n('span','Resume study'));side.append(mock,library,resume);box.append(copy,side);return box;
   }
@@ -125,7 +125,21 @@
   }
   function catalog(kind){
    const host=n('div');
-   if(kind==='chapters'&&hasBank){const p=new URLSearchParams(location.search),chapter=row.catalog.chapters.find(c=>c.id===p.get('chapter')),topic=p.get('topic');if(chapter){host.append(link('← All SSC chapters',href('library'),'panel-text-link'),n('h2',chapter.name));const topics=n('div','','chapter-grid exam-family-grid');topics.append(card('All topics',row.catalog.questions.filter(q=>q.chapterId===chapter.id).length+' reviewed questions',E.href('ssc','library',{chapter:chapter.id}),'library'));for(const t of chapter.topics){const count=row.catalog.questions.filter(q=>q.chapterId===chapter.id&&q.topicId===t.id).length;if(count)topics.append(card(t.name,count+' reviewed questions',E.href('ssc','library',{chapter:chapter.id,topic:t.id}),'library'))}host.append(topics);const reader=n('div');reader.id='ssc-question-reader';host.append(reader);root.SarkariPeSSCReader.mountPractice(reader,row.catalog,chapter.id,topic);return host}const grid=n('div','','chapter-grid exam-family-grid');for(const c of row.catalog.chapters){const count=row.catalog.questions.filter(q=>q.chapterId===c.id).length;if(count)grid.append(card(c.name,c.subject+' · '+count+' reviewed practice questions',E.href('ssc','library',{chapter:c.id}),'library'))}host.append(grid);return host}
+   if(kind==='chapters'&&hasBank){
+    const p=new URLSearchParams(location.search),chapter=row.catalog.chapters.find(c=>c.id===p.get('chapter')),topic=p.get('topic');
+    if(chapter){
+     const selection=chapter.topics.find(t=>t.id===topic);
+     const header=n('div','','ssc-chapter-heading');header.append(link('← All SSC chapters',href('library'),'panel-text-link'),n('h2',chapter.name));host.append(header);
+     const chooser=n('details','','ssc-topic-chooser'),summary=n('summary'),current=n('span',selection?selection.name:'All topics','ssc-topic-selection');
+     summary.append(n('span','Practice topics'),current);const topics=n('div','','chapter-grid exam-family-grid');
+     const allCount=row.catalog.questions.filter(q=>q.chapterId===chapter.id).length;
+     const addTopic=(name,count,params,active)=>{const item=card(name,count+' reviewed questions',E.href('ssc','library',params),'library');if(active){const anchor=item.matches('a')?item:item.querySelector('a');anchor?.setAttribute('aria-current','page');item.classList.add('ssc-topic-current')}topics.append(item)};
+     addTopic('All topics',allCount,{chapter:chapter.id},!topic);
+     for(const t of chapter.topics){const count=row.catalog.questions.filter(q=>q.chapterId===chapter.id&&q.topicId===t.id).length;if(count)addTopic(t.name,count,{chapter:chapter.id,topic:t.id},topic===t.id)}
+     chooser.append(summary,topics);host.append(chooser);const reader=n('div');reader.id='ssc-question-reader';host.append(reader);root.SarkariPeSSCReader.mountPractice(reader,row.catalog,chapter.id,topic);return host
+    }
+    const grid=n('div','','chapter-grid exam-family-grid');for(const c of row.catalog.chapters){const count=row.catalog.questions.filter(q=>q.chapterId===c.id).length;if(count)grid.append(card(c.name,c.subject+' · '+count+' reviewed practice questions',E.href('ssc','library',{chapter:c.id}),'library'))}host.append(grid);return host
+   }
    host.append(manifestList(row,kind));
    if(sourceEmpty)host.append(tracks());
    return host;
@@ -141,7 +155,7 @@
    surface.id='home';
    surface.append(hero(),daily(),sectionPanel('My performance',performance()),sectionPanel('Recent study',history('resume')),sectionPanel('Bookmarked questions',history('saved'),{open:false}),sectionPanel('Your workspace',workspaceCards(),{open:false}));
   }else if(view==='library'){
-   surface.append(heading('Chapters','Browse SSC study topics and practice resources.',false),sectionPanel('Library overview',resources()),sectionPanel('SSC chapter library',catalog('chapters')));
+   surface.append(heading('Chapters','Browse SSC study topics and practice resources.',false),sectionPanel('Library overview',resources(),{open:!row.catalog?.chapters?.some(c=>c.id===new URLSearchParams(location.search).get('chapter'))}),sectionPanel('SSC chapter library',catalog('chapters')));
   }else if(view==='mocks'){
    surface.append(heading('SSC full mock series','Practise complete SSC exams when the first tests become available.'),sectionPanel('Mock series overview',stats([['Published full mocks',mockCount],['Tests attempted','0'],['Best score','—']])),sectionPanel('Available mock tests',catalog('mocks')));
   }else if(view==='progress'){

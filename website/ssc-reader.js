@@ -6,11 +6,41 @@ function el(tag,text='',cls=''){const n=document.createElement(tag);n.textConten
 function button(label,action){const b=el('button',label,'quiet-action');b.type='button';b.addEventListener('click',action);return b}
 async function load(url){const u=new URL(url,location.href);if(u.origin!==location.origin||!u.pathname.endsWith('.json'))throw Error('Expected same-origin SSC JSON');const r=await fetch(u.href,{cache:'no-cache'});if(!r.ok)throw Error('SSC catalog unavailable');return S.validate(await r.json())}
 function mountPractice(host,data,chapterId,topicId,difficulty='all'){
- S.validate(data);const qs=data.questions.filter(q=>q.chapterId===chapterId&&(!topicId||q.topicId===topicId)&&(difficulty==='all'||q.difficulty===difficulty));host.replaceChildren();
+ S.validate(data);const qs=data.questions.filter(q=>q.chapterId===chapterId&&(!topicId||q.topicId===topicId)&&(difficulty==='all'||q.difficulty===difficulty));host.replaceChildren();host.classList.add('ssc-practice-reader');
  if(!qs.length){host.append(el('p','No reviewed questions available for this selection.','empty-state'));return}
  let index=0;const previous=new Map(S.practiceRecords(g.localStorage).map(r=>[r.id,r]));let selected=null;
- function render(){const q=qs[index];selected=null;host.replaceChildren(el('h2','Practice questions'),el('p','Question '+(index+1)+' / '+qs.length),el('small',q.difficulty,'study-tag'),el('h3',q.text));const field=el('fieldset');field.append(el('legend','Choose one answer'));const feedback=el('div','','quiz-feedback');feedback.setAttribute('role','status');const check=button('Check answer',()=>{if(selected===null)return;const saved=S.recordPractice(g.localStorage,q,selected);previous.set(q.id,saved);feedback.replaceChildren(el('strong',saved.correct?'Correct':'Incorrect. Correct answer: '+String.fromCharCode(65+q.answer)),el('p',q.rationale));check.disabled=true;g.dispatchEvent(new CustomEvent('ssc-study-progress-change'))});check.disabled=true;
- q.options.forEach((option,i)=>{const label=el('label','','quiz-option');const input=el('input');input.type='radio';input.name='ssc-practice-choice';input.value=String(i);input.addEventListener('change',()=>{selected=i;check.disabled=false});label.append(input,el('div',String.fromCharCode(65+i)+'. '+option));field.append(label)});host.append(field,check,feedback);if(previous.has(q.id))host.append(el('p','Previously practised on '+previous.get(q.id).day+'.','muted'));const prev=button('Previous question',()=>{index--;render()}),next=button('Next question',()=>{index++;render()});prev.disabled=index===0;next.disabled=index===qs.length-1;host.append(prev,next)}
+ function render(focus=false){
+  const q=qs[index];selected=null;
+  const head=el('div','','ssc-practice-heading'),title=el('h2','Practice questions'),meta=el('div','','ssc-practice-meta');
+  const badge=el('span','','difficulty-label'),icon=el('span','','difficulty-icon');icon.setAttribute('aria-hidden','true');for(let i=0;i<3;i++)icon.append(el('i'));badge.dataset.level=q.difficulty;badge.append(icon,el('span',q.difficulty[0].toUpperCase()+q.difficulty.slice(1)));
+  meta.append(el('span','Question '+(index+1)+' of '+qs.length,'ssc-practice-count'),badge);head.append(title,meta);
+  const stem=el('h3',q.text,'ssc-question-stem');stem.tabIndex=-1;
+  const field=el('fieldset','','ssc-practice-options');field.append(el('legend','Choose one answer'));
+  const feedback=el('div','','ssc-practice-feedback');feedback.setAttribute('role','status');
+  const options=[],inputs=[],outcomes=[];
+  const actions=el('div','','ssc-practice-actions');
+  const check=button('Check answer',()=>{
+   if(selected===null||check.disabled)return;
+   let saved;try{saved=S.recordPractice(g.localStorage,q,selected)}catch{feedback.dataset.outcome='incorrect';feedback.replaceChildren(el('strong','Could not save your answer on this device. Please try again.'));return}
+   previous.set(q.id,saved);feedback.dataset.outcome=saved.correct?'correct':'incorrect';
+   options[q.answer].classList.add('correct-choice');outcomes[q.answer].textContent='✓ Correct answer';outcomes[q.answer].hidden=false;
+   if(!saved.correct){options[selected].classList.add('wrong-choice');outcomes[selected].textContent='✕ Your answer';outcomes[selected].hidden=false}
+   feedback.replaceChildren(el('strong',saved.correct?'Correct':'Incorrect. Correct answer: '+String.fromCharCode(65+q.answer)+'. '+q.options[q.answer]),el('p',q.rationale));
+   check.disabled=true;inputs.forEach(input=>input.disabled=true);retry.hidden=false;
+   g.dispatchEvent(new CustomEvent('ssc-study-progress-change'))
+  });check.className='ssc-practice-action';check.disabled=true;
+  const retry=button('Try again',()=>{
+   selected=null;inputs.forEach(input=>{input.disabled=false;input.checked=false});options.forEach(option=>option.classList.remove('correct-choice','wrong-choice'));outcomes.forEach(outcome=>{outcome.hidden=true;outcome.textContent=''});feedback.replaceChildren();delete feedback.dataset.outcome;check.disabled=true;retry.hidden=true;inputs[0].focus()
+  });retry.className='ssc-practice-action ssc-practice-secondary';retry.hidden=true;
+  q.options.forEach((option,i)=>{
+   const label=el('label','','quiz-option'),input=el('input'),outcome=el('span','','ssc-answer-outcome');
+   input.type='radio';input.name='ssc-practice-choice';input.value=String(i);input.addEventListener('change',()=>{selected=i;check.disabled=false});outcome.hidden=true;
+   label.append(input,el('span',String.fromCharCode(65+i)+'. '+option,'ssc-option-text'),outcome);field.append(label);options.push(label);inputs.push(input);outcomes.push(outcome)
+  });
+  actions.append(check,retry);const nav=el('div','','ssc-practice-navigation');
+  const prev=button('Previous question',()=>{if(index>0){index--;render(true)}}),next=button('Next question',()=>{if(index<qs.length-1){index++;render(true)}});prev.className=next.className='ssc-practice-action';prev.disabled=index===0;next.disabled=index===qs.length-1;nav.append(prev,next);
+  host.replaceChildren(head,stem,field,actions,feedback);if(previous.has(q.id))host.append(el('p','Previously practised on '+previous.get(q.id).day+'.','muted ssc-prior-practice'));host.append(nav);if(focus)stem.focus()
+ }
  render();
 }
 function mountMock(host,data,mockId,storage=g.localStorage){

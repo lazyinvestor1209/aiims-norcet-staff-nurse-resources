@@ -26,3 +26,57 @@ html[data-exam=ssc] .exam-workspace-page #home .ssc-hero .hero-mock-series::befo
 html[data-exam=ssc] .exam-workspace-page #home .ssc-hero .ssc-mock-copy{grid-column:2;grid-row:1;text-align:left;min-width:0;overflow-wrap:normal}
 html[data-exam=ssc] .exam-workspace-page #home .ssc-hero .ssc-mock-arrow{grid-column:3;grid-row:1;width:18px;height:18px;justify-self:end}
 @media(max-width:700px){html[data-exam=ssc] .exam-workspace-page #home .ssc-hero .hero-mock-series{grid-template-columns:20px minmax(0,1fr) 16px}html[data-exam=ssc] .exam-workspace-page #home .ssc-hero .ssc-mock-arrow{width:16px;height:16px}}
+
+/* SSC practice reader: match shared controls without changing Nursing layout. */
+html[data-exam=ssc] .ssc-workspace .ssc-chapter-heading{display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px;margin-bottom:6px}
+html[data-exam=ssc] .ssc-workspace .ssc-chapter-heading h2{font-size:18px;line-height:1.3;margin:0;overflow-wrap:anywhere}
+html[data-exam=ssc] .ssc-workspace .ssc-chapter-heading>a{display:inline-flex;align-items:center;min-height:44px;margin:0;flex:none}
+html[data-exam=ssc] .ssc-workspace .ssc-topic-chooser{border:1px solid var(--line);border-radius:var(--ds-radius,9px);margin:0 0 10px;min-width:0;background:var(--paper)}
+html[data-exam=ssc] .ssc-workspace .ssc-topic-chooser>summary{display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 10px;list-style:none;cursor:pointer;font-weight:650;font-size:13px}
+html[data-exam=ssc] .ssc-workspace .ssc-topic-chooser>summary::-webkit-details-marker{display:none}
+html[data-exam=ssc] .ssc-workspace .ssc-topic-chooser>summary::after{content:"›";color:var(--ds-action-ink,var(--link));font-size:19px;line-height:1}
+html[data-exam=ssc] .ssc-workspace .ssc-topic-chooser[open]>summary::after{content:"⌄"}
+html[data-exam=ssc] .ssc-workspace .ssc-topic-selection{margin-left:auto;text-align:right;color:var(--muted);font-size:12px;overflow-wrap:anywhere;min-width:0}
+html[data-exam=ssc] .ssc-workspace .ssc-topic-chooser>.chapter-grid{padding:0 8px 8px}
+html[data-exam=ssc] .ssc-workspace .ssc-topic-current{outline:1px solid var(--ds-focus,var(--accent));outline-offset:-1px;background:var(--ds-action-subtle,var(--accent-bg))}
+html[data-exam=ssc] .ssc-workspace .ssc-practice-reader{display:grid;gap:8px;padding:12px;background:var(--paper);border:1px solid var(--line);border-radius:12px;min-width:0}
+html[data-exam=ssc] .ssc-practice-heading,html[data-exam=ssc] .ssc-practice-meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+html[data-exam=ssc] .ssc-practice-heading{justify-content:space-between}
+html[data-exam=ssc] .ssc-practice-heading h2{font-size:16px;margin:0;line-height:1.35}
+html[data-exam=ssc] .ssc-practice-count{font-size:12px;color:var(--muted);font-weight:650;font-variant-numeric:tabular-nums}
+html[data-exam=ssc] .ssc-practice-meta .difficulty-label{font-size:11px}
+html[data-exam=ssc] .ssc-practice-reader .ssc-question-stem{margin:2px 0;font-size:clamp(15px,2vw,17px);line-height:1.5;color:var(--ink);font-weight:650;overflow-wrap:anywhere;scroll-margin-top:90px}
+html[data-exam=ssc] .ssc-practice-options{display:grid;gap:6px;min-width:0;margin:0;padding:0;border:0}
+html[data-exam=ssc] .ssc-practice-options>legend{font-size:12px;font-weight:650;color:var(--muted);margin-bottom:5px;padding:0}
+html[data-exam=ssc] .ssc-practice-options>.quiz-option{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-height:52px;margin:0;padding:7px 10px;border:1px solid var(--line);border-radius:var(--ds-radius,9px);font-size:14px;line-height:1.5;background:var(--paper);min-width:0}
+html[data-exam=ssc] .ssc-practice-options>.quiz-option input{width:20px;height:20px;margin:0;flex:none;accent-color:var(--ds-action,var(--accent))}
+html[data-exam=ssc] .ssc-practice-options>.quiz-option .ssc-option-text{flex:1 1 150px;min-width:0;overflow-wrap:anywhere}
+html[data-exam=ssc] .ssc-practice-options>.quiz-option:has(input:checked){background:var(--ds-action-subtle,var(--accent-bg));border-color:var(--ds-action-border,var(--accent))}
+html[data-exam=ssc] .ssc-practice-options>.quiz-option.correct-choice{background:var(--good-bg);border-color:var(--good);color:var(--good)}
+html[data-exam=ssc] .ssc-practice-options>.quiz-option.wrong-choice{background:var(--bad-bg);border-color:var(--bad);color:var(--bad)}
+html[data-exam=ssc] .ssc-practice-options>.quiz-option:has(input:disabled){cursor:default}
+html[data-exam=ssc] .ssc-answer-outcome{font-size:11px;line-height:1.3;font-weight:750}
+html[data-exam=ssc] .ssc-practice-actions,html[data-exam=ssc] .ssc-practice-navigation{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
+html[data-exam=ssc] .ssc-practice-navigation{justify-content:space-between;border-top:1px solid var(--line);padding-top:4px}
+html[data-exam=ssc] .ssc-practice-reader .ssc-practice-action{isolation:isolate;position:relative;display:inline-flex;justify-content:center;align-items:center;min-height:44px;padding:6px 12px;background:transparent;border:0;color:var(--ds-on-action,#fff);font:inherit;font-size:12px;font-weight:700;line-height:1.3;border-radius:var(--ds-radius,9px)}
+html[data-exam=ssc] .ssc-practice-reader .ssc-practice-action::before{content:"";position:absolute;inset:6px 0;z-index:-1;border-radius:var(--ds-radius,9px);background:var(--ds-action,var(--accent));border:1px solid var(--ds-action-border,var(--accent));pointer-events:none}
+html[data-exam=ssc] .ssc-practice-reader .ssc-practice-action:disabled{opacity:.55;cursor:default}
+html[data-exam=ssc] .ssc-practice-reader .ssc-practice-secondary{color:var(--ink)}
+html[data-exam=ssc] .ssc-practice-reader .ssc-practice-secondary::before{background:var(--paper);border-color:var(--line)}
+html[data-exam=ssc] .ssc-practice-feedback:empty{display:none}
+html[data-exam=ssc] .ssc-practice-feedback{border:1px solid var(--line);border-radius:9px;padding:9px 11px;background:var(--bg);font-size:13px;overflow-wrap:anywhere}
+html[data-exam=ssc] .ssc-practice-feedback[data-outcome=correct]{background:var(--good-bg);border-color:var(--good);color:var(--good)}
+html[data-exam=ssc] .ssc-practice-feedback[data-outcome=incorrect]{background:var(--bad-bg);border-color:var(--bad);color:var(--bad)}
+html[data-exam=ssc] .ssc-practice-feedback p{margin:5px 0 0;color:var(--ink);line-height:1.55}
+html[data-exam=ssc] .ssc-practice-reader .ssc-prior-practice{font-size:11px;margin:0}
+html[data-exam=ssc] .ssc-practice-reader .ssc-practice-action:focus-visible,html[data-exam=ssc] .ssc-topic-chooser>summary:focus-visible{outline:2px solid var(--ds-focus,var(--accent));outline-offset:2px}
+@media(hover:hover) and (pointer:fine){
+ html[data-exam=ssc] .ssc-practice-reader .ssc-practice-action:not(:disabled):hover::before{background:var(--ds-action-hover,var(--accent))}
+ html[data-exam=ssc] .ssc-practice-reader .ssc-practice-secondary:not(:disabled):hover::before{background:var(--ds-action-subtle,var(--accent-bg))}
+ html[data-exam=ssc] .ssc-practice-options>.quiz-option:not(:has(input:disabled)):hover{border-color:var(--ds-focus,var(--accent))}
+}
+@media(prefers-reduced-motion:no-preference){
+ html[data-exam=ssc] .ssc-practice-reader .ssc-practice-action::before,html[data-exam=ssc] .ssc-practice-options>.quiz-option{transition:background-color 150ms ease-out,border-color 150ms ease-out,transform 150ms ease-out}
+ html[data-exam=ssc] .ssc-practice-reader .ssc-practice-action:not(:disabled):active::before{transform:scale(.98)}
+}
+@media(max-width:700px){html[data-exam=ssc] .ssc-workspace .ssc-practice-reader{padding:9px;gap:7px}html[data-exam=ssc] .ssc-practice-reader .ssc-practice-action{padding-inline:10px}html[data-exam=ssc] .ssc-practice-options>.quiz-option{padding:7px 8px}}
