@@ -1,0 +1,212 @@
+[
+  {
+    "id": "CHN-M05-20261228-041",
+    "difficulty": "Easy",
+    "key": "A",
+    "objective": "Purpose of NPHCE",
+    "stem": "A village health worker is planning services for older residents, including health education, disease assessment and rehabilitation. Which Indian programme directly addresses these needs?",
+    "options": [
+      "National Programme for Health Care of the Elderly",
+      "National Deworming Day",
+      "National Programme for Control of Blindness and Visual Impairment",
+      "National Leprosy Eradication Programme"
+    ],
+    "rationales": [
+      "NPHCE supports a broad range of preventive, treatment, rehabilitative and home-based services for older people.",
+      "National Deworming Day addresses worm infections among eligible children and adolescents.",
+      "The blindness programme focuses on eye health and visual impairment rather than comprehensive elderly care.",
+      "The leprosy programme focuses on detection, treatment and prevention of disability from leprosy."
+    ],
+    "source": "https://dghs.mohfw.gov.in/national-programme-for-the-health-care-of-the-elderly.php",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-042",
+    "difficulty": "Medium",
+    "key": "B",
+    "objective": "NPHCE PHC geriatric clinic",
+    "stem": "A PHC under the NPHCE is planning a regular clinic for older adults. Which service arrangement best matches the programme's operational guidance?",
+    "options": [
+      "Provide only referrals to the district hospital without assessing patients",
+      "Arrange a weekly geriatric clinic led by a trained medical officer for routine assessment and simple investigations",
+      "Use the clinic only for people who already have an established disability",
+      "Limit the clinic to health lectures without assessment or treatment"
+    ],
+    "rationales": [
+      "Primary care should assess and manage appropriate conditions and refer when needed.",
+      "The guidance includes a weekly clinic for assessment, simple investigations and appropriate further care or referral.",
+      "The programme includes prevention and health assessment before disability becomes established.",
+      "Education is important but the PHC clinic also provides medical assessment and care."
+    ],
+    "source": "https://www.nhm.gov.in/index1.php?lang=1&level=2&lid=605&sublinkid=1046",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-043",
+    "difficulty": "Difficult",
+    "key": "C",
+    "objective": "NPHCE stepped referral",
+    "stem": "An older adult attending a PHC has mobility impairment after a stable chronic illness. The primary team identifies a need for more detailed medical assessment and physiotherapy available at the CHC, with no current indication for tertiary care. Which referral plan best matches the NPHCE service pathway?",
+    "options": [
+      "Send directly to the regional geriatric centre because rehabilitation is available only at tertiary level",
+      "Continue primary care alone until the patient develops severe complications",
+      "Link to the CHC for indicated assessment and rehabilitation, with higher-level referral if specialist needs emerge",
+      "Transfer to the district geriatric ward for admission regardless of functional needs"
+    ],
+    "rationales": [
+      "The programme provides rehabilitation at appropriate intermediate levels; not every patient requires tertiary referral.",
+      "Deferring needed care can allow disability to worsen.",
+      "The CHC functions as a first referral level and offers rehabilitation services. Further referral depends on individual needs and local service capability.",
+      "Admission should be based on assessed clinical needs, not older age or referral alone."
+    ],
+    "source": "https://www.mohfw.gov.in/sites/default/files/52386925Operational%20Guidelines%20for%20NPHCE_0.pdf#page=17",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-044",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "NPHCE caregiver education",
+    "stem": "An older person has difficulty attending the health centre because of reduced mobility. A trained health worker visits the person's home under the elderly-care programme. Which activity is appropriate?",
+    "options": [
+      "Ask the family to stop all care until a hospital review",
+      "Provide only information about the date of the next clinic",
+      "Teach only the neighbours, leaving the person and caregiver out",
+      "Teach the older person and family practical ways to support daily care and healthy ageing"
+    ],
+    "rationales": [
+      "The family can provide appropriate care at home with support and guidance.",
+      "Clinic information is helpful but does not replace home-based care education.",
+      "The older person and their caregivers should be involved in the education that affects them.",
+      "Home visits provide opportunities to teach healthy practices and help family members care for an older person safely."
+    ],
+    "source": "https://www.nhm.gov.in/index1.php?lang=1&level=2&lid=605&sublinkid=1046",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-045",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "Social participation barrier assessment",
+    "stem": "An older adult says she enjoys a local craft group but stopped attending because the hall has steps and transport costs are difficult. She wants to return. Which care-plan action best responds to her needs?",
+    "options": [
+      "Explore accessible transport or meeting arrangements with her and coordinate available local support",
+      "Recommend solitary activities without asking her preference",
+      "Persuade her to accept the present arrangement because attendance is important",
+      "Record her nonattendance as a lack of motivation"
+    ],
+    "rationales": [
+      "The desired activity is known. Addressing specific accessibility and cost barriers can help the person participate in a meaningful way.",
+      "Solitary activities may be suitable for someone who prefers them but do not address this person's expressed goal.",
+      "Encouragement alone cannot overcome the physical and financial barriers.",
+      "The barriers are practical, so labeling the person as unmotivated misrepresents the situation."
+    ],
+    "source": "https://cdn.who.int/media/docs/default-source/mca-documents/ageing/icope-training-programme/revised-modules-19-may-2025/who-icope_m14_social-care-and-support_fg.pdf#page=11",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-046",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Financial elder abuse",
+    "stem": "During a community visit, a competent older adult reports that a trusted relative regularly takes her pension money without her consent for the relative's own use. Which type of harm does this illustrate?",
+    "options": [
+      "Social isolation",
+      "Financial abuse",
+      "Normal financial dependence",
+      "Accidental physical injury"
+    ],
+    "rationales": [
+      "Social isolation refers to a lack of adequate social relationships, not unauthorized taking of money.",
+      "Financial abuse includes misuse or exploitation of an older person's money or property. The disclosure deserves appropriate safeguarding assessment.",
+      "Receiving help or depending on relatives does not justify taking money without consent.",
+      "The reported harm concerns financial exploitation rather than an accidental injury."
+    ],
+    "source": "https://www.who.int/activities/preventing-elder-abuse",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-047",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "Loneliness and social isolation",
+    "stem": "An older adult has daily contact with relatives and neighbours but reports feeling deeply disconnected because the relationships do not provide the companionship he wants. Which concept best describes the distress expressed?",
+    "options": [
+      "Objective social isolation, based only on number of contacts",
+      "Voluntary solitude, because he has family contact",
+      "Loneliness, reflecting unmet desired social connection",
+      "Physical dependency, because he is older"
+    ],
+    "rationales": [
+      "The person has regular contacts. Their count alone cannot explain the distress described.",
+      "Voluntary solitude is a chosen state and need not cause distress.",
+      "Loneliness is a subjective feeling when existing relationships do not meet the person's desired connection, even when frequent contacts exist.",
+      "Age and relationship dissatisfaction do not establish physical dependence."
+    ],
+    "source": "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-048",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "Respectful older adult communication",
+    "stem": "A community nurse meets an older adult who can understand and participate in a health discussion. Which communication style shows respect?",
+    "options": [
+      "Use baby talk to make the explanation friendly",
+      "Discuss the person's health only with the accompanying relative",
+      "Assume the person does not want to make decisions because of age",
+      "Speak directly to the person using respectful adult language"
+    ],
+    "rationales": [
+      "Infantilizing language can undermine dignity even when intended kindly.",
+      "A capable person should be involved directly unless they prefer another arrangement.",
+      "Old age alone does not establish inability or unwillingness to decide.",
+      "Respectful communication recognizes the person's dignity, preferences and ability to participate."
+    ],
+    "source": "https://iris.who.int/bitstream/handle/10665/380175/9789240103726-eng.pdf#page=52",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-049",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "Regional geriatric centre functions",
+    "stem": "A district health team asks what additional role NPHCE regional geriatric centres have beyond providing specialist referrals. Which activity matches their purpose?",
+    "options": [
+      "Develop geriatric workforce skills and support research",
+      "Replace routine PHC home visits with tertiary appointments",
+      "Restrict geriatric training to nonclinical staff",
+      "Withdraw rehabilitation services at lower levels"
+    ],
+    "rationales": [
+      "The centres support specialist care and strengthen geriatric knowledge and skilled health personnel through training and research.",
+      "Routine community services remain necessary and should not be replaced by distant tertiary visits.",
+      "The programme specifically supports training health personnel and medical professionals.",
+      "Lower levels need rehabilitation as part of an integrated service pathway."
+    ],
+    "source": "https://www.mohfw.gov.in/sites/default/files/NPHCE.pdf#page=3",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-050",
+    "difficulty": "Difficult",
+    "key": "B",
+    "objective": "Social connection outcome assessment",
+    "stem": "A community programme reports that attendance at weekly social gatherings for older adults has doubled. The nurse wants to assess whether meaningful social connection has improved, not simply the number of participants. Which additional evaluation is strongest?",
+    "options": [
+      "Compare attendance only at different venues",
+      "Assess relationships and contact frequency, support exchanged, and participants' experience of relationship quality",
+      "Count all attendees as people whose loneliness has resolved",
+      "Measure how many invitations were printed before each event"
+    ],
+    "rationales": [
+      "Comparing attendance measures reach without showing the nature or benefit of participants' relationships.",
+      "Social connection includes the structure of relationships, their supportive function and their quality. Measuring these aspects provides more insight than attendance alone.",
+      "Attendance does not demonstrate that a person's subjective distress has resolved.",
+      "Printing invitations measures programme activity rather than social connection."
+    ],
+    "source": "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+    "status": "Provisional; active and held semantic screen pending"
+  }
+]
