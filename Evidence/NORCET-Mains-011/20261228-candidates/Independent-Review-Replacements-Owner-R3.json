@@ -1,0 +1,264 @@
+{
+  "status": "Evidence-only round 3 replacement proposals, not activated; independent clinical and final whole-paper review required",
+  "sourceBoardCommit": "06024b5a3f09821c408798446bedbe7ce71895ca",
+  "latestMain": "62bb050b4b237ec7cbedb1a4bf1f7b18cd9adcae",
+  "sourceBoardArtifact": 18043373147,
+  "screenedActiveArchiveKeyedOccurrences": 40629,
+  "screenedExternalHeldPeer": 3768,
+  "screenedSurvivingFinalPaper": 130,
+  "ownCandidateCount": 10,
+  "originalCheckpoint": "84538b171b8c9e5fd6fc8ba73c033af91afb416e",
+  "sourceReview": "Final stem and answer exact active/archive 38,229 normalized question-bank records plus 2,400 raw questions from 15 Mains papers; top5 plus targeted regex, case-only Q71 and ENFit flush Q81 top8 with zero targeted matches. Drafted alternatives rejected if already tested, including generic enteral connector incompatibility, ABPM, nontargeted lead-sampling, food nutrient conversion and common EHR safety. Q49 BLRV population meaning distinct from confirmation/treatment; Q50 supplemental magnesium UL excludes food and includes medicines distinct elemental mass; Q57 results follow-up distinct collection/transfusion/consent; Q64 specific RA-RL ECG switch distinct RA-LA and generic artifact; Q71 case discard after infection distinct routine replacement and daily lens disposal; Q81 separate post-med flush syringe distinct filling adapter, clearing excess moat, air bubbles and tube flush pressure; Q83 no-added-sugar energy actual portions distinct total sugar accounting/serving normalization; Q84 specific nirsevimab live and non-live vaccine interval exception distinct antibody-containing blood products; Q85 authorized adolescent proxy confidentiality distinct generic record access; Q87 normal gradient under presinusoidal portal hypertension distinct elevated free/wedged pressure from cardiac congestion. Same original ids, chapters and difficulties, correct answer first. Broad-held 3,768 external including hypothermia and 130 surviving final candidate rows screened by urgent; all10 distinct on objective review, Q71/Q81 final case-only and separate flush syringe top5 + targeted regex clear. Exact worker R3 ten cross-checked with all ten owner topics; no overlap. English R3 final exact scope pending before combined assembly.",
+  "replacements": [
+    {
+      "candidate": "NM11-049",
+      "replacesTopic": "Plan withdrawal strategy when tube feeding chosen for faltering growth",
+      "reason": "R1 composite candidate failed exact board learning-objective review; genuinely new objective authored and screened.",
+      "selected": {
+        "id": "NM11-049",
+        "d": "E",
+        "chapter": "Child-Health-Nursing",
+        "topic": "Meaning of CDC childhood blood lead reference value",
+        "stem": "A nurse explains the US CDC blood lead reference value to parents. What does this statistical reference value mean?",
+        "opts": [
+          "It identifies children whose blood lead level is higher than most young children in the reference population, rather than defining a safe level.",
+          "It marks the level below which lead cannot affect child development.",
+          "It is the threshold at which every child must receive chelation therapy.",
+          "It measures the amount of lead present in the child's household dust."
+        ],
+        "rationales": [
+          "The reference is based on the upper 2.5% of blood lead measurements among US children aged 1–5 years. It identifies unusually high exposure; even lower exposure can be harmful.",
+          "No safe blood lead level has been established for children. A result below the reference value does not guarantee absence of harm.",
+          "Chelation requires separate clinical criteria and specialist decisions; the reference value is an exposure comparison, not a treatment threshold.",
+          "The reference uses blood measurements, not household environmental measurements."
+        ],
+        "src": "https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html"
+      }
+    },
+    {
+      "candidate": "NM11-050",
+      "replacesTopic": "Acute-phase inflammation changes circulating zinc and copper during parenteral nutrition",
+      "reason": "R1 composite candidate failed exact board learning-objective review; genuinely new objective authored and screened.",
+      "selected": {
+        "id": "NM11-050",
+        "d": "D",
+        "chapter": "Nutrition-and-Dietetics",
+        "topic": "Evaluate cumulative supplemental magnesium against the US upper intake level",
+        "stem": "A healthy adult reports 280 mg magnesium per day from food, 180 mg elemental magnesium from a supplement and 200 mg magnesium from a nonprescription medicine. Under the US Food and Nutrition Board upper limit for supplemental magnesium, which calculation should inform the nurse's medication and supplement review?",
+        "opts": [
+          "380 mg from supplements and medication, which is 30 mg above the adult upper limit.",
+          "660 mg from all sources, which is 310 mg above the supplemental upper limit.",
+          "180 mg from supplements only, which is 170 mg below the upper limit.",
+          "280 mg from food only, which is 70 mg below the upper limit."
+        ],
+        "rationales": [
+          "Add magnesium from supplements and medicines: 180 + 200 = 380 mg. The adult upper limit for these sources is 350 mg/day, so the reported exposure is 30 mg higher. Review this with the clinician or pharmacist; it does not automatically prove toxicity.",
+          "The total intake is 660 mg, but naturally occurring food magnesium is not included in this particular supplemental upper limit.",
+          "The medicine supplies another 200 mg magnesium and must be included. Omitting it underestimates intake from non-food sources.",
+          "The 280 mg from food does not enter this supplemental upper-limit calculation."
+        ],
+        "src": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/"
+      }
+    },
+    {
+      "candidate": "NM11-057",
+      "replacesTopic": "Pneumococcal neonatal meningitis primary immunodeficiency assessment",
+      "reason": "R1 composite candidate failed exact board learning-objective review; genuinely new objective authored and screened.",
+      "selected": {
+        "id": "NM11-057",
+        "d": "M",
+        "chapter": "Neonatal-Nursing",
+        "topic": "Follow-up missing newborn blood spot result by 6 weeks",
+        "stem": "A baby in the England newborn blood spot screening programme is seven weeks old. The parents have not received any result and the infant appears well. What should the health visitor do?",
+        "opts": [
+          "Check the outstanding result with the screening or child health service, tell the family the result and ensure it is recorded.",
+          "Assume the screen was normal because the infant appears healthy.",
+          "Wait until the routine first birthday review unless symptoms develop.",
+          "Repeat all newborn tests immediately without checking whether the original result exists."
+        ],
+        "rationales": [
+          "The programme expects parents to receive the result by six weeks and the health visitor to ensure documentation. An outstanding result needs active follow-up, because appearing well does not confirm screening status.",
+          "Some screened disorders may initially have no obvious symptoms. A missing result is not a normal result.",
+          "Delaying until a later routine appointment risks missed follow-up.",
+          "A repeat may be necessary if the original sample or result is unavailable, but first establish what happened to the existing screen through the programme pathway."
+        ],
+        "src": "https://www.gov.uk/government/publications/health-professional-handbook-newborn-blood-spot-screening/3-results-and-records"
+      }
+    },
+    {
+      "candidate": "NM11-064",
+      "replacesTopic": "ABPM diagnostic daytime reading validity independent of nighttime readings",
+      "reason": "R1 composite candidate failed exact board learning-objective review; genuinely new objective authored and screened.",
+      "selected": {
+        "id": "NM11-064",
+        "d": "D",
+        "chapter": "Cardiovascular-System",
+        "topic": "Recognize right arm/right leg ECG electrode transposition from lead II near-flat and lead I/III inverse symmetry",
+        "stem": "During recording of a 12-lead ECG, a clinically stable adult has a regular palpable pulse. The tracing has almost no voltage in lead II, while leads I and III have approximately equal but opposite deflections. The previous ECG did not show this pattern. Which recording error should the nurse specifically consider while verifying electrode placement and obtaining a repeat tracing?",
+        "opts": [
+          "Transposition of the right arm and right leg electrode leads.",
+          "Transposition of the right arm and left arm electrode leads.",
+          "Transposition of the left arm and left leg electrode leads.",
+          "Exchange of the left leg and right leg electrode leads only."
+        ],
+        "rationales": [
+          "Lead II normally records the potential difference between the right arm and left leg. If the right arm wire is connected to the right leg, it instead records between the legs, where the potential difference is very small. The inverse relationship between leads I and III further suggests this error. Verify all electrode locations, repeat the recording and promptly communicate findings; do not dismiss symptoms as artifact.",
+          "Right and left arm transposition typically inverts lead I and interchanges II and III. It does not characteristically make only lead II nearly flat.",
+          "Left arm and left leg transposition tends to invert lead III and interchange I and II. It is a different tracing pattern.",
+          "Swapping only the two leg leads often causes little noticeable change because their potentials are similar. It does not explain this characteristic pattern."
+        ],
+        "src": "https://www.ahajournals.org/doi/pdf/10.1161/circulationaha.106.180200#page=13"
+      }
+    },
+    {
+      "candidate": "NM11-071",
+      "replacesTopic": "Urgent ENT review for immunocompromised adult with nonresponding painful ear discharge and hearing loss",
+      "reason": "R1 composite candidate failed exact board learning-objective review; genuinely new objective authored and screened.",
+      "selected": {
+        "id": "NM11-071",
+        "d": "M",
+        "chapter": "Eye-and-ENT-Nursing",
+        "topic": "Prevent reinfection by discarding disposable storage case used during infectious conjunctivitis",
+        "stem": "An adult has recovered from infectious conjunctivitis and the eye clinician has cleared a return to contact lens wear. The patient has new lenses, but still has the disposable storage case used during the infection. Which advice is appropriate?",
+        "opts": [
+          "Discard the disposable case used during infection and use a new case.",
+          "Reuse the case because the replacement lenses are new.",
+          "Wait until the usual three-month case replacement interval before discarding it.",
+          "Rinse the used disposable case with tap water before using it again."
+        ],
+        "rationales": [
+          "A disposable case used during infectious conjunctivitis may carry organisms and should be discarded, even if the patient has recovered and now has new lenses. This is separate from the routine case replacement schedule.",
+          "New lenses do not remove contamination from a case used during infection.",
+          "The routine schedule for replacing a reusable case does not justify keeping a disposable product used during infectious conjunctivitis.",
+          "Tap water is not appropriate for contact lens case disinfection and does not make a contaminated disposable case suitable for reuse."
+        ],
+        "src": "https://www.cdc.gov/conjunctivitis/prevention/index.html"
+      }
+    },
+    {
+      "candidate": "NM11-081",
+      "replacesTopic": "Post-pyloric enteral access when upper gastrointestinal function impaired",
+      "reason": "R1 composite candidate failed exact board learning-objective review; genuinely new objective authored and screened.",
+      "selected": {
+        "id": "NM11-081",
+        "d": "M",
+        "chapter": "Nutrition-and-Dietetics",
+        "topic": "Use separate flush syringe with ENFit low-dose tip enteral medicine device",
+        "stem": "A nurse administers a very small prescribed enteral medicine dose using an ENFit low-dose-tip syringe. The medicine has been delivered according to the device instructions. The nurse must now perform the prescribed compatible flush via the feeding tube. Which equipment choice addresses the FDA-identified risk of unexpectedly delivering liquid retained in the dose syringe tip?",
+        "opts": [
+          "Use a separate new appropriate enteral syringe for the flush.",
+          "Refill the same medicine-dose syringe with flush liquid because the dose barrel is empty.",
+          "Use an intravenous syringe and an adapter to flush through the enteral connector.",
+          "Omit the prescribed flush whenever a low-dose-tip syringe has been used."
+        ],
+        "rationales": [
+          "FDA's low-dose-tip syringe safety communication advises a new syringe for the flush after medication. Residual liquid in the tip's dead space can otherwise be delivered unintentionally when the same syringe is refilled and flushed. Follow the device instructions and prescribed flush volume.",
+          "An apparently empty barrel does not prove that the tip's dead space contains no medicine; refilling the same syringe can deliver excess medicine.",
+          "An IV syringe or universal adapter could create a wrong-route connection. Use compatible enteral equipment only.",
+          "The correct response is to use an appropriate separate device for the prescribed flush, not omit the flush without clinical review."
+        ],
+        "src": "https://www.fda.gov/media/152862/download?attachment=#page=1"
+      }
+    },
+    {
+      "candidate": "NM11-083",
+      "replacesTopic": "Community oral and enteral nutrition monitoring interval conditional on stability",
+      "reason": "R1 composite candidate failed exact board learning-objective review; genuinely new objective authored and screened.",
+      "selected": {
+        "id": "NM11-083",
+        "d": "M",
+        "chapter": "Nutrition-and-Dietetics",
+        "topic": "Interpret no-added-sugar claims using actual energy per chosen portion",
+        "stem": "At a nutrition education session, a patient plans to eat an entire two-serving snack labeled 'no added sugar' (135 kcal per serving), instead of a one-serving regular snack (240 kcal per package). Which comparison is accurate for the planned portions?",
+        "opts": [
+          "The no-added-sugar snack provides 270 kcal, which is 30 kcal more than the regular snack.",
+          "The no-added-sugar snack provides 135 kcal in the entire package because no added sugar means calories are counted only once.",
+          "Both snacks provide 240 kcal because the claim changes sugar content but never energy.",
+          "The no-added-sugar snack provides zero energy because sugar was not added."
+        ],
+        "rationales": [
+          "Two servings contain 2 × 135 = 270 kcal, compared with 240 kcal for the other whole package. A no-added-sugar claim is not a calorie-free claim. Compare actual label energy and the quantity eaten alongside other nutritional needs.",
+          "135 kcal is per serving, not per whole package. Eating two servings doubles the stated energy.",
+          "A claim alone does not establish equivalent energy; actual calories and portions must be compared.",
+          "Food can provide energy from naturally occurring sugars, starch, protein or fat even when sugars are not added."
+        ],
+        "src": "https://www.fda.gov/media/135300/download?attachment=#page=2"
+      }
+    },
+    {
+      "candidate": "NM11-084",
+      "replacesTopic": "Carry and share written drug allergy information at healthcare encounters",
+      "reason": "R1 composite candidate failed exact board learning-objective review; genuinely new objective authored and screened.",
+      "selected": {
+        "id": "NM11-084",
+        "d": "E",
+        "chapter": "Immunology-Allergy-and-Rheumatology",
+        "topic": "Passive RSV antibody does not require routine vaccine spacing",
+        "stem": "An infant has received nirsevimab to prevent severe respiratory syncytial virus disease. According to US CDC vaccination guidance, does this antibody product itself require postponing the infant's otherwise indicated routine vaccine?",
+        "opts": [
+          "No, nirsevimab does not require a waiting interval before or after routine live or non-live vaccines.",
+          "Yes, every vaccine must be delayed for six months after nirsevimab.",
+          "Yes, only live vaccines must be omitted permanently after nirsevimab.",
+          "No, but nirsevimab replaces all the infant's routine vaccines."
+        ],
+        "rationales": [
+          "Nirsevimab is a monoclonal antibody directed against RSV. CDC guidance does not require an interval between it and routine live or non-live vaccines. Routinely indicated vaccines should still be given according to their schedule and individual clinical considerations.",
+          "The interval rules for certain antibody-containing blood products cannot automatically be applied to nirsevimab.",
+          "Nirsevimab does not permanently contraindicate live vaccines. Assess other contraindications to each vaccine as usual.",
+          "Protection against RSV does not establish active protection against other infections, so routine vaccines remain necessary."
+        ],
+        "src": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/infants-young-children.html"
+      }
+    },
+    {
+      "candidate": "NM11-085",
+      "replacesTopic": "Distinct visible electronic drug-allergy status versus other adverse drug reactions",
+      "reason": "R1 composite candidate failed exact board learning-objective review; genuinely new objective authored and screened.",
+      "selected": {
+        "id": "NM11-085",
+        "d": "E",
+        "chapter": "Professional-Ethics-Law-and-Informatics",
+        "topic": "Electronic health portal proxy access respects adolescent confidentiality",
+        "stem": "A hospital configures its electronic patient portal for adolescents whose parents may also use caregiver proxy accounts. What safety and privacy feature is appropriate?",
+        "opts": [
+          "Separate patient and authorized proxy access with privacy controls reflecting the applicable adolescent confidentiality rules.",
+          "Give every parent the adolescent's own login details so their access is identical.",
+          "Permit proxy users to bypass confidentiality settings because they belong to the family.",
+          "Disable all privacy settings whenever a proxy user logs in."
+        ],
+        "rationales": [
+          "Separate access allows the health service to apply the proper permissions for a parent or guardian and protect information that must remain confidential under applicable law and policy. The authorized proxy and patient do not have to see identical records.",
+          "Sharing the adolescent's own credentials removes the ability to manage different permissions and undermines security.",
+          "Being related to the patient does not automatically remove confidentiality protections.",
+          "Confidentiality settings should continue to work for proxy access, rather than being turned off."
+        ],
+        "src": "https://healthit.gov/wp-content/uploads/2025/06/SAFER-Guide-1.-Clinical-Communication-Final.pdf#page=14"
+      }
+    },
+    {
+      "candidate": "NM11-087",
+      "replacesTopic": "MELD monitoring in compensated cirrhosis and complication-risk threshold",
+      "reason": "R1 composite candidate failed exact board learning-objective review; genuinely new objective authored and screened.",
+      "selected": {
+        "id": "NM11-087",
+        "d": "D",
+        "chapter": "Hepatobiliary-and-Pancreatic-System",
+        "topic": "Normal HVPG does not exclude presinusoidal portal hypertension",
+        "stem": "A patient has prominent splenomegaly and endoscopically confirmed oesophageal varices. Liver synthetic function is preserved. The free hepatic venous pressure is 6 mm Hg and the wedged pressure is 8 mm Hg. Which interpretation should the nurse recognize when the specialist continues investigating a presinusoidal cause of portal hypertension?",
+        "opts": [
+          "The hepatic venous pressure gradient is 2 mm Hg, but a presinusoidal obstruction may produce portal hypertension despite a low gradient measured this way.",
+          "The gradient is 14 mm Hg, which proves the patient has cirrhosis.",
+          "The gradient is 2 mm Hg, so the presence of portal hypertension is excluded and all investigations can stop.",
+          "The gradient is 6 mm Hg because only the free pressure is used; the varices must have a cardiac cause."
+        ],
+        "rationales": [
+          "The gradient is wedged minus free pressure, 8 − 6 = 2 mm Hg. In presinusoidal disease the wedged hepatic pressure can underestimate the pressure upstream of the sinusoids. Portal hypertension can therefore exist despite a normal measured gradient; known varices justify further evaluation.",
+          "Adding the two pressures is incorrect. A pressure gradient also cannot by itself establish cirrhosis as the cause.",
+          "A normal gradient does not exclude presinusoidal portal hypertension, especially when clinical evidence of portal hypertension is already present.",
+          "The free pressure alone is not the gradient, and these data do not establish a cardiac cause."
+        ],
+        "src": "https://www.aasld.org/liver-fellow-network/core-series/why-series/why-it-important-think-about-non-cirrhotic-portal"
+      }
+    }
+  ]
+}
