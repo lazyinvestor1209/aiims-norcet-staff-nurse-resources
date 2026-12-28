@@ -1,6 +1,6 @@
 # NORCET Mains full-syllabus series
 
-**Status:** Papers 001–008 have been published and production-verified. Paper 009 v2 replaces 15 confirmed repeated objectives while retaining the other 145 question blocks unchanged. The exact earlier version remains available for existing attempts and saved results. The corrected 160-question active paper is pinned by its reviewed digest; production verification is pending. Further papers remain planned.
+**Status:** Papers 001–008 have been published and production-verified. Paper 009 v2 replaces 15 confirmed repeated objectives while retaining the other 145 question blocks unchanged. The exact earlier version remains available for existing attempts and saved results. The corrected 160-question active paper is pinned by its reviewed digest; production verification is pending. Paper 010 is a complete, independently reviewed 160-item original paper with its exact release digest pinned; publication verification is pending. Further papers remain planned.
 
 ## Current exam pattern
 
@@ -33,5 +33,6 @@ Only independently authored, clinically sourced, fully reviewed and duplicate-sc
 | [NORCET-Mains-Test-Series-007-160.md](NORCET-Mains-Test-Series-007-160.md) | 160 | Published |
 | [NORCET-Mains-Test-Series-008-160.md](NORCET-Mains-Test-Series-008-160.md) | 160 | Published and verified |
 | [NORCET-Mains-Test-Series-009-160-v2.md](NORCET-Mains-Test-Series-009-160-v2.md) | 160 | Corrected active version; 15 replacement objectives, 145 unchanged items; exact review digest pinned, production verification pending. Earlier path `NORCET-Mains-Test-Series-009-160.md` and signature `cb18662f-160` remain archived for existing attempt and review access only; no additional active question count. |
-| NORCET-Mains-Test-Series-010–050 | 160 each | Planned; 010 candidate claim reserved |
+| [NORCET-Mains-Test-Series-010-160.md](NORCET-Mains-Test-Series-010-160.md) | 160 | Complete reviewed source; exact digest pinned, publication verification pending |
+| NORCET-Mains-Test-Series-011–050 | 160 each | Planned |
 | NORCET-Mains-Test-Series-051–100 | 160 each | Stretch goal, unassigned |
