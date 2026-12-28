@@ -1,0 +1,59 @@
+{
+  "status": "Candidate only; further calibration and peer review mandatory",
+  "candidates": [
+    {
+      "position": 41,
+      "topic": "Suspected cervical dystonia routine imaging",
+      "stem": "A person has persistent twisting of the neck, clinically suspected to be cervical dystonia. No additional neurological signs or features suggest an alternative structural problem. What does NICE NG127 advise about routine cervical imaging to evaluate the suspected dystonia?",
+      "correct": "Do not routinely arrange cervical imaging for suspected dystonia",
+      "distractors": [
+        "Arrange cervical radiographs as the diagnostic requirement",
+        "Arrange cervical MRI before any specialist assessment",
+        "Arrange CT of the neck to confirm abnormal muscle contraction"
+      ],
+      "rationales": [
+        "Cervical dystonia is assessed clinically. The guideline advises against cervical imaging solely to evaluate suspected dystonia; the specialist can investigate other indicated conditions.",
+        "Radiographs do not establish the characteristic involuntary muscle activity.",
+        "Routine MRI before referral is not required for the stated presentation and can delay appropriate specialist care.",
+        "CT does not confirm the clinical pattern of dystonia."
+      ],
+      "source": "https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16"
+    },
+    {
+      "position": 52,
+      "topic": "Patient choice about observers in consultation",
+      "stem": "Before an adult patient's private consultation, a student nurse joins the team solely to observe. The patient appears unsure about the student's presence. What should the registered nurse do?",
+      "correct": "Explain the observer's role and ask whether the patient agrees to their presence",
+      "distractors": [
+        "Assume agreement because the patient is being treated in a teaching hospital",
+        "Ask the student to decide whether remaining is necessary for training",
+        "Obtain the consultant's permission without asking the patient"
+      ],
+      "rationales": [
+        "A patient can choose whether a person present for observation remains. Explain their role and respect the patient's answer.",
+        "Treatment at a teaching hospital does not imply agreement to observers.",
+        "Training needs should not override the patient's privacy and choice.",
+        "Permission from the clinician does not replace the patient's decision about observation."
+      ],
+      "source": "https://www.nice.org.uk/guidance/cg138/evidence/patient-experience-in-adult-nhs-services-full-guideline-185142637#page=54"
+    },
+    {
+      "position": 153,
+      "topic": "Visible fat allowance for 2000 kcal diet",
+      "stem": "An adult with an estimated 2,000 kcal daily energy requirement asks how much visible fat, such as added cooking oil, is sufficient under the ICMR-NIN Dietary Guidelines for Indians 2024 example. Which approximate daily amount is specified rather than the total fat from all foods?",
+      "correct": "27 to 30 grams",
+      "distractors": [
+        "12 to 15 grams",
+        "45 to 50 grams",
+        "65 to 70 grams"
+      ],
+      "rationales": [
+        "The cited example describes no more than about 27–30 g visible fat for a 2,000 kcal diet. Naturally occurring food fats are additional; individual needs vary.",
+        "This amount is lower than the cited visible-fat example for this energy intake.",
+        "This is near the upper end of the broader visible-fat range for higher energy needs, not the stated 2,000 kcal example.",
+        "This amount alone would contribute well over the cited visible-fat guidance and does not account for fats already present in foods."
+      ],
+      "source": "https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI07052024P.pdf#page=72"
+    }
+  ]
+}
