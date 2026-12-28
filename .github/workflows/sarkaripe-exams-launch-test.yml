@@ -1,0 +1,67 @@
+name: SarkariPe Exams one-time launch and scheduled test
+on:
+  issue_comment:
+    types: [created]
+  schedule:
+    # Temporary date-bounded test. Only the first eligible tick ten minutes after
+    # the acknowledged first post can reserve the scheduled-test ledger slot.
+    - cron: '*/5 19-20 28 12 *'
+  pull_request:
+    paths:
+      - 'social_exams/launch_event.py'
+      - 'social_exams/test_launch.py'
+      - '.github/workflows/sarkaripe-exams-launch-test.yml'
+
+permissions:
+  contents: read
+jobs:
+  test-launch:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape
+      - run: /usr/bin/python3 -m unittest discover -s social_exams -p 'test_launch.py' -v
+  gate:
+    if: github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || (github.event_name == 'issue_comment' && github.event.issue.number == 862 && github.event.issue.locked && !github.event.issue.pull_request && github.event.sender.id == 360935507 && github.event.comment.user.id == 360935507 && github.event.comment.author_association == 'OWNER'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      authorized: ${{ steps.gate.outputs.authorized }}
+      phase: ${{ steps.gate.outputs.phase }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape
+      - id: gate
+        run: /usr/bin/python3 social_exams/launch_event.py probe
+  publish:
+    needs: gate
+    if: needs.gate.result == 'success' && needs.gate.outputs.authorized == 'true' && github.ref == 'refs/heads/main' && vars.EXAMS_IG_PUBLISH_ENABLED == 'true' && vars.EXAMS_IG_TOKEN_SOURCE == 'dedicated'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    concurrency:
+      group: sarkaripe-exams-instagram-publisher
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape ffmpeg
+      - name: Verify exact Exams account and publish fresh authorized carousel
+        env:
+          EXAMS_LAUNCH_PHASE: ${{ needs.gate.outputs.phase }}
+          EXAMS_META_TOKEN: ${{ secrets.EXAMS_IG_ACCESS_TOKEN }}
+          EXAMS_IG_TOKEN_SOURCE: ${{ vars.EXAMS_IG_TOKEN_SOURCE }}
+          EXAMS_IG_PUBLISH_ENABLED: ${{ vars.EXAMS_IG_PUBLISH_ENABLED }}
+          EXAMS_IG_API_VERSION: ${{ vars.EXAMS_IG_API_VERSION || vars.IG_API_VERSION }}
+          EXAMS_IG_USER_ID: ${{ vars.EXAMS_IG_USER_ID }}
+          EXAMS_GEMINI_ENABLED: ${{ vars.EXAMS_GEMINI_ENABLED || 'true' }}
+          EXAMS_GEMINI_API_KEY: ${{ secrets.EXAMS_GEMINI_API_KEY }}
+        run: /usr/bin/python3 social_exams/launch_event.py publish

@@ -275,8 +275,9 @@ def build(hour,date,used,prior_stems=(),require=False,preview=False):
     print("Content source: "+mode,flush=True)
     return questions,images,(caption(questions,hour,date) if SLOTS[hour]=="carousel" else reel_caption(questions,SLOTS[hour])),mode
 
-def live(root=ROOT):
-    now=dt.datetime.now(TZ); slot,hour=authorize(now)
+def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule"):
+    auth=authorize_fn or authorize
+    now=dt.datetime.now(TZ); slot,hour=auth(now)
     configured_exams_user_id() # reject missing or malformed ID before Git or Meta network work
     current_main(root)
     state=State(root)
@@ -284,6 +285,8 @@ def live(root=ROOT):
     try:
         if slot in state.data["slots"] or slot[:-2]+"30" in state.data["slots"]:
             print("Exams slot already published; no duplicate."); return
+        if gate is not None and not gate(state.data,now):
+            print("One-time Exams launch gate not yet eligible; no publication.");return
         api=meta(); user=verify_account(api)
         print("Exact Exams account verified; no Nursing account accepted.",flush=True)
         questions,images,cap,mode=build(hour,now.date(),state.data["used_ids"],state.data["used_stems"])
@@ -292,9 +295,10 @@ def live(root=ROOT):
             folder=Path(reel_tmp.name)
             hashes=encode(images,folder)
         verify_account(api,user)
-        if authorize(dt.datetime.now(TZ))!=(slot,hour): raise RuntimeError("Slot window closed.")
+        if auth(dt.datetime.now(TZ))!=(slot,hour): raise RuntimeError("Slot window closed.")
+        if gate is not None and not gate(state.data,dt.datetime.now(TZ)):raise RuntimeError("One-time Exams launch gate closed.")
         current_main(root)
-        entry={"status":"reserved","kind":kind,"source":mode,"questions":[q.id for q in questions],"topics":[q.topic for q in questions],"topic_evidence":{q.topic:list(TOPICS[q.topic][2]) for q in questions}}
+        entry={"status":"reserved","trigger":trigger,"kind":kind,"source":mode,"questions":[q.id for q in questions],"topics":[q.topic for q in questions],"topic_evidence":{q.topic:list(TOPICS[q.topic][2]) for q in questions}}
         if kind!="carousel":entry["asset_sha256"]=hashes
         state.data["slots"][slot]=entry
         state.data["used_ids"].extend(q.id for q in questions)
@@ -309,7 +313,8 @@ def live(root=ROOT):
         else:
             validate_public_reel(urls,folder,hashes);container=build_reel(api,user,urls,cap)
         verify_account(api,user)
-        if authorize(dt.datetime.now(TZ))!=(slot,hour): raise RuntimeError("Slot window closed.")
+        if auth(dt.datetime.now(TZ))!=(slot,hour): raise RuntimeError("Slot window closed.")
+        if gate is not None and not gate(state.data,dt.datetime.now(TZ)):raise RuntimeError("One-time Exams launch gate closed.")
         current_main(root)
         entry.update(status="publishing",creation_id=container)
         state.save("Record Exams publish intent "+slot)
@@ -317,7 +322,7 @@ def live(root=ROOT):
         entry.update(status="published",media_id=mid,permalink_verified=False)
         state.save("Record Exams confirmed media "+slot)
         link=api.verified_permalink(mid) if kind=="carousel" else verified_reel_permalink(api,user,mid)
-        entry.update(permalink=link,permalink_verified=True)
+        entry.update(permalink=link,permalink_verified=True,verified_at=dt.datetime.now(dt.timezone.utc).isoformat())
         state.save("Verify Exams permalink "+slot)
         print("Verified Exams publication: "+link,flush=True)
         try: hosted.remove_confirmed()
