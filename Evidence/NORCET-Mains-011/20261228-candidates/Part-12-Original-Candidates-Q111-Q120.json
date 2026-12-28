@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM11-111",
+    "d": "M",
+    "chapter": "Renal-and-Urinary-System",
+    "topic": "Earliest routine iron-status assessment after intravenous iron for CKD anaemia",
+    "stem": "A patient with chronic kidney disease receives intravenous iron on Monday. The renal team wants routine follow-up iron-status testing. Under NICE NG203, which planned timing should the nurse clarify with the team?",
+    "opts": [
+      "Do not arrange routine iron-status measurement before one week has elapsed; final timing also depends on preparation and amount given.",
+      "Obtain the follow-up iron-status sample on Tuesday because a 24-hour result represents stable stores.",
+      "Wait exactly six months after every intravenous iron preparation, irrespective of its dose or clinical circumstances.",
+      "Monitor haemoglobin alone and permanently omit iron-status assessment."
+    ],
+    "rationales": [
+      "The guidance advises against iron-status testing earlier than a week after IV iron. Recent treatment can affect laboratory results, and the preparation and amount influence the individualized timing.",
+      "The next day is earlier than the recommended minimum interval for routine follow-up iron-status testing.",
+      "There is no universal six-month interval after every IV iron regimen. Timing depends on the clinical plan and product.",
+      "Haemoglobin is useful, but does not provide all the information needed about iron availability or stores."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng203/resources/chronic-kidney-disease-assessment-and-management-pdf-66143713055173"
+  },
+  {
+    "id": "NM11-112",
+    "d": "E",
+    "chapter": "Renal-and-Urinary-System",
+    "topic": "Serum ferritin routine monitoring to prevent CKD treatment iron overload",
+    "stem": "A patient receiving treatment for CKD-related anaemia is at risk of accumulating excess iron over time. Which routine iron-store monitoring test and interval are specified in NICE NG203?",
+    "opts": [
+      "Serum ferritin every one to three months.",
+      "Serum ferritin once every two years.",
+      "Serum sodium every one to three months instead of ferritin.",
+      "Haemoglobin alone every one to three months, without monitoring iron stores."
+    ],
+    "rationales": [
+      "Ferritin reflects iron stores. The guideline recommends its routine measurement at one- to three-month intervals to help prevent iron overload, with results interpreted alongside the person's clinical condition.",
+      "Ferritin is the relevant test, but a fixed two-year interval is far longer than the specified routine monitoring schedule.",
+      "Sodium is an electrolyte and does not directly provide the intended measure of iron stores.",
+      "Haemoglobin helps monitor anaemia treatment but does not replace the separate assessment of iron stores and potential iron accumulation."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng203/resources/chronic-kidney-disease-assessment-and-management-pdf-66143713055173"
+  },
+  {
+    "id": "NM11-113",
+    "d": "M",
+    "chapter": "Hematology-and-Blood-Disorders",
+    "topic": "Haemoglobin monitoring interval during stable maintenance ESA therapy for CKD anaemia",
+    "stem": "An adult receiving an erythropoiesis-stimulating agent for CKD-related anaemia is now in the stable maintenance phase. The dose has not recently changed. Which haemoglobin monitoring interval is specified in NICE NG203 for this phase?",
+    "opts": [
+      "Every one to three months.",
+      "Every two to four weeks as a mandatory lifelong maintenance interval.",
+      "Only once a year, even if the clinical condition changes.",
+      "Only if the person develops visible pallor."
+    ],
+    "rationales": [
+      "NICE specifies haemoglobin checks at one- to three-month intervals in stable maintenance ESA treatment. The team can review earlier when the dose or clinical status changes.",
+      "Two to four weeks is the stated interval during the induction phase rather than a mandatory interval for every stable maintenance patient.",
+      "A yearly check alone would not match the recommended maintenance frequency and could miss significant changes.",
+      "Pallor is not a sufficiently sensitive trigger for monitoring alone. Laboratory tracking helps maintain a safe haemoglobin response."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng203/resources/chronic-kidney-disease-assessment-and-management-pdf-66143713055173"
+  },
+  {
+    "id": "NM11-114",
+    "d": "E",
+    "chapter": "Child-Health-Nursing",
+    "topic": "Urinalysis in children below five during further assessment of suspected neutropenic sepsis",
+    "stem": "A four-year-old receiving anticancer treatment is undergoing emergency assessment and empiric treatment for suspected neutropenic sepsis. After the initial assessment, which additional investigation is specified for all children of this age by NICE CG151, as part of searching for an infection source?",
+    "opts": [
+      "Urinalysis even if the child does not report urinary symptoms.",
+      "Routine stool culture in every child regardless of gastrointestinal findings.",
+      "Routine abdominal ultrasonography in every child regardless of abdominal findings.",
+      "Routine repeat full blood count as a replacement for testing possible infection sources."
+    ],
+    "rationales": [
+      "The guideline includes a urine examination in all children younger than five as part of further assessment for the underlying cause of suspected neutropenic sepsis. Emergency treatment should not wait for this test.",
+      "Stool investigation can be useful when the history and symptoms indicate a gastrointestinal source, but this is not the stated universal age-based investigation.",
+      "Abdominal imaging may be appropriate for selected clinical findings, not for every child in this age group regardless of presentation.",
+      "The initial blood count supports assessment of neutropenia but does not replace investigation of possible infection sources such as the urinary tract."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg151/resources/neutropenic-sepsis-prevention-and-management-in-people-with-cancer-pdf-35109626262469"
+  },
+  {
+    "id": "NM11-115",
+    "d": "M",
+    "chapter": "Infection-Control-and-Microbiology",
+    "topic": "Primary care recurrent infection microbiological sampling and prescription review",
+    "stem": "An adult in primary care returns with a recurrent infection after a previous antibiotic course. The clinician decides a new antimicrobial prescription is indicated. Which additional step follows NICE NG15 antimicrobial stewardship guidance?",
+    "opts": [
+      "Consider collecting an appropriate microbiological sample when prescribing and review the regimen when results become available.",
+      "Automatically repeat the previous regimen without considering samples or subsequent results.",
+      "Always delay any indicated treatment until a culture report returns, even if the clinical condition makes delay unsafe.",
+      "Take a microbiological sample but ignore its results once the antimicrobial prescription has been issued."
+    ],
+    "rationales": [
+      "For recurrent or persistent infections in primary care, the guideline recommends considering sampling when an antimicrobial is prescribed and reviewing the prescription after the result. This can help identify the organism or resistance and improve treatment decisions.",
+      "The same infection pattern does not guarantee the same organism or susceptibility. A sample may provide valuable information when infection recurs.",
+      "The decision to delay treatment depends on severity and safety. The recommendation here is to consider sampling when prescribing, not to delay urgent treatment regardless of clinical need.",
+      "A result has clinical value only if appropriately considered in the management plan. Review may support continuing, changing or stopping therapy as appropriate."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng15/resources/antimicrobial-stewardship-systems-and-processes-for-effective-antimicrobial-medicine-use-1837273110469"
+  },
+  {
+    "id": "NM11-116",
+    "d": "D",
+    "chapter": "Oncology-and-Palliative-Care",
+    "topic": "Persistent fever alone versus clinical or microbiological indication to change empiric antibiotics",
+    "stem": "Two adults with confirmed neutropenic sepsis receive clinician-selected initial empiric antibiotics. Patient A still has fever but has no clinical deterioration or new microbiological indication. Patient B develops worsening circulatory signs or a culture result requiring a different antimicrobial. Which approach is consistent with NICE CG151?",
+    "opts": [
+      "Continue close reassessment in A without changing the regimen solely because of fever; urgently review and adjust the antimicrobial plan for B as clinically indicated.",
+      "Change both initial regimens solely because fever persists.",
+      "Leave both regimens unchanged even if B deteriorates or the culture indicates resistance.",
+      "Stop all empiric antibiotics in A immediately because no new microbiology result has appeared."
+    ],
+    "rationales": [
+      "The guideline distinguishes persistent fever alone from clinical decline or a microbiological reason to change antibiotics. The first requires ongoing assessment and treatment; the second requires prompt reassessment and a directed antimicrobial plan.",
+      "Changing antibiotics in both cases solely because of fever can expose patients to unnecessary treatment and does not use the different clinical findings.",
+      "Deterioration or microbiological evidence can justify a change. Ignoring them risks failing to treat the evolving infection.",
+      "Absence of a new culture result does not establish that the infection has resolved. Persistent fever requires continued appropriate care and evaluation."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg151/resources/neutropenic-sepsis-prevention-and-management-in-people-with-cancer-pdf-35109626262469"
+  },
+  {
+    "id": "NM11-117",
+    "d": "D",
+    "chapter": "Oncology-and-Palliative-Care",
+    "topic": "Neutropenic sepsis switch route after 48 hours and validated low-risk review",
+    "stem": "An adult with confirmed neutropenic sepsis has received intravenous antibiotics for 48 hours and now tolerates oral medicines. A healthcare professional experienced in anticancer complications reassesses septic-complication risk using a validated tool and classifies it as low. Which planned antibiotic-route change follows NICE CG151?",
+    "opts": [
+      "Switch to an appropriate prescribed oral antibiotic regimen following the clinical review.",
+      "Continue intravenous antibiotics in every patient until the neutrophil count returns to normal, regardless of risk assessment.",
+      "Automatically switch any patient at 48 hours without checking clinical status or septic-complication risk.",
+      "Stop the antimicrobial immediately solely because oral feeding is possible."
+    ],
+    "rationales": [
+      "The recommendation allows the IV-to-oral change after 48 hours when an appropriately competent professional has reassessed the risk as low using a validated system. The treating clinician chooses the suitable oral regimen.",
+      "Normalisation of the neutrophil count is not a universal prerequisite for this particular route-change recommendation. Reassessment and clinical suitability are central.",
+      "Elapsed time alone is not sufficient. A patient who remains high risk may need continued intravenous treatment and monitoring.",
+      "Being able to take oral medication supports feasibility of a route change but does not independently establish that antibiotic therapy is no longer required."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg151/resources/neutropenic-sepsis-prevention-and-management-in-people-with-cancer-pdf-35109626262469"
+  },
+  {
+    "id": "NM11-118",
+    "d": "M",
+    "chapter": "Community-Health-Nursing",
+    "topic": "Low-risk neutropenic sepsis outpatient treatment requires safe social and clinical circumstances",
+    "stem": "A person with confirmed neutropenic sepsis has been assessed as low risk. The team considers outpatient treatment, but the person lives far from emergency care and has no reliable way to return promptly. What concern should the nurse raise under NICE CG151?",
+    "opts": [
+      "The patient's clinical and practical circumstances must support prompt return if problems develop; low-risk scoring alone does not establish outpatient suitability.",
+      "Once a low-risk category is recorded, discharge is mandatory regardless of access to medical care.",
+      "The availability of safe transport should never be discussed in an outpatient decision.",
+      "Replace the assessment of clinical risk entirely with a transport assessment."
+    ],
+    "rationales": [
+      "Outpatient care can be considered for low-risk neutropenic sepsis, but the person must be able to access prompt help if their condition changes. Social and clinical circumstances influence whether the plan is safe.",
+      "Low-risk status is a necessary consideration but does not automatically make treatment at home appropriate.",
+      "Practical access to medical review matters because infection may worsen and require urgent hospital care.",
+      "Transport alone cannot replace clinical risk assessment. The team considers both clinical and practical factors."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg151/resources/neutropenic-sepsis-prevention-and-management-in-people-with-cancer-pdf-35109626262469"
+  },
+  {
+    "id": "NM11-119",
+    "d": "M",
+    "chapter": "Hematology-and-Blood-Disorders",
+    "topic": "No automatic prophylactic platelet transfusion solely for bone marrow aspiration and trephine biopsy",
+    "stem": "An adult with thrombocytopenia is scheduled for bone marrow aspiration and trephine biopsy. The patient is stable, not bleeding and the specialist has identified no separate indication for platelet transfusion. Which principle from NICE NG24 should guide the nurse's review?",
+    "opts": [
+      "Do not arrange prophylactic platelets solely because the low-bleeding-risk procedure is planned.",
+      "Apply the prophylactic platelet target for central nervous system surgery to every bone marrow aspiration.",
+      "Treat all thrombocytopenic patients as if they have active major haemorrhage before biopsy.",
+      "Cancel every planned bone marrow aspiration in a patient with thrombocytopenia."
+    ],
+    "rationales": [
+      "NICE lists marrow aspiration and trephine biopsy among procedures with low bleeding risk and does not recommend platelet transfusion purely as routine procedural prophylaxis in them. Another clinical indication would require separate assessment.",
+      "Critical-site surgery and diagnostic marrow sampling carry different bleeding risks and should not automatically share the same platelet target.",
+      "Thrombocytopenia is a risk factor, not evidence of active major haemorrhage. The actual procedure and patient condition guide transfusion decisions.",
+      "The guideline does not imply that all thrombocytopenic patients must be denied marrow sampling. The specialist evaluates the individual procedure and safety considerations."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng24/evidence/full-guideline-pdf-2177160733"
+  },
+  {
+    "id": "NM11-120",
+    "d": "E",
+    "chapter": "Hematology-and-Blood-Disorders",
+    "topic": "Assess clinical response and platelet count after platelet transfusion before further support",
+    "stem": "A patient has completed one prescribed platelet transfusion. The medical team is considering whether additional platelets are required. Which nursing follow-up supports this decision under NICE NG24?",
+    "opts": [
+      "Reassess the patient's clinical condition and obtain the prescribed post-transfusion platelet count.",
+      "Arrange the next transfusion without checking the response.",
+      "Record only the product label and omit clinical observations.",
+      "Use the patient's pre-transfusion platelet count as the only information about response."
+    ],
+    "rationales": [
+      "The guideline advises judging the clinical response and checking the platelet count after each transfusion before deciding whether more is required. This helps assess both effectiveness and the need for further support.",
+      "An additional transfusion should not be assumed to be necessary without reviewing the first dose's response.",
+      "Product documentation is important but does not establish whether the patient improved or still needs platelets.",
+      "The pre-transfusion count provides a baseline, but it cannot show how well the count responded to the administered product."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng24/evidence/full-guideline-pdf-2177160733"
+  }
+]
