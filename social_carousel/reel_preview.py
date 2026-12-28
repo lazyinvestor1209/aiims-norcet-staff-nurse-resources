@@ -1,0 +1,182 @@
+"""Preview-only SarkariPe vertical quiz reel. No network, credentials, or publishing."""
+import argparse, datetime as dt, hashlib, json, math, os, random, re, subprocess, unicodedata, wave
+from array import array
+from pathlib import Path
+from PIL import Image, ImageDraw, ImageFont
+import approved_template as theme
+
+ROOT=Path(__file__).resolve().parents[1]
+SOURCE="Chapters/Infection-Control-and-Microbiology/MCQs/18S-Essential-Fungal-Infection-Basics-Easy-20-MCQs.md"
+SOURCE_BLOB="415c91b9b60df53c9651361271da2b22e584b469"
+SOURCE_LOCATOR="Q011"
+STEM="Which recent medication exposure can make candidiasis more likely by disturbing the body's normal microbial balance?"
+OPTIONS=("An appropriately used moisturiser","A prescribed saline nasal spray","Normal oral rehydration solution","A course of antibacterial antibiotics")
+LETTER="D"
+EXPLANATION="Antibiotics can disturb the body's normal bacterial balance, allowing Candida yeast to grow excessively. Do not stop prescribed antibiotics without clinical advice."
+REFERENCE="https://www.cdc.gov/candidiasis/risk-factors/"
+W,H,FPS,SECONDS=1080,1920,30,18
+AUDIO_RATE=48000
+NAVY="#162B42"; BLUE="#245EA7"; DEEP="#164F80"; BG="#E7F5FF"; WHITE="#FFFFFF"; MUTED="#465C73"; BORDER="#C8DEED"; GREEN="#127B61"; MINT="#B9F4DF"
+def norm(s): return " ".join(re.findall(r"\w+",unicodedata.normalize("NFKC",s).casefold()))
+def fingerprint(s): return hashlib.sha256(norm(s).encode()).hexdigest()
+def git_blob(raw): return hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()
+
+def validate_source(root,ledger=None):
+    raw=(Path(root)/SOURCE).read_bytes()
+    if git_blob(raw)!=SOURCE_BLOB: raise RuntimeError("Pinned clinical source changed; require independent review.")
+    text=raw.decode("utf-8")
+    match=re.search(r"^### Q011\. (.+?)\n(.*?)(?=^### Q012\.)",text,re.M|re.S)
+    if not match or match.group(1)!=STEM or "**Difficulty:** Easy" not in match.group(2) or REFERENCE not in match.group(2):
+        raise RuntimeError("Pinned question metadata mismatch.")
+    before=match.group(2).split("<details",1)[0]
+    options=tuple(m[1] for m in re.findall(r"^- \*\*([ABCD])\.\*\* (.+)$",before,re.M))
+    if options!=OPTIONS or "**Correct: D. A course of antibacterial antibiotics**" not in match.group(2):
+        raise RuntimeError("Pinned key/option mismatch.")
+    qid=fingerprint(SOURCE+" "+STEM); key=fingerprint(STEM)
+    if ledger is not None:
+        if qid in ledger.get("used_ids",[]) or key in ledger.get("used_stems",[]) or norm(STEM) in ledger.get("used_stem_texts",[]):
+            raise RuntimeError("Question already reserved or published.")
+    return {"id":qid,"stem":STEM,"stem_hash":key,"source":SOURCE,"path":SOURCE,"source_blob":SOURCE_BLOB,
+            "source_locator":SOURCE_LOCATOR,"options":list(OPTIONS),"letter":LETTER,"correct_answer":OPTIONS[3],
+            "explanation":EXPLANATION,"difficulty":"Easy","reference":REFERENCE,"references":[REFERENCE],
+            "exam":"NORCET-style practice","label":"Original exam-pattern practice, not a PYQ",
+            "subject":"Infection Control and Microbiology","duration_seconds":SECONDS,"audio":"Original procedural non-musical suspense pulse, ticking and reveal effect"}
+
+def tx(d,xy,s,size,color=NAVY,bold=False,anchor="lt"):
+    d.text(xy,s,font=theme.F(size,bold),fill=color,anchor=anchor)
+def tw(d,s,size,bold=False): return d.textlength(s,font=theme.F(size,bold))
+def wrap(d,s,size,width,bold=False):
+    lines=[]; line=""
+    for word in s.split():
+        test=(line+" "+word).strip()
+        if line and tw(d,test,size,bold)>width: lines.append(line);line=word
+        else: line=test
+    if line: lines.append(line)
+    return lines
+def text_block(d,x,y,s,size,width,color=NAVY,bold=False,gap=1.18,max_y=None):
+    lines=wrap(d,s,size,width,bold)
+    if any(tw(d,line,size,bold)>width for line in lines): raise RuntimeError("Text too wide.")
+    for i,l in enumerate(lines): tx(d,(x,y+round(i*size*gap)),l,size,color,bold)
+    end=y+round(len(lines)*size*gap)
+    if max_y is not None and end>max_y: raise RuntimeError("Text exceeds safe region.")
+    return end
+def rr(d,b,r,fill,outline=None,width=1): d.rounded_rectangle(b,radius=r,fill=fill,outline=outline,width=width)
+
+def background():
+    im=Image.new("RGB",(W,H));d=ImageDraw.Draw(im)
+    for y in range(H):
+        u=y/(H-1); d.line((0,y,W,y),fill=(round(247-30*u),round(252-14*u),255))
+    return im
+
+def header(im,d,tag):
+    d.rectangle((0,0,W,12),fill=BLUE)
+    theme.paste_logo(im,86,160,86)
+    theme.wordmark(d,190,166,52)
+    tx(d,(192,227),"N U R S I N G",21,MUTED,True)
+    rr(d,(86,285,994,348),25,"#DCEEFF")
+    tx(d,(112,303),tag,27,BLUE,True)
+def footer(d):
+    d.line((86,1507,994,1507),fill=BORDER,width=3)
+    tx(d,(86,1540),"sarkaripe.pages.dev",33,BLUE,True)
+    tx(d,(86,1592),"@sarkaripe.nursing",28,MUTED,True)
+def question_frame(base,remaining):
+    im=base.copy();d=ImageDraw.Draw(im);header(im,d,"INFECTION CONTROL   •   EASY")
+    tx(d,(86,386),"6 SECOND QUIZ",26,BLUE,True)
+    text_block(d,86,440,STEM,49,908,NAVY,True,1.18,max_y=735)
+    y=760
+    for i,opt in enumerate(OPTIONS):
+        rr(d,(86,y,994,y+117),22,WHITE,BORDER,3)
+        rr(d,(108,y+27,175,y+94),18,BG)
+        tx(d,(141,y+60),"ABCD"[i],36,BLUE,True,"mm")
+        lines=wrap(d,opt,37,760,True)
+        block_h=len(lines)*44
+        if block_h>95: raise RuntimeError("Option exceeds safe row.")
+        text_block(d,197,y+(117-block_h)//2,opt,37,760,NAVY,True,1.18)
+        y+=135
+    rr(d,(86,1330,994,1455),23,DEEP)
+    tx(d,(111,1360),"Choose your answer",36,WHITE,True)
+    rr(d,(820,1346,972,1439),28,MINT)
+    tx(d,(896,1392),str(remaining),54,GREEN,True,"mm")
+    footer(d);return im
+
+def answer_frame(base):
+    im=base.copy();d=ImageDraw.Draw(im);header(im,d,"ANSWER REVEAL   •   EASY")
+    rr(d,(86,425,994,1429),32,DEEP)
+    rr(d,(117,471,963,739),25,MINT)
+    tx(d,(149,499),"CORRECT ANSWER  D",30,GREEN,True)
+    text_block(d,149,566,OPTIONS[3],56,770,NAVY,True,1.15,max_y=725)
+    tx(d,(123,796),"WHY?",31,"#B9F4DF",True)
+    text_block(d,123,862,EXPLANATION,47,821,WHITE,False,1.27,max_y=1300)
+    tx(d,(123,1339),"Source: CDC • Candidiasis risk factors",26,"#D1EDFF")
+    footer(d);return im
+
+def cta_frame(base):
+    im=base.copy();d=ImageDraw.Draw(im);header(im,d,"STUDY WITH SARKARIPE")
+    rr(d,(86,432,994,1046),32,DEEP)
+    tx(d,(132,485),"Want more?",61,WHITE,True)
+    text_block(d,132,598,"Free nursing MCQs and NORCET mock tests.",57,810,WHITE,True,1.22,max_y=895)
+    tx(d,(132,953),"35,000+ unique practice & mock questions",32,"#D1EDFF",True)
+    rr(d,(86,1103,994,1260),26,MINT)
+    tx(d,(540,1179),"SAVE & SHARE WITH A FRIEND",35,GREEN,True,"mm")
+    tx(d,(540,1353),"Start for free • Link in bio",40,BLUE,True,"mm")
+    footer(d);return im
+
+def synth_audio(path):
+    # Original non-musical suspense pulses and dry ticks. No external audio.
+    rng=random.Random(381); out=array("h"); prev=0.0
+    for i in range(AUDIO_RATE*SECONDS):
+        t=i/AUDIO_RATE; phase=t%1.0
+        prev=.88*prev+.12*rng.uniform(-1,1)
+        pulse=(math.sin(2*math.pi*52*t)+.3*math.sin(2*math.pi*87*t))*.070*(.35+.65*math.exp(-phase*8)) if t<6 else 0
+        tick=0.0
+        if t<6:
+            tick=(rng.uniform(-1,1)*.18+math.sin(2*math.pi*1200*t)*.12)*math.exp(-phase*65)
+        # A non-melodic short impact and airy decay exactly when the answer appears.
+        u=t-6
+        reveal=0 if u<0 or u>.85 else (.20*math.sin(2*math.pi*(340*u-100*u*u))+.14*prev)*math.exp(-u*7)
+        v=t-13
+        end=0 if v<0 or v>.6 else .16*prev*math.exp(-v*9)
+        fade=min(1,t/.08,(SECONDS-t)/.15)
+        bed=(.033*rng.uniform(-1,1)+.05*prev+.045*math.sin(2*math.pi*43*t))*(1 if t<6 else .45)
+        sample=max(-.40,min(.40,(pulse+tick+reveal+end+bed)*max(0,fade)))
+        out.append(round(sample*32767))
+    with wave.open(str(path),"wb") as wav:
+        wav.setnchannels(1);wav.setsampwidth(2);wav.setframerate(AUDIO_RATE);wav.writeframes(out.tobytes())
+
+def render_reel(output,root=ROOT,ledger=None):
+    evidence=validate_source(root,ledger)
+    out=Path(output);out.mkdir(parents=True,exist_ok=True)
+    base=background(); frames=[question_frame(base,6-i) for i in range(6)]+[answer_frame(base),cta_frame(base)]
+    # Static full-screen frames change every countdown second; fast, native, reproducible.
+    frame_counts=[FPS]*6+[FPS*7,FPS*5]
+    frames[0].save(out/"cover.jpg",quality=93,subsampling=0)
+    audio=out/"sound.wav";synth_audio(audio)
+    command=["ffmpeg","-hide_banner","-loglevel","error","-y","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}","-r",str(FPS),
+             "-i","pipe:0","-i",str(audio),"-c:v","libx264","-preset","fast","-crf","21","-pix_fmt","yuv420p","-flags","+cgop","-g","60","-maxrate","8M","-bufsize","16M",
+             "-c:a","aac","-ar",str(AUDIO_RATE),"-b:a","128k","-movflags","+faststart","-use_editlist","0","-t",str(SECONDS),str(out/"reel.mp4")]
+    proc=subprocess.Popen(command,stdin=subprocess.PIPE)
+    try:
+        for frame,n in zip(frames,frame_counts):
+            raw=frame.tobytes()
+            for _ in range(n): proc.stdin.write(raw)
+        proc.stdin.close()
+        if proc.wait()!=0: raise RuntimeError("FFmpeg failed.")
+    except BaseException:
+        if proc.poll() is None: proc.kill(); proc.wait()
+        raise
+    audio.unlink()
+    caption=("NORCET-style nursing MCQ • Easy | Infection Control\n\n"
+             "Which medicine can raise candidiasis risk? The correct answer is D: antibacterial antibiotics. "
+             +EXPLANATION+"\n\nSave this reel and share with a study friend. Follow @sarkaripe.nursing for more. Free nursing practice: sarkaripe.pages.dev (link in bio).\n"
+             "Source: CDC candidiasis risk factors. Original exam-pattern practice, not an official PYQ.\n"
+             "#NORCET #StaffNurse #NursingOfficer #SarkariPeNursing")
+    (out/"caption.txt").write_text(caption+"\n",encoding="utf-8")
+    (out/"evidence.json").write_text(json.dumps(evidence,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
+    return evidence
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument("--output",default="reel-preview");p.add_argument("--root",type=Path,default=ROOT)
+    p.add_argument("--ledger",type=Path,default=None,help="Optional durable ledger snapshot used only for local duplicate check")
+    args=p.parse_args();ledger=json.loads(args.ledger.read_text()) if args.ledger else None
+    print(json.dumps(render_reel(args.output,args.root,ledger),ensure_ascii=False))
+if __name__=="__main__": main()

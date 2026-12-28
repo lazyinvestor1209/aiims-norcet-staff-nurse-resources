@@ -1,0 +1,39 @@
+# One-time owner-authorized Reel test (2026-12-28)
+
+This is not a recurring publishing schedule. The five existing daily carousel
+slots and their recovery issue, renderer, ledger IDs and bootstrap remain
+unchanged.
+
+The PR preview runs on unprivileged read-only checkout and produces a local
+1080×1920 MP4, JPEG cover, source evidence and caption. It contains an original
+suspense pulse sound, no licensed music or stock footage, and one verified
+Easy nursing practice question. CI has no Meta token or publishing ability.
+
+The only live trigger is a newly-created, unedited, exact dated owner command
+on the dedicated locked issue #812 on this repository's default main branch.
+The command must be less than ten minutes old and is rejected on a rerun,
+fork, PR, other issue, wrong actor, date or paused publish state. Do not
+schedule or repeat this test. The owner must review the actual CI preview
+and separately authorize the one-time trigger. The gate is rechecked after
+rendering and before the only live publish call.
+
+The publisher verifies the current main checkout and existing Instagram
+bootstrap, exact connected account @sarkaripe.nursing, quota and the pinned
+question source. It rejects prior exact IDs/stems or near-duplicates, and
+any ambiguous prior publish. It writes a distinct non-nominal test entry
+to the shared ledger before hosting the exact MP4/JPEG on a new short-lived
+orphan ref and verifies the public bytes. The Reel container uses the official
+Meta REELS standard upload and custom cover. A durable write-ahead intent
+precedes one media_publish request. The test remains occupied in every
+state, including failure; no automatic retry or replacement question.
+Only an exact Reel video ID/account and valid Reel permalink readback
+permits verified success and exact-ref cleanup. An uncertain outcome or
+unverified permalink keeps the media ref for manual reconciliation.
+The carousel's existing verified test_slot is never changed.
+
+Official API reference:
+- https://developers.facebook.com/documentation/instagram-platform/instagram-graph-api/reference/ig-user/media
+- https://developers.facebook.com/documentation/instagram-platform/reference/instagram-media
+
+Existing secrets stay in the authorized publish job. No new paid service,
+token, cron or external scheduler is required.
