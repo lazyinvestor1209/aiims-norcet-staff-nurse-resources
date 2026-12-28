@@ -53,6 +53,7 @@
   try{
    const response=await fetch(f.manifest,{cache:'no-cache'});if(!response.ok)throw Error('Catalog unavailable');
    const data=await response.json();if(data.schema!==1||data.exam!==f.id||!Array.isArray(data.chapters)||!Array.isArray(data.mocks)||count(data.questionCount)===null)throw Error('Invalid exam catalog');
+   if(f.id==='ssc'){if(!window.SarkariPeSSCData)throw Error('SSC validator unavailable');window.SarkariPeSSCData.validate(data);if(data.questionCount===0)throw Error('No reviewed SSC bank');}
    return {f,loaded:true,catalog:data,questions:data.questionCount,chapters:data.chapters.length,mocks:data.mocks.length};
   }catch{return {f,loaded:false,questions:null,chapters:null,mocks:null}}
  }
@@ -160,9 +161,9 @@
  }
  function nursingActivityRow(rows){return rows.find(r=>r.f.adapter==='legacy-nursing')}
  function studyPerformance(rows){
-  const row=nursingActivityRow(rows),box=n('div','','exam-performance-body');
-  if(!row){box.append(empty('Your results will appear here after study resources are published.'));return box}
-  box.append(n('p','Nursing study activity on this device.','muted exam-scope-note'),resultPeriods(performanceStudyStats(loadRoutine())));return box
+  const row=nursingActivityRow(rows),box=n('div','','exam-performance-body'),ssc=rows.find(r=>r.f.id==='ssc'&&r.loaded&&!r.upcoming&&r.catalog?.questions?.length);
+  if(!row&&!ssc){box.append(empty('Your results will appear here after study resources are published.'));return box}
+  if(row)box.append(n('p','Nursing study activity on this device.','muted exam-scope-note'),resultPeriods(performanceStudyStats(loadRoutine())));if(ssc&&window.SarkariPeSSCData)box.append(n('p','SSC practice activity on this device.','muted exam-scope-note'),resultPeriods(window.SarkariPeSSCData.practiceSummary(localStorage,ssc.catalog)));return box
  }
  // All-family activity is a read-only union of real civil-day records. No answer
  // or check-in is synthesized, and neither family's storage keys are modified.
@@ -231,6 +232,7 @@
   const progressLabel=n('div','','daily-progress-label');progressLabel.append(n('strong','Daily goal · '+goal+' MCQs'),n('span',daily.total>=goal?'Goal reached':number(goal-daily.total)+' remaining'));dailyBox.append(progressLabel,meter);
   if(daily.extra)dailyBox.append(n('small','+'+number(daily.extra)+' marked done (not answers)','muted'));
   dailyBox.append(n('p',number(allTime)+' answers recorded across all study days','muted'),n('small','Answer totals are from Nursing; the streak includes Nursing and SSC study days.','muted'));box.append(dailyBox);
+  const ssc=rows.find(r=>r.f.id==='ssc'&&r.loaded&&!r.upcoming&&r.catalog?.questions?.length);if(ssc&&window.SarkariPeSSCData){const stats=window.SarkariPeSSCData.practiceSummary(localStorage,ssc.catalog);box.append(n('p',number(stats.daily.solved)+' SSC questions practised today · '+number(stats.unique)+' distinct SSC questions practised','muted exam-scope-note'))}
   const streak=renderAllStreak(rows);if(streak)box.append(streak)
   return box
  }

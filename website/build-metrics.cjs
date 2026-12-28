@@ -98,6 +98,12 @@ function writeQuestionBankCache(rel,md,bank){
 }
 // Count scoreable active stems only; option order, draft records and superseded banks do not earn mission credit.
 const missionStems=new Set();
+const publicationHolds=JSON.parse(fs.readFileSync(path.join(root,'deployment/publication-holds.json'),'utf8'));
+assert.equal(publicationHolds.schema,1);
+const heldPaths=new Map(publicationHolds.entries.map(row=>[row.path,row]));
+assert.equal(heldPaths.size,publicationHolds.entries.length);
+const heldStems=new Set();
+let heldDraftSlots=0,heldDraftScoreable=0;
 function normalizeMissionStem(stem){return String(stem).normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim()}
 assert.equal(normalizeMissionStem('  ABC—１２! '),'abc 12');
 // Whole-replacement versions have a stronger exact-stem invariant: every stem must appear just once in active content.
@@ -117,7 +123,24 @@ for(const ent of fs.readdirSync(chapterRoot,{withFileTypes:true})){
  if(!ent.isDirectory()||!fs.existsSync(path.join(chapterRoot,ent.name,'README.md')))continue;
  const records=[],totals=blank(),banks=blank();let evidenceFiles=0;const evidencePaths=[];
  for(const f of walk(path.join(chapterRoot,ent.name))){
-  const rel=path.relative(root,f).split(path.sep).join('/'),md=fs.readFileSync(f,'utf8'),kind=category(rel),slots=countSlots(md);
+  const rel=path.relative(root,f).split(path.sep).join('/');
+  if(heldPaths.has(rel)){
+   assert(!successorBankPath(rel)&&!Object.values(historicalBankVersions).includes(rel),'Approved bank version cannot be held: '+rel);
+   const hold=heldPaths.get(rel),raw=fs.readFileSync(f),md=raw.toString('utf8'),items=parseBank(md).items;
+   assert.equal(createHash('sha1').update('blob '+raw.length+'\0').update(raw).digest('hex'),hold.blob,'Held source changed: '+rel);
+   assert.equal(countSlots(md),hold.slots,'Held slots changed: '+rel);
+   if(hold.draft){
+    const meta=resourceMeta(rel,md.match(/^#\s+(.+)$/m)?.[1]||'',hold.slots);
+    assert(meta.draft&&meta.type==='Draft question set','Hold must not remove an active bank: '+rel);
+    assert(/\bstaged\b/i.test(md.slice(0,1500))&&/\bnot\b/i.test(md.slice(0,1500)),'Explicit unreleased status missing: '+rel);
+    heldDraftSlots+=hold.slots;heldDraftScoreable+=items.length;
+   }else{
+    assert.equal(items.length,hold.scoreable,'Held scoreable count changed: '+rel);
+    for(const item of items){const stem=normalizeMissionStem(item.stem);if(stem)heldStems.add(stem)}
+   }
+   continue;
+  }
+  const projected=path.join(__dirname,'source-cache',rel),md=fs.readFileSync(fs.existsSync(projected)?projected:f,'utf8'),kind=category(rel),slots=countSlots(md);
   const sourceHeading=md.match(/^#\s+(.+)$/m)?.[1]||'';const meta=resourceMeta(rel,sourceHeading,slots);const anchors={};const used=new Map();let named='';for(const line of md.split(/\r?\n/)){const explicit=line.match(/<a\s+[^>]*name=["']([^"']+)["']/i);if(explicit)named=explicit[1];const h=line.match(/^#{1,6}\s+(.+)$/);if(!h)continue;if(/^Q(?:uestion)?\s*\d+[.):]/i.test(h[1])){named='';continue}const label=h[1].trim().replace(/[*_\x60]/g,'');const slug=label.toLowerCase().replace(/[^\p{L}\p{N}_ -]/gu,'').replace(/ /g,'-');const n=used.get(slug)||0;used.set(slug,n+1);if(slug)anchors[slug+(n?'-'+n:'')]=label;if(named){anchors[named]=label;named=''}}meta.anchors=anchors;const priority=resourceEditorialPriority(md);if(priority)meta.priority=priority;resources[rel]=meta;assert(meta.title&&meta.type&&meta.subtitle,'Missing display metadata: '+rel);
   collectVideos(ent.name,rel,md,meta);
   if(rel.split('/')[2]==='Concepts'){
@@ -144,11 +167,10 @@ for(const ent of fs.readdirSync(chapterRoot,{withFileTypes:true})){if(!ent.isFil
 const totals=blank(),banks=blank();for(const c of chapters)for(const k of cats){totals[k]+=c.totals[k];banks[k]+=c.banks[k];assert.equal(c.totals[k],c.records.filter(x=>x.category===k).reduce((s,x)=>s+x.slots,0))}
 assert(chapters.every(c=>c.records.every(r=>!resources[r.path].draft&&resources[r.path].type!=='Draft question set')),'Draft question records must not inflate published inventory');
 assert.equal(draftRecords.reduce((n,r)=>n+r.slots,0),Object.values(resources).filter(m=>m.draft||m.type==='Draft question set').reduce((n,m)=>n+m.slots,0),'Draft slots remain separately recorded');
-const respiratory=chapters.find(c=>c.id==='Respiratory-System');
-const externalFull=respiratory.records.find(f=>f.path==='Chapters/Respiratory-System/External-Practice-MCQs/Respiratory-High-Yield-External-Test-03-30.md');
-assert(externalFull&&externalFull.category==='imported'&&externalFull.slots===30&&externalFull.scoreable===30,'External Test 03 must expose 30 imported scoreable questions');
-assert(!respiratory.records.some(f=>f.path==='Chapters/Respiratory-System/External-Practice-MCQs/New-Heights-Academy-External-Test-02-50-Answer-Companion.md'||f.path==='Chapters/Respiratory-System/External-Practice-MCQs/README.md'),'Companion and catalog are not question banks');
-assert(respiratory.records.some(f=>f.path==='Chapters/Respiratory-System/MCQs/Medical-Surgical-Test-01-Imported-60.md'&&f.category==='imported'&&f.slots===60),'Original Test 01 imported path and count must remain unchanged');
+for(const hold of publicationHolds.entries){
+ assert(!chapters.some(c=>c.records.some(f=>f.path===hold.path))&&!resources[hold.path],'Held resource escaped active inventory: '+hold.path);
+ assert(!fs.existsSync(path.join(questionCache,hold.path+'.json')),'Held question bank escaped compiled cache: '+hold.path);
+}
 for(const [legacy,current] of Object.entries(historicalBankVersions)){
  const previous=historicalRecords.find(x=>x.path===legacy),active=chapters.flatMap(c=>c.records).find(x=>x.path===current);
  assert(previous&&active,'Both historical and active bank must exist');
@@ -253,8 +275,15 @@ assert.deepEqual(missionProgress(0),{targetQuestions:48000,distinctStems:0,remai
 assert.equal(missionProgress(48001).remainingQuestions,0);
 assert(missionStems.size<=scoreableOccurrences&&distinctParserKeys<=scoreableOccurrences&&scoreableOccurrences<=activeSlots,'Mission and slot inventory consistency');
 const missionGoal={...missionProgress(missionStems.size),activeSlots,scoreableOccurrences,distinctParserKeys};
+const heldActive=publicationHolds.entries.filter(x=>!x.draft);
+const heldDraftPaths=publicationHolds.entries.filter(x=>x.draft).map(x=>x.path);
+const heldSummary={paths:[...heldPaths.keys()],folderAliases:publicationHolds.folderAliases,slots:heldActive.reduce((n,r)=>n+r.slots,0),scoreable:heldActive.reduce((n,r)=>n+r.scoreable,0),uniqueStemsExcluded:[...heldStems].filter(s=>!missionStems.has(s)).length,draftPaths:heldDraftPaths,draftSlots:heldDraftSlots,draftScoreable:heldDraftScoreable};
+assert.equal(heldDraftSlots,240,'Only explicitly reviewed draft fragments are held');
+assert(chapters.some(c=>c.records.some(r=>r.path==='Chapters/Eye-and-ENT-Nursing/Mock-Tests/Eye-and-ENT-Nursing-Mock-Test-01-120-MCQs.md'&&r.slots===120)),'Assembled Mock 01 must remain active');
+assert(heldSummary.uniqueStemsExcluded<=heldSummary.scoreable);
+console.log('PUBLICATION HOLD:',JSON.stringify(heldSummary));
 console.log('MISSION GOAL:',JSON.stringify(missionGoal));
-const output={schema:1,missionGoal,masterSeries,videoCatalog,historicalRecords,draftRecords,generatedAt:new Date().toISOString(),sourceCommit:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),method:'Counts include questions with four answer choices in published chapter study files and reviewed root full-syllabus mocks, excluding unfinished draft question sets. Chapter totals and banks below exclude the separate master series. Draft records remain separately available. Some questions appear in both topic practice and mock tests. Reported exam questions may not be official papers. Theory counts use published theory documents, one topic per document; indexes, research notes and drafts are excluded. Notes without questions do not add to question counts.',chapters,totals,banks,resources};
+const output={schema:1,missionGoal,masterSeries,videoCatalog,historicalRecords,draftRecords,publicationHolds:heldSummary,generatedAt:new Date().toISOString(),sourceCommit:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),method:'Counts include questions with four answer choices in published chapter study files and reviewed root full-syllabus mocks, excluding unfinished draft question sets. Chapter totals and banks below exclude the separate master series. Draft records remain separately available. Some questions appear in both topic practice and mock tests. Reported exam questions may not be official papers. Theory counts use published theory documents, one topic per document; indexes, research notes and drafts are excluded. Notes without questions do not add to question counts.',chapters,totals,banks,resources};
 fs.writeFileSync(path.join(__dirname,'study-metrics.json'),JSON.stringify(output));
 console.log('STUDY METRICS:',JSON.stringify({chapters:chapters.length,totals,banks}), 'all per-file sums verified.');
 console.log('RESOURCE TITLES:',Object.keys(resources).length,'Markdown documents indexed with consistent display metadata.');
