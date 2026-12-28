@@ -1,0 +1,11 @@
+# Nursing optional analytics (GA4 free property)
+
+Status: **disabled until verified**. The blank Measurement ID deliberately prevents all third-party tag loading. Do not guess an ID or configure preview/GitHub hosting origins. No billing, Ads, AdSense or automation changes.
+
+Before filling the ID in nursing-analytics.js, confirm the actual GA4 Standard web stream for https://sarkaripe.pages.dev/ and required account terms. Turn off enhanced measurement (including browser history page changes, site search, forms and outbound clicks), Google signals, ads personalization, user-provided data collection and connected advertising destinations. Choose the shortest available data retention period and disable resetting retention on new activity. Verify only the intended free property is linked. Use the public Measurement ID (not an API secret). Do not distribute student data.
+
+The privacy page stores an explicit opt-in locally; default/declined/blocked cookies, a GPC or DNT signal, unconfigured property and noncanonical host result in no Google tag load. Only the study hub and full mock series can load the module. No events are queued before consent. A visitor may withdraw on the privacy page; the GA disable flag is set and the property cookies are removed where accessible. Raw study history remains local. Event payloads are limited to the destination and broad practice mode; no question IDs/text, choices, scores, search text, history or identifiers. Page views use fixed canonical URLs and titles without query/hash.
+
+Events: practice_start, practice_question_checked, practice_complete (learning/quick/revision; collection questions report only checks); mock_start, mock_question_answered, mock_submit (chapter timed and grand strict/flexible). No historical replay or score fields. These represent interaction counts, not unique student or exam-performance metrics.
+
+Validation: run node website/nursing-analytics.test.cjs plus existing unit/build/browser CI. For production, first verify no Google network/script or analytics cookie on a fresh visitor and declined consent; then explicitly allow and visit the study hub, test the practice flows and inspect only the sanitized events in GA Realtime/DebugView; finally withdraw and verify no further events. Do not claim delivery based on the test fixture alone.

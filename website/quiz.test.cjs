@@ -112,3 +112,6 @@ require('./master-mocks.test.cjs');
  assert.equal(compiled.cacheFingerprint,sourceFingerprint(JSON.stringify(compiled.bank)));
  console.log('Structured cache preserves full parser output and rejects stale or altered payloads.');
 }
+
+// Optional analytics is network-free under the consent test fixture.
+require('./nursing-analytics.test.cjs');
