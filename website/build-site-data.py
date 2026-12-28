@@ -6,6 +6,8 @@ from xml.etree import ElementTree as ET
 from html import unescape
 root=Path(__file__).resolve().parent.parent
 site=root/"website"
+from stage_mermaid import stage_mermaid
+stage_mermaid(root)
 repos=("lazyinvestor1209/aiims-norcet-staff-nurse-resources","priyankaverma12-RN12/aiims-norcet-staff-nurse-resources")
 extensions={".svg",".png",".jpg",".jpeg",".gif",".webp",".avif",".bmp"}
 files={p.relative_to(root).as_posix():p for p in (root/"Chapters").rglob("*") if p.is_file()}
