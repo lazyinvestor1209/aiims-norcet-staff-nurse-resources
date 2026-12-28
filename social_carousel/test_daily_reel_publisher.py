@@ -6,6 +6,7 @@ import os
 from pathlib import Path
 import unittest
 from unittest.mock import Mock,MagicMock,patch
+from urllib.error import HTTPError
 
 from publisher import fresh_state,remember_questions
 from question_bank import load_bank
@@ -76,7 +77,7 @@ class DailyGateTests(unittest.TestCase):
 
 class FactGuardTests(unittest.TestCase):
     def test_fact_pool_exact_and_duplicate_guard(self):
-        bank=load_facts(p.ROOT);q=next(x for x in bank if x.id=="fact:neuro-afferent")
+        bank=load_facts(p.ROOT);q=next(x for x in bank if x.id=="fact:neuro-cns")
         state=fresh_state()
         self.assertIn(q,p.eligible_facts(p.ROOT,state,bank))
         for key,value in (("used_ids",q.id),("used_stems",q.stem_hash),("used_stem_texts",p.normalized_stem(q.stem))):
@@ -91,6 +92,7 @@ class FactGuardTests(unittest.TestCase):
             day=FIRST_DAY+dt.timedelta(days=offset)
             q=select_daily_question(p.ROOT,state,day)
             self.assertIn(q,p.eligible_facts(p.ROOT,state,bank))
+            self.assertEqual(q.difficulty,"Easy")
             self.assertNotIn(q.id,selected_ids);self.assertNotIn(q.stem_hash,selected_stems)
             selected_ids.add(q.id);selected_stems.add(q.stem_hash)
             remember_questions(state,[q],bank)
@@ -118,6 +120,36 @@ class FactGuardTests(unittest.TestCase):
         state["slots"][key]["paired_stem_hash"]="incorrect"
         with self.assertRaises(RuntimeError):p.paired_parent(state,DAY,bank)
 
+    def test_medium_fact_and_morning_pair_explicitly_excluded(self):
+        from daily_reel_preview import candidates,select_daily_question
+        from education_schedule import _eligible_pair
+        bank=load_facts(p.ROOT);medium=next(q for q in bank if q.id=="fact:resp-ventilation")
+        self.assertEqual(medium.difficulty,"Medium")
+        self.assertNotIn(medium,p.eligible_facts(p.ROOT,fresh_state(),bank))
+        self.assertFalse(_eligible_pair(medium,fresh_state(),bank,p.near_duplicate,p.historical_stems))
+        data=fresh_state()
+        data["slots"][DAY.isoformat()+"-06"]={"status":"published","permalink_verified":True,
+            "permalink":"https://www.instagram.com/p/morning/","content_mode":"concept",
+            "concept_id":"concept-gas-exchange-v1","paired_question_id":medium.id,
+            "paired_stem_hash":medium.stem_hash,"paired_stem_text":p.normalized_stem(medium.stem)}
+        with self.assertRaisesRegex(RuntimeError,"paired source identity changed"):
+            p.paired_parent(data,DAY,bank)
+        with patch("daily_reel_preview.load_bank",return_value=[medium]):
+            self.assertEqual(list(candidates(p.ROOT,fresh_state())),[])
+            with self.assertRaisesRegex(RuntimeError,"No unused reviewed Easy fact"):
+                select_daily_question(p.ROOT,fresh_state(),DAY)
+
+    def test_top_practice_label_and_comment_prompt_in_approved_layout(self):
+        from daily_reel_preview import question_frame,design,tx
+        q=next(q for q in load_facts(p.ROOT) if q.id=="fact:neuro-cns")
+        with patch("daily_reel_preview.tx",wraps=tx) as text_draw:
+            image=question_frame(design.background(),q,15)
+        self.assertEqual(image.size,(1080,1920))
+        drawn=[c.args[2] for c in text_draw.call_args_list]
+        self.assertIn("NORCET-STYLE PRACTICE • 15 SEC",drawn)
+        self.assertIn("Comment A / B / C / D",drawn)
+        self.assertNotIn("PREVIOUS YEAR QUESTION",drawn)
+
     def test_concept_reel_rejects_previously_used_teaching_id(self):
         from concept_reel_preview import REEL_LESSONS
         lesson=REEL_LESSONS[0];state=fresh_state()
@@ -126,14 +158,16 @@ class FactGuardTests(unittest.TestCase):
             p.verify_concept_preview(Path("preview"),state,lesson,REEL_LESSONS)
 
     def test_preview_rejects_old_timing_or_wrong_source_before_media(self):
-        q=next(x for x in load_facts(p.ROOT) if x.id=="fact:neuro-afferent")
+        q=next(x for x in load_facts(p.ROOT) if x.id=="fact:neuro-cns")
         e={"id":q.id,"stem":q.stem,"stem_hash":q.stem_hash,"source":p.REL.as_posix(),
            "source_blob":"pin","source_locator":q.id,"options":list(q.options),"letter":q.letter,
            "explanation":q.explanation,"subject":q.subject,"difficulty":q.difficulty,"references":list(q.evidence),
+           "exam":q.exam,"label":q.label,
            "question_seconds":15,"answer_reveal_seconds":15,"answer_seconds":7,"duration_seconds":27,
            "audio":p.AUDIO_DESCRIPTOR}
         for wrong in ({"answer_reveal_seconds":12},{"duration_seconds":24},{"source_blob":"wrong"},
-                      {"letter":"wrong"},{"id":"not-reviewed"},{"audio":"old rain bed"}):
+                      {"letter":"wrong"},{"id":"not-reviewed"},{"audio":"old rain bed"},
+                      {"difficulty":"Medium"},{"label":"Previous Year Question"}):
             with patch.object(p,"eligible_facts",return_value=[q]),patch.object(p,"source_blob",return_value="pin"),patch.object(Path,"read_text",return_value=json.dumps({**e,**wrong})),patch.object(p,"verify_daily_assets") as verify:
                 with self.subTest(wrong=wrong),self.assertRaisesRegex(RuntimeError,"Daily Reel evidence"):
                     p.verify_daily_preview(p.ROOT,Path("preview"),fresh_state(),[])
@@ -152,7 +186,7 @@ class StateStub:
 class DailyPublisherTests(unittest.TestCase):
     def setUp(self):
         self.state=StateStub();self.old=copy.deepcopy(self.state.data["slots"])
-        self.q=next(x for x in load_facts(p.ROOT) if x.id=="fact:neuro-afferent")
+        self.q=next(x for x in load_facts(p.ROOT) if x.id=="fact:neuro-cns")
         self.meta=Mock();self.meta.verify.return_value="9";self.meta.publish.return_value="123"
         self.host=Mock();self.host.ref="refs/heads/sarkaripe-social-media/"+TRIGGER.slot
         self.host.commit="a"*40;self.host.urls.return_value={"reel.mp4":"https://example.invalid/reel.mp4","cover.jpg":"https://example.invalid/cover.jpg"}
@@ -185,6 +219,49 @@ class DailyPublisherTests(unittest.TestCase):
         p.require_trigger.return_value=Trigger(DAY,20,"recover",12345,"98766")
         p.publish_daily(p.ROOT)
         self.meta.publish.assert_called_once();self.render.assert_called_once()
+    def assert_quota_fallback_publishes_same_question(self,trigger,q):
+        from gemini_mcq import Gemini
+        api=Gemini("fixture")
+        errors=[HTTPError("https://example.invalid",429,"RESOURCE_EXHAUSTED",{},None) for _ in range(2)]
+        with patch.dict(os.environ,{"IG_GEMINI_ENABLED":"true","GEMINI_API_KEY":"fixture"}),patch("gemini_mcq.Gemini",return_value=api),patch.object(api.opener,"open",side_effect=errors) as op:
+            p.publish_daily(p.ROOT)
+            entry=self.state.data["slots"][trigger.slot]
+            self.assertTrue(entry["permalink_verified"])
+            self.assertEqual(entry["questions"],[q.id])
+            self.assertEqual(entry["stems"],[q.stem_hash])
+            self.assertEqual(entry["question_generation"],{"origin":"verified-bank","reason":"Gemini HTTP 429"})
+            self.assertEqual(self.render.call_args.kwargs["question"],q)
+            self.assertIsNone(self.render.call_args.kwargs["draft"])
+            self.assertIn(q.id,self.state.data["used_ids"])
+            self.assertIn(q.stem_hash,self.state.data["used_stems"])
+            self.assertEqual(op.call_count,2)
+            p.require_trigger.return_value=Trigger(trigger.day,trigger.hour,"recover",12345,"98766")
+            p.publish_daily(p.ROOT)
+            self.assertEqual(op.call_count,2)
+            self.meta.publish.assert_called_once()
+            self.render.assert_called_once()
+
+    def test_20_quota_failure_falls_back_and_publishes_once(self):
+        self.assert_quota_fallback_publishes_same_question(TRIGGER,self.q)
+
+    def test_07_quota_failure_preserves_verified_morning_pair_and_publishes_once(self):
+        paired=next(q for q in load_facts(p.ROOT) if q.id=="fact:resp-alveoli")
+        parent_key=DAY.isoformat()+"-06"
+        parent={"status":"published","media_id":"999","permalink_verified":True,"permalink":"https://www.instagram.com/p/morning/",
+                "content_mode":"concept","concept_id":"concept-gas-exchange-v1",
+                "paired_question_id":paired.id,"paired_stem_hash":paired.stem_hash,
+                "paired_stem_text":p.normalized_stem(paired.stem)}
+        self.state.data["slots"][parent_key]=copy.deepcopy(parent)
+        trigger=Trigger(DAY,7,"schedule",None,"98765")
+        p.require_trigger.return_value=trigger
+        p.load_bank.return_value=[paired]
+        p.eligible_facts.return_value=[paired]
+        p.verify_daily_preview.return_value=(paired,"caption",{"reel.mp4":"aa","cover.jpg":"bb"},10)
+        self.assert_quota_fallback_publishes_same_question(trigger,paired)
+        self.assertEqual(self.state.data["slots"][parent_key],parent)
+        self.assertEqual(self.state.data["slots"][trigger.slot]["parent_slot"],parent_key)
+        self.select.assert_not_called()
+
     def test_pause_and_missing_bootstrap_or_ambiguous_past_slot(self):
         with patch.dict(os.environ,{"IG_REEL_PUBLISH_ENABLED":"false"}):p.publish_daily(p.ROOT)
         self.render.assert_not_called()

@@ -432,7 +432,7 @@ def prepare_slot(bank,ledger,h,day,root=ROOT):
         held_hashes={v.get("paired_stem_hash") for v in ledger["slots"].values()}
         held_stems={normalized_stem(v["paired_stem_text"]) for v in ledger["slots"].values() if v.get("paired_stem_text")}
         history=historical_stems(ledger,bank)|held_stems|{normalized_stem(row["stem"]) for row in VERIFIED_ROWS}
-        if (pair is None or pair.id not in PAIRS.get(identity,()) or pair.difficulty not in ("Easy","Medium")
+        if (pair is None or pair.id not in PAIRS.get(identity,()) or pair.difficulty!="Easy"
                 or pair.id in held or pair.stem_hash in held_hashes or pair.id in ledger["used_ids"]
                 or pair.stem_hash in ledger["used_stems"] or metadata.get("paired_stem_hash")!=pair.stem_hash
                 or normalized_stem(metadata.get("paired_stem_text",""))!=normalized_stem(pair.stem)

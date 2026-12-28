@@ -32,6 +32,7 @@ jobs:
       - name: Verify daily schedule, recovery and fresh source without credentials
         run: |
           /usr/bin/python3 -m unittest discover -s social_carousel -p 'test_daily_reel*.py' -v
+          /usr/bin/python3 -m unittest discover -s social_carousel -p 'test_gemini_mcq.py' -v
           preview_day=$(/usr/bin/python3 -c 'import datetime as d; from zoneinfo import ZoneInfo; print(max(d.date(2026,12,29),d.datetime.now(ZoneInfo("Asia/Kolkata")).date()).isoformat())')
           /usr/bin/python3 social_carousel/daily_reel_publisher.py --date "$preview_day" --preview-all daily-reel-preview
       - uses: actions/upload-artifact@v4
