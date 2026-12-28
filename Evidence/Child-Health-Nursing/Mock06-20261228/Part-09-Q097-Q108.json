@@ -1,0 +1,246 @@
+{
+  "status": "Non-scoring candidate evidence only, full active/held/peer clinical and difficulty review pending.",
+  "claim": 8134250113,
+  "questions": [
+    {
+      "id": "CH-M06-20261228-097",
+      "difficulty": "Difficult",
+      "objective": "JIA high risk uveitis screening every3 months",
+      "key": "A",
+      "stem": "A five-year-old with recently diagnosed oligoarticular juvenile idiopathic arthritis is ANA-positive and has no eye symptoms. The family asks how often screening for associated uveitis should occur. Which interval is conditionally recommended by the 2019 ACR guideline for this high-risk profile?",
+      "options": [
+        "Every three months",
+        "Every six to twelve months in all high-risk children",
+        "Only after painful red eyes or blurred vision develop",
+        "Once at diagnosis with no planned repeat examinations"
+      ],
+      "rationales": [
+        "Young age at disease onset, ANA positivity, oligoarthritis and short disease duration place the child in a high-risk group. ACR conditionally recommends ophthalmic screening every three months because inflammation may be silent.",
+        "Longer intervals may be appropriate for some lower-risk profiles, but the named high-risk profile has a more frequent suggested schedule.",
+        "Uveitis associated with JIA may be asymptomatic until complications occur, so symptom-triggered visits alone are inadequate.",
+        "A normal initial examination does not remove later uveitis risk. Regular screening is important."
+      ],
+      "source": "https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/acr.23871"
+    },
+    {
+      "id": "CH-M06-20261228-098",
+      "difficulty": "Difficult",
+      "objective": "controlled JIA uveitis monitoring topical versus systemic taper timing",
+      "key": "B",
+      "stem": "Two children with juvenile idiopathic arthritis-associated uveitis are stable. One has a planned reduction in topical glucocorticoid eye drops and the other has a planned reduction in systemic therapy. Which pairing of ophthalmic review intervals is specified by the ACR guideline after each change?",
+      "options": [
+        "Topical change within two months, systemic change within one month",
+        "Topical change within one month, systemic change within two months",
+        "Both changes at the next annual eye examination",
+        "Both changes only if eye symptoms occur"
+      ],
+      "rationales": [
+        "The intervals are reversed. More frequent review is advised after topical glucocorticoid changes.",
+        "ACR strongly recommends ophthalmic monitoring within one month after each change in topical glucocorticoids and within two months after changing systemic therapy in controlled JIA-associated uveitis. Individual needs may warrant closer review.",
+        "An annual examination is too infrequent for monitoring these treatment changes.",
+        "Recurrence of joint-associated uveitis may be silent, so planned ophthalmic monitoring cannot be replaced by waiting for symptoms."
+      ],
+      "source": "https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/acr.23871"
+    },
+    {
+      "id": "CH-M06-20261228-099",
+      "difficulty": "Easy",
+      "objective": "HLA B27 JIA acute anterior uveitis family warning signs",
+      "key": "C",
+      "stem": "An adolescent with HLA-B27-positive enthesitis-related juvenile arthritis is receiving education about eye complications. What symptoms should the nurse teach the family to report promptly?",
+      "options": [
+        "Only changes in appetite during a flare",
+        "Only changes in joint swelling after exercise",
+        "New eye pain, redness or sensitivity to light",
+        "Changes in hair texture without visual symptoms"
+      ],
+      "rationales": [
+        "Appetite changes may be relevant to general wellbeing but are not characteristic warning symptoms of acute anterior uveitis.",
+        "Joint symptoms do not provide an adequate warning of a new eye complication.",
+        "ACR recommends educating HLA-B27-positive children with enthesitis-related or psoriatic arthritis about acute anterior uveitis warning signs. A painful red or light-sensitive eye needs prompt assessment.",
+        "Hair changes do not replace the need to recognize and report acute eye symptoms."
+      ],
+      "source": "https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/acr.23871"
+    },
+    {
+      "id": "CH-M06-20261228-100",
+      "difficulty": "Easy",
+      "objective": "JIA long-term NSAID inquire GI symptoms actively",
+      "key": "D",
+      "stem": "A school-age child with juvenile idiopathic arthritis takes prescribed NSAID treatment regularly. The child has not spontaneously reported adverse effects. Which symptom area should the nurse actively explore during follow-up?",
+      "options": [
+        "Only whether the medicine changes sleep timing",
+        "Only whether the tablets have a preferred color",
+        "Only whether the child has used a new shoe size",
+        "Gastrointestinal discomfort or symptoms of bleeding"
+      ],
+      "rationales": [
+        "Sleep concerns can be discussed, but gastrointestinal adverse effects are especially relevant to ongoing NSAID use.",
+        "The tablet color does not establish tolerance or safety.",
+        "Changes in shoe size may reflect growth, not medication tolerability.",
+        "The ACR pediatric guideline notes gastrointestinal distress with regular NSAID use and encourages clinicians to ask about symptoms that children or caregivers may not report. Follow prescribed blood count, liver and kidney monitoring and escalate signs of bleeding."
+      ],
+      "source": "https://acrjournals.onlinelibrary.wiley.com/doi/full/10.1002/acr.24839"
+    },
+    {
+      "id": "CH-M06-20261228-101",
+      "difficulty": "Medium",
+      "objective": "JIA methotrexate routine LFT timing transient elevation within2 days",
+      "key": "A",
+      "stem": "A child with juvenile idiopathic arthritis received a prescribed weekly methotrexate dose yesterday. A routine, nonurgent liver-function blood test is planned today. What consideration does the 2021 ACR guideline identify?",
+      "options": [
+        "Routine testing within two days of the methotrexate dose may show transient elevations, so confirm the planned timing with the clinician",
+        "Testing immediately after the dose gives the only useful measurement of chronic liver toxicity",
+        "Routine liver monitoring is unnecessary when a child feels well",
+        "A single short-term elevation establishes permanent liver injury"
+      ],
+      "rationales": [
+        "ACR notes that liver-function results can be transiently elevated during the two days after methotrexate administration and discourages routine testing within this window. The team should choose appropriate timing without delaying investigations of suspected clinical toxicity.",
+        "Immediate post-dose testing may be misleading for routine monitoring, rather than providing the only valid result.",
+        "A child may have laboratory abnormalities without symptoms, so monitoring remains important.",
+        "An isolated result needs clinical interpretation. Transient changes and other possible causes must be considered before determining the significance."
+      ],
+      "source": "https://acrjournals.onlinelibrary.wiley.com/doi/full/10.1002/acr.24839"
+    },
+    {
+      "id": "CH-M06-20261228-102",
+      "difficulty": "Medium",
+      "objective": "JIA suspected active synovitis no routine screening radiographs before advanced imaging",
+      "key": "B",
+      "stem": "A child with juvenile idiopathic arthritis has persistent symptoms suggesting active synovitis. Advanced imaging is being considered to identify inflammation. A colleague suggests that screening plain radiographs must always be obtained before advanced imaging for this purpose. What does the ACR guideline recommend?",
+      "options": [
+        "Use screening radiography as a required gate even when advanced imaging is already clinically indicated",
+        "Do not require screening radiographs solely as a preliminary test to identify active synovitis or enthesitis before advanced imaging",
+        "Avoid advanced imaging whenever the child's radiograph is normal",
+        "Replace clinical assessment of inflammation with routine radiography alone"
+      ],
+      "rationales": [
+        "The guideline does not recommend mandatory screening radiography for this particular purpose.",
+        "ACR strongly advises against using radiographs as a screening test before advanced imaging solely to identify active synovitis or enthesitis. Imaging is selected according to the clinical question and potential benefits.",
+        "Normal radiographs cannot rule out active inflammation that may be detected by another modality.",
+        "Plain radiography can have other clinical roles, but it does not replace examination or appropriate imaging of active inflammation."
+      ],
+      "source": "https://acrjournals.onlinelibrary.wiley.com/doi/full/10.1002/acr.24839"
+    },
+    {
+      "id": "CH-M06-20261228-103",
+      "difficulty": "Easy",
+      "objective": "SSNS pediatric fluid restriction not routine without indications",
+      "key": "C",
+      "stem": "A child with steroid-sensitive nephrotic syndrome is stable and has neither severe edema nor hyponatremia. A routine strict fluid restriction is proposed only because the diagnosis appears on the chart. Which principle is supported by IPNA?",
+      "options": [
+        "All children with nephrotic syndrome require the same strict fluid restriction",
+        "Fluid restriction should be based solely on the child's age",
+        "Routine fluid restriction is not recommended without a specific clinical indication",
+        "Withhold all oral fluid until the urine protein is negative"
+      ],
+      "rationales": [
+        "Children with nephrotic syndrome vary in volume status and may need different fluid plans.",
+        "Clinical findings, sodium levels and edema severity matter more than age alone.",
+        "IPNA does not recommend routine fluid restriction in steroid-sensitive nephrotic syndrome. Restriction may be considered in significant hyponatremia or severe edema under hospital supervision.",
+        "Withholding all fluid could worsen intravascular depletion and is not a routine treatment for proteinuria."
+      ],
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9589698/"
+    },
+    {
+      "id": "CH-M06-20261228-104",
+      "difficulty": "Difficult",
+      "objective": "nephrotic edema plus intravascular hypovolemia review diuretic",
+      "key": "D",
+      "stem": "A child with nephrotic syndrome has visible edema but also develops tachycardia, prolonged capillary refill and reduced urine output. The clinical team suspects intravascular hypovolemia. A diuretic dose is due. What is the safest nursing response according to IPNA?",
+      "options": [
+        "Administer the diuretic solely because external edema is present",
+        "Increase the diuretic to restore circulating volume",
+        "Restrict fluid without reassessing the signs of hypovolemia",
+        "Promptly review the dose with the specialist team because diuretics may worsen hypovolemia despite visible edema"
+      ],
+      "rationales": [
+        "Edema outside the blood vessels does not prove that circulating volume is adequate. The described signs raise concern for depletion.",
+        "Increasing urine loss in a hypovolemic child can worsen perfusion and precipitate acute kidney injury or shock.",
+        "A fluid decision requires assessment of actual volume status and the underlying condition.",
+        "IPNA recommends withholding diuretics in children with signs of hypovolemia because they may worsen intravascular depletion and risks of thrombosis, shock or kidney injury. Obtain urgent clinical assessment and follow the authorized treatment plan."
+      ],
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9589698/"
+    },
+    {
+      "id": "CH-M06-20261228-105",
+      "difficulty": "Difficult",
+      "objective": "SSNS hypovolemic shock specialist albumin 4–5 no furosemide",
+      "key": "A",
+      "stem": "A child with steroid-sensitive nephrotic syndrome has been assessed by the emergency team as being in hypovolemic shock with hypotension. The team follows the IPNA recommendation on albumin treatment for this specific situation. Which option is suggested?",
+      "options": [
+        "Clinician-prescribed 4% or 5% albumin without furosemide, with emergency reassessment",
+        "Concentrated 20% or 25% albumin combined with furosemide as an automatic shock treatment",
+        "Furosemide alone because the child has edema",
+        "A fluid restriction as the primary measure to restore blood pressure"
+      ],
+      "rationales": [
+        "IPNA suggests 4% or 5% albumin without furosemide in hypovolemic shock or hypotension in this clinical population. The emergency team determines individualized resuscitation and monitors response closely.",
+        "Concentrated albumin with possible later furosemide is described in selected nonshock hypovolemia after restoration of circulating volume and persistent inadequate urine output. It is not the automatic combination for hypotensive shock.",
+        "Furosemide alone can reduce intravascular volume further and does not restore perfusion.",
+        "A child in hypovolemic shock needs urgent resuscitation, not routine restriction."
+      ],
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9589698/"
+    },
+    {
+      "id": "CH-M06-20261228-106",
+      "difficulty": "Medium",
+      "objective": "pediatric nephrotic state individualized thromboprophylaxis not routine",
+      "key": "B",
+      "stem": "A child with an acute nephrotic relapse is being assessed for thromboembolic risk. The caregiver asks whether every child receives a preventive anticoagulant during relapse. Which explanation reflects IPNA?",
+      "options": [
+        "Every child receives the same anticoagulant regimen regardless of bleeding risk or clinical findings",
+        "Routine prophylactic anticoagulation is not recommended for every child, and the specialist considers individual risk factors",
+        "Thromboembolism is impossible during nephrotic relapse because protein is lost in urine",
+        "Anticoagulation can be started independently by a caregiver based on visible swelling"
+      ],
+      "rationales": [
+        "A blanket regimen may expose children to unnecessary bleeding risk and is not supported by the guideline.",
+        "IPNA notes increased thrombosis risk during acute nephrosis but insufficient evidence for routine prophylaxis. Individual considerations can include dehydration, immobility, infection, vascular access and other thrombotic risks.",
+        "Nephrotic relapse can be associated with hypercoagulability and thromboembolic events.",
+        "Anticoagulation requires a prescribed individualized decision, not an unmonitored home response to edema."
+      ],
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9589698/"
+    },
+    {
+      "id": "CH-M06-20261228-107",
+      "difficulty": "Medium",
+      "objective": "SSNS persistent low IgG plus recurrent or severe infections consider IVIG",
+      "key": "C",
+      "stem": "A child with steroid-sensitive nephrotic syndrome receiving specialist therapy has persistently low total immunoglobulin G and recurrent severe infections. The team is considering additional infection-prevention strategies. Which intervention may be discussed under IPNA guidance?",
+      "options": [
+        "Begin preventive immunoglobulin solely whenever any isolated IgG value is low",
+        "Use intravenous immunoglobulin as a replacement for treating active infection",
+        "Consider specialist-directed preventive intravenous immunoglobulin because low IgG is persistent and significant infections recur",
+        "Exclude all infection-related interventions if the child's edema improves"
+      ],
+      "rationales": [
+        "Low circulating IgG can occur during nephrotic relapse. An isolated low value without significant infection does not automatically establish a need for replacement.",
+        "Active infections still require appropriate diagnosis and treatment. Preventive immunoglobulin does not replace that care.",
+        "IPNA suggests consideration of preventive IVIG for persistently low total IgG accompanied by recurrent or severe infections, with specialist assessment of benefits and risks.",
+        "Resolution of edema does not remove the need to evaluate immunosuppression and recurrent infection risk."
+      ],
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9589698/"
+    },
+    {
+      "id": "CH-M06-20261228-108",
+      "difficulty": "Easy",
+      "objective": "SSNS daily first morning urine home monitoring until remission",
+      "key": "D",
+      "stem": "A family is caring for a child with steroid-sensitive nephrotic syndrome during treatment of a relapse. The team has supplied urine protein dipsticks. Which routine home-monitoring instruction is consistent with IPNA until remission?",
+      "options": [
+        "Wait until swelling becomes severe before using the dipsticks",
+        "Measure the urine only at the next scheduled clinic visit",
+        "Use urine color alone instead of the protein dipstick",
+        "Check urine protein daily, preferably using the first morning sample"
+      ],
+      "rationales": [
+        "Proteinuria may change before edema becomes obvious, so waiting until severe swelling can delay recognition of the response or recurrence.",
+        "Home monitoring is intended to give the team information between clinic visits.",
+        "Urine color cannot reliably establish the amount of protein present.",
+        "IPNA advises daily home dipstick testing until remission, preferably on the first morning urine. Follow the individual reporting and treatment plan and do not change prescribed medicines independently."
+      ],
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9589698/"
+    }
+  ]
+}
