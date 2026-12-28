@@ -74,3 +74,11 @@ Cumulative 70/120, 28 Easy, 28 Medium, 14 Difficult, 280 rationales. Candidate-o
 Mandatory coaching NPrep, Nursing Wallah, Utkarsh, Adda247, Vijay antenatal health education and occupational hazard searches. Utkarsh rxNqK3h-420 topic counseling metadata; Adda247 practice metadata not copied; no exact playback or timestamps, learner competitor links absent.
 
 Cumulative 80/120 provisional, 32 Easy, 32 Medium, 16 Difficult; 320 option explanation lines. Candidate-only evidence under claim8135210830. No scored source or PR.
+
+## Part 09 provisional Q081–090
+
+4 Easy, 4 Medium, 2 Difficult. NHS CVS/amniocentesis procedural patient information and September2026 UK FASP current screening pathway. Easy basics: placental tissue specimen in CVS, amniotic fluid specimen in amniocentesis, maternal blood specimen NIPT chromosomal screening, limits normal anatomy scan. Medium: watery fluid loss after amniocentesis requires assessment, usual CVS 11–14w, lower-chance NIPT is not definitive exclusion, mild short-term cramps/light spotting after uncomplicated CVS versus danger symptoms. Difficult: no-result NIPT counseling options, second opinion and prompt referral when compromised scan also suggests an abnormality. Active37,287 keyed nearest and fresh d7d17ebc artifact18012576533 targeted CVS/amnio/NIPT term screen, held10,217 and nine standalone Mains1,440. Rejected proposed maternal DNA contamination quality check as near prior biochemistry prenatal sample contamination question. Prior fetal RHD genotype specimen maternal blood distinct from NIPT chromosome screening, prior mosaic CVS amniocentesis confirmation distinct basic samples and usual timing, existing incomplete fetal heart views routine repeat contrasted suspected abnormality referral. No fetal sex selection or provision. Final clinical/difficulty and current-main plus peer scans mandatory.
+
+Mandatory coaching NPrep, Nursing Wallah, Utkarsh, Adda247, Vijay prenatal diagnostic/screening discovery. NPrep NORCET11 marketing evidence on membrane testing unrelated; Aarogyam NORCET10 diagnostic procedures metadata, no content copied or exam/timestamp assertion. No learner competitor references.
+
+Cumulative 90/120 candidate-only, 36 Easy, 36 Medium,18 Difficult,360 option rationales. Claim8135210830; no scored source or PR.
