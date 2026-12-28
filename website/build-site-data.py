@@ -86,6 +86,86 @@ text,marker,_=text.partition("## Mock-exclusive draft checkpoint")
 assert marker, "Eye/ENT editorial checkpoint changed"
 assert "Eye-and-ENT-Nursing-Mock-Test-01-120-MCQs.md" in text, "Assembled Mock 01 must remain available"
 eye_plan.write_text(text.rstrip()+"\n",encoding="utf-8")
+# The editorial audit found these exact nonofficial exam-reference URLs in two
+# original Cardiovascular guides. Do not distribute the links as study sources.
+# Retain original Git bytes, descriptive attribution and all question identities.
+reference_projections = [
+  {
+    "path": "Chapters/Cardiovascular-System/Concepts/Cardiovascular-System-Master-Guide.md",
+    "blob": "caab4d72062cded462419b2294121aa1d8c468b3",
+    "urls": [
+      {
+        "url": "https://hpgeneralstudies.com/solved-paper-hp-staff-nurse-exam-2020-hpssc-hamirpur-part-1/",
+        "occurrences": 1
+      },
+      {
+        "url": "https://ramanacademy.in/hp-staff-nurse-previous-year-question-papers/",
+        "occurrences": 1
+      },
+      {
+        "url": "https://himexam.com/hp-staff-nurse-previous-question-papers-pdf-download/",
+        "occurrences": 2
+      },
+      {
+        "url": "https://myeducationwire.b-cdn.net/wp-content/uploads/2025/02/AIIMS_NORCET_2023_Question-Paper.pdf",
+        "occurrences": 1
+      },
+      {
+        "url": "https://allnursingjobs4u.blogspot.com/2020/04/pgi-staff-nurse-previous-year-question.html",
+        "occurrences": 1
+      },
+      {
+        "url": "https://ramanacademy.in/previous-papers/staff-nurse-hpssc-october-2020/",
+        "occurrences": 2
+      },
+      {
+        "url": "https://nextnurse.in/pyq/pgimer-nursing-officer/pgimer-nursing-officer-pgimer-no-2020",
+        "occurrences": 1
+      },
+      {
+        "url": "https://testbook.com/question-answer/ecg-given-below-is-of--6298516cf77ee164918a8c21",
+        "occurrences": 1
+      },
+      {
+        "url": "https://testbook.com/question-answer/cardiac-output-is-increased-in-case-of--62c539c4c6e14093ce29e619",
+        "occurrences": 1
+      },
+      {
+        "url": "https://testbook.com/question-answer/what-is-the-major-goal-of-nursing-care-for-a-clien--677d2fa6264e0b0fee707bfa/amp",
+        "occurrences": 1
+      },
+      {
+        "url": "https://www.scribd.com/document/1057778094/SGPGI-Nursing-Officer-Question-Paper-28-Feb-2024-Shift-1",
+        "occurrences": 1
+      }
+    ]
+  },
+  {
+    "path": "Chapters/Cardiovascular-System/Concepts/Extra-High-Yield-Concepts-and-MCQs.md",
+    "blob": "4fda5febb11061930020f386c414030860eb82aa",
+    "urls": [
+      {
+        "url": "https://www.snowstudy.in/wp-content/uploads/2022/09/Staff-Nurse-933-Post-Code-Question-Paper.pdf#page=10",
+        "occurrences": 1
+      }
+    ]
+  }
+]
+for projection in reference_projections:
+    name=projection["path"]
+    raw=files[name].read_bytes()
+    assert hashlib.sha1(f"blob {len(raw)}\0".encode()+raw).hexdigest()==projection["blob"], "Reviewed reference source changed: "+name
+    public_md=source_cache/name
+    projected=public_md.read_text(encoding="utf-8")
+    for entry in projection["urls"]:
+        url=entry["url"]
+        assert projected.count(url)==entry["occurrences"], "Reviewed external reference occurrence changed: "+name
+        pattern=r"(?<!!)\[([^\]\n]*)\]\(\s*"+re.escape(url)+r"\)"
+        projected=re.sub(pattern,lambda m: "unverified exam reference" if m.group(1).strip().lower()=="here" else m.group(1),projected)
+        projected=projected.replace(url,"unverified secondary transcription (official key not verified)")
+        assert url not in projected
+    public_md.write_text(projected,encoding="utf-8")
+print("REFERENCE PROJECTION:",sum(len(p["urls"]) for p in reference_projections),"reviewed unofficial URLs /",sum(e["occurrences"] for p in reference_projections for e in p["urls"]),"occurrences removed from public guides",flush=True)
 # Remove links to exact held resources or their now-empty folder, including old Markdown cross-links.
 held_routes=held_paths|{p.rstrip("/") for p in publication_holds["folderAliases"]}
 for public_md in source_cache.rglob("*.md"):
@@ -134,7 +214,31 @@ for item in (missing+invalid_svg):print("SOURCE ISSUE:",json.dumps(item,ensure_a
 
 # Inventory is generated from this exact checkout, not from filenames or headline claims.
 import subprocess
+# Link-only redaction must not change question stems/options/keys, IDs, scoring
+# signature, normalized practice identities or question-slot counts.
+identity_script = r"""
+const fs = require('node:fs'), assert = require('node:assert/strict');
+const [quiz,progress,routine,original,projected]=process.argv.slice(1);
+const {parseBank,bankSignature}=require(quiz), {countSlots}=require(progress), {practiceKey}=require(routine);
+const a=fs.readFileSync(original,'utf8'),b=fs.readFileSync(projected,'utf8');
+const left=parseBank(a),right=parseBank(b);
+assert.equal(countSlots(a),countSlots(b));
+assert.equal(left.total,right.total);
+assert.equal(left.rejected.length,right.rejected.length);
+assert.equal(bankSignature(left.items),bankSignature(right.items));
+assert.deepEqual(left.items.map(practiceKey),right.items.map(practiceKey));
+"""
+for projection in reference_projections:
+    name=projection["path"]
+    subprocess.run(['node','-e',identity_script,str(site/'quiz.js'),str(site/'progress.js'),str(site/'routine.js'),str(files[name]),str(source_cache/name)],check=True)
 subprocess.run(['node',str(site/'build-metrics.cjs')],check=True)
+# Compiled caches use the projected content too; assert no reviewed URL escaped.
+for projection in reference_projections:
+    cache=site/"question-bank-cache"/(projection["path"]+".json")
+    if cache.is_file():
+        compiled=cache.read_text(encoding="utf-8")
+        assert all(entry["url"] not in compiled for entry in projection["urls"]), "Unofficial reference escaped question cache"
+
 # Structured question presentation indexes use the same exact active parser identities.
 subprocess.run(['node',str(site/'build-question-index.cjs')],check=True)
 
