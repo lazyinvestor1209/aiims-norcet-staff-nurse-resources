@@ -68,6 +68,9 @@ def icon(d,x,y,kind,size=34,color=BRAND,width=3):
     elif kind=='arrow':
         d.line((x,y+s*.5,x+s*.9,y+s*.5),fill=color,width=width)
         d.line((x+s*.51,y+s*.15,x+s*.92,y+s*.50,x+s*.51,y+s*.86),fill=color,width=width,joint='curve')
+    elif kind=='arrow-up-right':
+        d.line((x+s*.17,y+s*.83,x+s*.83,y+s*.17),fill=color,width=width)
+        d.line((x+s*.17,y+s*.17,x+s*.83,y+s*.17,x+s*.83,y+s*.83),fill=color,width=width,joint='curve')
     elif kind=='book':
         d.line((x+s*.5,y+s*.25,x+s*.5,y+s*.93),fill=color,width=width)
         d.polygon([(x,y+s*.07),(x+s*.50,y+s*.25),(x+s,y+s*.07),(x+s,y+s*.74),(x+s*.50,y+s*.93),(x,y+s*.74)],outline=color,width=width)
@@ -117,11 +120,20 @@ def exam_label(d,exam,y=188,dark=False):
     assert width<=735, ('exam label too long', exam)
     rr(d,(64,y,64+width,y+49),24,fill)
     tx(d,(85,y+13),exam,size,txt,True)
-def question(page,num,exam,stem,opts,subject,challenge=False):
+def difficulty_badge(d,difficulty,y,dark=False):
+    colors={'Easy':('#DDF6E8','#176445'),'Medium':('#FFF0D4','#815316'),
+            'Difficult':('#FBE2E6','#9A3042')}
+    if difficulty not in colors: raise ValueError("Explicit difficulty required.")
+    fill,ink=colors[difficulty]
+    size=17; width=int(tw(d,difficulty,size,True))+30
+    rr(d,(1016-width,y,1016,y+27),13,fill)
+    tx(d,(1001,y+5),difficulty,size,ink,True,'rt')
+def question(page,num,exam,stem,opts,subject,challenge=False,difficulty=None):
     if challenge and (page,num)!=(5,3): raise ValueError("Comment challenge must be question 3 on slide 5.")
     im=bg();d=ImageDraw.Draw(im);header(im,d,subject)
     exam_label(d,exam)
     tx(d,(1016,202),f'QUESTION {num:02}',22,MUTED,True,'rt')
+    difficulty_badge(d,difficulty,243)
     stem_size=next((z for z in (52,48,44,40,38) if len(wrap(d,stem,z,952,True))*z*1.2<=240),None)
     assert stem_size, ('stem too long',stem)
     ey=para(d,64,276,stem,stem_size,952,INK,True,1.20)
@@ -138,19 +150,25 @@ def question(page,num,exam,stem,opts,subject,challenge=False):
         y+=rowh+gap
     assert y<=1095,(y,stem)
     if challenge:
-        tx(d,(64,1114),'Your turn! Comment Q3: A, B, C or D.',31,BRAND,True)
-        tx(d,(64,1158),'Free practice: '+DOMAIN+' · Link in bio',24,BRAND,True)
-        tx(d,(64,1190),'Telegram: '+TG,20,MUTED)
+        tx(d,(64,1098),'Your turn! Comment Q3: A, B, C or D.',28,BRAND,True)
+        tx(d,(64,1135),'Share & save this post for future revision.',23,MUTED,True)
+        tx(d,(64,1167),DOMAIN+' · Link in bio',22,BRAND,True)
+        tx(d,(64,1193),'Telegram: '+TG,18,MUTED)
+        rr(d,(760,1148,1016,1208),20,BRAND)
+        icon(d,781,1161,'instagram',32,WHITE,3)
+        tx(d,(828,1166),'Follow us',25,WHITE,True)
+        icon(d,969,1164,'arrow-up-right',27,WHITE,4)
     else:
         tx(d,(64,1114),'Think of your answer, then swipe.',27,BRAND,True)
         icon(d,978,1111,'arrow',34,BRAND,4)
     footer(d,page)
     return im
-def answer(page,num,exam,letter,title,explain,tip,subject):
+def answer(page,num,exam,letter,title,explain,tip,subject,difficulty=None):
     im=bg();d=ImageDraw.Draw(im);header(im,d,subject)
     rr(d,(36,166,1044,1191),32,DEEP)
     exam_label(d,exam,200,True)
     tx(d,(1016,215),f'ANSWER {num:02}',22,'#D2E9FC',True,'rt')
+    difficulty_badge(d,difficulty,250,True)
     # Mint success creates a semantic difference without changing the brand palette.
     rr(d,(64,278,1016,490),26,AQUA)
     d.ellipse((96,328,176,408),fill=CHECK)

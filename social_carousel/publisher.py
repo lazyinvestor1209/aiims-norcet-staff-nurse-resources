@@ -4,10 +4,11 @@ Credentials never enter git, captions, logs, or command-line arguments.
 Live operation is deliberately opt-in and restricted to the verified account.
 """
 import argparse, datetime as dt, json, os, re, subprocess, tempfile, time
+from difflib import SequenceMatcher
 from pathlib import Path
 from zoneinfo import ZoneInfo
 from urllib import request, parse, error
-from question_bank import load_bank, fingerprint
+from question_bank import load_bank, fingerprint, normalized_stem
 import approved_template as theme
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -46,7 +47,43 @@ def test_confirmed(data):
     return entry.get("status")=="published" and entry.get("test_verified") is True and bool(entry.get("permalink"))
 
 def fresh_state():
-    return {"version":1,"slots":{},"used_stems":[fingerprint(q) for q in LEGACY],"used_ids":[]}
+    return {"version":1,"slots":{},"used_stems":[fingerprint(q) for q in LEGACY],"used_ids":[],
+            "used_stem_texts":[normalized_stem(q) for q in LEGACY]}
+
+def historical_stems(ledger,bank):
+    used=set(ledger["used_stems"]); ids=set(ledger["used_ids"])
+    history=set(ledger.get("used_stem_texts",[]))
+    history.update(normalized_stem(q) for q in LEGACY)
+    history.update(normalized_stem(q.stem) for q in bank if q.id in ids or q.stem_hash in used)
+    return history
+
+def remember_questions(ledger,questions,bank=()):
+    # Backwards compatible: old ledgers retain every existing exact fingerprint
+    # and question ID; new selections additionally retain normalized stem text.
+    history=historical_stems(ledger,bank)
+    ledger["used_stems"].extend(q.stem_hash for q in questions)
+    ledger["used_ids"].extend(q.id for q in questions)
+    history.update(normalized_stem(q.stem) for q in questions)
+    ledger["used_stem_texts"]=sorted(history)
+
+def near_duplicate(a,b):
+    """Conservative lexical near-duplicate screening, not semantic AI."""
+    if a==b: return True
+    aa,bb=set(a.split()),set(b.split())
+    if min(len(aa),len(bb))<5: return False
+    overlap=len(aa&bb)/len(aa|bb)
+    if overlap>=.83: return True
+    return overlap>=.65 and SequenceMatcher(None,a,b,autojunk=False).ratio()>=.90
+
+def difficulty_plan(day,h):
+    # 15 questions/day cannot be divided into fractional MCQs.
+    # In alternating days use 9E/5M/1D and 9E/4M/2D. Rotate the
+    # challenging slots daily, and always keep the comment question Easy.
+    i=SLOTS.index(h); day_number=day.toordinal()
+    special=day_number%len(SLOTS)
+    if i==special: return ("Medium","Difficult","Easy")
+    if day_number%2 and i==(special+1)%len(SLOTS): return ("Easy","Difficult","Easy")
+    return ("Easy","Medium","Easy")
 
 class State:
     def __init__(self, repo):
@@ -223,17 +260,38 @@ def stats_for(date):
     age=(date-dt.date.fromisoformat(data["verified_on"])).days
     return data if 0<=age<=7 else None
 
+def simple_words(text):
+    """Small meaning-preserving plain-English edits only.
+
+    Do not truncate, translate, paraphrase clinical terms, expand acronyms,
+    change numbers/units, or remove qualifications. More substantial edits
+    require human/agent clinical-source review of the existing question bank.
+    """
+    synonyms={"utilize":"use","utilizes":"uses","utilized":"used","utilization":"use",
+              "prior to":"before","subsequent to":"after","in order to":"to",
+              "approximately":"about","commence":"start","commences":"starts",
+              "commenced":"started","obtain":"get","obtains":"gets","obtained":"got",
+              "ensure":"make sure","ensures":"makes sure"}
+    pattern=r"\b(?:"+"|".join(map(re.escape,sorted(synonyms,key=len,reverse=True)))+r")\b"
+    def substitute(m):
+        val=synonyms[m.group().lower()]
+        return val.capitalize() if m.group()[0].isupper() else val
+    return re.sub(pattern,substitute,text,flags=re.I)
+
 def render(q,order):
-    return [theme.question(order*2-1,order,q.label,q.stem,q.options,q.subject),
-            theme.answer(order*2,order,q.label,q.letter,q.options["ABCD".index(q.letter)],q.explanation,q.tip,q.subject)]
+    return [theme.question(order*2-1,order,q.label,q.stem,q.options,q.subject,difficulty=q.difficulty),
+            theme.answer(order*2,order,q.label,q.letter,q.options["ABCD".index(q.letter)],
+                         simple_words(q.explanation),simple_words(q.tip),q.subject,difficulty=q.difficulty)]
 
 def choose(bank,ledger,h,day):
     used=set(ledger["used_stems"]); ids=set(ledger["used_ids"])
-    candidates=[q for q in bank if q.difficulty=="Easy" and q.stem_hash not in used and q.id not in ids
+    # Recover old ledgers' stem text from current source material when possible.
+    history=historical_stems(ledger,bank)
+    candidates=[q for q in bank if q.difficulty in ("Easy","Medium","Difficult") and q.stem_hash not in used and q.id not in ids
                 and q.subject.lower()!="cardiovascular system"]
     # Rotate chapters. Avoid a duplicate within one post and check all text fits the approved design.
     subjects=sorted({q.subject for q in candidates})
-    if not subjects: raise RuntimeError("No unused eligible Easy questions.")
+    if not subjects: raise RuntimeError("No unused eligible classified questions.")
     offset=(day.toordinal()+SLOTS.index(h))%len(subjects)
     order=subjects[offset:]+subjects[:offset]
     # Prefer actual NORCET-attributed adaptations, then other exam
@@ -241,29 +299,34 @@ def choose(bank,ledger,h,day):
     def exam_rank(q):
         if q.label=="NORCET-style practice": return 2
         return 0 if re.search(r"\bNORCET\b",q.exam,re.I) else 1
-    candidates.sort(key=lambda q:(exam_rank(q),order.index(q.subject),q.id))
+    candidates.sort(key=lambda q:(exam_rank(q),order.index(q.subject),len(q.explanation.split()),q.id))
     chosen=[]; slides=[]
-    for q in candidates:
-        # Avoid same question, exact answer/teaching takeaway repetition in one carousel.
-        if any(q.id==old.id or q.stem_hash==old.stem_hash or fingerprint(q.tip)==fingerprint(old.tip) for old in chosen): continue
-        # A fifth-slide question is rendered separately, without ever
-        # passing its correct letter, answer title, explanation or tip.
-        try:
-            pair=render(q,len(chosen)+1) if len(chosen)<2 else [
-                theme.question(5,3,q.label,q.stem,q.options,q.subject,challenge=True)]
-        except (AssertionError,ValueError): continue
-        chosen.append(q); slides.extend(pair)
-        if len(chosen)==3: break
-    if len(chosen)!=3: raise RuntimeError("Insufficient eligible, unused Easy questions that fit the design. No publication.")
+    for difficulty in difficulty_plan(day,h):
+        for q in candidates:
+            if q.difficulty!=difficulty: continue
+            stem=normalized_stem(q.stem)
+            if any(near_duplicate(stem,previous) for previous in history): continue
+            # Avoid same teaching takeaway in one carousel.
+            if any(q.id==old.id or q.stem_hash==old.stem_hash or fingerprint(q.tip)==fingerprint(old.tip) for old in chosen): continue
+            # Fifth-slide question never receives its correct letter, answer
+            # title, explanation, or tip. It is always Easy.
+            try:
+                pair=render(q,len(chosen)+1) if len(chosen)<2 else [
+                    theme.question(5,3,q.label,q.stem,q.options,q.subject,challenge=True,difficulty=q.difficulty)]
+            except (AssertionError,ValueError): continue
+            chosen.append(q); slides.extend(pair); history.add(stem)
+            break
+        else:
+            raise RuntimeError(f"Insufficient unused, eligible {difficulty} questions that fit the design. No publication.")
     return chosen,slides
 
 def caption(questions,slot):
     subjects=" / ".join(dict.fromkeys(q.subject for q in questions))
-    provenance="\n".join(f"Q{i}: {q.exam}" + (" (independent source-based adaptation)" if q.label.endswith('Source-based') else " (recall-based adaptation)" if q.label.endswith('Recall-based') else " (original exam-pattern practice; not a PYQ)") for i,q in enumerate(questions,1))
+    provenance="\n".join(f"Q{i} ({q.difficulty}): {q.exam}" + (" (independent source-based adaptation)" if q.label.endswith('Source-based') else " (recall-based adaptation)" if q.label.endswith('Recall-based') else " (original exam-pattern practice; not a PYQ)") for i,q in enumerate(questions,1))
     return (f"🩺 NORCET & Staff Nurse MCQ Practice | {subjects}\n\n"
-            "Two easy MCQs with answers, and one bonus challenge! Swipe to revise, then solve Q3.\n\n"+provenance+
+            "Two MCQs with answers, plus an easy bonus challenge! Swipe to revise, then solve Q3.\n\n"+provenance+
             "\nThese are source-linked or original exam-pattern practice questions, not verbatim official exam papers.\n\n"
-            "💬 What's your answer to Q3? Comment A, B, C or D and tell us why. No answer revealed here. Save for revision.\n"
+            "💬 What's your answer to Q3? Comment A, B, C or D and tell us why. No answer revealed here. Share with a study friend, save for future revision, and follow @sarkaripe.nursing.\n"
             "Practise more for FREE: https://sarkaripe.pages.dev/ (link in bio)\n"
             "Telegram: https://t.me/sarkaripenursing\n\n"
             f"Quiz: {slot[:-3]} · {slot[-2:]}:00 IST\n"
@@ -297,7 +360,7 @@ def main():
         print("Read-only Meta authorization verified for @"+ACCOUNT+"; no post created."); return
     bank=load_bank(opts.root)
     print(f"Eligible bank entries: {len(bank)}",flush=True)
-    print(f"Explicitly Easy bank entries: {sum(q.difficulty=='Easy' for q in bank)}",flush=True)
+    print("Classified bank entries: "+", ".join(f"{d}: {sum(q.difficulty==d for q in bank)}" for d in ("Easy","Medium","Difficult")),flush=True)
     if opts.dry_run:
         day=opts.date or now.date()
         chosen,images=choose(bank,fresh_state(),opts.slot,day)
@@ -344,7 +407,7 @@ def main():
                "evidence":[{"path":q.path,"exam":q.exam,"links":q.evidence,"difficulty":q.difficulty} for q in chosen],"caption":cap}
         state.data["slots"][slot]=entry
         if opts.publish_test: state.data["test_slot"]=slot
-        state.data["used_stems"].extend(q.stem_hash for q in chosen); state.data["used_ids"].extend(q.id for q in chosen)
+        remember_questions(state.data,chosen,bank)
         state.save("Reserve "+slot+" before sending media")
         hosted=TemporaryMedia(opts.root,slot,images)
         urls=[f"https://raw.githubusercontent.com/{repo_name}/{hosted.commit}/{i}.jpg" for i in range(1,6)]

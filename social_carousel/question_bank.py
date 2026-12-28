@@ -18,8 +18,10 @@ def plain(s):
     return re.sub(r"\s+", " ", s.replace("**","").replace("__","").replace("`","")).strip()
 
 def fingerprint(text):
-    normalized = unicodedata.normalize("NFKC",text).casefold()
-    return hashlib.sha256(" ".join(re.findall(r"\w+",normalized)).encode()).hexdigest()
+    return hashlib.sha256(normalized_stem(text).encode()).hexdigest()
+
+def normalized_stem(text):
+    return " ".join(re.findall(r"\w+",unicodedata.normalize("NFKC",text).casefold()))
 
 @dataclass(frozen=True)
 class Question:
@@ -51,9 +53,9 @@ def extract(path, root):
         opening=block.split("<details",1)
         if len(opening)!=2: continue
         before,after=opening
-        # Trust explicit question metadata only; never infer Easy from a
+        # Trust explicit question metadata only; never infer difficulty from a
         # short stem or from the difficulty of a neighbouring question.
-        difficulties={x.capitalize() for x in DIFFICULTY.findall(before)}
+        difficulties={"Difficult" if x.lower()=="hard" else x.capitalize() for x in DIFFICULTY.findall(before)}
         difficulty=difficulties.pop() if len(difficulties)==1 else "Unclassified"
         body=after.split("</details>",1)[0]
         if re.search(r"\b(?:hold|withdrawn|retracted|do not publish|incorrect key)\b",before,re.I): continue

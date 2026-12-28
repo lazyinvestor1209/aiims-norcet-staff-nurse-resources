@@ -71,39 +71,38 @@ failed validation stops publication.
 
 ## Content and rendering
 
-- The delivered layout adapts the actual approved sky-blue template with
-  Inter typography, original open-book logo, mint correct answer, Instagram
-  handle on every slide, and a branded unanswered comment challenge on
-  slide five with the website and Telegram link.
-- Three distinct, explicitly **Easy** questions are required for every
-  carousel. Slides 1–4 contain two question/answer pairs; slide 5 is
-  question three with all four options and a comment CTA, never its
-  answer, rationale or takeaway. Missing, conflicting, Medium and
-  Difficult/Hard labels are excluded; no harder fallback or automatic
-  difficulty reassignment is allowed. This uses 15 questions a day.
-  Independent source-based or recall-based questions are preferred,
-  with exam attribution from the published question-level source record.
-  If insufficient, the publisher may use existing original clinical-reference
-  practice marked **NORCET-style practice** (not a past-paper claim).
-  Unlabelled, unverified, unsupported, mismatched, lengthy or non-fitting
-  questions are excluded. This is deterministic reuse of existing authored
-  educational material, not a medical LLM or new clinical validation.
-- All questions have four distinct options; the answer must match the
-  labelled key. The explanation and takeaway are extracted from the
-  source record without generating unsupported claims. The source links
-  and question IDs are recorded for traceability, not advertised as
-  official verbatim exam questions.
-- The compact final-slide promotion links to free website practice and
-  Telegram without numerical claims. The old promo renderer remains
-  available for historical previews but is not used by the live selector.
-- The selection rotates chapters, prioritizes NORCET-attributed practice
-  over other government exam adaptations and original practice, and
-  never automatically selects a reserved/published exact stem or question
-  ID again. Two previously published Pediatrics stems are seeded; the
-  cardiovascular bank is excluded initially because the earlier cardiac
-  carousel's exact stems are not available for reconciliation. External
-  legacy/manual publications and semantic duplicates need additional
-  review; this is not a guarantee against all paraphrases.
+Read [PUBLISHER_RULES.md](PUBLISHER_RULES.md) before changing selection, artwork,
+scheduling or integration. It is the portable project playbook.
+
+- Preserve the approved 1080×1350 sky-blue theme, Inter typography, open-book
+  logo, blue “Pe”, deeper-blue answer panels, mint answer highlight, and
+  Instagram handle on every slide. Add compact exam-provenance and difficulty
+  badges to question and answer slides.
+- Each carousel uses three distinct, explicitly classified questions. Slides
+  1–4 are two question/answer pairs. Slide 5 is always an Easy unanswered
+  challenge with four equal options, comment/share/save/follow prompts,
+  a directional follow icon, website and Telegram. Never reveal Q3's answer.
+- Five daily posts contain 15 questions. Alternate 9 Easy / 5 Medium /
+  1 Difficult and 9 Easy / 4 Medium / 2 Difficult, rotating challenge
+  slots, for an exact 60/30/10 mix across two complete days. Unknown or
+  conflicting classifications are excluded; explicit Hard maps to Difficult.
+  If a required difficulty cannot be filled safely, do not post.
+- Prefer independently adapted, source-linked NORCET questions, then other
+  government nursing exams, then existing original clinical-reference
+  practice honestly marked **NORCET-style practice**. No guessed exam/session,
+  difficulty reassignment or unsupported clinical claims.
+- All four options must be distinct and the answer must match the key.
+  Preserve the sourced clinical explanation and takeaway, substituting safe
+  plain-English wording where possible, without changing medical meaning.
+- Rotate chapters; exclude reserved or published question IDs, normalized
+  exact stem fingerprints and close lexical variants. Retain earlier history
+  and capture normalized stem text for new reservations. Two externally
+  published stems are seeded; the cardiovascular bank remains excluded
+  because an earlier cardiac post has not been fully reconciled.
+  Unrecorded external posts and semantic paraphrases still require review.
+- The compact final-slide promotion links to free practice and Telegram
+  without unverified numerical claims. The older promotional renderer
+  remains available for historical previews but is not used by the selector.
 
 ## State, public assets, and failure recovery
 
@@ -146,7 +145,8 @@ python3 social_carousel/publisher.py --dry-run --slot 6
 ```
 This creates five portrait JPEGs, caption and evidence in `social-preview/`.
 No network publishing, repository mutation, or secret is needed for a preview.
-The GitHub pull-request job validates the real bank across all five slots.
+The GitHub pull-request job validates the real bank across ten slots over two
+consecutive dates, with 30 unique questions and the exact 60/30/10 mix.
 
 Official setup references:
 - https://developers.facebook.com/docs/graph-api/reference/user/assigned_instagram_accounts/
