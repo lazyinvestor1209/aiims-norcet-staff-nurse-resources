@@ -1,0 +1,47 @@
+{
+  "status": "Evidence-only final cross-cue refinement, not activated. Q112 incorrect distractor intervals removed; no changes to assessed objective, correct answer, difficulty, stem, clinical source, or option rationales.",
+  "previousCompositeCommit": "67770907cc537d770c0d4ff4403bd8972ecfb9c3",
+  "previousCompositeBlob": "a428a7feb4e9663007f28153a3c19b9d58067de4",
+  "replacements": [
+    {
+      "candidate": "NM11-112",
+      "reason": "Remove duplicated one-to-three-month interval from two incorrect distractors, particularly Hb-only, to avoid cueing Q113 stable maintenance ESA Hb interval. The Q112 correct ferritin interval remains unchanged; distinct analytes and clinical monitoring purposes.",
+      "selected": {
+        "id": "NM11-112",
+        "d": "E",
+        "chapter": "Renal-and-Urinary-System",
+        "topic": "Serum ferritin routine monitoring to prevent CKD treatment iron overload",
+        "stem": "A patient receiving treatment for CKD-related anaemia is at risk of accumulating excess iron over time. Which routine iron-store monitoring test and interval are specified in NICE NG203?",
+        "opts": [
+          "Serum ferritin every one to three months.",
+          "Serum ferritin once every two years.",
+          "Serum sodium alone instead of ferritin.",
+          "Haemoglobin alone, without measuring ferritin."
+        ],
+        "rationales": [
+          "Ferritin reflects iron stores. The guideline recommends its routine measurement at one- to three-month intervals to help prevent iron overload, with results interpreted alongside the person's clinical condition.",
+          "Ferritin is the relevant test, but a fixed two-year interval is far longer than the specified routine monitoring schedule.",
+          "Sodium is an electrolyte and does not directly provide the intended measure of iron stores.",
+          "Haemoglobin helps monitor anaemia treatment but does not replace the separate assessment of iron stores and potential iron accumulation."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng203/resources/chronic-kidney-disease-assessment-and-management-pdf-66143713055173"
+      }
+    }
+  ],
+  "retainedDistinctObjectiveChecks": [
+    {
+      "candidate": "NM11-086",
+      "decision": "Retain unchanged; distinct referral indications, clinical context and timing in adjacent NICE guideline sections.",
+      "currentObjective": "Required planned procedure cannot proceed because suspected local anaesthetic allergy; pre-procedure specialist drug allergy assessment (CG183 section 1.4.10).",
+      "priorBank": "Mock-Tests/NORCET-Mains-Test-Series-004-160-v2.md",
+      "priorBlob": "c8b4f2ac1efa27bfcde3a40a1fa0241a475c3258",
+      "priorQuestion": 131,
+      "priorObjective": "Suspected immediate allergic reaction during general anaesthesia has already been stabilized; post-event referral (QS97 statement3, CG183 section1.4.11).",
+      "priorCorrectKey": "D",
+      "priorCorrectAnswer": "Specialist drug allergy referral",
+      "currentReference": "https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229#page=20",
+      "priorReference": "https://www.nice.org.uk/guidance/qs97/resources/drug-allergy-pdf-2098974079429",
+      "scopeDistinction": "Same specialist service but different criteria: local anaesthetic referral requires a needed procedure blocked by suspected local allergy, with no preceding general anaesthesia reaction required; general anaesthesia referral is triggered by a reaction during or immediately after general anaesthesia, without needing a future procedure. This is not a rewording of the same clinical decision."
+    }
+  ]
+}
