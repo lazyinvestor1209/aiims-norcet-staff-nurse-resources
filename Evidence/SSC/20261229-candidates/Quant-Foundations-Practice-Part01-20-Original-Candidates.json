@@ -1,0 +1,776 @@
+{
+  "schema": 1,
+  "exam": "ssc",
+  "publicationStatus": "evidence-only-not-active",
+  "questionCount": 20,
+  "chapters": [
+    {
+      "id": "quant-number-system",
+      "name": "Number System",
+      "subject": "quant",
+      "topics": [
+        {
+          "id": "decimal-place-value",
+          "name": "Decimal Place Value"
+        },
+        {
+          "id": "fractions",
+          "name": "Fractions"
+        },
+        {
+          "id": "square-roots",
+          "name": "Square Roots"
+        },
+        {
+          "id": "repeating-decimals",
+          "name": "Repeating Decimals"
+        },
+        {
+          "id": "digit-relations",
+          "name": "Digit Relations"
+        },
+        {
+          "id": "divisibility",
+          "name": "Divisibility"
+        }
+      ]
+    },
+    {
+      "id": "quant-algebra",
+      "name": "Algebra",
+      "subject": "quant",
+      "topics": [
+        {
+          "id": "monomials",
+          "name": "Monomials"
+        },
+        {
+          "id": "linear-graphs",
+          "name": "Linear Graphs"
+        },
+        {
+          "id": "factorisation",
+          "name": "Factorisation"
+        },
+        {
+          "id": "algebraic-identities",
+          "name": "Algebraic Identities"
+        }
+      ]
+    },
+    {
+      "id": "quant-geometry",
+      "name": "Geometry",
+      "subject": "quant",
+      "topics": [
+        {
+          "id": "triangle-properties",
+          "name": "Triangle Properties"
+        },
+        {
+          "id": "triangle-midsegments",
+          "name": "Triangle Midsegments"
+        }
+      ]
+    },
+    {
+      "id": "quant-mensuration",
+      "name": "Mensuration",
+      "subject": "quant",
+      "topics": [
+        {
+          "id": "quadrilaterals",
+          "name": "Quadrilaterals"
+        },
+        {
+          "id": "triangle-areas",
+          "name": "Triangle Areas"
+        },
+        {
+          "id": "cuboids",
+          "name": "Cuboids"
+        },
+        {
+          "id": "regular-polygons",
+          "name": "Regular Polygons"
+        }
+      ]
+    },
+    {
+      "id": "quant-trigonometry",
+      "name": "Trigonometry",
+      "subject": "quant",
+      "topics": [
+        {
+          "id": "standard-ratios",
+          "name": "Standard Trigonometric Ratios"
+        }
+      ]
+    },
+    {
+      "id": "quant-data-interpretation",
+      "name": "Data Interpretation",
+      "subject": "quant",
+      "topics": [
+        {
+          "id": "bar-diagrams",
+          "name": "Bar Diagrams"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ssc:quant-foundation-p01-001",
+      "chapterId": "quant-number-system",
+      "topicId": "decimal-place-value",
+      "objective": "Identify hundredths digit in a decimal containing a zero",
+      "difficulty": "easy",
+      "text": "In 38.406, which digit is in the hundredths place?",
+      "options": [
+        "4",
+        "0",
+        "6",
+        "8"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "4 is the first digit after the decimal point. It represents four tenths.",
+        "After the decimal point the digits represent tenths, hundredths and thousandths in that order. The second digit is 0, so the hundredths digit is 0.",
+        "6 is the third digit after the decimal point. It is the thousandths digit.",
+        "8 is immediately before the decimal point and represents eight ones."
+      ],
+      "rationale": "A. Incorrect. 4 is the first digit after the decimal point. It represents four tenths.\n\nB. Correct. After the decimal point the digits represent tenths, hundredths and thousandths in that order. The second digit is 0, so the hundredths digit is 0.\n\nC. Incorrect. 6 is the third digit after the decimal point. It is the thousandths digit.\n\nD. Incorrect. 8 is immediately before the decimal point and represents eight ones.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:quant-foundation-p01-002",
+      "chapterId": "quant-number-system",
+      "topicId": "fractions",
+      "objective": "Identify equivalent fractions by reducing numerator and denominator to lowest terms",
+      "difficulty": "easy",
+      "text": "Which fraction is equal to 12/18?",
+      "options": [
+        "14/21",
+        "12/21",
+        "14/18",
+        "9/12"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "12/18 reduces to 2/3 by dividing both numbers by 6. Similarly, 14/21 reduces to 2/3 by dividing both numbers by 7.",
+        "12/21 reduces to 4/7. Its value is different from 2/3.",
+        "14/18 reduces to 7/9, not 2/3.",
+        "9/12 reduces to 3/4, which is greater than 2/3."
+      ],
+      "rationale": "A. Correct. 12/18 reduces to 2/3 by dividing both numbers by 6. Similarly, 14/21 reduces to 2/3 by dividing both numbers by 7.\n\nB. Incorrect. 12/21 reduces to 4/7. Its value is different from 2/3.\n\nC. Incorrect. 14/18 reduces to 7/9, not 2/3.\n\nD. Incorrect. 9/12 reduces to 3/4, which is greater than 2/3.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:quant-foundation-p01-003",
+      "chapterId": "quant-number-system",
+      "topicId": "square-roots",
+      "objective": "Bound a non-square integer's square root between consecutive whole numbers",
+      "difficulty": "easy",
+      "text": "Between which two consecutive whole numbers does √70 lie?",
+      "options": [
+        "6 and 7",
+        "7 and 8",
+        "9 and 10",
+        "8 and 9"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "The squares of 6 and 7 are 36 and 49. Both are below 70.",
+        "7²=49 and 8²=64. Since 70 is greater than 64, its square root is greater than 8.",
+        "9²=81, already greater than 70. Therefore √70 is less than 9.",
+        "8²=64 and 9²=81. Because 64<70<81, the square root lies strictly between 8 and 9."
+      ],
+      "rationale": "A. Incorrect. The squares of 6 and 7 are 36 and 49. Both are below 70.\n\nB. Incorrect. 7²=49 and 8²=64. Since 70 is greater than 64, its square root is greater than 8.\n\nC. Incorrect. 9²=81, already greater than 70. Therefore √70 is less than 9.\n\nD. Correct. 8²=64 and 9²=81. Because 64<70<81, the square root lies strictly between 8 and 9.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:quant-foundation-p01-004",
+      "chapterId": "quant-algebra",
+      "topicId": "monomials",
+      "objective": "Find total degree of a monomial by adding variable exponents",
+      "difficulty": "easy",
+      "text": "What is the total degree of the monomial 7x³y²?",
+      "options": [
+        "7",
+        "3",
+        "5",
+        "6"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "7 is the numerical coefficient, not the degree.",
+        "3 is the exponent of x alone; the exponent of y must also be counted.",
+        "The exponent of x is 3 and that of y is 2, so the total degree is 3+2=5.",
+        "6 multiplies the exponents, but total degree is obtained by adding them."
+      ],
+      "rationale": "A. Incorrect. 7 is the numerical coefficient, not the degree.\n\nB. Incorrect. 3 is the exponent of x alone; the exponent of y must also be counted.\n\nC. Correct. The exponent of x is 3 and that of y is 2, so the total degree is 3+2=5.\n\nD. Incorrect. 6 multiplies the exponents, but total degree is obtained by adding them.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:quant-foundation-p01-005",
+      "chapterId": "quant-algebra",
+      "topicId": "linear-graphs",
+      "objective": "Test whether an ordered pair satisfies a given linear equation by substitution",
+      "difficulty": "easy",
+      "text": "Which point lies on the line 2x − y = 5?",
+      "options": [
+        "(2, 0)",
+        "(4, 3)",
+        "(3, 2)",
+        "(1, 3)"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Substituting x=2 and y=0 gives 4−0=4, not 5.",
+        "Substituting x=4 and y=3 gives 8−3=5, so this point satisfies the equation.",
+        "Substituting x=3 and y=2 gives 6−2=4, not 5.",
+        "Substituting x=1 and y=3 gives 2−3=−1, not 5."
+      ],
+      "rationale": "A. Incorrect. Substituting x=2 and y=0 gives 4−0=4, not 5.\n\nB. Correct. Substituting x=4 and y=3 gives 8−3=5, so this point satisfies the equation.\n\nC. Incorrect. Substituting x=3 and y=2 gives 6−2=4, not 5.\n\nD. Incorrect. Substituting x=1 and y=3 gives 2−3=−1, not 5.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:quant-foundation-p01-006",
+      "chapterId": "quant-geometry",
+      "topicId": "triangle-properties",
+      "objective": "Identify the largest angle of a triangle from the side opposite it",
+      "difficulty": "easy",
+      "text": "Triangle ABC has AB=8 cm, AC=10 cm and BC=12 cm. Which angle is largest?",
+      "options": [
+        "Angle B",
+        "Angle C",
+        "All three are equal",
+        "Angle A"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "Angle B is opposite AC, which is 10 cm. This is not the longest side.",
+        "Angle C is opposite AB, the shortest side of 8 cm. It is the smallest angle.",
+        "All three angles would be equal only if all three sides were equal. These sides have different lengths.",
+        "The largest angle lies opposite the longest side. BC=12 cm is the longest side and is opposite angle A."
+      ],
+      "rationale": "A. Incorrect. Angle B is opposite AC, which is 10 cm. This is not the longest side.\n\nB. Incorrect. Angle C is opposite AB, the shortest side of 8 cm. It is the smallest angle.\n\nC. Incorrect. All three angles would be equal only if all three sides were equal. These sides have different lengths.\n\nD. Correct. The largest angle lies opposite the longest side. BC=12 cm is the longest side and is opposite angle A.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:quant-foundation-p01-007",
+      "chapterId": "quant-mensuration",
+      "topicId": "quadrilaterals",
+      "objective": "Recover square area from its diagonal using the Pythagorean theorem",
+      "difficulty": "easy",
+      "text": "A square has a diagonal of 10√2 cm. What is its area?",
+      "options": [
+        "100 cm²",
+        "200 cm²",
+        "50 cm²",
+        "20 cm²"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "If the side is s, the diagonal is s√2 by the Pythagorean theorem. Therefore s=10 cm and area=10²=100 cm².",
+        "200 cm² is the diagonal squared. The square's area is half the diagonal squared because the diagonal is √2 times the side.",
+        "50 cm² halves the correct area an additional time. Only divide the squared diagonal by two once.",
+        "20 cm² does not follow the square area formula; the side is 10 cm and must be squared."
+      ],
+      "rationale": "A. Correct. If the side is s, the diagonal is s√2 by the Pythagorean theorem. Therefore s=10 cm and area=10²=100 cm².\n\nB. Incorrect. 200 cm² is the diagonal squared. The square's area is half the diagonal squared because the diagonal is √2 times the side.\n\nC. Incorrect. 50 cm² halves the correct area an additional time. Only divide the squared diagonal by two once.\n\nD. Incorrect. 20 cm² does not follow the square area formula; the side is 10 cm and must be squared.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:quant-foundation-p01-008",
+      "chapterId": "quant-data-interpretation",
+      "topicId": "bar-diagrams",
+      "objective": "Use nearest-ten rounding to interpret possible actual counts represented by a rounded bar label",
+      "difficulty": "easy",
+      "text": "A bar chart displays attendance counts rounded to the nearest 10, using the usual rule that 5 rounds up. One bar is labelled 80. Which actual attendance count could it represent?",
+      "options": [
+        "74",
+        "85",
+        "83",
+        "90"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "74 is closer to 70 than to 80. It rounds to 70.",
+        "85 is exactly halfway between 80 and 90. The stated rule rounds it up to 90.",
+        "83 is closer to 80 than to 90, so its value rounds to 80. It is a possible actual count for this bar.",
+        "90 is already a multiple of ten. It stays 90 when rounded to the nearest ten."
+      ],
+      "rationale": "A. Incorrect. 74 is closer to 70 than to 80. It rounds to 70.\n\nB. Incorrect. 85 is exactly halfway between 80 and 90. The stated rule rounds it up to 90.\n\nC. Correct. 83 is closer to 80 than to 90, so its value rounds to 80. It is a possible actual count for this bar.\n\nD. Incorrect. 90 is already a multiple of ten. It stays 90 when rounded to the nearest ten.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:quant-foundation-p01-009",
+      "chapterId": "quant-number-system",
+      "topicId": "repeating-decimals",
+      "objective": "Convert a two-digit repeating decimal into a fraction by subtraction",
+      "difficulty": "medium",
+      "text": "Express the repeating decimal 0.272727… exactly as a fraction.",
+      "options": [
+        "27/100",
+        "27/90",
+        "3/11",
+        "2/7"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "27/100 equals the terminating decimal 0.27. The question gives an endlessly repeating pair of digits.",
+        "27/90 equals 0.3. A repeated block of two digits requires denominator 99 before reduction, not 90.",
+        "Let x=0.272727…. Then 100x=27.272727…. Subtract x to obtain 99x=27, so x=27/99=3/11.",
+        "2/7 has repeating decimal 0.285714…, which is different from the given pattern."
+      ],
+      "rationale": "A. Incorrect. 27/100 equals the terminating decimal 0.27. The question gives an endlessly repeating pair of digits.\n\nB. Incorrect. 27/90 equals 0.3. A repeated block of two digits requires denominator 99 before reduction, not 90.\n\nC. Correct. Let x=0.272727…. Then 100x=27.272727…. Subtract x to obtain 99x=27, so x=27/99=3/11.\n\nD. Incorrect. 2/7 has repeating decimal 0.285714…, which is different from the given pattern.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:quant-foundation-p01-010",
+      "chapterId": "quant-number-system",
+      "topicId": "digit-relations",
+      "objective": "Recover a two-digit number from the digit sum and change on reversal",
+      "difficulty": "medium",
+      "text": "The digits of a two-digit number add to 11. Reversing the digits makes the number 27 larger. What is the original number?",
+      "options": [
+        "38",
+        "47",
+        "56",
+        "74"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "38 has digit sum 11, but reversing it gives 83, an increase of 45 rather than 27.",
+        "Let the tens digit be t and the ones digit be u. Then t+u=11 and reversing increases the number by 9(u−t)=27, so u−t=3. Solving gives t=4 and u=7, making 47.",
+        "56 reverses to 65, increasing by only 9.",
+        "74 reverses to 47, which is 27 smaller, not larger."
+      ],
+      "rationale": "A. Incorrect. 38 has digit sum 11, but reversing it gives 83, an increase of 45 rather than 27.\n\nB. Correct. Let the tens digit be t and the ones digit be u. Then t+u=11 and reversing increases the number by 9(u−t)=27, so u−t=3. Solving gives t=4 and u=7, making 47.\n\nC. Incorrect. 56 reverses to 65, increasing by only 9.\n\nD. Incorrect. 74 reverses to 47, which is 27 smaller, not larger.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:quant-foundation-p01-011",
+      "chapterId": "quant-algebra",
+      "topicId": "factorisation",
+      "objective": "Extract the greatest common monomial factor from a two-term expression",
+      "difficulty": "medium",
+      "text": "Factorise 12a²b − 18ab² using the greatest common monomial factor.",
+      "options": [
+        "6ab(2a+3b)",
+        "6a(2a−3b)",
+        "3ab(4a−3b)",
+        "6ab(2a−3b)"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "Expanding gives 12a²b+18ab². The original second term has a minus sign.",
+        "Expanding gives 12a²−18ab. This omits a factor b from both original terms.",
+        "Expanding gives 12a²b−9ab². Also, 3ab is not the greatest common monomial factor.",
+        "The greatest common numerical factor of 12 and 18 is 6. Both terms contain a and b. Dividing both terms by 6ab gives 2a−3b."
+      ],
+      "rationale": "A. Incorrect. Expanding gives 12a²b+18ab². The original second term has a minus sign.\n\nB. Incorrect. Expanding gives 12a²−18ab. This omits a factor b from both original terms.\n\nC. Incorrect. Expanding gives 12a²b−9ab². Also, 3ab is not the greatest common monomial factor.\n\nD. Correct. The greatest common numerical factor of 12 and 18 is 6. Both terms contain a and b. Dividing both terms by 6ab gives 2a−3b.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:quant-foundation-p01-012",
+      "chapterId": "quant-geometry",
+      "topicId": "triangle-midsegments",
+      "objective": "Use the triangle midpoint theorem to find the segment joining two side midpoints",
+      "difficulty": "medium",
+      "text": "In triangle ABC, D and E are the midpoints of AB and AC respectively. If BC=16 cm, find DE.",
+      "options": [
+        "8 cm",
+        "16 cm",
+        "4 cm",
+        "32 cm"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "The segment joining the midpoints of two sides of a triangle is parallel to the third side and half its length. Thus DE=16/2=8 cm.",
+        "16 cm is the third side itself. The midpoint segment has half that length.",
+        "4 cm divides the third side by four. The theorem requires one division by two only.",
+        "32 cm doubles BC, although the midpoint segment is shorter than BC."
+      ],
+      "rationale": "A. Correct. The segment joining the midpoints of two sides of a triangle is parallel to the third side and half its length. Thus DE=16/2=8 cm.\n\nB. Incorrect. 16 cm is the third side itself. The midpoint segment has half that length.\n\nC. Incorrect. 4 cm divides the third side by four. The theorem requires one division by two only.\n\nD. Incorrect. 32 cm doubles BC, although the midpoint segment is shorter than BC.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:quant-foundation-p01-013",
+      "chapterId": "quant-mensuration",
+      "topicId": "triangle-areas",
+      "objective": "Infer the height ratio of triangles with equal area and unequal base lengths",
+      "difficulty": "medium",
+      "text": "Two triangles have equal areas. Their base lengths are in the ratio 3:5. What is the ratio of their corresponding perpendicular heights, in the same order?",
+      "options": [
+        "3:5",
+        "9:25",
+        "5:3",
+        "1:1"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "If the heights had the same ratio as the bases, their products would differ, so the areas would not be equal.",
+        "9:25 squares the ratio of the bases. Equal area instead requires the inverse ratio of heights.",
+        "Triangle area is half the product of base and height. Equal areas mean b₁h₁=b₂h₂, so h₁:h₂=b₂:b₁=5:3.",
+        "Equal heights together with different bases would produce different areas."
+      ],
+      "rationale": "A. Incorrect. If the heights had the same ratio as the bases, their products would differ, so the areas would not be equal.\n\nB. Incorrect. 9:25 squares the ratio of the bases. Equal area instead requires the inverse ratio of heights.\n\nC. Correct. Triangle area is half the product of base and height. Equal areas mean b₁h₁=b₂h₂, so h₁:h₂=b₂:b₁=5:3.\n\nD. Incorrect. Equal heights together with different bases would produce different areas.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:quant-foundation-p01-014",
+      "chapterId": "quant-trigonometry",
+      "topicId": "standard-ratios",
+      "objective": "Compare sine values of acute angles using their monotonic increase",
+      "difficulty": "medium",
+      "text": "Without using a calculator, which statement is true for the acute angles 20° and 70°?",
+      "options": [
+        "sin 70° > sin 20°",
+        "sin 70° = sin 20°",
+        "sin 70° < sin 20°",
+        "sin 70° = 1"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "From 0° to 90°, sine increases as the angle increases. Since 70° is greater than 20°, its sine is greater.",
+        "Complementary angles have a sine–cosine relationship, but their sine values are not generally equal. These two angles lie on opposite sides of 45°.",
+        "This reverses the actual order. For acute angles, the larger angle has the larger sine.",
+        "Sine reaches 1 at 90°. The angle 70° is strictly smaller than 90°."
+      ],
+      "rationale": "A. Correct. From 0° to 90°, sine increases as the angle increases. Since 70° is greater than 20°, its sine is greater.\n\nB. Incorrect. Complementary angles have a sine–cosine relationship, but their sine values are not generally equal. These two angles lie on opposite sides of 45°.\n\nC. Incorrect. This reverses the actual order. For acute angles, the larger angle has the larger sine.\n\nD. Incorrect. Sine reaches 1 at 90°. The angle 70° is strictly smaller than 90°.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:quant-foundation-p01-015",
+      "chapterId": "quant-mensuration",
+      "topicId": "cuboids",
+      "objective": "Calculate exposed area of a cubic box without a top face",
+      "difficulty": "medium",
+      "text": "An open-top cubic box has edge length 8 cm. Ignoring material thickness, what is the total area of its five outer faces?",
+      "options": [
+        "384 cm²",
+        "320 cm²",
+        "256 cm²",
+        "64 cm²"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "384 cm² equals six times 64 cm² and includes a top face that is absent.",
+        "Each square face has area 8²=64 cm². The four side faces and bottom give 5×64=320 cm².",
+        "256 cm² accounts for the four sides only and leaves out the bottom.",
+        "64 cm² is the area of only one face, not all five."
+      ],
+      "rationale": "A. Incorrect. 384 cm² equals six times 64 cm² and includes a top face that is absent.\n\nB. Correct. Each square face has area 8²=64 cm². The four side faces and bottom give 5×64=320 cm².\n\nC. Incorrect. 256 cm² accounts for the four sides only and leaves out the bottom.\n\nD. Incorrect. 64 cm² is the area of only one face, not all five.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:quant-foundation-p01-016",
+      "chapterId": "quant-data-interpretation",
+      "topicId": "bar-diagrams",
+      "objective": "Reconstruct closing stock from opening balance and paired inflow and outflow bars",
+      "difficulty": "medium",
+      "text": "At the start of January, a club has 120 members. A bar chart shows registrations and cancellations in January (50,20), February (35,30) and March (45,35), respectively. Each registration adds one member and each cancellation removes one, with no other changes. How many members are in the club at the end of March?",
+      "options": [
+        "120",
+        "250",
+        "45",
+        "165"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "120 is the starting membership. It ignores all registrations and cancellations during the three months.",
+        "250 adds 130 registrations to the initial 120 but fails to subtract the 85 cancellations.",
+        "45 is the net increase, calculated as 130−85. It must be added to the initial membership of 120.",
+        "Total registrations are 50+35+45=130. Total cancellations are 20+30+35=85. Closing membership is 120+130−85=165."
+      ],
+      "rationale": "A. Incorrect. 120 is the starting membership. It ignores all registrations and cancellations during the three months.\n\nB. Incorrect. 250 adds 130 registrations to the initial 120 but fails to subtract the 85 cancellations.\n\nC. Incorrect. 45 is the net increase, calculated as 130−85. It must be added to the initial membership of 120.\n\nD. Correct. Total registrations are 50+35+45=130. Total cancellations are 20+30+35=85. Closing membership is 120+130−85=165.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:quant-foundation-p01-017",
+      "chapterId": "quant-number-system",
+      "topicId": "divisibility",
+      "objective": "Combine divisibility by eight and nine to determine a constrained four-digit number",
+      "difficulty": "difficult",
+      "text": "A four-digit number has the form 4a3b, where a and b are nonzero digits. The number is divisible by 72. Which number could it be?",
+      "options": [
+        "4536",
+        "4239",
+        "4136",
+        "4835"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "72=8×9 and the factors 8 and 9 have no common factor other than 1. The digit sum of 4536 is 18, divisible by 9, and its last three digits 536 equal 8×67. Hence it is divisible by 72.",
+        "4239 has digit sum 18, but its final three digits 239 are not divisible by 8.",
+        "4136 has last three digits 136=8×17, so it passes the divisibility-by-eight test. Its digit sum is 14, not divisible by 9, so it fails the combined test.",
+        "4835 has digit sum 20, which is not divisible by 9. Its last three digits 835 are also not divisible by 8, so it fails both tests."
+      ],
+      "rationale": "A. Correct. 72=8×9 and the factors 8 and 9 have no common factor other than 1. The digit sum of 4536 is 18, divisible by 9, and its last three digits 536 equal 8×67. Hence it is divisible by 72.\n\nB. Incorrect. 4239 has digit sum 18, but its final three digits 239 are not divisible by 8.\n\nC. Incorrect. 4136 has last three digits 136=8×17, so it passes the divisibility-by-eight test. Its digit sum is 14, not divisible by 9, so it fails the combined test.\n\nD. Incorrect. 4835 has digit sum 20, which is not divisible by 9. Its last three digits 835 are also not divisible by 8, so it fails both tests.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:quant-foundation-p01-018",
+      "chapterId": "quant-algebra",
+      "topicId": "algebraic-identities",
+      "objective": "Find minimum of a two-variable expression by completing two squares",
+      "difficulty": "difficult",
+      "text": "For real numbers x and y, what is the smallest possible value of 2x²−12x+y²+8y+40?",
+      "options": [
+        "40",
+        "22",
+        "24",
+        "6"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "40 is the value at x=0 and y=0, not the minimum. A different choice of x and y gives a smaller value.",
+        "22 subtracts 18 after completing the square for x but does not subtract 16 for the square involving y.",
+        "24 subtracts 16 for the square involving y but misses the 18 required for completing the x square.",
+        "Rewrite the expression as 2(x−3)²+(y+4)²+40−18−16 = 2(x−3)²+(y+4)²+6. Since squares are nonnegative, the smallest value is 6 at x=3 and y=−4."
+      ],
+      "rationale": "A. Incorrect. 40 is the value at x=0 and y=0, not the minimum. A different choice of x and y gives a smaller value.\n\nB. Incorrect. 22 subtracts 18 after completing the square for x but does not subtract 16 for the square involving y.\n\nC. Incorrect. 24 subtracts 16 for the square involving y but misses the 18 required for completing the x square.\n\nD. Correct. Rewrite the expression as 2(x−3)²+(y+4)²+40−18−16 = 2(x−3)²+(y+4)²+6. Since squares are nonnegative, the smallest value is 6 at x=3 and y=−4.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:quant-foundation-p01-019",
+      "chapterId": "quant-mensuration",
+      "topicId": "regular-polygons",
+      "objective": "Find remaining area of a regular hexagon after removing one equilateral triangular sector",
+      "difficulty": "difficult",
+      "text": "A regular hexagonal sheet of side 6 cm is split by straight lines from its centre to its vertices into six equal equilateral triangles. One of these triangles is removed. What is the remaining sheet area?",
+      "options": [
+        "54√3 cm²",
+        "9√3 cm²",
+        "45√3 cm²",
+        "90√3 cm²"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "54√3 cm² is the area of all six triangles before removing one.",
+        "9√3 cm² is the area of only the removed triangle.",
+        "Each equilateral triangle has area (√3/4)×6²=9√3 cm². Five remain, so the remaining area is 5×9√3=45√3 cm².",
+        "90√3 cm² doubles the correct area. An equilateral triangle uses the factor √3/4, not √3/2."
+      ],
+      "rationale": "A. Incorrect. 54√3 cm² is the area of all six triangles before removing one.\n\nB. Incorrect. 9√3 cm² is the area of only the removed triangle.\n\nC. Correct. Each equilateral triangle has area (√3/4)×6²=9√3 cm². Five remain, so the remaining area is 5×9√3=45√3 cm².\n\nD. Incorrect. 90√3 cm² doubles the correct area. An equilateral triangle uses the factor √3/4, not √3/2.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:quant-foundation-p01-020",
+      "chapterId": "quant-data-interpretation",
+      "topicId": "bar-diagrams",
+      "objective": "Recover a common baseline from deviations plotted in a bar chart and calculate the combined total",
+      "difficulty": "difficult",
+      "text": "A bar chart shows monthly production relative to a fixed monthly target: January is 20% below target, February is 10% above and March is 25% above. March produces 90 more units than January. What is the total production during the three months?",
+      "options": [
+        "600 units",
+        "630 units",
+        "590 units",
+        "690 units"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "600 units would be three times the monthly target. The actual monthly bars are not all at the target.",
+        "Let the target be T. March exceeds January by (1.25−0.80)T=0.45T=90, so T=200 units. Actual production is 160, 220 and 250 units, giving 630 units in total.",
+        "590 units would be less than the total target of 600. The actual percentage factors add to 0.80+1.10+1.25=3.15, so the total is above 600.",
+        "690 units adds the 90-unit March–January difference to the three-month target. That difference is not the net surplus; the actual net surplus is only 30 units."
+      ],
+      "rationale": "A. Incorrect. 600 units would be three times the monthly target. The actual monthly bars are not all at the target.\n\nB. Correct. Let the target be T. March exceeds January by (1.25−0.80)T=0.45T=90, so T=200 units. Actual production is 160, 220 and 250 units, giving 630 units in total.\n\nC. Incorrect. 590 units would be less than the total target of 600. The actual percentage factors add to 0.80+1.10+1.25=3.15, so the total is above 600.\n\nD. Incorrect. 690 units adds the 90-unit March–January difference to the three-month target. That difference is not the net surplus; the actual net surplus is only 30 units.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    }
+  ],
+  "mocks": [],
+  "candidateReview": {
+    "status": "independent-content-review-pass-publication-pending",
+    "profileId": "cgl-2026-tier1",
+    "targetSection": "Quantitative Aptitude foundations chapter practice",
+    "reviewedAgainstMain": "b75bb5e480f00a1fb863ff895a05861e770f9657",
+    "officialSyllabus": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31",
+    "difficulty": {
+      "easy": 8,
+      "medium": 8,
+      "difficult": 4
+    },
+    "answerPositions": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+    },
+    "answerKey": "BADCBDACCBDACABDADCB",
+    "contentReview": "Independent reviewer passed final 20 keys and all 80 option rationales, including replacement objectives Q008 rounded bar interpretation and Q016 opening and closing stock, and Q017 strengthened alternatives 4136 and 4835. Independent content review passed; artifact readback and publication pending.",
+    "reviewScope": [
+      "200 active SSC practice/mock records at b75bb5e480f00a1fb863ff895a05861e770f9657 (100 practice and 100 Mock01)",
+      "100 independently reviewed Mock02 evidence questions at b6d9829f50581bb79860d599f998182015b36809, 4e26e78d0dc407335ba84320988348b92b2409dc, 440913296b57d282e87d59970433a24a437564e0 and 98521e662561805f4a31e4f6a7f57efd817a0fb1",
+      "60 prior held/original/R2 evidence records at 94d17c3a137e2b6ea84c196fb701a9be8e85cff3, 2af0f58872eeae0f97410d8d8d49ebf2ee2a00d8 and 6741481745905ee86379b2cd24cbda1eff83839e",
+      "343 Quantitative Aptitude stems from 16 accessible private GovPrep modules at facae98ae06984311abc2ae496ab9b10ec4147e7; 703 raw/651 normalized distinct stems, zero exact normalized collisions in final rows"
+    ],
+    "scopeLimit": "No claim regarding inaccessible branches or global nursing GK. No PYQ label or official-question claim. Current-base deduplication, active catalog checks, immutable history and verified release required.",
+    "publicationRequirements": [
+      "Keep reviewed:false until coordinated final release review and current-base checks.",
+      "Evidence only; no active question count or live publication."
+    ]
+  }
+}
