@@ -234,26 +234,26 @@ Clinical reference: [Source](https://nhm.gov.in/images/pdf/programmes/child-heal
 
 </details>
 
-## Q11. A hospital begins performing a procedure that requires a specific implant. Its standard surgical safety checklist does not explicitly verify that this implant is available. Which change is consistent with the WHO checklist implementation guidance?
+## Q11. During pelvic surgery in lithotomy, a scrubbed team member leans against the patient's raised thigh, pushing the hip into excessive abduction and external rotation. Which nerve injury is particularly associated with this positioning error?
 Chapter: Perioperative-Nursing
 Difficulty: Medium
 Priority: High yield
 
-- A. Maintain the unchanged checklist and use individual memory.
-- B. Replace the team briefing with an equipment checklist.
-- C. Add a concise procedure-specific implant availability check.
-- D. Add a separate lengthy list of every item stocked in theatre.
+- A. Common fibular neuropathy.
+- B. Ulnar neuropathy.
+- C. Femoral neuropathy.
+- D. Radial neuropathy.
 
 <details><summary>Answer and explanation</summary>
 
 Correct answer: C
 
-- A. Relying on memory may allow an essential device to be overlooked.
-- B. An equipment list cannot replace team communication and the critical briefing steps.
-- C. WHO allows local adaptation to include relevant checks such as availability of essential implants while keeping the checklist focused and retaining critical safety steps.
-- D. An exhaustive inventory makes the checklist unwieldy and is not the purpose of adaptation.
+- A. The common fibular nerve is particularly vulnerable to pressure near the outside of the knee, rather than this hip-positioning mechanism.
+- B. Ulnar injury is typically related to pressure around the elbow or extreme upper-limb positioning, not the described hip movement.
+- C. Excessive outward movement and rotation of the hip can stretch or compress the femoral nerve. Prevent staff leaning on the legs and recheck safe positioning with the team.
+- D. Radial nerve damage is associated with pressure or traction on the upper arm, rather than this positioning error.
 
-Clinical reference: [Source](https://www.who.int/docs/default-source/patient-safety/9789241598590-eng.pdf#page=16)
+Clinical reference: [Source](https://www.aorn.org/docs/default-source/aorn/essentials/positioning-the-patient/files/aorn-journal---2021---spruce---positioning-the-patient.pdf#page=6)
 
 </details>
 
