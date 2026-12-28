@@ -1,0 +1,279 @@
+{
+  "status": "Candidate only — non-learner, no active scoring or publication.",
+  "part": "Part 06, Q051–Q060, Section 2 second ten",
+  "count": 10,
+  "difficulty": {
+    "E": 4,
+    "M": 4,
+    "D": 2
+  },
+  "cumulative": {
+    "items": 60,
+    "E": 24,
+    "M": 24,
+    "D": 12,
+    "optionRationales": 240
+  },
+  "target": {
+    "questions": 160,
+    "E": 64,
+    "M": 64,
+    "D": 32,
+    "sections": 4,
+    "sectionQuestions": 40,
+    "sectionTarget": {
+      "E": 16,
+      "M": 16,
+      "D": 8
+    },
+    "minutesPerSection": 45,
+    "marking": "+1/-1/3/0",
+    "content": "Nursing only; no GK, Aptitude, or SSC."
+  },
+  "prior": {
+    "head": "428573b794001388c54c86df168ab3254faa0dc1",
+    "part01Blob": "d98d64dcd40da2606b378e2f6d775601dccabb16",
+    "part02Blob": "437da13c99bbb60a679288707d79e46a25485f97",
+    "part03Blob": "5657e93b6cdb9bbc8e937d8c7b8107d784c6e626",
+    "part04Blob": "4aba9edb15e485ee20d85809f3e204fb91975770",
+    "part05Blob": "07abc736ad7ed571ebe11061832ccb1a4663fc8c"
+  },
+  "finalAssembly": "Correct option remains opts[0] in this Evidence. For final section-2 assembly use deterministic aligned option/rationale permutation to make A/B/C/D 10 each (4E4M2D per letter), without modifying prior candidate source bytes.",
+  "sourceBoard": {
+    "main": "839a7e441c46d42dbe62e792a7c8b379c419cafe",
+    "base": "bcffaabf9ee8e3e316cc3e47379262367bfe8a25",
+    "baseKeyedOccurrences": 49241,
+    "baseExportSha256": "f02022f1be53d1d52062bce3b31672a568458efb2c92913a66f94ea3d72fd797",
+    "exactDelta": {
+      "source": "Current main compare, #834 exact four files: 20 CP, 20 Hypothermia, two non-scoring release review files; canonical parser returned 40 keyed contributions",
+      "deltaExportSha256": "6eec97bfc098e42bea77bc1402432adc74d65fef1454ea9700d4d5a3b4247ce8",
+      "hypothermia": "3ddd99b646f539f1f7b6b303bc81e95401a87a44",
+      "cerebralPalsy": "59cf067e26787813309c10eec25ee672380854ab"
+    },
+    "screenedOccurrences": 49281,
+    "caveat": "Exact canonical parser keyed occurrences including active, archived, Evidence and Drafts duplicates; not unique live total.",
+    "postScreenedMainDelta": "Current comparison through 839a7e44: two #838/#840 SSC/social changes and #839 strict 40/40/20 new master mock policy + immutable legacy pins; no nursing scoring bank paths changed. EyeEar20 #841 and four Respiratory repaired objectives screened as current peers, not active."
+  },
+  "sourceVerification": {
+    "references": "Official NICE current guidance or quality-standard PDFs in each item. Q058 hypothetical INR cost example tied to NICE decision principle not actual prices or prescribing protocol."
+  },
+  "screening": {
+    "active": "Canonical parser 49,281 keyed occurrences active/archived/Evidence/Drafts, TF-IDF top8 stem+actual answer manual with 1-2grams/sublinear TF English stop words, targeted objective searches. Rejected RA routine ultrasound, RA stepdown, chronic and hereditary pancreatitis monitoring intervals, postparathyroid baseline calcium/PTH, coeliac serology-only and annual review, isolated haematuria annual surveillance, PPH observation frequency already active. Final ten exact top8 inspected. Initial Q051 denture marking and Q055 RA same anti-CCP/erosion scenario conservatively replaced following independent held review. Exact Q051 short-stay oral assessment and Q055 complex psychosis prolactin monitoring top8 manually checked, targeted searches clear.",
+    "comparisonNotes": [
+      "Q051 assess oral-care needs on arrival regardless respite length, distinct from denture marking, cleaning, routine mouth care duration or general admission assessment.",
+      "Q052 initial non-bothersome uncomplicated LUTS reassurance vs Mains011 initial suspected renal injury creatinine or Part04 chronic untreated retention surveillance bundle; no retention or complication here.",
+      "Q053 patient receives personal epilepsy care-plan copy, distinct from generic patient-addressed shared decision letter or epilepsy care-planning referral timing.",
+      "Q054 IPF oxygen needs assessment schedule before discharge and at follow-up, not whether ambulation desaturation qualifies for prescribed oxygen.",
+      "Q055 more frequent prolactin testing if new symptoms on a prolactin-raising medicine in complex psychosis rehab, explicit annual monitoring context; existing antipsychotic-related elevated prolactin question asks drug history and specialist evaluation after confirmed lab elevation, not timing of testing.",
+      "Q056 pediatric UC bone monitoring with recurrent active disease/systemic steroid exposure vs height/weight interval or adult maintenance medication.",
+      "Q057 reject prolonged antibiotics solely for reactive arthritis AFTER initial infection treatment vs initial infection history/diagnostic question, not sepsis or unrecognized active infection.",
+      "Q058 compare total medication plus administration cost among already equally suitable UC options, distinct from comparative efficacy and dosing regimen.",
+      "Q059 continuation of established beta blocker with AV block exception in acute heart failure; distinct from initial stable HF ECG screening and drug interactions.",
+      "Q060 long-term annual calcium after successful surgery vs nonoperative annual calcium/renal + consider DXA at 2–3 years; distinct from immediate predischarge calcium/PTH or 3–6mo success confirmation."
+    ],
+    "held": "Independent urgent_mock_navigation exact9899d53 preliminary all10 against 4,022 retained/current+peers including prior50, EyeEar20 and Respiratory4, intra60. Conservative Q051 denture marking objective and Q055 RA anti-CCP/erosion similar stem rejected/replaced. Final1e47e09b exact only Q051/Q055 changed; both pass held and intra60 nearest/targeted, other8 unchanged clear. Existing Q055 elevated confirmed medication-induced prolactin review vs new symptom earlier monitoring timing is distinct. No cross-answer cues or held/active equivalent.",
+    "clinical": "Independent release_verify exact9899d53 preliminary all10 clinical/difficulty pass; conservative duplicate replacements Q051/Q055 independently reviewed exact1e47e09b final all10 clinical/calibration PASS 4E4M2D. Q051 NG48 admission irrespective of length; Q055 NG181 p35 rec1.9.13 annual consideration, symptom-driven earlier testing. All other eight items unchanged; Q058 cost 3600 vs3200 verified; Q059 AV block exception, Q060 follow-up schedules exact. No activation."
+  },
+  "items": [
+    {
+      "id": "NM12-051",
+      "d": "E",
+      "chapter": "Geriatric-Nursing",
+      "topic": "Initial oral health assessment includes short-stay residents",
+      "stem": "An older adult arrives at a residential care home for a planned three-night respite stay. The resident usually manages mouth care independently at home. Under NICE NG48, when should staff assess the resident's mouth-care needs?",
+      "opts": [
+        "At the start of the stay, even though the planned visit is brief.",
+        "Only if the stay is extended beyond a week.",
+        "At the next scheduled monthly review for permanent residents.",
+        "After the resident returns home, if they report difficulty with eating."
+      ],
+      "rationales": [
+        "Care-home mouth-care assessment is recommended for every resident on arrival, regardless of why they are there or how long they will stay. It identifies the person's normal routine and any assistance needed.",
+        "A short stay does not remove mouth-care needs. Assessment should not wait for an extension.",
+        "The admission assessment is separate from ongoing review. A monthly review is too late for a short respite visit.",
+        "Waiting until after discharge leaves needs unrecognized during the stay. The nurse should find out what support, if any, is required while the person is in care."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng48/resources/oral-health-for-adults-in-care-homes-1837459547845#page=8"
+    },
+    {
+      "id": "NM12-052",
+      "d": "E",
+      "chapter": "Renal-and-Urinary-System",
+      "topic": "Initial advice for non-bothersome uncomplicated male LUTS",
+      "stem": "A man has mild lower urinary tract symptoms that do not bother him. The initial assessment finds no retention, recurrent infection, suspected obstruction-related renal impairment or other complication. What care should the nurse discuss under NICE CG97?",
+      "opts": [
+        "Reassurance, appropriate lifestyle advice and information, with review if symptoms change.",
+        "Immediate drug therapy simply because a urinary symptom is present.",
+        "A high-priority surgical referral despite the absence of bothersome symptoms or complications.",
+        "Avoid discussing the symptoms until they become severe."
+      ],
+      "rationales": [
+        "For men with uncomplicated symptoms that are not bothersome, the initial approach includes information, reassurance and suitable lifestyle advice. Offer review if symptoms change so emerging problems can be assessed.",
+        "Medicines may be appropriate when symptoms become troublesome and assessment supports them; their use is not automatic for every symptom.",
+        "Surgical care is generally considered for particular indications or persistent troublesome symptoms, not automatically in this low-risk situation.",
+        "Early advice helps the patient understand the condition and know when to return. It should not be withheld because symptoms are mild."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg97/resources/lower-urinary-tract-symptoms-in-men-management-975754394053#page=7"
+    },
+    {
+      "id": "NM12-053",
+      "d": "E",
+      "chapter": "Nervous-System",
+      "topic": "Provide the person with epilepsy a copy of the agreed care plan",
+      "stem": "An adult newly diagnosed with epilepsy takes part in a care-planning appointment. The patient and the clinical team agree on the treatment, support and follow-up plan. Which step should the epilepsy nurse take once the plan is documented?",
+      "opts": [
+        "Give the patient a copy of the agreed plan in an accessible format, involving carers if appropriate.",
+        "Keep the plan in the hospital record only and ask the patient to telephone for any details.",
+        "Send the plan only to the general practitioner and assume the patient has understood it.",
+        "Provide a generic epilepsy leaflet instead of a copy of the personalised plan."
+      ],
+      "rationales": [
+        "The person should have access to their own agreed plan. A copy helps them recall advice about medicines, support and what to do when problems occur. Use a format they can understand and involve carers appropriately.",
+        "The record is needed for professional continuity, but it does not replace giving the patient their own copy.",
+        "Communication with primary care is important, but the patient should also receive information that supports their self-management.",
+        "General information is useful, but it cannot capture the individual's agreed treatment, needs and follow-up arrangements."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=28"
+    },
+    {
+      "id": "NM12-054",
+      "d": "E",
+      "chapter": "Respiratory-System",
+      "topic": "Idiopathic pulmonary fibrosis oxygen assessment before discharge and at follow-up",
+      "stem": "A patient with idiopathic pulmonary fibrosis is preparing for discharge after admission for a disease exacerbation. The patient was not using oxygen at home before this admission. What should the respiratory nurse ensure before discharge and during later routine follow-up?",
+      "opts": [
+        "Assess the need for home and ambulatory oxygen before discharge and reassess at follow-up visits.",
+        "Assume oxygen is unnecessary because the patient did not use it before admission.",
+        "Arrange assessment only if the patient requests permanent oxygen treatment.",
+        "Prescribe the same oxygen flow used in hospital for home use without individual reassessment."
+      ],
+      "rationales": [
+        "The person's oxygen needs can change after an exacerbation and with disease progression. NICE quality statement 3 recommends assessment before discharge after an exacerbation and at each follow-up. Prescription and flow depend on the individual assessment.",
+        "Prior oxygen use cannot reliably establish the current need after an exacerbation.",
+        "Assessment is part of routine care rather than dependent on a patient's request for a specific treatment.",
+        "Hospital oxygen requirements may differ from those during rest and activity at home. The specialist should assess current needs before deciding about long-term or ambulatory oxygen."
+      ],
+      "src": "https://www.nice.org.uk/guidance/qs79/resources/idiopathic-pulmonary-fibrosis-in-adults-2098856506309#page=12"
+    },
+    {
+      "id": "NM12-055",
+      "d": "M",
+      "chapter": "Mental-Health-Nursing",
+      "topic": "Prolactin monitoring in complex psychosis rehabilitation according to medicine risk and symptoms",
+      "stem": "A woman in a rehabilitation service for complex psychosis takes a prescribed antipsychotic known to raise prolactin. She had a planned prolactin measurement six months ago and now reports new unexplained milk discharge from the breasts. Under NICE NG181, how should the nurse approach monitoring?",
+      "opts": [
+        "Report the symptoms and arrange clinician review of prolactin testing sooner than the routine annual assessment.",
+        "Continue the annual testing plan unchanged because six months have not yet passed.",
+        "Arrange testing only if psychotic symptoms return, because prolactin is a marker of relapse.",
+        "Suggest discontinuing the antipsychotic without medical supervision and wait to see whether the discharge stops."
+      ],
+      "rationales": [
+        "NICE suggests considering annual prolactin monitoring when medicines can raise it and more frequent assessment when symptoms occur. New unexpected milk discharge is a reason for prompt clinical review, including other possible causes and the prescribed medication.",
+        "The planned annual test is not a reason to delay assessment of a new symptom that could be hormone-related.",
+        "Prolactin is a pituitary hormone, not a direct measure of psychosis relapse. Hormone-related adverse effects may occur even when mental symptoms are stable.",
+        "Stopping a prescribed antipsychotic independently may cause deterioration and does not establish the cause of the symptom. Coordinate clinician assessment and treatment decisions."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng181/resources/rehabilitation-for-adults-with-complex-psychosis-pdf-66142016643013#page=35"
+    },
+    {
+      "id": "NM12-056",
+      "d": "M",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Bone-health monitoring in pediatric ulcerative colitis",
+      "stem": "A 13-year-old with ulcerative colitis has recently completed a systemic corticosteroid course following repeated active disease. The child currently reports no bone pain. Which additional monitoring need should be included in the specialist review under NICE NG130?",
+      "opts": [
+        "Consider bone-health monitoring because recurrent active disease and systemic corticosteroid exposure increase concern.",
+        "Assess bone health only if the child develops a confirmed fracture.",
+        "Wait until adulthood before considering bone assessment.",
+        "Use normal height alone to exclude any concern about bone health."
+      ],
+      "rationales": [
+        "Chronic or recurrent active ulcerative colitis and systemic corticosteroid treatment can affect bone health during growth. NICE identifies these circumstances for considering bone monitoring in children and young people, even when they do not report bone pain.",
+        "Bone problems can develop before a fracture occurs, so waiting for a fracture could miss an opportunity to assess risk.",
+        "Childhood and adolescence are important periods for building bone mass. The guidance specifically includes children and young people.",
+        "Height measures overall linear growth, but it cannot by itself establish normal bone density or skeletal health."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng130/resources/ulcerative-colitis-management-pdf-66141712632517#page=22"
+    },
+    {
+      "id": "NM12-057",
+      "d": "M",
+      "chapter": "Musculoskeletal-System",
+      "topic": "Avoid prolonged antimicrobial therapy solely for reactive arthritis after infection treated",
+      "stem": "An adult develops reactive arthritis after gastrointestinal infection. The original infection has been adequately treated, and specialist assessment finds no ongoing infection requiring antibiotics. A prolonged antibiotic course is suggested solely to manage the joint symptoms. Which response follows NICE NG65?",
+      "opts": [
+        "Question a course of four weeks or longer solely for reactive arthritis; further treatment should address joint inflammation and clinical needs.",
+        "Support prolonged antibiotic treatment because active joint inflammation always indicates bacterial infection within the joint.",
+        "Recommend indefinite antimicrobial treatment until all stiffness resolves.",
+        "Stop all clinical follow-up because the initiating infection has already been treated."
+      ],
+      "rationales": [
+        "Reactive arthritis can persist after the triggering infection has resolved. NICE advises against long antibiotic courses of four weeks or more when prescribed solely to treat reactive arthritis after the original gastrointestinal or urinary infection has been treated. A new or persistent infection would require separate clinical assessment.",
+        "Reactive inflammation is not proof of active bacterial invasion of a joint. The team should investigate any signs that suggest septic arthritis, rather than assume it from the reactive diagnosis.",
+        "Antibiotic duration must follow a genuine infection indication, not the length of time arthritis symptoms persist.",
+        "Control of the initial infection does not ensure the arthritis has resolved. Ongoing assessment of symptoms and function remains important."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng65/resources/spondyloarthritis-in-over-16s-diagnosis-and-management-pdf-1837575441349#page=19"
+    },
+    {
+      "id": "NM12-058",
+      "d": "M",
+      "chapter": "Gastrointestinal-System",
+      "topic": "Compare dose and administration costs when clinically suitable ulcerative colitis treatments are equivalent",
+      "stem": "A patient with moderately to severely active ulcerative colitis has two specialist-recommended medicines that are both suitable after risks, benefits and preferences have been discussed. Over a planned four-week period, medicine X would require four doses at ₹700 each and ₹200 administration per dose; medicine Y would require two doses at ₹1,500 each and ₹100 administration per dose. Other costs are equal. Which selection follows the 2025 NICE NG130 principle when clinical suitability is equal?",
+      "opts": [
+        "Medicine Y: total ₹3,200 rather than medicine X's ₹3,600.",
+        "Medicine X: its lower price per dose establishes a lower total cost.",
+        "Medicine X: total ₹2,800 versus ₹3,000, ignoring administration costs.",
+        "Either medicine: equal clinical suitability means that relevant treatment costs should not be assessed."
+      ],
+      "rationales": [
+        "Total costs include medication and administration. X costs 4 × (₹700 + ₹200) = ₹3,600; Y costs 2 × (₹1,500 + ₹100) = ₹3,200. When clinically suitable choices have been discussed, NICE recommends taking these cost components into account and selecting the least expensive suitable option.",
+        "The price of one dose misses frequency and administration. X needs more administrations and has the larger total cost.",
+        "The purchase-only totals omit the stated administration charges. Including them changes which option is least expensive.",
+        "The guideline specifically includes relevant treatment costs in the shared decision among otherwise suitable options. Equal suitability is the condition that makes cost comparison useful."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng130/chapter/recommendations"
+    },
+    {
+      "id": "NM12-059",
+      "d": "D",
+      "chapter": "Cardiovascular-System",
+      "topic": "Differentiate continuation and exception to pre-existing beta blockers in acute heart failure",
+      "stem": "Two adults admitted with acute heart failure were taking prescribed beta blockers before admission. Patient 1 has a heart rate of 72/min, blood pressure is maintained, and there is no shock or conduction block. Patient 2 has a newly recorded second-degree atrioventricular block despite a heart rate of 62/min. Under NICE CG187, which nursing action best reflects the continuation recommendation while the prescriber reassesses both patients?",
+      "opts": [
+        "Expect continuation for patient 1; promptly flag patient 2's conduction block as an exception requiring clinician review before further doses.",
+        "Expect continuation for both because each heart rate is above 50/min.",
+        "Expect interruption in both because every episode of acute heart failure requires stopping prior beta blockade.",
+        "Expect interruption in patient 1 only, because a normal heart rate proves beta blockers are no longer needed."
+      ],
+      "rationales": [
+        "The guideline supports continuing an existing beta blocker in acute heart failure unless the person has a heart rate below 50/min, second- or third-degree AV block, or shock. Patient 1 has none of these stated exceptions; patient 2 has a qualifying conduction problem even though the pulse is above 50/min. The prescriber decides whether to interrupt and when it is safe to resume.",
+        "Heart rate is one factor, but conduction block is a separate exception. Patient 2 needs prompt review.",
+        "Acute heart failure alone is not a reason to automatically stop an established beta blocker. The individual's clinical status determines the decision.",
+        "A normal heart rate does not remove the therapeutic indication for beta blockade. Patient 2, not patient 1, has a stated exception."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg187/resources/acute-heart-failure-diagnosis-and-management-pdf-35109817738693#page=13"
+    },
+    {
+      "id": "NM12-060",
+      "d": "D",
+      "chapter": "Endocrine-System",
+      "topic": "Differentiate primary hyperparathyroidism follow-up after successful surgery versus nonoperative care",
+      "stem": "Two stable adults with primary hyperparathyroidism are entering long-term follow-up. Patient 1 has normal albumin-adjusted calcium four months after successful surgery for single-gland disease, with no renal stones, osteoporosis or recurrence. Patient 2 has not undergone surgery, is not taking cinacalcet and has completed the initial assessment. Which routine monitoring plan matches NICE NG132?",
+      "opts": [
+        "Patient 1: annual albumin-adjusted calcium; patient 2: annual albumin-adjusted calcium plus renal function, with consideration of DXA every two to three years.",
+        "Patient 1: annual calcium plus renal function and DXA every two to three years; patient 2: no monitoring if asymptomatic.",
+        "Patient 1: no further calcium measurements; patient 2: annual calcium alone without renal function review or consideration of bone assessment.",
+        "Both patients: monthly parathyroid hormone measurements as the only follow-up investigations."
+      ],
+      "rationales": [
+        "Successful single-gland surgery is confirmed by calcium within its reference range at three to six months. The routine long-term calcium check is annual. For nonoperative patients not receiving cinacalcet, NICE recommends annual calcium and renal function checks, and consideration of a bone-density scan every two to three years. Specific comorbidities or new findings may require tailored follow-up.",
+        "The nonoperative patient remains at risk of renal and bone complications even without symptoms. The proposed plan misses that surveillance and assigns the nonoperative schedule to the postoperative patient.",
+        "Normal postoperative calcium does not eliminate the need for the annual calcium check. Ongoing disease without surgery also requires kidney and bone monitoring.",
+        "PTH may be useful in selected contexts, but routine surveillance differs between these two stated situations. Monthly PTH alone would omit important calcium, kidney and bone follow-up."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng132/resources/hyperparathyroidism-management-visual-summary-pdf-6782711870#page=2"
+    }
+  ]
+}
