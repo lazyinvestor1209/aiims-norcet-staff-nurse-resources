@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM11-121",
+    "d": "E",
+    "chapter": "Integumentary-System-and-Burns",
+    "topic": "Avoid iodine dressings on neonatal pressure ulcers",
+    "stem": "A neonate has a pressure ulcer and the wound-care team is reviewing possible dressings. Which product should the nurse flag as specifically excluded by NICE CG179 for treating a neonatal pressure ulcer?",
+    "opts": [
+      "An iodine-containing wound dressing.",
+      "An appropriate moist-healing dressing chosen after assessment.",
+      "A suitably selected protective wound cover approved for neonatal use.",
+      "A non-iodine dressing selected by the neonatal wound-care team."
+    ],
+    "rationales": [
+      "The guideline specifically advises against iodine dressings for treating pressure ulcers in neonates. The neonatal team should choose an appropriate alternative after considering the wound and clinical condition.",
+      "For suitable category 2 to 4 pressure ulcers, a dressing supporting a warm, moist healing environment can be considered. Selection still needs to suit the infant.",
+      "A protective cover approved and clinically chosen for the neonate is not the treatment specifically excluded by this recommendation.",
+      "The restriction concerns iodine dressings. An individually selected non-iodine dressing may be appropriate."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg179/chapter/Recommendations"
+  },
+  {
+    "id": "NM11-122",
+    "d": "E",
+    "chapter": "Integumentary-System-and-Burns",
+    "topic": "Protect infant occiput using appropriate pressure-redistributing surface",
+    "stem": "A hospitalised infant under continuous nursing supervision has markedly reduced movement and is identified as being at risk of pressure injury over the back of the head. Which preventive action is identified in NICE CG179?",
+    "opts": [
+      "Use a clinically appropriate pressure-redistributing surface for the occipital region as part of the individualized care plan.",
+      "Use a hard raised support that concentrates pressure on the back of the head.",
+      "Assume pressure injuries can develop only at the heel and sacrum in infancy.",
+      "Rub the reddened area repeatedly to restore circulation."
+    ],
+    "rationales": [
+      "The occiput is a particular pressure-risk site in neonates and infants. In supervised hospital care, an age-appropriate, approved pressure-redistributing surface can reduce loading there as part of a specialist plan. This does not mean placing extra pillows or soft items in the infant's ordinary sleep area.",
+      "Concentrating the load could worsen tissue pressure instead of redistributing it.",
+      "Pressure-risk sites differ with age, position and body shape. The occiput needs particular attention in this age group.",
+      "Rubbing vulnerable skin does not relieve sustained pressure and may damage the tissue. Use an appropriate pressure-relief plan."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg179/chapter/Recommendations"
+  },
+  {
+    "id": "NM11-123",
+    "d": "M",
+    "chapter": "Integumentary-System-and-Burns",
+    "topic": "Choose appropriate formulation for topical psoriasis treatment on hair-bearing scalp",
+    "stem": "An adult prescribed a topical treatment for scalp psoriasis reports that a thick preparation is difficult to apply through dense hair. Which formulation discussion is supported by NICE CG153?",
+    "opts": [
+      "Discuss a clinician-approved lotion, solution or gel suitable for scalp and hair-bearing areas.",
+      "Use any active formulation in a thick airtight layer regardless of practical suitability.",
+      "Insist on one uniform formulation for every affected body site.",
+      "Replace the prescribed medicine independently with an unrelated hair product."
+    ],
+    "rationales": [
+      "The guideline asks clinicians to consider practical application and the affected site when selecting topical preparations. Lotions, solutions or gels may be suitable for scalp and hair-bearing areas, depending on individual preference and the prescribed product.",
+      "A thick airtight application may not be practical or safe for a given medicine. Formulation and method should match the prescription and product directions.",
+      "The best formulation can vary with body site and the individual's ability to use the treatment correctly.",
+      "An unrelated hair product is not an equivalent psoriasis medicine. A suitable formulation should be discussed with the prescriber."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg153/resources/psoriasis-assessment-and-managementpdf-35109629621701"
+  },
+  {
+    "id": "NM11-124",
+    "d": "E",
+    "chapter": "Gastrointestinal-System",
+    "topic": "No coeliac serology before infant gluten introduction",
+    "stem": "Parents ask for coeliac disease blood screening for an infant who has not yet been introduced to gluten-containing foods. Under NICE NG20, what should the nurse explain about routine serological testing at this point?",
+    "opts": [
+      "Do not offer coeliac serology before gluten has been introduced into the infant's diet.",
+      "A negative blood test before gluten exposure permanently excludes coeliac disease.",
+      "Introduce a gluten-free diet immediately so that the blood test becomes more accurate.",
+      "Routine antibody testing is fully reliable regardless of whether the infant has ever eaten gluten."
+    ],
+    "rationales": [
+      "The coeliac antibody response depends on gluten exposure. NICE advises against offering routine serology in infants before gluten has been introduced into the diet. Clinical concerns still merit appropriate assessment.",
+      "A negative test without gluten exposure cannot permanently exclude the disease because the relevant antibody response may not yet have developed.",
+      "Avoiding gluten does not improve the accuracy of the usual serological tests. Testing and feeding decisions should be discussed with the clinical team.",
+      "Dietary exposure matters in coeliac testing, so a result cannot be interpreted with the same confidence before gluten has been introduced."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng20/resources/coeliac-disease-recognition-assessment-and-management-pdf-1837325178565"
+  },
+  {
+    "id": "NM11-125",
+    "d": "D",
+    "chapter": "Gastrointestinal-System",
+    "topic": "HLA DQ2/DQ8 testing restricted to selected specialist coeliac diagnostic situations",
+    "stem": "An adult in primary care has already substantially restricted gluten and is reluctant to reintroduce it. The clinician is considering how to evaluate possible coeliac disease. Under NICE NG20, which plan appropriately distinguishes genetic HLA testing from initial routine diagnosis?",
+    "opts": [
+      "Refer for specialist evaluation; HLA DQ2/DQ8 testing may be considered in selected specialist circumstances but is not the initial routine non-specialist test.",
+      "Order HLA DQ2/DQ8 as the universal first test in primary care and diagnose coeliac disease from a positive genetic marker alone.",
+      "Exclude coeliac disease on the basis of negative serology alone while the patient is restricting gluten.",
+      "Start lifelong treatment without specialist confirmation because gluten avoidance improves the accuracy of every test."
+    ],
+    "rationales": [
+      "NICE does not recommend initial HLA testing in non-specialist settings. A specialist may consider it in selected situations, including limited gluten ingestion where reintroduction is declined, within an appropriate diagnostic plan.",
+      "HLA types relate to genetic susceptibility; a positive result alone cannot confirm disease. The recommended place for selected genetic testing is a specialist setting.",
+      "Reduced gluten intake can affect antibody test accuracy. A negative result in this setting does not necessarily settle the diagnosis.",
+      "Avoiding gluten can make some diagnostic investigations harder to interpret. An appropriate specialist assessment is needed rather than assuming the diagnosis."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng20/resources/coeliac-disease-recognition-assessment-and-management-pdf-1837325178565"
+  },
+  {
+    "id": "NM11-126",
+    "d": "D",
+    "chapter": "Gastrointestinal-System",
+    "topic": "Upper GI contrast distinction for reflux severity vs dysphagia with reflux history",
+    "stem": "Two children are assessed under NICE NG1. Child A has uncomplicated reflux symptoms and the clinician is considering a contrast study solely to measure reflux severity. Child B has a history of reflux disease and now presents with dysphagia. Which investigation distinction is supported?",
+    "opts": [
+      "Do not use upper GI contrast solely to diagnose or grade reflux in child A; offer an upper GI contrast study to child B as part of assessment for dysphagia.",
+      "Perform upper GI contrast routinely to grade reflux in both children.",
+      "Avoid upper GI contrast in both children because having reflux excludes every indication for this investigation.",
+      "Do not investigate child B until reflux symptoms have completely resolved."
+    ],
+    "rationales": [
+      "An upper GI contrast examination is not recommended to diagnose or measure reflux severity by itself. Dysphagia in a child with a history of reflux disease is a separate indication for the examination under the guideline and requires appropriate clinical assessment.",
+      "Grading reflux is not the recommended purpose of the test; the two presentations should not be managed identically.",
+      "A reflux diagnosis does not prevent investigation when a separate symptom, such as dysphagia, appears. Other specialist investigations may also be needed.",
+      "New swallowing difficulty deserves assessment. Waiting for reflux to resolve would not follow the stated recommendation."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng1/resources/gastrooesophageal-reflux-disease-in-children-and-young-people-diagnosis-and-management-pdf-51035086789"
+  },
+  {
+    "id": "NM11-127",
+    "d": "M",
+    "chapter": "Gastrointestinal-System",
+    "topic": "Annual dyspepsia review and individualized consideration of stepping down treatment",
+    "stem": "An adult has used prescribed acid-suppressing treatment for long-term dyspepsia. Symptoms are controlled, and there is no separately established condition or co-medication requiring continued treatment. Under NICE CG184, what should the nurse support during routine follow-up?",
+    "opts": [
+      "An annual clinical review with discussion of whether treatment can be stepped down or stopped appropriately.",
+      "Automatic indefinite continuation at the original dose without a clinical review.",
+      "Immediate permanent discontinuation of treatment regardless of clinical circumstances.",
+      "Routine dose escalation each year despite stable symptom control."
+    ],
+    "rationales": [
+      "The guideline recommends reviewing long-term dyspepsia care annually and encouraging a suitable step-down or stopping trial when no underlying reason requires continued treatment. The plan should be agreed with the clinician.",
+      "The ongoing reason for treatment and the dose should be reviewed rather than assuming the starting regimen must continue indefinitely.",
+      "Stopping abruptly and permanently is not a blanket instruction. Some people need continued medication or a tailored step-down depending on their conditions.",
+      "Increasing the dose in a patient whose symptoms remain controlled is not the preventive review approach described."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg184/resources/gastrooesophageal-reflux-disease-and-dyspepsia-in-adults-investigation-and-management-pdf-35109812699845"
+  },
+  {
+    "id": "NM11-128",
+    "d": "M",
+    "chapter": "Fluids-Electrolytes-and-Acid-Base",
+    "topic": "Consider body surface area for paediatric IV fluids when accurate insensible loss estimate matters",
+    "stem": "A child with acute kidney injury requires an individualized IV fluid and electrolyte prescription. The renal team considers accurate estimation of water lost through skin and breathing particularly important. Which alternative basis for estimation is identified in NICE NG29?",
+    "opts": [
+      "Body surface area may be considered rather than relying only on routine weight-based estimates.",
+      "Body mass index alone determines the prescribed daily fluid volume in all children.",
+      "Age in years is sufficient without any body measurements.",
+      "The number of IV cannulas determines the appropriate fluid requirement."
+    ],
+    "rationales": [
+      "NICE identifies body surface area as a possible basis for calculating pediatric fluid requirements when accurate estimation of insensible losses is important, including in kidney disease. The prescriber must integrate clinical findings and measured outputs.",
+      "BMI describes weight relative to height, but it does not provide the body surface area calculation or an individualized fluid prescription.",
+      "Age alone does not estimate the child's body size or fluid losses adequately.",
+      "The number of vascular access devices does not establish the body's actual water and electrolyte needs."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng29/resources/intravenous-fluid-therapy-in-children-and-young-people-in-hospital-pdf-1837340295109"
+  },
+  {
+    "id": "NM11-129",
+    "d": "M",
+    "chapter": "Fluids-Electrolytes-and-Acid-Base",
+    "topic": "Early electrolyte monitoring during correction of hypernatraemia developing on paediatric IV fluids",
+    "stem": "A child develops hypernatraemia during intravenous fluid therapy. The paediatric team has assessed fluid status and started the prescribed correction plan. Under NICE NG29, what is the usual plasma electrolyte monitoring interval during the first 24 hours of correction?",
+    "opts": [
+      "Every four to six hours, then adjust the monitoring frequency according to treatment response.",
+      "Once at the end of the first 24 hours regardless of the sodium trend.",
+      "Once every two days throughout correction.",
+      "Only when a new neurological symptom appears."
+    ],
+    "rationales": [
+      "The guideline specifies electrolyte measurement every four to six hours for the initial 24 hours of managing hypernatraemia during IV therapy. Frequent results help the team judge how quickly sodium is changing, with later frequency guided by response.",
+      "A single result at the end of the first day would not provide the recommended early trend data.",
+      "Every two days is too infrequent for the initial correction period described.",
+      "New neurological symptoms need urgent attention, but changes in sodium should be monitored before symptoms appear as well."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng29/resources/intravenous-fluid-therapy-in-children-and-young-people-in-hospital-pdf-1837340295109"
+  },
+  {
+    "id": "NM11-130",
+    "d": "D",
+    "chapter": "Fluids-Electrolytes-and-Acid-Base",
+    "topic": "Calculate body-surface-area-based paediatric fluid allowance plus measured urine output",
+    "stem": "A paediatric clinician selects the body-surface-area alternative for restricted maintenance IV fluid planning under NICE NG29. The prescribed estimate for insensible losses is 350 mL/m² per 24 hours. The child's calculated surface area is 0.8 m², and measured urine output for the planning interval is 640 mL. With no other losses included in this teaching calculation, what total 24-hour allowance should the nurse verify?",
+    "opts": [
+      "920 mL.",
+      "990 mL.",
+      "280 mL.",
+      "512 mL."
+    ],
+    "rationales": [
+      "First estimate insensible losses: 350 multiplied by 0.8 equals 280 mL. Add the measured urine output of 640 mL, giving 920 mL over 24 hours. The actual prescribed plan also depends on the child's current clinical status and laboratory results.",
+      "Adding 350 to 640 gives 990 but incorrectly treats the per-square-metre estimate as a total, without multiplying by the child's surface area.",
+      "This is the estimated insensible loss alone. The prescribed calculation also requires adding the measured urine output.",
+      "This is 80% of the urine output and does not apply the selected body-surface-area method."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng29/resources/intravenous-fluid-therapy-in-children-and-young-people-in-hospital-pdf-1837340295109"
+  }
+]
