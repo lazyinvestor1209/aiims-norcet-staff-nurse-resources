@@ -1,0 +1,229 @@
+{
+  "status": "Candidate-only; not scoreable. Requires independent clinical review, final composite screening and release approval.",
+  "originalCompositeCommit": "84538b171b8c9e5fd6fc8ba73c033af91afb416e",
+  "originalCompositeBlob": "b19283132c1065caa0af0548550f950100fc1610",
+  "scope": "Mains011 round-three replacement slots 120,124,129,146,147,150,153,156,159,160",
+  "screening": "Composite owner reports exact active 40,629 corpus screening, urgent reviewer reports held 3,898 screening. Local materialization unavailable; no independent full-board claim. Pending composite screening and separate clinical review. All choices in canonical A-key draft order, final answer-order permutation belongs to owner.",
+  "items": [
+    {
+      "id": "NM11-120",
+      "d": "E",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "topic": "Avoid corticosteroids for uncomplicated acute painful sickle cell episode",
+      "stem": "An adult with sickle cell disease is receiving prescribed analgesia and supportive care for an uncomplicated acute painful episode. A trainee suggests adding a corticosteroid solely to treat this episode. There is no separate indication for steroids. Under NICE CG143, what should the nurse clarify?",
+      "opts": [
+        "Corticosteroids should not be used solely for an uncomplicated acute painful sickle cell episode.",
+        "A corticosteroid should replace the prescribed analgesia in every episode.",
+        "Corticosteroids should be added routinely to shorten hospital admission.",
+        "Corticosteroids are mandatory before every pain reassessment."
+      ],
+      "rationales": [
+        "NICE advises against corticosteroids for an uncomplicated acute painful sickle cell episode. Continue the prescribed pain and supportive care plan; a separate medical indication requires separate review.",
+        "A corticosteroid is not a substitute for the appropriate analgesia prescribed for this pain episode.",
+        "Routine steroid treatment solely for an uncomplicated episode is not supported by this recommendation.",
+        "Pain reassessment is needed regardless of whether corticosteroids are required for another condition."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg143/resources/sickle-cell-disease-managing-acute-painful-episodes-in-hospital-35109569155525#page=11",
+      "key": "A",
+      "position": 120
+    },
+    {
+      "id": "NM11-124",
+      "d": "E",
+      "chapter": "Gastrointestinal-System",
+      "topic": "Avoid unprocessed bran for idiopathic childhood constipation",
+      "stem": "A parent of a school-age child with idiopathic constipation asks whether unprocessed bran should be added to every meal. The child already has a clinician-directed laxative and toileting plan. Under NICE CG99, which advice is appropriate?",
+      "opts": [
+        "Do not recommend unprocessed bran; encourage appropriate dietary fibre as part of the agreed treatment.",
+        "Use unprocessed bran as a replacement for the prescribed laxative.",
+        "Recommend unprocessed bran because it cannot cause abdominal bloating.",
+        "Increase unprocessed bran until it replaces the child's balanced diet."
+      ],
+      "rationales": [
+        "Unprocessed bran can cause bloating and gas and reduce the absorption of some nutrients. NICE advises against recommending it; a balanced diet with appropriate fibre and fluids supports the clinician's plan.",
+        "Diet alone should not replace prescribed treatment for idiopathic constipation. Continue the agreed plan and review if ineffective.",
+        "Unprocessed bran can cause bloating and flatulence, so the blanket reassurance is incorrect.",
+        "Replacing a balanced diet with a large quantity of one food may reduce nutritional adequacy and cause discomfort."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg99/evidence/full-guidance-pdf-245466253#page=22",
+      "key": "A",
+      "position": 124
+    },
+    {
+      "id": "NM11-129",
+      "d": "M",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Glucose monitoring duration after insulin-glucose for acute hyperkalaemia",
+      "stem": "An adult has received a single prescribed insulin-glucose infusion for acute hyperkalaemia. Blood glucose values have been normal through the first two hours. Under the UK Kidney Association 2023 guideline, which subsequent glucose monitoring plan should the nurse verify?",
+      "opts": [
+        "Continue hourly glucose checks at 3, 4, 5 and 6 hours.",
+        "Stop glucose checks at two hours because all early values were normal.",
+        "Repeat glucose only at 24 hours, unless the potassium rises.",
+        "Measure potassium hourly instead of glucose, because potassium predicts hypoglycaemia."
+      ],
+      "rationales": [
+        "Insulin can lower blood glucose for several hours. UKKA recommends glucose measurements every 30 minutes initially for two hours, then hourly through hour six. Normal early values do not remove the need for follow-up during this interval.",
+        "Hypoglycaemia can develop after the first two hours; initial normal glucose readings cannot exclude later events.",
+        "A single 24-hour check misses the period when delayed hypoglycaemia can occur.",
+        "Potassium and glucose answer different safety questions. A falling potassium does not establish that glucose remains safe."
+      ],
+      "src": "https://guidelines.ukkidney.org/hyperkalaemia/11-1-ii-hyperkalaemia-in-hospital/11-1-5-ii-hyperkalaemia-in-hospital-17-1-17-2/",
+      "key": "A",
+      "position": 129
+    },
+    {
+      "id": "NM11-146",
+      "d": "M",
+      "chapter": "Nursing-Foundations",
+      "topic": "Consider continuous syringe-pump administration after repeated as-needed doses in dying adult",
+      "stem": "A dying adult has received four prescribed as-needed doses for pain over the last 24 hours. Each gave temporary relief; the palliative team is reviewing the regimen. Under NICE NG31, which delivery option should the nurse discuss for continuous symptom control?",
+      "opts": [
+        "Consider a prescribed syringe pump to deliver medicines continuously.",
+        "Stop all pain medicine because four doses have already been given.",
+        "Give every future dose intramuscularly without checking the patient's condition.",
+        "Set up a continuous syringe pump using the nurse's own unprescribed dose."
+      ],
+      "rationales": [
+        "Repeated as-needed doses may indicate a need for more consistent relief. NICE advises considering continuous syringe-pump delivery after more than two or three as-needed doses in 24 hours. The team prescribes the suitable medicine, route and dose and reassesses symptoms.",
+        "Repeated need for relief is a reason to review symptom control, not to withdraw needed pain relief.",
+        "For dying adults unable to take oral medicine, NICE advises avoiding intramuscular injections. The treating team selects a suitable route based on the person's needs.",
+        "A syringe pump is a delivery method, not permission to prescribe independently. Confirm the prescription, suitability, compatibility and pump safety before use."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng31/resources/care-of-dying-adults-in-the-last-few-days-of-life-pdf-1837387324357#page=15",
+      "key": "A",
+      "position": 146
+    },
+    {
+      "id": "NM11-147",
+      "d": "M",
+      "chapter": "Nervous-System",
+      "topic": "Specialist referral for diagnosed persistent blepharospasm",
+      "stem": "An adult has already been diagnosed with persistent blepharospasm that interferes with reading. There is involuntary tight bilateral eye closure, and the patient has not yet had specialist care. Under NICE NG127, which referral should the nurse help arrange?",
+      "opts": [
+        "Referral to neurology or an eye clinic for assessment, according to local services.",
+        "Dismiss the symptom as a harmless occasional eyelid twitch.",
+        "Tell the patient to suppress the movements by concentrating harder.",
+        "Start sedative medication without assessment or a prescription."
+      ],
+      "rationales": [
+        "NICE advises referral to neurology or an eye clinic according to local provision for involuntary tight closure of both eyes. Blepharospasm can impair vision and daily function; specialist assessment enables appropriate management.",
+        "A brief harmless eyelid twitch differs from repeated strong closure that interferes with seeing.",
+        "These involuntary movements cannot be reliably suppressed by willpower. Advising the patient simply to concentrate does not address the symptom.",
+        "Medication needs a clinical indication and proper prescription. Assessment is needed first to determine the cause and suitable treatment."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng127/resources/suspected-neurological-conditions-recognition-and-referral-pdf-66141663923653#page=41",
+      "key": "A",
+      "position": 147
+    },
+    {
+      "id": "NM11-150",
+      "d": "E",
+      "chapter": "Nursing-Foundations",
+      "topic": "Avoid applying body pressure to a hot-water bottle to prevent rupture and scalding",
+      "stem": "An adult with intact skin sensation has an approved hot-water bottle for comfort under the ward's care plan. They say they will lie directly on the bottle to keep it in place. Which advice should the nurse reinforce?",
+      "opts": [
+        "Do not sit or lie on the hot-water bottle; use only the approved safe placement.",
+        "Lie on the bottle if it has a protective cover.",
+        "Press body weight onto the bottle to keep the heat concentrated.",
+        "Use the bottle underneath the body as a support cushion."
+      ],
+      "rationales": [
+        "Direct body pressure can damage or burst a hot-water bottle, releasing hot water and causing a scald. Use the placement and safeguards specified in the approved care plan and device instructions.",
+        "A protective cover may reduce direct contact with heat but does not make the bottle safe under body weight.",
+        "Putting weight on the bottle increases pressure and can damage it. Concentrating heat does not justify that risk.",
+        "A hot-water bottle is not a support cushion. Use an appropriate cushion if needed, and keep the heat device positioned safely."
+      ],
+      "src": "https://www.qvh.nhs.uk/our-services/plastic-surgery-and-burns/burns/burns-first-aid-and-prevention/",
+      "key": "A",
+      "position": 150
+    },
+    {
+      "id": "NM11-153",
+      "d": "M",
+      "chapter": "Musculoskeletal-System",
+      "topic": "Consider ORIF for distal radial articular displacement not reducible by closed manipulation",
+      "stem": "An adult has a dorsally displaced distal radius fracture. The orthopaedic team has determined that surgical fixation is needed, and the radiocarpal joint surface cannot be adequately restored by closed manipulation. Under NICE NG38, which option should the nurse expect the team to consider?",
+      "opts": [
+        "Open reduction and internal fixation.",
+        "K-wire fixation automatically, despite the inability to restore the joint surface closed.",
+        "No further treatment because any attempted closed manipulation is enough.",
+        "A rigid plaster cast as the only possible definitive treatment regardless of joint displacement."
+      ],
+      "rationales": [
+        "Open reduction allows direct restoration of the joint surface and internal fixation supports the corrected alignment. NICE advises considering it when the articular surface cannot be reduced by closed manipulation and surgery is needed.",
+        "K-wire fixation is appropriate in certain patterns where there is no articular surface fracture or the displaced surface can be reduced closed. Those conditions are not met here.",
+        "An attempted reduction is not the same as an adequate reduction. The specialist has already determined further fixation is needed.",
+        "A cast may suit selected fracture patterns, but it is not the only definitive option when the joint surface cannot be restored closed."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng38/resources/fractures-noncomplex-assessment-and-management-pdf-1837399081669#page=9",
+      "key": "A",
+      "position": 153
+    },
+    {
+      "id": "NM11-156",
+      "d": "M",
+      "chapter": "Cardiovascular-System",
+      "topic": "Digoxin monotherapy consideration for selected sedentary nonparoxysmal AF",
+      "stem": "An adult with confirmed non-paroxysmal atrial fibrillation needs rate-control therapy. They do very little physical exercise, and the specialist is reviewing comorbidities and treatment preferences. Under NICE NG196, which statement about digoxin monotherapy is appropriate?",
+      "opts": [
+        "It may be considered for a selected sedentary person with non-paroxysmal AF after clinical review.",
+        "It must be given as first-line monotherapy for all patients with paroxysmal AF.",
+        "It guarantees adequate exercise-related ventricular rate control regardless of activity.",
+        "It removes the need to consider stroke prevention or medication adverse effects."
+      ],
+      "rationales": [
+        "NICE permits consideration of digoxin alone in selected people with non-paroxysmal AF who are sedentary or whose comorbidities or preferences rule out other rate-control options. The clinician assesses individual suitability and monitoring.",
+        "Digoxin is not the universal first-line drug for every AF pattern. Other rate-control or rhythm-control options may be more suitable.",
+        "Digoxin may be less effective at controlling rate during exertion or high sympathetic drive. The activity pattern and symptoms matter.",
+        "Rate control does not replace stroke-risk assessment or monitoring for medicine-related adverse effects."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng196/chapter/Recommendations",
+      "key": "A",
+      "position": 156
+    },
+    {
+      "id": "NM11-159",
+      "d": "M",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
+      "topic": "Excise visible endometriotic lesions with clinically indicated hysterectomy",
+      "stem": "A woman has confirmed endometriosis and refractory adenomyosis. After specialist assessment, hysterectomy has been recommended and she is discussing operative management. According to NICE NG73, what surgical plan should the nurse expect the specialist to discuss regarding the coexisting endometriosis?",
+      "opts": [
+        "Remove visible endometriotic lesions during the same operation where appropriate to the specialist plan.",
+        "Leave all visible lesions because removing the uterus always eliminates endometriosis.",
+        "Remove both ovaries in every patient regardless of preferences or risks.",
+        "Cancel hysterectomy because coexistence of endometriosis makes it contraindicated."
+      ],
+      "rationales": [
+        "If hysterectomy is clinically indicated, NICE recommends excision of all visible endometriotic lesions at the same operation. Endometriosis may exist outside the uterus; surgical planning and consent remain individualized.",
+        "Removing the uterus does not remove disease outside it. Visible lesions require consideration within the agreed plan.",
+        "Ovary removal is not automatic. Discuss its risks, benefits, alternatives and the patient's preferences with the surgical team.",
+        "Endometriosis does not itself contraindicate a clinically indicated hysterectomy. The specialist plans how to manage both conditions safely."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng73/resources/endometriosis-diagnosis-and-managementpdf-1837632548293#page=17",
+      "key": "A",
+      "position": 159
+    },
+    {
+      "id": "NM11-160",
+      "d": "D",
+      "chapter": "Cardiovascular-System",
+      "topic": "Interpret predicted six-month mortality above 3% as early invasive assessment consideration in stable NSTEMI",
+      "stem": "The cardiology team has confirmed NSTEMI in two haemodynamically stable adults. Their established risk scores predict six-month mortality of 2.5% and 3.5%, respectively. Neither has an identified contraindication to angiography. Under NICE NG185, which planned approach reflects the risk threshold for invasive management?",
+      "opts": [
+        "For the adult at 3.5%, consider coronary angiography with follow-on PCI if indicated within 72 hours of first admission; individualize the plan for the lower-risk adult.",
+        "Both automatically require immediate angiography solely because any predicted mortality risk is present.",
+        "Only the adult at 2.5% meets the intermediate-or-higher risk threshold of more than 3%.",
+        "Wait at least two weeks for both adults before considering coronary angiography, regardless of changing clinical status."
+      ],
+      "rationales": [
+        "NICE suggests considering angiography within 72 hours from first admission for intermediate or higher risk, defined here as predicted six-month mortality above 3%, with no contraindication. The 3.5% score meets that threshold. The actual decision considers clinical status and treatment risks.",
+        "Very urgent invasive management can be indicated with clinical instability, but the question describes stable adults and a different risk-based timing recommendation.",
+        "2.5% is below the stated threshold; 3.5% is above it.",
+        "A fixed two-week wait could delay indicated treatment. Any clinical instability also requires urgent reassessment."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng185/chapter/Recommendations",
+      "key": "A",
+      "position": 160
+    }
+  ]
+}
