@@ -9,7 +9,7 @@ from zoneinfo import ZoneInfo
 REPOSITORY = "lazyinvestor1209/aiims-norcet-staff-nurse-resources"
 OWNER_ID = 360935507
 ISSUE = 800
-HOURS = (6, 11, 14, 18, 22)
+HOURS = (6, 13, 18)
 TZ = ZoneInfo("Asia/Kolkata")
 
 def validate(payload, now, environ):
@@ -35,7 +35,7 @@ def validate(payload, now, environ):
             or type(comment.get("id")) is not int or comment["id"] <= 0):
         raise ValueError("Recovery event authorization rejected.")
     body = comment.get("body")
-    match = re.fullmatch(r"(probe|recover) ([0-9]{4}-[0-9]{2}-[0-9]{2}) (06|11|14|18|22)", body) if isinstance(body, str) else None
+    match = re.fullmatch(r"(probe|recover) ([0-9]{4}-[0-9]{2}-[0-9]{2}) (06|13|18)", body) if isinstance(body, str) else None
     if match is None:
         raise ValueError("Recovery command rejected.")
     mode, date_text, hour_text = match.groups()
@@ -56,7 +56,7 @@ def validate(payload, now, environ):
         raise ValueError("Recovery comment timestamp rejected.") from None
     local = now.astimezone(TZ)
     start = dt.datetime.combine(day, dt.time(hour), tzinfo=TZ)
-    if local.date() != day or not 0 <= (local-start).total_seconds() <= 90*60 or not 0 <= elapsed <= 10*60:
+    if local.date() != day or not 0 <= (local-start).total_seconds() <= (45 if hour==6 else 90)*60 or not 0 <= elapsed <= 10*60:
         raise ValueError("Recovery event outside authorized time window.")
     return mode, hour
 

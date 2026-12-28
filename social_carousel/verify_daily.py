@@ -1,9 +1,9 @@
-"""Validate 10 consecutive days of unique, correctly mixed posts, without publishing."""
+"""Offline readiness of retained historical practice/diagram/PYQ formats, never scheduled."""
 from pathlib import Path
 from datetime import datetime,timedelta
 from collections import Counter
 from zoneinfo import ZoneInfo
-from publisher import fresh_state, prepare_slot, SLOTS, difficulty_plan, remember_questions, render
+from publisher import fresh_state, prepare_legacy_slot as prepare_slot, LEGACY_SLOTS as SLOTS, difficulty_plan, remember_questions, render
 from verified_pyq import load_verified, full_posts
 from image_questions import load_images, render_image_question
 from question_bank import load_bank
@@ -72,7 +72,7 @@ assert len(set(ledger["used_ids"]))==posts*3
 assert len(set(ledger["used_stems"]))==posts*3+2
 assert len(concepts)==len(diagrams)==10
 assert pyq_posts==10
-print(f"Readiness passed: {dict(counts)}; 10 concept lessons, 10 original diagram posts rendered; initial image inventory {len(image_pool)}; {pyq_posts} complete verified PYQ posts rendered; initial pool capacity {full_posts(verified)}.")
+print(f"Retained-format offline readiness passed: {dict(counts)}; 10 concept lessons, 10 original diagram posts rendered; initial image inventory {len(image_pool)}; {pyq_posts} complete verified PYQ posts rendered; initial pool capacity {full_posts(verified)}.")
 # Exercise each additional social-only diagram as a complete six-card post.
 # Continue the exact same simulated state so neither image assets nor ordinary
 # questions from the first ten days can be reused to make the check pass.
