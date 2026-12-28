@@ -11,19 +11,19 @@ Cycle 02 · 9 Easy, 9 Medium, 6 Difficult · Original practice; not authenticate
 - **C.** Esophageal varices
 - **D.** Colonic mucosal polyps
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Intra-abdominal adhesions**
 
-**A. Incorrect:** Congenital pyloric stenosis stomach outlet se related hai. Adult mein purane abdominal operation ke baad small bowel ki common acquired blockage ko yeh explain nahi karta.
+**A. Incorrect:** Congenital pyloric stenosis concerns the stomach outlet rather than the common acquired cause of small-bowel obstruction following previous abdominal surgery in an adult.
 
-**B. Correct:** Operation ke baad healing mein fibrous bands ban sakte hain, jinhe adhesions kehte hain. Yeh small bowel ko kheench ya kink karke passage rok sakte hain, kabhi operation ke kai saal baad bhi.
+**B. Correct:** Fibrous bands called adhesions may form during healing after an operation. They can pull or kink the small bowel and obstruct passage, sometimes years after surgery.
 
-**C. Incorrect:** Esophageal varices food pipe ki dilated veins hain. Unka main risk bleeding hai, small bowel ko fibrous bands se block karna nahi.
+**C. Incorrect:** Esophageal varices are dilated veins in the food pipe. Their main risk is bleeding, not small-bowel obstruction from fibrous bands.
 
-**D. Incorrect:** Colonic polyps large bowel ki lining se arise hote hain. Yeh specifically postoperative small bowel adhesion ka common cause nahi hain.
+**D. Incorrect:** Colonic polyps arise in the large-bowel lining and are not a common cause of postoperative adhesive small-bowel obstruction.
 
-**Exam clue:** Purani abdominal surgery aur SBO mein adhesions ko yaad rakho.
+**Exam clue:** Consider adhesions in small-bowel obstruction after previous abdominal surgery.
 
 **Clinical reference:** [Relevant clinical guidance](https://link.springer.com/article/10.1186/s13017-018-0185-2)
 
@@ -42,19 +42,19 @@ Cycle 02 · 9 Easy, 9 Medium, 6 Difficult · Original practice; not authenticate
 - **C.** Failure to pass both stool and flatus
 - **D.** Passage of fresh blood in urine
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Failure to pass both stool and flatus**
 
-**A. Incorrect:** Watery stool diarrhea hai. Partial blockage mein bhi kabhi loose stool aa sakta hai, par yeh obstipation ki definition nahi hai.
+**A. Incorrect:** Watery stool is diarrhea. Loose stool may occasionally occur in partial obstruction, but it is not obstipation.
 
-**B. Incorrect:** Swallowing mein pain ko odynophagia kehte hain. Yeh food pipe se related symptom hai.
+**B. Incorrect:** Painful swallowing is called odynophagia, a symptom involving the esophagus.
 
-**C. Correct:** Obstipation mein patient stool aur gas dono pass nahi kar pata. Yeh obstruction ka important clue hai, lekin early ya partial obstruction mein kuch passage ho sakta hai.
+**C. Correct:** Obstipation means inability to pass both stool and gas. It is an important clue to obstruction, although some contents may still pass in early or partial obstruction.
 
-**D. Incorrect:** Urine mein blood hematuria hai. Yeh bowel contents ki passage ko describe nahi karta.
+**D. Incorrect:** Blood in the urine is hematuria, not a description of bowel contents passing.
 
-**Exam clue:** Obstipation mein stool aur flatus dono ka passage rukta hai.
+**Exam clue:** Obstipation means neither stool nor flatus is passed.
 
 **Clinical reference:** [Relevant clinical guidance](https://www.merckmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/intestinal-obstruction)
 
@@ -73,19 +73,19 @@ Cycle 02 · 9 Easy, 9 Medium, 6 Difficult · Original practice; not authenticate
 - **C.** Visible rectal bleeding
 - **D.** Vomiting
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Vomiting**
 
-**A. Incorrect:** Distal obstruction mein contents jama hone ke liye zyada bowel length available hoti hai, isliye distension prominent ho sakti hai. Yeh proximal obstruction ka earlier usual clue nahi hai.
+**A. Incorrect:** Distal obstruction leaves more bowel available for trapped contents to accumulate, so distension may be prominent. This is not the usual earlier clue to proximal obstruction.
 
-**B. Incorrect:** Blockage ke neeche pehle se stool present ho sakta hai. Isliye stool absence proximal obstruction ka immediate reliable indicator nahi hai.
+**B. Incorrect:** Stool may already be present below the obstruction. Absence of stool is therefore not a reliable immediate indicator of proximal blockage.
 
-**C. Incorrect:** Rectal bleeding ischemia ya doosri conditions mein ho sakti hai. Yeh proximal blockage ka usual earliest distinguishing symptom nahi hai.
+**C. Incorrect:** Rectal bleeding can occur with ischemia or other conditions rather than being the usual earliest distinguishing symptom of proximal obstruction.
 
-**D. Correct:** Proximal blockage stomach ke paas hoti hai, isliye fluid aur food ka backup jaldi vomiting cause kar sakta hai. Distension comparatively kam ho sakti hai, lekin individual presentation vary karti hai.
+**D. Correct:** Proximal obstruction lies nearer the stomach, so backed-up fluid and food can cause earlier vomiting. Distension may be less marked, but presentations vary.
 
-**Exam clue:** Proximal blockage mein vomiting jaldi ho sakti hai.
+**Exam clue:** Vomiting may occur earlier in proximal obstruction.
 
 **Clinical reference:** [Relevant clinical guidance](https://www.merckmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/intestinal-obstruction)
 
@@ -104,19 +104,19 @@ Cycle 02 · 9 Easy, 9 Medium, 6 Difficult · Original practice; not authenticate
 - **C.** Inflammation limited to the gastric mucosa
 - **D.** Loss of the lower esophageal sphincter tone
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Twisting of a bowel segment around its mesentery**
 
-**A. Correct:** Mesentery bowel ko support karta hai aur vessels carry karta hai. Volvulus mein bowel apne mesenteric axis par twist hota hai, jisse lumen band aur blood supply compromise ho sakti hai.
+**A. Correct:** The mesentery supports the bowel and carries its blood vessels. Volvulus occurs when bowel twists around its mesenteric axis, obstructing the lumen and potentially compromising blood supply.
 
-**B. Incorrect:** Villus small bowel ki absorption structure hai. Villus expansion se colonic segment ka twisting define nahi hota.
+**B. Incorrect:** Villi are absorptive structures in the small bowel. Their expansion does not define colonic twisting.
 
-**C. Incorrect:** Gastric mucosal inflammation gastritis se related hai. Yeh colon ke torsion ka mechanism nahi hai.
+**C. Incorrect:** Inflammation of stomach mucosa concerns gastritis, not torsion of the colon.
 
-**D. Incorrect:** Lower esophageal sphincter tone kam hone se reflux ho sakta hai. Yeh colonic volvulus ka mechanism nahi hai.
+**D. Incorrect:** Reduced lower esophageal sphincter tone may lead to reflux rather than colonic volvulus.
 
-**Exam clue:** Volvulus ka meaning bowel torsion hai.
+**Exam clue:** Volvulus means twisting of the bowel.
 
 **Clinical reference:** [Relevant clinical guidance](https://doi.org/10.1097/DCR.0000000000002159)
 
@@ -135,19 +135,19 @@ Cycle 02 · 9 Easy, 9 Medium, 6 Difficult · Original practice; not authenticate
 - **C.** A mucosal pouch projects through the muscle layer
 - **D.** A scar band lies outside the bowel without telescoping
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. One bowel segment telescopes into an adjacent segment**
 
-**A. Incorrect:** Mesenteric twisting volvulus ka mechanism hai. Ismein segment ka adjacent segment ke andar telescope hona necessary nahi hai.
+**A. Incorrect:** Twisting around the mesentery describes volvulus, not a bowel segment telescoping into its neighbor.
 
-**B. Correct:** Intussusception mein ek bowel segment agle segment ke andar slide karta hai, jaise telescope ke parts ek doosre mein jaate hain. Isse passage aur blood supply affect ho sakte hain.
+**B. Correct:** Intussusception occurs when one bowel segment slides into another, like the tubes of a telescope. Passage and blood supply may be affected.
 
-**C. Incorrect:** Muscle ke through mucosal pouch diverticulum hai. Intussusception mein bowel ka ek segment andar slide karta hai.
+**C. Incorrect:** A mucosal pouch protruding through muscle is a diverticulum, not telescoping bowel.
 
-**D. Incorrect:** External scar band adhesion hai aur mechanical obstruction cause kar sakta hai. Yeh telescoping ki definition nahi hai.
+**D. Incorrect:** An external scar band is an adhesion that may cause mechanical obstruction, but does not define intussusception.
 
-**Exam clue:** Intussusception aur volvulus ke mechanisms alag hain.
+**Exam clue:** Distinguish telescoping in intussusception from twisting in volvulus.
 
 **Clinical reference:** [Relevant clinical guidance](https://www.merckmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/intestinal-obstruction)
 
@@ -166,19 +166,19 @@ Cycle 02 · 9 Easy, 9 Medium, 6 Difficult · Original practice; not authenticate
 - **C.** A gallstone lodged within the intestinal lumen
 - **D.** A stone lodged in the urinary ureter
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. A gallstone lodged within the intestinal lumen**
 
-**A. Incorrect:** Generalized motility loss functional ileus ka mechanism hai. Gallstone ileus mein physical stone passage rokta hai.
+**A. Incorrect:** Generalized loss of bowel motility describes functional ileus. In gallstone ileus a stone physically obstructs passage.
 
-**B. Incorrect:** Common bile duct blockage jaundice ya cholangitis cause kar sakti hai. Yeh apne aap intestinal lumen mein stone lodgment nahi hai.
+**B. Incorrect:** A common bile duct obstruction may cause jaundice or cholangitis, but is not itself a gallstone lodged in the intestinal lumen.
 
-**C. Correct:** Gallstone ileus mein gallstone biliary-enteric connection ke through bowel tak pahunch kar atak sakta hai. Naam ileus hai, par obstruction mechanically stone se hoti hai.
+**C. Correct:** A gallstone may enter the intestine through a biliary-enteric connection and become lodged. Despite the name ileus, the obstruction is mechanical.
 
-**D. Incorrect:** Ureteric stone urine passage block karta hai. Gallstone ileus ka blockage intestine mein hota hai.
+**D. Incorrect:** A ureteric stone obstructs urine flow rather than intestinal contents.
 
-**Exam clue:** Gallstone ileus ek mechanical obstruction hai.
+**Exam clue:** Gallstone ileus is mechanical obstruction.
 
 **Clinical reference:** [Relevant clinical guidance](https://www.merckmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/intestinal-obstruction)
 
@@ -197,19 +197,19 @@ Cycle 02 · 9 Easy, 9 Medium, 6 Difficult · Original practice; not authenticate
 - **C.** The location of the blockage in the colon only
 - **D.** Compromise of blood supply to the involved bowel
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Compromise of blood supply to the involved bowel**
 
-**A. Incorrect:** Simple mechanical obstruction mein passage ruk sakta hai bina established vascular compromise ke. Sirf blockage word se strangulation define nahi hoti.
+**A. Incorrect:** Simple mechanical obstruction can prevent passage without established blood-supply compromise. Obstruction alone does not establish strangulation.
 
-**B. Incorrect:** Vomiting ka pattern location aur severity par depend karta hai. Vomiting absent hone se blood supply safe prove nahi hoti.
+**B. Incorrect:** Vomiting varies with obstruction location and severity. Absence of vomiting does not demonstrate adequate blood supply.
 
-**C. Incorrect:** Strangulation small ya large bowel dono mein possible hai. Location alone distinction nahi banati.
+**C. Incorrect:** Strangulation may occur in the small or large bowel, so location alone does not distinguish it.
 
-**D. Correct:** Strangulation mein bowel ke passage ke saath vascular supply bhi affected hoti hai. Oxygen na milne se tissue damage aur necrosis ho sakti hai, isliye urgent surgical review zaroori hai.
+**D. Correct:** Strangulated obstruction compromises bowel blood supply in addition to obstructing passage. Lack of oxygen can result in tissue damage and necrosis, requiring urgent surgical assessment.
 
-**Exam clue:** Strangulation ka key feature compromised perfusion hai.
+**Exam clue:** The key feature of strangulation is compromised bowel perfusion.
 
 **Clinical reference:** [Relevant clinical guidance](https://www.merckmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/intestinal-obstruction)
 
@@ -228,19 +228,19 @@ Cycle 02 · 9 Easy, 9 Medium, 6 Difficult · Original practice; not authenticate
 - **C.** The entire intestine lacks contractions without a blockage
 - **D.** A colonic diverticulum contains trapped air
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. A bowel segment is blocked at two separate points**
 
-**A. Correct:** Closed loop mein ek bowel segment ke dono ends block ho jaate hain. Fluid aur gas trapped hone se pressure aur ischemia ka risk rapidly badh sakta hai.
+**A. Correct:** A closed-loop obstruction blocks both ends of one bowel segment. Trapped fluid and gas may rapidly raise pressure and ischemia risk.
 
-**B. Incorrect:** Single partial narrowing mein contents ka kuch passage possible ho sakta hai. Yeh two-point trapped segment ka definition nahi hai.
+**B. Incorrect:** A single partial narrowing may allow some contents to pass. It does not define a segment trapped at two points.
 
-**C. Incorrect:** Functional ileus mein movement impaired hoti hai bina definite mechanical blockage ke. Closed loop specific mechanical anatomy hai.
+**C. Incorrect:** Functional ileus is impaired bowel movement without a defined mechanical obstruction. Closed loop describes specific mechanical anatomy.
 
-**D. Incorrect:** Diverticulum ek pouch hai, jabki closed loop bowel segment ke two obstruction points se define hota hai.
+**D. Incorrect:** A diverticulum is a pouch, whereas a closed loop is a bowel segment obstructed at two points.
 
-**Exam clue:** Closed loop mein trapped segment ke dono ends blocked hain.
+**Exam clue:** Both ends of the trapped bowel segment are blocked in a closed loop.
 
 **Clinical reference:** [Relevant clinical guidance](https://www.merckmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/intestinal-obstruction)
 
@@ -259,19 +259,19 @@ Cycle 02 · 9 Easy, 9 Medium, 6 Difficult · Original practice; not authenticate
 - **C.** Obstructing colorectal carcinoma
 - **D.** Incarcerated inguinal hernia
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Acute colonic pseudo-obstruction (Ogilvie syndrome)**
 
-**A. Incorrect:** Sigmoid volvulus mein twist mechanical obstruction create karta hai. Ogilvie mein aisa obstructing twist absent hota hai.
+**A. Incorrect:** Sigmoid volvulus produces obstruction through twisting. That mechanical twist is absent in Ogilvie syndrome.
 
-**B. Correct:** Ogilvie syndrome mein colon dilate ho sakta hai kyunki propulsion ki regulation disturb hoti hai. Mechanical lesion exclude karna important hai aur severe dilation ko monitor karte hain.
+**B. Correct:** Ogilvie syndrome is acute colonic dilation related to disturbed regulation of propulsion. A mechanical lesion must be excluded and significant dilation monitored.
 
-**C. Incorrect:** Obstructing cancer lumen ko physically narrow ya block karta hai. Pseudo-obstruction diagnosis mein mechanical lesion exclude kiya jata hai.
+**C. Incorrect:** An obstructing cancer physically narrows or blocks the lumen. A mechanical lesion must be excluded before diagnosing pseudo-obstruction.
 
-**D. Incorrect:** Incarcerated hernia mein tissue abnormal opening mein trapped hota hai. Yeh pseudo-obstruction ka definition nahi hai.
+**D. Incorrect:** An incarcerated hernia involves tissue trapped at an abnormal opening, rather than pseudo-obstruction.
 
-**Exam clue:** Ogilvie mein colonic dilation hoti hai bina mechanical block ke.
+**Exam clue:** Ogilvie syndrome involves colonic dilation without a mechanical block.
 
 **Clinical reference:** [Relevant clinical guidance](https://doi.org/10.1097/DCR.0000000000002159)
 
@@ -290,19 +290,19 @@ Cycle 02 · 9 Easy, 9 Medium, 6 Difficult · Original practice; not authenticate
 - **C.** Some bowel contents may still pass despite partial obstruction
 - **D.** The passage confirms normal bowel perfusion
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Some bowel contents may still pass despite partial obstruction**
 
-**A. Incorrect:** Ek stool passage complete resolution prove nahi karta. Pain, distension, vomiting aur clinical plan ko saath mein review karna chahiye.
+**A. Incorrect:** Passing stool once does not establish complete resolution. Review pain, distension, vomiting and the clinical plan together.
 
-**B. Incorrect:** Infectious diarrhea differential ho sakta hai, lekin loose stool alone CT-confirmed partial obstruction ko negate nahi karta.
+**B. Incorrect:** Infectious diarrhea may be considered, but loose stool alone does not negate CT-confirmed partial obstruction.
 
-**C. Correct:** Partial blockage mein lumen completely closed nahi hota. Kuch contents pass ho sakte hain aur distal bowel mein pehle se stool bhi present ho sakta hai, isliye symptoms aur treatment response continue assess karte hain.
+**C. Correct:** A partially obstructed lumen is not fully closed. Some contents may pass, and stool might already be present distally. Continue assessing symptoms and response to treatment.
 
-**D. Incorrect:** Stool passage se vascular supply directly measure nahi hoti. Ischemia ka concern other clinical findings aur imaging se evaluate hota hai.
+**D. Incorrect:** Passing stool does not directly measure vascular supply. Other clinical findings and imaging help assess suspected ischemia.
 
-**Exam clue:** Partial obstruction mein stool pass ho sakta hai.
+**Exam clue:** Some stool can pass in partial obstruction.
 
 **Clinical reference:** [Relevant clinical guidance](https://www.merckmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/intestinal-obstruction)
 
@@ -321,19 +321,19 @@ Cycle 02 · 9 Easy, 9 Medium, 6 Difficult · Original practice; not authenticate
 - **C.** Complete cessation of gastrointestinal secretions
 - **D.** Fluid sequestration within the obstructed bowel and surrounding tissues
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Fluid sequestration within the obstructed bowel and surrounding tissues**
 
-**A. Incorrect:** Agar fluid efficiently circulation mein absorb ho raha hota toh intravascular depletion ka yeh mechanism explain nahi hota. Obstruction absorption aur fluid distribution disturb kar sakti hai.
+**A. Incorrect:** Efficient fluid absorption into the circulation would not explain this mechanism of intravascular depletion. Obstruction can disrupt absorption and fluid distribution.
 
-**B. Incorrect:** Renal conservation low circulating volume ki response ho sakti hai. Isse initial sequestration ka cause explain nahi hota.
+**B. Incorrect:** Renal conservation may respond to low circulating volume but does not explain the initial intestinal fluid sequestration.
 
-**C. Incorrect:** GI secretions completely stop nahi hoti hain. Ongoing secretions blocked lumen mein jama ho sakti hain.
+**C. Incorrect:** Gastrointestinal secretions do not stop completely and may accumulate within an obstructed lumen.
 
-**D. Correct:** Blocked bowel mein digestive secretions aur fluid collect ho sakte hain aur bowel wall edema bhi develop ho sakti hai. Yeh fluid circulation se unavailable ho jata hai, isliye visible vomiting se actual deficit underestimate ho sakta hai.
+**D. Correct:** Digestive secretions and fluid may collect within the obstructed bowel, and bowel wall edema may develop. This fluid becomes unavailable to the circulation, so visible vomiting can underestimate total fluid deficit.
 
-**Exam clue:** Visible losses se total fluid deficit underestimate ho sakta hai.
+**Exam clue:** Visible losses can underestimate the total fluid deficit.
 
 **Clinical reference:** [Relevant clinical guidance](https://www.merckmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/intestinal-obstruction)
 
@@ -352,19 +352,19 @@ Cycle 02 · 9 Easy, 9 Medium, 6 Difficult · Original practice; not authenticate
 - **C.** Continuous pain proves the obstruction is now functional
 - **D.** The pain pattern is expected and requires no reassessment
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. The new pain pattern may indicate compromised bowel viability**
 
-**A. Correct:** Colicky pain contractions ke saath waves mein aa sakta hai. Agar pain continuous aur severe ho jaye toh ischemia ya strangulation ka concern hota hai aur urgent surgical reassessment chahiye.
+**A. Correct:** Colicky pain may occur in waves with contractions. A change to persistent severe pain raises concern for ischemia or strangulation and warrants urgent surgical reassessment.
 
-**B. Incorrect:** Successful decompression usually symptoms improve karne mein help karti hai. Persistent severe pain improvement ka reliable sign nahi hai.
+**B. Incorrect:** Successful decompression generally helps relieve symptoms. Persistent severe pain is not a reliable sign of improvement.
 
-**C. Incorrect:** Pain pattern alone functional ya mechanical cause establish nahi karta. Worsening pain serious complication ka clue ho sakta hai.
+**C. Incorrect:** The pain pattern alone cannot establish a functional or mechanical cause. Worsening pain may indicate a serious complication.
 
-**D. Incorrect:** New severe pain ko routine expected finding maan kar delay karna unsafe hai. Nurse trend aur clinical status promptly communicate karti hai.
+**D. Incorrect:** It is unsafe to dismiss new severe pain as a routine finding. Communicate symptom trends and current clinical status promptly.
 
-**Exam clue:** Colicky se persistent severe pain ka change urgently report karo.
+**Exam clue:** Urgently report colicky pain that becomes persistent and severe.
 
 **Clinical reference:** [Relevant clinical guidance](https://www.merckmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/intestinal-obstruction)
 
@@ -383,19 +383,19 @@ Cycle 02 · 9 Easy, 9 Medium, 6 Difficult · Original practice; not authenticate
 - **C.** White-cell count directly measures bowel oxygen delivery
 - **D.** Ischemia is possible only when leukopenia is present
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. A normal count does not reliably exclude intestinal ischemia**
 
-**A. Incorrect:** Single normal lab se concerning symptoms ko dismiss nahi karna chahiye. Bowel ischemia time-sensitive complication hai.
+**A. Incorrect:** One normal laboratory result should not override concerning symptoms. Bowel ischemia is time-sensitive.
 
-**B. Correct:** White-cell count inflammation ka indirect marker hai aur early ischemia mein normal bhi ho sakta hai. Clinical examination, imaging aur other labs ko combine karke team decision leti hai.
+**B. Correct:** White-cell count is an indirect inflammatory marker and may remain normal in early ischemia. The team considers clinical examination, imaging and other laboratory findings together.
 
-**C. Incorrect:** White-cell count circulating immune cells ki number batata hai, local bowel perfusion directly measure nahi karta.
+**C. Incorrect:** White-cell count measures circulating immune cells rather than directly measuring bowel perfusion.
 
-**D. Incorrect:** Leukopenia ischemia ke liye required finding nahi hai. Normal ya elevated count bhi possible hai.
+**D. Incorrect:** A low white-cell count is not required for ischemia. Normal or elevated counts are also possible.
 
-**Exam clue:** Normal WBC ischemia ko reliably exclude nahi karta.
+**Exam clue:** A normal white-cell count cannot reliably exclude ischemia.
 
 **Clinical reference:** [Relevant clinical guidance](https://link.springer.com/article/10.1186/s13017-018-0185-2)
 
@@ -414,19 +414,19 @@ Cycle 02 · 9 Easy, 9 Medium, 6 Difficult · Original practice; not authenticate
 - **C.** Risk of aspiration of the contrast medium
 - **D.** The need to give contrast independently before surgical review
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Risk of aspiration of the contrast medium**
 
-**A. Incorrect:** Contrast adhesions ko physically remove karne wala treatment nahi hai. Iska use selected patients mein transit assessment aur management planning ke liye hota hai.
+**A. Incorrect:** Contrast does not physically remove adhesions. In selected patients it helps assess transit and guide management.
 
-**B. Incorrect:** Oral contrast ka movement obstruction se affect ho sakta hai. Complete absorption assume karna safe administration establish nahi karta.
+**B. Incorrect:** Obstruction can affect transit of oral contrast. Assuming complete absorption cannot establish safe administration.
 
-**C. Correct:** Active vomiting aur poor airway protection mein contrast respiratory tract mein ja sakta hai. Nurse airway risk ko team ke saath clarify karti hai aur approved administration protocol follow karti hai.
+**C. Correct:** Active vomiting and impaired airway protection increase the risk of contrast entering the respiratory tract. Clarify this aspiration risk with the team and follow the approved administration protocol.
 
-**D. Incorrect:** Contrast administration clinical order aur safety protocol ke under honi chahiye. High aspiration risk mein independent administration unsafe hai.
+**D. Incorrect:** Contrast administration requires an appropriate clinical order and safety protocol. Independent administration is unsafe with high aspiration risk.
 
-**Exam clue:** Contrast challenge se pehle airway safety verify karo.
+**Exam clue:** Verify airway safety before a contrast challenge.
 
 **Clinical reference:** [Relevant clinical guidance](https://link.springer.com/article/10.1186/s13017-018-0185-2)
 
@@ -445,19 +445,19 @@ Cycle 02 · 9 Easy, 9 Medium, 6 Difficult · Original practice; not authenticate
 - **C.** Endoscopic treatment of the upper esophagus
 - **D.** Endoscopic detorsion and decompression
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Endoscopic detorsion and decompression**
 
-**A. Incorrect:** Cathartic bowel preparation acute mechanical obstruction ka safe home treatment nahi hai. Isse distension aur complications worsen ho sakte hain.
+**A. Incorrect:** Cathartic preparation is not safe home treatment for acute mechanical obstruction and may worsen distension or complications.
 
-**B. Incorrect:** Appendectomy appendix ko remove karti hai. Sigmoid torsion ka treatment different segment ko target karta hai.
+**B. Incorrect:** Appendectomy removes the appendix rather than treating twisting of the sigmoid colon.
 
-**C. Incorrect:** Upper esophageal endoscopy sigmoid colon tak nahi pahunchti. Yahan lower bowel procedure relevant hai.
+**C. Incorrect:** Upper esophageal endoscopy does not reach the sigmoid colon; a lower bowel procedure is relevant here.
 
-**D. Correct:** Selected stable sigmoid volvulus mein lower endoscopy twisted segment ko open aur decompress karne mein help kar sakti hai. Specialist mucosal viability bhi assess karta hai aur deterioration par management change hota hai.
+**D. Correct:** In selected uncomplicated sigmoid volvulus, lower endoscopy can untwist and decompress the affected segment. The specialist assesses mucosal viability, and management changes if deterioration occurs.
 
-**Exam clue:** Stable uncomplicated sigmoid volvulus mein endoscopic detorsion consider hoti hai.
+**Exam clue:** Endoscopic detorsion may be appropriate in stable uncomplicated sigmoid volvulus.
 
 **Clinical reference:** [Relevant clinical guidance](https://doi.org/10.1097/DCR.0000000000002159)
 
@@ -476,19 +476,19 @@ Cycle 02 · 9 Easy, 9 Medium, 6 Difficult · Original practice; not authenticate
 - **C.** Deliver gastric feeding directly to the stomach
 - **D.** Measure the pressure inside the urinary bladder
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Maintain colonic decompression during subsequent management**
 
-**A. Correct:** Tube se trapped gas aur fluid ka drainage continue ho sakta hai. Yeh temporary management aur later treatment planning mein help karti hai, lekin displacement ya deterioration report karni hoti hai.
+**A. Correct:** The tube can allow continued drainage of trapped gas and fluid. It supports temporary management and subsequent treatment planning. Report displacement or clinical deterioration.
 
-**B. Incorrect:** Tube permanent recurrence prevention guarantee nahi karti. Redundant colon ka structural tendency persist kar sakta hai.
+**B. Incorrect:** A tube does not guarantee permanent prevention of recurrence. A structural tendency from redundant colon may persist.
 
-**C. Incorrect:** Gastric feeding tube stomach mein nutrition deliver karti hai. Colonic decompression tube ka purpose gas aur contents drain karna hai.
+**C. Incorrect:** A gastric feeding tube delivers nutrition to the stomach. A colonic decompression tube drains gas and bowel contents.
 
-**D. Incorrect:** Bladder pressure urinary catheter based methods se assess hota hai. Colonic tube uske liye designed nahi hai.
+**D. Incorrect:** Bladder pressure is assessed through urinary methods rather than a colonic tube.
 
-**Exam clue:** Detorsion ke baad tube temporary decompression maintain kar sakti hai.
+**Exam clue:** A tube may maintain temporary decompression after detorsion.
 
 **Clinical reference:** [Relevant clinical guidance](https://doi.org/10.1097/DCR.0000000000002159)
 
@@ -507,19 +507,19 @@ Cycle 02 · 9 Easy, 9 Medium, 6 Difficult · Original practice; not authenticate
 - **C.** Increase opioid dosing solely to improve bowel propulsion
 - **D.** Assume medications cannot influence colonic dilation
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Request a medication review of potentially contributing agents**
 
-**A. Incorrect:** Anticholinergic drug motility aur reduce kar sakti hai. Bina prescription naya agent add karna suitable conservative management nahi hai.
+**A. Incorrect:** Anticholinergic drugs may further reduce bowel motility. Adding an agent without a prescription is not appropriate conservative care.
 
-**B. Correct:** Kuch opioids aur anticholinergic medicines bowel movement ko slow kar sakti hain. Nurse current indications aur symptom trend team ko batati hai taaki contributing medicine safely adjust ki ja sake.
+**B. Correct:** Some opioids and anticholinergics may slow bowel movement. Report current medication indications and symptom trends to the team so contributing medicines can be safely reviewed and adjusted.
 
-**C. Incorrect:** Opioids pain relief ke liye use hote hain lekin bowel movement slow kar sakte hain. Motility improve karne ke liye dose badhana correct rationale nahi hai.
+**C. Incorrect:** Opioids can relieve pain but slow bowel movement. Increasing their dose to improve motility is not an appropriate rationale.
 
-**D. Incorrect:** Medicines autonomic aur smooth-muscle function affect karti hain. Isliye review conservative management ka useful part ho sakta hai.
+**D. Incorrect:** Medicines can affect autonomic and smooth-muscle function, making medication review useful during conservative treatment.
 
-**Exam clue:** Ogilvie syndrome mein contributing medicines review karo.
+**Exam clue:** Review medicines that may contribute to Ogilvie syndrome.
 
 **Clinical reference:** [Relevant clinical guidance](https://doi.org/10.1097/DCR.0000000000002159)
 
@@ -538,19 +538,19 @@ Cycle 02 · 9 Easy, 9 Medium, 6 Difficult · Original practice; not authenticate
 - **C.** Nonoperative treatment requires reassessment for failure or newly developing complications
 - **D.** Conservative treatment cannot improve any mechanical obstruction
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Nonoperative treatment requires reassessment for failure or newly developing complications**
 
-**A. Incorrect:** Review ka purpose patient ki condition ke hisaab se decision lena hai. Har reviewed patient ko operation nahi karte.
+**A. Incorrect:** Surgical review supports decisions based on the individual condition; not every reviewed patient needs an operation.
 
-**B. Incorrect:** Adhesions present hone par bhi obstruction settle ho sakti hai. Sab adhesions remove karna routine requirement nahi hai.
+**B. Incorrect:** Obstruction may resolve despite adhesions. Routine removal of all adhesions is not required.
 
-**C. Correct:** Selected adhesive obstruction bina surgery resolve ho sakti hai, lekin ischemia, deterioration ya failure par plan change karna pad sakta hai. Surgical review safe observation ka part hai.
+**C. Correct:** Selected adhesive obstruction may resolve without surgery. Ischemia, deterioration or failure of treatment may require changing the plan. Surgical follow-up supports safe observation.
 
-**D. Incorrect:** Selected cases mein conservative management effective ho sakti hai. Lekin eligibility aur monitoring important hain.
+**D. Incorrect:** Conservative management can be effective in selected cases, but eligibility and monitoring remain essential.
 
-**Exam clue:** Nonoperative treatment ka matlab surgical follow-up band nahi hota.
+**Exam clue:** Nonoperative treatment does not end surgical follow-up.
 
 **Clinical reference:** [Relevant clinical guidance](https://link.springer.com/article/10.1186/s13017-018-0185-2)
 
@@ -569,19 +569,19 @@ Cycle 02 · 9 Easy, 9 Medium, 6 Difficult · Original practice; not authenticate
 - **C.** Plan elective review after oral intake resumes
 - **D.** Urgent surgical review without waiting for the observation period to finish
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Urgent surgical review without waiting for the observation period to finish**
 
-**A. Incorrect:** Observation duration uncomplicated selected cases ke liye useful ho sakti hai. Ischemia suspicion ho toh fixed time ka wait unsafe hai.
+**A. Incorrect:** An observation period may be useful for selected uncomplicated cases. Waiting a fixed time is unsafe when ischemia is suspected.
 
-**B. Incorrect:** Stimulant laxative mechanical obstruction mein unsafe ho sakta hai aur tissue viability test nahi karta.
+**B. Incorrect:** Stimulant laxatives can be unsafe in mechanical obstruction and do not test tissue viability.
 
-**C. Incorrect:** Elective review se time-sensitive ischemia delay hogi. Patient ko acute assessment aur appropriate resuscitation chahiye.
+**C. Incorrect:** Elective review would delay assessment of time-sensitive ischemia. Acute assessment and appropriate resuscitation are needed.
 
-**D. Correct:** Closed loop aur ischemia findings bowel viability ke concern ko raise karti hain. Aise red flags par planned conservative duration complete karna zaroori nahi hai, urgent surgical management assess hoti hai.
+**D. Correct:** A closed loop with ischemic findings raises concern for bowel viability. These red flags warrant urgent surgical management assessment without waiting for the planned conservative period to end.
 
-**Exam clue:** Ischemia ka concern conservative time limit se zyada important hai.
+**Exam clue:** Suspected ischemia takes priority over completion of a conservative time period.
 
 **Clinical reference:** [Relevant clinical guidance](https://link.springer.com/article/10.1186/s13017-018-0185-2)
 
@@ -600,19 +600,19 @@ Cycle 02 · 9 Easy, 9 Medium, 6 Difficult · Original practice; not authenticate
 - **C.** It establishes that the contrast has cured the obstruction
 - **D.** It guarantees bowel necrosis without further assessment
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. The finding suggests a higher likelihood of failure of nonoperative management**
 
-**A. Correct:** WSES guidance mein colon tak contrast na pahunchna 24 hours par conservative failure ka strong predictor hai. Nurse result report karti hai aur clinical findings ke saath surgical decision reassess hota hai.
+**A. Correct:** Under WSES guidance, failure of contrast to reach the colon at 24 hours strongly predicts failure of nonoperative management. Report the result so the surgical team can reassess it alongside clinical findings.
 
-**B. Incorrect:** Normal passage ke liye contrast ka downstream colon tak pahunchna expected clue hota hai. Absent progression delayed transit suggest karti hai.
+**B. Incorrect:** Successful downstream transit would be suggested by contrast reaching the colon. Failure to progress suggests delayed transit.
 
-**C. Incorrect:** Contrast ka administration obstruction cure guarantee nahi karta. Is test ka purpose transit aur management likelihood assess karna hai.
+**C. Incorrect:** Giving contrast does not guarantee resolution of obstruction. The test assesses transit and helps estimate likely management outcomes.
 
-**D. Incorrect:** Absent contrast progression necrosis ko independently prove nahi karti. Ischemia ke liye clinical examination aur imaging findings bhi matter karti hain.
+**D. Incorrect:** Failure of contrast progression alone does not prove necrosis. Clinical examination and imaging also matter when evaluating ischemia.
 
-**Exam clue:** 24-hour contrast progression conservative success estimate karne mein useful hai.
+**Exam clue:** Contrast progression at 24 hours can help estimate nonoperative success.
 
 **Clinical reference:** [Relevant clinical guidance](https://link.springer.com/article/10.1186/s13017-018-0185-2)
 
@@ -631,19 +631,19 @@ Cycle 02 · 9 Easy, 9 Medium, 6 Difficult · Original practice; not authenticate
 - **C.** Resection is necessary to diagnose every episode of volvulus
 - **D.** Endoscopic detorsion always creates a perforation
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. The anatomical predisposition remains and recurrence risk is substantial**
 
-**A. Incorrect:** Successful detorsion ke baad blood supply assess ki jaati hai. Permanent loss of perfusion detorsion ka expected result nahi hai.
+**A. Incorrect:** Blood supply must be assessed after successful detorsion; permanent loss of perfusion is not the expected outcome.
 
-**B. Correct:** Detorsion current twist ko relieve kar sakti hai, lekin redundant sigmoid anatomy remain kar sakti hai. Recurrence risk ki wajah se same-admission surgery suitable patients mein discuss hoti hai.
+**B. Correct:** Detorsion relieves the current twist, but redundant sigmoid anatomy may remain. Because recurrence is common, same-admission surgery may be discussed for suitable patients.
 
-**C. Incorrect:** Imaging aur endoscopy diagnosis establish karne mein help karti hain. Resection ka recurrence reduction purpose diagnosis alone se alag hai.
+**C. Incorrect:** Imaging and endoscopy can help establish diagnosis. Resection's recurrence-reduction purpose is separate from diagnosis.
 
-**D. Incorrect:** Perforation possible complication hai, lekin every detorsion mein nahi hoti. Elective resection ka rationale recurrence risk hai.
+**D. Incorrect:** Perforation can occur but does not follow every detorsion. The reason for considering planned resection is recurrence risk.
 
-**Exam clue:** Detorsion current episode treat karti hai, recurrence prevention alag decision hai.
+**Exam clue:** Detorsion treats the current episode; recurrence prevention is a separate decision.
 
 **Clinical reference:** [Relevant clinical guidance](https://doi.org/10.1097/DCR.0000000000002159)
 
@@ -662,19 +662,19 @@ Cycle 02 · 9 Easy, 9 Medium, 6 Difficult · Original practice; not authenticate
 - **C.** Cecal volvulus generally requires surgical management rather than routine endoscopic reduction
 - **D.** Cecal volvulus cannot compromise bowel perfusion
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Cecal volvulus generally requires surgical management rather than routine endoscopic reduction**
 
-**A. Incorrect:** Sigmoid aur cecal volvulus alag anatomical conditions hain. Dono ke endoscopic outcomes identical assume nahi karte.
+**A. Incorrect:** Sigmoid and cecal volvulus involve different anatomy. Endoscopic outcomes cannot be assumed identical.
 
-**B. Incorrect:** Laxatives twist ko reliably correct nahi karte. Mechanical obstruction mein unprescribed laxative unsafe ho sakti hai.
+**B. Incorrect:** Laxatives do not reliably correct bowel twisting and unprescribed laxatives may be unsafe in mechanical obstruction.
 
-**C. Correct:** Cecal volvulus mein endoscopic reduction success relatively low hoti hai aur delay ka risk hota hai. Isliye specialist generally surgery consider karta hai, patient ki viability aur condition ke hisaab se.
+**C. Correct:** Endoscopic reduction is relatively unsuccessful for cecal volvulus and may delay necessary care. Specialists generally consider surgery according to the patient's condition and bowel viability.
 
-**D. Incorrect:** Cecal twisting mesenteric vessels ko compromise kar sakti hai. Ischemia ka risk clinical evaluation maangta hai.
+**D. Incorrect:** Cecal twisting can compromise mesenteric vessels. Assess ischemia risk clinically.
 
-**Exam clue:** Volvulus ka location treatment choice ko change karta hai.
+**Exam clue:** The location of a volvulus affects treatment choice.
 
 **Clinical reference:** [Relevant clinical guidance](https://doi.org/10.1097/DCR.0000000000002159)
 
@@ -693,19 +693,19 @@ Cycle 02 · 9 Easy, 9 Medium, 6 Difficult · Original practice; not authenticate
 - **C.** Giving another anticholinergic independently before treatment
 - **D.** Continuous cardiac monitoring with immediate access to atropine and resuscitation support
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Continuous cardiac monitoring with immediate access to atropine and resuscitation support**
 
-**A. Incorrect:** Monitoring remove karne se bradycardia ya rhythm changes miss ho sakte hain. Patient ki anxiety ko safe explanation se address karte hain.
+**A. Incorrect:** Removing monitoring may miss bradycardia or rhythm changes. Address anxiety with safe explanations.
 
-**B. Incorrect:** Emergency support ke bina administration unsafe ho sakti hai. Clinical protocol cardiac monitoring aur readiness require karta hai.
+**B. Incorrect:** Administration without emergency support may be unsafe. Follow the protocol for cardiac monitoring and emergency readiness.
 
-**C. Incorrect:** Anticholinergic independently dena neostigmine ke desired effect ko oppose kar sakta hai. Atropine emergency readiness ke liye protocol ke mutabik available hoti hai.
+**C. Incorrect:** An independently administered anticholinergic may oppose the desired neostigmine effect. Atropine should be available for emergency readiness according to the protocol.
 
-**D. Correct:** Neostigmine acetylcholine effect badhakar bowel movement stimulate kar sakti hai, lekin heart rate slow bhi kar sakti hai. Monitored setting aur atropine availability symptomatic bradycardia manage karne mein important hain.
+**D. Correct:** Neostigmine increases acetylcholine effects and may stimulate bowel movement, but can slow the heart rate. A monitored setting and atropine availability are important for managing symptomatic bradycardia.
 
-**Exam clue:** Neostigmine ke saath bradycardia monitoring essential hai.
+**Exam clue:** Monitor for bradycardia during neostigmine administration.
 
 **Clinical reference:** [Relevant clinical guidance](https://doi.org/10.1097/DCR.0000000000002159)
 
@@ -724,19 +724,19 @@ Cycle 02 · 9 Easy, 9 Medium, 6 Difficult · Original practice; not authenticate
 - **C.** Progressive dilation confirms that conservative treatment is succeeding
 - **D.** The diameter is relevant only after stool passage stops completely
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Increasing diameter and prolonged dilation raise the risk of ischemia and perforation**
 
-**A. Correct:** Cecum stretch hone par wall tension aur perfusion affect ho sakti hain. Dilation ka size aur duration dono complication risk badhate hain, isliye pain severe hone ka wait nahi karna chahiye.
+**A. Correct:** Cecal stretching can increase wall tension and affect perfusion. Both the degree and duration of dilation increase complication risk. Do not wait for marked pain before escalating the trend.
 
-**B. Incorrect:** Pain intensity alone bowel viability guarantee nahi karti. Frail patient mein symptoms subtle ho sakte hain.
+**B. Incorrect:** Pain intensity alone does not guarantee bowel viability, especially in frail patients with subtle symptoms.
 
-**C. Incorrect:** Progressive dilation improvement nahi dikhati. Team ko conservative plan aur decompression ki need reassess karni chahiye.
+**C. Incorrect:** Progressive dilation does not indicate improvement. The team should reassess the conservative plan and need for decompression.
 
-**D. Incorrect:** Diameter ka clinical significance stool passage se independently evaluate hota hai. Pseudo-obstruction mein kuch contents pass bhi ho sakte hain.
+**D. Incorrect:** Cecal diameter must be evaluated independently of stool passage. Some contents may pass even in pseudo-obstruction.
 
-**Exam clue:** Cecal diameter ka trend aur duration monitor karo.
+**Exam clue:** Monitor trends in cecal diameter and the duration of dilation.
 
 **Clinical reference:** [Relevant clinical guidance](https://doi.org/10.1097/DCR.0000000000002159)
 

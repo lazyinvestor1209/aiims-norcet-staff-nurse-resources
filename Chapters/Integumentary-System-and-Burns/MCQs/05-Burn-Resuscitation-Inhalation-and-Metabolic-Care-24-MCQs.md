@@ -26,19 +26,19 @@ Exact examination and video question mapping pending. Related chapter-level prac
 - **C.** Concentrated glucose alone
 - **D.** Undiluted potassium chloride
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Lactated Ringer's solution**
 
-**A. Correct:** Lactated Ringer's balanced crystalloid hai. Major burn mein circulation se fluid bahar shift hota hai aur prescribed balanced fluid se volume support milta hai.
+**A. Correct:** Lactated Ringer's is a balanced crystalloid. Major burns cause fluid to shift away from the circulation, so prescribed balanced fluid supports circulating volume.
 
-**B. Incorrect:** Sterile water alone IV dena dangerous ho sakta hai, kyunki yeh extremely hypotonic hai aur red cells damage kar sakta hai.
+**B. Incorrect:** Intravenous sterile water alone is dangerously hypotonic and can damage red blood cells.
 
-**C. Incorrect:** Concentrated glucose energy source ho sakta hai, lekin burn shock mein balanced intravascular fluid replacement ka substitute nahi hai.
+**C. Incorrect:** Concentrated glucose can supply energy but does not replace balanced intravascular volume replacement for burn shock.
 
-**D. Incorrect:** Undiluted potassium chloride IV dena life-threatening hai. Potassium replacement ka alag controlled prescription aur monitoring chahiye.
+**D. Incorrect:** Undiluted intravenous potassium chloride can be life-threatening. Potassium replacement requires a separate controlled prescription and monitoring.
 
-**Exam clue:** Burn shock mein prescribed balanced crystalloid.
+**Exam clue:** Use the prescribed balanced crystalloid for burn shock.
 
 **Clinical reference:** [ut](https://med.uth.edu/surgery/burn-resuscitation-protocol/).
 
@@ -55,19 +55,19 @@ Exact examination and video question mapping pending. Related chapter-level prac
 - **C.** Immediate increase in circulating red cell production
 - **D.** Permanent closure of all lymphatic vessels
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Increased capillary permeability**
 
-**A. Incorrect:** Major burn ke inflammatory response mein plasma leak ho sakta hai, isliye leakage completely prevent nahi hoti.
+**A. Incorrect:** The inflammatory response to major burns can cause plasma leakage rather than prevent it completely.
 
-**B. Correct:** Capillary wall ki permeability badhne se fluid aur proteins tissues mein move karte hain. Edema ke saath effective circulating volume kam ho sakta hai.
+**B. Correct:** Capillary permeability increases, allowing fluid and proteins to enter tissues. Edema and reduced effective circulating volume may occur together.
 
-**C. Incorrect:** Red cell production bone marrow process hai aur immediately nahi badhti. Early fluid shifts ka primary explanation yeh nahi hai.
+**C. Incorrect:** Red-cell production in the bone marrow does not increase immediately and is not the main explanation for early fluid shifts.
 
-**D. Incorrect:** Lymphatic drainage alter ho sakti hai lekin sab vessels permanent close nahi hoti. Primary early mechanism capillary leak hai.
+**D. Incorrect:** Lymphatic drainage can change, but all lymphatic vessels do not permanently close. Capillary leakage is a primary early mechanism.
 
-**Exam clue:** Leakage se edema aur intravascular depletion saath ho sakte hain.
+**Exam clue:** Capillary leakage can cause both edema and intravascular volume depletion.
 
 **Clinical reference:** [merck](https://www.merckmanuals.com/professional/injuries-poisoning/burns/burns).
 
@@ -84,19 +84,19 @@ Exact examination and video question mapping pending. Related chapter-level prac
 - **C.** Body weight in kilograms
 - **D.** Shoe size
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Body weight in kilograms**
 
-**A. Incorrect:** Height body proportions estimate mein help kar sakti hai, lekin specified weight-based formula mein weight chahiye.
+**A. Incorrect:** Height can help estimate body proportions, but the stated weight-based formula requires body weight.
 
-**B. Incorrect:** Age pediatric care mein relevant hai, par weight-based formula mein age ko kg ki jagah use nahi kar sakte.
+**B. Incorrect:** Age is relevant to pediatric care, but cannot replace kilograms in a weight-based formula.
 
-**C. Correct:** Kilograms mein body weight ko TBSA percentage aur protocol coefficient ke saath multiply kiya jaata hai. Team correct weight aur formula verify karti hai.
+**C. Correct:** Body weight in kilograms is multiplied by the burn TBSA percentage and the protocol coefficient. The care team verifies the weight and formula.
 
-**D. Incorrect:** Shoe size fluid requirement ka reliable clinical input nahi hai.
+**D. Incorrect:** Shoe size is not a reliable input to calculate fluid requirements.
 
-**Exam clue:** Formula mein weight kg mein verify karo.
+**Exam clue:** Verify body weight in kilograms before applying the formula.
 
 **Clinical reference:** [aba](https://academic.oup.com/jbcr/article/45/3/565/7458089).
 
@@ -113,19 +113,19 @@ Exact examination and video question mapping pending. Related chapter-level prac
 - **C.** The next calendar midnight
 - **D.** The time of burn injury
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. The time of burn injury**
 
-**A. Incorrect:** Meal ka time burn injury se fluid shifts ke duration ko represent nahi karta.
+**A. Incorrect:** Time of the last meal does not indicate the duration of burn-related fluid shifts.
 
-**B. Incorrect:** Dressing completion injury ke kaafi baad ho sakti hai. Isse resuscitation clock reset nahi hoti.
+**B. Incorrect:** Dressings may be completed long after injury, without restarting the resuscitation clock.
 
-**C. Incorrect:** Calendar midnight arbitrary hai; injury kisi bhi time ho sakti hai.
+**C. Incorrect:** Calendar midnight is arbitrary because injury can occur at any time.
 
-**D. Correct:** Burn ke time se initial resuscitation interval count hota hai. Transfer delay aur pehle diya fluid note karna safe planning mein important hai.
+**D. Correct:** Count initial resuscitation intervals from the time of injury. Document transfer delays and fluid already administered to support safe planning.
 
-**Exam clue:** Injury time se clock start hoti hai.
+**Exam clue:** Start the resuscitation clock at the time of injury.
 
 **Clinical reference:** [jsbi](https://onlinelibrary.wiley.com/doi/10.1002/ams2.739).
 
@@ -142,19 +142,19 @@ Exact examination and video question mapping pending. Related chapter-level prac
 - **C.** Cystoscopy
 - **D.** Otoscopy
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Bronchoscopy**
 
-**A. Correct:** Bronchoscopy mein airway ke andar camera se mucosa, soot aur secretions evaluate kiye ja sakte hain. Specialist suspected inhalation injury assess karta hai.
+**A. Correct:** Bronchoscopy uses a camera to assess airway mucosa, soot and secretions. A specialist evaluates the suspected inhalation injury.
 
-**B. Incorrect:** Colonoscopy large intestine ko inspect karti hai. Lung airways ka examination nahi hai.
+**B. Incorrect:** Colonoscopy examines the large intestine, not the airways.
 
-**C. Incorrect:** Cystoscopy urinary bladder ko inspect karti hai. Smoke-related airway damage ke liye relevant nahi hai.
+**C. Incorrect:** Cystoscopy examines the urinary bladder rather than smoke-related airway damage.
 
-**D. Incorrect:** Otoscopy ear canal aur tympanic membrane dekhti hai, lower respiratory tract nahi.
+**D. Incorrect:** Otoscopy examines the ear canal and tympanic membrane, not the lower respiratory tract.
 
-**Exam clue:** Bronchoscopy se airway directly visualize hoti hai.
+**Exam clue:** Bronchoscopy directly visualizes the airways.
 
 **Clinical reference:** [inh](https://www.ncbi.nlm.nih.gov/sites/books/NBK513261/).
 
@@ -171,19 +171,19 @@ Exact examination and video question mapping pending. Related chapter-level prac
 - **C.** An external skin graft
 - **D.** A normal pleural membrane
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. A molded collection of obstructing material within an airway**
 
-**A. Incorrect:** Orthopedic plaster bones immobilize karta hai. Airway cast bronchial lumen ke andar hota hai.
+**A. Incorrect:** An orthopedic plaster cast immobilizes bones. An airway cast is inside the bronchial lumen.
 
-**B. Correct:** Mucus, fibrin aur shed tissue airway ki shape mein collect ho sakte hain. Yeh airflow ko block kar sakta hai aur specialist airway clearance ki zaroorat pad sakti hai.
+**B. Correct:** Mucus, fibrin and shed tissue may accumulate in the shape of the airway, obstruct airflow and require specialist-directed airway clearance.
 
-**C. Incorrect:** Skin graft wound surface cover karta hai. Airway lumen mein obstructing cast skin graft nahi hai.
+**C. Incorrect:** A skin graft covers a wound surface rather than forming an obstructing cast within the airway.
 
-**D. Incorrect:** Pleural membrane lungs ke bahar hoti hai. Airway cast bronchial lumen mein abnormal material hai.
+**D. Incorrect:** The pleural membrane is outside the lungs. An airway cast is abnormal material inside the bronchial lumen.
 
-**Exam clue:** Cast airway lumen obstruct kar sakta hai.
+**Exam clue:** A cast can obstruct the airway lumen.
 
 **Clinical reference:** [inh](https://www.ncbi.nlm.nih.gov/sites/books/NBK513261/).
 
@@ -200,17 +200,17 @@ Exact examination and video question mapping pending. Related chapter-level prac
 - **C.** Early in the acute care phase, when clinically feasible
 - **D.** Only when every serum protein value is normal
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Early in the acute care phase, when clinically feasible**
 
-**A. Incorrect:** Graft healing mein several days ya weeks lag sakte hain. Nutrition ko itna delay karna acute catabolic needs miss kar sakta hai.
+**A. Incorrect:** Graft healing can take days or weeks. Delaying nutrition that long may neglect acute catabolic needs.
 
-**B. Incorrect:** Discharge ka wait major burn ke early nutritional requirements address nahi karta. Inpatient team feeding safety assess karti hai.
+**B. Incorrect:** Waiting until discharge does not address early nutritional needs. The inpatient team assesses feeding safety.
 
-**C. Correct:** Burn guidelines early enteral feeding favor karti hain jab clinical condition permit kare. Hemodynamic stability, gut function aur aspiration risk review karke treating team timing decide karti hai. Early nutrition recovery support karti hai.
+**C. Correct:** Burn guidelines support early enteral feeding when clinically feasible. The treatment team considers hemodynamic stability, gut function and aspiration risk before deciding the timing. Nutrition supports recovery.
 
-**D. Incorrect:** Serum protein values inflammation aur fluid shifts se influence hoti hain. Har value normalize hone tak nutrition delay karna necessary nahi.
+**D. Incorrect:** Inflammation and fluid shifts affect serum protein values. Nutrition need not be delayed until every value normalizes.
 
 **Exam clue:** Early enteral feeding when clinically feasible, not a fixed order for unstable patients.
 
@@ -229,19 +229,19 @@ Exact examination and video question mapping pending. Related chapter-level prac
 - **C.** Hypothermia
 - **D.** Hypermetabolism
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Hypermetabolism**
 
-**A. Incorrect:** Hypoventilation inadequate ventilation hai, energy expenditure ka term nahi.
+**A. Incorrect:** Hypoventilation means inadequate ventilation rather than an increase in energy expenditure.
 
-**B. Incorrect:** Bradykinesia movement slow hona hai. Burn metabolic response ko describe nahi karta.
+**B. Incorrect:** Bradykinesia means slowed movement and does not describe the burn-related metabolic response.
 
-**C. Incorrect:** Hypothermia low core temperature hai. Hypermetabolism se alag clinical condition hai.
+**C. Incorrect:** Hypothermia means low core temperature and differs from hypermetabolism.
 
-**D. Correct:** Hypermetabolism mein body ki energy needs badh jaati hain. Major burns stress response ke through calorie aur protein requirements increase kar sakte hain.
+**D. Correct:** Hypermetabolism means increased energy requirements. A major burn can increase calorie and protein needs through the stress response.
 
-**Exam clue:** Major burn hypermetabolic response cause kar sakta hai.
+**Exam clue:** Major burns may cause a hypermetabolic response.
 
 **Clinical reference:** [merck](https://www.merckmanuals.com/professional/injuries-poisoning/burns/burns).
 
@@ -258,19 +258,19 @@ Exact examination and video question mapping pending. Related chapter-level prac
 - **C.** The number of visitors
 - **D.** Only the name of the ward
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Cumulative IV fluid volume and administration times**
 
-**A. Correct:** Pehle diya total volume aur timing pata hone se receiving team ongoing fluid plan ko accurately review kar sakti hai. Isse repeat bolus ya missed resuscitation ka risk kam hota hai.
+**A. Correct:** Knowing the volume and timing of previous infusions helps the receiving team accurately review the remaining fluid plan and avoid duplicated or missed treatment.
 
-**B. Incorrect:** TV preference comfort care mein help kar sakti hai, lekin resuscitation calculation ka input nahi hai.
+**B. Incorrect:** Television preferences may inform comfort care but are not inputs for fluid resuscitation calculations.
 
-**C. Incorrect:** Visitors count se administered fluid volume establish nahi hota.
+**C. Incorrect:** Visitor counts do not establish the fluid volume administered.
 
-**D. Incorrect:** Ward name location batata hai, treatment dose aur time nahi. Actual infusion record chahiye.
+**D. Incorrect:** A ward name identifies a location, not the dose or time of treatment. Actual infusion records are needed.
 
-**Exam clue:** Transfer par previous fluid volume aur time hand over karo.
+**Exam clue:** Hand over previous fluid volumes and their administration times when transferring care.
 
 **Clinical reference:** [ut](https://med.uth.edu/surgery/burn-resuscitation-protocol/).
 
@@ -287,19 +287,19 @@ Exact examination and video question mapping pending. Related chapter-level prac
 - **C.** 10 mL/kg/%TBSA as a fixed target
 - **D.** 1 mL per adult irrespective of weight
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. 2 mL/kg/%TBSA as a starting estimate**
 
-**A. Incorrect:** Classic Parkland formula mein 4 mL coefficient use hota hai, lekin specified 2024 ABA adult guideline lower initial estimate recommend karti hai. Actual response ke according titration hoti hai.
+**A. Incorrect:** The historical Parkland formula uses a coefficient of 4 mL, while the specified 2024 ABA adult guideline recommends a lower starting estimate. Titrate to clinical response.
 
-**B. Correct:** ABA guideline 2 mL/kg/%TBSA se start karne ko recommend karti hai, taaki unnecessary large volumes aur edema-related risk reduce ho sake. Yeh starting estimate hai, fixed prescription nahi.
+**B. Correct:** The ABA guideline recommends starting with 2 mL/kg/%TBSA to reduce excessive fluid volumes and edema-related risk. This is an initial estimate, not a fixed prescription.
 
-**C. Incorrect:** Ten mL coefficient specified guideline se match nahi karta aur excessive fluid ka risk ho sakta hai.
+**C. Incorrect:** A coefficient of 10 mL does not match the specified guideline and can risk excessive fluid administration.
 
-**D. Incorrect:** One mL per adult weight aur extent ko ignore karta hai. Isse required volume ka estimate nahi milta.
+**D. Incorrect:** One milliliter per adult ignores weight and extent of the burn, so does not provide the specified estimate.
 
-**Exam clue:** Historical Parkland aur updated ABA guidance ko interchange mat karo.
+**Exam clue:** Do not interchange the historical Parkland formula with the updated ABA recommendation.
 
 **Clinical reference:** [aba](https://academic.oup.com/jbcr/article/45/3/565/7458089).
 
@@ -316,19 +316,19 @@ Exact examination and video question mapping pending. Related chapter-level prac
 - **C.** Albumin may be considered as an adjunct to limit crystalloid requirements
 - **D.** Albumin should replace every fluid in all patients
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Albumin may be considered as an adjunct to limit crystalloid requirements**
 
-**A. Incorrect:** Albumin infusion ke bawajood circulation, fluid balance aur clinical response monitor karna hota hai.
+**A. Incorrect:** Monitor circulation, fluid balance and clinical response even when albumin is used.
 
-**B. Incorrect:** Minor burn ke liye routine albumin indication nahi hai. Guideline large adult burns ke resuscitation context mein hai.
+**B. Incorrect:** Routine albumin is not indicated for every minor burn; the specified guidance concerns resuscitation for major adult burns.
 
-**C. Correct:** Selected larger burns mein albumin consider ki ja sakti hai, jisse crystalloid volume reduce karne mein help mil sakti hai. Timing aur suitability treating specialist decide karta hai.
+**C. Correct:** Albumin may be considered in selected larger burns and may help reduce crystalloid requirements. A treating specialist determines timing and suitability.
 
-**D. Incorrect:** Albumin har case mein all crystalloids replace nahi karti. Fluid plan patient condition aur response par depend karta hai.
+**D. Incorrect:** Albumin does not replace all crystalloid in every patient. The plan depends on individual circumstances and response.
 
-**Exam clue:** Albumin selected large burns mein adjunct ho sakti hai.
+**Exam clue:** Albumin may be an adjunct in selected larger burns.
 
 **Clinical reference:** [aba](https://academic.oup.com/jbcr/article/45/3/565/7458089).
 
@@ -345,17 +345,17 @@ Exact examination and video question mapping pending. Related chapter-level prac
 - **C.** Re-epithelialization
 - **D.** Fluid creep
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Fluid creep**
 
-**A. Incorrect:** Scar maturation wound closure ke baad remodeling phase hai. Excessive early fluid administration ka term nahi hai.
+**A. Incorrect:** Scar maturation is a remodeling phase after wound closure rather than a term for excessive fluid resuscitation.
 
-**B. Incorrect:** Autograft patient ki own skin hoti hai. Increasing fluid volume ko graft rejection nahi kehte.
+**B. Incorrect:** An autograft is the patient's own skin. Excessive infusion is not called graft rejection.
 
-**C. Incorrect:** Re-epithelialization skin surface cover hone ka process hai, excessive infusion nahi.
+**C. Incorrect:** Re-epithelialization is formation of a new surface covering, not excessive fluid infusion.
 
-**D. Correct:** Fluid creep resuscitation ke dauran unnecessarily high fluid volumes ke liye use hota hai. Edema aur compartment-related complications ka risk badh sakta hai; nurse actual volume aur response team ko report karti hai.
+**D. Correct:** Fluid creep refers to unnecessarily high volumes during resuscitation. It can increase edema and compartment-related complications. Report actual administered volume and patient response to the team.
 
 **Exam clue:** Fluid creep = excessive resuscitation volume.
 
@@ -374,17 +374,17 @@ Exact examination and video question mapping pending. Related chapter-level prac
 - **C.** 152 mL/hour
 - **D.** 380 mL/hour
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. 38 mL/hour**
 
-**A. Correct:** 76 ko 0.5 se multiply karne par 38 mL/hour aata hai. Yeh specified protocol ka teaching target hai, actual resuscitation decision clinical perfusion aur serial assessment se hota hai.
+**A. Correct:** 76 × 0.5 = 38 mL/hour. This is the specified teaching target; actual resuscitation decisions depend on serial assessment and clinical perfusion.
 
-**B. Incorrect:** 76 mL/hour tab milega jab 1 mL/kg/hour coefficient use karein, jo question mein stated nahi hai.
+**B. Incorrect:** 76 mL/hour would use 1 mL/kg/hour rather than the stated 0.5.
 
-**C. Incorrect:** 152 mL/hour 2 mL/kg/hour coefficient se aata hai. Given goal se yeh four times zyada hai.
+**C. Incorrect:** 152 mL/hour requires a coefficient of 2 mL/kg/hour, four times the stated goal.
 
-**D. Incorrect:** 380 mL/hour 5 mL/kg/hour coefficient se aata hai. Stated decimal ko galat read karne se target ten times ho jaayega.
+**D. Incorrect:** 380 mL/hour uses 5 mL/kg/hour, ten times the stated coefficient.
 
 **Exam clue:** Hourly goal = prescribed coefficient × kg.
 
@@ -403,19 +403,19 @@ Exact examination and video question mapping pending. Related chapter-level prac
 - **C.** Glucose replaces all lost sodium
 - **D.** Glucose is a substitute for burn area estimation
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Small children have limited glycogen reserves and may need glucose support**
 
-**A. Incorrect:** Children glucose energy ke liye metabolize karte hain. Problem limited reserve aur high stress requirements ho sakti hai.
+**A. Incorrect:** Children metabolize glucose for energy. Limited reserves and increased stress demands may create a need for additional glucose.
 
-**B. Correct:** Small children ke glycogen stores relatively limited ho sakte hain. Burn team age aur weight ke mutabik maintenance glucose needs assess karti hai aur blood glucose monitor karti hai.
+**B. Correct:** Small children may have relatively limited glycogen stores. The burn team assesses maintenance glucose needs based on age and weight and monitors blood glucose.
 
-**C. Incorrect:** Glucose sodium nahi hai. Maintenance aur resuscitation fluids ki electrolyte composition separately verify karni hoti hai.
+**C. Incorrect:** Glucose is not sodium. Check electrolyte composition of maintenance and resuscitation fluids separately.
 
-**D. Incorrect:** Glucose treatment burn extent ko measure nahi karta. Age-adjusted TBSA assessment still required hai.
+**D. Incorrect:** Glucose treatment does not estimate burn extent. Age-adjusted TBSA assessment remains necessary.
 
-**Exam clue:** Children mein resuscitation aur maintenance needs alag assess karo.
+**Exam clue:** Assess pediatric resuscitation and maintenance needs separately.
 
 **Clinical reference:** [merck](https://www.merckmanuals.com/professional/injuries-poisoning/burns/burns).
 
@@ -432,19 +432,19 @@ Exact examination and video question mapping pending. Related chapter-level prac
 - **C.** Early radiographs may be normal despite evolving inhalation-related lung injury
 - **D.** A normal radiograph proves carbon monoxide exposure
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Early radiographs may be normal despite evolving inhalation-related lung injury**
 
-**A. Incorrect:** Early imaging normal ho sakti hai jab airway ya parenchymal injury abhi evolve kar rahi ho. Exposure aur clinical findings important hain.
+**A. Incorrect:** Early imaging may be normal while airway or lung tissue injury is still developing. Exposure history and clinical findings matter.
 
-**B. Incorrect:** Respiratory complications delay se develop ho sakti hain, isliye assessment continue honi chahiye.
+**B. Incorrect:** Respiratory complications may develop later, so continued observation is important.
 
-**C. Correct:** Inhalation injury ke early phase mein chest film unremarkable ho sakti hai. Nurse respiratory trend aur exposure history report karti hai; specialist further evaluation decide karta hai.
+**C. Correct:** Chest radiography may initially be unremarkable in inhalation injury. Report the respiratory trend and exposure history so the specialist can determine further evaluation.
 
-**D. Incorrect:** Radiograph carbon monoxide exposure confirm nahi karta. Toxic exposure ka separate clinical aur laboratory assessment hota hai.
+**D. Incorrect:** Chest radiography does not confirm carbon monoxide exposure. Toxic exposure requires separate clinical and laboratory assessment.
 
-**Exam clue:** Normal early chest film inhalation injury exclude nahi karti.
+**Exam clue:** A normal early chest film does not exclude inhalation injury.
 
 **Clinical reference:** [inh](https://www.ncbi.nlm.nih.gov/sites/books/NBK513261/).
 
@@ -461,19 +461,19 @@ Exact examination and video question mapping pending. Related chapter-level prac
 - **C.** The fragments have no effect on airway patency
 - **D.** Injured airway lining can slough and contribute to obstruction
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Injured airway lining can slough and contribute to obstruction**
 
-**A. Incorrect:** Damaged mucosa shed hona recovery complete hone ka proof nahi hai. Obstruction ka risk remain kar sakta hai.
+**A. Incorrect:** Shedding damaged mucosa does not prove complete recovery. Obstruction may still occur.
 
-**B. Incorrect:** Urinary tract aur airway alag systems hain. Endotracheal secretions mein material respiratory tract se related ho sakta hai.
+**B. Incorrect:** The urinary tract and airway are different systems. Material in endotracheal secretions may arise from the respiratory tract.
 
-**C. Incorrect:** Thick secretions aur tissue fragments airway lumen narrow ya obstruct kar sakte hain.
+**C. Incorrect:** Thick secretions containing tissue fragments can narrow or block the airway lumen.
 
-**D. Correct:** Smoke-related epithelial injury se mucosa slough ho sakti hai. Nurse secretion changes, ventilation aur oxygenation monitor karke team ko inform karti hai aur ordered airway clearance support karti hai.
+**D. Correct:** Smoke-related epithelial injury can cause the lining to slough. Monitor secretions, ventilation and oxygenation, report changes and support prescribed airway clearance.
 
-**Exam clue:** Sloughed airway lining obstructing secretions ka part ho sakti hai.
+**Exam clue:** Sloughed airway lining may contribute to obstructing secretions.
 
 **Clinical reference:** [inh](https://www.ncbi.nlm.nih.gov/sites/books/NBK513261/).
 
@@ -490,19 +490,19 @@ Exact examination and video question mapping pending. Related chapter-level prac
 - **C.** An intact toenail
 - **D.** A healed skin graft on the thigh
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Established smoke inhalation injury**
 
-**A. Correct:** Inhalation injury cilia aur airway epithelium damage kar sakti hai. Secretions clear karne ki capacity kam hone se pneumonia risk badh sakta hai.
+**A. Correct:** Inhalation injury may damage cilia and airway lining. Impaired clearance of secretions can increase pneumonia risk.
 
-**B. Incorrect:** Healed isolated superficial burn respiratory mucosa damage prove nahi karta.
+**B. Incorrect:** A healed isolated superficial burn does not establish respiratory mucosal damage.
 
-**C. Incorrect:** Intact toenail pneumonia ke respiratory defense mechanism se unrelated hai.
+**C. Incorrect:** An intact toenail is unrelated to pneumonia through impaired respiratory defenses.
 
-**D. Incorrect:** Healed thigh graft se direct airway epithelial damage establish nahi hota.
+**D. Incorrect:** A healed thigh graft does not directly establish injury to the airway lining.
 
-**Exam clue:** Inhalation injury respiratory clearance defenses impair kar sakti hai.
+**Exam clue:** Inhalation injury can impair airway clearance defenses.
 
 **Clinical reference:** [inh](https://www.ncbi.nlm.nih.gov/sites/books/NBK513261/).
 
@@ -519,19 +519,19 @@ Exact examination and video question mapping pending. Related chapter-level prac
 - **C.** Protein makes all fluid monitoring unnecessary
 - **D.** Protein completely replaces calories from other nutrients
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Catabolic stress and wound repair increase protein needs**
 
-**A. Incorrect:** Edema mainly capillary leak aur fluid balance se influence hota hai. Protein se har edema prevent hone ki guarantee nahi hai.
+**A. Incorrect:** Edema is mainly influenced by capillary leakage and fluid balance. Protein does not guarantee prevention of every edema complication.
 
-**B. Correct:** Major burn mein tissue breakdown aur repair ke liye amino acids ki need badh sakti hai. Individual nutrition plan protein aur energy requirements ko balance karta hai.
+**B. Correct:** Major burns can increase amino acid requirements due to tissue breakdown and repair. The individualized nutrition plan balances protein and energy needs.
 
-**C. Incorrect:** Nutrition important hai par circulation aur fluid balance monitoring continue hoti hai.
+**C. Incorrect:** Nutrition is important, but circulation and fluid balance monitoring must continue.
 
-**D. Incorrect:** Protein energy bhi provide karta hai, lekin complete diet mein carbohydrate, fat aur micronutrients bhi relevant hain.
+**D. Incorrect:** Protein supplies energy, but carbohydrates, fats and micronutrients also matter in a complete diet.
 
-**Exam clue:** Burn healing aur catabolism protein requirement badha sakte hain.
+**Exam clue:** Burn healing and tissue breakdown can increase protein requirements.
 
 **Clinical reference:** [merck](https://www.merckmanuals.com/professional/injuries-poisoning/burns/burns).
 
@@ -548,19 +548,19 @@ Exact examination and video question mapping pending. Related chapter-level prac
 - **C.** 4,200 mL over six hours
 - **D.** 600 mL over two hours
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. 1,800 mL over six hours**
 
-**A. Correct:** First eight hours ka half 2,400 mL hai. Pehle 600 mL minus karo toh 1,800 mL remaining hai. Injury se do hours beet chuke hain, isliye six hours bache hain. Actual rate clinician response ke hisaab se adjust karta hai.
+**A. Correct:** Half of 4,800 mL is 2,400 mL planned by eight hours after injury. Subtract the 600 mL already given to leave 1,800 mL. Two hours have elapsed, so six hours remain. Actual infusion rate is adjusted by the clinician according to response.
 
-**B. Incorrect:** Yeh prior 600 mL aur elapsed time ignore karta hai. Clock arrival se restart nahi hoti.
+**B. Incorrect:** This ignores both the previous 600 mL and elapsed time. The clock does not restart on arrival.
 
-**C. Incorrect:** 4,200 mL poore 24-hour estimate se given fluid subtract karta hai. First interval ka target alag hai.
+**C. Incorrect:** 4,200 mL is the entire 24-hour estimate minus prior fluid, not the remaining first-interval target.
 
-**D. Incorrect:** 600 mL pehle diya gaya hai, remaining first interval volume nahi. Do hours already elapsed hain.
+**D. Incorrect:** 600 mL was already administered, not the remaining target. Two hours have already passed.
 
-**Exam clue:** First interval se prior fluid aur elapsed time subtract karo.
+**Exam clue:** Subtract previously administered fluid and elapsed time from the first interval.
 
 **Clinical reference:** [jsbi](https://onlinelibrary.wiley.com/doi/10.1002/ams2.739).
 
@@ -577,17 +577,17 @@ Exact examination and video question mapping pending. Related chapter-level prac
 - **C.** 24 mL/kg/%TBSA
 - **D.** 90 mL/kg/%TBSA
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. 3 mL/kg/%TBSA**
 
-**A. Incorrect:** Two coefficient se expected volume 4,800 mL hota, jo actual 7,200 nahi hai.
+**A. Incorrect:** A coefficient of 2 would give 4,800 mL, not the actual delivered 7,200 mL.
 
-**B. Correct:** 7,200 ko 80 × 30 se divide karo: 3 mL/kg/%TBSA. Isse actual exposure compare kar sakte hain; number alone appropriateness decide nahi karta.
+**B. Correct:** 7,200 ÷ (80 × 30) = 3 mL/kg/%TBSA. This allows comparison of delivered volume, but the number alone cannot establish clinical appropriateness.
 
-**C. Incorrect:** Twenty-four wrong divisor use karne se aa sakta hai. Weight aur burn percentage dono include karne hain.
+**C. Incorrect:** Twenty-four reflects an incorrect divisor. Both body weight and burn percentage must be included.
 
-**D. Incorrect:** Ninety mL/kg weight se divide karne par aata hai, lekin TBSA normalization missing hai.
+**D. Incorrect:** 90 mL/kg results from dividing by body weight alone, without normalizing to burn extent.
 
 **Exam clue:** Actual volume ÷ weight ÷ percent TBSA.
 
@@ -606,19 +606,19 @@ Exact examination and video question mapping pending. Related chapter-level prac
 - **C.** Intravesical pressure measurement using an approved protocol
 - **D.** A skin allergy patch test
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Intravesical pressure measurement using an approved protocol**
 
-**A. Incorrect:** Scalp circumference abdomen ke pressure ka estimate nahi hai.
+**A. Incorrect:** Scalp circumference does not estimate pressure in the abdomen.
 
-**B. Incorrect:** Visual acuity eye function assess karti hai, intra-abdominal pressure nahi.
+**B. Incorrect:** Visual acuity assesses eye function, not intra-abdominal pressure.
 
-**C. Correct:** Bladder pressure appropriate standardized technique se intra-abdominal pressure ka indirect estimate de sakta hai. ABA guideline selected high-risk patients mein monitoring discuss karti hai. Nurse protocol aur specialist orders follow karti hai.
+**C. Correct:** Bladder pressure measured with a standardized technique can indirectly estimate intra-abdominal pressure. ABA guidance supports considering pressure monitoring in selected high-risk patients. Follow the protocol and specialist orders.
 
-**D. Incorrect:** Patch test delayed skin allergy identify karta hai, abdominal compartment pressure nahi.
+**D. Incorrect:** A patch test assesses delayed skin allergy, not abdominal compartment pressure.
 
-**Exam clue:** Selected high-risk burns mein bladder pressure monitoring consider ho sakti hai.
+**Exam clue:** Bladder pressure monitoring may be considered in selected high-risk burns.
 
 **Clinical reference:** [aba](https://academic.oup.com/jbcr/article/45/3/565/7458089).
 
@@ -635,19 +635,19 @@ Exact examination and video question mapping pending. Related chapter-level prac
 - **C.** Application of a skin emollient
 - **D.** Specialist-directed airway clearance, potentially including therapeutic bronchoscopy
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Specialist-directed airway clearance, potentially including therapeutic bronchoscopy**
 
-**A. Incorrect:** Rising airway resistance deterioration ka sign ho sakti hai. Monitoring remove karna unsafe hai.
+**A. Incorrect:** Increasing airway resistance may indicate deterioration. Removing monitoring would be unsafe.
 
-**B. Incorrect:** Cuff independently deflate karna ventilation aur aspiration safety compromise kar sakta hai. Tube management clinical team karegi.
+**B. Incorrect:** Independently deflating the cuff may compromise ventilation and aspiration safety. Tube management requires the clinical team.
 
-**C. Incorrect:** Skin emollient external skin ke liye hai, bronchial obstruction treat nahi karti.
+**C. Incorrect:** Skin emollients treat external skin and do not relieve bronchial obstruction.
 
-**D. Correct:** Cast aur thick secretions airway obstruction cause kar sakte hain. Specialist-directed suction, pulmonary hygiene aur selected bronchoscopy obstruction relieve karne mein help kar sakte hain. Urgent ventilation assessment essential hai.
+**D. Correct:** Casts and thick secretions can obstruct the airway. Specialist-directed suction, pulmonary hygiene and selected bronchoscopy may help relieve obstruction. Urgent ventilation assessment is essential.
 
-**Exam clue:** Inhalation casts ke liye specialist airway clearance.
+**Exam clue:** Inhalation casts may require specialist-directed airway clearance.
 
 **Clinical reference:** [inh](https://www.ncbi.nlm.nih.gov/sites/books/NBK513261/).
 
@@ -664,19 +664,19 @@ Exact examination and video question mapping pending. Related chapter-level prac
 - **C.** A burn dressing confirms adequate circulating volume
 - **D.** Only burn size determines all shock mechanisms
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Burn-related fluid loss does not exclude concurrent bleeding**
 
-**A. Correct:** Burn capillary leak se shock ho sakta hai, par crash mein internal bleeding bhi possible hai. Immediate hypotension ko multiple causes ke context mein evaluate karna chahiye; trauma assessment delay nahi hoti.
+**A. Correct:** Burn-related capillary leakage can cause shock, but trauma from the road crash can also cause internal bleeding. Evaluate immediate hypotension for multiple possible causes without delaying trauma assessment.
 
-**B. Incorrect:** Burn aur hemorrhage same patient mein coexist kar sakte hain. Ek diagnosis doosre ko exclude nahi karta.
+**B. Incorrect:** Burns and hemorrhage can coexist. One does not exclude the other.
 
-**C. Incorrect:** Dressing wound cover karti hai, circulation measure nahi. Perfusion, vital signs aur trauma findings assess chahiye.
+**C. Incorrect:** Dressings cover wounds but do not assess circulation. Evaluate perfusion, vital signs and trauma findings.
 
-**D. Incorrect:** Shock ke mechanisms injury pattern aur associated conditions par depend karte hain. TBSA alone all causes identify nahi karta.
+**D. Incorrect:** Shock mechanisms depend on the injuries and associated conditions. TBSA alone does not identify every cause.
 
-**Exam clue:** Burn plus trauma mein hemorrhage ko miss mat karo.
+**Exam clue:** Do not overlook hemorrhage in patients with combined burns and trauma.
 
 **Clinical reference:** [merck](https://www.merckmanuals.com/professional/injuries-poisoning/burns/burns).
 
@@ -693,19 +693,19 @@ Exact examination and video question mapping pending. Related chapter-level prac
 - **C.** A urine dipstick
 - **D.** Visual estimation of graft size
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Indirect calorimetry**
 
-**A. Incorrect:** BMI weight aur height ka ratio hai. Current energy expenditure directly measure nahi karta.
+**A. Incorrect:** BMI expresses weight relative to height rather than current energy expenditure.
 
-**B. Correct:** Indirect calorimetry respiratory oxygen consumption aur carbon dioxide production se energy expenditure estimate karti hai. Major burn mein metabolic demands change ho sakti hain, isliye dietitian individualized nutrition adjust kar sakta hai.
+**B. Correct:** Indirect calorimetry estimates energy expenditure using respiratory oxygen consumption and carbon dioxide production. Metabolic demands may change after major burns, so the dietitian can adjust individualized nutrition.
 
-**C. Incorrect:** Urine dipstick urine constituents detect karti hai. Metabolic energy measurement nahi hai.
+**C. Incorrect:** A urine dipstick detects urinary constituents rather than measuring metabolic energy expenditure.
 
-**D. Incorrect:** Graft size wound treatment detail hai. Whole-body energy needs directly estimate nahi karta.
+**D. Incorrect:** Graft size describes wound management and does not directly estimate whole-body energy needs.
 
-**Exam clue:** Gas exchange se energy expenditure estimate = indirect calorimetry.
+**Exam clue:** Indirect calorimetry estimates energy expenditure from gas exchange.
 
 **Clinical reference:** [merck](https://www.merckmanuals.com/professional/injuries-poisoning/burns/burns).
 

@@ -11,17 +11,17 @@
 - **C.** Cultural diffusion
 - **D.** Social stratification
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Social deviance**
 
-**A. Correct:** Deviance ka matlab kisi particular setting mein accepted norm se hatna hai. Yahan same awaaz ka meaning location ke saath badalta hai, isliye behaviour ko context mein samjho.
+**A. Correct:** Deviance means departing from an accepted norm in a particular setting. The same volume of speech means something different in another setting, so context matters.
 
-**B. Incorrect:** Mobility social position mein movement ko kehte hain. Visitor ki income ya occupation nahi badli hai.
+**B. Incorrect:** Mobility is movement between social positions. The visitor's income or occupation has not changed.
 
-**C. Incorrect:** Diffusion mein ideas ya practices ek group se doosre group tak spread hoti hain. Is example mein koi practice transfer nahi hui.
+**C. Incorrect:** Diffusion occurs when ideas or practices spread between groups. No practice has been transferred here.
 
-**D. Incorrect:** Stratification groups ko unequal social layers mein arrange karti hai. Yahan ranking ki baat nahi hai.
+**D. Incorrect:** Stratification describes unequal social layers. This example does not concern ranking.
 
 **Exam clue:** Norm depends on context.
 
@@ -42,17 +42,17 @@
 - **C.** Social role
 - **D.** Collective behavior
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Crime**
 
-**A. Incorrect:** Folkway daily life ka informal custom hota hai. Usko follow na karna hamesha crime nahi hota.
+**A. Incorrect:** A folkway is an informal everyday custom. Breaking it is not necessarily criminal.
 
-**B. Correct:** Crime legal rule ke violation se related hai. Har socially unusual action criminal offence nahi hota, isliye nurse ko informal disapproval aur legal violation ko alag samajhna chahiye.
+**B. Correct:** Crime refers specifically to violation of criminal law. Unusual social behaviour is not automatically illegal; distinguish disapproval from legal violations.
 
-**C. Incorrect:** Social role kisi position se expected behaviour hai. Yeh legal prohibition ka specific term nahi hai.
+**C. Incorrect:** A social role is behaviour expected of someone in a position. It does not specifically indicate legal prohibition.
 
-**D. Incorrect:** Collective behavior group activity ko describe karta hai. Group activity legal bhi ho sakti hai.
+**D. Incorrect:** Collective behaviour describes group activity, which may be legally permitted.
 
 **Exam clue:** Crime requires a legal prohibition.
 
@@ -73,17 +73,17 @@
 - **C.** Social control
 - **D.** Population fertility
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Social control**
 
-**A. Incorrect:** Migration ek place se doosri place relocation ko kehte hain. Yeh behaviour regulate karne ka general process nahi hai.
+**A. Incorrect:** Migration means moving from one location to another. It is not the general regulation of behaviour.
 
-**B. Incorrect:** Social reproduction existing social arrangements ko generations mein reproduce karne se related hai. Har control process is definition tak limited nahi hai.
+**B. Incorrect:** Social reproduction concerns the continuation of existing arrangements across generations. Social control is broader than this.
 
-**C. Correct:** Social control mein society norms aur responses ke through expected conduct support karti hai. Yeh formal rules aur everyday interactions dono se ho sakta hai.
+**C. Correct:** Social control involves norms and responses that maintain expected conduct. It may operate through formal rules and everyday interactions.
 
-**D. Incorrect:** Fertility population mein births se related hai. Iska main meaning behaviour regulation nahi hai.
+**D. Incorrect:** Fertility concerns births in a population, not regulation of conduct.
 
 **Exam clue:** Control maintains social order.
 
@@ -104,17 +104,17 @@
 - **C.** Social class
 - **D.** Casual crowd
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Casual crowd**
 
-**A. Incorrect:** Bureaucracy mein defined roles aur established procedures hote hain. Temporary viewers mein aisi formal structure nahi hai.
+**A. Incorrect:** A bureaucracy has defined roles and established procedures. These temporary spectators lack that structure.
 
-**B. Incorrect:** Kinship family relationships se related hai. Strangers ek dusre ke relatives hona zaroori nahi hai.
+**B. Incorrect:** Kinship concerns family relationships. The strangers need not be related.
 
-**C. Incorrect:** Social class economic aur social position se related hai. Ek jagah gather hone se same class establish nahi hoti.
+**C. Incorrect:** Social class concerns economic and social position. Gathering together does not establish a shared class.
 
-**D. Correct:** Casual crowd temporary gathering hoti hai jahan log ek situation ki wajah se paas aa jate hain. In strangers ko permanent group membership ki zarurat nahi hoti.
+**D. Correct:** A casual crowd is a short-lived gathering formed around a situation. The strangers need not establish permanent membership.
 
 **Exam clue:** Temporary shared location is not an institution.
 
@@ -135,17 +135,17 @@
 - **C.** Individual habit
 - **D.** Biological adaptation
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Social movement**
 
-**A. Correct:** Social movement mein log shared objective ke liye organized effort continue karte hain. Accessibility ke liye sustained campaign social arrangements badalne ki koshish hai.
+**A. Correct:** A social movement involves sustained organized effort toward a shared purpose. This campaign aims to change social arrangements for accessibility.
 
-**B. Incorrect:** Random crowd temporary ho sakta hai aur shared long-term plan zaroori nahi hai. Yahan campaign organized hai.
+**B. Incorrect:** A random crowd is temporary and need not share a long-term plan. This campaign is organized.
 
-**C. Incorrect:** Habit ek individual's repeated behaviour ho sakta hai. Coalition ka collective goal usse broader hai.
+**C. Incorrect:** A habit is an individual's repeated behaviour. A coalition working toward a shared objective is broader.
 
-**D. Incorrect:** Biological adaptation living organisms ki biological characteristics se related hai. Public building policy social issue hai.
+**D. Incorrect:** Biological adaptation concerns characteristics of living organisms. Public building policy is a social issue.
 
 **Exam clue:** Sustained collective goal = movement.
 
@@ -166,17 +166,17 @@
 - **C.** A nurse changing pen color for one shift
 - **D.** A visitor taking a different chair
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. A long-term shift from home-based to institution-based schooling**
 
-**A. Incorrect:** Aaj tea choose karna personal preference hai. Isse society ka structure change hona establish nahi hota.
+**A. Incorrect:** Choosing tea today is a personal preference. It does not show structural change in society.
 
-**B. Correct:** Jab education ka established arrangement time ke saath change hota hai, toh families aur institutions ke roles bhi change ho sakte hain. Yeh individual choice se broader social change hai.
+**B. Correct:** When established educational arrangements change over time, family and institutional roles can change too. This is broader than individual preference.
 
-**C. Incorrect:** Pen colour change daily work ka minor decision hai. Isse institutional arrangement necessarily change nahi hota.
+**C. Incorrect:** Changing pen colour is a minor daily choice and does not necessarily alter institutions.
 
-**D. Incorrect:** Chair choose karna temporary action hai. Yeh lasting collective change ka evidence nahi hai.
+**D. Incorrect:** Choosing a chair is temporary and does not demonstrate lasting collective change.
 
 **Exam clue:** Look for durable social patterns.
 
@@ -197,17 +197,17 @@
 - **C.** Cultural diffusion
 - **D.** Endogamy
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Cultural diffusion**
 
-**A. Incorrect:** Isolation mein contact limited hota hai. Yahan contact se technique share hui hai.
+**A. Incorrect:** Isolation involves limited contact. Here contact allowed sharing of the technique.
 
-**B. Incorrect:** Role strain ek position ke competing demands ko kehte hain. Artisan ke role demands ka issue nahi diya gaya.
+**B. Incorrect:** Role strain describes competing demands within a single social position. The example does not concern those demands.
 
-**C. Correct:** Diffusion mein ideas, skills ya objects contact ke through groups ke beech spread hote hain. Weaving technique ka transfer isi process ka example hai.
+**C. Correct:** Diffusion means ideas, skills or objects spreading between groups through contact. Adoption of the weaving technique illustrates this.
 
-**D. Incorrect:** Endogamy specified group ke andar marriage ko describe karti hai. Skill transfer marriage pattern nahi hai.
+**D. Incorrect:** Endogamy means marriage within a defined group. Skill transfer is not a marriage pattern.
 
 **Exam clue:** Diffusion means spread between groups.
 
@@ -228,17 +228,17 @@
 - **C.** Speech articulation
 - **D.** Population composition
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Population composition**
 
-**A. Incorrect:** Ek afternoon ka weather short-term event hai. Yahan long-term age structure ka change diya hai.
+**A. Incorrect:** Afternoon weather is temporary; the example describes long-term change in age distribution.
 
-**B. Incorrect:** Temperament individual's characteristic response pattern se related hai. Village-wide age composition usse alag hai.
+**B. Incorrect:** Temperament is an individual's characteristic response style, not age composition across a village.
 
-**C. Incorrect:** Articulation speech sound production se related hai. Community services ki demographic needs isse explain nahi hoti.
+**C. Incorrect:** Articulation concerns producing speech sounds, not demographic needs.
 
-**D. Correct:** Population composition batati hai ki population mein different age groups ka proportion kya hai. Age distribution badalne se local services ki needs bhi change ho sakti hain.
+**D. Correct:** Population composition describes the proportions of different groups, such as age groups. Changing age distribution can change the services a community needs.
 
 **Exam clue:** Demography changes service needs.
 
@@ -259,17 +259,17 @@
 - **C.** Primary deviance
 - **D.** Endogamy
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Modernization**
 
-**A. Correct:** Modernization broad institutional aur technological transitions ka sociological concept hai. Iska matlab yeh nahi ki har traditional practice inferior hai ya har transition equally beneficial hai.
+**A. Correct:** Modernization describes broad technological and institutional transitions. It does not mean traditional practices are necessarily inferior or every transition equally helpful.
 
-**B. Incorrect:** Classical conditioning stimuli ke association se learning ko explain karti hai. Yeh society-wide transition ka term nahi hai.
+**B. Incorrect:** Classical conditioning explains learning through associations between stimuli, not transitions across society.
 
-**C. Incorrect:** Primary deviance norm violation ka ek concept hai. Industrial development ka broader process isse alag hai.
+**C. Incorrect:** Primary deviance concerns norm violations. Industrial development is a broader process.
 
-**D. Incorrect:** Endogamy specified social group ke andar marriage se related hai. Technology aur institutions ke transition ka naam nahi hai.
+**D. Incorrect:** Endogamy concerns marriage within a specified group, not technological or institutional transformation.
 
 **Exam clue:** Modernization is descriptive, not a moral ranking.
 
@@ -290,17 +290,17 @@
 - **C.** Structural mobility
 - **D.** Collective action
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Primary deviance**
 
-**A. Incorrect:** Secondary deviance mein labeling ka effect self-concept aur subsequent behaviour par padta hai. Yahan enduring change nahi hai.
+**A. Incorrect:** Secondary deviance involves effects of labeling on self-image and later behaviour. No enduring change is described here.
 
-**B. Correct:** Primary deviance mein norm violation ke baad person's self-image ya long-term social identity necessarily change nahi hoti. Yahan isolated incident ke baad ordinary membership continue hui hai.
+**B. Correct:** Primary deviance is a norm breach that need not change the person's ongoing identity. The isolated incident did not change the learner's ordinary membership.
 
-**C. Incorrect:** Structural mobility social structure mein opportunities ke change se movement hai. Club incident mein occupational movement nahi diya hai.
+**C. Incorrect:** Structural mobility arises through changes in opportunities across society. The example does not describe occupational movement.
 
-**D. Incorrect:** Collective action shared interest ke liye coordinated activity hai. Single learner ke isolated violation ka yeh description nahi hai.
+**D. Incorrect:** Collective action means coordinated activity toward a shared interest, not an isolated individual's rule breach.
 
 **Exam clue:** Primary does not imply a lasting deviant identity.
 
@@ -321,17 +321,17 @@
 - **C.** Secondary deviance
 - **D.** Latent function
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Secondary deviance**
 
-**A. Incorrect:** Primary deviance mein lasting identity change establish nahi hoti. Yahan repeated labeling ke baad identity change clearly described hai.
+**A. Incorrect:** Primary deviance does not necessarily alter identity. Here repeated labeling is followed by a clear identity change.
 
-**B. Incorrect:** Diffusion mein ideas groups mein spread hote hain. Yahan label ka personal identity par effect central hai.
+**B. Incorrect:** Diffusion concerns ideas spreading across groups, rather than the effect of a label on someone's identity.
 
-**C. Correct:** Secondary deviance mein others ka label person ke self-concept aur later behaviour ko influence kar sakta hai. Yeh framework social response ka effect samjhata hai, kisi real person ko judge karne ka basis nahi hai.
+**C. Correct:** Secondary deviance involves social labels influencing self-concept and subsequent conduct. This describes a social process, not grounds for judging a real person.
 
-**D. Incorrect:** Latent function unintended social consequence hai. Yeh specific labeling sequence ko utni accurately identify nahi karta.
+**D. Incorrect:** A latent function is an unintended social consequence. It does not specifically identify this labeling sequence.
 
 **Exam clue:** Secondary: label affects identity and behavior.
 
@@ -352,17 +352,17 @@
 - **C.** Resource mobilization theory
 - **D.** Labeling theory
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Labeling theory**
 
-**A. Incorrect:** Maturation age-related development se connected hai. Dono logon ke different social treatment ko yeh specific theory explain nahi karti.
+**A. Incorrect:** Maturation concerns age-related development and does not explain different reactions to the same conduct.
 
-**B. Incorrect:** Demographic transition population birth aur death patterns ko study karta hai. Individual rule breach ka response demographic process nahi hai.
+**B. Incorrect:** Demographic transition concerns broad changes in birth and death patterns, not responses to individual rule violations.
 
-**C. Incorrect:** Resource mobilization theory movements ke available resources ko study karti hai. Yahan organized movement nahi hai.
+**C. Incorrect:** Resource mobilization concerns resources available to movements. There is no organized campaign here.
 
-**D. Correct:** Labeling theory analyse karti hai ki society kis behaviour ya person ko deviant label deti hai aur us reaction ka kya effect ho sakta hai. Same act ke different responses is perspective ko illustrate karte hain.
+**D. Correct:** Labeling theory examines how society applies deviant labels and how those reactions may affect people. Different responses to the same act illustrate this.
 
 **Exam clue:** Same action can receive different labels.
 
@@ -383,17 +383,17 @@
 - **C.** Demographic transition theory
 - **D.** Resource mobilization theory
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Differential association theory**
 
-**A. Correct:** Differential association theory ke mutabik close social interactions se behaviour aur usko justify karne wale ideas seekhe ja sakte hain. Yeh explanation context samjhati hai, automatic prediction nahi karti.
+**A. Correct:** Differential association theory proposes that close social interaction can teach behaviour and justifications for it. It explains context, not an inevitable prediction.
 
-**B. Incorrect:** Cultural lag material change aur related norms ke adjustment mein delay ko kehte hain. Yahan technology ka mismatch nahi hai.
+**B. Incorrect:** Cultural lag is delayed adjustment of norms to material change. No such mismatch is described.
 
-**C. Incorrect:** Demographic transition population rates ke broad changes se related hai. Club mein interpersonal learning isse explain nahi hoti.
+**C. Incorrect:** Demographic transition concerns broad population rates. It does not explain learning through close interactions in the club.
 
-**D. Incorrect:** Resource mobilization theory collective campaigns ke resources par focus karti hai. Yahan newcomer peer interaction se seekh raha hai.
+**D. Incorrect:** Resource mobilization theory focuses on resources for collective campaigns. The newcomer is learning through peers instead.
 
 **Exam clue:** Close association can transmit learned conduct.
 
@@ -414,17 +414,17 @@
 - **C.** Social exchange of marriage
 - **D.** Demographic transition theory
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Emergent norm theory**
 
-**A. Incorrect:** Role conflict different social positions ki incompatible demands se related hai. Yahan roles ka conflict nahi, new group rule hai.
+**A. Incorrect:** Role conflict concerns incompatible demands from different positions. Here a new group rule is being created.
 
-**B. Correct:** Emergent norm theory unfamiliar crowd situation mein interaction se new behaviour guidelines develop hone ko explain karti hai. Attendees ne situation ke hisaab se temporary rule agree kiya.
+**B. Correct:** Emergent norm theory describes how new conduct guidelines can develop through interaction in unfamiliar crowd situations. Attendees agreed on a temporary rule.
 
-**C. Incorrect:** Marriage-related exchange interpersonal or institutional arrangements explain kar sakti hai. Event queue ka new norm us example se unrelated hai.
+**C. Incorrect:** Marriage-related exchange may explain some relationships or institutions, but does not explain a new event queue norm.
 
-**D. Incorrect:** Demographic transition birth aur death rates ka population-level pattern hai. Temporary queue formation demographic change nahi hai.
+**D. Incorrect:** Demographic transition concerns birth and death rates; a temporary queue is not demographic change.
 
 **Exam clue:** New situation plus new group rule = emergent norm.
 
@@ -445,17 +445,17 @@
 - **C.** Resource mobilization theory
 - **D.** Cultural lag
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Resource mobilization theory**
 
-**A. Incorrect:** Classical conditioning stimulus association ka learning mechanism hai. Funding aur volunteers ka organized use is theory ka main focus nahi hai.
+**A. Incorrect:** Classical conditioning involves stimulus association and does not focus on funding and volunteers.
 
-**B. Incorrect:** Primary deviance isolated norm violation se related hai. Associations ka campaign sustain karna violation necessarily nahi hai.
+**B. Incorrect:** Primary deviance concerns isolated norm violations. Sustaining a campaign is not necessarily a violation.
 
-**C. Correct:** Resource mobilization theory movement sustain karne mein available people, time aur material support ki importance batati hai. Same goal hone ke bawajood resources alag hone se capacity alag ho sakti hai.
+**C. Correct:** Resource mobilization theory emphasizes people, time and material support that sustain movements. Different resources can give groups with similar goals different capacities.
 
-**D. Incorrect:** Cultural lag new technology ke comparison mein norms slow change hone ko describe karta hai. Yahan resource difference diya hai.
+**D. Incorrect:** Cultural lag concerns norms changing more slowly than technology, not differences in resources.
 
 **Exam clue:** Movement capacity depends partly on resources.
 
@@ -476,17 +476,17 @@
 - **C.** Casual crowd
 - **D.** Reform movement
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Reform movement**
 
-**A. Incorrect:** Revolutionary movement fundamental social order ko transform karna chahta hai. Yahan limited reform target diya gaya hai.
+**A. Incorrect:** Revolutionary movements seek fundamental transformation of the social order. This goal is a limited reform.
 
-**B. Incorrect:** Redemptive movement selected individuals ke deep personal transformation par focus karta hai. Bus service rule change institutional goal hai.
+**B. Incorrect:** Redemptive movements focus on deep personal transformation of selected individuals. Bus accessibility is an institutional goal.
 
-**C. Incorrect:** Casual crowd temporary gathering hoti hai. Association ka continuing specific goal movement ko identify karta hai.
+**C. Incorrect:** A casual crowd is a temporary gathering. An association with an ongoing targeted goal is a movement.
 
-**D. Correct:** Reform movement existing system ke andar targeted change chahta hai. Accessibility improvement important hai, lekin stated goal poore system ko replace karna nahi hai.
+**D. Correct:** Reform movements seek targeted changes within the existing system. Improving accessibility does not require replacing the entire transport system.
 
 **Exam clue:** Specific institutional change = reform.
 
@@ -507,17 +507,17 @@
 - **C.** Endogamy
 - **D.** Physiological arousal
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Framing**
 
-**A. Correct:** Framing mein movement issue ka meaning aise organize karta hai ki log problem aur possible collective response samajh saken. Shared accessibility framing individual incidents ko broader concern se connect karti hai.
+**A. Correct:** Framing presents an issue in a way that helps people understand a problem and a potential collective response. The accessibility frame connects individual experiences to a broader concern.
 
-**B. Incorrect:** Habituation repeated stimulus par response kam hone se related hai. Issue ki shared interpretation us process se alag hai.
+**B. Incorrect:** Habituation is a reduced response to a repeated stimulus. It does not describe shared interpretation of an issue.
 
-**C. Incorrect:** Endogamy group boundaries ke andar marriage ka arrangement hai. Public crossing problem mein marriage nahi hai.
+**C. Incorrect:** Endogamy is marriage within defined group boundaries, unrelated to pedestrian crossings.
 
-**D. Incorrect:** Physiological arousal body activation ko describe karta hai. Problem ko social meaning dena framing hai.
+**D. Incorrect:** Physiological arousal is bodily activation, not giving a problem shared social meaning.
 
 **Exam clue:** Framing shapes shared meaning.
 
@@ -538,17 +538,17 @@
 - **C.** Childcare demand proves a biological change in children
 - **D.** Economic institutions always change independently of households
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Changes in economic organization can alter family arrangements and other institutions**
 
-**A. Incorrect:** Family routines social conditions se influence ho sakte hain. Unko completely fixed assume karna example ke opposite hai.
+**A. Incorrect:** Family routines can be influenced by social conditions. Assuming they never change contradicts the example.
 
-**B. Correct:** Economic institution mein work schedule change ho toh household mein care arrange karne ka time aur resources change ho sakte hain. Isliye family aur economy ko interconnected systems ki tarah study karte hain.
+**B. Correct:** Changes in employment schedules affect household care time and resources. The economy and family are therefore interconnected institutions.
 
-**C. Incorrect:** Childcare demand social scheduling aur available support se badh sakti hai. Biological change ka evidence nahi diya gaya.
+**C. Incorrect:** Childcare demand can change because of scheduling and available support. No biological change is established.
 
-**D. Incorrect:** Employment aur family obligations often interact karte hain. Independent change ka absolute claim is observation se support nahi hota.
+**D. Incorrect:** Employment and family responsibilities commonly interact. The observation does not support a claim of complete independence.
 
 **Exam clue:** Institutions influence each other.
 
@@ -569,17 +569,17 @@
 - **C.** Departure from a prevailing norm can contribute to social change without being inherently harmful
 - **D.** A change in access proves all social control has disappeared
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Departure from a prevailing norm can contribute to social change without being inherently harmful**
 
-**A. Incorrect:** Crime law se defined hota hai, sirf custom se nahi. Example mein criminal conduct establish nahi hua.
+**A. Incorrect:** Crime is defined by law, not by custom alone. No criminal conduct is established here.
 
-**B. Incorrect:** Norm ka established hona automatically justice prove nahi karta. Social arrangements ko ethical grounds par bhi evaluate karte hain.
+**B. Incorrect:** A longstanding norm is not automatically just. Social arrangements can also be evaluated ethically.
 
-**C. Correct:** Norm se departure sociological sense mein deviance ho sakta hai, lekin uska moral meaning context par depend karta hai. Peaceful challenge unfair arrangement ko question kar sakta hai, isliye nurse ko dignity aur rights separately consider karne chahiye.
+**C. Correct:** Departure from a norm may be deviance sociologically, but its moral meaning depends on context. Peaceful challenge may address unfairness; dignity and rights must be considered separately.
 
-**D. Incorrect:** Specific custom change hone se baaki norms aur institutional rules disappear nahi hote. Social control different form mein continue ho sakta hai.
+**D. Incorrect:** Changing a particular custom does not remove all norms or institutional rules. Social control can continue in different forms.
 
 **Exam clue:** Deviance is a descriptive concept, not a moral verdict.
 
@@ -600,17 +600,17 @@
 - **C.** Both messages necessarily constitute a completed reform
 - **D.** Diagnostic framing identifies the problem and motivational framing encourages action
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Diagnostic framing identifies the problem and motivational framing encourages action**
 
-**A. Incorrect:** Demographic measurement mein population characteristics quantify karte hain. Yahan messages problem aur participation explain karte hain.
+**A. Incorrect:** Demographic measurement quantifies population characteristics. These messages explain a problem and why to participate.
 
-**B. Incorrect:** First message problem identify karta hai aur second action encourage karta hai. Reverse order terms ki meaning ko mix karta hai.
+**B. Incorrect:** The first message identifies the problem; the second encourages action. Reversing the order confuses the terms.
 
-**C. Incorrect:** Message dene se goal achieve hona prove nahi hota. Reform completion ke liye actual change ka evidence chahiye.
+**C. Incorrect:** Communicating a message does not prove the goal was achieved. Actual reform requires evidence of change.
 
-**D. Correct:** Diagnostic framing problem ko identify aur interpret karti hai. Motivational framing logon ko action lene ka reason deti hai. Dono messages campaign ke different communication tasks support karte hain.
+**D. Correct:** Diagnostic framing identifies and interprets a problem. Motivational framing gives people reasons to act; both serve different communication purposes.
 
 **Exam clue:** Problem diagnosis differs from call to act.
 
@@ -631,17 +631,17 @@
 - **C.** Generalized belief itself
 - **D.** Established resource mobilization capacity
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Precipitating factor**
 
-**A. Correct:** Precipitating factor woh event hai jo pehle se existing tension ke context mein collective activity ko trigger karta hai. Cancellation ne already present dissatisfaction ko immediate gathering se connect kiya.
+**A. Correct:** A precipitating factor is an event that triggers collective activity amid existing tension. Here cancellation connects longstanding dissatisfaction to an immediate gathering.
 
-**B. Incorrect:** Structural strain unmet expectations se tension hai jo cancellation se pehle bhi present tha. Sudden event us tension ka trigger hai, same stage nahi.
+**B. Incorrect:** Structural strain concerns tension that was already present. The cancellation triggered activity rather than creating the earlier strain.
 
-**C. Incorrect:** Generalized belief common problem explanation hai. Residents ke shared explanation ka development pehle hi ho chuka tha.
+**C. Incorrect:** Generalized belief is a shared explanation of the problem. Residents had already developed that explanation.
 
-**D. Incorrect:** Resources gathering ko enable kar sakte hain, lekin cancellation itself funding ya personnel capacity nahi hai.
+**D. Incorrect:** Resources may enable gathering, but cancellation itself is not funding or personnel.
 
 **Exam clue:** Distinguish background conditions from the trigger.
 
@@ -662,17 +662,17 @@
 - **C.** A casual crowd
 - **D.** A single individual's role set
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. A social movement industry**
 
-**A. Incorrect:** Single social movement organization ek particular group hai. Yahan three independent organizations hain.
+**A. Incorrect:** A social movement organization is one particular group. Three independent organizations are described.
 
-**B. Correct:** Social movement industry same broad goal ke liye kaam karne wali multiple organizations ka analytical group hai. Legal identities alag reh sakti hain aur researcher unka combined activity pattern study kar sakta hai.
+**B. Correct:** A social movement industry is an analytical category for organizations working toward a similar broad objective. They can remain legally independent while their activities are studied together.
 
-**C. Incorrect:** Casual crowd temporary co-location ko describe karti hai. Sustained separate associations us type ki gathering nahi hain.
+**C. Incorrect:** A casual crowd describes temporary co-location, not sustained organizations.
 
-**D. Incorrect:** Role set ek person's social position se linked relationships ko describe karta hai. Multiple organizations ka group role set nahi hai.
+**D. Incorrect:** A role set describes relationships attached to one person's social position, not multiple organizations.
 
 **Exam clue:** Organization is one group, industry is multiple groups with shared aims.
 
@@ -693,17 +693,17 @@
 - **C.** A social change may produce benefits and losses for different groups and should be assessed in context
 - **D.** An unintended effect proves no social change occurred
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. A social change may produce benefits and losses for different groups and should be assessed in context**
 
-**A. Incorrect:** Average improvement sab individuals ya groups ki improvement prove nahi karta. Shop owners par effect alag hai.
+**A. Incorrect:** Average improvement does not prove every group benefits. Shop owners experience a different effect.
 
-**B. Incorrect:** Losses ko recognize karna important hai, lekin isse travel benefit disappear nahi hota. Dono effects evidence ke saath assess hote hain.
+**B. Incorrect:** Recognizing losses does not remove the travel benefit. Both outcomes require evaluation.
 
-**C. Correct:** Social change ka effect groups mein unequal ho sakta hai. Travel time aur shop livelihood dono relevant outcomes hain. Evaluation mein affected groups aur unintended consequences ko separately examine karna chahiye.
+**C. Correct:** Social change may affect groups unequally. Travel time and shop livelihoods both matter, so evaluate affected groups and unintended consequences separately.
 
-**D. Incorrect:** Unintended consequences social change ka part ho sakte hain. Unka hona change ko invalidate nahi karta.
+**D. Incorrect:** Unintended consequences may accompany social change; their presence does not invalidate the change.
 
 **Exam clue:** Evaluate distribution, not just average benefits.
 
@@ -724,17 +724,17 @@
 - **C.** Judge success solely by how closely each region resembles the agency's home region
 - **D.** Examine local priorities and institutions and adapt the proposal without assuming one region's pathway is universally superior
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Examine local priorities and institutions and adapt the proposal without assuming one region's pathway is universally superior**
 
-**A. Incorrect:** Identical sequence local conditions ignore karta hai. Institutional changes ka route context ke hisaab se different ho sakta hai.
+**A. Incorrect:** Assuming an identical sequence ignores local settings. Institutional changes may follow different paths.
 
-**B. Incorrect:** Har new technology reject karna bhi absolute judgment hai. Benefits aur risks ko specific context mein assess karna chahiye.
+**B. Incorrect:** Rejecting all new technology is also an absolute judgment. Benefits and risks depend on specific conditions.
 
-**C. Incorrect:** External resemblance alone local wellbeing ya equity prove nahi karti. Outcomes ko relevant local goals se compare karna chahiye.
+**C. Incorrect:** External resemblance alone does not establish equity or well-being. Compare outcomes with relevant local goals.
 
-**D. Correct:** Modernization ki processes local history, resources aur priorities se influence hoti hain. Proposal ka clinical ya social benefit assess karte hue community input lena aur implementation adapt karna useful hai. Ek society ka path sabke liye mandatory assume nahi karna chahiye.
+**D. Correct:** Modernization is influenced by local history, resources and priorities. Assess social and clinical benefits, involve communities and adapt implementation. No single society's pathway is mandatory for all.
 
 **Exam clue:** Modernization is not a single compulsory pathway.
 
