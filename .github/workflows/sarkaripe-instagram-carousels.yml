@@ -17,6 +17,8 @@ on:
     # One-time recovery test for 2026-12-28 10:55 IST; same 10:00 ledger slot.
     # Publisher date guard rejects recurrence in future years.
     - cron: '25 5 28 12 *'
+  issue_comment:
+    types: [created]
   workflow_dispatch:
     inputs:
       verify_account:
@@ -42,7 +44,7 @@ permissions:
 
 jobs:
   preview:
-    if: github.event_name != 'schedule' && !inputs.verify_account && !inputs.publish_test
+    if: github.event_name != 'schedule' && github.event_name != 'issue_comment' && !inputs.verify_account && !inputs.publish_test
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -82,9 +84,25 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
         run: /usr/bin/python3 social_carousel/publisher.py --verify-account
 
+  recovery-gate:
+    if: github.event_name == 'issue_comment' && github.ref == 'refs/heads/main' && github.event.issue.number == 800 && github.event.issue.locked && !github.event.issue.pull_request && github.event.sender.id == 360935507 && github.event.comment.user.id == 360935507 && github.event.comment.author_association == 'OWNER'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      contents: read
+    outputs:
+      mode: ${{ steps.event.outputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify locked owner command (no credentials)
+        id: event
+        run: /usr/bin/python3 social_carousel/recovery_event.py
+
   publish:
-    needs: [preview]
-    if: always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'schedule' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'workflow_dispatch' && inputs.publish_test && !inputs.verify_account))
+    needs: [preview, recovery-gate]
+    if: always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'schedule' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'issue_comment' && needs.recovery-gate.result == 'success' && needs.recovery-gate.outputs.mode == 'recover' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'workflow_dispatch' && inputs.publish_test && !inputs.verify_account))
     concurrency:
       group: sarkaripe-instagram-publisher
       cancel-in-progress: false
