@@ -135,6 +135,11 @@
    for(const key of ['library','mocks','progress','metrics'])grid.append(card(labels[key],key==='library'||key==='mocks'?label:'Your SSC study workspace',href(key),key));
    return grid;
   }
+  function savedHistoryStatus(){return dataAPI?.historyStatus?dataAPI.historyStatus(storage):{valid:attempts().length,unreadable:0,parseError:false,blockedNewSaves:false}}
+  function historyNotice(status){
+   if(!status.parseError&&!(status.unreadable>0))return null;
+   const note=n('p',status.parseError?'Saved mock history is unavailable. Existing data was kept.':'Some saved mock records ('+status.unreadable+') could not be read and remain stored.','muted ssc-mock-error');note.setAttribute('role','status');return note;
+  }
   function attempts(series=null){
    if(!dataAPI)return [];
    return dataAPI.load(storage).filter(a=>a&&typeof a.id==='string'&&typeof a.mockId==='string'&&dataAPI.profiles.some(p=>p.id===a.profileId)&&(!series||a.profileId===series)).sort((a,b)=>(b.completedAt||b.startedAt||0)-(a.completedAt||a.startedAt||0))
@@ -143,8 +148,8 @@
   function history(kind,{series=null,preview=false}={}){
    const host=n('div','','ssc-empty-history');
    if(kind==='saved'){host.append(empty('No SSC saved questions yet.'));if(preview)host.append(link('Open Saved questions →',href(kind),'panel-text-link personal-preview-link'));return host}
-   const rows=attempts(series);
-   if(!rows.length){host.append(empty('No recent SSC study resources yet.'));if(preview)host.append(link('Open Resume study →',href(kind),'panel-text-link personal-preview-link'));return host}
+   const rows=attempts(series),status=savedHistoryStatus(),notice=historyNotice(status);if(notice)host.append(notice);
+   if(!rows.length){if(!status.parseError)host.append(empty(status.unreadable>0?'No readable saved mock attempts on this device.':'No recent SSC study resources yet.'));if(preview)host.append(link('Open Resume study →',href(kind),'panel-text-link personal-preview-link'));return host}
    const grid=n('div','','ssc-mock-history-grid'),pager=n('div','','ssc-mock-pagination');let page=0;const size=preview?3:10;
    const prev=n('button','Previous history page','quiet-action'),next=n('button','Next history page','quiet-action'),pageLabel=n('span','','muted');for(const b of [prev,next])b.type='button';pageLabel.setAttribute('aria-live','polite');pager.append(prev,pageLabel,next);
    function draw(){
@@ -163,8 +168,8 @@
    const tests=route.seriesMocks||[],first=tests[0],p=dataAPI.profiles.find(x=>x.id===route.series);
    const title=first?.seriesTitle||'SSC mock series',top=n('header','','ssc-mock-series-heading');
    top.append(link('← All SSC test series',href('mocks'),'panel-text-link ssc-mock-back'),n('h1',title),n('p',p.questions+' questions · '+p.minutes+' minutes · +'+p.mark+' correct / −'+p.penalty+' incorrect','muted'));host.append(top);
-   const saved=attempts(route.series),best=mode=>{const scores=saved.filter(a=>a.completedAt!==null&&(a.mode||'strict')===mode&&Number.isFinite(a.result?.score)).map(a=>a.result.score);return scores.length?String(Math.max(...scores)):'—'};
-   host.append(stats([['Published full mocks',number(tests.length)],['Tests attempted',number(saved.length)],['Strict best score',best('strict')],['Flexible best score',best('flexible')]]));
+   const saved=attempts(route.series),historyStatus=savedHistoryStatus(),best=mode=>{const scores=saved.filter(a=>a.completedAt!==null&&(a.mode||'strict')===mode&&Number.isFinite(a.result?.score)).map(a=>a.result.score);return scores.length?String(Math.max(...scores)):'—'};
+   host.append(stats([['Published full mocks',number(tests.length)],[historyStatus.unreadable>0?'Readable attempts':'Tests attempted',historyStatus.parseError?'Unavailable':number(saved.length)],['Strict best score',historyStatus.parseError?'Unavailable':best('strict')],['Flexible best score',historyStatus.parseError?'Unavailable':best('flexible')]]));
    const grid=n('div','','ssc-mock-series-grid');
    for(const m of tests){const item=n('article','','ssc-mock-series-card'),copy=n('div');item.dataset.sscMock=m.id;copy.append(n('h2',m.title),n('p',m.questions+' questions · '+m.minutes+' min · '+(m.questions*m.correctMarks)+' marks','muted'));item.append(copy,link('Open test',E.href('ssc','mocks',{series:route.series,mock:m.id}),'studio-action ssc-mock-entry-action'));grid.append(item)}
    host.append(sectionPanel('Available mock tests',grid),sectionPanel('Mock test history',history('resume',{series:route.series})));return host

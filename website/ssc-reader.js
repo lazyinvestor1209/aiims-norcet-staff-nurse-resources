@@ -53,36 +53,44 @@ function mountMock(host,data,mockId,storage,options={}){
  if(data)S.validate(data);
  host.classList.add('ssc-mock-reader','ssc-practice-reader');
  const m=data?.mocks.find(x=>x.id===mockId),saved=S.load(storage);
+ const historyState=()=>S.historyStatus?S.historyStatus(storage):{valid:saved.length,unreadable:0,parseError:false,blockedNewSaves:false};
  const seriesHref=options.seriesHref||g.SarkariPeExams.href('ssc','mocks');
  const profileFor=a=>a?.profileSnapshot||S.profiles.find(x=>x.id===a?.profileId);
  const profile=m?S.profiles.find(x=>x.id===m.profileId):null;
- let attempt=null,timer=null,index=0,examUI=null,blocked=false,reviewPage=0,listeners=false;
- const protectedSave=()=>{try{S.save(storage,attempt);const stored=S.load(storage).find(a=>a.id===attempt.id);if(!stored)throw Error('Saved attempt unavailable');if(stored.completedAt!==null&&attempt.completedAt===null){attempt=stored;showResult();return false}if(stored.completedAt!==null&&stored.result)attempt=stored;return true}catch(error){const changed=typeof error?.message==='string'&&/another tab|changed|invalid saved|corrupt/i.test(error.message);fail(changed?'This saved attempt has changed or could not be safely restored. Reopen it from test history before continuing.':'Your test could not be saved on this device. Free some browser storage or allow local storage, then reopen your saved attempt.');return false}};
+ let attempt=null,timer=null,index=0,examUI=null,blocked=false,reviewPage=0,listeners=false,lastPersistedElapsed=0,lastPersistedIndex=0;
+ const CLOCK_SAVE_INTERVAL_MS=10000;
+ function noteSaved(){lastPersistedElapsed=Number.isFinite(attempt?.elapsedMs)?attempt.elapsedMs:0;lastPersistedIndex=Number.isInteger(attempt?.lastIndex)?attempt.lastIndex:0}
+ const protectedSave=()=>{try{S.save(storage,attempt);const stored=S.load(storage).find(a=>a.id===attempt.id);if(!stored)throw Error('Saved attempt unavailable');if(stored.completedAt!==null&&attempt.completedAt===null){attempt=stored;showResult();return false}if(stored.completedAt!==null&&stored.result)attempt=stored;noteSaved();return true}catch(error){const unavailable=typeof error?.message==='string'&&/saved mock history is unavailable|existing data was kept/i.test(error.message),changed=typeof error?.message==='string'&&/another tab|changed|invalid saved|corrupt/i.test(error.message);fail(unavailable?'Saved mock history is unavailable. Existing data was kept. Reopen Resume study before continuing.':changed?'This saved attempt has changed or could not be safely restored. Reopen it from test history before continuing.':'Your test could not be saved on this device. Free some browser storage or allow local storage, then reopen your saved attempt.');return false}};
  const clearTimer=()=>{if(timer!==null){g.clearInterval(timer);timer=null}};
- function stop(){clearTimer();if(listeners){document.removeEventListener('visibilitychange',onVisible);g.removeEventListener('pagehide',onLeave);listeners=false}}
+ function stop(){clearTimer();if(listeners){document.removeEventListener('visibilitychange',onVisibility);g.removeEventListener('pagehide',onLeave);listeners=false}}
  function fail(message){blocked=true;stop();examUI=null;const messageNode=el('p',message,'ssc-mock-error');messageNode.setAttribute('role','alert');host.replaceChildren(el('h2','Test unavailable'),messageNode,backLink())}
  function backLink(label='← Back to series'){const a=el('a',label,'panel-text-link ssc-mock-back');a.href=seriesHref;return a}
  function action(label,fn,secondary=false){const b=button(label,fn);b.className='ssc-practice-action'+(secondary?' ssc-practice-secondary':'');return b}
  function saveAndLeave(){if(blocked||!attempt)return;if(attempt.completedAt===null)S.attemptWindow(attempt,Date.now());if(protectedSave()){stop();g.location.assign(seriesHref)}}
- function onVisible(){if(!document.hidden&&host.isConnected&&attempt&&attempt.completedAt===null)tick()}
- function onLeave(){if(attempt&&attempt.completedAt===null&&!blocked){try{S.attemptWindow(attempt,Date.now());S.save(storage,attempt)}catch{}}stop()}
- function attach(){if(!listeners){document.addEventListener('visibilitychange',onVisible);g.addEventListener('pagehide',onLeave);listeners=true}}
+ function clockNeedsSave(w,force=false){
+  // Real mutations persist immediately; this only throttles timer-only writes.
+  // A paused timer has no additional elapsed floor to checkpoint.
+  return Number.isFinite(w?.elapsedMs)&&w.elapsedMs>lastPersistedElapsed&&(force||w.elapsedMs-lastPersistedElapsed>=CLOCK_SAVE_INTERVAL_MS)
+ }
+ function onVisibility(){if(host.isConnected&&attempt&&attempt.completedAt===null)tick(true)}
+ function onLeave(){if(attempt&&attempt.completedAt===null&&!blocked){try{const now=Date.now(),w=S.attemptWindow(attempt,now);if(w.expired){S.finish(attempt,now);S.save(storage,attempt);noteSaved()}else if(clockNeedsSave(w,true)||attempt.lastIndex!==lastPersistedIndex){S.save(storage,attempt);noteSaved()}}catch{/* On unload, leave stored data intact if another tab changed it. */}}stop()}
+ function attach(){if(!listeners){document.addEventListener('visibilitychange',onVisibility);g.addEventListener('pagehide',onLeave);listeners=true}}
  function attemptLink(a){return g.SarkariPeExams.href('ssc','mocks',{series:a.profileId,mock:a.mockId,attempt:a.id})}
  function checkAttempt(a){
   const p=profileFor(a);return a&&p&&p.id===a.profileId&&Array.isArray(p.counts)&&Array.isArray(p.subjects)&&Array.isArray(p.mins)&&Array.isArray(p.qualifying)&&a.family==='ssc'&&a.schema===1&&a.mockId===mockId&&Array.isArray(a.questionOrder)&&a.questionOrder.length===p.counts.reduce((n,x)=>n+x,0)&&a.questionOrder.every(q=>q&&typeof q.id==='string'&&typeof q.text==='string'&&Array.isArray(q.options)&&q.options.length===4&&Number.isInteger(q.answer)&&q.answer>=0&&q.answer<4&&typeof q.rationale==='string')&&a.answers&&Array.isArray(a.marked);
  }
  function setAttempt(a,newRoute=false){
   if(!checkAttempt(a)){fail('This saved attempt could not be restored. Its stored record has not been changed.');return}
-  attempt=a;index=Number.isInteger(a.lastIndex)?a.lastIndex:0;reviewPage=0;
+  attempt=a;index=Number.isInteger(a.lastIndex)?a.lastIndex:0;reviewPage=0;noteSaved();
   if(newRoute){try{g.history.replaceState(null,'',attemptLink(a))}catch{}}
   if(a.completedAt!==null){showResult();return}
-  attach();displayExam();
+  attach();displayExam(undefined,true);
  }
  function showResult(){
   stop();examUI=null;
   let score;try{score=S.finish(attempt,Date.now());if(!protectedSave())return;score=attempt.result||score}catch{fail('This result could not be read. Your stored attempt is unchanged.');return}
   const box=el('section','','ssc-mock-result');box.id='ssc-mock-result';const p=profileFor(attempt),maximum=p.counts.reduce((n,c,i)=>n+(p.qualifying.includes(p.subjects[i])?0:c*p.mark),0);
-  const header=el('header','','ssc-mock-result-heading'),copy=el('div');copy.append(el('p','TEST RESULT','kicker'),el('h2',attempt.mockTitle||attempt.title||m?.title||attempt.mockId),el('p',modeName(attempt)+' · '+formatDate(attempt.completedAt),'muted'));header.append(copy,backLink());box.append(header);
+  const header=el('header','','ssc-mock-result-heading'),copy=el('div'),resultTitle=el('h2',attempt.mockTitle||attempt.title||m?.title||attempt.mockId);resultTitle.tabIndex=-1;copy.append(el('p','TEST RESULT','kicker'),resultTitle,el('p',modeName(attempt)+' · '+formatDate(attempt.completedAt),'muted'));header.append(copy,backLink());box.append(header);
   const totals=el('div','','ssc-mock-result-grid');
   const metric=(label,value,kind='')=>{const item=el('div','','ssc-mock-metric '+kind);item.append(el('span',label),el('strong',String(value)));return item};
   const right=score.right??score.sections.reduce((n,x)=>n+x.right,0),wrong=score.wrong??score.sections.reduce((n,x)=>n+x.wrong,0),blank=score.blank??score.sections.reduce((n,x)=>n+x.blank,0),elapsed=score.elapsedMs??attempt.elapsedMs??Math.max(0,attempt.completedAt-attempt.startedAt);
@@ -103,25 +111,25 @@ function mountMock(host,data,mockId,storage,options={}){
    });
    prev.disabled=reviewPage===0;next.disabled=reviewPage>=pageCount-1;pageLabel.textContent='Page '+(reviewPage+1)+' of '+pageCount;
   }
-  drawReview();
+  drawReview();resultTitle.focus();
  }
- function tick(){
+ function tick(forceClock=false){
   if(blocked||!attempt||!host.isConnected){stop();return}
   if(attempt.completedAt!==null){showResult();return}
   let w;try{w=S.attemptWindow(attempt,Date.now())}catch{fail('The saved timer is invalid. The stored attempt has not been deleted.');return}
   if(w.expired){showResult();return}
-  if(!protectedSave())return;
-  if(!examUI||examUI.section!==w.section||examUI.paused!==w.paused||index<w.first||index>=w.last){displayExam(w);return}
-  updateTimers(w)
+  if(!examUI||examUI.section!==w.section||examUI.paused!==w.paused||index<w.first||index>=w.last){displayExam(w,true);return}
+  updateTimers(w);if(clockNeedsSave(w,forceClock)&&!protectedSave())return;
  }
  function updateTimers(w){
   const overall=clockText(w.remainingMs);
   if(examUI.overall.textContent!==overall)examUI.overall.textContent=overall;
   if(examUI.sectionTime){const sect=clockText(w.sectionRemainingMs);if(examUI.sectionTime.textContent!==sect)examUI.sectionTime.textContent=sect}
  }
- function displayExam(initial){
+ function displayExam(initial,forceClock=false){
   clearTimer();if(!attempt||blocked)return;let w;try{w=initial||S.attemptWindow(attempt,Date.now())}catch{fail('The saved timer could not be restored.');return}
   if(w.expired||attempt.completedAt!==null){showResult();return}
+  const oldUI=examUI,sectionChanged=Boolean(oldUI&&oldUI.section!==w.section);
   if(index<w.first||index>=w.last)index=w.first;
   attempt.lastIndex=index;
   const p=profileFor(attempt),strict=(attempt.mode||'strict')==='strict',shell=el('section','','ssc-mock-exam');shell.dataset.sscMode=strict?'strict':'flexible';
@@ -129,6 +137,7 @@ function mountMock(host,data,mockId,storage,options={}){
   const clockGroup=el('div','','ssc-mock-clocks');
   function makeClock(label,id){const item=el('div','','ssc-mock-clock'),time=el('strong');time.id=id;time.setAttribute('role','timer');time.setAttribute('aria-label',label);time.setAttribute('aria-live','off');item.append(el('span',label),time);clockGroup.append(item);return time}
   const overall=makeClock('Total remaining','ssc-mock-timer'),sectionTime=strict?makeClock('Section remaining','ssc-mock-section-timer'):null;header.append(clockGroup);shell.append(header);
+  if(sectionChanged){const announcement=el('p','Section '+(w.section+1)+' opened: '+subjectName(p.subjects[w.section])+'.','muted ssc-mock-section-status');announcement.setAttribute('role','status');shell.append(announcement)}
   const body=el('div','','ssc-mock-layout'),question=el('section','','ssc-mock-question-pane'),aside=el('aside','','ssc-mock-palette-pane');
   const guest=g.SarkariPeExamInstructions?.guest?.();if(guest)aside.append(guest);
   const sectionStatus=el('p',strict?'Only the current timed section is available. Earlier sections stay locked.':'Navigate freely; pause and resume explicitly.','muted ssc-mock-section-status');
@@ -138,18 +147,18 @@ function mountMock(host,data,mockId,storage,options={}){
   const paletteButtons=new Map();
   for(let j=w.first;j<w.last;j++){const b=button(String(j+1),()=>go(j));b.className='ssc-mock-number';b.dataset.questionIndex=String(j);paletteButtons.set(j,b);palette.append(b)}
   const totals=el('p','','muted ssc-mock-palette-total');aside.append(totals,palette);
-  const controls=el('div','','ssc-mock-controls');
-  if(!strict){const pause=action(w.paused?'Resume timer':'Pause timer',()=>{try{const now=Date.now(),current=S.attemptWindow(attempt,now);if(current.expired){showResult();return}if(current.paused)S.resume(attempt,now);else S.pause(attempt,now);if(protectedSave())displayExam()}catch{fail('Could not update the saved timer.')}},true);controls.append(pause)}
+  const controls=el('div','','ssc-mock-controls');let pauseControl=null;
+  if(!strict){const pause=action(w.paused?'Resume timer':'Pause timer',()=>{try{const now=Date.now(),current=S.attemptWindow(attempt,now);if(current.expired){showResult();return}if(current.paused)S.resume(attempt,now);else S.pause(attempt,now);if(protectedSave())displayExam()}catch{fail('Could not update the saved timer.')}},true);pauseControl=pause;controls.append(pause)}
   controls.append(action('Save and leave',saveAndLeave,true),action('Submit test',()=>{if(g.confirm('Submit this test now? Answers and explanations will become available.'))showResult()}));aside.append(controls);
   if(w.paused){const notice=el('p','Paused. Resume the timer to answer or navigate.','ssc-mock-pause-note');notice.setAttribute('role','status');shell.append(notice)}
   body.append(question,aside);shell.append(body);host.replaceChildren(shell);examUI={section:w.section,paused:w.paused,window:w,overall,sectionTime,question,paletteButtons,totals,shell};
-  paintQuestion(false);updateTimers(w);if(!protectedSave())return;timer=g.setInterval(tick,1000);
+  paintQuestion(!oldUI||sectionChanged?'scroll':false);if(oldUI&&oldUI.paused!==w.paused)pauseControl?.focus({preventScroll:true});updateTimers(w);if((attempt.lastIndex!==lastPersistedIndex||clockNeedsSave(w,forceClock))&&!protectedSave())return;timer=g.setInterval(tick,1000);
  }
  function go(j){
   if(blocked||!attempt)return;
   let w;try{w=S.attemptWindow(attempt,Date.now())}catch{fail('The saved timer could not be restored.');return}
   if(w.expired){showResult();return}if(w.paused)return;
-  if(w.section!==examUI.section){displayExam(w);return}
+  if(w.section!==examUI.section){displayExam(w,true);return}
   if(!S.canUse(attempt,j,Date.now()))return;
   index=j;attempt.lastIndex=j;if(protectedSave())paintQuestion(true)
  }
@@ -167,7 +176,7 @@ function mountMock(host,data,mockId,storage,options={}){
  }
  function updateAnswer(value){
   if(blocked)return;
-  try{const now=Date.now(),w=S.attemptWindow(attempt,now);if(w.expired){showResult();return}if(w.section!==examUI.section){displayExam(w);return}if(w.paused||!S.canUse(attempt,index,now)){refreshChoices();return}
+  try{const now=Date.now(),w=S.attemptWindow(attempt,now);if(w.expired){showResult();return}if(w.section!==examUI.section){displayExam(w,true);return}if(w.paused||!S.canUse(attempt,index,now)){refreshChoices();return}
    S.choose(attempt,index,value,now);if(value!==null)S.recordMockActivity(storage,attempt,index,now);if(protectedSave()){refreshChoices();if(value!==null)g.dispatchEvent(new CustomEvent('ssc-study-progress-change'))}
   }catch{fail('Could not save this answer. Reopen your saved attempt to continue.')}
  }
@@ -182,12 +191,13 @@ function mountMock(host,data,mockId,storage,options={}){
   const options=el('fieldset','','ssc-practice-options');options.append(el('legend','Choose one answer'));options.disabled=paused;
   q.options.forEach((opt,i)=>{const label=el('label','','quiz-option'),input=el('input');input.type='radio';input.name='ssc-mock-choice';input.value=String(i);input.checked=attempt.answers[q.id]===i;input.addEventListener('change',()=>updateAnswer(i));label.append(input,el('span',String.fromCharCode(65+i)+'. '+opt,'ssc-option-text'));options.append(label)});
   const actions=el('div','','ssc-practice-actions');const clear=action('Clear answer',()=>updateAnswer(null),true),mark=action('Mark for review',()=>{
-   try{const now=Date.now(),current=S.attemptWindow(attempt,now);if(current.expired){showResult();return}if(current.section!==examUI.section){displayExam(current);return}if(current.paused||!S.canUse(attempt,index,now))return;S.mark(attempt,index,!attempt.marked.includes(q.id),now);if(protectedSave())refreshChoices()}catch{fail('Could not save the review mark.')}
+   try{const now=Date.now(),current=S.attemptWindow(attempt,now);if(current.expired){showResult();return}if(current.section!==examUI.section){displayExam(current,true);return}if(current.paused||!S.canUse(attempt,index,now))return;S.mark(attempt,index,!attempt.marked.includes(q.id),now);if(protectedSave())refreshChoices()}catch{fail('Could not save the review mark.')}
   },true);mark.disabled=paused;examUI.clear=clear;examUI.mark=mark;actions.append(clear,mark);
   const navigation=el('div','','ssc-practice-navigation'),prev=action('Previous question',()=>go(index-1),true),next=action('Next question',()=>go(index+1));prev.disabled=paused||index<=w.first;next.disabled=paused||index>=w.last-1;navigation.append(prev,next);
-  question.replaceChildren(top,stem,options,actions,navigation);refreshChoices();if(focus)stem.focus({preventScroll:true})
+  question.replaceChildren(top,stem,options,actions,navigation);refreshChoices();if(focus)stem.focus({preventScroll:focus!=='scroll'})
  }
  function openInstructions(){
+  if(historyState().blockedNewSaves){fail('Saved mock history is unavailable. Existing data was kept. No new attempt was started.');return}
   const I=g.SarkariPeExamInstructions;if(!I){fail('Test instructions are unavailable. No attempt was started.');return}
   const uniform=profile.counts.every(n=>n===profile.counts[0])&&profile.mins.every(n=>n===profile.mins[0]);const common={stage:m.stage||'Full mock test',questions:profile.questions,minutes:profile.minutes,correctMarks:profile.mark,penalty:profile.penalty,sections:uniform?profile.counts.length:undefined,sectionQuestions:profile.counts[0],sectionMinutes:profile.mins[0],notice:profile.notice,noticeLabel:'Official SSC examination notice',disclaimer:'Independent exam-style practice; not an official SSC examination, rank or qualification.'};
   const strict={...common,modeLabel:'Strict exam simulation',flexible:false,rules:['Sections run in their official time windows: '+profile.subjects.map((id,i)=>subjectName(id)+' '+profile.counts[i]+' questions / '+profile.mins[i]+' min').join('; ')+'. Only the current section is available; earlier sections cannot be reopened.','Select one answer or leave it blank. Mark for review without revealing any answer.','Saving and leaving does not pause the timer. Resume your exact saved attempt.','Submit manually or when the overall timer expires; then review answers and explanations.']};
@@ -196,15 +206,16 @@ function mountMock(host,data,mockId,storage,options={}){
  }
  if(options.attemptId){
   const selected=saved.find(a=>a.id===options.attemptId&&a.mockId===mockId&&a.profileId===options.seriesId);
-  if(!selected){fail('Saved attempt not found on this device.');return stop}setAttempt(selected);return stop
+  if(!selected){fail(historyState().parseError?'Saved mock history is unavailable. Existing data was kept.':'Saved attempt not found on this device.');return stop}setAttempt(selected);return stop
  }
  if(!m||!profile){fail('This mock is not currently published. Open a saved attempt from Resume study if available.');return stop}
  const top=el('header','','ssc-mock-landing-heading');top.append(backLink(),el('h2',m.title),el('p','Independent exam-style practice · '+profile.questions+' questions · '+profile.minutes+' minutes','muted'));
  const facts=el('div','','ssc-mock-landing-facts');facts.append(el('span','+'+profile.mark+' correct'),el('span','−'+profile.penalty+' incorrect'),el('span','0 unanswered'),el('span',profile.counts.length+' sections'));
- const choices=el('div','','ssc-practice-actions');choices.append(action('Start test',openInstructions));
+ const choices=el('div','','ssc-practice-actions'),historyStatus=historyState(),start=action('Start test',openInstructions);start.disabled=historyStatus.blockedNewSaves;choices.append(start);
  const previous=saved.filter(a=>a.mockId===mockId&&checkAttempt(a)).sort((a,b)=>(b.startedAt||0)-(a.startedAt||0)).find(a=>a.completedAt===null);
  if(previous){const resume=el('a','Resume saved test','panel-text-link ssc-mock-back');resume.href=attemptLink(previous);choices.append(resume)}
  host.replaceChildren(top,facts,choices,el('p','Strict exam simulation or flexible timed practice. The timer starts only after you accept the instructions.','muted'));
+ if(historyStatus.parseError||historyStatus.unreadable>0){const note=el('p',historyStatus.parseError?'Saved mock history is unavailable. Existing data was kept. New attempts are disabled.':'Some saved mock records ('+historyStatus.unreadable+') could not be read and remain stored.','ssc-mock-error');note.setAttribute('role','status');host.append(note)}
  return stop;
 }
 g.SarkariPeSSCReader=Object.freeze({load,mountPractice,mountMock,subjectName,modeName,clockText,formatDate});
