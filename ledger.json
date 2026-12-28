@@ -128,6 +128,48 @@
       "stems": [],
       "topic": "Patient identification"
     },
+    "reel-2026-12-28-20": {
+      "asset_sha256": {
+        "cover.jpg": "5890b58406a13e91affb2cce16ec69033d9ab9edab6c6086b1eab3236f68858f",
+        "reel.mp4": "ab730583d2b77cfefb30bfaf64cc5e7aabb087d9db7b7ed56c81ead72cdc5877"
+      },
+      "caption": "NORCET-style nursing MCQ \u2022 Easy | Nervous System\n\nWhat is the name for the connected, fluid-filled spaces located inside the brain?\nCorrect answer: A. Ventricles. Brain ventricles are the correct answer because they are the interconnected cavities inside the brain that hold cerebrospinal fluid (CSF). Sinusoids are small blood vessels, alveoli are tiny air sacs in the lungs, and bronchioles are small airways, making ventricles the only correct choice for brain cavities.\n\nComment A, B, C or D before the answer reveal. Save this reel and share with a study friend. Follow @sarkaripe.nursing for more. Free nursing practice: sarkaripe.pages.dev (link in bio).\nReference: https://training.seer.cancer.gov/anatomy/nervous/organization/cns.html. Original exam-pattern practice, not an official PYQ.\n#NORCET #StaffNurse #NursingOfficer #SarkariPeNursing",
+      "content_mode": "daily_reel",
+      "eligible_reel_candidates_remaining": 70,
+      "evidence": [
+        {
+          "answer_reveal_seconds": 15,
+          "difficulty": "Easy",
+          "duration_seconds": 27,
+          "links": [
+            "https://training.seer.cancer.gov/anatomy/nervous/organization/cns.html"
+          ],
+          "path": "social_carousel/verified_facts.tsv",
+          "source_blob": "fb081dd91d608683b8c577391bfc2b08cfacefce",
+          "source_locator": "fact:neuro-ventricle"
+        }
+      ],
+      "github_run_id": "52328930307",
+      "local_date": "2026-12-28",
+      "nominal_ist": "20:00",
+      "nominal_slot": false,
+      "owner_comment_id": 8155618909,
+      "permalink_verified": false,
+      "question_generation": {
+        "draft_model": "gemini-3.5-flash-lite",
+        "origin": "gemini-reviewed",
+        "review_model": "gemini-3.1-flash-lite",
+        "source_stem_hash": "d89734053a158711eed1ffdfe5e5f05953cdbc866f5edb3a2324ddced213447a"
+      },
+      "questions": [
+        "fact:neuro-ventricle"
+      ],
+      "status": "reserved",
+      "stems": [
+        "84879af3ae523c61a93c8668d00d886df7fa57325ae200d5835913b48879d93f"
+      ],
+      "trigger": "recover"
+    },
     "reel-test-2026-12-28": {
       "asset_sha256": {
         "cover.jpg": "599a31b53f4ef0fdfeeed8bb82cba058872d230a92fa108e65331ae7a940d5ba",
@@ -170,7 +212,8 @@
     "DSSSB-NO-20190828-S1-108-ADAPT",
     "DSSSB-NO-20190828-S2-123-ADAPT",
     "DSSSB-NO-20190829-S2-172-ADAPT",
-    "f710faaf5ae6d21ff649355f6096dd15f0b45d0afa900ac5e0367d42258469c8"
+    "f710faaf5ae6d21ff649355f6096dd15f0b45d0afa900ac5e0367d42258469c8",
+    "fact:neuro-ventricle"
   ],
   "used_stem_texts": [
     "a cerebrospinal fluid tube is designated for bacterial culture in suspected acute meningococcal meningitis a porter may be delayed which handling plan should the nurse question immediately",
@@ -179,7 +222,9 @@
     "a research programme examines all of an organism s dna including interactions among many genes rather than focusing on one inherited gene alone which field best describes its scope",
     "before fertilization sperm must pass through the hyaluronan rich matrix surrounding the oocyte which sperm associated enzyme helps break down that specific matrix component",
     "the nurse notices that a patient s breastbone and adjacent chest wall curve inward creating a funnel like appearance which anatomical term describes this finding",
+    "what is the name for the connected fluid filled spaces located inside the brain",
     "which recent medication exposure can make candidiasis more likely by disturbing the body s normal microbial balance",
+    "which term describes the fluid filled interconnected cavities inside the brain",
     "which type of lung cell makes surfactant the substance that helps keep a newborn s air sacs open"
   ],
   "used_stems": [
@@ -190,7 +235,9 @@
     "f0416d676555ad01899ba1f6683208cf2f953785e83aba2d8d079187fc1ee184",
     "45a60a1f5f911448f9aa708054dce230b549267c569aec79fce4d7fd0ff1f894",
     "2bdf772fed0e23d3ee35095f00e65494a9a7d19ac379a8c2daff6cc35ab8020b",
-    "3f904c12ecd99903afa6e1d4ab6f2ad3a15b8767afbe2dc921f68645ea6929e9"
+    "3f904c12ecd99903afa6e1d4ab6f2ad3a15b8767afbe2dc921f68645ea6929e9",
+    "84879af3ae523c61a93c8668d00d886df7fa57325ae200d5835913b48879d93f",
+    "d89734053a158711eed1ffdfe5e5f05953cdbc866f5edb3a2324ddced213447a"
   ],
   "version": 1
 }
