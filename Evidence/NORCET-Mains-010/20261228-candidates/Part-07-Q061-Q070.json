@@ -1,0 +1,205 @@
+{
+  "status": "Non-scoring candidate checkpoint; exact final board and independent review pending",
+  "candidates": [
+    {
+      "id": "NM10-061",
+      "d": "M",
+      "chapter": "Neurological-System",
+      "topic": "Fatigue assessment caregiver observations when communication impaired",
+      "stem": "An adult with acquired brain injury has difficulty expressing fatigue. During rehabilitation, the patient's chosen caregiver reports that everyday activities decline substantially later in the day. What additional assessment approach is supported by NICE NG252?",
+      "opts": [
+        "Include the caregiver's observations of fatigue and its fluctuation alongside the patient's own assessment.",
+        "Base the assessment solely on a morning performance test.",
+        "Record fatigue only if the patient can describe it verbally.",
+        "Increase daily therapy duration before exploring the observed decline."
+      ],
+      "rationales": [
+        "Fatigue can fluctuate and patients may struggle to communicate it. With the patient's agreement, observations from people who know them can help the team assess its effect and plan rehabilitation.",
+        "A single morning assessment can miss fatigue that worsens later in the day.",
+        "Communication difficulties do not mean fatigue is absent.",
+        "Increasing therapy without assessing the pattern may worsen symptoms or interrupt rehabilitation."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng252/resources/rehabilitation-for-chronic-neurological-disorders-including-acquired-brain-injury-pdf-66144013706437#page=111"
+    },
+    {
+      "id": "NM10-062",
+      "d": "M",
+      "chapter": "Oncology-and-Palliative-Care",
+      "topic": "Antimuscarinic adverse effects in terminal respiratory secretion treatment",
+      "stem": "A dying adult receives prescribed hyoscine hydrobromide for distressing noisy respiratory secretions. Which adverse effects are particularly important to monitor during the medication trial according to NICE NG31?",
+      "opts": [
+        "Delirium, agitation and excessive sedation.",
+        "New tremor, palpitations and low potassium.",
+        "Diarrhea, abdominal cramping and increased sweating.",
+        "Bradycardia, wheeze and increased secretions."
+      ],
+      "rationales": [
+        "NICE specifically highlights delirium, agitation and excessive sedation during atropine or hyoscine hydrobromide use. Report these findings and review benefit and harm with the team.",
+        "Tremor, palpitations and low potassium are more typical concerns with beta-agonists, not the cited secretion-management warning.",
+        "Hyoscine is antimuscarinic, so the listed increased cholinergic effects are not the characteristic highlighted risks.",
+        "Bradycardia and increased secretions reflect different autonomic effects; they do not match the named side-effect monitoring recommendation."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng31/resources/care-of-dying-adults-in-the-last-days-of-life-pdf-1837387324357#page=19"
+    },
+    {
+      "id": "NM10-063",
+      "d": "E",
+      "chapter": "Mental-Health-Nursing",
+      "topic": "MBCT initial relapse prevention course timing and session count",
+      "stem": "A person in remission from depression is starting a new group mindfulness-based cognitive therapy course focused on relapse prevention. What is the usual course pattern described by NICE NG222?",
+      "opts": [
+        "Eight sessions over two to three months.",
+        "Four sessions over one week.",
+        "Six sessions over six months.",
+        "Twelve weekly sessions over six months."
+      ],
+      "rationales": [
+        "NICE describes a usual course of eight sessions over two to three months, with additional sessions possible during the next year.",
+        "Four sessions over a week is not the usual new group course described.",
+        "Six monthly sessions do not match the stated initial course.",
+        "The guideline's usual initial group format is shorter and uses eight sessions, not twelve."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng222/resources/depression-in-adults-treatment-and-management-pdf-66143832307909#page=63"
+    },
+    {
+      "id": "NM10-064",
+      "d": "M",
+      "chapter": "Psychology-and-Sociology",
+      "topic": "Anticipated challenge plan in depression relapse prevention",
+      "stem": "A person has recovered from an episode of depression and notices that the forthcoming anniversary of a bereavement may be difficult. During relapse-prevention therapy, what strategy helps prepare for this specific future risk?",
+      "opts": [
+        "Agree a concrete plan for coping, support and action if warning signs appear.",
+        "Review past symptoms without making a plan for the upcoming date.",
+        "Wait until symptoms recur before discussing available support.",
+        "End preventive therapy because there are no current depression symptoms."
+      ],
+      "rationales": [
+        "Relapse-prevention therapy can include planning for anticipated challenging events in the coming year, such as anniversaries, with clear warning signs and coping options.",
+        "Reviewing history can help identify vulnerability, but a practical plan addresses the future event.",
+        "Early preparation may help the person recognize worsening symptoms and seek help promptly.",
+        "Remission is a time to strengthen protective strategies, particularly when relapse risk persists."
+      ],
+      "src": "https://www.nice.org.uk/guidance/qs8/resources/depression-in-adults-pdf-58302785221#page=19"
+    },
+    {
+      "id": "NM10-065",
+      "d": "E",
+      "chapter": "Renal-and-Urinary-System",
+      "topic": "BMI alone not basis to exclude kidney transplant",
+      "stem": "An adult undergoing a full kidney transplant evaluation has obesity. The team is reviewing clinical eligibility. Under NICE NG107, which factor should not by itself exclude a person from receiving a kidney transplant?",
+      "opts": [
+        "Body mass index alone.",
+        "A confirmed active contraindication identified by the transplant team.",
+        "Uncontrolled active infection requiring assessment.",
+        "Absence of informed consent for the proposed transplant."
+      ],
+      "rationales": [
+        "NICE advises against exclusion based solely on BMI. The transplant team considers the individual's wider health, risks and preferences during full assessment.",
+        "A genuine contraindication needs clinical consideration and may affect eligibility.",
+        "Active infection may require treatment and specialist review before transplantation.",
+        "Transplantation requires valid consent; a person cannot be treated as eligible for surgery regardless of their decision."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng107/resources/renal-replacement-therapy-and-conservative-management-pdf-66141542991301#page=12"
+    },
+    {
+      "id": "NM10-066",
+      "d": "E",
+      "chapter": "Renal-and-Urinary-System",
+      "topic": "Choice of CAPD and APD for medically appropriate PD",
+      "stem": "An adult has chosen peritoneal dialysis and the renal team considers both manually performed exchanges and automated exchanges medically suitable. Which choice should be offered under NICE NG107?",
+      "opts": [
+        "Continuous ambulatory or automated peritoneal dialysis.",
+        "Continuous ambulatory dialysis only, regardless of preferences.",
+        "Automated peritoneal dialysis only, regardless of home circumstances.",
+        "In-center hemodialysis as the only available modality."
+      ],
+      "rationales": [
+        "The guideline supports offering a choice between CAPD and APD when both are medically appropriate. The patient can discuss practical needs and preferences.",
+        "CAPD is one valid option but it is not the only appropriate choice in the stated case.",
+        "APD may suit some patients but should not automatically replace an informed choice.",
+        "The person has selected suitable peritoneal dialysis; the question concerns choosing its modality."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng107/resources/renal-replacement-therapy-and-conservative-management-pdf-66141542991301#page=12"
+    },
+    {
+      "id": "NM10-067",
+      "d": "M",
+      "chapter": "Nervous-System",
+      "topic": "Flexible energy management in ME/CFS",
+      "stem": "An adult with diagnosed ME/CFS has a prescribed activity plan, but symptoms worsen when activity is increased regularly regardless of how the person feels. Under NICE NG206, what should be reviewed in the plan?",
+      "opts": [
+        "Adjust activity flexibly within current energy limits rather than increasing automatically.",
+        "Continue fixed weekly increases until a normal exercise level is achieved.",
+        "Replace all planned rest with gradually longer exercise periods.",
+        "Use the same activity target each day even when symptoms fluctuate."
+      ],
+      "rationales": [
+        "The guideline supports an individually tailored energy-management approach. Activity may be maintained, adjusted downward when symptoms worsen, or increased only after stability and according to the person's needs.",
+        "Fixed incremental exercise does not account for post-exertional symptom exacerbation and is not the recommended approach.",
+        "Rest can be an important part of managing energy, not something to eliminate automatically.",
+        "A rigid target ignores day-to-day fluctuations and individual tolerability."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng206/chapter/Recommendations"
+    },
+    {
+      "id": "NM10-068",
+      "d": "D",
+      "chapter": "Oncology-and-Palliative-Care",
+      "topic": "Central blinded tumor assessment to reduce outcome bias",
+      "stem": "An oncology randomized trial uses radiographic tumor response as its primary endpoint. Treating teams know which treatment each participant receives because the drugs differ visibly. Which method specifically reduces assessment bias in tumor-response measurement?",
+      "opts": [
+        "Independent central review of imaging by assessors blinded to treatment.",
+        "Stratified randomization based on disease stage at enrollment.",
+        "A larger enrollment target without changing radiology assessment procedures.",
+        "Matching treatment-arm follow-up periods while the same unblinded readers assess scans."
+      ],
+      "rationales": [
+        "An independent blinded central review helps prevent knowledge of treatment allocation from influencing the interpretation of imaging. FDA guidance identifies this as important for tumor-measurement endpoints.",
+        "Stratification can improve balance in major prognostic factors but does not directly remove observer bias during image interpretation.",
+        "A larger sample can improve precision, but systematic assessment bias may persist.",
+        "Equivalent imaging timing helps avoid unequal opportunities to identify progression, but unblinded interpretation can still introduce observer bias."
+      ],
+      "src": "https://www.fda.gov/media/71195/download#page=10"
+    },
+    {
+      "id": "NM10-069",
+      "d": "M",
+      "chapter": "Nutrition-and-Dietetics",
+      "topic": "Reassess renal diet when dialysis modalities change",
+      "stem": "A patient changes from intermittent hemodialysis to peritoneal dialysis. The prior diet and fluid advice was individualized for hemodialysis. Which nutritional approach supports safe transition under NICE NG107?",
+      "opts": [
+        "Arrange an updated dietary and fluid assessment based on current treatment and biochemical findings.",
+        "Keep the earlier diet restriction unchanged until all laboratory results normalize.",
+        "Remove the previous fluid and dietary guidance as soon as peritoneal dialysis starts.",
+        "Use a standard diet for all peritoneal dialysis patients without assessing nutritional status."
+      ],
+      "rationales": [
+        "Dietary and fluid needs can change with modality, biochemical results, nutritional condition and other illnesses. The renal dietitian should reassess rather than automatically carrying forward old restrictions.",
+        "A fixed old prescription may become unsuitable after changing treatments.",
+        "Changing modality does not remove the need for an appropriate nutrition and fluid plan.",
+        "Individual goals and clinical findings differ; uniform restrictions may impair nutrition or fluid balance."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng107/evidence/i-dietary-management-and-fluid-restriction-pdf-235524385620#page=20"
+    },
+    {
+      "id": "NM10-070",
+      "d": "D",
+      "chapter": "Nursing-Research-and-Statistics",
+      "topic": "Multiplicity and false-positive endpoint conclusions",
+      "stem": "A trial reports one statistically significant result among many separately tested secondary endpoints. The primary endpoint was not achieved, and the protocol did not control for multiple comparisons. What statistical limitation should the nurse recognize when reading the report?",
+      "opts": [
+        "The chance of a false-positive finding increases as more endpoints are tested.",
+        "The trial has automatically adjusted its significance threshold by adding more endpoints.",
+        "Multiple endpoints eliminate confounding because each result is independent of allocation.",
+        "The statistically significant secondary result proves the primary endpoint was achieved."
+      ],
+      "rationales": [
+        "Testing many outcomes increases the probability of finding an apparently significant result by chance when multiplicity is not controlled. Interpret exploratory findings cautiously.",
+        "Additional tests do not automatically correct the significance threshold.",
+        "Multiplicity concerns testing and false-positive inference; it does not remove confounding.",
+        "A secondary endpoint result is not proof that a different primary endpoint was achieved."
+      ],
+      "src": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/multiple-endpoints-clinical-trials"
+    }
+  ]
+}
