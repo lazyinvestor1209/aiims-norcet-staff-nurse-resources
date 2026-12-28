@@ -2,7 +2,9 @@
 
 **Priority High. Study-ready, not studied.** [40 original MCQs](../MCQs/16-Bloodborne-and-Hepatitis-Viruses-HIV-40-MCQs.md)
 
-## Hepatitis ko basic level se samjho
+<a name="hepatitis-ko-basic-level-se-samjho"></a>
+
+## Hepatitis basics
 
 Hepatitis is inflammation of the liver. The liver processes bilirubin, produces clotting proteins and plays an important role in metabolism. Inflammation can cause fatigue, nausea, dark urine and jaundice. Not every infected person has symptoms. In acute liver failure, altered consciousness and impaired blood clotting are urgent warning signs. The nurse monitors mental status, hydration, intake and output, bleeding, and ordered laboratory trends. Identifying the cause of viral hepatitis is important because transmission and treatment differ between viruses.
 
