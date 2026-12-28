@@ -89,18 +89,15 @@ scheduling or integration. It is the portable project playbook.
   logo, blue “Pe”, deeper-blue answer panels, mint answer highlight, and
   Instagram handle on every slide. Add compact exam-provenance and difficulty
   badges to question and answer slides.
-- Each carousel uses three distinct, explicitly classified questions. Slides
+- Current question carousels use three distinct, explicitly classified questions. Slides
   1–4 are two question/answer pairs. Slide 5 is always an Easy unanswered
   challenge with four equal options, comment/share/save/follow prompts,
   a directional follow icon, website and Telegram. Never reveal Q3's answer.
   Slide 6 is a dedicated promotional card: verified unique-question count,
   free mocks, daily streaks, save/share CTA, website and social handles.
   Public captions omit the scheduled posting time.
-- Five daily posts contain 15 questions. Alternate 9 Easy / 5 Medium /
-  1 Difficult and 9 Easy / 4 Medium / 2 Difficult, rotating challenge
-  slots, for an exact 60/30/10 mix across two complete days. Unknown or
-  conflicting classifications are excluded; explicit Hard maps to Difficult.
-  If a required difficulty cannot be filled safely, do not post.
+- The 14:00 slot is a concept lesson, with five original visual teaching cards and sixth generic promotional card, not a quiz. Each daily question carousel uses 2 Easy / 1 Medium. Current daily plan is 12 practice questions (8 Easy, 4 Medium) plus one concept. Unknown or conflicting classifications are excluded; no automated Difficult selection or relabelling. Fail closed if required content is exhausted.
+- Permanent slot content rules: 06:00 easy-first MCQs; 11:00 original image-based questions (dedicated mode pending); 14:00 visual concepts (enabled); 18:00 easy-focused MCQs; 22:00 verified official paper/key past-question mode (dedicated mode pending). Until those two modes are enabled, the current 11/22 cards remain explicitly generic practice, not a claim of image or verified PYQ.
 - Prefer independently adapted, source-linked NORCET questions, then other
   government nursing exams, then existing original clinical-reference
   practice honestly marked **NORCET-style practice**. No guessed exam/session,
@@ -117,6 +114,10 @@ scheduling or integration. It is the portable project playbook.
 - The sixth-slide promotion uses the verified unique scoreable-question
   threshold only while its dated brand snapshot is fresh; otherwise it
   displays non-numeric benefits. It never reveals the bonus answer.
+
+## Concept inventory and replenishment
+
+The 14:00 selector reserves each `concept_id` in the existing durable `ledger.json` slot before sending media. It never touches MCQ IDs/stems or reuses a reserved concept. `concept_lessons.py` starts with 10 reviewed, authoritative-source-linked lessons and original illustrations drawn from approved brand primitives. The 10-day readiness check renders all 50 teaching cards plus promotion. Monitor `CONCEPT_RESERVE_LOW` when fewer than three unused lessons remain, notify the maintainer/user and add new verified distinct lessons before exhaustion. Exhausted inventory fails closed; never silently recycle a lesson or pass off an unchecked AI topic as verified.
 
 ## Offline MCQ generation and replenishment
 
@@ -183,7 +184,7 @@ python3 social_carousel/publisher.py --dry-run --slot 6
 This creates six portrait JPEGs, caption and evidence in `social-preview/`.
 No network publishing, repository mutation, or secret is needed for a preview.
 The GitHub pull-request job validates the real bank across 50 slots over ten
-consecutive dates, with 150 unique questions and the exact 60/30/10 mix.
+consecutive dates, with 120 unique practice questions (80 Easy, 40 Medium) and 10 distinct visual concept lessons.
 It also renders every reserve fact as a question/answer pair and every Easy
 fact as an unanswered bonus card.
 
