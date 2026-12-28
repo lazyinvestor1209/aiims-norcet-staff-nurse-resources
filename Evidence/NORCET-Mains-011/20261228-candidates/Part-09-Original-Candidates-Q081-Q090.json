@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM11-081",
+    "d": "M",
+    "chapter": "Nutrition-and-Dietetics",
+    "topic": "Post-pyloric enteral access when upper gastrointestinal function impaired",
+    "stem": "An adult cannot meet nutritional requirements orally. The small intestine works, but upper gastrointestinal dysfunction makes feeding into the stomach unsuitable. The multidisciplinary team is planning tube feeding under NICE CG32. Which route should the nurse expect them to consider?",
+    "opts": [
+      "A feeding tube that delivers nutrition beyond the stomach into the duodenum or jejunum.",
+      "A gastric feeding tube with a larger diameter, irrespective of the upper gastrointestinal dysfunction.",
+      "A peripheral intravenous line used to infuse ordinary enteral formula.",
+      "An oral supplement given without assessing the safety of swallowing."
+    ],
+    "rationales": [
+      "If the intestine is functional but the upper part of the digestive tract cannot be used normally, nutrition can sometimes be delivered below the stomach. The team assesses whether duodenal or jejunal access is appropriate.",
+      "A larger gastric tube does not solve the underlying upper gastrointestinal dysfunction. Gastric delivery may still be unsuitable.",
+      "Enteral formula is for the digestive tract and must never be given intravenously. Intravenous nutritional preparations are specially formulated.",
+      "Oral supplements cannot replace a safe alternative route if oral intake is inadequate or unsafe. Swallowing and nutritional needs must be assessed."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations"
+  },
+  {
+    "id": "NM11-082",
+    "d": "M",
+    "chapter": "Nutrition-and-Dietetics",
+    "topic": "Peripheral PN when expected short course and no other central access requirement",
+    "stem": "The nutrition team estimates that an adult will need intravenous nutrition for ten days. The patient has no other reason for central venous access, and the pharmacy can prepare a formula suitable for peripheral use. Under NICE CG32, which access plan merits consideration?",
+    "opts": [
+      "Parenteral nutrition through a suitable peripheral venous catheter, with appropriate monitoring.",
+      "A central catheter is mandatory whenever any intravenous nutrition is prescribed.",
+      "An enteral feeding tube should be connected directly to a peripheral cannula.",
+      "Delay all nutrition until a central venous line becomes necessary for another condition."
+    ],
+    "rationales": [
+      "A short anticipated course, under two weeks, with no separate central-access need is a reason to consider peripheral parenteral nutrition if the formulation and patient are suitable. The team still monitors veins and metabolic response.",
+      "Not every intravenous nutrition course requires central venous access. The duration, formulation properties and other clinical needs guide the choice.",
+      "An enteral tube and enteral feed must not be connected to a vascular cannula. Only a prescribed intravenous preparation is used for parenteral nutrition.",
+      "The patient has a nutritional indication now. Appropriate access should be planned rather than waiting for an unrelated reason to insert a central line."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations"
+  },
+  {
+    "id": "NM11-083",
+    "d": "M",
+    "chapter": "Nutrition-and-Dietetics",
+    "topic": "Community oral and enteral nutrition monitoring interval conditional on stability",
+    "stem": "A stable adult receiving long-term nutrition through an established enteral tube at home is eating and maintaining weight according to the nutrition team's goals. There have been no recent clinical changes. What usual professional monitoring schedule is supported by NICE CG32 for this community setting?",
+    "opts": [
+      "A review approximately every three to six months, with earlier review if the condition changes.",
+      "Weekly specialist hospital review indefinitely, even if progress is satisfactory.",
+      "No professional review once the family can manage the tube.",
+      "A fixed annual review that cannot be brought forward when clinical status changes."
+    ],
+    "rationales": [
+      "Stable community enteral or oral nutrition support is usually reviewed at intervals of about three to six months. New symptoms, feeding difficulty or changed nutritional needs warrant earlier assessment.",
+      "The guideline does not apply an indefinite weekly review schedule to every stable community enteral patient. Initial home parenteral nutrition has a more intensive pathway.",
+      "Family competence supports safe care but does not remove the need to review nutritional goals and clinical progress.",
+      "A fixed annual interval would fail to follow the recommended schedule and could delay care if the patient's condition changes."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations"
+  },
+  {
+    "id": "NM11-084",
+    "d": "E",
+    "chapter": "Immunology-Allergy-and-Rheumatology",
+    "topic": "Carry and share written drug allergy information at healthcare encounters",
+    "stem": "A patient has been given a written drug-allergy summary after assessment. Which advice should the nurse provide before discharge?",
+    "opts": [
+      "Keep the allergy information accessible and show it when receiving healthcare or medicines.",
+      "Leave the information at home unless another severe allergic reaction occurs.",
+      "Show it only when visiting the specialist who assessed the allergy.",
+      "Stop carrying it as soon as the current course of treatment ends."
+    ],
+    "rationales": [
+      "A patient can help prevent future accidental exposure by carrying the written information and sharing it with healthcare staff whenever medicines or care are being considered.",
+      "Waiting for another reaction misses an important chance to prevent it. The information should be available before a drug is prescribed or given.",
+      "Any clinician or pharmacist who supplies or administers medicines may need the information, not only the original specialist.",
+      "The risk of future exposure is not limited to the current treatment course. The advice remains relevant unless the specialist changes the diagnosis."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229"
+  },
+  {
+    "id": "NM11-085",
+    "d": "E",
+    "chapter": "Professional-Ethics-Law-and-Informatics",
+    "topic": "Distinct visible electronic drug-allergy status versus other adverse drug reactions",
+    "stem": "A hospital reviews the electronic record layout. Currently confirmed drug allergy and ordinary non-allergic adverse reactions are mixed into a single unlabelled note. Which change best follows NICE CG183?",
+    "opts": [
+      "Provide a separately identifiable drug-allergy entry that prescribers can see clearly, while still retaining the other adverse-reaction information.",
+      "Hide all reaction records in free-text admission notes to reduce screen clutter.",
+      "Delete ordinary adverse drug reaction records whenever an allergy is present.",
+      "Use the same undocumented allergy label for every experienced side effect."
+    ],
+    "rationales": [
+      "Drug allergies need a clearly identifiable clinical record so that staff can see and act on them quickly. Other adverse reactions still matter but should be documented distinctly.",
+      "A hidden entry could be overlooked when medicines are prescribed or administered. Clear visibility supports safe prescribing.",
+      "A non-allergic adverse reaction may still influence future drug choice or dose. Removing it loses important safety information.",
+      "Not every medicine side effect is an allergy. Labelling them all identically can mislead clinicians and unnecessarily restrict treatment options."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229"
+  },
+  {
+    "id": "NM11-086",
+    "d": "M",
+    "chapter": "Pharmacology",
+    "topic": "Record dose-exposure chronology for new suspected drug reaction",
+    "stem": "An adult develops a suspected drug allergy. The nurse documents the medicine, strength, formulation, symptoms and time of reaction. The patient remembers that the reaction began only after several scheduled doses. Which further detail should be captured to help the allergy assessment?",
+    "opts": [
+      "The number of doses or days of exposure before symptom onset, together with the administration route.",
+      "The number of doses prescribed for the whole course and the scheduled date of completion, without recording how much exposure preceded the reaction.",
+      "The time the patient collected the medicine and the planned next dose, without confirming when treatment actually began.",
+      "The total quantity dispensed and recommended administration route, without checking the patient's actual route."
+    ],
+    "rationales": [
+      "The pattern of exposure helps specialists judge the possible relationship between a medicine and symptoms. NICE recommends documenting the number of doses or days before onset and how the medicine was given.",
+      "The planned course does not establish when the symptoms followed actual exposure. A patient may have missed doses or stopped early.",
+      "Collecting a prescription does not prove when it was first taken. Actual exposure and timing matter in allergy assessment.",
+      "The prescribed route and quantity may not match what happened. Confirm the route and exposure history to help evaluate the reaction."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229"
+  },
+  {
+    "id": "NM11-087",
+    "d": "D",
+    "chapter": "Hepatobiliary-and-Pancreatic-System",
+    "topic": "MELD monitoring in compensated cirrhosis and complication-risk threshold",
+    "stem": "Two adults are followed for compensated cirrhosis under NICE NG50. Their current Model for End-Stage Liver Disease scores are 11 and 12, respectively; neither has a new emergency symptom. Which planned assessment correctly reflects the guideline?",
+    "opts": [
+      "Calculate MELD at six-month intervals for both; the score of 12 may identify the second patient as having higher complication risk.",
+      "Calculate MELD only after the first episode of ascites, and use 12 to exclude higher complication risk.",
+      "Repeat MELD only in the person scoring 11, since a score of 12 no longer needs follow-up.",
+      "Repeat MELD every two years in both, using 15 as the only recommended higher-risk threshold."
+    ],
+    "rationales": [
+      "NICE recommends regular six-monthly MELD assessment in compensated cirrhosis and suggests a score of at least 12 can identify higher risk of complications. Clinical changes may require additional review before the scheduled reassessment.",
+      "Waiting for ascites would miss useful monitoring while cirrhosis remains compensated. A score of 12 is a higher-risk indicator, not reassurance.",
+      "The higher score does not remove the need for follow-up; it may prompt greater specialist attention.",
+      "The stated monitoring interval and threshold differ from this specific guideline. They should not be confused with thresholds used for other transplant or diagnostic decisions."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng50/resources/cirrhosis-in-over-16s-assessment-and-management-pdf-1837506577093"
+  },
+  {
+    "id": "NM11-088",
+    "d": "E",
+    "chapter": "Oncology-and-Palliative-Care",
+    "topic": "No routine HCC surveillance while receiving end-of-life care",
+    "stem": "An adult with cirrhosis is now receiving agreed end-of-life care. The nurse is reviewing previously scheduled surveillance for hepatocellular carcinoma with the multidisciplinary team. Under NICE NG50, what is appropriate?",
+    "opts": [
+      "Do not continue routine HCC surveillance solely because of the old schedule; focus care on agreed comfort goals.",
+      "Increase routine HCC screening to weekly, regardless of the care goals.",
+      "Continue planned cancer surveillance even when it will not guide appropriate treatment.",
+      "Replace the old surveillance with routine repeated liver biopsy."
+    ],
+    "rationales": [
+      "The guidance excludes people receiving end-of-life care from routine HCC surveillance. The clinical team should focus on care aligned with their preferences and symptom needs; an investigation for a new symptom is a separate decision.",
+      "Increasing surveillance does not follow the recommendation and can add unnecessary burdens.",
+      "Routine surveillance aims to identify disease when detection could change future care. The old appointment schedule alone is not a reason to continue when end-of-life care has been agreed.",
+      "A biopsy is invasive and is not a substitute for the surveillance excluded in this setting."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng50/resources/cirrhosis-in-over-16s-assessment-and-management-pdf-1837506577093"
+  },
+  {
+    "id": "NM11-089",
+    "d": "D",
+    "chapter": "Obstetric-and-Midwifery-Nursing",
+    "topic": "WHO maternal HBV prophylaxis where both viral load and HBeAg testing unavailable",
+    "stem": "A rural maternity programme confirms hepatitis B surface antigen positivity in pregnant women, but neither HBV DNA testing nor hepatitis B e-antigen testing is available. The team is developing a referral protocol using WHO's 2024 HBV recommendations. Which policy is supported as a conditional option in this setting?",
+    "opts": [
+      "Consider specialist-directed tenofovir disoproxil fumarate prophylaxis for all HBsAg-positive pregnant women, in addition to timely infant vaccination.",
+      "Offer prophylaxis only after documenting a viral load of at least 200,000 IU/mL, even though the required test cannot be obtained.",
+      "Give maternal antiviral prophylaxis instead of the newborn hepatitis B vaccine.",
+      "Automatically prescribe tenofovir to every pregnant woman, including those testing negative for HBsAg."
+    ],
+    "rationales": [
+      "Where neither of the two risk-stratifying tests is available, WHO allows consideration of maternal TDF prophylaxis for all women confirmed HBsAg positive. This is a conditional programme option; maternal assessment and infant vaccination remain necessary.",
+      "The viral-load threshold applies to settings with the relevant testing capacity. Insisting on an unavailable result would defeat the specific alternative approach for limited-resource settings.",
+      "Maternal prophylaxis supplements rather than replaces the infant hepatitis B vaccination programme, including a timely birth dose.",
+      "The recommendation is limited to women with confirmed hepatitis B surface antigen positivity. It is not an instruction to give antivirals universally during pregnancy."
+    ],
+    "src": "https://iris.who.int/bitstream/handle/10665/381914/9789240112490-eng.pdf?sequence=1"
+  },
+  {
+    "id": "NM11-090",
+    "d": "D",
+    "chapter": "Hepatobiliary-and-Pancreatic-System",
+    "topic": "Cirrhosis two-year retesting selection for MASLD versus obesity alone",
+    "stem": "A clinic is arranging cirrhosis reassessment under NICE NG50. One adult has metabolic dysfunction-associated steatotic liver disease (MASLD) with advanced liver fibrosis established by an enhanced liver fibrosis test, but cirrhosis has not been diagnosed. Another adult has obesity and type 2 diabetes but no MASLD with advanced fibrosis. Neither has a separate indication for immediate testing. Which scheduled approach fits this guidance?",
+    "opts": [
+      "Retest the first for cirrhosis every two years; obesity and diabetes alone do not justify cirrhosis testing for the second under this recommendation.",
+      "Arrange routine cirrhosis tests every two years for both, solely because either has metabolic risk factors.",
+      "Do not retest the first unless liver blood tests become markedly abnormal; test the second because obesity alone confirms cirrhosis.",
+      "Arrange no future cirrhosis reassessment for either, since neither has a current cirrhosis diagnosis."
+    ],
+    "rationales": [
+      "The guidance recommends two-year retesting for people with MASLD and advanced fibrosis. Obesity or type 2 diabetes without that identified liver condition is not itself sufficient for cirrhosis testing under this recommendation; evaluation for steatotic disease may still be indicated.",
+      "The two patients do not meet the same specified criteria. Metabolic risk factors alone do not establish advanced fibrosis.",
+      "Routine liver blood tests cannot reliably rule out cirrhosis, and obesity does not confirm cirrhosis. Retesting is based on the identified higher-risk liver disease.",
+      "Retesting aims to detect progression before cirrhosis is clinically obvious, so the first patient remains eligible for surveillance."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng50/resources/cirrhosis-in-over-16s-assessment-and-management-pdf-1837506577093"
+  }
+]
