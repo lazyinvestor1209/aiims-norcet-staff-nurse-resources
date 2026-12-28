@@ -1,0 +1,23 @@
+{
+  "id": "NM11-003",
+  "d": "E",
+  "chapter": "Anatomy-and-Physiology",
+  "topic": "Original visual variant of same artery histology objective (one selected only)",
+  "stem": "The schematic shows cross-sections of two blood vessels, X and Y, using the same colors for their wall layers. Which interpretation best identifies the muscular artery?",
+  "opts": [
+    "X, because its middle wall layer is thicker and its inner boundary is wavy.",
+    "Y, because its thinner middle layer and larger oval opening indicate a muscular artery.",
+    "X, because its inner boundary represents a series of one-way valves.",
+    "Y, because the thickest smooth-muscle layer is always outside the vessel wall."
+  ],
+  "rationales": [
+    "X shows the prominent smooth-muscle middle layer and wavy inner boundary characteristic of an arterial section. Veins of comparable size usually have a thinner muscle layer.",
+    "A thinner muscular wall and relatively wider irregular opening are more consistent with a vein in this schematic.",
+    "The wavy inner boundary represents the shape of the arterial lining, not one-way venous valves.",
+    "The muscular layer is the tunica media between the inner lining and outer connective tissue; it is not outside the wall."
+  ],
+  "src": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+  "asset": "../Chapters/Anatomy-and-Physiology/Assets/ibq-mains011-003.svg",
+  "alt": "Two vessel cross sections: X has a thick middle ring, a wavy inner boundary and narrower opening. Y has a thinner middle ring and wider oval opening.",
+  "sourceNote": "Original simplified schematic created independently from general anatomy principles, not a copied textbook or exam figure. One question objective only. Candidate evidence asset not in active Chapters/Assets yet."
+}
