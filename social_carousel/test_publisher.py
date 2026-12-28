@@ -6,7 +6,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 from publisher import (TZ, CRONS, SLOTS, slot_for, test_slot_for, test_confirmed, fresh_state,
                        Meta, stats_for, caption, choose, difficulty_plan, remember_questions,
-                       near_duplicate, simple_words)
+                       near_duplicate, simple_words, existing_slot, prepare_slot)
 from question_bank import extract, fingerprint, normalized_stem, Question
 
 # Synthetic, non-publishable parser fixture; no medical or real exam claim.
@@ -35,6 +35,20 @@ class TestPublisher(unittest.TestCase):
             self.assertEqual(slot_for(t,cron),(f"2026-12-28-{h:02d}",h))
         with self.assertRaises(ValueError): slot_for(dt.datetime(2026,12,28,8,0,tzinfo=TZ),"30 0 * * *")
         with self.assertRaises(ValueError): slot_for(dt.datetime(2026,12,28,6,0,tzinfo=TZ),"unknown")
+    def test_only_regular_crons(self):
+        self.assertEqual(SLOTS,[6,11,14,18,22])
+        with self.assertRaises(ValueError):
+            slot_for(dt.datetime(2026,12,28,10,55,tzinfo=TZ),"25 5 28 12 *")
+    def test_transition_slot_alias(self):
+        data=fresh_state()
+        self.assertIsNone(existing_slot(data,"2026-12-28-11"))
+        for status in ("published","reserved","publishing"):
+            data["slots"]["2026-12-28-10"]={"status":status}
+            self.assertEqual(existing_slot(data,"2026-12-28-11"),"2026-12-28-10")
+            self.assertIsNone(existing_slot(data,"2026-12-29-11"))
+            self.assertIsNone(existing_slot(data,"2026-12-28-14"))
+        data["slots"]["2026-12-28-11"]={"status":"published"}
+        self.assertEqual(existing_slot(data,"2026-12-28-11"),"2026-12-28-11")
     def test_fingerprints(self):
         self.assertEqual(fingerprint("Question 1?"),fingerprint("QUESTION 1"))
         self.assertEqual(len(fresh_state()["used_stems"]),2)
@@ -125,11 +139,31 @@ class TestPublisher(unittest.TestCase):
             daily=Counter()
             for h in SLOTS:
                 plan=difficulty_plan(day,h)
-                self.assertEqual(plan[-1],"Easy")
-                daily.update(plan)
-            self.assertEqual(daily["Easy"],9)
+                if h==14:
+                    self.assertEqual(plan,())
+                else:
+                    self.assertEqual(plan,("Easy","Medium","Easy"))
+                    daily.update(plan)
+            self.assertEqual(daily,{"Easy":8,"Medium":4})
             counts.update(daily)
-        self.assertEqual(counts,{"Easy":18,"Medium":9,"Difficult":3})
+        self.assertEqual(counts,{"Easy":16,"Medium":8})
+
+    def test_concept_slot_bypasses_mcq_picker(self):
+        day=dt.date(2026,12,28)
+        state=fresh_state()
+        with patch("publisher.choose") as quiz, patch("publisher.render_lesson",return_value=[1,2,3,4,5]), patch("publisher.theme.promo",return_value="promo"):
+            chosen,images,cap,meta,evidence=prepare_slot([],state,14,day)
+            quiz.assert_not_called()
+            self.assertEqual(chosen,[])
+            self.assertEqual(images,[1,2,3,4,5,"promo"])
+            self.assertEqual(meta["content_mode"],"concept")
+            self.assertEqual(meta["concept_id"],evidence["id"])
+            self.assertEqual(meta["questions"],meta["stems"])
+            self.assertIn(evidence["source"],cap)
+            self.assertNotIn("Q3",cap)
+            self.assertEqual(state,fresh_state())
+        with self.assertRaises(ValueError): choose([],fresh_state(),14,day)
+
     def test_near_duplicate_history(self):
         a=normalized_stem("Which vitamin is required for normal blood clotting in adults?")
         b=normalized_stem("Which vitamin is required for normal blood clotting in adult patients?")
@@ -148,17 +182,39 @@ class TestPublisher(unittest.TestCase):
                    for i,d in enumerate(plan)]
         excluded=[replace(base,id="unknown",stem="Unknown",difficulty="Unclassified")]
         with patch("publisher.render",side_effect=[["q1","a1"],["q2","a2"]]) as pairs, \
-             patch("publisher.theme.question",return_value="q3") as final:
+             patch("publisher.theme.question",return_value="q3") as final, \
+             patch("publisher.theme.promo",return_value="promo") as promo:
             selected,slides=choose(excluded+questions,fresh_state(),6,day)
             self.assertEqual(selected,questions)
-            self.assertEqual(slides,["q1","a1","q2","a2","q3"])
+            self.assertEqual(slides,["q1","a1","q2","a2","q3","promo"])
+            promo.assert_called_once_with(6,stats_for(day))
             self.assertEqual(pairs.call_count,2)
             final.assert_called_once_with(5,3,questions[2].label,questions[2].stem,
                                          questions[2].options,questions[2].subject,challenge=True,difficulty="Easy")
             self.assertIn("answer to Q3",caption(selected,"2026-12-28-06"))
             self.assertNotIn("2/2",caption(selected,"2026-12-28-06"))
+            self.assertNotIn("06:00 IST",caption(selected,"2026-12-28-06"))
+            self.assertNotIn("2026-12-28",caption(selected,"2026-12-28-06"))
         with patch("publisher.render",return_value=["q","a"]):
             with self.assertRaises(RuntimeError): choose(questions[:2]+excluded,fresh_state(),6,day)
+    def test_six_carousel_children_only(self):
+        api=Meta("fake-secret")
+        urls=[f"https://example.com/{i}.jpg" for i in range(1,7)]
+        with patch.object(api,"call") as call:
+            with self.assertRaises(RuntimeError): api.build("123",urls[:5],"caption")
+            call.assert_not_called()
+        with patch.object(api,"call",side_effect=[{"id":str(i)} for i in range(1,8)]) as call, \
+             patch.object(api,"wait_ready") as ready:
+            self.assertEqual(api.build("123",urls,"caption"),"7")
+            self.assertEqual(call.call_count,7)
+            self.assertEqual(ready.call_count,7)
+            children=call.call_args_list[-1].args[1]["children"]
+            self.assertEqual(children,"1,2,3,4,5,6")
+        from publisher import theme, write_media
+        for st in (stats_for(dt.date(2026,12,28)),None):
+            self.assertEqual(theme.promo(6,st).size,(1080,1350))
+        with TemporaryDirectory() as temp:
+            with self.assertRaises(RuntimeError): write_media([],Path(temp))
     def test_legacy_ledger_blocks_near_duplicate(self):
         base=Question("old","Which vitamin is required for normal blood clotting in adults?",("A","B","C","D"),
                       "A","Explanation.","Tip","AIIMS NORCET 2026","NORCET 2026 · Recall-based",

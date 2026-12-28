@@ -1,6 +1,6 @@
 # SarkariPe Nursing — scheduled carousel publisher
 
-This is a standalone publisher for the previously approved sky-blue five-slide
+This is a standalone publisher for the previously approved sky-blue six-slide
 carousel design. It reads the existing nursing question bank and compiles a curated
 reference-backed Easy/Medium fact reserve offline at runtime. It does not
 modify learner files, the website, existing CI, deployment configuration, or
@@ -13,15 +13,25 @@ Meta's official Instagram API are required.
 | IST | GitHub cron (UTC) |
 |---|---|
 | 06:00 | `30 0 * * *` |
-| 10:00 | `30 4 * * *` |
+| 11:00 | `30 5 * * *` |
 | 14:00 | `30 8 * * *` |
-| 19:00 | `30 13 * * *` |
-| 21:00 | `30 15 * * *` |
+| 18:00 | `30 12 * * *` |
+| 22:00 | `30 16 * * *` |
 
 GitHub's schedule is best-effort, not a precise real-time guarantee. The script
 skips a slot if execution starts over 90 minutes late. Reruns are blocked.
-The owner-approved integration merge triggers a fresh main preview and one
-bootstrap test; explicit manual dispatch is also available for recovery.
+The initial owner-approved integration ran a verified bootstrap test. Workflow
+edits now run preview only; explicit manual dispatch remains available for
+account verification. The verified owner-only backup uses the locked issue
+#800 after a missed nominal slot. Only a newly created owner command
+`recover YYYY-MM-DD HH` for today's IST date, one of 06/11/14/18/22, and a
+slot within 90 minutes can reach publication. The command expires after ten
+minutes; `probe YYYY-MM-DD HH` validates without credentials or publication.
+The backup uses exactly the same existing nominal-slot ledger, pause and
+account gates, and concurrency group; it cannot publish a second carousel.
+For the December 28, 2026 transition only, the historical 10:00 ledger entry
+covers 11:00 (including any ambiguous entry); preserve it without reposting.
+Future dates use the regular 11:00 slot.
 The test replaces the nearest
 slot that day. Subsequent scheduled posts are gated on a durable, verified
 test permalink and are paused if `IG_PUBLISH_ENABLED` is set to `false`.
@@ -54,7 +64,7 @@ test permalink and are paused if `IG_PUBLISH_ENABLED` is set to `false`.
    independently verifies the token's exact account and publishing quota.
    For additional read-only diagnosis, open Actions → **SarkariPe Nursing
    Instagram carousels** → Run workflow on main with `verify_account` true.
-5. The approved merge's bootstrap, or a main dispatch with `publish_test`
+5. The initial approved merge's bootstrap, or a main dispatch with `publish_test`
    true and `verify_account` false, publishes exactly one test
    and verifies its carousel permalink. A durable confirmed test enables
    the next scheduled slots without interactive per-post confirmation unless
@@ -79,15 +89,15 @@ scheduling or integration. It is the portable project playbook.
   logo, blue “Pe”, deeper-blue answer panels, mint answer highlight, and
   Instagram handle on every slide. Add compact exam-provenance and difficulty
   badges to question and answer slides.
-- Each carousel uses three distinct, explicitly classified questions. Slides
+- Current question carousels use three distinct, explicitly classified questions. Slides
   1–4 are two question/answer pairs. Slide 5 is always an Easy unanswered
   challenge with four equal options, comment/share/save/follow prompts,
   a directional follow icon, website and Telegram. Never reveal Q3's answer.
-- Five daily posts contain 15 questions. Alternate 9 Easy / 5 Medium /
-  1 Difficult and 9 Easy / 4 Medium / 2 Difficult, rotating challenge
-  slots, for an exact 60/30/10 mix across two complete days. Unknown or
-  conflicting classifications are excluded; explicit Hard maps to Difficult.
-  If a required difficulty cannot be filled safely, do not post.
+  Slide 6 is a dedicated promotional card: verified unique-question count,
+  free mocks, daily streaks, save/share CTA, website and social handles.
+  Public captions omit the scheduled posting time.
+- The 14:00 slot is a concept lesson, with five original visual teaching cards and sixth generic promotional card, not a quiz. Each daily question carousel uses 2 Easy / 1 Medium. Current daily plan is 12 practice questions (8 Easy, 4 Medium) plus one concept. Unknown or conflicting classifications are excluded; no automated Difficult selection or relabelling. Fail closed if required content is exhausted.
+- Permanent slot content rules: 06:00 easy-first MCQs; 11:00 reviewed original image-based questions (enabled); 14:00 visual concepts (enabled); 18:00 easy-focused MCQs; 22:00 verified official paper/key past-question mode (enabled). No generic content substitute for either slot.
 - Prefer independently adapted, source-linked NORCET questions, then other
   government nursing exams, then existing original clinical-reference
   practice honestly marked **NORCET-style practice**. No guessed exam/session,
@@ -101,9 +111,15 @@ scheduling or integration. It is the portable project playbook.
   published stems are seeded; the cardiovascular bank remains excluded
   because an earlier cardiac post has not been fully reconciled.
   Unrecorded external posts and semantic paraphrases still require review.
-- The compact final-slide promotion links to free practice and Telegram
-  without unverified numerical claims. The older promotional renderer
-  remains available for historical previews but is not used by the selector.
+- The sixth-slide promotion uses the verified unique scoreable-question
+  threshold only while its dated brand snapshot is fresh; otherwise it
+  displays non-numeric benefits. It never reveals the bonus answer.
+
+## Concept inventory and replenishment
+
+The 11:00 selector uses ten original checked SVG diagrams from the active instrument bank, pinned to exact Git blob identities. Inkscape renders only safe local vectors. The 22:00 selector uses exact reviewed official question paper/final-key evidence: national BHU Nursing Officer 2019 independent adaptations first (social only), followed by named Kerala PSC Staff Nurse adaptations pinned to active source files. It never uses generic recalled questions or invents NORCET attribution. Both reserve their stable IDs and question stems before uploading; each diagram asset blob is stored separately. Monitor IMAGE_RESERVE_LOW and PYQ_RESERVE_LOW below three eligible posts and replenish the reviewed pool before exhaustion; no auto-recycling or fallback to a different content format. PYQ readiness reports the actual complete inventory rather than pretending ten days are available.
+
+The 14:00 selector reserves each `concept_id` in the existing durable `ledger.json` slot before sending media. It never touches MCQ IDs/stems or reuses a reserved concept. `concept_lessons.py` starts with 10 reviewed, authoritative-source-linked lessons and original illustrations drawn from approved brand primitives. The 10-day readiness check renders all 50 teaching cards plus promotion. Monitor `CONCEPT_RESERVE_LOW` when fewer than three unused lessons remain, notify the maintainer/user and add new verified distinct lessons before exhaustion. Exhausted inventory fails closed; never silently recycle a lesson or pass off an unchecked AI topic as verified.
 
 ## Offline MCQ generation and replenishment
 
@@ -132,7 +148,7 @@ reference URL.
 
 A separate orphan branch `sarkaripe-social-publisher-state` records non-secret
 slot, question, evidence and publication IDs and the one-time activation gate.
-The scheduler publishes five
+The scheduler publishes six
 public JPEGs on a short-lived orphan ref under
 `sarkaripe-social-media/YYYY-MM-DD-HH`, then provides their public image URLs to
 Meta. After a confirmed publication it deletes only the temporary ref it
@@ -167,10 +183,10 @@ python3 -m unittest discover -s social_carousel -p 'test_*.py' -v
 python3 social_carousel/verify_daily.py
 python3 social_carousel/publisher.py --dry-run --slot 6
 ```
-This creates five portrait JPEGs, caption and evidence in `social-preview/`.
+This creates six portrait JPEGs, caption and evidence in `social-preview/`.
 No network publishing, repository mutation, or secret is needed for a preview.
 The GitHub pull-request job validates the real bank across 50 slots over ten
-consecutive dates, with 150 unique questions and the exact 60/30/10 mix.
+consecutive dates, with 120 unique practice questions (80 Easy, 40 Medium) and 10 distinct visual concept lessons.
 It also renders every reserve fact as a question/answer pair and every Easy
 fact as an unanswered bonus card.
 

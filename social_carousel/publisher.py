@@ -1,4 +1,4 @@
-"""Safe scheduled publishing of five-card SarkariPe Nursing quizzes.
+"""Safe scheduled publishing of six-card SarkariPe Nursing quizzes.
 
 Credentials never enter git, captions, logs, or command-line arguments.
 Live operation is deliberately opt-in and restricted to the verified account.
@@ -10,10 +10,14 @@ from zoneinfo import ZoneInfo
 from urllib import request, parse, error
 from question_bank import load_bank, fingerprint, normalized_stem
 import approved_template as theme
+from recovery_event import event_mode
+from concept_lessons import choose_lesson, render_lesson, lesson_caption
+from image_questions import BANK as IMAGE_BANK, load_images, choose_image, render_image_question
+from verified_pyq import ROWS as VERIFIED_ROWS, load_verified, verified_evidence, eligible_verified, full_posts
 
 ROOT=Path(__file__).resolve().parents[1]
 TZ=ZoneInfo("Asia/Kolkata")
-CRONS={"30 0 * * *":6,"30 4 * * *":10,"30 8 * * *":14,"30 13 * * *":19,"30 15 * * *":21}
+CRONS={"30 0 * * *":6,"30 5 * * *":11,"30 8 * * *":14,"30 12 * * *":18,"30 16 * * *":22}
 SLOTS=list(CRONS.values())
 BRANCH="sarkaripe-social-publisher-state"
 ACCOUNT="sarkaripe.nursing"
@@ -35,6 +39,15 @@ def slot_for(now,cron):
     target=now.replace(hour=h,minute=0,second=0,microsecond=0)
     if not 0<=(now-target).total_seconds()<=90*60: raise ValueError("Outside the 90-minute scheduled delivery window.")
     return f"{target.date().isoformat()}-{h:02d}", h
+
+def existing_slot(data, slot):
+    """Preserve the verified 10 AM publication for the schedule transition day."""
+    slots=data["slots"]
+    if slot in slots:
+        return slot
+    if slot=="2026-12-28-11" and "2026-12-28-10" in slots:
+        return "2026-12-28-10"
+    return None
 
 def test_slot_for(now):
     # The first test replaces today's nearest scheduled slot, avoiding a
@@ -76,14 +89,9 @@ def near_duplicate(a,b):
     return overlap>=.65 and SequenceMatcher(None,a,b,autojunk=False).ratio()>=.90
 
 def difficulty_plan(day,h):
-    # 15 questions/day cannot be divided into fractional MCQs.
-    # In alternating days use 9E/5M/1D and 9E/4M/2D. Rotate the
-    # challenging slots daily, and always keep the comment question Easy.
-    i=SLOTS.index(h); day_number=day.toordinal()
-    special=day_number%len(SLOTS)
-    if i==special: return ("Medium","Difficult","Easy")
-    if day_number%2 and i==(special+1)%len(SLOTS): return ("Easy","Difficult","Easy")
-    return ("Easy","Medium","Easy")
+    # Concept lessons are not MCQs. Practice is easy-first with Q3 Easy.
+    if h not in SLOTS: raise ValueError("Unknown scheduled slot.")
+    return () if h==14 else ("Easy","Medium","Easy")
 
 class State:
     def __init__(self, repo):
@@ -110,7 +118,7 @@ class State:
         finally: self.tmp.cleanup()
 
 class TemporaryMedia:
-    """Publish only the current five JPEGs on a dedicated short-lived ref.
+    """Publish only the current six JPEGs on a dedicated short-lived ref.
 
     No media bytes in the permanent ledger history. Keep the ref when Meta's
     result is uncertain, and delete only our exact ref after confirmed success.
@@ -127,7 +135,7 @@ class TemporaryMedia:
         try:
             run_git(self.path,"switch","--orphan",self.ref.removeprefix("refs/heads/"))
             self.paths=write_media(images,self.path)
-            run_git(self.path,"add","--","1.jpg","2.jpg","3.jpg","4.jpg","5.jpg")
+            run_git(self.path,"add","--",*[p.name for p in self.paths])
             run_git(self.path,"-c","user.name=SarkariPe Publisher","-c","user.email=actions@users.noreply.github.com","commit","-m","[CF-Pages-Skip] Temporary carousel "+slot)
             self.commit=run_git(self.path,"rev-parse","HEAD")
             run_git(self.path,"push","origin",f"HEAD:{self.ref}")
@@ -237,6 +245,7 @@ class Meta:
             time.sleep(5)
         raise RuntimeError("Container processing exceeded two minutes.")
     def build(self,user,urls,caption):
+        if len(urls)!=theme.SLIDE_COUNT: raise RuntimeError("Expected exactly six carousel children.")
         children=[]
         for url in urls:
             result=self.call(user+"/media",{"image_url":url,"is_carousel_item":"true"},True)
@@ -283,12 +292,14 @@ def render(q,order):
             theme.answer(order*2,order,q.label,q.letter,q.options["ABCD".index(q.letter)],
                          simple_words(q.explanation),simple_words(q.tip),q.subject,difficulty=q.difficulty)]
 
-def choose(bank,ledger,h,day):
+def choose(bank,ledger,h,day,initial=None,verified=False,reserved=()):
+    if not difficulty_plan(day,h): raise ValueError("Concept slot must use prepare_slot, not the question picker.")
     used=set(ledger["used_stems"]); ids=set(ledger["used_ids"])
     # Recover old ledgers' stem text from current source material when possible.
     history=historical_stems(ledger,bank)
+    history.update(reserved)
     candidates=[q for q in bank if q.difficulty in ("Easy","Medium","Difficult") and q.stem_hash not in used and q.id not in ids
-                and q.subject.lower()!="cardiovascular system"]
+                and (verified or q.subject.lower()!="cardiovascular system")]
     # Rotate chapters. Avoid a duplicate within one post and check all text fits the approved design.
     subjects=sorted({q.subject for q in candidates})
     if not subjects: raise RuntimeError("No unused eligible classified questions.")
@@ -297,17 +308,25 @@ def choose(bank,ledger,h,day):
     # Prefer actual NORCET-attributed adaptations, then other exam
     # adaptations, then honestly labelled original NORCET-style practice.
     def exam_rank(q):
+        if verified: return 0 if q.exam.startswith("BHU ") else 1
         if q.label=="NORCET-style practice": return 2
         return 0 if re.search(r"\bNORCET\b",q.exam,re.I) else 1
     candidates.sort(key=lambda q:(exam_rank(q),order.index(q.subject),len(q.explanation.split()),q.id))
-    chosen=[]; slides=[]
-    for difficulty in difficulty_plan(day,h):
+    chosen=[]; slides=[]; plan=list(difficulty_plan(day,h))
+    if initial:
+        item,first_slides=initial
+        chosen.append(item); slides.extend(first_slides)
+        history.add(normalized_stem(item.stem)); plan.remove(item.difficulty)
+        # Keep the bonus Easy, including when the image itself is Medium.
+        if plan[-1]!="Easy": plan.reverse()
+    for difficulty in plan:
         for q in candidates:
             if q.difficulty!=difficulty: continue
             stem=normalized_stem(q.stem)
             if any(near_duplicate(stem,previous) for previous in history): continue
             # Avoid same teaching takeaway in one carousel.
             if any(q.id==old.id or q.stem_hash==old.stem_hash or fingerprint(q.tip)==fingerprint(old.tip) for old in chosen): continue
+            if initial and normalized_stem(chosen[0].options['ABCD'.index(chosen[0].letter)]) in normalized_stem(q.stem+' '+q.options['ABCD'.index(q.letter)]): continue
             # Fifth-slide question never receives its correct letter, answer
             # title, explanation, or tip. It is always Easy.
             try:
@@ -318,6 +337,8 @@ def choose(bank,ledger,h,day):
             break
         else:
             raise RuntimeError(f"Insufficient unused, eligible {difficulty} questions that fit the design. No publication.")
+    slides.append(theme.promo(theme.SLIDE_COUNT,stats_for(day)))
+    if len(slides)!=theme.SLIDE_COUNT: raise RuntimeError("Incorrect carousel slide count.")
     return chosen,slides
 
 def caption(questions,slot):
@@ -329,10 +350,63 @@ def caption(questions,slot):
             "💬 What's your answer to Q3? Comment A, B, C or D and tell us why. No answer revealed here. Share with a study friend, save for future revision, and follow @sarkaripe.nursing.\n"
             "Practise more for FREE: https://sarkaripe.pages.dev/ (link in bio)\n"
             "Telegram: https://t.me/sarkaripenursing\n\n"
-            f"Quiz: {slot[:-3]} · {slot[-2:]}:00 IST\n"
             "#NORCET #AIIMSNORCET #StaffNurse #NursingOfficer #SarkariPeNursing")
 
+def prepare_slot(bank,ledger,h,day,root=ROOT):
+    """Return questions, artwork, caption, ledger metadata and preview evidence."""
+    if h==14:
+        lesson=choose_lesson(ledger)
+        slides=render_lesson(lesson)
+        slides.append(theme.promo(theme.SLIDE_COUNT,stats_for(day)))
+        if len(slides)!=theme.SLIDE_COUNT: raise RuntimeError("Incorrect concept slide count.")
+        metadata={"content_mode":"concept","concept_id":lesson["id"],"topic":lesson["topic"],
+                  "questions":[],"stems":[],
+                  "evidence":[{"source":lesson["source_name"],"links":[lesson["source"]]}]}
+        return [],slides,lesson_caption(lesson),metadata,lesson
+    reserved=[normalized_stem(row["stem"]) for row in VERIFIED_ROWS]
+    practice=[q for q in bank if q.path!=IMAGE_BANK.as_posix()]
+    if h==11:
+        items=load_images(root)
+        item=choose_image(items,ledger,historical_stems(ledger,bank),near_duplicate)
+        q=item.question
+        first=[render_image_question(item),theme.answer(2,1,q.label,q.letter,q.options["ABCD".index(q.letter)],
+                simple_words(q.explanation),simple_words(q.tip),q.subject,difficulty=q.difficulty)]
+        chosen,slides=choose(practice,ledger,h,day,initial=(q,first),reserved=reserved)
+        metadata={"content_mode":"image","image_id":q.id,"image_asset":item.asset.as_posix(),
+                  "image_asset_blob":item.asset_blob}
+        cap=caption(chosen,"").replace("NORCET & Staff Nurse MCQ Practice","Original image-based nursing practice",1)
+    elif h==22:
+        pool=load_verified(root)
+        eligible=eligible_verified(pool,ledger,historical_stems(ledger,bank),near_duplicate)
+        if full_posts(eligible)<1:
+            print("PYQ_RESERVE_LOW: No complete unused verified PYQ set; no publication.",flush=True)
+            raise RuntimeError("Insufficient unused verified official-paper/key PYQs.")
+        chosen,slides=choose(eligible,ledger,h,day,verified=True)
+        remaining=full_posts([q for q in eligible if q.id not in {x.id for x in chosen}])
+        if remaining<3: print(f"PYQ_RESERVE_LOW: {remaining} unused complete verified PYQ posts remain.",flush=True)
+        metadata={"content_mode":"verified_pyq","pyq_reserve_posts":remaining}
+        evidence=[verified_evidence(q) for q in chosen]
+        sources="\n".join(f"Q{i}: {e['exam']}, {e['source_item']}." for i,e in enumerate(evidence,1))
+        links="\n".join(dict.fromkeys(url for e in evidence for url in (e["official_paper"],e["official_final_key"])))
+        cap=(f"Verified previous-year nursing concepts | {', '.join(dict.fromkeys(q.exam for q in chosen))}\n\n"
+             "These independently worded practice adaptations are based on authenticated official papers and final answer keys; not verbatim questions.\n"
+             +sources+"\nOfficial paper and final key references:\n"+links+
+             "\n\nSwipe for two answers, then comment A/B/C/D for the bonus Q3. Save and share for revision."
+             "\nFree practice: https://sarkaripe.pages.dev/ | @sarkaripe.nursing\nTelegram: https://t.me/sarkaripenursing"
+             "\n#NursingOfficer #StaffNurse #PreviousYearQuestions #SarkariPeNursing")
+        if len(cap)>2200: raise RuntimeError("Verified source caption exceeds platform limit.")
+        metadata.update({"questions":[q.id for q in chosen],"stems":[q.stem_hash for q in chosen],"evidence":evidence})
+        return chosen,slides,cap,metadata,evidence
+    else:
+        chosen,slides=choose(practice,ledger,h,day,reserved=reserved)
+        metadata={"content_mode":"practice"}
+        cap=caption(chosen,"")
+    metadata.update({"questions":[q.id for q in chosen],"stems":[q.stem_hash for q in chosen],
+              "evidence":[{"path":q.path,"exam":q.exam,"links":q.evidence,"difficulty":q.difficulty} for q in chosen]})
+    return chosen,slides,cap,metadata,[q.__dict__ for q in chosen]
+
 def write_media(slides,folder):
+    if len(slides)!=theme.SLIDE_COUNT: raise RuntimeError("Expected exactly six carousel images.")
     folder.mkdir(parents=True,exist_ok=True)
     paths=[]
     for i,im in enumerate(slides,1):
@@ -363,21 +437,27 @@ def main():
     print("Classified bank entries: "+", ".join(f"{d}: {sum(q.difficulty==d for q in bank)}" for d in ("Easy","Medium","Difficult")),flush=True)
     if opts.dry_run:
         day=opts.date or now.date()
-        chosen,images=choose(bank,fresh_state(),opts.slot,day)
+        chosen,images,cap,metadata,evidence=prepare_slot(bank,fresh_state(),opts.slot,day,root=opts.root)
         write_media(images,opts.output)
-        (opts.output/"caption.txt").write_text(caption(chosen,f"{day.isoformat()}-{opts.slot:02d}"))
-        (opts.output/"evidence.json").write_text(json.dumps([q.__dict__ for q in chosen],indent=2))
-        print("Rendered 5 preview images; no account mutation."); return
+        (opts.output/"caption.txt").write_text(cap)
+        (opts.output/"evidence.json").write_text(json.dumps(evidence,indent=2))
+        print("Rendered 6 preview images; no account mutation."); return
     if os.environ.get("GITHUB_REF")!="refs/heads/main": raise RuntimeError("Live publication requires main.")
     event=os.environ.get("GITHUB_EVENT_NAME")
     if opts.publish_test:
         if event not in ("workflow_dispatch","push"): raise RuntimeError("Test publication requires manual dispatch or approved main integration push.")
         slot,h=test_slot_for(now)
     else:
-        if event!="schedule": raise RuntimeError("Live publication requires schedule or explicit test dispatch.")
+        if event not in ("schedule", "issue_comment"): raise RuntimeError("Live publication requires schedule, verified owner recovery or explicit test dispatch.")
         if os.environ.get("IG_PUBLISH_ENABLED","") not in ("","true"):
             print("Live scheduling paused; no account mutation."); return
-        slot,h=slot_for(now,os.environ.get("IG_CRON",""))
+        if event=="issue_comment":
+            mode,hour=event_mode(now)
+            if mode!="recover": raise RuntimeError("Probe cannot publish.")
+            cron=next((c for c,h in CRONS.items() if h==hour),None)
+            slot,h=slot_for(now,cron)
+        else:
+            slot,h=slot_for(now,os.environ.get("IG_CRON",""))
     if os.environ.get("GITHUB_RUN_ATTEMPT")!="1": raise RuntimeError("Reruns are blocked; use a new dispatch to reconcile a confirmed test.")
     repo_name=os.environ.get("GITHUB_REPOSITORY","")
     if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+",repo_name): raise RuntimeError("Invalid repository name.")
@@ -393,24 +473,24 @@ def main():
                 prior.update(permalink=meta.verified_permalink(prior["media_id"]),test_verified=True)
                 state.save("Verify confirmed test carousel permalink")
             print("Test already published; no duplicate. Post:",prior["permalink"]); return
-        if slot in state.data["slots"]:
-            prior=state.data["slots"][slot]
-            print(f"Slot {slot} already {prior['status']}; will not publish again.")
+        occupied=existing_slot(state.data,slot)
+        if occupied is not None:
+            prior=state.data["slots"][occupied]
+            print(f"Slot {slot} covered by {occupied} ({prior['status']}); will not publish again.")
             if prior["status"]!="published": raise RuntimeError("Prior incomplete/ambiguous slot must be reconciled manually.")
             return
         if any(entry["status"]=="publishing" for entry in state.data["slots"].values()):
             raise RuntimeError("Prior ambiguous publication must be reconciled manually.")
         meta=connected_meta(); user=meta.verify(); meta.verify_quota(user)
         print("Verified exact Instagram account @"+ACCOUNT+" before publication.")
-        chosen,images=choose(bank,state.data,h,now.date()); cap=caption(chosen,slot)
-        entry={"status":"reserved","questions":[q.id for q in chosen],"stems":[q.stem_hash for q in chosen],
-               "evidence":[{"path":q.path,"exam":q.exam,"links":q.evidence,"difficulty":q.difficulty} for q in chosen],"caption":cap}
+        chosen,images,cap,metadata,_=prepare_slot(bank,state.data,h,now.date(),root=opts.root)
+        entry={"status":"reserved",**metadata,"caption":cap}
         state.data["slots"][slot]=entry
         if opts.publish_test: state.data["test_slot"]=slot
-        remember_questions(state.data,chosen,bank)
+        if chosen: remember_questions(state.data,chosen,bank)
         state.save("Reserve "+slot+" before sending media")
         hosted=TemporaryMedia(opts.root,slot,images)
-        urls=[f"https://raw.githubusercontent.com/{repo_name}/{hosted.commit}/{i}.jpg" for i in range(1,6)]
+        urls=[f"https://raw.githubusercontent.com/{repo_name}/{hosted.commit}/{i}.jpg" for i in range(1,theme.SLIDE_COUNT+1)]
         validate_public_images(urls)
         container=meta.build(user,urls,cap)
         # Durable write-ahead intent is mandatory before the only media_publish call.

@@ -1,20 +1,21 @@
 name: SarkariPe Nursing Instagram carousels
 
-# UTC times correspond to 06:00, 10:00, 14:00, 19:00, 21:00 Asia/Kolkata.
+# UTC times correspond to 06:00, 11:00, 14:00, 18:00, 22:00 Asia/Kolkata.
 # Scheduled execution only occurs after this file is merged to the default branch.
 on:
-  # The owner's approved initial merge performs a single bootstrap test after
-  # a fresh main-branch preview; subsequent workflow edits cannot repeat it.
+  # The verified bootstrap is complete. Workflow edits run preview only.
   push:
     branches: [main]
     paths:
       - '.github/workflows/sarkaripe-instagram-carousels.yml'
   schedule:
     - cron: '30 0 * * *'
-    - cron: '30 4 * * *'
+    - cron: '30 5 * * *'
     - cron: '30 8 * * *'
-    - cron: '30 13 * * *'
-    - cron: '30 15 * * *'
+    - cron: '30 12 * * *'
+    - cron: '30 16 * * *'
+  issue_comment:
+    types: [created]
   workflow_dispatch:
     inputs:
       verify_account:
@@ -29,7 +30,7 @@ on:
         description: 'IST slot for dry-run preview (no Instagram write)'
         type: choice
         default: '6'
-        options: ['6', '10', '14', '19', '21']
+        options: ['6', '11', '14', '18', '22']
   pull_request:
     paths:
       - 'social_carousel/**'
@@ -40,7 +41,7 @@ permissions:
 
 jobs:
   preview:
-    if: github.event_name != 'schedule' && !inputs.verify_account && !inputs.publish_test
+    if: github.event_name != 'schedule' && github.event_name != 'issue_comment' && !inputs.verify_account && !inputs.publish_test
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -80,9 +81,25 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
         run: /usr/bin/python3 social_carousel/publisher.py --verify-account
 
+  recovery-gate:
+    if: github.event_name == 'issue_comment' && github.ref == 'refs/heads/main' && github.event.issue.number == 800 && github.event.issue.locked && !github.event.issue.pull_request && github.event.sender.id == 360935507 && github.event.comment.user.id == 360935507 && github.event.comment.author_association == 'OWNER'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      contents: read
+    outputs:
+      mode: ${{ steps.event.outputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify locked owner command (no credentials)
+        id: event
+        run: /usr/bin/python3 social_carousel/recovery_event.py
+
   publish:
-    needs: [preview]
-    if: always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'push' && needs.preview.result == 'success') || (github.event_name == 'schedule' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'workflow_dispatch' && inputs.publish_test && !inputs.verify_account))
+    needs: [preview, recovery-gate]
+    if: always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'schedule' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'issue_comment' && needs.recovery-gate.result == 'success' && needs.recovery-gate.outputs.mode == 'recover' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'workflow_dispatch' && inputs.publish_test && !inputs.verify_account))
     concurrency:
       group: sarkaripe-instagram-publisher
       cancel-in-progress: false
@@ -105,7 +122,7 @@ jobs:
           IG_CRON: ${{ github.event.schedule }}
           IG_TEST_PUBLISH: ${{ inputs.publish_test }}
         run: |
-          if [ "$GITHUB_EVENT_NAME" = "push" ] || [ "$IG_TEST_PUBLISH" = "true" ]; then
+          if [ "$IG_TEST_PUBLISH" = "true" ]; then
             /usr/bin/python3 social_carousel/publisher.py --publish-test
           else
             /usr/bin/python3 social_carousel/publisher.py
