@@ -1,7 +1,8 @@
 # SarkariPe Nursing — scheduled carousel publisher
 
 This is a standalone publisher for the previously approved sky-blue five-slide
-carousel design. It reads only the existing nursing question bank and does not
+carousel design. It reads the existing nursing question bank and compiles a curated
+reference-backed Easy/Medium fact reserve offline at runtime. It does not
 modify learner files, the website, existing CI, deployment configuration, or
 any study automations. It uses no paid model, paid image generator, or paid
 scheduler. A public repository with the standard GitHub-hosted runner and
@@ -104,6 +105,29 @@ scheduling or integration. It is the portable project playbook.
   without unverified numerical claims. The older promotional renderer
   remains available for historical previews but is not used by the selector.
 
+## Offline MCQ generation and replenishment
+
+`verified_facts.tsv` is a curated reserve of original nursing fundamentals
+and exam-pattern Easy and Medium facts. `fact_bank.py` turns the fact cue
+into a question with a fixed template, shuffles four reviewed choices
+deterministically and calculates the matching answer letter. Each row has
+a stable fact ID, explicit difficulty, source key, one correct answer and
+three checked distractors, original plain-English explanation and takeaway.
+The initial reserve contains 71 Easy and 39 Medium facts. The references
+are NIH/NCI SEER training pages and CDC infection-control guidance (US
+guidance explicitly identified where relevant), checked on 2026-12-28.
+These are educational originals, not claimed past-paper questions or
+independently clinician-certified material.
+
+The code needs no external AI model, network calls or paid credentials to
+compile MCQs. It cannot invent unlimited new clinically reliable facts:
+keep adding distinct source-checked facts, or eligible published bank
+questions, to sustain daily publishing. Fact IDs are immutable and use the
+same ledger as the existing question bank. Rewording or reshuffling never
+creates a fresh eligible fact. Source-linked NORCET and other exams keep
+selection priority. Never import a draft simply because it contains a
+reference URL.
+
 ## State, public assets, and failure recovery
 
 A separate orphan branch `sarkaripe-social-publisher-state` records non-secret
@@ -145,11 +169,14 @@ python3 social_carousel/publisher.py --dry-run --slot 6
 ```
 This creates five portrait JPEGs, caption and evidence in `social-preview/`.
 No network publishing, repository mutation, or secret is needed for a preview.
-The GitHub pull-request job validates the real bank across ten slots over two
-consecutive dates, with 30 unique questions and the exact 60/30/10 mix.
+The GitHub pull-request job validates the real bank across 50 slots over ten
+consecutive dates, with 150 unique questions and the exact 60/30/10 mix.
+It also renders every reserve fact as a question/answer pair and every Easy
+fact as an unanswered bonus card.
 
 Official setup references:
 - https://developers.facebook.com/docs/graph-api/reference/user/assigned_instagram_accounts/
 - https://developers.facebook.com/docs/business-management-apis/system-users/install-apps-and-generate-tokens/
 - https://developers.facebook.com/docs/graph-api/reference/shadow-ig-user/content_publishing_limit/
 - https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#onschedule
+

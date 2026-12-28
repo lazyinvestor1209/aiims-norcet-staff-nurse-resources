@@ -1622,6 +1622,11 @@ try:
         expect(mcq).to_be_visible()
         expect(mcq.locator(".unified-pyq-card[data-mode=interactive]").first).to_be_visible()
         assert mcq.locator(".unified-pyq-card").count()<=12
+        # Preserve original identity and within-difficulty ordering, including banks with no Easy items.
+        expect(mcq.locator(".unified-pyq-card[data-mode=interactive]")).to_have_count(12)
+        assert page.evaluate("""()=>{const sample=['medium','difficult','medium','unknown','difficult'].map((difficulty,i)=>({ordinal:i+1,indexed:{difficulty,position:i+1}})),before=JSON.stringify(sample),ordered=chapterPracticeOrder(sample);return ordered.map(x=>x.ordinal).join(',')==='1,3,2,5,4'&&ordered[0]===sample[0]&&JSON.stringify(sample)===before}""")
+        assert page.evaluate("""async()=>{const metrics=await getMetrics(),chapter='Cardiovascular-System',index=await fetch('question-index/'+chapter+'.json?build='+metrics.sourceCommit).then(r=>r.json()),rows=index.sections.mcq.flatMap(bank=>bank.questions.map(indexed=>({indexed,path:bank.path}))).map((r,i)=>({...r,ordinal:i+1})),ordered=chapterPracticeOrder(rows).slice(0,12),cards=[...document.querySelectorAll('#unified-mcq .unified-pyq-card')];return cards.length===ordered.length&&cards.every((card,i)=>card.dataset.sourcePath===ordered[i].path&&card.dataset.questionKey===ordered[i].indexed.fingerprint&&card.querySelector('.unified-pyq-number').textContent==='Question '+(i+1))}""")
+
         expect(mcq.locator(".unified-mcq-resources")).not_to_have_attribute("open","")
         # Compact reader: filters start closed and remain keyboard-reversible.
         expect(mcq.locator("#chapter-question-filters")).to_be_hidden()
