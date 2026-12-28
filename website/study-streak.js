@@ -1,5 +1,5 @@
 'use strict';
-// Local-only study streak: immutable civil dates, no account, network or question identity data.
+// Local-only study streak and answer contributions: immutable civil dates, no account or network.
 (function(root,factory){
  const api=factory();
  if(typeof module==='object'&&module.exports)module.exports=api;
@@ -7,6 +7,72 @@
 })(typeof globalThis==='object'?globalThis:this,function(){
  const DAY_PREFIX='nursing-study-streak-day-v1:';
  const DAY_MS=86400000;
+ // Durable, local-only contribution records. No answer letters or answer keys are stored here.
+ // An immutable civil day accompanies the actual answer instant; later submit/reload never re-dates it.
+ const ANSWER_PREFIX='nursing-study-answer-v1:';
+ function answerFingerprint(q){
+  let h=2166136261;const s=JSON.stringify([q.stem,q.options,q.key]);
+  for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}
+  return (h>>>0).toString(16)+'-'+s.length;
+ }
+ function answerPath(path){return typeof path==='string'&&/^(?:Chapters\/[^/]+\/.+|Mock-Tests\/.+)\.md$/i.test(path)&&!/[?#%\\\u0000-\u001f]/.test(path)&&!path.split('/').some(x=>x==='..'||x==='.')}
+ function validAnswerEvent(event){return event&&dayOrdinal(event.day)!==null&&Number.isFinite(event.at)&&event.at>=0}
+ function captureAnswer(events,q,now=new Date()){
+  if(!Object.hasOwn(events,q.id)){const day=localStudyDay(now);if(day)events[q.id]={day,at:now.getTime()}}
+  return events[q.id]||null;
+ }
+ // Selections from versions without per-answer timestamps are not historical activity evidence.
+ function restoreAnswerEvents(saved,items,selections){
+  const events=Object.create(null);
+  for(const q of items){const prior=saved?.[q.id];if(validAnswerEvent(prior))events[q.id]={day:prior.day,at:prior.at};
+   else if(Object.hasOwn(saved||{},q.id)||['A','B','C','D'].includes(selections?.[q.id]))events[q.id]=null}
+  return events;
+ }
+ function validAnswerRow(row,key){
+  return validAnswerEvent(row)&&answerPath(row.path)&&typeof row.fingerprint==='string'&&/^[0-9a-f]+-\d+$/.test(row.fingerprint)&&typeof row.attemptId==='string'&&row.attemptId.length>0&&(!row.outcome||['correct','incorrect'].includes(row.outcome))&&key===ANSWER_PREFIX+JSON.stringify([row.day,row.path,row.fingerprint]);
+ }
+ function readRecordedAnswers(store){
+  store=resolveStore(store);const out=[];
+  try{for(let i=0;i<(store?.length||0);i++){const key=store.key(i);if(typeof key!=='string'||!key.startsWith(ANSWER_PREFIX))continue;
+   try{const row=JSON.parse(store.getItem(key));if(validAnswerRow(row,key))out.push(row)}catch{}}}catch{}
+  return out;
+ }
+ function saveAnswerEvent(path,q,event,attemptId,{store,outcome}={}){
+  if(!answerPath(path)||!validAnswerEvent(event)||typeof attemptId!=='string'||!attemptId||!q||!Array.isArray(q.options)||!['A','B','C','D'].includes(q.key))return false;
+  store=resolveStore(store);if(!store)return false;
+  const fingerprint=answerFingerprint(q),key=ANSWER_PREFIX+JSON.stringify([event.day,path,fingerprint]);
+  try{
+   let prior=null;try{prior=JSON.parse(store.getItem(key))}catch{}
+   if(!validAnswerRow(prior,key))prior=null;
+   // One contribution per bank/question/day. An older attempt cannot overwrite later activity.
+   if(prior&&(prior.at>event.at||(prior.at===event.at&&prior.attemptId!==attemptId)))return true;
+   const row={day:event.day,at:event.at,path,fingerprint,attemptId};
+   if(['correct','incorrect'].includes(outcome))row.outcome=outcome;
+   else if(prior?.outcome)row.outcome=prior.outcome;
+   const value=JSON.stringify(row);if(store.getItem(key)!==value)store.setItem(key,value);
+   return store.getItem(key)===value;
+  }catch{return false}
+ }
+ function persistAnswerEvents(path,items,events,attemptId,{store,selected,finished=false}={}){
+  let saved=true;
+  for(const q of items){const event=events?.[q.id];if(!validAnswerEvent(event))continue;
+   const answer=selected?.[q.id],outcome=finished&&['A','B','C','D'].includes(answer)?(answer===q.key?'correct':'incorrect'):undefined;
+   if(!saveAnswerEvent(path,q,event,attemptId,{store,outcome}))saved=false;
+  }
+  return saved;
+ }
+ function mergeRecordedAnswers(routine={},store){
+  const rows=readRecordedAnswers(store);if(!rows.length)return routine;
+  const merged={...routine,days:{...routine.days},outcomes:{...routine.outcomes},streakDeferred:{...routine.streakDeferred}};
+  for(const row of rows){const {day,path,fingerprint,outcome}=row;
+   const dayRows=merged.days[day]={...merged.days[day]};dayRows[path]=[...new Set([...(Array.isArray(dayRows[path])?dayRows[path]:[]),fingerprint])];
+   if(outcome){const dayOut=merged.outcomes[day]={...merged.outcomes[day]},bank=dayOut[path]={...dayOut[path]};
+    if(path.startsWith('Mock-Tests/')||!bank[fingerprint]||bank[fingerprint]==='skipped')bank[fingerprint]=outcome}
+   if(Array.isArray(merged.streakDeferred[day]?.[path])){const deferred=merged.streakDeferred[day]={...merged.streakDeferred[day]};deferred[path]=deferred[path].filter(k=>k!==fingerprint)}
+  }
+  return merged;
+ }
+
  const ACTIONS=new Set(['answer','check-in','master-answer','timed-answer','mark-done']);
  function localStudyDay(now=new Date()){
   const d=now instanceof Date?now:new Date(now);
@@ -73,6 +139,7 @@
  }
  // The annual calendar and streak summary use the same actual study-day provenance.
  function studyDayOrdinals(routine,store,upperBound){
+  routine=mergeRecordedAnswers(routine,store);
   const dates=new Set(readRecordedDays(store)),days=routine?.days;
   if(days&&typeof days==='object'&&!Array.isArray(days)){
    for(const day of Object.keys(days))if(dayOrdinal(day)!==null&&answerCount(routine,day,true)>0)dates.add(day);
@@ -110,7 +177,7 @@
   const recentDays=Array.from({length:7},(_,i)=>{
    const n=todayOrd-6+i;return {day:ordinalDay(n),done:unique.has(n),today:n===todayOrd};
   });
-  return {current,longest,today,todayDone:unique.has(todayOrd),solvedToday:answerCount(routine,today),recentDays,travelAhead:latest===todayOrd+1};
+  return {current,longest,today,todayDone:unique.has(todayOrd),solvedToday:answerCount(mergeRecordedAnswers(routine,store),today),recentDays,travelAhead:latest===todayOrd+1};
  }
  function createStudyActivityCalendar(doc,countValue,countLabel){
   const make=(tag,cls,text)=>{const n=doc.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n};
@@ -261,5 +328,5 @@
   section.refreshStudyStreak=refresh;refresh();
   return section;
  }
- return {DAY_PREFIX,localStudyDay,dayOrdinal,ordinalDay,answerCount,readRecordedDays,recordStudyDay,getStudyStreak,getStudyActivityYear,renderStudyStreak};
+ return {DAY_PREFIX,ANSWER_PREFIX,answerFingerprint,restoreAnswerEvents,captureAnswer,saveAnswerEvent,persistAnswerEvents,mergeRecordedAnswers,readRecordedAnswers,localStudyDay,dayOrdinal,ordinalDay,answerCount,readRecordedDays,recordStudyDay,getStudyStreak,getStudyActivityYear,renderStudyStreak};
 });

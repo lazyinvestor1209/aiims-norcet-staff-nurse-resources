@@ -51,7 +51,7 @@
   if(stop||end>=visit.deadline)visit=null;else visit.since=end
  }
  function startVisit(s){visit=null;if(document.visibilityState==='hidden'||!attempt?.timing)return;visit={id:bank[current].id,section:s.index,since:elapsed(attempt),deadline:s.deadline};attempt.timing.questionMs[visit.id]??=0}
- function updateAttempt(){attempt.lastSeen=elapsed(attempt);attempt.current=current;const saved=put(liveKey(record,modeOf(attempt)),attempt);lastTimingSave=Date.now();return saved}
+ function updateAttempt(){attempt.lastSeen=elapsed(attempt);attempt.current=current;const saved=put(liveKey(record,modeOf(attempt)),attempt);if(saved)window.NursingStreak?.persistAnswerEvents?.(record.path,bank,attempt.answerActivity,attempt.id);lastTimingSave=Date.now();return saved}
  function timeInExam(a,p){return Math.max(0,Math.min(p.minutes*60000,elapsed(a)-a.start))}
  function sectionElapsed(duration,p,index){return Math.max(0,Math.min(p.sectionMinutes*60000,duration-index*p.sectionMinutes*60000))}
  function subjectResults(items,a){
@@ -144,8 +144,8 @@
   opening=true;activeMode=practiceMode;say('Loading test…');
   try{await loadPaper(r);say('');if(mode==='history'){if(row.signature!==r.signature){showSummary(row,true);return}showSummary(row);return}
    const saved=get(liveKey(r,practiceMode),null);
-   if(mode==='resume'){if(!validState(saved,r,practiceMode)||saved.finishedAt){drawCatalog();return}attempt=saved;initTiming(attempt,true)}
-   else{if(validState(saved,r,practiceMode)&&!saved.finishedAt){if(!remaining(saved,profile)){attempt=saved;finish();return}if(!confirm('Replace the current unfinished attempt? Completed results are retained.'))return}const now=Date.now();current=0;attempt={id:globalThis.crypto?.randomUUID?.()||String(now)+'-'+Math.random(),signature:r.signature,start:now,lastSeen:now,answers:{},marked:{},...(practiceMode==='flexible'?{mode:'flexible'}:{})};initTiming(attempt);updateAttempt()}
+   if(mode==='resume'){if(!validState(saved,r,practiceMode)||saved.finishedAt){drawCatalog();return}attempt=saved;attempt.answerActivity=window.NursingStreak?.restoreAnswerEvents?.(saved.answerActivity,bank,saved.answers)||{};initTiming(attempt,true)}
+   else{if(validState(saved,r,practiceMode)&&!saved.finishedAt){if(!remaining(saved,profile)){attempt=saved;finish();return}if(!confirm('Replace the current unfinished attempt? Completed results are retained.'))return}const now=Date.now();current=0;attempt={id:globalThis.crypto?.randomUUID?.()||String(now)+'-'+Math.random(),signature:r.signature,start:now,lastSeen:now,answers:{},answerActivity:{},marked:{},...(practiceMode==='flexible'?{mode:'flexible'}:{})};initTiming(attempt);updateAttempt()}
    shownSection=-1;shownQuestion=-1;const sect=sectionAt(attempt,profile);if(!sect){finish();return}const savedPosition=Number.isInteger(attempt.current)&&attempt.current>=sect.first&&attempt.current<=sect.last;current=savedPosition?attempt.current:sect.first;view(exam);drawQuestion();if(mode==='resume'&&!savedPosition&&!exam.hidden){say('Section '+(shownSection+1)+' is open.'+(activeMode==='strict'?' Earlier sections are locked.':''));focusQuestion()}timer=exam.hidden?null:setInterval(tick,500)
   }catch(e){say(e.message||'Unable to open mock test.',true)}finally{opening=false}
  }
@@ -153,7 +153,7 @@
   const saved=get(liveKey(record,modeOf(attempt)),null);
   if(validState(saved,record,modeOf(attempt))&&saved.id===attempt.id){
    if(saved.finishedAt){attempt=saved;showSummary(attempt);return false}
-   if(saved.lastSeen>attempt.lastSeen){attempt=saved;initTiming(attempt,true);visit=null;if(modeOf(attempt)==='flexible'&&Number.isInteger(saved.current))current=saved.current;const s=sectionAt(attempt,profile);if(s&&current>=s.first&&current<=s.last)startVisit(s)}
+   if(saved.lastSeen>attempt.lastSeen){attempt=saved;attempt.answerActivity=window.NursingStreak?.restoreAnswerEvents?.(saved.answerActivity,bank,saved.answers)||{};initTiming(attempt,true);visit=null;if(modeOf(attempt)==='flexible'&&Number.isInteger(saved.current))current=saved.current;const s=sectionAt(attempt,profile);if(s&&current>=s.first&&current<=s.last)startVisit(s)}
   }else if(saved&&saved.id!==attempt.id){clearInterval(timer);timer=null;visit=null;drawCatalog();say('This attempt was changed in another tab.',true);return false}
   return true
  }
@@ -167,7 +167,7 @@
   if(!sync())return;
   const s=sectionAt(attempt,profile);if(!s){finish();return}
   if(s.index!==shownSection||s.index!==expectedSection||current!==expectedQuestion||current<s.first||current>s.last){tick();return}
-  const q=bank[current],now=kind==='answer'?new Date():null;endVisit(elapsed(attempt),true);cb(q);const saved=updateAttempt();if(saved&&kind==='answer'){try{window.NursingStreak?.recordStudyDay?.('master-answer',{now})}catch{/* Streak tracking must never interrupt a timed attempt. */}}startVisit(s);
+  const q=bank[current],now=kind==='answer'?new Date():null;endVisit(elapsed(attempt),true);if(!attempt.answerActivity)attempt.answerActivity=window.NursingStreak?.restoreAnswerEvents?.(null,bank,attempt.answers)||{};const hadActivity=Object.hasOwn(attempt.answerActivity,q.id),activity=now?window.NursingStreak?.captureAnswer?.(attempt.answerActivity,q,now):null;cb(q);const saved=updateAttempt();if(!saved&&!hadActivity)delete attempt.answerActivity[q.id];if(saved&&kind==='answer'&&activity?.day===window.NursingStreak?.localStudyDay?.(now)){try{window.NursingStreak?.recordStudyDay?.('master-answer',{now})}catch{/* Streak tracking must never interrupt a timed attempt. */}}startVisit(s);
   for(const input of exam.querySelectorAll('input[name=answer]'))input.checked=attempt.answers[q.id]===input.value;
   const mark=byId('mark-review');if(mark){mark.textContent=attempt.marked[q.id]?'Remove review mark':'Mark for review';mark.setAttribute('aria-pressed',String(!!attempt.marked[q.id]))}
   const clear=byId('clear-answer');if(clear)clear.disabled=!attempt.answers[q.id];updateSectionEnd(s);
@@ -193,7 +193,7 @@
   const foot=node('div',undefined,'buttons');foot.append(btn(flexible?'Finish practice':'Finish exam',()=>{if(confirm(flexible?'Submit this flexible practice now? Unanswered questions receive zero.':'Submit the entire exam now? You cannot return to it. Unanswered questions receive zero.')&&sync())finish()},'primary'));exam.append(foot)
  }
  function finish(){
-  if(!attempt.finishedAt){endVisit(elapsed(attempt),true);if(attempt.timing){attempt.timing.durationMs=timeInExam(attempt,profile);if(modeOf(attempt)==='strict')attempt.timing.sectionElapsedMs=Object.fromEntries(Array.from({length:profile.sections},(_,i)=>[i,sectionElapsed(attempt.timing.durationMs,profile,i)]))}attempt.finishedAt=Math.min(elapsed(attempt),attempt.start+profile.minutes*60000);attempt.lastSeen=Math.max(attempt.lastSeen,attempt.finishedAt);attempt.outcome=scoreBank(bank,attempt.answers,profile.penalty);const subjects=subjectResults(bank,attempt);if(subjects)attempt.subjects=subjects;const mode=modeOf(attempt),rows=getHistory(record,mode).filter(a=>a.id!==attempt.id);put(historyKey(record,mode),[{...attempt},...rows]);put(liveKey(record,mode),attempt)}
+  if(!attempt.finishedAt){endVisit(elapsed(attempt),true);if(attempt.timing){attempt.timing.durationMs=timeInExam(attempt,profile);if(modeOf(attempt)==='strict')attempt.timing.sectionElapsedMs=Object.fromEntries(Array.from({length:profile.sections},(_,i)=>[i,sectionElapsed(attempt.timing.durationMs,profile,i)]))}attempt.finishedAt=Math.min(elapsed(attempt),attempt.start+profile.minutes*60000);attempt.lastSeen=Math.max(attempt.lastSeen,attempt.finishedAt);attempt.outcome=scoreBank(bank,attempt.answers,profile.penalty);const subjects=subjectResults(bank,attempt);if(subjects)attempt.subjects=subjects;const mode=modeOf(attempt),rows=getHistory(record,mode).filter(a=>a.id!==attempt.id);const historySaved=put(historyKey(record,mode),[{...attempt},...rows]),liveSaved=put(liveKey(record,mode),attempt);if(historySaved||liveSaved)window.NursingStreak?.persistAnswerEvents?.(record.path,bank,attempt.answerActivity,attempt.id,{selected:attempt.answers,finished:true})}
   showSummary(attempt)
  }
  function resultKind(answer,key){return answer===key?'correct':answer?'incorrect':'unanswered'}
