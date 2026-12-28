@@ -8,6 +8,8 @@ on:
       - 'Chapters/**'
       - 'Mock-Tests/**'
       - 'Assets/**'
+      - 'deployment/publication-holds.json'
+      - 'deployment/chapter-landing-examples.json'
       - '.github/workflows/nursing-study-pages.yml'
 # Default-deny: grant permissions only to the job that needs them.
 permissions: {}

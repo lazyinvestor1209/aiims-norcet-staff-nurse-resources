@@ -4,7 +4,7 @@ from functools import partial
 from pathlib import Path
 import json, tempfile
 from threading import Thread
-from urllib.parse import urljoin, urlencode, unquote, urlsplit
+from urllib.parse import urljoin, urlencode, unquote, urlsplit, quote
 from playwright.sync_api import sync_playwright, expect
 
 site = Path(__file__).resolve().parent
@@ -926,7 +926,9 @@ def verify_master_series(page, inventory):
         exam.get_by_role("button",name="Save and leave").click()
         expect(nav).to_be_visible()
         expect(card.get_by_role("button",name="Resume timed attempt")).to_be_visible()
-        expect(exam.locator("#catalog")).to_contain_text("Saving or leaving does not pause the timer.")
+        expect(exam.locator("#catalog")).to_contain_text("Saving or leaving alone does not pause the timer.")
+        expect(exam.locator("#catalog")).to_contain_text("In flexible practice, Pause timer freezes time until you resume.")
+        expect(exam.locator("#catalog")).to_contain_text("Strict simulation never pauses.")
         exam.evaluate("""k=>{let a=JSON.parse(localStorage.getItem(k));a.lastSeen=a.start+45*60000+1000;localStorage.setItem(k,JSON.stringify(a))}""",key)
         exam.reload(wait_until="domcontentloaded")
         expect(card.get_by_role("button",name="Resume timed attempt")).to_be_visible(timeout=30000)
@@ -1120,6 +1122,7 @@ def verify_master_series(page, inventory):
             flex_ctx=page.context.browser.new_context(viewport={"width":390,"height":844},is_mobile=True,has_touch=True,reduced_motion="reduce")
             try:
                 flex_page=flex_ctx.new_page()
+                flex_page.clock.install()
                 weekly_path=exam.locator(".weekly-card-grid [data-paper]").get_attribute("data-paper")
                 flex_rec=next(r for r in records if r["path"]!=weekly_path)
                 asset="Chapters/Perioperative-Nursing/Assets/ibq-pilot-fixture.svg"
@@ -1164,7 +1167,63 @@ def verify_master_series(page, inventory):
                 expect(visual).to_have_attribute("alt","Simple circle with a diagonal line")
                 assert visual.evaluate("e=>e.complete&&e.naturalWidth>0")
                 no_overflow(flex_page)
+                # A paused flexible attempt freezes its persisted clock, not just the displayed digits.
+                pause_key="nursing-master-series-v1:flex:active:"+flex_rec["path"]
                 flex_page.locator("input[name=answer][value="+fixture["firstKey"]+"]").check()
+                flex_page.get_by_role("button",name="Mark for review",exact=True).click()
+                peer=flex_ctx.new_page()
+                try:
+                    peer.route("**/study-metrics.json",lambda route:route.fulfill(json=flex_payload))
+                    peer.route("**/source-cache/"+flex_rec["path"],lambda route:route.fulfill(content_type="text/markdown;charset=utf-8",body=flex_source["bytes"]))
+                    peer.route("**/site-catalog.json",lambda route:route.fulfill(json={"assets":[asset]}))
+                    peer.route("**/media-cache/"+asset,lambda route:route.fulfill(content_type="image/svg+xml",body='<svg xmlns="http://www.w3.org/2000/svg" width="220" height="120"><circle cx="110" cy="60" r="40" fill="none" stroke="black"/></svg>'))
+                    peer.goto(base+"master-series.html",wait_until="domcontentloaded")
+                    peer.locator('#catalog [data-paper="'+flex_rec["path"]+'"]').get_by_role("button",name="Resume flexible practice",exact=True).click()
+                    expect(peer.locator("#exam .question")).to_be_visible()
+                    flex_page.clock.fast_forward(10000)
+                    before_pause=flex_page.evaluate("k=>JSON.parse(localStorage.getItem(k))",pause_key)
+                    # Failure to persist a pause must leave the live clock and questions available.
+                    flex_page.evaluate("""k=>{const original=Storage.prototype.setItem;window.__restorePauseStorage=()=>Storage.prototype.setItem=original;Storage.prototype.setItem=function(key,val){if(key===k)throw new Error('fixture storage denial');return original.call(this,key,val)}}""",pause_key)
+                    try:
+                        flex_page.get_by_role("button",name="Pause timer",exact=True).click()
+                        expect(flex_page.locator("#exam .question")).to_be_visible()
+                        assert flex_page.evaluate("k=>JSON.parse(localStorage.getItem(k)).pausedAt===undefined",pause_key)
+                    finally:
+                        flex_page.evaluate("()=>window.__restorePauseStorage()")
+                    flex_page.get_by_role("button",name="Pause timer",exact=True).click()
+                    expect(flex_page.get_by_role("heading",name="Practice paused",exact=True)).to_be_visible()
+                    expect(flex_page.locator("#exam .question,#exam input[name=answer],#exam .palette")).to_have_count(0)
+                    # The same-origin second tab observes the stored pause and cannot answer stale questions.
+                    expect(peer.get_by_role("heading",name="Practice paused",exact=True)).to_be_visible(timeout=10000)
+                    expect(peer.locator("#exam .question,#exam input[name=answer],#exam .palette")).to_have_count(0)
+                    paused=flex_page.evaluate("k=>JSON.parse(localStorage.getItem(k))",pause_key)
+                    assert paused["id"]==before_pause["id"] and paused["start"]==before_pause["start"]
+                    assert paused["answers"]==before_pause["answers"] and paused["marked"]==before_pause["marked"]
+                    assert paused["clockRevision"]==1 and paused["pausedMs"]==0 and paused["pausedAt"]>=paused["start"]+10000
+                    frozen=flex_page.get_by_role("timer",name="Paused time remaining").inner_text()
+                    flex_page.clock.fast_forward(300000)
+                    expect(flex_page.get_by_role("timer",name="Paused time remaining")).to_have_text(frozen)
+                    expect(peer.get_by_role("timer",name="Paused time remaining")).to_have_text(frozen)
+                finally:
+                    peer.close()
+                flex_page.get_by_role("button",name="Save and leave").click()
+                expect(flex_card.get_by_role("button",name="Resume paused practice",exact=True)).to_be_visible()
+                flex_page.reload(wait_until="domcontentloaded")
+                flex_card.get_by_role("button",name="Resume paused practice",exact=True).click()
+                expect(flex_page.get_by_role("heading",name="Practice paused",exact=True)).to_be_visible()
+                expect(flex_page.get_by_role("timer",name="Paused time remaining")).to_have_text(frozen)
+                flex_page.get_by_role("button",name="Resume timer",exact=True).click()
+                expect(flex_page.locator("#exam .question>p").first).to_have_text("Question 1 of 160")
+                expect(flex_page.locator("input[name=answer][value="+fixture["firstKey"]+"]")).to_be_checked()
+                expect(flex_page.get_by_role("button",name="Remove review mark",exact=True)).to_be_visible()
+                resumed=flex_page.evaluate("k=>JSON.parse(localStorage.getItem(k))",pause_key)
+                assert resumed["start"]==paused["start"] and resumed["id"]==paused["id"]
+                assert resumed["answers"]==paused["answers"] and resumed["marked"]==paused["marked"]
+                assert resumed["clockRevision"]==2 and "pausedAt" not in resumed and resumed["pausedMs"]>=300000
+                frozen_ms=paused["start"]+180*60000+paused["pausedMs"]-paused["pausedAt"]
+                resumed_ms=flex_page.evaluate("k=>{const a=JSON.parse(localStorage.getItem(k));return a.start+180*60000+a.pausedMs-Math.max(Date.now(),a.lastSeen)}",pause_key)
+                assert 0<=frozen_ms-resumed_ms<3000, "Pause/resume must preserve the remaining duration"
+                no_overflow(flex_page)
                 flex_page.get_by_role("button",name="Next section",exact=True).click()
                 expect(flex_page.locator("#exam .question>p").first).to_have_text("Question 41 of 160")
                 expect(flex_page.get_by_role("button",name="Previous",exact=True)).to_be_enabled()
@@ -1209,6 +1268,7 @@ def verify_master_series(page, inventory):
                 flex_page.evaluate("""([k,signature])=>{const now=Date.now();localStorage.setItem(k,JSON.stringify({id:'convert-me',signature,start:now-60000,lastSeen:now,answers:{},marked:{},current:0}))}""",[strict_key,fixture["signature"]])
                 flex_page.reload(wait_until="domcontentloaded")
                 flex_card.get_by_role("button",name="Resume timed attempt").click()
+                expect(flex_page.get_by_role("button",name="Pause timer",exact=True)).to_have_count(0)
                 flex_page.locator("input[name=answer][value="+fixture["firstKey"]+"]").check()
                 before=flex_page.evaluate("k=>JSON.parse(localStorage.getItem(k))",strict_key)
                 flex_page.once("dialog",lambda dialog:dialog.accept())
@@ -1221,7 +1281,19 @@ def verify_master_series(page, inventory):
                 expect(flex_page.locator("#exam .question>p").first).to_have_text("Question 41 of 160")
                 flex_page.get_by_role("button",name="Previous section").click()
                 expect(flex_page.locator("input[name=answer][value="+fixture["firstKey"]+"]")).to_be_checked()
-                flex_page.get_by_role("button",name="Save and leave").click()
+                flex_page.get_by_role("button",name="Pause timer",exact=True).click()
+                expect(flex_page.get_by_role("heading",name="Practice paused",exact=True)).to_be_visible()
+                flex_page.clock.fast_forward(60000)
+                flex_page.get_by_role("button",name="Resume timer",exact=True).click()
+                expect(flex_page.locator("#exam .question")).to_be_visible()
+                final_remaining=flex_page.evaluate("k=>{const a=JSON.parse(localStorage.getItem(k));return a.start+180*60000+a.pausedMs-Math.max(Date.now(),a.lastSeen)}",flex_key)
+                assert final_remaining>0
+                flex_page.clock.fast_forward(int(final_remaining)+1000)
+                expect(flex_page.locator("#results")).to_be_visible()
+                expired=flex_page.evaluate("k=>JSON.parse(localStorage.getItem(k))[0]",flex_history)
+                assert expired["id"]==after["id"] and expired["timing"]["durationMs"]==180*60000
+                assert expired["pausedMs"]>=60000 and "pausedAt" not in expired
+                flex_page.get_by_role("button",name="Back to mock series").click()
                 strict_bytes=flex_page.evaluate("k=>localStorage.getItem(k)",strict_key)
                 # A syntactically parseable external image must be rejected before any attempt writes.
                 flex_payload["masterSeries"]=dict(masters,records=[dict(flex_rec,signature=fixture["badSignature"]) if r["path"]==flex_rec["path"] else r for r in masters["records"]])
@@ -1235,7 +1307,7 @@ def verify_master_series(page, inventory):
                 assert flex_page.evaluate("k=>localStorage.getItem(k)",strict_key)==strict_bytes
             finally:
                 flex_ctx.close()
-            print("Flexible practice: separate result keys, immediate section navigation, persistent overall timer, image prompt allowlist/review and strict state isolation passed.",flush=True)
+            print("Flexible practice: persistent pause/reload, cross-tab guards, storage failure, separate result keys, immediate section navigation, persistent overall timer, image prompt allowlist/review and strict state isolation passed.",flush=True)
     finally:
         ctx.close()
 
@@ -1357,7 +1429,7 @@ def verify_exam_switcher(browser):
             assert page.locator(".exam-family-count[data-family=nursing]").inner_text().replace(",","")==str(expected)+" questions"
             selector=page.get_by_role("combobox",name="Switch exam")
             assert selector.bounding_box()["width"] >= (90 if width<600 else 135),"Exam selector is too narrow"
-            for name in ("Open Nursing","View exam workspace"):
+            for name in ("Open Nursing","Open SSC"):
                 action=page.get_by_role("link",name=__import__("re").compile("^"+name))
                 expect(action).to_be_visible()
                 assert action.bounding_box()["height"] >= 40
@@ -1368,7 +1440,7 @@ def verify_exam_switcher(browser):
             page.wait_for_function("""()=>[...document.querySelectorAll('.exam-chooser-grid img.ts-family-image')].every(img=>img.complete&&img.naturalWidth>0&&img.alt==='')""")
             expect(page.get_by_text("Questions solved today",exact=True)).to_be_visible()
             expect(page.get_by_text("Daily study streak",exact=True)).to_be_visible()
-            expect(page.get_by_text("Coming soon",exact=True)).to_be_visible()
+            expect(page.locator(".exam-family-count[data-family=ssc]")).to_have_text("20 questions")
             # Cross-exam discovery uses real active records and remains read-only.
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Test series",exact=True).click()
             expect(page.get_by_role("heading",name="Test series",exact=True)).to_be_visible(timeout=30000)
@@ -1380,17 +1452,20 @@ def verify_exam_switcher(browser):
             expect(mains.locator(".ts-fact strong").first).to_have_text(str(expected_mains))
             expect(mains.get_by_role("link",name="Open series ›")).to_be_visible()
             expect(page.locator(".ts-card[data-status=upcoming] .ts-open")).to_have_count(0)
-            expect(page.locator(".ts-card[data-series-id=ssc-cgl-tier1]")).to_contain_text("200")
+            expect(page.locator(".ts-card[data-status=upcoming]")).to_have_count(0)
+            expected_series=page.evaluate("""async()=>{const data=await (await fetch(\'./study-metrics.json\')).json();return new Set(data.masterSeries.records.map(r=>r.profile)).size}""")
+            expect(page.locator(".ts-result")).to_have_text(str(expected_series)+" available series")
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"),"Test-series catalog overflow"
             if width<600: assert mains.locator(".ts-open").bounding_box()["height"]>=44,"Catalog CTA target too small"
             page.get_by_role("button",name="SSC",exact=True).click()
             expect(page.locator(".ts-card[data-series-id=norcet-mains-practice]")).to_have_count(0)
+            expect(page.locator(".ts-result")).to_have_text("0 available series")
+            expect(page.get_by_text("No full mock tests are published for this exam yet.",exact=True)).to_be_visible()
+            expect(page.get_by_role("link",name="Practise SSC questions")).to_be_visible()
             page.get_by_role("searchbox",name="Search test series").fill("CGL")
-            expect(page.locator(".ts-card")).to_have_count(2)
-            page.get_by_role("combobox",name="Availability").select_option("available")
             expect(page.locator(".ts-card")).to_have_count(0)
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Home",exact=True).click()
-            expect(page.get_by_text("Coming soon",exact=True)).to_be_visible(timeout=30000)
+            expect(page.locator(".exam-family-count[data-family=ssc]")).to_have_text("20 questions",timeout=30000)
             fixture=page.evaluate("""p=>{const saved=JSON.stringify([{path:p,stem:'Existing saved question fixture'}]), recent=JSON.stringify([{path:p}]);localStorage.setItem('nursing-marks-v1',saved);localStorage.setItem('nursing-recent-v1',recent);localStorage.setItem('nursing-completion-v1','{}');const day=localDay(),routine=JSON.stringify({days:{[day]:{[p]:['fixture-one','fixture-two']}},banks:{},outcomes:{[day]:{[p]:{'fixture-one':'correct','fixture-two':'incorrect'}}}});localStorage.setItem('nursing-routine-v1',routine);return {saved,recent,routine}}""",sample)
             page.reload(wait_until="domcontentloaded")
             expect(page.get_by_text("Existing saved question fixture",exact=True)).to_be_visible(timeout=30000)
@@ -1402,7 +1477,8 @@ def verify_exam_switcher(browser):
             expect(page.get_by_role("heading",name="SSC Preparation")).to_be_visible()
             expect(page.get_by_text("Existing saved question fixture",exact=True)).to_have_count(0)
             expect(page.locator("#daily-study .daily-total strong")).to_have_text("0 MCQs")
-            expect(page.locator(".hero-mock-series")).to_contain_text("0 published tests · Coming soon")
+            expect(page.locator(".hero-mock-series")).to_contain_text("0 published tests")
+            expect(page.locator(".ssc-hero-description")).to_contain_text("Full mock tests are not yet published.")
             # The SSC mock card must sit below the title with a normal-width text column.
             geometry=page.evaluate("""()=>{const hero=document.querySelector('.ssc-hero'),heading=hero.querySelector('h1'),mock=hero.querySelector('.hero-mock-series'),copy=mock.querySelector('.ssc-mock-copy'),arrow=mock.querySelector('.ssc-mock-arrow'),side=hero.querySelector('.studio-hero-side'),r=e=>{const b=e.getBoundingClientRect();return {x:b.x,y:b.y,w:b.width,h:b.height,right:b.right,bottom:b.bottom}};return {heading:r(heading),hero:r(hero),mock:r(mock),copy:r(copy),arrow:r(arrow),side:r(side),children:mock.children.length,columns:getComputedStyle(mock).gridTemplateColumns}}""")
             assert geometry["children"]==2,"Duplicate mock icon displaced SSC hero text"
@@ -1444,7 +1520,15 @@ def verify_exam_switcher(browser):
                 expect(page.locator("#metrics .streak-year-day[data-day='"+union["ssc"]+"']")).to_have_attribute("data-status","done")
             expect(page.locator(".exam-family-count[data-family=nursing]")).to_have_count(0)
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Library",exact=True).click()
-            expect(page.get_by_text("No published topics yet. SSC study resources are coming soon.")).to_be_visible()
+            expect(page.get_by_role("link",name="Arithmetic",exact=False).first).to_be_visible()
+            page.get_by_role("link",name="Arithmetic",exact=False).first.click()
+            expect(page.locator("#ssc-question-reader")).to_be_visible()
+            expect(page.locator("#ssc-question-reader")).to_contain_text("Question 1 / 20")
+            page.locator("#ssc-question-reader input[type=radio]").nth(2).check()
+            page.get_by_role("button",name="Check answer",exact=True).click()
+            expect(page.locator("#ssc-question-reader .quiz-feedback")).to_contain_text("Correct")
+            assert page.evaluate("()=>JSON.parse(localStorage.getItem('sarkaripe-exam:ssc:practice:v1')).some(r=>r.id==='ssc:arith-p01-001'&&r.correct)")
+            assert page.evaluate("localStorage.getItem('nursing-routine-v1')")==fixture["routine"]
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"),"SSC workspace overflow"
             page.goto(base,wait_until="domcontentloaded")
             expect(page.locator("html")).to_have_attribute("data-exam","ssc")
@@ -2109,7 +2193,6 @@ try:
             ("Chapters/Nursing-Foundations/MCQs/Nursing-Foundations-Topic-Wise-MCQ-Index.md","mcq"),
             ("Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-Test-Plan.md","mock"),
             ("Chapters/Nursing-Foundations/Previous-Year-Questions/Nursing-Foundations-Previous-Year-Questions-Index.md","pyq"),
-            ("Chapters/Respiratory-System/External-Practice-MCQs/README.md","external"),
         ]:
             page.goto(base+"?"+urlencode({"doc":scoped_path}))
             ready(page)
@@ -2120,8 +2203,6 @@ try:
             group=page.locator(".index-resource-group")
             group.locator(":scope > summary").click()
             assert group.locator(".index-link-list a[href]").evaluate_all("(els,kind)=>els.every(a=>{const p=new URL(a.href).searchParams.get('doc');return p&&indexLinkKind(p,getResourceMeta(p))===kind})",kind), scoped_path
-            if kind=="external":
-                expect(group.locator(".index-link-list a[href*=Medical-Surgical-Test-01-Imported-60]")).to_be_visible()
             no_overflow(page)
         map_path="Chapters/Anatomy-and-Physiology/Concepts/Anatomy-and-Physiology-Topic-Coverage-Map.md"
         page.goto(base+"?"+urlencode({"doc":map_path}))
@@ -3103,6 +3184,33 @@ try:
         assert motion_page.evaluate("dailyStudyStats(loadRoutine(),currentStudyMarks(),localDay()).total")==50
         motion_ctx.close()
         print("Saved check-in, distinct challenge/goal crossing, no repeated answer or refresh motion passed.",flush=True)
+        # Native editorial excerpts and catalog use exact active source records.
+        native_inventory=json.loads((site/"study-metrics.json").read_text(encoding="utf-8"))
+        native_samples=json.loads((site.parent/"deployment/chapter-landing-examples.json").read_text(encoding="utf-8"))["examples"]
+        assert set(native_samples)=={c["id"] for c in native_inventory["chapters"] if c["id"]!="General-Knowledge-and-Aptitude"}
+        for width,height in [(1440,900),(390,844)]:
+            native_ctx=browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce")
+            native_page=native_ctx.new_page()
+            for chapter,item in native_samples.items():
+                native_page.goto(base+"nursing/"+chapter.lower()+"/",wait_until="domcontentloaded")
+                expect(native_page.locator(".study-example")).to_be_visible()
+                expect(native_page.locator(".study-example ol > li")).to_have_text(item["options"])
+                expect(native_page.locator(".study-example")).to_contain_text(item["stem"])
+                native_page.locator(".study-example summary").click()
+                expect(native_page.locator(".study-example details p").first).to_have_text(item["answer"]+". "+item["options"]["ABCD".index(item["answer"])])
+                expect(native_page.locator(".study-example details p").nth(1)).to_have_text(item["why"])
+                expect(native_page.locator(".study-example").get_by_role("link",name="Practise the full question bank",exact=True)).to_have_attribute("href","../../?doc="+quote(item["path"],safe=""))
+                expect(native_page.locator(".study-example").get_by_role("link",name=item["source"],exact=True)).to_have_attribute("href",item["url"])
+                no_overflow(native_page)
+            native_page.goto(base+"norcet/mock-tests/",wait_until="domcontentloaded")
+            expect(native_page.locator("h1")).to_have_text("Free NORCET mock tests")
+            expect(native_page.locator("a[href*='master-series.html?paper=']")).to_have_count(native_inventory["masterSeries"]["banks"])
+            expect(native_page.locator('link[rel="canonical"]')).to_have_attribute("href","https://sarkaripe.pages.dev/norcet/mock-tests/")
+            no_overflow(native_page)
+            native_page.goto(base+"master-series.html",wait_until="domcontentloaded")
+            expect(native_page.locator(".rank-preview")).to_have_count(0)
+            native_ctx.close()
+            print(f"Native source-checked examples: {len(native_samples)} chapters and full mock catalog at {width}x{height}.",flush=True)
         # Audit each chapter landing page from the checked-out candidate, not moving main.
         inventory=json.loads((site/"study-metrics.json").read_text(encoding="utf-8"))
         for width,height in [(1440,900),(390,844)]:
@@ -3180,24 +3288,45 @@ try:
                 audit_page.wait_for_function("""()=>Array.from(document.querySelectorAll('.review-card img')).some(i=>i.src.endsWith('ibq-pilot-001.svg')&&i.complete&&i.naturalWidth===640)""",timeout=30000)
                 no_overflow(audit_page)
                 print(f"Image practice cold-load reservation, neutral alt, learning and timed review passed at {width}x{height}.",flush=True)
-            # External practice: read the checked-out candidate, never unpublished main.
-            external_folder="Chapters/Respiratory-System/External-Practice-MCQs/"
-            audit_page.goto(base+"?"+urlencode({"doc":external_folder}),wait_until="domcontentloaded")
+            # Exact publication holds: retained local history; no raw source or active quiz.
+            held=inventory["publicationHolds"]
+            assert held["slots"]==90 and held["scoreable"]==30 and 0<=held["uniqueStemsExcluded"]<=30
+            assert len(held["paths"])==20 and len(held["draftPaths"])==16 and held["draftSlots"]==240
+            assert any(r["path"].endswith("/Eye-and-ENT-Nursing-Mock-Test-01-120-MCQs.md") and r["slots"]==120 for c in inventory["chapters"] for r in c["records"])
+            assert all(r["path"] not in held["paths"] for c in inventory["chapters"] for r in c["records"])
+            audit_page.goto(base+"?"+urlencode({"doc":"Chapters/Respiratory-System/README.md"}),wait_until="domcontentloaded")
             ready(audit_page)
-            expect(audit_page.locator("#reader-title")).to_have_text("External Practice Tests")
-            expect(audit_page.locator("#sections a[data-study-section=External-Practice-MCQs]")).to_have_attribute("aria-current","page")
-            expect(audit_page.locator(".file-card")).to_have_count(3)
-            no_overflow(audit_page)
-            audit_page.goto(base+"?"+urlencode({"doc":"Chapters/Respiratory-System/External-Practice-MCQs/Respiratory-High-Yield-External-Test-03-30.md"}),wait_until="domcontentloaded")
-            ready(audit_page)
-            expect(audit_page.locator("#practice[data-scoreable=true]")).to_be_visible()
-            expect(audit_page.locator("#practice")).to_contain_text("30 questions available for practice.")
-            no_overflow(audit_page)
-            audit_page.goto(base+"?"+urlencode({"doc":"Chapters/Respiratory-System/External-Practice-MCQs/New-Heights-Academy-External-Test-02-50-Answer-Companion.md"}),wait_until="domcontentloaded")
-            ready(audit_page)
-            expect(audit_page.locator("#practice")).to_have_count(0)
-            no_overflow(audit_page)
-            print(f"External practice candidate category, 30-question quiz and read-only companion passed at {width}x{height}.",flush=True)
+            expect(audit_page.locator("#content")).not_to_contain_text("60 imported MCQs")
+            expect(audit_page.locator("#sections a[data-study-section=External-Practice-MCQs]")).to_have_count(0)
+            held_test=next(p for p in held["paths"] if p.endswith("External-Test-03-30.md"))
+            audit_page.evaluate("""p=>{localStorage.setItem('nursing-attempt-v1:'+p,JSON.stringify({signature:'retained-test',selected:{Q1:'A'},finished:false}));saveHistoryRow({path:p,id:'publication-hold-fixture',mode:'timed',score:1,percentage:10,total:30,correct:2,wrong:3,skipped:25,completedAt:1})}""",held_test)
+            held_history=audit_page.evaluate("""p=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>k.includes(p)||k.includes(encodeURIComponent(p))))""",held_test)
+            assert held_history
+            eye_plan="Chapters/Eye-and-ENT-Nursing/Mock-Tests/Eye-and-ENT-Nursing-Mock-Test-Plan.md"
+            plan_source=audit_page.request.get(base+"source-cache/"+eye_plan)
+            assert plan_source.ok and "Not yet published" in plan_source.text() and "Eye-and-ENT-Nursing-Mock-Test-01-120-MCQs.md" in plan_source.text()
+            assert "Original-Only-Draft-Q" not in plan_source.text()
+            for draft_path in held["draftPaths"]:
+                assert audit_page.request.get(base+"source-cache/"+draft_path).status==404
+                assert audit_page.request.get(base+"question-bank-cache/"+draft_path+".json").status==404
+            for held_path in [p for p in held["paths"] if p not in held["draftPaths"]]+held["folderAliases"]+[p.rstrip("/") for p in held["folderAliases"]]+held["draftPaths"][:1]+held["draftPaths"][-1:]:
+                audit_page.goto(base+"?"+urlencode({"doc":held_path}),wait_until="domcontentloaded")
+                expect(audit_page.locator("#status")).to_have_text("Temporarily unavailable",timeout=30000)
+                expect(audit_page.locator("[data-publication-hold=true]")).to_be_visible()
+                expect(audit_page.locator("[data-publication-hold=true]")).to_contain_text("This resource is temporarily unavailable")
+                expect(audit_page.locator("[data-publication-hold=true] > p").first).to_be_visible()
+                expect(audit_page.get_by_role("link",name="Open chapter practice MCQs")).to_be_visible()
+                expect(audit_page.locator("#reader .reader-layout")).to_be_hidden()
+                expect(audit_page.locator("#practice")).to_have_count(0)
+                if held_path==held_test:
+                    expect(audit_page.locator("[data-publication-hold=true]")).to_contain_text("2 correct")
+                    expect(audit_page.locator("[data-publication-hold=true]")).to_contain_text("unfinished attempt")
+                if held_path in held["paths"]:
+                    assert audit_page.request.get(base+"source-cache/"+held_path).status==404
+                    assert audit_page.request.get(base+"question-bank-cache/"+held_path+".json").status==404
+                no_overflow(audit_page)
+            assert audit_page.evaluate("""p=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>k.includes(p)||k.includes(encodeURIComponent(p))))""",held_test)==held_history
+            print(f"Exact publication holds: 90 slots / 30 scoreable removed from active counts; local attempt and history retained at {width}x{height}.",flush=True)
 
             # Versioned Informatics bank: preserve old path, original attempts and saved questions.
             legacy_path="Chapters/Professional-Ethics-Law-and-Informatics/MCQs/08-Electronic-Medication-Administration-and-Barcode-Safety-16-MCQs.md"

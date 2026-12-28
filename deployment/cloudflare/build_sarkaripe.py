@@ -70,7 +70,7 @@ def brand(site):
 
 
 def add_search_console_verification(site):
-    """Add ownership proof only to the main Cloudflare artifact, not source HTML."""
+    """Add ownership proof to the main artifact homepage and its exam landing."""
     if os.environ.get("CF_PAGES") != "1" or os.environ.get("CF_PAGES_BRANCH") != "main":
         return
 
@@ -82,7 +82,10 @@ def add_search_console_verification(site):
             return html
         return head + "  " + SEARCH_CONSOLE_TAG + "\n</head>" + rest
 
-    rewrite(Path(site) / "index.html", transform)
+    # The unauthenticated root route opens the all-exam landing. Keep the
+    # same existing ownership proof on both the entry and final page.
+    for name in ("index.html", "exams.html"):
+        rewrite(Path(site) / name, transform)
 
 
 def main():

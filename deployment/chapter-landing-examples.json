@@ -1,0 +1,532 @@
+{
+  "schema": 1,
+  "sourceChecked": "2026-12-28",
+  "editor": "SarkariPe editorial project",
+  "examples": {
+    "Nursing-Foundations": {
+      "path": "Chapters/Nursing-Foundations/MCQs/04B-Patient-Identification-and-Procedure-Safety-28-MCQs.md",
+      "blob": "592d8c6f4e96b9575115c68ba4ec232324ea03a0",
+      "stem": "A patient changes beds after a ward transfer. Which identifier must not be used as a substitute for a person-specific identifier?",
+      "options": [
+        "Hospital record number",
+        "Bed number",
+        "Date of birth",
+        "Registered full name"
+      ],
+      "answer": "B",
+      "why": "The bed describes a location, not a person. A hospital record number, date of birth or registered name may identify the patient under an approved procedure, but a second approved identifier is still required. A bed may be reassigned after a transfer, so relying on it risks treating the wrong person.",
+      "source": "Joint Commission: two patient identifiers",
+      "url": "https://www.jointcommission.org/en/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463"
+    },
+    "Pharmacology": {
+      "path": "Chapters/Pharmacology/MCQs/01-Pharmacokinetics-Foundations-20-MCQs.md",
+      "blob": "37e76b749085ac1cfdc7ef5eecc5408e637e40eb",
+      "stem": "Two formulations contain the same drug dose. Formulation X delivers 60% of the dose unchanged into systemic circulation and formulation Y delivers 30%. Which statement is correct?",
+      "options": [
+        "X has twice the systemic bioavailability of Y",
+        "Y has twice the systemic bioavailability of X",
+        "Both have identical bioavailability",
+        "X necessarily has twice the receptor affinity"
+      ],
+      "answer": "A",
+      "why": "Compare the fraction of each equal dose reaching the bloodstream: 60 ÷ 30 = 2. X provides twice the systemic bioavailability of Y. This does not establish receptor binding or a doubled clinical response, and equal doses need not produce equal bloodstream exposure.",
+      "source": "FDA: bioavailability studies",
+      "url": "https://www.fda.gov/media/157685/download"
+    },
+    "Infection-Control-and-Microbiology": {
+      "path": "Chapters/Infection-Control-and-Microbiology/MCQs/03A-Standard-Precautions-and-Safe-Patient-Care-30-MCQs.md",
+      "blob": "71b0077d2056eb07d14cafdc32c82160e9c67a9e",
+      "stem": "A nurse prepares an IV injection beside a sink used to wash contaminated equipment. Which change addresses the main infection risk?",
+      "options": [
+        "Use sterile gloves but keep the same location",
+        "Prepare the dose earlier and store it on the sink",
+        "Move preparation to a designated clean area away from splash sources",
+        "Cover the sink with a towel during preparation"
+      ],
+      "answer": "C",
+      "why": "Splash droplets may contaminate clean supplies, syringes or vials. Preparing medicines in a separate, designated clean space away from sinks addresses that source of contamination. Gloves, early preparation and covering the sink do not establish a clean medication preparation area.",
+      "source": "CDC: preventing unsafe injection practices",
+      "url": "https://www.cdc.gov/injection-safety/hcp/clinical-safety/"
+    },
+    "Cardiovascular-System": {
+      "path": "Chapters/Cardiovascular-System/MCQs/Cardiovascular-Additional-Clinical-MCQs-56.md",
+      "blob": "188919fb525026d91f7e7ba51a0192fd45e67a3d",
+      "stem": "A patient has a stroke volume of 42 mL and a heart rate of 110/min. What is the estimated cardiac output?",
+      "options": [
+        "4.62 L/min",
+        "2.62 L/min",
+        "0.462 L/min",
+        "46.2 L/min"
+      ],
+      "answer": "A",
+      "why": "Stroke volume tells you how much blood leaves one ventricle with each beat. Multiply 42 mL by 110 beats per minute to get 4,620 mL/min, then divide by 1,000 to convert to 4.62 L/min. B is not the product of the given numbers; C is ten times too small and D ten times too large. Checking units prevents a misplaced decimal from changing the estimate.",
+      "source": "Cardiovascular physiology laboratory study: cardiac output equation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3747785/"
+    },
+    "Respiratory-System": {
+      "path": "Chapters/Respiratory-System/MCQs/Adult-Obstructive-Sleep-Apnea-Easy-20-MCQs.md",
+      "blob": "9084827b0652f4bf7ab031297d6642659cbdcb40",
+      "stem": "A formal sleep-study report for an adult with suspected obstructive sleep apnea includes an apnea–hypopnea index (AHI). What does this measure describe?",
+      "options": [
+        "The oxygen flow rate prescribed for the patient",
+        "Total number of hours the patient sleeps each week",
+        "The average number of breathing pauses and reductions in breathing per hour of sleep",
+        "The number of medicines taken before bedtime"
+      ],
+      "answer": "C",
+      "why": "The AHI estimates how often breathing stops or becomes significantly reduced while a person sleeps. The sleep team uses this rate with symptoms and other test findings. Oxygen flow is a treatment measurement, not the event count. Total weekly sleeping hours and medicine counts also do not measure the frequency of breathing problems.",
+      "source": "NICE NG202: definitions of apnea and hypopnea index",
+      "url": "https://www.nice.org.uk/guidance/ng202/resources/obstructive-sleep-apnoeahypopnoea-syndrome-and-obesity-hypoventilation-syndrome-in-over-16s-pdf-66143711375557#page=48"
+    },
+    "Emergency-and-Critical-Care-Nursing": {
+      "path": "Chapters/Emergency-and-Critical-Care-Nursing/MCQs/21-Drowning-Recognition-and-Emergency-Care-Easy-20-MCQs.md",
+      "blob": "29788af11561892ab2b5cd7fa132e2f22957e9eb",
+      "stem": "Why is cardiac arrest after drowning commonly different in origin from a sudden primary cardiac arrest?",
+      "options": [
+        "It usually begins with a fracture",
+        "It is always caused by a shockable cardiac rhythm",
+        "Severe lack of oxygen is commonly the precipitating problem",
+        "It is caused by a high blood glucose level in all patients"
+      ],
+      "answer": "C",
+      "why": "Submersion may stop effective breathing, so oxygen delivery to tissues falls before the heart stops. That is why trained resuscitation after drowning places special importance on breathing support. A fracture is not the usual cause. Shockable rhythms can occur but are not present in every case, and a high blood glucose level is not the general cause of drowning-related arrest.",
+      "source": "American Heart Association: 2025 resuscitation special circumstances, drowning",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation/"
+    },
+    "Child-Health-Nursing": {
+      "path": "Chapters/Child-Health-Nursing/MCQs/21-Developmental-Dysplasia-of-the-Hip-Easy-20-MCQs.md",
+      "blob": "77c3e377265c5754723b127ac443b6c3399b730b",
+      "stem": "What is the main problem in developmental dysplasia of the hip (DDH) in an infant?",
+      "options": [
+        "The foot and ankle are fixed in an inward-turned position",
+        "The hip ball and socket do not develop or fit normally; the socket may be shallow even when the hip is clinically stable",
+        "The knee joint is unstable because the kneecap does not track normally",
+        "The thigh bone breaks during infancy"
+      ],
+      "answer": "B",
+      "why": "The upper end of the thigh bone sits inside the hip socket. In DDH this joint develops abnormally; the socket may be poorly formed even without obvious looseness, and some hips become displaced. The foot and ankle finding in A describes a different problem, C concerns the knee, and D describes a fracture rather than abnormal hip development. Clinical assessment and follow-up are important.",
+      "source": "AAOS guideline: infant developmental dysplasia of the hip",
+      "url": "https://www.aaos.org/globalassets/quality-and-practice-resources/pddh/pddh_cpg_final.pdf#page=29"
+    },
+    "Obstetric-and-Midwifery-Nursing": {
+      "path": "Chapters/Obstetric-and-Midwifery-Nursing/MCQs/01-Antenatal-Care-20-MCQs.md",
+      "blob": "7f81bb00d67ea9ad7ce80babb0c2752ad232ed1a",
+      "stem": "Which schedule matches the WHO routine antenatal contact model after the initial first-trimester contact?",
+      "options": [
+        "20, 26, 30, 34, 36, 38 and 40 weeks",
+        "16, 24, 32 and 40 weeks",
+        "28, 32 and 36 weeks only",
+        "Every day after 20 weeks"
+      ],
+      "answer": "A",
+      "why": "The WHO model begins within the first 12 weeks, followed by seven planned contacts. More frequent opportunities for assessment help detect pregnancy concerns earlier and support counselling. B offers only four more contacts, C only three late contacts, and D is not the routine schedule for an uncomplicated pregnancy. Individual care needs and national guidance may require additional contacts.",
+      "source": "WHO: antenatal contact schedule",
+      "url": "https://www.who.int/docs/default-source/reproductive-health/maternal-health/anc.pdf#page=1"
+    },
+    "Renal-and-Urinary-System": {
+      "path": "Chapters/Renal-and-Urinary-System/MCQs/Chronic-Kidney-Disease-30-MCQs.md",
+      "blob": "928c046f3375be2509d845a85cb80e0b72b68585",
+      "stem": "A previously healthy adult has eGFR 48 during an acute febrile illness and no previous kidney results. What is the appropriate interpretation?",
+      "options": [
+        "CKD is confirmed from this single result",
+        "Chronicity is not yet established and acute dysfunction must be evaluated",
+        "The patient has stage 5 CKD",
+        "Repeat assessment is unnecessary"
+      ],
+      "answer": "B",
+      "why": "Estimated glomerular filtration rate (eGFR) describes kidney filtration. An isolated low result during acute illness might represent an acute kidney problem; it cannot prove that the abnormality has lasted at least three months. Review prior results, assess the current illness and arrange appropriate repeat evaluation. CKD is not established from this value alone, a value of 48 does not indicate the G5 category, and repeat assessment is important.",
+      "source": "KDIGO 2024 CKD guideline, practice point 1.1.3.2",
+      "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=57"
+    },
+    "Neurological-System": {
+      "path": "Chapters/Neurological-System/MCQs/01-Huntington-Disease-Care-24-MCQs.md",
+      "blob": "769dbfeb20fc03d98b103c674961dfbae4788b6c",
+      "stem": "Which gene contains the pathogenic repeat expansion associated with Huntington disease?",
+      "options": [
+        "HTT",
+        "CFTR",
+        "HBB",
+        "DMD"
+      ],
+      "answer": "A",
+      "why": "The HTT gene contains a section of DNA that repeats the letters CAG. When that repeat becomes abnormally expanded, the altered huntingtin protein may damage nerve cells and lead to Huntington disease. CFTR, HBB and DMD are different genes associated with other inherited conditions, not the repeat expansion responsible for Huntington disease.",
+      "source": "National Human Genome Research Institute: Huntington disease genetics",
+      "url": "https://www.genome.gov/Genetic-Disorders/Huntingtons-Disease"
+    },
+    "Nervous-System": {
+      "path": "Chapters/Nervous-System/MCQs/03-Neuro-Assessment-GCS-Diagnostics.md",
+      "blob": "506cb06d432e1f2fb3afee933a1d10c83e84d567",
+      "stem": "An adult opens the eyes to sound, is confused and localizes pressure. What is the Glasgow Coma Scale total?",
+      "options": [
+        "10",
+        "13",
+        "15",
+        "12"
+      ],
+      "answer": "D",
+      "why": "The Glasgow Coma Scale has separate eye, verbal and motor scores. Opening eyes to sound is E3, confused speech is V4, and localizing pressure is M5. Add 3 + 4 + 5 = 12. Neither 10 nor 13 matches these responses, and 15 would mean the best responses in all three categories. Record each component as well as the total so changes in the patient can be understood.",
+      "source": "NHS Greater Glasgow and Clyde: Glasgow Coma Scale assessment aid",
+      "url": "https://www.glasgowcomascale.org/downloads/GCS-Assessment-Aid.pdf#page=1"
+    },
+    "Mental-Health-Nursing": {
+      "path": "Chapters/Mental-Health-Nursing/MCQs/03A-Psychological-First-Aid-and-Trauma-Care-Easy-20-MCQs.md",
+      "blob": "cf9101b32ef7b0873536a49e3a17e4b916c38117",
+      "stem": "Several relief-centre nurses have been supporting distressed families continuously for long shifts. Which staffing action follows the WHO psychological first-aid guide's advice for helpers?",
+      "options": [
+        "Extend shifts without a break to avoid handing over",
+        "Share duties and arrange regular rest periods",
+        "Ask staff to cope by increasing non-prescription stimulant use",
+        "Discourage workers from checking in with each other"
+      ],
+      "answer": "B",
+      "why": "Relief work can be emotionally and physically demanding. Sharing duties and planning breaks allows helpers to rest, recover and keep providing support. Longer uninterrupted shifts may increase exhaustion; using stimulants is not a healthy solution to overwork, and discouraging peer check-ins removes a source of support. A workable shift plan helps both staff and the people they care for.",
+      "source": "WHO psychological first aid guide: helper well-being",
+      "url": "https://iris.who.int/bitstream/handle/10665/44615/9789241548205_eng.pdf?sequence=1#page=46"
+    },
+    "Fluids-Electrolytes-and-Acid-Base": {
+      "path": "Chapters/Fluids-Electrolytes-and-Acid-Base/MCQs/01-Fluid-Assessment-and-Balance-24-MCQs.md",
+      "blob": "8306b2fa29ded1beb8fa3f6379ccdff8f0bbe179",
+      "stem": "How many milliequivalents are represented by 1 mmol of calcium ions (Ca2+)?",
+      "options": [
+        "1 mEq",
+        "2 mEq",
+        "0.5 mEq",
+        "4 mEq"
+      ],
+      "answer": "B",
+      "why": "A millimole measures amount of substance; a milliequivalent accounts for the electrical charge of the ions. Calcium has a charge of +2, so multiply 1 mmol by 2 to get 2 mEq. A charge magnitude of one would give 1 mEq. Dividing by two gives the wrong value, and 4 mEq would require 2 mmol of calcium ions. Always distinguish amount of calcium from the mass of a calcium salt in medication calculations.",
+      "source": "US Bureau of Reclamation: ion unit conversion table (calcium)",
+      "url": "https://www.usbr.gov/mp/TFFIP/useful-unit-conversions.html"
+    },
+    "Community-Health-Nursing": {
+      "path": "Chapters/Community-Health-Nursing/MCQs/01-Primary-Health-Care-and-Comprehensive-Community-Services-20-MCQs.md",
+      "blob": "659cb6c2537b661704860aa09fea58b22bbffc85",
+      "stem": "Which statement best distinguishes primary health care from primary care?",
+      "options": [
+        "Primary health care includes community participation and action beyond clinical services",
+        "Primary health care means only the first consultation",
+        "Primary health care is limited to district hospitals",
+        "Primary health care excludes prevention"
+      ],
+      "answer": "A",
+      "why": "Primary care provides first-contact health services, while primary health care is a broader approach. It also involves communities, prevention and action on conditions that affect health, such as water, sanitation and access to services. A first consultation is not the entire approach; district hospitals are not its only setting, and prevention is an important part of it.",
+      "source": "WHO: primary health care and primary care distinction",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/primary-health-care"
+    },
+    "Geriatric-Nursing": {
+      "path": "Chapters/Geriatric-Nursing/MCQs/Geriatric-Nursing-Topic-Wise-Starter-MCQs.md",
+      "blob": "db8aa77a655c92bffabcb42a2e0011b7d3ec3428",
+      "stem": "An older inpatient develops sudden fluctuating confusion and inattention after an infection. Which condition is most likely?",
+      "options": [
+        "Delirium",
+        "Stable chronic dementia as the only explanation",
+        "Normal aging",
+        "Uncomplicated hearing loss alone"
+      ],
+      "answer": "A",
+      "why": "Delirium is a sudden change in attention and mental function that can fluctuate over hours or days. An illness such as infection may trigger it. Dementia can coexist, but stable dementia alone does not explain this new change. Acute confusion is not a normal part of aging, and hearing loss alone does not account for the fluctuating attention. Prompt assessment can identify underlying causes and protect the patient's safety.",
+      "source": "NICE CG103: delirium indicators at presentation",
+      "url": "https://www.nice.org.uk/guidance/cg103/resources/delirium-prevention-diagnosis-and-management-35109327290821#page=6"
+    },
+    "Anatomy-and-Physiology": {
+      "path": "Chapters/Anatomy-and-Physiology/MCQs/01-Body-Organization-and-Homeostasis-20-MCQs.md",
+      "blob": "a95e476ecdf06fc1e3404bc12d7e3daa016cdc67",
+      "stem": "A wound lies closer to the elbow than another wound on the same forearm. Which term describes the first wound relative to the second?",
+      "options": [
+        "Proximal",
+        "Distal",
+        "Superficial",
+        "Contralateral"
+      ],
+      "answer": "A",
+      "why": "Proximal means nearer the limb’s attachment to the trunk, so the wound nearer the elbow is proximal to the other wound. Distal is farther from that attachment. Superficial describes depth, not the length of the forearm; contralateral describes the opposite side of the body.",
+      "source": "OpenStax: anatomical terminology",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology"
+    },
+    "Eye-and-ENT-Nursing": {
+      "path": "Chapters/Eye-and-ENT-Nursing/MCQs/AMD-30-MCQs.md",
+      "blob": "4f8931ed98fe89e11fb8c542f5c182de1f7fdf5d",
+      "stem": "An older adult with age-related macular degeneration asks which retinal cells support photoreceptors and help maintain the outer retinal environment. Which layer is particularly relevant to the disease process?",
+      "options": [
+        "Corneal endothelium",
+        "Trabecular meshwork",
+        "Retinal pigment epithelium",
+        "Ciliary muscle"
+      ],
+      "answer": "C",
+      "why": "The retinal pigment epithelium (RPE) sits beside the light-sensing retinal cells and helps nourish them, maintain the local chemical environment and recycle shed photoreceptor material. RPE dysfunction is important in AMD. The corneal endothelium regulates corneal hydration, the trabecular meshwork drains aqueous fluid, and the ciliary muscle helps the eye focus.",
+      "source": "NIH National Eye Institute: Ocular and Stem Cell Translational Research Section",
+      "url": "https://www.nei.nih.gov/research-and-training/research-labs-and-branches/ocular-and-stem-cell-translational-research-section"
+    },
+    "Gynecological-and-Reproductive-Nursing": {
+      "path": "Chapters/Gynecological-and-Reproductive-Nursing/MCQs/01-Menstrual-Cycle-and-Ovulation-20-MCQs.md",
+      "blob": "1caece2a51192c7af57d36530ce96a3abdcc58e1",
+      "stem": "Which hormone surge most directly triggers ovulation in a typical ovulatory cycle?",
+      "options": [
+        "FSH",
+        "LH",
+        "Progesterone",
+        "Prolactin"
+      ],
+      "answer": "B",
+      "why": "Rising estradiol before ovulation triggers a surge of luteinizing hormone (LH), which drives the final changes leading to egg release. Follicle-stimulating hormone helps follicles develop; progesterone mainly supports the uterine lining after ovulation; prolactin mainly supports milk production. LH is the immediate trigger asked about, not just a hormone present during the cycle.",
+      "source": "Endotext: normal menstrual cycle and control of ovulation",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK279054/"
+    },
+    "Hepatobiliary-and-Pancreatic-System": {
+      "path": "Chapters/Hepatobiliary-and-Pancreatic-System/MCQs/01-Liver-Function-and-Laboratory-Tests-20-MCQs.md",
+      "blob": "db349c2a8b4beb5e8883ccc4a09ee9aa905648fb",
+      "stem": "Which liver enzyme is most directly associated with hepatocyte injury rather than liver synthetic capacity?",
+      "options": [
+        "ALT",
+        "Albumin",
+        "INR",
+        "Serum sodium"
+      ],
+      "answer": "A",
+      "why": "ALT is an enzyme released into the blood when liver cells are injured. Liver production of albumin and clotting factors is assessed using other measurements such as albumin and PT/INR, although those results have additional influences. Serum sodium describes water and salt balance, not liver cell injury. ALT alone cannot tell how well the liver functions or the severity of disease.",
+      "source": "US Department of Veterans Affairs: liver laboratory tests",
+      "url": "https://hepatitis.va.gov/HEPATITIS/pdf/non-alcoholic-patient-guide.pdf#page=5"
+    },
+    "Professional-Ethics-Law-and-Informatics": {
+      "path": "Chapters/Professional-Ethics-Law-and-Informatics/MCQs/01-Health-Data-Standards-and-Safe-Exchange-16-MCQs.md",
+      "blob": "9b9efb3be881633e788a61f59caf3b82341b5c86",
+      "stem": "Which coding system identifies the type of laboratory test performed, such as a serum sodium measurement?",
+      "options": [
+        "DICOM",
+        "LOINC",
+        "ICD",
+        "FHIR"
+      ],
+      "answer": "B",
+      "why": "LOINC provides an identifier for the type of measurement or observation, so receiving systems can recognize that a result is serum sodium even if the hospitals use different local codes. The measured value is separate. DICOM handles medical imaging, ICD classifies diseases and FHIR describes exchange of health information, which can carry a LOINC identifier.",
+      "source": "Regenstrief Institute: LOINC basics",
+      "url": "https://loinc.org/kb/faq/basics"
+    },
+    "Psychology-and-Sociology": {
+      "path": "Chapters/Psychology-and-Sociology/MCQs/01-Applied-Sociology-Culture-Groups-Roles-and-Mobility-16-MCQs.md",
+      "blob": "a9bdd8bc12967cfd2892b1cb06deac770b37c6b0",
+      "stem": "Which example represents material culture in a nursing college?",
+      "options": [
+        "The value of punctuality",
+        "The physical uniform worn by students",
+        "The belief that learning is important",
+        "The unwritten expectation of courtesy"
+      ],
+      "answer": "B",
+      "why": "A uniform is a physical object that members of a group use and give meaning to. This makes it an example of material culture. Punctuality is a value, the importance of learning a belief, and courtesy an informal norm; these are nonmaterial elements even though they influence behaviour. A uniform can also symbolize a nonmaterial value, such as professional identity.",
+      "source": "OpenStax Introduction to Sociology 3e: culture",
+      "url": "https://openstax.org/books/introduction-sociology-3e/pages/3-1-what-is-culture"
+    },
+    "Biochemistry-and-Pathology": {
+      "path": "Chapters/Biochemistry-and-Pathology/MCQs/Biochemistry-and-Pathology-Topic-Wise-Starter-MCQs.md",
+      "blob": "14bb93e33945034f0ebe486073beaf3ebe228b7a",
+      "stem": "Which cellular change is most consistent with irreversible injury?",
+      "options": [
+        "Loss of membrane integrity with cell death",
+        "Transient swelling that resolves after oxygen restoration",
+        "Temporary reduction in ATP without lasting injury",
+        "Normal physiological adaptation to exercise"
+      ],
+      "answer": "A",
+      "why": "Permanent failure of the cell membrane with cell death shows that the injury has passed the point of recovery. Temporary swelling or lower ATP can occur while damage is still reversible, particularly if oxygen delivery returns. Normal adaptation to exercise is not irreversible injury. The question contrasts cells that can recover with those that have already died.",
+      "source": "NIH National Institute of Environmental Health Sciences: cellular and tissue responses to toxicity",
+      "url": "https://www.niehs.nih.gov/sites/default/files/2026-02/Basic_Path_Responses_long_508.pdf#page=26"
+    },
+    "Communicable-and-Tropical-Diseases": {
+      "path": "Chapters/Communicable-and-Tropical-Diseases/MCQs/Communicable-and-Tropical-Diseases-Topic-Wise-Starter-MCQs.md",
+      "blob": "4b91dc084bcfa9de9cf2fe05b8e0ee0e8a884306",
+      "stem": "A patient with dengue develops severe abdominal pain, persistent vomiting and rising hematocrit as fever subsides. What is the concern?",
+      "options": [
+        "Plasma leakage and progression to severe dengue",
+        "Definite recovery because fever decreased",
+        "Uncomplicated iron deficiency",
+        "A reason to give aspirin independently"
+      ],
+      "answer": "A",
+      "why": "The period when fever settles can be a dangerous phase of dengue. Possible plasma leakage reduces circulating fluid and can concentrate the blood, causing hematocrit to rise. Severe abdominal pain and persistent vomiting are warning signs needing urgent clinical assessment. Lower fever is not proof of recovery; iron deficiency does not explain the acute pattern, and aspirin can increase bleeding risk.",
+      "source": "CDC Yellow Book: dengue warning signs and critical phase",
+      "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/dengue.html"
+    },
+    "Endocrine-System": {
+      "path": "Chapters/Endocrine-System/MCQs/Endocrine-Advanced-Topic-Wise-32.md",
+      "blob": "11d1e6cfd6ca8815888052534329a6190d2ebaa1",
+      "stem": "A patient has low morning cortisol with a markedly elevated ACTH level. Which site of dysfunction is most likely?",
+      "options": [
+        "Adrenal cortex",
+        "Hypothalamus with absent CRH release",
+        "Anterior pituitary with absent ACTH release",
+        "Posterior pituitary"
+      ],
+      "answer": "A",
+      "why": "The anterior pituitary releases ACTH to stimulate cortisol production in the adrenal cortex. When the adrenal gland cannot produce enough cortisol, reduced feedback can increase ACTH. A failure of hypothalamic CRH or pituitary ACTH would instead reduce ACTH stimulation, and the posterior pituitary does not make ACTH. This laboratory pattern suggests primary adrenal insufficiency but requires clinical confirmation.",
+      "source": "NIDDK: adrenal insufficiency and Addison’s disease",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/adrenal-insufficiency-addisons-disease/definition-facts"
+    },
+    "Gastrointestinal-System": {
+      "path": "Chapters/Gastrointestinal-System/MCQs/Gastrointestinal-System-Topic-Wise-Starter-MCQs.md",
+      "blob": "a6ce54472f13144b14ea29783e7ff7c8e34a4f19",
+      "stem": "A patient with black tarry stool becomes dizzy and tachycardic. Which assessment is the priority?",
+      "options": [
+        "Hemodynamic status and possible gastrointestinal blood loss",
+        "Routine dietary fiber intake alone",
+        "Visual acuity testing",
+        "A nonurgent dental examination"
+      ],
+      "answer": "A",
+      "why": "Black tarry stools may contain digested blood. Dizziness and a fast heart rate can indicate reduced circulating blood volume, so the immediate priority is circulation, vital signs and assessment for bleeding with urgent escalation. Dietary history, vision and routine dental checks do not address this potentially serious problem and should not delay it.",
+      "source": "NIDDK: symptoms and causes of gastrointestinal bleeding",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gastrointestinal-bleeding/symptoms-causes"
+    },
+    "Hematology-and-Blood-Disorders": {
+      "path": "Chapters/Hematology-and-Blood-Disorders/MCQs/01-CBC-Differential-and-Hematological-Diagnostics-30-MCQs.md",
+      "blob": "4c394e82b42048c9dbc905cd7dbe7043ffc0970a",
+      "stem": "An adult has hemoglobin 7.8 g/dL, leukocytes 2,000/µL and platelets 48,000/µL. Which term describes this combined laboratory pattern?",
+      "options": [
+        "Isolated anemia",
+        "Pancytopenia",
+        "Isolated thrombocytopenia",
+        "Leukocytosis"
+      ],
+      "answer": "B",
+      "why": "Hemoglobin is low, the white cell count is low and the platelet count is low. Reduction affecting all three blood cell lines is termed pancytopenia, rather than isolated anemia or thrombocytopenia. Leukocytosis is an increased, not decreased, white cell count. This pattern requires clinical assessment for the cause and associated infection or bleeding risks.",
+      "source": "National Cancer Institute: pancytopenia",
+      "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/pancytopenia"
+    },
+    "Immunology-Allergy-and-Rheumatology": {
+      "path": "Chapters/Immunology-Allergy-and-Rheumatology/MCQs/10-Gout-and-Calcium-Pyrophosphate-Arthritis-24-MCQs.md",
+      "blob": "f05803d9509747a19d30682de909e513eafd8ac5",
+      "stem": "Which joint is involved when a gout attack is described as podagra?",
+      "options": [
+        "First metatarsophalangeal joint",
+        "Temporomandibular joint",
+        "Sacroiliac joint",
+        "Distal radioulnar joint"
+      ],
+      "answer": "A",
+      "why": "Podagra refers to a gout attack in the joint at the base of the big toe. The temporomandibular joint is in the jaw, the sacroiliac joint joins the pelvis and spine, and the distal radioulnar joint is near the wrist. Gout can affect other joints, but podagra specifically identifies the big toe joint; symptoms still require assessment because other diseases can resemble gout.",
+      "source": "NICE NG219: gout diagnosis and management",
+      "url": "https://www.nice.org.uk/guidance/ng219/resources/gout-diagnosis-and-management-pdf-66143783599045#page=19"
+    },
+    "Integumentary-System-and-Burns": {
+      "path": "Chapters/Integumentary-System-and-Burns/MCQs/09-Pigmentary-Disorders-and-Assessment-24-MCQs.md",
+      "blob": "d2dcbba7cb2458990f835b74267292ba47071094",
+      "stem": "Which term describes complete absence of pigment in a localized skin area?",
+      "options": [
+        "Hyperpigmentation",
+        "Depigmentation",
+        "Erythema",
+        "Cyanosis"
+      ],
+      "answer": "B",
+      "why": "Depigmentation means that normal skin pigment is absent, producing a pale or white area. Hyperpigmentation means excess pigment; erythema is redness, generally related to increased skin blood flow; cyanosis is a bluish or greyish discoloration associated with low oxygenation or altered circulation. The colour description alone does not establish a particular cause.",
+      "source": "NIH MedlinePlus: abnormal skin pigmentation",
+      "url": "https://medlineplus.gov/ency/article/003242.htm"
+    },
+    "Musculoskeletal-System": {
+      "path": "Chapters/Musculoskeletal-System/MCQs/Musculoskeletal-System-Topic-Wise-Starter-MCQs.md",
+      "blob": "8f90ab8f1fec5ee4a02bb9c56ca6c6fa9d87edad",
+      "stem": "A patient with a leg fracture has severe increasing pain despite analgesia and pain on passive toe stretch. Which complication should be suspected?",
+      "options": [
+        "Acute compartment syndrome",
+        "Normal cast adjustment",
+        "Stable osteoarthritis",
+        "Expected muscle soreness only"
+      ],
+      "answer": "A",
+      "why": "Swelling or bleeding inside a tight fascial compartment may raise pressure enough to impair muscle and nerve blood flow. Severe worsening pain, especially on stretching the affected muscles, is an important warning sign of acute compartment syndrome. It requires urgent assessment and escalation, not reassurance about the cast, arthritis, or expected soreness. Waiting for late neurological signs may delay care.",
+      "source": "American Academy of Orthopaedic Surgeons: compartment syndrome",
+      "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/compartment-syndrome/"
+    },
+    "Neonatal-Nursing": {
+      "path": "Chapters/Neonatal-Nursing/MCQs/Neonatal-Nursing-Topic-Wise-Starter-MCQs.md",
+      "blob": "77d8ac5ab16fbffbd22c8be8854a17fa52b56af4",
+      "stem": "A newborn remains apneic after the initial steps of neonatal resuscitation and has a heart rate of 80/min. Which intervention is generally indicated next?",
+      "options": [
+        "Effective positive-pressure ventilation",
+        "Immediate chest compressions before ventilation is attempted",
+        "Routine oral feeding",
+        "Delay care until the Apgar score at five minutes"
+      ],
+      "answer": "A",
+      "why": "A newborn that is not breathing and has a heart rate below 100 after initial steps needs assisted ventilation by the resuscitation team. Effective ventilation helps establish oxygen delivery and often improves heart rate. Chest compressions are considered when heart rate remains below 60 after effective ventilation, not as the first response here. Feeding or waiting for an Apgar score would delay necessary care.",
+      "source": "American Heart Association: 2025 neonatal resuscitation guidelines",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/neonatal-resuscitation"
+    },
+    "Nursing-Management-and-Education": {
+      "path": "Chapters/Nursing-Management-and-Education/MCQs/06-Curriculum-and-Instruction-24-MCQs.md",
+      "blob": "b45409a925145efeaee1043e908bb15fc04cf0fc",
+      "stem": "Which learning domain primarily concerns the development of professional values and attitudes?",
+      "options": [
+        "Cognitive",
+        "Affective",
+        "Psychomotor",
+        "Physical growth"
+      ],
+      "answer": "B",
+      "why": "The affective domain covers feelings, attitudes, values and how a learner adopts professional principles. The cognitive domain is concerned with thinking and knowledge, while the psychomotor domain relates to performing physical skills. Physical growth means bodily development, not a specific learning domain. Professional conduct may require all three domains, but this question focuses on values.",
+      "source": "University of New England Office of Assessment: affective and psychomotor domains",
+      "url": "https://www.une.edu/sites/default/files/2024-09/Affective%20and%20Psychomotor%20Domains%20Quick%20Guide.pdf#page=1"
+    },
+    "Nursing-Research-and-Statistics": {
+      "path": "Chapters/Nursing-Research-and-Statistics/MCQs/Nursing-Research-and-Statistics-Topic-Wise-Starter-MCQs.md",
+      "blob": "4e3a33e211aa4cab7f38de155f519135b3d64073",
+      "stem": "A researcher selects every tenth eligible record after a randomly chosen starting record. Which sampling method is used?",
+      "options": [
+        "Systematic random sampling",
+        "Convenience sampling",
+        "Purposive sampling",
+        "Snowball sampling"
+      ],
+      "answer": "A",
+      "why": "Systematic random sampling starts at a randomly selected position and then uses an equal interval, here every tenth eligible record. Convenience sampling chooses readily available records; purposive sampling deliberately selects cases for particular characteristics; snowball sampling recruits through referrals. The ordered list should also be checked for repeated patterns that could bias interval sampling.",
+      "source": "Australian Bureau of Statistics: census and sample",
+      "url": "https://www.abs.gov.au/statistics/understanding-statistics/statistical-terms-and-concepts/census-and-sample"
+    },
+    "Nutrition-and-Dietetics": {
+      "path": "Chapters/Nutrition-and-Dietetics/MCQs/Nutrition-and-Dietetics-Topic-Wise-Starter-MCQs.md",
+      "blob": "e9e8793544ead48809d3fff8928d95ed04032f9d",
+      "stem": "A severely malnourished patient starts nutrition support and develops a rapid fall in phosphate. Which complication should be considered?",
+      "options": [
+        "Refeeding syndrome",
+        "Uncomplicated hyperthyroidism alone",
+        "Normal response requiring no monitoring",
+        "Isolated dehydration from lack of oral water"
+      ],
+      "answer": "A",
+      "why": "Restarting nutrition after prolonged undernutrition can shift phosphate and other electrolytes into cells as metabolism changes. A rapid fall in phosphate therefore suggests possible refeeding syndrome, which warrants clinical assessment, electrolyte monitoring and nutrition planning by the care team. The timing does not support uncomplicated hyperthyroidism or isolated dehydration as the best explanation. It is not a harmless change to ignore.",
+      "source": "NICE CG32: nutrition support and refeeding monitoring",
+      "url": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations"
+    },
+    "Oncology-and-Palliative-Care": {
+      "path": "Chapters/Oncology-and-Palliative-Care/MCQs/02E-Oncology-Specific-Complications-and-Emergency-Nursing-24-MCQs.md",
+      "blob": "27781bf4863cfc5211383ea25a1a88149909cb8f",
+      "stem": "Which protective drug is used in appropriate regimens to reduce ifosfamide-associated hemorrhagic cystitis?",
+      "options": [
+        "Filgrastim",
+        "Mesna",
+        "Ondansetron",
+        "Letrozole"
+      ],
+      "answer": "B",
+      "why": "Mesna helps protect the bladder against harmful urinary metabolites of ifosfamide. It is used according to the prescribed chemotherapy protocol; hydration and urine monitoring remain important. Filgrastim supports neutrophil production, ondansetron treats nausea and vomiting, and letrozole reduces estrogen production. None replaces mesna for this specific protective role.",
+      "source": "DailyMed: FDA-approved mesna prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=a880160b-fa82-453a-a971-29ab897876a7#page=1"
+    },
+    "Perioperative-Nursing": {
+      "path": "Chapters/Perioperative-Nursing/MCQs/Perioperative-Nursing-Topic-Wise-Starter-MCQs.md",
+      "blob": "0f9baf8218ff856ab53e57c4132f4e63cf67bb3a",
+      "stem": "Before transfer to theatre, the patient states that the planned operation is on the opposite side from the consent form. What should the nurse do?",
+      "options": [
+        "Stop transfer progression and resolve the discrepancy with the surgical team",
+        "Choose the side written on the form without review",
+        "Ask the patient to sign a blank consent form",
+        "Proceed and correct the record afterward"
+      ],
+      "answer": "A",
+      "why": "A mismatch between the patient’s account and consent is a wrong-site surgery risk. Pause the pathway and ask the surgical team to reconcile identity, procedure, site and consent under the approved policy before continuing. Do not assume the form wins, use blank consent, or proceed with a plan to correct paperwork afterward. Verification protects the patient before harm can occur.",
+      "source": "WHO High 5s correct-site surgery standard operating protocol",
+      "url": "https://cdn.who.int/media/docs/default-source/patient-safety/high5s/css-sop.pdf#page=6"
+    }
+  }
+}
