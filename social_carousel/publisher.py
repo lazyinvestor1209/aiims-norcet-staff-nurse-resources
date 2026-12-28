@@ -12,6 +12,8 @@ from question_bank import load_bank, fingerprint, normalized_stem
 import approved_template as theme
 from recovery_event import event_mode
 from concept_lessons import choose_lesson, render_lesson, lesson_caption
+from image_questions import BANK as IMAGE_BANK, load_images, choose_image, render_image_question
+from verified_pyq import ROWS as VERIFIED_ROWS, load_verified, verified_evidence, eligible_verified, full_posts
 
 ROOT=Path(__file__).resolve().parents[1]
 TZ=ZoneInfo("Asia/Kolkata")
@@ -290,13 +292,14 @@ def render(q,order):
             theme.answer(order*2,order,q.label,q.letter,q.options["ABCD".index(q.letter)],
                          simple_words(q.explanation),simple_words(q.tip),q.subject,difficulty=q.difficulty)]
 
-def choose(bank,ledger,h,day):
+def choose(bank,ledger,h,day,initial=None,verified=False,reserved=()):
     if not difficulty_plan(day,h): raise ValueError("Concept slot must use prepare_slot, not the question picker.")
     used=set(ledger["used_stems"]); ids=set(ledger["used_ids"])
     # Recover old ledgers' stem text from current source material when possible.
     history=historical_stems(ledger,bank)
+    history.update(reserved)
     candidates=[q for q in bank if q.difficulty in ("Easy","Medium","Difficult") and q.stem_hash not in used and q.id not in ids
-                and q.subject.lower()!="cardiovascular system"]
+                and (verified or q.subject.lower()!="cardiovascular system")]
     # Rotate chapters. Avoid a duplicate within one post and check all text fits the approved design.
     subjects=sorted({q.subject for q in candidates})
     if not subjects: raise RuntimeError("No unused eligible classified questions.")
@@ -305,17 +308,25 @@ def choose(bank,ledger,h,day):
     # Prefer actual NORCET-attributed adaptations, then other exam
     # adaptations, then honestly labelled original NORCET-style practice.
     def exam_rank(q):
+        if verified: return 0 if q.exam.startswith("BHU ") else 1
         if q.label=="NORCET-style practice": return 2
         return 0 if re.search(r"\bNORCET\b",q.exam,re.I) else 1
     candidates.sort(key=lambda q:(exam_rank(q),order.index(q.subject),len(q.explanation.split()),q.id))
-    chosen=[]; slides=[]
-    for difficulty in difficulty_plan(day,h):
+    chosen=[]; slides=[]; plan=list(difficulty_plan(day,h))
+    if initial:
+        item,first_slides=initial
+        chosen.append(item); slides.extend(first_slides)
+        history.add(normalized_stem(item.stem)); plan.remove(item.difficulty)
+        # Keep the bonus Easy, including when the image itself is Medium.
+        if plan[-1]!="Easy": plan.reverse()
+    for difficulty in plan:
         for q in candidates:
             if q.difficulty!=difficulty: continue
             stem=normalized_stem(q.stem)
             if any(near_duplicate(stem,previous) for previous in history): continue
             # Avoid same teaching takeaway in one carousel.
             if any(q.id==old.id or q.stem_hash==old.stem_hash or fingerprint(q.tip)==fingerprint(old.tip) for old in chosen): continue
+            if initial and normalized_stem(chosen[0].options['ABCD'.index(chosen[0].letter)]) in normalized_stem(q.stem+' '+q.options['ABCD'.index(q.letter)]): continue
             # Fifth-slide question never receives its correct letter, answer
             # title, explanation, or tip. It is always Easy.
             try:
@@ -341,7 +352,7 @@ def caption(questions,slot):
             "Telegram: https://t.me/sarkaripenursing\n\n"
             "#NORCET #AIIMSNORCET #StaffNurse #NursingOfficer #SarkariPeNursing")
 
-def prepare_slot(bank,ledger,h,day):
+def prepare_slot(bank,ledger,h,day,root=ROOT):
     """Return questions, artwork, caption, ledger metadata and preview evidence."""
     if h==14:
         lesson=choose_lesson(ledger)
@@ -352,10 +363,47 @@ def prepare_slot(bank,ledger,h,day):
                   "questions":[],"stems":[],
                   "evidence":[{"source":lesson["source_name"],"links":[lesson["source"]]}]}
         return [],slides,lesson_caption(lesson),metadata,lesson
-    chosen,slides=choose(bank,ledger,h,day)
-    metadata={"content_mode":"practice","questions":[q.id for q in chosen],"stems":[q.stem_hash for q in chosen],
-              "evidence":[{"path":q.path,"exam":q.exam,"links":q.evidence,"difficulty":q.difficulty} for q in chosen]}
-    return chosen,slides,caption(chosen,f"{day.isoformat()}-{h:02d}"),metadata,[q.__dict__ for q in chosen]
+    reserved=[normalized_stem(row["stem"]) for row in VERIFIED_ROWS]
+    practice=[q for q in bank if q.path!=IMAGE_BANK.as_posix()]
+    if h==11:
+        items=load_images(root)
+        item=choose_image(items,ledger,historical_stems(ledger,bank),near_duplicate)
+        q=item.question
+        first=[render_image_question(item),theme.answer(2,1,q.label,q.letter,q.options["ABCD".index(q.letter)],
+                simple_words(q.explanation),simple_words(q.tip),q.subject,difficulty=q.difficulty)]
+        chosen,slides=choose(practice,ledger,h,day,initial=(q,first),reserved=reserved)
+        metadata={"content_mode":"image","image_id":q.id,"image_asset":item.asset.as_posix(),
+                  "image_asset_blob":item.asset_blob}
+        cap=caption(chosen,"").replace("NORCET & Staff Nurse MCQ Practice","Original image-based nursing practice",1)
+    elif h==22:
+        pool=load_verified(root)
+        eligible=eligible_verified(pool,ledger,historical_stems(ledger,bank),near_duplicate)
+        if full_posts(eligible)<1:
+            print("PYQ_RESERVE_LOW: No complete unused verified PYQ set; no publication.",flush=True)
+            raise RuntimeError("Insufficient unused verified official-paper/key PYQs.")
+        chosen,slides=choose(eligible,ledger,h,day,verified=True)
+        remaining=full_posts([q for q in eligible if q.id not in {x.id for x in chosen}])
+        if remaining<3: print(f"PYQ_RESERVE_LOW: {remaining} unused complete verified PYQ posts remain.",flush=True)
+        metadata={"content_mode":"verified_pyq","pyq_reserve_posts":remaining}
+        evidence=[verified_evidence(q) for q in chosen]
+        sources="\n".join(f"Q{i}: {e['exam']}, {e['source_item']}." for i,e in enumerate(evidence,1))
+        links="\n".join(dict.fromkeys(url for e in evidence for url in (e["official_paper"],e["official_final_key"])))
+        cap=(f"Verified previous-year nursing concepts | {', '.join(dict.fromkeys(q.exam for q in chosen))}\n\n"
+             "These independently worded practice adaptations are based on authenticated official papers and final answer keys; not verbatim questions.\n"
+             +sources+"\nOfficial paper and final key references:\n"+links+
+             "\n\nSwipe for two answers, then comment A/B/C/D for the bonus Q3. Save and share for revision."
+             "\nFree practice: https://sarkaripe.pages.dev/ | @sarkaripe.nursing\nTelegram: https://t.me/sarkaripenursing"
+             "\n#NursingOfficer #StaffNurse #PreviousYearQuestions #SarkariPeNursing")
+        if len(cap)>2200: raise RuntimeError("Verified source caption exceeds platform limit.")
+        metadata.update({"questions":[q.id for q in chosen],"stems":[q.stem_hash for q in chosen],"evidence":evidence})
+        return chosen,slides,cap,metadata,evidence
+    else:
+        chosen,slides=choose(practice,ledger,h,day,reserved=reserved)
+        metadata={"content_mode":"practice"}
+        cap=caption(chosen,"")
+    metadata.update({"questions":[q.id for q in chosen],"stems":[q.stem_hash for q in chosen],
+              "evidence":[{"path":q.path,"exam":q.exam,"links":q.evidence,"difficulty":q.difficulty} for q in chosen]})
+    return chosen,slides,cap,metadata,[q.__dict__ for q in chosen]
 
 def write_media(slides,folder):
     if len(slides)!=theme.SLIDE_COUNT: raise RuntimeError("Expected exactly six carousel images.")
@@ -389,7 +437,7 @@ def main():
     print("Classified bank entries: "+", ".join(f"{d}: {sum(q.difficulty==d for q in bank)}" for d in ("Easy","Medium","Difficult")),flush=True)
     if opts.dry_run:
         day=opts.date or now.date()
-        chosen,images,cap,metadata,evidence=prepare_slot(bank,fresh_state(),opts.slot,day)
+        chosen,images,cap,metadata,evidence=prepare_slot(bank,fresh_state(),opts.slot,day,root=opts.root)
         write_media(images,opts.output)
         (opts.output/"caption.txt").write_text(cap)
         (opts.output/"evidence.json").write_text(json.dumps(evidence,indent=2))
@@ -435,7 +483,7 @@ def main():
             raise RuntimeError("Prior ambiguous publication must be reconciled manually.")
         meta=connected_meta(); user=meta.verify(); meta.verify_quota(user)
         print("Verified exact Instagram account @"+ACCOUNT+" before publication.")
-        chosen,images,cap,metadata,_=prepare_slot(bank,state.data,h,now.date())
+        chosen,images,cap,metadata,_=prepare_slot(bank,state.data,h,now.date(),root=opts.root)
         entry={"status":"reserved",**metadata,"caption":cap}
         state.data["slots"][slot]=entry
         if opts.publish_test: state.data["test_slot"]=slot
