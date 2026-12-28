@@ -1,0 +1,282 @@
+{
+  "status": "Candidate only — non-learner, no active scoring or publication.",
+  "part": "Part 09, Q081–Q090, Section 3 first ten",
+  "count": 10,
+  "difficulty": {
+    "E": 4,
+    "M": 4,
+    "D": 2
+  },
+  "cumulative": {
+    "items": 90,
+    "E": 36,
+    "M": 36,
+    "D": 18,
+    "optionRationales": 360
+  },
+  "target": {
+    "questions": 160,
+    "E": 64,
+    "M": 64,
+    "D": 32,
+    "sections": 4,
+    "sectionQuestions": 40,
+    "sectionTarget": {
+      "E": 16,
+      "M": 16,
+      "D": 8
+    },
+    "minutesPerSection": 45,
+    "marking": "+1/-1/3/0",
+    "content": "Nursing only; no GK, Aptitude, or SSC."
+  },
+  "prior": {
+    "head": "b4f7be2e18cf49a836f14bc498a9002985cb18a0",
+    "part01Blob": "d98d64dcd40da2606b378e2f6d775601dccabb16",
+    "part02Blob": "437da13c99bbb60a679288707d79e46a25485f97",
+    "part03Blob": "5657e93b6cdb9bbc8e937d8c7b8107d784c6e626",
+    "part04Blob": "4aba9edb15e485ee20d85809f3e204fb91975770",
+    "part05Blob": "07abc736ad7ed571ebe11061832ccb1a4663fc8c",
+    "part06Blob": "ee6b3cedc1c7fd44085a1de89a2dad679ebe6545",
+    "part07Blob": "2b0c0653a8d0530202a171edc0c0088c373549fa",
+    "part08Blob": "5a0be7257448187f29b35bbdf75bf74d0bc11f07"
+  },
+  "finalAssembly": "Section 3 first ten are key-first retained evidence. Preserve Part04 and Part08 deterministic assembly manifests. On section3 completion canonical final shuffle must align options with rationales and distribute 10 keys A-D, each 4E4M2D. All 160 require final current-board and clinical release gates.",
+  "sourceBoard": {
+    "main": "5d0e3107af0a5e25599ada04aadde03c1bd2258b",
+    "base": "bcffaabf9ee8e3e316cc3e47379262367bfe8a25",
+    "baseKeyedOccurrences": 49241,
+    "baseExportSha256": "f02022f1be53d1d52062bce3b31672a568458efb2c92913a66f94ea3d72fd797",
+    "exactDelta": {
+      "source": "Current main compare, #834 exact four files: 20 CP, 20 Hypothermia, two non-scoring release review files; canonical parser returned 40 keyed contributions",
+      "deltaExportSha256": "6eec97bfc098e42bea77bc1402432adc74d65fef1454ea9700d4d5a3b4247ce8",
+      "hypothermia": "3ddd99b646f539f1f7b6b303bc81e95401a87a44",
+      "cerebralPalsy": "59cf067e26787813309c10eec25ee672380854ab"
+    },
+    "screenedOccurrences": 49301,
+    "caveat": "Exact canonical parser keyed occurrences including active, archived, Evidence and Drafts duplicates; not unique live total.",
+    "postScreenedMainDelta": "Current comparison through f1ef6316: #841 20 Eye/Ear topical medication questions active exact bank cf12dea5416152ce2af2449e2508a9d0a1afa71a, review d1a03ab7f4a32f8b9dd2e5dcf98d49ff1e55b2a0, canonical parser 20 keyed and zero rejected; prior #838/#840 SSC/social and #839 policy gate do not change nursing questions. Four repaired Respiratory objectives screened as current peers. #843 Mains001 and Psychology01 history-safe difficulty versions, no new learning objectives; parent independently verified exact160 +120 stems/options/keys/IDs/explanations unchanged."
+  },
+  "sourceVerification": {
+    "references": "Primary current NICE guidance PDFs, NG204 p24/37/40/34, NG24 p18, NG195 2026 p38 and rationale p82, NG148 p17, NG224 p11 and p18, NG155 p15."
+  },
+  "screening": {
+    "active": "49,301 canonical-parser keyed occurrences incl active/archive/Evidence/Drafts; stem+correct key TF-IDF and targeted objective comparisons. Initial Q084 exact Mains003 Q70 and Q089 exact Mains002 Q92 rejected; Q082 conservative similar post-emergency explanation rejected; replacements exact top8 re-screened, remaining exact top4 and targeted comparisons. #843 recalibration delta separately validated.",
+    "comparisonNotes": [
+      "Q081 sensitive virtual adolescent consultation confidentiality check distinct from generic adolescent counseling, teleconsultation modalities or reconnection.",
+      "Q082 free secure patient WiFi and password support inpatient usual contacts; distinct specific service provision from generic school participation/maintaining contact.",
+      "Q083 schedule clinically suitable child routine appointments around school, distinct from worker scheduling barriers and school action plan.",
+      "Q084 proactively obtain accessible missing-group feedback, distinct from survey question validity, educator communication feedback or generic language support in handover.",
+      "Q085 no bleeding or planned procedure, avoid routine low-fibrinogen correction; distinct from prophylaxis before high-risk surgery or monitoring after cryoprecipitate.",
+      "Q086 oral antibiotic transition can be considered despite separate inpatient need, versus stopping when low suspicion, threshold gestation, and home followup after discharge.",
+      "Q087 renal transplant exception to not referring promptly responsive AKI from known cause, distinct from transplant preparation and long-term followup.",
+      "Q088 symptomatic pyuria with no microscopy bacteria, clinical symptoms support treatment, distinct from dipstick-based algorithm or repeat urine testing after resolved symptoms.",
+      "Q089 synchronous pulsatile tinnitus normal assessment MR pathway vs middle-ear/bone concern targeted CT pathway; non-synchronous palatal myoclonus and no routine imaging for symmetrical non-pulsatile tinnitus are other branches.",
+      "Q090 age-specific acute and followup imaging in nonrecurrent atypical UTI, distinct from isolated non-E. coli with rapid response and long-term followup after minor unilateral defects."
+    ],
+    "held": "Independent urgent_mock_navigation exact4102b3449a0154ec16f88f385df58b83a5e749c1 PASS 4,072 held/current/peer + intra90 incl prior80, Rectal/Vaginal20 R2 and Respiratory4. Replacements Q82/Q84/Q89 reviewed and prior seven unchanged. No hard equivalence or peer conflict.",
+    "clinical": "Independent release_verify exact4102b3449a0154ec16f88f385df58b83a5e749c1 clinical/calibration 4E4M2D PASS except requested single Q86 precision: entire antibiotic course up to7 days TOTAL includes prior IV. Applied rationale-only exact30894462b41ec2c5def723bba0c5dfe2ae457464. Q82 NG204 1.9.4, Q84 1.7.6–7, Q89 NG155 1.4.9 dual branches, Q90 no recurrent indication. All40 rationales and keys checked; no learner scoring."
+  },
+  "items": [
+    {
+      "id": "NM12-081",
+      "d": "E",
+      "chapter": "Professional-Ethics-Law-and-Informatics",
+      "topic": "Privacy before sensitive virtual adolescent consultation",
+      "stem": "A 15-year-old is attending a planned video consultation and wants to discuss a sensitive health concern. Other people may be nearby. What should the nurse check before beginning that part of the consultation?",
+      "opts": [
+        "Whether the young person can speak freely without being overheard, and offer another time or method if needed.",
+        "Whether the caregiver is logged in, so all topics can be discussed in the same call.",
+        "Whether the connection quality is good enough to record the discussion for the family.",
+        "Whether the young person has written the concern in the chat while other people are present."
+      ],
+      "rationales": [
+        "A virtual consultation does not guarantee privacy. Check that the young person can talk freely and arrange a safer alternative if needed, while observing applicable confidentiality and safeguarding requirements.",
+        "A caregiver's presence does not establish that the young person is comfortable sharing sensitive details.",
+        "A recording may create additional privacy risks and is not a substitute for checking the surroundings.",
+        "A written chat can also be seen by other people; check privacy and the preferred safe method first."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=24"
+    },
+    {
+      "id": "NM12-082",
+      "d": "E",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Supporting social contact during inpatient care",
+      "stem": "A teenager is staying in hospital for several days and wishes to keep in touch with school friends online. The ward has a secure patient Wi-Fi network. Which practical support is consistent with NICE NG204?",
+      "opts": [
+        "Make access to the free patient Wi-Fi and its password available, with normal age-appropriate online safety guidance.",
+        "Reserve access to Wi-Fi for staff and offer the teenager paper activities instead.",
+        "Offer access only when a parent is physically present, even if there is no individual safety concern.",
+        "Tell the teenager to wait until discharge to contact friends online."
+      ],
+      "rationales": [
+        "Free patient Wi-Fi helps children and young people keep their usual support network during a hospital stay. Normal privacy and online safety precautions still apply.",
+        "Paper activities can be helpful, but they do not replace maintaining usual social contact if the person wants it.",
+        "An unnecessary blanket restriction excludes the young person from usual contacts. Individual safeguarding concerns should be addressed separately.",
+        "There is no need to postpone appropriate social contact solely because the teenager is in hospital."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=37"
+    },
+    {
+      "id": "NM12-083",
+      "d": "E",
+      "chapter": "Nursing-Management-and-Education",
+      "topic": "Making regular paediatric appointments accessible",
+      "stem": "A school-age child needs planned follow-up appointments for a stable chronic condition. The child is missing an important lesson each week although other clinic times are available. Which practical change should a nurse coordinator consider?",
+      "opts": [
+        "Offer clinically suitable appointment times that minimize avoidable disruption to school.",
+        "Retain the conflicting appointment because all children must follow one scheduling pattern.",
+        "Reduce the required follow-up visits without discussing clinical needs.",
+        "Ask the family to choose between regular school attendance and healthcare follow-up."
+      ],
+      "rationales": [
+        "Flexible scheduling can help children receive needed care while maintaining education and other usual activities. It should be arranged within safe clinical limits.",
+        "A single rigid schedule may introduce avoidable disruption when alternative times are available.",
+        "Needed clinical follow-up should not be reduced simply to resolve a scheduling difficulty.",
+        "Participation in education and healthcare should both be supported where possible, rather than unnecessarily presenting them as competing choices."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=40"
+    },
+    {
+      "id": "NM12-084",
+      "d": "E",
+      "chapter": "Nursing-Management-and-Education",
+      "topic": "Representative feedback from young healthcare users",
+      "stem": "A children's outpatient service reviews its patient-experience survey. Almost no children with communication disabilities gave feedback, although they regularly use the service. What should the nurse leading the quality review do?",
+      "opts": [
+        "Actively seek their feedback using accessible methods suitable for their communication needs.",
+        "Use the current responses as representative because the children were eligible to answer.",
+        "Add more questionnaires in the existing format without contacting the missing group.",
+        "Ask staff to estimate what children with communication disabilities would have said."
+      ],
+      "rationales": [
+        "The missing group may have different healthcare experiences. Seeking its views in accessible formats makes the feedback more representative and helps identify barriers that would otherwise be missed.",
+        "Being eligible does not mean that someone was actually able to participate. The survey may miss important experiences.",
+        "Increasing the number of identical questionnaires will not necessarily overcome the original communication barrier.",
+        "Staff observations can supplement feedback but are not a substitute for seeking children's own views in an accessible way."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng204/resources/babies-children-and-young-peoples-experience-of-healthcare-pdf-66143714734789#page=34"
+    },
+    {
+      "id": "NM12-085",
+      "d": "M",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "topic": "Avoiding cryoprecipitate solely for a laboratory result",
+      "stem": "A clinically stable adult has a low fibrinogen result of 0.9 g/L. There is no bleeding and no planned invasive procedure or surgery carrying a clinically significant bleeding risk. Which proposed treatment should the nurse clarify with the clinical team under NICE NG24?",
+      "opts": [
+        "Routine cryoprecipitate solely to correct the fibrinogen number.",
+        "Review of the underlying cause of the low fibrinogen.",
+        "Repeat assessment of bleeding symptoms and the clinical condition.",
+        "An individualized plan for further laboratory monitoring if clinically indicated."
+      ],
+      "rationales": [
+        "In this context the guideline does not recommend cryoprecipitate simply to normalize the laboratory value. Blood components carry risks, so the need for treatment should be based on the patient's clinical circumstances.",
+        "Investigating the cause is appropriate; it helps determine whether a specific underlying condition requires management.",
+        "Clinical reassessment is important because the appearance of bleeding or a planned high-risk procedure could change the treatment decision.",
+        "Appropriate follow-up of an abnormal result is reasonable; not transfusing routinely does not mean ignoring the finding."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng24/resources/blood-transfusion-pdf-1837331897029#page=18"
+    },
+    {
+      "id": "NM12-086",
+      "d": "M",
+      "chapter": "Neonatal-Nursing",
+      "topic": "Oral antibiotic transition without premature hospital discharge",
+      "stem": "A baby born at 36 weeks has suspected early-onset infection with a negative blood culture after 36 hours. The clinical suspicion was initially strong, but the baby is now clinically well with no current clinical indicators of infection, has reassuring CRP levels and trends and is tolerating oral feeds. The senior team considers continued antibiotics appropriate, but the baby still needs inpatient care for an unrelated reason. Which plan may be considered under the 2026 NICE NG195 pathway?",
+      "opts": [
+        "Switch to appropriate prescribed oral antibiotics if the senior clinician agrees, while keeping the baby in hospital for the other indication.",
+        "Continue intravenous antibiotics until discharge solely because the baby remains in hospital.",
+        "Send the baby home immediately once oral antibiotics are prescribed, regardless of the other reason for admission.",
+        "Stop all antibiotics automatically because the blood culture is negative, despite the senior team's continuing-treatment decision."
+      ],
+      "rationales": [
+        "The criteria for oral antibiotic transition concern infection status, gestation, clinical response and oral tolerance. A separate reason to remain in hospital does not prevent considering an oral route; discharge readiness must be considered separately. The guideline rationale on page 82 explicitly discusses benefit even when unrelated inpatient care is required. The senior team decides the entire antibiotic course up to seven days total, including prior intravenous treatment.",
+        "The need to stay in hospital for another reason does not alone require continued intravenous antibiotics when the clinical criteria for switching are met.",
+        "An oral antibiotic prescription is not a discharge decision. The baby's other clinical needs still require inpatient care.",
+        "A negative culture alone does not establish that antibiotics should be stopped when initial suspicion was strong. The treating team must review ongoing need."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng195/resources/neonatal-infection-antibiotics-for-prevention-and-treatment-pdf-66142083827653#page=38"
+    },
+    {
+      "id": "NM12-087",
+      "d": "M",
+      "chapter": "Renal-and-Urinary-System",
+      "topic": "AKI specialist referral after kidney transplantation",
+      "stem": "Two adult patients have acute kidney injury attributed to dehydration, both responding promptly to medical management with no urgent replacement-treatment indication. One has a functioning kidney transplant; the other has no transplant or other specialist indication. Which patient needs the renal team involved despite this prompt improvement?",
+      "opts": [
+        "The patient with the kidney transplant.",
+        "Neither patient, because response to initial management removes all reasons for referral.",
+        "Only the patient without a transplant, because transplanted kidneys do not need specialist follow-up for acute injury.",
+        "Both patients require immediate renal replacement therapy solely because an episode of acute kidney injury occurred."
+      ],
+      "rationales": [
+        "A kidney transplant is a specific exception to the usual approach of no nephrology referral when the cause is clear and recovery is prompt. The transplant team can assess the graft and guide individualized monitoring.",
+        "Improvement is reassuring, but it does not remove the need for specialist involvement in the patient with a kidney transplant.",
+        "This reverses the exception. A transplanted kidney can need specialist review during an episode of acute injury.",
+        "The case specifies no indication for urgent replacement treatment. Acute kidney injury does not automatically require dialysis."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng148/resources/acute-kidney-injury-preventiondetection-and-management-pdf-66141786535621#page=17"
+    },
+    {
+      "id": "NM12-088",
+      "d": "M",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Interpretation of discordant paediatric urine microscopy",
+      "stem": "A 6-year-old child has painful urination and urinary frequency. A properly collected urine sample shows pyuria (white cells) but no bacteria on microscopy. The clinician suspects a urinary tract infection. What principle from NICE NG224 applies?",
+      "opts": [
+        "Clinical symptoms can support prescribed antibiotic treatment despite negative bacteriuria on microscopy.",
+        "Do not consider UTI unless both white cells and bacteria are seen on microscopy.",
+        "Treat pyuria automatically as kidney stones without assessment of urinary symptoms.",
+        "Repeat microscopy only after symptoms have resolved and do not consider treatment until then."
+      ],
+      "rationales": [
+        "White cells indicate inflammation. With symptoms consistent with a UTI, negative bacteriuria on microscopy does not rule out the infection, and clinical assessment and appropriate testing guide the treatment decision.",
+        "Both features do not have to be positive in a symptomatic child; laboratory findings need to be considered with the history and examination.",
+        "Pyuria has several possible causes and does not establish a kidney stone diagnosis.",
+        "Delay until symptoms resolve could postpone appropriate treatment. The care team should assess the current findings and send cultures when indicated."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng224/resources/urinarytract-infection-in-under-16s-diagnosis-and-management-pdf-66143835667141#page=11"
+    },
+    {
+      "id": "NM12-089",
+      "d": "D",
+      "chapter": "Eye-and-ENT-Nursing",
+      "topic": "Imaging choice in synchronous pulsatile tinnitus",
+      "stem": "Two patients experience tinnitus that follows their heartbeat. Clinical and audiological assessments are normal in the first, who can have MRI. In the second, examination suggests an underlying middle-ear abnormality. Under NICE NG155, which initial imaging plans should the nurse anticipate from the specialist team?",
+      "opts": [
+        "MR angiography or MRI covering the relevant head, neck and ear structures for the first; contrast-enhanced temporal-bone CT for the second.",
+        "Contrast-enhanced temporal-bone CT alone for the first; no imaging for the second when the middle-ear finding is visible.",
+        "The same non-contrast head CT for both, irrespective of the examination findings.",
+        "Routine observation without imaging for the first; MRI only for the second, even though bone or middle-ear disease is suspected."
+      ],
+      "rationales": [
+        "Heartbeat-synchronous tinnitus warrants investigation. With a normal clinical and hearing assessment, MR imaging can assess vascular and other relevant causes. Suspected middle-ear or bony disease calls for contrast-enhanced CT of the temporal bone, with MRI added if further soft-tissue assessment is needed.",
+        "CT may be considered if MRI cannot be done, but this first patient can have MRI. The suspected middle-ear abnormality in the second needs appropriate imaging.",
+        "The examination guides the imaging choice; a generic non-contrast head scan does not match either recommended initial pathway.",
+        "Pulsatile tinnitus needs appropriate imaging even if the examination is normal. Suspected middle-ear or bony pathology makes targeted CT particularly useful."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng155/resources/tinnitus-assessment-and-management-pdf-66141841962949#page=15"
+    },
+    {
+      "id": "NM12-090",
+      "d": "D",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Age-specific imaging after atypical urinary tract infection",
+      "stem": "Two children aged 2 years and 5 years are assessed for atypical urinary tract infection, with inadequate response to appropriate antibiotic treatment after 48 hours. Neither has prior recurrent infection or another imaging indication, and neither qualifies for the isolated non-E. coli exception. Under NICE NG224 routine imaging tables, which combination should the nurse expect to coordinate with the specialist team?",
+      "opts": [
+        "Ultrasound during acute infection for both; a DMSA renal scan at 4–6 months for the 2-year-old but not routinely the 5-year-old.",
+        "Ultrasound during acute infection for both; routine DMSA at 4–6 months for both age groups.",
+        "Ultrasound within six weeks only for both; DMSA at 4–6 months only for the 5-year-old.",
+        "No ultrasound during the acute infection for either child; DMSA only if symptoms recur."
+      ],
+      "rationales": [
+        "Atypical infections require ultrasound during the acute episode in both age groups. For a child aged six months to under three years, the table also specifies delayed DMSA imaging; it does not routinely specify that scan for an older child with atypical UTI alone.",
+        "The delayed DMSA recommendation in this specific atypical-UTI pathway differs by age; it is not routine for a child aged three or older.",
+        "The acute ultrasound timing is missed, and the DMSA age distinction is reversed.",
+        "Acute imaging is part of the atypical pathway; further imaging depends on age, clinical findings and specialist assessment rather than waiting for another infection."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng224/resources/urinarytract-infection-in-under-16s-diagnosis-and-management-pdf-66143835667141#page=18"
+    }
+  ]
+}
