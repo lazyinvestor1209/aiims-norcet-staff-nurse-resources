@@ -3198,7 +3198,7 @@ try:
             for draft_path in held["draftPaths"]:
                 assert audit_page.request.get(base+"source-cache/"+draft_path).status==404
                 assert audit_page.request.get(base+"question-bank-cache/"+draft_path+".json").status==404
-            for held_path in [p for p in held["paths"] if p not in held["draftPaths"]]+held["folderAliases"]+held["draftPaths"][:1]+held["draftPaths"][-1:]:
+            for held_path in [p for p in held["paths"] if p not in held["draftPaths"]]+held["folderAliases"]+[p.rstrip("/") for p in held["folderAliases"]]+held["draftPaths"][:1]+held["draftPaths"][-1:]:
                 audit_page.goto(base+"?"+urlencode({"doc":held_path}),wait_until="domcontentloaded")
                 expect(audit_page.locator("#status")).to_have_text("Temporarily unavailable",timeout=30000)
                 expect(audit_page.locator("[data-publication-hold=true]")).to_be_visible()
