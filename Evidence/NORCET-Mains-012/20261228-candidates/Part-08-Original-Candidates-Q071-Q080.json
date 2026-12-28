@@ -1,0 +1,748 @@
+{
+  "status": "Candidate only — non-learner, no active scoring or publication.",
+  "part": "Part 08, Q071–Q080, Section 2 final ten",
+  "count": 10,
+  "difficulty": {
+    "E": 4,
+    "M": 4,
+    "D": 2
+  },
+  "cumulative": {
+    "items": 80,
+    "E": 32,
+    "M": 32,
+    "D": 16,
+    "optionRationales": 320
+  },
+  "target": {
+    "questions": 160,
+    "E": 64,
+    "M": 64,
+    "D": 32,
+    "sections": 4,
+    "sectionQuestions": 40,
+    "sectionTarget": {
+      "E": 16,
+      "M": 16,
+      "D": 8
+    },
+    "minutesPerSection": 45,
+    "marking": "+1/-1/3/0",
+    "content": "Nursing only; no GK, Aptitude, or SSC."
+  },
+  "prior": {
+    "head": "367ad2c062a0d75d59248ea88e513999e5d430b6",
+    "part01Blob": "d98d64dcd40da2606b378e2f6d775601dccabb16",
+    "part02Blob": "437da13c99bbb60a679288707d79e46a25485f97",
+    "part03Blob": "5657e93b6cdb9bbc8e937d8c7b8107d784c6e626",
+    "part04Blob": "4aba9edb15e485ee20d85809f3e204fb91975770",
+    "part05Blob": "07abc736ad7ed571ebe11061832ccb1a4663fc8c",
+    "part06Blob": "ee6b3cedc1c7fd44085a1de89a2dad679ebe6545",
+    "part07Blob": "2b0c0653a8d0530202a171edc0c0088c373549fa"
+  },
+  "finalAssembly": "Section 2 Q041–080 is complete and source-key-first Evidence remains immutable. Use section2AssemblyManifest for aligned option/rationale permutation and exactly 10 correct keys per letter, each 4E4M2D. Section1 manifest already retained in Part04. Full paper remains candidate-only until 160 questions pass final current-board and clinical release gates.",
+  "sourceBoard": {
+    "main": "f1ef63164612ab8e125af11a53743998cccd6f1a",
+    "base": "bcffaabf9ee8e3e316cc3e47379262367bfe8a25",
+    "baseKeyedOccurrences": 49241,
+    "baseExportSha256": "f02022f1be53d1d52062bce3b31672a568458efb2c92913a66f94ea3d72fd797",
+    "exactDelta": {
+      "source": "Current main compare, #834 exact four files: 20 CP, 20 Hypothermia, two non-scoring release review files; canonical parser returned 40 keyed contributions",
+      "deltaExportSha256": "6eec97bfc098e42bea77bc1402432adc74d65fef1454ea9700d4d5a3b4247ce8",
+      "hypothermia": "3ddd99b646f539f1f7b6b303bc81e95401a87a44",
+      "cerebralPalsy": "59cf067e26787813309c10eec25ee672380854ab"
+    },
+    "screenedOccurrences": 49301,
+    "caveat": "Exact canonical parser keyed occurrences including active, archived, Evidence and Drafts duplicates; not unique live total.",
+    "postScreenedMainDelta": "Current comparison through f1ef6316: #841 20 Eye/Ear topical medication questions active exact bank cf12dea5416152ce2af2449e2508a9d0a1afa71a, review d1a03ab7f4a32f8b9dd2e5dcf98d49ff1e55b2a0, canonical parser 20 keyed and zero rejected; prior #838/#840 SSC/social and #839 policy gate do not change nursing questions. Four repaired Respiratory objectives screened as current peers."
+  },
+  "sourceVerification": {
+    "references": "Current official NICE guidance PDFs. Q075 NG12 2026 recommendation 1.13.2 p38, 5/76×100=6.5789%, 6.6% rounded; Q079 NG89 1.11.3 conditional preoperative minimum intervals and exact time subtraction; Q080 NG124 day-specific PCO2 target ranges p16. Q074 p80 updated primary current NG101 guidance."
+  },
+  "screening": {
+    "active": "49,301 canonical-parser keyed occurrences including active, archived, Evidence and Drafts, current main f1ef6316. TF-IDF manual top8 stem+correct key and targeted concept searches. Rejected exact upper-limb orthopaedic prophylaxis threshold, transcutaneous neonatal oxygen monitoring, preventive compression for breast cancer, EVAR surveillance rationale, ovarian CA125 younger threshold, laryngeal dystonia and abdominal compartment syndrome after ruptured AAA (same diagnosis and findings acute pancreatitis existing active plus held neonatal gastroschisis). Replaced Q075 with distinct 2026 unexplained-weight-loss cancer referral approach; final exact Q075/Q076/Q078 nearest8 rechecked. Q072 rationale and Q074 URL changes do not affect objective.",
+    "comparisonNotes": [
+      "Q071 maintain participation when individual cardiac rehab component declined, distinct from home-based option due transport, conditions before exercise, work return, or generic informed refusal.",
+      "Q072 FIT sample return accessibility/help distinct from FIT laboratory method, interpretation of positive threshold, other medicine-label accessibility or stool test collection technique; referral safety-net added to rationale.",
+      "Q073 ongoing child SCI growth/nutrition monitoring, distinct from acute injury referral time or neurological levels/rehab goals.",
+      "Q074 early specialist referral after confirmed new established breast cancer-related lymphoedema, distinct from established stable resistance exercise, prevention compression, or cancer symptom-control referral.",
+      "Q075 age>=60 and >5% in six months unexplained weight loss requiring urgent cancer investigation or referral; not pure percentage calculation, lymphoma staging threshold, MASLD nutrition or a disease-specific cancer pathway.",
+      "Q076 tissue viability checks with motor/sensory loss after peripheral nerve injury despite lack of pain, distinct from prognosis nerve conduction, diagnosis of neuropathic pain or peripheral cannulation injury.",
+      "Q077 negative colour duplex alone cannot rule out endoleak when sac enlarges, distinct from endoleak classification and reason to enroll in surveillance.",
+      "Q078 nutrition surveillance with combined burns and trauma and specialist dietitian, distinct from swallowing-related nutrition, COPD medicine weight loss, or cancer unexplained loss.",
+      "Q079 preoperative pharmacological VTE prophylaxis last-dose cutoff for delayed fragility hip surgery, not routine postoperative prophylaxis timing, upper limb approach, neuraxial requirements, or pregnancy drug timing.",
+      "Q080 neonatal invasive ventilation PCO2 age-specific range interpretation, distinct from oxygen target, transcutaneous oxygen monitoring or adult CO2 targets."
+    ],
+    "held": "Independent urgent_mock_navigation screened final exact8e0d9392fa050fd13278399521cad33a639b5f5c against 4,062 retained/current/peer rows and intra80, including prior70, Rectal/Vaginal20 R2 exact86574824f5f7e5e57c27d13907c5eadd38a5bd9b and Respiratory repaired4. Initial Q075 compartment syndrome conservative HOLD; revised Q075 cancer referral clear. Q72/74/76/78 refined and rechecked, all10 PASS, no objective duplication or intra-paper cue.",
+    "clinical": "Independent release_verify final exact8e0d9392fa050fd13278399521cad33a639b5f5c readback all10 clinical/source/calibration PASS 4E4M2D. Q075 threshold/calculation exact 5/76=6.58%, age67/6months, NG12 1.13.2. Q072 referral safety net, Q074 updated current p80, Q076/Q078 comparable distractors. Q079 conditional minimum intervals Thursday 02:00 / Wednesday 14:00 and clear no other longer interval; Q080 correct day-specific ranges. All40 rationales and keys checked. Candidate-only."
+  },
+  "items": [
+    {
+      "id": "NM12-071",
+      "d": "E",
+      "chapter": "Cardiovascular-System",
+      "topic": "Participation in cardiac rehabilitation after myocardial infarction",
+      "stem": "A person recovering from myocardial infarction is willing to attend the education and stress-management sessions but declines one exercise session after discussing the options. What is the appropriate response by the cardiac rehabilitation nurse?",
+      "opts": [
+        "Keep the other suitable programme components available and discuss individual exercise options.",
+        "Suspend access to education until the person accepts every exercise component.",
+        "Discharge the person from rehabilitation and offer only routine medication follow-up.",
+        "Require a new referral before the person may attend any other session."
+      ],
+      "rationales": [
+        "Cardiac rehabilitation includes several useful parts. A person who declines one component should still have access to the others that fit their needs, and exercise choices can be revisited.",
+        "Making education conditional on accepting exercise creates an unnecessary barrier to rehabilitation.",
+        "Medication follow-up matters, but it does not replace the benefits of a rehabilitation programme.",
+        "A decision about one session does not by itself justify requiring another referral or preventing other suitable activities."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng185/resources/acute-coronary-syndromespdf-66142023361477#page=48"
+    },
+    {
+      "id": "NM12-072",
+      "d": "E",
+      "chapter": "Community-Health-Nursing",
+      "topic": "Helping patients return FIT stool samples",
+      "stem": "An adult has been asked to provide a faecal immunochemical test (FIT) sample because of bowel symptoms. The person has poor eyesight and says they cannot read the collection instructions. What is the nurse's best next action?",
+      "opts": [
+        "Arrange accessible explanations and practical support so the person can return the requested sample.",
+        "Record the patient as unwilling to complete testing because the written instructions were provided.",
+        "Send another identical instruction sheet and wait for the person to manage independently.",
+        "Cancel the investigation because the person cannot follow the printed directions."
+      ],
+      "rationales": [
+        "A patient may need extra support to complete the test. The nurse can arrange clear verbal or accessible instructions, appropriate assistance and follow-up without compromising privacy. If substantial clinical concern for cancer persists, referral should not wait for a returned FIT sample.",
+        "Difficulty reading is an access barrier, not refusal. The nurse should address the barrier before assuming the patient is unwilling.",
+        "Repeating information in an inaccessible format does not solve the difficulty or help ensure the sample is returned.",
+        "A disability does not remove the clinical reason for investigation; support and follow-up should be arranged."
+      ],
+      "src": "https://www.nice.org.uk/guidance/htg690/resources/quantitative-faecal-immunochemical-testing-to-guide-colorectal-cancer-pathway-referral-in-primary-care-pdf-1809598882149061#page=5"
+    },
+    {
+      "id": "NM12-073",
+      "d": "E",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Growth and nutrition during spinal cord injury rehabilitation",
+      "stem": "A 10-year-old child has been medically stabilized after a spinal cord injury and is beginning long-term rehabilitation. Besides neurological function, which area requires continued monitoring throughout rehabilitation because the child is still developing?",
+      "opts": [
+        "Growth and nutrition, including changes in skeletal development.",
+        "Growth only at the initial assessment before the rehabilitation plan begins.",
+        "Adult weight targets without measuring growth over time.",
+        "Food intake only during periods when the child complains of hunger."
+      ],
+      "rationales": [
+        "The growing child's nutritional requirements and body development can change after spinal injury. Serial measurements and appropriate assessment help identify problems early and guide specialist support.",
+        "A single measurement cannot reveal changes during childhood growth and rehabilitation.",
+        "Adult weight targets do not account for a child's developing body or changing growth trajectory.",
+        "Hunger alone does not reliably show whether a child's intake and growth are adequate."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng211/resources/rehabilitation-after-traumatic-injury-pdf-66143770162117#page=70"
+    },
+    {
+      "id": "NM12-074",
+      "d": "E",
+      "chapter": "Oncology-and-Palliative-Care",
+      "topic": "Referral for newly developed breast cancer-related lymphoedema",
+      "stem": "A person treated for breast cancer has developed persistent arm swelling and has been assessed for other urgent causes. The clinician confirms breast cancer-related lymphoedema. Which service should the nurse arrange access to as soon as possible?",
+      "opts": [
+        "A specialist lymphoedema service for assessment and individualized management.",
+        "A routine general wellness class without a referral for the swelling.",
+        "A delayed review at the next annual cancer appointment before management is discussed.",
+        "A garment supplier without specialist assessment of fit or treatment needs."
+      ],
+      "rationales": [
+        "Specialist lymphoedema staff can assess the swelling, symptoms and function, discuss treatment options and help the person manage the condition safely.",
+        "General exercise and wellness support may be useful but do not replace specialist assessment of established lymphoedema.",
+        "Delaying assessment to the next routine annual visit can postpone appropriate management and prolong discomfort or disability.",
+        "Compression or other treatment choices should follow an appropriate assessment; purchasing equipment alone is not specialist care."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng101/resources/early-and-locally-advanced-breast-cancer-diagnosis-and-management-pdf-66141532913605#page=80"
+    },
+    {
+      "id": "NM12-075",
+      "d": "M",
+      "chapter": "Oncology-and-Palliative-Care",
+      "topic": "Urgent cancer assessment for unexplained weight loss",
+      "stem": "A 67-year-old adult weighed 76 kg six months ago and now weighs 71 kg without trying to lose weight. The clinician has found no clear cause. Which interpretation of the April 2026 NICE NG12 recommendation should guide the nurse's follow-up?",
+      "opts": [
+        "The weight loss is about 6.6%; assess other findings and arrange urgent investigation or appropriate cancer-pathway referral with the clinician.",
+        "The loss is below 5%; routine dietary advice without further assessment meets the recommendation.",
+        "The loss is about 6.6%, but urgent investigation applies only when weight loss is accompanied by a specific organ symptom.",
+        "The loss is above 5%; cancer is confirmed and the patient should begin cancer treatment without further tests."
+      ],
+      "rationales": [
+        "Five kilograms divided by the starting 76 kg is approximately 6.6%. For unexplained loss greater than 5% in six months at age 60 or older, NICE supports assessing other findings and offering urgent investigation or an appropriate referral pathway.",
+        "The calculation exceeds 5%, and unexplained weight loss at this level warrants clinical assessment rather than dietary advice alone.",
+        "The recommendation also covers non-site-specific unexplained weight loss. Additional findings help choose the appropriate investigation or referral, but a specific organ symptom is not required to act.",
+        "Weight loss may indicate cancer or many other conditions; it does not establish a diagnosis. Further assessment and investigation are necessary."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng12/resources/suspected-cancer-recognition-and-referral-pdf-1837268071621#page=38"
+    },
+    {
+      "id": "NM12-076",
+      "d": "M",
+      "chapter": "Neurological-System",
+      "topic": "Tissue protection after peripheral nerve injury",
+      "stem": "A patient recovering from a traumatic peripheral nerve injury has marked loss of hand sensation and motor control. The hand rests against the wheelchair arm for extended periods, but the patient reports no pain. Which risk should guide the nursing assessment?",
+      "opts": [
+        "Assess tissue viability and skin regularly, and review contact pressure and safe supported positioning.",
+        "Increase sensory rehabilitation sessions while relying on the patient to report painful pressure.",
+        "Prioritize scheduled strength and range-of-motion testing, with skin inspection only if discomfort develops.",
+        "Use the existing positioning plan unchanged until a repeat nerve conduction study demonstrates recovery."
+      ],
+      "rationales": [
+        "Loss of sensation can conceal pressure damage, and motor weakness may limit repositioning. Regular inspection and safe positioning protect tissue while neurological recovery is assessed.",
+        "Sensory rehabilitation may support recovery, but pain reporting is unreliable when sensation is reduced; it cannot be the only trigger for skin assessment.",
+        "Strength and range of motion are useful rehabilitation measures, but they do not replace direct inspection for tissue injury.",
+        "Nerve conduction testing can help evaluate recovery; waiting for those results before reviewing ongoing pressure exposure leaves preventable tissue risk unaddressed."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng211/resources/rehabilitation-after-traumatic-injury-pdf-66143770162117#page=77"
+    },
+    {
+      "id": "NM12-077",
+      "d": "M",
+      "chapter": "Cardiovascular-System",
+      "topic": "Suspected endoleak after endovascular aneurysm repair",
+      "stem": "A person who previously had endovascular repair of an abdominal aortic aneurysm has an unexplained increase in aneurysm sac diameter. A colour duplex ultrasound has not shown an endoleak. What should the nurse recognize when coordinating follow-up with the vascular team?",
+      "opts": [
+        "A negative colour duplex result alone does not exclude an endoleak; further assessment is needed if suspicion remains.",
+        "The negative scan reliably excludes an endoleak even if the aneurysm sac continues to enlarge.",
+        "Routine annual follow-up is sufficient because enlargement cannot be related to a graft problem after successful repair.",
+        "Aneurysm sac enlargement on its own confirms a particular endoleak type, so further imaging is unnecessary."
+      ],
+      "rationales": [
+        "Blood may enter the aneurysm sac after repair even when a colour duplex study fails to show it. Ongoing concern needs specialist imaging and interpretation rather than reassurance from one negative result.",
+        "The test may not identify every leak, and the unexplained enlargement is an additional reason to investigate.",
+        "Enlargement can be a sign of a complication after repair; the initial procedure's success does not exclude later problems.",
+        "Sac size does not establish the source or type of leak. The specialist team needs appropriate imaging to investigate the finding."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng156/resources/abdominal-aortic-aneurysm-diagnosis-and-management-pdf-66141843642565#page=21"
+    },
+    {
+      "id": "NM12-078",
+      "d": "M",
+      "chapter": "Integumentary-System-and-Burns",
+      "topic": "Nutrition surveillance after burns with other traumatic injuries",
+      "stem": "A patient recovering from extensive burns and multiple fractures has closed wounds but now shows continued weight loss and reduced strength during rehabilitation. Which response best addresses the additional nutrition risk described in NICE NG211?",
+      "opts": [
+        "Track weight regularly and involve a dietitian experienced in burns to review nutritional needs.",
+        "Review food intake at meals and arrange specialist dietetic assessment only after the patient starts losing appetite.",
+        "Refer the patient for more strengthening sessions and review nutrition only if rehabilitation goals are not met.",
+        "Use a routine general diet plan and monitor dietary intake without following weight changes."
+      ],
+      "rationales": [
+        "Burns with other trauma can increase metabolic demands for a prolonged period. Weight trends and specialist nutritional assessment help identify continuing loss of body mass and support rehabilitation.",
+        "Good appetite does not establish that intake matches increased metabolic demand. The continued weight loss and weakness warrant review now.",
+        "Strengthening may help recovery, but the ongoing loss of weight and strength should prompt nutritional assessment rather than waiting for exercise goals to fail.",
+        "A general plan and intake record alone do not identify changes in body mass or need for burn-specific support; regular weight review and specialist advice are relevant."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng211/resources/rehabilitation-after-traumatic-injury-pdf-66143770162117#page=56"
+    },
+    {
+      "id": "NM12-079",
+      "d": "D",
+      "chapter": "Musculoskeletal-System",
+      "topic": "Preoperative VTE prophylaxis timing in delayed fragility fracture surgery",
+      "stem": "Two adults with fragility hip fractures have surgery delayed beyond the day after admission. The surgical team considers pharmacological VTE prophylaxis appropriate. Both are scheduled for surgery on Thursday at 14:00; one has a prescribed LMWH regimen and the other fondaparinux. Using the minimum preoperative intervals in NICE NG89, and assuming no other reason for a longer interval, which pair represents the latest allowable final prophylactic doses to clarify with the team?",
+      "opts": [
+        "LMWH Thursday 02:00; fondaparinux Wednesday 14:00.",
+        "LMWH Wednesday 14:00; fondaparinux Thursday 02:00.",
+        "LMWH Thursday 08:00; fondaparinux Wednesday 20:00.",
+        "LMWH Thursday 02:00; fondaparinux Thursday 02:00."
+      ],
+      "rationales": [
+        "LMWH needs at least 12 hours before this operation, so 14:00 minus 12 hours is Thursday 02:00. Fondaparinux needs at least 24 hours, making the cutoff Wednesday 14:00. The team must review the actual schedule, renal function, bleeding and anaesthetic requirements.",
+        "The intervals have been reversed. A 24-hour LMWH gap exceeds the stated minimum, but a 12-hour fondaparinux gap is too short.",
+        "The LMWH gap would be only six hours and the fondaparinux gap 18 hours, so both fall short of the stated minimum intervals.",
+        "The LMWH time meets the stated minimum, but fondaparinux requires a longer gap of at least 24 hours."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng89/resources/venous-thromboembolism-in-over-16s-reducing-the-risk-of-hospitalacquired-deep-vein-thrombosis-orpulmonary-embolism-pdf-1837703092165#page=20"
+    },
+    {
+      "id": "NM12-080",
+      "d": "D",
+      "chapter": "Neonatal-Nursing",
+      "topic": "Age-dependent PCO2 targets during preterm invasive ventilation",
+      "stem": "Two babies born preterm are receiving invasive ventilation. Baby A is on day 2 after birth and baby B on day 5. A validated blood gas shows PCO2 of 9.2 kPa in both, and the neonatal team follows the NICE NG124 target ranges. Which interpretation is correct, before any individualized ventilator decision?",
+      "opts": [
+        "Baby A is above the day-specific target range; baby B is within the target range.",
+        "Both babies are above their day-specific target ranges.",
+        "Baby A is within target range, but baby B is above its range.",
+        "Both babies are below their day-specific target ranges."
+      ],
+      "rationales": [
+        "The recommended range is 4.5–8.5 kPa in days 1–3, then 4.5–10 kPa from day 4. A value of 9.2 is above the earlier upper limit but within the later range; clinical context still guides any changes.",
+        "The value is high for day 2 but not above the specified day 5 upper limit.",
+        "This reverses the age-specific interpretation; the upper target limit is higher from day 4.",
+        "The lower limit is 4.5 kPa in both age groups. The reported value is not below that threshold."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng124/resources/specialist-neonatal-respiratory-care-for-babies-born-preterm-pdf-66141658884805#page=16"
+    }
+  ],
+  "section2AssemblyManifest": {
+    "algorithm": "Fixed seeded xorshift32 Fisher-Yates. Initial seed 0x01208041, create E/M arrays [0,1,2,3] repeated four times and D array repeated twice. Shuffle E, M, D in that order using modulo i+1; use pop() per source item NM12-041..080 to choose correct new slot. Shuffle distractor indices [1,2,3] via same PRNG, insert zero at selected slot. Order lists map final A/B/C/D to original zero-based option and matching rationale indices. Use listed order as authoritative; verify no changes to option/rationale pair content. Keep existing candidate evidence key-first. No run of three identical answer positions within section.",
+    "balance": {
+      "A": {
+        "E": 4,
+        "M": 4,
+        "D": 2
+      },
+      "B": {
+        "E": 4,
+        "M": 4,
+        "D": 2
+      },
+      "C": {
+        "E": 4,
+        "M": 4,
+        "D": 2
+      },
+      "D": {
+        "E": 4,
+        "M": 4,
+        "D": 2
+      }
+    },
+    "items": [
+      {
+        "id": "NM12-041",
+        "d": "E",
+        "key": "B",
+        "order": [
+          1,
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "id": "NM12-042",
+        "d": "E",
+        "key": "D",
+        "order": [
+          1,
+          2,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "NM12-043",
+        "d": "E",
+        "key": "C",
+        "order": [
+          3,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "NM12-044",
+        "d": "E",
+        "key": "B",
+        "order": [
+          2,
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "id": "NM12-045",
+        "d": "M",
+        "key": "A",
+        "order": [
+          0,
+          1,
+          3,
+          2
+        ]
+      },
+      {
+        "id": "NM12-046",
+        "d": "M",
+        "key": "B",
+        "order": [
+          1,
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "id": "NM12-047",
+        "d": "M",
+        "key": "A",
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "id": "NM12-048",
+        "d": "M",
+        "key": "D",
+        "order": [
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "NM12-049",
+        "d": "D",
+        "key": "B",
+        "order": [
+          3,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "NM12-050",
+        "d": "D",
+        "key": "A",
+        "order": [
+          0,
+          1,
+          3,
+          2
+        ]
+      },
+      {
+        "id": "NM12-051",
+        "d": "E",
+        "key": "D",
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "NM12-052",
+        "d": "E",
+        "key": "A",
+        "order": [
+          0,
+          2,
+          3,
+          1
+        ]
+      },
+      {
+        "id": "NM12-053",
+        "d": "E",
+        "key": "A",
+        "order": [
+          0,
+          2,
+          3,
+          1
+        ]
+      },
+      {
+        "id": "NM12-054",
+        "d": "E",
+        "key": "C",
+        "order": [
+          3,
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "NM12-055",
+        "d": "M",
+        "key": "C",
+        "order": [
+          1,
+          2,
+          0,
+          3
+        ]
+      },
+      {
+        "id": "NM12-056",
+        "d": "M",
+        "key": "D",
+        "order": [
+          1,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "NM12-057",
+        "d": "M",
+        "key": "C",
+        "order": [
+          2,
+          3,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "NM12-058",
+        "d": "M",
+        "key": "D",
+        "order": [
+          1,
+          2,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "NM12-059",
+        "d": "D",
+        "key": "A",
+        "order": [
+          0,
+          2,
+          1,
+          3
+        ]
+      },
+      {
+        "id": "NM12-060",
+        "d": "D",
+        "key": "C",
+        "order": [
+          3,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "NM12-061",
+        "d": "E",
+        "key": "B",
+        "order": [
+          1,
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "id": "NM12-062",
+        "d": "E",
+        "key": "D",
+        "order": [
+          1,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "NM12-063",
+        "d": "E",
+        "key": "C",
+        "order": [
+          1,
+          2,
+          0,
+          3
+        ]
+      },
+      {
+        "id": "NM12-064",
+        "d": "E",
+        "key": "A",
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "id": "NM12-065",
+        "d": "M",
+        "key": "B",
+        "order": [
+          2,
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "id": "NM12-066",
+        "d": "M",
+        "key": "C",
+        "order": [
+          3,
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "NM12-067",
+        "d": "M",
+        "key": "A",
+        "order": [
+          0,
+          1,
+          3,
+          2
+        ]
+      },
+      {
+        "id": "NM12-068",
+        "d": "M",
+        "key": "A",
+        "order": [
+          0,
+          2,
+          3,
+          1
+        ]
+      },
+      {
+        "id": "NM12-069",
+        "d": "D",
+        "key": "D",
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "NM12-070",
+        "d": "D",
+        "key": "D",
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "NM12-071",
+        "d": "E",
+        "key": "C",
+        "order": [
+          2,
+          1,
+          0,
+          3
+        ]
+      },
+      {
+        "id": "NM12-072",
+        "d": "E",
+        "key": "D",
+        "order": [
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "NM12-073",
+        "d": "E",
+        "key": "B",
+        "order": [
+          2,
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "id": "NM12-074",
+        "d": "E",
+        "key": "A",
+        "order": [
+          0,
+          3,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "NM12-075",
+        "d": "M",
+        "key": "C",
+        "order": [
+          1,
+          2,
+          0,
+          3
+        ]
+      },
+      {
+        "id": "NM12-076",
+        "d": "M",
+        "key": "D",
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "NM12-077",
+        "d": "M",
+        "key": "B",
+        "order": [
+          3,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "NM12-078",
+        "d": "M",
+        "key": "B",
+        "order": [
+          3,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "id": "NM12-079",
+        "d": "D",
+        "key": "C",
+        "order": [
+          1,
+          3,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "NM12-080",
+        "d": "D",
+        "key": "B",
+        "order": [
+          3,
+          0,
+          1,
+          2
+        ]
+      }
+    ]
+  }
+}
