@@ -1,0 +1,275 @@
+[
+  {
+    "id": "CHN-M05-20261228-021",
+    "difficulty": "Easy",
+    "key": "A",
+    "objective": "Secondhand e-cigarette aerosol",
+    "stem": "A student says that the cloud from an e-cigarette is only harmless water vapour. What should the nurse explain?",
+    "options": [
+      "The aerosol may contain nicotine and other harmful substances that can expose nearby people",
+      "It contains only drinking water",
+      "It cannot affect anyone except the device user",
+      "It becomes harmless if it has a pleasant smell"
+    ],
+    "rationales": [
+      "E-cigarette emissions can contain harmful substances, so inhalation by people nearby is also a health concern.",
+      "The aerosol is not simply water vapour.",
+      "People around the user may inhale emissions.",
+      "Odour does not establish the safety of an inhaled substance."
+    ],
+    "source": "https://www.who.int/news-room/questions-and-answers/item/tobacco-e-cigarettes",
+    "status": "Provisional substitution after independent broad-active repeat flag; full exact active and held screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-024",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "Nicotine dependence and vaping",
+    "stem": "An adolescent who has never smoked asks whether a nicotine-containing e-cigarette can create dependence. Which response is correct?",
+    "options": [
+      "Dependence occurs only with cigarettes made of tobacco leaves",
+      "A sweet flavour prevents dependence",
+      "Nicotine in vapour cannot affect the brain",
+      "Nicotine-containing e-cigarettes can cause dependence"
+    ],
+    "rationales": [
+      "Nicotine is addictive regardless of whether it is delivered from tobacco leaves or another product.",
+      "Flavour does not remove nicotine's addictive effects.",
+      "Nicotine exposure can affect the brain and is particularly concerning in adolescence.",
+      "The product can deliver nicotine and increase the likelihood of dependence."
+    ],
+    "source": "https://www.who.int/news-room/questions-and-answers/item/tobacco-e-cigarettes",
+    "status": "Provisional substitution after independent broad-active repeat flag; full exact active and held screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-025",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "Tobacco-free school contact signage",
+    "stem": "A school displays a no-tobacco sign, but students cannot identify the person responsible for receiving concerns about tobacco use. Which ToFEI improvement helps make reporting accessible?",
+    "options": [
+      "Display current details of designated tobacco monitors on relevant signage",
+      "Remove signs to reduce complaints",
+      "Require students to report only to an outside vendor",
+      "Publish students' names whenever a concern is reported"
+    ],
+    "rationales": [
+      "The ToFEI guidelines include named or designated monitors and relevant contact details so stakeholders know how to seek help.",
+      "Removing information makes reporting less accessible.",
+      "An outside vendor is not the school's designated monitoring contact.",
+      "Publicly identifying students can discourage appropriate reporting and undermine privacy."
+    ],
+    "source": "https://www.ntcp.mohfw.gov.in/assets/document/TEFI-Guidelines.pdf#page=16",
+    "status": "Provisional substitution after independent broad-active repeat flag; full exact active and held screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-026",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Whole tobacco-free school campus",
+    "stem": "A visitor argues that the school's no-tobacco rule applies only to students. Which explanation is correct under tobacco-free education guidance?",
+    "options": [
+      "Teachers and visitors are exempt",
+      "The rule applies to everyone in the premises, including staff and visitors",
+      "Tobacco use is permitted whenever lessons are not taking place",
+      "The rule concerns cigarettes but not use of chewing tobacco"
+    ],
+    "rationales": [
+      "Staff and visitors contribute to the school environment and are not exempt.",
+      "A tobacco-free institution applies its no-use norm to students, staff and others on the premises.",
+      "Use outside lesson hours can still expose people and undermine the policy.",
+      "The guidance addresses tobacco use, including smoking and chewing."
+    ],
+    "source": "https://www.ntcp.mohfw.gov.in/assets/document/TEFI-Guidelines.pdf#page=8",
+    "status": "Provisional substitution after independent broad-active repeat flag; full exact active and held screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-027",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "Observed tobacco-free compliance",
+    "stem": "A school reports full tobacco-free compliance because signs are displayed. During a visit, a nurse notices multiple discarded tobacco pouches and tobacco-spitting marks on campus. Which conclusion is most appropriate?",
+    "options": [
+      "The signs alone establish full compliance",
+      "The discarded materials must be ignored if no one is currently using them",
+      "The physical evidence suggests a possible compliance gap that requires review and corrective action",
+      "The sign removes any need for monitoring"
+    ],
+    "rationales": [
+      "Signage is one indicator, not proof of actual behaviour.",
+      "Physical evidence can reveal tobacco use that was not observed directly.",
+      "The ToFEI scorecard includes evidence of tobacco use such as pouches and spitting marks. Review implementation and address gaps.",
+      "Monitoring is needed to determine whether the policy is operating."
+    ],
+    "source": "https://www.ntcp.mohfw.gov.in/assets/document/TEFI-Guidelines.pdf#page=16",
+    "status": "Provisional substitution after independent broad-active repeat flag; full exact active and held screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-031",
+    "difficulty": "Easy",
+    "key": "C",
+    "objective": "Tobacco-free institution code of conduct",
+    "stem": "A school is revising its written rules to reinforce tobacco prevention. Which norm should be included as part of a tobacco-free campus approach?",
+    "options": [
+      "Allow tobacco use during breaks",
+      "Permit chewing tobacco in staff rooms",
+      "Include an explicit no-tobacco-use norm in the institution's code of conduct",
+      "Restrict tobacco rules to students taking examinations"
+    ],
+    "rationales": [
+      "Break periods do not remove the need for a tobacco-free environment.",
+      "Staff rooms are part of the institution and tobacco use undermines the policy.",
+      "A clear written no-use norm helps communicate the expected behaviour and supports implementation.",
+      "The policy is not limited to examinations or specific student groups."
+    ],
+    "source": "https://www.ntcp.mohfw.gov.in/assets/document/TEFI-Guidelines.pdf#page=16",
+    "status": "Provisional substitution after independent broad-active repeat flag; full exact active and held screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-036",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "India electronic cigarette commercial prohibition",
+    "stem": "A student asks whether ordinary retail sale of e-cigarettes is permitted in India under the Prohibition of Electronic Cigarettes Act, 2019. Which answer is correct?",
+    "options": [
+      "Sale is freely permitted to all adults",
+      "Sale is allowed if a warning label is used",
+      "Sale is permitted when the product has a fruit flavour",
+      "Commercial sale of electronic cigarettes is prohibited under the Act"
+    ],
+    "rationales": [
+      "The Act specifically prohibits sale rather than generally permitting adult retail sale.",
+      "A warning label does not remove the prohibition.",
+      "The prohibition is not lifted by flavouring.",
+      "The 2019 Act prohibits specified commercial activities involving electronic cigarettes, including sale."
+    ],
+    "source": "https://ntcp.mohfw.gov.in/assets/document/The-Prohibition-of-Electronic-Cigarettes-Production-Manufacture-Import-Export-Transport-Sale-Distribution-Storage-and-Advertisement%29-Act-2019.pdf#page=1",
+    "status": "Provisional substitution after independent broad-active repeat flag; full exact active and held screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-041",
+    "difficulty": "Easy",
+    "key": "A",
+    "objective": "Oral nicotine pouch exposure",
+    "stem": "A young person believes a nicotine pouch cannot deliver nicotine because it contains no tobacco leaf. What is the correct explanation?",
+    "options": [
+      "Nicotine can be absorbed through the lining of the mouth even without tobacco leaf",
+      "The pouch has no effect unless it is burned",
+      "Nicotine can enter the body only through the lungs",
+      "The absence of leaves proves the product is nicotine-free"
+    ],
+    "rationales": [
+      "The 2026 advisory describes oral absorption and systemic delivery of nicotine from these products. Lack of tobacco leaf does not make them nicotine-free.",
+      "Nicotine pouches target oral absorption without combustion.",
+      "Nicotine can enter the body through routes other than the lungs.",
+      "A product can contain nicotine derived from tobacco or synthetic sources even when it has no leaf material."
+    ],
+    "source": "https://ntcp.mohfw.gov.in/assets/document/CIRCULAR-ADVISORY/Advisory_on_Oral_Nicotine_Pouches_18-09-2026.pdf#page=1",
+    "status": "Provisional substitution after independent broad-active repeat flag; full exact active and held screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-046",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Pan masala risk counselling",
+    "stem": "A student says pan masala without tobacco or nicotine must be completely safe. What does the tobacco-free educational institution guidance advise?",
+    "options": [
+      "Encourage regular use because it has no tobacco",
+      "Discourage its use because it can still be injurious to health",
+      "Recommend it as a mandatory alternative to tobacco",
+      "Treat absence of nicotine as a guarantee of safety"
+    ],
+    "rationales": [
+      "Tobacco-free pan masala is not automatically harmless.",
+      "The guideline explicitly advises discouraging its use because it can be harmful even without tobacco or nicotine.",
+      "Health education should not promote another harmful product as a substitute.",
+      "The absence of one harmful substance does not guarantee that all ingredients and effects are safe."
+    ],
+    "source": "https://www.ntcp.mohfw.gov.in/assets/document/TEFI-Guidelines.pdf#page=8",
+    "status": "Provisional substitution after independent broad-active repeat flag; full exact active and held screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-047",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "School tobacco monitor participation",
+    "stem": "A school head plans to assign tobacco-control duties solely to external inspectors. Which arrangement better reflects the ToFEI approach?",
+    "options": [
+      "Exclude school staff from tobacco prevention activities",
+      "Allow only product retailers to handle concerns",
+      "Designate appropriate school tobacco monitors and include students in prevention activities according to the guideline",
+      "Avoid assigning responsibilities so that everyone is equally unaware"
+    ],
+    "rationales": [
+      "School staff are important stakeholders for implementation.",
+      "Retailers are not the intended school monitoring resource.",
+      "The guidance emphasizes designated monitors and participation of key stakeholders, including secondary-school students as appropriate.",
+      "Unassigned accountability makes coordinated action and reporting more difficult."
+    ],
+    "source": "https://www.ntcp.mohfw.gov.in/assets/document/TEFI-Guidelines.pdf#page=7",
+    "status": "Provisional substitution after independent broad-active repeat flag; full exact active and held screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-054",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Pedestrian road crossing safety",
+    "stem": "A child is learning to walk to school along a busy road. Which habit helps reduce road injury risk?",
+    "options": [
+      "Cross between moving vehicles without looking",
+      "Use a designated safe crossing where available and check traffic before crossing",
+      "Walk in the traffic lane while using headphones",
+      "Follow another pedestrian without checking traffic"
+    ],
+    "rationales": [
+      "Crossing without adequate visibility or attention increases danger.",
+      "A suitable designated crossing and attention to traffic help reduce pedestrian risk. Children may need adult supervision depending on age and conditions.",
+      "Walking in the traffic lane while distracted increases exposure to vehicles.",
+      "A person should not assume the actions of another pedestrian make crossing safe."
+    ],
+    "source": "https://www.who.int/en/news-room/fact-sheets/detail/road-traffic-injuries",
+    "status": "Provisional substitution after independent broad-active repeat flag; full exact active and held screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-056",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "Worn toothbrush replacement",
+    "stem": "During a personal hygiene visit, a nurse observes that a family's toothbrush has badly worn, spread-out bristles. Which advice is appropriate?",
+    "options": [
+      "Share it with other family members",
+      "Continue using it as long as the handle remains intact",
+      "Trim the bristles and continue indefinitely",
+      "Replace the worn brush with a suitable new one"
+    ],
+    "rationales": [
+      "Sharing increases the chance of transferring material between users.",
+      "Worn bristles can reduce effective cleaning even when the handle is undamaged.",
+      "Trimming worn bristles is not an appropriate substitute for replacement.",
+      "Replacing a worn brush helps maintain effective oral cleaning."
+    ],
+    "source": "https://iris.who.int/bitstream/handle/10665/206828/Guidelines_on_oral_health_eng.pdf?sequence=1#page=19",
+    "status": "Provisional substitution after independent broad-active repeat flag; full exact active and held screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-059",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "School health corner tobacco education",
+    "stem": "A school wants students to access accurate tobacco-prevention material between scheduled health lectures. Which measure is described in NHM tobacco-control operational guidance?",
+    "options": [
+      "Make all educational material accessible only to teachers",
+      "Display commercial tobacco promotional materials for comparison",
+      "Provide a school health corner with suitable tobacco and health education material",
+      "Remove health information after each awareness talk"
+    ],
+    "rationales": [
+      "Students are direct beneficiaries and should be able to access suitable information.",
+      "Commercial promotion can undermine tobacco prevention.",
+      "The guideline describes a health corner where students can access tobacco-related and other health education material.",
+      "Ongoing access supports reinforcement of learning beyond a single session."
+    ],
+    "source": "https://nhm.gov.in/NTCP/Manuals_Guidelines/Operational_Guidelines-NTCP.pdf#page=43",
+    "status": "Provisional substitution after independent broad-active repeat flag; full exact active and held screen pending"
+  }
+]
