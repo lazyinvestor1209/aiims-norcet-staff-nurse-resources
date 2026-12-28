@@ -1,0 +1,40 @@
+/* Restrained interactive card feedback; no layout or answer-state changes. */
+.studio-react :is(#library .chapter-card,#home .daily-action,#home .recent-entry,#resume-page .recent-entry,#reader #content .chapter-destination,#reader #content .tracked-resource-card,#reader #content .file-card:not(.tracked-resource-card *)),
+  html.studio-react body.master-series-page #catalog .cards>article.card[data-paper] {
+  box-shadow:0 1px 4px color-mix(in srgb,var(--ink) 7%,transparent);
+}
+@media (hover:hover) and (pointer:fine) {
+  /* Move the card once, not both the card and its inner link. */
+  .studio-react :is(#home,#resume-page) .recent-entry>.recent-card:hover {transform:none}
+  .studio-react :is(#library .chapter-card:hover,#home .daily-action:hover,#home .recent-entry:hover,#resume-page .recent-entry:hover,#reader #content .chapter-destination:hover,#reader #content .tracked-resource-card:hover,#reader #content .file-card:not(.tracked-resource-card *):hover),
+  html.studio-react body.master-series-page #catalog .cards>article.card[data-paper]:hover {
+    background:var(--ds-action-subtle);
+    border-color:var(--ds-action-border,var(--ds-action));
+    box-shadow:0 6px 16px color-mix(in srgb,var(--ink) 9%,transparent);
+  }
+}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  .studio-react :is(#library .chapter-card,#home .daily-action,#home .recent-entry,#resume-page .recent-entry,#reader #content .chapter-destination,#reader #content .tracked-resource-card,#reader #content .file-card:not(.tracked-resource-card *)),
+  html.studio-react body.master-series-page #catalog .cards>article.card[data-paper] {
+    transition:background-color 150ms ease-out,border-color 150ms ease-out,box-shadow 150ms ease-out,transform 150ms ease-out;
+  }
+  .studio-react :is(#library .chapter-card:hover,#home .daily-action:hover,#home .recent-entry:hover,#resume-page .recent-entry:hover,#reader #content .chapter-destination:hover,#reader #content .tracked-resource-card:hover,#reader #content .file-card:not(.tracked-resource-card *):hover),
+  html.studio-react body.master-series-page #catalog .cards>article.card[data-paper]:hover {transform:translateY(-2px)}
+}
+@media (hover:none), (pointer:coarse) {
+  .studio-react :is(#library .chapter-card,#home .daily-action,#home .recent-entry,#resume-page .recent-entry,#reader #content .chapter-destination,#reader #content .tracked-resource-card,#reader #content .file-card:not(.tracked-resource-card *)),
+  html.studio-react body.master-series-page #catalog .cards>article.card[data-paper] {transform:none}
+  .studio-react :is(#home,#resume-page) .recent-entry>.recent-card:active {transform:none}
+  .studio-react :is(#library .chapter-card:has(>.chapter:active),#home .daily-action:active,#home .recent-entry:has(>.recent-card:active),#resume-page .recent-entry:has(>.recent-card:active),#reader #content .chapter-destination:active,#reader #content .tracked-resource-card:has(>a:active),#reader #content .file-card:not(.tracked-resource-card *):active),
+  html.studio-react body.master-series-page #catalog .cards>article.card[data-paper]:has(button:not(:disabled):active,summary:active) {
+    background:var(--ds-action-subtle);
+    border-color:var(--ds-action-border,var(--ds-action));
+    transform:none;
+  }
+}
+.studio-react :is(#library .chapter-card:has(>.chapter:focus-visible),#home .daily-action:focus-visible,#home .recent-entry:has(>.recent-card:focus-visible),#resume-page .recent-entry:has(>.recent-card:focus-visible),#reader #content .chapter-destination:focus-visible,#reader #content .tracked-resource-card:has(>a:focus-visible),#reader #content .file-card:not(.tracked-resource-card *):focus-visible),
+  html.studio-react body.master-series-page #catalog .cards>article.card[data-paper]:has(:focus-visible) {border-color:var(--ds-action-border,var(--ds-action))}
+@media (prefers-reduced-motion:reduce) {
+  .studio-react :is(#library .chapter-card,#home .daily-action,#home .recent-entry,#resume-page .recent-entry,#reader #content .chapter-destination,#reader #content .tracked-resource-card,#reader #content .file-card:not(.tracked-resource-card *)),
+  html.studio-react body.master-series-page #catalog .cards>article.card[data-paper] {transform:none;transition:none}
+}
