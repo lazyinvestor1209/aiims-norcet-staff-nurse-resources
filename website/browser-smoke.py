@@ -231,7 +231,9 @@ def verify_compact_challenges(page):
     expect(page.locator("#home .hero-exam-category")).not_to_contain_text("HPRCA")
     brand=page.locator(".topbar .brand")
     assert brand.evaluate("e=>parseFloat(getComputedStyle(e).fontSize)") >= (18 if page.viewport_size["width"]>700 else 15)
-    assert brand.locator(".brand-accent").evaluate("e=>getComputedStyle(e).color===getComputedStyle(document.querySelector('#home .hero-actions .cta')).backgroundColor")
+    assert brand.locator(".brand-accent").evaluate("e=>getComputedStyle(e).color===getComputedStyle(document.querySelector('#home .hero-actions .cta'),'::before').backgroundColor")
+    primary=page.locator("#home .hero-actions .cta")
+    assert primary.evaluate("e=>{const s=getComputedStyle(e,'::before');return e.getBoundingClientRect().height>=44&&getComputedStyle(e).backgroundColor==='rgba(0, 0, 0, 0)'&&s.top==='6px'&&s.bottom==='6px'}")
     daily=page.locator("#daily-study")
     expect(daily.locator(".study-streak")).to_be_visible(timeout=30000)
     if page.viewport_size["width"]>=1100:
@@ -632,6 +634,33 @@ def verify_master_series(page, inventory):
     assert profile["sectionQuestions"]==40 and profile["sectionMinutes"]==45 and abs(profile["penalty"]-1/3)<1e-9
     ctx=page.context.browser.new_context(viewport=page.viewport_size, is_mobile=page.viewport_size["width"]<600, has_touch=page.viewport_size["width"]<600)
     try:
+        if len(records)>=8:
+            # Use an isolated mock catalog only; no attempt is started. IST Monday
+            # rollover and midweek publication may not silently change the featured paper.
+            from datetime import datetime, timezone
+            # A dedicated context prevents Playwright's fixed clock from leaking into timed-attempt checks.
+            week_ctx=page.context.browser.new_context(viewport=page.viewport_size)
+            week_page=week_ctx.new_page()
+            try:
+                initial=list(records[:8])
+                added=dict(initial[-1], path="Mock-Tests/NORCET-Mains-Test-Series-009-160.md", title="Synthetic test only")
+                payload=dict(inventory)
+                payload["masterSeries"]=dict(masters, records=initial)
+                week_page.route("**/study-metrics.json", lambda route: route.fulfill(json=payload))
+                week_page.clock.set_fixed_time(datetime(2026,12,27,18,29,59,tzinfo=timezone.utc))
+                week_page.goto(base+"master-series.html")
+                featured=week_page.locator(".weekly-card-grid [data-paper]")
+                expect(featured).to_have_attribute("data-paper","Mock-Tests/NORCET-Mains-Test-Series-005-160.md")
+                week_page.clock.set_fixed_time(datetime(2026,12,27,18,30,0,tzinfo=timezone.utc))
+                week_page.reload(wait_until="domcontentloaded")
+                expect(featured).to_have_attribute("data-paper","Mock-Tests/NORCET-Mains-Test-Series-006-160.md")
+                payload["masterSeries"]=dict(masters,records=initial+[added])
+                week_page.clock.set_fixed_time(datetime(2026,12,30,12,0,0,tzinfo=timezone.utc))
+                week_page.reload(wait_until="domcontentloaded")
+                expect(featured).to_have_attribute("data-paper","Mock-Tests/NORCET-Mains-Test-Series-006-160.md")
+                expect(week_page.locator("#catalog [data-paper]")).to_have_count(9)
+            finally:
+                week_ctx.close()
         exam=ctx.new_page()
         exam.goto(base+"?library=1", wait_until="domcontentloaded")
         entry=exam.locator("#master-series-entry")
@@ -680,9 +709,16 @@ def verify_master_series(page, inventory):
             expect(more.get_by_role("link",name="Mock series")).to_have_count(0)
             more.get_by_role("link",name="Saved").press("Escape")
             expect(more.locator(".nav-more-links")).to_be_hidden()
+        weekly=exam.locator(".weekly-feature")
+        expect(weekly.get_by_role("heading",name="This week's mock")).to_be_visible()
+        expect(weekly.locator(".weekly-available")).to_have_text("Available now")
+        expect(weekly.locator(".card[data-paper]")).to_have_count(1)
+        expect(exam.get_by_role("heading",name="Past mocks")).to_be_visible()
+        assert exam.locator("#catalog .card[data-paper]").evaluate_all("els=>new Set(els.map(e=>e.dataset.paper)).size===els.length")
         start=card.get_by_role("button",name="Start new test")
         assert start.bounding_box()["height"]>=44 and start.bounding_box()["width"]<180
         assert start.evaluate("e=>{const s=getComputedStyle(e,'::before');return [s.top,s.bottom]}")==["6px","6px"]
+        assert start.evaluate("e=>getComputedStyle(e).backgroundColor==='rgba(0, 0, 0, 0)'"), "Full hit area must stay transparent"
         assert exam.locator(".series-overview").evaluate("e=>getComputedStyle(e).backgroundColor")==card.evaluate("e=>getComputedStyle(e).backgroundColor")
         theme_picker=exam.locator("#theme-slot .theme-preset-trigger")
         theme_menu=exam.locator("#theme-slot .theme-preset-menu")
@@ -706,7 +742,7 @@ def verify_master_series(page, inventory):
         expect(theme_picker).to_have_attribute("aria-expanded","false")
         expect(exam.locator("html")).to_have_attribute("data-theme-preset","sky")
         expect(exam.locator("html")).to_have_attribute("data-theme","light")
-        assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")== "rgb(99, 91, 255)"
+        assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")== "rgb(23, 102, 176)"
         theme_picker.click()
         expect(theme_menu.locator('[data-theme-option="sky"]')).to_have_attribute("aria-checked","true")
         theme_menu.locator('[data-theme-option="midnight"]').click()
@@ -715,7 +751,7 @@ def verify_master_series(page, inventory):
         assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")== "rgb(167, 206, 255)"
         theme_picker.click()
         theme_menu.locator('[data-theme-option="sky"]').click()
-        if len(records)<50:
+        if len(records)<100:
             expect(exam.locator(".series-upcoming")).to_contain_text("More Mains mocks in preparation")
             expect(exam.locator(".series-upcoming a,.series-upcoming button")).to_have_count(0)
         assert exam.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
@@ -1004,7 +1040,7 @@ try:
         expect(personal.locator("html")).to_have_attribute("data-theme-preset","sky")
         expect(personal.locator("html")).to_have_attribute("data-initial-page","inner")
         expect(personal.locator("#home")).to_be_hidden()
-        assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(244, 246, 249)'")
+        assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(237, 246, 255)'")
         expect(personal.locator("#theme .theme-preset-trigger")).to_be_visible()
         assert personal.evaluate("SarkariPeThemes.get().preference")=="sky"
         assert personal.evaluate("localStorage.getItem('sarkaripe-theme-preset-v1')===null")
@@ -1261,9 +1297,18 @@ try:
         page.keyboard.press("Escape")
         expect(theme_menu).to_be_hidden()
         expect(theme_picker).to_be_focused()
-        # Library is an overview: new Sky uses one pale-blue canvas; explicit Mint is distinct.
+        page.emulate_media(color_scheme="light")
+        theme_picker.click()
+        theme_menu.locator('[data-theme-option="system"]').click()
+        expect(page.locator("html")).to_have_attribute("data-theme-preset","daylight")
+        assert page.evaluate("getComputedStyle(document.documentElement).getPropertyValue('--theme-action').trim()")=="#635bff"
+        page.emulate_media(color_scheme="dark")
+        expect(page.locator("html")).to_have_attribute("data-theme-preset","midnight")
+        page.emulate_media(color_scheme="light")
+        expect(page.locator("html")).to_have_attribute("data-theme-preset","daylight")
+        # Explicit Sky has its own blue action and canvas, unlike System daylight.
         for preset,scheme,bg,canvas,accent,root_color,paper,nav_surface,active_tint in (
-            ("sky","light","#f4f6f9","#f4f6f9","#5148e5","rgb(244, 246, 249)","#ffffff","#f4f6f9","#eeedff"),
+            ("sky","light","#edf6ff","#edf6ff","#1766b0","rgb(237, 246, 255)","#ffffff","#edf6ff","#dcecff"),
             ("mint","light","#eff7f3","#eaf6ef","#196550","rgb(234, 246, 239)","#f9fefa","#f0faf4","#e0f2e9"),
             ("sand","light","#f8f3e9","#f8f3e9","#825021","rgb(248, 243, 233)","#fffcf6","#fff8ec","#f3e7d4"),
             ("midnight","dark","#111b2d","#111b2d","#a7ceff","rgb(17, 27, 45)","#1b293d","#17243a","#2b4160"),
@@ -1282,7 +1327,7 @@ try:
                 page.wait_for_function("(color)=>getComputedStyle(document.documentElement).backgroundColor===color",arg=root_color,timeout=3000)
             finally:
                 actual=page.evaluate("""()=>{const s=getComputedStyle(document.documentElement);return [s.backgroundColor,...['--bg','--workspace-canvas','--accent','--theme-action','--ds-action','--ds-on-action','--ds-action-border'].map(v=>s.getPropertyValue(v).trim().toLowerCase()),s.colorScheme]}""")
-                action,on_action,border=("#635bff","#ffffff","#5148e5") if preset=="sky" else (accent,{"mint":"#ffffff","sand":"#ffffff","midnight":"#15273d","forest":"#162e22"}[preset],accent)
+                action,on_action,border=("#1766b0","#ffffff","#1766b0") if preset=="sky" else (accent,{"mint":"#ffffff","sand":"#ffffff","midnight":"#15273d","forest":"#162e22"}[preset],accent)
                 assert actual==[root_color,bg,canvas,accent,action,action,on_action,border,scheme], (preset,actual)
             rgb=lambda value: "rgb("+", ".join(str(int(value[i:i+2],16)) for i in (1,3,5))+")"
             role_colors=page.evaluate("""()=>{const q=s=>getComputedStyle(document.querySelector(s));return [q('.topbar').backgroundColor,q('.studio-nav').backgroundColor,q('#library-link').backgroundColor,q('#library-link').color,q('#library-link').borderTopColor,q('.chapter-card').backgroundColor]}""")
@@ -1392,8 +1437,24 @@ try:
         interactive_count=clean_pyq.get_attribute("data-interactive")
         expect(summary).to_contain_text(interactive_count+" practice questions")
         assert "matching questions" not in summary.inner_text()
+        expect(clean_pyq.locator(".unified-pyq-filters")).to_be_hidden()
+        clean_pyq.get_by_role("button",name="Show question filters").click()
         clean_pyq.get_by_role("searchbox",name="Search previous year questions").fill("no matching pyq phrase xyz")
         expect(summary).to_contain_text("0 matching questions · "+interactive_count+" practice questions")
+        page.goto(base+"?"+urlencode({"doc":"Chapters/Respiratory-System/Previous-Year-Questions/"}))
+        ready(page)
+        respiratory=page.locator("#unified-pyq")
+        first=respiratory.locator(".unified-pyq-card").first
+        expect(first).to_be_visible()
+        expect(first.locator(".pyq-exam-badge")).to_have_count(1)
+        assert first.locator(".unified-pyq-prompt").evaluate_all("els=>els.every(e=>!/^\\s*[🟢🔵🟣⚪]/u.test(e.textContent.trim()))")
+        assert page.evaluate("()=>{const p=pyqPromptParts('- 🟣 AIIMS NORCET 2026 — related practice\\nClinical detail');return p.prompt==='Clinical detail'&&p.notes.includes('AIIMS NORCET')}")
+        icon=first.locator(".unified-pyq-bookmark")
+        assert icon.inner_text() in ("☆","★") and icon.bounding_box()["width"]>=44
+        expect(respiratory.locator(".unified-pyq-filters")).to_be_hidden()
+        respiratory.locator(".unified-pyq-resources > summary").click()
+        expect(respiratory.locator('.unified-pyq-resources a[href$="README.md"]')).to_have_count(0)
+        print("Respiratory compact PYQ card height:",first.bounding_box()["height"],flush=True)
         pyq_folder="Chapters/Nursing-Foundations/Previous-Year-Questions/"
         pyq_records=[r for r in chapter["records"] if r["category"]=="pyq"]
         page.goto(base+"?"+urlencode({"doc":pyq_folder}))
@@ -1417,6 +1478,8 @@ try:
         expect(toolbar.get_by_role("button",name="Resume timer")).to_be_visible()
         expect(page.locator(".tracked-resource-card")).to_have_count(0)
         # Original unscored evidence belongs in the source archive, never normal practice.
+        expect(unified.locator(".unified-pyq-filters")).to_be_hidden()
+        unified.get_by_role("button",name="Show question filters").click()
         search=unified.get_by_role("searchbox",name="Search previous year questions")
         search.fill("Cheyne")
         expect(unified.locator('.unified-pyq-card[data-source-path$="03C-Respiration-Reported-Evidence.md"]')).to_have_count(0)
@@ -1429,7 +1492,7 @@ try:
         exams=unified.get_by_role("combobox",name="Exam")
         exams.select_option("NORCET")
         assert unified.locator(".unified-pyq-card").count()>0
-        assert unified.locator(".unified-pyq-card .unified-pyq-meta").evaluate_all("els=>els.every(e=>[...e.children].some(c=>c.textContent==='NORCET'))")
+        assert unified.locator(".unified-pyq-card .unified-pyq-meta").evaluate_all("els=>els.every(e=>[...e.children].some(c=>c.classList.contains('pyq-exam-badge')&&c.textContent.startsWith('NORCET')))")
         exams.select_option("all")
         # Check a single item from a multi-item source while keeping its other existing
         # fingerprints. The unified chapter page must never create a synthetic progress bank.
@@ -1594,7 +1657,7 @@ try:
         ready(page)
         expect(page.locator("#unified-pyq .unified-pyq-card[data-source-path='"+archive_path+"']")).to_have_count(0)
         page.locator("#unified-pyq .unified-pyq-resources > summary").click()
-        expect(page.locator('#unified-pyq .unified-pyq-resources a[href*="Biochemistry-and-Pathology-Past-Paper-Research-Register.md"]')).to_be_visible()
+        expect(page.locator('#unified-pyq .unified-pyq-resources a[href*="Biochemistry-and-Pathology-Past-Paper-Research-Register.md"]')).to_have_count(0)
         audit_path="Chapters/Nursing-Foundations/Concepts/Individual-Topic-Coverage-Audit.md"
         page.goto(base+"?"+urlencode({"doc":"Chapters/Nursing-Foundations/Concepts/"}))
         ready(page)
@@ -2182,6 +2245,8 @@ try:
             for shortcut in shortcuts.all():
                 expect(shortcut).to_be_visible()
                 assert shortcut.bounding_box()["height"]>=43
+                if width<=700:
+                    assert shortcut.evaluate("e=>parseFloat(getComputedStyle(e).fontSize)>=13")
             expect(card.locator(".chapter-links")).to_be_hidden()
             card.locator(":scope > summary").tap()
             expect(card.locator(".chapter-links")).to_be_visible()
@@ -2364,6 +2429,8 @@ try:
                     filter_icon.tap()
                     expect(mobile.locator("#progress-filter-panel")).to_be_hidden()
                     expect(mobile.locator("#progress-list .completion-chapter").first).to_be_visible()
+                    if width<=700:
+                        assert mobile.locator("#progress-list .completion-chapter>summary>div>strong").first.evaluate("e=>parseFloat(getComputedStyle(e).fontSize)>=15")
                     filter_icon.tap()
                     mobile.locator("#progress-search").focus()
                     mobile.keyboard.press("Escape")
@@ -2437,6 +2504,7 @@ try:
                 mobile.goto(base+"?"+urlencode({"doc":"Chapters/Nursing-Foundations/Previous-Year-Questions/"}))
                 ready(mobile)
                 expect(mobile.locator("#unified-pyq")).to_be_visible()
+                mobile.locator("#unified-pyq").get_by_role("button",name="Show question filters").tap()
                 mobile.locator("#unified-pyq").get_by_role("searchbox",name="Search previous year questions").fill("Cheyne")
                 expect(mobile.locator('.unified-pyq-card[data-source-path$="03C-Respiration-Reported-Evidence.md"]')).to_have_count(0)
                 mobile.locator("#unified-pyq .unified-pyq-resources > summary").click()
