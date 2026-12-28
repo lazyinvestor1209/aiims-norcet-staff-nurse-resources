@@ -2,7 +2,7 @@ import unittest, datetime as dt
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
-from publisher import TZ, CRONS, slot_for, fresh_state, Meta, stats_for, caption, choose
+from publisher import TZ, CRONS, slot_for, test_slot_for, test_confirmed, fresh_state, Meta, stats_for, caption, choose
 from question_bank import extract, fingerprint
 
 # Synthetic, non-publishable parser fixture; no medical or real exam claim.
@@ -47,12 +47,60 @@ class TestPublisher(unittest.TestCase):
             path.write_text(SAMPLE.replace("https://example.gov.in/test.pdf","https://example.com/test"))
             self.assertEqual(extract(path,root),[])
     def test_account_guard(self):
-        api=Meta("fake-secret","v23.0")
-        with patch.object(api,"call",return_value={"username":"wrong","user_id":"123"}):
+        api=Meta("fake-secret")
+        self.assertEqual(api.base,"https://graph.facebook.com/v25.0/")
+        with patch.object(api,"call",return_value={"data":[{"username":"wrong","id":"123"}]}):
             with self.assertRaises(RuntimeError): api.verify()
-        with patch.object(api,"call",return_value={"username":"sarkaripe.nursing","user_id":"123"}):
+        correct={"username":"sarkaripe.nursing","id":"123"}
+        with patch.object(api,"call",side_effect=[{"data":[{"username":"wrong","id":"456"},correct]},correct]) as call:
             self.assertEqual(api.verify(),"123")
+            self.assertEqual(call.call_args_list[0].args[0],"me/assigned_instagram_accounts")
+            self.assertEqual(call.call_args_list[1].args[0],"123")
+        with patch.object(api,"call",side_effect=[{"data":[correct]},{"username":"wrong","id":"123"}]):
+            with self.assertRaises(RuntimeError): api.verify()
+        with patch.object(api,"call",return_value={"data":[correct,dict(correct,id="456")]}):
+            with self.assertRaises(RuntimeError): api.verify()
+        explicit=Meta("fake-secret",user_id="123")
+        with patch.object(explicit,"call",return_value=correct) as call:
+            self.assertEqual(explicit.verify(),"123")
+            self.assertEqual(call.call_count,1)
         with self.assertRaises(RuntimeError): Meta("","v23.0")
+        with self.assertRaises(RuntimeError): Meta("fake-secret",user_id="not-an-id")
+    def test_assigned_account_pagination(self):
+        api=Meta("fake-secret")
+        correct={"username":"sarkaripe.nursing","id":"123"}
+        with patch.object(api,"call",side_effect=[
+            {"data":[],"paging":{"next":"not-followed","cursors":{"after":"cursor"}}},
+            {"data":[correct]},correct]):
+            self.assertEqual(api.verify(),"123")
+    def test_activation_gate(self):
+        data=fresh_state()
+        slot,h=test_slot_for(dt.datetime(2026,12,28,5,45,tzinfo=TZ))
+        self.assertEqual((slot,h),("2026-12-28-06",6))
+        self.assertFalse(test_confirmed(data))
+        data["test_slot"]=slot
+        data["slots"][slot]={"status":"publishing"}
+        self.assertFalse(test_confirmed(data))
+        data["slots"][slot].update(status="published",media_id="12")
+        self.assertFalse(test_confirmed(data))
+        data["slots"][slot].update(test_verified=True,permalink="https://www.instagram.com/p/abc/")
+        self.assertTrue(test_confirmed(data))
+    def test_publishing_quota(self):
+        api=Meta("fake-secret")
+        with patch.object(api,"call",return_value={"data":[{"quota_usage":4,"config":{"quota_total":100}}]}):
+            api.verify_quota("123")
+        for payload in ({"data":[]},{"data":[{"quota_usage":100,"config":{"quota_total":100}}]},
+                        {"data":[{"quota_usage":4}]}):
+            with patch.object(api,"call",return_value=payload):
+                with self.assertRaises(RuntimeError): api.verify_quota("123")
+    def test_verified_carousel_link(self):
+        api=Meta("fake-secret")
+        record={"id":"123","media_type":"CAROUSEL_ALBUM","permalink":"https://www.instagram.com/p/abc/"}
+        with patch.object(api,"call",return_value=record):
+            self.assertEqual(api.verified_permalink("123"),record["permalink"])
+        for invalid in (dict(record,media_type="IMAGE"),dict(record,id="456"),dict(record,permalink="https://example.com/p/abc/")):
+            with patch.object(api,"call",return_value=invalid):
+                with self.assertRaises(RuntimeError): api.verified_permalink("123")
     def test_stale_stats(self):
         self.assertIsNotNone(stats_for(dt.date(2026,12,28)))
         self.assertIsNone(stats_for(dt.date(2027,1,10)))

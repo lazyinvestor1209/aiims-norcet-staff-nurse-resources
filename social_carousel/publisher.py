@@ -16,6 +16,7 @@ CRONS={"30 0 * * *":6,"30 4 * * *":10,"30 8 * * *":14,"30 13 * * *":19,"30 15 * 
 SLOTS=list(CRONS.values())
 BRANCH="sarkaripe-social-publisher-state"
 ACCOUNT="sarkaripe.nursing"
+DEFAULT_API_VERSION="v25.0"
 # Previously reviewed and published externally. Never automatically re-use these stems.
 LEGACY=[
  "Which type of lung cell makes surfactant, the substance that helps keep a newborn’s air sacs open?",
@@ -33,6 +34,16 @@ def slot_for(now,cron):
     target=now.replace(hour=h,minute=0,second=0,microsecond=0)
     if not 0<=(now-target).total_seconds()<=90*60: raise ValueError("Outside the 90-minute scheduled delivery window.")
     return f"{target.date().isoformat()}-{h:02d}", h
+
+def test_slot_for(now):
+    # The first test replaces today's nearest scheduled slot, avoiding a
+    # second post for the same slot when the scheduler starts.
+    h=min(SLOTS,key=lambda h:abs((now-now.replace(hour=h,minute=0,second=0,microsecond=0)).total_seconds()))
+    return f"{now.date().isoformat()}-{h:02d}",h
+
+def test_confirmed(data):
+    entry=data["slots"].get(data.get("test_slot"),{})
+    return entry.get("status")=="published" and entry.get("test_verified") is True and bool(entry.get("permalink"))
 
 def fresh_state():
     return {"version":1,"slots":{},"used_stems":[fingerprint(q) for q in LEGACY],"used_ids":[]}
@@ -90,7 +101,7 @@ class TemporaryMedia:
         # Never delete a ref that someone else has changed.
         current=run_git(self.repo,"ls-remote","--heads","origin",self.ref).split()
         if current and current[0]==self.commit:
-            run_git(self.repo,"push","origin",":"+self.ref)
+            run_git(self.repo,"push",f"--force-with-lease={self.ref}:{self.commit}","origin",":"+self.ref)
         elif current:
             print("Temporary ref changed independently; retained for manual cleanup.")
 
@@ -107,30 +118,79 @@ def validate_public_images(urls):
         else:
             raise RuntimeError("Public preview image unavailable; no media publication attempted.")
 
+class NoRedirect(request.HTTPRedirectHandler):
+    # Never forward a bearer token to a redirected host.
+    def redirect_request(self,req,fp,code,msg,headers,newurl):
+        return None
+
 class Meta:
-    def __init__(self, token, version):
+    def __init__(self, token, version=DEFAULT_API_VERSION, user_id=""):
         if not token or not re.fullmatch(r"v\d+\.\d+",version): raise RuntimeError("Meta token or API version missing/invalid.")
-        self.token=token; self.base=f"https://graph.instagram.com/{version}/"
+        if user_id and not user_id.isdigit(): raise RuntimeError("IG_USER_ID must be numeric.")
+        self.token=token; self.base=f"https://graph.facebook.com/{version}/"; self.user_id=user_id
+        self.opener=request.build_opener(NoRedirect())
     def call(self, endpoint, fields=None, post=False):
         params=parse.urlencode(fields or {})
         url=self.base+endpoint+("?" + params if params and not post else "")
         headers={"Authorization":"Bearer "+self.token,"Accept":"application/json"}
         req=request.Request(url,data=params.encode() if post else None,headers=headers,method="POST" if post else "GET")
         try:
-            with request.urlopen(req,timeout=30) as resp: result=json.load(resp)
+            with self.opener.open(req,timeout=30) as resp: result=json.load(resp)
         except error.HTTPError as exc:
             # Do not print API response bodies (they may contain user data).
-            raise RuntimeError(f"Instagram API HTTP {exc.code}; check authorization and platform limits.") from None
+            code=""
+            try:
+                meta_error=json.loads(exc.read(65536)).get("error",{})
+                code="; Meta code "+str(int(meta_error["code"]))
+                if "error_subcode" in meta_error: code+="/"+str(int(meta_error["error_subcode"]))
+            except (ValueError,TypeError,KeyError,AttributeError): pass
+            raise RuntimeError(f"Instagram API HTTP {exc.code}{code}; check authorization and platform limits.") from None
         except (error.URLError,TimeoutError):
             raise RuntimeError("Instagram API request outcome uncertain; inspect ledger before retrying.") from None
         if "error" in result: raise RuntimeError("Instagram API refused the request.")
         return result
     def verify(self):
-        result=self.call("me",{"fields":"user_id,username"})
-        if result.get("username","").lower()!=ACCOUNT: raise RuntimeError("Token is not for @"+ACCOUNT)
-        user=str(result.get("user_id") or result.get("id") or "")
-        if not user.isdigit(): raise RuntimeError("Instagram user ID unavailable.")
+        # Unified Login / system-user token: /me is not the Instagram account.
+        # Discover permitted IGUser nodes, unless the owner supplied a Graph ID.
+        user=self.user_id
+        if not user:
+            matches=set()
+            params={"fields":"id,username","limit":"100"}
+            cursors=set()
+            for _ in range(20):
+                result=self.call("me/assigned_instagram_accounts",params)
+                for account in result.get("data",[]):
+                    candidate=str(account.get("id",""))
+                    if account.get("username","").lower()==ACCOUNT and candidate.isdigit():
+                        matches.add(candidate)
+                paging=result.get("paging",{})
+                if not paging.get("next"): break
+                after=paging.get("cursors",{}).get("after")
+                if not after or after in cursors: raise RuntimeError("Account discovery pagination incomplete.")
+                cursors.add(after); params["after"]=after
+            else: raise RuntimeError("Account discovery pagination limit reached.")
+            if len(matches)!=1: raise RuntimeError("Expected exactly one assigned @"+ACCOUNT+" account. Check asset roles or set IG_USER_ID.")
+            user=matches.pop()
+        result=self.call(user,{"fields":"id,username"})
+        if str(result.get("id",""))!=user or result.get("username","").lower()!=ACCOUNT:
+            raise RuntimeError("Token is not for @"+ACCOUNT)
         return user
+    def verify_quota(self,user):
+        rows=self.call(user+"/content_publishing_limit",{"fields":"quota_usage,config"}).get("data",[])
+        if len(rows)!=1: raise RuntimeError("Instagram publishing quota unavailable.")
+        row=rows[0]; used=row.get("quota_usage"); limit=row.get("config",{}).get("quota_total")
+        if type(used) is not int or type(limit) is not int or used<0 or used>=limit:
+            raise RuntimeError("Instagram publishing quota exhausted or unverified.")
+        print(f"Verified publishing quota: {used}/{limit}.")
+    def verified_permalink(self,media_id):
+        result=self.call(media_id,{"fields":"id,media_type,permalink"})
+        link=result.get("permalink","")
+        url=parse.urlsplit(link)
+        if (str(result.get("id",""))!=media_id or result.get("media_type")!="CAROUSEL_ALBUM"
+            or url.scheme!="https" or url.netloc not in ("www.instagram.com","instagram.com")
+            or not re.fullmatch(r"/p/[A-Za-z0-9_-]+/?",url.path)):
+            raise RuntimeError("Published carousel permalink could not be verified.")
+        return link
     def wait_ready(self, container):
         if not str(container).isdigit(): raise RuntimeError("Invalid Meta container ID.")
         for _ in range(24):
@@ -153,6 +213,10 @@ class Meta:
         media=str(result.get("id",""))
         if not media.isdigit(): raise RuntimeError("Publish response lacks media ID; reconcile before retry.")
         return media
+
+def connected_meta():
+    return Meta(os.environ.get("IG_ACCESS_TOKEN",""),os.environ.get("IG_API_VERSION") or DEFAULT_API_VERSION,
+                os.environ.get("IG_USER_ID",""))
 
 def stats_for(date):
     data=json.loads((Path(__file__).parent/"brand_stats.json").read_text())
@@ -213,12 +277,15 @@ def main():
     ap.add_argument("--output",type=Path,default=Path("social-preview"))
     ap.add_argument("--dry-run",action="store_true")
     ap.add_argument("--verify-account",action="store_true")
+    ap.add_argument("--publish-test",action="store_true")
     ap.add_argument("--slot",type=int,choices=SLOTS,default=6)
     ap.add_argument("--date",type=dt.date.fromisoformat,default=None)
     opts=ap.parse_args(); now=dt.datetime.now(TZ)
+    if sum((opts.verify_account,opts.dry_run,opts.publish_test))>1: raise RuntimeError("Choose exactly one run mode.")
     if opts.verify_account:
-        if os.environ.get("GITHUB_EVENT_NAME")!="workflow_dispatch": raise RuntimeError("Account verification requires manual dispatch.")
-        Meta(os.environ.get("IG_ACCESS_TOKEN",""),os.environ.get("IG_API_VERSION","")).verify()
+        if os.environ.get("GITHUB_EVENT_NAME")!="workflow_dispatch" or os.environ.get("GITHUB_REF")!="refs/heads/main":
+            raise RuntimeError("Account verification requires manual dispatch on main.")
+        meta=connected_meta(); user=meta.verify(); meta.verify_quota(user)
         print("Read-only Meta authorization verified for @"+ACCOUNT+"; no post created."); return
     bank=load_bank(opts.root)
     print(f"Eligible bank entries: {len(bank)}",flush=True)
@@ -229,25 +296,45 @@ def main():
         (opts.output/"caption.txt").write_text(caption(chosen,f"{day.isoformat()}-{opts.slot:02d}"))
         (opts.output/"evidence.json").write_text(json.dumps([q.__dict__ for q in chosen],indent=2))
         print("Rendered 5 preview images; no account mutation."); return
-    if os.environ.get("IG_PUBLISH_ENABLED")!="true": print("Live publishing disabled; no account mutation."); return
-    if os.environ.get("GITHUB_EVENT_NAME")!="schedule": raise RuntimeError("Live publication accepts scheduled runs only.")
-    if os.environ.get("GITHUB_RUN_ATTEMPT")!="1": raise RuntimeError("Scheduled reruns are blocked to avoid publishing in the wrong date window.")
-    slot,h=slot_for(now,os.environ.get("IG_CRON",""))
-    meta=Meta(os.environ.get("IG_ACCESS_TOKEN",""),os.environ.get("IG_API_VERSION",""))
-    user=meta.verify()
+    if os.environ.get("GITHUB_REF")!="refs/heads/main": raise RuntimeError("Live publication requires main.")
+    event=os.environ.get("GITHUB_EVENT_NAME")
+    if opts.publish_test:
+        if event!="workflow_dispatch": raise RuntimeError("Test publication requires explicit manual dispatch.")
+        slot,h=test_slot_for(now)
+    else:
+        if event!="schedule": raise RuntimeError("Live publication requires schedule or explicit test dispatch.")
+        if os.environ.get("IG_PUBLISH_ENABLED","") not in ("","true"):
+            print("Live scheduling paused; no account mutation."); return
+        slot,h=slot_for(now,os.environ.get("IG_CRON",""))
+    if os.environ.get("GITHUB_RUN_ATTEMPT")!="1": raise RuntimeError("Reruns are blocked; use a new dispatch to reconcile a confirmed test.")
     repo_name=os.environ.get("GITHUB_REPOSITORY","")
     if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+",repo_name): raise RuntimeError("Invalid repository name.")
     state=State(opts.root)
     try:
+        if not opts.publish_test and not test_confirmed(state.data):
+            print("Live scheduling awaits a verified one-time test carousel; no account mutation."); return
+        if opts.publish_test and state.data.get("test_slot"):
+            prior=state.data["slots"][state.data["test_slot"]]
+            if prior["status"]!="published": raise RuntimeError("Prior test incomplete/ambiguous; reconcile manually.")
+            if not test_confirmed(state.data):
+                meta=connected_meta(); meta.verify()
+                prior.update(permalink=meta.verified_permalink(prior["media_id"]),test_verified=True)
+                state.save("Verify confirmed test carousel permalink")
+            print("Test already published; no duplicate. Post:",prior["permalink"]); return
         if slot in state.data["slots"]:
             prior=state.data["slots"][slot]
             print(f"Slot {slot} already {prior['status']}; will not publish again.")
             if prior["status"]!="published": raise RuntimeError("Prior incomplete/ambiguous slot must be reconciled manually.")
             return
+        if any(entry["status"]=="publishing" for entry in state.data["slots"].values()):
+            raise RuntimeError("Prior ambiguous publication must be reconciled manually.")
+        meta=connected_meta(); user=meta.verify(); meta.verify_quota(user)
+        print("Verified exact Instagram account @"+ACCOUNT+" before publication.")
         chosen,images=choose(bank,state.data,h,now.date()); cap=caption(chosen,slot)
         entry={"status":"reserved","questions":[q.id for q in chosen],"stems":[q.stem_hash for q in chosen],
                "evidence":[{"path":q.path,"exam":q.exam,"links":q.evidence} for q in chosen],"caption":cap}
         state.data["slots"][slot]=entry
+        if opts.publish_test: state.data["test_slot"]=slot
         state.data["used_stems"].extend(q.stem_hash for q in chosen); state.data["used_ids"].extend(q.id for q in chosen)
         state.save("Reserve "+slot+" before sending media")
         hosted=TemporaryMedia(opts.root,slot,images)
@@ -264,10 +351,15 @@ def main():
         try: hosted.remove_confirmed()
         except RuntimeError: print("Publish confirmed; temporary media ref cleanup failed.")
         try:
-            permalink=meta.call(media_id,{"fields":"permalink"}).get("permalink")
-            if permalink: print("Post:",permalink)
+            permalink=meta.verified_permalink(media_id)
+            entry["permalink"]=permalink
+            if opts.publish_test: entry["test_verified"]=True
+            state.save("Verify Instagram carousel permalink "+slot)
+            print("Post:",permalink)
+            if opts.publish_test: print("One-time test verified. Subsequent scheduled posts are eligible unless explicitly paused.")
         except RuntimeError:
             print("Media ID confirmed; permalink lookup unavailable.")
+            if opts.publish_test: raise RuntimeError("Test published but not yet verified; scheduling remains gated.") from None
     finally: state.close()
 
 if __name__=="__main__":

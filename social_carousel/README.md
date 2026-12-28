@@ -18,40 +18,52 @@ Meta's official Instagram API are required.
 | 21:00 | `30 15 * * *` |
 
 GitHub's schedule is best-effort, not a precise real-time guarantee. The script
-skips a slot if execution starts over 90 minutes late. Scheduled reruns and
-manual publishing are disabled. Manual runs are read-only account checks or
-preview renders, not live posts. Only scheduled executions can send a post, and
-only when the explicit activation variable is true.
+skips a slot if execution starts over 90 minutes late. Reruns are blocked.
+One explicit manual test can publish a carousel; the test replaces the nearest
+slot that day. Subsequent scheduled posts are gated on a durable, verified
+test permalink and are paused if `IG_PUBLISH_ENABLED` is set to `false`.
 
 ## One-time authorization and activation (owner)
 
 1. Open [Meta for Developers](https://developers.facebook.com/apps/) and create
    or select an app owned by the SarkariPe account. Set up Instagram API with
-   Instagram Login. Authorize the professional account **@sarkaripe.nursing**
-   with the basic and content-publishing permissions documented by Meta,
-   currently `instagram_business_basic` and
-   `instagram_business_content_publishing`. App role/access and any required
+   Unified Login (Facebook Login for Business), General configuration and a
+   system-user access token. Assign the professional Instagram asset
+   **@sarkaripe.nursing** and grant `instagram_basic` and
+   `instagram_content_publish` to the token, with the content task on the
+   Instagram asset. App role/access and any required
    Meta review or business verification depend on the app configuration.
-2. In the official Meta dashboard, obtain a suitable long-lived Instagram
+2. In the official Meta dashboard, obtain a suitable system-user
    access token. Never share it in chat, paste it into code, or commit it.
    A vidIQ token is not interchangeable with a separate Meta app token.
 3. In this repository's **Settings → Secrets and variables → Actions**, add
-   repository **secret** `IG_ACCESS_TOKEN`. Add repository **variable**
-   `IG_API_VERSION` set to a currently supported API version shown by Meta
-   (format `vNN.0`). Leave `IG_PUBLISH_ENABLED` unset or false.
+   repository **secret** `IG_ACCESS_TOKEN`. The default API version is
+   `v25.0`; override with the repository variable `IG_API_VERSION` if Meta
+   indicates another supported version. Leave `IG_PUBLISH_ENABLED` unset
+   (the verified-test gate prevents scheduling) or set it to `false` to pause
+   even after a verified test. Account discovery uses
+   `graph.facebook.com/{version}/me/assigned_instagram_accounts`. If discovery
+   is unavailable, set repository variable `IG_USER_ID` to the actual
+   Graph Instagram account ID from the Meta asset, not a Facebook Page ID
+   or third-party app's scoped ID. Every run checks its exact username.
 4. Merge the reviewed workflow, then open Actions → **SarkariPe Nursing
-   Instagram carousels** → Run workflow. First run a dry preview with
-   `verify_account` false. Inspect the five images and source evidence.
+   Instagram carousels** → Run workflow on main. First run a dry preview with
+   both booleans false. Inspect the five images and source evidence.
    Then choose `verify_account` true to check that the independently issued
-   token identifies the exact intended account. That check creates no post.
-5. After the dry run and authorization check succeed, set repository **variable**
-   `IG_PUBLISH_ENABLED` to the literal `true`. The next scheduled slot will
-   publish without interactive per-post confirmation. Disable this variable
+   token identifies the exact intended account and has readable publishing
+   quota. That check creates no post.
+5. Dispatch once with `publish_test` true and `verify_account` false. It
+   independently verifies the account and quota, publishes exactly one test,
+   and verifies its carousel permalink. A durable confirmed test enables
+   the next scheduled slots without interactive per-post confirmation unless
+   the pause variable is set to `false`. If explicitly paused, set repository
+   variable `IG_PUBLISH_ENABLED` to `true` after verifying the test. Set it to
+   `false`
    immediately if you want to pause the live pipeline. Do not publish queued
    vidIQ drafts for the same slots; preserve the existing separate editorial
    automation as review-only. No workflow should publish twice to this account.
 
-The Instagram access token can expire or be revoked; renew the long-lived token
+The system-user access token can expire or be revoked; renew the token
 in the secret store before expiry. No token or credential is printed to logs
 or written to Git. An expired token, wrong account, absent permission, or
 failed validation stops publication.
@@ -87,7 +99,8 @@ failed validation stops publication.
 ## State, public assets, and failure recovery
 
 A separate orphan branch `sarkaripe-social-publisher-state` records non-secret
-slot, question, evidence and publication IDs. The scheduler publishes five
+slot, question, evidence and publication IDs and the one-time activation gate.
+The scheduler publishes five
 public JPEGs on a short-lived orphan ref under
 `sarkaripe-social-media/YYYY-MM-DD-HH`, then provides their public image URLs to
 Meta. After a confirmed publication it deletes only the temporary ref it
@@ -95,9 +108,10 @@ created. Only the ledger remains in the durable branch. Uncertain or failed
 uploads intentionally retain the media ref for investigation; prune manually
 after reconciliation. GitHub may retain unreachable objects for a period.
 No image assets are committed to the website's default branch. A separate
-external deployment service may notice newly pushed branches; ensure its
-production branch stays main and exclude these prefixes from preview builds
-if needed. No deployment settings are modified by this change.
+external deployment service may notice newly pushed branches; every ledger
+and media commit uses the `[CF-Pages-Skip]` Cloudflare Pages skip prefix.
+Ensure its production branch stays main and exclude these prefixes from
+preview builds if needed. No deployment settings are modified by this change.
 
 Before sending `media_publish`, the publisher commits a write-ahead
 `publishing` marker. A lost response or crash is not retried blindly. A
@@ -106,7 +120,10 @@ missing access token cannot create anything. Inspect the account, Meta's
 container and media history and the state branch before manually reconciling
 an ambiguous status. Do not delete the state branch or remove used hashes to
 force a retry. A successful API response records the media ID and attempts
-a permalink lookup; a permalink lookup error does not trigger republishing.
+a verified permalink lookup; a permalink lookup error does not trigger republishing.
+If the test was published but permalink verification failed, dispatch
+`publish_test` again: a new dispatch only checks the existing media ID,
+never sends another post. Scheduling stays gated until verification succeeds.
 Git push operations never force-push the durable ledger or touch main.
 
 ## Local / CI dry run
@@ -123,6 +140,7 @@ No network publishing, repository mutation, or secret is needed for a preview.
 The GitHub pull-request job validates the real bank across all five slots.
 
 Official setup references:
-- https://developers.facebook.com/docs/instagram-platform/instagram-api-with-instagram-login/content-publishing
-- https://developers.facebook.com/docs/instagram-platform/instagram-api-with-instagram-login
+- https://developers.facebook.com/docs/graph-api/reference/user/assigned_instagram_accounts/
+- https://developers.facebook.com/docs/business-management-apis/system-users/install-apps-and-generate-tokens/
+- https://developers.facebook.com/docs/graph-api/reference/shadow-ig-user/content_publishing_limit/
 - https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#onschedule
