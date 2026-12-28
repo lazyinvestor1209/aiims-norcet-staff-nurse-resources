@@ -6,6 +6,9 @@ from xml.etree import ElementTree as ET
 from html import unescape
 root=Path(__file__).resolve().parent.parent
 site=root/"website"
+# Generate the exact public SSC compatibility catalog from reviewed source banks.
+import subprocess
+subprocess.run(["node", str(root/"deployment/ssc/build-catalog.cjs")], check=True)
 from stage_mermaid import stage_mermaid
 stage_mermaid(root)
 repos=("lazyinvestor1209/aiims-norcet-staff-nurse-resources","priyankaverma12-RN12/aiims-norcet-staff-nurse-resources")

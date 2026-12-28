@@ -1,0 +1,622 @@
+[
+  {
+    "id": "ssc:english-p01-001",
+    "chapterId": "english-grammar",
+    "topicId": "articles",
+    "objective": "Omit article in by plus mode-of-transport construction",
+    "difficulty": "easy",
+    "text": "Complete the sentence without referring to any particular train: “We travelled from Jaipur to Ajmer by ___ train.”",
+    "options": [
+      "A",
+      "No article",
+      "The",
+      "An"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "In the fixed expression by train, an article is not used to state the means of transport. A train would identify an individual vehicle in a different construction, such as on a train.",
+      "By train is the standard expression for travelling using that means of transport. It needs no article.",
+      "The train would point to a specific train. The question asks only about the means of transport, so use by train.",
+      "An cannot precede train because train begins with a consonant sound. The travel expression also requires no article."
+    ],
+    "rationale": "A. Incorrect. In the fixed expression by train, an article is not used to state the means of transport. A train would identify an individual vehicle in a different construction, such as on a train.\n\nB. Correct. By train is the standard expression for travelling using that means of transport. It needs no article.\n\nC. Incorrect. The train would point to a specific train. The question asks only about the means of transport, so use by train.\n\nD. Incorrect. An cannot precede train because train begins with a consonant sound. The travel expression also requires no article.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-p01-002",
+    "chapterId": "english-grammar",
+    "topicId": "noun-plurals",
+    "objective": "Recognise irregular plural of mouse when denoting an animal",
+    "difficulty": "easy",
+    "text": "The old grain store had one mouse last week. Today, three ___ were seen there. Choose the correct plural.",
+    "options": [
+      "Mouses",
+      "Mouse",
+      "Mices",
+      "Mice"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The animal noun mouse has an irregular plural. Simply adding s gives the wrong form.",
+      "Mouse is the singular form, whereas three requires a plural noun.",
+      "Mice already means more than one mouse and does not need an additional s.",
+      "The plural of mouse, when referring to the animal, is mice. The sentence therefore reads three mice."
+    ],
+    "rationale": "A. Incorrect. The animal noun mouse has an irregular plural. Simply adding s gives the wrong form.\n\nB. Incorrect. Mouse is the singular form, whereas three requires a plural noun.\n\nC. Incorrect. Mice already means more than one mouse and does not need an additional s.\n\nD. Correct. The plural of mouse, when referring to the animal, is mice. The sentence therefore reads three mice.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-p01-003",
+    "chapterId": "english-vocabulary",
+    "topicId": "confusable-words",
+    "objective": "Distinguish advice as noun from advise as verb",
+    "difficulty": "easy",
+    "text": "Choose the correct pair: “The counsellor gave me useful ___ and promised to ___ me again after the interview.”",
+    "options": [
+      "Advice / advise",
+      "Advise / advice",
+      "Advice / advice",
+      "Advise / advise"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Advice is the noun meaning guidance. Advise is the verb meaning to give guidance. The first blank needs a noun and the second follows to and needs a base verb.",
+      "This reverses the noun and verb forms, so neither blank fits.",
+      "Advice fits the first blank but cannot act as the verb after promised to.",
+      "Advise fits the second blank but the first blank needs the noun advice."
+    ],
+    "rationale": "A. Correct. Advice is the noun meaning guidance. Advise is the verb meaning to give guidance. The first blank needs a noun and the second follows to and needs a base verb.\n\nB. Incorrect. This reverses the noun and verb forms, so neither blank fits.\n\nC. Incorrect. Advice fits the first blank but cannot act as the verb after promised to.\n\nD. Incorrect. Advise fits the second blank but the first blank needs the noun advice.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-p01-004",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Identify dry as contextual opposite of humid air",
+    "difficulty": "easy",
+    "text": "Choose the opposite of humid in the phrase “humid air”.",
+    "options": [
+      "Damp",
+      "Moist",
+      "Dry",
+      "Misty"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Damp means slightly wet. It does not express the opposite of moisture in the air.",
+      "Moist also suggests the presence of water, making it similar rather than opposite.",
+      "Humid air contains a relatively high amount of moisture. Dry air contains little moisture in the intended contrast.",
+      "Misty describes air containing tiny visible water droplets, not dryness."
+    ],
+    "rationale": "A. Incorrect. Damp means slightly wet. It does not express the opposite of moisture in the air.\n\nB. Incorrect. Moist also suggests the presence of water, making it similar rather than opposite.\n\nC. Correct. Humid air contains a relatively high amount of moisture. Dry air contains little moisture in the intended contrast.\n\nD. Incorrect. Misty describes air containing tiny visible water droplets, not dryness.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-p01-005",
+    "chapterId": "english-vocabulary",
+    "topicId": "phrasal-verbs",
+    "objective": "Interpret look after as caring for someone or something",
+    "difficulty": "easy",
+    "text": "Meera agreed to look after her neighbour’s plants while the neighbour was away. What does look after mean?",
+    "options": [
+      "Take care of",
+      "Search for",
+      "Observe closely",
+      "Look behind"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Look after means take responsibility for someone's or something's care. Here Meera will keep the plants healthy while the neighbour is away.",
+      "Search for describes an attempt to find something missing. The plants are not missing.",
+      "Observe closely means watch attentively, but the phrase in this context implies providing care, not just watching.",
+      "Look behind means direct one's eyes towards the rear. It is not the meaning of this phrasal verb."
+    ],
+    "rationale": "A. Correct. Look after means take responsibility for someone's or something's care. Here Meera will keep the plants healthy while the neighbour is away.\n\nB. Incorrect. Search for describes an attempt to find something missing. The plants are not missing.\n\nC. Incorrect. Observe closely means watch attentively, but the phrase in this context implies providing care, not just watching.\n\nD. Incorrect. Look behind means direct one's eyes towards the rear. It is not the meaning of this phrasal verb.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-p01-006",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Recognise standard spelling of February",
+    "difficulty": "easy",
+    "text": "Choose the correctly spelt month name.",
+    "options": [
+      "Febuary",
+      "February",
+      "Februrary",
+      "Februery"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This omits the r immediately after b. The standard spelling includes that r.",
+      "February is written F-e-b-r-u-a-r-y. Remember both r letters, including the one after b.",
+      "This inserts an extra r before the a. February has only two r letters.",
+      "This substitutes e for a in the final part of the word. The correct ending is u-a-r-y."
+    ],
+    "rationale": "A. Incorrect. This omits the r immediately after b. The standard spelling includes that r.\n\nB. Correct. February is written F-e-b-r-u-a-r-y. Remember both r letters, including the one after b.\n\nC. Incorrect. This inserts an extra r before the a. February has only two r letters.\n\nD. Incorrect. This substitutes e for a in the final part of the word. The correct ending is u-a-r-y.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-p01-007",
+    "chapterId": "english-grammar",
+    "topicId": "prepositions",
+    "objective": "Use depend on to express reliance",
+    "difficulty": "easy",
+    "text": "Fill in the blank: “The village clinic depends ___ a regular supply of clean water.”",
+    "options": [
+      "With",
+      "At",
+      "From",
+      "On"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Depends with is not the standard construction for expressing reliance on a resource.",
+      "At ordinarily indicates a point or location. It does not complete this expression.",
+      "From may identify the origin of something, but depend uses on before the thing relied upon.",
+      "Depend on is the standard construction. It means that the clinic relies on a regular supply of clean water."
+    ],
+    "rationale": "A. Incorrect. Depends with is not the standard construction for expressing reliance on a resource.\n\nB. Incorrect. At ordinarily indicates a point or location. It does not complete this expression.\n\nC. Incorrect. From may identify the origin of something, but depend uses on before the thing relied upon.\n\nD. Correct. Depend on is the standard construction. It means that the clinic relies on a regular supply of clean water.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-p01-008",
+    "chapterId": "english-comprehension",
+    "topicId": "word-reference",
+    "objective": "Identify latter as reference to the second of two named items",
+    "difficulty": "easy",
+    "text": "Read: “The craft stall sold woven baskets and clay cups. The latter were painted by hand.” Which items were painted by hand?",
+    "options": [
+      "The woven baskets only",
+      "Every item at the stall",
+      "The clay cups",
+      "Neither the baskets nor cups"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The baskets are mentioned first, so they would be the former, not the latter.",
+      "The sentence specifies the second of the two named items, not everything sold at the stall.",
+      "The latter refers to the second of two things just mentioned. Clay cups are named second, so the cups were painted by hand.",
+      "The passage explicitly states that the latter were painted, so at least the cups were painted."
+    ],
+    "rationale": "A. Incorrect. The baskets are mentioned first, so they would be the former, not the latter.\n\nB. Incorrect. The sentence specifies the second of the two named items, not everything sold at the stall.\n\nC. Correct. The latter refers to the second of two things just mentioned. Clay cups are named second, so the cups were painted by hand.\n\nD. Incorrect. The passage explicitly states that the latter were painted, so at least the cups were painted.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-p01-009",
+    "chapterId": "english-grammar",
+    "topicId": "adjective-order",
+    "objective": "Order adjectives by size, shape and material before a noun",
+    "difficulty": "medium",
+    "text": "Choose the phrase that follows the usual English order of adjectives for size, shape and material.",
+    "options": [
+      "A wooden round small table",
+      "A round wooden small table",
+      "A small round wooden table",
+      "A wooden small round table"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This places material first and size last. The usual order places the size adjective before shape and material.",
+      "This places size after both shape and material, which does not follow the usual order.",
+      "Small describes size, round describes shape and wooden describes material. This is the usual order before the noun table.",
+      "Material is placed first here, rather than last among these three categories."
+    ],
+    "rationale": "A. Incorrect. This places material first and size last. The usual order places the size adjective before shape and material.\n\nB. Incorrect. This places size after both shape and material, which does not follow the usual order.\n\nC. Correct. Small describes size, round describes shape and wooden describes material. This is the usual order before the noun table.\n\nD. Incorrect. Material is placed first here, rather than last among these three categories.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-p01-010",
+    "chapterId": "english-grammar",
+    "topicId": "pronouns",
+    "objective": "Distinguish plural reflexive pronoun from reciprocal pronoun where each acts upon self",
+    "difficulty": "medium",
+    "text": "Two performers checked a split-screen recording. Each watched their own performance, not the other person’s. Choose the pronoun: “They watched ___ on the recording.”",
+    "options": [
+      "Themselves",
+      "Each other",
+      "Them",
+      "Itself"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Themselves is the plural reflexive pronoun. It shows that the people doing the watching are also the people being watched, matching the stated meaning.",
+      "Each other is reciprocal and would mean that each person watched the other performer. The question explicitly excludes that.",
+      "Them would normally refer to other people or a separately named group; it does not clearly express that the subjects watched themselves.",
+      "Itself is singular and refers to a thing or animal in many contexts. The subject they refers to two people."
+    ],
+    "rationale": "A. Correct. Themselves is the plural reflexive pronoun. It shows that the people doing the watching are also the people being watched, matching the stated meaning.\n\nB. Incorrect. Each other is reciprocal and would mean that each person watched the other performer. The question explicitly excludes that.\n\nC. Incorrect. Them would normally refer to other people or a separately named group; it does not clearly express that the subjects watched themselves.\n\nD. Incorrect. Itself is singular and refers to a thing or animal in many contexts. The subject they refers to two people.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-p01-011",
+    "chapterId": "english-grammar",
+    "topicId": "tenses",
+    "objective": "Use simple present in a future time clause introduced by as soon as",
+    "difficulty": "medium",
+    "text": "Choose the usual form for a future time clause: “We will begin the demonstration as soon as the supervisor ___ tomorrow morning.”",
+    "options": [
+      "Will arrive",
+      "Would arrive",
+      "Arrived",
+      "Arrives"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Although the event is in the future, the usual time-clause construction after as soon as uses present tense rather than will.",
+      "Would arrive describes hypothetical or reported future meaning, which is not required here.",
+      "Arrived is past tense, but the supervisor's arrival is expected tomorrow.",
+      "The future meaning is established by we will begin and tomorrow. In the time clause introduced by as soon as, the simple present arrives is standard."
+    ],
+    "rationale": "A. Incorrect. Although the event is in the future, the usual time-clause construction after as soon as uses present tense rather than will.\n\nB. Incorrect. Would arrive describes hypothetical or reported future meaning, which is not required here.\n\nC. Incorrect. Arrived is past tense, but the supervisor's arrival is expected tomorrow.\n\nD. Correct. The future meaning is established by we will begin and tomorrow. In the time clause introduced by as soon as, the simple present arrives is standard.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-p01-012",
+    "chapterId": "english-grammar",
+    "topicId": "conjunctions",
+    "objective": "Use not so much X as Y to identify the more important explanation",
+    "difficulty": "medium",
+    "text": "Complete the comparison meaning that poor lighting mattered more than cost: “The complaint was not so much about the cost ___ about the poor lighting.”",
+    "options": [
+      "Than",
+      "As",
+      "But",
+      "Nor"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Than is used after many ordinary comparative forms, but not in the fixed comparison not so much X as Y.",
+      "The construction not so much X as Y gives greater emphasis to Y. Here as about the poor lighting identifies lighting as the main issue.",
+      "But may link contrasting clauses, but this sentence requires as to complete its paired comparison.",
+      "Nor normally follows a negative clause or appears with neither. It does not complete this construction."
+    ],
+    "rationale": "A. Incorrect. Than is used after many ordinary comparative forms, but not in the fixed comparison not so much X as Y.\n\nB. Correct. The construction not so much X as Y gives greater emphasis to Y. Here as about the poor lighting identifies lighting as the main issue.\n\nC. Incorrect. But may link contrasting clauses, but this sentence requires as to complete its paired comparison.\n\nD. Incorrect. Nor normally follows a negative clause or appears with neither. It does not complete this construction.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-p01-013",
+    "chapterId": "english-grammar",
+    "topicId": "participial-adjectives",
+    "objective": "Distinguish -ed feeling adjective from -ing cause adjective",
+    "difficulty": "medium",
+    "text": "Choose the correct pair: “The lecture was ___, and several students felt ___.” The students lost interest.",
+    "options": [
+      "Boring / bored",
+      "Bored / boring",
+      "Boring / boring",
+      "Bored / bored"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Boring describes something that causes a person to lose interest. Bored describes how a person feels. The lecture was boring and the students felt bored.",
+      "This reverses cause and feeling. The lecture causes the feeling rather than experiencing it.",
+      "Boring correctly describes the lecture, but the students experienced boredom, so the second word should be bored.",
+      "Bored correctly describes the students, but it is not appropriate for the lecture that caused their feeling."
+    ],
+    "rationale": "A. Correct. Boring describes something that causes a person to lose interest. Bored describes how a person feels. The lecture was boring and the students felt bored.\n\nB. Incorrect. This reverses cause and feeling. The lecture causes the feeling rather than experiencing it.\n\nC. Incorrect. Boring correctly describes the lecture, but the students experienced boredom, so the second word should be bored.\n\nD. Incorrect. Bored correctly describes the students, but it is not appropriate for the lecture that caused their feeling.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-p01-014",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Identify panacea as a proposed cure for all problems",
+    "difficulty": "medium",
+    "text": "“No single policy is a panacea,” the adviser warned. Which meaning of panacea best fits this sentence?",
+    "options": [
+      "A temporary restriction",
+      "A careful compromise",
+      "A solution expected to cure every problem",
+      "A warning given in advance"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "A restriction limits an action. It does not mean a solution to all problems.",
+      "A compromise is an agreement reached through concessions. It is not necessarily a universal solution.",
+      "A panacea means a supposed remedy for all diseases or difficulties. The adviser is warning that one policy cannot resolve every problem.",
+      "A warning is a statement about danger. The word panacea describes a supposed universal remedy, not the act of warning."
+    ],
+    "rationale": "A. Incorrect. A restriction limits an action. It does not mean a solution to all problems.\n\nB. Incorrect. A compromise is an agreement reached through concessions. It is not necessarily a universal solution.\n\nC. Correct. A panacea means a supposed remedy for all diseases or difficulties. The adviser is warning that one policy cannot resolve every problem.\n\nD. Incorrect. A warning is a statement about danger. The word panacea describes a supposed universal remedy, not the act of warning.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-p01-015",
+    "chapterId": "english-grammar",
+    "topicId": "reported-speech",
+    "objective": "Convert direct offer into offered to plus infinitive with correct pronoun perspective",
+    "difficulty": "medium",
+    "text": "Arun said to Kavya, “Shall I carry your suitcase for you?” Choose the report that keeps the meaning of an offer.",
+    "options": [
+      "Arun asked Kavya to carry his suitcase.",
+      "Arun offered to carry Kavya’s suitcase.",
+      "Arun ordered Kavya to carry her suitcase.",
+      "Arun refused to carry Kavya’s suitcase."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This reverses the action: Arun offered to carry Kavya's suitcase, not ask her to carry his.",
+      "Shall I in this situation offers help. Offered to carry preserves the offer and identifies Kavya as the owner of the suitcase.",
+      "An order means demanding that Kavya do something. Arun's words instead offer to help her.",
+      "Refused expresses unwillingness, while the original words express willingness to help."
+    ],
+    "rationale": "A. Incorrect. This reverses the action: Arun offered to carry Kavya's suitcase, not ask her to carry his.\n\nB. Correct. Shall I in this situation offers help. Offered to carry preserves the offer and identifies Kavya as the owner of the suitcase.\n\nC. Incorrect. An order means demanding that Kavya do something. Arun's words instead offer to help her.\n\nD. Incorrect. Refused expresses unwillingness, while the original words express willingness to help.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-p01-016",
+    "chapterId": "english-vocabulary",
+    "topicId": "confusable-words",
+    "objective": "Distinguish discreet tactful conduct from discrete separate entities",
+    "difficulty": "medium",
+    "text": "Choose the correct pair: “The interviewer was ___ about the candidate’s private details. The assessment consisted of three ___ stages.”",
+    "options": [
+      "Discrete / discreet",
+      "Discreet / discreet",
+      "Discrete / discrete",
+      "Discreet / discrete"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This reverses the meanings. Discrete means separate and distinct, while discreet means tactful or careful about what is revealed.",
+      "Discreet fits the interviewer's conduct but cannot mean separate stages.",
+      "Discrete fits the separate stages but does not describe careful handling of confidential information.",
+      "Discreet describes tactful, careful behaviour with sensitive information. Discrete means separate and individually distinct, so it describes the three stages."
+    ],
+    "rationale": "A. Incorrect. This reverses the meanings. Discrete means separate and distinct, while discreet means tactful or careful about what is revealed.\n\nB. Incorrect. Discreet fits the interviewer's conduct but cannot mean separate stages.\n\nC. Incorrect. Discrete fits the separate stages but does not describe careful handling of confidential information.\n\nD. Correct. Discreet describes tactful, careful behaviour with sensitive information. Discrete means separate and individually distinct, so it describes the three stages.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-p01-017",
+    "chapterId": "english-grammar",
+    "topicId": "sentence-improvement",
+    "objective": "Place only immediately before the element limited to avoid misleading focus",
+    "difficulty": "difficult",
+    "text": "Choose the sentence that most clearly means Rohan sent the invoices but did not send any other documents. The restriction is on what he sent, not who sent it or when.",
+    "options": [
+      "Only Rohan sent the invoices.",
+      "Rohan sent only the invoices.",
+      "Rohan sent the invoices only yesterday.",
+      "Rohan merely sent the invoices."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Only Rohan restricts the subject: no other person sent the invoices. That is not the intended restriction.",
+      "Only immediately before the invoices limits the objects sent to the invoices, excluding the other documents mentioned in the question.",
+      "Only yesterday limits the time of the action. It does not specify that he sent nothing else.",
+      "Merely sent limits or downplays the action of sending. It does not clearly restrict the things sent to the invoices."
+    ],
+    "rationale": "A. Incorrect. Only Rohan restricts the subject: no other person sent the invoices. That is not the intended restriction.\n\nB. Correct. Only immediately before the invoices limits the objects sent to the invoices, excluding the other documents mentioned in the question.\n\nC. Incorrect. Only yesterday limits the time of the action. It does not specify that he sent nothing else.\n\nD. Incorrect. Merely sent limits or downplays the action of sending. It does not clearly restrict the things sent to the invoices.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-p01-018",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify enervate as weaken or deprive of energy",
+    "difficulty": "difficult",
+    "text": "Read: “The long, humid afternoon seemed to enervate the players.” Choose the closest meaning of enervate.",
+    "options": [
+      "Encourage",
+      "Irritate",
+      "Train",
+      "Weaken"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Encourage means give confidence or support. That does not convey the loss of energy described by enervate.",
+      "Irritate means annoy or cause discomfort. Although discomfort is possible, it is not the meaning of enervate itself.",
+      "Train means practise or teach skills. The word enervate instead describes a reduction in energy or strength.",
+      "Enervate means drain energy or strength. The sentence indicates that the hot, humid conditions weakened the players."
+    ],
+    "rationale": "A. Incorrect. Encourage means give confidence or support. That does not convey the loss of energy described by enervate.\n\nB. Incorrect. Irritate means annoy or cause discomfort. Although discomfort is possible, it is not the meaning of enervate itself.\n\nC. Incorrect. Train means practise or teach skills. The word enervate instead describes a reduction in energy or strength.\n\nD. Correct. Enervate means drain energy or strength. The sentence indicates that the hot, humid conditions weakened the players.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-p01-019",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Infer cautiously hopeful author attitude from explicit promise and unresolved limitation",
+    "difficulty": "difficult",
+    "text": "Read: “The newly restored pond has already attracted birds that were absent last year. That is an encouraging start. Yet one successful season will not tell us whether the pond can survive another drought. I hope the volunteers will continue recording changes.” Which attitude best reflects the writer’s tone?",
+    "options": [
+      "Completely dismissive of the restoration",
+      "Certain that every difficulty has been solved",
+      "Hopeful about the improvement but cautious about its durability",
+      "Angry that volunteers have collected too much data"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Calling the return of birds an encouraging start shows that the writer values the improvement.",
+      "The writer specifically identifies uncertainty about surviving drought, so complete confidence is not expressed.",
+      "The writer welcomes the return of birds but recognises that one season is insufficient evidence of lasting success. Hope and caution are both present.",
+      "The writer hopes the volunteers continue recording changes. There is no anger about excessive data collection."
+    ],
+    "rationale": "A. Incorrect. Calling the return of birds an encouraging start shows that the writer values the improvement.\n\nB. Incorrect. The writer specifically identifies uncertainty about surviving drought, so complete confidence is not expressed.\n\nC. Correct. The writer welcomes the return of birds but recognises that one season is insufficient evidence of lasting success. Hope and caution are both present.\n\nD. Incorrect. The writer hopes the volunteers continue recording changes. There is no anger about excessive data collection.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-p01-020",
+    "chapterId": "english-comprehension",
+    "topicId": "interpretation",
+    "objective": "Interpret restrained positive judgement expressed by not without merit",
+    "difficulty": "difficult",
+    "text": "Read: “The first proposal is costly and will need revision, but it is not without merit.” Which paraphrase preserves the writer’s restrained assessment?",
+    "options": [
+      "The proposal has some value despite its problems.",
+      "The proposal has no worthwhile qualities.",
+      "The proposal needs no changes and is fully satisfactory.",
+      "The writer has not yet read the proposal."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Not without merit means not completely lacking value. The writer acknowledges some strengths without ignoring the cost and need for revision.",
+      "This drops the double-negative contrast. Not without merit indicates that some value exists.",
+      "The writer explicitly says the proposal needs revision, so unqualified approval is not expressed.",
+      "The writer evaluates cost, revision and merit. The passage does not suggest that the proposal was unread."
+    ],
+    "rationale": "A. Correct. Not without merit means not completely lacking value. The writer acknowledges some strengths without ignoring the cost and need for revision.\n\nB. Incorrect. This drops the double-negative contrast. Not without merit indicates that some value exists.\n\nC. Incorrect. The writer explicitly says the proposal needs revision, so unqualified approval is not expressed.\n\nD. Incorrect. The writer evaluates cost, revision and merit. The passage does not suggest that the proposal was unread.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  }
+]

@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - 'website/**'
+      - 'content/ssc/**'
+      - 'deployment/ssc/**'
       - 'Chapters/**'
       - 'Mock-Tests/**'
       - 'Assets/**'
@@ -28,6 +30,11 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
+      - name: Generate and validate reviewed SSC catalog
+        run: |
+          node deployment/ssc/build-catalog.cjs
+          node deployment/ssc/build-catalog.test.cjs
+          node website/ssc-catalog.test.cjs
       - name: Check website scripts and parser
         run: |
           node --check website/media.js

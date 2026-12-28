@@ -1,0 +1,622 @@
+[
+  {
+    "id": "ssc:ga-p01-001",
+    "chapterId": "ga-history",
+    "topicId": "harappan-civilisation",
+    "objective": "Identify the Harappan Great Bath site",
+    "difficulty": "easy",
+    "text": "Which ancient Indus civilisation city contains the large, carefully waterproofed tank known as the Great Bath?",
+    "options": [
+      "Harappa",
+      "Kalibangan",
+      "Rakhigarhi",
+      "Mohenjodaro"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Harappa is a major site that gave the civilisation its name; the famous Great Bath is at a different excavated city.\n\nB. Incorrect. Kalibangan is an Indus civilisation site in Rajasthan, not the location of the Great Bath.\n\nC. Incorrect. Rakhigarhi is a major settlement in Haryana. The famous tank belongs to the citadel of another city.\n\nD. Correct. Mohenjodaro contains the Great Bath, a brick-lined tank with steps, waterproofing and a drainage arrangement. Its exact use remains uncertain, though ritual bathing has been suggested.",
+    "optionRationales": [
+      "Harappa is a major site that gave the civilisation its name; the famous Great Bath is at a different excavated city.",
+      "Kalibangan is an Indus civilisation site in Rajasthan, not the location of the Great Bath.",
+      "Rakhigarhi is a major settlement in Haryana. The famous tank belongs to the citadel of another city.",
+      "Mohenjodaro contains the Great Bath, a brick-lined tank with steps, waterproofing and a drainage arrangement. Its exact use remains uncertain, though ritual bathing has been suggested."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Themes in Indian History I, chapter 1, §3.3 The Citadel, describes the Great Bath at Mohenjodaro. https://ncert.nic.in/textbook/pdf/lehs101.pdf#page=8 Independent content and source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-p01-002",
+    "chapterId": "ga-history",
+    "topicId": "company-expansion",
+    "objective": "Identify Dalhousie's Doctrine of Lapse",
+    "difficulty": "easy",
+    "text": "Which British Governor-General is particularly associated with annexing Indian princely states through the Doctrine of Lapse?",
+    "options": [
+      "Lord Curzon",
+      "Lord Dalhousie",
+      "Lord Ripon",
+      "Lord Mountbatten"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Curzon governed much later and is associated with the partition of Bengal in 1905.\n\nB. Correct. Dalhousie promoted the Doctrine of Lapse, under which the Company refused to recognise an adopted heir as successor to certain princely states and annexed them.\n\nC. Incorrect. Ripon is associated with local self-government reforms and governed after Dalhousie.\n\nD. Incorrect. Mountbatten was the last Viceroy of British India, nearly a century after this annexation policy.",
+    "optionRationales": [
+      "Curzon governed much later and is associated with the partition of Bengal in 1905.",
+      "Dalhousie promoted the Doctrine of Lapse, under which the Company refused to recognise an adopted heir as successor to certain princely states and annexed them.",
+      "Ripon is associated with local self-government reforms and governed after Dalhousie.",
+      "Mountbatten was the last Viceroy of British India, nearly a century after this annexation policy."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Our Pasts III, From Trade to Territory, 'The Doctrine of Lapse', explicitly names Dalhousie and annexations. https://www.ncert.nic.in/textbook/pdf/hess202.pdf#page=11 Additional NCERT history source confirms annexation and adopted-heir policy: https://www.ncert.nic.in/textbook/pdf/hees104.pdf#page=12. Independent content and source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-p01-003",
+    "chapterId": "ga-culture",
+    "topicId": "festivals",
+    "objective": "Identify Assam's Magh Bihu harvest celebration",
+    "difficulty": "easy",
+    "text": "Which traditional festival in Assam celebrates the harvesting of grain and is also known as Bhogali Bihu?",
+    "options": [
+      "Magh Bihu",
+      "Bohag Bihu",
+      "Kati Bihu",
+      "Ambubachi Mela"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Magh or Bhogali Bihu is the harvest celebration. It takes place in the winter harvest season and is associated with feasting.\n\nB. Incorrect. Bohag or Rongali Bihu marks the beginning of the Assamese year and the sowing season.\n\nC. Incorrect. Kati or Kangali Bihu is observed during a different stage of the agricultural cycle, before the main harvest celebration.\n\nD. Incorrect. Ambubachi Mela is a religious gathering associated with the Kamakhya temple, not one of the three agricultural Bihu festivals.",
+    "optionRationales": [
+      "Magh or Bhogali Bihu is the harvest celebration. It takes place in the winter harvest season and is associated with feasting.",
+      "Bohag or Rongali Bihu marks the beginning of the Assamese year and the sowing season.",
+      "Kati or Kangali Bihu is observed during a different stage of the agricultural cycle, before the main harvest celebration.",
+      "Ambubachi Mela is a religious gathering associated with the Kamakhya temple, not one of the three agricultural Bihu festivals."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Government of Assam, Jorhat District Census Handbook, festival section confirms Magh/Bhogali Bihu celebrates harvesting; state cultural department confirms distinction among Bihus and Ambubachi. https://jorhat.assam.gov.in/sites/default/files/public_utility/1813_PART_A_DCHB_JORHAT_compressed.pdf#page=75; https://culturalaffairs.assam.gov.in/information-and-services/festivals-assam Independent content and source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-p01-004",
+    "chapterId": "ga-science",
+    "topicId": "physics-electricity",
+    "objective": "Explain safety fuse opening circuit under excessive current",
+    "difficulty": "easy",
+    "text": "What happens to a conventional fuse wire when an electric current greater than its rated safe value flows for long enough?",
+    "options": [
+      "It increases the supply voltage.",
+      "It stores the excessive current for later use.",
+      "It heats up and melts, breaking the circuit.",
+      "It changes alternating current into direct current."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. A fuse does not generate or increase voltage; it protects the circuit by interrupting current.\n\nB. Incorrect. Electric current is the movement of charge, not something a fuse stores for later use.\n\nC. Correct. Excessive current produces heat in the fuse element. It melts and creates a gap so the current stops flowing.\n\nD. Incorrect. Converting AC to DC is the function of a rectifying circuit, not a conventional safety fuse.",
+    "optionRationales": [
+      "A fuse does not generate or increase voltage; it protects the circuit by interrupting current.",
+      "Electric current is the movement of charge, not something a fuse stores for later use.",
+      "Excessive current produces heat in the fuse element. It melts and creates a gap so the current stops flowing.",
+      "Converting AC to DC is the function of a rectifying circuit, not a conventional safety fuse."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Science Class X Electricity §11.7.1, p20, explains fuse protection from Joule heating. https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=20 Independent content and source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-p01-005",
+    "chapterId": "ga-geography",
+    "topicId": "drainage-basins",
+    "objective": "Recognise a drainage divide separating adjacent basins",
+    "difficulty": "easy",
+    "text": "Rain falling on opposite slopes of a ridge flows into two different river basins. What is the ridge that separates the two drainage areas called?",
+    "options": [
+      "Drainage divide",
+      "Floodplain",
+      "River delta",
+      "River mouth"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. A drainage divide is a boundary, typically high ground, separating neighbouring drainage areas. Rainwater on either side drains to different outlets.\n\nB. Incorrect. A floodplain is low, relatively flat ground beside a river that may be covered during floods.\n\nC. Incorrect. A delta is a landform developed by sediment deposition near some river mouths.\n\nD. Incorrect. A river mouth is the outlet at which a river enters a sea, lake or another water body; the question describes the boundary of its drainage area instead.",
+    "optionRationales": [
+      "A drainage divide is a boundary, typically high ground, separating neighbouring drainage areas. Rainwater on either side drains to different outlets.",
+      "A floodplain is low, relatively flat ground beside a river that may be covered during floods.",
+      "A delta is a landform developed by sediment deposition near some river mouths.",
+      "A river mouth is the outlet at which a river enters a sea, lake or another water body; the question describes the boundary of its drainage area instead."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. USGS Water Science School, Watersheds and Drainage Basins identifies ridges separating watersheds as drainage divides; Kerala Department of Soil Survey State Soil Museum corroborates. https://www.usgs.gov/water-science-school/science/watersheds-and-drainage-basins; https://www.keralasoils.gov.in/en/state-soil-museum Independent content and source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-p01-006",
+    "chapterId": "ga-polity",
+    "topicId": "public-funds",
+    "objective": "Recognise Union Contingency Fund purpose",
+    "difficulty": "easy",
+    "text": "Which fund is intended to provide advances for unforeseen Union government expenditure while Parliament's required authorisation is awaited?",
+    "options": [
+      "Public Account of India",
+      "State Disaster Response Fund",
+      "Consolidated Fund of a State",
+      "Contingency Fund of India"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The Public Account records public money held by the government, such as certain deposits. It is not the specific emergency-advance fund described in Article 267(1).\n\nB. Incorrect. The State Disaster Response Fund is for eligible disaster-response expenditure at state level; the question concerns a general Union constitutional fund.\n\nC. Incorrect. A state's Consolidated Fund holds that state's revenues, borrowings and loan recoveries; it is not the Union fund for this purpose.\n\nD. Correct. Article 267(1) provides for the Contingency Fund of India, placed at the President's disposal to allow advances for unexpected spending until Parliament authorises it.",
+    "optionRationales": [
+      "The Public Account records public money held by the government, such as certain deposits. It is not the specific emergency-advance fund described in Article 267(1).",
+      "The State Disaster Response Fund is for eligible disaster-response expenditure at state level; the question concerns a general Union constitutional fund.",
+      "A state's Consolidated Fund holds that state's revenues, borrowings and loan recoveries; it is not the Union fund for this purpose.",
+      "Article 267(1) provides for the Contingency Fund of India, placed at the President's disposal to allow advances for unexpected spending until Parliament authorises it."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department 2026 consolidated Constitution of India, Art. 267(1), exact PDF page 183. https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=183 Independent content and source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-p01-007",
+    "chapterId": "ga-economy",
+    "topicId": "money-banking",
+    "objective": "Recognise money as a medium of exchange overcoming barter matching",
+    "difficulty": "easy",
+    "text": "A carpenter wants to obtain groceries but the grocer does not need carpentry. The carpenter sells services for money to someone else, then buys groceries. Which function of money makes this possible?",
+    "options": [
+      "It eliminates the need for workers.",
+      "It acts as a medium of exchange.",
+      "It fixes every price permanently.",
+      "It guarantees that nobody can suffer a financial loss."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Money facilitates payments; it does not remove the need to provide labour or services.\n\nB. Correct. Money acts as an intermediary accepted for payment. The carpenter no longer needs to find someone who simultaneously wants carpentry and offers groceries.\n\nC. Incorrect. Prices can change even when money is used. The scenario demonstrates easier exchange, not fixed prices.\n\nD. Incorrect. Financial losses remain possible in a monetary economy; money only helps transactions take place.",
+    "optionRationales": [
+      "Money facilitates payments; it does not remove the need to provide labour or services.",
+      "Money acts as an intermediary accepted for payment. The carpenter no longer needs to find someone who simultaneously wants carpentry and offers groceries.",
+      "Prices can change even when money is used. The scenario demonstrates easier exchange, not fixed prices.",
+      "Financial losses remain possible in a monetary economy; money only helps transactions take place."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Understanding Economic Development, Money and Credit, p2, describes money eliminating double coincidence of wants in barter. Original scenario. https://www.ncert.nic.in/textbook/pdf/jess203.pdf#page=2 Independent content and source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-p01-008",
+    "chapterId": "ga-science",
+    "topicId": "renewable-energy",
+    "objective": "Recognise geothermal energy source",
+    "difficulty": "easy",
+    "text": "A power plant accesses naturally heated underground water and steam to generate electricity. Which energy source is it using?",
+    "options": [
+      "Wind energy",
+      "Tidal energy",
+      "Geothermal energy",
+      "Solar photovoltaic energy"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Wind power uses the motion of air to drive turbines; it does not primarily obtain heat from underground.\n\nB. Incorrect. Tidal energy uses the movement of seawater caused by ocean tides.\n\nC. Correct. Geothermal energy uses heat from below Earth's surface. Hot water or steam can carry that energy to the surface for useful heating or electricity generation.\n\nD. Incorrect. Solar photovoltaic systems convert sunlight directly to electricity rather than using the heat of underground water.",
+    "optionRationales": [
+      "Wind power uses the motion of air to drive turbines; it does not primarily obtain heat from underground.",
+      "Tidal energy uses the movement of seawater caused by ocean tides.",
+      "Geothermal energy uses heat from below Earth's surface. Hot water or steam can carry that energy to the surface for useful heating or electricity generation.",
+      "Solar photovoltaic systems convert sunlight directly to electricity rather than using the heat of underground water."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. IEA World Energy Outlook 2024 glossary hosted by India's MNRE National Green Hydrogen Mission, p361 defines geothermal as underground heat carried by water or steam. https://nghm.mnre.gov.in/admin/uploads/resources/173069231730418WorldEnergyOutlook2024_compressed.pdf#page=361 Independent content and source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-p01-009",
+    "chapterId": "ga-history",
+    "topicId": "national-movement",
+    "objective": "Link Swadeshi upsurge to 1905 partition of Bengal",
+    "difficulty": "medium",
+    "text": "Which colonial decision triggered the major Swadeshi movement that encouraged Indian-made goods and challenged British rule in 1905?",
+    "options": [
+      "Introduction of the Rowlatt Act",
+      "Partition of Bengal",
+      "Arrival of the Simon Commission",
+      "Announcement of the Mountbatten Plan"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The Rowlatt Act was passed in 1919; protests against it occurred well after the 1905 upsurge.\n\nB. Correct. The 1905 partition of Bengal produced strong opposition. Swadeshi encouraged the use of Indian goods and resistance to colonial economic and political control.\n\nC. Incorrect. The Simon Commission arrived in 1928 and led to protests over constitutional reform.\n\nD. Incorrect. The Mountbatten Plan was announced in 1947 in the final phase of British rule.",
+    "optionRationales": [
+      "The Rowlatt Act was passed in 1919; protests against it occurred well after the 1905 upsurge.",
+      "The 1905 partition of Bengal produced strong opposition. Swadeshi encouraged the use of Indian goods and resistance to colonial economic and political control.",
+      "The Simon Commission arrived in 1928 and led to protests over constitutional reform.",
+      "The Mountbatten Plan was announced in 1947 in the final phase of British rule."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT An Introduction to Indian Art II, Bengal School and Cultural Nationalism, p89 explicitly links Partition of Bengal in 1905 with Swadeshi. https://ncert.nic.in/textbook/pdf/lefa106.pdf#page=5 Additional NCERT historical Swadeshi module p4 confirms Indian-made goods and boycott: https://ncert.nic.in/pdf/module/Swadeshi/Swadeshi_Vocal_for_Local_Middle_Stage.pdf#page=4. Independent content and source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-p01-010",
+    "chapterId": "ga-geography",
+    "topicId": "indian-soils",
+    "objective": "Identify laterite soil formed by heavy rainfall and leaching",
+    "difficulty": "medium",
+    "text": "A soil survey in a tropical upland with alternating wet and dry seasons finds strongly leached soil, deficient in many plant nutrients. Which major Indian soil type best fits this description?",
+    "options": [
+      "Black cotton soil",
+      "Desert soil",
+      "New alluvial soil",
+      "Laterite soil"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Black soil is typically associated with weathered basalt and high clay content; it is noted for retaining moisture.\n\nB. Incorrect. Desert soil forms in dry regions where the heavy-rainfall leaching described is not characteristic.\n\nC. Incorrect. New alluvial soil is built up by recent river deposits, not primarily by prolonged intense leaching.\n\nD. Correct. Laterite soil develops under warm wet and dry conditions where rainfall washes soluble materials out of the soil, often leaving it acidic and nutrient-poor.",
+    "optionRationales": [
+      "Black soil is typically associated with weathered basalt and high clay content; it is noted for retaining moisture.",
+      "Desert soil forms in dry regions where the heavy-rainfall leaching described is not characteristic.",
+      "New alluvial soil is built up by recent river deposits, not primarily by prolonged intense leaching.",
+      "Laterite soil develops under warm wet and dry conditions where rainfall washes soluble materials out of the soil, often leaving it acidic and nutrient-poor."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Contemporary India II, Resources and Development, soil types, laterite soil formed by intense rainfall leaching. https://www.ncert.nic.in/textbook/pdf/jess101.pdf#page=9 Independent content and source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-p01-011",
+    "chapterId": "ga-science",
+    "topicId": "physics-thermal",
+    "objective": "Explain higher boiling temperature in pressure cooker",
+    "difficulty": "medium",
+    "text": "Why can food cook more quickly in a properly operating pressure cooker than in an open pot at the same location?",
+    "options": [
+      "Higher pressure raises the boiling point of water.",
+      "Higher pressure lowers the boiling point of water.",
+      "Water stops transferring thermal energy to the food.",
+      "The cooker works by reducing atmospheric pressure inside it."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Trapped steam increases pressure, allowing water to remain liquid at a higher temperature before boiling. The hotter cooking environment can cook food faster.\n\nB. Incorrect. Increasing the pressure raises, rather than lowers, the boiling temperature of water.\n\nC. Incorrect. The food still receives thermal energy; stopping heat transfer would prevent cooking.\n\nD. Incorrect. A pressure cooker increases the pressure inside it rather than creating the lower pressure described.",
+    "optionRationales": [
+      "Trapped steam increases pressure, allowing water to remain liquid at a higher temperature before boiling. The hotter cooking environment can cook food faster.",
+      "Increasing the pressure raises, rather than lowers, the boiling temperature of water.",
+      "The food still receives thermal energy; stopping heat transfer would prevent cooking.",
+      "A pressure cooker increases the pressure inside it rather than creating the lower pressure described."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Physics Class XI Part II, chapter Thermal Properties of Matter § change of state, p11 explicitly states increased pressure raises water's boiling point. https://ncert.nic.in/textbook/pdf/keph203.pdf#page=11 Independent content and source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-p01-012",
+    "chapterId": "ga-economy",
+    "topicId": "indirect-taxation",
+    "objective": "Recognise destination basis of GST",
+    "difficulty": "medium",
+    "text": "A seller in one Indian state supplies taxable goods to a buyer in another state, with the place of supply determined in the buyer's state. Which general principle explains why GST revenue is designed to follow consumption rather than the state of production?",
+    "options": [
+      "GST is a tax on annual personal income.",
+      "GST is an origin-based tax.",
+      "GST is a destination-based consumption tax.",
+      "GST is payable only when goods cross India's international border."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Personal income tax is a different direct tax. GST applies to qualifying supplies of goods and services.\n\nB. Incorrect. An origin-based system would follow the producing location; GST is designed around the destination.\n\nC. Correct. GST is a destination-based consumption tax. The place-of-supply rules and tax settlement mechanisms determine the relevant destination, rather than simply where a good was produced.\n\nD. Incorrect. GST applies to many domestic supplies as well; it is not a customs-only charge on international trade.",
+    "optionRationales": [
+      "Personal income tax is a different direct tax. GST applies to qualifying supplies of goods and services.",
+      "An origin-based system would follow the producing location; GST is designed around the destination.",
+      "GST is a destination-based consumption tax. The place-of-supply rules and tax settlement mechanisms determine the relevant destination, rather than simply where a good was produced.",
+      "GST applies to many domestic supplies as well; it is not a customs-only charge on international trade."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. CBIC GST Benefits PDF p1 explicitly specifies destination-based consumption and input-tax credit; CBIC Know About GST explains place of supply. https://cbic-gst.gov.in/hindi/pdf/e-version-gst-fliers/benefits-of-GST-onlineversion-07june2017.pdf#page=1; https://cbic-gst.gov.in/about-gst.html Independent content and source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-p01-013",
+    "chapterId": "ga-polity",
+    "topicId": "legislative-procedure",
+    "objective": "Identify express exception for Money Bills under Article 108",
+    "difficulty": "medium",
+    "text": "Article 108 permits a parliamentary joint sitting in specified circumstances when the Houses disagree over a bill. Which type of bill is expressly excluded by the proviso to Article 108(1)?",
+    "options": [
+      "An ordinary bill introduced in the Lok Sabha",
+      "An ordinary bill introduced in the Rajya Sabha",
+      "A Money Bill",
+      "An ordinary bill rejected by the other House"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Article 108 can apply to an ordinary bill originating in the Lok Sabha if its conditions are met.\n\nB. Incorrect. The provision can also apply to ordinary bills originating in the Rajya Sabha; the originating House does not create the stated exception.\n\nC. Correct. The proviso expressly excludes Money Bills. They follow their separate procedure under Article 109.\n\nD. Incorrect. Rejection by the other House is one of the circumstances that can permit a joint sitting for an ordinary bill.",
+    "optionRationales": [
+      "Article 108 can apply to an ordinary bill originating in the Lok Sabha if its conditions are met.",
+      "The provision can also apply to ordinary bills originating in the Rajya Sabha; the originating House does not create the stated exception.",
+      "The proviso expressly excludes Money Bills. They follow their separate procedure under Article 109.",
+      "Rejection by the other House is one of the circumstances that can permit a joint sitting for an ordinary bill."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department 2026 consolidated Constitution of India, Article 108(1) proviso at PDF p80 excludes Money Bills. https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=80 Independent content and source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-p01-014",
+    "chapterId": "ga-science",
+    "topicId": "physics-oscillations",
+    "objective": "Apply the square-root relation of pendulum period and length",
+    "difficulty": "medium",
+    "text": "Two ideal simple pendulums swing through small angles in the same place. The second has four times the effective length of the first. How does its time period compare with that of the first?",
+    "options": [
+      "It is unchanged.",
+      "It is twice as long.",
+      "It is four times as long.",
+      "It is half as long."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The time period depends on effective length, so these pendulums do not have the same period.\n\nB. Correct. At fixed gravitational acceleration, the period is proportional to the square root of the length. Four times the length gives the square root of four, or twice the period.\n\nC. Incorrect. The period does not increase directly in proportion to length; it depends on the square root.\n\nD. Incorrect. The longer pendulum oscillates more slowly, not more quickly. Its period increases.",
+    "optionRationales": [
+      "The time period depends on effective length, so these pendulums do not have the same period.",
+      "At fixed gravitational acceleration, the period is proportional to the square root of the length. Four times the length gives the square root of four, or twice the period.",
+      "The period does not increase directly in proportion to length; it depends on the square root.",
+      "The longer pendulum oscillates more slowly, not more quickly. Its period increases."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Class IX Science Laboratory Manual Experiment 40 graph, p45 demonstrates period proportional to square root of effective length. https://www.ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classIX/science/ielm104.pdf#page=45 Independent content and source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-p01-015",
+    "chapterId": "ga-culture",
+    "topicId": "temple-architecture",
+    "objective": "Distinguish Pattadakal's blended temple architecture",
+    "difficulty": "medium",
+    "text": "Which UNESCO World Heritage temple complex in Karnataka is particularly noted for combining architectural forms from northern and southern India under the Chalukyas?",
+    "options": [
+      "Group of Monuments at Mahabalipuram",
+      "Khajuraho Group of Monuments",
+      "Sun Temple at Konark",
+      "Group of Monuments at Pattadakal"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Mahabalipuram is in Tamil Nadu and is associated with the Pallavas, not the Karnataka Chalukya complex in the question.\n\nB. Incorrect. Khajuraho is in Madhya Pradesh and is associated with the Chandela rulers.\n\nC. Incorrect. Konark is in Odisha and is associated with the Eastern Ganga dynasty, not with the Karnataka Chalukya builders.\n\nD. Correct. Pattadakal's temples from the Chalukya period demonstrate a meeting of temple-building forms from northern and southern India.",
+    "optionRationales": [
+      "Mahabalipuram is in Tamil Nadu and is associated with the Pallavas, not the Karnataka Chalukya complex in the question.",
+      "Khajuraho is in Madhya Pradesh and is associated with the Chandela rulers.",
+      "Konark is in Odisha and is associated with the Eastern Ganga dynasty, not with the Karnataka Chalukya builders.",
+      "Pattadakal's temples from the Chalukya period demonstrate a meeting of temple-building forms from northern and southern India."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. UNESCO World Heritage Centre Group of Monuments at Pattadakal property description, names Chalukya dynasty, Karnataka and blend of northern/southern forms. https://whc.unesco.org/en/list/239 Independent content and source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-p01-016",
+    "chapterId": "ga-geography",
+    "topicId": "indian-wetlands",
+    "objective": "Identify Loktak by floating vegetation mats",
+    "difficulty": "medium",
+    "text": "Which lake in northeastern India is famous for large floating mats of vegetation and soil, commonly called phumdis?",
+    "options": [
+      "Loktak Lake",
+      "Wular Lake",
+      "Sambhar Lake",
+      "Pulicat Lake"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Loktak Lake is in Manipur. Its floating mats are formed from vegetation, soil and organic matter and are characteristic of this wetland.\n\nB. Incorrect. Wular is a large freshwater lake in Jammu and Kashmir rather than Manipur's distinctive phumdi wetland.\n\nC. Incorrect. Sambhar is a saline inland lake in Rajasthan, not the northeastern lake described.\n\nD. Incorrect. Pulicat is a coastal brackish lagoon in Andhra Pradesh and Tamil Nadu; it is not known as the Manipur wetland with phumdis.",
+    "optionRationales": [
+      "Loktak Lake is in Manipur. Its floating mats are formed from vegetation, soil and organic matter and are characteristic of this wetland.",
+      "Wular is a large freshwater lake in Jammu and Kashmir rather than Manipur's distinctive phumdi wetland.",
+      "Sambhar is a saline inland lake in Rajasthan, not the northeastern lake described.",
+      "Pulicat is a coastal brackish lagoon in Andhra Pradesh and Tamil Nadu; it is not known as the Manipur wetland with phumdis."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Government of India information submitted to Ramsar Convention, Loktak Lake site description, identifies floating mats of vegetation and soil. https://rsis.ramsar.org/RISapp/files/57355064/documents/IN463_lit161031.pdf#page=1 Independent content and source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-p01-017",
+    "chapterId": "ga-polity",
+    "topicId": "emergency-provisions",
+    "objective": "Apply Financial Emergency ordinary parliamentary approval deadline",
+    "difficulty": "difficult",
+    "text": "A Financial Emergency is proclaimed under Article 360 while both Houses of Parliament remain constituted throughout. If neither House has approved the proclamation, after what period from its issue does it cease to operate under Article 360(2)(c)?",
+    "options": [
+      "Two months",
+      "One month",
+      "Six months",
+      "One year"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The ordinary limit is two months. Approval by resolutions of both Houses before that period expires is required for continuation; the Lok Sabha dissolution exception is excluded by the stem.\n\nB. Incorrect. One month is not the approval period in Article 360(2)(c).\n\nC. Incorrect. Six months is not the initial deadline for parliamentary approval of a Financial Emergency.\n\nD. Incorrect. The proclamation does not initially continue for one year without the required parliamentary resolutions.",
+    "optionRationales": [
+      "The ordinary limit is two months. Approval by resolutions of both Houses before that period expires is required for continuation; the Lok Sabha dissolution exception is excluded by the stem.",
+      "One month is not the approval period in Article 360(2)(c).",
+      "Six months is not the initial deadline for parliamentary approval of a Financial Emergency.",
+      "The proclamation does not initially continue for one year without the required parliamentary resolutions."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department 2026 consolidated Constitution of India Article 360(2)(c), p249; dissolution exception specifically excluded. https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=249 Independent content and source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-p01-018",
+    "chapterId": "ga-economy",
+    "topicId": "national-income",
+    "objective": "Calculate GNP using net factor income from abroad including negative sign",
+    "difficulty": "difficult",
+    "text": "An economy's GDP is ₹900 crore. Its residents receive ₹36 crore as factor income from abroad, while non-residents receive ₹56 crore as factor income from this economy. What is its gross national product (GNP), assuming these are the only cross-border factor incomes?",
+    "options": [
+      "₹920 crore",
+      "₹992 crore",
+      "₹880 crore",
+      "₹936 crore"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. ₹920 crore results from adding the absolute difference of ₹20 crore, whereas net factor income from abroad is negative here.\n\nB. Incorrect. ₹992 crore incorrectly adds both inflows and outflows to GDP. The amount paid to non-residents must be subtracted.\n\nC. Correct. Net factor income from abroad is ₹36 crore minus ₹56 crore, which is −₹20 crore. GNP equals GDP plus that amount: ₹900 crore − ₹20 crore = ₹880 crore.\n\nD. Incorrect. ₹936 crore adds residents' foreign income but fails to subtract non-residents' factor income from the domestic economy.",
+    "optionRationales": [
+      "₹920 crore results from adding the absolute difference of ₹20 crore, whereas net factor income from abroad is negative here.",
+      "₹992 crore incorrectly adds both inflows and outflows to GDP. The amount paid to non-residents must be subtracted.",
+      "Net factor income from abroad is ₹36 crore minus ₹56 crore, which is −₹20 crore. GNP equals GDP plus that amount: ₹900 crore − ₹20 crore = ₹880 crore.",
+      "₹936 crore adds residents' foreign income but fails to subtract non-residents' factor income from the domestic economy."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Introductory Macroeconomics §2.3 Some Macroeconomic Identities, p17 defines GNP = GDP + net factor income from abroad; original figures. https://ncert.nic.in/textbook/pdf/leec102.pdf#page=17 Independent content and source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-p01-019",
+    "chapterId": "ga-history",
+    "topicId": "colonial-constitutional-reforms",
+    "objective": "Recognise separate electorate mechanism under 1909 reforms",
+    "difficulty": "difficult",
+    "text": "Under the separate electorate arrangements introduced by the Indian Councils Act of 1909, what was the distinguishing feature of seats reserved for Muslim representation?",
+    "options": [
+      "Every adult resident could vote for those seats.",
+      "Muslim electors voted separately for the Muslim candidates for those designated seats.",
+      "Those seats were filled by hereditary succession.",
+      "The British government transferred full control of the legislature to those representatives."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The franchise was restricted under colonial rule; these seats did not establish universal adult voting.\n\nB. Correct. The distinctive mechanism was a separate electorate in which Muslim voters elected representatives for the seats designated for their community. This differed from a reserved seat elected by a common electorate.\n\nC. Incorrect. Separate electorates provided elections under special voter arrangements, not hereditary passage of a seat.\n\nD. Incorrect. The 1909 reforms expanded representation but did not create a fully independent legislature or grant its control to those elected representatives.",
+    "optionRationales": [
+      "The franchise was restricted under colonial rule; these seats did not establish universal adult voting.",
+      "The distinctive mechanism was a separate electorate in which Muslim voters elected representatives for the seats designated for their community. This differed from a reserved seat elected by a common electorate.",
+      "Separate electorates provided elections under special voter arrangements, not hereditary passage of a seat.",
+      "The 1909 reforms expanded representation but did not create a fully independent legislature or grant its control to those elected representatives."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Government DIKSHA Class XII History English, p84, Separate Electorate or Communal Electorate describes 1909 arrangement explicitly. https://obj.diksha.gov.in/ntp-content-production/content/assets/do_3129160254678712321263/b268_std_12_history_em.pdf#page=84 Independent content and source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-p01-020",
+    "chapterId": "ga-economy",
+    "topicId": "monetary-operations",
+    "objective": "Infer liquidity effect of outright open market purchase",
+    "difficulty": "difficult",
+    "text": "Suppose the RBI buys existing government securities outright from commercial banks and credits their reserve accounts. No other transactions occur. What is the immediate effect on those banks' reserve liquidity?",
+    "options": [
+      "It decreases because banks have sold assets.",
+      "It is unchanged because the bonds already existed.",
+      "It decreases because the purchase is a new tax.",
+      "It increases because the RBI pays for the securities by adding reserve balances."
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The banks exchange securities for reserve balances. Their reserve liquidity rises even though securities holdings fall.\n\nB. Incorrect. The securities did already exist, but their sale to the RBI results in a new credit to the banks' reserve accounts.\n\nC. Incorrect. The transaction is a securities purchase, not a tax payment to the government.\n\nD. Correct. An outright RBI purchase injects reserve liquidity: banks receive central-bank balances in exchange for their securities. The stem isolates this immediate effect from any later lending decisions.",
+    "optionRationales": [
+      "The banks exchange securities for reserve balances. Their reserve liquidity rises even though securities holdings fall.",
+      "The securities did already exist, but their sale to the RBI results in a new credit to the banks' reserve accounts.",
+      "The transaction is a securities purchase, not a tax payment to the government.",
+      "An outright RBI purchase injects reserve liquidity: banks receive central-bank balances in exchange for their securities. The stem isolates this immediate effect from any later lending decisions."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. RBI government securities FAQ explains durable liquidity adjustment through outright purchases and sales; NCERT Introductory Macroeconomics Ch3 identifies outright central-bank purchases as money injection. https://www.rbi.org.in/commonman/english/scripts/FAQs.aspx?Id=711; https://ncert.nic.in/textbook/pdf/leec103.pdf#page=7 Independent content and source review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  }
+]
