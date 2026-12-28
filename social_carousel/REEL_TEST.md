@@ -5,9 +5,10 @@ slots and their recovery issue, renderer, ledger IDs and bootstrap remain
 unchanged.
 
 The PR preview runs on unprivileged read-only checkout and produces a local
-1080×1920 MP4, JPEG cover, source evidence and caption. It contains an original
-suspense pulse sound, no licensed music or stock footage, and one verified
-Easy nursing practice question. CI has no Meta token or publishing ability.
+1080×1920 MP4, JPEG cover, source evidence and caption. It contains an original soft tonal bed with distinct quiz ticks and reveal,
+no licensed music or stock footage, and one verified Easy nursing practice
+question. The approved answer reveal begins after 12 seconds, with a total
+24-second video. CI has no Meta token or publishing ability.
 
 The only live trigger is a newly-created, unedited, exact dated owner command
 on the dedicated locked issue #812 on this repository's default main branch.

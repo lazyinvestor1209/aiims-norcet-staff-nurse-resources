@@ -14,7 +14,8 @@ OPTIONS=("An appropriately used moisturiser","A prescribed saline nasal spray","
 LETTER="D"
 EXPLANATION="Antibiotics can disturb the body's normal bacterial balance, allowing Candida yeast to grow excessively. Do not stop prescribed antibiotics without clinical advice."
 REFERENCE="https://www.cdc.gov/candidiasis/risk-factors/"
-W,H,FPS,SECONDS=1080,1920,30,18
+W,H,FPS,SECONDS=1080,1920,30,24
+QUESTION_SECONDS=12
 AUDIO_RATE=48000
 NAVY="#162B42"; BLUE="#245EA7"; DEEP="#164F80"; BG="#E7F5FF"; WHITE="#FFFFFF"; MUTED="#465C73"; BORDER="#C8DEED"; GREEN="#127B61"; MINT="#B9F4DF"
 def norm(s): return " ".join(re.findall(r"\w+",unicodedata.normalize("NFKC",s).casefold()))
@@ -40,7 +41,7 @@ def validate_source(root,ledger=None):
             "source_locator":SOURCE_LOCATOR,"options":list(OPTIONS),"letter":LETTER,"correct_answer":OPTIONS[3],
             "explanation":EXPLANATION,"difficulty":"Easy","reference":REFERENCE,"references":[REFERENCE],
             "exam":"NORCET-style practice","label":"Original exam-pattern practice, not a PYQ",
-            "subject":"Infection Control and Microbiology","duration_seconds":SECONDS,"audio":"Original dry synthesized quiz percussion, accelerating ticks and bright isolated reveal/outro accents; no ambient bed"}
+            "subject":"Infection Control and Microbiology","duration_seconds":SECONDS,"question_seconds":QUESTION_SECONDS,"answer_reveal_seconds":QUESTION_SECONDS,"answer_seconds":7,"audio":"Original programmed soft tonal mallet/piano harmony, crisp accelerating ticks, short bright reveal/outro; no sampled music, noise or rain"}
 
 def tx(d,xy,s,size,color=NAVY,bold=False,anchor="lt"):
     d.text(xy,s,font=theme.F(size,bold),fill=color,anchor=anchor)
@@ -81,7 +82,7 @@ def footer(d):
     tx(d,(86,1592),"@sarkaripe.nursing",28,MUTED,True)
 def question_frame(base,remaining):
     im=base.copy();d=ImageDraw.Draw(im);header(im,d,"INFECTION CONTROL   •   EASY")
-    tx(d,(86,386),"6 SECOND QUIZ",26,BLUE,True)
+    tx(d,(86,386),"12 SECOND QUIZ",26,BLUE,True)
     text_block(d,86,440,STEM,49,908,NAVY,True,1.18,max_y=735)
     y=760
     for i,opt in enumerate(OPTIONS):
@@ -122,8 +123,8 @@ def cta_frame(base):
     footer(d);return im
 
 def synth_audio(path):
-    # All sound is original dry synthesized percussion, deliberately silent
-    # between events. No noise generator, ambient bed, reverb or rain/hiss.
+    # Original programmed tonal mallet/piano texture with clean dry quiz ticks.
+    # No sampled music, random noise, rain/hiss, reverb, or borrowed hook.
     signal=[0.0]*(AUDIO_RATE*SECONDS)
     def add(at,duration,volume,kind):
         start=round(at*AUDIO_RATE)
@@ -134,28 +135,60 @@ def synth_audio(path):
             attack=min(1,t/.004)
             tail=min(1,(duration-t)/.012)
             if kind=="tick":
-                # Crisp short click from clean harmonics, not random noise.
                 tone=math.sin(2*math.pi*1040*t)+.25*math.sin(2*math.pi*1810*t)
                 envelope=math.exp(-t*55)
             elif kind=="beat":
-                # Short descending percussion thump (phase-integrated pitch sweep).
                 tone=math.sin(2*math.pi*(105*t-145*t*t))
                 envelope=math.exp(-t*18)
             else:
-                # Bright, isolated answer/outro accent; no tune or borrowed hook.
                 tone=.72*math.sin(2*math.pi*820*t)+.24*math.sin(2*math.pi*1260*t)
                 envelope=math.exp(-t*13)
             signal[i]+=volume*min(attack,tail)*envelope*tone
-    # Countdown begins with a regular beat, then accelerates before the answer.
-    for at in (.06,1.06,2.06,3.06,4.06,4.56,5.06,5.39,5.72,5.92):
-        add(at,.085,.25,"tick")
-    for at in (.04,2.04,4.04,5.04):
-        add(at,.16,.29,"beat")
-    add(6.00,.28,.34,"bright")
-    add(6.15,.22,.22,"bright")
-    add(13.00,.16,.26,"beat")
-    add(13.14,.27,.28,"bright")
-    # Keep a genuine headroom limit even where short accents overlap.
+
+    def mallet(at,note,duration,volume):
+        # Gentle sine/harmonic pluck with a softened attack and natural dry decay.
+        # MIDI pitches specify our original arrangement, not an existing song.
+        hz=440*2**((note-69)/12); start=round(at*AUDIO_RATE)
+        for j in range(round(duration*AUDIO_RATE)):
+            i=start+j
+            if i>=len(signal): break
+            t=j/AUDIO_RATE
+            envelope=min(1,t/.025)*math.exp(-t*2.1)*min(1,(duration-t)/.15)
+            tone=(math.sin(2*math.pi*hz*t)+.18*math.sin(4*math.pi*hz*t)
+                  +.055*math.sin(6*math.pi*hz*t))
+            signal[i]+=volume*envelope*tone
+
+    # New original chord texture: short, spaced warm notes in three registers.
+    # Gentle tension before reveal, then more open harmony. No copied melody.
+    harmony=[
+        (0.0,(50,57,64,65)),(3.0,(46,53,57,62)),
+        (6.0,(43,50,57,58)),(9.0,(45,52,59,62)),
+        (12.0,(53,60,65,69)),(15.5,(48,55,62,64)),
+        (19.0,(46,53,60,62)),(21.5,(48,55,60,64)),
+    ]
+    for at,notes in harmony:
+        mallet(at+.08,notes[0],1.9,.074)
+        mallet(at+.50,notes[1],1.45,.062)
+        mallet(at+1.00,notes[2],1.32,.054)
+        mallet(at+1.55,notes[3],1.32,.049)
+        # A soft paired harmonic accent fills the gap between phrases.
+        mallet(at+2.15,notes[1],.85,.035)
+        mallet(at+2.15,notes[3],.85,.032)
+
+    # 12 second countdown, accelerating during the last three seconds.
+    for at in (0.06,1.06,2.06,3.06,4.06,5.06,6.06,7.06,8.06,9.06,
+               9.56,10.06,10.56,11.06,11.39,11.72,11.92):
+        add(at,.085,.23,"tick")
+    for at in (.04,3.04,6.04,9.04,10.54,11.04):
+        add(at,.16,.24,"beat")
+    add(12.00,.28,.32,"bright")
+    add(12.15,.22,.20,"bright")
+    add(19.00,.16,.23,"beat")
+    add(19.14,.27,.26,"bright")
+
+    # Smooth tail and genuine headroom even where accents overlap.
+    for i in range(len(signal)):
+        signal[i]*=min(1,(len(signal)-i)/(AUDIO_RATE*.35))
     peak=max(abs(x) for x in signal)
     scale=min(1,.63/peak) if peak else 1
     out=array("h",(round(s*scale*32767) for s in signal))
@@ -165,9 +198,9 @@ def synth_audio(path):
 def render_reel(output,root=ROOT,ledger=None):
     evidence=validate_source(root,ledger)
     out=Path(output);out.mkdir(parents=True,exist_ok=True)
-    base=background(); frames=[question_frame(base,6-i) for i in range(6)]+[answer_frame(base),cta_frame(base)]
+    base=background(); frames=[question_frame(base,QUESTION_SECONDS-i) for i in range(QUESTION_SECONDS)]+[answer_frame(base),cta_frame(base)]
     # Static full-screen frames change every countdown second; fast, native, reproducible.
-    frame_counts=[FPS]*6+[FPS*7,FPS*5]
+    frame_counts=[FPS]*QUESTION_SECONDS+[FPS*7,FPS*5]
     frames[0].save(out/"cover.jpg",quality=93,subsampling=0)
     audio=out/"sound.wav";synth_audio(audio)
     command=["ffmpeg","-hide_banner","-loglevel","error","-y","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}","-r",str(FPS),

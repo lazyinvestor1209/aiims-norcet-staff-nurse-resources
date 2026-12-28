@@ -1,6 +1,7 @@
 """Unit-only authorization and write-ahead tests; no network or real posts."""
 import copy
 import datetime as dt
+import json
 import os
 from pathlib import Path
 import unittest
@@ -58,6 +59,20 @@ class SourceAndMetaTests(unittest.TestCase):
         for key,value in (("used_ids",q.id),("used_stems",q.stem_hash),("used_stem_texts",p.normalized_stem(q.stem))):
             data=fresh_state();data[key].append(value)
             with self.subTest(key=key),self.assertRaises(RuntimeError): p.guard_unused(q,data,[])
+    def test_preview_rejects_old_countdown_and_duration(self):
+        q=p.checked_question(p.ROOT)
+        metadata={"id":q.id,"stem":q.stem,"stem_hash":q.stem_hash,"source":p.SOURCE,
+                  "source_blob":p.SOURCE_BLOB,"source_locator":"Q011","options":list(q.options),
+                  "letter":q.letter,"difficulty":"Easy","reference":p.REFERENCE,
+                  "explanation":"Antibiotics can disturb the body's normal bacterial balance, allowing Candida yeast to grow excessively. Do not stop prescribed antibiotics without clinical advice.",
+                  "answer_reveal_seconds":12,"question_seconds":12,"duration_seconds":24,"answer_seconds":7,
+                  "audio":"Original programmed soft tonal mallet/piano harmony, crisp accelerating ticks, short bright reveal/outro; no sampled music, noise or rain"}
+        for timing in ({"answer_reveal_seconds":6},{"duration_seconds":18},{"audio":"old rain-like bed"}):
+            with patch.object(Path,"read_text",return_value=json.dumps({**metadata,**timing})),patch.object(p,"verify_assets") as verify:
+                with self.assertRaisesRegex(RuntimeError,"Rendered Reel evidence"):
+                    p.verify_preview(p.ROOT,Path("preview"))
+                verify.assert_not_called()
+
     def test_create_reel_not_publish(self):
         meta=Mock();meta.call.side_effect=[{"id":"123"},{"status_code":"FINISHED"}]
         urls={"reel.mp4":"https://example.invalid/reel.mp4","cover.jpg":"https://example.invalid/cover.jpg"}

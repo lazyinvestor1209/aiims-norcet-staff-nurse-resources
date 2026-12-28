@@ -105,7 +105,7 @@ def verify_assets(folder):
         v=[x for x in streams if x["codec_type"]=="video"]
         a=[x for x in streams if x["codec_type"]=="audio"]
         duration=float(probe["format"]["duration"])
-        if (len(streams)!=2 or len(v)!=1 or len(a)!=1 or not 3<=duration<=60
+        if (len(streams)!=2 or len(v)!=1 or len(a)!=1 or not 23.9<=duration<=24.2
                 or v[0]["codec_name"]!="h264" or v[0]["width"]!=1080 or v[0]["height"]!=1920
                 or v[0]["pix_fmt"]!="yuv420p" or v[0].get("field_order") not in ("progressive","unknown")
                 or not 23<=float(Fraction(v[0]["avg_frame_rate"]))<=60
@@ -125,7 +125,8 @@ def verify_preview(root,folder):
             or e.get("source")!=SOURCE or e.get("source_blob")!=SOURCE_BLOB
             or e.get("source_locator")!="Q011" or tuple(e.get("options",[]))!=q.options
             or e.get("letter")!=q.letter or e.get("difficulty")!="Easy"
-            or e.get("reference")!=REFERENCE
+            or e.get("reference")!=REFERENCE or e.get("answer_reveal_seconds")!=12 or e.get("question_seconds")!=12 or e.get("duration_seconds")!=24 or e.get("answer_seconds")!=7
+            or e.get("audio")!="Original programmed soft tonal mallet/piano harmony, crisp accelerating ticks, short bright reveal/outro; no sampled music, noise or rain"
             or e.get("explanation")!="Antibiotics can disturb the body's normal bacterial balance, allowing Candida yeast to grow excessively. Do not stop prescribed antibiotics without clinical advice."):
         raise RuntimeError("Rendered Reel evidence does not match reviewed source item.")
     cap=(folder/"caption.txt").read_text(encoding="utf-8").strip()
