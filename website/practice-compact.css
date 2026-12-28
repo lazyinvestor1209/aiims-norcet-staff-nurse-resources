@@ -1,0 +1,32 @@
+/* Active practice: compact chrome, intact controls and saved progress. */
+html.studio-react #reader .reader-head .reader-chapter-context{grid-column:1/-1;margin:0;color:var(--ds-action-ink);font-size:12px;font-weight:700;line-height:1.25;overflow-wrap:anywhere}
+html.studio-react #reader[data-surface=folder] .reader-head .reader-chapter-context{grid-row:1}
+html.studio-react #reader[data-surface=folder] .reader-head :is(#reader-title,.reader-progress-link){grid-row:2}
+html.studio-react #reader[data-surface=folder] .reader-head #reader-sections-panel{grid-row:3}
+html.studio-react #reader:has(#practice[data-view=practice]) :is(#reader-completion,#reader-sections-panel,#resource-subtitle,.quiz-bank-progress){display:none!important}
+html.studio-react body:has(#practice[data-view=practice]) #back-top{display:none!important}
+html.studio-react #reader #practice[data-view=practice]{padding:8px 10px}
+html.studio-react #reader #practice[data-view=practice]>.timed-status{gap:8px;padding:4px 8px;margin:0 0 4px;min-height:0}
+html.studio-react #reader #practice[data-view=practice] .quiz-timer-ring{inline-size:48px;block-size:48px;flex:0 0 48px}
+html.studio-react #reader #practice[data-view=practice] .quiz-timer-ring::before{inset:3px}
+html.studio-react #reader #practice[data-view=practice] .quiz-timer-digits{font-size:12px}
+html.studio-react #reader #practice[data-view=practice] .quiz-timer-info{flex-direction:row;align-items:center;flex-wrap:wrap;gap:3px 8px}
+html.studio-react #reader #practice[data-view=practice] .quiz-timer-label{font-size:13px}
+html.studio-react #reader #practice[data-view=practice][data-learning=true]>p[role=status]{margin:0 0 4px;padding:5px 8px;font-size:12px;line-height:1.25}
+html.studio-react #reader #practice[data-view=practice] .question-meta{justify-content:flex-start;align-items:center;gap:4px 8px;min-height:44px}
+html.studio-react #reader #practice[data-view=practice] .question-meta h3{flex:none;font-size:13px;line-height:1.25}
+html.studio-react #reader #practice[data-view=practice] .question-meta .compact-quiz-tags{display:flex;flex:1 1 100px;flex-wrap:wrap;align-items:center;gap:3px;margin:0;padding:0;min-width:0}
+html.studio-react #reader #practice .question-bookmark{min-inline-size:44px;inline-size:44px;min-block-size:44px;block-size:44px;padding:0;margin:0 0 0 auto;flex:none;border:0;background:transparent;color:var(--ds-action-ink);box-shadow:none;font-size:24px;line-height:1}
+html.studio-react #reader #practice .question-bookmark[aria-pressed=true]{color:var(--ds-action)}
+html.studio-react #reader #practice .question-bookmark:focus-visible{outline:2px solid var(--ds-action);outline-offset:2px}
+html.studio-react #reader #practice[data-view=practice] .quiz-progress{height:4px;margin:0 0 6px}
+html.studio-react #reader #practice[data-view=practice] .question-stem{margin-block:4px 8px}
+html.studio-react #reader #practice[data-view=practice] .question-stem>p:first-child{margin-block-start:0}
+html.studio-react #reader #practice[data-view=practice] .question-map{margin:6px 0!important;padding:0 6px}
+html.studio-react #reader #practice[data-view=practice] .question-map>summary{min-height:44px;display:flex;align-items:center}
+html.studio-react #reader #practice[data-view=practice] .quiz-controls .practice-top{display:inline-flex;align-items:center;justify-content:center;min-height:44px;width:max-content;flex:0 0 auto;padding:4px 10px;font-size:12px;grid-column:auto}
+@media(max-width:600px){
+ html.studio-react #reader[data-surface=folder] .reader-head .reader-chapter-context{font-size:13px}
+ html.studio-react #reader #practice[data-view=practice] .question-meta .compact-quiz-tags{flex-basis:75px}
+ html.studio-react #reader #practice[data-view=practice] .question-meta h3{font-size:12px}
+}

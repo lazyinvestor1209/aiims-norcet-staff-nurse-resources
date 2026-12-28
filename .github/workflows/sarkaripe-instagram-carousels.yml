@@ -1,0 +1,112 @@
+name: SarkariPe Nursing Instagram carousels
+
+# UTC times correspond to 06:00, 10:00, 14:00, 19:00, 21:00 Asia/Kolkata.
+# Scheduled execution only occurs after this file is merged to the default branch.
+on:
+  # The owner's approved initial merge performs a single bootstrap test after
+  # a fresh main-branch preview; subsequent workflow edits cannot repeat it.
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/sarkaripe-instagram-carousels.yml'
+  schedule:
+    - cron: '30 0 * * *'
+    - cron: '30 4 * * *'
+    - cron: '30 8 * * *'
+    - cron: '30 13 * * *'
+    - cron: '30 15 * * *'
+  workflow_dispatch:
+    inputs:
+      verify_account:
+        description: 'Verify Meta token/account read-only (requires repository secret)'
+        type: boolean
+        default: false
+      publish_test:
+        description: 'Publish ONE test to @sarkaripe.nursing; after verified, allow schedules unless paused'
+        type: boolean
+        default: false
+      slot:
+        description: 'IST slot for dry-run preview (no Instagram write)'
+        type: choice
+        default: '6'
+        options: ['6', '10', '14', '19', '21']
+  pull_request:
+    paths:
+      - 'social_carousel/**'
+      - '.github/workflows/sarkaripe-instagram-carousels.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    if: github.event_name != 'schedule' && !inputs.verify_account && !inputs.publish_test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install free rendering tools
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape
+      - name: Unit tests and five-slot readiness check
+        run: |
+          /usr/bin/python3 -m unittest discover -s social_carousel -p 'test_*.py' -v
+          /usr/bin/python3 social_carousel/verify_daily.py
+      - name: Render one non-publishing preview
+        env:
+          PREVIEW_SLOT: ${{ inputs.slot || '6' }}
+        run: /usr/bin/python3 social_carousel/publisher.py --dry-run --slot "$PREVIEW_SLOT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sarkaripe-carousel-preview
+          path: social-preview/
+          retention-days: 2
+
+  verify-account:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.verify_account && !inputs.publish_test
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install free rendering dependencies
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape
+      - name: Verify the connected account without posting
+        env:
+          IG_API_VERSION: ${{ vars.IG_API_VERSION }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: /usr/bin/python3 social_carousel/publisher.py --verify-account
+
+  publish:
+    needs: [preview]
+    if: always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'push' && needs.preview.result == 'success') || (github.event_name == 'schedule' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'workflow_dispatch' && inputs.publish_test && !inputs.verify_account))
+    concurrency:
+      group: sarkaripe-instagram-publisher
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Install free rendering tools
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape
+      - name: Publish one verified test or scheduled carousel via official Instagram API
+        env:
+          IG_PUBLISH_ENABLED: ${{ vars.IG_PUBLISH_ENABLED }}
+          IG_API_VERSION: ${{ vars.IG_API_VERSION }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_CRON: ${{ github.event.schedule }}
+          IG_TEST_PUBLISH: ${{ inputs.publish_test }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "push" ] || [ "$IG_TEST_PUBLISH" = "true" ]; then
+            /usr/bin/python3 social_carousel/publisher.py --publish-test
+          else
+            /usr/bin/python3 social_carousel/publisher.py
+          fi

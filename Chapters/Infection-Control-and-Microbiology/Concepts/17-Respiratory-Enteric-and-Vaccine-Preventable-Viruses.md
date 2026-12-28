@@ -4,11 +4,11 @@
 
 ## Febrile rash illnesses
 
-Measles respiratory airborne infection hai. Prodrome mein fever, cough, coryza and conjunctivitis ho sakte hain. Koplik spots buccal mucosa par classic clue hain. Rash usually face se start karke downward spread karta hai. Suspected case ko promptly separate karo, airborne precautions and public health notification coordinate karo. Pneumonia, otitis, encephalitis and rare delayed SSPE complications possible hain. Vitamin A in indicated children clinician-prescribed age-specific dosing se diya jaata hai, vaccine replacement nahi.
+Measles is an airborne respiratory infection. The early phase may include fever, cough, coryza (runny nose) and conjunctivitis. Koplik spots inside the cheek are a classic clue. The rash usually begins on the face and spreads downward. Promptly separate suspected cases and coordinate airborne precautions and public health notification. Complications include pneumonia, otitis, encephalitis and the rare delayed condition SSPE. Clinician-prescribed vitamin A may be given to eligible children using age-specific dosing. It is not a substitute for vaccination.
 
-Rubella often mild illness with rash and posterior auricular/suboccipital lymphadenopathy cause karti hai. Pregnancy exposure serious hai because fetal congenital rubella syndrome mein hearing loss, cataracts and congenital heart disease possible hain. Live rubella-containing vaccine pregnancy mein generally contraindicated hai. Susceptible postpartum patients vaccination assessment receive kar sakte hain.
+Rubella often causes mild illness with a rash and enlarged lymph nodes behind the ears and at the back of the head. Exposure during pregnancy is serious because congenital rubella syndrome may cause hearing loss, cataracts and congenital heart disease in the fetus. Live rubella-containing vaccine is generally contraindicated during pregnancy. Susceptible postpartum patients can be assessed for vaccination.
 
-Mumps parotid gland swelling cause kar sakta hai. Orchitis, meningitis and other complications possible hain. Droplet precautions and local public health guidance follow karo. Varicella lesions successive crops mein appear ho sakte hain. Hospitalized varicella generally airborne and contact precautions require karti hai. VZV ganglia mein latent reh sakta hai. Reactivation herpes zoster cause karti hai. Disseminated or immunocompromised cases enhanced precautions and clinical evaluation require karte hain. Child with viral illness mein aspirin routine use avoid karo because Reye syndrome concern hai.
+Mumps may cause swelling of the parotid glands. Orchitis, meningitis and other complications are possible. Follow droplet precautions and local public health guidance. Varicella lesions may appear in successive crops. Hospitalized patients with varicella generally require airborne and contact precautions. Varicella-zoster virus (VZV) can remain latent in nerve ganglia. Reactivation causes herpes zoster, or shingles. Disseminated cases and cases in immunocompromised patients require enhanced precautions and clinical assessment. Avoid routine aspirin use in children with viral illness because of the risk of Reye syndrome.
 
 | Disease | Key clue | Priority |
 |---|---|---|
@@ -20,13 +20,13 @@ Mumps parotid gland swelling cause kar sakta hai. Orchitis, meningitis and other
 
 ## Influenza and respiratory viruses
 
-Influenza hemagglutinin attachment facilitate karta hai aur neuraminidase release mein help karta hai. Antigenic drift gradual mutations hain. Antigenic shift influenza A mein major change, often reassortment, se related hai. Severe hospitalized or high-risk influenza cases antiviral assessment even after 48 hours require kar sakte hain. Secondary bacterial pneumonia mein initial improvement ke baad fever and worsening respiratory status ho sakta hai.
+Influenza hemagglutinin assists attachment, while neuraminidase helps release newly formed viruses. Antigenic drift involves gradual mutations. Antigenic shift refers to a major change in influenza A, often related to reassortment. Hospitalized patients with severe influenza and high-risk patients may need antiviral assessment even after 48 hours. Secondary bacterial pneumonia may cause a return of fever and worsening respiratory status after an initial improvement.
 
-RSV infants mein bronchiolitis and apnea cause kar sakta hai. Small airway swelling and mucus breathing difficulty produce karte hain. Retractions, oxygenation, hydration and feeding assess karo. Routine antibiotics or steroids uncomplicated bronchiolitis mein generally recommended nahi hain. Severe distress needs escalation. Parainfluenza croup ka classical cause hai. Barking cough and stridor at rest severity clues hain. Adenovirus pharyngoconjunctival fever and outbreaks cause kar sakta hai. SARS-CoV-2 precautions current local guidance ke according apply karo.
+RSV can cause bronchiolitis and apnea in infants. Swelling and mucus in small airways can make breathing difficult. Assess chest retractions, oxygenation, hydration and feeding. Routine antibiotics or steroids are generally not recommended for uncomplicated bronchiolitis. Severe distress requires escalation. Parainfluenza is a classical cause of croup. A barking cough and stridor at rest help assess severity. Adenovirus may cause pharyngoconjunctival fever and outbreaks. Apply SARS-CoV-2 precautions according to current local guidance.
 
 ## Gastroenteritis and community nursing
 
-Norovirus rapid vomiting/diarrhea outbreaks cause kar sakta hai. Early case isolation, appropriate contact precautions, soap-water hand hygiene during outbreak according to protocol, and approved effective disinfection important hain. Vomitus cleanup PPE and contact time follow kare. Rotavirus segmented dsRNA virus hai, young children mein dehydration concern hai. Oral rotavirus vaccine age-specific programme ke according administer hoti hai. Intussusception rare concern hai, severe intermittent pain, vomiting or bloody stool urgently assess karo.
+Norovirus can cause rapid outbreaks of vomiting and diarrhea. Early isolation, appropriate contact precautions, soap-and-water hand hygiene during outbreaks according to protocol, and approved effective disinfection are important. Use the required personal protective equipment during vomit clean-up and follow the disinfectant contact time. Rotavirus is a segmented double-stranded RNA virus, and dehydration is a concern in young children. Give oral rotavirus vaccine according to the age-specific programme. Intussusception is a rare concern. Severe intermittent abdominal pain, vomiting or bloody stool requires urgent assessment.
 
 ```mermaid
 flowchart TD
@@ -37,7 +37,7 @@ flowchart TD
  A --> F[Contact precautions and outbreak control]
 ```
 
-Enteroviruses HFMD, meningitis and other syndromes cause kar sakte hain. Poliovirus anterior horn cells damage karke acute flaccid paralysis cause kar sakta hai. AFP reporting and specimen collection local surveillance programme coordinate karti hai. OPV live attenuated oral and IPV inactivated injectable vaccine hai. Rabies exposure mein wound washing and urgent PEP assessment essential hai, symptoms ka wait mat karo. Detailed arbovirus and rabies disease management communicable diseases chapter mein expand karna hai. Vaccine schedule current national guidance se verify karo.
+Enteroviruses can cause hand, foot and mouth disease (HFMD), meningitis and other syndromes. Poliovirus can damage anterior horn cells and cause acute flaccid paralysis. Coordinate reporting and specimen collection for acute flaccid paralysis according to the local surveillance programme. Oral poliovirus vaccine (OPV) is a live attenuated vaccine, while inactivated poliovirus vaccine (IPV) is injectable. After rabies exposure, wound washing and urgent assessment for post-exposure prophylaxis are essential. Do not wait for symptoms. Study detailed arbovirus and rabies management further in the communicable diseases chapter. Verify the vaccine schedule against current national guidance.
 
 ## References and video resources
 

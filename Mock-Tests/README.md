@@ -1,6 +1,6 @@
 # NORCET 12 / Staff Nurse — full-syllabus master test series
 
-**Mains 001–007 published; Mains 008 complete, exact release digest pinned; production verification pending.** [Start the full Mains series](https://sarkaripe.pages.dev/master-series.html). Earlier Prelims rows remain planning only.
+**Mains 001–008 published and verified. Mains 009 v2 is the corrected 160-question paper, with its exact digest pinned and production verification pending. The earlier 009 version remains available only for existing attempts and saved results, without adding to the active question count.** [Start the full Mains series](https://sarkaripe.pages.dev/master-series.html). Earlier Prelims rows remain planning only.
 
 Current learner priority: [NORCET Mains full-syllabus series](NORCET-Mains-Series-Plan.md), 50 minimum and 100 preferred, using the latest official nursing-only 160-question stage II pattern. The 100-question Prelims ledger below is retained, but new GK/aptitude content is paused. Learner authorization: Issue 72, 7344296189. The approved existing 36-chapter curriculum and the 48,000 question mission remain intact.
 

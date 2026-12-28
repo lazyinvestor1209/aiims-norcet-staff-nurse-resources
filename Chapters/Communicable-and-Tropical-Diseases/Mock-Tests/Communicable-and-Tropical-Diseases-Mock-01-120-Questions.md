@@ -17,16 +17,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Earwax alone
 - **D.** Hair clipping
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Urine**
 
-- **A.** Galat: Nail varnish swab disease antigen testing ke liye appropriate nahi.
-- **B.** Sahi: Urine antigen disseminated histoplasmosis detect karne mein helpful hota hai, especially advanced HIV mein.
-- **C.** Galat: Earwax alone validated standard specimen nahi hai.
-- **D.** Galat: Hair clipping routine Histoplasma antigen test specimen nahi hai.
+- **A.** Incorrect: Nail varnish swabs are not a suitable standard specimen for Histoplasma antigen detection.
+- **B.** Correct: Urine antigen testing is useful for suspected disseminated histoplasmosis, particularly in advanced HIV; interpret results with clinical findings and other appropriate tests.
+- **C.** Incorrect: Earwax alone is not a standard diagnostic sample for this fungal antigen.
+- **D.** Incorrect: Hair clippings do not provide the routine specimen for this assay.
 
-**Exam clue / memory trick:** Urine antigen systemic fungal infection ki diagnostic clue ho sakti hai.
+**Exam clue / memory trick:** Urine antigen testing is useful in disseminated histoplasmosis.
 
 **Clinical or academic reference:** [Direct source](https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/histoplasmosis) (original practice, not previous-year provenance).
 
@@ -43,16 +43,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Force acidic juice despite severe mouth pain
 - **D.** Restrict all fluids until the ulcers disappear
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Assess hydration and help the child take tolerated fluids**
 
-- **A.** Galat: Enterovirus viral hai aur bacterial indication ke bina antibiotic useful nahi.
-- **B.** Sahi: Painful sores drinking ko difficult bana sakte hain. Hydration assessment aur tolerated fluids support karna dehydration prevent karta hai.
-- **C.** Galat: Acidic juice pain badha sakta hai aur fluid acceptance kam kar sakta hai.
-- **D.** Galat: Fluid restriction dehydration worsen kar sakti hai.
+- **A.** Incorrect: Antibiotics do not directly treat the enterovirus causing HFMD; antibiotics are reserved for separate indicated bacterial infections.
+- **B.** Correct: Painful mouth ulcers can reduce fluid intake. Assess hydration and provide suitable tolerated fluids with supportive pain management and escalation if needed.
+- **C.** Incorrect: Acidic fluids can worsen oral discomfort and make drinking harder.
+- **D.** Incorrect: Restricting fluids increases dehydration risk and does not treat the ulcers.
 
-**Exam clue / memory trick:** HFMD ka practical complication oral pain se dehydration hai.
+**Exam clue / memory trick:** Hydration is a priority when HFMD mouth ulcers limit drinking.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/hand-foot-mouth/signs-symptoms/index.html) (original practice, not previous-year provenance).
 
@@ -69,16 +69,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Short incubation with abrupt gastrointestinal illness
 - **D.** Months of progressive hemoptysis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Short incubation with abrupt gastrointestinal illness**
 
-- **A.** Galat: Jaundice hepatic ya biliary issue ho sakta hai, acute group vomiting pattern nahi.
-- **B.** Galat: Asymmetric paralysis neurologic syndrome hai, this outbreak pattern nahi.
-- **C.** Sahi: Norovirus commonly 12–48 hours mein abrupt gastrointestinal symptoms cause karta hai. Outbreak confirmation ke liye epidemiology aur testing useful hain.
-- **D.** Galat: Hemoptysis chronic respiratory issue se associated hai.
+- **A.** Incorrect: Chronic jaundice does not fit an abrupt cluster of gastrointestinal illness following a shared exposure.
+- **B.** Incorrect: Long-standing limb weakness is not the typical norovirus presentation.
+- **C.** Correct: Norovirus commonly causes sudden vomiting and diarrhea after a short incubation, so the cluster warrants outbreak assessment and control measures.
+- **D.** Incorrect: Months of coughing blood suggest a different disease process.
 
-**Exam clue / memory trick:** Shared exposure plus short GI onset norovirus ko suspect karata hai.
+**Exam clue / memory trick:** Short incubation with sudden vomiting and diarrhea supports a norovirus hypothesis.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/norovirus.html) (original practice, not previous-year provenance).
 
@@ -95,16 +95,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Kyasanur forest disease
 - **D.** Localized dermatophytosis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Kyasanur forest disease**
 
-- **A.** Galat: Enterobiasis usually perianal itching cause karti hai, hemorrhagic febrile illness nahi.
-- **B.** Galat: Rhinitis nose symptoms deti hai, relevant tick exposure aur bleeding explain nahi karti.
-- **C.** Sahi: KFD mein relevant forest-tick exposure ke saath fever, myalgia aur bleeding ho sakti hai. Urgent clinical evaluation chahiye.
-- **D.** Galat: Dermatophytosis localized fungal rash hota hai.
+- **A.** Incorrect: Threadworm infection usually causes perianal itching and does not explain this tick-associated hemorrhagic fever syndrome.
+- **B.** Incorrect: Allergic rhinitis does not cause that combination of severe systemic symptoms.
+- **C.** Correct: Kyasanur forest disease is a tick-borne viral illness found in parts of India, including Karnataka; fever, severe muscle pain and hemorrhagic signs warrant urgent assessment.
+- **D.** Incorrect: A localized fungal skin infection does not explain the acute systemic presentation.
 
-**Exam clue / memory trick:** Regional exposure plus hemorrhagic systemic illness ko combine karo.
+**Exam clue / memory trick:** Tick exposure in an endemic forest area plus fever and hemorrhagic symptoms raises KFD concern.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/kyasanur/about/) (original practice, not previous-year provenance).
 
@@ -121,16 +121,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Dengue has no immune response at all
 - **D.** Long-term protection is mainly against the infecting serotype
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Long-term protection is mainly against the infecting serotype**
 
-- **A.** Galat: Antibiotics viral serotype immunity generate nahi karte.
-- **B.** Galat: All-serotype lifelong immunity assume nahi kar sakte.
-- **C.** Galat: Immune response develop hota hai, bas specificity important hai.
-- **D.** Sahi: Dengue infection se same serotype ke against strong long-term immunity hoti hai, lekin other serotypes ke against protection temporary ho sakti hai.
+- **A.** Incorrect: Antibiotics do not induce cross-serotype dengue immunity or treat dengue viruses.
+- **B.** Incorrect: Recovery from one serotype does not provide identical lifelong protection against every other dengue serotype.
+- **C.** Incorrect: Dengue infection does stimulate immune responses.
+- **D.** Correct: Long-term durable immunity is mainly against the infecting serotype; another serotype may still cause infection and sometimes severe disease.
 
-**Exam clue / memory trick:** Same serotype aur different serotype protection alag hai.
+**Exam clue / memory trick:** Dengue immunity is mainly serotype-specific.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/dengue/hcp/clinical-signs/index.html) (original practice, not previous-year provenance).
 
@@ -147,16 +147,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Toenail clippings
 - **D.** Whole blood
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Whole blood**
 
-- **A.** Galat: Formed stool usual early leptospirosis PCR specimen nahi hai.
-- **B.** Galat: Eyebrow hairs routine systemic Leptospira PCR sample nahi hain.
-- **C.** Galat: Toenail clippings fungal nail testing mein use hote hain.
-- **D.** Sahi: Early leptospiremic phase mein blood PCR organism DNA detect kar sakta hai. Nurse local laboratory instructions follow kare.
+- **A.** Incorrect: Formed stool is not the standard specimen for early leptospiral PCR.
+- **B.** Incorrect: Plucked hairs are not suitable for this laboratory test.
+- **C.** Incorrect: Toenail material does not sample organisms circulating during early disease.
+- **D.** Correct: During the first week of illness, whole blood is a suitable PCR specimen under the stated protocol; urine is often useful later.
 
-**Exam clue / memory trick:** PCR sample ko illness phase se match karo.
+**Exam clue / memory trick:** Early leptospirosis PCR commonly uses whole blood in the first week.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html) (original practice, not previous-year provenance).
 
@@ -173,16 +173,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Guaranteed drug-susceptible cure
 - **D.** A diagnosis of uncomplicated rhinitis based only on cough
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Drug resistance, malabsorption, adherence difficulties or immune reconstitution**
 
-- **A.** Sahi: Initial improvement ke baad worsening multiple causes se ho sakti hai, jaise resistance, poor drug absorption, adherence issue ya IRIS. TB team clinical aur microbiological reassessment kare.
-- **B.** Galat: Persistent fever expected permanent effect nahi hai.
-- **C.** Galat: Clinical worsening cure guarantee nahi karti.
-- **D.** Galat: Cough alone rhinitis diagnosis establish nahi karta.
+- **A.** Correct: Persistent or returning symptoms need systematic review for resistance, drug exposure or absorption, adherence, immune reconstitution and other diagnoses; do not simply repeat therapy without assessment.
+- **B.** Incorrect: Permanent fever is not expected in every adequately treated patient.
+- **C.** Incorrect: Medication access alone does not establish cure or susceptibility.
+- **D.** Incorrect: Cough alone cannot justify dismissing TB deterioration as rhinitis.
 
-**Exam clue / memory trick:** Objective treatment response guides evaluation rather than automatic regimen repetition.
+**Exam clue / memory trick:** Worsening TB symptoms during treatment require structured reassessment.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/tb/hcp/treatment/tuberculosis-disease.html) (original practice, not previous-year provenance).
 
@@ -199,16 +199,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Stomach fundus
 - **D.** Colon
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Colon**
 
-- **A.** Galat: Pancreatic duct digestive secretion carry karta hai, whipworm colon mein rehta hai.
-- **B.** Galat: Oesophagus food passage hai, adult whipworm habitat nahi.
-- **C.** Galat: Stomach fundus usual adult habitat nahi hai.
-- **D.** Sahi: Adult Trichuris worms colon mucosa mein lodge hote hain.
+- **A.** Incorrect: Adult whipworms do not normally inhabit pancreatic ducts.
+- **B.** Incorrect: The esophagus is not their usual adult habitat.
+- **C.** Incorrect: The gastric fundus is not the usual major site.
+- **D.** Correct: Adult Trichuris trichiura primarily inhabit the colon, especially the cecal region.
 
-**Exam clue / memory trick:** Whipworm adult habitat large intestine hai.
+**Exam clue / memory trick:** Adult whipworms commonly inhabit the colon.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/dpdx/trichuriasis/) (original practice, not previous-year provenance).
 
@@ -225,16 +225,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Urine
 - **D.** Nasopharyngeal swab
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Urine**
 
-- **A.** Galat: Hair shaft se urogenital eggs routinely nahi milte.
-- **B.** Galat: Sputum mainly respiratory tract secretions assess karta hai.
-- **C.** Sahi: Urogenital disease mein eggs urine mein nikal sakte hain, isliye urine sample useful hai.
-- **D.** Galat: Nasopharyngeal swab upper respiratory infection ke liye useful hai.
+- **A.** Incorrect: Hair samples are not used to look for urogenital schistosome eggs.
+- **B.** Incorrect: Sputum is not the standard specimen for Schistosoma haematobium egg detection.
+- **C.** Correct: Urine can contain eggs passed through the urinary tract in urogenital schistosomiasis; collect according to local laboratory instructions.
+- **D.** Incorrect: Nasopharyngeal swabs do not sample urinary parasite eggs.
 
-**Exam clue / memory trick:** Urinary manifestation mein urine specimen ka connection yaad rakho.
+**Exam clue / memory trick:** Urine is the relevant specimen for urogenital schistosomiasis egg detection.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/news-room/fact-sheets/detail/schistosomiasis) (original practice, not previous-year provenance).
 
@@ -251,16 +251,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Elective outpatient spirometry alone
 - **D.** Increasing unrestricted oral potassium intake
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Renal replacement therapy evaluation**
 
-- **A.** Galat: Antibiotics infection treat karte hain lekin organ failure monitoring ka replacement nahi hain.
-- **B.** Sahi: Severe leptospirosis mein acute kidney injury aur life-threatening potassium ya fluid imbalance ho sakta hai. Refractory problems mein renal replacement assessment urgent hai.
-- **C.** Galat: Spirometry lung function assess karta hai aur immediate kidney failure address nahi karta.
-- **D.** Galat: Potassium intake badhane se hyperkalemia aur cardiac risk badh sakta hai.
+- **A.** Incorrect: Antibiotic therapy does not remove the need for renal and electrolyte monitoring.
+- **B.** Correct: Severe kidney failure with refractory hyperkalemia or fluid overload may require renal replacement therapy; urgent specialist review is needed.
+- **C.** Incorrect: Outpatient lung-function testing does not address the acute renal emergency.
+- **D.** Incorrect: Additional potassium is unsafe when hyperkalemia is present.
 
-**Exam clue / memory trick:** Infection-specific treatment ke saath organ support bhi zaroori hota hai.
+**Exam clue / memory trick:** Refractory hyperkalemia and volume overload are serious dialysis-evaluation indications.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html) (original practice, not previous-year provenance).
 
@@ -277,16 +277,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Immune amnesia
 - **D.** Immune tolerance to transplanted organs
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Immune amnesia**
 
-- **A.** Galat: Passive immunization ready antibodies dene ko describe karta hai.
-- **B.** Galat: Neonatal alloimmunity maternal antibodies aur fetus ke antigens se related hai.
-- **C.** Sahi: Measles immune memory ko temporarily weaken kar sakta hai, is effect ko immune amnesia kehte hain.
-- **D.** Galat: Transplant tolerance different immune context hai.
+- **A.** Incorrect: Passive immunization provides preformed antibodies rather than losing prior immunity.
+- **B.** Incorrect: Neonatal alloimmunity involves immune reactions to inherited antigen differences, not measles-related immune memory loss.
+- **C.** Correct: Measles can damage immune memory and reduce protection against infections the person encountered previously; this is called immune amnesia.
+- **D.** Incorrect: Transplant tolerance is an unrelated immune process.
 
-**Exam clue / memory trick:** Amnesia ka matlab pehle se acquired immune memory ka loss hai.
+**Exam clue / memory trick:** Measles can reduce previously acquired immune protection, called immune amnesia.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/measles/hcp/clinical-overview/) (original practice, not previous-year provenance).
 
@@ -303,16 +303,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Polyuria can occur in recovery and fluid balance still requires monitoring
 - **D.** The finding establishes a second acute hantavirus infection
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Polyuria can occur in recovery and fluid balance still requires monitoring**
 
-- **A.** Galat: Renal aur fluid trends continue dekhne chahiye, especially output change par.
-- **B.** Galat: Polyuria alone diabetes diagnosis establish nahi karti.
-- **C.** Sahi: Recovery phase mein polyuria ho sakti hai aur intake-output, electrolytes aur hydration monitor karne chahiye.
-- **D.** Galat: Polyuria recovery mein possible hai aur reinfection prove nahi karta.
+- **A.** Incorrect: Recovery-phase increased urine output still requires monitoring because fluid or electrolyte losses can occur.
+- **B.** Incorrect: Polyuria does not by itself establish diabetes mellitus.
+- **C.** Correct: Polyuria can occur during recovery from severe hantavirus illness; continue assessment of fluid balance, electrolytes and clinical condition.
+- **D.** Incorrect: An increase in urine alone does not diagnose a new infection.
 
-**Exam clue / memory trick:** Convalescence mein bhi dynamic fluid balance assess karna hota hai.
+**Exam clue / memory trick:** Recovery-phase polyuria still requires careful fluid-balance monitoring.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/hantavirus/hcp/clinical-overview/hps.html) (original practice, not previous-year provenance).
 
@@ -329,16 +329,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** The wound had completely healed
 - **D.** The patient never developed a skin rash
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. No appropriate post-exposure assessment or prophylaxis was obtained**
 
-- **A.** Sahi: Potential rabies exposure ke baad appropriate PEP na milna risk ko important banata hai, aur bite-site paresthesia early neurological clue ho sakta hai.
-- **B.** Galat: Boiled water rabies exposure risk ko establish ya exclude nahi karta.
-- **C.** Galat: Healed wound rabies progression ko exclude nahi karta.
-- **D.** Galat: Rabies ke liye skin rash mandatory nahi.
+- **A.** Correct: An exposure without appropriate postexposure assessment or prophylaxis increases concern for rabies when characteristic wound sensations and rapidly progressive neurological signs develop.
+- **B.** Incorrect: Boiled drinking water does not establish whether the animal exposure was managed.
+- **C.** Incorrect: A healed bite can precede rabies symptoms after an incubation period.
+- **D.** Incorrect: A rash is not required for rabies.
 
-**Exam clue / memory trick:** Bite healing aur viral neurological risk ko alag samjho.
+**Exam clue / memory trick:** Previous bite without appropriate prophylaxis plus new neurological symptoms is concerning for rabies.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/rabies/hcp/clinical-signs/index.html) (original practice, not previous-year provenance).
 
@@ -355,16 +355,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Topical skin cream alone adequately treats retinal infection
 - **D.** Oral antiviral absorption may be unreliable and route selection needs specialist review
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Oral antiviral absorption may be unreliable and route selection needs specialist review**
 
-- **A.** Galat: Malabsorption ke saath reliable oral exposure assume karna unsafe hai.
-- **B.** Galat: Vision loss treatment ki indication ho sakti hai, contraindication nahi.
-- **C.** Galat: Topical skin treatment retina tak adequate antiviral exposure nahi deta.
-- **D.** Sahi: Severe GI malabsorption oral antiviral exposure reduce kar sakti hai. Central sight-threatening lesions mein specialist IV option aur local treatment needs evaluate karta hai.
+- **A.** Incorrect: Severe malabsorption can reduce absorption of oral antiviral therapy.
+- **B.** Incorrect: Sight-threatening infection calls for urgent specialist assessment, not automatic exclusion of systemic treatment.
+- **C.** Incorrect: Topical skin cream cannot adequately treat retinal CMV infection.
+- **D.** Correct: The team must consider the reliability of oral absorption and appropriate systemic and local treatment routes for sight-threatening retinitis.
 
-**Exam clue / memory trick:** Organ threat and drug absorption determine route selection.
+**Exam clue / memory trick:** Severe malabsorption can change antiviral route selection in CMV retinitis.
 
 **Clinical or academic reference:** [Direct source](https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/cytomegalovirus) (original practice, not previous-year provenance).
 
@@ -381,16 +381,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Salmonella Typhi
 - **D.** Vibrio cholerae
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Campylobacter jejuni**
 
-- **A.** Galat: S. sonnei shigellosis cause karta hai.
-- **B.** Sahi: C. jejuni human Campylobacter infections ka major species hai.
-- **C.** Galat: S. Typhi enteric fever se associated hai.
-- **D.** Galat: V. cholerae cholera cause karta hai, Campylobacter species nahi.
+- **A.** Incorrect: Shigella sonnei causes shigellosis rather than campylobacteriosis.
+- **B.** Correct: Campylobacter jejuni is the most commonly identified species causing human campylobacteriosis.
+- **C.** Incorrect: Salmonella Typhi causes enteric fever.
+- **D.** Incorrect: Vibrio cholerae causes cholera.
 
-**Exam clue / memory trick:** Genus Campylobacter aur common species jejuni yaad rakho.
+**Exam clue / memory trick:** Campylobacter jejuni is the usual leading cause of human Campylobacter infection.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/campylobacter/hcp/clinical-overview/) (original practice, not previous-year provenance).
 
@@ -407,16 +407,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Chronic iron deficiency
 - **D.** Delayed serum sickness
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Jarisch-Herxheimer reaction**
 
-- **A.** Galat: Hydrocele scrotal fluid collection hai aur is acute drug timing ko explain nahi karta.
-- **B.** Sahi: Spirochete ki antibiotic therapy ke baad inflammatory response se early fever aur body pain ho sakta hai. Phir bhi nurse vital signs aur allergy ke signs assess kare.
-- **C.** Galat: Iron deficiency gradual fatigue de sakti hai, abrupt fever rigor pattern nahi.
-- **D.** Galat: Serum sickness generally delayed immune response hai aur immediate first-dose timing se kam fit hota hai.
+- **A.** Incorrect: Hydrocele is a possible chronic lymphatic filariasis manifestation and does not explain this acute post-antibiotic pattern.
+- **B.** Correct: A Jarisch–Herxheimer reaction may cause temporary fever, chills and increased symptoms soon after treatment of certain spirochetal infections. Assess for sepsis and allergy rather than assume the cause.
+- **C.** Incorrect: Chronic iron deficiency does not cause the described abrupt reaction after starting antibiotics.
+- **D.** Incorrect: Serum sickness typically has a later pattern and different clinical features.
 
-**Exam clue / memory trick:** Treatment ke baad sudden fever ka assessment karo, use automatically allergy mat samjho.
+**Exam clue / memory trick:** Early fever and rigors after leptospirosis therapy can be a Jarisch–Herxheimer reaction.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html) (original practice, not previous-year provenance).
 
@@ -433,16 +433,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Rapid oral water loading to increase CSF volume
 - **D.** Routine indefinite dexamethasone solely for pressure control
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Therapeutic CSF drainage with opening-pressure assessment**
 
-- **A.** Sahi: Cryptococcal meningitis mein raised ICP ke liye specialist therapeutic lumbar puncture se CSF drainage kar sakta hai, jab safe ho. Antifungal therapy alone acute pressure control ka substitute nahi hai.
-- **B.** Galat: Pressure complication ka treatment delay neurological harm badha sakta hai.
-- **C.** Galat: Water loading ICP management ka accepted strategy nahi hai.
-- **D.** Galat: Routine corticosteroids induction mein ICP control ke liye recommended nahi hain, unless specific other indication jaise IRIS ho.
+- **A.** Correct: Raised intracranial pressure in cryptococcal meningitis may require therapeutic lumbar punctures with pressure assessment when safe, alongside antifungal treatment under specialist guidance.
+- **B.** Incorrect: Waiting until antifungal treatment ends can leave dangerous intracranial pressure untreated.
+- **C.** Incorrect: Water loading is not a safe pressure-lowering treatment.
+- **D.** Incorrect: Routine corticosteroids solely for pressure lowering are not recommended; manage pressure according to the specialist pathway.
 
-**Exam clue / memory trick:** Raised ICP in cryptococcal disease needs targeted management.
+**Exam clue / memory trick:** Manage cryptococcal raised pressure with therapeutic CSF drainage when safe.
 
 **Clinical or academic reference:** [Direct source](https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/cryptococcosis) (original practice, not previous-year provenance).
 
@@ -459,16 +459,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Tinnitus
 - **D.** Diplopia
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Scotoma**
 
-- **A.** Sahi: Scotoma visual field ka blind ya reduced area hota hai aur retinal lesion se develop ho sakta hai.
-- **B.** Galat: Dysphagia swallowing difficulty hai.
-- **C.** Galat: Tinnitus ringing sound perception hai.
-- **D.** Galat: Diplopia double vision hai.
+- **A.** Correct: A scotoma is a localized area of reduced or absent vision that can occur with retinal disease.
+- **B.** Incorrect: Dysphagia means difficulty swallowing.
+- **C.** Incorrect: Tinnitus means perception of sound without a corresponding external source.
+- **D.** Incorrect: Diplopia means double vision, not a missing visual-field area.
 
-**Exam clue / memory trick:** Visual field defect ko scotoma kehte hain.
+**Exam clue / memory trick:** A scotoma is a blind or reduced-vision area in the visual field.
 
 **Clinical or academic reference:** [Direct source](https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/cytomegalovirus) (original practice, not previous-year provenance).
 
@@ -485,16 +485,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Cyanosis
 - **D.** Jaundice
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Jaundice**
 
-- **A.** Galat: Urticaria raised itchy wheals hain.
-- **B.** Galat: Clubbing fingertip shape change hai.
-- **C.** Galat: Cyanosis bluish discoloration hai, yellowing nahi.
-- **D.** Sahi: Severe yellow fever mein liver involvement se yellow skin aur sclera yani jaundice develop ho sakta hai.
+- **A.** Incorrect: Urticaria produces raised itchy skin wheals rather than yellow discoloration.
+- **B.** Incorrect: Clubbing is a change in the shape of fingers or nails.
+- **C.** Incorrect: Cyanosis is bluish discoloration associated with oxygenation or perfusion problems.
+- **D.** Correct: Jaundice is yellowing of skin or eyes due to bilirubin elevation; severe yellow fever may cause liver dysfunction and jaundice.
 
-**Exam clue / memory trick:** Yellow fever ka yellow sign jaundice se related hai.
+**Exam clue / memory trick:** Yellow fever is named for jaundice.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/news-room/fact-sheets/detail/yellow-fever/) (original practice, not previous-year provenance).
 
@@ -511,16 +511,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Routine antifungal treatment
 - **D.** Deworming therapy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Supportive and organ-specific care**
 
-- **A.** Sahi: Nipah ke liye licensed specific therapy unavailable hai, isliye oxygen, nutrition aur required organ support disease severity ke hisaab se diya jata hai.
-- **B.** Galat: Antimalarial prophylaxis malaria prevention ke liye hai.
-- **C.** Galat: Antifungal fungal infections ke liye hote hain, Nipah viral hai.
-- **D.** Galat: Deworming helminths ko target karta hai, viral illness ko nahi.
+- **A.** Correct: Nipah hospital care primarily involves appropriate supportive treatment and organ support, infection control and specialist monitoring; investigational therapies require approved protocols.
+- **B.** Incorrect: Antimalarial prophylaxis targets malaria, not Nipah virus.
+- **C.** Incorrect: Antifungals treat fungal diseases rather than viral Nipah illness.
+- **D.** Incorrect: Deworming treatment is not directed at Nipah virus.
 
-**Exam clue / memory trick:** No licensed specific cure ka matlab active supportive care ki importance aur badh jaati hai.
+**Exam clue / memory trick:** Supportive and organ-specific care is central in Nipah infection.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/news-room/fact-sheets/detail/nipah-virus) (original practice, not previous-year provenance).
 
@@ -540,16 +540,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** The lung flukes routinely mature exclusively in the colon
 - **D.** Stool eggs demonstrate that the sputum result is necessarily false
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Coughed-up eggs may be swallowed and pass in feces**
 
-- **A.** Galat: Paragonimus eggs sputum aur swallowed eggs stool mein mil sakte hain.
-- **B.** Sahi: Adult lung flukes eggs release karte hain. Patient sputum swallow kare toh wahi eggs stool mein pass ho sakte hain.
-- **C.** Galat: Adult Paragonimus ka typical habitat lung hai, colon exclusively nahi.
-- **D.** Galat: Both specimens positive ho sakte hain, isliye sputum result false assume nahi karna chahiye.
+- **A.** Incorrect: Paragonimus eggs can be detected in sputum or stool, not just urine.
+- **B.** Correct: Eggs released from lung flukes may be coughed up and swallowed, reaching stool without adult intestinal worms.
+- **C.** Incorrect: Adult lung flukes primarily occupy pulmonary sites rather than maturing exclusively in the colon.
+- **D.** Incorrect: Finding eggs in stool does not invalidate a compatible sputum result.
 
-**Exam clue / memory trick:** Specimen location always does not equal adult parasite habitat.
+**Exam clue / memory trick:** Swallowed pulmonary Paragonimus eggs can appear in feces.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/paragonimus/hcp/diagnosis-testing/) (original practice, not previous-year provenance).
 
@@ -566,16 +566,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Expected localized shingles requiring no further review
 - **D.** Ordinary contact dermatitis proven by widespread lesions
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Disseminated herpes zoster requiring urgent assessment and appropriate transmission precautions**
 
-- **A.** Sahi: Widely spread lesions immunocompromised patient mein disseminated zoster ka concern raise karte hain. Clinical and infection control review urgent hai.
-- **B.** Galat: New vesicles active disease ko indicate kar sakte hain, shedding stopped assume nahi kar sakte.
-- **C.** Galat: Localized shingles usually limited dermatome pattern mein rehta hai.
-- **D.** Galat: Widespread lesions contact dermatitis prove nahi karte, especially known zoster mein.
+- **A.** Correct: A widespread vesicular rash in an immunocompromised patient with zoster raises concern for disseminated infection; obtain urgent assessment and follow appropriate airborne/contact precautions.
+- **B.** Incorrect: Spreading lesions can still shed infectious virus and do not demonstrate clearance.
+- **C.** Incorrect: Lesions well beyond the affected dermatome are not routine localized zoster and require review.
+- **D.** Incorrect: Widespread vesicles do not prove contact dermatitis in this clinical context.
 
-**Exam clue / memory trick:** Lesion distribution change localized to disseminated disease ka key sign hai.
+**Exam clue / memory trick:** Disseminated zoster in an immunocompromised patient warrants urgent escalation and appropriate precautions.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/shingles/hcp/clinical-signs/index.html) (original practice, not previous-year provenance).
 
@@ -592,16 +592,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** The mosquitoes involved may bite during daytime
 - **D.** The virus spreads only through bedding
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. The mosquitoes involved may bite during daytime**
 
-- **A.** Galat: Bed net viral replication nahi badhata.
-- **B.** Galat: Bed net vaccine ka substitute nahi hai.
-- **C.** Sahi: Yellow fever vector mosquitoes daytime bite kar sakte hain, isliye daytime bite prevention aur appropriate vaccination important hain.
-- **D.** Galat: Bedding primary transmission route nahi hai.
+- **A.** Incorrect: A mosquito net does not increase viral replication.
+- **B.** Incorrect: Vaccination remains important for eligible people with exposure risk and is not replaced by a bed net.
+- **C.** Correct: Yellow fever can be transmitted by mosquitoes that bite during daylight, so prevention includes appropriate repellents, clothing and vaccination where indicated.
+- **D.** Incorrect: Yellow fever is transmitted by infected mosquitoes, not only by contaminated bedding.
 
-**Exam clue / memory trick:** Vector biting pattern prevention strategy decide karta hai.
+**Exam clue / memory trick:** Yellow fever prevention must address daytime mosquito exposure.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/news-room/fact-sheets/detail/yellow-fever/) (original practice, not previous-year provenance).
 
@@ -618,16 +618,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Fruit bats
 - **D.** Domestic chickens
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Fruit bats**
 
-- **A.** Galat: Snails schistosome life cycle mein intermediate host hote hain, Nipah reservoir nahi.
-- **B.** Galat: Sandflies leishmaniasis transmit karte hain, Nipah reservoir nahi.
-- **C.** Sahi: Fruit bats naturally virus carry kar sakte hain, bina obvious illness ke.
-- **D.** Galat: Chickens kuch avian infections ke hosts hain, lekin Nipah ka natural reservoir nahi.
+- **A.** Incorrect: Freshwater snails are intermediate hosts for several parasitic infections, not the recognized Nipah reservoir.
+- **B.** Incorrect: Sandflies transmit infections such as leishmaniasis, not the usual natural reservoir for Nipah.
+- **C.** Correct: Fruit bats are natural reservoirs of Nipah virus and can spread infection through relevant animal or contaminated-food exposure pathways.
+- **D.** Incorrect: Domestic chickens are not the recognized natural reservoir.
 
-**Exam clue / memory trick:** Nipah aur fruit bats ko ek pair samjho.
+**Exam clue / memory trick:** Fruit bats are the recognized natural Nipah reservoir.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/news-room/fact-sheets/detail/nipah-virus) (original practice, not previous-year provenance).
 
@@ -644,16 +644,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Housefly
 - **D.** Blackfly
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Blackfly**
 
-- **A.** Galat: Body louse epidemic typhus jaise infection se associated hai.
-- **B.** Galat: Sandfly leishmaniasis ke vector ke roop mein important hai.
-- **C.** Galat: Housefly mechanically contamination spread kar sakti hai, lekin yeh biological vector nahi hai.
-- **D.** Sahi: Infected blackfly ke bite se Onchocerca larvae enter karte hain.
+- **A.** Incorrect: Body lice can transmit certain other infections but not the usual onchocerciasis vector.
+- **B.** Incorrect: Sandflies transmit leishmaniasis, not Onchocerca volvulus.
+- **C.** Incorrect: Houseflies may mechanically carry organisms but are not the specific vector here.
+- **D.** Correct: Infected blackflies transmit Onchocerca volvulus when they bite humans.
 
-**Exam clue / memory trick:** Blackfly aur river blindness ka pair yaad rakho.
+**Exam clue / memory trick:** Blackflies transmit onchocerciasis.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/news-room/fact-sheets/detail/onchocerciasis) (original practice, not previous-year provenance).
 
@@ -670,16 +670,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Every positive result requires prolonged intravenous antibiotics
 - **D.** Most uncomplicated cases require supportive fluids rather than routine antibiotics
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Most uncomplicated cases require supportive fluids rather than routine antibiotics**
 
-- **A.** Galat: Hydration replacement se dehydration address hota hai, antibiotic alone se nahi.
-- **B.** Galat: Food aur fluids ko unnecessarily stop karne se nutrition aur hydration impair hoti hai.
-- **C.** Galat: Har positive stool result IV antibiotic indication nahi hai.
-- **D.** Sahi: Most uncomplicated nontyphoidal Salmonella cases supportive care se improve hote hain. Antibiotics severe ya invasive-risk cases ke liye clinician decide karta hai.
+- **A.** Incorrect: Adequate fluid and electrolyte replacement is the key dehydration intervention; antibiotics are not required for most uncomplicated infections.
+- **B.** Incorrect: Withholding fluids creates dehydration risk and does not support recovery.
+- **C.** Incorrect: A positive stool test does not automatically require prolonged IV antibiotics in an otherwise low-risk improving patient.
+- **D.** Correct: Supportive fluids are appropriate for most uncomplicated nontyphoidal Salmonella diarrhea; antibiotics may be indicated for severe disease or high-risk patients.
 
-**Exam clue / memory trick:** Uncomplicated gastroenteritis aur invasive-risk infection ko distinguish karo.
+**Exam clue / memory trick:** Most uncomplicated nontyphoidal Salmonella infections need supportive rather than routine antibiotic therapy.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/salmonella/hcp/clinical-overview/index.html) (original practice, not previous-year provenance).
 
@@ -696,16 +696,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Treat the home only for mosquito breeding
 - **D.** Screen only for intestinal hookworm
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Assess household contacts for intestinal taeniasis under clinical guidance**
 
-- **A.** Galat: Pork avoid karne se egg ingestion ka risk zero nahi hota, kyunki food ya hands contaminate ho sakte hain.
-- **B.** Sahi: T. solium egg contamination human tapeworm carrier se ho sakti hai. Household taeniasis evaluation source control mein help karti hai.
-- **C.** Galat: Mosquito control cysticercosis ke fecal-oral route ko target nahi karta.
-- **D.** Galat: Hookworm skin penetration se spread hota hai aur Taenia carrier ko identify nahi karta.
+- **A.** Incorrect: Cysticercosis occurs after swallowing Taenia solium eggs from human fecal contamination; avoiding pork does not exclude this route.
+- **B.** Correct: A person with intestinal taeniasis may shed eggs that infect household contacts. Clinical and public health evaluation can help identify and manage the source.
+- **C.** Incorrect: Mosquitoes are not the usual transmission route for cysticercosis.
+- **D.** Incorrect: Hookworm testing does not specifically identify a human Taenia solium carrier.
 
-**Exam clue / memory trick:** Cysticercosis ke liye carrier linkage important hai, sirf meat history nahi.
+**Exam clue / memory trick:** Cysticercosis prevention includes identifying potential human tapeworm carriers.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/taeniasis/hcp/clinical-overview/) (original practice, not previous-year provenance).
 
@@ -722,16 +722,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Advanced immunosuppression may limit antibody responses
 - **D.** All fungal antigen tests identify only bacterial disease
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Advanced immunosuppression may limit antibody responses**
 
-- **A.** Galat: Antibody sensitivity immune status ke saath change ho sakti hai.
-- **B.** Galat: Advanced HIV fungal dissemination ka risk badha sakta hai.
-- **C.** Sahi: Low immune function antibody production ko weaken kar sakti hai. Disseminated histoplasmosis mein antigen testing more useful ho sakti hai.
-- **D.** Galat: Fungal antigen assays fungal components detect karte hain, bacteria only nahi.
+- **A.** Incorrect: Antibody tests can miss infections, especially when a patient's immune response is impaired.
+- **B.** Incorrect: Advanced HIV increases vulnerability to disseminated fungal disease rather than preventing it.
+- **C.** Correct: Severe immunosuppression may reduce antibody production, making a negative antibody result less reassuring; evaluate appropriate antigen and other tests.
+- **D.** Incorrect: Fungal antigen tests detect fungal material rather than only bacterial organisms.
 
-**Exam clue / memory trick:** Test performance host immune status ke saath interpret karo.
+**Exam clue / memory trick:** Negative fungal antibody tests can be less reliable in advanced immunosuppression.
 
 **Clinical or academic reference:** [Direct source](https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/histoplasmosis) (original practice, not previous-year provenance).
 
@@ -748,16 +748,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Contact dermatitis
 - **D.** Acute urticaria
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Postherpetic neuralgia**
 
-- **A.** Sahi: Postherpetic neuralgia mein affected dermatome ka nerve pain rash ke 90 days se zyada reh sakta hai.
-- **B.** Galat: Cellulitis bacterial skin inflammation hai.
-- **C.** Galat: Contact dermatitis exposure-related skin reaction hai.
-- **D.** Galat: Urticaria itchy wheals hai aur chronic neuropathic pain ka naam nahi.
+- **A.** Correct: Postherpetic neuralgia is persistent neuropathic pain after shingles, often defined for surveillance as pain lasting beyond 90 days from rash onset.
+- **B.** Incorrect: Cellulitis is an infection of skin and subcutaneous tissues and does not describe this persistent nerve pain.
+- **C.** Incorrect: Contact dermatitis is inflammation related to exposure to an irritant or allergen.
+- **D.** Incorrect: Urticaria is transient itchy whealing rather than chronic nerve pain.
 
-**Exam clue / memory trick:** Postherpetic neuralgia rash ke baad persistent pain ko describe karta hai.
+**Exam clue / memory trick:** Persistent pain after shingles is postherpetic neuralgia.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/shingles/hcp/clinical-signs/index.html) (original practice, not previous-year provenance).
 
@@ -774,16 +774,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Dermatophytes
 - **D.** Filarial worms
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Enteroviruses**
 
-- **A.** Galat: Mycobacteria bacteria hain, HFMD viruses nahi.
-- **B.** Sahi: HFMD enteroviruses se hoti hai, jaise coxsackieviruses.
-- **C.** Galat: Dermatophytes skin fungal infections cause karte hain.
-- **D.** Galat: Filarial worms lymphatic ya tissue parasitic infections cause karte hain.
+- **A.** Incorrect: Mycobacteria cause bacterial infections such as tuberculosis or leprosy.
+- **B.** Correct: HFMD is commonly caused by enteroviruses, including coxsackieviruses.
+- **C.** Incorrect: Dermatophytes are fungi that infect skin, hair and nails.
+- **D.** Incorrect: Filarial worms are parasitic helminths, not HFMD viruses.
 
-**Exam clue / memory trick:** HFMD ko enterovirus group se match karo.
+**Exam clue / memory trick:** HFMD commonly results from enterovirus infection.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/hand-foot-mouth/causes/index.html) (original practice, not previous-year provenance).
 
@@ -800,16 +800,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Hepatic fibrosis with respiratory sepsis
 - **D.** Human filarial resistance syndrome
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Hemorrhagic fever with renal syndrome**
 
-- **A.** Sahi: HFRS hantavirus-associated illness ka naam hai jisme renal involvement prominent hota hai.
-- **B.** Galat: High-frequency respiratory support ek management phrase ho sakta hai, syndrome ka naam nahi.
-- **C.** Galat: Hepatic fibrosis HFRS ka expansion nahi hai.
-- **D.** Galat: Filariasis parasitic disease hai aur yeh acronym uske liye nahi hai.
+- **A.** Correct: HFRS stands for hemorrhagic fever with renal syndrome, a form of hantavirus illness associated particularly with kidney involvement.
+- **B.** Incorrect: High-frequency respiratory support is a ventilation concept rather than this disease term.
+- **C.** Incorrect: Hepatic fibrosis is not what the abbreviation represents.
+- **D.** Incorrect: Filarial resistance is unrelated to the hantavirus syndrome.
 
-**Exam clue / memory trick:** HFRS mein R renal involvement ko yaad dilata hai.
+**Exam clue / memory trick:** HFRS means hemorrhagic fever with renal syndrome.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/hantavirus/hcp/clinical-overview/hps.html) (original practice, not previous-year provenance).
 
@@ -826,16 +826,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** All affected pregnancies necessarily have the same birth defect
 - **D.** Maternal symptom severity alone does not exclude risk to the fetus
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Maternal symptom severity alone does not exclude risk to the fetus**
 
-- **A.** Galat: Mild rash normal fetal development ki guarantee nahi hai.
-- **B.** Galat: Viruses bhi congenital infection cause karte hain.
-- **C.** Galat: Outcome variable hota hai, har pregnancy mein identical defect nahi hota.
-- **D.** Sahi: Mild maternal Zika ke bawajood congenital infection ho sakta hai. Appropriate antenatal assessment aur follow-up important hai.
+- **A.** Incorrect: Mild maternal symptoms do not guarantee the fetus is unaffected.
+- **B.** Incorrect: Viral infections can also cause congenital disease.
+- **C.** Incorrect: Congenital Zika outcomes vary rather than being identical across pregnancies.
+- **D.** Correct: Zika infection can affect a fetus even when the mother's illness is mild or asymptomatic; arrange appropriate pregnancy assessment and counseling.
 
-**Exam clue / memory trick:** Maternal illness mild hona fetal risk zero nahi karta.
+**Exam clue / memory trick:** Maternal Zika symptom severity does not rule out fetal risk.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/zika/hcp/clinical-signs/) (original practice, not previous-year provenance).
 
@@ -852,16 +852,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Eggs deposited in the bladder migrate into bile ducts
 - **D.** Viral particles selectively infect red cells
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. New larvae migrate from the intestine through blood to skeletal muscles**
 
-- **A.** Galat: Adult tapeworms ka skin migration yeh syndrome explain nahi karta.
-- **B.** Sahi: Trichinella enteral phase ke baad newborn larvae bloodstream se muscles tak pahunchte hain aur inflammatory symptoms develop hote hain.
-- **C.** Galat: Bladder egg deposition aur biliary migration alag parasites se associated concepts hain.
-- **D.** Galat: RBC viral infection Trichinella muscle-phase mechanism nahi hai.
+- **A.** Incorrect: Adult intestinal tapeworm migration to skin does not explain this foodborne muscle syndrome.
+- **B.** Correct: In trichinellosis, newly released larvae enter the circulation and migrate into skeletal muscles after the early intestinal phase, causing muscle symptoms and eosinophilia.
+- **C.** Incorrect: Bladder egg deposition and bile-duct migration are not the described parasite's lifecycle.
+- **D.** Incorrect: Selective viral infection of red cells does not explain larvae-related muscle illness.
 
-**Exam clue / memory trick:** Enteral GI phase versus parenteral muscle phase distinguish karo.
+**Exam clue / memory trick:** Trichinella larvae migrate into skeletal muscle after an intestinal infection.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/trichinellosis/hcp/clinical-overview/index.html) (original practice, not previous-year provenance).
 
@@ -878,16 +878,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Portal hypertension
 - **D.** Aortic valve stenosis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Portal hypertension**
 
-- **A.** Galat: Orthostatic hypotension standing par BP fall hai, varices ka mechanism nahi.
-- **B.** Galat: Pulmonary hypertension lung circulation ko affect karta hai aur yeh portal findings explain nahi karta.
-- **C.** Sahi: Chronic egg-related periportal fibrosis se portal venous pressure badh sakta hai, jisse spleen enlarge aur varices develop ho sakte hain.
-- **D.** Galat: Aortic stenosis left ventricular outflow problem hai aur portal hypertension ka typical cause nahi.
+- **A.** Incorrect: Orthostatic blood pressure changes alone do not explain splenomegaly and esophageal varices.
+- **B.** Incorrect: Pulmonary hypertension is a different vascular condition and does not explain the characteristic portal circulation effects described.
+- **C.** Correct: Chronic intestinal schistosomiasis can cause hepatic periportal fibrosis and increased portal pressure, leading to splenomegaly and varices.
+- **D.** Incorrect: Aortic stenosis does not specifically link these findings in schistosomiasis.
 
-**Exam clue / memory trick:** Varices aur splenomegaly saath mein portal circulation ko point karte hain.
+**Exam clue / memory trick:** Schistosomal periportal disease can cause portal hypertension.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/news-room/fact-sheets/detail/schistosomiasis) (original practice, not previous-year provenance).
 
@@ -904,16 +904,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Blackwater fever
 - **D.** Sleeping sickness
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. River blindness**
 
-- **A.** Galat: Swimmer's ear external ear canal inflammation hai.
-- **B.** Sahi: Onchocerciasis ko river blindness bola jata hai kyunki eye damage ho sakta hai aur vector flowing rivers ke paas breed karta hai.
-- **C.** Galat: Blackwater fever severe malaria se associated dark urine syndrome hai.
-- **D.** Galat: Sleeping sickness African trypanosomiasis ka naam hai.
+- **A.** Incorrect: Swimmer's ear is inflammation or infection of the external ear canal.
+- **B.** Correct: Onchocerciasis is commonly called river blindness because blackfly transmission is associated with waterways and infection can damage the eye.
+- **C.** Incorrect: Blackwater fever generally refers to severe hemolysis and dark urine associated with malaria.
+- **D.** Incorrect: Sleeping sickness is African trypanosomiasis.
 
-**Exam clue / memory trick:** River blindness ek eye complication wali parasitic disease hai.
+**Exam clue / memory trick:** Onchocerciasis is river blindness.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/news-room/fact-sheets/detail/onchocerciasis) (original practice, not previous-year provenance).
 
@@ -930,16 +930,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** External otitis
 - **D.** Endocarditis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Endocarditis**
 
-- **A.** Galat: Tinea capitis scalp fungus hai.
-- **B.** Galat: Enterobiasis intestinal pinworm infection hai.
-- **C.** Galat: External otitis outer ear canal disease hai.
-- **D.** Sahi: Chronic Q fever frequently endocardial infection ke form mein identify hoti hai, particularly valve-risk patients mein.
+- **A.** Incorrect: Tinea capitis is a fungal scalp infection rather than persistent Coxiella infection.
+- **B.** Incorrect: Enterobiasis is threadworm infection.
+- **C.** Incorrect: External otitis affects the ear canal.
+- **D.** Correct: Endocarditis is a major recognized manifestation of persistent focal Q fever caused by Coxiella burnetii, especially in people with susceptible heart valves.
 
-**Exam clue / memory trick:** Chronic Q fever aur endocarditis ka clinical connection yaad rakho.
+**Exam clue / memory trick:** Consider endocarditis in persistent or chronic Q fever.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/q-fever/hcp/clinical-signs/) (original practice, not previous-year provenance).
 
@@ -956,16 +956,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Preserved sensation definitively excludes motor-neuron infection
 - **D.** Any weakness with absent reflexes is necessarily Guillain-Barré syndrome
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Poliomyelitis must be considered and unexplained acute flaccid paralysis investigated**
 
-- **A.** Sahi: Polio anterior motor pathways affect kar sakta hai, jisse asymmetrical weakness aur preserved sensation possible hain. AFP evaluation aur urgent reporting appropriate hai.
-- **B.** Galat: Asymmetry organic neurologic disease mein bhi hoti hai.
-- **C.** Galat: Motor involvement sensory loss ke bina bhi ho sakta hai.
-- **D.** Galat: GBS differential hai, lekin reflex alone diagnosis prove nahi karta.
+- **A.** Correct: Unexplained acute flaccid paralysis in a child requires urgent assessment and surveillance, including consideration of poliomyelitis, even when other causes are possible.
+- **B.** Incorrect: Asymmetric weakness is a neurological finding and does not establish a psychiatric cause.
+- **C.** Incorrect: Polio may affect motor neurons while sensation remains relatively preserved.
+- **D.** Incorrect: Several disorders cause flaccid weakness and reduced reflexes; Guillain–Barré syndrome is not the only possibility.
 
-**Exam clue / memory trick:** Motor pattern aur exposure context se AFP investigation guide karo.
+**Exam clue / memory trick:** Acute flaccid paralysis requires prompt investigation and public health reporting as indicated.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/polio/hcp/clinical-overview/index.html) (original practice, not previous-year provenance).
 
@@ -982,16 +982,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Parotitis in vaccinated people requires no precautions
 - **D.** Vaccination and negative IgM definitively exclude mumps
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Mumps is not excluded and appropriate molecular testing should be discussed**
 
-- **A.** Sahi: Vaccinated persons mein IgM response absent ho sakta hai aur negative test mumps exclude nahi karta. Clinician additional appropriate testing aur precautions decide kare.
-- **B.** Galat: Negative mumps serology bacterial meningitis prove nahi karti.
-- **C.** Galat: Suspected infection mein transmission precautions relevant rehte hain.
-- **D.** Galat: Vaccination risk kam karta hai, disease impossible nahi banata.
+- **A.** Correct: Prior vaccination can reduce IgM test sensitivity during mumps illness; discuss appropriate buccal PCR, timing, clinical findings and precautions.
+- **B.** Incorrect: A negative IgM result does not diagnose bacterial meningitis.
+- **C.** Incorrect: Vaccinated individuals can still acquire and spread mumps, so outbreak precautions remain relevant.
+- **D.** Incorrect: Vaccination and negative IgM do not completely exclude mumps in a compatible outbreak.
 
-**Exam clue / memory trick:** Negative IgM in a vaccinated person must be interpreted with clinical context.
+**Exam clue / memory trick:** Negative IgM does not rule out mumps in a vaccinated patient.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/mumps/php/laboratories/index.html) (original practice, not previous-year provenance).
 
@@ -1008,16 +1008,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Subclinical lymphatic and renal damage may already be present
 - **D.** Asymptomatic microfilaremia proves a false-positive test
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Subclinical lymphatic and renal damage may already be present**
 
-- **A.** Galat: Ulcer develop hone se pehle bhi lymphatic impairment possible hai.
-- **B.** Galat: Hydrocele chronic manifestation hai, diagnosis ke liye mandatory nahi hai.
-- **C.** Sahi: Microfilaria present hone par infection asymptomatic reh sakta hai lekin lymphatic aur kidney changes already ho sakte hain.
-- **D.** Galat: Symptoms absent hone se confirmed microfilaremia false nahi ho jati.
+- **A.** Incorrect: Lymphatic injury can occur before obvious external complications.
+- **B.** Incorrect: Hydrocele is one manifestation but is not required for infection.
+- **C.** Correct: Asymptomatic infection may already damage lymphatic vessels and kidneys, and people may contribute to transmission.
+- **D.** Incorrect: Confirmed microfilaremia without visible swelling is compatible with asymptomatic infection.
 
-**Exam clue / memory trick:** Visible disease se pehle subclinical damage ho sakta hai.
+**Exam clue / memory trick:** Lymphatic filariasis can cause internal damage before visible swelling.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/news-room/fact-sheets/detail/lymphatic-filariasis) (original practice, not previous-year provenance).
 
@@ -1034,16 +1034,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Eosinophils only
 - **D.** Erythrocytes
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Erythrocytes**
 
-- **A.** Galat: Platelet count fall ho sakta hai lekin parasite RBC mein hota hai.
-- **B.** Galat: Megakaryocytes platelet-producing marrow cells hain.
-- **C.** Galat: Eosinophils immune response cells hain, Babesia ka main intracellular site nahi.
-- **D.** Sahi: Babesia RBC parasitize karta hai aur red-cell destruction cause ho sakta hai.
+- **A.** Incorrect: Platelets are not Babesia's primary infected cell population.
+- **B.** Incorrect: Megakaryocytes produce platelets and are not the typical site of circulating Babesia parasites.
+- **C.** Incorrect: Eosinophils are white cells and are not the usual host cells for this protozoan.
+- **D.** Correct: Babesia parasites infect erythrocytes, where they can contribute to red-cell destruction and anemia.
 
-**Exam clue / memory trick:** Babesiosis red blood cell parasitic infection hai.
+**Exam clue / memory trick:** Babesia infects red blood cells.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/babesiosis/hcp/clinical-overview/index.html) (original practice, not previous-year provenance).
 
@@ -1063,16 +1063,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** A spiral shell like a snail
 - **D.** A slender anterior end and thicker posterior portion resembling a whip
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. A slender anterior end and thicker posterior portion resembling a whip**
 
-- **A.** Galat: Segmented ribbon body tapeworm ka feature ho sakta hai.
-- **B.** Galat: Three pairs of legs adult insects ka feature hai, whipworm ka nahi.
-- **C.** Galat: Spiral shell snail ka feature hai.
-- **D.** Sahi: Trichuris ka thin anterior aur thicker posterior shape whip jaisa lagta hai.
+- **A.** Incorrect: A broad ribbon-like segmented body describes a tapeworm rather than a whipworm.
+- **B.** Incorrect: Whipworms are nematodes with no jointed insect legs.
+- **C.** Incorrect: They lack a snail-type shell.
+- **D.** Correct: The thin anterior portion and thicker posterior end create a whip-like shape, giving Trichuris its common name.
 
-**Exam clue / memory trick:** Whipworm ka naam characteristic body shape par based hai.
+**Exam clue / memory trick:** Whipworm has a slender front and thicker rear end.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/dpdx/trichuriasis/) (original practice, not previous-year provenance).
 
@@ -1089,16 +1089,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Wheals
 - **D.** Comedones
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Petechiae**
 
-- **A.** Sahi: Petechiae chhote pinpoint bleeding spots hote hain jo capillary bleeding se appear ho sakte hain.
-- **B.** Galat: Vesicles fluid-filled small blisters hain.
-- **C.** Galat: Wheals raised transient itchy lesions hain.
-- **D.** Galat: Comedones acne mein blocked follicles hote hain.
+- **A.** Correct: Petechiae are tiny flat hemorrhagic spots from small-vessel bleeding and may occur in dengue.
+- **B.** Incorrect: Vesicles are small fluid-filled blisters, not pinpoint bleeding.
+- **C.** Incorrect: Wheals are raised edematous skin lesions, often itchy.
+- **D.** Incorrect: Comedones are blocked hair follicles seen in acne.
 
-**Exam clue / memory trick:** Petechiae flat bleeding spots hain, fluid blisters nahi.
+**Exam clue / memory trick:** Petechiae are pinpoint skin hemorrhages.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/dengue/hcp/clinical-signs/index.html) (original practice, not previous-year provenance).
 
@@ -1115,16 +1115,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Chronic maintenance is not routinely required under the cited NIH guidance
 - **D.** ART must be discontinued before reviewing anti-CMV treatment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Chronic maintenance is not routinely required under the cited NIH guidance**
 
-- **A.** Galat: Resolution future reactivation impossible prove nahi karti.
-- **B.** Galat: Every GI disease ke liye lifelong maintenance indicated nahi hai.
-- **C.** Sahi: NIH guidance mein resolved nonocular disease ke baad effective ART ke saath maintenance routinely required nahi hai, provided listed exceptions absent hon. Decision specialist review kare.
-- **D.** Galat: ART immune recovery support karta hai aur unnecessary stop nahi karna chahiye.
+- **A.** Incorrect: Resolved colitis does not prove that CMV can never recur, especially if immune suppression returns.
+- **B.** Incorrect: Lifelong maintenance is not routinely needed for every nonocular CMV infection that resolves.
+- **C.** Correct: NIH guidance does not routinely recommend chronic maintenance after resolved CMV gastrointestinal disease with effective ART, unless retinitis, recurrent infection or severe initial illness changes the plan.
+- **D.** Incorrect: Effective ART supports immune recovery and should not be stopped simply to review CMV maintenance.
 
-**Exam clue / memory trick:** CMV retinitis and nonocular disease have different maintenance decisions.
+**Exam clue / memory trick:** Resolved CMV gastrointestinal disease generally does not need routine long-term maintenance under the stated conditions.
 
 **Clinical or academic reference:** [Direct source](https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/cytomegalovirus) (original practice, not previous-year provenance).
 
@@ -1141,16 +1141,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Tropical pulmonary eosinophilia
 - **D.** Uncomplicated bacterial pharyngitis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Tropical pulmonary eosinophilia**
 
-- **A.** Galat: Elephantiasis advanced limb swelling hai aur pulmonary syndrome explain nahi karta.
-- **B.** Galat: Acute viral rhinitis usually short nasal symptoms deti hai.
-- **C.** Sahi: TPE filarial microfilariae ke against pulmonary hypersensitivity response hai. Marked eosinophilia aur absent peripheral microfilaremia compatible hain.
-- **D.** Galat: Pharyngitis upper throat symptoms deti hai, nocturnal wheezing aur marked eosinophilia ka characteristic syndrome nahi.
+- **A.** Incorrect: Elephantiasis primarily involves chronic lymphatic swelling rather than nocturnal respiratory symptoms and marked eosinophilia.
+- **B.** Incorrect: Acute viral rhinitis does not usually cause longstanding nocturnal cough with very high eosinophils.
+- **C.** Correct: Tropical pulmonary eosinophilia is an immune response associated with filarial infection; cough, wheezing and marked eosinophilia may occur even without detectable peripheral microfilariae.
+- **D.** Incorrect: Uncomplicated pharyngitis would not explain the full respiratory and immunological pattern.
 
-**Exam clue / memory trick:** Filarial pulmonary disease can occur without circulating microfilariae.
+**Exam clue / memory trick:** Nocturnal respiratory symptoms with marked eosinophilia in an endemic area suggest tropical pulmonary eosinophilia.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/filarial-worms/hcp/clinical-overview/) (original practice, not previous-year provenance).
 
@@ -1167,16 +1167,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** An expected harmless vaccine-site reaction
 - **D.** A possible second neurological phase of KFD
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. A possible second neurological phase of KFD**
 
-- **A.** Galat: Initial improvement complete recovery guarantee nahi karti.
-- **B.** Galat: Iron deficiency tremor aur renewed severe headache ka typical syndrome explain nahi karti.
-- **C.** Galat: Vaccine-site reaction local hoti hai, yeh neurological course nahi.
-- **D.** Sahi: KFD subset mein recovery ke baad second phase neurological signs ke saath aa sakti hai. New symptoms urgent review demand karte hain.
+- **A.** Incorrect: An initial improvement does not guarantee complete resolution because some patients have a second illness phase.
+- **B.** Incorrect: Iron deficiency alone would not adequately explain these new neurological symptoms after KFD.
+- **C.** Incorrect: A harmless vaccination-site reaction would not explain renewed severe systemic and neurological findings.
+- **D.** Correct: KFD may have a biphasic course with neurological symptoms during a second phase; urgent reassessment is appropriate.
 
-**Exam clue / memory trick:** Biphasic illness ka second stage clinically significant ho sakta hai.
+**Exam clue / memory trick:** Renewed neurological illness after initial KFD improvement may be its second phase.
 
 **Clinical or academic reference:** [Direct source](https://wwwnc.cdc.gov/eid/article/27/7/21-0463_article) (original practice, not previous-year provenance).
 
@@ -1193,16 +1193,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Assess whether larvae have cleared or infection persists
 - **D.** Confirm that every symptom is caused by allergy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Assess whether larvae have cleared or infection persists**
 
-- **A.** Galat: Blood group ka stool larval clearance se direct relation nahi hai.
-- **B.** Galat: Stool clearance future helminth infection se immunity prove nahi karti.
-- **C.** Sahi: Follow-up stool testing se larvae ki clearance ya persistent infection assess hoti hai, aur report treatment review guide karti hai.
-- **D.** Galat: Persistent symptoms ke other causes ho sakte hain, allergy automatically confirm nahi hoti.
+- **A.** Incorrect: Blood group testing does not establish parasite clearance.
+- **B.** Incorrect: A repeat stool test examines infection status, not immunity to all parasites.
+- **C.** Correct: CDC guidance supports follow-up stool examinations 2–4 weeks after treatment in patients with positive stool tests and ongoing symptoms to assess whether larvae remain.
+- **D.** Incorrect: Persistent symptoms can have multiple causes and stool microscopy does not prove allergy.
 
-**Exam clue / memory trick:** Persistent symptoms mein clearance ka evidence chahiye.
+**Exam clue / memory trick:** Persistent Strongyloides symptoms after treatment warrant appropriate clearance testing.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/strongyloides/hcp/clinical-care/) (original practice, not previous-year provenance).
 
@@ -1219,16 +1219,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Benign postherpetic neuralgia
 - **D.** Uncomplicated localized myalgia only
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Myocarditis**
 
-- **A.** Galat: Otitis externa ear canal disease hai.
-- **B.** Sahi: Severe trichinellosis myocarditis cause kar sakti hai. Chest pain aur ECG change urgent cardiac evaluation warrant karte hain.
-- **C.** Galat: Postherpetic neuralgia zoster-related nerve pain hai, cardiac conduction abnormality nahi.
-- **D.** Galat: Localized muscle pain ECG conduction abnormality adequately explain nahi karta.
+- **A.** Incorrect: External ear inflammation does not explain chest pain with an ECG conduction change.
+- **B.** Correct: Trichinella infection can involve the myocardium; new chest pain and conduction abnormalities should prompt urgent evaluation for cardiac involvement.
+- **C.** Incorrect: Postherpetic neuralgia is persistent nerve pain after shingles, not the important cardiac complication here.
+- **D.** Incorrect: New ECG abnormalities make uncomplicated muscle pain insufficient as an explanation.
 
-**Exam clue / memory trick:** Systemic parasite disease mein new cardiac signs ko urgently investigate karo.
+**Exam clue / memory trick:** Trichinellosis can complicate with myocarditis.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/trichinellosis/hcp/clinical-overview/index.html) (original practice, not previous-year provenance).
 
@@ -1245,16 +1245,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Parotitis
 - **D.** Pancreatitis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Parotitis**
 
-- **A.** Galat: Orchitis testis ka inflammation hai, not the salivary gland.
-- **B.** Galat: Glossitis tongue ki inflammation hai.
-- **C.** Sahi: Parotitis cheek ke paas parotid gland ka inflammation hai.
-- **D.** Galat: Pancreatitis pancreas ki inflammation hai, although mumps mein complication ho sakti hai.
+- **A.** Incorrect: Orchitis is inflammation of a testis, sometimes associated with mumps.
+- **B.** Incorrect: Glossitis is inflammation of the tongue.
+- **C.** Correct: Parotitis is inflammation or swelling of the parotid salivary gland, a characteristic feature of mumps.
+- **D.** Incorrect: Pancreatitis is pancreatic inflammation rather than salivary-gland inflammation.
 
-**Exam clue / memory trick:** Parotid aur parotitis ka common word root yaad rakho.
+**Exam clue / memory trick:** Mumps commonly presents with parotitis.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/mumps/hcp/clinical-overview/) (original practice, not previous-year provenance).
 
@@ -1271,16 +1271,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Exclude CNS disease solely because the first specific tests are negative
 - **D.** Classify every seizure as a medication adherence problem
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Discuss possible CNS histoplasmosis with the specialist while evaluating alternative CNS causes**
 
-- **A.** Galat: Skin treatment CNS involvement address nahi karta.
-- **B.** Sahi: Disseminated histoplasmosis ke patient mein CNS features relevant hain aur tests negative hone par bhi presumptive diagnosis consider ho sakta hai if other causes excluded. Urgent CNS assessment chahiye.
-- **C.** Galat: Initial negative tests CNS disease absolutely exclude nahi karte.
-- **D.** Galat: Seizure structural, infectious aur metabolic causes se ho sakta hai.
+- **A.** Incorrect: Skin treatment alone would fail to address seizures, focal weakness and possible CNS infection.
+- **B.** Correct: CNS histoplasmosis remains a possible cause; negative early tests do not reliably exclude it, and urgent specialist assessment must consider other opportunistic and neurological diagnoses.
+- **C.** Incorrect: One negative set of tests cannot definitively exclude CNS infection in this high-risk presentation.
+- **D.** Incorrect: Seizures require clinical investigation and cannot be attributed to adherence without evidence.
 
-**Exam clue / memory trick:** Dissemination plus CNS features warrants continued specialist evaluation.
+**Exam clue / memory trick:** Suspected CNS histoplasmosis may need continued investigation despite negative initial testing.
 
 **Clinical or academic reference:** [Direct source](https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/histoplasmosis) (original practice, not previous-year provenance).
 
@@ -1297,16 +1297,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Brain cysts always remain biologically inert
 - **D.** Larvae convert directly into adult intestinal tapeworms inside the brain
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Release of parasite antigens triggers local inflammation**
 
-- **A.** Sahi: Cyst degenerate hone par parasite antigens release hote hain aur local inflammation se seizures worsen ho sakte hain.
-- **B.** Galat: Cysts tissue ko instantly remove nahi karte, inflammation aur pressure effect possible hain.
-- **C.** Galat: Dying cysts ke around inflammatory response ho sakta hai, isliye inert maanna galat hai.
-- **D.** Galat: Brain tissue mein cysticercus adult intestinal tapeworm mein convert nahi hota.
+- **A.** Correct: When cysticerci degenerate, released antigens can trigger the surrounding immune response, inflammation and edema that contribute to seizures.
+- **B.** Incorrect: Cysts do not ordinarily cause seizures by instantly removing all surrounding brain tissue.
+- **C.** Incorrect: Degenerating lesions can become inflammatory rather than remain inert.
+- **D.** Incorrect: Larvae in tissue do not mature into adult intestinal tapeworms inside the brain.
 
-**Exam clue / memory trick:** Cyst death ke baad bhi inflammation ka risk hota hai.
+**Exam clue / memory trick:** Inflammation around degenerating cysticerci can trigger neurological symptoms.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/cysticercosis/hcp/clinical-overview/) (original practice, not previous-year provenance).
 
@@ -1323,16 +1323,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Protozoan
 - **D.** Cestode
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Virus**
 
-- **A.** Sahi: KFD ek viral illness hai jo tick exposure ke saath associated hai.
-- **B.** Galat: Fungi fungal infections cause karte hain aur KFD agent nahi hain.
-- **C.** Galat: Protozoa unicellular parasites hain, KFD virus se alag hain.
-- **D.** Galat: Cestodes parasitic tapeworms hain, KFD pathogen nahi.
+- **A.** Correct: Kyasanur forest disease is caused by a tick-borne virus in the flavivirus group.
+- **B.** Incorrect: It is not caused by a fungal organism.
+- **C.** Incorrect: Protozoa cause other vector-borne diseases, not KFD.
+- **D.** Incorrect: Cestodes are tapeworms, not the cause of this viral illness.
 
-**Exam clue / memory trick:** KFD ko tick-associated viral illness samjho.
+**Exam clue / memory trick:** KFD is a tick-borne viral disease.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/kyasanur/about/) (original practice, not previous-year provenance).
 
@@ -1349,16 +1349,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Chronic cataract as the usual explanation
 - **D.** Uncomplicated tinea pedis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Otitis media**
 
-- **A.** Galat: Appendicitis ear pain explain nahi karta aur typical secondary measles complication nahi hai.
-- **B.** Sahi: Measles ke baad middle-ear infection common secondary complication ho sakti hai, isliye persistent fever aur otalgia evaluate karna chahiye.
-- **C.** Galat: Cataract lens opacity hai, acute ear pain ka cause nahi.
-- **D.** Galat: Tinea pedis foot fungal infection hai.
+- **A.** Incorrect: Appendicitis is not the common secondary complication suggested by new ear symptoms after measles.
+- **B.** Correct: Otitis media is a recognized measles complication, and persistent fever with ear pain deserves assessment.
+- **C.** Incorrect: Chronic cataract does not explain acute ear pain.
+- **D.** Incorrect: Tinea pedis is a fungal foot infection unrelated to acute ear symptoms.
 
-**Exam clue / memory trick:** Measles ke baad worsening local symptoms ko new complication ki tarah assess karo.
+**Exam clue / memory trick:** Measles may be complicated by middle-ear infection.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/measles/hcp/clinical-overview/) (original practice, not previous-year provenance).
 
@@ -1375,16 +1375,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Protozoa
 - **D.** Cestodes
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Trematodes**
 
-- **A.** Sahi: Schistosoma flat fluke worms hain aur trematode group mein aate hain.
-- **B.** Galat: Nematodes roundworms hain aur inki body cylindrical hoti hai.
-- **C.** Galat: Protozoa single-cell organisms hote hain, multicellular worms nahi.
-- **D.** Galat: Cestodes tapeworms hain, blood flukes nahi.
+- **A.** Correct: Schistosomes are trematodes, a group of parasitic flatworms, with adult worms inhabiting blood vessels.
+- **B.** Incorrect: Nematodes are roundworms rather than the blood flukes in schistosomiasis.
+- **C.** Incorrect: Protozoa are single-celled parasites, not these adult worms.
+- **D.** Incorrect: Cestodes include tapeworms, not schistosomes.
 
-**Exam clue / memory trick:** Fluke ko trematode se associate karo.
+**Exam clue / memory trick:** Schistosomes are blood flukes belonging to trematodes.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/news-room/fact-sheets/detail/schistosomiasis) (original practice, not previous-year provenance).
 
@@ -1401,16 +1401,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Acute bacterial meningitis
 - **D.** Acute enteric fever relapse
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Post-polio syndrome**
 
-- **A.** Galat: Vaccine-associated paralysis acute timing se related hai, decades-old deficit worsening ka typical label nahi.
-- **B.** Sahi: Post-polio syndrome initial infection ke 20–30 years ya longer baad new weakness ke saath aa sakta hai. Other causes exclude karna zaroori hai.
-- **C.** Galat: Bacterial meningitis acute CNS infection hai, gradual decades-later weakness nahi.
-- **D.** Galat: Enteric fever relapse usually short interval mein recurrent fever deta hai.
+- **A.** Incorrect: Vaccine-associated paralysis is not the usual explanation for gradual weakness decades after prior paralytic polio.
+- **B.** Correct: Post-polio syndrome may cause new weakness, fatigue or muscle symptoms years after stable recovery; other causes must be excluded.
+- **C.** Incorrect: Acute bacterial meningitis generally has a much shorter time course and different presentation.
+- **D.** Incorrect: Enteric fever relapse does not explain late progressive weakness in previously polio-affected muscles.
 
-**Exam clue / memory trick:** Old polio deficit aur delayed new motor decline ka connection yaad rakho.
+**Exam clue / memory trick:** New weakness decades after polio may indicate post-polio syndrome.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/poliomyelitis.html) (original practice, not previous-year provenance).
 
@@ -1427,16 +1427,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Person-to-person spread is not a recognized usual route of KFD
 - **D.** All relatives need treatment regardless of exposure
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Person-to-person spread is not a recognized usual route of KFD**
 
-- **A.** Galat: Casual conversation se transmission established nahi hai.
-- **B.** Galat: Sexual transmission KFD ka usual route nahi hai.
-- **C.** Sahi: KFD primarily infected ticks ya infected animal exposure se acquire hoti hai, casual human contact recognized route nahi hai. Standard precautions still follow honge.
-- **D.** Galat: Management actual exposure aur clinical risk par depend karta hai.
+- **A.** Incorrect: Casual conversation is not a recognized usual transmission route for KFD.
+- **B.** Incorrect: KFD is primarily tick-borne rather than chiefly sexually transmitted.
+- **C.** Correct: Direct person-to-person spread is not a recognized usual route; assess shared environmental or tick exposure and follow appropriate care precautions.
+- **D.** Incorrect: Family treatment is not automatic without relevant exposure and clinical indication.
 
-**Exam clue / memory trick:** KFD ke vector route ko human-to-human infections se alag rakho.
+**Exam clue / memory trick:** KFD primarily spreads through infected ticks, not ordinary household contact.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/kyasanur/about/) (original practice, not previous-year provenance).
 
@@ -1453,16 +1453,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Simple pulmonary contusion
 - **D.** Disseminated histoplasmosis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Disseminated histoplasmosis**
 
-- **A.** Galat: Allergic rhinitis upper airway allergy hai.
-- **B.** Galat: Bacterial pharyngitis throat infection hai, fungal dissemination nahi.
-- **C.** Galat: Pulmonary contusion trauma-related lung damage hai.
-- **D.** Sahi: Disseminated histoplasmosis lung site se beyond systemic organs affect kar sakti hai.
+- **A.** Incorrect: Allergic rhinitis does not describe invasive Histoplasma infection.
+- **B.** Incorrect: Bacterial pharyngitis affects a different site and organism group.
+- **C.** Incorrect: A lung contusion is traumatic injury rather than systemic fungal spread.
+- **D.** Correct: Disseminated histoplasmosis involves spread beyond the lungs to other tissues or organs, often in immunocompromised patients.
 
-**Exam clue / memory trick:** Disseminated word systemic spread ko describe karta hai.
+**Exam clue / memory trick:** Disseminated histoplasmosis extends beyond the pulmonary site.
 
 **Clinical or academic reference:** [Direct source](https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/histoplasmosis) (original practice, not previous-year provenance).
 
@@ -1479,16 +1479,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Late asymptomatic recovery
 - **D.** Paroxysmal stage
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Paroxysmal stage**
 
-- **A.** Galat: Catarrhal stage mein mild cold-like symptoms dominate karte hain.
-- **B.** Galat: Incubation mein infection ke baad symptoms abhi develop nahi hue hote.
-- **C.** Galat: Recovery mein coughing attacks gradually kam hote hain.
-- **D.** Sahi: Paroxysmal stage mein rapid repeated coughing bouts typical hote hain.
+- **A.** Incorrect: The catarrhal phase typically starts with mild respiratory symptoms rather than intense repeated coughing fits.
+- **B.** Incorrect: The incubation period occurs before recognized symptoms.
+- **C.** Incorrect: Late recovery generally features decreasing cough frequency or severity.
+- **D.** Correct: The paroxysmal stage is characterized by repeated severe coughing fits, sometimes with inspiratory whoop or vomiting.
 
-**Exam clue / memory trick:** Paroxysm ka matlab sudden repetitive severe episode hota hai.
+**Exam clue / memory trick:** Intense coughing paroxysms characterize the paroxysmal stage of pertussis.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/pertussis/hcp/clinical-signs/) (original practice, not previous-year provenance).
 
@@ -1505,16 +1505,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Muscle weakness proves antimicrobial resistance
 - **D.** The assessment can wait until visible deformity develops
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Silent nerve-function impairment may be present and warrants prompt review**
 
-- **A.** Galat: Pain absent hone se nerve function normal prove nahi hota.
-- **B.** Sahi: Leprosy nerves ko bina pain ke bhi damage kar sakti hai. New objective weakness ko prompt clinical assessment chahiye.
-- **C.** Galat: Weakness alone resistance establish nahi karti aur immune reaction bhi possible hai.
-- **D.** Galat: Visible deformity ka wait karna irreversible disability ka risk badhata hai.
+- **A.** Incorrect: Nerve function can worsen without pain or tenderness.
+- **B.** Correct: New weakness despite absent pain may reflect silent nerve-function impairment; document change and arrange prompt assessment to reduce disability risk.
+- **C.** Incorrect: Weakness can result from nerve inflammation or injury and does not prove antimicrobial resistance.
+- **D.** Incorrect: Waiting for deformity can miss an earlier opportunity to preserve nerve function.
 
-**Exam clue / memory trick:** Nerve assessment mein objective function pain se zyada informative ho sakta hai.
+**Exam clue / memory trick:** Leprosy-related nerve damage may be silent, so compare function over time.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/publications/i/item/9789290227595) (original practice, not previous-year provenance).
 
@@ -1531,16 +1531,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Boiled eggs
 - **D.** Freshwater crab
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Freshwater crab**
 
-- **A.** Galat: Pasteurized yogurt usual Paragonimus route nahi hai.
-- **B.** Galat: Cooked lentils lung fluke ka usual host nahi hain.
-- **C.** Galat: Boiled egg Paragonimus transmission ka documented typical source nahi.
-- **D.** Sahi: Freshwater crab infected with lung fluke larvae source ho sakta hai. Thorough cooking infection risk reduce karti hai.
+- **A.** Incorrect: Pasteurized yogurt is not the usual source of Paragonimus infection.
+- **B.** Incorrect: Cooked lentils do not transmit lung flukes through the described lifecycle.
+- **C.** Incorrect: Boiled eggs are not the characteristic transmission food.
+- **D.** Correct: Eating raw or inadequately cooked infected freshwater crab or crayfish can transmit Paragonimus larvae.
 
-**Exam clue / memory trick:** Raw crab exposure ko lung fluke se connect karo.
+**Exam clue / memory trick:** Cook freshwater crab and crayfish adequately to reduce paragonimiasis risk.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/paragonimus/hcp/clinical-overview/) (original practice, not previous-year provenance).
 
@@ -1557,16 +1557,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Natural rotavirus infection always prevents reinfection
 - **D.** A second episode proves prior treatment was harmful
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Prior infection provides incomplete protection, often reducing later disease severity**
 
-- **A.** Sahi: Rotavirus infection ke baad protection develop hoti hai lekin full sterilizing immunity nahi. Later episodes milder ho sakte hain.
-- **B.** Galat: Rotavirus immunity ko permanently abolish nahi karta.
-- **C.** Galat: Reinfection documented hai, lifelong complete protection assume nahi kar sakte.
-- **D.** Galat: Second episode previous supportive treatment ke harm ko establish nahi karta.
+- **A.** Correct: Natural rotavirus infection often provides partial immunity that can reduce severity of later infections without completely preventing them.
+- **B.** Incorrect: Rotavirus does not permanently suppress all immune responses.
+- **C.** Incorrect: Reinfection can occur despite previous natural infection.
+- **D.** Incorrect: A second episode does not prove that previous treatment caused harm.
 
-**Exam clue / memory trick:** Protection against severity and prevention of all infection are different.
+**Exam clue / memory trick:** Rotavirus reinfection is possible, and later illness can be milder.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-19-rotavirus.html) (original practice, not previous-year provenance).
 
@@ -1586,16 +1586,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Give an additional QT-prolonging antiemetic first
 - **D.** Flag cumulative arrhythmia risk for urgent prescriber and pharmacist review before administration
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Flag cumulative arrhythmia risk for urgent prescriber and pharmacist review before administration**
 
-- **A.** Galat: Infection cardiac risk ko cancel nahi karta.
-- **B.** Galat: Independent chronic medicine discontinuation se harm ho sakta hai.
-- **C.** Galat: Extra QT-prolonging medicine cumulative risk badhaye gi.
-- **D.** Sahi: Azithromycin QT risk badha sakta hai aur existing long-QT aur low potassium se risk aur badhta hai. Prescriber alternative aur electrolyte correction review kare.
+- **A.** Incorrect: Infection does not eliminate susceptibility to medication-related QT prolongation and arrhythmia.
+- **B.** Incorrect: Stopping all cardiac medicines independently may cause harm and does not safely resolve the cumulative risk.
+- **C.** Incorrect: Adding another QT-prolonging medicine could further increase risk.
+- **D.** Correct: Congenital long-QT syndrome, hypokalemia and another QT-prolonging medicine are relevant to azithromycin selection; alert prescriber and pharmacist urgently before administration for risk and treatment review.
 
-**Exam clue / memory trick:** Drug interactions aur patient-specific ECG risk ko combine karo.
+**Exam clue / memory trick:** Combine baseline QT, electrolyte and medicine risks before administering azithromycin.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/pertussis/hcp/clinical-care/index.html) (original practice, not previous-year provenance).
 
@@ -1612,16 +1612,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Thyroid gland
 - **D.** Corneal epithelium alone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Retina**
 
-- **A.** Galat: Middle ear hearing anatomy hai.
-- **B.** Sahi: Retinitis retina ki inflammatory infectious disease hai aur CMV advanced HIV mein is site ko affect kar sakta hai.
-- **C.** Galat: Thyroid endocrine gland hai, ocular disease ka target nahi.
-- **D.** Galat: Cornea eye ki anterior transparent layer hai, retina nahi.
+- **A.** Incorrect: The middle ear may be affected by other infections but is not retinitis.
+- **B.** Correct: CMV retinitis damages the retina, the light-sensitive tissue at the back of the eye, and can threaten vision.
+- **C.** Incorrect: The thyroid gland is not the affected structure in retinitis.
+- **D.** Incorrect: Retinal inflammation is not limited to corneal surface cells.
 
-**Exam clue / memory trick:** Retinitis retina ke naam se identifiable hai.
+**Exam clue / memory trick:** Retinitis affects the retina.
 
 **Clinical or academic reference:** [Direct source](https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/cytomegalovirus) (original practice, not previous-year provenance).
 
@@ -1638,16 +1638,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Antarctica and the Arctic
 - **D.** Northern Europe alone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Tropical Africa and South America**
 
-- **A.** Sahi: Yellow fever tropical Africa aur South America ke certain regions mein endemic hai.
-- **B.** Galat: New Zealand alone endemic range nahi hai.
-- **C.** Galat: Polar regions established yellow fever endemic zones nahi hain.
-- **D.** Galat: Northern Europe alone endemic range nahi hai.
+- **A.** Correct: Yellow fever is endemic in parts of tropical Africa and South America, with risk affected by local epidemiology.
+- **B.** Incorrect: New Zealand alone is not an established endemic area.
+- **C.** Incorrect: The polar regions are not typical endemic yellow fever regions.
+- **D.** Incorrect: Northern Europe is not the principal established endemic area.
 
-**Exam clue / memory trick:** Travel history mein tropical Africa aur South America important hain.
+**Exam clue / memory trick:** Endemic yellow fever transmission occurs in tropical Africa and South America.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/news-room/fact-sheets/detail/yellow-fever/) (original practice, not previous-year provenance).
 
@@ -1664,16 +1664,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Visceral leishmaniasis
 - **D.** Mucocutaneous leishmaniasis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Mucocutaneous leishmaniasis**
 
-- **A.** Galat: Filariasis lymphatic drainage ko affect karta hai aur Leishmania infection nahi hai.
-- **B.** Galat: Localized cutaneous form mainly skin ulcer banata hai.
-- **C.** Galat: Visceral form mainly internal organs jaise spleen aur liver affect karta hai.
-- **D.** Sahi: Mucocutaneous form mucous surfaces ko damage kar sakta hai, isliye nasal aur oral lesions relevant hain.
+- **A.** Incorrect: Lymphatic filariasis affects lymphatic vessels and is a different parasite infection.
+- **B.** Incorrect: Localized cutaneous leishmaniasis mainly affects skin rather than causing extensive mucosal damage.
+- **C.** Incorrect: Visceral leishmaniasis commonly affects internal organs such as the spleen and liver.
+- **D.** Correct: Mucocutaneous leishmaniasis can damage mucous membranes of the nose, mouth and throat, sometimes after prior skin infection.
 
-**Exam clue / memory trick:** Disease ke naam mein mucosal site ka clue hai.
+**Exam clue / memory trick:** Mucocutaneous leishmaniasis involves mucosal tissue damage.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/news-room/fact-sheets/detail/leishmaniasis/) (original practice, not previous-year provenance).
 
@@ -1690,16 +1690,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Type 1 reversal reaction
 - **D.** Type 1 diabetes
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Type 1 reversal reaction**
 
-- **A.** Galat: Postpartum hemorrhage delivery ke baad bleeding hai.
-- **B.** Galat: Gout urate crystals se arthritis hota hai, reversal reaction nahi.
-- **C.** Sahi: Type 1 reaction mein leprosy ke existing lesions inflamed ho sakte hain aur nerves bhi involved ho sakti hain.
-- **D.** Galat: Type 1 diabetes pancreatic beta-cell disease hai.
+- **A.** Incorrect: Postpartum hemorrhage is obstetric bleeding rather than a leprosy reaction.
+- **B.** Incorrect: Gout is usually joint inflammation caused by urate crystals.
+- **C.** Correct: A type 1 reversal reaction can inflame existing leprosy lesions and nerves as the immune response changes; prompt nerve assessment is important.
+- **D.** Incorrect: Type 1 diabetes is an autoimmune endocrine disorder, not the leprosy reaction.
 
-**Exam clue / memory trick:** Reversal reaction leprosy ka Type 1 inflammatory episode hai.
+**Exam clue / memory trick:** Type 1 reversal reactions can affect old lesions and peripheral nerve function.
 
 **Clinical or academic reference:** [Direct source](https://iris.who.int/bitstream/handle/10665/250119/9789290225256-Eng.pdf) (original practice, not previous-year provenance).
 
@@ -1716,16 +1716,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Transient passage of ingested eggs can mimic genuine infection
 - **D.** Fascioliasis cannot cause eggs in stool under any circumstance
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Transient passage of ingested eggs can mimic genuine infection**
 
-- **A.** Galat: Mature flukes immediately develop nahi hote, life cycle time leta hai.
-- **B.** Galat: Diet-related false appearance result interpretation ko affect kar sakti hai.
-- **C.** Sahi: Recently consumed infected animal liver se eggs transiently stool mein pass ho sakte hain without established infection. Clinician repeat testing after appropriate dietary interval consider kare.
-- **D.** Galat: Genuine chronic Fasciola infection mein eggs stool mein appear ho sakte hain.
+- **A.** Incorrect: Eating liver containing eggs does not immediately create mature flukes in the human biliary system.
+- **B.** Incorrect: Recent dietary intake matters when interpreting certain parasite eggs in stool.
+- **C.** Correct: Ingested eggs from infected animal liver may pass through the digestive tract without true human infection, called spurious passage; investigate with appropriate repeat testing and clinical context.
+- **D.** Incorrect: True biliary fascioliasis can produce eggs passed in stool.
 
-**Exam clue / memory trick:** Clinical confirmation must distinguish true infection from spurious egg passage.
+**Exam clue / memory trick:** Consider transient ingested-egg passage before diagnosing fascioliasis from this context.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/liver-flukes/hcp/clinical-overview-fasciola/index.html) (original practice, not previous-year provenance).
 
@@ -1742,16 +1742,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Glycosuria
 - **D.** Chyluria
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Chyluria**
 
-- **A.** Galat: Ketonuria urine ketones ko describe karta hai.
-- **B.** Galat: Hematuria urine mein blood cells ko describe karta hai.
-- **C.** Galat: Glycosuria urine mein glucose ka finding hai.
-- **D.** Sahi: Chyluria mein lymph ka chyle urine ke saath mix hota hai, jisse urine milky appear kar sakta hai.
+- **A.** Incorrect: Ketonuria means ketones in urine.
+- **B.** Incorrect: Hematuria means blood in urine.
+- **C.** Incorrect: Glycosuria means glucose in urine.
+- **D.** Correct: Chyluria is milky urine caused when lymph or chyle enters the urinary tract, which can occur with lymphatic filariasis.
 
-**Exam clue / memory trick:** Milky urine from abnormal lymphatic communication is chyluria.
+**Exam clue / memory trick:** Chyluria means chyle in urine.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/filarial-worms/hcp/clinical-overview/) (original practice, not previous-year provenance).
 
@@ -1768,16 +1768,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Tell the patient that severe allergy never matters for vaccines
 - **D.** Administer a double dose to overcome allergy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Arrange specialist travel-medicine risk assessment rather than routine administration**
 
-- **A.** Galat: Antibiotics yellow fever virus ke prevention ka substitute nahi hain.
-- **B.** Sahi: Severe egg allergy vaccination decision ko affect kar sakti hai. Travel risk aur allergy specialist assessment ke hisaab se plan banega.
-- **C.** Galat: Severe allergies ko vaccination se pehle assess karna important hai.
-- **D.** Galat: Double dose allergy risk solve nahi karti.
+- **A.** Incorrect: Antibiotics do not substitute for yellow fever vaccination.
+- **B.** Correct: Severe allergy to egg or vaccine components needs specialist risk assessment; the travel clinician considers exposure risk, contraindication and available approved options.
+- **C.** Incorrect: Severe component allergy can be a major vaccine safety concern.
+- **D.** Incorrect: Doubling the dose is unsafe and cannot overcome severe allergy.
 
-**Exam clue / memory trick:** Vaccine indication ke saath contraindications bhi review karo.
+**Exam clue / memory trick:** Severe egg allergy requires specialist yellow fever vaccine risk review.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/news-room/fact-sheets/detail/yellow-fever/) (original practice, not previous-year provenance).
 
@@ -1794,16 +1794,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** The brief improvement excludes serious illness
 - **D.** Severe yellow fever is possible and urgent hospital assessment is necessary
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Severe yellow fever is possible and urgent hospital assessment is necessary**
 
-- **A.** Galat: Jaundice liver involvement ka sign hai, simple allergy ka typical result nahi.
-- **B.** Galat: Yellow fever systemic organ injury cause kar sakti hai.
-- **C.** Galat: Temporary improvement severe second phase exclude nahi karti.
-- **D.** Sahi: Yellow fever severe phase recurrent fever, jaundice aur hemorrhage ke saath appear ho sakti hai. Organ failure risk ke liye urgent hospital care chahiye.
+- **A.** Incorrect: Jaundice plus renewed fever and gastrointestinal bleeding can indicate severe systemic infection, not simply allergy.
+- **B.** Incorrect: Yellow fever ranges from mild to severe illness and can cause liver injury and hemorrhage.
+- **C.** Incorrect: A brief apparent recovery can precede a severe toxic phase.
+- **D.** Correct: The described biphasic illness after relevant travel raises concern for severe yellow fever; arrange urgent hospital assessment and appropriate public health measures.
 
-**Exam clue / memory trick:** Transient recovery ke baad jaundice aur bleeding severe-phase clue hain.
+**Exam clue / memory trick:** Recurrent fever, jaundice and bleeding after initial improvement can indicate severe yellow fever.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/news-room/fact-sheets/detail/yellow-fever/) (original practice, not previous-year provenance).
 
@@ -1820,16 +1820,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Acute recovery guarantees lifelong absence of organisms
 - **D.** Serological follow-up is useful only during the first hour of fever
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Pre-existing valvular disease increases risk of chronic Q fever complications**
 
-- **A.** Galat: Prosthetic valve endocarditis risk eliminate nahi karta.
-- **B.** Sahi: Valve abnormality chronic Q fever ka risk factor hai, isliye targeted follow-up specialist ko delayed disease detect karne mein help karta hai.
-- **C.** Galat: Acute recovery future chronic infection exclude nahi karti.
-- **D.** Galat: Serology follow-up acute illness ke baad bhi important ho sakti hai.
+- **A.** Incorrect: Prosthetic valves can increase, rather than eliminate, risk of persistent focal Q fever infection.
+- **B.** Correct: Underlying valvular disease or prosthetic material can increase risk of chronic Q fever endocarditis; scheduled serological and clinical follow-up helps identify complications.
+- **C.** Incorrect: Symptom resolution after acute infection does not guarantee later complications will not develop.
+- **D.** Incorrect: Serological monitoring can be valuable over an extended period in high-risk patients.
 
-**Exam clue / memory trick:** Q fever follow-up is risk-based, particularly with valvular disease.
+**Exam clue / memory trick:** Valvular disease makes Q fever follow-up particularly important.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/q-fever/hcp/clinical-signs/) (original practice, not previous-year provenance).
 
@@ -1846,16 +1846,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Transmission of VZV can cause primary varicella in a susceptible contact
 - **D.** Transmission occurs only if the contact has already had shingles
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Transmission of VZV can cause primary varicella in a susceptible contact**
 
-- **A.** Galat: Shingles latent virus reactivation hai, direct contact se primary disease chickenpox hota hai.
-- **B.** Galat: Dono same VZV ke different manifestations hain.
-- **C.** Sahi: Shingles lesion se VZV susceptible person ko transmit ho sakta hai aur primary infection chickenpox hota hai.
-- **D.** Galat: Prior shingles transmission ke liye required nahi hai.
+- **A.** Incorrect: Shingles results from later viral reactivation, not the usual immediate illness after primary exposure.
+- **B.** Incorrect: Chickenpox and shingles are caused by the same varicella-zoster virus.
+- **C.** Correct: A susceptible person exposed to infectious zoster lesions may acquire primary VZV infection, resulting in chickenpox rather than immediate shingles.
+- **D.** Incorrect: Previous shingles is not required for transmission to a susceptible person.
 
-**Exam clue / memory trick:** Susceptible contact mein primary VZV aur reactivation ka difference yaad rakho.
+**Exam clue / memory trick:** Zoster can transmit VZV and cause chickenpox in a susceptible contact.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-23-zoster.html) (original practice, not previous-year provenance).
 
@@ -1872,16 +1872,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Chronic intestinal pinworm confined to the colon
 - **D.** Uncomplicated stable lung infection alone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Cerebral paragonimiasis from ectopic fluke involvement**
 
-- **A.** Sahi: Paragonimus occasionally CNS tak involve kar sakta hai, jisse seizures aur focal neurological signs ho sakte hain. Urgent assessment essential hai.
-- **B.** Galat: New seizure and unilateral weakness neurological emergency signs hain.
-- **C.** Galat: Intestinal pinworm confined to colon CNS lesions explain nahi karta.
-- **D.** Galat: Lung infection alone focal neurologic deficits explain nahi karta.
+- **A.** Correct: Paragonimus can occasionally involve ectopic sites such as the central nervous system. New seizure and focal weakness need urgent neurological assessment for this and other causes.
+- **B.** Incorrect: A seizure and new unilateral weakness are not routine findings that can be ignored.
+- **C.** Incorrect: Pinworms confined to the intestine do not explain this focal neurological pattern.
+- **D.** Incorrect: Stable lung disease alone cannot explain new focal neurological signs.
 
-**Exam clue / memory trick:** A parasitic infection with a usual lung site can rarely involve the brain.
+**Exam clue / memory trick:** Consider cerebral paragonimiasis when a patient with lung flukes develops neurological deficits.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/paragonimus/hcp/clinical-overview/) (original practice, not previous-year provenance).
 
@@ -1898,16 +1898,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Vaccination is not completely protective, so safe water precautions remain important
 - **D.** Vaccination prevents every enteric pathogen
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Vaccination is not completely protective, so safe water precautions remain important**
 
-- **A.** Galat: Vaccination fecal-oral contamination ko physically prevent nahi karta.
-- **B.** Galat: Vaccination preventive hai, active infection ka treatment nahi.
-- **C.** Sahi: Typhoid vaccine risk reduce karta hai lekin complete protection nahi deta. Safe water, safe food aur hand hygiene still necessary hain.
-- **D.** Galat: Other enteric pathogens ke liye separate risks hain.
+- **A.** Incorrect: Hand hygiene remains important for preventing typhoid and other enteric infections.
+- **B.** Incorrect: Vaccination is preventive and does not treat active infection after exposure.
+- **C.** Correct: Typhoid vaccines provide incomplete protection; safe food, treated water and hand hygiene remain necessary.
+- **D.** Incorrect: Typhoid vaccination does not protect against every enteric pathogen.
 
-**Exam clue / memory trick:** Vaccination plus exposure prevention ek saath kaam karte hain.
+**Exam clue / memory trick:** Vaccination does not replace safe food and water precautions.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/typhoid-and-paratyphoid-fever.html) (original practice, not previous-year provenance).
 
@@ -1924,16 +1924,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Negative serum antibody definitively excludes ocular toxocariasis
 - **D.** The child cannot have tissue larvae unless adult worms are found in stool
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. A low or absent serum antibody response can occur in ocular disease**
 
-- **A.** Galat: Conjunctivitis eye surface disease hai, retinal granuloma ka diagnosis nahi.
-- **B.** Sahi: Ocular toxocariasis localized ho sakti hai aur serum antibodies low ya absent reh sakti hain. Ophthalmology specialist clinical findings aur appropriate diagnostic evidence review kare.
-- **C.** Galat: Negative serum serology alone localized ocular disease exclude nahi karti.
-- **D.** Galat: Human infection mein larvae tissue migrate karte hain aur egg-producing adult worms stool mein nahi hote.
+- **A.** Incorrect: Retinal granulomatous inflammation has several possible causes and is not simply bacterial conjunctivitis.
+- **B.** Correct: Ocular toxocariasis may occur with a low or negative systemic antibody response because involvement can be limited to the eye; seek specialist evaluation.
+- **C.** Incorrect: A negative serum antibody result does not definitively exclude ocular disease.
+- **D.** Incorrect: Humans are accidental hosts; tissue larvae can cause disease without adult intestinal worms or stool eggs.
 
-**Exam clue / memory trick:** Localized ocular parasite disease can yield a weak systemic antibody response.
+**Exam clue / memory trick:** Ocular toxocariasis may have negative serum antibody testing.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/toxocariasis/hcp/clinical-overview/index.html) (original practice, not previous-year provenance).
 
@@ -1950,16 +1950,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** IgM
 - **D.** IgE
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. IgM**
 
-- **A.** Galat: IgD acute hantavirus diagnosis ka routine marker nahi.
-- **B.** Galat: Secretory IgA mucosal immunity mein important hai, acute diagnosis ke liye specific IgM test preferred hai.
-- **C.** Sahi: Acute hantavirus infection mein specific IgM detection diagnostic evidence ho sakta hai.
-- **D.** Galat: IgE allergy aur helminth responses se commonly related hai.
+- **A.** Incorrect: IgD is not the standard acute hantavirus serological marker.
+- **B.** Incorrect: Secretory IgA alone is not the usual diagnostic test for acute hantavirus illness.
+- **C.** Correct: Hantavirus-specific IgM supports recent infection when interpreted with clinical features and appropriate laboratory testing.
+- **D.** Incorrect: IgE is mainly associated with allergy and certain parasitic immune responses, rather than the standard acute hantavirus marker.
 
-**Exam clue / memory trick:** Acute infection ke liye pathogen-specific IgM ka role yaad rakho.
+**Exam clue / memory trick:** Hantavirus-specific IgM can support diagnosis of acute infection.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/hantavirus/hcp/clinical-overview/hps.html) (original practice, not previous-year provenance).
 
@@ -1976,16 +1976,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** A painless residual scar
 - **D.** Uncomplicated postherpetic neuralgia
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Type 2 erythema nodosum leprosum**
 
-- **A.** Sahi: ENL mein new painful nodules aur systemic fever typical ho sakte hain. Clinical assessment reaction severity aur organ involvement check karti hai.
-- **B.** Galat: Type 1 mein mainly existing leprosy lesions inflame hote hain, jo is pattern se less consistent hai.
-- **C.** Galat: Residual scar fever aur tender new lesions explain nahi karta.
-- **D.** Galat: Postherpetic neuralgia persistent nerve pain hai, new inflammatory nodules nahi.
+- **A.** Correct: Type 2 reaction, erythema nodosum leprosum, may cause tender new nodules and systemic fever or malaise in multibacillary disease.
+- **B.** Incorrect: Type 1 reaction more typically inflames existing lesions; new tender nodules and systemic features favor ENL in the stated case.
+- **C.** Incorrect: A residual scar does not explain sudden tender nodules and systemic symptoms.
+- **D.** Incorrect: Postherpetic neuralgia is persistent neuropathic pain after zoster and not a leprosy reaction.
 
-**Exam clue / memory trick:** Old plaques versus new tender nodules se reaction type distinguish karo.
+**Exam clue / memory trick:** Tender new nodules with systemic symptoms in multibacillary leprosy suggest ENL.
 
 **Clinical or academic reference:** [Direct source](https://iris.who.int/bitstream/handle/10665/250119/9789290225256-Eng.pdf) (original practice, not previous-year provenance).
 
@@ -2002,16 +2002,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Uncomplicated intestinal strongyloidiasis
 - **D.** Disseminated strongyloidiasis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Disseminated strongyloidiasis**
 
-- **A.** Galat: Hyperinfection mein accelerated gut-lung cycle hota hai, lekin extra-route organ invasion dissemination ko define karta hai.
-- **B.** Galat: Taeniasis adult Taenia ka gut infection hai aur Strongyloides larvae se unrelated hai.
-- **C.** Galat: Uncomplicated intestinal infection CNS larvae ko explain nahi karta.
-- **D.** Sahi: Larvae usual gut-lung cycle se bahar CNS jaise organ tak migrate karein toh disseminated disease hoti hai. Is situation mein urgent specialist treatment chahiye.
+- **A.** Incorrect: Hyperinfection accelerates the normal gut-lung autoinfection route, whereas larvae detected outside that usual route indicate wider dissemination.
+- **B.** Incorrect: Taeniasis is a different tapeworm infection.
+- **C.** Incorrect: Uncomplicated intestinal strongyloidiasis does not explain larvae in cerebrospinal fluid.
+- **D.** Correct: Larvae in an organ outside the usual gastrointestinal-pulmonary migration route indicate disseminated strongyloidiasis, requiring urgent specialist care.
 
-**Exam clue / memory trick:** Usual migration route se bahar larvae dissemination ka clue hain.
+**Exam clue / memory trick:** Strongyloides larvae outside the usual gut-lung route indicate dissemination.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/strongyloides/hcp/clinical-overview/) (original practice, not previous-year provenance).
 
@@ -2028,16 +2028,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Orange tears prove renal failure in every case
 - **D.** Use additional eye medication without assessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Soft lenses may become permanently stained, so discuss temporary alternatives**
 
-- **A.** Sahi: Rifampicin tears ko orange discolor kar sakta hai aur soft lenses permanently stain ho sakte hain. Temporary alternatives discuss karne chahiye.
-- **B.** Galat: Expected harmless discoloration ke liye prescribed regimen independently stop nahi karna chahiye.
-- **C.** Galat: Orange tears alone renal failure prove nahi karti.
-- **D.** Galat: Extra eye medicine without indication unnecessary risk hai.
+- **A.** Correct: Rifampicin can discolor body fluids, including tears, and may permanently stain soft contact lenses; discuss safe alternatives without stopping prescribed therapy.
+- **B.** Incorrect: Expected discoloration alone is not a reason to stop prescribed TB or other rifampicin treatment.
+- **C.** Incorrect: Orange-colored tears can be an expected medication effect and do not automatically indicate renal failure.
+- **D.** Incorrect: Additional eye medicine should not be started merely for expected color change.
 
-**Exam clue / memory trick:** Harmless rifamycin discoloration ka practical impact soft lenses par ho sakta hai.
+**Exam clue / memory trick:** Rifampicin may permanently stain soft contact lenses through discolored tears.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/tb/hcp/treatment/adverse-events.html) (original practice, not previous-year provenance).
 
@@ -2054,16 +2054,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Hair shafts
 - **D.** Urinary bladder lumen
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Striated skeletal muscle**
 
-- **A.** Galat: Dental enamel hard nonliving tissue hai aur usual larval site nahi.
-- **B.** Sahi: Trichinella larvae striated muscle cells mein persist kar sakte hain.
-- **C.** Galat: Hair shafts larval persistence ka principal site nahi.
-- **D.** Galat: Bladder lumen Trichinella larvae ka main tissue destination nahi.
+- **A.** Incorrect: Dental enamel is not the characteristic persistent larval tissue.
+- **B.** Correct: Trichinella larvae migrate to striated skeletal muscle and can persist within muscle tissue.
+- **C.** Incorrect: Hair shafts do not serve as the major persistent larval habitat.
+- **D.** Incorrect: The bladder lumen is not the usual Trichinella larval site.
 
-**Exam clue / memory trick:** Muscle phase larval migration ke baad aati hai.
+**Exam clue / memory trick:** Trichinella larvae persist in striated skeletal muscle.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/trichinellosis/hcp/clinical-overview/index.html) (original practice, not previous-year provenance).
 
@@ -2080,16 +2080,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Cutaneous rabies
 - **D.** Latent hepatitis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Paralytic rabies**
 
-- **A.** Sahi: Paralytic rabies mein progressive weakness aur paralysis prominent ho sakte hain.
-- **B.** Galat: Enteric rabies recognized neurological presentation nahi hai.
-- **C.** Galat: Cutaneous rabies typical clinical classification nahi hai.
-- **D.** Galat: Latent hepatitis liver-related term hai aur rabies form nahi.
+- **A.** Correct: Paralytic rabies may present with progressive weakness and paralysis rather than the agitation characteristic of furious rabies.
+- **B.** Incorrect: Enteric rabies is not a recognized principal clinical form in this context.
+- **C.** Incorrect: Cutaneous rabies is not the described progressive paralytic form.
+- **D.** Incorrect: Hepatitis is liver inflammation and unrelated to the named rabies phenotype.
 
-**Exam clue / memory trick:** Rabies hamesha agitation ke saath nahi hoti.
+**Exam clue / memory trick:** Paralytic rabies can present mainly with progressive paralysis.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/rabies.html) (original practice, not previous-year provenance).
 
@@ -2109,16 +2109,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Reduced hearing alone
 - **D.** Reduced central visual acuity
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Reduced central visual acuity**
 
-- **A.** Galat: Knee swelling unrelated joint sign hai.
-- **B.** Galat: Smell change retina lesion ke direct local effect ko represent nahi karta.
-- **C.** Galat: Hearing inner ear pathways se related hai, macula se nahi.
-- **D.** Sahi: Macula central detailed vision ke liye important hai. CMV lesion near macula central acuity compromise kar sakta hai.
+- **A.** Incorrect: Knee swelling is not a typical consequence of macular retinal involvement.
+- **B.** Incorrect: Loss of smell does not indicate impaired central retinal function.
+- **C.** Incorrect: Hearing loss is not the relevant sensory change in macular disease.
+- **D.** Correct: The macula is important for detailed central vision, so disease near it can reduce visual acuity and needs prompt ophthalmic review.
 
-**Exam clue / memory trick:** Macular lesion central vision ko threaten karta hai.
+**Exam clue / memory trick:** CMV retinitis near the macula can threaten central vision.
 
 **Clinical or academic reference:** [Direct source](https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/cytomegalovirus) (original practice, not previous-year provenance).
 
@@ -2135,16 +2135,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Chronic Chagas cardiomyopathy with arrhythmia risk
 - **D.** Simple post-infectious fatigue with no cardiac implication
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Chronic Chagas cardiomyopathy with arrhythmia risk**
 
-- **A.** Galat: Vaccine effect is syndrome ka relevant explanation nahi.
-- **B.** Galat: Tapeworm atrium migration yeh established T. cruzi complication explain nahi karta.
-- **C.** Sahi: Chronic Chagas heart muscle aur conduction system damage kar sakti hai. Syncope aur heart failure urgent cardiac assessment warrant karte hain.
-- **D.** Galat: Conduction defects aur syncope ko harmless fatigue maana unsafe hai.
+- **A.** Incorrect: The symptoms are not an expected vaccine effect and need cardiac assessment.
+- **B.** Incorrect: Tapeworm migration is not the mechanism of chronic T. cruzi-related heart disease.
+- **C.** Correct: Chronic Chagas disease can injure the myocardium and electrical conduction system, causing arrhythmias, syncope and heart failure; urgent cardiac assessment is appropriate.
+- **D.** Incorrect: Conduction defects and progressive heart failure are more concerning than uncomplicated fatigue.
 
-**Exam clue / memory trick:** Chagas chronic infection can present years later with serious cardiac manifestations.
+**Exam clue / memory trick:** Chronic Chagas cardiomyopathy can produce serious rhythm and heart-failure complications.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/news-room/fact-sheets/detail/chagas-disease-%28american-trypanosomiasis%29) (original practice, not previous-year provenance).
 
@@ -2161,16 +2161,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Assume the entry requirement eliminates all medical contraindications
 - **D.** Administer live vaccine without assessing immune status
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Refer for specialist assessment of vaccination contraindication, exposure risk and travel alternatives**
 
-- **A.** Sahi: Severe immunodeficiency live yellow fever vaccine contraindication ho sakti hai. Specialist travel necessity, infection exposure, documentation aur safer alternatives evaluate kare.
-- **B.** Galat: Unsupervised dose reduction risk ko reliable manner mein solve nahi karti.
-- **C.** Galat: Entry rules medical contraindication ko override nahi karte.
-- **D.** Galat: Immune status ignore karne se live vaccine-related serious risk ho sakta hai.
+- **A.** Correct: Severe immunodeficiency may contraindicate a live yellow fever vaccine. Specialist travel advice should assess medical eligibility, exposure, travel changes and any documentation options.
+- **B.** Incorrect: A self-selected partial dose cannot establish vaccine safety in severe immunodeficiency.
+- **C.** Incorrect: An entry requirement does not override medical contraindications.
+- **D.** Incorrect: Live vaccine use without immune-status review may cause serious harm.
 
-**Exam clue / memory trick:** Travel rules aur clinical vaccine safety ko separately assess karo.
+**Exam clue / memory trick:** Severe immunodeficiency requires individualized specialist yellow fever travel planning.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/news-room/fact-sheets/detail/yellow-fever/) (original practice, not previous-year provenance).
 
@@ -2187,16 +2187,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Serology has limited diagnostic value in localized cutaneous disease
 - **D.** All cutaneous leishmaniasis is caused by filarial worms
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Serology has limited diagnostic value in localized cutaneous disease**
 
-- **A.** Galat: Negative infection test se malignancy prove nahi hoti, ulcer ke aur causes assess honge.
-- **B.** Galat: Serology every lesion ko reliably detect nahi karti.
-- **C.** Sahi: Localized cutaneous leishmaniasis mein serological response reliable nahi hota. Lesion assessment aur parasitological test important hote hain.
-- **D.** Galat: Leishmania protozoa hain, filarial worms nahi.
+- **A.** Incorrect: A negative antibody test does not diagnose malignancy.
+- **B.** Incorrect: Serological sensitivity varies, particularly for localized cutaneous disease.
+- **C.** Correct: Serology is often less useful in localized cutaneous leishmaniasis; appropriate lesion sampling and specialist tests may be required.
+- **D.** Incorrect: Cutaneous leishmaniasis is caused by protozoa, not filarial worms.
 
-**Exam clue / memory trick:** Localized skin disease aur systemic serology ki limitations yaad rakho.
+**Exam clue / memory trick:** Negative serology alone cannot exclude localized cutaneous leishmaniasis.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/news-room/fact-sheets/detail/leishmaniasis/) (original practice, not previous-year provenance).
 
@@ -2213,16 +2213,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Mild thirst alone proves encephalitis
 - **D.** Absence of rash excludes Nipah
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. New neurological deterioration in the exposure context**
 
-- **A.** Galat: Normal skin colour CNS stability prove nahi karta.
-- **B.** Sahi: Nipah neurological disease confusion aur encephalitis ke roop mein develop ho sakti hai. Exposure context ke saath neurological worsening urgent hai.
-- **C.** Galat: Thirst isolated finding hai aur encephalitis prove nahi karti.
-- **D.** Galat: Nipah mein rash mandatory feature nahi hai.
+- **A.** Incorrect: Apparently normal skin does not provide reassurance about brain function.
+- **B.** Correct: Progressive confusion or other neurological decline with compatible exposure raises concern for encephalitis, including possible Nipah; alert clinical and infection control teams urgently.
+- **C.** Incorrect: Thirst alone is nonspecific and does not establish encephalitis.
+- **D.** Incorrect: A rash is not required for Nipah illness.
 
-**Exam clue / memory trick:** Exposure aur neurological changes ko combine karke concern escalate karo.
+**Exam clue / memory trick:** New neurological deterioration in a Nipah exposure setting warrants urgent escalation.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/news-room/fact-sheets/detail/nipah-virus) (original practice, not previous-year provenance).
 
@@ -2239,16 +2239,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** A purely localized tick-bite reaction
 - **D.** Simple isolated heat rash
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Biphasic tick-borne encephalitis**
 
-- **A.** Sahi: TBE ka first febrile phase ke baad interval aur neuroinvasive phase ho sakta hai. Meningitic signs urgent evaluation demand karte hain.
-- **B.** Galat: Hookworm anemia chronic nutritional problem ho sakti hai, acute neuroinvasion nahi.
-- **C.** Galat: Localized bite reaction usually CNS signs produce nahi karta.
-- **D.** Galat: Heat rash neck stiffness aur biphasic fever explain nahi karta.
+- **A.** Correct: Tick-borne encephalitis can have a first febrile phase, a temporary recovery interval and a second phase involving the central nervous system.
+- **B.** Incorrect: Hookworm-related anemia has a different clinical pattern and transmission mechanism.
+- **C.** Incorrect: Local tick-bite inflammation does not explain subsequent meningitic signs.
+- **D.** Incorrect: Heat rash does not cause the described biphasic neurological illness.
 
-**Exam clue / memory trick:** Fever-free interval ke baad neurological signs TBE differential mein useful hain.
+**Exam clue / memory trick:** TBE can have two phases separated by a symptom-free interval.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/tick-borne-encephalitis/hcp/clinical-signs/index.html) (original practice, not previous-year provenance).
 
@@ -2265,16 +2265,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Trypanosoma cruzi
 - **D.** Entamoeba histolytica
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Trypanosoma cruzi**
 
-- **A.** Galat: L. donovani visceral leishmaniasis cause kar sakta hai.
-- **B.** Galat: T. brucei gambiense African sleeping sickness se associated hai.
-- **C.** Sahi: T. cruzi Chagas disease yani American trypanosomiasis ka causative protozoan hai.
-- **D.** Galat: E. histolytica amoebiasis ka agent hai.
+- **A.** Incorrect: Leishmania donovani causes visceral leishmaniasis.
+- **B.** Incorrect: Trypanosoma brucei gambiense causes one form of African trypanosomiasis.
+- **C.** Correct: Trypanosoma cruzi causes American trypanosomiasis, also called Chagas disease.
+- **D.** Incorrect: Entamoeba histolytica causes amoebiasis.
 
-**Exam clue / memory trick:** American trypanosomiasis ko T. cruzi se pair karo.
+**Exam clue / memory trick:** American trypanosomiasis is caused by T. cruzi.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/news-room/fact-sheets/detail/chagas-disease-%28american-trypanosomiasis%29) (original practice, not previous-year provenance).
 
@@ -2291,16 +2291,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Bile ducts
 - **D.** Bladder urothelium
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Bile ducts**
 
-- **A.** Galat: Hair follicles skin structures hain, biliary fluke location nahi.
-- **B.** Galat: Pleural cavity usual chronic Fasciola habitat nahi.
-- **C.** Sahi: Adult Fasciola bile ducts mein rehte hain aur chronic biliary symptoms cause kar sakte hain.
-- **D.** Galat: Bladder urothelium urogenital parasites se related possible site hai, Fasciola adult ka nahi.
+- **A.** Incorrect: Adult Fasciola flukes do not normally inhabit hair follicles.
+- **B.** Incorrect: The pleural cavity alone is not the usual chronic habitat.
+- **C.** Correct: Mature Fasciola flukes commonly live in the biliary ducts during established chronic infection.
+- **D.** Incorrect: The bladder is the characteristic site for some other parasites, not usual adult Fasciola.
 
-**Exam clue / memory trick:** Adult liver fluke ka characteristic site bile ducts hai.
+**Exam clue / memory trick:** Chronic Fasciola flukes inhabit bile ducts.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/liver-flukes/hcp/clinical-overview-fasciola/index.html) (original practice, not previous-year provenance).
 
@@ -2317,16 +2317,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Large bowel lumen
 - **D.** Lymphatic vessels
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Lymphatic vessels**
 
-- **A.** Galat: Bronchi respiratory passages hain, adult lymphatic filaria ka usual habitat nahi.
-- **B.** Galat: Bile ducts liver aur intestine ke beech bile carry karte hain.
-- **C.** Galat: Large bowel intestinal parasites ka habitat ho sakta hai, lymphatic filaria ka nahi.
-- **D.** Sahi: Adult filarial worms lymphatic vessels mein rehte hain aur lymph flow ko disturb kar sakte hain.
+- **A.** Incorrect: The bronchial lumen is not the typical habitat of adult lymphatic filarial worms.
+- **B.** Incorrect: The bile ducts are associated with liver flukes rather than adult lymphatic filariae.
+- **C.** Incorrect: The large bowel is not the principal adult worm site.
+- **D.** Correct: Adult lymphatic filarial worms live mainly in lymphatic vessels and may interfere with lymph drainage.
 
-**Exam clue / memory trick:** Adult worm ke habitat ko disease ke naam se jodo.
+**Exam clue / memory trick:** Adult lymphatic filarial worms inhabit lymphatic vessels.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/news-room/fact-sheets/detail/lymphatic-filariasis) (original practice, not previous-year provenance).
 
@@ -2343,16 +2343,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Enterobiasis confined to the perianal skin
 - **D.** Female genital schistosomiasis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Female genital schistosomiasis**
 
-- **A.** Galat: Cutaneous larva migrans skin mein itchy tracks banata hai, genital mucosal nodules nahi.
-- **B.** Galat: Adult intestinal Taenia mainly gut lumen mein rehta hai aur yeh genital lesion pattern typical nahi.
-- **C.** Galat: Perianal pinworm limited itching kar sakta hai, lekin exposure aur nodules ka better explanation genital schistosomiasis hai.
-- **D.** Sahi: Urogenital Schistosoma eggs genital tissue mein inflammation aur lesions bana sakte hain. Isliye specialist assessment zaroori hai.
+- **A.** Incorrect: Cutaneous larva migrans usually causes a superficial migrating itchy skin lesion.
+- **B.** Incorrect: Intestinal taeniasis does not characteristically cause genital mucosal egg-related lesions.
+- **C.** Incorrect: Enterobiasis causes perianal itching and does not best explain this exposure and lesion pattern.
+- **D.** Correct: Female genital schistosomiasis can occur when schistosome eggs cause genital tissue inflammation and lesions; assess this alongside infections and other gynecologic pathology.
 
-**Exam clue / memory trick:** Endemic freshwater exposure ke saath genital symptoms ko ignore mat karo.
+**Exam clue / memory trick:** Genital lesions and bleeding after relevant freshwater exposure can suggest female genital schistosomiasis.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/news-room/fact-sheets/detail/schistosomiasis) (original practice, not previous-year provenance).
 
@@ -2369,16 +2369,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** It rapidly generates permanent memory T cells
 - **D.** It removes all intracellular toxin in seconds
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. It neutralizes circulating toxin but not toxin already fixed to tissue**
 
-- **A.** Galat: Antibiotics organism clearance ke liye separate role rakhte hain.
-- **B.** Sahi: Antitoxin free circulating toxin ko bind kar sakta hai, lekin tissue se fixed toxin ko reverse nahi karta. Isliye early use important hai aur cardiac support continue hota hai.
-- **C.** Galat: Antitoxin passive antibody therapy hai, immediate memory T-cell generation nahi.
-- **D.** Galat: Intracellular ya fixed toxin instantly remove nahi hota.
+- **A.** Incorrect: Antitoxin is not an antibiotic and does not eradicate diphtheria bacteria.
+- **B.** Correct: Diphtheria antitoxin neutralizes toxin still circulating but cannot undo toxin already bound to tissue; early administration can limit further injury alongside antibiotics and supportive care.
+- **C.** Incorrect: Antitoxin supplies antibodies rather than instantly generating permanent T-cell memory.
+- **D.** Incorrect: Antitoxin cannot remove toxin already fixed inside affected tissues or immediately reverse injury.
 
-**Exam clue / memory trick:** Circulating toxin aur tissue-bound toxin ka difference samjho.
+**Exam clue / memory trick:** Diphtheria antitoxin neutralizes unbound toxin, not established tissue-bound toxicity.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-7-diphtheria.html) (original practice, not previous-year provenance).
 
@@ -2395,16 +2395,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Uncomplicated allergic rhinitis
 - **D.** Hantavirus pulmonary syndrome
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Hantavirus pulmonary syndrome**
 
-- **A.** Galat: Sinusitis upper airway disease hai aur yeh acute systemic context fit nahi karta.
-- **B.** Galat: Pinworm perianal itching se associated hai, pulmonary edema se nahi.
-- **C.** Galat: Allergic rhinitis fever aur pulmonary edema ka usual explanation nahi.
-- **D.** Sahi: Rodent exposure aur acute respiratory deterioration ka combination HPS ko raise karta hai. Urgent assessment aur testing chahiye.
+- **A.** Incorrect: Chronic sinusitis does not explain sudden progressive respiratory compromise with pulmonary edema following rodent exposure.
+- **B.** Incorrect: Pinworms do not cause this acute cardiopulmonary syndrome.
+- **C.** Incorrect: Allergic rhinitis would not adequately explain severe bilateral pulmonary edema.
+- **D.** Correct: Hantavirus pulmonary syndrome should be considered in compatible rodent exposure followed by rapidly worsening respiratory illness; urgent hospital care is needed.
 
-**Exam clue / memory trick:** Rodent exposure plus new lung failure ek concerning combination hai.
+**Exam clue / memory trick:** Rodent exposure plus acute pulmonary edema and hypoxemia raises concern for hantavirus pulmonary syndrome.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/hantavirus/hcp/clinical-overview/hps.html) (original practice, not previous-year provenance).
 
@@ -2421,16 +2421,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Brucella melitensis
 - **D.** Orientia tsutsugamushi
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Coxiella burnetii**
 
-- **A.** Sahi: Coxiella burnetii acute aur chronic Q fever cause karta hai.
-- **B.** Galat: Bordetella pertussis whooping cough cause karta hai.
-- **C.** Galat: Brucella melitensis brucellosis se related hai.
-- **D.** Galat: Orientia scrub typhus cause karti hai.
+- **A.** Correct: Coxiella burnetii is the bacterium responsible for Q fever.
+- **B.** Incorrect: Bordetella pertussis causes whooping cough.
+- **C.** Incorrect: Brucella melitensis causes brucellosis.
+- **D.** Incorrect: Orientia tsutsugamushi causes scrub typhus.
 
-**Exam clue / memory trick:** Q fever aur Coxiella burnetii ko match karo.
+**Exam clue / memory trick:** Q fever is caused by Coxiella burnetii.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/q-fever/hcp/clinical-signs/) (original practice, not previous-year provenance).
 
@@ -2447,16 +2447,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Malaria merozoites in erythrocytes
 - **D.** Adult tapeworm segments in stool
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Microfilariae migrating through tissues**
 
-- **A.** Sahi: Onchocerca microfilariae skin aur eye tissues mein move karte hain. Inke death se inflammatory reaction hoti hai.
-- **B.** Galat: Giardia intestine infect karta hai aur skin microfilarial inflammation nahi banata.
-- **C.** Galat: Malaria merozoites RBC infect karte hain aur characteristic nodules explain nahi karte.
-- **D.** Galat: Tapeworm segments gut infection ka clue hain, is skin syndrome ka mechanism nahi.
+- **A.** Correct: Migrating and dying Onchocerca microfilariae trigger much of the inflammatory skin and eye damage, while adult worms may form subcutaneous nodules.
+- **B.** Incorrect: Giardia cysts cause intestinal infection and are not the stage producing this skin disease.
+- **C.** Incorrect: Malaria merozoites infect red cells and are unrelated to onchocerciasis skin inflammation.
+- **D.** Incorrect: Taenia proglottids are intestinal worm segments rather than migrating microfilariae.
 
-**Exam clue / memory trick:** Onchocerciasis symptoms ko tissue microfilariae se connect karo.
+**Exam clue / memory trick:** Onchocerca microfilariae primarily cause the inflammatory skin symptoms.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/news-room/fact-sheets/detail/onchocerciasis) (original practice, not previous-year provenance).
 
@@ -2473,16 +2473,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Microfilariae
 - **D.** Proglottids
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Proglottids**
 
-- **A.** Galat: Sporozoite malaria jaise protozoan ke life cycle ka stage hai.
-- **B.** Galat: Oocysts kuch protozoa ke reproductive forms hain.
-- **C.** Galat: Microfilariae filarial worms ke immature forms hain, tapeworm segments nahi.
-- **D.** Sahi: Adult tapeworm ki chain jaise body mein segments hote hain, jinhe proglottids kehte hain.
+- **A.** Incorrect: Sporozoites are infective stages of certain protozoan parasites, not adult tapeworm segments.
+- **B.** Incorrect: Oocysts are reproductive or environmentally resistant stages of some protozoa.
+- **C.** Incorrect: Microfilariae are immature filarial worms.
+- **D.** Correct: Proglottids are the detachable segments of an adult tapeworm and may contain eggs.
 
-**Exam clue / memory trick:** Tapeworm segment ka technical naam proglottid hai.
+**Exam clue / memory trick:** Taenia tapeworm segments are proglottids.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/taeniasis/hcp/clinical-overview/) (original practice, not previous-year provenance).
 
@@ -2499,16 +2499,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Free air under the diaphragm as the typical pattern
 - **D.** Isolated healed rib fracture
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Diffuse bilateral ground-glass infiltrates**
 
-- **A.** Galat: Gallstone biliary tract finding hai.
-- **B.** Sahi: PCP mein bilateral diffuse ground-glass pattern common hai, although diagnosis requires clinical and microbiological assessment.
-- **C.** Galat: Free air abdomen mein perforation suggest kar sakta hai, PCP pattern nahi.
-- **D.** Galat: Rib fracture bone injury hai, PCP imaging pattern nahi.
+- **A.** Incorrect: A gallstone is an abdominal finding unrelated to the usual PCP lung imaging pattern.
+- **B.** Correct: PCP frequently causes diffuse bilateral ground-glass opacities or infiltrates, although imaging can be atypical or initially normal.
+- **C.** Incorrect: Free air under the diaphragm suggests perforation or other abdominal causes rather than typical PCP.
+- **D.** Incorrect: A healed rib fracture does not establish the expected pulmonary pattern.
 
-**Exam clue / memory trick:** Diffuse ground-glass pattern ko PCP differential se jodo.
+**Exam clue / memory trick:** Diffuse bilateral ground-glass changes are commonly associated with PCP.
 
 **Clinical or academic reference:** [Direct source](https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/pneumocystis) (original practice, not previous-year provenance).
 
@@ -2525,16 +2525,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Documented negative post-treatment cultures as required
 - **D.** A negative influenza swab
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Documented negative post-treatment cultures as required**
 
-- **A.** Galat: Appetite better hona helpful hai lekin microbiological clearance ka substitute nahi.
-- **B.** Galat: Normal temperature organism elimination prove nahi karta.
-- **C.** Sahi: Toxigenic disease mein clearance documentation important hai. CDC guidance two consecutive negative cultures 24 hours apart recommend karta hai.
-- **D.** Galat: Influenza swab different pathogen test hai.
+- **A.** Incorrect: Improved appetite does not establish elimination of toxigenic diphtheria bacteria.
+- **B.** Incorrect: A normal temperature before completing therapy does not verify culture clearance.
+- **C.** Correct: For toxigenic disease, CDC guidance requires documented microbiological clearance after antibiotics, typically two consecutive negative cultures at least 24 hours apart; coordinate precaution release with clinical and public health guidance.
+- **D.** Incorrect: An influenza swab does not determine whether diphtheria bacteria remain.
 
-**Exam clue / memory trick:** Guideline-specific clearance ko symptom improvement se distinguish karo.
+**Exam clue / memory trick:** Cutaneous diphtheria contact precautions continue until required post-treatment culture clearance.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/diphtheria/hcp/clinical-guidance/) (original practice, not previous-year provenance).
 
@@ -2551,16 +2551,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Fully cooked rice served hot
 - **D.** Sealed pasteurized milk alone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Undercooked poultry**
 
-- **A.** Galat: Boiled drinking water ka risk untreated water se lower hai.
-- **B.** Sahi: Raw ya undercooked poultry Campylobacter exposure ka important source hai.
-- **C.** Galat: Fully cooked hot rice specific undercooked poultry exposure nahi hai.
-- **D.** Galat: Pasteurization milk-related bacterial exposure reduce karti hai.
+- **A.** Incorrect: Properly boiled safe water is not the typical high-risk exposure described.
+- **B.** Correct: Undercooked poultry is a major source of Campylobacter infection; prevent cross-contamination and cook poultry thoroughly.
+- **C.** Incorrect: Thoroughly cooked hot rice is not the characteristic exposure in this question.
+- **D.** Incorrect: Properly sealed pasteurized milk is lower risk than unpasteurized milk, another possible source.
 
-**Exam clue / memory trick:** Poultry safety Campylobacter prevention mein important hai.
+**Exam clue / memory trick:** Undercooked poultry is strongly associated with Campylobacter gastroenteritis.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/campylobacter/hcp/clinical-overview/) (original practice, not previous-year provenance).
 
@@ -2577,16 +2577,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Hard stool with chronic constipation
 - **D.** Pale stools with obstructive jaundice in all patients
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Acute non-bloody diarrhea**
 
-- **A.** Galat: Melena upper gastrointestinal bleeding ka sign hai, typical norovirus stool nahi.
-- **B.** Sahi: Norovirus commonly abrupt vomiting aur watery non-bloody diarrhea cause karta hai.
-- **C.** Galat: Constipation acute viral gastroenteritis ka characteristic pattern nahi hai.
-- **D.** Galat: Pale stools obstructed bile flow se associated ho sakte hain.
+- **A.** Incorrect: Persistent melena is not typical of uncomplicated norovirus disease and warrants assessment.
+- **B.** Correct: Norovirus commonly produces sudden watery or non-bloody diarrhea, often with vomiting.
+- **C.** Incorrect: Chronic hard stools and constipation do not fit acute gastroenteritis.
+- **D.** Incorrect: Pale stools associated with obstructive jaundice are not the usual norovirus presentation.
 
-**Exam clue / memory trick:** Sudden vomiting and non-bloody diarrhea fit norovirus.
+**Exam clue / memory trick:** Norovirus typically causes acute non-bloody diarrhea and vomiting.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/norovirus.html) (original practice, not previous-year provenance).
 
@@ -2603,16 +2603,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** All co-endemic patients require lifelong complete isolation
 - **D.** Ivermectin uniformly causes blindness in every treated patient
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. High Loa loa microfilarial loads can increase the risk of severe adverse events**
 
-- **A.** Sahi: High Loa loa microfilarial load mein ivermectin ke baad severe reactions ka risk hota hai. Specialist coinfection aur burden ko assess kare.
-- **B.** Galat: Dono filarial infections same patient mein ho sakti hain.
-- **C.** Galat: Vector-transmitted infection mein lifelong isolation risk assessment ka substitute nahi hai.
-- **D.** Galat: Ivermectin routinely onchocerciasis treatment mein use hota hai aur har patient ko blindness nahi hoti.
+- **A.** Correct: High Loa loa microfilarial levels can increase risk of severe reactions, including potentially life-threatening encephalopathy after ivermectin; seek expert assessment beforehand.
+- **B.** Incorrect: Both infections can coexist in overlapping endemic regions.
+- **C.** Incorrect: Coinfection does not mean permanent complete isolation is required.
+- **D.** Incorrect: Ivermectin treats onchocerciasis in appropriate patients; serious risk is context-specific rather than universal blindness.
 
-**Exam clue / memory trick:** Co-endemic infection mein drug safety ko parasite burden se link karo.
+**Exam clue / memory trick:** Assess possible Loa loa coinfection before ivermectin in co-endemic settings.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/news-room/fact-sheets/detail/onchocerciasis) (original practice, not previous-year provenance).
 
@@ -2632,16 +2632,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Nonpurulent conjunctivitis
 - **D.** A mature cataract
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Nonpurulent conjunctivitis**
 
-- **A.** Galat: Retinal detachment har case mein nahi hota.
-- **B.** Galat: Acute angle closure pressure emergency hai aur Zika ka usual finding nahi.
-- **C.** Sahi: Zika mein conjunctival redness bina purulent discharge ke common symptom ho sakta hai.
-- **D.** Galat: Cataract lens opacity hai aur acute Zika presentation nahi.
+- **A.** Incorrect: Retinal detachment is not a characteristic finding in every uncomplicated Zika case.
+- **B.** Incorrect: Acute angle-closure glaucoma is not a typical universal Zika manifestation.
+- **C.** Correct: Nonpurulent conjunctivitis involves red eyes without pus and commonly accompanies symptomatic Zika, together with possible rash, fever and joint pain.
+- **D.** Incorrect: A mature cataract is not the usual acute eye symptom.
 
-**Exam clue / memory trick:** Red eyes without pus Zika differential mein useful clue hain.
+**Exam clue / memory trick:** Nonpurulent conjunctivitis is a recognized symptomatic Zika feature.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/zika/hcp/clinical-signs/) (original practice, not previous-year provenance).
 
@@ -2658,16 +2658,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Pneumonia
 - **D.** Chronic appendicitis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Pneumonia**
 
-- **A.** Galat: Congenital clubfoot birth defect hai, adult acquired infection ka expected outcome nahi.
-- **B.** Galat: Hyperthyroidism typical varicella complication nahi hai.
-- **C.** Sahi: Adults mein varicella pneumonia risk important hai aur new respiratory symptoms review karne chahiye.
-- **D.** Galat: Appendicitis characteristic adult varicella complication nahi.
+- **A.** Incorrect: Congenital clubfoot concerns fetal development rather than the typical adult complication of primary varicella.
+- **B.** Incorrect: Hyperthyroidism is not the characteristic complication in this setting.
+- **C.** Correct: Varicella pneumonia is an important complication, particularly in adults and certain high-risk groups; respiratory symptoms require assessment.
+- **D.** Incorrect: Chronic appendicitis is not the typical adult varicella complication.
 
-**Exam clue / memory trick:** Adult varicella mein respiratory assessment important hai.
+**Exam clue / memory trick:** Adults with primary varicella have particular risk of pneumonia.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/chickenpox/hcp/clinical-signs/index.html) (original practice, not previous-year provenance).
 
@@ -2684,16 +2684,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Campylobacter jejuni
 - **D.** Vibrio parahaemolyticus
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Shigella dysenteriae**
 
-- **A.** Galat: Salmonella Paratyphi paratyphoid fever cause karta hai.
-- **B.** Sahi: Shiga toxin-producing Shigella strains, most often S. dysenteriae, HUS se associated hain.
-- **C.** Galat: Campylobacter jejuni enteritis aur postinfectious complications se related hai, Shigella nahi.
-- **D.** Galat: Vibrio parahaemolyticus seafood-associated gastroenteritis ka agent hai, Shigella species nahi.
+- **A.** Incorrect: Salmonella Paratyphi causes paratyphoid fever and is not the Shigella species associated with Shiga toxin.
+- **B.** Correct: Shigella dysenteriae, particularly type 1, can produce Shiga toxin associated with hemolytic uremic syndrome; assess for anemia, thrombocytopenia and renal injury.
+- **C.** Incorrect: Campylobacter jejuni causes inflammatory diarrhea and can have other complications but is not the named Shigella species.
+- **D.** Incorrect: Vibrio parahaemolyticus is associated with seafood-related gastrointestinal infection, not this organism.
 
-**Exam clue / memory trick:** Shiga toxin-associated Shigella mein dysenteriae important hai.
+**Exam clue / memory trick:** Shigella dysenteriae type 1 is a classic Shiga toxin-associated HUS organism.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/shigella/hcp/clinical-overview/index.html) (original practice, not previous-year provenance).
 
@@ -2710,16 +2710,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Campylobacter infection prevents peritoneal irritation
 - **D.** Positive stool testing excludes every surgical emergency
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Campylobacter can mimic appendicitis, but surgical causes still require clinical exclusion**
 
-- **A.** Sahi: Campylobacter enteritis kabhi appendicitis-like presentation de sakta hai. Persistent focal pain ko clinical team evaluate kare.
-- **B.** Galat: Right lower pain ka multiple causes ho sakta hai.
-- **C.** Galat: Infection abdominal inflammation produce kar sakta hai, protection nahi.
-- **D.** Galat: Positive stool result coexisting surgical problem exclude nahi karta.
+- **A.** Correct: Campylobacter enteritis can produce focal abdominal pain resembling appendicitis, but a positive stool test does not remove the need to exclude surgical emergencies.
+- **B.** Incorrect: Right lower abdominal pain can have several infectious and surgical causes.
+- **C.** Incorrect: Inflammatory intestinal disease can produce local irritation and tenderness.
+- **D.** Incorrect: Microbiological evidence does not automatically exclude coincident appendicitis or other surgical illness.
 
-**Exam clue / memory trick:** Infectious mimic identify karne ke baad bhi surgical red flags ignore mat karo.
+**Exam clue / memory trick:** Campylobacter can mimic appendicitis; maintain appropriate surgical assessment.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/campylobacter/hcp/clinical-overview/) (original practice, not previous-year provenance).
 
@@ -2736,16 +2736,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Brain substance
 - **D.** Intestinal lumen
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Brain substance**
 
-- **A.** Galat: Bladder lumen brain ka hissa nahi hai.
-- **B.** Galat: Skin surface par lesion hone se parenchymal CNS disease nahi kehte.
-- **C.** Sahi: Parenchymal ka matlab brain tissue ke andar cyst hona hai.
-- **D.** Galat: Intestinal lumen mein adult Taenia infection taeniasis kehlata hai.
+- **A.** Incorrect: Urinary involvement is not parenchymal neurocysticercosis.
+- **B.** Incorrect: Skin cysticercosis is outside the central nervous system.
+- **C.** Correct: Parenchymal neurocysticercosis means cysticerci within the brain tissue itself, often associated with seizures.
+- **D.** Incorrect: The intestinal adult tapeworm represents taeniasis, not cerebral parenchymal disease.
 
-**Exam clue / memory trick:** Parenchyma organ ka functioning tissue hota hai.
+**Exam clue / memory trick:** Parenchymal neurocysticercosis is cysticercal involvement of brain tissue.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/cysticercosis/hcp/clinical-overview/) (original practice, not previous-year provenance).
 
@@ -2762,16 +2762,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** The initial PCP diagnosis was necessarily false
 - **D.** ART definitely caused irreversible lung toxicity
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Consider immune reconstitution inflammatory syndrome while excluding treatment failure and other infections**
 
-- **A.** Galat: New deterioration despite ART urgent evaluation warrant karta hai.
-- **B.** Sahi: PCP-associated IRIS rare hai lekin ART start ke baad respiratory worsening ho sakti hai. Treatment failure, coinfection aur noninfectious causes evaluate karna important hai.
-- **C.** Galat: Initial improvement diagnosis false establish nahi karta.
-- **D.** Galat: ART timing alone irreversible toxicity prove nahi karti.
+- **A.** Incorrect: New respiratory deterioration after treatment and ART requires evaluation despite the benefits of ART.
+- **B.** Correct: PCP-associated immune reconstitution inflammation can occur within weeks after ART, but exclude infection, treatment failure and other causes before attributing worsening to IRIS.
+- **C.** Incorrect: Later worsening does not prove the initial infection was misdiagnosed.
+- **D.** Incorrect: This pattern alone does not establish irreversible medication-induced lung toxicity.
 
-**Exam clue / memory trick:** IRIS is a differential diagnosis, not an automatic conclusion.
+**Exam clue / memory trick:** Consider PCP-associated IRIS after ART while urgently evaluating alternative causes.
 
 **Clinical or academic reference:** [Direct source](https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/pneumocystis) (original practice, not previous-year provenance).
 
@@ -2788,16 +2788,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Stool microscopy measures ocular antibody concentration
 - **D.** Toxocara never enters human tissues
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Humans generally harbor migrating larvae rather than egg-producing adult worms**
 
-- **A.** Galat: Humans usually stool eggs shed nahi karte.
-- **B.** Sahi: Humans accidental hosts hain aur Toxocara larvae tissue migrate karte hain rather than producing adult worms with stool eggs. Clinical and serological evaluation useful hai.
-- **C.** Galat: Stool microscopy antibody concentration measure nahi karti.
-- **D.** Galat: Tissue migration disease mechanism hai, isliye yeh statement galat hai.
+- **A.** Incorrect: Humans do not usually carry mature egg-producing Toxocara adults, so routine stool testing is not expected to find their eggs.
+- **B.** Correct: Humans are accidental hosts carrying migrating larvae in tissues rather than adult worms that produce eggs in the intestine. Use suitable clinical and serological evaluation.
+- **C.** Incorrect: Stool microscopy does not measure serum or ocular antibody levels.
+- **D.** Incorrect: Larvae can migrate into human tissues and cause visceral or ocular disease.
 
-**Exam clue / memory trick:** Human Toxocara life cycle differs from usual intestinal adult helminth infection.
+**Exam clue / memory trick:** Toxocara larvae migrate in human tissue; routine stool eggs are not expected.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/dpdx/toxocariasis/) (original practice, not previous-year provenance).
 
@@ -2814,16 +2814,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Fasciola never has an immature tissue phase
 - **D.** Stool eggs always appear immediately after exposure
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. During acute tissue migration, flukes may not yet be producing eggs**
 
-- **A.** Sahi: Acute fascioliasis mein immature flukes liver tissue migrate karte hain aur abhi egg production shuru nahi hui ho sakti. Specialist serology aur imaging se evaluation continue kare.
-- **B.** Galat: Eosinophilia helminth infection support kar sakti hai aur bacterial cholangitis prove nahi karti.
-- **C.** Galat: Fasciola mein tissue migration distinct acute phase hai.
-- **D.** Galat: Egg production mature adult phase mein hoti hai, immediate exposure ke baad nahi.
+- **A.** Correct: During the acute migration phase, immature flukes travel through liver tissue before reaching maturity in bile ducts and beginning egg production; negative stool tests do not exclude this phase.
+- **B.** Incorrect: Eosinophilia and migrating liver lesions can support parasitic infection and do not independently establish bacterial cholangitis.
+- **C.** Incorrect: Fasciola has an immature invasive tissue phase before chronic biliary infection.
+- **D.** Incorrect: Egg excretion occurs after maturation, not immediately following exposure.
 
-**Exam clue / memory trick:** Negative stool ova testing has different meaning before parasite maturity.
+**Exam clue / memory trick:** Acute hepatic fascioliasis may have no stool eggs because the flukes are immature.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/liver-flukes/hcp/clinical-overview-fasciola/index.html) (original practice, not previous-year provenance).
 
@@ -2840,16 +2840,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Pasteurized milk in an unopened pack
 - **D.** Unprocessed raw date palm sap
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Unprocessed raw date palm sap**
 
-- **A.** Galat: Boiled water clean container mein rakha ho toh yeh specific bat-sap exposure nahi hai.
-- **B.** Galat: Fresh cooked soup mein raw date palm sap wala specific exposure nahi hai.
-- **C.** Galat: Pasteurized sealed milk raw contaminated sap ka exposure nahi hai.
-- **D.** Sahi: Raw date palm sap infected bats se contaminate ho sakta hai, isliye affected setting mein unprocessed sap avoid karna prudent hai.
+- **A.** Incorrect: Safely boiled clean water does not present the specific bat-contaminated sap risk.
+- **B.** Incorrect: Freshly cooked soup is not the traditional raw drink described.
+- **C.** Incorrect: Pasteurized packaged milk is not the specific unprocessed sap exposure.
+- **D.** Correct: Unprocessed date palm sap may be contaminated by fruit bats in affected areas; avoid it when local public health guidance identifies this risk.
 
-**Exam clue / memory trick:** Nipah prevention mein contaminated raw fruit products ka risk samjho.
+**Exam clue / memory trick:** Raw date palm sap can transmit Nipah when contaminated by bats.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/news-room/fact-sheets/detail/nipah-virus) (original practice, not previous-year provenance).
 
@@ -2866,16 +2866,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Bite of an infected Anopheles mosquito
 - **D.** Penetration of freshwater cercariae through skin
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Congenital transmission from an infected mother**
 
-- **A.** Sahi: T. cruzi infected mother se fetus tak transmit ho sakta hai, isliye assessment of at-risk mothers and newborns relevant hai.
-- **B.** Galat: Routine respiratory droplets T. cruzi ka established transmission route nahi hain.
-- **C.** Galat: Anopheles mosquito malaria transmit kar sakta hai, T. cruzi ka usual vector nahi.
-- **D.** Galat: Freshwater cercariae schistosomiasis ka infective stage hain.
+- **A.** Correct: T. cruzi can be transmitted from an infected mother to her baby during pregnancy or birth; this is an important non-vector pathway.
+- **B.** Incorrect: Ordinary respiratory droplets are not a recognized routine Chagas transmission route.
+- **C.** Incorrect: Anopheles mosquitoes transmit malaria rather than T. cruzi.
+- **D.** Incorrect: Freshwater cercarial skin penetration is associated with schistosomiasis.
 
-**Exam clue / memory trick:** Chagas disease can transmit congenitally as well as through vectors.
+**Exam clue / memory trick:** Congenital transmission is a recognized non-vector Chagas pathway.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/news-room/fact-sheets/detail/chagas-disease-%28american-trypanosomiasis%29) (original practice, not previous-year provenance).
 
@@ -2892,16 +2892,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Early PCP may have a normal radiograph and needs further evaluation
 - **D.** Exercise-related desaturation excludes respiratory disease
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Early PCP may have a normal radiograph and needs further evaluation**
 
-- **A.** Galat: Pneumonia pleural effusion ke bina bhi hoti hai.
-- **B.** Galat: Normal X-ray early disease rule out nahi karta.
-- **C.** Sahi: Early PCP mein initial X-ray normal ho sakta hai. Symptoms aur oxygenation ke basis par further assessment zaroori hai.
-- **D.** Galat: Exertional desaturation respiratory impairment ka clue ho sakta hai.
+- **A.** Incorrect: PCP can occur without visible pleural effusion, which is not needed to establish pneumonia.
+- **B.** Incorrect: An initially normal chest X-ray does not reliably exclude PCP.
+- **C.** Correct: Early PCP may present with exertional dyspnea and an apparently normal plain radiograph, requiring appropriate further testing and assessment in high-risk patients.
+- **D.** Incorrect: Exertional oxygen desaturation may actually support respiratory impairment rather than rule it out.
 
-**Exam clue / memory trick:** Normal initial image does not override convincing clinical suspicion.
+**Exam clue / memory trick:** Early PCP can have a normal chest radiograph.
 
 **Clinical or academic reference:** [Direct source](https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/pneumocystis) (original practice, not previous-year provenance).
 
@@ -2918,16 +2918,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Positive serum antibody always establishes clinical rabies
 - **D.** Positive serum antibody excludes central nervous system disease
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Serum antibody alone may reflect prior biologics and cannot establish clinical infection independently**
 
-- **A.** Galat: Administered immunoglobulin serum assay ko influence kar sakta hai.
-- **B.** Sahi: Serum antibodies vaccination, immunoglobulin ya infection se aa sakte hain. Specialist laboratory and clinical interpretation zaroori hai.
-- **C.** Galat: Serum result alone disease diagnosis establish nahi karta.
-- **D.** Galat: Positive antibody CNS disease ko rule out nahi karta.
+- **A.** Incorrect: Rabies immunoglobulin contains antibodies and can influence serum antibody findings.
+- **B.** Correct: Serum rabies antibodies may reflect natural infection, previous vaccination or passive antibody products; specialist interpretation requires the exposure and treatment history and suitable additional tests.
+- **C.** Incorrect: Serum antibody positivity after prior biologics is not always proof of clinical infection.
+- **D.** Incorrect: Serum antibodies alone cannot exclude disease involving the nervous system.
 
-**Exam clue / memory trick:** Prior prophylaxis ko serological interpretation mein include karo.
+**Exam clue / memory trick:** Prior rabies vaccine or immune globulin can explain positive serum antibodies.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/rabies.html) (original practice, not previous-year provenance).
 
@@ -2944,16 +2944,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Erythema nodosum
 - **D.** Rose spots
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Larva currens**
 
-- **A.** Sahi: Repeated autoinfection mein Strongyloides larvae skin mein fast movement se larva currens ka itchy track bana sakte hain.
-- **B.** Galat: Eschar necrotic dark crust hai, moving rash nahi.
-- **C.** Galat: Erythema nodosum tender subcutaneous nodules banata hai, rapidly moving track nahi.
-- **D.** Galat: Rose spots enteric fever mein trunk par faint macules ho sakte hain.
+- **A.** Correct: Larva currens is a rapidly moving recurrent itchy serpiginous skin eruption associated with Strongyloides autoinfection, often over the buttocks or trunk.
+- **B.** Incorrect: An eschar is a necrotic crust or lesion associated with certain infections or injuries.
+- **C.** Incorrect: Erythema nodosum describes tender inflammatory subcutaneous nodules.
+- **D.** Incorrect: Rose spots are a characteristic rash described in some enteric fever cases.
 
-**Exam clue / memory trick:** Larva currens ka fast-moving track khas clue hai.
+**Exam clue / memory trick:** Larva currens describes rapidly migrating Strongyloides-associated itchy streaks.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/strongyloides/hcp/clinical-overview/) (original practice, not previous-year provenance).
 
@@ -2970,16 +2970,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Sikkim
 - **D.** Karnataka
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Karnataka**
 
-- **A.** Galat: Punjab original identification site nahi tha.
-- **B.** Galat: Rajasthan mein original Kyasanur forest identification nahi hui.
-- **C.** Galat: Sikkim original endemic discovery area nahi tha.
-- **D.** Sahi: Kyasanur forest Karnataka mein hai aur KFD pehle wahin identify hui thi.
+- **A.** Incorrect: Punjab was not the location of the original recognized outbreak.
+- **B.** Incorrect: Rajasthan was not the original identification setting.
+- **C.** Incorrect: Sikkim was not the original identification region.
+- **D.** Correct: Kyasanur forest disease was first identified in the forest region of Karnataka, India.
 
-**Exam clue / memory trick:** Disease ka geographical name Karnataka se related hai.
+**Exam clue / memory trick:** KFD was originally identified in Karnataka.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/kyasanur/about/) (original practice, not previous-year provenance).
 
@@ -2996,16 +2996,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Vaccination replaces antibiotics during active respiratory diphtheria
 - **D.** Every recovered patient has guaranteed lifelong immunity
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Natural infection may not provide reliable protective immunity**
 
-- **A.** Galat: Vaccine fixed tissue toxin ko immediately neutralize nahi karta.
-- **B.** Sahi: Diphtheria infection ke baad reliable immunity zaroori nahi, isliye appropriate immunization review ki jati hai.
-- **C.** Galat: Active disease mein clinical treatment aur vaccination ka role alag hai.
-- **D.** Galat: Recovery lifelong immunity guarantee nahi karti.
+- **A.** Incorrect: Vaccination does not immediately reverse damage from toxin already attached to tissue.
+- **B.** Correct: Natural diphtheria infection does not always produce adequate protective immunity, so review and update vaccination according to the schedule after recovery.
+- **C.** Incorrect: Antibiotics are needed to clear bacterial infection during active disease and cannot be replaced by vaccine.
+- **D.** Incorrect: Recovery does not guarantee lifelong protective immunity.
 
-**Exam clue / memory trick:** Recovery ko immunization ka substitute mat samjho.
+**Exam clue / memory trick:** Review vaccination even after a person has recovered from diphtheria.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/diphtheria/hcp/clinical-guidance/) (original practice, not previous-year provenance).
 
@@ -3022,16 +3022,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Coxiella infection cannot affect pregnancy
 - **D.** Q fever in pregnancy can be associated with fetal loss and preterm birth
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Q fever in pregnancy can be associated with fetal loss and preterm birth**
 
-- **A.** Galat: Mild maternal symptoms fetal outcome guarantee nahi karte.
-- **B.** Galat: Rest alone infection-specific risk management ka substitute nahi.
-- **C.** Galat: Coxiella-related pregnancy complications documented hain.
-- **D.** Sahi: Pregnancy mein even minimally symptomatic Q fever miscarriage, stillbirth ya prematurity se associated ho sakti hai. Specialist pregnancy-specific treatment and surveillance decide kare.
+- **A.** Incorrect: Mild maternal symptoms do not guarantee low pregnancy risk.
+- **B.** Incorrect: Rest alone does not prevent every fetal or obstetric complication.
+- **C.** Incorrect: Coxiella infection can affect pregnancy and warrants appropriate specialist follow-up.
+- **D.** Correct: Q fever during pregnancy has been associated with adverse outcomes including fetal loss and premature birth, supporting coordinated follow-up even when symptoms are mild.
 
-**Exam clue / memory trick:** Pregnancy changes the significance of Q fever even without severe illness.
+**Exam clue / memory trick:** Q fever in pregnancy can have fetal or obstetric consequences despite mild maternal illness.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/q-fever/hcp/clinical-signs/) (original practice, not previous-year provenance).
 
@@ -3048,16 +3048,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Dogs and cats
 - **D.** Freshwater snails alone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Dogs and cats**
 
-- **A.** Galat: Silkworms insect larvae hain, Toxocara reservoir nahi.
-- **B.** Galat: Honeybees Toxocara ke usual hosts nahi hain.
-- **C.** Sahi: Toxocara canis aur Toxocara cati dogs aur cats se related roundworms hain. Contaminated soil exposure human larvae infection cause kar sakta hai.
-- **D.** Galat: Freshwater snails some trematodes ke hosts hain, Toxocara dog-cat cycle se alag hain.
+- **A.** Incorrect: Silkworms are not the usual reservoirs of human Toxocara species.
+- **B.** Incorrect: Honeybees are not the characteristic host animals.
+- **C.** Correct: Dogs and cats can carry adult Toxocara worms and shed eggs in feces; contaminated environments may expose humans.
+- **D.** Incorrect: Freshwater snails serve as intermediate hosts for some parasites but are not the key Toxocara reservoirs.
 
-**Exam clue / memory trick:** Dog and cat deworming and soil hygiene support prevention.
+**Exam clue / memory trick:** Dogs and cats are important Toxocara hosts.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/toxocariasis/hcp/clinical-overview/index.html) (original practice, not previous-year provenance).
 
@@ -3074,16 +3074,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Vaccination makes every later rash noninfectious
 - **D.** Fewer lesions confirm bacterial infection
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Breakthrough varicella may be milder and have fewer lesions**
 
-- **A.** Sahi: Vaccinated child mein breakthrough disease mild aur limited lesions wali ho sakti hai. Clinical and infection-control review still relevant hai.
-- **B.** Galat: Vaccinated child mein primary breakthrough varicella bhi possible hai.
-- **C.** Galat: Vaccination protection strong hai, lekin infection impossible nahi banati.
-- **D.** Galat: Lesion number alone bacterial cause establish nahi karta.
+- **A.** Correct: Breakthrough varicella after vaccination can cause a milder rash, fewer lesions and lower fever; it remains transmissible and should be assessed.
+- **B.** Incorrect: Vaccination does not make subsequent primary varicella impossible.
+- **C.** Incorrect: A rash after vaccination is not automatically noninfectious, especially if breakthrough varicella occurs after exposure.
+- **D.** Incorrect: Fewer lesions alone do not establish a bacterial cause.
 
-**Exam clue / memory trick:** Breakthrough disease can have modified clinical appearance.
+**Exam clue / memory trick:** Breakthrough chickenpox may have few lesions and mild symptoms.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/chickenpox/hcp/clinical-signs/index.html) (original practice, not previous-year provenance).
 
@@ -3100,16 +3100,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Antibiotics repair all established toxin injury instantly
 - **D.** Early therapy may lessen symptom severity and reduce transmission
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Early therapy may lessen symptom severity and reduce transmission**
 
-- **A.** Galat: Antibiotics permanent viral immunity nahi banate.
-- **B.** Galat: Convalescence tak wait karne se early-treatment benefit miss ho sakta hai.
-- **C.** Galat: Established toxin effects instantly reverse nahi hote.
-- **D.** Sahi: Early treatment severe coughing fits develop hone se pehle symptom burden kam kar sakti hai aur infectiousness reduce karne mein help karti hai.
+- **A.** Incorrect: Pertussis antibiotics do not prevent unrelated viral infections permanently.
+- **B.** Incorrect: Treatment is usually more helpful when initiated early, not limited to convalescence.
+- **C.** Incorrect: Antibiotics reduce bacterial burden but cannot instantly repair established toxin-related effects.
+- **D.** Correct: Prompt clinician-directed therapy in the catarrhal phase may lessen symptom severity and reduce transmission; later treatment can still be relevant to infectivity according to guidance.
 
-**Exam clue / memory trick:** Pertussis mein treatment timing clinical benefit change karta hai.
+**Exam clue / memory trick:** Early pertussis treatment can improve response and reduce spread.
 
 **Clinical or academic reference:** [Direct source](https://www.cdc.gov/pertussis/hcp/clinical-care/index.html) (original practice, not previous-year provenance).
 
@@ -3126,16 +3126,16 @@ These are independent practice originals supported by clinical and academic refe
 - **C.** Isolated enlarged thyroid
 - **D.** Megacolon
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Megacolon**
 
-- **A.** Galat: Renal pelvis dilation urinary obstruction mein ho sakti hai, typical Chagas digestive manifestation nahi.
-- **B.** Galat: Parotid gland enlargement salivary problem hai.
-- **C.** Galat: Thyroid enlargement endocrine finding hai.
-- **D.** Sahi: Chronic Chagas digestive tract muscle aur nerves ko damage kar sakti hai, jisse colon enlargement yani megacolon possible hai.
+- **A.** Incorrect: Renal pelvis dilation is hydronephrosis and is not the described late gastrointestinal complication.
+- **B.** Incorrect: Parotid enlargement affects a salivary gland and does not describe bowel involvement.
+- **C.** Incorrect: Thyroid enlargement is an endocrine finding.
+- **D.** Correct: Chronic Chagas disease can injure enteric nerves and impair motility, sometimes causing marked colon dilation called megacolon.
 
-**Exam clue / memory trick:** Chronic Chagas heart ke saath digestive system ko bhi affect kar sakti hai.
+**Exam clue / memory trick:** Megacolon is a recognized chronic digestive manifestation of Chagas disease.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/news-room/fact-sheets/detail/chagas-disease-%28american-trypanosomiasis%29) (original practice, not previous-year provenance).
 

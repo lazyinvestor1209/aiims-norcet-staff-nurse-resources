@@ -35,7 +35,7 @@
  if(mobileMore){document.addEventListener('pointerdown',e=>{if(mobileMore.open&&!mobileMore.contains(e.target))mobileMore.open=false});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&mobileMore.open){e.preventDefault();mobileMore.open=false;mobileMore.querySelector('summary')?.focus()}})}
  function liveKey(r){return prefix+'active:'+r.path}
  function historyKey(r){return prefix+'history:'+r.path}
- function safePath(p){return /^Mock-Tests\/(?:NORCET-Mains-Test-Series-\d{3}-160|NORCET-12-Staff-Nurse-Test-Series-\d{3}-100)\.md$/.test(p)}
+ function safePath(p){return /^Mock-Tests\/(?:NORCET-Mains-Test-Series-\d{3}-160(?:-v(?:[2-9]|[1-9]\d))?|NORCET-12-Staff-Nurse-Test-Series-\d{3}-100)\.md$/.test(p)}
  function validState(a,r){return a&&a.signature===r.signature&&typeof a.id==='string'&&Number.isFinite(a.start)&&Number.isFinite(a.lastSeen)&&a.lastSeen>=a.start&&a.answers&&typeof a.answers==='object'&&a.marked&&typeof a.marked==='object'}
  function elapsed(attempt){const n=Date.now();return Math.max(n,attempt.lastSeen,attempt.start)}
  function sectionAt(a,p){const n=Math.floor((elapsed(a)-a.start)/(p.sectionMinutes*60000));return n>=p.sections?null:{index:n,first:n*p.sectionQuestions,last:(n+1)*p.sectionQuestions-1,deadline:a.start+(n+1)*p.sectionMinutes*60000}}
@@ -62,48 +62,73 @@
  }
  function historyDuration(row){return Number.isFinite(row.timing?.durationMs)?durationLabel(row.timing.durationMs):'time not recorded'}
  function getHistory(r){const rows=get(historyKey(r),[]);return Array.isArray(rows)?rows.filter(a=>a&&typeof a.id==='string'&&a.finishedAt&&a.outcome):[]}
+ function archivedHistory(r){const p=series.profiles[r.profile];const matches=a=>validState(a,r)&&Number.isFinite(a.finishedAt)&&!!a.outcome&&Number.isFinite(a.outcome.score)&&a.outcome.total===p?.questions;const rows=getHistory(r).filter(matches),saved=get(liveKey(r),null);if(matches(saved)&&!rows.some(a=>a.id===saved.id))rows.push(saved);return rows}
+ function hasArchivedAttempt(r){const saved=get(liveKey(r),null);return validState(saved,r)&&!saved.finishedAt||archivedHistory(r).length>0}
  async function loadPaper(r){if(!safePath(r.path))throw Error('Invalid catalog path');const p=series.profiles[r.profile];if(!p||p.questions!==r.scoreable||p.questions!==p.sections*p.sectionQuestions||p.minutes!==p.sections*p.sectionMinutes)throw Error('Invalid exam profile');
   const resp=await fetch('./source-cache/'+r.path.split('/').map(encodeURIComponent).join('/'),{cache:'no-cache'});if(!resp.ok)throw Error('The approved paper could not be loaded.');
   const parsed=parseBank(await resp.text());if(parsed.items.length!==p.questions||parsed.rejected.length||bankSignature(parsed.items)!==r.signature)throw Error('The approved source does not match the catalog. Please try again after refreshing.');
   record=r;profile=p;bank=parsed.items
  }
  function format(r){const p=series.profiles[r.profile];return p.questions+' questions · '+p.minutes+' min · '+p.sections+' locked sections'}
+ // Weekly practice highlights an already approved paper; all other papers remain open.
+ function featuredWeek(records){
+  if(!records.length)return null;
+  const now=new Date(Date.now()+330*60000),day=Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate()),monday=day-((new Date(day).getUTCDay()+6)%7)*86400000;
+  // Fixed initial Mains rotation (001–008). Expand this pool only by an explicit
+  // new weekly schedule; adding another approved paper must not change this week's selection.
+  const pool=records.filter(r=>r.profile==='norcet-mains-practice'&&Number.isInteger(r.number)&&r.number>=1&&r.number<=8);
+  const sorted=[...(pool.length?pool:records)].sort((a,b)=>a.number-b.number||a.path.localeCompare(b.path)),week=Math.floor(monday/604800000);
+  const date=ms=>new Date(ms).toLocaleDateString('en-IN',{day:'numeric',month:'short',timeZone:'UTC'});
+  return {paper:sorted[((week%sorted.length)+sorted.length)%sorted.length],range:date(monday)+' – '+date(monday+6*86400000)};
+ }
  function drawCatalog(){
   if(timer)clearInterval(timer);timer=null;visit=null;say('');catalog.replaceChildren();view(catalog);
   const list=series.records;byId('exam-context').textContent=seriesLabel()==='NORCET'?'NURSING':'EXAM PRACTICE';document.title=(seriesLabel()==='NORCET'?'NORCET mock test series':'Full mock test series')+' · SarkariPe';if(!list.length){catalog.append(node('p','No full-syllabus mock papers have been released yet. All papers are reviewed before becoming available.','card'));return}
   const mains=list.filter(r=>r.profile==='norcet-mains-practice'&&r.scoreable===160),allMains=mains.length===list.length;
   const ready=node('section',undefined,'series-overview');ready.setAttribute('aria-label','Exam format');
-  const profileTitle=node('div',undefined,'overview-heading');profileTitle.append(node('span','PRACTICE EXAM','eyebrow'),node('h2',mains.length?'NORCET Mains · Stage II':'Full exam practice'),node('p',mains.length?'Nursing-only · '+mains.length+' full tests':list.length+' available tests','muted'));ready.append(profileTitle);
+  const profileTitle=node('div',undefined,'overview-heading');profileTitle.append(node('span','PRACTICE EXAM','eyebrow'),node('h2',mains.length?'NORCET Mains · Stage II':'Full exam practice'),node('p',mains.length?'Stage II is the nursing mains exam · '+mains.length+' full tests':list.length+' available tests','muted'));ready.append(profileTitle);
   const metrics=node('div',undefined,'overview-metrics');
   const p=mains.length?series.profiles[mains[0].profile]:null;
   if(p){for(const [value,label] of [[String(p.questions),'Questions'],[String(p.minutes)+' min','Exam duration'],[String(p.sections)+' × '+p.sectionQuestions,'Locked sections'],[Math.abs(p.penalty-1/3)<1e-9?'−⅓':String(-Math.abs(p.penalty)),'Wrong answer']]){const metric=node('div',undefined,'overview-metric');metric.append(node('strong',value),node('span',label));metrics.append(metric)}}
   ready.append(metrics);
   const rules=node('details',undefined,'series-rules');rules.append(node('summary','Exam rules'),node('p',(p?'Each '+p.sectionMinutes+'-minute section stays open for its full time window. The next section opens automatically when that time ends; previous sections cannot be revisited. ':'Each section opens automatically after the previous one ends. Earlier sections cannot be revisited. ')+'Saving or leaving does not pause the timer. +1 correct, '+(p&&Math.abs(p.penalty-1/3)<1e-9?'−⅓':'negative marking as shown on the test')+' incorrect, 0 unanswered.','muted'));
-  if(p){const source=node('a','AIIMS NORCET-11 exam pattern (official notice)','official-pattern');source.href='https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf#page=11';source.target='_blank';source.rel='noopener noreferrer';rules.append(source)}
+  if(p){const source=node('a','AIIMS NORCET-11 exam pattern (official notice)','official-pattern');source.href='https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf#page=11';source.target='_blank';source.rel='noopener noreferrer';rules.append(node('p','Stage I (Prelims) is a qualifying exam: 100 questions in 90 minutes (80 nursing + 20 general knowledge and aptitude). Stage II (Mains) tests nursing knowledge and clinical application: 160 questions in 180 minutes.','muted'),source)}
   ready.append(rules);catalog.append(ready);
-  const head=node('div',undefined,'catalog-heading');head.append(node('h2','Full mock tests'),node('span',list.length+' available','count-chip'));catalog.append(head);
+  const weekly=featuredWeek(mains.length?mains:list);
+  const featured=node('section',undefined,'weekly-feature');featured.setAttribute('aria-label',"This week's practice");
+  const weeklyHeading=node('div',undefined,'catalog-heading weekly-heading'),weeklyTitle=node('h2',"This week's mock"),available=node('span',undefined,'weekly-available');
+  available.append(node('span',undefined,'weekly-dot'),document.createTextNode('Available now'));available.firstChild.setAttribute('aria-hidden','true');weeklyHeading.append(weeklyTitle,available);featured.append(weeklyHeading,node('p',weekly.range+' · Featured practice from published papers. No competition or deadline.','muted'));
+  const featuredGrid=node('div',undefined,'cards weekly-card-grid');featured.append(featuredGrid);catalog.append(featured);
+  const past=list.filter(r=>r!==weekly.paper),head=node('div',undefined,'catalog-heading');head.append(node('h2','Past mocks'),node('span',past.length+' available','count-chip'));catalog.append(head);
   const grid=node('div',undefined,'cards');catalog.append(grid);
-  for(const r of list){
-   const card=node('article',undefined,'card'),p=series.profiles[r.profile];card.dataset.paper=r.path;
-   const hist=getHistory(r),saved=get(liveKey(r),null),active=validState(saved,r)&&!saved.finishedAt,stillRunning=active&&remaining(saved,p)>0;
-   const cardHead=node('div',undefined,'card-heading'),state=node('span',stillRunning?'In progress':active?'Time expired':hist.length?'Completed':'Not started',stillRunning?'card-state running':'card-state');cardHead.append(node('h3',r.title),state);
+  if(!past.length)grid.append(node('p','More practice papers will appear here when published.','muted'));
+  function appendPaper(r,target,archived=false){
+   const card=node('article',undefined,'card'),p=series.profiles[r.profile];card.dataset.paper=r.path;if(archived)card.dataset.archived='true';
+   const hist=archived?archivedHistory(r):getHistory(r),saved=get(liveKey(r),null),active=validState(saved,r)&&!saved.finishedAt,stillRunning=active&&remaining(saved,p)>0;
+   const cardHead=node('div',undefined,'card-heading'),state=node('span',stillRunning?'In progress':active?'Past attempt':hist.length?'Completed':archived?'Archived':'Not started',stillRunning?'card-state running':'card-state');cardHead.append(node('h3',r.title),state);
    card.append(cardHead);if(!allMains)card.append(node('p',format(r),'card-meta'));
    if(p.general)card.append(node('p','80 nursing + 20 general knowledge/aptitude','muted'));
    const buttons=node('div',undefined,'buttons');
-   const start=btn('Start new test',()=>open(r,'new'),active?'':'primary');
-   if(active)buttons.append(btn(stillRunning?'Resume timed attempt':'View expired attempt',()=>open(r,'resume'),'primary'));
-   buttons.append(start);card.append(buttons);
-   if(saved&&!validState(saved,r))card.append(node('p','Saved attempt from an older paper version. Completed results are kept.','muted'));
-   if(hist.length){const h=node('details',undefined,'history'),latest=hist[0];h.append(node('summary','Saved results · '+hist.length),node('p','Latest: '+latest.outcome.score.toFixed(2)+' / '+latest.outcome.total+' · '+historyDuration(latest),'latest-score'));for(const row of hist){const score=row.outcome.score.toFixed(2);h.append(btn(new Date(row.finishedAt).toLocaleString()+' · '+score+'/'+row.outcome.total+' · '+historyDuration(row),()=>open(r,'history',row)))}card.append(h)}
-   grid.append(card);if(linkedPaper===r.path&&safePath(linkedPaper)){card.tabIndex=-1;card.focus({preventScroll:true});card.scrollIntoView({block:'center'});linkedPaper=null}
+   if(active)buttons.append(btn(stillRunning?'Resume timed attempt':'View past attempt',()=>open(r,'resume'),'primary'));
+   if(!archived)buttons.append(btn('Start new test',()=>open(r,'new'),active?'':'primary'));
+   if(buttons.children.length)card.append(buttons);
+   if(archived)card.append(node('p','This earlier version is kept for your saved results or an existing attempt. New tests use the current version.','muted'));
+   else if(saved&&!validState(saved,r))card.append(node('p','Saved attempt from an older paper version. Completed results are kept.','muted'));
+   if(hist.length){const h=node('details',undefined,'history'),seen=new Set(),ordered=hist.slice().sort((a,b)=>(Number(new Date(b.finishedAt))||0)-(Number(new Date(a.finishedAt))||0)||a.id.localeCompare(b.id)).filter(row=>!seen.has(row.id)&&seen.add(row.id)),latest=ordered[0],historyBody=node('div',undefined,'master-history-body');let page=0;h.append(node('summary','Saved results · '+ordered.length),node('p','Latest: '+latest.outcome.score.toFixed(2)+' / '+latest.outcome.total+' · '+historyDuration(latest),'latest-score'),historyBody);function paintHistory(){historyBody.replaceChildren();const info=historyPageInfo(ordered.length,page);page=info.page;for(const row of ordered.slice(info.start,info.end)){const score=row.outcome.score.toFixed(2);historyBody.append(btn(new Date(row.finishedAt).toLocaleString()+' · '+score+'/'+row.outcome.total+' · '+historyDuration(row),()=>open(r,'history',row)))}const nav=historyPager(info,'saved test results',(next,control)=>{page=next;paintHistory();focusHistoryPage(historyBody,control)});if(nav)historyBody.append(nav)}h.addEventListener('toggle',()=>{if(h.open&&!historyBody.children.length)paintHistory()});card.append(h)}
+   target.append(card);if(linkedPaper===r.path&&safePath(linkedPaper)){card.tabIndex=-1;card.focus({preventScroll:true});card.scrollIntoView({block:'center'});linkedPaper=null}
   }
-  // The approved NORCET-Mains-Series-Plan.md minimum is 50 distinct full tests.
+  for(const r of [weekly.paper,...past])appendPaper(r,r===weekly.paper?featuredGrid:grid);
+  const archiveRows=(Array.isArray(series.archives)?series.archives:[]).filter(r=>r.archived===true&&safePath(r.path)&&(hasArchivedAttempt(r)||linkedPaper===r.path));
+  if(archiveRows.length){const archived=node('details',undefined,'history archived-master-history'),archiveGrid=node('div',undefined,'cards');archived.append(node('summary','Previous mock versions · '+archiveRows.length),archiveGrid);archived.open=archiveRows.some(r=>{const saved=get(liveKey(r),null);return linkedPaper===r.path||validState(saved,r)&&!saved.finishedAt});catalog.append(archived);for(const r of archiveRows)appendPaper(r,archiveGrid,true)}
+  // The approved NORCET-Mains-Series-Plan.md target is 100 distinct full tests.
   // Upcoming is an editorial status only: never add held/pending papers to the grid.
-  const plannedMore=mains.length>0&&mains.length<50,heldMains=Array.isArray(series.held)&&series.held.some(r=>typeof r?.path==='string'&&/^Mock-Tests\/NORCET-Mains-Test-Series-\d{3}-160\.md$/.test(r.path)&&!list.some(p=>p.path===r.path));
+  const plannedMore=mains.length>0&&mains.length<100,heldMains=Array.isArray(series.held)&&series.held.some(r=>typeof r?.path==='string'&&/^Mock-Tests\/NORCET-Mains-Test-Series-\d{3}-160(?:-v(?:[2-9]|[1-9]\d))?\.md$/.test(r.path)&&!list.some(p=>p.path===r.path));
   if(plannedMore||heldMains){const upcoming=node('p',undefined,'series-upcoming');upcoming.append(node('strong','Upcoming'),node('span','More Mains mocks in preparation.'));catalog.append(upcoming)}
  }
  async function open(r,mode,row){
-  if(opening)return;opening=true;say('Loading test…');
+  if(opening)return;
+  if(r.archived===true&&mode!=='resume'&&(mode!=='history'||!row||!archivedHistory(r).some(a=>a.id===row.id&&a.signature===r.signature))){say('This earlier paper is kept only for your saved results and existing attempts.',true);return}
+  opening=true;say('Loading test…');
   try{await loadPaper(r);say('');if(mode==='history'){if(row.signature!==r.signature){showSummary(row,true);return}showSummary(row);return}
    const saved=get(liveKey(r),null);
    if(mode==='resume'){if(!validState(saved,r)||saved.finishedAt){drawCatalog();return}attempt=saved;initTiming(attempt,true)}

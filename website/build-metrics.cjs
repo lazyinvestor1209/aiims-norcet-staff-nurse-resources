@@ -182,6 +182,26 @@ assert(endocrineLegacy.every(q=>missionStems.has(normalizeMissionStem(q.stem))),
 
 const curatedVideos=[["Nursing-Foundations","td6n7bkBW1I","theory","Fundamentals of Nursing — complete lecture (Pari Ma'am)","Fundamentals of Nursing","Chapters/Nursing-Foundations/Concepts/Nursing-Foundations-Video-and-Research-Guide.md","Public title and description reviewed; full playback not reviewed"],["Anatomy-and-Physiology","XRu9B06VJgY","mcq","Important anatomy and physiology questions for NORCET — Sneha E Medical Classes","Anatomy and physiology revision","Chapters/Anatomy-and-Physiology/README.md","Public title and description reviewed; full playback not reviewed"],["Anatomy-and-Physiology","XRu9B06VJgY","pyq","Anatomy and physiology — reported NORCET previous-year questions","Anatomy and physiology revision","Chapters/Anatomy-and-Physiology/README.md","Publisher description advertises previous-year questions; exact original questions unverified"]];
 for(const [chapter,id,kind,title,topic,source,evidence] of curatedVideos){assert(resources[source],'Video source chapter missing: '+source);const list=videoCatalog[chapter]||=[];if(!list.some(v=>v.id===id&&v.kind===kind&&v.source===source))list.push({id,kind,title,topic,source,url:'https://www.youtube.com/watch?v='+id,evidence});}
+
+// Publicly listed short NORCET recall discussions verified on the publisher's channel.
+// These are optional study videos, not official questions, and never counted as MCQs.
+const shortRecallVideos=[["Obstetric-and-Midwifery-Nursing","zzOALvD1J9I","Obstetric nursing","Mains",1795],["Nursing-Foundations","kSAEfbEuA_8","Fundamentals of nursing","Mains",538],["Child-Health-Nursing","TNZiZauCP9o","Child health nursing","Mains",1557],["Child-Health-Nursing","JRHw8-KPSxw","Child health nursing","Prelims",662],["Nursing-Foundations","jGQQWC5TG00","Fundamentals of nursing","Prelims",1285],["Mental-Health-Nursing","4Qkky5mo6Z0","Mental health nursing","Prelims",1049],["Pharmacology","0QZkxtRpoKU","Pharmacology","Mains",752],["Pharmacology","G3akJ-34K34","Pharmacology","Prelims",378],["Community-Health-Nursing","KP2uczbZaUQ","Community health nursing","Prelims",702]];
+for(const [chapter,id,topic,stage,durationSeconds] of shortRecallVideos){
+ const source='Chapters/'+chapter+'/README.md';assert(resources[source],'Short video chapter missing: '+source);
+ if(Object.values(videoCatalog).some(list=>list.some(v=>v.id===id)))continue;
+ const list=videoCatalog[chapter]||=[];
+ list.push({id,kind:'pyq',title:topic+' — NORCET '+stage+' reported recall discussion',topic,source,url:'https://www.youtube.com/watch?v='+id,channelId:'UCYCluhVcwwqlvfmkDdTmY3Q',durationSeconds,evidence:'Public NPrep channel shelf verified 28 December 2026; exact official exam items and full playback not verified'});
+}
+// Short supplemental teaching and practice resources, verified on exact public publisher shelves.
+// Clinical content is not independently certified by title/metadata and these are never scored as MCQs.
+const shortSupplementalVideos=[["Neonatal-Nursing","vdVMDPdoDzw","mcq","Neonatal ICU Nursing MCQs with Answers | NICU Quiz for Competitive Exams","NICU nursing",823,"UC69Jc_ccR3cSxJysGm0PVTQ"],["Neonatal-Nursing","7ZKqY6Cz1QQ","theory","Kangaroo Mother Care (KMC) Explained | Benefits, Procedure & Nursing Care | NORCET11","Kangaroo mother care",884,"UC5dmVR94CM6nWxHFYVwqgRg"],["Community-Health-Nursing","ReH_1h4mzeA","theory","National Health Programmes | CHN | NORCET, RRB Nursing Officer & All Nursing Exams 2026","National health programmes",1025,"UC5dmVR94CM6nWxHFYVwqgRg"],["Community-Health-Nursing","3_LqEW07juU","theory","Occupational Health Explained | Important Short Topic for NORCET 10 | RRB Nursing Exam","Occupational health",615,"UC5dmVR94CM6nWxHFYVwqgRg"],["Community-Health-Nursing","m4YCLIxizLo","mcq","15 Community Health Nursing MCQs You Need to Know in 2025","Community health nursing",1259,"UC69Jc_ccR3cSxJysGm0PVTQ"],["Nervous-System","ZEFUsCY7ufo","theory","Anatomy of the Brain Explained | Parts, Lobes, Functions & Structures | Nursing Students","Brain anatomy",638,"UC69Jc_ccR3cSxJysGm0PVTQ"],["Communicable-and-Tropical-Diseases","6Gx16oRiE1M","theory","Diseases and Causative Agents | NORCET | AIIMS","Causative agents",303,"UC69Jc_ccR3cSxJysGm0PVTQ"],["Nervous-System","YpbauE52NBs","mcq","RRB Nursing Superintendent 2026 | Nervous System MCQs For RRB Nursing Officer Exam","Nervous system anatomy and physiology",903,"UC_Ro1TpdmUkhgck7DbPDUrQ"],["Nervous-System","OBXrQOag1zs","mcq","Cranial Nerves One Shot | Most Important MCQs For RRB Nursing Superintendent Exam 2026","Cranial nerves",669,"UC_Ro1TpdmUkhgck7DbPDUrQ"],["Neurological-System","s2BCKMkwWrU","theory","Lumbar Puncture One Shot | RRB Nursing Superintendent, PGIMER, SGPGI, NORCET, CHO","Lumbar puncture",1867,"UC_Ro1TpdmUkhgck7DbPDUrQ"],["Pharmacology","VzB6ln9qd6M","theory","High-Alert Medications: Importance, Nursing Responsibilities & Patient Safety","Medication safety",667,"UC69Jc_ccR3cSxJysGm0PVTQ"]];
+assert.equal(new Set(shortSupplementalVideos.map(v=>v[1])).size,shortSupplementalVideos.length,'Supplemental video watch IDs must be unique');
+for(const [chapter,id,kind,title,topic,durationSeconds,channelId] of shortSupplementalVideos){
+ const source='Chapters/'+chapter+'/README.md';assert(resources[source],'Supplemental video chapter missing: '+source);
+ if(Object.values(videoCatalog).some(list=>list.some(v=>v.id===id)))continue;
+ const list=videoCatalog[chapter]||=[];
+ list.push({id,kind,title,topic,source,url:'https://www.youtube.com/watch?v='+id,channelId,durationSeconds,evidence:'Public publisher shelf verified 28 December 2026; supplementary teaching and practice; full playback not independently reviewed'});
+}
 // A video explicitly classified as question practice anywhere must not be filed as theory.
 // Keep each source association and explicit MCQ/PYQ category, without duplicating a source entry.
 function separatePracticeVideos(catalog){
@@ -216,7 +236,8 @@ const missionTarget=48000;
 const masterDir=path.join(root,'Mock-Tests');
 const masterFiles=walk(masterDir).map(f=>({path:path.relative(root,f).split(path.sep).join('/'),markdown:fs.readFileSync(f,'utf8')})).filter(f=>masterPaperProfile(f.path));
 const reviewedDigests=JSON.parse(fs.readFileSync(path.join(__dirname,'master-mock-releases.json'),'utf8'));
-const masterSeries=buildMasterCatalog(masterFiles,chapters.map(c=>c.id),reviewedDigests,{parseBank,countSlots,questionDifficulty,practiceKey,bankSignature,digest:s=>createHash('sha256').update(s,'utf8').digest('hex')},[...missionStems]);
+const masterArchiveManifest=JSON.parse(fs.readFileSync(path.join(__dirname,'master-mock-archives.json'),'utf8'));
+const masterSeries=buildMasterCatalog(masterFiles,chapters.map(c=>c.id),reviewedDigests,{parseBank,countSlots,questionDifficulty,practiceKey,bankSignature,digest:s=>createHash('sha256').update(s,'utf8').digest('hex')},[...missionStems],masterArchiveManifest);
 const beforeMaster=missionStems.size;
 for(const record of masterSeries.records){
  const file=masterFiles.find(f=>f.path===record.path);
