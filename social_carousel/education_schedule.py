@@ -209,7 +209,7 @@ def _visual_caption(lesson):
 
 def _eligible_pair(q,ledger,bank,near_duplicate,historical_stems,allow_slot=None):
     from verified_pyq import ROWS
-    if q.id in ledger.get("used_ids",()) or q.stem_hash in ledger.get("used_stems",()):
+    if q.difficulty!="Easy" or q.id in ledger.get("used_ids",()) or q.stem_hash in ledger.get("used_stems",()):
         return False
     history=set(historical_stems(ledger,list(bank)+[q]))
     history.update(normalized_stem(row["stem"]) for row in ROWS)
@@ -258,7 +258,9 @@ def prepare_education(bank,ledger,h,day,promo,near_duplicate,historical_stems,ro
                   and lesson["id"] not in REVISION_EXAMPLES
                   for qid in pairs.get(lesson["id"],())
                   if _eligible_pair(facts[qid],ledger,bank,near_duplicate,historical_stems)]
-        if not eligible: raise RuntimeError("No unused verified morning concept and paired question.")
+        if not eligible:
+            _reserve_low("PAIRED_CONCEPT",0)
+            raise RuntimeError("No unused verified morning concept and Easy paired question.")
         lesson,q=eligible[0]
         _reserve_low("PAIRED_CONCEPT",len({l["id"] for l,_ in eligible})-1)
         slides=render_lesson(lesson);cap=lesson_caption(lesson).replace(

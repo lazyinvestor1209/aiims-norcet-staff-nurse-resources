@@ -4,7 +4,7 @@ import unittest
 from dataclasses import replace
 from unittest.mock import Mock,patch
 from urllib.error import HTTPError
-from gemini_mcq import (Gemini,Rejected,Unavailable,generate_batch,PRIMARY,LITE,LITE_REVIEW,CHECKS,GEN_SCHEMA,bound_to_source)
+from gemini_mcq import (Gemini,Rejected,Unavailable,generate_batch,PRIMARY,LITE,LITE_REVIEW,CHECKS,GEN_SCHEMA,bound_to_source,DRAFT,REVIEW,MAX_EXPLANATION_CHARS,PLAIN_LANGUAGE_GUIDE)
 from question_bank import Question
 from publisher import fresh_state
 import daily_reel_publisher as p
@@ -37,6 +37,77 @@ class GeminiTests(unittest.TestCase):
         _,model,reviewer=self.generate(client)
         self.assertEqual((model,reviewer),(LITE,LITE_REVIEW))
         self.assertEqual([c.args[0] for c in client.call.call_args_list],[PRIMARY,LITE,LITE_REVIEW])
+
+    @staticmethod
+    def response(payload):
+        response=Mock()
+        response.read.return_value=json.dumps({"candidates":[{"finishReason":"STOP","content":{"parts":[{"text":json.dumps(payload)}]}}]}).encode()
+        context=Mock()
+        context.__enter__=Mock(return_value=response)
+        context.__exit__=Mock(return_value=False)
+        return context
+
+    @staticmethod
+    def rate_limit():
+        return HTTPError("https://example.invalid",429,"RESOURCE_EXHAUSTED",{},None)
+
+    def test_real_http_429_generation_alternate_then_review(self):
+        api=Gemini("fake-key")
+        with patch.object(api.opener,"open",side_effect=[self.rate_limit(),self.response(D),self.response(R)]) as op:
+            drafted,model,reviewer=self.generate(api)
+        self.assertTrue(bound_to_source(Q,drafted[0]))
+        self.assertEqual((model,reviewer),(LITE,LITE_REVIEW))
+        self.assertEqual(op.call_count,3)
+        self.assertEqual([c.args[0].full_url.split("/")[-1].split(":")[0] for c in op.call_args_list],[PRIMARY,LITE,LITE_REVIEW])
+
+    def test_real_http_429_review_alternate_is_distinct(self):
+        api=Gemini("fake-key")
+        with patch.object(api.opener,"open",side_effect=[self.response(D),self.rate_limit(),self.response(R)]) as op:
+            drafted,model,reviewer=self.generate(api)
+        self.assertTrue(bound_to_source(Q,drafted[0]))
+        self.assertEqual((model,reviewer),(PRIMARY,LITE_REVIEW))
+        self.assertEqual(op.call_count,3)
+
+    @patch.dict("os.environ",{"IG_GEMINI_ENABLED":"true","GEMINI_API_KEY":"fixture"})
+    def test_all_generation_or_review_rate_limits_use_bank_without_fourth_call(self):
+        for responses,calls in (
+                ([self.rate_limit(),self.rate_limit()],2),
+                ([self.rate_limit(),self.response(D),self.rate_limit()],3),
+                ([self.response(D),self.rate_limit(),self.rate_limit()],3)):
+            api=Gemini("fake-key")
+            with self.subTest(calls=calls),patch.object(api.opener,"open",side_effect=responses) as op,patch("gemini_mcq.Gemini",return_value=api):
+                draft,meta=p.gemini_draft(Q,fresh_state(),[Q])
+                self.assertIsNone(draft)
+                self.assertEqual(meta,{"origin":"verified-bank","reason":"Gemini HTTP 429"})
+                self.assertEqual(op.call_count,calls)
+
+    @patch.dict("os.environ",{"IG_GEMINI_ENABLED":"true","GEMINI_API_KEY":"fixture"})
+    def test_quota_exhaustion_in_required_verification_cannot_claim_ai_success(self):
+        api=Gemini("fake-key")
+        with patch.object(api.opener,"open",side_effect=[self.rate_limit(),self.rate_limit()]) as op,patch("gemini_mcq.Gemini",return_value=api):
+            with self.assertRaisesRegex(RuntimeError,"Gemini read-only verification failed: Gemini HTTP 429"):
+                p.gemini_draft(Q,fresh_state(),[Q],required=True)
+            self.assertEqual(op.call_count,2)
+
+    def test_plain_english_detail_contract_and_independent_reviewer_rejections(self):
+        self.assertIn(PLAIN_LANGUAGE_GUIDE,DRAFT)
+        self.assertIn(PLAIN_LANGUAGE_GUIDE,REVIEW)
+        self.assertIn("why the answer is correct",PLAIN_LANGUAGE_GUIDE)
+        self.assertIn("available text space",PLAIN_LANGUAGE_GUIDE)
+        self.assertIn(str(MAX_EXPLANATION_CHARS),DRAFT)
+        for key in ("layman_clear","explains_why"):
+            client=Mock();client.call.side_effect=[D,[dict(R[0],**{key:False})]]
+            with self.subTest(key=key),self.assertRaisesRegex(Rejected,"independent review rejected"):
+                self.generate(client)
+        client=Mock();client.call.return_value=[dict(D[0],explanation="A"*(MAX_EXPLANATION_CHARS+1))]
+        with self.assertRaisesRegex(Rejected,"plain-English explanation"):self.generate(client)
+        self.assertEqual(client.call.call_count,1)
+
+    def test_medium_anchor_never_sent_to_gemini(self):
+        client=Mock()
+        with self.assertRaisesRegex(Rejected,"invalid source anchors"):
+            generate_batch(client,[replace(Q,difficulty="Medium")],lambda q,s:[],lambda s:False)
+        client.call.assert_not_called()
 
     def test_no_retry_auth(self):
         client=Mock();client.call.side_effect=Unavailable("permission")

@@ -15,14 +15,14 @@ W,H,FPS,SECONDS=1080,1920,30,27
 QUESTION_SECONDS=15
 AUDIO_RATE=48000
 AUDIO_DESCRIPTION="Original programmed soft tonal mallet/piano harmony, crisp accelerating ticks, short bright reveal/outro; no sampled music, noise or rain"
-PREVIEW_FIRST="fact:neuro-afferent"
+PREVIEW_FIRST="fact:neuro-cns"
 FIRST_DATE=dt.date(2026,12,29)
 NAVY,BLUE,DEEP,BG,WHITE,MUTED,BORDER,GREEN,MINT=(design.NAVY,design.BLUE,design.DEEP,design.BG,design.WHITE,design.MUTED,design.BORDER,design.GREEN,design.MINT)
 tx,tw,wrap,text_block,rr=(design.tx,design.tw,design.wrap,design.text_block,design.rr)
 
 def question_frame(base,q,remaining):
     im=base.copy();d=ImageDraw.Draw(im);design.header(im,d,q.subject.upper()+"   •   "+q.difficulty.upper())
-    tx(d,(86,386),"15 SECOND QUIZ",26,BLUE,True)
+    tx(d,(86,386),"NORCET-STYLE PRACTICE • 15 SEC",26,BLUE,True)
     # Keep the approved layout, adapt type only if a new question is longer.
     chosen=None
     for size in (49,46,43,40,37):
@@ -41,7 +41,7 @@ def question_frame(base,q,remaining):
         h=round(len(wrap(d,opt,size,760,True))*size*1.18)
         text_block(d,197,y+(117-h)//2,opt,size,760,NAVY,True,1.18)
         y+=135
-    rr(d,(86,1330,994,1455),23,DEEP);tx(d,(111,1360),"Choose your answer",36,WHITE,True)
+    rr(d,(86,1330,994,1455),23,DEEP);tx(d,(111,1360),"Comment A / B / C / D",36,WHITE,True)
     rr(d,(820,1346,972,1439),28,MINT);tx(d,(896,1392),str(remaining),54,GREEN,True,"mm")
     design.footer(d);return im
 
@@ -81,7 +81,7 @@ def candidates(root,ledger,base=None,allow_reserved_id=None):
     base=design.background() if base is None else base
     for q in bank:
         if not (q.path==FACTS.as_posix() and q.id.startswith("fact:")
-                and q.difficulty in ("Easy","Medium") and q.label=="NORCET-style practice"
+                and q.difficulty=="Easy" and q.label=="NORCET-style practice"
                 and q.exam=="NORCET-style practice" and q.evidence
                 and all(ref in allowed for ref in q.evidence)
                 and q.letter in "ABCD" and len(q.options)==4):
@@ -98,18 +98,18 @@ def candidates(root,ledger,base=None,allow_reserved_id=None):
 def select_daily_question(root,ledger,day,preferred_id=None):
     root=Path(root); day=day if isinstance(day,dt.date) else dt.date.fromisoformat(str(day))
     eligible=list(candidates(root,ledger))
-    if not eligible: raise RuntimeError("No unused reviewed Easy/Medium fact fits the Reel.")
+    if not eligible:
+        print("DAILY_REEL_RESERVE_LOW: 0 eligible reviewed Easy facts; no publication.",flush=True)
+        raise RuntimeError("No unused reviewed Easy fact fits the Reel.")
     if preferred_id or day==FIRST_DATE:
         target=preferred_id or PREVIEW_FIRST
         match=next((q for q in eligible if q.id==target),None)
         if match:return match
         if preferred_id: raise RuntimeError("Requested preview fact is unavailable or already used.")
-    # Rotate among subjects and aim for 60/40 Easy/Medium over successive days.
+    # Rotate among subjects; only explicitly reviewed Easy questions are eligible.
     subjects=sorted({q.subject for q in eligible})
     start=day.toordinal()%len(subjects); rotation=subjects[start:]+subjects[:start]
-    desired="Easy" if day.toordinal()%5<3 else "Medium"
-    partition=[q for q in eligible if q.difficulty==desired] or eligible
-    return min(partition,key=lambda q:(rotation.index(q.subject),
+    return min(eligible,key=lambda q:(rotation.index(q.subject),
         hashlib.sha256((day.isoformat()+"|"+q.id).encode()).hexdigest()))
 
 def evidence_for(root,q):
@@ -231,7 +231,7 @@ def render_daily_reel(output,root=ROOT,ledger=None,day=None,question=None,draft=
     audio.unlink()
     caption=(f"NORCET-style nursing MCQ • {q.difficulty} | {q.subject}\n\n{q.stem}\n"
              +f"Correct answer: {q.letter}. {q.options['ABCD'.index(q.letter)]}. {q.explanation}\n\n"
-             +"Save this reel and share with a study friend. Follow @sarkaripe.nursing for more. Free nursing practice: sarkaripe.pages.dev (link in bio).\n"
+             +"Comment A, B, C or D before the answer reveal. Save this reel and share with a study friend. Follow @sarkaripe.nursing for more. Free nursing practice: sarkaripe.pages.dev (link in bio).\n"
              +f"Reference: {q.evidence[0]}. Original exam-pattern practice, not an official PYQ.\n"
              +"#NORCET #StaffNurse #NursingOfficer #SarkariPeNursing")
     (out/"caption.txt").write_text(caption+"\n",encoding="utf-8")
