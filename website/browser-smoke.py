@@ -4,7 +4,7 @@ from functools import partial
 from pathlib import Path
 import json, tempfile
 from threading import Thread
-from urllib.parse import urljoin, urlencode, unquote, urlsplit
+from urllib.parse import urljoin, urlencode, unquote, urlsplit, quote
 from playwright.sync_api import sync_playwright, expect
 
 site = Path(__file__).resolve().parent
@@ -3199,7 +3199,8 @@ try:
                 native_page.locator(".study-example summary").click()
                 expect(native_page.locator(".study-example details p").first).to_have_text(item["answer"]+". "+item["options"]["ABCD".index(item["answer"])])
                 expect(native_page.locator(".study-example details p").nth(1)).to_have_text(item["why"])
-                expect(native_page.locator(".study-example a[href*=doc]")).to_have_count(1)
+                expect(native_page.locator(".study-example").get_by_role("link",name="Practise the full question bank",exact=True)).to_have_attribute("href","../../?doc="+quote(item["path"],safe=""))
+                expect(native_page.locator(".study-example").get_by_role("link",name=item["source"],exact=True)).to_have_attribute("href",item["url"])
                 no_overflow(native_page)
             native_page.goto(base+"norcet/mock-tests/",wait_until="domcontentloaded")
             expect(native_page.locator("h1")).to_have_text("Free NORCET mock tests")
