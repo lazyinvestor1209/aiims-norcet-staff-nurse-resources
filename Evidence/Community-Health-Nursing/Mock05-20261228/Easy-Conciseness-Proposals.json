@@ -1,0 +1,674 @@
+[
+  {
+    "id": "CHN-M05-20261228-004",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "drinking water after boiling cool naturally no addition ice and protect from recontamination",
+    "stem": "A family in a flood relief shelter has safely boiled drinking water. They want to cool it quickly and offer to add ice made from an unverified local water source. Which advice is safest?",
+    "options": [
+      "Add the ice, as the water has already been boiled",
+      "Pour the water into a shared unwashed bucket to cool",
+      "Add a little untreated water to lower its temperature",
+      "Cool boiled water naturally; omit unverified ice"
+    ],
+    "rationales": [
+      "Ice can introduce microorganisms after water has been treated if its source or handling is unsafe.",
+      "An unwashed shared container can contaminate previously treated water.",
+      "Adding untreated water introduces the same risk as unsafe ice.",
+      "NCDC advises allowing boiled water to cool without adding ice and protecting it from new contamination during storage. Use a clean, covered container to preserve safety."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/08/PUBLIC-HEALTH-GUIDELINES-FOR-FLOOD-EVENT.pdf#page=17",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-008",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "joint water health block level correlate water testing with disease indicators for prevention",
+    "stem": "A block receives reports of unsafe water in several villages and increasing diarrheal illness at local clinics. What should the water and health teams do together before planning preventive measures?",
+    "options": [
+      "Review water test results alone without clinic reports",
+      "Count only hospital admissions and omit water-quality information",
+      "Wait for an annual report before comparing the two sources",
+      "Compare water tests with local disease reports"
+    ],
+    "rationales": [
+      "Water test results matter, but alone they may not show which populations are experiencing illness.",
+      "Hospital reports may miss people treated in primary care or the community and do not establish the environmental exposure.",
+      "Waiting for annual review delays prevention and response when health risks may be present.",
+      "India's joint water-quality and health SOP supports linking water testing with health indicators. Comparing the findings helps teams identify affected areas, investigate possible transmission and plan preventive action."
+    ],
+    "source": "https://jaljeevanmission.gov.in/sites/default/files/2025-04/SOP-for-Joint-Action-on-Water-Quality-Monitoring-Health-Outcomes.pdf#page=9",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-021",
+    "difficulty": "Easy",
+    "key": "A",
+    "objective": "Secondhand e-cigarette aerosol",
+    "stem": "A student says that the cloud from an e-cigarette is only harmless water vapour. What should the nurse explain?",
+    "options": [
+      "Aerosol can contain harmful substances affecting others",
+      "It contains only drinking water",
+      "It cannot affect anyone except the device user",
+      "It becomes harmless if it has a pleasant smell"
+    ],
+    "rationales": [
+      "E-cigarette emissions can contain harmful substances, so inhalation by people nearby is also a health concern.",
+      "The aerosol is not simply water vapour.",
+      "People around the user may inhale emissions.",
+      "Odour does not establish the safety of an inhaled substance."
+    ],
+    "source": "https://www.who.int/news-room/questions-and-answers/item/tobacco-e-cigarettes",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-026",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Whole tobacco-free school campus",
+    "stem": "A visitor argues that the school's no-tobacco rule applies only to students. Which explanation is correct under tobacco-free education guidance?",
+    "options": [
+      "Teachers and visitors are exempt",
+      "It applies to everyone, including staff and visitors",
+      "Tobacco use is permitted whenever lessons are not taking place",
+      "The rule concerns cigarettes but not use of chewing tobacco"
+    ],
+    "rationales": [
+      "Staff and visitors contribute to the school environment and are not exempt.",
+      "A tobacco-free institution applies its no-use norm to students, staff and others on the premises.",
+      "Use outside lesson hours can still expose people and undermine the policy.",
+      "The guidance addresses tobacco use, including smoking and chewing."
+    ],
+    "source": "https://www.ntcp.mohfw.gov.in/assets/document/TEFI-Guidelines.pdf#page=8",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-028",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "Pasteurized milk choice",
+    "stem": "A pregnant woman asks the community nurse which type of milk is a safer choice when buying milk to drink. Which should the nurse recommend?",
+    "options": [
+      "Raw milk from a familiar vendor",
+      "Raw milk kept in a clean bottle",
+      "Raw milk with no unusual smell",
+      "Properly stored pasteurized milk"
+    ],
+    "rationales": [
+      "A familiar supplier does not establish that raw milk is free of harmful organisms.",
+      "A clean bottle does not eliminate microorganisms already in the milk.",
+      "Contamination can be present without an unusual smell.",
+      "Pasteurization uses controlled heat treatment to reduce dangerous microorganisms. Safe storage and handling are still important."
+    ],
+    "source": "https://www.who.int/docs/default-source/food-safety/five-keys-to-safer-food-poster/5keys-en.pdf",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-031",
+    "difficulty": "Easy",
+    "key": "C",
+    "objective": "Tobacco-free institution code of conduct",
+    "stem": "A school is revising its written rules to reinforce tobacco prevention. Which norm should be included as part of a tobacco-free campus approach?",
+    "options": [
+      "Allow tobacco use during breaks",
+      "Permit chewing tobacco in staff rooms",
+      "Include a written no-tobacco-use norm",
+      "Restrict tobacco rules to students taking examinations"
+    ],
+    "rationales": [
+      "Break periods do not remove the need for a tobacco-free environment.",
+      "Staff rooms are part of the institution and tobacco use undermines the policy.",
+      "A clear written no-use norm helps communicate the expected behaviour and supports implementation.",
+      "The policy is not limited to examinations or specific student groups."
+    ],
+    "source": "https://www.ntcp.mohfw.gov.in/assets/document/TEFI-Guidelines.pdf#page=16",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-034",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Rear seat restraints",
+    "stem": "A healthy adult plans to ride in the rear seat of a car equipped with seat belts. What should the community nurse advise during a road-safety session?",
+    "options": [
+      "A seat belt is needed only on a long highway journey",
+      "Use the correctly fitted rear-seat belt",
+      "Hold firmly to the front seat instead of wearing a belt",
+      "Wear the belt only if sitting next to a window"
+    ],
+    "rationales": [
+      "Crashes can occur on short local journeys too.",
+      "A correctly fitted belt protects rear occupants and helps reduce the risk of being thrown against others during a crash.",
+      "Holding the seat cannot restrain the body adequately during sudden impact.",
+      "The protective purpose of the belt applies to the rear seat regardless of the seating position."
+    ],
+    "source": "https://cdn.who.int/media/docs/default-source/documents/health-topics/road-traffic-injuries/seat-belt_manual_eng.pdf?download=true#page=33",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-036",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "India electronic cigarette commercial prohibition",
+    "stem": "A student asks whether ordinary retail sale of e-cigarettes is permitted in India under the Prohibition of Electronic Cigarettes Act, 2019. Which answer is correct?",
+    "options": [
+      "Sale is freely permitted to all adults",
+      "Sale is allowed if a warning label is used",
+      "Sale is permitted when the product has a fruit flavour",
+      "Commercial sale is prohibited"
+    ],
+    "rationales": [
+      "The Act specifically prohibits sale rather than generally permitting adult retail sale.",
+      "A warning label does not remove the prohibition.",
+      "The prohibition is not lifted by flavouring.",
+      "The 2019 Act prohibits specified commercial activities involving electronic cigarettes, including sale."
+    ],
+    "source": "https://ntcp.mohfw.gov.in/assets/document/The-Prohibition-of-Electronic-Cigarettes-Production-Manufacture-Import-Export-Transport-Sale-Distribution-Storage-and-Advertisement%29-Act-2019.pdf#page=1",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-038",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Motorcycle helmet fit",
+    "stem": "At an adolescent road-safety session, a student demonstrates using a motorcycle helmet. Which action shows correct use?",
+    "options": [
+      "Wear a loose helmet with the strap hanging free",
+      "Use a well-fitting helmet with strap fastened",
+      "Carry the helmet on the arm during a short journey",
+      "Wear a helmet that moves freely and can come off easily"
+    ],
+    "rationales": [
+      "A loose unsecured helmet may move or come off during impact.",
+      "Correct fit and secure fastening help the helmet remain in place and protect the head.",
+      "Carrying the helmet does not protect the head.",
+      "Excess movement indicates inadequate fit."
+    ],
+    "source": "https://iris.who.int/bitstream/handle/10665/205348/B4649.pdf#page=63",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-041",
+    "difficulty": "Easy",
+    "key": "A",
+    "objective": "Oral nicotine pouch exposure",
+    "stem": "A young person believes a nicotine pouch cannot deliver nicotine because it contains no tobacco leaf. What is the correct explanation?",
+    "options": [
+      "Nicotine can be absorbed through the mouth lining",
+      "The pouch has no effect unless it is burned",
+      "Nicotine can enter the body only through the lungs",
+      "The absence of leaves proves the product is nicotine-free"
+    ],
+    "rationales": [
+      "The 2026 advisory describes oral absorption and systemic delivery of nicotine from these products. Lack of tobacco leaf does not make them nicotine-free.",
+      "Nicotine pouches target oral absorption without combustion.",
+      "Nicotine can enter the body through routes other than the lungs.",
+      "A product can contain nicotine derived from tobacco or synthetic sources even when it has no leaf material."
+    ],
+    "source": "https://ntcp.mohfw.gov.in/assets/document/CIRCULAR-ADVISORY/Advisory_on_Oral_Nicotine_Pouches_18-09-2026.pdf#page=1",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-044",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "NPHCE caregiver education",
+    "stem": "An older person has difficulty attending the health centre because of reduced mobility. A trained health worker visits the person's home under the elderly-care programme. Which activity is appropriate?",
+    "options": [
+      "Ask the family to stop all care until a hospital review",
+      "Provide only information about the date of the next clinic",
+      "Teach only the neighbours, leaving the person and caregiver out",
+      "Teach daily care and healthy ageing to the family"
+    ],
+    "rationales": [
+      "The family can provide appropriate care at home with support and guidance.",
+      "Clinic information is helpful but does not replace home-based care education.",
+      "The older person and their caregivers should be involved in the education that affects them.",
+      "Home visits provide opportunities to teach healthy practices and help family members care for an older person safely."
+    ],
+    "source": "https://www.nhm.gov.in/index1.php?lang=1&level=2&lid=605&sublinkid=1046",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-046",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Pan masala risk counselling",
+    "stem": "A student says pan masala without tobacco or nicotine must be completely safe. What does the tobacco-free educational institution guidance advise?",
+    "options": [
+      "Encourage regular use because it has no tobacco",
+      "Discourage use; it can still harm health",
+      "Recommend it as a mandatory alternative to tobacco",
+      "Treat absence of nicotine as a guarantee of safety"
+    ],
+    "rationales": [
+      "Tobacco-free pan masala is not automatically harmless.",
+      "The guideline explicitly advises discouraging its use because it can be harmful even without tobacco or nicotine.",
+      "Health education should not promote another harmful product as a substitute.",
+      "The absence of one harmful substance does not guarantee that all ingredients and effects are safe."
+    ],
+    "source": "https://www.ntcp.mohfw.gov.in/assets/document/TEFI-Guidelines.pdf#page=8",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-051",
+    "difficulty": "Easy",
+    "key": "C",
+    "objective": "Protective cold-weather clothing",
+    "stem": "A family asks what clothing should be used for necessary outdoor travel during a cold wave. Which is the best advice?",
+    "options": [
+      "Wear one thin cotton shirt",
+      "Wear tightly fitted clothes with exposed hands",
+      "Wear several warm layers and cover exposed areas",
+      "Wear light clothing to avoid perspiring"
+    ],
+    "rationales": [
+      "A thin shirt provides insufficient insulation in extreme cold.",
+      "Tight or incomplete clothing may provide poor protection and leave hands vulnerable.",
+      "Several insulating layers and coverage of exposed parts help retain body heat and protect the skin. Stay indoors when possible.",
+      "Inadequate insulation increases the risk of excessive cooling."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/uploads/pdf/state35.pdf#page=162",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-054",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Pedestrian road crossing safety",
+    "stem": "A child is learning to walk to school along a busy road. Which habit helps reduce road injury risk?",
+    "options": [
+      "Cross between moving vehicles without looking",
+      "Use a safe crossing and check traffic",
+      "Walk in the traffic lane while using headphones",
+      "Follow another pedestrian without checking traffic"
+    ],
+    "rationales": [
+      "Crossing without adequate visibility or attention increases danger.",
+      "A suitable designated crossing and attention to traffic help reduce pedestrian risk. Children may need adult supervision depending on age and conditions.",
+      "Walking in the traffic lane while distracted increases exposure to vehicles.",
+      "A person should not assume the actions of another pedestrian make crossing safe."
+    ],
+    "source": "https://www.who.int/en/news-room/fact-sheets/detail/road-traffic-injuries",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-064",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "Recurring household mould",
+    "stem": "A family repeatedly wipes mould from a wall, but a leaking pipe keeps the wall damp. Which preventive action is most important?",
+    "options": [
+      "Continue wiping the surface without changing the leak",
+      "Paint over the wet wall immediately",
+      "Cover the damp wall with a curtain",
+      "Repair the leak and arrange safe cleanup"
+    ],
+    "rationales": [
+      "The mould can recur while the moisture source remains.",
+      "Paint does not correct the water problem and can fail over damp surfaces.",
+      "A covering conceals the problem without drying the wall.",
+      "Controlling persistent moisture and correcting the cause helps prevent recurrent mould. Arrange appropriate cleanup."
+    ],
+    "source": "https://www.epa.gov/mold/what-are-basic-mold-cleanup-steps",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-066",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Indoor smoke from coil or incense",
+    "stem": "A family burns incense sticks and mosquito coils in a small closed living room each evening. Which advice supports healthier indoor air?",
+    "options": [
+      "Burn more coils while keeping the windows shut",
+      "Avoid burning them in closed rooms",
+      "Cover the smoke smell with room perfume",
+      "Place the coils near a sleeping child's face"
+    ],
+    "rationales": [
+      "This increases combustion pollution in the enclosed room.",
+      "Reducing such smoke sources can decrease indoor pollutant exposure. Appropriate non-smoke mosquito protection can be considered.",
+      "Perfume does not remove harmful emissions.",
+      "Children close to a smoke source can receive high exposure."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/04/3065716611669017053.pdf#page=18",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-068",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "Ozone-producing purifier",
+    "stem": "A resident with respiratory symptoms asks whether an indoor air purifier that intentionally generates ozone is a safe way to improve room air. Which advice is appropriate?",
+    "options": [
+      "Choose it because ozone is always beneficial indoors",
+      "Increase its ozone output in a small occupied room",
+      "Use it instead of controlling any indoor smoke sources",
+      "Avoid ozone-producing air purifiers"
+    ],
+    "rationales": [
+      "Ozone is a respiratory irritant and does not provide universally safe indoor air.",
+      "A higher ozone output can increase harmful exposure.",
+      "Air cleaning does not replace removal of pollutants at their source.",
+      "Indian public health guidance advises against purifiers that generate ozone. Use suitable non-ozone alternatives and follow manufacturer instructions."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/uploads/pdf/Guidance%20note%20on%20CHEST%20Clinic%20NPCCHH%20November%202025.pdf#page=13",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-071",
+    "difficulty": "Easy",
+    "key": "C",
+    "objective": "Brucellosis occupational protection",
+    "stem": "A worker helps with deliveries of farm animals in an area where brucellosis occurs. Which protective practice should the community nurse reinforce?",
+    "options": [
+      "Handle reproductive tissues with bare hands",
+      "Use the same cloth for animal work and preparing food",
+      "Wear suitable gloves and protective clothing",
+      "Wash equipment only at the end of the week"
+    ],
+    "rationales": [
+      "Infected reproductive tissues may expose workers to Brucella organisms.",
+      "Using contaminated material in food preparation can transfer infection risks.",
+      "Animal placenta and birth secretions can carry infection. Appropriate protective barriers help reduce occupational exposure.",
+      "Hygiene should be maintained during animal work according to approved procedures rather than postponed for prolonged periods."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/uploads/pdf/COH2.pdf#page=68",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-074",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Scrub typhus protective clothing",
+    "stem": "A community nurse gives practical advice to workers entering scrub vegetation in a scrub typhus risk area. Which clothing choice helps reduce contact with the vector?",
+    "options": [
+      "Shorts and open sandals",
+      "Full sleeves, long trousers, socks and shoes",
+      "Bare feet to avoid sweating",
+      "A head cover with the legs and arms exposed"
+    ],
+    "rationales": [
+      "Exposed skin and feet are more accessible to mites.",
+      "Covering the body reduces exposed skin during work in mite-infested vegetation. Other recommended precautions remain important.",
+      "Bare feet increase contact with vegetation and ground surfaces.",
+      "A head cover alone leaves other body areas exposed."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/uploads/pdf/COH2.pdf#page=48",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-076",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "KFD high-risk forest area avoidance",
+    "stem": "A recent monkey death has been reported in a known Kyasanur forest disease risk area. What immediate advice should the community nurse give residents who routinely visit that location?",
+    "options": [
+      "Visit the area to see what happened",
+      "Take children there to observe the wildlife",
+      "Allow routine visits until human cases occur",
+      "Avoid the affected forest patch"
+    ],
+    "rationales": [
+      "Unnecessary entry may expose people to infected ticks.",
+      "Children should not be brought into a suspected high-risk location.",
+      "Prevention should not wait until human illness occurs.",
+      "Avoiding the reported hotspot helps reduce exposure while authorities assess the risk."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/04/Kyasanur-Forest-Disease-A-public-health-concern.pdf#page=8",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-078",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Avian influenza safe food preparation",
+    "stem": "During an avian influenza awareness session, a resident asks how eggs and poultry from healthy sources should be prepared. Which advice is appropriate?",
+    "options": [
+      "Consume raw eggs if they look fresh",
+      "Cook eggs and poultry thoroughly",
+      "Eat partially cooked poultry if it smells normal",
+      "Use poultry from sick animals if the skin is removed"
+    ],
+    "rationales": [
+      "A fresh appearance does not establish that a raw animal product is safe.",
+      "Proper handling and thorough cooking reduce foodborne hazards. Obtain food from suitable healthy sources.",
+      "Smell cannot establish the safety of inadequately cooked poultry.",
+      "Sick animals should not be used for human consumption."
+    ],
+    "source": "https://www.who.int/news-room/questions-and-answers/item/influenza-avian",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-084",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "School grain storage",
+    "stem": "During a PM POSHAN kitchen inspection, a nurse notices rice sacks placed directly on a damp floor. What storage improvement should be suggested?",
+    "options": [
+      "Move the sacks to another damp section of the floor",
+      "Stack them beside the kitchen sink for convenience",
+      "Cover the sacks but leave them on the ground",
+      "Use a raised platform in a dry protected store"
+    ],
+    "rationales": [
+      "Location alone does not remove the moisture hazard.",
+      "Storage beside a sink can increase exposure to moisture.",
+      "A cover does not prevent moisture entering through the ground.",
+      "Keeping sacks off the ground on a suitable platform helps protect food from dampness, pests and contamination."
+    ],
+    "source": "https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines%20on%20PM%20POSHAN%20SCHEME.pdf#page=49",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-086",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Protect served school food",
+    "stem": "Freshly prepared school food is awaiting distribution. Which action protects it from dust and flies?",
+    "options": [
+      "Leave serving containers uncovered until the children arrive",
+      "Keep food covered with clean fitted lids",
+      "Place the containers on the ground outdoors",
+      "Use a dirty cloth left beside the waste bin as a cover"
+    ],
+    "rationales": [
+      "Uncovered food is exposed to dust and insects.",
+      "A suitable clean cover protects the food from contamination during storage and serving.",
+      "The ground and outdoor surroundings can introduce additional contaminants.",
+      "A dirty cover can contaminate the food it is intended to protect."
+    ],
+    "source": "https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines%20on%20PM%20POSHAN%20SCHEME.pdf#page=91",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-088",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "School nutrition garden learning",
+    "stem": "A school plans a kitchen garden as part of PM POSHAN nutrition education. What is its main educational benefit for children?",
+    "options": [
+      "Replace all school classroom activities",
+      "Provide food for sale without involving children",
+      "Teach only the prices of agricultural crops",
+      "Teach children practical food-growing skills"
+    ],
+    "rationales": [
+      "The garden complements learning rather than replacing the curriculum.",
+      "The programme emphasizes participation and learning, not commercial sale as the main aim.",
+      "Crop prices are not the principal health and nutrition learning objective.",
+      "Children can learn how food is grown, cared for and included in healthy diets through practical participation."
+    ],
+    "source": "https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines%20on%20PM%20POSHAN%20SCHEME.pdf#page=60",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-091",
+    "difficulty": "Easy",
+    "key": "C",
+    "objective": "Preparedness for menstruation at school",
+    "stem": "An adolescent has recently started menstruating and worries that bleeding may begin unexpectedly while she is at school. What practical preparation can the nurse suggest?",
+    "options": [
+      "Avoid attending school whenever her next period might begin",
+      "Depend on another student always having a spare product",
+      "Carry a spare product in a private pouch",
+      "Use a single product for the entire school week"
+    ],
+    "rationales": [
+      "Menstruation should not prevent regular school attendance; practical support is preferable.",
+      "A spare product from another student may not be available when needed.",
+      "Keeping a spare chosen product readily available can reduce anxiety and support timely management of unexpected bleeding.",
+      "Menstrual products should be changed appropriately rather than used for prolonged periods."
+    ],
+    "source": "https://www.unicef.org/asia-pacific/stories/how-to-talk-to-daughter-periods",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-094",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Reusable menstrual product hygiene",
+    "stem": "An adolescent uses reusable cloth pads. What cleaning advice should the nurse reinforce?",
+    "options": [
+      "Reuse them while damp after a quick rinse",
+      "Wash with clean water and soap; dry fully",
+      "Store used pads together with clean underwear without washing",
+      "Use a dirty cloth to wipe and immediately reuse them"
+    ],
+    "rationales": [
+      "Damp partially cleaned material is not appropriate for reuse.",
+      "Washing with soap and clean water and allowing complete drying support hygienic reuse. Follow the product instructions.",
+      "Used and clean materials should be handled hygienically to avoid contamination.",
+      "Wiping alone does not adequately clean reusable menstrual material."
+    ],
+    "source": "https://www.unicef.org/supply/menstrual-hygiene-products",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-096",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "Regular product changing",
+    "stem": "A student asks how long a menstrual product can be left unchanged during the day. Which general advice is appropriate?",
+    "options": [
+      "Continue using it as long as no one else notices",
+      "Wait until the end of the school day regardless of flow",
+      "Use one product for all days of menstruation",
+      "Change regularly as directed for type and flow"
+    ],
+    "rationales": [
+      "Appearance to others is not a reliable guide to hygiene or comfort.",
+      "A fixed school-day delay does not account for product type or bleeding.",
+      "A single product is not intended to manage an entire period without changing.",
+      "Products have different safe-use guidance and absorbency. Regular changing according to product instructions and flow supports comfort and hygiene."
+    ],
+    "source": "https://www.unicef.org/parenting/health/talking-about-periods-at-home",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-098",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Menstrual cycle preparation",
+    "stem": "An adolescent asks how she can become better prepared for the next menstrual period, even though her early cycles may be irregular. What advice is useful?",
+    "options": [
+      "Assume every cycle will begin on the exact same date",
+      "Record cycle dates and prepare supplies",
+      "Avoid making a note because the cycle must be ignored",
+      "Use the calendar to rule out any need for clinical advice"
+    ],
+    "rationales": [
+      "Early cycles can be irregular, so exact timing cannot be guaranteed.",
+      "A record can help the adolescent understand patterns and prepare for bleeding. It is not a guarantee of an exact start date.",
+      "Recording dates can support practical preparedness and understanding.",
+      "Calendar records do not replace assessment if unusual symptoms or concerns arise."
+    ],
+    "source": "https://nhm.gov.in/images/pdf/communitisation/asha/ASHA_Induction_Module_English.pdf#page=103",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-106",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Child-resistant packaging",
+    "stem": "A caregiver asks what type of medicine container can help reduce accidental poisoning risk in a home with young children. Which advice is appropriate?",
+    "options": [
+      "Use containers designed to open very easily",
+      "Use child-resistant packs; store securely",
+      "Use open bowls on a low table",
+      "Use unlabelled containers that children cannot recognize"
+    ],
+    "rationales": [
+      "Very easy access can increase the chance of accidental ingestion.",
+      "Child-resistant packaging adds a protective barrier but does not replace secure inaccessible storage.",
+      "Open containers provide no protection from children.",
+      "Unlabelled containers increase the risk of confusion and accidental use."
+    ],
+    "source": "https://iris.who.int/bitstream/handle/10665/104772/9789241506823_Module-9_eng.pdf?isAllowed=y&sequence=11#page=67",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-108",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "Childcare toothbrush sharing",
+    "stem": "A community nurse introduces supervised toothbrushing in a child-care centre. Which practice should be followed?",
+    "options": [
+      "Allow children to borrow a brush if their own is missing",
+      "Use one toothbrush for the whole group",
+      "Exchange toothbrushes between children after rinsing with water",
+      "Give every child an individual brush"
+    ],
+    "rationales": [
+      "Borrowing a used toothbrush can transfer saliva or other contamination.",
+      "A shared toothbrush is not appropriate for individual oral hygiene.",
+      "Rinsing does not make a used toothbrush suitable for another child.",
+      "Individual use avoids transferring material from one child's mouth to another's."
+    ],
+    "source": "https://stacks.cdc.gov/view/cdc/23148/cdc_23148_DS1.pdf#page=59",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-111",
+    "difficulty": "Easy",
+    "key": "C",
+    "objective": "UV index interpretation",
+    "stem": "During a community weather-awareness session, residents ask what a higher ultraviolet index means. Which explanation is correct?",
+    "options": [
+      "The weather must be colder",
+      "Sun damage is less likely",
+      "Greater risk of damage to skin and eyes",
+      "The index measures only air pollution"
+    ],
+    "rationales": [
+      "Air temperature and ultraviolet exposure are different measures.",
+      "A higher index indicates greater rather than lower potential for damage.",
+      "The UV index communicates the level of ultraviolet radiation and helps guide appropriate protection of skin and eyes.",
+      "Air pollution is measured using other indicators such as the air quality index."
+    ],
+    "source": "https://www.who.int/news-room/questions-and-answers/item/radiation-the-ultraviolet-%28uv%29-index",
+    "status": "Provisional concise easy option; unchanged correct objective and rationale"
+  },
+  {
+    "id": "CHN-M05-20261228-081",
+    "difficulty": "Easy",
+    "key": "A",
+    "objective": "PM POSHAN eligible school meals",
+    "stem": "A community nurse explains India's PM POSHAN scheme to caregivers. Which group is covered for hot cooked meals on school working days under the national programme?",
+    "options": [
+      "Bal Vatika and Classes I–VIII in eligible government/aided schools",
+      "Only upper-secondary students in government residential schools",
+      "All children enrolled in private preschools and senior secondary schools",
+      "Children admitted to nutrition rehabilitation facilities regardless of school"
+    ],
+    "rationales": [
+      "The programme provides a hot cooked meal to eligible Bal Vatika and classes I–VIII students in government and government-aided schools on working days.",
+      "The target is not upper-secondary students only; eligible younger children are included.",
+      "The scheme described does not cover all private schools or senior-secondary students.",
+      "Nutrition rehabilitation facilities provide a separate targeted health service."
+    ],
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294002&lang=1&reg=6",
+    "status": "Provisional easy option length calibration; unchanged correct scope"
+  }
+]
