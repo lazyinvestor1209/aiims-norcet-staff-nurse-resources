@@ -1,0 +1,597 @@
+{
+  "schema": 1,
+  "exam": "ssc",
+  "questionCount": 20,
+  "chapters": [
+    {
+      "id": "reasoning-logical",
+      "name": "Logical reasoning and general intelligence",
+      "subject": "reasoning",
+      "topics": [
+        {
+          "id": "analogy",
+          "name": "Analogy"
+        },
+        {
+          "id": "classification",
+          "name": "Classification"
+        },
+        {
+          "id": "direction",
+          "name": "Direction"
+        },
+        {
+          "id": "ranking",
+          "name": "Ranking"
+        },
+        {
+          "id": "syllogism",
+          "name": "Syllogism"
+        },
+        {
+          "id": "symbolic-operations",
+          "name": "Symbolic operations"
+        },
+        {
+          "id": "letter-series",
+          "name": "Letter series"
+        },
+        {
+          "id": "coding",
+          "name": "Coding"
+        },
+        {
+          "id": "blood-relation",
+          "name": "Blood relation"
+        },
+        {
+          "id": "inference",
+          "name": "Inference"
+        },
+        {
+          "id": "number-analogy",
+          "name": "Number analogy"
+        },
+        {
+          "id": "venn",
+          "name": "Venn"
+        },
+        {
+          "id": "arrangement",
+          "name": "Arrangement"
+        },
+        {
+          "id": "statement-inference",
+          "name": "Statement inference"
+        },
+        {
+          "id": "data-sufficiency",
+          "name": "Data sufficiency"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ssc:reasoning-practice-001-001",
+      "chapterId": "reasoning-logical",
+      "topicId": "analogy",
+      "text": "A key opens a lock. Which pair has the same tool-to-function relationship?",
+      "options": [
+        "Thermometer : measures temperature",
+        "Clock : wall",
+        "Paper : notebook",
+        "Window : glass"
+      ],
+      "answer": 0,
+      "rationale": "A. A thermometer performs the function of measuring temperature.\nB. A wall is a place where a clock may be hung, not its function.\nC. Paper is a material used to form a notebook.\nD. Glass is a material used in a window.",
+      "difficulty": "easy",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned authoring candidate; CGL/CHSL 2026 official indicative syllabus; evidence record Evidence/SSC/reasoning-practice-001-candidate.json; independent review and dedup pending. Not a previous-year question."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ]
+    },
+    {
+      "id": "ssc:reasoning-practice-001-002",
+      "chapterId": "reasoning-logical",
+      "topicId": "classification",
+      "text": "Which item does not belong to the group based on how it is normally used?",
+      "options": [
+        "Envelope",
+        "Chisel",
+        "Parcel box",
+        "Padded mailer"
+      ],
+      "answer": 1,
+      "rationale": "A. An envelope is packaging for mailing.\nB. A chisel is a cutting or shaping tool, not postal packaging.\nC. A parcel box is postal packaging.\nD. A padded mailer is packaging for mailing.",
+      "difficulty": "easy",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned authoring candidate; CGL/CHSL 2026 official indicative syllabus; evidence record Evidence/SSC/reasoning-practice-001-candidate.json; independent review and dedup pending. Not a previous-year question."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ]
+    },
+    {
+      "id": "ssc:reasoning-practice-001-003",
+      "chapterId": "reasoning-logical",
+      "topicId": "direction",
+      "text": "Facing west, Neel turns right, then makes an about-turn. Which direction is he facing?",
+      "options": [
+        "West",
+        "East",
+        "South",
+        "North"
+      ],
+      "answer": 2,
+      "rationale": "A. West is his starting direction, not the final one.\nB. East is opposite the starting direction but is not reached in these steps.\nC. Right from west is north; an about-turn from north gives south.\nD. North is his direction after the first turn only.",
+      "difficulty": "easy",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned authoring candidate; CGL/CHSL 2026 official indicative syllabus; evidence record Evidence/SSC/reasoning-practice-001-candidate.json; independent review and dedup pending. Not a previous-year question."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ]
+    },
+    {
+      "id": "ssc:reasoning-practice-001-004",
+      "chapterId": "reasoning-logical",
+      "topicId": "ranking",
+      "text": "There are 19 people in a queue. Kavya is sixth from the front. What is her position from the back?",
+      "options": [
+        "12th",
+        "13th",
+        "15th",
+        "14th"
+      ],
+      "answer": 3,
+      "rationale": "A. This would require eight people before her.\nB. This omits her own position from the reverse count.\nC. This would imply only four people are before her.\nD. 19 minus 6 plus 1 equals 14.",
+      "difficulty": "easy",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned authoring candidate; CGL/CHSL 2026 official indicative syllabus; evidence record Evidence/SSC/reasoning-practice-001-candidate.json; independent review and dedup pending. Not a previous-year question."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ]
+    },
+    {
+      "id": "ssc:reasoning-practice-001-005",
+      "chapterId": "reasoning-logical",
+      "topicId": "syllogism",
+      "text": "Statements: All copper tokens are metal tokens. No metal token is edible. Which conclusion necessarily follows?",
+      "options": [
+        "No copper token is edible.",
+        "Some copper tokens are edible.",
+        "All edible objects are copper tokens.",
+        "Some edible objects are metal tokens."
+      ],
+      "answer": 0,
+      "rationale": "A. Copper tokens are inside the metal set, which excludes edible objects.\nB. This contradicts the disjoint metal and edible sets.\nC. Edible objects cannot be copper tokens under the premises.\nD. This contradicts the second statement.",
+      "difficulty": "easy",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned authoring candidate; CGL/CHSL 2026 official indicative syllabus; evidence record Evidence/SSC/reasoning-practice-001-candidate.json; independent review and dedup pending. Not a previous-year question."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ]
+    },
+    {
+      "id": "ssc:reasoning-practice-001-006",
+      "chapterId": "reasoning-logical",
+      "topicId": "symbolic-operations",
+      "text": "If @ means subtraction and # means multiplication, evaluate 18 @ 4 # 3 using normal arithmetic precedence.",
+      "options": [
+        "42",
+        "6",
+        "30",
+        "14"
+      ],
+      "answer": 1,
+      "rationale": "A. 42 comes from subtracting before multiplying, which breaks precedence.\nB. Multiply 4 by 3 first, then subtract 12 from 18.\nC. 30 uses addition in place of the specified subtraction.\nD. 14 omits multiplication by 3.",
+      "difficulty": "easy",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned authoring candidate; CGL/CHSL 2026 official indicative syllabus; evidence record Evidence/SSC/reasoning-practice-001-candidate.json; independent review and dedup pending. Not a previous-year question."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ]
+    },
+    {
+      "id": "ssc:reasoning-practice-001-007",
+      "chapterId": "reasoning-logical",
+      "topicId": "letter-series",
+      "text": "Find the next letter: B, D, G, K, P, __.",
+      "options": [
+        "T",
+        "U",
+        "V",
+        "W"
+      ],
+      "answer": 2,
+      "rationale": "A. T is a jump of four from P instead of six.\nB. U is a jump of five from P, repeating the last jump.\nC. The jumps are +2, +3, +4, +5, then +6; P plus six is V.\nD. W is a jump of seven and skips the required increment.",
+      "difficulty": "easy",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned authoring candidate; CGL/CHSL 2026 official indicative syllabus; evidence record Evidence/SSC/reasoning-practice-001-candidate.json; independent review and dedup pending. Not a previous-year question."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ]
+    },
+    {
+      "id": "ssc:reasoning-practice-001-008",
+      "chapterId": "reasoning-logical",
+      "topicId": "coding",
+      "text": "A code reverses a word and then appends its first original letter. How is MEND coded?",
+      "options": [
+        "DNEMD",
+        "MENDM",
+        "DNME",
+        "DNEMM"
+      ],
+      "answer": 3,
+      "rationale": "A. D is the first letter of the reversed word, not the original.\nB. The word must be reversed first.\nC. The internal letters are out of order and the appended M is missing.\nD. MEND reversed is DNEM; its first original letter is M, giving DNEMM.",
+      "difficulty": "easy",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned authoring candidate; CGL/CHSL 2026 official indicative syllabus; evidence record Evidence/SSC/reasoning-practice-001-candidate.json; independent review and dedup pending. Not a previous-year question."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ]
+    },
+    {
+      "id": "ssc:reasoning-practice-001-009",
+      "chapterId": "reasoning-logical",
+      "topicId": "blood-relation",
+      "text": "Ritu is the sister of Dev. Dev is the father of Mira. What is Ritu to Mira?",
+      "options": [
+        "Paternal aunt",
+        "Maternal aunt",
+        "Grandmother",
+        "Sister"
+      ],
+      "answer": 0,
+      "rationale": "A. Ritu is the sister of Mira's father, so she is her paternal aunt.\nB. A maternal aunt would be the sister of Mira's mother.\nC. No grandparent relationship is given.\nD. Ritu is one generation older than Mira.",
+      "difficulty": "medium",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned authoring candidate; CGL/CHSL 2026 official indicative syllabus; evidence record Evidence/SSC/reasoning-practice-001-candidate.json; independent review and dedup pending. Not a previous-year question."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ]
+    },
+    {
+      "id": "ssc:reasoning-practice-001-010",
+      "chapterId": "reasoning-logical",
+      "topicId": "inference",
+      "text": "A workshop admits only people with a valid pass. Aman was admitted. Which conclusion must follow?",
+      "options": [
+        "Everyone with a valid pass was admitted.",
+        "Aman had a valid pass.",
+        "Aman had paid for a pass.",
+        "Aman was the first entrant."
+      ],
+      "answer": 1,
+      "rationale": "A. Having a pass is necessary, but the statement does not say it is sufficient.\nB. Admission requires a valid pass, so an admitted person must have one.\nC. No payment condition is specified.\nD. The admission rule gives no order of entry.",
+      "difficulty": "medium",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned authoring candidate; CGL/CHSL 2026 official indicative syllabus; evidence record Evidence/SSC/reasoning-practice-001-candidate.json; independent review and dedup pending. Not a previous-year question."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ]
+    },
+    {
+      "id": "ssc:reasoning-practice-001-011",
+      "chapterId": "reasoning-logical",
+      "topicId": "number-analogy",
+      "text": "In a number analogy, 5 maps to 30 and 7 maps to 56 by the same simple multiplication rule. What does 9 map to?",
+      "options": [
+        "72",
+        "81",
+        "90",
+        "99"
+      ],
+      "answer": 2,
+      "rationale": "A. 9 × 8 uses the preceding factor, not the next one.\nB. 9 × 9 repeats the same factor.\nC. 9 × 10 equals 90.\nD. 9 × 11 skips the immediately following factor.",
+      "difficulty": "medium",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned authoring candidate; CGL/CHSL 2026 official indicative syllabus; evidence record Evidence/SSC/reasoning-practice-001-candidate.json; independent review and dedup pending. Not a previous-year question."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ]
+    },
+    {
+      "id": "ssc:reasoning-practice-001-012",
+      "chapterId": "reasoning-logical",
+      "topicId": "direction",
+      "text": "A courier walks 7 km north, turns east and walks 5 km, then walks 4 km south. How far east is the courier from the starting point?",
+      "options": [
+        "3 km",
+        "4 km",
+        "7 km",
+        "5 km"
+      ],
+      "answer": 3,
+      "rationale": "A. 3 km is net northward distance, not eastward distance.\nB. 4 km is the southward leg.\nC. 7 km is the first northward leg.\nD. Only the 5 km eastward leg changes east-west position.",
+      "difficulty": "medium",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned authoring candidate; CGL/CHSL 2026 official indicative syllabus; evidence record Evidence/SSC/reasoning-practice-001-candidate.json; independent review and dedup pending. Not a previous-year question."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ]
+    },
+    {
+      "id": "ssc:reasoning-practice-001-013",
+      "chapterId": "reasoning-logical",
+      "topicId": "ranking",
+      "text": "In a line of 28 candidates, A is ninth from the front and B is eighth from the back. How many candidates stand strictly between A and B?",
+      "options": [
+        "11",
+        "12",
+        "13",
+        "10"
+      ],
+      "answer": 0,
+      "rationale": "A. B is 21st from the front. Positions 10 through 20 give eleven candidates.\nB. 12 is the difference in their ranks and includes an endpoint.\nC. 13 includes both endpoints.\nD. 10 undercounts the positions between them by one.",
+      "difficulty": "medium",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned authoring candidate; CGL/CHSL 2026 official indicative syllabus; evidence record Evidence/SSC/reasoning-practice-001-candidate.json; independent review and dedup pending. Not a previous-year question."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ]
+    },
+    {
+      "id": "ssc:reasoning-practice-001-014",
+      "chapterId": "reasoning-logical",
+      "topicId": "coding",
+      "text": "Starting from the left, a code moves odd-position letters one step forward and even-position letters one step backward in the alphabet. How is COLD coded?",
+      "options": [
+        "DNME",
+        "DNMC",
+        "BPMC",
+        "DPME"
+      ],
+      "answer": 1,
+      "rationale": "A. The fourth letter D must move backward to C.\nB. C becomes D, O becomes N, L becomes M and D becomes C.\nC. The first two shifts are applied in the wrong directions.\nD. The second and fourth letters must move backward.",
+      "difficulty": "medium",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned authoring candidate; CGL/CHSL 2026 official indicative syllabus; evidence record Evidence/SSC/reasoning-practice-001-candidate.json; independent review and dedup pending. Not a previous-year question."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ]
+    },
+    {
+      "id": "ssc:reasoning-practice-001-015",
+      "chapterId": "reasoning-logical",
+      "topicId": "venn",
+      "text": "Among 40 readers, 22 read history, 18 read geography, and 7 read both. How many read exactly one of these subjects?",
+      "options": [
+        "14",
+        "33",
+        "26",
+        "40"
+      ],
+      "answer": 2,
+      "rationale": "A. 14 counts the seven readers of both subjects twice; it does not count the readers of exactly one subject.\nB. 33 is the union (at least one), including the seven who read both.\nC. 22 − 7 + 18 − 7 = 26 read exactly one.\nD. 40 is the total group size.",
+      "difficulty": "medium",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned authoring candidate; CGL/CHSL 2026 official indicative syllabus; evidence record Evidence/SSC/reasoning-practice-001-candidate.json; independent review and dedup pending. Not a previous-year question."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ]
+    },
+    {
+      "id": "ssc:reasoning-practice-001-016",
+      "chapterId": "reasoning-logical",
+      "topicId": "arrangement",
+      "text": "Five parcels P, Q, R, S and T are in a row. P is immediately before S, T is last, Q is immediately after R, and S is before R. Which parcel is third?",
+      "options": [
+        "P",
+        "Q",
+        "S",
+        "R"
+      ],
+      "answer": 3,
+      "rationale": "A. P is first in the forced sequence.\nB. Q is fourth.\nC. S follows P and is second.\nD. The linked blocks must be P S then R Q then T, so R is third.",
+      "difficulty": "medium",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned authoring candidate; CGL/CHSL 2026 official indicative syllabus; evidence record Evidence/SSC/reasoning-practice-001-candidate.json; independent review and dedup pending. Not a previous-year question."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ]
+    },
+    {
+      "id": "ssc:reasoning-practice-001-017",
+      "chapterId": "reasoning-logical",
+      "topicId": "syllogism",
+      "text": "Some lanterns are battery devices. All battery devices are portable. No portable object is fixed to a wall. What necessarily follows?",
+      "options": [
+        "Some lanterns are not fixed to a wall.",
+        "No lantern is fixed to a wall.",
+        "All portable objects are lanterns.",
+        "Some wall-fixed objects are battery devices."
+      ],
+      "answer": 0,
+      "rationale": "A. The lanterns that are battery devices are portable and hence not fixed.\nB. Only some lanterns are proven portable, so this stronger claim is not justified.\nC. The premises do not identify all portable objects as lanterns.\nD. Battery devices are portable and cannot be wall-fixed.",
+      "difficulty": "difficult",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned authoring candidate; CGL/CHSL 2026 official indicative syllabus; evidence record Evidence/SSC/reasoning-practice-001-candidate.json; independent review and dedup pending. Not a previous-year question."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ]
+    },
+    {
+      "id": "ssc:reasoning-practice-001-018",
+      "chapterId": "reasoning-logical",
+      "topicId": "statement-inference",
+      "text": "If a file is approved, it is logged. If a file is logged, it receives an ID. File X has no ID. Which statement is forced?",
+      "options": [
+        "X was approved but not logged.",
+        "X was not approved and was not logged.",
+        "X was logged but awaiting approval.",
+        "X must have been deleted."
+      ],
+      "answer": 1,
+      "rationale": "A. Approval guarantees logging and an ID.\nB. No ID means not logged; no logging in turn means not approved.\nC. Logging guarantees an ID, contradicting the premise.\nD. Deletion is not part of the stated rules.",
+      "difficulty": "difficult",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned authoring candidate; CGL/CHSL 2026 official indicative syllabus; evidence record Evidence/SSC/reasoning-practice-001-candidate.json; independent review and dedup pending. Not a previous-year question."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ]
+    },
+    {
+      "id": "ssc:reasoning-practice-001-019",
+      "chapterId": "reasoning-logical",
+      "topicId": "arrangement",
+      "text": "Six friends A–F sit equally spaced around a circular table, all facing the centre. B is directly opposite A. C is immediately clockwise from A. D is immediately clockwise from B. E is immediately anticlockwise from A. Who is directly opposite C?",
+      "options": [
+        "A",
+        "E",
+        "D",
+        "F"
+      ],
+      "answer": 2,
+      "rationale": "A. A is opposite B.\nB. E is beside A in the anticlockwise direction.\nC. Assign A at position 0; C at 1, B at 3, D at 4. Positions 1 and 4 are opposite.\nD. F occupies the only remaining position 2 and is opposite E.",
+      "difficulty": "difficult",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned authoring candidate; CGL/CHSL 2026 official indicative syllabus; evidence record Evidence/SSC/reasoning-practice-001-candidate.json; independent review and dedup pending. Not a previous-year question."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ]
+    },
+    {
+      "id": "ssc:reasoning-practice-001-020",
+      "chapterId": "reasoning-logical",
+      "topicId": "data-sufficiency",
+      "text": "In a queue, what is Isha's rank from the front? Statement I: She is 12th from the back. Statement II: There are 31 people in the queue. Which choice is correct?",
+      "options": [
+        "I alone is sufficient.",
+        "II alone is sufficient.",
+        "Neither, even together, is sufficient.",
+        "Both together are sufficient, neither alone is sufficient."
+      ],
+      "answer": 3,
+      "rationale": "A. The total number is unknown from I alone.\nB. The reverse rank is unknown from II alone.\nC. The combined statements give a unique position.\nD. The front rank is 31 − 12 + 1 = 20. Neither fact alone gives it.",
+      "difficulty": "difficult",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned authoring candidate; CGL/CHSL 2026 official indicative syllabus; evidence record Evidence/SSC/reasoning-practice-001-candidate.json; independent review and dedup pending. Not a previous-year question."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ]
+    }
+  ],
+  "mocks": []
+}
