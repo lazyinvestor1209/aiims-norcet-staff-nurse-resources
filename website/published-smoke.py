@@ -760,7 +760,7 @@ def verify_master_series(page, inventory):
             expect(card).to_be_visible(timeout=30000)
             expect_theme_preference(exam,"#theme-slot","sky")
             expect(exam.locator("html")).to_have_attribute("data-theme-preset","sky")
-        card.get_by_role("button",name="Start new test").click()
+        card.get_by_role("button",name="Start strict simulation").click()
         expect(exam.locator("#exam")).to_be_visible(timeout=30000)
         expect(nav).to_be_hidden()
         expect(exam.locator("#exam .exam-header strong")).to_have_text("Section 1 of 4")
