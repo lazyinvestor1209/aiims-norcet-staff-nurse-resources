@@ -14,7 +14,9 @@ On Day 1, we studied the structure and function of the lungs. On Day 2, we studi
 
 Asthma is a chronic inflammatory airway disease in which the breathing tubes become inflamed and narrow. This can make breathing in and out difficult.
 
-### Asthma mein 3 main changes
+<a name="asthma-mein-3-main-changes"></a>
+
+### Three main changes in asthma
 
 - **Bronchospasm:** The smooth muscles of the bronchi tighten.
 - **Inflammation:** The inner lining of the airway becomes swollen.
@@ -48,9 +50,11 @@ In modern asthma management, treatment containing an inhaled corticosteroid (ICS
 
 **Silent chest:** In severe asthma, when air movement becomes so limited that wheezing can no longer be heard, this is a dangerous sign rather than an improvement.
 
-> **Dhyan de:** Asthma = Spasm + Swelling + Secretions (3S).
+> **Remember:** Asthma = Spasm + Swelling + Secretions (3S).
 
-### Asthma ke extra high-yield concepts — same chat revision
+<a name="asthma-ke-extra-high-yield-concepts--same-chat-revision"></a>
+
+### Additional high-yield asthma concepts — revision
 
 **PEFR — Peak Expiratory Flow Rate:** This measures the maximum speed at which a patient can blow air out forcefully. It is measured in L/min. PEFR decreases when the airway narrows.
 
@@ -59,7 +63,7 @@ In modern asthma management, treatment containing an inhaled corticosteroid (ICS
 | Zone | Percentage of personal best | Meaning |
 |---|---|---|
 | Green | 80–100% | Generally controlled |
-| Yellow | 50% to below 80% | Caution; prescribed action plan follow karo |
+| Yellow | 50% to below 80% | Caution. Follow the prescribed action plan. |
 | Red | Below 50% | Danger; emergency action plan and urgent medical help |
 
 **Example:** The personal best is 400 L/min and the current reading is 160 L/min. 160 ÷ 400 × 100 = 40% → red zone. Take three attempts with a peak flow meter and record the highest reading, not the average. Also assess symptoms. Do not wait for a reading when symptoms are severe. [American Lung Association](https://www.lung.org/lung-health-diseases/lung-disease-lookup/asthma/treatment/devices/peak-flow).
@@ -170,7 +174,7 @@ The bronchial lining becomes swollen, and the mucus glands and goblet cells prod
 
 **Blue Bloater:** A traditional exam term for chronic bronchitis, not a modern diagnostic subtype. Cyanosis and peripheral edema in advanced disease may occur, but these findings are not present in every patient.
 
-> **Dhyan de:** Chronic Bronchitis = Bronchi + Mucus + 3 months × 2 years.
+> **Remember:** Chronic Bronchitis = Bronchi + Mucus + 3 months × 2 years.
 
 ### 🟠 Chronic bronchitis — nursing application
 

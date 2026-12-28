@@ -50,7 +50,9 @@ An inhaler is a device that delivers medicine directly to the respiratory tract.
 
 **Narrow therapeutic index:** The difference between an effective dose and a toxic dose is small. Theophylline toxicity can cause vomiting, tachyarrhythmia and seizures. It is not a routine rescue drug. Montelukast is not a rescue drug for acute asthma attacks. Neuropsychiatric adverse effects are an important concern. [GINA](https://ginasthma.org/2026-gina-summary-guide/).
 
-### 🔴 Inhaler aur medication safety (study-ready)
+<a name="-inhaler-aur-medication-safety-study-ready"></a>
+
+### 🔴 Inhaler and medication safety (study-ready)
 
 With an MDI, timing the inhalation with the spray is important. A spacer briefly holds the spray, making coordination easier. Give one puff at a time. A DPI requires sufficient inspiratory effort to disperse the powder. Do not breathe out into the device because moisture may affect the powder. Follow the instructions for that specific device and ask the patient to demonstrate the technique back to you.
 
@@ -79,7 +81,7 @@ FiO2 values are approximate and depend on the device design, fit and the patient
 
 **COPD oxygen:** During an acute exacerbation, particularly in patients at risk of hypercapnic respiratory failure, the common initial SpO2 target is 88–92%, guided by arterial blood gases and clinical assessment. Excessive uncontrolled oxygen may increase CO2 retention in some patients. Oxygen is not forbidden for patients with COPD. Give controlled and monitored oxygen when hypoxemia is present.
 
-> **Dhyan de:** Precise oxygen concentration = Venturi mask. Emergency high-concentration oxygen = NRBM.
+> **Remember:** Precise oxygen concentration = Venturi mask. Emergency high-concentration oxygen = NRBM.
 
 ### Oxygen therapy — extra high-yield concepts
 
@@ -127,7 +129,7 @@ Nebulization is a procedure in which liquid medicine is converted into a fine mi
 
 **Procedure:** Perform hand hygiene, confirm the patient's identity and check the prescribed drug, dose and expiry. Assess baseline respiratory rate, pulse, SpO2 and breath sounds. Sit the patient upright or in Fowler's position, add the prescribed medicine to the cup, attach the mask or mouthpiece and ask the patient to breathe normally. Follow the device instructions until the mist ends, then reassess, clean the equipment and document.
 
-Jet nebulizer driving flow commonly 6–8 L/min, device-specific instructions follow karo. Treatment often 5–15 minutes. COPD patients at risk of CO2 retention may need air-driven nebulizer with prescribed supplemental oxygen separately. [Clinical source](https://pmc.ncbi.nlm.nih.gov/articles/PMC4654337/).
+Jet nebulizer driving flow is commonly 6–8 L/min. Follow the instructions for the specific device. Treatment often 5–15 minutes. COPD patients at risk of CO2 retention may need air-driven nebulizer with prescribed supplemental oxygen separately. [Clinical source](https://pmc.ncbi.nlm.nih.gov/articles/PMC4654337/).
 
 | Feature | Nebulizer | Inhaler |
 |---|---|---|
@@ -172,7 +174,7 @@ Verify the patient's identity, prescription and baseline respiratory effort. Use
 | Patient situation | Nursing action |
 |---|---|
 | NRBM reservoir bag collapsed | Check the oxygen supply, flow and mask system. Assess the patient. |
-| Venturi mask air ports blocked | Obstruction remove karo |
+| Venturi mask air ports blocked | Remove the obstruction. |
 | Steroid inhaler use kiya | Mouth rinse and spit |
 | Silent chest in severe asthma | Emergency escalation |
 | COPD patient becomes drowsy after oxygen | Urgent assessment, ABG and escalation. Titrate oxygen to the prescribed target. |
