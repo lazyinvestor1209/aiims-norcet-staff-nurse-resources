@@ -1,0 +1,24 @@
+/* Only the new exam selector and shared-shell layouts. Existing theme tokens are unchanged. */
+.exam-switcher{flex:0 0 auto;max-width:116px;width:auto;min-height:40px;font-size:12px;font-weight:650;padding:5px 7px;border:1px solid var(--line);border-radius:9px;background:var(--paper);color:var(--ink)}
+.exam-switcher:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.exam-workspace-page .exam-family-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.exam-workspace-page .exam-overview-stats{grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 16px}
+.exam-workspace-page .exam-shared-panel{padding:12px;margin:0 0 14px}
+.exam-workspace-page .exam-shared-panel>.section-heading{margin:0 0 6px}
+.exam-workspace-page .exam-shared-panel .study-panel-body{padding:6px}
+.exam-workspace-page .exam-family-card .chapter-links{align-items:center}
+.exam-workspace-page .exam-family-card progress{display:block;width:100%;accent-color:var(--accent);height:7px;margin:4px 0}
+.exam-workspace-page .exam-history-grid .recent-card{gap:4px;min-width:0}
+.exam-workspace-page .exam-history-grid .study-tag{align-self:flex-start}
+@media(max-width:700px){
+ .studio-react .topbar-inner.studio-topbar-inner:has(.exam-switcher){gap:5px;padding-inline:8px}
+ .studio-react .exam-switcher{min-height:44px;width:84px;max-width:84px;font-size:11px;padding-inline:3px}
+ .exam-workspace-page #exam-navigation[data-nav-count="5"]{grid-template-columns:repeat(5,minmax(0,1fr))}
+ .exam-workspace-page #exam-navigation[data-nav-count="6"]{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .exam-workspace-page .exam-family-grid{grid-template-columns:1fr}
+ .exam-workspace-page .exam-overview-stats{gap:6px}
+ .exam-workspace-page .exam-overview-stats .stat{min-width:0;padding:7px}
+ .exam-workspace-page .exam-overview-stats .stat strong{font-size:clamp(14px,4vw,19px);overflow-wrap:anywhere}
+ .exam-workspace-page .exam-overview-stats .stat span{font-size:10px;overflow-wrap:anywhere}
+}
+@media(max-width:360px){.studio-react .exam-switcher{width:76px;max-width:76px}}

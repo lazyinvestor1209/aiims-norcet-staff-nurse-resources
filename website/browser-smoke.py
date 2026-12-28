@@ -722,7 +722,7 @@ def verify_master_series(page, inventory):
             expect(active).to_be_visible()
             expect(active).to_have_text("Mock series")
             assert active.locator("svg").inner_html()!=nav.get_by_role("link",name="My Progress").locator("svg").inner_html()
-            expect(nav.get_by_role("link",name="Home")).to_have_attribute("href","./")
+            expect(nav.get_by_role("link",name="Home")).to_have_attribute("href","./?exam=nursing")
             toggle=exam.locator("#master-rail-toggle")
             if toggle.is_visible():
                 initial=toggle.get_attribute("aria-pressed")
@@ -1229,9 +1229,57 @@ def expand_folders(page, kind="metric", only=None):
                 group.locator(":scope > summary").click()
     return card
 
+def verify_exam_switcher(browser):
+    for width,height in [(1440,900),(390,844)]:
+        with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce") as context:
+            page=context.new_page()
+            page.goto(base,wait_until="domcontentloaded")
+            expect(page.locator("html")).to_have_attribute("data-exam","all")
+            expect(page.get_by_role("heading",name="Your exam study hub")).to_be_visible(timeout=30000)
+            nav=page.get_by_role("navigation",name="Main navigation")
+            expect(nav.get_by_role("link",name="Library",exact=True)).to_have_count(0)
+            expect(nav.get_by_role("link",name="Mock series",exact=True)).to_have_count(0)
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"),"Shared home overflow"
+            expected=page.evaluate("async()=> (await (await fetch('./study-metrics.json')).json()).missionGoal.distinctParserKeys")
+            assert page.locator(".exam-overview-stats .stat strong").first.inner_text().replace(",","")==str(expected)
+            fixture=page.evaluate("""p=>{const saved=JSON.stringify([{path:p,stem:'Existing saved question fixture'}]), recent=JSON.stringify([{path:p}]);localStorage.setItem('nursing-marks-v1',saved);localStorage.setItem('nursing-recent-v1',recent);localStorage.setItem('nursing-completion-v1','{}');return {saved,recent}}""",sample)
+            page.reload(wait_until="domcontentloaded")
+            expect(page.get_by_text("Existing saved question fixture",exact=True)).to_be_visible(timeout=30000)
+            page.get_by_role("combobox",name="Switch exam").select_option("ssc")
+            expect(page.locator("html")).to_have_attribute("data-exam","ssc")
+            expect(page.get_by_role("heading",name="SSC preparation")).to_be_visible()
+            expect(page.get_by_text("Existing saved question fixture",exact=True)).to_have_count(0)
+            page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Library",exact=True).click()
+            expect(page.get_by_text("No published topics yet. SSC study resources are coming soon.")).to_be_visible()
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"),"SSC workspace overflow"
+            page.goto(base,wait_until="domcontentloaded")
+            expect(page.locator("html")).to_have_attribute("data-exam","ssc")
+            assert page.evaluate("localStorage.getItem('nursing-marks-v1')")==fixture["saved"]
+            assert page.evaluate("localStorage.getItem('nursing-recent-v1')")==fixture["recent"]
+            assert page.evaluate("localStorage.getItem('nursing-completion-v1')")=="{}"
+            page.goto(base+"?"+urlencode({"doc":sample}),wait_until="domcontentloaded")
+            expect(page.locator("html")).to_have_attribute("data-exam","nursing")
+            ready(page)
+            assert page.evaluate("localStorage.getItem('sarkaripe-exam-v1')")=="ssc","legacy resource must not overwrite explicit preference"
+            page.get_by_role("combobox",name="Switch exam").select_option("all")
+            expect(page.locator("html")).to_have_attribute("data-exam","all")
+            page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="My Progress").click()
+            expect(page.get_by_role("heading",name="Progress by exam")).to_be_visible(timeout=30000)
+            expect(page.get_by_role("link",name="Open Nursing progress ›")).to_be_visible()
+            page.get_by_role("combobox",name="Switch exam").select_option("nursing")
+            expect(page.locator("#home")).to_be_visible(timeout=30000)
+            expect(page.locator("html")).to_have_attribute("data-exam","nursing")
+            expect(page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Library",exact=True)).to_be_visible()
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"),"Nursing header overflow"
+            page.goto(base+"master-series.html",wait_until="domcontentloaded")
+            expect(page.get_by_role("combobox",name="Switch exam")).to_be_visible()
+            expect(page.locator("html")).to_have_attribute("data-exam","nursing")
+            print(f"Exam selection {width}x{height}: neutral first visit, exact count, isolated SSC, saved state, legacy URL ownership and Nursing switch passed.",flush=True)
+
 try:
     with sync_playwright() as p:
         browser = p.chromium.launch()
+        verify_exam_switcher(browser)
         verify_study_backup(browser)
         desktop = browser.new_context(viewport={"width": 1440, "height": 900})
         page = desktop.new_page()
@@ -1318,7 +1366,7 @@ try:
             response=page.request.get(base+"source-cache/"+source)
             assert response.ok and response.body()==(site.parent/source).read_bytes(), source
         page.route("https://raw.githubusercontent.com/**/*.md", lambda route: route.abort())
-        page.goto(base)
+        page.goto(base+"?exam=nursing")
         cards = page.locator("#chapters .chapter")
         expect(page.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
         verify_compact_challenges(page)
@@ -2160,13 +2208,13 @@ try:
         print("Learning preserves saved timed result, all four progress milestones, hidden timed answers and one-time result celebration passed.",flush=True)
 
 
-        page.goto(base)
+        page.goto(base+"?exam=nursing")
         page.reload()
         page.locator("#saved-panel > summary").click()
         expect(page.locator("#marks .saved-question-copy > a").first).to_contain_text("voice box")
         page.locator("#marks .saved-question-copy > a").first.click()
         ready(page)
-        page.goto(base)
+        page.goto(base+"?exam=nursing")
         history=page.locator("#test-history-panel")
         history.locator(":scope > summary").click()
         expect(history.locator(".attempt-duration").first).to_be_visible()
@@ -2310,7 +2358,7 @@ try:
         for width, height in [(320, 720), (360, 800), (390, 844), (430, 932), (768, 1024), (844, 390)]:
             ctx = browser.new_context(viewport={"width": width, "height": height}, is_mobile=True, has_touch=True, reduced_motion="reduce" if width==360 else "no-preference")
             mobile = ctx.new_page()
-            mobile.goto(base)
+            mobile.goto(base+"?exam=nursing")
             expect(mobile.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
             if width==390:
                 verify_compact_challenges(mobile)
@@ -2338,7 +2386,7 @@ try:
                 mobile.locator("#reader-concept-videos > summary").tap()
                 no_overflow(mobile)
                 mobile.evaluate("v=>{if(v===null)localStorage.removeItem('nursing-last');else localStorage.setItem('nursing-last',v)}",restore_last)
-                mobile.goto(base)
+                mobile.goto(base+"?exam=nursing")
                 expect(mobile.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
             verify_daily_palette(mobile)
             assert mobile.locator(".hero-copy").evaluate("e=>getComputedStyle(e).animationName==='none'")
@@ -2918,7 +2966,7 @@ try:
             audit_page.get_by_role("button",name="Exit learning").click()
             assert audit_page.evaluate("(p)=>readHistoryRows().filter(r=>r.path===p&&r.completedAt===null&&r.score===1).length",sample)==1
             assert audit_page.evaluate("(p)=>localStorage.getItem('nursing-attempt-v1:'+p)",sample)==fixture2["attempt"]
-            audit_page.goto(base,wait_until="domcontentloaded")
+            audit_page.goto(base+"?exam=nursing",wait_until="domcontentloaded")
             weak=audit_page.locator("#weak-topics-panel")
             score_history=audit_page.locator("#test-history-panel")
             for theme in ("light","dark"):
@@ -2976,7 +3024,7 @@ try:
           localStorage.setItem('nursing-video-recent-v1',JSON.stringify(Array.from({length:20},(_,i)=>({id:i===0?'q4pI8nzTclw':'testvid'+String(i).padStart(4,'0'),title:'Synthetic video '+i,kind:'theory',chapter:'Nursing-Foundations'}))));
           localStorage.setItem('nursing-video-done-v1',JSON.stringify(['testvid0019']));
         })()""")
-        history_test.goto(base,wait_until="domcontentloaded")
+        history_test.goto(base+"?exam=nursing",wait_until="domcontentloaded")
         assert history_test.evaluate("()=>[readHistoryRows().length,readQuestionTimings().length]")==[200,200]
         history_bytes=history_test.evaluate("""()=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>/^(nursing-(test-history|question-timing)-v1:|nursing-(recent|video-recent|video-done)-v1$)/.test(k)))""")
         panel=history_test.locator("#test-history-panel")

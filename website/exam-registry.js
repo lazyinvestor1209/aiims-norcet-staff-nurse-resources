@@ -1,0 +1,87 @@
+/* Central exam-family configuration and route policy. No learner records are migrated. */
+(function(global){
+ 'use strict';
+ const preferenceKey='sarkaripe-exam-v1';
+ const families=Object.freeze([
+  Object.freeze({id:'nursing',name:'Nursing',subtitle:'NORCET · Staff Nurse',adapter:'legacy-nursing',available:true,metrics:'./study-metrics.json',storagePrefix:'nursing-',chapterPrefix:'Chapters/'}),
+  Object.freeze({id:'ssc',name:'SSC',subtitle:'Staff Selection Commission',adapter:'manifest',available:false,manifest:null,storagePrefix:'sarkaripe-exam:ssc:'})
+ ]);
+ const family=id=>families.find(f=>f.id===id)||null;
+ const valid=id=>id==='all'||Boolean(family(id));
+ const getPreference=()=>{try{const id=global.localStorage.getItem(preferenceKey);return valid(id)?id:'all'}catch{return 'all'}};
+ function setPreference(id){if(!valid(id))return false;try{global.localStorage.setItem(preferenceKey,id)}catch{}return true}
+ const pages=['home','library','mocks','progress','metrics','saved','resume'];
+ function viewOf(params,hash=''){
+  if(params.get('doc'))return 'reader';
+  for(const key of ['progress','metrics','library','saved','resume','mocks'])if(params.get(key)==='1')return key;
+  if(hash==='#library')return 'library';
+  if(hash==='#bookmarks')return 'saved';
+  return 'home';
+ }
+ function resolve(url,preference='all'){
+  const p=url.searchParams,path=url.pathname,doc=p.get('doc'),explicit=valid(p.get('exam'))?p.get('exam'):null;
+  const master=/\/master-series(?:\.html)?\/?$/.test(path);
+  const view=master?'mocks':viewOf(p,url.hash);
+  // Legacy resource URLs identify their owner, even if a different family is selected.
+  if(master||doc)return {id:'nursing',view,explicit:null,legacy:true};
+  if(explicit)return {id:explicit,view:explicit==='all'&&['library','mocks'].includes(view)?'home':view,explicit,legacy:false};
+  if(view!=='home'||url.hash==='#daily-study')return {id:'nursing',view,explicit:null,legacy:true};
+  if(/\/exams\.html$/.test(path))return {id:'all',view:'home',explicit:null,legacy:false};
+  return {id:valid(preference)?preference:'all',view:'home',explicit:null,legacy:false};
+ }
+ function href(id,view='home',extra={}){
+  if(!valid(id))id='all';
+  if(!pages.includes(view))view='home';
+  const q=new URLSearchParams({exam:id});
+  if(id==='all'&&['library','mocks'].includes(view))view='home';
+  if(id==='nursing'&&view==='mocks')return './master-series.html';
+  if(view!=='home')q.set(view,'1');
+  for(const [key,value] of Object.entries(extra))if(key!=='exam'&&value!==null&&value!==undefined)q.set(key,String(value));
+  return (id==='nursing'?'./?':'./exams.html?')+q.toString();
+ }
+ function boot(entry){
+  const url=new URL(global.location.href),selection=resolve(url,getPreference()),p=url.searchParams;
+  global.document.documentElement.dataset.exam=selection.id;
+  // Persist only explicit valid choices, never legacy deep links or conflict URLs.
+  if(selection.explicit)setPreference(selection.explicit);
+  if(entry==='master')return selection;
+  if(entry==='nursing'&&selection.id==='nursing'&&selection.view==='mocks'&&!selection.legacy){global.location.replace(new URL('./master-series.html',url).href);return selection;}
+  const nursing=selection.id==='nursing';
+  if((entry==='nursing'&&!nursing)||(entry==='shared'&&nursing)){
+   const destination=new URL(nursing?'./':'./exams.html',url);
+   if(selection.legacy){
+    destination.search=url.search;destination.hash=url.hash;
+   }else{
+    destination.search=new URL(href(selection.id,selection.view),url).search;
+    if(p.has('build'))destination.searchParams.set('build',p.get('build'));
+   }
+   global.location.replace(destination.href);
+  }
+  return selection;
+ }
+ function mountSwitcher(id){
+  const host=global.document.querySelector('.topbar-inner');
+  if(!host||host.querySelector('.exam-switcher'))return;
+  const select=global.document.createElement('select');
+  select.className='exam-switcher';select.setAttribute('aria-label','Switch exam');select.title='Switch exam';
+  for(const item of [{id:'all',name:'All exams'},...families]){
+   const option=global.document.createElement('option');option.value=item.id;option.textContent=item.name;select.append(option);
+  }
+  select.value=id;
+  select.addEventListener('change',()=>{const next=select.value;if(!valid(next)||next===id)return;setPreference(next);global.location.assign(href(next))});
+  const theme=host.querySelector('#theme-slot,#theme,.theme-picker-slot,.theme-button');
+  if(theme)theme.before(select);else host.append(select);
+ }
+ function bindNursingHome(){
+  // Legacy entry may be viewed while a different preference is saved.
+  // Keep the Nursing workspace's own Home navigation inside Nursing.
+  const fix=()=>{
+   for(const link of global.document.querySelectorAll('.topbar a.brand,.topbar #home-link,.topbar nav a[title="Home"],.topbar .studio-search-results a[href="./"]'))if(link.getAttribute('href')==='./')link.setAttribute('href',href('nursing'));
+   mountSwitcher('nursing');
+  };
+  fix();
+  const header=global.document.querySelector('.topbar');
+  if(header&&typeof global.MutationObserver==='function')new global.MutationObserver(fix).observe(header,{childList:true,subtree:true});
+ }
+ global.SarkariPeExams=Object.freeze({families,preferenceKey,family,valid,getPreference,setPreference,resolve,viewOf,href,boot,mountSwitcher,bindNursingHome});
+})(typeof window==='undefined'?globalThis:window);
