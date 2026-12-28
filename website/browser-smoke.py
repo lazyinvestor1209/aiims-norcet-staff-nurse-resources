@@ -75,6 +75,31 @@ def no_overflow(page):
     assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 2"), "Horizontal overflow"
 
 
+def verify_neutral_result_theme(page):
+    hero=page.locator(".result-hero")
+    expect(hero).to_have_attribute("data-performance","review")
+    # Check the real low-score result across all resolved presets. The sibling
+    # developing state shares the same cascade; probe its CSS without modifying scores.
+    previous=page.evaluate("SarkariPeThemes.get().preference")
+    try:
+        for preset in ("system","sky","mint","sand","midnight","forest"):
+            page.evaluate("p=>SarkariPeThemes.set(p)",preset)
+            for state in ("review","developing"):
+                hero.evaluate("(e,p)=>e.dataset.performance=p",state)
+                actual=hero.evaluate("""e=>{
+                  const style=getComputedStyle(e),probe=document.createElement('span');e.append(probe);
+                  probe.style.color='var(--paper)';const paper=getComputedStyle(probe).color;probe.remove();
+                  const luminance=c=>{const a=c.match(/[\\d.]+/g).slice(0,3).map(x=>Number(x)/255).map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4);return .2126*a[0]+.7152*a[1]+.0722*a[2]};
+                  const contrast=(a,b)=>{const vals=[luminance(a),luminance(b)].sort((x,y)=>y-x);return (vals[0]+.05)/(vals[1]+.05)};
+                  const copy=getComputedStyle(e.querySelector('.result-copy p:last-child')),score=getComputedStyle(e.querySelector('.result-score'));
+                  return {neutral:style.backgroundImage==='none'&&style.backgroundColor===paper,body:contrast(style.color,paper),advice:contrast(copy.color,paper),score:contrast(score.color,score.backgroundColor)};
+                }""")
+                assert actual["neutral"] and min(actual["body"],actual["advice"],actual["score"])>=4.5,(preset,state,actual)
+    finally:
+        hero.evaluate("e=>e.dataset.performance='review'")
+        page.evaluate("p=>SarkariPeThemes.set(p)",previous)
+
+
 def verify_chapter_folders(page):
     destinations=page.locator(".chapter-destination-list")
     expect(destinations).to_be_visible()
@@ -1959,6 +1984,7 @@ try:
         page.get_by_role("button",name="Submit test").click()
         page.get_by_role("button",name="Submit and see results").click()
         expect(page.locator(".result-score")).to_contain_text("-0.33 / 44")
+        verify_neutral_result_theme(page)
         page.get_by_role("button",name="Incorrect (1)").click()
         expect(page.locator(".review-card")).to_have_count(1)
         expect(page.locator(".review-option.wrong-choice")).to_contain_text("Your answer")
@@ -1994,6 +2020,7 @@ try:
         page.get_by_role("button",name="Submit test").click()
         page.get_by_role("button",name="Submit and see results").click()
         expect(page.locator(".result-score")).to_contain_text("100.0%")
+        assert page.locator(".result-hero").evaluate("e=>getComputedStyle(e).backgroundImage!=='none'")
         expect(page.locator(".result-celebration")).to_be_visible()
         expect(page.locator(".result-hero > .study-celebration")).to_have_attribute("aria-hidden","true")
         expect(page.locator(".result-hero > .study-confetti")).to_have_count(1)
@@ -2447,6 +2474,7 @@ try:
             expect(mobile.locator(".result-heading")).to_be_visible()
             expect(mobile.locator(".result-score")).to_contain_text("0.0%")
             if width<=600:
+                verify_neutral_result_theme(mobile)
                 assert mobile.locator(".result-hero").evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length")==1
             expect(mobile.locator(".review-card").first.locator(".original-explanation")).to_be_visible()
             no_overflow(mobile)
