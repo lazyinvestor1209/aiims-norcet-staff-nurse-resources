@@ -1,0 +1,1005 @@
+{
+  "schema": 1,
+  "exam": "ssc",
+  "publicationStatus": "evidence-only-not-active",
+  "questionCount": 25,
+  "chapters": [
+    {
+      "id": "ga-history",
+      "name": "History",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "prehistoric-india",
+          "name": "Prehistoric India"
+        },
+        {
+          "id": "medieval-india",
+          "name": "Medieval India"
+        },
+        {
+          "id": "colonial-economy",
+          "name": "Colonial Economy"
+        },
+        {
+          "id": "colonial-press",
+          "name": "Colonial Press"
+        },
+        {
+          "id": "delhi-sultanate",
+          "name": "Delhi Sultanate"
+        }
+      ]
+    },
+    {
+      "id": "ga-polity",
+      "name": "Indian Polity",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "fundamental-rights",
+          "name": "Fundamental Rights"
+        },
+        {
+          "id": "local-government",
+          "name": "Local Government"
+        },
+        {
+          "id": "federalism",
+          "name": "Federalism"
+        },
+        {
+          "id": "constitutional-amendment",
+          "name": "Constitutional Amendment"
+        }
+      ]
+    },
+    {
+      "id": "ga-economy",
+      "name": "Economy",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "money-banking",
+          "name": "Money Banking"
+        },
+        {
+          "id": "monetary-policy",
+          "name": "Monetary Policy"
+        },
+        {
+          "id": "public-finance",
+          "name": "Public Finance"
+        }
+      ]
+    },
+    {
+      "id": "ga-science",
+      "name": "General Science and Research",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "physics-measurement",
+          "name": "Physics Measurement"
+        },
+        {
+          "id": "astronomy",
+          "name": "Astronomy"
+        },
+        {
+          "id": "space-research",
+          "name": "Space Research"
+        },
+        {
+          "id": "plant-biology",
+          "name": "Plant Biology"
+        },
+        {
+          "id": "chemistry-corrosion",
+          "name": "Chemistry Corrosion"
+        },
+        {
+          "id": "physics-optics",
+          "name": "Physics Optics"
+        }
+      ]
+    },
+    {
+      "id": "ga-neighbours",
+      "name": "India and Neighbouring Countries",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "currencies",
+          "name": "Currencies"
+        }
+      ]
+    },
+    {
+      "id": "ga-static",
+      "name": "Static General Awareness",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "sports",
+          "name": "Sports"
+        }
+      ]
+    },
+    {
+      "id": "ga-geography",
+      "name": "Geography",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "northern-plains",
+          "name": "Northern Plains"
+        },
+        {
+          "id": "indian-climate",
+          "name": "Indian Climate"
+        },
+        {
+          "id": "coastal-wetlands",
+          "name": "Coastal Wetlands"
+        },
+        {
+          "id": "atmospheric-processes",
+          "name": "Atmospheric Processes"
+        }
+      ]
+    },
+    {
+      "id": "ga-culture",
+      "name": "Art and Culture",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "traditional-dance",
+          "name": "Traditional Dance"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ssc:cgl-t1-m01-g01",
+      "chapterId": "ga-history",
+      "topicId": "prehistoric-india",
+      "objective": "Locate Bhimbetka's ancient rock-art shelters",
+      "difficulty": "easy",
+      "text": "A museum guide is preparing an exhibit on the Bhimbetka rock shelters. In which present-day Indian state are these shelters located?",
+      "options": [
+        "Rajasthan",
+        "Gujarat",
+        "Odisha",
+        "Madhya Pradesh"
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. Rajasthan has important archaeological sites, but Bhimbetka lies in the central Indian Vindhyan foothills, outside Rajasthan.\n\nB. Incorrect. Gujarat has many archaeological remains, including Harappan sites, but the Bhimbetka shelters are not in Gujarat.\n\nC. Incorrect. Odisha is in eastern India. Bhimbetka is located in the Vindhyan hills near Bhopal.\n\nD. Correct. Bhimbetka is in Madhya Pradesh. Its natural sandstone shelters preserve rock art from prehistoric and later periods.",
+      "optionRationales": [
+        "Rajasthan has important archaeological sites, but Bhimbetka lies in the central Indian Vindhyan foothills, outside Rajasthan.",
+        "Gujarat has many archaeological remains, including Harappan sites, but the Bhimbetka shelters are not in Gujarat.",
+        "Odisha is in eastern India. Bhimbetka is located in the Vindhyan hills near Bhopal.",
+        "Bhimbetka is in Madhya Pradesh. Its natural sandstone shelters preserve rock art from prehistoric and later periods."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. UNESCO nomination dossier, location map of Bhimbetka in Madhya Pradesh: https://whc.unesco.org/uploads/nominations/925.pdf#page=11. Author factual check and independent source and content review passed; full mock publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-g02",
+      "chapterId": "ga-polity",
+      "topicId": "fundamental-rights",
+      "objective": "Apply the express exception to the abolition of titles",
+      "difficulty": "easy",
+      "text": "Under Article 18(1) of the Constitution of India, which type of distinction is expressly excepted from the general prohibition on titles conferred by the State?",
+      "options": [
+        "Hereditary noble titles",
+        "Military or academic distinctions",
+        "Titles based solely on wealth",
+        "Titles based solely on caste rank"
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. The clause abolishes State-conferred titles in general. Hereditary nobility is not one of the named exceptions.\n\nB. Correct. Article 18(1) permits military and academic distinctions. Those reflect achievement or qualification, rather than creating privileged hereditary ranks.\n\nC. Incorrect. Being wealthy is not an exception listed in Article 18(1).\n\nD. Incorrect. Caste rank does not qualify for an exception in this provision.",
+      "optionRationales": [
+        "The clause abolishes State-conferred titles in general. Hereditary nobility is not one of the named exceptions.",
+        "Article 18(1) permits military and academic distinctions. Those reflect achievement or qualification, rather than creating privileged hereditary ranks.",
+        "Being wealthy is not an exception listed in Article 18(1).",
+        "Caste rank does not qualify for an exception in this provision."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department, Constitution of India, 20 May 2026 edition, Article 18(1): https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=40. Author factual check and independent source and content review passed; full mock publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-g03",
+      "chapterId": "ga-economy",
+      "topicId": "money-banking",
+      "objective": "Identify India's statutory banknote issuer",
+      "difficulty": "easy",
+      "text": "Under Section 22 of the Reserve Bank of India Act, which institution has the sole right to issue ordinary Indian banknotes such as the ₹100 note?",
+      "options": [
+        "Reserve Bank of India",
+        "State Bank of India",
+        "Central Board of Direct Taxes",
+        "Securities and Exchange Board of India"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. Section 22 gives RBI the exclusive authority to issue banknotes. The ₹1 government currency note is a special case that the question does not include.\n\nB. Incorrect. SBI provides banking services and distributes cash to customers, but it does not have the statutory power to issue ordinary Indian banknotes.\n\nC. Incorrect. CBDT administers direct taxes. It is not responsible for issuing banknotes.\n\nD. Incorrect. SEBI regulates securities markets, not the issue of national banknotes.",
+      "optionRationales": [
+        "Section 22 gives RBI the exclusive authority to issue banknotes. The ₹1 government currency note is a special case that the question does not include.",
+        "SBI provides banking services and distributes cash to customers, but it does not have the statutory power to issue ordinary Indian banknotes.",
+        "CBDT administers direct taxes. It is not responsible for issuing banknotes.",
+        "SEBI regulates securities markets, not the issue of national banknotes."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. RBI Indian Currency FAQ, question 6; §22: https://rbi.org.in/commonman/Upload/English/FAQs/PDFs/INDIANCURRENCY15042025.pdf#page=2 https://www.rbi.org.in/commonperson/English/Scripts/FAQs.aspx?Id=3158. Author factual check and independent source and content review passed; full mock publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-g04",
+      "chapterId": "ga-science",
+      "topicId": "physics-measurement",
+      "objective": "Distinguish the SI base unit of luminous intensity from related light units",
+      "difficulty": "easy",
+      "text": "A laboratory records the luminous intensity of a lamp in a specified direction. Which SI base unit should it use?",
+      "options": [
+        "Lumen",
+        "Lux",
+        "Candela",
+        "Watt"
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. The lumen measures luminous flux, or the total visible-light output over a given set of directions.\n\nB. Incorrect. The lux measures illuminance, which is the luminous flux falling on a surface per square metre.\n\nC. Correct. The candela, symbol cd, is the SI base unit for luminous intensity in a given direction.\n\nD. Incorrect. The watt measures power, including radiant power, but is not the base unit for luminous intensity.",
+      "optionRationales": [
+        "The lumen measures luminous flux, or the total visible-light output over a given set of directions.",
+        "The lux measures illuminance, which is the luminous flux falling on a surface per square metre.",
+        "The candela, symbol cd, is the SI base unit for luminous intensity in a given direction.",
+        "The watt measures power, including radiant power, but is not the base unit for luminous intensity."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. BIPM SI base units and photometry: https://www.bipm.org/en/measurement-units/si-base-units https://www.bipm.org/documents/20126/27085544/bipm%20publication-ID-3320.pdf/#page=8. Author factual check and independent source and content review passed; full mock publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-g05",
+      "chapterId": "ga-neighbours",
+      "topicId": "currencies",
+      "objective": "Recognise the statutory currency of Sri Lanka",
+      "difficulty": "easy",
+      "text": "Which currency unit is specified for Sri Lanka in its Central Bank Act of 2023?",
+      "options": [
+        "Taka",
+        "Ngultrum",
+        "Sri Lanka rupee",
+        "Kyat"
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. The taka is the currency of Bangladesh, not Sri Lanka.\n\nB. Incorrect. The ngultrum is issued in Bhutan. Sri Lanka has its own rupee.\n\nC. Correct. The Central Bank of Sri Lanka Act identifies the Sri Lanka rupee as the country's currency.\n\nD. Incorrect. The kyat is the currency of Myanmar, not of Sri Lanka.",
+      "optionRationales": [
+        "The taka is the currency of Bangladesh, not Sri Lanka.",
+        "The ngultrum is issued in Bhutan. Sri Lanka has its own rupee.",
+        "The Central Bank of Sri Lanka Act identifies the Sri Lanka rupee as the country's currency.",
+        "The kyat is the currency of Myanmar, not of Sri Lanka."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Central Bank of Sri Lanka Act 2023, currency provision: https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/laws/acts/en/central_bank_of_sri_lanka_act_2023_e.pdf#page=35 https://www.bb.org.bd/museum/currency/tentaka.php https://www.rma.org.bt/media/RMA%20Act%202010.pdf#page=60 https://www.cbm.gov.mm/index.php/node/151. Author factual check and independent source and content review passed; full mock publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-g06",
+      "chapterId": "ga-science",
+      "topicId": "astronomy",
+      "objective": "Identify the Moon's phase required for a solar eclipse",
+      "difficulty": "easy",
+      "text": "During which phase of the Moon can a solar eclipse occur?",
+      "options": [
+        "New Moon",
+        "Full Moon",
+        "First quarter",
+        "Third quarter"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. At new Moon, the Moon is on the Sun-facing side of Earth. If alignment is sufficiently close, it can cast its shadow on Earth and block part or all of the solar disc.\n\nB. Incorrect. At full Moon, Earth is between the Sun and Moon. A lunar eclipse can occur with suitable alignment, not a solar eclipse.\n\nC. Incorrect. At first quarter, the Sun and Moon are roughly at right angles as seen from Earth, so the Moon is not in front of the Sun.\n\nD. Incorrect. Third quarter is another roughly right-angle arrangement. It does not provide the alignment needed for a solar eclipse.",
+      "optionRationales": [
+        "At new Moon, the Moon is on the Sun-facing side of Earth. If alignment is sufficiently close, it can cast its shadow on Earth and block part or all of the solar disc.",
+        "At full Moon, Earth is between the Sun and Moon. A lunar eclipse can occur with suitable alignment, not a solar eclipse.",
+        "At first quarter, the Sun and Moon are roughly at right angles as seen from Earth, so the Moon is not in front of the Sun.",
+        "Third quarter is another roughly right-angle arrangement. It does not provide the alignment needed for a solar eclipse."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NASA Science, eclipse geometry and lunar phase: https://science.nasa.gov/eclipses/geometry/. Author factual check and independent source and content review passed; full mock publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-g07",
+      "chapterId": "ga-history",
+      "topicId": "medieval-india",
+      "objective": "Identify defeated ruler at the first Battle of Panipat",
+      "difficulty": "easy",
+      "text": "Which Delhi Sultan was defeated by Babur at Panipat in 1526?",
+      "options": [
+        "Sikandar Lodi",
+        "Alauddin Khalji",
+        "Muhammad bin Tughluq",
+        "Ibrahim Lodi"
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. Sikandar Lodi belonged to the same dynasty but preceded Ibrahim Lodi as Sultan.\n\nB. Incorrect. Alauddin Khalji ruled much earlier, during the Khalji period, not in 1526.\n\nC. Incorrect. Muhammad bin Tughluq was a fourteenth-century Sultan. He was not Babur's opponent at Panipat.\n\nD. Correct. Babur defeated Ibrahim Lodi in 1526, marking the beginning of Mughal rule in northern India.",
+      "optionRationales": [
+        "Sikandar Lodi belonged to the same dynasty but preceded Ibrahim Lodi as Sultan.",
+        "Alauddin Khalji ruled much earlier, during the Khalji period, not in 1526.",
+        "Muhammad bin Tughluq was a fourteenth-century Sultan. He was not Babur's opponent at Panipat.",
+        "Babur defeated Ibrahim Lodi in 1526, marking the beginning of Mughal rule in northern India."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Themes in Indian History II, Mughal Empire timeline: https://ncert.nic.in/textbook/pdf/lehs204.pdf#page=26. Author factual check and independent source and content review passed; full mock publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-g08",
+      "chapterId": "ga-science",
+      "topicId": "space-research",
+      "objective": "Distinguish Chandrayaan-3's lunar surface objective from other missions",
+      "difficulty": "easy",
+      "text": "Which achievement was a main engineering objective of India's Chandrayaan-3 mission?",
+      "options": [
+        "Place an observatory in orbit around Mars",
+        "Demonstrate a controlled lunar landing and rover operation",
+        "Return rock samples from Venus",
+        "Establish a crewed base on the Moon"
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. The mission was directed towards the Moon. A Mars orbital observatory is a different type of space mission.\n\nB. Correct. ISRO designed Chandrayaan-3 to land safely on the lunar surface, deploy a rover and carry out experiments there.\n\nC. Incorrect. Chandrayaan-3 did not travel to Venus or have a sample-return objective.\n\nD. Incorrect. The lander and rover were robotic. Establishing a permanent human base was not its purpose.",
+      "optionRationales": [
+        "The mission was directed towards the Moon. A Mars orbital observatory is a different type of space mission.",
+        "ISRO designed Chandrayaan-3 to land safely on the lunar surface, deploy a rover and carry out experiments there.",
+        "Chandrayaan-3 did not travel to Venus or have a sample-return objective.",
+        "The lander and rover were robotic. Establishing a permanent human base was not its purpose."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. ISRO Chandrayaan-3 Details, mission objectives: https://www.isro.gov.in/Chandrayaan3_Details.html. Author factual check and independent source and content review passed; full mock publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-g09",
+      "chapterId": "ga-static",
+      "topicId": "sports",
+      "objective": "Recognise the standard marathon race distance",
+      "difficulty": "easy",
+      "text": "How long is a standard full marathon road race in athletics?",
+      "options": [
+        "21.0975 km",
+        "40 km",
+        "42.195 km",
+        "50 km"
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. 21.0975 km is half the standard marathon distance.\n\nB. Incorrect. 40 km is close to the marathon distance but does not match the internationally standardised race length.\n\nC. Correct. World Athletics defines the marathon distance as 42.195 km. This is approximately 26 miles and 385 yards.\n\nD. Incorrect. 50 km is a longer road-race or ultramarathon distance, not the standard marathon.",
+      "optionRationales": [
+        "21.0975 km is half the standard marathon distance.",
+        "40 km is close to the marathon distance but does not match the internationally standardised race length.",
+        "World Athletics defines the marathon distance as 42.195 km. This is approximately 26 miles and 385 yards.",
+        "50 km is a longer road-race or ultramarathon distance, not the standard marathon."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. World Athletics marathon discipline rules and description: https://www.worldathletics.org/en/disciplines/road-running/marathon. Author factual check and independent source and content review passed; full mock publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-g10",
+      "chapterId": "ga-science",
+      "topicId": "plant-biology",
+      "objective": "Identify the bacterial symbiont in leguminous root nodules",
+      "difficulty": "easy",
+      "text": "A pea plant growing in a field has small nitrogen-fixing nodules on its roots. Which bacterium is classically associated with these nodules?",
+      "options": [
+        "Rhizobium",
+        "Lactobacillus",
+        "Staphylococcus",
+        "Vibrio"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. Rhizobium forms a symbiotic association with legume roots. The bacteria use atmospheric nitrogen to make nitrogen compounds that the plant can use.\n\nB. Incorrect. Lactobacillus is associated with processes such as milk fermentation. It is not the classic root-nodule symbiont of peas.\n\nC. Incorrect. Staphylococcus species do not form the typical nitrogen-fixing nodules found on pea roots.\n\nD. Incorrect. Vibrio is a different bacterial genus, not the classic bacterium that establishes nitrogen-fixing nodules in legumes.",
+      "optionRationales": [
+        "Rhizobium forms a symbiotic association with legume roots. The bacteria use atmospheric nitrogen to make nitrogen compounds that the plant can use.",
+        "Lactobacillus is associated with processes such as milk fermentation. It is not the classic root-nodule symbiont of peas.",
+        "Staphylococcus species do not form the typical nitrogen-fixing nodules found on pea roots.",
+        "Vibrio is a different bacterial genus, not the classic bacterium that establishes nitrogen-fixing nodules in legumes."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Class XI biology laboratory manual, nodulated roots: https://www.ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classXI/biology/kelm307.pdf#page=1. Author factual check and independent source and content review passed; full mock publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-g11",
+      "chapterId": "ga-history",
+      "topicId": "colonial-economy",
+      "objective": "Differentiate the Ryotwari system by direct settlement with cultivators",
+      "difficulty": "medium",
+      "text": "A colonial revenue officer in early nineteenth-century southern India assessed individual cultivators directly after measuring their fields, rather than fixing payments through a zamindar or village headman. Which settlement system does this describe?",
+      "options": [
+        "Mahalwari settlement",
+        "Ryotwari settlement",
+        "Permanent Settlement",
+        "Subsidiary Alliance"
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. Under Mahalwari, the assessed revenue of the village or estate was collected through the village headman. It was not a direct settlement with every cultivator.\n\nB. Correct. The Ryotwari system associated with Alexander Read and Thomas Munro assessed the cultivators themselves. The land was surveyed separately before assessment.\n\nC. Incorrect. Permanent Settlement relied on zamindars and a permanently fixed revenue demand, unlike the direct cultivator arrangement.\n\nD. Incorrect. Subsidiary Alliance was a political and military arrangement involving princely rulers, not this method of land-revenue assessment.",
+      "optionRationales": [
+        "Under Mahalwari, the assessed revenue of the village or estate was collected through the village headman. It was not a direct settlement with every cultivator.",
+        "The Ryotwari system associated with Alexander Read and Thomas Munro assessed the cultivators themselves. The land was surveyed separately before assessment.",
+        "Permanent Settlement relied on zamindars and a permanently fixed revenue demand, unlike the direct cultivator arrangement.",
+        "Subsidiary Alliance was a political and military arrangement involving princely rulers, not this method of land-revenue assessment."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Our Pasts III, Ruling the Countryside, Munro and Mahalwari systems: https://ncert.nic.in/textbook/pdf/hess203.pdf#page=4. Author factual check and independent source and content review passed; full mock publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-g12",
+      "chapterId": "ga-history",
+      "topicId": "colonial-press",
+      "objective": "Identify the 1878 colonial measure targeting vernacular newspapers",
+      "difficulty": "medium",
+      "text": "A newspaper printing nationalist editorials in an Indian language in 1878 was warned that its printing equipment could be seized if it continued publishing material declared seditious. Which colonial measure provided this particular censorship power?",
+      "options": [
+        "Regulating Act",
+        "Charter Act of 1813",
+        "Government of India Act of 1858",
+        "Vernacular Press Act"
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. The Regulating Act dealt chiefly with the administration of the East India Company in the eighteenth century.\n\nB. Incorrect. The 1813 Charter Act concerned the Company's charter and trading arrangements. It was not the censorship law of 1878.\n\nC. Incorrect. The 1858 Act transferred Indian administration to the British Crown, but it was not the named press-control law passed twenty years later.\n\nD. Correct. The Vernacular Press Act of 1878 gave the colonial authorities extensive powers to suppress reports and editorials in Indian-language newspapers, including seizure after ignored warnings.",
+      "optionRationales": [
+        "The Regulating Act dealt chiefly with the administration of the East India Company in the eighteenth century.",
+        "The 1813 Charter Act concerned the Company's charter and trading arrangements. It was not the censorship law of 1878.",
+        "The 1858 Act transferred Indian administration to the British Crown, but it was not the named press-control law passed twenty years later.",
+        "The Vernacular Press Act of 1878 gave the colonial authorities extensive powers to suppress reports and editorials in Indian-language newspapers, including seizure after ignored warnings."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Print Culture, section 9 Print and Censorship: https://www.ncert.nic.in/textbook/pdf/jess305.pdf#page=25. Author factual check and independent source and content review passed; full mock publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-g13",
+      "chapterId": "ga-geography",
+      "topicId": "northern-plains",
+      "objective": "Distinguish porous Bhabar deposits from waterlogged Terai",
+      "difficulty": "medium",
+      "text": "At the foot of the Shiwalik hills, a survey team finds a narrow pebble-covered belt where streams often disappear into coarse deposits. Which physiographic belt has the team reached?",
+      "options": [
+        "Terai",
+        "Khadar",
+        "Bhabar",
+        "Bhangar"
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. In the Terai belt, streams reappear farther south and create wet or marshy ground. The question describes where water disappears, not reappears.\n\nB. Incorrect. Khadar is the newer alluvial material of floodplains, rather than the porous pebble belt at the mountain foot.\n\nC. Correct. Bhabar is the coarse deposit zone along the Shiwalik foothills. Its pebbles and boulders allow stream water to sink below the surface.\n\nD. Incorrect. Bhangar is older alluvium in the plains. It is not the distinctive foothill pebble belt.",
+      "optionRationales": [
+        "In the Terai belt, streams reappear farther south and create wet or marshy ground. The question describes where water disappears, not reappears.",
+        "Khadar is the newer alluvial material of floodplains, rather than the porous pebble belt at the mountain foot.",
+        "Bhabar is the coarse deposit zone along the Shiwalik foothills. Its pebbles and boulders allow stream water to sink below the surface.",
+        "Bhangar is older alluvium in the plains. It is not the distinctive foothill pebble belt."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT India Physical Environment, northern plains zones; Contemporary India-I, Northern Plain: https://ncert.nic.in/textbook/pdf/kegy102.pdf#page=5 https://www.ncert.nic.in/textbook/pdf/iess102.pdf#page=5. Author factual check and independent source and content review passed; full mock publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-g14",
+      "chapterId": "ga-geography",
+      "topicId": "indian-climate",
+      "objective": "Explain autumn rainfall along the Coromandel coast",
+      "difficulty": "medium",
+      "text": "Which weather process accounts for a large part of the rainfall along the Coromandel coast during October and November?",
+      "options": [
+        "Depressions and cyclones crossing the coast during the retreating monsoon",
+        "The strongest summer Arabian Sea monsoon winds in June",
+        "Snowstorms moving directly south from the Himalayan peaks",
+        "Dry winds remaining over northwestern India"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. During the retreating monsoon months, cyclonic systems from the Bay of Bengal area often move toward the southeastern coast and supply heavy rain there.\n\nB. Incorrect. The Arabian Sea branch is associated with the advancing southwest monsoon in summer, not the main autumn mechanism asked about.\n\nC. Incorrect. Snowstorms in the Himalayan region do not supply the main autumn rainfall to the Coromandel coast.\n\nD. Incorrect. Dry conditions in northwestern India do not account for the coastal rainfall in the southeast.",
+      "optionRationales": [
+        "During the retreating monsoon months, cyclonic systems from the Bay of Bengal area often move toward the southeastern coast and supply heavy rain there.",
+        "The Arabian Sea branch is associated with the advancing southwest monsoon in summer, not the main autumn mechanism asked about.",
+        "Snowstorms in the Himalayan region do not supply the main autumn rainfall to the Coromandel coast.",
+        "Dry conditions in northwestern India do not account for the coastal rainfall in the southeast."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT India Physical Environment, season of retreating monsoon: https://www.ncert.nic.in/textbook/pdf/kegy104.pdf#page=11. Author factual check and independent source and content review passed; full mock publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-g15",
+      "chapterId": "ga-economy",
+      "topicId": "monetary-policy",
+      "objective": "Identify CRR as cash maintained with RBI against bank liabilities",
+      "difficulty": "medium",
+      "text": "A scheduled commercial bank is required to maintain a specified fraction of its net demand and time liabilities as cash balances with the Reserve Bank of India. Which instrument is described?",
+      "options": [
+        "Statutory Liquidity Ratio (SLR)",
+        "Cash Reserve Ratio (CRR)",
+        "Repo rate",
+        "Capital adequacy ratio"
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. SLR concerns a prescribed stock of liquid assets such as approved securities, gold or cash. It is different from the specific RBI cash-reserve requirement described here.\n\nB. Correct. CRR is the required cash balance with RBI measured against the bank's qualifying demand and time liabilities. No particular current percentage is needed to identify it.\n\nC. Incorrect. The repo rate is an interest rate used in borrowing through repo transactions. It is not the fraction of liabilities kept as cash.\n\nD. Incorrect. Capital adequacy compares eligible regulatory capital with risk-weighted assets. It addresses solvency, not the cash reserve requirement.",
+      "optionRationales": [
+        "SLR concerns a prescribed stock of liquid assets such as approved securities, gold or cash. It is different from the specific RBI cash-reserve requirement described here.",
+        "CRR is the required cash balance with RBI measured against the bank's qualifying demand and time liabilities. No particular current percentage is needed to identify it.",
+        "The repo rate is an interest rate used in borrowing through repo transactions. It is not the fraction of liabilities kept as cash.",
+        "Capital adequacy compares eligible regulatory capital with risk-weighted assets. It addresses solvency, not the cash reserve requirement."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. RBI, Commercial Banks CRR and SLR Directions 2025; CRR definition under §42, no current rate claim: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13160. Author factual check and independent source and content review passed; full mock publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-g16",
+      "chapterId": "ga-science",
+      "topicId": "chemistry-corrosion",
+      "objective": "Explain sacrificial protection of iron by zinc at small coating damage",
+      "difficulty": "medium",
+      "text": "A galvanised steel railing has a tiny scratch exposing the steel, but nearby zinc is still intact and the surface is damp. Why can the remaining zinc continue to protect this exposed spot for some time?",
+      "options": [
+        "The scratch prevents oxygen from reaching steel",
+        "Zinc changes the steel into stainless steel",
+        "Zinc is unaffected by all chemical reactions",
+        "Zinc preferentially corrodes in the presence of moisture, protecting adjacent steel"
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. A scratch can expose steel to the environment. It cannot protect the steel simply by excluding oxygen.\n\nB. Incorrect. Galvanisation adds a zinc coating. It does not change the entire steel railing into a stainless-steel alloy.\n\nC. Incorrect. Zinc can corrode. Its reaction is an important part of the protection mechanism.\n\nD. Correct. Zinc is more readily oxidised than steel. In a damp environment, corrosion of the nearby zinc can protect a small exposed steel area until sufficient zinc is consumed.",
+      "optionRationales": [
+        "A scratch can expose steel to the environment. It cannot protect the steel simply by excluding oxygen.",
+        "Galvanisation adds a zinc coating. It does not change the entire steel railing into a stainless-steel alloy.",
+        "Zinc can corrode. Its reaction is an important part of the protection mechanism.",
+        "Zinc is more readily oxidised than steel. In a damp environment, corrosion of the nearby zinc can protect a small exposed steel area until sufficient zinc is consumed."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Science, Physical and Chemical Changes, galvanisation; Bureau of Indian Standards, zinc sacrificial corrosion protects scratched steel: https://ncert.nic.in/textbook/pdf/gesc105.pdf#page=7 https://www.bis.gov.in/wp-content/uploads/2023/03/Gas%20Stove%20ebook%20merged.pdf#page=10. Author factual check and independent source and content review passed; full mock publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-g17",
+      "chapterId": "ga-culture",
+      "topicId": "traditional-dance",
+      "objective": "Distinguish the unmasked Mayurbhanj style of Chhau from mask-wearing styles",
+      "difficulty": "medium",
+      "text": "Which of the three recognised regional styles of Chhau dance is distinguished from the other two by not traditionally using masks?",
+      "options": [
+        "Mayurbhanj",
+        "Seraikella",
+        "Purulia",
+        "All three traditionally use masks"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. UNESCO identifies three regional Chhau styles and explains that masks are used in Seraikella and Purulia, leaving Mayurbhanj as the unmasked style.\n\nB. Incorrect. Seraikella is one of the two styles that traditionally use masks.\n\nC. Incorrect. Purulia is also a mask-wearing regional style.\n\nD. Incorrect. The three styles are not identical in this respect. Mayurbhanj does not traditionally use masks.",
+      "optionRationales": [
+        "UNESCO identifies three regional Chhau styles and explains that masks are used in Seraikella and Purulia, leaving Mayurbhanj as the unmasked style.",
+        "Seraikella is one of the two styles that traditionally use masks.",
+        "Purulia is also a mask-wearing regional style.",
+        "The three styles are not identical in this respect. Mayurbhanj does not traditionally use masks."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. UNESCO Intangible Cultural Heritage, Chhau dance, official Representative List booklet: https://ich.unesco.org/doc/src/17331-EN.pdf#page=74. Author factual check and independent source and content review passed; full mock publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-g18",
+      "chapterId": "ga-polity",
+      "topicId": "local-government",
+      "objective": "Identify the constitutional appointment authority for State Election Commissioner",
+      "difficulty": "medium",
+      "text": "Under Article 243K of the Constitution, who appoints the State Election Commissioner responsible for elections to Panchayats?",
+      "options": [
+        "Speaker of the Lok Sabha",
+        "Chief Election Commissioner of India",
+        "Governor of the State",
+        "District Magistrate"
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. The Lok Sabha Speaker has responsibilities in Parliament. The Speaker does not appoint the State Election Commissioner under this Article.\n\nB. Incorrect. The Election Commission of India and State Election Commissions have separate constitutional functions. Its Chief Election Commissioner is not the appointing authority in Article 243K.\n\nC. Correct. Article 243K places the supervision of Panchayat elections with the State Election Commission and provides for appointment of its Commissioner by the Governor.\n\nD. Incorrect. A District Magistrate may implement local administrative duties but does not make this constitutional appointment.",
+      "optionRationales": [
+        "The Lok Sabha Speaker has responsibilities in Parliament. The Speaker does not appoint the State Election Commissioner under this Article.",
+        "The Election Commission of India and State Election Commissions have separate constitutional functions. Its Chief Election Commissioner is not the appointing authority in Article 243K.",
+        "Article 243K places the supervision of Panchayat elections with the State Election Commission and provides for appointment of its Commissioner by the Governor.",
+        "A District Magistrate may implement local administrative duties but does not make this constitutional appointment."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department, Constitution Amendment 73, Article 243K: https://www.legislative.gov.in/static/uploads/2025/07/d6e04624ef8b6b869af003909507cfe6.pdf#page=8; current consolidated Constitution of India, Article 243K: https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=154. Author factual check and independent source and content review passed; full mock publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-g19",
+      "chapterId": "ga-science",
+      "topicId": "physics-optics",
+      "objective": "Apply the conditions for total internal reflection",
+      "difficulty": "medium",
+      "text": "Light travels from glass into air. The critical angle for this boundary is 42°. If the angle of incidence measured from the normal is 50°, what happens at the boundary under these ideal conditions?",
+      "options": [
+        "All the light enters the air with an angle of refraction below 42°",
+        "The refracted ray travels along the boundary",
+        "The light splits into a reflected ray and a transmitted ray into air",
+        "The light is totally internally reflected in the glass"
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. Light arriving above the critical angle from the optically denser glass does not form an ordinary refracted ray in the air.\n\nB. Incorrect. The refracted ray is along the boundary only at the critical angle itself, which is 42° in this example.\n\nC. Incorrect. Below the critical angle, light may partly reflect and partly refract. Here the angle is above that threshold.\n\nD. Correct. Light arrives from glass toward air at 50°, which exceeds the critical angle of 42°. Total internal reflection occurs, so the ray stays in the glass.",
+      "optionRationales": [
+        "Light arriving above the critical angle from the optically denser glass does not form an ordinary refracted ray in the air.",
+        "The refracted ray is along the boundary only at the critical angle itself, which is 42° in this example.",
+        "Below the critical angle, light may partly reflect and partly refract. Here the angle is above that threshold.",
+        "Light arrives from glass toward air at 50°, which exceeds the critical angle of 42°. Total internal reflection occurs, so the ray stays in the glass."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Physics II, Ray Optics summary, critical angle and TIR: https://ncert.nic.in/textbook/pdf/leph201.pdf#page=26. Author factual check and independent source and content review passed; full mock publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-g20",
+      "chapterId": "ga-geography",
+      "topicId": "coastal-wetlands",
+      "objective": "Explain seasonal salinity variation in Chilika lagoon",
+      "difficulty": "medium",
+      "text": "During a strong monsoon flood, freshwater inflow to the brackish Chilika lagoon increases substantially. What is the most direct expected effect in areas receiving this freshwater, assuming seawater exchange and all other factors stay the same?",
+      "options": [
+        "Higher salt concentration because of dilution",
+        "Lower salt concentration because of dilution",
+        "No change because brackish water always has fixed salinity",
+        "Conversion of all lagoon water into seawater"
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. Adding freshwater lowers the concentration of dissolved salt. It does not raise it by dilution.\n\nB. Correct. Chilika receives freshwater from land and saline water through its connection with the sea. When freshwater inflow increases, it dilutes dissolved salts locally.\n\nC. Incorrect. Brackish water contains both freshwater and seawater. Their relative amounts can change, so its salinity is not fixed.\n\nD. Incorrect. Freshwater input makes the water less saline rather than converting it to full-strength seawater.",
+      "optionRationales": [
+        "Adding freshwater lowers the concentration of dissolved salt. It does not raise it by dilution.",
+        "Chilika receives freshwater from land and saline water through its connection with the sea. When freshwater inflow increases, it dilutes dissolved salts locally.",
+        "Brackish water contains both freshwater and seawater. Their relative amounts can change, so its salinity is not fixed.",
+        "Freshwater input makes the water less saline rather than converting it to full-strength seawater."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Ramsar information sheet for Chilika, hydrology and seasonal salinity: https://rsis.ramsar.org/RISapp/files/RISrep/IN229RIS.pdf#page=1. Author factual check and independent source and content review passed; full mock publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-g21",
+      "chapterId": "ga-polity",
+      "topicId": "federalism",
+      "objective": "Apply Article 249 voting threshold for Parliament to legislate on a State List matter",
+      "difficulty": "difficult",
+      "text": "Under Article 249(1), 150 Rajya Sabha members are present and cast votes on a national-interest resolution concerning a specified State List matter. What is the minimum affirmative vote count required by that clause?",
+      "options": [
+        "76",
+        "101",
+        "100",
+        "120"
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. 76 is a simple majority of 150. Article 249 requires a higher share of those present and voting.\n\nB. Incorrect. 101 votes would satisfy the requirement, but it is not the minimum. The clause says not less than two-thirds, including exactly that value.\n\nC. Correct. Article 249 requires at least two-thirds of those present and voting. Two-thirds of 150 is 100, so exactly 100 meets the threshold.\n\nD. Incorrect. 120 would be more than required. The threshold is two-thirds, not four-fifths.",
+      "optionRationales": [
+        "76 is a simple majority of 150. Article 249 requires a higher share of those present and voting.",
+        "101 votes would satisfy the requirement, but it is not the minimum. The clause says not less than two-thirds, including exactly that value.",
+        "Article 249 requires at least two-thirds of those present and voting. Two-thirds of 150 is 100, so exactly 100 meets the threshold.",
+        "120 would be more than required. The threshold is two-thirds, not four-fifths."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department, Constitution of India, 20 May 2026 edition, Article 249(1): https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=177. Author factual check and independent source and content review passed; full mock publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-g22",
+      "chapterId": "ga-polity",
+      "topicId": "constitutional-amendment",
+      "objective": "Recognise state ratification required to amend the distribution of legislative lists",
+      "difficulty": "difficult",
+      "text": "A proposed amendment under Article 368 seeks to change an entry in the Seventh Schedule's State List. In addition to passage by the constitutionally required special majority in each House of Parliament, which further approval is required before Presidential assent?",
+      "options": [
+        "Ratification by at least half of the State Legislatures",
+        "Approval by all municipal corporations",
+        "A nationwide referendum in which a simple majority votes in favour",
+        "No further approval is required for changes to any Seventh Schedule list"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. Article 368 specifically includes changes to any Seventh Schedule list among amendments requiring ratification by legislatures of at least half the States before Presidential assent.\n\nB. Incorrect. Municipal corporations are local government bodies. Their approval is not the federal ratification procedure specified in Article 368.\n\nC. Incorrect. The Article 368 procedure does not require a nationwide referendum for this change.\n\nD. Incorrect. A parliamentary special majority is necessary, but the subject falls in the category for which State Legislature ratification is also required.",
+      "optionRationales": [
+        "Article 368 specifically includes changes to any Seventh Schedule list among amendments requiring ratification by legislatures of at least half the States before Presidential assent.",
+        "Municipal corporations are local government bodies. Their approval is not the federal ratification procedure specified in Article 368.",
+        "The Article 368 procedure does not require a nationwide referendum for this change.",
+        "A parliamentary special majority is necessary, but the subject falls in the category for which State Legislature ratification is also required."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department, Constitution, Article 368(2) proviso (c): https://www.legislative.gov.in/static/uploads/2025/08/7af1daa22d65f9d04c00ae9b9aa5a799.pdf#page=468. Author factual check and independent source and content review passed; full mock publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-g23",
+      "chapterId": "ga-economy",
+      "topicId": "public-finance",
+      "objective": "Derive primary deficit from hypothetical fiscal deficit and interest payments",
+      "difficulty": "difficult",
+      "text": "A hypothetical government has total expenditure of ₹760 crore, non-debt receipts of ₹540 crore and interest payments of ₹85 crore already included in its expenditure. What is its primary deficit?",
+      "options": [
+        "₹305 crore",
+        "₹220 crore",
+        "₹85 crore",
+        "₹135 crore"
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. This adds interest payments to the borrowing gap instead of excluding them.\n\nB. Incorrect. 760 minus 540 is ₹220 crore, the fiscal deficit before adjusting for interest.\n\nC. Incorrect. ₹85 crore is the amount of interest payments. It is not the remaining deficit after interest is excluded.\n\nD. Correct. The fiscal deficit is ₹760 − ₹540 = ₹220 crore. The primary deficit excludes interest payments from that gap, giving ₹220 − ₹85 = ₹135 crore.",
+      "optionRationales": [
+        "This adds interest payments to the borrowing gap instead of excluding them.",
+        "760 minus 540 is ₹220 crore, the fiscal deficit before adjusting for interest.",
+        "₹85 crore is the amount of interest payments. It is not the remaining deficit after interest is excluded.",
+        "The fiscal deficit is ₹760 − ₹540 = ₹220 crore. The primary deficit excludes interest payments from that gap, giving ₹220 − ₹85 = ₹135 crore."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. India Budget Economic Survey, fiscal developments, formulas for fiscal and primary deficits: https://www.indiabudget.gov.in/economicsurvey/doc/echapter.pdf#page=90. Author factual check and independent source and content review passed; full mock publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-g24",
+      "chapterId": "ga-geography",
+      "topicId": "atmospheric-processes",
+      "objective": "Explain a nocturnal surface temperature inversion in a valley",
+      "difficulty": "difficult",
+      "text": "After a clear, calm winter night, instruments show that air near a valley floor is colder than air several hundred metres above it. Which explanation best fits these observations?",
+      "options": [
+        "Warm air naturally sinks faster than denser cold air",
+        "Radiational cooling of the ground and pooling of denser cold air produce a surface inversion",
+        "The standard environmental lapse rate requires temperature to rise with altitude",
+        "Strong daytime convection mixes all the valley air at a uniform temperature"
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. Cooler air is generally denser than warmer air under comparable conditions and is more likely to pool below it.\n\nB. Correct. The ground loses heat on a clear night, cooling the adjacent air. Cold air can accumulate in the valley, leaving warmer air above and reversing the usual vertical temperature pattern.\n\nC. Incorrect. The usual tropospheric temperature tendency is to decrease with altitude. A rise with height is an inversion, not the usual lapse pattern.\n\nD. Incorrect. The question describes a calm night. Strong convection and mixing would reduce the marked difference between lower and higher air temperatures.",
+      "optionRationales": [
+        "Cooler air is generally denser than warmer air under comparable conditions and is more likely to pool below it.",
+        "The ground loses heat on a clear night, cooling the adjacent air. Cold air can accumulate in the valley, leaving warmer air above and reversing the usual vertical temperature pattern.",
+        "The usual tropospheric temperature tendency is to decrease with altitude. A rise with height is an inversion, not the usual lapse pattern.",
+        "The question describes a calm night. Strong convection and mixing would reduce the marked difference between lower and higher air temperatures."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NOAA National Weather Service, radiational inversion and cold-air valley pooling: https://www.weather.gov/gjt/avgfrostandfreezedatesFall. Author factual check and independent source and content review passed; full mock publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-g25",
+      "chapterId": "ga-history",
+      "topicId": "delhi-sultanate",
+      "objective": "Infer purpose of transfer and nonhereditary assignment of iqtas",
+      "difficulty": "difficult",
+      "text": "During the Delhi Sultanate, officials called muqtis received revenue assignments and supported troops from those revenues. Why did rulers such as Alauddin Khalji seek to transfer them periodically rather than let their offices become hereditary?",
+      "options": [
+        "To limit the development of independent local power and retain central control",
+        "To abolish taxation throughout their assignments",
+        "To convert each assignment into private hereditary property",
+        "To grant muqtis permanent exemption from supervision"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. Temporary assignments and transfers reduced an official's ability to build a permanent regional power base. This helped the Sultanate supervise its revenue and obligations.\n\nB. Incorrect. Muqtis still collected prescribed revenue. Transfers were a method of supervision, not an abolition of taxation.\n\nC. Incorrect. Hereditary private control would contradict the nonhereditary nature of the assignment described.\n\nD. Incorrect. The rulers aimed to exercise more control through temporary appointments and revenue checks, not to remove supervision.",
+      "optionRationales": [
+        "Temporary assignments and transfers reduced an official's ability to build a permanent regional power base. This helped the Sultanate supervise its revenue and obligations.",
+        "Muqtis still collected prescribed revenue. Transfers were a method of supervision, not an abolition of taxation.",
+        "Hereditary private control would contradict the nonhereditary nature of the assignment described.",
+        "The rulers aimed to exercise more control through temporary appointments and revenue checks, not to remove supervision."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Our Pasts II, Delhi Sultanate administration and control over muqtis: https://ncert.nic.in/textbook/pdf/gess103.pdf#page=6. Author factual check and independent source and content review passed; full mock publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    }
+  ],
+  "mocks": [],
+  "candidateReview": {
+    "status": "independent-content-and-source-review-pass-publication-pending",
+    "profileId": "cgl-2026-tier1",
+    "targetMockId": "cgl-2026-tier1-mock-01",
+    "targetSection": "General Awareness",
+    "sectionPosition": 2,
+    "questionPositions": "26–50",
+    "fullMockRequiredQuestions": 100,
+    "reviewedAgainstMain": "5c0ac75130dff773020870b22119232aba7d7eaa",
+    "officialNotice": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=25",
+    "officialSyllabus": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30",
+    "officialSyllabusContinuation": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31",
+    "officialPattern": "100 questions, four sections of 25; total 200 marks, 60 minutes with four 15-minute sectional timers; +2 correct, −0.5 incorrect, zero blank. Scribe accommodation not simulated.",
+    "difficulty": {
+      "easy": 10,
+      "medium": 10,
+      "difficult": 5
+    },
+    "answerPositions": {
+      "A": 7,
+      "B": 6,
+      "C": 6,
+      "D": 6
+    },
+    "answerKey": "DBACCADBCABDCABDACDBCADBA",
+    "contentReview": "Independent reviewer confirmed all 25 correct keys, 100 option-specific rationales, exact source anchors and substantive content. Source-only hardening of G01, G02, G13, G16, G17 and G21 as recommended, plus G18 consolidated Constitution citation alongside original amendment. No changes to question text, difficulty, options, answers, or explanations.",
+    "reviewScope": [
+      "Main at 5c0ac75130dff773020870b22119232aba7d7eaa: active SSC bank of 20 arithmetic items, evidence-only Quant P02 and reasoning candidate groups reviewed as non-overlapping in subject.",
+      "Private GovPrep main facae98ae06984311abc2ae496ab9b10ec4147e7: 413 extracted General Awareness stem occurrences across 16 source/draft modules; checked additional private PR62 chapter-test additions (non-GA).",
+      "Main public SSC social static question sources only: social_exams/bank.py GK and social_exams/editorial.py POLITY/HISTORY/GEOGRAPHY; 70 stem occurrences; 482 normalized distinct combined with prior GA stems. No observed exact match. Manual objective comparison included fiscal/primary deficit, Sri Lanka/Bangladesh currency, total internal reflection/prism optics, and State Election Commission/Article 40.",
+      "Main PR #860 source-only social preview Art32/280/Part IV, no overlap; nursing GK inventory and starter bank checked as largely arithmetic/reasoning with distinct pressure example."
+    ],
+    "scopeLimit": "No comprehensive global nursing, all unknown branches, or future dynamic social item deduplication claim. Original SSC mock-only practice; no PYQ or official-question claim. Current full-bank duplicate screen and final architecture/history/scoring review are required before active publication.",
+    "publicationRequirements": [
+      "Keep each reviewed flag false until final full 100-question mock publication gate passes.",
+      "This evidence-only branch is not active catalog content and adds no live question count. Preserve immutable mock attempts and mock-exclusive membership; no practice reuse or fake score or national rank."
+    ]
+  }
+}
