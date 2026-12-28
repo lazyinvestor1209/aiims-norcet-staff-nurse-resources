@@ -808,6 +808,18 @@ def verify_mission_goal(page, inventory):
     master=inventory.get("masterSeries", {})
     active=sum(inventory["totals"][k] for k in ("mcq","mock","pyq","imported","embedded"))+master.get("slots",0)
     records=[r for c in inventory["chapters"] for r in c["records"]]+master.get("records",[])
+
+    # Archived full papers remain retrievable for history but are not active
+    # scoreable inventory. Check immutable source-cache bytes on publication.
+    active_master={r["path"]:r for r in master.get("records",[])}
+    assert len(active_master)==master.get("banks",0)
+    for previous in master.get("archives",[]):
+        assert previous["archived"] is True and previous["path"] not in active_master
+        successor=active_master[previous["successor"]]
+        assert previous["number"]==successor["number"] and previous["profile"]==successor["profile"]
+        assert previous["path"]!=successor["path"]
+        response=page.request.get(base+"source-cache/"+previous["path"])
+        assert response.ok and __import__("hashlib").sha256(response.body()).hexdigest()==previous["sourceDigest"]
     scoreable=sum(r["scoreable"] for r in records)
     parser_keys=len(set(k for r in records for k in r["questionKeys"]))
     distinct=goal["distinctStems"]

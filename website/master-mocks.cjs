@@ -7,11 +7,16 @@ const PROFILES=Object.freeze({[PROFILE.id]:PROFILE,[MAINS_PROFILE.id]:MAINS_PROF
 const GK="General-Knowledge-and-Aptitude";
 function masterPaperProfile(rel){
  if(masterPaperNumber(rel)!==null)return PROFILE;
- const match=/^Mock-Tests\/NORCET-Mains-Test-Series-(\d{3})-160\.md$/.exec(rel);
- if(!match)return null;
- const n=Number(match[1]);return n>=1&&n<=100?MAINS_PROFILE:null;
+ const match=mainsPaperParts(rel);
+ return match?MAINS_PROFILE:null;
 }
-function seriesNumber(rel){const p=masterPaperProfile(rel);return p?Number(rel.match(/-(\d{3})-\d+\.md$/)[1]):null;}
+function mainsPaperParts(rel){
+ const match=/^Mock-Tests\/NORCET-Mains-Test-Series-(\d{3})-160(?:-v([2-9]|[1-9]\d))?\.md$/.exec(rel);
+ if(!match)return null;
+ const n=Number(match[1]);return n>=1&&n<=100?{number:n,version:Number(match[2]||1)}:null;
+}
+function seriesNumber(rel){return masterPaperNumber(rel)??mainsPaperParts(rel)?.number??null;}
+function paperVersion(rel){return masterPaperNumber(rel)!==null?1:mainsPaperParts(rel)?.version??null;}
 function masterPaperNumber(rel){
  const match=/^Mock-Tests\/NORCET-12-Staff-Nurse-Test-Series-(\d{3})-100\.md$/.exec(rel);
  if(!match)return null;
@@ -22,19 +27,33 @@ function normalizedStem(s){
  return String(s).normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
 }
 
-function buildMasterCatalog(files,chapterIds,reviewedDigests,helpers,existingStems=[]){
+function buildMasterCatalog(files,chapterIds,reviewedDigests,helpers,existingStems=[],archiveManifest={}){
  // Approved digest must come from a separate reviewed release manifest, never from paper text.
  const {parseBank,countSlots,questionDifficulty,practiceKey,bankSignature,digest}=helpers;
  if(chapterIds.length!==36||new Set(chapterIds).size!==36||!chapterIds.includes(GK))throw Error("Expected existing 36 curriculum scopes");
- const known=new Set(chapterIds),seen=new Set(existingStems.map(normalizedStem)),records=[],held=[];
+ const known=new Set(chapterIds),seen=new Set(existingStems.map(normalizedStem)),records=[],archives=[],held=[];
+ if(!reviewedDigests||typeof reviewedDigests!=="object"||Array.isArray(reviewedDigests)||!archiveManifest||typeof archiveManifest!=="object"||Array.isArray(archiveManifest))throw Error("Invalid master release or archive manifest");
  const approved=Object.keys(reviewedDigests);
  const eligible=files.filter(f=>masterPaperProfile(f.path)!==null);
  if(new Set(eligible.map(f=>f.path)).size!==eligible.length)throw Error("Duplicate paper path");
- for(const rel of approved)if(!eligible.some(f=>f.path===rel))throw Error("Approved paper missing or invalid: "+rel);
- for(const {path,markdown} of eligible.sort((a,b)=>masterPaperProfile(a.path).id.localeCompare(masterPaperProfile(b.path).id)||seriesNumber(a.path)-seriesNumber(b.path))){
-  if(!Object.hasOwn(reviewedDigests,path)){held.push({path,reason:"Not released"});continue}
+ const logical=new Set();
+ for(const rel of approved){
+  if(!eligible.some(f=>f.path===rel))throw Error("Approved paper missing or invalid: "+rel);
+  const key=masterPaperProfile(rel).id+":"+seriesNumber(rel);
+  if(logical.has(key))throw Error("Multiple active versions of the same master paper: "+rel);
+  logical.add(key);
+  if(paperVersion(rel)>1&&!Object.keys(archiveManifest).some(old=>archiveManifest[old]?.successor===rel&&paperVersion(old)===1))throw Error("Versioned active paper requires its archived original: "+rel);
+ }
+ for(const [old,entry] of Object.entries(archiveManifest)){
+  if(!entry||typeof entry!=="object"||Array.isArray(entry)||Object.keys(entry).sort().join(",")!=="digest,signature,successor")throw Error("Invalid archive entry: "+old);
+  if(Object.hasOwn(reviewedDigests,old)||!eligible.some(f=>f.path===old)||!mainsPaperParts(old)||!Object.hasOwn(reviewedDigests,entry.successor)||masterPaperProfile(entry.successor)!==masterPaperProfile(old)||seriesNumber(entry.successor)!==seriesNumber(old)||paperVersion(entry.successor)<=paperVersion(old))throw Error("Archive requires an older immutable paper and an active same-number successor: "+old);
+  if(typeof entry.digest!=="string"||!/^[a-f0-9]{64}$/.test(entry.digest)||typeof entry.signature!=="string"||!/^[a-f0-9]+-160$/.test(entry.signature))throw Error("Archive digest or signature missing: "+old);
+ }
+ for(const {path,markdown} of eligible.sort((a,b)=>masterPaperProfile(a.path).id.localeCompare(masterPaperProfile(b.path).id)||seriesNumber(a.path)-seriesNumber(b.path)||paperVersion(a.path)-paperVersion(b.path))){
+  const archive=Object.hasOwn(archiveManifest,path)?archiveManifest[path]:null,approvedDigest=archive?archive.digest:reviewedDigests[path];
+  if(!archive&&!Object.hasOwn(reviewedDigests,path)){held.push({path,reason:"Not released"});continue}
   const fail=reason=>{throw Error(path+": "+reason)};
-  if(!/^[a-f0-9]{64}$/.test(reviewedDigests[path])||digest(markdown)!==reviewedDigests[path])fail("Reviewed digest mismatch");
+  if(typeof approvedDigest!=="string"||!/^[a-f0-9]{64}$/.test(approvedDigest)||digest(markdown)!==approvedDigest)fail("Reviewed digest mismatch");
   const profile=masterPaperProfile(path),isMains=profile===MAINS_PROFILE;
   const bank=parseBank(markdown);
   if(bank.total!==profile.questions||bank.items.length!==profile.questions||bank.rejected.length||countSlots(markdown)!==profile.questions)fail("Expected "+profile.questions+" scoreable questions");
@@ -49,17 +68,23 @@ function buildMasterCatalog(files,chapterIds,reviewedDigests,helpers,existingSte
    const d=questionDifficulty(q);if(!Object.hasOwn(difficulty,d))fail("Missing difficulty");difficulty[d]++;
    const rationale=[...q.explanation.matchAll(/^\s*[-*]\s+(?:\*\*)?([A-D])[.)](?:\*\*)?\s+\S/gm)];
    if(rationale.map(m=>m[1]).join("")!=="ABCD")fail("Four separate rationales required");
-   const stem=normalizedStem(q.stem);if(!stem||seen.has(stem)||paperStems.has(stem))fail("Duplicate normalized stem");
+   const stem=normalizedStem(q.stem);if(!stem||(!archive&&seen.has(stem))||paperStems.has(stem))fail("Duplicate normalized stem");
    paperStems.add(stem);keys.push(practiceKey(q));
   }
   if(coverage[GK]!==profile.general||Object.entries(coverage).some(([id,n])=>id!==GK&&n===0))fail(isMains?"Expected 160 nursing, no general and every nursing chapter":"Expected 80 nursing, 20 general and every chapter");
   const expected=isMains?{easy:48,medium:80,difficult:32}:{easy:35,medium:50,difficult:15};
   if(Object.entries(expected).some(([k,n])=>difficulty[k]!==n))fail("Expected "+expected.easy+" easy, "+expected.medium+" medium, "+expected.difficult+" difficult");
   if(new Set(keys).size!==profile.questions)fail("Duplicate question fingerprint");
-  for(const stem of paperStems)seen.add(stem);
-  records.push({path,title:(isMains?"NORCET Mains — Full Mock ":"NORCET 12 / Staff Nurse — Test Series ")+String(seriesNumber(path)).padStart(3,"0"),number:seriesNumber(path),category:"mock",slots:profile.questions,scoreable:profile.questions,questionKeys:keys,signature:bankSignature(bank.items),profile:profile.id,coverage,difficulty});
+  const record={path,title:(isMains?"NORCET Mains — Full Mock ":"NORCET 12 / Staff Nurse — Test Series ")+String(seriesNumber(path)).padStart(3,"0"),number:seriesNumber(path),category:"mock",slots:profile.questions,scoreable:profile.questions,questionKeys:keys,signature:bankSignature(bank.items),profile:profile.id,coverage,difficulty};
+  if(archive){
+   if(record.signature!==archive.signature)fail("Archived parser signature mismatch");
+   archives.push({...record,title:record.title+" (Previous version)",archived:true,successor:archive.successor,sourceDigest:archive.digest});
+  }else{
+   for(const stem of paperStems)seen.add(stem);
+   records.push(record);
+  }
  }
- return {profile:PROFILE,profiles:PROFILES,records,held,slots:records.reduce((n,r)=>n+r.slots,0),banks:records.length};
+ return {profile:PROFILE,profiles:PROFILES,records,archives,held,slots:records.reduce((n,r)=>n+r.slots,0),banks:records.length};
 }
 
 function activeMasterSection(startMs,nowMs,profile=PROFILE){
