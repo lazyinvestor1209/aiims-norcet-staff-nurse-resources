@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" width="560" height="260" role="img" aria-labelledby="t d">
+<title id="t">Two schematic vessel cross sections</title>
+<desc id="d">X has a thick middle ring, a wavy inner boundary and a narrower central opening. Y has a thinner middle ring and a wider oval opening. Both drawings use the same color key.</desc>
+<rect width="560" height="260" rx="16" fill="#f7f9fc"/>
+<g stroke="#34465a" stroke-width="2.5" stroke-linejoin="round">
+<circle cx="146" cy="122" r="100" fill="#d5dbe6"/>
+<circle cx="146" cy="122" r="85" fill="#8197b4"/>
+<path d="M146 72 C158 72 158 78 170 78 C181 78 179 86 190 92 C198 98 191 106 196 114 C202 125 194 130 192 141 C189 151 178 150 170 160 C163 168 154 161 146 172 C138 163 128 170 120 161 C112 151 101 152 99 141 C97 131 90 125 96 114 C101 105 94 99 103 92 C112 86 110 78 122 78 C134 78 134 72 146 72Z" fill="#ffffff" stroke="#314054"/>
+<ellipse cx="414" cy="122" rx="103" ry="84" fill="#d5dbe6"/>
+<ellipse cx="414" cy="122" rx="91" ry="72" fill="#8197b4"/>
+<ellipse cx="414" cy="122" rx="77" ry="57" fill="#ffffff" stroke="#314054"/>
+</g>
+<g font-family="system-ui,sans-serif" fill="#192d45" text-anchor="middle" font-weight="700" font-size="24"><text x="146" y="244">X</text><text x="414" y="244">Y</text></g>
+</svg>
