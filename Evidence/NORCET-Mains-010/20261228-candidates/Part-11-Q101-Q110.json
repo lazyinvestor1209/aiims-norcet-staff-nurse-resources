@@ -1,0 +1,205 @@
+{
+  "status": "Non-scoring candidate checkpoint; final peer and full semantic gate pending",
+  "candidates": [
+    {
+      "id": "NM10-101",
+      "d": "E",
+      "chapter": "Neonatal-Nursing",
+      "topic": "Newborn care corner readiness for every delivery",
+      "stem": "A delivery team is preparing for a birth with no identified antenatal risk factors for neonatal resuscitation. Which action reflects India's FBNC 2025 guidance?",
+      "opts": [
+        "Keep the newborn care corner ready for every birth.",
+        "Check neonatal equipment only after a baby is born apneic.",
+        "Prepare the newborn area only for premature births.",
+        "Keep resuscitation equipment unavailable unless risk was identified during pregnancy."
+      ],
+      "rationales": [
+        "FBNC emphasizes readiness for all deliveries because some infants without known risk factors may still require resuscitation.",
+        "Delaying equipment preparation could delay life-saving support.",
+        "Term and otherwise low-risk infants may also need immediate care.",
+        "Risk assessment helps planning but does not justify withholding routine readiness."
+      ],
+      "src": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=39"
+    },
+    {
+      "id": "NM10-102",
+      "d": "E",
+      "chapter": "Community-Health-Nursing",
+      "topic": "Newborn indoor smoke prevention home counseling",
+      "stem": "During a newborn home visit, the ASHA notices smoke from indoor cooking close to the baby. Which environmental advice is included in India's 2026 SSBSK newborn counseling?",
+      "opts": [
+        "Avoid the newborn's exposure to indoor cooking smoke and tobacco smoke.",
+        "Keep the newborn near the smoky stove as the main source of warmth.",
+        "Close the room's ventilation while cooking near the newborn.",
+        "Expose the newborn to smoke briefly each day to build tolerance."
+      ],
+      "rationales": [
+        "SSBSK includes counseling to avoid indoor smoke from cooking and smoking. Safe warmth and a clean environment are important for newborn health.",
+        "Smoke exposure can irritate the respiratory system and is not a safe way to keep the infant warm.",
+        "Poor ventilation may increase accumulation of indoor pollutants.",
+        "There is no preventive benefit from deliberately exposing a newborn to smoke."
+      ],
+      "src": "https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf#page=70"
+    },
+    {
+      "id": "NM10-103",
+      "d": "M",
+      "chapter": "Neonatal-Nursing",
+      "topic": "Early nurturing communication during routine newborn care",
+      "stem": "A mother caring for a clinically stable newborn asks whether talking softly, making eye contact and responding to the infant during routine care is worthwhile before the baby can speak. Which aspect of SSBSK nurturing care do these activities support?",
+      "opts": [
+        "Responsive caregiving and early stimulation for bonding and development.",
+        "Only physical growth measurement during home screening.",
+        "An alternative to feeding and maintaining body temperature.",
+        "Formal testing of complex language skills in a newborn."
+      ],
+      "rationales": [
+        "The 2026 SSBSK guidance promotes gentle play, eye contact, talking and other responsive interactions to support bonding and early development.",
+        "Growth measurements are important but these interpersonal activities have a different developmental purpose.",
+        "Responsive communication complements rather than replaces feeding and thermal care.",
+        "Newborn interaction supports early learning; it is not a formal complex language test."
+      ],
+      "src": "https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf#page=50"
+    },
+    {
+      "id": "NM10-104",
+      "d": "M",
+      "chapter": "Neonatal-Nursing",
+      "topic": "Caregiver and staff concerns alongside neonatal infection assessment",
+      "stem": "A newborn has a recognized risk factor for early-onset infection. While reviewing the maternal and neonatal history, the nurse notices that the baby's parent seems worried about subtle behavior changes. Which additional step is included in NICE neonatal infection assessment?",
+      "opts": [
+        "Ask those directly caring for the baby about concerns related to possible clinical indicators.",
+        "Record concerns only after a laboratory result confirms infection.",
+        "Consult only the birth register and omit the caregiver's account.",
+        "Wait for a definite temperature abnormality before obtaining further history."
+      ],
+      "rationales": [
+        "NICE includes asking parents, carers and healthcare staff involved in care about concerns relating to clinical indicators, alongside history and examination. Their observations may identify important early change.",
+        "Laboratory tests do not replace prompt clinical assessment and may not immediately establish infection.",
+        "Birth records can help risk assessment, but recent observations are also relevant.",
+        "Temperature is one potential indicator. A baby with risk factors should be assessed without waiting for that sign."
+      ],
+      "src": "https://www.nice.org.uk/guidance/qs75/chapter/Quality-statement-2-Assessment-for-early-onset-neonatal-infection"
+    },
+    {
+      "id": "NM10-105",
+      "d": "D",
+      "chapter": "Neonatal-Nursing",
+      "topic": "Limitations of pulse oximetry in darker skin neonatal borderline values",
+      "stem": "A newborn with darker skin has a borderline oxygen saturation reading from a pulse oximeter, with respiratory findings that remain concerning. The team is considering whether the displayed saturation rules out hypoxia. What limitation should guide the nurse's interpretation?",
+      "opts": [
+        "Pulse oximetry may overestimate saturation in darker skin; review clinical findings and seek appropriate confirmation.",
+        "The device consistently underestimates saturation in darker skin, so the displayed number should be increased.",
+        "Pigmentation changes arterial oxygen content directly, so a different physiological target is required solely for skin tone.",
+        "A borderline reading rules out hypoxia if the monitor shows a stable number."
+      ],
+      "rationales": [
+        "NICE notes that some devices may overestimate oxygen saturation in darker-skinned newborns, especially near a decision boundary. Clinical concern warrants reassessment and appropriate confirmation, not a fixed numerical correction.",
+        "The recognized concern is possible overestimation, and an arbitrary increase in the reading is unsafe.",
+        "Device measurement accuracy, not a different oxygenation physiology solely due to skin tone, is the issue.",
+        "Stable display values cannot exclude a measurement limitation or clinically important hypoxia."
+      ],
+      "src": "https://www.nice.org.uk/guidance/qs75/chapter/Quality-statement-2-Assessment-for-early-onset-neonatal-infection"
+    },
+    {
+      "id": "NM10-106",
+      "d": "M",
+      "chapter": "Endocrine-System",
+      "topic": "Further erectile dysfunction care in diabetes after initial treatment failure",
+      "stem": "An adult with type 2 diabetes has persistent erectile dysfunction despite appropriate initial treatment, including a clinician-approved PDE-5 inhibitor when indicated. What follow-up support is appropriate under NICE NG28?",
+      "opts": [
+        "Discuss further referral for medical, surgical or psychological management.",
+        "Increase the medicine beyond its prescribed limit without review.",
+        "Assume diabetes-related erectile dysfunction cannot be addressed further.",
+        "Stop the patient's diabetes treatment to evaluate erectile function."
+      ],
+      "rationales": [
+        "NICE recommends referral after discussion when initial treatment has been unsuccessful, including consideration of other medical, surgical or psychological options.",
+        "Changing medicine dose outside the authorized plan can cause harm and may not address the cause.",
+        "Alternative treatments and support may be available; persistent symptoms deserve assessment.",
+        "Stopping necessary diabetes medicines without clinical direction is inappropriate."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng28/chapter/Complications"
+    },
+    {
+      "id": "NM10-107",
+      "d": "M",
+      "chapter": "Neonatal-Nursing",
+      "topic": "No routine phototherapy below age-specific treatment threshold",
+      "stem": "A well newborn has a measured bilirubin concentration that is below the appropriate gestational age and postnatal age phototherapy threshold. There is no separate indication for treatment. A family member requests phototherapy as a precaution. Which response follows NICE CG98?",
+      "opts": [
+        "Do not start phototherapy below the treatment threshold solely as a precaution.",
+        "Give brief phototherapy to every newborn with any detectable bilirubin.",
+        "Begin phototherapy regardless of age-specific threshold until the skin appears normal.",
+        "Arrange exchange transfusion if parents are worried even when bilirubin is below treatment threshold."
+      ],
+      "rationales": [
+        "NICE advises against phototherapy when bilirubin does not exceed the applicable threshold. The team should continue appropriate observation and arrange reassessment based on age and risk.",
+        "Bilirubin is normally present; routine treatment at any concentration is not recommended.",
+        "Visual skin color is not the sole treatment criterion. Use the correct clinical bilirubin threshold.",
+        "Exchange transfusion is reserved for specific severe indications and is not warranted by worry alone."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg98/resources/jaundice-innewborn-babies-under-28-days-975756073669#page=14"
+    },
+    {
+      "id": "NM10-108",
+      "d": "D",
+      "chapter": "Renal-and-Urinary-System",
+      "topic": "AKI risk from reliance on carers for access to fluid",
+      "stem": "An adult with severe cognitive impairment develops an acute febrile illness. They depend on caregivers to obtain drinks and cannot reliably communicate thirst. The chart contains no known prior kidney disease. Which assessment concern under NICE NG148 should still be raised with the treating team?",
+      "opts": [
+        "Restricted access to fluids can increase AKI risk; assess hydration and compare serum creatinine with baseline.",
+        "AKI assessment is unnecessary without known chronic kidney disease.",
+        "Normal reported thirst excludes low intake and renal risk.",
+        "Care dependence is relevant only to mobility and not to fluid status."
+      ],
+      "rationales": [
+        "NICE specifically identifies neurological or cognitive impairment and reliance on carers for access to fluids as an AKI risk during acute illness. Review intake, volume status, urine output and kidney function as clinically indicated.",
+        "AKI may occur without known CKD; acute illness and inability to obtain fluids are relevant risks.",
+        "A patient who cannot communicate thirst may have inadequate intake without reporting it.",
+        "Care dependence can directly influence hydration, so the assessment should include access and assistance."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations"
+    },
+    {
+      "id": "NM10-109",
+      "d": "M",
+      "chapter": "Neonatal-Nursing",
+      "topic": "Family participation in safe routine newborn unit care",
+      "stem": "A mother and another chosen caregiver want to participate in routine care of their clinically stable small newborn in an Indian newborn-care unit. Which involvement aligns with the family participatory care model when supported by trained staff?",
+      "opts": [
+        "Assist with appropriate kangaroo care, mother's milk feeding and routine diaper care.",
+        "Independently change prescribed oxygen settings when saturation appears low.",
+        "Administer intravenous medicines without professional supervision.",
+        "Replace the professional newborn assessment with family observations alone."
+      ],
+      "rationales": [
+        "The model supports parent participation in KMC, feeding mother's own milk and safe daily care tasks, with training and professional oversight.",
+        "Oxygen prescription and device settings require qualified assessment and authorized adjustment.",
+        "IV medicines require trained professional administration and oversight.",
+        "Family observations complement but do not replace clinical assessment."
+      ],
+      "src": "https://nhm.gov.in/index4.php?lang=1&level=0&lid=817&linkid=513"
+    },
+    {
+      "id": "NM10-110",
+      "d": "E",
+      "chapter": "Endocrine-System",
+      "topic": "Periodontal health in annual type2 diabetes reviews",
+      "stem": "During an annual review, an adult with type 2 diabetes receives counseling about eye and foot complications. Which additional oral health condition should the nurse routinely discuss under NICE NG28?",
+      "opts": [
+        "Periodontitis.",
+        "Appendicitis.",
+        "Otitis externa.",
+        "Tendinitis."
+      ],
+      "rationales": [
+        "NICE recommends discussing risk of periodontitis at annual diabetes reviews and supporting access to dental care according to need.",
+        "Appendicitis is an abdominal condition and is not the named oral complication.",
+        "Otitis externa affects the external ear rather than the tissues supporting teeth.",
+        "Tendinitis affects tendons and is not the oral health problem identified."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng28/chapter/Complications"
+    }
+  ]
+}
