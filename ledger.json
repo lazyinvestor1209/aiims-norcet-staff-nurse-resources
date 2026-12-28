@@ -124,6 +124,7 @@
         }
       ],
       "media_commit": "163e018235468fed89244f52b720d5c94a07aea0",
+      "media_id": "18016450535991065",
       "media_ref": "refs/heads/sarkaripe-social-media/reel-test-2026-12-28",
       "nominal_slot": false,
       "owner_comment_id": 8146128801,
@@ -131,7 +132,7 @@
       "questions": [
         "f710faaf5ae6d21ff649355f6096dd15f0b45d0afa900ac5e0367d42258469c8"
       ],
-      "status": "publishing",
+      "status": "published",
       "stems": [
         "3f904c12ecd99903afa6e1d4ab6f2ad3a15b8767afbe2dc921f68645ea6929e9"
       ]
