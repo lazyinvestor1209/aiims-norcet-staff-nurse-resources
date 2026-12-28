@@ -1,0 +1,23 @@
+[
+  {
+    "id": "CHN-M05-20261228-090",
+    "difficulty": "Difficult",
+    "key": "B",
+    "objective": "Food security allowance entitlement distinction",
+    "stem": "On a working day at one eligible primary school, a meal is not provided because cooking fuel is unavailable. At another eligible school, meals are offered as scheduled but an individual child chooses not to eat the offered meal. Which distinction follows the Mid-Day Meal Rules, 2015 under the National Food Security Act?",
+    "options": [
+      "Both situations automatically entitle every enrolled child to the food security allowance",
+      "A missed supplied meal triggers allowance; declining an offered meal does not qualify",
+      "Only a child who declines the offered meal can claim the prescribed allowance",
+      "Neither situation is covered unless non-availability continues for an entire month"
+    ],
+    "rationales": [
+      "Entitlement depends on the scheme's rules and an actual failure to provide the meal, not an automatic payment to every enrolled child in both situations.",
+      "The rules provide a food security allowance when an eligible school meal is not supplied for specified reasons, payable by the stated deadline. They exclude a claim merely because an offered meal was not eaten.",
+      "A child's decision not to take an available offered meal is specifically distinguished from failure to provide it.",
+      "The allowance provision applies to failure on a school day; it does not require an entire month of missed meals."
+    ],
+    "source": "https://pmposhan.education.gov.in/Files/MDM_Rules/MDM-Rules-Without_DO_Letters/MDMRules2015.pdf#page=4",
+    "status": "Provisional final calibration; qualified exception tested"
+  }
+]
