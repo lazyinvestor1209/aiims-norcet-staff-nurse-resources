@@ -26,12 +26,12 @@ for offset in range(10):
     day=today+timedelta(days=offset)
     for h in SLOTS:
         questions, images=choose(bank,ledger,h,day)
-        assert len(questions)==3 and len(images)==5
+        assert len(questions)==3 and len(images)==6
         assert tuple(q.difficulty for q in questions)==difficulty_plan(day,h)
         assert questions[-1].difficulty=="Easy"
         counts.update(q.difficulty for q in questions)
         remember_questions(ledger,questions,bank)
-        print(f"{day} {h:02d}:00 IST: {', '.join(q.difficulty for q in questions)}; five rendered slides, final unanswered challenge.")
+        print(f"{day} {h:02d}:00 IST: {', '.join(q.difficulty for q in questions)}; six rendered slides, unanswered Q3 followed by promotion.")
 assert counts=={"Easy":90,"Medium":45,"Difficult":15},counts
 assert len(set(ledger["used_ids"]))==150
 assert len(set(ledger["used_stems"]))==152  # 150 new + 2 historical seed stems

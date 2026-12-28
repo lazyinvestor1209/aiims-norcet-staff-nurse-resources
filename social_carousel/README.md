@@ -1,6 +1,6 @@
 # SarkariPe Nursing — scheduled carousel publisher
 
-This is a standalone publisher for the previously approved sky-blue five-slide
+This is a standalone publisher for the previously approved sky-blue six-slide
 carousel design. It reads the existing nursing question bank and compiles a curated
 reference-backed Easy/Medium fact reserve offline at runtime. It does not
 modify learner files, the website, existing CI, deployment configuration, or
@@ -93,6 +93,9 @@ scheduling or integration. It is the portable project playbook.
   1–4 are two question/answer pairs. Slide 5 is always an Easy unanswered
   challenge with four equal options, comment/share/save/follow prompts,
   a directional follow icon, website and Telegram. Never reveal Q3's answer.
+  Slide 6 is a dedicated promotional card: verified unique-question count,
+  free mocks, daily streaks, save/share CTA, website and social handles.
+  Public captions omit the scheduled posting time.
 - Five daily posts contain 15 questions. Alternate 9 Easy / 5 Medium /
   1 Difficult and 9 Easy / 4 Medium / 2 Difficult, rotating challenge
   slots, for an exact 60/30/10 mix across two complete days. Unknown or
@@ -111,9 +114,9 @@ scheduling or integration. It is the portable project playbook.
   published stems are seeded; the cardiovascular bank remains excluded
   because an earlier cardiac post has not been fully reconciled.
   Unrecorded external posts and semantic paraphrases still require review.
-- The compact final-slide promotion links to free practice and Telegram
-  without unverified numerical claims. The older promotional renderer
-  remains available for historical previews but is not used by the selector.
+- The sixth-slide promotion uses the verified unique scoreable-question
+  threshold only while its dated brand snapshot is fresh; otherwise it
+  displays non-numeric benefits. It never reveals the bonus answer.
 
 ## Offline MCQ generation and replenishment
 
@@ -142,7 +145,7 @@ reference URL.
 
 A separate orphan branch `sarkaripe-social-publisher-state` records non-secret
 slot, question, evidence and publication IDs and the one-time activation gate.
-The scheduler publishes five
+The scheduler publishes six
 public JPEGs on a short-lived orphan ref under
 `sarkaripe-social-media/YYYY-MM-DD-HH`, then provides their public image URLs to
 Meta. After a confirmed publication it deletes only the temporary ref it
@@ -177,7 +180,7 @@ python3 -m unittest discover -s social_carousel -p 'test_*.py' -v
 python3 social_carousel/verify_daily.py
 python3 social_carousel/publisher.py --dry-run --slot 6
 ```
-This creates five portrait JPEGs, caption and evidence in `social-preview/`.
+This creates six portrait JPEGs, caption and evidence in `social-preview/`.
 No network publishing, repository mutation, or secret is needed for a preview.
 The GitHub pull-request job validates the real bank across 50 slots over ten
 consecutive dates, with 150 unique questions and the exact 60/30/10 mix.
