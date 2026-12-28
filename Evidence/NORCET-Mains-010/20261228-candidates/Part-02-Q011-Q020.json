@@ -1,0 +1,215 @@
+{
+  "status": "Non-scoring provisional candidate only. Final clinical/calibration and full current active/held/peer commit review pending.",
+  "base": "59d5562a5bbf87397775a720bcdaf79728cac90d",
+  "claim": 8133671603,
+  "providerResearch": {
+    "NPrep": "https://storage.googleapis.com/nprep-f64b1.firebasestorage.app/nprep_assets/norcet11/NORCET-11-NPrep-GOLD-proof.pdf#page=3 (recall style only, not copied)",
+    "PW": "https://www.pw.live/nursing/exams/aiims-norcet-11-question-paper-2026",
+    "Adda247": "https://www.adda247.com/exams/nursing/aiims-norcet-11-question-paper-2026/",
+    "Utkarsh": "https://www.youtube.com/watch?v=vnqT_cmE1cw (public metadata only)",
+    "Vijay": "Targeted provider search attempted; no attributable source/timestamp independently verified. Not used as content provenance."
+  },
+  "screening": "37,167 active/cache parsed rows and recovered keyed archive/held/peer board, Mains009 and Mains010 part01; five preliminary candidates excluded due overlapping objective (topical vehicle, drug-rash timeline, SCD carrier, PEP resistance, ALF). Two MMU/RBSK alternates rejected. No exact normalized stem match for current ten. Near active Q012 existing scabies diagnosis with obvious burrows vs current uncertainty without visible burrows; Q017 volume status decision vs current urine sodium distinction. Both remain provisional for further independent screening. No protected scope promoted.",
+  "questions": [
+    {
+      "id": "NM10-011",
+      "d": "M",
+      "chapter": "Perioperative-Nursing",
+      "topic": "Surgical checklist local procedural adaptation",
+      "stem": "A hospital begins performing a procedure that requires a specific implant. Its standard surgical safety checklist does not explicitly verify that this implant is available. Which change is consistent with the WHO checklist implementation guidance?",
+      "opts": [
+        "Add a concise procedure-specific implant availability check.",
+        "Replace the team briefing with an equipment checklist.",
+        "Maintain the unchanged checklist and use individual memory.",
+        "Add a separate lengthy list of every item stocked in theatre."
+      ],
+      "rationales": [
+        "WHO allows local adaptation to include relevant checks such as availability of essential implants while keeping the checklist focused and retaining critical safety steps.",
+        "An equipment list cannot replace team communication and the critical briefing steps.",
+        "Relying on memory may allow an essential device to be overlooked.",
+        "An exhaustive inventory makes the checklist unwieldy and is not the purpose of adaptation."
+      ],
+      "src": "https://www.who.int/docs/default-source/patient-safety/9789241598590-eng.pdf#page=16"
+    },
+    {
+      "id": "NM10-012",
+      "d": "M",
+      "chapter": "Communicable-and-Tropical-Diseases",
+      "topic": "Scabies absence of burrows and sparse lesions",
+      "stem": "Two household members have nighttime itching and papules between the fingers. One has very few lesions and no obvious burrow despite a careful examination. Which interpretation should guide the nurse's clinical handover?",
+      "opts": [
+        "Scabies remains possible despite sparse lesions and absent visible burrows.",
+        "Scabies is unlikely unless both people have identical lesion counts.",
+        "The absence of a burrow is sufficient to diagnose contact dermatitis.",
+        "The few lesions establish that this person cannot transmit an infestation."
+      ],
+      "rationales": [
+        "ICMR notes burrows are characteristic but often not seen, and lesions may be sparse. Household symptoms and distribution remain relevant; the clinician assesses the full pattern.",
+        "People with the same infestation may have different skin findings.",
+        "A missing visible burrow does not prove contact dermatitis, which has a different diagnostic basis.",
+        "Lesion number alone does not establish whether transmission is possible."
+      ],
+      "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967365_scabies.pdf#page=1"
+    },
+    {
+      "id": "NM10-013",
+      "d": "E",
+      "chapter": "Eye-and-ENT-Nursing",
+      "topic": "Glaucoma surgery follow-up",
+      "stem": "Following successful glaucoma surgery, a patient's pressure is within the prescribed target. The patient asks whether long-term eye appointments can now be stopped. Which explanation is appropriate?",
+      "opts": [
+        "Surgery helps control pressure but continued review is needed.",
+        "Review is needed only if eye pain develops.",
+        "Follow-up may stop when visual acuity improves.",
+        "The first normal pressure confirms permanent resolution."
+      ],
+      "rationales": [
+        "Glaucoma can continue to progress or pressure can change. Surgery aims to control pressure and stabilize the disease, with continued follow-up.",
+        "Progression may occur without pain, so symptoms alone are not enough.",
+        "Improved visual acuity does not prove that glaucoma is permanently controlled.",
+        "One pressure measurement does not establish lifelong control."
+      ],
+      "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569102_ophthalmology_all.pdf#page=10"
+    },
+    {
+      "id": "NM10-014",
+      "d": "E",
+      "chapter": "Nursing-Management-and-Education",
+      "topic": "MusQan daily communication frequency",
+      "stem": "The nursing supervisor reviews communication in an inpatient neonatal unit under India's MusQan standards. For an admitted baby whose parents are available, what minimum routine communication frequency is specified for informing them of the condition and treatment plan?",
+      "opts": [
+        "At least once each day",
+        "Every second day",
+        "Once each week",
+        "Only at admission and discharge"
+      ],
+      "rationales": [
+        "The MusQan checklist expects the baby's family to receive an update at least daily. Significant changes should be communicated promptly rather than waiting for the routine update.",
+        "Every second day is less frequent than the specified minimum.",
+        "A weekly update misses important developments during admission.",
+        "Admission and discharge communication alone does not meet the daily update standard."
+      ],
+      "src": "https://www.nhm.gov.in/New-Update-2022-24/CH-Programmes/MusQan-Guidline/MusQan_National_Quality_Assurance_Standards_and_Assessment_Tools_for_DH_and_CHC.pdf#page=197"
+    },
+    {
+      "id": "NM10-015",
+      "d": "D",
+      "chapter": "Endocrine-System",
+      "topic": "Central hypothyroidism with adrenal insufficiency treatment sequence",
+      "stem": "An adult with pituitary disease has low free T4, inappropriately normal TSH and confirmed secondary adrenal insufficiency. A new prescription includes levothyroxine and hydrocortisone. Which treatment sequence should the nurse clarify with the endocrine team?",
+      "opts": [
+        "Establish glucocorticoid replacement before levothyroxine.",
+        "Start levothyroxine first and add hydrocortisone when TSH rises.",
+        "Begin levothyroxine first and use hydrocortisone only if symptoms appear.",
+        "Wait for free T4 to normalize before arranging glucocorticoid replacement."
+      ],
+      "rationales": [
+        "In central hypothyroidism with coexisting adrenal insufficiency, glucocorticoid replacement should precede thyroid hormone to avoid precipitating adrenal crisis. The clinician directs treatment and monitoring.",
+        "TSH may not rise appropriately in central disease; delaying glucocorticoid replacement is unsafe.",
+        "Waiting for symptoms can allow a potentially life-threatening adrenal crisis to develop.",
+        "Thyroid hormone normalization is not a prerequisite for treating confirmed adrenal insufficiency."
+      ],
+      "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567243_hypothyroidism.pdf#page=1"
+    },
+    {
+      "id": "NM10-016",
+      "d": "M",
+      "chapter": "Musculoskeletal-System",
+      "topic": "Open fracture avoid nonoperative washout",
+      "stem": "A stable patient with an open tibial fracture has received initial emergency assessment and indicated antibiotics. Formal debridement is planned. Which wound-handling approach should the nurse support before theatre?",
+      "opts": [
+        "Remove gross contamination as directed and protect the wound.",
+        "Repeatedly irrigate deeply to remove embedded debris on the ward.",
+        "Perform limited sharp debridement in the examination room.",
+        "Probe the wound to determine connections to the fracture."
+      ],
+      "rationales": [
+        "ICMR advises that before formal debridement the wound is handled only to remove gross contamination. Protect it according to the surgical plan.",
+        "A deep mini-washout outside theatre is not recommended.",
+        "Formal debridement should be carried out in the appropriate surgical environment, not improvised during ward care.",
+        "Probing may cause further tissue trauma or contamination; definitive evaluation belongs with the surgical team."
+      ],
+      "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645314_9_open_fracture.pdf#page=1"
+    },
+    {
+      "id": "NM10-017",
+      "d": "D",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Hypovolemic hyponatremia renal versus extrarenal sodium loss",
+      "stem": "A patient has sodium 124 mmol/L with orthostatic hypotension, dry mucous membranes and no oedema. After clinical review confirms hypovolemia, urinary sodium is 42 mmol/L before IV fluid treatment. Which mechanism does this pattern suggest under the ICMR assessment workflow?",
+      "opts": [
+        "Renal sodium loss, such as from diuretic excess",
+        "Extrarenal sodium loss with appropriate renal conservation",
+        "Water excess associated with congestive cardiac failure",
+        "Pure dilution with no decrease in effective circulating volume"
+      ],
+      "rationales": [
+        "For hypovolemic hyponatremia, a higher urinary sodium supports renal sodium loss, for example due to diuretics. Clinical context, drug exposure and renal function must be considered before treatment decisions.",
+        "With extrarenal fluid losses, functioning kidneys commonly conserve sodium, yielding a lower urine sodium concentration.",
+        "Cardiac failure may be associated with hypervolemic hyponatremia; it does not fit the stated confirmed hypovolemia.",
+        "The examination and confirmed volume assessment indicate reduced circulating volume, rather than pure dilution alone."
+      ],
+      "src": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Vol_3_2022.pdf#page=24"
+    },
+    {
+      "id": "NM10-018",
+      "d": "M",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Postnatal urine dribbling safety",
+      "stem": "Two days after delivery a mother reports frequent dribbling of urine and a sensation that the bladder never empties. Which instruction should the nurse give during postnatal contact?",
+      "opts": [
+        "Arrange prompt clinical assessment of bladder emptying.",
+        "Wait for the six-week routine postpartum check.",
+        "Start pelvic-floor exercises and review only if they fail.",
+        "Limit fluid intake until normal bladder control returns."
+      ],
+      "rationales": [
+        "Dribbling with incomplete emptying may indicate retention or another urinary problem. The national CEmONC curriculum flags dribbling or inability to pass urine as requiring attention.",
+        "Waiting weeks could delay recognition of urinary retention or another complication.",
+        "Pelvic-floor training may be helpful in some conditions but should not replace assessment of possible retention.",
+        "Reducing fluids does not address the cause and may be harmful."
+      ],
+      "src": "https://nhm.gov.in/pdf/2024/Revised_CEmONC_Curriculum-2024-Part-1.pdf#page=180"
+    },
+    {
+      "id": "NM10-019",
+      "d": "M",
+      "chapter": "Integumentary-System-and-Burns",
+      "topic": "Recurrent folliculitis investigate carriage",
+      "stem": "Several members of one household have recurrent bacterial folliculitis despite completing prescribed treatment. Which possible contributing factor should the nurse highlight for clinical investigation?",
+      "opts": [
+        "Staphylococcus aureus carriage in the nose",
+        "Primary fungal nail infection in one member",
+        "A delayed reaction to a previous vaccination",
+        "Deficiency of a coagulation factor"
+      ],
+      "rationales": [
+        "Recurrent folliculitis or clustering in a household can indicate nasal carriage of Staphylococcus aureus. Investigation of carriage can guide the clinician's management.",
+        "Fungal nail infection does not commonly explain the recurrent bacterial pattern described.",
+        "A delayed vaccine reaction is not the typical cause of repeated folliculitis in several family members.",
+        "Clotting-factor deficiency causes bleeding problems rather than clustered follicular infection."
+      ],
+      "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967364_dermatology_all.pdf#page=10"
+    },
+    {
+      "id": "NM10-020",
+      "d": "E",
+      "chapter": "Mental-Health-Nursing",
+      "topic": "Community psychosocial rehabilitation vocational support",
+      "stem": "A person living with a severe mental disorder is stable on follow-up treatment, but has lost their usual work role and is socially isolated. Under India's primary care service standards, which community resource should the nurse help them access?",
+      "opts": [
+        "A suitable vocational-skills or day-care support service",
+        "An additional emergency-only treatment appointment",
+        "Routine inpatient admission for work readiness",
+        "A medication-only review with no rehabilitation discussion"
+      ],
+      "rationales": [
+        "Primary care standards include facilitating access to support groups, day care and vocational skills. Rehabilitation can help rebuild daily roles and social participation.",
+        "Emergency services address acute problems; this stable person needs rehabilitation support.",
+        "Hospital admission is not routinely required to obtain vocational rehabilitation.",
+        "Medicine review can remain appropriate but does not address social and occupational recovery alone."
+      ],
+      "src": "https://nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2022/04-SHC_HWC_UHWC_IPHS_Guidelines-2022.pdf#page=68"
+    }
+  ]
+}
