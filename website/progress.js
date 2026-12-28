@@ -432,25 +432,26 @@ const marks=loadCompletion(),routine=loadRoutine(),scoped=scope(),s=completionSu
   summary.replaceChildren(summaryBox('Overall completion',s,aggregateProgress(scoped,marks,routine)));const inv=node('section',undefined,'completion-stat progress-inventory');
   inv.setAttribute('aria-label','Chapter question inventory');
   const inventoryChapters=data.chapters.filter(c=>!chapter.value||c.id===chapter.value);
-  const categories=[['mcq','Topic MCQs'],['mock','Mock questions'],['pyq','PYQs / reported practice'],['imported','External MCQs'],['embedded','Embedded MCQs']].map(([key,label])=>({key,label,count:inventoryChapters.reduce((n,c)=>n+Number(c.totals[key]||0),0)}));
-  const total=categories.reduce((n,c)=>n+c.count,0);
+  // Count actual answerable keys once, including cross-listed practice/mocks/PYQs.
+  const categories=[{key:'mcq',label:'Practice questions',kinds:['mcq','imported','embedded']},{key:'mock',label:'Mock questions',kinds:['mock']},{key:'pyq',label:'PYQs / reported practice',kinds:['pyq']}];
+  const inventoryRecords=inventoryChapters.flatMap(c=>c.records),seenKeys=new Set();
+  for(const category of categories){const before=seenKeys.size;for(const r of inventoryRecords)if(category.kinds.includes(r.category))for(const key of r.questionKeys||[])seenKeys.add(key);category.count=seenKeys.size-before}
+  const total=seenKeys.size,unscoredSlots=inventoryRecords.reduce((sum,r)=>sum+Math.max(0,Number(r.slots||0)-Number(r.scoreable||0)),0);
   const heading=node('div',undefined,'inventory-heading');
-  heading.append(node('span','Chapter question slots'),node('strong',total.toLocaleString('en-IN')));
+  heading.append(node('span','Chapter questions'));
   const distribution=node('div',undefined,'inventory-donut');
-  distribution.setAttribute('role','img');distribution.setAttribute('aria-label',total?categories.map(c=>c.label+': '+c.count.toLocaleString('en-IN')).join('; '):'No available questions');
-  const colors={mcq:'violet',mock:'teal',pyq:'amber',imported:'rose',embedded:'slate'};let offset=0;const stops=[];
+  distribution.setAttribute('role','img');distribution.setAttribute('aria-label',total?total.toLocaleString('en-IN')+' unique answerable questions; '+categories.map(c=>c.label+': '+c.count.toLocaleString('en-IN')).join('; '):'No available questions');
+  const colors={mcq:'violet',mock:'teal',pyq:'amber'};let offset=0;const stops=[];
   for(const {key,count} of categories){if(!count||!total)continue;const start=offset;offset+=count/total*100;stops.push('var(--edge-'+colors[key]+') '+start+'% '+Math.min(100,offset)+'%')}
   if(stops.length)distribution.style.backgroundImage='conic-gradient('+stops.join(',')+')';
   distribution.dataset.empty=String(!total);
-  const center=node('div',undefined,'inventory-donut-center');center.append(node('small','By type'));distribution.append(center);
-  const inventoryBody=node('div',undefined,'inventory-body');
-  const tiles=node('div',undefined,'inventory-tiles');
+  const center=node('div',undefined,'inventory-donut-center');center.append(node('strong',total.toLocaleString('en-IN')),node('small','questions'));distribution.append(center);
+  const inventoryBody=node('div',undefined,'inventory-body'),tiles=node('div',undefined,'inventory-tiles');
   for(const {key,label,count} of categories){
    const tile=node('div',undefined,'inventory-tile');tile.dataset.kind=key;
-   const caption=node('span',label,'inventory-tile-label');
-   tile.append(node('span',count.toLocaleString('en-IN'),'inventory-tile-count'),caption);tiles.append(tile);
+   tile.append(node('span',count.toLocaleString('en-IN'),'inventory-tile-count'),node('span',label,'inventory-tile-label'));tiles.append(tile);
   }
-  inventoryBody.append(distribution,tiles);inv.append(heading,inventoryBody);const globalCount=data.missionGoal?.distinctStems;if(!chapter.value&&Number.isInteger(globalCount))inv.append(node('small',globalCount.toLocaleString('en-IN')+' unique site-wide, including full mocks. Chapter completion tracks eligible chapter resources only.','muted'));summary.append(inv);const videos=inventoryChapters.flatMap(c=>data.videoCatalog?.[c.id]||[]),videoSummary=node('section',undefined,'completion-stat progress-video-summary');const videoHead=node('div',undefined,'video-library-head'),videoTitle=node('div',undefined,'video-library-title'),videoTotal=node('div',undefined,'video-library-total');videoTitle.append(youtubeIcon(),node('h3','YouTube video library'));videoTotal.append(node('strong',new Set(videos.map(v=>v.id)).size.toLocaleString('en-IN')),node('span','linked videos'));videoHead.append(videoTitle,videoTotal);const videoGrid=node('div',undefined,'video-library-grid');for(const type of Object.keys(videoSectionNames)){const tile=node('div',undefined,'video-library-tile');tile.dataset.kind=type;tile.append(node('strong',new Set(videos.filter(v=>v.kind===type).map(v=>v.id)).size.toLocaleString('en-IN')),node('span',videoSectionNames[type]));tile.append(bindVideoProgress(node('small',undefined,'muted'),videos,type));videoGrid.append(tile)}videoGrid.title='Videos may appear in more than one category';const videoMeter=completionMeter(0,'Video completion');const videoStatus=bindVideoProgress(node('small',undefined,'video-overall-status'),videos,undefined,videoMeter);videoStatus.setAttribute('aria-live','polite');videoSummary.append(videoHead,videoStatus,videoMeter,videoGrid,pendingVideoLink(chapter.value));summary.append(videoSummary);
+  inventoryBody.append(distribution,tiles);inv.append(heading,inventoryBody);if(unscoredSlots)inv.append(node('small',countPhrase(unscoredSlots,'additional question slot')+' without a scoreable answer record.','muted inventory-unscored'));const globalCount=data.missionGoal?.distinctParserKeys;if(!chapter.value&&Number.isInteger(globalCount))inv.append(node('small',globalCount.toLocaleString('en-IN')+' unique site-wide, including full mocks. Chapter completion tracks eligible chapter resources only.','muted'));summary.append(inv);const videos=inventoryChapters.flatMap(c=>data.videoCatalog?.[c.id]||[]),videoSummary=node('section',undefined,'completion-stat progress-video-summary');const videoHead=node('div',undefined,'video-library-head'),videoTitle=node('div',undefined,'video-library-title'),videoTotal=node('div',undefined,'video-library-total');videoTitle.append(youtubeIcon(),node('h3','YouTube video library'));videoTotal.append(node('strong',new Set(videos.map(v=>v.id)).size.toLocaleString('en-IN')),node('span','linked videos'));videoHead.append(videoTitle,videoTotal);const videoGrid=node('div',undefined,'video-library-grid');for(const type of Object.keys(videoSectionNames)){const tile=node('div',undefined,'video-library-tile');tile.dataset.kind=type;tile.append(node('strong',new Set(videos.filter(v=>v.kind===type).map(v=>v.id)).size.toLocaleString('en-IN')),node('span',videoSectionNames[type]));tile.append(bindVideoProgress(node('small',undefined,'muted'),videos,type));videoGrid.append(tile)}videoGrid.title='Videos may appear in more than one category';const videoMeter=completionMeter(0,'Video completion');const videoStatus=bindVideoProgress(node('small',undefined,'video-overall-status'),videos,undefined,videoMeter);videoStatus.setAttribute('aria-live','polite');videoSummary.append(videoHead,videoStatus,videoMeter,videoGrid,pendingVideoLink(chapter.value));summary.append(videoSummary);
 
   const search=query.value.trim().toLowerCase(),selected=kind.value,show=filter.value;
   list.replaceChildren();let visible=0;const visibleVideoIds=new Set(),videoDone=loadVideoDone();

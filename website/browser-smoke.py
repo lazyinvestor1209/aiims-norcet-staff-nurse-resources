@@ -327,24 +327,25 @@ def verify_inventory_donut(page):
     donut=page.locator(".inventory-donut")
     expect(donut).to_be_visible()
     expect(page.locator(".inventory-distribution")).to_have_count(0)
-    assert donut.evaluate("""e=>{const r=e.getBoundingClientRect();const sum=[...document.querySelectorAll('.inventory-tile-count')].reduce((n,x)=>n+Number(x.textContent.replace(/,/g,'')),0);return Math.abs(r.width-r.height)<2&&Number(document.querySelector('.progress-inventory .inventory-heading strong').textContent.replace(/,/g,''))===sum&&!e.querySelector('strong')&&(sum?getComputedStyle(e).backgroundImage.includes('conic-gradient'):e.dataset.empty==='true'&&getComputedStyle(e).backgroundImage==='none')}""")
+    assert donut.evaluate("""e=>{const r=e.getBoundingClientRect();const sum=[...document.querySelectorAll('.inventory-tile-count')].reduce((n,x)=>n+Number(x.textContent.replace(/,/g,'')),0);return Math.abs(r.width-r.height)<2&&Number(e.querySelector('.inventory-donut-center strong').textContent.replace(/,/g,''))===sum&&e.querySelector('.inventory-donut-center').scrollWidth<=e.querySelector('.inventory-donut-center').clientWidth+2&&(sum?getComputedStyle(e).backgroundImage.includes('conic-gradient'):e.dataset.empty==='true'&&getComputedStyle(e).backgroundImage==='none')}""")
+    assert page.evaluate("""async()=>{const d=await getMetrics(),id=document.querySelector('#progress-chapter').value,rows=d.chapters.filter(c=>!id||c.id===id).flatMap(c=>c.records),seen=new Set(),expected=[];for(const kinds of [['mcq','imported','embedded'],['mock'],['pyq']]){const old=seen.size;for(const r of rows.filter(r=>kinds.includes(r.category)))for(const k of r.questionKeys)seen.add(k);expected.push(seen.size-old)}const displayed=[...document.querySelectorAll('.inventory-tile-count')].map(x=>Number(x.textContent.replace(/,/g,'')));const expectedUnscored=rows.reduce((n,r)=>n+Math.max(0,r.slots-r.scoreable),0);const note=document.querySelector('.inventory-unscored');return expected.join()===displayed.join()&&(expectedUnscored?note?.textContent.startsWith(expectedUnscored.toLocaleString('en-IN')+' '):!note)}""")
     assert page.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
 
 def verify_video_folders(page):
     verify_inventory_donut(page)
     # Exercise zero inventory even if every real chapter has questions. Restore the
     # in-memory fixture immediately; never change learner storage or source data.
-    page.evaluate("""async()=>{const d=await getMetrics();window.__donutTotals=d.chapters.map(c=>[c,c.totals]);for(const c of d.chapters)c.totals=Object.fromEntries(Object.keys(c.totals).map(k=>[k,0]));document.querySelector('#progress-chapter').dispatchEvent(new Event('change'))}""")
+    page.evaluate("""async()=>{const d=await getMetrics();window.__donutTotals=d.chapters.map(c=>[c,c.records]);for(const c of d.chapters)c.records=[];document.querySelector('#progress-chapter').dispatchEvent(new Event('change'))}""")
     try:
         expect(page.locator(".inventory-donut")).to_have_attribute("data-empty","true")
-        expect(page.locator(".progress-inventory .inventory-heading strong")).to_have_text("0")
+        expect(page.locator(".progress-inventory .inventory-donut-center strong")).to_have_text("0")
         expect(page.locator(".inventory-donut")).to_have_attribute("aria-label","No available questions")
         verify_inventory_donut(page)
     finally:
-        page.evaluate("""()=>{for(const [c,t] of window.__donutTotals)c.totals=t;delete window.__donutTotals;document.querySelector('#progress-chapter').dispatchEvent(new Event('change'))}""")
+        page.evaluate("""()=>{for(const [c,t] of window.__donutTotals)c.records=t;delete window.__donutTotals;document.querySelector('#progress-chapter').dispatchEvent(new Event('change'))}""")
     verify_inventory_donut(page)
     verify_ambient_cards(page,".progress-video-summary .video-library-tile",3)
-    verify_ambient_cards(page,".progress-inventory .inventory-tile",5)
+    verify_ambient_cards(page,".progress-inventory .inventory-tile",3)
     expect(page.locator(".progress-video-summary .video-library-tile")).to_have_count(3)
     assert page.locator(".progress-video-summary .video-library-tile").evaluate_all("els=>els.map(e=>e.dataset.kind).join() === 'theory,mcq,pyq'")
     assert page.locator(".video-library-total strong").evaluate("e=>Number(e.textContent.replace(/,/g,''))>0")
@@ -1477,7 +1478,7 @@ try:
         chapter=next(c for c in metrics["chapters"] if c["id"]=="Nursing-Foundations")
         expect(page.locator('#metrics-totals [data-category=mcq] strong')).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",chapter["totals"]["mcq"]))
         page.goto(base+"?progress=1&chapter=Nursing-Foundations")
-        expect(page.locator(".progress-inventory .inventory-heading strong")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(chapter["totals"][k] for k in kinds)))
+        expect(page.locator(".progress-inventory .inventory-donut-center strong")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",len(set(k for r in chapter["records"] for k in r["questionKeys"]))))
         expect(page.locator(".inventory-note, .video-library-note")).to_have_count(0)
         expect(page.locator("#progress-summary")).not_to_contain_text("completion excludes drafts")
         expect(page.locator(".completion-chapter > summary .progress-inventory-label")).to_have_count(0)
