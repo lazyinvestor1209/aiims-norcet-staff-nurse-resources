@@ -1326,6 +1326,14 @@ def verify_exam_switcher(browser):
             expect(page.get_by_text("Existing saved question fixture",exact=True)).to_have_count(0)
             expect(page.locator("#daily-study .daily-total strong")).to_have_text("0 MCQs")
             expect(page.locator(".hero-mock-series")).to_contain_text("0 published tests · Coming soon")
+            # The SSC mock card must sit below the title with a normal-width text column.
+            geometry=page.evaluate("""()=>{const hero=document.querySelector('.ssc-hero'),heading=hero.querySelector('h1'),mock=hero.querySelector('.hero-mock-series'),copy=mock.querySelector('.ssc-mock-copy'),arrow=mock.querySelector('.ssc-mock-arrow'),side=hero.querySelector('.studio-hero-side'),r=e=>{const b=e.getBoundingClientRect();return {x:b.x,y:b.y,w:b.width,h:b.height,right:b.right,bottom:b.bottom}};return {heading:r(heading),hero:r(hero),mock:r(mock),copy:r(copy),arrow:r(arrow),side:r(side),children:mock.children.length,columns:getComputedStyle(mock).gridTemplateColumns}}""")
+            assert geometry["children"]==2,"Duplicate mock icon displaced SSC hero text"
+            assert geometry["mock"]["y"]>=geometry["heading"]["bottom"],"SSC mock card overlaps preparation heading"
+            assert 44<=geometry["mock"]["h"]<=100,"SSC mock card height indicates broken grid"
+            assert geometry["copy"]["x"]-geometry["mock"]["x"]<=55 and geometry["copy"]["w"]>=geometry["mock"]["w"]-80,"SSC mock text is squeezed or right-aligned"
+            assert geometry["copy"]["right"]<=geometry["arrow"]["x"]+1 and geometry["arrow"]["right"]<=geometry["mock"]["right"]+1,"SSC mock card content overlaps"
+            assert abs(geometry["mock"]["w"]-geometry["side"]["w"])<=2,"SSC mock series must be full width"
             expect(page.locator(".ssc-track-pills .ssc-track-pill")).to_have_count(9)
             expect(page.locator("#daily-study .streak-week .streak-day")).to_have_count(7)
             workspace=page.locator("details.ssc-panel").filter(has=page.locator("summary").get_by_text("Your workspace",exact=True))

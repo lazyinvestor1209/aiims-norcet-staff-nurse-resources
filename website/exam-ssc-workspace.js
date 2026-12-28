@@ -66,9 +66,20 @@
    copy.append(audience(),n('p','Welcome to your study space!','welcome-greeting'),n('time',new Date().toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long'}),'welcome-date'),n('h1','SSC Preparation'),n('p',statusCopy,'ssc-hero-description'),tracks());
    const actions=n('div','','hero-actions');actions.append(link('Start today','#daily-study','cta'),link('Saved questions',href('saved'),'hero-secondary'));copy.append(actions);
    const side=n('div','','studio-hero-side');
-   const mock=link('',href('mocks'),'hero-mock-series'),mockGlyph=n('span','▤'),mockCopy=n('span'),mockArrow=n('span','→');mockGlyph.setAttribute('aria-hidden','true');mockArrow.setAttribute('aria-hidden','true');mockCopy.append(n('strong','SSC full mock series'),n('small',countLabel));mock.append(mockGlyph,mockCopy,mockArrow);
-   const library=link('',href('library'),'hero-library'),libraryIcon=n('span','▤','hero-library-icon'),libraryCopy=n('span');libraryIcon.setAttribute('aria-hidden','true');libraryCopy.append(n('strong','Explore chapters'),n('small',sourceEmpty?'Coming soon':'MCQs & PYQs'));library.append(libraryIcon,libraryCopy);
-   const resume=link('Resume study',href('resume'),'studio-resume');side.append(mock,library,resume);box.append(copy,side);return box;
+   // The shared hero mock rule already supplies its leading clipboard mask.
+   // Keep only copy + trailing arrow as children so its three grid cells do
+   // not receive a fourth item. Use the same vector icon language as Nursing.
+   function vector(paths,cls=''){
+    const doc=surface.ownerDocument,svg=doc.createElementNS('http://www.w3.org/2000/svg','svg');
+    for(const [key,value] of Object.entries({width:'19',height:'19',viewBox:'0 0 24 24',fill:'none',stroke:'currentColor','stroke-width':'1.8','stroke-linecap':'round','stroke-linejoin':'round','aria-hidden':'true'}))svg.setAttribute(key,value);
+    if(cls)svg.setAttribute('class',cls);
+    for(const d of paths){const path=doc.createElementNS(svg.namespaceURI,'path');path.setAttribute('d',d);svg.append(path)}
+    return svg
+   }
+   const arrow=()=>vector(['M5 12h14','m12 5 7 7-7 7'],'ssc-mock-arrow');
+   const mock=link('',href('mocks'),'hero-mock-series'),mockCopy=n('span','','ssc-mock-copy');mockCopy.append(n('strong','SSC full mock series'),n('small',countLabel));mock.append(mockCopy,arrow());
+   const library=link('',href('library'),'hero-library'),libraryIcon=n('span','','hero-library-icon'),libraryCopy=n('span');libraryIcon.setAttribute('aria-hidden','true');libraryIcon.append(vector(['M12 7v14','M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z']));libraryCopy.append(n('strong','Explore chapters'),n('small',sourceEmpty?'Coming soon':'MCQs & PYQs'));library.append(libraryIcon,libraryCopy);
+   const resume=link('',href('resume'),'studio-resume');resume.append(vector(['M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8','M3 3v5h5','M12 7v5l4 2']),n('span','Resume study'));side.append(mock,library,resume);box.append(copy,side);return box;
   }
   function dailyStreak({annual=false,interactive=false}={}){
    if(!S?.renderStudyStreak)return empty('Study streak is unavailable.');
