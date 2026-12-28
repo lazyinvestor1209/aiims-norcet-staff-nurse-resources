@@ -28,7 +28,7 @@ def page(number,topic=None):
         if not eligible(topic): raise ValueError("No supported historical topic.")
         t.rr(d,(60,199,424,251),18,AMBER)
         t.tx(d,(81,213),LABEL,24,NAVY,True)
-        t.tx(d,(1020,214),PROVENANCE,22,MUTED,True,"rt")
+        t.tx(d,(1020,214),("SPACED REVISION" if topic.revision_of else PROVENANCE),22,MUTED,True,"rt")
         t.tx(d,(60,274),topic.topic.upper(),27,NAVY,True)
         difficulty=topic.difficulty
         fill,ink=(MINT,GREEN) if difficulty=="Easy" else ("#FCE6B9",AMBER_DARK)
@@ -122,9 +122,11 @@ def render(questions):
 def caption(questions,hour,day=None):
     from datetime import date
     day=day or date.today()
-    return (f"SSC CGL-style {subject_for(hour,day).lower()} | Past-exam topics • Original practice\n\n"
+    revision=any(q.revision_of for q in questions)
+    provenance="Spaced revision" if revision else "Original practice"
+    return (f"SSC CGL-style {subject_for(hour,day).lower()} | Past-exam topics • {provenance}\n\n"
         "Try questions 1 and 2 before swiping to the answers. Comment your answer to Question 3: A, B, C or D. "
         "Save this post to revise later and follow @sarkaripe.exams for more. Visit sarkaripe.pages.dev to explore the free study workspace.\n\n"
-        "Original practice, not an official previous-year paper. The topics are selected from reported past patterns and the SSC syllabus. "
+        f"{provenance}, not an official previous-year paper. The topics are selected from reported past patterns and the SSC syllabus. "
         "Independent exam preparation.\n"
         "#SSC #SSCCGL #SSCCHSL #GovernmentExams #SarkariPe #ExamPreparation")
