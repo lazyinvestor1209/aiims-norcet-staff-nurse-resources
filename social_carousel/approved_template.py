@@ -102,7 +102,7 @@ def header(im,d,subject='CHILD HEALTH NURSING'):
     paste_logo(im,64,47,65)
     wordmark(d,147,45,44)
     tx(d,(149,101),'N U R S I N G',17,MUTED,True)
-    tx(d,(1016,57),'NORCET PRACTICE',20,BRAND,True,'rt')
+    tx(d,(1016,54),'NORCET • Staff Nurse',24,BRAND,True,'rt')
     tx(d,(1016,89),subject.upper(),19,MUTED,False,'rt')
     d.line((64,150,1016,150),fill=BORDER,width=2)
 def footer(d,page,dark=False):
