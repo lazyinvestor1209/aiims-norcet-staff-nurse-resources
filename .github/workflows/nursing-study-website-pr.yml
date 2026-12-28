@@ -17,10 +17,10 @@ jobs:
           persist-credentials: false
       - name: Check scripts and regression units
         run: |
-          for script in media titles study-ui build-metrics app progress routine quiz ssc-catalog ssc-reader; do
+          for script in media titles study-ui build-metrics app progress routine quiz study-routes ssc-catalog ssc-reader; do
             node --check "website/$script.js" 2>/dev/null || { test "$script" = build-metrics && node --check website/build-metrics.cjs; }
           done
-          for test in media titles progress routine quiz ssc-catalog; do
+          for test in media titles progress routine quiz study-routes ssc-catalog; do
             node "website/$test.test.cjs"
           done
           python -m py_compile website/browser-smoke.py
