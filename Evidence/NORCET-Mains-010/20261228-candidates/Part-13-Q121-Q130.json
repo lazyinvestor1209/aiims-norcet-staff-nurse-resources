@@ -1,0 +1,205 @@
+{
+  "status": "Non-scoring candidate checkpoint. Preliminary active, held and standalone objective screening; final keyed review and independent clinical calibration required.",
+  "candidates": [
+    {
+      "id": "NM10-121",
+      "d": "E",
+      "chapter": "Respiratory-System",
+      "topic": "Expected duration of acute cough",
+      "stem": "An adult recovering from an uncomplicated viral respiratory illness asks how long an acute cough may last. The patient has no red flags or worsening symptoms. What is the usual upper duration explained in NICE guidance?",
+      "opts": [
+        "Three to four weeks.",
+        "Two to three days.",
+        "Two to three months.",
+        "Six months."
+      ],
+      "rationales": [
+        "An uncomplicated acute cough is usually self-limiting, but may take up to three or four weeks to improve. Rapid worsening or persistent symptoms require clinical reassessment.",
+        "A cough often lasts longer than a few days.",
+        "A cough persisting for months is not the usual course of an uncomplicated acute cough and warrants assessment.",
+        "A six-month cough should not be treated as a routine self-limiting acute illness."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng120/chapter/recommendations"
+    },
+    {
+      "id": "NM10-122",
+      "d": "E",
+      "chapter": "Musculoskeletal-System",
+      "topic": "Maintain mobility of uninvolved limbs",
+      "stem": "A patient has undergone a lower-limb amputation. The physiotherapist has cleared the unaffected upper limbs for activity. Which exercise principle helps preserve function while the operated limb is recovering?",
+      "opts": [
+        "Continue active range of motion in unaffected joints.",
+        "Rest unaffected joints until the residual limb heals.",
+        "Exercise only the operated limb.",
+        "Use passive movement only for all unaffected joints."
+      ],
+      "rationales": [
+        "Active movement in unaffected joints helps maintain range, strength and function needed for later rehabilitation. The exercise plan should follow individual surgical and rehabilitation restrictions.",
+        "Unnecessary immobilization contributes to stiffness and deconditioning.",
+        "The rest of the body also needs rehabilitation.",
+        "Patients who can safely move their own joints do not need exclusively passive exercise."
+      ],
+      "src": "https://extranet.who.int/emt/sites/default/files/_A%20Field%20Guide.pdf#page=164"
+    },
+    {
+      "id": "NM10-123",
+      "d": "E",
+      "chapter": "Neonatal-Nursing",
+      "topic": "Delayed meconium requires assessment",
+      "stem": "Parents of a well-looking term newborn are preparing to go home. The baby has not passed meconium by 24 hours of age. What advice should the nurse give?",
+      "opts": [
+        "Seek medical assessment for the delay.",
+        "Wait until the next routine immunization visit.",
+        "Start changing feeds without clinical advice.",
+        "Record this as a normal finding and close the concern."
+      ],
+      "rationales": [
+        "No meconium by 24 hours should prompt professional assessment, because delayed passage may indicate an underlying problem.",
+        "Waiting for a later immunization visit could delay recognition of bowel obstruction or another condition.",
+        "Changing feeds is not a substitute for assessment.",
+        "A well appearance does not remove the need to investigate delayed passage."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng194/chapter/recommendations"
+    },
+    {
+      "id": "NM10-124",
+      "d": "M",
+      "chapter": "Respiratory-System",
+      "topic": "Community pneumonia unable to take oral medicines",
+      "stem": "An adult with clinician-diagnosed community-acquired pneumonia cannot swallow or retain oral medicines. The patient has been reassessed and requires an antimicrobial treatment plan. Which next step is supported by NICE NG250?",
+      "opts": [
+        "Seek hospital or specialist input for an appropriate alternative route and setting.",
+        "Keep the existing oral regimen unchanged until the patient can swallow.",
+        "Change to inhaled antimicrobial treatment without specialist review.",
+        "Substitute symptom relief alone for antimicrobial treatment."
+      ],
+      "rationales": [
+        "Inability to take oral medicines may require intravenous treatment and specialist assessment, including whether a locally supported community IV service is suitable.",
+        "Leaving an oral regimen in place when the medicine cannot be taken may result in ineffective treatment.",
+        "Inhaled antibiotic treatment is not the routine alternative for community-acquired pneumonia.",
+        "Symptom support does not replace an indicated antibiotic treatment plan."
+      ],
+      "src": "https://www.nice.org.uk/guidance/NG250/chapter/recommendations"
+    },
+    {
+      "id": "NM10-125",
+      "d": "M",
+      "chapter": "Pharmacology",
+      "topic": "Codeine cough medicine limited benefit",
+      "stem": "An adult with uncomplicated acute cough asks whether a codeine-containing over-the-counter cough product is recommended because the cough interrupts sleep. Which response reflects the evidence in NICE guidance?",
+      "opts": [
+        "Available evidence does not support useful cough relief from codeine-containing cough medicines.",
+        "Codeine should be preferred because it shortens the infection itself.",
+        "Codeine is preferred whenever cough is caused by a virus.",
+        "The presence of a night-time cough proves that codeine is required."
+      ],
+      "rationales": [
+        "The evidence for codeine-containing cough products does not show helpful relief of acute cough. A clinician or pharmacist can discuss appropriate alternatives and warning symptoms.",
+        "Codeine does not treat the viral infection or hasten its resolution.",
+        "Viral origin does not make it the preferred option.",
+        "Night-time symptoms do not establish an indication for codeine; persistent or worsening symptoms require review."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng120/chapter/recommendations"
+    },
+    {
+      "id": "NM10-126",
+      "d": "M",
+      "chapter": "Eye-and-ENT-Nursing",
+      "topic": "Review overall steroid exposure with nasal steroid",
+      "stem": "An adult already uses prescribed inhaled corticosteroids for asthma. A clinician is considering a short course of high-dose nasal corticosteroid for prolonged acute sinusitis. What medicine-related concern should the nurse raise?",
+      "opts": [
+        "Possible systemic effects from combined corticosteroid exposure.",
+        "Reduced systemic exposure because nasal medicine removes the inhaled medicine.",
+        "A need to automatically stop all asthma inhalers.",
+        "A guaranteed lack of interaction because both treatments are local."
+      ],
+      "rationales": [
+        "Nasal steroids can be absorbed, and concurrent corticosteroids may increase the total steroid burden. The prescribing team should weigh expected benefit and adverse effects.",
+        "One route does not cancel systemic exposure from another steroid.",
+        "Asthma treatment should not be stopped automatically; changes need individualized review.",
+        "Local administration does not guarantee absence of systemic effects."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng79/resources/sinusitis-acute-antimicrobial-prescribing-pdf-1837642625989#page=7"
+    },
+    {
+      "id": "NM10-127",
+      "d": "D",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Postcesarean bleeding differential",
+      "stem": "A woman develops recurrent heavy, irregular vaginal bleeding after caesarean birth and reports uterine tenderness and fever. The nurse initiates urgent assessment and escalation. Compared with retained products of conception, which cause should the team particularly consider under NICE NG192?",
+      "opts": [
+        "Endometritis.",
+        "Normal lochia rubra without complication.",
+        "Cervical ectropion.",
+        "Uncomplicated return of menstruation."
+      ],
+      "rationales": [
+        "After caesarean birth, heavy or irregular bleeding may more likely reflect endometritis than retained products. Fever and tenderness support concern for uterine infection, but urgent assessment must consider other serious causes too.",
+        "Normal lochia does not explain significant ongoing heavy bleeding with fever and uterine tenderness.",
+        "Cervical ectropion can cause spotting but does not explain this overall presentation.",
+        "Routine menstruation should not be assumed in the presence of heavy bleeding and infection features."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng192/resources/caesarean-birth-pdf-66142078788805#page=35"
+    },
+    {
+      "id": "NM10-128",
+      "d": "M",
+      "chapter": "Professional-Ethics-Law-and-Informatics",
+      "topic": "Culturally appropriate care of amputated tissue",
+      "stem": "Following medically necessary amputation, a patient asks whether religious arrangements for the removed limb are possible. The hospital has a process for consultation about this. What is the best initial nursing response?",
+      "opts": [
+        "Clarify the patient's wishes and involve the authorized hospital team to arrange safe, lawful handling.",
+        "Promise immediate unrestricted release of the limb.",
+        "Tell the family that all cultural requests are forbidden.",
+        "Assume a particular religious ritual based on the patient's name."
+      ],
+      "rationales": [
+        "The WHO field guide emphasizes culturally appropriate arrangements for amputated limbs. The nurse should involve the responsible team to respect preferences within infection-control and legal requirements.",
+        "The nurse cannot promise a release that has not been assessed or authorized.",
+        "A blanket refusal may overlook arrangements that can be safely accommodated.",
+        "Individual wishes matter; a name does not establish religious practices."
+      ],
+      "src": "https://extranet.who.int/emt/sites/default/files/_A%20Field%20Guide.pdf#page=123"
+    },
+    {
+      "id": "NM10-129",
+      "d": "D",
+      "chapter": "Respiratory-System",
+      "topic": "Recent antibiotic exposure raises resistance risk in HAP",
+      "stem": "An adult develops hospital-acquired pneumonia. The team is considering antibiotic choice; there is no known multidrug-resistant isolate, but the chart shows a recent broad-spectrum antibiotic course. How should this history affect the review?",
+      "opts": [
+        "Include recent broad-spectrum exposure as a resistance risk factor.",
+        "Treat the previous course as proof of the current organism's susceptibility.",
+        "Ignore the prior course if a current culture is pending.",
+        "Assume resistance to all antibiotics and delay therapy until full testing."
+      ],
+      "rationales": [
+        "Recent broad-spectrum antibiotic use increases the risk of resistant organisms and should inform empirical treatment alongside local microbiology, severity and individual factors.",
+        "Earlier treatment does not demonstrate susceptibility of the current pathogen.",
+        "The medication history matters even before culture results are available.",
+        "Risk of resistance does not mean that all agents are ineffective or justify delaying indicated treatment."
+      ],
+      "src": "https://www.nice.org.uk/guidance/NG250/chapter/recommendations"
+    },
+    {
+      "id": "NM10-130",
+      "d": "M",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Age-limited honey for acute cough symptom relief",
+      "stem": "A caregiver asks whether honey might soothe an otherwise uncomplicated acute cough in a three-year-old child. There are no concerning symptoms and the child has been assessed. What is an evidence-based explanation?",
+      "opts": [
+        "Honey may give some symptom relief in children over one year.",
+        "Honey is contraindicated until five years of age.",
+        "Honey routinely replaces antibiotics for bacterial pneumonia.",
+        "Honey is expected to cure the underlying viral infection."
+      ],
+      "rationales": [
+        "NICE notes limited evidence of cough symptom benefit for honey in people older than one year. It should not be given to infants under one year, due to botulism risk.",
+        "The age restriction applies below one year rather than below five years.",
+        "Honey is not a substitute for indicated antibiotics or medical care.",
+        "It may soothe symptoms, but does not cure viral infections."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng120/chapter/recommendations"
+    }
+  ]
+}
