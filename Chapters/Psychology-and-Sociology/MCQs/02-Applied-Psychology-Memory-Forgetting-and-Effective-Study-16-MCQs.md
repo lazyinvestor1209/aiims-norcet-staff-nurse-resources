@@ -508,8 +508,6 @@
 | Textbook | [OpenStax Psychology 2e — errors](https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory) | Search-indexed academic reference, not historical exam evidence. |
 | Textbook | [OpenStax Psychology 2e — enhance](https://openstax.org/books/psychology-2e/pages/8-4-ways-to-enhance-memory) | Search-indexed academic reference, not historical exam evidence. |
 | Related practice video | [MEMORY AND FORGETTING - MCQ - For Applied Psychology for Nurses - 1st Sem BSC(N)](https://www.youtube.com/watch?v=RgNjVTNPtXM) — indexed title and related topic; exact playback, channel and timestamps not authenticated. | No exact item claim. |
-| MCQ website | [Psychology for Nursing](https://www.insrn.com/public/mcq-models/psychology) | Related practice lead, not copied. |
-| Reported historical topics | [Learn Nursing: Psychology 2011–2024](https://learnursing.in/pyq-details/2011-to-2024-previous-years-questions) | Secondary research lead; no authenticated item or key. |
 | Official papers and keys | [Research register](../Previous-Year-Questions/Psychology-and-Sociology-Past-Paper-Research-Register.md) | No authenticated matching question. |
 | Revision | [Topic map](../Concepts/Psychology-and-Sociology-Topic-Coverage-Map.md) | Partial coverage. |
 | Mocks | [Mock plan](../Mock-Tests/Psychology-and-Sociology-Mock-Test-Plan.md) | No mock-exclusive items added. |

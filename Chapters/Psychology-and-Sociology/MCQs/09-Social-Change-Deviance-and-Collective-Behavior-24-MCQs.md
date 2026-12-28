@@ -757,5 +757,4 @@
 | Official nursing academic paper | [IGNOU BNS-105 December 2012](https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202012/sohs/BSC-NURSING/BNS-105.pdf#page=2) | Extracted page 2 Part A I(b), III(a), III(d) concern nurse as change agent, deviance and social change. Academic descriptive exam, not recruitment MCQs. No answer key or visual screenshot available. |
 | Related concept video | [SOCIAL CHANGE - Applied Sociology for Nursing - Speech](https://www.youtube.com/watch?v=i-4X58d0JOI) | Indexed title only, watch retrieval failed. |
 | Related MCQ practice | [SOCIAL CHANGE - MCQ](https://www.youtube.com/watch?v=Co0NMiKAUbw) and [SOCIAL PROCESS - MCQ and Answer](https://www.youtube.com/watch?v=Xwk2ftTHU_g) | Indexed titles. Exact question mapping, channels and playback pending. |
-| PYQ research | [Reported sociology practice lead](https://www.exampyq.com/Nursing/Questions/Topic-Sociology-17/Part-8.html) | Third-party lead only, no verified item used. |
 | Chapter mock and PYQ | Existing chapter plans and research register | No new mock-exclusive or authenticated PYQ slots. |
