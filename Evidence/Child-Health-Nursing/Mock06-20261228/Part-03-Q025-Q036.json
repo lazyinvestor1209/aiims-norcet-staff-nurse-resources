@@ -1,0 +1,247 @@
+{
+  "status": "non-scoring candidates only; source and structured checks passed. Full active+held+peer objective and independent clinical/difficulty review pending. Q030 replaces proposed overlapping alternative Diet A failure cue, Q034 excludes existing HUS objective, Q035 excludes existing DEIC objective.",
+  "claim": 8134250113,
+  "base": "59d5562a5bbf87397775a720bcdaf79728cac90d",
+  "questions": [
+    {
+      "id": "CH-M06-20261228-025",
+      "difficulty": "Difficult",
+      "objective": "pediatric DKA urine ketone persistence during recovery vs blood BOHB",
+      "key": "A",
+      "stem": "A child treated for diabetic ketoacidosis is improving. The diabetes team has documented improving blood beta-hydroxybutyrate values, but urine ketone tests remain positive. What mechanism in India's RBSK diabetes guidance helps explain this difference?",
+      "options": [
+        "Beta-hydroxybutyrate may convert to acetoacetate during recovery, so urine tests can show apparent persistence despite improvement",
+        "The urine test directly measures beta-hydroxybutyrate and is therefore always the earliest recovery marker",
+        "A positive urine result proves the blood ketone measurement is invalid",
+        "Normalizing blood beta-hydroxybutyrate causes the urine test to detect insulin rather than ketones"
+      ],
+      "rationales": [
+        "The urine test commonly detects acetoacetate instead of the major ketone body beta-hydroxybutyrate. During recovery, conversion can make urine ketosis appear to persist. The clinical team assesses the whole clinical and laboratory picture to avoid excessive treatment.",
+        "Standard urine ketone strips do not directly measure blood beta-hydroxybutyrate, so timing of the two measurements differs.",
+        "A difference between blood and urine ketones can reflect the biology of recovery and does not invalidate the blood result by itself.",
+        "Urine test strips detect ketone bodies rather than insulin. Improving blood results do not change the substance measured by the strip."
+      ],
+      "source": "https://nhm.gov.in/images/pdf/programmes/RBSK/Guidance-Document-on-Diabetes-Mellitus-in-Children-2026_English.pdf#page=105"
+    },
+    {
+      "id": "CH-M06-20261228-026",
+      "difficulty": "Medium",
+      "objective": "RBSK detailed sick-day capillary glucose monitoring q2-4h",
+      "key": "B",
+      "stem": "The family of a child with type 1 diabetes is using a clinician-approved sick-day plan. During a mild illness, the nurse reviews the detailed 2026 RBSK guidance on frequency of blood glucose checks to help identify high or low readings. Which interval is specified in that detailed section?",
+      "options": [
+        "Once each morning if the child is drinking",
+        "Every two to four hours, with closer checks if the clinical plan requires",
+        "Only before the next planned clinic visit",
+        "Every eight to twelve hours regardless of symptoms"
+      ],
+      "rationales": [
+        "Illness can affect blood glucose at different times of day, so a single morning reading may miss important changes.",
+        "The detailed RBSK sick-day management section advises checking blood glucose every two to four hours. The individual plan and worsening symptoms may require more frequent checks or urgent evaluation. Ketone monitoring and continued clinician-directed insulin are also important.",
+        "Delaying monitoring until a clinic visit defeats the purpose of recognizing illness-related changes at home.",
+        "An eight-to-twelve-hour interval may be too long during acute illness, especially if the child is eating poorly or glucose levels are changing."
+      ],
+      "source": "https://nhm.gov.in/images/pdf/programmes/RBSK/Guidance-Document-on-Diabetes-Mellitus-in-Children-2026_English.pdf#page=105"
+    },
+    {
+      "id": "CH-M06-20261228-027",
+      "difficulty": "Easy",
+      "objective": "school-age pediatric diabetes teaching plan specific trips events",
+      "key": "C",
+      "stem": "A school-age child with type 1 diabetes is preparing for a school excursion and a sports day. The child's family asks which topics should be included in age-appropriate diabetes education under the Indian RBSK guidance. What should the nurse cover?",
+      "options": [
+        "Only the name of the child's insulin preparation",
+        "Only glucose monitoring during normal classroom lessons",
+        "Practical care planning for school trips and special events, including the child's agreed diabetes supplies and support",
+        "A plan to avoid school activities until the child reaches adulthood"
+      ],
+      "rationales": [
+        "Knowing the insulin is important, but children also need guidance for activities outside the usual routine.",
+        "Monitoring in the classroom does not prepare the child for travel, exercise and altered meal schedules.",
+        "The RBSK guidance identifies care during school trips, annual functions and sports days as school-age education topics. Planning with the child, family and responsible school staff supports safe participation.",
+        "Routine exclusion can restrict social development unnecessarily. Appropriate individualized precautions can support attendance."
+      ],
+      "source": "https://nhm.gov.in/images/pdf/programmes/RBSK/Guidance-Document-on-Diabetes-Mellitus-in-Children-2026_English.pdf#page=112"
+    },
+    {
+      "id": "CH-M06-20261228-028",
+      "difficulty": "Medium",
+      "objective": "RBSK young child unpredictable eating and diabetes caregiver monitoring",
+      "key": "D",
+      "stem": "A toddler with type 1 diabetes eats an unpredictable amount at meals. The caregivers worry about giving the prescribed insulin and then being unable to predict the child's intake. What should age-appropriate teaching emphasize?",
+      "options": [
+        "Expect the toddler to finish a fixed portion regardless of appetite",
+        "Use urine glucose alone to decide whether the meal was adequate",
+        "Stop monitoring when the child eats less than expected",
+        "Teach caregivers frequent blood glucose monitoring and use of the clinician-approved insulin and meal plan for variable intake"
+      ],
+      "rationales": [
+        "Forcing a toddler to finish meals does not reliably solve unpredictable intake and may increase distress.",
+        "Urine glucose cannot replace current blood glucose monitoring for these decisions.",
+        "Reduced or variable intake is a reason to continue appropriate monitoring rather than stop it.",
+        "RBSK highlights frequent glucose monitoring and insulin adjustment for unpredictable eating in younger children. Caregivers need an individualized plan agreed with the treating team rather than making unprescribed dose changes."
+      ],
+      "source": "https://nhm.gov.in/images/pdf/programmes/RBSK/Guidance-Document-on-Diabetes-Mellitus-in-Children-2026_English.pdf#page=112"
+    },
+    {
+      "id": "CH-M06-20261228-029",
+      "difficulty": "Difficult",
+      "objective": "FIMNCI persistent diarrhea Diet A failure threshold switch Diet B",
+      "key": "A",
+      "stem": "A hospitalized child with persistent diarrhea is receiving prescribed Diet A under F-IMNCI 2023. Despite assessment and ongoing treatment, the stool chart shows more than 10 stools daily for the past four days. What nutrition-related action should the nurse discuss with the team?",
+      "options": [
+        "Review the Diet A response and coordinate change to prescribed Diet B under the guideline",
+        "Continue the same diet solely because less than seven days have passed",
+        "Stop all feeding until the next stool chart shows improvement",
+        "Change directly to the usual unrestricted diet without a clinical review"
+      ],
+      "rationales": [
+        "The F-IMNCI chart specifies consideration of Diet B after more than 10 diarrheal stools each day on Diet A for over 72 hours. The team also reassesses hydration, infection and nutrition needs.",
+        "The separate seven-day no-weight-gain criterion does not mean the stool-frequency criterion must wait until day seven.",
+        "Ongoing nutrition is important during persistent diarrhea. Fasting does not follow the indicated dietary transition.",
+        "Immediate return to an unrestricted diet does not follow the staged nutritional pathway when Diet A has not been tolerated."
+      ],
+      "source": "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Chart-Booklet-2023.pdf#page=36"
+    },
+    {
+      "id": "CH-M06-20261228-030",
+      "difficulty": "Medium",
+      "objective": "persistent diarrhea impaired absorption worsened dehydration with ORS",
+      "key": "B",
+      "stem": "A child hospitalized with persistent diarrhea is given supervised oral rehydration solution. Stool volume rises markedly, thirst increases and dehydration signs worsen. The treating team suspects impaired glucose absorption. What should the nurse anticipate?",
+      "options": [
+        "Continue the same oral intake immediately without reevaluating the worsening dehydration",
+        "Urgent rehydration reassessment and intravenous fluid treatment as clinically indicated",
+        "Restrict both oral and intravenous fluids until stool losses become smaller",
+        "Give additional concentrated glucose in the oral solution to increase absorption"
+      ],
+      "rationales": [
+        "The observed deterioration suggests that the current rehydration route may be ineffective, so continuing without assessment can worsen fluid loss.",
+        "F-IMNCI describes this uncommon response to ORS in persistent diarrhea due to impaired glucose absorption. These children need intravenous rehydration under a clinical plan, with close reassessment of hydration and ongoing losses.",
+        "Withholding appropriate fluids in worsening dehydration can lead to circulatory compromise.",
+        "Adding concentrated glucose is not the stated treatment for impaired absorption and may worsen osmotic losses."
+      ],
+      "source": "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Participant-Module-2023.pdf#page=134"
+    },
+    {
+      "id": "CH-M06-20261228-031",
+      "difficulty": "Easy",
+      "objective": "FIMNCI Diet B transition via Diet A before ordinary diet",
+      "key": "C",
+      "stem": "A child hospitalized for persistent diarrhea has improved on the prescribed Diet B. The clinician is planning a staged return to normal meals. According to the F-IMNCI dietary pathway, what transition is recommended before the normal diet?",
+      "options": [
+        "Stop all dietary feeds for a day",
+        "Move directly from Diet B to unrestricted normal meals without review",
+        "Return to Diet A before starting the normal diet",
+        "Replace all feeds with clear water until discharge"
+      ],
+      "rationales": [
+        "Improving children still need nutritional intake to support recovery.",
+        "The national pathway recommends a staged change rather than immediate unrestricted meals after Diet B.",
+        "The F-IMNCI chart advises moving from Diet B to Diet A before starting the normal diet. The clinical team monitors tolerance and recovery.",
+        "Water alone does not provide the nutrients needed by a recovering child."
+      ],
+      "source": "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Chart-Booklet-2023.pdf#page=36"
+    },
+    {
+      "id": "CH-M06-20261228-032",
+      "difficulty": "Medium",
+      "objective": "persistent diarrhea no risk f/u 5d if no improvement hospitalize",
+      "key": "D",
+      "stem": "A child with persistent diarrhea has been carefully assessed and has no emergency signs, dehydration, systemic infection, severe acute malnutrition or abdominal distension. The national F-IMNCI pathway permits outpatient dietary treatment. When should the planned follow-up occur?",
+      "options": [
+        "At the next routine immunization visit only",
+        "After two weeks even if the condition is unchanged",
+        "After a month if there is no weight gain",
+        "In five days, with hospital management if there is no improvement"
+      ],
+      "rationales": [
+        "A routine vaccination appointment may occur too late for review of persistent diarrhea.",
+        "The F-IMNCI follow-up interval is earlier than two weeks to identify lack of improvement.",
+        "Waiting a month may delay needed hospital assessment and nutritional support.",
+        "F-IMNCI specifies dietary management and five-day follow-up for persistent diarrhea without identified risk factors, with hospitalization if there is no improvement. Danger signs or deterioration require earlier urgent review."
+      ],
+      "source": "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Chart-Booklet-2023.pdf#page=36"
+    },
+    {
+      "id": "CH-M06-20261228-033",
+      "difficulty": "Easy",
+      "objective": "persistent diarrhea assessment nonintestinal infections",
+      "key": "A",
+      "stem": "A child has diarrhea lasting more than 14 days. During assessment, the nurse notes the child also has a new cough and fever. Why should the team assess conditions outside the intestinal tract?",
+      "options": [
+        "Persistent diarrhea may accompany systemic or nonintestinal infections such as pneumonia or urinary infection",
+        "A cough means the diarrhea cannot contribute to dehydration",
+        "Every child with persistent diarrhea has the same intestinal infection",
+        "Nonintestinal infections can be assessed only after all diarrhea has resolved"
+      ],
+      "rationales": [
+        "The F-IMNCI module notes that persistent diarrhea may be associated with illnesses such as pneumonia, urinary infection, sepsis or otitis media. Assess and treat associated infections rather than assuming an isolated bowel problem.",
+        "Dehydration can occur alongside respiratory illness and still requires assessment.",
+        "Different causes and complications are possible, so evaluation must be tailored to the child's clinical findings.",
+        "Delaying evaluation of a systemic infection can be unsafe, particularly when the child is unwell."
+      ],
+      "source": "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Participant-Module-2023.pdf#page=133"
+    },
+    {
+      "id": "CH-M06-20261228-034",
+      "difficulty": "Medium",
+      "objective": "RBSK sick day small sips carbohydrate fluid low glucose",
+      "key": "B",
+      "stem": "A child with type 1 diabetes is unwell with poor appetite and nausea but remains alert and able to drink. The prescribed sick-day plan is being followed and glucose is low. Which supportive fluid advice is consistent with the RBSK guidance while the family follows their hypoglycemia plan and seeks review as indicated?",
+      "options": [
+        "Use only plain water regardless of the low glucose reading",
+        "Offer suitable sugar-containing fluids in small frequent sips under the sick-day plan",
+        "Give a large volume of fluid at once to avoid repeated monitoring",
+        "Avoid all carbohydrate-containing drinks until the child can eat a full meal"
+      ],
+      "rationales": [
+        "Plain water can contribute to hydration but will not supply carbohydrate when glucose is low.",
+        "RBSK recommends sugar-containing liquids when glucose is low, and small frequent sips when vomiting or poor intake makes larger volumes difficult. Follow the individual hypoglycemia plan, monitor closely and obtain urgent help for persistent vomiting, worsening hypoglycemia or inability to drink.",
+        "Large volumes may worsen nausea or vomiting and do not replace glucose monitoring.",
+        "Avoiding carbohydrates despite low glucose may contribute to worsening hypoglycemia."
+      ],
+      "source": "https://nhm.gov.in/images/pdf/programmes/RBSK/Guidance-Document-on-Diabetes-Mellitus-in-Children-2026_English.pdf#page=89"
+    },
+    {
+      "id": "CH-M06-20261228-035",
+      "difficulty": "Easy",
+      "objective": "post-varicella vaccine rash immunocompromised susceptible household contact",
+      "key": "C",
+      "stem": "A healthy child has developed a suspected vaccine-related varicella rash after vaccination. A household member is immunocompromised and has no evidence of varicella immunity. Which advice is appropriate under CDC guidance while the family seeks clinical confirmation?",
+      "options": [
+        "Maintain close contact because vaccine-related rashes cannot transmit virus",
+        "Stop vaccination of all household contacts permanently",
+        "Avoid contact with the susceptible immunocompromised person until lesions resolve, or for noncrusting lesions until no new lesions appear within 24 hours",
+        "Allow direct contact provided the child has no fever"
+      ],
+      "rationales": [
+        "Transmission of vaccine virus is rare but has been documented in people with vaccine-associated rash.",
+        "Healthy household contacts may be vaccinated to help protect immunocompromised people. The presence of a rash changes contact precautions, not the general vaccination recommendation.",
+        "CDC advises avoiding contact with immunocompromised people lacking evidence of immunity if vaccine-related rash develops until lesions resolve or no new lesions appear for 24 hours. The clinical team should confirm the rash and give individualized advice.",
+        "Absence of fever does not establish that rash-associated transmission risk has ended."
+      ],
+      "source": "https://www.cdc.gov/chickenpox/hcp/vaccine-considerations/specific-groups.html"
+    },
+    {
+      "id": "CH-M06-20261228-036",
+      "difficulty": "Easy",
+      "objective": "developmental disability associated sensory problems evaluation",
+      "key": "D",
+      "stem": "A child undergoing assessment for developmental difficulties also frequently fails to respond to sounds and has difficulty seeing pictures at a distance. What should the nurse recommend as part of individualized care?",
+      "options": [
+        "Assume the sensory concerns are entirely due to the developmental condition",
+        "Defer sensory evaluation until developmental therapy is complete",
+        "Use the developmental diagnosis as the only explanation for difficulty following instructions",
+        "Arrange appropriate hearing and vision evaluation alongside developmental assessment"
+      ],
+      "rationales": [
+        "A developmental condition does not exclude a separate hearing or vision problem, which may affect communication and learning.",
+        "Early evaluation of sensory concerns can improve access to support and help interpret developmental performance.",
+        "Failure to follow instructions may be influenced by hearing or vision difficulties. Assessment should address these possible contributors.",
+        "ICMR guidance on children with developmental problems includes assessment and management of associated hearing and visual impairments. Referral helps identify potentially treatable difficulties and plan appropriate support."
+      ],
+      "source": "https://www.icmr.gov.in/icmrobject/uploads/Documents/1725444938_stw_manual_v1_stw_i.pdf#page=56"
+    }
+  ]
+}
