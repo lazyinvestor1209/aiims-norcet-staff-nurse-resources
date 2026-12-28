@@ -10,6 +10,7 @@ import os
 from pathlib import Path
 
 import build
+from seo_routes import add_public_routes
 
 PUBLIC_HOST = "https://sarkaripe.pages.dev"
 # Public HTML ownership proof issued by Google Search Console for this URL prefix.
@@ -88,6 +89,7 @@ def add_search_console_verification(site):
 def main():
     build.main()
     brand(build.OUTPUT)
+    add_public_routes(build.OUTPUT, PUBLIC_HOST, build.MAX_FILES, build.MAX_BYTES)
     add_search_console_verification(build.OUTPUT)
     print("SarkariPe presentation applied; question inventory and IDs unchanged.")
 

@@ -20,10 +20,12 @@
  }
  function resolve(url,preference='all'){
   const p=url.searchParams,path=url.pathname,doc=p.get('doc'),explicit=valid(p.get('exam'))?p.get('exam'):null;
-  const master=/\/master-series(?:\.html)?\/?$/.test(path);
+  const master=/\/master-series(?:\.html)?\/?$/.test(path)||/^\/norcet\/mock-tests(?:\.html)?\/?$/.test(path);
   const view=master?'mocks':viewOf(p,url.hash);
   // Legacy resource URLs identify their owner, even if a different family is selected.
   if(master||doc)return {id:'nursing',view,explicit:null,legacy:true};
+  // Public NORCET landing URL is a Nursing deep link, not a preference change.
+  if(/^\/norcet(?:\.html)?\/?$/.test(path))return {id:'nursing',view,explicit:null,legacy:true};
   if(explicit)return {id:explicit,view:explicit==='all'&&['library','mocks'].includes(view)?'home':view,explicit,legacy:false};
   if(view!=='home'||url.hash==='#daily-study')return {id:'nursing',view,explicit:null,legacy:true};
   if(/\/exams\.html$/.test(path))return {id:'all',view:'home',explicit:null,legacy:false};
