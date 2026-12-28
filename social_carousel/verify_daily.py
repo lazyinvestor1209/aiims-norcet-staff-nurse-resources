@@ -25,7 +25,7 @@ ledger=fresh_state()
 today=datetime.now(ZoneInfo("Asia/Kolkata")).date()
 counts=Counter(); concepts=set(); diagrams=set(); pyq_posts=0
 verified=load_verified(root)
-assert full_posts(verified)>=3
+assert full_posts(verified)>=10
 for item in load_images(root):
     assert render_image_question(item).size==(1080,1350)
 for offset in range(10):
@@ -34,7 +34,7 @@ for offset in range(10):
         try:
             questions,images,cap,metadata,evidence=prepare_slot(bank,ledger,h,day,root=root)
         except RuntimeError as exc:
-            if h==22 and pyq_posts>=3 and str(exc)=="Insufficient unused verified official-paper/key PYQs.":
+            if h==22 and pyq_posts>=10 and str(exc)=="Insufficient unused verified official-paper/key PYQs.":
                 print(f"{day} 22:00 IST: Verified PYQ pool exhausted; no generic substitute, replenish.")
                 continue
             raise
@@ -69,6 +69,6 @@ assert counts=={"Easy":posts*2,"Medium":posts},counts
 assert len(set(ledger["used_ids"]))==posts*3
 assert len(set(ledger["used_stems"]))==posts*3+2
 assert len(concepts)==len(diagrams)==10
-assert pyq_posts>=3
-print(f"Readiness passed: {dict(counts)}; 10 concept lessons, 10 original diagrams; {pyq_posts} complete verified PYQ posts before exhaustion.")
+assert pyq_posts==10
+print(f"Readiness passed: {dict(counts)}; 10 concept lessons, 10 original diagrams; {pyq_posts} complete verified PYQ posts rendered; initial pool capacity {full_posts(verified)}.")
 print(f"Eligible bank: {len(bank)}; classified totals: {dict(Counter(q.difficulty for q in bank))}")
