@@ -1,0 +1,249 @@
+{
+  "status": "non-scoring only. Q052/Q057/Q058 known archived equivalents, held. Other slots pending active/full clinical and peer review.",
+  "claim": 8134250113,
+  "questions": [
+    {
+      "id": "CH-M06-20261228-049",
+      "difficulty": "Medium",
+      "objective": "Kawasaki positive respiratory PCR does not exclude disease",
+      "key": "A",
+      "stem": "A child with persistent fever, bilateral nonpurulent conjunctival redness and mucosal changes is being assessed for Kawasaki disease. A respiratory virus PCR result is positive. Which interpretation should the nurse communicate during handover?",
+      "options": [
+        "A positive respiratory virus result does not exclude Kawasaki disease, so continue the clinical evaluation",
+        "The virus result establishes that coronary evaluation is unnecessary",
+        "Kawasaki disease can be considered only if all viral tests are negative",
+        "The virus result determines whether the child's fever is inflammatory"
+      ],
+      "rationales": [
+        "A respiratory virus can be detected in children who also meet clinical criteria for Kawasaki disease. The RCH guideline cautions against excluding Kawasaki disease because of a positive PCR result.",
+        "Coronary assessment is decided by the clinical suspicion of Kawasaki disease, not by the viral result alone.",
+        "A negative viral panel is not a diagnostic requirement for Kawasaki disease.",
+        "Detection of a virus may help evaluate the illness, but it cannot independently determine whether systemic inflammation also has another cause."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Kawasaki_disease/"
+    },
+    {
+      "id": "CH-M06-20261228-050",
+      "difficulty": "Medium",
+      "objective": "Kawasaki falsely elevated ESR after IVIG",
+      "key": "B",
+      "stem": "A child with Kawasaki disease has completed intravenous immunoglobulin treatment. The clinical team is reviewing inflammatory markers during follow-up. Which limitation of erythrocyte sedimentation rate (ESR) should the nurse recognize?",
+      "options": [
+        "ESR becomes an exact measure of coronary artery size after IVIG",
+        "IVIG may falsely raise ESR, reducing the value of repeating it to assess treatment response",
+        "An elevated ESR after IVIG confirms bacterial sepsis",
+        "ESR always falls to normal immediately after any IVIG infusion"
+      ],
+      "rationales": [
+        "ESR is a nonspecific inflammatory marker and does not measure coronary diameter. Imaging is needed for coronary assessment.",
+        "RCH specifically advises avoiding repeat ESR after IVIG because it may be falsely elevated. The team considers clinical response and other appropriate markers when reviewing treatment.",
+        "An elevated ESR after IVIG does not establish bacterial infection by itself.",
+        "IVIG can alter ESR measurement, so an immediate fall should not be assumed as proof of response."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Kawasaki_disease/"
+    },
+    {
+      "id": "CH-M06-20261228-051",
+      "difficulty": "Easy",
+      "objective": "Kawasaki aspirin avoid ibuprofen interaction",
+      "key": "C",
+      "stem": "A child with Kawasaki disease is taking prescribed low-dose aspirin for an antiplatelet effect. A caregiver asks whether ibuprofen can be given for discomfort. What is the appropriate advice?",
+      "options": [
+        "Ibuprofen increases the protective antiplatelet effect of aspirin",
+        "Aspirin can be replaced with ibuprofen without consulting the clinical team",
+        "Check with the clinical team because ibuprofen may reduce aspirin's intended cardioprotective action",
+        "Ibuprofen is preferred because it eliminates the need to monitor aspirin treatment"
+      ],
+      "rationales": [
+        "Ibuprofen can interfere with aspirin's intended antiplatelet activity rather than enhance it.",
+        "The medicines have different purposes in Kawasaki disease. Do not replace prescribed aspirin without specialist direction.",
+        "RCH Kawasaki guidance advises avoiding NSAIDs while taking aspirin because ibuprofen may reduce the cardioprotective effect. Ask the clinical team about suitable symptom relief.",
+        "Ibuprofen does not remove the need for appropriate assessment or specialist management of Kawasaki disease."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Kawasaki_disease/"
+    },
+    {
+      "id": "CH-M06-20261228-052",
+      "difficulty": "Difficult",
+      "objective": "Kawasaki fever at least36h after IVIG resistance assessment",
+      "key": "D",
+      "stem": "A child with Kawasaki disease received the initial intravenous immunoglobulin infusion. Thirty-eight hours after the infusion was completed, the child has a temperature of 38.4°C and remains under observation. Which interpretation should guide escalation?",
+      "options": [
+        "This is the expected recovery pattern and needs no further assessment",
+        "The time should be counted from admission, so the infusion completion time is irrelevant",
+        "The fever proves a second infusion is always required without assessing other causes",
+        "The timing raises concern for IVIG resistance, requiring specialist reassessment and consideration of alternative fever causes"
+      ],
+      "rationales": [
+        "Persistent or recurrent fever after the specified interval warrants evaluation because the initial treatment may not have achieved the intended response.",
+        "The guideline defines the interval relative to completion of the first IVIG infusion, not to admission.",
+        "Further therapy may be indicated, but specialist review should also consider other causes of fever.",
+        "RCH defines IVIG resistance as fever at least 38°C at 36 hours or more after completing the first IVIG dose. Escalate to the treating team for further evaluation and management."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Kawasaki_disease/",
+      "hold": "Known archive learning-objective equivalent found by independent held screen. Do not promote. Replace fully distinct objective."
+    },
+    {
+      "id": "CH-M06-20261228-053",
+      "difficulty": "Difficult",
+      "objective": "Kawasaki presentation after day10 active inflammation still IVIG considered",
+      "key": "A",
+      "stem": "An untreated child has been diagnosed with Kawasaki disease on day 12 of fever. The child still has significant inflammation and the specialist is evaluating treatment. What principle is supported by RCH guidance?",
+      "options": [
+        "IVIG remains indicated when active inflammation persists despite presentation after day ten",
+        "Treatment should be withheld solely because the tenth day has passed",
+        "Coronary assessment is no longer needed once the child presents after ten days",
+        "Only symptomatic fever relief should be considered in late presentation"
+      ],
+      "rationales": [
+        "Early IVIG is preferred, but the RCH guideline states that it should still be given after ten days when there is evidence of active inflammation, subject to the treating specialist's assessment.",
+        "Day ten is not a fixed point beyond which treatment is always withheld when inflammation remains active.",
+        "Late presentation does not remove the risk of coronary complications or the need for appropriate cardiac assessment.",
+        "Symptomatic fever management does not replace indicated anti-inflammatory therapy and coronary risk evaluation."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Kawasaki_disease/"
+    },
+    {
+      "id": "CH-M06-20261228-054",
+      "difficulty": "Medium",
+      "objective": "infant reflux reduce formula volume only excessive for weight",
+      "key": "B",
+      "stem": "A formula-fed infant has frequent regurgitation and marked distress. The feeding history has been reviewed and the clinician confirms that the total milk volume is already appropriate for the infant's weight. What should guide the next step?",
+      "options": [
+        "Reduce total daily milk intake substantially before exploring other measures",
+        "Do not reduce volume simply because of reflux, and review the next appropriate step in the feeding plan",
+        "Use water instead of some milk feeds as the initial treatment",
+        "Replace formula with a low-calorie drink to reduce stomach contents"
+      ],
+      "rationales": [
+        "Reducing adequate intake may compromise nutrition and hydration. NICE recommends volume reduction only when intake is excessive for weight.",
+        "For distressed formula-fed infants, the NICE stepped approach begins with reviewing feeding and reducing volume only if excessive. If intake is appropriate, consider subsequent measures with the clinician.",
+        "Replacing milk with water can compromise intake and may be unsafe in infants.",
+        "Low-calorie drinks are not a substitute for nutritionally appropriate infant feeding."
+      ],
+      "source": "https://www.nice.org.uk/guidance/ng1/resources/gastrooesophageal-reflux-disease-recognition-diagnosis-and-management-in-children-and-%20young-people-51035086789#page=19"
+    },
+    {
+      "id": "CH-M06-20261228-055",
+      "difficulty": "Easy",
+      "objective": "infant reflux smaller more frequent feed maintain total milk",
+      "key": "C",
+      "stem": "The feeding team advises a trial of smaller, more frequent feeds for a formula-fed infant with reflux-related distress. What detail should the nurse teach the caregiver?",
+      "options": [
+        "Reduce the number of feeding opportunities to allow longer gastric rest",
+        "Decrease total milk intake without discussing the infant's needs",
+        "Maintain an appropriate total daily amount of milk while adjusting feed size and frequency",
+        "Replace several feeds with water to reduce milk volume"
+      ],
+      "rationales": [
+        "The advice is to offer smaller feeds more frequently, rather than reducing the number of feeding opportunities.",
+        "An appropriate total daily amount supports nutrition and growth and should not be reduced automatically.",
+        "NICE specifies smaller, more frequent feeds while maintaining an appropriate total daily milk amount when this approach is indicated.",
+        "Water is not a nutritional replacement for formula feeds and could introduce additional risks."
+      ],
+      "source": "https://www.nice.org.uk/guidance/ng1/resources/gastrooesophageal-reflux-disease-recognition-diagnosis-and-management-in-children-and-%20young-people-51035086789#page=19"
+    },
+    {
+      "id": "CH-M06-20261228-056",
+      "difficulty": "Medium",
+      "objective": "breastfed reflux distress persists after assessment consider time-limited alginate",
+      "key": "D",
+      "stem": "A breastfed infant has frequent regurgitation with marked distress. A trained breastfeeding practitioner has completed an assessment and offered appropriate support, but significant distress persists. Which subsequent option may the clinician consider according to NICE?",
+      "options": [
+        "Discontinue breastfeeding solely because the infant has reflux symptoms",
+        "Continue pharmacological treatment indefinitely without reviewing benefit",
+        "Begin routine acid-suppressing medication without evaluating other approaches",
+        "Consider a one-to-two-week alginate trial with review of benefit and attempts to stop at appropriate intervals"
+      ],
+      "rationales": [
+        "Breastfeeding should not be stopped solely because reflux symptoms persist after advice. The infant needs individualized evaluation and support.",
+        "Even a helpful treatment should be reviewed to determine whether it remains necessary.",
+        "Routine acid-suppressing therapy is not the next automatic step described for this scenario.",
+        "NICE advises considering an alginate trial for one to two weeks when marked distress persists after breastfeeding assessment and advice. If successful, review and trial stopping at intervals."
+      ],
+      "source": "https://www.nice.org.uk/guidance/ng1/resources/gastrooesophageal-reflux-disease-recognition-diagnosis-and-management-in-children-and-%20young-people-51035086789#page=19"
+    },
+    {
+      "id": "CH-M06-20261228-057",
+      "difficulty": "Easy",
+      "objective": "suspected celiac continue gluten before specialist confirmation",
+      "key": "A",
+      "stem": "A child is undergoing investigation for possible coeliac disease. Before the specialist review, the family proposes starting a strict gluten-free diet. What should the nurse advise according to NICE?",
+      "options": [
+        "Continue the gluten-containing diet until specialist diagnostic assessment is complete, unless advised otherwise by the specialist",
+        "Remove gluten immediately to make the blood tests more accurate",
+        "Use a gluten-free diet to prove the diagnosis instead of attending the specialist appointment",
+        "Eat gluten only once on the morning of the blood test"
+      ],
+      "rationales": [
+        "Coeliac diagnostic tests are more reliable during ongoing gluten intake. NICE advises not starting a gluten-free diet before specialist confirmation even if preliminary serology is positive.",
+        "Removing gluten can reduce disease-related antibodies and compromise diagnostic accuracy.",
+        "Symptom change after excluding gluten does not provide the same diagnostic information as the indicated clinical investigations.",
+        "A single gluten exposure immediately before testing is not an adequate replacement for the recommended pre-diagnostic intake."
+      ],
+      "source": "https://www.nice.org.uk/guidance/ng20/chapter/Recommendations",
+      "hold": "Known archive learning-objective equivalent found by independent held screen. Do not promote. Replace fully distinct objective."
+    },
+    {
+      "id": "CH-M06-20261228-058",
+      "difficulty": "Medium",
+      "objective": "celiac suspected child IgA deficiency alternate IgG serology",
+      "key": "B",
+      "stem": "A child's symptoms raise suspicion of coeliac disease, but the laboratory reports a marked total IgA deficiency. An IgA-based screening result is negative. Which next consideration should be discussed with the pediatric clinician?",
+      "options": [
+        "The negative IgA test rules out coeliac disease regardless of the low total IgA",
+        "An appropriate IgG-based coeliac antibody test and specialist assessment may be needed",
+        "The child needs no further investigation because IgA deficiency causes positive, not negative, tests",
+        "A repeat IgA-based result alone confirms whether gluten is tolerated"
+      ],
+      "rationales": [
+        "A child with IgA deficiency may not produce the expected IgA antibody response, so a negative IgA-based result can be misleading.",
+        "NICE recommends considering IgG-based antibody tests when IgA is deficient. The clinician arranges appropriate specialist diagnostic evaluation and interpretation.",
+        "IgA deficiency can limit the sensitivity of an IgA-based test rather than establishing a diagnosis or removing the need for assessment.",
+        "Repeating an IgA-dependent test without considering deficiency does not solve the fundamental limitation."
+      ],
+      "source": "https://www.nice.org.uk/guidance/ng20/chapter/Recommendations",
+      "hold": "Known archive learning-objective equivalent found by independent held screen. Do not promote. Replace fully distinct objective."
+    },
+    {
+      "id": "CH-M06-20261228-059",
+      "difficulty": "Easy",
+      "objective": "petechiae after coughing vomiting SVC distribution consider mechanical",
+      "key": "C",
+      "stem": "A well-appearing child developed small nonblanching spots around the eyes after several forceful vomiting episodes. The spots are limited to the face and upper chest. What clinical interpretation can guide nursing assessment?",
+      "options": [
+        "The distribution alone confirms meningococcal infection",
+        "The spots prove the child has an isolated platelet disorder",
+        "Mechanical pressure during vomiting can cause petechiae in the upper-body distribution, but the overall condition and other warning signs must be assessed",
+        "The spots are a blanching rash because they appeared after vomiting"
+      ],
+      "rationales": [
+        "A nonblanching rash warrants clinical attention, but distribution and context alone do not establish meningococcal infection.",
+        "A platelet disorder is one possible cause of petechiae but cannot be confirmed solely by the distribution.",
+        "RCH describes mechanical petechiae after coughing or vomiting in the superior vena cava distribution, above the nipple line. Assess overall wellbeing, fever and rash progression, and escalate concerns rather than assuming a harmless cause.",
+        "Petechiae are nonblanching by definition, regardless of the trigger."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Fever_and_Petechiae_Purpura/"
+    },
+    {
+      "id": "CH-M06-20261228-060",
+      "difficulty": "Easy",
+      "objective": "unexplained petechiae purpura young child safeguarding",
+      "key": "D",
+      "stem": "A two-year-old has unexplained petechiae and purpura during assessment. Infection and hematological causes are being evaluated. Which additional concern should the nursing team remain alert to?",
+      "options": [
+        "The rash shows that routine developmental monitoring is no longer relevant",
+        "The presence of a rash alone establishes that a caregiver injured the child",
+        "Safeguarding assessment is unnecessary in a child who has no fever",
+        "Unexplained petechiae or purpura in a young child may also warrant safeguarding consideration alongside the medical assessment"
+      ],
+      "rationales": [
+        "Developmental care remains important, and the rash itself does not determine the child's developmental needs.",
+        "A rash alone cannot establish abuse. Assessment should be careful, factual and multidisciplinary.",
+        "The absence of fever does not remove the need to assess all relevant medical and safety concerns.",
+        "RCH notes that petechiae and purpura can be a sentinel presentation of child abuse, particularly under four years. Maintain objective clinical assessment and follow local safeguarding procedures when concerns arise."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Fever_and_Petechiae_Purpura/"
+    }
+  ]
+}
