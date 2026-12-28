@@ -125,8 +125,13 @@ def load_bank(root):
     for path in sorted((root/"Chapters").glob("*/Previous-Year-Questions/*.md"))+sorted((root/"Chapters").glob("*/MCQs/*.md")):
         if any(x in path.name.lower() for x in ("draft","hold","gap","index","register","readme")): continue
         results.extend(extract(path,root))
+    # Build original MCQs from the curated reference-backed fact reserve at runtime.
+    # Existing adapted/recall questions retain priority and their stable IDs.
+    from fact_bank import load_facts
+    results.extend(load_facts(root))
     by_stem={}; ids=set()
     for q in results:
         if q.id not in ids and q.stem_hash not in by_stem:
             ids.add(q.id); by_stem[q.stem_hash]=q
     return list(by_stem.values())
+
