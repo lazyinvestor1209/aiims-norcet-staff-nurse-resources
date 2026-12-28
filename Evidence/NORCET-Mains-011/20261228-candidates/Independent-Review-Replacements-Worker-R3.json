@@ -1,0 +1,264 @@
+{
+  "status": "Evidence-only round 3 replacement proposals, not activated; independent clinical and exact combined whole-paper review required",
+  "sourceBoardCommit": "06024b5a3f09821c408798446bedbe7ce71895ca",
+  "latestMain": "62bb050b4b237ec7cbedb1a4bf1f7b18cd9adcae",
+  "sourceBoardArtifact": 18043373147,
+  "screenedActiveArchiveKeyedOccurrences": 40629,
+  "screenedExternalHeldPeer": 3768,
+  "screenedSurvivingFinalPaper": 130,
+  "ownCandidateCount": 10,
+  "originalCheckpoint": "84538b171b8c9e5fd6fc8ba73c033af91afb416e",
+  "sourceReview": "Exact final stem+key weighted screen 40,629 keyed rows, active/archive incl 15 Mains raw source banks. Targeted keyword review after proposal nearest retrieval excluded exact repeats (presyncope, MND tenacious saliva, midodrine adverse effect, positive PPROM biomarker, other alternatives). Current held top3 and final surviving paper reviewed. Peer owner and English claims reviewed for distinct objectives, exact final other20 still to be included in composite final screening. Q88 different concrete utensils intervention from older general taste management and dysgeusia recognition; Q91 no jellyfish question in exact search, named first aid regional guidance; Q93 urgent clot/dark red urine at home differs biopsy activity counseling/AV fistula diagnostic test/early shock assessment; Q95 exact FSHD/Landouzy keyword empty, different limb-girdle and serum aldolase; Q96 no dental impression exact keyword, different generic instrument processing; Q99 preterm likelihood of classical scar counselling distinct previous scar contraindication CST or obtaining prior operative record; Q107 unknown cause distinct MRI timing/prognosis; Q108 changed vomiting assessment distinct general swallowing/drooling; Q109 ongoing ORS after rehydration high recurrence risk vs Plan B initial 75mL/kg or general ongoing replacement; Q118 PHC service provision after uncomplicated cataract surgery and spectacles, distinct postoperative red-flag and vision rehabilitation. Correct option first for final owner shuffle.",
+  "replacements": [
+    {
+      "candidate": "NM11-088",
+      "replacesTopic": "No routine HCC surveillance while receiving end-of-life care",
+      "reason": "R1 composite candidate failed exact board learning-objective repeat screen; new scope authored and screened.",
+      "selected": {
+        "id": "NM11-088",
+        "d": "E",
+        "chapter": "Oncology-and-Palliative-Care",
+        "topic": "Metallic taste during cancer treatment",
+        "stem": "A patient receiving chemotherapy says meat and other foods taste metallic, making meals less enjoyable. Which simple adjustment may help while the oncology team assesses the problem?",
+        "opts": [
+          "Try suitable nonmetal eating utensils, such as plastic or silicone.",
+          "Eat only foods served on a metal plate.",
+          "Add extra salt to all meals even if not permitted in the diet.",
+          "Stop eating solid food without arranging nutrition assessment."
+        ],
+        "rationales": [
+          "Some cancer treatments change taste. For an unpleasant metal taste, changing to nonmetal utensils can help some people tolerate meals. Persistent poor intake, weight loss or mouth problems need assessment.",
+          "Using metal utensils and plates is unlikely to reduce a metallic taste. A nonmetal alternative is a reasonable trial.",
+          "Excess salt does not specifically address a metal taste and may conflict with dietary restrictions.",
+          "Stopping solid food without a suitable plan risks malnutrition. The team should help maintain safe and adequate intake."
+        ],
+        "src": "https://www.cancer.gov/about-cancer/treatment/side-effects/mouth-throat"
+      }
+    },
+    {
+      "candidate": "NM11-091",
+      "replacesTopic": "Designated bedside recorder during major trauma resuscitation",
+      "reason": "R1 composite candidate failed exact board learning-objective repeat screen; new scope authored and screened.",
+      "selected": {
+        "id": "NM11-091",
+        "d": "E",
+        "chapter": "Emergency-and-Critical-Care-Nursing",
+        "topic": "Seawater rinse for jellyfish tentacle removal when mechanical removal unavailable",
+        "stem": "A person comes out of the water with a localized jellyfish sting and remaining tentacles on the skin. A trained first aider has assessed the person and there is no severe pain, breathing difficulty or shock. Mechanical removal is not available at present. Under the AHA/Red Cross 2024 first-aid guidance, which alternative may be used to remove the tentacles?",
+        "opts": [
+          "Rinse the affected area with seawater.",
+          "Rub the tentacles vigorously with a towel.",
+          "Scrape the skin with bare fingers.",
+          "Ignore the remaining tentacles and apply a tight bandage."
+        ],
+        "rationales": [
+          "A seawater rinse is a reasonable alternative in the named first-aid guideline when mechanical removal of tentacles is unavailable. Follow local species-specific guidance where available, avoid contact with tentacles, and arrange emergency help if serious symptoms occur.",
+          "Vigorous rubbing can increase contact with remaining stinging material and may worsen the injury.",
+          "Bare-handed handling can expose the helper to stings. Use appropriate safe removal methods.",
+          "A tight bandage does not remove tentacles or address systemic symptoms. The area and the person's condition require reassessment."
+        ],
+        "src": "https://www.heart.org/en/-/media/CPR-Files/CPR-Guidelines-Files/Highlights/2024-First-Aid/Highlights_2024FA_241118.pdf#page=10"
+      }
+    },
+    {
+      "candidate": "NM11-093",
+      "replacesTopic": "Remove barriers to permanent dialysis vascular access to reduce catheter exposure",
+      "reason": "R1 composite candidate failed exact board learning-objective repeat screen; new scope authored and screened.",
+      "selected": {
+        "id": "NM11-093",
+        "d": "E",
+        "chapter": "Renal-and-Urinary-System",
+        "topic": "Urgent bleeding warning after kidney biopsy",
+        "stem": "A patient is discharged after a percutaneous kidney biopsy. Later at home the urine becomes dark red and contains visible blood clots. What should the nurse advise?",
+        "opts": [
+          "Seek medical assessment immediately.",
+          "Wait until the planned follow-up if there is no pain.",
+          "Increase physical activity to clear the clots.",
+          "Assume this is the same as mild pink urine after biopsy."
+        ],
+        "rationales": [
+          "Dark red urine or clots may indicate significant bleeding after a kidney biopsy and need immediate medical assessment. The patient should follow the biopsy team's urgent contact or emergency instructions.",
+          "Significant bleeding may occur even without severe pain. Waiting for routine review could delay treatment.",
+          "Exercise could worsen bleeding and is not a treatment for clots in urine.",
+          "Slight temporary discoloration can occur after a biopsy, but dark red urine or blood clots are danger signs rather than routine findings."
+        ],
+        "src": "https://www.niddk.nih.gov/health-information/diagnostic-tests/kidney-biopsy"
+      }
+    },
+    {
+      "candidate": "NM11-095",
+      "replacesTopic": "Do not initiate drugs solely to prevent later neuropathic pain after acute traumatic SCI",
+      "reason": "R1 composite candidate failed exact board learning-objective repeat screen; new scope authored and screened.",
+      "selected": {
+        "id": "NM11-095",
+        "d": "M",
+        "chapter": "Neurological-System",
+        "topic": "Recognize facioscapulohumeral muscular dystrophy pattern",
+        "stem": "A young adult describes slowly progressive weakness over several years. They have difficulty whistling, cannot raise one arm as well as the other, and the shoulder blades protrude when examined. The clinician is assessing a possible inherited muscle disorder. Which muscular dystrophy most closely fits this pattern of facial and asymmetric shoulder weakness?",
+        "opts": [
+          "Facioscapulohumeral muscular dystrophy.",
+          "Duchenne muscular dystrophy.",
+          "Myotonic dystrophy.",
+          "Emery-Dreifuss muscular dystrophy."
+        ],
+        "rationales": [
+          "Facioscapulohumeral muscular dystrophy often begins with weakness around the face and shoulder girdle, frequently affecting the two sides unequally. Difficulty whistling and winged shoulder blades fit this pattern. Specialist assessment and appropriate testing are required to establish the diagnosis.",
+          "Duchenne muscular dystrophy usually presents earlier in childhood with progressive proximal muscle weakness, particularly of the hips and thighs. The described face-and-shoulder pattern is more characteristic of FSHD.",
+          "Myotonic dystrophy can affect the face and other muscles, but delayed muscle relaxation (myotonia) is a characteristic feature. The stated pattern of asymmetric shoulder and facial weakness better fits FSHD.",
+          "Emery-Dreifuss muscular dystrophy is typically associated with early joint contractures, particular patterns of muscle weakness and potential cardiac conduction disease. The case describes the characteristic FSHD distribution instead."
+        ],
+        "src": "https://www.ninds.nih.gov/health-information/disorders/muscular-dystrophy"
+      }
+    },
+    {
+      "candidate": "NM11-096",
+      "replacesTopic": "Disinfect haemodialysis catheter hub after line disconnection before recapping",
+      "reason": "R1 composite candidate failed exact board learning-objective repeat screen; new scope authored and screened.",
+      "selected": {
+        "id": "NM11-096",
+        "d": "M",
+        "chapter": "Infection-Control-and-Microbiology",
+        "topic": "Document offsite dental impression disinfection",
+        "stem": "A dental impression is cleaned and disinfected correctly before being sent to an external dental laboratory. Which written information should accompany the impression to support safe processing?",
+        "opts": [
+          "The disinfection method, including the product used and exposure time.",
+          "Only the name of the dental impression material.",
+          "A statement that gloves were used, without details of disinfection.",
+          "A request to repeat the longest available disinfection cycle for every impression."
+        ],
+        "rationales": [
+          "The laboratory needs information about the disinfectant and its contact time so that staff know what processing has already occurred. Clear communication helps prevent exposure, unnecessary repetition and damage to the impression.",
+          "The material type matters for compatibility, but does not establish that cleaning and disinfection were completed.",
+          "Glove use protects staff but does not establish that the impression itself was disinfected appropriately.",
+          "Unnecessary or incompatible disinfectant exposure may damage materials. The laboratory should follow the correct documented processing and manufacturer instructions."
+        ],
+        "src": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5217a1.htm"
+      }
+    },
+    {
+      "candidate": "NM11-099",
+      "replacesTopic": "PPH oxytocin continuation timing after bleeding controlled",
+      "reason": "R1 composite candidate failed exact board learning-objective repeat screen; new scope authored and screened.",
+      "selected": {
+        "id": "NM11-099",
+        "d": "D",
+        "chapter": "Obstetric-and-Midwifery-Nursing",
+        "topic": "Counsel gestation-related uterine incision risk in early preterm caesarean birth",
+        "stem": "A woman in early preterm labour is discussing the potential benefits and risks of caesarean birth with the obstetric team. She hopes to have more children in the future and assumes operative risks and the implications for later births are identical at all gestational ages. What should the nurse reinforce under NICE NG25?",
+        "opts": [
+          "A preterm caesarean can be technically more difficult, with an increased likelihood of a classical vertical uterine incision that may affect future pregnancy and birth planning.",
+          "Explain that the procedure may be technically different at earlier gestations, but defer any discussion of future pregnancy risks until after birth.",
+          "Describe the possibility of a vertical skin incision only, because the external scar determines future mode-of-birth advice.",
+          "Discuss later pregnancy implications only if the woman develops a major postoperative complication."
+        ],
+        "rationales": [
+          "NICE recommends explaining risks that are specific to gestational age, including a greater likelihood of a vertical classical uterine incision during preterm caesarean birth. The type of uterine scar may change counseling and birth planning in later pregnancies. The obstetric team should discuss the woman's individual circumstances.",
+          "Counseling before the procedure should include gestation-related risks and possible implications for later pregnancies, so the woman can make an informed decision now.",
+          "The important issue here is the type of incision in the uterus, not just the external skin scar. The uterine operative details influence future birth planning.",
+          "Even uncomplicated healing does not remove the implications of a classical uterine scar. The relevant individual risks should be discussed regardless of immediate recovery."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng25/resources/preterm-labour-and-birth-pdf-1837333576645#page=21"
+      }
+    },
+    {
+      "candidate": "NM11-107",
+      "replacesTopic": "Alternative parent developmental questionnaire when PARCA-R unsuitable",
+      "reason": "R1 composite candidate failed exact board learning-objective repeat screen; new scope authored and screened.",
+      "selected": {
+        "id": "NM11-107",
+        "d": "E",
+        "chapter": "Child-Health-Nursing",
+        "topic": "Explain that cause of cerebral palsy may be unknown",
+        "stem": "A child has a confirmed diagnosis of cerebral palsy. The parents are upset because the investigations have not established exactly why it occurred. What explanation is appropriate?",
+        "opts": [
+          "A definite cause cannot always be identified, even after suitable assessment.",
+          "Cerebral palsy cannot be diagnosed unless the precise cause is known.",
+          "A normal birth history proves the parents caused the condition later.",
+          "The care team should stop developmental support until a cause is found."
+        ],
+        "rationales": [
+          "A diagnosis of cerebral palsy is based on clinical and developmental findings, and investigations may help identify the cause. In some children a definite cause remains unknown. The family should receive honest information and ongoing support.",
+          "The exact cause is not required in every child for a clinical diagnosis and individualized care plan.",
+          "A normal or reassuring birth history does not prove parental responsibility. Blame is inappropriate and may be harmful.",
+          "Early and ongoing developmental support should be based on the child's needs, not delayed solely because causation is uncertain."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng62/chapter/Recommendations"
+      }
+    },
+    {
+      "candidate": "NM11-108",
+      "replacesTopic": "Bronchiolitis physiotherapy assessment with secretion-clearance comorbidity",
+      "reason": "R1 composite candidate failed exact board learning-objective repeat screen; new scope authored and screened.",
+      "selected": {
+        "id": "NM11-108",
+        "d": "E",
+        "chapter": "Child-Health-Nursing",
+        "topic": "Changed vomiting pattern in child with cerebral palsy",
+        "stem": "A child with cerebral palsy has a history of gastro-oesophageal reflux. Their caregiver reports that the vomiting has recently changed markedly from the usual pattern. What should the nurse facilitate?",
+        "opts": [
+          "Arrange clinical assessment for a new or worsening cause of vomiting.",
+          "Reassure the caregiver that every change in vomiting is expected in cerebral palsy.",
+          "Increase the prescribed reflux medicine independently.",
+          "Wait for routine review even if warning signs such as dehydration or blood in vomit develop."
+        ],
+        "rationales": [
+          "Reflux and vomiting can occur in cerebral palsy, but a marked change deserves assessment for a clinical cause. Assess associated symptoms and hydration, and escalate warning signs urgently.",
+          "A chronic condition does not explain every new symptom. A change in pattern may have a treatable cause.",
+          "Medicine changes need prescriber review after assessment, rather than assuming the cause or increasing treatment without authorization.",
+          "Warning signs can indicate a serious illness and require prompt assessment, not routine follow-up."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng62/chapter/Recommendations"
+      }
+    },
+    {
+      "candidate": "NM11-109",
+      "replacesTopic": "Capillary blood gas considered in severe worsening bronchiolitis with high supplemental oxygen",
+      "reason": "R1 composite candidate failed exact board learning-objective repeat screen; new scope authored and screened.",
+      "selected": {
+        "id": "NM11-109",
+        "d": "D",
+        "chapter": "Child-Health-Nursing",
+        "topic": "Post-rehydration ORS replacement for recurrent dehydration risk",
+        "stem": "A 12-kg child under five has been successfully rehydrated after gastroenteritis. The clinician identifies an increased risk of recurrent dehydration and advises the NICE CG84 additional ORS allowance after each large watery stool. The child passes three such stools. How much additional ORS does the recommendation give for these losses altogether, alongside usual fluids and the agreed plan?",
+        "opts": [
+          "180 mL, offered as 60 mL after each large watery stool.",
+          "60 mL for all three stools together.",
+          "360 mL, offered as 120 mL after each stool.",
+          "600 mL as a mandatory single drink after the third stool."
+        ],
+        "rationales": [
+          "Five millilitres per kilogram for a 12-kg child equals 60 mL after each large watery stool. Three stools give 180 mL altogether. This is additional replacement in a child already rehydrated, not the initial dehydration treatment; reassess if losses continue or symptoms worsen.",
+          "Sixty millilitres is the amount calculated for one stool, so this underestimates replacement for three stools.",
+          "One hundred and twenty millilitres per stool doubles the stated 5 mL/kg amount. It is not the requested calculation.",
+          "Six hundred millilitres would equal 50 mL/kg, not the recommended volume for these three stools. ORS should be offered as appropriate, not forced as one drink."
+        ],
+        "src": "https://www.nice.org.uk/guidance/cg84/resources/diarrhoea-and-vomiting-caused-by-gastroenteritis-in-under-5s-diagnosis-and-management-pdf-975688889029#page=19"
+      }
+    },
+    {
+      "candidate": "NM11-118",
+      "replacesTopic": "Low-risk neutropenic sepsis outpatient treatment requires safe social and clinical circumstances",
+      "reason": "R1 composite candidate failed exact board learning-objective repeat screen; new scope authored and screened.",
+      "selected": {
+        "id": "NM11-118",
+        "d": "M",
+        "chapter": "Community-Health-Nursing",
+        "topic": "PHC postoperative cataract continuity under Indian IPHS",
+        "stem": "A patient had uncomplicated cataract surgery at a government hospital and has returned to a village where access to the surgical facility is difficult. The patient has no new pain, redness or loss of vision and needs planned follow-up and spectacles if prescribed. Which service is included at primary health care level under India's IPHS 2022 eye-care programme?",
+        "opts": [
+          "Postoperative cataract follow-up and distribution of spectacles according to the programme and referral plan.",
+          "Send every stable postoperative patient directly for another operation without assessment.",
+          "Provide only first-time cataract detection; postoperative support is outside primary care.",
+          "Tell the patient that worsening vision can wait until the next routine community visit."
+        ],
+        "rationales": [
+          "The PHC service list under the National Programme for Control of Blindness and Visual Impairment includes postoperative cataract follow-up and distribution of spectacles. The nurse coordinates the appropriate programme and specialist follow-up when needed.",
+          "A second operation is not routinely necessary after uncomplicated cataract surgery. Care should follow assessment and the postoperative plan.",
+          "Primary eye care includes continuity after surgery as well as identification and referral before treatment.",
+          "Worsening vision, significant pain or redness after cataract surgery require prompt medical or ophthalmic review; these are not routine follow-up findings."
+        ],
+        "src": "https://nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2022/03_PHC_IPHS_Guidelines-2022.pdf#page=73"
+      }
+    }
+  ]
+}
