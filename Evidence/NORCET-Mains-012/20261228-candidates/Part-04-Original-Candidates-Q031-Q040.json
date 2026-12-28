@@ -1,0 +1,754 @@
+{
+  "status": "Evidence-only provisional original NORCET Mains012 Part04; not active, not scoreable, not published. This completes candidate Section 1 only. The full-paper assembly must pass independent clinical/duplicate review, current syllabus and timing, final option/rationale permutation checks, 10 correct positions per letter per section and current 40/40/20 policy.",
+  "part": 4,
+  "count": 10,
+  "difficulty": {
+    "E": 7,
+    "M": 1,
+    "D": 2
+  },
+  "cumulative": {
+    "count": 40,
+    "E": 16,
+    "M": 16,
+    "D": 8
+  },
+  "targetOverride": {
+    "policy": "2026-12-28 latest user instruction: every chapter and full mock 40% Easy, 40% Medium, 20% Difficult. This overrides older provisional target notes in Parts 01–03; preserve those supplied files as historical evidence.",
+    "fullPaper": {
+      "count": 160,
+      "E": 64,
+      "M": 64,
+      "D": 32
+    },
+    "each40QuestionSection": {
+      "count": 40,
+      "E": 16,
+      "M": 16,
+      "D": 8
+    },
+    "scope": "35 nursing chapters only; no general aptitude or SSC; 4 sections × 40; 45 minutes each, 180 total; +1 correct, -1/3 incorrect, 0 skipped per official AIIMS NORCET pattern."
+  },
+  "prior": {
+    "head": "674f598d9900acce38e0842bc7da9d8f485b83ee",
+    "part01Blob": "d98d64dcd40da2606b378e2f6d775601dccabb16",
+    "part02Blob": "437da13c99bbb60a679288707d79e46a25485f97",
+    "part03Blob": "5657e93b6cdb9bbc8e937d8c7b8107d784c6e626"
+  },
+  "section1AssemblyManifest": {
+    "algorithm": "Fixed seeded xorshift32 Fisher-Yates. Initial seed 0x01204040; create E/M arrays [0,1,2,3] repeated four times, D array repeated twice. Shuffle E, M, D in that order using modulo i+1; use pop() per source item in NM12-001..040 order to choose correct new slot. Shuffle distractor indices [1,2,3] via same PRNG, insert original zero (correct) at selected slot. Order lists map final A/B/C/D to original zero-based option and matching rationale indices. Use listed order as authoritative; verify no changes to option/rationale pair content. Keep existing evidence key-first.",
+    "balance": {
+      "A": {
+        "E": 4,
+        "M": 4,
+        "D": 2
+      },
+      "B": {
+        "E": 4,
+        "M": 4,
+        "D": 2
+      },
+      "C": {
+        "E": 4,
+        "M": 4,
+        "D": 2
+      },
+      "D": {
+        "E": 4,
+        "M": 4,
+        "D": 2
+      }
+    },
+    "items": [
+      {
+        "id": "NM12-001",
+        "d": "E",
+        "key": "A",
+        "order": [
+          0,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "id": "NM12-002",
+        "d": "M",
+        "key": "D",
+        "order": [
+          3,
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "NM12-003",
+        "d": "E",
+        "key": "C",
+        "order": [
+          2,
+          1,
+          0,
+          3
+        ]
+      },
+      {
+        "id": "NM12-004",
+        "d": "M",
+        "key": "B",
+        "order": [
+          1,
+          0,
+          3,
+          2
+        ]
+      },
+      {
+        "id": "NM12-005",
+        "d": "E",
+        "key": "A",
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "id": "NM12-006",
+        "d": "M",
+        "key": "C",
+        "order": [
+          1,
+          3,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "NM12-007",
+        "d": "M",
+        "key": "D",
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "NM12-008",
+        "d": "M",
+        "key": "D",
+        "order": [
+          3,
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "NM12-009",
+        "d": "D",
+        "key": "B",
+        "order": [
+          1,
+          0,
+          3,
+          2
+        ]
+      },
+      {
+        "id": "NM12-010",
+        "d": "D",
+        "key": "C",
+        "order": [
+          1,
+          3,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "NM12-011",
+        "d": "E",
+        "key": "B",
+        "order": [
+          1,
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "id": "NM12-012",
+        "d": "E",
+        "key": "D",
+        "order": [
+          2,
+          3,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "NM12-013",
+        "d": "E",
+        "key": "D",
+        "order": [
+          1,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "NM12-014",
+        "d": "M",
+        "key": "A",
+        "order": [
+          0,
+          1,
+          3,
+          2
+        ]
+      },
+      {
+        "id": "NM12-015",
+        "d": "M",
+        "key": "B",
+        "order": [
+          1,
+          0,
+          3,
+          2
+        ]
+      },
+      {
+        "id": "NM12-016",
+        "d": "M",
+        "key": "D",
+        "order": [
+          1,
+          2,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "NM12-017",
+        "d": "M",
+        "key": "A",
+        "order": [
+          0,
+          2,
+          1,
+          3
+        ]
+      },
+      {
+        "id": "NM12-018",
+        "d": "M",
+        "key": "A",
+        "order": [
+          0,
+          1,
+          3,
+          2
+        ]
+      },
+      {
+        "id": "NM12-019",
+        "d": "D",
+        "key": "B",
+        "order": [
+          1,
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "id": "NM12-020",
+        "d": "D",
+        "key": "A",
+        "order": [
+          0,
+          3,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "NM12-021",
+        "d": "E",
+        "key": "B",
+        "order": [
+          2,
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "id": "NM12-022",
+        "d": "E",
+        "key": "C",
+        "order": [
+          1,
+          3,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "NM12-023",
+        "d": "E",
+        "key": "B",
+        "order": [
+          2,
+          0,
+          3,
+          1
+        ]
+      },
+      {
+        "id": "NM12-024",
+        "d": "M",
+        "key": "B",
+        "order": [
+          3,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "id": "NM12-025",
+        "d": "M",
+        "key": "C",
+        "order": [
+          3,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "NM12-026",
+        "d": "M",
+        "key": "A",
+        "order": [
+          0,
+          1,
+          3,
+          2
+        ]
+      },
+      {
+        "id": "NM12-027",
+        "d": "M",
+        "key": "C",
+        "order": [
+          3,
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "NM12-028",
+        "d": "M",
+        "key": "C",
+        "order": [
+          2,
+          1,
+          0,
+          3
+        ]
+      },
+      {
+        "id": "NM12-029",
+        "d": "D",
+        "key": "D",
+        "order": [
+          1,
+          2,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "NM12-030",
+        "d": "D",
+        "key": "A",
+        "order": [
+          0,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "id": "NM12-031",
+        "d": "E",
+        "key": "A",
+        "order": [
+          0,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "id": "NM12-032",
+        "d": "E",
+        "key": "D",
+        "order": [
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "NM12-033",
+        "d": "E",
+        "key": "D",
+        "order": [
+          1,
+          2,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "NM12-034",
+        "d": "M",
+        "key": "B",
+        "order": [
+          2,
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "id": "NM12-035",
+        "d": "E",
+        "key": "B",
+        "order": [
+          2,
+          0,
+          3,
+          1
+        ]
+      },
+      {
+        "id": "NM12-036",
+        "d": "E",
+        "key": "C",
+        "order": [
+          1,
+          3,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "NM12-037",
+        "d": "E",
+        "key": "A",
+        "order": [
+          0,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "id": "NM12-038",
+        "d": "E",
+        "key": "C",
+        "order": [
+          1,
+          3,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "NM12-039",
+        "d": "D",
+        "key": "D",
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "NM12-040",
+        "d": "D",
+        "key": "C",
+        "order": [
+          1,
+          2,
+          0,
+          3
+        ]
+      }
+    ]
+  },
+  "sourceBoard": {
+    "main": "6d06e8c630e14de2e18190300932cc08c6724e69",
+    "base": "bcffaabf9ee8e3e316cc3e47379262367bfe8a25",
+    "baseKeyedOccurrences": 49241,
+    "baseExportSha256": "f02022f1be53d1d52062bce3b31672a568458efb2c92913a66f94ea3d72fd797",
+    "exactDelta": {
+      "source": "Current main compare, #834 exact four files: 20 CP, 20 Hypothermia, two non-scoring release review files; canonical parser returned 40 keyed contributions",
+      "deltaExportSha256": "6eec97bfc098e42bea77bc1402432adc74d65fef1454ea9700d4d5a3b4247ce8",
+      "hypothermia": "3ddd99b646f539f1f7b6b303bc81e95401a87a44",
+      "cerebralPalsy": "59cf067e26787813309c10eec25ee672380854ab"
+    },
+    "screenedOccurrences": 49281,
+    "caveat": "Exact canonical parser keyed occurrences including active, archived, Evidence and Drafts duplicates; not unique live total."
+  },
+  "sourceVerification": {
+    "fbnc2025": {
+      "url": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=49",
+      "pdfBytes": 16224117,
+      "sha256": "90d5eb90f8f551020909c7bd4a24f2355b8ac6cb6653376d4714c80f264b1d08",
+      "page": 49,
+      "qualification": "3 beds per 1,000 intramural deliveries, extramural allowance 30%, step-down capacity separately planned; 30+9=39."
+    },
+    "whoMalaria2026": {
+      "url": "https://iris.who.int/server/api/core/bitstreams/d3c6488b-3ee6-41cb-960f-ddf0202cd74d/content#page=21",
+      "pdfBytes": 3544129,
+      "sha256": "4e2c67b2ec74124ee2f3e388c57915c4a42ff035c570bd4b5de39e2e588de43b",
+      "published": "10 September 2026",
+      "page": 21,
+      "qualification": "Conditional tafenoquine alternative recommendation restricted to South America, with chloroquine and appropriate quantitative/semi-quantitative testing, at least 70% G6PD criterion; excludes pregnancy/lactation; example values safely away from boundary."
+    }
+  },
+  "screening": {
+    "active": "Current canonical parser 49,281 keyed occurrences, TF-IDF top8 manually inspected (1–2 grams, sublinear TF, English stop words), including main source delta #834, targeted wording/clinical thresholds, and exact final replacement stems. Rejected original Q032 specimen form separation (active IPC & Foundations plus held legacy Mains007), Q036 dedicated clean area (existing IPC Mock04 generic ready-for-use objective), second Q032 diabetic foot monitoring continuity (active and held Mains010 Q136). Other prefilter rejected exact MND AAC integration, catheter blockage recording, MMU redeployment, nitrofurantoin assay interference, stroke persistent aphasia re-referral etc. Final exact Q039 step-down exclusion rechecked nearest8; no hard match.",
+    "held": "Independent literal all10 c4df19d9106fe97d196b6e961c76b51ae2bb8bc9 held/peer3,998 incl prior30, previous peer set and provisional new ophthalmic/otic20; intra40 nearest4/2. Initial Q032 hard duplicate rejected; independent 09e711... Q032 diabetic foot hard duplicate rejected and Q036 psychosis extension clear. Independent e855512... Q032 replacement multisensory skill exact clear vs retained3,998/intra40; Q033 family invitation distinct. Independent final da230af56453e3b9cb2b6ead3571a3f417114baf Q039 stem/rationale step-down wording only, same key39; nearest retained and intra clear. All ten final objectives reviewed. No new cross-cue identified.",
+    "clinical": "Independent release_verify clinical and calibration PASS exact da230af56453e3b9cb2b6ead3571a3f417114baf all10, 7E1M2D, 40 detailed rationales. Current WHO source geography/testing/eligibility scoped, FBNC arithmetic explicitly excludes step-down. No unresolved clinical/source blocker; not published.",
+    "comparisonNotes": [
+      "Q031 nearest facility follow-up for inaccessible district SNCU vs routine high-risk follow-up registry and prior local TB follow-up.",
+      "Q032 multisensory stimulation staff skill vs Q033 family participation in staff training; separate NG97 recommendations and no cue.",
+      "Q034 surveillance bundle for stable untreated non-bothersome chronic retention vs Mains011 initial palpable bladder renal test.",
+      "Q035 realistic catheter outcome counseling vs indications, CAUTI symptom definitions or bladder emptying assessment.",
+      "Q036 early psychosis intervention extends beyond three years when unstable recovery, distinct from neonatal developmental early intervention and general mental health referral.",
+      "Q037 WHO discharge-readiness includes emotional well-being, practical skills and home support, distinct from routine contacts or feeding initiation.",
+      "Q038 disease-specific COPD education programme selection vs individual device or oxygen counselling and asthma management.",
+      "Q039 newborn care bed planning formula with intramural and extramural allowance vs minimum SNCU beds, NBSU mother beds, district geriatric respite allocation; step-down separate.",
+      "Q040 quantified G6PD test threshold for tafenoquine in explicit WHO South America+chloroquine context differs from general G6PD test need/known deficiency primaquine safety."
+    ]
+  },
+  "items": [
+    {
+      "id": "NM12-031",
+      "d": "E",
+      "chapter": "Neonatal-Nursing",
+      "topic": "Alternative facility for scheduled SNCU follow-up when district travel is not possible",
+      "stem": "A baby discharged from a Special Newborn Care Unit (SNCU) has a scheduled follow-up visit. The baby is clinically well today, but the family cannot travel to the district SNCU. Under India's 2026 SSBSK operational guideline, what should the ASHA help arrange?",
+      "opts": [
+        "Counsel the family and facilitate follow-up examination at the nearest available health facility.",
+        "Cancel all scheduled facility visits because the family cannot reach the district unit.",
+        "Replace specialist follow-up with a home visit alone, regardless of the baby's discharge plan.",
+        "Postpone assessment until the family can manage the original journey, without any local arrangement."
+      ],
+      "rationales": [
+        "The guideline provides a practical alternative when a district SNCU visit is not possible. The community worker helps the family reach an available local facility for assessment. Follow the discharge plan and arrange urgent referral if danger signs arise.",
+        "Missing facility follow-up may delay detection of growth, feeding or developmental concerns.",
+        "Home visits support ongoing care but do not automatically replace a clinical facility assessment.",
+        "An indefinite delay may interrupt continuity. The alternative pathway helps the infant receive timely assessment."
+      ],
+      "src": "https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf#page=81"
+    },
+    {
+      "id": "NM12-032",
+      "d": "E",
+      "chapter": "Geriatric-Nursing",
+      "topic": "Multisensory stimulation training for staff supporting moderate to severe dementia with communication difficulties",
+      "stem": "A care home is developing activities for residents with moderate to severe dementia who have difficulty communicating verbally. Which additional staff skill may be considered under NICE NG97?",
+      "opts": [
+        "Providing appropriate stimulation through different senses, such as suitable sounds, textures and visual materials.",
+        "Increasing the complexity of verbal instructions without assessing understanding.",
+        "Using written instructions alone, regardless of the resident's communication ability.",
+        "Stopping meaningful activities because residents have communication difficulties."
+      ],
+      "rationales": [
+        "NICE supports considering staff training in multisensory stimulation for people with moderate to severe dementia and communication difficulties. Sensory activities should be selected for each person, taking account of preferences, comfort and safety.",
+        "Complex instructions may make communication more difficult and can increase frustration.",
+        "Written information alone may not suit everyone. Adapt communication to individual abilities.",
+        "Communication difficulty does not remove a person's need for appropriate activity and engagement."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng97/resources/dementia-assessment-management-and-support-for-peopleliving-with-dementia-and-their-carers-pdf-1837760199109#page=36"
+    },
+    {
+      "id": "NM12-033",
+      "d": "E",
+      "chapter": "Geriatric-Nursing",
+      "topic": "Opportunity for informal caregivers to join staff dementia training",
+      "stem": "A facility is arranging a general staff dementia-care training session without sharing any individual patient's private clinical details. Family caregivers ask whether they can participate. What should the nurse manager consider under NICE NG97?",
+      "opts": [
+        "Give interested family members or caregivers an opportunity to join suitable training sessions when feasible.",
+        "Restrict all learning to licensed personnel even when caregivers want to develop relevant skills.",
+        "Assign family caregivers responsibility for staff competency assessments instead.",
+        "Ask caregivers to access individual residents' confidential records before they may attend."
+      ],
+      "rationales": [
+        "NICE supports considering opportunities for family and caregivers to take part in staff training. This may help them understand communication and care approaches and share practical experience. Participation must maintain safety and confidentiality.",
+        "Family caregivers can benefit from relevant education even when they are not clinical staff.",
+        "Inviting caregivers to training does not transfer staff competency evaluation to them.",
+        "Training can be provided using general or appropriately de-identified examples. Access to another resident's private records is not required."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng97/resources/dementia-assessment-management-and-support-for-peopleliving-with-dementia-and-their-carers-pdf-1837760199109#page=36"
+    },
+    {
+      "id": "NM12-034",
+      "d": "M",
+      "chapter": "Renal-and-Urinary-System",
+      "topic": "Active surveillance for non-bothersome male chronic urinary retention without drainage",
+      "stem": "A man has specialist-confirmed chronic urinary retention with non-bothersome lower urinary tract symptoms. He has no hydronephrosis or renal impairment from the retention, and the specialist has selected active surveillance without bladder drainage. What monitoring should the nurse coordinate under NICE CG97?",
+      "opts": [
+        "Repeat post-void residual volume, upper urinary tract imaging and serum creatinine assessment according to the surveillance plan.",
+        "Repeat symptom questionnaire alone because the patient feels comfortable.",
+        "Repeat serum creatinine alone without reviewing bladder emptying or upper tracts.",
+        "Repeat only PSA and urine glucose, irrespective of bladder emptying or renal function."
+      ],
+      "rationales": [
+        "Chronic retention can progress silently even when symptoms are not troubling. Residual urine measurement assesses how much remains after voiding, upper tract imaging can detect dilatation, and creatinine helps monitor kidney function. New complications require prompt reassessment.",
+        "Symptoms can remain mild despite worsening retention, so a questionnaire alone is insufficient.",
+        "Creatinine is useful but does not show changes in residual volume or upper tract anatomy.",
+        "PSA and urine glucose may be used for separate clinical questions, but do not provide the recommended retention surveillance."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg97/resources/lower-urinary-tract-symptoms-in-men-management-pdf-975754394053#page=16"
+    },
+    {
+      "id": "NM12-035",
+      "d": "E",
+      "chapter": "Renal-and-Urinary-System",
+      "topic": "Counsel realistic limitations of indwelling catheter for male urgency incontinence",
+      "stem": "A man with urgency incontinence asks if an indwelling urinary catheter will make him completely dry and free of recurrent urinary infections. What should the nurse explain under NICE CG97?",
+      "opts": [
+        "It may not completely prevent leakage or repeated urinary infection.",
+        "It will prevent all leakage and all urinary infections.",
+        "It will prevent all infections but may not prevent leakage.",
+        "It will always prevent leakage but may not prevent infection."
+      ],
+      "rationales": [
+        "A catheter can help drainage for some patients, but leakage and urinary infection can still occur. NICE advises discussing both limitations and the individual benefits and risks with the patient.",
+        "An indwelling catheter does not guarantee either result.",
+        "Urinary infection can still occur during catheter use; infection is a recognized complication.",
+        "Leakage may occur around a catheter, so complete dryness cannot be guaranteed."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg97/resources/lower-urinary-tract-symptoms-in-men-management-975754394053#page=11"
+    },
+    {
+      "id": "NM12-036",
+      "d": "E",
+      "chapter": "Mental-Health-Nursing",
+      "topic": "Consider extending early intervention psychosis service beyond three years when recovery is unstable",
+      "stem": "A young adult has received early intervention support for psychosis for nearly three years. The mental health team finds that the person has not yet achieved stable recovery. Under NICE CG178, what may the team consider?",
+      "opts": [
+        "Continue access to the early intervention service beyond three years if appropriate.",
+        "Discharge automatically from the service on the three-year date.",
+        "Discontinue mental health treatment because the three-year period has elapsed.",
+        "Transfer to a non-clinical programme without arranging continued assessment."
+      ],
+      "rationales": [
+        "NICE supports considering prolonged availability of early intervention for people who have not made a stable recovery from psychosis or schizophrenia. The team should plan care around current needs rather than an arbitrary end date.",
+        "Automatic discharge may interrupt necessary support for someone whose recovery is still unstable.",
+        "The three-year duration is not a reason to stop clinically needed treatment.",
+        "Non-clinical support may be helpful alongside treatment, but cannot replace appropriate clinical assessment and continuity."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg178/resources/psychosis-and-schizophrenia-in-adults-prevention-and-management-pdf-35109758952133#page=11"
+    },
+    {
+      "id": "NM12-037",
+      "d": "E",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Discharge readiness includes caregiver capacity and environment beyond medical stability",
+      "stem": "A mother and her newborn are physically stable and the mother is unsure how to care for the baby at home. What should the nurse assess before discharge, in addition to physical well-being?",
+      "opts": [
+        "The family's caregiving skills and confidence, the mother's emotional well-being and support at home.",
+        "Only the exact time of birth.",
+        "Only the newborn's weight and the room temperature.",
+        "Only the address and transport distance to the hospital."
+      ],
+      "rationales": [
+        "WHO's discharge-readiness guidance includes the mother's emotional health, caregivers' skills and confidence, and the home environment that may affect care and help-seeking. The nurse can arrange support before discharge.",
+        "Time of birth helps with clinical timing, but cannot establish readiness to care for the baby.",
+        "Weight and temperature may be important clinical observations, but practical caregiving readiness also needs assessment.",
+        "Transport and address are useful planning details but do not establish how confident and supported the family is."
+      ],
+      "src": "https://cdn.who.int/media/docs/default-source/mca-documents/nbh/enc-course/modules/14-facilitator-notes-prepare-for-discharge-16.03.22.pdf#page=9"
+    },
+    {
+      "id": "NM12-038",
+      "d": "E",
+      "chapter": "Respiratory-System",
+      "topic": "Disease-specific education programmes for COPD rather than reusing asthma programme",
+      "stem": "A respiratory nurse is preparing a teaching session for patients with COPD. A colleague offers a ready-made programme written specifically for asthma. Which choice is appropriate?",
+      "opts": [
+        "Use teaching that is designed for COPD and the patient's needs.",
+        "Use the asthma programme unchanged.",
+        "Teach COPD patients only about asthma medicines.",
+        "Avoid disease-specific education and give no action plan."
+      ],
+      "rationales": [
+        "NICE recommends COPD-appropriate education because the condition and response to education differ from asthma. Teaching should fit the person's needs and cover COPD treatment, lifestyle and managing symptoms.",
+        "Simply reusing an asthma programme may provide unsuitable advice for COPD.",
+        "Asthma medicines do not address everything a patient with COPD needs to know.",
+        "Disease-specific teaching helps patients understand and manage COPD; omitting it removes useful support."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng115/chapter/Recommendations"
+    },
+    {
+      "id": "NM12-039",
+      "d": "D",
+      "chapter": "Nursing-Management-and-Education",
+      "topic": "Estimate SNCU bed capacity using FBNC 2025 intramural and extramural planning allowances",
+      "stem": "A hospital planning team uses India's Facility Based Newborn Care Operational Guidelines 2025 to estimate newborn care unit beds, excluding separately planned step-down beds. The facility records 10,000 annual intramural deliveries. Applying the stated allowance for extramural demand, what is the general estimate for SNCU/MNCU beds before local needs assessment?",
+      "opts": [
+        "39 beds.",
+        "30 beds.",
+        "33 beds.",
+        "43 beds."
+      ],
+      "rationales": [
+        "The guide uses 3 beds for every 1,000 annual deliveries in the hospital: 10 × 3 = 30. The additional 30% allowance for babies born outside the hospital adds 9, giving 39. Step-down beds are considered separately, as stated in the question; actual capacity depends on the local needs assessment.",
+        "Thirty is the intramural-only estimate; it omits the extramural allowance.",
+        "Thirty-three adds only three beds rather than 30% of the 30-bed estimate.",
+        "Forty-three does not follow the stated formula: the extra allowance is nine, not thirteen."
+      ],
+      "src": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=49"
+    },
+    {
+      "id": "NM12-040",
+      "d": "D",
+      "chapter": "Communicable-and-Tropical-Diseases",
+      "topic": "Quantitative G6PD safeguards before tafenoquine for vivax relapse prevention",
+      "stem": "In a South American clinical setting where the WHO tafenoquine recommendation applies, two non-pregnant, non-breastfeeding adults have confirmed Plasmodium vivax malaria and receive chloroquine. Their quantitative G6PD activity is 50% and 80% of normal respectively. Which interpretation of the G6PD criterion for tafenoquine matches WHO's 10 September 2026 guideline?",
+      "opts": [
+        "The patient at 50% does not meet the tafenoquine G6PD criterion; the patient at 80% meets that criterion but still needs clinical review of other eligibility factors.",
+        "Both meet the tafenoquine criterion because their G6PD activity is above 30%.",
+        "Only the patient at 50% meets the tafenoquine criterion.",
+        "Neither meets the G6PD criterion because exactly 100% activity is required."
+      ],
+      "rationales": [
+        "WHO's conditional recommendation for tafenoquine as an alternative to primaquine applies in South America with chloroquine treatment, and requires appropriate quantitative or semi-quantitative G6PD testing. Fifty percent is below the required level; 80% meets the G6PD criterion. The clinician must still review all other eligibility factors under the local programme.",
+        "The lower threshold relates to some different primaquine regimens, not tafenoquine.",
+        "This reverses the threshold: 50% is below 70%.",
+        "The guidance does not require exactly 100% G6PD activity; 80% is above the 70% threshold. Meeting this criterion does not establish full eligibility."
+      ],
+      "src": "https://iris.who.int/server/api/core/bitstreams/d3c6488b-3ee6-41cb-960f-ddf0202cd74d/content#page=21"
+    }
+  ]
+}
