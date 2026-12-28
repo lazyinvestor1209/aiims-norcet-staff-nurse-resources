@@ -20,6 +20,10 @@ on:
         description: 'Verify Meta token/account read-only (requires repository secret)'
         type: boolean
         default: false
+      verify_gemini:
+        description: 'Verify Gemini read-only for the selected concept slot (no Instagram write)'
+        type: boolean
+        default: false
       slot:
         description: 'IST slot for dry-run preview (no Instagram write)'
         type: choice
@@ -35,7 +39,7 @@ permissions:
 
 jobs:
   preview:
-    if: github.event_name != 'schedule' && github.event_name != 'issue_comment' && !inputs.verify_account
+    if: github.event_name != 'schedule' && github.event_name != 'issue_comment' && !inputs.verify_account && !inputs.verify_gemini
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -60,7 +64,7 @@ jobs:
           retention-days: 2
 
   verify-account:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.verify_account
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.verify_account && !inputs.verify_gemini
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -75,6 +79,29 @@ jobs:
           IG_USER_ID: ${{ vars.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
         run: /usr/bin/python3 social_carousel/publisher.py --verify-account
+
+  verify-gemini:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && inputs.verify_gemini && !inputs.verify_account
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install free rendering tools
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape
+      - name: Verify live Gemini and render selected concept without account access
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PREVIEW_SLOT: ${{ inputs.slot }}
+        run: /usr/bin/python3 social_carousel/publisher.py --verify-gemini --slot "$PREVIEW_SLOT" --output gemini-preview
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sarkaripe-gemini-carousel-preview
+          path: gemini-preview/
+          retention-days: 2
 
   recovery-gate:
     if: github.event_name == 'issue_comment' && github.ref == 'refs/heads/main' && github.event.issue.number == 800 && github.event.issue.locked && !github.event.issue.pull_request && github.event.sender.id == 360935507 && github.event.comment.user.id == 360935507 && github.event.comment.author_association == 'OWNER'
@@ -115,4 +142,6 @@ jobs:
           IG_USER_ID: ${{ vars.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_CRON: ${{ github.event.schedule }}
+          IG_GEMINI_ENABLED: ${{ vars.IG_GEMINI_ENABLED }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: /usr/bin/python3 social_carousel/publisher.py

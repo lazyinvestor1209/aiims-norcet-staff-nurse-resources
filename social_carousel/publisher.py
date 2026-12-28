@@ -407,12 +407,12 @@ def prepare_legacy_slot(bank,ledger,h,day,root=ROOT):
               "evidence":[{"path":q.path,"exam":q.exam,"links":q.evidence,"difficulty":q.difficulty} for q in chosen]})
     return chosen,slides,cap,metadata,[q.__dict__ for q in chosen]
 
-def prepare_slot(bank,ledger,h,day,root=ROOT):
+def prepare_slot(bank,ledger,h,day,root=ROOT,*,gemini=False,require_gemini=False):
     """Only the approved three educational carousel formats are live."""
     if h not in SLOTS: raise ValueError("No active carousel at this hour.")
     from education_schedule import prepare_education
     promo=theme.promo(theme.SLIDE_COUNT,stats_for(day))
-    questions,slides,cap,metadata,evidence=prepare_education(bank,ledger,h,day,promo,near_duplicate,historical_stems,root)
+    questions,slides,cap,metadata,evidence=prepare_education(bank,ledger,h,day,promo,near_duplicate,historical_stems,root,gemini=gemini,require_gemini=require_gemini)
     if (questions or metadata.get("questions")!=[] or metadata.get("stems")!=[]
             or len(slides)!=theme.SLIDE_COUNT or not all(im.size==(1080,1350) for im in slides)):
         raise RuntimeError("Educational carousel must contain five teaching cards and promo, no scored MCQ.")
@@ -499,11 +499,12 @@ def main():
     ap.add_argument("--output",type=Path,default=Path("social-preview"))
     ap.add_argument("--dry-run",action="store_true")
     ap.add_argument("--verify-account",action="store_true")
+    ap.add_argument("--verify-gemini",action="store_true",help="Read-only live Gemini concept preview; no posting")
     ap.add_argument("--publish-test",action="store_true")
     ap.add_argument("--slot",type=int,choices=SLOTS,default=6)
     ap.add_argument("--date",type=dt.date.fromisoformat,default=None)
     opts=ap.parse_args(); now=dt.datetime.now(TZ)
-    if sum((opts.verify_account,opts.dry_run,opts.publish_test))>1: raise RuntimeError("Choose exactly one run mode.")
+    if sum((opts.verify_account,opts.dry_run,opts.publish_test,opts.verify_gemini))>1: raise RuntimeError("Choose exactly one run mode.")
     if opts.publish_test: raise RuntimeError("Historical bootstrap already completed; new tests are disabled.")
     if opts.verify_account:
         if os.environ.get("GITHUB_EVENT_NAME")!="workflow_dispatch" or os.environ.get("GITHUB_REF")!="refs/heads/main":
@@ -513,13 +514,20 @@ def main():
     bank=load_bank(opts.root)
     print(f"Eligible bank entries: {len(bank)}",flush=True)
     print("Classified bank entries: "+", ".join(f"{d}: {sum(q.difficulty==d for q in bank)}" for d in ("Easy","Medium","Difficult")),flush=True)
-    if opts.dry_run:
+    if opts.dry_run or opts.verify_gemini:
+        if opts.verify_gemini and (os.environ.get("GITHUB_EVENT_NAME")!="workflow_dispatch"
+                or os.environ.get("GITHUB_REF")!="refs/heads/main"
+                or os.environ.get("GITHUB_REPOSITORY")!="lazyinvestor1209/aiims-norcet-staff-nurse-resources"):
+            raise RuntimeError("Gemini verification requires manual dispatch on main.")
         day=opts.date or now.date()
-        chosen,images,cap,metadata,evidence=prepare_slot(bank,fresh_state(),opts.slot,day,root=opts.root)
+        chosen,images,cap,metadata,evidence=prepare_slot(bank,fresh_state(),opts.slot,day,root=opts.root,
+                gemini=opts.verify_gemini,require_gemini=opts.verify_gemini)
         write_media(images,opts.output)
         (opts.output/"caption.txt").write_text(cap)
         (opts.output/"evidence.json").write_text(json.dumps(evidence,indent=2))
-        print("Rendered 6 preview images; no account mutation."); return
+        print("Rendered 6 preview images; no account mutation.")
+        if opts.verify_gemini: print("GEMINI_VERIFIED: reviewed concept draft, no publishing or state mutation.")
+        return
     slot,h=authorized_carousel(now)
     check_carousel_checkout(opts.root)
     repo_name=os.environ["GITHUB_REPOSITORY"]
@@ -537,7 +545,7 @@ def main():
             return
         meta=connected_meta(); user=meta.verify(); meta.verify_quota(user)
         print("Verified exact Instagram account @"+ACCOUNT+" before publication.")
-        chosen,images,cap,metadata,_=prepare_slot(bank,state.data,h,now.date(),root=opts.root)
+        chosen,images,cap,metadata,_=prepare_slot(bank,state.data,h,now.date(),root=opts.root,gemini=True)
         if authorized_carousel(dt.datetime.now(TZ))!=(slot,h): raise RuntimeError("Carousel authorization changed before reservation.")
         check_carousel_checkout(opts.root)
         entry={"status":"reserved",**metadata,"caption":cap,"permalink_verified":False}
