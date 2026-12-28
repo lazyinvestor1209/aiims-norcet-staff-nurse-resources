@@ -6,3 +6,5 @@ AIIMS official notice: https://aiimsnagpur.edu.in/upload/recruitment/Advertiseme
 ESIC public inventory: https://esic.gov.in/attachments/tenderfile/c8440ad48e3f30b7bc71f12f9e41d174.pdf#page=14
 
 Images use a neutral filename and descriptive alt which gives distinguishing features, not the answer name. Before active release, copy exact reviewed SVGs into Chapters/Perioperative-Nursing/Assets, adjust only relative image path from ./Assets to ../Assets in scoring bank, and verify canonical parser's q.extra, quiz active/review display, phone sizing, alternative text and exact signatures. No active source change until root gate.
+
+Independent review refinements: Q001 wording describes horizontal working end; Q002 opposing pointed hooks separated for phone legibility, Q004 direct B. Braun non-ratcheted Magill model, Q006 nonlocking model and authoritative variants explicitly distinguished, Q007 enlarged X/Y labels, Q008 groove recognition explicitly among choices. No question stem, answer option, key, order, difficulty or question count altered. Final exact rendered and clinical source recheck requested before release.
