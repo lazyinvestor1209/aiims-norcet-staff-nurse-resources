@@ -11,6 +11,7 @@ from urllib import request, parse, error
 from question_bank import load_bank, fingerprint, normalized_stem
 import approved_template as theme
 from recovery_event import event_mode
+from concept_lessons import choose_lesson, render_lesson, lesson_caption
 
 ROOT=Path(__file__).resolve().parents[1]
 TZ=ZoneInfo("Asia/Kolkata")
@@ -86,14 +87,9 @@ def near_duplicate(a,b):
     return overlap>=.65 and SequenceMatcher(None,a,b,autojunk=False).ratio()>=.90
 
 def difficulty_plan(day,h):
-    # 15 questions/day cannot be divided into fractional MCQs.
-    # In alternating days use 9E/5M/1D and 9E/4M/2D. Rotate the
-    # challenging slots daily, and always keep the comment question Easy.
-    i=SLOTS.index(h); day_number=day.toordinal()
-    special=day_number%len(SLOTS)
-    if i==special: return ("Medium","Difficult","Easy")
-    if day_number%2 and i==(special+1)%len(SLOTS): return ("Easy","Difficult","Easy")
-    return ("Easy","Medium","Easy")
+    # Concept lessons are not MCQs. Practice is easy-first with Q3 Easy.
+    if h not in SLOTS: raise ValueError("Unknown scheduled slot.")
+    return () if h==14 else ("Easy","Medium","Easy")
 
 class State:
     def __init__(self, repo):
@@ -295,6 +291,7 @@ def render(q,order):
                          simple_words(q.explanation),simple_words(q.tip),q.subject,difficulty=q.difficulty)]
 
 def choose(bank,ledger,h,day):
+    if not difficulty_plan(day,h): raise ValueError("Concept slot must use prepare_slot, not the question picker.")
     used=set(ledger["used_stems"]); ids=set(ledger["used_ids"])
     # Recover old ledgers' stem text from current source material when possible.
     history=historical_stems(ledger,bank)
@@ -344,6 +341,22 @@ def caption(questions,slot):
             "Telegram: https://t.me/sarkaripenursing\n\n"
             "#NORCET #AIIMSNORCET #StaffNurse #NursingOfficer #SarkariPeNursing")
 
+def prepare_slot(bank,ledger,h,day):
+    """Return questions, artwork, caption, ledger metadata and preview evidence."""
+    if h==14:
+        lesson=choose_lesson(ledger)
+        slides=render_lesson(lesson)
+        slides.append(theme.promo(theme.SLIDE_COUNT,stats_for(day)))
+        if len(slides)!=theme.SLIDE_COUNT: raise RuntimeError("Incorrect concept slide count.")
+        metadata={"content_mode":"concept","concept_id":lesson["id"],"topic":lesson["topic"],
+                  "questions":[],"stems":[],
+                  "evidence":[{"source":lesson["source_name"],"links":[lesson["source"]]}]}
+        return [],slides,lesson_caption(lesson),metadata,lesson
+    chosen,slides=choose(bank,ledger,h,day)
+    metadata={"content_mode":"practice","questions":[q.id for q in chosen],"stems":[q.stem_hash for q in chosen],
+              "evidence":[{"path":q.path,"exam":q.exam,"links":q.evidence,"difficulty":q.difficulty} for q in chosen]}
+    return chosen,slides,caption(chosen,f"{day.isoformat()}-{h:02d}"),metadata,[q.__dict__ for q in chosen]
+
 def write_media(slides,folder):
     if len(slides)!=theme.SLIDE_COUNT: raise RuntimeError("Expected exactly six carousel images.")
     folder.mkdir(parents=True,exist_ok=True)
@@ -376,10 +389,10 @@ def main():
     print("Classified bank entries: "+", ".join(f"{d}: {sum(q.difficulty==d for q in bank)}" for d in ("Easy","Medium","Difficult")),flush=True)
     if opts.dry_run:
         day=opts.date or now.date()
-        chosen,images=choose(bank,fresh_state(),opts.slot,day)
+        chosen,images,cap,metadata,evidence=prepare_slot(bank,fresh_state(),opts.slot,day)
         write_media(images,opts.output)
-        (opts.output/"caption.txt").write_text(caption(chosen,f"{day.isoformat()}-{opts.slot:02d}"))
-        (opts.output/"evidence.json").write_text(json.dumps([q.__dict__ for q in chosen],indent=2))
+        (opts.output/"caption.txt").write_text(cap)
+        (opts.output/"evidence.json").write_text(json.dumps(evidence,indent=2))
         print("Rendered 6 preview images; no account mutation."); return
     if os.environ.get("GITHUB_REF")!="refs/heads/main": raise RuntimeError("Live publication requires main.")
     event=os.environ.get("GITHUB_EVENT_NAME")
@@ -422,12 +435,11 @@ def main():
             raise RuntimeError("Prior ambiguous publication must be reconciled manually.")
         meta=connected_meta(); user=meta.verify(); meta.verify_quota(user)
         print("Verified exact Instagram account @"+ACCOUNT+" before publication.")
-        chosen,images=choose(bank,state.data,h,now.date()); cap=caption(chosen,slot)
-        entry={"status":"reserved","questions":[q.id for q in chosen],"stems":[q.stem_hash for q in chosen],
-               "evidence":[{"path":q.path,"exam":q.exam,"links":q.evidence,"difficulty":q.difficulty} for q in chosen],"caption":cap}
+        chosen,images,cap,metadata,_=prepare_slot(bank,state.data,h,now.date())
+        entry={"status":"reserved",**metadata,"caption":cap}
         state.data["slots"][slot]=entry
         if opts.publish_test: state.data["test_slot"]=slot
-        remember_questions(state.data,chosen,bank)
+        if chosen: remember_questions(state.data,chosen,bank)
         state.save("Reserve "+slot+" before sending media")
         hosted=TemporaryMedia(opts.root,slot,images)
         urls=[f"https://raw.githubusercontent.com/{repo_name}/{hosted.commit}/{i}.jpg" for i in range(1,theme.SLIDE_COUNT+1)]
