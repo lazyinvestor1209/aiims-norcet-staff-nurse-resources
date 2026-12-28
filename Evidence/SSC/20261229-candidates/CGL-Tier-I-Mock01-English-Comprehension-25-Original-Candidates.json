@@ -1,0 +1,962 @@
+{
+  "schema": 1,
+  "exam": "ssc",
+  "publicationStatus": "evidence-only-not-active",
+  "questionCount": 25,
+  "chapters": [
+    {
+      "id": "english-grammar",
+      "name": "Grammar",
+      "subject": "english",
+      "topics": [
+        {
+          "id": "possessives",
+          "name": "Possessives"
+        },
+        {
+          "id": "relative-pronouns",
+          "name": "Relative Pronouns"
+        },
+        {
+          "id": "determiners",
+          "name": "Determiners"
+        },
+        {
+          "id": "verb-patterns",
+          "name": "Verb Patterns"
+        },
+        {
+          "id": "verb-forms",
+          "name": "Verb Forms"
+        },
+        {
+          "id": "quantifiers",
+          "name": "Quantifiers"
+        },
+        {
+          "id": "voice",
+          "name": "Voice"
+        },
+        {
+          "id": "relative-clauses",
+          "name": "Relative Clauses"
+        },
+        {
+          "id": "modal-verbs",
+          "name": "Modal Verbs"
+        },
+        {
+          "id": "subject-verb-agreement",
+          "name": "Subject Verb Agreement"
+        },
+        {
+          "id": "sentence-improvement",
+          "name": "Sentence Improvement"
+        },
+        {
+          "id": "subjunctive",
+          "name": "Subjunctive"
+        }
+      ]
+    },
+    {
+      "id": "english-vocabulary",
+      "name": "Vocabulary",
+      "subject": "english",
+      "topics": [
+        {
+          "id": "synonyms",
+          "name": "Synonyms"
+        },
+        {
+          "id": "antonyms",
+          "name": "Antonyms"
+        },
+        {
+          "id": "idioms",
+          "name": "Idioms"
+        },
+        {
+          "id": "spelling",
+          "name": "Spelling"
+        },
+        {
+          "id": "one-word-substitution",
+          "name": "One Word Substitution"
+        },
+        {
+          "id": "confusable-words",
+          "name": "Confusable Words"
+        },
+        {
+          "id": "homophones",
+          "name": "Homophones"
+        },
+        {
+          "id": "phrasal-verbs",
+          "name": "Phrasal Verbs"
+        }
+      ]
+    },
+    {
+      "id": "english-comprehension",
+      "name": "Comprehension",
+      "subject": "english",
+      "topics": [
+        {
+          "id": "sentence-order",
+          "name": "Sentence Order"
+        },
+        {
+          "id": "reading-comprehension",
+          "name": "Reading Comprehension"
+        },
+        {
+          "id": "cloze-test",
+          "name": "Cloze Test"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ssc:cgl-t1-m01-e01",
+      "chapterId": "english-grammar",
+      "topicId": "possessives",
+      "objective": "Distinguish regular plural possessive apostrophe from singular and nonpossessive plural",
+      "difficulty": "easy",
+      "text": "Which phrase means the lockers belonging to several girls?",
+      "options": [
+        "The girl's lockers",
+        "The girls lockers",
+        "The girls's lockers",
+        "The girls' lockers"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "Girl's means belonging to one girl, not several.",
+        "Girls is plural, but without an apostrophe it does not mark possession.",
+        "A regular plural already ending in s takes an apostrophe after the s, not another s.",
+        "Girls is the regular plural of girl. Add an apostrophe after the final s to show that the lockers belong to several girls."
+      ],
+      "rationale": "A. Incorrect. Girl's means belonging to one girl, not several.\n\nB. Incorrect. Girls is plural, but without an apostrophe it does not mark possession.\n\nC. Incorrect. A regular plural already ending in s takes an apostrophe after the s, not another s.\n\nD. Correct. Girls is the regular plural of girl. Add an apostrophe after the final s to show that the lockers belong to several girls.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-e02",
+      "chapterId": "english-vocabulary",
+      "topicId": "synonyms",
+      "objective": "Identify the meaning of haphazard in a descriptive context",
+      "difficulty": "easy",
+      "text": "In the sentence “The documents were stored in a haphazard manner”, what does haphazard mean?",
+      "options": [
+        "Disorganised",
+        "Careful",
+        "Secret",
+        "Accurate"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Haphazard means lacking a plan or orderly method. Disorganised is the closest meaning in this sentence.",
+        "Careful implies deliberate attention, whereas haphazard suggests little organisation.",
+        "Secret describes whether something is hidden, not whether it is organised.",
+        "Accurate means correct; haphazard describes the absence of a systematic arrangement."
+      ],
+      "rationale": "A. Correct. Haphazard means lacking a plan or orderly method. Disorganised is the closest meaning in this sentence.\n\nB. Incorrect. Careful implies deliberate attention, whereas haphazard suggests little organisation.\n\nC. Incorrect. Secret describes whether something is hidden, not whether it is organised.\n\nD. Incorrect. Accurate means correct; haphazard describes the absence of a systematic arrangement.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-e03",
+      "chapterId": "english-vocabulary",
+      "topicId": "antonyms",
+      "objective": "Recognise the opposite of mandatory in a rules context",
+      "difficulty": "easy",
+      "text": "Choose the opposite of mandatory in the phrase “mandatory attendance”.",
+      "options": [
+        "Compulsory",
+        "Required",
+        "Optional",
+        "Obligatory"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Compulsory has the same meaning as mandatory: it must be done.",
+        "Required likewise indicates that attendance must take place.",
+        "Mandatory means required by a rule; optional means that people can choose whether to attend.",
+        "Obligatory means required, so it is a synonym rather than an opposite."
+      ],
+      "rationale": "A. Incorrect. Compulsory has the same meaning as mandatory: it must be done.\n\nB. Incorrect. Required likewise indicates that attendance must take place.\n\nC. Correct. Mandatory means required by a rule; optional means that people can choose whether to attend.\n\nD. Incorrect. Obligatory means required, so it is a synonym rather than an opposite.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-e04",
+      "chapterId": "english-vocabulary",
+      "topicId": "idioms",
+      "objective": "Interpret the idiom keep at arm’s length as maintaining distance",
+      "difficulty": "easy",
+      "text": "Rita kept the new supplier at arm’s length until she had checked its credentials. What does the idiom mean?",
+      "options": [
+        "She immediately trusted the supplier.",
+        "She avoided becoming too closely involved with the supplier.",
+        "She measured the supplier’s goods.",
+        "She physically pushed the supplier away."
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Immediate trust is the opposite of the caution described.",
+        "Keeping someone at arm’s length means deliberately maintaining some distance or avoiding close involvement. Rita remained cautious until she verified the supplier.",
+        "The idiom does not refer to measuring anything.",
+        "The sentence describes a business relationship; the expression is not about physical pushing."
+      ],
+      "rationale": "A. Incorrect. Immediate trust is the opposite of the caution described.\n\nB. Correct. Keeping someone at arm’s length means deliberately maintaining some distance or avoiding close involvement. Rita remained cautious until she verified the supplier.\n\nC. Incorrect. The idiom does not refer to measuring anything.\n\nD. Incorrect. The sentence describes a business relationship; the expression is not about physical pushing.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-e05",
+      "chapterId": "english-vocabulary",
+      "topicId": "spelling",
+      "objective": "Recognise standard spelling of exaggerate",
+      "difficulty": "easy",
+      "text": "Choose the correctly spelt word to complete: “Please do not ___ the problem.”",
+      "options": [
+        "Exagerate",
+        "Exaggerate",
+        "Exagerrate",
+        "Exaggerrate"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "This spelling has only one g; the correct word uses two.",
+        "Exaggerate is spelt e-x-a-g-g-e-r-a-t-e, with double g and one r. It means to make something seem greater than it is.",
+        "This has one g and two r letters; the correct word has two g letters and one r.",
+        "This has the correct double g but incorrectly doubles the r."
+      ],
+      "rationale": "A. Incorrect. This spelling has only one g; the correct word uses two.\n\nB. Correct. Exaggerate is spelt e-x-a-g-g-e-r-a-t-e, with double g and one r. It means to make something seem greater than it is.\n\nC. Incorrect. This has one g and two r letters; the correct word has two g letters and one r.\n\nD. Incorrect. This has the correct double g but incorrectly doubles the r.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-e06",
+      "chapterId": "english-vocabulary",
+      "topicId": "one-word-substitution",
+      "objective": "Identify the noun pilgrimage from its definition",
+      "difficulty": "easy",
+      "text": "Which single word means a journey to a sacred place for religious reasons?",
+      "options": [
+        "Expedition",
+        "Commute",
+        "Migration",
+        "Pilgrimage"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "An expedition is an organised journey undertaken for a particular purpose, such as exploration. It does not specifically imply a religious purpose.",
+        "A commute is a regular journey between home and work or study.",
+        "Migration is movement from one region to another, often for settlement or seasonal reasons.",
+        "A pilgrimage is a journey to a sacred place as an act of faith or for religious reasons."
+      ],
+      "rationale": "A. Incorrect. An expedition is an organised journey undertaken for a particular purpose, such as exploration. It does not specifically imply a religious purpose.\n\nB. Incorrect. A commute is a regular journey between home and work or study.\n\nC. Incorrect. Migration is movement from one region to another, often for settlement or seasonal reasons.\n\nD. Correct. A pilgrimage is a journey to a sacred place as an act of faith or for religious reasons.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-e07",
+      "chapterId": "english-vocabulary",
+      "topicId": "confusable-words",
+      "objective": "Distinguish lend (give temporarily) from borrow (receive temporarily)",
+      "difficulty": "easy",
+      "text": "I have forgotten my ruler. Could you ___ me yours until the end of the class?",
+      "options": [
+        "Borrow",
+        "Return",
+        "Lend",
+        "Collect"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "To borrow means to receive something temporarily. The other person is being asked to give the ruler, not receive it.",
+        "Return means give something back; the speaker has not yet received the ruler.",
+        "Lend means allow another person to use something temporarily. “Could you lend me yours?” correctly asks the other person to provide the ruler.",
+        "Collect means gather or pick up something, not permit another person to use it temporarily."
+      ],
+      "rationale": "A. Incorrect. To borrow means to receive something temporarily. The other person is being asked to give the ruler, not receive it.\n\nB. Incorrect. Return means give something back; the speaker has not yet received the ruler.\n\nC. Correct. Lend means allow another person to use something temporarily. “Could you lend me yours?” correctly asks the other person to provide the ruler.\n\nD. Incorrect. Collect means gather or pick up something, not permit another person to use it temporarily.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-e08",
+      "chapterId": "english-vocabulary",
+      "topicId": "homophones",
+      "objective": "Distinguish stationery writing supplies from stationary not moving",
+      "difficulty": "easy",
+      "text": "Choose the correct pair: “The train remained ___ for ten minutes. We bought ___ at the shop afterwards.”",
+      "options": [
+        "Stationary / stationery",
+        "Stationery / stationary",
+        "Stationary / stationary",
+        "Stationery / stationery"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Stationary with a means not moving, so it describes the train. Stationery with e means writing materials such as paper and envelopes.",
+        "This reverses the meanings: stationery is writing material and stationary means not moving.",
+        "The first word is correct, but the second must refer to writing materials, so use stationery.",
+        "The second word is correct, but stationery cannot describe a train that is not moving."
+      ],
+      "rationale": "A. Correct. Stationary with a means not moving, so it describes the train. Stationery with e means writing materials such as paper and envelopes.\n\nB. Incorrect. This reverses the meanings: stationery is writing material and stationary means not moving.\n\nC. Incorrect. The first word is correct, but the second must refer to writing materials, so use stationery.\n\nD. Incorrect. The second word is correct, but stationery cannot describe a train that is not moving.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-e09",
+      "chapterId": "english-grammar",
+      "topicId": "relative-pronouns",
+      "objective": "Use whose to mark possession in a relative clause",
+      "difficulty": "easy",
+      "text": "Fill in the blank: “The cyclist ___ helmet was damaged bought a new one.”",
+      "options": [
+        "Who",
+        "Which",
+        "Whom",
+        "Whose"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "Who can refer to a person as the subject of a relative clause; it cannot show that the helmet belongs to the cyclist.",
+        "Which generally refers to a thing and does not show ownership here.",
+        "Whom refers to a person as an object; it does not express possession.",
+        "Whose is the possessive relative pronoun. “Whose helmet” shows that the helmet belongs to the cyclist."
+      ],
+      "rationale": "A. Incorrect. Who can refer to a person as the subject of a relative clause; it cannot show that the helmet belongs to the cyclist.\n\nB. Incorrect. Which generally refers to a thing and does not show ownership here.\n\nC. Incorrect. Whom refers to a person as an object; it does not express possession.\n\nD. Correct. Whose is the possessive relative pronoun. “Whose helmet” shows that the helmet belongs to the cyclist.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-e10",
+      "chapterId": "english-grammar",
+      "topicId": "determiners",
+      "objective": "Differentiate few from a few to convey a positive small number",
+      "difficulty": "easy",
+      "text": "Complete the sentence to mean that a small but useful number of seats remain: “Fortunately, ___ seats are still available.”",
+      "options": [
+        "Little",
+        "A few",
+        "Few",
+        "Much"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Little is used with uncountable nouns such as water, not countable plural seats.",
+        "A few means some, although not many. This fits the positive idea that enough seats remain to be useful.",
+        "Few means not many and usually emphasises a shortage, rather than the stated positive meaning.",
+        "Much is used with uncountable nouns, not the plural countable noun seats."
+      ],
+      "rationale": "A. Incorrect. Little is used with uncountable nouns such as water, not countable plural seats.\n\nB. Correct. A few means some, although not many. This fits the positive idea that enough seats remain to be useful.\n\nC. Incorrect. Few means not many and usually emphasises a shortage, rather than the stated positive meaning.\n\nD. Incorrect. Much is used with uncountable nouns, not the plural countable noun seats.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-e11",
+      "chapterId": "english-grammar",
+      "topicId": "verb-patterns",
+      "objective": "Choose gerund after be used to meaning be accustomed to",
+      "difficulty": "medium",
+      "text": "Complete using the meaning “accustomed to”: “After years on the night shift, Vikram is used to ___ late.”",
+      "options": [
+        "Work",
+        "Worked",
+        "Working",
+        "Works"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "The base verb follows used to when describing a past habit, as in “He used to work late”. Here is used to means accustomed to and requires a noun or gerund.",
+        "Worked is a past-tense or participle form and does not serve as the noun-like activity after this preposition.",
+        "In the expression be used to, to is a preposition. Use the -ing form for the activity: “is used to working late”.",
+        "Works is a finite present-tense verb and cannot follow the preposition to in this construction."
+      ],
+      "rationale": "A. Incorrect. The base verb follows used to when describing a past habit, as in “He used to work late”. Here is used to means accustomed to and requires a noun or gerund.\n\nB. Incorrect. Worked is a past-tense or participle form and does not serve as the noun-like activity after this preposition.\n\nC. Correct. In the expression be used to, to is a preposition. Use the -ing form for the activity: “is used to working late”.\n\nD. Incorrect. Works is a finite present-tense verb and cannot follow the preposition to in this construction.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-e12",
+      "chapterId": "english-grammar",
+      "topicId": "verb-forms",
+      "objective": "Distinguish transitive raise from intransitive rise in past tense",
+      "difficulty": "medium",
+      "text": "Choose the correct pair: “The temperature ___ steadily, so the workers ___ the blinds.”",
+      "options": [
+        "Rose / raised",
+        "Raised / rose",
+        "Rised / raised",
+        "Rose / rose"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Rise means move upwards without a direct object and its past form is rose. Raise means lift something and its regular past form is raised; the blinds are its object.",
+        "Raised normally needs an object: the temperature itself rose. Rose cannot take the blinds as its object.",
+        "Rised is not the standard past form of rise; the correct irregular form is rose.",
+        "The first rose is correct. The second action has a direct object, the blinds, and needs raised."
+      ],
+      "rationale": "A. Correct. Rise means move upwards without a direct object and its past form is rose. Raise means lift something and its regular past form is raised; the blinds are its object.\n\nB. Incorrect. Raised normally needs an object: the temperature itself rose. Rose cannot take the blinds as its object.\n\nC. Incorrect. Rised is not the standard past form of rise; the correct irregular form is rose.\n\nD. Incorrect. The first rose is correct. The second action has a direct object, the blinds, and needs raised.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-e13",
+      "chapterId": "english-grammar",
+      "topicId": "quantifiers",
+      "objective": "Select fewer for countable plurals and less for uncountable quantity",
+      "difficulty": "medium",
+      "text": "Complete in formal standard English: “The updated design uses ___ screws and ___ plastic than the old design.”",
+      "options": [
+        "Fewer / less",
+        "Less / fewer",
+        "Fewer / fewer",
+        "Less / less"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Screws are individual countable items, so use fewer. Plastic is an uncountable material in this sentence, so use less.",
+        "This reverses the standard distinction between countable items and uncountable material.",
+        "Fewer is correct for screws but not for the amount of plastic as an uncountable material.",
+        "Less is correct for plastic but formal standard usage prefers fewer with countable plural screws."
+      ],
+      "rationale": "A. Correct. Screws are individual countable items, so use fewer. Plastic is an uncountable material in this sentence, so use less.\n\nB. Incorrect. This reverses the standard distinction between countable items and uncountable material.\n\nC. Incorrect. Fewer is correct for screws but not for the amount of plastic as an uncountable material.\n\nD. Incorrect. Less is correct for plastic but formal standard usage prefers fewer with countable plural screws.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-e14",
+      "chapterId": "english-grammar",
+      "topicId": "voice",
+      "objective": "Preserve the particle in passive conversion of a prepositional verb",
+      "difficulty": "medium",
+      "text": "Choose the passive equivalent of “A technician will look into the complaint.”",
+      "options": [
+        "The complaint will look into a technician.",
+        "The complaint will be looked by a technician.",
+        "The complaint was looked into by a technician.",
+        "The complaint will be looked into by a technician."
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "This keeps an active structure and incorrectly makes the complaint perform the action.",
+        "Look into means investigate. Removing into changes the meaning and leaves the passive incomplete.",
+        "This uses past tense, but the original specifies a future action with will.",
+        "The object becomes the subject, will is retained, and the future passive uses be plus looked into. The word into must remain to preserve the meaning investigate."
+      ],
+      "rationale": "A. Incorrect. This keeps an active structure and incorrectly makes the complaint perform the action.\n\nB. Incorrect. Look into means investigate. Removing into changes the meaning and leaves the passive incomplete.\n\nC. Incorrect. This uses past tense, but the original specifies a future action with will.\n\nD. Correct. The object becomes the subject, will is retained, and the future passive uses be plus looked into. The word into must remain to preserve the meaning investigate.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-e15",
+      "chapterId": "english-vocabulary",
+      "topicId": "phrasal-verbs",
+      "objective": "Interpret put up with in a context of tolerating inconvenience",
+      "difficulty": "medium",
+      "text": "The residents had to put up with noise from the construction site for a month. What does put up with mean?",
+      "options": [
+        "Arrange",
+        "Increase",
+        "Tolerate",
+        "Investigate"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Arrange means organise or plan something. The residents did not organise the noise.",
+        "Increase means make something greater; the sentence says the residents experienced the noise, not that they made it louder.",
+        "Put up with means accept or endure something unpleasant. The residents tolerated the noise during the construction period.",
+        "Investigate means examine to discover facts. The sentence does not suggest that the residents investigated the noise."
+      ],
+      "rationale": "A. Incorrect. Arrange means organise or plan something. The residents did not organise the noise.\n\nB. Incorrect. Increase means make something greater; the sentence says the residents experienced the noise, not that they made it louder.\n\nC. Correct. Put up with means accept or endure something unpleasant. The residents tolerated the noise during the construction period.\n\nD. Incorrect. Investigate means examine to discover facts. The sentence does not suggest that the residents investigated the noise.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-e16",
+      "chapterId": "english-grammar",
+      "topicId": "relative-clauses",
+      "objective": "Recognise punctuation of a non-defining clause supplying extra information",
+      "difficulty": "medium",
+      "text": "All the crates had broken handles. Which sentence clearly provides this information as an extra detail about all the crates?",
+      "options": [
+        "The crates which had broken handles were returned.",
+        "The crates, which had broken handles, were returned.",
+        "The crates, which had broken handles were returned.",
+        "The crates which, had broken handles, were returned."
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Without commas the relative clause identifies which crates were returned. It can imply a subset, rather than supply an extra detail about all the crates.",
+        "Paired commas set off the non-defining relative clause. It gives additional information about the crates already identified, matching the stated meaning.",
+        "The opening comma is present but the closing comma is missing, so the extra clause is not correctly separated.",
+        "The comma after which incorrectly splits the relative pronoun from its verb and does not mark the whole extra clause."
+      ],
+      "rationale": "A. Incorrect. Without commas the relative clause identifies which crates were returned. It can imply a subset, rather than supply an extra detail about all the crates.\n\nB. Correct. Paired commas set off the non-defining relative clause. It gives additional information about the crates already identified, matching the stated meaning.\n\nC. Incorrect. The opening comma is present but the closing comma is missing, so the extra clause is not correctly separated.\n\nD. Incorrect. The comma after which incorrectly splits the relative pronoun from its verb and does not mark the whole extra clause.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-e17",
+      "chapterId": "english-grammar",
+      "topicId": "modal-verbs",
+      "objective": "Use need not have plus past participle for an action performed unnecessarily",
+      "difficulty": "medium",
+      "text": "Nisha bought extra paper, but she later discovered that the office already had plenty. Choose the sentence that explicitly means she bought it although it was unnecessary.",
+      "options": [
+        "Nisha did not buy any extra paper.",
+        "Nisha need not buy extra paper tomorrow.",
+        "Nisha might have bought extra paper.",
+        "Nisha need not have bought extra paper."
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "This states that Nisha did not buy the paper, which contradicts the given situation.",
+        "Need not buy expresses absence of necessity for a present or future action. Tomorrow makes this about a future purchase, not the completed one.",
+        "Might have bought expresses uncertainty about whether she bought it. The situation states that the purchase happened.",
+        "Need not have plus the past participle bought shows that she actually bought extra paper although there was no need to do so. It preserves both facts in the situation."
+      ],
+      "rationale": "A. Incorrect. This states that Nisha did not buy the paper, which contradicts the given situation.\n\nB. Incorrect. Need not buy expresses absence of necessity for a present or future action. Tomorrow makes this about a future purchase, not the completed one.\n\nC. Incorrect. Might have bought expresses uncertainty about whether she bought it. The situation states that the purchase happened.\n\nD. Correct. Need not have plus the past participle bought shows that she actually bought extra paper although there was no need to do so. It preserves both facts in the situation.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-e18",
+      "chapterId": "english-grammar",
+      "topicId": "subject-verb-agreement",
+      "objective": "Recognise formal many a plus singular noun and verb",
+      "difficulty": "medium",
+      "text": "Choose the correct present-tense verb: “Many a skilled worker ___ this task without assistance.”",
+      "options": [
+        "Performs",
+        "Perform",
+        "Performing",
+        "Have performed"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Many a is a formal expression meaning many, but it is followed by a singular noun and singular verb. Worker is singular, so performs is correct.",
+        "Perform is the plural or base verb form; many a worker takes singular agreement.",
+        "Performing cannot stand as the finite present-tense verb without an auxiliary.",
+        "Have performed uses the plural auxiliary have and changes to present perfect, not the requested present-tense form."
+      ],
+      "rationale": "A. Correct. Many a is a formal expression meaning many, but it is followed by a singular noun and singular verb. Worker is singular, so performs is correct.\n\nB. Incorrect. Perform is the plural or base verb form; many a worker takes singular agreement.\n\nC. Incorrect. Performing cannot stand as the finite present-tense verb without an auxiliary.\n\nD. Incorrect. Have performed uses the plural auxiliary have and changes to present perfect, not the requested present-tense form.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-e19",
+      "chapterId": "english-comprehension",
+      "topicId": "sentence-order",
+      "objective": "Arrange explanation with initial proposal, caveat, mitigation and outcome",
+      "difficulty": "medium",
+      "text": "Arrange the sentences into a coherent paragraph. P: To address this concern, the organisers reserved several quiet tables. Q: The organisers proposed holding the reading session outdoors. R: With that change in place, the volunteers approved the plan. S: Some volunteers worried that passing traffic would distract the readers.",
+      "options": [
+        "SPQR",
+        "QPRS",
+        "QSPR",
+        "RSQP"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "This begins with a concern before introducing the proposed outdoor session and leaves the proposal after the solution.",
+        "Q introduces the proposal, but P refers to this concern before S has stated the concern.",
+        "Q introduces the outdoor proposal. S gives a concern about traffic. P describes the action taken to address it, and R concludes with approval after the change.",
+        "R depends on a previous change, so it cannot coherently begin the paragraph."
+      ],
+      "rationale": "A. Incorrect. This begins with a concern before introducing the proposed outdoor session and leaves the proposal after the solution.\n\nB. Incorrect. Q introduces the proposal, but P refers to this concern before S has stated the concern.\n\nC. Correct. Q introduces the outdoor proposal. S gives a concern about traffic. P describes the action taken to address it, and R concludes with approval after the change.\n\nD. Incorrect. R depends on a previous change, so it cannot coherently begin the paragraph.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-e20",
+      "chapterId": "english-comprehension",
+      "topicId": "reading-comprehension",
+      "objective": "Apply specific eligibility and timing rules jointly from a short notice",
+      "difficulty": "medium",
+      "text": "Read the notice: “At the costume workshop, visitors may bring used fabric for repair on Wednesdays. On Saturdays, the workshop accepts only unused material for donation. Each visitor must book a time slot before arriving.” Which visitor follows all the rules?",
+      "options": [
+        "A visitor who brings a damaged scarf for repair on Saturday after booking.",
+        "A visitor who brings unused fabric for donation on Saturday after booking.",
+        "A visitor who brings used fabric for repair on Wednesday without booking.",
+        "A visitor who brings unused material for donation on Saturday without booking."
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "A booking is not sufficient: Saturday accepts only unused material for donation, not damaged items for repair.",
+        "Saturday is the stated day for donating unused material, and this visitor has booked a slot. Both the purpose and the booking match the notice.",
+        "Wednesday is correct for repair, but every visitor must book before arriving.",
+        "The material and purpose are appropriate on Saturday, but the visitor has not booked a slot."
+      ],
+      "rationale": "A. Incorrect. A booking is not sufficient: Saturday accepts only unused material for donation, not damaged items for repair.\n\nB. Correct. Saturday is the stated day for donating unused material, and this visitor has booked a slot. Both the purpose and the booking match the notice.\n\nC. Incorrect. Wednesday is correct for repair, but every visitor must book before arriving.\n\nD. Incorrect. The material and purpose are appropriate on Saturday, but the visitor has not booked a slot.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-e21",
+      "chapterId": "english-vocabulary",
+      "topicId": "synonyms",
+      "objective": "Identify deliberate evasiveness expressed by prevaricate",
+      "difficulty": "difficult",
+      "text": "The witness began to prevaricate when asked whether he had signed the receipt. What is the closest meaning of prevaricate here?",
+      "options": [
+        "Avoid giving a direct, truthful answer",
+        "Explain the facts clearly",
+        "Change an answer after seeing new evidence",
+        "Repeat a statement word for word"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "To prevaricate is to speak evasively or avoid telling the truth directly. It fits a witness who avoids answering a straightforward question.",
+        "Explaining facts clearly is the opposite of speaking evasively.",
+        "Revising an answer after new evidence can be honest and does not necessarily involve evasion.",
+        "Repeating a statement exactly describes repetition, not evasion or avoidance of truth."
+      ],
+      "rationale": "A. Correct. To prevaricate is to speak evasively or avoid telling the truth directly. It fits a witness who avoids answering a straightforward question.\n\nB. Incorrect. Explaining facts clearly is the opposite of speaking evasively.\n\nC. Incorrect. Revising an answer after new evidence can be honest and does not necessarily involve evasion.\n\nD. Incorrect. Repeating a statement exactly describes repetition, not evasion or avoidance of truth.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-e22",
+      "chapterId": "english-grammar",
+      "topicId": "sentence-improvement",
+      "objective": "Repair illogical comparison between an attribute and a person",
+      "difficulty": "difficult",
+      "text": "Choose the revision that correctly compares the monthly rent of two flats: “The rent of the ground-floor flat is lower than the first-floor tenant.”",
+      "options": [
+        "The rent of the ground-floor flat is lower than the first-floor flat.",
+        "The ground-floor flat is lower than the rent of the first-floor flat.",
+        "The rent of the ground-floor flat is lower than that of the first-floor flat.",
+        "The rent of the ground-floor flat is lower than first-floor tenants."
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "This compares a rent, which is a payment amount, with a flat, which is the property itself.",
+        "This reverses the mismatch: it compares a flat to a payment amount.",
+        "That stands for the rent. Both sides of the comparison now refer to monthly rental amounts, so the sentence has the stated meaning.",
+        "Tenants are people, not rent amounts; the comparison remains logically mismatched."
+      ],
+      "rationale": "A. Incorrect. This compares a rent, which is a payment amount, with a flat, which is the property itself.\n\nB. Incorrect. This reverses the mismatch: it compares a flat to a payment amount.\n\nC. Correct. That stands for the rent. Both sides of the comparison now refer to monthly rental amounts, so the sentence has the stated meaning.\n\nD. Incorrect. Tenants are people, not rent amounts; the comparison remains logically mismatched.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-e23",
+      "chapterId": "english-grammar",
+      "topicId": "subjunctive",
+      "objective": "Recognise the base-form passive in a formal mandative clause",
+      "difficulty": "difficult",
+      "text": "Select the formal mandative form: “The panel recommended that the damaged documents ___ before cataloguing.”",
+      "options": [
+        "Are photographed",
+        "Be photographed",
+        "Were photographed",
+        "Being photographed"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Are photographed is ordinary present indicative. The question specifically asks for the formal mandative construction that expresses a recommendation.",
+        "After recommended that, the formal mandative construction uses the base verb. With the passive meaning, use be photographed, showing what the panel wants to happen.",
+        "Were photographed is past indicative and may describe a past event; it is not the requested formal mandative form.",
+        "Being photographed is a participial phrase, not a finite mandative clause in this sentence."
+      ],
+      "rationale": "A. Incorrect. Are photographed is ordinary present indicative. The question specifically asks for the formal mandative construction that expresses a recommendation.\n\nB. Correct. After recommended that, the formal mandative construction uses the base verb. With the passive meaning, use be photographed, showing what the panel wants to happen.\n\nC. Incorrect. Were photographed is past indicative and may describe a past event; it is not the requested formal mandative form.\n\nD. Incorrect. Being photographed is a participial phrase, not a finite mandative clause in this sentence.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-e24",
+      "chapterId": "english-comprehension",
+      "topicId": "reading-comprehension",
+      "objective": "Identify subtle change in narrator’s interpretation based on contrasting evidence",
+      "difficulty": "difficult",
+      "text": "Read: “At first I mistook the empty shelves for evidence that nobody used the village seed bank. Then the keeper showed me a notebook filled with recent loans. The shelves were empty because farmers had taken the seeds to plant, precisely as the bank intended.” What did the narrator recognise?",
+      "options": [
+        "The notebook was less reliable than the shelves.",
+        "The seed bank was intended to keep every seed permanently.",
+        "The farmers had borrowed seeds against the keeper’s wishes.",
+        "The same visible emptiness could indicate successful use rather than neglect."
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "The narrator uses the recent loan entries to revise the first impression; the notebook is treated as useful evidence.",
+        "The passage explicitly says borrowing seeds to plant them was the bank’s intended purpose.",
+        "The loans were consistent with the bank’s purpose, and the passage does not indicate disapproval.",
+        "The narrator initially interpreted empty shelves as neglect. The loan records revealed that the seeds had been borrowed for their intended use, so the same observation actually pointed to success."
+      ],
+      "rationale": "A. Incorrect. The narrator uses the recent loan entries to revise the first impression; the notebook is treated as useful evidence.\n\nB. Incorrect. The passage explicitly says borrowing seeds to plant them was the bank’s intended purpose.\n\nC. Incorrect. The loans were consistent with the bank’s purpose, and the passage does not indicate disapproval.\n\nD. Correct. The narrator initially interpreted empty shelves as neglect. The loan records revealed that the seeds had been borrowed for their intended use, so the same observation actually pointed to success.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-e25",
+      "chapterId": "english-comprehension",
+      "topicId": "cloze-test",
+      "objective": "Use qualify to limit a broad claim without rejecting it completely",
+      "difficulty": "difficult",
+      "text": "Complete the passage: “The new results did not overturn the earlier conclusion. They did, however, show that the conclusion applied only under low humidity. The researchers therefore had to ___ their original claim.”",
+      "options": [
+        "Qualify",
+        "Fabricate",
+        "Reiterate",
+        "Repudiate"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Qualify a claim means add a condition or limit its scope. The researchers still accept the earlier conclusion, but only under low humidity.",
+        "Fabricate means invent falsely. The passage describes new evidence and a justified restriction, not dishonesty.",
+        "Reiterate means state again. Simply repeating the original claim would ignore its newly established limitation.",
+        "Repudiate means reject or disown. The passage explicitly says that the new results did not overturn the earlier conclusion."
+      ],
+      "rationale": "A. Correct. Qualify a claim means add a condition or limit its scope. The researchers still accept the earlier conclusion, but only under low humidity.\n\nB. Incorrect. Fabricate means invent falsely. The passage describes new evidence and a justified restriction, not dishonesty.\n\nC. Incorrect. Reiterate means state again. Simply repeating the original claim would ignore its newly established limitation.\n\nD. Incorrect. Repudiate means reject or disown. The passage explicitly says that the new results did not overturn the earlier conclusion.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    }
+  ],
+  "mocks": [],
+  "candidateReview": {
+    "status": "independent-content-review-pass-publication-pending",
+    "profileId": "cgl-2026-tier1",
+    "targetMockId": "cgl-2026-tier1-mock-01",
+    "targetSection": "English Comprehension",
+    "sectionPosition": 4,
+    "questionPositions": "76–100",
+    "fullMockRequiredQuestions": 100,
+    "reviewedAgainstMain": "5c0ac75130dff773020870b22119232aba7d7eaa",
+    "officialNotice": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=25",
+    "officialSyllabus": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31",
+    "officialPattern": "100 questions, four parts of 25; total 200 marks, 60 minutes with four 15-minute sectional timers; +2 correct, −0.5 incorrect, zero blank. English Comprehension uses English. Scribe accommodation not simulated. Difficulty mix is editorial and not an official SSC weight.",
+    "difficulty": {
+      "easy": 10,
+      "medium": 10,
+      "difficult": 5
+    },
+    "answerPositions": {
+      "A": 7,
+      "B": 6,
+      "C": 6,
+      "D": 6
+    },
+    "answerKey": "DACBBDCADBCAADCBDACBACBDA",
+    "contentReview": "Independent reviewer verified the 24 unaltered questions and the exact R2 e17 replacement, including 25/25 answer keys, all 100 option-specific rationales, language, difficulty and unique objectives within the reviewed corpus. Initial e17 tested let-us reported suggestions and was held due to a legacy objective collision (GovPrep CGL26-B13-P-071); the replacement tests need not have for an unnecessarily completed action. The original held item is not included. The reviewer confirmed R2 against standard grammar and prior modules.",
+    "reviewScope": [
+      "20 active SSC arithmetic questions at actual main 5c0ac75130dff773020870b22119232aba7d7eaa; no active English question existed in that catalog.",
+      "20 evidence-only Quant arithmetic P02 candidate questions at 94d17c3a137e2b6ea84c196fb701a9be8e85cff3, evidence blob b73f36636302faa709d2a0a9ea50b2601f325cb5; all Quant.",
+      "20 evidence-only reasoning candidate questions at 6741481745905ee86379b2cd24cbda1eff83839e, evidence blob 49c7f6d58c9ccafecd6997dccc6463ec2e376d93; all Reasoning.",
+      "456 accessible English records (not necessarily unique): 342 structured records, 20 compact CGL entries, 84 chapter rows, seven demonstration entries from GovPrep main facae98ae06984311abc2ae496ab9b10ec4147e7, and three extra GovPrep PR #62 English stems.",
+      "Current main SSC social controlled English bank and editorial word/grammar objectives, no user-specific social data. No exact normalized text match or equivalent tested objective observed for final questions within checked scope."
+    ],
+    "scopeLimit": "Not a claim of exhaustive unknown branch, dynamic item or nursing GK review. No PYQ or official-question claim. Complete full-mock review, current-base corpus deduplication, practice/mock exclusivity, immutable history and verified deployment remain required.",
+    "publicationRequirements": [
+      "Keep each reviewed flag false until coordinated final release review of complete 100-question paper and validation against current bank and candidates.",
+      "Keep mock separate from practice, no active website question count, no public live attempt before mock architecture and all release gates pass."
+    ]
+  }
+}
