@@ -1,0 +1,20 @@
+# NORCET Mains 011 — exact source release review
+
+Status: independently reviewed and eligible for a proposed active-source release. Publication and count remain pending full CI, coordinated merge, and canonical deployment readback.
+
+- Proposed new path: `Mock-Tests/NORCET-Mains-Test-Series-011-160.md`.
+- Exact source SHA-256: `1106dc4700d8fc66b256e496fa22bc382474364893d5dd71793b1bfe4d04eb2c`.
+- Current parser source `website/quiz.js` blob `df43d037a73a384a999168b0c00ca9f788f9d8e6`: 160/160 accepted, zero rejected; scoring signature `3a62ac7d-160`, source fingerprint `ccb7b4c8-239935`; all 160 stems/options/keys and metadata match the exact reviewed composite.
+- Final candidate branch `dot/mains011-candidates-20261228`, exact commit `b646eabdcce8e40852c5ee9d487b3a84bea0e58f`, `Evidence/NORCET-Mains-011/20261228-candidates/Final-Composite-Section-Order-Proposal-R3.json`, blob `c8510264b29ed1794b6c05e77b64070ae13ed69c`.
+- Final cross-cue/retained-scope proof blob `bc729220c749d6890621498140222063849eac7c`: Q112 wrong options no shared interval, unchanged correct key; Q86 referral decisions distinct official CG183 1.4.10 vs1.4.11.
+- Original candidate 160 and versioned source-selection/refinement history remain on candidate branch. Final composite preserves all original identities and exact selected-source blobs plus ordered question positions, permutations, source citations and explanations. The optional Q003 visual variant is **not activated**; the independently approved text-only version is retained once.
+
+## Editorial and duplicate review
+
+- 160 original nursing questions across all 35 nursing curriculum chapter scopes, with no general knowledge/aptitude and no purported official PYQs. All 640 options have individual plain-English explanations; 160 authoritative source citations.
+- Editorial difficulty 48 Easy / 80 Medium / 32 Difficult. Every 40-question section has 12 Easy / 20 Medium / 8 Difficult and ten correct answer keys in each of A/B/C/D. This is an editorial distribution, not official weightage.
+- Independent clinical/primary-source review passed for all 160; 30 later overlapping objectives were replaced after review, all 30 replacement keys reviewed separately, and all nine subsequent clinical/source refinements passed. Earlier candidate replacements and rejected alternatives remain retained only as evidence.
+- Exact active/archive keyed screening: authorized current board artifact `18043373147`, source commit `06024b5a3f09821c408798446bedbe7ce71895ca`, SHA-256 `2bd7e4ce9d2bdcf62b8ddf5831b5361cbeecea5a78a11d9bcc786716604ac695`; 38,229 structured bank items plus 2,400 raw Mains active/archive questions (40,629 keyed occurrences). Current main `6cb2223d420b411b7a5126d5bf4b1e6187d115d2` differs only by verified notes-only, social and website/vendor changes; no new scoring stems. Independent exact R2 whole-paper screened against 3,768 external retained/held/peer records as well, all 160 nearest objective review and targeted matches for new slots. No unresolved hard duplicate found. R3 only removes two wrong distractor intervals, so no new assessed objective, stem or key.
+- Intra-paper and exact permutation check passed: 160 distinct stems/IDs, zero full correct answer phrase matching another stem, all 160 source/stem/options/rationale/order/key fields match selected evidence, 35 chapter scopes and section/key distribution confirmed.
+- Exam profile: [AIIMS NORCET-11 Notice 103/2026, page 11](https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf#page=11): 160 nursing questions, 180 minutes, four sequential 45-minute sections of 40, +1 correct/−1/3 wrong/zero unanswered. Strict simulator matches official section locking; flexible practice remains a separate mode. No source claim or official subject percentage invented.
+- Existing Mains 001–010 source paths, manifest digests, archived versions and saved attempts unchanged. Only the new canonical path and digest are proposed for the master series; expected canonical unique count 37,899 (+160 from 37,739) after verification, not yet live.

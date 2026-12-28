@@ -1,81 +1,28 @@
-# SarkariPe Nursing — Instagram publisher playbook
+# SarkariPe Nursing — permanent Instagram publishing rules
 
-This repository-local playbook is the source of truth for the automatic
-Instagram carousel workflow. Read it and [README.md](README.md) before
-changing the publisher. It is a portable instruction document, not an
-installed ChatGPT skill or a replacement for executable validation.
+Publish only to verified @sarkaripe.nursing via official Meta Graph API. No paid model, scheduler or service.
 
-## 1. Account, schedule and cost
-
-- Only publish to **@sarkaripe.nursing**, verified by the official Meta Graph
-  API immediately before every live publication; never select a different account.
-- Publish five carousels daily at **06:00, 11:00, 14:00, 18:00, 22:00 IST**
-  (Asia/Kolkata). The existing GitHub Actions cron expressions in UTC are
-  `30 0 * * *`, `30 5 * * *`, `30 8 * * *`, `30 12 * * *`,
-  `30 16 * * *`. GitHub's scheduler is best effort; skip executions more
-  than 90 minutes late. Do not create an additional scheduler or publish
-  duplicate review drafts.
-- Use the existing verified Meta authorization and GitHub Actions, public
-  temporary JPEG hosting, Python, Pillow, Inkscape and Inter. No paid
-  credits, AI API, image service, paid scheduler or ChatGPT subscription
-  is needed by the scheduled job. Do not provision paid services.
-- No interactive approval is needed for established scheduled posts after
-  the verified test gate. Do not dispatch an extra live test or change
-  credentials for a routine content or design revision.
-
-## 2. Carousel and brand
-
-Preserve the established premium sky-blue theme on every carousel:
-1080×1350 portrait JPEGs, identical background treatment, margins,
-typography, header and footer. Use the official open-book logo from the
-SarkariPe site, wordmark with **Pe in blue**, and Instagram icon plus
-**@sarkaripe.nursing** on every slide. Use deeper-blue answer panels and a
-mint correct-answer highlight. Keep badges compact and legible; don't
-crowd question text or obscure options. No unrelated rebranding.
-
-Each post has exactly six slides. Never put the scheduled posting time on artwork or in the public caption.
-
-### Permanent slot-specific content rules
-
-| IST | Required format | Current implementation |
+| IST | Format | UTC |
 | --- | --- | --- |
-| 06:00 | Easy-first nursing MCQ practice (approximately 2 Easy : 1 Medium). | Enabled |
-| 11:00 | Image-based nursing questions with original, clinically checked educational diagrams; no copied competitor assets or recordings. | Enabled: reviewed original instrument diagrams, one diagram question per carousel |
-| 14:00 | Pure visual nursing concept lesson, plain English, five original teaching cards, no MCQs. | Enabled |
-| 18:00 | Easy-focused MCQ practice, approximately 2 Easy : 1 Medium. | Enabled |
-| 22:00 | Verified previous-year NORCET / government staff nurse Easy or Medium practice only; retain official paper and final key evidence. | Enabled: verified national first, exact active Kerala PSC state fallback |
+| 06:00 | Five concept teaching cards + promo; reserve distinct 07 quiz | 00:30 |
+| 07:00 | Paired 15-second MCQ Reel on verified 06 topic | 01:30 |
+| 13:00 | Five original visual teaching cards + promo | 07:30 |
+| 18:00 | Five detailed revision cards + promo | 12:30 |
+| 20:00 | Original source-reviewed Easy nursing MCQ Reel | 14:30 |
+| 22:00 | Animated concept Reel, original gentle focus instrumental | 16:30 |
 
-The 11:00 diagram must be original or explicitly licensed for this use, clinically checked, legible, and must not disclose the answer on the question slide. Keep source and asset identity in the audit ledger. For the 22:00 verified past-exam mode, use only independently worded source-matched questions with the official paper and final key evidence, never a competitor video or reported recall as proof.
+Asia/Kolkata daily. The six-slot schedule supersedes the historical 06/11/14/18/22 carousel routine and single 20:15 Reel proposal. No backfill or extra tests; live carousel test dispatch is removed and the legacy CLI hard-fails. Existing verified bootstrap must remain; no recreation. Historical ledger entries and approved inventories stay intact. The 06 and 07 windows are 45 minutes; other slots 90 minutes. Native cron best effort; owner-locked #800 carousel recover YYYY-MM-DD HH and #820 reel-recover YYYY-MM-DD HH only for current eligible slot, fresh <=10 min; no occupied-slot replay. Preserve shared sarkaripe-instagram-publisher lock, pause variables, verified bootstrap, exact account/quota, immutable shared used IDs/stems, durable write-ahead publishing intent, single API publish, exact permalink and no blind retry.
 
-Never silently substitute generic content at 11:00 or 22:00. If the required verified images or authentic past-paper material run out, stop the slot and report the gap. Do not imply historical provenance of original or reported/recall practice.
+## Content and artwork
+- Three carousels: 06 clear concept, 13 original clinical diagram-led concept, 18 detailed revision with application and takeaway. Five teaching cards + sixth promotional card. Approved 1080x1350 sky-blue theme, original logo, Inter, footer and handle. Use exact visible top label `NORCET • Staff Nurse` on every teaching/promo slide and Reel including cover; generic exam-preparation label, never a historical PYQ claim. No posting time, copied illustrations, invented provenance or generic substitution. Include exact official/primary sources, easy plain English; use authenticated independently adapted past-question material when relevant and only with official question paper and final key. Related practice is never called a verified PYQ.
+- Three Reels: 07 linked to the same-day successfully published 06 concept; distinct reviewed question reserved before carousel publish; never substitute unrelated question. 20 original Easy theory or image-based question; 15 seconds to answer, reveal with rationale, 27 seconds total. 22 distinct animated source-reviewed concept, five 9s teaching steps + 5s promotion, 50s total. 1080x1920 H264/AAC, original soft tonal accompaniment, clear ticks on quiz only, no sampled/borrowed music. Custom branded cover. Never disclose answer before reveal.
+- Promo: free mocks, daily streak, save/share/follow, link in bio, sarkaripe.pages.dev and t.me/sarkaripenursing. Counts only from fresh verified metrics. No copyrighted competitor assets.
+- Preserve all previous question and lesson IDs. Exact and near-duplicate stem guard across all published/reserved question content, including paired reservations. Lesson IDs unique across educational formats. Never rewrite evidence or recycle exhausted material. Monitor reserve warnings below three eligible slots; replenish with independent source checks before exhaustion. Prior 20 concepts, 20 original diagrams and 37 verified PYQ adaptations retained for reviewed future uses, not silently published in old slots.
+- No production secrets in previews. Validate exact code, real artifacts, all CI; no PR/push preview publication. Temporary media refs separate from main, [CF-Pages-Skip], no forced Git updates. Exact checkout of current main and recovery freshness are rechecked before intent. All new confirmed media require verified permalink before cleanup or subsequent publication; the three previously verified historical carousel media/permalink pairs are pinned exactly rather than broadly grandfathered. A confirmed pre-intent failure is still occupied and is never automatically retried. Ambiguous intent or unverified permalink requires inspection, never another publish.
 
-### Standard question carousel (06:00/11:00/18:00/22:00)
+## Retained operational and editorial safeguards
 
-Three different questions:
-
-| Slide | Content |
-| --- | --- |
-| 1 | Q1: four A/B/C/D options, no answer disclosed |
-| 2 | Q1 answer, simple-English explanation and memorable takeaway |
-| 3 | Q2: four A/B/C/D options, no answer disclosed |
-| 4 | Q2 answer, simple-English explanation and memorable takeaway |
-| 5 | Q3: easy unanswered comment challenge, with brand promotion |
-| 6 | Dedicated promotion: free practice, verified count when fresh, daily streaks, save/share and links |
-
-For question carousels, neither the challenge nor the promotional slide may reveal Q3's answer, highlight the correct
-option or provide an answer clue in the caption. Display “Your turn!
-Comment Q3: A, B, C or D.” and encourage users to share and save the post
-for future revision. Include a prominent “Follow us” visual button with
-Instagram icon and directional upward-right arrow. The image is static:
-the button/arrow is a visual prompt, not a clickable or animated control.
-Retain the logo and handle, **sarkaripe.pages.dev** (link in bio), and
-**t.me/sarkaripenursing**. Mention only verified platform benefits or
-statistics; never invent a question count, mock count or promotion.
-Prioritize readability over adding decorative elements.
-
-At 11:00 slide 1 is an original diagram question, and slide 2 explains it. The remaining cards use the standard quiz format, with Q3 Easy. At 22:00 all three questions are authenticated independent adaptations, with the exam/paper and exact source item in the caption and official paper/final key links. National nursing officer papers are prioritized; Kerala PSC is an explicitly named state-level fallback, not NORCET.
-
-For 14:00 concept lessons, slides 1–5 teach one important topic through original labelled flow diagrams and short explanations, with a memory takeaway. Slide 6 uses the same generic site promo and save/share CTA. No options, answer clues, MCQ challenge, alleged PYQ labels or posting time. Each concept must have an exact authoritative source URL in the caption and ledger. Use `concept_lessons.py` stable IDs and preserve old reservations; no repeated topic IDs or automatic recycling.
+The following preserved details apply to current formats where relevant. Any historical question-carousel layout, time, or inventory is offline only; the six-slot table above prevails.
 
 ## 3. Question eligibility, difficulty and source labels
 
@@ -91,7 +38,7 @@ Every question and answer card includes a compact difficulty badge:
 green Easy, amber Medium, or rose Difficult. Read explicit question
 metadata only; normalize explicitly labelled Hard to Difficult. Reject
 unclassified or contradictory labels; do not reclassify to fill a quota.
-Current three-question practice pattern is two Easy and one Medium; Q3 is
+Historical three-question practice pattern is two Easy and one Medium; Q3 is
 always Easy, and the concept slot contributes no questions to the ratio.
 No difficult items are selected automatically. A missed slot does not
 justify an extra post. Fail closed if required unused content or a fitting
@@ -102,7 +49,7 @@ NORCET session/year or other staff nurse exam where available, and qualify
 independent adaptations as **Source-based** or **Recall-based** as
 appropriate. Do not claim an exam number/year if the evidence doesn't
 establish it. For original questions use **NORCET-style practice**, explicitly
-not PYQ. Do not claim exact official exam wording. For the dedicated 22:00 slot, only an independently checked official paper AND matching final answer key may justify a genuine previous-year label; exclude withdrawn/invalid questions and keep exam/year blank when not established, with no PYQ claim otherwise. Preserve question ID,
+not PYQ. Do not claim exact official exam wording. For historically dedicated verified-PYQ formats and future authenticated use, only an independently checked official paper AND matching final answer key may justify a genuine previous-year label; exclude withdrawn/invalid questions and keep exam/year blank when not established, with no PYQ claim otherwise. Preserve question ID,
 source path and reference URLs in the audit ledger. Exclude held,
 unsupported, mismatched or unverified material.
 
@@ -151,7 +98,7 @@ and stems as well as close lexical duplicates; reject repeated questions
 within the same carousel. Reconstruct old stem text from current bank
 records when available. Never retry an ambiguous slot blindly.
 
-The concept pool has an independent stable `concept_id` recorded on reservation (including failed or ambiguous reservations); never mutate, delete or reuse a previously reserved ID. Monitor `CONCEPT_RESERVE_LOW` when fewer than three unused verified lessons remain, notify the maintainer/user and author reviewed distinct source-backed lessons before exhaustion. Never manufacture, shuffle or paraphrase old topics as new concepts. If no unused lesson exists, no publication. Keep evergreen reserve replenishment bounded to verified content and test every new card's fit.
+The concept pools have an independent stable `concept_id` recorded on reservation (including failed or ambiguous reservations); never mutate, delete or reuse a previously reserved ID. Monitor `CONCEPT_RESERVE_LOW` when fewer than three unused verified lessons remain, notify the maintainer/user and author reviewed distinct source-backed lessons before exhaustion. Never manufacture, shuffle or paraphrase old topics as new concepts. If no unused lesson exists, no publication. Keep evergreen reserve replenishment bounded to verified content and test every new card's fit.
 
 For reviewed diagram and verified PYQ reserves, monitor `IMAGE_RESERVE_LOW` (fewer than three unused diagrams) and `PYQ_RESERVE_LOW` (fewer than three complete eligible posts). Give advance warning, add reviewed distinct original diagrams or new independently checked official paper/key adaptations before exhaustion, preserve exact source pins, and never recycle. The national source-only adaptations are not new active website scoring entries.
 
@@ -202,7 +149,7 @@ Track implementation in:
 - `social_carousel/publisher.py` — selection, mix, deduplication, caption,
   state and official Instagram API.
 - `social_carousel/approved_template.py` — brand and image templates.
-- `social_carousel/concept_lessons.py` — 14:00 reviewed visual lessons, stable identity and finite inventory.
+- `social_carousel/concept_lessons.py` — historical reviewed visual lessons, stable identity and finite inventory.
 - `social_carousel/image_questions.py` — pinned exact original image sources and SVG assets.
 - `social_carousel/verified_pyq.py` — national-first authenticated paper and final key adaptations.
 - `social_carousel/verify_daily.py` and `test_publisher.py` — readiness
@@ -212,8 +159,24 @@ Track implementation in:
 Work only on scoped publisher files; preserve concurrent work, study
 automations, website features and configuration. Review current main and
 any relevant PR comments. Use a separate branch, review diff, run unit
-tests and ten-day full-bank dry-run validation, then require all applicable
+tests and retained ten-day full-bank dry-run validation plus current educational and Reel previews, then require all applicable
 CI checks and current-head review before merging. Do not activate a new
 publication, change the existing schedule or alter credentials for a
 content-only change. Report any failed gate and never bypass safeguards.
 
+
+All future lesson and question explanations use short beginner-friendly plain (layman) English sentences; explain unavoidable medical jargon, never use Hinglish, and retain clinical accuracy and source evidence. This applies equally to Reel text/captions and carousel cards/captions.
+
+
+### Optional source-bound Gemini generation
+Follow the Gemini section in [SKILL.md](SKILL.md). Only the 07 and 20 original MCQ Reels use AI-drafted wording when enabled. Preserve source binding, exact answer choices, original shared reservation and both stem hashes; no AI-generated clinical facts or PYQ claims. The six-slot schedule, exact approved carousel/Reel templates, verified bootstrap and live authorization remain unchanged. The separate manual workflow runs only a read-only Gemini preview.
+
+
+#### Quota fallback and plain-English teaching contract
+An HTTP 429 (or other recognized transient API failure) during either generation or independent review may use at most one alternate allowlisted model call across the entire question. No more than three API attempts per question. An unavailable credential, exhausted provider quota, repeated failure, unsupported content, or overflow falls back to the **same eligible reviewed question** and keeps its key, source ID and scheduled slot; read-only acceptance fails instead of claiming successful AI. The regular reservation, duplicate protection, quota verification, render, and write-ahead publication gates still apply. No forced publication if the reviewed reserve is exhausted or Instagram itself is unavailable.
+
+For all MCQ and concept explanations, follow the plain-language teaching contract in SKILL.md: simple sentences; define essential medical terms; explain meaning, why, and how with source-supported details; use the existing available space as fully as useful without crowding, filler, invented claims, or loss of qualifiers. Review plain-language clarity and reasoning separately from clinical/source fidelity. For concepts use the existing reviewed lesson inventory and actual layout fit; no live Gemini rewrite of the concept reserve without separately verified integration.
+
+
+### Easy practice only: approved live MCQ engagement labels
+The original scheduled 07 and 20 MCQ Reels use **only explicitly classified Easy** reviewed fact IDs, including the morning concept's reserved paired question. Never re-label Medium/Difficult/Unclassified content as Easy, never substitute an unrelated pair, and fail closed with a reserve warning if no eligible unused Easy item remains. Retain the full Medium/other inventory and historical offline formats unchanged for editorial use. Top artwork keeps the exact `NORCET • Staff Nurse` brand label and subject/difficulty badge, with `NORCET-STYLE PRACTICE • 15 SEC` for original practice and a comment A/B/C/D prompt. Honest source labels only: `Previous Year Question` is reserved for material verified against the official exam paper and final key; do not add a PYQ claim to original or AI-reworded practice. Preserve every time slot, layout, ID, review and publication guard.

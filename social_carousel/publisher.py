@@ -17,8 +17,10 @@ from verified_pyq import ROWS as VERIFIED_ROWS, load_verified, verified_evidence
 
 ROOT=Path(__file__).resolve().parents[1]
 TZ=ZoneInfo("Asia/Kolkata")
-CRONS={"30 0 * * *":6,"30 5 * * *":11,"30 8 * * *":14,"30 12 * * *":18,"30 16 * * *":22}
+CRONS={"30 0 * * *":6,"30 7 * * *":13,"30 12 * * *":18}
 SLOTS=list(CRONS.values())
+# Historical formats retained for offline editorial validation only.
+LEGACY_SLOTS=(6,11,14,18,22)
 BRANCH="sarkaripe-social-publisher-state"
 ACCOUNT="sarkaripe.nursing"
 DEFAULT_API_VERSION="v25.0"
@@ -37,7 +39,7 @@ def slot_for(now,cron):
     if cron not in CRONS: raise ValueError("Unexpected schedule; no publishing.")
     h=CRONS[cron]
     target=now.replace(hour=h,minute=0,second=0,microsecond=0)
-    if not 0<=(now-target).total_seconds()<=90*60: raise ValueError("Outside the 90-minute scheduled delivery window.")
+    if not 0<=(now-target).total_seconds()<=(45 if h==6 else 90)*60: raise ValueError("Outside the scheduled delivery window.")
     return f"{target.date().isoformat()}-{h:02d}", h
 
 def existing_slot(data, slot):
@@ -90,7 +92,7 @@ def near_duplicate(a,b):
 
 def difficulty_plan(day,h):
     # Concept lessons are not MCQs. Practice is easy-first with Q3 Easy.
-    if h not in SLOTS: raise ValueError("Unknown scheduled slot.")
+    if h not in LEGACY_SLOTS: raise ValueError("Unknown historical practice slot.")
     return () if h==14 else ("Easy","Medium","Easy")
 
 class State:
@@ -303,7 +305,7 @@ def choose(bank,ledger,h,day,initial=None,verified=False,reserved=()):
     # Rotate chapters. Avoid a duplicate within one post and check all text fits the approved design.
     subjects=sorted({q.subject for q in candidates})
     if not subjects: raise RuntimeError("No unused eligible classified questions.")
-    offset=(day.toordinal()+SLOTS.index(h))%len(subjects)
+    offset=(day.toordinal()+LEGACY_SLOTS.index(h))%len(subjects)
     order=subjects[offset:]+subjects[:offset]
     # Prefer actual NORCET-attributed adaptations, then other exam
     # adaptations, then honestly labelled original NORCET-style practice.
@@ -352,8 +354,8 @@ def caption(questions,slot):
             "Telegram: https://t.me/sarkaripenursing\n\n"
             "#NORCET #AIIMSNORCET #StaffNurse #NursingOfficer #SarkariPeNursing")
 
-def prepare_slot(bank,ledger,h,day,root=ROOT):
-    """Return questions, artwork, caption, ledger metadata and preview evidence."""
+def prepare_legacy_slot(bank,ledger,h,day,root=ROOT):
+    """Offline validation of retained historical quiz/PYQ/image templates; never scheduled."""
     if h==14:
         lesson=choose_lesson(ledger)
         slides=render_lesson(lesson)
@@ -405,6 +407,41 @@ def prepare_slot(bank,ledger,h,day,root=ROOT):
               "evidence":[{"path":q.path,"exam":q.exam,"links":q.evidence,"difficulty":q.difficulty} for q in chosen]})
     return chosen,slides,cap,metadata,[q.__dict__ for q in chosen]
 
+def prepare_slot(bank,ledger,h,day,root=ROOT):
+    """Only the approved three educational carousel formats are live."""
+    if h not in SLOTS: raise ValueError("No active carousel at this hour.")
+    from education_schedule import prepare_education
+    promo=theme.promo(theme.SLIDE_COUNT,stats_for(day))
+    questions,slides,cap,metadata,evidence=prepare_education(bank,ledger,h,day,promo,near_duplicate,historical_stems,root)
+    if (questions or metadata.get("questions")!=[] or metadata.get("stems")!=[]
+            or len(slides)!=theme.SLIDE_COUNT or not all(im.size==(1080,1350) for im in slides)):
+        raise RuntimeError("Educational carousel must contain five teaching cards and promo, no scored MCQ.")
+    if metadata.get("content_mode")!={6:"concept",13:"image_concept",18:"revision"}[h]:
+        raise RuntimeError("Unexpected educational slot content type.")
+    identity=next((metadata.get(k) for k in ("concept_id","image_concept_id","revision_id") if metadata.get(k)),None)
+    prior_ids={entry.get(k) for entry in ledger["slots"].values() for k in
+               ("concept_id","image_concept_id","revision_id","concept_reel_id")}
+    if not identity or identity in prior_ids: raise RuntimeError("Educational lesson identity already used or missing.")
+    refs=metadata.get("evidence")
+    if not isinstance(refs,list) or not refs or any(not x.get("links") or any(not isinstance(u,str) or not u.startswith("https://") for u in x["links"]) for x in refs):
+        raise RuntimeError("Educational carousel lacks reviewed HTTPS evidence.")
+    if h==6:
+        from paired_topics import PAIRS
+        pair=next((q for q in bank if q.id==metadata.get("paired_question_id")),None)
+        held={v.get("paired_question_id") for v in ledger["slots"].values()}
+        held_hashes={v.get("paired_stem_hash") for v in ledger["slots"].values()}
+        held_stems={normalized_stem(v["paired_stem_text"]) for v in ledger["slots"].values() if v.get("paired_stem_text")}
+        history=historical_stems(ledger,bank)|held_stems|{normalized_stem(row["stem"]) for row in VERIFIED_ROWS}
+        if (pair is None or pair.id not in PAIRS.get(identity,()) or pair.difficulty!="Easy"
+                or pair.id in held or pair.stem_hash in held_hashes or pair.id in ledger["used_ids"]
+                or pair.stem_hash in ledger["used_stems"] or metadata.get("paired_stem_hash")!=pair.stem_hash
+                or normalized_stem(metadata.get("paired_stem_text",""))!=normalized_stem(pair.stem)
+                or any(near_duplicate(normalized_stem(pair.stem),old) for old in history)):
+            raise RuntimeError("Morning concept lacks a fresh reviewed paired Reel question.")
+    if not isinstance(cap,str) or not cap or len(cap)>2200:
+        raise RuntimeError("Educational carousel caption failed verification.")
+    return questions,slides,cap,metadata,evidence
+
 def write_media(slides,folder):
     if len(slides)!=theme.SLIDE_COUNT: raise RuntimeError("Expected exactly six carousel images.")
     folder.mkdir(parents=True,exist_ok=True)
@@ -415,6 +452,46 @@ def write_media(slides,folder):
         if im.size!=(1080,1350) or path.stat().st_size>8_000_000: raise RuntimeError("Invalid carousel image.")
         paths.append(path)
     return paths
+
+# Explicit migration pins checked against the durable ledger before six-slot cutover.
+LEGACY_VERIFIED_CAROUSELS={
+    "2026-12-28-06":("18137035277488796","https://www.instagram.com/p/DheOYyilVXD/"),
+    "2026-12-28-10":("18009036591040272","https://www.instagram.com/p/DhezKdQjcrW/"),
+    "2026-12-28-14":("18150761212587783","https://www.instagram.com/p/DhfFjBuD5ca/"),
+}
+def unresolved_publication(ledger):
+    for key,entry in ledger["slots"].items():
+        if entry.get("status")=="publishing": return True
+        if entry.get("status")!="published": continue
+        pair=(str(entry.get("media_id","")),entry.get("permalink"))
+        if LEGACY_VERIFIED_CAROUSELS.get(key)==pair: continue
+        kind="reel" if key.startswith("reel-") else "p"
+        if (entry.get("permalink_verified") is not True or not pair[0].isdigit()
+                or not isinstance(pair[1],str)
+                or not re.fullmatch(r"https://(?:www\.)?instagram\.com/"+kind+r"/[A-Za-z0-9_-]+/?",pair[1])):
+            return True
+    return False
+
+def check_carousel_checkout(root):
+    sha=os.environ.get("GITHUB_SHA","")
+    if (not re.fullmatch("[a-f0-9]{40}",sha) or run_git(root,"rev-parse","HEAD")!=sha
+            or run_git(root,"ls-remote","--heads","origin","refs/heads/main").split()[:1]!=[sha]):
+        raise RuntimeError("Carousel event did not check out exact current main.")
+
+def authorized_carousel(now):
+    if (os.environ.get("GITHUB_REF")!="refs/heads/main" or os.environ.get("GITHUB_RUN_ATTEMPT")!="1"
+            or os.environ.get("GITHUB_REPOSITORY")!="lazyinvestor1209/aiims-norcet-staff-nurse-resources"
+            or os.environ.get("GITHUB_REPOSITORY_ID")!="1471139370"):
+        raise RuntimeError("Unexpected carousel runner context.")
+    if os.environ.get("IG_PUBLISH_ENABLED","") not in ("","true"):
+        raise RuntimeError("Live carousel paused.")
+    event=os.environ.get("GITHUB_EVENT_NAME")
+    if event=="schedule": return slot_for(now,os.environ.get("IG_CRON",""))
+    if event=="issue_comment":
+        mode,h=event_mode(now)
+        if mode!="recover": raise RuntimeError("Probe cannot publish.")
+        return slot_for(now,next((c for c,hh in CRONS.items() if hh==h),None))
+    raise RuntimeError("Live carousel requires schedule or fresh owner recovery.")
 
 def main():
     ap=argparse.ArgumentParser()
@@ -427,6 +504,7 @@ def main():
     ap.add_argument("--date",type=dt.date.fromisoformat,default=None)
     opts=ap.parse_args(); now=dt.datetime.now(TZ)
     if sum((opts.verify_account,opts.dry_run,opts.publish_test))>1: raise RuntimeError("Choose exactly one run mode.")
+    if opts.publish_test: raise RuntimeError("Historical bootstrap already completed; new tests are disabled.")
     if opts.verify_account:
         if os.environ.get("GITHUB_EVENT_NAME")!="workflow_dispatch" or os.environ.get("GITHUB_REF")!="refs/heads/main":
             raise RuntimeError("Account verification requires manual dispatch on main.")
@@ -442,57 +520,38 @@ def main():
         (opts.output/"caption.txt").write_text(cap)
         (opts.output/"evidence.json").write_text(json.dumps(evidence,indent=2))
         print("Rendered 6 preview images; no account mutation."); return
-    if os.environ.get("GITHUB_REF")!="refs/heads/main": raise RuntimeError("Live publication requires main.")
-    event=os.environ.get("GITHUB_EVENT_NAME")
-    if opts.publish_test:
-        if event not in ("workflow_dispatch","push"): raise RuntimeError("Test publication requires manual dispatch or approved main integration push.")
-        slot,h=test_slot_for(now)
-    else:
-        if event not in ("schedule", "issue_comment"): raise RuntimeError("Live publication requires schedule, verified owner recovery or explicit test dispatch.")
-        if os.environ.get("IG_PUBLISH_ENABLED","") not in ("","true"):
-            print("Live scheduling paused; no account mutation."); return
-        if event=="issue_comment":
-            mode,hour=event_mode(now)
-            if mode!="recover": raise RuntimeError("Probe cannot publish.")
-            cron=next((c for c,h in CRONS.items() if h==hour),None)
-            slot,h=slot_for(now,cron)
-        else:
-            slot,h=slot_for(now,os.environ.get("IG_CRON",""))
-    if os.environ.get("GITHUB_RUN_ATTEMPT")!="1": raise RuntimeError("Reruns are blocked; use a new dispatch to reconcile a confirmed test.")
-    repo_name=os.environ.get("GITHUB_REPOSITORY","")
-    if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+",repo_name): raise RuntimeError("Invalid repository name.")
+    slot,h=authorized_carousel(now)
+    check_carousel_checkout(opts.root)
+    repo_name=os.environ["GITHUB_REPOSITORY"]
     state=State(opts.root)
     try:
-        if not opts.publish_test and not test_confirmed(state.data):
-            print("Live scheduling awaits a verified one-time test carousel; no account mutation."); return
-        if opts.publish_test and state.data.get("test_slot"):
-            prior=state.data["slots"][state.data["test_slot"]]
-            if prior["status"]!="published": raise RuntimeError("Prior test incomplete/ambiguous; reconcile manually.")
-            if not test_confirmed(state.data):
-                meta=connected_meta(); meta.verify()
-                prior.update(permalink=meta.verified_permalink(prior["media_id"]),test_verified=True)
-                state.save("Verify confirmed test carousel permalink")
-            print("Test already published; no duplicate. Post:",prior["permalink"]); return
+        if not test_confirmed(state.data):
+            raise RuntimeError("Historical verified carousel bootstrap missing; no new test allowed.")
+        if unresolved_publication(state.data):
+            raise RuntimeError("Prior ambiguous or unverified publication must be reconciled manually.")
         occupied=existing_slot(state.data,slot)
         if occupied is not None:
             prior=state.data["slots"][occupied]
             print(f"Slot {slot} covered by {occupied} ({prior['status']}); will not publish again.")
             if prior["status"]!="published": raise RuntimeError("Prior incomplete/ambiguous slot must be reconciled manually.")
             return
-        if any(entry["status"]=="publishing" for entry in state.data["slots"].values()):
-            raise RuntimeError("Prior ambiguous publication must be reconciled manually.")
         meta=connected_meta(); user=meta.verify(); meta.verify_quota(user)
         print("Verified exact Instagram account @"+ACCOUNT+" before publication.")
         chosen,images,cap,metadata,_=prepare_slot(bank,state.data,h,now.date(),root=opts.root)
-        entry={"status":"reserved",**metadata,"caption":cap}
+        if authorized_carousel(dt.datetime.now(TZ))!=(slot,h): raise RuntimeError("Carousel authorization changed before reservation.")
+        check_carousel_checkout(opts.root)
+        entry={"status":"reserved",**metadata,"caption":cap,"permalink_verified":False}
         state.data["slots"][slot]=entry
-        if opts.publish_test: state.data["test_slot"]=slot
         if chosen: remember_questions(state.data,chosen,bank)
         state.save("Reserve "+slot+" before sending media")
         hosted=TemporaryMedia(opts.root,slot,images)
+        entry.update(media_ref=hosted.ref,media_commit=hosted.commit)
+        state.save("Record exact temporary carousel media ref "+slot)
         urls=[f"https://raw.githubusercontent.com/{repo_name}/{hosted.commit}/{i}.jpg" for i in range(1,theme.SLIDE_COUNT+1)]
         validate_public_images(urls)
         container=meta.build(user,urls,cap)
+        if authorized_carousel(dt.datetime.now(TZ))!=(slot,h): raise RuntimeError("Carousel authorization changed before publish intent.")
+        check_carousel_checkout(opts.root)
         # Durable write-ahead intent is mandatory before the only media_publish call.
         entry.update(status="publishing",creation_id=container,media_ref=hosted.ref)
         state.save("Record " + slot + " publish intent")
@@ -500,22 +559,12 @@ def main():
         entry.update(status="published",media_id=media_id)
         state.save("Record confirmed Instagram media " + slot)
         print(f"Published {slot}; Instagram media ID {media_id}.")
+        permalink=meta.verified_permalink(media_id)
+        entry.update(permalink=permalink,permalink_verified=True)
+        state.save("Verify Instagram carousel permalink "+slot)
+        print("Post:",permalink)
         try: hosted.remove_confirmed()
-        except RuntimeError: print("Publish confirmed; temporary media ref cleanup failed.")
-        try:
-            permalink=meta.verified_permalink(media_id)
-            entry["permalink"]=permalink
-            if opts.publish_test: entry["test_verified"]=True
-            state.save("Verify Instagram carousel permalink "+slot)
-            print("Post:",permalink)
-            if opts.publish_test:
-                if os.environ.get("IG_PUBLISH_ENABLED","") in ("","true"):
-                    print("One-time test verified. All five daily scheduled slots are enabled.")
-                else:
-                    print("One-time test verified. Scheduled slots are explicitly paused by IG_PUBLISH_ENABLED.")
-        except RuntimeError:
-            print("Media ID confirmed; permalink lookup unavailable.")
-            if opts.publish_test: raise RuntimeError("Test published but not yet verified; scheduling remains gated.") from None
+        except RuntimeError: print("Verified publication; temporary media cleanup failed.")
     finally: state.close()
 
 if __name__=="__main__":

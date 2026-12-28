@@ -1,6 +1,6 @@
 # Lifespan developmental psychology — 24 original MCQs
 
-**Original practice | Cycle 02.** Original practice. 9 Easy / 9 Medium / 6 Difficult, 96 Roman Hinglish rationales. Educational frameworks, not rigid diagnoses or compulsory life milestones. Curriculum-based priority.
+**Original practice | Cycle 02.** Original practice. 9 Easy / 9 Medium / 6 Difficult, 96 plain-English option rationales. Educational frameworks, not rigid diagnoses or compulsory life milestones. Curriculum-based priority.
 
 ### Q1. Which description represents a continuous view of psychological development?
 
@@ -11,17 +11,17 @@
 - **C.** Complete absence of change after birth
 - **D.** Identical abilities at every age
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Gradual accumulation of changes over time**
 
-**A. Correct:** Continuous development mein skills dheere dheere change hoti hain. Jaise vocabulary mein naye words gradually add hote hain, har change ke liye sudden stage transition zaroori nahi hai.
+**A. Correct:** Continuous development involves gradual changes in skills, such as adding new words to vocabulary over time. Not every change requires a sudden transition between stages.
 
-**B. Incorrect:** Distinct stages wala explanation discontinuous model ko represent karta hai.
+**B. Incorrect:** Distinct stages describe a discontinuous model of development.
 
-**C. Incorrect:** Birth ke baad bhi psychological abilities change hoti hain. Development prenatal period tak limited nahi hai.
+**C. Incorrect:** Psychological abilities continue changing after birth. Development is not limited to the prenatal period.
 
-**D. Incorrect:** Different ages par abilities badalti hain. Continuous model ka matlab abilities identical rehna nahi hai.
+**D. Incorrect:** Abilities vary at different ages. Continuous development does not mean abilities remain identical.
 
 **Exam clue:** Continuous means gradual.
 
@@ -42,17 +42,17 @@
 - **C.** Psychosexual drive alone
 - **D.** Population migration
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Cognitive development**
 
-**A. Incorrect:** Physical growth body size aur maturation se related hai. Reasoning ka measurement body growth ka direct measure nahi hai.
+**A. Incorrect:** Physical growth concerns body size and maturation. Reasoning ability is not a direct measurement of body growth.
 
-**B. Correct:** Cognitive development mein thinking, reasoning aur information processing ke changes study hote hain. Adult reasoning measure karna isi domain ka example hai.
+**B. Correct:** Cognitive development involves changes in thinking, reasoning and processing information. Measuring adult reasoning studies this domain.
 
-**C. Incorrect:** Psychosexual drive ek specific theoretical idea hai. Reasoning ko sirf usse define nahi karte.
+**C. Incorrect:** Psychosexual drive is a specific theoretical concept. It does not alone define reasoning.
 
-**D. Incorrect:** Migration geographical movement hai. Individual reasoning mein change isse alag hai.
+**D. Incorrect:** Migration is movement between geographical places, not changing reasoning ability.
 
 **Exam clue:** Reasoning belongs to cognition.
 
@@ -73,17 +73,17 @@
 - **C.** Development continues through adulthood and later life
 - **D.** All adults follow an identical developmental path
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Development continues through adulthood and later life**
 
-**A. Incorrect:** Puberty important transition hai, lekin psychological development ka end nahi hai.
+**A. Incorrect:** Puberty is an important transition, but does not mark the end of psychological development.
 
-**B. Incorrect:** Cognitive aur psychosocial changes bhi development ka part hain.
+**B. Incorrect:** Development also includes cognitive and psychosocial changes, not only physical growth.
 
-**C. Correct:** Adulthood mein bhi roles, thinking aur relationships change hote hain. Nurse ko older adult ko bhi learning aur adjustment ki capacity wala individual samajhna chahiye.
+**C. Correct:** Roles, thinking and relationships can change throughout adulthood. Older adults still have the capacity to learn and adapt.
 
-**D. Incorrect:** Individual experience aur context alag hain. Har adult ka path ek jaisa hona zaroori nahi hai.
+**D. Incorrect:** Individual experience and circumstances differ. Adult developmental paths need not be identical.
 
 **Exam clue:** Development is lifelong.
 
@@ -104,17 +104,17 @@
 - **C.** Acquiring object permanence
 - **D.** Forming close committed relationships
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Forming close committed relationships**
 
-**A. Incorrect:** Basic trust infancy stage ka task hai. Adult relationship task alag hai.
+**A. Incorrect:** Basic trust is associated with infancy in Erikson's framework, rather than adult relationships.
 
-**B. Incorrect:** Toilet control early childhood mein independence se related hai. Adult psychosocial challenge nahi hai.
+**B. Incorrect:** Toilet control relates to early childhood independence, rather than the early-adult psychosocial task.
 
-**C. Incorrect:** Object permanence Piaget ka infancy-related cognitive concept hai. Relationships ka task Erikson ne alag describe kiya.
+**C. Incorrect:** Object permanence is an infancy-related cognitive concept in Piaget's theory. Erikson's relationship task is separate.
 
-**D. Correct:** Erikson ke early adulthood model mein intimacy meaningful close relationships develop karna hai. Marriage compulsory nahi hai, supportive friendships bhi important ho sakti hain.
+**D. Correct:** In Erikson's early adulthood stage, intimacy involves meaningful close relationships. Marriage is not required; supportive friendships may also matter.
 
 **Exam clue:** Intimacy means meaningful connection.
 
@@ -135,17 +135,17 @@
 - **C.** Memorizing a list solely for a personal quiz
 - **D.** Testing whether an object exists when hidden
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Mentoring younger colleagues to support their future development**
 
-**A. Correct:** Generativity mein person next generation ki growth ya society ke future mein contribution karta hai. Junior colleagues ko mentor karna iska example hai, biological parent banna necessary nahi hai.
+**A. Correct:** Generativity means contributing to future generations or society's future. Mentoring junior colleagues is an example, without requiring biological parenthood.
 
-**B. Incorrect:** Younger people se contact avoid karna next generation ko support karne ka example nahi hai.
+**B. Incorrect:** Avoiding contact with younger people does not illustrate supporting the next generation.
 
-**C. Incorrect:** Personal quiz memorization learning activity hai. Future generation ko contribute karne ka goal nahi diya gaya.
+**C. Incorrect:** Memorizing material is a learning activity, but no contribution to future generations is described.
 
-**D. Incorrect:** Hidden object ka concept object permanence hai. Generativity adult contribution se related hai.
+**D. Incorrect:** Remembering a hidden object concerns object permanence, not adult generativity.
 
 **Exam clue:** Contribute beyond oneself.
 
@@ -166,17 +166,17 @@
 - **C.** Industry
 - **D.** Autonomy
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Ego integrity**
 
-**A. Incorrect:** Initiative preschool stage ke theoretical task se associated hai.
+**A. Incorrect:** Initiative is associated with the preschool stage in Erikson's framework.
 
-**B. Correct:** Ego integrity apni life ko meaning aur acceptance ke saath dekhna hai. Har decision perfect hona zaroori nahi hai, apne experiences ko realistically integrate karna important hai.
+**B. Correct:** Ego integrity involves reflecting on one's life with meaning and acceptance. It does not require every decision to have been perfect; it involves integrating experiences realistically.
 
-**C. Incorrect:** Industry school-age competence se related hai, late-life reflection se nahi.
+**C. Incorrect:** Industry concerns competence during the school years, not reflection in later life.
 
-**D. Incorrect:** Autonomy early childhood independence se connected hai. Final stage ego integrity versus despair hai.
+**D. Incorrect:** Autonomy involves independence in early childhood. The final stage is ego integrity versus despair.
 
 **Exam clue:** Late-life acceptance = integrity.
 
@@ -197,17 +197,17 @@
 - **C.** A trusted attachment figure from whom a child can explore and to whom the child can return
 - **D.** A guarantee that a child will never experience distress
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. A trusted attachment figure from whom a child can explore and to whom the child can return**
 
-**A. Incorrect:** Exploration prohibit karna secure base ka purpose nahi hai. Secure support exploration facilitate karta hai.
+**A. Incorrect:** Preventing exploration is not the purpose of a secure base. Trusted support helps a child explore.
 
-**B. Incorrect:** Vocabulary test language measure karta hai. Attachment vocabulary score se define nahi hota.
+**B. Incorrect:** Vocabulary testing measures language ability, not attachment.
 
-**C. Correct:** Trusted caregiver ki availability child ko explore karne mein support deti hai. Distress feel karne par child caregiver ke paas return kar sakta hai. Har moment distress-free hona necessary nahi hai.
+**C. Correct:** The availability of a trusted caregiver supports exploration. A distressed child can return to that person for comfort; security does not mean remaining distress-free at all times.
 
-**D. Incorrect:** Secure attachment mein bhi distress ho sakta hai. Support seek aur receive karne ka pattern important hai.
+**D. Incorrect:** Even securely attached children may feel distressed. How they seek and receive support matters.
 
 **Exam clue:** Support makes exploration possible.
 
@@ -228,17 +228,17 @@
 - **C.** Social class
 - **D.** Temperament
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Temperament**
 
-**A. Incorrect:** Criminal law prohibited conduct define karta hai. Early emotional style ka term nahi hai.
+**A. Incorrect:** Criminal law defines prohibited conduct, not early emotional response patterns.
 
-**B. Incorrect:** Formal operations Piaget ka abstract reasoning stage hai. Emotional reactivity ka definition nahi hai.
+**B. Incorrect:** Formal operations describe abstract reasoning in Piaget's framework, not emotional reactivity.
 
-**C. Incorrect:** Social class socioeconomic position describe karti hai. Temperament individual response pattern hai.
+**C. Incorrect:** Social class describes socioeconomic position, whereas temperament concerns individual response patterns.
 
-**D. Correct:** Temperament mein reaction intensity, adaptability aur regulation jaise early individual differences aate hain. In tendencies ko observe karna useful hai, par single reaction se permanent label nahi lagana chahiye.
+**D. Correct:** Temperament includes early differences in reaction intensity, adaptability and regulation. Observe these tendencies without assigning a fixed label from a single reaction.
 
 **Exam clue:** Temperament concerns response tendencies.
 
@@ -259,17 +259,17 @@
 - **C.** Drive reduction theory
 - **D.** Object permanence
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Socioemotional selectivity theory**
 
-**A. Correct:** Jab future time limited feel hota hai, toh person emotional meaning wale goals aur relationships prioritize kar sakta hai. Yeh age ke basis par compulsory behaviour nahi hai.
+**A. Correct:** When future time feels limited, people may prioritize emotionally meaningful goals and close relationships. This is not compulsory behaviour determined by age.
 
-**B. Incorrect:** Classical conditioning stimulus association ki learning explain karti hai. Future time perspective iska feature nahi hai.
+**B. Incorrect:** Classical conditioning explains learning through stimulus associations, not perceptions of future time.
 
-**C. Incorrect:** Drive reduction biological need aur motivation se related hai. Relationships ka time-horizon model alag hai.
+**C. Incorrect:** Drive reduction concerns biological needs and motivation. This relationship model focuses on time perspective instead.
 
-**D. Incorrect:** Object permanence hidden object ke continued existence ki understanding hai, adult social priorities ka theory nahi hai.
+**D. Incorrect:** Object permanence concerns understanding that hidden objects still exist, rather than adult social priorities.
 
 **Exam clue:** Time perspective shapes priorities.
 
@@ -290,17 +290,17 @@
 - **C.** Extinction
 - **D.** Generativity
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Assimilation**
 
-**A. Incorrect:** Accommodation mein schema modify hota hai. Yahan category rule unchanged hai.
+**A. Incorrect:** Accommodation changes a schema, or mental framework. The rule remains unchanged in this example.
 
-**B. Correct:** Assimilation mein new experience existing schema mein fit hota hai. Sparrow known bird category mein fit hua, isliye schema change karne ki need nahi padi.
+**B. Correct:** Assimilation means fitting a new experience into an existing mental category. The sparrow fits the bird category without changing its rule.
 
-**C. Incorrect:** Extinction conditioning mein learned response reduce hone se related hai. Category formation ka mechanism nahi hai.
+**C. Incorrect:** Extinction means a reduction in a learned conditioned response, not forming categories.
 
-**D. Incorrect:** Generativity adulthood mein future generations ko contribute karne ka concept hai.
+**D. Incorrect:** Generativity concerns contributions to future generations in adulthood.
 
 **Exam clue:** Fit information into the old schema.
 
@@ -321,17 +321,17 @@
 - **C.** Accommodation
 - **D.** Role strain
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Accommodation**
 
-**A. Incorrect:** Assimilation mein old schema retain hota hai. Is case mein rule itself change hua hai.
+**A. Incorrect:** Assimilation retains the prior framework. In this case the classification rule itself changes.
 
-**B. Incorrect:** Positive reinforcement rewarding consequence add karne se related hai. Reward ka example nahi diya hai.
+**B. Incorrect:** Positive reinforcement adds a rewarding consequence to increase behaviour. No reward is described.
 
-**C. Correct:** New information existing schema se match nahi karti, toh accommodation mein schema modify hota hai. Child ne flying animal aur bird ko same maanane wala rule revise kiya.
+**C. Correct:** Accommodation occurs when existing mental categories change to fit new information. The child revises the idea that every flying animal is a bird.
 
-**D. Incorrect:** Role strain ek social position ke multiple demands se related hai. Yeh cognitive classification issue hai.
+**D. Incorrect:** Role strain concerns multiple demands within a social position, not mental classification.
 
 **Exam clue:** Accommodation changes the schema.
 
@@ -352,17 +352,17 @@
 - **C.** Classical extinction
 - **D.** Equilibration
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Equilibration**
 
-**A. Incorrect:** Mobility social status mein change hai. Cognitive mismatch resolve karna status movement nahi hai.
+**A. Incorrect:** Mobility concerns shifts in social status. Resolving a mental mismatch is not a change of status.
 
-**B. Incorrect:** Observation learning ka source ho sakti hai, par question balance restore karne ka process pooch raha hai.
+**B. Incorrect:** Observation may support learning, but the question asks how cognitive balance is restored.
 
-**C. Incorrect:** Extinction conditioned response reduce hone ko describe karti hai. Schema organization iska focus nahi hai.
+**C. Incorrect:** Extinction involves reducing a conditioned response, not reorganizing a mental framework.
 
-**D. Correct:** Equilibration mein existing understanding aur new evidence ke mismatch ko resolve karke cognitive balance restore hota hai. Schema adjust hone ke baad learner examples coherently explain karta hai.
+**D. Correct:** Equilibration involves resolving mismatches between existing understanding and new evidence. The adjusted framework restores coherence and explains the examples more accurately.
 
 **Exam clue:** Restore cognitive balance.
 
@@ -383,17 +383,17 @@
 - **C.** Hypothetical deduction
 - **D.** Metacognitive planning
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Centration**
 
-**A. Correct:** Centration mein child ek noticeable feature par focus karta hai aur doosre relevant dimensions ignore kar sakta hai. Yahan length par focus hua, spacing aur item count consider nahi hua.
+**A. Correct:** Centration means focusing on one obvious feature while overlooking other relevant dimensions. The child focuses on row length and ignores spacing and item count.
 
-**B. Incorrect:** Reversibility transformation mentally reverse karne ki capacity hai. Yahan child woh demonstrate nahi kar raha.
+**B. Incorrect:** Reversibility means mentally undoing a transformation. The child does not demonstrate it here.
 
-**C. Incorrect:** Hypothetical deduction abstract possibilities ke reasoning se related hai. Single-feature focus different hai.
+**C. Incorrect:** Hypothetical deduction involves reasoning about abstract possibilities, rather than focusing only on a single feature.
 
-**D. Incorrect:** Metacognitive planning apni thinking plan aur monitor karna hai. Specific limitation centration hai.
+**D. Incorrect:** Metacognitive planning means planning and monitoring one's thinking. The specific limitation described is centration.
 
 **Exam clue:** One salient feature dominates judgment.
 
@@ -414,17 +414,17 @@
 - **C.** Egocentric perspective
 - **D.** Primary stress appraisal
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Mental reversibility**
 
-**A. Incorrect:** Object permanence hidden object ke existence ko samajhna hai. Yahan transformation reverse karna hai.
+**A. Incorrect:** Object permanence is understanding that a hidden object still exists. This example reverses a transformation.
 
-**B. Correct:** Reversibility mein person mentally imagine karta hai ki operation opposite direction mein perform karne par original condition kaise return hogi. Fold aur unfold ka relation is ability ko illustrate karta hai.
+**B. Correct:** Reversibility means mentally understanding how performing an operation in reverse restores the original state. Folding and unfolding illustrate this.
 
-**C. Incorrect:** Egocentric perspective doosre person's viewpoint samajhne ki difficulty se related hai. Sheet operation viewpoint issue nahi hai.
+**C. Incorrect:** Egocentric thinking involves difficulty understanding another person's viewpoint. This is not a viewpoint problem.
 
-**D. Incorrect:** Primary appraisal situation ko threat ya challenge ke roop mein evaluate karna hai. Sheet unfolding stress evaluation nahi hai.
+**D. Incorrect:** Primary appraisal means evaluating a situation as a threat or challenge, not reversing a paper fold.
 
 **Exam clue:** Reverse the operation mentally.
 
@@ -445,17 +445,17 @@
 - **C.** Postconventional morality
 - **D.** Sensorimotor reasoning
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Postconventional morality**
 
-**A. Incorrect:** Preconventional reasoning direct consequences ya self-interest par focus karti hai. Yahan basis equal dignity hai.
+**A. Incorrect:** Preconventional reasoning focuses on direct consequences or self-interest. The stated basis is equal dignity.
 
-**B. Incorrect:** Conventional reasoning approval aur existing order emphasize karti hai. Learner approval se aage principle use kar raha hai.
+**B. Incorrect:** Conventional reasoning emphasizes approval and existing social order. The learner goes beyond approval to a wider principle.
 
-**C. Correct:** Postconventional reasoning existing rules ko broader ethical principles ke against evaluate karti hai. Kohlberg model mein justification important hai, actual moral worth ka certificate nahi hai.
+**C. Correct:** Postconventional reasoning evaluates existing rules against broader ethical principles. In Kohlberg's model, the justification matters; it is not a certificate of someone's moral worth.
 
-**D. Incorrect:** Sensorimotor reasoning early cognition se related hai, moral justification ka level nahi hai.
+**D. Incorrect:** Sensorimotor reasoning concerns early cognition rather than levels of moral reasoning.
 
 **Exam clue:** Principles beyond approval.
 
@@ -476,17 +476,17 @@
 - **C.** Uninvolved
 - **D.** Authoritative
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Authoritative**
 
-**A. Incorrect:** Authoritarian style high control aur relatively low responsiveness se describe hoti hai. Yahan warm dialogue present hai.
+**A. Incorrect:** Authoritarian parenting combines high control with comparatively low responsiveness. Warm two-way discussion is present here.
 
-**B. Incorrect:** Permissive style mein responsiveness ho sakti hai lekin limits comparatively low hoti hain. Yahan clear limits present hain.
+**B. Incorrect:** Permissive parenting may be responsive but has relatively few limits. This example includes clear limits.
 
-**C. Incorrect:** Uninvolved style mein responsiveness aur guidance dono limited hote hain. Example mein dono present hain.
+**C. Incorrect:** Uninvolved parenting has low guidance and responsiveness. Both are present here.
 
-**D. Correct:** Authoritative style responsiveness ke saath reasonable expectations aur guidance rakhti hai. Caregiver rules explain karta hai aur child ki baat sunta hai. Real parenting culture aur situation ke context mein assess karni chahiye.
+**D. Correct:** Authoritative parenting combines responsiveness with reasonable expectations and guidance. Adults explain rules and listen to the child; real parenting should be understood in cultural and situational context.
 
 **Exam clue:** Warmth plus consistent boundaries.
 
@@ -507,17 +507,17 @@
 - **C.** Established ego integrity
 - **D.** A definitive psychiatric diagnosis
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Active identity exploration before commitment**
 
-**A. Correct:** Identity exploration mein person values, roles aur goals examine karta hai. Deliberate information gathering commitment se pehle normal developmental process ho sakta hai. Ek career decision se diagnosis nahi lagana chahiye.
+**A. Correct:** Identity exploration involves considering values, roles and goals. Gathering information before commitment can be a normal developmental process, not evidence of a disorder.
 
-**B. Incorrect:** Exploration itself identity development ka part ho sakti hai. Absence of development ka claim incorrect hai.
+**B. Incorrect:** Exploration can itself be part of identity development. It does not show development is absent.
 
-**C. Incorrect:** Ego integrity late-life meaning aur acceptance ka theoretical concept hai. Career exploration uska direct measure nahi hai.
+**C. Incorrect:** Ego integrity concerns meaning and acceptance in later life. Career exploration does not directly measure it.
 
-**D. Incorrect:** Ek vignette se psychiatric disorder diagnose nahi hota. Broader clinical assessment chahiye.
+**D. Incorrect:** One brief example does not establish a psychiatric disorder. Broader assessment is necessary.
 
 **Exam clue:** Exploration can precede commitment.
 
@@ -538,17 +538,17 @@
 - **C.** Every cognitive ability increases with age
 - **D.** Practice changes chronological age
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Learning capacity can remain modifiable in adulthood**
 
-**A. Incorrect:** Childhood exposure help kar sakta hai par adult skill acquisition ke liye always necessary nahi hai.
+**A. Incorrect:** Childhood exposure may help but is not always necessary to develop a skill in adulthood.
 
-**B. Correct:** Plasticity ka matlab experience ke response mein ability modify ho sakti hai. Adult practice se new skill develop ho sakti hai, lekin improvement har domain mein same hona necessary nahi hai.
+**B. Correct:** Plasticity means abilities can change through experience. Adults may develop new skills with practice, though improvement need not occur equally in every domain.
 
-**C. Incorrect:** Ek musical skill improve hona all cognitive abilities ke universal increase ka evidence nahi hai.
+**C. Incorrect:** Improving a musical skill does not prove that every cognitive ability improves.
 
-**D. Incorrect:** Practice skill ko change kar sakti hai, chronological age ko nahi.
+**D. Incorrect:** Practice can improve ability, but cannot change chronological age.
 
 **Exam clue:** Modifiability continues beyond childhood.
 
@@ -569,17 +569,17 @@
 - **C.** Age differences may reflect different technology exposure across birth cohorts as well as age-related processes
 - **D.** The study directly measures within-person changes over decades
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Age differences may reflect different technology exposure across birth cohorts as well as age-related processes**
 
-**A. Incorrect:** One-time association aging ka causal effect isolate nahi karti. Technology familiarity confounding factor ho sakti hai.
+**A. Incorrect:** A single observation does not isolate the causal effect of aging. Familiarity with the technology may affect the result.
 
-**B. Incorrect:** Group mean se har older individual ki learning capacity decide nahi hoti.
+**B. Incorrect:** A group average cannot determine every older individual's learning ability.
 
-**C. Correct:** Cross-sectional age comparison mein groups ki education aur technology exposure alag ho sakti hai. Cohort effect consider kiye bina age ko sole cause nahi bol sakte. Individual assessment mein relevant experience bhi poochna chahiye.
+**C. Correct:** Cross-sectional age groups may differ in education and previous technology exposure. Consider cohort effects before attributing results solely to age; ask about relevant individual experience.
 
-**D. Incorrect:** Within-person change measure karne ke liye repeated observations chahiye. One-time comparison woh evidence nahi deta.
+**D. Incorrect:** Measuring change within individuals requires repeated observations. A one-time comparison does not provide that evidence.
 
 **Exam clue:** Different generations may have different experiences.
 
@@ -600,17 +600,17 @@
 - **C.** Infer lifelong relationship outcomes with certainty
 - **D.** Interpret the pattern with temperament, culture and repeated evidence rather than treating one response as a diagnosis
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Interpret the pattern with temperament, culture and repeated evidence rather than treating one response as a diagnosis**
 
-**A. Incorrect:** Separation crying alone attachment pattern establish nahi karta. Reunion behaviour aur context bhi relevant hain.
+**A. Incorrect:** Crying during separation alone does not establish an attachment pattern. Reunion behaviour and context are also relevant.
 
-**B. Incorrect:** Distress se neglect prove nahi hota. Concern ho toh appropriate assessment aur safeguarding procedure use karte hain.
+**B. Incorrect:** Distress does not prove neglect. If there is concern, follow appropriate assessment and safeguarding procedures.
 
-**C. Incorrect:** Development multiple factors se influence hota hai. Ek observation lifelong outcomes guarantee nahi karti.
+**C. Incorrect:** Development is influenced by many factors. One observation cannot guarantee lifelong outcomes.
 
-**D. Correct:** Structured attachment observation relationship pattern ke clues deti hai. Temperament aur unfamiliar setting response influence kar sakte hain. Repeated information aur qualified interpretation ke bina caregiver ya child ko diagnose nahi karna chahiye.
+**D. Correct:** Structured attachment observations provide clues to relationship patterns. Temperament and unfamiliar surroundings can influence responses; qualified interpretation and broader information are needed before conclusions about caregiver or child.
 
 **Exam clue:** Interpret patterns, not one reaction.
 
@@ -631,17 +631,17 @@
 - **C.** Success on one task proves mastery of all related reasoning
 - **D.** The child must be assigned a psychiatric diagnosis
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Reasoning performance may vary with task familiarity and context, so a stage label is not a complete assessment**
 
-**A. Correct:** Developmental models general patterns explain karte hain. Familiarity, language aur task demands performance affect karte hain. Nurse teaching adapt karne ke liye actual understanding assess karti hai, rigid age label par rely nahi karti.
+**A. Correct:** Developmental theories describe general patterns. Familiarity, language and task demands can influence performance. Assess actual understanding and adapt teaching rather than relying on a rigid age label.
 
-**B. Incorrect:** Ek variable performance theory ki all findings invalidate nahi karti. Model limits specific evidence se assess hote hain.
+**B. Incorrect:** One example of variable performance does not invalidate every finding of a theory. Assess its limits using relevant evidence.
 
-**C. Incorrect:** Familiar task par success unfamiliar context mein transfer prove nahi karti.
+**C. Incorrect:** Success at a familiar task does not establish that the reasoning transfers to unfamiliar situations.
 
-**D. Incorrect:** Task difficulty alone psychiatric diagnosis establish nahi karti. Broader assessment chahiye.
+**D. Incorrect:** Difficulty with one task does not establish psychiatric diagnosis. Broader assessment is needed.
 
 **Exam clue:** Stages guide teaching, not diagnosis.
 
@@ -662,17 +662,17 @@
 - **C.** One parenting style necessarily determines temperament
 - **D.** The observation proves a universal intervention outcome
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Children's characteristics and caregiver responses may influence each other, and association alone cannot establish a single causal direction**
 
-**A. Incorrect:** Child characteristics bhi interaction mein role play karte hain. Caregiver-only cause establish nahi hua.
+**A. Incorrect:** Child characteristics also influence interaction. A caregiver-only cause is not established.
 
-**B. Correct:** Child ka temperament caregiver response influence kar sakta hai aur caregiver behavior child regulation affect kar sakta hai. Observational association se ek hi causal direction fix nahi hoti. Family support blame ke bajay interaction ke context mein plan karna useful hai.
+**B. Correct:** Temperament can affect the caregiver's responses, and caregiver behaviour can influence the child's regulation. An observational association cannot determine a single direction of cause. Support the family without blame.
 
-**C. Incorrect:** Temperament aur regulation multiple biological aur environmental factors se influenced hote hain. Single style ka deterministic claim incorrect hai.
+**C. Incorrect:** Temperament and regulation are influenced by biological and environmental factors. One parenting style does not determine all outcomes.
 
-**D. Incorrect:** Observation intervention effect prove nahi karta. Appropriate evaluation chahiye.
+**D. Incorrect:** Observation alone does not prove an intervention works. Appropriate evaluation is needed.
 
 **Exam clue:** Influences can be reciprocal.
 
@@ -693,17 +693,17 @@
 - **C.** A smaller network may reflect meaningful prioritization rather than necessarily indicating isolation or impairment
 - **D.** This preference proves loss of all social ability
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. A smaller network may reflect meaningful prioritization rather than necessarily indicating isolation or impairment**
 
-**A. Incorrect:** Depression assessment mein symptoms, duration aur functional impact consider hote hain. Contact count alone diagnosis nahi hai.
+**A. Incorrect:** Depression assessment considers symptoms, duration and functioning. The number of social contacts alone cannot establish diagnosis.
 
-**B. Incorrect:** Support plan individual's preferences aur needs ke according hona chahiye. Compulsory expansion autonomy ignore karta hai.
+**B. Incorrect:** Support should be based on individual preferences and needs. Requiring more social contact could disregard autonomy.
 
-**C. Correct:** Socioemotional selectivity mein person meaningful relationships prioritize kar sakta hai. Satisfaction aur function maintained hone par network size automatically pathology nahi hai. Nurse desired support aur actual distress separately assess karti hai.
+**C. Correct:** Socioemotional selectivity can involve prioritizing meaningful relationships. If satisfaction and functioning are maintained, a smaller network is not automatically a problem. Assess desired support and actual distress separately.
 
-**D. Incorrect:** Selected relationships maintain karna social ability ke absence ka evidence nahi hai.
+**D. Incorrect:** Maintaining selected relationships does not demonstrate absence of social ability.
 
 **Exam clue:** Quality and preference matter.
 
@@ -724,17 +724,17 @@
 - **C.** Returning property establishes a specific intelligence score
 - **D.** The same behavior may reflect different forms of moral reasoning because the justifications differ
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. The same behavior may reflect different forms of moral reasoning because the justifications differ**
 
-**A. Incorrect:** Same action se reasoning level identical hona necessary nahi hai. Justifications separately assess hote hain.
+**A. Incorrect:** Identical actions need not involve identical reasoning. The justifications should be considered separately.
 
-**B. Incorrect:** Ek answer se whole personality ya moral worth compare nahi kar sakte.
+**B. Incorrect:** One answer cannot establish the person's whole personality or moral worth.
 
-**C. Incorrect:** Intelligence score ke liye standardized assessment chahiye. Wallet return intelligence test nahi hai.
+**C. Incorrect:** Intelligence requires a suitable standardized assessment. Returning a wallet is not an intelligence test.
 
-**D. Correct:** Kohlberg model mein reason behind choice examine karte hain. Same action punishment avoid karne ya rights respect karne ke alag justification se aa sakta hai. Model reasoning ka hai, person's moral worth ka final certificate nahi hai.
+**D. Correct:** Kohlberg's framework examines reasons behind decisions. The same action can be motivated by avoiding punishment or respecting rights. The model addresses moral reasoning, not a final judgment of personal moral worth.
 
 **Exam clue:** Judge the justification, not action alone.
 

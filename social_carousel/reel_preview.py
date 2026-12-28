@@ -74,6 +74,15 @@ def header(im,d,tag):
     theme.paste_logo(im,86,160,86)
     theme.wordmark(d,190,166,52)
     tx(d,(192,227),"N U R S I N G",21,MUTED,True)
+    # Shared compact audience label across original educational quiz, answer,
+    # concept, promotion and cover frames; never an official-question claim.
+    label="NORCET • Staff Nurse"
+    label_size=25
+    label_width=round(tw(d,label,label_size,True))+38
+    left=994-label_width
+    if left<550:raise RuntimeError("Exam audience label exceeds header safe region.")
+    rr(d,(left,190,994,238),19,"#DCEEFF",BORDER,2)
+    tx(d,((left+994)//2,214),label,label_size,BLUE,True,"mm")
     rr(d,(86,285,994,348),25,"#DCEEFF")
     tx(d,(112,303),tag,27,BLUE,True)
 def footer(d):

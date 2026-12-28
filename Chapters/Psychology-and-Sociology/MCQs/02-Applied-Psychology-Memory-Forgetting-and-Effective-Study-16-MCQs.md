@@ -13,17 +13,17 @@
 - **C.** Encoding
 - **D.** Recognition
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: C. Encoding**
 
-- **A. Kyun galat?** Extinction conditioned response ke decrease se related learning concept hai. New information memory mein enter karne ka term nahi.
+- **A. Incorrect:** Extinction concerns a decrease in conditioned responses. It is not the process that introduces new information to memory.
 
-- **B. Kyun galat?** Retrieval already stored information ko wapas access karna hai. Initial entry se alag stage hai.
+- **B. Incorrect:** Retrieval is accessing information already retained, rather than entering it initially.
 
-- **C. Kyun sahi?** Encoding new information ko memory system mein enter karne ki process hai. Nurse jab teaching mein meaning aur attention support karti hai, toh effective encoding possible hoti hai.
+- **C. Correct:** Encoding puts new information into a form memory can retain. During teaching, nurses can support encoding by encouraging attention and explaining meaning.
 
-- **D. Kyun galat?** Recognition previously encountered information ko identify karne ka retrieval method hai. Ye first encoding nahi hai.
+- **D. Incorrect:** Recognition identifies information previously encountered. It is a retrieval method rather than initial encoding.
 
 **Exam clue:** Encode = put in; retrieve = take out.
 
@@ -44,17 +44,17 @@
 - **C.** Retrieval
 - **D.** Stimulus generalization
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: A. Storage**
 
-- **A. Kyun sahi?** Storage mein encoded information time ke across retained rehti hai. Retention ka duration memory system aur learning conditions se vary kar sakta hai.
+- **A. Correct:** Storage is the retention of encoded information over time. The duration depends on memory systems and learning conditions.
 
-- **B. Kyun galat?** Sensory adaptation prolonged stimulus par sensitivity change hone se related hai. Information retain karne ki process nahi.
+- **B. Incorrect:** Sensory adaptation involves a change in sensitivity during prolonged stimulation, not retention of information.
 
-- **C. Kyun galat?** Retrieval retained information ko access karna hai. Retention itself storage hai.
+- **C. Incorrect:** Retrieval means accessing information that was retained. The retention itself is storage.
 
-- **D. Kyun galat?** Stimulus generalization similar stimuli par learned response extend hone ko kehte hain. Stored information retain karna alag concept hai.
+- **D. Incorrect:** Stimulus generalization occurs when a learned response extends to similar stimuli. Retaining information is a different process.
 
 **Exam clue:** Storage = keep the information.
 
@@ -75,17 +75,17 @@
 - **C.** Procedural memory
 - **D.** Semantic memory
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: D. Semantic memory**
 
-- **A. Kyun galat?** Sensory memory brief sensory trace hai. Long-term factual knowledge iska example nahi.
+- **A. Incorrect:** Sensory memory holds a brief trace of sensory input, rather than long-term factual knowledge.
 
-- **B. Kyun galat?** Episodic memory specific experienced event ki yaad hai, jaise lecture ka din aur place. Stem mein general fact poochha hai.
+- **B. Incorrect:** Episodic memory concerns a personal experience such as the day and location of the lecture. The example concerns a general fact.
 
-- **C. Kyun galat?** Procedural memory skill perform karne ki learned ability se related hai. Four chambers ka factual answer motor skill nahi.
+- **C. Incorrect:** Procedural memory supports learned skills. Knowing the number of heart chambers is not a motor skill.
 
-- **D. Kyun sahi?** Semantic memory facts aur concepts store karti hai. Heart chambers ka factual knowledge kisi specific lecture ki personal memory ke bina recall ho sakta hai.
+- **D. Correct:** Semantic memory contains facts and concepts. The student can recall the heart's four chambers without remembering a particular lecture.
 
 **Exam clue:** Semantic = facts; episodic = events.
 
@@ -106,17 +106,17 @@
 - **C.** Procedural memory
 - **D.** Iconic memory
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: B. Episodic memory**
 
-- **A. Kyun galat?** Semantic memory general facts store karti hai. Ceremony word ka meaning semantic ho sakta hai, lekin specific personal experience episodic hai.
+- **A. Incorrect:** Semantic memory stores general factual knowledge. The meaning of a ceremony can be semantic, but remembering one's specific experience is episodic.
 
-- **B. Kyun sahi?** Episodic memory personal past event aur uske context ko remember karna hai. Ceremony aur family seating autobiographical experience hai.
+- **B. Correct:** Episodic memory involves personally experienced events and their context. Recalling the ceremony and seating arrangements is autobiographical memory.
 
-- **C. Kyun galat?** Procedural memory learned action ya skill se related hai. Ceremony remember karna skill execution nahi.
+- **C. Incorrect:** Procedural memory involves performing learned skills or actions. The example concerns remembering an event.
 
-- **D. Kyun galat?** Iconic memory very brief visual sensory trace hai. Several years purani event memory iconic nahi.
+- **D. Incorrect:** Iconic memory is a very brief visual sensory trace, not a personal event from years ago.
 
 **Exam clue:** Episode = a personal event with context.
 
@@ -137,17 +137,17 @@
 - **C.** Semantic memory
 - **D.** Procedural memory
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: D. Procedural memory**
 
-- **A. Kyun galat?** Echoic memory brief auditory trace hai. Shoelace tying ki retained skill auditory trace nahi.
+- **A. Incorrect:** Echoic memory is a brief sound trace. Retaining a shoelace-tying skill is not auditory memory.
 
-- **B. Kyun galat?** Episodic memory specific personal event recall karti hai. Yahan past learning episode describe nahi, skill perform ho rahi hai.
+- **B. Incorrect:** Episodic memory recalls personal events. The example concerns performing a skill rather than recalling when it was learned.
 
-- **C. Kyun galat?** Semantic memory facts aur meanings ka knowledge hai. Movement sequence execute karna primarily procedural hai.
+- **C. Incorrect:** Semantic memory includes factual knowledge and meanings. Executing a movement sequence mainly uses procedural memory.
 
-- **D. Kyun sahi?** Procedural memory practiced skills aur action sequences support karti hai. Skill automatic feel ho sakti hai. Clinical skills mein automaticity ke bawajood safety checks zaroor follow karo.
+- **D. Correct:** Procedural memory supports familiar skills and action sequences. They may feel automatic, but nurses must still follow required safety checks during clinical practice.
 
 **Exam clue:** Procedure = knowing how to do something.
 
@@ -168,17 +168,17 @@
 - **C.** Encoding failure
 - **D.** Relearning
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: B. Recognition**
 
-- **A. Kyun galat?** Free recall mein answer independently produce karna hota hai without supplied alternatives. Stem mein options given hain.
+- **A. Incorrect:** Free recall requires producing an answer independently, without supplied alternatives. The example includes options.
 
-- **B. Kyun sahi?** Recognition mein presented alternatives mein familiar learned information identify ki jati hai. MCQs mein recognition help kar sakti hai; open questions recall bhi assess karte hain.
+- **B. Correct:** Recognition means identifying familiar learned information when it is presented. Multiple-choice questions can use recognition, while open questions also assess recall.
 
-- **C. Kyun galat?** Encoding failure mein information sufficiently enter nahi hui. Correctly identifying learned term uska direct example nahi.
+- **C. Incorrect:** Encoding failure means information was not adequately entered into memory. Successfully identifying a learned term is not evidence of this.
 
-- **D. Kyun galat?** Relearning previously studied material dobara learn karne ko kehte hain. Single identification task relearning measure nahi.
+- **D. Incorrect:** Relearning means studying material again. One successful identification does not measure relearning.
 
 **Exam clue:** Recognition = identify when shown.
 
@@ -199,17 +199,17 @@
 - **C.** Sensory adaptation
 - **D.** Positive reinforcement
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: A. Proactive interference**
 
-- **A. Kyun sahi?** Old learned number new number ko recall karne mein interfere kar raha hai. Ye proactive interference hai. Updated contact lists se practical errors reduce kiye ja sakte hain.
+- **A. Correct:** The old extension number interferes with recalling the new one. That direction is proactive interference; current verified contact lists can help avoid errors.
 
-- **B. Kyun galat?** Retroactive mein new information old information ko recall karne mein interfere karti hai. Yahan direction reverse hai.
+- **B. Incorrect:** Retroactive interference means new information disrupts recall of older information. The direction is reversed here.
 
-- **C. Kyun galat?** Sensory adaptation continuous stimulation par response change hai. Do remembered numbers ka competition uski definition nahi.
+- **C. Incorrect:** Sensory adaptation is altered sensitivity during continuing stimulation, not competition between remembered numbers.
 
-- **D. Kyun galat?** Positive reinforcement behavior ke baad consequence add karke behavior increase karna hai. Number recall interference reinforcement nahi.
+- **D. Incorrect:** Positive reinforcement adds a consequence to increase behaviour. Interference between numbers is not reinforcement.
 
 **Exam clue:** Proactive: old blocks new.
 
@@ -230,17 +230,17 @@
 - **C.** Retroactive interference
 - **D.** Recognition
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: C. Retroactive interference**
 
-- **A. Kyun galat?** Procedural learning skill acquisition se related hai. Old code recall difficulty ka specific mechanism nahi.
+- **A. Incorrect:** Procedural learning involves developing skills, not this specific difficulty recalling an old code.
 
-- **B. Kyun galat?** Proactive interference old information ka new learning ya recall par effect hota hai. Stem new-to-old direction specify karta hai.
+- **B. Incorrect:** Proactive interference means old learning interferes with new learning or recall. Here the direction is new to old.
 
-- **C. Kyun sahi?** New code learning old code ke recall ko disturb kar rahi hai. Ye retroactive interference hai. Historical records mein actual code source verify karna guessing se safer hai.
+- **C. Correct:** The newly learned code makes it harder to recall the original one. This is retroactive interference. When accuracy matters, verify historical codes against the actual records.
 
-- **D. Kyun galat?** Recognition options ya cue se previously encountered material identify karna hai. Yahan competing learned information problem hai.
+- **D. Incorrect:** Recognition identifies previously encountered material from presented alternatives or cues. The problem is competing learned information.
 
 **Exam clue:** Retroactive: new blocks old.
 
@@ -261,17 +261,17 @@
 - **C.** Sensory adaptation
 - **D.** Response extinction
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: B. Chunking**
 
-- **A. Kyun galat?** Punishment behavior kam karne ke liye consequence use karne se related hai. Grouping information punishment nahi.
+- **A. Incorrect:** Punishment involves a consequence intended to reduce behaviour. Grouping information is not punishment.
 
-- **B. Kyun sahi?** Chunking separate elements ko meaningful larger units mein organize karti hai. Isse immediate memory demand manage karna easier ho sakta hai. Clinical identifiers ko guess nahi karna; actual source verify karo.
+- **B. Correct:** Chunking organizes separate elements into larger meaningful groups, making immediate memory demands easier to manage. Never guess a clinical identifier; verify its actual source.
 
-- **C. Kyun galat?** Sensory adaptation repeated stimulus par sensitivity change hai. Identifier ke digits arrange karna cognitive strategy hai.
+- **C. Incorrect:** Sensory adaptation is altered sensitivity to repeated or ongoing stimulation. Organizing digits is a cognitive strategy.
 
-- **D. Kyun galat?** Extinction learned response ka gradual decline ho sakta hai jab expected association ya reinforcement stop hoti hai. Grouping ka purpose remembering hai.
+- **D. Incorrect:** Extinction occurs when a learned response declines after the relevant association or reinforcement stops. Grouping is intended to improve remembering.
 
 **Exam clue:** Chunk = meaningful group, not extra digits.
 
@@ -292,17 +292,17 @@
 - **C.** Avoiding all review
 - **D.** Distributed practice across days
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: D. Distributed practice across days**
 
-- **A. Kyun galat?** Final sentence alone padhna full topic ke concepts cover nahi karta. Repeated meaningful learning zaroori hai.
+- **A. Incorrect:** Reading only the final sentence does not cover the concepts of a full topic. Meaningful repeated learning is more useful.
 
-- **B. Kyun galat?** Massed practice ek continuous block mein concentrated study hai. Immediate familiarity mil sakti hai, par longer retention ke liye spacing often advantageous hai.
+- **B. Incorrect:** Massed practice concentrates study in one continuous block. It may create immediate familiarity, but spaced learning often supports longer retention.
 
-- **C. Kyun galat?** Review avoid karne se forgetting detect aur correct karne ke chances kam hote hain. Ye spacing strategy nahi.
+- **C. Incorrect:** Avoiding review reduces opportunities to identify and correct forgetting. It is not a spacing strategy.
 
-- **D. Kyun sahi?** Distributed practice time ke across sessions space karti hai. Repeated opportunities memory reactivate karti hain aur durable retention support kar sakti hain. Nursing syllabus mein regular revision useful hai.
+- **D. Correct:** Distributed practice spaces study sessions over time. Repeated opportunities to reactivate memory can support durable retention, making regular nursing revision useful.
 
 **Exam clue:** Space sessions instead of one long cram.
 
@@ -323,17 +323,17 @@
 - **C.** Elaborative rehearsal
 - **D.** Sensory habituation
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: C. Elaborative rehearsal**
 
-- **A. Kyun galat?** Retroactive interference new learning se old recall disturb hona hai. Meaningful connection banana forgetting mechanism nahi.
+- **A. Incorrect:** Retroactive interference means new learning disrupts older recall. Making meaningful connections is not a forgetting mechanism.
 
-- **B. Kyun galat?** Maintenance rehearsal simple repetition hai, without necessarily adding meaningful association. Stem relation to prior knowledge emphasize karta hai.
+- **B. Incorrect:** Maintenance rehearsal is simple repetition without necessarily adding meaning. The example emphasizes links to prior knowledge.
 
-- **C. Kyun sahi?** Elaborative rehearsal new information ko existing knowledge aur meaning se connect karti hai. Diffusion ka mechanism familiar example se samajhne par useful retrieval cues develop ho sakte hain.
+- **C. Correct:** Elaborative rehearsal connects new information with existing knowledge and meaning. Relating diffusion to a familiar example can create helpful cues for later recall.
 
-- **D. Kyun galat?** Habituation repeated harmless stimulus par response decrease se related hai. Concept linking memory strategy hai.
+- **D. Incorrect:** Habituation means reduced response to repeated harmless stimulation, not linking concepts to improve memory.
 
 **Exam clue:** Elaborate = add meaning and connections.
 
@@ -354,17 +354,17 @@
 - **C.** A sensory threshold test
 - **D.** Retrograde amnesia
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: A. An acronym-style mnemonic**
 
-- **A. Kyun sahi?** Mnemonic ek memory aid hai jo information organize aur recall karne mein help karta hai. First letters se phrase banana initial cues deta hai. Meaning aur correct sequence bhi separately verify karo.
+- **A. Correct:** A mnemonic is a memory aid. Using initial letters to form a phrase supplies cues for recall; independently check the meaning and correct order.
 
-- **B. Kyun galat?** Formal negative sanction official penalty hoti hai. Learning phrase create karna punishment nahi.
+- **B. Incorrect:** A formal negative sanction is an official penalty. Creating a study phrase is not punishment.
 
-- **C. Kyun galat?** Sensory threshold test stimulus detection ability measure karta hai. Phrase-based memory aid threshold measurement nahi.
+- **C. Incorrect:** A sensory threshold test measures ability to detect a stimulus, not the use of memory cues.
 
-- **D. Kyun galat?** Retrograde amnesia earlier memories ke loss se related term hai. Mnemonic use karna memory disorder establish nahi karta.
+- **D. Incorrect:** Retrograde amnesia involves loss of earlier memories. Using a mnemonic does not establish a memory disorder.
 
 **Exam clue:** Mnemonic is a memory helper, not proof of understanding.
 
@@ -385,17 +385,17 @@
 - **C.** Loss of all long-term memories
 - **D.** Successful retrieval of the instruction
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: A. Insufficient initial encoding due to lack of attention**
 
-- **A. Kyun sahi?** Attention initial encoding support karti hai. Stem mein student instruction par dhyan hi nahi de raha tha, isliye inadequate encoding plausible primary explanation hai. Teaching ke waqt distraction reduce aur understanding check karo.
+- **A. Correct:** Attention supports initial encoding. The student did not attend to the instruction, making insufficient encoding a plausible explanation. Reduce distractions and check understanding during teaching.
 
-- **B. Kyun galat?** Retroactive interference ke liye later competing learning ka evidence chahiye. Stem mein aisa competing instruction documented nahi hai.
+- **B. Incorrect:** Retroactive interference would require evidence of later competing learning. No competing instruction is documented.
 
-- **C. Kyun galat?** Ek instruction recall na karna all long-term memories loss ka evidence nahi. Broad diagnosis unsupported hai.
+- **C. Incorrect:** Failure to recall one instruction does not show loss of all long-term memories. Such a broad diagnosis is unsupported.
 
-- **D. Kyun galat?** Recall unsuccessful hai. Successful retrieval kehna described outcome se match nahi karta.
+- **D. Incorrect:** Recall was unsuccessful, so successful retrieval does not match the described result.
 
 **Exam clue:** Information must enter memory before it can be retrieved.
 
@@ -416,17 +416,17 @@
 - **C.** A retrieval cue facilitated access to information that was retained
 - **D.** The student necessarily has a neurological memory disorder
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: C. A retrieval cue facilitated access to information that was retained**
 
-- **A. Kyun galat?** Cue dene se correct recall aaya, erasure ka evidence nahi. Retrieval support aur memory loss different concepts hain.
+- **A. Incorrect:** The cue enabled correct recall; there is no evidence it erased the memory. Retrieval support and forgetting are different.
 
-- **B. Kyun galat?** Correct cued recall indicate karta hai ki some information retained thi. Never encoded ka categorical claim supported nahi.
+- **B. Incorrect:** Correct cued recall suggests some information was retained. It does not support certainty that the information was never encoded.
 
-- **C. Kyun sahi?** First syllable cue ne stored information access karne mein help ki. Is observation se retrieval difficulty possible lagti hai, complete loss necessarily nahi. Learning assessment mein unaided recall aur cued recall distinguish karna useful hai.
+- **C. Correct:** The first syllable helped access retained information. This suggests difficulty retrieving it without a cue, rather than necessarily losing it. Distinguish unaided from cued recall during learning assessment.
 
-- **D. Kyun galat?** Single ordinary recall difficulty se neurological diagnosis nahi ki ja sakti. Persistent clinical concern ho toh proper assessment chahiye.
+- **D. Incorrect:** A single everyday recall difficulty does not establish a neurological disorder. Persistent clinical concerns require appropriate assessment.
 
 **Exam clue:** Cue unlocks access; failure to recall is not always loss.
 
@@ -447,17 +447,17 @@
 - **C.** Procedural memory
 - **D.** Sensory adaptation
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: B. Misinformation effect**
 
-- **A. Kyun galat?** Distributed practice repeated learning ko time mein space karti hai. False event detail ka incorporation uska defining effect nahi.
+- **A. Incorrect:** Distributed practice spaces repeated study over time. Incorporating a false event detail is not its defining effect.
 
-- **B. Kyun sahi?** Later misleading information event memory ko distort kar sakti hai. Isse misinformation effect kehte hain. Clinical history taking mein neutral questions aur reliable source records important hain, especially when detail uncertain ho.
+- **B. Correct:** Later misleading information can distort recollection of an event, known as the misinformation effect. Use neutral questions and reliable records when clinical details are uncertain.
 
-- **C. Kyun galat?** Procedural memory action skill retention hai. Witnessed event ke altered recollection ko procedural skill nahi kehte.
+- **C. Incorrect:** Procedural memory supports retaining skills. Altered recollection of a witnessed event is not procedural learning.
 
-- **D. Kyun galat?** Sensory adaptation ongoing sensory stimulation par response change hai. Subsequent misleading account ka memory distortion alag phenomenon hai.
+- **D. Incorrect:** Sensory adaptation concerns responses to ongoing stimulation. Distortion by a later misleading account is different.
 
 **Exam clue:** Later misleading detail can alter event recollection.
 
@@ -478,17 +478,17 @@
 - **C.** Procedural skill loss
 - **D.** Source misattribution
 
-<details><summary>Answer aur easy explanation dekho</summary>
+<details><summary>Answer and simple explanation</summary>
 
 **Correct: D. Source misattribution**
 
-- **A. Kyun galat?** Anterograde amnesia new memories form karne mein serious difficulty se related hai. Ek misattributed source se aisa diagnosis justify nahi hota.
+- **A. Incorrect:** Anterograde amnesia involves major difficulty forming new memories. One mistaken source does not justify this diagnosis.
 
-- **B. Kyun galat?** Fact retain hui hai, isliye content retention failure main problem nahi. Error origin ki memory mein hai.
+- **B. Incorrect:** The fact itself was retained. The mistake concerns remembering its origin rather than its content.
 
-- **C. Kyun galat?** Procedural skill loss practiced task perform karne mein problem hoti. Stem source recollection ke baare mein hai.
+- **C. Incorrect:** Loss of procedural skill would cause difficulty performing a learned task. The question concerns recall of a source.
 
-- **D. Kyun sahi?** Fact correctly remembered hai, par uska source wrong person ko attribute hua. Ye source misattribution hai. Clinical study mein original reference verify karna important hai, kyunki correct fact aur accurate citation separate matters hain.
+- **D. Correct:** The fact is recalled correctly but attributed to the wrong source. This is source misattribution. Verify original clinical references, because factual accuracy and accurate attribution are separate issues.
 
 **Exam clue:** What is remembered can be correct while where it came from is wrong.
 
@@ -508,8 +508,6 @@
 | Textbook | [OpenStax Psychology 2e — errors](https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory) | Search-indexed academic reference, not historical exam evidence. |
 | Textbook | [OpenStax Psychology 2e — enhance](https://openstax.org/books/psychology-2e/pages/8-4-ways-to-enhance-memory) | Search-indexed academic reference, not historical exam evidence. |
 | Related practice video | [MEMORY AND FORGETTING - MCQ - For Applied Psychology for Nurses - 1st Sem BSC(N)](https://www.youtube.com/watch?v=RgNjVTNPtXM) — indexed title and related topic; exact playback, channel and timestamps not authenticated. | No exact item claim. |
-| MCQ website | [Psychology for Nursing](https://www.insrn.com/public/mcq-models/psychology) | Related practice lead, not copied. |
-| Reported historical topics | [Learn Nursing: Psychology 2011–2024](https://learnursing.in/pyq-details/2011-to-2024-previous-years-questions) | Secondary research lead; no authenticated item or key. |
 | Official papers and keys | [Research register](../Previous-Year-Questions/Psychology-and-Sociology-Past-Paper-Research-Register.md) | No authenticated matching question. |
 | Revision | [Topic map](../Concepts/Psychology-and-Sociology-Topic-Coverage-Map.md) | Partial coverage. |
 | Mocks | [Mock plan](../Mock-Tests/Psychology-and-Sociology-Mock-Test-Plan.md) | No mock-exclusive items added. |

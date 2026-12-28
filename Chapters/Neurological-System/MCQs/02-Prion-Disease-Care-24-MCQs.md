@@ -1,6 +1,6 @@
 # Prion disease diagnosis and supportive care — 24 original MCQs
 
-Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy, 9 Medium, 6 Difficult. 96 individual Roman Hinglish rationales. Clinical priority is editorial, not authenticated historical frequency. No historical exam question or exact video match is claimed.
+Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy, 9 Medium, 6 Difficult. 96 individual plain-English option rationales. Clinical priority is editorial, not authenticated historical frequency. No historical exam question or exact video match is claimed.
 
 ### Q25. Which type of infectious agent causes Creutzfeldt-Jakob disease (CJD)?
 
@@ -11,17 +11,17 @@ Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy
 - **C.** Encapsulated bacterium
 - **D.** Parasitic protozoan
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Misfolded protein**
 
-**A. Correct:** Prion abnormal folding wala protein hai. Normal protein ki folding bhi badal sakti hai, jisse brain cells damage hote hain. Is agent ko conventional virus ya bacteria nahi kehte.
+**A. Correct:** A prion is an abnormally folded protein. It can cause normal proteins to fold incorrectly, damaging brain cells. It is neither a conventional virus nor a bacterium.
 
-**B. Incorrect:** DNA virus genetic material rakhta hai. Prion ka mechanism DNA virus ki replication se alag hai.
+**B. Incorrect:** A DNA virus carries genetic material and reproduces using cells. A prion spreads abnormal protein folding instead.
 
-**C. Incorrect:** Bacterium cellular organism hai. CJD agent mein bacterial cell wall ya capsule nahi hota.
+**C. Incorrect:** A bacterium is a cellular organism. The CJD agent has no bacterial cell wall or capsule.
 
-**D. Incorrect:** Protozoa single-cell parasites hain. CJD mein protein-related degeneration hoti hai.
+**D. Incorrect:** Protozoa are single-celled parasites. CJD involves abnormal protein folding and brain degeneration.
 
 **Exam clue:** Prion = abnormal protein.
 
@@ -40,17 +40,17 @@ Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy
 - **C.** Variant CJD
 - **D.** Congenital viral encephalitis
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Sporadic CJD**
 
-**A. Incorrect:** Iatrogenic disease healthcare exposure se acquired hoti hai; bina relevant exposure ke yeh label fit nahi hota.
+**A. Incorrect:** Iatrogenic disease is acquired through healthcare exposure. Without a relevant exposure, this label does not fit.
 
-**B. Correct:** Sporadic case mein identifiable inherited mutation ya acquired exposure nahi milta. Classic CJD ka major hissa isi group mein hai; classification specialist karega.
+**B. Correct:** In sporadic CJD, there is no identified inherited mutation or acquired exposure. Most classic cases belong to this group; specialists determine the classification.
 
-**C. Incorrect:** Variant CJD ka apna clinical aur exposure pattern hai; har unexplained classic case variant nahi hota.
+**C. Incorrect:** Variant CJD has a different pattern of symptoms and exposure. An unexplained classic case is not automatically variant CJD.
 
-**D. Incorrect:** Congenital viral illness birth-related infection hai, prion classification nahi.
+**D. Incorrect:** Congenital viral encephalitis is a viral infection related to birth, not a prion disease classification.
 
 **Exam clue:** Sporadic = no recognized source.
 
@@ -69,17 +69,17 @@ Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy
 - **C.** PRNP
 - **D.** DMD
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. PRNP**
 
-**A. Incorrect:** CFTR cystic fibrosis se related hai; prion protein encode nahi karta.
+**A. Incorrect:** CFTR is associated with cystic fibrosis and does not encode prion protein.
 
-**B. Incorrect:** HBB beta-globin banata hai aur hemoglobin disorders se related hai.
+**B. Incorrect:** HBB encodes beta-globin, a component of haemoglobin. It is associated with haemoglobin disorders.
 
-**C. Correct:** PRNP prion protein ka gene hai. Kuch pathogenic variants familial disease se associated hain. Test ka meaning genetic counseling ke saath samajhte hain.
+**C. Correct:** PRNP encodes prion protein. Certain disease-causing variants are associated with inherited prion disease. Genetic counselling helps patients and families understand the result.
 
-**D. Incorrect:** DMD dystrophin gene hai. Muscular dystrophy prion disorder se alag hai.
+**D. Incorrect:** DMD encodes dystrophin. Muscular dystrophy is different from a prion disorder.
 
 **Exam clue:** PRNP = prion protein gene.
 
@@ -98,17 +98,17 @@ Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy
 - **C.** Hemianopia
 - **D.** Myoclonus
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Myoclonus**
 
-**A. Incorrect:** Bradykinesia voluntary movement slow hona hai; sudden jerk nahi.
+**A. Incorrect:** Bradykinesia means slowness of voluntary movement, not a sudden muscle jerk.
 
-**B. Incorrect:** Aphasia language understanding ya expression ki difficulty hai.
+**B. Incorrect:** Aphasia is difficulty understanding or expressing language.
 
-**C. Incorrect:** Hemianopia visual field ka loss hai, muscle jerk nahi.
+**C. Incorrect:** Hemianopia is loss of part of the visual field, not a muscle movement.
 
-**D. Correct:** Myoclonus short sudden involuntary jerk hai. CJD mein yeh supportive sign ho sakta hai lekin akela diagnosis establish nahi karta.
+**D. Correct:** Myoclonus is a brief, sudden, involuntary muscle jerk. It can support suspicion of CJD, but does not establish the diagnosis by itself.
 
 **Exam clue:** Myoclonus = brief jerks.
 
@@ -127,17 +127,17 @@ Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy
 - **C.** Loss of vision in one eye alone
 - **D.** Painful urination without neurological change
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Very little spontaneous movement or speech despite apparent wakefulness**
 
-**A. Correct:** Patient awake dikh sakta hai lekin spontaneous movement aur speech bahut kam ho jate hain. Yeh severe brain dysfunction ka sign hai, intentional refusal nahi.
+**A. Correct:** The patient may appear awake but rarely moves or speaks spontaneously. This reflects severe brain dysfunction, rather than deliberate refusal.
 
-**B. Incorrect:** Zyada activity aur speech opposite pattern hai. Akinetic ka matlab movement mein kami hai.
+**B. Incorrect:** Increased activity and speech are the opposite pattern. Akinetic means greatly reduced movement.
 
-**C. Incorrect:** Isolated visual loss speech aur spontaneous action dono ki kami explain nahi karta.
+**C. Incorrect:** Isolated visual loss does not explain reduced spontaneous movement and speech together.
 
-**D. Incorrect:** Painful urination urinary complaint hai; akinetic mutism neurological behavior hai.
+**D. Incorrect:** Painful urination is a urinary symptom; akinetic mutism describes neurological behaviour.
 
 **Exam clue:** Akinetic = little movement; mutism = little speech.
 
@@ -156,17 +156,17 @@ Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy
 - **C.** Pituitary gland
 - **D.** Cervical spinal cord
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Posterior thalamus**
 
-**A. Incorrect:** Medulla brainstem ka lower part hai, pulvinar nahi.
+**A. Incorrect:** The medulla is the lower part of the brainstem and is not the pulvinar.
 
-**B. Correct:** Pulvinar posterior thalamus ka part hai. Variant CJD mein iska abnormal MRI signal characteristic ho sakta hai; clinical context zaroori hai.
+**B. Correct:** The pulvinar is in the posterior part of the thalamus. Abnormal MRI signal there can be characteristic of variant CJD, interpreted with the clinical findings.
 
-**C. Incorrect:** Pituitary endocrine gland hai. Yeh sign pituitary se named nahi hai.
+**C. Incorrect:** The pituitary is an endocrine gland. The sign is not named after it.
 
-**D. Incorrect:** Cervical cord neck mein hota hai. Pulvinar intracranial thalamic structure hai.
+**D. Incorrect:** The cervical spinal cord is in the neck. The pulvinar is a structure inside the brain.
 
 **Exam clue:** Pulvinar = posterior thalamus.
 
@@ -185,17 +185,17 @@ Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy
 - **C.** Periodic sharp wave complexes
 - **D.** Fixed arterial pressure waveform
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Periodic sharp wave complexes**
 
-**A. Incorrect:** Normal EEG disease ko exclude nahi karta, lekin har case normal hone ka claim galat hai.
+**A. Incorrect:** A normal EEG does not exclude CJD, but it is incorrect to say every patient has a normal tracing.
 
-**B. Incorrect:** PR interval ECG ka heart measurement hai; EEG brain electrical activity ka hai.
+**B. Incorrect:** The PR interval is measured on an ECG, which records heart electrical activity. EEG records brain electrical activity.
 
-**C. Correct:** Periodic sharp wave complexes selected sporadic CJD cases mein supportive pattern hain. Inka absence disease ko rule out nahi karta.
+**C. Correct:** Periodic sharp wave complexes are a supportive EEG pattern in some sporadic CJD cases. Their absence does not rule out disease.
 
-**D. Incorrect:** Arterial waveform circulation record hai, EEG finding nahi.
+**D. Incorrect:** An arterial pressure waveform records circulation, not electrical activity of the brain.
 
 **Exam clue:** Periodic complexes support, not prove, CJD.
 
@@ -214,17 +214,17 @@ Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy
 - **C.** Bacterial enteric infections
 - **D.** Transmissible spongiform encephalopathies
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Transmissible spongiform encephalopathies**
 
-**A. Incorrect:** Hemolytic anemia red cell destruction se related hai. CJD primarily brain ko affect karta hai.
+**A. Incorrect:** Haemolytic anaemia involves red blood cell destruction. CJD primarily affects the brain.
 
-**B. Incorrect:** Bone malignancy neoplastic growth hai; prion-related degeneration nahi.
+**B. Incorrect:** Bone malignancy involves abnormal tumour growth, not prion-related degeneration.
 
-**C. Incorrect:** Enteric infection gastrointestinal bacterial illness hai; CJD ka mechanism alag hai.
+**C. Incorrect:** Bacterial enteric infection affects the gastrointestinal tract. CJD has a different cause and mechanism.
 
-**D. Correct:** Transmissible spongiform encephalopathies prion-related neurodegenerative diseases ka group hai. Brain tissue mein characteristic degeneration ho sakti hai.
+**D. Correct:** Transmissible spongiform encephalopathies are prion-related degenerative diseases of the nervous system, with characteristic brain tissue changes.
 
 **Exam clue:** TSE is the prion disease group.
 
@@ -243,17 +243,17 @@ Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy
 - **C.** Duration of one muscle jerk
 - **D.** Interval between two nursing shifts
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Time between exposure and onset of symptoms**
 
-**A. Correct:** Exposure aur symptoms start hone ke beech ka time incubation hai. Acquired prion diseases mein yeh interval years ka ho sakta hai.
+**A. Correct:** Incubation is the interval between exposure and the first symptoms. In acquired prion diseases, it can last years.
 
-**B. Incorrect:** EEG duration investigation ka time hai, biological incubation nahi.
+**B. Incorrect:** An EEG duration is the time needed for an investigation, not biological incubation.
 
-**C. Incorrect:** Muscle jerk ek brief motor event hai; incubation disease timeline hai.
+**C. Incorrect:** A muscle jerk is a brief movement. Incubation describes the course of a disease before symptoms.
 
-**D. Incorrect:** Shift interval staffing schedule hai, exposure-to-symptom period nahi.
+**D. Incorrect:** An interval between shifts is a staffing schedule, not an exposure-to-symptom period.
 
 **Exam clue:** Incubation precedes symptoms.
 
@@ -272,17 +272,17 @@ Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy
 - **C.** Date of last dental cleaning only
 - **D.** Preference for tea or coffee
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Dates of first cognitive and motor changes and their progression**
 
-**A. Incorrect:** Spectacles vision aid hain. Brand se neurological decline ka course establish nahi hota.
+**A. Incorrect:** Spectacles assist vision, but their brand does not establish the course of neurological decline.
 
-**B. Correct:** Family se baseline function, onset date aur progression note karo. Rapid decline CJD aur treatable alternatives ki timely specialist assessment mein help karta hai.
+**B. Correct:** Ask the family about baseline function, the dates symptoms began and how quickly they changed. This helps specialists assess rapid decline and look for CJD or potentially treatable alternatives.
 
-**C. Incorrect:** Dental visit general history ho sakti hai, lekin symptom timeline ka substitute nahi.
+**C. Incorrect:** A dental visit may be part of the general history, but it cannot replace a symptom timeline.
 
-**D. Incorrect:** Drink preference neurological progression establish nahi karti. Reliable functional history useful hai.
+**D. Incorrect:** Beverage preference does not demonstrate neurological progression. Reliable history of changing daily function is more useful.
 
 **Exam clue:** Record tempo as well as symptoms.
 
@@ -301,17 +301,17 @@ Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy
 - **C.** Variant CJD
 - **D.** Isolated peripheral nerve entrapment
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Variant CJD**
 
-**A. Incorrect:** Fatal familial insomnia alag rare prion syndrome hai; given symptom cluster variant CJD ka concern raise karta hai.
+**A. Incorrect:** Fatal familial insomnia is a separate rare prion syndrome. This combination of symptoms particularly raises concern for variant CJD.
 
-**B. Incorrect:** Postoperative delirium generally acute fluctuating attention disorder hai. Progressive months-long pattern ko sirf delirium kehkar ignore nahi karo.
+**B. Incorrect:** Postoperative delirium usually causes an acute and fluctuating disturbance in attention. A progressive course lasting months warrants further evaluation rather than being assumed to be delirium.
 
-**C. Correct:** Variant CJD mein prominent early psychiatric aur painful sensory symptoms ke baad neurological signs develop ho sakte hain. Pattern suspicion raise karta hai, diagnosis nahi.
+**C. Correct:** Variant CJD can begin with prominent psychiatric changes and painful sensory symptoms before later neurological signs. This pattern raises suspicion but does not prove the diagnosis.
 
-**D. Incorrect:** Single nerve entrapment localized findings deta hai; psychiatric aur widespread progressive decline explain nahi hota.
+**D. Incorrect:** Entrapment of a single nerve causes localized symptoms. It cannot explain the widespread neurological and psychiatric decline.
 
 **Exam clue:** Variant CJD: early psychiatric and painful sensory clues.
 
@@ -330,17 +330,17 @@ Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy
 - **C.** Topical moisturizer
 - **D.** Historical treatment with cadaver-derived pituitary growth hormone
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Historical treatment with cadaver-derived pituitary growth hormone**
 
-**A. Incorrect:** Oral iron recognized historical prion exposure route nahi hai.
+**A. Incorrect:** Oral iron is not a recognized historical route of prion exposure.
 
-**B. Incorrect:** Spectacles fitting mein human neural tissue exposure nahi hota.
+**B. Incorrect:** Ordinary spectacle fitting does not involve exposure to human neural tissue.
 
-**C. Incorrect:** Moisturizer routine skin care hai; historical prion transmission se isko confuse nahi karna chahiye.
+**C. Incorrect:** Routine skin moisturiser is not a recognized historical source of prion transmission.
 
-**D. Correct:** Historical cadaver-derived pituitary hormone iatrogenic CJD se linked raha hai. Product type aur treatment dates verify karo; modern recombinant hormone ko automatically same risk na samjho.
+**D. Correct:** Historical pituitary hormone derived from human cadavers has been linked to iatrogenic CJD. Verify product type and treatment dates; modern recombinant hormone should not automatically be assigned the same risk.
 
 **Exam clue:** Historical cadaver-derived products matter.
 
@@ -359,17 +359,17 @@ Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy
 - **C.** The patient should never receive physical contact
 - **D.** Every conversation requires a negative-pressure room
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Ordinary social contact is not a recognized route; follow routine precautions**
 
-**A. Correct:** Normal social touch recognized route nahi hai. Family ko unnecessary fear se bachate hue standard precautions aur hand hygiene samjhao. Invasive tissue exposure alag situation hai.
+**A. Correct:** Ordinary social touch is not a recognized route of classic CJD transmission. Explain standard precautions and hand hygiene without causing unnecessary fear; invasive exposure to certain tissues is different.
 
-**B. Incorrect:** Airborne precautions CJD ke routine contact ke liye indicated nahi; additional infection ho toh separately assess karo.
+**B. Incorrect:** Airborne precautions are not indicated solely for routine CJD contact. Assess any separate infection on its own merits.
 
-**C. Incorrect:** Appropriate physical contact emotional support deta hai. Unnecessary touch restriction patient ko isolate kar sakti hai.
+**C. Incorrect:** Appropriate physical contact can give comfort. Unnecessary restrictions may isolate the patient.
 
-**D. Incorrect:** Negative-pressure room airborne infections ke liye hai; conversation se classic CJD transmission established nahi hai.
+**D. Incorrect:** Negative-pressure rooms are used for airborne infections. Classic CJD is not known to spread through conversation.
 
 **Exam clue:** Social contact differs from invasive exposure.
 
@@ -388,17 +388,17 @@ Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy
 - **C.** The scan confirms a bacterial species
 - **D.** The scan removes the need to assess treatable causes
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. The finding may support CJD assessment but requires clinical interpretation**
 
-**A. Incorrect:** MRI current imaging finding hai, individual outcome ka exact prediction nahi.
+**A. Incorrect:** MRI records current imaging findings and cannot predict an individual patient's exact outcome.
 
-**B. Correct:** Cortical diffusion signal CJD ke supportive patterns mein aa sakta hai. Report ko clinical timeline aur other tests ke saath team review karti hai.
+**B. Correct:** Certain cortical diffusion signal changes can support CJD. The team interprets the report with symptom progression and other investigations.
 
-**C. Incorrect:** MRI signal bacterial identification test nahi; appropriate laboratory workup alag hota hai.
+**C. Incorrect:** MRI cannot identify a bacterial organism from this signal. Appropriate laboratory investigations are separate.
 
-**D. Incorrect:** Abnormal scan se treatable differential diagnoses exclude nahi hote. Workup continue karna zaroori hai.
+**D. Incorrect:** Abnormal MRI findings do not exclude treatable alternative diagnoses. Continue the appropriate clinical workup.
 
 **Exam clue:** MRI supports the clinical pathway.
 
@@ -417,17 +417,17 @@ Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy
 - **C.** Request expedited reassessment and coordinated equipment provision
 - **D.** Wait until the patient is permanently bedbound
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Request expedited reassessment and coordinated equipment provision**
 
-**A. Incorrect:** Rapid decline mein old appointment current need ke liye late ho sakta hai. Team ko change communicate karo.
+**A. Incorrect:** With rapid decline, the previous appointment may be too late to meet current needs. Report the change to the care team.
 
-**B. Incorrect:** Bina assessment device unsafe ho sakta hai. Patient, caregiver aur home layout ke hisaab se trained team equipment choose kare.
+**B. Incorrect:** A device chosen without assessment may be unsafe. Trained staff should consider the patient's function, caregiver and home environment.
 
-**C. Correct:** CJD mein functional decline fast ho sakta hai. Updated mobility assessment aur suitable equipment jaldi arrange karke transfer injury aur caregiver strain reduce kar sakte hain.
+**C. Correct:** Function can decline rapidly in CJD. Promptly updating the mobility assessment and arranging suitable equipment can reduce transfer injury and caregiver strain.
 
-**D. Incorrect:** Bedbound hone ka wait preventable risk badha sakta hai. Planning current needs ke hisaab se honi chahiye.
+**D. Incorrect:** Waiting until the patient is bedbound may increase preventable risks. Plan care around current needs.
 
 **Exam clue:** Rapid change needs rapid coordination.
 
@@ -446,17 +446,17 @@ Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy
 - **C.** Cancel all other diagnostic testing
 - **D.** Confirm the receiving laboratory's required kit, labeling and handling instructions
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Confirm the receiving laboratory's required kit, labeling and handling instructions**
 
-**A. Incorrect:** Specialist assay requirements routine CSF se alag ho sakti hain. Guess karne par sample reject ya delay ho sakta hai.
+**A. Incorrect:** Specialist assay requirements may differ from routine CSF testing. Guessing can cause specimen rejection or delay.
 
-**B. Incorrect:** Unlabeled sample patient identification ke liye unsafe hai. Verified labeling protocol follow karo.
+**B. Incorrect:** An unlabelled specimen is unsafe because the patient's identity cannot be verified. Follow the approved identification and labelling process.
 
-**C. Incorrect:** CJD suspicion ke bawajood treatable causes ka workup important hai. Ek assay other tests replace nahi karta.
+**C. Incorrect:** Treatable alternatives still need investigation even when CJD is suspected. One specialist assay does not replace every other test.
 
-**D. Correct:** Receiving lab se required kit, tubes, paperwork aur transport confirm karo. Pre-analytical error kam hota hai; collection trained clinician ke plan se hoti hai.
+**D. Correct:** Confirm collection kit, tubes, forms and transport conditions with the receiving laboratory. This reduces specimen handling errors; sampling follows the trained clinician's plan.
 
 **Exam clue:** Confirm the receiving lab protocol first.
 
@@ -475,17 +475,17 @@ Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy
 - **C.** It proves the diagnosis was epilepsy only
 - **D.** It makes further neurological review unnecessary
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. It may relieve symptoms without stopping prion disease progression**
 
-**A. Correct:** Clonazepam selected patients mein myoclonus reduce kar sakta hai. Symptom improvement cure ka proof nahi; sedation aur response monitor karo.
+**A. Correct:** Clonazepam may reduce myoclonus in selected patients. Symptom relief does not mean a cure, and the nurse should monitor sedation and response.
 
-**B. Incorrect:** Is medicine ka proven prion removal effect nahi hai. Symptom relief aur disease modification alag hain.
+**B. Incorrect:** This medicine has no demonstrated effect that removes prions. Relieving a symptom is different from changing the disease course.
 
-**C. Incorrect:** Medicine se jerk improve hona exact cause prove nahi karta; diagnosis other clinical evidence par depend karta hai.
+**C. Incorrect:** Improvement in jerks with treatment does not establish their cause. Diagnosis depends on other clinical evidence.
 
-**D. Incorrect:** Symptom control ke baad bhi disease progress kar sakti hai. Follow-up current function aur comfort ke hisaab se continue karo.
+**D. Incorrect:** Disease can progress despite symptom relief. Continue follow-up based on current comfort and function.
 
 **Exam clue:** Symptom relief is not cure.
 
@@ -504,17 +504,17 @@ Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy
 - **C.** Home care is always safe regardless of caregiver capacity
 - **D.** Transfer without consulting the patient or family
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Discuss preferences, available support and realistic safety needs when arranging care setting**
 
-**A. Incorrect:** Diagnosis alone se compulsory admission establish nahi hota. Care needs aur applicable local rules assess karo.
+**A. Incorrect:** The diagnosis alone does not establish compulsory admission. Assess care needs and applicable local requirements.
 
-**B. Correct:** Home, hospice ya hospital choice wishes, symptoms, nursing support aur caregiver capacity ke saath decide hoti hai. Team individualized safe plan banati hai.
+**B. Correct:** Home, hospice or hospital care should be chosen according to the patient's wishes, symptoms, available nursing support and caregiver capacity. The team plans a safe, individual arrangement.
 
-**C. Incorrect:** Home care possible ho sakti hai, lekin resources aur safety ignore nahi kar sakte. Inadequate support ho toh alternatives discuss karo.
+**C. Incorrect:** Home care may be possible, but resources and safety cannot be ignored. Discuss alternatives if support is insufficient.
 
-**D. Incorrect:** Bina discussion transfer autonomy aur continuity affect karta hai. Patient aur family ko decision mein involve karo.
+**D. Incorrect:** Transfer without discussion can harm autonomy and continuity of care. Involve the patient and family where possible.
 
 **Exam clue:** Care setting is individualized.
 
@@ -533,17 +533,17 @@ Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy
 - **C.** Test measures bacterial growth
 - **D.** It can meet probable CJD criteria in context; definitive diagnosis requires appropriate brain tissue evidence
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. It can meet probable CJD criteria in context; definitive diagnosis requires appropriate brain tissue evidence**
 
-**A. Incorrect:** Positive result strong support deta hai, lekin definitive tissue category ke equivalent nahi.
+**A. Incorrect:** A positive RT-QuIC strongly supports the diagnosis, but is not equivalent to the definitive tissue-based classification.
 
-**B. Incorrect:** Positive assay se variant subtype automatically identify nahi hota. Clinical pattern aur specialist tests chahiye.
+**B. Incorrect:** A positive assay does not automatically identify variant CJD. The clinical pattern and specialist investigations matter.
 
-**C. Incorrect:** RT-QuIC prion-related abnormal protein seeding assess karta hai; bacterial culture nahi.
+**C. Incorrect:** RT-QuIC detects abnormal prion protein seeding activity. It is not a bacterial culture.
 
-**D. Correct:** Compatible neuropsychiatric illness ke saath positive RT-QuIC probable criteria fulfill kar sakta hai. Definite classification ke liye tissue evidence chahiye. Exact result wording report karo.
+**D. Correct:** A compatible neuropsychiatric illness with positive RT-QuIC can meet probable sporadic CJD criteria. Definite classification requires tissue-based evidence. Report the exact test result.
 
 **Exam clue:** Probable differs from definite.
 
@@ -562,17 +562,17 @@ Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy
 - **C.** Assume blood improves assay sensitivity
 - **D.** Add water at the bedside until the specimen looks clear
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Consult the receiving laboratory because blood may cause a misleading negative result**
 
-**A. Correct:** Blood contamination assay inhibit kar sakti hai aur false negative possible hai. Lab ko appearance batao; repeat ya alternative sampling clinician aur protocol decide karega.
+**A. Correct:** Blood contamination can interfere with RT-QuIC and produce a false negative; some specialist laboratories reject bloodstained CSF. Report the appearance and let the clinician and laboratory decide whether repeat or alternative sampling is appropriate.
 
-**B. Incorrect:** Red color blood presence batata hai, prion disease prove nahi karta.
+**B. Incorrect:** A red specimen suggests blood is present, not that prion disease has been proved.
 
-**C. Incorrect:** Blood contamination test quality improve nahi karti; result unreliable ho sakta hai.
+**C. Incorrect:** Blood contamination does not improve the test. It can make the result unreliable or make the specimen unsuitable.
 
-**D. Incorrect:** Dilution sample composition change karega. Nurse specimen independently modify nahi karti.
+**D. Incorrect:** Dilution would alter specimen composition. The nurse should not independently modify the specimen.
 
 **Exam clue:** Bloodstained CSF can compromise RT-QuIC.
 
@@ -591,17 +591,17 @@ Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy
 - **C.** Repeat the test daily without specialist direction
 - **D.** Diagnose bacterial meningitis from this result alone
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Review with the specialist because false negatives occur and alternatives still require evaluation**
 
-**A. Incorrect:** Negative RT-QuIC possibility kam kar sakta hai lekin perfect sensitivity nahi hai. Disease completely exclude nahi hoti.
+**A. Incorrect:** A negative result may reduce suspicion, but RT-QuIC is not perfectly sensitive. It does not completely exclude prion disease.
 
-**B. Correct:** Specialist clinical suspicion, test limitation, disease subtype aur other causes review karta hai. Selected case mein repeat testing consider ho sakti hai.
+**B. Correct:** The specialist reviews clinical suspicion, test limitations, possible subtype and alternative diagnoses. Further sampling may be considered in selected cases.
 
-**C. Incorrect:** Daily repeat invasive sampling unnecessary burden create kar sakti hai. Further testing specialist decide karega.
+**C. Incorrect:** Daily invasive repeat sampling could create unnecessary burden. Further investigations require a specialist decision.
 
-**D. Incorrect:** Negative prion test bacterial infection confirm nahi karta. Meningitis ke separate clinical aur laboratory criteria hain.
+**D. Incorrect:** A negative prion assay cannot confirm bacterial infection. Meningitis has its own clinical and laboratory assessment.
 
 **Exam clue:** Negative does not equal impossible.
 
@@ -620,17 +620,17 @@ Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy
 - **C.** Tau can reflect neuronal injury from several disorders and needs full workup interpretation
 - **D.** Tau is a measurement of blood pressure
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Tau can reflect neuronal injury from several disorders and needs full workup interpretation**
 
-**A. Incorrect:** Tau result genetic sequencing nahi. PRNP variant assess karne ke liye genetic investigation alag hai.
+**A. Incorrect:** Tau measurement is not genetic sequencing. Investigation of PRNP variants requires a separate genetic test.
 
-**B. Incorrect:** Stroke, seizures aur other disorders mein neuronal injury ho sakti hai. Tau har cause separate nahi karta.
+**B. Incorrect:** Stroke, seizures and other disorders can injure nerve cells. Tau does not distinguish every possible cause.
 
-**C. Correct:** Tau elevation nerve cell damage ka clue ho sakta hai. Different neurological conditions mein rise possible hai. Result ko RT-QuIC, imaging aur clinical course ke saath report karo.
+**C. Correct:** Raised total tau can indicate nerve cell injury. It occurs in several neurological disorders; interpret it with RT-QuIC, imaging and the course of symptoms.
 
-**D. Incorrect:** BP hemodynamic measurement hai. CSF tau biochemical marker hai.
+**D. Incorrect:** Blood pressure measures circulation. CSF tau is a biochemical marker.
 
 **Exam clue:** Injury marker is not a disease-specific diagnosis.
 
@@ -649,17 +649,17 @@ Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy
 - **C.** Biopsy is required before comfort care can start
 - **D.** Specialists weigh invasive procedure risks against whether tissue testing would alter care, including exclusion of treatable disease
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Specialists weigh invasive procedure risks against whether tissue testing would alter care, including exclusion of treatable disease**
 
-**A. Incorrect:** Brain sampling invasive hai; bleeding aur neurological harm ka risk ho sakta hai. Specialist risk assessment chahiye.
+**A. Incorrect:** Brain sampling is invasive and may cause bleeding or neurological harm. Specialists must assess its risks.
 
-**B. Incorrect:** MRI supportive evidence hai; definitive tissue examination ka diagnostic role still exist karta hai. Routine biopsy har patient ko benefit nahi deti.
+**B. Incorrect:** MRI can support the diagnosis, but tissue examination still has a definitive diagnostic role. Routine biopsy does not benefit every patient.
 
-**C. Incorrect:** Comfort care diagnostic certainty ka wait nahi karti. Symptoms ko parallel manage karna zaroori hai.
+**C. Incorrect:** Comfort care does not need to wait for diagnostic certainty. Treat distressing symptoms while investigation proceeds.
 
-**D. Correct:** Benefit-risk balance individual case par depend karta hai. Treatable alternative diagnose ho sakta hai toh biopsy consider ho sakti hai. Noninvasive findings aur later tissue testing bhi diagnostic pathway ka part hain.
+**D. Correct:** The benefit and risk are assessed for each person. Biopsy may be considered when it could identify a treatable alternative. Non-invasive findings and later tissue testing also play a part.
 
 **Exam clue:** Definite tissue evidence does not require routine biopsy.
 
@@ -678,17 +678,17 @@ Original English HP Staff Nurse / HPRCA / AIIMS NORCET-oriented practice. 9 Easy
 - **C.** State that all CJD deaths require a closed funeral
 - **D.** Tell the family to clean the body with household products
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Consult mortuary and infection-control staff; autopsy changes precautions compared with an intact unautopsied body**
 
-**A. Correct:** Autopsy mein high-risk tissue exposure ho sakta hai. CDC autopsied body ke contact ko discourage karta hai; intact unautopsied body ka approach alag hai. Sensitive explanation aur safe farewell options arrange karo.
+**A. Correct:** Brain autopsy may involve exposure to high-risk tissue. CDC advises families to avoid contact with the body after autopsy, including face touching; guidance differs for an intact, unautopsied body. Explain sensitively and arrange a safe farewell.
 
-**B. Incorrect:** Bedside touch aur invasive postmortem exposure alag hain. Autopsy status confirm karna zaroori hai.
+**B. Incorrect:** Ordinary bedside touch and invasive postmortem exposure are different situations. Confirm whether an autopsy was performed.
 
-**C. Incorrect:** Har funeral prohibit karna guidance ka accurate conclusion nahi. Trained mortuary team dignified participation discuss kar sakti hai.
+**C. Incorrect:** The guidance does not forbid every funeral. A trained mortuary team can help the family participate safely and with dignity.
 
-**D. Incorrect:** Family ko unsafe tissue handling assign nahi karna chahiye. Trained staff authorized protocol follow karte hain.
+**D. Incorrect:** Family members should not be asked to handle potentially unsafe tissue. Trained staff follow the authorized protocol.
 
 **Exam clue:** Autopsy status changes contact advice.
 

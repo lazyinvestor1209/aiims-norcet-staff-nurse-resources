@@ -1,0 +1,322 @@
+"""Daily Reel owner/schedule and write-ahead tests. Never post or use secrets."""
+import copy
+import datetime as dt
+import json
+import os
+from pathlib import Path
+import unittest
+from unittest.mock import Mock,MagicMock,patch
+from urllib.error import HTTPError
+
+from publisher import fresh_state,remember_questions
+from question_bank import load_bank
+from fact_bank import load_facts
+from daily_reel_event import (validate,Trigger,REPOSITORY,REPO_ID,OWNER_ID,OWNER_LOGIN,
+                              ISSUE,WORKFLOW_REF,CRONS,FIRST_DAY,TZ)
+import daily_reel_publisher as p
+
+DAY=dt.date(2026,12,29)
+NOW=dt.datetime(2026,12,29,14,30,tzinfo=dt.timezone.utc)
+CREATED=NOW.isoformat().replace("+00:00","Z")
+ENV={"GITHUB_EVENT_NAME":"schedule","GITHUB_REF":"refs/heads/main","GITHUB_REPOSITORY":REPOSITORY,
+     "GITHUB_REPOSITORY_ID":str(REPO_ID),"GITHUB_REPOSITORY_OWNER_ID":str(OWNER_ID),
+     "GITHUB_WORKFLOW_REF":WORKFLOW_REF,"GITHUB_RUN_ATTEMPT":"1","GITHUB_RUN_ID":"98765"}
+RECOVER_ENV={**ENV,"GITHUB_EVENT_NAME":"issue_comment"}
+TRIGGER=Trigger(DAY,20,"schedule",None,"98765")
+
+def repository():
+    return {"full_name":REPOSITORY,"id":REPO_ID,"fork":False,"default_branch":"main","owner":{"id":OWNER_ID}}
+
+def recovery():
+    return {"action":"created","repository":repository(),"issue":{"number":ISSUE,"locked":True,"state":"open"},
+            "sender":{"id":OWNER_ID,"login":OWNER_LOGIN},"comment":{"id":12345,"user":{"id":OWNER_ID,"login":OWNER_LOGIN},
+             "author_association":"OWNER","body":"reel-recover "+DAY.isoformat()+" 20","created_at":CREATED,"updated_at":CREATED}}
+
+class DailyGateTests(unittest.TestCase):
+    def test_same_nominal_slot_for_schedule_and_recovery(self):
+        n=validate({"schedule":"30 14 * * *"},NOW,ENV)
+        r=validate(recovery(),NOW,RECOVER_ENV)
+        self.assertEqual(n,TRIGGER)
+        self.assertEqual(r.slot,n.slot)
+        self.assertEqual(n.slot,"reel-2026-12-29-20")
+        self.assertNotEqual(n.slot,"reel-test-2026-12-28")
+    def test_no_today_or_out_of_window_or_wrong_cron(self):
+        for now in (NOW-dt.timedelta(days=2),NOW-dt.timedelta(seconds=1),NOW+dt.timedelta(seconds=5401)):
+            with self.assertRaises(ValueError):validate({"schedule":"30 14 * * *"},now,ENV)
+        with self.assertRaises(ValueError):validate({"schedule":"45 14 * * *"},NOW,ENV)
+        with self.assertRaises(ValueError):validate({"schedule":"30 14 * * *","repository":{**repository(),"fork":True}},NOW,ENV)
+    def test_all_three_slots_and_no_past_morning_backfill(self):
+        for cron,hour in CRONS.items():
+            now=dt.datetime.combine(DAY,dt.time(hour,5),tzinfo=TZ)
+            trigger=validate({"schedule":cron},now,ENV)
+            self.assertEqual(trigger.hour,hour)
+            self.assertEqual(trigger.slot,f"reel-{DAY.isoformat()}-{hour:02d}")
+        with self.assertRaises(ValueError):validate({"schedule":"30 1 * * *"},NOW,ENV)
+        with self.assertRaises(ValueError):
+            validate({"schedule":"30 1 * * *"},dt.datetime.combine(DAY,dt.time(7,46),tzinfo=TZ),ENV)
+    def test_wrong_runner_context_rejected(self):
+        for key,val in (("GITHUB_EVENT_NAME","workflow_dispatch"),("GITHUB_EVENT_NAME","push"),
+                        ("GITHUB_EVENT_NAME","pull_request"),("GITHUB_REF","refs/heads/other"),
+                        ("GITHUB_REPOSITORY","other/repo"),("GITHUB_REPOSITORY_ID","1"),
+                        ("GITHUB_REPOSITORY_OWNER_ID","2"),("GITHUB_WORKFLOW_REF","other"),
+                        ("GITHUB_RUN_ATTEMPT","2"),("GITHUB_RUN_ID","invalid")):
+            with self.subTest(key=key),self.assertRaises(ValueError):validate({"schedule":"30 14 * * *"},NOW,{**ENV,key:val})
+    def test_recovery_owner_issue_date_and_time(self):
+        for path,val in (("action","edited"),("repository.fork",True),("repository.id",1),
+                         ("repository.default_branch","dev"),("issue.number",812),("issue.number",800),
+                         ("issue.locked",False),("issue.state","closed"),("issue.pull_request",{}),
+                         ("sender.id",1),("sender.login","other"),("comment.user.id",1),
+                         ("comment.user.login","other"),("comment.author_association","MEMBER"),
+                         ("comment.body","reel-recover 2026-12-28 20"),("comment.body","reel-recover 2026-12-29 20 "),
+                         ("comment.updated_at","changed"),("comment.id",True)):
+            data=recovery();x=data;parts=path.split(".")
+            for k in parts[:-1]:x=x[k]
+            x[parts[-1]]=val
+            with self.subTest(path=path),self.assertRaises(ValueError):validate(data,NOW,RECOVER_ENV)
+        with self.assertRaises(ValueError):validate(recovery(),NOW+dt.timedelta(seconds=601),RECOVER_ENV)
+
+class FactGuardTests(unittest.TestCase):
+    def test_fact_pool_exact_and_duplicate_guard(self):
+        bank=load_facts(p.ROOT);q=next(x for x in bank if x.id=="fact:neuro-cns")
+        state=fresh_state()
+        self.assertIn(q,p.eligible_facts(p.ROOT,state,bank))
+        for key,value in (("used_ids",q.id),("used_stems",q.stem_hash),("used_stem_texts",p.normalized_stem(q.stem))):
+            data=fresh_state();data[key].append(value)
+            with self.subTest(key=key):self.assertNotIn(q,p.eligible_facts(p.ROOT,data,bank))
+        self.assertNotIn(q,p.eligible_facts(p.ROOT,fresh_state(),[]))
+    def test_ten_daily_selections_use_fresh_canonical_facts(self):
+        from daily_reel_preview import select_daily_question
+        bank=load_bank(p.ROOT);state=fresh_state()
+        selected_ids=set();selected_stems=set()
+        for offset in range(10):
+            day=FIRST_DAY+dt.timedelta(days=offset)
+            q=select_daily_question(p.ROOT,state,day)
+            self.assertIn(q,p.eligible_facts(p.ROOT,state,bank))
+            self.assertEqual(q.difficulty,"Easy")
+            self.assertNotIn(q.id,selected_ids);self.assertNotIn(q.stem_hash,selected_stems)
+            selected_ids.add(q.id);selected_stems.add(q.stem_hash)
+            remember_questions(state,[q],bank)
+        self.assertEqual(len(selected_ids),10)
+
+    def test_morning_pair_held_for_07_and_exact_parent_required(self):
+        from paired_topics import PAIRS
+        bank=load_facts(p.ROOT)
+        cid=next(iter(PAIRS));qid=PAIRS[cid][0]
+        q=next(x for x in bank if x.id==qid)
+        state=fresh_state();key=DAY.isoformat()+"-06"
+        with self.assertRaises(RuntimeError):p.paired_parent(state,DAY,bank)
+        state["slots"][key]={"status":"published","permalink_verified":True,"permalink":"https://www.instagram.com/p/morning/",
+                           "content_mode":"concept","concept_id":cid,"paired_question_id":q.id,
+                           "paired_stem_hash":q.stem_hash,"paired_stem_text":q.stem}
+        got,parent,paired=p.paired_parent(state,DAY,bank)
+        self.assertEqual((got,paired),(key,q))
+        state["slots"][key]["permalink"]="https://example.com/p/morning/"
+        with self.assertRaises(RuntimeError):p.paired_parent(state,DAY,bank)
+        state["slots"][key]["permalink"]="https://www.instagram.com/p/morning/"
+        self.assertNotIn(q,p.eligible_facts(p.ROOT,state,bank))
+        self.assertIn(q,p.eligible_facts(p.ROOT,state,bank,key))
+        state["used_ids"].append(q.id)
+        self.assertNotIn(q,p.eligible_facts(p.ROOT,state,bank,key))
+        state["slots"][key]["paired_stem_hash"]="incorrect"
+        with self.assertRaises(RuntimeError):p.paired_parent(state,DAY,bank)
+
+    def test_medium_fact_and_morning_pair_explicitly_excluded(self):
+        from daily_reel_preview import candidates,select_daily_question
+        from education_schedule import _eligible_pair
+        bank=load_facts(p.ROOT);medium=next(q for q in bank if q.id=="fact:resp-ventilation")
+        self.assertEqual(medium.difficulty,"Medium")
+        self.assertNotIn(medium,p.eligible_facts(p.ROOT,fresh_state(),bank))
+        self.assertFalse(_eligible_pair(medium,fresh_state(),bank,p.near_duplicate,p.historical_stems))
+        data=fresh_state()
+        data["slots"][DAY.isoformat()+"-06"]={"status":"published","permalink_verified":True,
+            "permalink":"https://www.instagram.com/p/morning/","content_mode":"concept",
+            "concept_id":"concept-gas-exchange-v1","paired_question_id":medium.id,
+            "paired_stem_hash":medium.stem_hash,"paired_stem_text":p.normalized_stem(medium.stem)}
+        with self.assertRaisesRegex(RuntimeError,"paired source identity changed"):
+            p.paired_parent(data,DAY,bank)
+        with patch("daily_reel_preview.load_bank",return_value=[medium]):
+            self.assertEqual(list(candidates(p.ROOT,fresh_state())),[])
+            with self.assertRaisesRegex(RuntimeError,"No unused reviewed Easy fact"):
+                select_daily_question(p.ROOT,fresh_state(),DAY)
+
+    def test_top_practice_label_and_comment_prompt_in_approved_layout(self):
+        from daily_reel_preview import question_frame,design,tx
+        q=next(q for q in load_facts(p.ROOT) if q.id=="fact:neuro-cns")
+        with patch("daily_reel_preview.tx",wraps=tx) as text_draw:
+            image=question_frame(design.background(),q,15)
+        self.assertEqual(image.size,(1080,1920))
+        drawn=[c.args[2] for c in text_draw.call_args_list]
+        self.assertIn("NORCET-STYLE PRACTICE • 15 SEC",drawn)
+        self.assertIn("Comment A / B / C / D",drawn)
+        self.assertNotIn("PREVIOUS YEAR QUESTION",drawn)
+
+    def test_concept_reel_rejects_previously_used_teaching_id(self):
+        from concept_reel_preview import REEL_LESSONS
+        lesson=REEL_LESSONS[0];state=fresh_state()
+        state["slots"]["old"]={"concept_id":lesson["id"]}
+        with self.assertRaisesRegex(RuntimeError,"already reserved"):
+            p.verify_concept_preview(Path("preview"),state,lesson,REEL_LESSONS)
+
+    def test_preview_rejects_old_timing_or_wrong_source_before_media(self):
+        q=next(x for x in load_facts(p.ROOT) if x.id=="fact:neuro-cns")
+        e={"id":q.id,"stem":q.stem,"stem_hash":q.stem_hash,"source":p.REL.as_posix(),
+           "source_blob":"pin","source_locator":q.id,"options":list(q.options),"letter":q.letter,
+           "explanation":q.explanation,"subject":q.subject,"difficulty":q.difficulty,"references":list(q.evidence),
+           "exam":q.exam,"label":q.label,
+           "question_seconds":15,"answer_reveal_seconds":15,"answer_seconds":7,"duration_seconds":27,
+           "audio":p.AUDIO_DESCRIPTOR}
+        for wrong in ({"answer_reveal_seconds":12},{"duration_seconds":24},{"source_blob":"wrong"},
+                      {"letter":"wrong"},{"id":"not-reviewed"},{"audio":"old rain bed"},
+                      {"difficulty":"Medium"},{"label":"Previous Year Question"}):
+            with patch.object(p,"eligible_facts",return_value=[q]),patch.object(p,"source_blob",return_value="pin"),patch.object(Path,"read_text",return_value=json.dumps({**e,**wrong})),patch.object(p,"verify_daily_assets") as verify:
+                with self.subTest(wrong=wrong),self.assertRaisesRegex(RuntimeError,"Daily Reel evidence"):
+                    p.verify_daily_preview(p.ROOT,Path("preview"),fresh_state(),[])
+                verify.assert_not_called()
+
+class StateStub:
+    def __init__(self):
+        self.data=fresh_state()
+        self.data["test_slot"]="2026-12-28-06"
+        self.data["slots"]["2026-12-28-06"]={"status":"published","test_verified":True,"media_id":"18137035277488796","permalink":"https://www.instagram.com/p/DheOYyilVXD/"}
+        self.data["slots"][p.PRIOR_TEST]={"status":"published","content_mode":"reel_test","media_id":"18016450535991065","permalink_verified":True,"permalink":"https://www.instagram.com/reel/DhfNaRhutLU/"}
+        self.saved=[]
+    def save(self,msg):self.saved.append(copy.deepcopy(self.data))
+    def close(self):pass
+
+class DailyPublisherTests(unittest.TestCase):
+    def setUp(self):
+        self.state=StateStub();self.old=copy.deepcopy(self.state.data["slots"])
+        self.q=next(x for x in load_facts(p.ROOT) if x.id=="fact:neuro-cns")
+        self.meta=Mock();self.meta.verify.return_value="9";self.meta.publish.return_value="123"
+        self.host=Mock();self.host.ref="refs/heads/sarkaripe-social-media/"+TRIGGER.slot
+        self.host.commit="a"*40;self.host.urls.return_value={"reel.mp4":"https://example.invalid/reel.mp4","cover.jpg":"https://example.invalid/cover.jpg"}
+        mocks={"require_trigger":Mock(return_value=TRIGGER),"check_checkout":Mock(),"State":Mock(return_value=self.state),
+               "load_bank":Mock(return_value=[self.q]),"eligible_facts":Mock(return_value=[self.q]),
+               "verify_daily_preview":Mock(return_value=(self.q,"caption",{"reel.mp4":"aa","cover.jpg":"bb"},10)),
+               "source_blob":Mock(return_value="pin"),"connected_meta":Mock(return_value=self.meta),
+               "TemporaryDailyReelMedia":Mock(return_value=self.host),"verify_public_media":Mock(),
+               "build_reel":Mock(return_value="456"),"verified_reel_permalink":Mock(return_value="https://www.instagram.com/reel/abc/")}
+        for key,val in mocks.items():
+            patcher=patch.object(p,key,val);patcher.start();self.addCleanup(patcher.stop)
+        temp=MagicMock();temp.return_value.__enter__.return_value="/synthetic/preview"
+        patcher=patch.object(p.tempfile,"TemporaryDirectory",temp);patcher.start();self.addCleanup(patcher.stop)
+        patcher=patch("daily_reel_preview.select_daily_question",return_value=self.q);self.select=patcher.start();self.addCleanup(patcher.stop)
+        patcher=patch("daily_reel_preview.render_daily_reel");self.render=patcher.start();self.addCleanup(patcher.stop)
+        patcher=patch.dict(os.environ,{"IG_PUBLISH_ENABLED":"true","IG_REEL_PUBLISH_ENABLED":"true"});patcher.start();self.addCleanup(patcher.stop)
+    def test_shared_durable_intent_one_publish_no_change_to_old_slots(self):
+        def post(user,container):
+            durable=self.state.saved[-1]
+            self.assertEqual(durable["slots"][TRIGGER.slot]["status"],"publishing")
+            self.assertIn(self.q.id,durable["used_ids"])
+            self.assertEqual((user,container),("9","456"));return "123"
+        self.meta.publish.side_effect=post
+        p.publish_daily(p.ROOT)
+        self.assertTrue(self.state.data["slots"][TRIGGER.slot]["permalink_verified"])
+        for key,value in self.old.items():self.assertEqual(self.state.data["slots"][key],value)
+        self.assertEqual(self.state.data["test_slot"],"2026-12-28-06")
+        self.host.remove_confirmed.assert_called_once()
+        # Recovery and native use the same daily slot.
+        p.require_trigger.return_value=Trigger(DAY,20,"recover",12345,"98766")
+        p.publish_daily(p.ROOT)
+        self.meta.publish.assert_called_once();self.render.assert_called_once()
+    def assert_quota_fallback_publishes_same_question(self,trigger,q):
+        from gemini_mcq import Gemini
+        api=Gemini("fixture")
+        errors=[HTTPError("https://example.invalid",429,"RESOURCE_EXHAUSTED",{},None) for _ in range(2)]
+        with patch.dict(os.environ,{"IG_GEMINI_ENABLED":"true","GEMINI_API_KEY":"fixture"}),patch("gemini_mcq.Gemini",return_value=api),patch.object(api.opener,"open",side_effect=errors) as op:
+            p.publish_daily(p.ROOT)
+            entry=self.state.data["slots"][trigger.slot]
+            self.assertTrue(entry["permalink_verified"])
+            self.assertEqual(entry["questions"],[q.id])
+            self.assertEqual(entry["stems"],[q.stem_hash])
+            self.assertEqual(entry["question_generation"],{"origin":"verified-bank","reason":"Gemini HTTP 429"})
+            self.assertEqual(self.render.call_args.kwargs["question"],q)
+            self.assertIsNone(self.render.call_args.kwargs["draft"])
+            self.assertIn(q.id,self.state.data["used_ids"])
+            self.assertIn(q.stem_hash,self.state.data["used_stems"])
+            self.assertEqual(op.call_count,2)
+            p.require_trigger.return_value=Trigger(trigger.day,trigger.hour,"recover",12345,"98766")
+            p.publish_daily(p.ROOT)
+            self.assertEqual(op.call_count,2)
+            self.meta.publish.assert_called_once()
+            self.render.assert_called_once()
+
+    def test_20_quota_failure_falls_back_and_publishes_once(self):
+        self.assert_quota_fallback_publishes_same_question(TRIGGER,self.q)
+
+    def test_07_quota_failure_preserves_verified_morning_pair_and_publishes_once(self):
+        paired=next(q for q in load_facts(p.ROOT) if q.id=="fact:resp-alveoli")
+        parent_key=DAY.isoformat()+"-06"
+        parent={"status":"published","media_id":"999","permalink_verified":True,"permalink":"https://www.instagram.com/p/morning/",
+                "content_mode":"concept","concept_id":"concept-gas-exchange-v1",
+                "paired_question_id":paired.id,"paired_stem_hash":paired.stem_hash,
+                "paired_stem_text":p.normalized_stem(paired.stem)}
+        self.state.data["slots"][parent_key]=copy.deepcopy(parent)
+        trigger=Trigger(DAY,7,"schedule",None,"98765")
+        p.require_trigger.return_value=trigger
+        p.load_bank.return_value=[paired]
+        p.eligible_facts.return_value=[paired]
+        p.verify_daily_preview.return_value=(paired,"caption",{"reel.mp4":"aa","cover.jpg":"bb"},10)
+        self.assert_quota_fallback_publishes_same_question(trigger,paired)
+        self.assertEqual(self.state.data["slots"][parent_key],parent)
+        self.assertEqual(self.state.data["slots"][trigger.slot]["parent_slot"],parent_key)
+        self.select.assert_not_called()
+
+    def test_pause_and_missing_bootstrap_or_ambiguous_past_slot(self):
+        with patch.dict(os.environ,{"IG_REEL_PUBLISH_ENABLED":"false"}):p.publish_daily(p.ROOT)
+        self.render.assert_not_called()
+        self.state.data["slots"][p.PRIOR_TEST]["permalink_verified"]=False
+        with self.assertRaises(RuntimeError):p.publish_daily(p.ROOT)
+        self.state.data["slots"][p.PRIOR_TEST]["permalink_verified"]=True
+        self.state.data["slots"]["2026-12-28-18"]={"status":"published","media_id":"1","permalink_verified":False}
+        with self.assertRaises(RuntimeError):p.publish_daily(p.ROOT)
+        self.state.data["slots"]["2026-12-28-18"]={"status":"publishing"}
+        with self.assertRaises(RuntimeError):p.publish_daily(p.ROOT)
+        self.render.assert_not_called();self.meta.publish.assert_not_called()
+    def test_no_candidates_or_renderer_mismatch_never_publish(self):
+        p.eligible_facts.return_value=[]
+        with self.assertRaises(RuntimeError):p.publish_daily(p.ROOT)
+        self.render.assert_not_called()
+        p.eligible_facts.return_value=[self.q]
+        self.select.return_value=Mock(id="unknown")
+        with self.assertRaises(RuntimeError):p.publish_daily(p.ROOT)
+        self.render.assert_not_called();self.meta.publish.assert_not_called()
+    def test_known_failure_occupied_no_retry(self):
+        p.build_reel.side_effect=RuntimeError("pre-intent failure")
+        with self.assertRaises(RuntimeError):p.publish_daily(p.ROOT)
+        self.assertEqual(self.state.data["slots"][TRIGGER.slot]["status"],"failed_before_publish")
+        self.assertIn(self.q.id,self.state.data["used_ids"])
+        with self.assertRaises(RuntimeError):p.publish_daily(p.ROOT)
+        self.meta.publish.assert_not_called()
+    def test_publish_uncertain_never_relabel_or_retry(self):
+        self.meta.publish.side_effect=RuntimeError("API outcome uncertain")
+        with self.assertRaises(RuntimeError):p.publish_daily(p.ROOT)
+        self.assertEqual(self.state.data["slots"][TRIGGER.slot]["status"],"publishing")
+        with self.assertRaises(RuntimeError):p.publish_daily(p.ROOT)
+        self.meta.publish.assert_called_once();self.host.remove_confirmed.assert_not_called()
+    def test_unverified_permalink_retained_blocks_next_day(self):
+        p.verified_reel_permalink.side_effect=RuntimeError("readback unavailable")
+        with self.assertRaises(RuntimeError):p.publish_daily(p.ROOT)
+        self.assertEqual(self.state.data["slots"][TRIGGER.slot]["status"],"published")
+        self.assertFalse(self.state.data["slots"][TRIGGER.slot]["permalink_verified"])
+        self.host.remove_confirmed.assert_not_called()
+        p.require_trigger.return_value=Trigger(DAY+dt.timedelta(days=1),20,"schedule",None,"999")
+        with self.assertRaises(RuntimeError):p.publish_daily(p.ROOT)
+        self.meta.publish.assert_called_once()
+    def test_expiry_before_intent_never_publish(self):
+        p.require_trigger.side_effect=[TRIGGER,TRIGGER,ValueError("expired")]
+        with self.assertRaises(ValueError):p.publish_daily(p.ROOT)
+        self.assertEqual(self.state.data["slots"][TRIGGER.slot]["status"],"failed_before_publish")
+        self.meta.publish.assert_not_called()
+    def test_uncertain_intent_save_not_known_failed(self):
+        real=self.state.save
+        def fail_intent(msg):
+            if msg.startswith("Record daily Reel publish intent"):raise RuntimeError("uncertain state write")
+            real(msg)
+        self.state.save=fail_intent
+        with self.assertRaises(RuntimeError):p.publish_daily(p.ROOT)
+        self.assertEqual(self.state.data["slots"][TRIGGER.slot]["status"],"publishing")
+        self.assertNotIn("failed_before_publish",[x["slots"][TRIGGER.slot]["status"] for x in self.state.saved])
+        self.meta.publish.assert_not_called()
+
+if __name__=="__main__":unittest.main()
