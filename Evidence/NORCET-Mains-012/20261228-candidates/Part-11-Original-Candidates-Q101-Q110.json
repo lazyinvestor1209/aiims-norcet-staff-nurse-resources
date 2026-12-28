@@ -1,0 +1,284 @@
+{
+  "status": "Candidate only — non-learner, no active scoring or publication.",
+  "part": "Part 11, Q101–Q110, Section 3 third ten",
+  "count": 10,
+  "difficulty": {
+    "E": 4,
+    "M": 4,
+    "D": 2
+  },
+  "cumulative": {
+    "items": 110,
+    "E": 44,
+    "M": 44,
+    "D": 22,
+    "optionRationales": 440
+  },
+  "target": {
+    "questions": 160,
+    "E": 64,
+    "M": 64,
+    "D": 32,
+    "sections": 4,
+    "sectionQuestions": 40,
+    "sectionTarget": {
+      "E": 16,
+      "M": 16,
+      "D": 8
+    },
+    "minutesPerSection": 45,
+    "marking": "+1/-1/3/0",
+    "content": "Nursing only; no GK, Aptitude, or SSC."
+  },
+  "prior": {
+    "head": "3926bdd9d567af04b803d2b471b58fc21b59d02c",
+    "part01Blob": "d98d64dcd40da2606b378e2f6d775601dccabb16",
+    "part02Blob": "437da13c99bbb60a679288707d79e46a25485f97",
+    "part03Blob": "5657e93b6cdb9bbc8e937d8c7b8107d784c6e626",
+    "part04Blob": "4aba9edb15e485ee20d85809f3e204fb91975770",
+    "part05Blob": "07abc736ad7ed571ebe11061832ccb1a4663fc8c",
+    "part06Blob": "ee6b3cedc1c7fd44085a1de89a2dad679ebe6545",
+    "part07Blob": "2b0c0653a8d0530202a171edc0c0088c373549fa",
+    "part08Blob": "5a0be7257448187f29b35bbdf75bf74d0bc11f07",
+    "part09Blob": "dfafc674ad9d02c329d64bc8eebb510493c0dc9c",
+    "part10Blob": "35640be0247c1a9014e3b518c18b05522522ada2"
+  },
+  "finalAssembly": "Section3 first30 are immutable key-first Evidence; final 10 should be4E4M2D, then assemble all40 with 16E16M8D and exactly10 keys per A-D (4E4M2D per letter) after complete final review. Preserve prior Section1 and Section2 manifests.",
+  "sourceBoard": {
+    "main": "80f9300fb5d897c289a95c8e66ae36f1e4411395",
+    "base": "bcffaabf9ee8e3e316cc3e47379262367bfe8a25",
+    "baseKeyedOccurrences": 49241,
+    "baseExportSha256": "f02022f1be53d1d52062bce3b31672a568458efb2c92913a66f94ea3d72fd797",
+    "exactDelta": {
+      "source": "Current main compare, #834 exact four files: 20 CP, 20 Hypothermia, two non-scoring release review files; canonical parser returned 40 keyed contributions",
+      "deltaExportSha256": "6eec97bfc098e42bea77bc1402432adc74d65fef1454ea9700d4d5a3b4247ce8",
+      "hypothermia": "3ddd99b646f539f1f7b6b303bc81e95401a87a44",
+      "cerebralPalsy": "59cf067e26787813309c10eec25ee672380854ab"
+    },
+    "screenedOccurrences": 49321,
+    "caveat": "Exact canonical parser keyed occurrences including active, archived, Evidence and Drafts duplicates; not unique live total.",
+    "postScreenedMainDelta": "Current comparison through f1ef6316: #841 20 Eye/Ear topical medication questions active exact bank cf12dea5416152ce2af2449e2508a9d0a1afa71a, review d1a03ab7f4a32f8b9dd2e5dcf98d49ff1e55b2a0, canonical parser 20 keyed and zero rejected; prior #838/#840 SSC/social and #839 policy gate do not change nursing questions. Four repaired Respiratory objectives screened as current peers. #843 Mains001 and Psychology01 history-safe difficulty versions, no new learning objectives; parent independently verified exact160 +120 stems/options/keys/IDs/explanations unchanged. #844 added exact 20 Rectal/Vaginal Easy questions. Fetched from actual80f9300f source, parsed question headings and answer-key markers for all20, appended to current lexical corpus; no other changed learner bank."
+  },
+  "sourceVerification": {
+    "references": "Current official NICE PDFs NG89 p17 and p34; NG101 p56; NG131 indexed p48; NG150 p16; NG125 p9; NG71 p21; NG192 p28; NG65 p9. All source-based original practice, not PYQ."
+  },
+  "screening": {
+    "active": "49,321 keyed occurrences incl active/archive/Evidence/Drafts, #843 metadata-only equivalent objectives and exact new #844 source20. Preliminary rejected psychiatric VTE repeat (P4), Mains011 dressing specialist, hereditary thrombophilia index test Mains002, breast DEXA baseline AI, thyroid hemi monitoring, Parkinson anticholinergics P3, isCGM care worker, no extra cancer tests after unprovoked VTE. Exact Q108 PRN minimum repeat interval overlaps Mains010 Q139; replaced with obstetric combined prophylaxis. Final exact top5 and replacement top8 plus targeted queries reviewed.",
+    "comparisonNotes": [
+      "Q101 daily VTE prophylaxis review in palliative care, not general surgical mobility prophylaxis or routine admission risk assessment.",
+      "Q102 no routine ipsilateral soft tissue mammography postmastectomy, distinct surveillance imaging decision.",
+      "Q103 offer sperm storage before ADT for fertility desire, distinct from ADT purpose, bone and metabolic assessment.",
+      "Q104 emergency replacement care plan if carer falls ill, distinct from general carer education and escalation contacts.",
+      "Q105 no blanket prophylactic bisphosphonate for every ADT recipient, distinct from assessing baseline bone risk and treating osteoporosis.",
+      "Q106 dirty/infected surgical wound antibiotics treatment beyond prophylaxis, distinct from wound classification or extending prophylaxis for drain.",
+      "Q107 early Parkinson physiotherapy assessment even independent mobility, distinct from earlier speech/swallow referral or general exercise.",
+      "Q108 combined LMWH+IPC in prolonged postCS immobility ≥3 days per NG89, distinct from generic IPC function/skin checks and mechanical-only contraindicated drug pathway.",
+      "Q109 higher-risk postCS neuraxial morphine hourly ≥12h monitoring vs low-risk diamorphine routine, distinct from generic delayed opioid surveillance, PCA IV post-stop checks and post-general anaesthetic routine frequency.",
+      "Q110 after qualifying acute uveitis history, psoriasis direct rheum vs no psoriasis HLA-B27 branch, distinct from history elicitation and diagnostic interpretation of negative HLA alone."
+    ],
+    "held": "Independent urgent_mock_navigation exact810671f9545df1291ce56e21321d75b7d894abf8 all10 PASS against4,112 retained/current/peer and intra110 incl IPF20, #84420, Resp4 and previous100. Q108 specific ≥3d mobility branch distinct from other postCS risk assessment; Q109 opioid-specific monitoring distinct from general anaesthetic recovery; Q103 fertility vs Q105 bone prevention and Q107 early physiotherapy vs speech referral distinct. No hard equivalence or intra-paper cue.",
+    "clinical": "Independent release_verify final exact810671f9545df1291ce56e21321d75b7d894abf8 clinical source keys/calibration PASS 4E4M2D; Q108 NG89 1.16.6 source p34 ≥3 days expected reduced mobility up to6wk postpregnancy and LMWH+IPC where appropriate; previous 9 independent PASS on1885606. All40 rationales verified; no scoring."
+  },
+  "items": [
+    {
+      "id": "NM12-101",
+      "d": "E",
+      "chapter": "Oncology-and-Palliative-Care",
+      "topic": "Daily review of VTE prophylaxis in palliative care",
+      "stem": "A hospital patient receiving palliative care has an individualised plan for venous thromboembolism prophylaxis. The patient is not in the last days of life. How often should the team review whether the prophylaxis remains appropriate under NICE NG89?",
+      "opts": [
+        "Daily, considering the patient's views, current clinical condition and multidisciplinary advice.",
+        "Only when the patient is transferred to another care area.",
+        "At a fixed weekly interval even if bleeding risk or care goals change.",
+        "Once at admission, with the same plan maintained until discharge."
+      ],
+      "rationales": [
+        "The balance of clot prevention, bleeding risk, treatment burden and care goals can change. NICE recommends daily review in palliative care, involving the patient and relevant carers/team as appropriate.",
+        "A transfer is not the only occasion when benefits or burdens can change.",
+        "Waiting a week can miss important changes. More urgent assessment is needed if a concern develops.",
+        "An admission decision is not intended to replace ongoing reassessment during palliative care."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng89/resources/venous-thromboembolism-in-over-16s-reducing-the-risk-of-hospitalacquired-deep-vein-thrombosis-or-pulmonary-embolism-pdf-1837703092165#page=17"
+    },
+    {
+      "id": "NM12-102",
+      "d": "E",
+      "chapter": "Oncology-and-Palliative-Care",
+      "topic": "Mammography after unilateral mastectomy",
+      "stem": "A woman has had a left mastectomy for breast cancer. She is clinically well and attends coordination of routine surveillance; the right breast remains intact. Which site should not undergo routine mammography according to NICE NG101?",
+      "opts": [
+        "The soft tissues on the left side where the breast was removed.",
+        "The intact right breast, because treatment was for the opposite side.",
+        "Both sides, because routine mammographic follow-up is no longer appropriate after mastectomy.",
+        "Neither side should be excluded; routine mammography is required of both the left mastectomy bed and intact right breast."
+      ],
+      "rationales": [
+        "Routine mammography of the soft tissues on the mastectomy side is not recommended. The remaining breast follows the appropriate surveillance plan; new symptoms still require clinical review.",
+        "The intact breast can still require surveillance and should not be excluded because the cancer was on the other side.",
+        "Follow-up need not stop merely because one breast was removed.",
+        "Routine mammography of the removed breast's soft tissues is not recommended. A new clinical concern may require a different targeted assessment."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng101/resources/early-and-locally-advanced-breastcancer-diagnosis-and-management-pdf-66141532913605#page=56"
+    },
+    {
+      "id": "NM12-103",
+      "d": "E",
+      "chapter": "Oncology-and-Palliative-Care",
+      "topic": "Fertility discussion before prostate cancer androgen deprivation",
+      "stem": "A man with prostate cancer is preparing to start long-term androgen deprivation therapy and wishes to preserve the possibility of fathering children. Which supportive referral should the nurse help arrange before treatment?",
+      "opts": [
+        "Fertility counselling and an offer of sperm storage.",
+        "Delay fertility referral until he has completed prolonged androgen deprivation.",
+        "Offer a routine prostate biopsy to evaluate fertility potential instead of counselling.",
+        "Advise that fertility preservation is not relevant when the treatment targets hormone levels."
+      ],
+      "rationales": [
+        "Long-term androgen deprivation can impair ejaculation and fertility. Discuss these possible effects and facilitate sperm storage before treatment where appropriate, in coordination with the cancer team.",
+        "Delaying the discussion until after therapy risks missing the opportunity to preserve fertility.",
+        "A prostate biopsy is used for another clinical purpose and does not replace fertility support.",
+        "Hormone suppression is precisely why fertility effects should be discussed. The patient's preferences guide the decision."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng131/resources/%20prostate-cancer-%20diagnosis-and-management-pdf-66141714312133#page=48"
+    },
+    {
+      "id": "NM12-104",
+      "d": "E",
+      "chapter": "Community-Health-Nursing",
+      "topic": "Emergency replacement care planning for adult carers",
+      "stem": "An unpaid family carer provides most of the daily support for an adult with long-term disability. During the carer's assessment, the carer worries about what would happen if they suddenly became too ill to help. Which additional plan should the nurse discuss?",
+      "opts": [
+        "An emergency replacement-care arrangement that identifies suitable backup support.",
+        "Wait until a crisis occurs before considering replacement care.",
+        "Assume another relative will automatically take over without discussing availability.",
+        "Document the concern but restrict planning to scheduled planned respite only."
+      ],
+      "rationales": [
+        "A backup care plan reduces the chance of the person being left without needed support if the usual carer unexpectedly becomes unavailable. Discuss practical arrangements in advance with appropriate services and the people involved.",
+        "Waiting for a crisis can delay safe support.",
+        "A family member's ability or willingness should not be assumed. The backup arrangement must be discussed.",
+        "Planned respite is helpful but does not necessarily cover sudden illness or another emergency."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng150/resources/supporting-adult-carers-pdf-66141833564869#page=16"
+    },
+    {
+      "id": "NM12-105",
+      "d": "M",
+      "chapter": "Oncology-and-Palliative-Care",
+      "topic": "Bone protection with androgen deprivation therapy",
+      "stem": "A man starting long-term androgen deprivation treatment for prostate cancer has undergone fracture risk assessment. He has no established osteoporosis or other indication for a bone-protective drug. A routine bisphosphonate prescription for every patient receiving this treatment is proposed. What should the nurse clarify under NICE NG131?",
+      "opts": [
+        "Bisphosphonates should not be routinely offered to every patient solely to prevent osteoporosis from androgen deprivation; treatment is based on individual risk and clinical indication.",
+        "All patients starting androgen deprivation should receive bisphosphonates automatically regardless of bone risk.",
+        "Bone health assessment can be omitted because medication prophylaxis is effective for everyone.",
+        "Bisphosphonates are never appropriate in prostate cancer, even if osteoporosis is later documented."
+      ],
+      "rationales": [
+        "Androgen deprivation increases bone risk, but NICE advises against giving bisphosphonates routinely to all patients for prevention. Continue risk-based assessment and clinician-directed care if a specific indication is present.",
+        "Automatic treatment ignores the individual benefit, harms and indication.",
+        "Bone health assessment remains important for deciding on appropriate prevention or treatment.",
+        "A recommendation against routine preventive use does not preclude indicated treatment of established osteoporosis."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng131/resources/%20prostate-cancer-%20diagnosis-and-management-pdf-66141714312133#page=48"
+    },
+    {
+      "id": "NM12-106",
+      "d": "M",
+      "chapter": "Perioperative-Nursing",
+      "topic": "Antibiotic treatment in dirty or infected surgery",
+      "stem": "During an abdominal operation, the surgical team identifies established infection in the operative wound. Standard perioperative prophylaxis has already been given. Which medication principle should the nurse expect the prescriber to address under NICE NG125?",
+      "opts": [
+        "Provide appropriate antibiotic treatment in addition to perioperative prophylaxis, tailored to the established infection.",
+        "Use the prophylactic dose alone because a dirty wound needs no additional treatment after source control.",
+        "Stop antimicrobial review once the operation ends, even if ongoing infection is documented.",
+        "Repeat the standard prophylactic regimen for an arbitrary fixed duration without assessing the infection."
+      ],
+      "rationales": [
+        "Prophylaxis is intended to prevent infection, but a dirty or already infected wound involves established infection requiring appropriate treatment. The prescriber chooses treatment based on the operative and clinical findings and relevant protocols.",
+        "Source control is important, but prophylaxis alone does not necessarily treat established infection.",
+        "Established infection requires assessment of treatment needs, response and safety after surgery.",
+        "Treatment should be selected for the actual infection rather than simply extending a preventive regimen without review."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng125/resources/surgical-site-infectionsprevention-and-treatment-pdf-66141660564421#page=9"
+    },
+    {
+      "id": "NM12-107",
+      "d": "M",
+      "chapter": "Neurological-System",
+      "topic": "Early Parkinson disease physiotherapy advice before mobility disability",
+      "stem": "A patient has recently received a Parkinson disease diagnosis and remains independently mobile without current balance difficulty. The patient asks how to prepare for possible future mobility changes and stay active safely. What plan is consistent with NICE NG71?",
+      "opts": [
+        "Consider early referral to a physiotherapist experienced in Parkinson disease for assessment, education and physical activity advice.",
+        "Refer only after the patient develops repeated falls or becomes dependent on help to walk.",
+        "Recommend avoiding physical activity until measurable balance impairment develops.",
+        "Limit advice to generic exercise leaflets without considering a specialist physiotherapy assessment."
+      ],
+      "rationales": [
+        "Early Parkinson-specific physiotherapy can be considered before disability develops. It supports assessment, suitable physical activity and education tailored to the person's condition and preferences.",
+        "Waiting for recurrent falls misses an opportunity for early assessment and education.",
+        "Avoiding activity unnecessarily may reduce function and fitness. Activity should be tailored for safety.",
+        "General information may help but does not replace considering specialist assessment and personalised advice."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng71/resources/parkinsons-disease-in-adults-pdf-1837629189061#page=21"
+    },
+    {
+      "id": "NM12-108",
+      "d": "M",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Combined thromboprophylaxis after prolonged post-caesarean immobility",
+      "stem": "A woman who recently delivered by caesarean section is expected to have markedly reduced mobility for four days after surgery. The clinical team has assessed bleeding risk and documented that both prescribed LMWH and intermittent pneumatic compression are suitable. Under NICE NG89, which preventive approach should the nurse help coordinate?",
+      "opts": [
+        "Consider combined prescribed LMWH and intermittent pneumatic compression because reduced mobility is expected for at least three days.",
+        "Use only the prescribed LMWH because mechanical prevention is never considered after caesarean birth.",
+        "Use anti-embolism stockings as the first mechanical option even though intermittent pneumatic compression is suitable.",
+        "Delay additional prevention until the woman has already been immobile for four days."
+      ],
+      "rationales": [
+        "In women up to six weeks after pregnancy who are likely to have significantly reduced mobility for three or more days after surgery, NICE advises considering LMWH plus mechanical prophylaxis. Intermittent pneumatic compression is the first mechanical choice when suitable. Timing and duration follow the individual's clinical and anaesthetic safety plan.",
+        "This duration of reduced mobility is a specific indication to consider combined prevention, not a reason to exclude suitable mechanical support.",
+        "Stockings are an alternative in this pathway when intermittent pneumatic compression is contraindicated.",
+        "The anticipated length of immobility guides prevention planning. Waiting until several days have already passed unnecessarily leaves a period of increased risk."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng89/resources/venous-thromboembolism-in-over-16s-reducing-the-risk-of-hospitalacquired-deep-vein-thrombosis-orpulmonary-embolism-pdf-1837703092165#page=34"
+    },
+    {
+      "id": "NM12-109",
+      "d": "D",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Post-caesarean surveillance according to neuraxial opioid and respiratory risk",
+      "stem": "Two women have recovered to haemodynamic stability following uncomplicated caesarean birth under spinal anaesthesia. Patient 1 received intrathecal morphine and has documented respiratory-depression risk factors. Patient 2 received intrathecal diamorphine and has no such known risk factors or current clinical concerns. Which respiratory monitoring pathway matches NICE NG192?",
+      "opts": [
+        "For patient 1, monitor oxygen saturation, respiratory rate and sedation hourly for at least 12 hours after birth and extend if clinically indicated; for patient 2, use routine postnatal observations per local protocol.",
+        "Use routine postnatal observations alone for both once blood pressure has returned to baseline.",
+        "For patient 1, use hourly observations for two hours only; patient 2 requires hourly respiratory monitoring for at least 12 hours regardless of risk.",
+        "Both require identical prolonged hourly respiratory monitoring, regardless of opioid used or individual risk factors."
+      ],
+      "rationales": [
+        "Neuraxial morphine may have a longer risk period for respiratory depression. With documented risk factors, NICE recommends hourly oxygen saturation, breathing rate and sedation checks for at least 12 hours, continuing if concerns remain. Low-risk neuraxial diamorphine recipients follow routine postnatal observations unless their condition changes.",
+        "Haemodynamic stability does not remove the additional opioid-related respiratory risk in the first patient.",
+        "A two-hour limit is not enough for the higher-risk morphine pathway, and the low-risk diamorphine pathway is different.",
+        "Risk, opioid and clinical condition guide the monitoring schedule; prolonged identical observation is not automatically required for both."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng192/resources/caesarean-birth-pdf-66142078788805#page=28"
+    },
+    {
+      "id": "NM12-110",
+      "d": "D",
+      "chapter": "Eye-and-ENT-Nursing",
+      "topic": "Case-finding for spondyloarthritis in patients with acute anterior uveitis",
+      "stem": "Two adult patients receiving immediate ophthalmic assessment for acute anterior uveitis report low-back pain that began before age 45 and has lasted longer than three months. On skin examination, patient 1 has psoriasis, while patient 2 has no psoriasis or psoriatic-looking skin complaint. Which additional case-finding pathway should the nurse anticipate while ensuring that eye treatment continues?",
+      "opts": [
+        "Refer patient 1 for rheumatology assessment; for patient 2, arrange HLA-B27 testing and refer if positive, with further assessment if clinical concern persists.",
+        "Require a positive HLA-B27 result before rheumatology referral for either patient, irrespective of psoriasis.",
+        "Refer only patient 2 directly for rheumatology, because psoriasis explains patient 1's eye symptoms without needing assessment.",
+        "Treat the eye problem without any rheumatology-related case-finding in either patient despite the qualifying back symptoms."
+      ],
+      "rationales": [
+        "Once the joint or back-pain criterion is met, psoriasis or psoriatic skin findings support direct rheumatology referral. When these findings are absent, NICE advises HLA-B27 testing and referral if positive. A negative result does not universally exclude spondyloarthritis, and persistent concerns still need clinical review.",
+        "The psoriasis branch does not require a positive HLA-B27 test before referral in this case-finding pathway.",
+        "Psoriasis with qualifying symptoms is a reason to assess for associated inflammatory joint disease, not to dismiss the risk.",
+        "Urgent eye care remains essential, but additional case-finding can identify associated inflammatory disease that needs specialist assessment."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng65/resources/spondyloarthritis-in-over-16s-diagnosis-and-management-pdf-1837575441349#page=9"
+    }
+  ]
+}
