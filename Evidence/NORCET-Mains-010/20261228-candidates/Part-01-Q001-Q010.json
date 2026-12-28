@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM10-001",
+    "d": "M",
+    "chapter": "Obstetric-and-Midwifery-Nursing",
+    "topic": "PPH early observation after bleeding control",
+    "stem": "A woman has been treated for atonic postpartum haemorrhage. Bleeding has stopped and her initial vital signs are improving. Under the December 2025 ICMR workflow, how often should the nurse check her vital signs during the first 30 minutes after bleeding is controlled?",
+    "opts": [
+      "Every 10 minutes",
+      "Every 15 minutes",
+      "Every 30 minutes",
+      "Every 60 minutes"
+    ],
+    "rationales": [
+      "The workflow specifies observations every 10 minutes for the first 30 minutes, then every 15 minutes for the next 30 minutes and every 30 minutes for the subsequent period until stable. Any recurrent bleeding or deterioration requires immediate assessment.",
+      "Fifteen-minute checks are specified for the next 30-minute period after the initial phase.",
+      "Thirty-minute observations apply later in the recovery phase, not immediately after control.",
+      "Hourly review is less frequent than the initial monitoring specified."
+    ],
+    "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382528_updatedpostpartumhaemorrhage.pdf#page=1"
+  },
+  {
+    "id": "NM10-002",
+    "d": "D",
+    "chapter": "Nutrition-and-Dietetics",
+    "topic": "SAM moderate weight gain during rehabilitation",
+    "stem": "A child undergoing nutritional rehabilitation for severe acute malnutrition has consistently gained 7 g/kg/day over several days. There is no new danger sign. What action follows India's F-IMNCI monitoring guidance?",
+    "opts": [
+      "Check whether feeding targets are being met and review for overlooked infection",
+      "Classify this as poor weight gain and restart emergency resuscitation",
+      "Classify this as good catch-up growth without reviewing current feeding",
+      "Reduce the prescribed energy intake because weight gain is excessive"
+    ],
+    "rationales": [
+      "A gain of 5–10 g/kg/day is considered moderate in the F-IMNCI module. Assess whether the planned intake is being achieved and whether an infection may have been missed; clinical findings guide further care.",
+      "The module considers less than 5 g/kg/day poor and recommends fuller assessment; the child described falls in the moderate band and has no emergency indication in the stem.",
+      "Good catch-up growth is greater than 10 g/kg/day in the named monitoring scheme, so 7 g/kg/day warrants review.",
+      "This is not excessive catch-up growth in the programme; reducing intake without assessing the child could hamper recovery."
+    ],
+    "src": "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Participant-Module-2023.pdf#page=207"
+  },
+  {
+    "id": "NM10-003",
+    "d": "E",
+    "chapter": "Neonatal-Nursing",
+    "topic": "Newborn transfer maternal presence to support feeding",
+    "stem": "A newborn needs interfacility transfer after stabilization. The mother is medically fit to travel. What arrangement does India's CEmONC curriculum encourage to help maintain the baby's nutrition?",
+    "opts": [
+      "Arrange for the mother to accompany the baby where feasible",
+      "Ask the mother to travel only after the baby's feeding plan is completed",
+      "Send expressed milk with the transfer team but discourage the mother from accompanying",
+      "Plan to reunite mother and baby at the routine postnatal visit"
+    ],
+    "rationales": [
+      "The national curriculum encourages transfer of the mother with the baby when feasible so she can continue breastfeeding or provide expressed breast milk. Safe transport and the condition of both patients must guide the plan.",
+      "Unnecessary separation may make feeding and lactation more difficult.",
+      "Expressed milk can be helpful, but when the mother is well enough to accompany the baby, her presence is encouraged.",
+      "Early feeding and parental involvement should not be delayed until a later routine visit."
+    ],
+    "src": "https://nhm.gov.in/images/pdf/programmes/maternal-health/guidelines/Revised_CEmONC_curriculum_2024-Part_2.pdf#page=93"
+  },
+  {
+    "id": "NM10-004",
+    "d": "M",
+    "chapter": "Communicable-and-Tropical-Diseases",
+    "topic": "Leprosy ulcer referral after home self-care",
+    "stem": "A person affected by leprosy is using prescribed footwear and regular wound care for a small plantar trophic ulcer. After 15 days the ulcer has not started to heal. There is no acute redness, fever or other emergency feature. What does the Indian DPMR operational guidance advise?",
+    "opts": [
+      "Arrange review at the appropriate health facility",
+      "Continue the same care until the next annual programme visit",
+      "Increase walking activity to stimulate healing before further assessment",
+      "Replace protective footwear with standard footwear until the ulcer closes"
+    ],
+    "rationales": [
+      "The NLEP disability prevention and medical rehabilitation guideline advises referral if an ulcer has not begun healing within 15 days or worsens. New neurological symptoms or infection signs need earlier review.",
+      "A persistently non-healing ulcer needs assessment well before annual follow-up.",
+      "Additional loading may worsen an insensitive plantar wound.",
+      "Protective footwear is part of self-care; it should be reviewed for suitability rather than abandoned without assessment."
+    ],
+    "src": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/516.pdf#page=54"
+  },
+  {
+    "id": "NM10-005",
+    "d": "M",
+    "chapter": "Pharmacology",
+    "topic": "Insulin site rotation within region at consistent time",
+    "stem": "A child with type 1 diabetes routinely uses the abdomen for the breakfast insulin dose. The nurse notices that the child injects into the same small spot each morning. Under India's RBSK 2026 diabetes guidance, what teaching is most appropriate?",
+    "opts": [
+      "Continue using the same body region for that meal but rotate individual injection spots within it",
+      "Alternate abdomen and thigh for the breakfast dose every day to avoid any regional repetition",
+      "Rotate the injection site only when visible swelling develops",
+      "Use the same small spot for breakfast insulin if glucose control appears satisfactory"
+    ],
+    "rationales": [
+      "RBSK guidance encourages consistency in the chosen body region for a dose at a particular time of day, while rotating individual spots within the region to reduce lipohypertrophy and variability in absorption.",
+      "Changing body regions at the same dose time can alter absorption; the guideline favors rotating within a consistent region.",
+      "Waiting for visible swelling delays preventive rotation.",
+      "Repeated injection into a small spot increases the risk of lipohypertrophy even if measured glucose is currently satisfactory."
+    ],
+    "src": "https://nhm.gov.in/images/pdf/programmes/RBSK/Guidance-Document-on-Diabetes-Mellitus-in-Children-2026_English.pdf#page=68"
+  },
+  {
+    "id": "NM10-006",
+    "d": "D",
+    "chapter": "Renal-and-Urinary-System",
+    "topic": "AKI prolonged unresolved course diagnostic escalation",
+    "stem": "An adult developed acute kidney injury after a severe dehydration episode. The volume deficit has been corrected and urinary obstruction excluded, but the kidney injury remains unresolved after more than two weeks. Which additional investigation pathway is stated in India's July 2026 ICMR workflow?",
+    "opts": [
+      "Specialist evaluation for renal cortical necrosis with appropriate imaging and biopsy if indicated",
+      "Classify the patient as having established chronic kidney disease without further investigation",
+      "Repeat the initial dehydration treatment until renal function normalizes regardless of volume status",
+      "Proceed with kidney transplantation assessment before determining the cause of persistent injury"
+    ],
+    "rationales": [
+      "ICMR identifies AKI not resolving beyond two weeks as a reason to investigate cortical necrosis using clinician-directed contrast-enhanced CT when appropriate and kidney biopsy if indicated. Imaging risks and further testing are individualized.",
+      "Persistent AKI over this interval does not by itself establish CKD, which requires chronicity and clinical assessment.",
+      "The corrected volume status means repeated fluids without assessment could cause overload.",
+      "The cause and potentially reversible factors must be investigated before considering long-term replacement pathways."
+    ],
+    "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807342_nephrology_all.pdf#page=6"
+  },
+  {
+    "id": "NM10-007",
+    "d": "M",
+    "chapter": "Child-Health-Nursing",
+    "topic": "Severe pneumonia nurse observation interval",
+    "stem": "A hospitalized four-year-old with severe pneumonia is receiving prescribed oxygen and antibiotics. The child is currently stable under treatment. According to India's F-IMNCI facilitator guidance, what routine bedside monitoring interval is stated for respiratory rate and oxygen saturation?",
+    "opts": [
+      "Every three hours",
+      "Every six hours",
+      "Every eight hours",
+      "Every twelve hours"
+    ],
+    "rationales": [
+      "The F-IMNCI guide specifies nurse monitoring of respiratory rate and SpO₂ every three hours in severe pneumonia; clinical deterioration requires immediate reassessment and may require more frequent monitoring.",
+      "Six hours is less frequent than the specified routine interval.",
+      "Eight-hour checks correspond to a much longer interval than the pneumonia monitoring recommendation.",
+      "Twelve-hour observations risk missing clinically important deterioration."
+    ],
+    "src": "https://www.nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Facilitator-Guide-2023.pdf#page=49"
+  },
+  {
+    "id": "NM10-008",
+    "d": "E",
+    "chapter": "Nursing-Management-and-Education",
+    "topic": "CPAP service mandatory competency training",
+    "stem": "A district special newborn care unit plans to introduce CPAP. The manager has ensured the availability of equipment, neonatal staff and backup referral support. Which further requirement is emphasized in the 2025 FBNC operational guidance?",
+    "opts": [
+      "Skills-based oxygen delivery and CPAP training for relevant staff",
+      "A general induction on neonatal admission paperwork",
+      "A one-time demonstration of the equipment without practical assessment",
+      "Only completion of the standard inventory documentation"
+    ],
+    "rationales": [
+      "The FBNC guidelines specify mandatory skills-based CPAP training for staff working in units that offer CPAP, with the appropriate oxygen delivery training package. This supports safe application and monitoring.",
+      "Admission procedures are useful, but do not establish competence with respiratory support.",
+      "A demonstration alone is not the mandatory skills-based training requirement.",
+      "Inventory documentation cannot substitute for staff clinical competency."
+    ],
+    "src": "https://nhm.gov.in/images/pdf/programmes/CH-Programmes/FBNC/FBNC%20Operational%20Guidelines%202025.pdf#page=61"
+  },
+  {
+    "id": "NM10-009",
+    "d": "E",
+    "chapter": "Community-Health-Nursing",
+    "topic": "NCD district register continuity of care",
+    "stem": "A nurse at a district NCD clinic is updating the programme's longitudinal register. Which set of patient-level information best supports continued care between facility visits?",
+    "opts": [
+      "Diagnosis, treatment, follow-up and referral information",
+      "Monthly attendance totals and the number of staff on duty",
+      "Medicine stock quantities and the facility's purchase orders",
+      "The number of health-promotion sessions held in each village"
+    ],
+    "rationales": [
+      "India's NP-NCD operational guidance specifies maintaining individual diagnosis, treatment, follow-up and referral records. These details support continuity and tracking of care.",
+      "Attendance and staffing figures are useful management data but do not describe an individual treatment pathway.",
+      "Stock records support supply management rather than individual clinical follow-up.",
+      "Health-promotion counts describe programme activity but cannot establish a person's diagnosis or treatment plan."
+    ],
+    "src": "https://www.mohfw.gov.in/sites/default/files/NP-NCD%20Operational%20Guidelines_0.pdf#page=53"
+  },
+  {
+    "id": "NM10-010",
+    "d": "M",
+    "chapter": "Child-Health-Nursing",
+    "topic": "SAM daily sensory stimulation during nutrition recovery",
+    "stem": "A child admitted for severe acute malnutrition has become withdrawn and rarely plays. The child's condition is stable enough for gradual activity during rehabilitation. Which additional intervention is supported by the Indian F-IMNCI programme?",
+    "opts": [
+      "Provide daily age-appropriate play and emotional and physical stimulation",
+      "Defer social interaction until the child reaches the target weight",
+      "Use bed rest as the routine approach throughout nutritional rehabilitation",
+      "Focus on daily weighing and feeding while leaving play for the later home programme"
+    ],
+    "rationales": [
+      "India's F-IMNCI module includes sensory stimulation and daily play during rehabilitation, because activity and emotional interaction support development and recovery. Match activity to the child's clinical condition.",
+      "Developmental support need not wait until target weight is achieved.",
+      "Routine prolonged bed rest in a clinically stable child can reduce stimulation and activity further.",
+      "Nutritional monitoring is essential, but play and caregiving interaction are also part of the inpatient rehabilitation approach."
+    ],
+    "src": "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Participant-Module-2023.pdf#page=207"
+  }
+]
