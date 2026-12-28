@@ -88,6 +88,23 @@ not PYQ. Do not claim exact official exam wording. Preserve question ID,
 source path and reference URLs in the audit ledger. Exclude held,
 unsupported, mismatched or unverified material.
 
+### Offline generation and ongoing reserve expansion
+
+The scheduled runner also compiles original, source-checked Easy and Medium
+MCQs from `social_carousel/verified_facts.tsv` via `fact_bank.py`. Each
+stable fact ID has a vetted cue, correct answer, three distinct distractors,
+difficulty, explanation, takeaway and inspected authoritative source.
+The compiler expands the question template and deterministically orders
+the options, computing the matching correct letter. All generated items
+are **NORCET-style practice**, never fabricated PYQs. Prioritize genuine
+source-linked exam adaptations as before. The first reserve includes
+71 Easy and 39 Medium original facts. Preserve stable fact IDs and check
+potential overlap with earlier posts before expanding the reserve.
+Do not automatically create new facts, distractors, diagnoses or treatment
+claims with an unchecked model; deterministic template compilation is free
+but finite. Keep adding distinct source-checked content as the pool shrinks.
+Do not claim clinician certification from source checking or CI alone.
+
 ## 4. Answer and caption
 
 Use simple English in the answer cards: state the correct option, explain
@@ -158,6 +175,8 @@ Never copy the access token between chats or accounts.
 Track implementation in:
 - `social_carousel/question_bank.py` — provenance, clinical-reference,
   difficulty and question parsing.
+- `social_carousel/fact_bank.py` and `verified_facts.tsv` — reference-backed
+  offline question compilation and immutable fact identities.
 - `social_carousel/publisher.py` — selection, mix, deduplication, caption,
   state and official Instagram API.
 - `social_carousel/approved_template.py` — brand and image templates.
@@ -168,7 +187,8 @@ Track implementation in:
 Work only on scoped publisher files; preserve concurrent work, study
 automations, website features and configuration. Review current main and
 any relevant PR comments. Use a separate branch, review diff, run unit
-tests and two-day full-bank dry-run validation, then require all applicable
+tests and ten-day full-bank dry-run validation, then require all applicable
 CI checks and current-head review before merging. Do not activate a new
 publication, change the existing schedule or alter credentials for a
 content-only change. Report any failed gate and never bypass safeguards.
+
