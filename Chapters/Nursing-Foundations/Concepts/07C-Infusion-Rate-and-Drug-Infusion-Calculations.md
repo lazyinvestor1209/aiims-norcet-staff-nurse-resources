@@ -23,7 +23,7 @@ The drop factor is the number of drops that make 1 mL of fluid. Its unit is gtt/
 | Pump rate | Volume ÷ time in hours | mL/hr |
 | Gravity rate | Volume × drop factor ÷ time in minutes | gtt/min |
 | Observed gravity volume | Drops/min × running minutes ÷ drop factor | mL |
-| Gravity se hourly volume | Drops/min × 60 ÷ drop factor | mL/hr |
+| Hourly volume from gravity drip | Drops/min × 60 ÷ drop factor | mL/hr |
 
 **Example:** Deliver 240 mL of fluid over 3 hours. The pump rate is 240/3 = 80 mL/hr. With an authorized 15 gtt/mL gravity set, the rate is 240 × 15/180 = 20 gtt/min. The settings use different units but represent the same hourly volume under ideal constant flow.
 
@@ -73,9 +73,9 @@ Some critical-care infusion orders use mcg/kg/min. This means the micrograms of 
 
 1. Ordered mcg/kg/min × dosing weight in kg = mcg/min.
 2. Mcg/min × 60 = mcg/hr.
-3. Bag ki concentration mcg/mL mein nikalo. 1 mg = 1000 mcg.
+3. Calculate the bag concentration in mcg/mL. 1 mg = 1000 mcg.
 4. Mcg/hr ÷ mcg/mL = mL/hr.
-5. Reverse check mein mL/hr × mcg/mL ÷ 60 ÷ kg se original order milna chahiye.
+5. Reverse-check: mL/hr × mcg/mL ÷ 60 ÷ kg should reproduce the prescribed dose.
 
 **Fictional arithmetic example:** The order is 0.3 mcg/kg/min. Verified dosing weight is 60 kg. The bag contains 15 mg in a final 100 mL. Concentration is 150 mcg/mL. Dose = 0.3 × 60 = 18 mcg/min. Hourly dose = 18 × 60 = 1080 mcg/hr. Rate = 1080/150 = 7.2 mL/hr. Reverse check: 7.2 × 150/60/60 = 0.3 mcg/kg/min.
 
@@ -94,7 +94,7 @@ In actual bedside practice, use the drug reference, prescription and local polic
 
 ### Quick revision
 
-| Trap | Yaad rakho |
+| Trap | Remember |
 |---|---|
 | gtt/min and mL/hr | These are different units. |
 | 30 minutes | 0.5 hour. |

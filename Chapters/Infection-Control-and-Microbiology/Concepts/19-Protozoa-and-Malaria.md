@@ -4,11 +4,11 @@
 
 ## Basic classification
 
-Protozoa unicellular eukaryotic parasites hain. Trophozoite active feeding or replicating form ho sakta hai. Cyst protective environmental form ho sakta hai, but all protozoa cyst nahi banate. Parasite life stage, clinical syndrome and specimen type diagnosis guide karte hain.
+Protozoa are single-celled eukaryotic parasites. A trophozoite can be the active feeding or multiplying form. A cyst can act as a protective environmental form, although not all protozoa form cysts. The stage of the parasite, the clinical syndrome and the specimen type help guide diagnosis.
 
 ## Malaria life cycle and pathophysiology
 
-Female Anopheles sporozoites inoculate karti hai. Sporozoites liver cells tak jaate hain. Hepatic multiplication ke baad merozoites release hote hain jo RBC infect karte hain. RBC multiplication and rupture anemia, fever and inflammatory response contribute karte hain. Some parasites gametocytes bante hain, jo mosquito ingest karti hai. Sexual reproduction mosquito mein hoti hai. Isliye mosquito definitive host aur human intermediate host hai.
+An infected female Anopheles mosquito injects sporozoites. These travel to liver cells. After multiplying in the liver, merozoites are released and infect red blood cells (RBCs). Multiplication and rupture of RBCs contribute to anemia, fever and the inflammatory response. Some parasites develop into gametocytes, which can be taken up by a mosquito. Sexual reproduction occurs within the mosquito. The mosquito is therefore the definitive host and the human is the intermediate host.
 
 ```mermaid
 flowchart LR
@@ -30,15 +30,15 @@ flowchart LR
 | P. malariae | Classical quartan fever periodicity |
 | P. knowlesi | Zoonotic species, can progress severely |
 
-Fever periodicity alone diagnosis nahi hai. Early and severe malaria irregular fever de sakti hai. Falciparum infected RBC microvascular endothelium adhere kar sakte hain. Organ perfusion impair ho sakti hai. Altered consciousness, seizures, respiratory distress, shock, severe anemia, hypoglycemia and renal injury urgent warning signs hain. Pregnancy and children higher-risk groups ho sakte hain.
+A repeating fever pattern alone does not establish a diagnosis of malaria. Early or severe malaria may cause irregular fever. Red blood cells infected with P. falciparum can adhere to the lining of small blood vessels and reduce blood flow to organs. Altered consciousness, seizures, respiratory distress, shock, severe anemia, hypoglycemia and kidney injury are urgent warning signs. Pregnant patients and children may be at higher risk.
 
 ## Diagnosis, treatment and nursing care
 
-Thick film sensitive parasite detection support karta hai. Thin film species and parasitemia assessment mein useful hai. RDT antigens detect karta hai, some antigens therapy ke baad persist kar sakte hain. High suspicion mein initial negative test repeat evaluation require kar sakta hai. Severe malaria mein emergency treatment diagnostic confirmation ke liye delay nahi hona chahiye. WHO parenteral artesunate followed by complete appropriate oral treatment recommend karta hai. Uncomplicated regimen species, resistance, pregnancy and local guidelines par depend karta hai. Vivax and ovale radical cure G6PD and eligibility assessment require kar sakti hai. Primaquine pregnancy mein generally contraindicated hai. Nurse ABC, blood glucose, perfusion, consciousness, urine output, anemia and respiratory status monitor karti hai. Prescriber medication plan decide karta hai.
+A thick blood film supports sensitive parasite detection. A thin blood film helps identify the species and estimate parasitemia (the amount of parasites in the blood). Rapid diagnostic tests (RDTs) detect parasite antigens, and some antigens may remain detectable after treatment. If suspicion is high, an initial negative test may require repeat evaluation. Emergency treatment of severe malaria should not be delayed while waiting for diagnostic confirmation. WHO recommends parenteral artesunate followed by a complete appropriate oral treatment. The regimen for uncomplicated malaria depends on species, resistance, pregnancy and local guidelines. Radical cure of vivax or ovale malaria may require G6PD testing and eligibility assessment. Primaquine is generally contraindicated in pregnancy. The nurse monitors airway, breathing and circulation, blood glucose, perfusion, consciousness, urine output, anemia and respiratory status. The prescriber determines the medication plan.
 
 ## Community prevention
 
-Insecticide-treated nets, indoor residual spraying as programme-directed, vector surveillance and prompt diagnosis/treatment important hain. API annual confirmed cases per 1000 population at risk hai. Example 120/60000 × 1000 = 2. Programme definition and reporting follow karo.
+Insecticide-treated mosquito nets, indoor residual spraying as directed by the programme, vector surveillance and prompt diagnosis and treatment are important. The annual parasite incidence (API) is the number of confirmed cases annually per 1,000 people at risk. Example: 120/60000 × 1000 = 2. Follow the programme's definition and reporting requirements.
 
 ## Other protozoa
 
@@ -52,7 +52,7 @@ Insecticide-treated nets, indoor residual spraying as programme-directed, vector
 | Leishmania | Sandfly vector, visceral fever and splenomegaly |
 | Naegleria | Rare nasal freshwater exposure, fulminant CNS disease |
 
-Giardia intermittent shedding se multiple stool samples useful ho sakte hain. Entamoeba tissue invasion liver abscess cause kar sakti hai. Routine microscopy E. dispar distinction reliably nahi karti. Invasive disease tissue-active therapy followed by luminal treatment require kar sakti hai. Cryptosporidium relatively chlorine tolerant hai. Hydration and severe immunosuppression risk assess karo. Trichomoniasis partner management reinfection reduce karta hai. Toxoplasmosis pregnancy mein safe food and soil hygiene important hain. Advanced HIV mein CNS reactivation possible hai. Visceral leishmaniasis macrophage amastigotes and pancytopenia se associated hai. Suspected Naegleria with rapid neurological decline emergency hai.
+Giardia may be shed intermittently, so examining multiple stool specimens may help. Entamoeba can invade tissue and cause a liver abscess. Routine microscopy cannot reliably distinguish E. dispar. Invasive disease may require tissue-active treatment followed by luminal treatment. Cryptosporidium is relatively resistant to chlorine. Assess hydration and the risk associated with severe immunosuppression. Partner management in trichomoniasis reduces reinfection. Safe food and soil hygiene are important to prevent toxoplasmosis during pregnancy. Reactivation in the central nervous system is possible in advanced HIV. Visceral leishmaniasis is associated with amastigotes in macrophages and pancytopenia, which means reduced counts of multiple types of blood cells. Suspected Naegleria infection with rapid neurological decline is an emergency.
 
 ## Sources and videos
 
@@ -64,7 +64,7 @@ Giardia intermittent shedding se multiple stool samples useful ho sakte hain. En
 
 ## Additional clinical and video references — 27 November 2026
 
-[India NCVBDC programme guidelines](https://ncvbdc.mohfw.gov.in/index1.php?lang=1&level=1&lid=3686&sublinkid=5899) and [WHO malaria guidelines](https://www.who.int/teams/global-malaria-programme/guidelines-for-malaria) should guide India-specific study. [CDC severe malaria guidance](https://www.cdc.gov/malaria/hcp/clinical-guidance/iv-artesunate-us.html) provides additional clinical context, not a substitute for Indian dosing policy. Delayed hemolysis after IV artesunate is a follow-up concern. Nurse new pallor, dark urine aur fatigue ko promptly report karti hai. Relapse dormant liver parasites se aur recrudescence incompletely cleared blood-stage parasites se ho sakti hai.
+[India NCVBDC programme guidelines](https://ncvbdc.mohfw.gov.in/index1.php?lang=1&level=1&lid=3686&sublinkid=5899) and [WHO malaria guidelines](https://www.who.int/teams/global-malaria-programme/guidelines-for-malaria) should guide India-specific study. [CDC severe malaria guidance](https://www.cdc.gov/malaria/hcp/clinical-guidance/iv-artesunate-us.html) provides additional clinical context, not a substitute for Indian dosing policy. Delayed hemolysis after IV artesunate is a follow-up concern. The nurse promptly reports new pallor, dark urine and fatigue. Relapse may result from dormant parasites in the liver, while recrudescence may result from blood-stage parasites that were not completely cleared.
 
 - Concept: [Malaria In Hindi — BSc Nursing life cycle and treatment](https://www.youtube.com/watch?v=-SyZ79Tvjh8), indexed title and description. Channel metadata not retrieved.
 - MCQ practice: [RRB Nursing Superintendent General Science One Shot, Part 7](https://www.youtube.com/watch?v=_OYQ9sXW2DI), indexed chapter at 21:30 covers malaria and kala-azar causative organisms. Channel metadata not retrieved. Full playback remains unverified.

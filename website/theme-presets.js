@@ -21,7 +21,7 @@
  const migrate=value=>value==='dark'?'midnight':value==='light'?'sky':'system';
  function resolve(value,dark){
   const id=valid(value)?value:'system';
-  return id==='system'?(dark?'midnight':'sky'):id;
+  return id==='system'?(dark?'midnight':'daylight'):id;
  }
  function scheme(id){return OPTIONS.find(o=>o.id===id)?.scheme||'light'}
  function getStored(key){try{return env.localStorage?.getItem(key)||null}catch{return null}}

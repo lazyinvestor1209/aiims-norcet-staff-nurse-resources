@@ -4,7 +4,7 @@
 
 ## VAP mechanism and recognition
 
-Endotracheal tube normal airway protection bypass karta hai. Oral colonization, above-cuff secretions, microaspiration and prolonged invasive ventilation infection risk increase karte hain. New fever, purulent secretions, infiltrates and worsening oxygenation clinical assessment require karte hain. Positive aspirate alone pneumonia prove nahi karta. VAE surveillance defined deterioration patterns track karti hai and includes possible noninfectious causes. Clinical VAP diagnosis separate hai.
+An endotracheal tube bypasses normal airway protection. Oral colonization, secretions above the cuff, microaspiration and prolonged invasive ventilation increase infection risk. New fever, purulent secretions, infiltrates and worsening oxygenation require clinical assessment. A positive aspirate alone does not prove pneumonia. Ventilator-associated event (VAE) surveillance tracks defined patterns of deterioration and includes possible noninfectious causes. Clinical diagnosis of ventilator-associated pneumonia (VAP) is separate.
 
 ```mermaid
 flowchart TD
@@ -18,11 +18,11 @@ flowchart TD
 
 ## Adult VAP prevention
 
-Avoid intubation when suitable alternatives exist, but necessary airway support delay mat karo. Head of bed 30–45 degrees when safe, especially feeding. Contraindications document karo. Sedation minimization, spontaneous awakening/breathing trials and early mobility protocol-based hain. Regular toothbrushing and oral care important hain. SHEA 2022 routine oral chlorhexidine solely for adult VAP prevention recommend nahi karti. Historical bundles may list it. Current guidelines and individual indication distinguish karo.
+Avoid intubation when suitable alternatives exist, but do not delay necessary airway support. Keep the head of the bed at 30–45 degrees when safe, especially during feeding. Document contraindications. Sedation minimization, spontaneous awakening and breathing trials, and early mobility follow protocol. Regular toothbrushing and oral care are important. SHEA 2022 guidance does not recommend routine oral chlorhexidine solely for adult VAP prevention, although historical bundles may list it. Distinguish current guidelines from individual indications.
 
-Subglottic drainage tube selected prolonged intubation cases mein useful ho sakti hai. Functioning tube solely to add feature exchange mat karo. Cuff pressure prescribed safe range mein monitor karo, often 20–30 cm H2O. Low pressure leak and high pressure ischemia risk. Circuit routine frequent changes nahi. Soiled or malfunctioning circuit approved protocol se replace karo. Condensate patient airway ki taraf drain mat hone do. Open suction sterile technique, closed system device instructions and clinically indicated suction follow karo. Routine saline instillation generally discouraged hai.
+A subglottic drainage tube may help in selected cases of prolonged intubation. Do not exchange a functioning tube solely to add this feature. Monitor cuff pressure within the prescribed safe range, often 20–30 cm H2O. Low pressure risks leakage, while high pressure risks reduced tissue blood supply. Frequent routine circuit changes are not required. Replace soiled or malfunctioning circuits according to approved protocol. Do not allow condensate to drain towards the patient's airway. Use sterile technique for open suction, follow device instructions for closed suction, and suction when clinically indicated. Routine saline instillation is generally discouraged.
 
-High aspiration risk mein feeding strategy assess karo. Nonventilated dysphagic patient swallow assessment require kar sakta hai. Stress ulcer prophylaxis separate indications follow karti hai. Deterioration mein ABC and urgent evaluation, not delayed for surveillance.
+Assess feeding strategy in people at high risk of aspiration. A nonventilated patient with difficulty swallowing may require a swallowing assessment. Stress ulcer prophylaxis follows separate indications. With deterioration, prioritize airway, breathing, circulation (ABC) and urgent evaluation rather than delaying for surveillance.
 
 ## SSI wound classification
 
@@ -33,13 +33,13 @@ High aspiration risk mein feeding strategy assess karo. Nonventilated dysphagic 
 | Contaminated | Gross spillage or major sterile breach or other defined contamination |
 | Dirty-infected | Existing clinical infection or perforated viscera |
 
-Wound class operative contamination describe karti hai, postoperative SSI diagnosis nahi. Superficial incisional SSI skin/subcutaneous, deep incisional fascia/muscle, organ-space deeper manipulated organ/space involve kar sakti hai. Full surveillance criteria apply karo.
+Wound classification describes contamination during the operation rather than diagnosing a postoperative surgical site infection (SSI). A superficial incisional SSI can involve skin or subcutaneous tissue. Deep incisional SSI can involve fascia or muscle. Organ-space SSI can involve a deeper organ or space manipulated during the procedure. Apply the full surveillance criteria.
 
 ## Perioperative prevention
 
-Remove hair only when needed, clip rather than shave. Most standard IV prophylactic drugs within 60 minutes preincision, longer-infusion agents may need up to 120 minutes. Agent-specific intraoperative redosing when prolonged surgery or blood loss. Routine prophylaxis stop at closure per SHEA guidance, drain alone extension indication nahi. Established infection treatment different hai. Approved alcohol-based skin prep where safe, avoid pooling and ensure drying before electrosurgery. Correct sterile field breach. Maintain appropriate normothermia and safe glucose control. Selected procedures benefit from staphylococcal decolonization. Aseptic postoperative wound care and discharge education important hain.
+Remove hair only when needed, and use clippers rather than shaving. Most standard IV prophylactic drugs are given within 60 minutes before incision. Agents requiring longer infusion may need up to 120 minutes. Follow agent-specific intraoperative redosing when surgery is prolonged or there is blood loss. SHEA guidance recommends stopping routine prophylaxis at closure, and a drain alone is not an indication to extend it. Treatment of an established infection is different. Use approved alcohol-based skin preparation when safe, avoid pooling and ensure drying before electrosurgery. Correct breaches in the sterile field. Maintain appropriate body temperature and safe glucose control. Selected procedures benefit from staphylococcal decolonization. Aseptic postoperative wound care and discharge education are important.
 
-Increasing pain, redness, pus, fever report karo. Rapid deterioration, hypotension, severe disproportionate pain urgent surgical and sepsis evaluation require karte hain. NHSN superficial incisional SSI generally 30 days, deep/organ-space SSI 30 or 90 days according to procedure. Universal 90-day rule incorrect hai. Postdischarge cases can qualify. Compare procedure-specific rates and risk adjustment.
+Report increasing pain, redness, pus or fever. Rapid deterioration, hypotension or severe pain out of proportion to visible findings requires urgent surgical and sepsis evaluation. NHSN superficial incisional SSI surveillance is generally 30 days, while deep and organ-space SSI surveillance is 30 or 90 days depending on the procedure. A universal 90-day rule is incorrect. Postdischarge cases can qualify. Compare procedure-specific rates with risk adjustment.
 
 ## References and videos
 

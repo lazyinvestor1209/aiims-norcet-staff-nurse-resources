@@ -8,42 +8,42 @@
 
 ## 1. Pneumonia
 
-Pneumonia lungs ke functional tissue ka infection hai. Alveoli chhoti air sacs hain jahan oxygen blood mein transfer hoti hai. Infection se inflammation hoti hai aur kuch alveoli mein exudate, yaani inflammatory fluid, jama ho sakta hai. Jab air ki jagah fluid hota hai, toh blood tak oxygen pahunchna difficult ho jaata hai. Isliye patient ko saans lene mein problem aur low oxygen saturation ho sakti hai.
+Pneumonia is an infection of the functional tissue of the lungs. Alveoli are tiny air sacs where oxygen transfers into blood. Infection causes inflammation, and exudate (inflammatory fluid) may collect in some alveoli. When fluid replaces air, oxygen has difficulty reaching the blood. The patient may therefore develop breathlessness and low oxygen saturation.
 
 ![Original schematic of alveolar and pleural changes](../Assets/day-04-alveoli-pleura.svg)
 
-Bacteria, viruses aur fungi causes hain. **Streptococcus pneumoniae** common bacterial cause hai.
+Bacteria, viruses and fungi are possible causes. **Streptococcus pneumoniae** is a common bacterial cause.
 
 | Type | Meaning |
 |---|---|
-| Community-acquired | Healthcare setting ke bahar acquired |
-| Hospital-acquired | Admission ke 48 hours ya uske baad, admission par incubating nahi |
-| Aspiration pneumonia | Oral/gastric contents inhale hone se infection |
-| Viral | Virus se |
+| Community-acquired | Acquired outside a healthcare setting |
+| Hospital-acquired | Develops 48 hours or more after admission and was not incubating at admission |
+| Aspiration pneumonia | Infection after inhalation of oral or gastric contents |
+| Viral | Caused by a virus |
 
-Fever, productive cough, dyspnea, chest pain, tachypnea, crackles aur low SpO2 assess karo. Chest X-ray, CBC, pulse oximetry, sputum culture aur selected severe cases mein blood cultures useful hain. Consolidation mein alveoli fluid se bharte hain; crackles, bronchial breathing aur dull percussion mil sakte hain.
+Assess fever, productive cough, breathlessness, chest pain, rapid breathing, crackles and low SpO2. Chest X-ray, CBC, pulse oximetry, sputum culture and, in selected severe cases, blood cultures are useful. In consolidation, alveoli fill with fluid. Crackles, bronchial breathing and dullness to percussion may occur.
 
-Nursing care: semi-Fowler's/High Fowler's, respiratory rate, oxygen saturation, temperature, prescribed antibiotics for bacterial disease, oxygen when indicated, hydration if not contraindicated, coughing/deep breathing. Monitor for sepsis, respiratory failure, pleural effusion, empyema and lung abscess. New confusion, hypotension ya increasing oxygen need ko urgently escalate karo.
+Nursing care includes semi-Fowler's or High Fowler's position, monitoring respiratory rate, oxygen saturation and temperature, prescribed antibiotics for bacterial disease, oxygen when indicated, hydration if not contraindicated, and coughing and deep breathing. Monitor for sepsis, respiratory failure, pleural effusion, empyema and lung abscess. Urgently escalate new confusion, hypotension or increasing oxygen needs.
 
-**High-yield extension:** Lobar pneumonia ek lobe ka relatively uniform consolidation; bronchopneumonia patchy multifocal involvement. Aspiration pneumonitis chemical injury hai, bacterial aspiration pneumonia infection hai; dono automatically same treatment nahi. CURB-65 severity aid: Confusion, Urea >7 mmol/L, RR ≥30, BP systolic <90 or diastolic ≤60, age ≥65. Har criterion 1 point; score clinical judgment replace nahi karta.
+**High-yield extension:** Lobar pneumonia causes relatively uniform consolidation of one lobe, while bronchopneumonia involves patchy, multiple areas. Aspiration pneumonitis is chemical injury, whereas bacterial aspiration pneumonia is an infection. They do not automatically receive the same treatment. CURB-65 severity aid: Confusion, Urea >7 mmol/L, RR ≥30, BP systolic <90 or diastolic ≤60, age ≥65. Each criterion earns one point. The score does not replace clinical judgement.
 
 ### 🟠 Pneumonia assessment and nursing decisions — study-ready clarification
 
-Community-acquired pneumonia (CAP) hospital ke bahar ya admission ke time community-acquired infection ke roop mein present ho sakti hai. Hospital-acquired pneumonia (HAP) ka usual definition admission ke kam se kam 48 hours baad develop hui pneumonia hai jo admission par incubating nahi thi. Ventilator-associated pneumonia ka separate clinical context hota hai.
+Community-acquired pneumonia (CAP) may develop outside hospital or be present at admission as an infection acquired in the community. Hospital-acquired pneumonia (HAP) is usually defined as pneumonia that develops at least 48 hours after admission and was not incubating when the patient was admitted. Ventilator-associated pneumonia has a separate clinical context.
 
-Consolidation mein lung tissue air ke bajay inflammatory material se bhar jaata hai. Perfusion chal sakti hai lekin ventilation kam ho jaati hai. Is mismatch ki wajah se hypoxemia ho sakti hai. Auscultation aur percussion clues hain, final diagnosis ke liye clinical assessment aur appropriate investigations chahiye.
+During consolidation, inflammatory material replaces air in lung tissue. Perfusion may continue while ventilation is reduced. This mismatch can cause hypoxemia. Auscultation and percussion provide clues, but final diagnosis requires clinical assessment and appropriate investigations.
 
-**CURB-65 example:** 68-year-old alert patient ka RR 32/min, BP 120/76 aur serum urea 6 mmol/L hai. Age aur RR ke ek-ek point se score 2 aata hai. Confusion, high urea aur low BP ke zero points hain. Ye adult CAP hospital mortality assessment aid hai. Sepsis ya rapidly rising oxygen demand mein score ka wait nahi karna hai. [NICE NG250](https://www.nice.org.uk/guidance/ng250/chapter/Recommendations).
+**CURB-65 example:** A 68-year-old alert patient has RR 32/min, BP 120/76 and serum urea 6 mmol/L. Age and respiratory rate each give one point, so the score is 2. There are zero points for confusion, high urea and low blood pressure. This is an adult CAP hospital mortality assessment aid. Do not wait for a score in sepsis or when oxygen requirements rise rapidly. [NICE NG250](https://www.nice.org.uk/guidance/ng250/chapter/Recommendations).
 
-Aspiration pneumonitis mein gastric acid se chemical lung injury hoti hai. Bacterial aspiration pneumonia infection hai. Antibiotics har chemical aspiration event ke liye automatic nahi hain. Dysphagia mein prescribed swallowing assessment aur safe feeding position follow karo. Oral intake ke dauran cough ya choking ho toh stop karke reassess karo.
+In aspiration pneumonitis, gastric acid causes chemical lung injury. Bacterial aspiration pneumonia is an infection. Antibiotics are not automatically indicated after every chemical aspiration event. In dysphagia, follow the prescribed swallowing assessment and safe feeding position. If the patient coughs or chokes during oral intake, stop feeding and reassess.
 
-**Teaching:** [Bhushan Science Nursing — Pneumonia pathology](https://www.youtube.com/watch?v=WZMk1lGnL5o). Published description pathophysiology, stages and causes cover karti hai. **▶️ [Nursing Wallah Part 25 — CAP cause MCQ 17:30](https://www.youtube.com/watch?v=tOxTKjgTcTo&t=1050s)**. Ye related pneumonia practice hai, CURB-65 ya aspiration ke exact items verify nahi hue. [Day 4 Q6–13 additional practice](../MCQs/Day-04-Pneumonia-Tuberculosis-Pleural-Disorders.md).
+**Teaching:** [Bhushan Science Nursing — Pneumonia pathology](https://www.youtube.com/watch?v=WZMk1lGnL5o). The published description covers pathophysiology, stages and causes. **▶️ [Nursing Wallah Part 25 — CAP cause MCQ 17:30](https://www.youtube.com/watch?v=tOxTKjgTcTo&t=1050s)**. This is related pneumonia practice, but the exact CURB-65 or aspiration items have not been verified. [Day 4 Q6–13 additional practice](../MCQs/Day-04-Pneumonia-Tuberculosis-Pleural-Disorders.md).
 
 ## 2. Pulmonary tuberculosis
 
-Tuberculosis (TB) Mycobacterium tuberculosis naam ke bacteria se hone wali disease hai. Ye lungs ko commonly affect karti hai, lekin body ke doosre organs mein bhi TB ho sakti hai. Ise extrapulmonary TB kehte hain. Infectious pulmonary/laryngeal TB coughing, speaking or singing se airborne particles release karti hai. Sharing utensils or handshakes usually transmission route nahi hai.
+Tuberculosis (TB) is a disease caused by Mycobacterium tuberculosis. It commonly affects the lungs, but it may also affect other organs. This is called extrapulmonary TB. People with infectious pulmonary or laryngeal TB release airborne particles when coughing, speaking or singing. Sharing utensils or shaking hands is not the usual transmission route.
 
-Cough ≥2 weeks, hemoptysis, fever, night sweats, weight loss, loss of appetite and fatigue important findings hain. Symptoms duration alone se TB exclude nahi karte. Sputum NAAT (CBNAAT/Truenat), smear microscopy, culture and drug susceptibility testing, chest X-ray use hote hain. X-ray alone confirmation nahi hai.
+Important findings include cough lasting ≥2 weeks, hemoptysis, fever, night sweats, weight loss, loss of appetite and fatigue. Do not exclude TB based on symptom duration alone. Sputum NAAT (CBNAAT/Truenat), smear microscopy, culture and drug susceptibility testing, and chest X-ray are used. X-ray alone does not confirm TB.
 
 | Drug | Abbreviation | Important adverse effects |
 |---|---|---|
@@ -52,35 +52,35 @@ Cough ≥2 weeks, hemoptysis, fever, night sweats, weight loss, loss of appetite
 | Pyrazinamide | Z | Hyperuricemia, hepatotoxicity |
 | Ethambutol | E | Optic neuritis, red-green colour vision changes |
 
-**NORCET high-yield: Ethambutol → optic neuritis.** Visual changes promptly report karo. Isoniazid ke saath pyridoxine prescribed in at-risk patients helps prevent neuropathy. HRZE common first-line drugs hain; regimen duration disease site, susceptibility and national guidelines par depend karta hai. Routine treatment apne aap discontinue mat karo. Lekin new blurred vision, colour vision change, jaundice ya serious drug reaction mein urgent TB-team review chahiye. Suspected serious toxicity mein next dose hold karne aur tests ke liye applicable TB safety protocol follow karo. Patient ko symptoms ke bawajood medicine continue karne ko mat bolo. [CDC adverse events](https://www.cdc.gov/tb/hcp/treatment/adverse-events.html).
+**NORCET high-yield: Ethambutol → optic neuritis.** Promptly report visual changes. Prescribed pyridoxine with isoniazid in at-risk patients helps prevent neuropathy. HRZE are common first-line drugs. Regimen duration depends on disease site, susceptibility and national guidelines. Do not discontinue routine treatment independently. However, new blurred vision, changes in color vision, jaundice or a serious drug reaction require urgent TB-team review. When serious toxicity is suspected, follow the applicable TB safety protocol for withholding the next dose and arranging tests. Do not tell the patient to continue medicine despite serious symptoms. [CDC adverse events](https://www.cdc.gov/tb/hcp/treatment/adverse-events.html).
 
 Nursing: airborne precautions, fit-tested N95 respirator for staff, appropriate isolation/ventilation, patient mask during necessary transport, cough etiquette, adherence support, nutrition and prescribed follow-up sputum testing.
 
-**High-yield extension:** Latent TB infection generally asymptomatic aur noninfectious hoti hai. Active pulmonary TB infectious ho sakti hai. TST/IGRA infection suggest karte hain, active disease distinguish nahi karte. MDR-TB means resistance to at least isoniazid and rifampicin. NTEP = National Tuberculosis Elimination Programme; DOT = directly observed treatment, adherence support ka part. Drug-resistant disease needs susceptibility-guided specialist regimen.
+**High-yield extension:** Latent TB infection is generally asymptomatic and noninfectious. Active pulmonary TB may be infectious. TST/IGRA suggest TB infection but do not distinguish active disease. MDR-TB means resistance to at least isoniazid and rifampicin. NTEP = National Tuberculosis Elimination Programme. DOT = directly observed treatment, a component of treatment adherence support. Drug-resistant disease requires a susceptibility-guided specialist regimen.
 
 ### 🔴 TB diagnosis and drug monitoring — study-ready clarification
 
-Suspected pulmonary TB mein deep cough se nikla lower respiratory sputum collect karo, saliva nahi. Appropriate designated ventilated collection area aur airborne precautions follow karo. WHO rapid molecular testing ko initial diagnostic test ke roop mein recommend karta hai. NAAT bacteria ke genetic material ko detect karta hai. Rifampicin resistance result aaye toh TB team ko promptly inform karo aur drug susceptibility evaluation arrange karo. Ek normal chest X-ray ya negative single test se TB hamesha exclude nahi hoti. [WHO TB diagnostic recommendations](https://www.ncbi.nlm.nih.gov/sites/books/NBK614638/) · [NTEP diagnosis](https://ntep.in/node/394).
+In suspected pulmonary TB, collect lower respiratory sputum produced by a deep cough rather than saliva. Follow airborne precautions and use an appropriate designated ventilated collection area. WHO recommends rapid molecular testing as an initial diagnostic test. NAAT detects the organism's genetic material. Promptly inform the TB team of rifampicin resistance and arrange drug susceptibility evaluation. A normal chest X-ray or a single negative test does not always rule out TB. [WHO TB diagnostic recommendations](https://www.ncbi.nlm.nih.gov/sites/books/NBK614638/) · [NTEP diagnosis](https://ntep.in/node/394).
 
-Rifampicin se orange tears aur urine expected ho sakte hain. Lekin dark brown urine, jaundice, unexplained vomiting aur abdominal pain serious liver injury ke clues ho sakte hain. Isoniazid se tingling aur numbness ho sakti hai. Pyridoxine ki need patient risk aur prescription ke according assess hoti hai. Ethambutol se vision changes ko immediately report karo. Pyrazinamide uric acid badha sakti hai. Painful swollen joint ko assess karo, asymptomatic laboratory elevation aur clinical gout alag hain. [CDC drug adverse effects](https://www.cdc.gov/tb/hcp/treatment/adverse-events.html).
+Rifampicin may cause expected orange discoloration of tears and urine. However, dark brown urine, jaundice, unexplained vomiting and abdominal pain may indicate serious liver injury. Isoniazid can cause tingling or numbness. The need for pyridoxine is assessed according to patient risk and the prescription. Immediately report vision changes during ethambutol therapy. Pyrazinamide can increase uric acid. Assess painful, swollen joints, as an asymptomatic laboratory elevation and clinical gout are different. [CDC drug adverse effects](https://www.cdc.gov/tb/hcp/treatment/adverse-events.html).
 
-India-specific conventional drug-sensitive regimen 2HRZE followed by 4HRE ko global 2HRZE/4HR teaching se confuse mat karo. Actual duration, drug combinations aur shorter eligible regimens treating TB team current NTEP guidance, age, disease site aur susceptibility ke according decide karti hai. [NTEP regimen reference](https://ntep.in/node/760/CP-management-eptb) indexed text confirms conventional Indian regimen. Latest operational document direct retrieval pending.
+Do not confuse the conventional Indian drug-sensitive TB regimen of 2HRZE followed by 4HRE with the global teaching of 2HRZE/4HR. The treating TB team determines actual treatment duration, drug combinations and eligibility for shorter regimens under current NTEP guidance, considering age, disease site and susceptibility. [NTEP regimen reference](https://ntep.in/node/760/CP-management-eptb) indexed text confirms the conventional Indian regimen. Direct retrieval of the latest operational document has not been completed.
 
-**Practice:** [Day 4 Q14–20](../MCQs/Day-04-Pneumonia-Tuberculosis-Pleural-Disorders.md). **▶️ [VS Nursing Academy — Ritika Mam TB MCQ session](https://www.youtube.com/watch?v=8kUoq-2nUvs)**. Description diagnosis, Mantoux, anti-TB drugs aur NTEP topics cover karti hai. Individual drug questions, playback aur exact timestamps pending. Dedicated TB teaching video verification pending.
+**Practice:** [Day 4 Q14–20](../MCQs/Day-04-Pneumonia-Tuberculosis-Pleural-Disorders.md). **▶️ [VS Nursing Academy — Ritika Mam TB MCQ session](https://www.youtube.com/watch?v=8kUoq-2nUvs)**. The description covers diagnosis, Mantoux testing, anti-TB drugs and NTEP. Individual drug questions, playback and exact timestamps have not been verified. A dedicated TB teaching video has not been verified.
 
 ## 3. Pleural disorders
 
 ### Pleural effusion
 
-Abnormal accumulation of fluid in pleural space. Dyspnea, pleuritic chest pain, reduced breath sounds and **dullness on percussion**. Chest X-ray and ultrasound detect fluid; thoracentesis diagnostic/therapeutic ho sakti hai. Heart failure often transudate; infection/malignancy often exudate. Light's criteria: any one — fluid/serum protein >0.5, fluid/serum LDH >0.6, fluid LDH > two-thirds upper normal serum LDH — supports exudate.
+Abnormal accumulation of fluid in the pleural space. Findings include breathlessness, pleuritic chest pain, reduced breath sounds and **dullness on percussion**. Chest X-ray and ultrasound detect fluid, and thoracentesis may be diagnostic or therapeutic. Heart failure often causes a transudate, while infection or malignancy often causes an exudate. Light's criteria: any one — fluid/serum protein >0.5, fluid/serum LDH >0.6, fluid LDH > two-thirds upper normal serum LDH — supports exudate.
 
-Thoracentesis: patient sitting and leaning forward if tolerated; explain, monitor vitals and respiratory distress. Ultrasound guidance and trained clinician. Monitor for pneumothorax, bleeding, infection, and re-expansion pulmonary edema. New breathlessness/chest pain promptly report karo.
+Thoracentesis: Position the patient sitting and leaning forward if tolerated. Explain the procedure and monitor vital signs and respiratory distress. Use ultrasound guidance and a trained clinician. Monitor for pneumothorax, bleeding, infection and re-expansion pulmonary edema. Promptly report new breathlessness or chest pain.
 
 ### Pneumothorax
 
 Presence of air in pleural space causing partial or complete lung collapse. Sudden chest pain, sudden dyspnea, reduced breath sounds on affected side, **hyperresonance**. Stable cases need individualized assessment.
 
-**Tension pneumothorax = life-threatening emergency.** Pressure increases, venous return falls and obstructive shock ho sakta hai. Severe distress, hypotension, tachycardia; neck vein distension may occur, tracheal deviation is a late sign. Urgent emergency response, immediate decompression by trained clinician followed by definitive management commonly chest drain; unstable suspected tension pneumothorax mein imaging ka wait nahi.
+**Tension pneumothorax = life-threatening emergency.** Pressure increases, venous return falls and obstructive shock may develop. Signs include severe respiratory distress, hypotension and tachycardia. Neck vein distension may occur, and tracheal deviation is a late sign. Activate an urgent emergency response. Immediate decompression by a trained clinician is followed by definitive management, commonly a chest drain. Do not wait for imaging in an unstable patient with suspected tension pneumothorax.
 
 ### Chest tube drainage
 
@@ -88,11 +88,11 @@ Drain below chest level, tubing kink-free, connections secure; monitor output, c
 
 ### 🟠 Pleural fluid and drain troubleshooting — study-ready expansion
 
-Pleural space mein normally thin fluid layer lungs ko smoothly move karne mein help karti hai. Jab fluid excessively jama hota hai toh lung expand karne ke liye available space kam ho sakti hai. Transudate usually pressure imbalance se banta hai. Exudate inflammation ya vascular permeability changes se related ho sakta hai.
+Normally, a thin layer of fluid in the pleural space helps the lungs move smoothly. Excessive fluid accumulation may reduce the space available for lung expansion. A transudate usually results from a pressure imbalance. An exudate may be related to inflammation or changes in vascular permeability.
 
-**Light's criteria example:** Pleural protein 3.6 g/dL aur serum protein 6.0 g/dL hai. Ratio = 3.6 ÷ 6.0 = 0.60. Ye 0.5 se zyada hai aur exudate support karta hai. Ratio cause establish nahi karta. Diuretics lene wale heart failure patients mein interpretation tricky ho sakti hai. Chylothorax mein lymphatic fluid jama hota hai. Milky appearance alone diagnosis nahi hai. Chylomicrons se confirmation support hota hai.
+**Light's criteria example:** Pleural protein is 3.6 g/dL and serum protein is 6.0 g/dL. Ratio = 3.6 ÷ 6.0 = 0.60. This is greater than 0.5 and supports an exudate. The ratio does not establish the cause. Interpretation can be complicated in heart failure patients receiving diuretics. Chylothorax involves accumulation of lymphatic fluid, and milky appearance alone does not confirm it. Detection of chylomicrons supports confirmation.
 
-Chest drainage mein water-seal chamber aur suction chamber alag kaam karte hain. Water seal mein new continuous bubbling air leak suggest kar sakti hai. Patient ki breathing assess karo aur connections check karo. Agar tidaling band hai aur dyspnea badh rahi hai, toh re-expansion assume mat karo. Kink, compression ya obstruction assess karo aur urgent help lo. Actively bubbling drain routine clamp nahi karna. Pleural fluid drainage ke dauran repetitive cough ya chest pain jaise symptoms mein trained team prescribed controlled-drainage protocol follow kare. Ye routine clamping se alag clinical exception hai. Fresh blood ka sudden large output aur tachycardia mein emergency circulation assessment chahiye.
+In chest drainage, the water-seal chamber and suction chamber have different functions. New continuous bubbling in the water seal may suggest an air leak. Assess the patient's breathing and check connections. If tidaling stops and breathlessness is worsening, do not assume the lung has re-expanded. Assess for kinking, compression or obstruction and obtain urgent help. Do not routinely clamp an actively bubbling drain. If repetitive coughing or chest pain occurs during pleural fluid drainage, a trained team follows the prescribed controlled-drainage protocol. This clinical exception is different from routine clamping. Sudden large output of fresh blood with tachycardia requires emergency assessment of circulation.
 
 [BTS pleural procedures](https://thorax.bmj.com/content/78/Suppl_3/s43) · [Merck pleural effusion](https://www.merckmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pleural-effusion). [Practice Q25–33](../MCQs/Day-04-Pneumonia-Tuberculosis-Pleural-Disorders.md). **▶️ [Nursing Wallah — pleural effusion symptom MCQ 33:34](https://www.youtube.com/watch?v=tOxTKjgTcTo&t=2014s)** published chapter verified, exact drainage questions pending. Dedicated teaching and chest-drain-specific MCQ videos pending.
 
@@ -111,7 +111,7 @@ Chest drainage mein water-seal chamber aur suction chamber alag kaam karte hain.
 | Pleural air, hyperresonance | Pneumothorax |
 | Shock with suspected tension pneumothorax | Emergency decompression |
 
-**Exam focus:** High-yield clinical distinctions, not verified frequency counts. Respiratory failure, ARDS aur pulmonary embolism ki theory ab chat mein presented hai; practice pending.
+**Exam focus:** High-yield clinical distinctions, not verified frequency counts. The theory of respiratory failure, ARDS and pulmonary embolism is now presented in the chat. Practice has not yet been completed.
 
 ## Sources and practice
 
@@ -131,7 +131,7 @@ Chest drainage mein water-seal chamber aur suction chamber alag kaam karte hain.
 
 ### Respiratory failure
 
-Respiratory failure is a condition in which the respiratory system cannot maintain adequate oxygenation, carbon dioxide removal, or both. Easy language: oxygen blood mein nahi pahunch rahi, CO2 bahar nahi nikal rahi, ya dono problems hain.
+Respiratory failure is a condition in which the respiratory system cannot maintain adequate oxygenation, carbon dioxide removal, or both. In simple terms, oxygen is not reaching the blood adequately, carbon dioxide is not being removed adequately, or both problems are present.
 
 | Parameter | Typical adult arterial range |
 |---|---|
@@ -140,17 +140,17 @@ Respiratory failure is a condition in which the respiratory system cannot mainta
 | PaCO2 | 35–45 mmHg |
 | HCO3 | 22–26 mEq/L |
 
-**Type I = oxygenation failure:** PaO2 below 60 mmHg on room air, PaCO2 normal/low. Pneumonia, ARDS, pulmonary edema, PE common examples. **Type II = ventilation failure:** PaCO2 above 45 mmHg; acute cases may show low pH. COPD exacerbation, neuromuscular weakness, respiratory fatigue and CNS depression causes hain.
+**Type I = oxygenation failure:** PaO2 below 60 mmHg on room air, PaCO2 normal/low. Pneumonia, ARDS, pulmonary edema and pulmonary embolism are common examples. **Type II = ventilation failure:** PaCO2 above 45 mmHg, with a low pH in some acute cases. Causes include COPD exacerbation, neuromuscular weakness, respiratory fatigue and CNS depression.
 
-ABG example from chat: pH 7.25, PaCO2 60, HCO3 24: primary respiratory acidosis, likely acute (values illustrative). CO2 acid load badhata hai, isliye pH girta hai. Low pH + low HCO3 suggests metabolic acidosis; high pH + low CO2 respiratory alkalosis; high pH + high HCO3 metabolic alkalosis. Compensation and mixed disorders need further assessment.
+ABG example from chat: pH 7.25, PaCO2 60, HCO3 24: primary respiratory acidosis, likely acute (values illustrative). Carbon dioxide increases the acid load, so pH falls. Low pH with low HCO3 suggests metabolic acidosis. High pH with low CO2 suggests respiratory alkalosis. High pH with high HCO3 suggests metabolic alkalosis. Compensation and mixed disorders require further assessment.
 
-Dyspnea, tachypnea, tachycardia, accessory muscle use, confusion and cyanosis assess karo. **Increasing drowsiness, exhaustion and reduced effort = emergency warning**, not improvement. Maintain airway, assess ABC, monitor SpO2/ABG and mental status, give titrated oxygen per protocol, escalate for HFNC/NIV/intubation as indicated. COPD with hypercapnia risk: initial target 88–92% pending ABG; oxygen never automatically withheld. NIV is not appropriate when airway protection is inadequate.
+Assess breathlessness, rapid breathing, tachycardia, use of accessory muscles, confusion and cyanosis. **Increasing drowsiness, exhaustion and reduced effort = emergency warning**, not improvement. Maintain the airway, assess ABC, monitor SpO2, ABG and mental status, provide titrated oxygen according to protocol and escalate for HFNC, NIV or intubation when indicated. COPD with hypercapnia risk: initial target 88–92% while awaiting ABG. Oxygen must never be automatically withheld. NIV is not appropriate when airway protection is inadequate.
 
 ### ARDS
 
-ARDS = Acute Respiratory Distress Syndrome. Acute diffuse inflammatory injury increases alveolar-capillary permeability and causes non-cardiogenic pulmonary edema. Easy language: alveoli mein fluid accumulate hota hai, oxygen blood mein properly transfer nahi hoti.
+ARDS = Acute Respiratory Distress Syndrome. Acute diffuse inflammatory injury increases alveolar-capillary permeability and causes non-cardiogenic pulmonary edema. In simple terms, fluid accumulates inside the alveoli and oxygen does not transfer properly into the blood.
 
-Initial injury → inflammation → barrier damage → permeability increases → fluid-filled alveoli → reduced gas exchange → severe hypoxemia. Sepsis, severe pneumonia, aspiration, trauma, pancreatitis and inhalation injury causes hain.
+Initial injury → inflammation → barrier damage → increased permeability → fluid-filled alveoli → reduced gas exchange → severe hypoxemia. Causes include sepsis, severe pneumonia, aspiration, trauma, pancreatitis and inhalation injury.
 
 **Berlin definition (classic exam criteria):** within 1 week of known insult or new/worsening symptoms; bilateral opacities not fully explained by effusion, collapse or nodules; respiratory failure not fully explained by cardiac failure/fluid overload. Oxygenation severity with PEEP/CPAP ≥5 cm H2O (moderate/severe on PEEP):
 
@@ -160,15 +160,15 @@ Initial injury → inflammation → barrier damage → permeability increases �
 | Moderate | >100 to 200 |
 | Severe | ≤100 |
 
-Example: PaO2 80, FiO2 0.80 → ratio 100, severe if remaining Berlin criteria met. FiO2 decimal mein use karo. Lower ratio = worse oxygenation. Berlin is the classic definition; newer global definition expands eligibility to selected non-intubated patients.
+Example: PaO2 80, FiO2 0.80 → ratio 100, severe if the remaining Berlin criteria are met. Use FiO2 as a decimal. A lower ratio means worse oxygenation. Berlin is the classic definition. The newer global definition expands eligibility to selected patients who are not intubated.
 
-Treatment: underlying cause treat karo; lung protective ventilation (typically 6 mL/kg predicted body weight, range 4–8; plateau pressure <30 cm H2O), appropriate PEEP, prone positioning for selected severe cases, conservative fluid management when shock resolved. ICU team determines corticosteroids/advanced support. Nursing: monitor ABG/SpO2, ventilator alarms, airway security, secretions, oral care, hemodynamics, fluid balance and skin. Proning trained team se; tubes, eyes, pressure areas protect karo.
+Treatment: Address the underlying cause. Use lung-protective ventilation (typically 6 mL/kg predicted body weight, range 4–8; plateau pressure <30 cm H2O), appropriate PEEP, prone positioning for selected severe cases, and conservative fluid management once shock has resolved. The ICU team determines corticosteroids and advanced support. Nursing care includes monitoring ABG and SpO2, ventilator alarms, airway security, secretions, oral care, hemodynamics, fluid balance and skin. Prone positioning requires a trained team. Protect tubes, eyes and pressure areas.
 
 ### Pulmonary embolism
 
 Pulmonary embolism is obstruction of a pulmonary artery or its branches, usually by a thrombus from deep veins of the lower extremities.
 
-**Virchow's triad:** venous stasis (immobility), endothelial injury (surgery/trauma), hypercoagulability (malignancy, pregnancy/postpartum, estrogen, thrombophilia). Clot travels via vena cava → right atrium → right ventricle → pulmonary artery. Perfusion block hota hai despite ventilation, causing increased dead space and possible right ventricular strain.
+**Virchow's triad:** venous stasis (immobility), endothelial injury (surgery/trauma), hypercoagulability (malignancy, pregnancy/postpartum, estrogen, thrombophilia). The clot travels via vena cava → right atrium → right ventricle → pulmonary artery. Perfusion is blocked despite ventilation, causing increased dead space and possible right ventricular strain.
 
 Sudden dyspnea, pleuritic chest pain, tachypnea, tachycardia, hypoxemia; hemoptysis sometimes, syncope/hypotension in severe PE. Wells clinical probability guides testing: D-dimer useful for rule-out in suitable low/intermediate probability; positive result alone does not diagnose PE. CTPA common imaging; V/Q scan alternative; ECG may show sinus tachycardia, echo right ventricular strain, leg ultrasound DVT.
 
@@ -178,13 +178,13 @@ Emergency nursing: ABC, urgent escalation, oxygen if hypoxemic, hemodynamic moni
 
 ### 🔴 Respiratory failure, ARDS and PE — clinical distinctions
 
-Type I respiratory failure mein oxygenation problem prominent hai. Example: room air PaO2 52 aur PaCO2 36 mmHg hai. Low oxygen aur normal CO2 classic Type I pattern support karte hain. Type II mein inadequate alveolar ventilation se CO2 retain hoti hai. SpO2 normal dikhne se ventilation normal prove nahi hoti. New drowsiness aur diminishing breathing effort urgent warning hain.
+In type I respiratory failure, the main problem is oxygenation. Example: room air PaO2 52 and PaCO2 36 mmHg. Low oxygen and normal carbon dioxide support the classic type I pattern. In type II respiratory failure, inadequate alveolar ventilation causes carbon dioxide retention. A normal-looking SpO2 does not prove normal ventilation. New drowsiness and decreasing respiratory effort are urgent warning signs.
 
-**ARDS definitions:** Berlin oxygenation criteria ko classic exam recall ke liye retain karo. 2024 global consensus definition selected non-intubated HFNO patients (flow ≥30 L/min) aur suitable SpO2/FiO2 assessment ko bhi include karti hai. Other criteria bhi meet hone chahiye. Resource-limited settings ke liye separate modifications hain. Sirf oxygen flow ya P/F ratio se ARDS diagnose mat karo. [Global definition](https://pmc.ncbi.nlm.nih.gov/articles/PMC10870872/).
+**ARDS definitions:** Retain the Berlin oxygenation criteria for classic exam recall. The 2024 global consensus definition also includes selected non-intubated patients receiving HFNO (flow ≥30 L/min) and suitable SpO2/FiO2 assessment. Other criteria must also be met. Resource-limited settings have separate modifications. Do not diagnose ARDS from oxygen flow or the P/F ratio alone. [Global definition](https://pmc.ncbi.nlm.nih.gov/articles/PMC10870872/).
 
-**Example:** PaO2 72 mmHg aur FiO2 0.60 par ratio 120 mmHg hai. PEEP 8 aur remaining Berlin criteria meet hon toh moderate oxygenation category hai. Predicted body weight 60 kg par prescribed 6 mL/kg tidal volume = 360 mL. Actual body weight use mat karo. ATS 2024 guideline lung-protective ventilation mein 4–8 mL/kg predicted body weight aur plateau pressure <30 cm H2O recommend karti hai. Prone positioning trained ICU team ki responsibility hai. ETT, lines, monitoring, pressure areas aur eyes ko protect karo. [ATS 2024 update](https://pmc.ncbi.nlm.nih.gov/articles/PMC10870893/).
+**Example:** When PaO2 is 72 mmHg and FiO2 is 0.60, the ratio is 120 mmHg. If PEEP is 8 and the remaining Berlin criteria are met, this is the moderate oxygenation category. For predicted body weight of 60 kg, a prescribed tidal volume of 6 mL/kg = 360 mL. Do not use actual body weight. The ATS 2024 guideline recommends lung-protective ventilation using 4–8 mL/kg predicted body weight and plateau pressure <30 cm H2O. Prone positioning is the responsibility of a trained ICU team. Protect the ETT, lines, monitoring equipment, pressure areas and eyes. [ATS 2024 update](https://pmc.ncbi.nlm.nih.gov/articles/PMC10870893/).
 
-PE mein clot blood flow ko obstruct karta hai. D-dimer clot location nahi batata. Low clinical probability aur validated pathway mein negative D-dimer rule-out mein help karta hai. High probability ya unstable patient mein test alone sufficient nahi hai. CTPA common imaging hai. Hypotension aur confusion emergency escalation maangte hain. Anticoagulation ke dauran new melena aur falling BP significant bleeding suggest kar sakte hain. Urgent circulation assessment aur medication safety protocol follow karo. [NICE NG158](https://www.nice.org.uk/guidance/ng158/chapter/recommendations).
+In pulmonary embolism (PE), a clot obstructs blood flow. D-dimer does not identify the clot's location. In a validated diagnostic pathway with low clinical probability, a negative D-dimer can help rule out PE. In a patient with high probability or instability, this test alone is insufficient. CTPA is a common imaging test. Hypotension and confusion require emergency escalation. During anticoagulation, new melena and falling blood pressure may indicate significant bleeding. Urgently assess circulation and follow the medication safety protocol. [NICE NG158](https://www.nice.org.uk/guidance/ng158/chapter/recommendations).
 
 [Practice Q34–45](../MCQs/Day-04-Pneumonia-Tuberculosis-Pleural-Disorders.md). **▶️ [Nursing Wallah — PE symptom triad MCQ 29:26](https://www.youtube.com/watch?v=tOxTKjgTcTo&t=1766s)** is related practice. Exact D-dimer, ARDS numerical and anticoagulation item videos pending. Dedicated teaching videos for these three topics pending.
 
@@ -201,15 +201,15 @@ NTEP = National Tuberculosis Elimination Programme; RNTCP older name; DOTS = Dir
 
 ### 🟠 Mantoux and BCG — exam correction
 
-Mantoux ko 48–72 hours mein read karte hain. Firm swelling ko induration kehte hain. Forearm ke across induration ka diameter mm mein measure karo, redness nahi. Example: 18 mm redness aur 11 mm induration hai toh 11 mm document karo. Risk-based threshold aur clinical evaluation se interpretation decide hoti hai.
+Read the Mantoux test at 48–72 hours. Firm swelling is called induration. Measure the diameter of induration across the forearm in millimetres, not redness. Example: if there is 18 mm of redness and 11 mm of induration, document 11 mm. Interpretation depends on risk-based thresholds and clinical assessment.
 
-**🟣 [ESIC Staff Nurse, 26 February 2019 Shift III — related reported question](https://testbook.com/question-answer/mantoux-test-purified-protein-derivative-is-sign--619cf0e7ecc1b27849a283c6):** Third-party source redness ki terminology incorrectly use karta hai. Official key verify nahi hui. Clinical rule induration hai. [CDC skin test](https://www.cdc.gov/tb/hcp/testing-diagnosis/tuberculin-skin-test.html). BCG severe disseminated aur meningeal childhood TB ka risk kam karti hai, complete lifelong pulmonary TB protection guarantee nahi karti. [WHO BCG](https://www.who.int/teams/health-product-policy-and-standards/standards-and-specifications/norms-and-standards/vaccines-quality/bcg).
+**🟣 [ESIC Staff Nurse, 26 February 2019 Shift III — related reported question](https://testbook.com/question-answer/mantoux-test-purified-protein-derivative-is-sign--619cf0e7ecc1b27849a283c6):** The third-party source incorrectly uses the term redness. The official key has not been verified. The clinical rule is to measure induration. [CDC skin test](https://www.cdc.gov/tb/hcp/testing-diagnosis/tuberculin-skin-test.html). BCG reduces the risk of severe disseminated and meningeal childhood TB but does not guarantee complete lifelong protection against pulmonary TB. [WHO BCG](https://www.who.int/teams/health-product-policy-and-standards/standards-and-specifications/norms-and-standards/vaccines-quality/bcg).
 
-[Practice Q21–24](../MCQs/Day-04-Pneumonia-Tuberculosis-Pleural-Disorders.md). **▶️ [VS Nursing Academy TB MCQs](https://www.youtube.com/watch?v=8kUoq-2nUvs)** description mein Mantoux topic listed hai. Exact item and playback pending. Specific BCG practice video pending.
+[Practice Q21–24](../MCQs/Day-04-Pneumonia-Tuberculosis-Pleural-Disorders.md). **▶️ [VS Nursing Academy TB MCQs](https://www.youtube.com/watch?v=8kUoq-2nUvs)** lists the Mantoux topic in its description. The exact item and playback have not been verified. A specific BCG practice video has not been verified.
 
 ## Completion practice
 
 [Matching MCQs](../MCQs/Day-04-Pneumonia-Tuberculosis-Pleural-Disorders.md) · [Day 4 quick revision](../Revision/Day-04-Quick-Revision.md) · [Grand mock](../MCQs/Respiratory-System-Grand-Mock-50.md) · [Reported Previous Year Questions](../Previous-Year-Questions/Day-04-Reported-Exam-Leads.md). New practice unattempted.
 
 
-**Audit 27 November 2026:** New clarification study-ready hai. Previous learner status unchanged. Pneumonia, TB, pleural care, respiratory failure, ARDS and PE broadly adult-health nursing scope mein fit hote hain. Full INC GNM/PB BSc syllabus-depth and official exam-frequency verification pending. All 45 existing questions have been reviewed in the corresponding bank. Specific video gaps explicit hain. No new questions or official PYQs counted.
+**Audit 27 November 2026:** The new clarification is ready for study. Previous learner status remains unchanged. Pneumonia, TB, pleural care, respiratory failure, ARDS and PE broadly fit adult-health nursing. Verification of full INC GNM/PB BSc syllabus depth and official exam frequency has not been completed. All 45 existing questions have been reviewed in the corresponding bank. Specific video coverage gaps are explicitly recorded. No new questions or official PYQs are counted.

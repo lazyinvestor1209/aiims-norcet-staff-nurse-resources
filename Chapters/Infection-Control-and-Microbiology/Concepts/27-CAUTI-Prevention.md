@@ -2,45 +2,49 @@
 
 **Study-ready, unattempted.** [40 original MCQs](../MCQs/27-CAUTI-Prevention-40-MCQs.md) · [Reported examination practice](../Previous-Year-Questions/CAUTI-Reported-PYQs.md)
 
-## 1. CAUTI kya hai?
+<a name="1-cauti-kya-hai"></a>
 
-Catheter-associated urinary tract infection (CAUTI) urinary catheter se associated infection hai. Catheter ek flexible tube hai jo bladder se urine drain karti hai. Normal urinary tract mein urine flow microbes ko remove karne mein help karta hai. Indwelling catheter ek artificial route create karti hai. Microbes catheter ki outer surface ya drainage system ke andar travel kar sakte hain. Biofilm catheter surface par microbial community aur protective matrix ka formation hai. Isse microorganisms persist kar sakte hain.
+## 1. What is CAUTI?
 
-Bacteriuria ka matlab urine mein bacteria present hain. Har bacteriuria symptomatic UTI nahi hoti. Long-term catheter mein colonization common ho sakti hai. Cloudy urine ya bad smell alone infection confirm nahi karti. Fever, flank pain, suprapubic tenderness aur systemic deterioration ko clinical context mein assess karo. Hypotension aur altered consciousness possible sepsis ke warning signs hain.
+Catheter-associated urinary tract infection (CAUTI) is an infection associated with a urinary catheter. A catheter is a flexible tube that drains urine from the bladder. In a normal urinary tract, urine flow helps remove microbes. An indwelling catheter creates an artificial route. Microbes can travel along its outer surface or inside the drainage system. A biofilm is a community of microbes and their protective matrix that forms on the catheter surface, allowing microorganisms to persist.
 
-## 2. Catheter lagana kab zaroori hai?
+Bacteriuria means bacteria are present in the urine. Not every case is a symptomatic urinary tract infection. Colonization may be common with long-term catheter use. Cloudy urine or a bad smell alone does not confirm infection. Assess fever, flank pain, suprapubic tenderness and systemic deterioration in the clinical context. Hypotension and altered consciousness are warning signs of possible sepsis.
 
-Acute urinary retention, selected perioperative indications, critical illness mein accurate urine output assessment aur selected other clinical situations indwelling catheter justify kar sakti hain. Routine incontinence management ya staff convenience indication nahi hai. Patient ki condition change hone par catheter ki necessity daily review karo. Approved nurse-driven removal protocol use karna unnecessary catheter-days reduce kar sakta hai.
+<a name="2-catheter-lagana-kab-zaroori-hai"></a>
 
-Bladder scan retention assess karne mein help karta hai. Suitable patients mein external urine collection device ya intermittent catheterization continuous indwelling catheter ka alternative ho sakta hai. External device retention treat nahi karta. Skin integrity aur device fit monitor karo. Intermittent catheterization schedule bladder overdistension prevent karne mein help karta hai.
+## 2. When is a catheter needed?
+
+Acute urinary retention, selected perioperative indications, accurate urine output measurement in critical illness and selected other clinical situations can justify an indwelling catheter. Routine incontinence management or staff convenience is not an indication. Review the need for the catheter daily as the patient's condition changes. An approved nurse-driven catheter removal protocol can reduce unnecessary catheter-days.
+
+A bladder scan helps assess urinary retention. In suitable patients, an external urine collection device or intermittent catheterization may be an alternative to continuous indwelling catheterization. An external device does not treat retention. Monitor skin integrity and device fit. An intermittent catheterization schedule helps prevent bladder overdistension.
 
 ## 3. Insertion bundle
 
-Acute-care indwelling catheter insertion trained personnel aseptic technique aur sterile equipment se karte hain. Hand hygiene insertion se pehle aur baad mein perform karo. Patient identity, indication, allergies, procedure explanation aur privacy check karo. Approved sterile catheter, sterile gloves, appropriate cleansing supplies aur single-use sterile lubricant use karo. Sterile tip nonsterile surface touch kare toh contaminated catheter replace karo. Smallest bore consistent with adequate drainage choose karo. Balloon aur insertion details product instructions aur clinical protocol ke according honi chahiye. Resistance, significant pain ya suspected injury mein force mat karo.
+Trained personnel insert an acute-care indwelling catheter using aseptic technique and sterile equipment. Perform hand hygiene before and after insertion. Verify patient identity, indication and allergies, explain the procedure and provide privacy. Use an approved sterile catheter, sterile gloves, appropriate cleansing supplies and single-use sterile lubricant. If the sterile tip touches a nonsterile surface, replace the contaminated catheter. Choose the smallest bore consistent with adequate drainage. Balloon and insertion details should follow product instructions and clinical protocol. If there is resistance, significant pain or suspected injury, do not force insertion.
 
-Catheter ko secure karo taaki urethra par traction na aaye. Catheter indication, insertion time aur operator document karo. Nonacute chronic intermittent catheterization ke liye clean technique acceptable ho sakti hai according to clinician-approved setting and device instructions. Is exception ko acute-care sterile insertion ke saath confuse mat karo.
+Secure the catheter to avoid pulling on the urethra. Document the indication, insertion time and operator. Clean technique may be acceptable for chronic intermittent catheterization in a nonacute setting, based on clinician-approved setting and device instructions. Do not confuse this exception with sterile insertion in acute care.
 
 ## 4. Maintenance bundle
 
 | Action | Reason |
 |---|---|
-| Closed drainage system preserve karo | Unnecessary openings contamination risk increase karti hain |
-| Bag bladder level se neeche aur floor se door rakho | Gravity drainage maintain karne aur reflux/contamination risk reduce karne mein help milti hai |
-| Kink aur dependent loop assess karo | Obstruction aur urine pooling reduce hoti hai |
-| Catheter secure karo | Urethral traction aur trauma reduce hote hain |
-| Separate clean measuring container use karo | Patient-to-patient contamination risk kam hota hai |
-| Routine gentle meatal hygiene karo | In-place catheter ke liye repeated antiseptic scrubbing routinely recommended nahi hai |
-| Daily indication review karo | Unnecessary duration aur infection exposure kam hoti hai |
+| Preserve the closed drainage system | Unnecessary opening increases contamination risk |
+| Keep the bag below bladder level and off the floor | Supports gravity drainage and helps reduce reflux and contamination |
+| Check for kinks and dependent loops | Reduces obstruction and pooling of urine |
+| Secure the catheter | Reduces urethral traction and trauma |
+| Use a separate clean measuring container | Reduces cross-contamination between patients |
+| Perform routine gentle meatal hygiene | Repeated antiseptic scrubbing is not routinely recommended for an in-place catheter |
+| Review the indication daily | Reduces unnecessary duration of use and infection exposure |
 
-Drainage bag empty karte waqt spigot ko measuring container se touch mat hone do. Standard precautions aur exposure risk ke according PPE use karo. Leakage, disconnection ya aseptic breach mein CDC catheter aur collection system ko aseptically replace karne ki recommendation deta hai. Replacement clinical authority aur facility protocol ke according arrange karo.
+When emptying the drainage bag, avoid touching the spigot to the measuring container. Use PPE according to standard precautions and exposure risk. If there is leakage, disconnection or an aseptic breach, CDC recommends aseptic replacement of the catheter and collection system. Arrange replacement according to clinical authority and facility protocol.
 
-Routine fixed-interval replacement solely for infection prevention recommended nahi hai. Obstruction, infection-related clinical indications, compromised closed system aur product-specific instructions review karo. Routine systemic antibiotic prophylaxis, antimicrobial bladder irrigation aur drainage bag mein antiseptic instillation avoid karo unless specific clinical indication and appropriate prescription exist. Anticipated clot obstruction after selected urological surgery mein prescribed closed continuous irrigation appropriate ho sakti hai.
+Routine fixed-interval replacement solely to prevent infection is not recommended. Review obstruction, infection-related clinical indications, damage to the closed system and product-specific instructions. Avoid routine systemic antibiotic prophylaxis, antimicrobial bladder irrigation and antiseptic instillation into the drainage bag unless there is a specific clinical indication and appropriate prescription. Prescribed closed continuous irrigation may be appropriate when clot obstruction is anticipated after selected urological surgery.
 
 ## 5. Specimen collection and clinical escalation
 
-Clinically indicated culture ke liye approved needleless sampling port disinfect karke fresh small urine sample aseptically collect karo. Drainage bag ka stagnant urine routine culture ke liye suitable nahi hai. Selected large-volume nonculture tests ke liye laboratory-approved bag collection possible hai. Clinical indications, specimen type aur correct labeling check karo.
+For a clinically indicated culture, disinfect the approved needleless sampling port and collect a fresh small urine sample aseptically. Stagnant urine from the drainage bag is not suitable for routine culture. Laboratory-approved collection from the bag may be possible for selected large-volume nonculture tests. Check the clinical indication, specimen type and correct labeling.
 
-Asymptomatic bacteriuria ka routine screening aur treatment most catheterized patients mein indicated nahi hai. Pregnancy aur selected invasive urological procedures important exceptions ho sakti hain. Patient with new fever, rigors, hypotension or acute deterioration needs timely assessment and clinician-directed management. Surveillance criteria complete hone ka wait karke sepsis care delay mat karo.
+Routine screening and treatment of asymptomatic bacteriuria are not indicated in most catheterized patients. Pregnancy and selected invasive urological procedures can be important exceptions. A patient with new fever, rigors, hypotension or acute deterioration needs timely assessment and clinician-directed management. Do not delay sepsis care while waiting for surveillance criteria to be met.
 
 ```mermaid
 flowchart TD
@@ -55,7 +59,7 @@ flowchart TD
 
 ## 6. NHSN surveillance example — 2026
 
-NHSN definition clinical diagnosis ka substitute nahi hai. For the applicable inpatient CAUTI criterion, an indwelling urinary catheter must have been present for more than two consecutive calendar days, counting insertion day as day one. It must be present on the date of event or have been removed the previous day, subject to the full protocol. Monday insertion and Wednesday event can satisfy the duration criterion, but the applicable UTI criterion must also be met.
+The NHSN definition is not a substitute for clinical diagnosis. For the applicable inpatient CAUTI criterion, an indwelling urinary catheter must have been present for more than two consecutive calendar days, counting insertion day as day one. It must be present on the date of event or have been removed the previous day, subject to the full protocol. Monday insertion and Wednesday event can satisfy the duration criterion, but the applicable UTI criterion must also be met.
 
 Urgency, frequency and dysuria occurring while the indwelling catheter is in place are not eligible symptom elements under the specified NHSN criteria. An eligible urine culture has no more than two identified organisms and meets the applicable bacterial count and symptom requirements. Use the full current protocol rather than a single finding. External collection devices and intermittent catheterization do not count as NHSN indwelling urinary catheter-days.
 
