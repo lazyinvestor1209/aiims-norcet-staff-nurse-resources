@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM11-091",
+    "d": "E",
+    "chapter": "Emergency-and-Critical-Care-Nursing",
+    "topic": "Designated bedside recorder during major trauma resuscitation",
+    "stem": "A trauma team receives a severely injured adult and divides clinical roles. Which arrangement best supports an accurate record of the simultaneous assessments and treatments, as recommended in NICE NG39?",
+    "opts": [
+      "Assign one team member to document findings and interventions in real time.",
+      "Ask the whole team to recreate the event from memory after it has ended.",
+      "Record only the first set of vital signs because treatment details are recorded elsewhere.",
+      "Wait until the patient is transferred to another ward before documenting the trauma response."
+    ],
+    "rationales": [
+      "A designated recorder can capture observations and actions as they happen. This preserves the sequence of clinical decisions, supports handover and reduces gaps caused by relying on later recollection.",
+      "A later group summary may miss the timing of actions or important changes, even when everyone tries to remember correctly.",
+      "Initial observations alone do not describe the response to treatment or subsequent interventions. A useful trauma record includes the unfolding events.",
+      "Deferring the record creates a risk of losing detail needed during transfer and continuing clinical care."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng39/resources/major-trauma-assessment-and-initial-management-pdf-1837400761285"
+  },
+  {
+    "id": "NM11-092",
+    "d": "E",
+    "chapter": "Nursing-Management-and-Education",
+    "topic": "Responsible receiver of trauma pre-arrival notification",
+    "stem": "An ambulance calls ahead about a patient with major trauma. The emergency department must decide what trauma response to mobilise before arrival. Under NICE NG40, who should receive the clinical alert and determine the response according to agreed local rules?",
+    "opts": [
+      "A senior nurse or trauma team leader.",
+      "The staff member managing the billing desk.",
+      "The injured patient's relative, who then chooses the team.",
+      "A clerk who records the message and waits for routine morning review."
+    ],
+    "rationales": [
+      "A senior nurse or trauma team leader can use the pre-arrival information and local activation criteria to mobilise the appropriate care team in time.",
+      "Administrative teams support hospital operations, but the clinical response requires a designated clinical decision-maker.",
+      "Relatives can provide information, but selecting an urgent trauma response requires clinical assessment and established procedures.",
+      "Recording the alert without timely action risks delaying mobilisation of the necessary team."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng40/chapter/Recommendations"
+  },
+  {
+    "id": "NM11-093",
+    "d": "E",
+    "chapter": "Renal-and-Urinary-System",
+    "topic": "Remove barriers to permanent dialysis vascular access to reduce catheter exposure",
+    "stem": "A patient requires ongoing haemodialysis through a central venous catheter. The renal team considers permanent access appropriate, but practical barriers have delayed the planned procedure. Which infection-prevention activity follows the CDC dialysis core approach?",
+    "opts": [
+      "Identify and address the barriers with the access team so an appropriate permanent access can be established.",
+      "Accept indefinite catheter dependence solely because catheter insertion has already been completed.",
+      "Count catheter dressings as the only measure of success and ignore access planning.",
+      "Ask the patient to arrange catheter removal without the renal team's approval."
+    ],
+    "rationales": [
+      "Access coordinators and renal teams can work with patients to resolve practical obstacles to suitable permanent access and discontinue catheters when appropriate. Reducing catheter exposure is an infection-prevention measure.",
+      "The fact that a catheter is already present does not eliminate its continuing infection risk. Access choice requires ongoing clinical review.",
+      "Dressing care matters but does not address prolonged catheter dependence. Both safe care and access planning are important.",
+      "Removal must be organised by the treating team when another appropriate access is ready or when clinically indicated; an unplanned removal could disrupt essential dialysis."
+    ],
+    "src": "https://www.cdc.gov/dialysis-safety/media/pdfs/Dialysis-Core-Interventions-P.pdf"
+  },
+  {
+    "id": "NM11-094",
+    "d": "M",
+    "chapter": "Emergency-and-Critical-Care-Nursing",
+    "topic": "Intranasal analgesia option before intravenous access in major trauma",
+    "stem": "An adult with major trauma reports substantial pain and the trained team is still establishing intravenous access. There is no identified nasal-route contraindication. Which alternative analgesia approach is listed in NICE NG39 for the clinician to consider without waiting for that access?",
+    "opts": [
+      "Atomised intranasal diamorphine or ketamine, where suitable and authorised.",
+      "Oral slow-release morphine as a direct substitute for urgent titratable analgesia.",
+      "Delay all analgesia until an intravenous catheter is secured, regardless of the clinical situation.",
+      "Inject the planned intravenous drug formulation into the nostril without checking the formulation or protocol."
+    ],
+    "rationales": [
+      "The guidance identifies intranasal atomised diamorphine or ketamine as an option when intravenous access is not yet established. A trained clinician needs to check suitability, available preparations, monitoring requirements and local prescribing rules.",
+      "Slow-release oral medication is not the specified alternative for promptly titrated trauma pain relief and may be unsuitable for the patient's condition.",
+      "The recommendation provides an option for some patients before venous access is available. Pain should continue to be assessed while resuscitation proceeds.",
+      "A medicine prepared for one route is not automatically suitable for another. Use only the appropriate preparation and authorised route."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng39/resources/major-trauma-assessment-and-initial-management-pdf-1837400761285"
+  },
+  {
+    "id": "NM11-095",
+    "d": "M",
+    "chapter": "Neurological-System",
+    "topic": "Do not initiate drugs solely to prevent later neuropathic pain after acute traumatic SCI",
+    "stem": "A patient with a recent traumatic spinal cord injury has no current neuropathic pain requiring treatment. A proposed additional drug is specifically intended to prevent chronic neuropathic pain developing months later. Under NICE NG41, how should the nurse respond?",
+    "opts": [
+      "Clarify the proposed preventive indication with the team; the guideline advises against acute medication solely for that purpose.",
+      "Start the proposed drug routinely because all traumatic spinal cord injuries require preventive analgesia for months.",
+      "Avoid assessing or treating any current pain because medicines are not recommended for prevention.",
+      "Continue the drug indefinitely unless neuropathic pain develops, without reviewing its purpose."
+    ],
+    "rationales": [
+      "The guideline distinguishes medicines given solely to prevent future chronic neuropathic pain from treatment of pain that is actually present. It advises against the preventive use described here.",
+      "There is no blanket recommendation for every acute spinal cord injury to receive a drug to prevent future neuropathic pain.",
+      "This does not mean withholding appropriate treatment for current pain. Pain assessment and clinically indicated management remain important.",
+      "A medicine lacking a supported indication should be clarified with the treating team, not continued without review."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng41/chapter/Recommendations"
+  },
+  {
+    "id": "NM11-096",
+    "d": "M",
+    "chapter": "Infection-Control-and-Microbiology",
+    "topic": "Disinfect haemodialysis catheter hub after line disconnection before recapping",
+    "stem": "A haemodialysis session ends and the trained nurse disconnects the extracorporeal bloodlines from a central venous catheter. The hubs were disinfected correctly before the session. What does CDC's scrub-the-hub protocol require before applying new sterile caps?",
+    "opts": [
+      "Repeat hub antisepsis after disconnection using the approved method and allow required drying.",
+      "Omit hub antisepsis because it was performed before connection.",
+      "Disinfect the catheter dressing only while leaving the opened hubs untouched.",
+      "Reuse the old caps with their original exterior disinfected."
+    ],
+    "rationales": [
+      "The end of dialysis creates another opportunity for organisms to enter an exposed hub. The guidance requires renewed disinfection before placing new sterile caps, following the device and antiseptic instructions.",
+      "Earlier disinfection does not ensure the hub remains uncontaminated after disconnection. Each access or disconnection needs suitable precautions.",
+      "Dressing care protects the skin entry site but cannot clean the exposed vascular hub.",
+      "The protocol calls for new sterile caps; cleaning only the outside of a used cap does not establish sterility."
+    ],
+    "src": "https://www.cdc.gov/dialysis-safety/media/pdfs/hemodialysis-central-venous-catheter-sth-protocol-p.pdf"
+  },
+  {
+    "id": "NM11-097",
+    "d": "M",
+    "chapter": "Nursing-Management-and-Education",
+    "topic": "Tiered trauma response differs between trauma units and major trauma centres",
+    "stem": "A regional emergency network reviews team activation at a trauma unit and at a major trauma centre with specialist departments. Which policy distinction follows NICE NG40?",
+    "opts": [
+      "Activate the multispecialty team immediately at a trauma unit without a tiered response; a major trauma centre may use a tiered response matched to clinical need.",
+      "Use a tiered response at the trauma unit but prohibit it at the major trauma centre.",
+      "Require both sites to use identical tiered responses even when the trauma unit lacks specialist services.",
+      "Activate only a single clinician at the trauma unit and wait for their permission before mobilising a multidisciplinary team."
+    ],
+    "rationales": [
+      "The guidance distinguishes receiving-site roles. A trauma unit should immediately activate its multispecialty team and not use tiering, whereas a major trauma centre may add specialist or service mobilisation to a standard team according to need.",
+      "This reverses the specific site distinction in the guideline.",
+      "Identical tiering is not the recommendation. Local roles and resources affect how a safe response is organised.",
+      "Major trauma at a trauma unit needs immediate multidisciplinary response rather than sequentially waiting for an individual review."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng40/chapter/Recommendations"
+  },
+  {
+    "id": "NM11-098",
+    "d": "D",
+    "chapter": "Nursing-Research-and-Statistics",
+    "topic": "Pool dialysis infection events and patient-months across unequal months",
+    "stem": "An infection-control nurse reviews a single vascular access category in a dialysis unit. In month 1 there were 3 bloodstream infections over 60 patient-months; in month 2 there were 2 infections over 140 patient-months. Under the NHSN aggregation method, what is the combined rate for those two months?",
+    "opts": [
+      "2.5 infections per 100 patient-months.",
+      "3.21 infections per 100 patient-months.",
+      "5 infections per 100 patient-months.",
+      "0.025 infections per 100 patient-months."
+    ],
+    "rationales": [
+      "Pool events and exposure first: 3+2=5 events and 60+140=200 patient-months. Then 5 divided by 200 multiplied by 100 gives 2.5 per 100 patient-months.",
+      "This approximately averages the separate monthly rates (5 and 1.43) without weighting the months by their different exposures. That is not the pooled rate.",
+      "Five is the total number of events, not the rate for 100 patient-months; the combined denominator is 200.",
+      "Five divided by 200 is 0.025 events per patient-month. Multiplying by 100 converts it to the requested rate per 100 patient-months."
+    ],
+    "src": "https://www.cdc.gov/nhsn/pdfs/dialysis/dialysis-analysis-manual.pdf"
+  },
+  {
+    "id": "NM11-099",
+    "d": "D",
+    "chapter": "Obstetric-and-Midwifery-Nursing",
+    "topic": "PPH oxytocin continuation timing after bleeding controlled",
+    "stem": "An adult has received first-response treatment for postpartum haemorrhage. A prescribed oxytocin infusion was scheduled to finish at 13:00, but bleeding was only controlled at 12:35. The patient remains under close observation. Under the WHO PPH quick card, what should the nurse clarify with the obstetric team?",
+    "opts": [
+      "How to continue the authorised oxytocin plan until at least 13:35, since the scheduled finish is only 25 minutes after bleeding control.",
+      "Stop the infusion at 13:00 solely because that was the original end time; no further timing review is necessary.",
+      "Change the infusion independently to deliver the remaining contents as a rapid bolus.",
+      "Decide that uterine tone and haemodynamic observations can stop at 13:00 when the bag finishes."
+    ],
+    "rationales": [
+      "The WHO quick card advises continuing oxytocin for at least one hour after bleeding stops. One hour after 12:35 is 13:35; the nurse should promptly clarify the ongoing prescription and monitor the patient rather than make an independent change.",
+      "The planned finish would occur only 25 minutes after the bleeding stopped. The timing needs review in this clinical situation.",
+      "A nurse should not independently change an oxytocin rate or give a bolus. It requires an appropriate clinical prescription and safe monitoring.",
+      "Bleeding can recur and the patient's condition may change. Maternal observations remain important regardless of when an infusion bag ends."
+    ],
+    "src": "https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/pph-quick-card.pdf"
+  },
+  {
+    "id": "NM11-100",
+    "d": "M",
+    "chapter": "Emergency-and-Critical-Care-Nursing",
+    "topic": "Immediate haematology input during major trauma bleeding needing reversal of non-vitamin-K anticoagulant",
+    "stem": "An adult with major trauma is actively bleeding and the clinical team identifies a current anticoagulant that is not a vitamin K antagonist. The team determines that urgent reversal is needed. Under NICE NG39, what additional action should the nurse coordinate while resuscitation continues?",
+    "opts": [
+      "Seek immediate haematology advice regarding reversal of the identified anticoagulant.",
+      "Complete the routine vitamin K antagonist reversal pathway before requesting further advice.",
+      "Request haematology review only after haemodynamic stability is restored.",
+      "Defer the reversal discussion until a scheduled medication reconciliation review."
+    ],
+    "rationales": [
+      "Anticoagulants have different mechanisms and reversal options. For active traumatic bleeding that requires reversal of a non-vitamin-K antagonist, NICE specifies immediate haematologist advice alongside urgent resuscitative care.",
+      "A reversal protocol for a vitamin K antagonist cannot be automatically transferred to every other anticoagulant. Specialist advice is needed now.",
+      "Stabilisation efforts should proceed in parallel with urgent reversal advice, not make specialist input wait while active bleeding continues.",
+      "A later reconciliation review may help longer-term medication management but cannot replace urgent advice for a current major haemorrhage."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng39/resources/major-trauma-assessment-and-initial-management-pdf-1837400761285"
+  }
+]
