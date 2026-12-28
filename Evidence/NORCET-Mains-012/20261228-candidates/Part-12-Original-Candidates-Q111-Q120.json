@@ -1,0 +1,752 @@
+{
+  "status": "Candidate only — non-learner, no active scoring or publication.",
+  "part": "Part 12, Q111–Q120, Section 3 final ten",
+  "count": 10,
+  "difficulty": {
+    "E": 4,
+    "M": 4,
+    "D": 2
+  },
+  "cumulative": {
+    "items": 120,
+    "E": 48,
+    "M": 48,
+    "D": 24,
+    "optionRationales": 480
+  },
+  "target": {
+    "questions": 160,
+    "E": 64,
+    "M": 64,
+    "D": 32,
+    "sections": 4,
+    "sectionQuestions": 40,
+    "sectionTarget": {
+      "E": 16,
+      "M": 16,
+      "D": 8
+    },
+    "minutesPerSection": 45,
+    "marking": "+1/-1/3/0",
+    "content": "Nursing only; no GK, Aptitude, or SSC."
+  },
+  "prior": {
+    "head": "e2283a569145345816d34bf949e2e74267a9c76f",
+    "part01Blob": "d98d64dcd40da2606b378e2f6d775601dccabb16",
+    "part02Blob": "437da13c99bbb60a679288707d79e46a25485f97",
+    "part03Blob": "5657e93b6cdb9bbc8e937d8c7b8107d784c6e626",
+    "part04Blob": "4aba9edb15e485ee20d85809f3e204fb91975770",
+    "part05Blob": "07abc736ad7ed571ebe11061832ccb1a4663fc8c",
+    "part06Blob": "ee6b3cedc1c7fd44085a1de89a2dad679ebe6545",
+    "part07Blob": "2b0c0653a8d0530202a171edc0c0088c373549fa",
+    "part08Blob": "5a0be7257448187f29b35bbdf75bf74d0bc11f07",
+    "part09Blob": "dfafc674ad9d02c329d64bc8eebb510493c0dc9c",
+    "part10Blob": "35640be0247c1a9014e3b518c18b05522522ada2",
+    "part11Blob": "24bafdf2b9844036a1515c100ab96d5a7f3343c1"
+  },
+  "finalAssembly": "Section3 Q081–120 complete, source key-first Evidence remains immutable. Assembly manifest maps answer options and matching rationales. Correct slots A-D exactly10 each including 4E4M2D, no run >2. Prior Section1 and 2 manifests remain exact. Full final 160 require current-board clinical/duplicate gates.",
+  "sourceBoard": {
+    "main": "80f9300fb5d897c289a95c8e66ae36f1e4411395",
+    "base": "bcffaabf9ee8e3e316cc3e47379262367bfe8a25",
+    "baseKeyedOccurrences": 49241,
+    "baseExportSha256": "f02022f1be53d1d52062bce3b31672a568458efb2c92913a66f94ea3d72fd797",
+    "exactDelta": {
+      "source": "Current main compare, #834 exact four files: 20 CP, 20 Hypothermia, two non-scoring release review files; canonical parser returned 40 keyed contributions",
+      "deltaExportSha256": "6eec97bfc098e42bea77bc1402432adc74d65fef1454ea9700d4d5a3b4247ce8",
+      "hypothermia": "3ddd99b646f539f1f7b6b303bc81e95401a87a44",
+      "cerebralPalsy": "59cf067e26787813309c10eec25ee672380854ab"
+    },
+    "screenedOccurrences": 49321,
+    "caveat": "Exact canonical parser keyed occurrences including active, archived, Evidence and Drafts duplicates; not unique live total.",
+    "postScreenedMainDelta": "Current comparison through f1ef6316: #841 20 Eye/Ear topical medication questions active exact bank cf12dea5416152ce2af2449e2508a9d0a1afa71a, review d1a03ab7f4a32f8b9dd2e5dcf98d49ff1e55b2a0, canonical parser 20 keyed and zero rejected; prior #838/#840 SSC/social and #839 policy gate do not change nursing questions. Four repaired Respiratory objectives screened as current peers. #843 Mains001 and Psychology01 history-safe difficulty versions, no new learning objectives; parent independently verified exact160 +120 stems/options/keys/IDs/explanations unchanged. #844 added exact 20 Rectal/Vaginal Easy questions. Fetched from actual80f9300f source, parsed question headings and answer-key markers for all20, appended to current lexical corpus; no other changed learner bank."
+  },
+  "sourceVerification": {
+    "references": "Current official NICE PDFs NG181 p12/p37, NG211 p37/p56, NG194 p33, NG229 p23, NG143 p22/p23, NG133 gest HTN visual p1. All original practice; no exam provenance claim."
+  },
+  "screening": {
+    "active": "49,321 keyed occurrences active/archive/Evidence/Drafts and exact now-active #84420. #843 objective-equivalent difficulty versions. TF-IDF top5 and clinical objective targeted checks, Q114 and Q120 replacement/refinement nearest8 verified. Rejected existing RA podiatry, RA coping, RA hand exercise, FGR repeat risk, no routine late growth scan, eczema ongoing care, low WBC febrile LP, and maternal expression privacy exact Mains011 Q71. Replacement Q114 familiar regular bottle feeders no equivalent.",
+    "comparisonNotes": [
+      "Q111 opportunity to visit prospective accommodation, distinct from generic rehabilitation engagement and planned timing.",
+      "Q112 nominated physical-health liaison across settings, distinct from routine shared details and care referral.",
+      "Q113 early funded equipment application support after injury, distinct from equipment choice and acute rehabilitation goals.",
+      "Q114 bottle-feeding bonding through holding, eye contact, familiar regular feeders, distinct from KMC skin-to-skin and bottle-feeding technique.",
+      "Q115 nonurgent transition agreement ≥3 months, distinct from accommodation visit or generic handover.",
+      "Q116 specialist dietitian protein requirements severe renal impairment in traumatic rehabilitation, distinct from nutrition initiation and renal dialysis diet.",
+      "Q117 positive accelerations even reduced variability provide reassuring feature without overriding assessment, distinct from isolated absence on otherwise normal trace.",
+      "Q118 stool culture febrile young infant when diarrhoea present, distinct from LP or blood cultures and enteric fever carrier testing.",
+      "Q119 febrile ≥3mo amber 39+ and WBC20+ vs red imaging regardless of these thresholds, distinct from neutropenic fever and temperature-response reassessment.",
+      "Q120 repeat fetal ultrasound after normal baseline scan in nonsevere vs persistent severe gest HTN, distinct from pre-eclampsia labs and hypertension classification."
+    ],
+    "held": "Independent urgent_mock_navigation exact8344ebfda0616d31f520e4a1d060308e1d37ca69 all10 PASS held/current/peer4,122 incl IPF20 #84420 Resp4 and intra120. Distinct accommodation visit, physical coordinator and nonurgent transition timing; severe renal protein vs prior burn nutrition; stool culture vs LP; traffic-light chest imaging; regular familiar bottle feeders. No hard equivalents or intra-paper cues.",
+    "clinical": "Independent release_verify exact8344ebfda0616d31f520e4a1d060308e1d37ca69 final clinical/source/calibration PASS 4E4M2D, 40 rationales. Q114 source NG194 1.5.19 bonding recommendations, Q118 indication and official PDF, Q120 severe HTN supervised antenatal care and scan interval. Prior9 exact clinical pass; no scoring."
+  },
+  "items": [
+    {
+      "id": "NM12-111",
+      "d": "E",
+      "chapter": "Mental-Health-Nursing",
+      "topic": "Informed choice of supported accommodation in psychosis rehabilitation",
+      "stem": "A person undergoing rehabilitation for complex psychosis is deciding between two potential supported-accommodation settings. Both are clinically suitable. What practical opportunity should the rehabilitation nurse help arrange before the person makes a decision?",
+      "opts": [
+        "An opportunity to visit the potential accommodation and ask questions before moving in.",
+        "Allocation of the accommodation without a visit so that staff can decide on the patient's behalf.",
+        "A visit only after the person has moved in permanently.",
+        "A decision based solely on a written description, even if the person requests a visit."
+      ],
+      "rationales": [
+        "Seeing the setting before moving can help the person understand the environment and support available and make an informed choice. Their preferences remain central to rehabilitation.",
+        "Staff can advise on suitability but should not make an avoidable decision without the person.",
+        "A permanent move before the visit reduces the opportunity to make a meaningful choice.",
+        "Written information can supplement a visit but should not automatically replace it when a visit is possible."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng181/resources/rehabilitation-for-adults-with-complex-psychosis-pdf-66142016643013#page=12"
+    },
+    {
+      "id": "NM12-112",
+      "d": "E",
+      "chapter": "Mental-Health-Nursing",
+      "topic": "Named coordination of physical healthcare in complex psychosis rehabilitation",
+      "stem": "A patient with complex psychosis moves between inpatient rehabilitation and community care. The patient also has ongoing physical health needs that require input from different clinical services. Which coordination safeguard should the rehabilitation service provide?",
+      "opts": [
+        "Nominate a professional to maintain continuity of physical healthcare and liaise with the relevant services.",
+        "Allow each service to manage physical care independently without a named coordinator.",
+        "Assign responsibility only to the mental health prescriber, regardless of the other healthcare professionals involved.",
+        "Pause physical health follow-up during the transfer and restart when psychiatric rehabilitation has ended."
+      ],
+      "rationales": [
+        "A nominated rehabilitation professional helps healthcare teams communicate, maintain continuity and clarify responsibilities for the patient's physical care across settings.",
+        "Independent uncoordinated management may cause duplication, missed tests or gaps in treatment.",
+        "Physical healthcare may involve primary care and physical health specialists as well as mental health staff; coordination is still needed.",
+        "Existing physical health needs do not stop during a transfer or psychiatric rehabilitation."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng181/resources/rehabilitation-for-adults-with-complex-psychosis-pdf-66142016643013#page=37"
+    },
+    {
+      "id": "NM12-113",
+      "d": "E",
+      "chapter": "Nursing-Management-and-Education",
+      "topic": "Early application support for equipment after traumatic injury",
+      "stem": "An inpatient recovering from major trauma is likely to need a funded wheelchair for safe use at home. The application process may take several weeks. What should the discharge coordinator do?",
+      "opts": [
+        "Provide information and help with the funding application at the earliest opportunity.",
+        "Wait until the planned discharge day to begin the application.",
+        "Tell the patient to arrange funding independently after leaving hospital.",
+        "Delay the application until the rehabilitation team no longer needs to use the wheelchair in hospital."
+      ],
+      "rationales": [
+        "Early support allows time for funding and equipment arrangements and can prevent avoidable discharge delays. Equipment suitability should be coordinated with the rehabilitation team.",
+        "Starting only on discharge day may leave the necessary equipment unavailable.",
+        "A patient may need help with the application and should not be expected to manage the process without appropriate support.",
+        "The need for equipment after discharge can be planned while inpatient rehabilitation is still taking place."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng211/resources/rehabilitation-after-traumatic-injury-pdf-66143770162117#page=37"
+    },
+    {
+      "id": "NM12-114",
+      "d": "E",
+      "chapter": "Neonatal-Nursing",
+      "topic": "Supporting bonding during bottle feeding",
+      "stem": "Parents who bottle-feed a healthy baby ask how feeding times can also support their emotional bond. Several different people currently take turns giving most feeds. What should the postnatal nurse reinforce under NICE NG194?",
+      "opts": [
+        "Encourage close holding and eye contact, skin-to-skin contact when appropriate, and consider reducing the number of people regularly feeding the baby.",
+        "Encourage a different feeder at each meal because frequent changes automatically strengthen the baby's bond with the parents.",
+        "Place the baby's bottle on a support so parents can interact with the baby without holding the feed.",
+        "Limit eye contact during feeds so the baby concentrates only on drinking."
+      ],
+      "rationales": [
+        "Bottle feeding can support closeness as well as nutrition. Holding the baby, eye contact and appropriate skin-to-skin contact can support bonding. A small number of regular responsive feeders may also help develop familiar interactions.",
+        "Frequent changes in the people giving feeds do not automatically improve attachment. The family's circumstances and preferences should guide practical support.",
+        "Propping a bottle is unsafe and removes the opportunity for responsive holding and feeding.",
+        "Eye contact can support responsive interaction and bonding; it need not be deliberately restricted."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng194/resources/postnatal-care-pdf-66142082148037#page=33"
+    },
+    {
+      "id": "NM12-115",
+      "d": "M",
+      "chapter": "Mental-Health-Nursing",
+      "topic": "Lead time for planned rehabilitation service transition",
+      "stem": "A person with complex psychosis has a planned, non-urgent transition from specialist mental health rehabilitation to another care team. Under NICE NG181, how far in advance should the transition be agreed with the person, relevant carers and clinicians?",
+      "opts": [
+        "At least three months before the transition, unless the referral is urgent.",
+        "At the final care handover only, even when the move has been planned for months.",
+        "Exactly one week before every transition, regardless of complexity.",
+        "At least six months after the transition has already taken place."
+      ],
+      "rationales": [
+        "A planned transition should be agreed at least three months beforehand unless the referral is urgent. Early agreement supports continuity, meaningful involvement and preparation between services.",
+        "Waiting for the final handover misses the need for advance agreement and coordination.",
+        "A one-week rule does not match the recommendation for a planned non-urgent transition.",
+        "Preparatory agreement is needed before, not after, the move between services."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng181/resources/rehabilitation-for-adults-with-complex-psychosis-pdf-66142016643013#page=12"
+    },
+    {
+      "id": "NM12-116",
+      "d": "M",
+      "chapter": "Nutrition-and-Dietetics",
+      "topic": "Protein planning in traumatic rehabilitation with severe kidney impairment",
+      "stem": "A frail patient with multiple traumatic injuries is undergoing rehabilitation and has severe kidney impairment. The ward team considers increasing dietary protein to support recovery. Which nutritional decision should the nurse facilitate under NICE NG211?",
+      "opts": [
+        "Involve specialist dietitians to individualise protein requirements, taking renal impairment and rehabilitation needs into account.",
+        "Use the same high-protein supplement dose given to all trauma patients without further review.",
+        "Avoid all dietary protein until renal function has returned to normal.",
+        "Determine the protein prescription from the severity of injury alone, ignoring renal impairment."
+      ],
+      "rationales": [
+        "Traumatic recovery may increase protein needs, but severe kidney impairment can alter the appropriate amount. Specialist dietitians should individualise the plan to balance nutritional recovery and renal needs.",
+        "A fixed supplement regimen may be inappropriate when kidney function is severely impaired.",
+        "Eliminating protein indiscriminately may worsen malnutrition and rehabilitation outcomes.",
+        "The injury alone is not enough to determine a safe protein plan; kidney function and overall nutrition matter."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng211/resources/rehabilitation-after-traumatic-injury-pdf-66143770162117#page=56"
+    },
+    {
+      "id": "NM12-117",
+      "d": "M",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Interpreting accelerations in the presence of reduced variability",
+      "stem": "During the first stage of labour, a correctly identified fetal heart rate trace shows some accelerations despite reduced baseline variability. The midwife is reviewing the whole clinical picture and other CTG features. Which interpretation of the accelerations matches NICE NG229?",
+      "opts": [
+        "They are generally a reassuring sign, but the reduced variability and other clinical risk factors still require appropriate assessment.",
+        "The presence of accelerations automatically makes every CTG feature normal and removes the need for further assessment.",
+        "Accelerations in this setting prove fetal acidosis.",
+        "Accelerations should be ignored entirely because they cannot provide any useful information when variability is reduced."
+      ],
+      "rationales": [
+        "Fetal accelerations, even with reduced variability, usually indicate a reassuring response. They do not override abnormal features, the duration of reduced variability or the woman's and baby's clinical risk factors.",
+        "A CTG is interpreted as a whole; one reassuring feature does not cancel concerning findings.",
+        "Accelerations are generally a sign of wellbeing rather than proof of acidosis.",
+        "Accelerations remain clinically useful information when interpreted with all other findings."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng229/resources/fetal-monitoring-in-labour-pdf-66143844065221#page=23"
+    },
+    {
+      "id": "NM12-118",
+      "d": "M",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Symptom-guided stool culture in a febrile young infant",
+      "stem": "A 9-week-old infant is being evaluated by the paediatric team for fever. The usual required investigations are being arranged, and the infant has developed diarrhoea. Which additional specimen should the nurse expect to help arrange under NICE NG143?",
+      "opts": [
+        "A stool sample for culture, because diarrhoea is present.",
+        "A routine throat swab solely because the infant has fever, instead of a stool sample.",
+        "A stool sample only if blood cultures first prove a bacterial bloodstream infection.",
+        "No additional specimen because infants younger than three months cannot have stool cultures."
+      ],
+      "rationales": [
+        "The investigation pathway for febrile infants younger than three months includes stool culture when diarrhoea is present. This is additional to other indicated tests and does not replace urgent clinical assessment.",
+        "A throat swab is not a substitute for a symptom-directed stool culture in this scenario.",
+        "The presence of diarrhoea is the indication for the stool culture rather than waiting for a positive blood culture.",
+        "Young age does not exclude stool culture when gastrointestinal symptoms create a clinical indication."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng143/resources/fever-in-under-5s-assessment-and-initial-management-pdf-66141778137541#page=22"
+    },
+    {
+      "id": "NM12-119",
+      "d": "D",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Fever without apparent source and imaging based on traffic-light risk",
+      "stem": "Two children aged 2 years have fever without an apparent source and are being assessed by paediatric specialists. Child 1 has an amber feature, temperature 39.4°C and white blood cell count 22 × 10⁹/L. Child 2 has a red feature, temperature 38.5°C and white blood cell count 12 × 10⁹/L. Neither has a known alternative explanation. Under NICE NG143, which chest radiograph plan is appropriate?",
+      "opts": [
+        "Child 1 meets the amber temperature and WBC criterion for chest X-ray unless an experienced paediatrician deems it unnecessary; for child 2 consider chest X-ray based on the clinical assessment regardless of temperature and WBC.",
+        "Only child 1 can be considered for a chest X-ray; child 2 must exceed both numerical thresholds even with a red feature.",
+        "Only child 2 needs consideration of chest X-ray; child 1 cannot meet an imaging criterion unless a red feature develops.",
+        "Schedule both for outpatient imaging after the fever resolves instead of considering imaging during assessment."
+      ],
+      "rationales": [
+        "For amber-feature fever without source, the recommendation includes chest X-ray when temperature exceeds 39°C and WBC exceeds 20 × 10⁹/L, unless an experienced paediatrician judges investigations unnecessary. Red-feature children may need chest X-ray regardless of those values, guided by clinical assessment and urgent care priorities.",
+        "The numerical rule applies to the amber pathway; red features warrant broader consideration.",
+        "The first child exceeds both thresholds for the amber recommendation, even without a red feature.",
+        "Potentially serious illness must be assessed promptly; imaging should be considered during clinical assessment when indicated."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng143/resources/fever-in-under-5s-assessment-and-initial-management-pdf-66141778137541#page=23"
+    },
+    {
+      "id": "NM12-120",
+      "d": "D",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Serial fetal ultrasound timing in gestational hypertension",
+      "stem": "Two women have newly diagnosed gestational hypertension, with normal fetal ultrasound assessment at diagnosis. Patient 1 has non-severe hypertension and further growth scans are clinically indicated. Patient 2 has persistent severe hypertension and is receiving obstetric specialist management; the team considers ongoing antenatal management appropriate. What repeat ultrasound interval should the nurse anticipate under NICE NG133 while ongoing maternal and fetal assessment continues?",
+      "opts": [
+        "Repeat every two to four weeks for patient 1 when clinically indicated; repeat every two weeks for patient 2 while severe hypertension persists.",
+        "Repeat once at four weeks for both irrespective of severity or further clinical findings.",
+        "Use fortnightly scans for patient 1 but wait at least four weeks between scans for patient 2.",
+        "Do not arrange further scans because a normal ultrasound at diagnosis rules out subsequent growth or wellbeing concerns."
+      ],
+      "rationales": [
+        "The gestational hypertension pathway distinguishes non-severe hypertension, where repeat imaging can be every two to four weeks if clinically indicated, and persistent severe hypertension, where repeat fetal ultrasound is every two weeks when the initial scan is normal. New clinical concerns can require earlier or additional assessment.",
+        "A fixed four-week interval does not match persistent severe hypertension and ignores individual developments.",
+        "The suggested intervals reverse the higher-risk pathway's need for more frequent imaging.",
+        "A normal scan is a finding at one point in time and does not exclude later fetal compromise."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng133/resources/gestational-hypertension-pdf-8720711394#page=1"
+    }
+  ],
+  "section3AssemblyManifest": {
+    "algorithm": "Fixed seeded xorshift32 Fisher-Yates. Initial seed 0x01212081; create E/M arrays [0,1,2,3] repeated four times and D array repeated twice. Shuffle E,M,D in that order using modulo i+1; pop per item NM12-081..120 for final key; shuffle distractor indices [1,2,3] via same PRNG then insert zero at chosen slot. Order maps final A/B/C/D to original zero-based option and aligned rationale indexes. Listed order authoritative and no changes to paired text; key-first source Evidence remains immutable. No run of three same correct letters.",
+    "balance": {
+      "B": {
+        "E": 4,
+        "M": 4,
+        "D": 2
+      },
+      "D": {
+        "E": 4,
+        "M": 4,
+        "D": 2
+      },
+      "A": {
+        "E": 4,
+        "M": 4,
+        "D": 2
+      },
+      "C": {
+        "E": 4,
+        "M": 4,
+        "D": 2
+      }
+    },
+    "items": [
+      {
+        "id": "NM12-081",
+        "d": "E",
+        "key": "B",
+        "order": [
+          3,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "id": "NM12-082",
+        "d": "E",
+        "key": "D",
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "NM12-083",
+        "d": "E",
+        "key": "D",
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "NM12-084",
+        "d": "E",
+        "key": "B",
+        "order": [
+          1,
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "id": "NM12-085",
+        "d": "M",
+        "key": "A",
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "id": "NM12-086",
+        "d": "M",
+        "key": "C",
+        "order": [
+          1,
+          3,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "NM12-087",
+        "d": "M",
+        "key": "C",
+        "order": [
+          3,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "NM12-088",
+        "d": "M",
+        "key": "D",
+        "order": [
+          1,
+          2,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "NM12-089",
+        "d": "D",
+        "key": "A",
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "id": "NM12-090",
+        "d": "D",
+        "key": "A",
+        "order": [
+          0,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "id": "NM12-091",
+        "d": "E",
+        "key": "B",
+        "order": [
+          3,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "id": "NM12-092",
+        "d": "E",
+        "key": "A",
+        "order": [
+          0,
+          2,
+          1,
+          3
+        ]
+      },
+      {
+        "id": "NM12-093",
+        "d": "E",
+        "key": "B",
+        "order": [
+          3,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "id": "NM12-094",
+        "d": "E",
+        "key": "D",
+        "order": [
+          3,
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "NM12-095",
+        "d": "M",
+        "key": "C",
+        "order": [
+          1,
+          2,
+          0,
+          3
+        ]
+      },
+      {
+        "id": "NM12-096",
+        "d": "M",
+        "key": "A",
+        "order": [
+          0,
+          1,
+          3,
+          2
+        ]
+      },
+      {
+        "id": "NM12-097",
+        "d": "M",
+        "key": "C",
+        "order": [
+          2,
+          3,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "NM12-098",
+        "d": "M",
+        "key": "B",
+        "order": [
+          2,
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "id": "NM12-099",
+        "d": "D",
+        "key": "B",
+        "order": [
+          2,
+          0,
+          3,
+          1
+        ]
+      },
+      {
+        "id": "NM12-100",
+        "d": "D",
+        "key": "D",
+        "order": [
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "NM12-101",
+        "d": "E",
+        "key": "A",
+        "order": [
+          0,
+          2,
+          3,
+          1
+        ]
+      },
+      {
+        "id": "NM12-102",
+        "d": "E",
+        "key": "D",
+        "order": [
+          3,
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "NM12-103",
+        "d": "E",
+        "key": "C",
+        "order": [
+          2,
+          3,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "NM12-104",
+        "d": "E",
+        "key": "C",
+        "order": [
+          3,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "NM12-105",
+        "d": "M",
+        "key": "D",
+        "order": [
+          2,
+          3,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "NM12-106",
+        "d": "M",
+        "key": "D",
+        "order": [
+          3,
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "NM12-107",
+        "d": "M",
+        "key": "A",
+        "order": [
+          0,
+          1,
+          3,
+          2
+        ]
+      },
+      {
+        "id": "NM12-108",
+        "d": "M",
+        "key": "B",
+        "order": [
+          3,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "id": "NM12-109",
+        "d": "D",
+        "key": "B",
+        "order": [
+          2,
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "id": "NM12-110",
+        "d": "D",
+        "key": "D",
+        "order": [
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "NM12-111",
+        "d": "E",
+        "key": "C",
+        "order": [
+          2,
+          1,
+          0,
+          3
+        ]
+      },
+      {
+        "id": "NM12-112",
+        "d": "E",
+        "key": "A",
+        "order": [
+          0,
+          3,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "NM12-113",
+        "d": "E",
+        "key": "C",
+        "order": [
+          1,
+          3,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "NM12-114",
+        "d": "E",
+        "key": "A",
+        "order": [
+          0,
+          2,
+          3,
+          1
+        ]
+      },
+      {
+        "id": "NM12-115",
+        "d": "M",
+        "key": "A",
+        "order": [
+          0,
+          2,
+          3,
+          1
+        ]
+      },
+      {
+        "id": "NM12-116",
+        "d": "M",
+        "key": "D",
+        "order": [
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "NM12-117",
+        "d": "M",
+        "key": "B",
+        "order": [
+          1,
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "id": "NM12-118",
+        "d": "M",
+        "key": "B",
+        "order": [
+          3,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "NM12-119",
+        "d": "D",
+        "key": "C",
+        "order": [
+          3,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "NM12-120",
+        "d": "D",
+        "key": "C",
+        "order": [
+          1,
+          3,
+          0,
+          2
+        ]
+      }
+    ]
+  }
+}
