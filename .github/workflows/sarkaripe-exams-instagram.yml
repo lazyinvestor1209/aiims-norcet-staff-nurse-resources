@@ -84,7 +84,7 @@ jobs:
         run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape
       - name: Verify Gemini source-bound draft and render (no Meta token)
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          EXAMS_GEMINI_API_KEY: ${{ secrets.EXAMS_GEMINI_API_KEY }}
           EXAMS_PREVIEW_SLOT: ${{ inputs.slot }}
         run: /usr/bin/python3 social_exams/publish.py verify-gemini --slot "$EXAMS_PREVIEW_SLOT"
       - uses: actions/upload-artifact@v4
@@ -118,5 +118,5 @@ jobs:
           EXAMS_IG_USER_ID: ${{ vars.EXAMS_IG_USER_ID }}
           EXAMS_IG_CRON: ${{ github.event.schedule }}
           EXAMS_GEMINI_ENABLED: ${{ vars.EXAMS_GEMINI_ENABLED || 'true' }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          EXAMS_GEMINI_API_KEY: ${{ secrets.EXAMS_GEMINI_API_KEY }}
         run: /usr/bin/python3 social_exams/publish.py publish

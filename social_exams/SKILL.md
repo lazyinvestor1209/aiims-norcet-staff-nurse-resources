@@ -40,28 +40,15 @@ may be delayed. Refuse execution outside the 90-minute delivery window or on a r
   intent in the ledger. Any incomplete/ambiguous state blocks new posts pending manual
   reconciliation. Never blindly rerun after an ambiguous outcome.
 
-## One-time setup
-Actions → **SarkariPe Exams Instagram automation** → Run workflow → main.
-1. Select **verify-existing-token**. This uses the existing Nursing repository
-   `IG_ACCESS_TOKEN` in a read-only account-discovery and quota check. No media creation.
-   The success marker is `EXAMS_ACCOUNT_VERIFIED`. If it succeeds, set repository
-   variable `EXAMS_IG_TOKEN_SOURCE=existing`. If it fails, do not replace/revoke Nursing's token.
-2. If existing authorization does not cover Exams, assign the professional Exams
-   Instagram asset to a suitable Meta system user with publishing permissions and generate
-   an appropriately scoped token if necessary. Store it as a GitHub Actions **secret**
-   `EXAMS_IG_ACCESS_TOKEN` (not a variable). Select **verify-dedicated-token**.
-   On success set variable `EXAMS_IG_TOKEN_SOURCE=dedicated`.
-3. Optional: set the numeric `EXAMS_IG_USER_ID` if discovery needs it; it is always checked
-   against the exact Exams username. Never use Nursing's Instagram ID.
-4. Run **verify-gemini** to validate a live draft and inspect the six-card artifact.
-   Normal scheduled generation uses Gemini by default, unless
-   `EXAMS_GEMINI_ENABLED=false` is set. The already configured `GEMINI_API_KEY`
-   is reused. Preview mode never accesses a secret.
-5. Only after reviewing the account check, rendered cards and schedule, set
-   `EXAMS_IG_PUBLISH_ENABLED=true`. Remove/set false to pause. The manual workflow
-   has no publish option; the first scheduled run performs an additional exact-account,
-   quota and ledger check before posting.
+## One-time setup (no live publication)
 
-Check Actions jobs **verify-account**, **verify-gemini**, **preview-and-test**, and
+1. Set repository Actions **variable** `EXAMS_IG_USER_ID` to the numeric Instagram Graph account ID for @sarkaripe.exams. This is mandatory for live and read-only account verification. Do not use the Nursing ID, Facebook Page ID or an app-scoped identifier. The Exams publisher never uses account discovery or logs the configured ID.
+2. Prefer a dedicated Meta token for credential isolation. Assign the professional Exams Instagram asset to the appropriate Meta system user with publishing permission, then store the token as repository Actions **secret** `EXAMS_IG_ACCESS_TOKEN`. Never replace, revoke or copy Nursing's existing token. Separate credentials do not guarantee independent API quotas.
+3. Actions → **SarkariPe Exams Instagram automation** → Run workflow → main, mode **verify-dedicated-token**. It performs read-only direct exact-ID/username and quota checks; no media or ledger writes. The success marker is `EXAMS_ACCOUNT_VERIFIED`. If intentionally checking a previously authorized shared token instead, **verify-existing-token** is a separate read-only mode using the existing `IG_ACCESS_TOKEN`; this must not print or modify it.
+4. Only select a token source after its account probe succeeds: repository variable `EXAMS_IG_TOKEN_SOURCE=dedicated` (preferred) or `existing` if explicitly chosen and authorized.
+5. Run **verify-gemini** to validate a live draft and inspect the six-card artifact. Scheduled generation uses Gemini by default unless `EXAMS_GEMINI_ENABLED=false`. Store a dedicated Exams Gemini API key as repository Actions **secret** `EXAMS_GEMINI_API_KEY` (prefer a separate Google project for independent project rate limits). Nursing's `GEMINI_API_KEY` is never used by Exams; missing, rejected or quota-limited Exams generation uses the reviewed local bank, while a read-only live Gemini verification fails rather than claiming AI success. Preview mode never accesses any secret.
+6. Only after the owner explicitly approves the account and schedule, reviews the rendered cards and has enough validated question reserve, set `EXAMS_IG_PUBLISH_ENABLED=true`. Remove/set false to pause. Manual workflow has no publish option. Each live run verifies exact account and quota before Gemini/render, then before reservation and again before durable publish intent. Missing or invalid ID, wrong account, revoked authorization, or unavailable quota stops publication safely. Reverify read-only after reauthorizing; do not retry an ambiguous publication.
+
+Read-only account diagnostics use fixed categories: `EXAMS_CONFIG_ID_MISSING_OR_INVALID`, `EXAMS_CONFIG_TOKEN_MISSING`, `EXAMS_CONFIG_TOKEN_OR_API_VERSION_INVALID`, `EXAMS_DIRECT_ACCOUNT_PERMISSION_DENIED`, `EXAMS_DIRECT_ACCOUNT_UNAVAILABLE`, `EXAMS_ACCOUNT_IDENTITY_MISMATCH`, and `EXAMS_QUOTA_UNKNOWN_OR_EXHAUSTED`. They intentionally omit provider bodies and configured credential/account values. Check Actions jobs **verify-account**, **verify-gemini**, **preview-and-test**, and
 **publish** for respective failures. The public workflow log purposely omits raw
 provider errors. Never request or paste a token into chat, an issue, or a PR.
