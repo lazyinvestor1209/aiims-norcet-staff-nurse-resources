@@ -182,6 +182,16 @@ assert(endocrineLegacy.every(q=>missionStems.has(normalizeMissionStem(q.stem))),
 
 const curatedVideos=[["Nursing-Foundations","td6n7bkBW1I","theory","Fundamentals of Nursing — complete lecture (Pari Ma'am)","Fundamentals of Nursing","Chapters/Nursing-Foundations/Concepts/Nursing-Foundations-Video-and-Research-Guide.md","Public title and description reviewed; full playback not reviewed"],["Anatomy-and-Physiology","XRu9B06VJgY","mcq","Important anatomy and physiology questions for NORCET — Sneha E Medical Classes","Anatomy and physiology revision","Chapters/Anatomy-and-Physiology/README.md","Public title and description reviewed; full playback not reviewed"],["Anatomy-and-Physiology","XRu9B06VJgY","pyq","Anatomy and physiology — reported NORCET previous-year questions","Anatomy and physiology revision","Chapters/Anatomy-and-Physiology/README.md","Publisher description advertises previous-year questions; exact original questions unverified"]];
 for(const [chapter,id,kind,title,topic,source,evidence] of curatedVideos){assert(resources[source],'Video source chapter missing: '+source);const list=videoCatalog[chapter]||=[];if(!list.some(v=>v.id===id&&v.kind===kind&&v.source===source))list.push({id,kind,title,topic,source,url:'https://www.youtube.com/watch?v='+id,evidence});}
+
+// Publicly listed short NORCET recall discussions verified on the publisher's channel.
+// These are optional study videos, not official questions, and never counted as MCQs.
+const shortRecallVideos=[["Obstetric-and-Midwifery-Nursing","zzOALvD1J9I","Obstetric nursing","Mains",1795],["Nursing-Foundations","kSAEfbEuA_8","Fundamentals of nursing","Mains",538],["Child-Health-Nursing","TNZiZauCP9o","Child health nursing","Mains",1557],["Child-Health-Nursing","JRHw8-KPSxw","Child health nursing","Prelims",662],["Nursing-Foundations","jGQQWC5TG00","Fundamentals of nursing","Prelims",1285],["Mental-Health-Nursing","4Qkky5mo6Z0","Mental health nursing","Prelims",1049],["Pharmacology","0QZkxtRpoKU","Pharmacology","Mains",752],["Pharmacology","G3akJ-34K34","Pharmacology","Prelims",378],["Community-Health-Nursing","KP2uczbZaUQ","Community health nursing","Prelims",702]];
+for(const [chapter,id,topic,stage,durationSeconds] of shortRecallVideos){
+ const source='Chapters/'+chapter+'/README.md';assert(resources[source],'Short video chapter missing: '+source);
+ if(Object.values(videoCatalog).some(list=>list.some(v=>v.id===id)))continue;
+ const list=videoCatalog[chapter]||=[];
+ list.push({id,kind:'pyq',title:topic+' — NORCET '+stage+' reported recall discussion',topic,source,url:'https://www.youtube.com/watch?v='+id,channelId:'UCYCluhVcwwqlvfmkDdTmY3Q',durationSeconds,evidence:'Public NPrep channel shelf verified 28 December 2026; exact official exam items and full playback not verified'});
+}
 // A video explicitly classified as question practice anywhere must not be filed as theory.
 // Keep each source association and explicit MCQ/PYQ category, without duplicating a source entry.
 function separatePracticeVideos(catalog){

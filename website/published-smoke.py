@@ -178,7 +178,7 @@ def verify_picker_palette(page, picker, preset, scheme, bg, accent):
     expect(page.locator("html")).to_have_attribute("data-theme-preset",preset)
     expect(page.locator("html")).to_have_attribute("data-theme",scheme)
     actual=page.evaluate("""()=>{const s=getComputedStyle(document.documentElement);return [...['--bg','--accent','--theme-action','--ds-action','--ds-on-action','--ds-action-border'].map(v=>s.getPropertyValue(v).trim().toLowerCase()),s.colorScheme]}""")
-    action,on_action,border=("#70b8e9","#12324a","#216a9f") if preset=="sky" else (accent,{"mint":"#ffffff","sand":"#ffffff","midnight":"#15273d","forest":"#162e22"}[preset],accent)
+    action,on_action,border=("#1766b0","#ffffff","#1766b0") if preset=="sky" else (accent,{"mint":"#ffffff","sand":"#ffffff","midnight":"#15273d","forest":"#162e22"}[preset],accent)
     assert actual==[bg,accent,action,action,on_action,border,scheme], (preset,actual)
     assert page.evaluate("localStorage.getItem('sarkaripe-theme-preset-v1')")==preset
     assert page.evaluate("localStorage.getItem('nursing-theme')")==scheme
@@ -324,7 +324,9 @@ def verify_compact_challenges(page):
     expect(page.locator("#home .hero-exam-category")).not_to_contain_text("HPRCA")
     brand=page.locator(".topbar .brand")
     assert brand.evaluate("e=>parseFloat(getComputedStyle(e).fontSize)") >= (18 if page.viewport_size["width"]>700 else 15)
-    assert brand.locator(".brand-accent").evaluate("e=>getComputedStyle(e).color===(document.documentElement.dataset.theme==='dark'?'rgb(143, 209, 255)':'rgb(29, 113, 184)')")
+    assert brand.locator(".brand-accent").evaluate("e=>getComputedStyle(e).color===getComputedStyle(document.querySelector('#home .hero-actions .cta'),'::before').backgroundColor")
+    primary=page.locator("#home .hero-actions .cta")
+    assert primary.evaluate("e=>{const s=getComputedStyle(e,'::before');return e.getBoundingClientRect().height>=44&&getComputedStyle(e).backgroundColor==='rgba(0, 0, 0, 0)'&&s.top==='6px'&&s.bottom==='6px'}")
     daily=page.locator("#daily-study")
     expect(daily.locator(".study-streak")).to_be_visible(timeout=30000)
     if page.viewport_size["width"]>=1100:
@@ -357,6 +359,7 @@ def verify_compact_challenges(page):
     action_ref=insights.locator(".learning-actions > a")
     face=lambda loc: loc.evaluate("e=>{const s=getComputedStyle(e,'::before'),a=getComputedStyle(e);return [s.backgroundColor,s.borderRadius,s.top,s.bottom,a.fontSize,a.fontWeight,a.lineHeight]}")
     reference_face=face(action_ref)
+    assert reference_face[2:4]==['6px','6px'], 'Ordinary actions must draw a compact 32px face inside a 44px hit area'
     for action in (weekly.locator(".panel-text-link"),page.locator("#recent-panel .personal-preview-link")):
         expect(action).to_be_visible()
         assert action.bounding_box()["height"]>=44 and face(action)==reference_face
@@ -725,14 +728,21 @@ def verify_master_series(page, inventory):
             expect(more.get_by_role("link",name="Mock series")).to_have_count(0)
             more.get_by_role("link",name="Saved").press("Escape")
             expect(more.locator(".nav-more-links")).to_be_hidden()
+        weekly=exam.locator(".weekly-feature")
+        expect(weekly.get_by_role("heading",name="This week's mock")).to_be_visible()
+        expect(weekly.locator(".weekly-available")).to_have_text("Available now")
+        expect(weekly.locator(".card[data-paper]")).to_have_count(1)
+        expect(exam.get_by_role("heading",name="Past mocks")).to_be_visible()
+        assert exam.locator("#catalog .card[data-paper]").evaluate_all("els=>new Set(els.map(e=>e.dataset.paper)).size===els.length")
         start=card.get_by_role("button",name="Start new test")
         assert start.bounding_box()["height"]>=44 and start.bounding_box()["width"]<180
-        assert start.evaluate("e=>getComputedStyle(e,'::before').top")=="3px"
+        assert start.evaluate("e=>{const s=getComputedStyle(e,'::before');return [s.top,s.bottom]}")==["6px","6px"]
+        assert start.evaluate("e=>getComputedStyle(e).backgroundColor==='rgba(0, 0, 0, 0)'"), "Full hit area must stay transparent"
         assert exam.locator(".series-overview").evaluate("e=>getComputedStyle(e).backgroundColor")==card.evaluate("e=>getComputedStyle(e).backgroundColor")
         if THEME_PRESETS_EXPECTED:
             picker=verify_native_theme_picker(exam,"#theme-slot select","button#theme")
-            verify_picker_palette(exam,picker,"sky","light","#f3f8fc","#215a9a")
-            assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")=="rgb(112, 184, 233)"
+            verify_picker_palette(exam,picker,"sky","light","#edf6ff","#1766b0")
+            assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")=="rgb(23, 102, 176)"
             verify_picker_palette(exam,picker,"midnight","dark","#111b2d","#a7ceff")
             assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")=="rgb(167, 206, 255)"
             select_theme(exam,picker,"sky")
@@ -978,7 +988,7 @@ with sync_playwright() as p:
             expect(personal.locator("html")).to_have_attribute("data-theme-preset","sky")
             expect(personal.locator("html")).to_have_attribute("data-initial-page","inner")
             expect(personal.locator("#home")).to_be_hidden()
-            assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(243, 248, 252)'")
+            assert personal.evaluate("getComputedStyle(document.documentElement).backgroundColor === 'rgb(237, 246, 255)'")
             expect_theme_preference(personal,"#theme","sky")
             assert personal.evaluate("localStorage.getItem('sarkaripe-theme-preset-v1')===null")
             personal.unroute("**/app.js?*")
@@ -1053,7 +1063,7 @@ with sync_playwright() as p:
             picker=verify_native_theme_picker(page,"#theme select","button#theme")
             assert page.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
             for preset,scheme,bg,canvas,accent,root_color in (
-                ("sky","light","#f3f8fc","#f3f8fc","#215a9a","rgb(243, 248, 252)"),
+                ("sky","light","#edf6ff","#edf6ff","#1766b0","rgb(237, 246, 255)"),
                 ("mint","light","#eff7f3","#eaf6ef" if THEME_MENU_EXPECTED else "#f2f7f6","#196550","rgb(234, 246, 239)" if THEME_MENU_EXPECTED else "rgb(242, 247, 246)"),
                 ("sand","light","#f8f3e9","#f8f3e9","#825021","rgb(248, 243, 233)"),
                 ("midnight","dark","#111b2d","#111b2d","#a7ceff","rgb(17, 27, 45)"),
@@ -1062,10 +1072,10 @@ with sync_playwright() as p:
                 page.wait_for_function("(color)=>getComputedStyle(document.documentElement).backgroundColor===color",arg=root_color,timeout=3000)
                 assert page.evaluate("getComputedStyle(document.documentElement).getPropertyValue('--workspace-canvas').trim().toLowerCase()")==canvas
                 if THEME_MENU_EXPECTED:
-                    tokens={"sky":("#ffffff","#f3f8fc","#e1edfa"),"mint":("#f9fefa","#f0faf4","#e0f2e9"),"sand":("#fffcf6","#fff8ec","#f3e7d4"),"midnight":("#1b293d","#17243a","#2b4160"),"forest":("#1d3329","#1a3026","#304e3d")}
+                    tokens={"sky":("#ffffff","#edf6ff","#dcecff"),"mint":("#f9fefa","#f0faf4","#e0f2e9"),"sand":("#fffcf6","#fff8ec","#f3e7d4"),"midnight":("#1b293d","#17243a","#2b4160"),"forest":("#1d3329","#1a3026","#304e3d")}
                     paper,nav,tint=tokens[preset]
                     assert page.evaluate("""()=>{const s=getComputedStyle(document.documentElement);return ['--paper','--theme-nav-surface','--accent-bg'].map(v=>s.getPropertyValue(v).trim().toLowerCase())}""")==[paper,nav,tint]
-                    assert page.evaluate("""()=>{const resolve=value=>{const p=document.createElement('span');p.style.color=value;document.body.append(p);const r=getComputedStyle(p).color;p.remove();return r};const n=document.querySelector('.studio-nav'),a=n.querySelector('a[aria-current=page]'),card=document.querySelector('#home .performance-period'),button=document.querySelector('#home .hero-actions .cta');return getComputedStyle(n).backgroundColor===resolve('var(--theme-nav-surface)')&&getComputedStyle(a).backgroundColor===resolve('var(--accent-bg)')&&getComputedStyle(a).color===resolve('var(--accent)')&&getComputedStyle(a).borderTopColor===resolve('var(--ds-action-border)')&&getComputedStyle(card).backgroundColor===resolve('var(--paper)')&&getComputedStyle(button).backgroundColor===resolve('var(--theme-action)')}""")
+                    assert page.evaluate("""()=>{const resolve=value=>{const p=document.createElement('span');p.style.color=value;document.body.append(p);const r=getComputedStyle(p).color;p.remove();return r};const n=document.querySelector('.studio-nav'),a=n.querySelector('a[aria-current=page]'),card=document.querySelector('#home .performance-period'),button=document.querySelector('#home .hero-actions .cta');return getComputedStyle(n).backgroundColor===resolve('var(--theme-nav-surface)')&&getComputedStyle(a).backgroundColor===resolve('var(--accent-bg)')&&getComputedStyle(a).color===resolve('var(--accent)')&&getComputedStyle(a).borderTopColor===resolve('var(--ds-action-border)')&&getComputedStyle(card).backgroundColor===resolve('var(--paper)')&&getComputedStyle(button,'::before').backgroundColor===resolve('var(--theme-action)')}""")
             page.reload(wait_until="domcontentloaded")
             expect(page.locator("#daily-study .daily-action").first).to_be_visible(timeout=30000)
             picker=verify_native_theme_picker(page,"#theme select","button#theme")
@@ -1073,13 +1083,15 @@ with sync_playwright() as p:
             expect(page.locator("html")).to_have_attribute("data-theme-preset","forest")
             page.emulate_media(color_scheme="light")
             select_theme(page,picker,"system")
-            expect(page.locator("html")).to_have_attribute("data-theme-preset","sky")
+            expect(page.locator("html")).to_have_attribute("data-theme-preset","daylight")
+            assert page.evaluate("getComputedStyle(document.documentElement).getPropertyValue('--theme-action').trim()")== "#635bff"
             assert page.evaluate("localStorage.getItem('sarkaripe-theme-preset-v1')")=="system"
             page.emulate_media(color_scheme="dark")
             expect(page.locator("html")).to_have_attribute("data-theme-preset","midnight")
             page.emulate_media(color_scheme="light")
-            expect(page.locator("html")).to_have_attribute("data-theme-preset","sky")
+            expect(page.locator("html")).to_have_attribute("data-theme-preset","daylight")
             select_theme(page,picker,"sky")
+            assert page.evaluate("getComputedStyle(document.documentElement).getPropertyValue('--theme-action').trim()")== "#1766b0"
         else:
             assert page.locator("#theme").evaluate("e=>getComputedStyle(e).webkitTapHighlightColor==='rgba(0, 0, 0, 0)'")
         # Match the same responsive navigation contract as the pre-deploy browser gate.
@@ -1650,6 +1662,8 @@ with sync_playwright() as p:
         toolbar.get_by_role("button",name="Start timer").click()
         toolbar.get_by_role("button",name="Pause timer").click()
         expect(toolbar.get_by_role("button",name="Resume timer")).to_be_visible()
+        expect(clean_pyq.locator(".unified-pyq-filters")).to_be_hidden()
+        clean_pyq.get_by_role("button",name="Show question filters").click()
         clean_pyq.get_by_role("searchbox",name="Search previous year questions").fill("no matching pyq phrase xyz")
         expect(summary).to_contain_text("0 matching questions · "+interactive_count+" practice questions")
         pyq_folder="Chapters/Nursing-Foundations/Previous-Year-Questions/"
@@ -1661,6 +1675,8 @@ with sync_playwright() as p:
         expect(unified).to_be_visible()
         expect(unified).to_have_attribute("data-source-slots",str(sum(r["slots"] for r in pyq_records)))
         expect(unified).to_have_attribute("data-interactive",str(sum(r["scoreable"] for r in pyq_records)))
+        expect(unified.locator(".unified-pyq-filters")).to_be_hidden()
+        unified.get_by_role("button",name="Show question filters").click()
         unified.get_by_role("searchbox",name="Search previous year questions").fill("Cheyne")
         expect(unified.locator('.unified-pyq-card[data-source-path$="03C-Respiration-Reported-Evidence.md"]')).to_have_count(0)
         expect(unified.locator('.unified-pyq-card:not([data-mode="interactive"])')).to_have_count(0)
@@ -2052,7 +2068,7 @@ with sync_playwright() as p:
         level.select_option("easy")
         page.get_by_role("button",name="Learn with instant feedback").click()
         expect(page.locator(".question-meta h3")).to_have_text(f"Question 1 / {insights_fixture['easy']}")
-        expect(page.locator(".question-stem .difficulty-label[data-level=easy]")).to_be_visible()
+        expect(page.locator(".question-meta .difficulty-label[data-level=easy]")).to_be_visible()
         page.get_by_role("button",name="Exit learning").click()
         page.goto(base+"?build="+commit)
         for theme in ("light","dark"):

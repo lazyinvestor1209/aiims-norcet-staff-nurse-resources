@@ -68,38 +68,55 @@
   record=r;profile=p;bank=parsed.items
  }
  function format(r){const p=series.profiles[r.profile];return p.questions+' questions · '+p.minutes+' min · '+p.sections+' locked sections'}
+ // Weekly practice highlights an already approved paper; all other papers remain open.
+ function featuredWeek(records){
+  if(!records.length)return null;
+  const now=new Date(Date.now()+330*60000),day=Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate()),monday=day-((new Date(day).getUTCDay()+6)%7)*86400000;
+  // Fixed initial Mains rotation (001–008). Expand this pool only by an explicit
+  // new weekly schedule; adding another approved paper must not change this week's selection.
+  const pool=records.filter(r=>/^Mock-Tests\/NORCET-Mains-Test-Series-00[1-8]-160\.md$/.test(r.path));
+  const sorted=[...(pool.length?pool:records)].sort((a,b)=>a.path.localeCompare(b.path)),week=Math.floor(monday/604800000);
+  const date=ms=>new Date(ms).toLocaleDateString('en-IN',{day:'numeric',month:'short',timeZone:'UTC'});
+  return {paper:sorted[((week%sorted.length)+sorted.length)%sorted.length],range:date(monday)+' – '+date(monday+6*86400000)};
+ }
  function drawCatalog(){
   if(timer)clearInterval(timer);timer=null;visit=null;say('');catalog.replaceChildren();view(catalog);
   const list=series.records;byId('exam-context').textContent=seriesLabel()==='NORCET'?'NURSING':'EXAM PRACTICE';document.title=(seriesLabel()==='NORCET'?'NORCET mock test series':'Full mock test series')+' · SarkariPe';if(!list.length){catalog.append(node('p','No full-syllabus mock papers have been released yet. All papers are reviewed before becoming available.','card'));return}
   const mains=list.filter(r=>r.profile==='norcet-mains-practice'&&r.scoreable===160),allMains=mains.length===list.length;
   const ready=node('section',undefined,'series-overview');ready.setAttribute('aria-label','Exam format');
-  const profileTitle=node('div',undefined,'overview-heading');profileTitle.append(node('span','PRACTICE EXAM','eyebrow'),node('h2',mains.length?'NORCET Mains · Stage II':'Full exam practice'),node('p',mains.length?'Nursing-only · '+mains.length+' full tests':list.length+' available tests','muted'));ready.append(profileTitle);
+  const profileTitle=node('div',undefined,'overview-heading');profileTitle.append(node('span','PRACTICE EXAM','eyebrow'),node('h2',mains.length?'NORCET Mains · Stage II':'Full exam practice'),node('p',mains.length?'Stage II is the nursing mains exam · '+mains.length+' full tests':list.length+' available tests','muted'));ready.append(profileTitle);
   const metrics=node('div',undefined,'overview-metrics');
   const p=mains.length?series.profiles[mains[0].profile]:null;
   if(p){for(const [value,label] of [[String(p.questions),'Questions'],[String(p.minutes)+' min','Exam duration'],[String(p.sections)+' × '+p.sectionQuestions,'Locked sections'],[Math.abs(p.penalty-1/3)<1e-9?'−⅓':String(-Math.abs(p.penalty)),'Wrong answer']]){const metric=node('div',undefined,'overview-metric');metric.append(node('strong',value),node('span',label));metrics.append(metric)}}
   ready.append(metrics);
   const rules=node('details',undefined,'series-rules');rules.append(node('summary','Exam rules'),node('p',(p?'Each '+p.sectionMinutes+'-minute section stays open for its full time window. The next section opens automatically when that time ends; previous sections cannot be revisited. ':'Each section opens automatically after the previous one ends. Earlier sections cannot be revisited. ')+'Saving or leaving does not pause the timer. +1 correct, '+(p&&Math.abs(p.penalty-1/3)<1e-9?'−⅓':'negative marking as shown on the test')+' incorrect, 0 unanswered.','muted'));
-  if(p){const source=node('a','AIIMS NORCET-11 exam pattern (official notice)','official-pattern');source.href='https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf#page=11';source.target='_blank';source.rel='noopener noreferrer';rules.append(source)}
+  if(p){const source=node('a','AIIMS NORCET-11 exam pattern (official notice)','official-pattern');source.href='https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf#page=11';source.target='_blank';source.rel='noopener noreferrer';rules.append(node('p','Stage I (Prelims) is a qualifying exam: 100 questions in 90 minutes (80 nursing + 20 general knowledge and aptitude). Stage II (Mains) tests nursing knowledge and clinical application: 160 questions in 180 minutes.','muted'),source)}
   ready.append(rules);catalog.append(ready);
-  const head=node('div',undefined,'catalog-heading');head.append(node('h2','Full mock tests'),node('span',list.length+' available','count-chip'));catalog.append(head);
+  const weekly=featuredWeek(mains.length?mains:list);
+  const featured=node('section',undefined,'weekly-feature');featured.setAttribute('aria-label',"This week's practice");
+  const weeklyHeading=node('div',undefined,'catalog-heading weekly-heading'),weeklyTitle=node('h2',"This week's mock"),available=node('span',undefined,'weekly-available');
+  available.append(node('span',undefined,'weekly-dot'),document.createTextNode('Available now'));available.firstChild.setAttribute('aria-hidden','true');weeklyHeading.append(weeklyTitle,available);featured.append(weeklyHeading,node('p',weekly.range+' · Featured practice from published papers. No competition or deadline.','muted'));
+  const featuredGrid=node('div',undefined,'cards weekly-card-grid');featured.append(featuredGrid);catalog.append(featured);
+  const past=list.filter(r=>r!==weekly.paper),head=node('div',undefined,'catalog-heading');head.append(node('h2','Past mocks'),node('span',past.length+' available','count-chip'));catalog.append(head);
   const grid=node('div',undefined,'cards');catalog.append(grid);
-  for(const r of list){
+  if(!past.length)grid.append(node('p','More practice papers will appear here when published.','muted'));
+  for(const r of [weekly.paper,...past]){
    const card=node('article',undefined,'card'),p=series.profiles[r.profile];card.dataset.paper=r.path;
    const hist=getHistory(r),saved=get(liveKey(r),null),active=validState(saved,r)&&!saved.finishedAt,stillRunning=active&&remaining(saved,p)>0;
-   const cardHead=node('div',undefined,'card-heading'),state=node('span',stillRunning?'In progress':active?'Time expired':hist.length?'Completed':'Not started',stillRunning?'card-state running':'card-state');cardHead.append(node('h3',r.title),state);
+   const cardHead=node('div',undefined,'card-heading'),state=node('span',stillRunning?'In progress':active?'Past attempt':hist.length?'Completed':'Not started',stillRunning?'card-state running':'card-state');cardHead.append(node('h3',r.title),state);
    card.append(cardHead);if(!allMains)card.append(node('p',format(r),'card-meta'));
    if(p.general)card.append(node('p','80 nursing + 20 general knowledge/aptitude','muted'));
    const buttons=node('div',undefined,'buttons');
    const start=btn('Start new test',()=>open(r,'new'),active?'':'primary');
-   if(active)buttons.append(btn(stillRunning?'Resume timed attempt':'View expired attempt',()=>open(r,'resume'),'primary'));
+   if(active)buttons.append(btn(stillRunning?'Resume timed attempt':'View past attempt',()=>open(r,'resume'),'primary'));
    buttons.append(start);card.append(buttons);
    if(saved&&!validState(saved,r))card.append(node('p','Saved attempt from an older paper version. Completed results are kept.','muted'));
    if(hist.length){const h=node('details',undefined,'history'),latest=hist[0];h.append(node('summary','Saved results · '+hist.length),node('p','Latest: '+latest.outcome.score.toFixed(2)+' / '+latest.outcome.total+' · '+historyDuration(latest),'latest-score'));for(const row of hist){const score=row.outcome.score.toFixed(2);h.append(btn(new Date(row.finishedAt).toLocaleString()+' · '+score+'/'+row.outcome.total+' · '+historyDuration(row),()=>open(r,'history',row)))}card.append(h)}
-   grid.append(card);if(linkedPaper===r.path&&safePath(linkedPaper)){card.tabIndex=-1;card.focus({preventScroll:true});card.scrollIntoView({block:'center'});linkedPaper=null}
+   (r===weekly.paper?featuredGrid:grid).append(card);if(linkedPaper===r.path&&safePath(linkedPaper)){card.tabIndex=-1;card.focus({preventScroll:true});card.scrollIntoView({block:'center'});linkedPaper=null}
   }
-  // The approved NORCET-Mains-Series-Plan.md minimum is 50 distinct full tests.
+  // The approved NORCET-Mains-Series-Plan.md target is 100 distinct full tests.
   // Upcoming is an editorial status only: never add held/pending papers to the grid.
-  const plannedMore=mains.length>0&&mains.length<50,heldMains=Array.isArray(series.held)&&series.held.some(r=>typeof r?.path==='string'&&/^Mock-Tests\/NORCET-Mains-Test-Series-\d{3}-160\.md$/.test(r.path)&&!list.some(p=>p.path===r.path));
+  const plannedMore=mains.length>0&&mains.length<100,heldMains=Array.isArray(series.held)&&series.held.some(r=>typeof r?.path==='string'&&/^Mock-Tests\/NORCET-Mains-Test-Series-\d{3}-160\.md$/.test(r.path)&&!list.some(p=>p.path===r.path));
   if(plannedMore||heldMains){const upcoming=node('p',undefined,'series-upcoming');upcoming.append(node('strong','Upcoming'),node('span','More Mains mocks in preparation.'));catalog.append(upcoming)}
  }
  async function open(r,mode,row){

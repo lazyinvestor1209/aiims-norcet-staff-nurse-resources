@@ -4,7 +4,7 @@
 
 ## Antibody structure and function
 
-Antibody Y-shaped immunoglobulin protein hai. Two heavy and two light chains disulfide bonds se associated hoti hain. Fab arms ke variable domains antigen epitope recognize karte hain. Fc portion effector functions and receptors interact karta hai. Antigen binding toxin neutralize kar sakti hai. Antibody coat phagocyte recognition facilitate kare toh opsonization hai. Cross-linking particles ko clump kare toh agglutination hai. NK cell antibody-coated target recognize kare toh ADCC possible hai.
+An antibody is a Y-shaped immunoglobulin protein. Two heavy chains and two light chains are held together by disulfide bonds. Variable regions on the Fab arms recognize a specific part of an antigen called an epitope. The Fc portion interacts with receptors and supports effector functions. Binding an antigen can neutralize a toxin. When an antibody coats a target and makes it easier for phagocytes to recognize, this is called opsonization. When antibodies cross-link particles and cause them to clump, this is agglutination. If a natural killer cell recognizes an antibody-coated target, antibody-dependent cellular cytotoxicity (ADCC) can occur.
 
 | Class | High-yield function |
 |---|---|
@@ -14,11 +14,11 @@ Antibody Y-shaped immunoglobulin protein hai. Two heavy and two light chains dis
 | IgE | Mast cell sensitization and helminth-associated responses |
 | IgD | Surface receptor on many mature naive B cells |
 
-IgM and IgD membrane receptors monomeric forms mein ho sakte hain. Secretory IgA J chain and secretory component ke saath mucosal protection support karti hai. Class switch constant region change karta hai. Antibody quantity alone clinical protection establish nahi karti.
+IgM and IgD can exist as single-molecule membrane receptors. Secretory IgA contains a J chain and secretory component and helps protect mucosal surfaces. Class switching changes the constant region of an antibody. Antibody quantity alone does not establish clinical protection.
 
 ## Complement pathways
 
-Complement circulating and membrane-associated protein system hai. Classical pathway antibody-antigen recognition se activate ho sakta hai. Lectin pathway mannose-binding lectin and associated enzymes use karta hai. Alternative pathway spontaneous low-level activation and microbial surface amplification se related hai. Properdin alternative convertase stabilize karta hai. Pathways C3 cleavage par converge karte hain. C3b opsonization, C3a and C5a inflammation and C5b-C9 membrane attack complex formation support karte hain.
+Complement is a system of circulating and membrane-associated proteins. The classical pathway can be activated by recognition involving antibodies and antigens. The lectin pathway uses mannose-binding lectin and associated enzymes. The alternative pathway involves spontaneous low-level activation and amplification on microbial surfaces. Properdin stabilizes the alternative convertase. The three pathways meet at C3 cleavage. C3b supports opsonization. C3a and C5a promote inflammation. C5b-C9 form the membrane attack complex.
 
 ```mermaid
 flowchart TD
@@ -32,7 +32,7 @@ flowchart TD
  G --> I[C5b to C9 membrane attack complex]
 ```
 
-Terminal component deficiency recurrent Neisseria infection risk badha sakti hai. C3 deficiency broader opsonization problems create kar sakti hai. Complement regulators host tissue protect karte hain. C1 inhibitor dysfunction hereditary angioedema mein bradykinin-mediated swelling cause kar sakta hai. Airway swelling emergency hai. PNH mein GPI-anchored complement regulators CD55/CD59 loss RBC complement injury contribute karta hai. Low C3/C4 active immune complex disease mein consumption support kar sakta hai but nonspecific hai.
+Deficiency of terminal complement components may increase the risk of recurrent Neisseria infections. C3 deficiency may cause wider problems with opsonization. Complement regulators protect host tissues. Dysfunction of C1 inhibitor can cause bradykinin-mediated swelling in hereditary angioedema. Airway swelling is an emergency. In paroxysmal nocturnal hemoglobinuria (PNH), loss of GPI-anchored complement regulators CD55 and CD59 contributes to complement injury of red blood cells. Low C3/C4 may suggest complement consumption in active immune complex disease, but the finding is not specific.
 
 ## Hypersensitivity types
 
@@ -43,13 +43,13 @@ Terminal component deficiency recurrent Neisseria infection risk badha sakti hai
 | III | Immune complex deposition and inflammation | Serum sickness, Arthus reaction |
 | IV | T-cell-mediated response | Nickel dermatitis, tuberculin delayed response |
 
-Type I sensitization mein allergen-specific IgE mast cell Fc receptors bind karti hai. Re-exposure cross-linking mediator release trigger kar sakta hai. Anaphylaxis can present without rash. Airway swelling, wheezing, shock and acute systemic signs urgent response maangte hain. IM epinephrine anterolateral thigh first-line hai for anaphylaxis with circulation. Emergency response activate karo. Oxygen, IV fluid and other support clinician/protocol ke according provide karo. Antihistamine and steroid epinephrine substitute nahi hain. Routine IV bolus epinephrine anaphylaxis mein first-line nahi hai. Risk-based observation recurrent symptoms identify karne mein help karti hai.
+During Type I sensitization, allergen-specific IgE binds to Fc receptors on mast cells. Re-exposure can cross-link these antibodies and trigger mediator release. Anaphylaxis can occur without a rash. Airway swelling, wheezing, shock and acute systemic signs require urgent action. Intramuscular epinephrine in the anterolateral thigh is the first-line treatment for anaphylaxis in a patient with circulation. Activate the emergency response. Provide oxygen, IV fluids and other support as directed by the clinician or protocol. Antihistamines and steroids do not replace epinephrine. Routine IV bolus epinephrine is not first-line treatment for anaphylaxis. Risk-based observation helps identify recurring symptoms.
 
-Type II reactions antibody-target interactions se cell destruction ya altered receptor function produce kar sakti hain. Suspected acute transfusion reaction mein transfusion immediately stop and facility reaction protocol activate karo. Type III soluble complexes tissues mein deposit hoke inflammation produce kar sakte hain. Type IV delayed cellular response hai, antibody-mediated nahi. Patch testing specialist contact allergy assessment mein useful hai. Mantoux induration 48–72 hours mein read hoti hai, active TB alone prove nahi karti.
+Type II reactions involve antibodies binding to targets and may destroy cells or change receptor function. If an acute transfusion reaction is suspected, stop the transfusion immediately and activate the facility's reaction protocol. In Type III reactions, soluble immune complexes may collect in tissues and cause inflammation. Type IV is a delayed cellular response, not an antibody-mediated reaction. Patch testing can help specialists assess contact allergy. Mantoux induration is read at 48–72 hours and does not by itself prove active tuberculosis.
 
 ## Nursing application
 
-Allergy documentation mein drug, timing, symptoms, severity and treatment record karo. Nausea alone IgE allergy prove nahi karti. Severe prior transfusion reaction or immunoglobulin deficiency blood bank ko communicate karo. Selected patients specialized component planning require kar sakte hain. Independent drug challenge unsafe ho sakta hai. Immune test results clinical context se interpret karo.
+When documenting allergies, record the drug, timing, symptoms, severity and treatment. Nausea alone does not prove IgE-mediated allergy. Tell the blood bank about a severe previous transfusion reaction or immunoglobulin deficiency. Selected patients may require specialist planning for blood components. An independent drug challenge may be unsafe. Interpret immune test results in the clinical context.
 
 ## Resources
 

@@ -20,20 +20,20 @@ Suggested time: 135 minutes
 - **C.** Sterile perineal pad
 - **D.** Calibrated collection drape
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Calibrated collection drape**
 
-- **A.** Galat: Draw sheet bed protect karti hai, par visual stain se exact volume nahi milta.
-- **B.** Galat: Tape fundus ki height assess karne mein kaam aa sakti hai, collected blood ka volume nahi batati.
-- **C.** Galat: Pad blood absorb karta hai. Pad ka weight measure kiya ja sakta hai, lekin pad khud graduated volume collector nahi hai.
-- **D.** Sahi: Graduated drape mein blood collect hota hai aur volume marks se measured quantity milti hai. Isse bleeding ko underestimate karne ka risk kam hota hai.
+- **A.** Incorrect: A draw sheet protects bedding and may absorb blood but is not a graduated volume-measuring device.
+- **B.** Incorrect: A measuring tape helps assess uterine size rather than the volume of collected blood.
+- **C.** Incorrect: A perineal pad absorbs bleeding and can be weighed, but is not itself a calibrated collection vessel.
+- **D.** Correct: A calibrated collection drape captures blood in a graduated container to provide an objective measured volume and support timely hemorrhage detection.
 
-**Exam clue:** Choose a calibrated collector for objective volume measurement.
+**Exam clue:** A calibrated drape provides objective postpartum blood-loss measurement.
 
 **Academic references:** [WHO 2025 consolidated PPH recommendations](https://www.ncbi.nlm.nih.gov/sites/books/NBK619233/) · [WHO PPH clinical quick card](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/pph-quick-card.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -49,20 +49,20 @@ Suggested time: 135 minutes
 - **C.** Antepartum haemorrhage
 - **D.** Secondary postpartum haemorrhage
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Primary postpartum haemorrhage**
 
-- **A.** Galat: Intrapartum haemorrhage labour aur delivery ke dauran hoti hai, yahan birth complete ho chuki hai.
-- **B.** Sahi: Primary PPH ka onset delivery ke pehle 24 ghante mein hota hai. Is case mein bleeding three hours postpartum shuru hui hai.
-- **C.** Galat: Antepartum haemorrhage birth ke pehle ka bleeding hai.
-- **D.** Galat: Secondary PPH pehle 24 ghante ke baad hoti hai. Exact upper limit guideline ke hisaab se vary kar sakti hai.
+- **A.** Incorrect: Intrapartum hemorrhage occurs during labor, not three hours after delivery.
+- **B.** Correct: Primary postpartum hemorrhage occurs in the first 24 hours after birth.
+- **C.** Incorrect: Antepartum hemorrhage occurs before birth rather than afterward.
+- **D.** Incorrect: Secondary postpartum hemorrhage begins beyond the initial 24 hours postpartum.
 
-**Exam clue:** Primary PPH starts within the first 24 hours after birth.
+**Exam clue:** Bleeding three hours after birth falls within the primary PPH period.
 
 **Academic references:** [OpenStax postpartum haemorrhage](https://openstax.org/books/maternal-newborn-nursing/pages/21-2-postpartum-hemorrhage) · [WHO 2025 consolidated PPH recommendations](https://www.ncbi.nlm.nih.gov/sites/books/NBK619233/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -78,20 +78,20 @@ Suggested time: 135 minutes
 - **C.** Intravenous tranexamic acid
 - **D.** Vaginal dinoprostone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Heat-stable carbetocin**
 
-- **A.** Sahi: Heat-stable carbetocin ek uterotonic hai jo oxytocin cold chain unreliable hone par WHO ka preferred option hai. Quality-assured formulation use hoti hai.
-- **B.** Galat: Ergometrine blood pressure badha sakta hai aur is context mein WHO ka preferred preventive choice nahi hai.
-- **C.** Galat: TXA clot breakdown kam karta hai, uterine contraction promote nahi karta.
-- **D.** Galat: Dinoprostone cervical ripening aur induction mein use ho sakta hai. Yeh named PPH prevention choice nahi hai.
+- **A.** Correct: WHO recommends the heat-stable carbetocin formulation for PPH prevention where oxytocin cold-chain reliability cannot be guaranteed and the indicated product is available.
+- **B.** Incorrect: Ergometrine alone is not the preferred heat-stable alternative in this specified WHO 2025 setting.
+- **C.** Incorrect: Tranexamic acid is an antifibrinolytic, not the preventive uterotonic specified here.
+- **D.** Incorrect: Dinoprostone is used for other obstetric indications, not the cited routine PPH prevention choice.
 
-**Exam clue:** Select the named heat-stable formulation, not a different drug class.
+**Exam clue:** Heat-stable carbetocin is a PPH prevention option when reliable cold storage is not possible.
 
 **Academic references:** [WHO 2025 consolidated PPH recommendations](https://www.ncbi.nlm.nih.gov/sites/books/NBK619233/) · [WHO PPH clinical quick card](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/pph-quick-card.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -107,20 +107,20 @@ Suggested time: 135 minutes
 - **C.** Retained placental tissue
 - **D.** Reduced uterine muscle tone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Retained placental tissue**
 
-- **A.** Galat: Cervical laceration genital tract trauma hai.
-- **B.** Galat: Clotting factor ki kami coagulation problem ko indicate karti hai.
-- **C.** Sahi: Placenta ka fragment uterus mein reh jaaye toh normal contraction aur wound closure disturb ho sakte hain. Yeh retained tissue cause hai.
-- **D.** Galat: Poor contraction tone category mein aata hai, retained placental tissue ka direct finding nahi hai.
+- **A.** Incorrect: A cervical laceration falls under trauma in the four Ts.
+- **B.** Incorrect: A clotting-factor disorder belongs to thrombin, representing coagulation problems.
+- **C.** Correct: Retained placenta or placental fragments are a tissue cause that can prevent adequate uterine contraction or cause bleeding.
+- **D.** Incorrect: Poor uterine muscle contraction is tone, commonly uterine atony.
 
-**Exam clue:** Retained placental material is a tissue cause.
+**Exam clue:** Tissue refers to retained placental material in PPH assessment.
 
 **Academic references:** [OpenStax postpartum haemorrhage](https://openstax.org/books/maternal-newborn-nursing/pages/21-2-postpartum-hemorrhage) · [WHO 2025 consolidated PPH recommendations](https://www.ncbi.nlm.nih.gov/sites/books/NBK619233/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -136,20 +136,20 @@ Suggested time: 135 minutes
 - **C.** Replacement of fibrinogen
 - **D.** Stimulation of uterine contraction
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Inhibition of fibrinolysis**
 
-- **A.** Sahi: TXA plasminogen ke binding sites ko block karke clot ka breakdown kam karta hai. Isse already formed clot zyada stable reh sakta hai.
-- **B.** Galat: Vitamin K clotting-factor synthesis mein role rakhta hai. TXA vitamin synthesis activate nahi karta.
-- **C.** Galat: Fibrinogen replacement alag blood component therapy hai. TXA fibrinogen supply nahi karta.
-- **D.** Galat: Uterotonic drugs contraction improve karte hain. TXA ka main role yeh nahi hai.
+- **A.** Correct: Tranexamic acid helps stabilize formed clots by inhibiting fibrin breakdown, reducing ongoing bleeding from excessive fibrinolysis.
+- **B.** Incorrect: It does not act by synthesizing vitamin K.
+- **C.** Incorrect: It does not directly replace missing fibrinogen.
+- **D.** Incorrect: It is not a uterotonic and therefore does not directly stimulate uterine contraction.
 
-**Exam clue:** TXA helps preserve a formed clot.
+**Exam clue:** TXA helps preserve clots by reducing fibrinolysis.
 
 **Academic references:** [WHO 2025 consolidated PPH recommendations](https://www.ncbi.nlm.nih.gov/sites/books/NBK619233/) · [WHO PPH clinical quick card](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/pph-quick-card.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -165,20 +165,20 @@ Suggested time: 135 minutes
 - **C.** Increasing systemic platelet production
 - **D.** Pressure against the uterine walls
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Pressure against the uterine walls**
 
-- **A.** Galat: Vagina ke outlet ko seal karna bleeding ko hide kar sakta hai aur uterine balloon ka intended mechanism nahi hai.
-- **B.** Galat: Placenta removal ek separate procedure hai aur retained tissue exclude karna zaroori hai.
-- **C.** Galat: Balloon mechanical method hai, bone marrow ki platelet production increase nahi karta.
-- **D.** Sahi: Balloon uterus ki andar wali wall par pressure apply karta hai. Selected atonic PPH mein yeh blood loss control karne mein help kar sakta hai.
+- **A.** Incorrect: A uterine balloon acts inside the uterus rather than sealing the external vagina.
+- **B.** Incorrect: Balloon tamponade is not a method for extracting retained placental tissue.
+- **C.** Incorrect: The balloon does not increase platelet production.
+- **D.** Correct: An appropriately placed balloon exerts pressure against the uterine walls to help limit bleeding in suitable refractory atony, with required monitoring and escalation resources.
 
-**Exam clue:** Tamponade acts through local pressure, not a systemic clotting effect.
+**Exam clue:** Uterine balloon tamponade works through local pressure.
 
 **Academic references:** [WHO 2025 consolidated PPH recommendations](https://www.ncbi.nlm.nih.gov/sites/books/NBK619233/) · [WHO PPH clinical quick card](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/pph-quick-card.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -194,20 +194,20 @@ Suggested time: 135 minutes
 - **C.** Amniotic fluid
 - **D.** Maternal plasma
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Amniotic fluid**
 
-- **A.** Galat: Maternal red cells maternal blood ka hissa hain. Unka loss bhi haemorrhage mein count hota hai.
-- **B.** Galat: Cervical tear ka blood maternal loss hi hai. Ise quantify karna important hai.
-- **C.** Sahi: Amniotic fluid fetus ke aas-paas ka fluid hai. Yeh blood collector mein mix ho toh volume overestimate ho sakta hai, isliye collection technique aur fluid separation important hain.
-- **D.** Galat: Plasma maternal blood ka liquid part hai. Isse blood loss volume se alag subtract nahi karte.
+- **A.** Incorrect: Maternal red-cell suspension is a blood product, not the usual fluid contamination described at vaginal birth.
+- **B.** Incorrect: Blood from a cervical tear is maternal blood loss and is relevant to hemorrhage quantification.
+- **C.** Correct: Amniotic fluid released around birth can mix with maternal blood and falsely increase the measured blood volume unless distinguished.
+- **D.** Incorrect: Maternal plasma is part of the blood being lost.
 
-**Exam clue:** Non-blood fluid can distort the measured blood loss.
+**Exam clue:** Separate amniotic fluid from blood when measuring loss.
 
 **Academic references:** [WHO bleeding after birth provider guide](https://cdn.who.int/media/docs/default-source/reproductive-health/maternal-health/bleeding-after-birth-provider-guide.pdf) · [OpenStax postpartum haemorrhage](https://openstax.org/books/maternal-newborn-nursing/pages/21-2-postpartum-hemorrhage).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -223,20 +223,20 @@ Suggested time: 135 minutes
 - **C.** A completed newborn identity register
 - **D.** A dedicated routine discharge trolley
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. A checked and restocked haemorrhage trolley**
 
-- **A.** Galat: Appointment calendar antenatal visits manage karta hai, immediate emergency readiness nahi.
-- **B.** Sahi: PPH trolley mein emergency supplies ready rehti hain. Shift checklist aur use ke baad restocking se timely response possible hota hai.
-- **C.** Galat: Birth certificate administrative record hai. Bleeding treatment supplies isse ready nahi hoti.
-- **D.** Galat: Discharge papers routine follow-up mein useful hain, emergency equipment ka access improve nahi karte.
+- **A.** Incorrect: An appointment calendar does not ensure hemorrhage equipment is available at the bedside.
+- **B.** Correct: A regularly checked and stocked hemorrhage trolley keeps emergency medicines and equipment accessible to the trained team, reducing delay.
+- **C.** Incorrect: A newborn identification record is important for identification but not for maternal hemorrhage supply readiness.
+- **D.** Incorrect: A discharge trolley does not contain the required emergency equipment by default.
 
-**Exam clue:** A ready trolley reduces time lost collecting equipment.
+**Exam clue:** Check and restock the PPH trolley before emergencies occur.
 
 **Academic references:** [WHO 2025 consolidated PPH recommendations](https://www.ncbi.nlm.nih.gov/sites/books/NBK619233/) · [WHO PPH clinical quick card](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/pph-quick-card.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -252,20 +252,20 @@ Suggested time: 135 minutes
 - **C.** 230 mL
 - **D.** 125 mL
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. 160 mL**
 
-- **A.** Galat: 195 mL lene par original pad ka weight bhi count ho jayega.
-- **B.** Sahi: Wet weight 195 se dry 35 subtract karne par 160 g milta hai. Named approximation ke hisaab se yeh 160 mL hai.
-- **C.** Galat: 230 mL mein dry pad weight add kiya gaya hai, subtract nahi.
-- **D.** Galat: 125 mL mein pad weight ek extra baar subtract ho raha hai.
+- **A.** Incorrect: 195 g includes the original dry pad weight.
+- **B.** Correct: Net absorbed blood weight = 195 − 35 = 160 g; using the stated 1 g/mL approximation gives 160 mL.
+- **C.** Incorrect: Adding the two weights incorrectly includes both the dry and used pad masses.
+- **D.** Incorrect: 125 mL does not result from subtracting the dry weight from the used weight.
 
-**Exam clue:** 195 − 35 = 160 mL.
+**Exam clue:** Subtract the dry material weight before estimating absorbed blood volume.
 
 **Academic references:** [WHO bleeding after birth provider guide](https://cdn.who.int/media/docs/default-source/reproductive-health/maternal-health/bleeding-after-birth-provider-guide.pdf) · [OpenStax postpartum haemorrhage](https://openstax.org/books/maternal-newborn-nursing/pages/21-2-postpartum-hemorrhage).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -281,20 +281,20 @@ Suggested time: 135 minutes
 - **C.** Finish charting before requesting genital tract examination
 - **D.** Wait for massage to fail before mobilising drugs
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Begin bundle components in parallel and reassess**
 
-- **A.** Sahi: PPH mein time important hai. Trained team simultaneously treatment components start karti hai aur response reassess karti hai.
-- **B.** Galat: Blood sampling useful hai, lekin clinically indicated resuscitation ko result tak delay nahi karte.
-- **C.** Galat: Documentation zaroori hai, par active bleeding ka source examine karna delay nahi hona chahiye.
-- **D.** Galat: Sequential wait karne se bleeding continue ho sakti hai. Massage response dekhna bundle ke doosre parts ko delay karne ka reason nahi hai.
+- **A.** Correct: With adequate skilled staff, first-response bundle components can be started rapidly in parallel and followed by reassessment, reducing delays.
+- **B.** Incorrect: Laboratory results should not unnecessarily delay initial resuscitation of active hemorrhage.
+- **C.** Incorrect: Charting is important but should not precede urgent assessment and treatment.
+- **D.** Incorrect: Waiting for one intervention to fail before initiating other indicated bundle measures can delay hemorrhage control.
 
-**Exam clue:** Coordinate timely parallel interventions.
+**Exam clue:** Start applicable PPH bundle components promptly and in parallel when possible.
 
 **Academic references:** [WHO 2025 consolidated PPH recommendations](https://www.ncbi.nlm.nih.gov/sites/books/NBK619233/) · [WHO PPH clinical quick card](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/pph-quick-card.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -310,20 +310,20 @@ Suggested time: 135 minutes
 - **C.** Repeat fetal presentation assessment
 - **D.** Genital tract examination for a tear
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Genital tract examination for a tear**
 
-- **A.** Galat: Cervical length screening preterm birth risk ke liye hoti hai, acute tear assess karne ke liye nahi.
-- **B.** Galat: Placenta deliver ho chuki hai. Placental maturity grading is situation mein helpful nahi hai.
-- **C.** Galat: Fetus deliver ho chuka hai. Presentation check ongoing maternal bleeding ka cause nahi batata.
-- **D.** Sahi: Firm uterus ke bawajood bleeding genital tract injury se ho sakti hai. Trained examination promptly tear identify aur repair mein help karta hai.
+- **A.** Incorrect: Cervical length screening does not address bleeding from birth trauma.
+- **B.** Incorrect: Placental maturation assessment does not help diagnose immediate ongoing genital tract bleeding.
+- **C.** Incorrect: Fetal presentation is no longer the relevant assessment after birth.
+- **D.** Correct: A firm uterus and apparently complete placenta with continued bleeding raise concern for vaginal, cervical or other genital tract injury; arrange urgent examination while resuscitation proceeds.
 
-**Exam clue:** Firm uterus with ongoing loss requires a search for other causes.
+**Exam clue:** Persistent bleeding despite a firm uterus requires assessment for trauma.
 
 **Academic references:** [WHO 2025 consolidated PPH recommendations](https://www.ncbi.nlm.nih.gov/sites/books/NBK619233/) · [WHO PPH clinical quick card](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/pph-quick-card.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -339,20 +339,20 @@ Suggested time: 135 minutes
 - **C.** Isotonic crystalloid solutions
 - **D.** Synthetic starch colloids
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Isotonic crystalloid solutions**
 
-- **A.** Galat: Hypotonic fluid ka distribution effective intravascular replacement ke liye suitable nahi hai.
-- **B.** Galat: Concentrated dextrose acute haemorrhage resuscitation ka routine fluid nahi hai.
-- **C.** Sahi: Isotonic saline ya balanced crystalloid circulation volume support karne mein help karta hai. Severe bleeding mein blood products ka timely plan bhi zaroori hai.
-- **D.** Galat: WHO initial PPH resuscitation mein colloids ke mukable isotonic crystalloids recommend karta hai.
+- **A.** Incorrect: Hypotonic maintenance solutions are not preferred for initial intravascular volume resuscitation in acute blood loss.
+- **B.** Incorrect: Glucose-containing hypertonic fluids are not the standard initial replacement class in this scenario.
+- **C.** Correct: WHO prefers isotonic crystalloids, such as suitable normal saline or balanced crystalloids, over colloids for initial PPH fluid resuscitation while blood-product plans proceed.
+- **D.** Incorrect: Synthetic starch colloids can introduce additional risks and are not the preferred first choice.
 
-**Exam clue:** Isotonic crystalloid is the recommended initial fluid class.
+**Exam clue:** Initial PPH volume replacement generally uses isotonic crystalloids, with continued reassessment.
 
 **Academic references:** [WHO 2025 consolidated PPH recommendations](https://www.ncbi.nlm.nih.gov/sites/books/NBK619233/) · [WHO PPH clinical quick card](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/pph-quick-card.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -368,20 +368,20 @@ Suggested time: 135 minutes
 - **C.** Give prescribed TXA promptly now
 - **D.** Plan the first TXA dose after 11:30
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Give prescribed TXA promptly now**
 
-- **A.** Galat: Routine review tak wait karne se time-sensitive benefit miss ho sakta hai.
-- **B.** Galat: TXA first response bundle mein hai. Uterotonic failure ka wait zaroori nahi hai.
-- **C.** Sahi: Birth se do ghante bees minute hue hain. WHO indicated TXA ko jitni jaldi ho sake aur three hours ke andar dene ko kehta hai.
-- **D.** Galat: 11:30 par birth se three hours thirty minutes ho jaayenge. Treatment initiation ka recommended window cross ho jayega.
+- **A.** Incorrect: Routine review delays time-sensitive hemorrhage therapy.
+- **B.** Incorrect: Treatment with TXA is given alongside other standard care rather than waiting until all uterotonics fail.
+- **C.** Correct: At 10:20, 2 hours 20 minutes have elapsed since birth. This is within the WHO three-hour treatment window; administer prescribed IV TXA promptly if appropriate.
+- **D.** Incorrect: 11:30 would be 3 hours 30 minutes after birth, beyond the recommended initial window.
 
-**Exam clue:** The treatment window is measured from birth.
+**Exam clue:** Initial indicated TXA should be given as early as possible within three hours of birth.
 
 **Academic references:** [WHO 2025 consolidated PPH recommendations](https://www.ncbi.nlm.nih.gov/sites/books/NBK619233/) · [WHO PPH clinical quick card](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/pph-quick-card.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -397,20 +397,20 @@ Suggested time: 135 minutes
 - **C.** Apply traction continuously until separation
 - **D.** Avoid untrained controlled cord traction
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Avoid untrained controlled cord traction**
 
-- **A.** Galat: Cord traction postpartum bleeding aur uterine tone monitoring ko replace nahi karti.
-- **B.** Galat: Unsupported pulling safe technique nahi hai aur injury kar sakti hai.
-- **C.** Galat: Continuous traction without skill se uterine inversion ya retained placenta ka risk badh sakta hai.
-- **D.** Sahi: CCT correct technique aur trained attendant ke saath ki jaati hai. Jab skilled person present nahi ho toh untrained traction avoid karte hain aur appropriate help lete hain.
+- **A.** Incorrect: Traction cannot replace surveillance of the mother and the third stage of labor.
+- **B.** Incorrect: Untrained traction without uterine support can cause serious complications.
+- **C.** Incorrect: Continuous pulling without appropriate skill and assessment is unsafe.
+- **D.** Correct: WHO advises against controlled cord traction where no skilled birth attendant trained in the technique is available.
 
-**Exam clue:** Controlled cord traction requires training.
+**Exam clue:** Controlled cord traction requires trained attendance and appropriate indications.
 
 **Academic references:** [WHO 2025 consolidated PPH recommendations](https://www.ncbi.nlm.nih.gov/sites/books/NBK619233/) · [WHO PPH clinical quick card](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/pph-quick-card.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -426,20 +426,20 @@ Suggested time: 135 minutes
 - **C.** Restrict further assessment of the uterus
 - **D.** Postpone bladder care until discharge
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Bladder drainage according to protocol**
 
-- **A.** Sahi: Full bladder uterus ko displace karke effective contraction mein problem kar sakta hai. Protocol ke hisaab se safe drainage consider karte hain, PPH bundle continue rehta hai.
-- **B.** Galat: Forceful pressure injury aur discomfort kar sakta hai. Safe drainage ka substitute nahi hai.
-- **C.** Galat: Tone aur bleeding reassessment important hai. Full bladder hone par examination stop nahi karte.
-- **D.** Galat: Discharge tak postpone karna acute atony management mein delay karega.
+- **A.** Correct: A full bladder may interfere with uterine contraction or position; the trained team should assess and drain it as appropriate under protocol.
+- **B.** Incorrect: Forceful abdominal pressure to expel urine may cause injury and does not safely address retention during PPH.
+- **C.** Incorrect: Uterine reassessment remains essential because hemorrhage may have multiple causes.
+- **D.** Incorrect: Bladder retention can be relevant during active hemorrhage and should not automatically wait until discharge.
 
-**Exam clue:** A distended bladder can interfere with effective uterine contraction.
+**Exam clue:** Assess and address bladder distension as part of atony care when indicated.
 
 **Academic references:** [WHO 2025 consolidated PPH recommendations](https://www.ncbi.nlm.nih.gov/sites/books/NBK619233/) · [WHO PPH clinical quick card](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/pph-quick-card.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -455,20 +455,20 @@ Suggested time: 135 minutes
 - **C.** Routine postpartum fluid diuresis
 - **D.** Normal uncomplicated involution
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Expanding genital tract haematoma**
 
-- **A.** Galat: Breast engorgement breast discomfort deta hai, concealed pelvic bleeding ke clues nahi.
-- **B.** Sahi: Haematoma mein blood vaginal ya perineal tissue ke andar collect ho sakta hai. Severe pressure, pulse rise aur kam visible loss urgent assessment maangte hain.
-- **C.** Galat: Diuresis increased urine production hai. Is pattern ko safe normal change assume nahi karna chahiye.
-- **D.** Galat: Normal involution se progressive severe perineal pressure aur tachycardia explain nahi hoti.
+- **A.** Incorrect: Breast engorgement does not explain rapidly progressive deep pelvic pressure and tachycardia after assisted vaginal birth.
+- **B.** Correct: An expanding genital tract hematoma may collect blood internally with little visible loss, causing pressure, pain and circulatory deterioration; urgent review is needed.
+- **C.** Incorrect: Diuresis does not cause the described focal progressive pressure with concerning vital signs.
+- **D.** Incorrect: Normal involution does not explain this pattern safely.
 
-**Exam clue:** Consider concealed blood loss when pain and instability are disproportionate.
+**Exam clue:** Severe perineal pressure with tachycardia and little visible blood can indicate a concealed hematoma.
 
 **Academic references:** [OpenStax postpartum haemorrhage](https://openstax.org/books/maternal-newborn-nursing/pages/21-2-postpartum-hemorrhage) · [WHO 2025 consolidated PPH recommendations](https://www.ncbi.nlm.nih.gov/sites/books/NBK619233/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -484,20 +484,20 @@ Suggested time: 135 minutes
 - **C.** Recheck only when measured loss reaches 500 mL
 - **D.** Activate PPH treatment on the abnormal signs and measured loss
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Activate PPH treatment on the abnormal signs and measured loss**
 
-- **A.** Galat: Acute Hb immediately loss accurately reflect nahi kar sakta. Lab result treatment ko delay nahi karna chahiye.
-- **B.** Galat: Firm fundus doosre causes ko exclude nahi karta. Abnormal vitals ko ignore nahi karte.
-- **C.** Galat: 500 mL ka wait karne se deterioration ho sakti hai. Lower trigger with warning signs already met hai.
-- **D.** Sahi: WHO 2025 mein measured 300 mL ya zyada ke saath abnormal haemodynamic sign ho toh early diagnosis aur treatment justified hai. Pulse aur BP concerning hain, isliye wait unsafe hai.
+- **A.** Incorrect: Waiting for hemoglobin can delay treatment because early hemoglobin may not reflect acute blood loss.
+- **B.** Incorrect: Uterine firmness cannot rule out PPH when objectively measured loss and abnormal circulation meet criteria.
+- **C.** Incorrect: WHO 2025 supports action at measured loss of at least 300 mL with an abnormal hemodynamic sign; waiting for 500 mL is unsafe in this case.
+- **D.** Correct: 320 mL plus pulse 116/min and systolic BP 92 mmHg meets the specified WHO criteria; initiate first-response PPH management and urgent team assessment.
 
-**Exam clue:** Measured loss ≥300 mL plus a warning sign warrants an early response.
+**Exam clue:** WHO 2025: at least 300 mL plus an abnormal hemodynamic sign triggers early treatment.
 
 **Academic references:** [WHO 2025 consolidated PPH recommendations](https://www.ncbi.nlm.nih.gov/sites/books/NBK619233/) · [WHO PPH clinical quick card](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/pph-quick-card.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -513,20 +513,20 @@ Suggested time: 135 minutes
 - **C.** The safety preconditions are not met, so escalate and arrange urgent transfer
 - **D.** Insert a balloon and discontinue all other monitoring during transfer
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. The safety preconditions are not met, so escalate and arrange urgent transfer**
 
-- **A.** Galat: Refractory bleeding alone sufficient nahi hai. Unsafe setting mein balloon further definitive care delay kar sakta hai.
-- **B.** Galat: Retained placenta aur trauma ka assessment zaroori hai, balloon unko exclude nahi karta.
-- **C.** Sahi: WHO balloon tamponade selected refractory atony mein recommend karta hai jab trained care, exclusion of other causes, monitoring aur emergency backup available ho. Yahan preconditions absent hain. Resuscitation aur referral urgent continue karo.
-- **D.** Galat: Tamponade ke saath bhi clinical response aur bleeding close monitoring se assess hote hain.
+- **A.** Incorrect: Balloon tamponade is not appropriate simply because refractory atony is suspected; the specified safety preconditions matter.
+- **B.** Incorrect: It cannot replace assessment for retained tissue or trauma, which may cause continued bleeding.
+- **C.** Correct: The described center lacks required assessment and immediate access to surgery and blood products. Continue appropriate emergency care, escalate and arrange urgent transfer rather than delay definitive treatment.
+- **D.** Incorrect: Monitoring and ongoing resuscitative care must not be stopped if transfer or temporizing measures are required.
 
-**Exam clue:** Balloon use depends on setting and selection as well as refractory atony.
+**Exam clue:** WHO balloon tamponade guidance requires appropriate patient selection, monitoring and backup resources.
 
 **Academic references:** [WHO 2025 consolidated PPH recommendations](https://www.ncbi.nlm.nih.gov/sites/books/NBK619233/) · [WHO PPH clinical quick card](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/pph-quick-card.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -542,20 +542,20 @@ Suggested time: 135 minutes
 - **C.** Withhold further TXA even if bleeding persists
 - **D.** A repeat 1 g dose only on the next calendar day
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. A second 1 g dose under the protocol while escalation continues**
 
-- **A.** Galat: Prophylactic oral course acute bleeding ka recommended replacement nahi hai.
-- **B.** Sahi: WHO regimen mein first dose ke thirty minutes baad bleeding continue ho toh second 1 g dose di ja sakti hai. Definitive haemorrhage care iske saath continue hoti hai.
-- **C.** Galat: Ongoing bleeding after thirty minutes second dose ke liye named indication hai.
-- **D.** Galat: Next day tak delay ongoing PPH treatment recommendation se fit nahi hai.
+- **A.** Incorrect: A preventive oral course does not replace treatment of ongoing acute PPH.
+- **B.** Correct: WHO allows a second 1 g IV TXA dose under the treatment protocol if bleeding continues after 30 minutes, while ongoing resuscitation and escalation continue.
+- **C.** Incorrect: Persistent bleeding after the first dose is an indication to reconsider repeat treatment under the specified protocol.
+- **D.** Incorrect: Waiting until the following day does not match the time-sensitive repeat-dose guidance.
 
-**Exam clue:** Persistent bleeding after 30 minutes may warrant the recommended second dose.
+**Exam clue:** WHO TXA treatment allows a second 1 g dose if bleeding persists after 30 minutes.
 
 **Academic references:** [WHO 2025 consolidated PPH recommendations](https://www.ncbi.nlm.nih.gov/sites/books/NBK619233/) · [WHO PPH clinical quick card](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/pph-quick-card.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -571,20 +571,20 @@ Suggested time: 135 minutes
 - **C.** Repeated vigorous detachment at the bedside
 - **D.** Controlled traction made progressively stronger
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Escalate for specialist management without forceful removal**
 
-- **A.** Sahi: Suspected adherent placenta mein forceful removal severe haemorrhage trigger kar sakta hai. Trained specialist team resuscitation aur definitive plan coordinate karti hai.
-- **B.** Galat: Increasing bleeding emergency hai. Simple observation se response delay hoga.
-- **C.** Galat: Adherent placenta ko forcibly detach karna dangerous hai. Specialist evaluation aur appropriate setting chahiye.
-- **D.** Galat: Stronger traction inversion aur uncontrolled bleeding ka risk badha sakta hai.
+- **A.** Correct: Suspected abnormally adherent placenta with bleeding needs specialist hemorrhage management; avoid forceful separation because it may worsen catastrophic bleeding.
+- **B.** Incorrect: Observation without preparation is inappropriate when bleeding is increasing.
+- **C.** Incorrect: Vigorous repeated detachment can injure tissue and increase hemorrhage if placenta is abnormally adherent.
+- **D.** Incorrect: Escalating traction does not safely resolve suspected abnormal adherence.
 
-**Exam clue:** Suspected abnormally adherent placenta requires specialist haemorrhage readiness.
+**Exam clue:** Suspected adherent placenta with increasing bleeding requires specialist management, not forceful removal.
 
 **Academic references:** [WHO 2025 consolidated PPH recommendations](https://www.ncbi.nlm.nih.gov/sites/books/NBK619233/) · [WHO PPH clinical quick card](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/pph-quick-card.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -602,20 +602,20 @@ Suggested time: 135 minutes
 - **C.** 100 g
 - **D.** 25 g
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. 75 g**
 
-- **A.** Galat: 50 g kuch two-step screening strategies mein use hota hai. Named Indian single-step load nahi hai.
-- **B.** Sahi: Government protocol 75 g glucose orally dekar test karta hai. Calculation aur sampling isi load par based hote hain.
-- **C.** Galat: 100 g kuch diagnostic two-step protocols mein use hota hai. Is test mein nahi.
-- **D.** Galat: 25 g named pregnancy testing protocol ka standard load nahi hai.
+- **A.** Incorrect: A 50 g load is used in some other screening approaches, not this named Indian single-step protocol.
+- **B.** Correct: The 2024 Government of India CEmONC teaching pathway uses 75 g oral glucose for the single-step test.
+- **C.** Incorrect: 100 g is used in certain different multi-sample testing protocols, not the stated pathway.
+- **D.** Incorrect: 25 g is not the specified single-step load.
 
-**Exam clue:** Identify the named protocol before choosing a glucose load.
+**Exam clue:** The named NHM single-step GDM test uses 75 g oral glucose.
 
 **Academic references:** [Government of India NHM GDM technical/operational guidelines](https://nhm.gov.in/New_Updates_2018/NHM_Components/RMNCH_MH_Guidelines/Gestational-Diabetes-Mellitus.pdf) · [2024 India CEmONC curriculum](https://nhm.gov.in/images/pdf/programmes/maternal-health/guidelines/Revised_CEmONC_curriculum_2024-Part_1.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -631,20 +631,20 @@ Suggested time: 135 minutes
 - **C.** Testing can be performed irrespective of the last meal
 - **D.** Test only after an overnight fast
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Testing can be performed irrespective of the last meal**
 
-- **A.** Galat: Previous day ke meals skip karna requirement nahi hai aur unsafe dietary restriction ho sakti hai.
-- **B.** Galat: Routine visit tak wait karna screening delay karega jab test aaj possible hai.
-- **C.** Sahi: NHM single-step pathway mein woman fasting ya nonfasting dono state mein test karwa sakti hai. Test timing aur glucose load specified protocol follow karte hain.
-- **D.** Galat: Fasting doosre OGTT methods mein required ho sakta hai. Named Indian pathway mein breakfast test ko automatically cancel nahi karta.
+- **A.** Incorrect: Skipping meals is unnecessary under the specified nonfasting Indian pathway and could adversely affect comfort.
+- **B.** Incorrect: The woman does not need to defer solely because she has eaten breakfast.
+- **C.** Correct: The named NHM single-step test can be performed in a fasting or nonfasting state, irrespective of the last meal.
+- **D.** Incorrect: Overnight fasting is not required for this particular Indian protocol, although other diagnostic protocols may differ.
 
-**Exam clue:** This Indian screening strategy allows nonfasting attendance.
+**Exam clue:** The NHM single-step test does not require fasting.
 
 **Academic references:** [Government of India NHM GDM technical/operational guidelines](https://nhm.gov.in/New_Updates_2018/NHM_Components/RMNCH_MH_Guidelines/Gestational-Diabetes-Mellitus.pdf) · [2024 India CEmONC curriculum](https://nhm.gov.in/images/pdf/programmes/maternal-health/guidelines/Revised_CEmONC_curriculum_2024-Part_1.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -660,20 +660,20 @@ Suggested time: 135 minutes
 - **C.** The gestational age alone
 - **D.** The corresponding meal time
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. The corresponding meal time**
 
-- **A.** Galat: Haemoglobin anaemia assessment mein useful hai, meal aur glucose reading ka time nahi batata.
-- **B.** Galat: Appointment date follow-up plan ke liye useful hai, reading ko meal ke exact interval ke saath link nahi karti.
-- **C.** Galat: Gestational age background deta hai, par specific reading fasting hai ya postmeal yeh meal time ke bina clear nahi hoga.
-- **D.** Sahi: Meal timing record hone se reading ko meal ke baad recommended interval ke saath compare kar sakte hain. Food aur glucose pattern samajh aata hai.
+- **A.** Incorrect: A hemoglobin result does not indicate when food was consumed relative to the glucose measurement.
+- **B.** Incorrect: Visit date does not establish the timing of a postmeal reading.
+- **C.** Incorrect: Gestational age is relevant but cannot identify the elapsed time since the meal.
+- **D.** Correct: Recording meal time with the glucose measurement helps identify whether a reading was taken at the prescribed postmeal interval.
 
-**Exam clue:** Record when glucose was checked in relation to meals.
+**Exam clue:** Record meal timing alongside postmeal glucose measurements.
 
 **Academic references:** [WHO 2025 diabetes in pregnancy, executive recommendations](https://www.ncbi.nlm.nih.gov/books/NBK619426/) · [Endotext gestational diabetes](https://www.ncbi.nlm.nih.gov/books/NBK572755/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -689,20 +689,20 @@ Suggested time: 135 minutes
 - **C.** Replace glucose monitoring with milk volume measurement
 - **D.** Delay eating until all feeds for the day are completed
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Keep a meal or snack available around feeds**
 
-- **A.** Sahi: NICE breastfeeding period mein insulin-treated pre-existing diabetes wali woman ko meal ya snack available rakhne ko kehta hai. Feeding ke aas-paas glucose low ho sakta hai aur insulin dose review bhi important hai.
-- **B.** Galat: Basal insulin omit karna especially type 1 diabetes mein dangerous ho sakta hai. Dose changes agreed clinical plan ke according honi chahiye.
-- **C.** Galat: Milk volume glucose monitor nahi karta. Maternal glucose readings continue chahiye.
-- **D.** Galat: Meals delay karna low glucose risk badha sakta hai. Appropriate nutrition aur monitoring important hain.
+- **A.** Correct: Breastfeeding and postpartum insulin requirements can increase maternal hypoglycemia risk. Having a suitable snack available and following the adjusted monitoring/treatment plan helps manage it.
+- **B.** Incorrect: Automatically omitting basal insulin can cause dangerous hyperglycemia or ketosis, especially in type 1 diabetes.
+- **C.** Incorrect: Milk volume cannot substitute for glucose monitoring.
+- **D.** Incorrect: Waiting until all feeds are complete may worsen hypoglycemia risk.
 
-**Exam clue:** Keep food available before or during feeds as advised.
+**Exam clue:** After birth, insulin-treated mothers need hypoglycemia planning around feeds.
 
 **Academic references:** [NICE NG3 diabetes in pregnancy](https://www.nice.org.uk/guidance/ng3/chapter/Recommendations).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -718,20 +718,20 @@ Suggested time: 135 minutes
 - **C.** Sugar-sweetened drinks with meals
 - **D.** High-fibre whole-grain portions
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. High-fibre whole-grain portions**
 
-- **A.** Galat: Refined sweets concentrated sugar deti hain. Routine large portions postmeal targets achieve karna mushkil bana sakti hain.
-- **B.** Galat: Glucose drink diagnostic test ya hypoglycaemia treatment mein use ho sakta hai, routine diet nahi.
-- **C.** Galat: Sweetened drinks rapidly absorbable sugar add karti hain aur glucose rise badha sakti hain.
-- **D.** Sahi: Whole grains mein fibre aur complex carbohydrate hota hai. Planned portions glucose rise ko manage karne mein help kar sakte hain.
+- **A.** Incorrect: Large refined sweet portions can cause rapid glucose rises and may not meet the individualized meal plan.
+- **B.** Incorrect: Routine glucose drinks at each meal are not recommended for glycemic management.
+- **C.** Incorrect: Sugar-sweetened beverages may contribute substantial rapidly absorbed carbohydrates.
+- **D.** Correct: High-fiber whole grains can provide more gradual carbohydrate absorption when portions are included in the individualized diabetes nutrition plan.
 
-**Exam clue:** Choose planned complex carbohydrate rather than concentrated sugars.
+**Exam clue:** Choose suitable higher-fiber carbohydrates within the prescribed GDM meal plan.
 
 **Academic references:** [Endotext gestational diabetes](https://www.ncbi.nlm.nih.gov/books/NBK572755/) · [WHO 2025 diabetes in pregnancy, executive recommendations](https://www.ncbi.nlm.nih.gov/books/NBK619426/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -747,20 +747,20 @@ Suggested time: 135 minutes
 - **C.** Only women with uncomplicated diet-controlled GDM
 - **D.** All women without a diagnosis of diabetes
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Women with pre-existing type 1 or type 2 diabetes**
 
-- **A.** Sahi: WHO pre-existing type 1 ya type 2 diabetes mein first trimester ya earliest antenatal visit par HbA1c recommend karta hai. Longer-term previous glucose control risk assessment mein help karta hai.
-- **B.** Galat: Active labour tak wait early risk assessment ka purpose miss karega.
-- **C.** Galat: GDM mein HbA1c routine measurement WHO recommend nahi karta. Individual clinical indications alag ho sakte hain.
-- **D.** Galat: All women without diabetes ke liye universal HbA1c is guideline ka recommendation nahi hai.
+- **A.** Correct: WHO 2025 recommends HbA1c at initiation of antenatal care for women with pre-existing type 1 or type 2 diabetes to help assess glycemic risk.
+- **B.** Incorrect: This assessment is not limited to women in active labor without diabetes.
+- **C.** Incorrect: Routine initial HbA1c in uncomplicated GDM is not the specific recommendation tested.
+- **D.** Incorrect: The recommendation does not require HbA1c for all women without diagnosed diabetes.
 
-**Exam clue:** Early HbA1c is recommended for pre-existing diabetes, not routinely for GDM.
+**Exam clue:** At initial antenatal care, assess HbA1c in pre-existing type 1 or type 2 diabetes under WHO 2025.
 
 **Academic references:** [WHO 2025 diabetes in pregnancy, executive recommendations](https://www.ncbi.nlm.nih.gov/books/NBK619426/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -776,20 +776,20 @@ Suggested time: 135 minutes
 - **C.** Routine fetal lung maturity testing
 - **D.** Routine amniotic fluid microbiology
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Renal function assessment**
 
-- **A.** Galat: Pancreatic biopsy type 2 diabetes ki routine early pregnancy investigation nahi hai.
-- **B.** Sahi: Diabetes kidney ko affect kar sakti hai. WHO pre-existing type 1 ya type 2 diabetes mein ANC start par renal function assess karke impairment ho toh specialist follow-up arrange karne ko kehta hai.
-- **C.** Galat: Fetal lung assessment first maternal diabetes complication review nahi hai.
-- **D.** Galat: Amniotic fluid testing invasive investigation ho sakti hai, routine maternal renal risk assessment ko replace nahi karti.
+- **A.** Incorrect: Pancreatic biopsy is invasive and not routine assessment for established diabetes complications.
+- **B.** Correct: Renal function evaluation helps identify diabetic kidney involvement that may change maternal risk and monitoring during pregnancy.
+- **C.** Incorrect: Fetal lung maturity testing is a different obstetric assessment.
+- **D.** Incorrect: Routine amniotic fluid microbiology is not a standard assessment of maternal diabetic complications.
 
-**Exam clue:** Assess renal function early in pre-existing diabetes.
+**Exam clue:** Assess renal function when managing pre-existing diabetes during pregnancy.
 
 **Academic references:** [WHO 2025 diabetes in pregnancy, executive recommendations](https://www.ncbi.nlm.nih.gov/books/NBK619426/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -805,20 +805,20 @@ Suggested time: 135 minutes
 - **C.** Individualized appropriate gestational weight gain
 - **D.** A fixed weight-loss goal across all trimesters
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Individualized appropriate gestational weight gain**
 
-- **A.** Galat: Carbohydrate energy aur nutritional balance ka part hai. Complete elimination advice appropriate nahi.
-- **B.** Galat: One fixed calorie prescription different body size, activity aur clinical needs ko address nahi karti.
-- **C.** Sahi: Pregnancy mein maternal aur fetal nutrition needs change hoti hain. Individual weight gain goal starting weight aur medical situation ke hisaab se plan karte hain.
-- **D.** Galat: Routine weight loss target sab pregnant women ke liye safe nahi hai.
+- **A.** Incorrect: Eliminating all carbohydrates can compromise nutrition and is not the goal of diabetes care in pregnancy.
+- **B.** Incorrect: Energy requirements differ according to health, prepregnancy status and gestation.
+- **C.** Correct: Aim for appropriate, individualized gestational weight gain while addressing nutrition adequacy and glucose control.
+- **D.** Incorrect: A fixed weight-loss plan across pregnancy does not reflect appropriate individual maternal and fetal needs.
 
-**Exam clue:** Gestational nutrition goals are individualized.
+**Exam clue:** GDM meal planning balances glucose control with appropriate nutrition and gestational weight gain.
 
 **Academic references:** [WHO 2025 diabetes in pregnancy, executive recommendations](https://www.ncbi.nlm.nih.gov/books/NBK619426/) · [Endotext gestational diabetes](https://www.ncbi.nlm.nih.gov/books/NBK572755/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -834,20 +834,20 @@ Suggested time: 135 minutes
 - **C.** It meets the GDM diagnostic threshold
 - **D.** It is below the GDM diagnostic threshold
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. It meets the GDM diagnostic threshold**
 
-- **A.** Galat: Yeh antepartum test hai. Nonpregnant postpartum diabetes classification alag hai.
-- **B.** Galat: Third hour sampling is named single-step pathway ka required component nahi hai.
-- **C.** Sahi: Threshold 140 mg/dL inclusive hai, yani exactly 140 bhi positive GDM screen/diagnostic criterion meet karta hai. Team management plan follow karegi.
-- **D.** Galat: Below threshold tab hota jab value 140 se kam ho.
+- **A.** Incorrect: The stated result is from an antenatal GDM assessment, not a postpartum diabetes test.
+- **B.** Incorrect: The NHM two-hour threshold does not require a third-hour result to classify this scenario.
+- **C.** Correct: The named Indian protocol uses a two-hour plasma glucose cutoff of at least 140 mg/dL; a result exactly at the boundary meets it.
+- **D.** Incorrect: 140 mg/dL is included in the threshold, not below it.
 
-**Exam clue:** The NHM cut-off includes the boundary value of 140.
+**Exam clue:** NHM GDM threshold is inclusive: two-hour glucose ≥140 mg/dL.
 
 **Academic references:** [Government of India NHM GDM technical/operational guidelines](https://nhm.gov.in/New_Updates_2018/NHM_Components/RMNCH_MH_Guidelines/Gestational-Diabetes-Mellitus.pdf) · [2024 India CEmONC curriculum](https://nhm.gov.in/images/pdf/programmes/maternal-health/guidelines/Revised_CEmONC_curriculum_2024-Part_1.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -863,20 +863,20 @@ Suggested time: 135 minutes
 - **C.** Repeat the dose immediately without documentation
 - **D.** Arrange repeat testing on the next day or appropriate referral
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Arrange repeat testing on the next day or appropriate referral**
 
-- **A.** Galat: Unknown absorbed dose ke baad result standard test conditions represent nahi karta.
-- **B.** Galat: Vomiting GDM ka diagnostic criterion nahi hai.
-- **C.** Galat: Unplanned repeat ingestion reliable dose aur timing ko compromise karega. Event document karke protocol follow karo.
-- **D.** Sahi: Early vomiting ke baad absorbed glucose amount uncertain ho jaata hai. NHM guideline 30 minutes ke andar vomiting par test next day repeat ya referral kehti hai.
+- **A.** Incorrect: Vomiting soon after the glucose load means the prescribed load may not have been absorbed; the test cannot be assumed valid.
+- **B.** Incorrect: Vomiting alone is not a diagnostic criterion for GDM.
+- **C.** Incorrect: Immediate repeated dosing without assessment or documentation is not the stated pathway.
+- **D.** Correct: The named guideline advises repeating the test the next day if vomiting occurs within 30 minutes; arrange appropriate referral if repeat testing cannot be completed.
 
-**Exam clue:** Vomiting early in the test invalidates the standardized load.
+**Exam clue:** Early vomiting invalidates the NHM glucose-load test; arrange repeat assessment.
 
 **Academic references:** [Government of India NHM GDM technical/operational guidelines](https://nhm.gov.in/New_Updates_2018/NHM_Components/RMNCH_MH_Guidelines/Gestational-Diabetes-Mellitus.pdf) · [2024 India CEmONC curriculum](https://nhm.gov.in/images/pdf/programmes/maternal-health/guidelines/Revised_CEmONC_curriculum_2024-Part_1.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -892,20 +892,20 @@ Suggested time: 135 minutes
 - **C.** Only after birth
 - **D.** 12–14 weeks of gestation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. 24–28 weeks of gestation**
 
-- **A.** Sahi: NHM universal testing mein negative first test ke baad 24 se 28 weeks mein repeat hota hai. Is period mein insulin resistance increase ho sakti hai.
-- **B.** Galat: 36–38 weeks tak routine testing delay karne se earlier detection miss ho sakti hai.
-- **C.** Galat: Pregnancy mein hi GDM detect karna zaroori hai. Postpartum test alag purpose rakhta hai.
-- **D.** Galat: 12–14 weeks routine second testing window nahi hai aur initial test se required gap bhi short ho sakta hai.
+- **A.** Correct: The NHM protocol calls for repeat GDM testing at 24–28 weeks when an early first test is negative.
+- **B.** Incorrect: 36–38 weeks is later than the specified routine repeat interval.
+- **C.** Incorrect: Testing only after delivery would miss gestational diabetes development during pregnancy.
+- **D.** Incorrect: 12–14 weeks is not the standard second test timing in the named pathway.
 
-**Exam clue:** Repeat a negative early screen in the named midpregnancy window.
+**Exam clue:** Repeat GDM testing at 24–28 weeks following a negative early NHM test.
 
 **Academic references:** [Government of India NHM GDM technical/operational guidelines](https://nhm.gov.in/New_Updates_2018/NHM_Components/RMNCH_MH_Guidelines/Gestational-Diabetes-Mellitus.pdf) · [2024 India CEmONC curriculum](https://nhm.gov.in/images/pdf/programmes/maternal-health/guidelines/Revised_CEmONC_curriculum_2024-Part_1.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -921,20 +921,20 @@ Suggested time: 135 minutes
 - **C.** Exhaustive exercise during each glucose rise
 - **D.** Exercise only after prolonged overnight fasting
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. A short moderate walk after meals as tolerated**
 
-- **A.** Galat: No contraindication hone par routine activity avoid karna unnecessary hai.
-- **B.** Sahi: Meal ke baad moderate walk muscles ko glucose use karne mein help kar sakti hai. Duration aur intensity individualized clinical advice follow karte hain.
-- **C.** Galat: Exhaustion pregnancy mein safe glucose management ka goal nahi hai.
-- **D.** Galat: Long fasting ke baad exercise hypoglycaemia risk badha sakti hai, especially treatment ke saath.
+- **A.** Incorrect: Complete activity avoidance is unnecessary when the woman has been cleared for moderate exercise.
+- **B.** Correct: A moderate postmeal walk as tolerated can support glycemic management alongside nutrition and prescribed care.
+- **C.** Incorrect: Exhaustive activity can be unsafe during pregnancy and is not required for glucose control.
+- **D.** Incorrect: Exercising after prolonged fasting may increase risks and does not specifically address meal-related rises.
 
-**Exam clue:** Moderate activity after meals can blunt postmeal excursions.
+**Exam clue:** For cleared patients, moderate walking after meals may help postmeal glucose.
 
 **Academic references:** [Endotext gestational diabetes](https://www.ncbi.nlm.nih.gov/books/NBK572755/) · [WHO 2025 diabetes in pregnancy, executive recommendations](https://www.ncbi.nlm.nih.gov/books/NBK619426/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -950,20 +950,20 @@ Suggested time: 135 minutes
 - **C.** Daily venous HbA1c sampling
 - **D.** Monthly oral glucose tolerance tests
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Continuous glucose monitoring**
 
-- **A.** Sahi: CGM interstitial glucose trends provide karta hai. WHO type 1 pregnancy mein feasible ho toh recommend karta hai, GDM mein routine CGM recommendation nahi deta.
-- **B.** Galat: Urine glucose alone reliable real-time glycaemia assessment nahi hai.
-- **C.** Galat: HbA1c longer-term glycaemia ka indicator hai. Daily sampling ka benefit nahi hai.
-- **D.** Galat: Monthly OGTT ongoing treatment monitoring ke liye routine WHO approach nahi hai.
+- **A.** Correct: WHO 2025 supports continuous glucose monitoring where feasible in type 1 diabetes during pregnancy, while not recommending routine use in every GDM pregnancy.
+- **B.** Incorrect: Urine glucose alone cannot reliably replace individualized blood glucose monitoring.
+- **C.** Incorrect: HbA1c reflects longer-term control and is not measured venously each day for this purpose.
+- **D.** Incorrect: Repeated monthly oral tolerance tests are not routine daily glucose monitoring.
 
-**Exam clue:** The named CGM recommendation differs by diabetes type.
+**Exam clue:** CGM is particularly recommended where feasible for type 1 diabetes in pregnancy.
 
 **Academic references:** [WHO 2025 diabetes in pregnancy, executive recommendations](https://www.ncbi.nlm.nih.gov/books/NBK619426/) · [Endotext gestational diabetes](https://www.ncbi.nlm.nih.gov/books/NBK572755/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -979,20 +979,20 @@ Suggested time: 135 minutes
 - **C.** Reclassify the diagnosis as normal glucose tolerance
 - **D.** Continue nutrition therapy alone until birth
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Arrange timely clinician review for glucose-lowering medication**
 
-- **A.** Galat: Food eliminate karna maternal nutrition aur ketone risk ke liye harmful ho sakta hai.
-- **B.** Sahi: NHM guidance mein medical nutrition therapy ke baad persistent 2-hour PPBS 120 mg/dL ya zyada ho toh clinician pharmacological plan consider karta hai. Nurse values communicate karke safe review arrange kare.
-- **C.** Galat: Abnormal follow-up values GDM ko normal classify karne ka basis nahi hain.
-- **D.** Galat: Control target meet nahi ho raha. Sirf delay karna mother aur fetus ko excess glucose exposure mein rakhega.
+- **A.** Incorrect: Eliminating all caloric intake is unsafe and does not provide adequate nutrition during pregnancy.
+- **B.** Correct: Repeated two-hour postmeal values above the NHM medication-review target after nutrition therapy warrant timely clinician review for medication adjustment or initiation.
+- **C.** Incorrect: Elevated glucose despite lifestyle therapy does not reclassify GDM as normal.
+- **D.** Incorrect: Delaying medication review until birth risks ongoing inadequate glucose control.
 
-**Exam clue:** Persistent above-target glucose after nutrition therapy requires treatment review.
+**Exam clue:** Persistent glucose elevations despite nutrition therapy need prompt treatment review.
 
 **Academic references:** [Government of India NHM GDM technical/operational guidelines](https://nhm.gov.in/New_Updates_2018/NHM_Components/RMNCH_MH_Guidelines/Gestational-Diabetes-Mellitus.pdf) · [2024 India CEmONC curriculum](https://nhm.gov.in/images/pdf/programmes/maternal-health/guidelines/Revised_CEmONC_curriculum_2024-Part_1.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1008,20 +1008,20 @@ Suggested time: 135 minutes
 - **C.** Continue the established method unless a clinical change is needed
 - **D.** Replace pump delivery with oral treatment in all cases
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Continue the established method unless a clinical change is needed**
 
-- **A.** Galat: Pregnancy confirmation alone stable effective method replace karne ka reason nahi hai.
-- **B.** Galat: Normal fetal movement maternal basal insulin need ko eliminate nahi karta.
-- **C.** Sahi: WHO type 1 pregnancy mein established insulin delivery method continue karne ko recommend karta hai jab tak control aur safety ke liye change necessary na ho.
-- **D.** Galat: Type 1 mein insulin essential hai. Oral medicines pump insulin ka replacement nahi hain.
+- **A.** Incorrect: Pregnancy alone does not require changing a successful established pump method.
+- **B.** Incorrect: Normal fetal movement does not authorize stopping basal insulin.
+- **C.** Correct: WHO supports continuing a previously established insulin delivery method when suitable, with specialist adjustment if clinical needs change.
+- **D.** Incorrect: Insulin pump therapy should not automatically be replaced by oral medicines for all pregnant patients.
 
-**Exam clue:** Maintain safe established insulin delivery unless reassessment indicates a change.
+**Exam clue:** Continue an effective established insulin delivery method unless clinical assessment indicates change.
 
 **Academic references:** [WHO 2025 diabetes in pregnancy, executive recommendations](https://www.ncbi.nlm.nih.gov/books/NBK619426/) · [Endotext gestational diabetes](https://www.ncbi.nlm.nih.gov/books/NBK572755/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1037,20 +1037,20 @@ Suggested time: 135 minutes
 - **C.** Stop all maternal glucose surveillance because birth has occurred
 - **D.** Stop pregnancy-specific glucose-lowering treatment and assess glucose
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Stop pregnancy-specific glucose-lowering treatment and assess glucose**
 
-- **A.** Galat: Placental hormone changes ke baad requirement alter hoti hai, fixed six months routine continuation nahi hai.
-- **B.** Galat: Har GDM woman ko lifelong insulin zaroori nahi. Persistent diabetes ho toh separately assess hoti hai.
-- **C.** Galat: Delivery ke baad bhi hyperglycaemia persist kar sakti hai. Glucose assessment important hai.
-- **D.** Sahi: NICE GDM mein birth ke turant baad glucose-lowering treatment stop karne ko kehta hai. Team postpartum glucose assess karti hai aur abnormal result ka further management karti hai.
+- **A.** Incorrect: Continuing antenatal-dose metformin for a fixed six months is not the stated principle for confirmed GDM only.
+- **B.** Incorrect: Pregnancy-specific treatment does not automatically imply lifelong insulin use.
+- **C.** Incorrect: Postpartum glucose assessment and follow-up remain necessary after stopping medication.
+- **D.** Correct: NICE advises stopping glucose-lowering treatment immediately after birth in GDM, with glucose review and follow-up for persistent abnormalities.
 
-**Exam clue:** Pregnancy-only treatment is stopped after birth under the named guidance, with monitoring.
+**Exam clue:** Stop confirmed GDM-specific medication after birth while continuing appropriate assessment.
 
 **Academic references:** [NICE NG3 diabetes in pregnancy](https://www.nice.org.uk/guidance/ng3/chapter/Recommendations) · [WHO 2025 diabetes in pregnancy, executive recommendations](https://www.ncbi.nlm.nih.gov/books/NBK619426/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1066,20 +1066,20 @@ Suggested time: 135 minutes
 - **C.** Cancel the remaining steroid course because insulin is being used
 - **D.** Continue indicated steroids with specialist glucose management
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Continue indicated steroids with specialist glucose management**
 
-- **A.** Galat: Glucose rise ko ignore karne se hyperglycaemia aur ketotic illness ka risk ho sakta hai.
-- **B.** Galat: Steroid period mein monitoring especially important hoti hai. Delay se unsafe pattern miss hoga.
-- **C.** Galat: Diabetes alone indicated steroid ka automatic contraindication nahi hai.
-- **D.** Sahi: Antenatal steroid fetal lung maturation mein help karta hai, lekin maternal glucose bhi badh sakta hai. Team close monitoring aur protocol-based insulin adjustment se dono risks manage karti hai.
+- **A.** Incorrect: Corticosteroids can raise glucose and may necessitate supervised changes to insulin dosing.
+- **B.** Incorrect: Glucose surveillance should increase or be closely managed rather than wait until corticosteroids end.
+- **C.** Incorrect: Diabetes is not by itself an indication to cancel a needed antenatal corticosteroid course.
+- **D.** Correct: Coordinate indicated antenatal corticosteroids with specialist glucose monitoring and individualized insulin adjustment to manage hyperglycemia.
 
-**Exam clue:** Diabetes requires additional glycaemic management, not automatic loss of indicated fetal treatment.
+**Exam clue:** Indicated fetal corticosteroids can continue with specialized maternal glucose management.
 
 **Academic references:** [NICE NG3 diabetes in pregnancy](https://www.nice.org.uk/guidance/ng3/chapter/Recommendations) · [WHO 2025 diabetes in pregnancy, executive recommendations](https://www.ncbi.nlm.nih.gov/books/NBK619426/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1095,20 +1095,20 @@ Suggested time: 135 minutes
 - **C.** Individualize growth and wellbeing surveillance because nephropathy raises growth restriction risk
 - **D.** Follow only routine glucose records because fetal growth restriction cannot occur in diabetes
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Individualize growth and wellbeing surveillance because nephropathy raises growth restriction risk**
 
-- **A.** Galat: Established nephropathy uncomplicated pregnancy se different risk profile hai. Individualized obstetric assessment chahiye.
-- **B.** Galat: Low weight centile follow-up ki reason ho sakti hai, scan stop karne ka reason nahi.
-- **C.** Sahi: Diabetic nephropathy maternal vascular aur placental problems ke saath fetal growth restriction ka risk badha sakti hai. NICE specific risk par individualized growth and wellbeing surveillance kehta hai. Diabetes mein har baby large nahi hota.
-- **D.** Galat: Glucose control essential hai but fetal growth risk ko exclude nahi karta.
+- **A.** Incorrect: Established nephropathy and low fetal growth require individualized review rather than a standard schedule alone.
+- **B.** Incorrect: Low centiles are a reason for more appropriate assessment rather than stopping scans.
+- **C.** Correct: Diabetic nephropathy may increase fetal growth restriction risk. NICE supports individualized growth and wellbeing surveillance when risk factors are present.
+- **D.** Incorrect: Diabetic pregnancies can have growth restriction as well as excessive fetal growth.
 
-**Exam clue:** Diabetes with vascular or renal disease may cause growth restriction, not just macrosomia.
+**Exam clue:** Pre-existing diabetic nephropathy warrants individualized fetal growth surveillance.
 
 **Academic references:** [NICE NG3 diabetes in pregnancy](https://www.nice.org.uk/guidance/ng3/chapter/Recommendations).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1124,20 +1124,20 @@ Suggested time: 135 minutes
 - **C.** Diabetes by the two-hour ≥200 mg/dL threshold
 - **D.** Persistent GDM diagnosed using the antepartum 140 mg/dL rule
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Impaired glucose tolerance requiring follow-up**
 
-- **A.** Galat: Normal two-hour value 140 se kam hoti hai. Yahan higher value hai.
-- **B.** Sahi: Postpartum nonpregnant 2-hour range 140–199 mg/dL impaired glucose tolerance hai. Value 165 isi range mein hai aur physician follow-up chahiye.
-- **C.** Galat: Two-hour diabetes threshold 200 mg/dL ya zyada hai, 165 nahi.
-- **D.** Galat: Antepartum GDM cutoff ko directly postpartum diagnosis ke liye apply nahi karte.
+- **A.** Incorrect: A two-hour value of 165 mg/dL is above the normal nonpregnant threshold.
+- **B.** Correct: Under the stated postpartum nonpregnant categories, 140–199 mg/dL is impaired glucose tolerance, requiring follow-up.
+- **C.** Incorrect: A two-hour value of 165 mg/dL is below the stated diabetes threshold of 200 mg/dL.
+- **D.** Incorrect: The antenatal GDM threshold is not applied as a persistent GDM diagnosis after pregnancy.
 
-**Exam clue:** Use nonpregnant categories for the named postpartum OGTT.
+**Exam clue:** After GDM, two-hour postpartum glucose 165 mg/dL fits impaired glucose tolerance under the specified categories.
 
 **Academic references:** [Government of India NHM GDM technical/operational guidelines](https://nhm.gov.in/New_Updates_2018/NHM_Components/RMNCH_MH_Guidelines/Gestational-Diabetes-Mellitus.pdf) · [2024 India CEmONC curriculum](https://nhm.gov.in/images/pdf/programmes/maternal-health/guidelines/Revised_CEmONC_curriculum_2024-Part_1.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1153,20 +1153,20 @@ Suggested time: 135 minutes
 - **C.** Switch to an unreviewed glucose-lowering drug chosen without pregnancy safety data
 - **D.** Stop both nutrition therapy and glucose surveillance
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Consider adding insulin while continuing metformin if appropriate**
 
-- **A.** Sahi: WHO monotherapy insufficient hone par metformin aur insulin combination consider karne ko kehta hai. Specialist individualized benefit aur safety assess karta hai.
-- **B.** Galat: Corticosteroid generally glucose badha sakta hai. GDM ke glucose lowering treatment ke liye nahi hai.
-- **C.** Galat: Pregnancy safety known aur clinician-reviewed medicine select karna important hai. Random choice safe nahi.
-- **D.** Galat: Nutrition therapy aur glucose monitoring treatment ke core parts hain. Inko stop karna target achieve karne mein help nahi karega.
+- **A.** Correct: When metformin and lifestyle therapy do not achieve individualized targets, the clinician may consider adding insulin if appropriate under WHO 2025 guidance.
+- **B.** Incorrect: Antenatal corticosteroids may raise glucose and are not a glycemic treatment.
+- **C.** Incorrect: An unreviewed drug without pregnancy safety consideration is inappropriate.
+- **D.** Incorrect: Nutrition therapy and glucose surveillance remain important even when medication is intensified.
 
-**Exam clue:** Consider named approved combination therapy after inadequate monotherapy.
+**Exam clue:** If GDM remains uncontrolled on metformin, adding insulin may be a specialist option.
 
 **Academic references:** [WHO 2025 diabetes in pregnancy, executive recommendations](https://www.ncbi.nlm.nih.gov/books/NBK619426/) · [Endotext gestational diabetes](https://www.ncbi.nlm.nih.gov/books/NBK572755/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1184,20 +1184,20 @@ Suggested time: 135 minutes
 - **C.** Involution
 - **D.** Effacement
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Involution**
 
-- **A.** Galat: Implantation early embryo ka endometrium mein attach hona hai.
-- **B.** Galat: Engagement fetal presenting part ka pelvic inlet se relation batata hai.
-- **C.** Sahi: Involution mein uterine muscle contract aur remodel hota hai. Isse uterus dheere dheere apne pregnancy se pehle ke size ki taraf lautta hai.
-- **D.** Galat: Effacement cervix ka thinning hai jo labour mein hota hai.
+- **A.** Incorrect: Implantation is attachment of the embryo to the uterine lining early in pregnancy.
+- **B.** Incorrect: Engagement describes the presenting fetal part entering the pelvis during pregnancy or labor.
+- **C.** Correct: Involution is the gradual reduction of uterine size after delivery toward its nonpregnant state.
+- **D.** Incorrect: Effacement describes thinning of the cervix as labor approaches.
 
-**Exam clue:** Involution occurs after childbirth.
+**Exam clue:** Involution is the uterus's gradual return toward nonpregnant size.
 
 **Academic references:** [OpenStax maternal newborn nursing postpartum physiology](https://openstax.org/books/maternal-newborn-nursing/pages/20-1-physiologic-changes-during-the-postpartum-period) · [OpenStax postpartum nursing care](https://openstax.org/books/maternal-newborn-nursing/pages/20-3-nursing-care-during-the-postpartum-period).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1213,20 +1213,20 @@ Suggested time: 135 minutes
 - **C.** Cervical mucus plug
 - **D.** Amniotic fluid
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Lochia rubra**
 
-- **A.** Sahi: Rubra lochia ka early red discharge hai. Blood aur uterine lining ke material se iska color red hota hai. Flow aur symptoms phir bhi monitor karte hain.
-- **B.** Galat: Alba later pale discharge ka term hai. Early blood-rich discharge ko alba nahi kehte.
-- **C.** Galat: Mucus plug pregnancy mein cervix mein hota hai. Yeh normal postpartum uterine discharge ka name nahi hai.
-- **D.** Galat: Amniotic fluid membranes ke andar fetus ko surround karta hai. Postpartum lochia alag hai.
+- **A.** Correct: Lochia rubra is the blood-rich red postpartum discharge normally seen during the first few days after birth, when amount and other findings are appropriate.
+- **B.** Incorrect: Lochia alba is a later, lighter-colored postpartum discharge.
+- **C.** Incorrect: The mucus plug is cervical mucus associated with pregnancy, not the normal early postpartum uterine discharge.
+- **D.** Incorrect: Amniotic fluid surrounds the fetus during pregnancy rather than describing the typical red post-birth discharge.
 
-**Exam clue:** Rubra describes early red lochia.
+**Exam clue:** Lochia rubra is the early red postpartum discharge.
 
 **Academic references:** [OpenStax maternal newborn nursing postpartum physiology](https://openstax.org/books/maternal-newborn-nursing/pages/20-1-physiologic-changes-during-the-postpartum-period) · [OpenStax postpartum nursing care](https://openstax.org/books/maternal-newborn-nursing/pages/20-3-nursing-care-during-the-postpartum-period).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1242,20 +1242,20 @@ Suggested time: 135 minutes
 - **C.** By day seven
 - **D.** Within 24 hours
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Within 6 hours**
 
-- **A.** Galat: 48 hours baad first void review routine safety requirement se kaafi late hai.
-- **B.** Sahi: WHO first void ko six hours mein document karne ko kehta hai. Isse inability to pass urine early identify ho sakti hai.
-- **C.** Galat: Day seven tak wait initial urinary retention detect karne ke liye kaafi late hai.
-- **D.** Galat: 24 hours tak wait karna early urinary retention detection delay karega.
+- **A.** Incorrect: Waiting 48 hours risks overlooking postpartum urinary retention.
+- **B.** Correct: WHO postnatal recommendations call for documentation of the first urine void within six hours of birth, with assessment if voiding is delayed or inadequate.
+- **C.** Incorrect: Day seven is far too late to first assess postpartum bladder function.
+- **D.** Incorrect: Twenty-four hours is later than the specified first-void documentation recommendation.
 
-**Exam clue:** Document the first void within six hours.
+**Exam clue:** Document the mother's first urine void within six hours of birth.
 
 **Academic references:** [WHO 2022 positive postnatal experience](https://www.who.int/publications/i/item/9789240045989) · [WHO postnatal guideline full text](https://iris.who.int/bitstream/handle/10665/352658/9789240045989eng.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1271,20 +1271,20 @@ Suggested time: 135 minutes
 - **C.** Routine internal vaginal douching
 - **D.** Daily washing and frequent clean pad changes
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Daily washing and frequent clean pad changes**
 
-- **A.** Galat: Perfumed products irritation kar sakte hain. Unprescribed chemicals wound par apply nahi karne chahiye.
-- **B.** Galat: Saturated pad ko prolonged use karna moisture aur contamination badha sakta hai.
-- **C.** Galat: Douching vaginal environment disturb kar sakti hai. Routine perineal wound care mein internal cleaning necessary nahi hai.
-- **D.** Sahi: Daily perineal washing, pad changes aur hand hygiene wound ko clean rakhne aur irritation kam karne mein help karte hain.
+- **A.** Incorrect: Unprescribed scented products can irritate healing tissues and are not required for routine hygiene.
+- **B.** Incorrect: Leaving a saturated pad against the wound can compromise hygiene and comfort.
+- **C.** Incorrect: Routine vaginal douching is not advised for a sutured perineal tear.
+- **D.** Correct: Daily gentle washing, frequent clean pad changes and hand hygiene help protect healing perineal tissues.
 
-**Exam clue:** Simple external hygiene and clean pads support healing.
+**Exam clue:** Use simple daily perineal hygiene and change sanitary pads frequently.
 
 **Academic references:** [NICE NG194 postnatal care](https://www.nice.org.uk/guidance/ng194/chapter/recommendations) · [OpenStax postpartum nursing care](https://openstax.org/books/maternal-newborn-nursing/pages/20-3-nursing-care-during-the-postpartum-period).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1300,20 +1300,20 @@ Suggested time: 135 minutes
 - **C.** Tight circumferential perineal binding
 - **D.** Routine internal vaginal packing
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. A protected local cooling pack**
 
-- **A.** Galat: Direct sustained heat tissue injury ka risk de sakti hai aur immediate trauma pain ke liye named measure nahi hai.
-- **B.** Sahi: Protected cold pack swelling aur acute perineal pain ko reduce kar sakta hai. Skin protection aur patient comfort check karte hain.
-- **C.** Galat: Tight binding pressure aur discomfort create kar sakti hai. Yeh routine pain care nahi hai.
-- **D.** Galat: Vaginal packing invasive intervention hai. Routine acute perineal pain relief nahi hai.
+- **A.** Incorrect: Unprotected continuous heat can worsen discomfort or harm sensitive tissue.
+- **B.** Correct: A protected local cooling pack may provide short-term relief after acute perineal trauma; use safe application according to the care plan.
+- **C.** Incorrect: Tight binding can impair comfort and circulation and is not the recommended measure.
+- **D.** Incorrect: Routine internal packing is invasive and inappropriate without a specific clinical indication.
 
-**Exam clue:** Local cooling can help acute perineal pain.
+**Exam clue:** A protected cool pack can ease acute perineal pain.
 
 **Academic references:** [WHO 2022 positive postnatal experience](https://www.who.int/publications/i/item/9789240045989) · [WHO postnatal guideline full text](https://iris.who.int/bitstream/handle/10665/352658/9789240045989eng.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1329,20 +1329,20 @@ Suggested time: 135 minutes
 - **C.** Vaginal epithelium alone
 - **D.** Anal sphincter muscle
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Anal sphincter muscle**
 
-- **A.** Galat: Skin alone first-degree injury ke range mein ho sakti hai.
-- **B.** Galat: Labial mucosal injury sphincter involvement prove nahi karti.
-- **C.** Galat: Vaginal epithelium alone injury third degree define nahi karti.
-- **D.** Sahi: Third-degree tear anal sphincter muscles involve karta hai. Fourth degree mein anorectal mucosa bhi involved hoti hai.
+- **A.** Incorrect: Injury limited to perineal skin describes a first-degree rather than third-degree tear.
+- **B.** Incorrect: Labial mucosal injury alone does not establish anal sphincter damage.
+- **C.** Incorrect: Vaginal epithelium involvement alone does not define a third-degree perineal tear.
+- **D.** Correct: A third-degree tear extends into the anal sphincter complex; fourth-degree injury also involves anorectal mucosa.
 
-**Exam clue:** Anal sphincter injury distinguishes third-degree tears from superficial tears.
+**Exam clue:** Third-degree obstetric tears involve anal sphincter muscle.
 
 **Academic references:** [RCOG obstetric anal sphincter injury](https://www.rcog.org.uk/for-the-public/perineal-tears-and-episiotomies-in-childbirth/third-and-fourth-degree-tears-oasi/) · [NICE NG194 postnatal care](https://www.nice.org.uk/guidance/ng194/chapter/recommendations).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1358,20 +1358,20 @@ Suggested time: 135 minutes
 - **C.** Bishop cervical ripening score
 - **D.** Generalized Anxiety Disorder 7-item Scale
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Edinburgh Postnatal Depression Scale**
 
-- **A.** Sahi: EPDS depression-related symptoms screen karne mein help karta hai. Positive screen assessment aur follow-up maangta hai, diagnosis alone nahi hai.
-- **B.** Galat: Aldrete score postanaesthesia recovery assess karta hai.
-- **C.** Galat: Bishop score cervical readiness for induction assess karta hai.
-- **D.** Galat: GAD-7 anxiety symptoms screen karta hai. Depression-focused perinatal EPDS se iska intended screening focus alag hai.
+- **A.** Correct: The Edinburgh Postnatal Depression Scale is a validated perinatal depression screening instrument, with positive results requiring clinical assessment.
+- **B.** Incorrect: The Aldrete score evaluates recovery after anesthesia.
+- **C.** Incorrect: The Bishop score assesses cervical readiness for labor induction.
+- **D.** Incorrect: GAD-7 screens anxiety symptoms rather than being the specifically perinatal depression instrument asked here.
 
-**Exam clue:** EPDS is a screening instrument, not a stand-alone diagnosis.
+**Exam clue:** EPDS is used to screen for depressive symptoms in the perinatal period.
 
 **Academic references:** [WHO 2022 positive postnatal experience](https://www.who.int/publications/i/item/9789240045989) · [WHO postnatal guideline full text](https://iris.who.int/bitstream/handle/10665/352658/9789240045989eng.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1387,20 +1387,20 @@ Suggested time: 135 minutes
 - **C.** 48–72 hours after birth
 - **D.** Only at the next pregnancy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. 48–72 hours after birth**
 
-- **A.** Galat: 10–12 weeks wait karne se early postpartum problems miss ho sakti hain.
-- **B.** Galat: Six months early recovery ko monitor karne ke liye kaafi late hai.
-- **C.** Sahi: WHO early follow-up 48–72 hours mein recommend karta hai. Additional later contacts bhi planned hote hain.
-- **D.** Galat: Next pregnancy tak wait karna current postpartum care neglect karega.
+- **A.** Incorrect: 10–12 weeks is not the additional routine early contact window specified in the question.
+- **B.** Incorrect: Six months is outside the WHO's routine postnatal contact schedule described here.
+- **C.** Correct: WHO recommends an additional routine mother-newborn contact at 48–72 hours after birth, followed by 7–14 days and week six for healthy dyads.
+- **D.** Incorrect: Waiting until another pregnancy would omit essential postnatal care.
 
-**Exam clue:** Plan early routine follow-up beyond the first day.
+**Exam clue:** WHO recommends postnatal contacts at 48–72 hours, 7–14 days and week six after the first contact.
 
 **Academic references:** [WHO 2022 positive postnatal experience](https://www.who.int/publications/i/item/9789240045989) · [WHO postnatal guideline full text](https://iris.who.int/bitstream/handle/10665/352658/9789240045989eng.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1416,20 +1416,20 @@ Suggested time: 135 minutes
 - **C.** Progesterone-induced loss of uterine tone
 - **D.** Oxytocin-associated uterine contractions
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Oxytocin-associated uterine contractions**
 
-- **A.** Galat: Placenta already deliver ho chuki hai. Attachment cramps ka normal explanation nahi hai.
-- **B.** Galat: Prolactin milk formation support karta hai, yeh contraction stop karke cramps explain nahi karta.
-- **C.** Galat: Loss of tone bleeding risk se linked hai. Firm contracting uterus is explanation ke opposite hai.
-- **D.** Sahi: Suckling se oxytocin release hota hai. Yeh milk ejection ke saath uterine contraction bhi promote karta hai. Isse temporary afterpains ho sakti hain.
+- **A.** Incorrect: The placenta has already delivered; ongoing normal breastfeeding-associated cramps are not caused by placental attachment.
+- **B.** Incorrect: Prolactin promotes milk production and does not directly stop uterine contractions.
+- **C.** Incorrect: Reduced uterine tone would raise concern for atony, rather than normal breastfeeding-associated afterpains with a firm uterus.
+- **D.** Correct: Suckling triggers oxytocin release, which supports milk ejection and uterine contractions; afterpains may be more noticeable after multiple pregnancies.
 
-**Exam clue:** Suckling-associated oxytocin can cause temporary afterpains.
+**Exam clue:** Oxytocin released during breastfeeding can cause normal uterine afterpains.
 
 **Academic references:** [OpenStax maternal newborn nursing postpartum physiology](https://openstax.org/books/maternal-newborn-nursing/pages/20-1-physiologic-changes-during-the-postpartum-period) · [OpenStax postpartum nursing care](https://openstax.org/books/maternal-newborn-nursing/pages/20-3-nursing-care-during-the-postpartum-period).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1445,20 +1445,20 @@ Suggested time: 135 minutes
 - **C.** Assess cervical readiness using a Bishop score
 - **D.** Assess breastfeeding position and infant milk transfer
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Assess bladder distension and residual urine**
 
-- **A.** Galat: Menstrual interval present urinary obstruction ko explain nahi karta.
-- **B.** Sahi: Small void ke saath painful full bladder retained urine indicate kar sakta hai. Bladder assessment aur local protocol ke hisaab se residual measurement useful hai.
-- **C.** Galat: Cervix ripening labour ka assessment hai, bladder retention ka nahi.
-- **D.** Galat: Feeding position bladder emptying problem ka cause establish nahi karti.
+- **A.** Incorrect: Menstrual history does not directly address painful postpartum bladder fullness.
+- **B.** Correct: Only small urine volumes with painful suprapubic swelling may indicate retention; assess bladder distension and residual urine according to the care pathway.
+- **C.** Incorrect: The Bishop score is used for cervical readiness before induction.
+- **D.** Incorrect: Breastfeeding position does not explain painful bladder fullness.
 
-**Exam clue:** Small voids do not exclude retained urine.
+**Exam clue:** Assess urinary retention rather than assuming normal postpartum diuresis.
 
 **Academic references:** [NICE NG194 postnatal care](https://www.nice.org.uk/guidance/ng194/chapter/recommendations) · [OpenStax postpartum nursing care](https://openstax.org/books/maternal-newborn-nursing/pages/20-3-nursing-care-during-the-postpartum-period).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1474,20 +1474,20 @@ Suggested time: 135 minutes
 - **C.** Arrange urgent maternal bleeding and stability assessment
 - **D.** Reduce the frequency of pad changes to control bleeding
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Arrange urgent maternal bleeding and stability assessment**
 
-- **A.** Galat: Normal lochia gradually change hota hai. Sudden heavy loss ko normal maan lena unsafe hai.
-- **B.** Galat: Six-week review tak delay ongoing haemorrhage worsen kar sakta hai.
-- **C.** Sahi: Sudden increase aur dizziness significant postpartum blood loss indicate kar sakte hain. Timely emergency assessment aur transport if needed important hai.
-- **D.** Galat: Pad changes reduce karna blood loss treat nahi karta. Monitoring aur hygiene important hain.
+- **A.** Incorrect: Suddenly increasing bleeding with dizziness is not routine lochia and requires prompt assessment.
+- **B.** Incorrect: Waiting weeks for routine follow-up risks delayed treatment of significant hemorrhage.
+- **C.** Correct: Arrange urgent assessment of blood loss and maternal circulation, with emergency referral as appropriate; secondary PPH or other complications may be present.
+- **D.** Incorrect: Changing pads less often does not control the source of bleeding and makes monitoring harder.
 
-**Exam clue:** A sudden heavy increase in lochia is a warning sign.
+**Exam clue:** Sudden heavy bleeding with dizziness after birth requires urgent assessment.
 
 **Academic references:** [NICE NG194 postnatal care](https://www.nice.org.uk/guidance/ng194/chapter/recommendations) · [OpenStax postpartum nursing care](https://openstax.org/books/maternal-newborn-nursing/pages/20-3-nursing-care-during-the-postpartum-period).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1503,20 +1503,20 @@ Suggested time: 135 minutes
 - **C.** Normal postnatal diuresis
 - **D.** Uncomplicated physiological afterpains
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Postpartum endometritis**
 
-- **A.** Sahi: Endometritis uterus ki lining ka infection hai. Fever, tender uterus aur bad-smelling discharge iske concerning signs hain. Prompt assessment and treatment required hai.
-- **B.** Galat: Breast fullness local breast symptoms deti hai, uterine tenderness aur smelly lochia explain nahi karti.
-- **C.** Galat: Diuresis urine output increase hai. Fever aur uterine symptoms se match nahi karta.
-- **D.** Galat: Afterpains temporary cramps de sakti hain, lekin fever aur foul discharge normal feature nahi hain.
+- **A.** Correct: Fever, uterine tenderness and foul-smelling lochia suggest uterine infection such as postpartum endometritis; urgent clinical evaluation is appropriate.
+- **B.** Incorrect: Breast fullness alone does not explain uterine tenderness and malodorous discharge.
+- **C.** Incorrect: Normal diuresis concerns urine output, not the described infective symptoms.
+- **D.** Incorrect: Physiological afterpains are not expected to cause this combination of fever and malodorous lochia.
 
-**Exam clue:** Fever with tender uterus and offensive lochia suggests infection.
+**Exam clue:** Fever, uterine tenderness and unpleasant lochia suggest postpartum endometritis.
 
 **Academic references:** [OpenStax postpartum infections](https://openstax.org/books/maternal-newborn-nursing/pages/21-1-postpartum-infections) · [NICE NG194 postnatal care](https://www.nice.org.uk/guidance/ng194/chapter/recommendations).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1532,20 +1532,20 @@ Suggested time: 135 minutes
 - **C.** Review only once wound-related pain has subsided
 - **D.** Routine review at the six-week postnatal visit
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Same-day specialist maternity assessment**
 
-- **A.** Sahi: NICE perineal wound breakdown ke liye same-day specialist maternity review recommend karta hai. Infection aur healing ke concerns assess karte hain.
-- **B.** Galat: Next pregnancy booking current wound care ka appropriate time nahi hai.
-- **C.** Galat: Pain resolution wound integrity ka reliable proof nahi hai.
-- **D.** Galat: Routine late review open wound ke timely management ko delay karega.
+- **A.** Correct: NICE recommends same-day specialist maternity assessment for perineal wound breakdown, even if the woman is currently stable.
+- **B.** Incorrect: Waiting until another pregnancy delays care of the current healing complication.
+- **C.** Incorrect: Pain resolution does not establish wound integrity or safety.
+- **D.** Incorrect: A routine six-week appointment is too late for newly identified wound separation.
 
-**Exam clue:** Perineal wound breakdown warrants same-day review.
+**Exam clue:** Perineal wound breakdown warrants same-day specialist assessment.
 
 **Academic references:** [NICE NG194 postnatal care](https://www.nice.org.uk/guidance/ng194/chapter/recommendations) · [OpenStax postpartum nursing care](https://openstax.org/books/maternal-newborn-nursing/pages/20-3-nursing-care-during-the-postpartum-period).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1561,20 +1561,20 @@ Suggested time: 135 minutes
 - **C.** It reduces hard stool and straining across the repair
 - **D.** Directly increase the resting anal sphincter tone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. It reduces hard stool and straining across the repair**
 
-- **A.** Galat: Bowel movements completely stop karna constipation worsen karega. Goal comfortable stool passage hai.
-- **B.** Galat: Breastfeeding-associated contraction intestinal stool softener ka target nahi hai.
-- **C.** Sahi: Soft stool passage se excessive straining aur repair par mechanical stress kam hota hai. Hydration aur prescribed regimen support healing.
-- **D.** Galat: Stool softener muscle strengthening medicine nahi hai. Pelvic floor rehabilitation separate hai.
+- **A.** Incorrect: Avoiding bowel movements can worsen constipation and is not the intended recovery goal.
+- **B.** Incorrect: Stool softeners do not suppress uterine contractions.
+- **C.** Correct: Soft stool reduces straining and pressure on the repaired anal sphincter, supporting healing and comfort.
+- **D.** Incorrect: A stool softener changes stool consistency rather than directly strengthening sphincter tone.
 
-**Exam clue:** Avoid constipation and excessive straining after sphincter repair.
+**Exam clue:** Prescribed stool softeners help avoid hard stools and straining after OASI repair.
 
 **Academic references:** [RCOG obstetric anal sphincter injury](https://www.rcog.org.uk/for-the-public/perineal-tears-and-episiotomies-in-childbirth/third-and-fourth-degree-tears-oasi/) · [NICE NG194 postnatal care](https://www.nice.org.uk/guidance/ng194/chapter/recommendations).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1590,20 +1590,20 @@ Suggested time: 135 minutes
 - **C.** Removal at 6 hours is proven to increase infection risk
 - **D.** Both times fall within the standard removal window
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Both times fall within the standard removal window**
 
-- **A.** Galat: 72 hours mandatory waiting named recommendation se match nahi karta.
-- **B.** Galat: Negative pressure dressing selected risk context mein consider hoti hai, har standard dressing ko replace karna requirement nahi.
-- **C.** Galat: Early end of named window infection increase prove nahi hua.
-- **D.** Sahi: NICE standard dressing 6 se 24 hours mein remove karne ko kehta hai. Evidence ne six aur twenty-four hours removal between infection risk difference show nahi kiya. Wound condition aur local procedure review karte hain.
+- **A.** Incorrect: The cited NICE guidance does not require all ordinary dressings to remain for at least 72 hours.
+- **B.** Incorrect: Negative-pressure wound therapy may be appropriate for selected patients but is not required to replace every standard dressing.
+- **C.** Incorrect: Removal at six hours is within the stated standard window and is not established as automatically unsafe in this specified context.
+- **D.** Correct: NICE NG192 identifies removal of standard dressings between 6 and 24 hours after caesarean birth as appropriate, with the individual wound and local protocol considered.
 
-**Exam clue:** The standard dressing removal window is 6–24 hours after caesarean birth.
+**Exam clue:** Standard caesarean dressing removal generally falls within 6–24 hours under NICE NG192.
 
 **Academic references:** [NICE NG192 caesarean birth](https://www.nice.org.uk/guidance/ng192/chapter/Recommendations).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1619,20 +1619,20 @@ Suggested time: 135 minutes
 - **C.** Disregard a positive screen if the infant is growing normally
 - **D.** Treat the screening score as a confirmed psychiatric diagnosis
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Arrange clinical assessment and a documented referral or support plan**
 
-- **A.** Galat: Questionnaire repeat useful ho sakta hai, lekin linked assessment aur management important hain.
-- **B.** Sahi: Positive screening risk indicate karta hai, diagnosis confirm karna clinician ka kaam hai. Follow-up, treatment aur support pathway ensure karte hain.
-- **C.** Galat: Infant growth maternal emotional distress ko exclude nahi karta.
-- **D.** Galat: Screen result alone definitive diagnosis nahi deta. Full clinical assessment zaroori hai.
+- **A.** Incorrect: Repeating a screen alone does not provide appropriate management for a positive result.
+- **B.** Correct: A positive screen identifies the need for clinical assessment and a documented referral or support plan, with continued review of safety and symptoms.
+- **C.** Incorrect: Infant growth does not exclude maternal depression.
+- **D.** Incorrect: A screening score is not a complete psychiatric diagnosis and should be followed up appropriately.
 
-**Exam clue:** Screening must connect to assessment and support.
+**Exam clue:** Positive perinatal depression screening needs further assessment and a care plan.
 
 **Academic references:** [WHO 2022 positive postnatal experience](https://www.who.int/publications/i/item/9789240045989) · [WHO postnatal guideline full text](https://iris.who.int/bitstream/handle/10665/352658/9789240045989eng.pdf).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1648,20 +1648,20 @@ Suggested time: 135 minutes
 - **C.** Offer advice on sleep without assessing immediate mother-infant safety
 - **D.** Ask family to supervise symptoms alone until one month has passed
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Urgent specialist review within 4 hours and immediate safety care**
 
-- **A.** Galat: Routine visit tak wait severe acute psychiatric illness ko delay karega.
-- **B.** Sahi: Sudden delusions aur disorganized behaviour postpartum psychosis suggest karte hain. Immediate safety aur NICE four-hour specialist assessment target apply hota hai. Agar immediate danger ho toh emergency services use karte hain.
-- **C.** Galat: Sleep advice alone safety assessment aur specialist care replace nahi kar sakti.
-- **D.** Galat: Family support valuable hai, par acute psychosis specialist emergency hai.
+- **A.** Incorrect: New delusions and severe behavioral changes after birth require urgent mental health assessment rather than routine screening.
+- **B.** Correct: Suspected postpartum psychosis requires immediate attention to mother-infant safety and specialist mental health assessment within four hours under NICE guidance.
+- **C.** Incorrect: Sleep advice alone is insufficient and overlooks immediate safety risk.
+- **D.** Incorrect: Families should not be left to manage possible postpartum psychosis alone without urgent clinical support.
 
-**Exam clue:** Suspected postpartum psychosis requires immediate safety and urgent specialist review.
+**Exam clue:** Suspected postpartum psychosis is a psychiatric emergency requiring immediate safety care and urgent specialist review.
 
 **Academic references:** [NICE CG192 antenatal and postnatal mental health](https://www.nice.org.uk/guidance/cg192/chapter/1-Recommendations) · [NICE NG194 postnatal care](https://www.nice.org.uk/guidance/ng194/chapter/recommendations).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1677,20 +1677,20 @@ Suggested time: 135 minutes
 - **C.** Diagnose a new pregnancy solely from the current uterine size
 - **D.** Consider the prolonged blood-stained discharge proof of normal recovery
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Evaluate for delayed involution, retained tissue and possible infection**
 
-- **A.** Sahi: Expected shrinking delay hona subinvolution suggest karta hai. Retained tissue ya infection contributors ho sakte hain. Bleeding history, examination aur indicated investigations arrange karte hain.
-- **B.** Galat: Lactation relevant hai, lekin main findings uterine recovery se related hain.
-- **C.** Galat: Fundal size alone pregnancy confirm nahi karta. Current postpartum causes assess karna zaroori hai.
-- **D.** Galat: Larger-than-expected uterus and prolonged blood-stained discharge normal recovery proof nahi hain.
+- **A.** Correct: A uterus larger than expected with persistent blood-stained discharge may indicate delayed involution, retained tissue or infection; assess findings and arrange appropriate review.
+- **B.** Incorrect: Lactation history may contribute to general assessment but cannot replace evaluation of uterine symptoms.
+- **C.** Incorrect: Uterine size alone cannot diagnose a new pregnancy.
+- **D.** Incorrect: Prolonged bloody discharge is not proof of uncomplicated recovery.
 
-**Exam clue:** Delayed uterine recovery plus persistent discharge needs evaluation.
+**Exam clue:** Consider subinvolution, retained tissue and infection when uterine recovery is delayed.
 
 **Academic references:** [OpenStax postpartum haemorrhage](https://openstax.org/books/maternal-newborn-nursing/pages/21-2-postpartum-hemorrhage) · [NICE NG194 postnatal care](https://www.nice.org.uk/guidance/ng194/chapter/recommendations).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1706,20 +1706,20 @@ Suggested time: 135 minutes
 - **C.** Discharge from follow-up because the superficial wound has healed
 - **D.** Refer for a specialist pelvic floor and bowel-function evaluation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Refer for a specialist pelvic floor and bowel-function evaluation**
 
-- **A.** Galat: Skin care helpful ho sakti hai, par functional symptoms ko directly address nahi karti.
-- **B.** Galat: Fibre permanently remove karna constipation aur nutritional problems create kar sakta hai. Bowel plan individualized hona chahiye.
-- **C.** Galat: Wound closure ka matlab complete continence recovery nahi hota.
-- **D.** Sahi: Anal sphincter ki function skin closure se confirm nahi hoti. Urgency aur leakage persistent injury ya pelvic floor dysfunction indicate kar sakte hain. Specialist assessment and rehabilitation needed hai.
+- **A.** Incorrect: Local treatment of healed skin would not assess ongoing bowel-control problems.
+- **B.** Incorrect: Indefinite fiber restriction is not an appropriate universal response to continence symptoms.
+- **C.** Incorrect: Superficial wound healing does not guarantee restoration of sphincter and pelvic-floor function.
+- **D.** Correct: Refer for specialist evaluation of bowel function, continence and pelvic-floor rehabilitation when symptoms persist after OASI repair.
 
-**Exam clue:** A healed wound does not establish recovery of continence.
+**Exam clue:** Persistent fecal urgency or leakage after OASI needs functional specialist assessment.
 
 **Academic references:** [RCOG obstetric anal sphincter injury](https://www.rcog.org.uk/for-the-public/perineal-tears-and-episiotomies-in-childbirth/third-and-fourth-degree-tears-oasi/) · [NICE NG194 postnatal care](https://www.nice.org.uk/guidance/ng194/chapter/recommendations).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1735,20 +1735,20 @@ Suggested time: 135 minutes
 - **C.** Arrange urgent maternal assessment and support safe infant care during referral
 - **D.** Advise rest without arranging transport or a referral
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Arrange urgent maternal assessment and support safe infant care during referral**
 
-- **A.** Galat: Healthy baby ka assessment maternal danger signs ko ignore karne ka reason nahi hai.
-- **B.** Galat: Next visit tak wait infection progression ka risk badha sakta hai.
-- **C.** Sahi: Fever, chills aur pelvic pain serious maternal infection indicate kar sakte hain. Transport access problem ko actively address karte hain aur newborn ki safe care arrange karte hain. Infant well hona maternal risk ko reduce nahi karta.
-- **D.** Galat: Rest supportive ho sakta hai, definitive assessment ka substitute nahi hai.
+- **A.** Incorrect: A well newborn does not make maternal fever and worsening pelvic pain less urgent.
+- **B.** Incorrect: Delaying evaluation risks deterioration from postpartum infection or sepsis.
+- **C.** Correct: Arrange urgent maternal assessment and help coordinate transport and safe care for the newborn while the mother is evaluated.
+- **D.** Incorrect: Rest without practical referral does not address potential maternal infection.
 
-**Exam clue:** Postnatal contacts must respond to the mother's emergency independently of infant findings.
+**Exam clue:** Postpartum maternal infection warning signs require urgent referral and practical support.
 
 **Academic references:** [NICE NG194 postnatal care](https://www.nice.org.uk/guidance/ng194/chapter/recommendations) · [OpenStax postpartum nursing care](https://openstax.org/books/maternal-newborn-nursing/pages/20-3-nursing-care-during-the-postpartum-period).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1766,20 +1766,20 @@ Suggested time: 135 minutes
 - **C.** Maternal hyperemesis alone
 - **D.** Isolated placenta praevia
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Umbilical cord entanglement**
 
-- **A.** Sahi: Monoamniotic twins same fluid sac mein hote hain aur unke cords ke beech membrane barrier nahi hota. Isse entanglement ka specific risk hota hai.
-- **B.** Galat: Cervical ectropion cervical surface change hai, fetal cord complication nahi.
-- **C.** Galat: Hyperemesis multiple pregnancy mein ho sakta hai, par single sac ka characteristic fetal complication nahi hai.
-- **D.** Galat: Placenta praevia placental location problem hai. Shared sac ka defining specific risk nahi hai.
+- **A.** Correct: Twins sharing one amniotic sac can have their umbilical cords become entangled because no membrane separates them, requiring specialist monitoring.
+- **B.** Incorrect: Cervical ectropion is a maternal cervical finding and not a unique fetal complication of a shared sac.
+- **C.** Incorrect: Maternal nausea may occur in multiple pregnancy but is not the particular fetal risk here.
+- **D.** Incorrect: Placenta previa can affect pregnancy but does not define the additional risk of a shared amniotic sac.
 
-**Exam clue:** A shared sac permits cord entanglement.
+**Exam clue:** Monoamniotic twins are at risk of umbilical cord entanglement.
 
 **Academic references:** [NICE NG137 twin and triplet pregnancy](https://www.nice.org.uk/guidance/ng137/chapter/Recommendations) · [NICE NG137 rationale and impact](https://www.nice.org.uk/guidance/ng137/chapter/Rationale-and-impact).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1795,20 +1795,20 @@ Suggested time: 135 minutes
 - **C.** Separate maternal urinary tracts
 - **D.** Placental vascular anastomoses
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Placental vascular anastomoses**
 
-- **A.** Galat: Fetal sex difference alone vascular connections explain nahi karta.
-- **B.** Galat: Pelvic outlet labour passage hai. Isse fetal blood transfer develop nahi hota.
-- **C.** Galat: Maternal urinary tract twins ki placental circulation connect nahi karta.
-- **D.** Sahi: Shared placenta ke vessels mein fetal circulations ke beech connections ho sakte hain. Unequal flow TTTS ka underlying mechanism hai.
+- **A.** Incorrect: TTTS can occur irrespective of a difference in fetal sex; the mechanism is shared placental vessels.
+- **B.** Incorrect: A shared maternal pelvis does not allow direct blood transfer between fetuses.
+- **C.** Incorrect: Maternal urinary anatomy is not the cause of fetal blood-flow imbalance.
+- **D.** Correct: Placental vascular connections in a shared monochorionic placenta can permit chronic unbalanced blood flow between twins.
 
-**Exam clue:** TTTS depends on placental vascular connections.
+**Exam clue:** TTTS arises through communicating placental fetal blood vessels.
 
 **Academic references:** [NICE NG137 twin and triplet pregnancy](https://www.nice.org.uk/guidance/ng137/chapter/Recommendations) · [NICE NG137 rationale and impact](https://www.nice.org.uk/guidance/ng137/chapter/Rationale-and-impact).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1824,20 +1824,20 @@ Suggested time: 135 minutes
 - **C.** Deepest vertical pocket
 - **D.** Femur length
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Deepest vertical pocket**
 
-- **A.** Galat: BPD fetal head ke width ka biometric measure hai.
-- **B.** Galat: CRL early fetal length aur pregnancy dating mein useful hai.
-- **C.** Sahi: DVP sac ke fluid pocket ki deepest vertical depth measure karta hai. Twin pregnancy mein each sac alag assess karte hain.
-- **D.** Galat: Femur length fetal long bone growth estimate karta hai, fluid pocket nahi.
+- **A.** Incorrect: Biparietal diameter measures fetal head width, not amniotic fluid volume.
+- **B.** Incorrect: Crown-rump length estimates early fetal size and gestation.
+- **C.** Correct: The deepest vertical pocket measures the largest vertical amniotic fluid pocket in each sac to assess fluid distribution.
+- **D.** Incorrect: Femur length measures fetal bone size rather than amniotic fluid depth.
 
-**Exam clue:** DVP is a fluid measure, not fetal biometry.
+**Exam clue:** Measure each sac's deepest vertical pocket to assess amniotic fluid.
 
 **Academic references:** [NICE NG137 twin and triplet pregnancy](https://www.nice.org.uk/guidance/ng137/chapter/Recommendations) · [NICE NG137 rationale and impact](https://www.nice.org.uk/guidance/ng137/chapter/Rationale-and-impact).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1853,20 +1853,20 @@ Suggested time: 135 minutes
 - **C.** A uterine pressure recorder alone
 - **D.** Single-channel fetal cardiotocograph
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Dual-channel cardiotocograph**
 
-- **A.** Galat: Pulse oximeter maternal saturation aur pulse measure karta hai, independent fetal rates nahi.
-- **B.** Sahi: Dual-channel monitor dono fetal hearts simultaneously trace karta hai. Team each trace ki identity confirm karti hai.
-- **C.** Galat: Uterine pressure recorder contractions assess karta hai. Dono fetal hearts record nahi karta.
-- **D.** Galat: One fetal channel dono hearts ko simultaneous separately record nahi kar sakta.
+- **A.** Incorrect: Maternal pulse oximetry does not record two independent fetal heart rates.
+- **B.** Correct: A dual-channel CTG can record both fetal heart rates simultaneously, with verification that each channel corresponds to the correct fetus.
+- **C.** Incorrect: A uterine pressure recorder measures uterine activity, not fetal heart rates.
+- **D.** Incorrect: A single-channel fetal CTG cannot reliably monitor both twins simultaneously as specified.
 
-**Exam clue:** Dual-channel CTG enables concurrent recording.
+**Exam clue:** Dual-channel CTG supports simultaneous twin fetal heart monitoring.
 
 **Academic references:** [NICE NG137 twin and triplet pregnancy](https://www.nice.org.uk/guidance/ng137/chapter/Recommendations) · [NICE NG137 rationale and impact](https://www.nice.org.uk/guidance/ng137/chapter/Rationale-and-impact).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1882,20 +1882,20 @@ Suggested time: 135 minutes
 - **C.** Full blood count
 - **D.** Maternal blood culture
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Full blood count**
 
-- **A.** Galat: D-dimer coagulation marker hai. Anaemia identify nahi karta.
-- **B.** Galat: Amylase pancreas-related assessment mein use hota hai. Haemoglobin direct measure nahi karta.
-- **C.** Sahi: Full blood count haemoglobin aur red cell indices measure karta hai. Multiple pregnancy mein anaemia early detect karne ke liye additional test useful hai.
-- **D.** Galat: Blood culture suspected bloodstream infection assess karta hai, routine anaemia screen nahi.
+- **A.** Incorrect: D-dimer is used in selected clot-related evaluations, not routine anemia screening in this context.
+- **B.** Incorrect: Serum amylase is mainly assessed for pancreatic or other specific conditions.
+- **C.** Correct: NICE recommends a full blood count at 20–24 weeks in multiple pregnancy to identify those who may need earlier iron or folate support, in addition to booking assessment.
+- **D.** Incorrect: Maternal blood culture is used when infection is suspected, not for routine nutrition-related anemia screening.
 
-**Exam clue:** A multiple pregnancy requires additional anaemia surveillance.
+**Exam clue:** Multiple pregnancy: additional full blood count at 20–24 weeks under NICE.
 
 **Academic references:** [NICE NG137 twin and triplet pregnancy](https://www.nice.org.uk/guidance/ng137/chapter/Recommendations) · [NICE NG137 rationale and impact](https://www.nice.org.uk/guidance/ng137/chapter/Rationale-and-impact).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1911,20 +1911,20 @@ Suggested time: 135 minutes
 - **C.** Transplacental renal artery pressure
 - **D.** Transient respiratory airway pressure
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Twin reversed arterial perfusion**
 
-- **A.** Galat: Atrial pacing cardiac device therapy related phrase hai. TRAP fetal diagnosis ka expansion nahi.
-- **B.** Sahi: Twin reversed arterial perfusion ek rare monochorionic complication hai jahan anomalous co-twin reverse vascular flow receive kar sakta hai. Specialist follow-up chahiye.
-- **C.** Galat: Renal artery pressure kidney circulation se related ho sakta hai, named sequence nahi.
-- **D.** Galat: Airway pressure respiratory support se related hai, fetal twin circulation nahi.
+- **A.** Incorrect: The acronym does not refer to repeated atrial pacing.
+- **B.** Correct: TRAP stands for twin reversed arterial perfusion, a rare complication of shared placental circulation in which a pump twin supplies an abnormally developed twin.
+- **C.** Incorrect: Maternal placental renal pressure is not the meaning of TRAP.
+- **D.** Incorrect: Transient airway pressure is unrelated to this fetal medicine condition.
 
-**Exam clue:** TRAP refers to reversed arterial perfusion.
+**Exam clue:** TRAP means twin reversed arterial perfusion.
 
 **Academic references:** [NICE NG137 twin and triplet pregnancy](https://www.nice.org.uk/guidance/ng137/chapter/Recommendations) · [NICE NG137 rationale and impact](https://www.nice.org.uk/guidance/ng137/chapter/Rationale-and-impact).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1940,20 +1940,20 @@ Suggested time: 135 minutes
 - **C.** An unsupported clinician without access to specialist referral
 - **D.** A general appointment-management team without clinical expertise
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. A multidisciplinary team experienced in multiple pregnancy**
 
-- **A.** Sahi: Multiple pregnancy mein obstetric, midwifery aur ultrasound expertise needed hoti hai. Experienced core team individualized surveillance coordinate karti hai.
-- **B.** Galat: Neonatal team postpartum important hai, par antenatal surveillance birth se pehle start hoti hai.
-- **C.** Galat: Referral access complex multiple pregnancy mein essential hai. Unsupported single provider sufficient care guarantee nahi karta.
-- **D.** Galat: Administrative support appointments manage kar sakta hai, specialist clinical pathway independently nahi.
+- **A.** Correct: NICE advises coordinated care from a multidisciplinary team with expertise in multiple pregnancy, including appropriate specialist referral.
+- **B.** Incorrect: Starting specialist support only after delivery misses antenatal needs.
+- **C.** Incorrect: Complex multiple pregnancy care requires access to suitable clinical expertise and referral.
+- **D.** Incorrect: Scheduling staff can support coordination but do not replace a specialist clinical team.
 
-**Exam clue:** Multiple-pregnancy care depends on coordinated specialist expertise.
+**Exam clue:** Multiple pregnancy requires coordination by an experienced multidisciplinary obstetric team.
 
 **Academic references:** [NICE NG137 twin and triplet pregnancy](https://www.nice.org.uk/guidance/ng137/chapter/Recommendations) · [NICE NG137 rationale and impact](https://www.nice.org.uk/guidance/ng137/chapter/Rationale-and-impact).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1969,20 +1969,20 @@ Suggested time: 135 minutes
 - **C.** A single combined average weight
 - **D.** Persistent mapped labels for each fetus
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Persistent mapped labels for each fetus**
 
-- **A.** Galat: Unlabeled image se future clinician ko kaunsa measurement kis fetus ka hai samajhna mushkil hota hai.
-- **B.** Galat: Maternal body weight fetal identity establish nahi karta.
-- **C.** Galat: Combined average individual growth problem hide kar sakta hai.
-- **D.** Sahi: A aur B jaise consistent mapped labels follow-up scans mein individual trend track karne mein help karte hain. Identity position aur agreed scan mapping se maintain karte hain.
+- **A.** Incorrect: One unlabeled image does not allow reliable association of each fetus with its earlier measurements.
+- **B.** Incorrect: Maternal weight does not identify fetal positions or separate measurements.
+- **C.** Incorrect: A combined fetal weight can hide individual growth restriction or discordance.
+- **D.** Correct: Consistent fetus-specific labels and mapped positions help clinicians match serial imaging accurately across visits.
 
-**Exam clue:** Keep fetal identities consistent across serial ultrasound records.
+**Exam clue:** Use persistent mapped fetal labels to distinguish twins on serial scans.
 
 **Academic references:** [NICE NG137 twin and triplet pregnancy](https://www.nice.org.uk/guidance/ng137/chapter/Recommendations) · [NICE NG137 rationale and impact](https://www.nice.org.uk/guidance/ng137/chapter/Rationale-and-impact).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -1998,20 +1998,20 @@ Suggested time: 135 minutes
 - **C.** 42 days
 - **D.** 56 days
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. 14 days**
 
-- **A.** Galat: Four-week interval monochorionic TTTS screening ke liye too long hai.
-- **B.** Sahi: NICE monochorionic pregnancies mein 16 weeks se birth tak fortnightly ultrasound surveillance recommend karta hai. Abnormal findings par monitoring aur frequent ho sakti hai.
-- **C.** Galat: Six-week interval rapidly evolving discordance miss kar sakta hai.
-- **D.** Galat: Eight-week interval named monitoring recommendation se kaafi zyada hai.
+- **A.** Incorrect: Four-week intervals exceed the specified routine surveillance interval from 16 weeks in monochorionic twins.
+- **B.** Correct: NICE recommends ultrasound monitoring for feto-fetal transfusion syndrome at least every 14 days from 16 weeks in monochorionic pregnancy.
+- **C.** Incorrect: 42 days is longer than the given monitoring interval.
+- **D.** Incorrect: 56 days would delay detection of an evolving shared-placental complication.
 
-**Exam clue:** Monochorionic surveillance starts at 16 weeks and is fortnightly.
+**Exam clue:** Monochorionic twins require TTTS ultrasound surveillance every 14 days from 16 weeks.
 
 **Academic references:** [NICE NG137 twin and triplet pregnancy](https://www.nice.org.uk/guidance/ng137/chapter/Recommendations) · [NICE NG137 rationale and impact](https://www.nice.org.uk/guidance/ng137/chapter/Rationale-and-impact).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2027,20 +2027,20 @@ Suggested time: 135 minutes
 - **C.** 20%
 - **D.** 25%
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. 20%**
 
-- **A.** Galat: 16 percent correct difference-to-larger ratio se match nahi karta.
-- **B.** Galat: 12.5 percent mein denominator aur difference ka correct ratio use nahi hua hai.
-- **C.** Sahi: Difference 320 g hai. Larger 1600 se divide karke 100 multiply karo, toh 20 percent milta hai.
-- **D.** Galat: 25 percent smaller twin 1280 ko denominator banane par aata hai. Named formula larger use karta hai.
+- **A.** Incorrect: 16% does not result from dividing the weight difference by the larger twin's weight.
+- **B.** Incorrect: 12.5% is not the stated calculation with these values.
+- **C.** Correct: Difference = 1,600 − 1,280 = 320 g. Divide by 1,600 and multiply by 100 = 20% discordance.
+- **D.** Incorrect: 25% uses the smaller twin as denominator, rather than the larger twin specified by NICE.
 
-**Exam clue:** (1,600 − 1,280) ÷ 1,600 × 100 = 20%.
+**Exam clue:** Twin weight discordance = (larger − smaller) / larger × 100.
 
 **Academic references:** [NICE NG137 twin and triplet pregnancy](https://www.nice.org.uk/guidance/ng137/chapter/Recommendations) · [NICE NG137 rationale and impact](https://www.nice.org.uk/guidance/ng137/chapter/Rationale-and-impact).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2056,20 +2056,20 @@ Suggested time: 135 minutes
 - **C.** 34 weeks
 - **D.** 37 weeks
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. 37 weeks**
 
-- **A.** Galat: 41 weeks tak planned delay uncomplicated DCDA guidance se consistent nahi hai.
-- **B.** Galat: 39 weeks singleton pregnancy planning ka familiar time hai, but named twin recommendation earlier hai.
-- **C.** Galat: 34 weeks uncomplicated DCDA ke liye routine plan nahi hai. Earlier birth clinical indications par ho sakta hai.
-- **D.** Sahi: NICE uncomplicated DCDA twins mein 37 weeks par planned birth offer karta hai. Individual complications timing change kar sakti hain.
+- **A.** Incorrect: Waiting until 41 weeks is not the routine NICE timing for uncomplicated dichorionic diamniotic twins.
+- **B.** Incorrect: 39 weeks is later than the specified planned birth timing.
+- **C.** Incorrect: 34 weeks is earlier than the usual recommendation for an uncomplicated DCDA pregnancy.
+- **D.** Correct: NICE generally recommends offering planned birth at 37 weeks in uncomplicated dichorionic diamniotic twin pregnancies, with appropriate clinical review and shared decisions.
 
-**Exam clue:** The named routine DCDA planned birth week is 37.
+**Exam clue:** Uncomplicated DCDA twins: planned birth at 37 weeks under NICE NG137.
 
 **Academic references:** [NICE NG137 twin and triplet pregnancy](https://www.nice.org.uk/guidance/ng137/chapter/Recommendations) · [NICE NG137 rationale and impact](https://www.nice.org.uk/guidance/ng137/chapter/Rationale-and-impact).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2085,20 +2085,20 @@ Suggested time: 135 minutes
 - **C.** 37+0 to 38+6 weeks
 - **D.** 39+0 to 40+6 weeks
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. 32+0 to 33+6 weeks**
 
-- **A.** Sahi: Monoamniotic twins ke additional fetal risks ke karan NICE 32+0 se 33+6 weeks ka planned birth window recommend karta hai. Prematurity preparation and individualized discussion zaroori hai.
-- **B.** Galat: 34 se 35+6 weeks named recommended window ke baad hai.
-- **C.** Galat: 37 se 38+6 weeks shared sac twins ke liye routine timing nahi hai.
-- **D.** Galat: 39 se 40+6 weeks tak delay shared amnion risks ko unnecessarily extend kar sakta hai.
+- **A.** Correct: NICE recommends planned birth between 32+0 and 33+6 weeks for uncomplicated monochorionic monoamniotic twins, with specialist preparation and informed discussion.
+- **B.** Incorrect: 34+0 to 35+6 weeks is later than the specified window for uncomplicated monoamniotic twins.
+- **C.** Incorrect: 37+0 to 38+6 weeks is not the named recommendation for this higher-risk twin type.
+- **D.** Incorrect: 39+0 to 40+6 weeks would extend well beyond the recommended window.
 
-**Exam clue:** Shared amnion changes the planned birth window.
+**Exam clue:** Uncomplicated MCMA twins: planned birth from 32+0 to 33+6 weeks under NICE.
 
 **Academic references:** [NICE NG137 twin and triplet pregnancy](https://www.nice.org.uk/guidance/ng137/chapter/Recommendations) · [NICE NG137 rationale and impact](https://www.nice.org.uk/guidance/ng137/chapter/Rationale-and-impact).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2114,20 +2114,20 @@ Suggested time: 135 minutes
 - **C.** Routine intramuscular ergometrine
 - **D.** Vaginal progesterone
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Vaginal progesterone**
 
-- **A.** Galat: TXA bleeding treatment mein use hota hai. Short cervix se preterm birth risk reduce karne wala drug nahi.
-- **B.** Galat: 22 weeks induction prevention nahi hai. Individual assessment ke baad appropriate risk reduction plan chahiye.
-- **C.** Galat: Ergometrine strong uterotonic hai aur antenatal preterm prevention treatment nahi hai.
-- **D.** Sahi: NICE twin pregnancy mein short cervix 25 mm ya kam ho toh vaginal progesterone discuss aur offer karta hai. 23 mm threshold meet karta hai.
+- **A.** Incorrect: TXA is an antifibrinolytic for bleeding-related indications and does not prevent preterm birth from a short cervix.
+- **B.** Incorrect: Induction at 22 weeks is not a preventive strategy for an otherwise stable twin pregnancy.
+- **C.** Incorrect: Ergometrine is a uterotonic used for specific postpartum bleeding indications, not this antenatal prevention.
+- **D.** Correct: NICE recommends discussing and offering vaginal progesterone in eligible twin or triplet pregnancies with cervical length of 25 mm or less, including incidental findings at 20–24 weeks; review with the prescriber.
 
-**Exam clue:** Named twin guidance supports vaginal progesterone for a short cervix.
+**Exam clue:** A cervical length of 23 mm in the stated twin scenario is within the NICE vaginal progesterone criterion.
 
 **Academic references:** [NICE NG137 twin and triplet pregnancy](https://www.nice.org.uk/guidance/ng137/chapter/Recommendations) · [NICE NG137 rationale and impact](https://www.nice.org.uk/guidance/ng137/chapter/Rationale-and-impact).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2143,20 +2143,20 @@ Suggested time: 135 minutes
 - **C.** Transfer to routine singleton follow-up for the rest of pregnancy
 - **D.** End specialist follow-up because recommended birth timing was declined
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Weekly specialist appointments with serial fluid and umbilical Doppler assessment**
 
-- **A.** Sahi: NICE recommended timing decline karne par weekly specialist appointments aur each visit ultrasound fluid aur Doppler assessment offer karta hai. Serial growth scans bhi continue karte hain.
-- **B.** Galat: Consent ke bagair surgery arrange karna appropriate nahi. Shared decision aur safety plan maintain karte hain.
-- **C.** Galat: Singleton pathway twin-specific risks ko adequately monitor nahi karta.
-- **D.** Galat: Declining birth timing does not mean declining care. Continued monitoring important hai.
+- **A.** Correct: If planned birth is declined after informed counseling, NICE advises weekly specialist review with appropriate ultrasound and umbilical artery Doppler monitoring alongside growth surveillance.
+- **B.** Incorrect: Caesarean birth should not be booked without the woman's informed choice solely because she declines the recommended timing.
+- **C.** Incorrect: Routine singleton follow-up does not account for ongoing twin-specific risks.
+- **D.** Incorrect: Declining a recommendation does not mean the patient should lose access to specialist care.
 
-**Exam clue:** Respect informed decisions while arranging intensified surveillance.
+**Exam clue:** Respect informed decline and offer enhanced specialist surveillance.
 
 **Academic references:** [NICE NG137 twin and triplet pregnancy](https://www.nice.org.uk/guidance/ng137/chapter/Recommendations) · [NICE NG137 rationale and impact](https://www.nice.org.uk/guidance/ng137/chapter/Rationale-and-impact).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2172,20 +2172,20 @@ Suggested time: 135 minutes
 - **C.** Remove a fetal transducer permanently because the rates are identical
 - **D.** Record fetal wellbeing as normal solely because both rates match
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Confirm both fetal heart locations and compare with maternal pulse**
 
-- **A.** Galat: Average karne se fetus-specific compromise hide ho sakta hai.
-- **B.** Sahi: Ek hi fetal heart dono channels par capture ho sakta hai ya maternal rate mistaken ho sakta hai. Location and maternal pulse confirm karke independent signals ensure karo.
-- **C.** Galat: Transducer remove karne se second fetus ka monitoring loss ho jayega.
-- **D.** Galat: Identical rates signal duplication ka possibility rakhte hain. Wellbeing prove nahi hoti.
+- **A.** Incorrect: Averaging the rates conceals whether both fetuses are independently monitored.
+- **B.** Correct: Identical rates may reflect recording the same fetus twice or maternal pulse. Verify fetal locations, independent transducer positions and maternal pulse before interpretation.
+- **C.** Incorrect: Removing a channel prevents appropriate ongoing assessment of both fetuses.
+- **D.** Incorrect: Identical tracings alone do not prove both twins are well.
 
-**Exam clue:** Verify signal identity before interpreting twin tracings.
+**Exam clue:** Verify separate fetal and maternal heart signals when twin tracings are similar.
 
 **Academic references:** [NICE NG137 twin and triplet pregnancy](https://www.nice.org.uk/guidance/ng137/chapter/Recommendations) · [NICE NG137 rationale and impact](https://www.nice.org.uk/guidance/ng137/chapter/Rationale-and-impact).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2201,20 +2201,20 @@ Suggested time: 135 minutes
 - **C.** Both planned vaginal birth and planned caesarean as reasonable choices
 - **D.** Recommend mandatory caesarean
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Both planned vaginal birth and planned caesarean as reasonable choices**
 
-- **A.** Galat: Vaginal birth compulsory nahi hai. Informed choice respect karna chahiye.
-- **B.** Galat: Before labour counselling se woman risks aur options weigh kar sakti hai.
-- **C.** Sahi: Named criteria meet hone par NICE planned vaginal aur caesarean dono safe choices discuss karta hai. Individual preference aur possibility of intrapartum change explain karte hain.
-- **D.** Galat: Twin pregnancy alone caesarean mandatory nahi banati jab criteria meet hain.
+- **A.** Incorrect: Vaginal birth is not mandatory when both delivery options can be reasonable for the specified criteria.
+- **B.** Incorrect: Prebirth counseling supports informed choice and preparation before active labor.
+- **C.** Correct: In this uncomplicated situation beyond 32 weeks with a cephalic first twin and no significant discordance or contraindication, NICE considers planned vaginal and planned caesarean birth both reasonable; discuss risks and preferences.
+- **D.** Incorrect: Caesarean is not automatically mandatory under the stated low-complication criteria.
 
-**Exam clue:** With suitable clinical criteria, twin mode of birth is a shared decision.
+**Exam clue:** When specified criteria are met, discuss both vaginal and caesarean planned twin birth options.
 
 **Academic references:** [NICE NG137 twin and triplet pregnancy](https://www.nice.org.uk/guidance/ng137/chapter/Recommendations) · [NICE NG137 rationale and impact](https://www.nice.org.uk/guidance/ng137/chapter/Rationale-and-impact).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2230,20 +2230,20 @@ Suggested time: 135 minutes
 - **C.** Refer to a tertiary fetal medicine centre for selective growth restriction assessment
 - **D.** Continue routine scans with no specialist growth restriction review
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Refer to a tertiary fetal medicine centre for selective growth restriction assessment**
 
-- **A.** Galat: Immediate birth automatically indicated nahi hai sirf EFW se. Specialist surveillance and overall wellbeing decide karte hain.
-- **B.** Galat: Maternal fundal height each twin ki growth distinguish nahi kar sakti.
-- **C.** Sahi: Difference 480 g ko 1600 se divide karne par 30 percent discordance milta hai. Saath mein smaller fetus 10th centile se neeche hai, isliye tertiary referral criteria meet hote hain. Birth timing specialist evaluation par depend karegi.
-- **D.** Galat: Routine scans insufficient hain kyunki combined criteria meet hain.
+- **A.** Incorrect: Weight difference alone does not dictate immediate birth; fetal medicine assessment considers gestation, Dopplers and wellbeing.
+- **B.** Incorrect: Maternal fundal height is not a substitute for individual fetal growth ultrasound assessment in twins.
+- **C.** Correct: Weight discordance = (1,600 − 1,120)/1,600 × 100 = 30%, and the smaller twin is below the 10th centile; these meet NICE criteria for tertiary fetal medicine referral for selective growth restriction assessment.
+- **D.** Incorrect: A 30% discordance with one twin below the 10th centile warrants specialist review rather than routine scans alone.
 
-**Exam clue:** Discordance at least 25% plus an EFW below the 10th centile warrants referral.
+**Exam clue:** Dichorionic twins with at least 25% discordance and one EFW below the 10th centile need tertiary referral.
 
 **Academic references:** [NICE NG137 twin and triplet pregnancy](https://www.nice.org.uk/guidance/ng137/chapter/Recommendations) · [NICE NG137 rationale and impact](https://www.nice.org.uk/guidance/ng137/chapter/Rationale-and-impact).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2259,20 +2259,20 @@ Suggested time: 135 minutes
 - **C.** Classify from fluid measurements alone as fetal growth restriction
 - **D.** Arrange tertiary fetal medicine referral for the diagnostic pattern
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Arrange tertiary fetal medicine referral for the diagnostic pattern**
 
-- **A.** Galat: Average opposing abnormal fluid volumes ko hide karega. Sac-specific DVP important hai.
-- **B.** Galat: Dono sacs low hona TTTS criterion nahi hai. Donor-recipient fluid discrepancy present hai.
-- **C.** Galat: Growth restriction EFW data se evaluate hoti hai. Yeh marked fluid discordance named TTTS criteria meet karta hai.
-- **D.** Sahi: 22 weeks par one DVP less than 2 aur other greater than 10 cm TTTS diagnostic criteria meet karte hain. Prompt specialist referral indicated hai.
+- **A.** Incorrect: Averaging each sac's fluid pocket can hide the marked imbalance that identifies TTTS.
+- **B.** Incorrect: TTTS involves differing fluid levels; waiting for both sacs to have little fluid misunderstands the pattern.
+- **C.** Incorrect: Fluid imbalance in a monochorionic pregnancy needs assessment for feto-fetal transfusion rather than automatic growth restriction classification.
+- **D.** Correct: At 22 weeks, one sac has DVP below 2 cm and the other above 10 cm; this meets the NICE pattern requiring tertiary fetal medicine referral.
 
-**Exam clue:** Use the gestation-specific DVP thresholds for each sac.
+**Exam clue:** Monochorionic twins with DVP below 2 cm and above 10 cm after 20 weeks warrant specialist TTTS referral.
 
 **Academic references:** [NICE NG137 twin and triplet pregnancy](https://www.nice.org.uk/guidance/ng137/chapter/Recommendations) · [NICE NG137 rationale and impact](https://www.nice.org.uk/guidance/ng137/chapter/Rationale-and-impact).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2288,20 +2288,20 @@ Suggested time: 135 minutes
 - **C.** Serial ultrasound grading of placental calcification
 - **D.** Maternal fasting insulin measurements
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Weekly ultrasound assessment of fetal MCA-PSV**
 
-- **A.** Sahi: Laser ke baad residual small vascular communications TAPS ka risk de sakte hain. NICE weekly MCA-PSV monitoring recommend karta hai. Similar fluid alone TAPS exclude nahi karta.
-- **B.** Galat: Bishop score induction readiness assess karta hai, fetal anaemia nahi.
-- **C.** Galat: Placental calcification grading fetal blood cell imbalance identify nahi karti.
-- **D.** Galat: Maternal glucose ya insulin monitoring fetal anaemia-polycythaemia detect nahi karti.
+- **A.** Correct: NICE recommends weekly middle cerebral artery peak systolic velocity (MCA-PSV) Doppler after fetoscopic laser treatment for TTTS, to help identify anemia/polycythemia even without major fluid differences.
+- **B.** Incorrect: A Bishop score assesses cervical labor readiness, not fetal anemia.
+- **C.** Incorrect: Placental calcification grading does not identify the characteristic fetal blood-flow changes of TAPS.
+- **D.** Incorrect: Maternal insulin testing cannot detect fetal twin anemia-polycythemia sequence.
 
-**Exam clue:** Post-laser TAPS surveillance uses fetal MCA-PSV.
+**Exam clue:** MCA-PSV surveillance is important after laser treatment of TTTS to detect TAPS.
 
 **Academic references:** [NICE NG137 twin and triplet pregnancy](https://www.nice.org.uk/guidance/ng137/chapter/Recommendations) · [NICE NG137 rationale and impact](https://www.nice.org.uk/guidance/ng137/chapter/Rationale-and-impact).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2317,20 +2317,20 @@ Suggested time: 135 minutes
 - **C.** Discontinuation of fetal monitoring until the next contraction
 - **D.** Deliver the placenta physiologically
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Discuss urgent caesarean birth for the second twin**
 
-- **A.** Galat: Fixed one-hour wait pathology aur inability to expedite vaginal birth ke context mein unsafe delay ho sakta hai.
-- **B.** Sahi: NICE first twin birth ke baad second twin CTG continue karne ko kehta hai. Pathological trace aur timely vaginal birth not possible ho toh urgent caesarean discussion aur preparation zaroori hai.
-- **C.** Galat: Fetal signal concerning hai, monitoring discontinue karne se compromise miss hoga.
-- **D.** Galat: Placental delivery dono babies ke birth ke baad manage hoti hai. Second fetus in utero hone par routine third stage priority nahi hai.
+- **A.** Incorrect: Waiting for a fixed hour can delay necessary delivery of a compromised second twin.
+- **B.** Correct: Under NICE, if second-twin CTG is pathological and vaginal birth cannot be achieved within 20 minutes, urgently discuss caesarean birth with the woman and senior team.
+- **C.** Incorrect: Stopping fetal monitoring would hide ongoing compromise.
+- **D.** Incorrect: The placenta cannot be routinely delivered before the second twin.
 
-**Exam clue:** After the first twin is born, an abnormal second-twin trace with inability to deliver promptly requires urgent escalation.
+**Exam clue:** Pathological second-twin tracing without imminent vaginal birth needs urgent caesarean discussion.
 
 **Academic references:** [NICE NG137 twin and triplet pregnancy](https://www.nice.org.uk/guidance/ng137/chapter/Recommendations) · [NICE NG137 rationale and impact](https://www.nice.org.uk/guidance/ng137/chapter/Rationale-and-impact).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2348,20 +2348,20 @@ Suggested time: 135 minutes
 - **C.** Time from full cervical dilatation until shoulder delivery
 - **D.** Time from rupture of membranes until delivery
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Time from rupture of membranes until delivery**
 
-- **A.** Galat: Implantation se quickening pregnancy development events hain, PPROM latency nahi.
-- **B.** Galat: Placenta delivery se urine void postpartum assessment ka interval hai.
-- **C.** Galat: Fully dilated cervix se birth events second stage relate karte hain, rupture latency nahi.
-- **D.** Sahi: PPROM studies mein latency rupture se delivery tak ka interval describe karta hai. Care team is period mein maternal aur fetal condition closely monitor karti hai.
+- **A.** Incorrect: Implantation and fetal movement mark early pregnancy events, not the interval after the membranes have ruptured.
+- **B.** Incorrect: Placental delivery and first urine passage occur after birth and describe postpartum recovery.
+- **C.** Incorrect: Full dilatation to shoulder delivery describes part of the second stage, not PPROM latency.
+- **D.** Correct: Latency is the time between the membranes breaking and the baby being born. It helps describe how long pregnancy continues after PPROM.
 
-**Exam clue:** Latency is the interval between rupture and birth in this setting.
+**Exam clue:** Remember rupture to birth; latency is an interval, not the gestational age.
 
 **Academic references:** [Prospective PPROM latency study](https://pubmed.ncbi.nlm.nih.gov/28693352/) · [NICE NG25 preterm labour and birth](https://www.nice.org.uk/guidance/ng25/chapter/recommendations).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2377,20 +2377,20 @@ Suggested time: 135 minutes
 - **C.** Increase placental blood vessel diameter
 - **D.** Drain amniotic fluid from the uterine cavity
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Provide cervical support with a suture**
 
-- **A.** Sahi: Cerclage cervix ke around support stitch hota hai. Selected cases mein cervix early open hone ka risk manage karne mein help kar sakta hai.
-- **B.** Galat: Contractions premature birth increase kar sakte hain. Cerclage induction method nahi hai.
-- **C.** Galat: Placental vessel diameter cerclage directly modify nahi karta.
-- **D.** Galat: Amniotic fluid drainage amnioreduction procedure hai, cerclage ka purpose nahi.
+- **A.** Correct: A cerclage places a stitch around the cervix to help it stay closed in a carefully selected pregnancy. The obstetric team assesses timing and suitability.
+- **B.** Incorrect: A cerclage does not start labour; contractions may be a reason to avoid an emergency stitch.
+- **C.** Incorrect: The stitch acts on the cervix, not placental blood vessels.
+- **D.** Incorrect: The purpose is not to drain fluid; exposed membranes require specialist assessment.
 
-**Exam clue:** Cerclage provides mechanical cervical support.
+**Exam clue:** Cerclage means cervical mechanical support.
 
 **Academic references:** [NICE NG25 preterm labour and birth](https://www.nice.org.uk/guidance/ng25/chapter/recommendations) · [NICE QS135 preterm labour and birth](https://www.nice.org.uk/guidance/qs135).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2406,20 +2406,20 @@ Suggested time: 135 minutes
 - **C.** Calcium-channel blocker
 - **D.** Oxytocin-receptor agonist
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Calcium-channel blocker**
 
-- **A.** Galat: Antifibrinolytics clot breakdown kam karte hain, nifedipine ka drug class nahi.
-- **B.** Galat: Beta-lactams bacteria ko target karte hain. Nifedipine antibiotic nahi hai.
-- **C.** Sahi: Nifedipine calcium entry block karke smooth muscle contraction reduce kar sakta hai. Suitable obstetric cases mein clinician tocolysis consider karta hai.
-- **D.** Galat: Oxytocin agonists uterus contraction stimulate karte hain, relaxation nahi.
+- **A.** Incorrect: Antifibrinolytics slow clot breakdown; this is not nifedipine's mechanism.
+- **B.** Incorrect: Beta-lactams treat susceptible bacterial infections, not uterine contractions.
+- **C.** Correct: Nifedipine blocks calcium entry into smooth muscle cells. Reduced uterine muscle contraction can buy time for eligible preterm birth preparation.
+- **D.** Incorrect: An oxytocin agonist increases uterine contractions, opposing the intended effect of tocolysis.
 
-**Exam clue:** Nifedipine is a calcium-channel blocker.
+**Exam clue:** Nifedipine is a calcium-channel blocker; monitoring blood pressure is important.
 
 **Academic references:** [NICE NG25 preterm labour and birth](https://www.nice.org.uk/guidance/ng25/chapter/recommendations) · [NICE QS135 preterm labour and birth](https://www.nice.org.uk/guidance/qs135).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2435,20 +2435,20 @@ Suggested time: 135 minutes
 - **C.** Metronidazole alone
 - **D.** Ciprofloxacin
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Erythromycin**
 
-- **A.** Galat: Co-amoxiclav is specific prophylaxis context mein recommend nahi hai.
-- **B.** Sahi: NICE uncomplicated PPROM prophylaxis ke liye oral erythromycin recommend karta hai. Allergy aur other factors prescriber check karta hai.
-- **C.** Galat: Metronidazole alone named first-choice regimen nahi hai.
-- **D.** Galat: Ciprofloxacin named pregnancy prophylaxis option nahi hai.
+- **A.** Incorrect: Co-amoxiclav is specifically not recommended for PPROM prophylaxis in NG25.
+- **B.** Correct: Erythromycin is the first oral antibiotic choice in the named NICE guidance when suitable. It targets infection prevention while pregnancy is managed after membrane rupture.
+- **C.** Incorrect: Metronidazole alone is not the named first-line PPROM prophylaxis regimen.
+- **D.** Incorrect: Ciprofloxacin is not the standard choice in this guideline.
 
-**Exam clue:** Erythromycin is the named first-line latency antibiotic in NICE NG25.
+**Exam clue:** Separate preventive antibiotics after PPROM from treatment of established infection.
 
 **Academic references:** [NICE NG25 preterm labour and birth](https://www.nice.org.uk/guidance/ng25/chapter/recommendations) · [NICE QS135 preterm labour and birth](https://www.nice.org.uk/guidance/qs135).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2464,20 +2464,20 @@ Suggested time: 135 minutes
 - **C.** Prevention of every neonatal infection
 - **D.** Accelerated cervical closure in the mother
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Reduced risk of cerebral palsy**
 
-- **A.** Galat: Magnesium red cell production increase karne ke liye nahi diya jaata.
-- **B.** Sahi: Magnesium sulfate eligible imminent preterm birth mein developing fetal brain ko protect karne ke liye use hota hai. Cerebral palsy risk reduce ho sakta hai, guarantee nahi.
-- **C.** Galat: Neonatal infection prevention alag measures require karti hai. Magnesium universal protection nahi deta.
-- **D.** Galat: Cervical closure neuroprotection ka target nahi hai.
+- **A.** Incorrect: Magnesium sulfate given for fetal brain protection is not a medicine for increasing red blood cells.
+- **B.** Correct: In selected imminent preterm births, antenatal magnesium helps reduce the chance of cerebral palsy. The nurse monitors maternal respiration, reflexes and other toxicity signs.
+- **C.** Incorrect: Neuroprotection does not prevent all neonatal infections.
+- **D.** Incorrect: Magnesium sulfate for neuroprotection does not physically close the cervix.
 
-**Exam clue:** Antenatal neuroprotection aims to reduce cerebral palsy risk.
+**Exam clue:** The indication here is fetal brain protection, not maternal eclampsia prevention.
 
 **Academic references:** [NICE NG25 preterm labour and birth](https://www.nice.org.uk/guidance/ng25/chapter/recommendations) · [NICE QS135 preterm labour and birth](https://www.nice.org.uk/guidance/qs135).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2493,20 +2493,20 @@ Suggested time: 135 minutes
 - **C.** Oxytocin receptor antagonists
 - **D.** Oxytocin receptor agonists
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Oxytocin receptor antagonists**
 
-- **A.** Galat: Ergot drugs contraction stimulate karte hain. Preterm labour delay ke liye suitable class nahi.
-- **B.** Galat: NICE beta-mimetics ko tocolysis ke liye offer nahi karta.
-- **C.** Sahi: Oxytocin receptor antagonist uterine contraction signal block karta hai. Nifedipine contraindication mein NICE named alternative class hai.
-- **D.** Galat: Agonist receptor stimulate karta hai aur contractions badha sakta hai.
+- **A.** Incorrect: Ergot uterotonics stimulate the uterus and are inappropriate for delaying labour.
+- **B.** Incorrect: NICE advises against offering beta-mimetics as tocolytic treatment.
+- **C.** Correct: An oxytocin receptor antagonist can reduce contraction signalling when nifedipine cannot be used and tocolysis is appropriate.
+- **D.** Incorrect: Oxytocin receptor agonists stimulate uterine activity rather than slowing it.
 
-**Exam clue:** Antagonists, not agonists, reduce oxytocin-mediated contractions.
+**Exam clue:** When nifedipine is unsuitable, NICE offers oxytocin-receptor antagonists in eligible patients.
 
 **Academic references:** [NICE NG25 preterm labour and birth](https://www.nice.org.uk/guidance/ng25/chapter/recommendations) · [NICE QS135 preterm labour and birth](https://www.nice.org.uk/guidance/qs135).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2522,20 +2522,20 @@ Suggested time: 135 minutes
 - **C.** Diabetes education team
 - **D.** Postnatal pelvic floor rehabilitation and follow-up team
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Neonatal intensive care and stabilization team**
 
-- **A.** Sahi: Neonatal team preterm baby ke breathing, temperature aur transfer support ki immediate preparation kar sakti hai. Birth se pehle coordination helpful hai.
-- **B.** Galat: Fetal medicine antenatal assessment manage karta hai, newborn stabilization ke liye neonatal expertise chahiye.
-- **C.** Galat: Diabetes education maternal glucose management support karta hai, immediate newborn respiratory preparation nahi.
-- **D.** Galat: Pelvic rehabilitation later maternal function support karti hai, delivery-room neonatal stabilization nahi.
+- **A.** Correct: The neonatal team can arrange warming, breathing support, equipment and personnel before a very premature infant arrives. Early notification allows a coordinated handover.
+- **B.** Incorrect: A fetal imaging team evaluates antenatal findings but does not replace newborn resuscitation preparation.
+- **C.** Incorrect: Diabetes education addresses glycaemic care, not immediate preterm newborn stabilization.
+- **D.** Incorrect: Pelvic floor rehabilitation takes place after birth and does not provide neonatal respiratory care.
 
-**Exam clue:** Notify neonatal care before anticipated very preterm birth.
+**Exam clue:** Anticipated very preterm birth needs neonatal team preparation before delivery.
 
 **Academic references:** [NICE NG25 preterm labour and birth](https://www.nice.org.uk/guidance/ng25/chapter/recommendations) · [NICE QS135 preterm labour and birth](https://www.nice.org.uk/guidance/qs135).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2551,20 +2551,20 @@ Suggested time: 135 minutes
 - **C.** A fixed 72-hour infusion regardless of when birth occurs
 - **D.** Birth or 24 hours, whichever occurs earlier
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Birth or 24 hours, whichever occurs earlier**
 
-- **A.** Galat: Postpartum visit fetal neuroprotection indication khatam hone ke baad hoti hai.
-- **B.** Galat: Seven days routine safety recommendation ke against prolonged exposure hai.
-- **C.** Galat: 72 hours routine regimen se beyond hai aur unnecessary magnesium exposure de sakta hai.
-- **D.** Sahi: NICE neuroprotection infusion birth ya 24 hours tak continue karta hai, jo pehle ho. Prolonged or repeated use specialist safety guidance follow karta hai.
+- **A.** Incorrect: The postpartum review occurs too late; antenatal neuroprotection has a defined endpoint.
+- **B.** Incorrect: A seven-day course is not the named regimen and may increase maternal exposure.
+- **C.** Incorrect: A routine 72-hour infusion is not the NICE neuroprotection protocol.
+- **D.** Correct: In the specified regimen, stop maintenance at delivery or after 24 hours, whichever occurs first. Monitor for toxicity while it is running.
 
-**Exam clue:** The standard neuroprotection course is time-limited.
+**Exam clue:** Check the indication and stop time rather than extending magnesium automatically.
 
 **Academic references:** [NICE NG25 preterm labour and birth](https://www.nice.org.uk/guidance/ng25/chapter/recommendations) · [NICE QS135 preterm labour and birth](https://www.nice.org.uk/guidance/qs135).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2580,20 +2580,20 @@ Suggested time: 135 minutes
 - **C.** An appropriate oral penicillin regimen
 - **D.** Routine prophylactic co-amoxiclav
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. An appropriate oral penicillin regimen**
 
-- **A.** Galat: Alternative available hone par prophylaxis omit karna automatic decision nahi hai.
-- **B.** Galat: Antifungal antibacterial prophylaxis ko replace nahi karta.
-- **C.** Sahi: NICE erythromycin intolerance ya contraindication mein oral penicillin consider karta hai. Choice aur duration clinician review karta hai.
-- **D.** Galat: Co-amoxiclav PPROM prophylaxis ke liye specific avoid recommendation hai.
+- **A.** Incorrect: Intolerance to the first antibiotic does not mean preventive treatment must be abandoned.
+- **B.** Incorrect: Antifungal monotherapy does not replace bacterial infection prophylaxis.
+- **C.** Correct: NICE permits consideration of an appropriate oral penicillin when erythromycin is unsuitable and allergy status allows. The prescriber should select the regimen.
+- **D.** Incorrect: Co-amoxiclav remains specifically discouraged for PPROM prophylaxis.
 
-**Exam clue:** Consider the named oral penicillin alternative when erythromycin cannot be used.
+**Exam clue:** Check the allergy and the guideline's alternative, rather than substituting any antibiotic.
 
 **Academic references:** [NICE NG25 preterm labour and birth](https://www.nice.org.uk/guidance/ng25/chapter/recommendations) · [NICE QS135 preterm labour and birth](https://www.nice.org.uk/guidance/qs135).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2609,20 +2609,20 @@ Suggested time: 135 minutes
 - **C.** Stop every antibiotic even if an intrapartum indication is present
 - **D.** Begin a new ten-day prophylactic course after birth
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. End latency prophylaxis and review intrapartum indications**
 
-- **A.** Sahi: NICE latency prophylaxis maximum ten days ya established labour tak kehta hai, jo pehle aaye. Intrapartum antibiotics ka indication alag review karte hain.
-- **B.** Galat: Ten days upper limit hai, established labour earlier endpoint hai.
-- **C.** Galat: Latency regimen stop hona required intrapartum antibiotics omit karne ka reason nahi.
-- **D.** Galat: Delivery ke baad same prophylaxis course restart karna recommendation nahi hai.
+- **A.** Correct: The preventive course stops when established labour begins even if ten days have not elapsed. Reassess whether separate antibiotics are indicated during labour.
+- **B.** Incorrect: Ten days is the upper limit, not a mandatory duration regardless of birth status.
+- **C.** Incorrect: A separate intrapartum infection or GBS indication may still require antibiotics.
+- **D.** Incorrect: A fresh ten-day PPROM course after birth does not follow this preventive regimen.
 
-**Exam clue:** End latency prophylaxis at established labour, then review separate intrapartum needs.
+**Exam clue:** NICE PPROM prophylaxis ends at established labour or ten days, whichever comes first.
 
 **Academic references:** [NICE NG25 preterm labour and birth](https://www.nice.org.uk/guidance/ng25/chapter/recommendations) · [NICE QS135 preterm labour and birth](https://www.nice.org.uk/guidance/qs135).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2638,20 +2638,20 @@ Suggested time: 135 minutes
 - **C.** Delay antibiotic assessment until contractions have stopped
 - **D.** Tocolysis is required for all patients at this gestation despite fever
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Infection may contraindicate tocolysis and requires review**
 
-- **A.** Galat: Fever with suspected intrauterine infection discharge safety ka proof nahi hai.
-- **B.** Sahi: Infection mein pregnancy prolong karna mother aur fetus ke liye harmful ho sakta hai. Tocolysis ka appropriateness urgently obstetric team decide kare.
-- **C.** Galat: Infection evaluation aur timely treatment contractions stop hone ka wait nahi karte.
-- **D.** Galat: Named gestational age alone tocolysis mandatory nahi banata. Infection contraindication ho sakti hai.
+- **A.** Incorrect: Fever with possible intrauterine infection requires urgent obstetric assessment, not discharge.
+- **B.** Correct: Possible intrauterine infection may make delaying birth unsafe. The nurse should escalate and the obstetrician reviews infection management and whether tocolysis is contraindicated.
+- **C.** Incorrect: Infection evaluation should not wait until uterine activity stops.
+- **D.** Incorrect: Gestational age alone does not justify tocolysis in the presence of infection concerns.
 
-**Exam clue:** Infection changes whether delaying birth is appropriate.
+**Exam clue:** Rule out reasons that delivery should not be delayed before tocolysis.
 
 **Academic references:** [NICE NG25 preterm labour and birth](https://www.nice.org.uk/guidance/ng25/chapter/recommendations) · [NICE QS135 preterm labour and birth](https://www.nice.org.uk/guidance/qs135).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2667,20 +2667,20 @@ Suggested time: 135 minutes
 - **C.** Transfer logistics without considering membrane or maternal status
 - **D.** Maternal-fetal stability, transport risks and likely benefit
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Maternal-fetal stability, transport risks and likely benefit**
 
-- **A.** Galat: Indefinite tocolysis routine goal nahi hai. Time-limited use selected cases ke liye hai.
-- **B.** Galat: Transfer pregnancy outcome guarantee nahi karta. Labour progress assess karna zaroori hai.
-- **C.** Galat: Rupture status important clinical information hai. Documentation avoid karna decision ko unsafe bana sakta hai.
-- **D.** Sahi: Short-term delay selected cases mein antenatal treatment aur safer transfer ko enable kar sakta hai. Stability, contraindications, service capacity aur woman's preference review karte hain.
+- **A.** Incorrect: Indefinite suppression exposes mother and fetus to treatment without an appropriate time-limited objective.
+- **B.** Incorrect: Transfer does not guarantee that contractions will stop or pregnancy will continue.
+- **C.** Incorrect: Transport arrangements alone are insufficient; clinical suitability and maternal-fetal condition matter.
+- **D.** Correct: Tocolysis is a short-term decision based on safety, potential neonatal benefit, likelihood of delivery and the feasibility of transfer. Reassess if the clinical picture changes.
 
-**Exam clue:** Assess transport needs and contraindications, not simply gestational age.
+**Exam clue:** Tocolysis may buy time, not guarantee a safe transfer or prevent every birth.
 
 **Academic references:** [NICE NG25 preterm labour and birth](https://www.nice.org.uk/guidance/ng25/chapter/recommendations) · [NICE QS135 preterm labour and birth](https://www.nice.org.uk/guidance/qs135).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2696,20 +2696,20 @@ Suggested time: 135 minutes
 - **C.** Substitute maternal urine testing for the indicated fibronectin swab
 - **D.** Postpone the cervicovaginal specimen until after birth
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Collect the fibronectin swab before digital examination**
 
-- **A.** Sahi: Digital examination se specimen result influence ho sakta hai. NICE planned fetal fibronectin swab pehle collect karne ko kehta hai.
-- **B.** Galat: Digital exam pehle karne se test reliability compromise ho sakti hai.
-- **C.** Galat: Urine sample cervicovaginal fetal fibronectin test replace nahi karta.
-- **D.** Galat: Delivery ke baad test preterm birth likelihood guide nahi kar sakta.
+- **A.** Correct: Take the fetal fibronectin specimen before a digital vaginal examination. Manipulation can affect the test sample and reduce its usefulness.
+- **B.** Incorrect: A digital examination first can interfere with the fibronectin result.
+- **C.** Incorrect: Urine is not a substitute for the required cervicovaginal specimen.
+- **D.** Incorrect: The test is used to support decisions while the patient is pregnant, not after birth.
 
-**Exam clue:** Obtain the indicated swab before digital examination.
+**Exam clue:** When fetal fibronectin is planned, collect the swab before digital examination.
 
 **Academic references:** [NICE NG25 preterm labour and birth](https://www.nice.org.uk/guidance/ng25/chapter/recommendations) · [NICE QS135 preterm labour and birth](https://www.nice.org.uk/guidance/qs135).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2725,20 +2725,20 @@ Suggested time: 135 minutes
 - **C.** A stable temperature with unchanged observations
 - **D.** New fever and offensive vaginal discharge
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. New fever and offensive vaginal discharge**
 
-- **A.** Galat: Unchanged appetite aur no pain new infection sign nahi hai.
-- **B.** Galat: Previously assessed unchanged fluid loss alone new infection clue nahi hai. Any deterioration should still be reported.
-- **C.** Galat: Stable observations continue monitoring demand karte hain, but stem infection warning sign pooch raha hai.
-- **D.** Sahi: New fever aur bad-smelling discharge possible intrauterine infection ke warning signs hain. Immediate reassessment chahiye, routine wait nahi.
+- **A.** Incorrect: Stable appetite alone is not a new warning sign of intrauterine infection.
+- **B.** Incorrect: An unchanged documented fluid pattern alone is not the concerning change in this scenario.
+- **C.** Incorrect: Unchanged normal observations do not show a new infection warning.
+- **D.** Correct: New fever and foul-smelling discharge raise concern for infection after membranes rupture. Report immediately for maternal and fetal assessment.
 
-**Exam clue:** New infection signs require prompt reassessment during expectant care.
+**Exam clue:** After PPROM, new fever, uterine tenderness or offensive discharge warrants prompt review.
 
 **Academic references:** [NICE NG25 preterm labour and birth](https://www.nice.org.uk/guidance/ng25/chapter/recommendations) · [NICE QS135 preterm labour and birth](https://www.nice.org.uk/guidance/qs135).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2754,20 +2754,20 @@ Suggested time: 135 minutes
 - **C.** Consider corticosteroids after individual assessment
 - **D.** Offer a routine course to every pregnancy without assessment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Consider corticosteroids after individual assessment**
 
-- **A.** Galat: Antenatal course ka goal fetus ko birth se pehle exposure dena hai. Delivery ke baad maternal dose stand-in nahi hai.
-- **B.** Galat: 34 weeks ke baad complete prohibition nahi hai.
-- **C.** Sahi: NICE 34+0 se 35+6 weeks mein corticosteroids consider karne ko kehta hai. Benefit-risk discussion aur individual context matter karta hai.
-- **D.** Galat: Offer recommendation earlier specified range mein stronger hai. Is range mein individualized consider wording apply hoti hai.
+- **A.** Incorrect: Antenatal corticosteroids help prepare the fetus before birth; starting only after delivery misses that purpose.
+- **B.** Incorrect: NICE does not prohibit corticosteroids for the whole period after 34 weeks.
+- **C.** Correct: At 34+4 weeks NG25 says to consider corticosteroids individually. The team weighs expected benefit and risks with the woman.
+- **D.** Incorrect: The guideline's wording is consider, not an automatic offer for every case at 34+4.
 
-**Exam clue:** Distinguish “consider” from a routine “offer” at later preterm gestations.
+**Exam clue:** Different gestational bands use different offer or consider wording.
 
 **Academic references:** [NICE NG25 preterm labour and birth](https://www.nice.org.uk/guidance/ng25/chapter/recommendations) · [NICE QS135 preterm labour and birth](https://www.nice.org.uk/guidance/qs135).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2783,20 +2783,20 @@ Suggested time: 135 minutes
 - **C.** Exposed membranes override all other clinical contraindications
 - **D.** Place the cerclage before reviewing signs of active labour
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Current uterine contractions are a reason not to offer emergency cerclage**
 
-- **A.** Galat: Contractions contraindication ho sakti hain, mandatory indication nahi.
-- **B.** Sahi: NICE emergency cerclage active uterine contractions mein offer nahi karne ko kehta hai. Team preterm labour aur other findings assess karegi.
-- **C.** Galat: Membrane exposure alone sufficient eligibility nahi hai. Infection, bleeding aur contractions important exclusions hain.
-- **D.** Galat: Labour assessment ki zaroorat pehle hai. Procedure blindly arrange karna safe nahi hai.
+- **A.** Incorrect: Regular contractions are evidence against offering emergency cerclage in this situation.
+- **B.** Correct: NICE does not offer emergency cerclage in the presence of uterine contractions. The team reassesses for labour and other contraindications.
+- **C.** Incorrect: Exposed membranes alone do not override contractions, infection or active bleeding.
+- **D.** Incorrect: Clinical evaluation must occur before any emergency cervical stitch is placed.
 
-**Exam clue:** Emergency cerclage is inappropriate in active contractions under the named guideline.
+**Exam clue:** Emergency cerclage is for carefully selected dilation with intact membranes and no contraindication.
 
 **Academic references:** [NICE NG25 preterm labour and birth](https://www.nice.org.uk/guidance/ng25/chapter/recommendations) · [NICE QS135 preterm labour and birth](https://www.nice.org.uk/guidance/qs135).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2812,20 +2812,20 @@ Suggested time: 135 minutes
 - **C.** Exclude any repeat course solely because she has received steroids before
 - **D.** Give a new course every week
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Consider a single repeat course after assessing fetal risks and benefits**
 
-- **A.** Galat: Long-term steroid therapy preterm maturation regimen ka goal nahi hai.
-- **B.** Sahi: NICE less than 34 weeks mein previous course seven days se zyada ago aur very high 48-hour birth risk ho toh single repeat consider karta hai. More than two courses recommend nahi hain.
-- **C.** Galat: Prior course repeat ko always prohibit nahi karta. Named eligibility meet hone par individualized consideration possible hai.
-- **D.** Galat: Weekly serial courses unnecessary fetal exposure aur growth concern create kar sakte hain.
+- **A.** Incorrect: Repeated prolonged corticosteroid treatment without assessment is not the recommended approach.
+- **B.** Correct: A single repeat course can be considered below 34 weeks when the previous course was more than seven days earlier and birth risk within 48 hours is very high. Review potential fetal growth effects.
+- **C.** Incorrect: Having one earlier course does not automatically rule out a clinically indicated repeat.
+- **D.** Incorrect: Routine weekly courses increase exposure and are not recommended; NG25 advises no more than two courses.
 
-**Exam clue:** A single repeat is considered only with the specified timing and high imminent risk.
+**Exam clue:** Below 34 weeks, previous course over seven days ago and very high 48-hour birth risk support considering one repeat.
 
 **Academic references:** [NICE NG25 preterm labour and birth](https://www.nice.org.uk/guidance/ng25/chapter/recommendations) · [NICE QS135 preterm labour and birth](https://www.nice.org.uk/guidance/qs135).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2841,20 +2841,20 @@ Suggested time: 135 minutes
 - **C.** Treat as diagnosed preterm labour under the guideline
 - **D.** Exclude preterm labour because the cervix is not below 15 mm
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Treat as diagnosed preterm labour under the guideline**
 
-- **A.** Galat: Short cervix membrane rupture ka diagnostic test nahi hai. Intact membranes context mein different assessment hai.
-- **B.** Galat: Full dilatation tak wait early treatment opportunity miss kar sakta hai.
-- **C.** Sahi: NICE 30 weeks ya zyada par indicated cervical length 15 mm ya kam ho toh diagnosed preterm labour ke hisaab se treatment offer karta hai. Exactly 15 included hai.
-- **D.** Galat: Cut-off inclusive hai, isliye below 15 only kehna incorrect hai.
+- **A.** Incorrect: Cervical length helps assess preterm labour; it does not diagnose ruptured membranes.
+- **B.** Incorrect: Waiting for full dilatation would miss the opportunity for appropriate treatment.
+- **C.** Correct: At 30 weeks or more, a transvaginal length of 15 mm or less is treated as diagnosed preterm labour under NG25. Equality counts.
+- **D.** Incorrect: The decision boundary includes exactly 15 mm, so this result does not exclude preterm labour.
 
-**Exam clue:** The named diagnostic threshold includes exactly 15 mm.
+**Exam clue:** At the NICE 15 mm threshold, use less than or equal to, not strictly less than.
 
 **Academic references:** [NICE NG25 preterm labour and birth](https://www.nice.org.uk/guidance/ng25/chapter/recommendations) · [NICE QS135 preterm labour and birth](https://www.nice.org.uk/guidance/qs135).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2870,20 +2870,20 @@ Suggested time: 135 minutes
 - **C.** Assume fetal monitoring is unnecessary if the maternal pulse is normal
 - **D.** Clarify the restricted criteria and obtain senior review
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Clarify the restricted criteria and obtain senior review**
 
-- **A.** Galat: Poor external signal alone internal electrode eligibility prove nahi karta.
-- **B.** Galat: Invasive fetal monitoring ke risks aur alternatives discuss karna important hai.
-- **C.** Galat: Maternal pulse se fetal heart status establish nahi hota. Reliable fetal assessment plan chahiye.
-- **D.** Sahi: NICE below 34 weeks scalp electrode routinely use nahi karta. External options, senior discussion, alternatives aur informed preferences wali conditions meet hona zaroori hai.
+- **A.** Incorrect: A fetal scalp electrode is restricted before 34 weeks and is not a routine response to an external signal problem.
+- **B.** Incorrect: The alternatives and their implications require discussion with the woman; obtaining consent remains important.
+- **C.** Incorrect: A normal maternal pulse does not establish the fetal heart rate.
+- **D.** Correct: At 32 weeks, clarify the restricted conditions for internal monitoring and seek senior review. Alternatives must be considered and discussed before an electrode is used.
 
-**Exam clue:** Scalp electrode before 34 weeks is a restricted exception, not routine.
+**Exam clue:** Before 34 weeks, fetal scalp monitoring is exceptional, not automatic.
 
 **Academic references:** [NICE NG25 preterm labour and birth](https://www.nice.org.uk/guidance/ng25/chapter/recommendations) · [NICE QS135 preterm labour and birth](https://www.nice.org.uk/guidance/qs135).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2899,20 +2899,20 @@ Suggested time: 135 minutes
 - **C.** Defer magnesium until after the newborn has been delivered
 - **D.** Wait until gestation reaches 30+0 weeks before discussing neuroprotection
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Offer neuroprotection now because the current gestation is within the recommended offer range**
 
-- **A.** Sahi: NICE 24+0 se 29+6 weeks mein established preterm labour ya planned birth within 24 hours ke liye intravenous magnesium offer karta hai. 29+6 included hai, planned birth bhi included hai.
-- **B.** Galat: Planned preterm birth within 24 hours bhi qualifying context hai.
-- **C.** Galat: Antenatal neuroprotection ka timing birth se pehle hai. Postpartum delay intended intervention miss karega.
-- **D.** Galat: 30 weeks par wording consider hoti hai, indication sirf tab shuru nahi hoti.
+- **A.** Correct: At 29+6 weeks, planned birth within 24 hours falls in NICE's 24+0 to 29+6 week offer range for magnesium neuroprotection. Begin the indicated discussion and clinical care now.
+- **B.** Incorrect: The guideline includes medically planned preterm birth within 24 hours, not only spontaneous labour.
+- **C.** Incorrect: Starting after birth misses the antenatal neuroprotective indication.
+- **D.** Incorrect: Waiting until 30 weeks would delay the indicated offer; the 30+0 to 33+6 range is a consider recommendation.
 
-**Exam clue:** 29+6 is included in the offer range when birth is expected within 24 hours.
+**Exam clue:** Read 29+6 as the final day within the offer range, not a reason to wait.
 
 **Academic references:** [NICE NG25 preterm labour and birth](https://www.nice.org.uk/guidance/ng25/chapter/recommendations) · [NICE QS135 preterm labour and birth](https://www.nice.org.uk/guidance/qs135).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2930,20 +2930,20 @@ Suggested time: 135 minutes
 - **C.** Manual placental removal
 - **D.** Internal podalic version
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. External cephalic version**
 
-- **A.** Galat: Vacuum-assisted birth second stage mein selected cephalic fetus ko deliver karne mein help karta hai.
-- **B.** Sahi: ECV mein trained clinician maternal abdomen par controlled manoeuvre se fetus ko head-first position mein turn karne ki koshish karta hai. Safety assessment aur consent zaroori hain.
-- **C.** Galat: Manual removal retained placenta ke management ka procedure hai, fetal presentation change karne ka nahi.
-- **D.** Galat: Internal podalic version alag invasive manoeuvre hai jo selected obstetric situations mein use hota hai.
+- **A.** Incorrect: A vacuum cup assists delivery of a suitable presenting head during birth; it does not turn a breech fetus through the abdomen.
+- **B.** Correct: External cephalic version (ECV) uses controlled external pressure by a trained clinician to try to move the fetus to a head-first position. Ultrasound and fetal wellbeing checks guide the procedure.
+- **C.** Incorrect: Manual removal deals with a retained placenta after birth.
+- **D.** Incorrect: Internal podalic version involves a different internal manoeuvre; it is not external turning to head-first.
 
-**Exam clue:** External cephalic version aims to change fetal presentation.
+**Exam clue:** ECV means changing fetal presentation from outside the uterus.
 
 **Academic references:** [RCOG breech baby at the end of pregnancy](https://www.rcog.org.uk/for-the-public/browse-our-patient-information/breech-baby-at-the-end-of-pregnancy/) · [RCOG external cephalic version guidance](https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/external-cephalic-version-and-reducing-the-incidence-of-term-breech-presentation-green-top-guideline-no-20a/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2959,20 +2959,20 @@ Suggested time: 135 minutes
 - **C.** To increase the mother's red cell count
 - **D.** To reduce uterine muscle resistance to turning
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. To reduce uterine muscle resistance to turning**
 
-- **A.** Galat: Sustained contraction turning difficult bana sakta hai. ECV ke liye relaxation aim hai.
-- **B.** Galat: Cervical ripening induction pathway ka goal hai, pre-ECV drug ka intended effect nahi.
-- **C.** Galat: Uterine-relaxing medicine red blood cell count increase nahi karti.
-- **D.** Sahi: Tocolytic medicine temporarily uterine muscle relax kar sakti hai. Isse fetus turn karne mein resistance kam ho sakta hai aur success chance improve hota hai.
+- **A.** Incorrect: Sustained contractions increase muscular resistance rather than helping a version.
+- **B.** Incorrect: Cervical ripening is an induction preparation, not the purpose of a relaxant for ECV.
+- **C.** Incorrect: The medicine is not intended to increase red blood cells.
+- **D.** Correct: A prescribed relaxant reduces uterine muscle tone so the clinician can more readily attempt to turn the fetus. Monitor maternal and fetal response.
 
-**Exam clue:** A relaxed uterus can facilitate version.
+**Exam clue:** Relax the uterine muscle to improve ECV success, not to induce labour.
 
 **Academic references:** [RCOG breech baby at the end of pregnancy](https://www.rcog.org.uk/for-the-public/browse-our-patient-information/breech-baby-at-the-end-of-pregnancy/) · [RCOG external cephalic version guidance](https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/external-cephalic-version-and-reducing-the-incidence-of-term-breech-presentation-green-top-guideline-no-20a/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -2988,20 +2988,20 @@ Suggested time: 135 minutes
 - **C.** Maternal cervical cytology
 - **D.** Maternal urine culture for infection
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Ultrasound to confirm fetal lie**
 
-- **A.** Sahi: Ultrasound fetal lie aur presentation directly show karta hai. Procedure ke pehle verify karna zaroori hai kyunki fetus spontaneously turn bhi kar sakta hai.
-- **B.** Galat: Haemoglobin electrophoresis haemoglobin variants identify karta hai, fetal position nahi.
-- **C.** Galat: Cervical cytology cervix cells screen karti hai. Fetal lie determine nahi karti.
-- **D.** Galat: Urine culture urinary infection identify karta hai. Fetal presentation show nahi karta.
+- **A.** Correct: Ultrasound confirms that the fetus is still breech and helps evaluate the presentation, placental location and relevant clinical findings before a version.
+- **B.** Incorrect: Haemoglobin electrophoresis identifies haemoglobin disorders and cannot determine fetal lie.
+- **C.** Incorrect: Cervical cytology evaluates cervical cells, not fetal position.
+- **D.** Incorrect: Urine culture investigates urinary infection and cannot show how a fetus is lying.
 
-**Exam clue:** Confirm presentation by ultrasound before attempting version.
+**Exam clue:** Confirm the present fetal lie at the time of the procedure.
 
 **Academic references:** [RCOG breech baby at the end of pregnancy](https://www.rcog.org.uk/for-the-public/browse-our-patient-information/breech-baby-at-the-end-of-pregnancy/) · [RCOG external cephalic version guidance](https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/external-cephalic-version-and-reducing-the-incidence-of-term-breech-presentation-green-top-guideline-no-20a/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3017,20 +3017,20 @@ Suggested time: 135 minutes
 - **C.** Hospital setting with capacity for emergency caesarean birth
 - **D.** A fetal imaging service without obstetric operating capacity
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Hospital setting with capacity for emergency caesarean birth**
 
-- **A.** Galat: Elective outpatient clinic without emergency care rare serious complication safely manage nahi kar sakta.
-- **B.** Galat: Routine ANC service useful hai, par acute obstetric rescue capacity bhi chahiye.
-- **C.** Sahi: ECV usually safe hai, lekin rare urgent fetal heart change ya bleeding ho sakti hai. Emergency caesarean capability wala hospital appropriate setting hai.
-- **D.** Galat: Imaging position show kar sakti hai, lekin emergency birth facility ka substitute nahi hai.
+- **A.** Incorrect: An outpatient site without emergency maternal care cannot provide the required backup for uncommon serious complications.
+- **B.** Incorrect: Vaccination services do not manage acute obstetric complications.
+- **C.** Correct: ECV should take place where emergency caesarean birth can be performed if serious bleeding or fetal heart changes occur.
+- **D.** Incorrect: Imaging alone cannot provide rescue delivery if assessment becomes abnormal.
 
-**Exam clue:** ECV should occur where emergency birth is available.
+**Exam clue:** ECV requires trained staff and immediate obstetric emergency capability.
 
 **Academic references:** [RCOG breech baby at the end of pregnancy](https://www.rcog.org.uk/for-the-public/browse-our-patient-information/breech-baby-at-the-end-of-pregnancy/) · [RCOG external cephalic version guidance](https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/external-cephalic-version-and-reducing-the-incidence-of-term-breech-presentation-green-top-guideline-no-20a/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3046,20 +3046,20 @@ Suggested time: 135 minutes
 - **C.** Around 36–37 weeks
 - **D.** Only after 42 weeks
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Around 36–37 weeks**
 
-- **A.** Galat: 12–13 weeks par fetal presentation naturally change hoti rehti hai. Routine ECV window nahi hai.
-- **B.** Galat: 20–21 weeks bhi near-term breech version timing nahi hai.
-- **C.** Sahi: RCOG late pregnancy mein breech persist ho toh around 36 ya 37 weeks ECV offer karne ka discussion karta hai. Individual timing clinical context par depend karta hai.
-- **D.** Galat: 42 weeks tak wait routine counselling opportunity miss karta hai.
+- **A.** Incorrect: At twelve to thirteen weeks fetal presentation changes naturally and is not the near-term ECV window.
+- **B.** Incorrect: Presentation at twenty to twenty-one weeks often changes as pregnancy progresses.
+- **C.** Correct: RCOG advises discussing version near 36–37 weeks for suitable persistent breech pregnancies. Exact timing and suitability are assessed individually.
+- **D.** Incorrect: Waiting until after 42 weeks is not the usual approach and delays birth planning.
 
-**Exam clue:** Offer counselling near 36–37 weeks rather than early pregnancy.
+**Exam clue:** Persistent breech near term, around 36–37 weeks, prompts counselling about ECV and birth options.
 
 **Academic references:** [RCOG breech baby at the end of pregnancy](https://www.rcog.org.uk/for-the-public/browse-our-patient-information/breech-baby-at-the-end-of-pregnancy/) · [RCOG external cephalic version guidance](https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/external-cephalic-version-and-reducing-the-incidence-of-term-breech-presentation-green-top-guideline-no-20a/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3075,20 +3075,20 @@ Suggested time: 135 minutes
 - **C.** Excess fetal surfactant secretion
 - **D.** Increased fetal platelet production
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Suppression of fetal erythropoiesis**
 
-- **A.** Sahi: Anti-K susceptible fetal red cell precursors ko bhi affect kar sakta hai. Isse erythropoiesis yani naye red cells banana suppress ho sakta hai, saath hi haemolysis bhi possible hai.
-- **B.** Galat: Maternal renal glucose loss fetal red cell precursor injury se related nahi hai.
-- **C.** Galat: Surfactant lungs mein alveoli opening support karta hai. Yeh anti-K anaemia mechanism nahi hai.
-- **D.** Galat: Platelet production increase anti-K anaemia ka established mechanism nahi hai.
+- **A.** Correct: Anti-K can damage fetal red blood cells and suppress red-cell precursors, reducing the fetus's ability to replace them. Severe anaemia may therefore develop even without the same degree of haemolysis seen with some other antibodies.
+- **B.** Incorrect: Maternal glucose loss through the kidneys is not the mechanism of Kell-related fetal anaemia.
+- **C.** Incorrect: Lung surfactant production is unrelated to suppression of the fetal red-cell lineage.
+- **D.** Incorrect: Increased platelet production does not explain fetal red-cell deficiency caused by anti-K.
 
-**Exam clue:** Anti-K can reduce fetal red-cell production as well as cause haemolysis.
+**Exam clue:** Anti-K is especially important because it also reduces fetal red-cell production.
 
 **Academic references:** [Anti-Kell erythroid-progenitor study](https://pubmed.ncbi.nlm.nih.gov/9504940/) · [BSH 2025 red-cell antibodies in pregnancy](https://onlinelibrary.wiley.com/doi/full/10.1111/tme.13098).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3104,20 +3104,20 @@ Suggested time: 135 minutes
 - **C.** At 16 weeks of gestation
 - **D.** At 28 weeks of gestation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. At 28 weeks of gestation**
 
-- **A.** Galat: Delivery tak wait fetal disease surveillance aur transfusion planning delay kar sakta hai.
-- **B.** Galat: 36 weeks tak routine repeat delay named schedule se match nahi karta.
-- **C.** Galat: 16 weeks named universal repeat point nahi hai, though special cases closer monitoring may need.
-- **D.** Sahi: BSH booking aur 28 weeks par blood group aur red cell antibody testing recommend karta hai. Clinically significant antibody identify ho toh additional testing individualized hoti hai.
+- **A.** Incorrect: Waiting until birth would miss antenatal detection of a newly formed antibody and opportunities for fetal surveillance.
+- **B.** Incorrect: Thirty-six weeks is later than the routine repeat screen in the BSH guidance.
+- **C.** Incorrect: Sixteen weeks is not the named universal repeat screening point after booking.
+- **D.** Correct: BSH recommends checking blood group and red-cell antibodies at booking and again at 28 weeks. Significant antibodies identified earlier may require more frequent specialist follow-up.
 
-**Exam clue:** The named BSH schedule includes booking and 28 weeks.
+**Exam clue:** Routine red-cell antibody screening at booking and 28 weeks; high-risk antibodies are assessed separately.
 
 **Academic references:** [BSH 2025 red-cell antibodies in pregnancy](https://onlinelibrary.wiley.com/doi/full/10.1111/tme.13098).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3133,20 +3133,20 @@ Suggested time: 135 minutes
 - **C.** Maternal cervicovaginal bacterial culture swab
 - **D.** Maternal hair follicle DNA sample
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Maternal blood with cell-free fetal DNA**
 
-- **A.** Galat: Urine routine fetal RHD genotyping specimen nahi hai.
-- **B.** Sahi: Maternal plasma mein placenta-derived cell-free DNA present hota hai. Validated test fetal RHD genotype predict kar sakta hai aur prophylaxis or monitoring pathway guide karta hai.
-- **C.** Galat: Vaginal swab infection tests ke liye ho sakta hai, fetal RHD typing nahi karta.
-- **D.** Galat: Hair shaft maternal genetic material represent kar sakta hai, validated maternal plasma fetal test ka substitute nahi.
+- **A.** Incorrect: Maternal urine is not the validated sample for this fetal genotyping pathway.
+- **B.** Correct: Maternal blood contains small fragments of placental DNA that reflect the fetal genotype. Validated laboratory testing can use them to predict fetal RHD status without invasive fetal sampling.
+- **C.** Incorrect: A cervicovaginal culture tests microorganisms, not fetal RHD genotype.
+- **D.** Incorrect: Maternal hair contains maternal DNA and cannot establish the fetal genotype.
 
-**Exam clue:** Fetal RHD can be assessed noninvasively from placental cell-free DNA in maternal blood.
+**Exam clue:** Fetal RHD can be predicted from cell-free fetal DNA in maternal blood.
 
 **Academic references:** [NHS Blood and Transplant fetal RHD screen](https://www.nhsbt.nhs.uk/ibgrl/services/molecular-diagnostics/fetal-rhd-screen/) · [NICE fetal RHD genotyping](https://www.nice.org.uk/guidance/htg420/chapter/2-Clinical-need-and-practice).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3162,20 +3162,20 @@ Suggested time: 135 minutes
 - **C.** Plan vaginal delivery after a successful version despite covering placenta
 - **D.** Offer version because all persistent breech presentations must be turned
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Do not offer ECV when caesarean is indicated for the placental location**
 
-- **A.** Sahi: Placenta praevia covering cervix independent caesarean indication hai. RCOG aise situation mein ECV nahi karne ko kehta hai, kyunki turning se safe vaginal pathway establish nahi hota.
-- **B.** Galat: Placental location procedure safety ka important factor hai. Review omit nahi karte.
-- **C.** Galat: Successful version presenting part change karega, placenta covering os resolve nahi karega.
-- **D.** Galat: Breech ko har case mein turn karna compulsory nahi hai. Other obstetric risks guide decision.
+- **A.** Correct: If placenta covers the cervical opening and independently requires caesarean birth, version does not remove that contraindication. The obstetric plan should address the placental risk.
+- **B.** Incorrect: Placental location is essential to review before external version.
+- **C.** Incorrect: A head-first fetus does not make vaginal birth appropriate when placenta still covers the opening.
+- **D.** Incorrect: Breech alone is not sufficient indication for version; independent contraindications must be considered.
 
-**Exam clue:** ECV is inappropriate when another contraindication to vaginal birth remains.
+**Exam clue:** ECV is not offered when caesarean birth is required for another reason, such as placenta praevia.
 
 **Academic references:** [RCOG breech baby at the end of pregnancy](https://www.rcog.org.uk/for-the-public/browse-our-patient-information/breech-baby-at-the-end-of-pregnancy/) · [RCOG external cephalic version guidance](https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/external-cephalic-version-and-reducing-the-incidence-of-term-breech-presentation-green-top-guideline-no-20a/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3191,20 +3191,20 @@ Suggested time: 135 minutes
 - **C.** Stop the manoeuvre and reassess before any future attempt
 - **D.** Continue until the fetus turns because consent was signed earlier
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Stop the manoeuvre and reassess before any future attempt**
 
-- **A.** Galat: Repeat manoeuvre bhi fresh agreement aur clinical reassessment require karta hai.
-- **B.** Galat: Extra pressure pain aur adverse event risk badha sakta hai. Is situation mein appropriate nahi.
-- **C.** Sahi: Consent continuous process hai. Woman stop bolti hai toh manoeuvre stop karke comfort aur maternal-fetal assessment karo. Future attempt consent par depend karega.
-- **D.** Galat: Signed consent withdrawal ka right remove nahi karta. Pain report ko ignore nahi karte.
+- **A.** Incorrect: Another attempt requires a new discussion and consent, not immediate repetition regardless of the woman's wishes.
+- **B.** Incorrect: Increasing pressure when the woman asks to stop puts comfort and safety at risk.
+- **C.** Correct: Stop the manoeuvre, reassess maternal and fetal wellbeing and respect withdrawal of consent. Discuss alternatives or any later attempt only if the woman wishes.
+- **D.** Incorrect: Consent can be withdrawn at any point; an earlier signature does not authorize continuing after a clear request to stop.
 
-**Exam clue:** Stop when the patient asks to stop.
+**Exam clue:** A patient's request to stop an elective procedure must be respected immediately.
 
 **Academic references:** [RCOG breech baby at the end of pregnancy](https://www.rcog.org.uk/for-the-public/browse-our-patient-information/breech-baby-at-the-end-of-pregnancy/) · [RCOG external cephalic version guidance](https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/external-cephalic-version-and-reducing-the-incidence-of-term-breech-presentation-green-top-guideline-no-20a/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3220,20 +3220,20 @@ Suggested time: 135 minutes
 - **C.** Apply external abdominal pressure at home to check fetal position
 - **D.** Treat the vaginal bleeding as evidence of a successful turn
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Seek immediate maternity assessment for these symptoms**
 
-- **A.** Galat: Routine visit tak delay unsafe ho sakta hai.
-- **B.** Sahi: New bleeding aur reduced fetal movement ECV ke baad warning signs hain. Urgent assessment fetus aur maternal condition evaluate karti hai.
-- **C.** Galat: Home abdominal pressure safe fetal assessment ka substitute nahi hai.
-- **D.** Galat: Bleeding successful turning ka expected confirmation nahi hai. Placental complication rule out karna zaroori hai.
+- **A.** Incorrect: New bleeding and reduced movements may indicate a complication and should not wait for routine follow-up.
+- **B.** Correct: Contact maternity services immediately for assessment of bleeding and reduced fetal movement after ECV. These symptoms can signal placental or fetal compromise.
+- **C.** Incorrect: Self-applied abdominal pressure would not establish fetal wellbeing and may delay care.
+- **D.** Incorrect: Bleeding is not evidence that a version has been successful.
 
-**Exam clue:** Report bleeding or reduced movements after version without delay.
+**Exam clue:** After ECV, bleeding, pain, contractions or reduced movements are urgent warning symptoms.
 
 **Academic references:** [RCOG breech baby at the end of pregnancy](https://www.rcog.org.uk/for-the-public/browse-our-patient-information/breech-baby-at-the-end-of-pregnancy/) · [RCOG external cephalic version guidance](https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/external-cephalic-version-and-reducing-the-incidence-of-term-breech-presentation-green-top-guideline-no-20a/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3249,20 +3249,20 @@ Suggested time: 135 minutes
 - **C.** Automatically exclude anyone with a history of prior caesarean birth
 - **D.** Review clinical suitability rather than excluding ECV automatically
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Review clinical suitability rather than excluding ECV automatically**
 
-- **A.** Galat: Earlier birth ECV success chance impact kar sakti hai, guarantee nahi deti.
-- **B.** Galat: Previous scar ya experience se rare emergency risk eliminate nahi hota. Hospital capability needed hai.
-- **C.** Galat: Prior caesarean alone universal ECV exclusion nahi hai.
-- **D.** Sahi: RCOG ek prior caesarean ke baad bhi most otherwise suitable women mein ECV consider karne ki baat karta hai. Prior surgery details aur obstetric review important hain.
+- **A.** Incorrect: A previous caesarean does not guarantee a successful version.
+- **B.** Incorrect: A uterine scar does not remove the need for hospital obstetric backup.
+- **C.** Incorrect: RCOG does not automatically exclude every woman with one previous caesarean from ECV.
+- **D.** Correct: One previous caesarean may be compatible with ECV in carefully selected pregnancies. Review scar type, clinical suitability, fetal status and individual birth risks with the specialist team.
 
-**Exam clue:** A previous caesarean requires review, not automatic ECV exclusion.
+**Exam clue:** One prior caesarean is not by itself an automatic ECV exclusion.
 
 **Academic references:** [RCOG breech baby at the end of pregnancy](https://www.rcog.org.uk/for-the-public/browse-our-patient-information/breech-baby-at-the-end-of-pregnancy/) · [RCOG external cephalic version guidance](https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/external-cephalic-version-and-reducing-the-incidence-of-term-breech-presentation-green-top-guideline-no-20a/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3278,20 +3278,20 @@ Suggested time: 135 minutes
 - **C.** Delivery in a setting without operative rescue
 - **D.** An experienced breech birth team with immediate caesarean access
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. An experienced breech birth team with immediate caesarean access**
 
-- **A.** Galat: Active labour mein assessment aur planned monitoring needed hai, routine discharge nahi.
-- **B.** Galat: Fetal status aur maternal findings plan change kar sakte hain. Fixed commitment unsafe hai.
-- **C.** Galat: Operative backup absent hone par unpredictable urgent complication manage karna difficult hoga.
-- **D.** Sahi: Selected vaginal breech birth ke liye experienced team aur emergency caesarean access important hai. Labour findings ke hisaab se plan change ho sakta hai.
+- **A.** Incorrect: Active labour in a planned breech birth requires suitable professional assessment, not routine discharge.
+- **B.** Incorrect: The birth plan must change if maternal or fetal findings make continuing unsafe.
+- **C.** Incorrect: A site without capacity for urgent caesarean cannot provide appropriate rescue if needed.
+- **D.** Correct: A planned vaginal breech birth should be attended by a team skilled in breech delivery with access to emergency caesarean care. Continued eligibility and fetal wellbeing must be reviewed.
 
-**Exam clue:** A planned vaginal breech birth requires skilled attendance and operative backup.
+**Exam clue:** Selected vaginal breech birth requires both trained staff and immediate operative backup.
 
 **Academic references:** [RCOG breech baby at the end of pregnancy](https://www.rcog.org.uk/for-the-public/browse-our-patient-information/breech-baby-at-the-end-of-pregnancy/) · [RCOG external cephalic version guidance](https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/external-cephalic-version-and-reducing-the-incidence-of-term-breech-presentation-green-top-guideline-no-20a/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3307,20 +3307,20 @@ Suggested time: 135 minutes
 - **C.** Diagnose haemolytic disease from the D-negative fetal result
 - **D.** Discontinue all other clinically significant red-cell antibody surveillance
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. It may allow avoidance of D-specific prophylaxis according to the validated policy**
 
-- **A.** Galat: Fetal D-negative genotype maternal immune antibody presence prove nahi karta.
-- **B.** Sahi: Agar fetus D-negative hai toh fetal D antigen exposure nahi hota. Validated targeted policy mein routine D prophylaxis avoid ki ja sakti hai. Lab limitations aur local policy follow karte hain.
-- **C.** Galat: RhD-negative fetus alone haemolytic disease diagnosis nahi hai.
-- **D.** Galat: Other red cell antibodies non-D antigens target kar sakte hain. Standard screening ka role remain karta hai.
+- **A.** Incorrect: A fetal D-negative result says nothing by itself about whether maternal immune anti-D exists.
+- **B.** Correct: When a validated pathway confirms a D-negative fetus in an unsensitized D-negative woman, D-specific sensitization from that fetus is not expected. The applicable policy may therefore avoid unnecessary routine anti-D.
+- **C.** Incorrect: D-negative fetal typing alone does not diagnose haemolytic disease.
+- **D.** Incorrect: Other clinically significant antibodies can still affect pregnancy; usual screening and specialist pathways apply.
 
-**Exam clue:** Targeted prophylaxis depends on validated fetal antigen status.
+**Exam clue:** Fetal RHD testing can guide D-specific prophylaxis, not replace all antibody care.
 
 **Academic references:** [NHS Blood and Transplant fetal RHD screen](https://www.nhsbt.nhs.uk/ibgrl/services/molecular-diagnostics/fetal-rhd-screen/) · [NICE fetal RHD genotyping](https://www.nice.org.uk/guidance/htg420/chapter/2-Clinical-need-and-practice).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3336,20 +3336,20 @@ Suggested time: 135 minutes
 - **C.** 10:00 on Thursday
 - **D.** 10:00 on Wednesday
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. 10:00 on Thursday**
 
-- **A.** Galat: Thursday 22 baje 84 hours hain, routine 72-hour window se beyond.
-- **B.** Galat: Friday 10 baje 96 hours hain. Missed dose ho toh urgent clinician guidance lete hain, delay routine plan nahi.
-- **C.** Sahi: Monday 10 baje se 72 hours yani three full days count karo, toh Thursday 10 baje hota hai. Dose jitni jaldi possible ho dena better hai, aur test-based additional dosing review hoti hai.
-- **D.** Galat: Wednesday 10 baje 48 hours hain. Dose pehle dena appropriate ho sakta hai, lekin yeh latest deadline nahi.
+- **A.** Incorrect: Thursday at 22:00 is 84 hours after Monday 10:00 and exceeds the stated routine window.
+- **B.** Incorrect: Friday at 10:00 is 96 hours later, outside 72 hours.
+- **C.** Correct: Three complete days after Monday 10:00 is Thursday 10:00. Give indicated prophylaxis promptly rather than deliberately waiting until this deadline.
+- **D.** Incorrect: Wednesday at 10:00 is 48 hours later and within the window, but is not the latest routine deadline.
 
-**Exam clue:** 72 hours from Monday 10:00 is Thursday 10:00.
+**Exam clue:** Add 72 hours as three calendar days at the same clock time.
 
 **Academic references:** [BSH 2025 red-cell antibodies in pregnancy](https://onlinelibrary.wiley.com/doi/full/10.1111/tme.13098) · [NHS transfusion service antenatal blood-group serology](https://www.bcpathology.org.uk/bcps-services/blood-transfusion/antenatal-blood-group-serology/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3365,20 +3365,20 @@ Suggested time: 135 minutes
 - **C.** Use routine anti-D to neutralize the detected anti-c antibody
 - **D.** Exclude all fetal alloimmune disease based on RhD-positive blood typing
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. She may still need specialist fetal-risk assessment for the non-D antibody**
 
-- **A.** Sahi: RhD-positive status sirf D group batata hai. Anti-c fetal red cell disease cause kar sakta hai, isliye specialist antigen aur fetal risk assessment relevant hai.
-- **B.** Galat: ABO ke alawa Rh c jaise antigens clinically significant ho sakte hain.
-- **C.** Galat: Anti-D D antigen-specific prophylaxis hai. Anti-c neutralize karne ka treatment nahi hai.
-- **D.** Galat: Different red cell antigens ke against antibody develop ho sakti hai. D-positive status all risk exclude nahi karta.
+- **A.** Correct: RhD-positive status does not mean the woman lacks all other red-cell antibodies. Clinically significant anti-c can cross the placenta and cause fetal anaemia, so specialist assessment may be needed.
+- **B.** Incorrect: ABO grouping alone cannot account for the detected anti-c risk.
+- **C.** Incorrect: Anti-D immunoglobulin targets D-antigen sensitization, not anti-c antibodies.
+- **D.** Incorrect: Fetal alloimmune disease can result from non-D antibodies in an RhD-positive pregnancy.
 
-**Exam clue:** An RhD-positive mother can have a clinically significant non-D antibody.
+**Exam clue:** D-positive is not equivalent to antibody-negative; anti-c and anti-K can be significant.
 
 **Academic references:** [BSH 2025 red-cell antibodies in pregnancy](https://onlinelibrary.wiley.com/doi/full/10.1111/tme.13098).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3394,20 +3394,20 @@ Suggested time: 135 minutes
 - **C.** Provide the laboratory with dose timing and prior antibody history for expert interpretation
 - **D.** Discard the antibody result and repeat testing only after birth
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: C. Provide the laboratory with dose timing and prior antibody history for expert interpretation**
 
-- **A.** Galat: Positive result alone passive versus immune distinction establish nahi karta.
-- **B.** Galat: Har detected anti-D passive assume karne se true alloimmunization miss ho sakti hai.
-- **C.** Sahi: Prophylactic anti-D temporarily serology mein detect ho sakta hai, lekin immune anti-D ko separate karna important hai. Lab ko prior samples, dose timing aur trends dene se specialist decision support hota hai.
-- **D.** Galat: Testing discard karna fetal risk assessment aur pregnancy transfusion planning delay karega.
+- **A.** Incorrect: A positive anti-D test after prophylaxis may reflect the administered immunoglobulin rather than new immune sensitization. A blanket immune label is unsafe.
+- **B.** Incorrect: Recent prophylaxis suggests possible passive anti-D but does not prove that no immune antibody exists.
+- **C.** Correct: Tell the laboratory the dose, date and relevant prior antibody results. Experts use the history and investigations to interpret detected anti-D and decide follow-up safely.
+- **D.** Incorrect: Discarding the result would lose important information and could miss a clinically significant immune antibody.
 
-**Exam clue:** Interpret anti-D with administration history and specialist laboratory advice.
+**Exam clue:** Passive and immune anti-D must be distinguished using clinical and laboratory history.
 
 **Academic references:** [BSH 2025 red-cell antibodies in pregnancy](https://onlinelibrary.wiley.com/doi/full/10.1111/tme.13098) · [NHS Highland anti-D administration guidance](https://admin.rightdecisions.scot.nhs.uk/tam-treatments-and-medicines-nhs-highland/adult-therapeutic-guidelines/transfusion/anti-d-prophylaxis-and-administration-during-pregnancy-and-postnatally-guidelines/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3423,20 +3423,20 @@ Suggested time: 135 minutes
 - **C.** Reclassify the mother's blood group as RhD-positive for future testing
 - **D.** Use routine prophylactic anti-D alone to remove immune maternal antibodies
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: B. Arrange specialist surveillance for fetal alloimmune disease**
 
-- **A.** Galat: Fetal anaemia birth se pehle ho sakti hai. Neonatal jaundice tak wait unsafe hai.
-- **B.** Sahi: Confirmed immune anti-D mein sensitization already establish hai. Prophylactic anti-D existing maternal immune response reverse nahi karta. Specialist fetal disease surveillance aur appropriate treatment plan needed hai.
-- **C.** Galat: Mother ka RhD group change nahi hota. Accurate blood group aur antibody record important hai.
-- **D.** Galat: Routine prophylaxis future D sensitization prevent karne ke liye hai, already immune antibody eliminate nahi karta.
+- **A.** Incorrect: Fetal anaemia can be present before postnatal jaundice appears; waiting until birth may delay necessary surveillance.
+- **B.** Correct: Confirmed maternal immune anti-D can affect a D-positive fetus. Specialist assessment and fetal anaemia monitoring address this established alloimmune risk.
+- **C.** Incorrect: Antibody sensitization does not change the mother's underlying RhD blood type.
+- **D.** Incorrect: Preventive anti-D does not remove already formed maternal immune anti-D or replace fetal-risk surveillance.
 
-**Exam clue:** Prophylaxis does not reverse established immune anti-D.
+**Exam clue:** Prophylaxis prevents sensitization; established immune anti-D requires specialist fetal assessment.
 
 **Academic references:** [BSH 2025 red-cell antibodies in pregnancy](https://onlinelibrary.wiley.com/doi/full/10.1111/tme.13098).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3452,20 +3452,20 @@ Suggested time: 135 minutes
 - **C.** Diagnose maternal immune sensitization from the failed fetal screening
 - **D.** Record fetal RhD as negative after laboratory quality-control failure
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: A. Treat fetal RhD as unresolved and follow the validated repeat-testing or untyped-fetus protocol**
 
-- **A.** Sahi: Inconclusive genotyping fetal D-negative result nahi hai. Validated programme repeat sample ya unresolved-status prophylaxis plan define karta hai. Team ko uncertainty clearly document karni chahiye.
-- **B.** Galat: Reported paternal group fetal inherited antigen establish nahi karta. Validated testing aur clinical policy chahiye.
-- **C.** Galat: Fetal DNA quality result maternal immune antibody diagnosis nahi hai.
-- **D.** Galat: Quality control fail hone par negative status reliable establish nahi hua.
+- **A.** Correct: An invalid or inconclusive result does not establish fetal D negativity. Follow the local validated repeat-sampling or untyped-fetus prophylaxis pathway to avoid missing protection.
+- **B.** Incorrect: A reported paternal group alone is not definitive fetal RHD genotyping.
+- **C.** Incorrect: A laboratory quality-control failure is not evidence of maternal antibody formation.
+- **D.** Incorrect: Recording D-negative despite failed testing can lead to omission of indicated prophylaxis.
 
-**Exam clue:** An inconclusive genotyping result must not be treated as a confirmed negative.
+**Exam clue:** An unresolved fetal result must remain unresolved until validated testing or protocol management settles it.
 
 **Academic references:** [NHS Blood and Transplant fetal RHD screen](https://www.nhsbt.nhs.uk/ibgrl/services/molecular-diagnostics/fetal-rhd-screen/) · [NICE fetal RHD genotyping](https://www.nice.org.uk/guidance/htg420/chapter/2-Clinical-need-and-practice).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 
@@ -3481,20 +3481,20 @@ Suggested time: 135 minutes
 - **C.** Reschedule routinely without assessing the ruptured membranes or fetal status
 - **D.** Cancel the planned ECV and arrange urgent obstetric evaluation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>View answer and explanation</summary>
 
 **Correct: D. Cancel the planned ECV and arrange urgent obstetric evaluation**
 
-- **A.** Galat: Yesterday ka reassuring result current change ko exclude nahi karta.
-- **B.** Galat: Abnormal fetal heart trace ke saath version attempt fetal risk badha sakta hai. Evaluation pehle chahiye.
-- **C.** Galat: Membrane rupture aur abnormal trace ko routine scheduling issue treat karna unsafe delay hoga.
-- **D.** Sahi: ECV eligibility current maternal-fetal status par depend karti hai. Ruptured membranes aur abnormal CTG RCOG contraindications hain. Urgent assessment aur safe birth decision priority hai.
+- **A.** Incorrect: Eligibility can change; a previous reassuring scan cannot override newly ruptured membranes and abnormal fetal heart findings.
+- **B.** Incorrect: Starting the version before evaluating the abnormal trace may expose the fetus to avoidable risk.
+- **C.** Incorrect: A routine reschedule without immediate assessment ignores potential fetal compromise.
+- **D.** Correct: Do not proceed with planned ECV; newly ruptured membranes and abnormal fetal heart findings require urgent obstetric evaluation. Reassess maternal and fetal status and appropriate birth management.
 
-**Exam clue:** Reassess eligibility immediately before ECV.
+**Exam clue:** Always reassess ECV eligibility and fetal wellbeing immediately before attempting a version.
 
 **Academic references:** [RCOG breech baby at the end of pregnancy](https://www.rcog.org.uk/for-the-public/browse-our-patient-information/breech-baby-at-the-end-of-pregnancy/) · [RCOG external cephalic version guidance](https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/external-cephalic-version-and-reducing-the-incidence-of-term-breech-presentation-green-top-guideline-no-20a/).
 
-**YouTube MCQ practice:** Is exact question ka verified playback aur timestamp abhi pending hai. Evidence register mein search coverage dekho.
+**YouTube MCQ practice:** Exact question playback and timestamp verification remain pending. See the evidence register for search coverage.
 
 </details>
 

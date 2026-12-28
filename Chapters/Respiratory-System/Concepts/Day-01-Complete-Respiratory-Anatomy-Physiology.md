@@ -1,135 +1,155 @@
-# 🫁 Day 1 — Respiratory Anatomy & Physiology | Complete Hinglish Notes
+<a name="-day-1--respiratory-anatomy--physiology--complete-hinglish-notes"></a>
 
-**AIIMS NORCET 12 + HP Staff Nurse (HPRCA)** • Basic se exam level tak • Simple Hindi-English
+# 🫁 Day 1 — Respiratory Anatomy & Physiology | Complete Plain-English Notes
 
-[🏠 Chapter](../README.md) · [📝 Day 1 ke 40 MCQs](../MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md) · [🏥 Previous Year Questions](../Previous-Year-Questions/README.md) · [🔎 Sources](../References.md)
+**AIIMS NORCET 12 + HP Staff Nurse (HPRCA)** • From basics to exam level • Simple English
 
-> **Dhyan de:** Medical terms English mein hain. Explanation easy Hinglish mein hai, aur sirf Day 1 mein padhe topics cover hain.
+[🏠 Chapter](../README.md) · [📝 Day 1: 40 MCQs](../MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md) · [🏥 Previous Year Questions](../Previous-Year-Questions/README.md) · [🔎 Sources](../References.md)
 
-## 📚 Is guide mein kya-kya hai?
+> **Note:** Medical terms are explained in simple English. These notes cover the topics studied on Day 1.
 
-1. [Respiration kya hota hai?](#1-respiration-kya-hota-hai)
-2. [Air ka pathway — nose se alveoli tak](#2-air-ka-pathway--nose-se-alveoli-tak)
+<a name="-is-guide-mein-kya-kya-hai"></a>
+
+## 📚 What this guide covers
+
+1. [What is respiration?](#1-respiration-kya-hota-hai)
+2. [Air pathway — from nose to alveoli](#2-air-ka-pathway--nose-se-alveoli-tak)
 3. [Conducting zone vs respiratory zone](#3-conducting-zone-vs-respiratory-zone)
-4. [Lungs: right aur left](#4-lungs-right-aur-left)
+4. [Right and left lungs](#4-lungs-right-aur-left)
 5. [Pulmonary circulation](#5-pulmonary-circulation)
-6. [Alveoli aur unke 3 important cells](#6-alveoli-aur-unke-3-important-cells)
-7. [Surfactant aur deficiency](#7-surfactant-aur-deficiency)
-8. [Pleura aur pleural fluid](#8-pleura-aur-pleural-fluid)
-9. [Inspiration aur expiration](#9-inspiration-aur-expiration)
-10. [Lung volumes aur capacities](#10-lung-volumes-aur-capacities)
+6. [Alveoli and their three important cell types](#6-alveoli-aur-unke-3-important-cells)
+7. [Surfactant and its deficiency](#7-surfactant-aur-deficiency)
+8. [Pleura and pleural fluid](#8-pleura-aur-pleural-fluid)
+9. [Inspiration and expiration](#9-inspiration-aur-expiration)
+10. [Lung volumes and capacities](#10-lung-volumes-aur-capacities)
 11. [Minute ventilation numericals](#11-minute-ventilation-numericals)
 12. [Normal respiratory values](#12-normal-respiratory-values)
 13. [Last-minute NORCET revision](#13-last-minute-norcet-revision)
 
 ---
 
-## 🎬 Day 1 — Topic-wise YouTube padhai aur MCQ practice
+<a name="-day-1--topic-wise-youtube-padhai-aur-mcq-practice"></a>
 
-**Dhyan de:** Ye specific real video links aur unke published descriptions check kiye gaye hain (25 Nov 2026). Videos ko poora dekhkar personally verify nahi kiya. **MCQ practice videos original NORCET past-paper proof nahi hain.** Ek full-lecture video multiple studied topics cover kar sakta hai.
+## 🎬 Day 1 — Topic-wise YouTube learning and MCQ practice
 
-| Day 1 studied topic | Concept padhne ka YouTube video | YouTube MCQ practice | Kaise use karo? |
+**Note:** These specific video links and published descriptions were checked on 25 November 2026. Full playback was not personally verified. **MCQ practice videos are not proof of original NORCET past-paper questions.** One full lecture may cover several studied topics.
+
+| Day 1 studied topic | YouTube concept video | YouTube MCQ practice | How to use it |
 |---|---|---|---|
-| Respiration basics / air pathway | [Varsha Nursing Academy — Respiratory anatomy](https://www.youtube.com/watch?v=4POeOaTv_F8) | [Respiration physiology MCQs — Dear Competitive Exams](https://youtu.be/nLSz8qI5Pgo) | Pathway aur breathing basics dekho |
-| Conducting / respiratory zones | [Bhushan Science Nursing — Respiratory full chapter](https://www.youtube.com/watch?v=g6top1bzdUg) | [Respiration physiology MCQs](https://youtu.be/nLSz8qI5Pgo) | Terminal aur respiratory bronchiole ke differences revise karo; dedicated video separately verified nahi |
-| Right/left lung lobes | [Varsha Nursing Academy — Lung anatomy](https://www.youtube.com/watch?v=4POeOaTv_F8) | [Respiration physiology MCQs](https://youtu.be/nLSz8qI5Pgo) | Right 3, left 2 lobes yaad karo |
-| Pulmonary circulation | [Bhushan Science Nursing — Respiratory overview](https://www.youtube.com/watch?v=g6top1bzdUg) | [Respiratory mixed MCQs — Om Nursing Academy](https://www.youtube.com/watch?v=_dOjXZ6vCck) | Blood flow diagram notes mein dekho; dedicated circulation video verify nahi hua |
-| Alveoli / cell roles | [Indian Medical Lecture — Alveoli and gas exchange](https://www.youtube.com/watch?v=DWjdTTd3ezI) | [Respiration physiology MCQs](https://youtu.be/nLSz8qI5Pgo) | Type I / Type II / macrophages ke liye [notes](#6-alveoli-aur-unke-3-important-cells) bhi padho |
-| Surfactant | [Bhushan Science Nursing — Respiratory overview](https://www.youtube.com/watch?v=g6top1bzdUg) | [Respiratory mixed MCQs](https://www.youtube.com/watch?v=_dOjXZ6vCck) | Surfactant ka specific video verify nahi hua; [surfactant diagram](../Assets/surfactant-comparison.svg) dekho |
-| Pleura | [Varsha Nursing Academy — Respiratory anatomy](https://www.youtube.com/watch?v=4POeOaTv_F8) | [Respiratory mixed MCQs](https://www.youtube.com/watch?v=_dOjXZ6vCck) | Dedicated pleura video verify nahi hua; [pleura diagram](../Assets/pleura-layers.svg) dekho |
-| Inspiration / expiration | [Bhushan Science Nursing — Mechanism of breathing](https://www.youtube.com/watch?v=g6top1bzdUg) | [Respiration physiology MCQs](https://youtu.be/nLSz8qI5Pgo) | Diaphragm up/down ka visual notes mein compare karo |
-| Lung volumes / capacities | [Bhushan Science Nursing — Lung volumes and capacities](https://www.youtube.com/watch?v=g6top1bzdUg) | [Respiration physiology MCQs](https://youtu.be/nLSz8qI5Pgo) | TV/IRV/ERV/RV aur formulas solve karo |
-| Minute ventilation numericals | [Bhushan Science Nursing — Respiratory overview](https://www.youtube.com/watch?v=g6top1bzdUg) | [Respiration physiology MCQs](https://youtu.be/nLSz8qI5Pgo) | RR × TV numericals ke liye hamare [solved examples](#11-minute-ventilation-numericals) use karo; video mein exact numerical coverage verify nahi hua |
-| Normal values (RR, PaCO₂, SpO₂) | [Bhushan Science Nursing — Respiratory overview](https://www.youtube.com/watch?v=g6top1bzdUg) | [Respiratory mixed MCQs](https://www.youtube.com/watch?v=_dOjXZ6vCck) | Values ko [normal-value chart](../Assets/normal-values-study-chart.svg) se match karo; dedicated values lecture separately verify nahi hua |
+| Respiration basics / air pathway | [Varsha Nursing Academy — Respiratory anatomy](https://www.youtube.com/watch?v=4POeOaTv_F8) | [Respiration physiology MCQs — Dear Competitive Exams](https://youtu.be/nLSz8qI5Pgo) | Review the airway pathway and breathing basics |
+| Conducting / respiratory zones | [Bhushan Science Nursing — Respiratory full chapter](https://www.youtube.com/watch?v=g6top1bzdUg) | [Respiration physiology MCQs](https://youtu.be/nLSz8qI5Pgo) | Compare terminal and respiratory bronchioles. A dedicated video was not separately verified. |
+| Right/left lung lobes | [Varsha Nursing Academy — Lung anatomy](https://www.youtube.com/watch?v=4POeOaTv_F8) | [Respiration physiology MCQs](https://youtu.be/nLSz8qI5Pgo) | Remember three lobes on the right, two on the left |
+| Pulmonary circulation | [Bhushan Science Nursing — Respiratory overview](https://www.youtube.com/watch?v=g6top1bzdUg) | [Respiratory mixed MCQs — Om Nursing Academy](https://www.youtube.com/watch?v=_dOjXZ6vCck) | Review the blood flow diagram in these notes. A dedicated circulation video was not verified. |
+| Alveoli / cell roles | [Indian Medical Lecture — Alveoli and gas exchange](https://www.youtube.com/watch?v=DWjdTTd3ezI) | [Respiration physiology MCQs](https://youtu.be/nLSz8qI5Pgo) | Also read the [notes](#6-alveoli-aur-unke-3-important-cells) for the three cell types |
+| Surfactant | [Bhushan Science Nursing — Respiratory overview](https://www.youtube.com/watch?v=g6top1bzdUg) | [Respiratory mixed MCQs](https://www.youtube.com/watch?v=_dOjXZ6vCck) | A specific surfactant video was not verified. Review the [surfactant diagram](../Assets/surfactant-comparison.svg). |
+| Pleura | [Varsha Nursing Academy — Respiratory anatomy](https://www.youtube.com/watch?v=4POeOaTv_F8) | [Respiratory mixed MCQs](https://www.youtube.com/watch?v=_dOjXZ6vCck) | A dedicated pleura video was not verified. Review the [pleura diagram](../Assets/pleura-layers.svg). |
+| Inspiration / expiration | [Bhushan Science Nursing — Mechanism of breathing](https://www.youtube.com/watch?v=g6top1bzdUg) | [Respiration physiology MCQs](https://youtu.be/nLSz8qI5Pgo) | Compare upward and downward diaphragm movement in the diagrams |
+| Lung volumes / capacities | [Bhushan Science Nursing — Lung volumes and capacities](https://www.youtube.com/watch?v=g6top1bzdUg) | [Respiration physiology MCQs](https://youtu.be/nLSz8qI5Pgo) | Practice TV, IRV, ERV, RV and the formulas |
+| Minute ventilation numericals | [Bhushan Science Nursing — Respiratory overview](https://www.youtube.com/watch?v=g6top1bzdUg) | [Respiration physiology MCQs](https://youtu.be/nLSz8qI5Pgo) | Use the [solved examples](#11-minute-ventilation-numericals) for RR × TV. Exact calculation coverage in the video was not verified. |
+| Normal values (RR, PaCO₂, SpO₂) | [Bhushan Science Nursing — Respiratory overview](https://www.youtube.com/watch?v=g6top1bzdUg) | [Respiratory mixed MCQs](https://www.youtube.com/watch?v=_dOjXZ6vCck) | Compare values using the [normal-value chart](../Assets/normal-values-study-chart.svg). A dedicated values lecture was not separately verified. |
 
-**Exam practice:** [Day 1 ke 40 original English MCQs + answers](../MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md). Om Nursing Academy ka mixed MCQ video COPD/ventilator jaise **unstudied** topics bhi cover kar sakta hai; abhi sirf padha hua content attempt karo.
+**Exam practice:** [Day 1: 40 original English MCQs and answers](../MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md). The mixed MCQ video from Om Nursing Academy may also cover topics not yet studied, such as COPD and ventilators. Attempt only the material you have studied so far.
 
 
 ---
 
-## 1. Respiration kya hota hai?
+<a name="1-respiration-kya-hota-hai"></a>
 
-**Respiration** ka simple matlab hai: body ko **O₂ (oxygen)** milna aur **CO₂ (carbon dioxide)** bahar nikalna. Ismein 3 basic terms ko alag samajhna zaroori hai.
+## 1. What is respiration?
 
-| Term | Easy Hindi-English explanation |
+**Respiration** means supplying the body with oxygen (O₂) and removing carbon dioxide (CO₂). Understand the three related but different processes below.
+
+| Term | Simple explanation |
 |---|---|
-| **Ventilation / Breathing** | Hawa ka lungs ke andar aana aur bahar jaana |
-| **External respiration** | Alveoli aur pulmonary blood ke beech O₂ aur CO₂ ka gas exchange |
-| **Internal respiration** | Blood aur body tissues ke beech O₂ aur CO₂ ka gas exchange |
+| **Ventilation / Breathing** | Movement of air into and out of the lungs |
+| **External respiration** | Exchange of O₂ and CO₂ between the alveoli and pulmonary blood |
+| **Internal respiration** | Exchange of O₂ and CO₂ between the blood and body tissues |
 
-**Example:** Jab tum saans leti ho, air lungs tak pahunchti hai. Alveoli mein O₂ blood mein jaati hai aur CO₂ blood se alveoli mein aati hai. Fir expiration se CO₂ bahar nikalti hai.
+**Example:** When you breathe in, air reaches the lungs. Oxygen passes from the alveoli into the blood and carbon dioxide passes from the blood into the alveoli. Breathing out removes carbon dioxide.
 
-**NORCET trick:** *Breathing = air movement; external respiration = lungs mein gas exchange.* Dono ko ek mat samajhna.
+**NORCET tip:** Breathing is air movement. External respiration is gas exchange in the lungs. These are not the same process.
 
-### Chat-style detail, analogy aur example
+<a name="chat-style-detail-analogy-aur-example"></a>
 
-**Analogy — parcel delivery:** Oxygen ek parcel samjho. **Ventilation** ka matlab truck (air) lungs ke gate tak pahunch gaya. **External respiration** mein parcel alveoli se capillary blood mein transfer hota hai. **Internal respiration** mein blood woh oxygen body ke tissues tak dekar aata hai. Truck ka pahunchna aur parcel ka actual handover alag kaam hain.
+### Explanation, analogy and example
 
-**Step by step:** Saans andar → air alveoli tak → oxygen blood mein diffuse → blood organs tak le jaata hai → oxygen tissues ko milti hai. CO₂ opposite route se lungs mein aakar bahar nikalti hai.
+**Analogy — parcel delivery:** Imagine oxygen is a parcel. During **ventilation**, the delivery truck (air) reaches the lungs. During **external respiration**, the parcel moves from the alveoli into the capillary blood. During **internal respiration**, the blood delivers oxygen to the tissues. Reaching the destination and handing over the parcel are different steps.
 
-**NORCET clue:** Question mein 'air moves in/out' = **ventilation**; 'alveoli ↔ pulmonary capillaries' = **external respiration**; 'blood ↔ body cells' = **internal respiration**. Ye 3 descriptions kabhi ek saath options mein mil sakti hain.
+**Step by step:** Breathe in → air reaches the alveoli → oxygen moves into blood by diffusion → blood carries oxygen to the organs → oxygen reaches the tissues. Carbon dioxide travels in the opposite direction to the lungs and is breathed out.
 
-## 2. Air ka pathway — nose se alveoli tak
+**NORCET clue:** 'Air moves in/out' means **ventilation**. 'Alveoli ↔ pulmonary capillaries' means **external respiration**. 'Blood ↔ body cells' means **internal respiration**. All three descriptions may appear among the answer options.
 
-![Hamare notes ka original airway diagram](../Assets/respiratory-tract.svg)
+<a name="2-air-ka-pathway--nose-se-alveoli-tak"></a>
+
+## 2. Air pathway — from nose to alveoli
+
+![Original airway diagram](../Assets/respiratory-tract.svg)
 
 ### Correct sequence
 
 **Nose → Pharynx → Larynx → Trachea → Bronchi → Bronchioles → Terminal bronchioles → Respiratory bronchioles → Alveolar ducts/sacs → Alveoli**
 
-| Structure | Simple language mein kaam | Yaad rakhne ka trick |
+| Structure | Function in simple language | Memory tip |
 |---|---|---|
-| **Nose / nasal cavity** | Air ko **warm, filter aur humidify** karta hai | Air-conditioning |
-| **Pharynx** | Food aur air dono ka common passage | Common passage |
-| **Larynx** | Voice produce karne mein help | **Voice box** |
-| **Epiglottis** | Swallowing ke time airway entrance ko protect karne mein help | Airway protection |
-| **Trachea** | Windpipe; air ko bronchi tak le jaati hai | C-shaped cartilage |
-| **Bronchi** | Right/left lung mein air pahunchate hain | Main branches |
-| **Bronchioles** | Chhoti airways jo air ko aage le jaati hain | Small branches |
-| **Alveoli** | Oxygen aur CO₂ ka **main gas-exchange site** | Tiny air sacs |
+| **Nose / nasal cavity** | Warms, filters and humidifies air | Air-conditioning |
+| **Pharynx** | Common passage for both food and air | Common passage |
+| **Larynx** | Helps produce the voice | **Voice box** |
+| **Epiglottis** | Helps protect the airway entrance during swallowing | Airway protection |
+| **Trachea** | Windpipe that carries air to the bronchi | C-shaped cartilage |
+| **Bronchi** | Carry air into the right and left lungs | Main branches |
+| **Bronchioles** | Small airways that carry air farther into the lungs | Small branches |
+| **Alveoli** | Main site of oxygen and carbon dioxide exchange | Tiny air sacs |
 
-### Confusion clear karo
-- **Pharynx** aur **larynx** alag hain: pharynx common passage hai, larynx voice box.
-- **Epiglottis** swallowing mein airway protection ka part hai; airway closing mein aur bhi structures help karte hain.
-- **Trachea** ki cartilage support se passage open rehta hai.
+<a name="confusion-clear-karo"></a>
 
-**Exam example:** “Voice box kaun hai?” → **Larynx**. “Alveoli ka main function kya hai?” → **Gas exchange**.
+### Common points of confusion
+- The **pharynx** and **larynx** are different. The pharynx is a common passage. The larynx is the voice box.
+- The **epiglottis** helps protect the airway during swallowing. Other structures also help close the airway.
+- Cartilage supports the **trachea** and keeps its passage open.
 
-### Chat-style detail, analogy aur example
+**Exam example:** Which structure is the voice box? → **Larynx**. What is the main function of the alveoli? → **Gas exchange**.
 
-**Analogy — main road se chhoti gali:** Nose entry gate hai; pharynx shared corridor, larynx voice box, trachea main road, bronchi right-left branches, bronchioles smaller lanes aur alveoli delivery point. Airway mein har stop ka function same nahi hai.
+<a name="chat-style-detail-analogy-aur-example-1"></a>
 
-**Hamari yaad karne wali line:** **N → P → L → T → B → B → A** (Nose → Pharynx → Larynx → Trachea → Bronchi → Bronchioles → Alveoli). Ye quick route hai; detailed route mein terminal/respiratory bronchioles aur alveolar ducts bhi aate hain.
+### Explanation, analogy and example
 
-**Example:** Agar question poochhe 'voice box?' toh larynx. 'Windpipe?' toh trachea. 'Swallowing ke waqt inlet ko protect karne mein kaun help karta hai?' toh epiglottis. Nose air ko filter, warm aur humidify karne mein help karta hai. **Exam trap:** Pharynx aur larynx ko ek mat samajhna.
+**Analogy — main road to smaller lanes:** The nose is the entry gate, the pharynx is a shared corridor, the larynx is the voice box, the trachea is the main road, the bronchi are right and left branches, and bronchioles are smaller lanes. Alveoli are the delivery point. Each airway structure has a different function.
+
+**Memory line:** **N → P → L → T → B → B → A** (Nose → Pharynx → Larynx → Trachea → Bronchi → Bronchioles → Alveoli). This is the short route. The detailed route also includes terminal and respiratory bronchioles and alveolar ducts.
+
+**Example:** Voice box means larynx. Windpipe means trachea. The epiglottis helps protect the airway entrance during swallowing. The nose helps filter, warm and humidify air. **Exam trap:** Do not confuse the pharynx with the larynx.
 
 ## 3. Conducting zone vs respiratory zone
 
-![Conducting aur respiratory zone comparison](../Assets/airway-zones.svg)
+![Conducting and respiratory zone comparison](../Assets/airway-zones.svg)
 
 
 
-Sabhi airways mein gas exchange nahi hota. Kuch airways ka kaam sirf air ko transport karna hai.
+Gas exchange does not occur in all airways. Some airways simply carry air.
 
 | **Conducting zone** | **Respiratory zone** |
 |---|---|
-| Air ko aage conduct karti hai | Actual gas exchange start hota hai |
-| Nose se **terminal bronchioles** tak | **Respiratory bronchioles** se alveoli tak |
+| Carries air | Gas exchange begins |
+| From nose to **terminal bronchioles** | From **respiratory bronchioles** to alveoli |
 | Last part = **Terminal bronchiole** | First part = **Respiratory bronchiole** |
 
-**NORCET memory:** **Terminal = conducting ka END** aur **Respiratory bronchiole = respiratory zone ka START**.
+**NORCET memory:** **Terminal = end of the conducting zone** and **respiratory bronchiole = start of the respiratory zone**.
 
-**Common mistake:** Terminal bronchiole ko respiratory zone ka first part select mat karna.
+**Common mistake:** Do not select the terminal bronchiole as the first part of the respiratory zone.
 
-### Chat-style detail, analogy aur example
+<a name="chat-style-detail-analogy-aur-example-2"></a>
 
-**Analogy — passage aur exchange room:** School corridor ka kaam students ko classroom tak le jaana hai. Actual teaching classroom mein hoti hai. Waise conducting zone ka main role air ko transport karna hai, respiratory zone mein gas exchange start hota hai.
+### Explanation, analogy and example
 
-**Boundary samjho:** **Terminal bronchiole** conducting zone ka last part hai. Agla **respiratory bronchiole** respiratory zone ka first part hai, kyunki iske saath alveolar outpouchings associated ho sakte hain. Alveolar ducts/sacs aur alveoli aage gas exchange ka major area hain.
+**Analogy — passage and exchange room:** A school corridor carries students to the classroom, where teaching actually happens. Similarly, the conducting zone carries air. Gas exchange starts in the respiratory zone.
 
-**Exam reasoning:** 'First site where exchange begins' aur 'last purely conducting airway' alag questions hain. Sirf *bronchiole* word dekhkar answer mat lagana—**terminal** versus **respiratory** read karo.
+**Understand the boundary:** The **terminal bronchiole** is the final part of the conducting zone. The next airway, the **respiratory bronchiole**, is the first part of the respiratory zone because it can have small alveolar outpouchings. Alveolar ducts, sacs and alveoli farther along provide a major area for gas exchange.
 
-## 4. Lungs: right aur left
+**Exam reasoning:** The first site of gas exchange and the last purely conducting airway are different. Read whether the question refers to the terminal or respiratory bronchiole.
+
+<a name="4-lungs-right-aur-left"></a>
+
+## 4. Right and left lungs
 
 ![Right lung 3 lobes, left lung 2 lobes](../Assets/lung-lobes-comparison.svg)
 
@@ -139,20 +159,22 @@ Sabhi airways mein gas exchange nahi hota. Kuch airways ka kaam sirf air ko tran
 |---|---|
 | **3 lobes** — superior, middle, inferior | **2 lobes** — superior, inferior |
 | **2 fissures** — horizontal + oblique | **1 fissure** — oblique |
-| Right main bronchus comparatively **shorter, wider, more vertical** | **Cardiac notch** present — heart ke liye jagah |
-| Aspirated foreign body often right main bronchus ki taraf jaata hai | Left bronchus relatively less vertical |
+| Right main bronchus comparatively **shorter, wider, more vertical** | **Cardiac notch** makes room for the heart |
+| An aspirated foreign body often enters the right main bronchus | Left bronchus relatively less vertical |
 
-**Trick:** **Right = 3**, **Left = 2**. Cardiac notch **left** lung mein hota hai.
+**Tip:** **Right = 3**, **Left = 2**. The cardiac notch is in the left lung.
 
-**Exam trap:** “Foreign body aspiration commonly kis bronchus mein?” → **Right main bronchus** (especially adult teaching question).
+**Exam trap:** Which main bronchus commonly receives an aspirated foreign body? → **Right main bronchus**, especially in adult teaching questions.
 
-### Chat-style detail, analogy aur example
+<a name="chat-style-detail-analogy-aur-example-3"></a>
 
-**Analogy — heart ke liye reserved seat:** Left side par heart ke liye jagah chahiye, isliye left lung par **cardiac notch** hota hai aur normal exam anatomy mein **2 lobes** hote hain. Right lung mein **3 lobes** aur 2 fissures; left lung mein 1 major oblique fissure.
+### Explanation, analogy and example
 
-**Clinical example:** Adult patient ne koi chhoti cheez accidentally aspirate ki. Right main bronchus usually **wider, shorter aur more vertical** hone ki wajah se object commonly right side ja sakta hai. 'Commonly' ka matlab 100% cases nahi; position aur anatomy matter karti hai.
+**Analogy — a reserved seat for the heart:** The heart needs room on the left side, so the left lung has a cardiac notch and two lobes in normal exam anatomy. The right lung has three lobes and two fissures. The left lung has one major oblique fissure.
 
-**NORCET trap:** Lobes aur fissures ko confuse mat karo. 'Cardiac notch kahan?' = **Left lung**; 'foreign object commonly kis main bronchus mein?' = **Right**.
+**Clinical example:** An adult accidentally breathes in a small object. Because the right main bronchus is usually wider, shorter and more vertical, the object may commonly travel to the right. 'Commonly' does not mean every case. Body position and anatomy matter.
+
+**NORCET trap:** Do not confuse lobes and fissures. The cardiac notch is on the **left lung**. An object commonly enters the **right main bronchus**.
 
 ## 5. Pulmonary circulation
 
@@ -160,208 +182,238 @@ Sabhi airways mein gas exchange nahi hota. Kuch airways ka kaam sirf air ko tran
 
 
 
-Ye flow bina dekhe yaad karna bahut zaroori hai.
+Memorize this blood flow pathway.
 
-1. **Right ventricle** se deoxygenated blood nikalta hai.
-2. **Pulmonary artery** is blood ko **lungs** tak le jaati hai.
-3. Lungs mein O₂ blood mein aati hai aur CO₂ release hoti hai.
-4. **Pulmonary veins** oxygenated blood wapas heart mein laati hain.
-5. Blood sabse pehle **left atrium** mein enter karta hai.
+1. Deoxygenated blood leaves the **right ventricle**.
+2. The **pulmonary artery** carries blood to the lungs.
+3. In the lungs, oxygen enters the blood and carbon dioxide is released.
+4. The **pulmonary veins** return oxygenated blood to the heart.
+5. Blood first enters the **left atrium**.
 
 **Right Ventricle → Pulmonary Arteries → Lungs → Pulmonary Veins → Left Atrium**
 
-**Important:** Pulmonary **artery = deoxygenated blood** aur pulmonary **veins = oxygenated blood**. Artery/vein ka naam blood ke oxygen level se nahi, **heart se direction** se decide hota hai.
+**Important:** Pulmonary arteries carry deoxygenated blood, and pulmonary veins carry oxygenated blood. An artery or vein is named for the direction of blood flow relative to the heart, not the blood's oxygen level.
 
-**Question:** “Lungs se oxygenated blood heart ke kis chamber mein enter karega?” → **Left atrium**.
+**Question:** Which heart chamber first receives oxygenated blood from the lungs? → **Left atrium**.
 
-### Chat-style detail, analogy aur example
+<a name="chat-style-detail-analogy-aur-example-4"></a>
 
-**Analogy — heart factory ka OUT aur IN route:** Artery ka rule **heart se blood le jaana** hai, aur vein ka rule **heart ki taraf blood lana**. Naam oxygen content se decide nahi hota.
+### Explanation, analogy and example
 
-**Route yaad karo:** **Right Ventricle → Pulmonary Arteries → Lung capillaries → Pulmonary Veins → Left Atrium**. Lungs mein O₂ blood mein enter karti hai aur CO₂ alveoli ki taraf transfer hoti hai.
+**Analogy — the heart's outgoing and incoming routes:** An artery carries blood away from the heart. A vein carries blood towards the heart. The name is not determined by oxygen content.
 
-**Two exam cases:** 'Deoxygenated blood heart se lungs kaun le jaata?' = **Pulmonary arteries**. 'Lungs se oxygenated blood heart ke kaunse chamber mein enter karta?' = **Left atrium**. Sirf 'artery always oxygenated' yaad karoge toh pulmonary circulation ka answer galat ho jaayega.
+**Memorize the route:** **Right Ventricle → Pulmonary Arteries → Lung capillaries → Pulmonary Veins → Left Atrium**. Oxygen enters blood in the lungs and carbon dioxide moves toward the alveoli.
 
-## 6. Alveoli aur unke 3 important cells
+**Two exam situations:** Pulmonary arteries carry deoxygenated blood from the heart to the lungs. Oxygenated blood from the lungs enters the left atrium. Remembering only that arteries always carry oxygenated blood would give the wrong pulmonary circulation answer.
+
+<a name="6-alveoli-aur-unke-3-important-cells"></a>
+
+## 6. Alveoli and their three important cell types
 
 ![Type I Type II macrophage cells](../Assets/alveolar-cell-roles.svg)
 
 
 
-Alveoli lungs ke chhote air sacs hain. Inke aas-paas capillaries hoti hain. **Oxygen alveoli se blood mein** aur **CO₂ blood se alveoli mein** mainly **diffusion** se move karta hai.
+Alveoli are tiny air sacs surrounded by capillaries. Oxygen moves from the alveoli into the blood, and carbon dioxide moves from the blood into the alveoli, mainly by diffusion.
 
 | Cell | Function | Memory trick |
 |---|---|---|
-| **Type I pneumocyte** | Thin surface se **gas exchange** | Type I = **Exchange** |
-| **Type II pneumocyte** | **Surfactant** produce karta hai | Type II = **Surfactant** |
-| **Alveolar macrophage** | Dust aur germs ko engulf/remove karta hai | **Cleaning cell** 🧹 |
+| **Type I pneumocyte** | Provides a thin surface for **gas exchange** | Type I = **Exchange** |
+| **Type II pneumocyte** | Produces **surfactant** | Type II = **Surfactant** |
+| **Alveolar macrophage** | Engulfs and removes dust and germs | **Cleaning cell** 🧹 |
 
-**Phagocytosis ka matlab:** Cell germs ya particles ko engulf karke remove karta hai.
+**Phagocytosis** means a cell engulfs and removes germs or other particles.
 
 **3 rapid answers:** Gas exchange? **Type I**. Surfactant? **Type II**. Germs remove? **Macrophage**.
 
-**Exam mistake:** Type I aur Type II ko interchange mat karna.
+**Exam mistake:** Do not interchange Type I and Type II pneumocytes.
 
-### Chat-style detail, analogy aur example
+<a name="chat-style-detail-analogy-aur-example-5"></a>
 
-**Analogy — 3 workers of alveoli:** Alveolus ek chhota air room samjho. **Type I** cells patli wall provide karte hain jiske across gas exchange hota hai. **Type II** cells maintenance team ki tarah surfactant banate hain. **Macrophages** cleaning staff ki tarah dust/germs ko engulf karte hain.
+### Explanation, analogy and example
 
-**Example:** 'Dust particles engulf karne wala cell?' → **Alveolar macrophage**. 'Surfactant ka source?' → **Type II pneumocyte**. 'Thin gas-exchange surface?' → **Type I pneumocyte**. Teeno alveoli se related hain, par unke kaam alag hain.
+**Analogy — three workers in each alveolus:** Imagine an alveolus is a tiny air-filled room. Type I cells form a thin wall for gas exchange. Type II cells are the maintenance team, producing surfactant. Macrophages are the cleaning team, engulfing dust and germs.
 
-**Yaad rakho:** Chat ki simple memory line **I = Exchange, II = Surfactant**, aur macrophage = cleaning cell. Ye formula option elimination mein help karta hai.
+**Example:** Which cell engulfs dust particles? → **Alveolar macrophage**. Which cell produces surfactant? → **Type II pneumocyte**. Which cell forms the thin gas-exchange surface? → **Type I pneumocyte**. All three belong to the alveoli, but they perform different jobs.
 
-## 7. Surfactant aur deficiency
+**Remember:** I = Exchange, II = Surfactant, and macrophage = cleaning cell. This memory aid helps eliminate incorrect choices.
+
+<a name="7-surfactant-aur-deficiency"></a>
+
+## 7. Surfactant and its deficiency
 
 ![Surfactant deficiency diagram](../Assets/surfactant-comparison.svg)
 
 
 
-**Surfactant** Type II pneumocytes banate hain. Ye alveoli ki **surface tension ko kam** karta hai, jis se alveoli ko open rakhna relatively easy hota hai.
+**Surfactant** is produced by Type II pneumocytes. It lowers surface tension in the alveoli, helping keep them open more easily.
 
 ### Normal condition
 **Surfactant present → Surface tension low → Alveoli stable → Breathing easier**
 
 ### Deficiency condition
-**Surfactant ↓ → Surface tension ↑ → Alveoli collapse ka risk ↑ → Breathing difficult**
+**Surfactant ↓ → Surface tension ↑ → Risk of alveolar collapse ↑ → Breathing becomes more difficult**
 
-Alveoli ke collapse hone ko **atelectasis** keh sakte hain.
+Collapse of the alveoli can be described as **atelectasis**.
 
-**Clinical exam example:** Premature newborn mein surfactant deficiency ho sakti hai, jo neonatal respiratory distress se associated hai.
+**Clinical exam example:** A premature newborn may have surfactant deficiency, which is associated with neonatal respiratory distress.
 
-**Memory trick:** *Surfactant kam, tension zyada, collapse ka risk zyada.*
+**Memory tip:** Less surfactant, greater surface tension and greater risk of collapse.
 
-**Wrong statement:** “Surfactant deficiency decreases surface tension.” **False** — deficiency mein tension badhegi.
+**Wrong statement:** “Surfactant deficiency decreases surface tension.” **False.** Surface tension increases when surfactant is deficient.
 
-### Chat-style detail, analogy aur example
+<a name="chat-style-detail-analogy-aur-example-6"></a>
 
-**Analogy — geele balloon ki lining:** Wet surface par liquid molecules ek-dusre ko pull kar sakte hain. Alveoli ki fluid lining mein bhi **surface tension** hoti hai. **Surfactant us tension ko kam** karta hai, jis se alveoli ko reopen rakhne ka effort kam hota hai aur stability improve hoti hai.
+### Explanation, analogy and example
 
-**Cause → effect:** **Surfactant ↓ → Surface tension ↑ → Compliance ↓ → Alveolar collapse risk ↑.** Compliance ka simple meaning lungs ka aasani se expand hona. Agar surfactant kam ho, lungs ko phailana mushkil pad sakta hai.
+**Analogy — a wet balloon lining:** Liquid molecules on a wet surface can pull towards one another. The fluid lining of the alveoli also produces surface tension. Surfactant reduces that tension, helping the alveoli remain stable and reducing the effort needed to reopen them.
 
-**Clinical example:** Premature newborn ke lungs mein surfactant production immature ho sakti hai, isliye respiratory distress ka risk hota hai. **Question trap:** Deficiency se surface tension *decrease* nahi, **increase** hoti hai.
+**Cause → effect:** **Surfactant ↓ → Surface tension ↑ → Compliance ↓ → Alveolar collapse risk ↑.** Compliance means how easily the lungs expand. With less surfactant, the lungs may become harder to expand.
 
-## 8. Pleura aur pleural fluid
+**Clinical example:** Surfactant production may be immature in a premature newborn, increasing the risk of respiratory distress. **Question trap:** With deficiency, surface tension increases rather than decreases.
+
+<a name="8-pleura-aur-pleural-fluid"></a>
+
+## 8. Pleura and pleural fluid
 
 ![Visceral and parietal pleura](../Assets/pleura-layers.svg)
 
 
 
-Pleura lungs ki double-layered covering hai.
+The pleura is the double-layered covering of the lungs.
 
-| Part | Kya cover karta hai? |
+| Part | What does it cover or do? |
 |---|---|
-| **Visceral pleura** | Directly lung surface ko |
-| **Parietal pleura** | Chest cavity ki andar wali lining ko |
-| **Pleural fluid** | Dono surfaces ke movement mein **friction kam** karta hai |
+| **Visceral pleura** | Directly covers the lung surface |
+| **Parietal pleura** | Lines the inner chest cavity |
+| **Pleural fluid** | Reduces friction as the two surfaces move |
 
-Normal pleural space ek **potential space** hai jisme thoda lubricating fluid hota hai; normally free air nahi hoti.
+The normal pleural space is a potential space containing a small amount of lubricating fluid. Normally it contains no free air.
 
-**Trick:** **Visceral = lung wali**, **Parietal = wall wali**.
+**Tip:** Visceral = lung surface, parietal = chest wall.
 
-**Exam:** “Lungs ko directly cover karne wali layer?” → **Visceral**.
+**Exam:** Which layer directly covers the lungs? → **Visceral pleura**.
 
-### Chat-style detail, analogy aur example
+<a name="chat-style-detail-analogy-aur-example-7"></a>
 
-**Analogy — do smooth sheets:** Ek sheet directly lung par (**visceral pleura**) aur doosri chest wall ki inner side par (**parietal pleura**) samjho. Inke beech thin pleural fluid surfaces ko smoothly slide karne mein help karta hai.
+### Explanation, analogy and example
 
-**Example:** Patient saans leta hai toh lungs chest movement follow karte hain. Agar MCQ mein 'direct covering of lung' poocha hai toh **visceral**; 'lining of chest cavity' poocha hai toh **parietal**. Dono mein 'pleura' word aata hai, isliye question ka **directly covers what?** part important hai.
+**Analogy — two smooth sheets:** Imagine one sheet directly on the lung (visceral pleura) and another on the inside of the chest wall (parietal pleura). A thin layer of pleural fluid helps these surfaces slide smoothly over each other.
 
-**Exam point:** Normal pleural space ek **potential space** hai jisme thoda fluid hota hai. Normal condition mein wahan freely collected air nahi hoti.
+**Example:** The lungs follow chest movements as the patient breathes. In an MCQ, direct covering of the lung means visceral pleura, while lining of the chest cavity means parietal pleura. The key is to identify which surface the question describes.
 
-## 9. Inspiration aur expiration
+**Exam point:** The normal pleural space is a potential space containing a small amount of fluid. Free air does not normally collect there.
 
-![Hamare notes ka original inspiration-expiration diagram](../Assets/breathing-mechanics.svg)
+<a name="9-inspiration-aur-expiration"></a>
 
-**Inspiration = saans andar lena**. **Expiration = saans bahar nikalna**.
+## 9. Inspiration and expiration
 
-Main inspiratory muscle **diaphragm** hai. Iski motor nerve **phrenic nerve (C3–C5)** hai. External intercostal muscles inspiration mein ribs elevate karne mein help karte hain.
+![Original inspiration-expiration diagram](../Assets/breathing-mechanics.svg)
+
+**Inspiration means breathing in. Expiration means breathing out.**
+
+The main muscle of inspiration is the diaphragm. Its motor nerve is the **phrenic nerve (C3–C5)**. The external intercostal muscles also help raise the ribs during inspiration.
 
 | Inspiration (IN) | Expiration (OUT) |
 |---|---|
 | Diaphragm **contracts** | Diaphragm **relaxes** |
-| Diaphragm **neeche** jaata hai | Diaphragm **upar** aata hai |
-| Thoracic volume **badhta hai** | Thoracic volume **ghatta hai** |
-| Alveolar pressure briefly atmosphere se **kam** | Alveolar pressure briefly atmosphere se **zyada** |
-| Air **andar** jaati hai | Air **bahar** jaati hai |
+| Diaphragm moves **down** | Diaphragm moves **up** |
+| Thoracic volume **increases** | Thoracic volume **decreases** |
+| Alveolar pressure briefly falls **below atmospheric pressure** | Alveolar pressure briefly rises **above atmospheric pressure** |
+| Air moves **in** | Air moves **out** |
 | Quiet inspiration normally **active** | Quiet expiration normally **passive** |
 
-### Pressure ka concept
-Jab thoracic/lung volume badhta hai, toh pressure thoda kam hota hai aur air lungs mein enter karti hai. Volume ghatne par pressure briefly badhta hai aur air bahar nikalti hai. Ye **Boyle's law** ka basic application hai.
+<a name="pressure-ka-concept"></a>
+
+### The pressure concept
+When chest and lung volume increase, pressure briefly falls and air enters the lungs. When volume decreases, pressure briefly rises and air leaves. This illustrates the basic application of Boyle's law.
 
 **Memory:**
 - **IN → diaphragm DOWN → volume UP → pressure DOWN → air IN**
 - **OUT → diaphragm UP → volume DOWN → pressure UP → air OUT**
 
-Quiet expiration mostly muscle relaxation aur **elastic recoil** se hoti hai.
+Quiet expiration occurs mainly through muscle relaxation and elastic recoil of the lungs.
 
-### Chat-style detail, analogy aur example
+<a name="chat-style-detail-analogy-aur-example-8"></a>
 
-**Analogy — syringe ka plunger:** Jab syringe ka plunger peeche khinchte ho toh andar ka volume badhta hai aur pressure kam hota hai. Chest mein inspiration ke waqt bhi aisa pressure difference ban sakta hai.
+### Explanation, analogy and example
 
-**Puri chain:** Diaphragm **contracts/down** → thoracic volume **up** → alveolar pressure atmosphere se briefly **down** → air **IN**. Relaxation aur lung elastic recoil ke saath quiet expiration mein reverse hota hai: volume down → pressure briefly up → air OUT.
+**Analogy — a syringe plunger:** Pulling back the plunger increases the volume inside the syringe and reduces pressure. A similar pressure difference develops in the chest during inspiration.
 
-**Chat wali line:** **Bigger chest volume → lower pressure → air enters. Smaller volume → higher pressure → air leaves.** Phrenic nerve ke liye **C3, 4, 5 keep the diaphragm alive** yaad rakho. Quiet inspiration active hoti hai, quiet expiration mostly passive.
+**Full sequence:** Diaphragm contracts and moves down → thoracic volume increases → alveolar pressure briefly falls below atmospheric pressure → air enters. During quiet expiration, relaxation and elastic recoil reverse this process: volume decreases → pressure briefly rises → air leaves.
 
-**MCQ trap:** Normal inspiration mein diaphragm *upar nahi*, **neeche** move karta hai.
+**Memory line:** Bigger chest volume → lower pressure → air enters. Smaller volume → higher pressure → air leaves. For the phrenic nerve, remember **C3, 4, 5 keep the diaphragm alive**. Quiet inspiration is active and quiet expiration is mostly passive.
 
-## 10. Lung volumes aur capacities
+**MCQ trap:** During normal inspiration, the diaphragm moves down, not up.
 
-![Lung volumes ka original learning diagram](../Assets/lung-volumes.svg)
+<a name="10-lung-volumes-aur-capacities"></a>
 
-### Pehle 4 volumes samjho
+## 10. Lung volumes and capacities
+
+![Original lung volumes diagram](../Assets/lung-volumes.svg)
+
+<a name="pehle-4-volumes-samjho"></a>
+
+### Understand the four volumes first
 
 | Volume | Full name | Simple meaning |
 |---|---|---|
-| **TV** | Tidal Volume | Normal ek breath mein aane-jaane wali air |
-| **IRV** | Inspiratory Reserve Volume | Normal inspiration ke baad **extra air andar** le sakte ho |
-| **ERV** | Expiratory Reserve Volume | Normal expiration ke baad **extra air bahar** nikal sakte ho |
-| **RV** | Residual Volume | **Maximum forced expiration** ke baad bhi lungs mein bachi air |
+| **TV** | Tidal Volume | Air moved into or out of the lungs during one normal breath |
+| **IRV** | Inspiratory Reserve Volume | Extra air that can be breathed in after normal inspiration |
+| **ERV** | Expiratory Reserve Volume | Extra air that can be breathed out after normal expiration |
+| **RV** | Residual Volume | Air remaining in the lungs after a maximum forced expiration |
 
-### Ab 4 capacities ki formulas
+<a name="ab-4-capacities-ki-formulas"></a>
+
+### Four capacity formulas
 
 | Capacity | Formula | Easy meaning |
 |---|---|---|
-| **IC** | **TV + IRV** | Normal expiration ke baad maximum inhale karne ki capacity |
-| **VC** | **IRV + TV + ERV** | Maximum voluntarily move ki ja sakne wali air |
-| **FRC** | **ERV + RV** | **Normal quiet expiration** ke baad lungs mein bachi air |
-| **TLC** | **IRV + TV + ERV + RV** | Maximum inspiration ke baad total air |
+| **IC** | **TV + IRV** | Maximum volume that can be inhaled after normal expiration |
+| **VC** | **IRV + TV + ERV** | Maximum volume of air that can be moved voluntarily |
+| **FRC** | **ERV + RV** | Air remaining in the lungs after normal quiet expiration |
+| **TLC** | **IRV + TV + ERV + RV** | Total volume of air after maximum inspiration |
 
-**Extra shortcut:** **TLC = IC + FRC** aur **TLC = VC + RV**.
+**Extra shortcut:** **TLC = IC + FRC** and **TLC = VC + RV**.
 
-### FRC aur RV mein confusion?
-- **FRC:** Normal expiration ke baad remaining air.
-- **RV:** Maximum force se expiration ke baad remaining air.
-- Isliye **FRC = ERV + RV**, sirf RV nahi.
+<a name="frc-aur-rv-mein-confusion"></a>
+
+### Confused about FRC and RV?
+- **FRC:** Air remaining after normal expiration.
+- **RV:** Air remaining after maximum forced expiration.
+- Therefore, **FRC = ERV + RV**, not RV alone.
 
 ### Step-by-step numericals
 
-**Example 1 — IRV nikaalo:** IC = 3600 mL, TV = 550 mL.
+**Example 1 — calculate IRV:** IC = 3600 mL, TV = 550 mL.
 
 IC = TV + IRV  
 IRV = 3600 − 550 = **3050 mL**.
 
-**Example 2 — FRC nikaalo:** TLC = 5800 mL, IC = 3500 mL.
+**Example 2 — calculate FRC:** TLC = 5800 mL, IC = 3500 mL.
 
 FRC = TLC − IC = 5800 − 3500 = **2300 mL**.
 
-**Example 3 — RV nikaalo:** TLC = 5300, TV = 480, IRV = 2520, ERV = 980 mL.
+**Example 3 — calculate RV:** TLC = 5300, TV = 480, IRV = 2520, ERV = 980 mL.
 
 RV = TLC − (TV + IRV + ERV)  
 = 5300 − (480 + 2520 + 980)  
 = **1320 mL**.
 
-**Example 4 — VC se IRV:** VC = 4600, ERV = 1000, TV = 500 mL.
+**Example 4 — calculate IRV from VC:** VC = 4600, ERV = 1000, TV = 500 mL.
 
 IRV = VC − ERV − TV  
 = 4600 − 1000 − 500 = **3100 mL**.
 
-**Exam trick:** Total capacity diya ho toh missing volume ke liye **subtract** karo. Har value ki unit same rakho.
+**Exam tip:** If a total capacity is given, subtract the other volumes to find the missing one. Keep all the units consistent.
 
-### Chat-style detail, analogy aur worked example
+<a name="chat-style-detail-analogy-aur-worked-example"></a>
 
-**Analogy — air ka budget:** Ek normal breath ka amount **TV** hai. Uske baad jitna extra andar kheench sakte ho **IRV**, normal breath out ke baad jitna extra bahar nikaal sakte ho **ERV**, aur maximum force se air nikaalne ke baad bacha hua volume **RV**.
+### Explanation, analogy and worked example
 
-**Four capacities volumes ko jodkar banti hain:** IC = TV + IRV; VC = IRV + TV + ERV; FRC = ERV + RV; TLC = VC + RV.
+**Analogy — an air budget:** The amount in a normal breath is TV. The extra amount you can breathe in afterwards is IRV. The extra amount you can breathe out after a normal expiration is ERV. The volume left after maximum forced expiration is RV.
+
+**The four capacities combine volumes:** IC = TV + IRV. VC = IRV + TV + ERV. FRC = ERV + RV. TLC = VC + RV.
 
 **Solved example:** TV = 500, IRV = 3000, ERV = 1100, RV = 1200 mL.
 - **IC** = 500 + 3000 = **3500 mL**
@@ -369,7 +421,7 @@ IRV = VC − ERV − TV
 - **FRC** = 1100 + 1200 = **2300 mL**
 - **TLC** = 4600 + 1200 = **5800 mL**
 
-**Biggest confusion:** **FRC** normal quiet exhalation ke baad remaining air; **RV** maximal forced exhalation ke baad remaining air. Isliye FRC ≠ RV. Lung volume ke numerical mein pehle formula likho, phir values substitute karo.
+**Common confusion:** FRC is the air remaining after a normal quiet exhalation. RV is the air remaining after maximum forced exhalation. FRC is not equal to RV. In a lung volume calculation, write the formula first and then substitute the values.
 
 ## 11. Minute ventilation numericals
 
@@ -377,82 +429,96 @@ IRV = VC − ERV − TV
 
 
 
-Ye Day 1 mein humne kaafi practice ki thi, so formula pakka yaad rakhna:
+Remember this formula from Day 1 practice:
 
 > **Minute Ventilation (MV) = Respiratory Rate (RR) × Tidal Volume (TV)**
 
-| Kya find karna hai? | Formula |
+| What to calculate | Formula |
 |---|---|
 | **MV** | RR × TV |
 | **RR** | MV ÷ TV |
 | **TV** | MV ÷ RR |
 
-**1000 mL = 1 litre (L)**. Agar TV mL mein ho toh MV mL/min aayega.
+**1000 mL = 1 litre (L)**. If TV is in mL, MV will be in mL/min.
 
 ### Example A — Direct multiplication
 RR = 20/min, TV = 350 mL.
 
 MV = 20 × 350 = 7000 mL/min = **7 L/min**.
 
-### Example B — TV nikaalo
-MV = 7.92 L/min aur RR = 18/min.
+<a name="example-b--tv-nikaalo"></a>
 
-Pehle 7.92 L ko **7920 mL** banao.  
+### Example B — calculate TV
+MV = 7.92 L/min and RR = 18/min.
+
+First convert 7.92 L into **7920 mL**.  
 TV = 7920 ÷ 18 = **440 mL**.
 
-### Example C — RR nikaalo
+<a name="example-c--rr-nikaalo"></a>
+
+### Example C — calculate RR
 MV = 6.75 L/min, TV = 450 mL.
 
 RR = 6750 ÷ 450 = **15/min**.
 
-### Example D — Before aur after compare
+<a name="example-d--before-aur-after-compare"></a>
+
+### Example D — compare before and after
 Before: RR = 12, TV = 450 → MV = **5.4 L/min**.
 
 After: RR = 18, TV = 350 → MV = **6.3 L/min**.
 
 Increase = 6.3 − 5.4 = **0.9 L/min**.
 
-### Example E — MV same rakhni hai
-Pehle RR 12 aur TV 550 → MV **6600 mL/min**.
+<a name="example-e--mv-same-rakhni-hai"></a>
 
-Naya RR = 15, toh naya TV = 6600 ÷ 15 = **440 mL**.
+### Example E — keep MV unchanged
+Initially RR is 12 and TV is 550, so MV is **6600 mL/min**.
+
+New RR = 15, so new TV = 6600 ÷ 15 = **440 mL**.
 
 ### Example F — Percentage increase
 
 **Formula: (New MV − Old MV) ÷ Old MV × 100**
 
-Old MV = 6 L/min; New MV = 9 L/min.  
+Old MV = 6 L/min. New MV = 9 L/min.  
 Increase = 9 − 6 = 3 L/min.  
 Percentage = 3 ÷ 6 × 100 = **50%**.
 
-**Important:** Percentage mein **old/original value** se divide karna hai, new value se nahi.
+**Important:** For percentage change, divide by the old or original value rather than the new value.
 
-### Example G — RR badhne ka matlab MV hamesha badhegi?
-**Nahi!**
+<a name="example-g--rr-badhne-ka-matlab-mv-hamesha-badhegi"></a>
+
+### Example G — does faster breathing always increase MV?
+**No.**
 
 Before: 10 × 600 = 6000 mL/min.  
 After: 15 × 400 = 6000 mL/min.
 
-RR badha, lekin TV kam hua. Isliye total MV **same** hai.
+RR increased, but TV decreased. Total MV therefore remains the same.
 
-### Numericals ki 5-step checklist
-1. Question MV, RR ya TV mein se kya pooch raha hai?
-2. L aur mL ki units same hain?
-3. Formula sahi choose ki?
-4. Before aur after dono values nikali?
-5. Percentage mein original value se divide kiya?
+<a name="numericals-ki-5-step-checklist"></a>
 
-### Chat-style detail, analogy aur worked example
+### Five-step calculation checklist
+1. Is the question asking for MV, RR or TV?
+2. Are the volume units consistent (L or mL)?
+3. Did you choose the correct formula?
+4. Did you calculate both before and after values?
+5. For a percentage change, did you divide by the original value?
 
-**Analogy — bottle se paani transfer:** Har baar 500 mL transfer karo aur 12 baar repeat karo, toh 6000 mL transfer hua. **RR = trips per minute**, **TV = air per trip**. Minute ventilation = **RR × TV**.
+<a name="chat-style-detail-analogy-aur-worked-example-1"></a>
+
+### Explanation, analogy and worked example
+
+**Analogy — transferring water from a bottle:** Transfer 500 mL each time, 12 times in a minute, and a total of 6000 mL is transferred. RR is the number of breaths per minute. TV is the air moved per breath. Minute ventilation is RR × TV.
 
 **Patient A:** RR = 12/min, TV = 500 mL → MV = 12 × 500 = 6000 mL/min = **6 L/min**.
 **Patient B:** RR = 20/min, TV = 300 mL → MV = 20 × 300 = 6000 mL/min = **6 L/min**.
-B fast saans le raha hai, lekin total minute ventilation A ke equal hai. **Fast RR hamesha zyada MV nahi deta**.
+Patient B breathes faster, but the total minute ventilation is the same as patient A. A higher RR does not always mean a higher MV.
 
-**Percentage example:** Old MV = 6 L/min; new MV = 9 L/min. Increase = 3 L/min. Percentage increase = (3 ÷ 6) × 100 = **50%**. Hamesha OLD value se divide karo.
+**Percentage example:** Old MV = 6 L/min. New MV = 9 L/min. Increase = 3 L/min. Percentage increase = (3 ÷ 6) × 100 = **50%**. Always divide by the old value.
 
-**Exam trap:** Agar TV mL mein hai aur options L/min mein, answer ko **1000 se divide** karke convert karna mat bhoolo.
+**Exam trap:** If TV is in mL but the options are in L/min, divide your mL result by 1000 to convert it.
 
 ## 12. Normal respiratory values
 
@@ -470,68 +536,72 @@ B fast saans le raha hai, lekin total minute ventilation A ke equal hai. **Fast 
 | **Arterial pH** | **7.35–7.45** | unitless |
 | **HCO₃⁻** | **22–26** | mEq/L |
 
-**Dhyan:** Ye common textbook exam values hain. Actual patients mein altitude, age, condition aur lab reference ke hisaab se differences ho sakte hain. Especially pahadi regions mein oxygen numbers alag ho sakte hain.
+**Note:** These are common textbook exam values. Actual reference ranges can differ with altitude, age, patient condition and the laboratory. Oxygen levels can differ in mountainous regions, in particular.
 
 ### NORCET normal-vs-abnormal traps
-- RR **24/min** → common adult resting range se **upar**.
-- PaCO₂ **33 mmHg** → common range se **neeche**.
-- pH **7.46** → usual upper limit **7.45** se upar.
-- PaO₂ **89 mmHg** → common sea-level exam range mein.
-- **SpO₂ = % saturation**, **PaO₂ = pressure (mmHg)**. Dono ka numerical value equal hona zaroori nahi.
+- RR **24/min** → above the common adult resting range.
+- PaCO₂ **33 mmHg** → below the common range.
+- pH **7.46** → above the usual upper limit of **7.45**.
+- PaO₂ **89 mmHg** → within the common sea-level exam range.
+- **SpO₂ = percentage saturation**, **PaO₂ = partial pressure (mmHg)**. Their numerical values need not be equal.
 
 **Trick:** PaCO₂ **35–45**, pH **7.35–7.45**.
 
-### Chat-style detail, analogy aur example
+<a name="chat-style-detail-analogy-aur-example-9"></a>
 
-**Analogy — alag meters ki alag unit:** Thermometer °C dikhata hai aur weighing scale kg; dono numbers ka same hona zaroori nahi. Waise **SpO₂ percentage** hai, jabki **PaO₂ partial pressure (mmHg)** hai. Dono oxygen se related hain, par same measurement nahi.
+### Explanation, analogy and example
 
-**One combined NORCET scenario:** Adult RR = 18/min, SpO₂ = 98%, PaCO₂ = 41 mmHg aur pH = 7.47. RR common normal range mein; SpO₂ healthy sea-level reference mein; PaCO₂ 35–45 mein; lekin pH **7.47**, normal 7.35–7.45 se **upar** hai.
+**Analogy — different instruments have different units:** A thermometer measures degrees Celsius and a weighing scale measures kilograms. Their numbers need not match. Likewise, SpO₂ is a percentage, while PaO₂ is partial pressure measured in mmHg. Both relate to oxygen, but are different measurements.
 
-**Caution:** Age, altitude aur patient ki condition se real clinical interpretation badal sakti hai. Ye exam reference ranges hain, har patient ke liye fixed diagnosis rules nahi.
+**Combined NORCET scenario:** Adult RR = 18/min, SpO₂ = 98%, PaCO₂ = 41 mmHg and pH = 7.47. RR is in the common normal range. SpO₂ is within the healthy sea-level reference range. PaCO₂ is within 35–45. However, pH **7.47** is above 7.35–7.45.
 
-**Quick memory:** RR **12–20/min**, PaCO₂ **35–45 mmHg**, pH **7.35–7.45**. Question ka parameter aur uski unit pehle identify karo.
+**Caution:** Age, altitude and patient condition affect clinical interpretation. These are familiar exam reference ranges, not fixed diagnostic rules for every patient.
+
+**Quick memory:** RR **12–20/min**, PaCO₂ **35–45 mmHg** and pH **7.35–7.45**. Identify the parameter and its unit first.
 
 ## 13. Last-minute NORCET revision
 
-| Teacher poochhe… | Tumhara quick answer |
+| Quick question | Answer |
 |---|---|
-| Right lung mein lobes? | **3** |
-| Left lung mein lobes? | **2**, cardiac notch |
+| Right lung lobes? | **3** |
+| Left lung lobes? | **2**, cardiac notch |
 | Conducting zone last part? | **Terminal bronchiole** |
 | Respiratory zone first part? | **Respiratory bronchiole** |
 | Gas exchange cell? | **Type I** |
 | Surfactant cell? | **Type II** |
 | Germ-cleaning cell? | **Macrophage** |
 | Surfactant deficiency? | **Surface tension ↑, collapse risk ↑** |
-| Visceral pleura? | **Lung ki covering** |
-| Pulmonary veins kis chamber mein? | **Left atrium** |
-| Normal expiration ke baad air? | **FRC** |
-| Max forced expiration ke baad air? | **RV** |
+| Visceral pleura? | **Covering of the lungs** |
+| Which chamber receives pulmonary vein blood? | **Left atrium** |
+| Air remaining after normal expiration? | **FRC** |
+| Air remaining after maximum forced expiration? | **RV** |
 | Minute ventilation? | **RR × TV** |
 | Adult normal RR? | **12–20/min** |
 
-### Ready ho? Khud se 4 mini checks karo
+<a name="ready-ho-khud-se-4-mini-checks-karo"></a>
+
+### Four quick self-checks
 
 1. IC 3500 mL, TV 500 mL → IRV = **3000 mL**.
 2. RR 16/min, TV 450 mL → MV = **7.2 L/min**.
-3. Type II cells ka main function → **Surfactant**.
-4. pH 7.48; PaCO₂ 42 → pH usual range se **upar**.
+3. Main function of Type II cells → **Surfactant**.
+4. pH 7.48, PaCO₂ 42 → pH is above the usual range.
 
-**Ab is chapter ki practice karo:** [Day 1 ke 40 English MCQs + Hinglish explanations](../MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md) → [Final 15-question mock](../MCQs/Day-01-Final-Mock-15.md).
+**Practice this chapter:** [Day 1: 40 original English MCQs and explanations](../MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md) → [Final 15-question mock](../MCQs/Day-01-Final-Mock-15.md).
 \n\n[📝 Matching MCQs](../MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md) · [🏥 Previous Year Questions](../Previous-Year-Questions/README.md)
 
 ---
 
-**Dhyan de:** Ye hamare study notes hain, official AIIMS paper nahi. [Medical references](../References.md).
+**Note:** These are study notes, not an official AIIMS paper. [Medical references](../References.md).
 
 
 ---
 
-**🔗 Aage navigate karo:** [🏠 Chapter](../README.md) · [📝 Day 1 ke 40 MCQs](../MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md) · [🏥 Previous Year Questions](../Previous-Year-Questions/README.md) · [🔎 Sources](../References.md)
+**🔗 Continue studying:** [🏠 Chapter](../README.md) · [📝 Day 1: 40 MCQs](../MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md) · [🏥 Previous Year Questions](../Previous-Year-Questions/README.md) · [🔎 Sources](../References.md)
 
 
 ## Day 4 revisit — V/Q, dead space, gas transport
-Ventilation V = alveolar air flow; perfusion Q = pulmonary capillary blood flow. Overall V/Q approximately 0.8 (4 L/min alveolar ventilation ÷ 5 L/min perfusion). Air aur blood dono milna zaroori. Asthma/pneumonia low V/Q; blood without ventilation = shunt (V/Q=0), ventilation without perfusion = dead space (V/Q approaches infinity), PE can increase dead space. Anatomical dead space conducting zone, typical adult ~150 mL. Physiologic dead space = anatomical + alveolar.
+Ventilation V = alveolar air flow. Perfusion Q = pulmonary capillary blood flow. Overall V/Q is approximately 0.8 (4 L/min alveolar ventilation ÷ 5 L/min perfusion). Both air and blood must be present. Asthma and pneumonia can produce low V/Q. Blood flow without ventilation is shunt (V/Q=0). Ventilation without perfusion is dead space (V/Q approaches infinity). Pulmonary embolism can increase dead space. Anatomical dead space is the conducting zone, typically around 150 mL in adults. Physiologic dead space = anatomical + alveolar.
 AV = (TV − DS) × RR. Example TV 500 mL, DS 150 mL, RR 12/min: AV 4200 mL/min = 4.2 L/min, MV 6 L/min. Rapid shallow breathing may preserve MV while AV falls.
 Bohr effect: ↑CO2, ↓pH promote O2 unloading at tissues. Haldane effect: oxygen binding to Hb in lungs promotes CO2 release. Right shift of O2 dissociation curve: ↑temperature, ↑CO2, ↓pH, ↑2,3-DPG; oxygen unloading increases. Left shift opposite. [NCBI ABG](https://www.ncbi.nlm.nih.gov/books/NBK371/) · [Dead space](https://www.ncbi.nlm.nih.gov/books/NBK482501/).
 

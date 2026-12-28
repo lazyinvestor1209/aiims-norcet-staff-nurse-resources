@@ -1,14 +1,24 @@
 /* Coordinated presets. Keep data-theme light/dark for legacy semantic rules.
    Load after the page's existing styles. No layout, scoring or history changes. */
-html[data-theme-preset="sky"] {
- color-scheme:light;--bg:#f3f8fc; --paper:#ffffff; --ink:#162b42; --muted:#465c73; --line:#c6d5e5; --accent:#215a9a; --accent-bg:#e1edfa; --link:#214f91; --theme-action:#70b8e9; --theme-on-action:#12324a; --theme-action-hover:#5daee4; --theme-action-border:#216a9f; --hero:#143450; --theme-hero-glow:#245781; --hero-text:#e2effd; --theme-hero-em:#c7e1ff; --focus:#215a9a;
- --theme-nav-surface:#f3f8fc;--card:var(--paper);--hit:var(--accent-bg);
+html[data-theme-preset="daylight"] {
+ color-scheme:light;--bg:#f4f6f9; --paper:#ffffff; --ink:#18263b; --muted:#46536a; --line:#dbe0e8; --accent:#5148e5; --accent-bg:#eeedff; --link:#453bc7; --theme-action:#635bff; --theme-on-action:#ffffff; --theme-action-hover:#5148e5; --theme-action-border:#5148e5; --hero:#25304a; --theme-hero-glow:#343e60; --hero-text:#eef0fa; --theme-hero-em:#e6e5ff; --focus:#5148e5;
+ --theme-nav-surface:#f4f6f9;--card:var(--paper);--hit:var(--accent-bg);
  --ds-action:var(--theme-action);--ds-on-action:var(--theme-on-action);--ds-action-hover:var(--theme-action-hover);--ds-action-border:var(--theme-action-border,var(--theme-action));--ds-action-subtle:var(--accent-bg);--ds-action-ink:var(--link);--ds-focus:var(--focus);
  --ds-priority-important-bg:var(--accent-bg);--ds-priority-important-ink:var(--accent);--ds-priority-important-border:var(--accent);
  --studio-hero:var(--hero);--studio-onhero:#fff;--studio-subhero:var(--hero-text);
- --ambient-primary:var(--theme-action);--ambient-primary-ink:var(--theme-on-action);--ambient-raised:var(--bg);
- --ambient-hero-muted:var(--muted);--ambient-hero-border:var(--line);--ambient-hero-fill:radial-gradient(ellipse at 92% 5%,var(--accent-bg),transparent 64%),var(--bg);
- --workspace-canvas:#f3f8fc;--workspace-canvas-wash:#e6f1f8;
+ --ambient-primary:var(--theme-action);--ambient-primary-ink:var(--theme-on-action);--ambient-raised:#f9fafc;--surface-elevated:#f9fafc;
+ --ambient-hero-muted:var(--muted);--ambient-hero-border:var(--line);--ambient-hero-fill:var(--bg);
+ --workspace-canvas:#f4f6f9;--workspace-canvas-wash:#edf0f5;
+}
+html[data-theme-preset="sky"] {
+ color-scheme:light;--bg:#edf6ff; --paper:#ffffff; --ink:#18263b; --muted:#46536a; --line:#dbe0e8; --accent:#1766b0; --accent-bg:#dcecff; --link:#155a99; --theme-action:#1766b0; --theme-on-action:#ffffff; --theme-action-hover:#11538f; --theme-action-border:#1766b0; --hero:#193c60; --theme-hero-glow:#265276; --hero-text:#e7f3ff; --theme-hero-em:#dcecff; --focus:#1766b0;
+ --theme-nav-surface:#edf6ff;--card:var(--paper);--hit:var(--accent-bg);
+ --ds-action:var(--theme-action);--ds-on-action:var(--theme-on-action);--ds-action-hover:var(--theme-action-hover);--ds-action-border:var(--theme-action-border,var(--theme-action));--ds-action-subtle:var(--accent-bg);--ds-action-ink:var(--link);--ds-focus:var(--focus);
+ --ds-priority-important-bg:var(--accent-bg);--ds-priority-important-ink:var(--accent);--ds-priority-important-border:var(--accent);
+ --studio-hero:var(--hero);--studio-onhero:#fff;--studio-subhero:var(--hero-text);
+ --ambient-primary:var(--theme-action);--ambient-primary-ink:var(--theme-on-action);--ambient-raised:#f5faff;--surface-elevated:#f5faff;
+ --ambient-hero-muted:var(--muted);--ambient-hero-border:var(--line);--ambient-hero-fill:var(--bg);
+ --workspace-canvas:#edf6ff;--workspace-canvas-wash:#e1effd;
 }
 html[data-theme-preset="mint"] {
  color-scheme:light;--bg:#eff7f3; --paper:#f9fefa; --ink:#163831; --muted:#48635b; --line:#c8ded3; --accent:#196550; --accent-bg:#e0f2e9; --link:#165947; --theme-action:#196550; --theme-on-action:#ffffff; --theme-action-hover:#134c3d; --hero:#163d33; --theme-hero-glow:#266b53; --hero-text:#e0f5e9; --theme-hero-em:#bcf1d5; --focus:#196550;
@@ -137,4 +147,61 @@ html[data-theme-preset] .series-overview {background:var(--workspace-canvas-wash
    surface colors. Normal hover/selection transitions resume immediately. */
 html[data-theme-switching],html[data-theme-switching] *,html[data-theme-switching] *::before,html[data-theme-switching] *::after {
  transition:none!important;
+}
+
+/* Daylight surfaces and low-cost tactile state: the full hit box never shrinks.
+   Primary fill uses Stripe-inspired indigo; darker shades support readable
+   text/focus. Semantic answers, locks, caution and timer colors are separate. */
+html:is([data-theme-preset="sky"],[data-theme-preset="daylight"]) :is(.studio-search-dialog,.theme-preset-menu){
+ background:var(--surface-elevated);border-color:var(--line);
+}
+:is(.timer,.quiz-timer,.collection-timer,.streak-stat,.metric-tile strong,.result-stat strong,.result-score strong,.daily-progress strong,.panel-count,.latest-score,.section-end-clock,.review-pager){
+ font-variant-numeric:tabular-nums;
+}
+@media(prefers-reduced-motion:no-preference){
+ .studio-react #home :is(a.personal-preview-link,a.daily-progress-link),
+ .studio-react #home #chapter-insights-panel .learning-actions>a {
+   -webkit-tap-highlight-color:transparent;
+ }
+ :is(.studio-react #home :is(a.personal-preview-link,a.daily-progress-link),.studio-react #home #chapter-insights-panel .learning-actions>a,.studio-react #reader button.inline-search-toggle)::before {
+   transition:background-color 150ms ease-out,border-color 150ms ease-out,transform 150ms ease-out;
+ }
+ :is(.studio-react #home :is(a.personal-preview-link,a.daily-progress-link),.studio-react #home #chapter-insights-panel .learning-actions>a,.studio-react #reader button.inline-search-toggle):active::before {
+   transform:scale(.98);
+ }
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ html:is([data-theme-preset="sky"],[data-theme-preset="daylight"]).studio-react #library .chapter-card{
+   transition:transform 150ms ease-out,box-shadow 150ms ease-out,border-color 150ms ease-out;
+ }
+ html:is([data-theme-preset="sky"],[data-theme-preset="daylight"]).studio-react #library .chapter-card:hover{
+   transform:translateY(-2px);box-shadow:0 6px 20px rgba(15,23,42,.08);
+ }
+}
+
+/* Compact ordinary home actions reuse the 32px face / 44px hit-area policy. */
+html[data-theme-preset].studio-react #home .hero-actions .cta,html.studio-react #home .study-streak .streak-check-in{
+ position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;width:max-content;max-width:100%;min-height:44px;padding:5px 9px;border:0;background:transparent;box-shadow:none;color:var(--ds-on-action);font-size:12px;line-height:1.25
+}
+html[data-theme-preset].studio-react #home .hero-actions .cta::before,html.studio-react #home .study-streak .streak-check-in::before{content:"";position:absolute;inset:6px 0;z-index:-1;border-radius:8px;background:var(--ds-action);border:1px solid var(--ds-action-border);pointer-events:none}
+html[data-theme-preset].studio-react #home .hero-actions .cta:hover,html[data-theme-preset].studio-react #home .hero-actions .cta:active,html.studio-react #home .study-streak .streak-check-in:hover{background:transparent;border-color:transparent}
+html[data-theme-preset].studio-react #home .hero-actions .cta:hover::before,html.studio-react #home .study-streak .streak-check-in:hover:not([aria-disabled="true"])::before{background:var(--ds-action-hover)}
+html.studio-react #home .study-streak .streak-check-in[aria-disabled="true"]{background:transparent;color:#fff;cursor:default}
+html.studio-react #home .study-streak .streak-check-in[aria-disabled="true"]::before{background:#008000;border-color:#008000}
+html.studio-react body #home .hero-mock-series{min-height:50px;gap:6px;padding:5px 8px;background:var(--ds-action-subtle);border:1px solid var(--ds-action-border);color:var(--ink);box-shadow:none}
+html.studio-react body #home .hero-mock-series strong{color:var(--ds-action-ink);font-size:13px}
+html.studio-react body #home .hero-mock-series small{opacity:1;color:var(--muted);font-size:11px}
+html.studio-react body #home .hero-mock-series::before{color:var(--ds-action-ink)}
+html.studio-react body #home .hero-mock-series:focus-visible{outline:2px solid var(--ds-focus);outline-offset:2px}
+@media(hover:hover){html.studio-react body #home .hero-mock-series:hover{filter:none;box-shadow:0 3px 10px rgba(15,23,42,.09)}}
+@media(forced-colors:active){html[data-theme-preset].studio-react #home .hero-actions .cta,html.studio-react #home .study-streak .streak-check-in{border:1px solid ButtonText;background:ButtonFace;color:ButtonText}}
+/* Larger text only on narrow nested Library/Progress routes. Preserve touch targets
+   and wrapping rather than applying a broad font scale to the study reader. */
+@media(max-width:700px){
+ html.studio-react #library .chapter-card .chapter strong,html.studio-react #progress-page #progress-list .completion-chapter>summary>div>strong{font-size:15px;line-height:1.35;overflow-wrap:anywhere}
+ html.studio-react #library .primary-chapter-links>a,html.studio-react #reader #sections>a,html.studio-react #progress-page #progress-list .progress-chapter-shortcuts>a{font-size:13px;line-height:1.35;white-space:normal;overflow-wrap:anywhere;min-width:0}
+ html.studio-react :is(#library .chapter-links,#reader #sections) a .resource-question-count .study-tag,html.studio-react #reader #content .chapter-destination .resource-question-count .study-tag,
+ html.studio-react :is(#library .chapter-links,#reader #sections) a>.folder-progress-status,html.studio-react #reader #content .chapter-destination>.folder-progress-status{font-size:12px;line-height:1.3;white-space:normal}
+ html.studio-react #reader #content .chapter-destination strong,html.studio-react #progress-page #progress-list .completion-category-copy .section-count-title strong,html.studio-react #progress-page .completion-category .completion-resource .completion-resource-title strong,html.studio-react #reader #content .index-link-list .tracked-resource-card>a{font-size:14px;line-height:1.35}
+ html.studio-react #progress-page :is(.section-count-inventory,.progress-inventory-label,.completion-question-label,.theory-topic-status,.section-video-status),html.studio-react #reader #content .tracked-resource-card .tracked-resource-status>.tracked-resource-line{font-size:12px;line-height:1.35;white-space:normal;overflow-wrap:anywhere}
 }

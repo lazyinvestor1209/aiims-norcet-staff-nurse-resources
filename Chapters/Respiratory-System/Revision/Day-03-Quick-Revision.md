@@ -35,7 +35,7 @@
 | LTOT | Stable confirmed severe resting hypoxemia. PaO2 ≤55 mmHg or selected patients above 55 and below 60 with qualifying complications |
 | Montelukast | New neuropsychiatric symptoms: stop medication and contact healthcare professional immediately. Not acute rescue |
 
-**Dhyan de:** GINA ka 92–95% acute asthma target aur hypercapnia-risk COPD ka 88–92% target different situations ke liye hain. Normal SpO2 se normal PaCO2 prove nahi hoti. Patient ki consciousness, breathing effort aur clinical condition assess karo. GOLD 1–4 airflow obstruction grades hain, A/B/E symptoms aur exacerbations par based hai. Older exam keys aur current clinical guidelines ko alag samjho.
+**Remember:** GINA's 92–95% target for acute asthma and the 88–92% target for COPD patients at risk of hypercapnia apply to different situations. Normal SpO2 does not prove that PaCO2 is normal. Assess the patient's consciousness, breathing effort and clinical condition. GOLD 1–4 are grades of airflow obstruction. A/B/E groups are based on symptoms and exacerbations. Distinguish older exam keys from current clinical guidelines.
 
 [GINA 2026 summary and figure 9](https://ginasthma.org/2026-gina-summary-guide/) · [GOLD 2027](https://goldcopd.org/2027-gold-report-and-pocket-guide/) · [FDA montelukast warning](https://www.fda.gov/drugs/drug-safety-communications/fda-requires-boxed-warning-about-serious-mental-health-side-effects-asthma-and-allergy-drug). [Source-traced Day 3 practice](../Previous-Year-Questions/Day-03-Reported-Nursing-Exam-Questions.md). New guidance study-ready, not an attempted score.
 
@@ -64,7 +64,7 @@
 | NRBM collapsed bag | Check supply/flow/device and assess patient |
 | Venturi mask | Air entrainment ports open |
 
-**Flow:** Cannula 1–6 L/min, simple mask 5–10 L/min (some protocols 6–10), NRBM 10–15 L/min. Venturi flow adapter-specific hai. Actual FiO2 variable devices mein estimate hai. Prescribed target aur device instructions follow karo.
+**Flow:** Cannula 1–6 L/min, simple mask 5–10 L/min (some protocols 6–10), NRBM 10–15 L/min. Venturi flow depends on the adapter. Actual FiO2 is an estimate with variable-concentration devices. Follow the prescribed target and device instructions.
 
 [Chapter](../README.md) | [Day 3 diseases](../Concepts/Day-03-Asthma-COPD-Chronic-Bronchitis-Emphysema.md) | [Day 3 care](../Concepts/Day-03-Inhalers-Oxygen-Nebulization-Nursing-Management.md) | [Previous Year Questions](../Previous-Year-Questions/README.md) | [Revision](../Revision/Day-03-Quick-Revision.md) | [References](../References.md)
 

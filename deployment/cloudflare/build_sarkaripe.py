@@ -3,7 +3,7 @@
 
 Cloudflare Pages build command: python3 deployment/cloudflare/build_sarkaripe.py
 Output: deployment/cloudflare/public
-Default noindex is intentional until the actual public deployment is verified.
+Indexing is limited to explicitly listed canonical public routes in _headers.
 No source questions, storage keys, or GitHub Pages assets are modified.
 """
 import os
@@ -12,6 +12,8 @@ from pathlib import Path
 import build
 
 PUBLIC_HOST = "https://sarkaripe.pages.dev"
+# Public HTML ownership proof issued by Google Search Console for this URL prefix.
+SEARCH_CONSOLE_TAG = '<meta name="google-site-verification" content="MGR2S4-n0xnEVecUZwgQdTa2IpsklqxaPng351V5Qoc" />'
 OLD_MARK = '<span>Nursing<span class="brand-accent">Study</span><small>H U B</small></span>'
 NEW_MARK = '<span>Sarkari<span class="brand-accent">Pe</span><small>NURSING</small></span>'
 HTML_FILES = (
@@ -58,18 +60,35 @@ def brand(site):
     rewrite(site / "study-backup.js", lambda value: value.replace(
         "Choose a valid GovPrep JSON backup.", "Choose a valid SarkariPe JSON backup."
     ))
-    # No release-wide change to preview headers or GitHub Pages. Indexing
-    # is a deliberate opt-in exclusively for the verified main release.
+    # Preserve the legacy flag's main-build guard, but never globally strip
+    # noindex: the packaged header file now limits indexing to the exact
+    # canonical host and explicitly listed public paths. Preview aliases,
+    # backup pages and raw source remain protected.
     if os.environ.get("SARKARIPE_ENABLE_INDEX") == "1":
         if os.environ.get("CF_PAGES") != "1" or os.environ.get("CF_PAGES_BRANCH") != "main":
             raise RuntimeError("Indexing is only allowed for the main Cloudflare build")
-        headers = site / "_headers"
-        rewrite(headers, lambda value: value.replace("  X-Robots-Tag: noindex\n", ""))
+
+
+def add_search_console_verification(site):
+    """Add ownership proof only to the main Cloudflare artifact, not source HTML."""
+    if os.environ.get("CF_PAGES") != "1" or os.environ.get("CF_PAGES_BRANCH") != "main":
+        return
+
+    def transform(html):
+        if html.count("</head>") != 1:
+            raise RuntimeError("Expected one homepage head closing tag")
+        head, rest = html.split("</head>", 1)
+        if SEARCH_CONSOLE_TAG in head:
+            return html
+        return head + "  " + SEARCH_CONSOLE_TAG + "\n</head>" + rest
+
+    rewrite(Path(site) / "index.html", transform)
 
 
 def main():
     build.main()
     brand(build.OUTPUT)
+    add_search_console_verification(build.OUTPUT)
     print("SarkariPe presentation applied; question inventory and IDs unchanged.")
 
 

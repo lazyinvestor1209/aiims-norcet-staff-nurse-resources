@@ -6,16 +6,17 @@
  * The content, routes, exam keys, and learner storage are not changed by this layer.
  */
 :root {
-  --ds-action:#2563a8;
+  --ds-action:#635bff;
   --ds-on-action:#fff;
-  --ds-action-hover:#1d4f91;
-  --ds-action-border:#8abaff;
-  --ds-action-subtle:#eaf3ff;
-  --ds-action-ink:#1d4f91;
-  --ds-focus:#2563a8;
+  --ds-action-hover:#5148e5;
+  --ds-action-border:#5148e5;
+  --ds-action-subtle:#eeedff;
+  --ds-action-ink:#453bc7;
+  --ds-focus:#5148e5;
   --ds-control:44px;
-  --ds-control-compact:36px;
-  --ds-transition:150ms ease;
+  --ds-control-compact:34px;
+  --ds-button-face-inset:6px;
+  --ds-transition:150ms ease-out;
   --ds-priority-basic-bg:#f1f5f9;
   --ds-priority-basic-ink:#475569;
   --ds-priority-basic-border:#b8c3d2;
@@ -686,6 +687,12 @@ html.studio-react{
 .studio-react .studio-search-dialog .studio-search-box{padding:3px 5px;gap:5px}
 .studio-react .studio-search-dialog .studio-search-box input{min-height:var(--ds-control);padding:4px 0}
 .studio-react .studio-search-dialog .studio-search-results a{padding:6px 8px;min-height:var(--ds-control)}
+/* On touch layouts, leave a small geometry allowance while the search panel enters.
+   The scrollable grid retains each full touch target; rows never compress. */
+@media(max-width:700px){
+ .studio-react .studio-search-dialog .studio-search-results{grid-auto-rows:minmax(46px,auto);align-content:start}
+ .studio-react .studio-search-dialog .studio-search-results a{min-height:46px}
+}
 @media(max-width:600px){
  .studio-react #reader .reader-head{padding:6px 8px}
  .studio-react #reader .reader-head #reader-title{font-size:20px}
@@ -1012,19 +1019,19 @@ html.studio-react{
 }
 
 /* Small routine CTAs: keep the previously tested 44px clickable box while
-   drawing a 36px compact button face. No change to timed-test UI or search inputs. */
+   drawing a nominal 32px compact button face. No change to timed-test UI or search inputs. */
 .studio-react #home #chapter-insights-panel .learning-actions > :is(a,button){
   position:relative;isolation:isolate;box-sizing:border-box;
   display:inline-flex;align-items:center;justify-content:center;
   min-height:var(--ds-control);min-width:var(--ds-control);
-  padding:3px 10px;gap:5px;margin:0;
+  padding:5px 8px;gap:5px;margin:0;
   border:1px solid transparent;border-radius:var(--ds-radius);
   background:transparent;box-shadow:none;
   font-size:12px;font-weight:650;line-height:1.25;
   color:var(--ink);text-decoration:none;transform:none;
 }
 .studio-react #home #chapter-insights-panel .learning-actions > :is(a,button)::before{
-  content:"";position:absolute;inset:3px 0;z-index:-1;pointer-events:none;
+  content:"";position:absolute;inset:var(--ds-button-face-inset) 0;z-index:-1;pointer-events:none;
   border:1px solid var(--line);border-radius:8px;background:var(--paper);
 }
 .studio-react #home #chapter-insights-panel .learning-actions > a{
@@ -1066,9 +1073,9 @@ html.studio-react{
   .studio-react #library .library-toolbar :is(#library-search-toggle,#library-panel-toggle),
   .studio-react #progress-page #progress-filter-toggle,
   .studio-react #metrics #metrics-filter-toggle{
-    width:var(--ds-control-compact);height:var(--ds-control-compact);
-    min-width:var(--ds-control-compact);min-height:var(--ds-control-compact);
-    flex:0 0 var(--ds-control-compact);padding:0;transform:none;
+    width:36px;height:36px;
+    min-width:36px;min-height:36px;
+    flex:0 0 36px;padding:0;transform:none;
   }
   .studio-react :is(#library,#progress-page,#metrics) .filter-summary .quiet-action,
   .studio-react :is(#home,#library,#progress-page,#metrics,#reader) .panel-text-link[data-pending-videos]{
@@ -1082,7 +1089,7 @@ html.studio-react{
 
 /* Apply the Daily Challenge primary face to comparable ordinary text actions,
    not exam nav, answer choices, icon-only controls, reset/delete or form inputs.
-   Same 44px hit target and 38px visible face, in all saved theme presets. */
+   Same 44px hit target and nominal 32px visible face, in all saved theme presets. */
 :is(.studio-react #home :is(a.personal-preview-link,a.daily-progress-link),
 .studio-react #home :is(#weekly-challenge-panel,#full-syllabus-history-panel) a.panel-text-link,
 .studio-react :is(#library,#progress-page,#metrics,#reader,#resume-page,#saved-page) :is(a.panel-text-link:not([data-pending-videos]),a.reader-progress-link,a.studio-action,.personal-heading>a,.metrics-progress-link>a),
@@ -1090,7 +1097,7 @@ html.studio-react{
  position:relative;isolation:isolate;box-sizing:border-box;
  display:inline-flex;align-items:center;justify-content:center;
  min-height:var(--ds-control);min-width:var(--ds-control);max-width:100%;width:max-content;
- padding:3px 10px;gap:5px;margin-block:0;
+ padding:5px 8px;gap:5px;margin-block:0;
  border:1px solid transparent;border-radius:var(--ds-radius);
  background:transparent;box-shadow:none;color:var(--ds-on-action);
  font-size:12px;font-weight:650;line-height:1.25;text-decoration:none;
@@ -1100,7 +1107,7 @@ html.studio-react{
 .studio-react #home :is(#weekly-challenge-panel,#full-syllabus-history-panel) a.panel-text-link,
 .studio-react :is(#library,#progress-page,#metrics,#reader,#resume-page,#saved-page) :is(a.panel-text-link:not([data-pending-videos]),a.reader-progress-link,a.studio-action,.personal-heading>a,.metrics-progress-link>a),
 .studio-react #reader button.inline-search-toggle)::before{
- content:"";position:absolute;inset:3px 0;z-index:-1;pointer-events:none;
+ content:"";position:absolute;inset:var(--ds-button-face-inset) 0;z-index:-1;pointer-events:none;
  border:1px solid var(--ds-action-border,var(--ds-action));border-radius:8px;background:var(--ds-action);
 }
 :is(.studio-react #home :is(a.personal-preview-link,a.daily-progress-link),

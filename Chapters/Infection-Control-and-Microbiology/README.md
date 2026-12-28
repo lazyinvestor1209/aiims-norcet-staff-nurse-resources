@@ -4,7 +4,7 @@
 
 The totals include all catalogued banks; earlier named practice packages and progress notes below are retained as historical records, not the overall inventory. Availability does not imply learner completion or independent clinical certification.
 
-**In progress, not studied.** All 30 of 30 defined topic groups now contain 40 new original MCQs each. Four earlier starter questions remain separately preserved. Three independent 120-question chapter mocks are available, with 48 Easy, 48 Medium and 24 Difficult questions each. See [Mock 01](Mock-Tests/Infection-Control-and-Microbiology-Mock-Test-01-120-Original-MCQs.md), [Mock 02](Mock-Tests/Infection-Control-and-Microbiology-Mock-Test-02-120-Original-MCQs.md) and [Mock 03](Mock-Tests/Infection-Control-and-Microbiology-Mock-Test-03-120-Original-MCQs.md).
+**In progress, not studied.** All 30 of 30 defined topic groups now contain 40 new original MCQs each. Four earlier starter questions remain separately preserved. Five independent 120-question chapter mocks are available, with 48 Easy, 48 Medium and 24 Difficult questions each. See [Mock 01](Mock-Tests/Infection-Control-and-Microbiology-Mock-Test-01-120-Original-MCQs.md), [Mock 02](Mock-Tests/Infection-Control-and-Microbiology-Mock-Test-02-120-Original-MCQs.md), [Mock 03](Mock-Tests/Infection-Control-and-Microbiology-Mock-Test-03-120-Original-MCQs.md), [Mock 04](Mock-Tests/Infection-Control-and-Microbiology-Mock-Test-04-120-Original-MCQs.md) and [Mock 05](Mock-Tests/Infection-Control-and-Microbiology-Mock-Test-05-120-Original-MCQs.md).
 
 | Section | Open |
 |---|---|

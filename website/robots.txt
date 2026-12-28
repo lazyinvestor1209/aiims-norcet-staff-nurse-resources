@@ -1,0 +1,5 @@
+# Public study website. Cloudflare may prepend its managed bot directives.
+User-agent: *
+Allow: /
+
+Sitemap: https://sarkaripe.pages.dev/sitemap.xml

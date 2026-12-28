@@ -1,244 +1,282 @@
-# 🩺 Day 2 — Respiratory Assessment & Diagnostics | Complete Hinglish Notes
+<a name="-day-2--respiratory-assessment--diagnostics--complete-hinglish-notes"></a>
 
-**AIIMS NORCET 12 + HP Staff Nurse • Simple Hindi-English • Basic se exam level tak**
+# 🩺 Day 2 — Respiratory Assessment & Diagnostics | Complete Plain-English Notes
 
-[🏠 Chapter](../README.md) · [📝 Day 2 ke 36 MCQs](../MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) · [🏥 Previous Year Questions](../Previous-Year-Questions/README.md) · [🔎 Sources](../References.md)
+**AIIMS NORCET 12 + HP Staff Nurse • Simple English • From basics to exam level**
 
-> **Dhyan de:** Notes easy Hinglish mein hain. IPPA, ABG aur spirometry ke basics cover hain. Diagnostic investigations ka abhi sirf intro padha hai.
+[🏠 Chapter](../README.md) · [📝 Day 2: 36 MCQs](../MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) · [🏥 Previous Year Questions](../Previous-Year-Questions/README.md) · [🔎 Sources](../References.md)
 
-## 📚 Is guide mein kya-kya hai?
+> **Note:** These notes explain IPPA, ABG, and basic spirometry in simple English. Diagnostic investigations are covered at an introductory level.
 
-1. [Respiratory assessment ka order — IPPA](#1-respiratory-assessment-ka-order--ippa)
-2. [Inspection — patient ko dekhna](#2-inspection--patient-ko-dekhna)
-3. [Palpation — haath se feel karna](#3-palpation--haath-se-feel-karna)
-4. [Percussion — chest tap karna](#4-percussion--chest-tap-karna)
-5. [Auscultation — stethoscope se sunna](#5-auscultation--stethoscope-se-sunna)
-6. [ABG ke basic values](#6-abg-ke-basic-values)
+<a name="-is-guide-mein-kya-kya-hai"></a>
+
+## 📚 What this guide covers
+
+1. [Respiratory assessment sequence — IPPA](#1-respiratory-assessment-ka-order--ippa)
+2. [Inspection — observing the patient](#2-inspection--patient-ko-dekhna)
+3. [Palpation — feeling with your hands](#3-palpation--haath-se-feel-karna)
+4. [Percussion — tapping the chest](#4-percussion--chest-tap-karna)
+5. [Auscultation — listening with a stethoscope](#5-auscultation--stethoscope-se-sunna)
+6. [Basic ABG values](#6-abg-ke-basic-values)
 7. [ABG interpretation — step by step](#7-abg-interpretation--step-by-step)
-8. [Spirometry — FEV₁, FVC aur ratio](#8-spirometry--fev₁-fvc-aur-ratio)
+8. [Spirometry — FEV₁, FVC and their ratio](#8-spirometry--fev₁-fvc-aur-ratio)
 9. [Basic diagnostic investigations](#9-basic-diagnostic-investigations)
 10. [NORCET last-minute revision](#10-norcet-last-minute-revision)
 
 ---
 
-## 🎬 Day 2 — Topic-wise YouTube padhai aur MCQ practice
+<a name="-day-2--topic-wise-youtube-padhai-aur-mcq-practice"></a>
 
-**Dhyan de:** Specific video links aur descriptions 25 Nov 2026 ko check kiye; full video content individually nahi dekha. Jahan exact MCQ video nahi mila, fake link nahi dala.
+## 🎬 Day 2 — Topic-wise YouTube learning and MCQ practice
 
-| Day 2 studied topic | Concept padhne ka YouTube video | YouTube MCQ practice | Kaise use karo? |
+**Note:** Specific video links and descriptions were checked on 25 November 2026. Full video content was not individually reviewed. Where an exact MCQ video could not be verified, none was listed.
+
+| Day 2 studied topic | YouTube concept video | YouTube MCQ practice | How to use it |
 |---|---|---|---|
 | IPPA order / inspection | [Alka Medical Education — Respiratory IPPA Hindi](https://www.youtube.com/watch?v=PdbeHsh1OPM) | [Respiratory mixed MCQs — Om Nursing Academy](https://www.youtube.com/watch?v=_dOjXZ6vCck) | Look → feel → tap → listen |
-| Palpation / fremitus | [Alka Medical Education — IPPA (palpation)](https://www.youtube.com/watch?v=PdbeHsh1OPM) | Topic-specific video **verify nahi hua**; [hamare MCQs](../MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) | Chest expansion aur tactile fremitus |
-| Percussion | [Alka Medical Education — IPPA (percussion)](https://www.youtube.com/watch?v=PdbeHsh1OPM) | Topic-specific video **verify nahi hua**; [hamare MCQs](../MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) | Resonance, dullness aur hyperresonance |
-| Auscultation / breath sounds | [The Nursing Notes — Respiratory assessment and breath sounds](https://www.youtube.com/watch?v=9AU9hnGJYrg) | [Respiratory mixed MCQs](https://www.youtube.com/watch?v=_dOjXZ6vCck) | Wheeze, crackles, rhonchi aur stridor; video mein in topics ka description diya hai |
-| ABG basic normal values | [Nursing Aura — ABG analysis Hindi](https://www.youtube.com/watch?v=zDNYqK2epPs) | [Ambition Nursing Classes — ABG MCQs](https://www.youtube.com/watch?v=G_2-0P9EfAg) | pH, PaCO₂, HCO₃ ke normal values |
-| ABG simple interpretation | [Nursing Aura — ABG interpretation](https://www.youtube.com/watch?v=zDNYqK2epPs) | [Ambition Nursing Classes — Acid-base MCQs](https://www.youtube.com/watch?v=G_2-0P9EfAg) | Acidosis vs alkalosis; compensation wale **advanced** Q abhi skip karo |
-| Spirometry FEV₁/FVC | [Geeky Medics — Spirometry interpretation (English, ~7 min)](https://www.youtube.com/watch?v=qW8ujyrLZxk) | Dedicated beginner spirometry MCQ video **verify nahi hua**; [hamare MCQs](../MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) | FEV₁, FVC aur ratio; video mein advanced details bhi hain |
-| Diagnostic investigations (intro only) | [Nursing Aura — ABG basics](https://www.youtube.com/watch?v=zDNYqK2epPs) | [Respiratory mixed MCQs](https://www.youtube.com/watch?v=_dOjXZ6vCck) | Abhi sirf ABG, SpO₂ aur spirometry basics; advanced procedures mat padho |
+| Palpation / fremitus | [Alka Medical Education — IPPA (palpation)](https://www.youtube.com/watch?v=PdbeHsh1OPM) | Topic-specific video not verified. [Practice MCQs](../MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) | Chest expansion and tactile fremitus |
+| Percussion | [Alka Medical Education — IPPA (percussion)](https://www.youtube.com/watch?v=PdbeHsh1OPM) | Topic-specific video not verified. [Practice MCQs](../MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) | Resonance, dullness and hyperresonance |
+| Auscultation / breath sounds | [The Nursing Notes — Respiratory assessment and breath sounds](https://www.youtube.com/watch?v=9AU9hnGJYrg) | [Respiratory mixed MCQs](https://www.youtube.com/watch?v=_dOjXZ6vCck) | Wheeze, crackles, rhonchi and stridor are described in the video listing |
+| ABG basic normal values | [Nursing Aura — ABG analysis Hindi](https://www.youtube.com/watch?v=zDNYqK2epPs) | [Ambition Nursing Classes — ABG MCQs](https://www.youtube.com/watch?v=G_2-0P9EfAg) | Normal ranges for pH, PaCO₂ and HCO₃ |
+| ABG simple interpretation | [Nursing Aura — ABG interpretation](https://www.youtube.com/watch?v=zDNYqK2epPs) | [Ambition Nursing Classes — Acid-base MCQs](https://www.youtube.com/watch?v=G_2-0P9EfAg) | Acidosis versus alkalosis. Skip advanced compensation questions for now. |
+| Spirometry FEV₁/FVC | [Geeky Medics — Spirometry interpretation (English, ~7 min)](https://www.youtube.com/watch?v=qW8ujyrLZxk) | Dedicated beginner spirometry MCQ video not verified. [Practice MCQs](../MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) | FEV₁, FVC and their ratio. The video also includes advanced details. |
+| Diagnostic investigations (intro only) | [Nursing Aura — ABG basics](https://www.youtube.com/watch?v=zDNYqK2epPs) | [Respiratory mixed MCQs](https://www.youtube.com/watch?v=_dOjXZ6vCck) | Focus on basic ABG, SpO₂ and spirometry for now, not advanced procedures |
 
-**Exam practice:** [Day 2 ke 36 English MCQs + detailed Hinglish explanations](../MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md). ABG MCQ video mein compensation wale advanced questions aate hain—hamari current study limit ke bahar hain.
+**Exam practice:** [Day 2: 36 original English MCQs and explanations](../MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md). The ABG MCQ video also includes advanced compensation questions, which are beyond the current study scope.
 
 
 ---
 
-## 1. Respiratory assessment ka order — IPPA
+<a name="1-respiratory-assessment-ka-order--ippa"></a>
+
+## 1. Respiratory assessment sequence — IPPA
 
 ![Original IPPA sequence diagram](../Assets/assessment-map.svg)
 
-Physical assessment mein hum commonly **IPPA** follow karte hain:
+During a routine physical respiratory assessment, we commonly follow **IPPA**:
 
 | Letter | Step | Easy meaning |
 |---|---|---|
-| **I** | **Inspection** | **Dekho** — patient ki breathing observe karo |
-| **P** | **Palpation** | **Feel karo** — haath se chest movement aur vibration |
-| **P** | **Percussion** | **Tap karo** — chest tap karke note suno |
-| **A** | **Auscultation** | **Stethoscope se suno** — breath sounds |
+| **I** | **Inspection** | **Look** — observe the patient's breathing |
+| **P** | **Palpation** | **Feel** — use your hands to examine chest movement and vibration |
+| **P** | **Percussion** | **Tap** — tap the chest and listen to the note |
+| **A** | **Auscultation** | **Listen with a stethoscope** — assess breath sounds |
 
 **Trick:** *I = Inspect, P = Palpate, P = Percuss, A = Auscultate.*
 
-Routine exam mein patient ko explain karo, comfortable position do aur dono sides ko compare karo. Agar patient ko severe breathing distress ho toh assessment complete karne se pehle urgent clinical help/escalation zaroori hai.
+In a routine examination, explain the procedure, position the patient comfortably and compare both sides. If the patient has severe breathing distress, urgent clinical help and escalation take priority over completing the routine sequence.
 
-### Chat-style detail, analogy aur example
+<a name="chat-style-detail-analogy-aur-example"></a>
 
-**Analogy — mechanic ki systematic check:** Car ko dekhkar, haath se check karke, tap karke aur sound sunkar problem ke clues milte hain. Respiratory physical examination mein routine order **Inspection → Palpation → Percussion → Auscultation** hai.
+### Explanation, analogy and example
 
-**One patient example:** Nurse chest rise aur respiratory effort **dekhti hai** (inspection); hands se chest expansion **feel** karti hai (palpation); chest ko **tap** karke note compare karti hai (percussion); stethoscope se breath sounds **sunti** hai (auscultation).
+**Analogy — a mechanic's systematic check:** Looking, feeling, tapping and listening to a car can reveal different clues about a problem. A routine respiratory examination follows a similar sequence: **Inspection → Palpation → Percussion → Auscultation**.
 
-**Exam trick:** **IPPA = Look, Feel, Tap, Listen.** Severe respiratory distress ho toh patient safety aur urgent clinical assessment routine sequence se pehle aa sakte hain.
+**Patient example:** The nurse observes chest rise and breathing effort (inspection), feels chest expansion with the hands (palpation), taps the chest to compare notes (percussion), and listens to breath sounds with a stethoscope (auscultation).
 
-## 2. Inspection — patient ko dekhna
+**Exam tip:** IPPA = Look, Feel, Tap, Listen. With severe respiratory distress, patient safety and urgent assessment may take priority over the routine sequence.
+
+<a name="2-inspection--patient-ko-dekhna"></a>
+
+## 2. Inspection — observing the patient
 
 ![IPPA assessment findings side by side](../Assets/respiratory-exam-findings.svg)
 
 
 
-**Inspection** ka matlab hai patient ko **touch kiye bina observe** karna.
+**Inspection** means observing the patient without touching them.
 
-### Kya-kya check karna hai?
-- **Respiratory rate (RR):** Ek minute mein kitni breaths le raha hai?
-- **Rhythm:** Breaths regular hain ya irregular?
-- **Depth:** Saans shallow hai ya normal/deep?
-- **Chest symmetry:** Right aur left dono chest sides equally rise kar rahi hain?
-- **Work of breathing:** Accessory muscles use ho rahe hain? Nasal flaring ya retractions dikh rahe hain?
-- **Posture aur speech:** Patient comfortably bol pa raha hai ya saans phool rahi hai?
-- **Colour aur SpO₂:** Broader assessment ka part ho sakta hai.
+<a name="kya-kya-check-karna-hai"></a>
+
+### What should you check?
+- **Respiratory rate (RR):** How many breaths does the patient take in one minute?
+- **Rhythm:** Is breathing regular or irregular?
+- **Depth:** Are the breaths shallow, normal or deep?
+- **Chest symmetry:** Do the right and left sides of the chest rise equally?
+- **Work of breathing:** Is the patient using accessory muscles? Are nasal flaring or retractions visible?
+- **Posture and speech:** Can the patient speak comfortably, or are they short of breath?
+- **Colour and SpO₂:** These may be part of the broader assessment.
 
 ### Rate-related words
-- **Tachypnea:** Breathing usual range se **fast**.
-- **Bradypnea:** Breathing usual range se **slow**.
-- Adult resting RR ka common exam range **12–20/min**.
+- **Tachypnea:** Breathing faster than the usual range.
+- **Bradypnea:** Breathing slower than the usual range.
+- The common exam range for resting adult RR is **12–20/min**.
 
-**Example:** RR = 26/min (adult at rest). Kya normal hai? **Nahi**; common exam range se above hai, isliye **tachypnea**.
+**Example:** RR = 26/min in a resting adult. Is this normal? No. It is above the common exam range and is therefore tachypnea.
 
-**NORCET question:** “Chest movement symmetry aur accessory muscle use kis technique se assess karoge?” → **Inspection**.
+**NORCET question:** Which technique assesses chest movement symmetry and accessory muscle use by observation? → **Inspection**.
 
-**Yaad:** Ek finding dekhkar direct final diagnosis nahi banana.
+**Remember:** Do not make a final diagnosis based on a single finding.
 
-### Chat-style detail, analogy aur example
+<a name="chat-style-detail-analogy-aur-example-1"></a>
 
-**Analogy — traffic ko door se observe karna:** Bina gaadi ko touch kiye tum traffic fast/slow, smooth/irregular aur jam ke signs dekh sakte ho. **Inspection** mein bina touch kiye respiratory rate, depth, rhythm, chest symmetry, posture aur breathing effort observe kiya jata hai.
+### Explanation, analogy and example
 
-**Clinical case:** Adult patient rest par RR 28/min hai, accessory neck muscles use kar raha hai aur poora sentence comfortably nahi bol paa raha. Ye **increased work of breathing** ke warning signs ho sakte hain; nurse further assessment aur prompt escalation ko priority degi.
+**Analogy — watching traffic from a distance:** Without touching a vehicle, you can see whether traffic is fast or slow, smooth or irregular, or congested. Similarly, inspection involves observing respiratory rate, depth, rhythm, chest symmetry, posture and breathing effort without touching the patient.
 
-**Question angle:** Chest movement unequal dikhna aur nasal flaring dekhna = **inspection**. Agar nurse haath se chest expansion compare kare, woh **palpation** ho jaati hai. 'Dekhna' aur 'feel karna' ka exact word spot karo.
+**Clinical case:** An adult at rest has RR 28/min, is using accessory neck muscles and cannot comfortably finish a sentence. These may be warning signs of increased work of breathing. The nurse should prioritize further assessment and prompt escalation.
 
-## 3. Palpation — haath se feel karna
+**Question angle:** Seeing unequal chest movement or nasal flaring is inspection. Using the hands to compare chest expansion is palpation. Identify whether the nurse is looking or feeling.
 
-**Palpation** mein haath use karke chest wall ko check karte hain.
+<a name="3-palpation--haath-se-feel-karna"></a>
+
+## 3. Palpation — feeling with your hands
+
+During **palpation**, the nurse uses the hands to examine the chest wall.
 
 ### Important findings
-1. **Chest expansion:** Dono sides inspiration pe equally expand ho rahi hain?
-2. **Tracheal position:** Normally approximately **midline** hoti hai.
-3. **Tenderness/swelling:** Chest wall pe koi pain ya swelling hai?
-4. **Tactile fremitus:** Patient bolte waqt chest wall pe **vibration feel** hoti hai.
+1. **Chest expansion:** Do both sides expand equally during inspiration?
+2. **Tracheal position:** Normally approximately midline.
+3. **Tenderness/swelling:** Is there any pain or swelling on the chest wall?
+4. **Tactile fremitus:** Vibration felt on the chest wall when the patient speaks.
 
-### Tactile fremitus ko example se samjho
+<a name="tactile-fremitus-ko-example-se-samjho"></a>
 
-Patient ko "ninety-nine" bolne ke liye kaha jaata hai. Nurse chest ke corresponding areas pe hands rakhkar vibration compare karti hai.
+### Tactile fremitus: an example
 
-| Fremitus finding | Kis condition mein ho sakti hai? |
+Ask the patient to say "ninety-nine". The nurse places the hands over corresponding chest areas and compares the vibrations felt.
+
+| Fremitus finding | Possible associated condition |
 |---|---|
-| **Increased** | **Consolidation** mein vibration better transmit ho sakti hai, agar airway open ho |
-| **Decreased** | **Pleural effusion**, pneumothorax ya airway obstruction mein vibration kam feel ho sakti hai |
+| **Increased** | Vibration may transmit better through consolidated lung tissue if the airway is open |
+| **Decreased** | Vibration may be reduced in pleural effusion, pneumothorax or airway obstruction |
 
-**Important:** Ye possible associations hain, single finding se diagnosis confirm nahi hota.
+**Important:** These are possible associations. A single finding cannot confirm a diagnosis.
 
-**Memory:** *Fremitus = vibration FEEL karna*, stethoscope se sunna nahi.
+**Memory tip:** Fremitus means feeling vibration with your hands, not listening with a stethoscope.
 
-**Exam trap:** “Tactile fremitus” ko auscultation mat choose karna. Answer **palpation** hai.
+**Exam trap:** Do not choose auscultation for tactile fremitus. The answer is **palpation**.
 
-### Chat-style detail, analogy aur example
+<a name="chat-style-detail-analogy-aur-example-2"></a>
 
-**Analogy — vibration of a phone on a table:** Phone vibrate kare toh table par haath rakhkar movement feel hoti hai. Patient bolta hai toh sound ki vibration chest wall se pass ho sakti hai; nurse ise haath se **tactile fremitus** ke roop mein feel karti hai.
+### Explanation, analogy and example
 
-**Case A:** Lung consolidation aur open airway hone par vibration better transmit ho sakti hai, toh fremitus **increase** mil sakta hai. **Case B:** Pleural effusion ya pneumothorax jaise situations mein transmission interrupt ho sakti hai, toh fremitus **decrease** mil sakta hai.
+**Analogy — a vibrating phone on a table:** When the phone vibrates, you can feel the movement by placing your hand on the table. When a patient speaks, sound vibrations may pass through the chest wall. The nurse feels these vibrations as tactile fremitus.
 
-**Important:** Ye signs possibility batate hain; sirf fremitus se definitive diagnosis nahi hota. **Exam trap:** 'Palpable vibration' aur 'ninety-nine' dekhkar **palpation** choose karo, auscultation nahi.
+**Case A:** With lung consolidation and an open airway, vibration may transmit better and fremitus may increase. **Case B:** Pleural effusion or pneumothorax may interrupt transmission, so fremitus can decrease.
 
-## 4. Percussion — chest tap karna
+**Important:** These signs suggest possibilities rather than prove a diagnosis. **Exam trap:** 'Palpable vibration' and 'ninety-nine' point to palpation, not auscultation.
 
-**Percussion** ka meaning chest ko tap karke sound/note assess karna hai.
+<a name="4-percussion--chest-tap-karna"></a>
 
-Kyon? Underlying tissues mein air, fluid ya solid tissue hone se note change ho sakti hai.
+## 4. Percussion — tapping the chest
+
+**Percussion** means tapping the chest to assess the resulting sound or note.
+
+Why? Air, fluid or dense tissue beneath the chest wall changes the percussion note.
 
 | Sound / note | Easy explanation | Common association |
 |---|---|---|
-| **Resonant** | Normal air-filled lung ka usual note | Normal peripheral lung |
-| **Dull** | Fluid ya dense tissue ki wajah se muted sound | Pleural effusion, consolidation |
-| **Hyperresonant** | Extra air ki wajah se relatively booming sound | Pneumothorax, hyperinflation |
-| **Flat** | Bahut dense tissue pe sound | Bone/muscle |
+| **Resonant** | Usual note over a normal air-filled lung | Normal peripheral lung |
+| **Dull** | Muted sound caused by fluid or dense tissue | Pleural effusion, consolidation |
+| **Hyperresonant** | Relatively booming note due to extra air | Pneumothorax, hyperinflation |
+| **Flat** | Sound over very dense tissue | Bone/muscle |
 
-### Yaad karne ka shortcut
+<a name="yaad-karne-ka-shortcut"></a>
+
+### Memory shortcut
 - **Normal air → Resonant**
 - **Fluid/solid → Dull**
 - **Extra air → Hyperresonant**
 
-**Example 1:** Healthy lung field mein percussion ka expected sound? → **Resonance**.
+**Example 1:** Expected percussion sound over a healthy lung field? → **Resonance**.
 
-**Example 2:** Pleural effusion ke over usually? → **Dullness**.
+**Example 2:** Usual percussion note over a pleural effusion? → **Dullness**.
 
-**Example 3:** Pneumothorax jaisi extra-air condition mein? → **Hyperresonance** ho sakta hai.
+**Example 3:** With excess air, such as in pneumothorax? → **Hyperresonance** may occur.
 
-**NORCET point:** Right aur left ke matching areas compare karo. Sirf percussion note se disease confirm nahi hoti.
+**NORCET point:** Compare matching areas on the right and left. A percussion note alone cannot confirm a disease.
 
-### Chat-style detail, analogy aur example
+<a name="chat-style-detail-analogy-aur-example-3"></a>
 
-**Analogy — empty aur filled box:** Khali dabbe ko tap karne par hollow sound aati hai; liquid/dense material ho toh sound dull ho sakti hai. Lungs ka percussion note bhi **air, fluid aur tissue density** se affect hota hai.
+### Explanation, analogy and example
 
-**Three exam situations:** Normal air-filled lungs → **resonant**. Pleural effusion/consolidation jaisi fluid/dense condition → **dullness**. Extra air, jaise pneumothorax, mein → **hyperresonance** possible.
+**Analogy — an empty and a filled box:** An empty box may sound hollow when tapped, while a box filled with liquid or dense material may produce a dull sound. Lung percussion notes are also influenced by air, fluid and tissue density.
 
-**Nursing approach:** Dono sides ke corresponding areas compare karo. Ek abnormal percussion note se exact disease prove nahi hoti; assessment ke baaki clues bhi dekho.
+**Three exam situations:** Normal air-filled lungs are resonant. Fluid or dense tissue, as in pleural effusion or consolidation, can cause dullness. Extra air, as in pneumothorax, can cause hyperresonance.
 
-## 5. Auscultation — stethoscope se sunna
+**Nursing approach:** Compare corresponding areas on both sides. One abnormal note does not prove a specific disease. Consider the other assessment findings.
+
+<a name="5-auscultation--stethoscope-se-sunna"></a>
+
+## 5. Auscultation — listening with a stethoscope
 
 ![Normal and abnormal breath sounds](../Assets/breath-sounds-revision.svg)
 
 
 
-**Auscultation** means stethoscope se breath sounds sunna. Right aur left corresponding lung regions ko compare karo. Patient ko comfortable deep breaths lene ko bol sakte hain.
+**Auscultation** means listening to breath sounds with a stethoscope. Compare corresponding lung regions on both sides. Ask the patient to take comfortable deep breaths when appropriate.
 
 ### Normal breath sounds
 
-| Sound | Kaisa sunai deta hai? | Kahan normal milta hai? |
+| Sound | What does it sound like? | Where is it normally found? |
 |---|---|---|
 | **Vesicular** | Soft, low-pitched | **Most peripheral lung fields** |
-| **Bronchial** | Louder, high-pitched/tubular | Normally trachea/manubrium ke paas |
-| **Bronchovesicular** | Dono ke beech | Main bronchi ke around |
+| **Bronchial** | Louder, high-pitched/tubular | Normally near the trachea/manubrium |
+| **Bronchovesicular** | Between the other two sounds | Around the main bronchi |
 
 ### Abnormal / added sounds
 
 | Sound | Simple sound description | Association |
 |---|---|---|
-| **Wheeze** | Musical **whistle** jaisi sound | Narrow airways |
-| **Crackles / rales** | **Popping** / crackling jaisi | Fluid/reopening small airways |
-| **Rhonchi** | Low-pitched **snoring** jaisi | Secretions ya large-airway narrowing |
-| **Stridor** | Harsh sound, often inspiration mein upper airway se | Upper-airway obstruction possible — urgent assessment |
-| **Pleural friction rub** | **Grating / rubbing** jaisi | Inflamed pleural surfaces |
+| **Wheeze** | Musical whistle-like sound | Narrow airways |
+| **Crackles / rales** | Popping or crackling sound | Fluid/reopening small airways |
+| **Rhonchi** | Low-pitched snoring sound | Secretions or large-airway narrowing |
+| **Stridor** | Harsh sound, often during inspiration, from the upper airway | Possible upper-airway obstruction — urgent assessment |
+| **Pleural friction rub** | Grating or rubbing sound | Inflamed pleural surfaces |
 
-### Sound identify karne ki quick practice
+<a name="sound-identify-karne-ki-quick-practice"></a>
+
+### Quick practice identifying sounds
 - “Musical whistle?” → **Wheeze**.
 - “Popping/crackling?” → **Crackles**.
 - “Snoring low sound?” → **Rhonchi**.
-- “Harsh inspiration, neck ke paas?” → **Stridor**.
-- “Pleura rub karne jaisi grating?” → **Pleural friction rub**.
+- Harsh inspiratory sound near the neck? → **Stridor**.
+- Grating sound like rubbing pleural surfaces? → **Pleural friction rub**.
 
-**Important:** Normal vesicular aur bronchial sounds ka location bhi matter karta hai. Stridor/severe respiratory distress mein prompt medical assessment zaroori hai.
+**Important:** The location of normal vesicular and bronchial sounds also matters. Stridor or severe respiratory distress needs prompt medical assessment.
 
 ### IPPA recap
-Inspection = **look**; Palpation = **feel**; Percussion = **tap**; Auscultation = **listen**.
+Inspection = look. Palpation = feel. Percussion = tap. Auscultation = listen.
 
 ---
 
-### Chat-style detail, analogy aur example
+<a name="chat-style-detail-analogy-aur-example-4"></a>
 
-**Analogy — musical instruments:** Kuch sounds whistle, kuch popping aur kuch rough rubbing jaisi hoti hain. **Wheeze = musical whistle**; **crackles = popping**; **rhonchi = low snoring**; **pleural friction rub = grating/rubbing**.
+### Explanation, analogy and example
 
-**Clinical case:** Patient ke neck ke paas harsh inspiratory sound ho, toh **stridor** ka clue milta hai. Stridor upper airway obstruction ka sign ho sakta hai, isliye urgent assessment important hai. Peripheral lung fields mein normal **vesicular** sounds expected hoti hain.
+**Analogy — musical instruments:** Some sounds resemble whistles, some sound like popping, and others resemble rough rubbing. Wheeze is a musical whistle, crackles are popping, rhonchi are low snoring sounds and pleural friction rub is a grating or rubbing sound.
 
-**Exam trick:** Sirf *kaunsi sound* nahi, *kahan sunai de rahi hai* bhi padhna. Trachea ke paas bronchial sounds normal ho sakti hain, lekin peripheral lungs ke sounds se location compare karo.
+**Clinical case:** A harsh inspiratory sound near a patient's neck may suggest stridor. This can be a sign of upper airway obstruction, so urgent assessment is important. Normal vesicular sounds are expected in peripheral lung fields.
 
-## 6. ABG ke basic values
+**Exam tip:** Pay attention to both the type and location of the sound. Bronchial sounds can be normal near the trachea. Compare this with the sounds expected over peripheral lungs.
 
-**ABG = Arterial Blood Gas**. Is test se blood ke oxygenation aur **acid-base status** ko samajhne mein help milti hai.
+<a name="6-abg-ke-basic-values"></a>
+
+## 6. Basic ABG values
+
+**ABG means Arterial Blood Gas**. This test helps assess blood oxygenation and acid-base status.
 
 | Parameter | Common adult exam range | Meaning |
 |---|---|---|
-| **pH** | **7.35–7.45** | Blood acidic ya alkaline? |
+| **pH** | **7.35–7.45** | Is the blood more acidic or alkaline? |
 | **PaCO₂** | **35–45 mmHg** | **Respiratory component** |
 | **HCO₃⁻** | **22–26 mEq/L** | **Metabolic component** |
-| **PaO₂** | **80–100 mmHg** | Arterial oxygen pressure; near sea level |
+| **PaO₂** | **80–100 mmHg** | Arterial oxygen pressure near sea level |
 
-**Trick:** PaCO₂ = **35–45** aur pH = **7.35–7.45**.
+**Memory tip:** PaCO₂ = 35–45 and pH = 7.35–7.45.
 
-**Normal values ka caution:** Actual reference intervals lab, age aur altitude se vary kar sakte hain. Ye simplified exam pattern hai.
+**Caution about normal values:** Reference intervals may vary by laboratory, age and altitude. These are simplified exam ranges.
 
-### Chat-style detail, analogy aur example
+<a name="chat-style-detail-analogy-aur-example-5"></a>
 
-**Analogy — car ke alag dashboards:** Speed, fuel aur temperature ke liye alag meters hote hain. ABG mein bhi **pH** acidic/alkaline status, **PaCO₂** respiratory component, **HCO₃⁻** metabolic component aur **PaO₂** oxygen pressure ka clue deta hai.
+### Explanation, analogy and example
 
-**Clinical example:** pH 7.31, PaCO₂ 50 mmHg, HCO₃⁻ 24 mEq/L. Pehle pH low note karo, phir high PaCO₂ dekho—ye **simple respiratory acidosis** ka pattern hai. PaO₂ oxygenation ko assess karta hai; use pH ke saath directly interchangeable mat samjho.
+**Analogy — different dashboard gauges:** A car has separate gauges for speed, fuel and temperature. ABG has separate measurements: pH indicates acidic or alkaline status, PaCO₂ indicates the respiratory component, HCO₃⁻ indicates the metabolic component and PaO₂ indicates oxygen pressure.
 
-**Quick guide:** **pH → PaCO₂ → HCO₃⁻** ka order use karo. Actual patient ke liye clinical context aur additional assessment bhi zaroori hota hai.
+**Clinical example:** pH 7.31, PaCO₂ 50 mmHg, HCO₃⁻ 24 mEq/L. First note the low pH, then the high PaCO₂. This is a simple respiratory acidosis pattern. PaO₂ assesses oxygenation and is not interchangeable with pH.
+
+**Quick guide:** Review pH → PaCO₂ → HCO₃⁻ in that order. A real patient's clinical context and additional assessment are also important.
 
 ## 7. ABG interpretation — step by step
 
@@ -246,25 +284,31 @@ Inspection = **look**; Palpation = **feel**; Percussion = **tap**; Auscultation 
 
 
 
-Is topic mein humne basic acid-base classification padhi thi. Advanced compensation aur mixed disorders abhi nahi padh rahe.
+This section covers basic acid-base classification. Advanced compensation and mixed disorders are not included in this introductory section.
 
-### Step 1: pH dekho
+<a name="step-1-ph-dekho"></a>
+
+### Step 1: check pH
 
 - **pH < 7.35** → **Acidemia** (blood acidic side).
 - **pH > 7.45** → **Alkalemia** (blood alkaline side).
-- **7.35–7.45** → usual reference range mein; further assessment phir bhi needed ho sakti hai.
+- **7.35–7.45** → within the usual reference range. Further assessment may still be needed.
 
-### Step 2: PaCO₂ dekho
+<a name="step-2-paco₂-dekho"></a>
 
-**PaCO₂ respiratory side ko represent karta hai.**
-- **CO₂ badhe** → pH ko neeche/acidic direction mein le ja sakta hai.
-- **CO₂ ghate** → pH ko upar/alkaline direction mein le ja sakta hai.
+### Step 2: check PaCO₂
 
-### Step 3: HCO₃⁻ dekho
+**PaCO₂ represents the respiratory component.**
+- **CO₂ increases** → pH can move down towards the acidic direction.
+- **CO₂ decreases** → pH can move up towards the alkaline direction.
 
-**HCO₃⁻ metabolic side ko represent karta hai.**
-- **HCO₃⁻ badhe** → pH alkaline direction mein.
-- **HCO₃⁻ ghate** → pH acidic direction mein.
+<a name="step-3-hco₃-dekho"></a>
+
+### Step 3: check HCO₃⁻
+
+**HCO₃⁻ represents the metabolic component.**
+- **HCO₃⁻ increases** → pH moves in the alkaline direction.
+- **HCO₃⁻ decreases** → pH moves in the acidic direction.
 
 ### Four basic exam patterns
 
@@ -275,22 +319,22 @@ Is topic mein humne basic acid-base classification padhi thi. Advanced compensat
 | **Low** | Normal/variable | **Low** | **Metabolic acidosis** |
 | **High** | Normal/variable | **High** | **Metabolic alkalosis** |
 
-**Ye simplified uncomplicated patterns hain.** Clinical ABG mein compensation aur mixed disorders bhi hote hain.
+**These are simplified, uncomplicated patterns.** Real clinical ABGs can also show compensation and mixed disorders.
 
 ### Example A: Respiratory acidosis
 
 **pH 7.30, PaCO₂ 52 mmHg, HCO₃⁻ 24 mEq/L**
 
 1. pH **low** → acidemia.
-2. PaCO₂ **high** → respiratory side se acidity badh rahi hai.
-3. HCO₃⁻ normal range mein hai.
+2. PaCO₂ is high → the respiratory change increases acidity.
+3. HCO₃⁻ is within the normal range.
 4. **Answer = Respiratory acidosis (simple uncompensated pattern)**.
 
 ### Example B: Respiratory alkalosis
 
 **pH 7.49, PaCO₂ 31, HCO₃⁻ 24**
 
-pH high = alkaline. PaCO₂ low hai, jo alkaline direction explain karta hai. **Answer: Respiratory alkalosis**.
+pH is high, indicating alkalemia. Low PaCO₂ explains the movement in the alkaline direction. **Answer: Respiratory alkalosis**.
 
 ### Example C: Metabolic acidosis
 
@@ -304,38 +348,44 @@ pH low, HCO₃⁻ low. **Answer: Metabolic acidosis**.
 
 pH high, HCO₃⁻ high. **Answer: Metabolic alkalosis**.
 
-**NORCET rule:** Pehle **pH**, fir **PaCO₂**, fir **HCO₃⁻**. Sirf ek number dekhkar disorder decide mat karna.
+**NORCET rule:** Check pH first, PaCO₂ next and HCO₃⁻ last. Do not decide the disorder from one number alone.
 
 ---
 
-### Chat-style detail, analogy aur worked examples
+<a name="chat-style-detail-analogy-aur-worked-examples"></a>
 
-**Analogy — balance scale:** PaCO₂ badhne se acidity ki direction increase ho sakti hai, jabki bicarbonate alkaline direction se related hai. Balance kis taraf tilt hai, sabse pehle **pH** batata hai.
+### Explanation, analogy and worked examples
 
-**Example 1:** pH **7.29** low, PaCO₂ **54** high, HCO₃⁻ **24** normal. Acidic pH ko high CO₂ explain karta hai → **Respiratory acidosis** (simple uncompensated pattern).
+**Analogy — a balance scale:** Higher PaCO₂ can move blood pH in the acidic direction, while bicarbonate is associated with the alkaline direction. The first clue to which way the balance has shifted is pH.
 
-**Example 2:** pH **7.50** high, PaCO₂ **40** normal, HCO₃⁻ **30** high. Alkaline pH ko high bicarbonate explain karta hai → **Metabolic alkalosis** (simple uncompensated pattern).
+**Example 1:** pH 7.29 is low, PaCO₂ 54 is high and HCO₃⁻ 24 is normal. The high CO₂ explains the acidic pH → **Respiratory acidosis (simple uncompensated pattern)**.
 
-**4 directions:** Respiratory acidosis = pH down/PaCO₂ up; respiratory alkalosis = pH up/PaCO₂ down; metabolic acidosis = pH down/HCO₃⁻ down; metabolic alkalosis = pH up/HCO₃⁻ up.
+**Example 2:** pH 7.50 is high, PaCO₂ 40 is normal and HCO₃⁻ 30 is high. The high bicarbonate explains the alkaline pH → **Metabolic alkalosis (simple uncompensated pattern)**.
 
-**Dhyan de:** Ye Day 2 ke basic examples hain. Real compensated/mixed disorders ko abhi new syllabus banakar add nahi kar rahe.
+**Four patterns:** Respiratory acidosis = pH down/PaCO₂ up. Respiratory alkalosis = pH up/PaCO₂ down. Metabolic acidosis = pH down/HCO₃⁻ down. Metabolic alkalosis = pH up/HCO₃⁻ up.
 
-## 8. Spirometry — FEV₁, FVC aur ratio
+**Note:** These are basic Day 2 examples. Compensated and mixed disorders are outside this introductory section.
+
+<a name="8-spirometry--fev₁-fvc-aur-ratio"></a>
+
+## 8. Spirometry — FEV₁, FVC and their ratio
 
 ![FEV1 and FVC example curve and calculation](../Assets/spirometry-ratio.svg)
 
 
 
-**Spirometry** lungs se forcefully air kitni aur kitni fast nikalti hai, ye measure karne wala test hai.
+**Spirometry** measures how much air a person can forcibly breathe out and how quickly they can do so.
 
 | Term | Simple meaning |
 |---|---|
-| **FVC** | Full inspiration ke baad forcefully bahar nikali ja sakne wali **total air volume** |
-| **FEV₁** | Forced expiration ke **first 1 second** mein exhaled volume |
-| **FEV₁/FVC** | Pehle 1 second mein total forced volume ka kitna part exhale hua |
-| **PEF** | Forced expiration ke dauran **peak flow** |
+| **FVC** | Total volume of air that can be forcibly breathed out after full inspiration |
+| **FEV₁** | Volume exhaled in the first second of forced expiration |
+| **FEV₁/FVC** | Proportion of total forced expiratory volume exhaled during the first second |
+| **PEF** | **Peak flow** during forced expiration |
 
-### Ratio calculate karna
+<a name="ratio-calculate-karna"></a>
+
+### Calculating the ratio
 
 **Formula: FEV₁/FVC × 100**
 
@@ -349,65 +399,73 @@ Ratio = (2.4 ÷ 3.2) × 100 = **75%**.
 
 **Trick:** FEV₁ = **first 1 second**. FVC = **total forced expiration**.
 
-### Obstructive vs restrictive pattern — sirf basics
+<a name="obstructive-vs-restrictive-pattern--sirf-basics"></a>
 
-- **Obstructive pattern:** FEV₁/FVC **reduced** ho sakta hai. Iska link airflow obstruction se hai.
-- **Possible restrictive pattern:** FVC kam aur FEV₁/FVC normal/high ho sakta hai, **lekin low FVC se restriction confirm nahi hota**. Confirm karne ke liye **TLC** chahiye.
-- **RV** (Residual Volume) basic spirometry se directly measure **nahi** hota, kyunki ye maximum expiration ke baad lungs mein bachi air hai.
+### Obstructive versus restrictive patterns — the basics
 
-### Procedure ka simple idea
-1. Patient ko procedure samjhao.
-2. Correct position aur mouth seal ensure karo.
-3. Maximum inspiration karwao.
-4. Forcefully aur quickly expiration complete karwao.
-5. Acceptable efforts aur repeatability important hain.
+- **Obstructive pattern:** The FEV₁/FVC ratio may be reduced. This suggests airflow obstruction.
+- **Possible restrictive pattern:** FVC may be reduced while FEV₁/FVC is normal or high. Low FVC alone cannot confirm restriction. Confirmation requires measuring total lung capacity (TLC).
+- **Residual volume (RV)** cannot be directly measured by basic spirometry because it is the air remaining in the lungs after maximum expiration.
 
-**Exam trap:** FEV₁ aur FVC ko confuse mat karna. Ek **first second**, doosra **total forced breath out**.
+<a name="procedure-ka-simple-idea"></a>
+
+### Basic procedure
+1. Explain the procedure to the patient.
+2. Ensure correct positioning and a proper mouth seal.
+3. Ask the patient to breathe in as fully as possible.
+4. Ask the patient to breathe out forcefully and quickly, completing the expiration.
+5. Acceptable efforts and repeatable results are important.
+
+**Exam trap:** Do not confuse FEV₁ and FVC. One measures the first second of forced expiration. The other measures the total forced breath out.
 
 ---
 
-### Chat-style detail, analogy aur worked example
+<a name="chat-style-detail-analogy-aur-worked-example"></a>
 
-**Analogy — stopwatch ke saath full breath out:** Forcefully air bahar nikalne par total amount **FVC** hai. Us total mein se **first 1 second** mein nikla volume **FEV₁** hai. FEV₁/FVC ka matlab total exhaled volume ka first-second fraction.
+### Explanation, analogy and worked example
 
-**Numerical:** FEV₁ 1.8 L, FVC 3.0 L → 1.8 ÷ 3.0 × 100 = **60%**. Ye calculation sahi hai; report ki medical interpretation age/reference range ke hisaab se hoti hai.
+**Analogy — a stopwatch during a full breath out:** When forcibly exhaling, the total amount of air breathed out is FVC. The part breathed out in the first second is FEV₁. The FEV₁/FVC ratio represents the fraction of total exhaled volume breathed out in that first second.
 
-**Exam trap:** Reduced FEV₁/FVC obstruction ka clue ho sakta hai. Low FVC restriction **suggest** kar sakti hai, lekin confirm karne ke liye **TLC** chahiye. **RV** basic spirometry se directly measure nahi hota.
+**Calculation:** FEV₁ 1.8 L, FVC 3.0 L → 1.8 ÷ 3.0 × 100 = **60%**. The calculation is correct. Medical interpretation of the report depends on age and the appropriate reference range.
 
-**Real-life point:** Correct patient effort, proper mouth seal aur repeated acceptable blows ke bina result reliable nahi ho sakta.
+**Exam trap:** Reduced FEV₁/FVC may suggest obstruction. Low FVC may suggest restriction, but confirming restriction requires TLC. RV cannot be directly measured by basic spirometry.
+
+**Real-life point:** Without correct patient effort, a proper mouth seal and repeated acceptable blows, the result may not be reliable.
 
 ## 9. Basic diagnostic investigations
 
-> **Important:** Ye Day 2 ka introductory topic tha. Advanced CT interpretation, bronchoscopy procedures aur detailed microbiology abhi nahi padhi—unhe abhi add nahi karna.
+> **Important:** This was an introductory Day 2 topic. Advanced CT interpretation, bronchoscopy procedures and detailed microbiology are not covered here.
 
 | Test | Simple meaning |
 |---|---|
-| **Pulse oximetry** | Bina arterial blood sample liye **estimated SpO₂** batata hai |
-| **Chest X-ray** | Chest/lungs ki image; gross abnormalities dekhne mein help |
-| **ABG** | pH, gases aur acid-base information |
+| **Pulse oximetry** | Provides an estimated SpO₂ without taking an arterial blood sample |
+| **Chest X-ray** | Images the chest and lungs, helping reveal major abnormalities |
+| **ABG** | Gives information about pH, blood gases and acid-base status |
 | **Spirometry** | Forced expiratory air volume/flow |
-| **Sputum examination** | Respiratory secretions ka lab examination, jab prescribed ho |
+| **Sputum examination** | Laboratory examination of respiratory secretions, when prescribed |
 
-**Nursing basics:** Patient identity verify karo, test ko explain karo, infection prevention follow karo, aur local instructions ke according preparation/monitoring karo.
+**Nursing basics:** Verify the patient's identity, explain the test, follow infection prevention practices, and prepare and monitor the patient according to local instructions.
 
-**Difference:** Pulse oximeter **% saturation** batata hai; ABG mein **PaO₂/PaCO₂** pressures aur pH bhi milte hain.
+**Difference:** A pulse oximeter estimates percentage oxygen saturation. ABG provides PaO₂, PaCO₂ and pH information.
 
-### Chat-style detail, analogy aur example
+<a name="chat-style-detail-analogy-aur-example-6"></a>
 
-**Analogy — photo vs monitor vs lab test:** Chest X-ray ek photo jaisa structural overview deta hai. Pulse oximeter jaldi **SpO₂ estimate** karta hai. ABG artery ke blood sample se gas/pH details deta hai. Spirometry forced breath-out volumes aur flow ka idea deti hai.
+### Explanation, analogy and example
 
-**Three exam cases:** 'Oxygen saturation estimate quickly?' → **Pulse oximetry**. 'pH aur PaCO₂?' → **ABG**. 'FEV₁/FVC ratio?' → **Spirometry**. 'Chest structures ki imaging?' → **Chest X-ray**.
+**Analogy — a photograph, a monitor and a laboratory test:** A chest X-ray provides an overview of chest structures like a photograph. A pulse oximeter estimates SpO₂ quickly. ABG uses an arterial blood sample to provide gas and pH information. Spirometry assesses forced expiratory volumes and flow.
 
-**Careful:** SpO₂ aur PaO₂ same measurement nahi. Abhi sirf basic investigation purpose aur nursing preparation padhi hai; advanced procedures ka detailed diagnostic interpretation is file ka part nahi hai.
+**Exam situations:** To estimate oxygen saturation quickly, use pulse oximetry. For pH and PaCO₂, use ABG. For FEV₁/FVC, use spirometry. To image chest structures, use a chest X-ray.
+
+**Caution:** SpO₂ and PaO₂ are not the same measurement. This section covers the basic purpose of these investigations and nursing preparation. It does not cover detailed interpretation of advanced diagnostic procedures.
 
 ## 10. NORCET last-minute revision
 
-| Question ka clue | Correct concept |
+| Question clue | Correct concept |
 |---|---|
-| Dekhkar RR aur chest movement | **Inspection** |
-| Haath se vibrations feel karna | **Palpation / fremitus** |
+| Observing RR and chest movement | **Inspection** |
+| Feeling vibration with the hands | **Palpation / fremitus** |
 | Normal lung tap note | **Resonant** |
-| Fluid/solid ka tap note | **Dull** |
+| Tapping over fluid or dense tissue | **Dull** |
 | Extra-air tap note | **Hyperresonant** |
 | Normal peripheral breath sound | **Vesicular** |
 | Musical whistle | **Wheeze** |
@@ -420,24 +478,26 @@ Ratio = (2.4 ÷ 3.2) × 100 = **75%**.
 | pH high + HCO₃⁻ high | **Metabolic alkalosis** |
 | Air exhaled in first second | **FEV₁** |
 | Total forced expired air | **FVC** |
-| RV simple spirometry mein measured? | **Nahi** |
+| Is RV measured by simple spirometry? | **No** |
 
-### Khud se 3 mini checks
-1. “Patient ke chest se wheezing sound aa rahi hai; ye kya indicate kar sakti hai?” → **Narrowed airways**.
+<a name="khud-se-3-mini-checks"></a>
+
+### Three quick self-checks
+1. A wheezing sound is heard over the patient's chest. What may it indicate? → **Narrowed airways**.
 2. “pH 7.49, PaCO₂ 31, HCO₃⁻ 24?” → **Respiratory alkalosis (basic pattern)**.
 3. “FEV₁ 1.8 L, FVC 3 L. Ratio?” → (1.8/3) × 100 = **60%**.
 
-**Ab practice:** [Day 2 ke 36 English MCQs + Hinglish explanations](../MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) aur [quick revision](../Revision/Day-02-Quick-Revision.md).
+**Practice:** [Day 2: 36 English MCQs and explanations](../MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) and [quick revision](../Revision/Day-02-Quick-Revision.md).
 \n\n[📝 Matching MCQs](../MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) · [🏥 Previous Year Questions](../Previous-Year-Questions/README.md)
 
 ---
 
-**Dhyan de:** Ye hamare study notes hain, official AIIMS paper nahi. [References](../References.md).
+**Note:** These are study notes, not an official AIIMS paper. [References](../References.md).
 
 
 ---
 
-**🔗 Aage navigate karo:** [🏠 Chapter](../README.md) · [📝 Day 2 ke 36 MCQs](../MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) · [🏥 Previous Year Questions](../Previous-Year-Questions/README.md) · [🔎 Sources](../References.md)
+**🔗 Continue studying:** [🏠 Chapter](../README.md) · [📝 Day 2: 36 MCQs](../MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) · [🏥 Previous Year Questions](../Previous-Year-Questions/README.md) · [🔎 Sources](../References.md)
 
 ## New practice — diagnostic investigations and final mock
 
@@ -445,7 +505,7 @@ Ratio = (2.4 ÷ 3.2) × 100 = **75%**.
 
 
 ## Day 4 revisit — ABG compensation and sampling
-Compensation means body primary acid-base change ko balance karne ki koshish karti hai. Respiratory acidosis → kidneys retain HCO3; respiratory alkalosis → reduce HCO3; metabolic acidosis → lungs remove more CO2; metabolic alkalosis → lungs retain CO2 within physiologic limits.
+Compensation means the body tries to balance the primary acid-base change. In respiratory acidosis, the kidneys retain HCO3. In respiratory alkalosis, they reduce HCO3. In metabolic acidosis, the lungs remove more CO2. In metabolic alkalosis, the lungs retain CO2 within physiological limits.
 ROME: Respiratory Opposite (pH/PaCO2); Metabolic Equal (pH/HCO3). pH 7.26, PaCO2 60, HCO3 26: acute respiratory acidosis pattern. pH 7.32, CO2 60, HCO3 30: respiratory acidosis with compensation. pH 7.36, CO2 60, HCO3 33: chronic compensated respiratory acidosis pattern. Normal pH does not mean normal ABG; mixed disorders possible.
 Winter's formula in metabolic acidosis: expected PaCO2 = 1.5 × HCO3 + 8 ±2. HCO3 12 → 26 ±2, 24–28 mmHg. Actual 40 suggests additional respiratory acidosis.
 Modified Allen test may assess collateral ulnar circulation before radial sampling, per protocol; imperfect predictor, not substitute for clinical assessment. After puncture apply firm pressure until hemostasis; longer in anticoagulated patients. Avoid air bubbles, label oxygen/ventilator status, prompt transport as lab protocol. [NCBI ABG](https://www.ncbi.nlm.nih.gov/books/NBK371/) · [Reported NORCET 6 paper](https://nextnurse.in/pyq/norcet/norcet-norcet-6-mains-2024).
@@ -467,7 +527,7 @@ Modified Allen test may assess collateral ulnar circulation before radial sampli
 | Peripheral cyanosis | Bluish extremities from reduced peripheral circulation; may occur with normal arterial oxygen |
 | Clubbing | Bulbous fingertips, loss of normal nail-bed angle; may occur with bronchiectasis, lung cancer or fibrosis; uncomplicated COPD alone not typical |
 
-Pattern alone diagnosis confirm nahi karta. New apnea, altered consciousness or respiratory distress emergency assessment. [Merck pulmonary evaluation](https://www.merckmanuals.com/professional/pulmonary-disorders/approach-to-the-pulmonary-patient/evaluation-of-the-patient-with-pulmonary-issues).
+The breathing pattern alone cannot confirm a diagnosis. New apnea, altered consciousness or respiratory distress requires emergency assessment. [Merck pulmonary evaluation](https://www.merckmanuals.com/professional/pulmonary-disorders/approach-to-the-pulmonary-patient/evaluation-of-the-patient-with-pulmonary-issues).
 
 ## Completion practice
 

@@ -186,8 +186,8 @@ main[data-screen=exam]+.series-footer{display:none}
 .top .brand{display:flex;align-items:center;gap:7px;text-align:left;min-width:0}
 .top .brand img{width:36px;height:36px;flex:0 0 36px}
 .brand-lockup{display:grid;gap:2px;min-width:0;line-height:1.12}
-.top .brand-accent{display:inline-block;margin-inline-start:.06em;color:#245EA7}
-html[data-theme=dark] .top .brand-accent{color:#A5CCFF}
+.top .brand-accent{display:inline-block;margin-inline-start:.06em;color:var(--ds-action)}
+html[data-theme=dark] .top .brand-accent{color:var(--ds-action)}
 .theme-slot{min-width:0;flex:0 1 auto;display:flex;align-items:center;justify-content:flex-end}
 .theme-slot .theme-preset-control select{min-height:44px;min-width:92px;max-width:135px}
 @media(max-width:650px){
@@ -210,8 +210,8 @@ html[data-theme=dark] .top .brand-accent{color:#A5CCFF}
  * screen and explicit Save and leave action. No saved attempt state is changed. */
 .studio-react .master-series-page .master-topbar{z-index:50}
 .studio-react .master-series-page .master-topbar .brand{font-size:18px;text-decoration:none;line-height:1.1}
-.studio-react .master-series-page .master-topbar .brand-accent{display:inline-block;margin-inline-start:.06em;color:#1d71b8}
-html[data-theme=dark] .master-series-page .master-topbar .brand-accent{color:#8fd1ff}
+.studio-react .master-series-page .master-topbar .brand-accent{display:inline-block;margin-inline-start:.06em;color:var(--ds-action)}
+html[data-theme=dark] .master-series-page .master-topbar .brand-accent{color:var(--ds-action)}
 .studio-react .master-series-page .master-topbar .brand small{font-size:9px;letter-spacing:.12em}
 .master-series-page .master-find{text-decoration:none;min-width:136px}
 .master-skip{position:fixed;top:8px;left:8px;z-index:100;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);transform:translateY(-180%)}
@@ -220,8 +220,8 @@ html[data-theme=dark] .master-series-page .master-topbar .brand-accent{color:#8f
 .studio-react .master-series-page #main{width:calc(100% - var(--effective-rail));max-width:1420px;margin:0 0 0 var(--effective-rail);padding:clamp(12px,2vw,28px);min-height:calc(100dvh - var(--studio-top))}
 .studio-react .master-series-page .series-footer{margin:0 0 0 var(--effective-rail);width:calc(100% - var(--effective-rail));max-width:1420px;padding:8px clamp(12px,2vw,28px) 12px}
 .master-series-page .card .buttons{gap:4px}
-.master-series-page .card .buttons button{position:relative;isolation:isolate;min-height:44px;max-width:100%;width:max-content;padding:3px 10px;border:0;background:transparent;box-shadow:none;border-radius:8px;font:650 12px/1.25 var(--ui-font);color:var(--ink)}
-.master-series-page .card .buttons button::before{content:"";position:absolute;inset:3px 0;z-index:-1;background:var(--paper);border:1px solid var(--line);border-radius:8px}
+.master-series-page .card .buttons button{position:relative;isolation:isolate;min-height:44px;max-width:100%;width:max-content;padding:5px 8px;border:0;background:transparent;box-shadow:none;border-radius:8px;font:650 12px/1.25 var(--ui-font);color:var(--ink)}
+.master-series-page .card .buttons button::before{content:"";position:absolute;inset:var(--ds-button-face-inset,6px) 0;z-index:-1;background:var(--paper);border:1px solid var(--line);border-radius:8px}
 .master-series-page .card .buttons button.primary{color:var(--ds-on-action)}
 .master-series-page .card .buttons button.primary::before{background:var(--ds-action);border-color:var(--ds-action)}
 .master-series-page .card .buttons button:hover:not(:disabled)::before{background:var(--ds-action-subtle);border-color:var(--ds-action-border)}
@@ -254,3 +254,19 @@ html[data-theme=dark] .master-series-page .master-topbar .brand-accent{color:#8f
 .section-end-note p{margin:0;font-size:12px;line-height:1.4;color:var(--ink)}
 .section-end-note .section-end-count{color:var(--muted);font-weight:650}
 .section-end-clock{font-variant-numeric:tabular-nums;font-weight:750;color:var(--ds-action-ink,var(--link));white-space:nowrap}
+
+/* Weekly featured practice: deliberately a practice recommendation, not a live competition. */
+.weekly-feature{border:1px solid var(--line);border-radius:var(--panel-radius);padding:10px;margin-top:12px;background:var(--paper)}
+.weekly-heading{margin:0 0 3px;align-items:center;flex-wrap:wrap}
+.weekly-feature>p{font-size:12px;margin:0 0 7px}
+.weekly-card-grid{grid-template-columns:minmax(0,1fr)}
+.weekly-card-grid>.card{border-color:var(--ds-action-border);gap:4px}
+.weekly-available{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:650;padding:3px 6px;border-radius:6px;background:var(--good-bg);color:var(--good)}
+.weekly-dot{width:7px;height:7px;border-radius:50%;background:currentColor;flex:none}
+.master-series-page .card .buttons button{align-self:center;flex:0 0 auto;min-width:44px;min-height:44px;padding:5px 8px;width:max-content}
+.master-series-page .card .buttons button::before{inset:6px 0}
+@media(max-width:420px){.weekly-feature{padding:7px}.weekly-heading h2{font-size:16px}.master-series-page .card .buttons{gap:2px 5px}}
+
+/* Theme presets load last: the accent is on the compact pseudo-face, not the full target. */
+html[data-theme-preset] .master-series-page #catalog .card .buttons button.primary{background:transparent;border-color:transparent}
+html[data-theme-preset] .master-series-page #catalog .card .buttons button.primary:hover:not(:disabled){background:transparent;border-color:transparent}
