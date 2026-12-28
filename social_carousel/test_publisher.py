@@ -6,7 +6,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 from publisher import (TZ, CRONS, SLOTS, slot_for, test_slot_for, test_confirmed, fresh_state,
                        Meta, stats_for, caption, choose, difficulty_plan, remember_questions,
-                       near_duplicate, simple_words, existing_slot)
+                       near_duplicate, simple_words, existing_slot, prepare_slot)
 from question_bank import extract, fingerprint, normalized_stem, Question
 
 # Synthetic, non-publishable parser fixture; no medical or real exam claim.
@@ -139,11 +139,31 @@ class TestPublisher(unittest.TestCase):
             daily=Counter()
             for h in SLOTS:
                 plan=difficulty_plan(day,h)
-                self.assertEqual(plan[-1],"Easy")
-                daily.update(plan)
-            self.assertEqual(daily["Easy"],9)
+                if h==14:
+                    self.assertEqual(plan,())
+                else:
+                    self.assertEqual(plan,("Easy","Medium","Easy"))
+                    daily.update(plan)
+            self.assertEqual(daily,{"Easy":8,"Medium":4})
             counts.update(daily)
-        self.assertEqual(counts,{"Easy":18,"Medium":9,"Difficult":3})
+        self.assertEqual(counts,{"Easy":16,"Medium":8})
+
+    def test_concept_slot_bypasses_mcq_picker(self):
+        day=dt.date(2026,12,28)
+        state=fresh_state()
+        with patch("publisher.choose") as quiz, patch("publisher.render_lesson",return_value=[1,2,3,4,5]), patch("publisher.theme.promo",return_value="promo"):
+            chosen,images,cap,meta,evidence=prepare_slot([],state,14,day)
+            quiz.assert_not_called()
+            self.assertEqual(chosen,[])
+            self.assertEqual(images,[1,2,3,4,5,"promo"])
+            self.assertEqual(meta["content_mode"],"concept")
+            self.assertEqual(meta["concept_id"],evidence["id"])
+            self.assertEqual(meta["questions"],meta["stems"])
+            self.assertIn(evidence["source"],cap)
+            self.assertNotIn("Q3",cap)
+            self.assertEqual(state,fresh_state())
+        with self.assertRaises(ValueError): choose([],fresh_state(),14,day)
+
     def test_near_duplicate_history(self):
         a=normalized_stem("Which vitamin is required for normal blood clotting in adults?")
         b=normalized_stem("Which vitamin is required for normal blood clotting in adult patients?")
