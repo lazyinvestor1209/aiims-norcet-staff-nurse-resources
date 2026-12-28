@@ -1,0 +1,943 @@
+{
+  "schema": 1,
+  "exam": "ssc",
+  "publicationStatus": "evidence-only-not-active",
+  "questionCount": 25,
+  "chapters": [
+    {
+      "id": "reasoning-logical",
+      "name": "General Intelligence and Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        {
+          "id": "semantic-analogy",
+          "name": "Semantic Analogy"
+        },
+        {
+          "id": "date-city-matching",
+          "name": "Date City Matching"
+        },
+        {
+          "id": "classification",
+          "name": "Classification"
+        },
+        {
+          "id": "spatial-orientation",
+          "name": "Spatial Orientation"
+        },
+        {
+          "id": "word-building",
+          "name": "Word Building"
+        },
+        {
+          "id": "number-series",
+          "name": "Number Series"
+        },
+        {
+          "id": "calendar",
+          "name": "Calendar"
+        },
+        {
+          "id": "statement-inference",
+          "name": "Statement Inference"
+        },
+        {
+          "id": "figural-completion",
+          "name": "Figural Completion"
+        },
+        {
+          "id": "number-classification",
+          "name": "Number Classification"
+        },
+        {
+          "id": "blood-relations",
+          "name": "Blood Relations"
+        },
+        {
+          "id": "symbolic-operations",
+          "name": "Symbolic Operations"
+        },
+        {
+          "id": "address-matching",
+          "name": "Address Matching"
+        },
+        {
+          "id": "problem-solving",
+          "name": "Problem Solving"
+        },
+        {
+          "id": "coding",
+          "name": "Coding"
+        },
+        {
+          "id": "arrangement",
+          "name": "Arrangement"
+        },
+        {
+          "id": "decision-making",
+          "name": "Decision Making"
+        },
+        {
+          "id": "number-analogy",
+          "name": "Number Analogy"
+        },
+        {
+          "id": "paper-folding",
+          "name": "Paper Folding"
+        },
+        {
+          "id": "space-visualization",
+          "name": "Space Visualization"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ssc:cgl-t1-m01-r01",
+      "chapterId": "reasoning-logical",
+      "topicId": "semantic-analogy",
+      "objective": "Match a mild-to-strong relationship across two different phenomena",
+      "difficulty": "easy",
+      "text": "Drizzle is to downpour as breeze is to which word?",
+      "options": [
+        "Gale",
+        "Cloud",
+        "Calm",
+        "Mist"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. A drizzle is light rain and a downpour is heavy rain. A breeze is light wind and a gale is much stronger wind.\n\nB. Incorrect. A cloud is a visible mass of water droplets, not a stronger form of wind.\n\nC. Incorrect. Calm is the absence of appreciable wind, rather than a much stronger wind.\n\nD. Incorrect. Mist is suspended water droplets and does not represent stronger wind.",
+      "optionRationales": [
+        "A drizzle is light rain and a downpour is heavy rain. A breeze is light wind and a gale is much stronger wind.",
+        "A cloud is a visible mass of water droplets, not a stronger form of wind.",
+        "Calm is the absence of appreciable wind, rather than a much stronger wind.",
+        "Mist is suspended water droplets and does not represent stronger wind."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1, p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-r02",
+      "chapterId": "reasoning-logical",
+      "topicId": "date-city-matching",
+      "objective": "Match two distinct fields in a compact list",
+      "difficulty": "easy",
+      "text": "An interview list shows A: Pune, 14 June; B: Nashik, 12 June; C: Nashik, 14 June; D: Pune, 12 June. Which entry matches Nashik on 14 June?",
+      "options": [
+        "Entry D",
+        "Entry A",
+        "Entry B",
+        "Entry C"
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. D matches neither the requested city nor the requested date.\n\nB. Incorrect. A matches the date but the city is Pune.\n\nC. Incorrect. B matches the city but the date is 12 June.\n\nD. Correct. C matches both the city Nashik and the date 14 June.",
+      "optionRationales": [
+        "D matches neither the requested city nor the requested date.",
+        "A matches the date but the city is Pune.",
+        "B matches the city but the date is 12 June.",
+        "C matches both the city Nashik and the date 14 June."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1, p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-r03",
+      "chapterId": "reasoning-logical",
+      "topicId": "classification",
+      "objective": "Classify coded mixed-case groups by adjacency of capitals",
+      "difficulty": "easy",
+      "text": "Which code contains exactly two capital letters in total, with those two letters next to each other?",
+      "options": [
+        "AbCdg",
+        "aBCde",
+        "ABCdf",
+        "aBCdH"
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. A and C are the two capitals but a lowercase b separates them.\n\nB. Correct. The only capitals are B and C, and they are adjacent.\n\nC. Incorrect. A, B and C are three capitals, not exactly two.\n\nD. Incorrect. Although B and C are adjacent, H is a third capital; the rule requires exactly two.",
+      "optionRationales": [
+        "A and C are the two capitals but a lowercase b separates them.",
+        "The only capitals are B and C, and they are adjacent.",
+        "A, B and C are three capitals, not exactly two.",
+        "Although B and C are adjacent, H is a third capital; the rule requires exactly two."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1, p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-r04",
+      "chapterId": "reasoning-logical",
+      "topicId": "spatial-orientation",
+      "objective": "Relate left and right of people facing in opposite directions",
+      "difficulty": "easy",
+      "text": "Neha and Ishan stand facing each other. Neha raises her right hand. On which side of Ishan's field of view does he see the raised hand?",
+      "options": [
+        "His right side",
+        "Directly above his head",
+        "His left side",
+        "Cannot be determined from the information"
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. Their facing directions are opposite, so Neha's right does not match Ishan's right.\n\nB. Incorrect. Raising a hand does not place it directly above the other person's head.\n\nC. Correct. When two people face each other, the right side of one corresponds to the left side of the other's view. Ishan sees Neha's right hand to his left.\n\nD. Incorrect. Their opposite facing directions fix the relative sides.",
+      "optionRationales": [
+        "Their facing directions are opposite, so Neha's right does not match Ishan's right.",
+        "Raising a hand does not place it directly above the other person's head.",
+        "When two people face each other, the right side of one corresponds to the left side of the other's view. Ishan sees Neha's right hand to his left.",
+        "Their opposite facing directions fix the relative sides."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1, p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-r05",
+      "chapterId": "reasoning-logical",
+      "topicId": "word-building",
+      "objective": "Select one common missing letter to complete two ordinary words",
+      "difficulty": "easy",
+      "text": "Which single letter completes both B_NK and T_SK to form ordinary English words?",
+      "options": [
+        "E",
+        "A",
+        "I",
+        "O"
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. BENK and TESK are not standard English words.\n\nB. Correct. A forms BANK and TASK, both ordinary English words.\n\nC. Incorrect. BINK and TISK are not ordinary English words.\n\nD. Incorrect. BONK is a word, but TOSK is not an ordinary English word; both must be valid.",
+      "optionRationales": [
+        "BENK and TESK are not standard English words.",
+        "A forms BANK and TASK, both ordinary English words.",
+        "BINK and TISK are not ordinary English words.",
+        "BONK is a word, but TOSK is not an ordinary English word; both must be valid."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1, p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-r06",
+      "chapterId": "reasoning-logical",
+      "topicId": "number-series",
+      "objective": "Identify reversal pairs in an advancing sequence",
+      "difficulty": "easy",
+      "text": "Complete the sequence using the pattern of reversing each two-digit number before moving to the next pair: 12, 21, 23, 32, 34, 43, __.",
+      "options": [
+        "45",
+        "54",
+        "44",
+        "35"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. The first numbers in the pairs are 12, 23 and 34. Each increases by 11, so the next is 45, followed by its reverse 54.\n\nB. Incorrect. 54 is the reverse of 45 and belongs after it, not before it.\n\nC. Incorrect. 44 is not the next first number because 34 + 11 = 45.\n\nD. Incorrect. 35 adds one, but the first number of each pair increases by 11.",
+      "optionRationales": [
+        "The first numbers in the pairs are 12, 23 and 34. Each increases by 11, so the next is 45, followed by its reverse 54.",
+        "54 is the reverse of 45 and belongs after it, not before it.",
+        "44 is not the next first number because 34 + 11 = 45.",
+        "35 adds one, but the first number of each pair increases by 11."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1, p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-r07",
+      "chapterId": "reasoning-logical",
+      "topicId": "calendar",
+      "objective": "Calculate a weekday by counting seven-day cycles",
+      "difficulty": "easy",
+      "text": "The first day of a month is Monday. What day of the week is the 19th of that same month?",
+      "options": [
+        "Thursday",
+        "Wednesday",
+        "Sunday",
+        "Friday"
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. Thursday is three days after Monday. The offset here leaves four extra days.\n\nB. Incorrect. Wednesday is two days after Monday, not four.\n\nC. Incorrect. Sunday is six days after Monday; the remainder is four.\n\nD. Correct. There are 18 days from the 1st to the 19th. Two whole weeks account for 14 days, leaving four days. Monday plus four days is Friday.",
+      "optionRationales": [
+        "Thursday is three days after Monday. The offset here leaves four extra days.",
+        "Wednesday is two days after Monday, not four.",
+        "Sunday is six days after Monday; the remainder is four.",
+        "There are 18 days from the 1st to the 19th. Two whole weeks account for 14 days, leaving four days. Monday plus four days is Friday."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1, p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-r08",
+      "chapterId": "reasoning-logical",
+      "topicId": "statement-inference",
+      "objective": "Interpret the negation of a universal statement",
+      "difficulty": "easy",
+      "text": "The statement 'Every shelf is empty' is false. Which statement must be true?",
+      "options": [
+        "Exactly one shelf contains something.",
+        "Every shelf contains something.",
+        "At least one shelf contains something.",
+        "Exactly one shelf is empty."
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. There could be two or more non-empty shelves. The information does not establish exactly one.\n\nB. Incorrect. One non-empty shelf is enough to make the original statement false; the other shelves may still be empty.\n\nC. Correct. If it is false that all shelves are empty, there must be at least one non-empty shelf. No exact count is given.\n\nD. Incorrect. There may be no empty shelves or several empty shelves; the count is not given.",
+      "optionRationales": [
+        "There could be two or more non-empty shelves. The information does not establish exactly one.",
+        "One non-empty shelf is enough to make the original statement false; the other shelves may still be empty.",
+        "If it is false that all shelves are empty, there must be at least one non-empty shelf. No exact count is given.",
+        "There may be no empty shelves or several empty shelves; the count is not given."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1, p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-r09",
+      "chapterId": "reasoning-logical",
+      "topicId": "figural-completion",
+      "objective": "Complete a centrally symmetric labelled grid with three existing marks",
+      "difficulty": "medium",
+      "text": "A 3×3 grid has rows 1 to 3 top to bottom and columns 1 to 3 left to right. Exactly three marks occupy (1,1), (2,2) and (2,3). You may add at most one mark. The goal is for the pattern of marks to remain unchanged after a half-turn about (2,2), where the centre mark maps to itself. Which answer describes the task correctly?",
+      "options": [
+        "It cannot be done with only one more mark",
+        "Add (2,1) only",
+        "Add (1,3) only",
+        "Add (3,3) only"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. The centre stays fixed, while (1,1) requires (3,3) and (2,3) requires (2,1). Two additional marks are necessary.\n\nB. Incorrect. This matches (2,3), but (1,1) still needs the mark at (3,3).\n\nC. Incorrect. A half-turn takes (1,3) to (3,1); neither missing partner is supplied.\n\nD. Incorrect. This matches (1,1), but (2,3) still needs the mark at (2,1).",
+      "optionRationales": [
+        "The centre stays fixed, while (1,1) requires (3,3) and (2,3) requires (2,1). Two additional marks are necessary.",
+        "This matches (2,3), but (1,1) still needs the mark at (3,3).",
+        "A half-turn takes (1,3) to (3,1); neither missing partner is supplied.",
+        "This matches (1,1), but (2,3) still needs the mark at (2,1)."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1, p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-r10",
+      "chapterId": "reasoning-logical",
+      "topicId": "number-classification",
+      "objective": "Classify two-number pairs using common factors",
+      "difficulty": "easy",
+      "text": "Which pair has no common positive factor greater than 1?",
+      "options": [
+        "14 and 21",
+        "16 and 24",
+        "15 and 28",
+        "18 and 27"
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. Both 14 and 21 are divisible by 7.\n\nB. Incorrect. Both 16 and 24 are divisible by 8.\n\nC. Correct. 15 has prime factors 3 and 5; 28 has prime factors 2 and 7. They share no positive factor greater than 1.\n\nD. Incorrect. Both 18 and 27 are divisible by 9.",
+      "optionRationales": [
+        "Both 14 and 21 are divisible by 7.",
+        "Both 16 and 24 are divisible by 8.",
+        "15 has prime factors 3 and 5; 28 has prime factors 2 and 7. They share no positive factor greater than 1.",
+        "Both 18 and 27 are divisible by 9."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1, p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-r11",
+      "chapterId": "reasoning-logical",
+      "topicId": "blood-relations",
+      "objective": "Trace a relationship via a parent’s sibling and marriage",
+      "difficulty": "medium",
+      "text": "Rina and Alka are sisters. Rina is married to Dev, and Alka's daughter is Jaya. Through his marriage to Rina, what is Dev's relationship to Jaya?",
+      "options": [
+        "Brother",
+        "Uncle by marriage",
+        "Maternal grandfather",
+        "Father"
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. Dev is the husband of Jaya's maternal aunt, not Jaya's sibling.\n\nB. Correct. Jaya's mother is Alka; her mother's sister is Rina. Dev is Rina's husband, making him Jaya's uncle by marriage.\n\nC. Incorrect. Her maternal grandfather would be Alka's father, not Rina's spouse.\n\nD. Incorrect. Alka is Jaya’s mother; Dev’s marriage to her maternal aunt establishes an uncle relationship. Nothing in this marriage makes him her father.",
+      "optionRationales": [
+        "Dev is the husband of Jaya's maternal aunt, not Jaya's sibling.",
+        "Jaya's mother is Alka; her mother's sister is Rina. Dev is Rina's husband, making him Jaya's uncle by marriage.",
+        "Her maternal grandfather would be Alka's father, not Rina's spouse.",
+        "Alka is Jaya’s mother; Dev’s marriage to her maternal aunt establishes an uncle relationship. Nothing in this marriage makes him her father."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1, p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-r12",
+      "chapterId": "reasoning-logical",
+      "topicId": "symbolic-operations",
+      "objective": "Choose arithmetic operation based on input parity, then apply twice",
+      "difficulty": "medium",
+      "text": "For positive integers, a ◇ b means a+b when a is even, and a−b when a is odd. What is (9 ◇ 4) ◇ 3?",
+      "options": [
+        "16",
+        "8",
+        "12",
+        "2"
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. Adding both times gives 16, but the first input 9 is odd, so the first step is subtraction.\n\nB. Incorrect. The intermediate value is 5, an odd number. The second step must subtract, not add to make 8.\n\nC. Incorrect. Adding 3 directly to the original 9 ignores the first operation and the rule for an odd input.\n\nD. Correct. 9 is odd, so 9 ◇ 4 = 9−4 = 5. Because 5 is also odd, 5 ◇ 3 = 5−3 = 2.",
+      "optionRationales": [
+        "Adding both times gives 16, but the first input 9 is odd, so the first step is subtraction.",
+        "The intermediate value is 5, an odd number. The second step must subtract, not add to make 8.",
+        "Adding 3 directly to the original 9 ignores the first operation and the rule for an odd input.",
+        "9 is odd, so 9 ◇ 4 = 9−4 = 5. Because 5 is also odd, 5 ◇ 3 = 5−3 = 2."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1, p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-r13",
+      "chapterId": "reasoning-logical",
+      "topicId": "address-matching",
+      "objective": "Identify exact multi-field address despite formatting differences",
+      "difficulty": "easy",
+      "text": "An archive treats Lane numbers 07 and 7 as the same number. Room letters remain significant, and the postal code must match digit for digit. Which label is equivalent to Lane 07, Room B, Pin 410026?",
+      "options": [
+        "Lane 7, Room B, Pin 410026",
+        "Lane 7, Room D, Pin 410026",
+        "Lane 7, Room B, Pin 410062",
+        "Lane 70, Room B, Pin 410026"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. The leading zero does not change the lane number. The room and all postal-code digits also match.\n\nB. Incorrect. Room D differs from Room B despite matching the lane and code.\n\nC. Incorrect. The final three digits 062 differ from 026; digit order matters.\n\nD. Incorrect. Lane 70 is not the numerical value 7.",
+      "optionRationales": [
+        "The leading zero does not change the lane number. The room and all postal-code digits also match.",
+        "Room D differs from Room B despite matching the lane and code.",
+        "The final three digits 062 differ from 026; digit order matters.",
+        "Lane 70 is not the numerical value 7."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1, p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-r14",
+      "chapterId": "reasoning-logical",
+      "topicId": "problem-solving",
+      "objective": "Choose a binary question that guarantees a small remaining candidate set",
+      "difficulty": "medium",
+      "text": "A hidden token is numbered from 1 to 8. You already know it is neither 4 nor 7. You may ask only one yes-or-no question. Which question guarantees that at most three possible token numbers remain, whatever the answer?",
+      "options": [
+        "Is the number greater than 2?",
+        "Is the number even?",
+        "Is the number greater than 5?",
+        "Is the number divisible by 3?"
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. The possible tokens are 1, 2, 3, 5, 6 and 8. A yes leaves 3, 5, 6 and 8, which is four possibilities.\n\nB. Correct. A yes leaves 2, 6 and 8; a no leaves 1, 3 and 5. Either answer reduces the possibilities to three.\n\nC. Incorrect. A no leaves 1, 2, 3 and 5, which is four possibilities.\n\nD. Incorrect. A yes leaves 3 and 6, but a no leaves 1, 2, 5 and 8, which is four possibilities.",
+      "optionRationales": [
+        "The possible tokens are 1, 2, 3, 5, 6 and 8. A yes leaves 3, 5, 6 and 8, which is four possibilities.",
+        "A yes leaves 2, 6 and 8; a no leaves 1, 3 and 5. Either answer reduces the possibilities to three.",
+        "A no leaves 1, 2, 3 and 5, which is four possibilities.",
+        "A yes leaves 3 and 6, but a no leaves 1, 2, 5 and 8, which is four possibilities."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1, p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-r15",
+      "chapterId": "reasoning-logical",
+      "topicId": "coding",
+      "objective": "Encode repeated symbols by the position of their first occurrence",
+      "difficulty": "medium",
+      "text": "A code writes the position of the first occurrence of each letter in the word itself. Positions are counted from 1. For example, DAD becomes 121. What is the code for LEVEL?",
+      "options": [
+        "12341",
+        "12345",
+        "12321",
+        "12121"
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. The fourth letter is E, already first seen at position 2, not 4.\n\nB. Incorrect. This gives every letter a new code, ignoring the repeated E and L.\n\nC. Correct. L first appears at position 1, E at 2 and V at 3. The next E refers back to 2 and the final L to 1, giving 12321.\n\nD. Incorrect. The third letter is V, not L; its first occurrence is position 3.",
+      "optionRationales": [
+        "The fourth letter is E, already first seen at position 2, not 4.",
+        "This gives every letter a new code, ignoring the repeated E and L.",
+        "L first appears at position 1, E at 2 and V at 3. The next E refers back to 2 and the final L to 1, giving 12321.",
+        "The third letter is V, not L; its first occurrence is position 3."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1, p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-r16",
+      "chapterId": "reasoning-logical",
+      "topicId": "arrangement",
+      "objective": "Determine invariant pair order in partial ordering alternatives",
+      "difficulty": "medium",
+      "text": "Five distinct files K, L, M, N and P are placed in a row. K is before L; M is before N; P is after L but before N. Which statement must be true?",
+      "options": [
+        "M is before K.",
+        "K is immediately before L.",
+        "P is immediately before N.",
+        "K is before N."
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. M can be placed before or after K as long as M stays before N.\n\nB. Incorrect. Other files can lie between K and L; immediately adjacent positions are not specified.\n\nC. Incorrect. M may lie between P and N, so P need not be immediately next to N.\n\nD. Correct. K comes before L, L before P, and P before N. Therefore K must precede N.",
+      "optionRationales": [
+        "M can be placed before or after K as long as M stays before N.",
+        "Other files can lie between K and L; immediately adjacent positions are not specified.",
+        "M may lie between P and N, so P need not be immediately next to N.",
+        "K comes before L, L before P, and P before N. Therefore K must precede N."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1, p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-r17",
+      "chapterId": "reasoning-logical",
+      "topicId": "decision-making",
+      "objective": "Rank feasible alternatives using a specified priority and tie-break",
+      "difficulty": "medium",
+      "text": "An office must select one delivery plan. Reject any plan costing more than ₹300 or lasting more than 4 hours. Of the remaining plans, choose the cheapest; if two plans cost the same, choose the shorter. Which plan should be selected?",
+      "options": [
+        "Plan Q: ₹250, 3 h",
+        "Plan P: ₹250, 4 h",
+        "Plan R: ₹240, 5 h",
+        "Plan S: ₹310, 2 h"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. Q and P are equally cheap among eligible plans. Q takes 3 rather than 4 hours, so it wins the tie-break.\n\nB. Incorrect. P meets both limits but loses its cost tie with Q because it takes an extra hour.\n\nC. Incorrect. This plan is cheaper but lasts 5 hours, exceeding the mandatory time limit.\n\nD. Incorrect. It is shortest but ₹310 exceeds the budget limit, so the plan is rejected before comparison.",
+      "optionRationales": [
+        "Q and P are equally cheap among eligible plans. Q takes 3 rather than 4 hours, so it wins the tie-break.",
+        "P meets both limits but loses its cost tie with Q because it takes an extra hour.",
+        "This plan is cheaper but lasts 5 hours, exceeding the mandatory time limit.",
+        "It is shortest but ₹310 exceeds the budget limit, so the plan is rejected before comparison."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1, p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-r18",
+      "chapterId": "reasoning-logical",
+      "topicId": "number-analogy",
+      "objective": "Apply divisor-count relationship to a new number",
+      "difficulty": "medium",
+      "text": "The number pair 12 : 6 uses the rule 'number : count of its positive factors'. Using the same rule, what is 18 : ?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "5"
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. Four omits two factors of 18.\n\nB. Correct. The positive factors of 18 are 1, 2, 3, 6, 9 and 18, giving six factors.\n\nC. Incorrect. Eight includes values that do not divide 18 exactly.\n\nD. Incorrect. Five cannot be the count here; 18 has six positive factors.",
+      "optionRationales": [
+        "Four omits two factors of 18.",
+        "The positive factors of 18 are 1, 2, 3, 6, 9 and 18, giving six factors.",
+        "Eight includes values that do not divide 18 exactly.",
+        "Five cannot be the count here; 18 has six positive factors."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1, p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-r19",
+      "chapterId": "reasoning-logical",
+      "topicId": "paper-folding",
+      "objective": "Identify single-layer region in an off-centre fold",
+      "difficulty": "medium",
+      "text": "A paper strip is 14 cm long, marked from 0 to 14. Fold it at 4 cm so the short end at 0 lies at 8 cm. A hole is punched through the folded strip at the 11 cm mark of the stationary long portion. How many distinct holes are visible on unfolding?",
+      "options": [
+        "Four",
+        "Two",
+        "Three",
+        "One"
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. Four layers cannot result from this single fold.\n\nB. Incorrect. Two holes would occur in the overlapping region from 4 to 8, not at 11.\n\nC. Incorrect. There is only one fold and at most two layers; three holes are impossible from this punch.\n\nD. Correct. The folded short flap covers positions 4 to 8. Position 11 is outside this overlap, so the punch crosses only one layer and makes one hole.",
+      "optionRationales": [
+        "Four layers cannot result from this single fold.",
+        "Two holes would occur in the overlapping region from 4 to 8, not at 11.",
+        "There is only one fold and at most two layers; three holes are impossible from this punch.",
+        "The folded short flap covers positions 4 to 8. Position 11 is outside this overlap, so the punch crosses only one layer and makes one hole."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1, p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-r20",
+      "chapterId": "reasoning-logical",
+      "topicId": "space-visualization",
+      "objective": "Identify seam adjacency after folding a textual cube net",
+      "difficulty": "medium",
+      "text": "A cube net has four connected squares in a straight horizontal row A–B–C–D. Square E is attached above B and F is attached below D. When folded into a cube, which pair meets along an edge even though the squares do not share an edge in the flat net?",
+      "options": [
+        "A and C",
+        "B and D",
+        "A and D",
+        "E and F"
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. The strip forms four side faces in order. A and C become opposite, not adjacent.\n\nB. Incorrect. B and D become opposite side faces and do not meet along an edge.\n\nC. Correct. The four-square strip wraps around the cube. Its first and last faces A and D meet at the closing seam.\n\nD. Incorrect. E and F attach to the top and bottom ends of the strip and become opposite faces.",
+      "optionRationales": [
+        "The strip forms four side faces in order. A and C become opposite, not adjacent.",
+        "B and D become opposite side faces and do not meet along an edge.",
+        "The four-square strip wraps around the cube. Its first and last faces A and D meet at the closing seam.",
+        "E and F attach to the top and bottom ends of the strip and become opposite faces."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1, p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-r21",
+      "chapterId": "reasoning-logical",
+      "topicId": "arrangement",
+      "objective": "Solve linked assignment constraints with a biconditional",
+      "difficulty": "difficult",
+      "text": "Asha, Bala, Charu and Deepak each select exactly one distinct workshop from Art, Music, Coding and Gardening. Asha selects neither Art nor Music. Bala selects neither Music nor Gardening, and does not select Art. Charu selects Gardening if and only if Deepak selects Art. Who selects Music?",
+      "options": [
+        "Deepak",
+        "Asha",
+        "Charu",
+        "Bala"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. Bala is excluded from three workshops and takes Coding. Asha is left with Gardening. Charu cannot then select Gardening, which means Deepak cannot select Art under the biconditional. Deepak must select Music and Charu takes Art.\n\nB. Incorrect. Asha is explicitly excluded from Music. Since Bala must take Coding, Asha must select Gardening.\n\nC. Incorrect. Deepak cannot select Art because that would require Charu to select Gardening, already taken by Asha. Deepak takes Music and Charu must take Art.\n\nD. Incorrect. Bala is explicitly excluded from Music; Coding is his only allowable choice.",
+      "optionRationales": [
+        "Bala is excluded from three workshops and takes Coding. Asha is left with Gardening. Charu cannot then select Gardening, which means Deepak cannot select Art under the biconditional. Deepak must select Music and Charu takes Art.",
+        "Asha is explicitly excluded from Music. Since Bala must take Coding, Asha must select Gardening.",
+        "Deepak cannot select Art because that would require Charu to select Gardening, already taken by Asha. Deepak takes Music and Charu must take Art.",
+        "Bala is explicitly excluded from Music; Coding is his only allowable choice."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1, p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-r22",
+      "chapterId": "reasoning-logical",
+      "topicId": "problem-solving",
+      "objective": "Deduce mandatory intermediate node from directed route length and exclusion",
+      "difficulty": "difficult",
+      "text": "A message must travel from A to F, following only these one-way links: A→B, A→C, B→D, B→E, C→D, D→E, D→F and E→F. It must use exactly four links and cannot follow B→E. Which station must be the third station visited (counting A as first)?",
+      "options": [
+        "E",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. E must be fourth for the valid four-link paths, rather than third.\n\nB. Incorrect. B is a possible second station, not the third station on either valid route.\n\nC. Incorrect. C is the second station on one possible route but not the third.\n\nD. Correct. The allowed four-link routes are A→B→D→E→F and A→C→D→E→F. Both visit D as the third station.",
+      "optionRationales": [
+        "E must be fourth for the valid four-link paths, rather than third.",
+        "B is a possible second station, not the third station on either valid route.",
+        "C is the second station on one possible route but not the third.",
+        "The allowed four-link routes are A→B→D→E→F and A→C→D→E→F. Both visit D as the third station."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1, p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-r23",
+      "chapterId": "reasoning-logical",
+      "topicId": "figural-completion",
+      "objective": "Satisfy simultaneous row and column totals with occupied-cell exclusion",
+      "difficulty": "difficult",
+      "text": "A 4×4 grid must have exactly two marks in every row and column. Marks already occupy (1,1), (1,2), (2,3), (3,1), (3,4) and (4,4), with each pair giving row then column. No cell may contain more than one mark. Where must the last two marks be added?",
+      "options": [
+        "(2,3) and (4,2)",
+        "(2,2) and (4,3)",
+        "(1,3) and (4,2)",
+        "(2,2) and (4,4)"
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. Cell (2,3) is already occupied; putting another mark there is forbidden.\n\nB. Correct. Rows 2 and 4 each need one mark, and columns 2 and 3 each need one. The combination (2,3) and (4,2) is impossible because (2,3) is occupied. Therefore add (2,2) and (4,3).\n\nC. Incorrect. Row 1 already has two marks, so (1,3) would exceed its total. Row 2 still needs a mark.\n\nD. Incorrect. Cell (4,4) is already occupied, and column 4 already has its two marks.",
+      "optionRationales": [
+        "Cell (2,3) is already occupied; putting another mark there is forbidden.",
+        "Rows 2 and 4 each need one mark, and columns 2 and 3 each need one. The combination (2,3) and (4,2) is impossible because (2,3) is occupied. Therefore add (2,2) and (4,3).",
+        "Row 1 already has two marks, so (1,3) would exceed its total. Row 2 still needs a mark.",
+        "Cell (4,4) is already occupied, and column 4 already has its two marks."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1, p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-r24",
+      "chapterId": "reasoning-logical",
+      "topicId": "statement-inference",
+      "objective": "Use conditional exception and mutually exclusive routes to rule out a chain of antecedents",
+      "difficulty": "difficult",
+      "text": "A hall has two doors, East and West. Every visitor uses exactly one door. A large bag requires East. An evening ticket requires a blue badge. An unescorted visitor with a blue badge must use West. Ria enters unescorted and carries a large bag. Which conclusion must follow?",
+      "options": [
+        "She uses East but may have an evening ticket.",
+        "She uses West and has a blue badge.",
+        "She uses East, has no blue badge and has no evening ticket.",
+        "She uses East and holds a morning ticket."
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. An evening ticket would give her a blue badge. Since she is unescorted, that would require West, conflicting with her required East entry.\n\nB. Incorrect. The large bag requires East, and she uses exactly one door, so West is impossible.\n\nC. Correct. Her large bag forces East. If she had a blue badge while unescorted, she would have to use West, which is impossible. With no blue badge, she cannot have an evening ticket.\n\nD. Incorrect. The evening ticket is excluded, but the rules do not require her to hold a morning ticket.",
+      "optionRationales": [
+        "An evening ticket would give her a blue badge. Since she is unescorted, that would require West, conflicting with her required East entry.",
+        "The large bag requires East, and she uses exactly one door, so West is impossible.",
+        "Her large bag forces East. If she had a blue badge while unescorted, she would have to use West, which is impossible. With no blue badge, she cannot have an evening ticket.",
+        "The evening ticket is excluded, but the rules do not require her to hold a morning ticket."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1, p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    },
+    {
+      "id": "ssc:cgl-t1-m01-r25",
+      "chapterId": "reasoning-logical",
+      "topicId": "coding",
+      "objective": "Apply weighted-digit checksum and secondary ordering rule",
+      "difficulty": "difficult",
+      "text": "A four-digit code abcd is valid only if d is the units digit of 2a+3b+c and b is smaller than c. Which code is valid?",
+      "options": [
+        "3121",
+        "2135",
+        "2314",
+        "3217"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. 2×3+3×1+2=11. The units digit 1 matches d, and b=1 is smaller than c=2. Both rules hold.\n\nB. Incorrect. b=1 is smaller than c=3. However, 2×2+3×1+3=10, so the last digit must be 0, not 5.\n\nC. Incorrect. 2×2+3×3+1=14, so the last digit 4 is correct. But b=3 is greater than c=1, violating the second rule.\n\nD. Incorrect. 2×3+3×2+1=13, so d must be 3 rather than 7. Also b=2 is greater than c=1.",
+      "optionRationales": [
+        "2×3+3×1+2=11. The units digit 1 matches d, and b=1 is smaller than c=2. Both rules hold.",
+        "b=1 is smaller than c=3. However, 2×2+3×1+3=10, so the last digit must be 0, not 5.",
+        "2×2+3×3+1=14, so the last digit 4 is correct. But b=3 is greater than c=1, violating the second rule.",
+        "2×3+3×2+1=13, so d must be 3 rather than 7. Also b=2 is greater than c=1."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1, p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-01"
+    }
+  ],
+  "mocks": [],
+  "candidateReview": {
+    "status": "independent-content-review-pass-publication-pending",
+    "profileId": "cgl-2026-tier1",
+    "targetMockId": "cgl-2026-tier1-mock-01",
+    "targetSection": "General Intelligence and Reasoning",
+    "sectionPosition": 1,
+    "questionPositions": "1–25",
+    "fullMockRequiredQuestions": 100,
+    "reviewedAgainstMain": "5c0ac75130dff773020870b22119232aba7d7eaa",
+    "officialNotice": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=25",
+    "officialSyllabus": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30",
+    "officialPattern": "100 questions, four parts of 25; 200 marks, 60 minutes with four 15-minute sectional timers; +2 correct, −0.5 incorrect, zero blank. Scribe accommodation not simulated.",
+    "difficulty": {
+      "easy": 10,
+      "medium": 10,
+      "difficult": 5
+    },
+    "answerPositions": {
+      "A": 7,
+      "B": 6,
+      "C": 6,
+      "D": 6
+    },
+    "answerKey": "ADBCBADCACBDABCDABDCADBCA",
+    "contentReview": "Independent reviewer verified 25/25 answer keys, all 100 option-specific rationales, 25 distinct learning objectives and no normalized stem duplication within reviewed scope. Reviewer-driven R14 and R17 objective replacement, R09 and R13 difficulty recalibration, R09 wording precision, and R11 and R12 rationale corrections all passed exact six-row readback. Author programmatically enumerated R16 partial orders, R21 workshop assignments, R22 paths, R23 mark pairs and R25 checksum validity.",
+    "reviewScope": [
+      "20 active SSC arithmetic questions at actual main 5c0ac75130dff773020870b22119232aba7d7eaa",
+      "20 evidence-only Quant arithmetic P02 candidate questions at 94d17c3a137e2b6ea84c196fb701a9be8e85cff3",
+      "20 evidence-only reasoning candidate questions at 6741481745905ee86379b2cd24cbda1eff83839e, evidence blob 49c7f6d58c9ccafecd6997dccc6463ec2e376d93",
+      "25 separately reviewed Quant section candidates at 738855ca46f646558c0cb226705a6d3576ae8bbb",
+      "Author extracted 403 Reasoning stems from 16 accessible GovPrep source/draft modules at private main facae98ae06984311abc2ae496ab9b10ec4147e7 (three additional distinct PR #62 stems). Independent reviewer extracted 398 current GovPrep Reasoning stems and checked 463 total source/candidate comparators."
+    ],
+    "scopeLimit": "No global nursing GK, inaccessible branches or complete dynamic-item deduplication claimed. No official-question or PYQ claim. Candidate-only and not an active mock. Final complete-mock review, current-base corpus deduplication, practice/mock exclusivity, immutable attempt history, architecture validation, and actual verified release remain required.",
+    "publicationRequirements": [
+      "Keep each reviewed flag false until coordinated final release review of all 100 questions and validation against current bank and candidates.",
+      "Keep mock separate from practice, no live website count or attempt before complete architecture and publication gates pass."
+    ],
+    "optionNormalizationCorrection": {
+      "originalEvidenceHead": "578fb69e80582c4a25ceee46bb300c8c6c3eaadc",
+      "originalEvidenceBlob": "96f24a405d49039ffcde282266b1446d61525090",
+      "correctedQuestionId": "ssc:cgl-t1-m01-r03",
+      "details": "R03 original distractor strings collided under the active catalog's NFKC, trim, whitespace and case normalization. Replace A, C and D with independently reviewed distinct spellings AbCdg, ABCdf and aBCdH; retain exact B aBCde, answer index 1, stem, objective and difficulty. D's rationale now names H. Independent reviewer PASS. Original evidence preserved.",
+      "validationMain": "d7e5098f42229543fd78f726c368da2e19c2211d"
+    }
+  }
+}
