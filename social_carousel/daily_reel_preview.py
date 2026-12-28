@@ -195,13 +195,20 @@ def synth_audio(path):
         wav.setnchannels(1);wav.setsampwidth(2);wav.setframerate(AUDIO_RATE);wav.writeframes(out.tobytes())
 
 
-def render_daily_reel(output,root=ROOT,ledger=None,day=None,question=None):
+def render_daily_reel(output,root=ROOT,ledger=None,day=None,question=None,draft=None):
     root=Path(root);ledger=fresh_state() if ledger is None else ledger
     day=dt.date.today() if day is None else day
     if question is None: q=select_daily_question(root,ledger,day)
     else: q=next((c for c in candidates(root,ledger,allow_reserved_id=question.id) if c==question),None)
     if q is None: raise RuntimeError("Selected question is not currently eligible.")
+    anchor=q
+    if draft is not None:
+        from gemini_mcq import bound_to_source
+        if not bound_to_source(anchor,draft): raise RuntimeError("AI draft not bound to exact reviewed source.")
+        q=draft
     evidence=evidence_for(root,q);out=Path(output);out.mkdir(parents=True,exist_ok=True)
+    if draft is not None:
+        evidence["source_stem_hash"]=anchor.stem_hash
     base=design.background()
     frames=[question_frame(base,q,QUESTION_SECONDS-i) for i in range(QUESTION_SECONDS)]+[answer_frame(base,q),design.cta_frame(base)]
     frame_counts=[FPS]*QUESTION_SECONDS+[FPS*7,FPS*5]
