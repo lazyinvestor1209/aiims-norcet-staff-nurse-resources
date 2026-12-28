@@ -241,6 +241,9 @@ def publish_once(root):
         print("Publishing paused; Reel test made no changes."); return
     check_checkout(root)
     state=State(root)
+    entry=None
+    reservation_saved=False
+    intent_started=False
     try:
         if not test_confirmed(state.data): raise RuntimeError("Verified carousel bootstrap required before Reel test.")
         existing=state.data["slots"].get(SLOT)
@@ -269,6 +272,7 @@ def publish_once(root):
             state.data["slots"][SLOT]=entry
             remember_questions(state.data,[q],bank)
             state.save("Reserve one-time Reel test before hosting")
+            reservation_saved=True
             hosted=TemporaryReelMedia(root,folder)
             entry.update(media_ref=hosted.ref,media_commit=hosted.commit)
             state.save("Record exact temporary Reel media ref")
@@ -278,6 +282,7 @@ def publish_once(root):
             if require_event()!=comment_id: raise RuntimeError("Reel command expired before publish.")
             # This exact durable write precedes the ONLY media_publish call.
             entry.update(status="publishing",creation_id=container,media_ref=hosted.ref,media_commit=hosted.commit)
+            intent_started=True  # Never mark failed-before-publish after attempting this durable write.
             state.save("Record one-time Reel publish intent")
             media_id=meta.publish(user,container)
             entry.update(status="published",media_id=media_id)
@@ -291,6 +296,16 @@ def publish_once(root):
             try: hosted.remove_confirmed()
             except RuntimeError: print("Verified Reel published; temporary media cleanup failed.")
             print("Verified one-time Reel:",permalink)
+    except Exception:
+        # Known failure after a successful reservation but before even trying
+        # the durable publish-intent write. No media_publish call was possible.
+        # The slot remains occupied and the question stays reserved forever.
+        # An uncertain state write or any failure after intent is never relabeled.
+        if reservation_saved and not intent_started and entry is not None:
+            entry.update(status="failed_before_publish",failure_stage="before_publish_intent")
+            try: state.save("Record known pre-intent Reel failure; no publish attempted")
+            except RuntimeError: print("Could not persist known failure; keep original reservation for manual reconciliation.")
+        raise
     finally: state.close()
 
 def main():

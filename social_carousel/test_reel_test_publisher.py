@@ -155,8 +155,28 @@ class ReelWriteAheadTests(unittest.TestCase):
     def test_expired_command_before_publish_never_calls_meta_publish(self):
         p.require_event.side_effect=[12345,12345,ValueError("Expired")]
         with self.assertRaises(ValueError): p.publish_once(p.ROOT)
-        self.assertEqual(self.state.data["slots"][SLOT]["status"],"reserved")
+        self.assertEqual(self.state.data["slots"][SLOT]["status"],"failed_before_publish")
         self.assertEqual(self.state.data["slots"][SLOT]["media_ref"],self.hosted.ref)
+        self.meta.publish.assert_not_called();self.hosted.remove_confirmed.assert_not_called()
+
+    def test_known_pre_intent_failure_remains_occupied_without_ambiguity(self):
+        p.build_reel.side_effect=RuntimeError("Container failed before publish")
+        with self.assertRaises(RuntimeError): p.publish_once(p.ROOT)
+        self.assertEqual(self.state.saved[-1]["slots"][SLOT]["status"],"failed_before_publish")
+        self.assertIn(self.q.id,self.state.data["used_ids"])
+        with self.assertRaises(RuntimeError): p.publish_once(p.ROOT)
+        self.meta.publish.assert_not_called()
+        self.render.assert_called_once()
+
+    def test_uncertain_intent_write_is_never_marked_failed_before_publish(self):
+        real_save=self.state.save
+        def fail_intent(msg):
+            if msg=="Record one-time Reel publish intent": raise RuntimeError("Uncertain durable write")
+            real_save(msg)
+        self.state.save=fail_intent
+        with self.assertRaises(RuntimeError): p.publish_once(p.ROOT)
+        self.assertEqual(self.state.data["slots"][SLOT]["status"],"publishing")
+        self.assertNotIn("failed_before_publish",[x["slots"][SLOT]["status"] for x in self.state.saved])
         self.meta.publish.assert_not_called();self.hosted.remove_confirmed.assert_not_called()
 
     def test_pause_and_ambiguous_daily_slot_stop_before_renderer(self):
