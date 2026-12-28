@@ -1,0 +1,755 @@
+{
+  "schema": 1,
+  "exam": "ssc",
+  "publicationStatus": "evidence-only-not-active",
+  "questionCount": 20,
+  "chapters": [
+    {
+      "id": "quant-arithmetic",
+      "name": "Arithmetic",
+      "subject": "quant",
+      "topics": [
+        {
+          "id": "time-work",
+          "name": "Time and Work"
+        },
+        {
+          "id": "pipes-cisterns",
+          "name": "Pipes and Cisterns"
+        },
+        {
+          "id": "time-distance",
+          "name": "Time, Speed and Distance"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ssc:arith-p02-001",
+      "chapterId": "quant-arithmetic",
+      "topicId": "time-distance",
+      "objective": "convert a fractional km/h speed into m/s",
+      "difficulty": "easy",
+      "text": "Convert 7.2 km/h into metres per second.",
+      "options": [
+        "20 m/s",
+        "2.592 m/s",
+        "2 m/s",
+        "7.2 m/s"
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. This is ten times too high.\n\nB. Incorrect. Multiplying by 0.36 is not the conversion factor.\n\nC. Correct. Multiply by 5/18: 7.2×5/18=2.\n\nD. Incorrect. This leaves the value unchanged despite changing units.",
+      "optionRationales": [
+        "This is ten times too high.",
+        "Multiplying by 0.36 is not the conversion factor.",
+        "Multiply by 5/18: 7.2×5/18=2.",
+        "This leaves the value unchanged despite changing units."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed; exact artifact readback and active release pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:arith-p02-003",
+      "chapterId": "quant-arithmetic",
+      "topicId": "time-distance",
+      "objective": "clock time of journey ending across noon",
+      "difficulty": "easy",
+      "text": "A bus departs at 11:40 a.m. and takes 2 hours 35 minutes. At what time does it arrive?",
+      "options": [
+        "1:15 p.m.",
+        "2:05 p.m.",
+        "1:55 p.m.",
+        "2:15 p.m."
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. This omits one hour.\n\nB. Incorrect. This adds only 25 minutes after the two hours.\n\nC. Incorrect. This adds only 15 minutes after the two hours.\n\nD. Correct. 11:40 plus 2 h is 1:40 p.m.; another 35 min gives 2:15 p.m.",
+      "optionRationales": [
+        "This omits one hour.",
+        "This adds only 25 minutes after the two hours.",
+        "This adds only 15 minutes after the two hours.",
+        "11:40 plus 2 h is 1:40 p.m.; another 35 min gives 2:15 p.m."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed; exact artifact readback and active release pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:arith-p02-004",
+      "chapterId": "quant-arithmetic",
+      "topicId": "pipes-cisterns",
+      "objective": "calculate tank capacity from measured filling rate and full filling duration",
+      "difficulty": "easy",
+      "text": "A pipe delivers 14 litres each minute into an empty tank. The tank becomes full after 25 minutes. What is its capacity?",
+      "options": [
+        "39 L",
+        "350 L",
+        "250 L",
+        "560 L"
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. Adding rate and time cannot give capacity.\n\nB. Correct. Volume equals rate multiplied by time: 14×25=350 L.\n\nC. Incorrect. This assumes a rate of 10 L/min.\n\nD. Incorrect. This uses 40 minutes rather than 25.",
+      "optionRationales": [
+        "Adding rate and time cannot give capacity.",
+        "Volume equals rate multiplied by time: 14×25=350 L.",
+        "This assumes a rate of 10 L/min.",
+        "This uses 40 minutes rather than 25."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed; exact artifact readback and active release pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:arith-p02-005",
+      "chapterId": "quant-arithmetic",
+      "topicId": "time-distance",
+      "objective": "calculate relative speed for opposite directions",
+      "difficulty": "easy",
+      "text": "Two vehicles are travelling towards each other on the same straight road at 32 km/h and 48 km/h. What is their closing speed?",
+      "options": [
+        "16 km/h",
+        "80 km/h",
+        "40 km/h",
+        "48 km/h"
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. Difference applies when moving in the same direction.\n\nB. Correct. Their separation decreases at the sum: 32+48=80 km/h.\n\nC. Incorrect. The mean is not the closing rate.\n\nD. Incorrect. This ignores the slower vehicle's movement.",
+      "optionRationales": [
+        "Difference applies when moving in the same direction.",
+        "Their separation decreases at the sum: 32+48=80 km/h.",
+        "The mean is not the closing rate.",
+        "This ignores the slower vehicle's movement."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed; exact artifact readback and active release pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:arith-p02-006",
+      "chapterId": "quant-arithmetic",
+      "topicId": "time-work",
+      "objective": "infer full task time from fraction and elapsed time",
+      "difficulty": "easy",
+      "text": "At a constant rate, a worker finishes 5/12 of a task in 10 days. How long would the entire task take?",
+      "options": [
+        "12 days",
+        "20 days",
+        "4⅙ days",
+        "24 days"
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. The denominator is not the total days.\n\nB. Incorrect. Doubling assumes half the work was done.\n\nC. Incorrect. Multiplying by the fraction gives a shorter time, not a whole task.\n\nD. Correct. If 5/12 takes 10 days, the whole takes 10×12/5=24 days.",
+      "optionRationales": [
+        "The denominator is not the total days.",
+        "Doubling assumes half the work was done.",
+        "Multiplying by the fraction gives a shorter time, not a whole task.",
+        "If 5/12 takes 10 days, the whole takes 10×12/5=24 days."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed; exact artifact readback and active release pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:arith-p02-007",
+      "chapterId": "quant-arithmetic",
+      "topicId": "time-distance",
+      "objective": "determine scheduled arrival delay by comparison of times",
+      "difficulty": "easy",
+      "text": "A train is scheduled to arrive at 16:20 but reaches the station at 17:05. How late is it?",
+      "options": [
+        "45 minutes",
+        "55 minutes",
+        "85 minutes",
+        "15 minutes"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. There are 40 minutes to 17:00 and another 5 to 17:05.\n\nB. Incorrect. This adds an extra 10 minutes.\n\nC. Incorrect. 85 minutes is 1 hour 25 minutes and would make arrival 17:45. From 16:20 to 17:05 is only 45 minutes.\n\nD. Incorrect. This ignores the hour boundary.",
+      "optionRationales": [
+        "There are 40 minutes to 17:00 and another 5 to 17:05.",
+        "This adds an extra 10 minutes.",
+        "85 minutes is 1 hour 25 minutes and would make arrival 17:45. From 16:20 to 17:05 is only 45 minutes.",
+        "This ignores the hour boundary."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed; exact artifact readback and active release pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:arith-p02-008",
+      "chapterId": "quant-arithmetic",
+      "topicId": "pipes-cisterns",
+      "objective": "compute time to drain a partly full tank at constant outflow",
+      "difficulty": "easy",
+      "text": "A full tank would take 45 minutes to empty through a constant-rate outlet. It is currently two-thirds full, with no inflow. How long will emptying take?",
+      "options": [
+        "15 minutes",
+        "67.5 minutes",
+        "30 minutes",
+        "45 minutes"
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. This is the time for one-third of the tank.\n\nB. Incorrect. Dividing by two-thirds reverses the proportion.\n\nC. Correct. At the same rate two-thirds of the volume takes 45×2/3=30 min.\n\nD. Incorrect. 45 minutes is for a full tank.",
+      "optionRationales": [
+        "This is the time for one-third of the tank.",
+        "Dividing by two-thirds reverses the proportion.",
+        "At the same rate two-thirds of the volume takes 45×2/3=30 min.",
+        "45 minutes is for a full tank."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed; exact artifact readback and active release pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:arith-p02-009",
+      "chapterId": "quant-arithmetic",
+      "topicId": "time-work",
+      "objective": "derive third worker rate from three pair completion times",
+      "difficulty": "medium",
+      "text": "A and B together need 12 days, B and C need 15 days, and A and C need 20 days. How many days would A alone need?",
+      "options": [
+        "30 days",
+        "24 days",
+        "60 days",
+        "15 days"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. 2A=1/12+1/20−1/15=1/15, so A=1/30 task/day.\n\nB. Incorrect. If A takes 24 days, A=1/24 task/day; AB=1/12 implies B=1/24, AC=1/20 implies C=1/120; then B+C=1/20, not the given 1/15. So 24 is impossible.\n\nC. Incorrect. This is C's rate inverse, not A's.\n\nD. Incorrect. Fifteen days is B and C's joint completion time, not A's individual time.",
+      "optionRationales": [
+        "2A=1/12+1/20−1/15=1/15, so A=1/30 task/day.",
+        "If A takes 24 days, A=1/24 task/day; AB=1/12 implies B=1/24, AC=1/20 implies C=1/120; then B+C=1/20, not the given 1/15. So 24 is impossible.",
+        "This is C's rate inverse, not A's.",
+        "Fifteen days is B and C's joint completion time, not A's individual time."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed; exact artifact readback and active release pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:arith-p02-010",
+      "chapterId": "quant-arithmetic",
+      "topicId": "time-distance",
+      "objective": "train platform crossing infer unknown platform length",
+      "difficulty": "medium",
+      "text": "A train 125 m long travels at 45 km/h and completely passes a platform in 28 seconds. Find the platform length.",
+      "options": [
+        "350 m",
+        "475 m",
+        "225 m",
+        "175 m"
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. This includes the train length.\n\nB. Incorrect. This adds the train length rather than subtracting.\n\nC. Correct. 45 km/h=12.5 m/s; total distance 350 m; subtract train length 125=225 m.\n\nD. Incorrect. This corresponds to only 24 seconds total travel.",
+      "optionRationales": [
+        "This includes the train length.",
+        "This adds the train length rather than subtracting.",
+        "45 km/h=12.5 m/s; total distance 350 m; subtract train length 125=225 m.",
+        "This corresponds to only 24 seconds total travel."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed; exact artifact readback and active release pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:arith-p02-011",
+      "chapterId": "quant-arithmetic",
+      "topicId": "time-work",
+      "objective": "determine work wages using unequal daily rates and attendance",
+      "difficulty": "medium",
+      "text": "A and B have daily work rates in the ratio 3:2. A works for four days and B for nine days. If ₹9,000 is paid in proportion to the work done, how much does A receive?",
+      "options": [
+        "₹5,400",
+        "₹3,600",
+        "₹4,500",
+        "₹2,400"
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. This is B's share.\n\nB. Correct. Their contributions are 12:18=2:3; A gets 9000×2/5=3600.\n\nC. Incorrect. Their contributions are not equal.\n\nD. Incorrect. ₹2,400 is 4/15 of total pay. A completes 12 of 30 work units = 2/5, so earns ₹3,600.",
+      "optionRationales": [
+        "This is B's share.",
+        "Their contributions are 12:18=2:3; A gets 9000×2/5=3600.",
+        "Their contributions are not equal.",
+        "₹2,400 is 4/15 of total pay. A completes 12 of 30 work units = 2/5, so earns ₹3,600."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed; exact artifact readback and active release pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:arith-p02-012",
+      "chapterId": "quant-arithmetic",
+      "topicId": "time-distance",
+      "objective": "determine still-water speed from unequal upstream/downstream legs",
+      "difficulty": "medium",
+      "text": "A boat goes 48 km downstream in 3 hours and 30 km upstream in 3 hours. Find its speed in still water.",
+      "options": [
+        "3 km/h",
+        "16 km/h",
+        "10 km/h",
+        "13 km/h"
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. Half the difference gives the current speed.\n\nB. Incorrect. This is the downstream speed.\n\nC. Incorrect. This is the upstream speed.\n\nD. Correct. Downstream 16, upstream 10; their mean is still-water speed 13.",
+      "optionRationales": [
+        "Half the difference gives the current speed.",
+        "This is the downstream speed.",
+        "This is the upstream speed.",
+        "Downstream 16, upstream 10; their mean is still-water speed 13."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed; exact artifact readback and active release pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:arith-p02-013",
+      "chapterId": "quant-arithmetic",
+      "topicId": "pipes-cisterns",
+      "objective": "infer full-tank capacity from measured partial filling net litre rate",
+      "difficulty": "medium",
+      "text": "Water enters a tank at 16 L/min and leaves at 6 L/min. In 18 minutes its level rises from one-quarter to three-quarters full. What is the tank capacity?",
+      "options": [
+        "180 L",
+        "396 L",
+        "720 L",
+        "360 L"
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. This is just the gain of half the tank.\n\nB. Incorrect. This uses summed instead of net flow and does not account for half.\n\nC. Incorrect. This assumes 180 L represents one-quarter of the tank.\n\nD. Correct. Net rate 10 L/min; gained volume 180 L is half the tank, so capacity 360 L.",
+      "optionRationales": [
+        "This is just the gain of half the tank.",
+        "This uses summed instead of net flow and does not account for half.",
+        "This assumes 180 L represents one-quarter of the tank.",
+        "Net rate 10 L/min; gained volume 180 L is half the tank, so capacity 360 L."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed; exact artifact readback and active release pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:arith-p02-014",
+      "chapterId": "quant-arithmetic",
+      "topicId": "time-distance",
+      "objective": "race head start given finishing-time ratio",
+      "difficulty": "medium",
+      "text": "In a 200 m race, A finishes in 25 s and B in 40 s, each maintaining a constant speed. How many metres ahead of the starting line should B begin for both to finish together?",
+      "options": [
+        "125 m",
+        "75 m",
+        "50 m",
+        "120 m"
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. This is the distance B travels after the head start.\n\nB. Correct. B travels 5 m/s, so in A's 25 s B covers 125 m; head start 200−125=75 m.\n\nC. Incorrect. A 50 m start leaves 150 m, taking 30 s.\n\nD. Incorrect. A 120 m start leaves only 80 m, taking 16 s.",
+      "optionRationales": [
+        "This is the distance B travels after the head start.",
+        "B travels 5 m/s, so in A's 25 s B covers 125 m; head start 200−125=75 m.",
+        "A 50 m start leaves 150 m, taking 30 s.",
+        "A 120 m start leaves only 80 m, taking 16 s."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed; exact artifact readback and active release pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:arith-p02-015",
+      "chapterId": "quant-arithmetic",
+      "topicId": "time-work",
+      "objective": "find minimum staff to meet deadline with limited daily shifts",
+      "difficulty": "medium",
+      "text": "A job needs 174 worker-hours. Each worker can contribute at most six hours per day for four days. What is the minimum number of workers to finish by the deadline?",
+      "options": [
+        "7",
+        "6",
+        "8",
+        "9"
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. Seven can provide only 168 hours.\n\nB. Incorrect. Six provide only 144 hours.\n\nC. Correct. Each can work 24 h; 174/24=7.25, so eight are necessary.\n\nD. Incorrect. Nine would suffice but is not the minimum.",
+      "optionRationales": [
+        "Seven can provide only 168 hours.",
+        "Six provide only 144 hours.",
+        "Each can work 24 h; 174/24=7.25, so eight are necessary.",
+        "Nine would suffice but is not the minimum."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed; exact artifact readback and active release pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:arith-p02-016",
+      "chapterId": "quant-arithmetic",
+      "topicId": "time-distance",
+      "objective": "determine average speed from equal time intervals",
+      "difficulty": "medium",
+      "text": "A vehicle travels at 32 km/h for 45 minutes and at 56 km/h for the next 45 minutes. Find its average speed over both intervals.",
+      "options": [
+        "44 km/h",
+        "40.7 km/h",
+        "88 km/h",
+        "48 km/h"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. Equal time means average speed (32+56)/2=44 km/h.\n\nB. Incorrect. The harmonic mean applies to equal distances, not equal times.\n\nC. Incorrect. 88 is the sum, not the mean.\n\nD. Incorrect. 48 km/h over 1.5 hours would require 72 km. The actual distance is 32×0.75 + 56×0.75 = 66 km, so the average is 44 km/h.",
+      "optionRationales": [
+        "Equal time means average speed (32+56)/2=44 km/h.",
+        "The harmonic mean applies to equal distances, not equal times.",
+        "88 is the sum, not the mean.",
+        "48 km/h over 1.5 hours would require 72 km. The actual distance is 32×0.75 + 56×0.75 = 66 km, so the average is 44 km/h."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed; exact artifact readback and active release pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:arith-p02-017",
+      "chapterId": "quant-arithmetic",
+      "topicId": "pipes-cisterns",
+      "objective": "calculate fill time with leak only below designated tank level and changing valves",
+      "difficulty": "difficult",
+      "text": "A tank has an inlet that fills it in 8 hours and a constant-rate leak equivalent to draining a full tank in 16 hours. A float valve seals the leak as soon as the tank reaches half full. Starting empty with the inlet open throughout, how long until full?",
+      "options": [
+        "16 hours",
+        "8 hours",
+        "12 hours",
+        "10 hours"
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. 16 assumes leak persists throughout.\n\nB. Incorrect. 8 ignores the leak completely.\n\nC. Correct. Until half full net rate=1/8−1/16=1/16, taking 8 h; last half at 1/8 takes 4 h; total12.\n\nD. Incorrect. The final half takes 4 hours. A total of 10 would allow only 6 hours for the first half, but its net rate is 1/16 tank/hour and it requires 8 hours.",
+      "optionRationales": [
+        "16 assumes leak persists throughout.",
+        "8 ignores the leak completely.",
+        "Until half full net rate=1/8−1/16=1/16, taking 8 h; last half at 1/8 takes 4 h; total12.",
+        "The final half takes 4 hours. A total of 10 would allow only 6 hours for the first half, but its net rate is 1/16 tank/hour and it requires 8 hours."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed; exact artifact readback and active release pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:arith-p02-018",
+      "chapterId": "quant-arithmetic",
+      "topicId": "time-distance",
+      "objective": "Recover planned journey time by solving required final-leg speed after delay",
+      "difficulty": "difficult",
+      "text": "A courier plans to cover 120 km at 60 km/h. After 30 km at that speed, a road restriction limits speed to 40 km/h for 40 km. At what constant speed must the courier cover the remaining 50 km to arrive exactly on time?",
+      "options": [
+        "100 km/h",
+        "75 km/h",
+        "60 km/h",
+        "80 km/h"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. Planned 2 h; used 0.5+1=1.5 h; remaining 50 km in 0.5 h needs 100 km/h.\n\nB. Incorrect. At 75 the last leg takes 40 min, too late.\n\nC. Incorrect. At 60 the last leg takes 50 min, too late.\n\nD. Incorrect. At 80 it takes 37.5 min, too late.",
+      "optionRationales": [
+        "Planned 2 h; used 0.5+1=1.5 h; remaining 50 km in 0.5 h needs 100 km/h.",
+        "At 75 the last leg takes 40 min, too late.",
+        "At 60 the last leg takes 50 min, too late.",
+        "At 80 it takes 37.5 min, too late."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed; exact artifact readback and active release pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:arith-p02-019",
+      "chapterId": "quant-arithmetic",
+      "topicId": "time-work",
+      "objective": "calculate variable-shift productivity with required rework and minimum completion day",
+      "difficulty": "difficult",
+      "text": "A workshop must deliver 460 usable units. In the first three days it starts processing 100 units per day, but exactly 30 of the 300 units still need one unit's worth of rework each before delivery. From day four the crew can perform 95 units' worth of processing per day, including rework. No further rework is needed. What is the earliest completion day?",
+      "options": [
+        "Day 4",
+        "Day 5",
+        "Day 6",
+        "Day 7"
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. Day4 capacity95 is insufficient for190.\n\nB. Correct. The 160 new units plus 30 rework require190 processing units; two days at95, finish day5.\n\nC. Incorrect. Day 6 is later than necessary: on days 4 and 5, 2×95=190 processing units complete 160 new units and 30 reworks.\n\nD. Incorrect. Day 7 adds two unnecessary days; total remaining work190 is finished by end of day5.",
+      "optionRationales": [
+        "Day4 capacity95 is insufficient for190.",
+        "The 160 new units plus 30 rework require190 processing units; two days at95, finish day5.",
+        "Day 6 is later than necessary: on days 4 and 5, 2×95=190 processing units complete 160 new units and 30 reworks.",
+        "Day 7 adds two unnecessary days; total remaining work190 is finished by end of day5."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed; exact artifact readback and active release pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:arith-p02-020",
+      "chapterId": "quant-arithmetic",
+      "topicId": "time-distance",
+      "objective": "infer departure delay from opposite-direction meeting and post-meeting travel",
+      "difficulty": "difficult",
+      "text": "Two buses leave towns 270 km apart towards each other. Bus A leaves first at 54 km/h. Bus B leaves later at 72 km/h. After meeting, B continues without stopping and reaches A's origin exactly 2 hours after the meeting. How much later did B leave than A?",
+      "options": [
+        "30 minutes",
+        "40 minutes",
+        "45 minutes",
+        "55 minutes"
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. If B had left only 30 minutes later, A would have travelled for 2 h 15 min by the meeting, not 2 h 40 min.\n\nB. Incorrect. Adding 40 min to B's 1 h 45 min gives A 2 h 25 min, too little.\n\nC. Incorrect. Adding 45 min gives A 2 h 30 min, not the required 2 h 40 min.\n\nD. Correct. B travels 144 km after meeting, which is A's distance to meeting. A took 144/54=8/3 h. B's pre-meeting distance 126 km took 126/72=7/4 h. Difference 11/12 h=55 min.",
+      "optionRationales": [
+        "If B had left only 30 minutes later, A would have travelled for 2 h 15 min by the meeting, not 2 h 40 min.",
+        "Adding 40 min to B's 1 h 45 min gives A 2 h 25 min, too little.",
+        "Adding 45 min gives A 2 h 30 min, not the required 2 h 40 min.",
+        "B travels 144 km after meeting, which is A's distance to meeting. A took 144/54=8/3 h. B's pre-meeting distance 126 km took 126/72=7/4 h. Difference 11/12 h=55 min."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed; exact artifact readback and active release pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:arith-p02-021",
+      "chapterId": "quant-arithmetic",
+      "topicId": "time-distance",
+      "objective": "Interpret zero slope in a cumulative distance–time graph as no additional travel",
+      "difficulty": "easy",
+      "text": "A journey’s cumulative distance–time graph stays horizontal at 12 km from 10:05 a.m. to 10:20 a.m. What does this show about the journey during that interval?",
+      "options": [
+        "No additional distance was covered.",
+        "Exactly 12 km was travelled during the interval.",
+        "The speed was 12 km/h.",
+        "The traveller returned to the starting point."
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "The cumulative distance does not change, so 0 km was added over 15 minutes.",
+        "The 12 km was already covered before the horizontal segment, not during it.",
+        "The slope is zero, so the speed is zero, not the graph's height of 12 km.",
+        "The cumulative distance remaining at 12 km does not show a return to the starting point. A return would require further travel."
+      ],
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "rationale": "A. Correct. The cumulative distance does not change, so 0 km was added over 15 minutes.\n\nB. Incorrect. The 12 km was already covered before the horizontal segment, not during it.\n\nC. Incorrect. The slope is zero, so the speed is zero, not the graph's height of 12 km.\n\nD. Incorrect. The cumulative distance remaining at 12 km does not show a return to the starting point. A return would require further travel.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed; exact artifact readback and active release pending."
+      },
+      "purpose": "practice"
+    }
+  ],
+  "mocks": [],
+  "candidateReview": {
+    "status": "independent-content-review-pass-artifact-and-publication-pending",
+    "originalEvidence": {
+      "head": "94d17c3a137e2b6ea84c196fb701a9be8e85cff3",
+      "blob": "b73f36636302faa709d2a0a9ea50b2601f325cb5",
+      "path": "Evidence/SSC/20261228-candidates/Quant-Arithmetic-Part02-20-Original-Practice.json",
+      "retained": true
+    },
+    "reviewedAgainstMain": "97fdf0e80bcf79c2b7f9f1bc67ad9ca4db005490",
+    "syllabus": [
+      "SSC CGL 2026 notice p31 Tier I and Tier II indicative scope: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31",
+      "SSC CHSL 2026 notice p22 Tier I and Tier II indicative scope: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22"
+    ],
+    "difficulty": {
+      "easy": 8,
+      "medium": 8,
+      "difficult": 4
+    },
+    "answerBalance": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+    },
+    "answerKey": "CDBBDACACBDDBCACABDA",
+    "retainedOriginalIds": "ssc:arith-p02-001 and ssc:arith-p02-003 through ssc:arith-p02-020",
+    "heldOriginalIds": [
+      {
+        "id": "ssc:arith-p02-002",
+        "reason": "Potential substantive reciprocal-ratio objective overlap with existing ssc:arith-p01-001. Original evidence remains unchanged."
+      }
+    ],
+    "replacementId": "ssc:arith-p02-021",
+    "originalContentReview": "Independent all20 solution, four distinct options and one correct each, 80 correct rationales and 8/8/4 plus A-D5 verified. Q8 and Q14 explicit constant rates; Q20 explained exact A/B elapsed times. No key changes from independent solved provisional.",
+    "originalDedupReview": "Comparison against 1,640 existing originals, 12 held originals, 442 public social seeds, 20 prior arithmetic candidates and 20 current reasoning peer candidates: total 2,134. Literal normalized exact stems zero; every item nearest5 using lexical and number-masked word and bigram similarity, targeted searches across work/rate/velocity/pipes and distance learning objectives, and independent intra20 review. Distances/speeds, elapsed times, rates and unknown capacities distinguish the mathematical quantities and constraints being tested rather than merely changing values: platform length from crossing, unequal attendance wage allocation, still-water speed (not current speed), net partial filling capacity, race head start, minimum staffing ceiling, equal-time speed mean (not equal-distance harmonic mean), stage-dependent leak, deadline compensating speed, processing rework and staggered departure inverse timing. No equivalent assessed objective identified; no private material copied or identifiers exposed.",
+    "currentReview": "Independent reviewer passed 19 retained and new replacement question 021, confirmed all20 answer keys and 40/40/20 distribution. Reviewer supplied specific rationale corrections for 007C, 009B, 011D, 016D, 017D, 019C/D and objective clarification for 018. Fixed options and keys unchanged on all retained originals. Final exact artifact independent readback and active release gates pending.",
+    "currentDedupScope": [
+      "20 live SSC arithmetic P01 from actual main",
+      "100 first-full-mock questions across four exact evidence branches: Quant 738855ca46f646558c0cb226705a6d3576ae8bbb; Reasoning 578fb69e80582c4a25ceee46bb300c8c6c3eaadc; English 6a865592818125615d7d105d4ea84fbf2711414f; GA 94828f7971c6c59a40ef1330701f80c8e8b0e2f4",
+      "20 P02 source items and 20 held reasoning candidate items; held reasoning not approved for release",
+      "Accessible legacy and existing candidate baseline as recorded in original evidence and refreshed review"
+    ],
+    "scopeLimit": "No claim of global nursing GK or exhaustive inaccessible branch coverage. Evidence only, no learner scoring, no PYQ status. All questions remain reviewed:false pending exact artifact readback and final integration/release review.",
+    "releaseGate": "Reverify exact evidence file, current inventory and integration after architecture A and first full mock release; publish only with independently validated current-base data and complete CI/production verification. No automatic activation from this evidence branch."
+  }
+}
