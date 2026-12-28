@@ -3,7 +3,26 @@ const S=require('./ssc-catalog.js');
 const empty={schema:1,exam:'ssc',chapters:[],questions:[],mocks:[],questionCount:0};
 assert.equal(S.validate(empty).questionCount,0);
 const reviewed=S.validate(require('./ssc-catalog.json'));
-assert.equal(reviewed.questionCount,20);assert.equal(reviewed.chapters.length,1);assert.equal(reviewed.mocks.length,0);
+assert.deepEqual(S.catalogCounts(reviewed),{total:120,practice:20,mock:100,chapters:19,practiceChapters:1,mocks:1});
+assert.equal(reviewed.questionCount,120);assert.equal(reviewed.practiceQuestionCount,20);assert.equal(reviewed.mockQuestionCount,100);
+assert.equal(reviewed.mocks[0].id,'cgl-2026-tier1-mock-01');assert.equal(reviewed.mocks[0].version,1);
+assert.deepEqual(S.practiceQuestions(reviewed).map(x=>x.id),Array.from({length:20},(_,i)=>'ssc:arith-p01-'+String(i+1).padStart(3,'0')));
+const manifestText=require('node:fs').readFileSync(require('node:path').join(__dirname,'ssc-catalog.json'),'utf8');
+const originalStart=manifestText.indexOf('  "questions": [')+'  "questions": ['.length;
+const firstMockStart=manifestText.indexOf('\n    {\n      "id": "ssc:cgl-t1-m01-r01"');
+assert.ok(originalStart>0&&firstMockStart>originalStart&&manifestText[firstMockStart-1]===',');
+const originalPracticeText=manifestText.slice(originalStart,firstMockStart-1);
+assert.equal(require('node:crypto').createHash('sha256').update(originalPracticeText).digest('hex'),'c1a4aa766fc1f5bbcbe07b6f2f1a93605099879ffaf8f85e4fa30c6b5dc9e3d3');
+const expectedKey='ADBCBADCACBDABCDABDCADBCA'+'DBACCADBCABDCABDACDBCADBA'+'CADBBDACDABCADBCCBADBACDA'+'DACBBDCADBCAADCBDACBACBDA';
+assert.equal(reviewed.mocks[0].questionIds.length,100);
+assert.deepEqual(reviewed.mocks[0].questionIds,reviewed.questions.slice(20).map(x=>x.id));
+assert.equal(reviewed.questions.slice(20).map(q=>'ABCD'[q.answer]).join(''),expectedKey);
+assert.ok(reviewed.questions.slice(20).every(x=>x.purpose==='mock'&&x.mockId===reviewed.mocks[0].id&&x.source.kind==='original'&&!/synthetic|test only/i.test(x.text)));
+const actualMockAttempt=S.makeAttempt(reviewed,reviewed.mocks[0].id,1000,'strict');
+assert.equal(actualMockAttempt.questionOrder[0].id,'ssc:cgl-t1-m01-r01');assert.equal(actualMockAttempt.questionOrder[99].id,'ssc:cgl-t1-m01-e25');
+S.choose(actualMockAttempt,0,actualMockAttempt.questionOrder[0].answer,1001);S.choose(actualMockAttempt,1,(actualMockAttempt.questionOrder[1].answer+1)%4,1002);
+const actualMockResult=S.finish(actualMockAttempt,1003);
+assert.deepEqual([actualMockResult.score,actualMockResult.right,actualMockResult.wrong,actualMockResult.blank],[1.5,1,1,98]);
 for(const q of reviewed.questions){assert.equal(q.optionRationales.length,4);assert.equal(q.optionRationales.every(x=>typeof x==='string'&&x.trim().length>0),true);assert.equal(q.rationale.includes(String.fromCharCode(65+q.answer)+'. Correct.'),true)}
 for(const p of S.profiles){
  const chapters=p.subjects.map(id=>({id,name:id,subject:id,topics:[{id:'fixture',name:'Test fixture'}]}));
@@ -18,10 +37,15 @@ for(const p of S.profiles){
  const bad=structuredClone(d);bad.questions[1].text=bad.questions[0].text;assert.throws(()=>S.validate(bad),/duplicate/);bad.questions[1].text='Unique';bad.questions[1].reviewed=false;assert.throws(()=>S.validate(bad),/Unreviewed/);
 }
 const q={id:'ssc:actual-fixture',chapterId:'a',topicId:'b',reviewed:true,answer:0};let kv=new Map,storage={getItem:k=>kv.get(k)||null,setItem:(k,v)=>kv.set(k,v)};const date=new Date(2026,11,28,12);S.recordPractice(storage,q,1,date);S.recordPractice(storage,q,0,date);assert.equal(S.practiceSummary(storage,{questions:[q]},date).unique,1);assert.equal(S.practiceSummary(storage,{questions:[q]},date).daily.correct,1);assert.equal(kv.get('sarkaripe-exam:ssc:study-day-v1:2026-12-28'),'1');assert.equal([...kv.keys()].every(k=>k.startsWith('sarkaripe-exam:ssc:')),true);
-console.log('SSC inactive schema, four official profiles, unique reviewed questions, difficulty/section gates, scoring, snapshot and namespace passed');
+console.log('SSC first real catalog, four official profiles, unique reviewed questions, difficulty/section gates, scoring, snapshot and namespace passed');
 
 // Isolated mixed inventory: retain the twenty original practice objects unchanged.
-const real=structuredClone(require('./ssc-catalog.json')),p=S.profiles[0],id='fixture-cgl';
+const real=structuredClone(reviewed),p=S.profiles[0],id='fixture-cgl';
+real.questions=S.practiceQuestions(real);
+const practiceTopicKeys=new Set(real.questions.map(q=>q.chapterId+':'+q.topicId));
+real.chapters=real.chapters.filter(c=>real.questions.some(q=>q.chapterId===c.id)).map(c=>({...c,topics:c.topics.filter(t=>practiceTopicKeys.has(c.id+':'+t.id))}));
+real.mocks=[];real.questionCount=20;real.practiceQuestionCount=20;real.mockQuestionCount=0;
+S.validate(real);
 function synthetic(){
  const data=structuredClone(real),chapters=p.subjects.map(subject=>({id:'fixture-'+subject,name:'Synthetic '+subject,subject,topics:[{id:'fixture',name:'Synthetic fixture only'}]}));
  const questions=p.subjects.flatMap((subject,i)=>Array.from({length:25},(_,j)=>{
@@ -89,7 +113,7 @@ const legacy=S.makeAttempt(m,id,start);for(const k of ['mode','profileSnapshot',
 assert.equal(S.canUse(legacy,0,start+1),true);S.choose(legacy,0,0,start+1);legacy.completedAt=start+5000;delete legacy.elapsedMs;
 assert.equal(S.finish(legacy).score,2);assert.equal(legacy.result.elapsedMs,5000);assert.equal(legacy.mockId,id);
 // No attempt or synthetic fixture is added to the real catalog.
-assert.equal(require('./ssc-catalog.json').questionCount,20);assert.equal(require('./ssc-catalog.json').mocks.length,0);
+assert.equal(require('./ssc-catalog.json').questionCount,120);assert.equal(require('./ssc-catalog.json').mocks.length,1);assert.equal(require('./ssc-catalog.json').mocks[0].id,'cgl-2026-tier1-mock-01');assert.equal(require('./ssc-catalog.json').questions.some(q=>q.id.startsWith('ssc:synthetic-')),false);
 console.log('SSC mixed catalog, exclusive membership, per-section mix, strict/flexible clocks, immutable results, legacy history and deduplicated activity passed');
 
 // Two-tab revision conflicts, malformed history retention, legacy compatibility.

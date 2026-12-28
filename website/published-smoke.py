@@ -2025,7 +2025,25 @@ with sync_playwright() as p:
         expect(page.locator("#metrics-filter-panel")).to_be_hidden()
         expect(page.locator(".history-period")).to_have_count(3)
         assert page.locator(".history-periods").evaluate("e=>{const r=[...e.children].map(c=>c.getBoundingClientRect());return r.length===3&&Math.max(...r.map(x=>x.top))-Math.min(...r.map(x=>x.top))<2&&Math.max(...r.map(x=>x.width))-Math.min(...r.map(x=>x.width))<2}")
-        verify_month_outcomes(page)
+        # The shared context already completed one timed chapter answer. Its
+        # durable answer event must contribute once, even when routine also
+        # contains that same bank/question/day identity.
+        assert page.evaluate("""p=>{const day=localDay(),rows=NursingStreak.readRecordedAnswers().filter(r=>r.day===day&&r.path===p),d=loadRoutine();return rows.length===1&&d.days[day]?.[p]?.filter(id=>id===rows[0].fingerprint).length===1}""",sample)
+        shared_history_snapshot="()=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>k===routineKey||k===completionKey||k.startsWith(NursingStreak.ANSWER_PREFIX)))"
+        before_month_fixture=page.evaluate(shared_history_snapshot)
+        # The monthly fixture expects only its synthetic history. A separate
+        # context isolates the durable answer ledger as well as routine/marks.
+        # Keep the same published Nursing Metrics entry, chapter and viewport.
+        with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce") as history_context:
+            history_context.route("https://raw.githubusercontent.com/**/*.md",lambda route:route.abort())
+            history_page=history_context.new_page()
+            history_page.goto(base+"?"+urlencode({"metrics":"1","chapter":"Respiratory-System","exam":"nursing","build":commit}),wait_until="domcontentloaded")
+            expect(history_page.locator("#metrics-personal .history-period")).to_have_count(3,timeout=30000)
+            expect(history_page.locator("#metrics-chapter")).to_have_value("Respiratory-System")
+            assert history_page.evaluate("()=>localStorage.getItem(routineKey)===null&&NursingStreak.readRecordedAnswers().length===0&&Object.keys(currentStudyMarks()).length===0")
+            verify_month_outcomes(history_page)
+            assert history_page.evaluate("()=>localStorage.getItem(routineKey)===null&&NursingStreak.readRecordedAnswers().length===0&&Object.keys(currentStudyMarks()).length===0")
+        assert page.evaluate(shared_history_snapshot)==before_month_fixture,"Monthly history fixture changed the existing learner context"
         print(f"V12.6 live alignment passed at {width}x{height}.",flush=True)
         print(f"V12.4 live Metrics filter and compact activity passed at {width}x{height}.",flush=True)
         fit()
