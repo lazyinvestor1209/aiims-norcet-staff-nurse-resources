@@ -3202,6 +3202,9 @@ try:
                 audit_page.goto(base+"?"+urlencode({"doc":held_path}),wait_until="domcontentloaded")
                 expect(audit_page.locator("#status")).to_have_text("Temporarily unavailable",timeout=30000)
                 expect(audit_page.locator("[data-publication-hold=true]")).to_be_visible()
+                expect(audit_page.locator("[data-publication-hold=true]")).to_contain_text("This resource is temporarily unavailable")
+                expect(audit_page.get_by_role("link",name="Open chapter practice MCQs")).to_be_visible()
+                expect(audit_page.locator("#reader .reader-layout")).to_be_hidden()
                 expect(audit_page.locator("#practice")).to_have_count(0)
                 if held_path==held_test:
                     expect(audit_page.locator("[data-publication-hold=true]")).to_contain_text("2 correct")
