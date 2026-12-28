@@ -1,0 +1,205 @@
+{
+  "status": "Non-scoring candidate checkpoint. Preliminary active, held and standalone screen; final exact source/peer/clinical/difficulty review required.",
+  "candidates": [
+    {
+      "id": "NM10-151",
+      "d": "E",
+      "chapter": "Anatomy-and-Physiology",
+      "topic": "Diploe in flat cranial bones",
+      "stem": "In the cross-section of a flat skull bone, a cancellous layer lies between two plates of compact bone. What is the name of this spongy layer?",
+      "opts": [
+        "Diploe.",
+        "Pericranium.",
+        "Epiphyseal plate.",
+        "Medullary canal."
+      ],
+      "rationales": [
+        "Diploe is the spongy bone found between the compact inner and outer tables of many cranial bones.",
+        "The pericranium is the outer periosteal covering of the skull.",
+        "An epiphyseal plate is the growth cartilage of a developing long bone.",
+        "A medullary canal is the central marrow space in a long bone."
+      ],
+      "src": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure"
+    },
+    {
+      "id": "NM10-152",
+      "d": "E",
+      "chapter": "Anatomy-and-Physiology",
+      "topic": "Nutrient foramen",
+      "stem": "A learner sees a small opening in the shaft of a long bone on an anatomical specimen. The instructor identifies it as a nutrient foramen. What normally passes through it?",
+      "opts": [
+        "A nutrient artery supplying the bone.",
+        "A tendon attaching directly to a joint capsule.",
+        "A lymph node draining the bone.",
+        "An articular cartilage flap."
+      ],
+      "rationales": [
+        "Nutrient arteries enter through foramina and supply internal bone structures.",
+        "Tendons attach muscle to bone but do not normally pass through the nutrient foramen.",
+        "A lymph node is not located within this opening.",
+        "Articular cartilage covers joint surfaces, not a shaft nutrient foramen."
+      ],
+      "src": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-key-terms"
+    },
+    {
+      "id": "NM10-153",
+      "d": "E",
+      "chapter": "Nervous-System",
+      "topic": "CNS nucleus versus PNS ganglion",
+      "stem": "A nurse reads that a localized collection of nerve cell bodies is shown in the peripheral nervous system, outside the brain and spinal cord. Which anatomical term describes this collection?",
+      "opts": [
+        "Ganglion.",
+        "Tract.",
+        "Nucleus.",
+        "Fasciculus."
+      ],
+      "rationales": [
+        "A ganglion is a collection of neuronal cell bodies in the peripheral nervous system.",
+        "A tract is a group of nerve axons in the central nervous system.",
+        "A collection of neuronal cell bodies in the central nervous system is called a nucleus.",
+        "A fasciculus refers to a bundle of nerve fibers rather than a peripheral cell-body collection."
+      ],
+      "src": "https://openstax.org/books/anatomy-and-physiology/pages/12-chapter-review"
+    },
+    {
+      "id": "NM10-154",
+      "d": "M",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Hepatic glucokinase after a meal",
+      "stem": "After a meal, glucose enters liver cells and is converted into glucose-6-phosphate to support metabolism and storage. Which enzyme is particularly associated with this initial reaction in hepatocytes when glucose is abundant?",
+      "opts": [
+        "Glucokinase.",
+        "Glucose-6-phosphatase.",
+        "Glycogen phosphorylase.",
+        "Lactate dehydrogenase."
+      ],
+      "rationales": [
+        "Glucokinase phosphorylates glucose to form glucose-6-phosphate in liver cells, particularly when circulating glucose is high.",
+        "Glucose-6-phosphatase removes phosphate from glucose-6-phosphate and supports glucose release in fasting.",
+        "Glycogen phosphorylase breaks down glycogen rather than converting free glucose to glucose-6-phosphate.",
+        "Lactate dehydrogenase interconverts lactate and pyruvate."
+      ],
+      "src": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-2-carbohydrate-metabolism"
+    },
+    {
+      "id": "NM10-155",
+      "d": "M",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Inactive digestive protease precursors",
+      "stem": "A nursing student learns that certain protein-digesting enzymes are released as inactive precursors. Which physiological benefit does this provide?",
+      "opts": [
+        "Reduces digestion of the body's own tissues before enzyme activation.",
+        "Allows enzymes to digest carbohydrates instead of proteins.",
+        "Prevents the enzymes from functioning after they enter the intestine.",
+        "Eliminates the need for other digestive secretions."
+      ],
+      "rationales": [
+        "Inactive enzyme precursors can be transported before activation at the appropriate site, helping protect the cells and tissues that make them.",
+        "Proteases act on proteins; an inactive precursor does not change enzyme substrate specificity.",
+        "These enzymes normally become active under appropriate conditions in the digestive tract.",
+        "Digestive function still depends on other enzymes, fluids and secretions."
+      ],
+      "src": "https://openstax.org/books/anatomy-and-physiology/pages/24-key-terms"
+    },
+    {
+      "id": "NM10-156",
+      "d": "M",
+      "chapter": "Perioperative-Nursing",
+      "topic": "Perioperative baseline paracetamol when appropriate",
+      "stem": "A patient has a planned operation and can take oral medicines. The clinician has confirmed there is no contraindication to paracetamol. Under NICE NG180, why may the anesthetic plan include oral paracetamol both before and after the procedure even if pain is initially mild?",
+      "opts": [
+        "It is a baseline component of the perioperative analgesia plan.",
+        "It provides complete surgical anesthesia on its own.",
+        "It should only be used if opioid therapy has failed.",
+        "It prevents the need for any later pain assessment."
+      ],
+      "rationales": [
+        "Paracetamol is an appropriate component of multimodal postoperative pain management and is offered perioperatively where suitable, rather than waiting for severe pain.",
+        "Paracetamol is an analgesic, not a surgical anesthetic.",
+        "It can be used as part of first-line multimodal pain management rather than only after opioids fail.",
+        "Pain intensity and adverse effects still need assessment after surgery."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng180/resources/perioperative-care-in-adults-pdf-66142014963397#page=12"
+    },
+    {
+      "id": "NM10-157",
+      "d": "M",
+      "chapter": "Neurological-System",
+      "topic": "Stable radiculopathy referral assessment",
+      "stem": "An adult has lumbar radiculopathy that has remained stable for eight weeks. Pain is controlled with the prescribed plan, daily activities are not limited and no new neurological signs or red flags have emerged. Which referral approach is supported by NICE NG127?",
+      "opts": [
+        "Routine neurological referral is not required solely for stable symptoms in this situation.",
+        "Arrange immediate neurosurgery because the symptoms exceed six weeks.",
+        "Arrange emergency stroke assessment despite no new signs.",
+        "Discontinue all follow-up and tell the patient not to report changes."
+      ],
+      "rationales": [
+        "Stable lumbar radiculopathy for six weeks or longer does not routinely require referral if pain is controlled and symptoms are not disabling. The patient should still receive management and safety-net advice.",
+        "Duration alone does not establish emergency surgical need.",
+        "Stable radicular symptoms without acute neurological change do not point to stroke.",
+        "New weakness, bladder or bowel symptoms, uncontrolled pain or changing function need reassessment."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16"
+    },
+    {
+      "id": "NM10-158",
+      "d": "M",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "topic": "Antipyretics may obscure fever in meningitis assessment",
+      "stem": "A patient presents with severe headache and neck stiffness, and bacterial meningitis is suspected. The measured temperature is not elevated. While urgent assessment and escalation are underway, which history is particularly useful under NICE NG240?",
+      "opts": [
+        "Whether the patient recently took an antipyretic.",
+        "Whether the patient had an old childhood tonsillectomy.",
+        "Whether the patient recently changed toothpaste.",
+        "Whether the patient prefers warm or cold drinks."
+      ],
+      "rationales": [
+        "Fever-reducing medicines can lower the measured temperature and obscure fever during assessment. A normal temperature does not exclude meningitis and must not delay urgent care.",
+        "Past tonsil surgery is not the specific factor that may conceal fever.",
+        "Toothpaste preference does not help interpret the measured temperature.",
+        "Drink preference does not establish whether a fever has been masked."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng240/chapter/Recommendations"
+    },
+    {
+      "id": "NM10-159",
+      "d": "D",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
+      "topic": "Confirmatory culture after positive pharyngeal gonorrhea NAAT",
+      "stem": "A patient received recommended treatment for pharyngeal gonorrhea and returns at day seven for test of cure. The NAAT is positive, but the clinical team recognizes that early testing can yield false-positive results. What additional step should the nurse anticipate before retreatment, where possible?",
+      "opts": [
+        "Obtain a confirmatory culture and perform susceptibility testing if the culture is positive.",
+        "Conclude that treatment resistance is proven by the NAAT alone.",
+        "Repeat serology for gonorrhea instead of attempting culture.",
+        "Treat a negative symptom history as proof that microbiological follow-up is unnecessary."
+      ],
+      "rationales": [
+        "CDC guidance notes that testing on day seven can yield false positives. A confirmatory culture is useful before retreatment, and positive cultures should undergo antimicrobial susceptibility testing.",
+        "A positive NAAT at this point does not automatically establish drug resistance.",
+        "Serology is not the recommended confirmatory method in this situation.",
+        "Symptoms may be absent despite persistent infection, so the result still requires appropriate review."
+      ],
+      "src": "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm"
+    },
+    {
+      "id": "NM10-160",
+      "d": "D",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
+      "topic": "Systematic diagnostic laparoscopy",
+      "stem": "A patient is being assessed for persistent pelvic pain and suspected endometriosis. After shared decision-making, a diagnostic laparoscopy is arranged. Which procedural quality measure is important for the diagnostic assessment under NICE guidance?",
+      "opts": [
+        "A clinician trained in endometriosis laparoscopy systematically inspects the pelvis.",
+        "Inspect only the ovaries because endometriosis occurs nowhere else.",
+        "Rely solely on the preoperative ultrasound to determine the operative findings.",
+        "Take a tissue sample only from a normal-looking unrelated site and end the inspection."
+      ],
+      "rationales": [
+        "A systematic pelvic inspection by an appropriately trained gynecologist helps detect lesions in different locations. Findings should be documented according to the specialist protocol.",
+        "Endometriosis can affect pelvic structures beyond the ovaries.",
+        "Imaging guides management but cannot replace the planned surgical inspection.",
+        "Sampling a normal unrelated site alone does not adequately assess suspected endometriosis."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng73/evidence/full-guideline-pdf-4550371315#page=14"
+    }
+  ]
+}
