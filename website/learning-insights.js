@@ -63,12 +63,18 @@ const LearningInsights=(()=>{
   return byPrefix.length===1?byPrefix[0][0]:null;
  }
  function masterHistory(metrics,store){
-  const totals=new Map(),records=metrics?.masterSeries?.records;let papers=0,completedAttempts=0;
-  for(const paper of safeArray(records)){
+  const totals=new Map(),records=safeArray(metrics?.masterSeries?.records),activePaths=new Set(records.map(p=>p.path)),latestByPaper=new Map();let completedAttempts=0;
+  const archived=safeArray(metrics?.masterSeries?.archives).filter(p=>p?.archived===true&&activePaths.has(p.successor)&&!activePaths.has(p.path));
+  for(const paper of [...records,...archived]){
    if(paper.profile!=='norcet-mains-practice'||paper.slots!==160||paper.scoreable!==160||typeof paper.signature!=='string')continue;
    let history=[];try{history=JSON.parse(store.getItem('nursing-master-series-v1:history:'+paper.path)||'[]')}catch{}
    const valid=safeArray(history).filter(r=>r?.signature===paper.signature&&Number.isFinite(r.finishedAt)&&Array.isArray(r.subjects)).sort((a,b)=>b.finishedAt-a.finishedAt);
-   const latest=valid[0];if(!latest)continue;papers++;completedAttempts+=valid.length;
+   if(paper.archived===true){try{const saved=JSON.parse(store.getItem('nursing-master-series-v1:active:'+paper.path)||'null');if(saved?.signature===paper.signature&&Number.isFinite(saved.finishedAt)&&Array.isArray(saved.subjects)&&!valid.some(r=>r.id===saved.id))valid.push(saved)}catch{}}
+   if(!valid.length)continue;const latest=valid.reduce((a,b)=>b.finishedAt>a.finishedAt?b:a);completedAttempts+=valid.length;
+   const logical=Number.isInteger(paper.number)?paper.profile+':'+paper.number:paper.path,previous=latestByPaper.get(logical);
+   if(!previous||latest.finishedAt>previous.finishedAt)latestByPaper.set(logical,latest);
+  }
+  for(const latest of latestByPaper.values()){
    for(const s of latest.subjects){
     if(!s||typeof s.chapter!=='string'||!Number.isInteger(s.correct)||!Number.isInteger(s.wrong)||!Number.isInteger(s.skipped)||Math.min(s.correct,s.wrong,s.skipped)<0)continue;
     const row=totals.get(s.chapter)||{chapter:s.chapter,correct:0,wrong:0,skipped:0,activeMs:null,partial:false};row.correct+=s.correct;row.wrong+=s.wrong;row.skipped+=s.skipped;
@@ -76,7 +82,7 @@ const LearningInsights=(()=>{
     row.partial ||= Boolean(s.activeMsPartial)||!Number.isFinite(s.activeMs);totals.set(s.chapter,row);
    }
   }
-  return {papers,completedAttempts,subjects:[...totals.values()].sort((a,b)=>a.chapter.localeCompare(b.chapter))};
+  return {papers:latestByPaper.size,completedAttempts,subjects:[...totals.values()].sort((a,b)=>a.chapter.localeCompare(b.chapter))};
  }
  function masterSubjects(metrics,store){return masterHistory(metrics,store).subjects}
  function savedChallenge(store){try{return JSON.parse(store.getItem(challengeKey)||'null')}catch{return null}}

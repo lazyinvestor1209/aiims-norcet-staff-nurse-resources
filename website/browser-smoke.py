@@ -643,7 +643,7 @@ def verify_master_series(page, inventory):
             week_page=week_ctx.new_page()
             try:
                 initial=list(records[:8])
-                added=dict(initial[-1], path="Mock-Tests/NORCET-Mains-Test-Series-009-160.md", title="Synthetic test only")
+                added=dict(initial[-1], path="Mock-Tests/NORCET-Mains-Test-Series-009-160.md", number=9, title="Synthetic test only")
                 payload=dict(inventory)
                 payload["masterSeries"]=dict(masters, records=initial)
                 week_page.route("**/study-metrics.json", lambda route: route.fulfill(json=payload))
@@ -659,6 +659,15 @@ def verify_master_series(page, inventory):
                 week_page.reload(wait_until="domcontentloaded")
                 expect(featured).to_have_attribute("data-paper","Mock-Tests/NORCET-Mains-Test-Series-006-160.md")
                 expect(week_page.locator("#catalog [data-paper]")).to_have_count(9)
+                # A corrected version keeps its weekly logical number and leaves the
+                # previous path outside the weekly/past active-paper list.
+                repaired=dict(initial[5],path=initial[5]["path"].replace(".md","-v2.md"))
+                old=dict(initial[5],archived=True,successor=repaired["path"])
+                payload["masterSeries"]=dict(masters,records=initial[:5]+[repaired]+initial[6:]+[added],archives=[old])
+                week_page.reload(wait_until="domcontentloaded")
+                expect(featured).to_have_attribute("data-paper",repaired["path"])
+                expect(week_page.locator("#catalog [data-paper]")).to_have_count(9)
+                expect(week_page.locator("[data-archived=true]")).to_have_count(0)
             finally:
                 week_ctx.close()
         exam=ctx.new_page()
@@ -906,6 +915,72 @@ def verify_master_series(page, inventory):
         print("Local streak: only successfully persisted selected answers count, no duplicate across navigation/history",flush=True)
         print("Post-submit review: correct/incorrect/unanswered options, explanations, official link, subject rows, pagination and history replay fit at "+str(page.viewport_size),flush=True)
         print("Mains simulator: exact paper, negative score, section locks, timed history, subject accuracy and viewport passed",flush=True)
+        if exam.viewport_size["width"]==390:
+            # The published original is used as an immutable base in a dedicated,
+            # synthetic catalog containing a nonpublic versioned replacement.
+            # No learner storage or production source is modified.
+            archived_ctx=page.context.browser.new_context(viewport={"width":390,"height":844},is_mobile=True,has_touch=True,reduced_motion="reduce")
+            try:
+                archived_page=archived_ctx.new_page()
+                fixture=exam.evaluate("""async path=>{const old=await(await fetch('./source-cache/'+path)).text();const changed=old.replace(/^#{2,6}\\s+(?:Q(?:uestion)?\\s*)?(\\d+)[.):]\\s+(.+)$/im,m=>m+' [synthetic replacement fixture]');const b=parseBank(changed),original=parseBank(old);return {source:changed,signature:bankSignature(b.items),oldSignature:bankSignature(original.items),oldStem:original.items[0].stem,firstId:original.items[0].id,firstKey:original.items[0].key}}""",rec["path"])
+                assert fixture["oldSignature"]==rec["signature"] and fixture["signature"]!=rec["signature"]
+                v2=dict(rec,path=rec["path"].replace(".md","-v2.md"),signature=fixture["signature"])
+                previous=dict(rec,archived=True,successor=v2["path"],title=rec["title"]+" (Previous version)")
+                payload=dict(inventory)
+                payload["masterSeries"]=dict(masters,records=[v2 if r["path"]==rec["path"] else r for r in masters["records"]],archives=[previous])
+                archived_page.route("**/study-metrics.json",lambda route:route.fulfill(json=payload))
+                archived_page.route("**/source-cache/"+v2["path"],lambda route:route.fulfill(content_type="text/markdown;charset=utf-8",body=fixture["source"]))
+                initial_result=dict(saved,id="fixture-original-completed")
+                old_key="nursing-master-series-v1:active:"+rec["path"]
+                old_history="nursing-master-series-v1:history:"+rec["path"]
+                new_key="nursing-master-series-v1:active:"+v2["path"]
+                seed={"key":old_key,"history":old_history,"signature":rec["signature"],"result":initial_result,"firstId":fixture["firstId"],"firstKey":fixture["firstKey"]}
+                archived_page.add_init_script("""(() => {const s="""+__import__("json").dumps(seed)+""";if(localStorage.getItem("master-archive-fixture"))return;localStorage.setItem("master-archive-fixture","1");const now=Date.now(),start=now-45*60000-1000;localStorage.setItem(s.key,JSON.stringify({id:'fixture-original-active',signature:s.signature,start,lastSeen:now,answers:{[s.firstId]:s.firstKey},marked:{},current:0}));localStorage.setItem(s.history,JSON.stringify([s.result]));})()""")
+                archived_page.goto(base+"master-series.html",wait_until="domcontentloaded")
+                original=archived_page.locator("#catalog [data-archived=true]")
+                replacement=archived_page.locator("#catalog .card[data-paper]").filter(has=archived_page.get_by_role("button",name="Start new test")).filter(has_text=v2["title"])
+                expect(original).to_have_count(1)
+                expect(original).to_have_attribute("data-paper",rec["path"])
+                expect(original.get_by_role("button",name="Start new test")).to_have_count(0)
+                expect(original.get_by_role("button",name="Resume timed attempt")).to_be_visible()
+                expect(replacement).to_have_attribute("data-paper",v2["path"])
+                expect(replacement.locator(".history")).to_have_count(0)
+                initial_bytes=archived_page.evaluate("keys=>keys.map(k=>localStorage.getItem(k))",[old_key,old_history,new_key])
+                original.locator(".history summary").click()
+                original.locator(".master-history-body > button").first.click()
+                expect(archived_page.locator("#results")).to_contain_text("Score: 0.67 / 160")
+                result=archived_page.locator('.answer-review-card[data-question="1"]')
+                expect(result).to_have_attribute("data-result","correct")
+                expect(result).to_contain_text(fixture["oldStem"])
+                assert archived_page.evaluate("keys=>keys.map(k=>localStorage.getItem(k))",[old_key,old_history,new_key])==initial_bytes
+                archived_page.get_by_role("button",name="Back to mock series").click()
+                original.get_by_role("button",name="Resume timed attempt").click()
+                expect(archived_page.locator("#exam .exam-header strong")).to_have_text("Section 2 of 4")
+                expect(archived_page.locator("#exam .palette button").first).to_have_text("41")
+                expect(archived_page.get_by_role("button",name="Previous",exact=True)).to_be_disabled()
+                archived_page.get_by_role("button",name="Save and leave").click()
+                resumed=archived_page.evaluate("k=>JSON.parse(localStorage.getItem(k))",old_key)
+                assert resumed["start"]==__import__("json").loads(initial_bytes[0])["start"] and resumed["signature"]==rec["signature"] and resumed["id"]=="fixture-original-active"
+                assert archived_page.evaluate("k=>localStorage.getItem(k)",new_key) is None
+                archived_page.evaluate("k=>{const a=JSON.parse(localStorage.getItem(k));a.lastSeen=a.start+180*60000+1000;localStorage.setItem(k,JSON.stringify(a))}",old_key)
+                archived_page.reload(wait_until="domcontentloaded")
+                if archived_page.locator(".archived-master-history").get_attribute("open") is None:
+                    archived_page.locator(".archived-master-history > summary").click()
+                original.get_by_role("button",name="View past attempt").click()
+                expect(archived_page.locator("#results")).to_contain_text("Score: 1.00 / 160")
+                finished=archived_page.evaluate("k=>JSON.parse(localStorage.getItem(k))",old_history)
+                assert len(finished)==2 and finished[0]["signature"]==rec["signature"] and finished[0]["timing"]["durationMs"]==180*60000 and finished[1]==initial_result
+                assert archived_page.evaluate("k=>localStorage.getItem(k)",new_key) is None
+                finished_bytes=archived_page.evaluate("keys=>keys.map(k=>localStorage.getItem(k))",[old_key,old_history])
+                archived_page.get_by_role("button",name="Back to mock series").click()
+                replacement.get_by_role("button",name="Start new test").click()
+                expect(archived_page.locator("#exam .exam-header strong")).to_have_text("Section 1 of 4")
+                assert archived_page.evaluate("k=>JSON.parse(localStorage.getItem(k)).signature",new_key)==v2["signature"]
+                assert archived_page.evaluate("keys=>keys.map(k=>localStorage.getItem(k))",[old_key,old_history])==finished_bytes
+                no_overflow(archived_page)
+            finally:
+                archived_ctx.close()
+            print("Archived master version review and timed resume: exact old signature, unchanged history, separate new attempt and expiration passed.",flush=True)
     finally:
         ctx.close()
 
@@ -1547,6 +1622,11 @@ try:
         expect(mcq).to_be_visible()
         expect(mcq.locator(".unified-pyq-card[data-mode=interactive]").first).to_be_visible()
         assert mcq.locator(".unified-pyq-card").count()<=12
+        # Preserve original identity and within-difficulty ordering, including banks with no Easy items.
+        expect(mcq.locator(".unified-pyq-card[data-mode=interactive]")).to_have_count(12)
+        assert page.evaluate("""()=>{const sample=['medium','difficult','medium','unknown','difficult'].map((difficulty,i)=>({ordinal:i+1,indexed:{difficulty,position:i+1}})),before=JSON.stringify(sample),ordered=chapterPracticeOrder(sample);return ordered.map(x=>x.ordinal).join(',')==='1,3,2,5,4'&&ordered[0]===sample[0]&&JSON.stringify(sample)===before}""")
+        assert page.evaluate("""async()=>{const metrics=await getMetrics(),chapter='Cardiovascular-System',index=await fetch('question-index/'+chapter+'.json?build='+metrics.sourceCommit).then(r=>r.json()),rows=index.sections.mcq.flatMap(bank=>bank.questions.map(indexed=>({indexed,path:bank.path}))).map((r,i)=>({...r,ordinal:i+1})),ordered=chapterPracticeOrder(rows).slice(0,12),cards=[...document.querySelectorAll('#unified-mcq .unified-pyq-card')];return cards.length===ordered.length&&cards.every((card,i)=>card.dataset.sourcePath===ordered[i].path&&card.dataset.questionKey===ordered[i].indexed.fingerprint&&card.querySelector('.unified-pyq-number').textContent==='Question '+(i+1))}""")
+
         expect(mcq.locator(".unified-mcq-resources")).not_to_have_attribute("open","")
         # Compact reader: filters start closed and remain keyboard-reversible.
         expect(mcq.locator("#chapter-question-filters")).to_be_hidden()

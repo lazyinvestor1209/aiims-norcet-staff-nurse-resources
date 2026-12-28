@@ -236,7 +236,8 @@ const missionTarget=48000;
 const masterDir=path.join(root,'Mock-Tests');
 const masterFiles=walk(masterDir).map(f=>({path:path.relative(root,f).split(path.sep).join('/'),markdown:fs.readFileSync(f,'utf8')})).filter(f=>masterPaperProfile(f.path));
 const reviewedDigests=JSON.parse(fs.readFileSync(path.join(__dirname,'master-mock-releases.json'),'utf8'));
-const masterSeries=buildMasterCatalog(masterFiles,chapters.map(c=>c.id),reviewedDigests,{parseBank,countSlots,questionDifficulty,practiceKey,bankSignature,digest:s=>createHash('sha256').update(s,'utf8').digest('hex')},[...missionStems]);
+const masterArchiveManifest=JSON.parse(fs.readFileSync(path.join(__dirname,'master-mock-archives.json'),'utf8'));
+const masterSeries=buildMasterCatalog(masterFiles,chapters.map(c=>c.id),reviewedDigests,{parseBank,countSlots,questionDifficulty,practiceKey,bankSignature,digest:s=>createHash('sha256').update(s,'utf8').digest('hex')},[...missionStems],masterArchiveManifest);
 const beforeMaster=missionStems.size;
 for(const record of masterSeries.records){
  const file=masterFiles.find(f=>f.path===record.path);
