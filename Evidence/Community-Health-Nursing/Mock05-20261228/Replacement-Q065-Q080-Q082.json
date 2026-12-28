@@ -1,0 +1,65 @@
+[
+  {
+    "id": "CHN-M05-20261228-065",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "Saathiya selection coordination",
+    "stem": "A village under RKSK needs to select new adolescent peer educators. The primary-care team wants the process to involve the appropriate local community actors. Which arrangement matches the NHM implementation guidance?",
+    "options": [
+      "Selection facilitated by the ASHA in consultation with the VHSNC",
+      "Selection conducted solely by the district hospital laboratory team",
+      "Selection performed only by the school principal regardless of out-of-school adolescents",
+      "Selection by the medical officer without local community involvement"
+    ],
+    "rationales": [
+      "The RKSK guidance describes ASHA facilitation of Saathiya selection in consultation with the Village Health Sanitation and Nutrition Committee. This supports local participation and outreach.",
+      "Laboratory staff do not have the specified selection role.",
+      "School participation may help, but the peer education programme also covers adolescents outside school.",
+      "Clinical support is important but the described selection process specifically includes the village-level actors."
+    ],
+    "source": "https://www.nhm.gov.in/New_Updates_2018/NHM_Components/RMNCHA/AH/guidelines/Implementation_Guidelines_Rashtriya_Kishor_Swasthya_Karyakram%28RKSK%29_2018.pdf#page=28",
+    "status": "Provisional replacement after broad held-evidence objective screen; independent active/held clearance pending"
+  },
+  {
+    "id": "CHN-M05-20261228-080",
+    "difficulty": "Difficult",
+    "key": "D",
+    "objective": "State zoonotic disease prioritization",
+    "stem": "Two states are preparing their One Health zoonotic surveillance plans. One has recurring forest-associated KFD events, while the other has previous Nipah virus events. Both are given the same national priority framework. Which approach is most useful for setting their specific surveillance priorities?",
+    "options": [
+      "Use the national list unchanged in both states without assessing local occurrence",
+      "Base the priorities on the total number of hospitals in each state rather than exposure patterns",
+      "Select the same diseases using national averages, then investigate local risks only after illness is reported",
+      "Use the national framework while assessing each state's own disease burden, exposure patterns and previous events"
+    ],
+    "rationales": [
+      "National priorities provide direction, but the cited guidance recognizes that state priorities can differ based on local circumstances.",
+      "Hospital numbers may affect service planning but do not establish the local zoonotic threat profile.",
+      "Relying only on national averages can miss a state-specific hazard and delay preparation.",
+      "The NCDC manual describes state-level prioritization using local experience and needs. A shared national framework and local risk-informed choices are complementary."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/uploads/pdf/NOHP2.pdf#page=35",
+    "status": "Provisional replacement after broad held-evidence objective screen; independent active/held clearance pending"
+  },
+  {
+    "id": "CHN-M05-20261228-082",
+    "difficulty": "Medium",
+    "key": "B",
+    "objective": "PM POSHAN grain quality complaint verification",
+    "stem": "A school raises a concern that a batch of food grains supplied under PM POSHAN was of poor quality. Which existing arrangement can support verification of the complaint according to the Ministry of Education's August 2026 parliamentary reply?",
+    "options": [
+      "Use the number of pupils enrolled as the main evidence of food-grain quality",
+      "Review the relevant retained food-grain sample kept by the Food Corporation of India",
+      "Use the school's daily meal count without checking the implicated supply",
+      "Compare the price paid for groceries from an unrelated local market"
+    ],
+    "rationales": [
+      "Enrolment is an eligibility and planning indicator, not evidence of food-grain quality.",
+      "The Ministry reported that FCI keeps samples of the food grains it supplied for future verification if a complaint about the quality is received. Link the relevant sample to the supply under investigation.",
+      "Meal counts describe service volume and do not establish whether the supplied grains met quality expectations.",
+      "Unrelated market prices cannot verify the quality of a particular supplied food-grain batch."
+    ],
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297128&lang=1&reg=48",
+    "status": "Provisional replacement after broad held-evidence objective screen; independent active/held clearance pending"
+  }
+]
