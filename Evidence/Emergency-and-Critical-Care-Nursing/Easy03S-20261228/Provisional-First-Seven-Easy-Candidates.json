@@ -1,0 +1,151 @@
+{
+  "status": "Non-scoring provisional only. No final release cohort, no live count.",
+  "claim": 8136443547,
+  "base": "83a169011153a6889f593fb09f3126d409614ce0",
+  "nativeBlob": "5dd47080937b61f178d502e95d1cae58561bdaca",
+  "scope": "Easy03S independent beginner assessment and communication; ECC06 inaccessible/held untouched",
+  "candidateItems": [
+    {
+      "id": "ECC-E03S-P001",
+      "difficulty": "Easy",
+      "objective": "P1 contextual oxygen charting",
+      "stem": "A nurse measures an oxygen saturation of 96% while a patient is receiving supplemental oxygen. What extra detail makes the recorded saturation easier for the next clinician to interpret?",
+      "options": [
+        "The brand of the pulse oximeter",
+        "The exact time of the patient's last meal",
+        "The oxygen delivery device and current oxygen setting",
+        "The height of the bed"
+      ],
+      "key": "C",
+      "rationales": [
+        "The oximeter brand does not explain how much supplemental oxygen supports the reading.",
+        "Food intake may matter for other decisions, but it does not give the oxygen support used at measurement.",
+        "A saturation of 96% means something different on room air and while receiving oxygen. Record the device and setting (and inspired oxygen concentration when known), so the next clinician can interpret the trend.",
+        "Bed height does not describe the oxygen support at the time of the reading."
+      ],
+      "ref": "https://www.resus.org.uk/library/abcde-approach"
+    },
+    {
+      "id": "ECC-E03S-P002",
+      "difficulty": "Easy",
+      "objective": "P3 concealed blood despite empty wound drain",
+      "stem": "After abdominal surgery, an adult becomes pale and faint with a fast pulse. The wound drain contains no blood. What should the nurse remember while arranging urgent assessment?",
+      "options": [
+        "Bleeding inside the abdomen can still be present",
+        "An empty drain confirms that blood volume is normal",
+        "A normal drain excludes a problem with circulation",
+        "A drain reading alone identifies the cause of faintness"
+      ],
+      "key": "A",
+      "rationales": [
+        "Blood may collect inside the body rather than reach the drain. The combination of new pallor, faintness and a fast pulse warrants urgent reassessment for possible bleeding and other causes.",
+        "Drain output is not a measure of total blood volume or all internal blood loss.",
+        "Circulatory deterioration can occur even with no visible drainage.",
+        "The new clinical findings and urgent assessment are needed; the drain alone cannot establish a diagnosis."
+      ],
+      "ref": "https://www.resus.org.uk/library/abcde-approach"
+    },
+    {
+      "id": "ECC-E03S-P003",
+      "difficulty": "Easy",
+      "objective": "P5 SAMPLE events surrounding illness",
+      "stem": "After initial emergency assessment and stabilization, a nurse asks an adult what they were doing immediately before the sudden symptoms began. Under the SAMPLE history structure, which part is being collected?",
+      "options": [
+        "Allergy history",
+        "Previous medical conditions",
+        "Current medicines",
+        "Events around the illness"
+      ],
+      "key": "D",
+      "rationales": [
+        "Allergy history records known reactions and possible relevant exposures, not the general sequence immediately before symptoms.",
+        "Previous medical conditions describe background illnesses rather than the immediate circumstances.",
+        "Medication history covers medicines and recent changes; the question here is about the preceding circumstances.",
+        "The events part of SAMPLE records what happened around symptom onset. This helps connect the clinical presentation with possible causes without assuming a diagnosis."
+      ],
+      "ref": "https://hlh.who.int/docs/librariesprovider4/clinical-care/who-icrc-basic-emergency-care.pdf#page=39"
+    },
+    {
+      "id": "ECC-E03S-P004",
+      "difficulty": "Easy",
+      "objective": "P8 establish baseline mental status before interpreting new change",
+      "stem": "An older adult arrives with a possible new change in alertness and has a previous stroke. Initial airway, breathing and circulation assessment is underway. What question to the person who knows the patient best helps interpret the neurological finding?",
+      "options": [
+        "What is the patient's preferred meal?",
+        "What is the patient's usual level of alertness and communication?",
+        "What time does the ward usually serve medication?",
+        "Which chair does the patient normally use?"
+      ],
+      "key": "B",
+      "rationales": [
+        "A food preference does not establish whether alertness or communication changed.",
+        "Knowing the person's usual neurological function helps distinguish a longstanding problem from an acute change. A new change still needs urgent clinical assessment.",
+        "The ward schedule is unrelated to the patient's baseline neurological state.",
+        "A usual chair may help identify mobility needs later but does not clarify the new mental status."
+      ],
+      "ref": "https://hlh.who.int/docs/librariesprovider4/clinical-care/who-icrc-basic-emergency-care.pdf#page=133"
+    },
+    {
+      "id": "ECC-E03S-P005",
+      "difficulty": "Easy",
+      "objective": "P10 pulse pattern documentation beyond numeric rate",
+      "stem": "During a circulation assessment, a nurse counts a pulse of 80 beats per minute but feels that successive beats are unevenly spaced. What should also be recorded and reported?",
+      "options": [
+        "The patient's respiratory rate in place of the pulse",
+        "Only the average pulse rate, since 80 is in the usual adult range",
+        "The irregular pulse rhythm along with its rate",
+        "The pulse oximeter brand as the rhythm description"
+      ],
+      "key": "C",
+      "rationales": [
+        "The respiratory rate is a separate vital sign and cannot replace the pulse assessment.",
+        "A usual average rate does not mean the rhythm is regular. Reporting only the number can miss a relevant clinical observation.",
+        "Record that the rhythm feels irregular as well as the numerical rate. The team can then assess symptoms and obtain appropriate cardiac monitoring if needed.",
+        "Equipment brand does not describe the observed beat pattern."
+      ],
+      "ref": "https://www.resus.org.uk/library/abcde-approach"
+    },
+    {
+      "id": "ECC-E03S-P006",
+      "difficulty": "Easy",
+      "objective": "P18 team fatigue disclosure for safety",
+      "stem": "At the start of a busy emergency shift, a nurse feels unusually fatigued and is worried that concentration may be reduced. Which action supports safe teamwork?",
+      "options": [
+        "Keep the concern private unless a mistake happens",
+        "Tell the team lead and arrange an appropriate safety plan or help",
+        "Take on more high-risk tasks to improve concentration",
+        "Assume the team can detect the problem without being told"
+      ],
+      "key": "B",
+      "rationales": [
+        "Waiting for an error misses an opportunity to protect the patient and support staff.",
+        "Being honest about fatigue allows the team to plan support, redistribute safety-critical tasks or take other appropriate steps before harm occurs. This is a safety action, not an admission of poor professional ability.",
+        "Adding more demanding tasks can worsen the difficulty and is not a safe way to manage fatigue.",
+        "Colleagues may not recognize another person's fatigue unless it is communicated."
+      ],
+      "ref": "https://www.ahrq.gov/teamstepps-program/curriculum/situation/tools/safe.html"
+    },
+    {
+      "id": "ECC-E03S-P007",
+      "difficulty": "Easy",
+      "objective": "P27 environmental noise interfering with emergency verbal instruction",
+      "stem": "Two staff members in an emergency treatment area are trying to exchange an urgent instruction, but loud unrelated conversation makes it difficult to hear. What is the safest immediate communication improvement?",
+      "options": [
+        "Ask others to reduce nonessential conversation so the instruction can be heard, while preserving necessary alarms",
+        "Turn off all clinical alarm sounds to make the area silent",
+        "Proceed with the task even if part of the instruction was not heard",
+        "Move both staff away from the patient before communicating"
+      ],
+      "key": "A",
+      "rationales": [
+        "Reducing unnecessary background noise improves the ability to hear critical instructions. Essential alarms and patient monitoring must remain functional, and uncertainty should be clarified before acting.",
+        "Silencing clinically important alarms can hide patient deterioration or equipment problems.",
+        "Acting on a partly heard instruction risks carrying out the wrong task.",
+        "Leaving the patient may delay necessary care; improve the communication environment without abandoning patient responsibilities."
+      ],
+      "ref": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/index.html"
+    }
+  ],
+  "screen": "Exact local chapter 1004 parsed; independent broad active 37867 + standalone Mains1440 initial objectives and held 10217 targeted. Seven remaining proposals require exact final item/held clinical review. Initial many materially overlapping objectives rejected. Existing NF02C 26 communication items verified. Candidate-only, do not promote.",
+  "coaching": "All five named providers and Concept RN searched by NORCET emergency ABCDE handover. PW m1UM3dvxEv4 indexed metadata for general emergency, pulse and airway; Adda247 9u34GUxB5cc general triage/primary survey; Vijay iS2MBj6XChY generic MSN metadata. NPrep/Utkarsh/Concept RN no verified exact matches. No item-level playback, transcription or verified time claims. Original primary sources only in candidate items."
+}
