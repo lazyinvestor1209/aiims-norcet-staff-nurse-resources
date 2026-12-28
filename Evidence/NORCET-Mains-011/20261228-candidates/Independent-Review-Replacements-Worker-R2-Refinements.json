@@ -1,0 +1,152 @@
+{
+  "status": "Evidence only; supersedes six entries in Worker-R1, no activation",
+  "priorWorkerR1Commit": "cc318c583fc8d5e60706c033bed214a645b5aa4b",
+  "priorWorkerR1Blob": "70257c61e64a2ee0ad7c66411e96d4d5f9a7233b",
+  "notes": "Correct objective and provisional index0 preserved; original candidate files remain intact. Whole-paper final independent review required.",
+  "refinements": [
+    {
+      "candidate": "NM11-037",
+      "reason": "Independent reviewer precision and distractor improvements; same correct objective and index0, original evidence preserved.",
+      "selected": {
+        "id": "NM11-037",
+        "d": "D",
+        "chapter": "Community-Health-Nursing",
+        "topic": "Closed vial vaccine wastage rate",
+        "stem": "A district vaccine store started the reporting period with 12,000 unopened doses and received another 8,000. It issued 10,000 usable doses and lost 500 unopened doses through breakage. Using India's supply-chain vaccine wastage assessment formula, what is the closed-vial wastage percentage?",
+        "opts": [
+          "2.5%",
+          "5%",
+          "4.17%",
+          "6.25%"
+        ],
+        "rationales": [
+          "At district supply level, divide doses lost by the opening balance plus received doses, then multiply by 100. Thus 500 ÷ 20,000 × 100 = 2.5%.",
+          "Dividing 500 by doses issued gives 5%, but issued doses are not the denominator for this supply-chain measure.",
+          "Using 12,000 gives approximately 4.17%, but excludes the doses received during the period.",
+          "Using only the 8,000 received doses gives 500 ÷ 8,000 × 100 = 6.25%. That calculation omits the opening balance of 12,000 doses, so it does not use the required total available stock denominator."
+        ],
+        "src": "https://www.unicef.org/india/media/6686/file/National%20Vaccine%20Wastage%20Assessment.pdf#page=14"
+      }
+    },
+    {
+      "candidate": "NM11-041",
+      "reason": "Independent reviewer precision and distractor improvements; same correct objective and index0, original evidence preserved.",
+      "selected": {
+        "id": "NM11-041",
+        "d": "D",
+        "chapter": "Perioperative-Nursing",
+        "topic": "Risk-based testing before minor elective surgery",
+        "stem": "An adult assessed as ASA physical status 3 is scheduled for minor elective surgery. The clinician identifies a risk of acute kidney injury and cannot find an ECG result from the preceding 12 months. There are no other indications for a blood count or coagulation screen. Under NICE NG45, which preoperative test plan is appropriate for consideration?",
+        "opts": [
+          "Consider kidney function testing and an ECG; do not order a routine blood count or coagulation screen solely because surgery is planned.",
+          "Consider kidney function testing due to AKI risk, but omit consideration of an ECG because surgery is minor.",
+          "Consider an ECG because none is available from the past year, but omit consideration of kidney function testing.",
+          "Consider kidney function and ECG testing, and add routine blood count and coagulation screening solely because surgery is planned."
+        ],
+        "rationales": [
+          "NICE's minor-surgery table allows consideration of kidney function testing in ASA 3 or 4 patients at risk of acute kidney injury and ECG when no result is available from the past year. Blood count and coagulation tests are not routinely required for minor surgery without additional clinical indications.",
+          "Renal testing is a reasonable consideration, but the ASA 3 status and absence of an ECG from the past year also meet the guideline's criterion for considering an ECG.",
+          "An ECG is a reasonable consideration, but the identified AKI risk in an ASA 3 patient is also a reason to consider kidney function testing.",
+          "The first two considerations are appropriate, but the minor-surgery table does not routinely recommend blood count or clotting tests when no separate clinical indications exist."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng45/resources/routine-preoperative-tests-for-elective-surgery-pdf-1837454508997#page=11"
+      }
+    },
+    {
+      "candidate": "NM11-051",
+      "reason": "Independent reviewer precision and distractor improvements; same correct objective and index0, original evidence preserved.",
+      "selected": {
+        "id": "NM11-051",
+        "d": "D",
+        "chapter": "Emergency-and-Critical-Care-Nursing",
+        "topic": "High-risk sepsis escalation after no response",
+        "stem": "A nonpregnant adult with suspected sepsis has been assessed as high risk in an acute hospital. Despite an initial indicated intervention, there is no clinical response one hour later. The nurse has already requested senior clinical advice. Under NICE NG253, which additional escalation is required?",
+        "opts": [
+          "Arrange in-person senior clinical decision-maker attendance, refer to or discuss with critical care, and notify the responsible consultant.",
+          "Continue urgent care, seek remote senior advice and discuss the patient with critical care, without arranging senior in-person attendance.",
+          "Arrange in-person senior attendance and inform the consultant, but defer critical care discussion pending routine laboratory results.",
+          "Arrange in-person senior attendance and involve critical care, but leave notification of the responsible consultant until the next ward round."
+        ],
+        "rationales": [
+          "A high-risk patient who has not responded within one hour of an intervention needs senior attendance in person, referral to or discussion with critical care, and notification of the responsible consultant. These steps should occur promptly alongside ongoing urgent treatment.",
+          "The critical care discussion is appropriate, but remote senior advice is not enough in this particular non-response scenario. A senior clinical decision-maker should attend in person and the consultant should be informed.",
+          "Senior attendance and consultant notification are appropriate, but waiting for routine results before discussing the patient with critical care leaves a required escalation step incomplete.",
+          "Senior attendance and critical care involvement are appropriate, but delaying notification of the responsible consultant fails to complete the recommended immediate escalation plan."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng253/resources/suspected-sepsis-in-people-aged-16-or-over-recognition-assessment-and-early-management-pdf-66144015386053#page=55"
+      }
+    },
+    {
+      "candidate": "NM11-055",
+      "reason": "Independent reviewer precision and distractor improvements; same correct objective and index0, original evidence preserved.",
+      "selected": {
+        "id": "NM11-055",
+        "d": "D",
+        "chapter": "Cardiovascular-System",
+        "topic": "Digoxin sampling time after administration",
+        "stem": "An adult receiving digoxin for heart failure took the last dose at 08:00. They are currently stable under clinical assessment for possible toxicity. The clinician requests a timed digoxin concentration to support this assessment. Under NICE NG106, which sampling window is most useful, without delaying urgent care if needed?",
+        "opts": [
+          "16:00 to 20:00",
+          "10:00 to 12:00",
+          "12:00 to 14:00",
+          "21:00 to midnight"
+        ],
+        "rationales": [
+          "Adding eight to twelve hours to 08:00 gives 16:00 to 20:00. A timed level can support the clinical assessment of toxicity, but emergency treatment must not wait for a scheduled sample. Toxicity can occur even when the measured concentration falls within a usual therapeutic range; interpretation requires the clinical findings as well as the timed value.",
+          "This is only two to four hours after the dose, before the requested interval.",
+          "This is four to six hours after the dose, earlier than the stated interval.",
+          "This window begins thirteen hours after the dose, later than the suggested interval. Interpret a measured level with the actual dose and sample times."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng106/resources/chronic-heart-failure-in-adults-diagnosis-and-managementpdf-66141541311685#page=25"
+      }
+    },
+    {
+      "candidate": "NM11-086",
+      "reason": "Independent reviewer precision and distractor improvements; same correct objective and index0, original evidence preserved.",
+      "selected": {
+        "id": "NM11-086",
+        "d": "M",
+        "chapter": "Pharmacology",
+        "topic": "Local anaesthetic drug allergy referral",
+        "stem": "A person has a suspected allergy to a local anaesthetic and needs a planned procedure that cannot be performed without local anaesthesia. What follow-up is appropriate before the procedure proceeds?",
+        "opts": [
+          "Arrange assessment by a specialist drug-allergy service.",
+          "Use a different local anaesthetic without specialist review.",
+          "Ask the person to take an antihistamine and proceed with the same agent.",
+          "Record that every local anaesthetic is permanently contraindicated without investigation."
+        ],
+        "rationales": [
+          "A specialist allergy assessment can help clarify the suspected reaction and identify safe anaesthetic options when local anaesthesia is essential. The procedure team should plan care based on that assessment.",
+          "Changing the drug without checking the nature of the reaction or cross-reactivity is not a reliable safety measure.",
+          "An antihistamine does not make a potentially serious drug allergy safe to ignore.",
+          "An uninvestigated reaction does not prove allergy to every local anaesthetic. An accurate record and specialist advice can prevent unnecessary exclusions."
+        ],
+        "src": "https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-full-guideline2#page=34"
+      }
+    },
+    {
+      "candidate": "NM11-144",
+      "reason": "Independent reviewer precision and distractor improvements; same correct objective and index0, original evidence preserved.",
+      "selected": {
+        "id": "NM11-144",
+        "d": "D",
+        "chapter": "Infection-Control-and-Microbiology",
+        "topic": "Occupational exclusion for cutaneous diphtheria",
+        "stem": "A healthcare worker develops confirmed cutaneous diphtheria without respiratory disease. Their hospital's return-to-work form automatically applies the respiratory diphtheria clearance schedule to every form of diphtheria. Under US CDC healthcare-personnel guidance, what should the infection prevention nurse arrange?",
+        "opts": [
+          "Determine the duration of work exclusion in consultation with the appropriate public health authorities.",
+          "Use the hospital occupational-health team's usual skin-lesion clearance schedule without consulting public health authorities.",
+          "Use the respiratory diphtheria antibiotic-completion and nasal/throat culture clearance schedule automatically for this cutaneous case.",
+          "Decide return to work based only on whether the lesion has healed and the worker has no respiratory symptoms."
+        ],
+        "rationales": [
+          "CDC specifies that work exclusion for cutaneous diphtheria or other nonrespiratory manifestations should be determined with the relevant public health authorities. Continue appropriate infection-control and treatment measures while the return-to-work plan is established.",
+          "Occupational health is important, but this guidance also calls for consultation with public health authorities when determining how long to exclude a worker with cutaneous disease.",
+          "The named antibiotic and culture clearance pathway is for respiratory infection. For cutaneous or other nonrespiratory manifestations the exclusion interval must be established in consultation with public health.",
+          "Clinical healing and absence of respiratory symptoms can inform an assessment, but neither alone determines the required time away from work for cutaneous diphtheria; public health consultation is still needed."
+        ],
+        "src": "https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/diphtheria.html"
+      }
+    }
+  ]
+}
