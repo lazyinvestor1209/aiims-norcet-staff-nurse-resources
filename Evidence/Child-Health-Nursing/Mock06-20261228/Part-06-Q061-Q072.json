@@ -1,0 +1,248 @@
+{
+  "status": "Non-scoring candidates only. Q066 and Q069 held due to prior archive objective overlap. Other items pending active/full board and independent clinical review.",
+  "claim": 8134250113,
+  "questions": [
+    {
+      "id": "CH-M06-20261228-061",
+      "difficulty": "Medium",
+      "objective": "CPP initial ultrasensitive basal LH vs stimulation",
+      "key": "A",
+      "stem": "A child has progressive features of unusually early puberty and is referred for endocrine evaluation. Under the 2026 Endocrine Society guideline, which investigation is suggested as the initial hormonal test rather than beginning with a stimulation test in every child?",
+      "options": [
+        "Basal luteinizing hormone measured by an ultrasensitive assay",
+        "Random serum cortisol",
+        "A routine insulin tolerance test",
+        "An immediate GnRH stimulation test for every referred child"
+      ],
+      "rationales": [
+        "The guideline suggests starting with basal luteinizing hormone measured by an ultrasensitive assay to help identify early activation of the reproductive hormone axis. Further testing is determined by the result and clinical features.",
+        "Cortisol assesses another hormonal pathway and does not provide the requested initial assessment of central puberty.",
+        "Insulin tolerance testing is not the routine first hormonal test for suspected central precocious puberty.",
+        "GnRH stimulation can be useful when basal results are inconclusive, but the guideline recommends a staged approach rather than stimulation for every child initially."
+      ],
+      "source": "https://www.endocrine.org/clinical-practice-guidelines/central-precocious-puberty"
+    },
+    {
+      "id": "CH-M06-20261228-062",
+      "difficulty": "Difficult",
+      "objective": "CPP low basal LH with rapid progression stimulation next",
+      "key": "B",
+      "stem": "A seven-year-old has rapidly progressing breast development and accelerated linear growth. An ultrasensitive basal luteinizing hormone measurement is low, but the specialist continues to strongly suspect central precocious puberty. Which next test is generally appropriate under the 2026 Endocrine Society staged approach?",
+      "options": [
+        "End the hormonal evaluation because a low basal value definitively excludes central puberty",
+        "Arrange a clinician-directed GnRH or GnRH-agonist stimulation test",
+        "Repeat a random cortisol test to assess ovarian hormone activation",
+        "Use the child's height percentile alone to establish the diagnosis"
+      ],
+      "rationales": [
+        "Low basal luteinizing hormone may occur early in central puberty and does not exclude it when clinical suspicion remains high.",
+        "The guideline specifically identifies a stimulation test as the usual next step when basal LH is low but clinical evidence of precocious puberty remains strong, especially when rapid progression requires timely clarification.",
+        "Cortisol testing does not establish activation of the hypothalamic-pituitary-gonadal axis.",
+        "Height trends contribute important evidence of progression but are not a substitute for the required endocrine evaluation."
+      ],
+      "source": "https://www.endocrine.org/clinical-practice-guidelines/central-precocious-puberty"
+    },
+    {
+      "id": "CH-M06-20261228-063",
+      "difficulty": "Medium",
+      "objective": "CPP stable treatment suppression clinical monitoring not routine biochemical",
+      "key": "C",
+      "stem": "A child receiving prescribed GnRH agonist treatment for central precocious puberty has stable clinical suppression, appropriate growth trends and no evidence of pubertal progression. What monitoring approach is suggested by the 2026 Endocrine Society?",
+      "options": [
+        "Perform frequent LH stimulation tests routinely despite stable clinical response",
+        "Use no follow-up because treatment has been effective",
+        "Continue appropriate growth, Tanner stage and bone-age monitoring without routine biochemical suppression tests in the absence of suspected failure",
+        "Use only serum glucose readings to determine pubertal suppression"
+      ],
+      "rationales": [
+        "Routine biochemical testing for all children is not suggested when there are no clinical signs of treatment failure.",
+        "Regular review remains necessary to assess growth and treatment response.",
+        "The 2026 guideline favors clinical monitoring, including growth velocity and pubertal staging and periodic bone-age assessment, rather than routine biochemical tests in children without evidence of inadequate suppression.",
+        "Blood glucose is not the relevant marker for pubertal suppression."
+      ],
+      "source": "https://www.endocrine.org/clinical-practice-guidelines/central-precocious-puberty"
+    },
+    {
+      "id": "CH-M06-20261228-064",
+      "difficulty": "Easy",
+      "objective": "suspected GnRHa treatment failure adherence administration review",
+      "key": "D",
+      "stem": "A child on GnRH agonist therapy has new signs of pubertal progression. The caregiver reports several late or missed treatment appointments. Before changing the medication formulation, what nursing assessment is especially important?",
+      "options": [
+        "Ask only whether the child has gained weight",
+        "Assume that every case of progression means the current medicine is ineffective",
+        "Advise the family to adjust the dose independently",
+        "Review adherence, treatment history and administration technique with the specialist team"
+      ],
+      "rationales": [
+        "Weight and growth can contribute useful information, but the treatment history is directly relevant to suspected inadequate suppression.",
+        "Progression may result from delayed or incomplete treatment delivery as well as other causes. Evaluate before concluding the medicine has failed.",
+        "Changing doses without clinician direction may compromise treatment and safety.",
+        "The 2026 Endocrine Society highlights checking adherence and administration technique when clinical findings suggest GnRH agonist treatment failure. The specialist may arrange appropriate biochemical assessment before altering therapy."
+      ],
+      "source": "https://www.endocrine.org/clinical-practice-guidelines/central-precocious-puberty"
+    },
+    {
+      "id": "CH-M06-20261228-065",
+      "difficulty": "Medium",
+      "objective": "pediatric central DI pre-dose serum sodium requirement",
+      "key": "A",
+      "stem": "A hospitalized child with central diabetes insipidus is due for prescribed desmopressin. The unit uses the RCH pediatric administration protocol. Which safety check should the nurse confirm with the latest laboratory result before giving the dose?",
+      "options": [
+        "Serum sodium is at least 135 mmol/L or the higher threshold specified by the clinician, measured within the required one-to-two-hour period",
+        "Serum potassium is below the normal range regardless of sodium",
+        "Serum sodium was checked during the previous week and the child has no thirst",
+        "Serum sodium is low because lower sodium improves the safety of desmopressin"
+      ],
+      "rationales": [
+        "RCH specifies confirming sodium of at least 135 mmol/L, or a higher directed threshold, within one to two hours before administration. The team also assesses urine output and other prescribed criteria.",
+        "Potassium can be important to general health, but the described pre-dose safety criterion concerns current sodium and fluid balance.",
+        "An outdated sodium value may not reflect recent fluid changes. Thirst alone does not establish safe sodium levels.",
+        "Desmopressin reduces water loss and may worsen water retention and hyponatremia. A low sodium result should be reviewed urgently before administering the dose."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Diabetes_insipidus/"
+    },
+    {
+      "id": "CH-M06-20261228-066",
+      "difficulty": "Medium",
+      "objective": "central DI no urine 12h before DDAVP dose clinician review",
+      "key": "B",
+      "stem": "A child with known central diabetes insipidus has a prescribed desmopressin dose due. The fluid balance chart shows no urine output during the preceding 12 hours. What is the appropriate nursing response?",
+      "options": [
+        "Administer the usual dose simply because it appears on the medication schedule",
+        "Promptly notify the endocrine or treating team and assess fluid status before the dose, as withholding or reducing may be indicated",
+        "Increase the dose because absence of urine proves inadequate treatment",
+        "Encourage extra fluids and administer the dose without review"
+      ],
+      "rationales": [
+        "The absence of urine output may reflect ongoing desmopressin action or another clinical problem. Giving another dose without review could cause harm.",
+        "RCH advises specialist review and possible dose reduction or withholding when there has been no urine output in the preceding 12 hours. Assess fluid status, sodium and other causes with the treating team.",
+        "Absence of urine does not establish inadequate desmopressin. Additional antidiuretic effect may increase water retention.",
+        "Unassessed additional fluid and desmopressin can increase hyponatremia risk. Fluid management must follow the individual clinical plan."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Diabetes_insipidus/",
+      "hold": "Archived equivalent or materially similar objective identified; exclude from final and replace."
+    },
+    {
+      "id": "CH-M06-20261228-067",
+      "difficulty": "Difficult",
+      "objective": "postneurosurgery DI triphasic risk variable ADH close monitoring PRN DDAVP",
+      "key": "C",
+      "stem": "A child develops diabetes insipidus immediately after neurosurgery. The endocrine team explains that a temporary phase of excess antidiuretic hormone may follow before permanent diabetes insipidus appears. Why may desmopressin initially be prescribed as needed rather than at fixed intervals?",
+      "options": [
+        "The medication has no effect on water balance during the postoperative period",
+        "Fixed doses are safe because urine output cannot change after neurosurgery",
+        "A changing antidiuretic hormone pattern can cause water retention and sudden hyponatremia if desmopressin continues without reassessment",
+        "As-needed dosing removes the need for sodium and fluid-balance monitoring"
+      ],
+      "rationales": [
+        "Desmopressin has an important effect on water loss in central diabetes insipidus, including after neurosurgery.",
+        "Postoperative water regulation may change substantially, so fixed dosing without close assessment can be unsafe.",
+        "RCH describes a triphasic pattern after neurosurgery with early DI, a possible SIADH phase and later permanent DI. As-needed prescribing until the risk of SIADH and sudden hyponatremia passes, with close specialist monitoring, helps prevent water retention.",
+        "Variable water balance requires closer monitoring of intake, output and electrolytes rather than less monitoring."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Diabetes_insipidus/"
+    },
+    {
+      "id": "CH-M06-20261228-068",
+      "difficulty": "Medium",
+      "objective": "nephrogenic DI avoid ongoing sodium-containing fluids without nephrology",
+      "key": "D",
+      "stem": "A child with nephrogenic diabetes insipidus has been stabilized after emergency treatment. The ward is reviewing the ongoing fluid replacement plan. Which principle is especially important under the RCH guideline?",
+      "options": [
+        "Continue sodium-containing intravenous fluids without specialist review until urine output normalizes",
+        "Treat urine loss by applying a fixed fluid restriction",
+        "Select all ongoing fluids using the standard maintenance schedule without considering sodium",
+        "Discuss ongoing fluid selection with nephrology because sodium-containing fluids may worsen hypernatremic dehydration"
+      ],
+      "rationales": [
+        "Emergency resuscitation and ongoing replacement are different decisions. Ongoing sodium-containing fluids in nephrogenic DI need specialist guidance.",
+        "Limiting water access in a child with DI can worsen dehydration and hypernatremia.",
+        "Standard fluid schedules may be inappropriate for major ongoing water losses and electrolyte abnormalities.",
+        "RCH emphasizes nephrology consultation for fluid management following emergency resuscitation. Sodium-containing fluids without specialist direction may worsen hypernatremic dehydration. Careful sodium and fluid-balance monitoring is required."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Diabetes_insipidus/"
+    },
+    {
+      "id": "CH-M06-20261228-069",
+      "difficulty": "Easy",
+      "objective": "known adrenal insufficiency persistent vomiting imminent crisis",
+      "key": "A",
+      "stem": "A child with known adrenal insufficiency has ongoing vomiting and cannot reliably retain oral hydrocortisone. The child still appears reasonably alert. What should the caregiver be advised to do?",
+      "options": [
+        "Follow the emergency sick-day plan and obtain urgent clinical care because oral steroid absorption may be unreliable",
+        "Wait for confusion or shock before seeking advice",
+        "Stop steroid replacement until vomiting ends",
+        "Continue to rely on the usual oral dose regardless of vomiting"
+      ],
+      "rationales": [
+        "RCH treats ongoing vomiting in known adrenal insufficiency as a potential imminent adrenal crisis even when the child otherwise appears well. Follow the emergency plan, including prescribed rescue steroid and urgent assessment.",
+        "Waiting for shock may delay treatment of a potentially life-threatening condition.",
+        "Steroid replacement is essential. Abruptly stopping it during illness can worsen deficiency.",
+        "Repeated vomiting may prevent absorption of oral medicines. The emergency clinician may need to give parenteral hydrocortisone."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Adrenal_crisis_and_acute_adrenal_insufficiency/",
+      "hold": "Archived equivalent or materially similar objective identified; exclude from final and replace."
+    },
+    {
+      "id": "CH-M06-20261228-070",
+      "difficulty": "Easy",
+      "objective": "secondary adrenal insufficiency hyperkalemia may be absent",
+      "key": "B",
+      "stem": "A child with suspected secondary adrenal insufficiency has hypoglycemia and mild hyponatremia but normal potassium. What should the nurse recognize about this laboratory pattern?",
+      "options": [
+        "Normal potassium definitively rules out every form of adrenal insufficiency",
+        "Secondary adrenal insufficiency may not cause mineralocorticoid deficiency, so hyperkalemia can be absent",
+        "Normal potassium establishes that hypoglycemia needs no treatment",
+        "The pattern proves a primary kidney disorder rather than an endocrine issue"
+      ],
+      "rationales": [
+        "Adrenal insufficiency can occur without hyperkalemia, particularly when mineralocorticoid function is preserved.",
+        "RCH notes that mineralocorticoid deficiency may be absent in secondary adrenal insufficiency. Potassium can therefore remain normal despite clinically important cortisol deficiency.",
+        "Hypoglycemia still requires appropriate treatment, regardless of potassium.",
+        "The findings need clinical interpretation and endocrine evaluation rather than attribution to a kidney disorder alone."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Adrenal_crisis_and_acute_adrenal_insufficiency/"
+    },
+    {
+      "id": "CH-M06-20261228-071",
+      "difficulty": "Easy",
+      "objective": "primary adrenal insufficiency restart fludrocortisone once oral tolerated specialist",
+      "key": "C",
+      "stem": "A child with primary adrenal insufficiency is recovering from adrenal crisis and is now tolerating oral medicines and fluids. The endocrine team is reviewing mineralocorticoid replacement. Which medication may need to be restarted under their guidance?",
+      "options": [
+        "A long-term glucose-lowering medicine",
+        "A routine loop diuretic",
+        "Fludrocortisone",
+        "A mineralocorticoid-blocking medicine"
+      ],
+      "rationales": [
+        "Glucose-lowering treatment does not replace mineralocorticoid activity and could be harmful if glucose is low.",
+        "A loop diuretic increases fluid and electrolyte loss and is not a mineralocorticoid replacement.",
+        "RCH advises reviewing fludrocortisone for primary adrenal insufficiency once the child tolerates oral fluids, in consultation with the endocrinologist. It replaces mineralocorticoid activity important for sodium and volume balance.",
+        "A mineralocorticoid blocker would oppose the hormonal activity the child needs replaced."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Adrenal_crisis_and_acute_adrenal_insufficiency/"
+    },
+    {
+      "id": "CH-M06-20261228-072",
+      "difficulty": "Easy",
+      "objective": "child adrenal insufficiency emergency identification and action plan",
+      "key": "D",
+      "stem": "A child's family is preparing for discharge after education about known adrenal insufficiency. What important safety measure should be included for emergencies outside the home?",
+      "options": [
+        "Carry only a record of routine clinic appointment dates",
+        "Rely on the child to describe every medication from memory during illness",
+        "Remove medical identification whenever the child feels well",
+        "Use medical identification and keep the individualized adrenal sick-day action plan accessible"
+      ],
+      "rationales": [
+        "Appointment records alone do not explain the emergency treatment needs of adrenal insufficiency.",
+        "A child who becomes severely unwell may not be able to describe the treatment plan.",
+        "The condition and need for emergency steroid treatment remain relevant even when the child is well.",
+        "RCH advises medical identification for children who depend on corticosteroid replacement and an accessible adrenal sick-day action plan. These help caregivers and clinicians recognize the condition and follow the prescribed emergency response."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Adrenal_crisis_and_acute_adrenal_insufficiency/"
+    }
+  ]
+}
