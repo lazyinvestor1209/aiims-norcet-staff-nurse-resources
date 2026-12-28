@@ -1,0 +1,246 @@
+{
+  "status": "Non-scoring last ordinal candidate group. Full active/held/peer objective screen and independent clinical/calibration review pending, no live count.",
+  "claim": 8134250113,
+  "questions": [
+    {
+      "id": "CH-M06-20261228-109",
+      "difficulty": "Medium",
+      "objective": "early pyloric stenosis absence palpable olive not exclude",
+      "key": "A",
+      "stem": "A six-week-old infant has progressively forceful nonbilious vomiting and poor weight gain. A clinician cannot feel an olive-shaped abdominal mass on the first assessment. Which interpretation should guide nursing handover?",
+      "options": [
+        "Pyloric stenosis remains possible because characteristic examination findings may be absent early",
+        "The absence of a palpable mass definitively excludes pyloric stenosis",
+        "Pyloric stenosis can be diagnosed only if visible peristaltic waves are present",
+        "No further assessment is required if the infant still appears hungry after vomiting"
+      ],
+      "rationales": [
+        "RCH emphasizes that the classic palpable pyloric mass and visible gastric peristalsis can be difficult to detect early. Persistent symptoms require appropriate assessment and investigation.",
+        "The classic mass may not be palpable, particularly early in the illness, so its absence cannot rule out the diagnosis.",
+        "Visible peristalsis may be absent and is not required for clinical suspicion.",
+        "Infants with pyloric stenosis may remain hungry after vomiting. Poor weight gain and progressive vomiting still warrant evaluation."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Pyloric_stenosis/"
+    },
+    {
+      "id": "CH-M06-20261228-110",
+      "difficulty": "Medium",
+      "objective": "early pyloric stenosis repeat equivocal ultrasound",
+      "key": "B",
+      "stem": "A young infant has persistent progressively forceful nonbilious vomiting. The initial abdominal ultrasound is reported as equivocal, and the pediatric team still suspects pyloric stenosis. What next investigation plan is appropriate under the RCH guideline?",
+      "options": [
+        "Treat the equivocal result as a definitive exclusion",
+        "Anticipate repeat ultrasound if clinical suspicion persists",
+        "Stop evaluation until the infant develops intestinal bleeding",
+        "Use only a feeding diary to make the anatomical diagnosis"
+      ],
+      "rationales": [
+        "An equivocal result in early pyloric stenosis may be inconclusive rather than negative.",
+        "RCH notes that ultrasound can be equivocal in early presentations and should be repeated if suspicion persists. Continue appropriate hydration assessment and clinical care while evaluation proceeds.",
+        "Bleeding is not required for investigation and waiting for it could delay treatment.",
+        "A feeding diary can provide useful history but cannot replace appropriate diagnostic evaluation of gastric outlet obstruction."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Pyloric_stenosis/"
+    },
+    {
+      "id": "CH-M06-20261228-111",
+      "difficulty": "Difficult",
+      "objective": "pyloric stenosis bicarbonate normalization before anesthesia apnea risk",
+      "key": "C",
+      "stem": "A six-week-old infant with confirmed pyloric stenosis is receiving prescribed correction of dehydration and electrolyte disturbances. Serum bicarbonate remains elevated from metabolic alkalosis. What is the specific safety concern before pyloromyotomy?",
+      "options": [
+        "Elevated bicarbonate guarantees that postoperative breathing will be adequate",
+        "Correction of bicarbonate is relevant only if the infant is vomiting blood",
+        "Persistent metabolic alkalosis increases postoperative hypoventilation or apnea risk, so await correction under the specialist plan",
+        "Immediate surgery should take place without reassessing acid-base status once IV access is established"
+      ],
+      "rationales": [
+        "Metabolic alkalosis can reduce ventilatory drive rather than guarantee adequate respiration.",
+        "The acid-base disturbance may occur after repeated loss of gastric contents regardless of bleeding.",
+        "RCH emphasizes waiting for serum bicarbonate normalization because metabolic alkalosis in pyloric stenosis increases the risk of postoperative hypoventilation and apnea. The surgical and anesthesia teams decide timing after correction.",
+        "Establishing IV access alone does not complete preoperative stabilization. Hydration, electrolytes and acid-base status need review."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Pyloric_stenosis/"
+    },
+    {
+      "id": "CH-M06-20261228-112",
+      "difficulty": "Easy",
+      "objective": "pyloric stenosis ongoing profuse vomiting despite feeds stopped NG decompression",
+      "key": "D",
+      "stem": "An infant with pyloric stenosis has feeds withheld under the prescribed preoperative plan, but profuse vomiting continues. What additional intervention may the clinician prescribe according to the RCH guideline?",
+      "options": [
+        "Encourage larger oral feeds to empty the stomach",
+        "Resume formula to measure the severity of vomiting",
+        "Withhold assessment until surgery begins",
+        "Nasogastric tube drainage to decompress the stomach"
+      ],
+      "rationales": [
+        "More oral feeds may worsen vomiting when gastric outlet obstruction persists.",
+        "Resuming feeds solely to demonstrate vomiting does not follow the preoperative management plan.",
+        "Ongoing vomiting can contribute to aspiration risk and further fluid losses and needs review.",
+        "RCH recommends considering a nasogastric tube when profuse vomiting continues despite stopping feeds. Insert and manage it according to the authorized pediatric plan."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Pyloric_stenosis/"
+    },
+    {
+      "id": "CH-M06-20261228-113",
+      "difficulty": "Difficult",
+      "objective": "blunt abdominal grade IV solid organ restricted activity six weeks RCH",
+      "key": "A",
+      "stem": "A clinically stable school-age child treated for a grade IV blunt solid-organ abdominal injury is ready for discharge. The surgical team uses the RCH injury-grade discharge protocol. What activity restriction should be reinforced, unless the specialist gives an individualized alternative?",
+      "options": [
+        "Restricted activity for six weeks according to the grade IV protocol",
+        "Return to contact sports the day after discharge if pain-free",
+        "Restricted activity only until the first normal school day",
+        "No activity restriction once blood pressure is stable"
+      ],
+      "rationales": [
+        "RCH's grade-based solid-organ injury protocol specifies a six-week restricted activity period for grade IV injury. This supports healing and reduces risk of reinjury. The treating team provides the exact limits and follow-up.",
+        "Pain relief does not establish that an injured solid organ is safe for contact activity.",
+        "Return to school and return to unrestricted physical activity are separate decisions.",
+        "Hemodynamic stability is important for acute management but does not establish completion of tissue healing."
+      ],
+      "source": "https://www.rch.org.au/uploadedFiles/Main/Content/trauma-service/Solid%20Organ%20%28Abdominal%29%20Injury.pdf#page=6"
+    },
+    {
+      "id": "CH-M06-20261228-114",
+      "difficulty": "Medium",
+      "objective": "blunt abdominal stable grade I–III repeat Hb 6–12h specific protocol",
+      "key": "B",
+      "stem": "A child with a grade II blunt abdominal solid-organ injury is clinically stable on the surgical ward. Under the RCH protocol, what planned blood count monitoring is indicated after admission, in addition to vital signs and clinical reassessment?",
+      "options": [
+        "Repeat hemoglobin only if the child develops visible external bleeding",
+        "Repeat the full blood examination including hemoglobin at six to twelve hours after admission",
+        "Wait for the next outpatient appointment before rechecking hemoglobin",
+        "Use the child's reported pain score as a substitute for hemoglobin monitoring"
+      ],
+      "rationales": [
+        "Internal bleeding can occur without visible external blood loss, so planned monitoring is relevant.",
+        "For grade I to III injuries, RCH specifies repeating the full blood examination including hemoglobin six to twelve hours after admission or sooner if clinically indicated. Observe circulation and symptoms between tests.",
+        "Deferring all testing to outpatient review may miss changes during early observation.",
+        "A pain score helps assess comfort but does not measure blood loss or hemoglobin concentration."
+      ],
+      "source": "https://www.rch.org.au/uploadedFiles/Main/Content/trauma-service/Solid%20Organ%20%28Abdominal%29%20Injury.pdf#page=6"
+    },
+    {
+      "id": "CH-M06-20261228-115",
+      "difficulty": "Difficult",
+      "objective": "suspected torsion negative Doppler cannot exclude urgent surgical assessment",
+      "key": "C",
+      "stem": "An adolescent has sudden severe unilateral scrotal pain and the surgical team has been alerted. A preliminary Doppler ultrasound does not demonstrate definite loss of blood flow, but the clinician cannot confidently exclude testicular torsion. What action is safest?",
+      "options": [
+        "Cancel surgical assessment because negative Doppler always excludes torsion",
+        "Arrange repeat routine ultrasound in several days before seeking surgical advice",
+        "Continue urgent surgical assessment because a nondiagnostic or negative ultrasound may occur in torsion",
+        "Use the absence of fever to exclude torsion and allow routine discharge"
+      ],
+      "rationales": [
+        "Ultrasound findings can be nonspecific and a negative result has occurred in cases of testicular torsion.",
+        "Waiting for delayed repeat imaging when torsion remains possible can compromise testicular viability.",
+        "RCH emphasizes urgent surgical review when torsion is suspected or cannot be confidently excluded. Investigations must not delay definitive assessment.",
+        "Fever is not required for torsion, so its absence does not make discharge safe."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Acute_Scrotal_Pain_or_Swelling/"
+    },
+    {
+      "id": "CH-M06-20261228-116",
+      "difficulty": "Easy",
+      "objective": "mumps orchitis days after parotitis",
+      "key": "D",
+      "stem": "An adolescent recently had clinically suspected mumps with parotid swelling. Five days later the adolescent develops scrotal pain and swelling. Alongside urgent assessment for torsion and other causes, which complication should be considered?",
+      "options": [
+        "Acute otitis externa",
+        "A displaced forearm fracture",
+        "Chronic eczema",
+        "Mumps-associated orchitis"
+      ],
+      "rationales": [
+        "External ear inflammation does not explain the new testicular symptoms following parotitis.",
+        "A forearm fracture is unrelated to the described clinical pattern.",
+        "Eczema does not establish a cause of acute scrotal pain after mumps.",
+        "RCH notes that mumps orchitis may occur four to six days after parotitis. This possibility does not replace urgent assessment for time-critical causes such as torsion."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Acute_Scrotal_Pain_or_Swelling/"
+    },
+    {
+      "id": "CH-M06-20261228-117",
+      "difficulty": "Medium",
+      "objective": "testicular appendage torsion conservative only after true torsion excluded",
+      "key": "A",
+      "stem": "A boy presents with acute scrotal pain. A clinician considers torsion of the testicular appendage, but testicular torsion cannot yet be confidently excluded. Which management principle is appropriate?",
+      "options": [
+        "Obtain urgent surgical assessment before relying on conservative care",
+        "Treat with simple analgesia alone because appendage torsion is always harmless",
+        "Wait for the pain to resolve before requesting a review",
+        "Arrange a routine outpatient examination even if testicular torsion remains possible"
+      ],
+      "rationales": [
+        "Torsion of a testicular appendage may be difficult to distinguish from true testicular torsion. RCH recommends surgical assessment or exploration when testicular torsion cannot be excluded.",
+        "Conservative pain management may be suitable after the diagnosis is established and true testicular torsion has been excluded. It is not safe to assume this before assessment.",
+        "Waiting may delay treatment of a time-critical cause of scrotal pain.",
+        "Routine outpatient review is inappropriate when testicular torsion remains a possibility."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Acute_Scrotal_Pain_or_Swelling/"
+    },
+    {
+      "id": "CH-M06-20261228-118",
+      "difficulty": "Easy",
+      "objective": "normal urine does not exclude epididymo-orchitis",
+      "key": "B",
+      "stem": "An adolescent is being assessed after a clinician has addressed the possibility of testicular torsion. Epididymo-orchitis remains a possible diagnosis, but the initial urine test is normal. Which interpretation is appropriate?",
+      "options": [
+        "Normal urine establishes that inflammation of the epididymis cannot be present",
+        "A normal urine result does not by itself exclude epididymo-orchitis",
+        "The urine result alone determines whether all scrotal symptoms are harmless",
+        "A normal urine result proves that antibiotic treatment is always necessary"
+      ],
+      "rationales": [
+        "Epididymo-orchitis can occur without abnormal urine findings, particularly with nonbacterial causes.",
+        "RCH states that a normal urine result does not exclude epididymo-orchitis. The team considers the complete history, examination and appropriate tests.",
+        "The significance of acute scrotal symptoms depends on the clinical assessment and differential diagnosis rather than one urine result.",
+        "A normal urine result does not establish bacterial infection or justify medication by itself."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Acute_Scrotal_Pain_or_Swelling/"
+    },
+    {
+      "id": "CH-M06-20261228-119",
+      "difficulty": "Easy",
+      "objective": "pediatric thermal burn cling film lengthwise not circumferential",
+      "key": "C",
+      "stem": "After immediate cooling and assessment of a child's uncomplicated thermal limb burn, a nurse prepares temporary plastic film coverage according to the RCH first-aid guideline. What placement is appropriate?",
+      "options": [
+        "Wind film tightly around the entire limb to prevent swelling",
+        "Apply it with tension around joints to immobilize the limb",
+        "Lay film lengthwise along the burn without circumferential wrapping",
+        "Place adhesive tape directly over the injured skin to secure the film"
+      ],
+      "rationales": [
+        "Circumferential wrapping can constrict an injured limb as swelling develops.",
+        "Plastic film is not an immobilization method and should not compress injured tissue.",
+        "RCH specifies placing suitable cling film lengthwise along the burn rather than wrapping circumferentially. Assess circulation and use the approved dressing plan. This material is not suitable for facial or chemical burns.",
+        "Adhesive directly on damaged skin may cause further trauma during removal."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Burns/"
+    },
+    {
+      "id": "CH-M06-20261228-120",
+      "difficulty": "Difficult",
+      "objective": "pediatric burn cooling pause hypothermia/distress then resume appropriate",
+      "key": "D",
+      "stem": "A young child with a thermal burn is receiving recommended cool-running-water first aid under clinical supervision. The child begins to develop hypothermia and marked distress before the full cooling period is completed. Which response is supported by RCH?",
+      "options": [
+        "Continue cooling the entire child without interruption regardless of temperature",
+        "Replace cool water with ice to finish burn cooling more quickly",
+        "Stop all burn care permanently because cooling could not be completed at once",
+        "Pause cooling to address hypothermia or significant distress and resume when clinically appropriate, considering sequential cooling of smaller areas"
+      ],
+      "rationales": [
+        "Children are susceptible to heat loss, and unchecked hypothermia introduces additional risk.",
+        "Ice can damage tissue and RCH advises against applying it to burns.",
+        "Cooling may be interrupted for safety without abandoning the overall burn-care and assessment plan.",
+        "RCH allows pausing burn cooling to prevent hypothermia or address significant distress, then continuing when clinically safe. Cooling smaller areas sequentially may also limit body heat loss. Maintain overall warmth and prioritize trauma and airway care."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Burns/"
+    }
+  ]
+}
