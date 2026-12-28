@@ -65,7 +65,7 @@
   let robots=head.querySelector('meta[name="robots"]');
   if(selection.id==='ssc'||pending||privateView||privateReader){if(!robots){robots=d.createElement('meta');robots.name='robots';head.append(robots);}robots.content='noindex, follow';}
   const desc=head.querySelector('meta[name="description"]');
-  if(desc&&selection.id==='ssc')desc.content=pending?'Explore upcoming SSC exam preparation on SarkariPe. SSC study resources are being prepared.':'Practice the initial SSC arithmetic question bank on SarkariPe. Full SSC mocks are not yet published.';
+  if(desc&&selection.id==='ssc')desc.content=pending?'Explore upcoming SSC exam preparation on SarkariPe. SSC study resources are being prepared.':'Prepare for SSC exams on SarkariPe. Browse reviewed practice questions and currently published mock tests.';
   else if(desc&&selection.id==='all')desc.content='Choose your SarkariPe exam workspace. Free NORCET and Staff Nurse practice and initial SSC arithmetic questions.';
  }
  function boot(entry){
@@ -83,6 +83,12 @@
     destination.search=url.search;destination.hash=url.hash;
    }else{
     destination.search=new URL(href(selection.id,selection.view),url).search;
+    // Preserve only safe SSC detail-route identifiers when changing entry pages.
+    // The catalog and local attempt registry independently validate their exact IDs.
+    if(selection.id==='ssc'){
+     const keys=selection.view==='mocks'?['series','mock','attempt']:selection.view==='library'?['chapter','topic']:[];
+     for(const key of keys){const value=p.get(key);if(p.getAll(key).length===1&&typeof value==='string'&&/^[a-z0-9][a-z0-9-]{0,199}$/i.test(value))destination.searchParams.set(key,value)}
+    }
     if(p.has('build'))destination.searchParams.set('build',p.get('build'));
    }
    global.location.replace(destination.href);
