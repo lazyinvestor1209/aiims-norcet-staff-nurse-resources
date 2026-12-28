@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM11-021",
+    "d": "E",
+    "chapter": "Communicable-and-Tropical-Diseases",
+    "topic": "Visual acuity for malaria RDT reader",
+    "stem": "A health worker has difficulty seeing the faint lines on a malaria rapid diagnostic test cassette even in good lighting. Which quality measure should be addressed before the worker interprets tests independently?",
+    "opts": [
+      "Provide appropriate visual acuity assessment and correction if needed.",
+      "Extend the reading time beyond the manufacturer’s window.",
+      "Increase the blood volume beyond the manufacturer's stated amount.",
+      "Ask the worker to classify any faint lines as negative."
+    ],
+    "rationales": [
+      "WHO specifically emphasizes normal or corrected visual acuity among people reading malaria RDTs, since even faint lines can indicate a positive test.",
+      "Reading the cassette late can give an invalid interpretation and does not compensate for difficulty seeing the line.",
+      "Altering the specified sample volume may impair the test's performance.",
+      "A faint line must be interpreted under the product instructions, rather than automatically called negative."
+    ],
+    "src": "https://www.who.int/news/item/31-03-2025-who-information-notice-for-users-of-malaria-ivds-2025-1"
+  },
+  {
+    "id": "NM11-022",
+    "d": "M",
+    "chapter": "Renal-and-Urinary-System",
+    "topic": "Renal function assessment in men with LUTS and palpable bladder",
+    "stem": "A man is being assessed for lower urinary tract symptoms. He reports recurrent urinary tract infections and the clinician detects a palpable bladder after attempted voiding. Which additional initial investigation is especially appropriate when renal impairment is suspected?",
+    "opts": [
+      "Serum creatinine with estimated glomerular filtration rate.",
+      "Serum prostate-specific antigen as a substitute for renal function assessment.",
+      "Urine dipstick alone as a substitute for estimating renal function.",
+      "Serum calcium and phosphate as the only renal evaluation."
+    ],
+    "rationales": [
+      "A palpable bladder and recurrent infection can raise concern about obstruction and impaired kidney function. NICE recommends creatinine and eGFR when renal impairment is suspected in men presenting with LUTS.",
+      "PSA can be discussed for appropriate prostate-related indications but does not measure filtration function.",
+      "Urinalysis is valuable in LUTS assessment, yet does not substitute for serum creatinine and eGFR when impaired filtration is suspected.",
+      "Calcium and phosphate may be relevant in defined renal conditions, but these alone do not assess filtration."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg97/chapter/Recommendations"
+  },
+  {
+    "id": "NM11-023",
+    "d": "M",
+    "chapter": "Professional-Ethics-Law-and-Informatics",
+    "topic": "Anticoagulant formulation concerns and care planning",
+    "stem": "A patient being treated for venous thromboembolism avoids animal-derived ingredients for religious reasons. The planned anticoagulant is a heparin product. Which nursing response supports a safe informed treatment decision?",
+    "opts": [
+      "Explain that heparins can be animal-derived and coordinate a prompt prescriber-pharmacist discussion.",
+      "Switch to apixaban independently because oral anticoagulants contain no animal-derived ingredients.",
+      "Replace the prescribed heparin with a vitamin supplement acceptable to the patient.",
+      "Advise the patient to omit treatment while researching a preferred formulation."
+    ],
+    "rationales": [
+      "Some heparins are animal-derived and some oral anticoagulant formulations contain lactose from cow's milk. Prompt medication review can respect beliefs without unsafe interruption of essential treatment.",
+      "The anticoagulant choice depends on clinical indications and the specific formulation. Nurses should not switch independently, and the stated rule about all oral formulations is false.",
+      "Vitamin supplements do not provide equivalent therapeutic anticoagulation.",
+      "Omitting anticoagulation without a safe coordinated plan risks serious complications from VTE."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng158/chapter/Recommendations"
+  },
+  {
+    "id": "NM11-024",
+    "d": "M",
+    "chapter": "Cardiovascular-System",
+    "topic": "Avoid automatically duplicating anticoagulation for VTE prevention during ACS treatment",
+    "stem": "An admitted patient with acute coronary syndrome is already receiving a prescribed therapeutic anticoagulant. A general admission checklist also lists prophylactic-dose anticoagulation for prevention of hospital-acquired VTE. What should the nurse verify before administration?",
+    "opts": [
+      "Clarify the checklist because additional VTE prophylaxis is not usually needed during ACS anticoagulation.",
+      "Give the prophylactic dose as well because the two drugs address different diagnoses.",
+      "Withhold the ACS treatment and use only the lower prophylactic dose.",
+      "Reduce both ordered doses by half to combine the regimens."
+    ],
+    "rationales": [
+      "NICE advises that people receiving anticoagulant drugs as part of ACS treatment do not usually require additional VTE prophylaxis. Clarification avoids unintended duplicate anticoagulation and bleeding.",
+      "Different indications do not mean overlapping anticoagulant effects are safe or needed.",
+      "The ACS regimen is therapeutic; substituting a prophylactic dose without an order could compromise treatment.",
+      "Independent dose reduction does not provide an evidence-based or authorized strategy."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng89/chapter/recommendations"
+  },
+  {
+    "id": "NM11-025",
+    "d": "M",
+    "chapter": "Mental-Health-Nursing",
+    "topic": "Depression persistent after treatment barrier resolution",
+    "stem": "A patient with depression has been receiving treatment for an adequate period. Earlier adherence and practical obstacles have been assessed, addressed and allowed adequate time to improve. Symptoms remain unchanged. Before selecting further treatment, what assessment should the nurse facilitate?",
+    "opts": [
+      "Review the diagnosis and look for coexisting conditions that may limit treatment response.",
+      "Review adherence alone again and postpone any wider diagnostic assessment.",
+      "Assess only antidepressant adverse effects while assuming the initial diagnosis is correct.",
+      "Base the treatment decision solely on the previous depression symptom score."
+    ],
+    "rationales": [
+      "NICE recommends reviewing the diagnosis and possible alternative or coexisting conditions if depression has not responded after identified problems were addressed and sufficient time allowed. This can clarify the best next treatment.",
+      "Adherence is important but has already been addressed; a wider clinical review is now indicated.",
+      "Adverse-effect review is useful but cannot substitute for assessing an alternative or coexisting condition.",
+      "Symptom scores help follow progress but do not explain all causes of nonresponse."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng222/resources/depression-in-adults-treatment-and-management-pdf-66143832307909#page=66"
+  },
+  {
+    "id": "NM11-026",
+    "d": "E",
+    "chapter": "Obstetric-and-Midwifery-Nursing",
+    "topic": "Increased need for analgesia in perineal wound assessment",
+    "stem": "At a postnatal visit a woman says that she requires pain relief more often than she did earlier in the week after a sutured perineal tear. What should the midwife do during wound-healing review?",
+    "opts": [
+      "Assess the increased pain-relief requirement and offer further wound examination as indicated.",
+      "Record it as expected recovery without asking about the pain pattern.",
+      "Review only the amount of vaginal bleeding and omit perineal assessment.",
+      "Wait until the routine six-week visit before assessing new discomfort."
+    ],
+    "rationales": [
+      "An increasing requirement for analgesia is one of the concerns NICE specifies when assessing perineal healing. The midwife should assess pain and other symptoms and arrange examination or urgent review when indicated.",
+      "Recovery pain varies, but increased medication need is a sign worth assessing, rather than dismissing it.",
+      "Lochia assessment is important but cannot replace assessment of the perineal wound.",
+      "A new or worsening symptom should be evaluated at the current visit. Waiting could delay treatment of a complication."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng194/resources/postnatal-care-pdf-66142082148037#page=18"
+  },
+  {
+    "id": "NM11-027",
+    "d": "M",
+    "chapter": "Oncology-and-Palliative-Care",
+    "topic": "Persistent penile lesion after STI treatment cancer referral",
+    "stem": "A man completed the clinician-directed treatment for a confirmed sexually transmitted infection. A penile lesion persists despite appropriate therapy. According to NICE suspected cancer guidance, what follow-up should the nurse encourage?",
+    "opts": [
+      "Prompt assessment through an appropriate suspected penile cancer referral pathway.",
+      "Repeat the same STI treatment automatically without examining the persistent lesion.",
+      "Arrange a routine follow-up only if new urinary symptoms develop.",
+      "Consider the lesion resolved because the antimicrobial course has finished."
+    ],
+    "rationales": [
+      "A persistent penile lesion after STI treatment meets a criterion for consideration of suspected cancer referral. A thorough assessment is needed; it does not mean the patient definitely has cancer.",
+      "Repeated empirical antimicrobial treatment without reassessing a persistent lesion may delay diagnosis.",
+      "Absence of urinary symptoms does not remove concern associated with persistence of the lesion.",
+      "Completion of medication does not establish lesion resolution."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer"
+  },
+  {
+    "id": "NM11-028",
+    "d": "M",
+    "chapter": "Obstetric-and-Midwifery-Nursing",
+    "topic": "Ketonuria without diabetes during labour fluid management",
+    "stem": "During labour, urine ketones are detected in a woman without diabetes. Her clinical hydration status is satisfactory, she is drinking to thirst, and no other indication for prescribed fluid therapy has been identified. What does NICE NG235 advise?",
+    "opts": [
+      "Do not routinely give additional oral or intravenous fluids solely to treat the ketonuria.",
+      "Give an intravenous fluid bolus solely to normalize the urine dipstick.",
+      "Ask her to drink a fixed additional volume regardless of thirst or fluid balance.",
+      "Withhold all fluids until the urine ketones become negative."
+    ],
+    "rationales": [
+      "NICE advises against routinely giving oral or IV fluids solely for ketonuria in labour when diabetes is absent. Fluid care still depends on clinical hydration, ongoing intake and output, and maternal condition.",
+      "The test by itself is not an indication for a fluid bolus in this scenario. Excess fluid can contribute to peripartum hyponatraemia.",
+      "A rigid additional oral intake target may cause excessive intake and ignores individual clinical needs.",
+      "The recommendation does not mean stopping normal oral intake; drinking to thirst remains appropriate when safe."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng235/resources/intrapartum-care-pdf-66143897812933#page=52"
+  },
+  {
+    "id": "NM11-029",
+    "d": "D",
+    "chapter": "Nursing-Research-and-Statistics",
+    "topic": "Vaccine adverse event reporting rate with proxy denominator",
+    "stem": "A surveillance unit has received 45 reports of a suspected post-vaccination event. It knows that 300,000 doses were distributed but does not know exactly how many were administered. What is an appropriate descriptive calculation and interpretation?",
+    "opts": [
+      "15 reports per 100,000 doses distributed; not a verified incidence rate.",
+      "15 confirmed adverse reactions per 100,000 doses administered.",
+      "150 reports per 100,000 doses distributed; directly comparable to incidence.",
+      "45 confirmed cases per 100,000 vaccinated individuals."
+    ],
+    "rationales": [
+      "The arithmetic is 45 divided by 300,000 multiplied by 100,000, or 15. Distributed doses can be a proxy denominator, but administration counts may differ and suspected reports do not establish incidence or causation.",
+      "The calculation produces 15 reports per 100,000 distributed doses, but the numerator is not confirmed reactions and the administered denominator is unknown.",
+      "150 is ten times the arithmetic result. A report-based measure also cannot be assumed equivalent to incidence.",
+      "Neither the number of vaccinated individuals nor the number of confirmed cases is established."
+    ],
+    "src": "https://www.cdc.gov/field-epi-manual/php/chapters/describing-epi-data.html"
+  },
+  {
+    "id": "NM11-030",
+    "d": "E",
+    "chapter": "Communicable-and-Tropical-Diseases",
+    "topic": "Correct blood transfer into malaria RDT cassette",
+    "stem": "A malaria rapid diagnostic test has a manufacturer-supplied blood transfer device. During training the worker only partly fills it and leaves some collected blood inside after applying the sample. Which correction is supported by WHO?",
+    "opts": [
+      "Fill the device and dispense the full indicated blood volume according to the instructions.",
+      "Add an extra drop of buffer to replace missing blood.",
+      "Transfer only half of the indicated volume to prevent a faint test line.",
+      "Use an unmarked substitute dropper and estimate the amount."
+    ],
+    "rationales": [
+      "The WHO safety notice emphasizes completely filling and completely dispensing the specimen transfer device, in line with the product's instructions, to help ensure sufficient blood enters the test.",
+      "Extra buffer does not replace the blood containing parasite antigen and can alter the validated test conditions.",
+      "A partly delivered specimen can compromise detection, including increasing the likelihood of a false-negative result.",
+      "Estimating sample amount with an unmarked device undermines correct standardized dosing."
+    ],
+    "src": "https://www.who.int/news/item/31-03-2025-who-information-notice-for-users-of-malaria-ivds-2025-1"
+  }
+]
