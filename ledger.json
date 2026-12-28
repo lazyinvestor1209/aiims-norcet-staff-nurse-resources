@@ -175,6 +175,40 @@
       ],
       "trigger": "recover"
     },
+    "reel-2026-12-28-22": {
+      "asset_sha256": {
+        "cover.jpg": "ef21909c7b2c34329912ab9da61777876046876854dc9f7c64e03cc8d1ea0a16",
+        "reel.mp4": "7290c9258a32497628c3df3c1779f49b95a93963def96639df9b982c97565daf"
+      },
+      "caption": "Nursing concept revision | How the CNS is protected\n\n1. Start with bone: The skull surrounds the brain. Vertebrae form the bony protection around the spinal cord.\n2. The tough outer layer: The dura is a strong outer membrane around the brain and spinal cord.\n3. The middle layer: The arachnoid sits inside the dura and has delicate web-like strands.\n4. Fluid beneath the arachnoid: Cerebrospinal fluid occupies the space beneath the arachnoid and above the pia.\n5. The inner covering: The thin pia follows the surface of the brain and spinal cord closely.\n\nEducational source: NIH/NCI SEER\nhttps://training.seer.cancer.gov/anatomy/nervous/organization/cns.html\n\nSave and share with a study friend. Follow @sarkaripe.nursing. Free practice: sarkaripe.pages.dev (link in bio).\n#NORCET #NursingConcepts #StaffNurse #SarkariPeNursing",
+      "concept_id": "reel-concept-cns-protection-v1",
+      "concept_reel_id": "reel-concept-cns-protection-v1",
+      "content_generation": {
+        "origin": "verified-bank",
+        "reason": "Gemini network unavailable"
+      },
+      "content_mode": "concept_reel",
+      "evidence": [
+        {
+          "duration_seconds": 50,
+          "links": [
+            "https://training.seer.cancer.gov/anatomy/nervous/organization/cns.html"
+          ],
+          "source": "NIH/NCI SEER"
+        }
+      ],
+      "github_run_id": "52337302511",
+      "local_date": "2026-12-28",
+      "nominal_ist": "22:00",
+      "nominal_slot": false,
+      "owner_comment_id": 8156930763,
+      "permalink_verified": false,
+      "questions": [],
+      "status": "reserved",
+      "stems": [],
+      "topic": "How the CNS is protected",
+      "trigger": "recover"
+    },
     "reel-test-2026-12-28": {
       "asset_sha256": {
         "cover.jpg": "599a31b53f4ef0fdfeeed8bb82cba058872d230a92fa108e65331ae7a940d5ba",
