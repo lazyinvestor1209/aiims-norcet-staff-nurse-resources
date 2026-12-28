@@ -1,0 +1,212 @@
+[
+  {
+    "id": "CHN-M05-20261228-101",
+    "difficulty": "Easy",
+    "key": "A",
+    "objective": "Mercury spill avoidance",
+    "stem": "A household mercury thermometer breaks on the floor. What is an important instruction while arranging appropriate specialist cleanup guidance?",
+    "options": [
+      "Do not vacuum or sweep the spill; keep others away",
+      "Vacuum the spill immediately with a household machine",
+      "Sweep the droplets into the room's corners",
+      "Allow children to help collect the broken pieces"
+    ],
+    "rationales": [
+      "Vacuuming or sweeping can spread mercury contamination. Keep occupants away and obtain appropriate hazardous cleanup advice.",
+      "A vacuum can disperse mercury and contaminate the machine.",
+      "Sweeping can break up and spread droplets.",
+      "Children should be kept away from hazardous mercury and broken glass."
+    ],
+    "source": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P10046FP.TXT",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-102",
+    "difficulty": "Medium",
+    "key": "B",
+    "objective": "Mercury-free thermometer choice",
+    "stem": "A village health worker is replacing old household thermometers that contain mercury. Which choice addresses the risk of future mercury release when a device breaks?",
+    "options": [
+      "Buy another mercury thermometer because it is familiar",
+      "Use a suitable mercury-free thermometer for the intended measurement",
+      "Keep mercury thermometers and place them where children can reach them",
+      "Use a broken mercury thermometer until a replacement is needed"
+    ],
+    "rationales": [
+      "This preserves the same hazardous material in the home.",
+      "A suitable mercury-free thermometer removes the source of a possible mercury spill for that device. Use and disposal should follow appropriate instructions.",
+      "Easy child access increases the risk of breakage and exposure.",
+      "A damaged device is unsafe and may not provide a correct measurement."
+    ],
+    "source": "https://www.epa.gov/mercury/mercury-thermometers",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-103",
+    "difficulty": "Difficult",
+    "key": "C",
+    "objective": "Arsenic water use separation",
+    "stem": "A village has a limited supply of low-arsenic water verified as suitable for consumption, and a second source with elevated arsenic but no other identified hazards for non-ingestion use. Which water allocation advice best reduces arsenic exposure while preserving the safe supply?",
+    "options": [
+      "Use the elevated-arsenic source to cook rice and reserve safe water for drinking only",
+      "Use the low-arsenic source for washing clothes and use the elevated-arsenic source for food",
+      "Reserve safe low-arsenic water for drinking, cooking and other food-related uses; follow local guidance for non-ingestion uses of the other adequately assessed source",
+      "Mix the sources in unknown quantities and assume the result is safe"
+    ],
+    "rationales": [
+      "Cooking can transfer arsenic from water into food.",
+      "This reverses the priorities and leaves exposure through food.",
+      "The important exposure routes include drinking and food preparation. Some non-ingestion uses may be possible if other hazards are excluded and local authorities confirm suitability.",
+      "Unknown mixing does not establish the resulting chemical or microbial safety."
+    ],
+    "source": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/arsenic-background-document.pdf#page=17",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-104",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "Household chemical container safety",
+    "stem": "A caregiver stores a household cleaning chemical in an empty soft-drink bottle. Which safer practice should the community nurse recommend?",
+    "options": [
+      "Keep it in the drinks bottle if the cap is closed",
+      "Use a juice bottle and store it beside other drinks",
+      "Remove all labels to avoid confusing the child",
+      "Store chemicals in their original labeled suitable container away from children"
+    ],
+    "rationales": [
+      "A closed drink bottle can still be mistaken for something safe to consume.",
+      "Using another drink container preserves the risk of accidental ingestion.",
+      "Clear labeling supports safe identification and should not be removed.",
+      "Original suitable packaging preserves product identity and helps avoid dangerous confusion with food or drink."
+    ],
+    "source": "https://iris.who.int/bitstream/handle/10665/104772/9789241506823_Module-9_eng.pdf?isAllowed=y&sequence=11#page=67",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-105",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "Poison information for emergency care",
+    "stem": "A family is arranging urgent help after a suspected accidental ingestion of a chemical. They know the product but are unsure what information is useful. Which advice should the nurse give?",
+    "options": [
+      "Tell the emergency or poison service the exact product name and label information if available without delaying care",
+      "Wait to identify the entire composition before seeking any help",
+      "Describe it only as a harmless household liquid",
+      "Throw away the label and report the colour of the bottle alone"
+    ],
+    "rationales": [
+      "The product identity helps qualified professionals assess risk and determine appropriate care. Immediate emergency assistance must not be delayed to gather information.",
+      "Waiting can postpone urgent assessment and treatment.",
+      "A household product can still cause serious poisoning.",
+      "Colour is not a reliable identifier, so retain available product details for professionals."
+    ],
+    "source": "https://cdn.who.int/media/docs/default-source/chemical-safety/intox/soundmanagementpesticides_resourcetool.pdf#page=157",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-106",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Child-resistant packaging",
+    "stem": "A caregiver asks what type of medicine container can help reduce accidental poisoning risk in a home with young children. Which advice is appropriate?",
+    "options": [
+      "Use containers designed to open very easily",
+      "Choose suitable child-resistant packaging and still keep medicines locked out of reach",
+      "Use open bowls on a low table",
+      "Use unlabelled containers that children cannot recognize"
+    ],
+    "rationales": [
+      "Very easy access can increase the chance of accidental ingestion.",
+      "Child-resistant packaging adds a protective barrier but does not replace secure inaccessible storage.",
+      "Open containers provide no protection from children.",
+      "Unlabelled containers increase the risk of confusion and accidental use."
+    ],
+    "source": "https://iris.who.int/bitstream/handle/10665/104772/9789241506823_Module-9_eng.pdf?isAllowed=y&sequence=11#page=67",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-107",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "Chemical safety during household tasks",
+    "stem": "A caregiver usually locks cleaning products away but sometimes leaves an open container on a low surface while answering the door during cleaning. A toddler is in the house. What advice addresses this remaining risk?",
+    "options": [
+      "Leave the product for only a few minutes because storage is usually safe",
+      "Ask the toddler not to touch the open container",
+      "Secure the chemical whenever the caregiver must leave it, even briefly, and return it to safe storage after use",
+      "Keep the toddler in the same area so the chemical stays visible"
+    ],
+    "rationales": [
+      "A poisoning exposure can occur quickly during a brief unsupervised period.",
+      "Young children cannot reliably follow such safety warnings.",
+      "Secure handling during active use is important because hazardous materials may be outside their usual locked storage.",
+      "Visibility does not make an accessible chemical safe for a toddler."
+    ],
+    "source": "https://iris.who.int/bitstream/handle/10665/104772/9789241506823_Module-9_eng.pdf?isAllowed=y&sequence=11#page=67",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-108",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "Childcare toothbrush sharing",
+    "stem": "A community nurse introduces supervised toothbrushing in a child-care centre. Which practice should be followed?",
+    "options": [
+      "Allow children to borrow a brush if their own is missing",
+      "Use one toothbrush for the whole group",
+      "Exchange toothbrushes between children after rinsing with water",
+      "Provide and use an individual toothbrush for each child without sharing"
+    ],
+    "rationales": [
+      "Borrowing a used toothbrush can transfer saliva or other contamination.",
+      "A shared toothbrush is not appropriate for individual oral hygiene.",
+      "Rinsing does not make a used toothbrush suitable for another child.",
+      "Individual use avoids transferring material from one child's mouth to another's."
+    ],
+    "source": "https://stacks.cdc.gov/view/cdc/23148/cdc_23148_DS1.pdf#page=59",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-109",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "Childcare toothbrush storage",
+    "stem": "After supervised toothbrushing, staff place all the wet brushes together in one container so the heads touch. What storage improvement is appropriate?",
+    "options": [
+      "Store the brushes individually separated so they can air-dry without their heads touching",
+      "Keep all wet brushes tightly packed in a sealed bag",
+      "Place the brushes together in standing water",
+      "Keep the used brush heads touching to reduce the storage space"
+    ],
+    "rationales": [
+      "Separation reduces contact between individual brushes and air-drying helps keep them from remaining unnecessarily wet.",
+      "A sealed wet environment can retain moisture and does not prevent brush contact.",
+      "Standing water can share contamination between brushes.",
+      "Contact between used brush heads can transfer material from one brush to another."
+    ],
+    "source": "https://stacks.cdc.gov/view/cdc/23148/cdc_23148_DS1.pdf#page=59",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-110",
+    "difficulty": "Difficult",
+    "key": "B",
+    "objective": "National poison centre role",
+    "stem": "An emergency team is managing a suspected poisoning involving an unfamiliar household product. The patient needs ongoing urgent clinical care, while the clinician also requires expert information about the exposure. Which arrangement best uses India's National Poisons Information Centre?",
+    "options": [
+      "Pause patient assessment until the centre responds",
+      "Continue urgent clinical care and seek round-the-clock expert toxicology advice through the centre in parallel",
+      "Refer all poisoning patients to a distant poison centre before stabilizing them",
+      "Use the centre only for routine statistics after patient discharge"
+    ],
+    "rationales": [
+      "Immediate clinical assessment and stabilization must not be delayed while requesting expert information.",
+      "The AIIMS National Poisons Information Centre provides round-the-clock guidance to professionals and the public. It supports clinical decision-making while local emergency care continues.",
+      "Expert advice does not require every patient to travel to the centre.",
+      "The centre provides clinical and preventive poison information, not only retrospective statistics."
+    ],
+    "source": "https://aiims.edu/index.php/en/2020-01-23-09-22-24/about-npic",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  }
+]
