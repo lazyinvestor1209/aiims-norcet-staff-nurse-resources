@@ -165,3 +165,14 @@ assert.equal(noteVideoTarget(shortRecall,'Nursing-Foundations'),'./?doc=Chapters
 assert.equal(noteVideoTarget({...shortRecall,kind:'mcq'},'Nursing-Foundations'),'./?doc=Chapters%2FNursing-Foundations%2FMCQs%2F#reader-video-kSAEfbEuA_8');
 assert.equal(noteVideoTarget({...shortRecall,kind:'theory'},'Nursing-Foundations'),'#reader-video-kSAEfbEuA_8');
 assert.equal(noteVideoTarget({id:'invalid',kind:'mcq'},'Nursing-Foundations'),null);
+
+// Actual current video creators are distinct from the coaching-priority badge.
+assert.equal(videoCreatorLabel({id:'td6n7bkBW1I'}),'Adda247 Nursing');
+assert.equal(videoProviderBadge({id:'NnU_veHD0sQ'}),'PW Nursing College Prep');
+assert.equal(videoCreatorLabel({id:'sOhLGY0_j2I'}),'360 Degree Classes');
+assert.equal(videoProviderBadge({id:'sOhLGY0_j2I'}),'');
+assert.equal(videoCreatorLabel({id:'sOFqYK2Id9w'}),'ASHA Samvad MP');
+assert.equal(videoCreatorLabel({id:'UVKl8uX6vUA'}),'Level Up RN');
+assert.equal(videoProviderBadge({id:'UVKl8uX6vUA'}),'');
+assert.equal(videoCreatorLabel({id:'unknown0000',title:'Adda247 Nursing'}),'YouTube');
+assert(videoRank({id:'td6n7bkBW1I',title:'FON theory'})>videoRank({id:'UVKl8uX6vUA',title:'FON theory'}));
