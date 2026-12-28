@@ -1,0 +1,151 @@
+{
+  "status": "Evidence-only key-preserving precision refinements to round-three owner and worker candidates. Independent reviewed all20 clinical keys; no scoring or activation.",
+  "previousOwnerR3Blob": "2149c4b114b73e49d84620fbf6b657cdd1dd8091",
+  "previousWorkerR3Blob": "2c6240eb61a0421033c497806121056498ec7333",
+  "replacements": [
+    {
+      "candidate": "NM11-050",
+      "reason": "Clarify stated medicine amount is elemental magnesium, not salt mass.",
+      "selected": {
+        "id": "NM11-050",
+        "d": "D",
+        "chapter": "Nutrition-and-Dietetics",
+        "topic": "Evaluate cumulative supplemental magnesium against the US upper intake level",
+        "stem": "A healthy adult reports 280 mg magnesium per day from food, 180 mg elemental magnesium from a supplement and 200 mg elemental magnesium from a nonprescription medicine. Under the US Food and Nutrition Board upper limit for supplemental magnesium, which calculation should inform the nurse's medication and supplement review?",
+        "opts": [
+          "380 mg from supplements and medication, which is 30 mg above the adult upper limit.",
+          "660 mg from all sources, which is 310 mg above the supplemental upper limit.",
+          "180 mg from supplements only, which is 170 mg below the upper limit.",
+          "280 mg from food only, which is 70 mg below the upper limit."
+        ],
+        "rationales": [
+          "Add the stated elemental magnesium from supplements and medicines: 180 + 200 = 380 mg. The adult upper limit for these sources is 350 mg/day, so the reported exposure is 30 mg higher. Review this with the clinician or pharmacist; it does not automatically prove toxicity.",
+          "The total intake is 660 mg, but naturally occurring food magnesium is not included in this particular supplemental upper limit.",
+          "The medicine supplies another 200 mg magnesium and must be included. Omitting it underestimates intake from non-food sources.",
+          "The 280 mg from food does not enter this supplemental upper-limit calculation."
+        ],
+        "src": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/"
+      }
+    },
+    {
+      "candidate": "NM11-057",
+      "reason": "Coordinate through the appropriate normal/positive screening pathway; avoid independently interpreting abnormal results.",
+      "selected": {
+        "id": "NM11-057",
+        "d": "M",
+        "chapter": "Neonatal-Nursing",
+        "topic": "Follow-up missing newborn blood spot result by 6 weeks",
+        "stem": "A baby in the England newborn blood spot screening programme is seven weeks old. The parents have not received any result and the infant appears well. What should the health visitor do?",
+        "opts": [
+          "Check the outstanding result with the screening or child health service, coordinate communication through the appropriate result pathway and ensure it is recorded.",
+          "Assume the screen was normal because the infant appears healthy.",
+          "Wait until the routine first birthday review unless symptoms develop.",
+          "Repeat all newborn tests immediately without checking whether the original result exists."
+        ],
+        "rationales": [
+          "The programme expects parents to receive the result by six weeks and the health visitor to ensure documentation. Trace the outstanding result through the screening service and coordinate its communication via the normal-result or suspected-condition pathway as appropriate; specialist follow-up is needed for a positive result. Appearing well does not confirm screening status.",
+          "Some screened disorders may initially have no obvious symptoms. A missing result is not a normal result.",
+          "Delaying until a later routine appointment risks missed follow-up.",
+          "A repeat may be necessary if the original sample or result is unavailable, but first establish what happened to the existing screen through the programme pathway."
+        ],
+        "src": "https://www.gov.uk/government/publications/health-professional-handbook-newborn-blood-spot-screening/3-results-and-records"
+      }
+    },
+    {
+      "candidate": "NM11-087",
+      "reason": "Use 2026 multisociety consensus primary source; unchanged clinical interpretation.",
+      "selected": {
+        "id": "NM11-087",
+        "d": "D",
+        "chapter": "Hepatobiliary-and-Pancreatic-System",
+        "topic": "Normal HVPG does not exclude presinusoidal portal hypertension",
+        "stem": "A patient has prominent splenomegaly and endoscopically confirmed oesophageal varices. Liver synthetic function is preserved. The free hepatic venous pressure is 6 mm Hg and the wedged pressure is 8 mm Hg. Which interpretation should the nurse recognize when the specialist continues investigating a presinusoidal cause of portal hypertension?",
+        "opts": [
+          "The hepatic venous pressure gradient is 2 mm Hg, but a presinusoidal obstruction may produce portal hypertension despite a low gradient measured this way.",
+          "The gradient is 14 mm Hg, which proves the patient has cirrhosis.",
+          "The gradient is 2 mm Hg, so the presence of portal hypertension is excluded and all investigations can stop.",
+          "The gradient is 6 mm Hg because only the free pressure is used; the varices must have a cardiac cause."
+        ],
+        "rationales": [
+          "The gradient is wedged minus free pressure, 8 − 6 = 2 mm Hg. In presinusoidal disease the wedged hepatic pressure can underestimate the pressure upstream of the sinusoids. Portal hypertension can therefore exist despite a normal measured gradient; known varices justify further evaluation.",
+          "Adding the two pressures is incorrect. A pressure gradient also cannot by itself establish cirrhosis as the cause.",
+          "A normal gradient does not exclude presinusoidal portal hypertension, especially when clinical evidence of portal hypertension is already present.",
+          "The free pressure alone is not the gradient, and these data do not establish a cardiac cause."
+        ],
+        "src": "https://link.springer.com/article/10.1007/s12072-026-11105-4"
+      }
+    },
+    {
+      "candidate": "NM11-088",
+      "reason": "More precise NCI nutrition reference expressly supports nonmetal utensils.",
+      "selected": {
+        "id": "NM11-088",
+        "d": "E",
+        "chapter": "Oncology-and-Palliative-Care",
+        "topic": "Metallic taste during cancer treatment",
+        "stem": "A patient receiving chemotherapy says meat and other foods taste metallic, making meals less enjoyable. Which simple adjustment may help while the oncology team assesses the problem?",
+        "opts": [
+          "Try suitable nonmetal eating utensils, such as plastic or silicone.",
+          "Eat only foods served on a metal plate.",
+          "Add extra salt to all meals even if not permitted in the diet.",
+          "Stop eating solid food without arranging nutrition assessment."
+        ],
+        "rationales": [
+          "Some cancer treatments change taste. For an unpleasant metal taste, changing to nonmetal utensils can help some people tolerate meals. Persistent poor intake, weight loss or mouth problems need assessment.",
+          "Using metal utensils and plates is unlikely to reduce a metallic taste. A nonmetal alternative is a reasonable trial.",
+          "Excess salt does not specifically address a metal taste and may conflict with dietary restrictions.",
+          "Stopping solid food without a suitable plan risks malnutrition. The team should help maintain safe and adequate intake."
+        ],
+        "src": "https://www.cancer.gov/about-cancer/treatment/side-effects/nutrition"
+      }
+    },
+    {
+      "candidate": "NM11-091",
+      "reason": "Explicit emergency escalation criteria and exact current AHA/Red Cross guideline highlights.",
+      "selected": {
+        "id": "NM11-091",
+        "d": "E",
+        "chapter": "Emergency-and-Critical-Care-Nursing",
+        "topic": "Seawater rinse for jellyfish tentacle removal when mechanical removal unavailable",
+        "stem": "A person comes out of the water with a localized jellyfish sting and remaining tentacles on the skin. A trained first aider has assessed the person and there is no severe pain, breathing difficulty or shock. Mechanical removal is not available at present. Under the AHA/Red Cross 2024 first-aid guidance, which alternative may be used to remove the tentacles?",
+        "opts": [
+          "Rinse the affected area with seawater.",
+          "Rub the tentacles vigorously with a towel.",
+          "Scrape the skin with bare fingers.",
+          "Ignore the remaining tentacles and apply a tight bandage."
+        ],
+        "rationales": [
+          "A seawater rinse is a reasonable alternative in the named first-aid guideline when mechanical removal of tentacles is unavailable. Follow local species-specific guidance where available, avoid contact with tentacles, and call emergency services for difficulty breathing, signs of shock or severe pain.",
+          "Vigorous rubbing can increase contact with remaining stinging material and may worsen the injury.",
+          "Bare-handed handling can expose the helper to stings. Use appropriate safe removal methods.",
+          "A tight bandage does not remove tentacles or address systemic symptoms. The area and the person's condition require reassessment."
+        ],
+        "src": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2024-Highlights/Highlights-2024-FA-240927.pdf#page=10"
+      }
+    },
+    {
+      "candidate": "NM11-109",
+      "reason": "Use exact accessible NICE full guideline page99 supporting the same 5mL/kg calculation.",
+      "selected": {
+        "id": "NM11-109",
+        "d": "D",
+        "chapter": "Child-Health-Nursing",
+        "topic": "Post-rehydration ORS replacement for recurrent dehydration risk",
+        "stem": "A 12-kg child under five has been successfully rehydrated after gastroenteritis. The clinician identifies an increased risk of recurrent dehydration and advises the NICE CG84 additional ORS allowance after each large watery stool. The child passes three such stools. How much additional ORS does the recommendation give for these losses altogether, alongside usual fluids and the agreed plan?",
+        "opts": [
+          "180 mL, offered as 60 mL after each large watery stool.",
+          "60 mL for all three stools together.",
+          "360 mL, offered as 120 mL after each stool.",
+          "600 mL as a mandatory single drink after the third stool."
+        ],
+        "rationales": [
+          "Five millilitres per kilogram for a 12-kg child equals 60 mL after each large watery stool. Three stools give 180 mL altogether. This is additional replacement in a child already rehydrated, not the initial dehydration treatment; reassess if losses continue or symptoms worsen.",
+          "Sixty millilitres is the amount calculated for one stool, so this underestimates replacement for three stools.",
+          "One hundred and twenty millilitres per stool doubles the stated 5 mL/kg amount. It is not the requested calculation.",
+          "Six hundred millilitres would equal 50 mL/kg, not the recommended volume for these three stools. ORS should be offered as appropriate, not forced as one drink."
+        ],
+        "src": "https://www.nice.org.uk/guidance/cg84/evidence/full-guideline-pdf-243546877#page=99"
+      }
+    }
+  ]
+}
