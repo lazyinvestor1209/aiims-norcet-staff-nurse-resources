@@ -987,7 +987,19 @@ def verify_master_series(page, inventory):
                 archived_page=archived_ctx.new_page()
                 fixture=exam.evaluate("""async path=>{const old=await(await fetch('./source-cache/'+path)).text();const changed=old.replace(/^#{2,6}\\s+(?:Q(?:uestion)?\\s*)?(\\d+)[.):]\\s+(.+)$/im,m=>m+' [synthetic replacement fixture]');const b=parseBank(changed),original=parseBank(old);return {source:changed,signature:bankSignature(b.items),oldSignature:bankSignature(original.items),oldStem:original.items[0].stem,firstId:original.items[0].id,firstKey:original.items[0].key}}""",rec["path"])
                 assert fixture["oldSignature"]==rec["signature"] and fixture["signature"]!=rec["signature"]
-                v2=dict(rec,path=rec["path"].replace(".md","-v2.md"),signature=fixture["signature"])
+                # The selected active paper may itself be a reviewed v2/v3.
+                # Generate a valid unoccupied successor instead of appending "-v2"
+                # to an already-versioned basename (which the real path guard rejects).
+                parts=__import__("re").fullmatch(r"(Mock-Tests/NORCET-Mains-Test-Series-\d{3}-160)(?:-v([2-9]|[1-9]\d))?\.md",rec["path"])
+                assert parts, "Expected a valid Mains source path for archive fixture"
+                occupied={r["path"] for r in masters["records"]+masters.get("archives",[])}
+                version=int(parts.group(2) or 1)+1
+                successor=f"{parts.group(1)}-v{version}.md"
+                while successor in occupied:
+                    version+=1
+                    successor=f"{parts.group(1)}-v{version}.md"
+                assert successor not in occupied and successor!=rec["path"]
+                v2=dict(rec,path=successor,signature=fixture["signature"])
                 previous=dict(rec,archived=True,successor=v2["path"],title=rec["title"]+" (Previous version)")
                 payload=dict(inventory)
                 payload["masterSeries"]=dict(masters,records=[v2 if r["path"]==rec["path"] else r for r in masters["records"]],archives=[previous])

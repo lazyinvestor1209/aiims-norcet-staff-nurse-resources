@@ -1,0 +1,30 @@
+# NORCET Mains001 difficulty calibration — candidate evidence only
+
+Status: independent clinical/calibration review accepted all 16; not activated. Await exact reviewed policy gate and coordinated archive/successor publication.
+
+Original immutable source: `Mock-Tests/NORCET-Mains-Test-Series-001-160.md`, Git blob `1b111e9984bf7d11865817155eed3f86496fec99`, SHA256 `e2fc4b49df398d832a5f4095219aef1d77d7a05ce9ea9ac6cf45f1cf95e8b4be`, parser signature `7f9b5f51-160`.
+Proposed successor: `Mock-Tests/NORCET-Mains-Test-Series-001-160-v2.md`, SHA256 `c89b159f4cffe69c2fb449176d20517591ead38b7cdb30e367f978f4e4a8904b`, parser signature `6071eb07-160`.
+Exact revision: header editorial difficulty 48/80/32 → 64/64/32, 16 explicit Difficulty: Medium → Difficulty: Easy. All 160 parser IDs, stems, four option texts/order, correct keys, option rationales, source references and chapter assignments remain identical; original archive must remain byte-identical. Both parse 160 accepted, zero rejected. Each 40-item section changes 12E/20M/8D →16E/16M/8D. No new questions or gain in unique active scoreable count.
+
+The score signature includes q.extra (difficulty metadata), so old attempt signature must remain linked to the immutable original and old starts blocked only when versioned successor is safely activated. Never overwrite old source or silently migrate old signature.
+
+| Parser ID | Key | Basic objective / calibration | Independent primary-source support |
+| --- | --- | --- | --- |
+| 5-4 | A | Professional boundary recognition: therapeutic focus remains patient's need; no treatment decision or disclosure nuance among choices. | https://www.nmc.org.uk/standards/code/read-the-code-online/ (20.6) |
+| 8-7 | B | One basic patient-education intervention: directly teach warning signs and timely contact; no diagnosis or specific treatment. | https://www.cdc.gov/dialysis-safety/hcp/clinical-safety/; https://www.cdc.gov/dialysis-safety/media/pdfs/Make-Dialysis-Safer-AccessCare-brochure-508.pdf |
+| 19-18 | B | Single safety principle: falls and psychotropic medication prompt review with prescriber; no dose, medicine selection or unsupervised withdrawal. | https://www.nice.org.uk/guidance/ng249/chapter/Recommendations |
+| 34-33 | A | Direct handover safety: outdated nurse assignment is the only stated process gap; verified directory updates and escalation contact fix it. | https://psnet.ahrq.gov/web-mm/what-happened-telemetry (implementation at shift change) |
+| 54-53 | C | One direct session setup action (designated waiting space) to meet explicitly stated observation requirement; no timing recalled. | https://www.mohfw.gov.in/sites/default/files/Routine%20Immunization%20Manual%20For%20Health%20Workers.pdf#page=137 |
+| 60-59 | C | Basic LASA safety: separate and label similar formulations rather than grouping them; no vaccine dose knowledge. | https://www.cdc.gov/vaccines/hcp/admin/downloads/vaccine-administration-preventing-errors.pdf#page=1 |
+| 65-64 | C | Informed autonomy and choice: fully assessed patient explicitly requests removal, no drug regimen or diagnostic question. | https://www.cdc.gov/mmwr/volumes/73/rr/rr7303a1.htm |
+| 67-66 | B | Direct infant airway recognition after sling feeding; no disease/treatment selection. | https://publications.aap.org/pediatrics/article-pdf/150/1/e2022057990/1560408/peds_2022057990.pdf#page=10 |
+| 87-86 | B | Recognition of plain anatomical route: jejunal feeding delivers distal to stomach, which stem already states is poorly emptying; no actual feeding route decision asked. | https://www.nice.org.uk/guidance/cg32/chapter/Recommendations |
+| 89-88 | D | Basic respect and consent/preference: patient withdraws, ask and respect rather than assume/force. | https://www.nmc.org.uk/globalassets/sitedocuments/nmc-publications/nmc-code.pdf#page=7 |
+| 108-107 | C | Basic perioperative history communication: report known alcohol use to anaesthesia team, no withdrawal management details or thresholds. | https://www.sath.nhs.uk/wp-content/uploads/2016/08/information-for-GPS-on-preop-assessment.pdf#page=3; https://www.cuh.nhs.uk/our-services/fit-4-surgery/the-day-of-your-admission/your-anaesthetic/ |
+| 109-108 | C | Single safe medication-route decision: recent surgery and no post-op order review explicitly given, hold and clarify rather than force/self-administer; no diagnosis or procedure. | https://www.oxfordhealthformulary.nhs.uk/docs/GSL%20and%20P%20medications%20from%20intranet.pdf#page=16 (recent bowel surgery needs review; supports clarification, not an absolute class contraindication) |
+| 128-127 | A | Direct recognition of safety plan components: warning signs, coping and named support; no diagnosis or acute risk categorization. | https://www.nice.org.uk/guidance/ng225/resources/selfharm-assessment-management-and-preventingrecurrence-pdf-66143837346757#page=42 |
+| 136-135 | C | Basic bloodborne infection control: no manufacturer cleaning/disinfection instructions means do not share; explicit single rule. | https://www.cdc.gov/injection-safety/hcp/infection-control/ |
+| 140-139 | D | Direct definition of teach-back: own words show understanding and use of handout is acceptable, not verbatim recall. | https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html |
+| 142-141 | A | Core wound healing risk recognition: diabetes control/tobacco use can impair tissue repair, no need to diagnose infection or wound classification. | https://www.who.int/news-room/detail/20-01-2020-smoking-greatly-increases-risk-of-complications-after-surgery; https://pubmed.ncbi.nlm.nih.gov/29979373/; https://cdn.who.int/media/docs/default-source/searo/india/antimicrobial-resistance/ipcguidelines-web-sep2020.pdf#page=33 |
+
+Independent review: all 16 source items are direct one-step foundational recognition/safety decisions, not specialist guideline dosing/timing or multi-stage clinical decisions. No wording, key, explanation or option mutation. Final activation remains contingent on reviewed ratio policy, archive resolver, approved digest manifest, current-base full CI and actual history regression tests.
