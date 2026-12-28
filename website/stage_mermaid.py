@@ -1,5 +1,6 @@
 """Stage an exact, verified, offline copy of Mermaid's upstream lazy ESM build."""
 import hashlib
+import io
 import json
 import re
 import shutil
@@ -15,6 +16,9 @@ ARCHIVE_BYTES = 1_608_548
 FILE_COUNT = 107
 TOTAL_BYTES = 5_436_657
 MAX_FILE_BYTES = 2_000_000
+NOTICES_NAME = "mermaid-12.3.0-third-party-notices.txt"
+NOTICES_BYTES = 164_116
+NOTICES_SHA256 = "972c3a7b4995b65cb282a522ef377f3e3b6847f69d45f03407cfdcd602017266"
 NAME_PATTERN = re.compile(r"chunks/mermaid\.esm\.min/[A-Za-z0-9_.-]+\.mjs")
 
 def _valid_name(name):
@@ -26,6 +30,8 @@ def stage_mermaid(root):
     manifest_path = archive.with_suffix(".json")
     if archive.is_symlink() or manifest_path.is_symlink():
         raise RuntimeError("Mermaid vendor source must not be a symlink")
+    if archive.stat().st_size != ARCHIVE_BYTES or manifest_path.stat().st_size > 65_536:
+        raise RuntimeError("Mermaid vendor source size mismatch")
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     if (manifest.get("version") != VERSION
             or manifest.get("archive_sha256") != ARCHIVE_SHA256
@@ -51,13 +57,17 @@ def stage_mermaid(root):
     target = vendor / f"mermaid-{VERSION}"
     if vendor.is_symlink() or not vendor.is_dir() or target.is_symlink() or (target.exists() and not target.is_dir()):
         raise RuntimeError("Unsafe Mermaid staging destination")
+    notices = vendor / NOTICES_NAME
+    if (not notices.is_file() or notices.is_symlink() or notices.stat().st_size != NOTICES_BYTES
+            or hashlib.sha256(notices.read_bytes()).hexdigest() != NOTICES_SHA256):
+        raise RuntimeError("Mermaid bundled dependency notices integrity mismatch")
 
     # Never use extractall: inspect every entry, then write only validated bytes
     # to a new directory within the public vendor root.
     with tempfile.TemporaryDirectory(prefix=".mermaid-stage-", dir=vendor) as temp:
         stage = Path(temp) / "runtime"
         stage.mkdir()
-        with zipfile.ZipFile(archive) as z:
+        with zipfile.ZipFile(io.BytesIO(raw)) as z:
             entries = z.infolist()
             if len(entries) != FILE_COUNT or {e.filename for e in entries} != set(expected):
                 raise RuntimeError("Mermaid vendor archive has missing/duplicate/unexpected entries")

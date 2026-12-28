@@ -34,3 +34,14 @@ Mermaid dynamic import now resolves to the same-origin versioned asset with all
 relative chunks intact; strict security, sanitized source and isolated SVG
 rendering are unchanged. No runtime CDN, registry download, installation or
 new build-time network request is required.
+The Mermaid package itself is MIT; bundled dependencies have distinct licenses.
+The exact source maps identify 52 bundled dependency releases. The published
+integrities of all 52 npm tarballs were independently verified, and 54 original
+license/notice texts (including the fastdom README's MIT license section) are
+retained with package/source references in mermaid-12.3.0-third-party-notices.txt.
+SHA-256 972c3a7b4995b65cb282a522ef377f3e3b6847f69d45f03407cfdcd602017266;
+164116 bytes. The build verifies this notices file before staging.
+In particular elkjs 0.12.0 offers EPL-2.0 OR GPL-3.0-or-later; its original EPL
+2.0 license, exact release package and verified upstream source commits for
+elkjs and Eclipse ELK 0.12.0 are included in the notice file. No assertion that
+all bundled components are MIT-licensed is made.
