@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM11-101",
+    "d": "M",
+    "chapter": "Mental-Health-Nursing",
+    "topic": "Lithium monitoring intensified for serial renal deterioration",
+    "stem": "An adult receiving long-term lithium for bipolar disorder has a gradual decline in estimated glomerular filtration rate documented on two consecutive renal assessments. The lithium level was previously stable. Under NICE CG185, what action should the community psychiatric nurse coordinate?",
+    "opts": [
+      "More frequent lithium dose and concentration review, with assessment of the rate of renal deterioration.",
+      "Keep the previous monitoring interval until a lithium level exceeds the therapeutic range.",
+      "Schedule the next renal assessment only when the patient reports reduced urine output.",
+      "Reduce lithium monitoring because a previously stable level proves future safety."
+    ],
+    "rationales": [
+      "Lithium clearance depends on kidney function. A fall in eGFR on at least two tests alerts the team to assess the trend and review lithium levels and dosing more often; continuing or changing therapy needs a clinical decision.",
+      "A level outside the therapeutic range is not required before increasing monitoring when kidney function is worsening.",
+      "Kidney impairment may progress without obvious urine changes. Waiting for symptoms can miss an opportunity to identify reduced drug clearance.",
+      "Previous concentration stability does not guarantee stability if renal clearance changes. The monitoring plan should respond to the new trend."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations"
+  },
+  {
+    "id": "NM11-102",
+    "d": "D",
+    "chapter": "Mental-Health-Nursing",
+    "topic": "Different lithium level target for prior relapse with functional impairment",
+    "stem": "An adult with bipolar disorder has persistent subthreshold mood symptoms that interfere with daily function despite taking lithium as prescribed. There has been a past relapse while using lithium, and the psychiatrist is reviewing the treatment level under NICE CG185. Which target and trial duration may be considered if clinically appropriate?",
+    "opts": [
+      "0.8–1.0 mmol/L for at least six months, with appropriate safety monitoring.",
+      "0.6–0.8 mmol/L as the only permissible range even after relapse.",
+      "0.8–1.0 mmol/L for a trial of only four weeks.",
+      "0.6–0.8 mmol/L for a trial of only one week before automatic escalation."
+    ],
+    "rationales": [
+      "The guideline permits a supervised trial at 0.8–1.0 mmol/L for at least six months in selected people with a previous relapse or functionally impairing subthreshold symptoms. This is a clinician-directed option, not a target for every patient.",
+      "The lower range is the usual initial target for someone prescribed lithium for the first time. It does not rule out the higher specified target in selected patients.",
+      "The concentration range matches the selected-patient option, but the four-week period is shorter than the guideline's trial duration.",
+      "The initial concentration range is not the specified higher-target trial. Automatic escalation without individual clinical and safety review is inappropriate."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations"
+  },
+  {
+    "id": "NM11-103",
+    "d": "M",
+    "chapter": "Pharmacology",
+    "topic": "Routine plasma valproate levels not indicated for stable bipolar management",
+    "stem": "An adult with bipolar disorder is taking a stable prescribed valproate regimen. The patient is adherent, benefit is maintained and there are no signs of toxicity. Which proposed monitoring plan is consistent with NICE CG185?",
+    "opts": [
+      "Continue indicated clinical and laboratory safety monitoring without routine plasma valproate concentration tests unless a specific concern arises.",
+      "Request plasma valproate concentration every week indefinitely regardless of symptoms and adherence.",
+      "Replace liver and blood-count monitoring entirely with plasma valproate concentration.",
+      "Stop all monitoring because the treatment has been effective."
+    ],
+    "rationales": [
+      "NICE does not recommend routine plasma valproate concentrations in stable treatment unless effectiveness, adherence or toxicity is a concern. This does not remove the need for separate clinical and laboratory safety monitoring.",
+      "Weekly concentrations in every stable patient are not the specified routine approach. They may be useful if a clinical problem arises.",
+      "A drug concentration does not replace monitoring for liver or blood abnormalities associated with valproate.",
+      "Good response is not a reason to discontinue safety checks. Continue the monitoring appropriate to the prescribed treatment."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations"
+  },
+  {
+    "id": "NM11-104",
+    "d": "E",
+    "chapter": "Geriatric-Nursing",
+    "topic": "Observe sedation tremor and gait in older valproate-treated people",
+    "stem": "During a medication review for an older adult taking valproate for bipolar disorder, which particular group of observations should the nurse monitor carefully, as highlighted by NICE?",
+    "opts": [
+      "Drowsiness, tremor and changes in walking or balance.",
+      "Visual acuity alone, with no observation of alertness or gait.",
+      "Skin pigmentation, hair colour and height only.",
+      "Appetite alone, excluding any new neurological or mobility change."
+    ],
+    "rationales": [
+      "The guideline highlights sedation, tremor and gait disturbance in older people on valproate. These changes can affect safety, mobility and independence and should be reported for clinical review.",
+      "Visual assessment can be appropriate for other concerns, but it does not cover the highlighted valproate-related observations.",
+      "These observations are not the specific safety concerns highlighted for older people using valproate.",
+      "Appetite is only one part of clinical monitoring. New drowsiness, tremor or walking difficulty may be important medicine-related changes."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations"
+  },
+  {
+    "id": "NM11-105",
+    "d": "M",
+    "chapter": "Pharmacology",
+    "topic": "Gradual valproate taper during planned bipolar medicine substitution",
+    "stem": "A psychiatrist has agreed a planned non-emergency change from valproate to an alternative treatment for bipolar disorder. Under NICE CG185, what withdrawal arrangement should the nurse expect to discuss with the patient?",
+    "opts": [
+      "A clinician-directed reduction over at least four weeks to reduce relapse risk.",
+      "An abrupt stop when the replacement treatment is first prescribed.",
+      "A fixed two-day reduction regardless of previous treatment duration and clinical response.",
+      "Continue the original full dose indefinitely without a review plan."
+    ],
+    "rationales": [
+      "During a planned change to another treatment, gradual dose reduction over at least four weeks is advised to minimise the risk of relapse. The prescriber determines the individual schedule and any necessary monitoring.",
+      "Sudden withdrawal in a planned non-emergency switch may increase the chance of mood destabilisation. It is not the recommended taper approach.",
+      "A two-day taper does not meet the stated minimum period for this planned situation.",
+      "Changing medication requires a planned review of the old and new treatments. Continuing the full original dose indefinitely without review does not accomplish the agreed switch."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations"
+  },
+  {
+    "id": "NM11-106",
+    "d": "M",
+    "chapter": "Mental-Health-Nursing",
+    "topic": "Baseline blood tests when initiating lamotrigine for bipolar disorder",
+    "stem": "A prescriber is planning lamotrigine treatment for an adult with bipolar disorder. There is no recent blood-test record. Which baseline laboratory group should the nurse coordinate under NICE CG185?",
+    "opts": [
+      "Full blood count, urea and electrolytes, and liver function tests.",
+      "Fasting glucose, HbA1c and lipid profile only.",
+      "Serum calcium, thyroid function and plasma lithium concentration only.",
+      "A plasma lamotrigine concentration alone before the first dose."
+    ],
+    "rationales": [
+      "NICE lists a blood count, urea and electrolytes, and liver function assessment when starting lamotrigine. These provide baseline information on blood cells, kidney-related chemistry and liver health.",
+      "Metabolic checks can be relevant to overall bipolar care and to other medicines, but they do not replace the specific baseline panel stated for lamotrigine.",
+      "Calcium and thyroid function are particularly relevant to lithium monitoring; this proposed group does not include all the stated lamotrigine baseline tests.",
+      "A pre-treatment lamotrigine concentration alone does not supply the baseline checks listed in the guideline."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations"
+  },
+  {
+    "id": "NM11-107",
+    "d": "E",
+    "chapter": "Child-Health-Nursing",
+    "topic": "Early infant bronchiolitis can present with apnoea before other signs",
+    "stem": "A four-week-old infant has episodes of apnoea. The infant has not yet developed the wheeze or cough the caregiver associates with bronchiolitis. Which interpretation should prompt appropriate urgent clinical assessment?",
+    "opts": [
+      "Very young babies with bronchiolitis may initially present with apnoea even without other typical signs.",
+      "Bronchiolitis is impossible unless wheeze is audible during every assessment.",
+      "Apnoea can be disregarded when there is no cough or fever.",
+      "A four-week-old infant cannot develop bronchiolitis before reaching six weeks of age."
+    ],
+    "rationales": [
+      "Young infants, particularly those below six weeks of age, may present with pauses in breathing rather than the usual pattern of symptoms. Apnoea is concerning and requires urgent assessment for bronchiolitis and other possible causes.",
+      "Wheeze is not a requirement for every presentation in a very young infant.",
+      "The absence of fever or cough does not make apnoea safe. Clinical assessment must address the breathing episodes themselves.",
+      "Six weeks is not a minimum age for bronchiolitis. Very young infants can develop it and may have a less typical presentation."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng9/chapter/Recommendations"
+  },
+  {
+    "id": "NM11-108",
+    "d": "E",
+    "chapter": "Child-Health-Nursing",
+    "topic": "Bronchiolitis physiotherapy assessment with secretion-clearance comorbidity",
+    "stem": "A child with bronchiolitis has severe tracheomalacia, and the treating team is concerned that the child has additional difficulty clearing secretions. Which action reflects the NICE NG9 distinction from routine uncomplicated bronchiolitis care?",
+    "opts": [
+      "Consider a chest physiotherapy assessment because the existing condition can impair secretion clearance.",
+      "Arrange chest physiotherapy automatically for every child with bronchiolitis regardless of comorbidities.",
+      "Exclude physiotherapy assessment in all cases because the bronchiolitis diagnosis overrides the other condition.",
+      "Start unsupervised chest manipulation at home without a professional assessment."
+    ],
+    "rationales": [
+      "The guidance generally does not recommend chest physiotherapy in uncomplicated bronchiolitis, but allows consideration of specialist assessment where comorbidities such as severe tracheomalacia create extra difficulty clearing secretions.",
+      "Routine physiotherapy for every uncomplicated case is not recommended. The additional condition and clinical needs determine whether assessment is appropriate.",
+      "The recommendation includes an exception for relevant comorbidities. Ignoring the child's underlying airway problem could miss a useful assessment.",
+      "The decision concerns professional assessment and appropriate care, not starting an unassessed procedure at home."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng9/chapter/Recommendations"
+  },
+  {
+    "id": "NM11-109",
+    "d": "D",
+    "chapter": "Child-Health-Nursing",
+    "topic": "Capillary blood gas considered in severe worsening bronchiolitis with high supplemental oxygen",
+    "stem": "Two infants with bronchiolitis are being reviewed under NICE NG9. Infant A is stable on room air with mild symptoms. Infant B has progressively worsening respiratory distress while receiving 60% supplemental oxygen, and respiratory failure is suspected. Which approach to capillary blood gas testing is appropriate?",
+    "opts": [
+      "Consider capillary blood gas testing in infant B during urgent respiratory escalation, but do not request it routinely for infant A.",
+      "Request routine capillary blood gas tests on a fixed schedule in both infants regardless of clinical changes.",
+      "Defer capillary blood gas testing for infant B until the oxygen requirement is below 50%, while sampling the stable infant A.",
+      "Avoid blood gas testing in both infants because bronchiolitis is always diagnosed without laboratory assessment."
+    ],
+    "rationales": [
+      "The guideline permits consideration of capillary blood gas testing with severe worsening respiratory distress on oxygen concentrations above 50% or suspected impending respiratory failure. Infant B meets that context; infant A does not need routine blood gas testing.",
+      "Routine blood gas testing is not recommended for stable mild bronchiolitis. Testing is guided by actual respiratory severity, not a fixed universal schedule.",
+      "Infant B is the one whose high oxygen requirement and worsening condition justify consideration of testing. Waiting for oxygen requirements to improve is not the recommended approach.",
+      "Routine diagnosis often does not require blood tests, but severe respiratory deterioration is a separate clinical indication. Necessary respiratory support must not be delayed for testing."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng9/chapter/Recommendations"
+  },
+  {
+    "id": "NM11-110",
+    "d": "D",
+    "chapter": "Obstetric-and-Midwifery-Nursing",
+    "topic": "Postnatal monitoring of motor recovery after last regional anaesthetic dose",
+    "stem": "A woman had regional anaesthesia for birth, with the last anaesthetic dose at 07:15. At 11:20, she cannot perform a straight leg raise. There are no instructions for a planned prolonged motor block. What action follows NICE NG235?",
+    "opts": [
+      "Contact the obstetric anaesthetist for urgent review because more than four hours have elapsed since the last dose without the expected motor recovery.",
+      "Wait until 13:15 because routine motor recovery assessment begins six hours after the last dose.",
+      "Calculate four hours from transfer to the postnatal ward rather than the last anaesthetic dose.",
+      "Encourage her to stand unassisted to establish whether she can walk before reporting the finding."
+    ],
+    "rationales": [
+      "By 11:15, four hours have elapsed since the final anaesthetic dose. NICE advises checking that the woman can raise a straight leg by then and contacting the obstetric anaesthetist urgently if she cannot. Delayed motor recovery needs assessment.",
+      "The specified assessment is at four hours after the last dose, not at six hours.",
+      "Transfer time may be unrelated to the anaesthetic's last administration time. The timing is calculated from the last anaesthetic dose.",
+      "Unassisted standing with impaired motor function risks falling and is not an appropriate substitute for the recommended review."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng235/resources/intrapartum-care-pdf-%2066143897812933"
+  }
+]
