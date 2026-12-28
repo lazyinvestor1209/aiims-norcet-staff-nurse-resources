@@ -1,0 +1,268 @@
+{
+  "status": "Evidence-only provisional original full-syllabus Mains 012 candidates; not scoreable or released. Part 01 of intended 160; final full-paper independent clinical/duplicate review and section/key balance mandatory.",
+  "target": {
+    "total": 160,
+    "minutes": 180,
+    "sections": 4,
+    "questionsPerSection": 40,
+    "minutesPerSection": 45,
+    "marks": {
+      "correct": 1,
+      "wrong": -0.3333333333333333,
+      "unanswered": 0
+    },
+    "difficulty": {
+      "E": 48,
+      "M": 80,
+      "D": 32
+    },
+    "chapterScope": "35 nursing chapters; no GK/aptitude",
+    "source": "https://aiimsnagpur.edu.in/upload/recruitment/Advertisement_Norcet_11_24072026.pdf#page=11"
+  },
+  "part": 1,
+  "count": 10,
+  "difficulty": {
+    "E": 3,
+    "M": 5,
+    "D": 2
+  },
+  "correctOptionConvention": "Each provisional correct option is first; final shuffled composite will balance keys 10 per A/B/C/D in each section.",
+  "sourceBoard": {
+    "artifactId": 18043373147,
+    "artifactSourceCommit": "06024b5a3f09821c408798446bedbe7ce71895ca",
+    "artifactSha256": "2bd7e4ce9d2bdcf62b8ddf5831b5361cbeecea5a78a11d9bcc786716604ac695",
+    "artifactKeyedActiveArchiveOccurrences": 40629,
+    "exactDelta": {
+      "path": "Mock-Tests/NORCET-Mains-Test-Series-011-160.md",
+      "blob": "7ad76c57627a94b075276ef2568ea48175de522f",
+      "signature": "3a62ac7d-160",
+      "count": 160,
+      "releaseCommit": "12f659ce3be1308cd08a8153cf0d2bad4051d40f"
+    },
+    "currentMain": "7010a8be405fd2fb496f2fe635dec8dbaf7682db",
+    "screenedKeyedOccurrences": 40789,
+    "preimageVerification": "Exact main compare from artifact commit shows only verified notes-only changes, social/UI/vendor scope and exact 160 Mains011 bank; current main7010a8be vs12f659ce is social-only. No additional active scoring changes at screening."
+  },
+  "screening": {
+    "active": "Before drafting tested 34 authoritative candidate objectives with exact top8 stem+answer and targeted named guideline/action/threshold terms; rejected same learning decisions even if scenario/wording differed. Final exact 10 stem+key rerun top8 + targeted regex, and broader checks domestic refrigerator, pre-immunosuppression vaccination, nephrotic oedema, TTR. Active/archive nearest matches manually inspected.",
+    "held": "Independent urgent reviewer exact 3,948 retained/held/peer items and intra-paper10 nearest4/intra2, targeted clinical decision/threshold equivalence; all ten exact stems/keys passed. Includes Hypothermia20, Mains011160 and CP20; no hard overlap. Distinct Q007 CHO TB local followup vs SSBSK child teleconsultation, Q008 nephrotic gradual edema reversal vs nutritional edema dehydration, Q010 maximum stock vs closed-vial wastage. Q005/Q008 same ICMR source but distinct pre-immunosuppression immunization vs gradual edema management.",
+    "rejectedExamples": [
+      "Neonatal delayed gentamicin trough inverse of Mains002 Q140, AEFI vial retention exact Child UIP Q20, thyroid biotin exact Endocrine Mock01 Q9, ASM preconception exact Mains007 Q125, stroke dysphagia after three days exact Mains002 Q1, eating-disorder postvomiting dental protection held Mental Health, OA initial exercise discomfort exact 01D Q03, COPD NIV exact Mains003 Q121, PD pericatheter leak exact Mains008 Q121, transfusion bone marrow low-risk prophylaxis exact Mains011 position107, PD tunnel+peritonitis existing complication Q5"
+    ],
+    "comparisonNotes": [
+      "Q1 cerclage purpose prior, not documented removal plan.",
+      "Q2 prior peak timing/dose or trough safety, not selected oedematous infant peak indication.",
+      "Q3 cold-chain/logger/open-vial reuse prior, none unauthorized domestic refrigerator discard.",
+      "Q4 diabetes technology and dose device matching prior, no visual-adapted independent accurate injection selection.",
+      "Q5 during immunosuppression vaccine type/timing prior, no glomerular pre-start update.",
+      "Q6 prior fit/skin checks/contraindication, no discharge caregiver capability requirement.",
+      "Q7 prior monthly vitals and triage red flags, not location of low-risk follow-up.",
+      "Q8 prior nephrotic child currently hypovolemic/shock, not adult gradual reversal prevention.",
+      "Q9 prior poor INR control threshold, not manual TTR calculation excluding induction data.",
+      "Q10 prior ward reorder point and diagnostic supply order quantity, not maximum vaccine stock working plus minimum."
+    ],
+    "clinical": "Independent release_verify clinical/source and calibration pass all10. Refined Q010 named 2017 edition, Q005 exact accessible ICMR page1 and Q006 NICE full p17; same keys, objectives, difficulty. No scoring. Prior unattached exact c3591e24da251857b8b20aa19b139de1015e5d64."
+  },
+  "items": [
+    {
+      "id": "NM12-001",
+      "d": "E",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Document removal plan after prophylactic cervical cerclage",
+      "stem": "A pregnant woman has had a prophylactic cervical cerclage placed by the specialist team. Before her follow-up arrangement is finalized, which procedure-related plan should the nurse ensure is documented?",
+      "opts": [
+        "The agreed plan for removing the cervical suture.",
+        "A plan to remove the suture at the next routine visit regardless of pregnancy stage.",
+        "A plan to keep the suture permanently after pregnancy.",
+        "A plan for the patient to remove the suture herself if discomfort develops."
+      ],
+      "rationales": [
+        "NICE NG25 recommends that a plan for removal is made and documented when prophylactic cerclage is used. This helps the maternity team arrange safe follow-up according to the individual clinical plan.",
+        "An arbitrary next routine visit may be inappropriate for the pregnancy and reason for the cerclage.",
+        "The suture is not intended to remain permanently in every patient; removal needs a planned specialist approach.",
+        "The patient should not attempt suture removal herself. New symptoms should be reported for prompt maternity assessment."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng25/resources/preterm-labour-and-birth-pdf-1837333576645#page=8"
+    },
+    {
+      "id": "NM12-002",
+      "d": "M",
+      "chapter": "Neonatal-Nursing",
+      "topic": "Selected neonatal gentamicin peak monitoring indication when oedematous",
+      "stem": "A newborn is receiving clinician-prescribed gentamicin for suspected bacterial infection. The baby has developed generalized oedema and is being closely assessed by the neonatal team. In addition to the planned trough monitoring, which blood drug measurement may the team consider specifically because of this finding under NICE NG195?",
+      "opts": [
+        "A peak gentamicin concentration collected according to the prescribed monitoring protocol.",
+        "A random gentamicin level with no record of dose timing instead of a planned level.",
+        "Stop all drug-level monitoring because oedema dilutes the medicine.",
+        "A serum sodium level used as a substitute for measuring gentamicin exposure."
+      ],
+      "rationales": [
+        "NICE identifies oedema as one of the reasons to consider peak concentration monitoring in selected babies. Altered fluid distribution can affect drug exposure. This supplements the indicated trough measurements and supports a specialist dosing decision.",
+        "An unplanned level without dose timing may be difficult to interpret and should not replace the prescribed measurement.",
+        "Oedema is a reason to consider additional monitoring, not to stop monitoring.",
+        "Sodium is important for general fluid assessment but does not directly measure the gentamicin concentration."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng195/resources/neonatal-infection-antibiotics-for-prevention-and-treatment-pdf-66142083827653#page=51"
+    },
+    {
+      "id": "NM12-003",
+      "d": "E",
+      "chapter": "Community-Health-Nursing",
+      "topic": "Unsafe vaccine storage in healthcare worker's domestic refrigerator",
+      "stem": "After an Indian routine immunization session, unopened vaccine vials were kept overnight in a health worker's domestic refrigerator instead of being returned to the designated cold-chain point. What should the vaccinator do with these vials under the 2024 national health-worker manual?",
+      "opts": [
+        "Do not use them at another session; arrange disposal through the approved programme procedure.",
+        "Use them if the fridge display shows a normal temperature now.",
+        "Use only the unopened vials and discard opened ones.",
+        "Carry them to the next session after adding fresh ice packs."
+      ],
+      "rationales": [
+        "The 2024 manual prohibits keeping programme vaccines in a healthcare worker's home or domestic refrigerator. In this situation the vials must not be reused and should be discarded through the programme's approved procedure.",
+        "A current refrigerator reading cannot establish validated storage throughout the unauthorized period.",
+        "Being unopened does not correct the unsafe storage location.",
+        "Adding ice packs later cannot validate the earlier storage conditions."
+      ],
+      "src": "https://www.mohfw.gov.in/sites/default/files/Routine%20Immunization%20Manual%20For%20Health%20Workers.pdf#page=123"
+    },
+    {
+      "id": "NM12-004",
+      "d": "M",
+      "chapter": "Endocrine-System",
+      "topic": "Accessible insulin device for visual impairment and accurate independent dosing",
+      "stem": "An adult with type 1 diabetes wants to continue self-administering insulin but can no longer reliably read the dose markings on the current injection device because of visual impairment. Under NICE NG17, what should the diabetes nurse help arrange?",
+      "opts": [
+        "Assessment and provision of an appropriate injection device or system the person can use independently and accurately.",
+        "Continue the current device and advise estimating the dose by counting guesses.",
+        "Automatically end all self-administration permanently without considering suitable devices.",
+        "Reduce the prescribed insulin dose to the largest marking the person can see clearly."
+      ],
+      "rationales": [
+        "The guideline supports providing devices or needle-free systems that people with special visual or psychological needs can use independently for accurate insulin dosing. The diabetes team should assess the device and verify competence before use.",
+        "Guessing the dose risks serious underdosing or overdosing.",
+        "Some patients can continue independently with an appropriately assessed device and training; assistance should be arranged if safe accurate use cannot be established.",
+        "The prescribed dose should not be changed to match device markings. A suitable method is needed to deliver the correct prescribed amount."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng17/resources/type-1-diabetes-in-adults-diagnosis-and-management-pdf-1837276469701#page=35"
+    },
+    {
+      "id": "NM12-005",
+      "d": "E",
+      "chapter": "Renal-and-Urinary-System",
+      "topic": "Review vaccination before immunosuppressive therapy for glomerular disease",
+      "stem": "A patient with a glomerular disease is being prepared for specialist-prescribed immunosuppressive therapy. According to India's July 2026 ICMR workflow, which preventive review should the nurse coordinate beforehand, when possible?",
+      "opts": [
+        "Review vaccination status and coordinate any appropriate updates before immunosuppression.",
+        "Postpone every vaccination indefinitely even before treatment starts.",
+        "Assume that prior infection always provides complete lifelong protection.",
+        "Give all available vaccines immediately without reviewing treatment timing or individual contraindications."
+      ],
+      "rationales": [
+        "The ICMR workflow advises updating vaccination before immunosuppressive treatment when feasible. The specialist should select appropriate vaccines and timing, because immunosuppression can affect vaccine responses and the safety of some live vaccines.",
+        "Automatically postponing everything may miss an opportunity for protection before treatment.",
+        "Past infection does not prove adequate vaccination or protection against unrelated diseases.",
+        "Vaccine type, clinical urgency, treatment timing and contraindications must be assessed. Vaccines should not be given indiscriminately."
+      ],
+      "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807344_glomerulardiseases-updated.pdf#page=1"
+    },
+    {
+      "id": "NM12-006",
+      "d": "M",
+      "chapter": "Perioperative-Nursing",
+      "topic": "Safe discharge arrangements for anti-embolism stocking removal and replacement",
+      "stem": "A postoperative patient has prescribed anti-embolism stockings to continue at home. During teaching the nurse finds that the patient cannot reliably take them off or put them on because of limited hand function. No helper is currently arranged. What should be addressed before discharge under NICE NG89?",
+      "opts": [
+        "Ensure a suitable helper can remove and replace the stockings correctly, or arrange a clinical review of a safe alternative plan.",
+        "Advise the patient to leave the stockings on continuously until the course finishes.",
+        "Give a leaflet and discharge without confirming that the stockings can be managed.",
+        "Change to a larger size simply to make them easier to remove."
+      ],
+      "rationales": [
+        "Stockings need correct use, daily removal for hygiene and appropriate skin checks. NICE requires the patient to be able to remove and replace them or have someone available to help. Where this cannot be arranged, the team needs a safe prophylaxis plan.",
+        "Leaving stockings on continuously prevents proper hygiene and inspection and may allow skin injury to go unnoticed.",
+        "Written information is useful but cannot replace a practical plan for safe use at home.",
+        "An unassessed larger stocking may fit poorly and may not provide appropriate prophylaxis."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng89/evidence/full-guideline-volume-1-pdf-4787002769#page=17"
+    },
+    {
+      "id": "NM12-007",
+      "d": "M",
+      "chapter": "Communicable-and-Tropical-Diseases",
+      "topic": "Local low-risk differentiated TB follow-up to reduce travel",
+      "stem": "A patient started tuberculosis treatment under India's differentiated TB care pathway. The initial assessment did not classify the patient as high risk, and the patient lives far from the referral facility. According to the 2025 national guidance, which follow-up arrangement can reduce unnecessary travel while maintaining clinical reassessment?",
+      "opts": [
+        "Follow-up assessment by the Community Health Officer at the local Ayushman Arogya Mandir, with referral if risk increases.",
+        "Stop follow-up until the scheduled end-of-treatment visit because initial risk was low.",
+        "Require every routine follow-up to occur only at the distant referral facility regardless of risk.",
+        "Ask the patient to report weight and symptoms only when convenient without scheduled assessment."
+      ],
+      "rationales": [
+        "The national guidance describes follow-up assessment at the local Ayushman Arogya Mandir by its Community Health Officer when initial assessment is not high risk. This reduces travel while retaining triage, monitoring and referral when needed.",
+        "Low initial risk does not remove the need for ongoing reassessment; clinical deterioration may develop during treatment.",
+        "The differentiated pathway allows suitable local follow-up rather than unnecessary referral travel for every non-high-risk patient.",
+        "Unscheduled self-reporting alone does not provide the planned clinical monitoring."
+      ],
+      "src": "https://tbcindia.mohfw.gov.in/wp-content/uploads/2025/07/National-Guidance-on-Differential-TB-Care_Final_March-2025-3.pdf#page=51"
+    },
+    {
+      "id": "NM12-008",
+      "d": "M",
+      "chapter": "Renal-and-Urinary-System",
+      "topic": "Gradual reversal of oedema in nephrotic syndrome to avoid hypovolemia",
+      "stem": "An adult with nephrotic syndrome has marked peripheral oedema. The clinical team has prescribed an individualized treatment plan. A trainee suggests removing fluid as rapidly as possible because the tissues are visibly swollen, despite the patient having a risk of reduced effective circulating volume. Which principle in India's July 2026 ICMR workflow should the nurse reinforce?",
+      "opts": [
+        "Oedema should be reversed gradually with clinical monitoring to avoid hypovolemia.",
+        "Visible oedema proves circulating blood volume is always excessive, so rapid removal is harmless.",
+        "Stop monitoring blood pressure because swelling alone is sufficient to assess fluid status.",
+        "Give additional diuretic doses whenever swelling persists without checking the prescribed plan."
+      ],
+      "rationales": [
+        "Nephrotic syndrome can produce tissue swelling while the effective circulating volume is reduced. The ICMR workflow recommends gradual oedema reversal to avoid hypovolemia; monitor clinical status and follow the individualized treatment plan.",
+        "Fluid in tissues is not necessarily equivalent to sufficient circulating volume. Rapid removal may compromise perfusion.",
+        "Blood pressure and other clinical measures matter when evaluating circulation and treatment response.",
+        "Unprescribed extra medication may cause hypotension, kidney injury or electrolyte abnormalities; the team should reassess the plan."
+      ],
+      "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807344_glomerulardiseases-updated.pdf#page=1"
+    },
+    {
+      "id": "NM12-009",
+      "d": "D",
+      "chapter": "Cardiovascular-System",
+      "topic": "Manual anticoagulant TTR calculation excluding induction data",
+      "stem": "An adult with atrial fibrillation is taking warfarin using manual dose adjustment and a target INR of 2.0–3.0. During the first six weeks of therapy, three of four INR measurements were in range. In a subsequent seven-month maintenance period, nine of fifteen measurements were in range. Under NICE NG196, which time-in-therapeutic-range calculation is appropriate for the manual dosing method?",
+      "opts": [
+        "9 ÷ 15 = 60%, calculated from the maintenance measurements only.",
+        "12 ÷ 19 ≈ 63.2%, calculated from all measurements including the first six weeks.",
+        "3 ÷ 4 = 75%, calculated only from the first six weeks.",
+        "6 ÷ 15 = 40%, calculated from the out-of-range maintenance measurements."
+      ],
+      "rationales": [
+        "For manual dosing, NICE permits using the proportion of INR tests within the therapeutic range. Exclude the first six weeks and use a maintenance period of at least six months. Here nine of fifteen eligible measurements are within range, which is 60%; clinical decisions about anticoagulation require further review.",
+        "This wrongly includes induction-phase measurements, which NICE excludes from this calculation.",
+        "This uses only the six-week induction period, which is excluded.",
+        "Six of the maintenance tests are outside the range. TTR for this manual calculation is the proportion within range, not outside."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng196/resources/atrial-fibrillation-diagnosis-and-management-pdf-66142085507269#page=20"
+    },
+    {
+      "id": "NM12-010",
+      "d": "D",
+      "chapter": "Nursing-Management-and-Education",
+      "topic": "Vaccine inventory maximum stock calculation",
+      "stem": "In an inventory-control exercise using India's 2017 Immunization Handbook for Medical Officers, a PHC consumes 320 vaccine doses over a four-week working period. Its lead time is one week and its designated buffer stock is one week's average consumption. What maximum stock level follows the handbook's minimum/maximum model?",
+      "opts": [
+        "480 doses: 320 working stock plus 160 minimum stock.",
+        "400 doses: 320 working stock plus only 80 buffer doses.",
+        "160 doses: lead-time stock plus buffer stock only.",
+        "320 doses: working stock alone."
+      ],
+      "rationales": [
+        "Weekly consumption is 320 ÷ 4 = 80 doses. Minimum stock equals lead-time stock plus buffer stock, 80 + 80 = 160 doses. Maximum equals minimum plus the 320-dose working stock, yielding 480 doses. This is a stock planning exercise, not a direction to order without checking actual stock and current programme requirements.",
+        "This omits the 80 doses used during the lead time and therefore underestimates the model's maximum.",
+        "160 doses is the minimum/reorder level, not the maximum stock level.",
+        "320 doses is the working stock between orders, not the total peak stock in this model."
+      ],
+      "src": "https://www.nhm.gov.in/New_Updates_2018/NHM_Components/Immunization/Guildelines_for_immunization/Immunization_Handbook_for_Medical_Officers%202017.pdf#page=142"
+    }
+  ]
+}
