@@ -22,46 +22,44 @@ STATE_BRANCH="sarkaripe-exams-publisher-state"
 MEDIA_PREFIX="refs/heads/sarkaripe-exams-social-media/"
 TZ=ZoneInfo("Asia/Kolkata")
 
+def required_exams_user_id(value):
+    if not isinstance(value,str) or not re.fullmatch(r"[1-9][0-9]*",value):
+        raise RuntimeError("Set EXAMS_IG_USER_ID to the numeric Instagram Graph account ID for @sarkaripe.exams. Account discovery is disabled.")
+    return value
+
 class ExamsMeta(Meta):
-    """Inherited HTTPS transport, bearer header and publishing methods;
-    the Nursing account check is NEVER called."""
+    """Inherited HTTPS transport and publishing methods; Nursing verify is never called."""
     def verify(self):
-        user=self.user_id
-        if not user:
-            matches=set(); cursors=set()
-            params={"fields":"id,username","limit":"100"}
-            for _ in range(20):
-                result=self.call("me/assigned_instagram_accounts",params)
-                for row in result.get("data",[]):
-                    candidate=str(row.get("id",""))
-                    if row.get("username","").lower()==ACCOUNT and candidate.isdigit(): matches.add(candidate)
-                paging=result.get("paging",{})
-                if not paging.get("next"): break
-                cursor=paging.get("cursors",{}).get("after")
-                if not isinstance(cursor,str) or not cursor or cursor in cursors:
-                    raise RuntimeError("Account discovery pagination incomplete.")
-                cursors.add(cursor); params["after"]=cursor
-            else: raise RuntimeError("Account discovery limit reached.")
-            if len(matches)!=1:
-                raise RuntimeError("Expected exactly one assigned Exams account. Check Meta asset access.")
-            user=matches.pop()
+        user=required_exams_user_id(self.user_id)
         result=self.call(user,{"fields":"id,username"})
-        if str(result.get("id",""))!=user or result.get("username","").lower()!=ACCOUNT:
+        name=result.get("username")
+        if str(result.get("id",""))!=user or not isinstance(name,str) or name.lower()!=ACCOUNT:
             raise RuntimeError("Configured token or ID does not match @sarkaripe.exams.")
         return user
 
+def configured_exams_user_id():
+    try:
+        return required_exams_user_id(os.environ.get("EXAMS_IG_USER_ID",""))
+    except RuntimeError:
+        # Do not reveal the configured value, including malformed input.
+        print("Set repository Actions variable EXAMS_IG_USER_ID to the numeric Instagram Graph account ID for @sarkaripe.exams. Account discovery is disabled.")
+        raise
+
 def meta():
+    user=configured_exams_user_id()
     if not os.environ.get("EXAMS_META_TOKEN"):
         print("Selected Meta secret is missing. Do not print or paste the token.")
         raise RuntimeError("Selected Meta secret missing.")
     return ExamsMeta(os.environ.get("EXAMS_META_TOKEN",""),
-        os.environ.get("EXAMS_IG_API_VERSION") or DEFAULT_API_VERSION,
-        os.environ.get("EXAMS_IG_USER_ID",""))
+        os.environ.get("EXAMS_IG_API_VERSION") or DEFAULT_API_VERSION,user)
 
-def verify_account(api):
-    try: user=api.verify()
+def verify_account(api,expected=None):
+    try:
+        user=api.verify()
+        if expected is not None and user!=expected:
+            raise RuntimeError("Exams account changed.")
     except Exception:
-        print("Exact Exams account access check failed. Inspect Meta asset assignment and optional Exams user ID.")
+        print("Exact Exams account access check failed. Inspect the configured Exams user ID and Meta asset assignment.")
         raise RuntimeError("Exams account access not verified.") from None
     try: api.verify_quota(user)
     except Exception:
@@ -183,7 +181,9 @@ def build(hour,date,used,prior_stems=(),require=False,preview=False):
     return questions,images,caption(questions,hour),mode
 
 def live(root=ROOT):
-    now=dt.datetime.now(TZ); slot,hour=authorize(now); current_main(root)
+    now=dt.datetime.now(TZ); slot,hour=authorize(now)
+    configured_exams_user_id() # reject missing or malformed ID before Git or Meta network work
+    current_main(root)
     state=State(root)
     try:
         if slot in state.data["slots"]:
@@ -191,6 +191,7 @@ def live(root=ROOT):
         api=meta(); user=verify_account(api)
         print("Exact Exams account verified; no Nursing account accepted.",flush=True)
         questions,images,cap,mode=build(hour,now.date(),state.data["used_ids"],state.data["used_stems"])
+        verify_account(api,user)
         if authorize(dt.datetime.now(TZ))!=(slot,hour): raise RuntimeError("Slot window closed.")
         current_main(root)
         entry={"status":"reserved","source":mode,"questions":[q.id for q in questions]}
@@ -203,10 +204,9 @@ def live(root=ROOT):
         state.save("Record Exams temporary media "+slot)
         urls=hosted.urls(); validate_public_images(urls)
         container=api.build(user,urls,cap)
+        verify_account(api,user)
         if authorize(dt.datetime.now(TZ))!=(slot,hour): raise RuntimeError("Slot window closed.")
         current_main(root)
-        # Recheck exact account immediately before irreversible publish.
-        if api.verify()!=user: raise RuntimeError("Exams account changed.")
         entry.update(status="publishing",creation_id=container)
         state.save("Record Exams publish intent "+slot)
         mid=api.publish(user,container)
