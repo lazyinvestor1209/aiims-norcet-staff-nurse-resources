@@ -1,0 +1,975 @@
+{
+  "schema": 1,
+  "exam": "ssc",
+  "publicationStatus": "evidence-only-not-active",
+  "questionCount": 25,
+  "chapters": [
+    {
+      "id": "quant-number-system",
+      "name": "Number System",
+      "subject": "quant",
+      "topics": [
+        {
+          "id": "decimal-computation",
+          "name": "Decimal Computation"
+        },
+        {
+          "id": "divisibility",
+          "name": "Divisibility"
+        },
+        {
+          "id": "fractions",
+          "name": "Fractions"
+        }
+      ]
+    },
+    {
+      "id": "quant-algebra",
+      "name": "Algebra",
+      "subject": "quant",
+      "topics": [
+        {
+          "id": "algebraic-identities",
+          "name": "Algebraic Identities"
+        },
+        {
+          "id": "elementary-surds",
+          "name": "Elementary Surds"
+        },
+        {
+          "id": "linear-graphs",
+          "name": "Linear Graphs"
+        }
+      ]
+    },
+    {
+      "id": "quant-geometry",
+      "name": "Geometry",
+      "subject": "quant",
+      "topics": [
+        {
+          "id": "triangle-centres",
+          "name": "Triangle Centres"
+        },
+        {
+          "id": "triangle-congruence",
+          "name": "Triangle Congruence"
+        },
+        {
+          "id": "triangle-inequality",
+          "name": "Triangle Inequality"
+        },
+        {
+          "id": "circle-tangents",
+          "name": "Circle Tangents"
+        },
+        {
+          "id": "triangle-angle-bisectors",
+          "name": "Triangle Angle Bisectors"
+        }
+      ]
+    },
+    {
+      "id": "quant-mensuration",
+      "name": "Mensuration",
+      "subject": "quant",
+      "topics": [
+        {
+          "id": "quadrilaterals",
+          "name": "Quadrilaterals"
+        },
+        {
+          "id": "cuboids",
+          "name": "Cuboids"
+        },
+        {
+          "id": "circle-lengths",
+          "name": "Circle Lengths"
+        },
+        {
+          "id": "spheres",
+          "name": "Spheres"
+        },
+        {
+          "id": "triangular-pyramids",
+          "name": "Triangular Pyramids"
+        }
+      ]
+    },
+    {
+      "id": "quant-trigonometry",
+      "name": "Trigonometry",
+      "subject": "quant",
+      "topics": [
+        {
+          "id": "standard-ratios",
+          "name": "Standard Trigonometric Ratios"
+        },
+        {
+          "id": "standard-identities",
+          "name": "Standard Trigonometric Identities"
+        }
+      ]
+    },
+    {
+      "id": "quant-data-interpretation",
+      "name": "Data Interpretation",
+      "subject": "quant",
+      "topics": [
+        {
+          "id": "frequency-polygons",
+          "name": "Frequency Polygons"
+        },
+        {
+          "id": "bar-diagrams",
+          "name": "Bar Diagrams"
+        },
+        {
+          "id": "histograms",
+          "name": "Histograms"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ssc:cgl-t1-m02-q01",
+      "chapterId": "quant-number-system",
+      "topicId": "decimal-computation",
+      "objective": "Place the decimal point correctly when multiplying two decimals",
+      "difficulty": "easy",
+      "text": "What is 0.24 × 0.035?",
+      "options": [
+        "0.084",
+        "0.0084",
+        "0.00084",
+        "0.84"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "0.084 is ten times too large: 24 × 35 = 840, and there are five decimal places in the original factors altogether. The correct value is 0.00840.",
+        "Multiply 24 × 35 = 840. The two factors have two and three decimal places, so the product has five places: 0.00840 = 0.0084.",
+        "0.00084 is ten times smaller than the required product. The factors together have five decimal places, not six.",
+        "0.84 is one hundred times larger than the product; it discards two of the required five decimal places."
+      ],
+      "rationale": "A. Incorrect. 0.084 is ten times too large: 24 × 35 = 840, and there are five decimal places in the original factors altogether. The correct value is 0.00840.\n\nB. Correct. Multiply 24 × 35 = 840. The two factors have two and three decimal places, so the product has five places: 0.00840 = 0.0084.\n\nC. Incorrect. 0.00084 is ten times smaller than the required product. The factors together have five decimal places, not six.\n\nD. Incorrect. 0.84 is one hundred times larger than the product; it discards two of the required five decimal places.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-q02",
+      "chapterId": "quant-number-system",
+      "topicId": "divisibility",
+      "objective": "Use the last two digits to test divisibility by four",
+      "difficulty": "easy",
+      "text": "Which of these whole numbers is divisible by 4?",
+      "options": [
+        "7354",
+        "7358",
+        "7362",
+        "7352"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "The last two digits are 54. Since 54 ÷ 4 leaves remainder 2, the entire number is not divisible by 4.",
+        "The last two digits are 58, which leave remainder 2 when divided by 4.",
+        "The final two digits are 62. They also leave remainder 2 when divided by 4.",
+        "The last two digits, 52, equal 4 × 13. Hundreds are divisible by 4, so the whole number 7352 is divisible by 4."
+      ],
+      "rationale": "A. Incorrect. The last two digits are 54. Since 54 ÷ 4 leaves remainder 2, the entire number is not divisible by 4.\n\nB. Incorrect. The last two digits are 58, which leave remainder 2 when divided by 4.\n\nC. Incorrect. The final two digits are 62. They also leave remainder 2 when divided by 4.\n\nD. Correct. The last two digits, 52, equal 4 × 13. Hundreds are divisible by 4, so the whole number 7352 is divisible by 4.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-q03",
+      "chapterId": "quant-number-system",
+      "topicId": "fractions",
+      "objective": "Convert an improper fraction to a mixed number using quotient and remainder",
+      "difficulty": "easy",
+      "text": "Express 47/6 as a mixed number.",
+      "options": [
+        "7 5/6",
+        "8 1/6",
+        "7 1/6",
+        "6 5/7"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Dividing 47 by 6 gives quotient 7 and remainder 5. Thus 47/6 = 7 + 5/6.",
+        "8 1/6 is 49/6, not 47/6; eight whole groups of six already exceed 47.",
+        "7 1/6 is 43/6. The remainder after 42 is 5, not 1.",
+        "6 5/7 has denominator 7 and equals 47/7, not the given fraction."
+      ],
+      "rationale": "A. Correct. Dividing 47 by 6 gives quotient 7 and remainder 5. Thus 47/6 = 7 + 5/6.\n\nB. Incorrect. 8 1/6 is 49/6, not 47/6; eight whole groups of six already exceed 47.\n\nC. Incorrect. 7 1/6 is 43/6. The remainder after 42 is 5, not 1.\n\nD. Incorrect. 6 5/7 has denominator 7 and equals 47/7, not the given fraction.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-q04",
+      "chapterId": "quant-algebra",
+      "topicId": "algebraic-identities",
+      "objective": "Identify the signed cross-product coefficient in a squared trinomial",
+      "difficulty": "easy",
+      "text": "What is the coefficient of xy when (2x − 3y + z)² is expanded?",
+      "options": [
+        "−6",
+        "12",
+        "−12",
+        "6"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "−6 comes from multiplying 2x by −3y only once. The square includes that cross-product twice.",
+        "The two products are negative because 2x and −3y have opposite coefficient signs; +12 has the wrong sign.",
+        "The xy term is 2 × 2x × (−3y) = −12xy, so the coefficient is −12.",
+        "+6 misses both the negative sign and the factor of two for the cross-product."
+      ],
+      "rationale": "A. Incorrect. −6 comes from multiplying 2x by −3y only once. The square includes that cross-product twice.\n\nB. Incorrect. The two products are negative because 2x and −3y have opposite coefficient signs; +12 has the wrong sign.\n\nC. Correct. The xy term is 2 × 2x × (−3y) = −12xy, so the coefficient is −12.\n\nD. Incorrect. +6 misses both the negative sign and the factor of two for the cross-product.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-q05",
+      "chapterId": "quant-geometry",
+      "topicId": "triangle-centres",
+      "objective": "Locate the orthocentre of a right triangle at its right-angle vertex",
+      "difficulty": "easy",
+      "text": "Triangle ABC has a right angle at B. Where is its orthocentre?",
+      "options": [
+        "The midpoint of AC",
+        "At B",
+        "The midpoint of AB",
+        "The midpoint of BC"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "The midpoint of hypotenuse AC is the circumcentre of a right triangle, not its orthocentre.",
+        "The orthocentre is where the altitudes meet. AB and BC are perpendicular, so each is an altitude along a leg and they meet at B.",
+        "The midpoint of AB is not where all three altitudes meet; AB itself is one altitude.",
+        "The midpoint of BC is not the intersection of the altitudes. The two perpendicular legs meet at B."
+      ],
+      "rationale": "A. Incorrect. The midpoint of hypotenuse AC is the circumcentre of a right triangle, not its orthocentre.\n\nB. Correct. The orthocentre is where the altitudes meet. AB and BC are perpendicular, so each is an altitude along a leg and they meet at B.\n\nC. Incorrect. The midpoint of AB is not where all three altitudes meet; AB itself is one altitude.\n\nD. Incorrect. The midpoint of BC is not the intersection of the altitudes. The two perpendicular legs meet at B.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-q06",
+      "chapterId": "quant-geometry",
+      "topicId": "triangle-congruence",
+      "objective": "Identify sufficient congruence information using two sides and their included angle",
+      "difficulty": "easy",
+      "text": "Which information always guarantees that two triangles are congruent?",
+      "options": [
+        "Two corresponding sides and their included angle are equal",
+        "All three corresponding angles are equal",
+        "Only two corresponding sides are equal",
+        "Two corresponding sides and a non-included angle are equal"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "The side-angle-side (SAS) rule guarantees congruence when the two sides and the angle between them match.",
+        "Three equal angles guarantee similar shapes, but the triangles can have different sizes.",
+        "Matching two sides alone leaves the angle between them free to vary, so the third sides can differ.",
+        "Two sides and an angle not between them do not always guarantee congruence. In some cases two differently shaped triangles satisfy this information."
+      ],
+      "rationale": "A. Correct. The side-angle-side (SAS) rule guarantees congruence when the two sides and the angle between them match.\n\nB. Incorrect. Three equal angles guarantee similar shapes, but the triangles can have different sizes.\n\nC. Incorrect. Matching two sides alone leaves the angle between them free to vary, so the third sides can differ.\n\nD. Incorrect. Two sides and an angle not between them do not always guarantee congruence. In some cases two differently shaped triangles satisfy this information.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-q07",
+      "chapterId": "quant-geometry",
+      "topicId": "triangle-inequality",
+      "objective": "Use strict triangle inequalities to test a possible third side",
+      "difficulty": "easy",
+      "text": "Two sides of a triangle are 4 cm and 9 cm. Which length can be the third side?",
+      "options": [
+        "2 cm",
+        "5 cm",
+        "13 cm",
+        "8 cm"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "2 cm is too short: 4+2=6 cm, which is less than the longest given side of 9 cm. The three lengths cannot form a triangle.",
+        "5 cm gives 4+5=9 cm. The lengths would form a straight line, not a triangle with positive area.",
+        "13 cm equals 4+9 cm. Again the lengths form a straight line, not a triangle.",
+        "A third side must be strictly greater than 9−4=5 cm and strictly less than 9+4=13 cm. Only 8 cm lies strictly between those limits."
+      ],
+      "rationale": "A. Incorrect. 2 cm is too short: 4+2=6 cm, which is less than the longest given side of 9 cm. The three lengths cannot form a triangle.\n\nB. Incorrect. 5 cm gives 4+5=9 cm. The lengths would form a straight line, not a triangle with positive area.\n\nC. Incorrect. 13 cm equals 4+9 cm. Again the lengths form a straight line, not a triangle.\n\nD. Correct. A third side must be strictly greater than 9−4=5 cm and strictly less than 9+4=13 cm. Only 8 cm lies strictly between those limits.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-q08",
+      "chapterId": "quant-mensuration",
+      "topicId": "quadrilaterals",
+      "objective": "Calculate rhombus area from the lengths of its two perpendicular diagonals",
+      "difficulty": "easy",
+      "text": "The diagonals of a rhombus are 14 cm and 18 cm. What is its area?",
+      "options": [
+        "252 cm²",
+        "126 cm²",
+        "63 cm²",
+        "32 cm²"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "252 cm² multiplies the diagonals but omits the factor of one-half.",
+        "The area of a rhombus is half the product of its diagonals: 14 × 18 ÷ 2 = 126 cm².",
+        "63 cm² halves the product twice. Only one division by two is needed.",
+        "32 adds the diagonals; this is a length sum, not an area calculation."
+      ],
+      "rationale": "A. Incorrect. 252 cm² multiplies the diagonals but omits the factor of one-half.\n\nB. Correct. The area of a rhombus is half the product of its diagonals: 14 × 18 ÷ 2 = 126 cm².\n\nC. Incorrect. 63 cm² halves the product twice. Only one division by two is needed.\n\nD. Incorrect. 32 adds the diagonals; this is a length sum, not an area calculation.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-q09",
+      "chapterId": "quant-mensuration",
+      "topicId": "cuboids",
+      "objective": "Find the space diagonal of a cuboid using two applications of the Pythagorean theorem",
+      "difficulty": "easy",
+      "text": "A rectangular box has internal length 3 cm, width 4 cm and height 12 cm. What is the straight-line distance between two opposite corners that share no face?",
+      "options": [
+        "5 cm",
+        "12 cm",
+        "13 cm",
+        "19 cm"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "5 cm is the diagonal across a 3 cm by 4 cm base, found using √(3²+4²). It does not include the height.",
+        "12 cm is the vertical height alone. Opposite corners across the box also have a horizontal separation.",
+        "The base diagonal is √(3²+4²)=5 cm. Combining it with perpendicular height gives √(5²+12²)=√169=13 cm.",
+        "19 cm is the sum of the three edge lengths, 3+4+12. That is a path along edges, not the straight-line distance."
+      ],
+      "rationale": "A. Incorrect. 5 cm is the diagonal across a 3 cm by 4 cm base, found using √(3²+4²). It does not include the height.\n\nB. Incorrect. 12 cm is the vertical height alone. Opposite corners across the box also have a horizontal separation.\n\nC. Correct. The base diagonal is √(3²+4²)=5 cm. Combining it with perpendicular height gives √(5²+12²)=√169=13 cm.\n\nD. Incorrect. 19 cm is the sum of the three edge lengths, 3+4+12. That is a path along edges, not the straight-line distance.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-q10",
+      "chapterId": "quant-trigonometry",
+      "topicId": "standard-ratios",
+      "objective": "Recall tangent of sixty degrees from a standard right triangle",
+      "difficulty": "easy",
+      "text": "What is tan 60°?",
+      "options": [
+        "1/√3",
+        "√3",
+        "1/2",
+        "1"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "1/√3 is tan 30°, rather than tan 60°.",
+        "In a 30°–60°–90° triangle, the sides opposite and adjacent to 60° are in ratio √3:1. Hence tan 60° = √3.",
+        "1/2 is sin 30° or cos 60°, not tan 60°.",
+        "1 corresponds to tan 45°, not tan 60°."
+      ],
+      "rationale": "A. Incorrect. 1/√3 is tan 30°, rather than tan 60°.\n\nB. Correct. In a 30°–60°–90° triangle, the sides opposite and adjacent to 60° are in ratio √3:1. Hence tan 60° = √3.\n\nC. Incorrect. 1/2 is sin 30° or cos 60°, not tan 60°.\n\nD. Incorrect. 1 corresponds to tan 45°, not tan 60°.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-q11",
+      "chapterId": "quant-number-system",
+      "topicId": "decimal-computation",
+      "objective": "Compute powers and divide decimal values by using exact place-value scales",
+      "difficulty": "medium",
+      "text": "If x = 0.7 and y = 0.07, what is x³/y²?",
+      "options": [
+        "0.7",
+        "7",
+        "700",
+        "70"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "0.7 ignores that the denominator is based on a number ten times smaller than x; x³/y² is much larger than x.",
+        "7 would be x²/y, not x³/y². Here 0.343 is divided by 0.0049.",
+        "700 is ten times too large. Since x = 10y, x³/y² = 100x = 70.",
+        "x³ = 0.343 and y² = 0.0049. Dividing gives 70; equivalently x³/y² = x(x/y)² = 0.7 × 100."
+      ],
+      "rationale": "A. Incorrect. 0.7 ignores that the denominator is based on a number ten times smaller than x; x³/y² is much larger than x.\n\nB. Incorrect. 7 would be x²/y, not x³/y². Here 0.343 is divided by 0.0049.\n\nC. Incorrect. 700 is ten times too large. Since x = 10y, x³/y² = 100x = 70.\n\nD. Correct. x³ = 0.343 and y² = 0.0049. Dividing gives 70; equivalently x³/y² = x(x/y)² = 0.7 × 100.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-q12",
+      "chapterId": "quant-algebra",
+      "topicId": "elementary-surds",
+      "objective": "Express a nested square root as a positive sum of a whole number and a simple surd",
+      "difficulty": "medium",
+      "text": "Simplify √(29 + 12√5).",
+      "options": [
+        "3 + 2√5",
+        "2 + 3√5",
+        "3 + √5",
+        "6 + √5"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Squaring 3+2√5 gives 9+20+12√5=29+12√5. Because 3+2√5 is positive, it is the principal square root.",
+        "Squaring 2+3√5 gives 4+45+12√5=49+12√5. The constant part is too large.",
+        "Squaring 3+√5 gives 9+5+6√5=14+6√5, not the number under the root.",
+        "Squaring 6+√5 gives 36+5+12√5=41+12√5. The constant part is 41, not 29."
+      ],
+      "rationale": "A. Correct. Squaring 3+2√5 gives 9+20+12√5=29+12√5. Because 3+2√5 is positive, it is the principal square root.\n\nB. Incorrect. Squaring 2+3√5 gives 4+45+12√5=49+12√5. The constant part is too large.\n\nC. Incorrect. Squaring 3+√5 gives 9+5+6√5=14+6√5, not the number under the root.\n\nD. Incorrect. Squaring 6+√5 gives 36+5+12√5=41+12√5. The constant part is 41, not 29.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-q13",
+      "chapterId": "quant-algebra",
+      "topicId": "linear-graphs",
+      "objective": "Find an unknown coefficient by equating slopes of two parallel lines",
+      "difficulty": "medium",
+      "text": "The line kx − 4y = 7 is parallel to 3x + 2y = 5. Find k.",
+      "options": [
+        "6",
+        "−6",
+        "−3/2",
+        "3/2"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "k = 6 gives slope 6/4 = 3/2, but the second line has negative slope −3/2.",
+        "Rearrange the lines to y = (k/4)x − 7/4 and y = −(3/2)x + 5/2. Their slopes must be equal, so k/4 = −3/2 and k = −6.",
+        "−3/2 is the required slope, not k itself. The first slope is k/4.",
+        "3/2 has the wrong sign and is also a slope magnitude, not the required coefficient k."
+      ],
+      "rationale": "A. Incorrect. k = 6 gives slope 6/4 = 3/2, but the second line has negative slope −3/2.\n\nB. Correct. Rearrange the lines to y = (k/4)x − 7/4 and y = −(3/2)x + 5/2. Their slopes must be equal, so k/4 = −3/2 and k = −6.\n\nC. Incorrect. −3/2 is the required slope, not k itself. The first slope is k/4.\n\nD. Incorrect. 3/2 has the wrong sign and is also a slope magnitude, not the required coefficient k.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-q14",
+      "chapterId": "quant-geometry",
+      "topicId": "circle-tangents",
+      "objective": "Apply the tangent-secant length theorem using the entire secant from an external point",
+      "difficulty": "medium",
+      "text": "From an external point P, a tangent PT touches a circle at T. A secant from P crosses the circle at A and then B. If PA = 4 cm and PB = 25 cm, find PT.",
+      "options": [
+        "21 cm",
+        "2√21 cm",
+        "10 cm",
+        "100 cm"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "21 cm is AB = PB − PA. It is the part of the secant inside the circle, not the tangent length.",
+        "2√21 cm uses PA × AB under a square root. The theorem requires PA × PB, including the full secant.",
+        "The tangent-secant theorem gives PT² = PA × PB = 4 × 25 = 100 cm². Taking the positive square root gives PT = 10 cm.",
+        "100 is the numerical value of PT². The length itself is √100 = 10 cm."
+      ],
+      "rationale": "A. Incorrect. 21 cm is AB = PB − PA. It is the part of the secant inside the circle, not the tangent length.\n\nB. Incorrect. 2√21 cm uses PA × AB under a square root. The theorem requires PA × PB, including the full secant.\n\nC. Correct. The tangent-secant theorem gives PT² = PA × PB = 4 × 25 = 100 cm². Taking the positive square root gives PT = 10 cm.\n\nD. Incorrect. 100 is the numerical value of PT². The length itself is √100 = 10 cm.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-q15",
+      "chapterId": "quant-geometry",
+      "topicId": "triangle-centres",
+      "objective": "Derive the angle between internal angle bisectors at the incentre",
+      "difficulty": "medium",
+      "text": "The internal bisectors of angles A and B of triangle ABC meet at I. If angle C is 44°, what is angle AIB?",
+      "options": [
+        "68°",
+        "136°",
+        "88°",
+        "112°"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "68° is half of A+B, which equals (180−44)/2. It is the sum of the two angles at A and B in triangle AIB, not the angle at I.",
+        "136° is the entire sum A+B, not the angle between their internal bisectors.",
+        "88° doubles C. There is no such doubling in the angle-bisector formula.",
+        "In triangle AIB, the angles at A and B add to (180−44)/2 = 68°. Therefore angle AIB = 180−68 = 112°."
+      ],
+      "rationale": "A. Incorrect. 68° is half of A+B, which equals (180−44)/2. It is the sum of the two angles at A and B in triangle AIB, not the angle at I.\n\nB. Incorrect. 136° is the entire sum A+B, not the angle between their internal bisectors.\n\nC. Incorrect. 88° doubles C. There is no such doubling in the angle-bisector formula.\n\nD. Correct. In triangle AIB, the angles at A and B add to (180−44)/2 = 68°. Therefore angle AIB = 180−68 = 112°.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-q16",
+      "chapterId": "quant-mensuration",
+      "topicId": "circle-lengths",
+      "objective": "Compare cumulative circumference distances on concentric circular paths",
+      "difficulty": "medium",
+      "text": "Two complete concentric circular walking paths have radii 24 m and 25.5 m. How much farther does someone walk on the larger path after three full laps than someone taking three full laps on the smaller path?",
+      "options": [
+        "3π m",
+        "9π m",
+        "4.5π m",
+        "18π m"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "3π m is the difference for one lap only: 2π × 1.5. Three laps require three times that amount.",
+        "Each larger lap is longer by 2π(25.5−24)=3π m. Three laps add 3 × 3π=9π m.",
+        "4.5π m multiplies radius difference by π and three laps but misses the factor of two in circumference.",
+        "18π m doubles the correct difference. Circumference is 2πr, not 4πr."
+      ],
+      "rationale": "A. Incorrect. 3π m is the difference for one lap only: 2π × 1.5. Three laps require three times that amount.\n\nB. Correct. Each larger lap is longer by 2π(25.5−24)=3π m. Three laps add 3 × 3π=9π m.\n\nC. Incorrect. 4.5π m multiplies radius difference by π and three laps but misses the factor of two in circumference.\n\nD. Incorrect. 18π m doubles the correct difference. Circumference is 2πr, not 4πr.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-q17",
+      "chapterId": "quant-mensuration",
+      "topicId": "spheres",
+      "objective": "Determine volume fraction occupied by a sphere inscribed in a cube",
+      "difficulty": "medium",
+      "text": "A sphere fits exactly inside a cube, touching all six faces. What fraction of the cube's volume does the sphere occupy?",
+      "options": [
+        "π/6",
+        "π/3",
+        "π/4",
+        "π/8"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Let the cube side be a. The sphere's radius is a/2, so its volume is (4π/3)(a/2)³ = πa³/6. Dividing by a³ gives π/6.",
+        "π/3 doubles the true sphere-to-cube ratio. The radius is half the cube side and must be cubed in the sphere formula.",
+        "π/4 is the area ratio of an inscribed circle to a square, not the volume ratio of a sphere to a cube.",
+        "π/8 uses (a/2)³ but omits the sphere volume factor 4/3."
+      ],
+      "rationale": "A. Correct. Let the cube side be a. The sphere's radius is a/2, so its volume is (4π/3)(a/2)³ = πa³/6. Dividing by a³ gives π/6.\n\nB. Incorrect. π/3 doubles the true sphere-to-cube ratio. The radius is half the cube side and must be cubed in the sphere formula.\n\nC. Incorrect. π/4 is the area ratio of an inscribed circle to a square, not the volume ratio of a sphere to a cube.\n\nD. Incorrect. π/8 uses (a/2)³ but omits the sphere volume factor 4/3.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-q18",
+      "chapterId": "quant-trigonometry",
+      "topicId": "standard-identities",
+      "objective": "Simplify a trigonometric quotient using the Pythagorean identity and cancellation",
+      "difficulty": "medium",
+      "text": "For an acute angle θ, simplify (1 − sin² θ)/cos θ.",
+      "options": [
+        "sin θ",
+        "tan θ",
+        "cos θ",
+        "1"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "The numerator is cos² θ, not sin² θ. Its quotient by cos θ leaves cos θ.",
+        "tan θ equals sin θ/cos θ. The numerator here equals cos² θ, so the expression is not tangent.",
+        "Since sin² θ + cos² θ = 1, the numerator equals cos² θ. Cos θ is positive for an acute angle, so division leaves cos θ.",
+        "The quotient would be 1 if the numerator were cos θ; it is cos² θ instead."
+      ],
+      "rationale": "A. Incorrect. The numerator is cos² θ, not sin² θ. Its quotient by cos θ leaves cos θ.\n\nB. Incorrect. tan θ equals sin θ/cos θ. The numerator here equals cos² θ, so the expression is not tangent.\n\nC. Correct. Since sin² θ + cos² θ = 1, the numerator equals cos² θ. Cos θ is positive for an acute angle, so division leaves cos θ.\n\nD. Incorrect. The quotient would be 1 if the numerator were cos θ; it is cos² θ instead.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-q19",
+      "chapterId": "quant-data-interpretation",
+      "topicId": "frequency-polygons",
+      "objective": "Recover equal-width class boundaries from adjacent frequency-polygon midpoints",
+      "difficulty": "medium",
+      "text": "A frequency polygon for a grouped distribution has successive class midpoints 27.5, 32.5, 37.5 and 42.5. The classes are consecutive and have equal width. Which class interval has midpoint 37.5?",
+      "options": [
+        "30 to under 35",
+        "37.5 to under 42.5",
+        "32.5 to under 42.5",
+        "35 to under 40"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "30 to under 35 has midpoint 32.5; that is the previous class.",
+        "37.5 to under 42.5 has midpoint 40. The given 37.5 is the centre of its class, not its lower boundary.",
+        "32.5 to under 42.5 has midpoint 37.5, but its width is 10 while the midpoint spacing shows that class width is 5.",
+        "The successive midpoints differ by 5. Half a class width is 2.5, so the boundaries around 37.5 are 35 and 40."
+      ],
+      "rationale": "A. Incorrect. 30 to under 35 has midpoint 32.5; that is the previous class.\n\nB. Incorrect. 37.5 to under 42.5 has midpoint 40. The given 37.5 is the centre of its class, not its lower boundary.\n\nC. Incorrect. 32.5 to under 42.5 has midpoint 37.5, but its width is 10 while the midpoint spacing shows that class width is 5.\n\nD. Correct. The successive midpoints differ by 5. Half a class width is 2.5, so the boundaries around 37.5 are 35 and 40.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-q20",
+      "chapterId": "quant-data-interpretation",
+      "topicId": "bar-diagrams",
+      "objective": "Calculate one component's share of net growth represented by stacked bars",
+      "difficulty": "medium",
+      "text": "Two stacked bars show applications received in morning and afternoon. On Monday the counts are 30 and 40. On Tuesday they are 54 and 46. What percentage of the total increase from Monday to Tuesday comes from the morning count?",
+      "options": [
+        "80%",
+        "24%",
+        "54%",
+        "60%"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "The total rises from 70 to 100, an increase of 30. Morning rises by 54−30=24. Its contribution is 24/30 × 100 = 80%.",
+        "24 is the number of additional morning applications, not the percentage share of total increase.",
+        "54% is Tuesday's morning share of Tuesday's total. The question asks about the change between days.",
+        "60% does not use the actual total increase of 30. The relevant numerator is 24, so the share is 80%."
+      ],
+      "rationale": "A. Correct. The total rises from 70 to 100, an increase of 30. Morning rises by 54−30=24. Its contribution is 24/30 × 100 = 80%.\n\nB. Incorrect. 24 is the number of additional morning applications, not the percentage share of total increase.\n\nC. Incorrect. 54% is Tuesday's morning share of Tuesday's total. The question asks about the change between days.\n\nD. Incorrect. 60% does not use the actual total increase of 30. The relevant numerator is 24, so the share is 80%.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-q21",
+      "chapterId": "quant-number-system",
+      "topicId": "fractions",
+      "objective": "Recover numerator and denominator from two fraction changes with common additions and subtractions",
+      "difficulty": "difficult",
+      "text": "A positive fraction n/d has positive integer numerator n and denominator d. Subtracting 2 from each gives 3/5; adding 4 to each gives 5/7. What is n+d?",
+      "options": [
+        "24",
+        "28",
+        "26",
+        "30"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "A sum of 24 does not satisfy both fraction conditions. The equations 5n−3d=4 and 7n−5d=−8 uniquely give n=11 and d=17.",
+        "Cross multiplying gives 5n−3d=4 and 7n−5d=−8. Multiplying these equations by 7 and 5 respectively and subtracting gives 4d=68. Then d=17 and n=11. The sum is 28, and 9/15=3/5 and 15/21=5/7 verify both conditions.",
+        "26 is not the sum of 11 and 17. Solving both equations, rather than just one fraction condition, is necessary.",
+        "30 does not match the unique numerator 11 and denominator 17 found by eliminating n from the two equations."
+      ],
+      "rationale": "A. Incorrect. A sum of 24 does not satisfy both fraction conditions. The equations 5n−3d=4 and 7n−5d=−8 uniquely give n=11 and d=17.\n\nB. Correct. Cross multiplying gives 5n−3d=4 and 7n−5d=−8. Multiplying these equations by 7 and 5 respectively and subtracting gives 4d=68. Then d=17 and n=11. The sum is 28, and 9/15=3/5 and 15/21=5/7 verify both conditions.\n\nC. Incorrect. 26 is not the sum of 11 and 17. Solving both equations, rather than just one fraction condition, is necessary.\n\nD. Incorrect. 30 does not match the unique numerator 11 and denominator 17 found by eliminating n from the two equations.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-q22",
+      "chapterId": "quant-algebra",
+      "topicId": "algebraic-identities",
+      "objective": "Combine the sum-zero cubic identity and square-of-a-sum identity to evaluate a symmetric expression",
+      "difficulty": "difficult",
+      "text": "Real numbers a, b and c satisfy a+b+c=0, ab+bc+ca=−31, and a³+b³+c³=90. Find a²+b²+c²+2abc.",
+      "options": [
+        "62",
+        "152",
+        "122",
+        "92"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "62 equals the sum of squares alone, because 0=(a+b+c)²=a²+b²+c²+2(−31). It leaves out 2abc.",
+        "152 adds all 90 of the cube sum to 62. Since a+b+c=0, the cube sum is 3abc, not 2abc.",
+        "The square identity gives a²+b²+c²=62. The identity a³+b³+c³−3abc=(a+b+c)(a²+b²+c²−ab−bc−ca) gives 3abc=90, so abc=30. The requested value is 62+60=122.",
+        "92 adds abc only once to 62. The expression requires twice abc, so the total is 122."
+      ],
+      "rationale": "A. Incorrect. 62 equals the sum of squares alone, because 0=(a+b+c)²=a²+b²+c²+2(−31). It leaves out 2abc.\n\nB. Incorrect. 152 adds all 90 of the cube sum to 62. Since a+b+c=0, the cube sum is 3abc, not 2abc.\n\nC. Correct. The square identity gives a²+b²+c²=62. The identity a³+b³+c³−3abc=(a+b+c)(a²+b²+c²−ab−bc−ca) gives 3abc=90, so abc=30. The requested value is 62+60=122.\n\nD. Incorrect. 92 adds abc only once to 62. The expression requires twice abc, so the total is 122.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-q23",
+      "chapterId": "quant-geometry",
+      "topicId": "triangle-angle-bisectors",
+      "objective": "Apply the angle-bisector theorem and equal-altitude area ratio in succession",
+      "difficulty": "difficult",
+      "text": "In triangle ABC, AB=24 cm, AC=16 cm and the internal bisector of angle A meets BC at D. If the area of triangle ABC is 120 cm², what is the area of triangle ABD?",
+      "options": [
+        "72 cm²",
+        "48 cm²",
+        "60 cm²",
+        "80 cm²"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "The angle-bisector theorem gives BD:DC=AB:AC=24:16=3:2. Triangles ABD and ADC have the same altitude to BC, so their areas are also 3:2. ABD has 3/5 of 120, or 72 cm².",
+        "48 cm² is the area of ADC, which has 2/5 of the whole triangle, not 3/5.",
+        "60 cm² would split the area equally, as a median does. An angle bisector need not be a median when AB and AC differ.",
+        "80 cm² assigns two-thirds of the whole area to ABD. The base ratio 3:2 means its share is three-fifths, not two-thirds."
+      ],
+      "rationale": "A. Correct. The angle-bisector theorem gives BD:DC=AB:AC=24:16=3:2. Triangles ABD and ADC have the same altitude to BC, so their areas are also 3:2. ABD has 3/5 of 120, or 72 cm².\n\nB. Incorrect. 48 cm² is the area of ADC, which has 2/5 of the whole triangle, not 3/5.\n\nC. Incorrect. 60 cm² would split the area equally, as a median does. An angle bisector need not be a median when AB and AC differ.\n\nD. Incorrect. 80 cm² assigns two-thirds of the whole area to ABD. The base ratio 3:2 means its share is three-fifths, not two-thirds.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-q24",
+      "chapterId": "quant-mensuration",
+      "topicId": "triangular-pyramids",
+      "objective": "Derive lateral slant height from equilateral base inradius and vertical height, then add base area",
+      "difficulty": "difficult",
+      "text": "A regular right pyramid has an equilateral triangular base of side 12 cm and perpendicular height 6 cm. Its apex is directly above the centre of the base. What is its total surface area including the base?",
+      "options": [
+        "72√3 cm²",
+        "108 cm²",
+        "144√3 cm²",
+        "108√3 cm²"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "72√3 cm² is the lateral area alone. Total area also includes the equilateral base area 36√3 cm².",
+        "108 cm² omits √3 from the calculated areas; both the base and lateral face areas involve this factor.",
+        "144√3 cm² includes an extra base-sized area. There is only one base, and the three lateral faces together have area 72√3 cm².",
+        "The base inradius is 12√3/6=2√3 cm. The slant height to a side midpoint is √(6²+(2√3)²)=√48=4√3 cm. Lateral area = ½ × 36 × 4√3 = 72√3 cm². Base area = 12²√3/4=36√3 cm². The total is 108√3 cm²."
+      ],
+      "rationale": "A. Incorrect. 72√3 cm² is the lateral area alone. Total area also includes the equilateral base area 36√3 cm².\n\nB. Incorrect. 108 cm² omits √3 from the calculated areas; both the base and lateral face areas involve this factor.\n\nC. Incorrect. 144√3 cm² includes an extra base-sized area. There is only one base, and the three lateral faces together have area 72√3 cm².\n\nD. Correct. The base inradius is 12√3/6=2√3 cm. The slant height to a side midpoint is √(6²+(2√3)²)=√48=4√3 cm. Lateral area = ½ × 36 × 4√3 = 72√3 cm². Base area = 12²√3/4=36√3 cm². The total is 108√3 cm².",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-q25",
+      "chapterId": "quant-data-interpretation",
+      "topicId": "histograms",
+      "objective": "Estimate a grouped mean from unequal-width histogram densities and class midpoints",
+      "difficulty": "difficult",
+      "text": "A histogram has class intervals 0–10, 10–20 and 20–40 with respective frequency densities 1, 2 and 1.5. Estimate the mean using the class midpoints as representative values.",
+      "options": [
+        "50/3",
+        "55/3",
+        "125/6",
+        "25"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "50/3 is the unweighted mean of the three class midpoints, (5+15+30)/3. The classes contain unequal numbers of observations, so this is not the grouped estimate.",
+        "55/3 does not use the actual weighted sum 1250 and total frequency 60. The unequal last class width must be taken into account.",
+        "Frequencies are class width × density: 10, 20 and 30. Their midpoints are 5, 15 and 30. The weighted mean estimate is (10×5+20×15+30×30)/(10+20+30)=1250/60=125/6.",
+        "25 would overstate the contribution of the highest class; using the actual frequencies as weights gives about 20.83."
+      ],
+      "rationale": "A. Incorrect. 50/3 is the unweighted mean of the three class midpoints, (5+15+30)/3. The classes contain unequal numbers of observations, so this is not the grouped estimate.\n\nB. Incorrect. 55/3 does not use the actual weighted sum 1250 and total frequency 60. The unequal last class width must be taken into account.\n\nC. Correct. Frequencies are class width × density: 10, 20 and 30. Their midpoints are 5, 15 and 30. The weighted mean estimate is (10×5+20×15+30×30)/(10+20+30)=1250/60=125/6.\n\nD. Incorrect. 25 would overstate the contribution of the highest class; using the actual frequencies as weights gives about 20.83.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    }
+  ],
+  "mocks": [],
+  "candidateReview": {
+    "status": "independent-content-review-pass-publication-pending",
+    "profileId": "cgl-2026-tier1",
+    "targetMockId": "cgl-2026-tier1-mock-02",
+    "targetSection": "Quantitative Aptitude",
+    "sectionPosition": 3,
+    "questionPositions": "51–75",
+    "fullMockRequiredQuestions": 100,
+    "reviewedAgainstMain": "b75bb5e480f00a1fb863ff895a05861e770f9657",
+    "officialNotice": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=25",
+    "officialSyllabus": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31",
+    "officialPattern": "100 questions, four parts of 25; total 200 marks, 60 minutes with four 15-minute sectional timers; +2 correct, −0.5 incorrect, zero blank. Scribe accommodation not simulated.",
+    "difficulty": {
+      "easy": 10,
+      "medium": 10,
+      "difficult": 5
+    },
+    "answerPositions": {
+      "A": 6,
+      "B": 7,
+      "C": 6,
+      "D": 6
+    },
+    "answerKey": "BDACBADBCBDABCDBACDABCADC",
+    "contentReview": "Independent reviewer verified all 25 final keys and option rationales, including replacement objectives Q07/Q09/Q12 and correction of Q01 A rationale and geometrically feasible Q23 side lengths. Independent content review passed; artifact readback and publication pending.",
+    "reviewScope": [
+      "Latest actual main b75bb5e480f00a1fb863ff895a05861e770f9657 rechecked after #876: 200 live records, including prior pending English/GA40 now active; zero normalized stem collisions.",
+      "160 live SSC practice/mock records at b88746890ac2f2747e2c40ada73b5783051a5057, including all Mock01 and P01/P02/Reasoning R2 active records",
+      "40 pending exact English and General Awareness practice evidence records at de0c902dff6e9714cced2eaac0b0ae6a4d589b92 and a5b63168c97eb0164643dd7ebbadd09651784d66",
+      "60 held/original/R2 evidence records at 94d17c3a137e2b6ea84c196fb701a9be8e85cff3, 2af0f58872eeae0f97410d8d8d49ebf2ee2a00d8 and 6741481745905ee86379b2cd24cbda1eff83839e",
+      "343 extracted Quantitative Aptitude stems from 16 accessible private GovPrep modules at facae98ae06984311abc2ae496ab9b10ec4147e7; baseline 603 raw/551 normalized distinct stems, zero normalized exact hits. Reviewer additionally screened replacement objectives and retained questions."
+    ],
+    "scopeLimit": "No claim of global or inaccessible branch coverage, PYQ or official-question status. Full-mock cross-section review, current-base deduplication, immutable attempt history and validated publication required.",
+    "publicationRequirements": [
+      "Keep every reviewed flag false pending final coordinated full 100-question release review.",
+      "Evidence only: no active catalog, website counts or live attempts."
+    ]
+  }
+}
