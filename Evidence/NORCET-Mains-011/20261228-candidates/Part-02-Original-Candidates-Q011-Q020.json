@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM11-011",
+    "d": "M",
+    "chapter": "Professional-Ethics-Law-and-Informatics",
+    "topic": "Person-centered social care assessment choice",
+    "stem": "An adult with mobility limitations is arranging a social-care needs assessment. The service usually conducts interviews in its office, but the adult prefers a home visit. Which approach reflects NICE guidance?",
+    "opts": [
+      "Consider the person's preferred location and agree the assessment method.",
+      "Use the office because the same setting is required for comparable assessments.",
+      "Offer a home visit only if an assessment has already established complete dependence.",
+      "Ask the family to attend the office instead of involving the adult."
+    ],
+    "rationales": [
+      "A person-centered assessment considers practical preferences, including time, date, venue and method. An appropriate accessible home appointment can support the person's participation.",
+      "A standard office venue may be convenient for the service but should not override preferences automatically.",
+      "A person does not need proof of total dependence before their assessment arrangement can be discussed.",
+      "Family information can supplement participation, but should not automatically replace the adult's own contribution."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng86/chapter/Recommendations"
+  },
+  {
+    "id": "NM11-012",
+    "d": "M",
+    "chapter": "Respiratory-System",
+    "topic": "Ambulatory oxygen equipment matching requirements",
+    "stem": "A person with stable COPD has completed a specialist ambulatory oxygen assessment. The prescribed flow during activity is 3 L/min, and the person wants to spend several hours outdoors. When comparing suitable portable devices, what information is most directly required?",
+    "opts": [
+      "The prescribed flow rate together with the expected hours of use.",
+      "The resting respiratory rate together with the home oxygen supplier's location.",
+      "The patient's age together with the previous year's inhaler prescription count.",
+      "The prescribed flow rate without considering duration away from home."
+    ],
+    "rationales": [
+      "Both flow and duration determine how much oxygen the device needs to supply. The specialist can match the capacity and device delivery characteristics to the person's needs.",
+      "Resting respiratory rate and supplier location do not establish oxygen requirements for ambulatory use.",
+      "Age and inhaler count do not indicate how long a specific oxygen system will last.",
+      "Flow alone is not enough because a device also needs to provide the prescribed output for the expected time."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng115/resources/chronic-obstructive-pulmonary-disease-in-over-16s-diagnosis-and-management-pdf-66141600098245#page=40"
+  },
+  {
+    "id": "NM11-013",
+    "d": "M",
+    "chapter": "Neonatal-Nursing",
+    "topic": "Paladai feeding for newborn cleft lip or palate",
+    "stem": "A home-care nurse visits a newborn with a cleft palate who cannot feed effectively at the breast. The neonatal team has assessed swallowing and prescribed expressed breast milk by mouth. Under the Indian SSBSK home-care guidance, what feeding aid should be taught with the approved technique?",
+    "opts": [
+      "A paladai.",
+      "A standard infant suction bottle with a small opening.",
+      "A medicine dropper used to deliver an entire feed quickly.",
+      "A nasogastric tube inserted by the caregiver without further assessment."
+    ],
+    "rationales": [
+      "The paladai is a spouted feeding cup and is specifically mentioned in the Indian pathway for infants with cleft lip or palate. Feeding must follow the individual clinical assessment and teaching.",
+      "An infant with a cleft palate may have difficulty creating effective suction. The usual bottle may not be appropriate without specialist assessment.",
+      "Quickly delivering a full feed with a dropper does not support safe paced feeding.",
+      "A nasogastric tube might be used when clinically indicated, but the caregiver should not independently insert one instead of following the assessed oral feeding plan."
+    ],
+    "src": "https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf#page=129"
+  },
+  {
+    "id": "NM11-014",
+    "d": "M",
+    "chapter": "Child-Health-Nursing",
+    "topic": "F75 intake threshold for nasogastric feeding",
+    "stem": "A clinically stable hospitalized child with severe acute malnutrition is receiving the prescribed F-75 starter feed under the F-IMNCI pathway. Three consecutive feeds have been assessed: the child takes 72%, 66%, and 74% of the scheduled amount. What should the nurse discuss with the treating team?",
+    "opts": [
+      "Nasogastric supplementation of the prescribed feeding plan.",
+      "Continue oral feeds unchanged until intake is below 50% for a whole day.",
+      "Change directly to the catch-up diet F-100 because oral intake remains incomplete.",
+      "Increase each oral feed volume while keeping the same interval to make up the deficit."
+    ],
+    "rationales": [
+      "All three feeds were under 80% of the amount prescribed. The Indian F-IMNCI guidance considers nasogastric feeding if intake remains under 80% for two to three consecutive feeds. The care team selects and monitors the safe route.",
+      "Waiting until intake drops below 50% for a whole day ignores the specified threshold and could worsen undernutrition.",
+      "F-100 is used in the appropriate rehabilitation stage, not as an automatic response to poor intake during stabilization.",
+      "Increasing the volume offered by mouth does not correct persistent incomplete intake and may exceed tolerance."
+    ],
+    "src": "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Participant-Module-2023.pdf#page=201"
+  },
+  {
+    "id": "NM11-015",
+    "d": "E",
+    "chapter": "Anatomy-and-Physiology",
+    "topic": "Lingual frenulum normal anatomy",
+    "stem": "During oral examination, the nurse asks a person to lift the tongue. A midline fold of mucous membrane connects its underside to the floor of the mouth. What is this structure called?",
+    "opts": [
+      "Lingual frenulum.",
+      "Labial frenulum.",
+      "Palatoglossal arch.",
+      "Sublingual caruncle."
+    ],
+    "rationales": [
+      "The lingual frenulum is a mucosal fold linking the underside of the tongue to the floor of the mouth. Its form can influence tongue movement.",
+      "The labial frenulum connects the inner surface of the upper or lower lip to the gum.",
+      "The palatoglossal arch is a muscular fold that runs from the soft palate toward the tongue, not a midline fold underneath it.",
+      "The sublingual caruncle is a small papilla beside the lingual frenulum where a salivary duct opens. It is not the tethering fold itself."
+    ],
+    "src": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus"
+  },
+  {
+    "id": "NM11-016",
+    "d": "E",
+    "chapter": "Nutrition-and-Dietetics",
+    "topic": "Clothing becoming loose as possible nutritional risk",
+    "stem": "An adult reports that clothes which fitted comfortably a month ago are now loose. No intentional dietary change has been made and no previous weight is available. What should this observation prompt the nurse to assess?",
+    "opts": [
+      "Possible unintentional weight loss and nutritional risk.",
+      "Whether the person has developed a new food allergy.",
+      "Whether total fluid intake necessarily exceeds requirements.",
+      "Whether the person should be placed immediately on a weight-loss diet."
+    ],
+    "rationales": [
+      "Loose clothing can be a clue to a reduction in body weight. The nurse should assess weight history, nutrition and possible causes; the observation alone is not a diagnosis.",
+      "A change in clothing fit does not identify a particular food allergy.",
+      "Excess fluid commonly causes weight gain or swelling, though fluid balance should still be assessed if clinically relevant.",
+      "A weight-loss diet is not appropriate solely because someone reports unexplained loosening of clothes."
+    ],
+    "src": "https://www.nice.org.uk/guidance/qs24/chapter/Quality-statement-1-Screening-for-the-risk-of-malnutrition"
+  },
+  {
+    "id": "NM11-017",
+    "d": "M",
+    "chapter": "Endocrine-System",
+    "topic": "Capillary glucose monitoring medication risk during machinery operation",
+    "stem": "An adult with type 2 diabetes takes a medicine that can cause hypoglycaemia and regularly operates heavy machinery at work. The person is not using insulin. Which monitoring discussion is appropriate under NICE NG28?",
+    "opts": [
+      "Discuss capillary blood glucose self-monitoring because work-related hypoglycaemia matters.",
+      "Rely on HbA1c alone to identify low glucose just before operating machinery.",
+      "Offer urine ketone testing as the main way to detect immediate hypoglycaemia.",
+      "Defer discussion until insulin injections become necessary."
+    ],
+    "rationales": [
+      "Hypoglycaemia can affect concentration and safe operation of machinery. NICE includes oral medicines with this risk during driving or machinery operation among reasons to consider capillary self-monitoring. The person also needs individualized occupational safety advice.",
+      "HbA1c reflects average glucose over preceding months, not an immediate low glucose level.",
+      "Urine ketones do not identify current blood glucose or confirm hypoglycaemia.",
+      "A person does not need insulin therapy to have hypoglycaemia risk from other medicines."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng28/chapter/Blood-glucose-management"
+  },
+  {
+    "id": "NM11-018",
+    "d": "E",
+    "chapter": "Anatomy-and-Physiology",
+    "topic": "Oral vestibule anatomical location",
+    "stem": "During oral care, the nurse wipes the narrow space behind the lips and cheeks but outside the teeth and gums. Which part of the mouth is this?",
+    "opts": [
+      "Oral vestibule.",
+      "Oropharynx.",
+      "Hard palate.",
+      "Oral cavity proper."
+    ],
+    "rationales": [
+      "The oral vestibule is the pocket between the lips and cheeks on the outside and the teeth and gums on the inside. Food debris can collect there.",
+      "The oropharynx lies farther back in the throat, behind the mouth.",
+      "The hard palate is the firm anterior roof of the mouth.",
+      "The oral cavity proper is the main space internal to the dental arches, rather than outside the teeth."
+    ],
+    "src": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus"
+  },
+  {
+    "id": "NM11-019",
+    "d": "M",
+    "chapter": "Endocrine-System",
+    "topic": "Revisit diabetes diagnostic classification when treatment response atypical",
+    "stem": "An adult initially diagnosed with type 2 diabetes has ongoing unexplained weight loss and increasingly high glucose despite adherence to prescribed non-insulin medicines. Treatment intensification is being considered. What should the nurse flag to the diabetes team as part of review?",
+    "opts": [
+      "The possibility that the person's diabetes classification needs reassessment.",
+      "The need to confirm type 2 diabetes solely by repeating the previous HbA1c.",
+      "The need to replace structured treatment review with BMI monitoring.",
+      "The expectation that any non-insulin treatment should produce the same response in all diabetes types."
+    ],
+    "rationales": [
+      "Unexpected weight loss or poor response to non-insulin treatment can point to uncertainty in the original diagnosis. The team should reassess for other forms of diabetes and urgent metabolic deterioration as indicated.",
+      "HbA1c helps assess glucose control, but does not on its own determine the diabetes type.",
+      "BMI monitoring may be useful, but cannot substitute for assessment of unexplained weight loss and persistent hyperglycaemia.",
+      "Different diabetes types and individual circumstances can require different treatments; a uniform treatment response is not expected."
+    ],
+    "src": "https://www.nice.org.uk/guidance/NG28/chapter/reviewing-medicines"
+  },
+  {
+    "id": "NM11-020",
+    "d": "M",
+    "chapter": "Professional-Ethics-Law-and-Informatics",
+    "topic": "Preferred name during care contact",
+    "stem": "An adult resident has a different name in the legal identity record and says they prefer to be addressed by a shortened version. What is the best approach during ordinary care conversations?",
+    "opts": [
+      "Use the stated preferred name and maintain verified identifiers for clinical records and safety checks.",
+      "Use the legal name in every conversation because the electronic record contains it.",
+      "Ask the resident to change the formal identity record before any preferred name can be used.",
+      "Use a room number as the standard form of address instead of a name."
+    ],
+    "rationales": [
+      "Using a person's stated preferred name supports dignity and communication. Correct verified identifiers must still be used for documentation and patient safety.",
+      "The existence of a legal name in the record does not require it to be used in each ordinary conversation.",
+      "A formal change to the identity record is not necessary before staff respect a person's preferred address.",
+      "A room number is not a personal form of address or a reliable patient identifier."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng86/chapter/Recommendations"
+  }
+]
