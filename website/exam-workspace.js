@@ -53,8 +53,9 @@
   try{
    const response=await fetch(f.manifest,{cache:'no-cache'});if(!response.ok)throw Error('Catalog unavailable');
    const data=await response.json();if(data.schema!==1||data.exam!==f.id||!Array.isArray(data.chapters)||!Array.isArray(data.mocks)||count(data.questionCount)===null)throw Error('Invalid exam catalog');
-   if(f.id==='ssc'){if(!window.SarkariPeSSCData)throw Error('SSC validator unavailable');window.SarkariPeSSCData.validate(data);if(data.questionCount===0)throw Error('No reviewed SSC bank');}
-   return {f,loaded:true,catalog:data,questions:data.questionCount,chapters:data.chapters.length,mocks:data.mocks.length};
+   if(f.id==='ssc'){const D=window.SarkariPeSSCData;if(!D)throw Error('SSC validator unavailable');D.validate(data);if(data.questionCount===0)throw Error('No reviewed SSC bank');if(!D.catalogCounts&&(data.mocks.length||data.questions.some(q=>q.purpose==='mock')))throw Error('SSC mock engine unavailable');}
+   const totals=f.id==='ssc'&&window.SarkariPeSSCData.catalogCounts?window.SarkariPeSSCData.catalogCounts(data):null;
+   return {f,loaded:true,catalog:data,questions:totals?.total??data.questionCount,chapters:totals?.chapters??data.chapters.length,mocks:totals?.mocks??data.mocks.length};
   }catch{return {f,loaded:false,questions:null,chapters:null,mocks:null}}
  }
  function total(rows,field){const values=rows.map(r=>count(r[field]));return values.some(v=>v===null)?null:values.reduce((a,b)=>a+b,0)}
@@ -86,7 +87,13 @@
   return out
  }
  function historyEntries(rows,kind){
-  const entries=[];for(const row of rows)if(row.f.adapter==='legacy-nursing')entries.push(...nursingHistory(kind,row));
+  const entries=[];for(const row of rows){
+   if(row.f.adapter==='legacy-nursing')entries.push(...nursingHistory(kind,row));
+   else if(row.f.id==='ssc'&&kind==='resume'&&window.SarkariPeSSCData)try{
+    const attempts=window.SarkariPeSSCData.load(localStorage).filter(a=>a&&typeof a.id==='string'&&typeof a.mockId==='string'&&window.SarkariPeSSCData.profiles.some(p=>p.id===a.profileId)).sort((a,b)=>(b.completedAt||b.startedAt||0)-(a.completedAt||a.startedAt||0));
+    for(const a of attempts)entries.push({family:'SSC',title:a.mockTitle||a.title||a.mockId,detail:a.completedAt===null?'Saved mock attempt':'Completed mock result',href:E.href('ssc','mocks',{series:a.profileId,mock:a.mockId,attempt:a.id})})
+   }catch{}
+  }
   return entries
  }
  function historyCard(item,kind,preview=false){
@@ -163,7 +170,7 @@
  function studyPerformance(rows){
   const row=nursingActivityRow(rows),box=n('div','','exam-performance-body'),ssc=rows.find(r=>r.f.id==='ssc'&&r.loaded&&!r.upcoming&&r.catalog?.questions?.length);
   if(!row&&!ssc){box.append(empty('Your results will appear here after study resources are published.'));return box}
-  if(row)box.append(n('p','Nursing study activity on this device.','muted exam-scope-note'),resultPeriods(performanceStudyStats(loadRoutine())));if(ssc&&window.SarkariPeSSCData)box.append(n('p','SSC practice activity on this device.','muted exam-scope-note'),resultPeriods(window.SarkariPeSSCData.practiceSummary(localStorage,ssc.catalog)));return box
+  if(row)box.append(n('p','Nursing study activity on this device.','muted exam-scope-note'),resultPeriods(performanceStudyStats(loadRoutine())));if(ssc&&window.SarkariPeSSCData){const D=window.SarkariPeSSCData;box.append(n('p','SSC practice and mock activity on this device.','muted exam-scope-note'),resultPeriods((D.activitySummary||D.practiceSummary)(localStorage,ssc.catalog)))}return box
  }
  // All-family activity is a read-only union of real civil-day records. No answer
  // or check-in is synthesized, and neither family's storage keys are modified.
@@ -232,7 +239,7 @@
   const progressLabel=n('div','','daily-progress-label');progressLabel.append(n('strong','Daily goal · '+goal+' MCQs'),n('span',daily.total>=goal?'Goal reached':number(goal-daily.total)+' remaining'));dailyBox.append(progressLabel,meter);
   if(daily.extra)dailyBox.append(n('small','+'+number(daily.extra)+' marked done (not answers)','muted'));
   dailyBox.append(n('p',number(allTime)+' answers recorded across all study days','muted'),n('small','Answer totals are from Nursing; the streak includes Nursing and SSC study days.','muted'));box.append(dailyBox);
-  const ssc=rows.find(r=>r.f.id==='ssc'&&r.loaded&&!r.upcoming&&r.catalog?.questions?.length);if(ssc&&window.SarkariPeSSCData){const stats=window.SarkariPeSSCData.practiceSummary(localStorage,ssc.catalog);box.append(n('p',number(stats.daily.solved)+' SSC questions practised today · '+number(stats.unique)+' distinct SSC questions practised','muted exam-scope-note'))}
+  const ssc=rows.find(r=>r.f.id==='ssc'&&r.loaded&&!r.upcoming&&r.catalog?.questions?.length);if(ssc&&window.SarkariPeSSCData){const D=window.SarkariPeSSCData,stats=(D.activitySummary||D.practiceSummary)(localStorage,ssc.catalog),hasMocks=ssc.catalog.mocks.length>0;box.append(n('p',number(stats.daily.solved)+' SSC questions '+(hasMocks?'studied':'practised')+' today · '+number(stats.unique)+' distinct SSC questions '+(hasMocks?'studied':'practised'),'muted exam-scope-note'))}
   const streak=renderAllStreak(rows);if(streak)box.append(streak)
   return box
  }
@@ -246,7 +253,8 @@
   const note=n('p','Study days include Nursing and SSC. Answer totals currently come from Nursing.','exam-scope-note muted');
   surface.append(note,panelNode);
   const streak=renderAllStreak(rows,{annual:true});if(streak){streak.classList.add('metrics-streak');panelNode.before(streak)}
-  mountStudyHistory({getStats:()=>allHistoryStats(rows),additionalStorageKey:additionalStudyDayKey,studyDayNote:'Active days count distinct Nursing and SSC study dates. Manual check-ins do not add answered questions.'})
+  mountStudyHistory({getStats:()=>allHistoryStats(rows),additionalStorageKey:additionalStudyDayKey,studyDayNote:'Active days count distinct Nursing and SSC study dates. Manual check-ins do not add answered questions.'});
+  const ssc=rows.find(r=>r.f.id==='ssc'&&r.loaded&&!r.upcoming&&r.catalog?.questions?.length);if(ssc)surface.append(panel('SSC study performance',studyPerformance([ssc])))
  }
  function homeHeading(){
   const hero=n('div','','hero exam-family-hero'),copy=n('div','','hero-copy');
@@ -260,6 +268,15 @@
   main.replaceChildren(surface);surface.append(home?homeHeading():heading(labels[view],'Your '+(selected?selected.name:'cross-exam')+' study activity.'));
   const loading=n('p','Loading study resources…','muted');loading.setAttribute('role','status');surface.append(loading);
   const rows=await Promise.all(list.map(inventory));loading.remove();
+  if(view==='mocks'&&id==='ssc'&&window.SarkariPeSSC){
+   let backing=null;try{backing=window.localStorage}catch{}
+   const route=window.SarkariPeSSC.mockRoute?.(rows[0],new URLSearchParams(location.search),backing);
+   if(route&&!route.invalid&&window.SarkariPeSSC.render(surface,rows[0],view,{E,n,link,card,stats,empty,manifestList,number,labels,resultPeriods,mockRoute:route}))return;
+   if(window.SarkariPeTestCatalog?.render(surface,rows)){
+    if(route?.invalid){const message=empty('This test or saved attempt is unavailable. Choose an available series or open Resume study.');message.setAttribute('role','status');surface.prepend(message,link('Resume study',E.href('ssc','resume'),'panel-text-link'))}
+    return;
+   }
+  }
   if(view==='mocks'&&window.SarkariPeTestCatalog?.render(surface,rows))return;
   if(id==='ssc'&&window.SarkariPeSSC?.render(surface,rows[0],view,{E,n,link,card,stats,empty,manifestList,number,labels,resultPeriods}))return;
   if(home){
