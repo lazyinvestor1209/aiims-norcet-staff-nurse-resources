@@ -240,7 +240,7 @@ const videoSectionNames={theory:'YouTube video lectures',mcq:'MCQ practice video
 const videoLabels={theory:'Theory video',mcq:'MCQ video',pyq:'Reported PYQ discussion'};
 const nursingVideoProviders=[['Nursing Wallah',/\bnursing wallah\b/i],['Utkarsh Nursing',/\butkarsh nursing\b/i],['Nursing Next Live',/\b(?:nursing next live|NNL ONE)\b/i],['NPrep',/\bnprep\b/i],['Mission High Nursing',/\bmission high nursing\b/i],['Adda247 Nursing',/\badda\s*247\b/i],['Concept RNA',/\bconcept rna\b/i]];
 // Exact watch IDs whose public YouTube metadata identifies the channel. A title match alone is not independent verification.
-const verifiedVideoProviders=Object.freeze({q4pI8nzTclw:'Nursing Wallah',xZ3swc0zCeM:'Nursing Wallah',FEQ2SnUTFUw:'Concept RNA','6GR1zf147Ow':'Concept RNA',mdwz2JXbHtM:'Adda247 Nursing',P2pQTAGTo2s:'Utkarsh Nursing','zA2-dwg-Asw':'Vijay Education','TlYZorDiWrc':'NPrep','6W-NS9SVn0Y':'NPrep','oA6i1T-reQs':'NPrep','jPZamlPvg-I':'NPrep','WQ9oa9FOHuU':'NPrep','zPX2ytmeTWE':'NPrep','ej2ZsPmZ9IM':'Nursing Wallah',"zzOALvD1J9I":"NPrep","kSAEfbEuA_8":"NPrep","TNZiZauCP9o":"NPrep","JRHw8-KPSxw":"NPrep","jGQQWC5TG00":"NPrep","4Qkky5mo6Z0":"NPrep","0QZkxtRpoKU":"NPrep","G3akJ-34K34":"NPrep","KP2uczbZaUQ":"NPrep","v1t6-BMsL08":"Adda247 Nursing","ELnHRHgqIIQ":"Adda247 Nursing","5y2t3NkcV88":"Nursing Wallah"});
+const verifiedVideoProviders=Object.freeze({q4pI8nzTclw:'Nursing Wallah',xZ3swc0zCeM:'Nursing Wallah',FEQ2SnUTFUw:'Concept RNA','6GR1zf147Ow':'Concept RNA',mdwz2JXbHtM:'Adda247 Nursing',P2pQTAGTo2s:'Utkarsh Nursing','zA2-dwg-Asw':'Vijay Education','TlYZorDiWrc':'NPrep','6W-NS9SVn0Y':'NPrep','oA6i1T-reQs':'NPrep','jPZamlPvg-I':'NPrep','WQ9oa9FOHuU':'NPrep','zPX2ytmeTWE':'NPrep','ej2ZsPmZ9IM':'Nursing Wallah',"zzOALvD1J9I":"NPrep","kSAEfbEuA_8":"NPrep","TNZiZauCP9o":"NPrep","JRHw8-KPSxw":"NPrep","jGQQWC5TG00":"NPrep","4Qkky5mo6Z0":"NPrep","0QZkxtRpoKU":"NPrep","G3akJ-34K34":"NPrep","KP2uczbZaUQ":"NPrep","v1t6-BMsL08":"Adda247 Nursing","ELnHRHgqIIQ":"Adda247 Nursing","5y2t3NkcV88":"Nursing Wallah","vdVMDPdoDzw":"The Nurse","7ZKqY6Cz1QQ":"Concept RNA","ReH_1h4mzeA":"Concept RNA","3_LqEW07juU":"Concept RNA","m4YCLIxizLo":"The Nurse","ZEFUsCY7ufo":"The Nurse","6Gx16oRiE1M":"The Nurse","YpbauE52NBs":"Adda247 Nursing","OBXrQOag1zs":"Adda247 Nursing","s2BCKMkwWrU":"Adda247 Nursing","VzB6ln9qd6M":"The Nurse","OpoWHRT2wmY":"Adda247 Nursing","OAqcR_fK9Uc":"The Nurse"});
 function verifiedVideoProvider(v){return Object.hasOwn(verifiedVideoProviders,v.id)?verifiedVideoProviders[v.id]:''}
 function videoProvider(v){const title=v.title||'';return verifiedVideoProvider(v)||nursingVideoProviders.find(([name,pattern])=>pattern.test(title))?.[0]||''}
 function videoProviderBadge(v){return verifiedVideoProvider(v)}
@@ -305,15 +305,22 @@ function videoDoneButton(v){const button=node('button',undefined,'video-done-tog
 const videoRecentKey='nursing-video-recent-v1';
 function parseVideoRecent(raw){try{const rows=JSON.parse(raw||'[]');return Array.isArray(rows)?rows.filter(v=>v&&validVideoId(v.id)&&typeof v.title==='string'&&['theory','mcq','pyq'].includes(v.kind)&&typeof v.chapter==='string').slice(0,20):[]}catch{return []}}
 function rememberVideo(v,chapter){if(!validVideoId(v.id))return;const recent=parseVideoRecent(storage(videoRecentKey));storage(videoRecentKey,JSON.stringify([{id:v.id,title:v.title,kind:v.kind,chapter},...recent.filter(x=>x.id!==v.id)].slice(0,20)));drawVideoResume()}
+let recentVideoPage=0,recentVideoIncludeDone=false;
 function drawVideoResume(){
  const host=document.getElementById('home-video-resume');if(!host)return;
- const done=loadVideoDone(),last=parseVideoRecent(storage(videoRecentKey)).find(v=>!done.has(v.id));
- host.replaceChildren();
- if(!last){const browse=node('a','Explore YouTube videos →','panel-text-link');browse.href='./?progress=1&kind=videos';host.append(browse,pendingVideoLink());return}
- const row=node('div',undefined,'home-video-resume-row'),watch=node('a',undefined,'video-watch-link');
- watch.href='https://www.youtube.com/watch?v='+last.id;watch.target='_blank';watch.rel='noopener noreferrer';watch.append(youtubeIcon(),node('span',last.title));watch.onclick=()=>rememberVideo(last,last.chapter);
- const info=node('div',undefined,'home-video-resume-info');info.append(watch,node('small',last.chapter.replace(/-/g,' ')+' · '+videoLabels[last.kind]+' · '+videoCreatorLabel(last)));
- const button=videoDoneButton(last);row.append(info,button);host.append(row,pendingVideoLink());
+ const done=loadVideoDone(),seen=new Set(),all=parseVideoRecent(storage(videoRecentKey)).filter(v=>!seen.has(v.id)&&seen.add(v.id)),rows=all.filter(v=>recentVideoIncludeDone||!done.has(v.id));
+ host.replaceChildren();host.classList.add('home-video-resume-history');
+ if(all.some(v=>done.has(v.id))){const toggle=node('button',recentVideoIncludeDone?'Hide completed videos':'Show completed videos','history-video-filter');toggle.type='button';toggle.setAttribute('aria-pressed',String(recentVideoIncludeDone));toggle.onclick=()=>{recentVideoIncludeDone=!recentVideoIncludeDone;recentVideoPage=0;drawVideoResume();host.querySelector('.history-video-filter')?.focus({preventScroll:true})};host.append(toggle)}
+ if(!rows.length){const browse=node('a','Explore YouTube videos →','panel-text-link');browse.href='./?progress=1&kind=videos';host.append(browse,pendingVideoLink());return}
+ const info=historyPageInfo(rows.length,recentVideoPage);recentVideoPage=info.page;
+ for(const last of rows.slice(info.start,info.end)){
+  const row=node('div',undefined,'home-video-resume-row'),watch=node('a',undefined,'video-watch-link');
+  watch.href='https://www.youtube.com/watch?v='+last.id;watch.target='_blank';watch.rel='noopener noreferrer';watch.append(youtubeIcon(),node('span',last.title));watch.onclick=()=>{recentVideoPage=0;rememberVideo(last,last.chapter)};
+  const copy=node('div',undefined,'home-video-resume-info');copy.append(watch,node('small',last.chapter.replace(/-/g,' ')+' · '+videoLabels[last.kind]+' · '+videoCreatorLabel(last)));
+  row.append(copy,videoDoneButton(last));host.append(row);
+ }
+ const nav=historyPager(info,'recent videos',(next,control)=>{recentVideoPage=next;drawVideoResume();focusHistoryPage(host,control)});if(nav)host.append(nav);
+ host.append(pendingVideoLink());
 }
 if(typeof window!=='undefined'){
  window.addEventListener('storage',e=>{if(e.key===videoRecentKey||e.key===videoDoneKey||e.key===null)drawVideoResume()});
