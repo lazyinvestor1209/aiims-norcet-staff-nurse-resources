@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM11-041",
+    "d": "D",
+    "chapter": "Perioperative-Nursing",
+    "topic": "Duration-triggered surgical antibiotic prophylaxis repeat dose",
+    "stem": "The anaesthesia record shows an indicated prophylactic antibiotic given at 08:00 with an elimination half-life of 90 minutes. Surgery began at 08:05. At 09:40 the operation is still in progress and will continue for at least another hour. The perioperative team is following NICE NG125. Which action should the circulating nurse prompt?",
+    "opts": [
+      "Ask the anaesthesia team to review repeat prophylaxis now because more than one half-life has elapsed.",
+      "Wait until 10:30 because a repeat dose is needed only after two and a half hours.",
+      "Wait until closure because the initial dose covers every operation regardless of duration.",
+      "Request a different antibiotic solely because a longer operation is planned."
+    ],
+    "rationales": [
+      "The operation has lasted 95 minutes, which is longer than the stated 90-minute drug half-life; 100 minutes have elapsed since administration. NICE NG125 recommends repeat prophylaxis when surgery lasts longer than the drug's half-life. The anaesthesia team should confirm the repeat dose under the actual protocol; the figures are hypothetical.",
+      "There is no basis for the proposed 150-minute interval in this scenario. The guideline links repeat prophylaxis to the pharmacokinetics of the chosen agent.",
+      "As the drug concentration falls, protection may become inadequate during a prolonged operation. One dose cannot be assumed to cover every duration.",
+      "A prolonged operation alone does not establish a need to change antibiotics. The team should use the appropriate selected agent and local dosing policy."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng125/resources/surgical-site-infectionsprevention-and-treatment-pdf-66141660564421#page=8"
+  },
+  {
+    "id": "NM11-042",
+    "d": "E",
+    "chapter": "Emergency-and-Critical-Care-Nursing",
+    "topic": "Airway reassessment after fitted cervical collar",
+    "stem": "A trauma team has just fitted a correctly sized semi-rigid cervical collar to an adult with suspected spinal injury. The nurse had documented a patent airway immediately beforehand. What should the team check again directly after fitting the collar?",
+    "opts": [
+      "Airway patency.",
+      "Pupil size as the only immediate check.",
+      "Pain score alone.",
+      "Capillary refill alone."
+    ],
+    "rationales": [
+      "A collar can affect access to or position of the airway. NICE NG41 specifically calls for checking the airway again after a semi-rigid collar is fitted, while keeping appropriate spinal protection.",
+      "Pupil assessment is important in trauma care but does not confirm the airway remains open after collar fitting.",
+      "Pain assessment can guide comfort and treatment, but it does not establish airway patency.",
+      "Capillary refill provides information about peripheral perfusion, not whether the airway remains patent."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng41/chapter/Recommendations"
+  },
+  {
+    "id": "NM11-043",
+    "d": "M",
+    "chapter": "Neurological-System",
+    "topic": "Urgent head injury escalation without unavailable second observer",
+    "stem": "During head-injury observations, a nurse identifies new pupil inequality and worsening headache. The nurse checks the findings again and calls for another trained observer, but none is immediately available. Under NICE NG232, what should happen next?",
+    "opts": [
+      "Contact the supervising doctor immediately without waiting for a second observer.",
+      "Wait until the next routine observation so another nurse can confirm the change.",
+      "Continue monitoring without escalation until the Glasgow Coma Scale total falls by three points.",
+      "Record the change and contact the doctor only when the planned scan is due."
+    ],
+    "rationales": [
+      "New unequal pupils and worsening headache may indicate neurological deterioration. A second trained observer should confirm changes promptly if available, but lack of such staff must not delay urgent medical assessment.",
+      "Waiting for the next routine observation could delay treatment of a serious complication.",
+      "The identified signs already warrant urgent assessment; a particular additional drop in GCS is not required.",
+      "Documentation is important, but waiting for a planned scan is not appropriate in a deteriorating patient."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng232/resources/head-injury-assessment-and-early-management-pdf-66143892774085#page=35"
+  },
+  {
+    "id": "NM11-044",
+    "d": "M",
+    "chapter": "Pharmacology",
+    "topic": "Medication formulation or route review for acute stroke dysphagia",
+    "stem": "An adult admitted with acute stroke has failed the swallowing screen and the specialist has confirmed that oral medications cannot currently be taken safely. Several essential tablets remain on the medication record. What should the nurse arrange before the next doses?",
+    "opts": [
+      "Ask the prescriber and pharmacist to review each medicine's suitable formulation or route.",
+      "Crush every tablet into the same container for administration through the feeding tube.",
+      "Cancel all regular medicines permanently because swallowing is impaired.",
+      "Give the prescribed tablets whole with a small sip of water because they are essential."
+    ],
+    "rationales": [
+      "The need for the medicine and the safest way to deliver it must be reviewed together. NICE NG128 recommends reviewing oral medicines when acute stroke prevents adequate intake. Some tablets cannot be crushed, and some require a different route or preparation.",
+      "Crushing all tablets together can alter release characteristics, create interactions, or obstruct a feeding tube. Individual medicine guidance is necessary.",
+      "Temporary swallowing difficulty does not automatically remove the need for treatment; the prescriber must decide which medicines to continue or pause.",
+      "Essential treatment does not override aspiration risk. An appropriate alternative should be agreed before administering doses."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng128/resources/stroke-and-transient-ischaemic-attack-in-over-16s-diagnosis-and-initial-management-pdf-66141665603269#page=29"
+  },
+  {
+    "id": "NM11-045",
+    "d": "M",
+    "chapter": "Neurological-System",
+    "topic": "Persistent communication difficulty at scheduled stroke review",
+    "stem": "At a planned annual stroke review, a person who was discharged from speech rehabilitation months ago still cannot communicate basic needs reliably. The person wants further help. What should the reviewing nurse arrange under NICE NG236?",
+    "opts": [
+      "Re-referral to a speech and language therapist for detailed assessment and possible further treatment.",
+      "Reassurance that no further speech rehabilitation can be offered after the initial discharge.",
+      "A hearing test alone without evaluating the persistent communication difficulty.",
+      "Discharge from further review because the stroke did not occur recently."
+    ],
+    "rationales": [
+      "NICE advises referral back to speech and language therapy when communication problems persist at the six-month or annual review. Recovery needs vary, and a fresh assessment can identify treatment or communication supports.",
+      "Completion of an earlier rehabilitation course does not rule out additional benefit.",
+      "Hearing assessment may be useful where indicated, but alone it would not assess aphasia or other persistent communication problems.",
+      "Time elapsed since stroke is not a reason to ignore ongoing, important functional difficulties."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng236/chapter/Recommendations"
+  },
+  {
+    "id": "NM11-046",
+    "d": "E",
+    "chapter": "Nervous-System",
+    "topic": "Visual inattention reading cue to prompt scanning",
+    "stem": "A stroke survivor with assessed visual inattention repeatedly misses words at the left edge of a page during supervised rehabilitation. Which simple visual cue can help the person learn to scan toward the missed side?",
+    "opts": [
+      "Put a bright line along the left edge of the page.",
+      "Cover the left half of every page so it never needs to be scanned.",
+      "Move the entire page farther right each time words are missed.",
+      "Remove all visual cues and increase reading speed."
+    ],
+    "rationales": [
+      "A contrasting edge line can act as a reminder to look toward the neglected side. It is a task-specific cue used in rehabilitation rather than a treatment that restores vision by itself.",
+      "Covering the missed side prevents practice of the scanning skill being taught.",
+      "Consistently moving material to the attended side does not help the person practice noticing the neglected side.",
+      "Faster reading without supportive cues is unlikely to help a person who already misses material in one side of the visual field."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng236/resources/stroke-rehabilitation-in-adults-pdf-66143899492549#page=18"
+  },
+  {
+    "id": "NM11-047",
+    "d": "M",
+    "chapter": "Eye-and-ENT-Nursing",
+    "topic": "Urgent dental referral for unexplained oral cavity lump",
+    "stem": "During oral screening, a community nurse finds an unexplained firm lump on the inner lip of an adult. There is no obvious injury and no acute airway problem. Under NICE NG12, which referral is appropriate to assess the possibility of oral cancer?",
+    "opts": [
+      "Arrange prompt assessment by a dentist through the urgent referral pathway.",
+      "Wait for the lump to become painful before recommending any assessment.",
+      "Arrange an optometry review because the lesion is near the face.",
+      "Recommend routine review at the next annual health check without assessing the lump."
+    ],
+    "rationales": [
+      "An unexplained lump in the lip or oral cavity warrants urgent dental assessment under the stated suspected-cancer pathway. This is to establish the cause and does not mean a cancer diagnosis has already been made.",
+      "A serious oral lesion can be painless; pain is not a required trigger for assessment.",
+      "Eye assessment does not address an unexplained lesion of the inner lip.",
+      "Deferring unexplained oral findings to an annual check could delay diagnosis."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng12/resources/suspected-cancer-recognition-andreferral-pdf-1837268071621#page=56"
+  },
+  {
+    "id": "NM11-048",
+    "d": "M",
+    "chapter": "Perioperative-Nursing",
+    "topic": "Cognitive impairment in choosing postoperative PCA versus epidural",
+    "stem": "After major abdominal surgery, a patient cannot currently use oral opioids and cannot reliably understand or activate a patient-controlled analgesia button because of cognitive impairment. The pain team is choosing an appropriate prescribed technique. Which option should the nurse ask the team to consider under NICE NG180?",
+    "opts": [
+      "A continuous epidural technique if clinically suitable and supported by trained monitoring.",
+      "Giving the PCA button to visitors so they can activate each dose when the patient appears uncomfortable.",
+      "Increasing the PCA bolus so the patient does not need to understand the control as often.",
+      "Removing pain management until the patient can use the usual control independently."
+    ],
+    "rationales": [
+      "NICE advises considering the potential benefits of continuous epidural analgesia for people unable to take oral opioids who have cognitive impairment. Suitability depends on the clinical assessment, contraindications and trained monitoring; it is not an automatic order.",
+      "Unsupervised PCA by proxy can cause excess opioid dosing because the device is intended for a patient capable of understanding and activating it.",
+      "Increasing the bolus does not solve the patient's inability to use PCA safely and can increase adverse effects.",
+      "Cognitive difficulty is a reason to individualize analgesia, not to leave postoperative pain untreated."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng180/resources/perioperative-care-in-adults-pdf-66142014963397#page=13"
+  },
+  {
+    "id": "NM11-049",
+    "d": "E",
+    "chapter": "Child-Health-Nursing",
+    "topic": "Regular developmental play during severe malnutrition rehabilitation",
+    "stem": "A child receiving inpatient rehabilitation for severe malnutrition is medically stable but quiet, shows little spontaneous activity and rarely asks for attention. In addition to nutritional rehabilitation, what should the nurse help the caregiver include each day?",
+    "opts": [
+      "Gentle age-appropriate play, talking and affectionate interaction as tolerated.",
+      "Complete sensory isolation until the child's weight has returned to normal.",
+      "A long period of compulsory vigorous exercise even when the child is tired.",
+      "Attention only when the child cries or verbally asks for it."
+    ],
+    "rationales": [
+      "India's F-IMNCI module emphasizes emotional and physical stimulation during recovery. A malnourished child may not ask for interaction despite needing it. Gentle daily play and responsive caregiving support development alongside nutrition.",
+      "Withholding appropriate interaction may worsen developmental and emotional difficulties.",
+      "Activity should be suitable for the child's medical stability and energy, not exhausting forced exercise.",
+      "Quietness or reduced crying does not prove that a child has no needs. Responsive interaction should be offered proactively."
+    ],
+    "src": "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Participant-Module-2023.pdf#page=207"
+  },
+  {
+    "id": "NM11-050",
+    "d": "D",
+    "chapter": "Nutrition-and-Dietetics",
+    "topic": "Poor SAM rehabilitation weight gain interpretation and reassessment",
+    "stem": "A medically stable child in the rehabilitation phase of severe acute malnutrition weighs 7.00 kg at baseline, 7.02 kg after day 1, 7.04 kg after day 2 and 7.06 kg after day 3. Fluid status is comparable and no scale error is identified. Using the starting weight, which interpretation matches India's F-IMNCI guidance?",
+    "opts": [
+      "The average gain is about 2.9 g/kg/day, below 5 g/kg/day; arrange full reassessment for inadequate intake, unrecognized illness or other causes.",
+      "The average gain is approximately 8.6 g/kg/day, so no further assessment is required.",
+      "The child has gained 60 g/kg/day, indicating rapid recovery.",
+      "Any increase in weight over three days establishes adequate rehabilitation regardless of its rate."
+    ],
+    "rationales": [
+      "The total gain is 60 g over 3 days, or 20 g/day. Dividing by the starting weight of 7 kg gives about 2.86 g/kg/day. F-IMNCI identifies poor gain below 5 g/kg/day during rehabilitation as a reason for full assessment; each day here also falls below this threshold.",
+      "Dividing the total 60 g by 7 kg gives about 8.6 g/kg over all three days, not per day. The time interval must be included.",
+      "Sixty grams is the total absolute gain across three days, not the gain for each kilogram each day.",
+      "The rate and clinical circumstances matter. Slow gain can signal inadequate intake or an overlooked infection even when weight is increasing."
+    ],
+    "src": "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Participant-Module-2023.pdf#page=207"
+  }
+]
