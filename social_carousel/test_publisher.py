@@ -119,7 +119,7 @@ class TestPublisher(unittest.TestCase):
         self.assertIsNone(stats_for(dt.date(2027,1,10)))
     def test_empty_bank_fails_closed(self):
         with self.assertRaises(RuntimeError): choose([],fresh_state(),6,dt.date(2026,12,28))
-    def test_two_day_ratio_and_easy_challenge(self):
+    def test_easy_medium_ratio_and_easy_challenge(self):
         counts=Counter()
         for day in (dt.date(2026,12,28),dt.date(2026,12,29)):
             daily=Counter()
@@ -129,7 +129,7 @@ class TestPublisher(unittest.TestCase):
                 daily.update(plan)
             self.assertEqual(daily["Easy"],9)
             counts.update(daily)
-        self.assertEqual(counts,{"Easy":18,"Medium":9,"Difficult":3})
+        self.assertEqual(counts,{"Easy":18,"Medium":12})
     def test_near_duplicate_history(self):
         a=normalized_stem("Which vitamin is required for normal blood clotting in adults?")
         b=normalized_stem("Which vitamin is required for normal blood clotting in adult patients?")

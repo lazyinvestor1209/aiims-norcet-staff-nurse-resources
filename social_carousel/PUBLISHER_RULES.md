@@ -17,11 +17,14 @@ installed ChatGPT skill or a replacement for executable validation.
   duplicate review drafts.
 - Use the existing verified Meta authorization and GitHub Actions, public
   temporary JPEG hosting, Python, Pillow, Inkscape and Inter. No paid
-  credits, AI API, image service, paid scheduler or ChatGPT subscription
-  is needed by the scheduled job. Do not provision paid services.
+  credits, paid AI API, image service, paid scheduler or ChatGPT subscription
+  is needed. Optional Gemini generation uses only an owner-confirmed free-tier
+  project; never enable billing or paid features. Do not provision paid services.
 - No interactive approval is needed for established scheduled posts after
   the verified test gate. Do not dispatch an extra live test or change
-  credentials for a routine content or design revision.
+  credentials for a routine content or design revision. A separately requested
+  immediate test uses an unused slot today (and replaces that scheduled post),
+  is limited to one per day and retains all identity/quota/ledger guards.
 
 ## 2. Carousel and brand
 
@@ -59,7 +62,7 @@ Prioritize readability over adding decorative elements.
 Read existing independently authored/adapted, published nursing materials
 under `Chapters/*/Previous-Year-Questions/` and `Chapters/*/MCQs/`.
 Use question-level source and clinical-reference records, not invented
-questions or exam attributions. Prefer source-linked NORCET items first,
+medical facts or exam attributions. Prefer source-linked NORCET items first,
 then source-linked other nursing officer/staff nurse exams, then
 clinically supported original exam-pattern questions. Rotate subjects
 and prefer concise explanations among equally ranked choices.
@@ -68,16 +71,14 @@ Every question and answer card includes a compact difficulty badge:
 green Easy, amber Medium, or rose Difficult. Read explicit question
 metadata only; normalize explicitly labelled Hard to Difficult. Reject
 unclassified or contradictory labels; do not reclassify just to fill
-a quota. The target across ten complete scheduled posts (two days) is
-**60% Easy, 30% Medium, 10% Difficult** out of 30 questions. With 15
-questions/day exact one-day percentages are impossible, so alternate:
-
-- 9 Easy, 5 Medium, 1 Difficult on one day;
-- 9 Easy, 4 Medium, 2 Difficult on the other.
-
-Rotate the special slots. Q3 stays Easy. A missed slot may change the
-observed mix; never publish extra posts to compensate. Fail closed if
-the required unused class or a fitting design is unavailable.
+a quota. The target is **60% Easy and 40% Medium** (9 Easy, 6 Medium per complete
+day); the owner requests no Difficult questions for Instagram. Rotate the
+double-Medium slot daily. Q3 stays Easy. A missed slot may change the observed
+mix; never publish extra posts to compensate. Fail closed if the required
+unused class or a fitting design is unavailable. Prefer high-yield core
+nursing topics (foundations, anatomy/physiology, infection control, medical
+surgical, maternal/child/community/mental health), while preserving source
+eligibility and subject rotation.
 
 Use a small exam badge based on actual stored provenance. Include recorded
 NORCET session/year or other staff nurse exam where available, and qualify
@@ -105,6 +106,42 @@ claims with an unchecked model; deterministic template compilation is free
 but finite. Keep adding distinct source-checked content as the pool shrinks.
 Do not claim clinician certification from source checking or CI alone.
 
+### Optional Gemini source-grounded drafting (free tier)
+
+Only after the owner confirms the project is Free (billing not linked), keep
+`GEMINI_API_KEY` in repository Actions Secrets. The primary model is
+`gemini-3.8-flash`; `gemini-3.5-flash-lite` reviews all three fresh stems
+and plain-English explanations together. A transient primary API failure
+allows one Lite generation attempt with distinct `gemini-3.1-flash-lite`
+review. No search grounding, image API, paid tools or automatic paid upgrade.
+Maximum three requests per slot; no secret exposure or network calls from PR CI.
+
+Select three unused, source-linked anchors before drafting. Gemini creates
+fresh exam-style stems and simpler explanations constrained to the vetted
+source material, never inventing new clinical facts, changing options, keys,
+difficulty, references or source IDs. All AI questions are labelled
+**NORCET-style practice**, not PYQ. Preserve the stable source ID and BOTH
+original and generated stem fingerprints in the ledger. Reject copied,
+historically duplicate, malformed, answer-revealing, unsupported or too-long
+drafts, or any negative/ambiguous review. A single failed item discards the
+entire AI batch: use the three existing verified-bank questions (including the
+offline fact reserve). If no safe batch exists, skip the slot. Model review is
+not independent clinical certification and cannot guarantee semantic
+uniqueness or accuracy. Only already-vetted public educational evidence goes
+to Google; never send patient data, credentials or private material.
+
+Manual Actions dispatch `verify_gemini=true` on main creates a non-publishing
+preview with no Meta token or ledger write. Review the result before setting
+repository variable `IG_GEMINI_ENABLED=true` for scheduled generation. An
+explicit `publish_now=true` dispatch on main exercises Gemini immediately and
+uses the verified fallback if needed. This replaces the next eligible unused
+slot today; a repeated manual-test request that day is blocked by the ledger.
+Keep the existing verified bootstrap; never use the old publish_test input
+to create a second post. Inspect ledger `question_origin` for source/model
+and fallback status. This is source-bounded dynamic question writing, not an
+unlimited automatic clinical fact library; continue expanding vetted website
+content and fact reserve. A numerical accuracy claim requires measured review.
+
 ## 4. Answer and caption
 
 Use simple English in the answer cards: state the correct option, explain
@@ -113,8 +150,8 @@ jargon; when essential clinical terms are present, explain them in plain
 language if the reference supports the explanation. Preserve clinical
 accuracy, units, timing, qualifications, contraindications and negations.
 The free deterministic renderer makes conservative wording substitutions
-on existing sourced explanations; it does not invent medical reasoning or
-perform new independent clinical validation. If a source rationale is
+on existing sourced explanations. Gemini may simplify explanations only
+when the source-bounded review passes; neither is clinical certification. If a source rationale is
 unclear or wrong, repair and review the source rather than disguising it.
 
 A caption should naturally identify NORCET, nursing officer, staff nurse
@@ -173,6 +210,7 @@ online). The new maintainer must have appropriate repository permissions.
 Never copy the access token between chats or accounts.
 
 Track implementation in:
+- `social_carousel/gemini_mcq.py` and `test_gemini_mcq.py` — bounded free-tier source-grounded drafting, review and failure regression tests.
 - `social_carousel/question_bank.py` — provenance, clinical-reference,
   difficulty and question parsing.
 - `social_carousel/fact_bank.py` and `verified_facts.tsv` — reference-backed

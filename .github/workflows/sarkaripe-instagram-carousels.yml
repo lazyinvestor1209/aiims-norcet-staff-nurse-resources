@@ -25,6 +25,14 @@ on:
         description: 'Publish ONE test to @sarkaripe.nursing; after verified, allow schedules unless paused'
         type: boolean
         default: false
+      verify_gemini:
+        description: 'Test Gemini source-grounded generation and render preview; no Instagram/state writes'
+        type: boolean
+        default: false
+      publish_now:
+        description: 'Publish ONE early test in an unused slot today; requires confirmed bootstrap'
+        type: boolean
+        default: false
       slot:
         description: 'IST slot for dry-run preview (no Instagram write)'
         type: choice
@@ -40,7 +48,7 @@ permissions:
 
 jobs:
   preview:
-    if: github.event_name != 'schedule' && !inputs.verify_account && !inputs.publish_test
+    if: github.event_name != 'schedule' && !inputs.verify_account && !inputs.publish_test && !inputs.verify_gemini && !inputs.publish_now
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -64,7 +72,7 @@ jobs:
           retention-days: 2
 
   verify-account:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.verify_account && !inputs.publish_test
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.verify_account && !inputs.publish_test && !inputs.verify_gemini && !inputs.publish_now
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -80,9 +88,30 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
         run: /usr/bin/python3 social_carousel/publisher.py --verify-account
 
+  verify-gemini:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.verify_gemini && !inputs.verify_account && !inputs.publish_test && !inputs.publish_now
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install free rendering dependencies
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape
+      - name: Verify free-tier Gemini generation and review without publishing
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PREVIEW_SLOT: ${{ inputs.slot || '6' }}
+        run: /usr/bin/python3 social_carousel/publisher.py --verify-gemini --slot "$PREVIEW_SLOT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sarkaripe-gemini-preview
+          path: social-preview/
+          retention-days: 2
+
   publish:
     needs: [preview]
-    if: always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'push' && needs.preview.result == 'success') || (github.event_name == 'schedule' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'workflow_dispatch' && inputs.publish_test && !inputs.verify_account))
+    if: always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'push' && needs.preview.result == 'success') || (github.event_name == 'schedule' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'workflow_dispatch' && !inputs.verify_account && !inputs.verify_gemini && ((inputs.publish_test && !inputs.publish_now) || (inputs.publish_now && !inputs.publish_test))))
     concurrency:
       group: sarkaripe-instagram-publisher
       cancel-in-progress: false
@@ -104,9 +133,14 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_CRON: ${{ github.event.schedule }}
           IG_TEST_PUBLISH: ${{ inputs.publish_test }}
+          IG_PUBLISH_NOW: ${{ inputs.publish_now }}
+          IG_GEMINI_ENABLED: ${{ vars.IG_GEMINI_ENABLED }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           if [ "$GITHUB_EVENT_NAME" = "push" ] || [ "$IG_TEST_PUBLISH" = "true" ]; then
             /usr/bin/python3 social_carousel/publisher.py --publish-test
+          elif [ "$IG_PUBLISH_NOW" = "true" ]; then
+            /usr/bin/python3 social_carousel/publisher.py --publish-now
           else
             /usr/bin/python3 social_carousel/publisher.py
           fi

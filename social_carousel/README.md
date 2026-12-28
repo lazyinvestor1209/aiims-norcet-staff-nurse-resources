@@ -2,7 +2,8 @@
 
 This is a standalone publisher for the previously approved sky-blue five-slide
 carousel design. It reads the existing nursing question bank and compiles a curated
-reference-backed Easy/Medium fact reserve offline at runtime. It does not
+reference-backed Easy/Medium fact reserve offline at runtime, with optional
+free-tier Gemini drafting from vetted sources. It does not
 modify learner files, the website, existing CI, deployment configuration, or
 any study automations. It uses no paid model, paid image generator, or paid
 scheduler. A public repository with the standard GitHub-hosted runner and
@@ -83,10 +84,9 @@ scheduling or integration. It is the portable project playbook.
   1–4 are two question/answer pairs. Slide 5 is always an Easy unanswered
   challenge with four equal options, comment/share/save/follow prompts,
   a directional follow icon, website and Telegram. Never reveal Q3's answer.
-- Five daily posts contain 15 questions. Alternate 9 Easy / 5 Medium /
-  1 Difficult and 9 Easy / 4 Medium / 2 Difficult, rotating challenge
-  slots, for an exact 60/30/10 mix across two complete days. Unknown or
-  conflicting classifications are excluded; explicit Hard maps to Difficult.
+- Five daily posts contain 15 questions: 9 Easy / 6 Medium (60/40); no
+  Difficult questions per latest owner instruction. Rotate the double-Medium
+  slot; Q3 remains Easy. Unknown or conflicting classifications are excluded.
   If a required difficulty cannot be filled safely, do not post.
 - Prefer independently adapted, source-linked NORCET questions, then other
   government nursing exams, then existing original clinical-reference
@@ -119,7 +119,7 @@ guidance explicitly identified where relevant), checked on 2026-12-28.
 These are educational originals, not claimed past-paper questions or
 independently clinician-certified material.
 
-The code needs no external AI model, network calls or paid credentials to
+The offline reserve needs no external AI model, network calls or paid credentials to
 compile MCQs. It cannot invent unlimited new clinically reliable facts:
 keep adding distinct source-checked facts, or eligible published bank
 questions, to sustain daily publishing. Fact IDs are immutable and use the
@@ -127,6 +127,38 @@ same ledger as the existing question bank. Rewording or reshuffling never
 creates a fresh eligible fact. Source-linked NORCET and other exams keep
 selection priority. Never import a draft simply because it contains a
 reference URL.
+
+## Free-tier Gemini integration and one-time test
+
+Read the Gemini rules in [PUBLISHER_RULES.md](PUBLISHER_RULES.md). The owner
+creates a dedicated Google AI Studio Free-tier project, with no billing or
+paid features, and sets the repository Actions secret `GEMINI_API_KEY`.
+The API key itself cannot prove billing status; the owner must keep the
+project Free. Never add a payment method for this integration.
+
+* Run Actions → **SarkariPe Nursing Instagram carousels** on main with
+  `verify_gemini=true` and all other action flags false. It makes a bounded
+  generation/review request, renders 5 preview cards and writes no Instagram
+  or ledger state. The artifact contains non-secret evidence.
+* After inspecting the successful preview, set repository Actions variable
+  `IG_GEMINI_ENABLED=true` to use Gemini for scheduled posts. Unset/false
+  keeps the existing verified-bank selection. A missing key, quota limit,
+  request, safety, schema, review or render failure falls back to all three
+  verified-bank questions. No network calls in PR checks.
+* For a separately approved immediate publication, dispatch `publish_now=true`
+  with other action flags false, on main. It exercises Gemini even while
+  regular rollout is disabled, falls back if needed, verifies the existing
+  Meta test/identity/quota, uses the next eligible unused slot today, and
+  records the result in the shared ledger. One early test maximum per day.
+  Its slot will not post again at the scheduled time. Existing
+  `publish_test` only completes or verifies the original bootstrap.
+* Gemini drafts fresh source-bounded stems and plain-English explanations
+  from vetted anchors; it does not generate independently verified facts.
+  Stable question IDs, fixed options/keys, source citations, local checks and
+  separate model review protect against unsupported content. No fabricated
+  exam attributions. Track `question_origin` in the ledger; retain the
+  original and new stem hashes. No accuracy percentage or guarantee of
+  semantic deduplication follows from these checks.
 
 ## State, public assets, and failure recovery
 
@@ -170,7 +202,7 @@ python3 social_carousel/publisher.py --dry-run --slot 6
 This creates five portrait JPEGs, caption and evidence in `social-preview/`.
 No network publishing, repository mutation, or secret is needed for a preview.
 The GitHub pull-request job validates the real bank across 50 slots over ten
-consecutive dates, with 150 unique questions and the exact 60/30/10 mix.
+consecutive dates, with 150 unique questions and the exact 60/40 Easy/Medium mix.
 It also renders every reserve fact as a question/answer pair and every Easy
 fact as an unanswered bonus card.
 

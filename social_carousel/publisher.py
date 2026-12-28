@@ -9,6 +9,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 from urllib import request, parse, error
 from question_bank import load_bank, fingerprint, normalized_stem
+from gemini_mcq import Gemini, Rejected, generate_batch
 import approved_template as theme
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -64,6 +65,14 @@ def remember_questions(ledger,questions,bank=()):
     ledger["used_stems"].extend(q.stem_hash for q in questions)
     ledger["used_ids"].extend(q.id for q in questions)
     history.update(normalized_stem(q.stem) for q in questions)
+    # Gemini drafts retain the stable source ID. Remember the original source
+    # stem independently as well, guarding against later source-ID changes.
+    selected_ids={q.id for q in questions}
+    for source in bank:
+        if source.id in selected_ids:
+            history.add(normalized_stem(source.stem))
+            if source.stem_hash not in ledger["used_stems"]:
+                ledger["used_stems"].append(source.stem_hash)
     ledger["used_stem_texts"]=sorted(history)
 
 def near_duplicate(a,b):
@@ -76,14 +85,27 @@ def near_duplicate(a,b):
     return overlap>=.65 and SequenceMatcher(None,a,b,autojunk=False).ratio()>=.90
 
 def difficulty_plan(day,h):
-    # 15 questions/day cannot be divided into fractional MCQs.
-    # In alternating days use 9E/5M/1D and 9E/4M/2D. Rotate the
-    # challenging slots daily, and always keep the comment question Easy.
-    i=SLOTS.index(h); day_number=day.toordinal()
-    special=day_number%len(SLOTS)
-    if i==special: return ("Medium","Difficult","Easy")
-    if day_number%2 and i==(special+1)%len(SLOTS): return ("Easy","Difficult","Easy")
+    # User requests Easy and Medium only: 9E/6M each complete day.
+    # Rotate the double-Medium slot; the final comment question stays Easy.
+    special=day.toordinal()%len(SLOTS)
+    if SLOTS.index(h)==special: return ("Medium","Medium","Easy")
     return ("Easy","Medium","Easy")
+
+
+def immediate_slot_for(now,ledger):
+    """One explicitly requested early delivery, using an unoccupied slot today.
+    No new out-of-band slot; normal scheduling therefore cannot duplicate it.
+    """
+    if any(key.startswith(now.date().isoformat()+"-") and value.get("manual_test")
+           for key,value in ledger["slots"].items()):
+        raise RuntimeError("Immediate test already reserved today; no extra post created.")
+    for h in SLOTS:
+        target=now.replace(hour=h,minute=0,second=0,microsecond=0)
+        slot=f"{target.date().isoformat()}-{h:02d}"
+        if (now-target).total_seconds()<=90*60 and slot not in ledger["slots"]:
+            return slot,h
+    raise RuntimeError("No unused eligible slot today; no extra post created.")
+
 
 class State:
     def __init__(self, repo):
@@ -299,7 +321,11 @@ def choose(bank,ledger,h,day):
     def exam_rank(q):
         if q.label=="NORCET-style practice": return 2
         return 0 if re.search(r"\bNORCET\b",q.exam,re.I) else 1
-    candidates.sort(key=lambda q:(exam_rank(q),order.index(q.subject),len(q.explanation.split()),q.id))
+    # Prioritize high-yield fundamentals and core nursing subjects, without
+    # excluding other source-linked staff nurse/NORCET topics.
+    def subject_rank(q):
+        return 0 if re.search(r"foundation|anatom|physiolog|infection|medical surgical|child health|community health|obstetric|mental health",q.subject,re.I) else 1
+    candidates.sort(key=lambda q:(exam_rank(q),subject_rank(q),order.index(q.subject),len(q.explanation.split()),q.id))
     chosen=[]; slides=[]
     for difficulty in difficulty_plan(day,h):
         for q in candidates:
@@ -319,6 +345,40 @@ def choose(bank,ledger,h,day):
         else:
             raise RuntimeError(f"Insufficient unused, eligible {difficulty} questions that fit the design. No publication.")
     return chosen,slides
+
+def choose_with_gemini(bank,ledger,h,day,key,enabled=False,strict=False):
+    """All-or-nothing AI draft. Existing validated bank remains the fallback."""
+    anchors, fallback_images=choose(bank,ledger,h,day)
+    if not enabled:
+        return anchors,fallback_images,{"origin":"verified-bank"}
+    history=historical_stems(ledger,bank)
+    def duplicate(stem):
+        candidate=normalized_stem(stem)
+        return fingerprint(stem) in ledger["used_stems"] or any(near_duplicate(candidate,old) for old in history)
+    def similar_history(q,stem):
+        # Keep the review prompt bounded; local duplicate checks cover all
+        # stored stems, model review receives the most lexically related 25.
+        words=set(normalized_stem(stem).split())|set(normalized_stem(q.stem).split())
+        def rank(old):
+            tokens=set(old.split())
+            return len(words&tokens)/max(1,len(words|tokens))
+        return sorted(history,key=lambda x:(-rank(x),x))[:25]
+    try:
+        generated,model,reviewer=generate_batch(Gemini(key),anchors,similar_history,duplicate)
+        # Use the very same design, mix, history and duplicate gates.
+        chosen,images=choose(generated,ledger,h,day)
+        if {q.id for q in chosen}!={q.id for q in anchors} or len(images)!=5:
+            raise Rejected("draft batch did not render intact")
+    except (Rejected,RuntimeError,ValueError,AssertionError) as exc:
+        # Rejected messages are constructed locally and contain no input/key.
+        reason=str(exc) if isinstance(exc,Rejected) else "local rendering or validation failed"
+        print("Gemini batch not used: "+reason,flush=True)
+        if strict:
+            raise RuntimeError("Gemini acceptance test failed; no publication.") from None
+        return anchors,fallback_images,{"origin":"verified-bank","gemini_result":"fallback"}
+    print("Gemini batch passed source-bounded review and local checks.",flush=True)
+    return chosen,images,{"origin":"gemini-source-grounded","generation_model":model,"review_model":reviewer}
+
 
 def caption(questions,slot):
     subjects=" / ".join(dict.fromkeys(q.subject for q in questions))
@@ -349,10 +409,12 @@ def main():
     ap.add_argument("--dry-run",action="store_true")
     ap.add_argument("--verify-account",action="store_true")
     ap.add_argument("--publish-test",action="store_true")
+    ap.add_argument("--verify-gemini",action="store_true")
+    ap.add_argument("--publish-now",action="store_true")
     ap.add_argument("--slot",type=int,choices=SLOTS,default=6)
     ap.add_argument("--date",type=dt.date.fromisoformat,default=None)
     opts=ap.parse_args(); now=dt.datetime.now(TZ)
-    if sum((opts.verify_account,opts.dry_run,opts.publish_test))>1: raise RuntimeError("Choose exactly one run mode.")
+    if sum((opts.verify_account,opts.dry_run,opts.publish_test,opts.verify_gemini,opts.publish_now))>1: raise RuntimeError("Choose exactly one run mode.")
     if opts.verify_account:
         if os.environ.get("GITHUB_EVENT_NAME")!="workflow_dispatch" or os.environ.get("GITHUB_REF")!="refs/heads/main":
             raise RuntimeError("Account verification requires manual dispatch on main.")
@@ -361,6 +423,17 @@ def main():
     bank=load_bank(opts.root)
     print(f"Eligible bank entries: {len(bank)}",flush=True)
     print("Classified bank entries: "+", ".join(f"{d}: {sum(q.difficulty==d for q in bank)}" for d in ("Easy","Medium","Difficult")),flush=True)
+    if opts.verify_gemini:
+        if os.environ.get("GITHUB_EVENT_NAME")!="workflow_dispatch" or os.environ.get("GITHUB_REF")!="refs/heads/main":
+            raise RuntimeError("Gemini verification requires manual dispatch on main.")
+        day=opts.date or now.date()
+        chosen,images,origin=choose_with_gemini(bank,fresh_state(),opts.slot,day,
+                                               os.environ.get("GEMINI_API_KEY",""),enabled=True,strict=True)
+        write_media(images,opts.output)
+        (opts.output/"caption.txt").write_text(caption(chosen,f"{day.isoformat()}-{opts.slot:02d}"))
+        (opts.output/"evidence.json").write_text(json.dumps({"origin":origin,"questions":[q.__dict__ for q in chosen]},indent=2))
+        print("Gemini verified: 3 reviewed questions, 5 rendered slides; no Instagram or ledger mutation.")
+        return
     if opts.dry_run:
         day=opts.date or now.date()
         chosen,images=choose(bank,fresh_state(),opts.slot,day)
@@ -373,6 +446,11 @@ def main():
     if opts.publish_test:
         if event not in ("workflow_dispatch","push"): raise RuntimeError("Test publication requires manual dispatch or approved main integration push.")
         slot,h=test_slot_for(now)
+    elif opts.publish_now:
+        if event!="workflow_dispatch": raise RuntimeError("Immediate publication requires explicit manual dispatch.")
+        if os.environ.get("IG_PUBLISH_ENABLED","") not in ("","true"):
+            print("Live scheduling paused; no account mutation."); return
+        slot,h=None,None  # determine from the durable ledger under the publisher lock
     else:
         if event!="schedule": raise RuntimeError("Live publication requires schedule or explicit test dispatch.")
         if os.environ.get("IG_PUBLISH_ENABLED","") not in ("","true"):
@@ -393,6 +471,8 @@ def main():
                 prior.update(permalink=meta.verified_permalink(prior["media_id"]),test_verified=True)
                 state.save("Verify confirmed test carousel permalink")
             print("Test already published; no duplicate. Post:",prior["permalink"]); return
+        if opts.publish_now:
+            slot,h=immediate_slot_for(now,state.data)
         if slot in state.data["slots"]:
             prior=state.data["slots"][slot]
             print(f"Slot {slot} already {prior['status']}; will not publish again.")
@@ -402,9 +482,15 @@ def main():
             raise RuntimeError("Prior ambiguous publication must be reconciled manually.")
         meta=connected_meta(); user=meta.verify(); meta.verify_quota(user)
         print("Verified exact Instagram account @"+ACCOUNT+" before publication.")
-        chosen,images=choose(bank,state.data,h,now.date()); cap=caption(chosen,slot)
+        # Manual immediate test explicitly exercises Gemini. Ordinary scheduled
+        # publication uses it only after the owner enables the verified rollout.
+        use_gemini=opts.publish_now or (not opts.publish_test and os.environ.get("IG_GEMINI_ENABLED")=="true")
+        chosen,images,origin=choose_with_gemini(bank,state.data,h,now.date(),os.environ.get("GEMINI_API_KEY",""),use_gemini)
+        cap=caption(chosen,slot)
         entry={"status":"reserved","questions":[q.id for q in chosen],"stems":[q.stem_hash for q in chosen],
-               "evidence":[{"path":q.path,"exam":q.exam,"links":q.evidence,"difficulty":q.difficulty} for q in chosen],"caption":cap}
+               "evidence":[{"path":q.path,"exam":q.exam,"links":q.evidence,"difficulty":q.difficulty} for q in chosen],"caption":cap,
+               "question_origin":origin}
+        if opts.publish_now: entry["manual_test"]=True
         state.data["slots"][slot]=entry
         if opts.publish_test: state.data["test_slot"]=slot
         remember_questions(state.data,chosen,bank)

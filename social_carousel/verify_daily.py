@@ -32,8 +32,8 @@ for offset in range(10):
         counts.update(q.difficulty for q in questions)
         remember_questions(ledger,questions,bank)
         print(f"{day} {h:02d}:00 IST: {', '.join(q.difficulty for q in questions)}; five rendered slides, final unanswered challenge.")
-assert counts=={"Easy":90,"Medium":45,"Difficult":15},counts
+assert counts=={"Easy":90,"Medium":60},counts
 assert len(set(ledger["used_ids"]))==150
 assert len(set(ledger["used_stems"]))==152  # 150 new + 2 historical seed stems
-print(f"Ten-day readiness check passed: {dict(counts)}; 150 unique questions, 60/30/10 mix.")
+print(f"Ten-day readiness check passed: {dict(counts)}; 150 unique questions, 60/40 Easy/Medium mix.")
 print(f"Eligible bank: {len(bank)}; classified totals: {dict(Counter(q.difficulty for q in bank))}")
