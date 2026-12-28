@@ -153,6 +153,7 @@
       "github_run_id": "52328930307",
       "local_date": "2026-12-28",
       "media_commit": "54bd4ae89e92364b26a10e0a29406fc74d5e1934",
+      "media_id": "18111805448368378",
       "media_ref": "refs/heads/sarkaripe-social-media/reel-2026-12-28-20",
       "nominal_ist": "20:00",
       "nominal_slot": false,
@@ -167,7 +168,7 @@
       "questions": [
         "fact:neuro-ventricle"
       ],
-      "status": "publishing",
+      "status": "published",
       "stems": [
         "84879af3ae523c61a93c8668d00d886df7fa57325ae200d5835913b48879d93f"
       ],
