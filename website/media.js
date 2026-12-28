@@ -75,7 +75,7 @@ function decorateImages(target,p){
 }
 let diagramEngine,diagramSequence=0,diagramQueue=Promise.resolve();
 function loadDiagramEngine(){
- if(!diagramEngine)diagramEngine=import('https://cdn.jsdelivr.net/npm/mermaid@12.3.0/dist/mermaid.esm.min.mjs').then(m=>{const engine=m.default;engine.initialize({startOnLoad:false,securityLevel:'strict',htmlLabels:false,theme:'neutral',flowchart:{useMaxWidth:false,htmlLabels:false},suppressErrorRendering:true});return engine});
+ if(!diagramEngine)diagramEngine=import('./vendor/mermaid-12.3.0/mermaid.esm.min.mjs').then(m=>{const engine=m.default;engine.initialize({startOnLoad:false,securityLevel:'strict',htmlLabels:false,theme:'neutral',flowchart:{useMaxWidth:false,htmlLabels:false},suppressErrorRendering:true});return engine});
  return diagramEngine;
 }
 function diagramSource(text){

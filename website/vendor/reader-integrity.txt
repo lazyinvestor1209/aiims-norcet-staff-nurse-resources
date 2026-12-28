@@ -16,3 +16,32 @@ LICENSE: SHA-256 cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d3
 LICENSE-MPL: SHA-256 fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85; 16726 bytes
 
 DOMPurify is dual-licensed; both official license texts are retained. Existing reader configuration sanitizes a string in default HTML mode; it does not use IN_PLACE, hooks, or PARSER_MEDIA_TYPE XHTML mode. Version upgrades are separate from this availability correction.
+
+
+Mermaid 12.3.0 (MIT)
+Runtime source: https://registry.npmjs.org/mermaid/-/mermaid-12.3.0.tgz
+npm dist.integrity: sha512-4113TdXeLAsMruJ79OpFL5O8+LTFXhQqZ260rF3tgUmiNAtRm4Uume04I+65PRN6yZ69J4f8rVYWW8zRk65UYw==
+The official 26,280,147-byte tarball's SHA-512 was verified before extracting
+dist/mermaid.esm.min.mjs and every .mjs file under dist/chunks/mermaid.esm.min/.
+All 106 executable files are unchanged upstream bytes; bundled license notices
+remain intact. The upstream MIT LICENSE is copied verbatim as LICENSE.txt.
+Source maps and unrelated builds are excluded. The deterministic ZIP archive
+stored under deployment/vendor is 1,608,548 bytes; SHA-256
+891801aa71a8a7dfd26f2c9641c3d0e0fc7e2a19f4529b6a761904d785b64aa0.
+Its accompanying manifest records exact byte counts and SHA-256 per entry.
+The existing website build verifies and stages all 107 files offline. The lazy
+Mermaid dynamic import now resolves to the same-origin versioned asset with all
+relative chunks intact; strict security, sanitized source and isolated SVG
+rendering are unchanged. No runtime CDN, registry download, installation or
+new build-time network request is required.
+The Mermaid package itself is MIT; bundled dependencies have distinct licenses.
+The exact source maps identify 52 bundled dependency releases. The published
+integrities of all 52 npm tarballs were independently verified, and 54 original
+license/notice texts (including the fastdom README's MIT license section) are
+retained with package/source references in mermaid-12.3.0-third-party-notices.txt.
+SHA-256 972c3a7b4995b65cb282a522ef377f3e3b6847f69d45f03407cfdcd602017266;
+164116 bytes. The build verifies this notices file before staging.
+In particular elkjs 0.12.0 offers EPL-2.0 OR GPL-3.0-or-later; its original EPL
+2.0 license, exact release package and verified upstream source commits for
+elkjs and Eclipse ELK 0.12.0 are included in the notice file. No assertion that
+all bundled components are MIT-licensed is made.
