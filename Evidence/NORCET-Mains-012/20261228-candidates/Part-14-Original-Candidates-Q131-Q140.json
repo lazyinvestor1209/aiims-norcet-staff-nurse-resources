@@ -1,0 +1,287 @@
+{
+  "status": "Candidate only — non-learner, no active scoring or publication.",
+  "part": "Part 14, Q131–Q140, Section 4 second ten",
+  "count": 10,
+  "difficulty": {
+    "E": 4,
+    "M": 4,
+    "D": 2
+  },
+  "cumulative": {
+    "items": 140,
+    "E": 56,
+    "M": 56,
+    "D": 28,
+    "optionRationales": 560
+  },
+  "target": {
+    "questions": 160,
+    "E": 64,
+    "M": 64,
+    "D": 32,
+    "sections": 4,
+    "sectionQuestions": 40,
+    "sectionTarget": {
+      "E": 16,
+      "M": 16,
+      "D": 8
+    },
+    "minutesPerSection": 45,
+    "marking": "+1/-1/3/0",
+    "content": "Nursing only; no GK, Aptitude, or SSC."
+  },
+  "prior": {
+    "head": "1dd302776d575bf8d879e7f5887422d6d8d622ff",
+    "part01Blob": "d98d64dcd40da2606b378e2f6d775601dccabb16",
+    "part02Blob": "437da13c99bbb60a679288707d79e46a25485f97",
+    "part03Blob": "5657e93b6cdb9bbc8e937d8c7b8107d784c6e626",
+    "part04Blob": "4aba9edb15e485ee20d85809f3e204fb91975770",
+    "part05Blob": "07abc736ad7ed571ebe11061832ccb1a4663fc8c",
+    "part06Blob": "ee6b3cedc1c7fd44085a1de89a2dad679ebe6545",
+    "part07Blob": "2b0c0653a8d0530202a171edc0c0088c373549fa",
+    "part08Blob": "5a0be7257448187f29b35bbdf75bf74d0bc11f07",
+    "part09Blob": "dfafc674ad9d02c329d64bc8eebb510493c0dc9c",
+    "part10Blob": "35640be0247c1a9014e3b518c18b05522522ada2",
+    "part11Blob": "24bafdf2b9844036a1515c100ab96d5a7f3343c1",
+    "part12Blob": "c2e5e39e2e985e6bbde40014ca796e5756e58df8",
+    "part13Blob": "0b2b18019dbc13b92b386f077e30303934689c13"
+  },
+  "finalAssembly": "Section4 first twenty remain key-first Evidence. Preserve all three preceding exact section manifests. At Section4 completion deterministic aligned option/rationale permutation to 16E16M8D and A-D10 (4E4M2D per answer key), no >2 repeated letters. All160 require final board/peer and clinical release gate.",
+  "sourceBoard": {
+    "main": "80f9300fb5d897c289a95c8e66ae36f1e4411395",
+    "base": "bcffaabf9ee8e3e316cc3e47379262367bfe8a25",
+    "baseKeyedOccurrences": 49241,
+    "baseExportSha256": "f02022f1be53d1d52062bce3b31672a568458efb2c92913a66f94ea3d72fd797",
+    "exactDelta": {
+      "source": "Current main compare, #834 exact four files: 20 CP, 20 Hypothermia, two non-scoring release review files; canonical parser returned 40 keyed contributions",
+      "deltaExportSha256": "6eec97bfc098e42bea77bc1402432adc74d65fef1454ea9700d4d5a3b4247ce8",
+      "hypothermia": "3ddd99b646f539f1f7b6b303bc81e95401a87a44",
+      "cerebralPalsy": "59cf067e26787813309c10eec25ee672380854ab"
+    },
+    "screenedOccurrences": 49321,
+    "caveat": "Exact canonical parser keyed occurrences including active, archived, Evidence and Drafts duplicates; not unique live total.",
+    "postScreenedMainDelta": "Current comparison through f1ef6316: #841 20 Eye/Ear topical medication questions active exact bank cf12dea5416152ce2af2449e2508a9d0a1afa71a, review d1a03ab7f4a32f8b9dd2e5dcf98d49ff1e55b2a0, canonical parser 20 keyed and zero rejected; prior #838/#840 SSC/social and #839 policy gate do not change nursing questions. Four repaired Respiratory objectives screened as current peers. #843 Mains001 and Psychology01 history-safe difficulty versions, no new learning objectives; parent independently verified exact160 +120 stems/options/keys/IDs/explanations unchanged. #844 added exact 20 Rectal/Vaginal Easy questions. Fetched from actual80f9300f source, parsed question headings and answer-key markers for all20, appended to current lexical corpus; no other changed learner bank."
+  },
+  "sourceVerification": {
+    "references": "Official NICE CG143 current p12, p9; NG157 p18; NG217 p57 and p109; NG232 p31; NG29 p11/p18; CG115 p28; CG84 current p18. No recalled or official PYQ claim."
+  },
+  "screening": {
+    "active": "49,321 keyed occurrences incl exact #84420 and #843 metadata equivalent; current actual80f9300. Preliminary rejected neonatal meningitis sinus tract and pneumococcal referral and AED review3mo, AKI nephrostomy within12h, unexplained hematuria/proteinuria, pyonephrosis6h, epilepsy preconception levels, pretransfer motor GCS and fibronectin swab. Final all10 top5 and replacement Q132 top8, targeted concepts reviewed. Generic key worker Q132 conservatively replaced. No hard equivalent.",
+    "comparisonNotes": [
+      "Q131 safe coping adjunct to analgesia distinct from drug selection and pain monitoring.",
+      "Q132 new persistent function loss long after elective joint replacement, without infection or emergency signs, surgical review distinct from early postoperative rehab and surgical-site infection.",
+      "Q133 three-team epilepsy pregnancy shared care information distinct from referral and preconception medication monitoring.",
+      "Q134 child head injury family access during transfer, no unsafe guarantee or delay, distinct from GCS airway intervention and transfer explanation.",
+      "Q135 disease-specific school decline sleep EEG and neuropsychology evaluation distinct from generic regression referral or drug level testing.",
+      "Q136 choose BSA for precise fluid loss estimation distinct from pre-specified BSA calculation in Mains011Q87.",
+      "Q137 moderate acute sickle cell pain with previous analgesic strong opioid pathway distinct from opioid monitoring and adjunct relaxation.",
+      "Q138 coordinated treatment of coexisting alcohol and opioid misuse and additive mortality risk, distinct from naltrexone interactions and other comorbidity scenarios.",
+      "Q139 asymptomatic new pediatric IV hyponatremia hypotonic to isotonic and separate ADH risk restriction 50–80%, distinct from hypernatremia.",
+      "Q140 dual pediatric nonhypernatremic gastroenteritis deficit allowances based on prior shock 100 vs 50mL/kg and 900/600mL arithmetic, not shock bolus or routine maintenance."
+    ],
+    "held": "Independent urgent_mock_navigation exact9abaf3770e0a4884dcb224fbca900ee20021ebce final held/current/peer4,142 incl prior130 and intra140 all10 PASS. Q132 chronic new function decline distinct from acute trauma/periprosthetic fracture and draining sinus; other9 unchanged clear. No hard duplicate/cross-cue.",
+    "clinical": "Independent release_verify exact9abaf3770e0a4884dcb224fbca900ee20021ebce all10 PASS 4E4M2D/40 rationales. Q132 current NG157 1.11.1 confirmed; Q138 distractors credible, CG143/CG84 current PDFs. No scoring."
+  },
+  "items": [
+    {
+      "id": "NM12-131",
+      "d": "E",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "topic": "Individual coping strategies for sickle cell pain",
+      "stem": "An adult admitted with a painful sickle cell episode says that slow breathing and a familiar relaxation technique have helped during earlier episodes. The patient is receiving prescribed pain relief. How should the nurse respond to this request?",
+      "opts": [
+        "Support the patient's preferred safe coping technique as an addition to prescribed pain management.",
+        "Replace all prescribed analgesia with relaxation alone.",
+        "Ask the patient not to use any personal coping methods during hospital care.",
+        "Allow relaxation only after all pain has completely disappeared."
+      ],
+      "rationales": [
+        "A familiar relaxation approach can help the patient cope with an acute pain episode and retain a sense of control. Continue timely clinical assessment and prescribed pain relief; relaxation is additional support, not a substitute.",
+        "Severe sickle cell pain needs clinical assessment and appropriate analgesia. Replacing prescribed treatment with a coping technique could leave the patient undertreated.",
+        "A safe personal coping method is not incompatible with hospital treatment. Agree on a comfortable approach while maintaining monitoring.",
+        "Relaxation is useful during pain, not only after it has resolved. The patient need not wait for complete relief to use it."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg143/resources/sickle-cell-disease-managing-acute-painful-episodes-in-hospital-pdf-35109569155525#page=12"
+    },
+    {
+      "id": "NM12-132",
+      "d": "E",
+      "chapter": "Musculoskeletal-System",
+      "topic": "New functional symptoms after a joint replacement",
+      "stem": "A patient who previously walked comfortably after an elective hip replacement develops a new persistent limp and worsening hip function several months later. There is no acute trauma or emergency warning sign at this assessment. Which referral should the primary care nurse help arrange?",
+      "opts": [
+        "Refer through the clinical team to an orthopaedic surgical service for assessment.",
+        "Arrange routine exercise advice alone and assume that the implant is functioning normally.",
+        "Defer assessment until the next routine annual appointment regardless of the symptoms.",
+        "Recommend buying a different walking stick instead of arranging clinical review."
+      ],
+      "rationales": [
+        "New or worsening joint-related pain, limping or loss of function after replacement needs assessment by the orthopaedic surgical service. Many causes are possible, so arrange review rather than presume the implant has failed or that the change is normal.",
+        "Exercise may be part of the eventual care plan, but exercise advice alone does not identify the reason for new loss of function.",
+        "New symptoms warrant referral and should not be ignored until a routine appointment. If urgent warning signs appear, escalate promptly.",
+        "A walking aid can support safe movement but does not replace assessment of a new problem related to a replaced joint."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng157/resources/joint-replacement-primary-hip-knee-and-shoulder-pdf-66141845322181#page=18"
+    },
+    {
+      "id": "NM12-133",
+      "d": "E",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Shared care information in pregnancy with epilepsy",
+      "stem": "A pregnant woman with established epilepsy is followed by separate epilepsy and obstetric teams and by her local primary care clinician. What communication arrangement should the nurse support?",
+      "opts": [
+        "Arrange appropriate sharing of her epilepsy and pregnancy care information between all three teams.",
+        "Keep antiseizure medicine decisions within primary care without sharing them with the specialists.",
+        "Ask the woman to repeat the complete clinical record herself at every appointment instead of coordinating care.",
+        "Share the maternity plan only after delivery."
+      ],
+      "rationales": [
+        "The epilepsy specialist, specialist maternity team and primary care clinician should all have the relevant information, shared with proper confidentiality safeguards. Each team may manage different risks, but coordinated care prevents contradictory advice.",
+        "Antiseizure medication choices in pregnancy need specialist collaboration. Primary care should not manage changes in isolation.",
+        "The person should participate in decisions, but should not have to act as the sole link between clinical records and teams.",
+        "Pregnancy-related care needs coordination before birth; sharing the plan only afterward would delay that support."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=57"
+    },
+    {
+      "id": "NM12-134",
+      "d": "E",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Caregiver access during pediatric head injury transfer",
+      "stem": "A clinically stabilised child with a serious head injury must be transferred by a trained paediatric team. The parent is worried about being separated during the transfer. Which approach should the nurse support under NICE head injury guidance?",
+      "opts": [
+        "Give the parent as much access to the child during the transfer as is practical and compatible with safety.",
+        "Keep all parents away throughout every transfer regardless of the child's situation.",
+        "Promise that the parent can travel in the vehicle regardless of clinical safety or available space.",
+        "Delay urgent transfer until every family member can accompany the child."
+      ],
+      "rationales": [
+        "A child's caregiver can provide comfort and useful information. Facilitate practical access when the clinical transport team considers it safe, while not delaying essential specialist care.",
+        "A blanket prohibition ignores the child's and family's needs. Access is based on what is practical and safe, not a universal ban.",
+        "Transport staff must maintain safety and space for equipment and essential care. Access cannot be guaranteed regardless of circumstances.",
+        "The child's need for timely transfer takes priority. Family access should be supported without delaying urgent care."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng232/resources/head-injury-assessment-%20and-early-management-pdf-66143892774085#page=31"
+    },
+    {
+      "id": "NM12-135",
+      "d": "M",
+      "chapter": "Neurological-System",
+      "topic": "School performance in self-limited epilepsy with centrotemporal spikes",
+      "stem": "A 9-year-old with self-limited epilepsy with centrotemporal spikes is taking antiseizure medicine. Seizures are less frequent, but teachers report a clear decline in school performance. Under NICE NG217, what specialist assessment pathway should the nurse help arrange?",
+      "opts": [
+        "Seek epilepsy specialist advice about sleep EEG and neuropsychological assessment.",
+        "Arrange a routine awake EEG alone and assume that school performance needs no separate assessment.",
+        "Refer only for school attendance monitoring, without an epilepsy specialist review.",
+        "Plan to increase medicine automatically because academic decline always means a low dose."
+      ],
+      "rationales": [
+        "Sleep-related epileptic activity may be important even when visible seizures are less frequent. The specialist may use a sleep EEG to look for abnormal activity during sleep and neuropsychological assessment to understand the change in learning.",
+        "An awake EEG alone may miss relevant sleep-related activity. Academic progress itself also needs assessment.",
+        "Attendance support can help, but it does not investigate potential neurological or treatment-related explanations for declining learning.",
+        "Academic decline can have multiple causes, including epilepsy activity and treatment effects. The medicine plan should be reviewed by the specialist rather than automatically increased."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng217/resources/epilepsies-in-children-young-people-and-adults-pdf-66143780239813#page=109"
+    },
+    {
+      "id": "NM12-136",
+      "d": "M",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Selecting a calculation method for pediatric IV fluid needs",
+      "stem": "A child with chronic kidney disease requires prescribed non-resuscitation IV fluids. The clinician explains that an accurate estimate of water lost through the skin and breathing is particularly important. Which measurement-based approach should the nurse expect the clinician to consider under NICE NG29?",
+      "opts": [
+        "Calculate fluid requirements using body surface area rather than relying only on body weight.",
+        "Use the usual age-based fluid estimate without measuring body size.",
+        "Use only the child's current weight regardless of the need to estimate invisible water losses accurately.",
+        "Derive the entire IV fluid prescription from the previous urine volume alone."
+      ],
+      "rationales": [
+        "Water lost through breathing and skin evaporation cannot be directly measured like urine. In some children with renal disease, body surface area may help make this estimate more accurate. The team must still assess measured losses, fluid balance and laboratory values.",
+        "Age alone does not adequately reflect the child's size or altered fluid handling.",
+        "Weight is normally used for pediatric fluid calculations, but this particular circumstance is a reason to consider body surface area instead.",
+        "Urine output is important, but is only one component of fluid needs. Skin and respiratory losses, existing deficits or excesses and clinical status also matter."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng29/resources/intravenous-fluid-therapy-in-children-and-young-people-in-hospital-pdf-1837340295109#page=11"
+    },
+    {
+      "id": "NM12-137",
+      "d": "M",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "topic": "Pain severity and previous analgesia during sickle cell crisis",
+      "stem": "An adult with an acute painful sickle cell episode has moderate pain despite having already taken analgesia before arriving. No opioid contraindication is identified by the treating team. Under NICE CG143, which initial prescribed opioid approach should the nurse anticipate?",
+      "opts": [
+        "A bolus of a strong opioid by an appropriate route according to the local protocol.",
+        "A weak opioid is the preferred initial approach simply because the pain is moderate.",
+        "Delay opioid treatment until the pain is classified as severe.",
+        "Continue only the prehospital analgesic without reassessing or adjusting pain relief."
+      ],
+      "rationales": [
+        "In this guideline, moderate pain despite prior analgesia warrants the strong-opioid pathway, with a suitable route, prescribed dose and careful reassessment. The previous treatment matters in addition to the current pain severity.",
+        "A weak opioid may be considered in moderate pain when no analgesia has yet been given. That is not the situation here.",
+        "Waiting for severe pain before responding would unnecessarily prolong an already inadequately controlled acute episode.",
+        "The patient still has significant pain after medication, so reassess the response and support the clinician-directed pain plan."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg143/resources/sickle-cell-disease-managing-acute-painful-episodes-in-hospital-pdf-35109569155525#page=9"
+    },
+    {
+      "id": "NM12-138",
+      "d": "M",
+      "chapter": "Mental-Health-Nursing",
+      "topic": "Integrated treatment of alcohol and opioid misuse",
+      "stem": "An adult presents to addiction services with harmful alcohol use and opioid misuse. The initial assessment finds no immediate withdrawal or overdose emergency. Which principle should guide the coordinated treatment plan under NICE CG115?",
+      "opts": [
+        "Plan active treatment for both problems and address the increased mortality risk of using alcohol and opioids together.",
+        "Actively address both disorders, but postpone combined overdose-risk assessment until withdrawal treatment is complete.",
+        "Begin alcohol treatment and defer the opioid care plan until sustained abstinence from alcohol has been established.",
+        "Coordinate opioid care now but postpone actively addressing alcohol misuse until opioid treatment is complete."
+      ],
+      "rationales": [
+        "Alcohol and opioids used together can suppress breathing and increase the risk of death. Both problems should be actively addressed in a coordinated specialist plan, with assessment of overdose and withdrawal risks and suitable harm-reduction support.",
+        "Although active treatment of both is appropriate, combined overdose risk already exists and must inform the initial care plan. Waiting until withdrawal treatment ends could miss preventable harm.",
+        "The opioid problem also requires assessment and active treatment. A requirement to achieve sustained abstinence first may leave a major ongoing risk untreated.",
+        "Opioid treatment is important, but alcohol misuse and associated withdrawal or overdose hazards also need an active management plan. The timing of individual therapies can be tailored without ignoring either condition."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg115/resources/alcoholuse-disorders-diagnosis-assessment-and-management-of-harmful-drinking-and-alcohol-dependence-pdf-35109391116229#page=28"
+    },
+    {
+      "id": "NM12-139",
+      "d": "D",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Two pediatric asymptomatic IV-fluid hyponatremia decisions",
+      "stem": "Two children develop mild, asymptomatic hyponatremia during IV maintenance treatment. Child 1 is receiving hypotonic fluid with no evidence of hypervolemia or increased ADH risk. Child 2 is receiving isotonic fluid, is at risk of fluid overload from increased ADH, and has a calculated routine maintenance requirement of 1,200 mL per day. After clinician assessment, which paired plan fits NICE NG29 when the percentage-based restriction method is selected for child 2?",
+      "opts": [
+        "Child 1: change to isotonic fluid; child 2: consider 600–960 mL/day maintenance.",
+        "Child 1: keep the hypotonic fluid; child 2: consider 600–960 mL/day maintenance.",
+        "Child 1: change to isotonic fluid; child 2: routinely increase maintenance to 1,440–1,800 mL/day.",
+        "Child 1: change to isotonic fluid; child 2: continue the full 1,200 mL/day regardless of fluid-overload risk."
+      ],
+      "rationales": [
+        "For asymptomatic hyponatremia developing during hypotonic IV therapy, the guideline advises a clinician-directed change to isotonic fluid. For fluid-overload risk, a percentage-based option is 50–80% of routine maintenance: 1,200 × 0.50 = 600 and × 0.80 = 960 mL/day. Repeat electrolyte and clinical assessment, and escalate any symptoms urgently.",
+        "The restriction range for the second child is correct, but continuing hypotonic fluid for the first child may add excess free water and worsen hyponatremia.",
+        "Changing the first child's fluid is appropriate, but increasing the second child's fluid by 20–50% would conflict with fluid restriction for an overload risk.",
+        "The second child has a stated reason to consider a reduced maintenance prescription. The full calculated volume is not the suggested percentage-based restriction."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng29/resources/intravenous-fluid-therapy-in-children-and-young-people-in-hospital-pdf-1837340295109#page=18"
+    },
+    {
+      "id": "NM12-140",
+      "d": "D",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Gastroenteritis IV deficit allowance after differing shock histories",
+      "stem": "Two children under five with gastroenteritis require ongoing IV rehydration under NICE CG84 and neither was hypernatremic at presentation. Child A weighs 9 kg and required an initial rapid IV fluid bolus for shock, which has now resolved. Child B weighs 12 kg, was never shocked and still needs IV rehydration. In the guideline's initial deficit-plus-maintenance framework, which additional deficit volumes (not counting maintenance or earlier resuscitation bolus) should the nurse verify before clinician-directed adjustment?",
+      "opts": [
+        "Child A: 900 mL; child B: 600 mL.",
+        "Child A: 450 mL; child B: 1,200 mL.",
+        "Child A: 450 mL; child B: 600 mL.",
+        "Child A: 900 mL; child B: 1,200 mL."
+      ],
+      "rationales": [
+        "The initial deficit allowance is 100 mL/kg after shock requiring fluid boluses and 50 mL/kg if there was no shock. The calculations are 9 × 100 = 900 mL and 12 × 50 = 600 mL. These are starting deficit allowances, not automatic infusion orders; maintenance and losses must be considered separately and the team adjusts according to clinical and laboratory results.",
+        "This reverses the two deficit categories. The shocked child receives the larger per-kilogram allowance in this framework, rather than the child who never had shock.",
+        "This uses 50 mL/kg for both. It underestimates the stated initial deficit allowance for the child who previously required resuscitation.",
+        "This uses 100 mL/kg for both. It overstates the initial guideline deficit allowance for the child who was never shocked."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg84/resources/diarrhoea-and-vomiting-caused-by-gastroenteritis-in-under-5s-diagnosis-and-management-pdf-975688889029#page=18"
+    }
+  ]
+}
