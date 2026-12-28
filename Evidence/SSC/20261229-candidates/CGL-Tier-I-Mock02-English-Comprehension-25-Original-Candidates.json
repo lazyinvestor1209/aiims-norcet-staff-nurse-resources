@@ -1,0 +1,946 @@
+{
+  "schema": 1,
+  "exam": "ssc",
+  "publicationStatus": "evidence-only-not-active",
+  "questionCount": 25,
+  "chapters": [
+    {
+      "id": "english-vocabulary",
+      "name": "Vocabulary",
+      "subject": "english",
+      "topics": [
+        {
+          "id": "synonyms",
+          "name": "Synonyms"
+        },
+        {
+          "id": "antonyms",
+          "name": "Antonyms"
+        },
+        {
+          "id": "spelling",
+          "name": "Spelling"
+        },
+        {
+          "id": "idioms",
+          "name": "Idioms"
+        },
+        {
+          "id": "one-word-substitution",
+          "name": "One Word Substitution"
+        },
+        {
+          "id": "confusable-words",
+          "name": "Confusable Words"
+        }
+      ]
+    },
+    {
+      "id": "english-grammar",
+      "name": "Grammar",
+      "subject": "english",
+      "topics": [
+        {
+          "id": "prepositions",
+          "name": "Prepositions"
+        },
+        {
+          "id": "demonstratives",
+          "name": "Demonstratives"
+        },
+        {
+          "id": "comparatives",
+          "name": "Comparatives"
+        },
+        {
+          "id": "question-tags",
+          "name": "Question Tags"
+        },
+        {
+          "id": "sentence-types",
+          "name": "Sentence Types"
+        },
+        {
+          "id": "tenses",
+          "name": "Tenses"
+        },
+        {
+          "id": "modal-verbs",
+          "name": "Modal Verbs"
+        },
+        {
+          "id": "voice",
+          "name": "Voice"
+        },
+        {
+          "id": "reported-speech",
+          "name": "Reported Speech"
+        },
+        {
+          "id": "punctuation",
+          "name": "Punctuation"
+        }
+      ]
+    },
+    {
+      "id": "english-comprehension",
+      "name": "Comprehension",
+      "subject": "english",
+      "topics": [
+        {
+          "id": "sentence-order",
+          "name": "Sentence Order"
+        },
+        {
+          "id": "reading-comprehension",
+          "name": "Reading Comprehension"
+        },
+        {
+          "id": "interpretation",
+          "name": "Interpretation"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ssc:cgl-t1-m02-e01",
+      "chapterId": "english-vocabulary",
+      "topicId": "synonyms",
+      "objective": "Identify peril as serious danger in context",
+      "difficulty": "easy",
+      "text": "The sign warned walkers that crossing the damaged bridge would put them in peril. What does peril mean?",
+      "options": [
+        "Comfort",
+        "Permission",
+        "Delay",
+        "Danger"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "Comfort means physical ease or relief. The warning describes a risk rather than a pleasant condition.",
+        "Permission means authorisation to do something. A warning of peril does not grant permission.",
+        "Delay means something happening later than expected. The sentence warns of possible harm, not lateness.",
+        "Peril means serious danger or risk of harm. The damaged bridge could put walkers in danger."
+      ],
+      "rationale": "A. Incorrect. Comfort means physical ease or relief. The warning describes a risk rather than a pleasant condition.\n\nB. Incorrect. Permission means authorisation to do something. A warning of peril does not grant permission.\n\nC. Incorrect. Delay means something happening later than expected. The sentence warns of possible harm, not lateness.\n\nD. Correct. Peril means serious danger or risk of harm. The damaged bridge could put walkers in danger.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-e02",
+      "chapterId": "english-vocabulary",
+      "topicId": "antonyms",
+      "objective": "Recognise frequently as the opposite of seldom",
+      "difficulty": "easy",
+      "text": "Choose the opposite of seldom in “The hall is seldom used after sunset.”",
+      "options": [
+        "Rarely",
+        "Frequently",
+        "Occasionally",
+        "Almost never"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Rarely means not often and is close in meaning to seldom.",
+        "Seldom means infrequently or rarely. Frequently means often, which is its opposite.",
+        "Occasionally means now and then. It does not express the opposite of not often as clearly as frequently does.",
+        "Almost never indicates an even lower frequency. It is not the opposite of seldom."
+      ],
+      "rationale": "A. Incorrect. Rarely means not often and is close in meaning to seldom.\n\nB. Correct. Seldom means infrequently or rarely. Frequently means often, which is its opposite.\n\nC. Incorrect. Occasionally means now and then. It does not express the opposite of not often as clearly as frequently does.\n\nD. Incorrect. Almost never indicates an even lower frequency. It is not the opposite of seldom.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-e03",
+      "chapterId": "english-vocabulary",
+      "topicId": "spelling",
+      "objective": "Recognise standard spelling of pronunciation",
+      "difficulty": "easy",
+      "text": "Choose the correctly spelt word meaning the way a word is spoken.",
+      "options": [
+        "Pronunciation",
+        "Pronounciation",
+        "Pronunciaton",
+        "Pronounciaton"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Pronunciation is the correct noun. Although the related verb is pronounce, the noun begins pronun-, not pronoun-.",
+        "This incorrectly carries the ou from pronounce into pronunciation.",
+        "The spelling omits the i in the final part -iation.",
+        "This both uses the incorrect pronoun- beginning and drops the i from -iation."
+      ],
+      "rationale": "A. Correct. Pronunciation is the correct noun. Although the related verb is pronounce, the noun begins pronun-, not pronoun-.\n\nB. Incorrect. This incorrectly carries the ou from pronounce into pronunciation.\n\nC. Incorrect. The spelling omits the i in the final part -iation.\n\nD. Incorrect. This both uses the incorrect pronoun- beginning and drops the i from -iation.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-e04",
+      "chapterId": "english-vocabulary",
+      "topicId": "idioms",
+      "objective": "Interpret break the ice as making social interaction easier",
+      "difficulty": "easy",
+      "text": "The new trainees were silent until their instructor told a funny story to break the ice. What does the idiom mean?",
+      "options": [
+        "End the session immediately",
+        "Make the room colder",
+        "Help people feel at ease and start interacting",
+        "Explain a difficult technical formula"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Ending the session would stop interaction. The instructor told the story to start it.",
+        "The phrase is figurative and does not concern ice or temperature.",
+        "To break the ice means reduce initial tension or awkwardness and help people begin talking or interacting. The funny story made the trainees more comfortable.",
+        "The idiom does not mean explaining a technical formula. Here the story served a social purpose."
+      ],
+      "rationale": "A. Incorrect. Ending the session would stop interaction. The instructor told the story to start it.\n\nB. Incorrect. The phrase is figurative and does not concern ice or temperature.\n\nC. Correct. To break the ice means reduce initial tension or awkwardness and help people begin talking or interacting. The funny story made the trainees more comfortable.\n\nD. Incorrect. The idiom does not mean explaining a technical formula. Here the story served a social purpose.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-e05",
+      "chapterId": "english-vocabulary",
+      "topicId": "one-word-substitution",
+      "objective": "Identify hangar as a building used to store aircraft",
+      "difficulty": "easy",
+      "text": "Which single word means a large building in which aircraft are stored?",
+      "options": [
+        "Hangar",
+        "Hanger",
+        "Harbour",
+        "Garage"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "A hangar is a large building used to keep, protect or service aircraft. It has the spelling hangar.",
+        "A hanger is an object used to hang something, such as an item of clothing. It is not a building for aircraft.",
+        "A harbour is a sheltered place for vessels, usually boats or ships.",
+        "A garage is generally a building for motor vehicles. Hangar is the specific term for aircraft storage."
+      ],
+      "rationale": "A. Correct. A hangar is a large building used to keep, protect or service aircraft. It has the spelling hangar.\n\nB. Incorrect. A hanger is an object used to hang something, such as an item of clothing. It is not a building for aircraft.\n\nC. Incorrect. A harbour is a sheltered place for vessels, usually boats or ships.\n\nD. Incorrect. A garage is generally a building for motor vehicles. Hangar is the specific term for aircraft storage.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-e06",
+      "chapterId": "english-grammar",
+      "topicId": "prepositions",
+      "objective": "Use apologise for before the reason for an apology",
+      "difficulty": "easy",
+      "text": "Complete the sentence: “The visitor apologised ___ arriving late.”",
+      "options": [
+        "With",
+        "At",
+        "From",
+        "For"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "With ordinarily expresses association or means. Apologise is not followed by with to state the reason.",
+        "At can indicate a place or time, but it is not the preposition used for this apology's cause.",
+        "From may mark a source or starting point. It does not introduce the reason for an apology.",
+        "Apologise for is followed by the reason or action being regretted. Here for arriving late explains why the visitor apologised."
+      ],
+      "rationale": "A. Incorrect. With ordinarily expresses association or means. Apologise is not followed by with to state the reason.\n\nB. Incorrect. At can indicate a place or time, but it is not the preposition used for this apology's cause.\n\nC. Incorrect. From may mark a source or starting point. It does not introduce the reason for an apology.\n\nD. Correct. Apologise for is followed by the reason or action being regretted. Here for arriving late explains why the visitor apologised.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-e07",
+      "chapterId": "english-grammar",
+      "topicId": "demonstratives",
+      "objective": "Use these for plural objects close to the speaker",
+      "difficulty": "easy",
+      "text": "The speaker points to several jars immediately beside her. Choose the correct word: “___ jars are ready for sealing.”",
+      "options": [
+        "This",
+        "That",
+        "These",
+        "Those"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "This refers to one nearby person or thing. Jars is plural.",
+        "That normally refers to one object farther away. It does not match the stated number or distance.",
+        "These refers to two or more people or things near the speaker. It agrees with the plural jars and the indicated distance.",
+        "Those refers to plural objects farther away. The jars are immediately beside the speaker."
+      ],
+      "rationale": "A. Incorrect. This refers to one nearby person or thing. Jars is plural.\n\nB. Incorrect. That normally refers to one object farther away. It does not match the stated number or distance.\n\nC. Correct. These refers to two or more people or things near the speaker. It agrees with the plural jars and the indicated distance.\n\nD. Incorrect. Those refers to plural objects farther away. The jars are immediately beside the speaker.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-e08",
+      "chapterId": "english-grammar",
+      "topicId": "comparatives",
+      "objective": "Recognise irregular comparative worse for an inferior condition",
+      "difficulty": "easy",
+      "text": "Complete the comparison: “Yesterday the weather was bad, but today it is even ___.”",
+      "options": [
+        "Worst",
+        "Worse",
+        "Badder",
+        "More bad"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Worst is the superlative, used to identify the lowest quality in a group or range. The sentence compares two days.",
+        "Bad has the irregular comparative worse. It means that today's weather is poorer than yesterday's.",
+        "Badder is not the standard comparative form of bad.",
+        "More bad is not the usual standard comparative for bad in this context. Use the irregular form worse."
+      ],
+      "rationale": "A. Incorrect. Worst is the superlative, used to identify the lowest quality in a group or range. The sentence compares two days.\n\nB. Correct. Bad has the irregular comparative worse. It means that today's weather is poorer than yesterday's.\n\nC. Incorrect. Badder is not the standard comparative form of bad.\n\nD. Incorrect. More bad is not the usual standard comparative for bad in this context. Use the irregular form worse.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-e09",
+      "chapterId": "english-grammar",
+      "topicId": "question-tags",
+      "objective": "Choose negative question tag after a positive be statement",
+      "difficulty": "easy",
+      "text": "Complete the usual confirmation question: “The gate is open, ___?”",
+      "options": [
+        "Does it",
+        "Is it",
+        "Doesn't it",
+        "Isn't it"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "The statement uses is, a form of be. Its tag must use the same verb, not does.",
+        "A positive statement normally takes a negative tag in this ordinary confirmation question. Is it is positive.",
+        "Doesn't is not the auxiliary used in the original statement, which contains is.",
+        "The statement The gate is open is positive. Its usual confirmation tag is negative and repeats the verb is with the pronoun it: isn't it?"
+      ],
+      "rationale": "A. Incorrect. The statement uses is, a form of be. Its tag must use the same verb, not does.\n\nB. Incorrect. A positive statement normally takes a negative tag in this ordinary confirmation question. Is it is positive.\n\nC. Incorrect. Doesn't is not the auxiliary used in the original statement, which contains is.\n\nD. Correct. The statement The gate is open is positive. Its usual confirmation tag is negative and repeats the verb is with the pronoun it: isn't it?",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-e10",
+      "chapterId": "english-grammar",
+      "topicId": "sentence-types",
+      "objective": "Identify an imperative instruction expressed using a base verb and implied addressee",
+      "difficulty": "easy",
+      "text": "Which sentence directly gives the listener an instruction?",
+      "options": [
+        "Switch off the fan before leaving.",
+        "The fan is switched off every evening.",
+        "Will someone switch off the fan?",
+        "I switched off the fan before leaving."
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Switch off begins with the base form of the verb. The listener is the understood subject, so this directly gives an instruction.",
+        "This reports a regular event in a declarative sentence rather than instructing the listener.",
+        "This is a question about whether someone will act. It is not a direct imperative instruction.",
+        "This states what the speaker did in the past rather than directing the listener to act."
+      ],
+      "rationale": "A. Correct. Switch off begins with the base form of the verb. The listener is the understood subject, so this directly gives an instruction.\n\nB. Incorrect. This reports a regular event in a declarative sentence rather than instructing the listener.\n\nC. Incorrect. This is a question about whether someone will act. It is not a direct imperative instruction.\n\nD. Incorrect. This states what the speaker did in the past rather than directing the listener to act.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-e11",
+      "chapterId": "english-vocabulary",
+      "topicId": "confusable-words",
+      "objective": "Distinguish in time meaning before too late from on time meaning exactly as scheduled",
+      "difficulty": "medium",
+      "text": "Choose the pair expressing the intended meanings: “He reached the hall just ___ to prevent the doors from closing. The ceremony began exactly ___, at its scheduled minute.”",
+      "options": [
+        "On time / in time",
+        "In time / in time",
+        "In time / on time",
+        "On time / on time"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "In the first clause, the important point is that he arrived before it was too late. In the second clause, the event began at the scheduled time. This pair reverses those expressions.",
+        "In time is right in the first blank but does not specifically mean exactly at the scheduled minute in the second.",
+        "In time means before it is too late to do something. On time means at the scheduled time. Both expressions fit their respective situations.",
+        "On time fits the second blank, but the first emphasises preventing the doors from closing rather than meeting a scheduled arrival time."
+      ],
+      "rationale": "A. Incorrect. In the first clause, the important point is that he arrived before it was too late. In the second clause, the event began at the scheduled time. This pair reverses those expressions.\n\nB. Incorrect. In time is right in the first blank but does not specifically mean exactly at the scheduled minute in the second.\n\nC. Correct. In time means before it is too late to do something. On time means at the scheduled time. Both expressions fit their respective situations.\n\nD. Incorrect. On time fits the second blank, but the first emphasises preventing the doors from closing rather than meeting a scheduled arrival time.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-e12",
+      "chapterId": "english-grammar",
+      "topicId": "tenses",
+      "objective": "Use past-tense form after wish to describe an unreal or unmet present state",
+      "difficulty": "medium",
+      "text": "Read: “I do not know how to repair this clock, but I wish I ___ how.” Choose the form that expresses a wish about the present.",
+      "options": [
+        "Know",
+        "Knew",
+        "Had known",
+        "Will know"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Know is ordinary present tense. A wish contrary to the present situation is usually expressed with a past form.",
+        "Knew is the past form of know but refers here to an unreal present state. The speaker does not know now and wishes that were different.",
+        "Had known expresses a wish about knowledge in the past, rather than the stated present situation.",
+        "Will know expresses a possible future prediction. It does not form the standard expression of an unmet present wish in this sentence."
+      ],
+      "rationale": "A. Incorrect. Know is ordinary present tense. A wish contrary to the present situation is usually expressed with a past form.\n\nB. Correct. Knew is the past form of know but refers here to an unreal present state. The speaker does not know now and wishes that were different.\n\nC. Incorrect. Had known expresses a wish about knowledge in the past, rather than the stated present situation.\n\nD. Incorrect. Will know expresses a possible future prediction. It does not form the standard expression of an unmet present wish in this sentence.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-e13",
+      "chapterId": "english-grammar",
+      "topicId": "modal-verbs",
+      "objective": "Distinguish prohibition expressed by must not from absence of obligation expressed by do not have to",
+      "difficulty": "medium",
+      "text": "Choose the correct pair to mean that touching is forbidden but wearing a coat is optional: “You ___ touch the fragile objects, but you ___ wear a coat in this room.”",
+      "options": [
+        "Do not have to / must not",
+        "Must not / must not",
+        "Do not have to / do not have to",
+        "Must not / do not have to"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "This makes touching optional and wearing a coat forbidden, reversing the intended meanings.",
+        "Must not correctly indicates that touching is forbidden, but it would also forbid wearing a coat instead of making it optional.",
+        "Do not have to means something is not compulsory. It would make both activities optional rather than forbid touching.",
+        "Must not expresses a prohibition. Do not have to means there is no obligation to do something. This matches both statements."
+      ],
+      "rationale": "A. Incorrect. This makes touching optional and wearing a coat forbidden, reversing the intended meanings.\n\nB. Incorrect. Must not correctly indicates that touching is forbidden, but it would also forbid wearing a coat instead of making it optional.\n\nC. Incorrect. Do not have to means something is not compulsory. It would make both activities optional rather than forbid touching.\n\nD. Correct. Must not expresses a prohibition. Do not have to means there is no obligation to do something. This matches both statements.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-e14",
+      "chapterId": "english-vocabulary",
+      "topicId": "confusable-words",
+      "objective": "Distinguish hard meaning with effort from hardly meaning almost not",
+      "difficulty": "medium",
+      "text": "Choose the pair: “Mohan works ___ during the day and ___ has any time for television.”",
+      "options": [
+        "Hard / hardly",
+        "Hardly / hard",
+        "Hard / hard",
+        "Hardly / hardly"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Works hard means puts in considerable effort. Hardly has any time means has almost no time, so the pair fits both meanings.",
+        "This reverses the words. Works hardly does not express the usual meaning of making an effort, and hard has any time is not standard.",
+        "Hard is right for describing effort, but the second clause needs hardly to express almost no time.",
+        "Hardly is right for the second clause but does not mean with considerable effort in the first."
+      ],
+      "rationale": "A. Correct. Works hard means puts in considerable effort. Hardly has any time means has almost no time, so the pair fits both meanings.\n\nB. Incorrect. This reverses the words. Works hardly does not express the usual meaning of making an effort, and hard has any time is not standard.\n\nC. Incorrect. Hard is right for describing effort, but the second clause needs hardly to express almost no time.\n\nD. Incorrect. Hardly is right for the second clause but does not mean with considerable effort in the first.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-e15",
+      "chapterId": "english-grammar",
+      "topicId": "voice",
+      "objective": "Convert active reporting clause to subject-focused infinitive passive construction",
+      "difficulty": "medium",
+      "text": "Choose the passive report beginning with The librarian: “People say that the librarian knows the building very well.”",
+      "options": [
+        "The librarian says to know the building very well.",
+        "The librarian is said to know the building very well.",
+        "The librarian is saying to know the building very well.",
+        "The librarian was said that the building knows him very well."
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "This incorrectly makes the librarian the person making the report. The original reports what other people say.",
+        "The subject-focused reporting passive uses is said followed by to know. It preserves the meaning that people say the librarian knows the building.",
+        "Is saying makes the librarian perform the act of reporting instead of being the subject of something reported about them.",
+        "This changes the tense and reverses the meaning of knowing. It is also not a grammatical reporting passive of the given sentence."
+      ],
+      "rationale": "A. Incorrect. This incorrectly makes the librarian the person making the report. The original reports what other people say.\n\nB. Correct. The subject-focused reporting passive uses is said followed by to know. It preserves the meaning that people say the librarian knows the building.\n\nC. Incorrect. Is saying makes the librarian perform the act of reporting instead of being the subject of something reported about them.\n\nD. Incorrect. This changes the tense and reverses the meaning of knowing. It is also not a grammatical reporting passive of the given sentence.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-e16",
+      "chapterId": "english-grammar",
+      "topicId": "reported-speech",
+      "objective": "Report a warning using warned against plus a gerund",
+      "difficulty": "medium",
+      "text": "The lifeguard said to the children, “Be careful. Do not swim beyond the rope.” Choose the report using warned against.",
+      "options": [
+        "The lifeguard warned the children against swim beyond the rope.",
+        "The lifeguard warned against the rope to swim the children.",
+        "The lifeguard warned the children against swimming beyond the rope.",
+        "The lifeguard warned the children against to swim beyond the rope."
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Against is a preposition and the action following it requires the -ing form swimming, not the base verb swim.",
+        "This reverses the relationships and says the warning was against the rope itself rather than the action of swimming past it.",
+        "Warn someone against doing something is a standard reporting construction. Swimming beyond the rope correctly identifies the action the lifeguard warned the children not to take.",
+        "Against cannot be followed directly by the to-infinitive to swim in this construction. Use the -ing form swimming."
+      ],
+      "rationale": "A. Incorrect. Against is a preposition and the action following it requires the -ing form swimming, not the base verb swim.\n\nB. Incorrect. This reverses the relationships and says the warning was against the rope itself rather than the action of swimming past it.\n\nC. Correct. Warn someone against doing something is a standard reporting construction. Swimming beyond the rope correctly identifies the action the lifeguard warned the children not to take.\n\nD. Incorrect. Against cannot be followed directly by the to-infinitive to swim in this construction. Use the -ing form swimming.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-e17",
+      "chapterId": "english-grammar",
+      "topicId": "punctuation",
+      "objective": "Use colon to introduce an inline list after a complete independent clause",
+      "difficulty": "medium",
+      "text": "Which sentence correctly uses a colon to introduce an inline list after a complete clause in formal prose?",
+      "options": [
+        "The kit contains: a torch, a whistle and a map.",
+        "The kit contains three items; a torch, a whistle and a map.",
+        "The kit contains three items a torch, a whistle and a map.",
+        "The kit contains three items: a torch, a whistle and a map."
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "The words The kit contains do not complete the statement before the list. The colon unnecessarily separates the verb from its direct objects.",
+        "A semicolon ordinarily joins related independent clauses. The list after it is not a complete clause and the question specifically requires a colon.",
+        "There is no punctuation to separate the complete introductory clause from the list.",
+        "The kit contains three items is a complete clause. A colon correctly introduces the list explaining which three items are included."
+      ],
+      "rationale": "A. Incorrect. The words The kit contains do not complete the statement before the list. The colon unnecessarily separates the verb from its direct objects.\n\nB. Incorrect. A semicolon ordinarily joins related independent clauses. The list after it is not a complete clause and the question specifically requires a colon.\n\nC. Incorrect. There is no punctuation to separate the complete introductory clause from the list.\n\nD. Correct. The kit contains three items is a complete clause. A colon correctly introduces the list explaining which three items are included.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-e18",
+      "chapterId": "english-vocabulary",
+      "topicId": "confusable-words",
+      "objective": "Distinguish historic importance from historical relation to the past",
+      "difficulty": "medium",
+      "text": "Choose the pair in which the first word means important in history and the second means relating to the past: “It was a ___ victory. The museum later displayed ___ records of the event.”",
+      "options": [
+        "Historical / historic",
+        "Historic / historic",
+        "Historic / historical",
+        "Historical / historical"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "This reverses the meanings specified in the question. Historic emphasises importance in history, while historical means connected with the past.",
+        "Historic fits the important victory, but the second blank asks for the general idea of records relating to the past, expressed by historical.",
+        "A historic victory is one of particular historical importance. Historical records are records concerning past events. The pair matches both stated meanings.",
+        "Historical fits records from or about the past, but the first blank asks for the particular meaning of historical importance, expressed by historic."
+      ],
+      "rationale": "A. Incorrect. This reverses the meanings specified in the question. Historic emphasises importance in history, while historical means connected with the past.\n\nB. Incorrect. Historic fits the important victory, but the second blank asks for the general idea of records relating to the past, expressed by historical.\n\nC. Correct. A historic victory is one of particular historical importance. Historical records are records concerning past events. The pair matches both stated meanings.\n\nD. Incorrect. Historical fits records from or about the past, but the first blank asks for the particular meaning of historical importance, expressed by historic.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-e19",
+      "chapterId": "english-comprehension",
+      "topicId": "sentence-order",
+      "objective": "Arrange a general claim, concrete illustration, limitation and extension of claim",
+      "difficulty": "medium",
+      "text": "Arrange the sentences into a coherent paragraph. P: Digital maps can make a new city easier to explore. Q: For instance, they can guide travellers to a nearby bus stop. R: However, they cannot always explain a temporary road closure. S: In such situations, local advice can complement the map.",
+      "options": [
+        "PQRS",
+        "RQPS",
+        "PSRQ",
+        "QSRP"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "P introduces the general claim, Q illustrates it, R states a limitation using however and S proposes complementary local advice for such situations.",
+        "R begins with however before the advantage it contrasts with is introduced. Q also uses they before digital maps has been named.",
+        "S refers to such situations before the unexpected road closure is stated in R. Q is left after the limitation rather than directly illustrating the claim.",
+        "Q uses they and for instance before the general claim. S also refers to such situations before R has explained the limitation."
+      ],
+      "rationale": "A. Correct. P introduces the general claim, Q illustrates it, R states a limitation using however and S proposes complementary local advice for such situations.\n\nB. Incorrect. R begins with however before the advantage it contrasts with is introduced. Q also uses they before digital maps has been named.\n\nC. Incorrect. S refers to such situations before the unexpected road closure is stated in R. Q is left after the limitation rather than directly illustrating the claim.\n\nD. Incorrect. Q uses they and for instance before the general claim. S also refers to such situations before R has explained the limitation.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-e20",
+      "chapterId": "english-comprehension",
+      "topicId": "reading-comprehension",
+      "objective": "Identify the general thesis of a passage rather than an example that illustrates it",
+      "difficulty": "medium",
+      "text": "Read: “A shelf filled with tools is not useful unless people know which tool to choose. A carpenter does not use a saw to tighten a screw. In the same way, students benefit more from choosing the right study method for a task than from collecting a long list of methods.” What is the main idea?",
+      "options": [
+        "Carpenters should replace saws with screwdrivers.",
+        "Effective study depends on choosing a method appropriate to the task.",
+        "Students should avoid all methods except one.",
+        "A large set of tools always improves performance."
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "The carpenter is an example used to explain the larger idea about study. The passage does not recommend replacing one tool with another.",
+        "The final sentence states the main idea and the earlier examples illustrate it: choose the method that suits the task rather than merely collect many methods.",
+        "The passage recommends choosing appropriate methods for different tasks, not limiting every student to one method.",
+        "The opening statement argues that possession of many tools alone is not sufficient. A similar principle applies to studying."
+      ],
+      "rationale": "A. Incorrect. The carpenter is an example used to explain the larger idea about study. The passage does not recommend replacing one tool with another.\n\nB. Correct. The final sentence states the main idea and the earlier examples illustrate it: choose the method that suits the task rather than merely collect many methods.\n\nC. Incorrect. The passage recommends choosing appropriate methods for different tasks, not limiting every student to one method.\n\nD. Incorrect. The opening statement argues that possession of many tools alone is not sufficient. A similar principle applies to studying.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-e21",
+      "chapterId": "english-vocabulary",
+      "topicId": "synonyms",
+      "objective": "Identify perspicacious as showing keen understanding and insight",
+      "difficulty": "difficult",
+      "text": "The editor made a perspicacious observation about a flaw that everyone else had overlooked. What does perspicacious mean here?",
+      "options": [
+        "Carelessly made",
+        "Unnecessarily lengthy",
+        "Harshly worded",
+        "Insightful"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "Carelessly made implies insufficient attention. The sentence instead describes noticing a flaw others missed.",
+        "Unnecessarily lengthy describes excess length, not sharp understanding.",
+        "Harshly worded concerns tone. Perspicacious concerns the ability to notice and understand things clearly.",
+        "Perspicacious means having clear insight or keen judgement. The editor quickly recognised a flaw that others did not notice."
+      ],
+      "rationale": "A. Incorrect. Carelessly made implies insufficient attention. The sentence instead describes noticing a flaw others missed.\n\nB. Incorrect. Unnecessarily lengthy describes excess length, not sharp understanding.\n\nC. Incorrect. Harshly worded concerns tone. Perspicacious concerns the ability to notice and understand things clearly.\n\nD. Correct. Perspicacious means having clear insight or keen judgement. The editor quickly recognised a flaw that others did not notice.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-e22",
+      "chapterId": "english-grammar",
+      "topicId": "modal-verbs",
+      "objective": "Use cannot have plus past participle to express a deduction of impossible past occurrence",
+      "difficulty": "difficult",
+      "text": "The office’s verified entry records show that the clerk was in another city when the document was delivered in person. Complete the deduction about the past: “The clerk ___ received it at this office.”",
+      "options": [
+        "Cannot have",
+        "Need not have",
+        "Should have",
+        "Might have"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Cannot have plus a past participle indicates that a past action is impossible in light of the evidence. The clerk was in another city, so receiving the document there was impossible.",
+        "Need not have indicates that a past action actually happened but was unnecessary. The evidence instead rules out the claimed action.",
+        "Should have expresses an expectation or obligation about the past, not a deduction of impossibility.",
+        "Might have indicates that a past action was possible. The evidence is given to rule out that possibility."
+      ],
+      "rationale": "A. Correct. Cannot have plus a past participle indicates that a past action is impossible in light of the evidence. The clerk was in another city, so receiving the document there was impossible.\n\nB. Incorrect. Need not have indicates that a past action actually happened but was unnecessary. The evidence instead rules out the claimed action.\n\nC. Incorrect. Should have expresses an expectation or obligation about the past, not a deduction of impossibility.\n\nD. Incorrect. Might have indicates that a past action was possible. The evidence is given to rule out that possibility.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-e23",
+      "chapterId": "english-grammar",
+      "topicId": "tenses",
+      "objective": "Use past perfect after as though to describe a false claim about an earlier event",
+      "difficulty": "difficult",
+      "text": "At the meeting Ritu described last week's accident as though she ___ the whole event herself, although she had not been there. Choose the form indicating an unreal earlier event.",
+      "options": [
+        "Witnesses",
+        "Will witness",
+        "Had witnessed",
+        "Is witnessing"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Witnesses is present tense and does not express a hypothetical event earlier than the past meeting.",
+        "Will witness refers to the future, whereas the accident happened last week.",
+        "Had witnessed uses the past perfect for an earlier event. After as though it presents Ritu's manner of speaking as if she had seen something which, according to the sentence, she had not seen.",
+        "Is witnessing is present continuous. It cannot express the earlier unreal event described at the past meeting."
+      ],
+      "rationale": "A. Incorrect. Witnesses is present tense and does not express a hypothetical event earlier than the past meeting.\n\nB. Incorrect. Will witness refers to the future, whereas the accident happened last week.\n\nC. Correct. Had witnessed uses the past perfect for an earlier event. After as though it presents Ritu's manner of speaking as if she had seen something which, according to the sentence, she had not seen.\n\nD. Incorrect. Is witnessing is present continuous. It cannot express the earlier unreal event described at the past meeting.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-e24",
+      "chapterId": "english-comprehension",
+      "topicId": "interpretation",
+      "objective": "Recognise irony from a contrast between literal description and its actual consequences",
+      "difficulty": "difficult",
+      "text": "Read: “The supervisor described the duplicate entry as a ‘minor detail’. That minor detail had doubled the final bill and forced the accounts team to repeat an entire day’s work.” What does repeating the phrase minor detail achieve?",
+      "options": [
+        "It establishes that the error had no practical effect.",
+        "It highlights the mismatch between the supervisor's dismissal and the error's substantial consequences.",
+        "It suggests that the accounts team deliberately exaggerated its work.",
+        "It proves that the supervisor had personally entered the duplicate information."
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "The second sentence explicitly describes serious consequences, so the detail was not minor in its practical effect.",
+        "The repetition creates an ironic contrast. The supervisor downplays the problem, but the actual cost and repeated work show that it was significant.",
+        "The text states that the bill doubled and work had to be repeated. It provides no evidence of deliberate exaggeration.",
+        "The supervisor's description does not establish who made the duplicate entry. The passage concerns the contrast between description and consequences."
+      ],
+      "rationale": "A. Incorrect. The second sentence explicitly describes serious consequences, so the detail was not minor in its practical effect.\n\nB. Correct. The repetition creates an ironic contrast. The supervisor downplays the problem, but the actual cost and repeated work show that it was significant.\n\nC. Incorrect. The text states that the bill doubled and work had to be repeated. It provides no evidence of deliberate exaggeration.\n\nD. Incorrect. The supervisor's description does not establish who made the duplicate entry. The passage concerns the contrast between description and consequences.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-e25",
+      "chapterId": "english-vocabulary",
+      "topicId": "one-word-substitution",
+      "objective": "Identify cacophony as a harsh unpleasant mixture of sounds",
+      "difficulty": "difficult",
+      "text": "At the crowded crossing, horns, whistles and shouting blended into a cacophony. Which meaning of cacophony fits the sentence?",
+      "options": [
+        "A pleasant harmony of musical sounds",
+        "A sudden period of complete silence",
+        "The measured speed of moving vehicles",
+        "A harsh and unpleasant mixture of sounds"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "Harmony describes sounds fitting together pleasantly. Cacophony is the opposite kind of auditory experience.",
+        "The passage describes several sounds occurring together, not a silent period.",
+        "The traffic is the source of some sounds, but cacophony does not measure vehicle movement.",
+        "A cacophony is a harsh, unpleasant combination of sounds. The horns, whistles and shouting together create that effect."
+      ],
+      "rationale": "A. Incorrect. Harmony describes sounds fitting together pleasantly. Cacophony is the opposite kind of auditory experience.\n\nB. Incorrect. The passage describes several sounds occurring together, not a silent period.\n\nC. Incorrect. The traffic is the source of some sounds, but cacophony does not measure vehicle movement.\n\nD. Correct. A cacophony is a harsh, unpleasant combination of sounds. The horns, whistles and shouting together create that effect.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4–5 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author screened and independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    }
+  ],
+  "mocks": [],
+  "candidateReview": {
+    "status": "independent-content-review-pass-publication-pending",
+    "profileId": "cgl-2026-tier1",
+    "targetMockId": "cgl-2026-tier1-mock-02",
+    "targetSection": "English Comprehension",
+    "sectionPosition": 4,
+    "questionPositions": "76–100",
+    "fullMockRequiredQuestions": 100,
+    "reviewedAgainstMain": "b88746890ac2f2747e2c40ada73b5783051a5057",
+    "officialNotice": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=25",
+    "officialSyllabus": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31",
+    "officialPattern": "100 questions, four parts of 25; total 200 marks, 60 minutes with four 15-minute sectional timers; +2 correct, −0.5 incorrect, zero blank. English Comprehension uses English. Scribe accommodation not simulated. Difficulty mix is editorial and not an official SSC weight.",
+    "difficulty": {
+      "easy": 10,
+      "medium": 10,
+      "difficult": 5
+    },
+    "answerPositions": {
+      "A": 6,
+      "B": 6,
+      "C": 6,
+      "D": 7
+    },
+    "answerKey": "DBACADCBDACBDABCDCABDACBD",
+    "contentReview": "Independent review passed all 25 answer keys, 100 option-specific rationales, English usage, difficulty and distinct tested objectives within reviewed corpus. e19 paragraph order specifically reviewed: general thesis, explicit illustrative anaphora, limitation and complementary advice differ from Mock01 proposal, concern, repair and approval sequence. Reviewer confirmed e22 differs from prior need not have, e23 as though unreal earlier differs from prior wish about the past, e24 irony distinct. Optional wording/taxonomy suggestions e21/e25 are not blocking and original reviewed rows are retained.",
+    "reviewScope": [
+      "Actual main b88746890ac2f2747e2c40ada73b5783051a5057 SSC 160 active questions including Mock01 100 and 60 practice; prior English25 active precisely sourced from evidence commit 6a865592818125615d7d105d4ea84fbf2711414f blob e6f6b885de8fd3e9d09a03aa30e1e60b1bcb4cc0.",
+      "English practice20 evidence commit de0c902dff6e9714cced2eaac0b0ae6a4d589b92 blob 9be827ba2c9ca0420cdfb5d5f9afff7db3982ac6, uniquely screened objectives and stems.",
+      "Accessible GovPrep main facae98ae06984311abc2ae496ab9b10ec4147e7 16 source/draft modules, 342 structured English records + 20 compact CGL +84 chapter rows +7 demonstration and 3 additional PR #62 English records (456 English records, not necessarily unique).",
+      "Current main controlled SSC social English bank and editorial objectives, no user-specific social data.",
+      "No normalized matching stem or tested objective identified in current candidate scope. Distinct grammar targets within same topic checked manually, e.g. present wish vs past wish and warn against construction vs previous reported instructions."
+    ],
+    "scopeLimit": "Review does not claim global nursing GK, unknown branch or dynamically generated corpus coverage. Original independently authored mock-only content, not previous-year or official item claims. Final complete paper review, current-base and concurrent peer deduplication, mock/practice exclusivity, immutable history and verified live deployment remain required.",
+    "publicationRequirements": [
+      "Keep reviewed:false until coordinated complete 100-question paper release review and current bank and peer duplicate validation.",
+      "No practice exposure, active question count, learner attempts, website activation or publication until all gates pass."
+    ]
+  }
+}
