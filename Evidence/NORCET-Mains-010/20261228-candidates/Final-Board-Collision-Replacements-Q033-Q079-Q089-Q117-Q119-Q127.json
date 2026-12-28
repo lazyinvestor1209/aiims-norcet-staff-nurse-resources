@@ -1,0 +1,125 @@
+{
+  "status": "Non-scoring replacement checkpoint. Replaces six selected candidate objectives after full exact active/held/standalone screen; preserve all old candidate bytes. Final peer clinical/difficulty checks pending.",
+  "candidates": [
+    {
+      "id": "NM10-033",
+      "d": "D",
+      "chapter": "Oncology-and-Palliative-Care",
+      "topic": "Pancreatic cancer surveillance in Lynch syndrome",
+      "stem": "A patient with genetically confirmed Lynch syndrome has a mother who was treated for pancreatic cancer. The patient has no symptoms and asks whether this family history changes the need for specialist surveillance discussion. Under NICE NG85, what should the nurse anticipate?",
+      "opts": [
+        "Consider surveillance for pancreatic cancer with a specialist team.",
+        "Consider surveillance only if a second first-degree relative develops pancreatic cancer.",
+        "Arrange pancreatic surveillance only if the patient also has hereditary pancreatitis.",
+        "Wait for pancreatic symptoms before discussing surveillance."
+      ],
+      "rationales": [
+        "Lynch syndrome with at least one affected first-degree relative is one of NICE's criteria for considering pancreatic cancer surveillance. The specialist team determines suitability and modality.",
+        "Two affected first-degree relatives across generations are another criterion, but are not required in this Lynch syndrome situation.",
+        "Hereditary pancreatitis is another inherited-risk category, not a requirement for someone meeting the Lynch criterion.",
+        "Surveillance is intended to be considered before symptoms, not solely after they arise."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng85/chapter/recommendations"
+    },
+    {
+      "id": "NM10-079",
+      "d": "D",
+      "chapter": "Pharmacology",
+      "topic": "Antidepressants considered for chronic primary pain",
+      "stem": "An adult with diagnosed chronic primary pain and no depressive disorder has persistent pain that affects sleep and daily function. The specialist considers an antidepressant after discussing benefits and risks. The patient asks whether this means the pain is being dismissed as depression. Which explanation best reflects NICE NG193?",
+      "opts": [
+        "The medicine may help pain, sleep and quality of life independently of depression.",
+        "An antidepressant helps chronic pain only after a depressive disorder is confirmed.",
+        "Pain benefit comes solely from treating previously undiagnosed depression.",
+        "The antidepressant should be taken only during short episodes of pain rather than according to the agreed plan."
+      ],
+      "rationales": [
+        "Certain antidepressants may help pain, sleep or quality of life in chronic primary pain even without depression. They must be individually prescribed after considering benefits, adverse effects and preferences.",
+        "A separate depression diagnosis is not a prerequisite for this use.",
+        "Pain benefit does not require assuming that depression is the cause.",
+        "The medicine should be used as prescribed, not started and stopped according to intermittent pain without clinical direction."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng193/resources/chronic-pain-primaryand-secondary-in-over-16s-assessment-of-all-chronic-pain-andmanagement-of-chronic-primary-pain-pdf-66142080468421#page=13"
+    },
+    {
+      "id": "NM10-089",
+      "d": "D",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Safe potassium supply in routine IV maintenance",
+      "stem": "A stable adult weighing 67 kg cannot meet routine electrolyte needs orally and has an authorized IV maintenance plan. The prescriber has rounded the daily potassium requirement to 60 mmol after reviewing renal function and other losses. Compatible manufactured 20 mmol and 40 mmol premixed bags are available, with appropriate total fluid volumes and infusion rates ordered. Which preparation plan follows NICE CG174?",
+      "opts": [
+        "Use the prescribed pair of premixed 20 and 40 mmol bags.",
+        "Use three ordinary fluid bags and independently add 20 mmol potassium to each.",
+        "Prepare a single ordinary bag by adding all 60 mmol at the bedside.",
+        "Use one 40 mmol premixed bag and add 20 mmol manually."
+      ],
+      "rationales": [
+        "Compatible commercially prepared bags provide the prescribed total without manual addition of potassium. The nurse also verifies concentration, rate, volume and patient monitoring under local policy.",
+        "Adding potassium to routine IV bags manually is dangerous and not recommended by CG174.",
+        "Preparing a concentrated potassium bag at the bedside risks dosing and mixing errors.",
+        "The remaining potassium should be supplied through an appropriately prescribed premixed option, not manually added to the existing bag."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg174/resources/intravenous-fluid-therapy-in-adults-in-hospital-pdf-35109752233669#page=18"
+    },
+    {
+      "id": "NM10-117",
+      "d": "M",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "topic": "Individual timing of self-directed rehabilitation after critical illness",
+      "stem": "Two adults are recovering from critical illness. One has regained the physical and cognitive ability to follow a supported self-directed rehabilitation manual; the other still has difficulty concentrating and participating. Which approach to the timing of this programme is supported by NICE CG83?",
+      "opts": [
+        "Start the programme according to each patient's physical and cognitive capacity.",
+        "Start both on the same fixed day after ICU discharge.",
+        "Wait until both are fully independent in all daily activities before offering support.",
+        "Use the length of ICU admission alone to decide the start date."
+      ],
+      "rationales": [
+        "The most suitable starting time depends on individual physical and cognitive capacity at different stages of recovery; a trained professional coordinates support.",
+        "A fixed day does not account for differences in readiness.",
+        "Waiting until full independence may unnecessarily delay appropriate rehabilitation.",
+        "Length of stay helps understand risk but does not establish readiness for a particular self-directed programme."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg83/resources/rehabilitation-after-critical-illness-in-adults-pdf-975687209413#page=14"
+    },
+    {
+      "id": "NM10-119",
+      "d": "M",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
+      "topic": "New IBS-like symptoms after age fifty",
+      "stem": "A 56-year-old woman reports persistent new symptoms resembling irritable bowel syndrome that began eight months ago. She has no previous diagnosis of IBS. Which concern should the primary-care nurse raise with the clinician under NICE suspected-cancer guidance?",
+      "opts": [
+        "Consider appropriate investigations for ovarian cancer rather than assuming new IBS.",
+        "Confirm IBS based on the symptoms alone and defer extra assessment.",
+        "Arrange routine cervical screening as the only relevant cancer investigation.",
+        "Give long-term laxatives before considering alternative causes."
+      ],
+      "rationales": [
+        "New IBS-like symptoms after age 50 warrant appropriate assessment for ovarian cancer because first-onset IBS is uncommon in this age group. Evaluation is not the same as diagnosing cancer.",
+        "Symptoms alone may miss another important cause.",
+        "Cervical screening is not an investigation for suspected ovarian cancer.",
+        "Symptom treatment should not replace appropriate diagnostic assessment."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng12/chapter/Recommended-actions-organised-by-symptom-and-findings-of-primary-care-investigations"
+    },
+    {
+      "id": "NM10-127",
+      "d": "D",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Differential for urinary symptoms after caesarean",
+      "stem": "A woman develops persistent new urinary symptoms following a caesarean birth. The nurse checks vital signs, bladder emptying and obtains the planned investigations. A colleague suggests assuming a simple UTI and excluding other causes without assessment. Which differential should the nurse communicate under NICE NG192?",
+      "opts": [
+        "Urinary infection, retention, stress incontinence and urinary tract injury.",
+        "Urinary infection and stress incontinence, with retention excluded because she has passed some urine.",
+        "Retention and urinary infection, with surgical injury excluded because caesarean birth was completed.",
+        "Stress incontinence and uncomplicated frequency only, because symptoms occurred after delivery."
+      ],
+      "rationales": [
+        "After caesarean birth, urinary symptoms have several possible causes, including infection, retention, stress incontinence and urinary tract injury. Appropriate review is needed before attributing symptoms to one cause.",
+        "Passing some urine does not exclude incomplete bladder emptying or retention.",
+        "Completion of an operation does not exclude a surgical urinary tract complication.",
+        "Persistent new symptoms require assessment rather than being treated as routine postpartum changes."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng192/resources/caesarean-birth-pdf-66142078788805#page=35"
+    }
+  ]
+}
