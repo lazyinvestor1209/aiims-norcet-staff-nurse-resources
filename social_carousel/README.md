@@ -15,13 +15,15 @@ Meta's official Instagram API are required.
 | 06:00 | `30 0 * * *` |
 | 10:00 | `30 4 * * *` |
 | 14:00 | `30 8 * * *` |
-| 19:00 | `30 13 * * *` |
-| 21:00 | `30 15 * * *` |
+| 18:00 | `30 12 * * *` |
+| 22:00 | `30 16 * * *` |
 
 GitHub's schedule is best-effort, not a precise real-time guarantee. The script
 skips a slot if execution starts over 90 minutes late. Reruns are blocked.
-The owner-approved integration merge triggers a fresh main preview and one
-bootstrap test; explicit manual dispatch is also available for recovery.
+The initial owner-approved integration ran a verified bootstrap test. Workflow
+edits now run preview only; explicit manual dispatch remains available for
+account verification. The temporary Dec 28 2026 10:55 IST scheduled recovery
+maps to the existing 10:00 slot, so it cannot publish a second carousel.
 The test replaces the nearest
 slot that day. Subsequent scheduled posts are gated on a durable, verified
 test permalink and are paused if `IG_PUBLISH_ENABLED` is set to `false`.
@@ -54,7 +56,7 @@ test permalink and are paused if `IG_PUBLISH_ENABLED` is set to `false`.
    independently verifies the token's exact account and publishing quota.
    For additional read-only diagnosis, open Actions → **SarkariPe Nursing
    Instagram carousels** → Run workflow on main with `verify_account` true.
-5. The approved merge's bootstrap, or a main dispatch with `publish_test`
+5. The initial approved merge's bootstrap, or a main dispatch with `publish_test`
    true and `verify_account` false, publishes exactly one test
    and verifies its carousel permalink. A durable confirmed test enables
    the next scheduled slots without interactive per-post confirmation unless
