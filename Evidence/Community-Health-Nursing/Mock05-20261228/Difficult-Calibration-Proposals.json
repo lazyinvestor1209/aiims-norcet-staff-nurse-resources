@@ -1,0 +1,506 @@
+[
+  {
+    "id": "CHN-M05-20261228-003",
+    "difficulty": "Difficult",
+    "key": "C",
+    "objective": "CASPER unweighted household summary not representative population use sampling weights",
+    "stem": "A post-flood CASPER team interviews households in sampled clusters. Because of differing cluster sizes and completed interviews, the epidemiologist explains that households have different sampling weights. A trainee proposes reporting the simple unweighted proportion as the population estimate. What correction is appropriate?",
+    "options": [
+      "Use an unweighted proportion after ensuring that each team's interview count is similar",
+      "Use the population proportion from the largest cluster as a proxy for the remaining clusters",
+      "Use the prescribed sampling weights to estimate the population proportion",
+      "Report the percentage of completed interviews and assume population coverage is equal"
+    ],
+    "rationales": [
+      "Similar interview counts do not remove unequal probabilities of selection or differences in represented household populations.",
+      "The largest cluster is only one sampled group and cannot substitute for the full weighted design.",
+      "The survey weight reflects the household selection and response structure; weighted proportions estimate the represented population appropriately.",
+      "Completion percentages describe survey participation rather than the population prevalence of the measured condition."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/08/PUBLIC-HEALTH-GUIDELINES-FOR-FLOOD-EVENT.pdf#page=8",
+    "status": "Provisional difficulty calibration; same stem/ID/difficulty/key/correct objective; final duplicate and clinical gate pending"
+  },
+  {
+    "id": "CHN-M05-20261228-010",
+    "difficulty": "Difficult",
+    "key": "B",
+    "objective": "air pollution sentinel surveillance respiratory emergency visits proportion total ED attendance day-specific AQI, avoid raw count conclusion",
+    "stem": "A sentinel hospital reports 80 respiratory emergency visits out of 400 total emergency visits on Day 1 and 100 respiratory emergency visits out of 800 total emergency visits on Day 2. The district officer is comparing these data with air quality. Which interpretation is most appropriate?",
+    "options": [
+      "Respiratory attendance increased from 20% to 25%, so review exposure at the first site",
+      "Respiratory attendance fell from 20% to 12.5%; evaluate it alongside daily AQI",
+      "Respiratory attendance fell from 20% to 10%, because total attendance doubled",
+      "Respiratory attendance increased from 12.5% to 20%, after adjusting for the larger total"
+    ],
+    "rationales": [
+      "80 divided by 400 is 20%, and 100 divided by 800 is 12.5%, not 25%.",
+      "The respiratory fraction decreased despite more respiratory visits. Compare the proportions and air-quality observations without inferring causation from two days alone.",
+      "With twice the denominator but a different numerator, the new fraction is 12.5%, not 10%.",
+      "The chronological order is reversed: 20% on the first day and 12.5% on the second."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/uploads/pdf/air7.pdf#page=35",
+    "status": "Provisional difficulty calibration; same stem/ID/difficulty/key/correct objective; final duplicate and clinical gate pending"
+  },
+  {
+    "id": "CHN-M05-20261228-013",
+    "difficulty": "Difficult",
+    "key": "A",
+    "objective": "ENT service indicator referred among identified hearing-loss cases vs catchment detection denominator distinction",
+    "stem": "An AAM has a catchment of 5,000 residents. During a reporting period, 120 people with hearing loss are identified and 90 are referred. Under the NHM primary ENT monitoring indicators, what are the identified proportion of the catchment and percentage referred among identified people?",
+    "options": [
+      "2.4% identified; 75% referred",
+      "1.8% identified; 75% referred",
+      "2.4% identified; 1.8% referred",
+      "2.4% identified; 25% referred"
+    ],
+    "rationales": [
+      "120 divided by 5,000 is 2.4%; 90 divided by 120 is 75%. The denominators answer two different programme questions.",
+      "1.8% is the referral count divided by the catchment, not the identified proportion.",
+      "The referral indicator divides referrals by people identified, not by the entire catchment.",
+      "25% is the proportion of identified people not referred: 30 out of 120."
+    ],
+    "source": "https://nhm.gov.in/uhc-day/Session%202/Operational_Guidelines_ENT_HWC.pdf#page=19",
+    "status": "Provisional difficulty calibration; same stem/ID/difficulty/key/correct objective; final duplicate and clinical gate pending"
+  },
+  {
+    "id": "CHN-M05-20261228-020",
+    "difficulty": "Difficult",
+    "key": "D",
+    "objective": "AAM PHC mental health common disorder vs severe disorder treatment initiation: MO manages common conditions within protocol, severe disorder specialist confirmation/initiation and coordinated PHC continuation",
+    "stem": "At a PHC-AAM, one adult needs assessment for a common anxiety disorder, while another has symptoms concerning for a severe mental disorder. Both are clinically stable, and no emergency signs are present. Under NHM integrated mental health guidance, how should treatment responsibilities differ?",
+    "options": [
+      "Refer both adults for treatment initiation and follow up after the specialist visit",
+      "Start protocol-directed management of both disorders at the PHC before specialist assessment",
+      "Manage the common disorder now and refer the severe disorder only after primary-care treatment fails",
+      "Manage the common disorder at PHC; seek specialist confirmation and initiation for the severe disorder"
+    ],
+    "rationales": [
+      "Stable common mental disorders can receive appropriate primary-care management, so specialist initiation is not required for both.",
+      "Severe mental disorder requires specialist confirmation and treatment initiation according to the referenced pathway, rather than starting both conditions identically.",
+      "Referral for severe disorder should not be postponed until primary-care treatment failure under this guidance.",
+      "The PHC manages common disorders within its protocols. Suspected severe disorders need specialist assessment and initiation followed by coordinated continuing care."
+    ],
+    "source": "https://nhm.gov.in/uhc-day/Session%202/Operational%20Guidelines_Mental%2C%20Neurological%20%26%20Substance%20Use_HWC%20.pdf#page=18",
+    "status": "Provisional difficulty calibration; same stem/ID/difficulty/key/correct objective; final duplicate and clinical gate pending"
+  },
+  {
+    "id": "CHN-M05-20261228-023",
+    "difficulty": "Difficult",
+    "key": "C",
+    "objective": "Foodborne outbreak negative sample limitations",
+    "stem": "A community outbreak team identifies a strong association between a particular salad and acute diarrhoea. The only leftover portion available for laboratory testing is negative for the suspected organism. How should the nurse interpret this result during the investigation?",
+    "options": [
+      "Downgrade the salad as a potential source unless the laboratory result is reproduced",
+      "Concentrate on newly identified foods because the suspected salad was laboratory-negative",
+      "Retain salad as a suspect source and interpret the negative sample with the other evidence",
+      "Use the single test as the deciding result if the sampled portion was properly transported"
+    ],
+    "rationales": [
+      "A negative test from one portion does not establish absence of contamination in the batch; there is already epidemiological support for investigating the salad.",
+      "Other food exposures can be reviewed, but discarding a plausible suspect purely on one negative portion ignores sampling limitations.",
+      "A food sample may not represent all portions or ingredients; weigh the negative test with epidemiological, environmental and traceback evidence.",
+      "Proper transport improves the sample's integrity but does not eliminate the chance that it missed a contaminated portion."
+    ],
+    "source": "https://www.cdc.gov/foodborne-outbreaks/outbreak-basics/investigation-steps.html",
+    "status": "Provisional difficulty calibration; same stem/ID/difficulty/key/correct objective; final duplicate and clinical gate pending"
+  },
+  {
+    "id": "CHN-M05-20261228-030",
+    "difficulty": "Difficult",
+    "key": "B",
+    "objective": "Foodborne outbreak traceback convergence",
+    "stem": "Two groups of patients with similar foodborne infections report eating salad sold under different brand names. Supply-chain records show both products were packed at one facility, although the shops and delivery routes differed. Which conclusion is most useful for the investigation?",
+    "options": [
+      "Trace each retail outlet separately before examining shared production records",
+      "Investigate the common packing point and any upstream ingredients or supplies",
+      "Treat brand identity as the key exposure variable until the products can be retested",
+      "Begin with the individual delivery routes and assess shared facilities only if routes match"
+    ],
+    "rationales": [
+      "Retail trace is useful, but the evidence already identifies a common facility and should guide the next investigation.",
+      "Convergence at a packing facility suggests contamination there or earlier in shared inputs; corroborate using other evidence.",
+      "Different branding does not exclude shared production or ingredients.",
+      "The recorded delivery routes differ; the common facility is a stronger shared lead than requiring a match in individual routes."
+    ],
+    "source": "https://www.cdc.gov/foodborne-outbreaks/outbreak-basics/investigation-steps.html",
+    "status": "Provisional difficulty calibration; same stem/ID/difficulty/key/correct objective; final duplicate and clinical gate pending"
+  },
+  {
+    "id": "CHN-M05-20261228-033",
+    "difficulty": "Difficult",
+    "key": "A",
+    "objective": "Community road injury Safe System",
+    "stem": "A village has recurring road crashes near its school despite repeated education campaigns. The local safety group wants a Safe System approach. Which plan best reflects this approach?",
+    "options": [
+      "Use safer speeds, crossing design and education through shared agency responsibility",
+      "Increase enforcement of safe driving while retaining the current crossing and speed arrangements",
+      "Install new crossing signs and maintain current speed policy until a later injury review",
+      "Strengthen school-based road lessons and expand post-crash emergency response capacity"
+    ],
+    "rationales": [
+      "A Safe System anticipates human error and reduces injury risk with safer speeds, infrastructure, users and shared sector responsibility.",
+      "Enforcement matters, but retaining hazardous speeds or crossings leaves key structural risks unaddressed.",
+      "Signs and monitoring can help but are not a substitute for designing safe speeds and crossings.",
+      "Education and post-crash care are important; they do not alone reduce the unsafe road environment or crash forces."
+    ],
+    "source": "https://www.who.int/en/news-room/fact-sheets/detail/road-traffic-injuries",
+    "status": "Provisional difficulty calibration; same stem/ID/difficulty/key/correct objective; final duplicate and clinical gate pending"
+  },
+  {
+    "id": "CHN-M05-20261228-040",
+    "difficulty": "Difficult",
+    "key": "D",
+    "objective": "Road injury surveillance linkage",
+    "stem": "A district compares its police records and emergency department records after a road-safety campaign. Some injured people appear in both data sets, while others appear in only one. Which approach provides a better basis for estimating recorded injuries?",
+    "options": [
+      "Estimate total recorded injuries from police reports and use hospital counts as a check",
+      "Combine both data sets by summing their reports for each week",
+      "Restrict the total to records confirmed in both sources, then compare the trends",
+      "Link records, reconcile duplicates and examine injuries found in just one source"
+    ],
+    "rationales": [
+      "Police reports can miss injuries recorded only in the health service, so they are insufficient as the sole count.",
+      "Adding reports from both sources counts the same injury twice when it appears in both.",
+      "Counting the overlap excludes injuries that are real but known to only one source.",
+      "Approved record linkage helps build a nonduplicated picture of recorded injuries across sources and identify gaps. Additional estimation may be necessary for injuries missed by both."
+    ],
+    "source": "https://iris.who.int/bitstream/handle/10665/44256/9789241598965_eng.pdf#page=54",
+    "status": "Provisional difficulty calibration; same stem/ID/difficulty/key/correct objective; final duplicate and clinical gate pending"
+  },
+  {
+    "id": "CHN-M05-20261228-043",
+    "difficulty": "Difficult",
+    "key": "C",
+    "objective": "NPHCE stepped referral",
+    "stem": "An older adult attending a PHC has mobility impairment after a stable chronic illness. The primary team identifies a need for more detailed medical assessment and physiotherapy available at the CHC, with no current indication for tertiary care. Which referral plan best matches the NPHCE service pathway?",
+    "options": [
+      "Refer to the regional geriatric centre for multidisciplinary assessment and rehabilitation",
+      "Keep physiotherapy within the PHC plan until a district specialist can assess the patient",
+      "Use CHC assessment and physiotherapy, escalating if specialist needs arise",
+      "Arrange district inpatient evaluation before starting the available rehabilitation service"
+    ],
+    "rationales": [
+      "Regional geriatric centres provide tertiary expertise; the stated needs can be addressed at the available CHC first-referral service.",
+      "The local PHC team has already identified a need for CHC assessment and available rehabilitation; delay does not help the person.",
+      "CHCs provide first-referral and rehabilitation services under the programme. Escalate further if clinical needs require.",
+      "District inpatient care should depend on assessed indications, not automatically precede suitable community-level rehabilitation."
+    ],
+    "source": "https://www.mohfw.gov.in/sites/default/files/52386925Operational%20Guidelines%20for%20NPHCE_0.pdf#page=17",
+    "status": "Provisional difficulty calibration; same stem/ID/difficulty/key/correct objective; final duplicate and clinical gate pending"
+  },
+  {
+    "id": "CHN-M05-20261228-050",
+    "difficulty": "Difficult",
+    "key": "B",
+    "objective": "Social connection outcome assessment",
+    "stem": "A community programme reports that attendance at weekly social gatherings for older adults has doubled. The nurse wants to assess whether meaningful social connection has improved, not simply the number of participants. Which additional evaluation is strongest?",
+    "options": [
+      "Compare the number of gatherings and invitations with their original programme targets",
+      "Assess relationship structure, supportive exchanges and participants' experience of quality",
+      "Measure only the proportion of previous participants who continue attending each month",
+      "Evaluate participant satisfaction with venue cleanliness and the convenience of session timings"
+    ],
+    "rationales": [
+      "Process measures tell how much activity was offered but do not show the quality of social connection.",
+      "Social connection has structural, functional and quality dimensions. Measuring these aspects provides evidence beyond mere attendance.",
+      "Retention shows continued reach but not whether relationships provide meaningful support.",
+      "Venue satisfaction may identify barriers to access, but it is not a direct measure of meaningful relationship structure or support."
+    ],
+    "source": "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+    "status": "Provisional difficulty calibration; same stem/ID/difficulty/key/correct objective; final duplicate and clinical gate pending"
+  },
+  {
+    "id": "CHN-M05-20261228-053",
+    "difficulty": "Difficult",
+    "key": "A",
+    "objective": "Cold emergency shelter continuity",
+    "stem": "A temporary warming shelter has been opened during a prolonged cold spell. The centre is dry and warm but has no plan to supply hot meals or help residents obtain essential chronic medicines. Which improvement best supports health during a multiday stay?",
+    "options": [
+      "Maintain warming access, provide safe food and coordinate essential treatment continuity",
+      "Increase bed capacity and add staff to monitor overnight room temperature",
+      "Improve shelter intake and discharge times and issue a list of nearby food outlets",
+      "Expand availability of blankets and focus medical assessment on residents with acute symptoms"
+    ],
+    "rationales": [
+      "A multiday shelter needs more than protection from cold; food and access to essential ongoing health care support residents' health.",
+      "Beds and temperature are important but cannot address the missing nutrition and chronic-care arrangements.",
+      "Improved flow and information may help but residents who cannot safely travel need practical access to essentials.",
+      "Warm clothing and acute assessment are needed; chronic medication continuity and meals remain unaddressed."
+    ],
+    "source": "https://iris.who.int/bitstream/handle/10665/375105/WHO-EURO-2015-8714-48486-72039-eng.pdf?sequence=1#page=1",
+    "status": "Provisional difficulty calibration; same stem/ID/difficulty/key/correct objective; final duplicate and clinical gate pending"
+  },
+  {
+    "id": "CHN-M05-20261228-060",
+    "difficulty": "Difficult",
+    "key": "D",
+    "objective": "Cold housing upstream prevention",
+    "stem": "A community nurse finds that older residents have recurrent winter respiratory and cardiovascular problems in houses with poor insulation. The council currently provides winter advice but many residents cannot afford heating. Which long-term intervention addresses the underlying environmental and economic risks?",
+    "options": [
+      "Increase winter risk education and arrange additional health checks for affected residents",
+      "Provide extra seasonal outpatient capacity and strengthen symptom recognition campaigns",
+      "Arrange emergency heating supplies during extreme weather while retaining existing housing",
+      "Support safe affordable heating and improve inadequate home insulation"
+    ],
+    "rationales": [
+      "Education and health checks help residents respond but do not remove inadequate insulation or unaffordable heating.",
+      "Expanded treatment capacity helps manage illness but does not correct cold housing exposure.",
+      "Emergency heating support reduces immediate risk; long-term housing insulation remains necessary to address the ongoing structural problem.",
+      "Safe affordable heat and improved insulation address both practical access and the recurring environmental exposure."
+    ],
+    "source": "https://iris.who.int/bitstream/handle/10665/276001/9789241550376-eng.pdf#page=52",
+    "status": "Provisional difficulty calibration; same stem/ID/difficulty/key/correct objective; final duplicate and clinical gate pending"
+  },
+  {
+    "id": "CHN-M05-20261228-063",
+    "difficulty": "Difficult",
+    "key": "C",
+    "objective": "Outdoor pollution and indoor air management",
+    "stem": "An official alert reports severe outdoor air pollution in a locality. A household has no combustion appliances operating indoors but plans to burn incense in the living room. Which combined advice is most appropriate under NCDC risk communication?",
+    "options": [
+      "Keep routine cross-ventilation unchanged and restrict incense to shorter periods",
+      "Close windows during severe AQI and continue incense only in the unoccupied living room",
+      "Follow the severe-AQI advice, avoid indoor smoke and adjust ventilation as air improves",
+      "Reduce the time residents stay outdoors while retaining the usual indoor smoking sources"
+    ],
+    "rationales": [
+      "During a severe outdoor pollution alert, unchanged ventilation may permit greater pollutant entry; incense adds an indoor source.",
+      "Reducing outdoor entry is appropriate when advised, but indoor smoke remains harmful and should not be created.",
+      "Follow official advice on outdoor pollution, avoid indoor emissions and adapt ventilation when conditions improve. Dangerous indoor fumes require immediate safety action rather than retention.",
+      "Reducing outdoor activities alone does not control household smoke."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/uploads/pdf/air1.pdf#page=15",
+    "status": "Provisional difficulty calibration; same stem/ID/difficulty/key/correct objective; final duplicate and clinical gate pending"
+  },
+  {
+    "id": "CHN-M05-20261228-070",
+    "difficulty": "Difficult",
+    "key": "B",
+    "objective": "Clean fuel adoption and fuel stacking",
+    "stem": "A district programme reports that most families obtained a cleaner cooking stove. During follow-up, the nurse finds that many families continue using their old smoky stoves for some meals. Which measure is needed to interpret whether the programme reduced household smoke exposure?",
+    "options": [
+      "Measure distribution and whether participating households report owning a clean stove",
+      "Measure actual use of both fuel types and relevant personal or kitchen exposure",
+      "Estimate programme benefit from clean-fuel purchases without reviewing old-stove use",
+      "Compare awareness of clean fuels with attendance at education sessions"
+    ],
+    "rationales": [
+      "Stove ownership and distribution do not establish complete or sustained use.",
+      "Fuel stacking means using more than one fuel or stove, including the older smoky device. Actual use and relevant exposure measurement better assess health benefit.",
+      "Fuel purchases can help but cannot establish that smoky stoves are no longer used.",
+      "Awareness and attendance are process measures rather than direct evidence of reduced emissions or exposure."
+    ],
+    "source": "https://iris.who.int/bitstream/handle/10665/204717/9789241565233_eng.pdf#page=43",
+    "status": "Provisional difficulty calibration; same stem/ID/difficulty/key/correct objective; final duplicate and clinical gate pending"
+  },
+  {
+    "id": "CHN-M05-20261228-073",
+    "difficulty": "Difficult",
+    "key": "A",
+    "objective": "Brucellosis animal reservoir control",
+    "stem": "A dairy community reports repeated human brucellosis cases despite education about personal protection. Veterinary teams find infection among local livestock. Which coordinated intervention addresses the underlying reservoir?",
+    "options": [
+      "Coordinate veterinary livestock vaccination and infection control with human prevention",
+      "Strengthen human case detection and treatment while maintaining the existing animal programme",
+      "Improve worker hygiene and milk safety without additional measures targeting infected livestock",
+      "Expand occupational education and review human illness after the next reporting period"
+    ],
+    "rationales": [
+      "Authorized livestock vaccination and control help reduce animal infection and human exposure, alongside continued food safety and occupational hygiene.",
+      "Human detection and treatment are useful but do not address the newly identified infected livestock reservoir.",
+      "Personal hygiene and milk safety reduce human exposure, but failing to address the infected reservoir limits long-term prevention.",
+      "Education and monitoring do not by themselves control infection in livestock."
+    ],
+    "source": "https://www.who.int/news-room/fact-sheets/detail/brucellosis",
+    "status": "Provisional difficulty calibration; same stem/ID/difficulty/key/correct objective; final duplicate and clinical gate pending"
+  },
+  {
+    "id": "CHN-M05-20261228-080",
+    "difficulty": "Difficult",
+    "key": "D",
+    "objective": "One Health brucellosis cross-reporting",
+    "stem": "A block receives reports of unusual livestock abortions from veterinary field staff and prolonged febrile illness among workers from the same farms. Laboratory confirmation is still pending. Which surveillance action is the most useful?",
+    "options": [
+      "Send verified human and animal summaries separately once laboratory reports are complete",
+      "Record the events together for periodic review but begin joint investigation after diagnosis",
+      "Evaluate the febrile workers while veterinary staff investigate animals independently",
+      "Share linked alerts through authorized channels and coordinate investigation and patient referral"
+    ],
+    "rationales": [
+      "Waiting for all laboratory results can delay action on a potentially linked human–animal signal.",
+      "A joint record is useful, but postponing investigation until final confirmation can delay prevention and patient linkage.",
+      "Both sectors need their own assessment, but independent uncoordinated investigation risks missing shared exposure evidence.",
+      "Cross-reporting through appropriate channels allows early coordinated investigation and clinical referral without claiming a cause is confirmed."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/uploads/pdf/NOHP2.pdf#page=35",
+    "status": "Provisional difficulty calibration; same stem/ID/difficulty/key/correct objective; final duplicate and clinical gate pending"
+  },
+  {
+    "id": "CHN-M05-20261228-083",
+    "difficulty": "Difficult",
+    "key": "C",
+    "objective": "School meal social audit",
+    "stem": "School records show the full grain allocation for PM POSHAN, but parents report that hot meals were repeatedly missed despite the school being open. Which social audit approach best evaluates the entitlement gap?",
+    "options": [
+      "Reconcile grain receipts and remaining stock against the kitchen's expected consumption",
+      "Compare monthly enrolment and attendance trends against the total meals reported",
+      "Verify actual service days with records and community reports, then address gaps",
+      "Check infrastructure, available utensils and kitchen staffing against the scheduled meal plan"
+    ],
+    "rationales": [
+      "Food-grain reconciliation provides information about supplies but cannot verify whether children actually received meals.",
+      "Enrolment and attendance do not establish the meal-service dates and who was served.",
+      "A social audit should verify actual entitlements, include community participation and address evidence-supported delivery gaps.",
+      "Infrastructure and staffing are useful audit components but alone do not resolve the reported missed meals."
+    ],
+    "source": "https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines%20on%20PM%20POSHAN%20SCHEME.pdf#page=96",
+    "status": "Provisional difficulty calibration; same stem/ID/difficulty/key/correct objective; final duplicate and clinical gate pending"
+  },
+  {
+    "id": "CHN-M05-20261228-090",
+    "difficulty": "Difficult",
+    "key": "B",
+    "objective": "School meal independent quality assessment",
+    "stem": "A district using centralized kitchens reports regular meal delivery and adult routine tasting, but it wants evidence that the delivered meals meet prescribed nutritional standards and quality requirements. Which additional measure is strongest?",
+    "options": [
+      "Use student and staff acceptability surveys with routine checks of the menu",
+      "Arrange meal evaluation by a recognized or accredited food laboratory",
+      "Compare planned menu estimates with the amount of ingredients issued to each kitchen",
+      "Audit regular meal timing and the number of portions delivered against programme records"
+    ],
+    "rationales": [
+      "Acceptability is useful but does not establish the nutritional composition and quality against prescribed standards.",
+      "A government food research or recognized accredited laboratory can evaluate the actual meal against relevant standards. Routine safety practices are still required.",
+      "Menu and ingredient records support planning but are not independent evaluation of delivered food.",
+      "Delivery timing and portion counts assess implementation, not the actual nutrient content or quality of the meal."
+    ],
+    "source": "https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines%20on%20PM%20POSHAN%20SCHEME.pdf#page=51",
+    "status": "Provisional difficulty calibration; same stem/ID/difficulty/key/correct objective; final duplicate and clinical gate pending"
+  },
+  {
+    "id": "CHN-M05-20261228-093",
+    "difficulty": "Difficult",
+    "key": "A",
+    "objective": "Menstrual hygiene school entitlement scope",
+    "stem": "A district officer proposes implementing the April 2026 NHM menstrual hygiene direction only in government schools located in rural areas. Which correction reflects the Supreme Court directions reproduced in the Ministry's communication?",
+    "options": [
+      "Cover all public and private schools in both urban and rural areas",
+      "Cover public schools nationally and private schools only in areas requesting support",
+      "Cover rural schools of both management types and government schools in urban areas",
+      "Cover schools with existing vending and gradually extend to other rural schools"
+    ],
+    "rationales": [
+      "The April 2026 NHM communication quotes the direction covering every school, both public and private, in urban and rural areas with free compliant napkins.",
+      "The quoted direction is not conditional on private schools requesting support.",
+      "Urban privately managed schools are included as well.",
+      "The direction offers designated alternative access when vending installation is not feasible and is not limited to schools with machines."
+    ],
+    "source": "https://nhm.gov.in/New-Update-2025-26/Adolescent-Health/Menstrual-Hygiene-Scheme/Updated-MHS-DO-letter-fron-JS-in-line-with-SC-direction.pdf",
+    "status": "Provisional difficulty calibration; same stem/ID/difficulty/key/correct objective; final duplicate and clinical gate pending"
+  },
+  {
+    "id": "CHN-M05-20261228-100",
+    "difficulty": "Difficult",
+    "key": "D",
+    "objective": "MHS last-mile supply",
+    "stem": "A district reports enough menstrual hygiene products in its central warehouse, but schools and outreach sites repeatedly run out. Which action is most consistent with the April 2026 NHM communication?",
+    "options": [
+      "Audit the district warehouse and compare its stock with the total estimated district need",
+      "Expand collection times at the district store and ask schools to centralize product collection",
+      "Review student demand only and direct frontline workers to focus on awareness sessions",
+      "Trace last-mile flows via schools and frontline workers; address supply gaps"
+    ],
+    "rationales": [
+      "Warehouse inventory can identify available stock, but the reported failure is at the point of access.",
+      "Centralizing collection may increase barriers at schools and outreach sites rather than identifying where supply is interrupted.",
+      "Demand and awareness are useful but do not resolve blocked last-mile distribution.",
+      "Review supply movement through schools, ASHAs, ANMs and community channels and address gaps within approved programme and financial arrangements."
+    ],
+    "source": "https://nhm.gov.in/New-Update-2025-26/Adolescent-Health/Menstrual-Hygiene-Scheme/Updated-MHS-DO-letter-fron-JS-in-line-with-SC-direction.pdf",
+    "status": "Provisional difficulty calibration; same stem/ID/difficulty/key/correct objective; final duplicate and clinical gate pending"
+  },
+  {
+    "id": "CHN-M05-20261228-103",
+    "difficulty": "Difficult",
+    "key": "C",
+    "objective": "Arsenic water use separation",
+    "stem": "A village has a limited supply of low-arsenic water verified as suitable for consumption, and a second source with elevated arsenic but no other identified hazards for non-ingestion use. Which water allocation advice best reduces arsenic exposure while preserving the safe supply?",
+    "options": [
+      "Reserve low-arsenic water for drinking and use the other source for cooking and washing",
+      "Use low-arsenic water for washing and drinking, but irrigate crops with the other source",
+      "Prioritize safe water for ingestion and food uses; locally verify acceptable non-ingestion uses",
+      "Blend the sources using equal amounts at household level without testing"
+    ],
+    "rationales": [
+      "Cooking water can transfer arsenic into food, so reserving safe water solely for drinking is insufficient.",
+      "Irrigating food crops can contribute to arsenic intake; food-related uses should be considered in safe-water allocation.",
+      "Low-arsenic, otherwise safe water is needed for ingestion and food uses. Any use of the higher-arsenic source must be limited to appropriate assessed non-ingestion purposes under local guidance.",
+      "Mixing without verifying the resulting water quality cannot assure safe chemical or microbial levels."
+    ],
+    "source": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/arsenic-background-document.pdf#page=17",
+    "status": "Provisional difficulty calibration; same stem/ID/difficulty/key/correct objective; final duplicate and clinical gate pending"
+  },
+  {
+    "id": "CHN-M05-20261228-110",
+    "difficulty": "Difficult",
+    "key": "B",
+    "objective": "National poison centre role",
+    "stem": "An emergency team is managing a suspected poisoning involving an unfamiliar household product. The patient needs ongoing urgent clinical care, while the clinician also requires expert information about the exposure. Which arrangement best uses India's National Poisons Information Centre?",
+    "options": [
+      "Complete the emergency team's clinical assessment before requesting specialist advice",
+      "Continue urgent care and seek NPIC toxicology guidance concurrently",
+      "Arrange transfer to the specialist facility before initiating local management",
+      "Request the centre's educational materials and use them as the immediate clinical plan"
+    ],
+    "rationales": [
+      "Poison advice can be sought while urgent clinical assessment continues; delaying it is unnecessary.",
+      "Continue local emergency care and seek the round-the-clock AIIMS NPIC expert information as needed. Advice supports but does not replace clinical assessment.",
+      "Moving a patient before needed stabilization can worsen risk. Specialist poison information can be accessed remotely.",
+      "Educational material is not a substitute for case-specific professional guidance and emergency treatment."
+    ],
+    "source": "https://aiims.edu/index.php/en/2020-01-23-09-22-24/about-npic",
+    "status": "Provisional difficulty calibration; same stem/ID/difficulty/key/correct objective; final duplicate and clinical gate pending"
+  },
+  {
+    "id": "CHN-M05-20261228-113",
+    "difficulty": "Difficult",
+    "key": "A",
+    "objective": "Cloud cover and UV advice",
+    "stem": "A local warning predicts a high UV index despite cool weather and light cloud. A teacher wants to cancel all sun-protection measures for an outdoor school activity because the children say the day feels cool. Which assessment is correct?",
+    "options": [
+      "Follow actual UV alerts; cool air and light cloud do not establish low UV exposure",
+      "Use air temperature alongside cloud cover as the main guide to removing sun protection",
+      "Keep sun protection only if the cloud cover decreases during the activity",
+      "Delay protection until children feel hot or see bright direct sunlight"
+    ],
+    "rationales": [
+      "UV radiation may remain high even in cool or cloudy weather; follow the reported UV risk and recommended protection.",
+      "Air temperature and cloud alone do not accurately indicate the level of ultraviolet exposure.",
+      "Cloud thickness and type affect UV differently; waiting for clear skies can leave people exposed.",
+      "Heat or visible strong sunlight is not a reliable warning of UV dose."
+    ],
+    "source": "https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation",
+    "status": "Provisional difficulty calibration; same stem/ID/difficulty/key/correct objective; final duplicate and clinical gate pending"
+  },
+  {
+    "id": "CHN-M05-20261228-120",
+    "difficulty": "Difficult",
+    "key": "D",
+    "objective": "Sound exposure evaluation",
+    "stem": "A student says one pair of headphones is safer than another because its sound feels more comfortable. The student uses the comfortable pair for longer sessions and sometimes at higher volume. Which evaluation is most useful before drawing a safety conclusion?",
+    "options": [
+      "Compare device volume settings without measuring exposure duration or sound level",
+      "Compare preferred sound quality and subjective comfort through a user questionnaire",
+      "Compare total hours of use without considering how loud each session was",
+      "Assess actual sound level, duration and frequency with suitable monitoring features"
+    ],
+    "rationales": [
+      "Device percentage settings do not necessarily represent actual in-ear exposure and duration remains important.",
+      "Subjective audio preference does not measure sound exposure.",
+      "Longer exposure matters, but the sound level influences the risk too.",
+      "The volume, duration and frequency together influence total sound exposure; suitable monitoring features help make the assessment more useful."
+    ],
+    "source": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening",
+    "status": "Provisional difficulty calibration; same stem/ID/difficulty/key/correct objective; final duplicate and clinical gate pending"
+  }
+]
