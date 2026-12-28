@@ -2695,6 +2695,93 @@ try:
             print(f"Weak topic direct practice, difficulty counts/filter, archived legacy score and category history passed at {width}x{height}.",flush=True)
             audit.close()
 
+        # A fresh context contains only synthetic history, never the user's browser data.
+        paged=browser.new_context(viewport={"width":390,"height":844},is_mobile=True,has_touch=True,reduced_motion="reduce")
+        history_test=paged.new_page()
+        history_test.add_init_script("""(() => {
+          const p='Chapters/Nursing-Foundations/Mock-Tests/Synthetic-History.md';
+          if(localStorage.getItem('history-test-seeded'))return;
+          localStorage.setItem('history-test-seeded','1');
+          for(let i=0;i<200;i++){
+            const id='session-'+String(i).padStart(3,'0'),fp='fingerprint-'+String(i).padStart(3,'0'),attemptId='attempt-'+String(i).padStart(3,'0');
+            localStorage.setItem('nursing-test-history-v1:'+encodeURIComponent(p)+':'+id, JSON.stringify({path:p,id,mode:'timed',kind:'Mock test',completedAt:i,score:1,percentage:100,total:1,correct:1,wrong:0,skipped:0,...(i?{elapsedMs:i===1?0:i*1000}:{})}));
+            localStorage.setItem('nursing-question-timing-v1:'+encodeURIComponent(p)+':'+encodeURIComponent(fp)+':'+encodeURIComponent(attemptId),JSON.stringify({path:p,fingerprint:fp,attemptId,mode:'timed',completedAt:i,durationMs:i===0?null:i===1?0:i*1000,outcome:['skipped','correct','incorrect'][i%3],questionNumber:i+1}));
+          }
+          localStorage.setItem('nursing-recent-v1',JSON.stringify(Array.from({length:23},(_,i)=>({path:'Chapters/Nursing-Foundations/MCQs/Synthetic-'+i+'.md',tag:'original-'+i}))));
+          localStorage.setItem('nursing-video-recent-v1',JSON.stringify(Array.from({length:20},(_,i)=>({id:i===0?'q4pI8nzTclw':'testvid'+String(i).padStart(4,'0'),title:'Synthetic video '+i,kind:'theory',chapter:'Nursing-Foundations'}))));
+          localStorage.setItem('nursing-video-done-v1',JSON.stringify(['testvid0019']));
+        })()""")
+        history_test.goto(base,wait_until="domcontentloaded")
+        assert history_test.evaluate("()=>[readHistoryRows().length,readQuestionTimings().length]")==[200,200]
+        history_bytes=history_test.evaluate("""()=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>/^(nursing-(test-history|question-timing)-v1:|nursing-(recent|video-recent|video-done)-v1$)/.test(k)))""")
+        panel=history_test.locator("#test-history-panel")
+        expect(panel).to_be_visible(timeout=30000)
+        panel.locator(":scope > summary").click()
+        session_rows=panel.locator(":scope > .study-panel-body > .insight-card")
+        session_pager=panel.locator(":scope > .study-panel-body > .history-pagination")
+        expect(session_rows).to_have_count(10)
+        expect(session_pager.locator(".history-page-range")).to_have_text("Page 1 / 20 · 1–10 of 200")
+        session_pager.locator('[data-history-page="next"]').click()
+        expect(session_rows).to_have_count(10)
+        expect(session_pager.locator(".history-page-range")).to_have_text("Page 2 / 20 · 11–20 of 200")
+        expect(session_pager.locator('[data-history-page="next"]')).to_be_focused()
+        panel.locator(".timing-history > summary").click()
+        timing=panel.locator(".timing-history")
+        expect(timing.locator(".timing-history-row")).to_have_count(10)
+        expect(timing.locator(".timing-history-row").first).to_contain_text("Question 200")
+        timing.locator('[data-history-page="next"]').click()
+        expect(timing.locator(".timing-history-row").first).to_contain_text("Question 190")
+        expect(timing.locator(".history-page-range")).to_have_text("Page 2 / 20 · 11–20 of 200")
+        timing.locator("#question-timing-filter").select_option("correct")
+        expect(timing.locator(".timing-history-row")).to_have_count(10)
+        expect(timing.locator(".history-page-range")).to_have_text("Page 1 / 7 · 1–10 of 67")
+        expect(timing.locator("#question-timing-filter")).to_be_focused()
+        expect(history_test.locator("#recent .recent-entry")).to_have_count(10)
+        expect(history_test.locator("#recent .history-page-range")).to_have_text("Page 1 / 3 · 1–10 of 23")
+        if history_test.locator("#recent-panel").get_attribute("open") is None:
+            history_test.locator("#recent-panel > summary").click()
+        history_test.locator('#recent [data-history-page="next"]').click()
+        expect(history_test.locator("#recent .history-page-range")).to_have_text("Page 2 / 3 · 11–20 of 23")
+        if history_test.locator("#video-resume-panel").get_attribute("open") is None:
+            history_test.locator("#video-resume-panel > summary").click()
+        videos=history_test.locator("#home-video-resume")
+        expect(videos.locator(".home-video-resume-row")).to_have_count(10)
+        expect(videos.locator(".home-video-resume-row").first).to_contain_text("Nursing Wallah")
+        expect(videos.locator(".history-page-range")).to_have_text("Page 1 / 2 · 1–10 of 19")
+        videos.locator('[data-history-page="next"]').click()
+        expect(videos.locator(".home-video-resume-row")).to_have_count(9)
+        expect(videos.locator(".history-page-range")).to_have_text("Page 2 / 2 · 11–19 of 19")
+        videos.locator(".history-video-filter").click()
+        expect(videos.locator(".history-page-range")).to_have_text("Page 1 / 2 · 1–10 of 20")
+        videos.locator('[data-history-page="next"]').click()
+        expect(videos.locator(".home-video-resume-row")).to_have_count(10)
+        expect(videos.locator(".home-video-resume-row").last.locator("button")).to_have_attribute("aria-pressed","true")
+        assert history_test.evaluate("""()=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>/^(nursing-(test-history|question-timing)-v1:|nursing-(recent|video-recent|video-done)-v1$)/.test(k)))""")==history_bytes
+        assert history_test.evaluate("()=>[readHistoryRows().length,readQuestionTimings().length,JSON.parse(localStorage.getItem('nursing-recent-v1')).length,JSON.parse(localStorage.getItem('nursing-video-recent-v1')).length]")==[200,200,23,20]
+        no_overflow(history_test)
+        # Only this separate synthetic action may write recent history. Reopening a path
+        # preserves its original metadata and adds no duplicates or fabricated old records.
+        assert history_test.evaluate("""()=>{remember('Chapters/Nursing-Foundations/MCQs/Synthetic-22.md');const rows=JSON.parse(localStorage.getItem('nursing-recent-v1'));return rows.length===23&&rows[0].tag==='original-22'&&rows[22].tag==='original-21'}""")
+        assert history_test.evaluate("""()=>{remember('Chapters/Nursing-Foundations/MCQs/New-Synthetic.md');const rows=JSON.parse(localStorage.getItem('nursing-recent-v1'));return rows.length===24&&rows[0].path.endsWith('/New-Synthetic.md')&&rows[1].tag==='original-22'&&rows[23].tag==='original-21'}""")
+        # Direct master-series history is likewise paged without touching saved attempts.
+        paper=history_test.evaluate("async()=>{const m=await (await fetch('./study-metrics.json')).json();return m.masterSeries.records[0].path}")
+        history_test.evaluate("""p=>{const key='nursing-master-series-v1:history:'+p; localStorage.setItem(key,JSON.stringify(Array.from({length:200},(_,i)=>({id:'master-'+i,finishedAt:i+1,outcome:{score:1,total:160},...(i?{timing:{durationMs:i===1?0:i*1000}}:{})}))))}""",paper)
+        history_test.goto(base+"master-series.html",wait_until="domcontentloaded")
+        paper_card=history_test.locator(".card[data-paper]").filter(has=history_test.locator(".history"))
+        expect(paper_card).to_have_count(1,timeout=30000)
+        master_history_bytes=history_test.evaluate("p=>localStorage.getItem('nursing-master-series-v1:history:'+p)",paper)
+        saved_history=paper_card.locator(".history")
+        saved_history.locator(":scope > summary").click()
+        expect(saved_history.locator(".master-history-body > button")).to_have_count(10)
+        expect(saved_history.locator(".history-page-range")).to_have_text("Page 1 / 20 · 1–10 of 200")
+        saved_history.locator('[data-history-page="next"]').click()
+        expect(saved_history.locator(".master-history-body > button")).to_have_count(10)
+        expect(saved_history.locator(".history-page-range")).to_have_text("Page 2 / 20 · 11–20 of 200")
+        expect(saved_history.locator('[data-history-page="next"]')).to_be_focused()
+        assert history_test.evaluate("p=>localStorage.getItem('nursing-master-series-v1:history:'+p)",paper)==master_history_bytes
+        no_overflow(history_test)
+        paged.close()
+        print("200 synthetic question/session records, recent study and video history: 10/page, preserved records, focus and mobile layout passed.",flush=True)
         browser.close()
         print("Desktop/mobile integration, real diagram, hidden answers, score, bookmark reload, and timer expiry passed.", flush=True)
 finally:
