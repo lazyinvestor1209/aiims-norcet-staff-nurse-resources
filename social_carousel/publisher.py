@@ -299,7 +299,7 @@ def main():
     if os.environ.get("GITHUB_REF")!="refs/heads/main": raise RuntimeError("Live publication requires main.")
     event=os.environ.get("GITHUB_EVENT_NAME")
     if opts.publish_test:
-        if event!="workflow_dispatch": raise RuntimeError("Test publication requires explicit manual dispatch.")
+        if event not in ("workflow_dispatch","push"): raise RuntimeError("Test publication requires manual dispatch or approved main integration push.")
         slot,h=test_slot_for(now)
     else:
         if event!="schedule": raise RuntimeError("Live publication requires schedule or explicit test dispatch.")
@@ -356,7 +356,11 @@ def main():
             if opts.publish_test: entry["test_verified"]=True
             state.save("Verify Instagram carousel permalink "+slot)
             print("Post:",permalink)
-            if opts.publish_test: print("One-time test verified. Subsequent scheduled posts are eligible unless explicitly paused.")
+            if opts.publish_test:
+                if os.environ.get("IG_PUBLISH_ENABLED","") in ("","true"):
+                    print("One-time test verified. All five daily scheduled slots are enabled.")
+                else:
+                    print("One-time test verified. Scheduled slots are explicitly paused by IG_PUBLISH_ENABLED.")
         except RuntimeError:
             print("Media ID confirmed; permalink lookup unavailable.")
             if opts.publish_test: raise RuntimeError("Test published but not yet verified; scheduling remains gated.") from None

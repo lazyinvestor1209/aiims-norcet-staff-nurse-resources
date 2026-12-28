@@ -19,7 +19,9 @@ Meta's official Instagram API are required.
 
 GitHub's schedule is best-effort, not a precise real-time guarantee. The script
 skips a slot if execution starts over 90 minutes late. Reruns are blocked.
-One explicit manual test can publish a carousel; the test replaces the nearest
+The owner-approved integration merge triggers a fresh main preview and one
+bootstrap test; explicit manual dispatch is also available for recovery.
+The test replaces the nearest
 slot that day. Subsequent scheduled posts are gated on a durable, verified
 test permalink and are paused if `IG_PUBLISH_ENABLED` is set to `false`.
 
@@ -46,20 +48,19 @@ test permalink and are paused if `IG_PUBLISH_ENABLED` is set to `false`.
    is unavailable, set repository variable `IG_USER_ID` to the actual
    Graph Instagram account ID from the Meta asset, not a Facebook Page ID
    or third-party app's scoped ID. Every run checks its exact username.
-4. Merge the reviewed workflow, then open Actions → **SarkariPe Nursing
-   Instagram carousels** → Run workflow on main. First run a dry preview with
-   both booleans false. Inspect the five images and source evidence.
-   Then choose `verify_account` true to check that the independently issued
-   token identifies the exact intended account and has readable publishing
-   quota. That check creates no post.
-5. Dispatch once with `publish_test` true and `verify_account` false. It
-   independently verifies the account and quota, publishes exactly one test,
+4. Merge the reviewed workflow only after PR CI and preview validation pass.
+   The narrowly scoped main push workflow runs another preview, then
+   independently verifies the token's exact account and publishing quota.
+   For additional read-only diagnosis, open Actions → **SarkariPe Nursing
+   Instagram carousels** → Run workflow on main with `verify_account` true.
+5. The approved merge's bootstrap, or a main dispatch with `publish_test`
+   true and `verify_account` false, publishes exactly one test
    and verifies its carousel permalink. A durable confirmed test enables
    the next scheduled slots without interactive per-post confirmation unless
    the pause variable is set to `false`. If explicitly paused, set repository
    variable `IG_PUBLISH_ENABLED` to `true` after verifying the test. Set it to
-   `false`
-   immediately if you want to pause the live pipeline. Do not publish queued
+   `false` immediately if you want to pause the scheduled pipeline. This pause
+   does not cancel the separately authorized initial test. Do not publish queued
    vidIQ drafts for the same slots; preserve the existing separate editorial
    automation as review-only. No workflow should publish twice to this account.
 

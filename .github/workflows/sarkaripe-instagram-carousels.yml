@@ -3,6 +3,12 @@ name: SarkariPe Nursing Instagram carousels
 # UTC times correspond to 06:00, 10:00, 14:00, 19:00, 21:00 Asia/Kolkata.
 # Scheduled execution only occurs after this file is merged to the default branch.
 on:
+  # The owner's approved initial merge performs a single bootstrap test after
+  # a fresh main-branch preview; subsequent workflow edits cannot repeat it.
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/sarkaripe-instagram-carousels.yml'
   schedule:
     - cron: '30 0 * * *'
     - cron: '30 4 * * *'
@@ -75,7 +81,8 @@ jobs:
         run: /usr/bin/python3 social_carousel/publisher.py --verify-account
 
   publish:
-    if: github.ref == 'refs/heads/main' && ((github.event_name == 'schedule' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'workflow_dispatch' && inputs.publish_test && !inputs.verify_account))
+    needs: [preview]
+    if: always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'push' && needs.preview.result == 'success') || (github.event_name == 'schedule' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'workflow_dispatch' && inputs.publish_test && !inputs.verify_account))
     concurrency:
       group: sarkaripe-instagram-publisher
       cancel-in-progress: false
@@ -98,7 +105,7 @@ jobs:
           IG_CRON: ${{ github.event.schedule }}
           IG_TEST_PUBLISH: ${{ inputs.publish_test }}
         run: |
-          if [ "$IG_TEST_PUBLISH" = "true" ]; then
+          if [ "$GITHUB_EVENT_NAME" = "push" ] || [ "$IG_TEST_PUBLISH" = "true" ]; then
             /usr/bin/python3 social_carousel/publisher.py --publish-test
           else
             /usr/bin/python3 social_carousel/publisher.py
