@@ -3,6 +3,8 @@
   "slots": {
     "2026-12-29-0001": {
       "kind": "carousel",
+      "media_commit": "604719e5a7bf5166e36c5b1637e191498e9febe5",
+      "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-29-0001",
       "questions": [
         "gk-geography-9",
         "gk-geography-7",
