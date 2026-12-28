@@ -18,7 +18,7 @@ import tempfile
 
 from PIL import Image
 from publisher import (ROOT,State,run_git,connected_meta,test_confirmed,historical_stems,
-                       near_duplicate,remember_questions)
+                       near_duplicate,remember_questions,unresolved_publication)
 from question_bank import load_bank,normalized_stem
 from fact_bank import load_facts,REL,SOURCES
 from verified_pyq import ROWS as RESERVED_PYQ
@@ -158,6 +158,7 @@ def paired_parent(ledger,day,bank):
     key=day.isoformat()+"-06"
     parent=ledger["slots"].get(key,{})
     if (parent.get("status")!="published" or not re.fullmatch(r"https://(?:www\.)?instagram\.com/p/[A-Za-z0-9_-]+/?",parent.get("permalink",""))
+            or parent.get("permalink_verified") is not True
             or parent.get("content_mode")!="concept" or not parent.get("concept_id")):
         raise RuntimeError("07 Reel requires verified same-day 06 concept; no substitute.")
     from paired_topics import PAIRS
@@ -233,15 +234,14 @@ def publish_daily(root):
             if existing.get("status")=="published" and existing.get("permalink_verified") is True:
                 print("Daily Reel already published; no duplicate. Post:",existing["permalink"]);return
             raise RuntimeError("Daily Reel nominal slot already occupied; never retry automatically.")
-        if any(v.get("status")=="publishing" or
-               (k.startswith("reel-") and v.get("status")=="published" and v.get("permalink_verified") is not True)
-               for k,v in state.data["slots"].items()):
-            raise RuntimeError("Prior ambiguous or unverified Reel publication requires reconciliation.")
+        if unresolved_publication(state.data):
+            raise RuntimeError("Prior ambiguous or unverified publication requires reconciliation.")
         bank=load_bank(root)
         with tempfile.TemporaryDirectory() as td:
             folder=Path(td)
             questions,caption,hashes,metadata=prepare_reel(root,folder,state.data,bank,trigger.day,trigger.hour)
             if require_trigger()!=trigger or paused():raise RuntimeError("Daily Reel authorization changed before reservation.")
+            check_checkout(root)
             meta=connected_meta();user=meta.verify();meta.verify_quota(user)
             entry={"status":"reserved",**metadata,"nominal_slot":False,
                    "nominal_ist":f"{trigger.hour:02d}:00","local_date":trigger.day.isoformat(),"trigger":trigger.mode,
@@ -257,6 +257,7 @@ def publish_daily(root):
             urls=hosted.urls();verify_public_media(urls,hashes,folder)
             container=build_reel(meta,user,urls,caption)
             if require_trigger()!=trigger or paused():raise RuntimeError("Daily Reel authorization changed before intent.")
+            check_checkout(root)
             entry.update(status="publishing",creation_id=container)
             intent_started=True
             state.save("Record daily Reel publish intent "+trigger.slot)
@@ -288,7 +289,7 @@ def main():
         bank=load_bank(ROOT);ledger=fresh_state()
         _,slides,_,morning,_=prepare_slot(bank,ledger,6,day,root=ROOT)
         if len(slides)!=6: raise RuntimeError("Morning pair preview failed.")
-        ledger["slots"][day.isoformat()+"-06"]={"status":"published","permalink":"https://www.instagram.com/p/preview-only/",**morning}
+        ledger["slots"][day.isoformat()+"-06"]={"status":"published","permalink":"https://www.instagram.com/p/preview-only/","permalink_verified":True,**morning}
         for hour in (7,20,22):
             folder=opts.preview_all/f"{hour:02d}"
             questions,_,_,metadata=prepare_reel(ROOT,folder,ledger,bank,day,hour)

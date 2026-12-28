@@ -1,4 +1,5 @@
 import unittest, datetime as dt
+import os,sys
 from dataclasses import replace
 from collections import Counter
 from pathlib import Path
@@ -7,7 +8,8 @@ from unittest.mock import patch
 from publisher import (TZ, CRONS, SLOTS, LEGACY_SLOTS, slot_for, test_slot_for, test_confirmed, fresh_state,
                        Meta, stats_for, caption, choose, difficulty_plan, remember_questions,
                        near_duplicate, simple_words, existing_slot, prepare_legacy_slot as prepare_slot,
-                       prepare_slot as active_education_slot)
+                       prepare_slot as active_education_slot,unresolved_publication,LEGACY_VERIFIED_CAROUSELS,
+                       authorized_carousel,main)
 from question_bank import extract, fingerprint, normalized_stem, Question
 
 # Synthetic, non-publishable parser fixture; no medical or real exam claim.
@@ -30,6 +32,31 @@ SAMPLE="""# Test fixture
 """
 
 class TestPublisher(unittest.TestCase):
+    def test_no_extra_bootstrap_or_manual_publication(self):
+        with patch.object(sys,"argv",["publisher.py","--publish-test"]),patch("publisher.connected_meta") as meta:
+            with self.assertRaisesRegex(RuntimeError,"new tests are disabled"): main()
+            meta.assert_not_called()
+        context={"GITHUB_REF":"refs/heads/main","GITHUB_RUN_ATTEMPT":"1","GITHUB_REPOSITORY":"lazyinvestor1209/aiims-norcet-staff-nurse-resources","GITHUB_REPOSITORY_ID":"1471139370","GITHUB_EVENT_NAME":"workflow_dispatch","IG_PUBLISH_ENABLED":"true"}
+        with patch.dict(os.environ,context,clear=True):
+            with self.assertRaises(RuntimeError):authorized_carousel(dt.datetime(2026,12,28,18,0,tzinfo=TZ))
+
+    def test_shared_permalink_guard_with_exact_legacy_pins(self):
+        state=fresh_state()
+        for key,(media,link) in LEGACY_VERIFIED_CAROUSELS.items():
+            state["slots"][key]={"status":"published","media_id":media,"permalink":link}
+        self.assertFalse(unresolved_publication(state))
+        state["slots"]["2026-12-28-14"]["media_id"]="1"
+        self.assertTrue(unresolved_publication(state))
+        state["slots"]["2026-12-28-14"]["media_id"]=LEGACY_VERIFIED_CAROUSELS["2026-12-28-14"][0]
+        state["slots"]["2026-12-28-18"]={"status":"published","media_id":"2","permalink":"https://www.instagram.com/p/new/"}
+        self.assertTrue(unresolved_publication(state))
+        state["slots"]["2026-12-28-18"]["permalink_verified"]=True
+        self.assertFalse(unresolved_publication(state))
+        state["slots"]["reel-2026-12-28-20"]={"status":"published","media_id":"3","permalink_verified":True,"permalink":"https://example.com/reel/new/"}
+        self.assertTrue(unresolved_publication(state))
+        state["slots"]["reel-2026-12-28-20"]["permalink"]="https://www.instagram.com/reel/new/"
+        self.assertFalse(unresolved_publication(state))
+
     def test_slots(self):
         for cron,h in CRONS.items():
             t=dt.datetime(2026,12,28,h,5,tzinfo=TZ)

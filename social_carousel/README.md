@@ -49,16 +49,7 @@ The six-slot schedule supersedes the historical 06/11/14/18/22 carousel routine 
    independently verifies the token's exact account and publishing quota.
    For additional read-only diagnosis, open Actions → **SarkariPe Nursing
    Instagram carousels** → Run workflow on main with `verify_account` true.
-5. The initial approved merge's bootstrap, or a main dispatch with `publish_test`
-   true and `verify_account` false, publishes exactly one test
-   and verifies its carousel permalink. A durable confirmed test enables
-   the next scheduled slots without interactive per-post confirmation unless
-   the pause variable is set to `false`. If explicitly paused, set repository
-   variable `IG_PUBLISH_ENABLED` to `true` after verifying the test. Set it to
-   `false` immediately if you want to pause the scheduled pipeline. This pause
-   does not cancel the separately authorized initial test. Do not publish queued
-   vidIQ drafts for the same slots; preserve the existing separate editorial
-   automation as review-only. No workflow should publish twice to this account.
+5. The historical initial test was published and verified; the durable bootstrap remains mandatory. New live test dispatch is permanently disabled. Read-only account verification remains available. Scheduled posts require the existing validated bootstrap, and `IG_PUBLISH_ENABLED=false` pauses ordinary publishing. `IG_REEL_PUBLISH_ENABLED=false` pauses Reels alone. Do not publish queued vidIQ drafts for the same slots. No workflow should publish twice to this account.
 
 The system-user access token can expire or be revoked; renew the token
 in the secret store before expiry. No token or credential is printed to logs
@@ -127,9 +118,7 @@ container and media history and the state branch before manually reconciling
 an ambiguous status. Do not delete the state branch or remove used hashes to
 force a retry. A successful API response records the media ID and attempts
 a verified permalink lookup; a permalink lookup error does not trigger republishing.
-If the test was published but permalink verification failed, dispatch
-`publish_test` again: a new dispatch only checks the existing media ID,
-never sends another post. Scheduling stays gated until verification succeeds.
+A missing or unverified historic bootstrap is a blocker requiring read-only reconciliation, never a new live test. Any newly published slot without verified permalink blocks further publications until safe reconciliation.
 Git push operations never force-push the durable ledger or touch main.
 
 ## Local / CI dry run

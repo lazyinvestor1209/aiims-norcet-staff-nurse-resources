@@ -20,10 +20,6 @@ on:
         description: 'Verify Meta token/account read-only (requires repository secret)'
         type: boolean
         default: false
-      publish_test:
-        description: 'Publish ONE test to @sarkaripe.nursing; after verified, legacy verified bootstrap; no duplicate test'
-        type: boolean
-        default: false
       slot:
         description: 'IST slot for dry-run preview (no Instagram write)'
         type: choice
@@ -39,7 +35,7 @@ permissions:
 
 jobs:
   preview:
-    if: github.event_name != 'schedule' && github.event_name != 'issue_comment' && !inputs.verify_account && !inputs.publish_test
+    if: github.event_name != 'schedule' && github.event_name != 'issue_comment' && !inputs.verify_account
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -64,7 +60,7 @@ jobs:
           retention-days: 2
 
   verify-account:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.verify_account && !inputs.publish_test
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.verify_account
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -98,7 +94,7 @@ jobs:
 
   publish:
     needs: [preview, recovery-gate]
-    if: always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'schedule' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'issue_comment' && needs.recovery-gate.result == 'success' && needs.recovery-gate.outputs.mode == 'recover' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'workflow_dispatch' && inputs.publish_test && !inputs.verify_account))
+    if: always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'schedule' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'issue_comment' && needs.recovery-gate.result == 'success' && needs.recovery-gate.outputs.mode == 'recover' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')))
     concurrency:
       group: sarkaripe-instagram-publisher
       cancel-in-progress: false
@@ -112,17 +108,11 @@ jobs:
           persist-credentials: true
       - name: Install free rendering tools
         run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape
-      - name: Publish one verified test or scheduled carousel via official Instagram API
+      - name: Publish one scheduled carousel via official Instagram API
         env:
           IG_PUBLISH_ENABLED: ${{ vars.IG_PUBLISH_ENABLED }}
           IG_API_VERSION: ${{ vars.IG_API_VERSION }}
           IG_USER_ID: ${{ vars.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_CRON: ${{ github.event.schedule }}
-          IG_TEST_PUBLISH: ${{ inputs.publish_test }}
-        run: |
-          if [ "$IG_TEST_PUBLISH" = "true" ]; then
-            /usr/bin/python3 social_carousel/publisher.py --publish-test
-          else
-            /usr/bin/python3 social_carousel/publisher.py
-          fi
+        run: /usr/bin/python3 social_carousel/publisher.py

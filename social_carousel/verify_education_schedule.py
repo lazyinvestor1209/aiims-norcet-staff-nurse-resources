@@ -15,7 +15,7 @@ def main():
             assert meta["concept_id"] not in used
             assert meta["evidence"] and len(cap)<=2200
             used.add(meta["concept_id"])
-            ledger["slots"][f"{day.isoformat()}-{hour:02d}"]={"status":"published","permalink":"https://www.instagram.com/p/preview-only/",**meta}
+            ledger["slots"][f"{day.isoformat()}-{hour:02d}"]={"status":"published","permalink":"https://www.instagram.com/p/preview-only/","permalink_verified":True,**meta}
             if hour==6:
                 from daily_reel_publisher import paired_parent,eligible_facts
                 key,_,question=paired_parent(ledger,day,bank)

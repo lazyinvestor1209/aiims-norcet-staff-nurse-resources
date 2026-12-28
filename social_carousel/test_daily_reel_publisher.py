@@ -103,7 +103,7 @@ class FactGuardTests(unittest.TestCase):
         q=next(x for x in bank if x.id==qid)
         state=fresh_state();key=DAY.isoformat()+"-06"
         with self.assertRaises(RuntimeError):p.paired_parent(state,DAY,bank)
-        state["slots"][key]={"status":"published","permalink":"https://www.instagram.com/p/morning/",
+        state["slots"][key]={"status":"published","permalink_verified":True,"permalink":"https://www.instagram.com/p/morning/",
                            "content_mode":"concept","concept_id":cid,"paired_question_id":q.id,
                            "paired_stem_hash":q.stem_hash,"paired_stem_text":q.stem}
         got,parent,paired=p.paired_parent(state,DAY,bank)
@@ -143,8 +143,8 @@ class StateStub:
     def __init__(self):
         self.data=fresh_state()
         self.data["test_slot"]="2026-12-28-06"
-        self.data["slots"]["2026-12-28-06"]={"status":"published","test_verified":True,"permalink":"https://www.instagram.com/p/old/"}
-        self.data["slots"][p.PRIOR_TEST]={"status":"published","content_mode":"reel_test","permalink_verified":True,"permalink":"https://www.instagram.com/reel/old/"}
+        self.data["slots"]["2026-12-28-06"]={"status":"published","test_verified":True,"media_id":"18137035277488796","permalink":"https://www.instagram.com/p/DheOYyilVXD/"}
+        self.data["slots"][p.PRIOR_TEST]={"status":"published","content_mode":"reel_test","media_id":"18016450535991065","permalink_verified":True,"permalink":"https://www.instagram.com/reel/DhfNaRhutLU/"}
         self.saved=[]
     def save(self,msg):self.saved.append(copy.deepcopy(self.data))
     def close(self):pass
@@ -191,6 +191,8 @@ class DailyPublisherTests(unittest.TestCase):
         self.state.data["slots"][p.PRIOR_TEST]["permalink_verified"]=False
         with self.assertRaises(RuntimeError):p.publish_daily(p.ROOT)
         self.state.data["slots"][p.PRIOR_TEST]["permalink_verified"]=True
+        self.state.data["slots"]["2026-12-28-18"]={"status":"published","media_id":"1","permalink_verified":False}
+        with self.assertRaises(RuntimeError):p.publish_daily(p.ROOT)
         self.state.data["slots"]["2026-12-28-18"]={"status":"publishing"}
         with self.assertRaises(RuntimeError):p.publish_daily(p.ROOT)
         self.render.assert_not_called();self.meta.publish.assert_not_called()
