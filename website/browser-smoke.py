@@ -809,7 +809,7 @@ def verify_master_series(page, inventory):
             expect(exam.locator(".series-upcoming")).to_contain_text("More Mains mocks in preparation")
             expect(exam.locator(".series-upcoming a,.series-upcoming button")).to_have_count(0)
         assert exam.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
-        card.get_by_role("button",name="Start new test").click()
+        card.get_by_role("button",name="Start strict simulation").click()
         expect(exam.locator("#exam")).to_be_visible(timeout=30000)
         expect(nav).to_be_hidden()
         expect(exam.locator("#exam .exam-header strong")).to_have_text("Section 1 of 4")
@@ -1053,7 +1053,7 @@ def verify_master_series(page, inventory):
                 assert archived_page.evaluate("k=>JSON.parse(localStorage.getItem(k))[0].mode",old_flex_history)=="flexible"
                 assert archived_page.evaluate("keys=>keys.map(k=>localStorage.getItem(k))",[old_key,old_history])==finished_bytes
                 archived_page.get_by_role("button",name="Back to mock series").click()
-                replacement.get_by_role("button",name="Start new test").click()
+                replacement.get_by_role("button",name="Start strict simulation").click()
                 # The previous flexible exam left a hidden Section 1 header. Wait for
                 # the new paper's persisted strict attempt before inspecting its identity.
                 expect(archived_page.locator("#exam .exam-header strong")).to_be_visible()
@@ -1084,15 +1084,24 @@ def verify_master_series(page, inventory):
                 flex_page.route("**/media-cache/"+asset,lambda route:route.fulfill(content_type="image/svg+xml",body='<svg xmlns="http://www.w3.org/2000/svg" width="220" height="120"><circle cx="110" cy="60" r="40" fill="none" stroke="black"/><path d="M80 90L140 30" stroke="black"/></svg>'))
                 flex_page.goto(base+"master-series.html",wait_until="domcontentloaded")
                 flex_card=flex_page.locator('#catalog [data-paper="'+flex_rec["path"]+'"]')
-                expect(flex_card.get_by_role("button",name="Flexible practice",exact=True)).to_be_visible(timeout=30000)
-                expect(flex_page.locator(".weekly-card-grid .flex-practice-button")).to_have_count(0)
+                expect(flex_card.get_by_role("button",name="Start new test",exact=True)).to_be_visible(timeout=30000)
+                expect(flex_page.locator(".weekly-card-grid").get_by_role("button",name="Start new test",exact=True)).to_be_visible()
+                flex_page.locator(".weekly-card-grid").get_by_role("button",name="Start new test",exact=True).click()
+                expect(flex_page.locator("main h1")).to_have_text("Flexible practice")
+                flex_page.get_by_role("button",name="Next section",exact=True).click()
+                expect(flex_page.locator("#exam .question>p").first).to_have_text("Question 41 of 160")
+                flex_page.get_by_role("button",name="Previous section",exact=True).click()
+                expect(flex_page.locator("#exam .question>p").first).to_have_text("Question 1 of 160")
+                flex_page.get_by_role("button",name="Save and leave").click()
+                expect(flex_page.locator(".weekly-card-grid").get_by_role("button",name="Resume flexible practice",exact=True)).to_be_visible()
+
                 strict_key="nursing-master-series-v1:active:"+flex_rec["path"]
                 strict_history="nursing-master-series-v1:history:"+flex_rec["path"]
                 flex_key="nursing-master-series-v1:flex:active:"+flex_rec["path"]
                 flex_history="nursing-master-series-v1:flex:history:"+flex_rec["path"]
                 flex_page.evaluate("""([k,signature])=>{const now=Date.now();localStorage.setItem(k,JSON.stringify({id:'strict-untouched',signature,start:now,lastSeen:now,answers:{},marked:{},current:0}))}""",[strict_key,fixture["signature"]])
                 strict_bytes=flex_page.evaluate("k=>localStorage.getItem(k)",strict_key)
-                flex_card.get_by_role("button",name="Flexible practice",exact=True).click()
+                flex_card.get_by_role("button",name="Start new test",exact=True).click()
                 expect(flex_page.locator("#exam")).to_be_visible(timeout=30000)
                 expect(flex_page.locator("main h1")).to_have_text("Flexible practice")
                 expect(flex_page.locator("#exam .exam-header strong")).to_have_text("Section 1 of 4")
@@ -1143,12 +1152,31 @@ def verify_master_series(page, inventory):
                 flex_card.locator(".flexible-history summary").click()
                 flex_card.locator(".flexible-history .master-history-body>button").first.click()
                 expect(flex_page.locator("#results")).to_contain_text("Score: 0.67 / 160")
+                # Explicit conversion preserves strict answers, ID, time and history.
+                flex_page.locator("#results").get_by_role("button",name="Back to mock series").click()
+                flex_page.evaluate("""([k,signature])=>{const now=Date.now();localStorage.setItem(k,JSON.stringify({id:'convert-me',signature,start:now-60000,lastSeen:now,answers:{},marked:{},current:0}))}""",[strict_key,fixture["signature"]])
+                flex_page.reload(wait_until="domcontentloaded")
+                flex_card.get_by_role("button",name="Resume timed attempt").click()
+                flex_page.locator("input[name=answer][value="+fixture["firstKey"]+"]").check()
+                before=flex_page.evaluate("k=>JSON.parse(localStorage.getItem(k))",strict_key)
+                flex_page.once("dialog",lambda dialog:dialog.accept())
+                flex_page.get_by_role("button",name="Switch to flexible practice").click()
+                expect(flex_page.locator("main h1")).to_have_text("Flexible practice")
+                after=flex_page.evaluate("k=>JSON.parse(localStorage.getItem(k))",flex_key)
+                assert after["id"]==before["id"] and after["start"]==before["start"] and after["answers"]==before["answers"]
+                assert flex_page.evaluate("k=>JSON.parse(localStorage.getItem(k)).convertedToFlexible",strict_key)
+                flex_page.get_by_role("button",name="Next section").click()
+                expect(flex_page.locator("#exam .question>p").first).to_have_text("Question 41 of 160")
+                flex_page.get_by_role("button",name="Previous section").click()
+                expect(flex_page.locator("input[name=answer][value="+fixture["firstKey"]+"]")).to_be_checked()
+                flex_page.get_by_role("button",name="Save and leave").click()
+                strict_bytes=flex_page.evaluate("k=>localStorage.getItem(k)",strict_key)
                 # A syntactically parseable external image must be rejected before any attempt writes.
                 flex_payload["masterSeries"]=dict(masters,records=[dict(flex_rec,signature=fixture["badSignature"]) if r["path"]==flex_rec["path"] else r for r in masters["records"]])
                 flex_source["bytes"]=fixture["badSource"]
                 flex_bytes=flex_page.evaluate("k=>localStorage.getItem(k)",flex_key)
                 flex_page.reload(wait_until="domcontentloaded")
-                flex_card.get_by_role("button",name="Flexible practice",exact=True).click()
+                flex_card.get_by_role("button",name="Start new test",exact=True).click()
                 expect(flex_page.locator("#status")).to_contain_text("unsupported image prompt",timeout=10000)
                 assert flex_page.evaluate("k=>localStorage.getItem(k)",flex_key)==flex_bytes
                 assert flex_page.evaluate("k=>localStorage.getItem(k)",strict_key)==strict_bytes
@@ -1257,26 +1285,35 @@ def expand_folders(page, kind="metric", only=None):
     return card
 
 def verify_exam_switcher(browser):
-    for width,height in [(1440,900),(390,844)]:
+    for width,height in [(1440,900),(390,844),(320,720)]:
         with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce") as context:
             page=context.new_page()
             page.goto(base,wait_until="domcontentloaded")
             expect(page.locator("html")).to_have_attribute("data-exam","all")
-            expect(page.get_by_role("heading",name="Your exam study hub")).to_be_visible(timeout=30000)
+            expect(page.get_by_role("heading",name="Choose your exam")).to_be_visible(timeout=30000)
             nav=page.get_by_role("navigation",name="Main navigation")
             expect(nav.get_by_role("link",name="Library",exact=True)).to_have_count(0)
             expect(nav.get_by_role("link",name="Mock series",exact=True)).to_have_count(0)
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"),"Shared home overflow"
             expected=page.evaluate("async()=> (await (await fetch('./study-metrics.json')).json()).missionGoal.distinctParserKeys")
-            assert page.locator(".exam-overview-stats .stat strong").first.inner_text().replace(",","")==str(expected)
-            fixture=page.evaluate("""p=>{const saved=JSON.stringify([{path:p,stem:'Existing saved question fixture'}]), recent=JSON.stringify([{path:p}]);localStorage.setItem('nursing-marks-v1',saved);localStorage.setItem('nursing-recent-v1',recent);localStorage.setItem('nursing-completion-v1','{}');return {saved,recent}}""",sample)
+            expect(page.locator(".exam-family-count[data-family=nursing]")).to_be_visible()
+            assert page.locator(".exam-family-count[data-family=nursing]").inner_text().replace(",","")==str(expected)+" total questions"
+            expect(page.locator(".exam-overview-stats")).to_have_count(0)
+            expect(page.get_by_text("Questions solved today",exact=True)).to_be_visible()
+            expect(page.get_by_text("Daily study streak",exact=True)).to_be_visible()
+            expect(page.get_by_text("Coming soon",exact=True)).to_be_visible()
+            fixture=page.evaluate("""p=>{const saved=JSON.stringify([{path:p,stem:'Existing saved question fixture'}]), recent=JSON.stringify([{path:p}]);localStorage.setItem('nursing-marks-v1',saved);localStorage.setItem('nursing-recent-v1',recent);localStorage.setItem('nursing-completion-v1','{}');const day=localDay(),routine=JSON.stringify({days:{[day]:{[p]:['fixture-one','fixture-two']}},banks:{},outcomes:{[day]:{[p]:{'fixture-one':'correct','fixture-two':'incorrect'}}}});localStorage.setItem('nursing-routine-v1',routine);return {saved,recent,routine}}""",sample)
             page.reload(wait_until="domcontentloaded")
             expect(page.get_by_text("Existing saved question fixture",exact=True)).to_be_visible(timeout=30000)
+            expect(page.locator(".exam-personal-activity .exam-daily-total strong")).to_have_text("2")
+            expect(page.get_by_text("2 answers recorded across all study days",exact=True)).to_be_visible()
             expect(page.get_by_role("link",name="Practise saved question ›")).to_have_attribute("href",__import__("re").compile(r"session=saved"))
             page.get_by_role("combobox",name="Switch exam").select_option("ssc")
             expect(page.locator("html")).to_have_attribute("data-exam","ssc")
             expect(page.get_by_role("heading",name="SSC preparation")).to_be_visible()
             expect(page.get_by_text("Existing saved question fixture",exact=True)).to_have_count(0)
+            expect(page.locator(".exam-personal-activity .exam-daily-total strong")).to_have_text("0")
+            expect(page.locator(".exam-family-count[data-family=nursing]")).to_have_count(0)
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Library",exact=True).click()
             expect(page.get_by_text("No published topics yet. SSC study resources are coming soon.")).to_be_visible()
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"),"SSC workspace overflow"
@@ -1285,6 +1322,7 @@ def verify_exam_switcher(browser):
             assert page.evaluate("localStorage.getItem('nursing-marks-v1')")==fixture["saved"]
             assert page.evaluate("localStorage.getItem('nursing-recent-v1')")==fixture["recent"]
             assert page.evaluate("localStorage.getItem('nursing-completion-v1')")=="{}"
+            assert page.evaluate("localStorage.getItem('nursing-routine-v1')")==fixture["routine"]
             page.goto(base+"?"+urlencode({"doc":sample}),wait_until="domcontentloaded")
             expect(page.locator("html")).to_have_attribute("data-exam","nursing")
             ready(page)

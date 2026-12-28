@@ -23,3 +23,55 @@
  .exam-workspace-page .exam-overview-stats .stat span{font-size:10px;overflow-wrap:anywhere}
 }
 @media(max-width:360px){.studio-react .exam-switcher{width:76px;max-width:76px}}
+
+/* Shared exam workspaces only: match the existing Nursing studio components. */
+.exam-workspace-page :is(#exam-main,#home,.exam-family-grid,.exam-family-card,.exam-history-grid,.exam-personal-activity){min-width:0}
+.studio-react .exam-workspace-page #home .exam-family-hero{grid-template-columns:minmax(0,1fr);min-height:0;padding:18px 22px;margin:0 0 12px}
+.exam-workspace-page .exam-family-hero .hero-copy>p:last-child{color:var(--studio-subhero);margin:4px 0;line-height:1.35}
+.exam-workspace-page #home>.exam-family-grid{margin-bottom:14px}
+.exam-workspace-page .exam-family-card{min-width:0;border-radius:var(--panel-radius);box-shadow:0 1px 4px color-mix(in srgb,var(--ink) 5%,transparent)}
+.exam-workspace-page .exam-family-card .chapter{min-height:56px;min-width:0;gap:9px}
+.exam-workspace-page .exam-family-card .chapter strong,.exam-workspace-page .exam-family-card .chapter small,.exam-workspace-page .exam-family-card .chapter-links{overflow-wrap:anywhere}
+.exam-workspace-page .exam-family-card .chapter-links{display:flex;flex-wrap:wrap;gap:5px 9px;padding:4px 12px 10px}
+.exam-workspace-page .exam-family-count{font-weight:700;color:var(--ink)}
+.exam-workspace-page .exam-family-card .chapter-links>a{min-height:40px;display:inline-flex;align-items:center;margin-inline-start:auto}
+.exam-workspace-page #home .exam-shared-panel{padding:0}
+.exam-workspace-page #home .exam-shared-panel>summary{padding:12px 14px;min-height:44px}
+.exam-workspace-page #home .exam-shared-panel .study-panel-body{padding:8px 12px 12px}
+.exam-workspace-page .exam-personal-activity{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.exam-workspace-page .exam-personal-activity>.performance-periods{grid-column:1/-1}
+.exam-workspace-page .exam-personal-activity>.daily-progress,.exam-workspace-page .exam-personal-activity>.study-streak{margin:0;padding:8px 10px;min-width:0}
+.exam-workspace-page .exam-personal-activity progress{width:100%;accent-color:var(--accent)}
+.exam-workspace-page .exam-history-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.exam-workspace-page .exam-history-grid :is(.recent-card,.recent-entry){min-width:0;overflow-wrap:anywhere}
+.exam-workspace-page .exam-history-grid .panel-text-link{grid-column:1/-1}
+.exam-workspace-page .exam-history-grid .recent-entry .panel-text-link{margin:4px 0 0}
+@media(max-width:700px){
+ .studio-react .exam-workspace-page .topbar-inner.studio-topbar-inner{display:flex;gap:5px;padding-inline:8px}
+ .studio-react .exam-workspace-page .topbar-inner .brand{margin-inline-end:auto;flex-shrink:0}
+ .studio-react .exam-workspace-page .exam-switcher{max-width:96px;width:96px;min-height:44px;padding-inline:5px}
+ .studio-react .exam-workspace-page .theme-picker-slot select{width:90px;max-width:90px}
+ .studio-react .exam-workspace-page #home .exam-family-hero{padding:10px 14px}
+ .exam-workspace-page .exam-personal-activity{grid-template-columns:minmax(0,1fr)}
+ .exam-workspace-page .exam-history-grid{grid-template-columns:minmax(0,1fr)}
+ .exam-workspace-page .exam-family-card .chapter-links>a{margin-inline-start:0}
+}
+@media(max-width:360px){
+ .studio-react .exam-workspace-page .topbar-inner .brand{gap:3px;font-size:14px}
+ .studio-react .exam-workspace-page .brand-mark{width:30px;height:30px}
+ .studio-react .exam-workspace-page .exam-switcher{max-width:85px;width:85px;font-size:11px}
+ .studio-react .exam-workspace-page .theme-picker-slot select{width:75px;max-width:75px;font-size:11px}
+}
+
+.exam-workspace-page .exam-daily-total{display:flex;align-items:baseline;justify-content:space-between;gap:6px;margin:0 0 7px;flex-wrap:wrap}
+.exam-workspace-page .exam-daily-total span{font-size:.85rem;color:var(--muted);font-weight:650}
+.exam-workspace-page .exam-daily-total strong{font-size:clamp(1.25rem,3vw,1.8rem);color:var(--ink);font-weight:750;line-height:1.2;font-variant-numeric:tabular-nums}
+
+/* Explicit shared grid slots avoid inherited Nursing-only daily order. */
+.exam-workspace-page .exam-personal-activity>.daily-progress{grid-column:1;grid-row:1}
+.exam-workspace-page .exam-personal-activity>:is(.study-streak,.empty-state){grid-column:2;grid-row:1;align-self:stretch;margin:0}
+.exam-workspace-page .exam-personal-activity>.performance-periods{grid-row:2}
+.exam-workspace-page .exam-family-card .chapter-links>a{flex:0 0 auto;width:auto;min-width:0;max-width:100%;min-height:44px;padding-inline:10px}
+@media(max-width:700px){
+ .exam-workspace-page .exam-personal-activity>:is(.daily-progress,.study-streak,.empty-state,.performance-periods){grid-column:1;grid-row:auto}
+}
