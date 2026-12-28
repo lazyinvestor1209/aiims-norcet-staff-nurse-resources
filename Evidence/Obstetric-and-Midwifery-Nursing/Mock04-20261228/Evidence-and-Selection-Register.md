@@ -26,3 +26,13 @@ New Easy emphasis: Q012,015,016,019 practical accessible patient counseling and 
 Coaching discovery 28 Dec IST: NPrep, Nursing Wallah, Utkarsh, Adda247, Vijay thyroid/OBG topic searches; NORCET11 OBG case-based video fqWnSjoSJCU topic metadata, exact clinical objective clip/time not verified. No source questions copied, no coaching URL in learner references.
 
 Cumulative: 20/120 provisional, 8 Easy, 8 Medium, 4 Difficult, 80 rationales. No scoring source or PR. Candidate evidence only under claim 8135210830.
+
+## Part 03 provisional Q021–030
+
+4 Easy, 4 Medium, 2 Difficult, A3 B3 C2 D2 (final block-balanced randomization needed). Official RCOG early miscarriage patient guidance updated October 2026, based on NICE NG126. Selected four genuinely accessible counseling objectives: pads instead of tampons during recovery bleeding, reduce self-blame (ordinary stress not demonstrated cause), clinically indicated transvaginal and transabdominal ultrasound do not increase loss risk, readiness for return to work according to physical and emotional recovery. Further topics: tissue pathology to clarify pregnancy location (not existing molar subtype histopath), medical missed-miscarriage no bleeding 48h contact, home pregnancy test 3 weeks after complete miscarriage, expectant no progress after 7–14 days repeat scan, ongoing threatened pregnancy with prior miscarriage clinician progesterone option, incomplete vs missed medication regimen. No drug self-administration or dose prescriptions; patient-specific care, prior assessment and specialist direction explicit.
+
+37,287 active compiled keyed rows zero exact, nearest .213 ongoing threatened pregnancy no prior miscarriage safety-net follow-up (B55) versus prior miscarriage progesterone consideration, clinically distinct. 10,217 held/protected plus 1,440 exact standalone Mains keyed review no same objective, nearest .152 miscarriage VTE prophylaxis vs self-blame or unrelated adolescent heavy menstrual bleeding follow-up; explicit distinction from existing molar tissue pathology objective. Peer/source refresh necessary before scoring.
+
+Mandatory coaching discovery 28 Dec IST: PW Nursing Wallah NORCET10 OBG Part27 -YUzQnkoNOw metadata specifically references early pregnancy bleeding and molar/ectopic differentiation; NPrep, Utkarsh, Adda247, Vijay topic searches. No verified exact selected item or playback timestamp; no coaching questions copied or provider links in learner content.
+
+Cumulative 30/120 provisional, 12 Easy, 12 Medium, 6 Difficult, 120 option rationales. No scoring source or PR. Evidence only under claim 8135210830.
