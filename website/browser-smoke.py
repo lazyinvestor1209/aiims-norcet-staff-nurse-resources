@@ -2070,6 +2070,11 @@ try:
         expect(page.locator('.question-meta h3')).to_have_text('Question 1 / 5')
         star=page.get_by_role('button',name='Bookmark',exact=True)
         expect(star).to_have_text('☆')
+        # The question header has a short entrance translation; wait for its actual
+        # animation before measuring the same required 44px target. Fractional
+        # transform geometry during animation must not weaken this assertion.
+        star.evaluate("""async e=>{const meta=e.closest('.question-meta');if(!meta)throw Error('Missing question header');await Promise.allSettled(meta.getAnimations().filter(a=>a.playState==='running'||a.pending).map(a=>a.finished))}""")
+        assert star.evaluate("e=>{const s=getComputedStyle(e);return parseFloat(s.width)>=44&&parseFloat(s.height)>=44}")
         assert star.bounding_box()['width']>=44 and star.bounding_box()['height']>=44
         expect(page.locator('#back-top')).to_be_hidden()
         expect(page.locator('.quiz-controls .practice-top')).to_be_visible()
