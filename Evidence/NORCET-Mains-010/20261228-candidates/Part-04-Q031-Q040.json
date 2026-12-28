@@ -1,0 +1,215 @@
+{
+  "status": "Non-scoring provisional candidate only; full current board and clinical/calibration review pending.",
+  "base": "59d5562a5bbf87397775a720bcdaf79728cac90d",
+  "claim": 8133671603,
+  "providerResearch": {
+    "NPrep": "https://nprep.in/blogs/norcet-11-mains-mentorship-program",
+    "PW": "https://www.pw.live/nursing/exams/aiims-norcet-11-question-paper-2026",
+    "Adda247": "https://www.adda247.com/exams/nursing/aiims-norcet-11-question-paper-2026/",
+    "Utkarsh": "https://www.youtube.com/watch?v=vnqT_cmE1cw",
+    "Vijay": "Targeted 5-provider search attempted, no direct attributed timestamp verified; not relied upon."
+  },
+  "screening": "37,167 active/cache rows plus recovered keyed held/archived/peer and Mains009 and Mains010 parts 01–03. Original gastric inner layer and SFH frequency excluded on close inverse/exact active objective. Current replacement dermcidin function and cuvette bubble handling no equivalent retrieved; Q033 dumping osmotic mechanism vs dietary counseling distinct; Q036 stopping prophylaxis after recovery vs daily ICU review distinct. Independent final review and latest full board needed.",
+  "questions": [
+    {
+      "id": "NM10-031",
+      "d": "E",
+      "chapter": "Anatomy-and-Physiology",
+      "topic": "Eccrine sweat antimicrobial dermcidin",
+      "stem": "A student notes that eccrine sweat helps cool the skin but also contains dermcidin. What is the additional function of this substance?",
+      "opts": [
+        "It has antimicrobial activity on the skin surface.",
+        "It increases melanin production.",
+        "It acts as a structural collagen fibre.",
+        "It controls sebum release from hair follicles."
+      ],
+      "rationales": [
+        "Dermcidin is an antimicrobial peptide present in eccrine sweat and contributes to skin surface defense.",
+        "Melanin is produced by melanocytes, not regulated by dermcidin as described.",
+        "Collagen is a structural connective-tissue protein, not an antimicrobial sweat peptide.",
+        "Sebum is released by sebaceous glands; dermcidin is not its endocrine controller."
+      ],
+      "src": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin"
+    },
+    {
+      "id": "NM10-032",
+      "d": "M",
+      "chapter": "Respiratory-System",
+      "topic": "Alveolar carbon dioxide local airway response",
+      "stem": "In a region of lung with increased alveolar carbon dioxide, a local smooth-muscle response helps wash out the gas. Which response is described in respiratory physiology?",
+      "opts": [
+        "Bronchiolar dilation that increases local air movement",
+        "Bronchiolar narrowing that decreases local air movement",
+        "Increased thickness of the alveolar-capillary membrane",
+        "Complete closure of nearby pulmonary capillaries"
+      ],
+      "rationales": [
+        "Increased alveolar carbon dioxide promotes bronchiolar dilation and helps increase local airflow to clear CO2.",
+        "Narrowing would impede airflow rather than increase washout.",
+        "A thicker diffusion membrane impairs gas exchange.",
+        "Pulmonary vascular regulation is different from the local bronchiolar response asked for here."
+      ],
+      "src": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange"
+    },
+    {
+      "id": "NM10-033",
+      "d": "D",
+      "chapter": "Gastrointestinal-System",
+      "topic": "Hypertonic chyme osmotic fluid movement",
+      "stem": "After surgery reduces normal control of gastric emptying, a patient develops lightheadedness and abdominal discomfort shortly after a concentrated sweet meal. Which early fluid movement helps explain symptoms when hypertonic chyme enters the small intestine too quickly?",
+      "opts": [
+        "Water shifts from circulation into the intestinal lumen.",
+        "Water rapidly moves from the intestinal lumen into circulation.",
+        "The kidneys immediately expand plasma volume by sodium conservation.",
+        "Water preferentially shifts into the brain from intestinal cells."
+      ],
+      "rationales": [
+        "A hypertonic intestinal load draws water into the gut by osmosis, potentially reducing circulating volume and contributing to early symptoms.",
+        "Hypertonic chyme draws water toward the lumen, not into the circulation.",
+        "Renal compensation does not account for the immediate intestinal osmotic shift.",
+        "A shift into the brain does not explain the fluid movement caused by hypertonic chyme."
+      ],
+      "src": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+    },
+    {
+      "id": "NM10-034",
+      "d": "M",
+      "chapter": "Pharmacology",
+      "topic": "Theophylline level early IV treatment",
+      "stem": "A patient with a COPD exacerbation receives specialist-directed intravenous theophylline because the team considers it indicated. Which initial drug-level monitoring period is specified in NICE NG115?",
+      "opts": [
+        "Within 24 hours after starting treatment",
+        "After 48–72 hours of treatment",
+        "At the first outpatient visit after discharge",
+        "After the prescribed course finishes"
+      ],
+      "rationales": [
+        "NICE specifies levels within 24 hours and thereafter as clinically indicated because the medicine has a narrow therapeutic range.",
+        "Waiting 48–72 hours can delay recognition of excessive concentrations.",
+        "Monitoring during treatment cannot be replaced by later outpatient review.",
+        "A level only after the course does not support early safe dosing."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng115/chapter/Recommendations"
+    },
+    {
+      "id": "NM10-035",
+      "d": "E",
+      "chapter": "Perioperative-Nursing",
+      "topic": "COPD preoperative multi-factor assessment",
+      "stem": "A patient with COPD has reduced FEV1 before elective non-thoracic surgery. A trainee proposes deciding surgical suitability entirely from that result. Which approach is appropriate?",
+      "opts": [
+        "Consider lung function with other clinical and functional factors.",
+        "Use FEV1 alone to determine whether surgery can proceed.",
+        "Use smoking history instead of pulmonary assessment.",
+        "Ignore the lung function result if resting saturation is normal."
+      ],
+      "rationales": [
+        "NICE advises against measuring risk from lung function alone; symptoms, functional status, procedure and other findings contribute to assessment.",
+        "A single spirometry result does not capture total risk.",
+        "Smoking history is important but cannot replace assessment.",
+        "Normal saturation does not make spirometry or other risks irrelevant."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng115/chapter/Recommendations"
+    },
+    {
+      "id": "NM10-036",
+      "d": "M",
+      "chapter": "Nursing-Foundations",
+      "topic": "Stress ulcer prophylaxis post ICU review",
+      "stem": "A patient has recovered from critical illness and is ready to leave intensive care. A PPI was started purely as stress-ulcer prophylaxis, with no independent long-term indication recorded. What review should the nurse facilitate?",
+      "opts": [
+        "Ask the prescriber to reassess whether prophylaxis is still needed.",
+        "Arrange automatic indefinite continuation after discharge.",
+        "Stop all other medicines capable of gastric symptoms.",
+        "Change to an H2 blocker without reviewing the indication."
+      ],
+      "rationales": [
+        "NICE advises reviewing continued acid suppression for primary prevention after recovery or discharge from critical care. Check whether an indication remains.",
+        "An ICU-only indication may have resolved.",
+        "Other medicines need separate individualized review.",
+        "Switching drug classes without reviewing the indication can prolong unnecessary treatment."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg141/chapter/Recommendations"
+    },
+    {
+      "id": "NM10-037",
+      "d": "M",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Point-of-care hemoglobin cuvette air bubbles",
+      "stem": "During hemoglobin measurement at an antenatal outreach clinic, a nurse using the specified digital hemoglobinometer notices an air bubble in the disposable cuvette after blood collection. Which corrective step is recommended by India's CEmONC curriculum?",
+      "opts": [
+        "Discard the affected cuvette and fill a new disposable one correctly.",
+        "Insert the cuvette and accept the first displayed value.",
+        "Top it up after partial drying until the bubble disappears.",
+        "Tap it against the instrument and read the same sample."
+      ],
+      "rationales": [
+        "The curriculum specifies that the cuvette should be properly filled without overfilling; air bubbles require discarding it and collecting into a fresh cuvette to avoid unreliable results.",
+        "A bubble may interfere with measurement and affect the result.",
+        "Topping up a partially filled sample does not follow the specified preparation procedure.",
+        "Tapping does not reliably correct the sampling problem; use a fresh cuvette."
+      ],
+      "src": "https://nhm.gov.in/pdf/2024/Revised_CEmONC_Curriculum-2024-Part-1.pdf#page=48"
+    },
+    {
+      "id": "NM10-038",
+      "d": "D",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Rising fetal baseline infection versus hypoxia",
+      "stem": "During labour, the fetal heart-rate baseline rises from 125 to 155 beats/min alongside increasing maternal temperature. The absolute rate remains below 160. Which interpretation supports timely nursing handover?",
+      "opts": [
+        "A rising baseline can indicate developing infection or hypoxia even before absolute tachycardia.",
+        "A baseline below 160 makes the change clinically irrelevant.",
+        "Maternal temperature changes the fetal rate only if contractions stop.",
+        "A rising baseline establishes fetal hypoxia as the sole cause."
+      ],
+      "rationales": [
+        "NICE notes that a rising baseline can reflect infection or hypoxia. Assess the entire CTG and other clinical findings and escalate appropriately.",
+        "Change from a previous baseline may matter even before an absolute threshold.",
+        "Maternal fever can affect fetal heart rate during labour.",
+        "The pattern alone cannot prove one cause."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng229/chapter/Recommendations"
+    },
+    {
+      "id": "NM10-039",
+      "d": "M",
+      "chapter": "Integumentary-System-and-Burns",
+      "topic": "Nonblanching erythema repeated assessment",
+      "stem": "An adult with limited mobility has new non-blanching redness over a pressure point. Offloading and prevention have begun. Which skin-review interval does NICE CG179 advise considering until it resolves?",
+      "opts": [
+        "At least every two hours",
+        "Once each nursing shift",
+        "Once each day",
+        "Only after skin breakdown becomes visible"
+      ],
+      "rationales": [
+        "NICE recommends preventative action and considering repeated skin assessment at least every two hours until the redness resolves, adapting prevention to the assessment.",
+        "A shift-based review may be less frequent than the stated interval.",
+        "Daily checks may miss early worsening.",
+        "Skin breakdown is a late sign; care should begin earlier."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg179/resources/pressure-ulcers-prevention-and-management-pdf-35109760631749#page=12"
+    },
+    {
+      "id": "NM10-040",
+      "d": "E",
+      "chapter": "Anatomy-and-Physiology",
+      "topic": "Skeletal muscle background tone motor activation",
+      "stem": "A patient maintains an upright sitting posture without deliberate arm movement. Which normal process helps maintain background skeletal-muscle tone without continuously recruiting the entire muscle?",
+      "opts": [
+        "Cyclical activation of a small number of motor units",
+        "Sustained maximal activation of all motor units",
+        "Continual motor-unit inhibition with no muscle activity",
+        "Contraction of cardiac tissue within postural muscles"
+      ],
+      "rationales": [
+        "Muscle tone is maintained by activation of a few motor units at a time, with changing recruitment, helping support posture without maximal contraction.",
+        "Maximal activation would cause unnecessary force and fatigue.",
+        "Total absence of motor-unit activity does not explain normal tone.",
+        "Postural muscles contain skeletal, not cardiac, muscle fibres."
+      ],
+      "src": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension"
+    }
+  ]
+}
