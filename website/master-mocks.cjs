@@ -5,6 +5,29 @@ const PROFILE=Object.freeze({"id":"norcet-prelims-practice","questions":100,"nur
 const MAINS_PROFILE=Object.freeze({id:"norcet-mains-practice",questions:160,nursing:160,general:0,minutes:180,sections:4,sectionQuestions:40,sectionMinutes:45,penalty:1/3});
 const PROFILES=Object.freeze({[PROFILE.id]:PROFILE,[MAINS_PROFILE.id]:MAINS_PROFILE});
 const GK="General-Knowledge-and-Aptitude";
+// 28 Dec 2026 learner override: every new complete mock uses 40/40/20.
+// Fixed migration pins: only the exact previous 11 published Mains and five
+// archives may retain their old editorial mix. Never add new exceptions here.
+// To rebalance a pinned paper, publish a versioned successor and preserve the old source.
+const LEGACY_DIFFICULTY_DIGESTS=Object.freeze({
+ "Mock-Tests/NORCET-Mains-Test-Series-001-160.md": "e2fc4b49df398d832a5f4095219aef1d77d7a05ce9ea9ac6cf45f1cf95e8b4be",
+ "Mock-Tests/NORCET-Mains-Test-Series-002-160.md": "1aa732e57bb51d29565c373e85002352360841ebd866377289de05d6e767d680",
+ "Mock-Tests/NORCET-Mains-Test-Series-003-160.md": "440b8ee387e9a45b3cba0d9a499d6aecbe4b98927e913001b057be6dffb1d4e7",
+ "Mock-Tests/NORCET-Mains-Test-Series-004-160-v2.md": "2606dc9cdcb972e3b7d4b7e393876fdd3681f3b1123e5cccea320b49d27ef1f6",
+ "Mock-Tests/NORCET-Mains-Test-Series-005-160.md": "b906a49c094552f948c327ddd48fb62cbe882655695a09b437fc5c2f0e9b0032",
+ "Mock-Tests/NORCET-Mains-Test-Series-006-160-v2.md": "085373b1d82ee458d172479c18d35e158acb8533ec21e5877107a475656a356a",
+ "Mock-Tests/NORCET-Mains-Test-Series-007-160-v2.md": "48124dccef9c19164b0f9566c6d17fc5623eada2e61684573eca9728ac97eb3e",
+ "Mock-Tests/NORCET-Mains-Test-Series-008-160-v2.md": "2eab10cdd41d1adf473382d35795d4e4e3fa78524f3e9fe69eb67004c77dcea4",
+ "Mock-Tests/NORCET-Mains-Test-Series-009-160-v2.md": "a2995141567e5a24c881cfca6475e8cfd404280ce9a12d48bb5f49dc97973354",
+ "Mock-Tests/NORCET-Mains-Test-Series-010-160.md": "5c02a88fc28acae850823a91d10ba49a5235494025f6d6251503bf784b8c1c32",
+ "Mock-Tests/NORCET-Mains-Test-Series-011-160.md": "1106dc4700d8fc66b256e496fa22bc382474364893d5dd71793b1bfe4d04eb2c",
+ "Mock-Tests/NORCET-Mains-Test-Series-004-160.md": "e80bbb81952c897f7db99e71d15aa66c791b403cc6fb98e29be73931afdd12c7",
+ "Mock-Tests/NORCET-Mains-Test-Series-006-160.md": "ede910139d7515257220b86dea80f4a1d7a638412db9fdc0b6e7f4349fe9b3a7",
+ "Mock-Tests/NORCET-Mains-Test-Series-007-160.md": "996b8b6294609c56226a330b57f5ccfb5feb514f79b5da69f41fb666039d7863",
+ "Mock-Tests/NORCET-Mains-Test-Series-008-160.md": "ab6ff78f3ae9ad769a80e8195fadbfcbc31d094688bf5db7819513f64e5455a4",
+ "Mock-Tests/NORCET-Mains-Test-Series-009-160.md": "a21cf97a32e54aaf590e7636d541ae35a2871982902b0ab4b4a375d791291cdd"
+});
+const sameDifficulty=(actual,expected)=>Object.entries(expected).every(([kind,n])=>actual[kind]===n);
 function masterPaperProfile(rel){
  if(masterPaperNumber(rel)!==null)return PROFILE;
  const match=mainsPaperParts(rel);
@@ -55,25 +78,28 @@ function buildMasterCatalog(files,chapterIds,reviewedDigests,helpers,existingSte
   const fail=reason=>{throw Error(path+": "+reason)};
   if(typeof approvedDigest!=="string"||!/^[a-f0-9]{64}$/.test(approvedDigest)||digest(markdown)!==approvedDigest)fail("Reviewed digest mismatch");
   const profile=masterPaperProfile(path),isMains=profile===MAINS_PROFILE;
+  const legacy=Object.hasOwn(LEGACY_DIFFICULTY_DIGESTS,path);
+  if(legacy&&approvedDigest!==LEGACY_DIFFICULTY_DIGESTS[path])fail("Immutable legacy difficulty pin differs; use a versioned successor");
   const bank=parseBank(markdown);
   if(bank.total!==profile.questions||bank.items.length!==profile.questions||bank.rejected.length||countSlots(markdown)!==profile.questions)fail("Expected "+profile.questions+" scoreable questions");
   const coverage=Object.fromEntries(chapterIds.map(id=>[id,0])),difficulty={easy:0,medium:0,difficult:0};
-  const keys=[],paperStems=new Set();
+  const keys=[],paperStems=new Set(),sectionDifficulty=Array.from({length:profile.sections},()=>({easy:0,medium:0,difficult:0}));
   for(const [i,q] of bank.items.entries()){
    if(Number(q.id.split("-")[0])!==i+1)fail("Nonsequential question number");
    if(q.options.length!==4||q.options.some(o=>!String(o).trim())||new Set(q.options.map(normalizedStem)).size!==4||!["A","B","C","D"].includes(q.key))fail("Invalid answer choices");
    const matches=[...q.extra.matchAll(/^\s*(?:\*\*)?Chapter(?:\*\*)?\s*:\s*(?:\*\*)?\s*([A-Za-z0-9-]+)\s*$/gm)];
    if(matches.length!==1||!known.has(matches[0][1]))fail("Missing or unknown primary chapter");
    coverage[matches[0][1]]++;
-   const d=questionDifficulty(q);if(!Object.hasOwn(difficulty,d))fail("Missing difficulty");difficulty[d]++;
+   const d=questionDifficulty(q);if(!Object.hasOwn(difficulty,d))fail("Missing difficulty");difficulty[d]++;sectionDifficulty[Math.floor(i/profile.sectionQuestions)][d]++;
    const rationale=[...q.explanation.matchAll(/^\s*[-*]\s+(?:\*\*)?([A-D])[.)](?:\*\*)?\s+\S/gm)];
    if(rationale.map(m=>m[1]).join("")!=="ABCD")fail("Four separate rationales required");
    const stem=normalizedStem(q.stem);if(!stem||(!archive&&seen.has(stem))||paperStems.has(stem))fail("Duplicate normalized stem");
    paperStems.add(stem);keys.push(practiceKey(q));
   }
   if(coverage[GK]!==profile.general||Object.entries(coverage).some(([id,n])=>id!==GK&&n===0))fail(isMains?"Expected 160 nursing, no general and every nursing chapter":"Expected 80 nursing, 20 general and every chapter");
-  const expected=isMains?{easy:48,medium:80,difficult:32}:{easy:35,medium:50,difficult:15};
-  if(Object.entries(expected).some(([k,n])=>difficulty[k]!==n))fail("Expected "+expected.easy+" easy, "+expected.medium+" medium, "+expected.difficult+" difficult");
+  const expected=legacy?{easy:48,medium:80,difficult:32}:isMains?{easy:64,medium:64,difficult:32}:{easy:40,medium:40,difficult:20};
+  if(!sameDifficulty(difficulty,expected))fail("Expected "+expected.easy+" easy, "+expected.medium+" medium, "+expected.difficult+" difficult");
+  if(isMains&&!legacy&&sectionDifficulty.some(section=>!sameDifficulty(section,{easy:16,medium:16,difficult:8})))fail("Expected 16 easy, 16 medium, 8 difficult in each 40-question section");
   if(new Set(keys).size!==profile.questions)fail("Duplicate question fingerprint");
   const record={path,title:(isMains?"NORCET Mains — Full Mock ":"NORCET 12 / Staff Nurse — Test Series ")+String(seriesNumber(path)).padStart(3,"0"),number:seriesNumber(path),category:"mock",slots:profile.questions,scoreable:profile.questions,questionKeys:keys,signature:bankSignature(bank.items),profile:profile.id,coverage,difficulty};
   if(archive){
