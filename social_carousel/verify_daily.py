@@ -26,7 +26,9 @@ today=datetime.now(ZoneInfo("Asia/Kolkata")).date()
 counts=Counter(); concepts=set(); diagrams=set(); pyq_posts=0
 verified=load_verified(root)
 assert full_posts(verified)>=10
-for item in load_images(root):
+image_pool=load_images(root)
+assert len(image_pool)==20
+for item in image_pool:
     assert render_image_question(item).size==(1080,1350)
 for offset in range(10):
     day=today+timedelta(days=offset)
@@ -70,5 +72,27 @@ assert len(set(ledger["used_ids"]))==posts*3
 assert len(set(ledger["used_stems"]))==posts*3+2
 assert len(concepts)==len(diagrams)==10
 assert pyq_posts==10
-print(f"Readiness passed: {dict(counts)}; 10 concept lessons, 10 original diagrams; {pyq_posts} complete verified PYQ posts rendered; initial pool capacity {full_posts(verified)}.")
+print(f"Readiness passed: {dict(counts)}; 10 concept lessons, 10 original diagram posts rendered; initial image inventory {len(image_pool)}; {pyq_posts} complete verified PYQ posts rendered; initial pool capacity {full_posts(verified)}.")
+# Exercise each additional social-only diagram as a complete six-card post.
+# Continue the exact same simulated state so neither image assets nor ordinary
+# questions from the first ten days can be reused to make the check pass.
+extra_counts=Counter()
+for offset in range(10,20):
+    day=today+timedelta(days=offset)
+    questions,images,cap,metadata,evidence=prepare_slot(bank,ledger,11,day,root=root)
+    assert metadata["content_mode"]=="image"
+    assert metadata["image_id"].startswith("social-image-")
+    assert metadata["image_asset_blob"] not in diagrams
+    assert len(images)==6 and all(x.size==(1080,1350) for x in images)
+    assert Counter(q.difficulty for q in questions)=={"Easy":2,"Medium":1}
+    assert questions[-1].difficulty=="Easy"
+    diagrams.add(metadata["image_asset_blob"])
+    ledger["slots"][f"{day.isoformat()}-11"]={"status":"reserved",**metadata}
+    remember_questions(ledger,questions,bank)
+    extra_counts.update(q.difficulty for q in questions)
+assert len(diagrams)==20
+assert extra_counts=={"Easy":20,"Medium":10}
+assert len(set(ledger["used_ids"]))==(posts+10)*3
+assert len(set(ledger["used_stems"]))==(posts+10)*3+2
+print(f"Extended readiness: all 20 distinct original diagram carousels, including 10 new full six-card posts; {dict(extra_counts)} additional questions.")
 print(f"Eligible bank: {len(bank)}; classified totals: {dict(Counter(q.difficulty for q in bank))}")

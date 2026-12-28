@@ -12,15 +12,26 @@ ROOT=Path(__file__).resolve().parents[1]
 class SlotContentTests(unittest.TestCase):
     def test_original_diagrams_and_exhaustion(self):
         items=load_images(ROOT)
-        self.assertEqual(len(items),10)
+        self.assertEqual(len(items),20)
+        self.assertEqual(len({item.question.id for item in items}),20)
+        self.assertEqual(len({item.asset_blob for item in items}),20)
+        self.assertEqual(sum(item.question.id.startswith('social-image-') for item in items),10)
         state=fresh_state()
-        for index in range(10):
+        for index in range(20):
             item=choose_image(items,state,historical_stems(state,()),near_duplicate)
             self.assertEqual(render_image_question(item).size,(1080,1350))
             state["slots"][str(index)]={"image_asset_blob":item.asset_blob}
             remember_questions(state,[item.question])
         with self.assertRaisesRegex(RuntimeError,"No unused reviewed image"):
             choose_image(items,state,historical_stems(state,()),near_duplicate)
+    def test_new_diagram_pins(self):
+        original_read=Path.read_bytes
+        def modified(path):
+            if path.name=="fowler-position-v1.svg": return b"changed"
+            return original_read(path)
+        with patch.object(Path,"read_bytes",modified):
+            with self.assertRaisesRegex(RuntimeError,"Original diagram identity changed"):
+                load_images(ROOT)
     def test_svg_guards(self):
         svg=b'<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">'
         for bad in (b'<script/>',b'<image href="https://test.invalid/x"/>',b'<text>Answer</text>'):
