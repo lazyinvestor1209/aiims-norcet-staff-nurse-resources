@@ -1,0 +1,149 @@
+[
+  {
+    "id": "CH-M06-20261228-057",
+    "status": "replacement candidate; previous objective only retained as held evidence",
+    "difficulty": "Easy",
+    "key": "A",
+    "objective": "mild pediatric concussion after medical discharge usual sleep no routine wake",
+    "stem": "A child has been assessed after mild concussion and discharged with safety-net instructions. The treating clinician has not advised waking the child during the night. What routine sleep advice should the nurse give?",
+    "options": [
+      "Maintain the usual sleep routine",
+      "Wake the child every 30 minutes throughout the night",
+      "Keep the child awake until all headache symptoms have resolved",
+      "Allow unlimited daytime sleep instead of the usual bedtime"
+    ],
+    "rationales": [
+      "RCH guidance supports a normal sleep routine after mild concussion, with no need for routine overnight waking unless medically advised. Caregivers must still recognize warning signs, including difficulty waking the child or worsening symptoms.",
+      "Unnecessary repeated waking disrupts rest. Follow any specific overnight monitoring instructions from the treating clinician.",
+      "Sleep is appropriate in medically assessed mild concussion. A child with increasing drowsiness or difficulty waking needs urgent assessment.",
+      "Excess daytime sleep can interfere with normal overnight sleep. A gradual return to daily activities is normally appropriate."
+    ],
+    "source": "https://www.rch.org.au/kidsinfo/fact_sheets/Head_injury-return_to_sport/"
+  },
+  {
+    "id": "CH-M06-20261228-090",
+    "status": "replacement candidate; previous objective only retained as held evidence",
+    "difficulty": "Difficult",
+    "key": "B",
+    "objective": "clinical deterioration during oral feed on HFNP cease feeding and reassess safety",
+    "stem": "A child on high-flow nasal prong respiratory support was assessed by the treating team as stable enough to begin oral feeding. During the feed, the child develops increased work of breathing and worsening oxygen saturation. Which response should the nurse prioritize?",
+    "options": [
+      "Continue the feed at a reduced rate while maintaining the current respiratory settings",
+      "Stop oral feeding, reassess respiratory status and escalate deterioration",
+      "Pause high-flow support to help the child coordinate breathing and swallowing",
+      "Complete the current feed before reassessing the child's respiratory support needs"
+    ],
+    "rationales": [
+      "A smaller feeding rate does not make feeding safe during clinical deterioration. Aspiration risk and respiratory compromise need to be addressed.",
+      "RCH nursing guidance advises stopping oral feeding if the child deteriorates during the feed. Reassess airway and breathing, provide appropriate respiratory support and notify the treating team for further review.",
+      "Withdrawing required respiratory support during worsening respiratory status could increase respiratory compromise.",
+      "Nutrition is important, but the immediate priority is airway and breathing. Feeding can be reconsidered after a clinical reassessment."
+    ],
+    "source": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/High_flow_nasal_prong_%28HFNP%29_therapy/"
+  },
+  {
+    "id": "CH-M06-20261228-096",
+    "status": "replacement candidate; previous objective only retained as held evidence",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "pediatric ITP head injury prompt emergency department even initially well",
+    "stem": "A school-age child with immune thrombocytopenia has fallen and hit their head while playing. The child is awake and currently seems comfortable. What should the nurse advise the caregiver under the hematology safety plan?",
+    "options": [
+      "Observe at home until a bruise becomes visible on the scalp",
+      "Give routine pain relief and wait for the next scheduled platelet count",
+      "Arrange a telephone review the following day if the child develops a headache",
+      "Seek prompt emergency department assessment after the head injury"
+    ],
+    "rationales": [
+      "Intracranial bleeding may not be apparent externally. A scalp bruise is not required for serious injury.",
+      "A routine platelet assessment cannot replace evaluation of an acute head injury.",
+      "Waiting for symptoms can delay recognition of an important bleeding complication in a child with ITP.",
+      "RCH recommends emergency department presentation when a child with ITP sustains a head injury. The treating team assesses bleeding risk and decides on appropriate investigations and observation."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/Immune_Thrombocytopenic_Purpura/"
+  },
+  {
+    "id": "CH-M06-20261228-109",
+    "status": "replacement candidate; previous objective only retained as held evidence",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "low-risk pediatric limp workup clinically well no red flags comfortable walking after analgesia planned review within7d",
+    "stem": "A child has had a mild limp for two days. After simple analgesia, the child walks comfortably. Examination is reassuring without red flags, and the clinician has a plausible working diagnosis. Under the RCH pathway, which plan may be appropriate?",
+    "options": [
+      "No immediate tests; arrange review within seven days if limp persists",
+      "Arrange an immediate MRI for every child despite reassuring examination findings",
+      "Obtain a full microbiological panel before allowing the child to walk at home",
+      "Discharge without a review plan because the child responded to simple analgesia"
+    ],
+    "rationales": [
+      "RCH permits clinical observation without investigations when red flags are absent, the child is comfortable walking after simple analgesia, and a working diagnosis or review plan is in place. Persistent or worsening symptoms need reassessment.",
+      "Advanced imaging is guided by clinical findings and suspicion, not automatically required in low-risk presentations.",
+      "Microbiological investigations are useful when infection is suspected; they are not mandatory for every clinically reassuring limp.",
+      "Response to pain relief does not rule out all important conditions. Safety-net instructions and planned review remain important."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/The_limping_or_non-weight_bearing_child/"
+  },
+  {
+    "id": "CH-M06-20261228-110",
+    "status": "replacement candidate; previous objective only retained as held evidence",
+    "difficulty": "Medium",
+    "key": "B",
+    "objective": "complete displaced both-bone distal forearm fractures close followup for loss of reduction",
+    "stem": "A school-age child had clinician-led reduction and casting of complete displaced fractures of both the distal radius and ulna. The immediate post-reduction findings are satisfactory. Which follow-up message is important for the family?",
+    "options": [
+      "Further fracture-clinic review is needed only if the cast starts to become wet",
+      "Attend scheduled fracture reviews because reduction can be lost",
+      "Cancel all repeat imaging if the child's fingers remain warm after discharge",
+      "Remove the cast as soon as pain improves to check whether the bones remain aligned"
+    ],
+    "rationales": [
+      "Cast problems need attention, but follow-up also checks fracture alignment even if the cast looks intact.",
+      "RCH emphasizes close follow-up when complete displaced fractures, including fractures of both radius and ulna, have required reduction because the alignment can change later. Attend the scheduled clinical and radiographic reviews.",
+      "Normal finger circulation is reassuring but does not establish that the bones remain aligned.",
+      "Cast removal and fracture assessment require professional guidance. Early removal at home may destabilize the injury."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/fractures/Distal_radius_and_or_ulna_metaphyseal_fractures_Outpatient_fracture_clinics/"
+  },
+  {
+    "id": "CH-M06-20261228-111",
+    "status": "replacement candidate; previous objective only retained as held evidence",
+    "difficulty": "Difficult",
+    "key": "C",
+    "objective": "suspected acute rheumatic fever avoid NSAID during diagnostic workup masking migratory arthritis",
+    "stem": "A child presents with a swollen painful joint and recent sore throat; the medical team is evaluating possible acute rheumatic fever, while excluding urgent causes including septic arthritis. The team has not yet characterized whether symptoms are migratory. Which principle should the nurse consider when discussing analgesia?",
+    "options": [
+      "Start an NSAID promptly specifically to establish whether migratory symptoms disappear",
+      "Avoid pain assessment until laboratory investigation has established a diagnosis",
+      "Avoid NSAIDs during the diagnostic workup to preserve the migratory symptom pattern",
+      "Use long-term corticosteroids before the cause of the joint inflammation has been identified"
+    ],
+    "rationales": [
+      "A response to an NSAID does not establish acute rheumatic fever. Early treatment may obscure the clinical pattern that contributes to diagnosis.",
+      "Pain should still be assessed and appropriately managed with the treating team's alternative analgesic plan.",
+      "The RCH acute swollen joint guideline advises avoiding NSAIDs during the acute rheumatic fever investigation when they may mask migrating joint symptoms. This does not mean withholding suitable pain relief, urgent investigations or treatment of suspected serious disease.",
+      "Corticosteroids are not an appropriate independent diagnostic intervention for an unexplained acute swollen joint."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/The_Acutely_Swollen_Joint/"
+  },
+  {
+    "id": "CH-M06-20261228-112",
+    "status": "replacement candidate; previous objective only retained as held evidence",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "child healing clavicle fracture palpable callus lump expected counseling",
+    "stem": "A child with a healing, uncomplicated clavicle fracture has a palpable lump at the fracture site. The treating clinician finds satisfactory healing and no new symptoms. Which explanation should the nurse give?",
+    "options": [
+      "The lump confirms that the fractured bone has failed to unite",
+      "The lump indicates that infection has developed despite normal clinical findings",
+      "The family should press and massage the lump until it disappears",
+      "Healing callus may form a lump that remodels gradually"
+    ],
+    "rationales": [
+      "A healing callus is a normal response to fracture, and a lump alone does not indicate nonunion.",
+      "New redness, fever, increasing pain or other concerning symptoms need reassessment. A stable healing lump alone is not proof of infection.",
+      "Manipulating a healing fracture is unnecessary and could cause pain. Follow the prescribed activity and follow-up plan.",
+      "RCH advises families that healing callus may be visible or palpable around the clavicle fracture site. It often becomes less noticeable over time as children's bones remodel."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/fractures/clavicle_fractures_outpatient_fracture_clinics/"
+  }
+]
