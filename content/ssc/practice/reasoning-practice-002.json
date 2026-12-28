@@ -1,0 +1,622 @@
+[
+  {
+    "id": "ssc:reasoning-practice-002-001",
+    "chapterId": "reasoning-logical",
+    "topicId": "analogy",
+    "text": "A pencil is to an eraser as writing chalk is to which classroom object?",
+    "options": [
+      "Ruler",
+      "Duster",
+      "Blackboard",
+      "Sharpener"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. A ruler helps measure or draw straight lines. It does not normally erase chalk marks.\n\nB. Correct. An eraser removes pencil marks. A classroom duster removes chalk marks, so the two tools have a corresponding function.\n\nC. Incorrect. A blackboard is the surface on which chalk marks are made, not the tool that removes them.\n\nD. Incorrect. A sharpener prepares a pencil for writing. It is not the usual tool for removing chalk marks.",
+    "difficulty": "easy",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Match objects with the tools that erase marks they produce",
+    "optionRationales": [
+      "A ruler helps measure or draw straight lines. It does not normally erase chalk marks.",
+      "An eraser removes pencil marks. A classroom duster removes chalk marks, so the two tools have a corresponding function.",
+      "A blackboard is the surface on which chalk marks are made, not the tool that removes them.",
+      "A sharpener prepares a pencil for writing. It is not the usual tool for removing chalk marks."
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:reasoning-practice-002-002",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-classification",
+    "text": "Which two-digit number has a sum of its digits equal to the product of its digits?",
+    "options": [
+      "12",
+      "31",
+      "23",
+      "22"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 1+2=3, whereas 1×2=2. The two results differ.\n\nB. Incorrect. 3+1=4, whereas 3×1=3. The sum exceeds the product.\n\nC. Incorrect. 2+3=5, whereas 2×3=6. The product exceeds the sum.\n\nD. Correct. 2+2=4 and 2×2=4. The sum equals the product.",
+    "difficulty": "easy",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Recognise the equality of a two-digit number’s digit sum and digit product",
+    "optionRationales": [
+      "1+2=3, whereas 1×2=2. The two results differ.",
+      "3+1=4, whereas 3×1=3. The sum exceeds the product.",
+      "2+3=5, whereas 2×3=6. The product exceeds the sum.",
+      "2+2=4 and 2×2=4. The sum equals the product."
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:reasoning-practice-002-003",
+    "chapterId": "reasoning-logical",
+    "topicId": "social-intelligence",
+    "text": "You have an agreed deadline to submit a report at noon. A teammate asks you to do an optional task immediately, which would make you miss that deadline. Which reply best respects both the existing commitment and the teammate?",
+    "options": [
+      "Explain the deadline and offer a realistic time when you can help.",
+      "Promise to do both tasks even though you know the deadline would be missed.",
+      "Accept the extra task and say nothing to the person waiting for the report.",
+      "Tell the teammate that their request is pointless."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. This communicates the actual constraint and offers help without making a promise that cannot be kept.\n\nB. Incorrect. Promising an impossible schedule risks letting both people down.\n\nC. Incorrect. Silently missing the agreed deadline is not respectful of the prior commitment.\n\nD. Incorrect. Dismissing the request does not help the teammate and is unnecessarily discourteous.",
+    "difficulty": "easy",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Set a realistic boundary while respecting an existing agreed commitment",
+    "optionRationales": [
+      "This communicates the actual constraint and offers help without making a promise that cannot be kept.",
+      "Promising an impossible schedule risks letting both people down.",
+      "Silently missing the agreed deadline is not respectful of the prior commitment.",
+      "Dismissing the request does not help the teammate and is unnecessarily discourteous."
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:reasoning-practice-002-004",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "text": "In the word STATISTICS, how many letters occur strictly between the first T and the last T?",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "6"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. There are more than three letters between the two Ts. The exact positions are 3, 4, 5 and 6.\n\nB. Incorrect. Five includes one of the two boundary Ts, which the word 'strictly' excludes.\n\nC. Correct. Number the letters S1,T2,A3,T4,I5,S6,T7,I8,C9,S10. The first and last Ts are at 2 and 7. Positions 3 through 6 lie between them, giving four letters.\n\nD. Incorrect. Six includes both boundary Ts as well as the four intervening letters.",
+    "difficulty": "easy",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Locate the first and last repetition of a given letter and count intervening positions",
+    "optionRationales": [
+      "There are more than three letters between the two Ts. The exact positions are 3, 4, 5 and 6.",
+      "Five includes one of the two boundary Ts, which the word 'strictly' excludes.",
+      "Number the letters S1,T2,A3,T4,I5,S6,T7,I8,C9,S10. The first and last Ts are at 2 and 7. Positions 3 through 6 lie between them, giving four letters.",
+      "Six includes both boundary Ts as well as the four intervening letters."
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:reasoning-practice-002-005",
+    "chapterId": "reasoning-logical",
+    "topicId": "date-city-matching",
+    "text": "A form uses the date format DD/MM. Which entry cannot still be a valid date if its day and month fields are accidentally exchanged?",
+    "options": [
+      "08/06",
+      "03/11",
+      "12/10",
+      "18/07"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Exchanging the fields produces 06/08, or 6 August, which is valid.\n\nB. Incorrect. Exchanging the fields produces 11/03, or 11 March, which is valid.\n\nC. Incorrect. Exchanging the fields produces 10/12, or 10 December, which is valid.\n\nD. Correct. Exchanging the fields produces 07/18. There is no 18th month, so the exchanged date is invalid.",
+    "difficulty": "easy",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Recognise when swapping day and month makes a written date invalid",
+    "optionRationales": [
+      "Exchanging the fields produces 06/08, or 6 August, which is valid.",
+      "Exchanging the fields produces 11/03, or 11 March, which is valid.",
+      "Exchanging the fields produces 10/12, or 10 December, which is valid.",
+      "Exchanging the fields produces 07/18. There is no 18th month, so the exchanged date is invalid."
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:reasoning-practice-002-006",
+    "chapterId": "reasoning-logical",
+    "topicId": "paper-folding",
+    "text": "A single flat square sheet is folded exactly in half along a straight line joining the midpoints of opposite sides, without tearing or cutting. Which quantity necessarily remains unchanged?",
+    "options": [
+      "The area covered by the folded sheet on the table",
+      "The total area of the paper material itself",
+      "The number of layers at each point of the sheet's footprint",
+      "The length of the sheet's outer outline as seen from directly above"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The folded sheet occupies only half its initial flat footprint when the two halves coincide.\n\nB. Correct. Folding rearranges the paper but removes none of it. The area of the actual paper material is unchanged, even though parts now overlap.\n\nC. Incorrect. The unfolded sheet has one layer at each interior point. Folding exactly in half produces two overlapping layers.\n\nD. Incorrect. For a square of side s, the folded outline has sides s and s/2. Its perimeter is 3s rather than the original 4s.",
+    "difficulty": "easy",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Identify an invariant physical quantity while the footprint changes during folding",
+    "optionRationales": [
+      "The folded sheet occupies only half its initial flat footprint when the two halves coincide.",
+      "Folding rearranges the paper but removes none of it. The area of the actual paper material is unchanged, even though parts now overlap.",
+      "The unfolded sheet has one layer at each interior point. Folding exactly in half produces two overlapping layers.",
+      "For a square of side s, the folded outline has sides s and s/2. Its perimeter is 3s rather than the original 4s."
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:reasoning-practice-002-007",
+    "chapterId": "reasoning-logical",
+    "topicId": "critical-thinking",
+    "text": "Which operation on an ordinary four-character code can lose so much information that the original order cannot always be recovered from the result alone, even when the operation is known?",
+    "options": [
+      "Arrange all characters in a fixed ascending order.",
+      "Swap the first and last characters.",
+      "Reverse the order of all characters.",
+      "Move the last character to the front."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Sorting removes the original order. For example, codes 3124 and 2413 both become 1234, so their original order cannot be identified from the sorted result.\n\nB. Incorrect. Swapping the same two positions again restores the original code.\n\nC. Incorrect. Reversing the new code again restores the original order, so this operation is reversible.\n\nD. Incorrect. Moving the first character of the result back to the end undoes the movement and restores the starting code.",
+    "difficulty": "medium",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Distinguish a reversible code manipulation from a transformation that loses order information",
+    "optionRationales": [
+      "Sorting removes the original order. For example, codes 3124 and 2413 both become 1234, so their original order cannot be identified from the sorted result.",
+      "Swapping the same two positions again restores the original code.",
+      "Reversing the new code again restores the original order, so this operation is reversible.",
+      "Moving the first character of the result back to the end undoes the movement and restores the starting code."
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:reasoning-practice-002-008",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "text": "Four children each greet every other child with one handshake. Each pair shakes hands only once. How many handshakes take place?",
+    "options": [
+      "4",
+      "8",
+      "6",
+      "12"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. There are four children, but each child shakes hands with three others.\n\nB. Incorrect. Eight would require two more distinct pairs than the six possible. Four children each have three others to greet, giving 4×3/2=6 distinct pairs.\n\nC. Correct. There are 4×3=12 counts if each person's handshakes are counted separately. Each handshake appears in two people's counts, so divide by 2 to get six.\n\nD. Incorrect. Twelve counts each physical handshake twice, once for each child involved.",
+    "difficulty": "easy",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Count unordered pairs when each pair acts once",
+    "optionRationales": [
+      "There are four children, but each child shakes hands with three others.",
+      "Eight would require two more distinct pairs than the six possible. Four children each have three others to greet, giving 4×3/2=6 distinct pairs.",
+      "There are 4×3=12 counts if each person's handshakes are counted separately. Each handshake appears in two people's counts, so divide by 2 to get six.",
+      "Twelve counts each physical handshake twice, once for each child involved."
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:reasoning-practice-002-009",
+    "chapterId": "reasoning-logical",
+    "topicId": "data-sufficiency",
+    "text": "Exactly one parcel is selected from four labelled P1, P2, Q1 and Q2. The question asks only whether the selected parcel is Q2, not which parcel it is. Statement I: its label begins with P. Statement II: its label ends with 2. Which statement or statements are sufficient to answer the question?",
+    "options": [
+      "Both statements together are needed",
+      "Only statement II",
+      "Only statement I",
+      "Neither statement, even together"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Statement I alone rules out Q2, so both statements are not needed.\n\nB. Incorrect. Statement II leaves P2 and Q2 possible. The answer could be no or yes, so it is not sufficient.\n\nC. Correct. Statement I leaves only P1 or P2. Neither can be Q2, so we can definitely answer no without knowing which parcel was selected.\n\nD. Incorrect. Statement I is sufficient to give a definite no, so it is not a case of insufficient information.",
+    "difficulty": "medium",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Recognise a statement sufficient to give a definite negative answer without requiring exact identification",
+    "optionRationales": [
+      "Statement I alone rules out Q2, so both statements are not needed.",
+      "Statement II leaves P2 and Q2 possible. The answer could be no or yes, so it is not sufficient.",
+      "Statement I leaves only P1 or P2. Neither can be Q2, so we can definitely answer no without knowing which parcel was selected.",
+      "Statement I is sufficient to give a definite no, so it is not a case of insufficient information."
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:reasoning-practice-002-010",
+    "chapterId": "reasoning-logical",
+    "topicId": "clock-reasoning",
+    "text": "What is the smaller angle between the hour and minute hands of an ordinary analogue clock at exactly 4:20?",
+    "options": [
+      "10°",
+      "0°",
+      "20°",
+      "30°"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. At 20 minutes, the minute hand is at 20×6°=120° from 12. The hour hand is at 4×30° plus 20×0.5°=130°. Their difference is 10°.\n\nB. Incorrect. The minute hand points at the numeral 4, but the hour hand has moved a little beyond it, so the hands do not coincide.\n\nC. Incorrect. Twenty is the number of minutes past the hour, not the angle between the hands.\n\nD. Incorrect. Thirty degrees is the angular distance between adjacent hour numerals, not the difference at 4:20.",
+    "difficulty": "medium",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Account for continuous hour-hand movement when finding the smaller clock angle",
+    "optionRationales": [
+      "At 20 minutes, the minute hand is at 20×6°=120° from 12. The hour hand is at 4×30° plus 20×0.5°=130°. Their difference is 10°.",
+      "The minute hand points at the numeral 4, but the hour hand has moved a little beyond it, so the hands do not coincide.",
+      "Twenty is the number of minutes past the hour, not the angle between the hands.",
+      "Thirty degrees is the angular distance between adjacent hour numerals, not the difference at 4:20."
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:reasoning-practice-002-011",
+    "chapterId": "reasoning-logical",
+    "topicId": "critical-thinking",
+    "text": "In group P, 12 of 15 candidates passed a short test. In group Q, 20 of 40 candidates passed the same test. Which comparison is correct?",
+    "options": [
+      "Group P has both a larger number and a higher proportion passing.",
+      "Group Q has both a larger number and a higher proportion passing.",
+      "Group P and group Q have the same proportion passing.",
+      "Group Q has a larger number passing, but group P has a higher proportion passing."
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. P has the higher passing proportion, but its passing count of 12 is smaller than Q's 20.\n\nB. Incorrect. Q has the larger passing count, but its passing proportion is 20/40=50%, below P's 12/15=80%.\n\nC. Incorrect. The proportions are 80% and 50%, which are not equal.\n\nD. Correct. The counts are 12 and 20, while the proportions are 80% and 50%. Thus Q has more successful candidates in total, and P has the higher success proportion.",
+    "difficulty": "medium",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Distinguish a larger count from a larger proportion when sample sizes differ",
+    "optionRationales": [
+      "P has the higher passing proportion, but its passing count of 12 is smaller than Q's 20.",
+      "Q has the larger passing count, but its passing proportion is 20/40=50%, below P's 12/15=80%.",
+      "The proportions are 80% and 50%, which are not equal.",
+      "The counts are 12 and 20, while the proportions are 80% and 50%. Thus Q has more successful candidates in total, and P has the higher success proportion."
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:reasoning-practice-002-012",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "text": "A code represents A by 0, B by 10, and C by 11. Read the digits from left to right and decode each complete symbol, without skipping digits. What does the code 10110 represent?",
+    "options": [
+      "BAC",
+      "BCA",
+      "CBA",
+      "CAB"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. BAC would have the code 10 0 11, which is 10011, not 10110.\n\nB. Correct. Read 10 as B, then 11 as C, and the final 0 as A. Joining the symbols gives BCA.\n\nC. Incorrect. CBA would have the code 11 10 0, or 11100. That differs from 10110.\n\nD. Incorrect. CAB would have the code 11 0 10, or 11010. The given code starts with 10.",
+    "difficulty": "medium",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Parse a variable-length prefix code without losing the boundaries between symbols",
+    "optionRationales": [
+      "BAC would have the code 10 0 11, which is 10011, not 10110.",
+      "Read 10 as B, then 11 as C, and the final 0 as A. Joining the symbols gives BCA.",
+      "CBA would have the code 11 10 0, or 11100. That differs from 10110.",
+      "CAB would have the code 11 0 10, or 11010. The given code starts with 10."
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:reasoning-practice-002-013",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "text": "Five identical red counters are placed in a line. Three identical blue counters must be inserted, with no two blue counters next to each other. How many different final colour sequences are possible?",
+    "options": [
+      "10",
+      "60",
+      "30",
+      "20"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Ten is too few. There are six available gaps, not five, because both ends of the red row are available.\n\nB. Incorrect. Sixty would count each of the 20 possible sets of three gaps three times. Identical blue counters do not create new sequences merely by relabelling them.\n\nC. Incorrect. Thirty counts ordered selections of two of the six gaps but does not directly count the required three-gap selections.\n\nD. Correct. Five red counters create six gaps, including both ends. Choose any three distinct gaps for the blue counters. The number is 6×5×4/(3×2×1)=20.",
+    "difficulty": "medium",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Count placements of identical items in distinct gaps under a no-adjacency rule",
+    "optionRationales": [
+      "Ten is too few. There are six available gaps, not five, because both ends of the red row are available.",
+      "Sixty would count each of the 20 possible sets of three gaps three times. Identical blue counters do not create new sequences merely by relabelling them.",
+      "Thirty counts ordered selections of two of the six gaps but does not directly count the required three-gap selections.",
+      "Five red counters create six gaps, including both ends. Choose any three distinct gaps for the blue counters. The number is 6×5×4/(3×2×1)=20."
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:reasoning-practice-002-014",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "text": "A path drawing shows straight paths A–B and C–D crossing at P. At P, one passes over the other on a bridge; walkers cannot change paths there. The drawing also contains paths B–E and D–E at marked junctions. All paths allow travel in both directions, and there are no other connections. Which listed route legally connects A to C?",
+    "options": [
+      "A→P→C",
+      "A→B→P→C",
+      "A→B→E→D→C",
+      "A→P→D→C"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. P is a bridge crossing, not a junction where someone can switch from A–B to C–D.\n\nB. Incorrect. Returning from B to P still leaves the walker on path A–B. Switching to C–D at P remains impossible.\n\nC. Correct. Travel along A–B, change to B–E at B, then follow E–D and D–C. Every transfer occurs at a connected endpoint.\n\nD. Incorrect. A→P→D attempts to change from A–B to C–D at the nonconnecting bridge. That transfer is not allowed.",
+    "difficulty": "medium",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Distinguish a graphical crossover from a traversable junction in a labelled path map",
+    "optionRationales": [
+      "P is a bridge crossing, not a junction where someone can switch from A–B to C–D.",
+      "Returning from B to P still leaves the walker on path A–B. Switching to C–D at P remains impossible.",
+      "Travel along A–B, change to B–E at B, then follow E–D and D–C. Every transfer occurs at a connected endpoint.",
+      "A→P→D attempts to change from A–B to C–D at the nonconnecting bridge. That transfer is not allowed."
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:reasoning-practice-002-015",
+    "chapterId": "reasoning-logical",
+    "topicId": "critical-thinking",
+    "text": "Two rectangular storage boxes have the same exterior width. A clerk concludes that they must have the same usable storage capacity. Which statement best identifies the missing information in that reasoning?",
+    "options": [
+      "The boxes may have different interior lengths, heights or wall thicknesses.",
+      "Both boxes are rectangular, so their capacities are necessarily identical.",
+      "Their labels must be printed in the same font before capacities can be compared.",
+      "The boxes must have been bought on the same day."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Equal exterior widths do not determine the full usable interior dimensions. Different lengths, heights or wall thicknesses can produce different capacities.\n\nB. Incorrect. A rectangular shape describes the general form, not the size of its usable interior.\n\nC. Incorrect. The label font has no bearing on the dimensions or volume inside a box.\n\nD. Incorrect. The purchase date does not determine the inside dimensions or capacity.",
+    "difficulty": "easy",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Identify the flaw in judging an internal property solely from similar external appearance",
+    "optionRationales": [
+      "Equal exterior widths do not determine the full usable interior dimensions. Different lengths, heights or wall thicknesses can produce different capacities.",
+      "A rectangular shape describes the general form, not the size of its usable interior.",
+      "The label font has no bearing on the dimensions or volume inside a box.",
+      "The purchase date does not determine the inside dimensions or capacity."
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:reasoning-practice-002-016",
+    "chapterId": "reasoning-logical",
+    "topicId": "social-intelligence",
+    "text": "You are asked to score competing proposals for a student event. One proposal was written by a close friend, who asks you to give it extra points. What is the fairest response?",
+    "options": [
+      "Give the friend extra points as long as nobody notices.",
+      "Disclose the relationship, refuse special treatment and follow the agreed impartial review process.",
+      "Decline to score any other proposal until the friend withdraws.",
+      "Score the friend's proposal lower to prove you are impartial."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Giving secret preference undermines the fair scoring process.\n\nB. Correct. Disclosing the relationship allows the group to manage the conflict appropriately. Refusing special treatment and following agreed criteria protects fairness.\n\nC. Incorrect. Demanding withdrawal of the proposal is unnecessary when a fair process can address the conflict.\n\nD. Incorrect. Marking a friend's work unfairly low is still bias, not impartial assessment.",
+    "difficulty": "medium",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Recognise and disclose a personal conflict of interest in group evaluation",
+    "optionRationales": [
+      "Giving secret preference undermines the fair scoring process.",
+      "Disclosing the relationship allows the group to manage the conflict appropriately. Refusing special treatment and following agreed criteria protects fairness.",
+      "Demanding withdrawal of the proposal is unnecessary when a fair process can address the conflict.",
+      "Marking a friend's work unfairly low is still bias, not impartial assessment."
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:reasoning-practice-002-017",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "text": "Five meetings require separate rooms while they are in progress. The bookings are A 09:00–10:00, B 09:30–11:00, C 10:00–10:30, D 10:15–11:30 and E 11:00–12:00. A room can be reused immediately after a meeting ends. What is the minimum number of rooms needed?",
+    "options": [
+      "2",
+      "5",
+      "4",
+      "3"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. From 10:15 to 10:30, meetings B, C and D are in progress together. Two rooms cannot hold all three.\n\nB. Incorrect. Each meeting could have its own room, but rooms can be reused and only three are necessary.\n\nC. Incorrect. No four meetings overlap at the same time, and the three-room assignment satisfies every booking.\n\nD. Correct. At least three rooms are required when B, C and D overlap. Three suffice: one room for A then C then E, another for B, and the third for D.",
+    "difficulty": "difficult",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Minimise rooms for overlapping bookings by identifying peak simultaneous occupancy",
+    "optionRationales": [
+      "From 10:15 to 10:30, meetings B, C and D are in progress together. Two rooms cannot hold all three.",
+      "Each meeting could have its own room, but rooms can be reused and only three are necessary.",
+      "No four meetings overlap at the same time, and the three-room assignment satisfies every booking.",
+      "At least three rooms are required when B, C and D overlap. Three suffice: one room for A then C then E, another for B, and the third for D."
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:reasoning-practice-002-018",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "text": "On a 4×4 grid, rows and columns are numbered 1–4. Start at (1,1) and finish at (4,4). Each step must move one cell right or one cell down. Cells (1,2), (2,3) and (3,1) are blocked. A turn means changing from right to down or down to right between consecutive steps. What is the smallest possible number of turns?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The first move must be down because (1,2) is blocked. Then right is forced because (3,1) is blocked. The cell (2,3) is blocked, forcing the next move down. The walker still has to move right later, so at least three changes of direction are required.\n\nB. Correct. The blockages force the first three moves down, right, down. The walker must move right again later to reach column 4. One valid route is down, right, down, down, right, right, with exactly three changes: D→R, R→D and D→R. No route can use fewer.\n\nC. Incorrect. One valid route has four turns, but the route down, right, down, down, right, right uses only three.\n\nD. Incorrect. The alternating route down, right, down, right, down, right has five turns, but it is not minimal.",
+    "difficulty": "difficult",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Minimise direction changes on a blocked grid among right/down paths",
+    "optionRationales": [
+      "The first move must be down because (1,2) is blocked. Then right is forced because (3,1) is blocked. The cell (2,3) is blocked, forcing the next move down. The walker still has to move right later, so at least three changes of direction are required.",
+      "The blockages force the first three moves down, right, down. The walker must move right again later to reach column 4. One valid route is down, right, down, down, right, right, with exactly three changes: D→R, R→D and D→R. No route can use fewer.",
+      "One valid route has four turns, but the route down, right, down, down, right, right uses only three.",
+      "The alternating route down, right, down, right, down, right has five turns, but it is not minimal."
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:reasoning-practice-002-019",
+    "chapterId": "reasoning-logical",
+    "topicId": "arithmetical-reasoning",
+    "text": "Six objects A, B, C, D, E and F have positive weights. A+B balances C+D on a balance scale, and B+E balances D+F. Object C is heavier than A. Which weight comparison must follow?",
+    "options": [
+      "F is heavier than E.",
+      "E and F have equal weights.",
+      "The weights of E and F cannot be compared.",
+      "E is heavier than F."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. From the first balance, B−D=C−A>0. From the second, F−E=B−D. Hence F−E is positive and F is heavier than E.\n\nB. Incorrect. B exceeds D, so equal weights E and F would make the second balance unequal.\n\nC. Incorrect. The two balance equalities and C>A give a definite comparison through the positive difference B−D.\n\nD. Incorrect. Since C>A and A+B=C+D, it follows that B>D. For B+E to equal D+F, F must make up for the smaller D, so E cannot be heavier.",
+    "difficulty": "difficult",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Combine two balance equalities to infer the order of unknown positive weights",
+    "optionRationales": [
+      "From the first balance, B−D=C−A>0. From the second, F−E=B−D. Hence F−E is positive and F is heavier than E.",
+      "B exceeds D, so equal weights E and F would make the second balance unequal.",
+      "The two balance equalities and C>A give a definite comparison through the positive difference B−D.",
+      "Since C>A and A+B=C+D, it follows that B>D. For B+E to equal D+F, F must make up for the smaller D, so E cannot be heavier."
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:reasoning-practice-002-020",
+    "chapterId": "reasoning-logical",
+    "topicId": "decision-making",
+    "text": "Five applicants A–E are to be assigned to five different interview booths numbered 1–5. Each booth can receive at most one applicant, and each applicant at most one booth. Applicants A, B and C are eligible only for booths 1 or 2. Applicant D is eligible for booths 2, 3 or 4. Applicant E is eligible for booths 3, 4 or 5. What is the maximum number who can be assigned?",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "2"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. More than three can be assigned: two from A/B/C plus D plus E.\n\nB. Incorrect. Assigning all five would require placing three of A, B and C into only two booths, which is impossible under the one-applicant rule.\n\nC. Correct. At most two of A, B and C can be assigned because they share only booths 1 and 2. D and E can both be assigned as well, so at most four in total. For example, A→1, B→2, D→3 and E→4 achieves four.\n\nD. Incorrect. Two is the limit for the first group of applicants only. D and E can use other eligible booths as well.",
+    "difficulty": "difficult",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Maximise distinct eligible assignments with a shared-capacity bottleneck",
+    "optionRationales": [
+      "More than three can be assigned: two from A/B/C plus D plus E.",
+      "Assigning all five would require placing three of A, B and C into only two booths, which is impossible under the one-applicant rule.",
+      "At most two of A, B and C can be assigned because they share only booths 1 and 2. D and E can both be assigned as well, so at most four in total. For example, A→1, B→2, D→3 and E→4 achieves four.",
+      "Two is the limit for the first group of applicants only. D and E can use other eligible booths as well."
+    ],
+    "purpose": "practice"
+  }
+]

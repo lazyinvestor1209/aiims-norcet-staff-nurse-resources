@@ -1,0 +1,662 @@
+[
+  {
+    "id": "ssc:arith-p01-001",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Ratio of reciprocals",
+    "difficulty": "easy",
+    "text": "Two positive numbers are in the ratio 4:9. What is the ratio of their reciprocals?",
+    "options": [
+      "4:9",
+      "16:81",
+      "9:4",
+      "13:9"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This leaves the original ratio unchanged; taking reciprocals reverses it.\n\nB. Incorrect. This is the ratio of the squares, not of the reciprocals.\n\nC. Correct. Write the numbers as 4k and 9k. Their reciprocals are 1/(4k) and 1/(9k). Multiply both by 36k to obtain 9:4.\n\nD. Incorrect. Adding 4 and 9 does not find the reciprocal ratio.",
+    "optionRationales": [
+      "This leaves the original ratio unchanged; taking reciprocals reverses it.",
+      "This is the ratio of the squares, not of the reciprocals.",
+      "Write the numbers as 4k and 9k. Their reciprocals are 1/(4k) and 1/(9k). Multiply both by 36k to obtain 9:4.",
+      "Adding 4 and 9 does not find the reciprocal ratio."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Calculation and key verification in this Evidence record."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1",
+      "cgl-2026-tier2-paper1-session1",
+      "chsl-2026-tier2-session1"
+    ]
+  },
+  {
+    "id": "ssc:arith-p01-002",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Mean proportional",
+    "difficulty": "easy",
+    "text": "Which positive number x makes 9:x equal to x:25?",
+    "options": [
+      "15",
+      "16",
+      "225",
+      "17"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Cross-multiplying gives x² = 9 × 25 = 225. The positive square root is 15.\n\nB. Incorrect. 16² is 256, not 225.\n\nC. Incorrect. 225 equals x². The question asks for x, so take its positive square root.\n\nD. Incorrect. 17 is the arithmetic average of 9 and 25; it does not make the two ratios equal.",
+    "optionRationales": [
+      "Cross-multiplying gives x² = 9 × 25 = 225. The positive square root is 15.",
+      "16² is 256, not 225.",
+      "225 equals x². The question asks for x, so take its positive square root.",
+      "17 is the arithmetic average of 9 and 25; it does not make the two ratios equal."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Calculation and key verification in this Evidence record."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1",
+      "cgl-2026-tier2-paper1-session1",
+      "chsl-2026-tier2-session1"
+    ]
+  },
+  {
+    "id": "ssc:arith-p01-003",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Ratio of fractions",
+    "difficulty": "easy",
+    "text": "Express (7/12):(5/18) in its simplest whole-number form.",
+    "options": [
+      "10:21",
+      "7:5",
+      "14:15",
+      "21:10"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This reverses the required order of the two fractions.\n\nB. Incorrect. Comparing only the numerators ignores the different denominators.\n\nC. Incorrect. The common denominator 36 gives numerators 21 and 10, not 14 and 15.\n\nD. Correct. The least common multiple of 12 and 18 is 36. Multiplying both fractions by 36 gives 21 and 10, which have no common factor other than 1.",
+    "optionRationales": [
+      "This reverses the required order of the two fractions.",
+      "Comparing only the numerators ignores the different denominators.",
+      "The common denominator 36 gives numerators 21 and 10, not 14 and 15.",
+      "The least common multiple of 12 and 18 is 36. Multiplying both fractions by 36 gives 21 and 10, which have no common factor other than 1."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Calculation and key verification in this Evidence record."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1",
+      "cgl-2026-tier2-paper1-session1",
+      "chsl-2026-tier2-session1"
+    ]
+  },
+  {
+    "id": "ssc:arith-p01-004",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Comparing two ratios",
+    "difficulty": "easy",
+    "text": "Which of the following ratios represents the largest fraction: 5:7, 7:10, 3:5 or 2:3?",
+    "options": [
+      "7:10",
+      "5:7",
+      "3:5",
+      "2:3"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 7/10 is 0.7, which is less than 5/7.\n\nB. Correct. Convert or cross-multiply. 5/7 ≈ 0.7143, compared with 7/10 = 0.7, 3/5 = 0.6 and 2/3 ≈ 0.6667. Thus 5:7 is largest.\n\nC. Incorrect. 3/5 is 0.6, below 5/7.\n\nD. Incorrect. 2/3 is about 0.6667, below 5/7.",
+    "optionRationales": [
+      "7/10 is 0.7, which is less than 5/7.",
+      "Convert or cross-multiply. 5/7 ≈ 0.7143, compared with 7/10 = 0.7, 3/5 = 0.6 and 2/3 ≈ 0.6667. Thus 5:7 is largest.",
+      "3/5 is 0.6, below 5/7.",
+      "2/3 is about 0.6667, below 5/7."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Calculation and key verification in this Evidence record."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1",
+      "cgl-2026-tier2-paper1-session1",
+      "chsl-2026-tier2-session1"
+    ]
+  },
+  {
+    "id": "ssc:arith-p01-005",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Percentage measurement error",
+    "difficulty": "easy",
+    "text": "A parcel's true mass is 800 g, but a faulty scale reads 864 g. What is the percentage error relative to the true mass?",
+    "options": [
+      "64%",
+      "108%",
+      "7.41%",
+      "8%"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 64 is the error in grams, not a percentage.\n\nB. Incorrect. 108% is the faulty reading expressed as a percentage of the true mass, not the error.\n\nC. Incorrect. This divides the error by the faulty reading, not the true mass specified.\n\nD. Correct. The error is 864 − 800 = 64 g. Relative to the true mass, percentage error = 64 ÷ 800 × 100 = 8%.",
+    "optionRationales": [
+      "64 is the error in grams, not a percentage.",
+      "108% is the faulty reading expressed as a percentage of the true mass, not the error.",
+      "This divides the error by the faulty reading, not the true mass specified.",
+      "The error is 864 − 800 = 64 g. Relative to the true mass, percentage error = 64 ÷ 800 × 100 = 8%."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Calculation and key verification in this Evidence record."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1",
+      "cgl-2026-tier2-paper1-session1",
+      "chsl-2026-tier2-session1"
+    ]
+  },
+  {
+    "id": "ssc:arith-p01-006",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Decimal to percentage",
+    "difficulty": "easy",
+    "text": "Convert the decimal 0.006 to a percentage.",
+    "options": [
+      "60%",
+      "6%",
+      "0.6%",
+      "0.06%"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This multiplies by 10,000 rather than 100.\n\nB. Incorrect. This moves the decimal three places, multiplying by 1,000 instead of 100.\n\nC. Correct. Multiply a decimal by 100 to express it as a percentage: 0.006 × 100 = 0.6%.\n\nD. Incorrect. This moves the decimal one place, multiplying by 10.",
+    "optionRationales": [
+      "This multiplies by 10,000 rather than 100.",
+      "This moves the decimal three places, multiplying by 1,000 instead of 100.",
+      "Multiply a decimal by 100 to express it as a percentage: 0.006 × 100 = 0.6%.",
+      "This moves the decimal one place, multiplying by 10."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Calculation and key verification in this Evidence record."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1",
+      "cgl-2026-tier2-paper1-session1",
+      "chsl-2026-tier2-session1"
+    ]
+  },
+  {
+    "id": "ssc:arith-p01-007",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Profit margin measured on selling price",
+    "difficulty": "easy",
+    "text": "A seller earns ₹900 gross profit from a sale worth ₹3,600. What percentage of the selling price is the gross profit?",
+    "options": [
+      "33⅓%",
+      "25%",
+      "75%",
+      "20%"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 33⅓% uses the cost price (₹2,700) instead of the selling price.\n\nB. Correct. The question defines the denominator as selling price. 900 ÷ 3,600 × 100 = 25%.\n\nC. Incorrect. 75% is the cost share of selling price (₹2,700 ÷ ₹3,600), not the profit share.\n\nD. Incorrect. 20% would correspond to a ₹720 profit on a ₹3,600 sale.",
+    "optionRationales": [
+      "33⅓% uses the cost price (₹2,700) instead of the selling price.",
+      "The question defines the denominator as selling price. 900 ÷ 3,600 × 100 = 25%.",
+      "75% is the cost share of selling price (₹2,700 ÷ ₹3,600), not the profit share.",
+      "20% would correspond to a ₹720 profit on a ₹3,600 sale."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Calculation and key verification in this Evidence record."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1",
+      "cgl-2026-tier2-paper1-session1",
+      "chsl-2026-tier2-session1"
+    ]
+  },
+  {
+    "id": "ssc:arith-p01-008",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Effective discount from free units",
+    "difficulty": "easy",
+    "text": "A shop offers five identical pens for the price of four, with no other charges. What is the effective percentage discount on the normal total price of five pens?",
+    "options": [
+      "20%",
+      "80%",
+      "5%",
+      "25%"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. With normal price p per pen, five cost 5p but the customer pays 4p. Saving p on 5p gives p/5p × 100 = 20%.\n\nB. Incorrect. 80% is the fraction of the normal price actually paid, not the discount.\n\nC. Incorrect. The offer includes a free pen, not a discount of 5% merely because there are five pens.\n\nD. Incorrect. 25% compares the saving with the amount paid (four pens), not the normal five-pen total.",
+    "optionRationales": [
+      "With normal price p per pen, five cost 5p but the customer pays 4p. Saving p on 5p gives p/5p × 100 = 20%.",
+      "80% is the fraction of the normal price actually paid, not the discount.",
+      "The offer includes a free pen, not a discount of 5% merely because there are five pens.",
+      "25% compares the saving with the amount paid (four pens), not the normal five-pen total."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Calculation and key verification in this Evidence record."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1",
+      "cgl-2026-tier2-paper1-session1",
+      "chsl-2026-tier2-session1"
+    ]
+  },
+  {
+    "id": "ssc:arith-p01-009",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Proportional equality from percentage statements",
+    "difficulty": "medium",
+    "text": "If 35% of P equals 56% of Q, what is P:Q, where P and Q are positive?",
+    "options": [
+      "21:20",
+      "8:5",
+      "5:8",
+      "7:11"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 21:20 does not satisfy 35P = 56Q.\n\nB. Correct. 35P/100 = 56Q/100, so P/Q = 56/35 = 8/5. The larger percentage is applied to the smaller quantity.\n\nC. Incorrect. This reverses P and Q. Substituting this ratio does not make the percentages equal.\n\nD. Incorrect. 35:56 simplifies to 5:8, not 7:11, and it is also the reverse of the needed ratio.",
+    "optionRationales": [
+      "21:20 does not satisfy 35P = 56Q.",
+      "35P/100 = 56Q/100, so P/Q = 56/35 = 8/5. The larger percentage is applied to the smaller quantity.",
+      "This reverses P and Q. Substituting this ratio does not make the percentages equal.",
+      "35:56 simplifies to 5:8, not 7:11, and it is also the reverse of the needed ratio."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Calculation and key verification in this Evidence record."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1",
+      "cgl-2026-tier2-paper1-session1",
+      "chsl-2026-tier2-session1"
+    ]
+  },
+  {
+    "id": "ssc:arith-p01-010",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Differential changes in a ratio",
+    "difficulty": "medium",
+    "text": "Two monthly budgets are initially in the ratio 8:9. The first increases by 12.5%, while the second decreases by 20%. What is their new ratio?",
+    "options": [
+      "9:8",
+      "4:5",
+      "8:9",
+      "5:4"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This uses 8 as the second new budget unit value, but the second budget is 9 × 0.8 = 7.2, so the ratio is 9:7.2.\n\nB. Incorrect. 4:5 reverses the final first-to-second order.\n\nC. Incorrect. The two budgets change by different factors, so the ratio is not preserved.\n\nD. Correct. Use 8 and 9 as starting units. The new values are 8 × 1.125 = 9 and 9 × 0.8 = 7.2. Thus 9:7.2 = 90:72 = 5:4.",
+    "optionRationales": [
+      "This uses 8 as the second new budget unit value, but the second budget is 9 × 0.8 = 7.2, so the ratio is 9:7.2.",
+      "4:5 reverses the final first-to-second order.",
+      "The two budgets change by different factors, so the ratio is not preserved.",
+      "Use 8 and 9 as starting units. The new values are 8 × 1.125 = 9 and 9 × 0.8 = 7.2. Thus 9:7.2 = 90:72 = 5:4."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Calculation and key verification in this Evidence record."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1",
+      "cgl-2026-tier2-paper1-session1",
+      "chsl-2026-tier2-session1"
+    ]
+  },
+  {
+    "id": "ssc:arith-p01-011",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Gross selling price after commission",
+    "difficulty": "medium",
+    "text": "An online seller's total cost of an item is ₹800. A marketplace deducts commission equal to 5% of the selling price. What gross selling price gives the seller a net profit of ₹150, assuming no other charges?",
+    "options": [
+      "₹1,000",
+      "₹997.50",
+      "₹990",
+      "₹950"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The seller needs ₹800 + ₹150 = ₹950 after commission. If gross selling price is S, net received is 0.95S. So S = 950 ÷ 0.95 = ₹1,000.\n\nB. Incorrect. Adding 5% of ₹950 gives ₹997.50, but commission is based on the actual gross selling price, not the desired net.\n\nC. Incorrect. ₹990 after a 5% deduction yields ₹940.50, leaving net profit ₹140.50.\n\nD. Incorrect. ₹950 ignores the marketplace deduction, leaving only ₹902.50 received.",
+    "optionRationales": [
+      "The seller needs ₹800 + ₹150 = ₹950 after commission. If gross selling price is S, net received is 0.95S. So S = 950 ÷ 0.95 = ₹1,000.",
+      "Adding 5% of ₹950 gives ₹997.50, but commission is based on the actual gross selling price, not the desired net.",
+      "₹990 after a 5% deduction yields ₹940.50, leaving net profit ₹140.50.",
+      "₹950 ignores the marketplace deduction, leaving only ₹902.50 received."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Calculation and key verification in this Evidence record."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1",
+      "cgl-2026-tier2-paper1-session1",
+      "chsl-2026-tier2-session1"
+    ]
+  },
+  {
+    "id": "ssc:arith-p01-012",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Weighted profit on different costs",
+    "difficulty": "medium",
+    "text": "A trader buys one article for ₹700 and another for ₹300. The first earns 20% profit and the second makes a 10% loss. What is the overall profit percentage on total cost?",
+    "options": [
+      "30%",
+      "5%",
+      "11%",
+      "10%"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Adding 20 and 10 ignores the loss sign and cost weights.\n\nB. Incorrect. 5% is the unweighted average of +20% and −10%, which ignores different cost prices.\n\nC. Correct. Gain = ₹700 × 20% = ₹140. Loss = ₹300 × 10% = ₹30. Net profit is ₹110 on total cost ₹1,000, giving 11%.\n\nD. Incorrect. 10% is the difference between the two rates, not the rate on combined cost.",
+    "optionRationales": [
+      "Adding 20 and 10 ignores the loss sign and cost weights.",
+      "5% is the unweighted average of +20% and −10%, which ignores different cost prices.",
+      "Gain = ₹700 × 20% = ₹140. Loss = ₹300 × 10% = ₹30. Net profit is ₹110 on total cost ₹1,000, giving 11%.",
+      "10% is the difference between the two rates, not the rate on combined cost."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Calculation and key verification in this Evidence record."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1",
+      "cgl-2026-tier2-paper1-session1",
+      "chsl-2026-tier2-session1"
+    ]
+  },
+  {
+    "id": "ssc:arith-p01-013",
+    "chapterId": "quant-arithmetic",
+    "topicId": "partnership",
+    "objective": "Guaranteed profit share adjustment",
+    "difficulty": "medium",
+    "text": "A and B initially share a partnership's ₹32,000 profit in the ratio 5:3. Their agreement guarantees B at least ₹15,000, with A making up any shortfall from A's own share. What is A's final share?",
+    "options": [
+      "₹20,000",
+      "₹12,000",
+      "₹15,000",
+      "₹17,000"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. ₹20,000 is A's original share before funding the guarantee.\n\nB. Incorrect. ₹12,000 is B's unadjusted share, not A's final amount.\n\nC. Incorrect. ₹15,000 is B's guaranteed amount; it leaves ₹17,000 for A.\n\nD. Correct. Before adjustment, A gets 5/8 × ₹32,000 = ₹20,000 and B gets ₹12,000. B needs ₹3,000 extra. A's final share is ₹20,000 − ₹3,000 = ₹17,000.",
+    "optionRationales": [
+      "₹20,000 is A's original share before funding the guarantee.",
+      "₹12,000 is B's unadjusted share, not A's final amount.",
+      "₹15,000 is B's guaranteed amount; it leaves ₹17,000 for A.",
+      "Before adjustment, A gets 5/8 × ₹32,000 = ₹20,000 and B gets ₹12,000. B needs ₹3,000 extra. A's final share is ₹20,000 − ₹3,000 = ₹17,000."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Calculation and key verification in this Evidence record."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1",
+      "cgl-2026-tier2-paper1-session1",
+      "chsl-2026-tier2-session1"
+    ]
+  },
+  {
+    "id": "ssc:arith-p01-014",
+    "chapterId": "quant-arithmetic",
+    "topicId": "mixture-alligation",
+    "objective": "Finding an unknown ingredient concentration from a target mixture",
+    "difficulty": "medium",
+    "text": "A 12 L solution containing 25% concentrate is mixed with 8 L of another solution of unknown concentration. The resulting 20 L mixture contains 37% concentrate. What is the concentration of the second solution, assuming volumes add?",
+    "options": [
+      "55%",
+      "50%",
+      "92.5%",
+      "43%"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The first 12 L contains 12 × 25% = 3 L of concentrate. Final 20 L at 37% contains 7.4 L, so the second 8 L contributes 7.4 − 3 = 4.4 L. Its concentration is 4.4/8 × 100 = 55%.\n\nB. Incorrect. 50% would contribute 4 L, giving a final 7/20 = 35%, not 37%.\n\nC. Incorrect. 92.5% comes from dividing all 7.4 L of final concentrate by the second 8 L. It wrongly counts concentrate already present in the first solution.\n\nD. Incorrect. 43% is not the concentration that supplies the required 4.4 L in 8 L; it supplies only 3.44 L.",
+    "optionRationales": [
+      "The first 12 L contains 12 × 25% = 3 L of concentrate. Final 20 L at 37% contains 7.4 L, so the second 8 L contributes 7.4 − 3 = 4.4 L. Its concentration is 4.4/8 × 100 = 55%.",
+      "50% would contribute 4 L, giving a final 7/20 = 35%, not 37%.",
+      "92.5% comes from dividing all 7.4 L of final concentrate by the second 8 L. It wrongly counts concentrate already present in the first solution.",
+      "43% is not the concentration that supplies the required 4.4 L in 8 L; it supplies only 3.44 L."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Calculation and key verification in this Evidence record."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1",
+      "cgl-2026-tier2-paper1-session1",
+      "chsl-2026-tier2-session1"
+    ]
+  },
+  {
+    "id": "ssc:arith-p01-015",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Net maturity amount with interest-only deduction",
+    "difficulty": "medium",
+    "text": "A deposit of ₹25,000 earns simple interest at 8% per year for 3 years. At maturity, 10% of the earned interest is deducted as a stated charge, with no deduction from principal. What total amount does the depositor receive?",
+    "options": [
+      "₹30,750",
+      "₹31,000",
+      "₹30,400",
+      "₹27,900"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This subtracts 1% of the principal (₹250) from the gross amount. The stated charge is 10% of the earned interest (₹600).\n\nB. Incorrect. ₹31,000 is the maturity amount before the stated deduction.\n\nC. Correct. Simple interest = ₹25,000 × 8 × 3/100 = ₹6,000. The deduction is ₹600, leaving ₹5,400 interest. Add principal to receive ₹30,400.\n\nD. Incorrect. ₹27,900 deducts 10% of the entire ₹31,000 rather than only interest.",
+    "optionRationales": [
+      "This subtracts 1% of the principal (₹250) from the gross amount. The stated charge is 10% of the earned interest (₹600).",
+      "₹31,000 is the maturity amount before the stated deduction.",
+      "Simple interest = ₹25,000 × 8 × 3/100 = ₹6,000. The deduction is ₹600, leaving ₹5,400 interest. Add principal to receive ₹30,400.",
+      "₹27,900 deducts 10% of the entire ₹31,000 rather than only interest."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Calculation and key verification in this Evidence record."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1",
+      "cgl-2026-tier2-paper1-session1",
+      "chsl-2026-tier2-session1"
+    ]
+  },
+  {
+    "id": "ssc:arith-p01-016",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Inverse-square proportion",
+    "difficulty": "medium",
+    "text": "A positive variable y is inversely proportional to the square of x. If y = 72 when x = 2, what is y when x = 6?",
+    "options": [
+      "24",
+      "8",
+      "216",
+      "648"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 24 would apply simple inverse proportion, dividing by 3 instead of by 3².\n\nB. Correct. Inverse-square proportion means yx² is constant. Initially 72 × 2² = 288. At x = 6, y = 288/36 = 8.\n\nC. Incorrect. 216 applies direct linear proportion, multiplying by 3.\n\nD. Incorrect. 648 applies direct square proportion, multiplying by 3², rather than inverse square proportion.",
+    "optionRationales": [
+      "24 would apply simple inverse proportion, dividing by 3 instead of by 3².",
+      "Inverse-square proportion means yx² is constant. Initially 72 × 2² = 288. At x = 6, y = 288/36 = 8.",
+      "216 applies direct linear proportion, multiplying by 3.",
+      "648 applies direct square proportion, multiplying by 3², rather than inverse square proportion."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Calculation and key verification in this Evidence record."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1",
+      "cgl-2026-tier2-paper1-session1",
+      "chsl-2026-tier2-session1"
+    ]
+  },
+  {
+    "id": "ssc:arith-p01-017",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Break-even quantity between two suppliers",
+    "difficulty": "difficult",
+    "text": "Two suppliers sell identical notebooks. Supplier A charges ₹96 per notebook plus ₹120 delivery per order. Supplier B charges ₹90 per notebook plus ₹300 delivery per order. What is the smallest positive whole number of notebooks for which Supplier B is strictly cheaper?",
+    "options": [
+      "29",
+      "32",
+      "31",
+      "30"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. For 29, B costs ₹2,910 and A costs ₹2,904; B is still more expensive.\n\nB. Incorrect. 32 also makes B cheaper, but 31 is already sufficient and is smaller.\n\nC. Correct. For n notebooks, A costs 96n+120 and B costs 90n+300. Require 90n+300 < 96n+120, so 180 < 6n, hence n>30. The smallest whole number is 31.\n\nD. Incorrect. At n=30 both total costs are ₹3,000. The question requires strictly cheaper.",
+    "optionRationales": [
+      "For 29, B costs ₹2,910 and A costs ₹2,904; B is still more expensive.",
+      "32 also makes B cheaper, but 31 is already sufficient and is smaller.",
+      "For n notebooks, A costs 96n+120 and B costs 90n+300. Require 90n+300 < 96n+120, so 180 < 6n, hence n>30. The smallest whole number is 31.",
+      "At n=30 both total costs are ₹3,000. The question requires strictly cheaper."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Calculation and key verification in this Evidence record."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1",
+      "cgl-2026-tier2-paper1-session1",
+      "chsl-2026-tier2-session1"
+    ]
+  },
+  {
+    "id": "ssc:arith-p01-018",
+    "chapterId": "quant-arithmetic",
+    "topicId": "mixture-alligation",
+    "objective": "Sequential transfer between two mixtures",
+    "difficulty": "difficult",
+    "text": "Vessel A contains 40 L of a 60% concentrate solution. Vessel B contains 30 L of a 20% solution of the same concentrate. First, 10 L of A is transferred into B and B is mixed thoroughly. Then 10 L of this new mixture in B is transferred back into A and A is mixed. What is the final concentrate percentage in A? Assume volumes add.",
+    "options": [
+      "52.5%",
+      "50%",
+      "60%",
+      "45%"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. A starts with 24 L concentrate. Transferring 10 L removes 6 L, leaving 18 L in 30 L. B starts with 6 L concentrate and receives 6 L, so its new 40 L has 12 L concentrate (30%). The 10 L returned contains 3 L concentrate. A ends with 21 L concentrate in 40 L total = 52.5%.\n\nB. Incorrect. 50% is not obtained by tracking concentrate in each transfer; final concentrate is 21 L, not 20 L.\n\nC. Incorrect. A loses more concentrate than it receives back, so its concentration is not unchanged at 60%.\n\nD. Incorrect. 45% is the 18 L initially remaining after the first transfer expressed over the final 40 L, omitting concentrate returned from B.",
+    "optionRationales": [
+      "A starts with 24 L concentrate. Transferring 10 L removes 6 L, leaving 18 L in 30 L. B starts with 6 L concentrate and receives 6 L, so its new 40 L has 12 L concentrate (30%). The 10 L returned contains 3 L concentrate. A ends with 21 L concentrate in 40 L total = 52.5%.",
+      "50% is not obtained by tracking concentrate in each transfer; final concentrate is 21 L, not 20 L.",
+      "A loses more concentrate than it receives back, so its concentration is not unchanged at 60%.",
+      "45% is the 18 L initially remaining after the first transfer expressed over the final 40 L, omitting concentrate returned from B."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Calculation and key verification in this Evidence record."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1",
+      "cgl-2026-tier2-paper1-session1",
+      "chsl-2026-tier2-session1"
+    ]
+  },
+  {
+    "id": "ssc:arith-p01-019",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Midyear partial repayment under compound interest",
+    "difficulty": "difficult",
+    "text": "A loan of ₹20,000 is compounded half-yearly at a nominal annual rate of 10%. Immediately after the first half-year's interest is added, the borrower repays ₹6,000. No other payments or charges occur. What balance remains at the end of one year?",
+    "options": [
+      "₹16,050",
+      "₹15,435",
+      "₹15,000",
+      "₹15,750"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. ₹16,050 comes from compounding the full ₹20,000 for the year to ₹22,050 and subtracting ₹6,000 only at year-end, ignoring the midyear payment.\n\nB. Incorrect. ₹15,435 comes from subtracting ₹6,000 at the start and compounding ₹14,000 for two half-years, rather than after the first half-year.\n\nC. Incorrect. ₹15,000 is the balance immediately after the repayment; it excludes the second half-year's interest.\n\nD. Correct. The half-yearly rate is 5%. At six months the loan is ₹20,000 × 1.05 = ₹21,000. Subtract ₹6,000 to leave ₹15,000. The next six months adds 5%, so balance is ₹15,750.",
+    "optionRationales": [
+      "₹16,050 comes from compounding the full ₹20,000 for the year to ₹22,050 and subtracting ₹6,000 only at year-end, ignoring the midyear payment.",
+      "₹15,435 comes from subtracting ₹6,000 at the start and compounding ₹14,000 for two half-years, rather than after the first half-year.",
+      "₹15,000 is the balance immediately after the repayment; it excludes the second half-year's interest.",
+      "The half-yearly rate is 5%. At six months the loan is ₹20,000 × 1.05 = ₹21,000. Subtract ₹6,000 to leave ₹15,000. The next six months adds 5%, so balance is ₹15,750."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Calculation and key verification in this Evidence record."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1",
+      "cgl-2026-tier2-paper1-session1",
+      "chsl-2026-tier2-session1"
+    ]
+  },
+  {
+    "id": "ssc:arith-p01-020",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Combined markup, discount and incorrect weight",
+    "difficulty": "difficult",
+    "text": "A trader buys goods at ₹100 per kilogram. The trader sets the stated one-kilogram price 20% above cost and offers a 10% discount on that price, but actually supplies only 800 g as a kilogram. What percentage profit is earned on the true cost of the amount delivered?",
+    "options": [
+      "28%",
+      "35%",
+      "25%",
+      "8%"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. ₹28 is the actual rupee profit, not the percentage of ₹80 cost.\n\nB. Correct. Stated marked price is ₹100 × 1.20 = ₹120. After discount the customer pays ₹120 × 0.90 = ₹108. The actual cost of 800 g is ₹100 × 0.8 = ₹80. Profit is ₹28, so profit rate = 28/80 × 100 = 35%.\n\nC. Incorrect. 25% is the profit percentage from short weight if the selling price were ₹100; it ignores the actual discounted selling price of ₹108.\n\nD. Incorrect. 8% uses ₹100 as cost, as if one full kilogram had been supplied.",
+    "optionRationales": [
+      "₹28 is the actual rupee profit, not the percentage of ₹80 cost.",
+      "Stated marked price is ₹100 × 1.20 = ₹120. After discount the customer pays ₹120 × 0.90 = ₹108. The actual cost of 800 g is ₹100 × 0.8 = ₹80. Profit is ₹28, so profit rate = 28/80 × 100 = 35%.",
+      "25% is the profit percentage from short weight if the selling price were ₹100; it ignores the actual discounted selling price of ₹108.",
+      "8% uses ₹100 as cost, as if one full kilogram had been supplied."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned practice, not a previous-year question. Topic scope: SSC CGL 2026 notice p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Calculation and key verification in this Evidence record."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1",
+      "cgl-2026-tier2-paper1-session1",
+      "chsl-2026-tier2-session1"
+    ]
+  }
+]

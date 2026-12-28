@@ -4,6 +4,9 @@ on:
     branches: [main]
     paths:
       - 'deployment/cloudflare/**'
+      - 'content/ssc/**'
+      - 'deployment/ssc/**'
+      - 'website/build-site-data.py'
       - '.github/workflows/govprep-cloudflare-candidate.yml'
   workflow_dispatch:
 permissions:
@@ -19,6 +22,11 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
+      - name: Validate reviewed SSC source banks
+        run: |
+          node deployment/ssc/build-catalog.cjs
+          node deployment/ssc/build-catalog.test.cjs
+          node website/ssc-catalog.test.cjs
       - name: Offline packaging regression
         run: python3 deployment/cloudflare/test_build.py
       - name: Build complete static candidate from exact checkout

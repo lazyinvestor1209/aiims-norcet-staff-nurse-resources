@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m02-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-classification",
+    "objective": "Recognise a number that reads the same in both directions",
+    "difficulty": "easy",
+    "text": "Which number reads exactly the same from left to right and from right to left?",
+    "options": [
+      "6816",
+      "7373",
+      "9009",
+      "46265"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Reading 6816 backwards gives 6186, which differs.",
+      "Reading 7373 backwards gives 3737, so it does not stay the same.",
+      "Reading 9009 backwards still gives 9009, making it a palindrome.",
+      "Reading 46265 backwards gives 56264, which differs."
+    ],
+    "rationale": "A. Incorrect. Reading 6816 backwards gives 6186, which differs.\n\nB. Incorrect. Reading 7373 backwards gives 3737, so it does not stay the same.\n\nC. Correct. Reading 9009 backwards still gives 9009, making it a palindrome.\n\nD. Incorrect. Reading 46265 backwards gives 56264, which differs.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:cgl-t1-m02-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "indexing",
+    "objective": "Identify an error consisting only of transposing one adjacent pair",
+    "difficulty": "easy",
+    "text": "The correct reference is M7Q42. Which incorrect reference can be produced by swapping just one pair of neighbouring characters, without changing or adding any character?",
+    "options": [
+      "M7P42",
+      "M7Q24",
+      "M7Q422",
+      "Q7M42"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Q is replaced by P, not swapped with a neighbour.",
+      "Swapping the final adjacent characters 4 and 2 changes M7Q42 into M7Q24.",
+      "An extra 2 is added, so the reference becomes longer.",
+      "M and Q switch positions, but they are separated by 7 and are not neighbours."
+    ],
+    "rationale": "A. Incorrect. Q is replaced by P, not swapped with a neighbour.\n\nB. Correct. Swapping the final adjacent characters 4 and 2 changes M7Q42 into M7Q24.\n\nC. Incorrect. An extra 2 is added, so the reference becomes longer.\n\nD. Incorrect. M and Q switch positions, but they are separated by 7 and are not neighbours.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:cgl-t1-m02-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "social-intelligence",
+    "objective": "Separate directly observable behaviour from interpretation of another person's feelings",
+    "difficulty": "easy",
+    "text": "During a group discussion, Mira stopped speaking and looked down at the table. Which statement reports what was directly observed, without guessing how Mira felt?",
+    "options": [
+      "Mira stopped speaking and looked at the table.",
+      "Mira was embarrassed by the group.",
+      "Mira knew her answer was wrong.",
+      "Mira had lost interest in the discussion."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "This describes both visible actions without assuming a reason or emotion.",
+      "Embarrassment is one possible feeling, but her behaviour does not establish it.",
+      "Her thoughts cannot be known from the described behaviour alone.",
+      "Looking down and becoming quiet do not prove that she lost interest."
+    ],
+    "rationale": "A. Correct. This describes both visible actions without assuming a reason or emotion.\n\nB. Incorrect. Embarrassment is one possible feeling, but her behaviour does not establish it.\n\nC. Incorrect. Her thoughts cannot be known from the described behaviour alone.\n\nD. Incorrect. Looking down and becoming quiet do not prove that she lost interest.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:cgl-t1-m02-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "syllogism",
+    "objective": "Recognise the symmetric equivalence of a disjoint-set statement",
+    "difficulty": "easy",
+    "text": "Assume that no sealed envelopes are damaged items. Which statement has exactly the same meaning?",
+    "options": [
+      "All damaged items are sealed envelopes.",
+      "No unsealed envelopes are damaged.",
+      "No damaged items are sealed envelopes.",
+      "Some damaged items are sealed envelopes."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The original excludes overlap between sealed envelopes and damaged items, not inclusion of damaged items within sealed envelopes.",
+      "The original only concerns sealed envelopes. It tells us nothing definite about unsealed envelopes.",
+      "The two groups do not overlap. If no sealed envelope is damaged, no damaged item can be a sealed envelope either.",
+      "This would require the overlap that the original expressly excludes."
+    ],
+    "rationale": "A. Incorrect. The original excludes overlap between sealed envelopes and damaged items, not inclusion of damaged items within sealed envelopes.\n\nB. Incorrect. The original only concerns sealed envelopes. It tells us nothing definite about unsealed envelopes.\n\nC. Correct. The two groups do not overlap. If no sealed envelope is damaged, no damaged item can be a sealed envelope either.\n\nD. Incorrect. This would require the overlap that the original expressly excludes.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:cgl-t1-m02-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "objective": "Recognise a fixed-length common initial substring followed by a difference",
+    "difficulty": "easy",
+    "text": "Which pair of words begins with exactly the same first three letters but has a different fourth letter?",
+    "options": [
+      "MINT and MINTY",
+      "MINT and MIST",
+      "MINT and TINT",
+      "MINT and MIND"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "All four initial letters match; the fourth letters do not differ.",
+      "They match only their first two letters M and I. Their third letters differ.",
+      "Their first letters differ, so they do not have a common three-letter beginning.",
+      "Both start M, I, N. Their fourth letters are T and D, which are different."
+    ],
+    "rationale": "A. Incorrect. All four initial letters match; the fourth letters do not differ.\n\nB. Incorrect. They match only their first two letters M and I. Their third letters differ.\n\nC. Incorrect. Their first letters differ, so they do not have a common three-letter beginning.\n\nD. Correct. Both start M, I, N. Their fourth letters are T and D, which are different.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:cgl-t1-m02-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Count visible top faces in columns of a model with empty cells",
+    "difficulty": "easy",
+    "text": "Six vertical stack positions on a flat tray have heights, in identical unit cubes, of 0, 2, 1, 0, 3 and 2. The stacks do not overlap or overhang. Viewed directly from above, how many top square faces of cubes are visible?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Four positions are occupied. Only the top face of the highest cube in each non-empty stack is visible, giving four faces.",
+      "There are six possible stack positions, but two are empty and have no cube top.",
+      "Eight is the total number of cubes. In the overhead view, lower cubes in each stack are hidden by its highest cube.",
+      "There are only eight cubes in the entire model, so ten visible cube top faces are impossible."
+    ],
+    "rationale": "A. Correct. Four positions are occupied. Only the top face of the highest cube in each non-empty stack is visible, giving four faces.\n\nB. Incorrect. There are six possible stack positions, but two are empty and have no cube top.\n\nC. Incorrect. Eight is the total number of cubes. In the overhead view, lower cubes in each stack are hidden by its highest cube.\n\nD. Incorrect. There are only eight cubes in the entire model, so ten visible cube top faces are impossible.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:cgl-t1-m02-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Continue a sequence by adding its two immediately preceding terms",
+    "difficulty": "easy",
+    "text": "In a sequence, every term from the third onward is the sum of the preceding two terms. The sequence starts 3, 4, 7, 11, 18. What comes next?",
+    "options": [
+      "25",
+      "29",
+      "36",
+      "22"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "25 results from adding 7 to 18, skipping the immediately preceding term 11.",
+      "The two most recent terms are 11 and 18, so the next is 11+18=29.",
+      "36 is twice 18. The two preceding terms are different, so doubling only the last is not the stated rule.",
+      "22 is twice 11 and ignores the last term 18."
+    ],
+    "rationale": "A. Incorrect. 25 results from adding 7 to 18, skipping the immediately preceding term 11.\n\nB. Correct. The two most recent terms are 11 and 18, so the next is 11+18=29.\n\nC. Incorrect. 36 is twice 18. The two preceding terms are different, so doubling only the last is not the stated rule.\n\nD. Incorrect. 22 is twice 11 and ignores the last term 18.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:cgl-t1-m02-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "clock-reasoning",
+    "objective": "Differentiate hour-hand and minute-hand positions at a half hour",
+    "difficulty": "easy",
+    "text": "On an ordinary analogue clock showing exactly 6:30, which hand points exactly at the numeral 6?",
+    "options": [
+      "Both hands",
+      "Only the hour hand",
+      "Only the minute hand",
+      "Neither hand"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "At 6:30 the minute hand points exactly at 6, but the hour hand has already moved halfway toward 7.",
+      "The hour hand is between 6 and 7. It was exactly at 6 at 6:00.",
+      "The minute hand reaches 6 after 30 minutes. The hour hand moves continuously and is halfway from 6 to 7.",
+      "The minute hand does point exactly at 6 because 30 minutes is half a turn."
+    ],
+    "rationale": "A. Incorrect. At 6:30 the minute hand points exactly at 6, but the hour hand has already moved halfway toward 7.\n\nB. Incorrect. The hour hand is between 6 and 7. It was exactly at 6 at 6:00.\n\nC. Correct. The minute hand reaches 6 after 30 minutes. The hour hand moves continuously and is halfway from 6 to 7.\n\nD. Incorrect. The minute hand does point exactly at 6 because 30 minutes is half a turn.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:cgl-t1-m02-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Decode consecutive repeated letters from a given run-length notation",
+    "difficulty": "easy",
+    "text": "A code A3 means three consecutive As, and C2 means two consecutive Cs. What is represented by B2D1B3?",
+    "options": [
+      "BBDDBB",
+      "BBBBBD",
+      "BDBDBD",
+      "BBDBBB"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "D1 represents only one D, not two.",
+      "The final three Bs must appear after D, not all before it.",
+      "The letters are written in consecutive runs, not alternated one by one.",
+      "B2 gives BB, D1 gives D, and B3 gives BBB. Joining these in order produces BBDBBB."
+    ],
+    "rationale": "A. Incorrect. D1 represents only one D, not two.\n\nB. Incorrect. The final three Bs must appear after D, not all before it.\n\nC. Incorrect. The letters are written in consecutive runs, not alternated one by one.\n\nD. Correct. B2 gives BB, D1 gives D, and B3 gives BBB. Joining these in order produces BBDBBB.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:cgl-t1-m02-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "social-intelligence",
+    "objective": "Respect a colleague's confidential personal preference in communication",
+    "difficulty": "easy",
+    "text": "A teammate tells you privately why they do not want to speak during a group presentation. Another group member asks you to share that personal reason. What is the most respectful immediate response?",
+    "options": [
+      "Tell the group the reason so it can decide whether it is valid.",
+      "Make up a different explanation for the teammate.",
+      "Ask the teammate for permission before sharing their personal reason.",
+      "Tell the group that the teammate is unwilling to help."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The reason was shared privately. Announcing it without permission ignores the teammate's confidence.",
+      "Inventing a reason risks misleading both the group and the teammate.",
+      "Seeking permission respects the teammate's privacy while allowing an agreed explanation, if they wish to share it.",
+      "Avoiding a speaking role does not establish that someone is unwilling to help the group."
+    ],
+    "rationale": "A. Incorrect. The reason was shared privately. Announcing it without permission ignores the teammate's confidence.\n\nB. Incorrect. Inventing a reason risks misleading both the group and the teammate.\n\nC. Correct. Seeking permission respects the teammate's privacy while allowing an agreed explanation, if they wish to share it.\n\nD. Incorrect. Avoiding a speaking role does not establish that someone is unwilling to help the group.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:cgl-t1-m02-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Find the intersection of three availability intervals",
+    "difficulty": "medium",
+    "text": "Three people must attend the same continuous meeting. Anu is free 10:00–12:00, Bilal 11:15–13:00, and Charu 10:45–11:45. All times are on the same day, and the meeting must finish within each person's free period. What is the longest possible meeting?",
+    "options": [
+      "45 minutes",
+      "30 minutes",
+      "75 minutes",
+      "90 minutes"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "A 45-minute meeting starting at 11:15 would finish at noon, beyond Charu's free period.",
+      "The latest available start is 11:15 and the earliest required finish is 11:45. Their common window is exactly 30 minutes.",
+      "75 minutes could use part of Anu and Charu's time, but Bilal does not become free until 11:15.",
+      "No shared window is that long because the later start and earlier finish restrict the overlap."
+    ],
+    "rationale": "A. Incorrect. A 45-minute meeting starting at 11:15 would finish at noon, beyond Charu's free period.\n\nB. Correct. The latest available start is 11:15 and the earliest required finish is 11:45. Their common window is exactly 30 minutes.\n\nC. Incorrect. 75 minutes could use part of Anu and Charu's time, but Bilal does not become free until 11:15.\n\nD. Incorrect. No shared window is that long because the later start and earlier finish restrict the overlap.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:cgl-t1-m02-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Find shortest weighted route among multiple permissible paths",
+    "difficulty": "medium",
+    "text": "Routes are two-way and have lengths AB=4 km, AC=2 km, BC=1 km, BD=5 km and CD=8 km. No other direct links exist. What is the minimum distance from A to D?",
+    "options": [
+      "8 km",
+      "10 km",
+      "9 km",
+      "7 km"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The path A→C→B→D is 2+1+5=8 km. Other simple paths to D have lengths 9, 10 and 13 km; repeating any link only adds distance.",
+      "A→C→D is 2+8=10 km, which is not the shortest route.",
+      "A→B→D is 4+5=9 km, but A→C→B→D is shorter.",
+      "No available links form a route of 7 km or less. The shortest valid route uses C and B and totals 8 km."
+    ],
+    "rationale": "A. Correct. The path A→C→B→D is 2+1+5=8 km. Other simple paths to D have lengths 9, 10 and 13 km; repeating any link only adds distance.\n\nB. Incorrect. A→C→D is 2+8=10 km, which is not the shortest route.\n\nC. Incorrect. A→B→D is 4+5=9 km, but A→C→B→D is shorter.\n\nD. Incorrect. No available links form a route of 7 km or less. The shortest valid route uses C and B and totals 8 km.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:cgl-t1-m02-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Find the minimum draw guaranteeing a repeated category regardless of order",
+    "difficulty": "medium",
+    "text": "A box contains at least two buttons of each of five different colours and no other colours. Without looking, what is the smallest number of buttons that must be drawn to guarantee that two are of the same colour?",
+    "options": [
+      "5",
+      "7",
+      "4",
+      "6"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The first five could all have different colours, so five does not guarantee a repetition.",
+      "Seven would guarantee a repetition, but six is enough, so seven is not the smallest.",
+      "Four could all belong to different colour categories.",
+      "Five draws can each be a different colour. A sixth button must repeat one of these five colours, so six is the minimum guarantee."
+    ],
+    "rationale": "A. Incorrect. The first five could all have different colours, so five does not guarantee a repetition.\n\nB. Incorrect. Seven would guarantee a repetition, but six is enough, so seven is not the smallest.\n\nC. Incorrect. Four could all belong to different colour categories.\n\nD. Correct. Five draws can each be a different colour. A sixth button must repeat one of these five colours, so six is the minimum guarantee.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:cgl-t1-m02-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "symbolic-operations",
+    "objective": "Track parity of overlapping light toggles rather than arithmetic parity",
+    "difficulty": "medium",
+    "text": "Three lamps A, B and C are initially off. Pressing X toggles lamps A and B, and pressing Y toggles lamps B and C. A toggle turns an off lamp on or an on lamp off. The presses are X, Y, X in that order. Which lamps are on at the end?",
+    "options": [
+      "A and B",
+      "B and C",
+      "A only",
+      "All three"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "After two presses of X, their two effects on A cancel. A is off at the end.",
+      "A is toggled twice by X and ends off. B is toggled three times and ends on. C is toggled once by Y and ends on.",
+      "A is toggled twice, not once. Both B and C have an odd toggle count and are on.",
+      "A has an even number of toggles and is off, so not all three lamps are on."
+    ],
+    "rationale": "A. Incorrect. After two presses of X, their two effects on A cancel. A is off at the end.\n\nB. Correct. A is toggled twice by X and ends off. B is toggled three times and ends on. C is toggled once by Y and ends on.\n\nC. Incorrect. A is toggled twice, not once. Both B and C have an odd toggle count and are on.\n\nD. Incorrect. A has an even number of toggles and is off, so not all three lamps are on.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:cgl-t1-m02-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "classification",
+    "objective": "Find a rule-based discrepancy by comparing independent checking conditions",
+    "difficulty": "medium",
+    "text": "A package record is valid when its stated item count equals the sum of its three container counts, and none of the containers is empty. Which record is invalid solely because one container is empty, rather than because the stated total is wrong?",
+    "options": [
+      "Total 9; counts 4, 0, 5",
+      "Total 7; counts 2, 2, 3",
+      "Total 8; counts 2, 3, 2",
+      "Total 10; counts 3, 0, 6"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The counts add to 9, matching the stated total. But the second container contains zero items, so only the empty-container rule fails.",
+      "The counts add to seven and all containers are non-empty, so both checks pass.",
+      "The actual total is 2+3+2=7, not 8. All three containers are non-empty.",
+      "The middle container is empty and the counts add to 9 instead of 10. Both rules fail."
+    ],
+    "rationale": "A. Correct. The counts add to 9, matching the stated total. But the second container contains zero items, so only the empty-container rule fails.\n\nB. Incorrect. The counts add to seven and all containers are non-empty, so both checks pass.\n\nC. Incorrect. The actual total is 2+3+2=7, not 8. All three containers are non-empty.\n\nD. Incorrect. The middle container is empty and the counts add to 9 instead of 10. Both rules fail.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:cgl-t1-m02-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Decode a transposed text grid using the inverse of a column-read rule",
+    "difficulty": "medium",
+    "text": "A six-letter string is written in two rows of three letters, filling the top row first. A code is made by reading each column from bottom to top, taking columns from left to right. The code is DAEBFC. What was the original six-letter string?",
+    "options": [
+      "DAEBFC",
+      "DEFABC",
+      "ABCDEF",
+      "ADBEFC"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This simply copies the coded reading order and does not undo the column-reading rule.",
+      "This reverses the two decoded rows, writing the lower row first.",
+      "The bottom-to-top pairs of DAEBFC are DA, EB and FC. The upper letters are A, B, C and the lower letters are D, E, F. The original top-row-first string is ABCDEF.",
+      "This interleaves the upper and lower rows instead of recovering the original row-by-row string."
+    ],
+    "rationale": "A. Incorrect. This simply copies the coded reading order and does not undo the column-reading rule.\n\nB. Incorrect. This reverses the two decoded rows, writing the lower row first.\n\nC. Correct. The bottom-to-top pairs of DAEBFC are DA, EB and FC. The upper letters are A, B, C and the lower letters are D, E, F. The original top-row-first string is ABCDEF.\n\nD. Incorrect. This interleaves the upper and lower rows instead of recovering the original row-by-row string.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:cgl-t1-m02-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Use exact matching-position and excluded-digit constraints to identify a locker code",
+    "difficulty": "medium",
+    "text": "A locker code has three different digits. Exactly two digits of 472 are correct and in the correct positions; its remaining digit is absent from the code. Exactly one digit of 946 occurs in the code, but in a different position from its position in 946. The other two digits of 946 are absent. Which code fits both clues?",
+    "options": [
+      "476",
+      "497",
+      "972",
+      "475"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "476 has 4 and 7 in the right positions of 472. But it contains both 4 and 6 from 946, violating the second clue.",
+      "497 does not keep two digits of 472 in their correct positions, and it has 7 in the wrong position.",
+      "972 matches 7 and 2 in their respective positions, but 9 also occurs in its original position from 946, which violates the second clue.",
+      "475 keeps 4 and 7 in the first two positions, and omits 2. From 946, only 4 is present: it is first in 475 rather than second in 946, so both clues hold."
+    ],
+    "rationale": "A. Incorrect. 476 has 4 and 7 in the right positions of 472. But it contains both 4 and 6 from 946, violating the second clue.\n\nB. Incorrect. 497 does not keep two digits of 472 in their correct positions, and it has 7 in the wrong position.\n\nC. Incorrect. 972 matches 7 and 2 in their respective positions, but 9 also occurs in its original position from 946, which violates the second clue.\n\nD. Correct. 475 keeps 4 and 7 in the first two positions, and omits 2. From 946, only 4 is present: it is first in 475 rather than second in 946, so both clues hold.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:cgl-t1-m02-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "critical-thinking",
+    "objective": "Distinguish competing explanations by testing the disputed intermediate stage",
+    "difficulty": "medium",
+    "text": "An office discovers that a scanned PDF is missing page 6. One employee suggests that the printed original did not contain page 6; another thinks the scanner omitted it. Which check would most directly distinguish these two explanations?",
+    "options": [
+      "Compare page numbering in the physical printed original with the scanned PDF.",
+      "Read the first page of the scanned PDF again.",
+      "Count the pages in a different document.",
+      "Check whether the printer is a newer model than the scanner."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "If page 6 is present in the printed original but missing from its scan, the loss occurred during scanning. If it is already missing from the original, it was absent before scanning. This directly distinguishes the two explanations.",
+      "Re-reading the scan confirms only what is already known about the missing page in the PDF, not whether the original included it.",
+      "Another document cannot establish whether this document had page 6 before scanning.",
+      "The devices' relative ages do not show whether page 6 was present in the physical original."
+    ],
+    "rationale": "A. Correct. If page 6 is present in the printed original but missing from its scan, the loss occurred during scanning. If it is already missing from the original, it was absent before scanning. This directly distinguishes the two explanations.\n\nB. Incorrect. Re-reading the scan confirms only what is already known about the missing page in the PDF, not whether the original included it.\n\nC. Incorrect. Another document cannot establish whether this document had page 6 before scanning.\n\nD. Incorrect. The devices' relative ages do not show whether page 6 was present in the physical original.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:cgl-t1-m02-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Count neighboring unit cubes sharing a full face with a central cube in three-dimensional coordinates",
+    "difficulty": "medium",
+    "text": "Identical unit cubes are placed on a cubic grid with their faces aligned with the grid axes. The centre of one cube is at (2,2,2), and six other cube centres are at (1,2,2), (2,3,2), (2,2,1), (1,1,2), (3,3,3) and (2,1,1). Adjacent grid positions are one unit apart along each axis. How many of the six other cubes share a full square face with the central cube?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Two is too few. The cubes at (1,2,2), (2,3,2) and (2,2,1) each differ from the central position in just one coordinate by one unit.",
+      "A full face is shared when exactly one coordinate differs by one unit and the other two are equal. Only (1,2,2), (2,3,2) and (2,2,1) meet this condition, so there are three.",
+      "The cubes at (1,1,2) and (2,1,1) differ in two coordinates and touch along an edge rather than a full face. The full-face count remains three.",
+      "Counting both edge-touching cubes in addition to the three face-touching cubes would give five, but an edge is not a full square face. The cube at (3,3,3) touches only at a corner."
+    ],
+    "rationale": "A. Incorrect. Two is too few. The cubes at (1,2,2), (2,3,2) and (2,2,1) each differ from the central position in just one coordinate by one unit.\n\nB. Correct. A full face is shared when exactly one coordinate differs by one unit and the other two are equal. Only (1,2,2), (2,3,2) and (2,2,1) meet this condition, so there are three.\n\nC. Incorrect. The cubes at (1,1,2) and (2,1,1) differ in two coordinates and touch along an edge rather than a full face. The full-face count remains three.\n\nD. Incorrect. Counting both edge-touching cubes in addition to the three face-touching cubes would give five, but an edge is not a full square face. The cube at (3,3,3) touches only at a corner.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:cgl-t1-m02-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-completion",
+    "objective": "Identify the sole grid cell whose removal disconnects an edge-connected group",
+    "difficulty": "medium",
+    "text": "Seven marked cells lie on a rectangular grid with rows 1–3 and columns 1–4. The marked cells are (1,2), (1,3), (2,2), (2,3), (2,4), (3,3) and (3,4). Marks are connected only when their cells share an edge, and a connected group may include a chain of such neighbours. Which single marked cell must be erased to split the remaining marks into two disconnected groups?",
+    "options": [
+      "(1,3)",
+      "(2,2)",
+      "(2,3)",
+      "(3,3)"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Erasing (1,3) leaves the other upper-left marks connected to (2,3) through (2,2). The lower-right marks are still connected to (2,3).",
+      "Erasing (2,2) leaves the upper-left marks connected along (1,2) and (1,3) to (2,3), so all remaining marks stay connected.",
+      "Upper-left and lower-right clusters share only the joining cell (2,3). Removing it leaves two internally connected clusters with no edge-connected path between them.",
+      "Erasing (3,3) leaves the remaining lower-right marks connected through (3,4) and (2,4) to (2,3), so all remaining marks stay connected."
+    ],
+    "rationale": "A. Incorrect. Erasing (1,3) leaves the other upper-left marks connected to (2,3) through (2,2). The lower-right marks are still connected to (2,3).\n\nB. Incorrect. Erasing (2,2) leaves the upper-left marks connected along (1,2) and (1,3) to (2,3), so all remaining marks stay connected.\n\nC. Correct. Upper-left and lower-right clusters share only the joining cell (2,3). Removing it leaves two internally connected clusters with no edge-connected path between them.\n\nD. Incorrect. Erasing (3,3) leaves the remaining lower-right marks connected through (3,4) and (2,4) to (2,3), so all remaining marks stay connected.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:cgl-t1-m02-r21",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Allocate people to equal groups using same-group and different-group constraints",
+    "difficulty": "difficult",
+    "text": "Six people A, B, C, D, E and F are divided into teams X and Y, exactly three on each team. A belongs to X. A and C must be on the same team. B and D must be on different teams. D and E must be on the same team. F must be on the team opposite A. Who forms team X?",
+    "options": [
+      "A, C and D",
+      "A, B and C",
+      "A, B and E",
+      "A, C and F"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "D and E must stay together, so placing D with A and C would force a fourth member E into X.",
+      "A and C are in X, and F is in Y. D and E must be together; putting both in X would exceed its one remaining place. They must be in Y, leaving B to join X. B and D are then on different teams as required.",
+      "C must be on A's team. This choice excludes C and includes E without its required teammate D.",
+      "F must be on the team opposite A, which is Y rather than X."
+    ],
+    "rationale": "A. Incorrect. D and E must stay together, so placing D with A and C would force a fourth member E into X.\n\nB. Correct. A and C are in X, and F is in Y. D and E must be together; putting both in X would exceed its one remaining place. They must be in Y, leaving B to join X. B and D are then on different teams as required.\n\nC. Incorrect. C must be on A's team. This choice excludes C and includes E without its required teammate D.\n\nD. Incorrect. F must be on the team opposite A, which is Y rather than X.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:cgl-t1-m02-r22",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Minimise arbitrary position swaps using disjoint permutation cycles",
+    "difficulty": "difficult",
+    "text": "Five cards are in the order B, C, A, E, D. In one move, you may swap any two card positions. What is the fewest moves needed to obtain A, B, C, D, E?",
+    "options": [
+      "2",
+      "5",
+      "4",
+      "3"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The first three cards form a three-card cycle that needs at least two swaps, and the final two cards require another swap. Two total cannot fix both cycles.",
+      "Five moves would include unnecessary moves; the two disjoint cycles can be corrected in three swaps.",
+      "Four moves are not the minimum: the explicit three-swap sequence already sorts the cards. The move count must be the smallest possible.",
+      "The first three cards require two swaps: swap positions 1 and 3 to get A,C,B, then swap positions 2 and 3 to get A,B,C. Swap positions 4 and 5 once. Three swaps suffice. A three-card cycle and a separate two-card cycle need at least two plus one swaps."
+    ],
+    "rationale": "A. Incorrect. The first three cards form a three-card cycle that needs at least two swaps, and the final two cards require another swap. Two total cannot fix both cycles.\n\nB. Incorrect. Five moves would include unnecessary moves; the two disjoint cycles can be corrected in three swaps.\n\nC. Incorrect. Four moves are not the minimum: the explicit three-swap sequence already sorts the cards. The move count must be the smallest possible.\n\nD. Correct. The first three cards require two swaps: swap positions 1 and 3 to get A,C,B, then swap positions 2 and 3 to get A,B,C. Swap positions 4 and 5 once. Three swaps suffice. A three-card cycle and a separate two-card cycle need at least two plus one swaps.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:cgl-t1-m02-r23",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Determine permitted end vertices for a trail traversing every listed connection once",
+    "difficulty": "difficult",
+    "text": "A drawing has six labelled points A–F. Its only line segments are AB, AC, BC, CD, DE and EF. Every segment may be traversed in either direction. A pen must trace each segment exactly once without lifting. Which pair can be its starting and ending points, in either order?",
+    "options": [
+      "C and F",
+      "D and E",
+      "A and B",
+      "A and F"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "C meets three segments and F meets one; the other points meet two each. A trail using every segment once must start and finish at the two odd-degree points. One valid trace is C→A→B→C→D→E→F.",
+      "D and E each meet two segments, so both are even-degree points and cannot be the two endpoints here.",
+      "A and B each meet two segments. Odd-degree points C and F must be the endpoints of a once-per-segment trail instead.",
+      "F has one incident segment, but A has two. The other odd-degree point is C, not A."
+    ],
+    "rationale": "A. Correct. C meets three segments and F meets one; the other points meet two each. A trail using every segment once must start and finish at the two odd-degree points. One valid trace is C→A→B→C→D→E→F.\n\nB. Incorrect. D and E each meet two segments, so both are even-degree points and cannot be the two endpoints here.\n\nC. Incorrect. A and B each meet two segments. Odd-degree points C and F must be the endpoints of a once-per-segment trail instead.\n\nD. Incorrect. F has one incident segment, but A has two. The other odd-degree point is C, not A.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:cgl-t1-m02-r24",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Track weekday displacement across a leap year and following month totals",
+    "difficulty": "difficult",
+    "text": "Suppose 1 January 2024 was Monday. The year 2024 has 366 days. January 2025 has 31 days and February 2025 has 28 days. Which day of the week was 1 March 2025?",
+    "options": [
+      "Sunday",
+      "Friday",
+      "Saturday",
+      "Thursday"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Sunday is four days after Wednesday, the weekday on 1 January 2025. The 59 days through February leave three, not four, extra days.",
+      "Friday is only two days after Wednesday; the 59-day remainder is three.",
+      "366 days equal 52 weeks plus two days, so 1 January 2025 was Wednesday. The 31+28=59 days equal eight weeks plus three days. Wednesday plus three days is Saturday.",
+      "Thursday is only one day after Wednesday, which does not account for the month totals."
+    ],
+    "rationale": "A. Incorrect. Sunday is four days after Wednesday, the weekday on 1 January 2025. The 59 days through February leave three, not four, extra days.\n\nB. Incorrect. Friday is only two days after Wednesday; the 59-day remainder is three.\n\nC. Correct. 366 days equal 52 weeks plus two days, so 1 January 2025 was Wednesday. The 31+28=59 days equal eight weeks plus three days. Wednesday plus three days is Saturday.\n\nD. Incorrect. Thursday is only one day after Wednesday, which does not account for the month totals.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:cgl-t1-m02-r25",
+    "chapterId": "reasoning-logical",
+    "topicId": "decision-making",
+    "objective": "Find minimum completion time for parallel tasks with prerequisite chains",
+    "difficulty": "difficult",
+    "text": "Four tasks can use two workers, with each task assigned to one worker for its full duration. Task A takes 3 hours, B takes 5 hours, C takes 4 hours and D takes 2 hours. A and B may start immediately. C cannot start until A is finished, and D cannot start until both B and C are finished. What is the earliest time by which all four tasks can be completed?",
+    "options": [
+      "14 hours",
+      "7 hours",
+      "8 hours",
+      "9 hours"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Fourteen is the sum of all task durations without any parallel work. The two workers can finish in nine hours by following the prerequisites.",
+      "At hour 7 the earliest possible C has only just finished. D still needs two hours.",
+      "The A→C→D chain alone needs nine hours, even if B finishes independently, so eight hours is impossible.",
+      "Start A and B together. A ends at 3 hours and C runs from hour 3 to hour 7 using the worker freed by A. B ends at hour 5. D can then run from hour 7 to hour 9. The required A→C→D chain totals 3+4+2=9, so no earlier finish is possible."
+    ],
+    "rationale": "A. Incorrect. Fourteen is the sum of all task durations without any parallel work. The two workers can finish in nine hours by following the prerequisites.\n\nB. Incorrect. At hour 7 the earliest possible C has only just finished. D still needs two hours.\n\nC. Incorrect. The A→C→D chain alone needs nine hours, even if B finishes independently, so eight hours is impossible.\n\nD. Correct. Start A and B together. A ends at 3 hours and C runs from hour 3 to hour 7 using the worker freed by A. B ends at hour 5. D can then run from hour 7 to hour 9. The required A→C→D chain totals 3+4+2=9, so no earlier finish is possible.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Author reasoning checked; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-02"
+  }
+]

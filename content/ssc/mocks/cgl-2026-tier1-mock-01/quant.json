@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m01-q01",
+    "chapterId": "quant-number-system",
+    "topicId": "terminating-decimals",
+    "objective": "Determine finite decimal expansion from reduced denominator prime factors",
+    "difficulty": "easy",
+    "text": "Which fraction has a terminating decimal expansion?",
+    "options": [
+      "5/21",
+      "11/30",
+      "7/40",
+      "7/12"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The fraction reduces no further. Its denominator contains 3 and 7, so the decimal expansion repeats.",
+      "The denominator contains a factor 3 and the numerator is not divisible by 3. Its decimal expansion repeats.",
+      "The fraction is already in lowest terms. Its denominator is 40 = 2³ × 5. A reduced denominator with only factors 2 and 5 gives a terminating decimal (0.175).",
+      "The denominator contains a factor 3 after reduction, so the decimal expansion repeats."
+    ],
+    "rationale": "A. Incorrect. The fraction reduces no further. Its denominator contains 3 and 7, so the decimal expansion repeats.\n\nB. Incorrect. The denominator contains a factor 3 and the numerator is not divisible by 3. Its decimal expansion repeats.\n\nC. Correct. The fraction is already in lowest terms. Its denominator is 40 = 2³ × 5. A reduced denominator with only factors 2 and 5 gives a terminating decimal (0.175).\n\nD. Incorrect. The denominator contains a factor 3 after reduction, so the decimal expansion repeats.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:cgl-t1-m01-q02",
+    "chapterId": "quant-number-system",
+    "topicId": "square-roots",
+    "objective": "Find exact square root of a decimal using place value",
+    "difficulty": "easy",
+    "text": "What is the positive square root of 0.0081?",
+    "options": [
+      "0.09",
+      "0.009",
+      "0.81",
+      "0.9"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Write 0.0081 as 81/10,000. The positive square root is 9/100, or 0.09. Squaring 0.09 gives 0.0081.",
+      "0.009 squared is 0.000081, which is too small.",
+      "0.81 squared is 0.6561, not 0.0081.",
+      "0.9 squared is 0.81, which is 100 times the given value."
+    ],
+    "rationale": "A. Correct. Write 0.0081 as 81/10,000. The positive square root is 9/100, or 0.09. Squaring 0.09 gives 0.0081.\n\nB. Incorrect. 0.009 squared is 0.000081, which is too small.\n\nC. Incorrect. 0.81 squared is 0.6561, not 0.0081.\n\nD. Incorrect. 0.9 squared is 0.81, which is 100 times the given value.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:cgl-t1-m01-q03",
+    "chapterId": "quant-number-system",
+    "topicId": "whole-number-computation",
+    "objective": "Apply brackets, powers and division in the correct order",
+    "difficulty": "easy",
+    "text": "Evaluate 18 − (4 + 2)² ÷ 9.",
+    "options": [
+      "2",
+      "−2",
+      "10",
+      "14"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "2 is too small: the correct bracket is 6, and 36 ÷ 9 = 4, so subtracting 4 from 18 gives 14.",
+      "Subtracting 36 from 18 and then dividing by 9 gives −2, but division must occur before the outer subtraction.",
+      "This would subtract 8 from 18. The expression in brackets gives 6, and its square divided by 9 gives 4, not 8.",
+      "First calculate 4 + 2 = 6. Square it to get 36, then divide by 9 to get 4. Finally subtract 4 from 18, giving 14."
+    ],
+    "rationale": "A. Incorrect. 2 is too small: the correct bracket is 6, and 36 ÷ 9 = 4, so subtracting 4 from 18 gives 14.\n\nB. Incorrect. Subtracting 36 from 18 and then dividing by 9 gives −2, but division must occur before the outer subtraction.\n\nC. Incorrect. This would subtract 8 from 18. The expression in brackets gives 6, and its square divided by 9 gives 4, not 8.\n\nD. Correct. First calculate 4 + 2 = 6. Square it to get 36, then divide by 9 to get 4. Finally subtract 4 from 18, giving 14.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:cgl-t1-m01-q04",
+    "chapterId": "quant-algebra",
+    "topicId": "linear-graphs",
+    "objective": "Identify orientation of line with constant negative y-coordinate",
+    "difficulty": "easy",
+    "text": "The graph of y = −3 is parallel to which line?",
+    "options": [
+      "The y-axis",
+      "The x-axis",
+      "The line x = −3",
+      "The line y = x"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The y-axis is vertical and has equation x = 0. The given line is horizontal.",
+      "Every point has y-coordinate −3, while x can vary. The resulting horizontal line lies three units below and parallel to the x-axis.",
+      "The line x = −3 is vertical. It meets the given line at (−3, −3), so they are not parallel.",
+      "The line y = x rises diagonally, unlike a line with constant y."
+    ],
+    "rationale": "A. Incorrect. The y-axis is vertical and has equation x = 0. The given line is horizontal.\n\nB. Correct. Every point has y-coordinate −3, while x can vary. The resulting horizontal line lies three units below and parallel to the x-axis.\n\nC. Incorrect. The line x = −3 is vertical. It meets the given line at (−3, −3), so they are not parallel.\n\nD. Incorrect. The line y = x rises diagonally, unlike a line with constant y.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:cgl-t1-m01-q05",
+    "chapterId": "quant-geometry",
+    "topicId": "triangle-centres",
+    "objective": "Use centroid's 2-to-1 division of a median",
+    "difficulty": "easy",
+    "text": "A triangle has a median AM of length 15 cm. Its centroid G lies on AM. What is GM?",
+    "options": [
+      "7.5 cm",
+      "5 cm",
+      "3 cm",
+      "10 cm"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The centroid does not divide a median into equal halves. It divides it in the ratio 2:1.",
+      "The centroid divides each median in the ratio 2:1 from the vertex. Therefore GM is one-third of AM, which is 15 ÷ 3 = 5 cm.",
+      "The shorter segment is one-third of the median, not one-fifth.",
+      "10 cm is the distance AG from the vertex to the centroid, not GM."
+    ],
+    "rationale": "A. Incorrect. The centroid does not divide a median into equal halves. It divides it in the ratio 2:1.\n\nB. Correct. The centroid divides each median in the ratio 2:1 from the vertex. Therefore GM is one-third of AM, which is 15 ÷ 3 = 5 cm.\n\nC. Incorrect. The shorter segment is one-third of the median, not one-fifth.\n\nD. Incorrect. 10 cm is the distance AG from the vertex to the centroid, not GM.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:cgl-t1-m01-q06",
+    "chapterId": "quant-mensuration",
+    "topicId": "area-units",
+    "objective": "Convert square metres to square centimetres",
+    "difficulty": "easy",
+    "text": "A rectangular sheet covers 0.35 square metres. What is its area in square centimetres?",
+    "options": [
+      "35,000 cm²",
+      "350 cm²",
+      "35 cm²",
+      "3,500 cm²"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "35,000 cm² equals 3.5 m², ten times the given area.",
+      "Multiplying by 1,000 is not the square-metre-to-square-centimetre conversion.",
+      "Multiplying by 100 converts a length, not an area. Square units require squaring the conversion factor.",
+      "One metre equals 100 centimetres, so one square metre equals 100 × 100 = 10,000 cm². Multiply 0.35 by 10,000 to obtain 3,500 cm²."
+    ],
+    "rationale": "A. Incorrect. 35,000 cm² equals 3.5 m², ten times the given area.\n\nB. Incorrect. Multiplying by 1,000 is not the square-metre-to-square-centimetre conversion.\n\nC. Incorrect. Multiplying by 100 converts a length, not an area. Square units require squaring the conversion factor.\n\nD. Correct. One metre equals 100 centimetres, so one square metre equals 100 × 100 = 10,000 cm². Multiply 0.35 by 10,000 to obtain 3,500 cm².",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:cgl-t1-m01-q07",
+    "chapterId": "quant-trigonometry",
+    "topicId": "complementary-angles",
+    "objective": "Match a sine with cosine of its complementary angle",
+    "difficulty": "easy",
+    "text": "Which expression has the same value as sin 32°?",
+    "options": [
+      "cos 58°",
+      "cos 32°",
+      "cos 148°",
+      "sin 58°"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The sine of an acute angle equals the cosine of its complement. Since 90° − 32° = 58°, sin 32° = cos 58°.",
+      "Sine and cosine of the same acute angle are equal only at 45°, not at 32°.",
+      "148° is obtuse, so its cosine is negative while sin 32° is positive.",
+      "The complement is 58°, but the identity changes sine to cosine, not sine to sine."
+    ],
+    "rationale": "A. Correct. The sine of an acute angle equals the cosine of its complement. Since 90° − 32° = 58°, sin 32° = cos 58°.\n\nB. Incorrect. Sine and cosine of the same acute angle are equal only at 45°, not at 32°.\n\nC. Incorrect. 148° is obtuse, so its cosine is negative while sin 32° is positive.\n\nD. Incorrect. The complement is 58°, but the identity changes sine to cosine, not sine to sine.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:cgl-t1-m01-q08",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "pie-charts",
+    "objective": "Use full pie-chart angle to infer missing sector",
+    "difficulty": "easy",
+    "text": "A pie chart has four sectors. Three angles are 90°, 65° and 95°. What is the fourth angle?",
+    "options": [
+      "115°",
+      "100°",
+      "110°",
+      "90°"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The four angles would total 365°, more than a full circle.",
+      "The four angles would total 350°, not a full circle.",
+      "Add the three known angles: 90 + 65 + 95 = 250°. A full circle measures 360°, so the missing angle is 360 − 250 = 110°.",
+      "A whole pie chart has 360°, but 90 + 65 + 95 + 90 = 340°, so 90° leaves a gap."
+    ],
+    "rationale": "A. Incorrect. The four angles would total 365°, more than a full circle.\n\nB. Incorrect. The four angles would total 350°, not a full circle.\n\nC. Correct. Add the three known angles: 90 + 65 + 95 = 250°. A full circle measures 360°, so the missing angle is 360 − 250 = 110°.\n\nD. Incorrect. A whole pie chart has 360°, but 90 + 65 + 95 + 90 = 340°, so 90° leaves a gap.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:cgl-t1-m01-q09",
+    "chapterId": "quant-number-system",
+    "topicId": "parity",
+    "objective": "Infer parity of factors from an odd product",
+    "difficulty": "easy",
+    "text": "Two positive integers have an odd product. Which statement must be true?",
+    "options": [
+      "Both integers are even.",
+      "At least one integer is even.",
+      "Exactly one integer is odd.",
+      "Both integers are odd."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The product of two even integers is also even.",
+      "If at least one factor were even, the product would be even.",
+      "Exactly one odd integer means the other is even. Their product would therefore be even.",
+      "An even factor would make the product divisible by 2. Because the product is odd, neither factor can be even. Both must be odd."
+    ],
+    "rationale": "A. Incorrect. The product of two even integers is also even.\n\nB. Incorrect. If at least one factor were even, the product would be even.\n\nC. Incorrect. Exactly one odd integer means the other is even. Their product would therefore be even.\n\nD. Correct. An even factor would make the product divisible by 2. Because the product is odd, neither factor can be even. Both must be odd.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:cgl-t1-m01-q10",
+    "chapterId": "quant-number-system",
+    "topicId": "fractions",
+    "objective": "Subtract two fractions of one whole, using common denominator",
+    "difficulty": "easy",
+    "text": "A spool of thread has one-third of its original length removed, followed by one-fourth of its original length. What fraction of the original length remains?",
+    "options": [
+      "5/12",
+      "1/12",
+      "7/12",
+      "1/6"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Both amounts refer to the original length. Convert one-third and one-fourth to 4/12 and 3/12. A total of 7/12 is removed, leaving 12/12 − 7/12 = 5/12.",
+      "One-twelfth is the difference between 4/12 and 3/12, not the amount remaining.",
+      "7/12 is the total removed, not what remains.",
+      "One-sixth is 2/12. The amounts removed add to 7/12, leaving more than 2/12."
+    ],
+    "rationale": "A. Correct. Both amounts refer to the original length. Convert one-third and one-fourth to 4/12 and 3/12. A total of 7/12 is removed, leaving 12/12 − 7/12 = 5/12.\n\nB. Incorrect. One-twelfth is the difference between 4/12 and 3/12, not the amount remaining.\n\nC. Incorrect. 7/12 is the total removed, not what remains.\n\nD. Incorrect. One-sixth is 2/12. The amounts removed add to 7/12, leaving more than 2/12.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:cgl-t1-m01-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "averages",
+    "objective": "Update one group's mean after reciprocal exchange of observations",
+    "difficulty": "medium",
+    "text": "Group A has 8 pupils with a mean score of 20. Group B has 12 pupils with a mean score of 15. A pupil who scored 28 moves from A to B, and a pupil who scored 10 moves from B to A. What is A's new mean?",
+    "options": [
+      "16.50",
+      "17.75",
+      "20.00",
+      "18.75"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "16.50 would result from removing the score 28 but ignoring the incoming score 10, while still dividing by 8.",
+      "A's original total is 8 × 20 = 160. After the exchange it is 160 − 28 + 10 = 142. A still has 8 pupils, so its new mean is 142 ÷ 8 = 17.75.",
+      "The number of pupils is unchanged, but their total score falls from 160 to 142. The mean cannot remain 20.",
+      "18.75 would reduce A's total by only 10. The total actually falls by 28 − 10 = 18."
+    ],
+    "rationale": "A. Incorrect. 16.50 would result from removing the score 28 but ignoring the incoming score 10, while still dividing by 8.\n\nB. Correct. A's original total is 8 × 20 = 160. After the exchange it is 160 − 28 + 10 = 142. A still has 8 pupils, so its new mean is 142 ÷ 8 = 17.75.\n\nC. Incorrect. The number of pupils is unchanged, but their total score falls from 160 to 142. The mean cannot remain 20.\n\nD. Incorrect. 18.75 would reduce A's total by only 10. The total actually falls by 28 − 10 = 18.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:cgl-t1-m01-q12",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Infer rectangular dimensions from area and dimension ratio",
+    "difficulty": "medium",
+    "text": "The length and width of a rectangle are in the ratio 3:2. Its area is 150 cm². What is its perimeter?",
+    "options": [
+      "30 cm",
+      "25 cm",
+      "50 cm",
+      "60 cm"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "30 cm is twice the length only. The two widths must also be included.",
+      "25 cm is the sum of the length and width. The perimeter includes two lengths and two widths.",
+      "Write length = 3k and width = 2k. The area is 6k² = 150, so k² = 25 and k = 5. The sides are 15 cm and 10 cm. Perimeter = 2 × (15 + 10) = 50 cm.",
+      "This exceeds 2 × (15 + 10), the perimeter of the rectangle."
+    ],
+    "rationale": "A. Incorrect. 30 cm is twice the length only. The two widths must also be included.\n\nB. Incorrect. 25 cm is the sum of the length and width. The perimeter includes two lengths and two widths.\n\nC. Correct. Write length = 3k and width = 2k. The area is 6k² = 150, so k² = 25 and k = 5. The sides are 15 cm and 10 cm. Perimeter = 2 × (15 + 10) = 50 cm.\n\nD. Incorrect. This exceeds 2 × (15 + 10), the perimeter of the rectangle.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:cgl-t1-m01-q13",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Compare simple-interest contracts with unequal principal and term",
+    "difficulty": "medium",
+    "text": "₹12,000 earns simple interest at 5% per year for 3 years. At what annual simple interest rate would ₹15,000 earn the very same total interest in 2 years?",
+    "options": [
+      "6%",
+      "7.5%",
+      "9%",
+      "4%"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The first deposit earns 12,000 × 5 × 3 ÷ 100 = ₹1,800. At rate r, the second earns 15,000 × r × 2 ÷ 100 = 300r. Equating 300r to 1,800 gives r = 6%.",
+      "At 7.5%, it earns ₹2,250, which is above the target.",
+      "At 9%, it earns ₹2,700, which is above ₹1,800.",
+      "At 4%, the second deposit earns ₹1,200, which is too little."
+    ],
+    "rationale": "A. Correct. The first deposit earns 12,000 × 5 × 3 ÷ 100 = ₹1,800. At rate r, the second earns 15,000 × r × 2 ÷ 100 = 300r. Equating 300r to 1,800 gives r = 6%.\n\nB. Incorrect. At 7.5%, it earns ₹2,250, which is above the target.\n\nC. Incorrect. At 9%, it earns ₹2,700, which is above ₹1,800.\n\nD. Incorrect. At 4%, the second deposit earns ₹1,200, which is too little.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:cgl-t1-m01-q14",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Compare maturity amounts with two compounding frequencies",
+    "difficulty": "medium",
+    "text": "Two deposits each contain ₹10,000 at a stated annual compound rate of 20%. One compounds annually and the other half-yearly. How much more does the half-yearly deposit contain after one year?",
+    "options": [
+      "₹200",
+      "₹1,000",
+      "₹0",
+      "₹100"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "₹200 doubles the real extra interest. Only the first half-year’s ₹1,000 interest earns the additional 10%, which is ₹100.",
+      "₹1,000 is the interest in the first six months, not the difference between the two final balances.",
+      "Both nominal annual rates are 20%, but the half-yearly deposit earns interest on the first period's interest. Its final balance is higher.",
+      "Annual maturity is ₹10,000 × 1.20 = ₹12,000. Half-yearly maturity is ₹10,000 × 1.10 × 1.10 = ₹12,100. The difference is ₹100."
+    ],
+    "rationale": "A. Incorrect. ₹200 doubles the real extra interest. Only the first half-year’s ₹1,000 interest earns the additional 10%, which is ₹100.\n\nB. Incorrect. ₹1,000 is the interest in the first six months, not the difference between the two final balances.\n\nC. Incorrect. Both nominal annual rates are 20%, but the half-yearly deposit earns interest on the first period's interest. Its final balance is higher.\n\nD. Correct. Annual maturity is ₹10,000 × 1.20 = ₹12,000. Half-yearly maturity is ₹10,000 × 1.10 × 1.10 = ₹12,100. The difference is ₹100.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:cgl-t1-m01-q15",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Combine own walking rate with moving walkway speed",
+    "difficulty": "medium",
+    "text": "A moving walkway is 60 m long. A person takes 40 seconds to walk along it when it is switched off. When it is on, a person standing still travels its length in 60 seconds. How long will the first person take if they walk at their original walking speed in the same direction as the moving walkway?",
+    "options": [
+      "100 s",
+      "24 s",
+      "20 s",
+      "30 s"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Adding the two independent journey times does not account for the two movements occurring at the same time.",
+      "Walking speed is 60 ÷ 40 = 1.5 m/s and walkway speed is 60 ÷ 60 = 1 m/s. In the same direction the two speeds add to 2.5 m/s. The journey takes 60 ÷ 2.5 = 24 seconds.",
+      "20 seconds would require a ground speed of 3 m/s. The combined speed is only 2.5 m/s.",
+      "30 seconds would require a combined speed of 2 m/s, less than the actual combined speed."
+    ],
+    "rationale": "A. Incorrect. Adding the two independent journey times does not account for the two movements occurring at the same time.\n\nB. Correct. Walking speed is 60 ÷ 40 = 1.5 m/s and walkway speed is 60 ÷ 60 = 1 m/s. In the same direction the two speeds add to 2.5 m/s. The journey takes 60 ÷ 2.5 = 24 seconds.\n\nC. Incorrect. 20 seconds would require a ground speed of 3 m/s. The combined speed is only 2.5 m/s.\n\nD. Incorrect. 30 seconds would require a combined speed of 2 m/s, less than the actual combined speed.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:cgl-t1-m01-q16",
+    "chapterId": "quant-algebra",
+    "topicId": "elementary-surds",
+    "objective": "Rationalize a two-term surd denominator using conjugate",
+    "difficulty": "medium",
+    "text": "Which expression equals 1/(√7 − 2) with a rational denominator?",
+    "options": [
+      "(√7 + 2)/11",
+      "√7 + 2",
+      "(√7 + 2)/3",
+      "(√7 − 2)/3"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The denominator is (√7 − 2)(√7 + 2) = 7 − 4 = 3. It is not 7 + 4.",
+      "The numerator is correct after multiplying by the conjugate, but a denominator of 3 is still needed.",
+      "Multiply numerator and denominator by √7 + 2. The denominator becomes 7 − 4 = 3, so the equivalent expression is (√7 + 2)/3.",
+      "Multiplying the original denominator by its conjugate changes the numerator to √7 + 2, not √7 − 2."
+    ],
+    "rationale": "A. Incorrect. The denominator is (√7 − 2)(√7 + 2) = 7 − 4 = 3. It is not 7 + 4.\n\nB. Incorrect. The numerator is correct after multiplying by the conjugate, but a denominator of 3 is still needed.\n\nC. Correct. Multiply numerator and denominator by √7 + 2. The denominator becomes 7 − 4 = 3, so the equivalent expression is (√7 + 2)/3.\n\nD. Incorrect. Multiplying the original denominator by its conjugate changes the numerator to √7 + 2, not √7 − 2.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:cgl-t1-m01-q17",
+    "chapterId": "quant-geometry",
+    "topicId": "circle-tangents",
+    "objective": "Determine length between contact points of a common internal tangent",
+    "difficulty": "medium",
+    "text": "Two non-overlapping circles have radii 3 cm and 2 cm. Their centres are 13 cm apart. A common internal tangent touches them at P and Q and crosses the segment joining their centres. What is PQ?",
+    "options": [
+      "13 cm",
+      "5 cm",
+      "12 cm",
+      "√168 cm"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "13 cm is the distance between the centres. The tangent segment is shorter because there is a perpendicular separation.",
+      "5 cm is the perpendicular separation of the centres relative to the tangent, not the segment along the tangent.",
+      "The perpendicular radii to an internal tangent lie on opposite sides of it. Their perpendicular separation is 3 + 2 = 5 cm. With centre distance 13 cm, Pythagoras gives PQ = √(13² − 5²) = √144 = 12 cm.",
+      "This value comes from subtracting the square of the difference of the radii, which applies to external tangents, not this internal tangent."
+    ],
+    "rationale": "A. Incorrect. 13 cm is the distance between the centres. The tangent segment is shorter because there is a perpendicular separation.\n\nB. Incorrect. 5 cm is the perpendicular separation of the centres relative to the tangent, not the segment along the tangent.\n\nC. Correct. The perpendicular radii to an internal tangent lie on opposite sides of it. Their perpendicular separation is 3 + 2 = 5 cm. With centre distance 13 cm, Pythagoras gives PQ = √(13² − 5²) = √144 = 12 cm.\n\nD. Incorrect. This value comes from subtracting the square of the difference of the radii, which applies to external tangents, not this internal tangent.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:cgl-t1-m01-q18",
+    "chapterId": "quant-mensuration",
+    "topicId": "square-pyramid",
+    "objective": "Derive slant height and lateral surface area of square pyramid",
+    "difficulty": "medium",
+    "text": "A right square pyramid has a base of side 6 cm and perpendicular height 4 cm. What is the combined area of its four triangular side faces, excluding the base?",
+    "options": [
+      "48 cm²",
+      "60 cm²",
+      "96 cm²",
+      "120 cm²"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "48 cm² would use the perpendicular height of 4 cm as the height of the triangular faces. Their slant height is larger.",
+      "From the base centre to the midpoint of a side is 3 cm. The triangular face's slant height is √(4² + 3²) = 5 cm. Each side face has area ½ × 6 × 5 = 15 cm². Four faces give 60 cm².",
+      "This includes the base area of 36 cm² in addition to the side faces. The question explicitly excludes the base.",
+      "This calculates twice the side-face area because it omits the factor ½ in the area of each triangle."
+    ],
+    "rationale": "A. Incorrect. 48 cm² would use the perpendicular height of 4 cm as the height of the triangular faces. Their slant height is larger.\n\nB. Correct. From the base centre to the midpoint of a side is 3 cm. The triangular face's slant height is √(4² + 3²) = 5 cm. Each side face has area ½ × 6 × 5 = 15 cm². Four faces give 60 cm².\n\nC. Incorrect. This includes the base area of 36 cm² in addition to the side faces. The question explicitly excludes the base.\n\nD. Incorrect. This calculates twice the side-face area because it omits the factor ½ in the area of each triangle.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:cgl-t1-m01-q19",
+    "chapterId": "quant-trigonometry",
+    "topicId": "heights-distances",
+    "objective": "Account for observer eye-level in an elevation problem",
+    "difficulty": "medium",
+    "text": "A person standing on level ground has eye height 1.6 m. Their eyes are 12 m horizontally from the base of a vertical tower, and the angle of elevation to the top of the tower is 45°. What is the tower's total height?",
+    "options": [
+      "13.6 m",
+      "12 m",
+      "10.4 m",
+      "24 m"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "tan 45° = 1. The tower rises 12 m above the observer's eye level. Adding 1.6 m from the ground to the eyes gives a total of 13.6 m.",
+      "At 45°, the vertical rise above the eyes equals the horizontal distance of 12 m. That excludes the person's eye height.",
+      "This subtracts the person's eye height from the rise above eye level rather than adding it.",
+      "Doubling the horizontal distance is not a property of a 45° angle. The rise above eye level is 12 m."
+    ],
+    "rationale": "A. Correct. tan 45° = 1. The tower rises 12 m above the observer's eye level. Adding 1.6 m from the ground to the eyes gives a total of 13.6 m.\n\nB. Incorrect. At 45°, the vertical rise above the eyes equals the horizontal distance of 12 m. That excludes the person's eye height.\n\nC. Incorrect. This subtracts the person's eye height from the rise above eye level rather than adding it.\n\nD. Incorrect. Doubling the horizontal distance is not a property of a 45° angle. The rise above eye level is 12 m.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:cgl-t1-m01-q20",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "bar-diagrams",
+    "objective": "Recover actual chart values from a truncated axis before comparing",
+    "difficulty": "medium",
+    "text": "A bar chart's vertical axis starts at 80 units instead of zero. Bars P and Q rise 15 units and 30 units respectively above that baseline. What is the ratio of their actual values P:Q in simplest form?",
+    "options": [
+      "11:19",
+      "2:1",
+      "1:2",
+      "19:22"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This ratio does not result from the actual values of 95 and 110.",
+      "This reverses the visible bar-height comparison and still ignores the baseline.",
+      "This compares the visible bar heights without adding the nonzero baseline, which gives a misleading ratio.",
+      "Add 80 back to each bar height. P is 95 and Q is 110. Their ratio is 95:110, which reduces by 5 to 19:22."
+    ],
+    "rationale": "A. Incorrect. This ratio does not result from the actual values of 95 and 110.\n\nB. Incorrect. This reverses the visible bar-height comparison and still ignores the baseline.\n\nC. Incorrect. This compares the visible bar heights without adding the nonzero baseline, which gives a misleading ratio.\n\nD. Correct. Add 80 back to each bar height. P is 95 and Q is 110. Their ratio is 95:110, which reduces by 5 to 19:22.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:cgl-t1-m01-q21",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "pie-charts",
+    "objective": "Infer changing totals from a constant expenditure and compare another category",
+    "difficulty": "difficult",
+    "text": "A household makes two yearly spending pie charts. Rent is ₹12,000 in both years, but its sector changes from 90° in Year 1 to 120° in Year 2. The travel sector changes from 60° to 48°. What is the percentage change in travel expenditure from Year 1 to Year 2?",
+    "options": [
+      "60% increase",
+      "40% decrease",
+      "25% decrease",
+      "20% decrease"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Travel in Year 2 is 60% of its former amount, not a 60% increase.",
+      "In Year 1, rent is 90/360 of total spending, so the total is ₹48,000 and travel is 60/360 of that, or ₹8,000. In Year 2 the total is ₹36,000, and travel is 48/360 of it, or ₹4,800. The decrease is ₹3,200, which is 40% of ₹8,000.",
+      "The total expenditure falls by 25%, from ₹48,000 to ₹36,000. Travel's share falls as well, so its amount falls by more than 25%.",
+      "This compares 60° and 48° as if total spending did not change. Rent proves that the totals differ."
+    ],
+    "rationale": "A. Incorrect. Travel in Year 2 is 60% of its former amount, not a 60% increase.\n\nB. Correct. In Year 1, rent is 90/360 of total spending, so the total is ₹48,000 and travel is 60/360 of that, or ₹8,000. In Year 2 the total is ₹36,000, and travel is 48/360 of it, or ₹4,800. The decrease is ₹3,200, which is 40% of ₹8,000.\n\nC. Incorrect. The total expenditure falls by 25%, from ₹48,000 to ₹36,000. Travel's share falls as well, so its amount falls by more than 25%.\n\nD. Incorrect. This compares 60° and 48° as if total spending did not change. Rent proves that the totals differ.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:cgl-t1-m01-q22",
+    "chapterId": "quant-number-system",
+    "topicId": "divisibility",
+    "objective": "Count integers divisible by exactly two of three divisors with overlap correction",
+    "difficulty": "difficult",
+    "text": "How many integers from 1 through 180 inclusive are divisible by exactly two of the numbers 4, 6 and 9?",
+    "options": [
+      "15",
+      "25",
+      "20",
+      "30"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The pairwise least common multiples are 12, 36 and 18, giving 15, 5 and 10 multiples respectively. The triple least common multiple is 36, giving 5 multiples that occur in all three pair counts. Remove their three contributions: 15 + 5 + 10 − 3 × 5 = 15.",
+      "This removes the five triple multiples only once. They appeared three times and must be removed three times.",
+      "The pair counts add to 30 and five numbers are divisible by all three. Subtracting only ten overcounts the triple intersection once.",
+      "This is just the sum of the pair counts, which includes numbers divisible by all three three times."
+    ],
+    "rationale": "A. Correct. The pairwise least common multiples are 12, 36 and 18, giving 15, 5 and 10 multiples respectively. The triple least common multiple is 36, giving 5 multiples that occur in all three pair counts. Remove their three contributions: 15 + 5 + 10 − 3 × 5 = 15.\n\nB. Incorrect. This removes the five triple multiples only once. They appeared three times and must be removed three times.\n\nC. Incorrect. The pair counts add to 30 and five numbers are divisible by all three. Subtracting only ten overcounts the triple intersection once.\n\nD. Incorrect. This is just the sum of the pair counts, which includes numbers divisible by all three three times.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:cgl-t1-m01-q23",
+    "chapterId": "quant-algebra",
+    "topicId": "linear-graphs",
+    "objective": "Derive line from intercept ratio and enclosed triangular area",
+    "difficulty": "difficult",
+    "text": "A straight line intersects both positive coordinate axes. Its x-intercept is twice its y-intercept, and the triangle enclosed by this line and the axes has area 49 square units. Which equation describes the line?",
+    "options": [
+      "y = 14 − 2x",
+      "y = 14 − x/2",
+      "y = 7 − x/2",
+      "y = 7 − 2x"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Its y-intercept is 14 and its x-intercept is 7. That reverses the required ratio.",
+      "The intercepts are 14 and 28, so the ratio works, but the triangle area is 196 rather than 49.",
+      "Let the positive y-intercept be b, so the x-intercept is 2b. The triangle area is ½ × 2b × b = b² = 49, giving b = 7 and x-intercept 14. The line through (0, 7) and (14, 0) has slope −1/2, giving y = 7 − x/2.",
+      "Its y-intercept is 7 but its x-intercept is 3.5. The x-intercept must be twice the y-intercept."
+    ],
+    "rationale": "A. Incorrect. Its y-intercept is 14 and its x-intercept is 7. That reverses the required ratio.\n\nB. Incorrect. The intercepts are 14 and 28, so the ratio works, but the triangle area is 196 rather than 49.\n\nC. Correct. Let the positive y-intercept be b, so the x-intercept is 2b. The triangle area is ½ × 2b × b = b² = 49, giving b = 7 and x-intercept 14. The line through (0, 7) and (14, 0) has slope −1/2, giving y = 7 − x/2.\n\nD. Incorrect. Its y-intercept is 7 but its x-intercept is 3.5. The x-intercept must be twice the y-intercept.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:cgl-t1-m01-q24",
+    "chapterId": "quant-geometry",
+    "topicId": "circle-tangents",
+    "objective": "Derive three pairs of equal tangents to a triangle's incircle",
+    "difficulty": "difficult",
+    "text": "A circle inscribed in triangle ABC touches all three sides. AB = 18 cm, BC = 21 cm and CA = 15 cm. The two tangent segments from each vertex to the circle have equal lengths. What is the ratio of these lengths from A, B and C respectively?",
+    "options": [
+      "3:7:5",
+      "4:2:3",
+      "3:4:5",
+      "2:4:3"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This would add first and second parts to 10, second and third to 12, and third and first to 8. Those pair sums are not proportional to 18:21:15.",
+      "These are the right three numbers in the wrong vertex order. The tangent at A is shorter than the tangent at B.",
+      "The pair sums would be 7:9:8, not the given side lengths in proportion.",
+      "Call the tangent lengths from A, B and C x, y and z. Then x+y=18, y+z=21 and z+x=15. Adding gives x+y+z=27. Thus x=27−21=6, y=27−15=12 and z=27−18=9. Their ratio is 6:12:9 = 2:4:3."
+    ],
+    "rationale": "A. Incorrect. This would add first and second parts to 10, second and third to 12, and third and first to 8. Those pair sums are not proportional to 18:21:15.\n\nB. Incorrect. These are the right three numbers in the wrong vertex order. The tangent at A is shorter than the tangent at B.\n\nC. Incorrect. The pair sums would be 7:9:8, not the given side lengths in proportion.\n\nD. Correct. Call the tangent lengths from A, B and C x, y and z. Then x+y=18, y+z=21 and z+x=15. Adding gives x+y+z=27. Thus x=27−21=6, y=27−15=12 and z=27−18=9. Their ratio is 6:12:9 = 2:4:3.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:cgl-t1-m01-q25",
+    "chapterId": "quant-mensuration",
+    "topicId": "cones",
+    "objective": "Use similar cones to calculate volume after a parallel cut",
+    "difficulty": "difficult",
+    "text": "A right circular cone has base radius 9 cm and perpendicular height 12 cm. A plane parallel to its base cuts off the smaller cone whose apex is the original apex and whose perpendicular height is 4 cm. What is the volume left after removing the smaller cone?",
+    "options": [
+      "312π cm³",
+      "288π cm³",
+      "216π cm³",
+      "12π cm³"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The smaller cone is similar to the whole cone. Its height is one-third, so its radius is 3 cm. The whole cone volume is ⅓π × 9² × 12 = 324π cm³, while the removed cone volume is ⅓π × 3² × 4 = 12π cm³. The remainder is 312π cm³.",
+      "This subtracts 36π instead of 12π by not using the correct scaled radius and cone formula.",
+      "This assumes a height reduction of one-third removes one-third of the total volume. Similar solids scale in volume with the cube of their length ratio, not the first power.",
+      "This is the volume of the removed small cone, not the volume that is left."
+    ],
+    "rationale": "A. Correct. The smaller cone is similar to the whole cone. Its height is one-third, so its radius is 3 cm. The whole cone volume is ⅓π × 9² × 12 = 324π cm³, while the removed cone volume is ⅓π × 3² × 4 = 12π cm³. The remainder is 312π cm³.\n\nB. Incorrect. This subtracts 36π instead of 12π by not using the correct scaled radius and cone formula.\n\nC. Incorrect. This assumes a height reduction of one-third removes one-third of the total volume. Similar solids scale in volume with the cube of their length ratio, not the first power.\n\nD. Incorrect. This is the volume of the removed small cone, not the volume that is left.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author calculation checked and independent content review passed; publication pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-01"
+  }
+]

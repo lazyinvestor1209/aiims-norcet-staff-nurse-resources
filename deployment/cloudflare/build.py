@@ -17,7 +17,7 @@ PUBLIC_EXTENSIONS = {
     ".jpeg", ".gif", ".webp", ".avif", ".bmp", ".ico", ".woff", ".woff2",
     ".ttf", ".otf", ".webmanifest", ".txt", ".xml", ".md",
 }
-REQUIRED = ("index.html", "site-catalog.json", "study-metrics.json",
+REQUIRED = ("index.html", "site-catalog.json", "ssc-catalog.json", "study-metrics.json",
             "source-audit.json", "title-audit.json",
             "source-cache/Chapters/NORCET-Full-Chapter-Index.md")
 
@@ -48,7 +48,7 @@ def package(site, destination, source_commit):
     if metrics.get("sourceCommit") != source_commit:
         raise RuntimeError("Generated inventory does not match checkout commit")
     # Validate parseability, not clinical accuracy or independent question counts.
-    for name in ("site-catalog.json", "source-audit.json", "title-audit.json"):
+    for name in ("site-catalog.json", "ssc-catalog.json", "source-audit.json", "title-audit.json"):
         json.loads((site / name).read_text(encoding="utf-8"))
     count = size = 0
     for src in sorted(site.rglob("*")):
