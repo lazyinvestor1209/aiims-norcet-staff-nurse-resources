@@ -2109,7 +2109,6 @@ try:
             ("Chapters/Nursing-Foundations/MCQs/Nursing-Foundations-Topic-Wise-MCQ-Index.md","mcq"),
             ("Chapters/Nursing-Foundations/Mock-Tests/Nursing-Foundations-Mock-Test-Plan.md","mock"),
             ("Chapters/Nursing-Foundations/Previous-Year-Questions/Nursing-Foundations-Previous-Year-Questions-Index.md","pyq"),
-            ("Chapters/Respiratory-System/External-Practice-MCQs/README.md","external"),
         ]:
             page.goto(base+"?"+urlencode({"doc":scoped_path}))
             ready(page)
@@ -2120,8 +2119,6 @@ try:
             group=page.locator(".index-resource-group")
             group.locator(":scope > summary").click()
             assert group.locator(".index-link-list a[href]").evaluate_all("(els,kind)=>els.every(a=>{const p=new URL(a.href).searchParams.get('doc');return p&&indexLinkKind(p,getResourceMeta(p))===kind})",kind), scoped_path
-            if kind=="external":
-                expect(group.locator(".index-link-list a[href*=Medical-Surgical-Test-01-Imported-60]")).to_be_visible()
             no_overflow(page)
         map_path="Chapters/Anatomy-and-Physiology/Concepts/Anatomy-and-Physiology-Topic-Coverage-Map.md"
         page.goto(base+"?"+urlencode({"doc":map_path}))
@@ -3180,24 +3177,33 @@ try:
                 audit_page.wait_for_function("""()=>Array.from(document.querySelectorAll('.review-card img')).some(i=>i.src.endsWith('ibq-pilot-001.svg')&&i.complete&&i.naturalWidth===640)""",timeout=30000)
                 no_overflow(audit_page)
                 print(f"Image practice cold-load reservation, neutral alt, learning and timed review passed at {width}x{height}.",flush=True)
-            # External practice: read the checked-out candidate, never unpublished main.
-            external_folder="Chapters/Respiratory-System/External-Practice-MCQs/"
-            audit_page.goto(base+"?"+urlencode({"doc":external_folder}),wait_until="domcontentloaded")
+            # Exact publication holds: retained local history; no raw source or active quiz.
+            held=inventory["publicationHolds"]
+            assert held["slots"]==90 and held["scoreable"]==30 and 0<=held["uniqueStemsExcluded"]<=30
+            assert len(held["paths"])==4
+            assert all(r["path"] not in held["paths"] for c in inventory["chapters"] for r in c["records"])
+            audit_page.goto(base+"?"+urlencode({"doc":"Chapters/Respiratory-System/README.md"}),wait_until="domcontentloaded")
             ready(audit_page)
-            expect(audit_page.locator("#reader-title")).to_have_text("External Practice Tests")
-            expect(audit_page.locator("#sections a[data-study-section=External-Practice-MCQs]")).to_have_attribute("aria-current","page")
-            expect(audit_page.locator(".file-card")).to_have_count(3)
-            no_overflow(audit_page)
-            audit_page.goto(base+"?"+urlencode({"doc":"Chapters/Respiratory-System/External-Practice-MCQs/Respiratory-High-Yield-External-Test-03-30.md"}),wait_until="domcontentloaded")
-            ready(audit_page)
-            expect(audit_page.locator("#practice[data-scoreable=true]")).to_be_visible()
-            expect(audit_page.locator("#practice")).to_contain_text("30 questions available for practice.")
-            no_overflow(audit_page)
-            audit_page.goto(base+"?"+urlencode({"doc":"Chapters/Respiratory-System/External-Practice-MCQs/New-Heights-Academy-External-Test-02-50-Answer-Companion.md"}),wait_until="domcontentloaded")
-            ready(audit_page)
-            expect(audit_page.locator("#practice")).to_have_count(0)
-            no_overflow(audit_page)
-            print(f"External practice candidate category, 30-question quiz and read-only companion passed at {width}x{height}.",flush=True)
+            expect(audit_page.locator("#content")).not_to_contain_text("60 imported MCQs")
+            expect(audit_page.locator("#sections a[data-study-section=External-Practice-MCQs]")).to_have_count(0)
+            held_test=next(p for p in held["paths"] if p.endswith("External-Test-03-30.md"))
+            audit_page.evaluate("""p=>{localStorage.setItem('nursing-attempt-v1:'+p,JSON.stringify({signature:'retained-test',selected:{Q1:'A'},finished:false}));saveHistoryRow({path:p,id:'publication-hold-fixture',mode:'timed',score:1,percentage:10,total:30,correct:2,wrong:3,skipped:25,completedAt:1})}""",held_test)
+            held_history=audit_page.evaluate("""p=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>k.includes(p)||k.includes(encodeURIComponent(p))))""",held_test)
+            assert held_history
+            for held_path in held["paths"]+held["folderAliases"]:
+                audit_page.goto(base+"?"+urlencode({"doc":held_path}),wait_until="domcontentloaded")
+                expect(audit_page.locator("#status")).to_have_text("Temporarily unavailable",timeout=30000)
+                expect(audit_page.locator("[data-publication-hold=true]")).to_be_visible()
+                expect(audit_page.locator("#practice")).to_have_count(0)
+                if held_path==held_test:
+                    expect(audit_page.locator("[data-publication-hold=true]")).to_contain_text("2 correct")
+                    expect(audit_page.locator("[data-publication-hold=true]")).to_contain_text("unfinished attempt")
+                if held_path in held["paths"]:
+                    assert audit_page.request.get(base+"source-cache/"+held_path).status==404
+                    assert audit_page.request.get(base+"question-bank-cache/"+held_path+".json").status==404
+                no_overflow(audit_page)
+            assert audit_page.evaluate("""p=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>k.includes(p)||k.includes(encodeURIComponent(p))))""",held_test)==held_history
+            print(f"Exact publication holds: 90 slots / 30 scoreable removed from active counts; local attempt and history retained at {width}x{height}.",flush=True)
 
             # Versioned Informatics bank: preserve old path, original attempts and saved questions.
             legacy_path="Chapters/Professional-Ethics-Law-and-Informatics/MCQs/08-Electronic-Medication-Administration-and-Barcode-Safety-16-MCQs.md"

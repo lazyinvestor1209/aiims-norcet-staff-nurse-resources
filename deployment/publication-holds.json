@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "path": "Chapters/Respiratory-System/MCQs/Medical-Surgical-Test-01-Imported-60.md",
+      "blob": "1c4a8863170095ad62495b89fb73cba6b241a77a",
+      "slots": 60,
+      "scoreable": 0,
+      "reason": "source-reproduction-and-key-review"
+    },
+    {
+      "path": "Chapters/Respiratory-System/External-Practice-MCQs/Respiratory-High-Yield-External-Test-03-30.md",
+      "blob": "23eec15fdd1871c5cb8fb9b1fbf37055388590ba",
+      "slots": 30,
+      "scoreable": 30,
+      "reason": "source-reproduction-and-key-review"
+    },
+    {
+      "path": "Chapters/Respiratory-System/External-Practice-MCQs/New-Heights-Academy-External-Test-02-50-Answer-Companion.md",
+      "blob": "574c042e877516204b5c9da95f2181a1c8c1ad08",
+      "slots": 0,
+      "scoreable": 0,
+      "reason": "unfinished-answer-review"
+    },
+    {
+      "path": "Chapters/Respiratory-System/External-Practice-MCQs/README.md",
+      "blob": "54c7d7f8bdbfb449cedcd4811c850b1374002e46",
+      "slots": 0,
+      "scoreable": 0,
+      "reason": "catalog-of-held-resources"
+    }
+  ],
+  "folderAliases": [
+    "Chapters/Respiratory-System/External-Practice-MCQs/"
+  ]
+}
