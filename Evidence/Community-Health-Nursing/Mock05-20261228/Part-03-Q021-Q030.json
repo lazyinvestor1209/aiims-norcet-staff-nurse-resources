@@ -1,0 +1,212 @@
+[
+  {
+    "id": "CHN-M05-20261228-021",
+    "difficulty": "Easy",
+    "key": "A",
+    "objective": "Food expiry",
+    "stem": "A family finds a refrigerated food package whose use-by date passed yesterday. It was stored as directed and the package looks normal. What should the community nurse advise?",
+    "options": [
+      "Do not consume the expired food",
+      "Use the food after smelling it",
+      "Use it if the package is unopened",
+      "Extend the date by heating the food"
+    ],
+    "rationales": [
+      "The use-by date relates to safety under the stated conditions. A normal appearance does not establish that the food is safe after that date.",
+      "Some harmful organisms cannot be detected by smell.",
+      "An unopened package can still become unsafe beyond the specified period.",
+      "Heating does not provide a reliable extension of the use-by date."
+    ],
+    "source": "https://fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-022",
+    "difficulty": "Medium",
+    "key": "B",
+    "objective": "School allergen label check",
+    "stem": "A student with a known peanut allergy arrives at a school event. A teacher offers a new packaged snack that appears similar to the student's usual snack. What is the best action?",
+    "options": [
+      "Offer it because the brand is familiar",
+      "Check the complete label for allergen and cross-contact warnings and follow the student's agreed safe-food plan",
+      "Ask the child to eat a small amount as a test",
+      "Remove any visible peanuts before serving"
+    ],
+    "rationales": [
+      "Products from the same brand can have different ingredients and warnings.",
+      "Reading the specific label and following the agreed plan helps avoid hidden allergens. Do not offer the food if its safety is uncertain.",
+      "A small amount can still trigger a serious reaction in a susceptible child.",
+      "Removing visible pieces does not remove allergen already present in the food."
+    ],
+    "source": "https://www.cdc.gov/school-health-conditions/media/pdfs/20_316712-a_fa_guide_508tag.pdf#page=44",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-023",
+    "difficulty": "Difficult",
+    "key": "C",
+    "objective": "Foodborne outbreak negative sample limitations",
+    "stem": "A community outbreak team identifies a strong association between a particular salad and acute diarrhoea. The only leftover portion available for laboratory testing is negative for the suspected organism. How should the nurse interpret this result during the investigation?",
+    "options": [
+      "Exclude the salad and stop investigating it",
+      "Replace the epidemiological association with the single laboratory result",
+      "Keep the salad as a suspect exposure while reviewing sampling limits and the other evidence",
+      "Treat the negative test as proof that every portion was safe"
+    ],
+    "rationales": [
+      "An isolated negative result does not rule out a contaminated batch.",
+      "Epidemiological findings remain relevant when laboratory sampling is limited.",
+      "Contamination may not be evenly distributed and the sampled portion may not represent all portions. Investigators need to consider the combined evidence.",
+      "The result applies to the tested sample under the test conditions, not automatically the whole batch."
+    ],
+    "source": "https://www.cdc.gov/foodborne-outbreaks/outbreak-basics/investigation-steps.html",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-024",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "Safe thawing",
+    "stem": "A family plans to cook frozen meat the next morning. Where can the meat be safely left overnight to thaw?",
+    "options": [
+      "On the kitchen counter",
+      "In direct sunlight",
+      "In a basin of warm water",
+      "In a refrigerator"
+    ],
+    "rationales": [
+      "The surface may become warm enough for bacteria to multiply while the centre remains frozen.",
+      "Sunlight does not maintain a consistently cold temperature.",
+      "Warm water can bring the outer layer into temperatures that favour microbial growth.",
+      "Refrigerator thawing keeps the food cold during the gradual thawing process."
+    ],
+    "source": "https://ask.fsis.usda.gov/article/How-do-you-thaw-food-safely",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-025",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "Cooling leftover food",
+    "stem": "After preparing a large pot of cooked food for a community event, volunteers want to save the unused portion. Refrigeration is available. Which advice best supports safe cooling?",
+    "options": [
+      "Divide the food into shallow clean containers and refrigerate promptly",
+      "Leave the large covered pot on the counter until the following morning",
+      "Place the entire pot beside a fan for several hours",
+      "Store the food in one deep bucket at room temperature until it feels cool"
+    ],
+    "rationales": [
+      "Smaller shallow portions allow heat to escape more quickly and refrigeration reduces bacterial growth. Handle the leftovers promptly.",
+      "Long room-temperature storage permits growth of organisms.",
+      "A fan does not reliably keep the food at a safe storage temperature.",
+      "A deep mass can remain warm inside for a long time, even when the outside feels cooler."
+    ],
+    "source": "https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-026",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Damaged can safety",
+    "stem": "During a household food-safety visit, a nurse notices an unopened food can with a bulging lid. What advice is appropriate?",
+    "options": [
+      "Open and taste a little to check it",
+      "Reject the can without tasting its contents",
+      "Keep it if the expiry date has not passed",
+      "Press the lid flat and store it"
+    ],
+    "rationales": [
+      "A small tasting does not establish food safety and could expose a person to dangerous toxins.",
+      "Bulging can indicate gas formation or other serious package problems. The contents should not be consumed.",
+      "The printed date does not make damaged packaging safe.",
+      "Changing the appearance does not resolve the underlying contamination or damage."
+    ],
+    "source": "https://fostac.fssai.gov.in/doc/Food%20Safety%20training%20manual%20storage%2C%20transportation%20v2%20-%20June%2014%2C%202017%20with%20checklist.pdf#page=31",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-027",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "Food shelf life and storage conditions",
+    "stem": "A packaged dairy item states that it must remain refrigerated. It was left in a hot vehicle for several hours, but its use-by date is still three days away. Which explanation describes the key safety issue?",
+    "options": [
+      "Its printed date guarantees safety until the specified day",
+      "Refrigeration after the incident restores the original shelf life",
+      "The printed date assumes the required storage conditions were maintained",
+      "Its sealed packaging prevents growth of any microorganism"
+    ],
+    "rationales": [
+      "The use-by period is estimated under the labeled storage conditions.",
+      "Cooling again does not reverse the effects of prolonged unsafe storage.",
+      "A temperature excursion can compromise the food even before its printed date. Follow food-safety guidance rather than relying on the date alone.",
+      "Sealing does not necessarily make food sterile or prevent the growth of organisms already present."
+    ],
+    "source": "https://fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-028",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "Pasteurized milk choice",
+    "stem": "A pregnant woman asks the community nurse which type of milk is a safer choice when buying milk to drink. Which should the nurse recommend?",
+    "options": [
+      "Raw milk from a familiar vendor",
+      "Raw milk kept in a clean bottle",
+      "Raw milk with no unusual smell",
+      "Properly stored pasteurized milk"
+    ],
+    "rationales": [
+      "A familiar supplier does not establish that raw milk is free of harmful organisms.",
+      "A clean bottle does not eliminate microorganisms already in the milk.",
+      "Contamination can be present without an unusual smell.",
+      "Pasteurization uses controlled heat treatment to reduce dangerous microorganisms. Safe storage and handling are still important."
+    ],
+    "source": "https://www.who.int/docs/default-source/food-safety/five-keys-to-safer-food-poster/5keys-en.pdf",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-029",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "Mouldy nuts and mycotoxins",
+    "stem": "During a nutrition education session, a family asks whether visibly mouldy peanuts can be made safe by wiping off the surface growth. Which advice is most appropriate?",
+    "options": [
+      "Discard the affected nuts because toxins can extend beyond the visible growth",
+      "Wipe them and use them if the colour improves",
+      "Mix the nuts into fresh grain to dilute the affected portion",
+      "Roast them until the mouldy smell disappears"
+    ],
+    "rationales": [
+      "Some moulds produce harmful substances that can reach deeper into food. Surface cleaning does not reliably remove this risk.",
+      "An improved appearance is not evidence of safe food.",
+      "Mixing affected nuts with other food can spread the problem and does not reliably remove toxins.",
+      "Ordinary roasting and changes in smell cannot assure removal of the relevant toxins."
+    ],
+    "source": "https://www.who.int/news-room/fact-sheets/detail/mycotoxins",
+    "status": "Provisional; active and held semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-030",
+    "difficulty": "Difficult",
+    "key": "B",
+    "objective": "Foodborne outbreak traceback convergence",
+    "stem": "Two groups of patients with similar foodborne infections report eating salad sold under different brand names. Supply-chain records show both products were packed at one facility, although the shops and delivery routes differed. Which conclusion is most useful for the investigation?",
+    "options": [
+      "The shops are the common point because all salad was bought from retailers",
+      "Investigate the shared packing facility and upstream product supply as possible contamination points",
+      "Exclude a common source because the product brand names differ",
+      "Investigate only the delivery routes because the packing facility was shared"
+    ],
+    "rationales": [
+      "The shops were different; being the same type of outlet does not establish a shared contamination source.",
+      "The common packing point helps trace where contamination may have arisen, at that facility or earlier. It supports but does not prove the hypothesis without other evidence.",
+      "Different brands can have shared production or packing sources.",
+      "Different routes are less useful as a shared point than the identified common facility; the team should consider all relevant evidence."
+    ],
+    "source": "https://www.cdc.gov/foodborne-outbreaks/outbreak-basics/investigation-steps.html",
+    "status": "Provisional; active and held semantic screen pending"
+  }
+]
