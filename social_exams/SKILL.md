@@ -1,54 +1,67 @@
 # SarkariPe Exams Instagram publisher
 
-Target only **@sarkaripe.exams**. The existing Nursing workflows, secrets, approved Nursing
-template, ledger, media branches, and website must not be modified by this integration.
+Target only **@sarkaripe.exams**. Do not modify Nursing automation, templates, credentials,
+state or website. Preserve source IDs and existing confirmed ledger entries.
 
-## Schedule (IST)
-- 06:30: General awareness (static, evergreen questions at launch).
-- 10:30: Quantitative aptitude.
-- 14:30: Reasoning.
-- 18:30: English.
-- 22:30: Mixed revision.
+## Owner-approved daily schedule (IST)
+- 06:00: Six-slide MCQ carousel, one high-priority topic.
+- 10:00: 48-second concept Reel, simple English concept (10s), rule/formula (12s),
+  worked example (13s), quick trick (9s), promotion (4s).
+- 14:00: Six-slide MCQ carousel from a different subject/topic.
+- 18:00: 51-second MCQ Reel. One question and visible countdown (25s), answer with
+  simple-English explanation (12s), a distinct unanswered question asking viewers to
+  comment A/B/C/D (10s), promotion (4s).
+- No 22:30 post. All four SSC CGL Tier-I sections rotate through the four slots over
+  successive dates, so each day includes Quantitative Aptitude, Reasoning, English and
+  General Awareness. Subject/topic choices use the historically observed topic sources
+  in priority.py and editorial weights, not fabricated official frequencies.
+- Each carousel has exactly three easy MCQs from one chapter/topic: question, answer,
+  question, answer, unanswered comment question, website promotion. Reserve Q IDs
+  across formats; never repeat a published question. Select least-used weighted topic
+  with enough eligible original questions, and stop safely if inventory runs out.
+- GitHub UTC cron is 00:30, 04:30, 08:30, 12:30. Allow schedule delay up to 90 minutes,
+  no rerun publication, and recognize existing legacy :30 slot entries on migration.
 
-These are a proposed first schedule staggered from the Nursing publishing times to reduce
-simultaneous calls. No live scheduled posting until the owner enables it. GitHub schedules
-may be delayed. Refuse execution outside the 90-minute delivery window or on a rerun.
+## Brand and content
+- Fixed navy, ivory, amber, mint answer panel and official blue logo/Pe wordmark.
+  SSC CGL · CHSL · MTS labels; CGL PAST-EXAM TOPIC and ORIGINAL PRACTICE describe
+  evidence truthfully (not authenticated PYQs). 1080×1350 carousel, 1080×1920 Reel.
+- All answers use natural, detailed plain English, simple calculations, reasons and
+  why distractors do not fit where supported, without unsupported new facts.
+- Use Gemini-first via dedicated `EXAMS_GEMINI_API_KEY`; generate source-bound wording
+  and explanations, independent review of the exact options/key/topic/difficulty, and
+  source numeric and duplicate validation. Gemini also drafts the concept worked example;
+  concept rules/shortcuts are reviewed static teaching anchors. Render only from approved
+  templates. Missing/quota-limited/rejected Gemini or unsuitable draft uses the original
+  reviewed bank, never Nursing's credentials. Live verify-gemini requires actual AI success.
+- 1,005 eligible original practice items across 16 observed topics, including formula
+  variants, not 1,005 unique exam concepts or verbatim official PYQs. GK/English have a
+  smaller reserve; review and replenish regularly before topic-level exhaustion.
+- Approved slide 6 makes sarkaripe.pages.dev prominent, offers a daily study streak and
+  accurately labels free SSC MCQs, full mocks, daily practice, accuracy and practice
+  history as coming soon until actual availability is verified. No unverified claims,
+  fake counts or misleading links. Update wording only after verified feature launch.
+- Reels use original procedural soft mallet backing; the timed MCQ adds dry per-second
+  ticks and a reveal chime, no external or copyrighted audio. Challenge answer never
+  appears in caption or video. Encode H.264/AAC, 30 fps, exact duration and JPEG cover,
+  then verify codec, size, resolution and public file byte hashes before upload.
 
-## Rules
-- Use the six-card sky-blue 1080×1350 brand: question, detailed simple-English answer,
-  question, detailed simple-English answer, unanswered comment challenge, promotion.
-- Put SSC-style practice and Easy/Medium at the top. No time of day printed. Use mainly
-  easy one-step questions, at most one Medium if available. Avoid misleading or
-  unverified previous-year labels; this first pool contains no authenticated PYQs.
-- Gemini-first, using the existing secret and bounded alternate model. The model may
-  draft wording/explanations only from the supplied public original practice records.
-  Keep options, answers, source IDs and difficulty immutable. Independent-model review must
-  pass; numeric claims, basic format, duplicate history and rendering fit are checked.
-  If Gemini is unavailable, rate limited, returns invalid data or review rejects it, use
-  the exact original reviewed records. If the original bank is exhausted, stop safely,
-  not repeat questions or invent unsupported facts. Refill and review the bank regularly.
-- The initial source bank has 442 original items (36 GK, 240 maths, 120 reasoning,
-  46 English). The relatively small GK/English pools need replenishment after about
-  11–12 full publishing days. Math/logic items are formula-generated variants.
-  Do not claim that these are unique official exam questions or that any number of SSC
-  mock tests is already live on the website. Promotional card uses no unverified statistics.
-- Keep the Exams identity on every image. No unconfirmed Telegram link.
-- Never log token, secret, raw response, private account IDs or user credentials. No
-  command-line/URL query tokens. Only known-safe messages and a verified public post link.
-- Separate durable state ref and media prefix. Do not publish without exact target
-  account authorization, publishing-quota check, current-main checkout and write-ahead
-  intent in the ledger. Any incomplete/ambiguous state blocks new posts pending manual
-  reconciliation. Never blindly rerun after an ambiguous outcome.
+## Setup / safeguards
+1. Keep `EXAMS_IG_USER_ID` as the exact numeric Exams Graph account ID, never Nursing's.
+2. Store dedicated `EXAMS_IG_ACCESS_TOKEN` and separate `EXAMS_GEMINI_API_KEY` as Actions
+   secrets. Set variable `EXAMS_IG_TOKEN_SOURCE=dedicated`; no Nursing/shared token fallback.
+3. Run **verify-dedicated-token** on main; exact ID/username/available publishing quota,
+   no media or ledger writes. Success marker: EXAMS_ACCOUNT_VERIFIED.
+4. Run **verify-gemini** for slots 6, 10, 14, 18 as needed; requires live approved Gemini draft.
+   **preview** creates reviewed-bank artifacts without credentials. Inspect before enabling.
+5. `EXAMS_IG_PUBLISH_ENABLED=true` enables scheduled publishing only, `false` pauses.
+   No manual live publish mode. `EXAMS_GEMINI_ENABLED=false` disables AI, not reviewed fallback.
+6. Exact-current-main, account identity and quota checked before drafting, repeated before
+   reservation and again before publishing intent. Single separate concurrency group,
+   separate ledger and media refs; never auto-retry ambiguous or unverified publication.
+   Readback verifies expected media type and public permalink; Reel owner must be exact Exams.
+   No raw errors, request URLs with tokens, IDs or secrets in logs. Only fixed diagnostic
+   categories, quota counts, source category and verified public post permalink are logged.
 
-## One-time setup (no live publication)
-
-1. Set repository Actions **variable** `EXAMS_IG_USER_ID` to the numeric Instagram Graph account ID for @sarkaripe.exams. This is mandatory for live and read-only account verification. Do not use the Nursing ID, Facebook Page ID or an app-scoped identifier. The Exams publisher never uses account discovery or logs the configured ID.
-2. Prefer a dedicated Meta token for credential isolation. Assign the professional Exams Instagram asset to the appropriate Meta system user with publishing permission, then store the token as repository Actions **secret** `EXAMS_IG_ACCESS_TOKEN`. Never replace, revoke or copy Nursing's existing token. Separate credentials do not guarantee independent API quotas.
-3. Actions → **SarkariPe Exams Instagram automation** → Run workflow → main, mode **verify-dedicated-token**. It performs read-only direct exact-ID/username and quota checks; no media or ledger writes. The success marker is `EXAMS_ACCOUNT_VERIFIED`. If intentionally checking a previously authorized shared token instead, **verify-existing-token** is a separate read-only mode using the existing `IG_ACCESS_TOKEN`; this must not print or modify it.
-4. Only select a token source after its account probe succeeds: repository variable `EXAMS_IG_TOKEN_SOURCE=dedicated` (preferred) or `existing` if explicitly chosen and authorized.
-5. Run **verify-gemini** to validate a live draft and inspect the six-card artifact. Scheduled generation uses Gemini by default unless `EXAMS_GEMINI_ENABLED=false`. Store a dedicated Exams Gemini API key as repository Actions **secret** `EXAMS_GEMINI_API_KEY` (prefer a separate Google project for independent project rate limits). Nursing's `GEMINI_API_KEY` is never used by Exams; missing, rejected or quota-limited Exams generation uses the reviewed local bank, while a read-only live Gemini verification fails rather than claiming AI success. Preview mode never accesses any secret.
-6. Only after the owner explicitly approves the account and schedule, reviews the rendered cards and has enough validated question reserve, set `EXAMS_IG_PUBLISH_ENABLED=true`. Remove/set false to pause. Manual workflow has no publish option. Each live run verifies exact account and quota before Gemini/render, then before reservation and again before durable publish intent. Missing or invalid ID, wrong account, revoked authorization, or unavailable quota stops publication safely. Reverify read-only after reauthorizing; do not retry an ambiguous publication.
-
-Read-only account diagnostics use fixed categories: `EXAMS_CONFIG_ID_MISSING_OR_INVALID`, `EXAMS_CONFIG_TOKEN_MISSING`, `EXAMS_CONFIG_TOKEN_OR_API_VERSION_INVALID`, `EXAMS_DIRECT_ACCOUNT_PERMISSION_DENIED`, `EXAMS_DIRECT_ACCOUNT_UNAVAILABLE`, `EXAMS_ACCOUNT_IDENTITY_MISMATCH`, and `EXAMS_QUOTA_UNKNOWN_OR_EXHAUSTED`. They intentionally omit provider bodies and configured credential/account values. Check Actions jobs **verify-account**, **verify-gemini**, **preview-and-test**, and
-**publish** for respective failures. The public workflow log purposely omits raw
-provider errors. Never request or paste a token into chat, an issue, or a PR.
+Actions jobs: verify-account, verify-gemini, preview-and-test, publish. Reconcile any ambiguous
+ledger state manually before enabling more posts. Reverify credential access after changes.
