@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM11-071",
+    "d": "M",
+    "chapter": "Eye-and-ENT-Nursing",
+    "topic": "MRI internal auditory meati for localizing signs despite mild hearing threshold",
+    "stem": "An adult with hearing loss is assessed by an audiovestibular specialist. The degree of hearing loss on pure-tone audiometry is mild, but a separate localizing neurological sign raises concern about a cerebellopontine angle lesion. Under NICE NG98, which investigation should the nurse anticipate the specialist arranging?",
+    "opts": [
+      "MRI of the internal auditory meati regardless of the relatively mild pure-tone threshold.",
+      "Repeat pure-tone audiometry only, and consider imaging only if hearing becomes profoundly impaired.",
+      "Routine earwax removal as the sole investigation for the neurological sign.",
+      "A screening eye-pressure measurement in place of imaging the auditory pathway."
+    ],
+    "rationales": [
+      "NICE recommends MRI of the internal auditory meati when localizing signs or symptoms suggest a vestibular schwannoma or another cerebellopontine angle lesion, irrespective of pure-tone thresholds. Mild measured hearing loss does not exclude a lesion when another localizing sign is present.",
+      "Repeat audiometry can monitor hearing but cannot establish whether a suspected lesion is present. The specific recommendation is not restricted to profound hearing loss.",
+      "Cerumen removal may help conductive hearing loss when wax is the cause, but it would not adequately investigate a localizing neurological sign.",
+      "Eye-pressure measurement assesses a different problem and does not image the internal auditory canals or cerebellopontine angle."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng98/chapter/recommendations"
+  },
+  {
+    "id": "NM11-072",
+    "d": "E",
+    "chapter": "Eye-and-ENT-Nursing",
+    "topic": "Specialist ear care referral after two unsuccessful irrigation attempts",
+    "stem": "A suitably trained practitioner has made two appropriate attempts at electronic ear irrigation for impacted earwax, using the recommended softening measures. Both attempts were unsuccessful and the adult remains symptomatic. What next step does NICE NG98 recommend?",
+    "opts": [
+      "Refer to a specialist ear-care or ENT service for wax removal.",
+      "Continue repeated irrigation indefinitely until the wax is removed.",
+      "Ask the patient to insert a cotton bud deeply into the ear canal.",
+      "Change to manual syringing without further assessment."
+    ],
+    "rationales": [
+      "NICE advises referral when irrigation is unsuccessful after the second attempt. A specialist ear-care or ENT service can assess the cause and select a safe alternative removal technique.",
+      "Repeated unsuccessful attempts can cause discomfort or injury and are not the recommended pathway.",
+      "Cotton buds can push wax deeper and damage the canal or eardrum.",
+      "Manual syringing is not recommended by NICE; the practitioner should arrange appropriate specialist care rather than improvise."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng98/chapter/recommendations"
+  },
+  {
+    "id": "NM11-073",
+    "d": "E",
+    "chapter": "Eye-and-ENT-Nursing",
+    "topic": "Consider second hearing aid at follow-up for bilateral hearing loss",
+    "stem": "An adult with suitable hearing loss in both ears initially chose a single hearing aid. At the planned audiology follow-up the person is satisfied with its comfort but still struggles to identify the direction of sounds. Which option should the nurse support discussing with the audiologist under NICE NG98?",
+    "opts": [
+      "Consider a second hearing aid after reviewing the person's preferences and needs.",
+      "Keep one aid permanently because using two can never provide any further advantage.",
+      "Remove the working aid because difficulty locating sounds proves that it is harmful.",
+      "Choose a second aid without discussing it with the person."
+    ],
+    "rationales": [
+      "NICE advises considering a second device at follow-up when an adult with bilateral hearing loss initially chose one. Two aids can help some people distinguish sound direction and hear better in noise. The decision should account for the individual's goals and preferences.",
+      "A single hearing aid may help, but the person can still benefit from a second one. An initial preference can be revisited.",
+      "Difficulty locating sounds may reflect bilateral hearing loss rather than damage caused by the working device.",
+      "The person should actively participate in decisions about a second aid and receive appropriate fitting and follow-up."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng98/chapter/recommendations"
+  },
+  {
+    "id": "NM11-074",
+    "d": "M",
+    "chapter": "Eye-and-ENT-Nursing",
+    "topic": "Alternative anterior chamber depth assessment when gonioscopy cannot be completed",
+    "stem": "A patient is referred for assessment of possible glaucoma. Due to a physical disability, the ophthalmologist determines that the patient cannot safely participate in contact gonioscopy. Which alternative assessment of peripheral anterior chamber depth does NICE NG81 specify in this situation?",
+    "opts": [
+      "The van Herick peripheral anterior chamber depth assessment.",
+      "A Snellen chart alone as a measurement of anterior chamber depth.",
+      "Amsler grid testing to directly measure the drainage angle.",
+      "A bedside color vision test as a replacement for chamber-depth assessment."
+    ],
+    "rationales": [
+      "The van Herick method is a slit-lamp technique estimating peripheral anterior chamber depth. NICE specifies its use when circumstances rule out gonioscopy, such as inability to participate in the examination. The specialist determines further assessment if needed.",
+      "Snellen testing measures visual acuity, not the anatomical depth of the chamber.",
+      "An Amsler grid helps identify central visual distortion; it does not directly assess the drainage angle or peripheral chamber depth.",
+      "Color vision tests assess color discrimination rather than anterior segment anatomy."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng81/resources/glaucoma-diagnosis-and-managementpdf-1837689655237#page=7"
+  },
+  {
+    "id": "NM11-075",
+    "d": "M",
+    "chapter": "Eye-and-ENT-Nursing",
+    "topic": "Pupil dilation before repeat optic nerve imaging when view inadequate",
+    "stem": "At a planned glaucoma reassessment, an ophthalmic examiner cannot obtain an adequate view of the optic nerve head and surrounding area. There is no contraindication to pupil dilation following specialist assessment. Which preparation does NICE NG81 specify before repeating stereoscopic slit-lamp biomicroscopy or optic nerve-head imaging?",
+    "opts": [
+      "Dilate the pupils as directed by the ophthalmic team.",
+      "Repeat the same image through the undilated pupil without changing the technique.",
+      "Measure intraocular pressure in place of obtaining an optic nerve view.",
+      "Use a visual acuity chart as a substitute for examining the optic nerve head."
+    ],
+    "rationales": [
+      "NICE recommends dilating pupils when the view of the optic nerve head is inadequate before repeating the specified examination or imaging. A wider pupil permits a clearer view of posterior eye structures. Contraindications and medication safety must be considered by the clinical team.",
+      "Repeating an unchanged technique may leave the same poor view and miss relevant optic nerve findings.",
+      "Intraocular pressure is an important independent assessment, but it cannot show the structural appearance of the optic nerve head.",
+      "Visual acuity is useful but does not replace examination of optic nerve structure in glaucoma monitoring."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng81/resources/glaucoma-diagnosis-and-management-pdf-1837689655237#page=17"
+  },
+  {
+    "id": "NM11-076",
+    "d": "D",
+    "chapter": "Gynecological-and-Reproductive-Nursing",
+    "topic": "Urgent endometrial ultrasound consideration for unexplained discharge with thrombocytosis at age 55+",
+    "stem": "A 58-year-old postmenopausal woman returns with persistent, unexplained vaginal discharge despite initial clinical assessment. Repeat blood counts show thrombocytosis. She has not reported vaginal bleeding. According to NICE NG12 recommendation 1.5.13, which additional investigation should be considered specifically to assess for possible endometrial cancer?",
+    "opts": [
+      "An urgent direct-access ultrasound scan of the uterus and pelvis through the appropriate pathway.",
+      "No endometrial investigation because postmenopausal bleeding has not been reported.",
+      "A routine screening cervical smear as the only investigation of the persistent discharge.",
+      "Wait until the patient reaches 60, because this specific ultrasound recommendation begins at that age."
+    ],
+    "rationales": [
+      "The named pathway supports considering urgent ultrasound for people aged 55 and above who have unexplained vaginal discharge with thrombocytosis, even without a reported episode of bleeding. The investigation seeks the underlying cause; it does not establish cancer by itself.",
+      "Bleeding is not required when this separate age-and-discharge combination is present.",
+      "Cervical screening has a different purpose and cannot replace clinical investigation of persistent unexplained discharge and possible endometrial disease.",
+      "The age threshold for this recommendation is 55, not 60. The patient's age and findings already meet the stated criteria."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer"
+  },
+  {
+    "id": "NM11-077",
+    "d": "D",
+    "chapter": "Oncology-and-Palliative-Care",
+    "topic": "Suspected bladder cancer referral for age 60 with unexplained microscopic haematuria and raised blood WBC",
+    "stem": "An adult aged exactly 60 years has repeated non-visible haematuria, no dysuria and no established urinary infection or alternative cause. A full blood count confirms an elevated white-cell count. According to NICE NG12, which referral decision is appropriate?",
+    "opts": [
+      "Arrange suspected bladder cancer pathway referral because age 60 or above with unexplained non-visible haematuria and a raised blood white-cell count meets the stated criterion.",
+      "Wait until dysuria also appears, because both dysuria and a raised white-cell count are required.",
+      "Use the criterion only for people older than 60, not those aged exactly 60.",
+      "Delay all further evaluation until visible haematuria occurs."
+    ],
+    "rationales": [
+      "NICE specifies the suspected bladder cancer referral pathway for people aged 60 and above with unexplained non-visible haematuria and either dysuria or a raised blood white-cell count. The patient meets the age boundary and one of the two alternative associated features. Other causes still need assessment.",
+      "The recommendation allows either dysuria or a raised white-cell count; both are not required.",
+      "The wording is 60 and above, so someone exactly 60 meets the age criterion.",
+      "Visible haematuria has its own referral pathway. Waiting for visible blood is not necessary when the specific non-visible haematuria criterion is already met."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer"
+  },
+  {
+    "id": "NM11-078",
+    "d": "D",
+    "chapter": "Oncology-and-Palliative-Care",
+    "topic": "Age-specific PSA threshold comparison for symptomatic adults",
+    "stem": "Four men with possible symptoms of prostate cancer have had clinical evaluation and PSA testing. Which result is above the corresponding age-specific PSA threshold in NICE NG12 Table 2 and therefore supports considering a suspected prostate cancer referral after discussing clinical circumstances?",
+    "opts": [
+      "A 59-year-old with PSA 3.6 micrograms/L.",
+      "A 49-year-old with PSA 2.5 micrograms/L.",
+      "A 65-year-old with PSA 4.5 micrograms/L.",
+      "A 75-year-old with PSA 6.5 micrograms/L."
+    ],
+    "rationales": [
+      "For ages 50–59, the threshold is a PSA value above 3.5 micrograms/L. A value of 3.6 meets that criterion. PSA is not diagnostic proof and clinical judgment, preferences and comorbidities remain relevant.",
+      "For ages 40–49, the specified threshold is more than 2.5, so a result exactly 2.5 is not above that boundary. Other clinical indications can still justify referral.",
+      "For ages 60–69, the threshold is more than 4.5. A result exactly equal to 4.5 does not exceed this named threshold.",
+      "For ages 70–79, the threshold is more than 6.5. Equality at 6.5 does not satisfy the specific above-threshold test; the clinician still assesses symptoms and other findings."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer"
+  },
+  {
+    "id": "NM11-079",
+    "d": "E",
+    "chapter": "Perioperative-Nursing",
+    "topic": "Tissue viability expertise for selection of secondary-intention surgical wound dressings",
+    "stem": "A surgical wound has deliberately been left open to heal from the base upward by secondary intention. The ward team needs advice selecting a suitable interactive dressing under NICE NG125. Which specialist should the nurse contact?",
+    "opts": [
+      "A tissue viability nurse or another clinician with tissue viability expertise.",
+      "A dietitian as the sole specialist responsible for choosing the dressing.",
+      "An infection prevention nurse as the sole clinician to select it without wound-care input.",
+      "A physiotherapist as the sole clinician for the dressing regimen."
+    ],
+    "rationales": [
+      "NICE recommends seeking tissue viability expertise for selecting suitable dressings for surgical wounds healing by secondary intention. The assessment can account for drainage, the surrounding skin, infection concerns and healing progress.",
+      "Nutritional support may assist healing, but does not replace specialized wound assessment for dressing selection.",
+      "Infection prevention expertise may support safe practices; the dressing itself should be selected with tissue viability expertise.",
+      "Physiotherapy may support mobility and recovery, but is not the specific wound dressing expertise named in this recommendation."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng125/resources/surgical-site-infections-preventionand-treatment-pdf-66141660564421#page=14"
+  },
+  {
+    "id": "NM11-080",
+    "d": "M",
+    "chapter": "Geriatric-Nursing",
+    "topic": "Equivalent comorbidity diagnosis and treatment access for people living with dementia",
+    "stem": "An older adult with moderate dementia has increasing breathlessness and a history of heart disease. A colleague suggests declining further clinical investigation solely because the person has dementia. Which response reflects NICE NG97?",
+    "opts": [
+      "Arrange appropriate assessment and equal access to relevant diagnosis and treatment, adapting communication and decisions to the patient's needs.",
+      "Exclude the person from specialist assessment because dementia makes other medical problems untreatable.",
+      "Offer a medication change without evaluating the breathlessness, since the person may not describe symptoms precisely.",
+      "Use the dementia diagnosis alone to decide the limits of all future care."
+    ],
+    "rationales": [
+      "NICE requires equivalent access to diagnosis, treatment and care services for other health conditions in people living with dementia. The team should assess symptoms, adapt the approach to communication and capacity, and consider the person's preferences, clinical benefits and burdens. Dementia alone is not a reason to exclude care.",
+      "People with dementia can have treatable comorbidities. Specialist assessment may be appropriate depending on individual circumstances.",
+      "Breathlessness needs clinical assessment; communication difficulties do not justify an unassessed medication change.",
+      "Individual goals and clinical circumstances should guide care decisions, rather than assuming the dementia diagnosis determines every treatment choice."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng97/resources/dementia-assessment-management-and-supportfor-people-living-with-dementiaand-their-carers-pdf-1837760199109/#page=30"
+  }
+]
