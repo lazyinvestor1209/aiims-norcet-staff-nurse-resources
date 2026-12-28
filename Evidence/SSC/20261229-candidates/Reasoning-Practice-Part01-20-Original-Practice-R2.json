@@ -1,0 +1,800 @@
+{
+  "schema": 1,
+  "exam": "ssc",
+  "publicationStatus": "evidence-only-not-active",
+  "questionCount": 20,
+  "practiceQuestionCount": 20,
+  "mockQuestionCount": 0,
+  "chapters": [
+    {
+      "id": "reasoning-logical",
+      "name": "Logical reasoning and general intelligence",
+      "subject": "reasoning",
+      "topics": [
+        {
+          "id": "analogy",
+          "name": "Analogy"
+        },
+        {
+          "id": "classification",
+          "name": "Classification"
+        },
+        {
+          "id": "spatial-orientation",
+          "name": "Spatial orientation"
+        },
+        {
+          "id": "word-building",
+          "name": "Word building"
+        },
+        {
+          "id": "inference",
+          "name": "Inference"
+        },
+        {
+          "id": "symbolic-operations",
+          "name": "Symbolic operations"
+        },
+        {
+          "id": "letter-series",
+          "name": "Letter series"
+        },
+        {
+          "id": "coding",
+          "name": "Coding"
+        },
+        {
+          "id": "critical-thinking",
+          "name": "Critical thinking"
+        },
+        {
+          "id": "problem-solving",
+          "name": "Problem solving"
+        },
+        {
+          "id": "venn",
+          "name": "Venn"
+        },
+        {
+          "id": "statement-inference",
+          "name": "Statement inference"
+        },
+        {
+          "id": "arrangement",
+          "name": "Arrangement"
+        },
+        {
+          "id": "data-sufficiency",
+          "name": "Data sufficiency"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ssc:reasoning-practice-001-001",
+      "chapterId": "reasoning-logical",
+      "topicId": "analogy",
+      "text": "A sieve separates particles by size. Which device performs a closely related sorting function?",
+      "options": [
+        "A stopwatch that measures time",
+        "An electric kettle that heats water",
+        "A coin sorter that separates coins by diameter",
+        "A lamp that gives light"
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. A stopwatch measures duration rather than sorting objects.\n\nB. Incorrect. A kettle changes temperature rather than sorting.\n\nC. Correct. Both separate objects using a physical size difference.\n\nD. Incorrect. A lamp produces light rather than separating objects.",
+      "difficulty": "easy",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §§13.10–13.11: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 and #page=32; CHSL 2026 §§13.10.2,13.11.2: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21 and #page=23. Authoring record Evidence/SSC/reasoning-practice-001-candidate.json; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "objective": "Identify a device that sorts objects by physical size",
+      "optionRationales": [
+        "A stopwatch measures duration rather than sorting objects.",
+        "A kettle changes temperature rather than sorting.",
+        "Both separate objects using a physical size difference.",
+        "A lamp produces light rather than separating objects."
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:reasoning-practice-001-002",
+      "chapterId": "reasoning-logical",
+      "topicId": "classification",
+      "text": "Which item does not belong to the group based on how it is normally used?",
+      "options": [
+        "Chisel",
+        "Envelope",
+        "Parcel box",
+        "Padded mailer"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. A chisel is a cutting or shaping tool, not postal packaging.\n\nB. Incorrect. An envelope is packaging for mailing.\n\nC. Incorrect. A parcel box is postal packaging.\n\nD. Incorrect. A padded mailer is packaging for mailing.",
+      "difficulty": "easy",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §§13.10–13.11: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 and #page=32; CHSL 2026 §§13.10.2,13.11.2: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21 and #page=23. Authoring record Evidence/SSC/reasoning-practice-001-candidate.json; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "objective": "Classify postal packaging by its usual function",
+      "optionRationales": [
+        "A chisel is a cutting or shaping tool, not postal packaging.",
+        "An envelope is packaging for mailing.",
+        "A parcel box is postal packaging.",
+        "A padded mailer is packaging for mailing."
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:reasoning-practice-001-021",
+      "chapterId": "reasoning-logical",
+      "topicId": "spatial-orientation",
+      "objective": "Interpret geographical direction on a map printed with north at the bottom",
+      "difficulty": "easy",
+      "text": "A map is printed with north at the bottom and east at the left. An arrow points diagonally towards its upper-right corner. Which geographical direction does the arrow indicate?",
+      "options": [
+        "North-east",
+        "North-west",
+        "South-east",
+        "South-west"
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. North-east points down-left on this map.\n\nB. Incorrect. North-west points down-right on this map.\n\nC. Incorrect. South-east points up-left on this map.\n\nD. Correct. The top represents south and the right represents west. Combining these gives south-west.",
+      "optionRationales": [
+        "North-east points down-left on this map.",
+        "North-west points down-right on this map.",
+        "South-east points up-left on this map.",
+        "The top represents south and the right represents west. Combining these gives south-west."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independently reviewed replacement for held ssc:reasoning-practice-001-003; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:reasoning-practice-001-022",
+      "chapterId": "reasoning-logical",
+      "topicId": "word-building",
+      "objective": "Recognise a word-ladder move that changes exactly one letter in place and preserves length",
+      "difficulty": "easy",
+      "text": "In a word ladder, each move must change exactly one letter while keeping the other letters in their positions and preserving the word length. Which word is a valid next step from DUST?",
+      "options": [
+        "DESK",
+        "DUSK",
+        "MUSTY",
+        "STUD"
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. DESK changes U to E and T to K, so it changes two letters.\n\nB. Correct. DUSK changes only the final T to K; D, U and S remain in place.\n\nC. Incorrect. MUSTY has five letters, whereas DUST has four. The length must not change.\n\nD. Incorrect. STUD changes several positions, not just one letter in its original place.",
+      "optionRationales": [
+        "DESK changes U to E and T to K, so it changes two letters.",
+        "DUSK changes only the final T to K; D, U and S remain in place.",
+        "MUSTY has five letters, whereas DUST has four. The length must not change.",
+        "STUD changes several positions, not just one letter in its original place."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independently reviewed replacement for held ssc:reasoning-practice-001-004; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:reasoning-practice-001-005",
+      "chapterId": "reasoning-logical",
+      "topicId": "inference",
+      "text": "A display always shows exactly one of two symbols: a star or a triangle. It currently does not show a star. Which statement must be true?",
+      "options": [
+        "It shows both symbols.",
+        "It shows a triangle.",
+        "It shows neither symbol.",
+        "It shows a star."
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. The two symbols cannot be displayed together.\n\nB. Correct. Exactly one symbol is shown; excluding the star leaves the triangle.\n\nC. Incorrect. The display must show one of the two symbols.\n\nD. Incorrect. The stem expressly excludes the star.",
+      "difficulty": "easy",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §§13.10–13.11: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 and #page=32; CHSL 2026 §§13.10.2,13.11.2: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21 and #page=23. Authoring record Evidence/SSC/reasoning-practice-001-candidate.json; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "objective": "Infer the remaining symbol under an exactly-one exclusion",
+      "optionRationales": [
+        "The two symbols cannot be displayed together.",
+        "Exactly one symbol is shown; excluding the star leaves the triangle.",
+        "The display must show one of the two symbols.",
+        "The stem expressly excludes the star."
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:reasoning-practice-001-023",
+      "chapterId": "reasoning-logical",
+      "topicId": "symbolic-operations",
+      "objective": "Compare the results of two arithmetic operations applied in reversed order",
+      "difficulty": "easy",
+      "text": "Operation S adds 3 to the current number, and operation D doubles the current number. Starting with 5, what are the final results of (S then D) and (D then S), in that order?",
+      "options": [
+        "13, 16",
+        "16, 16",
+        "13, 13",
+        "16, 13"
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. These are the two correct results but in the opposite order.\n\nB. Incorrect. S then D gives 16; D then S instead gives 13, so they are not both 16.\n\nC. Incorrect. D then S gives 13; S then D instead gives 16, so they are not both 13.\n\nD. Correct. S then D gives (5 + 3) × 2 = 16. D then S gives (5 × 2) + 3 = 13. Changing the order changes the result.",
+      "optionRationales": [
+        "These are the two correct results but in the opposite order.",
+        "S then D gives 16; D then S instead gives 13, so they are not both 16.",
+        "D then S gives 13; S then D instead gives 16, so they are not both 13.",
+        "S then D gives (5 + 3) × 2 = 16. D then S gives (5 × 2) + 3 = 13. Changing the order changes the result."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independently reviewed replacement for held ssc:reasoning-practice-001-006; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:reasoning-practice-001-007",
+      "chapterId": "reasoning-logical",
+      "topicId": "letter-series",
+      "text": "Complete the letter-pair sequence: AZ, CX, EV, GT, __.",
+      "options": [
+        "IR",
+        "HS",
+        "IS",
+        "JR"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. First letters move forward two places; second letters move backward two places. G,T becomes I,R.\n\nB. Incorrect. H moves only one step from G and S only one step from T.\n\nC. Incorrect. The first letter I is correct but the second must be R, not S.\n\nD. Incorrect. J skips I and the first-letter pattern.",
+      "difficulty": "easy",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §§13.10–13.11: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 and #page=32; CHSL 2026 §§13.10.2,13.11.2: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21 and #page=23. Authoring record Evidence/SSC/reasoning-practice-001-candidate.json; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "objective": "Continue letter pairs with equal opposite alphabet steps",
+      "optionRationales": [
+        "First letters move forward two places; second letters move backward two places. G,T becomes I,R.",
+        "H moves only one step from G and S only one step from T.",
+        "The first letter I is correct but the second must be R, not S.",
+        "J skips I and the first-letter pattern."
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:reasoning-practice-001-008",
+      "chapterId": "reasoning-logical",
+      "topicId": "coding",
+      "text": "A code reverses a word and then appends its first original letter. How is MEND coded?",
+      "options": [
+        "DNEMD",
+        "MENDM",
+        "DNEMM",
+        "DNME"
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. D is the first letter of the reversed word, not the original.\n\nB. Incorrect. The word must be reversed first.\n\nC. Correct. MEND reversed is DNEM; its first original letter is M, giving DNEMM.\n\nD. Incorrect. The internal letters are out of order and the appended M is missing.",
+      "difficulty": "easy",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §§13.10–13.11: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 and #page=32; CHSL 2026 §§13.10.2,13.11.2: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21 and #page=23. Authoring record Evidence/SSC/reasoning-practice-001-candidate.json; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "objective": "Reverse a word and append its original first letter",
+      "optionRationales": [
+        "D is the first letter of the reversed word, not the original.",
+        "The word must be reversed first.",
+        "MEND reversed is DNEM; its first original letter is M, giving DNEMM.",
+        "The internal letters are out of order and the appended M is missing."
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:reasoning-practice-001-009",
+      "chapterId": "reasoning-logical",
+      "topicId": "critical-thinking",
+      "text": "A clerk may archive a record if it is signed by two different officials OR one supervisor. Record P has a supervisor's signature only; Q has two copies of the same non-supervisor official’s signature; R has signatures from two different officials. Which records meet the rule?",
+      "options": [
+        "P, Q and R",
+        "Q and R only",
+        "P and Q only",
+        "P and R only"
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. Q fails even though two signatures appear.\n\nB. Incorrect. Q has signatures from only one distinct non-supervisor official and does not meet either route.\n\nC. Incorrect. Q fails and R qualifies.\n\nD. Correct. P meets the supervisor route; R meets the two distinct officials route.",
+      "difficulty": "medium",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §§13.10–13.11: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 and #page=32; CHSL 2026 §§13.10.2,13.11.2: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21 and #page=23. Authoring record Evidence/SSC/reasoning-practice-001-candidate.json; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "objective": "Apply alternative signature rules with distinct officials and one supervisor",
+      "optionRationales": [
+        "Q fails even though two signatures appear.",
+        "Q has signatures from only one distinct non-supervisor official and does not meet either route.",
+        "Q fails and R qualifies.",
+        "P meets the supervisor route; R meets the two distinct officials route."
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:reasoning-practice-001-024",
+      "chapterId": "reasoning-logical",
+      "topicId": "critical-thinking",
+      "objective": "Identify circular justification that restates a conclusion instead of giving independent evidence",
+      "difficulty": "medium",
+      "text": "A committee says a particular plan is the best choice. Which reason simply restates that conclusion rather than providing separate evidence in its favour?",
+      "options": [
+        "The plan requires fewer staff than the alternatives.",
+        "Its overall suitability is higher than that of every competing plan.",
+        "The plan satisfies the stated deadline.",
+        "The plan is the only one that meets the required capacity."
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. Fewer required staff is a separate practical feature that can be compared between plans.\n\nB. Correct. Saying its overall suitability is higher than that of every competing plan merely repeats the claim that it is the best. It supplies no separate fact to support that conclusion.\n\nC. Incorrect. Meeting the deadline is an independently checkable feature relevant to choosing a plan.\n\nD. Incorrect. Meeting the required capacity is an independently checkable reason that distinguishes this plan from the others.",
+      "optionRationales": [
+        "Fewer required staff is a separate practical feature that can be compared between plans.",
+        "Saying its overall suitability is higher than that of every competing plan merely repeats the claim that it is the best. It supplies no separate fact to support that conclusion.",
+        "Meeting the deadline is an independently checkable feature relevant to choosing a plan.",
+        "Meeting the required capacity is an independently checkable reason that distinguishes this plan from the others."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independently reviewed replacement for held ssc:reasoning-practice-001-010; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:reasoning-practice-001-011",
+      "chapterId": "reasoning-logical",
+      "topicId": "critical-thinking",
+      "text": "A team notices that members using a new revision app score higher than other members. Which additional finding would most weaken the claim that the app itself caused the improvement?",
+      "options": [
+        "App users had higher scores before they chose to use it.",
+        "All members had equal access to the app.",
+        "The app contains quizzes used for revision.",
+        "The team used the same final test for everyone."
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. Higher scores before app use suggest that pre-existing ability could explain the difference, instead of the app.\n\nB. Incorrect. Equal access does not explain why the groups differed in performance.\n\nC. Incorrect. The presence of quizzes makes it plausible that the app could help, rather than weakening the claim.\n\nD. Incorrect. A common final test improves comparability and does not reveal a competing explanation.",
+      "difficulty": "medium",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §§13.10–13.11: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 and #page=32; CHSL 2026 §§13.10.2,13.11.2: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21 and #page=23. Authoring record Evidence/SSC/reasoning-practice-001-candidate.json; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "objective": "Identify baseline group differences as a competing explanation for performance",
+      "optionRationales": [
+        "Higher scores before app use suggest that pre-existing ability could explain the difference, instead of the app.",
+        "Equal access does not explain why the groups differed in performance.",
+        "The presence of quizzes makes it plausible that the app could help, rather than weakening the claim.",
+        "A common final test improves comparability and does not reveal a competing explanation."
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:reasoning-practice-001-025",
+      "chapterId": "reasoning-logical",
+      "topicId": "spatial-orientation",
+      "objective": "Infer a model's side-view silhouette height from the tallest stack along each line of sight",
+      "difficulty": "medium",
+      "text": "A model consists of vertical stacks of identical unit cubes on a 2×3 grid. From west to east, the north row has stack heights of 1, 3 and 2 cubes, and the south row has heights of 2, 1 and 2 cubes. Viewed directly from the east, looking along the east-west rows, what are the maximum silhouette heights of the north and south rows respectively?",
+      "options": [
+        "2 cubes, 2 cubes",
+        "3 cubes, 1 cube",
+        "1 cube, 2 cubes",
+        "3 cubes, 2 cubes"
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. The closest east-side north stack is 2 cubes high, but a taller stack of 3 lies behind it and extends above it.\n\nB. Incorrect. The north silhouette is 3 cubes, but the south row has 2-cube stacks, so its silhouette is not 1 cube.\n\nC. Incorrect. The west-side north stack is 1 cube, but the 3-cube middle stack determines that row’s highest level.\n\nD. Correct. Stacks line up along each row in this side view. The north row reaches its maximum at 3 cubes, and the south row at 2 cubes.",
+      "optionRationales": [
+        "The closest east-side north stack is 2 cubes high, but a taller stack of 3 lies behind it and extends above it.",
+        "The north silhouette is 3 cubes, but the south row has 2-cube stacks, so its silhouette is not 1 cube.",
+        "The west-side north stack is 1 cube, but the 3-cube middle stack determines that row’s highest level.",
+        "Stacks line up along each row in this side view. The north row reaches its maximum at 3 cubes, and the south row at 2 cubes."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independently reviewed replacement for held ssc:reasoning-practice-001-012; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:reasoning-practice-001-026",
+      "chapterId": "reasoning-logical",
+      "topicId": "word-building",
+      "objective": "Find a common ordered four-letter subsequence by deleting exactly one letter from each five-letter word",
+      "difficulty": "medium",
+      "text": "A filing rule treats two five-letter words as equivalent if erasing exactly one letter from each leaves the same four letters in the same order. Which pair is equivalent under this rule?",
+      "options": [
+        "SHORE / SHINE",
+        "TRAIN / TRIAL",
+        "CRANE / CRATE",
+        "BRICK / BLINK"
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. Only S, H and E are common to the two words; four common letters are impossible.\n\nB. Incorrect. T, R, A and I are common, but A and I appear in the opposite order. Erasing one letter from each cannot produce all four in the same order.\n\nC. Correct. Erase N from CRANE and T from CRATE. Both become CRAE, with the remaining letters in the same order.\n\nD. Incorrect. Only B, I and K are common to the two words; four common letters are impossible.",
+      "optionRationales": [
+        "Only S, H and E are common to the two words; four common letters are impossible.",
+        "T, R, A and I are common, but A and I appear in the opposite order. Erasing one letter from each cannot produce all four in the same order.",
+        "Erase N from CRANE and T from CRATE. Both become CRAE, with the remaining letters in the same order.",
+        "Only B, I and K are common to the two words; four common letters are impossible."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independently reviewed replacement for held ssc:reasoning-practice-001-013; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:reasoning-practice-001-014",
+      "chapterId": "reasoning-logical",
+      "topicId": "coding",
+      "text": "A code for a word is formed by writing its length followed by the difference between the alphabetical position of its last and first letters (last minus first). For example, CAT becomes 317. What is the code for MINT?",
+      "options": [
+        "47",
+        "37",
+        "49",
+        "44"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. MINT has four letters. T is 20th and M is 13th, so 20−13=7; the code is 47.\n\nB. Incorrect. The difference is correct, but MINT has four letters, not three.\n\nC. Incorrect. This uses 9 instead of the position difference 7.\n\nD. Incorrect. This repeats the length instead of computing the difference.",
+      "difficulty": "medium",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §§13.10–13.11: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 and #page=32; CHSL 2026 §§13.10.2,13.11.2: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21 and #page=23. Authoring record Evidence/SSC/reasoning-practice-001-candidate.json; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "objective": "Encode word length followed by the alphabet-position difference of its endpoints",
+      "optionRationales": [
+        "MINT has four letters. T is 20th and M is 13th, so 20−13=7; the code is 47.",
+        "The difference is correct, but MINT has four letters, not three.",
+        "This uses 9 instead of the position difference 7.",
+        "This repeats the length instead of computing the difference."
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:reasoning-practice-001-015",
+      "chapterId": "reasoning-logical",
+      "topicId": "venn",
+      "text": "A club has 30 members. Of them, 23 play chess and 19 play carrom. What is the smallest possible number who play both games?",
+      "options": [
+        "7",
+        "12",
+        "11",
+        "19"
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. An overlap of 7 would require 35 distinct members, exceeding 30.\n\nB. Correct. 23+19−30=12. If the union includes all 30, this minimum is attained.\n\nC. Incorrect. An overlap of 11 would require 31 distinct members, exceeding 30.\n\nD. Incorrect. An overlap of 19 is possible but is the maximum, not the minimum.",
+      "difficulty": "medium",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §§13.10–13.11: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 and #page=32; CHSL 2026 §§13.10.2,13.11.2: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21 and #page=23. Authoring record Evidence/SSC/reasoning-practice-001-candidate.json; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "objective": "Find a minimum two-set intersection from the total population bound",
+      "optionRationales": [
+        "An overlap of 7 would require 35 distinct members, exceeding 30.",
+        "23+19−30=12. If the union includes all 30, this minimum is attained.",
+        "An overlap of 11 would require 31 distinct members, exceeding 30.",
+        "An overlap of 19 is possible but is the maximum, not the minimum."
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:reasoning-practice-001-016",
+      "chapterId": "reasoning-logical",
+      "topicId": "problem-solving",
+      "text": "A machine processes an input list by moving the last item to the front, then swapping the second and fourth positions. The output is C, D, A, B. What was the input?",
+      "options": [
+        "A, B, D, C",
+        "D, A, B, C",
+        "B, A, D, C",
+        "C, B, A, D"
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. A, B, D, C swaps the first and second positions of the correct input. Moving C to the front and swapping positions 2 and 4 gives C, D, B, A, not the required C, D, A, B.\n\nB. Incorrect. This does not undo the swap and rotation in reverse order.\n\nC. Correct. Undo the swap first: C,B,A,D. Then move C from the front to the end: B,A,D,C.\n\nD. Incorrect. This is the intermediate list after undoing the second step.",
+      "difficulty": "medium",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §§13.10–13.11: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 and #page=32; CHSL 2026 §§13.10.2,13.11.2: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21 and #page=23. Authoring record Evidence/SSC/reasoning-practice-001-candidate.json; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "objective": "Invert a list rotation followed by a position swap in reverse order",
+      "optionRationales": [
+        "A, B, D, C swaps the first and second positions of the correct input. Moving C to the front and swapping positions 2 and 4 gives C, D, B, A, not the required C, D, A, B.",
+        "This does not undo the swap and rotation in reverse order.",
+        "Undo the swap first: C,B,A,D. Then move C from the front to the end: B,A,D,C.",
+        "This is the intermediate list after undoing the second step."
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:reasoning-practice-001-017",
+      "chapterId": "reasoning-logical",
+      "topicId": "critical-thinking",
+      "text": "Three boxes X, Y and Z contain exactly one prize. Labels say: X: 'Prize is in Y'; Y: 'Prize is not in Y'; Z: 'Prize is not in X'. Exactly one label is true. Where is the prize?",
+      "options": [
+        "Y",
+        "X",
+        "Z",
+        "Cannot be determined"
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. If Y contains the prize, labels X and Z are true, giving two truths.\n\nB. Correct. If X contains the prize, labels X and Z are false and label Y is true: exactly one.\n\nC. Incorrect. If Z contains the prize, labels Y and Z are true, giving two truths.\n\nD. Incorrect. Testing each of the three possibilities leaves only X.",
+      "difficulty": "difficult",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §§13.10–13.11: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 and #page=32; CHSL 2026 §§13.10.2,13.11.2: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21 and #page=23. Authoring record Evidence/SSC/reasoning-practice-001-candidate.json; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "objective": "Deduce prize location when exactly one label is true",
+      "optionRationales": [
+        "If Y contains the prize, labels X and Z are true, giving two truths.",
+        "If X contains the prize, labels X and Z are false and label Y is true: exactly one.",
+        "If Z contains the prize, labels Y and Z are true, giving two truths.",
+        "Testing each of the three possibilities leaves only X."
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:reasoning-practice-001-018",
+      "chapterId": "reasoning-logical",
+      "topicId": "statement-inference",
+      "text": "If a file is approved, it is logged. If a file is logged, it receives an ID. File X has no ID. Which statement is forced?",
+      "options": [
+        "X was approved but not logged.",
+        "X was logged but awaiting approval.",
+        "X was not approved and was not logged.",
+        "X must have been deleted."
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. Approval guarantees logging and an ID.\n\nB. Incorrect. Logging guarantees an ID, contradicting the premise.\n\nC. Correct. No ID means not logged; no logging in turn means not approved.\n\nD. Incorrect. Deletion is not part of the stated rules.",
+      "difficulty": "difficult",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §§13.10–13.11: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 and #page=32; CHSL 2026 §§13.10.2,13.11.2: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21 and #page=23. Authoring record Evidence/SSC/reasoning-practice-001-candidate.json; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "objective": "Apply contraposition twice to a chained two-step implication",
+      "optionRationales": [
+        "Approval guarantees logging and an ID.",
+        "Logging guarantees an ID, contradicting the premise.",
+        "No ID means not logged; no logging in turn means not approved.",
+        "Deletion is not part of the stated rules."
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:reasoning-practice-001-019",
+      "chapterId": "reasoning-logical",
+      "topicId": "arrangement",
+      "text": "Six people A–F occupy equally spaced seats around a circle. B is opposite A. C is immediately clockwise from B. D is not next to B. E is immediately clockwise from F. Who is immediately clockwise from A?",
+      "options": [
+        "D",
+        "E",
+        "C",
+        "F"
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. D must be in the remaining seat after an adjacent F,E pair is placed; it is not the clockwise neighbour of A.\n\nB. Incorrect. E must immediately follow F and is therefore in the second clockwise seat from A.\n\nC. Incorrect. C is immediately clockwise from B, not from A.\n\nD. Correct. Set A at position 0, B at 3, C at 4. Free positions are 1,2,5. The only remaining adjacent clockwise pair is 1,2, so F sits at 1 and E at 2; D sits at 5.",
+      "difficulty": "difficult",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §§13.10–13.11: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 and #page=32; CHSL 2026 §§13.10.2,13.11.2: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21 and #page=23. Authoring record Evidence/SSC/reasoning-practice-001-candidate.json; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "objective": "Deduce an immediate clockwise neighbour from circular seating constraints",
+      "optionRationales": [
+        "D must be in the remaining seat after an adjacent F,E pair is placed; it is not the clockwise neighbour of A.",
+        "E must immediately follow F and is therefore in the second clockwise seat from A.",
+        "C is immediately clockwise from B, not from A.",
+        "Set A at position 0, B at 3, C at 4. Free positions are 1,2,5. The only remaining adjacent clockwise pair is 1,2, so F sits at 1 and E at 2; D sits at 5."
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:reasoning-practice-001-020",
+      "chapterId": "reasoning-logical",
+      "topicId": "data-sufficiency",
+      "text": "A report is assigned to exactly one of four desks (A, B, C, D). Desk A handles maps and invoices, B handles maps and letters, C handles letters and invoices, and D handles invoices only. Which desk has the report? Statement I: Its assigned desk handles letters. Statement II: Its assigned desk handles invoices. Which choice is correct?",
+      "options": [
+        "Both together are sufficient, neither alone is sufficient.",
+        "II alone is sufficient.",
+        "Neither, even together, is sufficient.",
+        "I alone is sufficient."
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. Only C handles both letters and invoices. I alone and II alone each leave multiple desks.\n\nB. Incorrect. II leaves A, C or D, so it is insufficient.\n\nC. Incorrect. The intersection of the two eligible sets is exactly one desk.\n\nD. Incorrect. I leaves B or C, so it is insufficient.",
+      "difficulty": "difficult",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original syllabus-aligned practice, not PYQ. CGL 2026 §§13.10–13.11: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30 and #page=32; CHSL 2026 §§13.10.2,13.11.2: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21 and #page=23. Authoring record Evidence/SSC/reasoning-practice-001-candidate.json; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1",
+        "chsl-2026-tier1",
+        "cgl-2026-tier2-paper1-session1",
+        "chsl-2026-tier2-session1"
+      ],
+      "objective": "Combine two individually insufficient statements to identify a unique assignment",
+      "optionRationales": [
+        "Only C handles both letters and invoices. I alone and II alone each leave multiple desks.",
+        "II leaves A, C or D, so it is insufficient.",
+        "The intersection of the two eligible sets is exactly one desk.",
+        "I leaves B or C, so it is insufficient."
+      ],
+      "purpose": "practice"
+    }
+  ],
+  "mocks": [],
+  "candidateReview": {
+    "status": "independent-content-pass-publication-pending",
+    "sourceCommit": "6741481745905ee86379b2cd24cbda1eff83839e",
+    "sourceBlob": "49c7f6d58c9ccafecd6997dccc6463ec2e376d93",
+    "sourcePath": "Evidence/SSC/reasoning-practice-001-candidate.json",
+    "scope": "Independent exact key and rationale review of all 20 original records. Retained 14; held six duplicate learning objectives and replaced with new IDs. Original artifact and all prior bytes remain unchanged. No active publication or previous-year attribution.",
+    "held": [
+      {
+        "questionId": "ssc:reasoning-practice-001-003",
+        "reason": "Diagonal point reflection tests the same coordinate swap as earlier GovPrep diagonal-fold question.",
+        "replacementId": "ssc:reasoning-practice-001-021"
+      },
+      {
+        "questionId": "ssc:reasoning-practice-001-004",
+        "reason": "Word construction under letter-frequency constraints repeats earlier GovPrep word-building questions.",
+        "replacementId": "ssc:reasoning-practice-001-022"
+      },
+      {
+        "questionId": "ssc:reasoning-practice-001-006",
+        "reason": "Same 2x minus y custom operator appears in an earlier GovPrep question.",
+        "replacementId": "ssc:reasoning-practice-001-023"
+      },
+      {
+        "questionId": "ssc:reasoning-practice-001-010",
+        "reason": "Admission requiring a valid pass repeats earlier GovPrep permission and entry inference.",
+        "replacementId": "ssc:reasoning-practice-001-024"
+      },
+      {
+        "questionId": "ssc:reasoning-practice-001-012",
+        "reason": "Clockwise quarter-turn point positioning is materially close to previously authored GovPrep point rotation.",
+        "replacementId": "ssc:reasoning-practice-001-025"
+      },
+      {
+        "questionId": "ssc:reasoning-practice-001-013",
+        "reason": "Alphabetic prefix followed by numeric suffix sorting repeats earlier GovPrep indexing questions.",
+        "replacementId": "ssc:reasoning-practice-001-026"
+      }
+    ],
+    "retainedClarifications": [
+      {
+        "questionId": "ssc:reasoning-practice-001-009",
+        "change": "Q has two copies of the same non-supervisor official’s signature; option B explanation clarified."
+      },
+      {
+        "questionId": "ssc:reasoning-practice-001-016",
+        "change": "Option A correctly identifies first-versus-second position swap and resulting list."
+      }
+    ],
+    "reviewedCorpus": "Current 20 SSC practice, first 100 SSC mock evidence, 20 P02 practice evidence, prior private GovPrep 398 extracted reasoning stems plus three additional PR62 questions. Separate independent check screened 403 GovPrep reasoning stems and additional candidates. No exact stems or remaining observed duplicate tested objectives in reviewed scope. Not a whole-corpus or future-branch dedup guarantee.",
+    "difficulty": {
+      "easy": 8,
+      "medium": 8,
+      "difficult": 4
+    },
+    "answerBalance": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+    },
+    "statusNote": "All questions remain reviewed:false until coordinated active catalog validation. No mock owner, no change to active bank."
+  }
+}
