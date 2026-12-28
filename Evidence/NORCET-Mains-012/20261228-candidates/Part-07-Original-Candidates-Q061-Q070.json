@@ -1,0 +1,280 @@
+{
+  "status": "Candidate only — non-learner, no active scoring or publication.",
+  "part": "Part 07, Q061–Q070, Section 2 third ten",
+  "count": 10,
+  "difficulty": {
+    "E": 4,
+    "M": 4,
+    "D": 2
+  },
+  "cumulative": {
+    "items": 70,
+    "E": 28,
+    "M": 28,
+    "D": 14,
+    "optionRationales": 280
+  },
+  "target": {
+    "questions": 160,
+    "E": 64,
+    "M": 64,
+    "D": 32,
+    "sections": 4,
+    "sectionQuestions": 40,
+    "sectionTarget": {
+      "E": 16,
+      "M": 16,
+      "D": 8
+    },
+    "minutesPerSection": 45,
+    "marking": "+1/-1/3/0",
+    "content": "Nursing only; no GK, Aptitude, or SSC."
+  },
+  "prior": {
+    "head": "c1b44c790b048bb6c6d174e939e8fcb871317443",
+    "part01Blob": "d98d64dcd40da2606b378e2f6d775601dccabb16",
+    "part02Blob": "437da13c99bbb60a679288707d79e46a25485f97",
+    "part03Blob": "5657e93b6cdb9bbc8e937d8c7b8107d784c6e626",
+    "part04Blob": "4aba9edb15e485ee20d85809f3e204fb91975770",
+    "part05Blob": "07abc736ad7ed571ebe11061832ccb1a4663fc8c",
+    "part06Blob": "ee6b3cedc1c7fd44085a1de89a2dad679ebe6545"
+  },
+  "finalAssembly": "Correct option remains opts[0] in this Evidence. For final section-2 assembly use deterministic aligned option/rationale permutation to make A/B/C/D 10 each (4E4M2D per letter), without modifying prior candidate source bytes.",
+  "sourceBoard": {
+    "main": "f1ef63164612ab8e125af11a53743998cccd6f1a",
+    "base": "bcffaabf9ee8e3e316cc3e47379262367bfe8a25",
+    "baseKeyedOccurrences": 49241,
+    "baseExportSha256": "f02022f1be53d1d52062bce3b31672a568458efb2c92913a66f94ea3d72fd797",
+    "exactDelta": {
+      "source": "Current main compare, #834 exact four files: 20 CP, 20 Hypothermia, two non-scoring release review files; canonical parser returned 40 keyed contributions",
+      "deltaExportSha256": "6eec97bfc098e42bea77bc1402432adc74d65fef1454ea9700d4d5a3b4247ce8",
+      "hypothermia": "3ddd99b646f539f1f7b6b303bc81e95401a87a44",
+      "cerebralPalsy": "59cf067e26787813309c10eec25ee672380854ab"
+    },
+    "screenedOccurrences": 49301,
+    "caveat": "Exact canonical parser keyed occurrences including active, archived, Evidence and Drafts duplicates; not unique live total.",
+    "postScreenedMainDelta": "Current comparison through f1ef6316: #841 20 Eye/Ear topical medication questions active exact bank cf12dea5416152ce2af2449e2508a9d0a1afa71a, review d1a03ab7f4a32f8b9dd2e5dcf98d49ff1e55b2a0, canonical parser 20 keyed and zero rejected; prior #838/#840 SSC/social and #839 policy gate do not change nursing questions. Four repaired Respiratory objectives screened as current peers."
+  },
+  "sourceVerification": {
+    "references": "Official NHM RBSK childhood diabetes guidance or current NICE PDFs, with PDF page locators as verified. Q63 NG210 1.3.12 starts p14, risk context p15; Q69 NG137 1.11.3--1.11.6 p31; Q70 NG145 1.5.8 p16."
+  },
+  "screening": {
+    "active": "Canonical parser corpus 49,301 keyed active/archived/Evidence/Drafts occurrences, TF-IDF top8 reviewed stem+actual key (English stop words, sublinear TF-IDF 1–2 grams). Targeted objective queries, second exact Q066/Q068 top12. Rejected earlier exercise ketone branch, MND orthoses, carer exercise, open-wound photography availability, DKA-related duplicate insulin continuation, IV-iron monitoring and ESA initiation interval, twin routine antenatal FBC, perineal hygiene and examination/reassurance, and diabetes ID alert where equivalents already exist. Q068 removed existing basal-insulin continuation cue and now tests facility access contingency only. Final Q064 updated key top8 re-reviewed, closest Mains008 teacher distress and social anxiety environment support distinct from diabetes-specific case-reporting to MHT.",
+    "comparisonNotes": [
+      "Q061 specific designated nursing team beneficiary registration, supplies and attendance role, distinct from Mains008 weekly clinic scheduling or patient-record continuity.",
+      "Q062 earlier discussion for MND specifically where speech/cognitive ability is expected to deteriorate, distinct from voice banking/communication device changes and generic advance-care definition.",
+      "Q063 antenatal prevention from week20 with first-degree relative, distinguished from existing 3-month supervised treatment for established urinary symptoms.",
+      "Q064 RBSK teacher reporting to specific Mobile Health Team for suspected diabetes, distinct from generic school distress discussion or other RBSK team roles.",
+      "Q065 previous-day low blunts protective autonomic and glucose-raising responses to another low during exercise, distinct from exercise-induced insulin absorption, medication timing, or higher-risk glycaemic targets.",
+      "Q066 after haemostasis confirmed continue secondary-prevention low-dose aspirin, distinct from clopidogrel specialist discussion during active UGIB, diverticulitis ibuprofen review and need to repeat endoscopy if haemostasis uncertain.",
+      "Q067 frequent unexplained lows despite clinical review warrant thyroid/coeliac/renal cause evaluation; distinct from cognitive tests after recurrent hypoglycaemic seizures and insulin dose review.",
+      "Q068 child with stable clinical appearance and no home glucose or ketone access, arrange repeated facility tests, distinct from prior continuing insulin, urine ketone alternatives and urgent deterioration with known ketones.",
+      "Q069 gestation-specific twin labour fetal monitoring decision, distinct from dual-channel configuration, separating identical traces, abnormal second twin CTG delivery decision, and preterm labour tocolysis.",
+      "Q070 monitoring intervals in untreated children with TSH<10 risk features vs none, distinct from prior Mains011 thyroid dysgenesis treatment decision and adult observation interval."
+    ],
+    "held": "Independent urgent_mock_navigation exact48e83292bdfb5083ef025cf5d1fde9ef21292e26 ALL10 PASS vs 4,032 retained/current/peer rows and intra70; Q066/Q068 final revised; Q066 no prior haemostasis+secondary aspirin objective, Q068 facility access action distinct urine-only modality limit and no basal continuation cue. No peer overlap including Eye/Ear and respiratory repairs. Final exact clinical precision revision 08ac1db5bd4640048a40b90481f5fd67eee5465c changes Q064 teacher role wording, and Q069/70 source URLs only. Independent final exact08ac1db5 all70 intra and 4,032 held/peer re-screen PASS, Q064 nearest school psychosocial distress programme distinct; Q069/70 source-only.",
+    "clinical": "Independent release_verify exact48e83292bdfb5083ef025cf5d1fde9ef21292e26 clinical/source/difficulty pass on nine including dual-case D Q069/70; Q064 teacher responsibility needed role precision (school teacher reports to MHT and supports school environment; HWA/peer educators have separate listed referral/parent communication tasks). Revised exact08ac1db5bd4640048a40b90481f5fd67eee5465c adopts precise teacher role and indexed official source URLs for Q069/70. Independent final exact08ac1db readback confirmed only Q064 option/rationale and Q069/70 URLs changed; all10 final clinical/calibration PASS 4E4M2D, 40 option rationales, unambiguous keys. Evidence only."
+  },
+  "items": [
+    {
+      "id": "NM12-061",
+      "d": "E",
+      "chapter": "Community-Health-Nursing",
+      "topic": "District child diabetes clinic nursing responsibilities",
+      "stem": "A district hospital starts a weekly clinic for children with diabetes under India's RBSK programme. Which assignment belongs to the designated nursing staff?",
+      "opts": [
+        "Register diagnosed children, maintain insulin and supply stocks, and track attendance at follow-up visits.",
+        "Enter aggregate programme data into the NCD portal and report it to the district NCD cell.",
+        "Make the initial medical diagnosis and independently choose the insulin prescription.",
+        "Provide specialist psychological therapy as the only clinical responsibility."
+      ],
+      "rationales": [
+        "The nurse keeps track of children receiving care, dispenses prescribed supplies and helps prevent interruptions in follow-up.",
+        "Routine portal entry and reporting are assigned to the data entry operator in the programme's staffing plan.",
+        "Medical diagnosis and prescription selection are responsibilities of the qualified prescribing clinician.",
+        "Psychological support is part of the multidisciplinary clinic, not the designated nurse's sole role."
+      ],
+      "src": "https://nhm.gov.in/images/pdf/programmes/RBSK/Guidance-Document-on-Diabetes-Mellitus-in-Children-2026_English.pdf#page=134"
+    },
+    {
+      "id": "NM12-062",
+      "d": "E",
+      "chapter": "Neurological-System",
+      "topic": "Earlier future-care conversations in motor neurone disease",
+      "stem": "A person with motor neurone disease can currently communicate decisions but is expected to lose speech and develop cognitive difficulties. When should the nurse offer a discussion about future care preferences?",
+      "opts": [
+        "At an earlier opportunity while the person can participate, using suitable communication support.",
+        "Only after speech is no longer possible, when the full impact of disease becomes clear.",
+        "When the family has reached agreement about the person's care preferences.",
+        "At the next hospital admission, regardless of how quickly symptoms progress."
+      ],
+      "rationales": [
+        "Early discussion gives the person more chance to express wishes. Changing speech or thinking should prompt timely support, not an assumption that the person lacks capacity.",
+        "Waiting until speech is lost may make communication harder when the person could have contributed earlier.",
+        "Family can support discussion if the person wishes, but family agreement cannot replace the person's own participation and decisions.",
+        "A new admission is not required to offer this discussion. The expected progression is enough reason to offer it earlier."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng42/resources/motor-neurone-disease-assessment-and-management-1837449470149#page=18"
+    },
+    {
+      "id": "NM12-063",
+      "d": "E",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Antenatal prevention of pelvic floor dysfunction",
+      "stem": "At the 20-week antenatal visit, a woman with no pelvic floor symptoms reports that her mother has pelvic floor dysfunction. Which preventive option should the midwife consider under NICE guidance?",
+      "opts": [
+        "A supervised pelvic floor muscle training programme lasting three months.",
+        "Waiting for urinary or bowel leakage before any supervised preventive exercise.",
+        "A routine course of abdominal strength training as a substitute for pelvic floor training.",
+        "A supervised pelvic floor course only after a planned assisted vaginal birth."
+      ],
+      "rationales": [
+        "A parent is a first-degree relative. For pregnant women with this history, a three-month supervised programme can be considered from around this stage, even before symptoms start.",
+        "Prevention does not require symptoms to appear first; family history is enough to consider this option.",
+        "General abdominal exercise does not substitute for training the specific pelvic floor muscles with appropriate supervision.",
+        "Some birth injuries also justify postnatal training, but the woman's current family history provides an antenatal indication."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng210/resources/pelvic-floor-dysfunction-prevention-and-nonsurgical-management-pdf-66143768482501#page=15"
+    },
+    {
+      "id": "NM12-064",
+      "d": "E",
+      "chapter": "Community-Health-Nursing",
+      "topic": "School reporting pathway for childhood diabetes",
+      "stem": "A school teacher notices a pupil has unusual thirst, frequent toilet visits and unexpected weight loss. Under India's RBSK childhood diabetes programme, which school-level action is assigned to the teacher?",
+      "opts": [
+        "Report the symptomatic child to the Mobile Health Team and help maintain a supportive school environment.",
+        "Wait for the next scheduled annual screening before informing the team.",
+        "Ask other pupils to confirm a diabetes diagnosis before recording a referral.",
+        "Start an insulin regimen at school while awaiting the health team's assessment."
+      ],
+      "rationales": [
+        "Teachers can recognize suspicious changes through daily contact. Reporting to the Mobile Health Team enables assessment, while a supportive school environment helps children receive care without stigma; urgent symptoms need urgent care.",
+        "Waiting for a scheduled screening can delay assessment of a potentially serious condition.",
+        "Classmates cannot diagnose diabetes; confirmation needs clinical assessment and testing.",
+        "A teacher should not start insulin without a medical diagnosis and prescribed management plan."
+      ],
+      "src": "https://nhm.gov.in/images/pdf/programmes/RBSK/Guidance-Document-on-Diabetes-Mellitus-in-Children-2026_English.pdf#page=134"
+    },
+    {
+      "id": "NM12-065",
+      "d": "M",
+      "chapter": "Endocrine-System",
+      "topic": "Effect of recent hypoglycaemia on exercise safety",
+      "stem": "An adolescent with type 1 diabetes had a treated episode of low blood sugar yesterday and plans a supervised cycle ride today. Why should the nurse pay particular attention to the glucose monitoring and individualized carbohydrate plan?",
+      "opts": [
+        "A recent low can weaken the body's warning and glucose-raising responses to another low.",
+        "A recent low temporarily makes insulin unable to lower blood glucose during exercise.",
+        "A treated low protects against exercise-related hypoglycaemia until the next day.",
+        "The previous low means carbohydrate intake is unnecessary if the starting glucose is normal."
+      ],
+      "rationales": [
+        "A recent low can make the usual nerve and hormone response less effective. Another episode may develop more easily or be noticed later; the activity plan should account for this risk.",
+        "Insulin still lowers glucose; a prior low does not make insulin inactive during exercise.",
+        "The earlier episode does not provide a protective period. It may actually make another low more likely.",
+        "Normal starting glucose is only one piece of information; insulin, food and planned exercise still matter."
+      ],
+      "src": "https://nhm.gov.in/images/pdf/programmes/RBSK/Guidance-Document-on-Diabetes-Mellitus-in-Children-2026_English.pdf#page=87"
+    },
+    {
+      "id": "NM12-066",
+      "d": "M",
+      "chapter": "Gastrointestinal-System",
+      "topic": "Low-dose aspirin after control of upper gastrointestinal bleeding",
+      "stem": "A person taking prescribed low-dose aspirin after a previous myocardial infarction has an upper gastrointestinal bleed. Endoscopic treatment has controlled the bleeding and haemostasis is confirmed. Which medication plan should the nurse clarify with the responsible clinician under NICE CG141?",
+      "opts": [
+        "Continue low-dose aspirin for secondary vascular prevention once bleeding has been controlled.",
+        "Withhold aspirin until a repeat endoscopy several months later regardless of cardiac risk.",
+        "Replace aspirin with regular ibuprofen to preserve antiplatelet protection.",
+        "Increase aspirin to a high analgesic dose after endoscopic haemostasis."
+      ],
+      "rationales": [
+        "Aspirin reduces recurrent vascular events after myocardial infarction. Once haemostasis is achieved, the guidance supports continuation of low-dose aspirin following prescriber review and clinical monitoring.",
+        "Prolonged withholding may increase the risk of another vascular event. The recommendation does not require waiting for a repeat endoscopy months later.",
+        "Ibuprofen is not a substitute for prescribed antiplatelet prevention and can increase gastrointestinal bleeding risk.",
+        "The indication is low-dose secondary prevention, not pain relief or a higher aspirin dose. Increasing the dose without an indication introduces unnecessary risk."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg141/resources/acute-upper-gastrointestinal-bleeding-in-over-16s-management-pdf-35109565796293#page=10"
+    },
+    {
+      "id": "NM12-067",
+      "d": "M",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Investigating recurrent unexplained childhood hypoglycaemia",
+      "stem": "A child receiving insulin for type 1 diabetes has frequent unexplained low glucose readings despite review of food, activity and insulin administration. What additional assessment should the nurse discuss with the paediatric diabetes team?",
+      "opts": [
+        "Evaluate for previously unrecognized thyroid underactivity, coeliac disease and kidney-function problems.",
+        "Limit further testing to the child's cholesterol and triglyceride levels.",
+        "Arrange only a fasting C-peptide test as the complete assessment.",
+        "Assume the glucose meter is faulty and postpone assessment until the next routine annual visit."
+      ],
+      "rationales": [
+        "Other disorders may affect food absorption, glucose regulation or insulin clearance. The team should consider these possible contributors while protecting the child from further low glucose.",
+        "Lipid tests are relevant to some aspects of diabetes care but do not address the specified causes of recurrent unexplained episodes.",
+        "C-peptide may help answer questions about insulin production, but alone it does not evaluate these possible contributing conditions.",
+        "Meter accuracy should be checked if indicated, but repeated unexplained lows need timely clinical review and a prevention plan."
+      ],
+      "src": "https://nhm.gov.in/images/pdf/programmes/RBSK/Guidance-Document-on-Diabetes-Mellitus-in-Children-2026_English.pdf#page=104"
+    },
+    {
+      "id": "NM12-068",
+      "d": "M",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Sick-day monitoring when home tests are unavailable",
+      "stem": "A child with type 1 diabetes has a febrile illness. The family has no way to measure glucose or ketones at home, although the child is currently alert and able to drink. What is the most appropriate advice under India's childhood diabetes guidance?",
+      "opts": [
+        "Arrange prompt healthcare facility assessment with repeated glucose and ketone measurements.",
+        "Wait until the fever resolves before arranging tests.",
+        "Use changes in thirst and urine frequency alone to estimate glucose and ketone levels.",
+        "Book a single fasting glucose test after the illness has resolved."
+      ],
+      "rationales": [
+        "Illness may change glucose and ketones even before severe symptoms develop. A healthcare facility can provide testing and help guide the sick-day plan. Vomiting, altered alertness or breathing changes require urgent assessment.",
+        "Fever resolution does not establish safe glucose control, and without a meter there is no reliable home way to detect changes.",
+        "Symptoms cannot reliably show the glucose or ketone levels needed for safe treatment decisions.",
+        "A delayed single test does not provide the repeated information needed to detect deterioration during illness."
+      ],
+      "src": "https://nhm.gov.in/images/pdf/programmes/RBSK/Guidance-Document-on-Diabetes-Mellitus-in-Children-2026_English.pdf#page=147"
+    },
+    {
+      "id": "NM12-069",
+      "d": "D",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Twin fetal monitoring according to gestation in established labour",
+      "stem": "Two women with twin pregnancies arrive in established labour. One is at 24 weeks 5 days and the other at 29 weeks 2 days. Neither has an additional indication that changes the monitoring plan. Which paired approach matches NICE NG137?",
+      "opts": [
+        "At 24+5 involve a senior obstetrician in shared monitoring discussions; at 29+2 offer continuous cardiotocography.",
+        "Offer intermittent auscultation to both as the routine twin-labour plan.",
+        "Offer continuous cardiotocography to both without an individualized senior discussion for the earlier gestation.",
+        "Use a senior shared discussion at 24+5 but prefer routine intermittent auscultation at 29+2."
+      ],
+      "rationales": [
+        "At 23+0 to 25+6 weeks, involve the senior obstetrician and woman in deciding monitoring because circumstances at very early gestation matter. Beyond 26 weeks, continuous CTG is offered in established twin labour.",
+        "Routine intermittent listening is not recommended at the later gestation in established twin labour; the earlier case also needs a specific individualized discussion.",
+        "The later CTG recommendation does not replace the senior individualized discussion required at the earlier gestation.",
+        "The early part is appropriate, but routine intermittent auscultation is not the recommended approach beyond 26 weeks for established twin labour."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng137/resources/twin-and-tripletpregnancy-pdf-66141724389829#page=31"
+    },
+    {
+      "id": "NM12-070",
+      "d": "D",
+      "chapter": "Endocrine-System",
+      "topic": "Monitoring untreated subclinical hypothyroidism in children",
+      "stem": "Two symptom-free children aged 9 years have persistent TSH below 10 mIU/L and age-appropriate FT4; specialists have chosen observation rather than treatment. Child A has raised thyroid autoantibodies and child B has no features suggesting underlying thyroid disease. Neither has reached a point where monitoring can stop. Which routine TSH and FT4 monitoring intervals should the nurse expect to be considered under NICE NG145?",
+      "opts": [
+        "Child A every 3–6 months; child B every 6–12 months.",
+        "Child A every 6–12 months; child B every 3–6 months.",
+        "Both every 1–3 months as the routine age-based surveillance schedule.",
+        "Child A once a year; child B every 2–3 years."
+      ],
+      "rationales": [
+        "The antibodies suggest underlying thyroid disease and justify closer monitoring in child A. Child B has no such features, so the routine interval can be longer while observation remains appropriate.",
+        "This reverses the risk-based intervals and would monitor the higher-risk child less often.",
+        "The shorter 1–3 month interval belongs to the younger group aged 28 days to under 2 years with untreated subclinical hypothyroidism.",
+        "These are the adult risk-based monitoring intervals, not the intervals for school-age children."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng145/resources/thyroid-disease-assessment-and-managementpdf-66141781496773#page=16"
+    }
+  ]
+}
