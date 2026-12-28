@@ -105,9 +105,8 @@ def anchor_record(q, index):
             "reference_takeaway": q.tip}
 
 
-# Shared editorial style: apply to any future source-grounded concept draft as
-# well as the current original MCQ answer explanation. Existing reviewed
-# concept cards remain source-controlled; they are not sent to Gemini today.
+# Shared editorial style across the source-bound concept and MCQ drafts.
+# Reviewed source cards remain immutable.
 PLAIN_LANGUAGE_GUIDE = """Write for a first-time staff nurse exam learner in
 simple everyday English, never Hinglish. Prefer short active sentences, familiar
 words, and a natural step-by-step explanation. Keep important nursing and

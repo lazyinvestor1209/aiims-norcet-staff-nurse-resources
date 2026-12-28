@@ -249,8 +249,9 @@ def paired_question_for_day(bank,ledger,day,near_duplicate,historical_stems,root
         raise RuntimeError("Morning paired fact changed or consumed; no Reel.")
     return q
 
-def prepare_education(bank,ledger,h,day,promo,near_duplicate,historical_stems,root):
+def prepare_education(bank,ledger,h,day,promo,near_duplicate,historical_stems,root,*,gemini=False,require_gemini=False):
     """Same five-value return contract as publisher.prepare_slot."""
+    from gemini_concept import render_or_fallback
     used=_used_concepts(ledger)
     if h==6:
         pairs,facts=_pair_facts(root)
@@ -263,7 +264,8 @@ def prepare_education(bank,ledger,h,day,promo,near_duplicate,historical_stems,ro
             raise RuntimeError("No unused verified morning concept and Easy paired question.")
         lesson,q=eligible[0]
         _reserve_low("PAIRED_CONCEPT",len({l["id"] for l,_ in eligible})-1)
-        slides=render_lesson(lesson);cap=lesson_caption(lesson).replace(
+        lesson,slides,origin=render_or_fallback(lesson,"concept",render_lesson,gemini=gemini,required=require_gemini)
+        cap=lesson_caption(lesson).replace(
             "No quiz today in this lesson.", "Study the concept now, then try the related morning practice Reel.",1)
         metadata={"content_mode":"concept","concept_id":lesson["id"],"paired_question_id":q.id,
                   "paired_stem_hash":q.stem_hash,"paired_stem_text":normalized_stem(q.stem),
@@ -272,18 +274,20 @@ def prepare_education(bank,ledger,h,day,promo,near_duplicate,historical_stems,ro
         remaining=[l for l in VISUAL_LESSONS if l["id"] not in used]
         if not remaining: raise RuntimeError("No unused reviewed visual concept.")
         lesson=remaining[0]; _reserve_low("VISUAL_CONCEPT",len(remaining)-1)
-        slides=_visual(lesson);cap=_visual_caption(lesson)
+        lesson,slides,origin=render_or_fallback(lesson,"image_concept",_visual,gemini=gemini,required=require_gemini)
+        cap=_visual_caption(lesson)
         metadata={"content_mode":"image_concept","concept_id":lesson["id"],
                   "image_concept_id":lesson["id"],"diagram":lesson["diagram"]}
     elif h==18:
         remaining=[l for l in LESSONS if l["id"] in REVISION_EXAMPLES and l["id"] not in used]
         if not remaining: raise RuntimeError("No unused reviewed evening revision lesson.")
         lesson=remaining[0]; _reserve_low("REVISION",len(remaining)-1)
-        slides=_revision(lesson);cap=_revision_caption(lesson)
+        lesson,slides,origin=render_or_fallback(lesson,"revision",_revision,gemini=gemini,required=require_gemini,examples=REVISION_EXAMPLES[lesson["id"]])
+        cap=_revision_caption(lesson)
         metadata={"content_mode":"revision","concept_id":lesson["id"],"revision_id":lesson["id"]}
     else:
         raise ValueError("Unknown education carousel hour.")
-    metadata.update({"topic":lesson["topic"],"questions":[],"stems":[],
+    metadata.update({"topic":lesson["topic"],"questions":[],"stems":[],"content_generation":origin,
                      "evidence":[{"source":lesson["source_name"],"links":[lesson["source"]]}]})
     if len(slides)!=5 or promo.size!=(1080,1350): raise RuntimeError("Invalid six-slide education carousel.")
     slides.append(promo)
