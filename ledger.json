@@ -1,0 +1,47 @@
+{
+  "slots": {
+    "2026-12-28-06": {
+      "caption": "\ud83e\ude7a NORCET & Staff Nurse MCQ Practice | Hepatobiliary and Pancreatic System / Infection Control and Microbiology\n\nCan you score 2/2? Comment A, B, C or D before swiping.\n\nQ1: Kerala PSC Staff Nurse, 28 September 2019 (independent source-based adaptation)\nQ2: DSSSB Nursing Officer, 29 August 2019, Shift 1 (independent source-based adaptation)\nThese are source-linked or original exam-pattern practice questions, not verbatim official exam papers.\n\n\ud83d\udcac Comment your score: 0/2, 1/2 or 2/2. Save for revision.\nPractise more for FREE: https://sarkaripe.pages.dev/ (link in bio)\nTelegram: https://t.me/sarkaripenursing\n\nQuiz: 2026-12-28 \u00b7 06:00 IST\n#NORCET #AIIMSNORCET #StaffNurse #NursingOfficer #SarkariPeNursing",
+      "evidence": [
+        {
+          "exam": "Kerala PSC Staff Nurse, 28 September 2019",
+          "links": [
+            "https://keralapsc.gov.in/sites/default/files/2019-09/44_2019_question_paper.pdf#page=9",
+            "https://keralapsc.gov.in/sites/default/files/2019-10/044_2019.pdf",
+            "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/whipple-procedure"
+          ],
+          "path": "Chapters/Hepatobiliary-and-Pancreatic-System/Previous-Year-Questions/Kerala-PSC-044-2019-Source-Based-Practice.md"
+        },
+        {
+          "exam": "DSSSB Nursing Officer, 29 August 2019, Shift 1",
+          "links": [
+            "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_29th_august_2019_s1_1.pdf#page=88",
+            "https://stacks.cdc.gov/view/cdc/11632/cdc_11632_DS1.pdf#page=37"
+          ],
+          "path": "Chapters/Infection-Control-and-Microbiology/Previous-Year-Questions/DSSSB-Nursing-Officer-2019-08-29-S1-Source-Based-Practice.md"
+        }
+      ],
+      "questions": [
+        "KPSC-044-2019-A-068-ADAPT",
+        "DSSSB-NO-20190829-S1-149-ADAPT"
+      ],
+      "status": "reserved",
+      "stems": [
+        "c2616557bf037992eb8149ce235d91052c3840413b13dac06dac02173a58fa88",
+        "fde50a01988954bbff5002e768146781d98b22019a8493fb350ee0a85cbbf29e"
+      ]
+    }
+  },
+  "test_slot": "2026-12-28-06",
+  "used_ids": [
+    "KPSC-044-2019-A-068-ADAPT",
+    "DSSSB-NO-20190829-S1-149-ADAPT"
+  ],
+  "used_stems": [
+    "62fabb318b4d6f3c8df8f5de4bf8753c9d2c560e0b3bb9a517aadff85541a681",
+    "092b4fca2b516c3a6a5128e427890c9e08544c459ab2bf9db55b48e1bb06ef7f",
+    "c2616557bf037992eb8149ce235d91052c3840413b13dac06dac02173a58fa88",
+    "fde50a01988954bbff5002e768146781d98b22019a8493fb350ee0a85cbbf29e"
+  ],
+  "version": 1
+}
