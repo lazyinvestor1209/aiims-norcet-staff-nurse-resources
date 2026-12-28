@@ -46,7 +46,7 @@
   const questionCount=ready?amount(row.questions):'Unavailable';
   const chapterCount=ready?amount(row.chapters):'Unavailable';
   const countLabel=ready&&sourceEmpty?'0 published tests · Coming soon':ready?mockCount+' published tests':'Catalog unavailable';
-  const statusCopy=sourceEmpty?'SSC questions and mock tests are coming soon.':ready?(row.questions+' original practice questions available. Full mock tests '+(mockCount?'are available.':'are not yet published.')):'SSC study resources could not be loaded. Try again later.';
+  const statusCopy=sourceEmpty?'SSC questions and mock tests are coming soon.':ready?(row.questions+' original practice questions available. Full mock tests '+(Number.isSafeInteger(row.mocks)&&row.mocks>0?'are available.':'are not yet published.')):'SSC study resources could not be loaded. Try again later.';
   surface.replaceChildren();surface.classList.add('ssc-workspace');surface.dataset.family='ssc';
   function sectionPanel(title,content,{open=true,count}={}){
    const detail=n('details','','study-panel ssc-panel');detail.open=open;const summary=n('summary');summary.append(n('span',title));if(count!==undefined)summary.append(n('small',count,'panel-count'));const body=n('div','','study-panel-body');body.append(content);detail.append(summary,body);return detail;
