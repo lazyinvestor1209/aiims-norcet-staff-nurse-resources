@@ -1,0 +1,286 @@
+{
+  "status": "Candidate only — non-learner, no active scoring or publication.",
+  "part": "Part 05, Q041–Q050, Section 2 first ten",
+  "count": 10,
+  "difficulty": {
+    "E": 4,
+    "M": 4,
+    "D": 2
+  },
+  "cumulative": {
+    "items": 50,
+    "E": 20,
+    "M": 20,
+    "D": 10,
+    "optionRationales": 200
+  },
+  "target": {
+    "questions": 160,
+    "E": 64,
+    "M": 64,
+    "D": 32,
+    "sections": 4,
+    "sectionQuestions": 40,
+    "sectionTarget": {
+      "E": 16,
+      "M": 16,
+      "D": 8
+    },
+    "minutesPerSection": 45,
+    "marking": "+1/-1/3/0",
+    "content": "Nursing only; no GK, Aptitude, or SSC."
+  },
+  "prior": {
+    "head": "91bd8e8eda63b3ebc81f517f478a8528ea8ac354",
+    "part01Blob": "d98d64dcd40da2606b378e2f6d775601dccabb16",
+    "part02Blob": "437da13c99bbb60a679288707d79e46a25485f97",
+    "part03Blob": "5657e93b6cdb9bbc8e937d8c7b8107d784c6e626",
+    "part04Blob": "4aba9edb15e485ee20d85809f3e204fb91975770"
+  },
+  "finalAssembly": "Correct option remains opts[0] in this evidence; move each option and matching rationale together in deterministic final section-2 permutation to produce A/B/C/D 10 each (4E4M2D each). Do not edit prior retained source bytes.",
+  "sourceBoard": {
+    "main": "1a55d793bb215d6bac081838bc133252faee221f",
+    "base": "bcffaabf9ee8e3e316cc3e47379262367bfe8a25",
+    "baseKeyedOccurrences": 49241,
+    "baseExportSha256": "f02022f1be53d1d52062bce3b31672a568458efb2c92913a66f94ea3d72fd797",
+    "exactDelta": {
+      "source": "Current main compare, #834 exact four files: 20 CP, 20 Hypothermia, two non-scoring release review files; canonical parser returned 40 keyed contributions",
+      "deltaExportSha256": "6eec97bfc098e42bea77bc1402432adc74d65fef1454ea9700d4d5a3b4247ce8",
+      "hypothermia": "3ddd99b646f539f1f7b6b303bc81e95401a87a44",
+      "cerebralPalsy": "59cf067e26787813309c10eec25ee672380854ab"
+    },
+    "screenedOccurrences": 49281,
+    "caveat": "Exact canonical parser keyed occurrences including active, archived, Evidence and Drafts duplicates; not unique live total.",
+    "postScreenedMainDelta": "Comparison 6d06e8c630e14de2e18190300932cc08c6724e69...1a55d793bb215d6bac081838bc133252faee221f two commits, social_exams and SSC website/UI only; no nursing scoring source changed."
+  },
+  "sourceVerification": {
+    "references": "Official NHM/India SSBSK 2026 PDF and NICE guideline current published PDFs, exact URL/page in each item; no copied exam papers or competitor content. NICE contexts explicitly stated for local protocol-specific decisions.",
+    "additionalOfficialPDFs": {
+      "Q42": "https://www.nice.org.uk/guidance/ng106/resources/chronic-heart-failure-in-adultsdiagnosis-and-management-pdf-66141541311685#page=26",
+      "Q48": "https://www.nice.org.uk/guidance/ng35/resources/myeloma-diagnosis-and-management-1837394042821#page=18",
+      "Q49": [
+        "https://www.nice.org.uk/guidance/ng257/resources/fertility-problems-assessment-and-treatment-pdf-66144022104517#page=23",
+        "https://www.nice.org.uk/guidance/ng257/resources/fertility-problems-assessment-and-treatment-pdf-66144022104517#page=24"
+      ]
+    }
+  },
+  "screening": {
+    "active": "49,281 canonical parser keyed occurrences across active/archived/Evidence/Drafts, TF-IDF top8 stem+actual answer manual, (1–2) grams, English stop words, sublinear TF; targeted objective and threshold searches and replacements. Rejected exact stroke fatigue timing, B12 pregnancy review timing, hospital falls community referral, two abnormal semen exams, poststroke hemianopia therapy, sepsis pump capacity, B12 maximum oral to IM switch, HFrEF IDA cause, pneumonia cough four weeks, HF iron threshold, cellulitis water swab, long cycle progesterone, CA125 referral threshold, pulmonary pre-XDR regimen, diabetes periodontitis. Initial exact Q042 RBSK birth defect team duplicate Mains004 + held, Q048 stroke shoulder assessment generic analogous MS Mains009, replaced both. All current final ten exact stems and keys inspected. Final 8e6b5c94 Q045/47 and dual-threshold Q049 exact nearest8 manually checked; targeted karyotype+sperm/infertility found zero; no objective duplicate.",
+    "comparisonNotes": [
+      "Q041 later effects specifically school transition after meningitis vs informing school nurse and fixed two-year monitoring duration, or general brain injury assessment.",
+      "Q042 explicitly rejects prognostic score gating HF palliative referral vs earlier basic eligibility distress despite treatment; specific decision criterion distinct.",
+      "Q043 no routine hysteroscopy with no suspicion vs hysteroscopy visible cavity, procedure technique, or symptomatic pathology.",
+      "Q044 maternal NCD screening during at-risk dyad contact vs programme app, generic NCD definition and SSBSK mental health PHQ-2.",
+      "Q045 weekly surveillance until gains twice vs two missed gains criterion for at-risk status or 2.5kg feeding support.",
+      "Q046 gross spermatogenic deficiency exception for prompt repeat vs standard confirmatory semen timing or abnormal x2 examination.",
+      "Q047 duration and safety-net advice for symptom recovery vs initial review scheduling or maximum oral failure switch.",
+      "Q048 stable treated myeloma no routine skeletal survey vs negative isotope bone scan during initial diagnostic assessment.",
+      "Q049 paired 2026 Y microdeletion <1 million vs consideration of karyotype in persistent <5 million, with two patients; distinct from motile counts and Q046 confirmatory timing. Active targeted karyotype+sperm/inferto/azoospermia no result, TF-IDF final nearest8 distinct.",
+      "Q050 frailty high-risk SGLT2 plus unsuitable metformin branch vs generic adverse effects, cardiorenal benefit or linagliptin renal adjustment."
+    ],
+    "held": "Independent urgent_mock_navigation literal all10 exact initial19b22fd, 4,008 retained/held/current peers incl prior40 and EyeEar20; hard Q042 RBSK linkage rejected and Q048 generic cause assessment replaced. Final c146c3a exact both replacement Q042/Q048 PASS against 4,012 including four respiratory repair peers and intra50. Final 8e6b5c94 exact changed Q045/47 safety wording, Q049 new dual threshold, Q050 source-only, held and intra50 recheck PASS. No overlaps with ophthalmic/otic20 or respiratory replacements, no cross-key cues.",
+    "clinical": "Independent release_verify clinical/source and calibration PASS exact 8e6b5c94e096a8038cf51f591c38e5ff1858fdce: 4E4M2D, all ten keys and 40 rationales; Q045 timely escalation, Q047 precise within two weeks to up to three months counseling, Q049 dual threshold/action genuine D, Q050 official p65 branch. Q042/48 replacement source/clinical pass. No activation."
+  },
+  "items": [
+    {
+      "id": "NM12-041",
+      "d": "E",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Late effects after meningitis at a new developmental stage",
+      "stem": "A child recovered from bacterial meningitis in infancy and had no obvious difficulties at the last review. At the transition into school, the parent notices new problems with learning and communication. What should the school nurse recognize?",
+      "opts": [
+        "Late effects of meningitis may only become apparent as the child's developmental demands change.",
+        "A normal early childhood review excludes meningitis-related learning difficulties at school age.",
+        "Only children who had meningococcal skin necrosis can develop late complications.",
+        "No further assessment is indicated if the child's temperature and physical growth are normal."
+      ],
+      "rationales": [
+        "Some difficulties become noticeable only when a child starts nursery or school and faces new demands. The nurse should arrange an appropriate developmental and clinical review rather than dismiss the concern.",
+        "Earlier normal findings are reassuring for that time, but they do not rule out difficulties that appear later.",
+        "Skin damage is one possible complication, but cognitive, sensory and developmental problems can also occur without it.",
+        "Normal growth and temperature do not measure communication, learning or attention. The new concerns deserve assessment."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng240/resources/meningitis-bacterial-and-meningococcal-disease-recognition-diagnosis-and-management-pdf-66143949881029#page=53"
+    },
+    {
+      "id": "NM12-042",
+      "d": "E",
+      "chapter": "Cardiovascular-System",
+      "topic": "Palliative care referral not blocked by a prognostic score in heart failure",
+      "stem": "A person with heart failure has persistent distress despite optimal specialist care. The multidisciplinary team is considering palliative care support, but a member proposes waiting until a survival prediction score reaches a certain value. Under NICE NG106, what is the appropriate approach?",
+      "opts": [
+        "Discuss the person's palliative care needs without using a prognostic risk score as the referral gate.",
+        "Wait until the prediction tool estimates less than six months of survival.",
+        "Request the patient repeat the risk score monthly until the specified referral cut-off is reached.",
+        "Limit referral to patients who qualify for hospice admission on a predicted survival basis."
+      ],
+      "rationales": [
+        "Palliative care addresses distress, symptoms and other needs. NICE specifically advises against using prognostic risk tools to decide whether a person with heart failure should be referred. Discuss current needs with the specialist team.",
+        "Prognosis in heart failure can be difficult to predict. A fixed predicted survival interval should not delay the consideration of palliative care needs.",
+        "Repeated scoring does not change the recommendation to assess current needs rather than wait for a cut-off.",
+        "Palliative care is broader than hospice admission and may be offered alongside ongoing heart failure treatment."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng106/resources/chronic-heart-failure-in-adults-diagnosis-and-managementpdf-66141541311685#page=32"
+    },
+    {
+      "id": "NM12-043",
+      "d": "E",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
+      "topic": "Avoid unnecessary routine hysteroscopy in infertility investigation",
+      "stem": "A woman is undergoing infertility assessment. Her history, examination and initial investigations do not suggest an abnormality inside the uterus or its lining. She asks whether every person undergoing infertility assessment needs a camera examination of the uterine cavity. What is the most accurate response under NICE NG257?",
+      "opts": [
+        "Hysteroscopy is not routinely indicated without clinical suspicion of a uterine or endometrial abnormality.",
+        "Hysteroscopy is required before any male factor assessment is undertaken.",
+        "A normal ultrasound makes hysteroscopy compulsory as the next investigation.",
+        "Hysteroscopy should replace other fertility investigations even when no uterine problem is suspected."
+      ],
+      "rationales": [
+        "Hysteroscopy lets a clinician see inside the uterine cavity, but it is an invasive investigation. NICE reserves it for people in whom there is a clinical reason to suspect a uterine or lining abnormality.",
+        "Male and female infertility assessment can proceed as appropriate; an invasive uterine procedure is not a prerequisite for evaluating male factors.",
+        "A normal ultrasound does not by itself create a reason for hysteroscopy. The overall clinical findings guide further testing.",
+        "Other investigations assess different causes of infertility. Hysteroscopy cannot replace all of them."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng257/resources/fertility-problems-assessment-and-treatment-pdf-66144022104517#page=28"
+    },
+    {
+      "id": "NM12-044",
+      "d": "E",
+      "chapter": "Community-Health-Nursing",
+      "topic": "Maternal NCD screening alongside newborn follow-up",
+      "stem": "A mother attends an Ayushman Arogya Mandir with her at-risk newborn. The CHO completes the infant's assessment. Under India's 2026 SSBSK operational guidance, what additional preventive health responsibility specifically relates to the mother?",
+      "opts": [
+        "Include screening for noncommunicable diseases in the mother's postnatal care.",
+        "Restrict maternal assessment to breast-milk production until the infant is six weeks old.",
+        "Transfer all maternal preventive health screening to the child's immunization team.",
+        "Defer maternal health screening until the child has entered the preschool programme."
+      ],
+      "rationales": [
+        "The CHO or urban medical officer has a role in maternal NCD screening in addition to infant follow-up. The contact is an opportunity to keep both mother and baby connected to appropriate primary care.",
+        "Feeding support is important but does not cover all of the mother's health needs.",
+        "Child immunization and maternal preventive care are different services. The CHO can coordinate both as appropriate.",
+        "Delaying maternal screening until preschool age misses the opportunity for timely postnatal preventive care."
+      ],
+      "src": "https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf#page=73"
+    },
+    {
+      "id": "NM12-045",
+      "d": "M",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Escalated home growth follow-up for inadequate weight gain",
+      "stem": "An ANM is supervising home follow-up of a 5-week-old infant who has not been gaining weight. Feeding support and clinical assessment have been arranged, and there are no immediate danger signs. Under the 2026 Indian SSBSK operational guidance, which plan is appropriate for the additional growth checks?",
+      "opts": [
+        "Arrange weekly review until two consecutive recorded weight gains, with ANM/CHO feeding support and clinical referral if gain remains inadequate.",
+        "Resume routine monthly reviews after the first week with any recorded weight gain.",
+        "Schedule reviews every three months if no new symptoms emerge, regardless of weight trend.",
+        "Continue weekly review only until the caregiver reports improved appetite, without checking weight."
+      ],
+      "rationales": [
+        "One weight gain may not show that growth is securely improving. SSBSK advises weekly follow-up until gains are recorded at two consecutive visits. If there is no gain despite initial support, an ANM/CHO provides further feeding help; arrange timely clinical reassessment/referral if growth remains inadequate. A danger sign requires prompt referral, without waiting for a scheduled visit.",
+        "One measurement is not the stated criterion for stepping down enhanced follow-up.",
+        "A longer interval can delay recognition of ongoing growth faltering. The programme specifies closer review for this situation.",
+        "Appetite is relevant, but observed weight gain is the measure used to confirm growth improvement."
+      ],
+      "src": "https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf#page=82"
+    },
+    {
+      "id": "NM12-046",
+      "d": "M",
+      "chapter": "Biochemistry-and-Pathology",
+      "topic": "Timing repeat semen analysis with gross sperm deficiency",
+      "stem": "An infertility clinic receives a laboratory semen result showing severe oligozoospermia. The patient is told that some abnormal semen results are generally repeated after approximately three months. According to NICE NG257, when should a repeat confirmatory test be arranged in this specific situation?",
+      "opts": [
+        "As soon as possible, because the first result shows a gross sperm deficiency.",
+        "At the same routine three-month interval used for most abnormal results.",
+        "Only after six months of fertility treatment have been completed.",
+        "Only if the patient has new symptoms of a testicular disorder."
+      ],
+      "rationales": [
+        "A gross deficiency, such as severe oligozoospermia or no sperm detected, is an exception to the usual repeat interval. Prompt confirmation helps the specialist plan appropriate assessment.",
+        "The usual interval allows a sperm production cycle to pass, but severe deficiency calls for earlier confirmation.",
+        "Treatment should not be assumed to be correct before the result and its cause have been assessed.",
+        "A serious laboratory finding deserves confirmation even if the person has no new symptoms."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng257/resources/fertility-problems-assessment-and-treatment-pdf-66144022104517#page=23"
+    },
+    {
+      "id": "NM12-047",
+      "d": "M",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "topic": "Realistic symptom response and safety-net advice for vitamin B12 replacement",
+      "stem": "An adult with confirmed vitamin B12 deficiency is about to start prescribed treatment and asks how soon symptoms should improve. Which counselling statement best reflects NICE NG239?",
+      "opts": [
+        "Improvement could begin within two weeks but may take up to three months; seek earlier advice for new, worsening, recurrent or unimproved symptoms.",
+        "Initial improvement usually takes two weeks; stop replacement when symptoms first improve.",
+        "Initial improvement may take three months; always wait for the next scheduled visit even if symptoms worsen.",
+        "Initial improvement must occur within 48 hours for replacement to be effective."
+      ],
+      "rationales": [
+        "Recovery varies between individuals and depends on why the deficiency occurred. It may take longer for symptoms to disappear entirely. The nurse should explain when earlier review is needed and encourage the patient to follow the prescribed treatment.",
+        "Early improvement does not mean all symptoms have resolved or that the underlying cause has been corrected. Treatment duration depends on the cause.",
+        "Worsening or new symptoms require timely assessment, not a fixed delay until a future appointment.",
+        "A 48-hour promise is unreliable. Nutritional and neurological recovery can follow different time courses."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng239/resources/vitamin-b12-deficiency-in-over-16s-diagnosis-and-management-pdf-66143904531397#page=17"
+    },
+    {
+      "id": "NM12-048",
+      "d": "M",
+      "chapter": "Oncology-and-Palliative-Care",
+      "topic": "Avoid routine skeletal surveys during stable myeloma monitoring",
+      "stem": "A patient with multiple myeloma has completed treatment and is receiving specialist follow-up. The patient has no new bone symptoms, the clinical and laboratory findings are stable, and the clinician proposes routine repeat skeletal X-ray surveys at every visit. Which monitoring principle is consistent with NICE NG35?",
+      "opts": [
+        "Continue planned clinical and laboratory monitoring; do not add routine skeletal surveys solely for surveillance, and consider directed imaging if new bone symptoms develop.",
+        "Perform a full skeletal survey at every follow-up visit even if the patient has no symptoms or evidence of progression.",
+        "Discontinue all disease monitoring until pain or a fracture develops.",
+        "Replace clinical and laboratory monitoring with a scheduled isotope bone scan, regardless of the patient's findings."
+      ],
+      "rationales": [
+        "Routine skeletal surveys are not recommended for monitoring stable myeloma. Clinical symptoms and appropriate blood tests remain part of follow-up. New bone symptoms can warrant targeted imaging, and evidence of progression may warrant additional specialist-directed imaging.",
+        "Regular review is important, but a full skeletal X-ray survey is not a required part of every monitoring visit.",
+        "Myeloma may progress before obvious symptoms occur. Continue the agreed clinical and laboratory follow-up rather than wait for a complication.",
+        "Isotope bone scans do not replace clinical or laboratory surveillance. Imaging choices should reflect the patient's findings and specialist assessment."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng35/resources/myeloma-diagnosis-and-management-pdf-1837394042821#page=17"
+    },
+    {
+      "id": "NM12-049",
+      "d": "D",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
+      "topic": "Differentiate Y chromosome microdeletion and karyotype thresholds in persistent unexplained severe oligozoospermia",
+      "stem": "Two men with persistent unexplained male factor infertility have completed specialist assessment. Their repeated sperm concentrations are 0.6 million/mL (patient 1) and 1.4 million/mL (patient 2). Neither has a known obstructive cause. Under the 2026 NICE NG257 genetic-testing recommendations, which plan correctly distinguishes Y-chromosome microdeletion testing from consideration of karyotype testing for these two men?",
+      "opts": [
+        "Offer Y-chromosome microdeletion testing to patient 1; consider karyotype testing for both patients.",
+        "Offer Y-chromosome microdeletion testing to both patients; consider karyotype testing only for patient 1.",
+        "Offer Y-chromosome microdeletion testing only to patient 2; consider karyotype testing for both patients.",
+        "Offer neither patient Y-chromosome microdeletion testing; consider karyotype testing only for patient 2."
+      ],
+      "rationales": [
+        "The microdeletion recommendation includes unexplained sperm concentrations below 1 million/mL or unexplained azoospermia (absence of sperm). Only patient 1 meets the stated concentration threshold. Persistent concentrations below 5 million/mL support consideration of karyotype testing, which applies to both. These are separate genetic tests and the specialist helps the patient understand the results.",
+        "Patient 2 is above the microdeletion threshold, but both persistent concentrations are below the karyotype consideration threshold. The proposed plan reverses those distinctions.",
+        "Patient 1, not patient 2, meets the stated microdeletion concentration threshold. The karyotype consideration part is correct but the overall plan is not.",
+        "The guidance does not reserve microdeletion testing only for absent sperm, and patient 1 qualifies by concentration. Both persistent concentrations are below 5 million/mL for consideration of karyotype testing."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng257/chapter/Investigation-of-fertility-problems-and-management-strategies"
+    },
+    {
+      "id": "NM12-050",
+      "d": "D",
+      "chapter": "Endocrine-System",
+      "topic": "Initial diabetes medication selection when frailty raises volume-depletion risk",
+      "stem": "An older adult has type 2 diabetes and significant frailty. Metformin has been judged unsuitable because of a confirmed intolerance. There is no severe symptomatic hyperglycaemia or urgent need for insulin. The clinician also identifies a high risk of volume depletion and hypotension if an SGLT2 inhibitor is used. Under the 2026 NICE NG28 initial medicines pathway for this situation, which treatment class should the prescribing team consider as monotherapy, after checking individual contraindications?",
+      "opts": [
+        "A DPP-4 inhibitor.",
+        "A sulfonylurea.",
+        "Pioglitazone.",
+        "Basal insulin."
+      ],
+      "rationales": [
+        "The 2026 guideline distinguishes frail patients by their risk of adverse effects. When metformin cannot be used and frailty raises the risk of dehydration or low blood pressure from an SGLT2 inhibitor, DPP-4 inhibitor monotherapy can be considered by the prescriber.",
+        "Sulfonylureas can lower glucose but carry a risk of hypoglycaemia. They are not the specified initial monotherapy in this branch of NG28.",
+        "Pioglitazone may be suitable in some clinical situations, but can cause fluid retention and is not the specified initial monotherapy in this branch.",
+        "Insulin may be needed for other indications, including symptomatic or severe hyperglycaemia. It is not the specific alternative in the stated initial medicines pathway."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng28/resources/-type-2-diabetes-in-adults-management-pdf-1837338615493#page=65"
+    }
+  ]
+}
