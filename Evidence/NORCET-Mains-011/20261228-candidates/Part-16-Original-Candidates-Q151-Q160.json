@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM11-151",
+    "d": "E",
+    "chapter": "Musculoskeletal-System",
+    "topic": "Joint replacement referral not automatically excluded by obesity",
+    "stem": "An adult with severe hip osteoarthritis has considerable difficulty with daily activities despite appropriate non-surgical management. They also have obesity. Under NICE NG226, which referral principle is appropriate?",
+    "opts": [
+      "Consider referral based on symptoms and treatment response, rather than excluding the patient solely because of obesity.",
+      "Refuse referral until body weight reaches an ideal value.",
+      "Assume surgery is mandatory because obesity is present.",
+      "Use body mass index alone to decide whether the joint is painful."
+    ],
+    "rationales": [
+      "Obesity may affect surgical risk discussions, but it is not by itself a reason to exclude someone from assessment for possible joint replacement. Individual symptoms, function and response to treatment matter.",
+      "A fixed weight requirement may deprive someone of specialist assessment even when conservative treatment is unsuitable or ineffective.",
+      "A referral is an opportunity to assess options and risks; it does not automatically mean that surgery must take place.",
+      "Body mass index is not a measure of joint pain, daily function or treatment response."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng226/resources/visual-summary-on-the-management-of-osteoarthritis-pdf-11251842157"
+  },
+  {
+    "id": "NM11-152",
+    "d": "M",
+    "chapter": "Musculoskeletal-System",
+    "topic": "Osteoarthritis weight loss dose-response counselling",
+    "stem": "A patient with knee osteoarthritis and obesity weighs 100 kg. With clinical support they have lost 5 kg. They ask whether continuing toward a 10 kg total loss, if safe and individually suitable, could further improve symptoms. Which advice best reflects NICE NG226?",
+    "opts": [
+      "The initial 5% loss is useful, and a 10% total loss is likely to provide greater benefit.",
+      "Weight management only helps once the person loses exactly 20 kg.",
+      "Losing another 5 kg necessarily causes joint damage.",
+      "The initial 5 kg has no possible benefit because the goal is not complete."
+    ],
+    "rationales": [
+      "For a baseline of 100 kg, 5 kg represents 5% and 10 kg represents 10%. Weight reduction can help pain and function in osteoarthritis, with 10% likely to be more beneficial than 5%; the target should be individualized and safe.",
+      "There is no evidence-based requirement to reach this particular 20 kg loss before benefit can occur.",
+      "Further weight loss does not necessarily harm the joint. Appropriate nutrition and a safe individualized plan matter.",
+      "Partial progress can already be valuable. A larger safe reduction may add benefit rather than making the earlier change worthless."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng226/resources/visual-summary-on-the-management-of-osteoarthritis-pdf-11251842157"
+  },
+  {
+    "id": "NM11-153",
+    "d": "M",
+    "chapter": "Musculoskeletal-System",
+    "topic": "Follow-up when stability of isolated ankle fracture remains uncertain",
+    "stem": "An adult with an isolated unimalleolar ankle fracture is being managed without surgery. The orthopaedic team is uncertain about fracture stability and has provided an appropriate interim plan. Which follow-up should the nurse help arrange under NICE NG38?",
+    "opts": [
+      "Orthopaedic assessment within two weeks.",
+      "Only a routine visit after three months.",
+      "No further review unless there is a new fracture.",
+      "Discharge from all follow-up because management is non-surgical."
+    ],
+    "rationales": [
+      "Uncertain stability is a reason for early orthopaedic reassessment within two weeks, even when non-surgical treatment has been selected. New concerning symptoms require earlier review.",
+      "A three-month wait may miss a fracture whose alignment or stability needs earlier attention.",
+      "Follow-up is indicated by the uncertainty itself; a new fracture is not necessary.",
+      "Non-surgical treatment still requires an appropriate review plan when stability is unclear."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng38/resources/fractures-noncomplex-assessment-and-management-pdf-1837399081669"
+  },
+  {
+    "id": "NM11-154",
+    "d": "E",
+    "chapter": "Musculoskeletal-System",
+    "topic": "Clinical open-fracture photography retained in patient record",
+    "stem": "A clinical team uses its approved secure photography procedure to record an open fracture before wound excision. Where should the resulting clinical image be retained?",
+    "opts": [
+      "In the patient's clinical record according to the approved information-governance procedure.",
+      "Only on the nurse's personal phone.",
+      "In a public teaching folder without access restrictions.",
+      "Nowhere, because images cannot form part of the clinical record."
+    ],
+    "rationales": [
+      "A properly captured wound image can support clinical decisions and documentation of the injury. It should be kept in the authorized clinical record with appropriate privacy protections.",
+      "A personal device does not provide the required authorized record and may create a confidentiality breach.",
+      "Public storage risks exposing sensitive information. Teaching use needs separate appropriate authorization.",
+      "Clinical images may be part of the patient record when collected and managed according to policy."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng37/chapter/recommendations"
+  },
+  {
+    "id": "NM11-155",
+    "d": "M",
+    "chapter": "Musculoskeletal-System",
+    "topic": "Complete time-stamped bilateral neurovascular reassessment",
+    "stem": "After initial care of a limb injury, the ward nurse performs a scheduled neurovascular reassessment. The team needs the record to identify changes since the last examination. Under NICE NG37, which documentation is most useful?",
+    "opts": [
+      "Time each assessment and record the nerves tested, sensory and motor findings, pulses and circulation assessment on both limbs.",
+      "Record only a statement that the injured limb feels warm.",
+      "Record only the patient's pain score and the name of the injured bone.",
+      "Record the first assessment in detail and omit subsequent normal results."
+    ],
+    "rationales": [
+      "A time-stamped record of sensory function, motor function and circulation for both limbs supports side-to-side and serial comparison. Note how circulation was checked if pulses could not be accessed.",
+      "Skin warmth alone cannot describe nerve function or the complete circulation assessment.",
+      "Pain is important but does not replace the specific neurovascular findings.",
+      "Repeated normal results establish a useful trend and the time at which a change may have occurred."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng37/chapter/recommendations"
+  },
+  {
+    "id": "NM11-156",
+    "d": "M",
+    "chapter": "Cardiovascular-System",
+    "topic": "Longer ECG monitoring for suspected infrequent paroxysmal atrial fibrillation",
+    "stem": "A stable adult reports brief episodes of an irregular heartbeat every four or five days. A routine 12-lead ECG between episodes does not show atrial fibrillation, but the clinician suspects paroxysmal AF. Under NICE NG196, which investigation should the nurse help arrange?",
+    "opts": [
+      "An event recorder or ambulatory ECG monitoring for a period appropriate to the episode frequency.",
+      "A single 24-hour ECG regardless of how infrequently symptoms occur.",
+      "A resting chest X-ray alone to document the rhythm.",
+      "No further rhythm assessment because the resting ECG is normal."
+    ],
+    "rationales": [
+      "Episodes separated by more than one day may be missed in a short recording. Longer monitoring or appropriate event recording increases the chance of correlating symptoms with actual rhythm.",
+      "A fixed one-day recording may not capture symptoms occurring every four or five days; the monitor period should reflect the pattern.",
+      "A chest radiograph can show some structural features but does not record brief rhythm episodes.",
+      "A normal tracing between episodes cannot rule out an intermittent arrhythmia."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng196/resources/algorithms-for-atrial-fibrillation-diagnosis-and-management-pdf-9082104877"
+  },
+  {
+    "id": "NM11-157",
+    "d": "E",
+    "chapter": "Pharmacology",
+    "topic": "Restart counseling after an intentionally paused statin",
+    "stem": "A patient temporarily stopped a statin on medical advice because of a medicine interaction. The interacting treatment has now ended and the prescriber has confirmed it is safe to resume the statin. What reminder should the nurse provide?",
+    "opts": [
+      "Restart the statin as directed by the prescriber.",
+      "Continue to leave it stopped indefinitely without further discussion.",
+      "Take all previously missed tablets together.",
+      "Use the interacting medicine again so that the statin works better."
+    ],
+    "rationales": [
+      "A temporary interruption should not silently turn into permanent loss of cardiovascular preventive treatment. The patient should resume it according to the confirmed medical plan.",
+      "The reason for the temporary interruption has been resolved; leaving it stopped indefinitely may reduce preventive benefit.",
+      "Taking accumulated missed doses may be unsafe. Restart the prescribed schedule rather than trying to compensate for every missed dose.",
+      "The original treatment interaction was a safety issue, not a method of enhancing the statin."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng238/resources/cardiovascular-disease-risk-assessment-and-reduction-including-lipid-modification-pdf-66143902851781"
+  },
+  {
+    "id": "NM11-158",
+    "d": "D",
+    "chapter": "Pharmacology",
+    "topic": "Pre-statin creatine kinase repeat decision using laboratory limit",
+    "stem": "A patient with persistent unexplained generalized muscle discomfort is being assessed before starting a statin. The creatine kinase result is 1,080 U/L; the laboratory upper limit of normal is 180 U/L. No urgent complication is suspected after clinical assessment. Under NICE NG238, which plan should the nurse verify?",
+    "opts": [
+      "Repeat creatine kinase after seven days and defer starting the statin while the result remains at or above five times the upper limit.",
+      "Start the usual statin immediately because the result is less than five times the upper limit.",
+      "Do not repeat the result because creatine kinase cannot guide a pre-treatment decision.",
+      "Begin the highest statin dose now and check creatine kinase after one year."
+    ],
+    "rationales": [
+      "The ratio is 1,080 divided by 180, or six times the upper limit. Before treatment, a result above five times the limit warrants a repeat after seven days; a persisting result at five times the limit prevents starting treatment in this situation.",
+      "The arithmetic shows six times the limit, not less than five times. Immediate routine initiation is not supported by this finding.",
+      "Creatine kinase provides relevant information when unexplained muscle symptoms are already present before treatment.",
+      "High-dose treatment without addressing the current abnormality is inappropriate; waiting one year would not satisfy the recommended reassessment."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng238/resources/cardiovascular-disease-risk-assessment-and-reduction-including-lipid-modification-pdf-66143902851781"
+  },
+  {
+    "id": "NM11-159",
+    "d": "M",
+    "chapter": "Gynecological-and-Reproductive-Nursing",
+    "topic": "Outpatient diagnostic hysteroscopy vaginoscopic technique",
+    "stem": "A patient with heavy menstrual bleeding is booked for an outpatient diagnostic hysteroscopy. She asks whether every diagnostic procedure must use a large hysteroscope and a speculum. Which description matches the standard technique recommended in NICE NG88?",
+    "opts": [
+      "A vaginoscopic approach using a miniature hysteroscope, with appropriate information and pain management.",
+      "A large hysteroscope under general anaesthesia for every outpatient case.",
+      "A blind curettage in place of any visual examination of the uterine cavity.",
+      "An abdominal incision to introduce the diagnostic camera."
+    ],
+    "rationales": [
+      "Vaginoscopy uses a small hysteroscope passed through the vagina and cervix, generally avoiding a speculum for the standard diagnostic approach. Explanation and appropriate analgesia are important; alternatives depend on the patient's needs.",
+      "General anaesthesia may be appropriate in selected circumstances, but a large scope and general anaesthesia are not the routine outpatient approach.",
+      "Blind curettage is not equivalent to direct visual examination and may miss focal abnormalities.",
+      "The hysteroscope reaches the uterine cavity through the genital tract; a routine abdominal incision is not required."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng88/resources/heavy-menstrual-bleeding-assessment-and-management-pdf-1837701412549"
+  },
+  {
+    "id": "NM11-160",
+    "d": "D",
+    "chapter": "Cardiovascular-System",
+    "topic": "Repeat postural pressure from supine when seated baseline gives subthreshold fall",
+    "stem": "An adult reports recurrent dizziness on standing. The first measurement was taken while seated at 136/80 mmHg; after one minute standing it was 122/74 mmHg. Symptoms are suggestive of postural hypotension, but the recorded fall is below usual diagnostic thresholds. Under NICE NG136, which next bedside assessment is appropriate if safe?",
+    "opts": [
+      "Repeat the postural measurements starting with the patient lying on their back.",
+      "Confirm a diagnostic systolic fall of at least 20 mmHg from these readings without repeating.",
+      "Repeat only a seated blood pressure and ignore the standing symptoms.",
+      "Rule out postural hypotension entirely because the diastolic drop is under 10 mmHg."
+    ],
+    "rationales": [
+      "The systolic fall is 14 mmHg and the diastolic fall is 6 mmHg, below the usual 20 and 10 mmHg thresholds. A seated baseline can miss a meaningful change, so repeat using a supine baseline when clinically safe; ongoing symptoms may require further assessment.",
+      "The systolic calculation is 136 minus 122, or 14 mmHg, not 20 mmHg.",
+      "A seated reading alone cannot show a postural fall. The symptom pattern deserves appropriate assessment.",
+      "Subthreshold findings from a seated baseline do not exclude the condition when symptoms remain suggestive."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng136/resources/hypertension-in-adults-diagnosis-and-management-pdf-66141722710213"
+  }
+]
