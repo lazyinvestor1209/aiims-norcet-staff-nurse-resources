@@ -236,7 +236,7 @@ def verify_month_outcomes(page):
         annual=page.locator(".history-year-summary")
         for kind,value in [('total','4'),('solved','3'),('correct','2'),('incorrect','1'),('unanswered','1'),('accuracy','66.7%')]:
             expect(annual.locator(f'.history-outcome[data-kind="{kind}"] .history-outcome-value')).to_have_text(value)
-        assert page.locator(".history-month").evaluate_all("els=>els.every((e,i)=>!i||e.getBoundingClientRect().top>els[i-1].getBoundingClientRect().top)")
+        assert page.locator(".history-month").evaluate_all("els=>{const tops=els.map(e=>e.getBoundingClientRect().top);return innerWidth>=1050?tops.every((t,i)=>!i||(i%2===1?t===tops[i-1]:t>tops[i-1])):tops.every((t,i)=>!i||t>tops[i-1])}")
         year.select_option("2020")
         month=page.locator('[data-month="2020-12"]')
         for kind,value in [('total','6'),('solved','5'),('correct','3'),('incorrect','1'),('unanswered','1'),('accuracy','75.0%')]:
@@ -334,11 +334,17 @@ def verify_compact_challenges(page):
         expect(page.locator("#master-series-nav > svg")).to_be_hidden()
         assert page.locator("#master-series-nav").evaluate("e=>getComputedStyle(e,'::before').maskImage!=='none'")
         expect(page.locator("#progress-link > svg")).to_be_visible()
-    telegram=page.locator("#home .home-community-links a")
+    telegram=page.locator("#home .home-community-links a[href='https://t.me/sarkaripenursing']")
     expect(telegram).to_have_attribute("href","https://t.me/sarkaripenursing")
     expect(telegram).to_be_visible()
     assert telegram.bounding_box()["height"]>=44
     expect(page.locator("footer a[href='https://t.me/sarkaripenursing']")).to_be_visible()
+    instagram=page.locator("#home .home-community-links a[href='https://instagram.com/sarkaripe.nursing']")
+    expect(instagram).to_be_visible()
+    assert instagram.bounding_box()["height"]>=44
+    expect(instagram.locator("svg")).to_have_attribute("aria-hidden","true")
+    expect(page.locator("footer a[href='https://instagram.com/sarkaripe.nursing']")).to_be_visible()
+    expect(page.locator("footer .site-community-links a")).to_have_count(2)
     insights=page.locator("#chapter-insights-panel")
     weekly=page.locator("#weekly-challenge-panel")
     history=page.locator("#full-syllabus-history-panel")
@@ -420,24 +426,25 @@ def verify_inventory_donut(page):
     donut=page.locator(".inventory-donut")
     expect(donut).to_be_visible()
     expect(page.locator(".inventory-distribution")).to_have_count(0)
-    assert donut.evaluate("""e=>{const r=e.getBoundingClientRect();const sum=[...document.querySelectorAll('.inventory-tile-count')].reduce((n,x)=>n+Number(x.textContent.replace(/,/g,'')),0);return Math.abs(r.width-r.height)<2&&Number(document.querySelector('.progress-inventory .inventory-heading strong').textContent.replace(/,/g,''))===sum&&!e.querySelector('strong')&&(sum?getComputedStyle(e).backgroundImage.includes('conic-gradient'):e.dataset.empty==='true'&&getComputedStyle(e).backgroundImage==='none')}""")
+    assert donut.evaluate("""e=>{const r=e.getBoundingClientRect();const sum=[...document.querySelectorAll('.inventory-tile-count')].reduce((n,x)=>n+Number(x.textContent.replace(/,/g,'')),0);return Math.abs(r.width-r.height)<2&&Number(e.querySelector('.inventory-donut-center strong').textContent.replace(/,/g,''))===sum&&e.querySelector('.inventory-donut-center').scrollWidth<=e.querySelector('.inventory-donut-center').clientWidth+2&&(sum?getComputedStyle(e).backgroundImage.includes('conic-gradient'):e.dataset.empty==='true'&&getComputedStyle(e).backgroundImage==='none')}""")
+    assert page.evaluate("""async()=>{const d=await getMetrics(),id=document.querySelector('#progress-chapter').value,rows=d.chapters.filter(c=>!id||c.id===id).flatMap(c=>c.records),seen=new Set(),expected=[];for(const kinds of [['mcq','imported','embedded'],['mock'],['pyq']]){const old=seen.size;for(const r of rows.filter(r=>kinds.includes(r.category)))for(const k of r.questionKeys)seen.add(k);expected.push(seen.size-old)}const displayed=[...document.querySelectorAll('.inventory-tile-count')].map(x=>Number(x.textContent.replace(/,/g,'')));const expectedUnscored=rows.reduce((n,r)=>n+Math.max(0,r.slots-r.scoreable),0);const note=document.querySelector('.inventory-unscored');return expected.join()===displayed.join()&&(expectedUnscored?note?.textContent.startsWith(expectedUnscored.toLocaleString('en-IN')+' '):!note)}""")
     assert page.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
 
 def verify_video_folders(page):
     verify_inventory_donut(page)
     # Exercise zero inventory even if every real chapter has questions. Restore the
     # in-memory fixture immediately; never change learner storage or source data.
-    page.evaluate("""async()=>{const d=await getMetrics();window.__donutTotals=d.chapters.map(c=>[c,c.totals]);for(const c of d.chapters)c.totals=Object.fromEntries(Object.keys(c.totals).map(k=>[k,0]));document.querySelector('#progress-chapter').dispatchEvent(new Event('change'))}""")
+    page.evaluate("""async()=>{const d=await getMetrics();window.__donutTotals=d.chapters.map(c=>[c,c.records]);for(const c of d.chapters)c.records=[];document.querySelector('#progress-chapter').dispatchEvent(new Event('change'))}""")
     try:
         expect(page.locator(".inventory-donut")).to_have_attribute("data-empty","true")
-        expect(page.locator(".progress-inventory .inventory-heading strong")).to_have_text("0")
+        expect(page.locator(".progress-inventory .inventory-donut-center strong")).to_have_text("0")
         expect(page.locator(".inventory-donut")).to_have_attribute("aria-label","No available questions")
         verify_inventory_donut(page)
     finally:
-        page.evaluate("""()=>{for(const [c,t] of window.__donutTotals)c.totals=t;delete window.__donutTotals;document.querySelector('#progress-chapter').dispatchEvent(new Event('change'))}""")
+        page.evaluate("""()=>{for(const [c,t] of window.__donutTotals)c.records=t;delete window.__donutTotals;document.querySelector('#progress-chapter').dispatchEvent(new Event('change'))}""")
     verify_inventory_donut(page)
     verify_ambient_cards(page,".progress-video-summary .video-library-tile",3)
-    verify_ambient_cards(page,".progress-inventory .inventory-tile",5)
+    verify_ambient_cards(page,".progress-inventory .inventory-tile",3)
     expect(page.locator(".progress-video-summary .video-library-tile")).to_have_count(3)
     assert page.locator(".progress-video-summary .video-library-tile").evaluate_all("els=>els.map(e=>e.dataset.kind).join() === 'theory,mcq,pyq'")
     assert page.locator(".video-library-total strong").evaluate("e=>Number(e.textContent.replace(/,/g,''))>0")
@@ -536,7 +543,8 @@ def verify_video_folders(page):
         metric_status=tile.locator(".video-overall-status")
         expect(metric_status).to_have_attribute("data-video-total",str(page.evaluate("async()=>new Set((await getMetrics()).videoCatalog['Nursing-Foundations'].map(v=>v.id)).size")))
         metric_before=int(metric_status.get_attribute("data-video-completed"))
-        expect(tile.get_by_role("link",name="My videos")).to_have_attribute("href","./?progress=1&kind=videos&chapter=Nursing-Foundations")
+        expect(tile.get_by_role("link",name="All videos")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=all&chapter=Nursing-Foundations")
+        if metric_before==0: expect(tile.locator("[data-pending-videos]")).to_be_hidden()
         expect(tile.locator("[data-pending-videos]")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=pending&chapter=Nursing-Foundations")
         chapter_panel=metrics_page.locator("#metrics-video-chapters")
         expect(chapter_panel).to_be_visible()
@@ -555,6 +563,7 @@ def verify_video_folders(page):
         expect(topic_status).to_have_attribute("data-video-completed",str(topic_before+1))
         expect(metric_status).to_have_attribute("data-video-completed",str(metric_before+1))
         expect(chapter_status).to_have_attribute("data-video-completed",str(metric_before+1))
+        if metric_before+1<int(metric_status.get_attribute("data-video-total")): expect(tile.locator("[data-pending-videos]")).to_be_visible()
         expect(chapter_status).to_have_text(metric_status.inner_text())
         expect(done).to_have_attribute("aria-pressed","true")
         assert page.evaluate("id=>JSON.parse(localStorage.getItem('nursing-video-done-v1')).includes(id)",vid)
@@ -581,7 +590,8 @@ def verify_video_folders(page):
                 expect(chapter_row.locator("[data-pending-videos]")).to_be_hidden()
             finally:
                 metrics_page.evaluate("""old=>{if(old===null)localStorage.removeItem(videoDoneKey);else localStorage.setItem(videoDoneKey,old);refreshVideoDone()}""",pending_fixture)
-            expect(tile.locator("[data-pending-videos]")).to_be_visible()
+            if metric_before: expect(tile.locator("[data-pending-videos]")).to_be_visible()
+            else: expect(tile.locator("[data-pending-videos]")).to_be_hidden()
             expect(chapter_row.locator("[data-pending-videos]")).to_be_visible()
             # Both global and chapter-specific links must follow the current Metrics scope.
             metrics_page.evaluate("()=>{const s=document.querySelector('#metrics-chapter');s.value='';s.dispatchEvent(new Event('change'))}")
@@ -591,7 +601,7 @@ def verify_video_folders(page):
             expect(tile.locator("[data-pending-videos]")).to_have_attribute("href","./?progress=1&kind=videos&videoStatus=pending&chapter=Nursing-Foundations")
             expect(chapter_panel.locator(".chapter-video-row")).to_have_count(1)
             storage_before_link=metrics_page.evaluate("()=>Object.fromEntries(Object.entries(localStorage))")
-            tile.locator("[data-pending-videos]").click()
+            (tile.locator("[data-pending-videos]") if metric_before else chapter_row.locator("[data-pending-videos]")).click()
             expect(metrics_page.locator("#progress-kind")).to_have_value("videos",timeout=30000)
             expect(metrics_page.locator("#progress-chapter")).to_have_value("Nursing-Foundations")
             expect(metrics_page.locator("#progress-filter")).to_have_value("pending")
@@ -875,7 +885,8 @@ def verify_mission_goal(page, inventory):
     picker.select_option(str(expected["year"]))
     expect(year.locator(".streak-year-day[aria-current=date]")).to_have_attribute("data-day",expected["today"])
     expect(page.locator("#metrics-totals [data-category=videos] [data-pending-videos]")).to_have_text("Unwatched videos →")
-    expect(page.locator("#metrics-totals .metric-tile")).to_have_count(7)
+    expect(page.locator("#metrics-totals [data-category=videos]").get_by_role("link",name="All videos")).to_be_visible()
+    expect(page.locator("#metrics-totals .metric-tile")).to_have_count(5)
     # Metrics reports the same full-vs-mini split as the chapter Library, both
     # inside the selected chapter and across the whole catalog.
     selected=page.locator("#metrics-chapter").input_value()
@@ -1464,8 +1475,8 @@ with sync_playwright() as p:
         expect(page.locator(".completion-resource input:checked")).to_have_count(0)
         print(f"Published completion tracker {width}x{height}: mark done, coverage, reload, filtering and reset passed.",flush=True)
         go({"metrics":"1","chapter":chapter["id"]})
-        expect(page.locator("#metrics-totals .metric-tile")).to_have_count(7,timeout=30000)
-        verify_ambient_cards(page,"#metrics-totals .metric-tile",7)
+        expect(page.locator("#metrics-totals .metric-tile")).to_have_count(5,timeout=30000)
+        verify_ambient_cards(page,"#metrics-totals .metric-tile",5)
         verify_mission_goal(page,expected)
         verify_master_series(page,expected)
         expect(page.locator(".mock-draft-total")).to_have_count(0)
@@ -1473,13 +1484,16 @@ with sync_playwright() as p:
         expect(page.locator("#metrics-chapter")).to_have_value(chapter["id"])
         expect(page.locator("#metrics-list")).to_have_count(0)
         expect(page.locator(".metric-chapter")).to_have_count(0)
-        expect(page.locator('#metrics-totals [data-category=mcq] strong')).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",chapter["totals"]["mcq"]))
+        expect(page.locator('#metrics-totals [data-category=mcq] strong')).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(r["scoreable"] for r in chapter["records"] if r["category"] in ("mcq","imported","embedded"))))
         expect(page.locator("#metrics-filter-panel")).to_be_hidden()
         page.locator("#metrics-filter-toggle").click()
         expect(page.locator("#metrics-chapter")).to_be_visible()
         page.locator("#metrics-chapter").select_option("")
         verify_mission_goal(page,expected)
-        expect(page.locator('#metrics-totals [data-category=mcq] strong')).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",expected["totals"]["mcq"]))
+        expect(page.locator('#metrics-totals [data-category=mcq] strong')).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(r["scoreable"] for c in expected["chapters"] for r in c["records"] if r["category"] in ("mcq","imported","embedded"))))
+        reading_slots=sum(expected["totals"][k] for k in ("mcq","imported","embedded"))-sum(r["scoreable"] for c in expected["chapters"] for r in c["records"] if r["category"] in ("mcq","imported","embedded"))
+        if reading_slots: expect(page.locator('#metrics-totals [data-category=mcq] .practice-reading-slots')).to_have_text(page.evaluate("(n)=>countPhrase(n,'reading-only question slot')",reading_slots))
+        else: expect(page.locator('#metrics-totals [data-category=mcq] .practice-reading-slots')).to_have_count(0)
         page.locator("#metrics-chapter").select_option(chapter["id"])
 
         mocks=[f for f in chapter["records"] if f["category"]=="mock" and f["slots"] and "/Mock-Tests/" in f["path"] and expected["resources"][f["path"]]["type"]=="Mock test" and not expected["resources"][f["path"]]["draft"]]
@@ -1490,7 +1504,7 @@ with sync_playwright() as p:
         assert page.locator(".metric-tile strong").all_text_contents()==expected_values
         assert page.locator("#study-history-year option").count()>=5
         go({"progress":"1","chapter":chapter["id"]})
-        expect(page.locator(".progress-inventory .inventory-heading strong")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(chapter["totals"][k] for k in kinds)))
+        expect(page.locator(".progress-inventory .inventory-donut-center strong")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",len(set(k for r in chapter["records"] for k in r["questionKeys"]))))
         expect(page.locator(".inventory-note, .video-library-note")).to_have_count(0)
         expect(page.locator("#progress-summary")).not_to_contain_text("completion excludes drafts")
         expand_folders(page,"progress","theory")
@@ -1894,8 +1908,8 @@ with sync_playwright() as p:
         # Page-wise polish: active navigation, filter reset, focus mode and reading preferences.
         go({"metrics":"1"})
         expect(page.locator("#metrics-link")).to_have_attribute("aria-current","page")
-        expect(page.locator("#metrics-totals .metric-tile")).to_have_count(7,timeout=30000)
-        verify_ambient_cards(page,"#metrics-totals .metric-tile",7)
+        expect(page.locator("#metrics-totals .metric-tile")).to_have_count(5,timeout=30000)
+        verify_ambient_cards(page,"#metrics-totals .metric-tile",5)
         verify_mission_goal(page,expected)
         expect(page.locator(".metric-chapter")).to_have_count(0)
         expect(page.locator("#metrics-list")).to_have_count(0)
