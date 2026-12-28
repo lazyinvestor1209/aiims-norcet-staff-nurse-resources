@@ -1440,7 +1440,7 @@ def verify_exam_switcher(browser):
             page.wait_for_function("""()=>[...document.querySelectorAll('.exam-chooser-grid img.ts-family-image')].every(img=>img.complete&&img.naturalWidth>0&&img.alt==='')""")
             expect(page.get_by_text("Questions solved today",exact=True)).to_be_visible()
             expect(page.get_by_text("Daily study streak",exact=True)).to_be_visible()
-            expect(page.locator(".exam-family-count[data-family=ssc]")).to_have_text("120 questions")
+            expect(page.locator(".exam-family-count[data-family=ssc]")).to_have_text("160 questions")
             # Cross-exam discovery uses real active records and remains read-only.
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Test series",exact=True).click()
             expect(page.get_by_role("heading",name="Test series",exact=True)).to_be_visible(timeout=30000)
@@ -1473,7 +1473,7 @@ def verify_exam_switcher(browser):
             expect(page.locator(".ts-card")).to_have_count(0)
             expect(page.get_by_text("No published series match this search.",exact=True)).to_be_visible()
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Home",exact=True).click()
-            expect(page.locator(".exam-family-count[data-family=ssc]")).to_have_text("120 questions",timeout=30000)
+            expect(page.locator(".exam-family-count[data-family=ssc]")).to_have_text("160 questions",timeout=30000)
             fixture=page.evaluate("""p=>{const saved=JSON.stringify([{path:p,stem:'Existing saved question fixture'}]), recent=JSON.stringify([{path:p}]);localStorage.setItem('nursing-marks-v1',saved);localStorage.setItem('nursing-recent-v1',recent);localStorage.setItem('nursing-completion-v1','{}');const day=localDay(),routine=JSON.stringify({days:{[day]:{[p]:['fixture-one','fixture-two']}},banks:{},outcomes:{[day]:{[p]:{'fixture-one':'correct','fixture-two':'incorrect'}}}});localStorage.setItem('nursing-routine-v1',routine);return {saved,recent,routine}}""",sample)
             page.reload(wait_until="domcontentloaded")
             expect(page.get_by_text("Existing saved question fixture",exact=True)).to_be_visible(timeout=30000)
@@ -1486,7 +1486,7 @@ def verify_exam_switcher(browser):
             expect(page.get_by_text("Existing saved question fixture",exact=True)).to_have_count(0)
             expect(page.locator("#daily-study .daily-total strong")).to_have_text("0 MCQs")
             expect(page.locator(".hero-mock-series")).to_contain_text("1 published test")
-            expect(page.locator(".ssc-hero-description")).to_contain_text("20 original practice questions")
+            expect(page.locator(".ssc-hero-description")).to_contain_text("60 original practice questions")
             expect(page.locator(".ssc-hero-description")).to_contain_text("100 additional mock questions")
             expect(page.locator(".ssc-hero-description")).to_contain_text("Full mock tests are available.")
             # The SSC mock card must sit below the title with a normal-width text column.
@@ -1533,7 +1533,7 @@ def verify_exam_switcher(browser):
             expect(page.get_by_role("link",name="Arithmetic",exact=False).first).to_be_visible()
             page.get_by_role("link",name="Arithmetic",exact=False).first.click()
             expect(page.locator("#ssc-question-reader")).to_be_visible()
-            expect(page.locator("#ssc-question-reader")).to_contain_text("Question 1 / 20")
+            expect(page.locator("#ssc-question-reader")).to_contain_text("Question 1 / 40")
             page.locator("#ssc-question-reader input[type=radio]").nth(2).check()
             page.get_by_role("button",name="Check answer",exact=True).click()
             expect(page.locator("#ssc-question-reader .quiz-feedback")).to_contain_text("Correct")
@@ -1607,13 +1607,14 @@ def verify_ssc_full_mock_fixture(browser):
     catalog_path=site/"ssc-catalog.json"
     live_bytes=catalog_path.read_bytes()
     live=json.loads(live_bytes)
-    assert live["questionCount"]==len(live["questions"])==120 and len(live["mocks"])==1
-    assert live["practiceQuestionCount"]==20 and live["mockQuestionCount"]==100
+    assert live["questionCount"]==len(live["questions"])==160 and len(live["mocks"])==1
+    assert live["practiceQuestionCount"]==60 and live["mockQuestionCount"]==100
     assert live["mocks"][0]["id"]=="cgl-2026-tier1-mock-01"
     payload=json.loads(live_bytes)
-    # Retain only a copy of the real practice inventory in this isolated fixture.
-    # Do not copy published mock records into the synthetic mock's membership.
-    payload["questions"]=[q for q in payload["questions"] if q.get("purpose","practice")=="practice"]
+    # Retain only a copy of the original P01 practice objects in this isolated fixture.
+    # Do not copy later practice or published mock records into the synthetic mock inventory.
+    payload["questions"]=[q for q in payload["questions"] if q.get("purpose","practice")=="practice" and q["id"].startswith("ssc:arith-p01-")]
+    assert [q["id"] for q in payload["questions"]]==[f"ssc:arith-p01-{i:03d}" for i in range(1,21)]
     practice_topics={(q["chapterId"],q["topicId"]) for q in payload["questions"]}
     practice_chapters={c for c,t in practice_topics}
     payload["chapters"]=[dict(c,topics=[t for t in c["topics"] if (c["id"],t["id"]) in practice_topics]) for c in payload["chapters"] if c["id"] in practice_chapters]
@@ -1879,7 +1880,7 @@ def verify_ssc_full_mock_fixture(browser):
 def verify_ssc_published_mock(browser):
     """Check the actual first SSC mock in fresh local browser contexts, without interception."""
     data=json.loads((site/"ssc-catalog.json").read_bytes())
-    assert data["questionCount"]==120 and data["practiceQuestionCount"]==20 and data["mockQuestionCount"]==100
+    assert data["questionCount"]==160 and data["practiceQuestionCount"]==60 and data["mockQuestionCount"]==100
     mock=data["mocks"][0]
     assert mock["id"]=="cgl-2026-tier1-mock-01" and len(mock["questionIds"])==100
     by_id={q["id"]:q for q in data["questions"]}
@@ -1937,16 +1938,45 @@ def verify_ssc_published_mock(browser):
             no_overflow(page)
             page.goto(base+"exams.html?exam=ssc&library=1",wait_until="domcontentloaded")
             expect(page.get_by_role("link",name="Arithmetic",exact=False).first).to_be_visible(timeout=30000)
+            practice_chapters={"quant-arithmetic","reasoning-logical"}
+            expect(page.get_by_role("link",name="General Intelligence and Reasoning",exact=False).first).to_be_visible()
             for chapter in data["chapters"]:
-                if chapter["id"]!="quant-arithmetic":
+                if chapter["id"] not in practice_chapters:
                     expect(page.locator('a[href*="chapter='+chapter["id"]+'"]')).to_have_count(0)
             page.goto(base+"exams.html?exam=ssc&library=1&chapter=quant-arithmetic",wait_until="domcontentloaded")
-            expect(page.locator("#ssc-question-reader")).to_contain_text("Question 1 / 20",timeout=30000)
-            expect(page.locator("#ssc-question-reader")).not_to_contain_text(first["text"])
+            reader=page.locator("#ssc-question-reader")
+            expect(reader).to_contain_text("Question 1 / 40",timeout=30000)
+            expect(reader).to_contain_text(by_id["ssc:arith-p01-001"]["text"])
+            expect(reader).not_to_contain_text(first["text"])
             assert page.evaluate("()=>localStorage.getItem('sarkaripe-exam:ssc:practice:v1')") is None
+            # Verify the two newly published practice banks through their real chapter/topic routes.
+            attempts_before=page.evaluate("k=>localStorage.getItem(k)",attempt_key)
+            for chapter,topic,question_id,count in (
+                ("quant-arithmetic","time-distance","ssc:arith-p02-001",11),
+                ("reasoning-logical",None,"ssc:reasoning-practice-001-001",20),
+            ):
+                params={"exam":"ssc","library":"1","chapter":chapter}
+                if topic: params["topic"]=topic
+                page.goto(base+"exams.html?"+urlencode(params),wait_until="domcontentloaded")
+                reader=page.locator("#ssc-question-reader")
+                expect(reader).to_contain_text(f"Question 1 / {count}",timeout=30000)
+                item=by_id[question_id]
+                expect(reader).to_contain_text(item["text"])
+                expect(reader).not_to_contain_text(first["text"])
+                reader.locator("input[type=radio]").nth(item["answer"]).check()
+                page.get_by_role("button",name="Check answer",exact=True).click()
+                expect(reader.locator(".quiz-feedback")).to_contain_text("Correct")
+                assert page.evaluate("id=>JSON.parse(localStorage.getItem('sarkaripe-exam:ssc:practice:v1')||'[]').some(r=>r.id===id&&r.correct===true)",question_id)
+                assert page.evaluate("k=>localStorage.getItem(k)",attempt_key)==attempts_before,"Practice changed completed mock history"
+                no_overflow(page)
+            practice_ids=page.evaluate("()=>JSON.parse(localStorage.getItem('sarkaripe-exam:ssc:practice:v1')||'[]').map(r=>r.id)")
+            assert sorted(practice_ids)==["ssc:arith-p02-001","ssc:reasoning-practice-001-001"]
+            study=page.evaluate("""data=>({practice:SarkariPeSSCData.practiceSummary(localStorage,data).daily,all:SarkariPeSSCData.activitySummary(localStorage,data).daily})""",data)
+            assert study["practice"]["solved"]==2 and study["practice"]["correct"]==2
+            assert study["all"]["solved"]==4 and study["all"]["graded"]==4
             assert page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).sort().map(k=>[k,localStorage.getItem(k)]))""")==nursing
             no_overflow(page)
-            print(f"SSC real 100-question mock {width}x{height}: exact published entry, options, score, reload and practice isolation passed.",flush=True)
+            print(f"SSC real 100-question mock and new practice banks {width}x{height}: exact published entry, options, score, reload, practice isolation and separate counts passed.",flush=True)
 
 
 try:
