@@ -1,0 +1,39 @@
+{
+  "account": "sarkaripe.exams",
+  "slots": {
+    "2026-12-29-0001": {
+      "kind": "carousel",
+      "questions": [
+        "gk-geography-9",
+        "gk-geography-7",
+        "gk-geography-8"
+      ],
+      "source": "reviewed_bank",
+      "status": "reserved",
+      "topic_evidence": {
+        "Indian geography": [
+          "https://www.careerpower.in/blog/ssc-cgl-exam-analysis-9th-september-2024-shift-1",
+          "https://www.uttarmala.com/exams/ssc-cgl/analysis/",
+          "https://www.india.gov.in/explore-india/facts-of-india/physical-background/physical-features"
+        ]
+      },
+      "topics": [
+        "Indian geography",
+        "Indian geography",
+        "Indian geography"
+      ],
+      "trigger": "launch_now"
+    }
+  },
+  "used_ids": [
+    "gk-geography-9",
+    "gk-geography-7",
+    "gk-geography-8"
+  ],
+  "used_stems": [
+    "9772e7de30e7938c49c9e46fd3ec6638cf10674edd3c0ac556792d5f09abac5d",
+    "130fd0b0c48f1660bcb3a235bddc1c8dd5cc3f5cb70858f574d4f6153c00cdaa",
+    "c0a3d362728180d77508a8363ab51c91122aeed84fbf7e075a68ee6d9274643d"
+  ],
+  "version": 1
+}
