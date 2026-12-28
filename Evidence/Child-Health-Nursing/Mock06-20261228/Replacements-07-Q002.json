@@ -1,0 +1,23 @@
+[
+  {
+    "id": "CH-M06-20261228-002",
+    "difficulty": "Difficult",
+    "objective": "pediatric hypernatremic dehydration examination can underestimate hypovolemia; serial weight and fluid history/reassessment",
+    "key": "B",
+    "stem": "A child with several days of poor fluid intake has moderate hypernatremia confirmed by laboratory testing. The initial bedside examination suggests less dehydration than expected from the documented weight loss and fluid history. Which interpretation should guide the nursing assessment?",
+    "options": [
+      "Use the initial examination estimate alone because weight trends cannot help in hypernatremia",
+      "Clinical signs may underestimate fluid loss; use serial weights, intake/loss history and reassessment",
+      "Treat the documented weight loss as proof of sodium excess rather than water deficit",
+      "Base ongoing fluid assessment exclusively on the child's subjective thirst and observed urine color"
+    ],
+    "rationales": [
+      "Bedside findings are useful, but severe or chronic hypernatremia can make assessment of hypovolemia unreliable. Recorded weight trends offer important additional information.",
+      "RCH warns that clinical dehydration signs can underestimate hypovolemia in chronic or severe hypernatremia. Serial weights, intake and output and repeated clinical reassessment inform the individualized plan, together with careful monitoring of sodium and urgent treatment when indicated.",
+      "Weight loss is consistent with dehydration but does not by itself establish the cause of hypernatremia. Fluid history and clinical evaluation help distinguish water loss from sodium excess.",
+      "Children may not communicate thirst reliably. Urine color cannot replace clinical assessment, documented fluid balance, weight trends and appropriate laboratory monitoring."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/hypernatraemia/",
+    "status": "replacement candidate; active and standalone master screen clear, held check pending"
+  }
+]
