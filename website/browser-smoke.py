@@ -679,25 +679,34 @@ def verify_master_series(page, inventory):
             week_page=week_ctx.new_page()
             try:
                 initial=list(records[:8])
-                added=dict(initial[-1], path="Mock-Tests/NORCET-Mains-Test-Series-009-160.md", number=9, title="Synthetic test only")
+                assert initial[4]["number"]==5 and initial[5]["number"]==6
+                active_five=initial[4]["path"]
+                active_six=initial[5]["path"]
+                # The catalog is allowed to pin a reviewed replacement for any logical paper.
+                # Use the exact active path for the fixed logical weekly number, never an archived path.
+                added=next((r for r in records if r["number"]==9),dict(initial[-1],path="Mock-Tests/NORCET-Mains-Test-Series-009-160.md",number=9,title="Synthetic test only"))
                 payload=dict(inventory)
                 payload["masterSeries"]=dict(masters, records=initial)
                 week_page.route("**/study-metrics.json", lambda route: route.fulfill(json=payload))
                 week_page.clock.set_fixed_time(datetime(2026,12,27,18,29,59,tzinfo=timezone.utc))
                 week_page.goto(base+"master-series.html")
                 featured=week_page.locator(".weekly-card-grid [data-paper]")
-                expect(featured).to_have_attribute("data-paper","Mock-Tests/NORCET-Mains-Test-Series-005-160.md")
+                expect(featured).to_have_attribute("data-paper",active_five)
                 week_page.clock.set_fixed_time(datetime(2026,12,27,18,30,0,tzinfo=timezone.utc))
                 week_page.reload(wait_until="domcontentloaded")
-                expect(featured).to_have_attribute("data-paper","Mock-Tests/NORCET-Mains-Test-Series-006-160.md")
+                expect(featured).to_have_attribute("data-paper",active_six)
                 payload["masterSeries"]=dict(masters,records=initial+[added])
                 week_page.clock.set_fixed_time(datetime(2026,12,30,12,0,0,tzinfo=timezone.utc))
                 week_page.reload(wait_until="domcontentloaded")
-                expect(featured).to_have_attribute("data-paper","Mock-Tests/NORCET-Mains-Test-Series-006-160.md")
+                expect(featured).to_have_attribute("data-paper",active_six)
                 expect(week_page.locator("#catalog [data-paper]")).to_have_count(9)
                 # A corrected version keeps its weekly logical number and leaves the
                 # previous path outside the weekly/past active-paper list.
-                repaired=dict(initial[5],path=initial[5]["path"].replace(".md","-v2.md"))
+                previous_version=__import__("re").search(r"-v(\d+)\.md$",active_six)
+                successor_version=int(previous_version.group(1))+1 if previous_version else 2
+                successor_path=__import__("re").sub(r"(?:-v\d+)?\.md$",f"-v{successor_version}.md",active_six)
+                assert successor_path!=active_six
+                repaired=dict(initial[5],path=successor_path)
                 old=dict(initial[5],archived=True,successor=repaired["path"])
                 payload["masterSeries"]=dict(masters,records=initial[:5]+[repaired]+initial[6:]+[added],archives=[old])
                 week_page.reload(wait_until="domcontentloaded")
@@ -2822,6 +2831,56 @@ try:
                 no_overflow(audit_page)
                 print(f"V11.9 chapter heading and disclosure audit {width}x{height}: {chapter_record['id']}",flush=True)
             assert audit_page.evaluate("""()=>{const host=document.createElement('div');addStudyCelebration(host,true);return host.querySelector('.study-celebration')?.getAttribute('aria-hidden')==='true'&&!host.querySelector('.study-confetti')}""")
+            # Check the original illustrated bank with a real cold image in both viewports.
+            image_path="Chapters/Perioperative-Nursing/MCQs/Image-Based-Surgical-Instrument-Recognition-10-MCQs.md"
+            if any(r["path"]==image_path for c in inventory["chapters"] for r in c["records"]):
+                img_pattern="**/media-cache/Chapters/Perioperative-Nursing/Assets/ibq-pilot-001.svg"
+                held_image_requests=[]
+                hold_image=lambda route: held_image_requests.append(route)
+                audit_page.route(img_pattern,hold_image)
+                audit_page.goto(base+"?"+urlencode({"doc":image_path}),wait_until="domcontentloaded")
+                ready(audit_page)
+                audit_page.get_by_role("button",name="Learn with instant feedback").click()
+                pilot_img=audit_page.locator('.quiz-panel img[src$="ibq-pilot-001.svg"]')
+                expect(pilot_img).to_be_visible()
+                expect(pilot_img).to_have_attribute("width","640")
+                expect(pilot_img).to_have_attribute("height","300")
+                expect(pilot_img).to_have_attribute("alt",__import__("re").compile(r".*working end.*",__import__("re").I))
+                assert pilot_img.evaluate("i=>i.naturalWidth===0"), "Cold image unexpectedly decoded before reservation check"
+                cold=pilot_img.bounding_box()
+                assert cold["height"]>80 and abs(cold["width"]/cold["height"]-640/300)<.08
+                no_overflow(audit_page)
+                # Release pending requests before unroute (unroute may already continue them).
+                # A raw view request can be cancelled while switching to learning.
+                for request in held_image_requests:
+                    try:
+                        request.continue_()
+                    except Exception as exc:
+                        if "Route is already handled" not in str(exc):
+                            raise
+                audit_page.unroute(img_pattern,hold_image)
+                audit_page.wait_for_function("""()=>Array.from(document.querySelectorAll('.quiz-panel img')).some(i=>i.src.endsWith('ibq-pilot-001.svg')&&i.complete&&i.naturalWidth===640)""",timeout=30000)
+                decoded=pilot_img.bounding_box()
+                assert abs(decoded["height"]-cold["height"])<=2 and abs(decoded["width"]-cold["width"])<=2, "Cold image shifted during decode"
+                audit_page.locator("input[name=learn-choice][value=B]").check()
+                audit_page.get_by_role("button",name="Check answer").click()
+                expect(audit_page.locator(".learn-feedback")).to_contain_text("Nice work")
+                expect(pilot_img).to_be_visible()
+                audit_page.once("dialog",lambda dialog:dialog.accept())
+                audit_page.get_by_role("button",name="Exit learning").click()
+                audit_page.get_by_role("button",name="Start timed practice").click()
+                expect(pilot_img).to_be_visible()
+                expect(audit_page.locator(".original-explanation")).to_have_count(0)
+                audit_page.locator(".quiz-option input[value=B]").check()
+                audit_page.get_by_role("button",name="Submit test").click()
+                audit_page.get_by_role("button",name="Submit and see results").click()
+                expect(audit_page.locator(".review-card").first.locator(".answer-comparison")).to_contain_text("Correct answer: B")
+                review_img=audit_page.locator(".review-card").first.locator('img[src$="ibq-pilot-001.svg"]')
+                expect(review_img).to_be_visible()
+                expect(review_img).to_have_attribute("alt",__import__("re").compile(r".*working end.*",__import__("re").I))
+                audit_page.wait_for_function("""()=>Array.from(document.querySelectorAll('.review-card img')).some(i=>i.src.endsWith('ibq-pilot-001.svg')&&i.complete&&i.naturalWidth===640)""",timeout=30000)
+                no_overflow(audit_page)
+                print(f"Image practice cold-load reservation, neutral alt, learning and timed review passed at {width}x{height}.",flush=True)
             # External practice: read the checked-out candidate, never unpublished main.
             external_folder="Chapters/Respiratory-System/External-Practice-MCQs/"
             audit_page.goto(base+"?"+urlencode({"doc":external_folder}),wait_until="domcontentloaded")
