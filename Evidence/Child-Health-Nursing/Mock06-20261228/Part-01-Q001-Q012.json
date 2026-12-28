@@ -1,0 +1,248 @@
+{
+  "status": "non-scoring candidate only; all items pending repository-wide active, held, archive and peer objective screen and independent clinical/calibration review",
+  "claim": 8134250113,
+  "base": "59d5562a5bbf87397775a720bcdaf79728cac90d",
+  "coachingResearch": "Provider/topic searches attempted before authoring. See separate internal search register; exact per-item video playback not verified and no video provenance claim. Sources below are authoritative nursing/clinical guidance, not coaching questions.",
+  "questions": [
+    {
+      "id": "CH-M06-20261228-001",
+      "difficulty": "Easy",
+      "objective": "UTI ultrasound bladder pre/post void measurement",
+      "key": "A",
+      "stem": "A toilet-trained eight-year-old is booked for ultrasound after recurrent urinary infections. The imaging team asks for nursing preparation. Which instruction helps assess bladder emptying?",
+      "options": [
+        "Arrive with a comfortably full bladder and be prepared to void during the assessment",
+        "Empty the bladder immediately before all imaging",
+        "Restrict fluid intake until completion of all imaging",
+        "Collect a urine sample after imaging without assessing bladder volume"
+      ],
+      "rationales": [
+        "NICE recommends a full bladder for ultrasound in toilet-trained children, with volume assessed before and after urination to help evaluate emptying.",
+        "An empty bladder at the start prevents meaningful assessment of pre-void volume.",
+        "Fluid restriction is not the specified preparation for this bladder assessment.",
+        "A urine specimen can be useful for infection testing, but it does not establish pre- and post-void bladder volume."
+      ],
+      "source": "https://www.nice.org.uk/guidance/ng224/chapter/Recommendations"
+    },
+    {
+      "id": "CH-M06-20261228-002",
+      "difficulty": "Difficult",
+      "objective": "minor unilateral renal parenchymal defect follow-up risk criteria",
+      "key": "B",
+      "stem": "A child who had a urinary infection has a small unilateral renal parenchymal defect on imaging. Blood pressure, renal function and growth are normal. There have been no recurrent infections, no family history of hypertension and no lifestyle risk factors for hypertension. What follow-up approach is supported by NICE?",
+      "options": [
+        "Arrange long-term nephrology surveillance solely because the imaging defect is present",
+        "Do not arrange long-term follow-up solely for this minor defect, but provide usual care and advice on when to seek review",
+        "Discharge without explaining symptoms of recurrent infection",
+        "Continue routine long-term surveillance until repeated imaging shows that the defect has disappeared"
+      ],
+      "rationales": [
+        "A small unilateral defect alone does not establish a need for long-term follow-up under the named guideline when additional risk factors are absent.",
+        "NICE does not recommend long-term follow-up for minor unilateral defects unless additional risk factors such as recurrent infection or hypertension risk exist. The child's family should still receive appropriate advice and routine care.",
+        "A future urinary infection may need early assessment. Avoiding unnecessary long-term surveillance does not mean omitting safety advice.",
+        "The guideline does not require repeated imaging until a defect disappears as a condition of discharge from long-term surveillance."
+      ],
+      "source": "https://www.nice.org.uk/guidance/ng224/chapter/Recommendations"
+    },
+    {
+      "id": "CH-M06-20261228-003",
+      "difficulty": "Easy",
+      "objective": "urgent treatment high risk suspected pediatric UTI unavailable sample",
+      "key": "C",
+      "stem": "A febrile infant with suspected urinary infection appears seriously unwell. The team has attempted an appropriate urine collection but no sample is immediately available. Which nursing action is appropriate?",
+      "options": [
+        "Wait for a satisfactory sample before escalating the infant's care",
+        "Arrange repeat urine collection after the infant is sent home",
+        "Alert the clinical team and do not delay necessary urgent treatment because urine collection is difficult",
+        "Use a contaminated specimen to avoid delaying the report"
+      ],
+      "rationales": [
+        "Obtaining urine before antibiotics is preferable where possible, but serious illness requires timely assessment and treatment.",
+        "An infant with signs of serious illness needs immediate clinical care rather than a later outpatient attempt.",
+        "NICE advises obtaining a urine sample in a child at high risk of serious illness without delaying treatment if collection is unsuccessful. Escalate promptly and follow the clinical plan.",
+        "A contaminated sample may mislead diagnosis. Follow approved collection procedures without delaying urgent treatment."
+      ],
+      "source": "https://www.nice.org.uk/guidance/ng224/chapter/Recommendations"
+    },
+    {
+      "id": "CH-M06-20261228-004",
+      "difficulty": "Difficult",
+      "objective": "suspected intussusception negative POCUS cannot exclude",
+      "key": "D",
+      "stem": "A toddler has repeated severe episodes of abdominal pain alternating with periods of quietness. A trained emergency clinician performs point-of-care ultrasound but does not identify intussusception. The clinical team still strongly suspects it. What should the nurse anticipate?",
+      "options": [
+        "Discharge if the child appears settled between attacks",
+        "Replace further imaging with stool testing for occult blood",
+        "Repeat point-of-care ultrasound until a negative result confirms the diagnosis is excluded",
+        "Continue urgent assessment and arrange formal pediatric ultrasound despite the negative bedside scan"
+      ],
+      "rationales": [
+        "Children with intussusception may appear well between attacks, so temporary settling does not exclude the condition.",
+        "Stool testing may identify bleeding but cannot establish or rule out telescoping of the intestine.",
+        "A negative bedside scan is not enough to exclude intussusception when clinical suspicion persists.",
+        "Point-of-care ultrasound by a trained clinician can confirm intussusception when positive, but a negative examination cannot reliably exclude it. Formal imaging and ongoing clinical assessment remain necessary."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Intussusception/"
+    },
+    {
+      "id": "CH-M06-20261228-005",
+      "difficulty": "Medium",
+      "objective": "repeat enema reduction selected stable intussusception",
+      "key": "A",
+      "stem": "A child with confirmed intussusception remains stable after a first attempted gas enema reduction. The reduction was incomplete, and there are no signs of peritonitis or perforation. What next approach may the surgical team consider?",
+      "options": [
+        "A further enema reduction under specialist supervision if clinically suitable",
+        "Immediate discharge with oral feeding because a first attempt was performed",
+        "A repeat enema at the bedside without radiology or surgical support",
+        "Routine long-term observation without further assessment of the persistent obstruction"
+      ],
+      "rationales": [
+        "In selected stable children, another supervised reduction attempt can increase the chance of avoiding surgery. The surgical team determines suitability and monitors for complications.",
+        "An incomplete reduction may leave the obstruction unresolved and requires ongoing evaluation.",
+        "Enema reduction carries perforation risk and should occur in an appropriate specialist setting with surgical backup.",
+        "Persistent intussusception can compromise blood supply to the intestine and needs a defined management plan rather than passive observation."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Intussusception/"
+    },
+    {
+      "id": "CH-M06-20261228-006",
+      "difficulty": "Easy",
+      "objective": "intussusception enema routine antibiotic prophylaxis not required",
+      "key": "B",
+      "stem": "A child undergoing non-operative intussusception reduction has no separate clinical indication for antibiotics. A caregiver asks whether every child receives antibiotics automatically to prevent an enema complication. What is the appropriate explanation?",
+      "options": [
+        "Antibiotics are required routinely after every uncomplicated reduction",
+        "Routine preventive antibiotics do not reduce post-reduction complications and are not generally required for this purpose",
+        "Antibiotics replace observation after the procedure",
+        "Antibiotics can be selected according to caregiver preference without a clinical indication"
+      ],
+      "rationales": [
+        "The cited pediatric guideline does not recommend automatic prophylaxis for uncomplicated enema reduction.",
+        "Evidence summarized in the Royal Children's Hospital guideline indicates that routine antibiotic prophylaxis does not reduce complications after reduction. Antibiotics may still be indicated for another clinical reason.",
+        "Post-procedure assessment remains necessary because antibiotics do not identify recurrence or procedural complications.",
+        "Antibiotics should be prescribed on clinical grounds, taking account of local policy and individual indications."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Intussusception/"
+    },
+    {
+      "id": "CH-M06-20261228-007",
+      "difficulty": "Easy",
+      "objective": "acute pediatric abdominal pain avoid unnecessary rectal vaginal exam",
+      "key": "C",
+      "stem": "A seven-year-old being assessed for acute abdominal pain has already undergone a standard history and abdominal examination. A trainee proposes a rectal examination as a routine next step for every child. Which response is supported by pediatric abdominal pain guidance?",
+      "options": [
+        "Perform the examination routinely before analgesia",
+        "Repeat the examination independently with each new clinician",
+        "Discuss a specific indication with a senior clinician because this examination is rarely needed in a child",
+        "Require the child to undergo the examination to establish eligibility for imaging"
+      ],
+      "rationales": [
+        "The examination is not a routine prerequisite for pain relief or clinical assessment.",
+        "Repeated intimate examinations can cause avoidable distress and should be avoided without a clear clinical indication.",
+        "The RCH guideline advises that rectal or vaginal examination is rarely indicated in children. If needed, discuss with a senior clinician and aim to avoid repetition, with appropriate consent and safeguarding.",
+        "Imaging decisions are based on the clinical presentation, not routine performance of an intimate examination."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Abdominal_pain_-_acute/"
+    },
+    {
+      "id": "CH-M06-20261228-008",
+      "difficulty": "Medium",
+      "objective": "bronchiolitis relevant neuromuscular comorbidity chest physiotherapy assessment",
+      "key": "D",
+      "stem": "An infant with bronchiolitis also has spinal muscular atrophy and difficulty clearing airway secretions. A clinician does not recommend routine chest physiotherapy for uncomplicated bronchiolitis. What additional step is appropriate in this infant?",
+      "options": [
+        "Apply the routine refusal to all physiotherapy assessments because bronchiolitis is viral",
+        "Start vigorous percussion without assessing the infant's specific needs",
+        "Arrange physiotherapy only after the respiratory infection has fully resolved",
+        "Consider a specialist chest physiotherapy assessment because the underlying condition may impair secretion clearance"
+      ],
+      "rationales": [
+        "Routine physiotherapy is not recommended for uncomplicated bronchiolitis, but relevant conditions can change the need for assessment.",
+        "Unassessed physical techniques may be unsuitable. A specialist should determine the safest plan.",
+        "Secretion clearance difficulties can affect the infant during the current illness, so assessment should not be postponed automatically.",
+        "NICE specifically allows chest physiotherapy assessment in children with relevant comorbidities such as spinal muscular atrophy or severe tracheomalacia because their ability to clear secretions may differ."
+      ],
+      "source": "https://www.nice.org.uk/guidance/ng9/chapter/Recommendations"
+    },
+    {
+      "id": "CH-M06-20261228-009",
+      "difficulty": "Medium",
+      "objective": "bronchiolitis apnea suction despite no obvious secretions",
+      "key": "A",
+      "stem": "An infant admitted with bronchiolitis develops an episode of apnoea (a pause in breathing). No upper airway secretions are clearly visible. Alongside immediate respiratory assessment and escalation, which specific airway measure does NICE recommend?",
+      "options": [
+        "Perform appropriate upper airway suctioning even without obvious secretions",
+        "Use suction only if a caregiver confirms visible mucus",
+        "Delay airway measures until a chest X-ray is completed",
+        "Substitute routine deep chest physiotherapy for airway assessment"
+      ],
+      "rationales": [
+        "NICE recommends upper airway suctioning in bronchiolitis presenting with apnoea even when secretions are not obvious. This is an additional measure alongside urgent airway and breathing management, not a substitute for resuscitation.",
+        "Visible mucus is not required in this particular presentation. Waiting for a caregiver report may delay appropriate care.",
+        "Imaging must not delay assessment and urgent management of apnoea.",
+        "Routine chest physiotherapy does not replace the immediate airway measures and clinical escalation indicated by apnoea."
+      ],
+      "source": "https://www.nice.org.uk/guidance/ng9/chapter/Recommendations"
+    },
+    {
+      "id": "CH-M06-20261228-010",
+      "difficulty": "Medium",
+      "objective": "fever amber red reassess after antipyretic irrespective response",
+      "key": "B",
+      "stem": "A four-year-old in hospital had fever and amber features on the NICE traffic-light assessment. After paracetamol, the temperature falls and the child looks slightly more comfortable. What is the appropriate planned reassessment?",
+      "options": [
+        "Reassess only if the temperature increases again",
+        "Reassess within one to two hours despite improvement in the temperature",
+        "Defer assessment until the next routine ward observation interval regardless of signs",
+        "Consider the improvement sufficient proof that the illness is not serious"
+      ],
+      "rationales": [
+        "Serious illness can occur despite a temperature response. Clinical signs need follow-up.",
+        "NICE recommends reassessment after one to two hours for hospitalized children with amber or red features. A fall or lack of fall in temperature after fever medicine cannot distinguish serious from non-serious illness.",
+        "Routine ward schedules may be too delayed for a child with concerning features. Earlier deterioration requires immediate review.",
+        "Antipyretics reduce discomfort and fever but cannot establish the cause or severity of infection."
+      ],
+      "source": "https://www.nice.org.uk/guidance/ng143/resources/fever-in-under-5s-assessment-and-initial-management-pdf-66141778137541#page=24"
+    },
+    {
+      "id": "CH-M06-20261228-011",
+      "difficulty": "Medium",
+      "objective": "foreign body ingestion low risk all observation criteria imaging optional",
+      "key": "C",
+      "stem": "A five-year-old swallowed a known small smooth plastic bead, 8 mm wide, that is not toxic, expandable, a magnet or a battery. The child is asymptomatic, can eat and drink, has a normal examination, no gastrointestinal abnormality and has completed a reassuring observation period. What imaging approach is supported by the RCH guideline?",
+      "options": [
+        "Obtain serial neck, chest and abdominal radiographs in every child with any swallowed object",
+        "Arrange emergency endoscopy solely because an object was swallowed",
+        "The clinical team may decide imaging is unnecessary after confirming all low-risk criteria",
+        "Arrange abdominal CT because plain radiography may not show a plastic bead"
+      ],
+      "rationales": [
+        "Routine radiography is not required for all low-risk ingestions. The history, examination and object characteristics determine the need.",
+        "Emergency removal is reserved for particular high-risk objects or clinical circumstances, not every small low-risk object.",
+        "The guideline allows omission of imaging when all listed low-risk criteria are met, including reassuring observation, ability to eat and drink and a known safe object. Provide safety advice and arrange review if symptoms occur.",
+        "CT adds radiation exposure and is not automatically needed because a low-risk bead is radiolucent."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Foreign_body_ingestion/"
+    },
+    {
+      "id": "CH-M06-20261228-012",
+      "difficulty": "Easy",
+      "objective": "foreign body unknown small child radiographic field",
+      "key": "D",
+      "stem": "A toddler may have swallowed an object, but the caregiver cannot identify what it was. The clinician orders initial imaging. Under the RCH guidance, what coverage is useful on the first X-ray in smaller children?",
+      "options": [
+        "Abdomen alone, because swallowed objects do not remain above the stomach",
+        "Chest alone, provided the child is not coughing",
+        "Neck alone, because the object must still be near the mouth",
+        "Neck, chest and abdomen in a single radiographic field where feasible"
+      ],
+      "rationales": [
+        "A swallowed object can lodge in the esophagus or be located farther along the gastrointestinal tract, so abdomen-only imaging may miss it.",
+        "Chest-only imaging may miss a proximal or abdominal object.",
+        "The location cannot be assumed from an uncertain ingestion history.",
+        "RCH recommends broader initial radiographic coverage in smaller children when imaging is indicated, so the neck, chest and abdomen are assessed. An unknown object may be high risk and needs appropriate clinical review."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Foreign_body_ingestion/"
+    }
+  ]
+}
