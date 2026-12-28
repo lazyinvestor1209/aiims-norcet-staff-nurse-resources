@@ -2614,6 +2614,31 @@ try:
             print(f"V11.8 chapter index isolated closed folders and 44px targets at {width}x{height}.",flush=True)
             print(f'Touch layout {width}x{height}: search, theme persistence, reader controls, quiz targets and timer passed.', flush=True)
             ctx.close()
+        # Meaningful completion motion in a clean browser, independent of prior learner history.
+        motion_ctx=browser.new_context(viewport={"width":390,"height":844},is_mobile=True,has_touch=True,reduced_motion="no-preference")
+        motion_page=motion_ctx.new_page()
+        motion_page.goto(base+"?"+urlencode({"doc":sample}))
+        ready(motion_page)
+        assert motion_page.evaluate("""()=>{const card=NursingStreak.renderStudyStreak();document.body.append(card);const action=card.querySelector('.streak-check-in');action.click();const first=card.querySelectorAll('.study-confetti').length;action.click();const repeat=card.querySelectorAll('.study-confetti').length;const saved=NursingStreak.readRecordedDays().length;card.remove();return first===1&&repeat===1&&saved===1}""")
+        assert motion_page.evaluate("""async p=>{
+          const bank=parseBank(await read(p)).items,day=localDay();localStorage.setItem('nursing-daily-challenge-v1',JSON.stringify({day,path:p}));
+          const a=Object.fromEntries(bank.slice(0,4).map(q=>[q.id,q.key]));const before=recordRoutine(p,bank,a);
+          const fifth=bank[4],done=recordRoutine(p,bank,{[fifth.id]:fifth.key}),repeat=recordRoutine(p,bank,{[fifth.id]:fifth.key});
+          return !before.completion&&done.completion?.message==='Daily nursing challenge complete!'&&!repeat.completion&&document.querySelectorAll('.study-completion-notice .study-confetti').length===1;
+        }""",sample)
+        expect(motion_page.locator(".study-completion-notice")).to_contain_text("Daily nursing challenge complete!")
+        assert motion_page.evaluate("""async()=>{
+          const p='Chapters/Community-Health-Nursing/Mock-Tests/Community-Health-Nursing-Mock-Test-04-120-Original-MCQs.md',bank=parseBank(await read(p)).items,a=Object.fromEntries(bank.slice(0,44).map(q=>[q.id,q.key])),before=recordRoutine(p,bank,a);
+          const q=bank[44],done=recordRoutine(p,bank,{[q.id]:q.key}),again=recordRoutine(p,bank,{[q.id]:q.key});return before.after===49&&!before.completion&&done.after===50&&done.completion?.keys[0].startsWith('daily-goal:')&&!again.completion&&document.querySelectorAll('.study-completion-notice .study-confetti').length===1
+        }""")
+        expect(motion_page.locator(".study-completion-notice")).to_contain_text("50-MCQ daily goal complete!")
+        no_overflow(motion_page)
+        motion_page.reload()
+        ready(motion_page)
+        expect(motion_page.locator(".study-completion-notice,.study-confetti")).to_have_count(0)
+        assert motion_page.evaluate("dailyStudyStats(loadRoutine(),currentStudyMarks(),localDay()).total")==50
+        motion_ctx.close()
+        print("Saved check-in, distinct challenge/goal crossing, no repeated answer or refresh motion passed.",flush=True)
         # Audit each chapter landing page from the checked-out candidate, not moving main.
         inventory=json.loads((site/"study-metrics.json").read_text(encoding="utf-8"))
         for width,height in [(1440,900),(390,844)]:
