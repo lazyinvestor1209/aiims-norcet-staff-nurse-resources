@@ -1,0 +1,894 @@
+{
+  "status": "Candidate only — non-learner, no active scoring or publication.",
+  "part": "Part 16, Q151–Q160, Section 4 final ten; all160 candidate-only now assembled in four immutable section manifests",
+  "count": 10,
+  "difficulty": {
+    "E": 4,
+    "M": 4,
+    "D": 2
+  },
+  "cumulative": {
+    "items": 160,
+    "E": 64,
+    "M": 64,
+    "D": 32,
+    "optionRationales": 640
+  },
+  "target": {
+    "questions": 160,
+    "E": 64,
+    "M": 64,
+    "D": 32,
+    "sections": 4,
+    "sectionQuestions": 40,
+    "sectionTarget": {
+      "E": 16,
+      "M": 16,
+      "D": 8
+    },
+    "minutesPerSection": 45,
+    "marking": "+1/-1/3/0",
+    "content": "Nursing only; no GK, Aptitude, or SSC."
+  },
+  "prior": {
+    "head": "381d8ea12c133b503dc2823371df1575b309ebf1",
+    "part01Blob": "d98d64dcd40da2606b378e2f6d775601dccabb16",
+    "part02Blob": "437da13c99bbb60a679288707d79e46a25485f97",
+    "part03Blob": "5657e93b6cdb9bbc8e937d8c7b8107d784c6e626",
+    "part04Blob": "4aba9edb15e485ee20d85809f3e204fb91975770",
+    "part05Blob": "07abc736ad7ed571ebe11061832ccb1a4663fc8c",
+    "part06Blob": "ee6b3cedc1c7fd44085a1de89a2dad679ebe6545",
+    "part07Blob": "2b0c0653a8d0530202a171edc0c0088c373549fa",
+    "part08Blob": "5a0be7257448187f29b35bbdf75bf74d0bc11f07",
+    "part09Blob": "dfafc674ad9d02c329d64bc8eebb510493c0dc9c",
+    "part10Blob": "35640be0247c1a9014e3b518c18b05522522ada2",
+    "part11Blob": "24bafdf2b9844036a1515c100ab96d5a7f3343c1",
+    "part12Blob": "c2e5e39e2e985e6bbde40014ca796e5756e58df8",
+    "part13Blob": "0b2b18019dbc13b92b386f077e30303934689c13",
+    "part14Blob": "2f145450da4655fa57725e42e6a1299955ba25e1",
+    "part15Blob": "a7f5decbcf08ee3566fbbb4f5757ca73b432ac97"
+  },
+  "finalAssembly": "All160 original candidate questions retained in 16 immutable Evidence files, no active scoring. Each section 16E16M8D and answer keys A-D10 (4E4M2D per key). All160 option+rationale permutations read from original section manifests and checked; no run >2 identical key letters anywhere. Final release must re-screen latest current board, held source peers, clinical policy and history-safe parser before any publication. 30 actual canonical nursing chapter directory names verified; no GK/SSC.",
+  "sourceBoard": {
+    "main": "a6ad65e62f0a9412f9a85f08f357541b013d8efd",
+    "base": "bcffaabf9ee8e3e316cc3e47379262367bfe8a25",
+    "baseKeyedOccurrences": 49241,
+    "baseExportSha256": "f02022f1be53d1d52062bce3b31672a568458efb2c92913a66f94ea3d72fd797",
+    "exactDelta": {
+      "source": "Current main compare, #834 exact four files: 20 CP, 20 Hypothermia, two non-scoring release review files; canonical parser returned 40 keyed contributions",
+      "deltaExportSha256": "6eec97bfc098e42bea77bc1402432adc74d65fef1454ea9700d4d5a3b4247ce8",
+      "hypothermia": "3ddd99b646f539f1f7b6b303bc81e95401a87a44",
+      "cerebralPalsy": "59cf067e26787813309c10eec25ee672380854ab"
+    },
+    "screenedOccurrences": 49321,
+    "caveat": "Exact canonical parser keyed occurrences including active, archived, Evidence and Drafts duplicates; not unique live total.",
+    "postScreenedMainDelta": "Current comparison through f1ef6316: #841 20 Eye/Ear topical medication questions active exact bank cf12dea5416152ce2af2449e2508a9d0a1afa71a, review d1a03ab7f4a32f8b9dd2e5dcf98d49ff1e55b2a0, canonical parser 20 keyed and zero rejected; prior #838/#840 SSC/social and #839 policy gate do not change nursing questions. Four repaired Respiratory objectives screened as current peers. #843 Mains001 and Psychology01 history-safe difficulty versions, no new learning objectives; parent independently verified exact160 +120 stems/options/keys/IDs/explanations unchanged. #844 added exact 20 Rectal/Vaginal Easy questions. Fetched from actual80f9300f source, parsed question headings and answer-key markers for all20, appended to current lexical corpus; no other changed learner bank. Main advanced80f9300→8d3c8f3b (social-only, two new fact rows synovial fluid and pre-contact hand washing unrelated)→a6ad65e6 (SEO/headers and exam registry/index only). No changed learner nursing bank; active prior matching base remains49,321 keyed occurrences. Four repaired respiratory objectives and IPF20 retained as peers and future releases to be reconciled before activation."
+  },
+  "sourceVerification": {
+    "references": "Official NICE CG32 p18/p19, NG67 p17/p9/p19, NG15 p16, NG199 p9; WHO 13-Aug-2025 severe malaria p21 corroborated Apr2026 WHO WHOPAR p2; official US daptomycin label DailyMed Table3 p7. No official PYQ claim."
+  },
+  "screening": {
+    "active": "Full49,321 keyed active/archive/Evidence occurrences, current main a6ad65e6 only social/SEO changed. Initial rejects feeding volume, external fixation length, pressure ulcer measures, IV lead, GP med reconciliation, home PN weekly, glucagon inhalation/repeat, multidose vial. Exact Q155 stable community enteral3–6mo duplicates Mains003Q107; adult DKA triad conservatively rejected due pediatric NG tube skill, ICU transfer timing/documentation rejected because individual earlier objectives; replacement time-sensitive medication visit priority top8 and targeted clear. Generic antimicrobial 6mo review replaced with frail CDI referral. Final all10 top5; Q155 final top8 and targeted. Q159 WHO artesunate <20kg/≥20kg dose and Q160 US daptomycin indication/CrCl dose and interval targeted all drug hits no equivalent. Full intra160 nearest30 assessed and no hard repeated objective or cross-key cue; independent batch-held reviews cover intra cross-check.",
+    "comparisonNotes": [
+      "Q151 daily nasal erosion care distinct from gastrostomy external length and feed volume.",
+      "Q152 weekly balloon-volume check distinct from inflation fluid and tube migration measurement.",
+      "Q153 no leaving future dose absent risk-assessed agreed documented plan, distinct from recording/support/refusal.",
+      "Q154 justified outside-guideline antimicrobial rationale documentation distinct from sample collection, overlapping regimen indication and aggregate audit.",
+      "Q155 prioritise conflicting home medicine-support visits by time-sensitive dose needs, distinct from each-medication documentation and drug-specific timing.",
+      "Q156 PEG-specific delegation agreement, consent, roles and competency, distinct from documentation competence or PEG-J rotation.",
+      "Q157 ordering responsibility cannot delegate pharmacy unless appropriately requested/agreed; distinct from administering medicines.",
+      "Q158 high-risk frail community CDI consider hospital even without severe signs, distinct from antibiotic stop/previous CDI history.",
+      "Q159 WHO artesunate dose category based on body weight under vs at least20kg and two dose calculations, distinct from choice of first-line and followup.",
+      "Q160 daptomycin indication-specific mg/kg and renal-adjusted interval, distinct from CPK monitoring, pulmonary toxicity and other drug dosing."
+    ],
+    "held": "Independent urgent_mock_navigation exact5e023f574e21127cbec66c84427fa27ad145643f all10 final held/current/peer4,162 and intra160 PASS. Q155 time-sensitive medication visits vs generic NM11 staffing shortage different objective; Q153 agreed risk-assessed dose leave distinct. Remaining9 unchanged. No hard duplicate or cross-cue.",
+    "clinical": "Independent release_verify exact5e023f574e21127cbec66c84427fa27ad145643f all10 clinical/key/calibration PASS 4E4M2D and 40 rationales. Q155 NG67 1.7.12 confirms time-sensitive visits, other9 unchanged from exact0ae5a386 clinical PASS. No scoring."
+  },
+  "items": [
+    {
+      "id": "NM12-151",
+      "d": "E",
+      "chapter": "Nursing-Foundations",
+      "topic": "Nasal skin inspection with enteral tube feeding",
+      "stem": "A stable adult inpatient is receiving enteral feeds through a nasogastric tube. The nurse is updating the routine care checklist. Under the NICE CG32 nutrition-monitoring table, how often should the nose be assessed for erosion caused by the tube?",
+      "opts": [
+        "Daily, with additional assessment if new discomfort or skin changes occur.",
+        "Only once a month if the tube is still providing the intended feed.",
+        "Only at the time the nasogastric tube is first inserted.",
+        "Only after the feeding tube is permanently removed."
+      ],
+      "rationales": [
+        "Inspecting the nose each day can identify pressure damage from the tube or its fixation before the injury worsens. If any new pain, redness or breakdown occurs, assess sooner and address the cause without compromising safe tube position.",
+        "The tube may deliver the feed correctly while causing injury at the nostril. A monthly inspection could miss developing skin damage.",
+        "Injury can develop after initial insertion from continued contact or pressure, so ongoing inspection is necessary.",
+        "Waiting until removal misses the opportunity to prevent or reduce tissue damage while the tube is still in place."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg32/resources/nutrition-support-for-adultsoral-nutrition-support-enteral-tube-feeding-and-parenteral-nutritionpdf-975383198917#page=18"
+    },
+    {
+      "id": "NM12-152",
+      "d": "E",
+      "chapter": "Nursing-Foundations",
+      "topic": "Balloon-retained gastrostomy maintenance",
+      "stem": "A trained nurse is planning routine care of an established balloon-retained gastrostomy in an adult. Under the named NICE CG32 monitoring table, which routine observation helps prevent the tube from falling out?",
+      "opts": [
+        "Check the retaining balloon's water volume weekly using the device-specific care procedure.",
+        "Check balloon water only after the tube has already fallen out.",
+        "Replace the entire feeding tube every week instead of checking the balloon.",
+        "Leave the balloon unmonitored whenever the feeding flow appears normal."
+      ],
+      "rationales": [
+        "The internal water-filled balloon helps keep this type of tube in place. The guideline includes a weekly balloon-volume check; trained staff follow the device instructions, the prescribed volume and the person's care plan. Loss of water may allow displacement.",
+        "Monitoring is intended to identify a loss of balloon volume before displacement occurs, not only after the tube has come out.",
+        "Routine weekly balloon assessment does not mean that the whole tube must be replaced weekly. Replacement follows the individual device and clinical plan.",
+        "Normal feed flow does not show that the retaining balloon has the correct water volume. It requires its separate routine check."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg32/resources/nutrition-supportfor-adults-oral-nutrition-support-enteral-tube-feeding-and-parenteralnutrition-pdf-975383198917#page=19"
+    },
+    {
+      "id": "NM12-153",
+      "d": "E",
+      "chapter": "Nursing-Foundations",
+      "topic": "Agreed risk-assessed plan before leaving a medicine dose",
+      "stem": "A home care worker normally assists an adult with prescribed oral medicines. The person asks the worker to remove tomorrow's dose from its packaging now and leave it on the table for later. Such an arrangement is not in the care plan. Under NICE NG67, which response is appropriate?",
+      "opts": [
+        "Do not leave the dose out unless a risk-assessed arrangement has been agreed with the person and documented in the care plan.",
+        "Leave it on the table because an oral request alone always replaces the existing medication-support plan.",
+        "Remove and leave several future doses together so the person does not need further scheduled support.",
+        "Record the dose as administered as soon as it is taken out of its packaging."
+      ],
+      "rationales": [
+        "Leaving medicine for later can create risks involving identification, storage, missed doses or unintended repeat doses. This kind of support requires a risk assessment, agreement with the person and documentation in the care plan. Support the request through the responsible care team.",
+        "The person's preference matters, but a request alone does not establish the necessary safe medicines-support arrangement.",
+        "Leaving multiple unlabelled future doses can increase uncertainty about which medicine and time are correct. Follow the authorised plan rather than improvising.",
+        "Removing a medicine from its packaging is not the same as administering or observing its use. Recording an unadministered dose as given can create a harmful discrepancy."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng67/resources/managing-medicines-for-adults-receiving-social-care-in-the-community-pdf-1837578800581#page=17"
+    },
+    {
+      "id": "NM12-154",
+      "d": "E",
+      "chapter": "Infection-Control-and-Microbiology",
+      "topic": "Documenting justified antimicrobial prescribing outside guidance",
+      "stem": "The treating clinician selects an antimicrobial outside the usual local prescribing guideline because the patient has a documented individual clinical reason. What should the nurse ensure is clearly available in the patient's clinical record under NICE NG15?",
+      "opts": [
+        "The clinical reason for prescribing outside the local or national guideline.",
+        "Only the drug's administration time, without the reason for departing from the guideline.",
+        "A statement that antimicrobial guidelines never permit individual exceptions.",
+        "An instruction to remove any record of the deviation once the medicine is given."
+      ],
+      "rationales": [
+        "An individual patient can have a valid clinical reason for a different antimicrobial. Recording that reason supports safe handover, review and antimicrobial stewardship. The clinical decision remains the prescriber's responsibility.",
+        "The time of administration is useful but does not explain why the chosen treatment differs from usual guidance.",
+        "Guidelines allow clinical judgement. A justified departure should be documented, rather than falsely described as never permissible.",
+        "Deleting the rationale would make future review and continuity more difficult. The record should support transparent clinical decision-making."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng15/resources/antimicrobial-stewardship-systemsand-processes-for-effective-antimicrobial-medicine-use-1837273110469#page=16"
+    },
+    {
+      "id": "NM12-155",
+      "d": "M",
+      "chapter": "Nursing-Foundations",
+      "topic": "Prioritising community medication support visits",
+      "stem": "A home medicines-support service has two planned non-emergency visits, but an unexpected staffing gap means both cannot occur at their usual time. The first patient has a clinician-specified time-sensitive medicine due during a narrow window; the second has an agreed flexible visit time for routine support. Under NICE NG67, how should the supervising nurse prioritise the arrangements?",
+      "opts": [
+        "Prioritise the time-sensitive medicine visit, arrange safe alternative staffing or scheduling for the flexible visit, and escalate if the prescribed window cannot be met.",
+        "Keep the order of the original list even if the time-sensitive medicine is delayed beyond the prescribed window.",
+        "Move the time-sensitive medicine dose to later in the day without checking the authorised clinical plan.",
+        "Ask the first patient to take the medicine unsupervised despite an assessed need for support, without making an agreed safe arrangement."
+      ],
+      "rationales": [
+        "The service should be organised so that people needing time-sensitive medicines can receive support at the appropriate time. Protect the prescribed dose window by coordinating visits, and obtain advice promptly if it cannot be met. Both patients must still receive their agreed care.",
+        "A static route order is not a sufficient reason to miss a clinically important dose time. The service should adapt the schedule to meet the assessed need.",
+        "Changing a prescribed time can affect treatment or safety. Obtain prescriber or pharmacist advice according to the care plan rather than making an independent medication timing change.",
+        "The need for support has already been identified. An unexpected staffing problem does not make unassessed self-administration safe; arrange an appropriate alternative."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng67/resources/managing-medicines-for-adults-receiving-social-care-in-the-community-pdf-1837578800581#page=17"
+    },
+    {
+      "id": "NM12-156",
+      "d": "M",
+      "chapter": "Nursing-Foundations",
+      "topic": "Delegating administration of medicines through PEG in community care",
+      "stem": "A community nurse considers delegating medication administration through an adult's established PEG tube to a social care worker. The worker has not yet been assessed as competent for this specific task. Under NICE NG67, which arrangement is required before delegation?",
+      "opts": [
+        "Local service agreement, valid consent, agreed documented responsibilities and training with assessed competency.",
+        "Local service agreement and consent alone; competency in giving oral tablets automatically covers delivery through PEG.",
+        "A documented medicine chart and a familiar care worker, without the need for consent or task-specific competency assessment.",
+        "A general workplace medicines course, allowing PEG administration without clarifying responsibilities or local service arrangements."
+      ],
+      "rationales": [
+        "Giving medicines through a PEG requires task-specific skills, including safe delivery and recognising potential problems. Local agreement, consent, recorded roles and assessed competency all protect the person. Medication suitability should also be checked with relevant clinicians or a pharmacist.",
+        "General oral medicine competence does not automatically establish ability to use an enteral tube. The procedure and possible complications are different.",
+        "Accurate records and familiar staff are helpful but do not replace valid consent and demonstrated competency.",
+        "A training course alone is insufficient. Accountability and delegation arrangements need to be agreed and recorded, and practical competency assessed."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng67/resources/managing-medicines-for-adults-receiving-social-care-in-the-community-pdf-1837578800581#page=9"
+    },
+    {
+      "id": "NM12-157",
+      "d": "M",
+      "chapter": "Community-Health-Nursing",
+      "topic": "Responsibility for ordering medicines in community care",
+      "stem": "A social care provider has formally accepted responsibility for ordering a patient's repeat medicines. A manager proposes transferring that responsibility to the supplying pharmacist for all future orders, without involving the patient. Under NICE NG67, what should the nurse clarify?",
+      "opts": [
+        "Do not delegate the ordering responsibility to the pharmacist unless requested and agreed with the patient or appropriate family members or carers.",
+        "The provider can transfer ordering automatically because the pharmacist already supplies the medicines.",
+        "The pharmacist must assume all ordering responsibility when the patient uses repeat prescriptions.",
+        "An informal arrangement between organisations is sufficient, even if it changes the patient's agreed care plan."
+      ],
+      "rationales": [
+        "Where the social care provider has agreed to order medicines, the provider remains responsible unless an appropriate request and agreement are made with the person or relevant carers. Clear arrangements in the care plan reduce missed, duplicated or unexpected orders.",
+        "Supply and ordering are separate responsibilities. The pharmacy supplying medicines does not automatically become responsible for requesting them.",
+        "Repeat prescriptions do not automatically transfer responsibility. The agreed process must remain clear and safe.",
+        "An arrangement that changes the agreed support should involve the person, be appropriately agreed and be recorded rather than based solely on an informal conversation."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng67/resources/managing-medicines-for-adults-receiving-social-care-in-the-community-pdf-1837578800581#page=19"
+    },
+    {
+      "id": "NM12-158",
+      "d": "M",
+      "chapter": "Infection-Control-and-Microbiology",
+      "topic": "Community C. difficile infection referral risk assessment",
+      "stem": "An older frail adult in community care has confirmed C. difficile infection and several chronic conditions. The clinician finds no current life-threatening signs, but believes the person is at high risk of complications or recurrence. Under NICE NG199, what referral principle should the nurse raise during the clinical review?",
+      "opts": [
+        "Consider referral to hospital because individual risk of complications or recurrence can justify referral even without current severe illness.",
+        "Hospital referral should be considered only after rapid deterioration or severe systemic illness has already developed.",
+        "Continue community care solely because the infection is currently not life-threatening, regardless of frailty and comorbidities.",
+        "Automatically organise hospital admission for every confirmed infection without assessment of individual risks or clinical needs."
+      ],
+      "rationales": [
+        "Frailty, older age and other illnesses may increase the chance of complications or recurrence. The guideline advises considering hospital referral in people with these risk factors, even before severe illness develops. Clinical assessment, the person's condition and goals of care determine the most suitable setting.",
+        "Severe or rapidly worsening illness requires hospital referral, and life-threatening infection requires urgent referral, but those are not the only reasons to consider referral.",
+        "Current severity matters, but so does the person's vulnerability. A community plan should account for both rather than dismissing increased risk.",
+        "The guidance does not mandate hospital admission for every stable person. It recommends risk-based referral consideration and appropriate follow-up."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng199/resources/clostridioides-difficile-infection-antimicrobial-prescribing-pdf-66142090546117#page=9"
+    },
+    {
+      "id": "NM12-159",
+      "d": "D",
+      "chapter": "Communicable-and-Tropical-Diseases",
+      "topic": "WHO weight-dependent parenteral artesunate dose verification",
+      "stem": "Two children with severe falciparum malaria are being treated by an appropriate hospital team using the WHO severe malaria artesunate dosing recommendation. Child A weighs 17 kg and child B weighs 24 kg. Which respective amounts per parenteral dose should the nurse verify against the prescribed orders?",
+      "opts": [
+        "Child A: 51 mg; child B: 57.6 mg.",
+        "Child A: 40.8 mg; child B: 72 mg.",
+        "Child A: 40.8 mg; child B: 57.6 mg.",
+        "Child A: 51 mg; child B: 72 mg."
+      ],
+      "rationales": [
+        "The named WHO guidance uses 3 mg/kg per dose for children weighing less than 20 kg and 2.4 mg/kg for larger children and adults, to achieve appropriate drug exposure. Thus 17 × 3 = 51 mg and 24 × 2.4 = 57.6 mg. Confirm the medication order, exact weight, preparation and local protocol with the treating team; dosing does not replace full treatment or monitoring.",
+        "This reverses the weight-based dosing categories. The smaller child belongs in the 3 mg/kg group and the larger in the 2.4 mg/kg group.",
+        "This uses 2.4 mg/kg in both children, which is lower than the named WHO recommendation for the child weighing less than 20 kg.",
+        "This uses 3 mg/kg in both children. The 24 kg child is in the standard 2.4 mg/kg group."
+      ],
+      "src": "https://iris.who.int/bitstream/handle/10665/382254/B09514-eng.pdf#page=21"
+    },
+    {
+      "id": "NM12-160",
+      "d": "D",
+      "chapter": "Pharmacology",
+      "topic": "Daptomycin dose and interval verification with two indications and renal categories",
+      "stem": "Two adults have clinician-selected IV daptomycin for susceptible infections. Adult A weighs 60 kg, has a complicated skin and skin-structure infection and stable calculated creatinine clearance of 35 mL/min. Adult B weighs 70 kg, has Staphylococcus aureus bloodstream infection and stable calculated clearance of 25 mL/min; neither is on dialysis. According to the named US product label, which dose and interval pair should the nurse verify?",
+      "opts": [
+        "Adult A: 240 mg every 24 hours; Adult B: 420 mg every 48 hours.",
+        "Adult A: 360 mg every 24 hours; Adult B: 280 mg every 48 hours.",
+        "Adult A: 240 mg every 48 hours; Adult B: 420 mg every 24 hours.",
+        "Adult A: 240 mg every 24 hours; Adult B: 420 mg every 24 hours."
+      ],
+      "rationales": [
+        "For the complicated skin infection, the label specifies 4 mg/kg: 60 × 4 = 240 mg. At clearance at least 30 mL/min, the usual interval is 24 hours. For S. aureus bloodstream infection, the dose is 6 mg/kg: 70 × 6 = 420 mg, with the interval extended to 48 hours when adult clearance is below 30 mL/min. Confirm with the prescriber and ensure appropriate kidney and muscle-safety monitoring.",
+        "This switches the doses used for the two different infection indications. Getting the renal intervals right cannot correct an incorrect dose per kilogram.",
+        "The calculated amounts match, but the intervals are reversed relative to the two renal categories. The lower clearance needs the longer interval.",
+        "The first regimen matches the label. The second dose amount matches, but the usual interval for the stated lower renal clearance is 48 rather than 24 hours."
+      ],
+      "src": "https://www.dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=d87bd6b5-bf92-49c1-879b-dc2add3deae6&type=pdf#page=7"
+    }
+  ],
+  "section4AssemblyManifest": {
+    "algorithm": "Fixed seeded xorshift32 Fisher-Yates. Initial seed 0x012160c1; create E/M arrays [0,1,2,3] repeated four times and D array repeated twice. Shuffle E,M,D in that order using modulo i+1; pop per item NM12-121..160 for final key; shuffle distractor indices [1,2,3] via same PRNG then insert zero at chosen slot. Order maps final A/B/C/D to original zero-based option and aligned rationale indexes. Listed order authoritative and no changes to paired text; key-first source Evidence remains immutable. No run of three same correct letters including Section3 ending CC.",
+    "balance": {
+      "B": {
+        "E": 4,
+        "M": 4,
+        "D": 2
+      },
+      "C": {
+        "E": 4,
+        "M": 4,
+        "D": 2
+      },
+      "D": {
+        "E": 4,
+        "M": 4,
+        "D": 2
+      },
+      "A": {
+        "E": 4,
+        "M": 4,
+        "D": 2
+      }
+    },
+    "items": [
+      {
+        "id": "NM12-121",
+        "d": "E",
+        "key": "B",
+        "order": [
+          2,
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "id": "NM12-122",
+        "d": "E",
+        "key": "C",
+        "order": [
+          3,
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "NM12-123",
+        "d": "E",
+        "key": "B",
+        "order": [
+          1,
+          0,
+          3,
+          2
+        ]
+      },
+      {
+        "id": "NM12-124",
+        "d": "E",
+        "key": "B",
+        "order": [
+          2,
+          0,
+          3,
+          1
+        ]
+      },
+      {
+        "id": "NM12-125",
+        "d": "M",
+        "key": "C",
+        "order": [
+          3,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "NM12-126",
+        "d": "M",
+        "key": "D",
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "NM12-127",
+        "d": "M",
+        "key": "C",
+        "order": [
+          2,
+          1,
+          0,
+          3
+        ]
+      },
+      {
+        "id": "NM12-128",
+        "d": "M",
+        "key": "A",
+        "order": [
+          0,
+          1,
+          3,
+          2
+        ]
+      },
+      {
+        "id": "NM12-129",
+        "d": "D",
+        "key": "A",
+        "order": [
+          0,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "id": "NM12-130",
+        "d": "D",
+        "key": "C",
+        "order": [
+          1,
+          3,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "NM12-131",
+        "d": "E",
+        "key": "C",
+        "order": [
+          3,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "NM12-132",
+        "d": "E",
+        "key": "A",
+        "order": [
+          0,
+          3,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "NM12-133",
+        "d": "E",
+        "key": "A",
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "id": "NM12-134",
+        "d": "E",
+        "key": "D",
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "NM12-135",
+        "d": "M",
+        "key": "B",
+        "order": [
+          2,
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "id": "NM12-136",
+        "d": "M",
+        "key": "B",
+        "order": [
+          1,
+          0,
+          3,
+          2
+        ]
+      },
+      {
+        "id": "NM12-137",
+        "d": "M",
+        "key": "A",
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "id": "NM12-138",
+        "d": "M",
+        "key": "B",
+        "order": [
+          2,
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "id": "NM12-139",
+        "d": "D",
+        "key": "D",
+        "order": [
+          2,
+          3,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "NM12-140",
+        "d": "D",
+        "key": "B",
+        "order": [
+          3,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "id": "NM12-141",
+        "d": "E",
+        "key": "D",
+        "order": [
+          1,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "NM12-142",
+        "d": "E",
+        "key": "A",
+        "order": [
+          0,
+          1,
+          3,
+          2
+        ]
+      },
+      {
+        "id": "NM12-143",
+        "d": "E",
+        "key": "A",
+        "order": [
+          0,
+          1,
+          3,
+          2
+        ]
+      },
+      {
+        "id": "NM12-144",
+        "d": "E",
+        "key": "B",
+        "order": [
+          3,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "id": "NM12-145",
+        "d": "M",
+        "key": "D",
+        "order": [
+          1,
+          2,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "NM12-146",
+        "d": "M",
+        "key": "C",
+        "order": [
+          3,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "NM12-147",
+        "d": "M",
+        "key": "D",
+        "order": [
+          3,
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "NM12-148",
+        "d": "M",
+        "key": "A",
+        "order": [
+          0,
+          2,
+          1,
+          3
+        ]
+      },
+      {
+        "id": "NM12-149",
+        "d": "D",
+        "key": "C",
+        "order": [
+          1,
+          3,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "NM12-150",
+        "d": "D",
+        "key": "A",
+        "order": [
+          0,
+          2,
+          1,
+          3
+        ]
+      },
+      {
+        "id": "NM12-151",
+        "d": "E",
+        "key": "C",
+        "order": [
+          1,
+          2,
+          0,
+          3
+        ]
+      },
+      {
+        "id": "NM12-152",
+        "d": "E",
+        "key": "C",
+        "order": [
+          1,
+          3,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "NM12-153",
+        "d": "E",
+        "key": "D",
+        "order": [
+          1,
+          2,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "NM12-154",
+        "d": "E",
+        "key": "D",
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "id": "NM12-155",
+        "d": "M",
+        "key": "C",
+        "order": [
+          3,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "NM12-156",
+        "d": "M",
+        "key": "A",
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "id": "NM12-157",
+        "d": "M",
+        "key": "D",
+        "order": [
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "NM12-158",
+        "d": "M",
+        "key": "B",
+        "order": [
+          1,
+          0,
+          3,
+          2
+        ]
+      },
+      {
+        "id": "NM12-159",
+        "d": "D",
+        "key": "B",
+        "order": [
+          3,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "NM12-160",
+        "d": "D",
+        "key": "D",
+        "order": [
+          3,
+          1,
+          2,
+          0
+        ]
+      }
+    ]
+  },
+  "fullPaperAssemblyVerification": {
+    "questionCount": 160,
+    "uniqueNormalizedStems": 160,
+    "optionRationales": 640,
+    "difficulty": {
+      "E": 64,
+      "M": 64,
+      "D": 32
+    },
+    "chapterDistribution": {
+      "Obstetric-and-Midwifery-Nursing": 10,
+      "Neonatal-Nursing": 7,
+      "Community-Health-Nursing": 10,
+      "Endocrine-System": 6,
+      "Renal-and-Urinary-System": 8,
+      "Perioperative-Nursing": 4,
+      "Communicable-and-Tropical-Diseases": 5,
+      "Cardiovascular-System": 8,
+      "Nursing-Management-and-Education": 5,
+      "Integumentary-System-and-Burns": 6,
+      "Eye-and-ENT-Nursing": 5,
+      "Child-Health-Nursing": 15,
+      "Pharmacology": 4,
+      "Hematology-and-Blood-Disorders": 7,
+      "Mental-Health-Nursing": 11,
+      "Respiratory-System": 5,
+      "Neurological-System": 5,
+      "Geriatric-Nursing": 3,
+      "Gynecological-and-Reproductive-Nursing": 3,
+      "Biochemistry-and-Pathology": 2,
+      "Oncology-and-Palliative-Care": 8,
+      "Nervous-System": 1,
+      "Musculoskeletal-System": 7,
+      "Gastrointestinal-System": 2,
+      "Professional-Ethics-Law-and-Informatics": 1,
+      "Nutrition-and-Dietetics": 1,
+      "Infection-Control-and-Microbiology": 3,
+      "Hepatobiliary-and-Pancreatic-System": 1,
+      "Fluids-Electrolytes-and-Acid-Base": 2,
+      "Nursing-Foundations": 5
+    },
+    "sectionKeyDifficultyBalance": {
+      "1": {
+        "A": {
+          "E": 4,
+          "M": 4,
+          "D": 2
+        },
+        "D": {
+          "E": 4,
+          "M": 4,
+          "D": 2
+        },
+        "C": {
+          "E": 4,
+          "M": 4,
+          "D": 2
+        },
+        "B": {
+          "E": 4,
+          "M": 4,
+          "D": 2
+        }
+      },
+      "2": {
+        "B": {
+          "E": 4,
+          "M": 4,
+          "D": 2
+        },
+        "D": {
+          "E": 4,
+          "M": 4,
+          "D": 2
+        },
+        "C": {
+          "E": 4,
+          "M": 4,
+          "D": 2
+        },
+        "A": {
+          "E": 4,
+          "M": 4,
+          "D": 2
+        }
+      },
+      "3": {
+        "B": {
+          "E": 4,
+          "M": 4,
+          "D": 2
+        },
+        "D": {
+          "E": 4,
+          "M": 4,
+          "D": 2
+        },
+        "A": {
+          "E": 4,
+          "M": 4,
+          "D": 2
+        },
+        "C": {
+          "E": 4,
+          "M": 4,
+          "D": 2
+        }
+      },
+      "4": {
+        "B": {
+          "E": 4,
+          "M": 4,
+          "D": 2
+        },
+        "C": {
+          "E": 4,
+          "M": 4,
+          "D": 2
+        },
+        "D": {
+          "E": 4,
+          "M": 4,
+          "D": 2
+        },
+        "A": {
+          "E": 4,
+          "M": 4,
+          "D": 2
+        }
+      }
+    },
+    "allKeySequence": "ADCBACDDBCBDDABDAABABCBBCACCDAADDBBCACDCBDCBABADBADAACCDCDACBDCABCAADDCDBACDBBCBBDDBACCDAABABDCACBBDADCCDDABBDCACAADBBCCBCBBCDCAACCAADBBABDBDAABDCDACACCDDCADBBD",
+    "allAligned": true,
+    "maxRepeatedKeyRun": 2,
+    "section1ProofBlob": "4aba9edb15e485ee20d85809f3e204fb91975770",
+    "section2ProofBlob": "5a0be7257448187f29b35bbdf75bf74d0bc11f07",
+    "section3ProofBlob": "c2e5e39e2e985e6bbde40014ca796e5756e58df8"
+  }
+}
