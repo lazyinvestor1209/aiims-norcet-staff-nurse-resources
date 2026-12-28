@@ -1,0 +1,170 @@
+[
+  {
+    "id": "CH-M06-20261228-001",
+    "status": "replacement candidate; active and standalone master screening clear, held check pending",
+    "difficulty": "Easy",
+    "key": "A",
+    "objective": "pediatric gastrostomy high-volume leakage saturating clothing review",
+    "stem": "A child with an established gastrostomy tube has developed persistent leakage that soaks the dressing and wets clothing. What should the nurse advise the caregiver?",
+    "options": [
+      "Seek prompt medical review and protect the surrounding skin",
+      "Treat this as expected minor leakage and maintain the usual review schedule",
+      "Remove the tube and wait for the skin to dry by itself",
+      "Cover the wet dressing with an additional dressing without further assessment"
+    ],
+    "rationales": [
+      "RCH guidance distinguishes small leakage from large-volume leakage such as visibly dripping fluid or soaked dressings. Protecting the skin and obtaining prompt medical assessment can prevent skin injury and identify the cause.",
+      "Small leakage may occur, but the volume described is not minor.",
+      "Unplanned tube removal can cause loss of the feeding access and requires professional care.",
+      "Extra layers alone do not identify the cause or adequately manage persistent contact of gastric fluid with skin."
+    ],
+    "source": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Gastrostomy/"
+  },
+  {
+    "id": "CH-M06-20261228-008",
+    "status": "replacement candidate; active and standalone master screening clear, held check pending",
+    "difficulty": "Medium",
+    "key": "D",
+    "objective": "eczema herpeticum periorbital involvement urgent ophthalmologic assessment",
+    "stem": "A child admitted with eczema develops painful grouped vesicles around an eyelid. The medical team suspects eczema herpeticum and begins prompt antiviral management. Which further consultation is particularly important?",
+    "options": [
+      "Routine allergy assessment after the skin lesions have completely healed",
+      "A dietary assessment to determine whether food elimination will clear the vesicles",
+      "Orthopedic review because the skin lesion is located close to a joint",
+      "Urgent ophthalmology assessment"
+    ],
+    "rationales": [
+      "Allergy assessment may be relevant to other aspects of eczema care but does not address the immediate ocular risk.",
+      "Food elimination does not treat suspected herpes infection and may cause nutritional harm if used unnecessarily.",
+      "An eyelid lesion is not an indication for orthopedic assessment.",
+      "RCH guidance calls for urgent ophthalmology review if eczema herpeticum affects the area around the eye. Herpes infection can involve ocular structures and may threaten sight."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/Eczema/"
+  },
+  {
+    "id": "CH-M06-20261228-027",
+    "status": "replacement candidate; active and standalone master screening clear, held check pending",
+    "difficulty": "Easy",
+    "key": "C",
+    "objective": "precontinent pediatric clean catch urine saline perineal preparation no antiseptic",
+    "stem": "The nurse is preparing to collect a clean-catch urine specimen from a stable precontinent child with suspected urinary tract infection. According to the RCH collection protocol, what skin preparation is appropriate?",
+    "options": [
+      "Scrub the genital area with concentrated alcoholic antiseptic",
+      "Apply a long-lasting antiseptic dressing over the collection area",
+      "Clean the perineal/genital area using saline-soaked gauze",
+      "Clean only the outside of the specimen container and leave visible skin contamination"
+    ],
+    "rationales": [
+      "Alcoholic antiseptic is not recommended for the stated collection method and may irritate sensitive skin.",
+      "A dressing is not required for preparing a clean-catch specimen.",
+      "RCH advises cleaning the genital/perineal area with saline-soaked gauze before clean-catch collection and avoiding antiseptic solution. Appropriate preparation helps reduce contamination.",
+      "Cleaning the container is not a substitute for appropriate preparation of the collection site."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/Urinary_Tract_Infection_Guideline/"
+  },
+  {
+    "id": "CH-M06-20261228-034",
+    "status": "replacement candidate; active and standalone master screening clear, held check pending",
+    "difficulty": "Medium",
+    "key": "B",
+    "objective": "antiemetic response does not confirm diagnosis pediatric vomiting",
+    "stem": "A child has vomiting but no diarrhea. After clinician-prescribed antiemetic treatment, the vomiting settles. The cause of the symptoms remains unclear. Which interpretation is most appropriate?",
+    "options": [
+      "The response confirms gastroenteritis despite the absence of diarrhea",
+      "Improvement does not establish the diagnosis; assess other causes",
+      "The response excludes serious surgical causes and makes reassessment unnecessary",
+      "A successful symptom response is sufficient to determine that infection is absent"
+    ],
+    "rationales": [
+      "Vomiting may precede diarrhea in gastroenteritis, but other diagnoses must be considered when diarrhea is absent.",
+      "RCH states that response to an antiemetic does not confirm the diagnosis. Clinical assessment, red flags and any indicated investigations remain necessary.",
+      "Symptom relief does not exclude obstruction or other significant disease.",
+      "Improvement in vomiting is not proof that infection is absent. The underlying condition must be assessed separately."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/Gastroenteritis/"
+  },
+  {
+    "id": "CH-M06-20261228-035",
+    "status": "replacement candidate; active and standalone master screening clear, held check pending",
+    "difficulty": "Easy",
+    "key": "C",
+    "objective": "eczema crusted lesions gentle cleansing before prescribed topical medicines",
+    "stem": "A child with eczema has crusted, weeping skin lesions being managed under a clinician's treatment plan. Which instruction helps prescribed topical treatment reach affected skin?",
+    "options": [
+      "Apply all topical treatment over thick crusts without cleansing",
+      "Scrape crusts off dry skin using a sharp instrument",
+      "Gently soften and remove crusts during bathing before applying prescribed treatment",
+      "Use a harsh detergent to clear every patch before applying the medicine"
+    ],
+    "rationales": [
+      "Thick crusts can obstruct contact between topical treatment and the affected skin.",
+      "Dry scraping can cause injury, pain and bleeding.",
+      "RCH advises gentle removal of crusted material while bathing, followed by topical medicines and moisturizers as prescribed. The clinical team should assess and treat any infection.",
+      "Harsh detergents can damage the skin barrier and increase irritation."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/Eczema-4294959662/"
+  },
+  {
+    "id": "CH-M06-20261228-073",
+    "status": "replacement candidate; active and standalone master screening clear, held check pending",
+    "difficulty": "Difficult",
+    "key": "A",
+    "objective": "recently inserted primary PEG displaced no blind reinsertion and nil by mouth",
+    "stem": "A child had their first gastrostomy tube inserted two weeks ago. The tube has been accidentally pulled out. The child is stable, and the insertion team can be contacted urgently. What is the safest initial nursing action?",
+    "options": [
+      "Cover the site, keep the child nil by mouth and contact the insertion team urgently",
+      "Insert a replacement tube through the new tract and immediately restart the prescribed feeding",
+      "Use the tract for water administration to check whether a newly placed device is patent",
+      "Leave the open site uncovered and arrange review at the next routine gastrostomy visit"
+    ],
+    "rationales": [
+      "RCH advises covering the stoma, keeping the patient nil by mouth, and contacting the original insertion service immediately after accidental removal of the primary tube. A recently formed tract may not safely guide replacement.",
+      "Blind reinsertion into a new tract may create a false passage into the peritoneum. Do not restart feeding until the team has confirmed safe access.",
+      "Injecting fluid through an unconfirmed tube can cause serious complications.",
+      "The tract can narrow and require prompt specialist management. The site should be protected while urgent help is obtained."
+    ],
+    "source": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Gastrostomy/"
+  },
+  {
+    "id": "CH-M06-20261228-074",
+    "status": "replacement candidate; active and standalone master screening clear, held check pending",
+    "difficulty": "Medium",
+    "key": "B",
+    "objective": "infant IV maintenance volume must not be based on usual enteral milk intake",
+    "stem": "A two-month-old infant cannot receive enteral feeds and is prescribed intravenous maintenance fluid. The caregiver notes that the infant usually takes milk at approximately 150 to 180 mL/kg/day. Which consideration should the nurse apply when checking the IV prescription?",
+    "options": [
+      "Use the same volume as milk intake because all enteral calories must be replaced as IV water",
+      "Use an individualized IV water requirement, not the usual milk volume",
+      "Use the usual milk volume plus additional maintenance water for every infant",
+      "Calculate maintenance fluid only from the number of feeds previously received"
+    ],
+    "rationales": [
+      "Daily milk intake includes nutritional requirements and is not the same as an infant's intravenous water requirement.",
+      "RCH distinguishes usual higher enteral milk intake from IV maintenance water needs. An appropriate clinician-prescribed IV plan considers body weight, clinical condition, electrolytes and ongoing losses rather than duplicating the milk volume.",
+      "Adding a second full maintenance volume risks excessive fluid administration.",
+      "The number of previous feeds does not establish the infant's intravenous water requirement. Fluid prescription requires clinical assessment and monitoring."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/intravenous_fluids/"
+  },
+  {
+    "id": "CH-M06-20261228-075",
+    "status": "replacement candidate; active and standalone master screening clear, held check pending",
+    "difficulty": "Easy",
+    "key": "C",
+    "objective": "most pediatric epidermal burns no dressing required simple protective skin emollient",
+    "stem": "A child has a small superficial epidermal burn with intact skin and no blisters. The clinician has completed initial assessment and recommends simple post-acute care. Which approach is usually suitable?",
+    "options": [
+      "Apply a deep-wound packing dressing across the intact epidermis",
+      "Use a silver antimicrobial dressing as routine treatment for every epidermal burn",
+      "Protect healing skin with prescribed soft paraffin; dressing generally unnecessary",
+      "Apply toothpaste to the red skin and cover it with an occlusive wrap"
+    ],
+    "rationales": [
+      "Packing is intended for selected wounds with a cavity, not intact superficial epidermal skin.",
+      "Specialized dressings are selected according to wound depth, location and other needs. Routine antimicrobial treatment is not required for every superficial burn.",
+      "RCH notes that most epidermal burns do not require a dressing; simple white soft paraffin can protect the healing skin. Individual wound care and follow-up should follow the clinical plan.",
+      "Toothpaste and other unsuitable household treatments can harm burned skin and are not recommended."
+    ],
+    "source": "https://www.rch.org.au/clinicalguide/guideline_index/Burns_-_Post_Acute_Care_and_Dressings/"
+  }
+]
