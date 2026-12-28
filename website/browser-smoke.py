@@ -1285,26 +1285,35 @@ def expand_folders(page, kind="metric", only=None):
     return card
 
 def verify_exam_switcher(browser):
-    for width,height in [(1440,900),(390,844)]:
+    for width,height in [(1440,900),(390,844),(320,720)]:
         with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce") as context:
             page=context.new_page()
             page.goto(base,wait_until="domcontentloaded")
             expect(page.locator("html")).to_have_attribute("data-exam","all")
-            expect(page.get_by_role("heading",name="Your exam study hub")).to_be_visible(timeout=30000)
+            expect(page.get_by_role("heading",name="Choose your exam")).to_be_visible(timeout=30000)
             nav=page.get_by_role("navigation",name="Main navigation")
             expect(nav.get_by_role("link",name="Library",exact=True)).to_have_count(0)
             expect(nav.get_by_role("link",name="Mock series",exact=True)).to_have_count(0)
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"),"Shared home overflow"
             expected=page.evaluate("async()=> (await (await fetch('./study-metrics.json')).json()).missionGoal.distinctParserKeys")
-            assert page.locator(".exam-overview-stats .stat strong").first.inner_text().replace(",","")==str(expected)
-            fixture=page.evaluate("""p=>{const saved=JSON.stringify([{path:p,stem:'Existing saved question fixture'}]), recent=JSON.stringify([{path:p}]);localStorage.setItem('nursing-marks-v1',saved);localStorage.setItem('nursing-recent-v1',recent);localStorage.setItem('nursing-completion-v1','{}');return {saved,recent}}""",sample)
+            expect(page.locator(".exam-family-count[data-family=nursing]")).to_be_visible()
+            assert page.locator(".exam-family-count[data-family=nursing]").inner_text().replace(",","")==str(expected)+" total questions"
+            expect(page.locator(".exam-overview-stats")).to_have_count(0)
+            expect(page.get_by_text("Questions solved today",exact=True)).to_be_visible()
+            expect(page.get_by_text("Daily study streak",exact=True)).to_be_visible()
+            expect(page.get_by_text("Coming soon",exact=True)).to_be_visible()
+            fixture=page.evaluate("""p=>{const saved=JSON.stringify([{path:p,stem:'Existing saved question fixture'}]), recent=JSON.stringify([{path:p}]);localStorage.setItem('nursing-marks-v1',saved);localStorage.setItem('nursing-recent-v1',recent);localStorage.setItem('nursing-completion-v1','{}');const day=localDay(),routine=JSON.stringify({days:{[day]:{[p]:['fixture-one','fixture-two']}},banks:{},outcomes:{[day]:{[p]:{'fixture-one':'correct','fixture-two':'incorrect'}}}});localStorage.setItem('nursing-routine-v1',routine);return {saved,recent,routine}}""",sample)
             page.reload(wait_until="domcontentloaded")
             expect(page.get_by_text("Existing saved question fixture",exact=True)).to_be_visible(timeout=30000)
+            expect(page.locator(".exam-personal-activity .exam-daily-total strong")).to_have_text("2")
+            expect(page.get_by_text("2 answers recorded across all study days",exact=True)).to_be_visible()
             expect(page.get_by_role("link",name="Practise saved question ›")).to_have_attribute("href",__import__("re").compile(r"session=saved"))
             page.get_by_role("combobox",name="Switch exam").select_option("ssc")
             expect(page.locator("html")).to_have_attribute("data-exam","ssc")
             expect(page.get_by_role("heading",name="SSC preparation")).to_be_visible()
             expect(page.get_by_text("Existing saved question fixture",exact=True)).to_have_count(0)
+            expect(page.locator(".exam-personal-activity .exam-daily-total strong")).to_have_text("0")
+            expect(page.locator(".exam-family-count[data-family=nursing]")).to_have_count(0)
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Library",exact=True).click()
             expect(page.get_by_text("No published topics yet. SSC study resources are coming soon.")).to_be_visible()
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"),"SSC workspace overflow"
@@ -1313,6 +1322,7 @@ def verify_exam_switcher(browser):
             assert page.evaluate("localStorage.getItem('nursing-marks-v1')")==fixture["saved"]
             assert page.evaluate("localStorage.getItem('nursing-recent-v1')")==fixture["recent"]
             assert page.evaluate("localStorage.getItem('nursing-completion-v1')")=="{}"
+            assert page.evaluate("localStorage.getItem('nursing-routine-v1')")==fixture["routine"]
             page.goto(base+"?"+urlencode({"doc":sample}),wait_until="domcontentloaded")
             expect(page.locator("html")).to_have_attribute("data-exam","nursing")
             ready(page)

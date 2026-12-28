@@ -13,15 +13,25 @@ Meta's official Instagram API are required.
 | IST | GitHub cron (UTC) |
 |---|---|
 | 06:00 | `30 0 * * *` |
-| 10:00 | `30 4 * * *` |
+| 11:00 | `30 5 * * *` |
 | 14:00 | `30 8 * * *` |
-| 19:00 | `30 13 * * *` |
-| 21:00 | `30 15 * * *` |
+| 18:00 | `30 12 * * *` |
+| 22:00 | `30 16 * * *` |
 
 GitHub's schedule is best-effort, not a precise real-time guarantee. The script
 skips a slot if execution starts over 90 minutes late. Reruns are blocked.
-The owner-approved integration merge triggers a fresh main preview and one
-bootstrap test; explicit manual dispatch is also available for recovery.
+The initial owner-approved integration ran a verified bootstrap test. Workflow
+edits now run preview only; explicit manual dispatch remains available for
+account verification. The verified owner-only backup uses the locked issue
+#800 after a missed nominal slot. Only a newly created owner command
+`recover YYYY-MM-DD HH` for today's IST date, one of 06/11/14/18/22, and a
+slot within 90 minutes can reach publication. The command expires after ten
+minutes; `probe YYYY-MM-DD HH` validates without credentials or publication.
+The backup uses exactly the same existing nominal-slot ledger, pause and
+account gates, and concurrency group; it cannot publish a second carousel.
+For the December 28, 2026 transition only, the historical 10:00 ledger entry
+covers 11:00 (including any ambiguous entry); preserve it without reposting.
+Future dates use the regular 11:00 slot.
 The test replaces the nearest
 slot that day. Subsequent scheduled posts are gated on a durable, verified
 test permalink and are paused if `IG_PUBLISH_ENABLED` is set to `false`.
@@ -54,7 +64,7 @@ test permalink and are paused if `IG_PUBLISH_ENABLED` is set to `false`.
    independently verifies the token's exact account and publishing quota.
    For additional read-only diagnosis, open Actions → **SarkariPe Nursing
    Instagram carousels** → Run workflow on main with `verify_account` true.
-5. The approved merge's bootstrap, or a main dispatch with `publish_test`
+5. The initial approved merge's bootstrap, or a main dispatch with `publish_test`
    true and `verify_account` false, publishes exactly one test
    and verifies its carousel permalink. A durable confirmed test enables
    the next scheduled slots without interactive per-post confirmation unless
