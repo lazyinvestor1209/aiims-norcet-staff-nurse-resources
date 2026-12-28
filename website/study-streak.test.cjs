@@ -194,3 +194,48 @@ console.log('Daily streak: actual answers, explicit check-in, one day per date, 
   }finally{if(previousMedia===undefined)delete global.matchMedia;else global.matchMedia=previousMedia}
  }finally{if(previousDocument===undefined)delete global.document;else global.document=previousDocument}
  console.log('Calendar-year read-only Metrics navigation and Home one-shot check-in confirmation passed.');
+
+ // Individual answer contributions use the actual saved answer instant, not submission.
+ {
+ const {ANSWER_PREFIX,answerFingerprint,restoreAnswerEvents,captureAnswer,saveAnswerEvent,persistAnswerEvents,mergeRecordedAnswers}=require('./study-streak.js');
+ const master='Mock-Tests/NORCET-Mains-Test-Series-001-160.md',chapter='Chapters/A/Mock-Tests/Mock.md';
+ const questions=[{id:'1',stem:'First',options:['a','b','c','d'],key:'B'},{id:'2',stem:'Second',options:['a','b','c','d'],key:'C'},{id:'3',stem:'Skipped',options:['a','b','c','d'],key:'D'}];
+ const clockStore=new Store(),events=restoreAnswerEvents(null,questions,{}),d1=at('2026-12-27'),d2=at('2026-12-28');
+ assert.equal(getStudyStreak({store:clockStore,now:d1}).solvedToday,0);
+ const first=captureAnswer(events,questions[0],d1);
+ assert.equal(clockStore.writes,0); // unsaved choice is not activity
+ assert.equal(saveAnswerEvent(master,questions[0],first,'strict-1',{store:clockStore}),true);
+ assert.equal(getStudyStreak({store:clockStore,now:d1}).solvedToday,1);
+ assert.equal(getStudyStreak({store:clockStore,now:d1}).todayDone,true);
+ let merged=mergeRecordedAnswers(emptyRoutine(),clockStore);
+ assert.equal(merged.outcomes['2026-12-27'],undefined); // no grade before submission
+ const originalWrites=clockStore.writes;
+ captureAnswer(events,questions[0],d2); // changing selection never re-dates a question
+ assert.equal(persistAnswerEvents(master,questions,events,'strict-1',{store:clockStore}),true);
+ assert.equal(clockStore.writes,originalWrites);
+ assert.equal(getStudyStreak({store:clockStore,now:d2}).solvedToday,0);
+ captureAnswer(events,questions[1],d2);
+ persistAnswerEvents(master,questions,events,'strict-1',{store:clockStore});
+ assert.equal(getStudyStreak({store:clockStore,now:d2}).solvedToday,1);
+ // A resumed active attempt retains authentic dates and old selections without dates are not credited.
+ const resumed=restoreAnswerEvents(JSON.parse(JSON.stringify(events)),questions,{'1':'B','2':'A','3':'D'});
+ assert.equal(resumed['3'],null);
+ persistAnswerEvents(master,questions,resumed,'strict-1',{store:clockStore,selected:{'1':'B','2':'A','3':'D'},finished:true});
+ merged=mergeRecordedAnswers(emptyRoutine(),clockStore);
+ assert.equal(merged.outcomes['2026-12-27'][master][answerFingerprint(questions[0])],'correct');
+ assert.equal(merged.outcomes['2026-12-28'][master][answerFingerprint(questions[1])],'incorrect');
+ assert.equal(getStudyStreak({routine:merged,store:clockStore,now:d2}).solvedToday,1);
+ const sameDayFlex={};captureAnswer(sameDayFlex,questions[1],new Date(d2.getTime()+1000));
+ persistAnswerEvents(master,questions,sameDayFlex,'flex-2',{store:clockStore});
+ assert.equal(getStudyStreak({store:clockStore,now:d2}).solvedToday,1);
+ const chapterEvents={};captureAnswer(chapterEvents,questions[0],d2);
+ persistAnswerEvents(chapter,questions,chapterEvents,'chapter-1',{store:clockStore});
+ const practice=emptyRoutine();updateRoutine(practice,chapter,questions,{'1':'B'},'2026-12-28');
+ const both=mergeRecordedAnswers(practice,clockStore);
+ assert.equal(getStudyStreak({routine:both,store:clockStore,now:d2}).solvedToday,2);
+ assert.equal([...clockStore.rows.keys()].filter(k=>k.startsWith(ANSWER_PREFIX)).length,3);
+ recordStudyDay('check-in',{store:clockStore,now:at('2026-12-29')});
+ assert.equal(getStudyStreak({store:clockStore,now:at('2026-12-29')}).solvedToday,0);
+ assert.equal(getStudyStreak({store:clockStore,now:at('2026-12-29')}).todayDone,true);
+ console.log('Actual answer contribution: incomplete timed, wrong/correct after submit, date retention, legacy unknown, dedup, learning overlap and theory check-in passed.');
+ }

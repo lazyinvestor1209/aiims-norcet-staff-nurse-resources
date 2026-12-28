@@ -830,12 +830,29 @@ def verify_master_series(page, inventory):
             exam.evaluate("""()=>{Storage.prototype.setItem=window.__testMasterSetItem;delete window.__testMasterSetItem}""")
         exam.locator("input[name=answer][value="+keys[0]+"]").check()
         assert exam.evaluate("k=>localStorage.getItem(k)",day_key)=="1"
+        activity_page=None
+        if exam.viewport_size["width"]==390:
+            activity_page=ctx.new_page()
+            activity_page.goto(base,wait_until="domcontentloaded")
+            expect(activity_page.locator(".daily-progress-label strong")).to_have_text("1 / 50 MCQs",timeout=30000)
+            expect(activity_page.locator(".streak-check-in")).to_have_text("Today counted ✓")
         exam.wait_for_timeout(200)
         exam.get_by_role("button",name="Next",exact=True).click()
         wrong=next(k for k in "ABCD" if k!=keys[1])
         exam.locator("input[name=answer][value="+wrong+"]").check()
         exam.get_by_role("button",name="Mark for review").click()
         assert exam.evaluate("()=>NursingStreak.readRecordedDays().length")==1
+        assert exam.evaluate("()=>{const rows=NursingStreak.readRecordedAnswers();return rows.length===2&&rows.every(r=>!r.outcome)}")
+        # The real Home/Metrics entry reads saved selections before an exam ends.
+        if activity_page is not None:
+            try:
+                expect(activity_page.locator(".daily-progress-label strong")).to_have_text("2 / 50 MCQs",timeout=30000)
+                expect(activity_page.locator(".streak-check-in")).to_have_text("Today counted ✓")
+                assert activity_page.evaluate("()=>{const d=performanceStudyStats(loadRoutine()).daily;return d.solved===2&&d.unknown===2&&d.graded===0}")
+                activity_page.goto(base+"?metrics=1",wait_until="domcontentloaded")
+                expect(activity_page.locator("#metrics .metrics-streak .streak-detail")).to_have_text("2 answers recorded today.",timeout=30000)
+            finally:
+                activity_page.close()
         key="nursing-master-series-v1:active:"+rec["path"]
         # At the final item, the real NORCET section remains open for its entire
         # allotted window; a clear live countdown and review action replace a dead Next.
@@ -948,6 +965,7 @@ def verify_master_series(page, inventory):
         expect(exam.locator("#results")).to_contain_text("Score: 0.67 / 160")
         expect(exam.locator(".answer-review-card")).to_have_count(20)
         assert exam.evaluate("()=>NursingStreak.readRecordedDays().length")==1
+        assert exam.evaluate("()=>{const rows=NursingStreak.readRecordedAnswers();return rows.length===2&&rows.filter(r=>r.outcome==='correct').length===1&&rows.filter(r=>r.outcome==='incorrect').length===1}")
         print("Local streak: only successfully persisted selected answers count, no duplicate across navigation/history",flush=True)
         print("Post-submit review: correct/incorrect/unanswered options, explanations, official link, subject rows, pagination and history replay fit at "+str(page.viewport_size),flush=True)
         print("Mains simulator: exact paper, negative score, section locks, timed history, subject accuracy and viewport passed",flush=True)
@@ -2041,7 +2059,11 @@ try:
         assert clock_ring.evaluate("e=>{const r=e.getBoundingClientRect();return Math.abs(r.width-r.height)<1&&r.width>=47&&r.width<=49&&getComputedStyle(e).backgroundImage.includes('conic-gradient')}")
         expect(page.locator("#content")).to_be_hidden()
         expect(page.locator(".original-explanation")).to_have_count(0)
+        daily_before=page.evaluate("routineCount(loadRoutine())")
         page.locator(".quiz-option input[value=B]").check()
+        daily_after=page.evaluate("routineCount(loadRoutine())")
+        assert daily_after in [daily_before,daily_before+1]
+        assert page.evaluate("()=>NursingStreak.readRecordedAnswers().length")==1
         page.locator(".question-map>summary").click()
         page.get_by_role("button",name="Next →",exact=True).click()
         expect(page.locator(".question-map")).to_have_attribute("open","")
@@ -2053,6 +2075,8 @@ try:
         expect(page.locator(".quiz-option input[value=B]")).not_to_be_checked()
         expect(page.get_by_role("button",name="Clear answer",exact=True)).to_be_focused()
         page.locator(".quiz-option input[value=B]").check()
+        assert page.evaluate("routineCount(loadRoutine())")==daily_after
+        assert page.evaluate("()=>NursingStreak.readRecordedAnswers().length")==1
         page.get_by_role("button", name="Bookmark").click()
         page.get_by_role("button", name="Submit test").click()
         expect(page.get_by_role("dialog")).to_be_visible()
