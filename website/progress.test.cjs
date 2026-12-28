@@ -151,7 +151,7 @@ console.log('Verified creator badges, unverified title-only attribution omitted,
 const {videoCreatorLabel,videoDuration}=require('./progress.js');
 const shortRecall={id:'kSAEfbEuA_8',kind:'pyq',title:'Fundamentals of nursing — NORCET Mains reported recall discussion',durationSeconds:538};
 assert.equal(videoCreatorLabel(shortRecall),'NPrep');assert.equal(videoDuration(shortRecall),'8:58');
-assert.equal(videoCreatorLabel(named),'YouTube');assert.equal(videoDuration(named),'');
+assert.equal(videoCreatorLabel(named),'');assert.equal(videoDuration(named),'');
 assert.equal(videoCreatorLabel({id:'5y2t3NkcV88'}),'Nursing Wallah');
 assert(compareStudyVideos(shortRecall,named)<0);
 assert(compareStudyVideos({id:'q4pI8nzTclw',title:'Lecture',kind:'theory'},named)<0);
@@ -165,3 +165,31 @@ assert.equal(noteVideoTarget(shortRecall,'Nursing-Foundations'),'./?doc=Chapters
 assert.equal(noteVideoTarget({...shortRecall,kind:'mcq'},'Nursing-Foundations'),'./?doc=Chapters%2FNursing-Foundations%2FMCQs%2F#reader-video-kSAEfbEuA_8');
 assert.equal(noteVideoTarget({...shortRecall,kind:'theory'},'Nursing-Foundations'),'#reader-video-kSAEfbEuA_8');
 assert.equal(noteVideoTarget({id:'invalid',kind:'mcq'},'Nursing-Foundations'),null);
+
+// Actual current video creators are distinct from the coaching-priority badge.
+assert.equal(videoCreatorLabel({id:'td6n7bkBW1I'}),'Adda247 Nursing');
+assert.equal(videoProviderBadge({id:'NnU_veHD0sQ'}),'PW Nursing College Prep');
+assert.equal(videoCreatorLabel({id:'sOhLGY0_j2I'}),'360 Degree Classes');
+assert.equal(videoProviderBadge({id:'sOhLGY0_j2I'}),'');
+assert.equal(videoCreatorLabel({id:'sOFqYK2Id9w'}),'ASHA Samvad MP');
+assert.equal(videoCreatorLabel({id:'UVKl8uX6vUA'}),'Level Up RN');
+assert.equal(videoProviderBadge({id:'UVKl8uX6vUA'}),'');
+assert.equal(videoCreatorLabel({id:'unknown0000',title:'Adda247 Nursing'}),'');
+assert(videoRank({id:'td6n7bkBW1I',title:'FON theory'})>videoRank({id:'UVKl8uX6vUA',title:'FON theory'}));
+
+// Batch03: actual creator names only; neutral channels do not gain coaching priority.
+assert.equal(videoCreatorLabel({id:"N6UCB3JUvvY"}),"Mission High Nursing Classes");assert.equal(videoProviderBadge({id:"N6UCB3JUvvY"}),"");
+assert.equal(videoCreatorLabel({id:"9q-XjOLD9sM"}),"Hospital Quality Insights");assert.equal(videoProviderBadge({id:"9q-XjOLD9sM"}),"");
+assert.equal(videoCreatorLabel({id:"Vv1Qsjkmytg"}),"ReLearn Setu");assert.equal(videoProviderBadge({id:"Vv1Qsjkmytg"}),"");
+assert.equal(videoCreatorLabel({id:"NMTljsRxr5Q"}),"Level Up RN");assert.equal(videoProviderBadge({id:"NMTljsRxr5Q"}),"");
+assert.equal(videoCreatorLabel({id:"KzUL1thZM6g"}),"Level Up RN");assert.equal(videoProviderBadge({id:"KzUL1thZM6g"}),"");
+assert.equal(videoCreatorLabel({id:"B54Y3q3DIrg"}),"Level Up RN");assert.equal(videoProviderBadge({id:"B54Y3q3DIrg"}),"");
+assert.equal(videoCreatorLabel({id:"W8-WlfOtSo0"}),"Nurse Marci");assert.equal(videoProviderBadge({id:"W8-WlfOtSo0"}),"");
+assert.equal(videoCreatorLabel({id:"uHc64TxyQ8s"}),"Nursing Wallah");assert.equal(videoProviderBadge({id:"uHc64TxyQ8s"}),"Nursing Wallah");
+assert.equal(videoCreatorLabel({id:"2avAZyfN1d0"}),"VITAL SUPPORT SAS");assert.equal(videoProviderBadge({id:"2avAZyfN1d0"}),"");
+assert.equal(videoCreatorLabel({id:"4JLzNVARbO0"}),"MediQuality Partners");assert.equal(videoProviderBadge({id:"4JLzNVARbO0"}),"");
+assert.equal(videoCreatorLabel({id:"WPvnLkdU5MU"}),"Nurse Educator Collective");assert.equal(videoProviderBadge({id:"WPvnLkdU5MU"}),"");
+assert.equal(videoCreatorLabel({id:"U83QqnRFuq8"}),"Adda247 Nursing");assert.equal(videoProviderBadge({id:"U83QqnRFuq8"}),"Adda247 Nursing");
+assert.equal(videoCreatorLabel({id:"9u34GUxB5cc"}),"Adda247 Nursing");assert.equal(videoProviderBadge({id:"9u34GUxB5cc"}),"Adda247 Nursing");
+assert.equal(videoCreatorLabel({id:"4ngvErUP9a0"}),"Iram fatima");assert.equal(videoProviderBadge({id:"4ngvErUP9a0"}),"");
+assert.equal(videoCreatorLabel({id:"hTBOsskvCSc"}),"Nursing Wallah");assert.equal(videoProviderBadge({id:"hTBOsskvCSc"}),"Nursing Wallah");
