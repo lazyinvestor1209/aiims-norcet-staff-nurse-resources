@@ -1,0 +1,274 @@
+{
+  "status": "Evidence-only provisional original NORCET Mains012 Part03; not active, scoreable or published. Independent full-paper review, section and key balance, fresh cross-board and peer screening mandatory before release.",
+  "part": 3,
+  "count": 10,
+  "difficulty": {
+    "E": 3,
+    "M": 5,
+    "D": 2
+  },
+  "cumulative": {
+    "count": 30,
+    "E": 9,
+    "M": 15,
+    "D": 6
+  },
+  "prior": {
+    "head": "fab827beb0f3548ae891ddc8e01fb4cb7aa4f69e",
+    "part01Blob": "d98d64dcd40da2606b378e2f6d775601dccabb16",
+    "part02Blob": "437da13c99bbb60a679288707d79e46a25485f97"
+  },
+  "sourceBoard": {
+    "main": "bcffaabf9ee8e3e316cc3e47379262367bfe8a25",
+    "canonicalParser": "website/quiz.js parseBank exact checked-out current main; keyed occurrences across all Markdown files, including non-active retained learner and evidence duplicates",
+    "keyedOccurrences": 49241,
+    "bySource": {
+      "Chapters": 38469,
+      "Mock-Tests": 2560,
+      "Evidence": 7860,
+      "Drafts": 352
+    },
+    "exportSha256": "f02022f1be53d1d52062bce3b31672a568458efb2c92913a66f94ea3d72fd797",
+    "containsMains011": true,
+    "pendingPeer": {
+      "pr": 834,
+      "head": "784455cd86d9f7d3844bdc344ae545d25f7c3647",
+      "hypothermiaBlob": "3ddd99b646f539f1f7b6b303bc81e95401a87a44",
+      "cerebralPalsyBlob": "59cf067e26787813309c10eec25ee672380854ab",
+      "keyedItems": 40
+    }
+  },
+  "screening": {
+    "active": "All 49,241 source parser keyed occurrences searched by TF-IDF (1–2 grams, sublinear TF, English stop words), exact stem + correct option top eight and targeted clinical decision/threshold/source-term searches; nearest items manually reviewed. Includes archive and evidence duplicates, no claim of 49,241 unique or live questions. Final exact stems and keys rechecked after option refinement. Both exact pending #834 banks reviewed; no objective match.",
+    "held": "Independent exact original bddad9d0544cb5cf930aec77bfeb2d06046f19ce all ten readback vs 3,968 retained/held/peer rows, including Mains011 160, Hypothermia20, CP20 and previous Mains012 parts, intra30. Exact refined d60ec3906973cd26a1acaad656b0b247ccc08aa4 readback changed Q30 time wording and Q26/Q29/Q30 equivalent key phrasing; re-screened all three against same held/peer set, no equivalent or new cross-cue. Q24–30 improved distractors reviewed.",
+    "clinical": "Independent exact bddad9d... clinical guideline, all10 four rationales, 3E5M2D pass. Final d60ec390... independent re-review clinical and calibration PASS all10 after stronger medium distractors, paired comparable options, and Q30 72 hours / four full elapsed days. All ten official NICE sources. Q021 source URL normalized to reviewer-verified indexed current PDF path, same guideline page49 and recommendation1.5.1.7; Q027 current PDF p14 rec1.7.5 corroborated by official evidence p233. Direct source retrieval may vary; indexed exact guideline excerpts were inspected. No content or key changed after review.",
+    "comparisonNotes": [
+      "Q021 visitor as possible infectious source distinct from exposed child contact assessment or source-control masking of known patient.",
+      "Q022 play expert for pressure prevention refusal distinct from perioperative play before anaesthesia, Mains011 infant occiput surface, CP sleep discomfort.",
+      "Q023 informed dietary choice during stable inpatient admission distinct from Part01 visual-access insulin device, perioperative pump or acute sick-day fluids.",
+      "Q024 psychiatric ward duration by persistent risk distinct from perioperative initiation/bleeding or bariatric post-discharge prophylaxis.",
+      "Q025 child AKI risk weight twice daily distinct from initial AKI dipsticks, contrast hydration, AKI followup proteinuria and sepsis category.",
+      "Q026 bullous-disease pneumothorax risk distinct from Mains011 LTOT flight oxygen logistics and post-resolution pneumothorax waiting interval.",
+      "Q027 decline all devices future contact differs from Mains001 alternative device follow-up, post-fitting review and surveillance.",
+      "Q028 other anticholinergic cognitive-risk condition distinct from glycopyrronium choice and escalation from non-drug care.",
+      "Q029 specific gestational distinction consider versus offer; targeted scans both ranges separately, prior class/contraindication/infection/diagnosis and corticosteroid choices distinct.",
+      "Q030 pre-discharge HbA1c and ≥4 days fasting after ACS differs from annual monitoring after discharge (Mains005) and acute IV insulin choice (Mains004)."
+    ],
+    "rejectedExamples": [
+      "Ear irrigation two unsuccessful attempts Mains005",
+      "MS fatigue other causes Nervous Mock02",
+      "Dysphagia formulation/route Mains011",
+      "Spacer static electricity Child Mock02",
+      "Pancreatic exocrine surveillance Mains004",
+      "CKD IV iron retest timing Mains011",
+      "Neonatal positive non-CoNS culture LP Mains011",
+      "Pre-eclampsia ACR retesting Obstetric Mock03",
+      "MS cognitive dementia risk and neonatal PN light protection existing",
+      "Nonconvulsive prolonged seizure plan Nervous Mock02",
+      "RA podiatry Mains001",
+      "Axial spondyloarthritis DXA Mains003"
+    ]
+  },
+  "items": [
+    {
+      "id": "NM12-021",
+      "d": "E",
+      "chapter": "Communicable-and-Tropical-Diseases",
+      "topic": "Screen visitors to inpatient child with suspected active TB for infectious source",
+      "stem": "A child is admitted for evaluation of suspected active tuberculosis. Several family members arrive to visit and have not yet been assessed as possible infectious contacts. Under NICE NG33, which arrangement should the nurse coordinate?",
+      "opts": [
+        "Assess visitors for symptoms of infectious TB and keep them apart from other people until the team has excluded them as a possible source.",
+        "Allow everyone to visit other children while the child's test results are pending.",
+        "Assume an adult visitor is not infectious because the child is the identified patient.",
+        "Require only the child to be assessed and do not ask visitors about symptoms."
+      ],
+      "rationales": [
+        "Children may acquire TB from infectious adults in their close environment. Visitor assessment and separation until the potential source is excluded help prevent further exposure. The infection-control team determines appropriate precautions.",
+        "The child's pending results do not establish whether a visitor has infectious TB.",
+        "An adult can be a source of infection even when a child is the first person identified.",
+        "Assessing only the child misses possible infectious sources and risks further transmission."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng33/resources/tuberculosis-1837390683589#page=49"
+    },
+    {
+      "id": "NM12-022",
+      "d": "E",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Use play specialist to encourage agreed repositioning in a child at pressure injury risk",
+      "stem": "A hospitalized child at high risk of pressure injury is repeatedly reluctant to change position. The nurse has explored the reasons and documented the discussion. Which additional approach may help the child participate under NICE CG179?",
+      "opts": [
+        "Consider involving a hospital play specialist to support participation in repositioning.",
+        "Remove repositioning from the care plan without reassessing risk.",
+        "Use a universal adult-sized positioning device without checking its fit.",
+        "Wait for skin breakdown before discussing an alternative prevention approach."
+      ],
+      "rationales": [
+        "A trained play specialist can engage children in a developmentally appropriate way and help them understand and participate in care. The nurse should still address discomfort, explain why pressure needs relieving and document the individualized plan.",
+        "Reluctance does not remove the pressure injury risk; prevention still needs reassessment and planning.",
+        "Equipment must suit the child's size and mobility. An unsuitable adult device may cause discomfort or further injury.",
+        "Prevention should begin before tissue damage occurs, not after it becomes visible."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg179/resources/pressure-ulcers-prevention-and-management-35109760631749#page=16"
+    },
+    {
+      "id": "NM12-023",
+      "d": "E",
+      "chapter": "Endocrine-System",
+      "topic": "Support informed food choices during stable inpatient type 1 diabetes care",
+      "stem": "An adult with type 1 diabetes is admitted for an uncomplicated minor problem. The person is alert, knowledgeable about carbohydrate management, eating normally and has no new dietary limitation. Under NICE NG17, which approach to meals is appropriate?",
+      "opts": [
+        "Support the person's informed food choices within the agreed diabetes care plan.",
+        "Give a fixed meal plan without asking about the individual's dietary knowledge.",
+        "Replace ordinary meals with glucose-free fluids throughout admission.",
+        "Avoid discussing food until the patient leaves hospital."
+      ],
+      "rationales": [
+        "People living with type 1 diabetes often know how to choose food and match intake to their treatment plan. NICE supports their own choices during admission unless illness or a procedure has significantly changed dietary requirements. Coordinate medication, monitoring and meals with the clinical team.",
+        "An imposed plan can unnecessarily remove autonomy and disrupt familiar diabetes management.",
+        "Fluids alone would not meet the nutritional needs of a person who can safely eat.",
+        "Discussing meals during admission helps coordinate food intake and glucose management."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng17/resources/type-1-diabetes-in-adults-diagnosis-and-management-pdf-1837276469701#page=47"
+    },
+    {
+      "id": "NM12-024",
+      "d": "M",
+      "chapter": "Mental-Health-Nursing",
+      "topic": "Duration of pharmacological VTE prophylaxis on an acute psychiatric ward",
+      "stem": "A patient in an acute psychiatric ward is prescribed pharmacological clot prevention after assessment of immobility and bleeding risk. The patient begins to regain mobility, but other clotting risks remain. Which principle should guide the clinical team's review of prophylaxis under NICE NG89?",
+      "opts": [
+        "Continue while clotting risk remains increased, reassessing the risks and benefits as the patient's condition changes.",
+        "Stop as soon as the patient can walk independently, without assessing remaining risks.",
+        "Stop after a standard seven-day course regardless of the patient's current risks.",
+        "Stop routinely at discharge even if the team still identifies increased clotting risk."
+      ],
+      "rationales": [
+        "NICE recommends continued prophylaxis until the patient is no longer at increased risk of venous thromboembolism. Recovery of mobility is useful information but does not alone establish that all risks have resolved. The prescriber reviews benefits and bleeding risk.",
+        "Regained mobility may lower risk, but other factors can remain. Review the complete risk picture.",
+        "The duration of increased risk differs between individuals. Seven days is not a fixed course specified for acute psychiatric ward patients.",
+        "Discharge alone does not establish that the risk has resolved. The clinical team should agree a safe plan based on current assessment."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng89/resources/venous-thromboembolism-in-over-16s-reducing-the-risk-of-hospitalacquired-deep-vein-thrombosis-or-pulmonary-embolism-pdf-1837703092165#page=19"
+    },
+    {
+      "id": "NM12-025",
+      "d": "M",
+      "chapter": "Renal-and-Urinary-System",
+      "topic": "Twice-daily weight in child at risk of AKI",
+      "stem": "A hospitalized child with an acute illness is assessed as being at increased risk of acute kidney injury. As part of the agreed monitoring plan, the team will measure urine output and renal blood tests. What weight-recording schedule does NICE NG148 specify for assessing fluid balance in this group?",
+      "opts": [
+        "Record weight twice daily, using consistent measurement conditions where possible.",
+        "Record weight once daily, using the same equipment.",
+        "Record weight once every 48 hours while urine output is being monitored.",
+        "Record a weight only when a change in the urine output is documented."
+      ],
+      "rationales": [
+        "Serial weight can help identify fluid changes that may not be obvious on examination. NICE specifies twice-daily recording for children at risk of AKI, together with urine output and relevant blood tests.",
+        "Daily weight is used in many routine fluid care settings, but the named guideline specifies two recordings each day in this higher-risk group.",
+        "A 48-hour interval is less frequent than specified and can miss important changes in the acute illness.",
+        "Fluid changes may develop even before a noticeable urine output change. Weight should be measured regularly rather than triggered by urine output alone."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng148/resources/acute-kidney-injury-preventiondetection-and-management-pdf-66141786535621#page=11"
+    },
+    {
+      "id": "NM12-026",
+      "d": "M",
+      "chapter": "Respiratory-System",
+      "topic": "Bullous lung disease travel-specific pneumothorax counseling",
+      "stem": "A clinically stable adult with COPD and documented bullous lung disease plans to travel by passenger aircraft. They are seeing the respiratory team before booking. Which specific complication should the nurse mention under NICE NG115?",
+      "opts": [
+        "A potentially increased risk of pneumothorax during flight.",
+        "An increased likelihood of a new pleural effusion specifically from bullae.",
+        "A specific risk of acute pulmonary oedema due to expansion of the bullae.",
+        "A specific risk of new lobar pneumonia from the cabin pressure change."
+      ],
+      "rationales": [
+        "A bulla is an air-filled space within damaged lung tissue. Changes in surrounding pressure can expand trapped gas, and NICE identifies a possible increased risk of pneumothorax. Individual fitness-to-fly assessment is important; this does not mean pneumothorax will definitely occur.",
+        "A pleural effusion is fluid in the space around the lung. It is not the particular theoretical complication identified for bullous disease during flight.",
+        "Pulmonary oedema means fluid accumulation in the lung tissue or air spaces. It is distinct from trapped gas expanding and causing pneumothorax.",
+        "Pneumonia is infection of lung tissue. Changes in cabin pressure do not explain the specific concern related to lung bullae."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng115/chapter/Recommendations"
+    },
+    {
+      "id": "NM12-027",
+      "d": "M",
+      "chapter": "Eye-and-ENT-Nursing",
+      "topic": "Future audiology access for someone declining all hearing devices",
+      "stem": "An adult has hearing loss and has received information about hearing aids and other assistive listening devices. They decline all devices for now. Under NICE NG98, which closing advice is appropriate?",
+      "opts": [
+        "Explain how to contact audiology services in future if needs or preferences change.",
+        "Book a fitting review 6–12 weeks later as if a hearing aid had already been fitted.",
+        "Arrange evaluation of the effectiveness of an assistive device that the patient has not chosen.",
+        "Ask the patient to wait for the routine hearing-device recall pathway before making contact."
+      ],
+      "rationales": [
+        "Declining equipment is an informed choice that may change. NICE recommends telling such adults how to access audiology services in the future. This keeps a route open without overriding their current decision.",
+        "The 6–12 week fitting review is meant for people who have actually received hearing aids; nothing has been fitted here.",
+        "Evaluation of an assistive device is meaningful if the patient has chosen one. This person has declined all devices.",
+        "Periodic device recalls apply to people using hearing devices. The patient should know how to request further input if their needs or wishes change."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng98/resources/hearing-loss-in-adults-assessment-and-management-pdf-1837761878725#page=14"
+    },
+    {
+      "id": "NM12-028",
+      "d": "M",
+      "chapter": "Neurological-System",
+      "topic": "Cognitive-risk condition for alternative anticholinergic management of Parkinson-related drooling",
+      "stem": "A patient with Parkinson disease has troublesome drooling despite speech and swallowing therapy. The prescriber is reviewing a possible anticholinergic other than glycopyrronium. The patient has significant cognitive vulnerability. Which point from NICE NG71 should the nurse raise during the medicine review?",
+      "opts": [
+        "Other anticholinergics should only be considered if cognitive adverse-effect risk is thought minimal; topical preparations may reduce risk when appropriate.",
+        "Consider alternatives based on saliva severity alone; assess cognition only after treatment starts.",
+        "Prefer a systemic alternative to glycopyrronium in anyone with cognitive vulnerability.",
+        "Choose the alternative solely by cost because cognitive risks do not differ between these medicines."
+      ],
+      "rationales": [
+        "Some anticholinergic medicines can worsen thinking or confusion. NICE restricts consideration of alternatives to glycopyrronium to patients with minimal cognitive risk, and supports topical formulations when possible to reduce adverse effects. The specialist determines the safest plan.",
+        "The severity of drooling is important, but cognitive risks need assessment before treatment selection.",
+        "Cognitive vulnerability makes alternative anticholinergic treatment more concerning; a systemic formulation is not a default preference.",
+        "Cost can matter among suitable medicines, but suitability must include individual adverse-effect risks."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng71/resources/parkinsons-disease-in-adults-pdf-1837629189061#page=19"
+    },
+    {
+      "id": "NM12-029",
+      "d": "D",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Distinguish consideration and offer of nifedipine by gestational age with intact membranes",
+      "stem": "Two women with suspected preterm labour have intact membranes. One is 25 weeks and 4 days pregnant; the other is 27 weeks and 1 day. The obstetric team has assessed both, found no contraindication to tocolysis and is considering nifedipine. Which recommendation distinction does NICE NG25 make?",
+      "opts": [
+        "Consider nifedipine at 25+4 weeks; offer nifedipine at 27+1 weeks.",
+        "Offer nifedipine at 25+4 weeks; consider nifedipine at 27+1 weeks.",
+        "Consider nifedipine at both gestations with no distinction in recommendation strength.",
+        "Offer nifedipine at both gestations with no distinction in recommendation strength."
+      ],
+      "rationales": [
+        "NG25 distinguishes 24+0 to 25+6 weeks, when nifedipine may be considered for suspected preterm labour with intact membranes, from 26+0 to 33+6 weeks, when it should be offered in this situation. Both decisions remain clinician-led, taking account of contraindications and preferences.",
+        "This reverses the guideline's recommendation strength for the two gestational ages.",
+        "The guideline makes a stronger 'offer' recommendation at 27+1 weeks than at 25+4 weeks.",
+        "At 25+4 weeks the wording is 'consider', not a routine 'offer'."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng25/resources/preterm-labour-and-birth-pdf-1837333576645#page=15"
+    },
+    {
+      "id": "NM12-030",
+      "d": "D",
+      "chapter": "Cardiovascular-System",
+      "topic": "Temporal sequencing of diabetes tests after ACS-associated hyperglycemia",
+      "stem": "An adult without known diabetes had acute coronary syndrome 72 hours ago and showed hyperglycaemia during admission. They are clinically ready for discharge today. Under NICE NG185, how should the team arrange diabetes screening without delaying discharge?",
+      "opts": [
+        "Arrange HbA1c before discharge and fasting blood glucose at least four full days after onset, using follow-up if necessary.",
+        "Arrange fasting blood glucose today and HbA1c at a later outpatient appointment.",
+        "Delay discharge until both tests can be performed together at least four days after onset.",
+        "Arrange HbA1c before discharge but use a random glucose at the time of the acute event instead of fasting glucose."
+      ],
+      "rationales": [
+        "Acute coronary syndrome may cause stress-related high glucose. NICE recommends HbA1c before discharge and fasting glucose at least four days after onset, without delaying clinically appropriate discharge solely to obtain these tests. A follow-up plan ensures the later test is completed.",
+        "The fasting measurement at three days is earlier than stated, and postponing HbA1c misses the recommended pre-discharge test.",
+        "These investigations should not delay discharge. Arrange follow-up for the fasting measurement if needed.",
+        "Acute stress may affect random glucose. The guidance specifies a later fasting measurement as part of the assessment."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng185/resources/acute-coronary-syndromespdf-66142023361477#page=36"
+    }
+  ]
+}
