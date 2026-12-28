@@ -4,6 +4,7 @@ Credentials never enter git, captions, logs, or command-line arguments.
 Live operation is deliberately opt-in and restricted to the verified account.
 """
 import argparse, datetime as dt, json, os, re, subprocess, tempfile, time
+from http.client import HTTPException
 from difflib import SequenceMatcher
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -172,7 +173,7 @@ class NoRedirect(request.HTTPRedirectHandler):
 
 class Meta:
     def __init__(self, token, version=DEFAULT_API_VERSION, user_id=""):
-        if not token or not re.fullmatch(r"v\d+\.\d+",version): raise RuntimeError("Meta token or API version missing/invalid.")
+        if not isinstance(token,str) or not re.fullmatch(r"[!-~]+",token) or not re.fullmatch(r"v\d+\.\d+",version): raise RuntimeError("Meta token or API version missing/invalid.")
         if user_id and not user_id.isdigit(): raise RuntimeError("IG_USER_ID must be numeric.")
         self.token=token; self.base=f"https://graph.facebook.com/{version}/"; self.user_id=user_id
         self.opener=request.build_opener(NoRedirect())
@@ -180,8 +181,8 @@ class Meta:
         params=parse.urlencode(fields or {})
         url=self.base+endpoint+("?" + params if params and not post else "")
         headers={"Authorization":"Bearer "+self.token,"Accept":"application/json"}
-        req=request.Request(url,data=params.encode() if post else None,headers=headers,method="POST" if post else "GET")
         try:
+            req=request.Request(url,data=params.encode() if post else None,headers=headers,method="POST" if post else "GET")
             with self.opener.open(req,timeout=30) as resp: result=json.load(resp)
         except error.HTTPError as exc:
             # Do not print API response bodies (they may contain user data).
@@ -190,11 +191,14 @@ class Meta:
                 meta_error=json.loads(exc.read(65536)).get("error",{})
                 code="; Meta code "+str(int(meta_error["code"]))
                 if "error_subcode" in meta_error: code+="/"+str(int(meta_error["error_subcode"]))
-            except (ValueError,TypeError,KeyError,AttributeError): pass
+            except (ValueError,TypeError,KeyError,AttributeError,OSError,HTTPException): pass
             raise RuntimeError(f"Instagram API HTTP {exc.code}{code}; check authorization and platform limits.") from None
-        except (error.URLError,TimeoutError):
+        except (OSError,HTTPException,ValueError,TypeError):
+            # Invalid headers, transport failures and malformed responses can
+            # carry raw credential values or provider response bytes. Never
+            # chain their messages into a public Actions log.
             raise RuntimeError("Instagram API request outcome uncertain; inspect ledger before retrying.") from None
-        if "error" in result: raise RuntimeError("Instagram API refused the request.")
+        if not isinstance(result,dict) or "error" in result: raise RuntimeError("Instagram API refused the request.")
         return result
     def verify(self):
         # Unified Login / system-user token: /me is not the Instagram account.
@@ -232,12 +236,16 @@ class Meta:
     def verified_permalink(self,media_id):
         result=self.call(media_id,{"fields":"id,media_type,permalink"})
         link=result.get("permalink","")
-        url=parse.urlsplit(link)
+        try: url=parse.urlsplit(link)
+        except (ValueError,TypeError,AttributeError):
+            raise RuntimeError("Published carousel permalink could not be verified.") from None
         if (str(result.get("id",""))!=media_id or result.get("media_type")!="CAROUSEL_ALBUM"
             or url.scheme!="https" or url.netloc not in ("www.instagram.com","instagram.com")
             or not re.fullmatch(r"/p/[A-Za-z0-9_-]+/?",url.path)):
             raise RuntimeError("Published carousel permalink could not be verified.")
-        return link
+        # Only the validated public path is stored/printed. Strip tracking or
+        # other unexpected query/fragment values; never log them verbatim.
+        return parse.urlunsplit((url.scheme,url.netloc,url.path,"",""))
     def wait_ready(self, container):
         if not str(container).isdigit(): raise RuntimeError("Invalid Meta container ID.")
         for _ in range(24):

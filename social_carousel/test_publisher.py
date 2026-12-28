@@ -161,6 +161,26 @@ class TestPublisher(unittest.TestCase):
         for invalid in (dict(record,media_type="IMAGE"),dict(record,id="456"),dict(record,permalink="https://example.com/p/abc/")):
             with patch.object(api,"call",return_value=invalid):
                 with self.assertRaises(RuntimeError): api.verified_permalink("123")
+    def test_no_credential_or_response_values_in_meta_errors_and_permalink(self):
+        import traceback
+        from http.client import HTTPException
+        marker="SYNTHETIC-CREDENTIAL-MARKER"
+        with self.assertRaises(RuntimeError) as invalid:
+            Meta(marker+"\n")
+        self.assertNotIn(marker,str(invalid.exception))
+        api=Meta(marker)
+        for exc in (ValueError("bad header "+marker),HTTPException(marker),OSError(marker)):
+            with patch.object(api.opener,"open",side_effect=exc):
+                try: api.call("me")
+                except RuntimeError as failure:
+                    rendered="".join(traceback.format_exception(failure))
+                    self.assertNotIn(marker,rendered)
+                    self.assertIn("outcome uncertain",rendered)
+                else: self.fail("Expected sanitized failure")
+        result={"id":"123","media_type":"CAROUSEL_ALBUM",
+                "permalink":"https://www.instagram.com/p/abc/?tracking="+marker+"#"+marker}
+        with patch.object(api,"call",return_value=result):
+            self.assertEqual(api.verified_permalink("123"),"https://www.instagram.com/p/abc/")
     def test_stale_stats(self):
         self.assertIsNotNone(stats_for(dt.date(2026,12,28)))
         self.assertIsNone(stats_for(dt.date(2027,1,10)))

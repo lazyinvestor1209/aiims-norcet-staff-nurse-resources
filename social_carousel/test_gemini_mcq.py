@@ -142,6 +142,23 @@ class GeminiTests(unittest.TestCase):
         with patch.object(api.opener,"open",side_effect=HTTPError("https://example.invalid",429,"secret",{},None)):
             with self.assertRaisesRegex(Unavailable,"Gemini HTTP 429"):api.call(PRIMARY,"prompt",[],GEN_SCHEMA)
 
+    def test_transport_errors_never_log_credential_values(self):
+        import traceback
+        from http.client import HTTPException
+        marker="SYNTHETIC-CREDENTIAL-MARKER"
+        with self.assertRaisesRegex(Unavailable,"invalid Gemini secret format") as invalid:
+            Gemini(marker+"\n")
+        self.assertNotIn(marker,str(invalid.exception))
+        api=Gemini(marker)
+        for exc in (ValueError("bad header "+marker),HTTPException(marker),OSError(marker)):
+            with patch.object(api.opener,"open",side_effect=exc):
+                try: api.call(PRIMARY,"prompt",[],GEN_SCHEMA)
+                except Unavailable as failure:
+                    rendered="".join(traceback.format_exception(failure))
+                    self.assertNotIn(marker,rendered)
+                    self.assertIn("Gemini",rendered)
+                else: self.fail("Expected sanitized failure")
+
     @patch.dict("os.environ",{"IG_GEMINI_ENABLED":"true","GEMINI_API_KEY":"fixture"})
     def test_scheduled_fallback_and_required_failure(self):
         with patch("gemini_mcq.generate_batch",side_effect=Rejected("invalid")):
