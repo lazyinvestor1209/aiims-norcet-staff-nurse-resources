@@ -1876,3 +1876,11 @@ html.studio-react #reader .quiz-panel[data-view=practice] .quiz-option.correct-c
 /* Raw question banks: semantic A–D rows, no double bullets. */
 #reader #content.study-ui :is(ul,ol).raw-choice-options:not(.pyq-options){list-style:none;display:grid;grid-template-columns:minmax(0,1fr);gap:4px;padding-inline-start:0;margin-block:6px 10px}
 #reader #content.study-ui :is(ul,ol).raw-choice-options:not(.pyq-options)>li{list-style:none;margin:0;padding:2px 0;min-width:0;overflow-wrap:anywhere}
+
+/* Fresh, saved completions only: an absolute decorative layer never moves controls. */
+.study-streak{position:relative;isolation:isolate}
+.study-streak>.study-celebration{position:absolute;right:.65rem;top:.5rem;font-size:1.15rem}
+.study-completion-notice{position:fixed;z-index:90;right:1rem;bottom:max(5rem,env(safe-area-inset-bottom));max-width:min(23rem,calc(100% - 2rem));padding:.7rem 2rem .7rem .85rem;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);box-shadow:0 8px 28px rgba(15,23,42,.12);font-size:.86rem;font-weight:650;pointer-events:none;isolation:isolate}
+.study-completion-notice>.study-celebration{position:absolute;right:.5rem;top:.6rem;font-size:1rem}
+@media(prefers-reduced-motion:no-preference){.result-completed-once .result-check{animation:reward-check .42s ease-out both}.study-completion-notice{animation:study-enter .18s ease-out both}}
+@media(prefers-reduced-motion:reduce){.result-completed-once .result-check,.study-completion-notice{animation:none}}

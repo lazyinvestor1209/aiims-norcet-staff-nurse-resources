@@ -1,4 +1,4 @@
-"""Safe scheduled publishing of five-card SarkariPe Nursing quizzes.
+"""Safe scheduled publishing of six-card SarkariPe Nursing quizzes.
 
 Credentials never enter git, captions, logs, or command-line arguments.
 Live operation is deliberately opt-in and restricted to the verified account.
@@ -9,13 +9,18 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 from urllib import request, parse, error
 from question_bank import load_bank, fingerprint, normalized_stem
-from gemini_mcq import Gemini, Rejected, generate_batch
 import approved_template as theme
+from recovery_event import event_mode
+from concept_lessons import choose_lesson, render_lesson, lesson_caption
+from image_questions import BANK as IMAGE_BANK, load_images, choose_image, render_image_question
+from verified_pyq import ROWS as VERIFIED_ROWS, load_verified, verified_evidence, eligible_verified, full_posts
 
 ROOT=Path(__file__).resolve().parents[1]
 TZ=ZoneInfo("Asia/Kolkata")
-CRONS={"30 0 * * *":6,"30 4 * * *":10,"30 8 * * *":14,"30 13 * * *":19,"30 15 * * *":21}
+CRONS={"30 0 * * *":6,"30 7 * * *":13,"30 12 * * *":18}
 SLOTS=list(CRONS.values())
+# Historical formats retained for offline editorial validation only.
+LEGACY_SLOTS=(6,11,14,18,22)
 BRANCH="sarkaripe-social-publisher-state"
 ACCOUNT="sarkaripe.nursing"
 DEFAULT_API_VERSION="v25.0"
@@ -34,8 +39,17 @@ def slot_for(now,cron):
     if cron not in CRONS: raise ValueError("Unexpected schedule; no publishing.")
     h=CRONS[cron]
     target=now.replace(hour=h,minute=0,second=0,microsecond=0)
-    if not 0<=(now-target).total_seconds()<=90*60: raise ValueError("Outside the 90-minute scheduled delivery window.")
+    if not 0<=(now-target).total_seconds()<=(45 if h==6 else 90)*60: raise ValueError("Outside the scheduled delivery window.")
     return f"{target.date().isoformat()}-{h:02d}", h
+
+def existing_slot(data, slot):
+    """Preserve the verified 10 AM publication for the schedule transition day."""
+    slots=data["slots"]
+    if slot in slots:
+        return slot
+    if slot=="2026-12-28-11" and "2026-12-28-10" in slots:
+        return "2026-12-28-10"
+    return None
 
 def test_slot_for(now):
     # The first test replaces today's nearest scheduled slot, avoiding a
@@ -65,14 +79,6 @@ def remember_questions(ledger,questions,bank=()):
     ledger["used_stems"].extend(q.stem_hash for q in questions)
     ledger["used_ids"].extend(q.id for q in questions)
     history.update(normalized_stem(q.stem) for q in questions)
-    # Gemini drafts retain the stable source ID. Remember the original source
-    # stem independently as well, guarding against later source-ID changes.
-    selected_ids={q.id for q in questions}
-    for source in bank:
-        if source.id in selected_ids:
-            history.add(normalized_stem(source.stem))
-            if source.stem_hash not in ledger["used_stems"]:
-                ledger["used_stems"].append(source.stem_hash)
     ledger["used_stem_texts"]=sorted(history)
 
 def near_duplicate(a,b):
@@ -85,27 +91,9 @@ def near_duplicate(a,b):
     return overlap>=.65 and SequenceMatcher(None,a,b,autojunk=False).ratio()>=.90
 
 def difficulty_plan(day,h):
-    # User requests Easy and Medium only: 9E/6M each complete day.
-    # Rotate the double-Medium slot; the final comment question stays Easy.
-    special=day.toordinal()%len(SLOTS)
-    if SLOTS.index(h)==special: return ("Medium","Medium","Easy")
-    return ("Easy","Medium","Easy")
-
-
-def immediate_slot_for(now,ledger):
-    """One explicitly requested early delivery, using an unoccupied slot today.
-    No new out-of-band slot; normal scheduling therefore cannot duplicate it.
-    """
-    if any(key.startswith(now.date().isoformat()+"-") and value.get("manual_test")
-           for key,value in ledger["slots"].items()):
-        raise RuntimeError("Immediate test already reserved today; no extra post created.")
-    for h in SLOTS:
-        target=now.replace(hour=h,minute=0,second=0,microsecond=0)
-        slot=f"{target.date().isoformat()}-{h:02d}"
-        if (now-target).total_seconds()<=90*60 and slot not in ledger["slots"]:
-            return slot,h
-    raise RuntimeError("No unused eligible slot today; no extra post created.")
-
+    # Concept lessons are not MCQs. Practice is easy-first with Q3 Easy.
+    if h not in LEGACY_SLOTS: raise ValueError("Unknown historical practice slot.")
+    return () if h==14 else ("Easy","Medium","Easy")
 
 class State:
     def __init__(self, repo):
@@ -132,7 +120,7 @@ class State:
         finally: self.tmp.cleanup()
 
 class TemporaryMedia:
-    """Publish only the current five JPEGs on a dedicated short-lived ref.
+    """Publish only the current six JPEGs on a dedicated short-lived ref.
 
     No media bytes in the permanent ledger history. Keep the ref when Meta's
     result is uncertain, and delete only our exact ref after confirmed success.
@@ -149,7 +137,7 @@ class TemporaryMedia:
         try:
             run_git(self.path,"switch","--orphan",self.ref.removeprefix("refs/heads/"))
             self.paths=write_media(images,self.path)
-            run_git(self.path,"add","--","1.jpg","2.jpg","3.jpg","4.jpg","5.jpg")
+            run_git(self.path,"add","--",*[p.name for p in self.paths])
             run_git(self.path,"-c","user.name=SarkariPe Publisher","-c","user.email=actions@users.noreply.github.com","commit","-m","[CF-Pages-Skip] Temporary carousel "+slot)
             self.commit=run_git(self.path,"rev-parse","HEAD")
             run_git(self.path,"push","origin",f"HEAD:{self.ref}")
@@ -259,6 +247,7 @@ class Meta:
             time.sleep(5)
         raise RuntimeError("Container processing exceeded two minutes.")
     def build(self,user,urls,caption):
+        if len(urls)!=theme.SLIDE_COUNT: raise RuntimeError("Expected exactly six carousel children.")
         children=[]
         for url in urls:
             result=self.call(user+"/media",{"image_url":url,"is_carousel_item":"true"},True)
@@ -305,35 +294,41 @@ def render(q,order):
             theme.answer(order*2,order,q.label,q.letter,q.options["ABCD".index(q.letter)],
                          simple_words(q.explanation),simple_words(q.tip),q.subject,difficulty=q.difficulty)]
 
-def choose(bank,ledger,h,day):
+def choose(bank,ledger,h,day,initial=None,verified=False,reserved=()):
+    if not difficulty_plan(day,h): raise ValueError("Concept slot must use prepare_slot, not the question picker.")
     used=set(ledger["used_stems"]); ids=set(ledger["used_ids"])
     # Recover old ledgers' stem text from current source material when possible.
     history=historical_stems(ledger,bank)
+    history.update(reserved)
     candidates=[q for q in bank if q.difficulty in ("Easy","Medium","Difficult") and q.stem_hash not in used and q.id not in ids
-                and q.subject.lower()!="cardiovascular system"]
+                and (verified or q.subject.lower()!="cardiovascular system")]
     # Rotate chapters. Avoid a duplicate within one post and check all text fits the approved design.
     subjects=sorted({q.subject for q in candidates})
     if not subjects: raise RuntimeError("No unused eligible classified questions.")
-    offset=(day.toordinal()+SLOTS.index(h))%len(subjects)
+    offset=(day.toordinal()+LEGACY_SLOTS.index(h))%len(subjects)
     order=subjects[offset:]+subjects[:offset]
     # Prefer actual NORCET-attributed adaptations, then other exam
     # adaptations, then honestly labelled original NORCET-style practice.
     def exam_rank(q):
+        if verified: return 0 if q.exam.startswith("BHU ") else 1
         if q.label=="NORCET-style practice": return 2
         return 0 if re.search(r"\bNORCET\b",q.exam,re.I) else 1
-    # Prioritize high-yield fundamentals and core nursing subjects, without
-    # excluding other source-linked staff nurse/NORCET topics.
-    def subject_rank(q):
-        return 0 if re.search(r"foundation|anatom|physiolog|infection|medical surgical|child health|community health|obstetric|mental health",q.subject,re.I) else 1
-    candidates.sort(key=lambda q:(exam_rank(q),subject_rank(q),order.index(q.subject),len(q.explanation.split()),q.id))
-    chosen=[]; slides=[]
-    for difficulty in difficulty_plan(day,h):
+    candidates.sort(key=lambda q:(exam_rank(q),order.index(q.subject),len(q.explanation.split()),q.id))
+    chosen=[]; slides=[]; plan=list(difficulty_plan(day,h))
+    if initial:
+        item,first_slides=initial
+        chosen.append(item); slides.extend(first_slides)
+        history.add(normalized_stem(item.stem)); plan.remove(item.difficulty)
+        # Keep the bonus Easy, including when the image itself is Medium.
+        if plan[-1]!="Easy": plan.reverse()
+    for difficulty in plan:
         for q in candidates:
             if q.difficulty!=difficulty: continue
             stem=normalized_stem(q.stem)
             if any(near_duplicate(stem,previous) for previous in history): continue
             # Avoid same teaching takeaway in one carousel.
             if any(q.id==old.id or q.stem_hash==old.stem_hash or fingerprint(q.tip)==fingerprint(old.tip) for old in chosen): continue
+            if initial and normalized_stem(chosen[0].options['ABCD'.index(chosen[0].letter)]) in normalized_stem(q.stem+' '+q.options['ABCD'.index(q.letter)]): continue
             # Fifth-slide question never receives its correct letter, answer
             # title, explanation, or tip. It is always Easy.
             try:
@@ -344,41 +339,9 @@ def choose(bank,ledger,h,day):
             break
         else:
             raise RuntimeError(f"Insufficient unused, eligible {difficulty} questions that fit the design. No publication.")
+    slides.append(theme.promo(theme.SLIDE_COUNT,stats_for(day)))
+    if len(slides)!=theme.SLIDE_COUNT: raise RuntimeError("Incorrect carousel slide count.")
     return chosen,slides
-
-def choose_with_gemini(bank,ledger,h,day,key,enabled=False,strict=False):
-    """All-or-nothing AI draft. Existing validated bank remains the fallback."""
-    anchors, fallback_images=choose(bank,ledger,h,day)
-    if not enabled:
-        return anchors,fallback_images,{"origin":"verified-bank"}
-    history=historical_stems(ledger,bank)
-    def duplicate(stem):
-        candidate=normalized_stem(stem)
-        return fingerprint(stem) in ledger["used_stems"] or any(near_duplicate(candidate,old) for old in history)
-    def similar_history(q,stem):
-        # Keep the review prompt bounded; local duplicate checks cover all
-        # stored stems, model review receives the most lexically related 25.
-        words=set(normalized_stem(stem).split())|set(normalized_stem(q.stem).split())
-        def rank(old):
-            tokens=set(old.split())
-            return len(words&tokens)/max(1,len(words|tokens))
-        return sorted(history,key=lambda x:(-rank(x),x))[:25]
-    try:
-        generated,model,reviewer=generate_batch(Gemini(key),anchors,similar_history,duplicate)
-        # Use the very same design, mix, history and duplicate gates.
-        chosen,images=choose(generated,ledger,h,day)
-        if {q.id for q in chosen}!={q.id for q in anchors} or len(images)!=5:
-            raise Rejected("draft batch did not render intact")
-    except (Rejected,RuntimeError,ValueError,AssertionError) as exc:
-        # Rejected messages are constructed locally and contain no input/key.
-        reason=str(exc) if isinstance(exc,Rejected) else "local rendering or validation failed"
-        print("Gemini batch not used: "+reason,flush=True)
-        if strict:
-            raise RuntimeError("Gemini acceptance test failed; no publication.") from None
-        return anchors,fallback_images,{"origin":"verified-bank","gemini_result":"fallback"}
-    print("Gemini batch passed source-bounded review and local checks.",flush=True)
-    return chosen,images,{"origin":"gemini-source-grounded","generation_model":model,"review_model":reviewer}
-
 
 def caption(questions,slot):
     subjects=" / ".join(dict.fromkeys(q.subject for q in questions))
@@ -389,10 +352,98 @@ def caption(questions,slot):
             "💬 What's your answer to Q3? Comment A, B, C or D and tell us why. No answer revealed here. Share with a study friend, save for future revision, and follow @sarkaripe.nursing.\n"
             "Practise more for FREE: https://sarkaripe.pages.dev/ (link in bio)\n"
             "Telegram: https://t.me/sarkaripenursing\n\n"
-            f"Quiz: {slot[:-3]} · {slot[-2:]}:00 IST\n"
             "#NORCET #AIIMSNORCET #StaffNurse #NursingOfficer #SarkariPeNursing")
 
+def prepare_legacy_slot(bank,ledger,h,day,root=ROOT):
+    """Offline validation of retained historical quiz/PYQ/image templates; never scheduled."""
+    if h==14:
+        lesson=choose_lesson(ledger)
+        slides=render_lesson(lesson)
+        slides.append(theme.promo(theme.SLIDE_COUNT,stats_for(day)))
+        if len(slides)!=theme.SLIDE_COUNT: raise RuntimeError("Incorrect concept slide count.")
+        metadata={"content_mode":"concept","concept_id":lesson["id"],"topic":lesson["topic"],
+                  "questions":[],"stems":[],
+                  "evidence":[{"source":lesson["source_name"],"links":[lesson["source"]]}]}
+        return [],slides,lesson_caption(lesson),metadata,lesson
+    reserved=[normalized_stem(row["stem"]) for row in VERIFIED_ROWS]
+    practice=[q for q in bank if q.path!=IMAGE_BANK.as_posix()]
+    if h==11:
+        items=load_images(root)
+        item=choose_image(items,ledger,historical_stems(ledger,bank),near_duplicate)
+        q=item.question
+        first=[render_image_question(item),theme.answer(2,1,q.label,q.letter,q.options["ABCD".index(q.letter)],
+                simple_words(q.explanation),simple_words(q.tip),q.subject,difficulty=q.difficulty)]
+        chosen,slides=choose(practice,ledger,h,day,initial=(q,first),reserved=reserved)
+        metadata={"content_mode":"image","image_id":q.id,"image_asset":item.asset.as_posix(),
+                  "image_asset_blob":item.asset_blob}
+        cap=caption(chosen,"").replace("NORCET & Staff Nurse MCQ Practice","Original image-based nursing practice",1)
+    elif h==22:
+        pool=load_verified(root)
+        eligible=eligible_verified(pool,ledger,historical_stems(ledger,bank),near_duplicate)
+        if full_posts(eligible)<1:
+            print("PYQ_RESERVE_LOW: No complete unused verified PYQ set; no publication.",flush=True)
+            raise RuntimeError("Insufficient unused verified official-paper/key PYQs.")
+        chosen,slides=choose(eligible,ledger,h,day,verified=True)
+        remaining=full_posts([q for q in eligible if q.id not in {x.id for x in chosen}])
+        if remaining<3: print(f"PYQ_RESERVE_LOW: {remaining} unused complete verified PYQ posts remain.",flush=True)
+        metadata={"content_mode":"verified_pyq","pyq_reserve_posts":remaining}
+        evidence=[verified_evidence(q) for q in chosen]
+        sources="\n".join(f"Q{i}: {e['exam']}, {e['source_item']}." for i,e in enumerate(evidence,1))
+        links="\n".join(dict.fromkeys(url for e in evidence for url in (e["official_paper"],e["official_final_key"])))
+        cap=(f"Verified previous-year nursing concepts | {', '.join(dict.fromkeys(q.exam for q in chosen))}\n\n"
+             "These independently worded practice adaptations are based on authenticated official papers and final answer keys; not verbatim questions.\n"
+             +sources+"\nOfficial paper and final key references:\n"+links+
+             "\n\nSwipe for two answers, then comment A/B/C/D for the bonus Q3. Save and share for revision."
+             "\nFree practice: https://sarkaripe.pages.dev/ | @sarkaripe.nursing\nTelegram: https://t.me/sarkaripenursing"
+             "\n#NursingOfficer #StaffNurse #PreviousYearQuestions #SarkariPeNursing")
+        if len(cap)>2200: raise RuntimeError("Verified source caption exceeds platform limit.")
+        metadata.update({"questions":[q.id for q in chosen],"stems":[q.stem_hash for q in chosen],"evidence":evidence})
+        return chosen,slides,cap,metadata,evidence
+    else:
+        chosen,slides=choose(practice,ledger,h,day,reserved=reserved)
+        metadata={"content_mode":"practice"}
+        cap=caption(chosen,"")
+    metadata.update({"questions":[q.id for q in chosen],"stems":[q.stem_hash for q in chosen],
+              "evidence":[{"path":q.path,"exam":q.exam,"links":q.evidence,"difficulty":q.difficulty} for q in chosen]})
+    return chosen,slides,cap,metadata,[q.__dict__ for q in chosen]
+
+def prepare_slot(bank,ledger,h,day,root=ROOT):
+    """Only the approved three educational carousel formats are live."""
+    if h not in SLOTS: raise ValueError("No active carousel at this hour.")
+    from education_schedule import prepare_education
+    promo=theme.promo(theme.SLIDE_COUNT,stats_for(day))
+    questions,slides,cap,metadata,evidence=prepare_education(bank,ledger,h,day,promo,near_duplicate,historical_stems,root)
+    if (questions or metadata.get("questions")!=[] or metadata.get("stems")!=[]
+            or len(slides)!=theme.SLIDE_COUNT or not all(im.size==(1080,1350) for im in slides)):
+        raise RuntimeError("Educational carousel must contain five teaching cards and promo, no scored MCQ.")
+    if metadata.get("content_mode")!={6:"concept",13:"image_concept",18:"revision"}[h]:
+        raise RuntimeError("Unexpected educational slot content type.")
+    identity=next((metadata.get(k) for k in ("concept_id","image_concept_id","revision_id") if metadata.get(k)),None)
+    prior_ids={entry.get(k) for entry in ledger["slots"].values() for k in
+               ("concept_id","image_concept_id","revision_id","concept_reel_id")}
+    if not identity or identity in prior_ids: raise RuntimeError("Educational lesson identity already used or missing.")
+    refs=metadata.get("evidence")
+    if not isinstance(refs,list) or not refs or any(not x.get("links") or any(not isinstance(u,str) or not u.startswith("https://") for u in x["links"]) for x in refs):
+        raise RuntimeError("Educational carousel lacks reviewed HTTPS evidence.")
+    if h==6:
+        from paired_topics import PAIRS
+        pair=next((q for q in bank if q.id==metadata.get("paired_question_id")),None)
+        held={v.get("paired_question_id") for v in ledger["slots"].values()}
+        held_hashes={v.get("paired_stem_hash") for v in ledger["slots"].values()}
+        held_stems={normalized_stem(v["paired_stem_text"]) for v in ledger["slots"].values() if v.get("paired_stem_text")}
+        history=historical_stems(ledger,bank)|held_stems|{normalized_stem(row["stem"]) for row in VERIFIED_ROWS}
+        if (pair is None or pair.id not in PAIRS.get(identity,()) or pair.difficulty not in ("Easy","Medium")
+                or pair.id in held or pair.stem_hash in held_hashes or pair.id in ledger["used_ids"]
+                or pair.stem_hash in ledger["used_stems"] or metadata.get("paired_stem_hash")!=pair.stem_hash
+                or normalized_stem(metadata.get("paired_stem_text",""))!=normalized_stem(pair.stem)
+                or any(near_duplicate(normalized_stem(pair.stem),old) for old in history)):
+            raise RuntimeError("Morning concept lacks a fresh reviewed paired Reel question.")
+    if not isinstance(cap,str) or not cap or len(cap)>2200:
+        raise RuntimeError("Educational carousel caption failed verification.")
+    return questions,slides,cap,metadata,evidence
+
 def write_media(slides,folder):
+    if len(slides)!=theme.SLIDE_COUNT: raise RuntimeError("Expected exactly six carousel images.")
     folder.mkdir(parents=True,exist_ok=True)
     paths=[]
     for i,im in enumerate(slides,1):
@@ -402,6 +453,46 @@ def write_media(slides,folder):
         paths.append(path)
     return paths
 
+# Explicit migration pins checked against the durable ledger before six-slot cutover.
+LEGACY_VERIFIED_CAROUSELS={
+    "2026-12-28-06":("18137035277488796","https://www.instagram.com/p/DheOYyilVXD/"),
+    "2026-12-28-10":("18009036591040272","https://www.instagram.com/p/DhezKdQjcrW/"),
+    "2026-12-28-14":("18150761212587783","https://www.instagram.com/p/DhfFjBuD5ca/"),
+}
+def unresolved_publication(ledger):
+    for key,entry in ledger["slots"].items():
+        if entry.get("status")=="publishing": return True
+        if entry.get("status")!="published": continue
+        pair=(str(entry.get("media_id","")),entry.get("permalink"))
+        if LEGACY_VERIFIED_CAROUSELS.get(key)==pair: continue
+        kind="reel" if key.startswith("reel-") else "p"
+        if (entry.get("permalink_verified") is not True or not pair[0].isdigit()
+                or not isinstance(pair[1],str)
+                or not re.fullmatch(r"https://(?:www\.)?instagram\.com/"+kind+r"/[A-Za-z0-9_-]+/?",pair[1])):
+            return True
+    return False
+
+def check_carousel_checkout(root):
+    sha=os.environ.get("GITHUB_SHA","")
+    if (not re.fullmatch("[a-f0-9]{40}",sha) or run_git(root,"rev-parse","HEAD")!=sha
+            or run_git(root,"ls-remote","--heads","origin","refs/heads/main").split()[:1]!=[sha]):
+        raise RuntimeError("Carousel event did not check out exact current main.")
+
+def authorized_carousel(now):
+    if (os.environ.get("GITHUB_REF")!="refs/heads/main" or os.environ.get("GITHUB_RUN_ATTEMPT")!="1"
+            or os.environ.get("GITHUB_REPOSITORY")!="lazyinvestor1209/aiims-norcet-staff-nurse-resources"
+            or os.environ.get("GITHUB_REPOSITORY_ID")!="1471139370"):
+        raise RuntimeError("Unexpected carousel runner context.")
+    if os.environ.get("IG_PUBLISH_ENABLED","") not in ("","true"):
+        raise RuntimeError("Live carousel paused.")
+    event=os.environ.get("GITHUB_EVENT_NAME")
+    if event=="schedule": return slot_for(now,os.environ.get("IG_CRON",""))
+    if event=="issue_comment":
+        mode,h=event_mode(now)
+        if mode!="recover": raise RuntimeError("Probe cannot publish.")
+        return slot_for(now,next((c for c,hh in CRONS.items() if hh==h),None))
+    raise RuntimeError("Live carousel requires schedule or fresh owner recovery.")
+
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument("--root",type=Path,default=ROOT)
@@ -409,12 +500,11 @@ def main():
     ap.add_argument("--dry-run",action="store_true")
     ap.add_argument("--verify-account",action="store_true")
     ap.add_argument("--publish-test",action="store_true")
-    ap.add_argument("--verify-gemini",action="store_true")
-    ap.add_argument("--publish-now",action="store_true")
     ap.add_argument("--slot",type=int,choices=SLOTS,default=6)
     ap.add_argument("--date",type=dt.date.fromisoformat,default=None)
     opts=ap.parse_args(); now=dt.datetime.now(TZ)
-    if sum((opts.verify_account,opts.dry_run,opts.publish_test,opts.verify_gemini,opts.publish_now))>1: raise RuntimeError("Choose exactly one run mode.")
+    if sum((opts.verify_account,opts.dry_run,opts.publish_test))>1: raise RuntimeError("Choose exactly one run mode.")
+    if opts.publish_test: raise RuntimeError("Historical bootstrap already completed; new tests are disabled.")
     if opts.verify_account:
         if os.environ.get("GITHUB_EVENT_NAME")!="workflow_dispatch" or os.environ.get("GITHUB_REF")!="refs/heads/main":
             raise RuntimeError("Account verification requires manual dispatch on main.")
@@ -423,82 +513,45 @@ def main():
     bank=load_bank(opts.root)
     print(f"Eligible bank entries: {len(bank)}",flush=True)
     print("Classified bank entries: "+", ".join(f"{d}: {sum(q.difficulty==d for q in bank)}" for d in ("Easy","Medium","Difficult")),flush=True)
-    if opts.verify_gemini:
-        if os.environ.get("GITHUB_EVENT_NAME")!="workflow_dispatch" or os.environ.get("GITHUB_REF")!="refs/heads/main":
-            raise RuntimeError("Gemini verification requires manual dispatch on main.")
-        day=opts.date or now.date()
-        chosen,images,origin=choose_with_gemini(bank,fresh_state(),opts.slot,day,
-                                               os.environ.get("GEMINI_API_KEY",""),enabled=True,strict=True)
-        write_media(images,opts.output)
-        (opts.output/"caption.txt").write_text(caption(chosen,f"{day.isoformat()}-{opts.slot:02d}"))
-        (opts.output/"evidence.json").write_text(json.dumps({"origin":origin,"questions":[q.__dict__ for q in chosen]},indent=2))
-        print("Gemini verified: 3 reviewed questions, 5 rendered slides; no Instagram or ledger mutation.")
-        return
     if opts.dry_run:
         day=opts.date or now.date()
-        chosen,images=choose(bank,fresh_state(),opts.slot,day)
+        chosen,images,cap,metadata,evidence=prepare_slot(bank,fresh_state(),opts.slot,day,root=opts.root)
         write_media(images,opts.output)
-        (opts.output/"caption.txt").write_text(caption(chosen,f"{day.isoformat()}-{opts.slot:02d}"))
-        (opts.output/"evidence.json").write_text(json.dumps([q.__dict__ for q in chosen],indent=2))
-        print("Rendered 5 preview images; no account mutation."); return
-    if os.environ.get("GITHUB_REF")!="refs/heads/main": raise RuntimeError("Live publication requires main.")
-    event=os.environ.get("GITHUB_EVENT_NAME")
-    if opts.publish_test:
-        if event not in ("workflow_dispatch","push"): raise RuntimeError("Test publication requires manual dispatch or approved main integration push.")
-        slot,h=test_slot_for(now)
-    elif opts.publish_now:
-        if event!="workflow_dispatch": raise RuntimeError("Immediate publication requires explicit manual dispatch.")
-        if os.environ.get("IG_PUBLISH_ENABLED","") not in ("","true"):
-            print("Live scheduling paused; no account mutation."); return
-        slot,h=None,None  # determine from the durable ledger under the publisher lock
-    else:
-        if event!="schedule": raise RuntimeError("Live publication requires schedule or explicit test dispatch.")
-        if os.environ.get("IG_PUBLISH_ENABLED","") not in ("","true"):
-            print("Live scheduling paused; no account mutation."); return
-        slot,h=slot_for(now,os.environ.get("IG_CRON",""))
-    if os.environ.get("GITHUB_RUN_ATTEMPT")!="1": raise RuntimeError("Reruns are blocked; use a new dispatch to reconcile a confirmed test.")
-    repo_name=os.environ.get("GITHUB_REPOSITORY","")
-    if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+",repo_name): raise RuntimeError("Invalid repository name.")
+        (opts.output/"caption.txt").write_text(cap)
+        (opts.output/"evidence.json").write_text(json.dumps(evidence,indent=2))
+        print("Rendered 6 preview images; no account mutation."); return
+    slot,h=authorized_carousel(now)
+    check_carousel_checkout(opts.root)
+    repo_name=os.environ["GITHUB_REPOSITORY"]
     state=State(opts.root)
     try:
-        if not opts.publish_test and not test_confirmed(state.data):
-            print("Live scheduling awaits a verified one-time test carousel; no account mutation."); return
-        if opts.publish_test and state.data.get("test_slot"):
-            prior=state.data["slots"][state.data["test_slot"]]
-            if prior["status"]!="published": raise RuntimeError("Prior test incomplete/ambiguous; reconcile manually.")
-            if not test_confirmed(state.data):
-                meta=connected_meta(); meta.verify()
-                prior.update(permalink=meta.verified_permalink(prior["media_id"]),test_verified=True)
-                state.save("Verify confirmed test carousel permalink")
-            print("Test already published; no duplicate. Post:",prior["permalink"]); return
-        if opts.publish_now:
-            slot,h=immediate_slot_for(now,state.data)
-        if slot in state.data["slots"]:
-            prior=state.data["slots"][slot]
-            print(f"Slot {slot} already {prior['status']}; will not publish again.")
+        if not test_confirmed(state.data):
+            raise RuntimeError("Historical verified carousel bootstrap missing; no new test allowed.")
+        if unresolved_publication(state.data):
+            raise RuntimeError("Prior ambiguous or unverified publication must be reconciled manually.")
+        occupied=existing_slot(state.data,slot)
+        if occupied is not None:
+            prior=state.data["slots"][occupied]
+            print(f"Slot {slot} covered by {occupied} ({prior['status']}); will not publish again.")
             if prior["status"]!="published": raise RuntimeError("Prior incomplete/ambiguous slot must be reconciled manually.")
             return
-        if any(entry["status"]=="publishing" for entry in state.data["slots"].values()):
-            raise RuntimeError("Prior ambiguous publication must be reconciled manually.")
         meta=connected_meta(); user=meta.verify(); meta.verify_quota(user)
         print("Verified exact Instagram account @"+ACCOUNT+" before publication.")
-        # Manual immediate test explicitly exercises Gemini. Ordinary scheduled
-        # publication uses it only after the owner enables the verified rollout.
-        use_gemini=opts.publish_now or (not opts.publish_test and os.environ.get("IG_GEMINI_ENABLED")=="true")
-        chosen,images,origin=choose_with_gemini(bank,state.data,h,now.date(),os.environ.get("GEMINI_API_KEY",""),use_gemini)
-        cap=caption(chosen,slot)
-        entry={"status":"reserved","questions":[q.id for q in chosen],"stems":[q.stem_hash for q in chosen],
-               "evidence":[{"path":q.path,"exam":q.exam,"links":q.evidence,"difficulty":q.difficulty} for q in chosen],"caption":cap,
-               "question_origin":origin}
-        if opts.publish_now: entry["manual_test"]=True
+        chosen,images,cap,metadata,_=prepare_slot(bank,state.data,h,now.date(),root=opts.root)
+        if authorized_carousel(dt.datetime.now(TZ))!=(slot,h): raise RuntimeError("Carousel authorization changed before reservation.")
+        check_carousel_checkout(opts.root)
+        entry={"status":"reserved",**metadata,"caption":cap,"permalink_verified":False}
         state.data["slots"][slot]=entry
-        if opts.publish_test: state.data["test_slot"]=slot
-        remember_questions(state.data,chosen,bank)
+        if chosen: remember_questions(state.data,chosen,bank)
         state.save("Reserve "+slot+" before sending media")
         hosted=TemporaryMedia(opts.root,slot,images)
-        urls=[f"https://raw.githubusercontent.com/{repo_name}/{hosted.commit}/{i}.jpg" for i in range(1,6)]
+        entry.update(media_ref=hosted.ref,media_commit=hosted.commit)
+        state.save("Record exact temporary carousel media ref "+slot)
+        urls=[f"https://raw.githubusercontent.com/{repo_name}/{hosted.commit}/{i}.jpg" for i in range(1,theme.SLIDE_COUNT+1)]
         validate_public_images(urls)
         container=meta.build(user,urls,cap)
+        if authorized_carousel(dt.datetime.now(TZ))!=(slot,h): raise RuntimeError("Carousel authorization changed before publish intent.")
+        check_carousel_checkout(opts.root)
         # Durable write-ahead intent is mandatory before the only media_publish call.
         entry.update(status="publishing",creation_id=container,media_ref=hosted.ref)
         state.save("Record " + slot + " publish intent")
@@ -506,22 +559,12 @@ def main():
         entry.update(status="published",media_id=media_id)
         state.save("Record confirmed Instagram media " + slot)
         print(f"Published {slot}; Instagram media ID {media_id}.")
+        permalink=meta.verified_permalink(media_id)
+        entry.update(permalink=permalink,permalink_verified=True)
+        state.save("Verify Instagram carousel permalink "+slot)
+        print("Post:",permalink)
         try: hosted.remove_confirmed()
-        except RuntimeError: print("Publish confirmed; temporary media ref cleanup failed.")
-        try:
-            permalink=meta.verified_permalink(media_id)
-            entry["permalink"]=permalink
-            if opts.publish_test: entry["test_verified"]=True
-            state.save("Verify Instagram carousel permalink "+slot)
-            print("Post:",permalink)
-            if opts.publish_test:
-                if os.environ.get("IG_PUBLISH_ENABLED","") in ("","true"):
-                    print("One-time test verified. All five daily scheduled slots are enabled.")
-                else:
-                    print("One-time test verified. Scheduled slots are explicitly paused by IG_PUBLISH_ENABLED.")
-        except RuntimeError:
-            print("Media ID confirmed; permalink lookup unavailable.")
-            if opts.publish_test: raise RuntimeError("Test published but not yet verified; scheduling remains gated.") from None
+        except RuntimeError: print("Verified publication; temporary media cleanup failed.")
     finally: state.close()
 
 if __name__=="__main__":

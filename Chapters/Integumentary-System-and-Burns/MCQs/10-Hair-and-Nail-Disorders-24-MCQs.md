@@ -11,17 +11,17 @@
 - **C.** Hair loss limited to the eyebrows
 - **D.** Excessive terminal hair growth
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Loss of hair over the entire scalp**
 
-**A. Correct:** Alopecia totalis scalp ke complete hair loss ko describe karta hai. Yeh extensive alopecia areata ka presentation ho sakta hai, aur specialist assessment zaroori hota hai.
+**A. Correct:** Alopecia totalis describes complete loss of scalp hair. It may be an extensive presentation of alopecia areata and warrants specialist assessment.
 
-**B. Incorrect:** Entire body ke hair loss ko alopecia universalis kehte hain. Totalis ka specific anatomical extent scalp hai.
+**B. Incorrect:** Alopecia universalis describes complete hair loss over the scalp, face and body. Totalis refers specifically to the scalp.
 
-**C. Incorrect:** Eyebrow loss localized finding ho sakti hai. Isse complete scalp loss establish nahi hota.
+**C. Incorrect:** Eyebrow loss can occur on its own and does not establish complete scalp hair loss.
 
-**D. Incorrect:** Excessive hair growth alopecia se opposite finding hai. Alopecia hair loss describe karta hai.
+**D. Incorrect:** Excess hair growth is the opposite finding. Alopecia means hair loss.
 
 **Exam clue:** Totalis = entire scalp, universalis = entire body.
 
@@ -40,17 +40,17 @@
 - **C.** Telogen
 - **D.** Exogen
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Anagen**
 
-**A. Incorrect:** Catagen short transition phase hai jisme active growth stop hoti hai aur follicle regress karta hai. Yeh main active growth period nahi hai.
+**A. Incorrect:** Catagen is the short transition when active growth ends and the follicle shrinks. It is not the main growth phase.
 
-**B. Correct:** Anagen mein hair matrix actively hair shaft produce karti hai. Is phase ki interruption kuch treatments ke baad sudden shedding ka cause ho sakti hai.
+**B. Correct:** During anagen, the hair matrix actively produces the hair shaft. Disruption of this phase during some treatments can cause sudden shedding.
 
-**C. Incorrect:** Telogen resting phase hai. Hair growth activity anagen ke comparison mein low hoti hai.
+**C. Incorrect:** Telogen is a resting phase, with much less growth activity than anagen.
 
-**D. Incorrect:** Exogen existing hair shaft ke release ya shedding ko describe karta hai. Active shaft formation anagen mein hoti hai.
+**D. Incorrect:** Exogen describes the release or shedding of the existing hair shaft. Active shaft production happens during anagen.
 
 **Exam clue:** Anagen = active growth.
 
@@ -69,17 +69,17 @@
 - **C.** Traction alopecia
 - **D.** Anagen effluvium
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Traction alopecia**
 
-**A. Incorrect:** Telogen effluvium mein follicles resting phase mein increased number se enter karte hain, often systemic trigger ke baad. Repetitive pulling iski defining mechanism nahi hai.
+**A. Incorrect:** In telogen effluvium, more follicles enter the resting phase, often after systemic stress. Repeated pulling is not its defining mechanism.
 
-**B. Incorrect:** Universalis entire body ke hair loss ko describe karta hai. Tight hairstyle ki specific mechanical injury ko yeh term identify nahi karta.
+**B. Incorrect:** Alopecia universalis describes loss of hair throughout the body, not an injury caused specifically by tight hairstyles.
 
-**C. Correct:** Repeated tight braids ya ponytails follicle par tension produce kar sakte hain. Is mechanical cause se traction alopecia develop ho sakti hai.
+**C. Correct:** Repeated tight braids or ponytails put tension on the follicles. Hair loss caused by this mechanical injury is called traction alopecia.
 
-**D. Incorrect:** Anagen effluvium active growth phase ke interruption se hota hai, commonly cytotoxic insult ke baad. Hair tension ka specific term traction hai.
+**D. Incorrect:** Anagen effluvium results from interruption of active hair growth, often after a cytotoxic treatment. Traction is the term for repeated mechanical pulling.
 
 **Exam clue:** Repetitive pulling = traction alopecia.
 
@@ -98,17 +98,17 @@
 - **C.** Onychophagia
 - **D.** Onycholysis
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Onycholysis**
 
-**A. Incorrect:** Onychomadesis proximal nail plate separation aur shedding describe karta hai. Distal nail lifting se differentiate karo.
+**A. Incorrect:** Onychomadesis involves separation of the nail plate from the proximal end, often followed by shedding. This differs from distal lifting.
 
-**B. Incorrect:** Paronychia nail folds ki inflammation hai. Nail plate ka distal detachment iska defining finding nahi hai.
+**B. Incorrect:** Paronychia is inflammation around the nail folds, not primarily detachment of the distal nail plate.
 
-**C. Incorrect:** Onychophagia nail biting ki habit hai. Is habit se injury ho sakti hai lekin given morphology ka term alag hai.
+**C. Incorrect:** Onychophagia means nail biting. It may cause injury, but does not name the described nail separation.
 
-**D. Correct:** Onycholysis mein plate bed se separate hoti hai, commonly distal edge se. Detached region white ya opaque dikh sakta hai.
+**D. Correct:** Onycholysis is separation of the nail plate from the nail bed, often beginning at the distal edge. The detached area may look white or opaque.
 
 **Exam clue:** Onycholysis = plate lifts from bed.
 
@@ -127,17 +127,17 @@
 - **C.** Deep plantar fascia
 - **D.** Distant sweat gland
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Proximal or lateral nail fold**
 
-**A. Correct:** Paronychia mein nail ke surrounding folds red, swollen aur tender ho sakte hain. Acute ya chronic causes different ho sakte hain, isliye appropriate assessment chahiye.
+**A. Correct:** Paronychia affects the folds around a nail, which can become red, swollen and tender. Acute and chronic forms may have different causes, so assessment matters.
 
-**B. Incorrect:** Hair shaft nail unit ka component nahi hai. Iski injury hair disorder se related hogi.
+**B. Incorrect:** The hair shaft is not a part of the nail unit. Its injury would concern a hair disorder.
 
-**C. Incorrect:** Plantar fascia foot ke deep connective tissue ka structure hai. Nail fold inflammation ko plantar fasciitis nahi kehte.
+**C. Incorrect:** The plantar fascia is a deep connective tissue structure in the foot. Its inflammation is unrelated to nail-fold inflammation.
 
-**D. Incorrect:** Sweat glands skin appendages hain, lekin paronychia specifically nail ke surrounding soft tissue ko affect karta hai.
+**D. Incorrect:** Sweat glands are skin appendages, but paronychia specifically affects the soft tissue surrounding the nail.
 
 **Exam clue:** Paronychia = nail fold inflammation.
 
@@ -156,17 +156,17 @@
 - **C.** A painful collection of pus at a nail fold
 - **D.** A rounded bulbous fingertip
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. A transverse depression in the nail plate**
 
-**A. Incorrect:** Longitudinal pigment band melanonychia ho sakti hai. New ya changing band assessment warrant kar sakti hai, but transverse groove nahi hai.
+**A. Incorrect:** A longitudinal pigment band may be melanonychia. A new or changing band needs assessment, but it is not a transverse groove.
 
-**B. Correct:** Beau line nail plate ke across depression hoti hai. Nail matrix growth temporarily slow ya interrupt hone par yeh develop ho sakti hai.
+**B. Correct:** A Beau line is a depression across the nail plate. It can develop when nail matrix growth temporarily slows or stops.
 
-**C. Incorrect:** Nail fold mein pus acute infection ya abscess suggest karta hai. Beau line plate morphology ka description hai.
+**C. Incorrect:** Pus in a nail fold suggests infection or an abscess. A Beau line describes the shape of the plate itself.
 
-**D. Incorrect:** Bulbous fingertip clubbing ka finding ho sakta hai. Beau line nail plate ki transverse indentation hai.
+**D. Incorrect:** A rounded, enlarged fingertip can be a feature of clubbing. A Beau line is a transverse indentation in the nail.
 
 **Exam clue:** Beau line = transverse groove, not a white band.
 
@@ -185,17 +185,17 @@
 - **C.** Onychomycosis
 - **D.** Melanonychia
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Onychomycosis**
 
-**A. Incorrect:** Onychorrhexis longitudinal ridging ya splitting se related term hai. Fungal cause is term se establish nahi hota.
+**A. Incorrect:** Onychorrhexis describes longitudinal ridges or splitting. The term does not establish a fungal cause.
 
-**B. Incorrect:** Leukonychia nail ke white discoloration ko describe karta hai. Multiple causes ho sakte hain, so fungus specific nahi hai.
+**B. Incorrect:** Leukonychia describes white nail discolouration, which has several causes and is not specific to fungus.
 
-**C. Correct:** Onychomycosis nail unit ki fungal infection hai. Thickened ya discolored nail suggestive ho sakta hai, lekin confirmation ke liye sample testing important hai.
+**C. Correct:** Onychomycosis is fungal infection of the nail unit. Thickening or discolouration can raise suspicion, but nail sampling helps confirm the diagnosis.
 
-**D. Incorrect:** Melanonychia brown ya black nail pigmentation ko describe karta hai. Isse fungal infection automatically diagnose nahi karte.
+**D. Incorrect:** Melanonychia describes brown or black nail pigmentation. It does not automatically indicate a fungal infection.
 
 **Exam clue:** Mycosis = fungal infection.
 
@@ -214,17 +214,17 @@
 - **C.** A deep ulcer with exposed bone
 - **D.** A smooth well-defined bald patch without visible scarring
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. A smooth well-defined bald patch without visible scarring**
 
-**A. Incorrect:** Greasy scaling seborrhoeic dermatitis mein dikh sakti hai. Hair loss ka characteristic smooth patch yahan absent hai.
+**A. Incorrect:** Greasy scale may occur in seborrhoeic dermatitis, rather than the typical smooth bald patch of localized alopecia areata.
 
-**B. Incorrect:** Boggy purulent swelling inflammatory infection jaise kerion ka concern raise kar sakti hai. Alopecia areata usually smooth non-scarring patch banata hai.
+**B. Incorrect:** A boggy, pus-filled swelling may suggest an inflammatory infection such as kerion. Alopecia areata usually produces a smooth, non-scarring patch.
 
-**C. Incorrect:** Deep ulcer tissue destruction suggest karta hai. Alopecia areata ka usual presentation deep ulceration nahi hai.
+**C. Incorrect:** A deep ulcer indicates tissue injury and is not a usual presentation of alopecia areata.
 
-**D. Correct:** Localized alopecia areata mein round ya oval smooth bald patches ho sakte hain. Follicles generally destroyed nahi hote, so regrowth possible hai.
+**D. Correct:** Localized alopecia areata may produce round or oval, smooth bald patches. Follicles are generally not destroyed, so hair can grow again.
 
 **Exam clue:** Smooth non-scarring bald patch suggests alopecia areata.
 
@@ -243,17 +243,17 @@
 - **C.** Onycholysis
 - **D.** Subungual haemorrhage
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Pitting**
 
-**A. Correct:** Nail pitting mein tiny surface depressions hote hain. Psoriasis aur alopecia areata jaise disorders ke saath association ho sakti hai, but pitting alone diagnosis nahi hai.
+**A. Correct:** Nail pitting means tiny depressions in the nail surface. It may occur with psoriasis or alopecia areata, but is not diagnostic on its own.
 
-**B. Incorrect:** Clubbing distal digit shape aur nail angle mein change hai. Surface par tiny pits iska defining feature nahi hai.
+**B. Incorrect:** Clubbing changes the shape of the fingertip and the nail angle. Tiny surface pits are not its defining feature.
 
-**C. Incorrect:** Onycholysis plate aur bed ke separation ko describe karta hai. Surface indentations se different hai.
+**C. Incorrect:** Onycholysis is separation of the plate from the bed, not small surface depressions.
 
-**D. Incorrect:** Subungual haemorrhage nail ke beneath blood collection hai. Pinpoint depressions blood collection nahi hote.
+**D. Incorrect:** Subungual haemorrhage means blood beneath the nail, rather than pinpoint indentations.
 
 **Exam clue:** Pits are depressions in the nail plate.
 
@@ -272,17 +272,17 @@
 - **C.** Acute detachment of the nail plate
 - **D.** Immediate fracture of all hair shafts during fever
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Premature shift of many growing hairs into the resting phase**
 
-**A. Incorrect:** Telogen effluvium generally non-scarring hai. Permanent follicle destruction is delayed diffuse shedding ka usual explanation nahi hai.
+**A. Incorrect:** Telogen effluvium is generally non-scarring. Permanent destruction of follicles does not usually explain delayed, diffuse shedding.
 
-**B. Correct:** Systemic stress ke baad many anagen follicles prematurely telogen mein enter kar sakte hain. Resting phase ke baad shedding delay se visible hoti hai, often two to three months later.
+**B. Correct:** After systemic stress, many growing follicles can enter the resting phase early. Shedding then becomes noticeable after a delay, often around two to three months.
 
-**C. Incorrect:** Nail plate detachment nail disorder hai. Diffuse scalp hair shedding ko explain nahi karta.
+**C. Incorrect:** Nail plate detachment is a nail disorder and cannot explain widespread scalp shedding.
 
-**D. Incorrect:** Immediate shaft fracture ka onset fever ke time expected hota. Delayed synchronized shedding telogen cycle shift se better explain hoti hai.
+**D. Incorrect:** Immediate breakage of hair shafts would not explain the characteristic delay. A shift into the resting phase fits this pattern better.
 
 **Exam clue:** Delayed diffuse shedding after stress suggests telogen effluvium.
 
@@ -301,17 +301,17 @@
 - **C.** Change to low-tension hairstyles and avoid repeated pulling
 - **D.** Apply adhesive extensions to affected margins
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Change to low-tension hairstyles and avoid repeated pulling**
 
-**A. Incorrect:** More tension existing follicular injury worsen kar sakti hai. Straightening appearance mechanical damage resolve nahi karta.
+**A. Incorrect:** Increased tension may worsen existing follicle injury. Changing the hair's appearance does not remove the mechanical cause.
 
-**B. Incorrect:** Tight braid cause ko continue karti hai. Thinning hide karne ke liye damaging tension maintain karna appropriate nahi hai.
+**B. Incorrect:** Tight braids continue the traction that caused the problem. Hiding thinning while maintaining damaging tension is not appropriate.
 
-**C. Correct:** Loose hairstyle aur repeated pulling avoid karne se ongoing mechanical injury reduce ho sakti hai. Early stage mein regrowth possible ho sakti hai, while long-standing damage permanent ho sakta hai.
+**C. Correct:** Loose hairstyles and avoidance of repeated pulling reduce ongoing mechanical damage. Early hair loss can sometimes recover, but longstanding damage may become permanent.
 
-**D. Incorrect:** Extensions additional load aur adhesive-related irritation cause kar sakti hain. Affected hairline par tension avoid karna better hai.
+**D. Incorrect:** Extensions can add weight and adhesives may irritate the scalp. Avoid additional tension on the affected hairline.
 
 **Exam clue:** Remove the mechanical trigger early.
 
@@ -330,17 +330,17 @@
 - **C.** It establishes one specific autoimmune diagnosis
 - **D.** It indicates active shedding but does not by itself establish the cause
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. It indicates active shedding but does not by itself establish the cause**
 
-**A. Incorrect:** Iron deficiency possible contributor ho sakti hai, but pull test iron stores measure nahi karta. Clinical history aur indicated tests chahiye.
+**A. Incorrect:** Iron deficiency may contribute to hair loss, but the pull test does not measure iron stores. History and indicated tests are needed.
 
-**B. Incorrect:** Positive pull test active shedding show kar sakta hai. Scarring diagnosis ke liye follicular openings aur other findings assess hote hain.
+**B. Incorrect:** The test can show active shedding, but scarring requires assessment of follicular openings and other signs.
 
-**C. Incorrect:** Different hair disorders mein positive pull test possible hai. Ek autoimmune diagnosis solely is finding se confirm nahi hota.
+**C. Incorrect:** Several hair disorders may cause a positive pull test, so it cannot diagnose a particular autoimmune condition alone.
 
-**D. Correct:** Gentle pull test easily released hairs assess karta hai. Result shedding activity ke baare mein clue deta hai, but history, distribution aur scalp examination se cause determine hota hai.
+**D. Correct:** A gentle pull test assesses how easily hairs come away. It helps indicate shedding activity; history, distribution and scalp examination help identify the cause.
 
 **Exam clue:** Positive pull test is a finding, not a diagnosis.
 
@@ -359,17 +359,17 @@
 - **C.** Keep damp gloves on continuously between tasks
 - **D.** Scrub the inflamed folds with concentrated household disinfectant
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Reduce irritant and moisture exposure using suitable protective gloves and keep hands dry between tasks**
 
-**A. Correct:** Chronic wet exposure skin barrier damage kar sakti hai. Appropriate gloves, dry lining if advised, aur tasks ke beech drying se irritant exposure reduce hota hai.
+**A. Correct:** Repeated wet exposure can damage the skin barrier. Appropriate protective gloves, dry liners when advised and drying hands between tasks reduce irritant exposure.
 
-**B. Incorrect:** Cuticle nail fold ka protective seal support karti hai. Deep cutting se barrier disruption aur inflammation worsen ho sakti hai.
+**B. Incorrect:** The cuticle helps seal and protect the nail fold. Cutting deeply can disrupt this barrier and worsen inflammation.
 
-**C. Incorrect:** Damp gloves prolonged moisture trap karte hain. Wet work protection mein gloves dry aur suitable condition mein rakhna important hai.
+**C. Incorrect:** Damp gloves trap moisture. Gloves should be suitable for the task and kept dry inside.
 
-**D. Incorrect:** Concentrated disinfectant inflamed tissue irritate ya burn kar sakta hai. Occupational protection aur authorized treatment plan follow karo.
+**D. Incorrect:** Concentrated disinfectant can irritate or burn inflamed tissue. Follow occupational skin protection and authorized treatment advice.
 
 **Exam clue:** Chronic nail fold inflammation: protect the barrier from wet work.
 
@@ -388,17 +388,17 @@
 - **C.** Remove the entire nail at bedside
 - **D.** Use systemic antibiotics as a diagnostic trial
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Arrange appropriate nail sampling and diagnostic confirmation through the clinician**
 
-**A. Incorrect:** Yellow thick nail trauma, psoriasis aur other disorders mein bhi ho sakta hai. Appearance alone fungal cause prove nahi karti.
+**A. Incorrect:** Trauma, psoriasis and other nail conditions can also cause a thick yellow nail. Appearance alone does not establish a fungal cause.
 
-**B. Correct:** Nail clipping ya scraping ki appropriate mycology testing diagnosis support karti hai. Oral antifungal ke risks, interactions aur suitability clinician review karega.
+**B. Correct:** Appropriate fungal testing of nail clippings or scrapings supports diagnosis. The clinician also reviews the risks, drug interactions and suitability of oral treatment.
 
-**C. Incorrect:** Bedside avulsion without indication tissue injury aur infection risk create karta hai. Diagnosis ke liye suitable sample usually sufficient hota hai.
+**C. Incorrect:** Removing the nail at the bedside without indication can cause injury and infection. An appropriate specimen is usually sufficient for testing.
 
-**D. Incorrect:** Antibiotics bacterial infection ke liye hain. Fungal nail diagnosis establish karne ke liye antibiotic trial appropriate nahi hai.
+**D. Incorrect:** Antibiotics treat bacterial infections. Trying antibiotics is not an appropriate way to diagnose nail fungus.
 
 **Exam clue:** Confirm fungal infection before systemic antifungal treatment.
 
@@ -417,17 +417,17 @@
 - **C.** Healthy nail must grow outward gradually, so visible improvement may take months
 - **D.** All nail discoloration indicates a new bacterial infection
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Healthy nail must grow outward gradually, so visible improvement may take months**
 
-**A. Incorrect:** Nail plate slowly grow karti hai aur existing damaged distal part immediately dissolve nahi hota. One-day result realistic expectation nahi hai.
+**A. Incorrect:** The nail grows slowly, and previously damaged nail does not disappear immediately. Improvement in a single day is unrealistic.
 
-**B. Incorrect:** Visible persistence alone early treatment failure establish nahi karti. Adherence, proximal growth aur clinical follow-up assess karte hain.
+**B. Incorrect:** Visible abnormality early in treatment does not establish failure. Review adherence, healthy proximal growth and clinical findings.
 
-**C. Correct:** Effective treatment ke baad healthy new plate proximal side se grow karke affected portion ko gradually replace kar sakti hai. Toenail growth slow hoti hai, so cosmetic recovery months le sakti hai.
+**C. Correct:** With effective treatment, healthy new nail may grow from the base and gradually replace the affected portion. Toenails grow slowly, so visible recovery can take months.
 
-**D. Incorrect:** Discoloration multiple causes se ho sakta hai. New infection diagnose karne ke liye additional symptoms aur clinical assessment chahiye.
+**D. Incorrect:** Discolouration has several possible causes. A new infection requires clinical assessment and cannot be diagnosed from colour alone.
 
 **Exam clue:** Clinical cure and visible nail replacement have different timelines.
 
@@ -446,17 +446,17 @@
 - **C.** Cut the proximal nail fold to create space
 - **D.** Avoid probing under the nail and protect it from further trauma
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Avoid probing under the nail and protect it from further trauma**
 
-**A. Incorrect:** Instrument probing detached region aur nail bed ko damage kar sakti hai. Yeh plate ko attach karne ka treatment nahi hai.
+**A. Incorrect:** Probing under the detached nail can damage its bed and increase separation. It is not a method of reattaching the nail.
 
-**B. Incorrect:** Forceful pressure nail bed injury increase kar sakta hai. New nail growth aur underlying cause management important hai.
+**B. Incorrect:** Forcing the plate down may injure the nail bed. New nail growth and treatment of the underlying cause are more important.
 
-**C. Incorrect:** Proximal nail fold cut karna invasive injury hai aur infection risk increase karta hai. Unsupervised cutting avoid karo.
+**C. Incorrect:** Cutting into the proximal nail fold creates an injury and increases infection risk. Avoid unsupervised cutting.
 
-**D. Correct:** Gentle nail care aur additional trauma avoid karna onycholysis management ka part hai. Clinician cause evaluate kare aur safe trimming instructions de.
+**D. Correct:** Gentle nail care and protection from further trauma are important for onycholysis. A clinician should assess its cause and advise safe trimming.
 
 **Exam clue:** Do not probe or forcibly reattach a lifted nail.
 
@@ -475,17 +475,17 @@
 - **C.** Treat it as fungal disease without examination
 - **D.** Diagnose melanoma conclusively from appearance alone
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Arrange prompt dermatology assessment rather than assuming benign pigmentation**
 
-**A. Correct:** New widening single nail band concerning finding ho sakti hai. Benign causes bhi possible hain, but nail-unit melanoma exclude karne ke liye specialist evaluation delay nahi karni chahiye.
+**A. Correct:** A new, widening dark band in a single nail can be concerning. Benign causes are possible, but prompt specialist evaluation helps exclude nail-unit melanoma.
 
-**B. Incorrect:** Polish changes conceal kar sakti hai aur delayed assessment concerning lesion ko miss kar sakta hai.
+**B. Incorrect:** Opaque polish may conceal changes, and delaying assessment could allow a serious lesion to be missed.
 
-**C. Incorrect:** Fungus nail appearance change kar sakta hai, lekin unexplained pigment band ko empirically fungal maan lena unsafe hai.
+**C. Incorrect:** Fungal infection can change nail appearance, but assuming an unexplained pigment band is fungal without examination is unsafe.
 
-**D. Incorrect:** Appearance alone definitive malignancy diagnosis nahi deti. Dermatology assessment aur indicated dermoscopy ya biopsy se diagnosis establish hota hai.
+**D. Incorrect:** Appearance alone cannot confirm melanoma. A dermatologist may use examination, dermoscopy and biopsy when indicated.
 
 **Exam clue:** A new changing dark nail band needs prompt assessment.
 
@@ -504,17 +504,17 @@
 - **C.** Replace the patient's regular meals with supplements
 - **D.** Recommend discontinuing all prescribed medicines
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Discuss the need to identify the cause and use supplementation only when clinically indicated**
 
-**A. Incorrect:** Hair loss ke many causes hain. Nutrient supplementation har mechanism treat nahi karti aur unnecessary high doses harm bhi kar sakti hain.
+**A. Incorrect:** Hair loss has many causes. Supplements do not treat every mechanism, and unnecessary high doses may cause harm.
 
-**B. Correct:** History, pattern aur indicated laboratory tests se deficiency ya other causes assess hote hain. Supplement clinician ke advice se identified need ke according lena better hai.
+**B. Correct:** Review history and hair loss pattern, and arrange appropriate tests where indicated. Supplements should be used when the clinician identifies a need.
 
-**C. Incorrect:** Balanced diet overall nutrition support karti hai. Supplements routine meals ka complete substitute nahi hain.
+**C. Incorrect:** A balanced diet supports nutrition. Supplements are not a complete replacement for regular meals.
 
-**D. Incorrect:** Prescribed medicine suddenly stop karne se underlying disease worsen ho sakti hai. Suspected medicine-related hair loss clinician ke saath review karo.
+**D. Incorrect:** Suddenly stopping prescribed medicine may worsen the underlying condition. Review suspected medicine-related hair loss with the prescriber.
 
 **Exam clue:** Identify the cause before prescribing supplements.
 
@@ -533,17 +533,17 @@
 - **C.** Inflammatory follicular destruction may cause irreversible hair loss if active disease continues
 - **D.** Hair loss can always be reversed by cosmetic camouflage
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Inflammatory follicular destruction may cause irreversible hair loss if active disease continues**
 
-**A. Incorrect:** Patchy distribution multiple disorders mein ho sakti hai. Absent openings aur inflammation follicular injury ka concern raise karte hain.
+**A. Incorrect:** Patchy hair loss occurs in several disorders. Missing follicular openings and inflammation raise concern for follicle damage.
 
-**B. Incorrect:** Telogen effluvium generally diffuse non-scarring shedding hai. Described scarring clues iske typical findings nahi hain.
+**B. Incorrect:** Telogen effluvium generally causes diffuse, non-scarring shedding. These signs of possible scarring are not typical of it.
 
-**C. Correct:** Cicatricial alopecia mein follicle destruction aur scar replacement permanent loss cause kar sakte hain. Early diagnosis aur disease-specific management further damage limit karne mein help kar sakte hain.
+**C. Correct:** Cicatricial alopecia can destroy follicles and replace them with scar tissue, causing permanent hair loss. Early diagnosis and appropriate treatment may help limit further damage.
 
-**D. Incorrect:** Camouflage appearance improve kar sakta hai, destroyed follicle ko restore nahi karta. Medical evaluation underlying process address karti hai.
+**D. Incorrect:** Cosmetic camouflage can improve appearance but cannot restore a destroyed follicle. Medical assessment addresses the underlying process.
 
 **Exam clue:** Lost follicular openings with inflammation suggest possible scarring alopecia.
 
@@ -562,17 +562,17 @@
 - **C.** Delayed telogen shedding is the only possible mechanism
 - **D.** Interruption of rapidly dividing hair matrix cells during anagen
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Interruption of rapidly dividing hair matrix cells during anagen**
 
-**A. Incorrect:** Mechanical traction repeated localized tension se related hoti hai. Abrupt diffuse shedding after cytotoxic exposure is mechanism se less consistent hai.
+**A. Incorrect:** Traction usually results from repeated local pulling. Abrupt, diffuse shedding after cytotoxic treatment fits a different mechanism.
 
-**B. Incorrect:** Pigment accumulation hair colour change explain kar sakta hai, active shaft production ke sudden interruption ko nahi.
+**B. Incorrect:** Pigment changes can alter hair colour, but do not explain sudden interruption of shaft production.
 
-**C. Incorrect:** Telogen shedding commonly delayed hoti hai. Chemotherapy anagen effluvium bhi produce kar sakti hai, so only telogen kehna incorrect hai.
+**C. Incorrect:** Telogen shedding is commonly delayed. Chemotherapy can also cause anagen effluvium, so telogen shedding is not the only possible mechanism.
 
-**D. Correct:** Cytotoxic drugs rapidly dividing hair matrix cells affect kar sakte hain, causing anagen hair shaft weakening aur relatively early diffuse shedding. Oncology care plan ke according supportive counseling do.
+**D. Correct:** Cytotoxic drugs can damage rapidly dividing hair matrix cells, weakening shafts during anagen and causing relatively early shedding. Give supportive advice according to the oncology plan.
 
 **Exam clue:** Rapid shedding after cytotoxic treatment suggests anagen effluvium.
 
@@ -591,17 +591,17 @@
 - **C.** The grooves prove permanent absence of the nail matrix
 - **D.** The grooves identify the exact illness without clinical history
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. A temporary shared interruption of nail matrix growth may have occurred during the illness**
 
-**A. Correct:** Multiple nails mein similar-level Beau lines shared systemic event se growth interruption suggest kar sakti hain. Nail growth rates vary karti hain, so timeline approximate hoti hai.
+**A. Correct:** Beau lines at a similar level on several nails may reflect a shared interruption of growth during systemic illness. Nail growth rates vary, so timing is only approximate.
 
-**B. Incorrect:** Simultaneous groove pattern systemic growth effect se explain ho sakta hai. Har nail mein fungus assume karna justified nahi hai.
+**B. Incorrect:** A shared systemic effect can explain simultaneous grooves. It is not justified to assume each nail has a fungal infection.
 
-**C. Incorrect:** Temporary slowing ke baad growth resume ho sakti hai. Groove alone permanent destruction prove nahi karti.
+**C. Incorrect:** Growth may resume after a temporary interruption. A groove does not prove permanent destruction of the matrix.
 
-**D. Incorrect:** Beau lines nonspecific finding hain. Exact triggering disease identify karne ke liye history aur other evidence chahiye.
+**D. Incorrect:** Beau lines are nonspecific. Medical history and other findings are needed to identify the triggering illness.
 
 **Exam clue:** Synchronous grooves can reflect a shared prior growth interruption.
 
@@ -620,17 +620,17 @@
 - **C.** Exclude all extra-scalp findings because hair loss is localized
 - **D.** Stop follow-up because the scalp is unchanged
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Document scalp, eyebrow and nail involvement and assess their impact on the patient**
 
-**A. Incorrect:** Scalp diameter useful measure hai but disease burden sirf ek patch se capture nahi hota. Other hair-bearing areas aur nails also involved ho sakte hain.
+**A. Incorrect:** One scalp patch measurement is useful but does not capture total disease burden. Other hair-bearing areas and nails may also be affected.
 
-**B. Correct:** Alopecia areata scalp ke beyond eyebrows aur nails affect kar sakti hai. Extent aur functional or psychosocial impact document karna specialist treatment review mein helpful hai.
+**B. Correct:** Alopecia areata may involve eyebrows and nails as well as the scalp. Document extent and the functional or emotional impact to support specialist review.
 
-**C. Incorrect:** New extra-scalp findings disease pattern ya burden change indicate kar sakte hain. Unko irrelevant assume nahi karna chahiye.
+**C. Incorrect:** Changes outside the scalp may indicate an increase in the extent or impact of disease. They should not be ignored.
 
-**D. Incorrect:** Unchanged scalp ke bawajood eyebrow aur nail changes new concerns hain. Follow-up overall condition ke according continue hona chahiye.
+**D. Incorrect:** New eyebrow and nail changes merit review even if the scalp has not changed. Follow-up should reflect the patient's overall condition.
 
 **Exam clue:** Measure disease beyond the original scalp patch.
 
@@ -649,17 +649,17 @@
 - **C.** Involvement of the nail bed
 - **D.** Isolated inflammation of the distant finger joint
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Involvement of the nail bed**
 
-**A. Incorrect:** Hair follicle hair shaft banata hai, nail plate ke beneath yellow-red patches aur keratin accumulation ko explain nahi karta.
+**A. Incorrect:** A hair follicle produces a hair shaft and does not explain yellow-red patches and keratin under the nail plate.
 
-**B. Incorrect:** Nail matrix inflammation pitting aur plate irregularities produce kar sakti hai. Oil-drop discoloration aur subungual hyperkeratosis especially nail-bed involvement se associated hain. Matrix aur bed disease coexist bhi kar sakti hain.
+**B. Incorrect:** Matrix psoriasis may cause pitting and other plate changes. Oil-drop discolouration and subungual hyperkeratosis are particularly associated with nail-bed disease. Matrix and bed involvement may coexist.
 
-**C. Correct:** Nail-bed psoriasis mein translucent salmon ya oil-drop patches aur plate ke beneath keratin accumulation develop ho sakta hai. Nail unit ke different anatomical sites different findings produce karte hain. Clinical review mein associated skin disease, function aur possible coexisting fungal infection bhi consider karna chahiye.
+**C. Correct:** Nail-bed psoriasis can cause translucent salmon or oil-drop patches and a buildup of keratin under the nail. Different parts of the nail unit produce different signs. Review associated skin disease, effects on function and possible coexisting fungal infection.
 
-**D. Incorrect:** Psoriatic arthritis nail disease ke saath associated ho sakti hai, lekin distant joint inflammation alone nail-bed morphology ka direct anatomical explanation nahi hai.
+**D. Incorrect:** Psoriatic arthritis may accompany nail disease, but inflammation of a distant joint alone does not directly explain these nail-bed changes.
 
 **Exam clue:** Oil-drop discoloration plus subungual hyperkeratosis points to nail-bed involvement.
 
@@ -678,17 +678,17 @@
 - **C.** Sunlight exposure cannot influence nail changes
 - **D.** Photo-onycholysis is a possibility and the drug and exposure history should be reviewed with the clinician
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Photo-onycholysis is a possibility and the drug and exposure history should be reviewed with the clinician**
 
-**A. Incorrect:** Onycholysis ke traumatic, inflammatory, medication-related aur fungal causes ho sakte hain. Specific exposure history assess karo.
+**A. Incorrect:** Nail lifting may have traumatic, inflammatory, medication-related or fungal causes. Assess the specific exposures.
 
-**B. Incorrect:** Unilateral medication withdrawal underlying illness worsen kar sakti hai. Prescriber adverse-effect risk aur treatment alternatives review karega.
+**B. Incorrect:** Stopping medicines without prescriber review could worsen the underlying illness. The clinician should assess adverse effects and treatment alternatives.
 
-**C. Incorrect:** Some drugs UV exposure ke saath phototoxic nail injury contribute kar sakti hain. Sunlight history relevant ho sakti hai.
+**C. Incorrect:** Some medicines interact with ultraviolet exposure and can contribute to phototoxic nail injury. A sunlight history is relevant.
 
-**D. Correct:** Photo-onycholysis mein UV exposure aur photosensitizing drugs associated nail separation cause kar sakte hain. Clinical review, protection advice aur authorized medicine decision appropriate hai.
+**D. Correct:** Photo-onycholysis is nail separation associated with ultraviolet exposure and photosensitising medicines. Clinical evaluation, protection advice and authorized medication decisions are appropriate.
 
 **Exam clue:** Photosensitivity plus nail lifting warrants medication and UV review.
 

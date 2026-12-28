@@ -1,9 +1,8 @@
 # SarkariPe Nursing — scheduled carousel publisher
 
-This is a standalone publisher for the previously approved sky-blue five-slide
+This is a standalone publisher for the previously approved sky-blue six-slide
 carousel design. It reads the existing nursing question bank and compiles a curated
-reference-backed Easy/Medium fact reserve offline at runtime, with optional
-free-tier Gemini drafting from vetted sources. It does not
+reference-backed Easy/Medium fact reserve offline at runtime. It does not
 modify learner files, the website, existing CI, deployment configuration, or
 any study automations. It uses no paid model, paid image generator, or paid
 scheduler. A public repository with the standard GitHub-hosted runner and
@@ -11,21 +10,16 @@ Meta's official Instagram API are required.
 
 ## Schedule
 
-| IST | GitHub cron (UTC) |
-|---|---|
-| 06:00 | `30 0 * * *` |
-| 10:00 | `30 4 * * *` |
-| 14:00 | `30 8 * * *` |
-| 19:00 | `30 13 * * *` |
-| 21:00 | `30 15 * * *` |
+| IST | Format | UTC |
+| --- | --- | --- |
+| 06:00 | Five concept teaching cards + promo; reserve distinct 07 quiz | 00:30 |
+| 07:00 | Paired 15-second MCQ Reel on verified 06 topic | 01:30 |
+| 13:00 | Five original visual teaching cards + promo | 07:30 |
+| 18:00 | Five detailed revision cards + promo | 12:30 |
+| 20:00 | Original source-reviewed Easy/Medium nursing MCQ Reel | 14:30 |
+| 22:00 | Animated concept Reel, original gentle focus instrumental | 16:30 |
 
-GitHub's schedule is best-effort, not a precise real-time guarantee. The script
-skips a slot if execution starts over 90 minutes late. Reruns are blocked.
-The owner-approved integration merge triggers a fresh main preview and one
-bootstrap test; explicit manual dispatch is also available for recovery.
-The test replaces the nearest
-slot that day. Subsequent scheduled posts are gated on a durable, verified
-test permalink and are paused if `IG_PUBLISH_ENABLED` is set to `false`.
+The six-slot schedule supersedes the historical 06/11/14/18/22 carousel routine and single 20:15 Reel proposal. No backfill or extra tests. Historical ledger entries and approved inventories stay intact. The 06 and 07 windows are 45 minutes; other slots 90 minutes. Native cron best effort; owner-locked #800 carousel recover YYYY-MM-DD HH and #820 reel-recover YYYY-MM-DD HH only for current eligible slot, fresh <=10 min; no occupied-slot replay. Preserve shared sarkaripe-instagram-publisher lock, pause variables, verified bootstrap, exact account/quota, immutable shared used IDs/stems, durable write-ahead publishing intent, single API publish, exact permalink and no blind retry.
 
 ## One-time authorization and activation (owner)
 
@@ -55,55 +49,26 @@ test permalink and are paused if `IG_PUBLISH_ENABLED` is set to `false`.
    independently verifies the token's exact account and publishing quota.
    For additional read-only diagnosis, open Actions → **SarkariPe Nursing
    Instagram carousels** → Run workflow on main with `verify_account` true.
-5. The approved merge's bootstrap, or a main dispatch with `publish_test`
-   true and `verify_account` false, publishes exactly one test
-   and verifies its carousel permalink. A durable confirmed test enables
-   the next scheduled slots without interactive per-post confirmation unless
-   the pause variable is set to `false`. If explicitly paused, set repository
-   variable `IG_PUBLISH_ENABLED` to `true` after verifying the test. Set it to
-   `false` immediately if you want to pause the scheduled pipeline. This pause
-   does not cancel the separately authorized initial test. Do not publish queued
-   vidIQ drafts for the same slots; preserve the existing separate editorial
-   automation as review-only. No workflow should publish twice to this account.
+5. The historical initial test was published and verified; the durable bootstrap remains mandatory. New live test dispatch is permanently disabled. Read-only account verification remains available. Scheduled posts require the existing validated bootstrap, and `IG_PUBLISH_ENABLED=false` pauses ordinary publishing. `IG_REEL_PUBLISH_ENABLED=false` pauses Reels alone. Do not publish queued vidIQ drafts for the same slots. No workflow should publish twice to this account.
 
 The system-user access token can expire or be revoked; renew the token
 in the secret store before expiry. No token or credential is printed to logs
 or written to Git. An expired token, wrong account, absent permission, or
 failed validation stops publication.
 
-## Content and rendering
+## Content and artwork
+- Three carousels: 06 clear concept, 13 original clinical diagram-led concept, 18 detailed revision with application and takeaway. Five teaching cards + sixth promotional card. Approved 1080x1350 sky-blue theme, original logo, Inter, footer and handle. Use exact visible top label `NORCET • Staff Nurse` on every teaching/promo slide and Reel including cover; generic exam-preparation label, never a historical PYQ claim. No posting time, copied illustrations, invented provenance or generic substitution. Include exact official/primary sources, easy plain English; use authenticated independently adapted past-question material when relevant and only with official question paper and final key. Related practice is never called a verified PYQ.
+- Three Reels: 07 linked to the same-day successfully published 06 concept; distinct reviewed question reserved before carousel publish; never substitute unrelated question. 20 original Easy/Medium theory or image-based question; 15 seconds to answer, reveal with rationale, 27 seconds total. 22 distinct animated source-reviewed concept, five 9s teaching steps + 5s promotion, 50s total. 1080x1920 H264/AAC, original soft tonal accompaniment, clear ticks on quiz only, no sampled/borrowed music. Custom branded cover. Never disclose answer before reveal.
+- Promo: free mocks, daily streak, save/share/follow, link in bio, sarkaripe.pages.dev and t.me/sarkaripenursing. Counts only from fresh verified metrics. No copyrighted competitor assets.
+- Preserve all previous question and lesson IDs. Exact and near-duplicate stem guard across all published/reserved question content, including paired reservations. Lesson IDs unique across educational formats. Never rewrite evidence or recycle exhausted material. Monitor reserve warnings below three eligible slots; replenish with independent source checks before exhaustion. Prior 20 concepts, 20 original diagrams and 37 verified PYQ adaptations retained for reviewed future uses, not silently published in old slots.
+- No production secrets in previews. Validate exact code, real artifacts, all CI; no PR/push preview publication. Temporary media refs separate from main, [CF-Pages-Skip], no forced Git updates. A confirmed pre-intent failure is still occupied and is never automatically retried. Ambiguous intent or unverified permalink requires inspection, never another publish.
 
-Read [PUBLISHER_RULES.md](PUBLISHER_RULES.md) before changing selection, artwork,
-scheduling or integration. It is the portable project playbook.
+## Concept inventory and replenishment
 
-- Preserve the approved 1080×1350 sky-blue theme, Inter typography, open-book
-  logo, blue “Pe”, deeper-blue answer panels, mint answer highlight, and
-  Instagram handle on every slide. Add compact exam-provenance and difficulty
-  badges to question and answer slides.
-- Each carousel uses three distinct, explicitly classified questions. Slides
-  1–4 are two question/answer pairs. Slide 5 is always an Easy unanswered
-  challenge with four equal options, comment/share/save/follow prompts,
-  a directional follow icon, website and Telegram. Never reveal Q3's answer.
-- Five daily posts contain 15 questions: 9 Easy / 6 Medium (60/40); no
-  Difficult questions per latest owner instruction. Rotate the double-Medium
-  slot; Q3 remains Easy. Unknown or conflicting classifications are excluded.
-  If a required difficulty cannot be filled safely, do not post.
-- Prefer independently adapted, source-linked NORCET questions, then other
-  government nursing exams, then existing original clinical-reference
-  practice honestly marked **NORCET-style practice**. No guessed exam/session,
-  difficulty reassignment or unsupported clinical claims.
-- All four options must be distinct and the answer must match the key.
-  Preserve the sourced clinical explanation and takeaway, substituting safe
-  plain-English wording where possible, without changing medical meaning.
-- Rotate chapters; exclude reserved or published question IDs, normalized
-  exact stem fingerprints and close lexical variants. Retain earlier history
-  and capture normalized stem text for new reservations. Two externally
-  published stems are seeded; the cardiovascular bank remains excluded
-  because an earlier cardiac post has not been fully reconciled.
-  Unrecorded external posts and semantic paraphrases still require review.
-- The compact final-slide promotion links to free practice and Telegram
-  without unverified numerical claims. The older promotional renderer
-  remains available for historical previews but is not used by the selector.
+The historical 11:00 offline selector retained in the repository uses twenty original checked SVG diagrams: ten from the existing active instrument bank and ten original social-only schematic diagrams in `social_carousel/diagrams/`. Each exact source and asset identity is pinned, with reviewed clinical reference in `additional_image_bank.py`; no new website scoring or claimed historical exam provenance. Inkscape renders only safe local vectors. The historical 22:00 offline selector uses exact reviewed official question paper/final-key evidence: national BHU Nursing Officer 2019 independent adaptations first (social only), followed by named Kerala PSC Staff Nurse adaptations pinned to active source files. It never uses generic recalled questions or invents NORCET attribution. Both reserve their stable IDs and question stems before uploading; each diagram asset blob is stored separately. Monitor IMAGE_RESERVE_LOW and PYQ_RESERVE_LOW below three eligible posts and replenish the reviewed pool before exhaustion; no auto-recycling or fallback to a different content format. Current verified reserve: 37 reviewed adaptations (26 national BHU, 11 state Kerala PSC), 23 Easy and 14 Medium; up to 11 complete 2E1M posts before any historical reservations. Ten-day readiness renders ten verified sets and unit tests exhaust the full reserve.
+
+The historical 14:00 offline selector reserves each `concept_id` in the existing durable `ledger.json` slot before sending media. It never touches MCQ IDs/stems or reuses a reserved concept. `concept_lessons.py` contains 20 reviewed, authoritative-source-linked lessons and original illustrations drawn from approved brand primitives. The 10-day readiness check renders the first ten unused lessons plus promotion, and unit tests render all 100 teaching cards. Monitor `CONCEPT_RESERVE_LOW` when fewer than three unused lessons remain, notify the maintainer/user and add new verified distinct lessons before exhaustion. Exhausted inventory fails closed; never silently recycle a lesson or pass off an unchecked AI topic as verified.
+
 
 ## Offline MCQ generation and replenishment
 
@@ -119,7 +84,7 @@ guidance explicitly identified where relevant), checked on 2026-12-28.
 These are educational originals, not claimed past-paper questions or
 independently clinician-certified material.
 
-The offline reserve needs no external AI model, network calls or paid credentials to
+The code needs no external AI model, network calls or paid credentials to
 compile MCQs. It cannot invent unlimited new clinically reliable facts:
 keep adding distinct source-checked facts, or eligible published bank
 questions, to sustain daily publishing. Fact IDs are immutable and use the
@@ -128,43 +93,11 @@ creates a fresh eligible fact. Source-linked NORCET and other exams keep
 selection priority. Never import a draft simply because it contains a
 reference URL.
 
-## Free-tier Gemini integration and one-time test
-
-Read the Gemini rules in [PUBLISHER_RULES.md](PUBLISHER_RULES.md). The owner
-creates a dedicated Google AI Studio Free-tier project, with no billing or
-paid features, and sets the repository Actions secret `GEMINI_API_KEY`.
-The API key itself cannot prove billing status; the owner must keep the
-project Free. Never add a payment method for this integration.
-
-* Run Actions → **SarkariPe Nursing Instagram carousels** on main with
-  `verify_gemini=true` and all other action flags false. It makes a bounded
-  generation/review request, renders 5 preview cards and writes no Instagram
-  or ledger state. The artifact contains non-secret evidence.
-* After inspecting the successful preview, set repository Actions variable
-  `IG_GEMINI_ENABLED=true` to use Gemini for scheduled posts. Unset/false
-  keeps the existing verified-bank selection. A missing key, quota limit,
-  request, safety, schema, review or render failure falls back to all three
-  verified-bank questions. No network calls in PR checks.
-* For a separately approved immediate publication, dispatch `publish_now=true`
-  with other action flags false, on main. It exercises Gemini even while
-  regular rollout is disabled, falls back if needed, verifies the existing
-  Meta test/identity/quota, uses the next eligible unused slot today, and
-  records the result in the shared ledger. One early test maximum per day.
-  Its slot will not post again at the scheduled time. Existing
-  `publish_test` only completes or verifies the original bootstrap.
-* Gemini drafts fresh source-bounded stems and plain-English explanations
-  from vetted anchors; it does not generate independently verified facts.
-  Stable question IDs, fixed options/keys, source citations, local checks and
-  separate model review protect against unsupported content. No fabricated
-  exam attributions. Track `question_origin` in the ledger; retain the
-  original and new stem hashes. No accuracy percentage or guarantee of
-  semantic deduplication follows from these checks.
-
 ## State, public assets, and failure recovery
 
 A separate orphan branch `sarkaripe-social-publisher-state` records non-secret
 slot, question, evidence and publication IDs and the one-time activation gate.
-The scheduler publishes five
+The scheduler publishes six
 public JPEGs on a short-lived orphan ref under
 `sarkaripe-social-media/YYYY-MM-DD-HH`, then provides their public image URLs to
 Meta. After a confirmed publication it deletes only the temporary ref it
@@ -185,9 +118,7 @@ container and media history and the state branch before manually reconciling
 an ambiguous status. Do not delete the state branch or remove used hashes to
 force a retry. A successful API response records the media ID and attempts
 a verified permalink lookup; a permalink lookup error does not trigger republishing.
-If the test was published but permalink verification failed, dispatch
-`publish_test` again: a new dispatch only checks the existing media ID,
-never sends another post. Scheduling stays gated until verification succeeds.
+A missing or unverified historic bootstrap is a blocker requiring read-only reconciliation, never a new live test. Any newly published slot without verified permalink blocks further publications until safe reconciliation.
 Git push operations never force-push the durable ledger or touch main.
 
 ## Local / CI dry run
@@ -199,10 +130,10 @@ python3 -m unittest discover -s social_carousel -p 'test_*.py' -v
 python3 social_carousel/verify_daily.py
 python3 social_carousel/publisher.py --dry-run --slot 6
 ```
-This creates five portrait JPEGs, caption and evidence in `social-preview/`.
+This creates six portrait JPEGs, caption and evidence in `social-preview/`.
 No network publishing, repository mutation, or secret is needed for a preview.
-The GitHub pull-request job validates the real bank across 50 slots over ten
-consecutive dates, with 150 unique questions and the exact 60/40 Easy/Medium mix.
+The GitHub pull-request job retains historical-format readiness across 50 offline slots over ten
+consecutive dates, with 120 unique practice questions (80 Easy, 40 Medium) and 10 distinct visual concept lessons.
 It also renders every reserve fact as a question/answer pair and every Easy
 fact as an unanswered bonus card.
 
@@ -212,3 +143,9 @@ Official setup references:
 - https://developers.facebook.com/docs/graph-api/reference/shadow-ig-user/content_publishing_limit/
 - https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#onschedule
 
+
+All future lesson and question explanations use short beginner-friendly plain (layman) English sentences; explain unavoidable medical jargon, never use Hinglish, and retain clinical accuracy and source evidence. This applies equally to Reel text/captions and carousel cards/captions.
+
+
+### Gemini rollout (read-only acceptance first)
+The daily Reel workflow may draft original MCQ wording for the 07/20 slots with the optional repository secret `GEMINI_API_KEY` and variable `IG_GEMINI_ENABLED=true`. Use an unbilled free-tier Gemini project. Run the daily Reel workflow manually on main for a no-post preview; confirm its `GEMINI_VERIFIED` log and preview artifact, then enable the variable. The manual job has no Instagram credential or state-write permission. Gemini failures fall back to the same reviewed candidate; AI never creates new answer keys or changes paired source identity. The current three concept-carousel formats and three Reel schedule remain intact.

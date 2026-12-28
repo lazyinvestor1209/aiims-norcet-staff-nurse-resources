@@ -1,0 +1,36 @@
+name: SarkariPe Nursing one-time Reel test
+
+# Historical one-time Reel was already published and verified. Preview only;
+# no live trigger or publishing credentials remain in this workflow.
+on:
+  pull_request:
+    paths:
+      - 'social_carousel/reel*.py'
+      - 'social_carousel/test_reel*.py'
+      - '.github/workflows/sarkaripe-instagram-reel-test.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install free local rendering tools
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape ffmpeg
+      - name: Test owner gate, publication guards and preview renderer without credentials
+        run: |
+          /usr/bin/python3 -m unittest discover -s social_carousel -p 'test_reel*.py' -v
+          /usr/bin/python3 social_carousel/reel_preview.py --output reel-preview
+          /usr/bin/python3 social_carousel/reel_test_publisher.py --verify-preview reel-preview
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sarkaripe-one-time-reel-preview
+          path: reel-preview/
+          retention-days: 2
+

@@ -1158,3 +1158,40 @@ html.studio-react{
 @media(max-width:700px){
  .studio-react :is(#library-filters,#progress-filter-panel,#metrics-filter-panel,.unified-pyq-filters,.insight-filter,.quiz-config) :is(select,input[type=search]){font-size:16px;min-height:44px;max-width:100%}
 }
+
+/* Chapter shortcuts use the same compact accent face as the Library action;
+   reset remains neutral. The clickable boxes are at least 44px everywhere. */
+.studio-react #progress-page #progress-list :is(.progress-chapter-shortcuts>a,.completion-chapter-actions>button.completion-reset){
+ position:relative;isolation:isolate;box-sizing:border-box;
+ display:inline-flex;align-items:center;justify-content:center;min-height:var(--ds-control);min-width:var(--ds-control);
+ width:max-content;max-width:100%;padding:5px 8px;border:1px solid transparent;border-radius:var(--ds-radius);
+ background:transparent;box-shadow:none;font-size:12px;font-weight:650;line-height:1.25;text-decoration:none;transform:none;
+}
+.studio-react #progress-page #progress-list .completion-chapter-actions{box-sizing:border-box;padding-inline:10px}
+.studio-react #progress-page #progress-list .progress-chapter-shortcuts>a{color:var(--ds-on-action)}
+.studio-react #progress-page #progress-list .completion-chapter-actions>button.completion-reset{color:var(--ink)}
+/* Do not set the neutral fill on this :is() selector: its reset branch has
+   higher specificity than a shortcut, which made white shortcut text invisible. */
+.studio-react #progress-page #progress-list :is(.progress-chapter-shortcuts>a,.completion-chapter-actions>button.completion-reset)::before{
+ content:"";position:absolute;inset:var(--ds-button-face-inset) 0;z-index:-1;pointer-events:none;border-width:1px;border-style:solid;border-radius:8px;
+}
+.studio-react #progress-page #progress-list .completion-chapter-actions .progress-chapter-shortcuts>a::before{background:var(--ds-action);border-color:var(--ds-action-border,var(--ds-action))}
+.studio-react #progress-page #progress-list .completion-chapter-actions>button.completion-reset::before{background:var(--paper);border-color:var(--line)}
+.studio-react #progress-page #progress-list :is(.progress-chapter-shortcuts>a,.completion-chapter-actions>button.completion-reset):is(:hover,:active){background:transparent;border-color:transparent;transform:none}
+.studio-react #progress-page #progress-list .progress-chapter-shortcuts>a:is(:hover,:active){color:var(--ds-on-action)}
+@media(hover:hover) and (pointer:fine){
+ .studio-react #progress-page #progress-list .completion-chapter-actions .progress-chapter-shortcuts>a:hover::before{background:var(--ds-action-hover);border-color:var(--ds-action-hover)}
+ .studio-react #progress-page #progress-list .completion-chapter-actions>button.completion-reset:hover::before{background:var(--ds-action-subtle);border-color:var(--ds-action-border,var(--ds-action))}
+}
+.studio-react #progress-page #progress-list :is(.progress-chapter-shortcuts>a,.completion-chapter-actions>button.completion-reset):focus-visible{outline:2px solid var(--ds-focus);outline-offset:2px}
+@media(prefers-reduced-motion:no-preference){
+ .studio-react #progress-page #progress-list :is(.progress-chapter-shortcuts>a,.completion-chapter-actions>button.completion-reset)::before{transition:background-color var(--ds-transition),border-color var(--ds-transition)}
+}
+@media(forced-colors:active){
+ .studio-react #progress-page #progress-list :is(.progress-chapter-shortcuts>a,.completion-chapter-actions>button.completion-reset){color:ButtonText;background:ButtonFace;border-color:ButtonBorder}
+ .studio-react #progress-page #progress-list :is(.progress-chapter-shortcuts>a,.completion-chapter-actions>button.completion-reset)::before{display:none}
+}
+/* Preserve the 12-month data and bars; display compact cards on wider screens. */
+@media(min-width:1050px){
+ .studio-react #metrics .history-months{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;grid-auto-flow:row;gap:.45rem}
+}

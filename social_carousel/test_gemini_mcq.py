@@ -1,136 +1,108 @@
-"""Offline regression tests. No API calls or secret access."""
-import datetime as dt
+"""Offline Gemini security, reviewed output and fallback checks."""
 import json
 import unittest
 from dataclasses import replace
-from unittest.mock import Mock, patch
+from unittest.mock import Mock,patch
 from urllib.error import HTTPError
-from gemini_mcq import (Gemini, Rejected, Unavailable, generate_batch, PRIMARY,
-                        LITE, LITE_REVIEW, CHECKS, GEN_SCHEMA)
-from question_bank import Question, fingerprint, normalized_stem
-from publisher import (choose_with_gemini, fresh_state, remember_questions,
-                       immediate_slot_for, difficulty_plan, TZ)
+from gemini_mcq import (Gemini,Rejected,Unavailable,generate_batch,PRIMARY,LITE,LITE_REVIEW,CHECKS,GEN_SCHEMA,bound_to_source)
+from question_bank import Question
+from publisher import fresh_state
+import daily_reel_publisher as p
 
-
-def anchors():
-    return [Question(str(i), f"Which sample object is used for fixture {i}?",
-                     ("Alpha","Beta","Gamma","Delta"), "A",
-                     "The first item is the designated fixture answer.",
-                     f"Fixture hint {i}", "Mock exam", "Mock exam", "Test",
-                     ("https://example.gov/test",), "Chapters/Test/fixture.md", d)
-            for i,d in enumerate(difficulty_plan(dt.date(2026,12,28),6),1)]
-
-
-def drafts():
-    stems=["What is the example item identified by this exercise?",
-           "Which choice belongs to the sample practice activity?",
-           "What object does the demonstration select?"]
-    return [{"index":i,"stem":s,"explanation":"The example selects the first item as its answer."}
-            for i,s in enumerate(stems,1)]
-
-
-def reviews():
-    return [{"index":i,"answer":"A",**{k:True for k in CHECKS}} for i in range(1,4)]
-
+Q=Question("fact:fixture","Which sample object is used in the fixture?",
+           ("Alpha","Beta","Gamma","Delta"),"A",
+           "The first item is the designated fixture answer.",
+           "Fixture hint","NORCET-style practice","NORCET-style practice","Test",
+           ("https://www.cdc.gov/fixture",),"social_carousel/verified_facts.tsv","Easy")
+D=[{"index":1,"stem":"What object does this example select?",
+    "explanation":"The example selects the first item as its answer."}]
+R=[{"index":1,"answer":"A",**{k:True for k in CHECKS}}]
 
 class GeminiTests(unittest.TestCase):
-    def draft(self,client,duplicate=lambda s:False):
-        return generate_batch(client,anchors(),lambda q,s:[],duplicate)
+    def generate(self,client,duplicate=lambda s:False):
+        return generate_batch(client,[Q],lambda q,s:[],duplicate)
 
-    def test_reviews_complete_batch_and_preserves_source_key(self):
-        client=Mock()
-        client.call.side_effect=[drafts(),reviews()]
-        generated,model,reviewer=self.draft(client)
+    def test_review_and_immutable_source(self):
+        client=Mock();client.call.side_effect=[D,R]
+        drafted,model,reviewer=self.generate(client)
         self.assertEqual((model,reviewer),(PRIMARY,LITE))
         self.assertEqual(client.call.call_count,2)
-        for new,old in zip(generated,anchors()):
-            self.assertNotEqual(new.stem,old.stem)
-            self.assertEqual((new.id,new.options,new.letter,new.evidence,new.path,new.difficulty),
-                             (old.id,old.options,old.letter,old.evidence,old.path,old.difficulty))
-            self.assertEqual(new.label,"NORCET-style practice")
-        ledger=fresh_state()
-        remember_questions(ledger,generated,anchors())
-        for q in anchors()+generated:
-            self.assertIn(q.stem_hash,ledger["used_stems"])
-            self.assertIn(normalized_stem(q.stem),ledger["used_stem_texts"])
+        self.assertTrue(bound_to_source(Q,drafted[0]))
+        self.assertFalse(bound_to_source(Q,replace(drafted[0],letter="B")))
+        self.assertFalse(bound_to_source(Q,replace(drafted[0],evidence=())))
+        self.assertEqual(client.call.call_args_list[0].args[3]["maxItems"],1)
 
-    def test_transient_primary_failure_bounded_lite_fallback(self):
-        client=Mock()
-        client.call.side_effect=[Unavailable("quota",True), drafts(),reviews()]
-        _,model,reviewer=self.draft(client)
+    def test_transient_fallback_once(self):
+        client=Mock();client.call.side_effect=[Unavailable("quota",True),D,R]
+        _,model,reviewer=self.generate(client)
         self.assertEqual((model,reviewer),(LITE,LITE_REVIEW))
         self.assertEqual([c.args[0] for c in client.call.call_args_list],[PRIMARY,LITE,LITE_REVIEW])
 
-    def test_auth_failure_no_retry(self):
-        client=Mock()
-        client.call.side_effect=Unavailable("permission")
-        with self.assertRaises(Rejected): self.draft(client)
+    def test_no_retry_auth(self):
+        client=Mock();client.call.side_effect=Unavailable("permission")
+        with self.assertRaises(Rejected):self.generate(client)
         self.assertEqual(client.call.call_count,1)
 
-    def test_every_invalid_batch_rejected(self):
-        cases=[drafts()[:2],
-               [dict(drafts()[0],index=2),*drafts()[1:]],
-               [dict(drafts()[0],stem=anchors()[0].stem),*drafts()[1:]],
-               [dict(drafts()[0],stem="Which item is found in 999 cases?"),*drafts()[1:]],
-               [dict(drafts()[0],stem="Which option Alpha is correct here?"),*drafts()[1:]],
-               [dict(drafts()[0],stem="Which source <script> is used here?"),*drafts()[1:]],
-               [dict(drafts()[0],explanation="The example needs 100 additional units."),*drafts()[1:]]]
-        for payload in cases:
-            client=Mock()
-            client.call.return_value=payload
-            with self.subTest(payload=payload),self.assertRaises(Rejected): self.draft(client)
+    def test_invalid_or_duplicate_rejected(self):
+        for value in ([],[dict(D[0],index=2)],[dict(D[0],stem=Q.stem)],
+                      [dict(D[0],stem="Which item is found in 999 cases?")],
+                      [dict(D[0],stem="Which option Alpha is correct?")],
+                      [dict(D[0],stem="Which item <script> is correct?")],
+                      [dict(D[0],explanation="The example needs 100 additional units.")]):
+            client=Mock();client.call.return_value=value
+            with self.subTest(value=value),self.assertRaises(Rejected):self.generate(client)
             self.assertEqual(client.call.call_count,1)
-        for payload in ([dict(reviews()[0],answer="B"),*reviews()[1:]],
-                        [dict(reviews()[0],supported=False),*reviews()[1:]],
-                        [dict(reviews()[0],supported="true"),*reviews()[1:]]):
-            client=Mock()
-            client.call.side_effect=[drafts(),payload]
-            with self.assertRaises(Rejected): self.draft(client)
+        for value in ([dict(R[0],answer="B")],[dict(R[0],supported=False)],[dict(R[0],supported="true")]):
+            client=Mock();client.call.side_effect=[D,value]
+            with self.subTest(value=value),self.assertRaises(Rejected):self.generate(client)
+        client=Mock();client.call.return_value=D
+        with self.assertRaises(Rejected):self.generate(client,lambda s:True)
 
-    def test_duplicate_rejected_before_review(self):
-        client=Mock()
-        client.call.return_value=drafts()
-        with self.assertRaises(Rejected): self.draft(client,lambda s:True)
-        self.assertEqual(client.call.call_count,1)
-
-    def test_api_key_only_header_and_bounded_request(self):
-        api=Gemini("fake-api-key")
-        response=Mock()
-        response.read.return_value=json.dumps({"candidates":[{"finishReason":"STOP",
-                "content":{"parts":[{"text":json.dumps(drafts())}]}}]}).encode()
+    def test_api_header_bound(self):
+        api=Gemini("fake-key");response=Mock()
+        response.read.return_value=json.dumps({"candidates":[{"finishReason":"STOP","content":{"parts":[{"text":json.dumps(D)}]}}]}).encode()
         with patch.object(api.opener,"open") as op:
             op.return_value.__enter__.return_value=response
-            self.assertEqual(api.call(PRIMARY,"prompt",[],GEN_SCHEMA),drafts())
+            self.assertEqual(api.call(PRIMARY,"prompt",[],GEN_SCHEMA),D)
             req=op.call_args.args[0]
-            self.assertNotIn("fake-api-key",req.full_url)
-            self.assertEqual(req.get_header("X-goog-api-key"),"fake-api-key")
-            body=json.loads(req.data)
-            self.assertNotIn("tools",body)
-            self.assertNotIn("fake-api-key",str(body))
+            self.assertNotIn("fake-key",req.full_url)
+            self.assertEqual(req.get_header("X-goog-api-key"),"fake-key")
+            self.assertNotIn("tools",json.loads(req.data))
         with patch.object(api.opener,"open",side_effect=HTTPError("https://example.invalid",429,"secret",{},None)):
-            with self.assertRaisesRegex(Unavailable,"Gemini HTTP 429"): api.call(PRIMARY,"prompt",[],GEN_SCHEMA)
-        with self.assertRaises(Rejected): api.call("paid-unknown-model","prompt",[],GEN_SCHEMA)
+            with self.assertRaisesRegex(Unavailable,"Gemini HTTP 429"):api.call(PRIMARY,"prompt",[],GEN_SCHEMA)
 
-    def test_missing_key_and_validation_error_fall_back_whole_batch(self):
-        q=anchors(); images=["1","2","3","4","5"]
-        with patch("publisher.choose",return_value=(q,images)),patch("publisher.generate_batch",side_effect=Rejected("invalid")):
-            for key in ("","fake"):
-                chosen,rendered,data=choose_with_gemini(q,fresh_state(),6,dt.date(2026,12,28),key,True)
-                self.assertEqual((chosen,rendered),(q,images))
-                self.assertEqual(data["origin"],"verified-bank")
-            with self.assertRaises(RuntimeError):
-                choose_with_gemini(q,fresh_state(),6,dt.date(2026,12,28),"fake",True,True)
+    @patch.dict("os.environ",{"IG_GEMINI_ENABLED":"true","GEMINI_API_KEY":"fixture"})
+    def test_scheduled_fallback_and_required_failure(self):
+        with patch("gemini_mcq.generate_batch",side_effect=Rejected("invalid")):
+            draft,meta=p.gemini_draft(Q,fresh_state(),[Q])
+            self.assertIsNone(draft);self.assertEqual(meta["origin"],"verified-bank")
+            with self.assertRaises(RuntimeError):p.gemini_draft(Q,fresh_state(),[Q],required=True)
 
-    def test_immediate_slot_uses_only_unused_slot_and_is_idempotent(self):
-        now=dt.datetime(2026,12,28,7,5,tzinfo=TZ)
-        ledger=fresh_state()
-        ledger["slots"]["2026-12-28-06"]={"status":"published"}
-        self.assertEqual(immediate_slot_for(now,ledger),("2026-12-28-10",10))
-        ledger["slots"]["2026-12-28-10"]={"status":"published","manual_test":True}
-        with self.assertRaises(RuntimeError): immediate_slot_for(now,ledger)
-        with self.assertRaises(RuntimeError):
-            immediate_slot_for(dt.datetime(2026,12,29,23,0,tzinfo=TZ),ledger)
+    @patch.dict("os.environ",{"IG_GEMINI_ENABLED":"true","GEMINI_API_KEY":"fixture"})
+    def test_live_draft_keeps_reel_layout_and_source(self):
+        with patch("gemini_mcq.Gemini") as api,patch("daily_reel_preview.question_frame") as question_frame,patch("daily_reel_preview.answer_frame") as answer_frame,patch("daily_reel_preview.design.background",return_value=object()):
+            api.return_value.call.side_effect=[D,R]
+            draft,meta=p.gemini_draft(Q,fresh_state(),[Q])
+            self.assertTrue(bound_to_source(Q,draft))
+            self.assertEqual(meta["origin"],"gemini-reviewed")
+            self.assertEqual(meta["source_stem_hash"],Q.stem_hash)
+            self.assertEqual(question_frame.call_args.args[1],draft)
+            self.assertEqual(answer_frame.call_args.args[1],draft)
+            self.assertEqual(api.return_value.call.call_count,2)
 
+    @patch.dict("os.environ",{"IG_GEMINI_ENABLED":"true","GEMINI_API_KEY":"fixture"})
+    def test_layout_overflow_falls_back_without_sending_again(self):
+        with patch("gemini_mcq.Gemini") as api,patch("daily_reel_preview.question_frame",side_effect=ValueError("overflow")),patch("daily_reel_preview.design.background",return_value=object()):
+            api.return_value.call.side_effect=[D,R]
+            draft,meta=p.gemini_draft(Q,fresh_state(),[Q])
+            self.assertIsNone(draft)
+            self.assertEqual(meta["origin"],"verified-bank")
+            self.assertEqual(api.return_value.call.call_count,2)
 
-if __name__=="__main__":
-    unittest.main()
+    @patch.dict("os.environ",{"IG_GEMINI_ENABLED":"false"})
+    def test_disabled_has_no_api_call(self):
+        with patch("gemini_mcq.Gemini") as api:
+            draft,meta=p.gemini_draft(Q,fresh_state(),[Q])
+            self.assertEqual(meta["reason"],"disabled");self.assertIsNone(draft);api.assert_not_called()
+
+if __name__=="__main__":unittest.main()

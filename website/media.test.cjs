@@ -46,3 +46,10 @@ assert.equal(studyDocumentPath({path:'Chapters/Test//foo.md'}),null);
 assert.equal(studyDocumentPath({path:'Chapters/Test/A, B.md'}),'Chapters/Test/A, B.md');
 assert.equal(studyDocumentPath({path:'Chapters/Test/a%2Fb.md'}),null);
 console.log('Extensionless chapter folder and safe study destination tests passed.');
+
+// Only exact reviewed local pilot paths reserve dimensions. External lookalikes and other files do not.
+const {pilotImageDimensions}=require('./media.js');
+const pilotBase='Chapters/Perioperative-Nursing/MCQs/Image-Based-Surgical-Instrument-Recognition-10-MCQs.md';
+for(let i=1;i<=10;i++)assert.deepEqual(pilotImageDimensions(resolveResource('../Assets/ibq-pilot-'+String(i).padStart(3,'0')+'.svg',pilotBase)),[640,300]);
+for(const input of ['../Assets/ibq-pilot-011.svg','../Assets/ibq-pilot-000.svg','../Assets/other.svg','https://example.com/Chapters/Perioperative-Nursing/Assets/ibq-pilot-001.svg','/Chapters/Respiratory-System/Assets/ibq-pilot-001.svg'])assert.equal(pilotImageDimensions(resolveResource(input,pilotBase)),null);
+console.log('Reviewed pilot image dimension scope tests passed.');

@@ -1,0 +1,107 @@
+name: SarkariPe Nursing daily Reels
+
+# 07:00 paired MCQ, 20:00 MCQ, 22:00 animated concept Asia/Kolkata.
+# Independent of the three educational carousels. Same shared publication lock.
+on:
+  schedule:
+    - cron: '30 1 * * *'
+    - cron: '30 14 * * *'
+    - cron: '30 16 * * *'
+  issue_comment:
+    types: [created]
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'social_carousel/**'
+      - '.github/workflows/sarkaripe-instagram-daily-reels.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install free local rendering tools
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape ffmpeg
+      - name: Verify daily schedule, recovery and fresh source without credentials
+        run: |
+          /usr/bin/python3 -m unittest discover -s social_carousel -p 'test_daily_reel*.py' -v
+          preview_day=$(/usr/bin/python3 -c 'import datetime as d; from zoneinfo import ZoneInfo; print(max(d.date(2026,12,29),d.datetime.now(ZoneInfo("Asia/Kolkata")).date()).isoformat())')
+          /usr/bin/python3 social_carousel/daily_reel_publisher.py --date "$preview_day" --preview-all daily-reel-preview
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sarkaripe-daily-reel-preview
+          path: daily-reel-preview/
+          retention-days: 2
+
+  verify-gemini:
+    # Manual read-only API verification, main only; cannot access Instagram.
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install free rendering tools
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape ffmpeg
+      - name: Verify live Gemini and render approved Reel template without account access
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: /usr/bin/python3 social_carousel/daily_reel_publisher.py --verify-gemini gemini-preview
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sarkaripe-gemini-preview
+          path: gemini-preview/
+          retention-days: 2
+
+  nominal-gate:
+    if: github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || (github.event_name == 'issue_comment' && github.event.issue.number == 820 && github.event.issue.locked && !github.event.issue.pull_request && github.event.sender.id == 360935507 && github.event.comment.user.id == 360935507 && github.event.comment.author_association == 'OWNER'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      contents: read
+    outputs:
+      authorized: ${{ steps.event.outputs.authorized }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify exact daily schedule or locked owner recovery without credentials
+        id: event
+        run: /usr/bin/python3 social_carousel/daily_reel_event.py
+
+  publish:
+    needs: nominal-gate
+    if: (github.event_name == 'schedule' || github.event_name == 'issue_comment') && github.ref == 'refs/heads/main' && needs.nominal-gate.result == 'success' && needs.nominal-gate.outputs.authorized == 'true' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true') && (vars.IG_REEL_PUBLISH_ENABLED == '' || vars.IG_REEL_PUBLISH_ENABLED == 'true')
+    concurrency:
+      group: sarkaripe-instagram-publisher
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Install free local rendering tools
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape ffmpeg
+      - name: Publish exactly one fresh Reel for the authorized nominal day
+        env:
+          IG_PUBLISH_ENABLED: ${{ vars.IG_PUBLISH_ENABLED }}
+          IG_REEL_PUBLISH_ENABLED: ${{ vars.IG_REEL_PUBLISH_ENABLED }}
+          IG_API_VERSION: ${{ vars.IG_API_VERSION }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_GEMINI_ENABLED: ${{ vars.IG_GEMINI_ENABLED }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: /usr/bin/python3 social_carousel/daily_reel_publisher.py

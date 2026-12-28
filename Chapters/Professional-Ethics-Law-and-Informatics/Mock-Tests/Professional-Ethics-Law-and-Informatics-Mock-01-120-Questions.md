@@ -17,14 +17,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Publish the dataset and evaluate linkage only after disclosure
 - **D.** Assess linkage risk with the planned audience and release environment, then modify or restrict access if needed
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Assess linkage risk with the planned audience and release environment, then modify or restrict access if needed**
 
-- **A.** Galat: Encryption transmission or storage protect kar sakti hai, everyone decrypt kar sake to released data disclosure risk remains.
-- **B.** Galat: Direct identifiers delete karne ke baad bhi indirect linkage possible hai.
-- **C.** Galat: After-release review harm prevent karne ke liye too late ho sakti hai.
-- **D.** Sahi: Uniqueness with external reference data potential re-identification indicate karti hai. Audience, data access and contextual risk ko pre-release assess karna chahiye.
+- **A.** Incorrect: Encryption may protect data during storage or transmission, but disclosure risk remains when everyone receiving the data can decrypt it.
+- **B.** Incorrect: Removing direct identifiers does not eliminate the possibility of linkage through indirect attributes.
+- **C.** Incorrect: Reviewing only after release may be too late to prevent harm.
+- **D.** Correct: Unique combinations of attributes linked to external reference data can indicate re-identification risk. Assess the audience, access arrangements and context before release.
 
 **Exam clue / memory trick:** Privacy assessment must consider linkability and audience.
 
@@ -43,14 +43,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Give each control an associated clear and programmatically available label
 - **D.** Make every field contain identical placeholder instructions
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Give each control an associated clear and programmatically available label**
 
-- **A.** Galat: Controls hide karne se form inaccessible ho jata hai.
-- **B.** Galat: Shape se required information type reliably samajh nahi aata.
-- **C.** Sahi: Associated label field ka purpose assistive technology and visual users ko communicate karne mein help karta hai.
-- **D.** Galat: Identical placeholder se individual field ka purpose identify nahi hota.
+- **A.** Incorrect: Hiding controls from assistive technology makes the form inaccessible.
+- **B.** Incorrect: Shape alone does not reliably communicate what information is required.
+- **C.** Correct: An associated label helps communicate the field's purpose to people using assistive technology and to visual users.
+- **D.** Incorrect: Identical placeholders do not identify each field's individual purpose.
 
 **Exam clue / memory trick:** Every input needs an understandable accessible label.
 
@@ -69,14 +69,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Publish each exact category because names were removed
 - **D.** Add personal identifiers for transparency
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Review small-cell disclosure risk and apply suitable suppression or aggregation**
 
-- **A.** Galat: Font change actual data disclosure ko alter nahi karta.
-- **B.** Sahi: Rare category combination individual ko reveal kar sakti hai. Suppression ya coarser aggregation approved disclosure review ke through risk reduce kar sakti hai.
-- **C.** Galat: Names remove karne se rare attributes ka linkage risk eliminate nahi hota.
-- **D.** Galat: Personal identifiers add karna privacy harm badha sakta hai.
+- **A.** Incorrect: Changing a font does not alter disclosure of the underlying data.
+- **B.** Correct: A rare combination of categories may identify a person. Appropriate suppression or broader aggregation, following an approved disclosure review, can reduce that risk.
+- **C.** Incorrect: Removing names does not eliminate linkage risks associated with rare attributes.
+- **D.** Incorrect: Adding personal identifiers may increase privacy harm.
 
 **Exam clue / memory trick:** Small cells can reveal identities even without names.
 
@@ -95,14 +95,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Economic depreciation
 - **D.** Deontology
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Deontology**
 
-- **A.** Galat: Normalization database structure improve karta hai.
-- **B.** Galat: Statistical inference data se population-related conclusion assess karta hai.
-- **C.** Galat: Depreciation asset value accounting concept hai.
-- **D.** Sahi: Deontology rule, duty and obligation ko ethical evaluation mein central rakhta hai.
+- **A.** Incorrect: Normalization concerns improving database structure.
+- **B.** Incorrect: Statistical inference uses data to assess conclusions about a population.
+- **C.** Incorrect: Depreciation concerns changes in asset value in accounting.
+- **D.** Correct: Deontology places duties, rules and obligations at the center of ethical evaluation.
 
 **Exam clue / memory trick:** Duty-centered reasoning = deontology.
 
@@ -121,16 +121,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Ignore it because individual staff followed the policy
 - **D.** Change policy privately without authorization or documentation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Raise the concern through appropriate safety and governance channels with factual evidence**
 
-- **A.** Sahi: Unsafe policy bhi harm cause kar sakti hai. Evidence-based escalation se authorized correction possible hota hai.
-- **B.** Galat: Public identifiable details share karna confidentiality breach ho sakta hai.
-- **C.** Galat: Policy follow karne se uski safety automatically prove nahi hoti.
-- **D.** Galat: Undocumented private change inconsistent practice create kar sakta hai.
+- **A.** Correct: Unsafe policies can cause harm even when individuals follow them. Evidence-based escalation supports authorized action to correct the problem.
+- **B.** Incorrect: Publicly disclosing identifiable patient details may breach confidentiality.
+- **C.** Incorrect: Following a policy does not automatically establish its safety.
+- **D.** Incorrect: Private undocumented changes may produce inconsistent practice.
 
-**Exam clue / memory trick:** System-level unsafe policy bhi speak-up concern hai.
+**Exam clue / memory trick:** An unsafe policy is also a system-level reason to speak up.
 
 **Clinical or academic reference:** [Direct source](https://www.icn.ch/sites/default/files/2024-12/ICN_Code-of-Ethics_EN_Web.pdf) (original practice, not historical provenance).
 
@@ -147,16 +147,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Share the identifiable result with the entire training class if it is interesting
 - **D.** Restrict routine use to the authorized care purpose and do not use it for the optional training
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Restrict routine use to the authorized care purpose and do not use it for the optional training**
 
-- **A.** Galat: Ek care consent unlimited secondary uses authorize nahi karta.
-- **B.** Galat: Test complete hone se patient ki stated information-use preference automatically khatam nahi hoti.
-- **C.** Galat: Identifiable sharing privacy aur consent boundaries violate karta hai.
-- **D.** Sahi: Care permission specific purpose ke liye hai. Genetic result sensitive hai aur optional training ke liye permission infer nahi karna chahiye.
+- **A.** Incorrect: Consent for a particular care purpose does not authorize unlimited secondary use.
+- **B.** Incorrect: Completing a test does not automatically remove the patient's stated limits on information use.
+- **C.** Incorrect: Sharing identifiable information beyond authorized purposes violates privacy and consent boundaries.
+- **D.** Correct: Care permission is limited to the specific purpose. Genetic results are sensitive, and permission for optional training must not be inferred.
 
-**Exam clue / memory trick:** Consent ka purpose aur scope identify karo.
+**Exam clue / memory trick:** Identify the purpose and scope of consent.
 
 **Clinical or academic reference:** [Direct source](https://www.icn.ch/sites/default/files/2024-12/ICN_Code-of-Ethics_EN_Web.pdf) (original practice, not historical provenance).
 
@@ -173,14 +173,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Elimination of professional judgement
 - **D.** Exclusive access for one group
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Inclusiveness and equity**
 
-- **A.** Galat: Secondary data use consent and legal context ke bina justified nahi.
-- **B.** Sahi: Inclusiveness aur equity AI benefits aur access mein unjust barriers avoid karne par focus karte hain.
-- **C.** Galat: Professional judgement remove karna equity measure nahi hai.
-- **D.** Galat: Exclusive access inequity badha sakta hai.
+- **A.** Incorrect: Secondary use of data requires consideration of consent and applicable legal context.
+- **B.** Correct: Inclusiveness and equity focus on avoiding unfair barriers to access and to the benefits of AI.
+- **C.** Incorrect: Removing professional judgment is not a measure of equity.
+- **D.** Incorrect: Restricting access to one group may increase inequity.
 
 **Exam clue / memory trick:** Ask whether benefits are distributed fairly.
 
@@ -199,16 +199,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Require the patient to reproduce every investigation from memory
 - **D.** Facilitate authorized transfer of usable medical records
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Facilitate authorized transfer of usable medical records**
 
-- **A.** Galat: Appointment reminder clinical findings nahi deta.
-- **B.** Galat: Second opinion ko rokne ke liye record deny karna patient rights ko undermine karta hai.
-- **C.** Galat: Memory se full medical history reliably recreate nahi hoti.
-- **D.** Sahi: Authorized record transfer se next team ko accurate care information milti hai aur unnecessary repeat work kam ho sakta hai.
+- **A.** Incorrect: An appointment reminder does not contain the clinical findings needed for a second opinion.
+- **B.** Incorrect: Denying records to discourage second opinions undermines patient rights.
+- **C.** Incorrect: Memory cannot reliably reconstruct a complete medical history.
+- **D.** Correct: Authorized record transfer provides the next care team with accurate information and may reduce unnecessary repeated work.
 
-**Exam clue / memory trick:** Second opinion ke liye usable record access.
+**Exam clue / memory trick:** Access to usable records supports a second opinion.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/publications/i/item/9789240093249) (original practice, not historical provenance).
 
@@ -225,16 +225,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Give a guarantee about the clinical outcome instead
 - **D.** Say that patients may not ask about professional qualifications
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Provide or facilitate accurate information about the care team and relevant credentials**
 
-- **A.** Sahi: Care team aur credentials ki relevant information patient ko informed aur safe participation mein help karti hai.
-- **B.** Galat: Attendance record professional qualification ka substitute nahi hai.
-- **C.** Galat: Outcome guarantee qualification question ka answer nahi aur misleading ho sakti hai.
-- **D.** Galat: Patient ko care provider ke baare mein relevant information poochne ka right hai.
+- **A.** Correct: Relevant information about the care team and their credentials supports informed, safe patient participation.
+- **B.** Incorrect: An attendance record does not establish professional qualifications.
+- **C.** Incorrect: Guaranteeing an outcome does not answer the question about qualifications and may mislead the patient.
+- **D.** Incorrect: Patients are entitled to relevant information about who provides their care.
 
-**Exam clue / memory trick:** Care team ki identity aur competence transparency.
+**Exam clue / memory trick:** Be transparent about care-team identity and competence.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/publications/i/item/9789240093249) (original practice, not historical provenance).
 
@@ -251,14 +251,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Only the percentage of nonzero entries, irrespective of whether zero is valid
 - **D.** 0%, because at least one required field is missing
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. 90%, counting valid zero as a completed entry**
 
-- **A.** Sahi: 54 of 60 reports mein required field filled hai. 54/60 x100 =90%. Valid zero is data, not a blank.
-- **B.** Galat: Report submission complete hona each required field complete hone ke equal nahi.
-- **C.** Galat: Nonzero-only calculation valid no-event reports incorrectly exclude karegi.
-- **D.** Galat: Missing fields 6 hain, not all 60.
+- **A.** Correct: The required field is completed in 54 of 60 submitted reports. 54 ÷ 60 × 100 = 90%. A valid zero is data, not a missing entry.
+- **B.** Incorrect: Submission of all reports does not mean every required field is complete.
+- **C.** Incorrect: Counting only nonzero entries incorrectly excludes valid no-event reports.
+- **D.** Incorrect: Six reports have missing fields, not all 60.
 
 **Exam clue / memory trick:** Report completeness and indicator completeness are distinct.
 
@@ -277,14 +277,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Commercial popularity and advertising reach
 - **D.** Visual colour, font size and screen animation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Completeness, accuracy and consistency**
 
-- **A.** Galat: Fast retrieval wrong or inconsistent data ko safe nahi banata.
-- **B.** Sahi: Section 8(3) decision-affecting ya other fiduciary disclosure data mein completeness accuracy consistency specify karta hai.
-- **C.** Galat: Advertising metrics data correctness nahi measure karte.
-- **D.** Galat: Display aesthetics substantive data quality ka substitute nahi hai.
+- **A.** Incorrect: Fast retrieval does not make incorrect or inconsistent data safe.
+- **B.** Correct: The enacted section 8(3) specifies completeness, accuracy and consistency for data used in decisions affecting individuals or disclosed to another Data Fiduciary.
+- **C.** Incorrect: Advertising metrics do not measure data correctness.
+- **D.** Incorrect: Display appearance does not replace substantive data quality.
 
 **Exam clue / memory trick:** Decision-affecting data needs substantive quality.
 
@@ -303,14 +303,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Personal contact details of all previous patients
 - **D.** The rates for types of services and available facilities
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. The rates for types of services and available facilities**
 
-- **A.** Galat: Visiting relatives ki salaries hospital charges se related nahi.
-- **B.** Galat: Staff appraisal patient service charges ka information nahi hai.
-- **C.** Galat: Previous patients ke contacts private hain aur billing transparency se unrelated hain.
-- **D.** Sahi: Charter service rates aur facilities ka conspicuous display specify karta hai, taaki patient cost information access kar sake.
+- **A.** Incorrect: The salaries of relatives are unrelated to hospital service charges.
+- **B.** Incorrect: Staff performance appraisals are not information about charges for services.
+- **C.** Incorrect: Previous patients' contact details are private and unrelated to billing transparency.
+- **D.** Correct: The charter specifies conspicuous display of service rates and available facilities so patients can access cost information.
 
 **Exam clue / memory trick:** Patients are entitled to transparent service rates.
 
@@ -329,16 +329,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Employment in a hospital accounts office
 - **D.** Membership in a general patient support group
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Formally recognized advanced education and specialty competence**
 
-- **A.** Galat: Short orientation formal advanced qualification ka substitute nahi.
-- **B.** Sahi: Act ki definition advanced recognized nursing qualification aur specialty-level clinical competency ko specify karti hai.
-- **C.** Galat: Accounts office employment NP clinical scope establish nahi karta.
-- **D.** Galat: Support group membership professional clinical competence establish nahi karta.
+- **A.** Incorrect: A short orientation does not replace a formally recognized advanced qualification.
+- **B.** Correct: The enacted law defines the role through recognized advanced nursing education and training, appropriate qualification and licensing, and specialty-level clinical competence.
+- **C.** Incorrect: Employment in hospital accounts does not establish a nurse practitioner's clinical scope.
+- **D.** Incorrect: Support group membership does not establish professional clinical competence.
 
-**Exam clue / memory trick:** Definition mein advanced education plus speciality scope identify karo.
+**Exam clue / memory trick:** Look for recognized advanced education and specialty-level competence in the definition.
 
 **Clinical or academic reference:** [Direct source](https://upload.indiacode.nic.in/view-casepdf?id=AC_CEN_12_13_00025_202326_1710407531189&type=act) (original practice, not historical provenance).
 
@@ -355,14 +355,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** An office using online procedures for its proceedings
 - **D.** A website that publishes only general health news
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. An office using online procedures for its proceedings**
 
-- **A.** Galat: Sirf computers stock karne se online proceedings establish nahi hoti.
-- **B.** Galat: Digital thermometer use statutory digital office ko define nahi karta.
-- **C.** Sahi: Digital office ka definition proceedings ko online mode mein receipt se disposal tak conduct karne ki arrangement se related hai.
-- **D.** Galat: News website proceedings mechanism nahi hai.
+- **A.** Incorrect: Stocking computers alone does not establish online proceedings.
+- **B.** Incorrect: Using digital thermometers does not meet the statutory definition.
+- **C.** Correct: The definition concerns arrangements for conducting proceedings online from receipt to disposal.
+- **D.** Incorrect: A health news site is not a mechanism for conducting proceedings.
 
 **Exam clue / memory trick:** Digital office is about online proceedings, not equipment ownership.
 
@@ -381,14 +381,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** A common dependency may cause both links to fail together
 - **D.** The risk is limited only to screen colour
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. A common dependency may cause both links to fail together**
 
-- **A.** Galat: Passwords access control se related hain, network availability se nahi.
-- **B.** Galat: Separate labels independent physical pathways prove nahi karte.
-- **C.** Sahi: Shared dependency se ek physical failure dono nominally redundant links ko interrupt kar sakta hai. Actual independence assess karna important hai.
-- **D.** Galat: Colour display ka shared infrastructure failure se relation nahi.
+- **A.** Incorrect: Passwords concern access control rather than network availability.
+- **B.** Incorrect: Separate labels do not demonstrate physically independent pathways.
+- **C.** Correct: A shared dependency can cause both nominally redundant links to fail when a single physical point fails. Assess whether paths are genuinely independent.
+- **D.** Incorrect: Screen color has no bearing on the shared infrastructure failure.
 
 **Exam clue / memory trick:** Redundancy should address shared failure points.
 
@@ -407,14 +407,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** The manufacturer of the patient's phone by default
 - **D.** An unrelated healthcare provider
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. The hospital acting as Data Fiduciary**
 
-- **A.** Sahi: Section 6(10) mein consent-based processing justify karne ka specified proof burden Data Fiduciary par hai.
-- **B.** Galat: Patient ko har case mein hospital ke notice and consent prove karne ka statutory burden nahi diya gaya.
-- **C.** Galat: Phone manufacturer ka device role is proceeding ka proof burden establish nahi karta.
-- **D.** Galat: Unrelated provider processing responsibility assume nahi karta.
+- **A.** Correct: Under the enacted section 6(10), the Data Fiduciary carries the specified burden of proving compliant notice and consent when asserting consent-based processing.
+- **B.** Incorrect: The provision does not place the burden of proving the hospital's notice and consent on the patient in every case.
+- **C.** Incorrect: Manufacturing the patient's phone does not establish a proof obligation in this proceeding.
+- **D.** Incorrect: An unrelated provider does not assume responsibility for the hospital's processing.
 
 **Exam clue / memory trick:** Consent proof duty processing decision maker se linked.
 
@@ -433,14 +433,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Overwrite the raw input without an audit trail
 - **D.** Change only future dates and silently leave all affected historical summaries as accurate
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Preserve source data, document the corrected mapping, identify affected outputs, and regenerate and verify them**
 
-- **A.** Galat: Unaffected data remove karna unnecessary information loss hai.
-- **B.** Sahi: Source preserve karke corrected transformation document karna and affected summary regeneration traceable repair support karta hai.
-- **C.** Galat: Raw overwrite root cause audit aur comparison impossible bana sakta hai.
-- **D.** Galat: Historical outputs known inaccurate ho sakte hain, silent retention misleading hai.
+- **A.** Incorrect: Removing unaffected information creates unnecessary data loss.
+- **B.** Correct: Preserving source material, documenting the corrected transformation, and regenerating affected summaries support traceable repair.
+- **C.** Incorrect: Overwriting raw inputs without documentation can prevent investigation of the underlying cause and comparison of results.
+- **D.** Incorrect: Silently retaining known inaccurate historical outputs can mislead readers.
 
 **Exam clue / memory trick:** Correction must address downstream affected outputs and traceability.
 
@@ -459,16 +459,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Provide information only after the treatment course ends
 - **D.** Require memorization of internal pharmacy codes
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Encourage questions about the medicine's purpose and expected use**
 
-- **A.** Sahi: Patient ko medicine samajh aaye to unfamiliar item ya discrepancy ke baare mein timely question kar sakta hai.
-- **B.** Galat: Questions discourage karne se safety concern miss ho sakta hai.
-- **C.** Galat: Late information patient ko current care mein participate nahi karne deti.
-- **D.** Galat: Internal codes patient-friendly explanation ka replacement nahi hain.
+- **A.** Correct: When patients understand a medicine, they can raise timely questions about unfamiliar items or possible discrepancies.
+- **B.** Incorrect: Discouraging questions may cause safety concerns to be missed.
+- **C.** Incorrect: Giving information only after treatment prevents participation in current care.
+- **D.** Incorrect: Internal pharmacy codes do not replace patient-friendly explanations.
 
-**Exam clue / memory trick:** Patient bhi safety partner hai.
+**Exam clue / memory trick:** The patient is a partner in medication safety.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/publications/i/item/9789240093249) (original practice, not historical provenance).
 
@@ -485,14 +485,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** The coded value must conform to the specified value-set binding
 - **D.** The binding is irrelevant whenever the display text looks familiar
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. The coded value must conform to the specified value-set binding**
 
-- **A.** Galat: Value set allowed coded concepts describe karta hai, UI colour nahi.
-- **B.** Galat: Unrelated local code automatically permitted nahi.
-- **C.** Sahi: Required binding mein specified value set membership required hai, datatype-specific binding rules apply hote hain.
-- **D.** Galat: Familiar text required terminology compliance prove nahi karta.
+- **A.** Incorrect: A value set describes permitted coded concepts rather than screen appearance.
+- **B.** Incorrect: An unrelated local code is not automatically allowed.
+- **C.** Correct: A required binding demands conformance to the specified value set under the relevant datatype-specific binding rules.
+- **D.** Incorrect: Familiar display text does not establish terminology conformance.
 
 **Exam clue / memory trick:** Required binding is not optional terminology guidance.
 
@@ -511,16 +511,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Use an appropriate screen or private examination area
 - **D.** Leave the patient exposed while collecting supplies
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Use an appropriate screen or private examination area**
 
-- **A.** Galat: Public announcement confidentiality ko harm karta hai.
-- **B.** Galat: Unrelated visitors ko clinical need nahi hai.
-- **C.** Sahi: Screen ya private area body exposure ko sirf zaroori care tak limit karta hai aur dignity protect karta hai.
-- **D.** Galat: Unnecessary exposure patient ki privacy violate kar sakta hai.
+- **A.** Incorrect: Publicly announcing examination findings may breach confidentiality.
+- **B.** Incorrect: Unrelated visitors have no clinical need to observe the examination.
+- **C.** Correct: A screen or private area limits exposure of the patient's body to what care requires and protects dignity.
+- **D.** Incorrect: Unnecessary exposure may violate the patient's physical privacy.
 
-**Exam clue / memory trick:** Physical privacy aur information privacy dono important hain.
+**Exam clue / memory trick:** Both physical privacy and information confidentiality matter.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/publications/i/item/9789240093249) (original practice, not historical provenance).
 
@@ -539,16 +539,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** MEDIAN
 - **D.** AVERAGEIF
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. MEDIAN**
 
-- **A.** Galat: COUNTBLANK empty cells count karta hai.
-- **B.** Galat: TODAY current date deta hai.
-- **C.** Sahi: MEDIAN middle value deta hai. Even count par central do numbers ka mean leta hai.
-- **D.** Galat: AVERAGEIF condition based mean hai, middle position nahi.
+- **A.** Incorrect: COUNTBLANK counts empty cells.
+- **B.** Incorrect: TODAY returns the current date.
+- **C.** Correct: MEDIAN returns the middle value of an ordered dataset. For an even number of observations, it averages the two central values.
+- **D.** Incorrect: AVERAGEIF calculates a mean based on a condition, rather than finding the middle position.
 
-**Exam clue / memory trick:** Median position-based measure hai.
+**Exam clue / memory trick:** The median is a position-based measure.
 
 **Clinical or academic reference:** [Direct source](https://support.microsoft.com/en-us/excel/functions/median-function) (original practice, not historical provenance).
 
@@ -565,16 +565,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Hide the concern until the shift ends
 - **D.** Treat fatigue as a measure of clinical expertise
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Maintain fitness to practise and promptly seek appropriate support**
 
-- **A.** Galat: Patient professional responsibility assume nahi kar sakta.
-- **B.** Sahi: Fitness to practise ka matlab hai ki nurse ki physical aur mental condition safe care ko support kare. Concern ko timely raise karna protective hai.
-- **C.** Galat: Chup rehne se patient safety risk unresolved reh jata hai.
-- **D.** Galat: Fatigue se skill prove nahi hoti, attention kam ho sakti hai.
+- **A.** Incorrect: Patients cannot take over a nurse's professional responsibilities.
+- **B.** Correct: Fitness to practise means that a nurse's physical and mental condition supports safe care. Raising concerns promptly helps protect patients.
+- **C.** Incorrect: Hiding the concern leaves the safety risk unresolved.
+- **D.** Incorrect: Fatigue does not demonstrate clinical skill and can reduce attention.
 
-**Exam clue / memory trick:** Alertness aur safe care ka connection yaad rakho.
+**Exam clue / memory trick:** Alertness supports safe care.
 
 **Clinical or academic reference:** [Direct source](https://www.icn.ch/sites/default/files/2024-12/ICN_Code-of-Ethics_EN_Web.pdf) (original practice, not historical provenance).
 
@@ -591,16 +591,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Give the support person authority to override the patient
 - **D.** Exclude the support person solely because they are not hospital staff
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Facilitate the patient's chosen support while preserving their decision-making role**
 
-- **A.** Sahi: Chosen support person information samajhne mein madad kar sakta hai. Final decision capable patient ka hi rehta hai.
-- **B.** Galat: Record access ko support choice ki condition banana inappropriate hai.
-- **C.** Galat: Support hona automatic decision authority nahi deta.
-- **D.** Galat: Nonstaff hona apne aap valid exclusion reason nahi hai.
+- **A.** Correct: A chosen support person may help the patient understand information. Final decisions remain with the patient who has capacity.
+- **B.** Incorrect: Making access to records conditional on choosing support is inappropriate.
+- **C.** Incorrect: A support role does not automatically grant decision-making authority.
+- **D.** Incorrect: Not being hospital staff is not by itself a valid reason to exclude the chosen person.
 
-**Exam clue / memory trick:** Supported decision-making, substituted decision nahi.
+**Exam clue / memory trick:** Supported decision-making does not replace the patient's own decision.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/publications/i/item/9789240093249) (original practice, not historical provenance).
 
@@ -617,14 +617,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Alternative text
 - **D.** A higher screen refresh rate
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Alternative text**
 
-- **A.** Galat: Filename extension only file type batata hai.
-- **B.** Galat: Sound level image meaning communicate nahi karta.
-- **C.** Sahi: Alternative text meaningful image ka purpose ya information communicate karta hai, assistive technologies use kar sakti hain.
-- **D.** Galat: Refresh rate screen property hai, alternative content nahi.
+- **A.** Incorrect: A filename extension identifies the file type only.
+- **B.** Incorrect: Sound level does not communicate the image's meaning.
+- **C.** Correct: Alternative text conveys the purpose or information of a meaningful image and can be read by assistive technologies.
+- **D.** Incorrect: Refresh rate is a display property, not a text alternative.
 
 **Exam clue / memory trick:** Meaningful non-text content needs a text alternative.
 
@@ -643,14 +643,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Screen mirroring
 - **D.** Data compression
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Authentication**
 
-- **A.** Galat: Sorting record order badalta hai, identity check nahi.
-- **B.** Sahi: Authentication user ki claimed identity verify karti hai, jaise approved credential se.
-- **C.** Galat: Mirroring screen content duplicate karta hai.
-- **D.** Galat: Compression file ka size reduce karta hai, identity verify nahi.
+- **A.** Incorrect: Sorting changes the order of records rather than verifying identity.
+- **B.** Correct: Authentication verifies a user's claimed identity, for example using approved credentials.
+- **C.** Incorrect: Screen mirroring duplicates visual content.
+- **D.** Incorrect: Compression reduces the file size rather than verifying identity.
 
 **Exam clue / memory trick:** Authentication asks who are you.
 
@@ -669,14 +669,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Appropriate referral free from improper commercial influence
 - **D.** Delay solely until a commercial agreement is signed
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Appropriate referral free from improper commercial influence**
 
-- **A.** Galat: Required capability absent ho to safe referral compromise ho sakta hai.
-- **B.** Galat: Financial incentive clinical suitability ka substitute nahi.
-- **C.** Sahi: Referral patient ke needs and timely appropriate facilities based hona chahiye, improper personal commercial incentive nahi.
-- **D.** Galat: Commercial agreement ke liye unnecessary delay patient interests ke against hai.
+- **A.** Incorrect: Referral to a facility without required capability may compromise safety.
+- **B.** Incorrect: A financial incentive is not a substitute for clinical suitability.
+- **C.** Correct: Referrals should be based on patient needs, timely care and appropriate facilities rather than improper personal commercial incentives.
+- **D.** Incorrect: Unnecessary delay for a commercial agreement works against patient interests.
 
 **Exam clue / memory trick:** Referral criteria are appropriateness and timely care, not kickbacks.
 
@@ -695,14 +695,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Transparency and intelligibility
 - **D.** Replacing patient participation
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Transparency and intelligibility**
 
-- **A.** Galat: Hidden outputs ko maximize karna transparency ke opposite hai.
-- **B.** Galat: Advertising slogans actual limitations explain nahi karte.
-- **C.** Sahi: Transparency aur intelligibility se users tool ki capabilities aur limits samajh kar appropriate judgement use kar sakte hain.
-- **D.** Galat: Patient participation remove karna ethical AI ka purpose nahi.
+- **A.** Incorrect: Maximizing hidden outputs is the opposite of transparency.
+- **B.** Incorrect: Advertising slogans do not explain actual limitations.
+- **C.** Correct: Transparency and intelligibility help people understand a tool's capabilities and limitations and apply appropriate judgment.
+- **D.** Incorrect: Removing patient participation is not a goal of ethical healthcare AI.
 
 **Exam clue / memory trick:** Transparent AI communicates limitations clearly.
 
@@ -721,14 +721,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Remove all codes and rely permanently on visual labels
 - **D.** Choose the source code with the lowest numeric value
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Validate concept equivalence using the specified coding systems and approved mapping, not labels alone**
 
-- **A.** Sahi: Same display label different concept meaning hide kar sakta hai. Coding system identity and equivalence map verify karna clinical safety ke liye important hai.
-- **B.** Galat: Matching text semantic identity prove nahi karta.
-- **C.** Galat: Codes remove karne se structured meaning and reliable exchange worsen ho sakte hain.
-- **D.** Galat: Numeric order clinical equivalence establish nahi karta.
+- **A.** Correct: Similar display labels can conceal different meanings. Verify the identity of each coding system and approved concept mappings to protect clinical safety.
+- **B.** Incorrect: Matching text does not establish identical clinical meaning.
+- **C.** Incorrect: Removing structured codes may worsen reliable information exchange.
+- **D.** Incorrect: Numeric order does not establish equivalent clinical meaning.
 
 **Exam clue / memory trick:** Semantic interoperability needs verified concept meaning.
 
@@ -747,16 +747,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Prevent all staff from discussing system weaknesses
 - **D.** Identify preventable risks and improve future care processes
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Identify preventable risks and improve future care processes**
 
-- **A.** Galat: Individual ranking blame ko badha sakti hai aur learning purpose nahi hai.
-- **B.** Galat: Report se immediate assessment ya treatment replace nahi hota.
-- **C.** Galat: Weakness discuss na karne se corrective learning rukti hai.
-- **D.** Sahi: Learning system incident details se recurring hazards identify karke prevention actions guide karta hai.
+- **A.** Incorrect: Publishing individual rankings may increase blame rather than promote learning.
+- **B.** Incorrect: Incident reporting does not replace urgent patient assessment and treatment.
+- **C.** Incorrect: Suppressing discussion of weaknesses prevents corrective learning.
+- **D.** Correct: A learning system uses incident information to identify recurring hazards and guide preventive actions.
 
-**Exam clue / memory trick:** Report ka goal future safety hai.
+**Exam clue / memory trick:** The goal of reporting is safer care in the future.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/publications/i/item/9789240010338) (original practice, not historical provenance).
 
@@ -773,16 +773,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Publication on the responsible board's website or in the public domain
 - **D.** Verbal disclosure only during private inspections
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Publication on the responsible board's website or in the public domain**
 
-- **A.** Galat: Closed classroom public domain nahi hai.
-- **B.** Galat: Private owners tak limited disclosure public access requirement meet nahi karta.
-- **C.** Sahi: Provision regular public availability of assessment aur ratings specify karta hai, applicable regulations ke manner mein.
-- **D.** Galat: Verbal inspection discussion public publication ka substitute nahi.
+- **A.** Incorrect: A closed classroom is not the public domain.
+- **B.** Incorrect: Restricting disclosure to private owners does not meet the public-access requirement.
+- **C.** Correct: The enacted provision specifies regular public availability of assessments and ratings through the website or public domain, in the manner set out in applicable regulations.
+- **D.** Incorrect: A verbal discussion during inspection does not substitute for publication.
 
-**Exam clue / memory trick:** Rating transparency ko website/public domain se link karo.
+**Exam clue / memory trick:** Connect rating transparency with publication on the board website or in the public domain.
 
 **Clinical or academic reference:** [Direct source](https://upload.indiacode.nic.in/view-casepdf?id=AC_CEN_12_13_00025_202326_1710407531189&type=act) (original practice, not historical provenance).
 
@@ -799,16 +799,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Assume an optional field always produces zero in every connected report
 - **D.** Assess downstream summary behavior with populated and missing values using representative safe test scenarios
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Assess downstream summary behavior with populated and missing values using representative safe test scenarios**
 
-- **A.** Galat: Clicks kam hona downstream information accuracy prove nahi karta.
-- **B.** Galat: Sirf populated happy path missing-data failure detect nahi karega.
-- **C.** Galat: Optional aur numeric zero alag concepts hain. Connected system ka actual handling verify chahiye.
-- **D.** Sahi: Configuration change downstream logic ko affect kar sakta hai. Missing aur present data scenarios se summary ki safety evaluate karni hogi.
+- **A.** Incorrect: Fewer clicks do not establish that downstream information remains accurate.
+- **B.** Incorrect: Testing only populated values misses failures caused by missing data.
+- **C.** Incorrect: An optional field and numeric zero are different concepts. Verify how connected systems really handle missing fields.
+- **D.** Correct: A configuration change may affect downstream logic. Test the safety summary using both present and missing-value scenarios.
 
-**Exam clue / memory trick:** Local UI change ke downstream safety effects check karo.
+**Exam clue / memory trick:** Check downstream safety effects of local UI changes.
 
 **Clinical or academic reference:** [Direct source](https://healthit.gov/clinical-quality-and-safety/safer-guides/) (original practice, not historical provenance).
 
@@ -825,14 +825,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** MedicationAdministration
 - **D.** MedicationStatement
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. MedicationStatement**
 
-- **A.** Galat: MedicationDispense supplied medicine ka event describe karta hai.
-- **B.** Galat: MedicationRequest order ya supply request describe karta hai.
-- **C.** Galat: MedicationAdministration actual administration event describe karta hai.
-- **D.** Sahi: MedicationStatement medication-use information capture kar sakta hai jo patient ya other source report kare.
+- **A.** Incorrect: MedicationDispense describes supplying medication.
+- **B.** Incorrect: MedicationRequest describes an order or supply request.
+- **C.** Incorrect: MedicationAdministration describes an actual administration event.
+- **D.** Correct: MedicationStatement can capture medication-use information reported by a patient or another source.
 
 **Exam clue / memory trick:** Reported intake is not necessarily direct administration evidence.
 
@@ -851,14 +851,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Spreadsheet workbook
 - **D.** Data dictionary
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Malware**
 
-- **A.** Sahi: Malware malicious software ka broad term hai jo unauthorized harmful activity kar sakta hai.
-- **B.** Galat: Device driver hardware communication support karta hai, har driver malware nahi.
-- **C.** Galat: Workbook spreadsheet file hai, intentionally harmful software ki general category nahi.
-- **D.** Galat: Data dictionary data fields ki definitions describe karta hai.
+- **A.** Correct: Malware is a broad term for malicious software capable of unauthorized harmful activity.
+- **B.** Incorrect: A device driver supports hardware communication and is not necessarily malware.
+- **C.** Incorrect: A spreadsheet workbook is a file rather than a general class of intentionally harmful software.
+- **D.** Incorrect: A data dictionary describes the definitions of data fields.
 
 **Exam clue / memory trick:** Malicious software = malware.
 
@@ -877,16 +877,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Immediate appeal directly to the Central Government within ninety days
 - **D.** First appeal to a hospital nursing superintendent
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. First appeal to the National Commission within fifteen days of the lapse**
 
-- **A.** Galat: Six-month delay ko automatic approval ka rule nahi bataya gaya.
-- **B.** Sahi: Section 21(5) disapproval ya specified six-month inaction ke baad National Commission ko fifteen-day appeal window describe karta hai.
-- **C.** Galat: Central Government second-stage route ho sakta hai as specified, first appeal yeh nahi.
-- **D.** Galat: Hospital superintendent statutory appeal authority nahi hai.
+- **A.** Incorrect: The enacted provision does not describe automatic approval after a six-month delay.
+- **B.** Correct: Section 21(5) specifies an appeal to the National Commission within fifteen days after disapproval or the specified six-month period of inaction.
+- **C.** Incorrect: An appeal to the Central Government may be a later stage as specified, rather than the first appeal here.
+- **D.** Incorrect: A hospital nursing superintendent is not the statutory appeal authority.
 
-**Exam clue / memory trick:** No decision aur disapproval dono first appeal trigger ho sakte hain.
+**Exam clue / memory trick:** Both no decision and disapproval can trigger the first appeal.
 
 **Clinical or academic reference:** [Direct source](https://upload.indiacode.nic.in/view-casepdf?id=AC_CEN_12_13_00025_202326_1710407531189&type=act) (original practice, not historical provenance).
 
@@ -903,14 +903,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** The issue is solved by sorting its rows alphabetically
 - **D.** The dataset is safe because codes contain letters
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. The link table can enable identity recovery and needs separate restricted governance**
 
-- **A.** Galat: Pseudonymization absolute anonymity guarantee nahi karta.
-- **B.** Sahi: Code mapping se direct identity restore ho sakti hai. Separate controlled access aur full disclosure-risk review needed hai.
-- **C.** Galat: Sorting unauthorized identity recovery ko prevent nahi karta.
-- **D.** Galat: Letter-based codes bhi mapping se link ho sakte hain.
+- **A.** Incorrect: Pseudonymization cannot guarantee absolute anonymity.
+- **B.** Correct: The code mapping can restore identities. Linkage information needs separate access controls and assessment of the full disclosure risk.
+- **C.** Incorrect: Alphabetical sorting does not prevent unauthorized identification.
+- **D.** Incorrect: Letter-based codes may still be connected with identities through a mapping table.
 
 **Exam clue / memory trick:** Protect linkage information separately.
 
@@ -929,16 +929,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Place an equipment inventory label on the obstruction
 - **D.** Arrange prompt removal of the obstruction and escalate recurrent storage problems
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Arrange prompt removal of the obstruction and escalate recurrent storage problems**
 
-- **A.** Galat: Alternate route blocked exit ko acceptable nahi banata.
-- **B.** Galat: Delay se emergency ke samay avoidable risk rahega.
-- **C.** Galat: Label problem identify kar sakta hai lekin obstruction remove nahi karta.
-- **D.** Sahi: Clear exit evacuation ke liye zaroori hai. Recurrent storage problem ko escalate karna durable prevention support karta hai.
+- **A.** Incorrect: An alternative route does not make a blocked emergency exit acceptable.
+- **B.** Incorrect: Delay leaves an avoidable risk during an emergency.
+- **C.** Incorrect: An inventory label may identify the obstruction but does not remove it.
+- **D.** Correct: A clear exit is necessary for evacuation. Escalating recurrent storage problems supports lasting prevention.
 
-**Exam clue / memory trick:** Safe facility mein unobstructed evacuation routes.
+**Exam clue / memory trick:** Safe facilities require unobstructed evacuation routes.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/publications/i/item/9789240093249) (original practice, not historical provenance).
 
@@ -955,16 +955,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Review
 - **D.** Pass
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Pass**
 
-- **A.** Galat: Logical test true hai lekin IF output specified text hai.
-- **B.** Galat: 62 input value hai, returned label nahi.
-- **C.** Galat: Review false branch hai jo threshold se kam score par milta.
-- **D.** Sahi: 62 condition ke threshold 60 se bada hai, IF true branch ka text Pass return karta hai.
+- **A.** Incorrect: The logical test is true, but the IF function returns the specified text rather than the Boolean value.
+- **B.** Incorrect: 62 is the input, not the returned label.
+- **C.** Incorrect: Review is the false-branch result, used for a score below the threshold.
+- **D.** Correct: 62 exceeds the threshold of 60, so the IF function returns Pass.
 
-**Exam clue / memory trick:** IF true aur false par specified outputs deta hai.
+**Exam clue / memory trick:** IF returns the specified output for either the true or false branch.
 
 **Clinical or academic reference:** [Direct source](https://support.microsoft.com/en-us/excel/functions/if-function) (original practice, not historical provenance).
 
@@ -981,14 +981,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** =SUM(A2,B2)
 - **D.** =COUNTBLANK(A2:B2)
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. =TEXTJOIN("-",TRUE,A2,B2)**
 
-- **A.** Galat: CONCAT bina additional separator ke Ward7 banayega.
-- **B.** Sahi: TEXTJOIN specified hyphen delimiter dono values ke beech lagata hai aur Ward-7 banta hai.
-- **C.** Galat: SUM numerical addition ke liye hai aur desired text label nahi banata.
-- **D.** Galat: COUNTBLANK empty cells count karta hai, text join nahi karta.
+- **A.** Incorrect: CONCAT without an added separator would produce Ward7.
+- **B.** Correct: TEXTJOIN inserts the specified hyphen between the two values, producing Ward-7.
+- **C.** Incorrect: SUM performs numerical addition and does not create the required text.
+- **D.** Incorrect: COUNTBLANK counts empty cells rather than combining text.
 
 **Exam clue / memory trick:** Delimiter means separator inserted between values.
 
@@ -1007,14 +1007,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Release should depend on whether relatives agree to publish the medical record
 - **D.** The body should be retained to guarantee payment indefinitely
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. The hospital should not deny release of the deceased patient's body for this reason**
 
-- **A.** Sahi: Charter release ko deny na karne ki position specify karta hai. Billing or other lawful processes appropriately separate manage hone chahiye.
-- **B.** Galat: New debt agreement body release ki inappropriate condition banata hai.
-- **C.** Galat: Medical record publication consent ka unrelated condition privacy risk hai.
-- **D.** Galat: Indefinite retention charter position ke against hai.
+- **A.** Correct: The 2021 charter says release of a deceased patient's body should not be denied for this reason. Billing and other lawful processes should be handled separately.
+- **B.** Incorrect: Requiring a new loan agreement imposes an inappropriate condition on release.
+- **C.** Incorrect: Linking release to unrelated publication consent creates privacy concerns.
+- **D.** Incorrect: Indefinite retention for payment conflicts with the specified charter position.
 
 **Exam clue / memory trick:** Distinguish body release from billing dispute.
 
@@ -1033,14 +1033,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Assume the shorter number is newer
 - **D.** Delete the entire patient record from both systems
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Verify the active contact using an authorized process and reconcile the discrepancy before relying on it**
 
-- **A.** Sahi: Current authorized contact verify karne se wrong recipient disclosure aur missed notification ka risk kam hota hai. Discrepancy root cause ko reconcile karna important hai.
-- **B.** Galat: Dono numbers par send karna anauthorized person ko data disclose kar sakta hai.
-- **C.** Galat: Number length se currency establish nahi hoti.
-- **D.** Galat: Entire record delete karna disproportionate hai aur care history lose kar sakta hai.
+- **A.** Correct: Verifying the authorized current contact reduces accidental disclosure and missed notifications. Investigate and reconcile the discrepancy before relying on the value.
+- **B.** Incorrect: Sending to both numbers may disclose information to an unauthorized person.
+- **C.** Incorrect: The length of a number does not establish which contact is current.
+- **D.** Incorrect: Removing the entire record would be disproportionate and could destroy care history.
 
 **Exam clue / memory trick:** Conflict in identity/contact data requires verification before use.
 
@@ -1061,14 +1061,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Authentication
 - **D.** Load
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Load**
 
-- **A.** Galat: Display refresh interface update karta hai, destination ingestion not necessarily.
-- **B.** Galat: Physical inventory count stock verification action hai.
-- **C.** Galat: Authentication identity verify karta hai.
-- **D.** Sahi: Load stage transformed dataset ko destination system mein store karta hai.
+- **A.** Incorrect: A display refresh updates the interface, not necessarily the destination repository.
+- **B.** Incorrect: A physical inventory count verifies stock, not data ingestion.
+- **C.** Incorrect: Authentication verifies identity.
+- **D.** Correct: The load stage stores the transformed dataset in the destination system.
 
 **Exam clue / memory trick:** ETL final L is load.
 
@@ -1087,14 +1087,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Ignore the outcome after selecting an option
 - **D.** Remove every alternative from the record
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Reflect on the action taken and assess whether it was appropriate**
 
-- **A.** Galat: Problem explore kiye bina choice karna framework ke earlier steps bypass karta hai.
-- **B.** Sahi: Final look-back se nurse evaluate karti hai ki choice aur result identified ethical concern ke relation mein appropriate the ya improvement chahiye.
-- **C.** Galat: Outcome ignore karne se reflective learning nahi hoti.
-- **D.** Galat: Alternatives remove karne se ethical reasoning transparency kam ho sakti hai.
+- **A.** Incorrect: Choosing before exploring the problem skips earlier framework steps.
+- **B.** Correct: The final look-back allows nurses to evaluate whether the action and its result addressed the ethical concern appropriately and whether improvements are needed.
+- **C.** Incorrect: Ignoring outcomes prevents reflective learning.
+- **D.** Incorrect: Removing alternatives may reduce transparency about the ethical reasoning used.
 
 **Exam clue / memory trick:** Ethical decision-making includes retrospective reflection.
 
@@ -1113,14 +1113,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Organization
 - **D.** Location
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Immunization**
 
-- **A.** Sahi: Immunization resource vaccination event ki relevant details represent karta hai.
-- **B.** Galat: Specimen biological sample ko represent karta hai.
-- **C.** Galat: Organization institutional entity represent karta hai.
-- **D.** Galat: Location care ki physical jagah describe karta hai.
+- **A.** Correct: Immunization represents relevant details of a vaccination event.
+- **B.** Incorrect: Specimen represents a biological sample.
+- **C.** Incorrect: Organization represents an institutional entity.
+- **D.** Incorrect: Location describes a physical place associated with care.
 
 **Exam clue / memory trick:** Vaccination event = Immunization.
 
@@ -1139,16 +1139,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Number of advertisements placed by the applicant
 - **D.** Adequacy of academic faculty and facilities
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Adequacy of academic faculty and facilities**
 
-- **A.** Galat: Paint colour academic capacity prove nahi karta.
-- **B.** Galat: Social followers education standard ka statutory criterion nahi hai.
-- **C.** Galat: Advertisements proposal ki teaching capability prove nahi karte.
-- **D.** Sahi: Adequate faculty aur learning facilities education quality assess karne ke statutory criteria mein hain.
+- **A.** Incorrect: Paint color does not demonstrate academic capacity.
+- **B.** Incorrect: Social media followers are not a statutory educational standard.
+- **C.** Incorrect: Advertising does not establish teaching capability.
+- **D.** Correct: Adequate faculty and facilities are statutory considerations for assessing education quality in the specified enacted law.
 
-**Exam clue / memory trick:** Institution approval ke liye genuine educational capacity.
+**Exam clue / memory trick:** Institution approval concerns genuine educational capacity.
 
 **Clinical or academic reference:** [Direct source](https://upload.indiacode.nic.in/view-casepdf?id=AC_CEN_12_13_00025_202326_1710407531189&type=act) (original practice, not historical provenance).
 
@@ -1165,14 +1165,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Enter patient data first and investigate later
 - **D.** Ignore the warning because the site looks familiar
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Stop and contact authorized IT support to verify the portal and restore a trusted connection**
 
-- **A.** Sahi: Certificate warning server identity or trusted connection concern signal kar sakti hai. Patient data entry se pehle authorized investigation needed hai.
-- **B.** Galat: Credential sharing unnecessary access risk badhata hai.
-- **C.** Galat: Data submit karna unresolved security risk expose kar sakta hai.
-- **D.** Galat: Familiar appearance server identity verify nahi karti.
+- **A.** Correct: A certificate warning may indicate a problem with server identity or a trusted connection. Seek authorized investigation before entering patient data.
+- **B.** Incorrect: Sharing credentials creates unnecessary access risks.
+- **C.** Incorrect: Submitting data may expose it while the security concern remains unresolved.
+- **D.** Incorrect: Familiar appearance does not verify server identity.
 
 **Exam clue / memory trick:** Verify unexpected trust warnings before transmitting sensitive data.
 
@@ -1191,14 +1191,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Keyboard operability
 - **D.** Hidden form controls
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Keyboard operability**
 
-- **A.** Galat: Auto playback form control accessibility ensure nahi karta.
-- **B.** Galat: Animations keyboard access ka replacement nahi.
-- **C.** Sahi: Keyboard operability keyboard input se controls navigate and activate karne ki facility deti hai.
-- **D.** Galat: Hidden controls users ko access karne mein difficulty create kar sakte hain.
+- **A.** Incorrect: Automatic playback does not establish accessibility of form controls.
+- **B.** Incorrect: Decorative animations cannot replace keyboard access.
+- **C.** Correct: Keyboard operability allows controls to be navigated and activated using a keyboard.
+- **D.** Incorrect: Hiding controls can make them difficult or impossible for users to access.
 
 **Exam clue / memory trick:** All important controls need keyboard access.
 
@@ -1217,14 +1217,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Total number of devices unpacked
 - **D.** Number of cables purchased
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Completed consultations among the intended underserved population**
 
-- **A.** Sahi: Target population mein completed consultations service reach ko more directly reflect karte hain. Other quality, safety and equity indicators bhi needed ho sakte hain.
-- **B.** Galat: Interface colour participation establish nahi karta.
-- **C.** Galat: Unpacked device count installed resources bata sakta hai, service completion nahi.
-- **D.** Galat: Cable purchase infrastructure input hai, actual access measure nahi.
+- **A.** Correct: Completed consultations among the intended population directly reflect service reach. Other quality, safety and equity measures may also be needed.
+- **B.** Incorrect: Interface color does not establish participation.
+- **C.** Incorrect: Counting unpacked devices may describe resources deployed rather than completed care.
+- **D.** Incorrect: Cable purchases are infrastructure inputs rather than a measure of actual access.
 
 **Exam clue / memory trick:** Measure service use, not hardware count alone.
 
@@ -1243,14 +1243,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Install on all critical computers simultaneously without a continuity plan
 - **D.** Delay all approved fixes indefinitely because updates can fail
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. A controlled rollout with clinical coverage, compatibility checks and verification**
 
-- **A.** Galat: Unapproved downloads security aur configuration consistency risk create karte hain.
-- **B.** Sahi: Controlled rollout clinical continuity aur technical verification dono support karta hai.
-- **C.** Galat: Simultaneous unplanned change service interruption amplify kar sakta hai.
-- **D.** Galat: Indefinite delay known vulnerability ko unresolved rakhta hai.
+- **A.** Incorrect: Unapproved downloads create security and configuration-consistency risks.
+- **B.** Correct: A controlled rollout supports both continuity of care and technical verification.
+- **C.** Incorrect: Unplanned simultaneous changes may amplify service disruption.
+- **D.** Incorrect: Indefinite delay leaves known vulnerabilities unresolved.
 
 **Exam clue / memory trick:** Patch management is a planned safety process.
 
@@ -1269,16 +1269,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** AllergyIntolerance
 - **D.** ExplanationOfBenefit
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. AllergyIntolerance**
 
-- **A.** Galat: DeviceMetric equipment measurement capability ki details represent karta hai.
-- **B.** Galat: Appointment scheduled interaction describe karta hai.
-- **C.** Sahi: AllergyIntolerance substance se adverse reaction risk ya propensity ki information represent karne ke liye designed hai. Clinical verification and status accurately record karna alag responsibility hai.
-- **D.** Galat: ExplanationOfBenefit claim and payment-related information represent karta hai.
+- **A.** Incorrect: DeviceMetric represents details of an equipment measurement capability.
+- **B.** Incorrect: Appointment describes a scheduled interaction.
+- **C.** Correct: AllergyIntolerance represents information about susceptibility or risk of an adverse reaction to a substance. Clinical verification and recording its status accurately are separate responsibilities.
+- **D.** Incorrect: ExplanationOfBenefit represents claims and payment-related information.
 
-**Exam clue / memory trick:** Reported reaction ko assess karo, resource selection does not certify allergy.
+**Exam clue / memory trick:** Assess a reported reaction; choosing the resource does not confirm an allergy.
 
 **Clinical or academic reference:** [Direct source](https://www.hl7.org/fhir/R4/valueset-resource-types.html) (original practice, not historical provenance).
 
@@ -1295,14 +1295,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Relying only on software marketing claims
 - **D.** Stakeholder engagement in responsible governance
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Stakeholder engagement in responsible governance**
 
-- **A.** Galat: Oversight remove karna accountability ko weak karta hai.
-- **B.** Galat: Foreseeable harm avoid karna informed governance ke opposite hai.
-- **C.** Galat: Marketing independent stakeholder input nahi provide karta.
-- **D.** Sahi: Affected people aur care professionals ke perspectives se relevant concerns, acceptability aur real workflow impacts samajh aate hain.
+- **A.** Incorrect: Removing oversight weakens accountability.
+- **B.** Incorrect: Avoiding discussion of foreseeable harms conflicts with informed governance.
+- **C.** Incorrect: Marketing material does not provide independent stakeholder input.
+- **D.** Correct: Perspectives from affected people and healthcare professionals can reveal relevant concerns, acceptability and real workflow effects.
 
 **Exam clue / memory trick:** Include affected stakeholders during development and evaluation.
 
@@ -1321,14 +1321,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Implement both options simultaneously without assessing conflicts
 - **D.** Choose by random selection to avoid responsibility
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Compare the options with relevant ethical obligations and values**
 
-- **A.** Galat: Outcomes ethical duties and values ke review ka substitute nahi.
-- **B.** Sahi: MORAL framework mein options identify karne ke baad relevant criteria aur ethical obligations evaluate karte hain, phir option choose hota hai.
-- **C.** Galat: Conflicting actions simultaneous implement karna safe evaluation nahi.
-- **D.** Galat: Random choice ethical deliberation ko bypass karta hai.
+- **A.** Incorrect: Listing outcomes does not replace reviewing ethical duties and values.
+- **B.** Correct: In the MORAL framework, after identifying options, review them using relevant criteria and ethical obligations before making a choice.
+- **C.** Incorrect: Implementing conflicting actions simultaneously does not constitute safe ethical evaluation.
+- **D.** Incorrect: A random choice bypasses ethical deliberation.
 
 **Exam clue / memory trick:** Explore, outline, review, affirm, look back.
 
@@ -1347,14 +1347,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Proceed whenever the feature increases engagement
 - **D.** Do not undertake processing likely to cause such detrimental effects
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Do not undertake processing likely to cause such detrimental effects**
 
-- **A.** Galat: Child well-being is provision ka central consideration hai.
-- **B.** Galat: Marketing preference statutory protection replace nahi kar sakti.
-- **C.** Galat: Engagement business metric harm concern override nahi karta.
-- **D.** Sahi: Section 9(2) child well-being ko detrimental effect cause karne wali processing undertake karne se rokti hai. Specific commencement and scope apply karna important hai.
+- **A.** Incorrect: Children's well-being is a central consideration of this provision.
+- **B.** Incorrect: Marketing preferences cannot replace statutory safeguards.
+- **C.** Incorrect: Increased engagement does not override concerns about harm.
+- **D.** Correct: Enacted section 9(2) prohibits processing likely to have detrimental effects on children's well-being. Check applicable commencement and scope.
 
 **Exam clue / memory trick:** Child data protection extends to likely harm.
 
@@ -1373,14 +1373,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** 2024-03
 - **D.** 2024-03-31, treated as confirmed
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. 2024-03**
 
-- **A.** Galat: January date stated month se bhi different hai.
-- **B.** Galat: First day assume karna original precision change karta hai.
-- **C.** Sahi: FHIR R4 date datatype partial year-month precision allow karta hai. 2024-03 known information preserve karta hai without inventing exact date.
-- **D.** Galat: Last day equally unsupported assumption hai.
+- **A.** Incorrect: January differs even from the recorded month.
+- **B.** Incorrect: Assuming the first day adds unsupported precision to the original information.
+- **C.** Correct: The FHIR R4 date type permits partial year-month precision. 2024-03 preserves the known information without inventing a day.
+- **D.** Incorrect: Assuming the final day of the month is equally unsupported.
 
 **Exam clue / memory trick:** Preserve the precision actually recorded.
 
@@ -1399,14 +1399,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Algorithmic compression
 - **D.** Randomized sampling
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Virtue ethics**
 
-- **A.** Sahi: Virtue ethics professional character aur cultivated qualities, jaise courage and compassion, par focus karta hai.
-- **B.** Galat: Inspection institutional standards assess karti hai, ethical character approach nahi.
-- **C.** Galat: Compression file size optimize karta hai.
-- **D.** Galat: Random sampling research selection method hai.
+- **A.** Correct: Virtue ethics emphasizes professional character and developed qualities such as courage and compassion.
+- **B.** Incorrect: Licensing inspection assesses institutional standards rather than moral character as an ethical approach.
+- **C.** Incorrect: Compression reduces file size.
+- **D.** Incorrect: Random sampling is a research selection technique.
 
 **Exam clue / memory trick:** Virtue ethics focuses on character.
 
@@ -1425,16 +1425,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** A private nursing college
 - **D.** Central Government
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Central Government**
 
-- **A.** Galat: Individual registration se statutory body create nahi hoti.
-- **B.** Galat: District superintendent local administration ka role ho sakta hai, national body constitution nahi.
-- **C.** Galat: Private college ko National Commission banane ki statutory power nahi di gayi hai.
-- **D.** Sahi: Section 3 mein National Commission constitute karne ka statutory role Central Government ka hai.
+- **A.** Incorrect: Individual professional registration does not constitute a statutory institution.
+- **B.** Incorrect: A district nursing superintendent may have a local administrative role, not responsibility for constituting the national body.
+- **C.** Incorrect: The enacted law does not grant a private nursing college this statutory authority.
+- **D.** Correct: Section 3 assigns constitution of the National Commission to the Central Government.
 
-**Exam clue / memory trick:** National statutory body ki constitution Central Government.
+**Exam clue / memory trick:** Constituting the statutory national body is the Central Government's role.
 
 **Clinical or academic reference:** [Direct source](https://upload.indiacode.nic.in/view-casepdf?id=AC_CEN_12_13_00025_202326_1710407531189&type=act) (original practice, not historical provenance).
 
@@ -1451,14 +1451,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Semistructured data
 - **D.** A printed photograph only
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Semistructured data**
 
-- **A.** Galat: Physical equipment format nahi, aur message mein some structure clearly present hai.
-- **B.** Galat: JSON fixed single-column relational schema require nahi karta.
-- **C.** Sahi: JSON named keys aur nested objects ka flexible structure use karta hai, isliye common semistructured example hai.
-- **D.** Galat: Photograph unstructured content example ho sakti hai, JSON object nahi.
+- **A.** Incorrect: Physical equipment is not a data format, and the message has a clear degree of structure.
+- **B.** Incorrect: JSON does not require a fixed single-column relational schema.
+- **C.** Correct: JSON uses named keys and nested objects with flexible structure, making it a common semistructured data example.
+- **D.** Incorrect: A photograph may represent unstructured content, but it is not a JSON object.
 
 **Exam clue / memory trick:** Named keys and flexible structure = semistructured.
 
@@ -1477,14 +1477,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Repeated decorative borders
 - **D.** Random bold styling without structure
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Semantically marked headings**
 
-- **A.** Galat: Image-only page without alternatives screen reader access impede kar sakta hai.
-- **B.** Sahi: Proper semantic headings page structure convey karte hain, screen reader users sections efficiently navigate kar sakte hain.
-- **C.** Galat: Borders visual decoration hain.
-- **D.** Galat: Only visual bold appearance semantic heading navigation reliably available nahi banata.
+- **A.** Incorrect: An image-only page without alternatives can prevent effective screen-reader access.
+- **B.** Correct: Semantic headings communicate page structure and help screen-reader users navigate between sections.
+- **C.** Incorrect: Borders provide visual decoration rather than semantic structure.
+- **D.** Incorrect: Bold text alone does not reliably provide semantic heading navigation.
 
 **Exam clue / memory trick:** Headings encode page structure, not just appearance.
 
@@ -1503,14 +1503,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Delay the referral until a commercial transport incentive is negotiated
 - **D.** Send the patient without any arrangement simply because payment is unavailable
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Do not refuse emergency referral transport solely for absent payment, and provide it free as far as possible**
 
-- **A.** Sahi: Charter specifically emergency transport ko payment na hone par refuse na karne aur possible extent free provision ki position deta hai. Appropriate clinical transport and handover still necessary hain.
-- **B.** Galat: Financial delay emergency clinical care ko compromise kar sakta hai aur stated safeguard ke against hai.
-- **C.** Galat: Commercial incentive urgent patient need ka legitimate priority nahi.
-- **D.** Galat: Without arrangement unsafe transfer ho sakta hai.
+- **A.** Correct: The specified charter says emergency referral transport should not be refused for inability to pay, and should be provided free as far as possible. Safe clinical transport and handover remain necessary.
+- **B.** Incorrect: Financial delay may compromise emergency care and conflicts with the stated safeguard.
+- **C.** Incorrect: Commercial incentives are not a valid priority over immediate patient needs.
+- **D.** Incorrect: Sending a patient without appropriate arrangements may be unsafe.
 
 **Exam clue / memory trick:** Emergency referral cannot be withheld for inability to pay under the stated charter.
 
@@ -1529,14 +1529,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** =AND(B2>60,C2>70)
 - **D.** =OR(B2<60,C2<70)
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. =AND(B2<60,C2<70)**
 
-- **A.** Galat: Less than or equal threshold values ko galat flag karega.
-- **B.** Sahi: AND dono strictly lower conditions true hone par hi TRUE deta hai. Equality threshold included nahi hai.
-- **C.** Galat: Greater than comparisons direction reverse kar dete hain.
-- **D.** Galat: OR mein ek condition true ho to bhi flag ho jayega.
+- **A.** Incorrect: Less than or equal would also flag values exactly at the threshold.
+- **B.** Correct: AND returns TRUE only when both strictly lower conditions are true. Values equal to the thresholds are excluded.
+- **C.** Incorrect: Greater than reverses the intended comparisons.
+- **D.** Incorrect: OR returns TRUE when either condition is true, not necessarily both.
 
 **Exam clue / memory trick:** Both means AND, below means strictly less.
 
@@ -1555,14 +1555,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** End-to-end recovery and reconciliation of downtime-generated information
 - **D.** Only successful power restoration
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. End-to-end recovery and reconciliation of downtime-generated information**
 
-- **A.** Galat: Alternate log-in already successful hai, record completeness problem alag hai.
-- **B.** Galat: Administrative notices clinical documentation integration ka proof nahi.
-- **C.** Sahi: Continuity recovery ka goal available alternate entry ke saath primary record mein information reconcile karna hai. Missing downtime entries future care decisions affect kar sakti hain.
-- **D.** Galat: Power restoration system operation enable karta hai, missing data reconcile nahi.
+- **A.** Incorrect: Successful alternate log-in has already been demonstrated. Missing clinical records are a separate continuity problem.
+- **B.** Incorrect: Printing administrative notices does not establish that clinical records have been integrated.
+- **C.** Correct: Continuity requires not only access to the alternate system but also reconciliation of its entries into the restored primary record. Missing downtime information may affect later care decisions.
+- **D.** Incorrect: Power restoration enables operation but does not reconcile missing information.
 
 **Exam clue / memory trick:** Recovery includes data reconciliation, not merely restart.
 
@@ -1583,16 +1583,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Disable unrelated clinical systems before the change without approval
 - **D.** Confirm the approved continuity plan, accessible downtime resources and staff readiness
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Confirm the approved continuity plan, accessible downtime resources and staff readiness**
 
-- **A.** Galat: Memory reliable clinical record replacement nahi hai.
-- **B.** Galat: Planned upgrade mein bhi disruption possible hai.
-- **C.** Galat: Unapproved disabling unnecessary care risk create karta hai.
-- **D.** Sahi: Continuity plan aur available resources se outage ke dauran essential care aur documentation safely manage ho sakte hain.
+- **A.** Incorrect: Memory is not a reliable substitute for clinical records.
+- **B.** Incorrect: Even a planned upgrade can cause disruption.
+- **C.** Incorrect: Disabling systems without approval creates unnecessary care risks.
+- **D.** Correct: An approved continuity plan and accessible downtime resources help staff manage essential care and documentation during interruptions.
 
-**Exam clue / memory trick:** Planned downtime bhi contingency planning maangta hai.
+**Exam clue / memory trick:** Planned downtime still requires contingency planning.
 
 **Clinical or academic reference:** [Direct source](https://healthit.gov/clinical-quality-and-safety/safer-guides/) (original practice, not historical provenance).
 
@@ -1609,14 +1609,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Emergency planning is solely an optional research activity
 - **D.** System leaders may transfer every resourcing duty to one bedside nurse
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Responsibility for preparedness and protection is shared between nurses and organizational health-system leaders**
 
-- **A.** Galat: Preparedness emergency begin hone se pehle bhi professional role hai.
-- **B.** Sahi: ICN emergencies aur scarce resources mein nurse preparation ke saath organizational leadership ki shared responsibility recognize karta hai. Risk assessment, resources and plans coordinated hone chahiye.
-- **C.** Galat: Planning patient safety and continuity ka practical requirement hai, sirf research option nahi.
-- **D.** Galat: Bedside nurse alone procurement and system resources control nahi kar sakti. Shared responsibility needed hai.
+- **A.** Incorrect: Preparedness is a professional responsibility before an emergency begins.
+- **B.** Correct: The ICN Code recognizes shared responsibilities for nurse preparedness and organizational leadership during emergencies and resource scarcity. Risk assessment, resources and plans should be coordinated.
+- **C.** Incorrect: Planning is a practical requirement for safe continuity of care, not simply a research activity.
+- **D.** Incorrect: Bedside nurses alone do not control procurement and system resources. Responsibility is shared.
 
 **Exam clue / memory trick:** Disaster readiness combines individual preparation and system resourcing.
 
@@ -1635,14 +1635,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Make the page refresh automatically every second
 - **D.** Remove every explanation of the validation problem
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Provide a clear text error message and an additional non-colour cue**
 
-- **A.** Galat: Brighter red bhi colour-only information barrier preserve karta hai.
-- **B.** Sahi: Text and additional cue essential meaning ko colour perception ke beyond communicate karte hain.
-- **C.** Galat: Frequent refresh error cause explain nahi karta.
-- **D.** Galat: Error explanation remove karne se correction harder hoti hai.
+- **A.** Incorrect: Brighter red still relies on color alone and retains the barrier.
+- **B.** Correct: Text and a second non-color cue communicate essential information even when users cannot distinguish colors.
+- **C.** Incorrect: Frequent refreshing does not explain the cause of an error.
+- **D.** Incorrect: Removing error explanations makes correction harder.
 
 **Exam clue / memory trick:** Never rely only on colour to communicate errors.
 
@@ -1661,14 +1661,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** TODAY()
 - **D.** AVERAGEIF()
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. TODAY()**
 
-- **A.** Galat: MEDIAN numbers ka middle value nikalta hai.
-- **B.** Galat: COUNTBLANK range ke blank cells count karta hai.
-- **C.** Sahi: TODAY() current date ka serial value return karta hai, display formatting date dikha sakti hai.
-- **D.** Galat: AVERAGEIF condition meet karne wale values ka average nikalta hai.
+- **A.** Incorrect: MEDIAN calculates the middle numerical value.
+- **B.** Incorrect: COUNTBLANK counts empty cells in a range.
+- **C.** Correct: TODAY() returns the current date as a date serial value, which can be displayed using date formatting.
+- **D.** Incorrect: AVERAGEIF calculates the mean of values meeting the specified condition.
 
 **Exam clue / memory trick:** TODAY date, NOW date plus time.
 
@@ -1687,14 +1687,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Include nursing expertise in the leadership, evidence assessment and implementation of the standard
 - **D.** Accept the proposal because professional standards should exclude nursing expertise
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Include nursing expertise in the leadership, evidence assessment and implementation of the standard**
 
-- **A.** Galat: Marketing material evidence-informed clinical standard ka sole basis nahi hona chahiye.
-- **B.** Galat: Unwritten independent changes inconsistent care and accountability risk create karte hain.
-- **C.** Sahi: ICN nursing profession ko evidence-informed nursing standards determine and implement karne mein major leadership role assign karta hai. Multidisciplinary input valuable ho sakta hai.
-- **D.** Galat: Nursing expertise exclude karna meaningful professional standards development ko undermine karta hai.
+- **A.** Incorrect: Marketing material should not be the sole source of an evidence-informed clinical standard.
+- **B.** Incorrect: Unwritten individual changes can undermine consistency of care and accountability.
+- **C.** Correct: The ICN Code gives nurses a leadership role in developing and implementing evidence-informed nursing standards. Multidisciplinary input can also be valuable.
+- **D.** Incorrect: Excluding nursing expertise undermines meaningful development of professional nursing standards.
 
 **Exam clue / memory trick:** Nursing standards should be led with relevant nursing evidence.
 
@@ -1713,14 +1713,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Examination in a public corridor
 - **D.** Mandatory video recording of every examination
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Presence of a female person**
 
-- **A.** Galat: All staff exclude karna specified safeguard nahi.
-- **B.** Sahi: Charter is situation mein female person ki presence ensure karne ki safeguard list karta hai. Patient dignity aur privacy bhi maintain honi chahiye.
-- **C.** Galat: Public corridor confidential examination ke liye appropriate nahi.
-- **D.** Galat: Mandatory video recording privacy risk create kar sakti hai aur charter ka stated safeguard nahi.
+- **A.** Incorrect: Excluding all staff is not the stated safeguard.
+- **B.** Correct: The 2021 charter specifies the presence of a female person during this type of examination. Patient dignity and privacy must also be maintained.
+- **C.** Incorrect: A public corridor is inappropriate for a confidential examination.
+- **D.** Incorrect: Mandatory video recording may introduce privacy risks and is not the specified safeguard.
 
 **Exam clue / memory trick:** Chaperone safeguard is specific to the stated charter context.
 
@@ -1739,16 +1739,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** =COUNTBLANK(B2:B11)
 - **D.** =MEDIAN(B2:B11)
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. =AVERAGEIF(A2:A11,"Ward B",B2:B11)**
 
-- **A.** Galat: Is formula mein numeric score column par text ward condition lag rahi hai.
-- **B.** Sahi: AVERAGEIF pehle ward column mein condition check karta hai, phir matching rows ke numeric scores average karta hai.
-- **C.** Galat: COUNTBLANK scores ka average nahi nikalta.
-- **D.** Galat: MEDIAN poore score range ka median deta hai, Ward B filter nahi lagata.
+- **A.** Incorrect: This formula incorrectly applies a text ward condition to the numeric score column.
+- **B.** Correct: AVERAGEIF checks the ward column for the specified condition and averages the scores in matching rows.
+- **C.** Incorrect: COUNTBLANK does not calculate an average score.
+- **D.** Incorrect: MEDIAN calculates the median of the entire score range without filtering for Ward B.
 
-**Exam clue / memory trick:** Criteria range aur average range alag ho sakte hain.
+**Exam clue / memory trick:** The criteria range and the average range may be different.
 
 **Clinical or academic reference:** [Direct source](https://support.microsoft.com/en-us/excel/functions/averageif-function) (original practice, not historical provenance).
 
@@ -1765,14 +1765,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Exclude nurses from workflow evaluation
 - **D.** Review representative clinical tasks with frontline nursing users before selection
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Review representative clinical tasks with frontline nursing users before selection**
 
-- **A.** Galat: Sales slides real clinical use prove nahi karti.
-- **B.** Galat: Administrative reporting aur bedside care workflows different requirements rakhte hain.
-- **C.** Galat: Nurses ko exclude karne se important daily task needs miss ho sakti hain.
-- **D.** Sahi: Representative bedside tasks aur frontline users se workflow fit, safety and usability ke issues early detect hote hain.
+- **A.** Incorrect: Sales slides do not establish how a module works in clinical practice.
+- **B.** Incorrect: Administrative reporting and bedside nursing workflows have different requirements.
+- **C.** Incorrect: Excluding nurses can leave important everyday care requirements unidentified.
+- **D.** Correct: Frontline users performing representative bedside tasks can help detect workflow, safety and usability problems before selection.
 
 **Exam clue / memory trick:** Evaluate clinical workflow fit before technology procurement.
 
@@ -1791,14 +1791,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Deontology
 - **D.** Consequentialism
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Consequentialism**
 
-- **A.** Galat: Virtue ethics character and dispositions focus karta hai.
-- **B.** Galat: Legal registration professional authorization process hai, ethical theory nahi.
-- **C.** Galat: Deontology duties aur moral rules ko central importance deta hai.
-- **D.** Sahi: Consequentialism action ke possible outcomes evaluate karta hai aur ethical judgement mein results central hote hain.
+- **A.** Incorrect: Virtue ethics focuses on character and dispositions.
+- **B.** Incorrect: Legal registration is a professional authorization process rather than an ethical theory.
+- **C.** Incorrect: Deontology emphasizes duties and moral rules.
+- **D.** Correct: Consequentialism evaluates the possible outcomes of actions and places consequences at the center of ethical judgment.
 
 **Exam clue / memory trick:** Consequences focus = consequentialist reasoning.
 
@@ -1817,14 +1817,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Spreadsheet filter
 - **D.** Firewall
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Firewall**
 
-- **A.** Galat: Keyboard user input device hai.
-- **B.** Galat: Monitor visual output device hai, network traffic rules apply nahi karta.
-- **C.** Galat: Spreadsheet filter worksheet rows ko display condition se filter karta hai, packets ko nahi.
-- **D.** Sahi: Firewall network communications ko security policy rules ke according permit ya deny kar sakta hai.
+- **A.** Incorrect: A keyboard is an input device.
+- **B.** Incorrect: A monitor displays visual output without applying network traffic rules.
+- **C.** Incorrect: A spreadsheet filter controls display of worksheet rows rather than network packets.
+- **D.** Correct: A firewall permits or denies network communications according to configured security rules.
 
 **Exam clue / memory trick:** Network boundary policy = firewall.
 
@@ -1843,14 +1843,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** An unrelated watermark
 - **D.** Additional empty rows
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Correct programmatic language identification**
 
-- **A.** Sahi: Language identification screen reader ko suitable pronunciation rules select karne mein support kar sakti hai.
-- **B.** Galat: Cursor size visual pointing aid hai, language pronunciation metadata nahi.
-- **C.** Galat: Watermark visual ownership cue ho sakta hai, language marker nahi.
-- **D.** Galat: Empty rows structure change karti hain, language identify nahi karti.
+- **A.** Correct: Programmatic language identification can help screen readers use suitable pronunciation rules.
+- **B.** Incorrect: Cursor size concerns visual pointing rather than language metadata.
+- **C.** Incorrect: A watermark may provide a visual ownership cue, but it does not identify the content language.
+- **D.** Incorrect: Empty rows change layout rather than identify language.
 
 **Exam clue / memory trick:** Declare the language of the content.
 
@@ -1869,14 +1869,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** CarePlan
 - **D.** Organization
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Organization**
 
-- **A.** Galat: Observation measurements ya findings represent karta hai.
-- **B.** Galat: Patient care receive karne wale individual ka resource hai.
-- **C.** Galat: CarePlan planned care activities describe karta hai.
-- **D.** Sahi: Organization resource institution ya organized group ki identity describe karta hai.
+- **A.** Incorrect: Observation represents measurements or findings.
+- **B.** Incorrect: Patient represents a person receiving care.
+- **C.** Incorrect: CarePlan describes intended care activities.
+- **D.** Correct: Organization describes the identity of an institution or organized group.
 
 **Exam clue / memory trick:** Organization institution, Location actual place.
 
@@ -1895,16 +1895,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** A published list of all patient diagnoses
 - **D.** A mandatory paid subscription for every patient
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. An effective grievance-redress mechanism**
 
-- **A.** Galat: Clinical sales department personal-data complaints receive and resolve karne ka mechanism nahi.
-- **B.** Sahi: Section 8(10) Data Principal grievances resolve karne ka effective mechanism specify karta hai.
-- **C.** Galat: Diagnosis list disclose karna privacy ke against ho sakta hai aur redress nahi hai.
-- **D.** Galat: Paid subscription grievance resolution ka stated requirement nahi.
+- **A.** Incorrect: A clinical sales department is not a mechanism for receiving and resolving personal-data grievances.
+- **B.** Correct: Enacted section 8(10) specifies an effective mechanism to redress Data Principal grievances.
+- **C.** Incorrect: Disclosing diagnoses may violate privacy and is not grievance redress.
+- **D.** Incorrect: A paid subscription is not the stated requirement for grievance resolution.
 
-**Exam clue / memory trick:** Data grievances ko effective redress chahiye.
+**Exam clue / memory trick:** Data-related grievances require an effective redress mechanism.
 
 **Clinical or academic reference:** [Direct source](https://www.indiacode.nic.in/bitstream/123456789/22037/1/a2023-22.pdf) (original practice, not historical provenance).
 
@@ -1921,14 +1921,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Report the necessary facts through the authorized channel with access limited to appropriate recipients
 - **D.** Suppress all reporting because confidentiality always overrides patient safety
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Report the necessary facts through the authorized channel with access limited to appropriate recipients**
 
-- **A.** Galat: Unrelated people ko sharing legitimate reporting need se exceed karta hai.
-- **B.** Galat: Public full record disclosure patient privacy compromise karta hai.
-- **C.** Sahi: Authorized safety route mein necessary information share karna concern evaluate karne aur unnecessary disclosure limit karne mein help karta hai. Applicable legal/reporting duties follow karne chahiye.
-- **D.** Galat: Confidentiality appropriate authorized safety reporting ko categorically prohibit nahi karti.
+- **A.** Incorrect: Sharing with unrelated people goes beyond the legitimate reporting need.
+- **B.** Incorrect: Public disclosure of the entire record compromises patient privacy.
+- **C.** Correct: Use the authorized safety channel to share necessary information for evaluating the concern while limiting unnecessary disclosure. Follow applicable legal and reporting duties.
+- **D.** Incorrect: Confidentiality does not categorically prohibit appropriate authorized safety reporting.
 
 **Exam clue / memory trick:** Speak up through an appropriate route with proportionate information.
 
@@ -1947,14 +1947,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Only the fiduciary must stop while the processor may continue indefinitely
 - **D.** Withdrawal is ineffective until the contractor agrees
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. The fiduciary must arrange for both itself and its processor to stop within a reasonable time**
 
-- **A.** Sahi: Section 6(6) reasonable time mein fiduciary aur processor dono se processing stop karwane ko kehta hai unless law authorizes or requires continuation.
-- **B.** Galat: Prior lawful processing aur future processing alag hain. Past start future indefinite use justify nahi karta.
-- **C.** Galat: Processor continuation ko ignore karna fiduciary ki stated duty meet nahi karta.
-- **D.** Galat: Contractor agreement withdrawal ki statutory condition nahi batayi gayi.
+- **A.** Correct: Enacted section 6(6) requires the fiduciary to stop processing within a reasonable time and cause its processor to stop, unless law authorizes or requires continued processing.
+- **B.** Incorrect: Earlier lawful processing does not justify indefinite future use after consent is withdrawn.
+- **C.** Incorrect: Ignoring continued processing by the contractor does not meet the fiduciary's stated responsibility.
+- **D.** Incorrect: Contractor agreement is not described as a condition of statutory withdrawal.
 
 **Exam clue / memory trick:** Withdrawal affects continuing processing, including processors.
 
@@ -1973,16 +1973,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Goal
 - **D.** Practitioner
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Location**
 
-- **A.** Sahi: Location room, ward, clinic ya other service place describe kar sakta hai.
-- **B.** Galat: DeviceRequest device supply ya use ke request ko represent karta hai.
-- **C.** Galat: Goal intended outcome represent karta hai.
-- **D.** Galat: Practitioner healthcare professional ko represent karta hai.
+- **A.** Correct: Location can describe a room, ward, clinic or other physical place of service.
+- **B.** Incorrect: DeviceRequest represents a request for device supply or use.
+- **C.** Incorrect: Goal represents an intended outcome.
+- **D.** Incorrect: Practitioner represents a healthcare professional.
 
-**Exam clue / memory trick:** Place alag entity hai, provider alag.
+**Exam clue / memory trick:** A service location and a care provider are separate entities.
 
 **Clinical or academic reference:** [Direct source](https://www.hl7.org/fhir/R4/valueset-resource-types.html) (original practice, not historical provenance).
 
@@ -1999,16 +1999,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** CarePlan
 - **D.** Procedure
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. CarePlan**
 
-- **A.** Galat: Encounter healthcare interaction represent karta hai.
-- **B.** Galat: DiagnosticReport test result interpretation aur related observations organize karta hai.
-- **C.** Sahi: CarePlan patient-specific intended care ka structured plan describe karta hai.
-- **D.** Galat: Procedure action performed ya being performed ki details represent karta hai, whole intended plan nahi.
+- **A.** Incorrect: Encounter represents a healthcare interaction.
+- **B.** Incorrect: DiagnosticReport organizes findings and related observations from diagnostic tests.
+- **C.** Correct: CarePlan describes a structured patient-specific plan for intended care.
+- **D.** Incorrect: Procedure represents an action performed or being performed rather than a complete intended care plan.
 
-**Exam clue / memory trick:** Planned care activities aur performed event ko separate rakho.
+**Exam clue / memory trick:** Distinguish planned care activities from performed events.
 
 **Clinical or academic reference:** [Direct source](https://www.hl7.org/fhir/R4/valueset-resource-types.html) (original practice, not historical provenance).
 
@@ -2025,16 +2025,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Only the institution's own staff may carry out every inspection
 - **D.** Inspection authority depends on student consent
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. It must allow the authorized body access for the inspection**
 
-- **A.** Sahi: Authorized inspection agency ko access dena section 19(1)(c) ke proviso mein obligatory bataya gaya hai.
-- **B.** Galat: Private ownership se specified inspection duty remove nahi hoti.
-- **C.** Galat: Act authorized external inspection arrangements permit karta hai.
-- **D.** Galat: Institution inspection authority student consent se defined nahi hai.
+- **A.** Correct: The proviso of enacted section 19(1)(c) requires access for the authorized inspection body.
+- **B.** Incorrect: Private ownership does not remove the specified duty to permit inspection.
+- **C.** Incorrect: The enacted law allows authorized external inspection arrangements.
+- **D.** Incorrect: Institutional inspection authority is not defined by student consent.
 
-**Exam clue / memory trick:** Inspection authorization aur institutional access duty alag samjho.
+**Exam clue / memory trick:** Distinguish inspection authority from the institution's duty to provide access.
 
 **Clinical or academic reference:** [Direct source](https://upload.indiacode.nic.in/view-casepdf?id=AC_CEN_12_13_00025_202326_1710407531189&type=act) (original practice, not historical provenance).
 
@@ -2051,14 +2051,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** The patient's choice of an appropriate medicine source rather than compulsory hospital purchase
 - **D.** Refusal of all future clinical appointments if the patient uses another pharmacy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. The patient's choice of an appropriate medicine source rather than compulsory hospital purchase**
 
-- **A.** Galat: Highest price ya hospital ownership compulsory purchase ka valid clinical reason nahi.
-- **B.** Galat: Prescription change treating authorized clinician ke scope ka issue hai, stock preference ke liye arbitrary change nahi.
-- **C.** Sahi: Charter patient ko medicine source choose karne ka right recognize karta hai. Equivalent authorized medicine verify karna aur safe care maintain karna essential rehta hai.
-- **D.** Galat: Future care refuse karna inappropriate coercion ho sakta hai.
+- **A.** Incorrect: Higher prices or hospital ownership do not by themselves justify compulsory purchasing.
+- **B.** Incorrect: Prescription changes are within the authorized clinician's scope and should not be made arbitrarily to match stock.
+- **C.** Correct: The charter recognizes the patient's choice of an appropriate medicine source. Verify equivalent authorized medicines and maintain safe care.
+- **D.** Incorrect: Refusing future care to force a particular purchase may be inappropriate coercion.
 
 **Exam clue / memory trick:** Choice of source does not mean unverified or inappropriate medicines.
 
@@ -2077,16 +2077,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Withhold useful knowledge to maintain seniority
 - **D.** Discuss their mistakes publicly for embarrassment
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Offer constructive feedback and supervised learning support**
 
-- **A.** Sahi: Mentoring se naye nurse ko knowledge aur safe clinical judgement develop karne ka mauka milta hai.
-- **B.** Galat: Bina competence checks autonomy dena patient risk badhata hai.
-- **C.** Galat: Knowledge rokna development aur teamwork dono ko harm karta hai.
-- **D.** Galat: Public humiliation learning ko safe nahi banata.
+- **A.** Correct: Mentoring allows novice nurses to develop knowledge and safe clinical judgment.
+- **B.** Incorrect: Allowing independent high-risk care without checking competence increases risk to patients.
+- **C.** Incorrect: Withholding useful knowledge harms professional development and teamwork.
+- **D.** Incorrect: Public humiliation does not create a safe learning environment.
 
-**Exam clue / memory trick:** Mentorship supportive aur accountable honi chahiye.
+**Exam clue / memory trick:** Mentorship should be supportive and accountable.
 
 **Clinical or academic reference:** [Direct source](https://www.icn.ch/sites/default/files/2024-12/ICN_Code-of-Ethics_EN_Web.pdf) (original practice, not historical provenance).
 
@@ -2105,14 +2105,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Both groups have 45% sensitivity because Group Y has more cases
 - **D.** Sensitivity cannot be compared because the numerator is equal
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Group X sensitivity is 90% and Group Y sensitivity is 45%, warranting review of the disparity**
 
-- **A.** Sahi: Sensitivity true positives divided by all actual positive cases hai. X 18/20 = 90%, Y 18/40 = 45%. Sampling uncertainty and clinical context separately assess karo.
-- **B.** Galat: Equal numerator, unequal denominators se equal rate nahi banta.
-- **C.** Galat: Y ka denominator X ke calculation mein apply nahi hota.
-- **D.** Galat: Both denominators known hain, sensitivity estimates calculate ki ja sakti hain.
+- **A.** Correct: Sensitivity is true positives divided by all actual positive cases. X: 18/20 = 90%; Y: 18/40 = 45%. Review the disparity while also assessing sampling uncertainty and clinical context.
+- **B.** Incorrect: Equal numerators with unequal denominators do not produce equal rates.
+- **C.** Incorrect: Group Y's denominator cannot be used for Group X.
+- **D.** Incorrect: Both actual-positive denominators are known, so each sensitivity estimate can be calculated.
 
 **Exam clue / memory trick:** Use actual-positive denominators for sensitivity.
 
@@ -2131,14 +2131,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Data compression
 - **D.** Data visualization
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Re-identification**
 
-- **A.** Galat: Normalization database redundancy manage karti hai.
-- **B.** Sahi: Re-identification mein previously de-identified information ko identifiable individual se link kiya jata hai.
-- **C.** Galat: Compression storage size kam karti hai.
-- **D.** Galat: Visualization data ko diagrams mein display karti hai.
+- **A.** Incorrect: Normalization manages redundancy in database structure.
+- **B.** Correct: Re-identification links previously de-identified information back to an identifiable person.
+- **C.** Incorrect: Compression reduces storage size.
+- **D.** Incorrect: Visualization presents data in graphical form.
 
 **Exam clue / memory trick:** Removing names alone does not prove zero identification risk.
 
@@ -2157,14 +2157,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Create a private rule that binds every hospital without legal authority
 - **D.** Ignore the concern because only international agencies may address it
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Coordinate evidence-informed advocacy for safer working conditions through appropriate professional channels**
 
-- **A.** Galat: Staff medical records disclose karna necessary collective advocacy ka substitute nahi aur privacy risk hai.
-- **B.** Sahi: Professional associations collective advocacy aur solidarity support kar sakti hain, evidence ke saath safer working conditions promote karna ICN role se aligned hai.
-- **C.** Galat: Association advocacy ka matlab automatically legally binding private rules nahi hai.
-- **D.** Galat: Common concern professional collective action se address kiya ja sakta hai, international agency exclusive route nahi.
+- **A.** Incorrect: Disclosing individual staff medical records creates privacy risks and is not necessary for collective advocacy.
+- **B.** Correct: Professional associations can support solidarity and collective, evidence-informed advocacy for safer working conditions, in keeping with the ICN role.
+- **C.** Incorrect: Advocacy does not automatically create legally binding private rules.
+- **D.** Incorrect: Common professional concerns can be addressed through collective professional action rather than exclusively through an international agency.
 
 **Exam clue / memory trick:** Professional association collective advocacy supports safe work.
 
@@ -2183,14 +2183,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Respect the dignity of healthcare staff and avoid violence
 - **D.** Publish other patients' records
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Respect the dignity of healthcare staff and avoid violence**
 
-- **A.** Galat: Staffing ratio approval patient responsibility list ka part nahi.
-- **B.** Galat: Nursing assignments management systems aur clinical competence according manage hote hain.
-- **C.** Sahi: Charter patient ko doctors aur staff ki dignity respect karne aur violence avoid karne ki responsibility deta hai.
-- **D.** Galat: Other patients ke records publish karna permitted responsibility nahi.
+- **A.** Incorrect: Approving staffing ratios is not one of the stated patient responsibilities.
+- **B.** Incorrect: Nursing assignments are managed through appropriate governance and clinical competence arrangements.
+- **C.** Correct: The charter places responsibility on patients to respect the dignity of doctors and other healthcare staff and avoid violence.
+- **D.** Incorrect: Publishing other patients' records is not an authorized patient responsibility.
 
 **Exam clue / memory trick:** Rights come with respectful conduct responsibilities.
 
@@ -2209,14 +2209,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** An itemized bill
 - **D.** Only a card-payment receipt showing the transaction ID
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. An itemized bill**
 
-- **A.** Galat: Unsigned total detailed item information provide nahi karta.
-- **B.** Galat: Duty roster billing record nahi hai.
-- **C.** Sahi: Itemized bill individual services aur charges ka breakdown deta hai, patient ko cost samajhne mein help karta hai.
-- **D.** Galat: Payment receipt transaction prove kar sakta hai, detailed charges nahi.
+- **A.** Incorrect: An unsigned total does not provide a breakdown of charges.
+- **B.** Incorrect: A staff roster is not a billing record.
+- **C.** Correct: An itemized bill lists individual services and charges so patients can understand their costs.
+- **D.** Incorrect: A payment receipt may document a transaction without detailing service charges.
 
 **Exam clue / memory trick:** Detailed bill means item-wise charges.
 
@@ -2235,14 +2235,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** No outbreak-related processing is mentioned in section 7
 - **D.** The provision authorizes permanent marketing lists based on outbreak attendance
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Necessary processing for outbreak-related health services is a specified purpose, not unlimited permission for unrelated use**
 
-- **A.** Galat: Public release for every purpose provision se infer nahi ki ja sakti.
-- **B.** Sahi: Section 7(g) outbreak or public health threat mein treatment or health services provide karne ke measures ko specified legitimate use mein include karta hai. Unrelated secondary uses automatically authorize nahi hote.
-- **C.** Galat: Outbreak response explicitly provision mein addressed hai.
-- **D.** Galat: Marketing database outbreak health service purpose se unrelated hai.
+- **A.** Incorrect: The provision does not authorize unrestricted public release of personal data.
+- **B.** Correct: Enacted section 7(g) includes measures for treatment or health services during an epidemic, outbreak, or other public health threat as a specified legitimate use. Unrelated secondary uses are not automatically authorized.
+- **C.** Incorrect: Outbreak response is explicitly addressed by the stated provision.
+- **D.** Incorrect: Marketing databases are unrelated to providing outbreak-related health services.
 
 **Exam clue / memory trick:** Distinguish legitimate health-service purpose from unrestricted secondary use.
 
@@ -2261,14 +2261,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Physical examination equipment
 - **D.** Structured data
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Structured data**
 
-- **A.** Galat: Raw audio generally unstructured content hota hai, is table ka description nahi.
-- **B.** Galat: Free handwritten narrative fixed tabular fields se different hai.
-- **C.** Galat: Equipment physical object hai, data category nahi.
-- **D.** Sahi: Defined rows aur consistent columns structured data ki example hain, query karna straightforward ho sakta hai.
+- **A.** Incorrect: Raw audio is generally unstructured content rather than a defined table.
+- **B.** Incorrect: Free handwritten narrative differs from fixed tabular fields.
+- **C.** Incorrect: Equipment is a physical object, not the described data category.
+- **D.** Correct: Defined rows and consistent columns illustrate structured data and can make organized queries easier.
 
 **Exam clue / memory trick:** Defined schema and tabular fields = structured data.
 
@@ -2287,16 +2287,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Record the inaccessible terminal as sufficient provision
 - **D.** Exclude patients who cannot use that terminal
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Provide an accessible feedback mechanism and address the physical barrier**
 
-- **A.** Galat: Stranger par dependence privacy aur autonomy ko compromise kar sakti hai.
-- **B.** Sahi: Accessible alternative immediate participation enable karta hai aur design barrier fix karna equitable access support karta hai.
-- **C.** Galat: Sirf terminal available hona effective access prove nahi karta.
-- **D.** Galat: Disability ke basis par exclusion inequitable hai.
+- **A.** Incorrect: Dependence on a stranger can compromise privacy and autonomy.
+- **B.** Correct: An accessible alternative enables immediate participation, while correcting the design barrier supports equitable access.
+- **C.** Incorrect: The presence of a terminal alone does not demonstrate effective access.
+- **D.** Incorrect: Exclusion based on disability is inequitable.
 
-**Exam clue / memory trick:** Equal access kabhi kabhi accommodation maangta hai.
+**Exam clue / memory trick:** Equal access may require appropriate accommodation.
 
 **Clinical or academic reference:** [Direct source](https://www.who.int/publications/i/item/9789240093249) (original practice, not historical provenance).
 
@@ -2313,14 +2313,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Provide clear user-facing limits, failure handling and accountable escalation arrangements
 - **D.** Use accuracy alone to replace all implementation safeguards
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Provide clear user-facing limits, failure handling and accountable escalation arrangements**
 
-- **A.** Galat: Limitations hide karna informed reliance ko undermine karta hai.
-- **B.** Galat: Individual improvised pathways inconsistency aur safety risk badha sakte hain.
-- **C.** Sahi: Safe deployment ke liye intended limits, unexpected failure response aur accountable escalation clear hona chahiye. Retrospective performance alone practical use safety certify nahi karta.
-- **D.** Galat: Accuracy statistical performance ka part hai, failure workflow and clinical risk governance alag hain.
+- **A.** Incorrect: Concealing limitations undermines informed reliance on the system.
+- **B.** Incorrect: Individual improvised failure pathways can increase inconsistency and safety risks.
+- **C.** Correct: Safe deployment requires clear intended-use limits, instructions for unexpected failures and accountable escalation arrangements. Retrospective performance alone does not establish safe routine use.
+- **D.** Incorrect: Accuracy is one part of statistical performance, whereas safe failure handling and clinical governance are separate requirements.
 
 **Exam clue / memory trick:** Successful model evaluation does not replace safe-use instructions.
 
@@ -2339,14 +2339,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Resolve each disagreement through an undocumented password share
 - **D.** Assign an accountable data owner and document authorized correction responsibilities
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Assign an accountable data owner and document authorized correction responsibilities**
 
-- **A.** Galat: Valid errors correct na karna inaccurate operational data retain karta hai.
-- **B.** Galat: Unlimited alteration integrity risk create karta hai.
-- **C.** Galat: Password sharing accountability and access security compromise karta hai.
-- **D.** Sahi: Named responsible owner, correction roles aur escalation path consistent data stewardship support karte hain.
+- **A.** Incorrect: Refusing to correct genuine errors preserves inaccurate operational data.
+- **B.** Incorrect: Unlimited unrecorded alterations create integrity risks.
+- **C.** Incorrect: Password sharing compromises accountability and access security.
+- **D.** Correct: A named accountable data owner, documented correction roles and escalation routes support consistent data stewardship.
 
 **Exam clue / memory trick:** Clear ownership and authorized correction routes support governance.
 
@@ -2365,16 +2365,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** The institution's advertising expenditure
 - **D.** Adequacy and timely provision of hospital facilities
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Adequacy and timely provision of hospital facilities**
 
-- **A.** Galat: Dress code clinical learning facilities establish nahi karta.
-- **B.** Galat: Architect preference statutory educational criterion nahi hai.
-- **C.** Galat: Advertising se clinical placement and hospital capacity prove nahi hoti.
-- **D.** Sahi: Section 22(c) hospital facilities present ya stipulated time mein provided honge, is evidence ko assess karta hai.
+- **A.** Incorrect: A dress code does not establish clinical learning facilities.
+- **B.** Incorrect: Architectural preferences are not the specified educational criterion.
+- **C.** Incorrect: Advertising expenditure does not establish hospital capacity or clinical placements.
+- **D.** Correct: Enacted section 22(c) requires assessment of adequate hospital facilities already provided or to be provided within the stipulated time.
 
-**Exam clue / memory trick:** Classroom resources aur hospital training facilities separate checks.
+**Exam clue / memory trick:** Classroom resources and hospital training facilities require separate assessment.
 
 **Clinical or academic reference:** [Direct source](https://upload.indiacode.nic.in/view-casepdf?id=AC_CEN_12_13_00025_202326_1710407531189&type=act) (original practice, not historical provenance).
 
@@ -2391,16 +2391,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** AuditEvent
 - **D.** Goal
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Goal**
 
-- **A.** Galat: ImagingStudy diagnostic images ka study structure describe karta hai.
-- **B.** Galat: Specimen sample details represent karta hai.
-- **C.** Galat: AuditEvent security ya audit-relevant event represent karta hai.
-- **D.** Sahi: Goal expected objective describe karta hai, jaise functional recovery outcome.
+- **A.** Incorrect: ImagingStudy describes the structure of a diagnostic imaging study.
+- **B.** Incorrect: Specimen represents sample information.
+- **C.** Incorrect: AuditEvent represents a security or audit-related event.
+- **D.** Correct: Goal records an intended objective, such as an expected functional recovery outcome.
 
-**Exam clue / memory trick:** Desired outcome ko Goal se model karte hain.
+**Exam clue / memory trick:** Represent a desired outcome with Goal.
 
 **Clinical or academic reference:** [Direct source](https://www.hl7.org/fhir/R4/valueset-resource-types.html) (original practice, not historical provenance).
 
@@ -2417,16 +2417,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** District hospital pharmacy committee
 - **D.** Medical equipment purchase committee
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Data Protection Board of India**
 
-- **A.** Sahi: Section 6(9) Board ke saath registration specify karta hai. Provision-specific commencement bhi separately check hota hai.
-- **B.** Galat: Nursing education regulator consent-manager registration body nahi hai.
-- **C.** Galat: Pharmacy committee medicines governance karti hai, statutory data intermediary registration nahi.
-- **D.** Galat: Purchasing committee procurement workflow handle karti hai.
+- **A.** Correct: Enacted section 6(9) specifies registration with the Data Protection Board of India. The commencement of that provision must be checked separately.
+- **B.** Incorrect: The nursing education regulator is not the specified registration body for Consent Managers.
+- **C.** Incorrect: A pharmacy committee manages medicines governance, not statutory registration of data-related intermediaries.
+- **D.** Incorrect: A purchasing committee handles procurement rather than statutory Consent Manager registration.
 
-**Exam clue / memory trick:** Consent Manager registration ka statutory Board.
+**Exam clue / memory trick:** The enacted law specifies registration with the Data Protection Board.
 
 **Clinical or academic reference:** [Direct source](https://www.indiacode.nic.in/bitstream/123456789/22037/1/a2023-22.pdf) (original practice, not historical provenance).
 
@@ -2443,14 +2443,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Hardware asset accounting
 - **D.** Social justice-informed feminist ethics
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Social justice-informed feminist ethics**
 
-- **A.** Galat: Formatting conventions moral distribution issue address nahi karti.
-- **B.** Galat: Only aggregate numbers unequal burden ko overlook kar sakte hain.
-- **C.** Galat: Hardware accounting financial tracking hai.
-- **D.** Sahi: Social justice-informed feminist ethics power differences, structural inequity aur marginalized groups ke experiences ko examine karti hai.
+- **A.** Incorrect: Document formatting does not address the ethical distribution of benefits and burdens.
+- **B.** Incorrect: Maximizing a total without considering distribution can overlook unequal burdens.
+- **C.** Incorrect: Hardware accounting concerns financial tracking rather than social justice.
+- **D.** Correct: Social justice-informed feminist ethics examines power differences, structural inequity and the experiences of marginalized groups.
 
 **Exam clue / memory trick:** Ethics can examine distribution of burdens and power.
 
@@ -2469,14 +2469,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Fixed numerical table
 - **D.** Mandatory relational keys
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Unstructured data**
 
-- **A.** Sahi: Free narrative text predetermined structured schema ke bina ho sakta hai, searchable extraction more complex ho sakta hai.
-- **B.** Galat: Hardware networking component hai, narrative data type nahi.
-- **C.** Galat: Fixed numeric table structured dataset ki example hai.
-- **D.** Galat: Relational keys structured table links define karte hain.
+- **A.** Correct: A narrative can contain free text without a predefined structured schema, making systematic extraction more complex.
+- **B.** Incorrect: Network hardware is a physical component rather than a narrative data type.
+- **C.** Incorrect: A fixed numerical table illustrates structured data.
+- **D.** Incorrect: Relational keys define links between structured tables.
 
 **Exam clue / memory trick:** Narrative text without predefined fields is unstructured.
 
@@ -2495,14 +2495,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** The charter replaces all other statutory and regulatory data-processing rules
 - **D.** The charter states that digital records must always be published online
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. The charter specifies obtaining informed patient consent before digitization of medical records**
 
-- **A.** Sahi: 2021 charter digitization se pehle informed consent ka point include karta hai. Operational applicability aur other applicable legal provisions separately assess karne hote hain.
-- **B.** Galat: Charter digitization ko completely ban nahi karta.
-- **C.** Galat: Charter ko every relevant law replace karne wala universal rule nahi samajhna chahiye.
-- **D.** Galat: Online publication charter requirement nahi aur confidentiality violate kar sakti hai.
+- **A.** Correct: The 2021 charter includes an informed-consent provision before digitization of records. Operational applicability and other relevant legal requirements must be assessed separately.
+- **B.** Incorrect: The charter does not prohibit all digitization.
+- **C.** Incorrect: The charter should not be treated as a universal replacement for every applicable law.
+- **D.** Incorrect: The charter does not require public online publication, which may breach confidentiality.
 
 **Exam clue / memory trick:** Question tests the expressly stated charter provision, not all current law.
 
@@ -2521,14 +2521,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** A signature alone does not establish voluntary informed consent
 - **D.** Another person's preferences automatically override the capable patient's choice
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. A signature alone does not establish voluntary informed consent**
 
-- **A.** Galat: Signature document evidence hai lekin coercion ko exclude nahi karta.
-- **B.** Galat: Schedule convenience voluntary consent requirement replace nahi karti.
-- **C.** Sahi: Voluntary choice consent ka key element hai. Pressure concern ko appropriately and privately assess aur escalate karna chahiye.
-- **D.** Galat: Capable patient ki decision authority automatically transfer nahi hoti.
+- **A.** Incorrect: A signature records documentation but does not exclude coercion.
+- **B.** Incorrect: The convenience of a scheduled procedure does not replace voluntary consent.
+- **C.** Correct: Voluntariness is a key element of consent. Privately assess the concern about pressure and escalate appropriately.
+- **D.** Incorrect: The capable patient's decision-making authority does not automatically transfer to another person.
 
 **Exam clue / memory trick:** Informed consent requires voluntariness, not just paperwork.
 
@@ -2547,14 +2547,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Provenance
 - **D.** Coverage
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Provenance**
 
-- **A.** Galat: Appointment scheduled service interaction describe karta hai.
-- **B.** Galat: Location physical place describe karta hai.
-- **C.** Sahi: Provenance resource origin, participating agents aur relevant generation/update activity ki traceability support karta hai.
-- **D.** Galat: Coverage insurance or payment coverage data represent karta hai.
+- **A.** Incorrect: Appointment describes a scheduled service interaction.
+- **B.** Incorrect: Location describes a physical place.
+- **C.** Correct: Provenance supports traceability of resource origin, participating agents and relevant creation or update activities.
+- **D.** Incorrect: Coverage represents insurance or payment coverage information.
 
 **Exam clue / memory trick:** Provenance tells how data came into existence.
 
@@ -2573,14 +2573,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Leave without telling anyone because the scheduled shift has ended
 - **D.** Ask an unrelated visitor to assume nursing responsibility
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Notify the responsible supervisor and arrange safe continuity and handover**
 
-- **A.** Sahi: Safe handover ensure karna aur supervisor ko staffing gap batana patient abandonment risk reduce karta hai. Appropriate workload and occupational support bhi management responsibility hai.
-- **B.** Galat: Pending tasks delete karna unsafe aur misleading hai.
-- **C.** Galat: Uncommunicated departure essential care interrupt kar sakti hai.
-- **D.** Galat: Visitor qualified nursing responsibility automatically assume nahi kar sakta.
+- **A.** Correct: Ensuring a safe handover and notifying the supervisor about the staffing gap reduces the risk of abandonment. Appropriate workload and occupational support are also management responsibilities.
+- **B.** Incorrect: Deleting pending duties is unsafe and misleading.
+- **C.** Incorrect: Leaving without communication can interrupt essential care.
+- **D.** Incorrect: An unrelated visitor cannot automatically assume qualified nursing responsibilities.
 
 **Exam clue / memory trick:** End of schedule does not by itself transfer care responsibility.
 
@@ -2599,14 +2599,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Screen capture
 - **D.** Spreadsheet worksheet
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Digital certificate**
 
-- **A.** Galat: Plain-text note authority-signed certificate nahi.
-- **B.** Sahi: Digital certificate identifier aur public key ke association ko issuing authority ki signed information se establish karta hai.
-- **C.** Galat: Screen capture visual evidence hai, public key binding establish nahi.
-- **D.** Galat: Worksheet calculations and tabular content ke liye hai.
+- **A.** Incorrect: An ordinary plain-text note is not a certification-authority-signed document.
+- **B.** Correct: A digital certificate binds an identifier to a public key through signed information from the issuing authority.
+- **C.** Incorrect: A screen capture is visual evidence but does not establish a trusted identity-key binding.
+- **D.** Incorrect: A spreadsheet supports calculation and tabular information rather than trusted certification.
 
 **Exam clue / memory trick:** Certificate binds identity to its public key.
 
@@ -2627,14 +2627,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Image brightness adjustment
 - **D.** Monitor calibration
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Data governance**
 
-- **A.** Sahi: Data governance responsibilities, decision authority, quality and use rules define karta hai.
-- **B.** Galat: Medication packaging medicines supply safety se related hai.
-- **C.** Galat: Brightness display appearance adjust karta hai, data rules nahi.
-- **D.** Galat: Monitor calibration display accuracy ka technical process hai.
+- **A.** Correct: Data governance defines responsibilities, decision-making authority, and rules for data quality and use.
+- **B.** Incorrect: Medicine packaging relates to medication supply and safety.
+- **C.** Incorrect: Brightness changes display appearance rather than data management rules.
+- **D.** Incorrect: Monitor calibration is a technical procedure for display accuracy.
 
 **Exam clue / memory trick:** Governance defines who is responsible for data and decisions.
 
@@ -2653,14 +2653,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Resolution
 - **D.** Authorization
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Authorization**
 
-- **A.** Galat: Compression storage size kam karta hai.
-- **B.** Galat: Digitization information ko digital representation mein convert karta hai.
-- **C.** Galat: Resolution context ke hisab se image detail ya problem solution describe karta hai, permission decision nahi.
-- **D.** Sahi: Authorization verified identity ke liye allowed actions decide karti hai.
+- **A.** Incorrect: Compression reduces storage size.
+- **B.** Incorrect: Digitization converts information to a digital representation.
+- **C.** Incorrect: Resolution may refer to image detail or problem resolution, depending on the context; it does not determine user permissions.
+- **D.** Correct: Authorization determines which actions an authenticated user is allowed to perform.
 
 **Exam clue / memory trick:** Authorization asks what can you do.
 
@@ -2679,14 +2679,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Use a single workflow without checking whether sites can support it
 - **D.** Require patients to solve every connectivity problem themselves
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Assess site-level readiness and design service pathways suited to local infrastructure and workforce**
 
-- **A.** Sahi: Local readiness assessment connectivity, staffing and care workflow requirements identify karta hai. Design accordingly adjust karna service continuity support karta hai.
-- **B.** Galat: Vendor promotion local operational evidence nahi.
-- **C.** Galat: Uniform design local limitations ignore kar sakta hai.
-- **D.** Galat: Patients par entire technical burden transfer karna inequitable barrier create kar sakta hai.
+- **A.** Correct: Local readiness assessment can identify connectivity, staffing and care-workflow requirements. Adapting services to those needs helps maintain continuity.
+- **B.** Incorrect: Vendor promotional materials do not establish local operational readiness.
+- **C.** Incorrect: A single unchecked workflow may ignore site-level limitations.
+- **D.** Incorrect: Transferring every technical burden to patients may create inequitable barriers.
 
 **Exam clue / memory trick:** Telemedicine requires implementation readiness, not just software.
 
@@ -2705,14 +2705,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** The private home numbers of every nurse
 - **D.** The designated grievance officer's contact details in local language and English at a visible place
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. The designated grievance officer's contact details in local language and English at a visible place**
 
-- **A.** Galat: Hidden contact grievance access ko ineffective banata hai.
-- **B.** Galat: Blank form resolution channel establish nahi karta.
-- **C.** Galat: All nurses ke private phone disclosure unnecessary aur inappropriate hai.
-- **D.** Sahi: Charter designated grievance officer contact information visible local aur English languages mein provide karne ko kehta hai.
+- **A.** Incorrect: A contact hidden from patients makes grievance access ineffective.
+- **B.** Incorrect: A blank form does not establish a way to reach the responsible person.
+- **C.** Incorrect: Disclosing every nurse's private telephone number is unnecessary and inappropriate.
+- **D.** Correct: The specified charter requires visible contact details for the designated grievance officer in the local language and English.
 
 **Exam clue / memory trick:** Grievance process needs an accessible designated contact.
 
@@ -2731,14 +2731,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Use it as authoritative if its icon opens
 - **D.** Treat the file as unverified and arrange integrity investigation or authorized retransmission
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. Treat the file as unverified and arrange integrity investigation or authorized retransmission**
 
-- **A.** Galat: Arbitrary editing evidence corrupt kar sakti hai aur unsafe hai.
-- **B.** Galat: Same filename content match establish nahi karta.
-- **C.** Galat: File open ho jana accurate content prove nahi karta.
-- **D.** Sahi: Checksum mismatch alteration ya transfer problem indicate kar sakta hai. Verification se pehle file ko reliable source nahi treat karna chahiye.
+- **A.** Incorrect: Arbitrary editing may destroy evidence and make the file unsafe to use.
+- **B.** Incorrect: A matching name does not establish matching file contents.
+- **C.** Incorrect: Simply opening a file does not verify accuracy.
+- **D.** Correct: A checksum mismatch may indicate alteration or a transfer issue. The file should not be treated as reliable until appropriately investigated or retransmitted and verified.
 
 **Exam clue / memory trick:** Mismatch means investigate rather than assume.
 
@@ -2757,14 +2757,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** CommunicationRequest
 - **D.** AuditEvent
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. AuditEvent**
 
-- **A.** Galat: FamilyMemberHistory family health history represent karta hai.
-- **B.** Galat: NutritionOrder diet ya feeding order describe karta hai.
-- **C.** Galat: CommunicationRequest message send karne ki request represent karta hai, security audit record nahi.
-- **D.** Sahi: AuditEvent security, privacy aur operational audit ke relevant events represent kar sakta hai.
+- **A.** Incorrect: FamilyMemberHistory represents a person's family health history.
+- **B.** Incorrect: NutritionOrder describes a diet or feeding order.
+- **C.** Incorrect: CommunicationRequest represents a request to communicate something, not a security audit record.
+- **D.** Correct: AuditEvent can represent events relevant to security, privacy and operational auditing.
 
 **Exam clue / memory trick:** AuditEvent logs event for accountability.
 
@@ -2783,14 +2783,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Declare full accessibility because every automated scan passed
 - **D.** Tell users to avoid the only available workflow
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Treat the barrier as unresolved and validate the complete keyboard workflow after correction**
 
-- **A.** Galat: Colour correction keyboard focus trap directly solve nahi karti.
-- **B.** Sahi: Automated scan limited checks karta hai. Real keyboard task failure important accessibility defect hai, complete workflow correction and revalidation needed hai.
-- **C.** Galat: Automated pass real interaction success guarantee nahi karta.
-- **D.** Galat: Avoidance alternative available na hone par exclusion create karta hai.
+- **A.** Incorrect: Changing contrast cannot directly fix a keyboard focus trap.
+- **B.** Correct: Automated scans perform limited checks. Failure to complete a genuine keyboard task is an important accessibility defect that requires correction and validation of the entire workflow.
+- **C.** Incorrect: Passing automated tests does not guarantee successful real interaction.
+- **D.** Incorrect: Avoiding the only available workflow excludes users rather than correcting the barrier.
 
 **Exam clue / memory trick:** Accessibility requires functional interaction testing.
 
@@ -2809,14 +2809,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Formula operator
 - **D.** Password hint
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Quasi-identifier**
 
-- **A.** Galat: Display unit presentation format hai.
-- **B.** Sahi: Quasi-identifier other information ke saath combine hone par identity infer karne mein contribute kar sakta hai.
-- **C.** Galat: Formula operator calculation relation define karta hai.
-- **D.** Galat: Password hint credential recovery prompt hota hai, demographic indirect identifier nahi.
+- **A.** Incorrect: A display unit concerns presentation format.
+- **B.** Correct: A quasi-identifier can contribute to identifying someone when combined with other information.
+- **C.** Incorrect: A formula operator defines a calculation relationship.
+- **D.** Incorrect: A password hint is a credential recovery aid rather than a demographic indirect identifier.
 
 **Exam clue / memory trick:** Indirect attributes in combination can identify people.
 
@@ -2835,16 +2835,16 @@ All items are independently written, with direct source support. Questions that 
 - **C.** MEDIAN
 - **D.** COUNTBLANK
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: D. COUNTBLANK**
 
-- **A.** Galat: AVERAGE arithmetic mean nikalta hai.
-- **B.** Galat: SUM numeric total deta hai.
-- **C.** Galat: MEDIAN ordered values ka middle calculate karta hai.
-- **D.** Sahi: COUNTBLANK specified range mein empty cells count karta hai. Empty text return karne wali formula cells bhi count ho sakti hain.
+- **A.** Incorrect: AVERAGE calculates an arithmetic mean.
+- **B.** Incorrect: SUM returns a numerical total.
+- **C.** Incorrect: MEDIAN calculates the middle of ordered numerical values.
+- **D.** Correct: COUNTBLANK counts blank cells in the specified range. Cells with formulas returning empty text can also be counted.
 
-**Exam clue / memory trick:** Blank ko zero value ke saath confuse mat karo.
+**Exam clue / memory trick:** Do not confuse blank cells with zero values.
 
 **Clinical or academic reference:** [Direct source](https://support.microsoft.com/en-us/excel/functions/countblank-function) (original practice, not historical provenance).
 
@@ -2861,14 +2861,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Pseudonymization
 - **D.** Lossless compression
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Pseudonymization**
 
-- **A.** Galat: Publication data share karna hai, identifier replacement nahi.
-- **B.** Galat: Index sorting order change karta hai, identifiers hide nahi.
-- **C.** Sahi: Pseudonymization direct identifiers replace karke exposure reduce karta hai, lekin linkage ya re-identification possibility reh sakti hai.
-- **D.** Galat: Lossless compression original data recoverable form mein compress karta hai, privacy protection automatically nahi.
+- **A.** Incorrect: Publication means sharing data rather than replacing identifiers.
+- **B.** Incorrect: Sorting changes record order rather than concealing identifiers.
+- **C.** Correct: Pseudonymization replaces direct identifiers to reduce immediate exposure, but linkage and re-identification may still be possible.
+- **D.** Incorrect: Lossless compression reduces data size while allowing the original information to be recovered. It does not automatically protect privacy.
 
 **Exam clue / memory trick:** Pseudonymized does not automatically mean anonymous.
 
@@ -2887,14 +2887,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Changing its filename
 - **D.** Making an additional printed copy
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Cryptographic digital signature**
 
-- **A.** Galat: Colour cosmetic property hai.
-- **B.** Sahi: Digital signature correctly verified ho to document change detect karne aur signer origin authentication mein support karti hai.
-- **C.** Galat: Filename badalne se origin or data integrity verify nahi hota.
-- **D.** Galat: Print copy cryptographic origin verification nahi hai.
+- **A.** Incorrect: Changing color only affects appearance.
+- **B.** Correct: Correct verification of a cryptographic digital signature can help authenticate the signing origin and detect alteration of the document.
+- **C.** Incorrect: Changing a filename cannot establish the origin or integrity of data.
+- **D.** Incorrect: A printed copy does not provide cryptographic verification of origin.
 
 **Exam clue / memory trick:** Signature verification is different from appearance.
 
@@ -2913,14 +2913,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Only the system's installation date
 - **D.** Overall accuracy repeated in a larger font
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. Validation results separately for the relevant age groups with adequate sample information**
 
-- **A.** Galat: Developer count patient group performance nahi batata.
-- **B.** Sahi: Group-wise validation metrics aur sample context se unequal error patterns identify ho sakte hain.
-- **C.** Galat: Installation date performance by group establish nahi karti.
-- **D.** Galat: Overall score repeat karna subgroup evidence add nahi karta.
+- **A.** Incorrect: The number of developers does not describe performance for patient groups.
+- **B.** Correct: Group-specific validation metrics and adequate information about the samples can help reveal unequal error patterns.
+- **C.** Incorrect: Installation date does not establish group-specific performance.
+- **D.** Incorrect: Repeating the overall score does not add subgroup evidence.
 
 **Exam clue / memory trick:** Overall performance can conceal subgroup differences.
 
@@ -2939,14 +2939,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** No trained assistance because a referral letter was issued
 - **D.** A billing clerk to perform all clinical monitoring
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: B. A suitably qualified and trained person to monitor and manage the patient's condition until handover**
 
-- **A.** Galat: Driver ki role aur clinical competence alag issue hain. Required monitoring ke liye trained care chahiye.
-- **B.** Sahi: Charter trained qualified person ko referral journey mein monitoring and management ke liye arrange karne ki expectation describe karta hai.
-- **C.** Galat: Referral letter care continuity replace nahi karta.
-- **D.** Galat: Billing clerk qualification automatically clinical monitoring establish nahi karti.
+- **A.** Incorrect: A driver's role and clinical competence are separate considerations. Necessary monitoring requires a suitably trained person.
+- **B.** Correct: The specified charter describes arranging a qualified and trained person to monitor and manage the patient's condition during referral transport until handover.
+- **C.** Incorrect: A referral letter does not provide continuous clinical care during travel.
+- **D.** Incorrect: Working as a billing clerk does not establish clinical monitoring competence.
 
 **Exam clue / memory trick:** Safe referral includes appropriate trained escort and handover.
 
@@ -2965,14 +2965,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Text indexing
 - **D.** Data entry
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Patch management**
 
-- **A.** Sahi: Patch management approved updates ka controlled lifecycle cover karta hai, installation and verification included.
-- **B.** Galat: Barcode generation machine-readable label banata hai.
-- **C.** Galat: Text indexing lookup optimize karta hai.
-- **D.** Galat: Data entry information record karna hai.
+- **A.** Correct: Patch management covers the controlled lifecycle of approved updates, including installation and verification.
+- **B.** Incorrect: Barcode generation creates machine-readable labels.
+- **C.** Incorrect: Text indexing supports efficient lookup.
+- **D.** Incorrect: Data entry records information.
 
 **Exam clue / memory trick:** Patch updates need managed verification.
 
@@ -2991,14 +2991,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** They represent the same instant when the stated offsets are interpreted correctly
 - **D.** The two records are incomparable solely because one uses a Z suffix
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. They represent the same instant when the stated offsets are interpreted correctly**
 
-- **A.** Galat: Offset conversion date ko previous day nahi le jata in this example.
-- **B.** Galat: Local clock difference ko absolute time difference samajhna incorrect hai.
-- **C.** Sahi: Z UTC time hai. 19:30 at +05:30 means UTC 14:00 on the same date. Therefore both same instant denote karte hain, clinical record identity and event linkage separately verify honi chahiye.
-- **D.** Galat: Z UTC indicate karta hai, therefore offset normalization se comparison possible hai.
+- **A.** Incorrect: The given time-zone conversion does not cross into the preceding day.
+- **B.** Incorrect: Different local clock values are not necessarily different absolute times.
+- **C.** Correct: Z indicates UTC. 19:30 at UTC+05:30 equals 14:00 UTC on the same date. The timestamps therefore represent the same instant. Confirm clinical event identity and record linkage separately.
+- **D.** Incorrect: The Z suffix indicates UTC, allowing comparison after offset normalization.
 
 **Exam clue / memory trick:** Normalize time zone before interpreting event order.
 
@@ -3017,14 +3017,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Print
 - **D.** Authenticate the final reader only
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. Transform**
 
-- **A.** Sahi: Transform stage data clean and standardize karti hai according to defined rules. Original source and change logic traceable rehna chahiye.
-- **B.** Galat: Unchecked load inconsistent fields propagate kar sakta hai.
-- **C.** Galat: Printing data representations standardize nahi karta.
-- **D.** Galat: Reader authentication access control hai, formatting transformation nahi.
+- **A.** Correct: The transform stage cleans and standardizes data according to defined rules. Preserve the original source and traceability of the change logic.
+- **B.** Incorrect: Loading without checking can propagate inconsistent fields.
+- **C.** Incorrect: Printing does not standardize data representations.
+- **D.** Incorrect: Authentication concerns access control, not transformation of data formats.
 
 **Exam clue / memory trick:** Transform before loading standardized data.
 
@@ -3043,14 +3043,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** The Data Fiduciary remains responsible for statutory compliance notwithstanding the contrary agreement
 - **D.** The hospital's responsibility exists only if all processing is performed manually
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. The Data Fiduciary remains responsible for statutory compliance notwithstanding the contrary agreement**
 
-- **A.** Galat: Contract statutory responsibility ko remove nahi kar sakta as provision describes.
-- **B.** Galat: Affected patient processing compliance ke liye hospital ka substitute nahi.
-- **C.** Sahi: Section 8(1) processing by itself ya behalf par vendor se ho, contrary agreement ke bawajood fiduciary responsibility retain karta hai.
-- **D.** Galat: Responsibility digital processing context ki hai, manual-only distinction incorrect hai.
+- **A.** Incorrect: Under the stated enacted provision, a contract does not remove statutory responsibility.
+- **B.** Incorrect: Patients are not responsible for compliance in place of the hospital processing their data.
+- **C.** Correct: Enacted section 8(1) retains the Data Fiduciary's responsibility for processing by itself or on its behalf, notwithstanding a contrary agreement.
+- **D.** Incorrect: The provision concerns digital personal-data processing rather than only manual work.
 
 **Exam clue / memory trick:** Outsourcing processing does not outsource accountability.
 
@@ -3069,14 +3069,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Facilitate understandable and relevant information about the procedure, risks and expected charges before decision
 - **D.** Provide a payment demand without clinical information
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Facilitate understandable and relevant information about the procedure, risks and expected charges before decision**
 
-- **A.** Galat: Late billing information decision making ko support nahi karti.
-- **B.** Galat: Questions prevent karna informed participation ke against hai.
-- **C.** Sahi: Charter relevant investigation, benefits or complications aur expected costs ki information patient ko informed decision se pehle provide karne ka right list karta hai.
-- **D.** Galat: Payment alone risks and care information missing chhodta hai.
+- **A.** Incorrect: Information provided only after a procedure does not support the earlier decision.
+- **B.** Incorrect: Preventing questions conflicts with informed participation.
+- **C.** Correct: The specified charter recognizes the patient's right to adequate relevant information about investigations, expected results, possible complications and expected costs before making a decision.
+- **D.** Incorrect: A payment demand alone omits relevant clinical and risk information.
 
 **Exam clue / memory trick:** Information before nonurgent decision includes clinical and cost context.
 
@@ -3095,14 +3095,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Vulnerability
 - **D.** Software user role
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: C. Vulnerability**
 
-- **A.** Galat: Visualization data ko visual form mein present karti hai.
-- **B.** Galat: Clinical outcome patient care result hai, system weakness ka term nahi.
-- **C.** Sahi: Vulnerability system ya controls ki weakness hai jise threat exploit kar sakta hai. Exploitation already hua ho, yeh zaroori nahi.
-- **D.** Galat: User role responsibilities and access define karta hai.
+- **A.** Incorrect: Data visualization presents information visually.
+- **B.** Incorrect: A clinical outcome is a result of care rather than a system weakness.
+- **C.** Correct: A vulnerability is a weakness in a system or its controls that a threat could exploit. Exploitation need not have already occurred.
+- **D.** Incorrect: User roles define responsibilities and access rather than weaknesses.
 
 **Exam clue / memory trick:** Vulnerability is a weakness, not proof of an incident.
 
@@ -3121,14 +3121,14 @@ All items are independently written, with direct source support. Questions that 
 - **C.** Multiply the new row count by an arbitrary constant
 - **D.** Change the dashboard heading font and approve the result
 
-<details><summary>Answer aur explanation</summary>
+<details><summary>Answer and explanation</summary>
 
 **Correct: A. The aggregation changed the unit of analysis, so the session measure must be recalculated from appropriate session-level data**
 
-- **A.** Sahi: Participant-level aggregation se rows ka meaning session se participant mein change ho gaya. Correct session total appropriate granular data or valid aggregation se calculate karna hoga.
-- **B.** Galat: Names unchanged hone se row definition unchanged prove nahi hoti.
-- **C.** Galat: Arbitrary multiplier actual session attendance variation represent nahi karta.
-- **D.** Galat: Formatting metric definition problem fix nahi karti.
+- **A.** Correct: Aggregation at participant level changes each row's meaning from session to participant. Recalculate session totals from appropriate detailed data or a valid aggregation.
+- **B.** Incorrect: Unchanged names do not mean the row definition has stayed the same.
+- **C.** Incorrect: An arbitrary multiplier cannot represent actual differences in session attendance.
+- **D.** Incorrect: Formatting does not correct a wrongly defined metric.
 
 **Exam clue / memory trick:** Always verify the unit of observation after aggregation.
 

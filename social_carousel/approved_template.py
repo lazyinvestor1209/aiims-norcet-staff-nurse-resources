@@ -9,6 +9,7 @@ import os,subprocess,tempfile,math
 from functools import lru_cache
 OUT=Path(__file__).parent
 W,H=1080,1350
+SLIDE_COUNT=6
 FONT=Path('/usr/share/fonts/truetype/artifacts/inter')
 NAVY='#162B42'; BRAND='#245EA7'; SKY='#E7F5FF'; SKY2='#C8E8FD'
 DEEP='#164F80'; WHITE='#FFFFFF'; INK=NAVY; MUTED='#465C73'; BORDER='#C8DEED'
@@ -101,7 +102,7 @@ def header(im,d,subject='CHILD HEALTH NURSING'):
     paste_logo(im,64,47,65)
     wordmark(d,147,45,44)
     tx(d,(149,101),'N U R S I N G',17,MUTED,True)
-    tx(d,(1016,57),'NORCET PRACTICE',20,BRAND,True,'rt')
+    tx(d,(1016,54),'NORCET • Staff Nurse',24,BRAND,True,'rt')
     tx(d,(1016,89),subject.upper(),19,MUTED,False,'rt')
     d.line((64,150,1016,150),fill=BORDER,width=2)
 def footer(d,page,dark=False):
@@ -109,8 +110,8 @@ def footer(d,page,dark=False):
     d.line((64,1218,1016,1218),fill=line,width=2)
     icon(d,64,1252,'instagram',33,color,3)
     tx(d,(110,1252),IG,29,color,True)
-    for i in range(5): rr(d,(812+i*25,1265,830+i*25,1271),3,('#93D0FC' if dark else BRAND) if i==page-1 else line)
-    tx(d,(1016,1259),f'{page}/5',22,color,False,'rt')
+    for i in range(SLIDE_COUNT): rr(d,(802+i*25,1265,820+i*25,1271),3,('#93D0FC' if dark else BRAND) if i==page-1 else line)
+    tx(d,(1016,1259),f'{page}/{SLIDE_COUNT}',22,color,False,'rt')
 def exam_label(d,exam,y=188,dark=False):
     # Small factual label, not a loud decorative badge.
     size=22
@@ -190,43 +191,33 @@ def answer(page,num,exam,letter,title,explain,tip,subject,difficulty=None):
     para(d,91,989,tip,tip_size,893,WHITE,True,1.26)
     footer(d,page)
     return im
-def promo(page=5,stats=None):
+def promo(page=6,stats=None):
+    if page!=SLIDE_COUNT: raise ValueError("Promotion belongs on the sixth slide.")
     im=bg();d=ImageDraw.Draw(im);header(im,d,'YOUR STUDY PARTNER')
-    # Same sky-blue background and branded header; an uncluttered promotional hero.
-    rr(d,(64,189,1016,474),28,DEEP)
+    # Same sky-blue identity, with a dedicated final promotional card.
+    rr(d,(64,189,1016,485),28,DEEP)
     paste_logo(im,101,226,92)
     tx(d,(220,226),'Make every day count.',43,WHITE,True)
-    tx(d,(220,283),'Free nursing exam preparation',30,'#D1EDFF',False)
-    if stats:
-        tx(d,(101,365),stats['questions'],72,WHITE,True)
-        tx(d,(439,390),'practice & mock question slots',29,'#D1EDFF',True)
+    tx(d,(220,283),'Free nursing exam preparation',30,'#D1EDFF')
+    if stats and stats.get('question_metric')=='unique_scoreable':
+        tx(d,(101,358),stats['questions'],72,WHITE,True)
+        tx(d,(103,440),'unique practice and mock questions',27,'#D1EDFF',True)
     else:
         tx(d,(101,371),'Practice MCQs + mock tests',48,WHITE,True)
-    # Two verified current mock counts.
-    rr(d,(64,495,530,629),23,WHITE,BORDER,2)
-    rr(d,(550,495,1016,629),23,WHITE,BORDER,2)
-    if stats:
-        tx(d,(89,516),stats['chapter_mocks'],51,BRAND,True);tx(d,(89,583),'Chapter mocks',25,INK,True)
-        tx(d,(575,516),stats['full_mocks'],51,BRAND,True);tx(d,(575,583),'Full NORCET mocks',25,INK,True)
-    else:
-        tx(d,(89,526),'Chapter mocks',34,BRAND,True);tx(d,(89,583),'Topic-wise practice',25,INK,True)
-        tx(d,(575,526),'NORCET mocks',34,BRAND,True);tx(d,(575,583),'Exam-style practice',25,INK,True)
-    cards=[('calendar','Daily study streaks'),('chart','Track marks & progress'),('book','Notes & PYQ practice')]
+    cards=[('book','Free chapter and NORCET mocks'),('calendar','Daily study streaks'),('chart','Track your learning progress')]
     for i,(ico,label) in enumerate(cards):
-        y=653+i*76
-        rr(d,(64,y,1016,y+64),16,'#F4FAFF',BORDER,2)
-        icon(d,88,y+16,ico,32,BRAND,3)
-        tx(d,(138,y+18),label,29,INK,True)
-    rr(d,(64,901,1016,1000),22,BRAND)
-    tx(d,(91,920),'Start practising for FREE',32,WHITE,True)
-    tx(d,(91,960),'Link in bio',23,'#E1F0FF',False)
-    icon(d,953,934,'arrow',38,WHITE,4)
-    icon(d,69,1029,'globe',34,BRAND,3);tx(d,(119,1030),DOMAIN,29,BRAND,True)
-    icon(d,69,1082,'instagram',34,BRAND,3);tx(d,(119,1083),IG,28,BRAND,True)
-    icon(d,69,1136,'telegram',34,BRAND,3);tx(d,(119,1137),TG,28,BRAND,True)
+        y=516+i*91
+        rr(d,(64,y,1016,y+76),20,WHITE,BORDER,2)
+        icon(d,91,y+21,ico,34,BRAND,3)
+        tx(d,(145,y+21),label,31,INK,True)
+    rr(d,(64,807,1016,909),22,BRAND)
+    tx(d,(91,827),'Start practising for FREE',36,WHITE,True)
+    tx(d,(91,875),'Link in bio',23,'#E1F0FF')
+    icon(d,953,838,'arrow',38,WHITE,4)
+    tx(d,(64,940),'Save this post and share it with friends.',32,BRAND,True)
+    icon(d,69,1001,'globe',34,BRAND,3);tx(d,(119,1002),DOMAIN,29,BRAND,True)
+    icon(d,69,1056,'instagram',34,BRAND,3);tx(d,(119,1057),IG,28,BRAND,True)
+    icon(d,69,1111,'telegram',34,BRAND,3);tx(d,(119,1112),TG,28,BRAND,True)
     tx(d,(1016,1165),'FOLLOW US',23,BRAND,True,'rt')
-    d.line((64,1218,1016,1218),fill=BORDER,width=2)
-    tx(d,(64,1254),'Comment your score: 0/2 · 1/2 · 2/2',26,BRAND,True)
-    for i in range(5): rr(d,(812+i*25,1265,830+i*25,1271),3,BRAND if i==page-1 else BORDER)
-    tx(d,(1016,1259),f'{page}/5',22,BRAND,False,'rt')
+    footer(d,page)
     return im

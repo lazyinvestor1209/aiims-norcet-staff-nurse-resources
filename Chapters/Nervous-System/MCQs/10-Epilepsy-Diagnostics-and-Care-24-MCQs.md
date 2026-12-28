@@ -19,17 +19,17 @@
 - **C.** They measure the pressure inside the skull.
 - **D.** They measure oxygen saturation through the scalp.
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. They detect electrical activity rather than delivering therapeutic electrical shocks.**
 
-**A. Incorrect:** EEG diagnostic test hai. Seizure treatment clinical plan ke according alag se diya jata hai.
+**A. Incorrect:** EEG is a diagnostic recording test. Treatment for seizures is provided separately according to the clinical plan.
 
-**B. Correct:** EEG electrodes scalp se brain activity ke small electrical signals record karte hain. Routine recording brain ko shock dene ka treatment nahi hai. Patient ko procedure samjhana anxiety kam kar sakta hai.
+**B. Correct:** EEG electrodes detect small electrical signals from brain activity through the scalp. Routine EEG does not deliver a therapeutic shock. Explaining the procedure may reduce patient anxiety.
 
-**C. Incorrect:** Scalp electrodes electrical signals record karte hain. Intracranial pressure measurement ke liye alag assessment aur monitoring methods use hote hain.
+**C. Incorrect:** Scalp EEG records electrical activity. Intracranial pressure requires different assessment and monitoring methods.
 
-**D. Incorrect:** Oxygen saturation ke liye pulse oximetry jaise methods use hote hain. EEG electrical activity ka record banata hai.
+**D. Incorrect:** Pulse oximetry and other methods measure oxygen saturation. EEG records brain electrical activity.
 
 **Exam clue:** EEG records electrical signals.
 
@@ -48,19 +48,19 @@
 - **C.** Shave the entire scalp without instruction.
 - **D.** Wash and dry the hair and avoid styling products.
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Wash and dry the hair and avoid styling products.**
 
-**A. Incorrect:** Wax electrode contact aur attachment ko interfere kar sakta hai. Clean hair better preparation hai.
+**A. Incorrect:** Hair wax may interfere with electrode contact and attachment. Clean hair is preferable.
 
-**B. Incorrect:** Routine preparation mein dry hair preferred hai. Wet hair ki zaroorat nahi hoti.
+**B. Incorrect:** Dry hair is generally preferred for routine preparation; wet hair is not required.
 
-**C. Incorrect:** Routine scalp EEG ke liye complete shaving generally required nahi hoti. Unnecessary shaving se patient discomfort ho sakta hai.
+**C. Incorrect:** Complete head shaving is generally unnecessary for routine scalp EEG and may cause avoidable discomfort.
 
-**D. Correct:** Clean dry hair se electrodes scalp par properly attach ho sakte hain. Gel ya wax attachment ko affect kar sakte hain. Patient ko laboratory ki specific instructions follow karni chahiye.
+**D. Correct:** Clean, dry hair helps electrodes attach correctly to the scalp. Gel or wax may interfere with attachment, so follow the laboratory's particular instructions.
 
-**Exam clue:** EEG se pehle clean, dry hair rakho.
+**Exam clue:** Keep hair clean and dry before EEG.
 
 **Clinical reference:** [Relevant clinical source](https://www.nhs.uk/tests-and-treatments/electroencephalogram/).
 
@@ -77,17 +77,17 @@
 - **C.** A single blood glucose measurement
 - **D.** A resting echocardiogram
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Ambulatory EEG**
 
-**A. Correct:** Ambulatory EEG mein portable recorder patient ke saath rehta hai. Longer recording se usual routine ya sleep mein electrical events capture karne ka chance mil sakta hai.
+**A. Correct:** Ambulatory EEG uses a portable recorder worn by the patient. Prolonged recording can help capture electrical events during daily activities or sleep.
 
-**B. Incorrect:** Radiograph bone structure ki image deta hai. Brain electrical activity continuously record nahi karta.
+**B. Incorrect:** A radiograph images bone structure and does not continuously record brain electrical activity.
 
-**C. Incorrect:** Glucose test metabolic information deta hai. Prolonged brain signal recording nahi karta.
+**C. Incorrect:** Glucose testing provides metabolic information rather than prolonged brain signal recording.
 
-**D. Incorrect:** Echocardiogram heart structure aur function assess karta hai. Yeh brain electrical recording nahi hai.
+**D. Incorrect:** An echocardiogram assesses heart structure and function, not brain electrical activity.
 
 **Exam clue:** Portable long recording means ambulatory EEG.
 
@@ -106,19 +106,19 @@
 - **C.** The observed duration, symptoms and recovery pattern
 - **D.** Only the date of the next appointment
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. The observed duration, symptoms and recovery pattern**
 
-**A. Incorrect:** Room number event ki clinical characteristics explain nahi karta. Observations ko accurately record karna chahiye.
+**A. Incorrect:** A room number does not describe the clinical characteristics of an event. Record what was actually observed accurately.
 
-**B. Incorrect:** Diagnosis specialist evaluation se hoti hai. Diary mein observed facts aur uncertainty clearly likhna zyada useful hai.
+**B. Incorrect:** Diagnosis requires specialist evaluation. A diary should record observed facts and any uncertainty instead of guessing a diagnosis.
 
-**C. Correct:** Seizure diary mein actual event ka description, duration aur recovery likhne se team pattern compare kar sakti hai. Medicine timing aur possible triggers bhi relevant ho sakte hain.
+**C. Correct:** Describe the event, its duration and recovery in a seizure diary so the team can compare patterns. Medication timing and possible triggers may also be relevant.
 
-**D. Incorrect:** Appointment useful administrative information hai, lekin event ka clinical record replace nahi karta.
+**D. Incorrect:** Appointment details are useful for administration but do not replace the event's clinical description.
 
-**Exam clue:** Diary mein observation likho, diagnosis guess nahi.
+**Exam clue:** Record observations in a diary rather than guessing a diagnosis.
 
 **Clinical reference:** [Relevant clinical source](https://www.epilepsy.com/manage/tracking/seizure-diaries).
 
@@ -135,19 +135,19 @@
 - **C.** Systematic upper diaphragm exercise programme
 - **D.** Sudden unexpected death in epilepsy
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Sudden unexpected death in epilepsy**
 
-**A. Incorrect:** Yeh standard SUDEP expansion nahi hai. Drug clearance epilepsy mortality ki terminology se alag hai.
+**A. Incorrect:** This is not the standard expansion of SUDEP. Drug clearance is a separate concept from epilepsy-related mortality.
 
-**B. Incorrect:** Urinary drainage ek alag clinical procedure hai. SUDEP epilepsy-related death ka term hai.
+**B. Incorrect:** Urinary drainage is a separate clinical procedure. SUDEP concerns epilepsy-related death.
 
-**C. Incorrect:** Diaphragm exercise respiratory rehabilitation se related ho sakti hai. Yeh epilepsy mortality terminology nahi hai.
+**C. Incorrect:** Diaphragm exercise may belong to respiratory rehabilitation and is unrelated to epilepsy mortality terminology.
 
-**D. Correct:** SUDEP epilepsy wale person ki sudden unexpected death ko describe karta hai jab defined criteria ke under another explanation nahi milti. Yeh risk counselling ka important topic hai, lekin har seizure ka outcome death nahi hota.
+**D. Correct:** SUDEP means sudden unexpected death in a person with epilepsy when no other cause is identified under the defined criteria. It is an important topic for risk counseling, but death is not the outcome of every seizure.
 
-**Exam clue:** SUDEP epilepsy-related mortality counselling ka term hai.
+**Exam clue:** SUDEP is an important topic in counseling about epilepsy-related mortality.
 
 **Clinical reference:** [Relevant clinical source](https://www.nice.org.uk/guidance/ng217/chapter/principles-of-treatment-safety-monitoring-and-withdrawal).
 
@@ -164,19 +164,19 @@
 - **C.** Clonic
 - **D.** Myoclonic
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Atonic**
 
-**A. Incorrect:** Tonic event mein sustained muscle stiffening hoti hai. Yahan tone lose ho raha hai.
+**A. Incorrect:** A tonic event involves sustained muscle stiffening; this child instead loses muscle tone.
 
-**B. Correct:** Atonic seizure mein muscle tone suddenly decrease ya lose ho sakta hai. Head drop ya fall ho sakta hai. Actual event ka assessment zaroori hai, kyunki other causes bhi possible hain.
+**B. Correct:** An atonic seizure can cause sudden reduction or loss of muscle tone, leading to a head drop or fall. Assess the actual event because other causes are also possible.
 
-**C. Incorrect:** Clonic movement rhythmic repetitive jerking hoti hai. Sudden loss of tone is descriptor se different hai.
+**C. Incorrect:** Clonic movement consists of rhythmic repetitive jerks rather than sudden loss of muscle tone.
 
-**D. Incorrect:** Myoclonic movement short shock-like jerk hoti hai. Yahan main feature abrupt loss of tone hai.
+**D. Incorrect:** Myoclonus is a brief shock-like jerk. The defining observation here is sudden loss of muscle tone.
 
-**Exam clue:** Atonic mein tone suddenly kam hota hai.
+**Exam clue:** Atonic means a sudden reduction or loss of muscle tone.
 
 **Clinical reference:** [Relevant clinical source](https://www.nice.org.uk/guidance/ng217/chapter/treating-epileptic-seizures-in-children-young-people-and-adults).
 
@@ -193,19 +193,19 @@
 - **C.** A brief shock-like involuntary muscle contraction
 - **D.** A voluntary slow stretching movement
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. A brief shock-like involuntary muscle contraction**
 
-**A. Incorrect:** Sustained stiffening tonic feature se zyada consistent hai. Myoclonic jerk brief hota hai.
+**A. Incorrect:** Sustained stiffening more closely fits a tonic feature. A myoclonic jerk is brief.
 
-**B. Incorrect:** Long-term weakness progressive disorder ka clue ho sakti hai. Myoclonus sudden movement hai.
+**B. Incorrect:** Long-term weakness may suggest a progressive disorder, whereas myoclonus is a sudden movement.
 
-**C. Correct:** Myoclonic jerk bahut short sudden movement hoti hai, jaise ek jhatka. Har jerk epilepsy nahi hota, isliye symptoms aur specialist assessment ko saath consider karna chahiye.
+**C. Correct:** A myoclonic jerk is a very brief, sudden movement like a shock. Not every jerk is due to epilepsy, so consider the symptoms and specialist assessment together.
 
-**D. Incorrect:** Voluntary stretch patient ki planned movement hai. Myoclonic jerk involuntary hota hai.
+**D. Incorrect:** Voluntary stretching is a planned movement. Myoclonic jerks are involuntary.
 
-**Exam clue:** Myoclonus brief shock-like jerk hai.
+**Exam clue:** Myoclonus is a brief shock-like jerk.
 
 **Clinical reference:** [Relevant clinical source](https://www.nice.org.uk/guidance/ng217/chapter/treating-epileptic-seizures-in-children-young-people-and-adults).
 
@@ -222,19 +222,19 @@
 - **C.** An optical dispensing shop
 - **D.** A vaccination-only clinic
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. A tertiary epilepsy service**
 
-**A. Correct:** Tertiary epilepsy service mein complex diagnosis aur specialized treatment evaluate kiye ja sakte hain. Nurse patient ko referral process aur medication records prepare karne mein help karti hai.
+**A. Correct:** Tertiary epilepsy services can assess complex diagnoses and specialist treatments. Nurses can assist referral and help prepare medication records.
 
-**B. Incorrect:** Dental care important ho sakti hai, lekin complex epilepsy treatment evaluate karna iska role nahi hai.
+**B. Incorrect:** Dental care is valuable but does not evaluate complex epilepsy treatment.
 
-**C. Incorrect:** Optical shop visual aids se related hai. Drug-resistant epilepsy ka specialist assessment nahi karta.
+**C. Incorrect:** Optical services provide visual aids rather than specialist assessment of drug-resistant epilepsy.
 
-**D. Incorrect:** Vaccination preventive care hai. Persistent seizures ki specialized diagnostic review ke liye epilepsy service chahiye.
+**D. Incorrect:** Vaccination is preventive care, whereas persistent seizures require specialist epilepsy assessment.
 
-**Exam clue:** Complex uncontrolled epilepsy mein specialist referral useful hai.
+**Exam clue:** Specialist referral is useful for complex uncontrolled epilepsy.
 
 **Clinical reference:** [Relevant clinical source](https://www.nice.org.uk/guidance/ng217/chapter/diagnosis-and-assessment-of-epilepsy).
 
@@ -251,19 +251,19 @@
 - **C.** Only in the child's memory
 - **D.** On a public noticeboard containing all private medical details
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Where authorized trained caregivers can access it promptly**
 
-**A. Incorrect:** Secure records important hain, lekin authorized caregiver ko emergency instructions timely milne chahiye.
+**A. Incorrect:** Secure records matter, but authorized caregivers must have timely access to emergency instructions.
 
-**B. Correct:** Emergency ke samay staff ko child ka specific plan jaldi milna chahiye. Appropriate consent aur privacy ke saath plan accessible rakhne se agreed response timely ho sakta hai.
+**B. Correct:** Staff need quick access to the child's individual plan during emergencies. Appropriate consent and privacy safeguards help make the agreed response timely.
 
-**C. Incorrect:** Child emergency mein plan explain nahi kar pa sakta. Trained adults ke paas instructions available honi chahiye.
+**C. Incorrect:** A child may not be able to explain the plan during an emergency. Trained adults need access to the instructions.
 
-**D. Incorrect:** Public display unnecessary privacy breach kar sakta hai. Authorized staff ke liye appropriate restricted access better hai.
+**D. Incorrect:** Public display can unnecessarily breach privacy. Appropriate restricted access for authorized staff is preferable.
 
-**Exam clue:** Emergency plan accessible bhi ho aur confidential bhi.
+**Exam clue:** Keep the emergency plan both accessible to authorized staff and confidential.
 
 **Clinical reference:** [Relevant clinical source](https://www.epilepsy.com/treatment/seizure-rescue-therapies).
 
@@ -280,19 +280,19 @@
 - **C.** To identify cardiac conditions that can mimic seizure-like events.
 - **D.** To establish that every blackout is caused by epilepsy.
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. To identify cardiac conditions that can mimic seizure-like events.**
 
-**A. Incorrect:** ECG heart ki electrical activity record karta hai. Cortical activity ke liye EEG jaise neurological investigations use hote hain.
+**A. Incorrect:** ECG records the heart's electrical activity. Neurological investigations such as EEG record cortical activity.
 
-**B. Incorrect:** Event history diagnosis mein important hai. ECG ek additional test hai, history ka replacement nahi.
+**B. Incorrect:** An event history matters in diagnosis. ECG is an additional investigation rather than a substitute for the history.
 
-**C. Correct:** Kuch arrhythmia aur cardiac syncope mein cerebral blood flow temporarily kam ho sakta hai aur seizure-like movement bhi aa sakti hai. ECG cardiac clues detect karne mein help karta hai. Normal ECG se epilepsy confirm ya cardiac cause completely exclude nahi hota.
+**C. Correct:** Some arrhythmias and cardiac syncope can temporarily reduce cerebral blood flow and produce seizure-like movements. ECG can detect cardiac clues. A normal ECG neither confirms epilepsy nor completely excludes a cardiac cause.
 
-**D. Incorrect:** ECG ka purpose alternate cardiac explanation assess karna hai. Har blackout seizure nahi hota.
+**D. Incorrect:** ECG helps assess possible cardiac explanations. Not every blackout is a seizure.
 
-**Exam clue:** First suspected seizure mein cardiac mimic bhi consider karo.
+**Exam clue:** Consider cardiac conditions that can mimic a first suspected seizure.
 
 **Clinical reference:** [Relevant clinical source](https://www.nice.org.uk/guidance/ng217/chapter/diagnosis-and-assessment-of-epilepsy).
 
@@ -309,19 +309,19 @@
 - **C.** Only after a second confirmed seizure.
 - **D.** Only while the patient is actively convulsing.
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Ideally within 72 hours of the seizure.**
 
-**A. Correct:** NICE early EEG ko support karta hai aur test request hone par ideally 72 hours ke andar karne ki recommendation deta hai. Scheduling timely honi chahiye, lekin urgent clinical needs ko delay nahi karna chahiye.
+**A. Correct:** NICE recommends performing a requested EEG as soon as possible after a first seizure, ideally within 72 hours of the seizure itself. Arrange timely testing without delaying urgent clinical care.
 
-**B. Incorrect:** Itna delay recommendation ke early assessment goal se match nahi karta.
+**B. Incorrect:** Such a delay does not match the recommendation for early assessment.
 
-**C. Incorrect:** First suspected seizure ke baad bhi specialist EEG consider kar sakta hai. Second event ka wait compulsory nahi hai.
+**C. Incorrect:** Specialists may consider EEG after a first suspected seizure; a second event is not a compulsory prerequisite.
 
-**D. Incorrect:** Routine EEG active convulsion ke bina bhi record ho sakta hai. Ongoing convulsion emergency management ka separate situation hai.
+**D. Incorrect:** Routine EEG can be recorded without an active convulsion. An ongoing convulsion requires separate emergency management.
 
-**Exam clue:** Requested first-seizure EEG ideally 72 hours ke andar.
+**Exam clue:** If requested after a first seizure, EEG should ideally take place within 72 hours of that seizure.
 
 **Clinical reference:** [Relevant clinical source](https://www.nice.org.uk/guidance/ng217/chapter/diagnosis-and-assessment-of-epilepsy).
 
@@ -338,19 +338,19 @@
 - **C.** Immediate lifelong treatment based only on the normal EEG.
 - **D.** A sleep-deprived EEG after discussing its risks and benefits.
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. A sleep-deprived EEG after discussing its risks and benefits.**
 
-**A. Incorrect:** Unsupervised seizure provoke karna unsafe hai. Test specialist supervision aur individualized instructions ke saath hota hai.
+**A. Incorrect:** Provoking seizures without supervision is unsafe. Testing requires specialist supervision and individualized instructions.
 
-**B. Incorrect:** Normal routine EEG epilepsy exclude nahi karta. Clinical uncertainty ho toh further investigation consider ho sakti hai.
+**B. Incorrect:** A normal routine EEG does not exclude epilepsy. Further testing may be considered when diagnostic uncertainty remains.
 
-**C. Incorrect:** Normal report alone lifelong prescription decide nahi karti. Diagnosis aur risk individualized clinical review se assess hote hain.
+**C. Incorrect:** A normal report alone cannot determine lifelong prescription needs. Assess diagnosis and risk through individualized clinical review.
 
-**D. Correct:** Sleep-deprived recording se sleep-related electrical activity ya abnormalities detect karne mein additional help mil sakti hai. Patient ko specific sleep instructions aur safe transport ke baare mein explain karna chahiye.
+**D. Correct:** A sleep-deprived EEG may provide additional information about sleep-related electrical abnormalities. Explain the specific sleep instructions and safe transport arrangements.
 
-**Exam clue:** Normal routine EEG ke baad sleep-deprived EEG consider ho sakta hai.
+**Exam clue:** Consider a sleep-deprived EEG when a normal routine test leaves diagnostic uncertainty.
 
 **Clinical reference:** [Relevant clinical source](https://www.nice.org.uk/guidance/ng217/chapter/diagnosis-and-assessment-of-epilepsy).
 
@@ -367,19 +367,19 @@
 - **C.** Insist on both procedures regardless of the patient's preferences.
 - **D.** Teach the patient to perform repeated unsupervised provocation at home.
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Explain their diagnostic purpose and arrange a discussion of benefits, risks and preferences before proceeding.**
 
-**A. Incorrect:** Risk zero guarantee karna accurate nahi hai. Patient ko expected process aur precautions samjhana chahiye.
+**A. Incorrect:** No risk-free guarantee is accurate. Explain the expected procedure and precautions.
 
-**B. Correct:** Photic stimulation aur hyperventilation selected EEG mein abnormalities provoke karke diagnostic information de sakte hain. Inse susceptible patients mein symptoms bhi trigger ho sakte hain. Patient ko informed discussion aur test team's supervision milni chahiye.
+**B. Correct:** Flashing lights (photic stimulation) and hyperventilation during selected EEGs may reveal electrical abnormalities and provide diagnostic information. They can also trigger symptoms in susceptible patients. Provide informed discussion and test-team supervision.
 
-**C. Incorrect:** Informed consent aur patient preferences important hain. Test team individualized decision leti hai.
+**C. Incorrect:** Informed consent and patient preferences matter. The testing team makes an individualized decision.
 
-**D. Incorrect:** Provocation laboratory protocol ke under hota hai. Ghar par intentionally symptoms trigger karna unsafe ho sakta hai.
+**D. Incorrect:** Provocation occurs under the laboratory protocol. Deliberately triggering symptoms at home may be unsafe.
 
-**Exam clue:** Activation procedures ke risks aur benefits discuss karo.
+**Exam clue:** Discuss the risks and benefits of EEG activation procedures.
 
 **Clinical reference:** [Relevant clinical source](https://www.nice.org.uk/guidance/ng217/chapter/diagnosis-and-assessment-of-epilepsy).
 
@@ -396,19 +396,19 @@
 - **C.** Destroy the earlier report to avoid confusion.
 - **D.** Specialist review for repeat appropriate epilepsy-protocol imaging.
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Specialist review for repeat appropriate epilepsy-protocol imaging.**
 
-**A. Incorrect:** Inadequate scan se reliable exclusion possible nahi hai. Image quality limitation document karna chahiye.
+**A. Incorrect:** An inadequate scan cannot reliably exclude abnormalities. Document image-quality limitations.
 
-**B. Incorrect:** MRI se pehle safety screening aur clinical indication important hain. Nurse approved investigation facilitate karti hai.
+**B. Incorrect:** MRI requires clinical indication and safety screening. Nurses facilitate approved investigations.
 
-**C. Incorrect:** Earlier report clinical comparison aur quality limitation samajhne mein useful hai. Records preserve hone chahiye.
+**C. Incorrect:** The earlier report can help compare clinical findings and identify technical limitations, so preserve the records.
 
-**D. Correct:** Poor image quality se relevant structural abnormality miss ho sakti hai. Specialist repeat MRI ya appropriate review consider kar sakta hai. Nurse prior reports aur safety information arrange karti hai.
+**D. Correct:** Poor image quality can miss important structural abnormalities. A specialist may consider repeat MRI or appropriate review. Nurses should arrange previous reports and safety information.
 
-**Exam clue:** Suboptimal MRI ko normal definitive MRI mat samjho.
+**Exam clue:** Do not treat a technically inadequate MRI as a definitively normal MRI.
 
 **Clinical reference:** [Relevant clinical source](https://www.nice.org.uk/guidance/ng217/chapter/diagnosis-and-assessment-of-epilepsy).
 
@@ -425,19 +425,19 @@
 - **C.** Drive alone if no seizure occurs during recording.
 - **D.** Cancel the prescribed test without discussing transport options.
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Arrange alternative transport in accordance with the EEG service's instructions.**
 
-**A. Correct:** Sleep restriction alertness reduce kar sakti hai aur susceptible patients mein seizure risk affect kar sakti hai. Isliye service ke instructions ke according pickup ya safe transport arrange karna important hai.
+**A. Correct:** Sleep restriction can reduce alertness and may affect seizure risk. Arrange collection or safe transport according to the testing service's instructions.
 
-**B. Incorrect:** Coffee driving fitness guarantee nahi karti. Sleep deprivation ke effects aur seizure risk still present ho sakte hain.
+**B. Incorrect:** Coffee cannot guarantee fitness to drive. The effects of sleep deprivation and seizure risks may remain.
 
-**C. Incorrect:** Test ke dauran seizure na hona post-test driving safety prove nahi karta. Service advice follow karni chahiye.
+**C. Incorrect:** Absence of seizures during testing does not establish safe driving afterward. Follow service advice.
 
-**D. Incorrect:** Transport problem ko clinical team se discuss karke safe arrangement possible ho sakta hai. Independent cancellation zaroori nahi hai.
+**D. Incorrect:** Discuss transport difficulties with the team to arrange a safe alternative rather than automatically canceling independently.
 
-**Exam clue:** Sleep-deprived EEG ke baad safe transport plan karo.
+**Exam clue:** Plan safe transport after a sleep-deprived EEG.
 
 **Clinical reference:** [Relevant clinical source](https://www.nhs.uk/tests-and-treatments/electroencephalogram/).
 
@@ -454,19 +454,19 @@
 - **C.** Share the recording securely with the clinician, alongside the event history.
 - **D.** Delete the event history because a video provides every clinical detail.
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Share the recording securely with the clinician, alongside the event history.**
 
-**A. Incorrect:** Public posting privacy violate kar sakti hai aur online opinions clinical assessment replace nahi karte.
+**A. Incorrect:** Public posting may violate privacy, and online opinions cannot replace clinical assessment.
 
-**B. Incorrect:** Patient safety first hai. Recording emergency care delay nahi karni chahiye.
+**B. Incorrect:** Patient safety comes first. Recording must not delay emergency care.
 
-**C. Correct:** Safe video se clinician movement pattern aur sequence ko review kar sakta hai. Witness history bhi important hai. Video alone diagnosis confirm nahi karta aur recording emergency help ya privacy compromise nahi karni chahiye.
+**C. Correct:** A safely obtained video can help the clinician examine movement patterns and sequence. Witness history remains important. Video alone does not confirm the diagnosis; recording must not compromise emergency response or privacy.
 
-**D. Incorrect:** Video onset se pehle aur recovery ke baad ki information miss kar sakta hai. History aur recording complementary hain.
+**D. Incorrect:** A video may omit events before onset and during recovery. History and recordings complement each other.
 
-**Exam clue:** Video safely obtained ho toh history ke saath share karo.
+**Exam clue:** If obtained safely, share the video with the clinical team alongside the event history.
 
 **Clinical reference:** [Relevant clinical source](https://www.nice.org.uk/guidance/ng217/chapter/diagnosis-and-assessment-of-epilepsy).
 
@@ -483,19 +483,19 @@
 - **C.** Scheduled paracetamol as seizure prevention.
 - **D.** Ethosuximide
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Ethosuximide**
 
-**A. Incorrect:** Carbamazepine absence seizures ko worsen kar sakti hai. Focal seizure treatment aur absence treatment same nahi hain.
+**A. Incorrect:** Carbamazepine may worsen absence seizures. Treatment for focal seizures is not necessarily appropriate for absence seizures.
 
-**B. Incorrect:** Amoxicillin bacterial infection ke liye antibiotic hai. Absence epilepsy ka routine treatment nahi hai.
+**B. Incorrect:** Amoxicillin is an antibiotic for bacterial infection rather than routine treatment for absence epilepsy.
 
-**C. Incorrect:** Paracetamol pain aur fever ke liye use hoti hai. Typical absence epilepsy control karne ki medicine nahi hai.
+**C. Incorrect:** Paracetamol is used for pain and fever, not to control typical absence seizures.
 
-**D. Correct:** Ethosuximide typical absence seizure ke liye first-line option hai. Actual prescription seizure syndrome, age aur individual factors dekhkar specialist decide karta hai. Nurse response aur adverse effects monitor karti hai.
+**D. Correct:** NICE recognizes ethosuximide as first-line treatment for absence seizures. The specialist prescribes according to seizure syndrome, age and individual factors. Nurses monitor response and adverse effects.
 
-**Exam clue:** Absence-only epilepsy mein ethosuximide important option hai.
+**Exam clue:** Ethosuximide is an important first-line option for absence seizures alone.
 
 **Clinical reference:** [Relevant clinical source](https://www.nice.org.uk/guidance/ng217/chapter/treating-epileptic-seizures-in-children-young-people-and-adults).
 
@@ -512,19 +512,19 @@
 - **C.** Repeat unlimited doses if symptoms continue.
 - **D.** Use another patient's plan when the written instructions are unavailable.
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. The exact indications, administration instructions and emergency escalation criteria in the written individualized plan.**
 
-**A. Incorrect:** Routine meal rescue indication nahi hai. Unnecessary medicine adverse effects cause kar sakti hai.
+**A. Incorrect:** A routine meal is not an indication for rescue medication. Unnecessary medication can cause adverse effects.
 
-**B. Correct:** Rescue medicine ko patient-specific instructions ke according dena chahiye. Caregiver ko medicine kab deni hai, route kya hai aur emergency help kab leni hai samajhna zaroori hai. Nurse teach-back se understanding verify karti hai.
+**B. Correct:** Give rescue medication according to the patient's individualized instructions. Caregivers should understand when to administer it, the prescribed route and when to seek emergency help. Use teach-back to verify understanding.
 
-**C. Incorrect:** Uncontrolled repeated dosing unsafe ho sakti hai. Maximum doses aur escalation prescribed plan mein clear hone chahiye.
+**C. Incorrect:** Uncontrolled repeated dosing can be unsafe. The prescribed plan should clarify maximum doses and escalation requirements.
 
-**D. Incorrect:** Seizure pattern aur medicines patients mein different ho sakte hain. Another patient's instructions substitute nahi karni chahiye.
+**D. Incorrect:** Seizure patterns and medications vary between patients, so another person's instructions cannot be substituted.
 
-**Exam clue:** Rescue medicine ka use exact individualized plan se guided hota hai.
+**Exam clue:** Rescue medication is guided by the patient's specific emergency plan.
 
 **Clinical reference:** [Relevant clinical source](https://www.epilepsy.com/treatment/seizure-rescue-therapies).
 
@@ -541,19 +541,19 @@
 - **C.** The established criteria for drug-resistant epilepsy may be met.
 - **D.** A third drug must be started independently before referral.
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. The established criteria for drug-resistant epilepsy may be met.**
 
-**A. Incorrect:** Har medicine try karna established definition ki requirement nahi hai. Timely specialist referral delay nahi hona chahiye.
+**A. Incorrect:** The established definition does not require trying every available medicine. Do not delay timely specialist referral.
 
-**B. Incorrect:** Nonadherence assess karna important hai, lekin stated history adequate use batati hai. Persistent seizures automatically nonadherence prove nahi karti.
+**B. Incorrect:** Assess adherence where relevant, but the history here describes adequate use. Persistent seizures alone do not prove nonadherence.
 
-**C. Correct:** ILAE definition mein two suitable and adequately used tolerated regimens ke failure ke baad sustained seizure freedom achieve nahi hoti. Specialist treatment options evaluate kar sakta hai. Nurse prior dose, duration, adherence aur seizure records provide karti hai.
+**C. Correct:** The ILAE definition concerns failure to achieve sustained seizure freedom after adequate trials of two tolerated, appropriately chosen and used regimens. A specialist should assess treatment options. Provide accurate dose, duration, adherence and seizure records.
 
-**D. Incorrect:** Medicine decision authorized clinician leta hai. Specialist referral ke liye nurse ko independent prescription change nahi karni chahiye.
+**D. Incorrect:** Medication decisions belong to authorized clinicians. Independent prescription changes are not needed to facilitate referral.
 
-**Exam clue:** Two adequate appropriate tolerated trials fail toh specialist review important hai.
+**Exam clue:** Failure of two adequate, appropriate and tolerated medicine regimens warrants specialist review.
 
 **Clinical reference:** [Relevant clinical source](https://www.ilae.org/patient-care/drug-resistant-epilepsy).
 
@@ -570,19 +570,19 @@
 - **C.** The access problem proves there is no epilepsy.
 - **D.** The patient must be blamed for the interruption.
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. The interrupted regimen may not constitute an adequate treatment trial.**
 
-**A. Correct:** Drug resistance assessment ke liye actual medicine use, dose, duration aur tolerability important hain. Supply problem se interrupted short trial ko adequate failure maan lena inaccurate ho sakta hai. Access barrier ko document karna chahiye.
+**A. Correct:** Actual medication use, dose, duration and tolerability matter in assessing drug resistance. A short trial interrupted by supply difficulties may not count as an adequate treatment failure. Document the access barrier.
 
-**B. Incorrect:** Prescription history se alone adequate exposure establish nahi hota. Actual use ki details chahiye.
+**B. Incorrect:** A prescription history alone does not establish adequate exposure. Clarify actual use.
 
-**C. Incorrect:** Medicine availability diagnosis ko invalidate nahi karti. Diagnosis clinical assessment se determine hoti hai.
+**C. Incorrect:** Medicine availability does not invalidate a diagnosis, which depends on clinical assessment.
 
-**D. Incorrect:** Supply problem system-level barrier ho sakti hai. Nurse practical access support aur factual documentation provide karti hai.
+**D. Incorrect:** Supply difficulties may be system-level barriers. Offer practical access support and provide accurate documentation.
 
-**Exam clue:** Prescribed trial aur adequately completed trial alag hain.
+**Exam clue:** A prescribed trial is different from an adequately completed trial.
 
 **Clinical reference:** [Relevant clinical source](https://www.ilae.org/patient-care/drug-resistant-epilepsy).
 
@@ -599,19 +599,19 @@
 - **C.** Epilepsy can be diagnosed after one unprovoked seizure when the estimated recurrence risk meets the defined high-risk threshold.
 - **D.** The recurrence estimate is irrelevant once the first event ends.
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: C. Epilepsy can be diagnosed after one unprovoked seizure when the estimated recurrence risk meets the defined high-risk threshold.**
 
-**A. Incorrect:** Two unprovoked events more than 24 hours apart ek accepted criterion hai, lekin high-risk single-event criterion bhi exist karta hai.
+**A. Incorrect:** Two unprovoked seizures more than 24 hours apart are one accepted criterion, but a single unprovoked seizure with a high recurrence risk can also qualify.
 
-**B. Incorrect:** Acute provoked seizure ka context alag hai. Har provoked event ongoing epilepsy establish nahi karta.
+**B. Incorrect:** Acute provoked seizures have a different context. Not every provoked event establishes continuing epilepsy.
 
-**C. Correct:** ILAE practical definition mein ek unprovoked seizure ke baad next ten years mein recurrence probability at least 60 percent ho toh diagnostic criteria meet ho sakte hain. Individual risk specialist assess karta hai. Nurse is criterion ko universal first-event diagnosis nahi samajhti.
+**C. Correct:** The ILAE practical definition can be met following one unprovoked seizure if the estimated probability of recurrence over the next ten years is at least 60%. A specialist assesses individual risk. This does not make every first seizure a diagnosis of epilepsy.
 
-**D. Incorrect:** Recurrence risk diagnosis aur management decisions mein relevant ho sakta hai. Specialist evidence aur clinical context assess karta hai.
+**D. Incorrect:** Recurrence risk can matter in diagnosis and management. A specialist assesses evidence in the individual context.
 
-**Exam clue:** High recurrence risk ke saath single unprovoked seizure bhi criterion meet kar sakta hai.
+**Exam clue:** A single unprovoked seizure with high estimated recurrence risk can meet a criterion for epilepsy.
 
 **Clinical reference:** [Relevant clinical source](https://www.ilae.org/guidelines/definition-and-classification/definition-of-epilepsy-2014).
 
@@ -628,19 +628,19 @@
 - **C.** Ignore the events because recovery occurred between them.
 - **D.** Independently increase all maintenance medication doses.
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: A. Treat the repeated-seizure pattern as a medical emergency and follow the individualized emergency plan.**
 
-**A. Correct:** Multiple self-terminating seizures cluster pattern bana sakti hain. NICE typically three or more in 24 hours ko medical emergency ki tarah manage karne ko kehta hai. Recovery between events concern ko automatically remove nahi karti. Nurse prescribed emergency response aur escalation follow karti hai.
+**A. Correct:** Multiple self-terminating seizures may occur as a cluster. NICE recommends treating repeated or cluster seizures, typically three or more within 24 hours, as a medical emergency. Recovery between events does not remove concern. Follow prescribed emergency response and escalation.
 
-**B. Incorrect:** Repeated seizures deterioration ya further emergency risk create kar sakti hain. Routine follow-up tak wait karna appropriate nahi hai.
+**B. Incorrect:** Repeated seizures can lead to deterioration or further emergencies. Waiting for routine follow-up is inappropriate.
 
-**C. Incorrect:** Recovery ke bawajood unusual frequency important change hai. Pattern ko promptly assess karna chahiye.
+**C. Incorrect:** Unusual frequency remains an important change despite recovery between events. Assess promptly.
 
-**D. Incorrect:** Maintenance treatment change authorized clinician decide karta hai. Emergency plan ke outside dose change unsafe ho sakta hai.
+**D. Incorrect:** An authorized clinician determines maintenance medicine changes. Changing doses outside the emergency plan may be unsafe.
 
-**Exam clue:** Cluster seizures mein recovery between events emergency concern ko cancel nahi karti.
+**Exam clue:** Recovery between clustered seizures does not remove the need for emergency assessment.
 
 **Clinical reference:** [Relevant clinical source](https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures).
 
@@ -657,19 +657,19 @@
 - **C.** Give oral maintenance tablets during active convulsion.
 - **D.** Treat it as a medical emergency because it has continued more than two minutes beyond the person's usual duration.
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: D. Treat it as a medical emergency because it has continued more than two minutes beyond the person's usual duration.**
 
-**A. Incorrect:** Five minutes convulsive status management ke liye important threshold hai, lekin prolonged relative-to-baseline criterion earlier action indicate kar sakta hai.
+**A. Incorrect:** Five minutes is an important threshold for convulsive status management, but the prolonged-seizure criterion relative to the person's usual duration may indicate action sooner.
 
-**B. Incorrect:** Duration ke saath individual pattern, breathing aur injury risk bhi relevant hain. Shorter unusual events urgent care require kar sakte hain.
+**B. Incorrect:** The individual's usual pattern, breathing and injury risk also matter. An unusually prolonged event may need urgent care even before five minutes.
 
-**C. Incorrect:** Active convulsion mein oral medicine dena aspiration ka risk create kar sakta hai. Prescribed appropriate rescue route aur emergency protocol follow karna chahiye.
+**C. Incorrect:** Oral medicine during an active convulsion may cause aspiration. Follow the prescribed rescue route and emergency protocol.
 
-**D. Correct:** NICE ongoing convulsion ko usual seizure se more than two minutes longer hone par medical emergency treat karne ko kehta hai. Yahan difference two and a half minutes hai. Nurse individualized rescue plan aur urgent clinical help follow karti hai, bina five-minute threshold ka unnecessarily wait kiye.
+**D. Correct:** NICE recommends treating an ongoing convulsive seizure lasting more than two minutes beyond the person's usual duration as a medical emergency. This event is two and a half minutes longer than usual. Follow the individualized rescue plan and seek urgent clinical help without unnecessarily waiting until five minutes.
 
-**Exam clue:** Usual duration se do minutes se zyada longer convulsion mein emergency response consider karo.
+**Exam clue:** Treat an ongoing convulsion more than two minutes longer than usual as a medical emergency.
 
 **Clinical reference:** [Relevant clinical source](https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures).
 
@@ -686,19 +686,19 @@
 - **C.** Recommend stopping prescribed treatment because monitoring is available.
 - **D.** Avoid all risk discussion because it may cause anxiety.
 
-<details><summary>Answer aur detailed explanation dekho</summary>
+<details><summary>Answer and detailed explanation</summary>
 
 **Correct answer: B. Discuss individualized risk reduction and possible monitoring with the epilepsy team without promising that an alarm prevents SUDEP.**
 
-**A. Incorrect:** Alarm every event detect ya prevent kare, aisi guarantee nahi hai. False reassurance safety planning ko weaken kar sakti hai.
+**A. Incorrect:** No alarm guarantees detection or prevention of every event. False reassurance may weaken safety planning.
 
-**B. Correct:** Uncontrolled tonic-clonic seizures SUDEP risk se associated hain. Seizure control, medicine use aur selected nighttime safety options specialist ke saath discuss karne chahiye. Alarm possible event detection support kar sakta hai, lekin guaranteed prevention ka evidence nahi hai.
+**B. Correct:** Uncontrolled tonic-clonic seizures are associated with SUDEP risk. Discuss seizure control, medication adherence and appropriate nighttime safety options with the specialist. Alarms may support detection, but guaranteed SUDEP prevention is not established.
 
-**C. Incorrect:** Monitoring seizure control ka substitute nahi hai. Medicine changes authorized review ke saath honi chahiye.
+**C. Incorrect:** Monitoring does not replace seizure control. Medicine changes require authorized review.
 
-**D. Incorrect:** Sensitive individualized counselling patient ko informed decisions mein help karti hai. Concern ko respectfully address karna chahiye.
+**D. Incorrect:** Sensitive individualized counseling supports informed decisions. Address concerns respectfully.
 
-**Exam clue:** Monitoring device ko guaranteed SUDEP prevention mat samjho.
+**Exam clue:** Do not treat a monitoring device as guaranteed protection against SUDEP.
 
 **Clinical reference:** [Relevant clinical source](https://www.nice.org.uk/guidance/ng217/chapter/principles-of-treatment-safety-monitoring-and-withdrawal).
 
