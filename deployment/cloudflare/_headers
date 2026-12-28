@@ -14,6 +14,10 @@
 https://sarkaripe.pages.dev/
   ! X-Robots-Tag
 
+# All-exam landing. Shared query-route placeholders and personal views set noindex in the renderer.
+https://sarkaripe.pages.dev/exams
+  ! X-Robots-Tag
+
 https://sarkaripe.pages.dev/about
   ! X-Robots-Tag
 

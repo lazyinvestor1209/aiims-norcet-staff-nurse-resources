@@ -36,7 +36,7 @@ class PackagingTest(unittest.TestCase):
             headers = (output / "_headers").read_text(encoding="utf-8")
             self.assertTrue(headers.startswith("/*\n"))
             self.assertIn("  X-Robots-Tag: noindex\n", headers)
-            public = ("", "about", "editorial", "privacy", "terms", "contact",
+            public = ("", "exams", "about", "editorial", "privacy", "terms", "contact",
                       "study-directory", "master-series", "robots.txt", "sitemap.xml")
             for path in public:
                 self.assertIn("https://sarkaripe.pages.dev/" + path +
