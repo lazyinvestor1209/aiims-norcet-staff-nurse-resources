@@ -1,0 +1,205 @@
+{
+  "status": "Non-scoring candidate checkpoint. Preliminary active, held and standalone screened; final peer screen and independent clinical/difficulty review required.",
+  "candidates": [
+    {
+      "id": "NM10-131",
+      "d": "E",
+      "chapter": "Renal-and-Urinary-System",
+      "topic": "Initial urine dipstick in AKI",
+      "stem": "An adult develops suspected acute kidney injury. After ensuring other urgent assessment is underway, which bedside test should the nurse promptly help obtain and document under NICE NG148?",
+      "opts": [
+        "Urine dipstick for blood, protein, leucocytes, nitrites and glucose.",
+        "Urine pregnancy test for every adult.",
+        "Urine ketone testing as the only assessment.",
+        "Stool occult blood testing as the first renal test."
+      ],
+      "rationales": [
+        "A urine dipstick can reveal clues to infection, glomerular disease and other causes of acute kidney injury. Abnormal results need appropriate follow-up.",
+        "Pregnancy testing can be relevant in selected patients but is not the general AKI urine panel.",
+        "A ketone test does not replace the recommended urinalysis.",
+        "Stool testing does not identify the urinary findings needed in this situation."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng148/resources/acute-kidney-injury-prevention-detection-and-management-pdf-66141786535621?wpmobileexternal=true#page=14"
+    },
+    {
+      "id": "NM10-132",
+      "d": "M",
+      "chapter": "Cardiovascular-System",
+      "topic": "Blood pressure before and after dose increments",
+      "stem": "A heart failure patient taking a prescribed ARNI attends a planned dose-titration visit. The team checks renal function and electrolytes as indicated. Which additional monitoring is important around each dose increase?",
+      "opts": [
+        "Measure blood pressure before and after the increment.",
+        "Measure blood pressure only after the final target dose.",
+        "Replace blood pressure checks with a weekly weight alone.",
+        "Check blood pressure only if the patient has ankle swelling."
+      ],
+      "rationales": [
+        "Blood pressure monitoring helps identify intolerance such as hypotension when medicines affecting heart failure physiology are adjusted.",
+        "Waiting until the final dose may miss hypotension during titration.",
+        "Daily weights and BP assess different aspects of the patient's status.",
+        "Hypotension may occur even when edema is absent."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng106/resources/chronic-heart-failure-in-adults-diagnosis-andmanagement-pdf-66141541311685#page=19"
+    },
+    {
+      "id": "NM10-133",
+      "d": "M",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "topic": "Monitoring during IV nitrates in acute HF",
+      "stem": "An emergency team is administering clinician-prescribed intravenous nitrates to a patient with acute heart failure and severe hypertension. The patient is being moved to an appropriately monitored setting. Which observation requires particularly close surveillance?",
+      "opts": [
+        "Blood pressure.",
+        "Daily body mass index.",
+        "Weekly lipid profile.",
+        "Frequency of bowel movements."
+      ],
+      "rationales": [
+        "IV nitrates can rapidly lower blood pressure. Close hemodynamic monitoring in an appropriately staffed setting helps detect excessive hypotension and guides safe titration.",
+        "BMI does not detect acute hemodynamic change.",
+        "Lipid tests guide long-term risk management rather than immediate nitrate safety.",
+        "Bowel habits are unrelated to the immediate vascular effect of nitrates."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg187/chapter/recommendations"
+    },
+    {
+      "id": "NM10-134",
+      "d": "D",
+      "chapter": "Cardiovascular-System",
+      "topic": "Diuretic dose review and prior adherence",
+      "stem": "A patient with acute heart failure has been prescribed a loop diuretic at home but says several doses were missed because of toileting difficulties. The inpatient physician is considering a higher IV diuretic dose than the home dose. Which information should the nurse emphasize?",
+      "opts": [
+        "Clarify actual prior dose use and barriers because poor adherence can affect the escalation decision.",
+        "Treat the prescribed home dose as the amount necessarily taken.",
+        "Use current peripheral edema alone to determine the new dose.",
+        "Assume that poor adherence proves that the drug is ineffective."
+      ],
+      "rationales": [
+        "NICE notes that a higher dose may be considered when a patient already takes a diuretic, except where serious concerns about prior adherence alter the judgement. Actual use, symptoms and clinical monitoring matter.",
+        "A prescribed list does not establish what the patient took.",
+        "Edema is one part of assessment; renal function, urine output, blood pressure and other clinical factors also guide management.",
+        "Missed doses do not prove pharmacological failure when the drug was not taken as planned."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg187/chapter/recommendations"
+    },
+    {
+      "id": "NM10-135",
+      "d": "M",
+      "chapter": "Endocrine-System",
+      "topic": "Standard diabetic foot severity classification",
+      "stem": "A nurse is documenting a diabetic foot ulcer using a standard classification system so the receiving team can follow changes reliably. Which group of features forms the SINBAD system?",
+      "opts": [
+        "Site, ischemia, neuropathy, bacterial infection, area and depth.",
+        "Site, pain score, blood pressure, infection, age and duration.",
+        "Size, hemoglobin, edema, wound odor, renal function and mobility.",
+        "Stage, insulin dose, nutritional status, bacterial species, dressing type and glucose."
+      ],
+      "rationales": [
+        "SINBAD records six clinically useful ulcer characteristics and supports consistent communication of wound severity.",
+        "Pain and blood pressure are important clinical findings but are not the specified six-component system.",
+        "These observations may inform overall care but do not define SINBAD.",
+        "Medication and dressing details are part of care records but not the six SINBAD variables."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng19/resources/diabeticfoot-problems-prevention-and-management-pdf-1837279828933#page=14"
+    },
+    {
+      "id": "NM10-136",
+      "d": "E",
+      "chapter": "Endocrine-System",
+      "topic": "Maintain foot-ulcer monitoring after transfer",
+      "stem": "A patient receiving diabetic foot ulcer care is discharged from hospital to community nursing. The wound team has specified follow-up and review intervals. What should happen to those intervals during transfer?",
+      "opts": [
+        "Maintain the individualized planned monitoring frequency.",
+        "Wait until the next annual diabetic review.",
+        "Stop monitoring once discharge paperwork is complete.",
+        "Change to monthly checks for every patient."
+      ],
+      "rationales": [
+        "The existing individualized plan should continue across care settings so that deterioration can be detected promptly and treatment remains coordinated.",
+        "An active foot ulcer requires monitoring sooner than an annual routine review.",
+        "Discharge does not mean that wound care is complete.",
+        "A fixed monthly interval does not reflect individual ulcer severity or treatment needs."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng19/evidence/full-guidance-pdf-15672915543#page=25"
+    },
+    {
+      "id": "NM10-137",
+      "d": "M",
+      "chapter": "Endocrine-System",
+      "topic": "Diabetic foot presentation and cardiovascular risk",
+      "stem": "A patient with diabetes presents with a new foot ulcer. The nurse reviews the wound, circulation and infection status. No cardiovascular risk assessment is documented. What additional health issue should be raised with the team?",
+      "opts": [
+        "Possible undiagnosed increased cardiovascular risk.",
+        "Possible need for universal chest radiography regardless of symptoms.",
+        "A guarantee that cardiac disease is absent if pedal pulses are present.",
+        "A need to cancel wound care until cardiac testing is complete."
+      ],
+      "rationales": [
+        "NICE highlights that people presenting with diabetic foot problems may have previously unrecognized increased cardiovascular risk. Appropriate risk assessment and prevention can proceed alongside urgent foot care.",
+        "Foot ulceration does not itself require chest radiography for every patient.",
+        "Palpable pulses do not establish absence of systemic cardiovascular disease.",
+        "Foot care should not be unnecessarily delayed for unrelated investigations."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng19/resources/diabeticfoot-problems-prevention-and-management-pdf-1837279828933#page=14"
+    },
+    {
+      "id": "NM10-138",
+      "d": "M",
+      "chapter": "Nervous-System",
+      "topic": "Parkinson drooling treatment after supportive measures",
+      "stem": "A patient with Parkinson disease has distressing drooling. Speech and language therapy and other appropriate non-drug measures have been tried without adequate benefit. What next option can the nurse discuss with the specialist team?",
+      "opts": [
+        "Consider clinician-directed pharmacological management.",
+        "Recommend indefinite avoidance of fluids.",
+        "Stop all Parkinson medicines to reduce saliva.",
+        "Advise that drooling cannot be treated after therapy fails."
+      ],
+      "rationales": [
+        "Parkinson-related drooling may require medicine treatment when non-drug care is unavailable or unsuccessful. Drug choice depends on risks, cognition and other symptoms.",
+        "Fluid restriction may cause dehydration and does not address the underlying management need.",
+        "Abrupt medication changes can cause serious deterioration and should not be made independently.",
+        "There are additional appropriate treatment options that a specialist can review."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng71/chapter/Recommendations"
+    },
+    {
+      "id": "NM10-139",
+      "d": "E",
+      "chapter": "Nursing-Foundations",
+      "topic": "Clear minimum interval on PRN prescription",
+      "stem": "A care-home resident has a prescribed as-needed analgesic. The instructions state the indication and dose, but omit the interval before a repeat dose if the first dose is ineffective. What should the nurse clarify?",
+      "opts": [
+        "The minimum time between doses.",
+        "The tablet's manufacturing date only.",
+        "The preferred color of the medication tray.",
+        "The name of the resident's previous pharmacy."
+      ],
+      "rationales": [
+        "A clear minimum dose interval helps avoid doses being given too close together. The maximum daily dose and other safety instructions should also be clear.",
+        "Manufacturing date is not the missing repeat-dose instruction; expiry and storage may separately matter.",
+        "Tray color cannot establish safe dose timing.",
+        "The previous pharmacy name does not define the prescribed interval."
+      ],
+      "src": "https://www.nice.org.uk/guidance/sc1/chapter/recommendations"
+    },
+    {
+      "id": "NM10-140",
+      "d": "D",
+      "chapter": "Nutrition-and-Dietetics",
+      "topic": "Extreme refeeding risk cardiac monitoring",
+      "stem": "A severely malnourished adult has a body mass index below 14 kg/m² and is beginning a specialist-directed cautious nutrition plan. Baseline electrolytes are being monitored. Which extra cardiac measure is recommended in such an extreme refeeding-risk situation?",
+      "opts": [
+        "Continuous cardiac rhythm monitoring.",
+        "A routine heart rate check once each day.",
+        "An electrocardiogram only if the patient reports chest pain.",
+        "Assessment of blood pressure instead of rhythm monitoring."
+      ],
+      "rationales": [
+        "Profound malnutrition and electrolyte shifts during refeeding can cause serious arrhythmias. NICE recommends continuous rhythm monitoring in extreme-risk situations and in patients with relevant arrhythmias.",
+        "A daily pulse alone may miss intermittent arrhythmia.",
+        "Waiting for chest pain can miss dangerous rhythm disturbances.",
+        "Blood pressure measurement is valuable but does not replace rhythm monitoring."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations"
+    }
+  ]
+}
