@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM11-051",
+    "d": "D",
+    "chapter": "Emergency-and-Critical-Care-Nursing",
+    "topic": "Infusion pump capacity for prescribed short sepsis bolus",
+    "stem": "For an adult with suspected sepsis, the treating clinician prescribes 250 mL of crystalloid over 10 minutes after assessment. A pump at the bedside has a maximum delivery rate of 1,200 mL/hour. Assuming steady flow, which interpretation should the nurse make before administering the fluid?",
+    "opts": [
+      "The prescription requires 1,500 mL/hour; use an appropriate delivery device under the clinical plan.",
+      "The prescription requires 1,250 mL/hour, which is within the pump's capacity.",
+      "The prescription requires 1,000 mL/hour, so the pump is adequate.",
+      "The required rate is 2,000 mL/hour for every 250-mL bolus regardless of its prescribed duration."
+    ],
+    "rationales": [
+      "Ten minutes is one-sixth of an hour. Delivering 250 mL in that time requires 250 × 6 = 1,500 mL/hour, greater than this pump's rated maximum. NICE NG253 recommends a device able to deliver the required bolus rate and gives an example capacity of 2,000 mL/hour or more. The nurse should not improvise an unsafe device setting.",
+      "At 1,250 mL/hour, 250 mL takes 12 minutes, and that setting still exceeds the stated pump limit.",
+      "A rate of 1,000 mL/hour delivers only about 167 mL in 10 minutes. It does not meet the stated prescription.",
+      "The cited 2,000 mL/hour is an example device capability, not a universal prescribed rate. The appropriate rate depends on the ordered volume and time."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng253/resources/suspected-sepsis-in-people-aged-16-or-over-recognition-assessment-and-early-management-pdf-66144015386053#page=49"
+  },
+  {
+    "id": "NM11-052",
+    "d": "M",
+    "chapter": "Emergency-and-Critical-Care-Nursing",
+    "topic": "Moderate suspected sepsis clinician review with venous lactate results",
+    "stem": "An adult in an acute hospital has been assessed under NICE NG253 as at moderate risk from suspected sepsis at 14:10. The venous blood samples, including lactate, are processed promptly. No new high-risk feature has appeared. By what time should a clinician competent in acute illness review the patient and the venous lactate results?",
+    "opts": [
+      "15:10.",
+      "16:10.",
+      "17:10.",
+      "20:10."
+    ],
+    "rationales": [
+      "The guideline calls for this clinical and lactate review within one hour of moderate-risk assessment. One hour after 14:10 is 15:10. Any deterioration or new high-risk findings requires appropriate earlier escalation.",
+      "16:10 is two hours after risk assessment and exceeds the stated review interval.",
+      "The three-hour timeframe relates to a separate decision about antibiotics in selected moderate-risk patients. It is not the deadline for the initial clinician/lactate review.",
+      "A six-hour wait would not meet the moderate-risk review requirement. The patient should remain under ongoing observation and reassessment."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng253/chapter/Managing-suspected-sepsis"
+  },
+  {
+    "id": "NM11-053",
+    "d": "E",
+    "chapter": "Cardiovascular-System",
+    "topic": "Renal specialist liaison in heart failure with severe CKD",
+    "stem": "A specialist heart failure team is optimizing treatment for a patient who also has established chronic kidney disease and an eGFR of 27 mL/min/1.73 m². Which additional specialist should the team consider involving under NICE NG106?",
+    "opts": [
+      "A renal physician.",
+      "A cardiac rehabilitation physiotherapist as the only additional specialist.",
+      "A diabetes educator instead of a renal specialist, regardless of the patient's glucose status.",
+      "A respiratory physiotherapist as the sole specialist for reduced eGFR."
+    ],
+    "rationales": [
+      "Heart failure treatment can affect kidney function and electrolytes, and advanced CKD can influence medication selection and monitoring. NICE advises the specialist heart failure team to consider liaising with a renal physician when CKD is present and eGFR is below 30 mL/min/1.73 m².",
+      "Cardiac rehabilitation remains important, but a physiotherapist does not replace kidney specialist input for severe renal impairment.",
+      "Diabetes education may be needed if diabetes is present, but no such requirement replaces the specified renal liaison.",
+      "Respiratory physiotherapy may address selected breathing or airway problems, not specialist management of reduced kidney filtration."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng106/resources/chronic-heart-failure-core-treatments-for-heart-failure-pdf-6663137725#page=1"
+  },
+  {
+    "id": "NM11-054",
+    "d": "M",
+    "chapter": "Cardiovascular-System",
+    "topic": "Repeat ECG review after symptomatic bradycardia on beta blocker dose increment",
+    "stem": "A patient with chronic heart failure reports new dizziness after a clinician-directed increase in beta-blocker dose. The nurse confirms a slow pulse and reports the findings promptly. Which further assessment should the team consider under NICE NG106?",
+    "opts": [
+      "A repeat 12-lead ECG to evaluate rhythm and conduction.",
+      "Routine echocardiography alone instead of checking the electrical rhythm.",
+      "A chest X-ray alone to determine the degree of conduction delay.",
+      "Repeating only the pulse count at the next routine review without escalating the symptoms."
+    ],
+    "rationales": [
+      "A slow pulse with symptoms after beta-blocker titration can reflect an excessive rate-slowing effect or a conduction abnormality. NICE advises considering a repeat 12-lead ECG in symptomatic bradycardia after dose increases. Prompt clinical assessment and treatment decisions remain necessary.",
+      "Echocardiography shows cardiac structure and function but does not replace an ECG for evaluating rhythm and conduction.",
+      "A chest X-ray cannot show heart block or electrical conduction intervals.",
+      "Waiting for the next routine review could delay assessment of symptomatic bradycardia."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng106/resources/chronic-heart-failure-in-adults-diagnosis-andmanagement-pdf-66141541311685#page=20"
+  },
+  {
+    "id": "NM11-055",
+    "d": "D",
+    "chapter": "Cardiovascular-System",
+    "topic": "NT-proBNP optional optimization in selected specialist HFrEF patients",
+    "stem": "Four adults with established heart failure are being reviewed. Which person meets all the criteria in the specific NICE NG106 recommendation to consider NT-proBNP measurement as part of optimizing existing treatment?",
+    "opts": [
+      "A 72-year-old in specialist care with reduced ejection fraction and eGFR 68 mL/min/1.73 m².",
+      "A 75-year-old in specialist care with reduced ejection fraction and eGFR 68 mL/min/1.73 m².",
+      "A 72-year-old in specialist care with reduced ejection fraction and eGFR 60 mL/min/1.73 m².",
+      "A 72-year-old in specialist care with preserved ejection fraction and eGFR 68 mL/min/1.73 m²."
+    ],
+    "rationales": [
+      "All specified criteria are present: age below 75, reduced ejection fraction, specialist care and eGFR above 60 mL/min/1.73 m². The recommendation is to consider measurement for treatment optimization, not to require it for everyone or use it alone.",
+      "The specific age criterion is below 75. This patient is exactly 75, although other clinical indications for the test may apply.",
+      "The guideline specifies eGFR greater than 60, so a value exactly equal to 60 does not meet this particular recommendation.",
+      "The specific recommendation relates to heart failure with reduced ejection fraction. Other uses of NT-proBNP can be clinically relevant but are separate."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng106/resources/chronic-heart-failure-in-adults-diagnosis-andmanagement-pdf-66141541311685#page=21"
+  },
+  {
+    "id": "NM11-056",
+    "d": "M",
+    "chapter": "Community-Health-Nursing",
+    "topic": "Referral directory logistics for SSBSK frontline teams",
+    "stem": "An ANM begins work in a remote block where several facilities receive sick newborns. During a Samagra Shishu Bal Swasthya Karyakram meeting, the referral directory currently lists only facility names. Which additional information should be shared with frontline workers to make emergency referrals more practical?",
+    "opts": [
+      "Travel distances and estimated journey times from villages, together with the National Ambulance Service contact number.",
+      "The facility names in alphabetical order without journey or contact information.",
+      "Only the total annual number of newborns admitted to each facility.",
+      "A single list of approximate straight-line distances, without ambulance contact or travel-time information."
+    ],
+    "rationales": [
+      "India's 2026 SSBSK guide calls for referral-facility lists with practical travel and ambulance contact information. These details help workers coordinate a timely and appropriate referral rather than simply recognizing a facility name.",
+      "Alphabetical ordering may help with searching a list, but does not tell staff how quickly a patient can reach appropriate care or arrange transport.",
+      "Annual admission totals do not provide the immediate information needed for arranging a transfer.",
+      "Straight-line distances can differ from actual travel times. The guideline calls for practical service information, including ambulance access."
+    ],
+    "src": "https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf#page=80"
+  },
+  {
+    "id": "NM11-057",
+    "d": "M",
+    "chapter": "Neonatal-Nursing",
+    "topic": "SSBSK facility follow-up for at-risk newborn despite home contacts",
+    "stem": "A newborn with a documented at-risk classification has been discharged home without danger signs. The family has received the planned home-visit schedule from the ASHA. Under the 2026 SSBSK guidance, what additional follow-up should the nurse emphasize?",
+    "opts": [
+      "Arrange the mandatory facility follow-up within eight days, in addition to home monitoring.",
+      "Wait for the next routine immunization visit because home contacts replace facility follow-up.",
+      "Arrange facility assessment only if the infant develops a danger sign.",
+      "Plan the first facility review after the newborn period ends."
+    ],
+    "rationales": [
+      "The 2026 SSBSK guide specifies facility follow-up within eight days for at-risk newborns, in addition to intensified home support. This allows facility-based care and assessment even if no urgent signs are currently present.",
+      "Home visits are valuable but do not substitute for the specified early facility review.",
+      "Danger signs call for urgent care; the absence of a danger sign does not remove the planned at-risk follow-up.",
+      "Waiting until the end of the newborn period would miss the early review specified for at-risk babies."
+    ],
+    "src": "https://www.nhm.gov.in/New-Update-2025-26/Guidelines/SSBSK/SSBSK_Operational%20Guidline_Final_06-08-2026.pdf#page=80"
+  },
+  {
+    "id": "NM11-058",
+    "d": "E",
+    "chapter": "Nursing-Management-and-Education",
+    "topic": "Family members can report nursing red flags",
+    "stem": "On an adult inpatient ward, a patient's relative notices that care-plan observations are repeatedly omitted and wants to raise a nursing safety concern. According to NICE safe-staffing guideline SG1, who may report a nursing red-flag event to the nurse in charge?",
+    "opts": [
+      "The relative, as well as patients, carers or any member of the nursing team.",
+      "Only the ward manager after an incident investigation.",
+      "Only registered nurses who witnessed the omission themselves.",
+      "Only the patient's consultant after reviewing medical notes."
+    ],
+    "rationales": [
+      "The guideline expects a reporting system that includes patients, relatives, carers and nursing team members. Their concerns can reveal omitted care and trigger a prompt safety response.",
+      "A ward-manager investigation may be appropriate later, but reporting should not be restricted to that person.",
+      "Limiting reporting to registered nurses excludes other people who can identify a safety failure.",
+      "Consultant review is not a prerequisite for a family member to report a nursing red flag."
+    ],
+    "src": "https://www.nice.org.uk/guidance/sg1/resources/safe-staffing-for-nursing-in-adult-inpatient-wards-in-acute-hospitals-pdf-61918998469#page=12"
+  },
+  {
+    "id": "NM11-059",
+    "d": "M",
+    "chapter": "Nursing-Management-and-Education",
+    "topic": "Retain actual staffing needs and red flag records for establishment planning",
+    "stem": "A nurse manager routinely adds short-notice cover when ward workload rises. The immediate safety issues are addressed, but the manager deletes the on-the-day staffing assessments and red-flag records after every shift. What change reflects NICE SG1?",
+    "opts": [
+      "Retain the actual staffing-requirement assessments and red-flag records to inform future ward staffing plans.",
+      "Keep only a monthly total of scheduled nursing hours and discard the actual requirement data.",
+      "Use the previous year's approved establishment without considering the repeated on-the-day shortfalls.",
+      "Retain only events where serious patient harm was confirmed."
+    ],
+    "rationales": [
+      "NICE recommends keeping records of actual daily nursing requirements and reported red flags so future staffing establishments and appropriate action can be informed by real demand. Records also help identify repeated patterns of unmet care needs.",
+      "Scheduled hours alone do not show the difference between available staff and the care actually required.",
+      "A fixed historical establishment may fail to reflect emerging workload or patient dependency.",
+      "A red flag can reveal risk or missed care before harm occurs. Such information is valuable for prevention."
+    ],
+    "src": "https://www.nice.org.uk/guidance/sg1/resources/safe-staffing-for-nursing-in-adult-inpatient-wards-in-acute-hospitals-pdf-61918998469#page=22"
+  },
+  {
+    "id": "NM11-060",
+    "d": "E",
+    "chapter": "Respiratory-System",
+    "topic": "Air travel assessment for COPD patient on long-term oxygen",
+    "stem": "A person with COPD who uses prescribed long-term oxygen therapy is planning their first commercial flight since starting oxygen. Their symptoms are currently stable. What advice should the respiratory nurse give?",
+    "opts": [
+      "Arrange an appropriate pre-flight respiratory assessment and confirm the necessary in-flight oxygen arrangements.",
+      "Assume the home oxygen prescription automatically meets all in-flight requirements.",
+      "Stop prescribed oxygen for the entire journey if walking at home is comfortable.",
+      "Wait until boarding to ask whether the airline can supply oxygen."
+    ],
+    "rationales": [
+      "Cabin conditions can lower available oxygen compared with sea level. NICE advises assessment of people using long-term oxygen who plan air travel, following specialist guidance. The treating team and airline can then establish the appropriate arrangements.",
+      "A home prescription does not automatically determine oxygen needs or equipment compatibility on an aircraft.",
+      "Comfort while walking at home does not establish safety at cabin altitude. The patient should follow the clinical advice rather than stop oxygen independently.",
+      "Waiting until boarding may leave insufficient time to arrange required equipment and airline approval."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng115/chapter/Recommendations"
+  }
+]
