@@ -425,7 +425,7 @@ function renderCollectionQuestion(row,card,meta,collectionTiming,updateSummary){
     // Full original bank is crucial: updateRoutine removes fingerprints not in
     // its items argument. Passing only this question would erase prior bank progress.
     const saved=recordRoutine(path,row.bank,{[q.id]:selected},false);
-    checked=true;card.dataset.checked='true';card.dataset.outcome=selected===q.key?'correct':'incorrect';collectionTiming.complete(card,row,selected);
+    checked=true;globalThis.NursingAnalytics?.track("practice_question_checked",pyq?'pyq_collection':'mcq_collection');card.dataset.checked='true';card.dataset.outcome=selected===q.key?'correct':'incorrect';collectionTiming.complete(card,row,selected);
     feedback.textContent=(selected===q.key?'Correct!':'Incorrect. Correct answer: '+q.key+'.')+(saved.saved?' Progress saved.':' Progress could not be saved on this browser.');
     check.disabled=true;for(const choice of choices){choice.radio.disabled=true;const correct=choice.letter===q.key,wrong=choice.letter===selected&&!correct;if(correct||wrong){choice.label.dataset.outcome=correct?'correct':'incorrect';const indicator=node('span',correct?'✓ Correct':'✕ Your answer','question-outcome-label');choice.label.append(indicator)}}
     renderQuiz(explanationBody,q.explanation,path);if(pyq){for(const tag of info.examTags){if(!explanationBody.textContent.includes(tag))explanationBody.append(node('p',tag,'muted pyq-exam-provenance'))}appendCompactQuestionSource(explanationBody,info,path)}explanation.hidden=false;explanation.open=true;updateSummary();
