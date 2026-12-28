@@ -1,0 +1,965 @@
+{
+  "schema": 1,
+  "exam": "ssc",
+  "publicationStatus": "candidate-only; no active catalog, no count increase",
+  "questionCount": 25,
+  "chapters": [
+    {
+      "id": "ga-history",
+      "name": "History",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "ancient-travellers",
+          "name": "Ancient Travellers"
+        },
+        {
+          "id": "mughal-administration",
+          "name": "Mughal Administration"
+        },
+        {
+          "id": "national-movement",
+          "name": "National Movement"
+        },
+        {
+          "id": "colonial-legal-reforms",
+          "name": "Colonial Legal Reforms"
+        }
+      ]
+    },
+    {
+      "id": "ga-polity",
+      "name": "Indian Polity",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "parliamentary-composition",
+          "name": "Parliamentary Composition"
+        },
+        {
+          "id": "public-service-commissions",
+          "name": "Public Service Commissions"
+        },
+        {
+          "id": "parliamentary-procedure",
+          "name": "Parliamentary Procedure"
+        },
+        {
+          "id": "supreme-court-jurisdiction",
+          "name": "Supreme Court Jurisdiction"
+        },
+        {
+          "id": "presidential-impeachment",
+          "name": "Presidential Impeachment"
+        }
+      ]
+    },
+    {
+      "id": "ga-economy",
+      "name": "Economy",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "money-banking",
+          "name": "Money Banking"
+        },
+        {
+          "id": "employment",
+          "name": "Employment"
+        },
+        {
+          "id": "government-budget",
+          "name": "Government Budget"
+        },
+        {
+          "id": "taxation",
+          "name": "Taxation"
+        }
+      ]
+    },
+    {
+      "id": "ga-science",
+      "name": "General Science and Research",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "chemistry-carbon",
+          "name": "Chemistry Carbon"
+        },
+        {
+          "id": "plant-reproduction",
+          "name": "Plant Reproduction"
+        },
+        {
+          "id": "physics-thermal-expansion",
+          "name": "Physics Thermal Expansion"
+        },
+        {
+          "id": "chemistry-common-salts",
+          "name": "Chemistry Common Salts"
+        },
+        {
+          "id": "physics-momentum",
+          "name": "Physics Momentum"
+        }
+      ]
+    },
+    {
+      "id": "ga-geography",
+      "name": "Geography",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "india-islands",
+          "name": "India Islands"
+        },
+        {
+          "id": "mineral-regions",
+          "name": "Mineral Regions"
+        },
+        {
+          "id": "himalayan-landforms",
+          "name": "Himalayan Landforms"
+        },
+        {
+          "id": "fluvial-landforms",
+          "name": "Fluvial Landforms"
+        }
+      ]
+    },
+    {
+      "id": "ga-culture",
+      "name": "Art and Culture",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "ancient-literature",
+          "name": "Ancient Literature"
+        },
+        {
+          "id": "folk-dance",
+          "name": "Folk Dance"
+        },
+        {
+          "id": "tribal-art",
+          "name": "Tribal Art"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ssc:cgl-t1-m02-g01",
+      "chapterId": "ga-history",
+      "topicId": "ancient-travellers",
+      "objective": "Identify author of Indica who served as Greek ambassador at Mauryan court",
+      "difficulty": "easy",
+      "text": "Which Greek ambassador at the court of Chandragupta Maurya wrote an account of India known as Indica?",
+      "options": [
+        "Xuanzang",
+        "Fa-Hien",
+        "Megasthenes",
+        "Ibn Battuta"
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. Xuanzang was a Chinese Buddhist traveller who visited India many centuries after the Mauryan period.\n\nB. Incorrect. Fa-Hien was a Chinese Buddhist pilgrim, not the Greek ambassador at the Mauryan court.\n\nC. Correct. Megasthenes served as a Greek ambassador to the court of Chandragupta Maurya. His account Indica is known through quotations and references preserved by later writers.\n\nD. Incorrect. Ibn Battuta was a medieval Moroccan traveller, long after the Mauryan period.",
+      "optionRationales": [
+        "Xuanzang was a Chinese Buddhist traveller who visited India many centuries after the Mauryan period.",
+        "Fa-Hien was a Chinese Buddhist pilgrim, not the Greek ambassador at the Mauryan court.",
+        "Megasthenes served as a Greek ambassador to the court of Chandragupta Maurya. His account Indica is known through quotations and references preserved by later writers.",
+        "Ibn Battuta was a medieval Moroccan traveller, long after the Mauryan period."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Embassy of India Ankara official address identifies Megasthenes as Greek ambassador to Chandragupta and author of Indica. https://www.indembassyankara.gov.in/eoiank_listview/NDc2; IGNCA digitized Indica translation preface explains lost original and extracts from later authors. https://ignca.gov.in/Asi_data/34799.pdf#page=13 Independent content and source review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-g02",
+      "chapterId": "ga-culture",
+      "topicId": "ancient-literature",
+      "objective": "Identify language of Sangam literature",
+      "difficulty": "easy",
+      "text": "The early classical works collectively called Sangam literature were composed chiefly in which language?",
+      "options": [
+        "Tamil",
+        "Persian",
+        "Marathi",
+        "Pali"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. Sangam literature is early classical Tamil poetry, including works concerning personal life and public or heroic themes.\n\nB. Incorrect. Persian is associated with other literary traditions and does not identify the original Sangam language.\n\nC. Incorrect. Marathi is a different Indian language and is not the language of Sangam poetry.\n\nD. Incorrect. Pali is strongly associated with early Buddhist literature, not the classical Tamil Sangam collections.",
+      "optionRationales": [
+        "Sangam literature is early classical Tamil poetry, including works concerning personal life and public or heroic themes.",
+        "Persian is associated with other literary traditions and does not identify the original Sangam language.",
+        "Marathi is a different Indian language and is not the language of Sangam poetry.",
+        "Pali is strongly associated with early Buddhist literature, not the classical Tamil Sangam collections."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Ministry of Culture CCRT Literary Arts page identifies Sangam as early classical Tamil literature. https://ccrtindia.gov.in/literary-arts/ Independent content and source review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-g03",
+      "chapterId": "ga-polity",
+      "topicId": "parliamentary-composition",
+      "objective": "Recognise President and two Houses as Parliament under Article 79",
+      "difficulty": "easy",
+      "text": "According to Article 79 of the Constitution of India, what constitutes the Parliament of the Union?",
+      "options": [
+        "Only the Lok Sabha",
+        "Only the two Houses, with no President",
+        "Prime Minister and Council of Ministers only",
+        "President and the two Houses of Parliament"
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. The Lok Sabha is one House of Parliament, but it does not constitute the entire Parliament.\n\nB. Incorrect. The Rajya Sabha and Lok Sabha are both Houses, but Article 79 also includes the President as a constituent part of Parliament.\n\nC. Incorrect. The Prime Minister and Council of Ministers are part of the Union executive, not the complete Parliament specified in Article 79.\n\nD. Correct. Article 79 provides that the Union Parliament consists of the President, the Council of States (Rajya Sabha) and the House of the People (Lok Sabha).",
+      "optionRationales": [
+        "The Lok Sabha is one House of Parliament, but it does not constitute the entire Parliament.",
+        "The Rajya Sabha and Lok Sabha are both Houses, but Article 79 also includes the President as a constituent part of Parliament.",
+        "The Prime Minister and Council of Ministers are part of the Union executive, not the complete Parliament specified in Article 79.",
+        "Article 79 provides that the Union Parliament consists of the President, the Council of States (Rajya Sabha) and the House of the People (Lok Sabha)."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department 2026 consolidated Constitution Article 79, PDF physical p67, identifies President and two Houses. https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=67 Independent content and source review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-g04",
+      "chapterId": "ga-geography",
+      "topicId": "india-islands",
+      "objective": "Identify Ten Degree Channel's island groups",
+      "difficulty": "easy",
+      "text": "The Ten Degree Channel separates which two Indian island groups?",
+      "options": [
+        "Lakshadweep and Minicoy",
+        "Andaman and Nicobar",
+        "Diu and Daman",
+        "Salsette and Elephanta"
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. Lakshadweep and Minicoy are in the Arabian Sea island region; this is not the named channel.\n\nB. Correct. The Ten Degree Channel lies between the Andaman and Nicobar groups in the Bay of Bengal region.\n\nC. Incorrect. Diu and Daman are coastal places in western India, not the two island groups divided by this channel.\n\nD. Incorrect. Salsette and Elephanta are associated with the Mumbai area, far from the Ten Degree Channel.",
+      "optionRationales": [
+        "Lakshadweep and Minicoy are in the Arabian Sea island region; this is not the named channel.",
+        "The Ten Degree Channel lies between the Andaman and Nicobar groups in the Bay of Bengal region.",
+        "Diu and Daman are coastal places in western India, not the two island groups divided by this channel.",
+        "Salsette and Elephanta are associated with the Mumbai area, far from the Ten Degree Channel."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Andaman and Nicobar UT Administration About page explicitly identifies the Ten Degree Channel. https://andamannicobar.gov.in/about Independent content and source review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-g05",
+      "chapterId": "ga-economy",
+      "topicId": "money-banking",
+      "objective": "Recognise demand deposit by withdrawal on demand",
+      "difficulty": "easy",
+      "text": "What is the usual economic term for a bank deposit that is payable on demand rather than locked until a fixed maturity date?",
+      "options": [
+        "Fixed-term loan",
+        "Demand deposit",
+        "Government bond",
+        "Insurance premium"
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. A loan is money lent to someone, not the customer's deposit withdrawable on demand.\n\nB. Correct. Demand deposits are bank balances payable when demanded, subject to applicable account rules; current account balances are a common example.\n\nC. Incorrect. A government bond is a debt security, not an ordinary customer demand deposit.\n\nD. Incorrect. An insurance premium is a payment for insurance coverage rather than a bank account balance.",
+      "optionRationales": [
+        "A loan is money lent to someone, not the customer's deposit withdrawable on demand.",
+        "Demand deposits are bank balances payable when demanded, subject to applicable account rules; current account balances are a common example.",
+        "A government bond is a debt security, not an ordinary customer demand deposit.",
+        "An insurance premium is a payment for insurance coverage rather than a bank account balance."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. RBI Data Definition item 30 explicitly defines demand deposits as withdrawable on demand. https://www.rbi.org.in/hindi/Scripts/DataDefinition.aspx Independent content and source review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-g06",
+      "chapterId": "ga-science",
+      "topicId": "chemistry-carbon",
+      "objective": "Identify electrically conductive carbon allotrope graphite",
+      "difficulty": "easy",
+      "text": "Which form of carbon is commonly used as an electrically conducting material in electrodes?",
+      "options": [
+        "Graphite",
+        "Diamond",
+        "Solid sulfur",
+        "Table salt crystals"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. Graphite has mobile electrons within its carbon layers, allowing it to conduct electricity and be used in electrodes.\n\nB. Incorrect. Diamond has electrons held mainly within strong bonding arrangements, so ordinary pure diamond is an electrical insulator.\n\nC. Incorrect. Sulfur is a different element and solid sulfur is not a typical electrical conductor.\n\nD. Incorrect. Solid sodium chloride has ions fixed in a crystal lattice and does not conduct like graphite; it is not a carbon allotrope.",
+      "optionRationales": [
+        "Graphite has mobile electrons within its carbon layers, allowing it to conduct electricity and be used in electrodes.",
+        "Diamond has electrons held mainly within strong bonding arrangements, so ordinary pure diamond is an electrical insulator.",
+        "Sulfur is a different element and solid sulfur is not a typical electrical conductor.",
+        "Solid sodium chloride has ions fixed in a crystal lattice and does not conduct like graphite; it is not a carbon allotrope."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT laboratory science manual p70 identifies graphite as conducting nonmetal form of carbon. https://www.ncert.nic.in/pdf/school-kit/LMUPS_Science.pdf#page=70 Independent content and source review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-g07",
+      "chapterId": "ga-culture",
+      "topicId": "folk-dance",
+      "objective": "Identify Garba as Navaratri dance of Gujarat",
+      "difficulty": "easy",
+      "text": "Which traditional devotional dance of Gujarat is especially associated with Navaratri?",
+      "options": [
+        "Bhangra",
+        "Ghoomar",
+        "Garba",
+        "Lavani"
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. Bhangra is associated mainly with Punjab, not the Gujarat Navaratri dance described.\n\nB. Incorrect. Ghoomar is associated mainly with Rajasthan.\n\nC. Correct. Garba is a Gujarati devotional dance performed during Navaratri, often in a circular formation.\n\nD. Incorrect. Lavani is associated mainly with Maharashtra and is not the specified Gujarati dance.",
+      "optionRationales": [
+        "Bhangra is associated mainly with Punjab, not the Gujarat Navaratri dance described.",
+        "Ghoomar is associated mainly with Rajasthan.",
+        "Garba is a Gujarati devotional dance performed during Navaratri, often in a circular formation.",
+        "Lavani is associated mainly with Maharashtra and is not the specified Gujarati dance."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. UNESCO Intangible Heritage, Garba of Gujarat property 01962, description explicitly identifies ritual dance performed for Navaratri. https://ich.unesco.org/en/RL/garba-of-gujarat-01962; UNESCO inscription decision 18.COM 8.B.32 corroborates. https://ich.unesco.org/en/decisions/18.COM/8.B.32 Independent content and source review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-g08",
+      "chapterId": "ga-geography",
+      "topicId": "mineral-regions",
+      "objective": "Recognise Chota Nagpur as mineral-rich plateau",
+      "difficulty": "easy",
+      "text": "Which plateau centred largely in Jharkhand is widely recognised for its concentration of mineral resources?",
+      "options": [
+        "Malwa Plateau",
+        "Meghalaya Plateau",
+        "Deccan Plateau as a whole",
+        "Chota Nagpur Plateau"
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. Malwa is mainly a central-western plateau and not the eastern mineral region described.\n\nB. Incorrect. The Meghalaya Plateau contains minerals, but it is in northeastern India and is not the classic eastern mineral belt referred to here.\n\nC. Incorrect. The Deccan Plateau is much broader; its whole area is not the particular eastern Indian mineral region.\n\nD. Correct. Chota Nagpur is a major mineral-rich plateau associated with coal, iron ore and mica-bearing areas in eastern India.",
+      "optionRationales": [
+        "Malwa is mainly a central-western plateau and not the eastern mineral region described.",
+        "The Meghalaya Plateau contains minerals, but it is in northeastern India and is not the classic eastern mineral belt referred to here.",
+        "The Deccan Plateau is much broader; its whole area is not the particular eastern Indian mineral region.",
+        "Chota Nagpur is a major mineral-rich plateau associated with coal, iron ore and mica-bearing areas in eastern India."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Contemporary India II, Minerals and Energy Resources p7, asks why Chota Nagpur is a storehouse of minerals and discusses mica. https://www.ncert.nic.in/textbook/pdf/jess105.pdf#page=7; NCERT Unity cultural publication p74 corroborates Jharkhand location. https://www.ncert.nic.in/pdf/publication/otherpublications/Unity_cultural.pdf#page=74 Independent content and source review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-g09",
+      "chapterId": "ga-science",
+      "topicId": "plant-reproduction",
+      "objective": "Identify pollination as pollen movement from anther to stigma",
+      "difficulty": "easy",
+      "text": "What is the transfer of pollen grains from an anther to a flower's stigma called?",
+      "options": [
+        "Pollination",
+        "Germination",
+        "Transpiration",
+        "Respiration"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. Pollination moves pollen from the male anther to the receiving stigma of the same or another flower; fertilisation is a later process.\n\nB. Incorrect. Germination is the start of growth of a seed, not the transfer of pollen.\n\nC. Incorrect. Transpiration is the loss of water vapour from plant surfaces, especially leaves.\n\nD. Incorrect. Respiration releases usable energy from food molecules in living cells.",
+      "optionRationales": [
+        "Pollination moves pollen from the male anther to the receiving stigma of the same or another flower; fertilisation is a later process.",
+        "Germination is the start of growth of a seed, not the transfer of pollen.",
+        "Transpiration is the loss of water vapour from plant surfaces, especially leaves.",
+        "Respiration releases usable energy from food molecules in living cells."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Science Class VII Reproduction in Plants summary p8 defines pollination. https://ncert.nic.in/textbook/pdf/gesc108.pdf#page=8 Independent content and source review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-g10",
+      "chapterId": "ga-science",
+      "topicId": "physics-thermal-expansion",
+      "objective": "Explain bimetallic strip bending due to unequal thermal expansion",
+      "difficulty": "easy",
+      "text": "A strip made of two firmly joined metals bends when heated evenly. What property difference is chiefly responsible for the bending?",
+      "options": [
+        "Difference in colour",
+        "Difference in electrical charge",
+        "Difference in thermal expansion",
+        "Difference in magnetic direction"
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. Colour differences are not needed for the bending. Even uniform heating can produce it.\n\nB. Incorrect. A bimetallic strip does not need an electrical charge difference to bend when its temperature changes.\n\nC. Correct. The two metals expand by different amounts when heated. Because they are joined, the unequal expansion makes the strip curve.\n\nD. Incorrect. Different magnetic directions are not necessary; the bending occurs because of unequal changes in length.",
+      "optionRationales": [
+        "Colour differences are not needed for the bending. Even uniform heating can produce it.",
+        "A bimetallic strip does not need an electrical charge difference to bend when its temperature changes.",
+        "The two metals expand by different amounts when heated. Because they are joined, the unequal expansion makes the strip curve.",
+        "Different magnetic directions are not necessary; the bending occurs because of unequal changes in length."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Class XI Physics Laboratory Manual Activity 9 p12 explains bimetallic bending due to different coefficients of thermal expansion. https://www.ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classXI/physics/kelm109.pdf#page=12 Independent content and source review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-g11",
+      "chapterId": "ga-history",
+      "topicId": "mughal-administration",
+      "objective": "Distinguish sawar cavalry obligation from zat rank",
+      "difficulty": "medium",
+      "text": "In the Mughal mansabdari system, what did the sawar component of a mansabdar's rank primarily indicate?",
+      "options": [
+        "Area of land held as private property",
+        "Amount of grain produced by a village",
+        "Number of civilian clerks employed",
+        "Number of cavalrymen to be maintained"
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. A mansabdar might receive a revenue assignment, but sawar did not specify an area of privately owned land.\n\nB. Incorrect. Crop production was relevant to revenue administration, not the cavalry component of a mansab rank.\n\nC. Incorrect. The sawar component concerned mounted troops rather than the clerical staff.\n\nD. Correct. Sawar indicated the prescribed cavalry obligation. Zat, by contrast, expressed personal rank and status.",
+      "optionRationales": [
+        "A mansabdar might receive a revenue assignment, but sawar did not specify an area of privately owned land.",
+        "Crop production was relevant to revenue administration, not the cavalry component of a mansab rank.",
+        "The sawar component concerned mounted troops rather than the clerical staff.",
+        "Sawar indicated the prescribed cavalry obligation. Zat, by contrast, expressed personal rank and status."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Our Pasts II, Mughal Empire chapter p4, mansabdar military responsibility to maintain specified sawar. https://ncert.nic.in/textbook/pdf/gess104.pdf#page=4 Independent content and source review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-g12",
+      "chapterId": "ga-history",
+      "topicId": "national-movement",
+      "objective": "Identify movement withdrawn following Chauri Chaura",
+      "difficulty": "medium",
+      "text": "Which national movement did Mahatma Gandhi call off following the violent Chauri Chaura incident in 1922?",
+      "options": [
+        "Civil Disobedience Movement",
+        "Non-Cooperation Movement",
+        "Quit India Movement",
+        "Home Rule Movement"
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. Civil Disobedience began later, in 1930. It was not the movement halted in 1922.\n\nB. Correct. Gandhi ended the Non-Cooperation Movement after the Chauri Chaura incident because violent action conflicted with his nonviolent approach.\n\nC. Incorrect. Quit India was launched in 1942, twenty years after the Chauri Chaura incident.\n\nD. Incorrect. The Home Rule Movement belongs to an earlier stage of nationalism, not the specific campaign Gandhi withdrew in 1922.",
+      "optionRationales": [
+        "Civil Disobedience began later, in 1930. It was not the movement halted in 1922.",
+        "Gandhi ended the Non-Cooperation Movement after the Chauri Chaura incident because violent action conflicted with his nonviolent approach.",
+        "Quit India was launched in 1942, twenty years after the Chauri Chaura incident.",
+        "The Home Rule Movement belongs to an earlier stage of nationalism, not the specific campaign Gandhi withdrew in 1922."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT India and Contemporary World II, Nationalism in India p9 figure 5 caption explicitly links Chauri Chaura to ending Non-Cooperation. https://www.ncert.nic.in/textbook/pdf/jess302.pdf#page=9 Independent content and source review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-g13",
+      "chapterId": "ga-polity",
+      "topicId": "public-service-commissions",
+      "objective": "Apply Parliament's law-making role for Joint State Public Service Commission",
+      "difficulty": "medium",
+      "text": "Two Indian States agree to have a single Public Service Commission, and the required resolutions have been passed by every House of their respective legislatures. Under Article 315(2), which body may then provide by law for appointment of a Joint State Public Service Commission?",
+      "options": [
+        "Parliament",
+        "Election Commission of India",
+        "Supreme Court of India",
+        "Finance Commission"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. Article 315(2) permits Parliament to make a law providing for a Joint State Public Service Commission after the specified resolutions have been passed in the participating States.\n\nB. Incorrect. The Election Commission supervises specified elections. It does not enact legislation establishing a joint recruitment commission.\n\nC. Incorrect. The Supreme Court performs judicial functions. It is not the body authorised by this clause to enact the required law.\n\nD. Incorrect. The Finance Commission makes recommendations on financial matters; it does not make the law described here.",
+      "optionRationales": [
+        "Article 315(2) permits Parliament to make a law providing for a Joint State Public Service Commission after the specified resolutions have been passed in the participating States.",
+        "The Election Commission supervises specified elections. It does not enact legislation establishing a joint recruitment commission.",
+        "The Supreme Court performs judicial functions. It is not the body authorised by this clause to enact the required law.",
+        "The Finance Commission makes recommendations on financial matters; it does not make the law described here."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department 2026 consolidated Constitution Article 315(2), physical PDF p208, expressly Parliament may by law provide appointment of Joint State Public Service Commission after requisite resolutions. https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=208 Independent content and source review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-g14",
+      "chapterId": "ga-polity",
+      "topicId": "parliamentary-procedure",
+      "objective": "Calculate parliamentary quorum under Article 100(3)",
+      "difficulty": "medium",
+      "text": "Suppose a House of Parliament has exactly 240 members, and no law has prescribed a different quorum. How many members are required to constitute a meeting under Article 100(3)?",
+      "options": [
+        "12",
+        "40",
+        "24",
+        "120"
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. Twelve is one-twentieth of 240, not the prescribed one-tenth.\n\nB. Incorrect. Forty is one-sixth of 240, greater than the constitutional default quorum.\n\nC. Correct. The default quorum is one-tenth of the total membership. One-tenth of 240 is 24.\n\nD. Incorrect. Half of 240 is 120, but the quorum does not require half the members.",
+      "optionRationales": [
+        "Twelve is one-twentieth of 240, not the prescribed one-tenth.",
+        "Forty is one-sixth of 240, greater than the constitutional default quorum.",
+        "The default quorum is one-tenth of the total membership. One-tenth of 240 is 24.",
+        "Half of 240 is 120, but the quorum does not require half the members."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department 2026 consolidated Constitution Article 100(3) physical PDF p75, one-tenth absent contrary law. https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=75 Independent content and source review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-g15",
+      "chapterId": "ga-geography",
+      "topicId": "himalayan-landforms",
+      "objective": "Associate Kashmir Karewa uplands with saffron",
+      "difficulty": "medium",
+      "text": "The Karewa uplands of the Kashmir Valley are particularly well known for cultivation of which high-value crop?",
+      "options": [
+        "Tea",
+        "Saffron",
+        "Jute",
+        "Rubber"
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. Tea is grown in several Indian hill regions but is not the characteristic crop of Kashmir's Karewa uplands.\n\nB. Correct. Kashmir saffron is cultivated on Karewa uplands, notably in suitable areas of the Kashmir region.\n\nC. Incorrect. Jute generally grows in warm, humid lowlands with suitable alluvial soils rather than these Kashmir uplands.\n\nD. Incorrect. Natural rubber is predominantly a warm and humid tropical plantation crop.",
+      "optionRationales": [
+        "Tea is grown in several Indian hill regions but is not the characteristic crop of Kashmir's Karewa uplands.",
+        "Kashmir saffron is cultivated on Karewa uplands, notably in suitable areas of the Kashmir region.",
+        "Jute generally grows in warm, humid lowlands with suitable alluvial soils rather than these Kashmir uplands.",
+        "Natural rubber is predominantly a warm and humid tropical plantation crop."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Government of India District Export Promotion Plan Kishtwar p82 explicitly notes Kashmir saffron cultivated and harvested in Karewa highlands. https://www.exporthubs.gov.in/resources/docs/DEPC-c4f5de89-106b-4724-bbb9-f19d2d5c7396-KISHTWAR-DISTRICT-PLANS.pdf#page=82; Census of India Pulwama District Handbook p118 corroborates Karewa saffron cultivation. https://censusindia.gov.in/nada/index.php/catalog/506/download/1672/DH_2011_0112_PART_A_DCHB_PULWAMA.pdf#page=118 Independent content and source review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-g16",
+      "chapterId": "ga-economy",
+      "topicId": "employment",
+      "objective": "Recognise disguised unemployment where withdrawal does not reduce output",
+      "difficulty": "medium",
+      "text": "Six people work on a family farm. The same total output could be produced by only four of them using the same land and equipment. Which type of unemployment best describes the two additional workers?",
+      "options": [
+        "Seasonal unemployment",
+        "Frictional unemployment",
+        "Cyclical unemployment",
+        "Disguised unemployment"
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. Seasonal unemployment occurs when work is unavailable during parts of the year. The stem instead describes excess workers engaged at the same time.\n\nB. Incorrect. Frictional unemployment arises while workers search for or move between jobs. These two are already working on the farm.\n\nC. Incorrect. Cyclical unemployment arises from declines in economic activity during a business cycle. No such downturn is stated.\n\nD. Correct. Disguised unemployment occurs when some workers appear employed but their removal would not lower total production under the stated conditions. The two extra workers fit this description.",
+      "optionRationales": [
+        "Seasonal unemployment occurs when work is unavailable during parts of the year. The stem instead describes excess workers engaged at the same time.",
+        "Frictional unemployment arises while workers search for or move between jobs. These two are already working on the farm.",
+        "Cyclical unemployment arises from declines in economic activity during a business cycle. No such downturn is stated.",
+        "Disguised unemployment occurs when some workers appear employed but their removal would not lower total production under the stated conditions. The two extra workers fit this description."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Indian Economic Development, Employment: Growth, Informalisation and Other Issues, p16 example of farm employing more workers than needed as disguised unemployment. https://www.ncert.nic.in/textbook/pdf/keec106.pdf#page=16 Independent content and source review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-g17",
+      "chapterId": "ga-economy",
+      "topicId": "government-budget",
+      "objective": "Classify government machinery acquisition as capital expenditure",
+      "difficulty": "medium",
+      "text": "Which of the following payments by the government is normally classified as capital expenditure rather than revenue expenditure?",
+      "options": [
+        "Monthly salary of office staff",
+        "Interest payment on an existing loan",
+        "Purchase of new machinery for a government facility",
+        "Routine electricity charge for an office"
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. Regular salaries pay for current services and are normally revenue expenditure.\n\nB. Incorrect. Interest payments cover the cost of borrowing and do not repay the loan principal; they are usually revenue expenditure.\n\nC. Correct. Purchase of machinery creates or acquires a physical asset for the government. This is normally capital expenditure.\n\nD. Incorrect. A routine electricity charge covers an operating expense rather than acquisition of an asset.",
+      "optionRationales": [
+        "Regular salaries pay for current services and are normally revenue expenditure.",
+        "Interest payments cover the cost of borrowing and do not repay the loan principal; they are usually revenue expenditure.",
+        "Purchase of machinery creates or acquires a physical asset for the government. This is normally capital expenditure.",
+        "A routine electricity charge covers an operating expense rather than acquisition of an asset."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Introductory Macroeconomics, Government Budget and the Economy p5 defines capital expenditure as creation of assets or reduction of liabilities and includes machinery acquisition. https://www.ncert.nic.in/textbook/pdf/leec105.pdf#page=5 Independent content and source review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-g18",
+      "chapterId": "ga-science",
+      "topicId": "chemistry-common-salts",
+      "objective": "Identify washing soda as sodium carbonate decahydrate",
+      "difficulty": "medium",
+      "text": "Which chemical formula represents the common crystalline washing soda used in household cleaning?",
+      "options": [
+        "Na₂CO₃·10H₂O",
+        "NaHCO₃",
+        "NaCl",
+        "CaSO₄·½H₂O"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. Crystalline washing soda is sodium carbonate decahydrate. Each formula unit includes ten water molecules of crystallisation.\n\nB. Incorrect. NaHCO₃ is sodium hydrogen carbonate, commonly called baking soda.\n\nC. Incorrect. NaCl is sodium chloride, the principal chemical component of common salt.\n\nD. Incorrect. CaSO₄·½H₂O is calcium sulfate hemihydrate, commonly known as plaster of Paris.",
+      "optionRationales": [
+        "Crystalline washing soda is sodium carbonate decahydrate. Each formula unit includes ten water molecules of crystallisation.",
+        "NaHCO₃ is sodium hydrogen carbonate, commonly called baking soda.",
+        "NaCl is sodium chloride, the principal chemical component of common salt.",
+        "CaSO₄·½H₂O is calcium sulfate hemihydrate, commonly known as plaster of Paris."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Science Class X Acids Bases and Salts p15 explicitly identifies washing soda Na₂CO₃·10H₂O. https://ncert.nic.in/textbook/pdf/jesc102.pdf#page=15 Independent content and source review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-g19",
+      "chapterId": "ga-culture",
+      "topicId": "tribal-art",
+      "objective": "Identify Warli art by geometric figures in daily-life scenes",
+      "difficulty": "medium",
+      "text": "A traditional tribal painting uses simple circles, triangles and lines, often in white on an earthy background, to depict community dances and village life. Which art tradition is best matched?",
+      "options": [
+        "Tanjore painting",
+        "Warli painting",
+        "Kangra miniature",
+        "Mughal miniature"
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. Tanjore painting is noted for elaborate devotional imagery and decorative embellishment, not this simple geometric tribal idiom.\n\nB. Correct. Warli painting characteristically builds figures and everyday or ceremonial scenes using basic geometrical shapes, often on an earthen background.\n\nC. Incorrect. Kangra miniatures typically use detailed, delicate painted scenes and are part of a different artistic tradition.\n\nD. Incorrect. Mughal miniatures are associated with courtly manuscript and portrait traditions rather than this geometric tribal style.",
+      "optionRationales": [
+        "Tanjore painting is noted for elaborate devotional imagery and decorative embellishment, not this simple geometric tribal idiom.",
+        "Warli painting characteristically builds figures and everyday or ceremonial scenes using basic geometrical shapes, often on an earthen background.",
+        "Kangra miniatures typically use detailed, delicate painted scenes and are part of a different artistic tradition.",
+        "Mughal miniatures are associated with courtly manuscript and portrait traditions rather than this geometric tribal style."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Ministry of Tourism Incredible India Warli Painting in Maharashtra page identifies geometric shapes and earthen surface, scenes from daily life. https://www.incredibleindia.gov.in/en/maharashtra/the-enduring-tribal-artistry-of-maharashtra-warli-paintings Independent content and source review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-g20",
+      "chapterId": "ga-geography",
+      "topicId": "fluvial-landforms",
+      "objective": "Infer oxbow lake formation from meander cutoff",
+      "difficulty": "medium",
+      "text": "A winding river cuts a new, shorter route across the narrow neck of one large bend. The old curved channel becomes isolated from the main flow and retains water. Which landform has formed?",
+      "options": [
+        "River delta",
+        "Waterfall",
+        "Sand dune",
+        "Oxbow lake"
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. A delta forms mainly when sediment accumulates where a river enters a lake or sea. Here the feature is a detached former bend.\n\nB. Incorrect. A waterfall forms where water drops abruptly over a change in the riverbed's level, not from a severed bend.\n\nC. Incorrect. Sand dunes are mainly accumulations shaped by wind. They are not isolated portions of a river channel.\n\nD. Correct. An oxbow lake forms when a meander loop is cut off from the river's main channel and water remains within the old curved section.",
+      "optionRationales": [
+        "A delta forms mainly when sediment accumulates where a river enters a lake or sea. Here the feature is a detached former bend.",
+        "A waterfall forms where water drops abruptly over a change in the riverbed's level, not from a severed bend.",
+        "Sand dunes are mainly accumulations shaped by wind. They are not isolated portions of a river channel.",
+        "An oxbow lake forms when a meander loop is cut off from the river's main channel and water remains within the old curved section."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. USGS Earthshots Oxbow Lakes explicitly describes meander cutoff and separate water body, supported by USGS Tracking Change Over Time student guide p2. https://eros.usgs.gov/earthshots/oxbow-lakes; https://pubs.usgs.gov/gip/133a/pdf/gip133a_student.pdf#page=2 Independent content and source review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-g21",
+      "chapterId": "ga-polity",
+      "topicId": "supreme-court-jurisdiction",
+      "objective": "Apply advisory jurisdiction Article 143(1) discretionary opinion",
+      "difficulty": "difficult",
+      "text": "The President refers a question of public importance concerning law or fact to the Supreme Court under Article 143(1). Which statement correctly describes the Court's role under that particular clause?",
+      "options": [
+        "It may report its opinion after such hearing as it considers appropriate.",
+        "It must enact a law answering the question.",
+        "It must automatically remove the concerned minister from office.",
+        "It can only transfer the question to a State Legislature."
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. Article 143(1) allows the Court to consider the referred question and report an opinion after a hearing it considers appropriate. The clause uses discretionary rather than mandatory language.\n\nB. Incorrect. Making laws is primarily a legislative function, not the action specified for the Court under this advisory clause.\n\nC. Incorrect. The referral does not automatically remove any minister; it concerns the Court's advisory opinion.\n\nD. Incorrect. The clause authorises consideration by the Supreme Court itself, not mandatory transfer to a State Legislature.",
+      "optionRationales": [
+        "Article 143(1) allows the Court to consider the referred question and report an opinion after a hearing it considers appropriate. The clause uses discretionary rather than mandatory language.",
+        "Making laws is primarily a legislative function, not the action specified for the Court under this advisory clause.",
+        "The referral does not automatically remove any minister; it concerns the Court's advisory opinion.",
+        "The clause authorises consideration by the Supreme Court itself, not mandatory transfer to a State Legislature."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department 2026 consolidated Constitution Article 143(1), physical PDF page96, explicitly may report opinion. https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=96 Independent content and source review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-g22",
+      "chapterId": "ga-polity",
+      "topicId": "presidential-impeachment",
+      "objective": "Apply Article 61(2)(a) minimum signatories for impeachment motion notice",
+      "difficulty": "difficult",
+      "text": "One House of Parliament has a total membership of 240. Under Article 61(2)(a), how many members must sign the notice of intention to move a resolution preferring an impeachment charge against the President, at minimum?",
+      "options": [
+        "24",
+        "80",
+        "120",
+        "60"
+      ],
+      "answer": 3,
+      "rationale": "A. Incorrect. Twenty-four is one-tenth of membership, not the one-fourth needed to sign this notice.\n\nB. Incorrect. Eighty is one-third of 240, greater than the minimum required to sign the notice.\n\nC. Incorrect. One hundred twenty is half the membership. The notice stage requires a smaller fraction.\n\nD. Correct. At least one-fourth of the total membership must sign the notice, so 240 divided by four gives 60. The resolution itself has a separate voting requirement.",
+      "optionRationales": [
+        "Twenty-four is one-tenth of membership, not the one-fourth needed to sign this notice.",
+        "Eighty is one-third of 240, greater than the minimum required to sign the notice.",
+        "One hundred twenty is half the membership. The notice stage requires a smaller fraction.",
+        "At least one-fourth of the total membership must sign the notice, so 240 divided by four gives 60. The resolution itself has a separate voting requirement."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department 2026 consolidated Constitution, Article 61(2)(a), physical PDF p60 specifies written notice signed by at least one-fourth of total House membership. https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=60 Independent content and source review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-g23",
+      "chapterId": "ga-history",
+      "topicId": "colonial-legal-reforms",
+      "objective": "Explain Ilbert Bill controversy's proposed racial equality in criminal jurisdiction",
+      "difficulty": "difficult",
+      "text": "The historical controversy over the Ilbert Bill arose during Lord Ripon's viceroyalty. What change did the original proposal seek to make?",
+      "options": [
+        "Introduce a separate electorate for Europeans",
+        "End the East India Company's trade monopoly entirely",
+        "Reduce racial discrimination in the jurisdiction of Indian judges over European defendants",
+        "Create an elected Constituent Assembly for independent India"
+      ],
+      "answer": 2,
+      "rationale": "A. Incorrect. Separate electorates belong to the history of legislative representation, not the Bill's proposed judicial change.\n\nB. Incorrect. Company trade monopolies were addressed in earlier colonial legislation; the Ilbert Bill concerned the courts.\n\nC. Correct. The Bill sought to reduce the discriminatory restrictions preventing qualified Indian judges from exercising certain criminal jurisdiction over European British subjects. European opposition led to modification of the proposal.\n\nD. Incorrect. A Constituent Assembly belongs to the later constitutional transition to independence; this Bill dealt with judicial powers.",
+      "optionRationales": [
+        "Separate electorates belong to the history of legislative representation, not the Bill's proposed judicial change.",
+        "Company trade monopolies were addressed in earlier colonial legislation; the Ilbert Bill concerned the courts.",
+        "The Bill sought to reduce the discriminatory restrictions preventing qualified Indian judges from exercising certain criminal jurisdiction over European British subjects. European opposition led to modification of the proposal.",
+        "A Constituent Assembly belongs to the later constitutional transition to independence; this Bill dealt with judicial powers."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Tamil Nadu Textbook Corporation Std12 History English p105, Ilbert Bill controversy explicitly sought to remove racial inequality between Indian and European judges. https://www.textbookcorp.tn.gov.in/Books/12/Std12-Hist-EM.pdf#page=105; same textbook p89 gives exact jurisdiction over Europeans. https://www.textbookcorp.tn.gov.in/Books/12/Std12-Hist-EM.pdf#page=89 Independent content and source review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-g24",
+      "chapterId": "ga-science",
+      "topicId": "physics-momentum",
+      "objective": "Apply momentum conservation to sticking carts",
+      "difficulty": "difficult",
+      "text": "A 2 kg cart travels at 6 m/s and collides with a stationary 4 kg cart. They stick together on a horizontal track with negligible external horizontal forces. What is their common velocity immediately after collision?",
+      "options": [
+        "1 m/s",
+        "2 m/s in the original direction",
+        "3 m/s in the original direction",
+        "6 m/s in the original direction"
+      ],
+      "answer": 1,
+      "rationale": "A. Incorrect. A common speed of 1 m/s would give only 6 kg·m/s total momentum, less than the initial 12 kg·m/s.\n\nB. Correct. Initial momentum is 2×6=12 kg·m/s. The combined mass is 6 kg, so velocity is 12/6=2 m/s in the original direction.\n\nC. Incorrect. At 3 m/s the combined momentum would be 18 kg·m/s, inconsistent with conservation under the stated conditions.\n\nD. Incorrect. The original cart's speed cannot stay unchanged after it sticks to the heavier stationary cart because total momentum would then increase.",
+      "optionRationales": [
+        "A common speed of 1 m/s would give only 6 kg·m/s total momentum, less than the initial 12 kg·m/s.",
+        "Initial momentum is 2×6=12 kg·m/s. The combined mass is 6 kg, so velocity is 12/6=2 m/s in the original direction.",
+        "At 3 m/s the combined momentum would be 18 kg·m/s, inconsistent with conservation under the stated conditions.",
+        "The original cart's speed cannot stay unchanged after it sticks to the heavier stationary cart because total momentum would then increase."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Class XI Physics Laboratory Manual Demonstration 6, p10, verifies conservation of total momentum of colliding bodies. https://ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classXI/physics/kelm114.pdf#page=10; NCERT Physics inelastic collision formula p14 directly corroborates. https://ncert.nic.in/textbook/pdf/keph105.pdf#page=14 Independent content and source review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    },
+    {
+      "id": "ssc:cgl-t1-m02-g25",
+      "chapterId": "ga-economy",
+      "topicId": "taxation",
+      "objective": "Apply progressive income tax bands and calculate average tax rate",
+      "difficulty": "difficult",
+      "text": "In a hypothetical progressive tax system, the first ₹100,000 of annual income is untaxed, the next ₹100,000 is taxed at 10%, and income above ₹200,000 at 20%. What is the average tax rate for a person earning ₹300,000, with no other taxes or deductions?",
+      "options": [
+        "10%",
+        "20%",
+        "15%",
+        "6.67%"
+      ],
+      "answer": 0,
+      "rationale": "A. Correct. Tax is zero on the first ₹100,000, ₹10,000 on the next ₹100,000, and ₹20,000 on the last ₹100,000. Total tax is ₹30,000; divided by ₹300,000, the average rate is 10%.\n\nB. Incorrect. Twenty percent is the highest marginal rate in this example, not the rate on all income.\n\nC. Incorrect. Fifteen percent averages the two nonzero rates without accounting for the untaxed first band.\n\nD. Incorrect. 6.67% counts only the ₹20,000 from the top band and ignores the ₹10,000 paid on the middle band.",
+      "optionRationales": [
+        "Tax is zero on the first ₹100,000, ₹10,000 on the next ₹100,000, and ₹20,000 on the last ₹100,000. Total tax is ₹30,000; divided by ₹300,000, the average rate is 10%.",
+        "Twenty percent is the highest marginal rate in this example, not the rate on all income.",
+        "Fifteen percent averages the two nonzero rates without accounting for the untaxed first band.",
+        "6.67% counts only the ₹20,000 from the top band and ignores the ₹10,000 paid on the middle band."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Introductory Macroeconomics Government Budget and the Economy p3 defines progressive income taxation. Hypothetical bands and original calculation, not current law. https://www.ncert.nic.in/textbook/pdf/leec105.pdf#page=3 Independent content and source review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-02"
+    }
+  ],
+  "mocks": [],
+  "candidateReview": {
+    "status": "Independent content and official source review PASS; publication pending coordinated integration and independent artifact readback.",
+    "scope": "25 original SSC CGL Tier I mock-exclusive General Awareness questions, section positions 26–50, official SSC CGL 2026 notice §13.10.2 pp30–31; no PYQ attribution. Screened live160 at b88746890ac2f2747e2c40ada73b5783051a5057, GA practice20 a5b63168, 16 private GovPrep modules facae98ae06984311abc2ae496ab9b10ec4147e7, social_exams bank/editorial/priority, nursing GK chapter inventory and starter. Independent reviewer held seven same-target overlaps that were replaced and rechecked; six source refinements accepted. No observed duplicate in screened scopes. Full clinical nursing corpus, unknown branches and dynamic social inventory not exhaustive.",
+    "gate": "reviewed:false; do not include in active learner catalog until independent artifact readback and coordinated release checks",
+    "difficulty": {
+      "easy": 10,
+      "medium": 10,
+      "difficult": 5
+    },
+    "answerKeys": "CADBBACDACDBACBDCABDADCBA",
+    "optionRationales": 100
+  }
+}
