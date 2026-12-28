@@ -75,6 +75,31 @@ def no_overflow(page):
     assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 2"), "Horizontal overflow"
 
 
+def verify_neutral_result_theme(page):
+    hero=page.locator(".result-hero")
+    expect(hero).to_have_attribute("data-performance","review")
+    # Check the real low-score result across all resolved presets. The sibling
+    # developing state shares the same cascade; probe its CSS without modifying scores.
+    previous=page.evaluate("SarkariPeThemes.get().preference")
+    try:
+        for preset in ("system","sky","mint","sand","midnight","forest"):
+            page.evaluate("p=>SarkariPeThemes.set(p)",preset)
+            for state in ("review","developing"):
+                hero.evaluate("(e,p)=>e.dataset.performance=p",state)
+                actual=hero.evaluate("""e=>{
+                  const style=getComputedStyle(e),probe=document.createElement('span');e.append(probe);
+                  probe.style.color='var(--paper)';const paper=getComputedStyle(probe).color;probe.remove();
+                  const luminance=c=>{const a=c.match(/[\\d.]+/g).slice(0,3).map(x=>Number(x)/255).map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4);return .2126*a[0]+.7152*a[1]+.0722*a[2]};
+                  const contrast=(a,b)=>{const vals=[luminance(a),luminance(b)].sort((x,y)=>y-x);return (vals[0]+.05)/(vals[1]+.05)};
+                  const copy=getComputedStyle(e.querySelector('.result-copy p:last-child')),score=getComputedStyle(e.querySelector('.result-score'));
+                  return {neutral:style.backgroundImage==='none'&&style.backgroundColor===paper,body:contrast(style.color,paper),advice:contrast(copy.color,paper),score:contrast(score.color,score.backgroundColor)};
+                }""")
+                assert actual["neutral"] and min(actual["body"],actual["advice"],actual["score"])>=4.5,(preset,state,actual)
+    finally:
+        hero.evaluate("e=>e.dataset.performance='review'")
+        page.evaluate("p=>SarkariPeThemes.set(p)",previous)
+
+
 def verify_chapter_folders(page):
     destinations=page.locator(".chapter-destination-list")
     expect(destinations).to_be_visible()
@@ -953,6 +978,7 @@ def verify_master_series(page, inventory):
                 expect(original).to_have_count(1)
                 expect(original).to_have_attribute("data-paper",rec["path"])
                 expect(original.get_by_role("button",name="Start new test")).to_have_count(0)
+                expect(original.get_by_role("button",name="Flexible practice",exact=True)).to_have_count(0)
                 expect(original.get_by_role("button",name="Resume timed attempt")).to_be_visible()
                 expect(replacement).to_have_attribute("data-paper",v2["path"])
                 expect(replacement.locator(".history")).to_have_count(0)
@@ -984,14 +1010,124 @@ def verify_master_series(page, inventory):
                 assert archived_page.evaluate("k=>localStorage.getItem(k)",new_key) is None
                 finished_bytes=archived_page.evaluate("keys=>keys.map(k=>localStorage.getItem(k))",[old_key,old_history])
                 archived_page.get_by_role("button",name="Back to mock series").click()
+                old_flex_key="nursing-master-series-v1:flex:active:"+rec["path"]
+                old_flex_history="nursing-master-series-v1:flex:history:"+rec["path"]
+                archived_page.evaluate("""([k,signature])=>{const now=Date.now(),start=now-60*60000;localStorage.setItem(k,JSON.stringify({id:'fixture-original-flexible',mode:'flexible',signature,start,lastSeen:now,answers:{},marked:{},current:40,timing:{version:1,partial:false,questionMs:{},sectionMs:{}}}))}""",[old_flex_key,rec["signature"]])
+                archived_page.reload(wait_until="domcontentloaded")
+                expect(original.get_by_role("button",name="Resume flexible practice",exact=True)).to_be_visible(timeout=10000)
+                expect(original.get_by_role("button",name="Flexible practice",exact=True)).to_have_count(0)
+                original.get_by_role("button",name="Resume flexible practice",exact=True).click()
+                expect(archived_page.locator("#exam .question>p").first).to_have_text("Question 41 of 160")
+                archived_page.get_by_role("button",name="Previous section",exact=True).click()
+                expect(archived_page.locator("#exam .question>p").first).to_have_text("Question 1 of 160")
+                archived_page.once("dialog",lambda dialog:dialog.accept())
+                archived_page.get_by_role("button",name="Finish practice",exact=True).click()
+                expect(archived_page.locator("#results")).to_contain_text("Flexible practice")
+                assert archived_page.evaluate("k=>JSON.parse(localStorage.getItem(k))[0].mode",old_flex_history)=="flexible"
+                assert archived_page.evaluate("keys=>keys.map(k=>localStorage.getItem(k))",[old_key,old_history])==finished_bytes
+                archived_page.get_by_role("button",name="Back to mock series").click()
                 replacement.get_by_role("button",name="Start new test").click()
+                # The previous flexible exam left a hidden Section 1 header. Wait for
+                # the new paper's persisted strict attempt before inspecting its identity.
+                expect(archived_page.locator("#exam .exam-header strong")).to_be_visible()
                 expect(archived_page.locator("#exam .exam-header strong")).to_have_text("Section 1 of 4")
+                archived_page.wait_for_function("([k,sig])=>{const a=JSON.parse(localStorage.getItem(k));return a?.signature===sig}",arg=[new_key,v2["signature"]])
                 assert archived_page.evaluate("k=>JSON.parse(localStorage.getItem(k)).signature",new_key)==v2["signature"]
                 assert archived_page.evaluate("keys=>keys.map(k=>localStorage.getItem(k))",[old_key,old_history])==finished_bytes
                 no_overflow(archived_page)
             finally:
                 archived_ctx.close()
             print("Archived master version review and timed resume: exact old signature, unchanged history, separate new attempt and expiration passed.",flush=True)
+            # Independent flexible-practice namespace and safe image rendering, using a
+            # synthetic catalog/source. Published paper bytes and learner state are unchanged.
+            flex_ctx=page.context.browser.new_context(viewport={"width":390,"height":844},is_mobile=True,has_touch=True,reduced_motion="reduce")
+            try:
+                flex_page=flex_ctx.new_page()
+                weekly_path=exam.locator(".weekly-card-grid [data-paper]").get_attribute("data-paper")
+                flex_rec=next(r for r in records if r["path"]!=weekly_path)
+                asset="Chapters/Perioperative-Nursing/Assets/ibq-pilot-fixture.svg"
+                fixture=exam.evaluate("""async ([path,asset])=>{const source=await(await fetch('./source-cache/'+path)).text();const line='![Simple circle with a diagonal line](../'+asset+')';const changed=source.replace(/^(- A\\..*)$/m,line+'\\n\\n$1');const b=parseBank(changed),bad=parseBank(changed.replace('../'+asset,'https://example.invalid/forbidden.svg'));if(b.items.length!==160||!b.items[0].extra.includes('!['))throw Error('Synthetic image was not parsed');return {source:changed,signature:bankSignature(b.items),badSource:changed.replace('../'+asset,'https://example.invalid/forbidden.svg'),badSignature:bankSignature(bad.items),firstId:b.items[0].id,firstKey:b.items[0].key,secondSectionKey:b.items[40].key}}""",[flex_rec["path"],asset])
+                flex_version=dict(flex_rec,signature=fixture["signature"])
+                flex_payload=dict(inventory)
+                flex_payload["masterSeries"]=dict(masters,records=[flex_version if r["path"]==flex_rec["path"] else r for r in masters["records"]])
+                flex_source={"bytes":fixture["source"]}
+                flex_page.route("**/study-metrics.json",lambda route:route.fulfill(json=flex_payload))
+                flex_page.route("**/source-cache/"+flex_rec["path"],lambda route:route.fulfill(content_type="text/markdown;charset=utf-8",body=flex_source["bytes"]))
+                flex_page.route("**/site-catalog.json",lambda route:route.fulfill(json={"assets":[asset]}))
+                flex_page.route("**/media-cache/"+asset,lambda route:route.fulfill(content_type="image/svg+xml",body='<svg xmlns="http://www.w3.org/2000/svg" width="220" height="120"><circle cx="110" cy="60" r="40" fill="none" stroke="black"/><path d="M80 90L140 30" stroke="black"/></svg>'))
+                flex_page.goto(base+"master-series.html",wait_until="domcontentloaded")
+                flex_card=flex_page.locator('#catalog [data-paper="'+flex_rec["path"]+'"]')
+                expect(flex_card.get_by_role("button",name="Flexible practice",exact=True)).to_be_visible(timeout=30000)
+                expect(flex_page.locator(".weekly-card-grid .flex-practice-button")).to_have_count(0)
+                strict_key="nursing-master-series-v1:active:"+flex_rec["path"]
+                strict_history="nursing-master-series-v1:history:"+flex_rec["path"]
+                flex_key="nursing-master-series-v1:flex:active:"+flex_rec["path"]
+                flex_history="nursing-master-series-v1:flex:history:"+flex_rec["path"]
+                flex_page.evaluate("""([k,signature])=>{const now=Date.now();localStorage.setItem(k,JSON.stringify({id:'strict-untouched',signature,start:now,lastSeen:now,answers:{},marked:{},current:0}))}""",[strict_key,fixture["signature"]])
+                strict_bytes=flex_page.evaluate("k=>localStorage.getItem(k)",strict_key)
+                flex_card.get_by_role("button",name="Flexible practice",exact=True).click()
+                expect(flex_page.locator("#exam")).to_be_visible(timeout=30000)
+                expect(flex_page.locator("main h1")).to_have_text("Flexible practice")
+                expect(flex_page.locator("#exam .exam-header strong")).to_have_text("Section 1 of 4")
+                expect(flex_page.locator(".countdown-face")).to_contain_text(__import__("re").compile(r"^\d+:\d{2}$"))
+                expect(flex_page.locator(".section-countdown > .clock-caption")).to_have_text("Overall time")
+                visual=flex_page.locator(".question .master-image-prompt img")
+                expect(visual).to_be_visible()
+                expect(visual).to_have_attribute("alt","Simple circle with a diagonal line")
+                assert visual.evaluate("e=>e.complete&&e.naturalWidth>0")
+                no_overflow(flex_page)
+                flex_page.locator("input[name=answer][value="+fixture["firstKey"]+"]").check()
+                flex_page.get_by_role("button",name="Next section",exact=True).click()
+                expect(flex_page.locator("#exam .question>p").first).to_have_text("Question 41 of 160")
+                expect(flex_page.get_by_role("button",name="Previous",exact=True)).to_be_enabled()
+                wrong=next(k for k in "ABCD" if k!=fixture["secondSectionKey"])
+                flex_page.locator("input[name=answer][value="+wrong+"]").check()
+                flex_page.get_by_role("button",name="Next section",exact=True).click()
+                expect(flex_page.locator("#exam .question>p").first).to_have_text("Question 81 of 160")
+                flex_page.get_by_role("button",name="Previous section",exact=True).click()
+                expect(flex_page.locator("#exam .question>p").first).to_have_text("Question 41 of 160")
+                expect(flex_page.locator("input[name=answer][value="+wrong+"]")).to_be_checked()
+                flex_page.get_by_role("button",name="Previous",exact=True).click()
+                expect(flex_page.locator("#exam .question>p").first).to_have_text("Question 40 of 160")
+                flex_page.get_by_role("button",name="Next",exact=True).click()
+                expect(flex_page.locator("#exam .question>p").first).to_have_text("Question 41 of 160")
+                flex_page.get_by_role("button",name="Previous section",exact=True).click()
+                expect(flex_page.locator("#exam .question>p").first).to_have_text("Question 1 of 160")
+                expect(flex_page.locator("input[name=answer][value="+fixture["firstKey"]+"]")).to_be_checked()
+                flex_page.get_by_role("button",name="Save and leave").click()
+                flex_page.evaluate("k=>{const a=JSON.parse(localStorage.getItem(k));a.lastSeen=a.start+46*60000;localStorage.setItem(k,JSON.stringify(a))}",flex_key)
+                flex_page.reload(wait_until="domcontentloaded")
+                flex_card.get_by_role("button",name="Resume flexible practice",exact=True).click()
+                expect(flex_page.locator("#exam .exam-header strong")).to_have_text("Section 1 of 4")
+                expect(flex_page.locator("#exam .question>p").first).to_have_text("Question 1 of 160")
+                expect(flex_page.locator("input[name=answer][value="+fixture["firstKey"]+"]")).to_be_checked()
+                flex_page.once("dialog",lambda dialog:dialog.accept())
+                flex_page.get_by_role("button",name="Finish practice",exact=True).click()
+                expect(flex_page.locator("#results")).to_contain_text("Score: 0.67 / 160")
+                expect(flex_page.locator("#results")).to_contain_text("Flexible practice")
+                saved_flex=flex_page.evaluate("k=>JSON.parse(localStorage.getItem(k))[0]",flex_history)
+                assert saved_flex["mode"]=="flexible" and "sectionElapsedMs" not in saved_flex["timing"] and saved_flex["outcome"]["correct"]==1
+                assert flex_page.evaluate("k=>localStorage.getItem(k)",strict_key)==strict_bytes
+                assert flex_page.evaluate("k=>localStorage.getItem(k)",strict_history) is None
+                flex_page.locator('.answer-review-card[data-question="1"] summary').click()
+                expect(flex_page.locator('.answer-review-card[data-question="1"] .master-image-prompt img')).to_be_visible()
+                no_overflow(flex_page)
+                flex_page.get_by_role("button",name="Back to mock series").click()
+                flex_card.locator(".flexible-history summary").click()
+                flex_card.locator(".flexible-history .master-history-body>button").first.click()
+                expect(flex_page.locator("#results")).to_contain_text("Score: 0.67 / 160")
+                # A syntactically parseable external image must be rejected before any attempt writes.
+                flex_payload["masterSeries"]=dict(masters,records=[dict(flex_rec,signature=fixture["badSignature"]) if r["path"]==flex_rec["path"] else r for r in masters["records"]])
+                flex_source["bytes"]=fixture["badSource"]
+                flex_bytes=flex_page.evaluate("k=>localStorage.getItem(k)",flex_key)
+                flex_page.reload(wait_until="domcontentloaded")
+                flex_card.get_by_role("button",name="Flexible practice",exact=True).click()
+                expect(flex_page.locator("#status")).to_contain_text("unsupported image prompt",timeout=10000)
+                assert flex_page.evaluate("k=>localStorage.getItem(k)",flex_key)==flex_bytes
+                assert flex_page.evaluate("k=>localStorage.getItem(k)",strict_key)==strict_bytes
+            finally:
+                flex_ctx.close()
+            print("Flexible practice: separate result keys, immediate section navigation, persistent overall timer, image prompt allowlist/review and strict state isolation passed.",flush=True)
     finally:
         ctx.close()
 
@@ -1974,6 +2110,7 @@ try:
         page.get_by_role("button",name="Submit test").click()
         page.get_by_role("button",name="Submit and see results").click()
         expect(page.locator(".result-score")).to_contain_text("-0.33 / 44")
+        verify_neutral_result_theme(page)
         page.get_by_role("button",name="Incorrect (1)").click()
         expect(page.locator(".review-card")).to_have_count(1)
         expect(page.locator(".review-option.wrong-choice")).to_contain_text("Your answer")
@@ -2009,6 +2146,7 @@ try:
         page.get_by_role("button",name="Submit test").click()
         page.get_by_role("button",name="Submit and see results").click()
         expect(page.locator(".result-score")).to_contain_text("100.0%")
+        assert page.locator(".result-hero").evaluate("e=>getComputedStyle(e).backgroundImage!=='none'")
         expect(page.locator(".result-celebration")).to_be_visible()
         expect(page.locator(".result-hero > .study-celebration")).to_have_attribute("aria-hidden","true")
         expect(page.locator(".result-hero > .study-confetti")).to_have_count(1)
@@ -2462,6 +2600,7 @@ try:
             expect(mobile.locator(".result-heading")).to_be_visible()
             expect(mobile.locator(".result-score")).to_contain_text("0.0%")
             if width<=600:
+                verify_neutral_result_theme(mobile)
                 assert mobile.locator(".result-hero").evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length")==1
             expect(mobile.locator(".review-card").first.locator(".original-explanation")).to_be_visible()
             no_overflow(mobile)
@@ -2632,6 +2771,31 @@ try:
             print(f"V11.8 chapter index isolated closed folders and 44px targets at {width}x{height}.",flush=True)
             print(f'Touch layout {width}x{height}: search, theme persistence, reader controls, quiz targets and timer passed.', flush=True)
             ctx.close()
+        # Meaningful completion motion in a clean browser, independent of prior learner history.
+        motion_ctx=browser.new_context(viewport={"width":390,"height":844},is_mobile=True,has_touch=True,reduced_motion="no-preference")
+        motion_page=motion_ctx.new_page()
+        motion_page.goto(base+"?"+urlencode({"doc":sample}))
+        ready(motion_page)
+        assert motion_page.evaluate("""()=>{const card=NursingStreak.renderStudyStreak();document.body.append(card);const action=card.querySelector('.streak-check-in');action.click();const first=card.querySelectorAll('.study-confetti').length;action.click();const repeat=card.querySelectorAll('.study-confetti').length;const saved=NursingStreak.readRecordedDays().length;card.remove();return first===1&&repeat===1&&saved===1}""")
+        assert motion_page.evaluate("""async p=>{
+          const bank=parseBank(await read(p)).items,day=localDay();localStorage.setItem('nursing-daily-challenge-v1',JSON.stringify({day,path:p}));
+          const a=Object.fromEntries(bank.slice(0,4).map(q=>[q.id,q.key]));const before=recordRoutine(p,bank,a);
+          const fifth=bank[4],done=recordRoutine(p,bank,{[fifth.id]:fifth.key}),repeat=recordRoutine(p,bank,{[fifth.id]:fifth.key});
+          return !before.completion&&done.completion?.message==='Daily nursing challenge complete!'&&!repeat.completion&&document.querySelectorAll('.study-completion-notice .study-confetti').length===1;
+        }""",sample)
+        expect(motion_page.locator(".study-completion-notice")).to_contain_text("Daily nursing challenge complete!")
+        assert motion_page.evaluate("""async()=>{
+          const p='Chapters/Community-Health-Nursing/Mock-Tests/Community-Health-Nursing-Mock-Test-04-120-Original-MCQs.md',bank=parseBank(await read(p)).items,a=Object.fromEntries(bank.slice(0,44).map(q=>[q.id,q.key])),before=recordRoutine(p,bank,a);
+          const q=bank[44],done=recordRoutine(p,bank,{[q.id]:q.key}),again=recordRoutine(p,bank,{[q.id]:q.key});return before.after===49&&!before.completion&&done.after===50&&done.completion?.keys[0].startsWith('daily-goal:')&&!again.completion&&document.querySelectorAll('.study-completion-notice .study-confetti').length===1
+        }""")
+        expect(motion_page.locator(".study-completion-notice")).to_contain_text("50-MCQ daily goal complete!")
+        no_overflow(motion_page)
+        motion_page.reload()
+        ready(motion_page)
+        expect(motion_page.locator(".study-completion-notice,.study-confetti")).to_have_count(0)
+        assert motion_page.evaluate("dailyStudyStats(loadRoutine(),currentStudyMarks(),localDay()).total")==50
+        motion_ctx.close()
+        print("Saved check-in, distinct challenge/goal crossing, no repeated answer or refresh motion passed.",flush=True)
         # Audit each chapter landing page from the checked-out candidate, not moving main.
         inventory=json.loads((site/"study-metrics.json").read_text(encoding="utf-8"))
         for width,height in [(1440,900),(390,844)]:
@@ -2677,9 +2841,15 @@ try:
                 cold=pilot_img.bounding_box()
                 assert cold["height"]>80 and abs(cold["width"]/cold["height"]-640/300)<.08
                 no_overflow(audit_page)
-                audit_page.unroute(img_pattern,hold_image)
+                # Release pending requests before unroute (unroute may already continue them).
+                # A raw view request can be cancelled while switching to learning.
                 for request in held_image_requests:
-                    request.continue_()
+                    try:
+                        request.continue_()
+                    except Exception as exc:
+                        if "Route is already handled" not in str(exc):
+                            raise
+                audit_page.unroute(img_pattern,hold_image)
                 audit_page.wait_for_function("""()=>Array.from(document.querySelectorAll('.quiz-panel img')).some(i=>i.src.endsWith('ibq-pilot-001.svg')&&i.complete&&i.naturalWidth===640)""",timeout=30000)
                 decoded=pilot_img.bounding_box()
                 assert abs(decoded["height"]-cold["height"])<=2 and abs(decoded["width"]-cold["width"])<=2, "Cold image shifted during decode"

@@ -1498,7 +1498,16 @@ with sync_playwright() as p:
 
         mocks=[f for f in chapter["records"] if f["category"]=="mock" and f["slots"] and "/Mock-Tests/" in f["path"] and expected["resources"][f["path"]]["type"]=="Mock test" and not expected["resources"][f["path"]]["draft"]]
         theory=learner_theory_paths(expected["resources"], "Chapters/"+chapter["id"]+"/")
-        expected_values=page.evaluate("(values)=>values.map(n=>n.toLocaleString('en-IN'))",[len(theory),len({v["id"] for v in expected["videoCatalog"].get(chapter["id"],[])}),chapter["totals"]["mcq"],len(mocks),chapter["totals"]["pyq"],chapter["totals"]["imported"],chapter["totals"]["embedded"]])
+        practice_records=[r for r in chapter["records"] if r["category"] in ("mcq","imported","embedded")]
+        practice_scoreable=sum(r["scoreable"] for r in practice_records)
+        practice_reading=sum(r["slots"]-r["scoreable"] for r in practice_records)
+        assert practice_scoreable+practice_reading==sum(chapter["totals"][k] for k in ("mcq","imported","embedded"))
+        expected_values=page.evaluate("(values)=>values.map(n=>n.toLocaleString('en-IN'))",[len(theory),len({v["id"] for v in expected["videoCatalog"].get(chapter["id"],[])}),practice_scoreable,len(mocks),chapter["totals"]["pyq"]])
+        assert page.locator("#metrics-totals .metric-tile").evaluate_all("els=>els.map(e=>e.dataset.category)")==["theory","videos","mcq","mock","pyq"]
+        if practice_reading:
+            expect(page.locator('#metrics-totals [data-category=mcq] .practice-reading-slots')).to_have_text(page.evaluate("(n)=>countPhrase(n,'reading-only question slot')",practice_reading))
+        else:
+            expect(page.locator('#metrics-totals [data-category=mcq] .practice-reading-slots')).to_have_count(0)
         mock_slots=sum(f["slots"] for f in mocks)
         expect(page.locator(".mock-question-total")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",mock_slots)+(" question" if mock_slots==1 else " questions"))
         assert page.locator(".metric-tile strong").all_text_contents()==expected_values
