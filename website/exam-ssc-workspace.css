@@ -16,3 +16,13 @@ html[data-exam=ssc] .exam-workspace-page .ssc-workspace .ssc-practice-status{mar
  html[data-exam=ssc] .exam-workspace-page #home .ssc-hero-description{margin:4px 0;font-size:12px}
  html[data-exam=ssc] .exam-workspace-page .ssc-workspace .ssc-exam-tracks{margin-top:5px}
 }
+
+/* The shared Nursing mock icon is a pseudo-element; the SSC copy is the middle
+   cell, never the narrow trailing arrow column. Keep the row below the title. */
+html[data-exam=ssc] .exam-workspace-page #home .ssc-hero{grid-template-columns:minmax(0,1fr);align-items:start}
+html[data-exam=ssc] .exam-workspace-page #home .ssc-hero .studio-hero-side{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;min-width:0}
+html[data-exam=ssc] .exam-workspace-page #home .ssc-hero .hero-mock-series{grid-template-columns:24px minmax(0,1fr) 18px;grid-template-rows:auto;min-height:48px;max-width:100%;align-items:center}
+html[data-exam=ssc] .exam-workspace-page #home .ssc-hero .hero-mock-series::before{grid-column:1;grid-row:1}
+html[data-exam=ssc] .exam-workspace-page #home .ssc-hero .ssc-mock-copy{grid-column:2;grid-row:1;text-align:left;min-width:0;overflow-wrap:normal}
+html[data-exam=ssc] .exam-workspace-page #home .ssc-hero .ssc-mock-arrow{grid-column:3;grid-row:1;width:18px;height:18px;justify-self:end}
+@media(max-width:700px){html[data-exam=ssc] .exam-workspace-page #home .ssc-hero .hero-mock-series{grid-template-columns:20px minmax(0,1fr) 16px}html[data-exam=ssc] .exam-workspace-page #home .ssc-hero .ssc-mock-arrow{width:16px;height:16px}}
