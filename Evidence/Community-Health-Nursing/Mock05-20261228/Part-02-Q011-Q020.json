@@ -1,0 +1,212 @@
+[
+  {
+    "id": "CHN-M05-20261228-011",
+    "difficulty": "Easy",
+    "key": "C",
+    "objective": "discourage use leftover eye drops for new eye symptoms at community level",
+    "stem": "During a home visit, a resident with a newly red eye says they plan to use leftover eye drops from a family member. What advice should the community nurse give?",
+    "options": [
+      "Use the drops if the bottle still contains medicine",
+      "Use the drops if the previous person had similar redness",
+      "Do not reuse those drops; arrange appropriate assessment",
+      "Dilute the drops with clean water before use"
+    ],
+    "rationales": [
+      "Leftover medicines may be unsuitable for the current symptoms, may be contaminated, or may no longer be safe after opening.",
+      "Similar redness can have different causes and may require different management.",
+      "India's primary eye-care guidance advises discouraging leftover eye drops and traditional eye medicines. Arrange appropriate evaluation rather than treating an uncertain new condition with someone else's medication.",
+      "Diluting a medicine at home does not make it suitable or sterile and may interfere with its effect."
+    ],
+    "source": "https://nhm.gov.in/uhc-day/Session%202/Operational_Guidelines%20for%20Eye%20Care_HWC.pdf#page=8",
+    "status": "original candidate; active/held/peer review pending"
+  },
+  {
+    "id": "CHN-M05-20261228-012",
+    "difficulty": "Medium",
+    "key": "D",
+    "objective": "primary eye CHO compile and validate ASHA visual impairment lists before register update",
+    "stem": "An ASHA submits a village list of suspected eye disorders. Some names have incomplete assessment details, and a few may already appear in the community register. What should the CHO do before updating the verified visual-impairment register?",
+    "options": [
+      "Count all entries as newly confirmed visual impairment",
+      "Discard the list and restart the entire household screening programme",
+      "Require the ASHA to make a definitive ophthalmic diagnosis for each entry",
+      "Compile and validate the list, resolving discrepancies through appropriate assessment"
+    ],
+    "rationales": [
+      "An initial list helps identify needs but is not proof that each resident has a confirmed new disorder.",
+      "The existing community work should be used and any missing information resolved rather than unnecessarily repeating all screening.",
+      "An ASHA facilitates identification and referral within training, not specialist diagnosis.",
+      "The NHM primary eye-care guideline assigns compilation and validation of ASHA-collected data and maintenance of the register to the CHO. Verify entries and follow the appropriate assessment pathway."
+    ],
+    "source": "https://nhm.gov.in/uhc-day/Session%202/Operational_Guidelines%20for%20Eye%20Care_HWC.pdf#page=18",
+    "status": "original candidate; active/held/peer review pending"
+  },
+  {
+    "id": "CHN-M05-20261228-013",
+    "difficulty": "Difficult",
+    "key": "A",
+    "objective": "ENT service indicator referred among identified hearing-loss cases vs catchment detection denominator distinction",
+    "stem": "An AAM has a catchment of 5,000 residents. During a reporting period, 120 people with hearing loss are identified and 90 are referred. Under the NHM primary ENT monitoring indicators, what are the identified proportion of the catchment and percentage referred among identified people?",
+    "options": [
+      "2.4% identified; 75% referred",
+      "1.8% identified; 75% referred",
+      "2.4% identified; 1.8% referred",
+      "75% identified; 2.4% referred"
+    ],
+    "rationales": [
+      "The identified proportion is 120 ÷ 5,000 × 100 = 2.4%. Referral among identified people is 90 ÷ 120 × 100 = 75%. The denominators answer different programme questions.",
+      "The 1.8% figure comes from dividing referrals by the full catchment and is not the requested proportion identified.",
+      "Referral performance among identified people uses 120 as the denominator, not the full catchment.",
+      "The percentages are reversed: 75% describes referrals among identified people, not detection across the population."
+    ],
+    "source": "https://nhm.gov.in/uhc-day/Session%202/Operational_Guidelines_ENT_HWC.pdf#page=19",
+    "status": "original candidate; active/held/peer review pending"
+  },
+  {
+    "id": "CHN-M05-20261228-014",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "hearing aid daily support battery replacement at PHC rather than distant unnecessary specialist",
+    "stem": "An older resident with a properly fitted hearing aid has a flat battery and is unsure how to maintain it. They ask whether everyday support is available at the local primary health centre. What should the nurse explain?",
+    "options": [
+      "Every battery change requires travel to a tertiary hospital",
+      "Primary care can provide routine hearing-aid maintenance support",
+      "A hearing aid should be discarded whenever its battery fails",
+      "The resident should stop using the aid until a new screening identifies loss"
+    ],
+    "rationales": [
+      "Specialist review may be necessary for fitting or device problems, but routine battery care can often be supported locally.",
+      "The national primary ENT guidance includes day-to-day hearing-aid support, including battery replacement and practical handling advice at PHC/HWC level.",
+      "A failed battery does not mean the hearing aid itself needs replacement.",
+      "A previously fitted aid can be maintained without waiting for a new population screening. Refer if a technical or clinical issue persists."
+    ],
+    "source": "https://nhm.gov.in/uhc-day/Session%202/Operational_Guidelines_ENT_HWC.pdf#page=12",
+    "status": "original candidate; active/held/peer review pending"
+  },
+  {
+    "id": "CHN-M05-20261228-015",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "CHO otoscopy for ear discharge only after training in device use",
+    "stem": "A newly posted CHO has not yet received training in otoscopy. A resident with ear discharge attends the community health facility. What is the correct principle when deciding whether to use the otoscope?",
+    "options": [
+      "Use the otoscope immediately because the equipment is available",
+      "Ask the resident to examine the ear themselves",
+      "Use otoscopy only after appropriate training; arrange qualified assessment meanwhile",
+      "Avoid any clinical assessment of ear discharge until specialist surgery is available"
+    ],
+    "rationales": [
+      "Equipment availability does not establish competence to perform or interpret an examination.",
+      "Self-examination with unfamiliar equipment may cause injury and cannot replace trained assessment.",
+      "NHM primary ENT guidance permits ear examination with an otoscope after the CHO has been trained in its use. Until then, arrange assessment by an appropriately trained provider and refer urgent concerns promptly.",
+      "Common ear problems can often be evaluated in primary care. Appropriate assessment does not need to wait for surgery."
+    ],
+    "source": "https://nhm.gov.in/uhc-day/Session%202/Operational_Guidelines_ENT_HWC.pdf#page=11",
+    "status": "original candidate; active/held/peer review pending"
+  },
+  {
+    "id": "CHN-M05-20261228-016",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "persistent unexplained hoarseness identify refer rather than presume common cold",
+    "stem": "A community health worker notices an adult has continuing voice changes without a recent cold or throat infection. What is an appropriate community health response?",
+    "options": [
+      "Advise the person to ignore the voice changes if they cause no pain",
+      "Give antibiotics without assessing the cause",
+      "Wait until the person loses their voice completely",
+      "Arrange an appropriate clinical or ENT assessment"
+    ],
+    "rationales": [
+      "Persistent unexplained voice change needs evaluation even without pain.",
+      "Antibiotics are not automatically indicated and may delay investigation of the underlying cause.",
+      "Waiting for severe progression can delay recognition and treatment of an important condition.",
+      "The NHM primary ENT guidance includes identifying voice problems that occur without a usual cold or throat infection and arranging assessment or referral. Clinical evaluation determines the cause and management."
+    ],
+    "source": "https://nhm.gov.in/uhc-day/Session%202/Operational_Guidelines_ENT_HWC.pdf#page=11",
+    "status": "original candidate; active/held/peer review pending"
+  },
+  {
+    "id": "CHN-M05-20261228-017",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "mental neurological substance use community referral link traditional faith healers to evidence-based government services while avoiding delay/harm",
+    "stem": "A respected local faith healer is the first person some families approach when a relative develops severe psychological distress. The community team wants to improve timely access to mental health services without alienating residents. Which strategy is appropriate?",
+    "options": [
+      "Establish a respectful referral linkage to evidence-based public mental health services",
+      "Tell families to abandon all community and cultural support before they can receive clinical care",
+      "Allow the healer to provide medication in place of assessment by qualified clinicians",
+      "Delay formal referral until the family's traditional treatment period is completed"
+    ],
+    "rationales": [
+      "The NHM mental health primary-care guidance describes referral links with community faith healers to help connect people to government mental health services. Respect traditions while promoting safe, timely professional care and addressing harm if present.",
+      "Excluding cultural support can discourage engagement. Supportive beliefs may coexist with evidence-based care when they do not cause harm or delay.",
+      "Traditional authority is not equivalent to clinical prescribing qualification. Clinical evaluation and treatment require appropriately trained professionals.",
+      "Severe distress can require urgent assessment. Community engagement should facilitate prompt care, not postpone it."
+    ],
+    "source": "https://nhm.gov.in/uhc-day/Session%202/Operational%20Guidelines_Mental%2C%20Neurological%20%26%20Substance%20Use_HWC%20.pdf#page=18",
+    "status": "original candidate; active/held/peer review pending"
+  },
+  {
+    "id": "CHN-M05-20261228-018",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "school oral health discourage using teeth as bottle openers or biting hard objects",
+    "stem": "During a school oral-health session, a student says they use their front teeth to open bottle caps. Which message should the community nurse reinforce?",
+    "options": [
+      "Use the back teeth instead of the front ones",
+      "Use a proper bottle opener rather than the teeth",
+      "Continue this habit if the teeth do not currently hurt",
+      "Brush immediately after opening the bottle to prevent injury"
+    ],
+    "rationales": [
+      "Using any teeth as tools risks injury or fracture. Changing to a different tooth does not make the habit safe.",
+      "India's 2026 RBSK oral health education identifies using teeth as tools or biting hard objects as practices to avoid. A proper opener protects teeth from unnecessary mechanical injury.",
+      "Damage may occur unexpectedly even if the student has no current discomfort.",
+      "Brushing supports oral hygiene but does not prevent a tooth from cracking when used as a tool."
+    ],
+    "source": "https://nhm.gov.in/images/pdf/programmes/RBSK/RBSK%202.0_Operational_Guidelines_2026_English.pdf#page=111",
+    "status": "original candidate; active/held/peer review pending"
+  },
+  {
+    "id": "CHN-M05-20261228-019",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "community HWC outreach scheduling must retain general OPD and chronic care availability",
+    "stem": "A primary-care team plans its monthly home visits and village outreach. Every health worker is scheduled outside the AAM during the same hours, leaving no one available to manage routine clinic visits or chronic-disease follow-up. Which revision best supports service continuity?",
+    "options": [
+      "Cancel all future community outreach activities",
+      "Leave the centre unattended whenever a home visit is planned",
+      "Stagger outreach duties so routine clinical services remain available",
+      "Ask people needing routine care to attend a distant district hospital instead"
+    ],
+    "rationales": [
+      "Outreach is an important part of comprehensive primary care and should not be cancelled merely because scheduling needs improvement.",
+      "People may arrive for ongoing treatment or new symptoms when the centre is unattended.",
+      "India's comprehensive primary health-care operational guideline advises scheduling outreach and home visits so routine OPD and chronic-illness follow-up are still available at the centre.",
+      "Sending routine primary-care needs to distant hospitals would create unnecessary access barriers and burdens on higher-level facilities."
+    ],
+    "source": "https://nhm.gov.in/New_Updates_2018/NHM_Components/Health_System_Stregthening/Comprehensive_primary_health_care/letter/Operational_Guidelines_For_CPHC.pdf#page=30",
+    "status": "original candidate; active/held/peer review pending"
+  },
+  {
+    "id": "CHN-M05-20261228-020",
+    "difficulty": "Difficult",
+    "key": "D",
+    "objective": "AAM PHC mental health common disorder vs severe disorder treatment initiation: MO manages common conditions within protocol, severe disorder specialist confirmation/initiation and coordinated PHC continuation",
+    "stem": "At a PHC-AAM, one adult needs assessment for a common anxiety disorder, while another has symptoms concerning for a severe mental disorder. Both are clinically stable, and no emergency signs are present. Under NHM integrated mental health guidance, how should treatment responsibilities differ?",
+    "options": [
+      "The PHC should refer both patients without offering any subsequent management",
+      "The CHO should independently prescribe treatment for both cases",
+      "The PHC medical officer should start all severe mental disorder medicines without higher-level review",
+      "Manage common disorders within primary-care protocols; refer suspected severe disorders for specialist confirmation and treatment initiation, then coordinate ongoing care"
+    ],
+    "rationales": [
+      "Primary care has a role in the assessment and management of common mental health disorders and in maintaining treatment continuity for referred patients.",
+      "A CHO's role depends on authorized training and protocols. Independent initiation of specialist medicines is not a general responsibility.",
+      "The guideline identifies higher-level confirmation and treatment initiation for severe mental disorders rather than automatic independent medication initiation in PHC.",
+      "NHM describes medical officer-led diagnosis and management of common disorders at primary care when appropriate. Suspected severe disorders require referral for confirmation and treatment initiation, with subsequent PHC management in specialist consultation. Any urgent deterioration requires immediate clinical assessment."
+    ],
+    "source": "https://nhm.gov.in/uhc-day/Session%202/Operational%20Guidelines_Mental%2C%20Neurological%20%26%20Substance%20Use_HWC%20.pdf#page=18",
+    "status": "original candidate; active/held/peer review pending"
+  }
+]
