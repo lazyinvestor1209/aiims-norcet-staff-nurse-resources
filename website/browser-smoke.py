@@ -1301,7 +1301,15 @@ def verify_exam_switcher(browser):
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"),"Shared home overflow"
             expected=page.evaluate("async()=> (await (await fetch('./study-metrics.json')).json()).missionGoal.distinctParserKeys")
             expect(page.locator(".exam-family-count[data-family=nursing]")).to_be_visible()
-            assert page.locator(".exam-family-count[data-family=nursing]").inner_text().replace(",","")==str(expected)+" total questions"
+            assert page.locator(".exam-family-count[data-family=nursing]").inner_text().replace(",","")==str(expected)+" questions"
+            selector=page.get_by_role("combobox",name="Switch exam")
+            assert selector.bounding_box()["width"] >= (90 if width<600 else 135),"Exam selector is too narrow"
+            for name in ("Open Nursing","View exam workspace"):
+                action=page.get_by_role("link",name=__import__("re").compile("^"+name))
+                expect(action).to_be_visible()
+                assert action.bounding_box()["height"] >= 40
+                assert action.evaluate("a=>getComputedStyle(a,'::before').backgroundColor===getComputedStyle(a).getPropertyValue('--ds-action').trim()||getComputedStyle(a,'::before').backgroundColor!=='rgba(0, 0, 0, 0)'"),"Chooser CTA missing primary accent"
+            expect(page.locator(".exam-chooser-grid .chapter[href]")).to_have_count(0)
             expect(page.locator(".exam-overview-stats")).to_have_count(0)
             expect(page.get_by_text("Questions solved today",exact=True)).to_be_visible()
             expect(page.get_by_text("Daily study streak",exact=True)).to_be_visible()
@@ -1314,9 +1322,27 @@ def verify_exam_switcher(browser):
             expect(page.get_by_role("link",name="Practise saved question ›")).to_have_attribute("href",__import__("re").compile(r"session=saved"))
             page.get_by_role("combobox",name="Switch exam").select_option("ssc")
             expect(page.locator("html")).to_have_attribute("data-exam","ssc")
-            expect(page.get_by_role("heading",name="SSC preparation")).to_be_visible()
+            expect(page.get_by_role("heading",name="SSC Preparation")).to_be_visible()
             expect(page.get_by_text("Existing saved question fixture",exact=True)).to_have_count(0)
-            expect(page.locator(".exam-personal-activity .exam-daily-total strong")).to_have_text("0")
+            expect(page.locator("#daily-study .daily-total strong")).to_have_text("0 MCQs")
+            expect(page.locator(".hero-mock-series")).to_contain_text("0 published tests · Coming soon")
+            expect(page.locator(".ssc-track-pills .ssc-track-pill")).to_have_count(9)
+            expect(page.locator("#daily-study .streak-week .streak-day")).to_have_count(7)
+            workspace=page.locator("details.ssc-panel").filter(has=page.locator("summary").get_by_text("Your workspace",exact=True))
+            expect(workspace).to_have_count(1)
+            assert workspace.get_attribute("open") is None
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"),"SSC home overflow"
+            today=page.evaluate("localDay()")
+            nursing_streak=page.evaluate("d=>localStorage.getItem('nursing-study-streak-day-v1:'+d)",today)
+            expect(page.get_by_role("button",name="I studied today")).to_be_visible()
+            page.get_by_role("button",name="I studied today").click()
+            expect(page.get_by_role("button",name="Today counted ✓")).to_be_visible()
+            assert page.evaluate("d=>localStorage.getItem('sarkaripe-exam:ssc:study-day-v1:'+d)",today)=="1"
+            assert page.evaluate("d=>localStorage.getItem('nursing-study-streak-day-v1:'+d)",today)==nursing_streak
+            page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Metrics",exact=True).click()
+            expect(page.locator("#metrics .study-streak-annual")).to_be_visible()
+            assert page.locator("#metrics .streak-year-day").count() in (365,366)
+            assert page.locator("#metrics .streak-year-day[data-status=done]").count()==1
             expect(page.locator(".exam-family-count[data-family=nursing]")).to_have_count(0)
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Library",exact=True).click()
             expect(page.get_by_text("No published topics yet. SSC study resources are coming soon.")).to_be_visible()
@@ -1341,6 +1367,17 @@ def verify_exam_switcher(browser):
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="My Progress").click()
             expect(page.get_by_role("heading",name="Progress by exam")).to_be_visible(timeout=30000)
             expect(page.get_by_role("link",name="Open Nursing progress ›")).to_be_visible()
+            page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Metrics",exact=True).click()
+            expect(page.locator("#metrics .study-streak-annual")).to_be_visible()
+            assert page.locator("#metrics .streak-year-day").count() in (365,366)
+            expect(page.locator("#metrics-personal")).to_be_visible()
+            expect(page.get_by_text("Monthly history",exact=True)).to_be_visible()
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"),"All Metrics overflow"
+            page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Saved",exact=True).click()
+            expect(page.get_by_text("Existing saved question fixture",exact=True)).to_be_visible()
+            expect(page.get_by_role("link",name="Practise saved question ›")).to_have_attribute("href",__import__("re").compile(r"session=saved"))
+            page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Resume",exact=True).click()
+            expect(page.locator("#resume-page .recent-card")).to_be_visible()
             page.get_by_role("combobox",name="Switch exam").select_option("nursing")
             expect(page.locator("#home")).to_be_visible(timeout=30000)
             expect(page.locator("html")).to_have_attribute("data-exam","nursing")
