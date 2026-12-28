@@ -26,7 +26,9 @@ today=datetime.now(ZoneInfo("Asia/Kolkata")).date()
 counts=Counter(); concepts=set(); diagrams=set(); pyq_posts=0
 verified=load_verified(root)
 assert full_posts(verified)>=10
-for item in load_images(root):
+image_pool=load_images(root)
+assert len(image_pool)==20
+for item in image_pool:
     assert render_image_question(item).size==(1080,1350)
 for offset in range(10):
     day=today+timedelta(days=offset)
@@ -70,5 +72,5 @@ assert len(set(ledger["used_ids"]))==posts*3
 assert len(set(ledger["used_stems"]))==posts*3+2
 assert len(concepts)==len(diagrams)==10
 assert pyq_posts==10
-print(f"Readiness passed: {dict(counts)}; 10 concept lessons, 10 original diagrams; {pyq_posts} complete verified PYQ posts rendered; initial pool capacity {full_posts(verified)}.")
+print(f"Readiness passed: {dict(counts)}; 10 concept lessons, 10 original diagram posts rendered; initial image inventory {len(image_pool)}; {pyq_posts} complete verified PYQ posts rendered; initial pool capacity {full_posts(verified)}.")
 print(f"Eligible bank: {len(bank)}; classified totals: {dict(Counter(q.difficulty for q in bank))}")

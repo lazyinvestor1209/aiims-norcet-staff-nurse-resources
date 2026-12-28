@@ -105,6 +105,10 @@ def load_images(root):
         if blob_sha(raw)!=ASSET_BLOBS[n]: raise RuntimeError("Original diagram changed; review before publication.")
         validate_svg(raw)
         items.append(ImageItem(q,relative,ASSET_BLOBS[n],raw))
+    from additional_image_bank import load_additional_images
+    items.extend(load_additional_images(root,ImageItem,validate_svg,blob_sha))
+    if len({x.question.id for x in items})!=len(items) or len({x.asset_blob for x in items})!=len(items):
+        raise RuntimeError("Repeated diagram identity across reviewed banks.")
     return items
 
 def choose_image(items,ledger,history,near_duplicate):
