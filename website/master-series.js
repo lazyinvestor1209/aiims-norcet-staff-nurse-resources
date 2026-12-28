@@ -35,7 +35,7 @@
  if(mobileMore){document.addEventListener('pointerdown',e=>{if(mobileMore.open&&!mobileMore.contains(e.target))mobileMore.open=false});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&mobileMore.open){e.preventDefault();mobileMore.open=false;mobileMore.querySelector('summary')?.focus()}})}
  function liveKey(r){return prefix+'active:'+r.path}
  function historyKey(r){return prefix+'history:'+r.path}
- function safePath(p){return /^Mock-Tests\/(?:NORCET-Mains-Test-Series-\d{3}-160|NORCET-12-Staff-Nurse-Test-Series-\d{3}-100)\.md$/.test(p)}
+ function safePath(p){return /^Mock-Tests\/(?:NORCET-Mains-Test-Series-\d{3}-160(?:-v(?:[2-9]|[1-9]\d))?|NORCET-12-Staff-Nurse-Test-Series-\d{3}-100)\.md$/.test(p)}
  function validState(a,r){return a&&a.signature===r.signature&&typeof a.id==='string'&&Number.isFinite(a.start)&&Number.isFinite(a.lastSeen)&&a.lastSeen>=a.start&&a.answers&&typeof a.answers==='object'&&a.marked&&typeof a.marked==='object'}
  function elapsed(attempt){const n=Date.now();return Math.max(n,attempt.lastSeen,attempt.start)}
  function sectionAt(a,p){const n=Math.floor((elapsed(a)-a.start)/(p.sectionMinutes*60000));return n>=p.sections?null:{index:n,first:n*p.sectionQuestions,last:(n+1)*p.sectionQuestions-1,deadline:a.start+(n+1)*p.sectionMinutes*60000}}
@@ -62,6 +62,8 @@
  }
  function historyDuration(row){return Number.isFinite(row.timing?.durationMs)?durationLabel(row.timing.durationMs):'time not recorded'}
  function getHistory(r){const rows=get(historyKey(r),[]);return Array.isArray(rows)?rows.filter(a=>a&&typeof a.id==='string'&&a.finishedAt&&a.outcome):[]}
+ function archivedHistory(r){const p=series.profiles[r.profile];const matches=a=>validState(a,r)&&Number.isFinite(a.finishedAt)&&!!a.outcome&&Number.isFinite(a.outcome.score)&&a.outcome.total===p?.questions;const rows=getHistory(r).filter(matches),saved=get(liveKey(r),null);if(matches(saved)&&!rows.some(a=>a.id===saved.id))rows.push(saved);return rows}
+ function hasArchivedAttempt(r){const saved=get(liveKey(r),null);return validState(saved,r)&&!saved.finishedAt||archivedHistory(r).length>0}
  async function loadPaper(r){if(!safePath(r.path))throw Error('Invalid catalog path');const p=series.profiles[r.profile];if(!p||p.questions!==r.scoreable||p.questions!==p.sections*p.sectionQuestions||p.minutes!==p.sections*p.sectionMinutes)throw Error('Invalid exam profile');
   const resp=await fetch('./source-cache/'+r.path.split('/').map(encodeURIComponent).join('/'),{cache:'no-cache'});if(!resp.ok)throw Error('The approved paper could not be loaded.');
   const parsed=parseBank(await resp.text());if(parsed.items.length!==p.questions||parsed.rejected.length||bankSignature(parsed.items)!==r.signature)throw Error('The approved source does not match the catalog. Please try again after refreshing.');
@@ -74,8 +76,8 @@
   const now=new Date(Date.now()+330*60000),day=Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate()),monday=day-((new Date(day).getUTCDay()+6)%7)*86400000;
   // Fixed initial Mains rotation (001–008). Expand this pool only by an explicit
   // new weekly schedule; adding another approved paper must not change this week's selection.
-  const pool=records.filter(r=>/^Mock-Tests\/NORCET-Mains-Test-Series-00[1-8]-160\.md$/.test(r.path));
-  const sorted=[...(pool.length?pool:records)].sort((a,b)=>a.path.localeCompare(b.path)),week=Math.floor(monday/604800000);
+  const pool=records.filter(r=>r.profile==='norcet-mains-practice'&&Number.isInteger(r.number)&&r.number>=1&&r.number<=8);
+  const sorted=[...(pool.length?pool:records)].sort((a,b)=>a.number-b.number||a.path.localeCompare(b.path)),week=Math.floor(monday/604800000);
   const date=ms=>new Date(ms).toLocaleDateString('en-IN',{day:'numeric',month:'short',timeZone:'UTC'});
   return {paper:sorted[((week%sorted.length)+sorted.length)%sorted.length],range:date(monday)+' – '+date(monday+6*86400000)};
  }
@@ -100,27 +102,33 @@
   const past=list.filter(r=>r!==weekly.paper),head=node('div',undefined,'catalog-heading');head.append(node('h2','Past mocks'),node('span',past.length+' available','count-chip'));catalog.append(head);
   const grid=node('div',undefined,'cards');catalog.append(grid);
   if(!past.length)grid.append(node('p','More practice papers will appear here when published.','muted'));
-  for(const r of [weekly.paper,...past]){
-   const card=node('article',undefined,'card'),p=series.profiles[r.profile];card.dataset.paper=r.path;
-   const hist=getHistory(r),saved=get(liveKey(r),null),active=validState(saved,r)&&!saved.finishedAt,stillRunning=active&&remaining(saved,p)>0;
-   const cardHead=node('div',undefined,'card-heading'),state=node('span',stillRunning?'In progress':active?'Past attempt':hist.length?'Completed':'Not started',stillRunning?'card-state running':'card-state');cardHead.append(node('h3',r.title),state);
+  function appendPaper(r,target,archived=false){
+   const card=node('article',undefined,'card'),p=series.profiles[r.profile];card.dataset.paper=r.path;if(archived)card.dataset.archived='true';
+   const hist=archived?archivedHistory(r):getHistory(r),saved=get(liveKey(r),null),active=validState(saved,r)&&!saved.finishedAt,stillRunning=active&&remaining(saved,p)>0;
+   const cardHead=node('div',undefined,'card-heading'),state=node('span',stillRunning?'In progress':active?'Past attempt':hist.length?'Completed':archived?'Archived':'Not started',stillRunning?'card-state running':'card-state');cardHead.append(node('h3',r.title),state);
    card.append(cardHead);if(!allMains)card.append(node('p',format(r),'card-meta'));
    if(p.general)card.append(node('p','80 nursing + 20 general knowledge/aptitude','muted'));
    const buttons=node('div',undefined,'buttons');
-   const start=btn('Start new test',()=>open(r,'new'),active?'':'primary');
    if(active)buttons.append(btn(stillRunning?'Resume timed attempt':'View past attempt',()=>open(r,'resume'),'primary'));
-   buttons.append(start);card.append(buttons);
-   if(saved&&!validState(saved,r))card.append(node('p','Saved attempt from an older paper version. Completed results are kept.','muted'));
+   if(!archived)buttons.append(btn('Start new test',()=>open(r,'new'),active?'':'primary'));
+   if(buttons.children.length)card.append(buttons);
+   if(archived)card.append(node('p','This earlier version is kept for your saved results or an existing attempt. New tests use the current version.','muted'));
+   else if(saved&&!validState(saved,r))card.append(node('p','Saved attempt from an older paper version. Completed results are kept.','muted'));
    if(hist.length){const h=node('details',undefined,'history'),seen=new Set(),ordered=hist.slice().sort((a,b)=>(Number(new Date(b.finishedAt))||0)-(Number(new Date(a.finishedAt))||0)||a.id.localeCompare(b.id)).filter(row=>!seen.has(row.id)&&seen.add(row.id)),latest=ordered[0],historyBody=node('div',undefined,'master-history-body');let page=0;h.append(node('summary','Saved results · '+ordered.length),node('p','Latest: '+latest.outcome.score.toFixed(2)+' / '+latest.outcome.total+' · '+historyDuration(latest),'latest-score'),historyBody);function paintHistory(){historyBody.replaceChildren();const info=historyPageInfo(ordered.length,page);page=info.page;for(const row of ordered.slice(info.start,info.end)){const score=row.outcome.score.toFixed(2);historyBody.append(btn(new Date(row.finishedAt).toLocaleString()+' · '+score+'/'+row.outcome.total+' · '+historyDuration(row),()=>open(r,'history',row)))}const nav=historyPager(info,'saved test results',(next,control)=>{page=next;paintHistory();focusHistoryPage(historyBody,control)});if(nav)historyBody.append(nav)}h.addEventListener('toggle',()=>{if(h.open&&!historyBody.children.length)paintHistory()});card.append(h)}
-   (r===weekly.paper?featuredGrid:grid).append(card);if(linkedPaper===r.path&&safePath(linkedPaper)){card.tabIndex=-1;card.focus({preventScroll:true});card.scrollIntoView({block:'center'});linkedPaper=null}
+   target.append(card);if(linkedPaper===r.path&&safePath(linkedPaper)){card.tabIndex=-1;card.focus({preventScroll:true});card.scrollIntoView({block:'center'});linkedPaper=null}
   }
+  for(const r of [weekly.paper,...past])appendPaper(r,r===weekly.paper?featuredGrid:grid);
+  const archiveRows=(Array.isArray(series.archives)?series.archives:[]).filter(r=>r.archived===true&&safePath(r.path)&&(hasArchivedAttempt(r)||linkedPaper===r.path));
+  if(archiveRows.length){const archived=node('details',undefined,'history archived-master-history'),archiveGrid=node('div',undefined,'cards');archived.append(node('summary','Previous mock versions · '+archiveRows.length),archiveGrid);archived.open=archiveRows.some(r=>{const saved=get(liveKey(r),null);return linkedPaper===r.path||validState(saved,r)&&!saved.finishedAt});catalog.append(archived);for(const r of archiveRows)appendPaper(r,archiveGrid,true)}
   // The approved NORCET-Mains-Series-Plan.md target is 100 distinct full tests.
   // Upcoming is an editorial status only: never add held/pending papers to the grid.
-  const plannedMore=mains.length>0&&mains.length<100,heldMains=Array.isArray(series.held)&&series.held.some(r=>typeof r?.path==='string'&&/^Mock-Tests\/NORCET-Mains-Test-Series-\d{3}-160\.md$/.test(r.path)&&!list.some(p=>p.path===r.path));
+  const plannedMore=mains.length>0&&mains.length<100,heldMains=Array.isArray(series.held)&&series.held.some(r=>typeof r?.path==='string'&&/^Mock-Tests\/NORCET-Mains-Test-Series-\d{3}-160(?:-v(?:[2-9]|[1-9]\d))?\.md$/.test(r.path)&&!list.some(p=>p.path===r.path));
   if(plannedMore||heldMains){const upcoming=node('p',undefined,'series-upcoming');upcoming.append(node('strong','Upcoming'),node('span','More Mains mocks in preparation.'));catalog.append(upcoming)}
  }
  async function open(r,mode,row){
-  if(opening)return;opening=true;say('Loading test…');
+  if(opening)return;
+  if(r.archived===true&&mode!=='resume'&&(mode!=='history'||!row||!archivedHistory(r).some(a=>a.id===row.id&&a.signature===r.signature))){say('This earlier paper is kept only for your saved results and existing attempts.',true);return}
+  opening=true;say('Loading test…');
   try{await loadPaper(r);say('');if(mode==='history'){if(row.signature!==r.signature){showSummary(row,true);return}showSummary(row);return}
    const saved=get(liveKey(r),null);
    if(mode==='resume'){if(!validState(saved,r)||saved.finishedAt){drawCatalog();return}attempt=saved;initTiming(attempt,true)}

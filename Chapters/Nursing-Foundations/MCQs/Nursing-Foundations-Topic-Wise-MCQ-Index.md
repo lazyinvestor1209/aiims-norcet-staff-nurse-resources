@@ -125,3 +125,7 @@ Group 09B: 24 new originals (13 Medium,11 Difficult) + five reserved Group 09 qu
 Group 09C: 23 new originals (11 Medium,12 Difficult) plus seven allocated Group09 Q2,3,4,5,7,13,14 = 30 topic slots. [Concepts](../Concepts/09C-Catheter-Maintenance-and-CAUTI-Prevention.md) · [Evidence](../Previous-Year-Questions/09C-Catheter-Maintenance-Reported-Evidence.md). IPC Group27 and Renal overlapping learning tasks remain cross-references, not additional original authorship. Next 09D specimens.
 
 Group 09D: 27 new originals (13 Medium,14 Difficult) plus preserved Group09 Q6,11,12 = 30 allocated. [Concepts](../Concepts/09D-Urinary-Specimen-Collection.md) · [Evidence](../Previous-Year-Questions/09D-Urinary-Specimen-Reported-Evidence.md). Group09A–D now each have 30 allocated slots without counting legacy questions twice. Q20 remains a Group22 cross-reference. Next Group10 mobility, positioning and body mechanics individual-topic allocation.
+
+## Beginner-friendly hygiene practice
+
+[Essential personal hygiene and comfort — 20 Easy MCQs](13A-Essential-Personal-Hygiene-and-Comfort-Easy-20-MCQs.md). These are 20 new original questions with plain-English explanations for beginner practice. They supplement the existing Unit13 bank without changing its questions or saved attempts. The site's generated inventory reports the current totals.
