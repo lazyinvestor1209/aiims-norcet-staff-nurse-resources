@@ -1,0 +1,525 @@
+{
+  "status": "Non-scoring consolidated overlays after clinical reviewer feedback; original assembly preserved. Includes all seven objective replacements and same-key option/source calibrations.",
+  "candidates": [
+    {
+      "id": "NM10-002",
+      "d": "D",
+      "chapter": "Nutrition-and-Dietetics",
+      "topic": "SAM moderate weight gain during rehabilitation",
+      "stem": "A child undergoing nutritional rehabilitation for severe acute malnutrition has consistently gained 7 g/kg/day over several days. There is no new danger sign. What action follows India's F-IMNCI monitoring guidance?",
+      "opts": [
+        "Check prescribed feeding delivery and assess for overlooked infection.",
+        "Continue current regimen without investigating the weight trend.",
+        "Recalculate an emergency stabilization diet as if severe deterioration is present.",
+        "Reduce energy provision because the gain is above the rehabilitation target."
+      ],
+      "rationales": [
+        "Moderate weight gain warrants reviewing whether prescribed feeds are delivered and whether an unrecognized infection is slowing recovery.",
+        "Continuing unchanged without assessment misses potentially reversible causes of suboptimal progress.",
+        "The weight trend alone does not establish acute deterioration requiring a return to emergency stabilization.",
+        "Moderate gain is not excessive catch-up growth and does not justify routine energy reduction."
+      ],
+      "src": "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/Revised-F-IMNCI-Modules-2023/FIMNCI-Participant-Module-2023.pdf#page=207"
+    },
+    {
+      "id": "NM10-006",
+      "d": "D",
+      "chapter": "Renal-and-Urinary-System",
+      "topic": "AKI prolonged unresolved course diagnostic escalation",
+      "stem": "An adult developed acute kidney injury after a severe dehydration episode. The volume deficit has been corrected and urinary obstruction excluded, but the kidney injury remains unresolved after more than two weeks. Which additional investigation pathway is stated in India's July 2026 ICMR workflow?",
+      "opts": [
+        "Seek specialist assessment for cortical necrosis using CECT, with biopsy if indicated.",
+        "Classify the prolonged course as established chronic kidney disease on creatinine alone.",
+        "Repeat initial volume-resuscitation treatment despite corrected hydration.",
+        "Proceed to transplant evaluation without defining the cause of unresolved injury."
+      ],
+      "rationales": [
+        "ICMR identifies possible cortical necrosis when kidney injury remains unresolved beyond two weeks; specialist assessment may include contrast-enhanced CT and biopsy where appropriate. Imaging risks require individualized nephrology/radiology review.",
+        "Prolonged AKI requires evaluation; chronic kidney disease cannot be assumed solely from this duration.",
+        "Volume correction has already occurred, so repeating fluid resuscitation without indication may cause harm.",
+        "The cause and recovery potential should be clarified before considering definitive longer-term pathways."
+      ],
+      "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170716_nephrology.pdf#page=7"
+    },
+    {
+      "id": "NM10-023",
+      "d": "E",
+      "chapter": "Geriatric-Nursing",
+      "topic": "Palliative-care kit at health and wellness centre",
+      "stem": "A community health officer at a health and wellness centre organizes home support for older people with advanced illness. Under India's IPHS 2022 geriatric service guidance, which dedicated kit is provided to support this care?",
+      "opts": [
+        "Palliative-care kit.",
+        "Universal newborn resuscitation kit.",
+        "School hearing-screening kit.",
+        "Emergency dental extraction kit."
+      ],
+      "rationales": [
+        "The IPHS service package specifies a palliative-care kit for the CHO to support care for people with relevant needs.",
+        "Newborn resuscitation equipment serves neonatal emergencies rather than geriatric end-of-life care.",
+        "School hearing-screening equipment is intended for school health assessments.",
+        "Dental extraction equipment is not the dedicated kit specified for this role."
+      ],
+      "src": "https://www.nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2022/04-SHC_HWC_UHWC_IPHS_Guidelines-2022.pdf#page=71"
+    },
+    {
+      "id": "NM10-025",
+      "d": "D",
+      "chapter": "Professional-Ethics-Law-and-Informatics",
+      "topic": "Deferred pediatric study consent refused prior data",
+      "stem": "An ethics-approved neonatal emergency study permits delayed parental consent when immediate consent cannot be obtained during life-saving care. After stabilization, the parent declines study participation. Under ICMR guidance, what should the research nurse do with previously obtained research data?",
+      "opts": [
+        "Stop research and use prior data only with authorized adult permission.",
+        "Keep the data because initial data collection was permitted by the ethics committee.",
+        "Use the data after removing identifiers without seeking any further permission.",
+        "Continue data collection until discharge, but omit the infant from the final analysis."
+      ],
+      "rationales": [
+        "Deferred consent must still be sought. ICMR states that if the parent refuses, the child should not remain in the research, no further research procedures or data collection should occur, and previously collected data must not be used without authorized permission. Ordinary clinical care continues.",
+        "Permission for emergency deferred consent does not eliminate the later decision.",
+        "Removing identifiers alone does not override the specific refusal and approved protocol requirements.",
+        "Continuing research after refusal is inconsistent with the child's and parent's protected decision."
+      ],
+      "src": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/National_Ethical_Guidelines_for_BioMedical_Research_Involving_Children_0.pdf#page=22"
+    },
+    {
+      "id": "NM10-033",
+      "d": "D",
+      "chapter": "Oncology-and-Palliative-Care",
+      "topic": "Pancreatic cancer surveillance in Lynch syndrome",
+      "stem": "A patient with genetically confirmed Lynch syndrome has a mother who was treated for pancreatic cancer. The patient has no symptoms and asks whether this family history changes the need for specialist surveillance discussion. Under NICE NG85, what should the nurse anticipate?",
+      "opts": [
+        "Consider surveillance for pancreatic cancer with a specialist team.",
+        "Consider surveillance only if a second first-degree relative develops pancreatic cancer.",
+        "Arrange pancreatic surveillance only if the patient also has hereditary pancreatitis.",
+        "Wait for pancreatic symptoms before discussing surveillance."
+      ],
+      "rationales": [
+        "Lynch syndrome with at least one affected first-degree relative is one of NICE's criteria for considering pancreatic cancer surveillance. The specialist team determines suitability and modality.",
+        "Two affected first-degree relatives across generations are another criterion, but are not required in this Lynch syndrome situation.",
+        "Hereditary pancreatitis is another inherited-risk category, not a requirement for someone meeting the Lynch criterion.",
+        "Surveillance is intended to be considered before symptoms, not solely after they arise."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng85/chapter/recommendations"
+    },
+    {
+      "id": "NM10-038",
+      "d": "D",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Rising fetal baseline infection versus hypoxia",
+      "stem": "During labour, the fetal heart-rate baseline rises from 125 to 155 beats/min alongside increasing maternal temperature. The absolute rate remains below 160. Which interpretation supports timely nursing handover?",
+      "opts": [
+        "A rising baseline can signal evolving infection or hypoxia.",
+        "A rising baseline below 160 is assessed as unchanged if variability is present.",
+        "A rising baseline is categorized as maternal tachycardia rather than a fetal feature.",
+        "A rising baseline identifies hypoxia but not infection."
+      ],
+      "rationales": [
+        "A rising fetal baseline may be clinically significant even before it reaches an absolute tachycardia threshold; maternal temperature and other tracing features matter.",
+        "Variability is relevant but does not make a rising baseline irrelevant.",
+        "The finding is a feature of fetal monitoring; maternal pulse should separately be distinguished.",
+        "Both infection and hypoxia can contribute, so the entire clinical context should be reviewed."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng229/chapter/Recommendations"
+    },
+    {
+      "id": "NM10-043",
+      "d": "D",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "topic": "WHO Hb smoking adjustment with inflammation distinction",
+      "stem": "A low-altitude adult man smokes 15 cigarettes per day; measured hemoglobin is 132 g/L and he also has an inflammatory illness. The anemia cutoff for his age and sex is 130 g/L. Applying the WHO 2024 smoking adjustment of 5 g/L, which interpretation is correct?",
+      "opts": [
+        "Adjusted Hb 127 g/L is below cutoff; investigate causes, including inflammation.",
+        "Adjusted Hb 137 g/L is above the cutoff; no anemia assessment is needed.",
+        "Measured Hb stays 132 g/L because inflammation cancels the smoking adjustment.",
+        "Adjusted Hb 127 g/L is normal because infection requires a lower cutoff."
+      ],
+      "rationales": [
+        "Subtract the 5 g/L smoking adjustment from 132 to obtain 127 g/L, below 130. WHO does not recommend adjusting hemoglobin for infection or inflammation itself, but these may contribute to the underlying anemia.",
+        "The correction is subtracted from the observed value, not added.",
+        "Inflammation does not cancel the smoking adjustment.",
+        "Inflammation can cause anemia; WHO does not advise lowering the anemia threshold merely due to infection or inflammation."
+      ],
+      "src": "https://iris.who.int/bitstream/handle/10665/376196/9789240088542-eng.pdf"
+    },
+    {
+      "id": "NM10-051",
+      "d": "D",
+      "chapter": "Nursing-Research-and-Statistics",
+      "topic": "Cervical screening trial triage interpretation",
+      "stem": "A randomized non-inferiority trial in Indian women living with HIV compares HPV screen-and-treat with screen-triage-and-treat. Triage provides similar one-year HPV clearance and may reduce unnecessary treatment. Which interpretation is most appropriate?",
+      "opts": [
+        "Triage may improve targeting while preserving measured clearance.",
+        "The trial establishes that HPV-positive women never need treatment.",
+        "Similar clearance proves that both pathways have identical lifetime cancer outcomes.",
+        "Triage changes the sensitivity of every HPV laboratory assay."
+      ],
+      "rationales": [
+        "The IARC report describes comparable HPV clearance with triage and potential reduction in overtreatment due to low HPV test specificity in women with HIV. This supports better targeting within the studied pathway.",
+        "Positive findings require appropriate risk assessment and treatment when indicated.",
+        "One-year clearance alone cannot demonstrate identical lifetime cancer outcomes.",
+        "Triage guides subsequent management; it does not change intrinsic laboratory assay accuracy."
+      ],
+      "src": "https://www.iarc.who.int/news-events/a-randomised-controlled-non-inferiority-trial-to-compare-the-efficacy-of-hpv-screen-triage-and-treat-with-hpv-screen-and-treat-approach-for-cervical-cancer-prevent/"
+    },
+    {
+      "id": "NM10-058",
+      "d": "D",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "topic": "Adult CPR invasive arterial diastolic pressure evidence",
+      "stem": "During adult cardiac arrest, an arterial line already in place shows a low diastolic pressure despite ongoing chest compressions. A member of the team proposes using one specified pediatric pressure target as the sole adult CPR quality endpoint. What does the 2025 AHA ALS evidence support?",
+      "opts": [
+        "Use available trends; no specific adult diastolic target is validated.",
+        "Use the pediatric pressure target unchanged as a universal adult endpoint.",
+        "Stop CPR once the observed diastolic pressure falls below the pediatric value.",
+        "Ignore the arterial pressure monitoring entirely and use only pulse oximetry."
+      ],
+      "rationales": [
+        "AHA notes that diastolic pressure monitoring during arrest is associated with higher ROSC, but adult evidence is insufficient to prescribe a specific pressure target. Use available monitoring alongside CPR assessment and team judgment.",
+        "Pediatric evidence does not automatically establish an adult threshold.",
+        "A pressure reading alone should not determine termination of CPR.",
+        "Arterial monitoring may provide useful physiologic information; pulse oximetry alone is inadequate during arrest."
+      ],
+      "src": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+    },
+    {
+      "id": "NM10-072",
+      "d": "D",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
+      "topic": "Negative pregnancy test after miscarriage but persistent clinical symptoms",
+      "stem": "Three weeks after medical management of miscarriage, a woman's home urine pregnancy test is negative. She reports persistent heavy vaginal bleeding and pelvic pain. She is currently hemodynamically stable, and the nurse arranges clinical advice. Which follow-up approach fits NICE NG126?",
+      "opts": [
+        "Arrange prompt clinical reassessment despite the negative result.",
+        "Arrange routine serial urine testing before any assessment of bleeding.",
+        "Schedule follow-up at the usual interval for an asymptomatic negative test.",
+        "Discuss symptom management at the next planned routine review."
+      ],
+      "rationales": [
+        "Persistent heavy bleeding or pelvic pain needs prompt reassessment even after a negative test, and urgent escalation if bleeding or physiological status worsens.",
+        "Repeat home tests do not assess the cause or severity of ongoing bleeding.",
+        "The asymptomatic follow-up pathway does not apply to concerning symptoms.",
+        "Routine review may be too late to detect or treat a complication."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng126/resources/ectopic-pregnancy-and-miscarriage-diagnosis-and-initial-management-pdf-66141662244037#page=31"
+    },
+    {
+      "id": "NM10-079",
+      "d": "D",
+      "chapter": "Pharmacology",
+      "topic": "Antidepressants considered for chronic primary pain",
+      "stem": "An adult with diagnosed chronic primary pain and no depressive disorder has persistent pain that affects sleep and daily function. The specialist considers an antidepressant after discussing benefits and risks. The patient asks whether this means the pain is being dismissed as depression. Which explanation best reflects NICE NG193?",
+      "opts": [
+        "The medicine may help pain, sleep and quality of life independently of depression.",
+        "An antidepressant helps chronic pain only after a depressive disorder is confirmed.",
+        "Pain benefit comes solely from treating previously undiagnosed depression.",
+        "The antidepressant should be taken only during short episodes of pain rather than according to the agreed plan."
+      ],
+      "rationales": [
+        "Certain antidepressants may help pain, sleep or quality of life in chronic primary pain even without depression. They must be individually prescribed after considering benefits, adverse effects and preferences.",
+        "A separate depression diagnosis is not a prerequisite for this use.",
+        "Pain benefit does not require assuming that depression is the cause.",
+        "The medicine should be used as prescribed, not started and stopped according to intermittent pain without clinical direction."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng193/resources/chronic-pain-primaryand-secondary-in-over-16s-assessment-of-all-chronic-pain-andmanagement-of-chronic-primary-pain-pdf-66142080468421#page=13"
+    },
+    {
+      "id": "NM10-085",
+      "d": "D",
+      "chapter": "Endocrine-System",
+      "topic": "Longitudinal SMBG pattern informs pediatric scheduled insulin adjustment",
+      "stem": "A child with type 1 diabetes has one high pre-breakfast result after a late snack, two low pre-lunch values after school activity, and otherwise variable readings. The child is stable, and no clinician-directed immediate correction is due. Under the RBSK guidance, which data should guide a planned adjustment to scheduled insulin?",
+      "opts": [
+        "Review time-linked glucose patterns with contextual meal and activity notes.",
+        "Base the change primarily on the week's mean without examining when highs and lows occur.",
+        "Adjust the regular breakfast dose using the two isolated pre-lunch results alone.",
+        "Use the isolated highest fasting value to increase evening insulin."
+      ],
+      "rationales": [
+        "The diabetes team should review systematic logbook patterns, timing, meals and activity rather than reacting to isolated readings. Acute correction and hypoglycemia management are separate treatment decisions.",
+        "A mean can hide patterns and clinically significant low glucose events.",
+        "Pre-lunch results need interpretation in context and may not establish a consistent dose requirement.",
+        "A high fasting value after a late snack may be transient; adjusting scheduled dose from that single reading can cause hypoglycemia."
+      ],
+      "src": "https://nhm.gov.in/images/pdf/programmes/RBSK/Guidance-Document-on-Diabetes-Mellitus-in-Children-2026_English.pdf#page=75"
+    },
+    {
+      "id": "NM10-089",
+      "d": "D",
+      "chapter": "Fluids-Electrolytes-and-Acid-Base",
+      "topic": "Safe potassium supply in routine IV maintenance",
+      "stem": "A stable adult weighing 67 kg cannot meet routine electrolyte needs orally and has an authorized IV maintenance plan. The prescriber has rounded the daily potassium requirement to 60 mmol after reviewing renal function and other losses. Compatible manufactured 20 mmol and 40 mmol premixed bags are available, with appropriate total fluid volumes and infusion rates ordered. Which preparation plan follows NICE CG174?",
+      "opts": [
+        "Use the prescribed pair of premixed 20 and 40 mmol bags.",
+        "Use three ordinary fluid bags and independently add 20 mmol potassium to each.",
+        "Prepare a single ordinary bag by adding all 60 mmol at the bedside.",
+        "Use one 40 mmol premixed bag and add 20 mmol manually."
+      ],
+      "rationales": [
+        "Compatible commercially prepared bags provide the prescribed total without manual addition of potassium. The nurse also verifies concentration, rate, volume and patient monitoring under local policy.",
+        "Adding potassium to routine IV bags manually is dangerous and not recommended by CG174.",
+        "Preparing a concentrated potassium bag at the bedside risks dosing and mixing errors.",
+        "The remaining potassium should be supplied through an appropriately prescribed premixed option, not manually added to the existing bag."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg174/resources/intravenous-fluid-therapy-in-adults-in-hospital-pdf-35109752233669#page=18"
+    },
+    {
+      "id": "NM10-105",
+      "d": "D",
+      "chapter": "Neonatal-Nursing",
+      "topic": "Limitations of pulse oximetry in darker skin neonatal borderline values",
+      "stem": "A newborn with darker skin has a borderline oxygen saturation reading from a pulse oximeter, with respiratory findings that remain concerning. The team is considering whether the displayed saturation rules out hypoxia. What limitation should guide the nurse's interpretation?",
+      "opts": [
+        "Pulse oximetry may overestimate saturation in darker skin; assess the clinical findings and confirm as appropriate.",
+        "Pulse oximetry may underestimate saturation in darker skin; use a higher displayed target without further assessment.",
+        "The difference arises from a change in true arterial oxygen requirement with pigmentation.",
+        "A stable displayed borderline value makes a discrepancy with clinical findings less important."
+      ],
+      "rationales": [
+        "Evidence indicates that pulse oximetry can overestimate oxygen saturation in darker skin. Do not rely on a borderline reading if clinical assessment is concerning.",
+        "Underestimation is not the specific bias highlighted, and changing targets without clinical review may be unsafe.",
+        "Skin pigmentation can affect instrument performance; it does not establish a different physiological oxygen target.",
+        "A stable displayed number may still be inaccurate; clinical mismatch requires assessment."
+      ],
+      "src": "https://www.nice.org.uk/guidance/qs75/chapter/Quality-statement-2-Assessment-for-early-onset-neonatal-infection"
+    },
+    {
+      "id": "NM10-108",
+      "d": "D",
+      "chapter": "Renal-and-Urinary-System",
+      "topic": "AKI risk from reliance on carers for access to fluid",
+      "stem": "An adult with advanced cognitive impairment develops a febrile illness and relies on carers to bring drinks. The recorded urine output is incomplete and the current creatinine has not been compared with baseline. Which assessment plan is most appropriate under NICE NG148?",
+      "opts": [
+        "Assess hydration and access to fluids and compare serum creatinine with baseline.",
+        "Use the current creatinine alone without comparing it with earlier results.",
+        "Measure hydration only if the patient reports thirst or dry mouth.",
+        "Assess cognition and carer availability but defer renal monitoring until a complete urine chart is available."
+      ],
+      "rationales": [
+        "Dependence on others for access to fluids is an AKI risk factor. Assess hydration and compare current creatinine with the prior baseline.",
+        "A single creatinine result without baseline may miss an important rise.",
+        "The patient may not reliably report thirst, so history and examination are needed.",
+        "An incomplete urine chart is not a reason to delay risk assessment and appropriate laboratory monitoring."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations"
+    },
+    {
+      "id": "NM10-117",
+      "d": "M",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "topic": "Individual timing of self-directed rehabilitation after critical illness",
+      "stem": "Two adults are recovering from critical illness. One has regained the physical and cognitive ability to follow a supported self-directed rehabilitation manual; the other still has difficulty concentrating and participating. Which approach to the timing of this programme is supported by NICE CG83?",
+      "opts": [
+        "Start the programme according to each patient's physical and cognitive capacity.",
+        "Start both on the same fixed day after ICU discharge.",
+        "Wait until both are fully independent in all daily activities before offering support.",
+        "Use the length of ICU admission alone to decide the start date."
+      ],
+      "rationales": [
+        "The most suitable starting time depends on individual physical and cognitive capacity at different stages of recovery; a trained professional coordinates support.",
+        "A fixed day does not account for differences in readiness.",
+        "Waiting until full independence may unnecessarily delay appropriate rehabilitation.",
+        "Length of stay helps understand risk but does not establish readiness for a particular self-directed programme."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg83/resources/rehabilitation-after-critical-illness-in-adults-pdf-975687209413#page=14"
+    },
+    {
+      "id": "NM10-118",
+      "d": "D",
+      "chapter": "Infection-Control-and-Microbiology",
+      "topic": "Reassess empiric CDI treatment after negative testing",
+      "stem": "An inpatient was started on an antibiotic specifically for suspected C. difficile infection while stool tests were pending. The validated stool testing does not confirm C. difficile, and the patient is stable. Which action reflects antimicrobial stewardship?",
+      "opts": [
+        "Reassess the diagnosis and consider stopping CDI-specific treatment with the team.",
+        "Continue CDI treatment and repeat stool testing only at the end of the course.",
+        "Switch to a different CDI antibiotic while considering other causes.",
+        "Continue the initial treatment while initiating a new broad-spectrum antibiotic."
+      ],
+      "rationales": [
+        "A negative result should prompt review of the diagnosis and consideration of stopping empiric CDI antibiotics, taking account of clinical findings and test limitations.",
+        "Completing a treatment course automatically despite a negative result may be unnecessary.",
+        "Changing CDI treatment without reevaluating diagnostic likelihood may expose the patient to unnecessary antibiotics.",
+        "Adding another antibiotic before establishing a need may increase adverse effects and antimicrobial resistance."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng199/chapter/Recommendations"
+    },
+    {
+      "id": "NM10-119",
+      "d": "M",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
+      "topic": "New IBS-like symptoms after age fifty",
+      "stem": "A 56-year-old woman reports persistent new symptoms resembling irritable bowel syndrome that began eight months ago. She has no previous diagnosis of IBS. Which concern should the primary-care nurse raise with the clinician under NICE suspected-cancer guidance?",
+      "opts": [
+        "Consider appropriate investigations for ovarian cancer rather than assuming new IBS.",
+        "Confirm IBS based on the symptoms alone and defer extra assessment.",
+        "Arrange routine cervical screening as the only relevant cancer investigation.",
+        "Give long-term laxatives before considering alternative causes."
+      ],
+      "rationales": [
+        "New IBS-like symptoms after age 50 warrant appropriate assessment for ovarian cancer because first-onset IBS is uncommon in this age group. Evaluation is not the same as diagnosing cancer.",
+        "Symptoms alone may miss another important cause.",
+        "Cervical screening is not an investigation for suspected ovarian cancer.",
+        "Symptom treatment should not replace appropriate diagnostic assessment."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng12/chapter/Recommended-actions-organised-by-symptom-and-findings-of-primary-care-investigations"
+    },
+    {
+      "id": "NM10-127",
+      "d": "D",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Differential for urinary symptoms after caesarean",
+      "stem": "A woman develops persistent new urinary symptoms following a caesarean birth. The nurse checks vital signs, bladder emptying and obtains the planned investigations. A colleague suggests assuming a simple UTI and excluding other causes without assessment. Which differential should the nurse communicate under NICE NG192?",
+      "opts": [
+        "Urinary infection, retention, stress incontinence and urinary tract injury.",
+        "Urinary infection and stress incontinence, with retention excluded because she has passed some urine.",
+        "Retention and urinary infection, with surgical injury excluded because caesarean birth was completed.",
+        "Stress incontinence and uncomplicated frequency only, because symptoms occurred after delivery."
+      ],
+      "rationales": [
+        "After caesarean birth, urinary symptoms have several possible causes, including infection, retention, stress incontinence and urinary tract injury. Appropriate review is needed before attributing symptoms to one cause.",
+        "Passing some urine does not exclude incomplete bladder emptying or retention.",
+        "Completion of an operation does not exclude a surgical urinary tract complication.",
+        "Persistent new symptoms require assessment rather than being treated as routine postpartum changes."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng192/resources/caesarean-birth-pdf-66142078788805#page=35"
+    },
+    {
+      "id": "NM10-129",
+      "d": "D",
+      "chapter": "Respiratory-System",
+      "topic": "Recent antibiotic exposure raises resistance risk in HAP",
+      "stem": "An adult develops hospital-acquired pneumonia. The team is considering antibiotic choice; there is no known multidrug-resistant isolate, but the chart shows a recent broad-spectrum antibiotic course. How should this history affect the review?",
+      "opts": [
+        "Include recent broad-spectrum exposure in the resistance-risk assessment.",
+        "Use the prior antibiotic choice as the main indicator of current pathogen susceptibility.",
+        "Classify the patient as low resistance risk if no resistant isolate has previously been recorded.",
+        "Wait for a culture report before incorporating antibiotic exposure history into empiric choice."
+      ],
+      "rationales": [
+        "Recent broad-spectrum therapy can increase risk of resistant organisms and should inform clinician-directed empirical management.",
+        "Past antibiotic selection does not establish susceptibility of the current pathogen.",
+        "A previous resistant isolate is one risk factor, but prior antibiotics also matter.",
+        "Exposure history is available before cultures and should inform timely treatment decisions."
+      ],
+      "src": "https://www.nice.org.uk/guidance/NG250/chapter/recommendations"
+    },
+    {
+      "id": "NM10-134",
+      "d": "D",
+      "chapter": "Cardiovascular-System",
+      "topic": "Diuretic dose review and prior adherence",
+      "stem": "A patient with acute heart failure has been prescribed a loop diuretic at home but says several doses were missed because of toileting difficulties. The inpatient physician is considering a higher IV diuretic dose than the home dose. Which information should the nurse emphasize?",
+      "opts": [
+        "Clarify actual dose use and adherence barriers.",
+        "Base escalation on the recorded prescription and current weight change.",
+        "Use edema severity alone to decide whether dose escalation is necessary.",
+        "Assume the prior dose was ineffective and change treatment class."
+      ],
+      "rationales": [
+        "NICE notes that a higher dose may be considered for those already receiving diuretics unless serious adherence concerns alter interpretation. Clarify actual administration and clinical status.",
+        "The medication list and weight matter but may not establish actual prior exposure.",
+        "Edema alone is insufficient; blood pressure, renal function and other clinical data are also relevant.",
+        "Missed doses mean apparent treatment failure may not represent inadequate drug effect."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg187/chapter/recommendations"
+    },
+    {
+      "id": "NM10-140",
+      "d": "D",
+      "chapter": "Nutrition-and-Dietetics",
+      "topic": "Extreme refeeding risk cardiac monitoring",
+      "stem": "A severely malnourished adult has a body mass index below 14 kg/m² and is beginning a specialist-directed cautious nutrition plan. Baseline electrolytes are being monitored. Which extra cardiac measure is recommended in such an extreme refeeding-risk situation?",
+      "opts": [
+        "Continuous cardiac rhythm monitoring.",
+        "Scheduled 12-lead ECG once daily without continuous rhythm monitoring.",
+        "Intermittent rhythm monitoring at each electrolyte blood draw.",
+        "Pulse oximetry with regular pulse checks instead of ECG monitoring."
+      ],
+      "rationales": [
+        "Extreme refeeding risk is associated with dangerous arrhythmias. NICE recommends continuous cardiac rhythm monitoring in this setting.",
+        "A daily ECG may miss intermittent arrhythmias.",
+        "Electrolyte checks guide treatment, but continuous rhythm surveillance is also indicated.",
+        "Pulse oximetry and pulse checks cannot replace ECG-based rhythm monitoring."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations"
+    },
+    {
+      "id": "NM10-141",
+      "d": "D",
+      "chapter": "Community-Health-Nursing",
+      "topic": "Population-based screening coverage calculation",
+      "stem": "A primary-care NCD screening register records 2,400 eligible residents. During the previous year, there were 2,040 screening visits involving 1,800 distinct eligible adults; 240 visits were repeat screens. Of the distinct adults, 300 screened positive and 270 completed diagnostic assessment. What is the screening coverage percentage?",
+      "opts": [
+        "75%",
+        "85%",
+        "90%",
+        "12.5%"
+      ],
+      "rationales": [
+        "Coverage counts distinct eligible adults screened, not visits or diagnostic follow-up. Here 1,800 ÷ 2,400 × 100 = 75%.",
+        "This uses all 2,040 screening visits and double-counts people who were screened more than once.",
+        "This is 270 ÷ 300, which describes completion of diagnostic assessment among the screen-positive group, a separate indicator.",
+        "This is 300 ÷ 2,400, which is the screen-positive count as a percentage of the eligible population, not coverage."
+      ],
+      "src": "https://nhm.gov.in/New-Update-2025-26/Whats-new/NCD-Medical-Officers.pdf#page=61"
+    },
+    {
+      "id": "NM10-148",
+      "d": "D",
+      "chapter": "Community-Health-Nursing",
+      "topic": "Adolescent early family cardiovascular event risk",
+      "stem": "At a community adolescent health visit, a 16-year-old has no current symptoms but the father died suddenly from a cardiac cause at age 42. Which assessment plan follows the RKSK medical officer training guide?",
+      "opts": [
+        "Recognize the premature family cardiac event and consider targeted NCD risk assessment.",
+        "Use routine age-based screening alone and defer targeted risk assessment until age 30.",
+        "Focus on behavioral risk factors alone because family history does not affect targeted screening.",
+        "Arrange specialist cardiac investigations based on a confirmed diagnosis of coronary disease in the adolescent."
+      ],
+      "rationales": [
+        "The guide identifies early cardiac death before 45 in parents or grandparents as a relevant risk factor. It supports identifying risk and considering targeted assessment.",
+        "Waiting until routine adult screening age can miss relevant adolescent risk factors.",
+        "Behavior and family history both inform preventive assessment.",
+        "Family history does not establish coronary disease in the child, and further testing depends on clinical review."
+      ],
+      "src": "https://www.nhm.gov.in/images/pdf/programmes/RKSK/Medical_Officer_Training_Manual/Facilitator%27s_Guide_Medical_Officer.pdf#page=184"
+    },
+    {
+      "id": "NM10-159",
+      "d": "D",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
+      "topic": "Confirmatory culture after positive pharyngeal gonorrhea NAAT",
+      "stem": "A patient received recommended treatment for pharyngeal gonorrhea and returns at day seven for test of cure. The NAAT is positive, but the clinical team recognizes that early testing can yield false-positive results. What additional step should the nurse anticipate before retreatment, where possible?",
+      "opts": [
+        "Obtain confirmatory culture, with susceptibility testing on a positive culture.",
+        "Repeat the NAAT immediately and treat two positive NAATs as proof of resistance.",
+        "Schedule another NAAT only if symptoms recur rather than reviewing the positive test.",
+        "Start a different empiric antibiotic without attempting culture."
+      ],
+      "rationales": [
+        "CDC advises attempting confirmatory culture if a test-of-cure NAAT is positive, especially when no culture was obtained previously. Positive cultures should undergo susceptibility testing.",
+        "Early NAAT positivity may not establish viable resistant organisms. Culture helps clarify the result.",
+        "A positive test of cure needs review even if the patient has no symptoms.",
+        "Attempt culture when feasible before retreatment so the cause of the positive result and possible resistance can be assessed."
+      ],
+      "src": "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm"
+    },
+    {
+      "id": "NM10-160",
+      "d": "D",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
+      "topic": "Systematic diagnostic laparoscopy",
+      "stem": "A patient is being assessed for persistent pelvic pain and suspected endometriosis. After shared decision-making, a diagnostic laparoscopy is arranged. Which procedural quality measure is important for the diagnostic assessment under NICE guidance?",
+      "opts": [
+        "A trained gynecologist systematically inspects and records normal and abnormal pelvic areas.",
+        "Use a targeted inspection of the site suggested by ultrasound without examining other pelvic areas.",
+        "Record only abnormal lesions and omit documentation of normal sites.",
+        "Use a systematic inspection but omit operative images and site documentation."
+      ],
+      "rationales": [
+        "Current NICE NG73 recommends a systematic examination of the pelvis by a gynecologist skilled in endometriosis laparoscopy, with appropriate documentation including normal and abnormal regions and operative images.",
+        "Targeted inspection alone may miss lesions elsewhere.",
+        "Normal findings matter when interpreting a negative study and planning follow-up.",
+        "Documentation supports accurate diagnosis and communication; systematic inspection alone does not fulfill the full quality recommendation."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng73/resources/endometriosis-diagnosis-and-managementpdf-1837632548293#page=14"
+    }
+  ]
+}
