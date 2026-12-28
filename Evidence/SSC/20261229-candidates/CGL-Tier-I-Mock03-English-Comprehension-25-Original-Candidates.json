@@ -1,0 +1,952 @@
+{
+  "schema": 1,
+  "exam": "ssc",
+  "publicationStatus": "evidence-only-not-active",
+  "questionCount": 25,
+  "chapters": [
+    {
+      "id": "english-grammar",
+      "name": "Grammar",
+      "subject": "english",
+      "topics": [
+        {
+          "id": "articles",
+          "name": "Articles"
+        },
+        {
+          "id": "parts-of-speech",
+          "name": "Parts of Speech"
+        },
+        {
+          "id": "prepositions",
+          "name": "Prepositions"
+        },
+        {
+          "id": "verb-patterns",
+          "name": "Verb Patterns"
+        },
+        {
+          "id": "adjectives-and-adverbs",
+          "name": "Adjectives and Adverbs"
+        },
+        {
+          "id": "tenses",
+          "name": "Tenses"
+        },
+        {
+          "id": "voice",
+          "name": "Voice"
+        },
+        {
+          "id": "conjunctions",
+          "name": "Conjunctions"
+        },
+        {
+          "id": "punctuation",
+          "name": "Punctuation"
+        },
+        {
+          "id": "pronouns",
+          "name": "Pronouns"
+        },
+        {
+          "id": "sentence-improvement",
+          "name": "Sentence Improvement"
+        }
+      ]
+    },
+    {
+      "id": "english-vocabulary",
+      "name": "Vocabulary",
+      "subject": "english",
+      "topics": [
+        {
+          "id": "antonyms",
+          "name": "Antonyms"
+        },
+        {
+          "id": "synonyms",
+          "name": "Synonyms"
+        },
+        {
+          "id": "idioms",
+          "name": "Idioms"
+        },
+        {
+          "id": "spelling",
+          "name": "Spelling"
+        },
+        {
+          "id": "one-word-substitution",
+          "name": "One Word Substitution"
+        },
+        {
+          "id": "homophones",
+          "name": "Homophones"
+        },
+        {
+          "id": "confusable-words",
+          "name": "Confusable Words"
+        },
+        {
+          "id": "phrasal-verbs",
+          "name": "Phrasal Verbs"
+        }
+      ]
+    },
+    {
+      "id": "english-comprehension",
+      "name": "Comprehension",
+      "subject": "english",
+      "topics": [
+        {
+          "id": "reading-comprehension",
+          "name": "Reading Comprehension"
+        },
+        {
+          "id": "cloze-test",
+          "name": "Cloze Test"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ssc:cgl-t1-m03-e01",
+      "chapterId": "english-grammar",
+      "topicId": "articles",
+      "objective": "Recognise the plus adjective as a reference to a group of people",
+      "difficulty": "easy",
+      "text": "Which phrase refers to older people as a group rather than to one individual?",
+      "options": [
+        "The elderly",
+        "An elderly",
+        "A elderly",
+        "An elderly person"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "The elderly is a conventional expression referring collectively to older people.",
+        "Elderly is normally an adjective rather than a singular countable noun; an elderly needs a following noun in this use.",
+        "A elderly is not a standard expression for a group and also places a before a vowel sound.",
+        "An elderly person refers to one individual, not older people as a group."
+      ],
+      "rationale": "A. Correct. The elderly is a conventional expression referring collectively to older people.\n\nB. Incorrect. Elderly is normally an adjective rather than a singular countable noun; an elderly needs a following noun in this use.\n\nC. Incorrect. A elderly is not a standard expression for a group and also places a before a vowel sound.\n\nD. Incorrect. An elderly person refers to one individual, not older people as a group.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-e02",
+      "chapterId": "english-vocabulary",
+      "topicId": "antonyms",
+      "objective": "Identify gradual as the opposite of abrupt for a change",
+      "difficulty": "easy",
+      "text": "Choose the opposite of abrupt in the phrase an abrupt change.",
+      "options": [
+        "Sudden",
+        "Sharp",
+        "Gradual",
+        "Unexpected"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Sudden is close to abrupt because both suggest little warning.",
+        "Sharp can describe a sudden or marked change, so it is not the opposite.",
+        "Gradual describes change occurring slowly or in stages, the opposite of an abrupt change.",
+        "Unexpected describes something not anticipated; it does not express slow change."
+      ],
+      "rationale": "A. Incorrect. Sudden is close to abrupt because both suggest little warning.\n\nB. Incorrect. Sharp can describe a sudden or marked change, so it is not the opposite.\n\nC. Correct. Gradual describes change occurring slowly or in stages, the opposite of an abrupt change.\n\nD. Incorrect. Unexpected describes something not anticipated; it does not express slow change.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-e03",
+      "chapterId": "english-vocabulary",
+      "topicId": "synonyms",
+      "objective": "Identify nimble as quick and light in movement",
+      "difficulty": "easy",
+      "text": "A nimble dancer moved easily between the chairs. What does nimble mean?",
+      "options": [
+        "Heavy",
+        "Careless",
+        "Slow",
+        "Quick and light in movement"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "Heavy does not describe quick, easy movement.",
+        "Careless means not paying enough attention, which is not the meaning here.",
+        "Slow is opposite to the quick movement described.",
+        "Nimble describes someone able to move quickly and easily."
+      ],
+      "rationale": "A. Incorrect. Heavy does not describe quick, easy movement.\n\nB. Incorrect. Careless means not paying enough attention, which is not the meaning here.\n\nC. Incorrect. Slow is opposite to the quick movement described.\n\nD. Correct. Nimble describes someone able to move quickly and easily.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-e04",
+      "chapterId": "english-vocabulary",
+      "topicId": "idioms",
+      "objective": "Recognise a drop in the ocean as insignificant relative to a large need",
+      "difficulty": "easy",
+      "text": "The small donation was a drop in the ocean compared with the cost of rebuilding the hall. What does the idiom mean?",
+      "options": [
+        "The donation was made near water.",
+        "It was only a tiny part of what was needed.",
+        "It covered the entire cost.",
+        "It was given secretly."
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "The idiom is figurative; the location of the donation is irrelevant.",
+        "A drop in the ocean means a very small amount compared with a much larger requirement.",
+        "The phrase suggests the amount is far too small, not enough for the entire cost.",
+        "There is no meaning of secrecy in this expression."
+      ],
+      "rationale": "A. Incorrect. The idiom is figurative; the location of the donation is irrelevant.\n\nB. Correct. A drop in the ocean means a very small amount compared with a much larger requirement.\n\nC. Incorrect. The phrase suggests the amount is far too small, not enough for the entire cost.\n\nD. Incorrect. There is no meaning of secrecy in this expression.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-e05",
+      "chapterId": "english-vocabulary",
+      "topicId": "spelling",
+      "objective": "Recognise standard spelling of rhythm",
+      "difficulty": "easy",
+      "text": "Choose the correctly spelt word meaning a regular pattern of beats.",
+      "options": [
+        "Rythm",
+        "Rhythim",
+        "Rhythem",
+        "Rhythm"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "Rythm is missing the first h after r.",
+        "Rhythim adds an unnecessary i.",
+        "Rhythem incorrectly includes e before the final m.",
+        "Rhythm is the standard spelling: r-h-y-t-h-m."
+      ],
+      "rationale": "A. Incorrect. Rythm is missing the first h after r.\n\nB. Incorrect. Rhythim adds an unnecessary i.\n\nC. Incorrect. Rhythem incorrectly includes e before the final m.\n\nD. Correct. Rhythm is the standard spelling: r-h-y-t-h-m.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-e06",
+      "chapterId": "english-vocabulary",
+      "topicId": "one-word-substitution",
+      "objective": "Identify apiary as a place where bees are kept",
+      "difficulty": "easy",
+      "text": "Which single word means a place where beehives are kept?",
+      "options": [
+        "Aquarium",
+        "Arboretum",
+        "Apiary",
+        "Aviary"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "An aquarium is a container or place for keeping aquatic animals and plants.",
+        "An arboretum is a place where trees are grown for study or display.",
+        "An apiary is a place where beehives are kept, often for honey production.",
+        "An aviary is an enclosure for birds, not bees."
+      ],
+      "rationale": "A. Incorrect. An aquarium is a container or place for keeping aquatic animals and plants.\n\nB. Incorrect. An arboretum is a place where trees are grown for study or display.\n\nC. Correct. An apiary is a place where beehives are kept, often for honey production.\n\nD. Incorrect. An aviary is an enclosure for birds, not bees.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-e07",
+      "chapterId": "english-grammar",
+      "topicId": "parts-of-speech",
+      "objective": "Identify an adverb of manner modifying an action",
+      "difficulty": "easy",
+      "text": "In the sentence The quiet child answered politely, which word tells how the child answered?",
+      "options": [
+        "Politely",
+        "Quiet",
+        "Child",
+        "Answered"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Politely is an adverb of manner and tells how the answer was given.",
+        "Quiet is an adjective describing the child, not the manner of answering.",
+        "Child is the noun naming the person who answered.",
+        "Answered is the verb naming the action; it does not describe the manner."
+      ],
+      "rationale": "A. Correct. Politely is an adverb of manner and tells how the answer was given.\n\nB. Incorrect. Quiet is an adjective describing the child, not the manner of answering.\n\nC. Incorrect. Child is the noun naming the person who answered.\n\nD. Incorrect. Answered is the verb naming the action; it does not describe the manner.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-e08",
+      "chapterId": "english-grammar",
+      "topicId": "prepositions",
+      "objective": "Select to in the noun phrase solution to a problem",
+      "difficulty": "easy",
+      "text": "Complete the conventional phrase: The engineer found a solution ___ the problem.",
+      "options": [
+        "at",
+        "on",
+        "with",
+        "to"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "At does not link solution to the problem it addresses in this phrase.",
+        "On is not the usual preposition after solution in this meaning.",
+        "With may describe the means used, but it does not identify the problem solved in this construction.",
+        "A solution to a problem is the standard English noun-preposition combination."
+      ],
+      "rationale": "A. Incorrect. At does not link solution to the problem it addresses in this phrase.\n\nB. Incorrect. On is not the usual preposition after solution in this meaning.\n\nC. Incorrect. With may describe the means used, but it does not identify the problem solved in this construction.\n\nD. Correct. A solution to a problem is the standard English noun-preposition combination.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-e09",
+      "chapterId": "english-vocabulary",
+      "topicId": "homophones",
+      "objective": "Distinguish sole as underside from soul in figurative expression",
+      "difficulty": "easy",
+      "text": "Choose the correct pair: The ___ of my shoe was worn out. I put my heart and ___ into the repair.",
+      "options": [
+        "soul; sole",
+        "sole; soul",
+        "sole; sole",
+        "soul; soul"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Soul does not mean the underside of a shoe, and heart and sole is not the usual expression.",
+        "Sole means the underside of the shoe. Heart and soul means with complete effort or enthusiasm.",
+        "The first choice is correct, but the fixed expression is heart and soul.",
+        "The second word is correct, but the underside of the shoe is its sole."
+      ],
+      "rationale": "A. Incorrect. Soul does not mean the underside of a shoe, and heart and sole is not the usual expression.\n\nB. Correct. Sole means the underside of the shoe. Heart and soul means with complete effort or enthusiasm.\n\nC. Incorrect. The first choice is correct, but the fixed expression is heart and soul.\n\nD. Incorrect. The second word is correct, but the underside of the shoe is its sole.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-e10",
+      "chapterId": "english-grammar",
+      "topicId": "verb-patterns",
+      "objective": "Use the -ing form after Would you mind in a polite request",
+      "difficulty": "easy",
+      "text": "Complete the polite request: Would you mind ___ the window?",
+      "options": [
+        "close",
+        "to close",
+        "closed",
+        "closing"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "Mind in this request is normally followed by an -ing form, not the base form.",
+        "The construction would you mind does not normally take a to-infinitive for this request.",
+        "Closed is a past participle, not the required -ing form.",
+        "Would you mind closing the window? is the standard polite request."
+      ],
+      "rationale": "A. Incorrect. Mind in this request is normally followed by an -ing form, not the base form.\n\nB. Incorrect. The construction would you mind does not normally take a to-infinitive for this request.\n\nC. Incorrect. Closed is a past participle, not the required -ing form.\n\nD. Correct. Would you mind closing the window? is the standard polite request.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-e11",
+      "chapterId": "english-grammar",
+      "topicId": "adjectives-and-adverbs",
+      "objective": "Choose an adjective as a subject complement after the linking verb feel",
+      "difficulty": "medium",
+      "text": "Complete the sentence describing the surface of the material: The new fabric feels ___ to the touch.",
+      "options": [
+        "smoothly",
+        "smoothness",
+        "smooth",
+        "smoothing"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Smoothly is an adverb of manner; here feels links the fabric to a description of its surface.",
+        "Smoothness is an abstract noun for the quality, not an adjective describing the fabric in this construction.",
+        "Smooth is the adjective describing the fabric after the linking verb feels.",
+        "Smoothing describes an action or process, not the required adjective for the surface."
+      ],
+      "rationale": "A. Incorrect. Smoothly is an adverb of manner; here feels links the fabric to a description of its surface.\n\nB. Incorrect. Smoothness is an abstract noun for the quality, not an adjective describing the fabric in this construction.\n\nC. Correct. Smooth is the adjective describing the fabric after the linking verb feels.\n\nD. Incorrect. Smoothing describes an action or process, not the required adjective for the surface.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-e12",
+      "chapterId": "english-grammar",
+      "topicId": "verb-patterns",
+      "objective": "Use the base verb after had better to give advice",
+      "difficulty": "medium",
+      "text": "Complete the advice: You had better ___ the receipt before leaving.",
+      "options": [
+        "keep",
+        "to keep",
+        "keeping",
+        "kept"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Had better is followed by the base form keep when giving advice.",
+        "The expression had better does not take to before the following verb.",
+        "Keeping is an -ing form, whereas had better takes the base verb.",
+        "Kept is a past form. Despite the word had, this advice construction uses the base verb."
+      ],
+      "rationale": "A. Correct. Had better is followed by the base form keep when giving advice.\n\nB. Incorrect. The expression had better does not take to before the following verb.\n\nC. Incorrect. Keeping is an -ing form, whereas had better takes the base verb.\n\nD. Incorrect. Kept is a past form. Despite the word had, this advice construction uses the base verb.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-e13",
+      "chapterId": "english-grammar",
+      "topicId": "tenses",
+      "objective": "Use was going to for an intended past plan that was not carried out",
+      "difficulty": "medium",
+      "text": "Choose the form that describes a past plan which was cancelled: I ___ visit the exhibition last Saturday, but it closed unexpectedly.",
+      "options": [
+        "am going to",
+        "was going to",
+        "will",
+        "have gone to"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Am going to expresses a present plan, not the past intention specified.",
+        "Was going to expresses an intention held in the past. The following clause explains why it was not carried out.",
+        "Will normally expresses a future intention or prediction; last Saturday is in the past.",
+        "Have gone to visit can describe a completed departure in another context, but the present perfect does not fit the finished time last Saturday or express the intended but unrealised past plan."
+      ],
+      "rationale": "A. Incorrect. Am going to expresses a present plan, not the past intention specified.\n\nB. Correct. Was going to expresses an intention held in the past. The following clause explains why it was not carried out.\n\nC. Incorrect. Will normally expresses a future intention or prediction; last Saturday is in the past.\n\nD. Incorrect. Have gone to visit can describe a completed departure in another context, but the present perfect does not fit the finished time last Saturday or express the intended but unrealised past plan.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-e14",
+      "chapterId": "english-grammar",
+      "topicId": "voice",
+      "objective": "Retain past tense and interrogative form when changing a who-question to passive",
+      "difficulty": "medium",
+      "text": "Choose the formal passive question equivalent to: Who approved the final timetable?",
+      "options": [
+        "Who did the final timetable approve?",
+        "By whom is the final timetable approved?",
+        "By whom was the final timetable approved?",
+        "By whom has the final timetable approved?"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "This is active voice and wrongly makes the timetable perform the approval.",
+        "This is passive but changes the original past tense to the present.",
+        "The original action happened in the past. Was approved keeps past passive voice, and by whom asks about the agent.",
+        "Has approved is not the appropriate past passive form and wrongly makes the timetable the approving agent."
+      ],
+      "rationale": "A. Incorrect. This is active voice and wrongly makes the timetable perform the approval.\n\nB. Incorrect. This is passive but changes the original past tense to the present.\n\nC. Correct. The original action happened in the past. Was approved keeps past passive voice, and by whom asks about the agent.\n\nD. Incorrect. Has approved is not the appropriate past passive form and wrongly makes the timetable the approving agent.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-e15",
+      "chapterId": "english-grammar",
+      "topicId": "conjunctions",
+      "objective": "Interpret lest as introducing an undesired outcome to be avoided",
+      "difficulty": "medium",
+      "text": "Choose the conjunction that introduces an outcome the speaker wants to prevent: Keep the lid closed ___ dust should enter the container.",
+      "options": [
+        "because",
+        "unless",
+        "whereas",
+        "lest"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "Because introduces an existing reason; the sentence instead warns against a possible future outcome.",
+        "Unless introduces a condition, not an outcome to be avoided.",
+        "Whereas contrasts two facts and does not express a precaution.",
+        "Lest means for fear that something might happen. Keeping the lid closed is a precaution against dust entering."
+      ],
+      "rationale": "A. Incorrect. Because introduces an existing reason; the sentence instead warns against a possible future outcome.\n\nB. Incorrect. Unless introduces a condition, not an outcome to be avoided.\n\nC. Incorrect. Whereas contrasts two facts and does not express a precaution.\n\nD. Correct. Lest means for fear that something might happen. Keeping the lid closed is a precaution against dust entering.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-e16",
+      "chapterId": "english-grammar",
+      "topicId": "verb-patterns",
+      "objective": "Use bare infinitive after active causative make plus an object",
+      "difficulty": "medium",
+      "text": "Complete the sentence: The unexpected alarm made everyone ___ their work.",
+      "options": [
+        "to stop",
+        "stop",
+        "stopping",
+        "stopped"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "The active causative construction make plus object takes the base verb without to.",
+        "Made everyone stop is the correct construction: make, object, then bare infinitive.",
+        "Stopping is an -ing form, not the base verb required after made everyone.",
+        "Stopped is a past form; the tense is already carried by made."
+      ],
+      "rationale": "A. Incorrect. The active causative construction make plus object takes the base verb without to.\n\nB. Correct. Made everyone stop is the correct construction: make, object, then bare infinitive.\n\nC. Incorrect. Stopping is an -ing form, not the base verb required after made everyone.\n\nD. Incorrect. Stopped is a past form; the tense is already carried by made.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-e17",
+      "chapterId": "english-vocabulary",
+      "topicId": "confusable-words",
+      "objective": "Distinguish late meaning after the expected time from lately meaning recently",
+      "difficulty": "medium",
+      "text": "Choose the correct pair: The bus arrived ___ yesterday. I have not seen it arrive on time ___.",
+      "options": [
+        "late; lately",
+        "lately; late",
+        "late; late",
+        "lately; lately"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Late means after the expected time. Lately means recently, matching the present-perfect statement about recent experience.",
+        "Lately does not mean after the expected time, and late does not express the recent period in the second clause.",
+        "The first word fits, but the second needs lately to mean recently.",
+        "The second word fits, but the first needs late to mean after the scheduled time."
+      ],
+      "rationale": "A. Correct. Late means after the expected time. Lately means recently, matching the present-perfect statement about recent experience.\n\nB. Incorrect. Lately does not mean after the expected time, and late does not express the recent period in the second clause.\n\nC. Incorrect. The first word fits, but the second needs lately to mean recently.\n\nD. Incorrect. The second word fits, but the first needs late to mean after the scheduled time.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-e18",
+      "chapterId": "english-vocabulary",
+      "topicId": "phrasal-verbs",
+      "objective": "Interpret make up for as compensate for a loss or deficiency",
+      "difficulty": "medium",
+      "text": "The team worked extra hours to make up for the time lost during the power cut. What does make up for mean?",
+      "options": [
+        "Forget completely",
+        "Calculate the exact amount",
+        "Compensate for",
+        "Increase the loss"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "The team is taking action to address the lost time, not forgetting it.",
+        "The expression does not refer to measuring the loss.",
+        "Make up for means to compensate for a loss or deficiency, as extra work compensates for lost time.",
+        "The extra work is intended to reduce the effect of the loss, not increase it."
+      ],
+      "rationale": "A. Incorrect. The team is taking action to address the lost time, not forgetting it.\n\nB. Incorrect. The expression does not refer to measuring the loss.\n\nC. Correct. Make up for means to compensate for a loss or deficiency, as extra work compensates for lost time.\n\nD. Incorrect. The extra work is intended to reduce the effect of the loss, not increase it.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-e19",
+      "chapterId": "english-grammar",
+      "topicId": "punctuation",
+      "objective": "Use semicolon to join two closely related independent clauses without a conjunction",
+      "difficulty": "medium",
+      "text": "Which sentence correctly uses a semicolon to join two complete related clauses?",
+      "options": [
+        "The roads; were flooded this morning.",
+        "The roads were flooded; the buses were delayed.",
+        "The roads were flooded, the buses were delayed.",
+        "The roads were flooded; causing bus delays."
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "The semicolon incorrectly separates the subject roads from its verb were.",
+        "Both sides contain complete independent clauses. A semicolon correctly joins them without a conjunction.",
+        "A comma alone cannot normally join these two independent clauses in formal prose; this creates a comma splice.",
+        "Causing bus delays is a participial phrase, not an independent clause that can stand after a semicolon here."
+      ],
+      "rationale": "A. Incorrect. The semicolon incorrectly separates the subject roads from its verb were.\n\nB. Correct. Both sides contain complete independent clauses. A semicolon correctly joins them without a conjunction.\n\nC. Incorrect. A comma alone cannot normally join these two independent clauses in formal prose; this creates a comma splice.\n\nD. Incorrect. Causing bus delays is a participial phrase, not an independent clause that can stand after a semicolon here.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-e20",
+      "chapterId": "english-comprehension",
+      "topicId": "reading-comprehension",
+      "objective": "Infer practical purpose of actionable details in a notice from the audience time constraint",
+      "difficulty": "medium",
+      "text": "Read: At the station, the manager put a handwritten notice near the broken ticket machine. It did not merely say Out of order; it identified the staffed ticket window and said card payments were accepted there. The manager knew that travellers usually arrived minutes before departure. What was the practical purpose of the additional details?",
+      "options": [
+        "To explain how the machine had broken",
+        "To persuade travellers to arrive much earlier every day",
+        "To show that cash payments were no longer permitted",
+        "To help travellers buy tickets quickly through an available alternative"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "The notice gives no explanation of the technical fault.",
+        "The passage does not say the manager was trying to change travellers' arrival times.",
+        "The notice says cards are accepted; it does not say cash is prohibited.",
+        "By naming an available window and payment method, the notice helps time-pressed travellers act immediately instead of searching for another way to buy a ticket."
+      ],
+      "rationale": "A. Incorrect. The notice gives no explanation of the technical fault.\n\nB. Incorrect. The passage does not say the manager was trying to change travellers' arrival times.\n\nC. Incorrect. The notice says cards are accepted; it does not say cash is prohibited.\n\nD. Correct. By naming an available window and payment method, the notice helps time-pressed travellers act immediately instead of searching for another way to buy a ticket.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-e21",
+      "chapterId": "english-vocabulary",
+      "topicId": "synonyms",
+      "objective": "Identify intransigent as unwilling to change a position or compromise",
+      "difficulty": "difficult",
+      "text": "The negotiator remained intransigent, rejecting every proposal that required a compromise. What does intransigent mean?",
+      "options": [
+        "Easily persuaded",
+        "Uncertain what to do",
+        "Unusually generous",
+        "Unwilling to change a position"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "An intransigent person is not easily persuaded; the word suggests refusal to change.",
+        "The negotiator's position is firm, not uncertain.",
+        "Generosity concerns giving freely and is not the meaning here.",
+        "Intransigent describes someone who refuses to change a position or reach a compromise."
+      ],
+      "rationale": "A. Incorrect. An intransigent person is not easily persuaded; the word suggests refusal to change.\n\nB. Incorrect. The negotiator's position is firm, not uncertain.\n\nC. Incorrect. Generosity concerns giving freely and is not the meaning here.\n\nD. Correct. Intransigent describes someone who refuses to change a position or reach a compromise.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-e22",
+      "chapterId": "english-grammar",
+      "topicId": "pronouns",
+      "objective": "Select whoever as subject of an embedded clause despite preceding preposition",
+      "difficulty": "difficult",
+      "text": "Complete the sentence in formal English: The award will go to ___ submits the strongest entry.",
+      "options": [
+        "whoever",
+        "whomever",
+        "whom",
+        "whose"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Whoever is the subject of submits inside the clause whoever submits the strongest entry. The entire clause is the object of to.",
+        "Whomever is used as an object inside its own clause, but the missing word here performs the action submits.",
+        "Whom is the object form, so it cannot serve as the subject of submits in this clause.",
+        "Whose marks possession. This construction requires a subject rather than a possessive form."
+      ],
+      "rationale": "A. Correct. Whoever is the subject of submits inside the clause whoever submits the strongest entry. The entire clause is the object of to.\n\nB. Incorrect. Whomever is used as an object inside its own clause, but the missing word here performs the action submits.\n\nC. Incorrect. Whom is the object form, so it cannot serve as the subject of submits in this clause.\n\nD. Incorrect. Whose marks possession. This construction requires a subject rather than a possessive form.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-e23",
+      "chapterId": "english-grammar",
+      "topicId": "sentence-improvement",
+      "objective": "Interpret concessive adjective-fronted as-clause as although rather than cause",
+      "difficulty": "difficult",
+      "text": "Choose the sentence that preserves the meaning of Experienced as the mechanic was, she checked the manual again.",
+      "options": [
+        "Because the mechanic was experienced, she checked the manual again.",
+        "The mechanic became experienced by checking the manual again.",
+        "Although the mechanic was experienced, she checked the manual again.",
+        "The mechanic checked the manual before she gained any experience."
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Because suggests that experience caused the checking, but the original presents checking as unexpected despite experience.",
+        "The original does not say how the mechanic acquired experience.",
+        "Experienced as the mechanic was is a concessive construction meaning although she was experienced. The checking happened despite that experience.",
+        "The original states that the mechanic already was experienced when she checked the manual."
+      ],
+      "rationale": "A. Incorrect. Because suggests that experience caused the checking, but the original presents checking as unexpected despite experience.\n\nB. Incorrect. The original does not say how the mechanic acquired experience.\n\nC. Correct. Experienced as the mechanic was is a concessive construction meaning although she was experienced. The checking happened despite that experience.\n\nD. Incorrect. The original states that the mechanic already was experienced when she checked the manual.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-e24",
+      "chapterId": "english-comprehension",
+      "topicId": "reading-comprehension",
+      "objective": "Explain the function of a counterexample to an equal-benefit claim without rejecting a general improvement",
+      "difficulty": "difficult",
+      "text": "Read: A town's new cycle lanes were praised on the grounds that all road users benefited equally. However, delivery drivers serving local shops now had to use a longer route to reach the loading area. The review did not call for removal of the lanes; it asked planners to distinguish an overall benefit from an equal benefit for every group. Why does the passage mention the delivery drivers?",
+      "options": [
+        "To prove that cycle lanes never improve transport",
+        "To show why an overall improvement need not benefit every group equally",
+        "To recommend banning deliveries from the town",
+        "To give the exact cost of the road redesign"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "The passage does not deny the overall benefit or recommend removing the lanes.",
+        "The extra journey for delivery drivers is a counterexample to the claim of equal benefits for everyone. It supports the distinction made in the final sentence.",
+        "The passage proposes no delivery ban.",
+        "The passage gives no financial figure or construction cost."
+      ],
+      "rationale": "A. Incorrect. The passage does not deny the overall benefit or recommend removing the lanes.\n\nB. Correct. The extra journey for delivery drivers is a counterexample to the claim of equal benefits for everyone. It supports the distinction made in the final sentence.\n\nC. Incorrect. The passage proposes no delivery ban.\n\nD. Incorrect. The passage gives no financial figure or construction cost.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-e25",
+      "chapterId": "english-comprehension",
+      "topicId": "cloze-test",
+      "objective": "Interpret preclude as prevent or rule out in a context rejecting an assumed restriction",
+      "difficulty": "difficult",
+      "text": "Complete the passage: Several applicants feared that missing the optional introduction would make them ineligible for the training course. The organiser clarified that attendance at the introduction was not compulsory, so missing it would not ___ anyone from applying.",
+      "options": [
+        "preclude",
+        "compel",
+        "nominate",
+        "dissuade"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Preclude means prevent or rule out. The passage says absence would not make someone ineligible or prevent an application.",
+        "Compel means force someone to act; it is not the removal of an eligibility restriction described here.",
+        "Nominate means propose someone for a role or award, which does not fit the meaning.",
+        "Dissuade means discourage someone from acting. The organiser is addressing formal eligibility, not persuading applicants against applying."
+      ],
+      "rationale": "A. Correct. Preclude means prevent or rule out. The passage says absence would not make someone ineligible or prevent an application.\n\nB. Incorrect. Compel means force someone to act; it is not the removal of an eligibility restriction described here.\n\nC. Incorrect. Nominate means propose someone for a role or award, which does not fit the meaning.\n\nD. Incorrect. Dissuade means discourage someone from acting. The organiser is addressing formal eligibility, not persuading applicants against applying.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    }
+  ],
+  "mocks": [],
+  "candidateReview": {
+    "status": "independent-content-review-pass-publication-pending",
+    "profileId": "cgl-2026-tier1",
+    "targetMockId": "cgl-2026-tier1-mock-03",
+    "targetSection": "English Comprehension",
+    "sectionPosition": 4,
+    "questionPositions": "76–100",
+    "fullMockRequiredQuestions": 100,
+    "reviewedAgainstMain": "2b78fad8f0590f9ba4c5b748a50b86b7f17a20a1",
+    "officialNotice": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=25",
+    "officialSyllabus": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31",
+    "officialPattern": "100 questions, four parts of 25; total 200 marks, 60 minutes with four 15-minute sectional timers; +2 correct, −0.5 incorrect, zero blank. English Comprehension uses English. Scribe accommodation not simulated. Difficulty mix is editorial and not an official SSC weight.",
+    "difficulty": {
+      "easy": 10,
+      "medium": 10,
+      "difficult": 5
+    },
+    "answerPositions": {
+      "A": 6,
+      "B": 6,
+      "C": 6,
+      "D": 7
+    },
+    "answerKey": "ACDBDCADBDCABCDBACBDDACBA",
+    "contentReview": "Independent reviewer passed all 25 keys, 100 option rationales and reviewed corpus deduplication. Replaced Q01, Q11, Q13, Q15, Q16 and Q23 to avoid specific legacy grammar objectives. Q13 D rationale clarified valid use of have gone to visit in other contexts.",
+    "reviewScope": [
+      "Actual main 2b78fad8f0590f9ba4c5b748a50b86b7f17a20a1, 300 records and 70 English questions; catalog blob a58bf02d8f65c419f38653a3f42be6627e8cfc3f.",
+      "Held practice Quant20 at 035a286269a3fde1d0c14590bb1facdea2e436a9 plus Reasoning20 at b550f36259fe6124f16dcbf1d4f3a1bb21b9b433; no English items.",
+      "Independent reviewer screened 459 legacy English records from 16 accessible GovPrep source/draft modules at facae98ae06984311abc2ae496ab9b10ec4147e7. No normalized exact stem or specific objective match for final 25."
+    ],
+    "scopeLimit": "No claim regarding inaccessible branches or global nursing GK. Original independent mock-only content, not previous-year or official item claims. Full-paper cross-section review, current-base deduplication, immutable attempt history and verified publication required.",
+    "publicationRequirements": [
+      "Keep all reviewed flags false until final 100-question release review and current-base checks.",
+      "Evidence only; no practice exposure, active question counts, learner attempts or website activation."
+    ]
+  }
+}
