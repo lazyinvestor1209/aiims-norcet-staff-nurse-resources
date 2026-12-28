@@ -679,25 +679,34 @@ def verify_master_series(page, inventory):
             week_page=week_ctx.new_page()
             try:
                 initial=list(records[:8])
-                added=dict(initial[-1], path="Mock-Tests/NORCET-Mains-Test-Series-009-160.md", number=9, title="Synthetic test only")
+                assert initial[4]["number"]==5 and initial[5]["number"]==6
+                active_five=initial[4]["path"]
+                active_six=initial[5]["path"]
+                # The catalog is allowed to pin a reviewed replacement for any logical paper.
+                # Use the exact active path for the fixed logical weekly number, never an archived path.
+                added=next((r for r in records if r["number"]==9),dict(initial[-1],path="Mock-Tests/NORCET-Mains-Test-Series-009-160.md",number=9,title="Synthetic test only"))
                 payload=dict(inventory)
                 payload["masterSeries"]=dict(masters, records=initial)
                 week_page.route("**/study-metrics.json", lambda route: route.fulfill(json=payload))
                 week_page.clock.set_fixed_time(datetime(2026,12,27,18,29,59,tzinfo=timezone.utc))
                 week_page.goto(base+"master-series.html")
                 featured=week_page.locator(".weekly-card-grid [data-paper]")
-                expect(featured).to_have_attribute("data-paper","Mock-Tests/NORCET-Mains-Test-Series-005-160.md")
+                expect(featured).to_have_attribute("data-paper",active_five)
                 week_page.clock.set_fixed_time(datetime(2026,12,27,18,30,0,tzinfo=timezone.utc))
                 week_page.reload(wait_until="domcontentloaded")
-                expect(featured).to_have_attribute("data-paper","Mock-Tests/NORCET-Mains-Test-Series-006-160.md")
+                expect(featured).to_have_attribute("data-paper",active_six)
                 payload["masterSeries"]=dict(masters,records=initial+[added])
                 week_page.clock.set_fixed_time(datetime(2026,12,30,12,0,0,tzinfo=timezone.utc))
                 week_page.reload(wait_until="domcontentloaded")
-                expect(featured).to_have_attribute("data-paper","Mock-Tests/NORCET-Mains-Test-Series-006-160.md")
+                expect(featured).to_have_attribute("data-paper",active_six)
                 expect(week_page.locator("#catalog [data-paper]")).to_have_count(9)
                 # A corrected version keeps its weekly logical number and leaves the
                 # previous path outside the weekly/past active-paper list.
-                repaired=dict(initial[5],path=initial[5]["path"].replace(".md","-v2.md"))
+                previous_version=__import__("re").search(r"-v(\d+)\.md$",active_six)
+                successor_version=int(previous_version.group(1))+1 if previous_version else 2
+                successor_path=__import__("re").sub(r"(?:-v\d+)?\.md$",f"-v{successor_version}.md",active_six)
+                assert successor_path!=active_six
+                repaired=dict(initial[5],path=successor_path)
                 old=dict(initial[5],archived=True,successor=repaired["path"])
                 payload["masterSeries"]=dict(masters,records=initial[:5]+[repaired]+initial[6:]+[added],archives=[old])
                 week_page.reload(wait_until="domcontentloaded")
