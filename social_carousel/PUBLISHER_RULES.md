@@ -33,7 +33,7 @@ SarkariPe site, wordmark with **Pe in blue**, and Instagram icon plus
 mint correct-answer highlight. Keep badges compact and legible; don't
 crowd question text or obscure options. No unrelated rebranding.
 
-Each post has exactly five slides and three different questions:
+Each post has exactly six slides and three different questions:
 
 | Slide | Content |
 | --- | --- |
@@ -42,8 +42,9 @@ Each post has exactly five slides and three different questions:
 | 3 | Q2: four A/B/C/D options, no answer disclosed |
 | 4 | Q2 answer, simple-English explanation and memorable takeaway |
 | 5 | Q3: easy unanswered comment challenge, with brand promotion |
+| 6 | Dedicated promotion: free practice, verified count when fresh, daily streaks, save/share and links |
 
-The final slide must never reveal Q3's answer, highlight the correct
+Neither the challenge nor the promotional slide may reveal Q3's answer, highlight the correct
 option or provide an answer clue in the caption. Display “Your turn!
 Comment Q3: A, B, C or D.” and encourage users to share and save the post
 for future revision. Include a prominent “Follow us” visual button with
@@ -118,7 +119,7 @@ perform new independent clinical validation. If a source rationale is
 unclear or wrong, repair and review the source rather than disguising it.
 
 A caption should naturally identify NORCET, nursing officer, staff nurse
-and the subjects, describe slide five as an easy challenge, ask readers to
+and the subjects, describe slide five as an easy challenge and slide six as the promotion, omit posting time, ask readers to
 comment A/B/C/D and their reasoning, share, save and follow, and give the
 site (link in bio) and Telegram. Use relevant hashtags, not keyword stuffing.
 Do not publish a correct letter or explanation for Q3 in the caption.
