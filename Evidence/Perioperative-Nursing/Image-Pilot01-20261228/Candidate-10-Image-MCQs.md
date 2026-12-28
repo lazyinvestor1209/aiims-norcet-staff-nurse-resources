@@ -8,7 +8,7 @@ Original schematic learning images; no official exam attribution. Selection and 
 **Topic:** Visual instrument recognition
 **Priority:** High yield (editorial)
 
-![Two long crossing arms and ratchet; each upper end terminates in a broad oval loop with an open centre.](./Assets/ibq-pilot-001.svg)
+![Two long crossing arms and ratchet; each working end terminates in a broad oval loop with an open centre.](./Assets/ibq-pilot-001.svg)
 
 - **A.** Towel clip
 - **B.** Foerster sponge forceps
@@ -20,7 +20,7 @@ Original schematic learning images; no official exam attribution. Selection and 
 **Correct: B. Foerster sponge forceps**
 
 - **A.** Incorrect. A towel clip has pointed opposing ends instead of broad oval openings.
-- **B.** Correct. The open oval jaws of this forceps can hold a sponge or folded gauze. Their shape is the key visual clue.
+- **B.** Correct. The open oval jaws of this forceps can hold a sponge or folded gauze. Among the options, the two oval windows are the key visual clue; other sponge-forceps models may have similar jaws.
 - **C.** Incorrect. A Kocher clamp has toothed grasping tips, not large oval windows.
 - **D.** Incorrect. A needle holder has short gripping jaws intended for a needle.
 
@@ -36,7 +36,7 @@ Original schematic learning images; no official exam attribution. Selection and 
 **Topic:** Visual instrument recognition
 **Priority:** High yield (editorial)
 
-![Two finger rings and locking arms ending in short curved tips that meet at sharply pointed hooks.](./Assets/ibq-pilot-002.svg)
+![Two finger rings and locking arms ending in opposing sharply pointed curved hooks, separated by a small gap.](./Assets/ibq-pilot-002.svg)
 
 - **A.** Magill forceps
 - **B.** Babcock forceps
@@ -108,7 +108,7 @@ Original schematic learning images; no official exam attribution. Selection and 
 - **C.** Correct. The angled arms and short gripping ends identify Magill forceps. The angle allows better visibility when a trained clinician guides airway equipment.
 - **D.** Incorrect. Straight tissue forceps do not have these conspicuously bent paired shanks.
 
-**Clinical reference:** [Manufacturer's instrument specifications](https://www.sklarcorp.com/p/sklar-magill-catheter-forceps-10-adult/07-1797).
+**Clinical reference:** [Manufacturer's instrument specifications](https://surgical-instruments.bbraun.com/en-01/p/AN381R/magill-catheter-introducing-forceps-knee-bent-without-ratchet-for-adults-straight-230-mm-9-jaw-serrated-fenestrated).
 
 </details>
 
@@ -148,7 +148,7 @@ Original schematic learning images; no official exam attribution. Selection and 
 **Topic:** Visual instrument recognition
 **Priority:** High yield (editorial)
 
-![Long narrow, slightly curved smooth-profile opposed jaws extend from much shorter crossed holding arms.](./Assets/ibq-pilot-006.svg)
+![Long narrow, slightly curved opposed jaws extend from much shorter crossed, nonlocking holding arms.](./Assets/ibq-pilot-006.svg)
 
 - **A.** Halsted mosquito forceps
 - **B.** Doyen intestinal forceps
@@ -160,11 +160,11 @@ Original schematic learning images; no official exam attribution. Selection and 
 **Correct: B. Doyen intestinal forceps**
 
 - **A.** Incorrect. A mosquito clamp has much smaller, shorter gripping jaws relative to its handles.
-- **B.** Correct. Long gently curved jaws distinguish this non-crushing bowel clamp design. The nursing team confirms the correct instrument and uses it according to the procedure.
+- **B.** Correct. Long gently curved jaws distinguish this non-crushing bowel clamp design among the options. Locking and jaw-groove details vary between models; this illustration shows the nonlocking type. The nursing team confirms the correct instrument for the procedure.
 - **C.** Incorrect. A Mayo-Hegar holder has much shorter and stronger needle-gripping jaws.
 - **D.** Incorrect. Allis forceps have small interlocking teeth at the end, unlike the shown long jaw.
 
-**Clinical reference:** [Manufacturer's instrument specifications](https://www.sklarcorp.com/p/Sklar-Doyen-Intestinal-Forceps/36-3690).
+**Clinical reference:** [Manufacturer's instrument specifications](https://www.sklarcorp.com/p/Sklar-Doyen-Intestinal-Forceps/36-3690) and [nonlocking curved variant](https://www.sklarcorp.com/p/sklar-doyen-intestinal-forceps/36-3694).
 
 </details>
 
@@ -217,7 +217,7 @@ Original schematic learning images; no official exam attribution. Selection and 
 
 - **A.** Incorrect. Foerster jaws have oval windows rather than the shown solid narrow jaw face.
 - **B.** Incorrect. A Backhaus clamp has pointed hooks instead of this grooved face.
-- **C.** Correct. The depicted Crile jaw has transverse grooves extending along its full working length. The groove direction and coverage distinguish the shown model.
+- **C.** Correct. The depicted Crile jaw has transverse grooves extending along its full working length. Among these choices, the groove direction and coverage distinguish the shown model; other clamp patterns can also have fully transverse grooves.
 - **D.** Incorrect. The Carmalt pattern has lengthwise grooves with cross grooves at the tip, unlike the full transverse pattern shown.
 
 **Clinical reference:** [Manufacturer's instrument specifications](https://www.sklarcorp.com/p/Sklar-Crile-Forceps-6-1-4/17-3062).
