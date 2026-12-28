@@ -1,0 +1,122 @@
+name: SarkariPe Exams Instagram automation
+on:
+  pull_request:
+    paths:
+      - 'social_exams/**'
+      - '.github/workflows/sarkaripe-exams-instagram.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'social_exams/**'
+      - '.github/workflows/sarkaripe-exams-instagram.yml'
+  schedule:
+    # IST 06:30 GK, 10:30 maths, 14:30 reasoning, 18:30 English, 22:30 mixed.
+    - cron: '0 1 * * *'
+    - cron: '0 5 * * *'
+    - cron: '0 9 * * *'
+    - cron: '0 13 * * *'
+    - cron: '0 17 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Preview or verify (never publishes)'
+        type: choice
+        default: preview
+        options: [preview, verify-existing-token, verify-dedicated-token, verify-gemini]
+      slot:
+        description: 'Preview subject slot (IST hour)'
+        type: choice
+        default: '6'
+        options: ['6', '10', '14', '18', '22']
+
+permissions:
+  contents: read
+
+jobs:
+  preview-and-test:
+    if: github.event_name == 'pull_request' || github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'preview')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install free rendering dependencies
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape
+      - name: Run account-isolation, fallback and rendering tests
+        run: /usr/bin/python3 -m unittest discover -s social_exams -p 'test_*.py' -v
+      - name: Render original practice preview
+        env:
+          EXAMS_PREVIEW_SLOT: ${{ inputs.slot || '6' }}
+        run: /usr/bin/python3 social_exams/publish.py preview --slot "$EXAMS_PREVIEW_SLOT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sarkaripe-exams-preview
+          path: exams-preview/
+          retention-days: 2
+
+  verify-account:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && (inputs.mode == 'verify-existing-token' || inputs.mode == 'verify-dedicated-token')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install dependencies
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape
+      - name: Verify exact Exams account, read-only
+        env:
+          EXAMS_META_TOKEN: ${{ secrets[inputs.mode == 'verify-existing-token' && 'IG_ACCESS_TOKEN' || 'EXAMS_IG_ACCESS_TOKEN'] }}
+          EXAMS_IG_API_VERSION: ${{ vars.EXAMS_IG_API_VERSION || vars.IG_API_VERSION }}
+          EXAMS_IG_USER_ID: ${{ vars.EXAMS_IG_USER_ID }}
+        run: /usr/bin/python3 social_exams/publish.py verify-account
+
+  verify-gemini:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && inputs.mode == 'verify-gemini'
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install dependencies
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape
+      - name: Verify Gemini source-bound draft and render (no Meta token)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          EXAMS_PREVIEW_SLOT: ${{ inputs.slot }}
+        run: /usr/bin/python3 social_exams/publish.py verify-gemini --slot "$EXAMS_PREVIEW_SLOT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sarkaripe-exams-gemini-preview
+          path: exams-preview/
+          retention-days: 2
+
+  publish:
+    # Fail CLOSED until an account probe succeeds and the owner enables Exams.
+    if: github.event_name == 'schedule' && github.ref == 'refs/heads/main' && github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && vars.EXAMS_IG_PUBLISH_ENABLED == 'true' && (vars.EXAMS_IG_TOKEN_SOURCE == 'existing' || vars.EXAMS_IG_TOKEN_SOURCE == 'dedicated')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: sarkaripe-exams-instagram-publisher
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Install free rendering dependencies
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape
+      - name: Verify exact account, draft, reserve and publish
+        env:
+          EXAMS_META_TOKEN: ${{ secrets[vars.EXAMS_IG_TOKEN_SOURCE == 'existing' && 'IG_ACCESS_TOKEN' || 'EXAMS_IG_ACCESS_TOKEN'] }}
+          EXAMS_IG_TOKEN_SOURCE: ${{ vars.EXAMS_IG_TOKEN_SOURCE }}
+          EXAMS_IG_PUBLISH_ENABLED: ${{ vars.EXAMS_IG_PUBLISH_ENABLED }}
+          EXAMS_IG_API_VERSION: ${{ vars.EXAMS_IG_API_VERSION || vars.IG_API_VERSION }}
+          EXAMS_IG_USER_ID: ${{ vars.EXAMS_IG_USER_ID }}
+          EXAMS_IG_CRON: ${{ github.event.schedule }}
+          EXAMS_GEMINI_ENABLED: ${{ vars.EXAMS_GEMINI_ENABLED || 'true' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: /usr/bin/python3 social_exams/publish.py publish

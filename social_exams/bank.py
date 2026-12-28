@@ -1,0 +1,159 @@
+"""Original, source-bound SSC-style practice. Nothing is labelled an official PYQ."""
+from dataclasses import dataclass
+from hashlib import sha256
+import random
+import re
+
+@dataclass(frozen=True)
+class Question:
+    id: str
+    subject: str
+    stem: str
+    options: tuple
+    answer: str
+    explanation: str
+    tip: str
+    difficulty: str = "Easy"
+
+    @property
+    def correct(self):
+        return self.options["ABCD".index(self.answer)]
+
+    @property
+    def fingerprint(self):
+        return sha256(re.sub(r"\W+", " ", self.stem.lower()).strip().encode()).hexdigest()
+
+def make(id, subject, stem, correct, wrong, explanation, tip, difficulty="Easy"):
+    opts = [str(correct), *map(str, wrong)]
+    if len(set(opts)) != 4 or not stem.endswith("?"):
+        raise ValueError("Invalid reviewed original.")
+    random.Random(id).shuffle(opts)
+    return Question(id, subject, stem, tuple(opts), "ABCD"[opts.index(str(correct))],
+                    explanation, tip, difficulty)
+
+# Stable, simple, independently answerable science and general-knowledge facts.
+# No current-affairs claim, exam year or copied paper. Each tuple is one fact.
+GK = [
+ ("Which gas do plants absorb for photosynthesis?", "Carbon dioxide", ["Oxygen","Nitrogen","Helium"], "Plants take in carbon dioxide and use sunlight and water to make sugars. Oxygen is released in the process.", "Photosynthesis uses carbon dioxide."),
+ ("Which organ pumps blood around the body?", "Heart", ["Liver","Lungs","Kidneys"], "The heart contracts to push blood through blood vessels. Blood carries oxygen and nutrients to tissues.", "The heart acts as a pump."),
+ ("Which part of a plant mainly absorbs water from soil?", "Roots", ["Flowers","Fruits","Leaves"], "Roots absorb water and dissolved minerals from soil. Tiny root hairs increase the area through which water can enter.", "Roots absorb water and minerals."),
+ ("What is the SI unit of electric current?", "Ampere", ["Volt","Watt","Ohm"], "An ampere measures the rate at which electric charge flows. A volt measures potential difference, a watt power and an ohm resistance.", "Current is measured in amperes."),
+ ("What is the SI unit of force?", "Newton", ["Joule","Pascal","Watt"], "A newton measures force. One newton accelerates a mass of one kilogram by one metre per second squared.", "Force is measured in newtons."),
+ ("Which planet is closest to the Sun?", "Mercury", ["Earth","Mars","Saturn"], "Mercury has the smallest orbital distance from the Sun among the planets. Earth orbits farther away.", "Mercury is the innermost planet."),
+ ("Which planet is largest in the Solar System?", "Jupiter", ["Earth","Neptune","Venus"], "Jupiter is the largest planet by both mass and diameter. It is a gas giant made largely of hydrogen and helium.", "Largest planet: Jupiter."),
+ ("Which natural satellite orbits Earth?", "Moon", ["Mars","Sun","Venus"], "The Moon travels around Earth. The Sun is a star, while Mars and Venus are planets.", "The Moon is Earth's natural satellite."),
+ ("Which ocean is the largest by area?", "Pacific Ocean", ["Atlantic Ocean","Indian Ocean","Arctic Ocean"], "The Pacific covers more area than any other ocean. It stretches between Asia and Australia on one side and the Americas on the other.", "Pacific is the largest ocean."),
+ ("Which instrument measures temperature?", "Thermometer", ["Barometer","Compass","Ammeter"], "A thermometer measures how hot or cold something is. A barometer measures air pressure, and an ammeter measures electric current.", "Thermometer measures temperature."),
+ ("Which instrument measures atmospheric pressure?", "Barometer", ["Thermometer","Voltmeter","Stopwatch"], "A barometer measures the pressure exerted by the atmosphere. Changes in air pressure can help indicate changes in weather.", "Barometer measures air pressure."),
+ ("What is the chemical formula of water?", "H2O", ["CO2","O2","NaCl"], "Each water molecule contains two hydrogen atoms and one oxygen atom. This is why its formula is H2O.", "Water has hydrogen and oxygen."),
+ ("Which metal has the chemical symbol Fe?", "Iron", ["Copper","Silver","Gold"], "Fe is the chemical symbol for iron. Copper is Cu, silver is Ag and gold is Au.", "Fe means iron."),
+ ("Which gas makes up most of Earth's atmosphere?", "Nitrogen", ["Oxygen","Carbon dioxide","Hydrogen"], "Nitrogen is the most abundant gas in the atmosphere. Oxygen is the next most abundant major gas.", "Air is mostly nitrogen."),
+ ("Which process changes a liquid into a gas at its surface?", "Evaporation", ["Freezing","Condensation","Melting"], "During evaporation, molecules escape from the liquid surface and become gas. Condensation is the reverse change.", "Evaporation: liquid to gas."),
+ ("Which process changes water vapour into liquid water?", "Condensation", ["Evaporation","Sublimation","Melting"], "When water vapour cools enough, it forms liquid droplets. This process is called condensation.", "Condensation: gas to liquid."),
+ ("What is the basic structural unit of living organisms?", "Cell", ["Atom","Organ","Tissue"], "A cell is the basic unit of life. Tissues are groups of cells, and organs combine different tissues.", "Cells form tissues and organs."),
+ ("Which blood cells mainly carry oxygen?", "Red blood cells", ["White blood cells","Platelets","Nerve cells"], "Red blood cells contain haemoglobin, a protein that binds oxygen. They carry oxygen from the lungs to body tissues.", "Haemoglobin carries oxygen."),
+ ("Which part of a computer stores data temporarily while programs run?", "RAM", ["Keyboard","Printer","Monitor"], "RAM holds information that active programs need quickly. Its contents usually disappear when power is turned off.", "RAM is working memory."),
+ ("Which device converts digital documents into paper copies?", "Printer", ["Scanner","Mouse","Speaker"], "A printer produces a physical copy of digital material. A scanner performs the opposite task by capturing a digital image of paper.", "Printer gives paper output."),
+ ("Which branch of science studies living organisms?", "Biology", ["Geology","Astronomy","Mechanics"], "Biology studies living things and how they function. Geology studies Earth materials, and astronomy studies objects in space.", "Biology is the study of life."),
+ ("Which material is strongly attracted by an ordinary magnet?", "Iron", ["Wood","Glass","Paper"], "Iron is a ferromagnetic material, meaning its magnetic regions can align strongly with an external magnetic field.", "Iron is magnetic."),
+ ("Which energy source is renewable?", "Sunlight", ["Coal","Petroleum","Natural gas"], "Sunlight is continually supplied by the Sun. Coal, petroleum and natural gas are finite fossil fuels formed over very long periods.", "Solar energy is renewable."),
+ ("Which Indian city is the national capital?", "New Delhi", ["Mumbai","Chennai","Kolkata"], "New Delhi is the national capital of India. It is the seat of the Union government.", "National capital: New Delhi."),
+ ("Which direction does a compass needle generally indicate?", "Magnetic north", ["East only","West only","The Sun"], "A compass needle aligns with Earth's magnetic field. Its north-seeking end generally points toward magnetic north.", "Compass follows Earth's magnetic field."),
+ ("Which quantity is measured in joules?", "Energy", ["Electric current","Force","Temperature"], "A joule is the SI unit of energy and work. Current uses amperes, force uses newtons and temperature uses kelvin.", "Energy uses joules."),
+ ("Which sound property mainly determines whether a note is high or low?", "Frequency", ["Mass","Distance","Colour"], "Frequency counts vibrations per second. A higher frequency usually produces a higher pitch.", "Pitch depends on frequency."),
+ ("Which simple machine is a seesaw an example of?", "Lever", ["Pulley","Screw","Wedge"], "A seesaw rotates around a support called a fulcrum. A rigid bar turning around a fulcrum is a lever.", "A lever turns around a fulcrum."),
+ ("What is the solid form of water called?", "Ice", ["Steam","Mist","Vapour"], "When liquid water freezes, its molecules arrange into a solid structure called ice.", "Freezing changes liquid into solid."),
+ ("Which animal is a mammal?", "Dolphin", ["Shark","Octopus","Goldfish"], "Dolphins breathe air with lungs and feed their young milk. These characteristics identify them as mammals, even though they live in water.", "Mammals feed young with milk."),
+ ("Which layer of Earth lies directly below the crust?", "Mantle", ["Inner core","Outer core","Atmosphere"], "The mantle is the thick rocky layer beneath Earth's crust. The core lies deeper inside the planet.", "Crust, mantle, core."),
+ ("Which device measures elapsed time?", "Stopwatch", ["Compass","Barometer","Balance"], "A stopwatch starts and stops on command to measure an interval of time. A balance measures mass.", "A stopwatch measures time intervals."),
+ ("Which gas is needed by most animals for aerobic respiration?", "Oxygen", ["Helium","Nitrogen","Argon"], "Cells use oxygen during aerobic respiration to release usable energy from food. Breathing helps supply that oxygen.", "Aerobic means using oxygen."),
+ ("Which part of the eye controls how much light enters through the pupil?", "Iris", ["Retina","Cornea","Optic nerve"], "The iris changes the pupil's size. A smaller pupil lets in less light, while a larger pupil lets in more.", "Iris controls pupil size."),
+ ("Which part of the plant usually makes seeds?", "Flower", ["Root hair","Stem bark","Leaf vein"], "In flowering plants, reproduction takes place in flowers. After fertilisation, ovules develop into seeds.", "Flowers are reproductive structures."),
+ ("Which organ is mainly responsible for breathing air in humans?", "Lungs", ["Stomach","Pancreas","Spleen"], "The lungs contain small air sacs where oxygen passes into the blood and carbon dioxide leaves it.", "Lungs exchange gases."),
+]
+
+EN = [
+ ("Which word is closest in meaning to 'rapid'?", "Fast", ["Slow","Quiet","Weak"], "Rapid means happening or moving quickly. Fast has the same meaning in this context.", "Synonyms have similar meanings."),
+ ("Which word is the opposite of 'ancient'?", "Modern", ["Old","Historic","Early"], "Ancient refers to a very distant past. Modern refers to recent or present times, so it is the opposite.", "Antonyms have opposite meanings."),
+ ("Which spelling of the word meaning needed is correct?", "Necessary", ["Neccessary","Necesary","Neccesary"], "Necessary has one c and two s letters. The other spellings add or remove a letter.", "One c, two s: necessary."),
+ ("Which word is an adjective?", "Beautiful", ["Quickly","Run","Joy"], "Beautiful describes a noun, as in a beautiful garden. Quickly describes an action, and joy names a feeling.", "Adjectives describe nouns."),
+ ("Which word is an adverb?", "Carefully", ["Care","Careful","Carer"], "Carefully tells us how an action is done. For example, she reads carefully.", "Adverbs often describe actions."),
+ ("Which plural form of 'child' is correct?", "Children", ["Childs","Childes","Childrens"], "Child has an irregular plural: children. It does not take a regular s ending.", "Child → children."),
+ ("Which past-tense form of 'go' is correct?", "Went", ["Goed","Goes","Going"], "Go is an irregular verb. Its simple past form is went, as in I went to school yesterday.", "Go → went."),
+ ("Which article completes 'She bought ___ umbrella'?", "An", ["A","The a","No article"], "Use an before a vowel sound. Umbrella begins with a vowel sound, so an umbrella is correct.", "A or an depends on sound."),
+ ("Which article completes 'He studies at ___ university'?", "A", ["An","Some","Any"], "University begins with a consonant-like y sound. We say a university, even though the written word begins with u.", "Listen to the first sound."),
+ ("Which word is the opposite of 'expand'?", "Contract", ["Grow","Extend","Enlarge"], "Expand means to become larger. Contract means to become smaller, so the two are opposites.", "Expand grows; contract shrinks."),
+ ("Which word is closest in meaning to 'generous'?", "Giving", ["Greedy","Careless","Silent"], "A generous person is willing to give or share. Giving is the closest meaning among the options.", "Generous means willing to give."),
+ ("Which word is closest in meaning to 'assist'?", "Help", ["Hinder","Ignore","Hide"], "To assist someone means to help that person. To hinder is to make their task more difficult.", "Assist means help."),
+ ("Which spelling of the word meaning apart is correct?", "Separate", ["Seperate","Separete","Separatte"], "Separate contains the sequence para in its middle. It is spelled s-e-p-a-r-a-t-e.", "Separate has 'par' in the middle."),
+ ("Which pronoun completes 'Rita and I went home. ___ were tired'?", "We", ["He","She","It"], "We refers to the speaker and another person. Rita and I therefore become we in the next sentence.", "I + another person = we."),
+ ("Which preposition completes 'The keys are ___ the table' in the usual surface meaning?", "On", ["At","By","From"], "On describes position on the surface of something. We say the keys are on the table.", "On is used for surfaces."),
+ ("Which conjunction expresses a contrast?", "But", ["And","Because","So"], "But connects contrasting ideas, such as it was cold but sunny. And usually adds information.", "But shows contrast."),
+ ("Which suffix turns 'kind' into a noun meaning the quality of being kind?", "-ness", ["-ly","-est","-er"], "Kindness is the noun for the quality of being kind. Adding -ness to some adjectives forms a noun.", "Kind + ness = kindness."),
+ ("Which prefix makes 'possible' mean its opposite?", "Im-", ["Re-","Pre-","Post-"], "Impossible means not possible. The negative prefix im- is used before the p in possible.", "Im + possible = impossible."),
+ ("Which word correctly completes 'She has ___ her homework'?", "Done", ["Do","Did","Doing"], "Has must be followed by a past participle in the present perfect tense. The past participle of do is done.", "Has + past participle."),
+ ("Which word is the comparative form of 'good'?", "Better", ["Gooder","Best","Goodest"], "Good has irregular comparison forms: good, better and best. Better compares two things.", "Good → better → best."),
+ ("Which word means 'a person who writes books'?", "Author", ["Reader","Actor","Pilot"], "An author is a person who writes a book or another written work. A reader reads it.", "An author writes."),
+ ("Which word is the opposite of 'visible'?", "Invisible", ["Bright","Clear","Obvious"], "Visible means able to be seen. Invisible means unable to be seen.", "In- can mean not."),
+ ("Which word is closest in meaning to 'brief'?", "Short", ["Long","Heavy","Late"], "Brief describes something that lasts a short time or uses few words. Short is the closest meaning.", "Brief means short."),
+ ("Which word is the correct plural of 'tooth'?", "Teeth", ["Tooths","Toothes","Teeths"], "Tooth is an irregular noun. Its plural changes the vowel and becomes teeth.", "Tooth → teeth."),
+ ("Which word means the opposite of 'arrival'?", "Departure", ["Entrance","Visit","Return"], "Arrival means reaching a place. Departure means leaving a place.", "Arrival and departure are opposites."),
+ ("Which spelling of the word meaning to get something is correct?", "Receive", ["Recieve","Receve","Recive"], "Receive is spelled r-e-c-e-i-v-e. The e comes before the i after c in this word.", "Receive: e before i."),
+ ("Which word correctly completes 'This is ___ book' when it belongs to me?", "My", ["Me","Mine","I"], "My is a possessive determiner that comes before a noun. Mine stands alone, as in the book is mine.", "My + noun."),
+ ("Which sentence uses the apostrophe for possession correctly?", "The girl's bag", ["The girls bag","The girl bag's","The girls' bag's"], "The girl's bag means the bag belongs to one girl. The apostrophe before s marks singular possession.", "One owner: apostrophe + s."),
+ ("Which punctuation mark ends a direct question?", "Question mark", ["Comma","Colon","Hyphen"], "A direct question asks for information and normally ends with a question mark.", "Direct question → question mark."),
+ ("Which word means 'not often'?", "Rarely", ["Always","Usually","Frequently"], "Rarely means something happens infrequently. Always and frequently refer to much more often.", "Rarely means infrequently."),
+]
+
+def bank():
+    rows = [make(f"gk-{i:03}", "General awareness", *r) for i,r in enumerate(GK,1)]
+    rows += [make(f"en-{i:03}", "English", *r) for i,r in enumerate(EN,1)]
+    for i in range(1,121):
+        n = 20 + i*10
+        pct = (10,20,40,60,80)[i%5]
+        ans = n*pct//100
+        rows.append(make(f"math-percent-{i}", "Quantitative aptitude", f"What is {pct}% of {n}?", ans,
+            [ans+5,ans+10,ans+15], f"Percent means out of 100. Multiply {n} by {pct}, then divide by 100. That gives {ans}.",
+            "Percentage of a value = value × percentage ÷ 100."))
+        a,b = i+12, 2*i+20
+        rows.append(make(f"math-average-{i}", "Quantitative aptitude", f"What is the average of {a} and {b}?", f"{(a+b)/2:g}",
+            [f"{(a+b)/2+j:g}" for j in (3,6,9)], f"Add the two numbers: {a} + {b} = {a+b}. Divide the total by 2 to get {(a+b)/2:g}.",
+            "Average = total ÷ number of values.", "Medium" if i%4==0 else "Easy"))
+        start,step = i+4, i%9+3
+        seq=[start+j*step for j in range(4)]
+        ans=start+4*step
+        rows.append(make(f"reason-series-{i}", "Reasoning", "Which number comes next in the series "+", ".join(map(str,seq))+"?", ans,
+            [ans+1,ans+2,ans+3], f"Each new term is {step} more than the previous term. Add {step} to {seq[-1]} to get {ans}.",
+            "Look at the difference between each pair."))
+    grammar=[("The teacher","explain","the lesson"),("The child","play","outside"),("My friend","read","a book"),("The driver","stop","at the signal"),("The shopkeeper","open","the store"),("The bird","sing","in the morning"),("The student","study","English"),("The gardener","water","the plants"),("The dog","bark","at strangers"),("The artist","paint","a picture"),("The cook","prepare","lunch"),("The farmer","work","in the field"),("The nurse","help","patients"),("The athlete","train","at the gym"),("The musician","perform","on stage"),("The manager","check","the reports")]
+    for i,(subject,verb,tail) in enumerate(grammar,1):
+        third = verb[:-1]+"ies" if verb.endswith("dy") else verb+"s"
+        # Explicit tense rule avoids a plausible habitual past-tense alternative.
+        rows.append(make(f"en-agreement-{i}","English",f"In the simple present tense, which verb completes '{subject} ___ {tail} every day'?",third,
+            [verb,verb+"ing",verb+"ed"],f"'{subject}' is singular. In the simple present tense, use the singular verb form '{third}' to describe a regular action.",
+            "A singular subject usually takes a verb ending in s."))
+    ids=[q.id for q in rows]; hashes=[q.fingerprint for q in rows]
+    if len(set(ids))!=len(ids) or len(set(hashes))!=len(hashes):
+        raise ValueError("Duplicate original source identity.")
+    return rows
+
+# Different schedule from Nursing; a 30-minute stagger reduces simultaneous AI calls.
+SUBJECTS={6:"General awareness",10:"Quantitative aptitude",14:"Reasoning",18:"English",22:"Mixed revision"}
+CRONS={f"0 {h-5} * * *":h for h in SUBJECTS} # 06:30/10:30/14:30/18:30/22:30 IST
+def choose(hour, day, used):
+    rows=bank()
+    rng=random.Random(f"exams-{day.isoformat()}-{hour}")
+    allowed=[q for q in rows if q.id not in used]
+    rng.shuffle(allowed)
+    if hour==22:
+        selected=[]
+        for subject in ("Quantitative aptitude","Reasoning","English"):
+            candidates=[q for q in allowed if q.subject==subject and q.difficulty=="Easy"]
+            if not candidates: raise RuntimeError("Reviewed mixed practice inventory exhausted.")
+            selected.append(candidates[0])
+        return selected
+    eligible=[q for q in allowed if q.subject==SUBJECTS[hour]]
+    easy=[q for q in eligible if q.difficulty=="Easy"]
+    medium=[q for q in eligible if q.difficulty=="Medium"]
+    if len(easy)<3: raise RuntimeError("Reviewed practice inventory exhausted; refill before publishing.")
+    return [easy[0],medium[0] if medium else easy[1],easy[2]]
