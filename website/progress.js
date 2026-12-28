@@ -438,7 +438,7 @@ const marks=loadCompletion(),routine=loadRoutine(),scoped=scope(),s=completionSu
   summary.replaceChildren(summaryBox('Overall completion',s,aggregateProgress(scoped,marks,routine)));const inv=node('section',undefined,'completion-stat progress-inventory');
   inv.setAttribute('aria-label','Chapter question inventory');
   const inventoryChapters=data.chapters.filter(c=>!chapter.value||c.id===chapter.value);
-  const categories=[['mcq','Practice questions',['mcq','imported','embedded']],['mock','Mock questions',['mock']],['pyq','PYQs / reported practice',['pyq']]].map(([key,label,kinds])=>({key,label,count:inventoryChapters.reduce((n,c)=>n+kinds.reduce((sum,k)=>sum+Number(c.totals[k]||0),0),0)}));
+  const categories=[['mcq','Practice question slots',['mcq','imported','embedded']],['mock','Mock questions',['mock']],['pyq','PYQs / reported practice',['pyq']]].map(([key,label,kinds])=>({key,label,count:inventoryChapters.reduce((n,c)=>n+kinds.reduce((sum,k)=>sum+Number(c.totals[k]||0),0),0)}));
   const total=categories.reduce((n,c)=>n+c.count,0);
   const heading=node('div',undefined,'inventory-heading');
   heading.append(node('span','Chapter question slots'),node('strong',total.toLocaleString('en-IN')));
