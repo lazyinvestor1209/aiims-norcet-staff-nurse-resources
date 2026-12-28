@@ -1,0 +1,215 @@
+{
+  "status": "Non-scoring provisional candidate only; final clinical/difficulty and full latest active/held/peer review pending.",
+  "base": "59d5562a5bbf87397775a720bcdaf79728cac90d",
+  "claim": 8133671603,
+  "providerResearch": {
+    "NPrep": "https://nprep.in/blogs/norcet-11-mains-mentorship-program",
+    "PW": "https://www.pw.live/nursing/exams/aiims-norcet-11-question-paper-2026",
+    "Adda247": "https://www.adda247.com/exams/nursing/aiims-norcet-11-question-paper-2026/",
+    "Utkarsh": "https://www.youtube.com/watch?v=vnqT_cmE1cw (metadata)",
+    "Vijay": "Targeted 5-provider search, no verified attributable source or timestamp. Not used as question provenance."
+  },
+  "screening": "37,167 active/cache rows, keyed held/archived/peer board and Mains009/010 preceding parts. Excluded age-reclassified assent (adjacent), cervical screening privacy (exact), day-care cancer centre (overlap) and prior palliative out-of-hours and Sanjeevani (exact). Current Q022 IV-to-oral based on infection-specific markers, Q026 absence of systemic signs vs normal CRP; Q028 food support not replacing indicated TPT vs undernutrition alone not eligibility; all remain subject to independent final semantic review. No protected archived scope promoted.",
+  "questions": [
+    {
+      "id": "NM10-021",
+      "d": "M",
+      "chapter": "Emergency-and-Critical-Care-Nursing",
+      "topic": "Critical transfer ready route",
+      "stem": "An ICU patient on continuous monitoring is stable enough for a planned transfer to another unit. Transport staff arrive, but the receiving bed and lift are not ready. Which coordination step is most appropriate before moving the patient?",
+      "opts": [
+        "Confirm the receiving destination and clear the transport route.",
+        "Move the patient to the lift lobby while the bed is prepared.",
+        "Send monitoring equipment ahead and move the patient separately.",
+        "Begin transport and resolve route or access problems during the journey."
+      ],
+      "rationales": [
+        "The Indian LSAS curriculum recommends preparing the route and destination before moving a critically ill patient so that avoidable corridor waiting is minimized.",
+        "Waiting in a corridor can interrupt access to equipment, staff and ongoing observation.",
+        "Sending essential monitoring separately may leave a vulnerable patient without needed monitoring.",
+        "Advance coordination reduces preventable interruptions and delays during transport."
+      ],
+      "src": "https://nhm.gov.in/pdf/2024/LSAS_Revised_Curriculum-2024.pdf#page=476"
+    },
+    {
+      "id": "NM10-022",
+      "d": "M",
+      "chapter": "Immunology-Allergy-and-Rheumatology",
+      "topic": "Septic arthritis assess IV oral switch recovery",
+      "stem": "A patient treated for bacterial arthritis is receiving directed intravenous antibiotics. The team is considering switching to an oral regimen. Which combination of observations best supports this review under India's STW?",
+      "opts": [
+        "Improving clinical findings, falling inflammatory markers and resolved systemic symptoms",
+        "Improved joint movement while fever and CRP continue to increase",
+        "Normalized temperature with increasing joint swelling and pain",
+        "Reduced pain after analgesia despite persistent systemic symptoms"
+      ],
+      "rationales": [
+        "The ICMR workflow identifies clinical improvement, reduced CRP or ESR and resolution of systemic features as factors in the switch decision. The clinician also assesses microbiology and the individual treatment plan.",
+        "Persistent fever and rising inflammation suggest inadequate response despite better movement.",
+        "Increasing local signs require reassessment, even if temperature has normalized.",
+        "Analgesic response alone does not establish infection control."
+      ],
+      "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1728474671_septic.pdf#page=1"
+    },
+    {
+      "id": "NM10-023",
+      "d": "E",
+      "chapter": "Geriatric-Nursing",
+      "topic": "IPHS comprehensive assessment scheduled twice yearly",
+      "stem": "A community health officer is scheduling routine comprehensive geriatric assessment for older residents. Under India's 2022 IPHS service standard, what planned frequency is specified?",
+      "opts": [
+        "Twice a year",
+        "Once every two years",
+        "Once at programme registration",
+        "Every three years"
+      ],
+      "rationales": [
+        "IPHS specifies twice-yearly comprehensive geriatric assessment, covering cognition, mobility, nutrition, vision, hearing and depressive symptoms. New concerns may need earlier assessment.",
+        "A two-year interval is less frequent than the service standard.",
+        "Registration assessment should be followed by regular review.",
+        "Three-yearly assessment would miss the planned semiannual checks."
+      ],
+      "src": "https://nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2022/04-SHC_HWC_UHWC_IPHS_Guidelines-2022.pdf#page=71"
+    },
+    {
+      "id": "NM10-024",
+      "d": "D",
+      "chapter": "Nursing-Research-and-Statistics",
+      "topic": "Sensitive child research consent safeguarding",
+      "stem": "A research team plans confidential interviews with adolescents about possible abuse by a parent. Requiring permission from that parent may endanger participants and distort reporting. What should the investigators arrange before recruitment under the ICMR ethical framework?",
+      "opts": [
+        "Ethics committee review of a possible parental consent waiver with a defined safeguarding mechanism.",
+        "Recruit with the school principal's approval in place of an ethics decision.",
+        "Seek no parental permission and leave the interview confidentiality arrangements to each researcher.",
+        "Obtain parental permission but conceal the nature of all interviews without reviewing safeguards."
+      ],
+      "rationales": [
+        "ICMR recognizes that sensitive studies about child abuse or neglect may justify an ethics-approved parental consent waiver. Suitable safeguards, age-appropriate assent and applicable legal protections must be specified before proceeding.",
+        "Institutional permission is not a substitute for ethics review of consent and protection.",
+        "A decision to omit parental consent requires formal review; protection cannot be improvised individually.",
+        "Concealing the purpose without ethics-reviewed safeguards does not resolve the risk or consent concerns."
+      ],
+      "src": "https://nirwoh.icmr.gov.in/wp-content/uploads/2023/10/ICMR_National_Ethical_Guidelines-2017_s_compressed_compressed.pdf#page=78"
+    },
+    {
+      "id": "NM10-025",
+      "d": "D",
+      "chapter": "Professional-Ethics-Law-and-Informatics",
+      "topic": "Deferred pediatric study consent refused prior data",
+      "stem": "An ethics-approved neonatal emergency study permits delayed parental consent when immediate consent cannot be obtained during life-saving care. After stabilization, the parent declines study participation. Under ICMR guidance, what should the research nurse do with previously obtained research data?",
+      "opts": [
+        "Do not use those data without the authorized adult's permission and stop further research procedures.",
+        "Keep the data because initial data collection was permitted by the ethics committee.",
+        "Use the data after removing identifiers without seeking any further permission.",
+        "Continue data collection until discharge, but omit the infant from the final analysis."
+      ],
+      "rationales": [
+        "Deferred consent must still be sought. ICMR states that if the parent refuses, the child should not remain in the research, no further research procedures or data collection should occur, and previously collected data must not be used without authorized permission. Ordinary clinical care continues.",
+        "Permission for emergency deferred consent does not eliminate the later decision.",
+        "Removing identifiers alone does not override the specific refusal and approved protocol requirements.",
+        "Continuing research after refusal is inconsistent with the child's and parent's protected decision."
+      ],
+      "src": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/National_Ethical_Guidelines_for_BioMedical_Research_Involving_Children_0.pdf#page=22"
+    },
+    {
+      "id": "NM10-026",
+      "d": "M",
+      "chapter": "Musculoskeletal-System",
+      "topic": "Immunocompromised septic arthritis muted findings",
+      "stem": "An immunocompromised adult develops an acutely swollen, painful knee and marked limitation of joint motion. The person appears relatively well and has no high fever. Which interpretation should the nurse communicate?",
+      "opts": [
+        "Serious joint infection remains possible despite a mild systemic presentation.",
+        "Inflammatory joint disease is established because the person looks well.",
+        "A septic joint typically requires both high fever and systemic toxicity to justify assessment.",
+        "A mild systemic presentation permits routine review without considering infection."
+      ],
+      "rationales": [
+        "ICMR notes that people with septic arthritis may not appear acutely ill, particularly when malnourished or immunocompromised. Local findings and risk factors warrant urgent clinical assessment.",
+        "Appearance alone cannot distinguish inflammatory from infectious arthritis.",
+        "High fever is not required for serious infection, especially when immune response is impaired.",
+        "Suspected septic arthritis can rapidly damage the joint and should not await routine review."
+      ],
+      "src": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1728474671_septic.pdf#page=1"
+    },
+    {
+      "id": "NM10-027",
+      "d": "E",
+      "chapter": "Community-Health-Nursing",
+      "topic": "RKSK peer group communication volunteer",
+      "stem": "An RKSK peer educator will be away from the village when the next group meeting is due. Which arrangement is suggested in the national facilitator's guide to keep adolescents informed?",
+      "opts": [
+        "Choose a group volunteer to communicate session dates and connect members to the educator.",
+        "Ask members to stop group communication until the educator returns.",
+        "Assign every group member a separate clinical referral duty.",
+        "Replace the peer group with a one-time public lecture."
+      ],
+      "rationales": [
+        "The facilitator guide suggests selecting a volunteer to communicate and coordinate in the educator's absence, including session dates and connecting adolescents to the educator when help is needed.",
+        "Waiting may disrupt continuity unnecessarily.",
+        "Clinical referral decisions should remain within appropriate roles; the volunteer's task is group coordination.",
+        "A single lecture does not provide the ongoing peer-group support envisaged."
+      ],
+      "src": "https://nhm.gov.in/images/pdf/programmes/RKSK/PE_Training_Manual/PE_Facilitator%27s_Guide.pdf#page=45"
+    },
+    {
+      "id": "NM10-028",
+      "d": "M",
+      "chapter": "Nutrition-and-Dietetics",
+      "topic": "TB undernutrition alone not preventive treatment indication",
+      "stem": "A nutrition clinic sees an undernourished adult in a food-insecure community. The person has no known TB contact or other established preventive-treatment indication. Which distinction should the nurse apply based on WHO's 2025 TB guidance?",
+      "opts": [
+        "Undernutrition can support screening and nutrition assistance but alone does not establish eligibility for preventive medicines.",
+        "Undernutrition alone establishes eligibility for a preventive TB drug course.",
+        "Food insecurity establishes active TB disease without further testing.",
+        "Nutrition assistance should be delayed until TB treatment eligibility is confirmed."
+      ],
+      "rationales": [
+        "WHO identifies undernutrition and food insecurity as risk factors supporting appropriate screening and nutrition/social support, but they alone are not indications for TB preventive treatment. Individual eligibility needs assessment.",
+        "Preventive treatment eligibility depends on established risk groups and assessment, not undernutrition alone.",
+        "Active disease requires appropriate clinical and diagnostic assessment.",
+        "Nutrition support addresses an important health need regardless of whether TB preventive treatment is indicated."
+      ],
+      "src": "https://tbksp.who.int/en/node/3180"
+    },
+    {
+      "id": "NM10-029",
+      "d": "M",
+      "chapter": "Mental-Health-Nursing",
+      "topic": "Suspected delirium tremens competing causes",
+      "stem": "A patient with a history of heavy alcohol use develops confusion and agitation while receiving treatment for a fall. The team suspects alcohol withdrawal delirium. Which additional nursing assessment should not be missed?",
+      "opts": [
+        "Escalate for evaluation of competing causes, including head injury and metabolic or hepatic problems.",
+        "Assume the fall is unrelated once alcohol withdrawal is suspected.",
+        "Limit assessment to the time since the last alcohol intake.",
+        "Treat the delirium as an isolated psychiatric diagnosis without a medical review."
+      ],
+      "rationales": [
+        "The ICMR workflow advises excluding head injury, hepatic encephalopathy, Wernicke encephalopathy and other causes of delirium. Withdrawal and another acute illness can coexist.",
+        "Clear risk from a fall makes injury assessment necessary even when withdrawal is plausible.",
+        "Alcohol history helps recognition but cannot exclude competing causes.",
+        "Delirium requires medical assessment; treatment of withdrawal does not make other urgent causes irrelevant."
+      ],
+      "src": "https://www.icmr.gov.in/icmrobject/uploads/Documents/1725444938_stw_manual_v1_stw_i.pdf#page=52"
+    },
+    {
+      "id": "NM10-030",
+      "d": "E",
+      "chapter": "Renal-and-Urinary-System",
+      "topic": "Dialysis sterile bloodline end handling",
+      "stem": "During hemodialysis connection, a trained nurse opens a new sterile bloodline using aseptic technique. Its sterile connector end has not touched any nonsterile surface. According to CDC's dialysis hub protocol, which handling principle applies to the bloodline end?",
+      "opts": [
+        "Maintain sterility; routine disinfection of the untouched sterile end is unnecessary.",
+        "Place it on a clean trolley surface before attaching.",
+        "Touch the connector tip with clean gloves to check its fit.",
+        "Use the same pad that cleaned the catheter hub to wipe the sterile end."
+      ],
+      "rationales": [
+        "The CDC protocol states that sterile bloodline ends do not require disinfection if their sterility has been maintained. The catheter hubs themselves still require proper antisepsis and drying.",
+        "A clean surface is not necessarily sterile and may contaminate the connector.",
+        "Clean gloves do not guarantee a sterile contact surface.",
+        "A pad used on the catheter hub may transfer material to the previously sterile connector."
+      ],
+      "src": "https://www.cdc.gov/dialysis-safety/media/pdfs/hemodialysis-central-venous-catheter-sth-protocol-p.pdf#page=2"
+    }
+  ]
+}
