@@ -1,0 +1,205 @@
+{
+  "status": "Non-scoring candidate checkpoint. Clinical-source and provisional active/held/master screen; final exact board, peer and independent calibration required.",
+  "candidates": [
+    {
+      "id": "NM10-111",
+      "d": "E",
+      "chapter": "Infection-Control-and-Microbiology",
+      "topic": "Laundry chute airflow",
+      "stem": "A nurse is learning about infection control in a hospital where sealed bags of soiled linen travel down laundry chutes. Why is the chute maintained under negative air pressure?",
+      "opts": [
+        "To reduce contaminated air moving between floors",
+        "To keep the linen warm during descent",
+        "To dry the bags before they reach the laundry",
+        "To increase air pressure in patient bedrooms"
+      ],
+      "rationales": [
+        "A moving laundry bag can push air through the chute. Negative pressure helps contain potentially contaminated air.",
+        "Temperature control is not the purpose of the pressure difference.",
+        "Linen is dried after washing, not in the chute.",
+        "The chute pressure controls airflow within the waste transport pathway, not patient-room pressure."
+      ],
+      "src": "https://www.cdc.gov/infection-control/hcp/environmental-control/laundry-bedding.html"
+    },
+    {
+      "id": "NM10-112",
+      "d": "E",
+      "chapter": "Nursing-Foundations",
+      "topic": "Wet contaminated mattress",
+      "stem": "After cleaning a vacated bed, the nurse discovers that fluid has penetrated a damaged cover and the mattress remains wet and stained. Which action is appropriate?",
+      "opts": [
+        "Remove the mattress from use for replacement.",
+        "Fit a new sheet over the mattress.",
+        "Cover the wet area with a waterproof pad.",
+        "Move the bed to the next patient after wiping the surface."
+      ],
+      "rationales": [
+        "A persistently wet or stained mattress may harbor organisms. It should be removed and replaced according to the facility's infection-control process.",
+        "A clean sheet does not prevent microorganisms from remaining within the mattress.",
+        "A pad conceals the problem but does not make the mattress clean.",
+        "Surface wiping cannot reliably clean contaminated material inside the mattress."
+      ],
+      "src": "https://www.cdc.gov/infection-control/media/pdfs/guideline-environmental-h.pdf#page=154"
+    },
+    {
+      "id": "NM10-113",
+      "d": "E",
+      "chapter": "Obstetric-and-Midwifery-Nursing",
+      "topic": "Birth companion antenatal documentation",
+      "stem": "During antenatal counselling, a woman identifies the person she would like to accompany her in labour. Under India's CEmONC training curriculum, what should the ANM document in the antenatal record?",
+      "opts": [
+        "The companion's name and contact details.",
+        "The companion's blood group and tetanus doses.",
+        "The companion's income and employment details.",
+        "The companion's preferred newborn feeding method."
+      ],
+      "rationales": [
+        "The name and contact information help the team coordinate birth companion counselling and admission arrangements.",
+        "The curriculum does not require these medical details for the routine companion record.",
+        "Employment details are not the requested birth-companion information.",
+        "Infant feeding decisions should involve the mother and care team; this is unrelated to recording the companion."
+      ],
+      "src": "https://nhm.gov.in/pdf/2024/Revised_CEmONC_Curriculum-2024-Part-2.pdf#page=168"
+    },
+    {
+      "id": "NM10-114",
+      "d": "M",
+      "chapter": "Nutrition-and-Dietetics",
+      "topic": "End oral supplementation after food intake recovered",
+      "stem": "A patient previously at risk of malnutrition has been taking prescribed oral nutritional supplements. The dietitian confirms that normal meals now provide adequate intake and the patient is maintaining recovery. What should the team consider?",
+      "opts": [
+        "Stopping oral nutritional support with continued appropriate review.",
+        "Maintaining the supplements until an arbitrary fixed course ends.",
+        "Replacing the supplements with tube feeding.",
+        "Reducing normal meals so the supplements remain the main source of nutrients."
+      ],
+      "rationales": [
+        "When regular food meets requirements, supplemental oral support may no longer be necessary. A planned review helps detect recurrence of poor intake.",
+        "The need for support depends on actual nutritional adequacy rather than an arbitrary duration.",
+        "Tube feeding is unnecessary when safe, adequate oral intake is established.",
+        "Normal meals are already sufficient; reducing them would reverse the goal of support."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg32/resources/nutrition-supportfor-adults-oral-nutrition-support-enteral-tube-feeding-and-parenteralnutrition-pdf-975383198917#page=26"
+    },
+    {
+      "id": "NM10-115",
+      "d": "D",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "topic": "Dietary B12 deficiency with major neurological risk",
+      "stem": "A patient with confirmed dietary vitamin B12 deficiency has new gait ataxia that is worsening rapidly. Earlier, the clinician considered tablets because the patient has no established malabsorption. Which plan should the nurse anticipate discussing urgently with the team?",
+      "opts": [
+        "Consider intramuscular B12 instead of oral replacement.",
+        "Continue the same oral plan until the first routine review.",
+        "Use dietary counselling alone while monitoring the gait.",
+        "Defer replacement until absorption testing is completed."
+      ],
+      "rationales": [
+        "Rapidly worsening neurological impairment is a reason to consider injections even when the cause is dietary. Clinical review and timely replacement help prevent further harm.",
+        "Routine follow-up is not sufficient when neurological function is worsening.",
+        "Dietary advice is important for the cause but is not adequate as the sole response to rapid deterioration.",
+        "Delaying indicated treatment can allow neurological injury to worsen."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng239/resources/vitamin-b12-deficiency-in-over-16s-diagnosis-and-management-pdf-66143904531397#page=21"
+    },
+    {
+      "id": "NM10-116",
+      "d": "M",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "topic": "Check actual dose at B12 followup",
+      "stem": "A patient returns for the first planned review of oral vitamin B12 replacement. Symptoms are still present. Before deciding whether the treatment has failed, what should the nurse establish from the medication history?",
+      "opts": [
+        "The actual prescribed and taken dose, and missed doses.",
+        "The pharmacy's brand preference.",
+        "Whether the patient takes all tablets with the largest meal.",
+        "Whether the original test report contains a printed reference interval."
+      ],
+      "rationales": [
+        "Checking dose and adherence helps distinguish inadequate intake of the medicine from insufficient response despite correct treatment. The clinician can then review other causes and options.",
+        "Brand preference does not show how much replacement the patient has received.",
+        "Meal timing may be discussed if relevant to the product, but it does not replace checking dose.",
+        "The old test interval may help interpret diagnosis but does not establish actual treatment use."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng239/resources/vitamin-b12-deficiency-in-over-16s-diagnosis-and-management-pdf-66143904531397#page=23"
+    },
+    {
+      "id": "NM10-117",
+      "d": "M",
+      "chapter": "Immunology-Allergy-and-Rheumatology",
+      "topic": "Urgent assessment of new inflammatory arthritis",
+      "stem": "An adult has new swollen joints with prolonged morning stiffness. The clinician suspects inflammatory arthritis other than rheumatoid arthritis, gout or acute calcium pyrophosphate arthritis. What referral should the nurse help arrange under NICE NG65?",
+      "opts": [
+        "Urgent rheumatology assessment for spondyloarthritis.",
+        "Routine physiotherapy review before specialist assessment.",
+        "Orthopedic review for elective joint replacement.",
+        "Routine allergy testing before specialist referral."
+      ],
+      "rationales": [
+        "NG65 recommends urgent rheumatology assessment in this situation because untreated inflammatory arthritis can cause lasting joint damage.",
+        "Exercise advice may support care but should not delay the diagnostic referral.",
+        "Replacement evaluation is not the initial pathway for new suspected inflammatory arthritis.",
+        "Allergy testing does not establish the suspected condition."
+      ],
+      "src": "https://www.nice.org.uk/guidance/NG65/chapter/Recommendations"
+    },
+    {
+      "id": "NM10-118",
+      "d": "D",
+      "chapter": "Infection-Control-and-Microbiology",
+      "topic": "Reassess empiric CDI treatment after negative testing",
+      "stem": "An inpatient was started on an antibiotic specifically for suspected C. difficile infection while stool tests were pending. The validated stool testing does not confirm C. difficile, and the patient is stable. Which action reflects antimicrobial stewardship?",
+      "opts": [
+        "Ask the clinical team to reconsider continuing the CDI-specific antibiotic and other causes.",
+        "Complete the planned CDI course solely because it was started.",
+        "Change to a second CDI antibiotic before reviewing the result.",
+        "Treat the negative test as confirmation of antibiotic resistance."
+      ],
+      "rationales": [
+        "When stool testing does not support the suspected diagnosis, NICE recommends considering stopping the specific antibiotic. Clinical reassessment must account for test limitations, symptoms and alternative causes.",
+        "Starting empiric therapy does not establish the final diagnosis.",
+        "Escalating to a different drug without reviewing the result is not supported.",
+        "A negative diagnostic result is not an antimicrobial susceptibility result."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng199/chapter/Recommendations"
+    },
+    {
+      "id": "NM10-119",
+      "d": "M",
+      "chapter": "Gastrointestinal-System",
+      "topic": "Review acid suppression after ICU recovery",
+      "stem": "A patient received acid suppression in critical care to prevent stress-related upper gastrointestinal bleeding. Now the patient is stable on a general ward, with no known ongoing indication. What should the nurse include in medication review?",
+      "opts": [
+        "Ask whether acid suppression is still needed.",
+        "Continue it indefinitely as part of every ICU discharge plan.",
+        "Replace it with an antibiotic until discharge.",
+        "Double the dose because stress-ulcer risk is higher outside intensive care."
+      ],
+      "rationales": [
+        "The need for stress-related acid suppression should be reviewed as the patient recovers from critical illness, taking into account any other reasons for treatment.",
+        "ICU prophylaxis does not automatically justify ongoing treatment.",
+        "An antibiotic is not a substitute for acid suppression.",
+        "There is no general indication to increase the dose on leaving critical care."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg141/chapter/Recommendations"
+    },
+    {
+      "id": "NM10-120",
+      "d": "M",
+      "chapter": "Immunology-Allergy-and-Rheumatology",
+      "topic": "Ultrasound after nondiagnostic peripheral films",
+      "stem": "An adult has suspected peripheral spondyloarthritis with painful finger joints and tendon attachment sites. Plain hand and foot radiographs have not established the diagnosis. Which imaging may the clinician consider to assess joint and tendon attachment involvement?",
+      "opts": [
+        "Ultrasound of the symptomatic structures.",
+        "Repeat chest radiographs for axial disease.",
+        "CT of the head to evaluate peripheral inflammation.",
+        "Bone density scanning as the primary inflammatory test."
+      ],
+      "rationales": [
+        "Ultrasound can help identify synovitis and inflammation at tendon or ligament attachment sites when plain films are inconclusive.",
+        "Chest radiographs do not assess the symptomatic peripheral structures.",
+        "Head CT is unrelated to the hand or tendon findings.",
+        "Bone density measurement evaluates bone mass, not the local inflammatory diagnosis."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng65/resources/spondyloarthritis-in-over-16s-diagnosis-and-management-pdf-1837575441349#page=12"
+    }
+  ]
+}
