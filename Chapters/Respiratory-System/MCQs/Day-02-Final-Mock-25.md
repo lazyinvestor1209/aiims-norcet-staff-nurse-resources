@@ -2,7 +2,7 @@
 
 [Day 2 Concepts](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/blob/main/Chapters/Respiratory-System/Concepts/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) · [Chapter](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/tree/main/Chapters/Respiratory-System) · [Previous Year Questions](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/tree/main/Chapters/Respiratory-System/Previous-Year-Questions) · [Revision](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/tree/main/Chapters/Respiratory-System/Revision)
 
-**25 unattempted original practice MCQs.** English stems/options, Roman Hinglish solutions. Ye official previous-year paper nahi hai. Mock mein concepts revisit hote hain, stems/scenarios naye hain. Pehle solve karo, phir answer dropdown kholo. Q9 aur Q11 ke pH values clinical consistency ke liye corrected hain, question IDs, options, keys aur scoring unchanged hain.
+**25 unattempted original practice MCQs.** English questions, options and explanations. This is not an official previous-year paper. The mock revisits concepts using new questions and scenarios. Try each question before opening its answer and explanation. The pH values in Q9 and Q11 were corrected for clinical consistency. Question IDs, options, keys and scoring are unchanged.
 
 [Research and reported Previous Year Question leads](Research-and-Paper-Leads.md)
 
@@ -19,13 +19,13 @@
 
 **Correct answer: B. Increased work of breathing**
 
-**Kyun sahi hai?** Inspiration ke time intercostal spaces andar kheenchna retractions kehlata hai. Patient ko normal se zyada effort lag raha ho sakta hai. RR, SpO2, consciousness aur respiratory effort saath assess karo.
+**Why the answer is correct:** During inspiration, inward movement of the spaces between the ribs is called retraction. It can mean the patient is using more effort than usual to breathe. Assess respiratory rate, oxygen saturation (SpO2), level of consciousness and breathing effort together.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Percussion chest ko tap karke note assess karna hai, inspection nahi.
-- **C.** Prominent retractions quiet adult breathing mein expected nahi hain.
-- **D.** Retractions se oxygenation normal prove nahi hoti.
+- **A.** Percussion means tapping the chest to assess the sound produced. It is not part of visual inspection.
+- **C.** Visible retractions are not expected during normal quiet breathing in an adult.
+- **D.** Retractions do not prove that oxygenation is normal.
 
 **Exam trick:** Retractions = effort.
 
@@ -52,13 +52,13 @@
 
 **Correct answer: A. Asymmetric expansion requiring further assessment**
 
-**Kyun sahi hai?** Palpation mein dono sides ki chest movement compare karte hain. Ek side less expansion ho toh pleural effusion, pneumothorax, pain ya doosri pathology possible hai. Ye finding further examination maangti hai, diagnosis alone confirm nahi karti.
+**Why the answer is correct:** During palpation, compare chest movement on both sides. Reduced expansion on one side may occur with pleural effusion, pneumothorax, pain or another condition. The finding needs further examination and does not establish a diagnosis on its own.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Asymmetry ko symptoms ignore karke normal assume nahi karna chahiye.
-- **C.** Palpation arterial oxygen pressure measure nahi karti.
-- **D.** Asthma is single sign se establish nahi hota.
+- **B.** Do not assume that asymmetry is normal while ignoring the patient's symptoms.
+- **C.** Palpation cannot measure arterial oxygen pressure.
+- **D.** This single sign cannot establish a diagnosis of asthma.
 
 **Exam trick:** Compare both sides.
 
@@ -85,13 +85,13 @@
 
 **Correct answer: A. Pleural effusion**
 
-**Kyun sahi hai?** Pleural space mein fluid collect ho toh voice vibrations chest wall tak kam pahunch sakti hain. Fluid percussion ko dull banata hai aur breath sounds diminish kar sakta hai. Combination pleural effusion support karta hai, confirm karne ke liye clinical assessment aur imaging chahiye.
+**Why the answer is correct:** Fluid collecting in the pleural space can reduce the voice vibrations that reach the chest wall. It also produces a dull percussion note and may reduce breath sounds. Together, these findings support pleural effusion. Clinical assessment and imaging are needed to confirm the cause.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Bronchospasm commonly wheeze aur prolonged expiration se associated hota hai.
-- **C.** Pleural air mein reduced fremitus ke saath hyperresonance ho sakti hai, dullness typical nahi.
-- **D.** Normally aerated lung mein expected resonance aur breath sounds hote hain.
+- **B.** Bronchospasm commonly causes wheezing and prolonged expiration.
+- **C.** Air in the pleural space may cause reduced fremitus with a hyperresonant percussion note. Dullness is not typical.
+- **D.** Normally aerated lung tissue has the expected resonance and breath sounds.
 
 **Exam trick:** Fluid = dull and decreased fremitus.
 
@@ -118,13 +118,13 @@
 
 **Correct answer: D. Consolidation**
 
-**Kyun sahi hai?** Patent bronchus ke saath consolidated lung tissue voice vibrations ko aerated lung se better transmit kar sakta hai. Increased fremitus aur dull percussion ek saath consolidation ko support karte hain, jaise pneumonia mein. Is finding ko clinical context aur imaging ke saath interpret karo.
+**Why the answer is correct:** When the bronchus remains open, consolidated lung tissue can transmit voice vibrations more strongly than normally aerated lung tissue. Increased fremitus with dull percussion supports consolidation, as in pneumonia. Interpret this finding alongside the clinical context and imaging.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Normal aerated lung generally resonant hota hai.
-- **B.** Pleural air sound transmission reduce kar sakti hai aur hyperresonance de sakti hai.
-- **C.** Diffuse bronchospasm alone localized dense tissue aur dullness explain nahi karta.
+- **A.** Normally aerated lung is generally resonant on percussion.
+- **B.** Air in the pleural space can reduce sound transmission and cause hyperresonance.
+- **C.** Diffuse bronchospasm alone does not explain localized dense lung tissue and dullness.
 
 **Exam trick:** Consolidation transmits vibration.
 
@@ -153,13 +153,13 @@ Third-party KGMU 2023 memory-based question tests increased tactile fremitus as 
 
 **Correct answer: A. Rhonchi**
 
-**Kyun sahi hai?** Rhonchi low-pitched continuous snoring-type sound hoti hai jo larger airways mein secretions ya narrowing se related ho sakti hai. Cough ke baad sound change ho sakti hai kyunki secretions move hoti hain.
+**Why the answer is correct:** Rhonchi are continuous, low-pitched sounds resembling snoring. They can be caused by secretions or narrowing in the larger airways. Coughing may change the sound because it moves the secretions.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Vesicular sound expected soft peripheral breath sound hai.
-- **C.** Pleural rub inflamed pleural surfaces ki grating sound hai, cough se usually clear nahi hoti.
-- **D.** Stridor harsh upper airway sound hai, low-pitched snoring ka usual explanation nahi.
+- **B.** Vesicular sounds are the normal soft sounds heard over the peripheral lungs.
+- **C.** A pleural friction rub is a grating sound from inflamed pleural surfaces. It does not usually clear after coughing.
+- **D.** Stridor is a harsh upper-airway sound, not the usual explanation for a low-pitched snoring sound.
 
 **Exam trick:** Snore + secretions = rhonchi.
 
@@ -184,13 +184,13 @@ Third-party KGMU 2023 memory-based question tests increased tactile fremitus as 
 
 **Correct answer: D. Assess airway and obtain urgent assistance**
 
-**Kyun sahi hai?** Neck par harsh inspiratory sound aur increasing effort upper airway obstruction ka warning ho sakta hai. Nurse turant airway, breathing aur oxygenation assess kare, emergency assistance bulaye aur local airway protocol follow kare.
+**Why the answer is correct:** A harsh inspiratory sound heard over the neck with increasing breathing effort can warn of upper-airway obstruction. Immediately assess airway, breathing and oxygenation, call for emergency assistance and follow the local airway protocol.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Sirf documentation se potentially critical airway problem address nahi hoti.
-- **B.** Percussion complete karne ke liye emergency airway assessment delay nahi karna hai.
-- **C.** Oral water aspiration risk badha sakta hai aur obstruction treat nahi karta.
+- **A.** Documentation alone does not address a potentially critical airway problem.
+- **B.** Do not delay emergency airway assessment to finish percussion.
+- **C.** Oral water may increase the risk of aspiration and does not treat airway obstruction.
 
 **Exam trick:** Stridor = airway priority.
 
@@ -217,13 +217,13 @@ Third-party KGMU 2023 memory-based question tests increased tactile fremitus as 
 
 **Correct answer: A. Inflamed pleural surfaces rubbing**
 
-**Kyun sahi hai?** Pleural layers inflamed ho jaayen toh respiration ke dauran unka rubbing grating sound produce kar sakta hai. Cough se ye sound normally clear nahi hoti. Pain aur respiratory findings saath assess karo.
+**Why the answer is correct:** Inflamed pleural layers may rub together during breathing and create a grating sound. Coughing normally does not clear it. Assess pain and other respiratory findings together.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Normal ventilation mein characteristic grating rub expected nahi hai.
-- **C.** Upper airway narrowing typically stridor produce karti hai.
-- **D.** Large bronchial secretions rhonchi produce kar sakti hain, jo cough se change ho sakti hain.
+- **B.** Normal ventilation does not produce this characteristic grating rub.
+- **C.** Upper airway narrowing typically produces stridor.
+- **D.** Secretions in the larger bronchi can cause rhonchi, which may change after coughing.
 
 **Exam trick:** Rub = pleura.
 
@@ -250,13 +250,13 @@ Third-party KGMU 2023 memory-based question tests increased tactile fremitus as 
 
 **Correct answer: D. Compare corresponding sites on both sides**
 
-**Kyun sahi hai?** Auscultation mein stethoscope bare skin par rakhkar comparable left aur right lung fields systematically listen karo. Isse regional differences pehchanne mein help milti hai.
+**Why the answer is correct:** Place the stethoscope directly on bare skin and listen systematically to matching areas of the left and right lungs. Comparing both sides helps the nurse recognize regional differences.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Trachea alone sunne se peripheral lung abnormalities miss ho sakti hain.
-- **B.** Symptomatic side only sunne se useful comparison miss hota hai.
-- **C.** Thick clothing sounds ko muffle kar sakti hai ya artifacts produce kar sakti hai.
+- **A.** Listening only over the trachea can miss abnormalities in the peripheral lungs.
+- **B.** Listening only to the symptomatic side prevents useful comparison with the other side.
+- **C.** Thick clothing can muffle sounds or create misleading noises.
 
 **Exam trick:** Side-to-side listen.
 
@@ -281,13 +281,13 @@ Third-party KGMU 2023 memory-based question tests increased tactile fremitus as 
 
 **Correct answer: A. Inadequate CO2 elimination**
 
-**Kyun sahi hai?** pH low aur PaCO2 high hain, jo respiratory acidosis ka pattern hai. Inadequate alveolar ventilation se CO2 accumulate ho sakti hai. Given bicarbonate 25 ke saath calculated pH approximately 7.25 hai. Patient ki ventilation aur underlying cause assess karo.
+**Why the answer is correct:** The pH is low and PaCO2 is high, which supports respiratory acidosis. Inadequate alveolar ventilation can cause carbon dioxide to accumulate. With the given bicarbonate level of 25 mEq/L, the calculated pH is approximately 7.25. Assess the patient's ventilation and underlying cause.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Primary bicarbonate excess usually pH raise karta hai.
-- **C.** Excess CO2 removal PaCO2 low karega, high nahi.
-- **D.** Primary bicarbonate loss mein bicarbonate reduced hota hai, yahan primary clue CO2 elevation hai.
+- **B.** A primary increase in bicarbonate usually raises pH.
+- **C.** Excess carbon dioxide removal lowers PaCO2 rather than raising it.
+- **D.** Primary bicarbonate loss would lower bicarbonate. Here, the key primary finding is elevated PaCO2.
 
 **Exam trick:** CO2 up, pH down.
 
@@ -316,13 +316,13 @@ Third-party KGMU 2023 memory-based question tests increased tactile fremitus as 
 
 **Correct answer: B. Excess carbon dioxide removal**
 
-**Kyun sahi hai?** PaCO2 29 mmHg low aur pH 7.47 high hai. Hyperventilation CO2 ko excess remove kar sakti hai, jis se carbonic acid component kam aur pH rise hota hai. Cause aur other ABG values assess karna important hai.
+**Why the answer is correct:** PaCO2 of 29 mmHg is low and the pH of 7.47 is high. Hyperventilation may remove too much carbon dioxide, reducing the carbonic acid component and raising the pH. Assess the cause and the other ABG values.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** CO2 retention normally pH ko lower karti hai.
-- **C.** Primary bicarbonate loss metabolic acidosis ki taraf le jaata hai.
-- **D.** SpO2 oxygen saturation ka estimate hai, acid-base mechanism alone explain nahi karta.
+- **A.** Carbon dioxide retention generally lowers pH.
+- **C.** Primary bicarbonate loss leads toward metabolic acidosis.
+- **D.** SpO2 estimates oxygen saturation. It does not explain the acid-base mechanism on its own.
 
 **Exam trick:** Fast breaths may lower CO2.
 
@@ -349,13 +349,13 @@ Third-party KGMU 2023 memory-based question tests increased tactile fremitus as 
 
 **Correct answer: A. Metabolic component with reduced bicarbonate**
 
-**Kyun sahi hai?** pH low aur HCO3 14 mEq/L low hain, isliye primary metabolic acidosis support hoti hai. PaCO2 30 mmHg ka fall respiratory compensation ke saath consistent hai. Formula se calculated pH approximately 7.29 hai.
+**Why the answer is correct:** The pH is low and bicarbonate is reduced to 14 mEq/L, supporting primary metabolic acidosis. The fall in PaCO2 to 30 mmHg is consistent with respiratory compensation. The calculated pH is approximately 7.29.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Metabolic alkalosis mein primary bicarbonate high hota hai.
-- **C.** Isolated respiratory alkalosis se pH high expected hai, yahan acidemia hai.
-- **D.** Primary respiratory acidosis mein PaCO2 elevated hota hai, yahan low hai.
+- **B.** Primary metabolic alkalosis usually involves raised bicarbonate.
+- **C.** An isolated respiratory alkalosis would be expected to raise pH. This patient has acidemia.
+- **D.** Primary respiratory acidosis raises PaCO2, whereas it is low here.
 
 **Exam trick:** pH and bicarbonate low.
 
@@ -384,13 +384,13 @@ Third-party KGMU 2023 memory-based question tests increased tactile fremitus as 
 
 **Correct answer: A. Excess bicarbonate**
 
-**Kyun sahi hai?** pH 7.52 aur bicarbonate 34 high hain. Ye primary metabolic alkalosis ko support karta hai. PaCO2 ko compensation aur clinical context ke saath interpret karo, isolated normal-range CO2 se mixed disorder rule out nahi hota.
+**Why the answer is correct:** The pH of 7.52 and bicarbonate of 34 are both high, supporting primary metabolic alkalosis. Interpret PaCO2 in relation to expected compensation and the clinical context. A PaCO2 in the usual range does not by itself rule out a mixed disorder.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** Low bicarbonate pH ko reduce karne ki direction mein act karta hai.
-- **C.** Excess CO2 primary respiratory acidosis cause kar sakti hai, alkalemia nahi.
-- **D.** Low arterial oxygen alone primary acid-base disorder classify nahi karti.
+- **B.** Low bicarbonate tends to lower pH.
+- **C.** Excess carbon dioxide can cause primary respiratory acidosis, not alkalemia.
+- **D.** Low arterial oxygen alone cannot classify the primary acid-base disorder.
 
 **Exam trick:** Base high, pH high.
 
@@ -417,13 +417,13 @@ Third-party KGMU 2023 memory-based question tests increased tactile fremitus as 
 
 **Correct answer: A. Respiratory rate and estimated oxygen saturation**
 
-**Kyun sahi hai?** Bedside RR observe karke count kar sakte hain aur pulse oximeter se SpO2 estimate milta hai. Dono routine noninvasive assessment hain. Poor perfusion, movement aur device limitations reading ko affect kar sakti hain.
+**Why the answer is correct:** At the bedside, the nurse can count respiratory rate by observation and estimate oxygen saturation (SpO2) using a pulse oximeter. Both are routine noninvasive assessments. Poor perfusion, movement and device limitations can affect the reading.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **B.** FEV1 aur FVC spirometry se milte hain, pulse oximeter se nahi.
-- **C.** Arterial PaO2 routine pulse oximetry se directly measure nahi hota aur HCO3 blood test se aata hai.
-- **D.** Arterial PaCO2 aur pH ke liye ABG jaise sampling-based test chahiye.
+- **B.** FEV1 and FVC are obtained by spirometry, not by pulse oximetry.
+- **C.** Routine pulse oximetry does not directly measure arterial PaO2, and bicarbonate is obtained through blood testing.
+- **D.** Arterial PaCO2 and pH require a sample-based test, such as an arterial blood gas test.
 
 **Exam trick:** Count + probe, no artery.
 
@@ -450,13 +450,13 @@ Third-party KGMU 2023 memory-based question tests increased tactile fremitus as 
 
 **Correct answer: D. Patient P**
 
-**Kyun sahi hai?** Patient P ka FEV1/FVC = 1.1 ÷ 2.5 × 100 = 44%. Patient Q ka = 2.4 ÷ 3.0 × 100 = 80%. P ka ratio lower hai. Ratio alone diagnosis nahi, test quality aur reference limit bhi matter karte hain.
+**Why the answer is correct:** Patient P's FEV1/FVC is 1.1 ÷ 2.5 × 100 = 44%. Patient Q's ratio is 2.4 ÷ 3.0 × 100 = 80%. P has the lower ratio. The ratio alone does not establish a diagnosis. Test quality and reference limits also matter.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Q ka 80% ratio P ke 44% se higher hai.
-- **B.** Dono volumes diye hain, calculation possible hai.
-- **C.** 44% aur 80% equal nahi hain.
+- **A.** Q's ratio of 80% is higher than P's ratio of 44%.
+- **B.** Both volumes are provided, so the ratio can be calculated.
+- **C.** The ratios of 44% and 80% are not equal.
 
 **Exam trick:** Divide first second by full forced volume.
 
@@ -483,13 +483,13 @@ Third-party KGMU 2023 memory-based question tests increased tactile fremitus as 
 
 **Correct answer: B. Forced exhalation excludes air remaining after maximal expiration**
 
-**Kyun sahi hai?** FVC maximal inspiration ke baad forced exhalation mein expelled volume hai. Maximal expiration ke baad bhi RV lungs mein bachi rehti hai. Simple spirometry is residual air ko directly measure nahi kar sakti.
+**Why the answer is correct:** FVC is the volume expelled during a forced exhalation after maximal inspiration. Residual volume remains in the lungs even after maximal expiration. Simple spirometry cannot directly measure this remaining air.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** FVC gas concentration nahi, exhaled volume measure karta hai.
-- **C.** Healthy lungs mein bhi residual volume nonzero hota hai.
-- **D.** FVC pulmonary function measurement hai, arterial blood gas nahi.
+- **A.** FVC measures exhaled volume, not oxygen concentration.
+- **C.** Even healthy lungs retain a residual volume of air.
+- **D.** FVC is a measurement of lung function, not an arterial blood gas.
 
 **Exam trick:** RV cannot be breathed out.
 
@@ -516,13 +516,13 @@ Third-party KGMU 2023 memory-based question tests increased tactile fremitus as 
 
 **Correct answer: C. FVC may be underestimated and manoeuvre needs quality review**
 
-**Kyun sahi hai?** Agar patient expiration jaldi stop kare toh recorded FVC actual forced capacity se kam ho sakti hai. Test ki acceptability aur repeatability review karo. FEV1 usable ho sakta hai agar first second acceptable ho, lekin FVC ko automatically valid assume mat karo.
+**Why the answer is correct:** If the patient stops expiration too early, the recorded FVC may be less than the actual forced capacity. Review whether the test meets acceptability and repeatability criteria. FEV1 may still be usable if the first second is acceptable, but do not automatically assume that FVC is valid.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Spirometry arterial pH measure nahi karti.
-- **B.** Incomplete exhalation se low FVC aa sakta hai, restriction confirm nahi hoti.
-- **D.** Residual volume basic spirometry se directly measure nahi hota.
+- **A.** Spirometry does not measure arterial pH.
+- **B.** Incomplete exhalation may produce a low FVC and does not establish restriction.
+- **D.** Basic spirometry cannot directly measure residual volume.
 
 **Exam trick:** Quality before interpretation.
 
@@ -549,13 +549,13 @@ Third-party KGMU 2023 memory-based question tests increased tactile fremitus as 
 
 **Correct answer: D. They measure different aspects of oxygenation**
 
-**Kyun sahi hai?** SpO2 hemoglobin oxygen saturation ka estimated percentage hai. PaO2 dissolved oxygen ka arterial partial pressure hai jo mmHg mein measure hota hai. Dono related hain, lekin identical scale ya fixed linear relation nahi.
+**Why the answer is correct:** SpO2 is the estimated percentage of hemoglobin saturated with oxygen. PaO2 is the partial pressure of dissolved oxygen in arterial blood, measured in mmHg. They are related, but they do not use the same scale or have a fixed linear relationship.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Dono oxygenation parameters hain, CO2 directly measure nahi karte.
-- **B.** Dono lung volume measurements nahi hain.
-- **C.** Percent aur mmHg ki numerical values har patient mein equal nahi hoti.
+- **A.** Both are oxygenation measurements. Neither directly measures carbon dioxide.
+- **B.** Neither is a lung volume measurement.
+- **C.** A percentage and a pressure in mmHg do not have identical numerical values in every patient.
 
 **Exam trick:** Percent versus pressure.
 
@@ -582,13 +582,13 @@ Third-party KGMU 2023 memory-based question tests increased tactile fremitus as 
 
 **Correct answer: D. Within a commonly taught adult ETCO2 range**
 
-**Kyun sahi hai?** Stable adult mein ETCO2 ka common teaching interval 35–45 mmHg hai. 40 is range mein hai. Capnography exhaled gas ke end-expiratory CO2 ko measure karti hai. Perfusion, ventilation aur dead space arterial-to-end-tidal gradient ko affect karte hain.
+**Why the answer is correct:** The commonly taught adult ETCO2 range during stable breathing is 35–45 mmHg, so 40 mmHg falls within it. Capnography measures carbon dioxide at the end of expiration. Perfusion, ventilation and dead space affect the difference between arterial and end-tidal carbon dioxide.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** ETCO2 mmHg mein hai, SpO2 percentage nahi.
-- **B.** Capnography pH directly measure nahi karti.
-- **C.** ETCO2 aur arterial PaCO2 hamesha identical nahi hote.
+- **A.** ETCO2 is measured in mmHg and is not the SpO2 percentage.
+- **B.** Capnography does not directly measure pH.
+- **C.** ETCO2 and arterial PaCO2 are not always identical.
 
 **Exam trick:** ETCO2 range, not exact PaCO2.
 
@@ -615,13 +615,13 @@ Third-party KGMU 2023 memory-based question tests increased tactile fremitus as 
 
 **Correct answer: C. Pleural fluid obtained as ordered**
 
-**Kyun sahi hai?** Suspected pleural infection mein affected pleural space se clinician-directed sample lab analysis ke liye useful hai. Fluid pH, glucose, microbiology aur other findings diagnosis aur management guide kar sakte hain. Nurse correct labeling aur prompt transport ensure kare.
+**Why the answer is correct:** For suspected pleural infection, a clinician-directed sample from the affected pleural space is useful for laboratory analysis. Fluid pH, glucose, microbiology and other findings can guide diagnosis and management. The nurse should ensure correct labeling and prompt transport.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Spirometry graph airflow/volume information deta hai, pleural microbiology nahi.
-- **B.** Saliva pleural fluid ka representative specimen nahi hai.
-- **D.** Exhaled air volume se pleural infection directly assess nahi hota.
+- **A.** A spirometry graph gives information about airflow and volume, not pleural microbiology.
+- **B.** Saliva is not a representative specimen of pleural fluid.
+- **D.** Exhaled air volume does not directly assess infection in the pleural space.
 
 **Exam trick:** Sample affected compartment.
 
@@ -648,13 +648,13 @@ Third-party KGMU 2023 memory-based question tests increased tactile fremitus as 
 
 **Correct answer: C. Ventilation-perfusion imaging**
 
-**Kyun sahi hai?** V/Q imaging regional ventilation aur pulmonary perfusion assess karti hai. Perfusion component se lung regions mein blood flow ka pattern pata chalta hai. Bronchial lumen ka direct visual examination bronchoscopy ka role hai.
+**Why the answer is correct:** Ventilation-perfusion (V/Q) imaging assesses regional ventilation and pulmonary perfusion. Its perfusion component shows blood-flow patterns in the lung regions. Bronchoscopy instead directly visualizes the inside of the bronchi.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Sputum cytology specimen ke cells assess karti hai, regional blood flow nahi.
-- **B.** Auscultation breath sounds assess karti hai, perfusion image nahi deti.
-- **D.** Bronchoscopy airway lumen visualize karti hai, regional perfusion mapping nahi.
+- **A.** Sputum cytology examines cells in a specimen, not regional blood flow.
+- **B.** Auscultation assesses breath sounds and cannot produce a perfusion image.
+- **D.** Bronchoscopy visualizes the airway lumen rather than mapping regional perfusion.
 
 **Exam trick:** Perfusion = blood flow.
 
@@ -681,13 +681,13 @@ Third-party KGMU 2023 memory-based question tests increased tactile fremitus as 
 
 **Correct answer: C. Urgent ABC assessment and escalation**
 
-**Kyun sahi hai?** Invasive lung procedure ke baad new severe dyspnea aur falling saturation acute complication jaise pneumothorax, bleeding ya re-expansion pulmonary edema ka clue ho sakte hain. ABC assess karo, urgent help bulao aur appropriate emergency support protocol follow karo. Cause confirm hone ka wait karke care delay mat karo.
+**Why the answer is correct:** New severe breathlessness and falling saturation after an invasive lung procedure may indicate an acute complication such as pneumothorax, bleeding or re-expansion pulmonary edema. Assess airway, breathing and circulation, call for urgent help and follow the appropriate emergency support protocol. Do not delay care while waiting for confirmation of the cause.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** New severe respiratory distress routine recovery assume nahi karna chahiye.
-- **B.** Oral fluids respiratory compromise treat nahi karte aur aspiration risk ho sakta hai.
-- **D.** Routine rounds tak wait karna dangerous deterioration delay kar sakta hai.
+- **A.** New severe respiratory distress should not be assumed to be normal recovery.
+- **B.** Oral fluids do not treat respiratory compromise and may pose an aspiration risk.
+- **D.** Waiting for routine rounds may delay care during dangerous deterioration.
 
 **Exam trick:** New postprocedure distress = emergency.
 
@@ -714,13 +714,13 @@ Third-party KGMU 2023 memory-based question tests increased tactile fremitus as 
 
 **Correct answer: C. Assess breathing immediately and escalate as indicated**
 
-**Kyun sahi hai?** Breathlessness ki wajah se sentence complete na kar pana significant respiratory distress ka warning hai. Patient ki airway, respiratory effort, oxygenation aur consciousness promptly assess karo aur severity ke according emergency help lo.
+**Why the answer is correct:** Inability to finish a sentence because of breathlessness is a warning of significant respiratory distress. Promptly assess the airway, breathing effort, oxygenation and consciousness, and seek emergency help according to the severity.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Documentation important hai lekin immediate breathing assessment se pehle nahi.
-- **B.** Height measure karna acute distress ki priority nahi hai.
-- **D.** Lengthy interview urgent care delay kar sakta hai.
+- **A.** Documentation is important but must not come before immediate breathing assessment.
+- **B.** Measuring height is not a priority during acute distress.
+- **D.** A lengthy routine interview can delay urgent care.
 
 **Exam trick:** Breathing before paperwork.
 
@@ -747,13 +747,13 @@ Third-party KGMU 2023 memory-based question tests increased tactile fremitus as 
 
 **Correct answer: D. Accessory muscle use and retractions**
 
-**Kyun sahi hai?** RR 30/min adult rest mein elevated hai. Accessory muscle use aur retractions observe karne se breathing effort ka additional clue milta hai. SpO2, chest movement, mental status aur patient ki condition saath assess karo.
+**Why the answer is correct:** A resting adult respiratory rate of 30 breaths per minute is elevated. Accessory muscle use and retractions provide additional clues about breathing effort. Assess SpO2, chest movement, mental status and the patient's overall condition together.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Hair colour respiratory effort ka measure nahi hai.
-- **B.** Hand dominance respiratory work assess nahi karti.
-- **C.** Shoe size breathing effort ki clinically relevant finding nahi hai.
+- **A.** Hair color does not measure breathing effort.
+- **B.** Hand dominance does not indicate the work of breathing.
+- **C.** Shoe size is not clinically relevant to breathing effort.
 
 **Exam trick:** Rate plus effort.
 
@@ -780,13 +780,13 @@ Third-party KGMU 2023 memory-based question tests increased tactile fremitus as 
 
 **Correct answer: C. Normal-range pH with abnormal CO2 and HCO3 requires further interpretation**
 
-**Kyun sahi hai?** pH 7.38 usual range mein hai, lekin PaCO2 52 aur HCO3 30 elevated hain. Chronic respiratory acidosis with renal compensation possible hai, par timing, expected compensation aur clinical context assess karna zaroori hai. Normal pH se normal ABG prove nahi hota.
+**Why the answer is correct:** A pH of 7.38 is within the usual range, but PaCO2 of 52 and bicarbonate of 30 are elevated. Chronic respiratory acidosis with renal compensation is possible. Assess timing, expected compensation and the clinical context. A normal-range pH does not prove that the ABG is normal.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Definite metabolic acidosis ke liye primary bicarbonate reduction expected hai, yahan bicarbonate high hai.
-- **B.** Isolated respiratory alkalosis mein primary PaCO2 low hota hai, yahan elevated hai.
-- **D.** PaCO2 aur bicarbonate usual reference intervals se bahar hain.
+- **A.** Definite metabolic acidosis would involve a primary fall in bicarbonate, which is high here.
+- **B.** Isolated respiratory alkalosis would involve low PaCO2, which is elevated here.
+- **D.** PaCO2 and bicarbonate are outside their usual reference ranges.
 
 **Exam trick:** Normal pH does not guarantee normal ABG.
 
@@ -813,13 +813,13 @@ Third-party KGMU 2023 memory-based question tests increased tactile fremitus as 
 
 **Correct answer: D. Combine findings with breathing assessment and report concerning changes**
 
-**Kyun sahi hai?** Unilateral dullness fluid, consolidation ya doosri pathology ka clue ho sakti hai. Low SpO2 ke saath respiratory effort, ABC, breath sounds aur measurement reliability assess karo. Clinical deterioration mein appropriate oxygen support aur urgent escalation local protocol ke according karo.
+**Why the answer is correct:** Unilateral dullness can be a clue to fluid, consolidation or another condition. With low SpO2, assess breathing effort, airway, breathing and circulation, breath sounds and the reliability of the measurement. If the patient is deteriorating, provide appropriate oxygen support and escalate urgently according to the local protocol.
 
-**Baaki options kyun galat hain?**
+**Why the other options are incorrect:**
 
-- **A.** Dullness alone ek specific diagnosis establish nahi karti.
-- **B.** Culture later cause assess karne mein help kar sakti hai, immediate respiratory assessment replace nahi karti.
-- **C.** Low saturation potentially important finding hai, ignore nahi karna chahiye.
+- **A.** Dullness alone cannot establish a specific diagnosis.
+- **B.** Culture may help determine the cause later but does not replace immediate respiratory assessment.
+- **C.** Low oxygen saturation may be an important finding and should not be ignored.
 
 **Exam trick:** Combine clues, do not anchor.
 
@@ -837,7 +837,7 @@ Third-party KGMU 2023 memory-based question tests increased tactile fremitus as 
 
 [Day 2 Concepts](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/blob/main/Chapters/Respiratory-System/Concepts/Day-02-Complete-Respiratory-Assessment-Diagnostics.md) · [Chapter](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/tree/main/Chapters/Respiratory-System) · [Previous Year Questions](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/tree/main/Chapters/Respiratory-System/Previous-Year-Questions) · [Revision](https://github.com/priyankaverma12-RN12/aiims-norcet-staff-nurse-resources/tree/main/Chapters/Respiratory-System/Revision)
 
-**Score:** Correct / 25 × 100 = percentage. Pehle mock independently solve karo; phir mistakes revise karo.
+**Score:** Correct / 25 × 100 = percentage. Complete the mock independently first. Then review your mistakes.
 
 ## ▶️ Practice video coverage and audit notes
 
