@@ -1,0 +1,205 @@
+{
+  "status": "Non-scoring candidate checkpoint; exact final board and independent review pending",
+  "candidates": [
+    {
+      "id": "NM10-071",
+      "d": "M",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
+      "topic": "Short versus long-term symptom recurrence after stopping HRT",
+      "stem": "A woman decides with her clinician to stop menopausal systemic HRT. She is weighing a gradual taper against stopping immediately. Which explanation is consistent with NICE NG23?",
+      "opts": [
+        "Gradual reduction may limit short-term symptom recurrence, but longer-term symptoms do not differ.",
+        "Gradual reduction prevents all future menopausal symptoms.",
+        "Immediate discontinuation provides superior long-term symptom control.",
+        "Tapering HRT is always necessary to prevent a dangerous withdrawal syndrome."
+      ],
+      "rationales": [
+        "The guideline supports offering a choice. Gradual reduction may reduce recurrence in the short term, but the long-term symptom outcome is not different.",
+        "Menopausal symptoms can recur even after gradual reduction.",
+        "Evidence does not establish superior long-term symptom control from stopping abruptly.",
+        "The choice is individualized; gradual stopping is not a universal safety requirement for systemic HRT."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng23/resources/menopause-diagnosis-andmanagement-pdf-1837330217413#page=46"
+    },
+    {
+      "id": "NM10-072",
+      "d": "D",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
+      "topic": "Negative pregnancy test after miscarriage but persistent clinical symptoms",
+      "stem": "Three weeks after medical management of miscarriage, a woman's home urine pregnancy test is negative. She reports persistent heavy vaginal bleeding and pelvic pain despite the negative result. What should the nurse arrange under NICE NG126?",
+      "opts": [
+        "Prompt clinical reassessment for further investigation or treatment as indicated.",
+        "Routine discharge from follow-up because the pregnancy test is negative.",
+        "Repeat the home pregnancy test in another three weeks before assessing symptoms.",
+        "Treat the symptoms as expected recovery without additional clinical review."
+      ],
+      "rationales": [
+        "A negative pregnancy test does not rule out complications when heavy bleeding, pelvic pain or fever persist. Arrange prompt reassessment and urgent escalation if clinically unstable.",
+        "A negative result alone is insufficient to discharge someone with concerning persistent symptoms.",
+        "Waiting for repeat testing can delay identification of a complication.",
+        "Persistent heavy bleeding and pain are not findings to dismiss without examination."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng126/resources/ectopic-pregnancy-and-miscarriage-diagnosis-and-initial-management-pdf-66141662244037#page=31"
+    },
+    {
+      "id": "NM10-073",
+      "d": "M",
+      "chapter": "Infection-Control-and-Microbiology",
+      "topic": "Facility validation of outsourced cleaning SOPs",
+      "stem": "A hospital contracts an external company to carry out environmental cleaning. The company supplies its own procedures, including disinfectant selection and cleaning sequence. What governance step is essential before the hospital adopts those procedures?",
+      "opts": [
+        "Validate the contractor's procedures against the facility's cleaning policy, or provide the facility procedures.",
+        "Allow the contractor to implement its procedures without review if the product labels are available.",
+        "Replace the hospital's infection-control policy with the contractor's standard manual.",
+        "Approve the procedures solely because the company has a general cleaning certificate."
+      ],
+      "rationales": [
+        "CDC recommends providing facility-specific procedures to contractors or at least validating contractor procedures against the facility policy. This supports consistent infection prevention across staff arrangements.",
+        "Available product labels are necessary, but they do not establish that the whole cleaning process fits the clinical setting.",
+        "A contractor's generic manual should not automatically replace hospital-specific requirements.",
+        "General certification does not prove the actual procedures meet the facility's infection-control needs."
+      ],
+      "src": "https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/programs.html"
+    },
+    {
+      "id": "NM10-074",
+      "d": "E",
+      "chapter": "Nursing-Foundations",
+      "topic": "Environmental cleaning personnel trained for high-risk clinical areas",
+      "stem": "An environmental cleaning worker trained only for general offices is assigned to clean an operating room. Which safeguard should the nurse in charge request?",
+      "opts": [
+        "Ensure the worker receives specific operating-room cleaning training before assigning those duties.",
+        "Provide the standard office cleaning checklist without additional instruction.",
+        "Assign the worker to the theatre if a colleague is available by telephone.",
+        "Assume training for nonclinical areas is sufficient for this high-risk area."
+      ],
+      "rationales": [
+        "CDC emphasizes that staff should perform only duties for which they are trained. Specialized high-risk areas require specific procedures, PPE and cleaning competence.",
+        "Office cleaning procedures may not address surgical infection risks.",
+        "Telephone availability alone does not establish required competency.",
+        "Clinical operating rooms have distinct contamination-control requirements."
+      ],
+      "src": "https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/programs.html"
+    },
+    {
+      "id": "NM10-075",
+      "d": "E",
+      "chapter": "Child-Health-Nursing",
+      "topic": "Expected gradually improving cough duration after pediatric pneumonia",
+      "stem": "A child was discharged three weeks ago after community-acquired pneumonia. Fever and breathing difficulty have resolved, the child is active, and the cough is steadily improving. What recovery information is consistent with NICE?",
+      "opts": [
+        "A gradually improving cough may persist for up to four weeks after discharge.",
+        "Cough must resolve within one day of starting antibiotics.",
+        "A persistent cough at any point always means antibiotic treatment failed.",
+        "Normal activity cannot return until coughing has completely stopped."
+      ],
+      "rationales": [
+        "NICE describes a cough that can gradually improve over up to four weeks after discharge in a child who is otherwise well. Worsening symptoms, recurrent fever or breathing difficulty require reassessment.",
+        "Fever and respiratory distress usually improve earlier, but cough often lasts longer.",
+        "Cough alone during otherwise steady recovery does not automatically indicate antibiotic failure.",
+        "A child may regain normal activity before all cough resolves."
+      ],
+      "src": "https://www.nice.org.uk/guidance/qs110/chapter/Quality-statement-4-Information-about-community-acquired-pneumonia"
+    },
+    {
+      "id": "NM10-076",
+      "d": "M",
+      "chapter": "Respiratory-System",
+      "topic": "Recovery monitoring in nonhypercapnic nonacidotic respiratory failure",
+      "stem": "An adult recovering from a COPD exacerbation had respiratory failure without hypercapnia or acidosis on arterial blood gas assessment. The patient is clinically improving, and the team is reviewing routine recovery observations. Which monitoring method does NICE NG115 identify for this specific group?",
+      "opts": [
+        "Pulse oximetry alongside clinical assessment.",
+        "Daily spirometry as the primary recovery measurement.",
+        "Continuous invasive arterial pressure solely to assess oxygenation.",
+        "Repeat chest radiographs at every routine review."
+      ],
+      "rationales": [
+        "NICE identifies pulse oximetry for monitoring recovery in people with non-hypercapnic, non-acidotic respiratory failure. Clinical change may require additional blood gas assessment.",
+        "Daily PEF or FEV1 monitoring is not routinely recommended for recovery because measurement variability can exceed changes.",
+        "Arterial pressure is not a direct measure of oxygen saturation.",
+        "Chest imaging is guided by clinical indications, rather than repeated routinely at every recovery assessment."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng115/chapter/Recommendations"
+    },
+    {
+      "id": "NM10-077",
+      "d": "M",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "topic": "Family genotype screening after pediatric SCD diagnosis",
+      "stem": "A child has a confirmed diagnosis of sickle-cell disease. The nurse is planning family counseling in a primary health-care setting. Under WHO's 2026 pediatric sickle-cell guidance, whose hemoglobin genotype should family screening aim to establish?",
+      "opts": [
+        "Both parents and siblings.",
+        "The mother only, because inheritance is exclusively maternal.",
+        "Siblings only if symptoms are already present.",
+        "Only the affected child's genotype, because relatives cannot benefit from information."
+      ],
+      "rationales": [
+        "WHO recommends family screening to determine the hemoglobin genotype of both parents and siblings after a child's diagnosis. This can help identify affected relatives or carriers and provide informed counseling.",
+        "Sickle-cell disease is inherited through hemoglobin variants from both biological parents, not solely from the mother.",
+        "A sibling's genotype can be relevant even without symptoms, for example in carrier identification.",
+        "Family information can support early diagnosis, prevention and informed reproductive decisions."
+      ],
+      "src": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622572/"
+    },
+    {
+      "id": "NM10-078",
+      "d": "E",
+      "chapter": "Endocrine-System",
+      "topic": "IFCC HbA1c measurement standardization",
+      "stem": "A diabetes clinic is reviewing laboratory methods to make HbA1c measurements comparable to recognized clinical standards. Which calibration convention is specifically mentioned in NICE NG28?",
+      "opts": [
+        "International Federation of Clinical Chemistry standardization.",
+        "The international normalized ratio scale for clotting.",
+        "WHO body mass index categories.",
+        "The Glasgow Coma Scale measurement system."
+      ],
+      "rationales": [
+        "NICE recommends using HbA1c methods calibrated according to IFCC standardization, supporting comparable reporting of glycated hemoglobin.",
+        "INR standardizes prothrombin time, not HbA1c measurements.",
+        "BMI categories assess body weight relative to height and are not a laboratory calibration method.",
+        "The Glasgow Coma Scale assesses consciousness, not glycation."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng28/chapter/Blood-glucose-management"
+    },
+    {
+      "id": "NM10-079",
+      "d": "D",
+      "chapter": "Pharmacology",
+      "topic": "Statin muscle symptom CK assessment confounding exercise",
+      "stem": "An adult taking a statin has persistent muscle discomfort and is scheduled for creatine kinase measurement. The patient completed intense exercise just before arriving. There are no red-flag symptoms such as dark urine or severe weakness. Which issue should the nurse discuss with the prescriber when arranging the sample?",
+      "opts": [
+        "Recent strenuous exercise can raise CK and affect interpretation; agree appropriate sampling timing.",
+        "Exercise has no effect on CK because the enzyme measures liver injury only.",
+        "A CK result obtained immediately after exertion is specific for statin toxicity.",
+        "Cancel CK assessment because muscle symptoms during statin treatment never require monitoring."
+      ],
+      "rationales": [
+        "SPS advises CK measurement with persistent muscle symptoms but not after strenuous exercise or another cause of CK elevation. Inform the prescriber and arrange appropriate assessment without delaying urgent care if concerning symptoms occur.",
+        "CK can rise after skeletal muscle activity or injury; it is not a liver-specific test.",
+        "Exercise and other muscle injuries can increase CK, so the result is not uniquely specific for a medication effect.",
+        "Persistent unexplained muscle symptoms during statin use warrant clinical review and may require CK testing."
+      ],
+      "src": "https://sps.nhs.uk/monitorings/statins-monitoring/"
+    },
+    {
+      "id": "NM10-080",
+      "d": "M",
+      "chapter": "Professional-Ethics-Law-and-Informatics",
+      "topic": "Patient preference to take notes or record consultation",
+      "stem": "A competent adult finds it difficult to remember complex treatment explanations and asks about making notes or recording a consultation for personal review. Which patient-experience approach is supported by NICE CG138, subject to local confidentiality arrangements?",
+      "opts": [
+        "Discuss whether the patient wishes to take notes or record the consultation and agree suitable support.",
+        "Assume a spoken explanation is sufficient if the patient appears attentive.",
+        "Permit only relatives to record because patients should not keep their own notes.",
+        "Discourage all note-taking so that the medical record remains the single source of information."
+      ],
+      "rationales": [
+        "The guideline supports asking patients about notes or audio recording of consultations. Discuss an appropriate method that respects the patient, other people's privacy and local arrangements.",
+        "Appearances do not establish that someone can retain all the information.",
+        "A patient's own preference and consent should guide support; involving family is optional.",
+        "Personal notes can help the patient understand and remember information without replacing the clinical record."
+      ],
+      "src": "https://www.nice.org.uk/guidance/cg138/evidence/full-guideline-185142637#page=30"
+    }
+  ]
+}
