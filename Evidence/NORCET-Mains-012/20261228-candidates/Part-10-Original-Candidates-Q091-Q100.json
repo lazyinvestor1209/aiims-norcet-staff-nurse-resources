@@ -1,0 +1,283 @@
+{
+  "status": "Candidate only — non-learner, no active scoring or publication.",
+  "part": "Part 10, Q091–Q100, Section 3 second ten",
+  "count": 10,
+  "difficulty": {
+    "E": 4,
+    "M": 4,
+    "D": 2
+  },
+  "cumulative": {
+    "items": 100,
+    "E": 40,
+    "M": 40,
+    "D": 20,
+    "optionRationales": 400
+  },
+  "target": {
+    "questions": 160,
+    "E": 64,
+    "M": 64,
+    "D": 32,
+    "sections": 4,
+    "sectionQuestions": 40,
+    "sectionTarget": {
+      "E": 16,
+      "M": 16,
+      "D": 8
+    },
+    "minutesPerSection": 45,
+    "marking": "+1/-1/3/0",
+    "content": "Nursing only; no GK, Aptitude, or SSC."
+  },
+  "prior": {
+    "head": "a96706b8f08519ef67e77f39f5c570083061b89e",
+    "part01Blob": "d98d64dcd40da2606b378e2f6d775601dccabb16",
+    "part02Blob": "437da13c99bbb60a679288707d79e46a25485f97",
+    "part03Blob": "5657e93b6cdb9bbc8e937d8c7b8107d784c6e626",
+    "part04Blob": "4aba9edb15e485ee20d85809f3e204fb91975770",
+    "part05Blob": "07abc736ad7ed571ebe11061832ccb1a4663fc8c",
+    "part06Blob": "ee6b3cedc1c7fd44085a1de89a2dad679ebe6545",
+    "part07Blob": "2b0c0653a8d0530202a171edc0c0088c373549fa",
+    "part08Blob": "5a0be7257448187f29b35bbdf75bf74d0bc11f07",
+    "part09Blob": "dfafc674ad9d02c329d64bc8eebb510493c0dc9c"
+  },
+  "finalAssembly": "Section3 first20 remain immutable key-first Evidence, with final section quota 16E16M8D and 10 correct in each letter (4E4M2D per key) on completion. Preserve Section1 and Section2 manifests; final whole-paper gate before any score.",
+  "sourceBoard": {
+    "main": "5d0e3107af0a5e25599ada04aadde03c1bd2258b",
+    "base": "bcffaabf9ee8e3e316cc3e47379262367bfe8a25",
+    "baseKeyedOccurrences": 49241,
+    "baseExportSha256": "f02022f1be53d1d52062bce3b31672a568458efb2c92913a66f94ea3d72fd797",
+    "exactDelta": {
+      "source": "Current main compare, #834 exact four files: 20 CP, 20 Hypothermia, two non-scoring release review files; canonical parser returned 40 keyed contributions",
+      "deltaExportSha256": "6eec97bfc098e42bea77bc1402432adc74d65fef1454ea9700d4d5a3b4247ce8",
+      "hypothermia": "3ddd99b646f539f1f7b6b303bc81e95401a87a44",
+      "cerebralPalsy": "59cf067e26787813309c10eec25ee672380854ab"
+    },
+    "screenedOccurrences": 49301,
+    "caveat": "Exact canonical parser keyed occurrences including active, archived, Evidence and Drafts duplicates; not unique live total.",
+    "postScreenedMainDelta": "Current comparison through f1ef6316: #841 20 Eye/Ear topical medication questions active exact bank cf12dea5416152ce2af2449e2508a9d0a1afa71a, review d1a03ab7f4a32f8b9dd2e5dcf98d49ff1e55b2a0, canonical parser 20 keyed and zero rejected; prior #838/#840 SSC/social and #839 policy gate do not change nursing questions. Four repaired Respiratory objectives screened as current peers. #843 Mains001 and Psychology01 history-safe difficulty versions, no new learning objectives; parent independently verified exact160 +120 stems/options/keys/IDs/explanations unchanged."
+  },
+  "sourceVerification": {
+    "references": "Official NICE PDFs NG225 p35, NG219 visual p1, NG194 p20, NG226 p11, NG117 visual p1, NG196 visual p2, NG126 p22, NG155 p11, NG158 p19, NG202 p28."
+  },
+  "screening": {
+    "active": "49,301 keyed occurrences from current active/archive/Evidence/Drafts base plus deltas, #843 unchanged objectives. Active preliminary/targeted excluded MS diet and B12 for MS fatigue, waking limb tingling, AF episode interval monitoring, OA diagnosis imaging, endometriosis normal ultrasound, essential tremor thyroid assessment, pessary removal interval, initial UI cystoscopy, and prior clear vs complex preoperative multichannel cystometry. Exact final draft nearest5 and replacements nearest8 plus targeted concept queries reviewed.",
+    "comparisonNotes": [
+      "Q091 early ward orientation/how to get support after immediate safety/observation secured, distinct from self-harm emergency assessment or aftercare timing.",
+      "Q092 annual serum urate review after target, distinct from testing during flare, titration or target selection.",
+      "Q093 routine 6–8 week developmental check social smile and fix/follow, distinct from later developmental screening.",
+      "Q094 walking aid for symptomatic lower limb OA, distinct from assessing a usual aid during mobility test or manual therapy alongside exercise.",
+      "Q095 culture resistant but symptoms already improving, distinct from resistant UTI symptomatic nonresponse, repeat sputum for nonresponse and treatment duration.",
+      "Q096 known AF with uncontrolled symptoms referral within4wk, distinct anticoagulation risk follow-up and diagnostic rhythm monitoring.",
+      "Q097 no progesterone as adjunct in pregnancy unknown location, distinct from hCG thresholds or treatment of confirmed threatened miscarriage.",
+      "Q098 ISI to assess tinnitus-related sleep disturbance and plan, distinct from tinnitus imaging, personal impact VAS, audiologic investigations and hearing amplification.",
+      "Q099 eCrCl 20 vs10 confirmed DVT anticoagulant selection, distinct from renal clearance calculation or prophylaxis drug restrictions.",
+      "Q100 NG202 confirmed OHS inpatient response-based postacute NIV reassessment, distinct from ATS suspected OHS discharge on NIV pending sleep study, postoperative acute NIV and diagnostic PaCO2."
+    ],
+    "held": "Independent urgent_mock_navigation exact688f44e00d3bd667ce5690014074538f66c4dc99 all10 PASS against 4,102 retained/current/peer rows including IPF candidate20, #84420, Resp4, prior90 and intra100. Q100 confirmed OHS post-stabilization hypercapnia response distinct from acute COPD support selection and ATS suspected OHS discharge. Prior9 exact unchanged and clear.",
+    "clinical": "Independent release_verify exact688f44e00d3bd667ce5690014074538f66c4dc99 final clinical/source/calibration PASS 4E4M2D, 40 rationales. Q98 ISI appropriate for sleep-related tinnitus impact, Q99 established renal CrCl Cockcroft-Gault 20 vs10, Q100 true D response-based OHS dual pathway NG202 2.5.5/6. All keys clear. Candidate-only."
+  },
+  "items": [
+    {
+      "id": "NM12-091",
+      "d": "E",
+      "chapter": "Mental-Health-Nursing",
+      "topic": "Ward orientation and access to support after self-harm",
+      "stem": "A patient who has received urgent physical treatment after self-harm moves to an unfamiliar clinical area for ongoing assessment. The immediate safety and observation plan is already in place. Which additional action should the admitting nurse take early?",
+      "opts": [
+        "Help the patient become familiar with the care area and explain how to obtain staff support.",
+        "Wait until the patient has completed the full psychosocial assessment before explaining where to seek support.",
+        "Explain the ward routine exclusively to accompanying relatives rather than the patient.",
+        "Give a written copy of the discharge plan instead of orienting the patient to the current area."
+      ],
+      "rationales": [
+        "An unfamiliar environment can add to distress. Early orientation and clear instructions for obtaining support help the patient feel safer and know how to ask for assistance; ongoing observation remains in place.",
+        "Orientation does not need to wait for completion of the formal assessment.",
+        "Relatives may be involved appropriately, but the patient also needs understandable information about support.",
+        "Discharge information serves a different purpose and does not replace current ward orientation."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng225/resources/selfharm-assessment-management-and-preventing-recurrence-pdf-66143837346757#page=35"
+    },
+    {
+      "id": "NM12-092",
+      "d": "E",
+      "chapter": "Musculoskeletal-System",
+      "topic": "Ongoing urate monitoring after treatment target reached",
+      "stem": "A person with gout is continuing prescribed urate-lowering therapy. The serum urate target has been achieved and the patient currently has no flares. What monitoring plan should the nurse discuss with the clinical team under NICE NG219?",
+      "opts": [
+        "Consider annual serum urate monitoring, with earlier review if clinical circumstances change.",
+        "End all serum urate monitoring unless the patient experiences another acute flare.",
+        "Maintain monthly titration blood tests permanently regardless of stability.",
+        "Replace serum urate monitoring with annual joint radiographs."
+      ],
+      "rationales": [
+        "Annual urate checks can identify a rise before symptoms return and provide a chance to review adherence and clinical changes. The clinician may order checks sooner if needed.",
+        "Future flares are not the only reason to check urate; flare prevention is a major goal.",
+        "Monthly checks are used during dose titration toward the target. Stable ongoing treatment does not necessarily require monthly testing.",
+        "Radiographs do not measure blood urate and cannot replace the biochemical monitoring plan."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng219/resources/visual-summary-1-longterm-management-of-gout-with-ults-pdf-11080523917#page=1"
+    },
+    {
+      "id": "NM12-093",
+      "d": "E",
+      "chapter": "Neonatal-Nursing",
+      "topic": "Social and visual assessment at routine 6–8 week review",
+      "stem": "At a planned health review for a well 7-week-old baby, the nurse prepares the routine developmental part of the assessment. Which pair of observations specifically belongs at the 6–8 week review under NICE NG194?",
+      "opts": [
+        "Social smiling and visual fixation and following.",
+        "Independent sitting and reaching across the body's midline.",
+        "Transfer of a toy from one hand to another and standing with support.",
+        "Walking without support and using several understandable words."
+      ],
+      "rationales": [
+        "At 6–8 weeks the clinician checks the baby's social smiling and ability to fix gaze on something and follow it visually. Concerns require further assessment rather than a diagnosis from one observation.",
+        "Independent sitting and more coordinated reaching develop later in infancy.",
+        "Hand-to-hand object transfer and supported standing are later abilities.",
+        "Unaided walking and meaningful words belong much later in development."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng194/resources/postnatal-care-pdf-66142082148037#page=20"
+    },
+    {
+      "id": "NM12-094",
+      "d": "E",
+      "chapter": "Musculoskeletal-System",
+      "topic": "Mobility aid for lower-limb osteoarthritis",
+      "stem": "A patient with symptomatic knee osteoarthritis has begun an appropriate exercise programme but is finding walking to the local shop difficult. A physiotherapist has confirmed that a walking aid can be used safely. Which supportive measure is consistent with NICE NG226?",
+      "opts": [
+        "Consider a suitable walking stick or other individually assessed walking aid.",
+        "Replace walking and exercise with routine passive electrotherapy.",
+        "Use a standing support only while resting, rather than an aid during walking.",
+        "Avoid offering a walking aid because mobility support is limited to patients after joint replacement."
+      ],
+      "rationales": [
+        "A suitable walking aid may reduce the load on painful lower-limb joints and improve daily mobility. Correct fitting and safe technique should be taught, while continuing appropriate activity.",
+        "Routine electrotherapy is not recommended as an osteoarthritis treatment, and exercise remains important.",
+        "The patient's specific problem occurs while walking; a correctly selected walking aid addresses it directly.",
+        "The use of walking aids is not restricted to postoperative patients."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng226/resources/osteoarthritis-in-over-16s-diagnosis-andmanagement-pdf-66143839026373#page=11"
+    },
+    {
+      "id": "NM12-095",
+      "d": "M",
+      "chapter": "Respiratory-System",
+      "topic": "Culture resistance while bronchiectasis exacerbation improves",
+      "stem": "An adult with non-cystic-fibrosis bronchiectasis starts empirical antibiotic treatment for an acute exacerbation. Sputum culture later reports resistance to the prescribed antibiotic, but symptoms have already improved substantially and there are no red flags. Under NICE NG117, which action should the nurse anticipate?",
+      "opts": [
+        "Arrange prescriber review of the culture and clinical response; do not automatically switch solely because the result shows resistance when symptoms are improving.",
+        "Arrange immediate change to the broadest available antibiotic despite ongoing clinical improvement.",
+        "Stop antibiotic treatment immediately on receipt of the result without discussing the planned course.",
+        "Ignore the culture result completely because an improvement rules out the need for prescriber review."
+      ],
+      "rationales": [
+        "Culture and the clinical response are considered together. NICE recommends reviewing treatment and changing according to susceptibility when resistant organisms are found and symptoms are not improving. A clinician determines the course and gives safety-net advice.",
+        "Broader treatment may add harms and is not automatically indicated when the patient is already improving.",
+        "Stopping treatment without a prescribing review may lead to inadequate treatment.",
+        "The result should still be reviewed and documented. Deterioration or lack of improvement needs reassessment."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng117/resources/visual-summary-pdf-6606081325#page=1"
+    },
+    {
+      "id": "NM12-096",
+      "d": "M",
+      "chapter": "Cardiovascular-System",
+      "topic": "Timely specialist referral for AF symptoms despite treatment",
+      "stem": "A patient with known atrial fibrillation continues to experience troublesome recurrent palpitations despite prescribed treatment. The patient is haemodynamically stable without acute red flags, and the existing treatment has not controlled symptoms. Which referral plan reflects NICE NG196?",
+      "opts": [
+        "Arrange prompt specialist referral within four weeks, with earlier urgent assessment if the condition worsens.",
+        "Continue the current plan unchanged until the next routine annual appointment.",
+        "Wait at least six months to establish that all symptoms are persistent before referral.",
+        "Refer only if the patient develops a new stroke risk factor or a change in anticoagulation eligibility."
+      ],
+      "rationales": [
+        "Failure to control symptoms can warrant specialist assessment at any stage. The four-week referral recommendation supports timely reassessment of the rhythm or rate-control plan; acute deterioration requires faster care.",
+        "Annual review is too delayed for symptoms that remain uncontrolled.",
+        "A fixed six-month waiting period is not the recommendation for inadequate symptom control.",
+        "Stroke risk and symptom control are separate considerations; stable anticoagulation eligibility does not remove the need to address troublesome symptoms."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng196/resources/algorithms-for-atrial-fibrillation-diagnosis-and-management-pdf-9082104877#page=2"
+    },
+    {
+      "id": "NM12-097",
+      "d": "M",
+      "chapter": "Gynecological-and-Reproductive-Nursing",
+      "topic": "Limits of serum progesterone in pregnancy of unknown location",
+      "stem": "A clinically stable woman has a pregnancy of unknown location on ultrasound. The early pregnancy team is arranging serial serum hCG measurements and further assessment. A colleague suggests adding serum progesterone to diagnose whether the pregnancy is viable and intrauterine or ectopic. Which response is appropriate under NICE NG126?",
+      "opts": [
+        "Serum progesterone should not be used as this diagnostic adjunct; continue the clinical, serial hCG and ultrasound pathway with urgent return advice.",
+        "A single high progesterone value proves intrauterine location and removes the need for further ultrasound.",
+        "A low progesterone value proves ectopic pregnancy and permits treatment without clinical review.",
+        "Use paired progesterone measurements instead of the planned serial hCG assessment."
+      ],
+      "rationales": [
+        "The guideline does not recommend serum progesterone as a diagnostic adjunct to distinguish viable intrauterine pregnancy from ectopic pregnancy when using serial hCG in pregnancy of unknown location. Symptoms and follow-up imaging remain essential.",
+        "A high result cannot prove the pregnancy location. It would be unsafe to end follow-up on that basis.",
+        "A low result does not prove an ectopic pregnancy or establish that a particular treatment is safe.",
+        "Progesterone measurements do not replace the recommended serial hCG pathway. New or worsening symptoms need urgent assessment irrespective of laboratory values."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng126/resources/ectopic-pregnancy-and-miscarriage-diagnosis-and-initial-management-pdf-66141662244037#page=22"
+    },
+    {
+      "id": "NM12-098",
+      "d": "M",
+      "chapter": "Eye-and-ENT-Nursing",
+      "topic": "Using sleep assessment to inform tinnitus management",
+      "stem": "A patient receiving follow-up for tinnitus reports that the sound repeatedly prevents falling asleep and causes daytime tiredness. Hearing has already been assessed. The nurse wants to measure this particular impact and discuss the findings with the patient. What assessment is most appropriate under NICE NG155?",
+      "opts": [
+        "Consider an Insomnia Severity Index questionnaire and use the results to discuss the sleep-related management plan.",
+        "Repeat pure-tone threshold testing as the primary measure of the sleep problem.",
+        "Use a falls-risk questionnaire to quantify tinnitus-related insomnia.",
+        "Measure the tinnitus pitch alone and use the pitch value to decide the severity of sleep disturbance."
+      ],
+      "rationales": [
+        "The Insomnia Severity Index is a tool for assessing insomnia and its impact. NICE recommends considering a sleep questionnaire when tinnitus affects sleep, discussing the result and incorporating it into a suitable management plan.",
+        "Pure-tone testing evaluates hearing thresholds, not the person's pattern or consequences of sleep disruption.",
+        "A falls-risk assessment may be useful for a different concern but does not specifically assess insomnia.",
+        "The frequency of the perceived tinnitus sound does not establish its effect on sleep. The person's reported experience needs assessment."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng155/resources/tinnitus-assessment-and-management-pdf-66141841962949#page=11"
+    },
+    {
+      "id": "NM12-099",
+      "d": "D",
+      "chapter": "Hematology-and-Blood-Disorders",
+      "topic": "Renal function and treatment pathway for acute proximal DVT",
+      "stem": "Two adults are newly diagnosed with proximal DVT. Both have established renal impairment, and Cockcroft–Gault estimated creatinine clearance is 20 mL/min for patient 1 and 10 mL/min for patient 2. Neither has active cancer or an additional identified contraindication. Under NICE NG158, which statement about clinician-directed initial anticoagulation is correct?",
+      "opts": [
+        "Apixaban may be an option for patient 1 with renal cautions; patient 2 requires a renal-failure pathway such as monitored UFH rather than apixaban.",
+        "Dabigatran following initial heparin is appropriate for both because their creatinine clearance is above 5 mL/min.",
+        "Apixaban is routinely appropriate for both when the same standard dose is used.",
+        "Neither can receive any form of anticoagulation because creatinine clearance is below 30 mL/min."
+      ],
+      "rationales": [
+        "NICE lists apixaban among options for confirmed proximal DVT or PE with creatinine clearance from 15 to 50, with medicine-specific renal cautions and monitoring. Below 15, pathways include UFH, LMWH or heparin with a vitamin K antagonist. The specialist selects and monitors the actual regimen.",
+        "Dabigatran in this pathway requires creatinine clearance of at least 30; neither patient meets that condition.",
+        "The second patient's renal function is below the range in which NICE lists apixaban as an option. Giving the same routine regimen despite differing renal function may be unsafe.",
+        "Renal impairment changes drug selection and monitoring, but anticoagulation options remain available. Renal failure does not by itself rule out all treatment."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng158/resources/venous-thromboembolic-diseases-diagnosis-management-and-thrombophilia-testing-pdf-66141847001797#page=19"
+    },
+    {
+      "id": "NM12-100",
+      "d": "D",
+      "chapter": "Respiratory-System",
+      "topic": "Response-based non-invasive ventilation after acute obesity hypoventilation failure",
+      "stem": "Two adults with obesity hypoventilation syndrome have received non-invasive ventilation (NIV) for acute ventilatory failure. Both are now clinically stable. Patient 1 still has persistent hypercapnia on reassessment. Patient 2 has resolved hypercapnia and the respiratory team considers a monitored trial of withdrawing NIV. Under NICE NG202, which management pathways should the nurse anticipate?",
+      "opts": [
+        "Continue and further optimise NIV for patient 1; consider monitored NIV withdrawal for patient 2 with respiratory polygraphy and possible CPAP trial if frequent obstructive apnoea with minimal hypoventilation is found.",
+        "Withdraw NIV for patient 1 because hypercapnia confirms chronic adaptation; continue NIV indefinitely for patient 2 without reassessment.",
+        "Change both directly to CPAP irrespective of ongoing hypercapnia or the pattern of sleep-related breathing.",
+        "Continue the same NIV settings in both patients until discharge without considering repeat assessment or adjustments."
+      ],
+      "rationales": [
+        "Persistent hypercapnia can require continued, optimised NIV. When acute hypercapnia has resolved, the specialist team can consider stopping NIV under monitoring. Polygraphy helps identify persistent obstruction or hypoventilation, and frequent obstruction with minimal hypoventilation may support a supervised CPAP trial.",
+        "Persistent hypercapnia calls for assessment and possibly further optimisation, not automatic withdrawal. Resolved hypercapnia allows consideration of a monitored change.",
+        "CPAP is not an automatic substitute for NIV in persistent ventilatory failure. The patient's response and sleep-breathing pattern guide the next treatment.",
+        "NIV management must be reviewed according to clinical response and gas exchange; the same approach is not necessarily suitable for both."
+      ],
+      "src": "https://www.nice.org.uk/guidance/ng202/resources/obstructive-sleep-apnoeahypopnoea-syndrome-and-obesity-hypoventilation-syndrome-in-over-16s-pdf-66143711375557#page=28"
+    }
+  ]
+}
