@@ -1,0 +1,90 @@
+{
+  "status": "non-scoring replacement candidates only; previous four objectives held as duplicates/overlap. Independent active+keyed held and peer preliminary objective screen found no equivalent.",
+  "claim": 8134250113,
+  "questions": [
+    {
+      "id": "CH-M06-20261228-025",
+      "status": "non-scoring replacement, original held duplicate retained as evidence",
+      "difficulty": "Difficult",
+      "objective": "first urine after unexplained hypoglycemic event metabolic testing",
+      "key": "A",
+      "stem": "A child without a known cause of severe hypoglycemia has received urgent glucose treatment. The clinician has requested a metabolic evaluation, and the blood sample has already been collected. Which urine sample should the nurse prioritize under the RCH hypoglycemia guideline?",
+      "options": [
+        "The first urine passed after the hypoglycemic event, collected as directed without delaying treatment",
+        "A routine sterile urine sample obtained several days after glucose has remained normal",
+        "Only a clean-catch sample from a later outpatient appointment because emergency urine is unusable",
+        "A urine sample obtained after temporarily withholding the next necessary glucose treatment"
+      ],
+      "rationales": [
+        "RCH identifies the first urine after the hypoglycemic event as part of the evaluation and states that it need not be sterile. Coordinate the required tests with the laboratory and do not delay correction of hypoglycemia.",
+        "Delaying until normal glucose has been maintained for days may lose information related to the episode.",
+        "A sterile or clean-catch sample is not a requirement for this particular metabolic evaluation. Clinical needs and local specimen instructions still apply.",
+        "Withholding necessary glucose can be dangerous. Specimen collection should support evaluation without compromising treatment."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/hypoglycaemia_guideline/"
+    },
+    {
+      "id": "CH-M06-20261228-026",
+      "status": "non-scoring replacement, original held duplicate retained as evidence",
+      "difficulty": "Medium",
+      "objective": "low-glucose ORS unsuitable rapid oral hypoglycemia correction",
+      "key": "B",
+      "stem": "An alert child with documented hypoglycemia is able to swallow safely. The clinician approves rapid oral carbohydrate treatment. Which assessment of a standard oral rehydration solution is appropriate?",
+      "options": [
+        "It can reliably replace the prescribed rapid glucose treatment because it contains some sugar",
+        "It is not suitable as the rapid hypoglycemia treatment because its glucose content is too low",
+        "It is the preferred option whenever vomiting has occurred, regardless of glucose concentration",
+        "It prevents recurrent hypoglycemia without requiring follow-up food or glucose assessment"
+      ],
+      "rationales": [
+        "Some glucose is present in ORS, but the formulation is intended for rehydration and does not provide the recommended rapid carbohydrate treatment.",
+        "RCH identifies ORS and some low-glucose hydration products as unsuitable for correcting hypoglycemia. Give the approved fast-acting carbohydrate, reassess glucose and follow the clinical plan.",
+        "Vomiting and tolerance matter, but a low-glucose hydration drink does not become a suitable rapid treatment because the child vomited.",
+        "After correcting hypoglycemia, follow-up carbohydrate or glucose-containing fluids and monitoring may still be needed to prevent recurrence."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/hypoglycaemia_guideline/"
+    },
+    {
+      "id": "CH-M06-20261228-029",
+      "status": "non-scoring replacement, original held duplicate retained as evidence",
+      "difficulty": "Difficult",
+      "objective": "croup longer observation post adrenaline limited access overnight recurrence",
+      "key": "A",
+      "stem": "A child with croup received nebulized adrenaline. Three hours later the child is comfortable and stridor-free at rest. However, the family lives far from emergency care, and the child has already presented with stridor twice during this illness. Which discharge-related action is appropriate under the RCH guideline?",
+      "options": [
+        "Ask the clinical team to consider a longer observation period before discharge given recurrence and limited access to care",
+        "Discharge immediately because completing three hours always resolves the disposition decision",
+        "Arrange discharge solely on the basis of the latest oxygen saturation",
+        "Repeat nebulized adrenaline automatically despite the absence of stridor at rest"
+      ],
+      "rationales": [
+        "RCH specifies at least three hours of observation after adrenaline and advises considering longer observation when there is limited access to care or repeated stridor during the same illness. The responsible team decides safe disposition and gives return precautions.",
+        "The minimum observation period does not automatically establish that discharge is suitable in a higher-risk situation.",
+        "Oxygen saturation alone does not predict recurrence or determine whether a family can obtain urgent review.",
+        "Repeat medicine is based on clinical indications. Automatic treatment is not required solely because the family lives far away."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Croup_laryngotracheobronchitis/"
+    },
+    {
+      "id": "CH-M06-20261228-031",
+      "status": "non-scoring replacement, original held duplicate retained as evidence",
+      "difficulty": "Easy",
+      "objective": "mild croup barking cough no stridor steroid not routinely required RCH",
+      "key": "C",
+      "stem": "A child with mild croup has a barking cough but has never had stridor during this illness. Breathing is comfortable, there are no concerning features and the family has ready access to medical review. What treatment principle is specified in the RCH guideline?",
+      "options": [
+        "Nebulized adrenaline is routinely required because the cough is barking",
+        "Start systemic steroids for every child with barking cough regardless of symptoms",
+        "Barking cough alone without a history of stridor does not require routine steroid treatment under this guideline",
+        "Arrange airway intervention to prevent the possibility of stridor"
+      ],
+      "rationales": [
+        "Adrenaline is used for particular levels of airway obstruction, not routinely for an otherwise comfortable child with barking cough alone.",
+        "The RCH guideline differentiates children with barking cough alone from those who have stridor or additional risk factors.",
+        "RCH states that children with barking cough alone and no stridor history do not require steroids. The clinician provides appropriate supportive care, return precautions and review if symptoms worsen.",
+        "Invasive airway management is reserved for severe or threatened obstruction, not an otherwise comfortable child in this situation."
+      ],
+      "source": "https://www.rch.org.au/clinicalguide/guideline_index/Croup_laryngotracheobronchitis/"
+    }
+  ]
+}
