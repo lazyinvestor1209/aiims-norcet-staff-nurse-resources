@@ -1357,7 +1357,7 @@ def verify_exam_switcher(browser):
             assert page.locator(".exam-family-count[data-family=nursing]").inner_text().replace(",","")==str(expected)+" questions"
             selector=page.get_by_role("combobox",name="Switch exam")
             assert selector.bounding_box()["width"] >= (90 if width<600 else 135),"Exam selector is too narrow"
-            for name in ("Open Nursing","View exam workspace"):
+            for name in ("Open Nursing","Open SSC"):
                 action=page.get_by_role("link",name=__import__("re").compile("^"+name))
                 expect(action).to_be_visible()
                 assert action.bounding_box()["height"] >= 40

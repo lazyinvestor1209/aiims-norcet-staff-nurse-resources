@@ -2,6 +2,9 @@ const assert=require('node:assert/strict');
 const S=require('./ssc-catalog.js');
 const empty={schema:1,exam:'ssc',chapters:[],questions:[],mocks:[],questionCount:0};
 assert.equal(S.validate(empty).questionCount,0);
+const reviewed=S.validate(require('./ssc-catalog.json'));
+assert.equal(reviewed.questionCount,20);assert.equal(reviewed.chapters.length,1);assert.equal(reviewed.mocks.length,0);
+for(const q of reviewed.questions){assert.equal(q.optionRationales.length,4);assert.equal(q.optionRationales.every(x=>typeof x==='string'&&x.trim().length>0),true);assert.equal(q.rationale.includes(String.fromCharCode(65+q.answer)+'. Correct.'),true)}
 for(const p of S.profiles){
  const chapters=p.subjects.map(id=>({id,name:id,subject:id,topics:[{id:'fixture',name:'Test fixture'}]}));
  let pos=0;const questions=p.counts.flatMap((n,i)=>Array.from({length:n},()=>{const j=pos++;return {id:'ssc:q-'+j,chapterId:p.subjects[i],topicId:'fixture',text:'Synthetic fixture only '+j,difficulty:j<Math.round(p.questions*.4)?'easy':j<2*Math.round(p.questions*.4)?'medium':'difficult',options:['a','b','c','d'],answer:0,rationale:'Test fixture only',reviewed:true,source:{kind:'original',reference:'synthetic fixture'},examProfiles:[p.id]}}));
