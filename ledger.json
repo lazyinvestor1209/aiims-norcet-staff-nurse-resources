@@ -103,6 +103,35 @@
       "status": "published",
       "stems": [],
       "topic": "Blood flow through the heart"
+    },
+    "reel-test-2026-12-28": {
+      "asset_sha256": {
+        "cover.jpg": "599a31b53f4ef0fdfeeed8bb82cba058872d230a92fa108e65331ae7a940d5ba",
+        "reel.mp4": "491268295b94ec550f294c8ec70167413d01caaca4475a8c8fcb9ce8f79539d1"
+      },
+      "caption": "NORCET-style nursing MCQ \u2022 Easy | Infection Control\n\nWhich medicine can raise candidiasis risk? The correct answer is D: antibacterial antibiotics. Antibiotics can disturb the body's normal bacterial balance, allowing Candida yeast to grow excessively. Do not stop prescribed antibiotics without clinical advice.\n\nSave this reel and share with a study friend. Follow @sarkaripe.nursing for more. Free nursing practice: sarkaripe.pages.dev (link in bio).\nSource: CDC candidiasis risk factors. Original exam-pattern practice, not an official PYQ.\n#NORCET #StaffNurse #NursingOfficer #SarkariPeNursing",
+      "content_mode": "reel_test",
+      "evidence": [
+        {
+          "difficulty": "Easy",
+          "links": [
+            "https://www.cdc.gov/candidiasis/risk-factors/"
+          ],
+          "path": "Chapters/Infection-Control-and-Microbiology/MCQs/18S-Essential-Fungal-Infection-Basics-Easy-20-MCQs.md",
+          "source_blob": "415c91b9b60df53c9651361271da2b22e584b469",
+          "source_locator": "Q011"
+        }
+      ],
+      "nominal_slot": false,
+      "owner_comment_id": 8146128801,
+      "permalink_verified": false,
+      "questions": [
+        "f710faaf5ae6d21ff649355f6096dd15f0b45d0afa900ac5e0367d42258469c8"
+      ],
+      "status": "reserved",
+      "stems": [
+        "3f904c12ecd99903afa6e1d4ab6f2ad3a15b8767afbe2dc921f68645ea6929e9"
+      ]
     }
   },
   "test_slot": "2026-12-28-06",
@@ -111,7 +140,8 @@
     "DSSSB-NO-20190829-S1-149-ADAPT",
     "DSSSB-NO-20190828-S1-108-ADAPT",
     "DSSSB-NO-20190828-S2-123-ADAPT",
-    "DSSSB-NO-20190829-S2-172-ADAPT"
+    "DSSSB-NO-20190829-S2-172-ADAPT",
+    "f710faaf5ae6d21ff649355f6096dd15f0b45d0afa900ac5e0367d42258469c8"
   ],
   "used_stem_texts": [
     "a cerebrospinal fluid tube is designated for bacterial culture in suspected acute meningococcal meningitis a porter may be delayed which handling plan should the nurse question immediately",
@@ -120,6 +150,7 @@
     "a research programme examines all of an organism s dna including interactions among many genes rather than focusing on one inherited gene alone which field best describes its scope",
     "before fertilization sperm must pass through the hyaluronan rich matrix surrounding the oocyte which sperm associated enzyme helps break down that specific matrix component",
     "the nurse notices that a patient s breastbone and adjacent chest wall curve inward creating a funnel like appearance which anatomical term describes this finding",
+    "which recent medication exposure can make candidiasis more likely by disturbing the body s normal microbial balance",
     "which type of lung cell makes surfactant the substance that helps keep a newborn s air sacs open"
   ],
   "used_stems": [
@@ -129,7 +160,8 @@
     "fde50a01988954bbff5002e768146781d98b22019a8493fb350ee0a85cbbf29e",
     "f0416d676555ad01899ba1f6683208cf2f953785e83aba2d8d079187fc1ee184",
     "45a60a1f5f911448f9aa708054dce230b549267c569aec79fce4d7fd0ff1f894",
-    "2bdf772fed0e23d3ee35095f00e65494a9a7d19ac379a8c2daff6cc35ab8020b"
+    "2bdf772fed0e23d3ee35095f00e65494a9a7d19ac379a8c2daff6cc35ab8020b",
+    "3f904c12ecd99903afa6e1d4ab6f2ad3a15b8767afbe2dc921f68645ea6929e9"
   ],
   "version": 1
 }
