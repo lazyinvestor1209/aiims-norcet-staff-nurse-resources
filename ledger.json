@@ -35,18 +35,76 @@
         "fde50a01988954bbff5002e768146781d98b22019a8493fb350ee0a85cbbf29e"
       ],
       "test_verified": true
+    },
+    "2026-12-28-10": {
+      "caption": "\ud83e\ude7a NORCET & Staff Nurse MCQ Practice | Anatomy and Physiology\n\nTwo MCQs with answers, plus an easy bonus challenge! Swipe to revise, then solve Q3.\n\nQ1 (Easy): DSSSB Nursing Officer, 28 August 2019, Shift 1 (independent source-based adaptation)\nQ2 (Medium): DSSSB Nursing Officer, 28 August 2019, Shift 2 (independent source-based adaptation)\nQ3 (Easy): DSSSB Nursing Officer, 29 August 2019, Shift 2 (independent source-based adaptation)\nThese are source-linked or original exam-pattern practice questions, not verbatim official exam papers.\n\n\ud83d\udcac What's your answer to Q3? Comment A, B, C or D and tell us why. No answer revealed here. Share with a study friend, save for future revision, and follow @sarkaripe.nursing.\nPractise more for FREE: https://sarkaripe.pages.dev/ (link in bio)\nTelegram: https://t.me/sarkaripenursing\n\nQuiz: 2026-12-28 \u00b7 10:00 IST\n#NORCET #AIIMSNORCET #StaffNurse #NursingOfficer #SarkariPeNursing",
+      "evidence": [
+        {
+          "difficulty": "Easy",
+          "exam": "DSSSB Nursing Officer, 28 August 2019, Shift 1",
+          "links": [
+            "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_28th_august_2019_s1_1.pdf#page=61",
+            "https://www.medlineplus.gov/ency/imagepages/2927.htm"
+          ],
+          "path": "Chapters/Anatomy-and-Physiology/Previous-Year-Questions/DSSSB-Nursing-Officer-2019-08-28-S1-Source-Based-Practice.md"
+        },
+        {
+          "difficulty": "Medium",
+          "exam": "DSSSB Nursing Officer, 28 August 2019, Shift 2",
+          "links": [
+            "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_28th_august_2019_s2_1.pdf#page=71",
+            "https://ncbi.nlm.nih.gov/books/NBK579913/"
+          ],
+          "path": "Chapters/Anatomy-and-Physiology/Previous-Year-Questions/DSSSB-Nursing-Officer-2019-08-28-S2-Source-Based-Practice.md"
+        },
+        {
+          "difficulty": "Easy",
+          "exam": "DSSSB Nursing Officer, 29 August 2019, Shift 2",
+          "links": [
+            "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/nursing_officer_29th_august_2019_s2_3.pdf#page=106",
+            "https://www.genome.gov/about-genomics/fact-sheets/Genetics-vs-Genomics"
+          ],
+          "path": "Chapters/Anatomy-and-Physiology/Previous-Year-Questions/DSSSB-Nursing-Officer-2019-08-29-S2-Source-Based-Practice.md"
+        }
+      ],
+      "questions": [
+        "DSSSB-NO-20190828-S1-108-ADAPT",
+        "DSSSB-NO-20190828-S2-123-ADAPT",
+        "DSSSB-NO-20190829-S2-172-ADAPT"
+      ],
+      "status": "reserved",
+      "stems": [
+        "f0416d676555ad01899ba1f6683208cf2f953785e83aba2d8d079187fc1ee184",
+        "45a60a1f5f911448f9aa708054dce230b549267c569aec79fce4d7fd0ff1f894",
+        "2bdf772fed0e23d3ee35095f00e65494a9a7d19ac379a8c2daff6cc35ab8020b"
+      ]
     }
   },
   "test_slot": "2026-12-28-06",
   "used_ids": [
     "KPSC-044-2019-A-068-ADAPT",
-    "DSSSB-NO-20190829-S1-149-ADAPT"
+    "DSSSB-NO-20190829-S1-149-ADAPT",
+    "DSSSB-NO-20190828-S1-108-ADAPT",
+    "DSSSB-NO-20190828-S2-123-ADAPT",
+    "DSSSB-NO-20190829-S2-172-ADAPT"
+  ],
+  "used_stem_texts": [
+    "a cerebrospinal fluid tube is designated for bacterial culture in suspected acute meningococcal meningitis a porter may be delayed which handling plan should the nurse question immediately",
+    "a child s chest x ray shows a classic boot like heart shape which condition is it associated with",
+    "a postoperative handover identifies a patient as having undergone a whipple procedure for a pancreatic head tumor which formal operation name refers to the same procedure",
+    "a research programme examines all of an organism s dna including interactions among many genes rather than focusing on one inherited gene alone which field best describes its scope",
+    "before fertilization sperm must pass through the hyaluronan rich matrix surrounding the oocyte which sperm associated enzyme helps break down that specific matrix component",
+    "the nurse notices that a patient s breastbone and adjacent chest wall curve inward creating a funnel like appearance which anatomical term describes this finding",
+    "which type of lung cell makes surfactant the substance that helps keep a newborn s air sacs open"
   ],
   "used_stems": [
     "62fabb318b4d6f3c8df8f5de4bf8753c9d2c560e0b3bb9a517aadff85541a681",
     "092b4fca2b516c3a6a5128e427890c9e08544c459ab2bf9db55b48e1bb06ef7f",
     "c2616557bf037992eb8149ce235d91052c3840413b13dac06dac02173a58fa88",
-    "fde50a01988954bbff5002e768146781d98b22019a8493fb350ee0a85cbbf29e"
+    "fde50a01988954bbff5002e768146781d98b22019a8493fb350ee0a85cbbf29e",
+    "f0416d676555ad01899ba1f6683208cf2f953785e83aba2d8d079187fc1ee184",
+    "45a60a1f5f911448f9aa708054dce230b549267c569aec79fce4d7fd0ff1f894",
+    "2bdf772fed0e23d3ee35095f00e65494a9a7d19ac379a8c2daff6cc35ab8020b"
   ],
   "version": 1
 }
