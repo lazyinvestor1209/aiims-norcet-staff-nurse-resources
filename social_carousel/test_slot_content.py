@@ -3,7 +3,7 @@ from pathlib import Path
 from datetime import date
 from unittest.mock import patch
 from collections import Counter
-from publisher import fresh_state, prepare_slot, remember_questions, near_duplicate, historical_stems
+from publisher import fresh_state, prepare_legacy_slot as prepare_slot, remember_questions, near_duplicate, historical_stems
 from image_questions import load_images, choose_image, render_image_question, validate_svg
 from verified_pyq import load_verified, full_posts, verified_evidence
 
