@@ -1,0 +1,284 @@
+{
+  "status": "Evidence only, original candidate slots preserved; not activated, final independent review required",
+  "sourceBoardCommit": "06024b5a3f09821c408798446bedbe7ce71895ca",
+  "screenedCacheRows": 38229,
+  "originalCheckpoint": "4cd9dd3ed56ae097fb4180238699e24bda1ae86f",
+  "sourceReview": "Exact current artifact full-bank weighted query and targeted regex screening; prior 160 originals, Mains 010 held 160, peer live scopes patch/OSA and hypothermia excluded. Distinct clinical objectives; independent final review still required.",
+  "replacements": [
+    {
+      "candidate": "NM11-028",
+      "replacesTopic": "Ketonuria without diabetes during labour fluid management",
+      "reason": "Conservative replacement of reviewer-identified board/held objective overlap.",
+      "selected": {
+        "id": "NM11-028",
+        "d": "M",
+        "chapter": "Obstetric-and-Midwifery-Nursing",
+        "topic": "Incomplete delivered placenta after planned midwife-led birth triggers obstetric care",
+        "stem": "After a planned midwife-led vaginal birth, examination of the delivered placenta reveals an incomplete maternal surface. The woman is stable, and immediate emergency assessment is underway. What further care-pathway decision follows NICE NG235?",
+        "opts": [
+          "Arrange transfer of the woman with her baby to obstetric-led care.",
+          "Discharge the woman if the first blood-pressure reading is normal.",
+          "Leave the finding unrecorded until the next routine postnatal visit.",
+          "Assume the missing tissue is harmless if the baby appears well."
+        ],
+        "rationales": [
+          "An incomplete placenta may indicate retained tissue and raises concern about later bleeding or other complications. NICE advises transfer to obstetric-led care; the team should continue assessment and intervene urgently if the woman's condition deteriorates.",
+          "A normal initial blood pressure does not exclude retained placental tissue or later complications.",
+          "The finding needs immediate communication and documentation, not delayed review.",
+          "The baby's wellbeing does not establish that the mother's placenta is complete or that maternal risk has resolved."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng235/resources/intrapartum-care-pdf-66143897812933#page=88"
+      }
+    },
+    {
+      "candidate": "NM11-049",
+      "replacesTopic": "Regular developmental play during severe malnutrition rehabilitation",
+      "reason": "Conservative replacement of reviewer-identified board/held objective overlap.",
+      "selected": {
+        "id": "NM11-049",
+        "d": "E",
+        "chapter": "Child-Health-Nursing",
+        "topic": "Plan withdrawal strategy when tube feeding chosen for faltering growth",
+        "stem": "A toddler with faltering growth has a specialist-approved enteral tube-feeding plan after other measures were unsuccessful. Which planning detail should the nurse ensure is discussed with the multidisciplinary team from the outset?",
+        "opts": [
+          "How feeding support can be reduced and withdrawn when its individualized goals are reached.",
+          "A promise that tube feeding will continue permanently for every child.",
+          "Stopping all oral feeding indefinitely even if the child is assessed as safe to eat.",
+          "Removing the tube as soon as the family requests it, regardless of clinical status."
+        ],
+        "rationales": [
+          "Tube feeding is an intervention with specific goals. Planning in advance for gradual withdrawal and oral feeding promotion, where safe, supports reassessment when the child reaches those goals.",
+          "Permanent tube feeding is not automatically needed for every child; the duration depends on ongoing need.",
+          "Oral feeding can be encouraged when clinically safe; tube feeding does not automatically rule it out forever.",
+          "Withdrawal needs an agreed clinically suitable strategy rather than an abrupt independent decision."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng75/resources/faltering-growth-recognition-and-management-of-faltering-growth-in-children-pdf-1837635907525#page=13"
+      }
+    },
+    {
+      "candidate": "NM11-050",
+      "replacesTopic": "Poor SAM rehabilitation weight gain interpretation and reassessment",
+      "reason": "Conservative replacement of reviewer-identified board/held objective overlap.",
+      "selected": {
+        "id": "NM11-050",
+        "d": "D",
+        "chapter": "Nutrition-and-Dietetics",
+        "topic": "Acute-phase inflammation changes circulating zinc and copper during parenteral nutrition",
+        "stem": "An adult receiving long-term prescribed parenteral nutrition develops an acute inflammatory illness. C-reactive protein rises; plasma zinc falls below its prior value and copper rises. The available intake record has no recent change. Which interpretation should the nurse discuss with the nutrition team before trace-element adjustments?",
+        "opts": [
+          "Inflammation itself can lower circulating zinc and raise copper, so interpret the pattern with clinical status and serial results rather than assuming a new intake imbalance.",
+          "The results prove the zinc dose is inadequate and copper dose excessive, whatever the clinical context.",
+          "A high C-reactive protein level confirms that all trace-element laboratory results are normal.",
+          "Opposite changes in zinc and copper establish that the parenteral solution was contaminated."
+        ],
+        "rationales": [
+          "The inflammatory acute-phase response can alter measured circulating trace-element values in opposite directions. A low zinc and high copper pattern during acute inflammation is therefore not sufficient on its own to diagnose inadequate or excess intake. Review clinical status, provision and trends before changing treatment.",
+          "Intake deficiency or excess is possible, but these values during inflammation are not definitive evidence of either.",
+          "C-reactive protein signals inflammation; it does not confirm normal micronutrient stores or results.",
+          "The laboratory pattern has recognized inflammatory explanations and does not establish contamination."
+        ],
+        "src": "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations"
+      }
+    },
+    {
+      "candidate": "NM11-056",
+      "replacesTopic": "Referral directory logistics for SSBSK frontline teams",
+      "reason": "Conservative replacement of reviewer-identified board/held objective overlap.",
+      "selected": {
+        "id": "NM11-056",
+        "d": "M",
+        "chapter": "Community-Health-Nursing",
+        "topic": "Permission for educational information sharing after preterm developmental assessment",
+        "stem": "A community neonatal outreach team identifies a possible developmental difficulty in a child born preterm. The family has received the assessment results and appropriate health-care referral is being arranged. The nursery would benefit from knowing the findings. Under NICE NG72, which action should the nurse arrange before sharing them with education services in this routine situation?",
+        "opts": [
+          "Ask the parents or carers for permission to share the relevant information with education services.",
+          "Send the full health record automatically because the nursery provides child care.",
+          "Ask the nursery to decide whether the parents should learn the result.",
+          "Withhold the assessment from the healthcare referral team until the nursery agrees."
+        ],
+        "rationales": [
+          "Relevant educational information can support the child's needs, but the guideline calls for asking parents or carers for permission to share it with education services. This routine information-sharing step is separate from clinical referral and any safeguarding obligations.",
+          "Routine educational support does not justify sending an entire health record without appropriate permission and consideration of relevance.",
+          "Parents or carers should receive information and be involved; the nursery does not control that clinical communication.",
+          "Appropriate clinical referral and communication with healthcare teams should proceed. Educational permission is a separate matter."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng72/chapter/Recommendations"
+      }
+    },
+    {
+      "candidate": "NM11-057",
+      "replacesTopic": "SSBSK facility follow-up for at-risk newborn despite home contacts",
+      "reason": "Conservative replacement of reviewer-identified board/held objective overlap.",
+      "selected": {
+        "id": "NM11-057",
+        "d": "M",
+        "chapter": "Neonatal-Nursing",
+        "topic": "Pneumococcal neonatal meningitis primary immunodeficiency assessment",
+        "stem": "A baby treated for bacterial meningitis has confirmed Streptococcus pneumoniae infection. The acute treatment plan is in place. Which additional specialist assessment is recommended by NICE NG195 to address recurrence risk?",
+        "opts": [
+          "Paediatric immunology and infectious-disease review for possible primary immunodeficiency.",
+          "Routine dental review as the only further assessment.",
+          "Automatic permanent isolation regardless of recovery and clinical review.",
+          "No additional specialist assessment because the organism has been identified."
+        ],
+        "rationales": [
+          "Pneumococcal meningitis in a baby warrants assessment for primary immune deficiency by specialists in paediatric immunology and infectious disease. Identification of the bacteria helps guide treatment but does not explain every potential underlying risk.",
+          "Dental assessment does not evaluate the primary immune-deficiency concern.",
+          "Isolation requirements depend on clinical and infection-control guidance and are not a substitute for specialist assessment.",
+          "The known bacterial cause is the reason to consider the additional specialist evaluation, not a reason to omit it."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng195/chapter/Meningitis-babies-with-early-onset-or-late-onset-infection-in-neonatal-units#assessing-for-immunodeficiency-and-recurrence-risk-in-babies-with-bacterial-meningitis"
+      }
+    },
+    {
+      "candidate": "NM11-061",
+      "replacesTopic": "Offer intermittently scanned glucose monitoring when care worker assistance needed",
+      "reason": "Conservative replacement of reviewer-identified board/held objective overlap.",
+      "selected": {
+        "id": "NM11-061",
+        "d": "M",
+        "chapter": "Endocrine-System",
+        "topic": "Safe pre-driving glucose counselling for young person with type 1 diabetes under NICE",
+        "stem": "A 17-year-old with type 1 diabetes is learning to drive in a setting following NICE NG18 advice. A glucose check immediately before driving shows 4.5 mmol/L. They have an individualized diabetes safety plan. What should the nurse reinforce?",
+        "opts": [
+          "Do not begin driving at this value; follow the agreed plan and recheck to reach at least 5 mmol/L before driving.",
+          "Drive immediately because any value above 4 mmol/L is suitable for driving.",
+          "Take extra rapid-acting insulin immediately before driving to lower glucose further.",
+          "Stop monitoring glucose once the learner starts the vehicle."
+        ],
+        "rationales": [
+          "NICE NG18 identifies a plasma glucose target of at least 5 mmol/L when driving. A value of 4.5 mmol/L before the journey is below that target. The person should follow their individual safety plan and local driving requirements rather than starting immediately.",
+          "A usual fasting or premeal glucose target is not identical to the pre-driving safety recommendation.",
+          "Additional rapid-acting insulin may lower glucose further and increase risk while driving; it is not the correction for this situation.",
+          "Glucose safety remains important during journeys, according to the person's plan and applicable rules."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng18/resources/diabetes-type-1-and-type-2-in-children-and-young-people-diagnosis-and-management-1837278149317#page=17"
+      }
+    },
+    {
+      "candidate": "NM11-064",
+      "replacesTopic": "After pediatric AKI recovery early-morning 1+ proteinuria prompts nephrology consideration",
+      "reason": "Conservative replacement of reviewer-identified board/held objective overlap.",
+      "selected": {
+        "id": "NM11-064",
+        "d": "D",
+        "chapter": "Cardiovascular-System",
+        "topic": "ABPM diagnostic daytime reading validity independent of nighttime readings",
+        "stem": "An adult being investigated for hypertension completes ambulatory blood-pressure monitoring under NICE NG136. The monitor has two scheduled measurements per hour, but only 12 usable measurements during the patient's usual waking hours and eight usable measurements while asleep. Which interpretation of the recording is most appropriate before confirming the diagnosis?",
+        "opts": [
+          "The daytime data set has fewer than 14 valid waking measurements; discuss repeating or obtaining an adequate recording rather than counting sleeping readings toward that minimum.",
+          "Twenty total usable values meet the daytime minimum because sleeping and waking results can be combined indiscriminately.",
+          "Twelve daytime values establish hypertension regardless of the measured pressures.",
+          "Use the highest single nighttime reading instead of the average daytime pressure."
+        ],
+        "rationales": [
+          "NICE uses the average of at least 14 measurements taken during usual waking hours to confirm hypertension, with two measurements per hour scheduled in those hours. This record has only 12 usable waking measurements; sleeping values cannot simply be substituted for the required daytime counts.",
+          "The total of 20 includes eight asleep readings. This does not satisfy the required waking-data minimum.",
+          "The number of readings is a data-quality condition, not by itself a diagnosis; measured values must also meet the diagnostic criteria.",
+          "One high nighttime reading does not replace the required average daytime recording for this diagnosis."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng136/resources/hypertension-in-adults-diagnosis-and-management-pdf-66141722710213#page=8"
+      }
+    },
+    {
+      "candidate": "NM11-071",
+      "replacesTopic": "MRI internal auditory meati for localizing signs despite mild hearing threshold",
+      "reason": "Conservative replacement of reviewer-identified board/held objective overlap.",
+      "selected": {
+        "id": "NM11-071",
+        "d": "M",
+        "chapter": "Eye-and-ENT-Nursing",
+        "topic": "Urgent ENT review for immunocompromised adult with nonresponding painful ear discharge and hearing loss",
+        "stem": "An immunocompromised adult has hearing loss, ear pain and ear discharge that have not responded to 72 hours of prescribed initial treatment. Under NICE NG98, what follow-up should the nurse prompt?",
+        "opts": [
+          "Immediate referral to an ear, nose and throat service for assessment within 24 hours.",
+          "Routine audiology review after several months without further medical assessment.",
+          "Repeat home ear cleaning for another week before reporting the persistent symptoms.",
+          "Reassurance because ear discharge alone does not affect immunocompromised patients."
+        ],
+        "rationales": [
+          "The combination of immune compromise, hearing loss, painful ear discharge and lack of response after 72 hours calls for immediate specialist ENT assessment within 24 hours under this guideline. Persistent symptoms may represent a serious infection.",
+          "Routine audiology does not address the need for urgent medical assessment of possible infection.",
+          "Further unassessed home care could delay treatment of a potentially serious process.",
+          "Immunocompromised patients may have more serious infections; persistent pain and discharge should not be minimized."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng98/evidence/full-guideline-pdf-4852693117#page=12"
+      }
+    },
+    {
+      "candidate": "NM11-073",
+      "replacesTopic": "Consider second hearing aid at follow-up for bilateral hearing loss",
+      "reason": "Conservative replacement of reviewer-identified board/held objective overlap.",
+      "selected": {
+        "id": "NM11-073",
+        "d": "E",
+        "chapter": "Eye-and-ENT-Nursing",
+        "topic": "Hearing aid follow-up automated use logging as supporting evidence",
+        "stem": "At a follow-up audiology visit, an adult's hearing aid has an automatic usage log. The patient reports that the aid is helpful but uses it only when speaking to family. What information does the log add to the discussion?",
+        "opts": [
+          "An estimate of the number of hours the hearing aid has been used.",
+          "A direct measurement of the person's hearing threshold at every frequency.",
+          "A guaranteed measure of whether the patient understands each conversation.",
+          "A record of the patient's private spoken conversations."
+        ],
+        "rationales": [
+          "NICE includes recorded hours of hearing-aid use, when available, among information that can be checked at follow-up. The usage estimate complements the person's own report and helps discuss how the device fits daily needs.",
+          "Measuring hearing thresholds needs appropriate audiological assessment. Usage time is not a hearing test.",
+          "Understanding speech depends on many factors and cannot be guaranteed by wearing the device for a certain number of hours.",
+          "A usage-time log is not a transcript or recording of what the patient says."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng98/resources/hearing-loss-in-adults-assessment-and-management-pdf-1837761878725#page=13"
+      }
+    },
+    {
+      "candidate": "NM11-107",
+      "replacesTopic": "Early infant bronchiolitis can present with apnoea before other signs",
+      "reason": "Conservative replacement of reviewer-identified board/held objective overlap.",
+      "selected": {
+        "id": "NM11-107",
+        "d": "E",
+        "chapter": "Child-Health-Nursing",
+        "topic": "Alternative parent developmental questionnaire when PARCA-R unsuitable",
+        "stem": "A child born preterm attends the two-year corrected-age developmental assessment. The usual PARCA-R parent questionnaire is not suitable because the caregiver cannot understand the language in which it is provided. Under NICE NG72, which approach is appropriate?",
+        "opts": [
+          "Use another suitable parent questionnaire as part of the developmental assessment.",
+          "Skip developmental assessment until the caregiver learns that language.",
+          "Assume normal development because the questionnaire could not be completed.",
+          "Use the unsuitable questionnaire and interpret missing answers as normal."
+        ],
+        "rationales": [
+          "A suitable alternative parent questionnaire should be used when PARCA-R cannot be used appropriately, including because of language comprehension. This supports a meaningful assessment rather than an invalid result.",
+          "The child's developmental support should not be delayed simply because the usual questionnaire is unsuitable.",
+          "An incomplete tool cannot establish that development is normal.",
+          "Missing or misunderstood answers are not reliable evidence of normal development."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng72/chapter/Recommendations"
+      }
+    },
+    {
+      "candidate": "NM11-128",
+      "replacesTopic": "Consider body surface area for paediatric IV fluids when accurate insensible loss estimate matters",
+      "reason": "Remove intra-paper cue with Q130.",
+      "selected": {
+        "id": "NM11-128",
+        "d": "M",
+        "chapter": "Fluids-Electrolytes-and-Acid-Base",
+        "topic": "Paediatric IV fluid twelve-hour prescription and hydration reassessment",
+        "stem": "A stable child on IV fluids has hourly intake and output entries. The nurse notices that there has been no documented review of the fluid prescription, hydration and ability to restart oral fluids since the beginning of the previous 12-hour shift. Under NICE NG29, what should be coordinated now?",
+        "opts": [
+          "A 12-hourly reassessment of the prescription, hydration, oral-fluid suitability and urine or other output.",
+          "Wait until 48 hours because hourly intake and output alone are enough.",
+          "Continue the same prescribed infusion permanently if one laboratory result is normal.",
+          "Stop all IV and oral fluids without clinical review."
+        ],
+        "rationales": [
+          "NICE recommends recording hourly input and output, plus 12-hourly reassessments of the prescription, current hydration, whether oral fluids can be restarted and urine or other losses. The chart alone does not replace reassessment of the treatment plan.",
+          "A complete chart is useful but does not replace the required clinical review at the relevant interval.",
+          "A single normal laboratory result does not establish that the child's fluid requirements will remain unchanged.",
+          "Stopping all fluids independently may cause harm. Coordinate prescribed changes according to the reassessment."
+        ],
+        "src": "https://www.nice.org.uk/guidance/ng29/resources/intravenous-fluid-therapy-in-children-and-young-people-in-hospital-pdf-1837340295109#page=12"
+      }
+    }
+  ]
+}
