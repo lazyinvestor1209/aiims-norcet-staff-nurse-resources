@@ -1,10 +1,9 @@
 name: SarkariPe Nursing Instagram carousels
 
-# UTC times correspond to 06:00, 10:00, 14:00, 19:00, 21:00 Asia/Kolkata.
+# UTC times correspond to 06:00, 10:00, 14:00, 18:00, 22:00 Asia/Kolkata.
 # Scheduled execution only occurs after this file is merged to the default branch.
 on:
-  # The owner's approved initial merge performs a single bootstrap test after
-  # a fresh main-branch preview; subsequent workflow edits cannot repeat it.
+  # The verified bootstrap is complete. Workflow edits run preview only.
   push:
     branches: [main]
     paths:
@@ -13,8 +12,11 @@ on:
     - cron: '30 0 * * *'
     - cron: '30 4 * * *'
     - cron: '30 8 * * *'
-    - cron: '30 13 * * *'
-    - cron: '30 15 * * *'
+    - cron: '30 12 * * *'
+    - cron: '30 16 * * *'
+    # One-time recovery test for 2026-12-28 10:55 IST; same 10:00 ledger slot.
+    # Publisher date guard rejects recurrence in future years.
+    - cron: '25 5 28 12 *'
   workflow_dispatch:
     inputs:
       verify_account:
@@ -29,7 +31,7 @@ on:
         description: 'IST slot for dry-run preview (no Instagram write)'
         type: choice
         default: '6'
-        options: ['6', '10', '14', '19', '21']
+        options: ['6', '10', '14', '18', '22']
   pull_request:
     paths:
       - 'social_carousel/**'
@@ -82,7 +84,7 @@ jobs:
 
   publish:
     needs: [preview]
-    if: always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'push' && needs.preview.result == 'success') || (github.event_name == 'schedule' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'workflow_dispatch' && inputs.publish_test && !inputs.verify_account))
+    if: always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'schedule' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'workflow_dispatch' && inputs.publish_test && !inputs.verify_account))
     concurrency:
       group: sarkaripe-instagram-publisher
       cancel-in-progress: false
@@ -105,7 +107,7 @@ jobs:
           IG_CRON: ${{ github.event.schedule }}
           IG_TEST_PUBLISH: ${{ inputs.publish_test }}
         run: |
-          if [ "$GITHUB_EVENT_NAME" = "push" ] || [ "$IG_TEST_PUBLISH" = "true" ]; then
+          if [ "$IG_TEST_PUBLISH" = "true" ]; then
             /usr/bin/python3 social_carousel/publisher.py --publish-test
           else
             /usr/bin/python3 social_carousel/publisher.py
