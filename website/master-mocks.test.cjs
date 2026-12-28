@@ -13,7 +13,7 @@ const path='Mock-Tests/NORCET-12-Staff-Nurse-Test-Series-001-100.md';
 const path2=path.replace('001','002');
 function fixture(prefix='First',change=()=>null){
  const blocks=Array.from({length:100},(_,i)=>{
-  const n=i+1,chapter=i<80?chapters[i%35]:GK,difficulty=i<35?'Easy':i<85?'Medium':'Difficult';
+  const n=i+1,chapter=i<80?chapters[i%35]:GK,difficulty=i<40?'Easy':i<80?'Medium':'Difficult';
   return change(i)||[
    '## Q'+n+'. '+prefix+' synthetic fixture stem '+n,
    'Chapter: '+chapter,'Difficulty: '+difficulty,'',
@@ -36,7 +36,7 @@ assert.equal(run([{path,markdown:md}]).slots,0);
 assert.equal(run([{path:'Mock-Tests/README.md',markdown:md}]).banks,0);
 assert.equal(admit(md).records[0].slots,100);
 assert.equal(admit(md).records[0].coverage[GK],20);
-assert.deepEqual(admit(md).records[0].difficulty,{easy:35,medium:50,difficult:15});
+assert.deepEqual(admit(md).records[0].difficulty,{easy:40,medium:40,difficult:20});
 assert.equal(run([{path:path2,markdown:other},{path,markdown:md}],{[path]:digest(md),[path2]:digest(other)}).records[0].path,path);
 assert.throws(()=>run([{path,markdown:md+'changed'}],{[path]:digest(md)}),/digest mismatch/);
 assert.throws(()=>run([],{[path]:digest(md)}),/missing or invalid/);
@@ -44,7 +44,7 @@ assert.throws(()=>run([{path,markdown:md},{path,markdown:md}]),/Duplicate paper 
 assert.throws(()=>admit(md.replace('## Q100.','## Q101.')),/Nonsequential/);
 assert.throws(()=>admit(md.replace('Chapter: '+GK,'Chapter: '+chapters[0])),/80 nursing/);
 assert.throws(()=>admit(md.replace('Chapter: '+chapters[0],'Chapter: Unknown')),/primary chapter/);
-assert.throws(()=>admit(md.replace('Difficulty: Easy','Difficulty: Difficult')),/35 easy/);
+assert.throws(()=>admit(md.replace('Difficulty: Easy','Difficulty: Difficult')),/40 easy/);
 assert.throws(()=>admit(md.replace('- D. Synthetic test rationale delta.','')),/Four separate rationales/);
 assert.throws(()=>admit(md.replace('First synthetic fixture stem 2\n','First synthetic fixture stem 1\n')),/Duplicate normalized stem/);
 assert.throws(()=>run([{path,markdown:md}],{[path]:digest(md)},['FIRST synthetic fixture stem 1!']),/Duplicate normalized stem/);
@@ -56,23 +56,23 @@ assert.equal(activeMasterSection(0,1080000).index,1);
 assert.equal(activeMasterSection(0,5399999).index,4);
 assert.equal(activeMasterSection(0,5400000),null);
 assert.throws(()=>activeMasterSection(5,4),/clock/);
-const mainsPath='Mock-Tests/NORCET-Mains-Test-Series-001-160.md';
+const mainsPath='Mock-Tests/NORCET-Mains-Test-Series-012-160.md';
 const mainsMd='# Mains non-clinical fixture\n\n'+Array.from({length:160},(_,i)=>[
- '## Q'+(i+1)+'. Mains synthetic stem '+(i+1),'Chapter: '+chapters[i%35],'Difficulty: '+(i<48?'Easy':i<128?'Medium':'Difficult'),'',
+ '## Q'+(i+1)+'. Mains synthetic stem '+(i+1),'Chapter: '+chapters[i%35],'Difficulty: '+(i%40<16?'Easy':i%40<32?'Medium':'Difficult'),'',
  '- A. Alpha choice','- B. Beta choice','- C. Gamma choice','- D. Delta choice','',
  '<details><summary>Answer</summary>','', 'Correct answer: '+'ABCD'[i%4],
  '- A. Test explanation alpha.','- B. Test explanation beta.','- C. Test explanation gamma.','- D. Test explanation delta.','','</details>',''
 ].join('\n')).join('\n');
 const admitMains=markdown=>run([{path:mainsPath,markdown}],{[mainsPath]:digest(markdown)});
 assert.equal(masterPaperProfile(mainsPath),MAINS_PROFILE);
-assert.equal(seriesNumber(mainsPath),1);
+assert.equal(seriesNumber(mainsPath),12);
 assert.equal(masterPaperNumber(mainsPath),null);
-assert.equal(masterPaperProfile(mainsPath.replace('001','101')),null);
+assert.equal(masterPaperProfile(mainsPath.replace('012','101')),null);
 assert.equal(admitMains(mainsMd).slots,160);
 assert.equal(admitMains(mainsMd).records[0].coverage[GK],0);
-assert.deepEqual(admitMains(mainsMd).records[0].difficulty,{easy:48,medium:80,difficult:32});
+assert.deepEqual(admitMains(mainsMd).records[0].difficulty,{easy:64,medium:64,difficult:32});
 assert.throws(()=>admitMains(mainsMd.replace('Chapter: '+chapters[0],'Chapter: '+GK)),/160 nursing/);
-assert.throws(()=>admitMains(mainsMd.replace('Difficulty: Easy','Difficulty: Medium')),/48 easy/);
+assert.throws(()=>admitMains(mainsMd.replace('Difficulty: Easy','Difficulty: Medium')),/64 easy/);
 assert.equal(run([{path:mainsPath,markdown:mainsMd}]).slots,0);
 assert.equal(run([{path,markdown:md},{path:mainsPath,markdown:mainsMd}],{[path]:digest(md),[mainsPath]:digest(mainsMd)}).slots,260);
 assert.deepEqual(activeMasterSection(0,2699999,MAINS_PROFILE),{index:0,first:0,lastExclusive:40,deadline:2700000});
@@ -86,7 +86,7 @@ const firstSignature=bankSignature(parseBank(mainsMd).items),archiveEntry={diges
 const versions=[{path:mainsPath,markdown:mainsMd},{path:mainsV2,markdown:replacement}],releaseV2={[mainsV2]:digest(replacement)},archiveV1={[mainsPath]:archiveEntry};
 const versionCatalog=(files=versions,release=releaseV2,archive=archiveV1,stems=['Mains synthetic stem 1'])=>buildMasterCatalog(files,chapters,release,helpers,stems,archive);
 assert.equal(masterPaperProfile(mainsV2),MAINS_PROFILE);
-assert.equal(seriesNumber(mainsV2),1);
+assert.equal(seriesNumber(mainsV2),12);
 assert.equal(masterPaperProfile(mainsPath.replace('.md','-v1.md')),null);
 assert.equal(masterPaperProfile(mainsPath.replace('.md','-v02.md')),null);
 const versioned=versionCatalog();
@@ -106,3 +106,25 @@ assert.throws(()=>versionCatalog(versions,releaseV2,{[mainsPath]:{...archiveEntr
 assert.throws(()=>versionCatalog(versions,releaseV2,{[mainsPath]:{...archiveEntry,successor:mainsPath}}),/requires its archived original|Archive requires/);
 assert.throws(()=>versionCatalog(versions,releaseV2,archiveV1,['Replacement unique synthetic stem 1']),/Duplicate normalized stem/);
 console.log('Versioned master paper: archived immutable source, active-only count and duplicate gate passed.');
+
+// Exact new paper totals are insufficient if Mains section balance is wrong.
+const badSection=mainsMd.replace('Chapter: Fixture-Chapter-1\nDifficulty: Easy','Chapter: Fixture-Chapter-1\nDifficulty: Medium').replace('## Q57. Mains synthetic stem 57\nChapter: Fixture-Chapter-22\nDifficulty: Medium','## Q57. Mains synthetic stem 57\nChapter: Fixture-Chapter-22\nDifficulty: Easy');
+assert.throws(()=>admitMains(badSection),/each 40-question section/);
+// A new legacy-ratio paper may not qualify simply by adding its reviewed digest.
+let oldIndex=0;const oldMix=mainsMd.replace(/^Difficulty: (?:Easy|Medium|Difficult)$/gm,()=>{const i=oldIndex++;return 'Difficulty: '+(i<48?'Easy':i<128?'Medium':'Difficult')});
+assert.throws(()=>admitMains(oldMix),/Expected 64 easy/);
+let prelimIndex=0;const oldPrelim=md.replace(/^Difficulty: (?:Easy|Medium|Difficult)$/gm,()=>{const i=prelimIndex++;return 'Difficulty: '+(i<35?'Easy':i<85?'Medium':'Difficult')});
+assert.throws(()=>admit(oldPrelim),/Expected 40 easy/);
+// Real pinned source: accept unchanged; reject even a new approved digest for a
+// mutated old path. A different path cannot borrow a migration pin.
+const fs=require('node:fs'),nodePath=require('node:path');
+const livePath='Mock-Tests/NORCET-Mains-Test-Series-001-160.md';
+const liveMd=fs.readFileSync(nodePath.join(__dirname,'..',livePath),'utf8');
+const liveDigest='e2fc4b49df398d832a5f4095219aef1d77d7a05ce9ea9ac6cf45f1cf95e8b4be';
+const liveChapters=fs.readdirSync(nodePath.join(__dirname,'..','Chapters'),{withFileTypes:true}).filter(e=>e.isDirectory()).map(e=>e.name);
+assert.equal(liveChapters.length,36);
+const actual=(path,markdown,approved)=>buildMasterCatalog([{path,markdown}],liveChapters,{[path]:approved},helpers);
+assert.deepEqual(actual(livePath,liveMd,liveDigest).records[0].difficulty,{easy:48,medium:80,difficult:32});
+assert.throws(()=>actual(livePath,liveMd+'\n',digest(liveMd+'\n')),/Immutable legacy difficulty pin differs/);
+assert.throws(()=>actual('Mock-Tests/NORCET-Mains-Test-Series-099-160.md',liveMd,liveDigest),/Expected 64 easy/);
+console.log('New 40/40/20 master difficulty, section balance and immutable migration pins passed.');
