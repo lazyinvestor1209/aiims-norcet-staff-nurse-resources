@@ -487,11 +487,11 @@
 - **A.** A routine thyroid biopsy without clinical findings
 - **B.** Repeated fetal blood grouping as a substitute
 - **C.** A thyroid radioiodine uptake scan during pregnancy
-- **D.** Serum thyroid function blood tests before pregnancy planning
+- **D.** Serum thyroid function blood tests at this visit
 
 <details><summary>Answer and explanation</summary>
 
-**Correct: D. Serum thyroid function blood tests before pregnancy planning**
+**Correct: D. Serum thyroid function blood tests at this visit**
 
 - **A.** Incorrect: Biopsy is used for selected structural thyroid concerns, not routine screening after pregnancy loss.
 - **B.** Incorrect: Fetal blood grouping does not assess maternal thyroid function.
@@ -1452,7 +1452,7 @@
 
 </details>
 
-### Q059. A woman in recovery after caesarean birth has regained airway control, stable circulation and the ability to communicate. There are no current complications or additional risk factors. Under NICE NG192, which observation schedule is appropriate for the next two hours before routine observations can be considered?
+### Q059. A woman in recovery after caesarean birth under general anaesthesia has regained airway control, stable circulation and the ability to communicate. There are no current complications or additional risk factors. Under NICE NG192, which observation schedule is appropriate for the next two hours before routine observations can be considered?
 
 **Question ID:** OBG-M04-20261228-059
 **Difficulty:** Difficult
@@ -2627,21 +2627,21 @@
 
 </details>
 
-### Q106. During an intra-caesarean IUCD procedure, the trained clinician has placed the device high at the fundus after placental removal. Before uterine closure, a trainee suggests actively drawing the strings through the cervical opening to make them visible immediately. What concern is described in India's PPIUCD manual?
+### Q106. During an intra-caesarean IUCD procedure, after device placement and before uterine closure, a trainee suggests actively drawing the strings through the cervical opening to make them visible immediately. What concern is described in India's PPIUCD manual?
 
 **Question ID:** OBG-M04-20261228-110
 **Difficulty:** Difficult
 **Topic:** Avoiding IUCD displacement during caesarean placement
 **Priority:** Important (editorial)
 
-- **A.** Pulling the strings may move the device below the fundus
+- **A.** Pulling the strings may move the device lower in the uterine cavity
 - **B.** Trimming the strings inside the cervix is necessary to prevent perforation
-- **C.** Pulling the strings tight maintains fundal placement during uterine closure
+- **C.** Pulling the strings tight maintains the intended upper position
 - **D.** Immediate string visibility indicates whether a new device is needed
 
 <details><summary>Answer and explanation</summary>
 
-**Correct: A. Pulling the strings may move the device below the fundus**
+**Correct: A. Pulling the strings may move the device lower in the uterine cavity**
 
 - **A.** Correct: India's PPIUCD guidance warns that attempting to draw the strings through the cervical opening before closure can cause lower placement.
 - **B.** Incorrect: The maneuver is not described as a necessary means to prevent perforation.
@@ -2959,7 +2959,7 @@
 **Topic:** Evaluation of missing postpartum IUCD strings at follow-up
 **Priority:** Important (editorial)
 
-- **A.** Reassure that nonvisible strings establish correct fundal placement
+- **A.** Reassure that nonvisible strings establish correct device position
 - **B.** Arrange indicated imaging to establish device location before deciding on further contraception
 - **C.** Replace the IUCD without imaging after unsuccessful string assessment
 - **D.** Wait until the next routine visit without assessing contraceptive protection
