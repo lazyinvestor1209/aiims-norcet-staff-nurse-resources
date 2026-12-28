@@ -113,7 +113,7 @@
   if(!active&&!rows.every(r=>r.upcoming)){box.append(empty('Study activity is unavailable.'));return box}
   const zero={solved:0,correct:0,incorrect:0,graded:0,accuracy:null};const performance=active?active.performance:{daily:zero,weekly:zero,monthly:zero};
   const today=performance.daily.solved,allTime=active?Object.entries(active.routine.days||{}).filter(([d])=>/^\d{4}-\d{2}-\d{2}$/.test(d)&&d<=localDay()&&localDay(new Date(d+'T12:00:00'))===d).reduce((sum,[,banks])=>sum+Object.values(banks||{}).reduce((n,ids)=>n+(Array.isArray(ids)?new Set(ids).size:0),0),0):0;
-  const daily=n('div','','daily-progress'),total=n('div','','daily-total');total.append(n('span','Questions solved today'),n('strong',number(today)));daily.append(total);
+  const daily=n('div','','daily-progress'),total=n('div','','exam-daily-total');total.append(n('span','Questions solved today'),n('strong',number(today)));daily.append(total);
   const meter=n('progress');meter.max=50;meter.value=Math.min(today,50);meter.setAttribute('aria-label','Daily 50-question goal');
   const progressLabel=n('div','','daily-progress-label');progressLabel.append(n('strong',number(today)+' / 50'),n('span',today>=50?'Goal reached':number(50-today)+' remaining'));daily.append(progressLabel,meter,n('p',number(allTime)+' answers recorded across all study days','muted'));
   box.append(daily);

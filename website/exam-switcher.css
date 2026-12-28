@@ -62,3 +62,7 @@
  .studio-react .exam-workspace-page .exam-switcher{max-width:85px;width:85px;font-size:11px}
  .studio-react .exam-workspace-page .theme-picker-slot select{width:75px;max-width:75px;font-size:11px}
 }
+
+.exam-workspace-page .exam-daily-total{display:flex;align-items:baseline;justify-content:space-between;gap:6px;margin:0 0 7px;flex-wrap:wrap}
+.exam-workspace-page .exam-daily-total span{font-size:.85rem;color:var(--muted);font-weight:650}
+.exam-workspace-page .exam-daily-total strong{font-size:clamp(1.25rem,3vw,1.8rem);color:var(--ink);font-weight:750;line-height:1.2;font-variant-numeric:tabular-nums}
