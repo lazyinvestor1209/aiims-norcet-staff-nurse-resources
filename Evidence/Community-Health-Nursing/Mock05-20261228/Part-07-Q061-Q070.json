@@ -1,0 +1,212 @@
+[
+  {
+    "id": "CHN-M05-20261228-061",
+    "difficulty": "Easy",
+    "key": "A",
+    "objective": "Household sanitary waste segregation",
+    "stem": "In household waste education under India's 2026 solid waste rules, a nurse explains how to dispose of used menstrual pads. Which stream should these securely wrapped items enter?",
+    "options": [
+      "Sanitary waste",
+      "Food and kitchen waste",
+      "Dry paper recyclables",
+      "Special care waste for expired medicines"
+    ],
+    "rationales": [
+      "Used sanitary pads belong in the separate sanitary stream and should be securely wrapped before authorized collection.",
+      "Sanitary products are not ordinary food or kitchen waste.",
+      "They should not be placed with clean paper intended for recycling.",
+      "Expired medicines are listed under special care waste, which is separate from the sanitary stream."
+    ],
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2314049&lang=2&reg=48",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-062",
+    "difficulty": "Medium",
+    "key": "B",
+    "objective": "Interim kitchen smoke reduction",
+    "stem": "A household still relies on a traditional smoky cooking stove because a cleaner option is temporarily unavailable. Outdoor air is suitable for ventilation. What interim action should the nurse encourage while supporting a transition to clean cooking?",
+    "options": [
+      "Seal windows and doors during every cooking session",
+      "Improve cross-ventilation and use a suitable chimney or exhaust that removes smoke outdoors",
+      "Cook with the stove in a smaller closed room",
+      "Keep children immediately beside the hearth during cooking"
+    ],
+    "rationales": [
+      "Closing the kitchen traps combustion pollutants indoors.",
+      "Ventilation and exhaust can reduce indoor smoke accumulation under suitable conditions, although clean fuel or technology remains preferable for source control.",
+      "A smaller closed space can concentrate harmful emissions.",
+      "Children near the stove can receive a greater exposure to smoke and face burn risk."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/wp-content/uploads/2025/11/Handbook-for-ASHA_Air-Pollution-and-its-impact-on-Health_2024.pdf#page=14",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-063",
+    "difficulty": "Difficult",
+    "key": "C",
+    "objective": "Outdoor pollution and indoor air management",
+    "stem": "An official alert reports severe outdoor air pollution in a locality. A household has no combustion appliances operating indoors but plans to burn incense in the living room. Which combined advice is most appropriate under NCDC risk communication?",
+    "options": [
+      "Open every window continuously and burn incense as usual",
+      "Keep windows closed but burn incense to mask the outdoor smell",
+      "Reduce entry of polluted outdoor air as advised, avoid indoor smoke sources, and restore appropriate ventilation when conditions improve",
+      "Depend entirely on household fragrance without checking the local AQI"
+    ],
+    "rationales": [
+      "Wide ventilation during a severe outdoor pollution episode can increase entry of polluted air.",
+      "Closing openings is not sufficient if household activities create additional pollution.",
+      "Follow the specific severe-AQI advisory while minimizing indoor pollutants. Ventilation needs depend on current air quality and safety; do not retain dangerous indoor fumes.",
+      "Fragrance does not remove harmful particles or gases."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/uploads/pdf/air1.pdf#page=15",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-064",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "Recurring household mould",
+    "stem": "A family repeatedly wipes mould from a wall, but a leaking pipe keeps the wall damp. Which preventive action is most important?",
+    "options": [
+      "Continue wiping the surface without changing the leak",
+      "Paint over the wet wall immediately",
+      "Cover the damp wall with a curtain",
+      "Repair the leak and arrange safe drying and appropriate cleanup"
+    ],
+    "rationales": [
+      "The mould can recur while the moisture source remains.",
+      "Paint does not correct the water problem and can fail over damp surfaces.",
+      "A covering conceals the problem without drying the wall.",
+      "Controlling persistent moisture and correcting the cause helps prevent recurrent mould. Arrange appropriate cleanup."
+    ],
+    "source": "https://www.epa.gov/mold/what-are-basic-mold-cleanup-steps",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-065",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "Mould-contaminated porous material",
+    "stem": "After a household water leak, a carpet has extensive visible mould growth and remains contaminated despite attempts at cleaning. The leak has been fixed. Which next advice is appropriate?",
+    "options": [
+      "Arrange appropriate assessment and removal or replacement if the porous material cannot be fully cleaned",
+      "Keep the carpet because the leak has already stopped",
+      "Cover the carpet with another carpet to avoid visible mould",
+      "Use ordinary fragrance instead of dealing with the damaged material"
+    ],
+    "rationales": [
+      "Mould can reach deep into absorbent material. Extensive contamination may need professional handling and material replacement.",
+      "Stopping the leak prevents further exposure to moisture but does not necessarily remove existing contamination.",
+      "Covering mouldy material does not resolve the hazard.",
+      "A fragrance changes the smell, not the underlying contamination."
+    ],
+    "source": "https://www.epa.gov/mold/what-are-basic-mold-cleanup-steps",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-066",
+    "difficulty": "Easy",
+    "key": "B",
+    "objective": "Indoor smoke from coil or incense",
+    "stem": "A family burns incense sticks and mosquito coils in a small closed living room each evening. Which advice supports healthier indoor air?",
+    "options": [
+      "Burn more coils while keeping the windows shut",
+      "Avoid burning these products in closed rooms and use safer appropriate alternatives",
+      "Cover the smoke smell with room perfume",
+      "Place the coils near a sleeping child's face"
+    ],
+    "rationales": [
+      "This increases combustion pollution in the enclosed room.",
+      "Reducing such smoke sources can decrease indoor pollutant exposure. Appropriate non-smoke mosquito protection can be considered.",
+      "Perfume does not remove harmful emissions.",
+      "Children close to a smoke source can receive high exposure."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/04/3065716611669017053.pdf#page=18",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-067",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "Persistent damp housing respiratory risk",
+    "stem": "Several residents of a damp house report recurrent respiratory irritation and allergy symptoms. The nurse identifies visible mould and persistent moisture. Which explanation best supports further action?",
+    "options": [
+      "Dampness is relevant to appearance only",
+      "Mould can be dismissed unless it produces a strong smell",
+      "Persistent indoor dampness and mould are associated with respiratory symptoms, allergies and asthma",
+      "Visible mould establishes a definite asthma diagnosis in every resident"
+    ],
+    "rationales": [
+      "Damp buildings can affect respiratory health as well as appearance.",
+      "Absence of a strong smell does not establish that a damp building is safe.",
+      "Evidence links persistent dampness and mould to adverse respiratory outcomes. Arrange appropriate environmental correction and clinical assessment when symptoms warrant.",
+      "An environmental risk factor cannot establish an individual clinical diagnosis by itself."
+    ],
+    "source": "https://www.who.int/publications/i/item/9789289041683",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-068",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "Ozone-producing purifier",
+    "stem": "A resident with respiratory symptoms asks whether an indoor air purifier that intentionally generates ozone is a safe way to improve room air. Which advice is appropriate?",
+    "options": [
+      "Choose it because ozone is always beneficial indoors",
+      "Increase its ozone output in a small occupied room",
+      "Use it instead of controlling any indoor smoke sources",
+      "Avoid ozone-generating purifiers because they can add harmful indoor pollution"
+    ],
+    "rationales": [
+      "Ozone is a respiratory irritant and does not provide universally safe indoor air.",
+      "A higher ozone output can increase harmful exposure.",
+      "Air cleaning does not replace removal of pollutants at their source.",
+      "Indian public health guidance advises against purifiers that generate ozone. Use suitable non-ozone alternatives and follow manufacturer instructions."
+    ],
+    "source": "https://ncdc.mohfw.gov.in/uploads/pdf/Guidance%20note%20on%20CHEST%20Clinic%20NPCCHH%20November%202025.pdf#page=13",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-069",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "Household smoke exposure pattern",
+    "stem": "A household with a smoky cooking stove includes adults who work outside during the day and a caregiver who spends several hours near the stove with a young child. Which exposure assessment is most useful?",
+    "options": [
+      "Recognize that time spent close to cooking smoke can increase the caregiver's and child's exposure",
+      "Assume all household members receive exactly the same dose regardless of their activities",
+      "Assess exposure only in the adult who earns income outside the home",
+      "Ignore children because they do not operate the stove"
+    ],
+    "rationales": [
+      "People spending longer near the source may inhale more pollutants. Women and children often experience high exposure in homes relying on smoky cooking fuels.",
+      "Exposure varies with proximity, duration, ventilation and other sources.",
+      "Indoor exposure is important even when someone does not work outside the home.",
+      "Children can be exposed while nearby even if they never operate the stove."
+    ],
+    "source": "https://www.who.int/news-room/fact-sheets/detail/household-air-pollution-and-health",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  },
+  {
+    "id": "CHN-M05-20261228-070",
+    "difficulty": "Difficult",
+    "key": "B",
+    "objective": "Clean fuel adoption and fuel stacking",
+    "stem": "A district programme reports that most families obtained a cleaner cooking stove. During follow-up, the nurse finds that many families continue using their old smoky stoves for some meals. Which measure is needed to interpret whether the programme reduced household smoke exposure?",
+    "options": [
+      "Count cleaner stoves distributed and assume complete replacement of the old stove",
+      "Assess actual use of both clean and polluting fuels and, where feasible, relevant exposure measures",
+      "Exclude households that use both stoves from the assessment",
+      "Measure only whether households recognize the name of the programme"
+    ],
+    "rationales": [
+      "Distribution measures access, not necessarily sustained use or exposure reduction.",
+      "Using more than one type of stove is fuel stacking. Continued smoky stove use may limit the health benefit, so assess actual behaviour and relevant exposure.",
+      "Excluding mixed-use households hides an important reason for limited programme effectiveness.",
+      "Recognition measures awareness rather than cooking behaviour or pollution exposure."
+    ],
+    "source": "https://iris.who.int/bitstream/handle/10665/204717/9789241565233_eng.pdf#page=43",
+    "status": "Provisional; current-main held and active semantic screen pending"
+  }
+]
