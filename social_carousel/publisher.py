@@ -497,7 +497,7 @@ def main():
             slot,h=slot_for(now,os.environ.get("IG_CRON",""))
     if os.environ.get("GITHUB_RUN_ATTEMPT")!="1": raise RuntimeError("Reruns are blocked; use a new dispatch to reconcile a confirmed test.")
     repo_name=os.environ.get("GITHUB_REPOSITORY","")
-    if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+",repo_name): raise RuntimeError("Invalid repository name.")
+    if repo_name!="lazyinvestor1209/aiims-norcet-staff-nurse-resources" or os.environ.get("GITHUB_REPOSITORY_ID")!="1471139370": raise RuntimeError("Unexpected publishing repository.")
     state=State(opts.root)
     try:
         if not opts.publish_test and not test_confirmed(state.data):
@@ -516,11 +516,15 @@ def main():
             print(f"Slot {slot} covered by {occupied} ({prior['status']}); will not publish again.")
             if prior["status"]!="published": raise RuntimeError("Prior incomplete/ambiguous slot must be reconciled manually.")
             return
-        if any(entry["status"]=="publishing" for entry in state.data["slots"].values()):
+        if any(entry["status"]=="publishing" or (key.startswith("reel-") and entry["status"]=="published" and entry.get("permalink_verified") is not True) for key,entry in state.data["slots"].items()):
             raise RuntimeError("Prior ambiguous publication must be reconciled manually.")
         meta=connected_meta(); user=meta.verify(); meta.verify_quota(user)
         print("Verified exact Instagram account @"+ACCOUNT+" before publication.")
         chosen,images,cap,metadata,_=prepare_slot(bank,state.data,h,now.date(),root=opts.root)
+        if not opts.publish_test:
+            check_now=dt.datetime.now(TZ)
+            check_cron=next((c for c,hh in CRONS.items() if hh==h),None)
+            if slot_for(check_now,check_cron)!=(slot,h): raise RuntimeError("Nominal carousel authorization changed before reservation.")
         entry={"status":"reserved",**metadata,"caption":cap}
         state.data["slots"][slot]=entry
         if opts.publish_test: state.data["test_slot"]=slot
@@ -530,6 +534,8 @@ def main():
         urls=[f"https://raw.githubusercontent.com/{repo_name}/{hosted.commit}/{i}.jpg" for i in range(1,theme.SLIDE_COUNT+1)]
         validate_public_images(urls)
         container=meta.build(user,urls,cap)
+        if not opts.publish_test and slot_for(dt.datetime.now(TZ),check_cron)!=(slot,h):
+            raise RuntimeError("Nominal carousel window closed before publish intent.")
         # Durable write-ahead intent is mandatory before the only media_publish call.
         entry.update(status="publishing",creation_id=container,media_ref=hosted.ref)
         state.save("Record " + slot + " publish intent")
@@ -547,7 +553,7 @@ def main():
             print("Post:",permalink)
             if opts.publish_test:
                 if os.environ.get("IG_PUBLISH_ENABLED","") in ("","true"):
-                    print("One-time test verified. All five daily scheduled slots are enabled.")
+                    print("One-time test verified. The three educational carousel slots are enabled.")
                 else:
                     print("One-time test verified. Scheduled slots are explicitly paused by IG_PUBLISH_ENABLED.")
         except RuntimeError:

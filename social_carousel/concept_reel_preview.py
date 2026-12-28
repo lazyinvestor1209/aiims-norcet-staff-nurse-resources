@@ -8,8 +8,9 @@ from publisher import fresh_state
 from concept_lessons import LESSONS
 
 ROOT=Path(__file__).resolve().parents[1]
-W,H,FPS,SECONDS=1080,1920,30,35
-TEACH_SECONDS=6
+W,H,FPS,SECONDS=1080,1920,30,50
+TEACH_SECONDS=9
+MOTION_FPS=10
 AUDIO_RATE=48000
 AUDIO_DESCRIPTION="Original soft tonal piano/mallet focus instrumental; gentle spaced notes, no countdown ticks, sampled music, noise or rain"
 # Dedicated 22:00 reserve; do not consume morning pairs or carousel lesson IDs.
@@ -79,7 +80,7 @@ def fit(d,x,y,text,sizes,width,height,fill,bold=False):
             return text_block(d,x,y,text,size,width,fill,bold,1.22)
     raise ValueError("Text exceeds concept Reel safe region: "+text)
 
-def teaching_frame(base,lesson,page,phase=1.0):
+def teaching_frame(base,lesson,page,phase=1.0,show_marker=True):
     im=base.copy();d=ImageDraw.Draw(im)
     # Brand header uses short section label to avoid long subject collisions.
     design.header(im,d,f"NURSING CONCEPT   •   {page+1}/5")
@@ -90,7 +91,12 @@ def teaching_frame(base,lesson,page,phase=1.0):
     count=len(nodes);width=245 if count==3 else 330;step=285 if count==3 else 405
     x0=(1080-(step*(count-1)+width))//2
     # Animated diagram: a gentle stage highlight advances as the learner reads.
+    # Keep the words steady; ease a short visual focus indicator between nodes.
+    # It dwells on each concept, then glides during the last 28% of its segment.
     active=min(count-1,int(phase*count))
+    local=max(0,min(1,(phase*count-active-.72)/.28))
+    eased=local*local*(3-2*local)
+    marker=x0+step*(active+(eased if active<count-1 else 0))+width/2
     for index,node in enumerate(nodes):
         x=x0+step*index
         fill=DEEP if index==active else "#DCEEFF"
@@ -108,6 +114,7 @@ def teaching_frame(base,lesson,page,phase=1.0):
             left=x+width+6; right=x+step-6; middle=785
             d.line((left,middle,right,middle),fill=BLUE,width=4)
             d.polygon([(right,middle),(right-11,middle-8),(right-11,middle+8)],fill=BLUE)
+    if show_marker: rr(d,(round(marker-38),878,round(marker+38),888),5,BLUE)
     fit(d,86,970,explain,(42,39,36,33),908,260,NAVY)
     rr(d,(86,1260,994,1455),25,DEEP)
     tx(d,(116,1284),"REMEMBER THIS",26,MINT,True)
@@ -129,7 +136,8 @@ def synth_focus_audio(path):
             body=math.sin(2*math.pi*hz*t)+.13*math.sin(4*math.pi*hz*t)+.035*math.sin(6*math.pi*hz*t)
             signal[i]+=volume*body*env
     chords=((48,55,62,64),(45,52,57,60),(41,48,57,60),(43,50,60,62),(48,55,59,64),
-            (45,52,57,64),(41,48,55,60),(43,50,57,62),(48,55,60,64))
+            (45,52,57,64),(41,48,55,60),(43,50,57,62),(48,55,60,64),
+            (46,53,60,62),(43,50,55,58),(45,52,59,64),(48,55,60,67))
     for idx,notes in enumerate(chords):
         at=idx*4
         for off,note,amp in zip((.0,.47,1.3,2.05),notes,(.105,.080,.062,.05)):
@@ -151,24 +159,31 @@ def render_concept_reel(output,root=ROOT,ledger=None,day=None,lesson=None):
     if len(lesson["cards"])!=5 or not lesson["source"].startswith("https://"):
         raise RuntimeError("Concept evidence or card count invalid.")
     out=Path(output);out.mkdir(parents=True,exist_ok=True);base=design.background()
-    frames=[];counts=[]
-    for page in range(5):
-        count=len(lesson["cards"][page][1]); segment=FPS*TEACH_SECONDS//count
-        for i in range(count):
-            frames.append(teaching_frame(base,lesson,page,(i+.1)/count))
-            counts.append(segment if i<count-1 else FPS*TEACH_SECONDS-segment*(count-1))
-    frames.append(design.cta_frame(base));counts.append(FPS*5)
-    frames[0].save(out/"cover.jpg",quality=93,subsampling=0)
+    teaching_frame(base,lesson,0,0.0).save(out/"cover.jpg",quality=93,subsampling=0)
     wav=out/"sound.wav";synth_focus_audio(wav)
     command=["ffmpeg","-hide_banner","-loglevel","error","-y","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}",
-             "-r",str(FPS),"-i","pipe:0","-i",str(wav),"-c:v","libx264","-preset","fast","-crf","21","-pix_fmt","yuv420p",
+             "-r",str(MOTION_FPS),"-i","pipe:0","-i",str(wav),"-c:v","libx264","-preset","fast","-crf","21","-vf",f"fps={FPS}","-pix_fmt","yuv420p",
              "-flags","+cgop","-g","60","-maxrate","8M","-bufsize","16M","-c:a","aac","-ar",str(AUDIO_RATE),"-b:a","128k",
              "-movflags","+faststart","-use_editlist","0","-t",str(SECONDS),str(out/"reel.mp4")]
     proc=subprocess.Popen(command,stdin=subprocess.PIPE)
     try:
-        for frame,n in zip(frames,counts):
-            raw=frame.tobytes()
-            for _ in range(n):proc.stdin.write(raw)
+        steps=MOTION_FPS*TEACH_SECONDS
+        for page in range(5):
+            count=len(lesson["cards"][page][1])
+            width=245 if count==3 else 330;step=285 if count==3 else 405
+            x0=(W-(step*(count-1)+width))//2
+            stills=[teaching_frame(base,lesson,page,(active+.1)/count,show_marker=False)
+                    for active in range(count)]
+            for i in range(steps):
+                phase=i/steps;active=min(count-1,int(phase*count))
+                local=max(0,min(1,(phase*count-active-.72)/.28))
+                eased=local*local*(3-2*local)
+                marker=x0+step*(active+(eased if active<count-1 else 0))+width/2
+                frame=stills[active].copy()
+                rr(ImageDraw.Draw(frame),(round(marker-38),878,round(marker+38),888),5,BLUE)
+                proc.stdin.write(frame.tobytes())
+        raw=design.cta_frame(base).tobytes()
+        for _ in range(MOTION_FPS*5):proc.stdin.write(raw)
         proc.stdin.close()
         if proc.wait()!=0:raise RuntimeError("FFmpeg failed.")
     except BaseException:

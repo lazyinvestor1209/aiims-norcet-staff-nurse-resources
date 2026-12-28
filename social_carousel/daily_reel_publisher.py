@@ -157,7 +157,7 @@ CONCEPT_AUDIO="Original soft tonal piano/mallet focus instrumental; gentle space
 def paired_parent(ledger,day,bank):
     key=day.isoformat()+"-06"
     parent=ledger["slots"].get(key,{})
-    if (parent.get("status")!="published" or not re.fullmatch(r"https://(?:www\\.)?instagram\\.com/p/[A-Za-z0-9_-]+/?",parent.get("permalink",""))
+    if (parent.get("status")!="published" or not re.fullmatch(r"https://(?:www\.)?instagram\.com/p/[A-Za-z0-9_-]+/?",parent.get("permalink",""))
             or parent.get("content_mode")!="concept" or not parent.get("concept_id")):
         raise RuntimeError("07 Reel requires verified same-day 06 concept; no substitute.")
     from paired_topics import PAIRS
@@ -178,14 +178,14 @@ def verify_concept_preview(folder,ledger,lesson,inventory):
     if (e.get("content_mode")!="concept_reel" or e.get("concept_id")!=lesson["id"]
             or e.get("topic")!=lesson["topic"] or e.get("subject")!=lesson["subject"]
             or e.get("source")!=lesson["source"] or e.get("source_name")!=lesson["source_name"]
-            or not lesson["source"].startswith("https://") or e.get("duration_seconds")!=35
-            or e.get("teaching_cards")!=5 or e.get("teaching_seconds_each")!=6 or e.get("audio")!=CONCEPT_AUDIO):
+            or not lesson["source"].startswith("https://") or e.get("duration_seconds")!=50
+            or e.get("teaching_cards")!=5 or e.get("teaching_seconds_each")!=9 or e.get("audio")!=CONCEPT_AUDIO):
         raise RuntimeError("Concept Reel evidence/source/timing mismatch.")
     caption=(folder/"caption.txt").read_text(encoding="utf-8").strip()
     if (not caption or len(caption)>2200 or "@sarkaripe.nursing" not in caption
             or "sarkaripe.pages.dev" not in caption or lesson["source"] not in caption):
         raise RuntimeError("Concept Reel caption lacks reviewed source/brand.")
-    return caption,verify_daily_assets(folder,seconds=35),e
+    return caption,verify_daily_assets(folder,seconds=50),e
 
 def prepare_reel(root,folder,ledger,bank,day,hour):
     if hour==22:
@@ -195,7 +195,7 @@ def prepare_reel(root,folder,ledger,bank,day,hour):
         caption,hashes,evidence=verify_concept_preview(folder,ledger,lesson,REEL_LESSONS)
         metadata={"content_mode":"concept_reel","concept_id":lesson["id"],"concept_reel_id":lesson["id"],
                   "topic":lesson["topic"],"questions":[],"stems":[],
-                  "evidence":[{"source":lesson["source_name"],"links":[lesson["source"]],"duration_seconds":35}]}
+                  "evidence":[{"source":lesson["source_name"],"links":[lesson["source"]],"duration_seconds":50}]}
         return [],caption,hashes,metadata
     if hour not in (7,20): raise RuntimeError("Unknown Reel slot.")
     from daily_reel_preview import select_daily_question,render_daily_reel

@@ -108,6 +108,9 @@ class FactGuardTests(unittest.TestCase):
                            "paired_stem_hash":q.stem_hash,"paired_stem_text":q.stem}
         got,parent,paired=p.paired_parent(state,DAY,bank)
         self.assertEqual((got,paired),(key,q))
+        state["slots"][key]["permalink"]="https://example.com/p/morning/"
+        with self.assertRaises(RuntimeError):p.paired_parent(state,DAY,bank)
+        state["slots"][key]["permalink"]="https://www.instagram.com/p/morning/"
         self.assertNotIn(q,p.eligible_facts(p.ROOT,state,bank))
         self.assertIn(q,p.eligible_facts(p.ROOT,state,bank,key))
         state["used_ids"].append(q.id)
