@@ -1,0 +1,202 @@
+[
+  {
+    "id": "NM11-001",
+    "d": "E",
+    "chapter": "Nursing-Foundations",
+    "topic": "Community medicines administration printed record",
+    "stem": "An adult receives support with prescribed medicines from a community social care service. The caregiver needs a form for recording each scheduled dose that was actually given. Under NICE NG67, which document should the dispensing pharmacy consider providing?",
+    "opts": [
+      "A printed medicines administration record.",
+      "A printed medication information leaflet.",
+      "The pharmacy's dispensing label alone.",
+      "A copy of the general prescription receipt."
+    ],
+    "rationales": [
+      "A printed medicines administration record supports safe recording of what was given and when. Staff still need to verify the current authorized prescription and record each administration.",
+      "A medicine information leaflet explains a medicine and possible adverse effects but does not provide a record for each administered dose.",
+      "A dispensing label identifies the medicine and instructions but does not document each actual administration.",
+      "A receipt documents dispensing or transaction details, not administration to the person."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng67/resources/managing-medicines-for-adults-receiving-social-care-in-the-community-pdf-1837578800581#page=20"
+  },
+  {
+    "id": "NM11-002",
+    "d": "E",
+    "chapter": "Anatomy-and-Physiology",
+    "topic": "Postcapillary venules leukocyte emigration",
+    "stem": "During an inflammatory reaction, white blood cells leave the blood through small vessels immediately downstream from the capillary network. Which vessels are particularly involved in this movement into tissue?",
+    "opts": [
+      "Venules.",
+      "Elastic arteries.",
+      "Large veins.",
+      "Aortic sinuses."
+    ],
+    "rationales": [
+      "Venules, especially postcapillary venules, are important sites where leukocytes adhere to vessel walls and move into surrounding tissue.",
+      "Elastic arteries conduct blood under relatively high pressure and are not the usual site described.",
+      "Large veins return blood centrally; leukocyte movement into tissue mainly occurs in the smaller microvessels.",
+      "Aortic sinuses are large-vessel structures near the heart, not postcapillary tissue vessels."
+    ],
+    "src": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels"
+  },
+  {
+    "id": "NM11-003",
+    "d": "E",
+    "chapter": "Anatomy-and-Physiology",
+    "topic": "Arterial tunica intima wavy histological appearance",
+    "stem": "A student compares two blood vessels under a microscope. One has a thick smooth-muscle middle layer and a wavy inner lining caused in part by contraction of that muscle. Which vessel is most likely shown?",
+    "opts": [
+      "An artery.",
+      "A vein with a thin muscular wall.",
+      "A lymphatic capillary.",
+      "A blood capillary."
+    ],
+    "rationales": [
+      "Arteries typically have a prominent tunica media containing smooth muscle. Partial contraction can make their inner lining appear wavy on a section.",
+      "A vein typically has a thinner smooth-muscle layer compared with a corresponding artery; this is not the characteristic appearance described.",
+      "Lymphatic capillaries have delicate endothelial walls without a thick smooth-muscle middle layer.",
+      "Blood capillaries are mainly a single endothelial-cell layer for exchange, not a thick muscular vessel."
+    ],
+    "src": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels"
+  },
+  {
+    "id": "NM11-004",
+    "d": "M",
+    "chapter": "Community-Health-Nursing",
+    "topic": "Community DMPA referral when late beyond grace period",
+    "stem": "A woman using injectable DMPA contacts an ASHA more than four weeks after the scheduled repeat-injection date. Her pregnancy status cannot be established during the community visit. Which next step aligns with India's national injectable-contraceptive reference manual?",
+    "opts": [
+      "Arrange facility-based clinical assessment before the next injection.",
+      "Give the injection during the home visit without reviewing pregnancy possibility.",
+      "Ask her to wait until the next scheduled three-month cycle before assessment.",
+      "Assume she is protected for another month because she previously received DMPA."
+    ],
+    "rationales": [
+      "The facility-based provider supports assessment when pregnancy needs to be ruled out after the grace period. The authorized provider can then advise appropriate contraception, including backup protection when required.",
+      "A late dose beyond the grace period requires the relevant pregnancy and eligibility assessment, not automatic administration.",
+      "Delaying assessment can unnecessarily interrupt contraception and leave the person at risk of unwanted pregnancy.",
+      "The previous injection cannot be assumed to provide continuing protection beyond the specified timing allowance."
+    ],
+    "src": "https://nhm.gov.in/images/pdf/programmes/family-planing/guidelines/Reference_Manual_Injectable_Contraceptives.pdf#page=55"
+  },
+  {
+    "id": "NM11-005",
+    "d": "M",
+    "chapter": "Pharmacology",
+    "topic": "Discharge medicine changes and reasons in transfer handover",
+    "stem": "A patient is discharged after an admission during which one chronic medicine was stopped and another was restarted at a lower dose. The discharge list states the medicines now prescribed but does not explain the changes. What additional information should the nurse ensure is shared with the receiving care team?",
+    "opts": [
+      "Which medicines changed and the clinical reasons for the changes.",
+      "Only the total number of medicines before discharge.",
+      "The original pre-admission prescription without the updated changes.",
+      "The hospital dispensing department's opening hours only."
+    ],
+    "rationales": [
+      "A complete transfer record includes medicines started, stopped or adjusted and why. This helps the receiving team avoid unintentionally restarting a stopped drug or reversing an intended dose change.",
+      "The number of medicines alone does not explain which treatments were altered or why.",
+      "The old prescription can help reconcile medicines but must not replace the updated verified plan.",
+      "Pharmacy opening hours may be useful to the patient but do not explain clinical treatment changes."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng5/evidence/full-guideline-pdf-6775454#page=33"
+  },
+  {
+    "id": "NM11-006",
+    "d": "M",
+    "chapter": "Musculoskeletal-System",
+    "topic": "External fixation specialist ankle range splinting",
+    "stem": "A patient with a lower-leg fracture is undergoing rehabilitation while an external fixator remains in place. The therapy team identifies a risk of losing ankle range of movement. Which measure should the nurse anticipate as part of the approved rehabilitation programme?",
+    "opts": [
+      "Specialized splinting to help maintain ankle range of movement.",
+      "Delay ankle-focused rehabilitation until the fixator is removed.",
+      "Prescribe only general bed exercises without reviewing ankle support.",
+      "Progress to unrestricted weight-bearing to maintain ankle motion."
+    ],
+    "rationales": [
+      "NICE traumatic injury rehabilitation guidance specifically recommends specialized splinting to maintain ankle range in people with external fixation for lower-limb fractures. The specialist determines the safe plan and fit.",
+      "NICE supports appropriate specialist splinting during external fixation rather than waiting until removal when loss of movement is a concern.",
+      "General exercises can help but do not replace targeted ankle support when range is at risk.",
+      "Weight-bearing must remain within documented fracture restrictions and is not the treatment for this specific problem."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng211/resources/rehabilitation-after-traumatic-injury-pdf-66143770162117#page=53"
+  },
+  {
+    "id": "NM11-007",
+    "d": "M",
+    "chapter": "Obstetric-and-Midwifery-Nursing",
+    "topic": "Breastfeeding privacy and necessary postnatal observations",
+    "stem": "A clinically stable postnatal mother is expressing milk and asks for extra privacy. Routine maternal observations are due. Which response best respects her preferences while maintaining safe postnatal care?",
+    "opts": [
+      "Agree a private arrangement and coordinate necessary observations with her.",
+      "Complete the observations first without asking whether a short agreed interval is possible.",
+      "Reschedule all maternal observations until the next shift because she needs privacy.",
+      "Perform observations only after the baby has fed, without discussing her preference."
+    ],
+    "rationales": [
+      "Discuss her preference, protect privacy where possible and arrange routine observations safely. Urgent clinical concerns take priority and should be explained sensitively.",
+      "If observations are not urgent, discuss timing and privacy rather than assuming a fixed sequence. If urgent, explain why timely checks are needed.",
+      "Deferring all observations to another shift can delay important maternal monitoring and is not a safe blanket rule.",
+      "Feeding and observation timing should be coordinated with the mother and clinical needs, rather than a rigid rule without discussion."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng194/chapter/recommendations"
+  },
+  {
+    "id": "NM11-008",
+    "d": "M",
+    "chapter": "Musculoskeletal-System",
+    "topic": "Early bespoke thermoplastic hand orthoses after traumatic injury",
+    "stem": "An adult recovering from a complex upper-limb injury has restricted motion of the hand and fingers. The hand therapy service is assessing rehabilitation needs. NICE NG211 supports which early intervention when clinically appropriate?",
+    "opts": [
+      "An individually fitted thermoplastic splint to preserve movement.",
+      "A generic splint without assessment of the specific hand impairment.",
+      "Wait until recovery plateaus before considering an orthosis.",
+      "Start unrestricted strengthening before the treating team clears loading."
+    ],
+    "rationales": [
+      "A bespoke thermoplastic splint can be shaped to the person's anatomy and impairment. Early specialist fitting aims to maintain range of movement and function without compromising injury protection.",
+      "A generic device may not match the injury, posture, skin condition or movement goals. Individual fitting is preferred when indicated.",
+      "Early specialist intervention may help preserve movement instead of waiting for established stiffness.",
+      "Strengthening must follow the clinical restrictions and should not replace the recommended splinting intervention."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng211/resources/rehabilitation-after-traumatic-injury-pdf-66143770162117#page=53"
+  },
+  {
+    "id": "NM11-009",
+    "d": "M",
+    "chapter": "Oncology-and-Palliative-Care",
+    "topic": "Neutropenic sepsis empiric glycopeptide not solely due to CVC",
+    "stem": "An adult receiving cancer treatment has suspected neutropenic sepsis, a central venous catheter and no current clinical or local microbiological indication for glycopeptide therapy. Broad-spectrum empiric intravenous treatment is being started promptly. Under NICE CG151, what additional antibiotic decision should the nurse anticipate?",
+    "opts": [
+      "Do not automatically add a glycopeptide solely because the patient has a central venous catheter.",
+      "Add a glycopeptide to every empiric regimen whenever a central catheter is present.",
+      "Continue glycopeptide empirically until the catheter is removed, irrespective of review.",
+      "Replace the selected broad-spectrum beta-lactam regimen with glycopeptide monotherapy."
+    ],
+    "rationales": [
+      "The guidance does not recommend routine empiric glycopeptide therapy solely due to central venous access. The treating team should add it when specific clinical or local microbiological indications are present.",
+      "The catheter may influence assessment but is not, by itself, an indication for this automatic antibiotic addition.",
+      "Duration and need for any additional antibiotic should be reviewed against patient-specific and microbiological indications. A catheter alone does not justify ongoing treatment.",
+      "Glycopeptide monotherapy would not provide the broad coverage required for initial neutropenic sepsis management."
+    ],
+    "src": "https://www.nice.org.uk/guidance/cg151/resources/neutropenic-sepsis-prevention-and-management-in-people-with-cancer-pdf-35109626262469#page=14"
+  },
+  {
+    "id": "NM11-010",
+    "d": "M",
+    "chapter": "Renal-and-Urinary-System",
+    "topic": "Oral hydration around IV iodine contrast in higher AKI risk",
+    "stem": "An adult at increased risk of contrast-associated acute kidney injury is scheduled for an intravenous iodine-based contrast procedure. The patient can drink safely, has no current fluid restriction, and the clinical team has agreed their hydration plan. Which preventive nursing measure is supported by NICE NG148?",
+    "opts": [
+      "Support oral hydration before and after the procedure as planned.",
+      "Give oral fluids only before the procedure and routinely restrict them afterward.",
+      "Provide fluids afterward only, even when the agreed plan includes pre-procedure hydration.",
+      "Use routine IV hydration in every patient who can drink safely, regardless of individual assessment."
+    ],
+    "rationales": [
+      "Appropriate oral hydration before and after intravenous iodine-based contrast is recommended for adults at increased risk of contrast-associated AKI. Individual clinical factors may require a different plan.",
+      "The preventive guidance includes hydration on both sides of the procedure; routine post-procedure fluid restriction is not specified for this case.",
+      "Post-procedure hydration alone omits the other part of the recommended prevention plan.",
+      "IV fluids may be indicated in selected patients, but they are not automatically required in every adult who can drink safely."
+    ],
+    "src": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations"
+  }
+]
