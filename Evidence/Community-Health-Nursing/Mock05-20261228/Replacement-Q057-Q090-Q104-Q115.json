@@ -1,0 +1,86 @@
+[
+  {
+    "id": "CHN-M05-20261228-057",
+    "difficulty": "Medium",
+    "key": "A",
+    "objective": "Saathiya peer-session diary",
+    "stem": "A trained adolescent peer educator conducts several weekly group sessions under RKSK. The ASHA asks the educator to maintain the routine diary used by the programme. Which information should be recorded?",
+    "options": [
+      "A brief session overview and number of participants",
+      "Each adolescent's detailed private clinical diagnosis",
+      "A list of medicines prescribed independently during the sessions",
+      "Only the total number of adolescents living in the village"
+    ],
+    "rationales": [
+      "The programme describes a diary recording a brief overview of sessions and number of participants. This helps monitor peer education activity.",
+      "Peer discussion records do not require detailed private clinical diagnoses; protect confidentiality.",
+      "Peer educators do not independently prescribe medicines.",
+      "The village population count may assist planning but does not document the weekly sessions delivered."
+    ],
+    "source": "https://www.nhm.gov.in/New_Updates_2018/NHM_Components/RMNCHA/AH/guidelines/Implementation_Guidelines_Rashtriya_Kishor_Swasthya_Karyakram%28RKSK%29_2018.pdf#page=28",
+    "status": "Provisional substitution after exact active-bank objective hold; full held and active readback pending"
+  },
+  {
+    "id": "CHN-M05-20261228-090",
+    "difficulty": "Difficult",
+    "key": "B",
+    "objective": "Food security allowance entitlement distinction",
+    "stem": "On a working day at one eligible primary school, a meal is not provided because cooking fuel is unavailable. At another eligible school, meals are offered as scheduled but an individual child chooses not to eat the offered meal. Which distinction follows the Mid-Day Meal Rules, 2015 under the National Food Security Act?",
+    "options": [
+      "Both situations automatically entitle every enrolled child to the food security allowance",
+      "The unavailable meal triggers the prescribed allowance; declining an offered meal does not establish such a claim",
+      "Only a child who declines the offered meal can claim the prescribed allowance",
+      "Neither situation is covered unless non-availability continues for an entire month"
+    ],
+    "rationales": [
+      "Entitlement depends on the scheme's rules and an actual failure to provide the meal, not an automatic payment to every enrolled child in both situations.",
+      "The rules provide a food security allowance when an eligible school meal is not supplied for specified reasons, payable by the stated deadline. They exclude a claim merely because an offered meal was not eaten.",
+      "A child's decision not to take an available offered meal is specifically distinguished from failure to provide it.",
+      "The allowance provision applies to failure on a school day; it does not require an entire month of missed meals."
+    ],
+    "source": "https://pmposhan.education.gov.in/Files/MDM_Rules/MDM-Rules-Without_DO_Letters/MDMRules2015.pdf#page=4",
+    "status": "Provisional substitution after exact active-bank objective hold; full held and active readback pending"
+  },
+  {
+    "id": "CHN-M05-20261228-104",
+    "difficulty": "Easy",
+    "key": "D",
+    "objective": "Pedestrian low-light visibility",
+    "stem": "A person must walk along a road near dusk where drivers may have difficulty seeing pedestrians. Which additional measure helps the person become more visible?",
+    "options": [
+      "Wear dark nonreflective clothing",
+      "Walk behind a parked vehicle to hide from traffic",
+      "Keep reflective materials inside a closed bag",
+      "Wear bright clothing or reflective material"
+    ],
+    "rationales": [
+      "Dark clothing can make a pedestrian harder to see in poor light.",
+      "Drivers may not see someone hidden by vehicles or other obstacles.",
+      "Reflective material is useful when visible to drivers, rather than hidden inside a bag.",
+      "Bright or reflective materials can improve visibility, together with safe walking routes and attention to traffic."
+    ],
+    "source": "https://nhm.gov.in/images/pdf/programmes/RKSK/Medical_Officer_Training_Manual/Resource_Book_Medical_Officer.pdf#page=242",
+    "status": "Provisional substitution after exact active-bank objective hold; full held and active readback pending"
+  },
+  {
+    "id": "CHN-M05-20261228-115",
+    "difficulty": "Medium",
+    "key": "C",
+    "objective": "ANM mentoring Saathiya peer educators",
+    "stem": "Several Saathiya peer educators from different villages have unresolved questions from their weekly adolescent health sessions. Which arrangement supports their ongoing learning under the RKSK peer education programme?",
+    "options": [
+      "Ask each peer educator to provide independent clinical answers before consultation",
+      "Send the educators' unresolved questions directly to adolescents for group voting",
+      "Bring the peer educators together at the regular meeting to clarify concerns with ANM support",
+      "Cancel further peer education sessions until all questions can be reviewed at a district conference"
+    ],
+    "rationales": [
+      "Peer educators should work within their training and seek support rather than independently resolve clinical matters.",
+      "Group discussion is useful but does not replace trained guidance when uncertainties remain.",
+      "The NHM programme description includes meetings across villages where Saathiya can clarify issues encountered during sessions with the ANM's help.",
+      "Regular mentoring provides an available support pathway without unnecessary cancellation of community sessions."
+    ],
+    "source": "https://nhm.gov.in/NTCP/Surveys-Reports-Publications/index1.php?lang=1&level=3&lid=493&sublinkid=1249",
+    "status": "Provisional substitution after exact active-bank objective hold; full held and active readback pending"
+  }
+]
