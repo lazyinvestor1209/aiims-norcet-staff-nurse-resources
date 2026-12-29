@@ -1,0 +1,642 @@
+[
+  {
+    "id": "ssc:english-comprehension-vocabulary-p01-001",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Identify the event that ends a temporary arrangement described with until",
+    "difficulty": "easy",
+    "text": "Read: While the main entrance was being repaired, the library used a side door. A notice said the side door would remain in use until the new entrance ramp was ready. The workers completed the ramp on Friday. What event brought the temporary entrance arrangement to an end?",
+    "options": [
+      "The notice was printed.",
+      "The side door was first opened.",
+      "The new entrance ramp was completed.",
+      "The library acquired new books."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The notice announced the arrangement but did not specify its printing as the endpoint.",
+      "Opening the side door began the temporary arrangement; it did not end it.",
+      "The word until identifies the ramp being ready as the stopping point. The workers completed it on Friday.",
+      "The passage does not mention new books or link them to the entrance."
+    ],
+    "rationale": "A. Incorrect. The notice announced the arrangement but did not specify its printing as the endpoint.\n\nB. Incorrect. Opening the side door began the temporary arrangement; it did not end it.\n\nC. Correct. The word until identifies the ramp being ready as the stopping point. The workers completed it on Friday.\n\nD. Incorrect. The passage does not mention new books or link them to the entrance.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original passages and contexts; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-comprehension-vocabulary-p01-002",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Identify the earlier condition of an item that an inspection note records",
+    "difficulty": "easy",
+    "text": "Read: Before borrowing a book, Leena showed the librarian a torn corner on its cover. The librarian entered a note marked Previous damage on the loan slip. The book was then issued to Leena. What did the note establish?",
+    "options": [
+      "The cover was already damaged before Leena borrowed the book.",
+      "Leena would receive a new book instead.",
+      "The librarian had repaired the cover.",
+      "Leena had torn the cover after borrowing it."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The damage was shown to the librarian before the book was issued. The note records that existing condition.",
+      "The same book was issued after the note; no replacement is mentioned.",
+      "Recording existing damage does not mean it was repaired.",
+      "The torn corner was already present before the loan, not created by Leena afterwards."
+    ],
+    "rationale": "A. Correct. The damage was shown to the librarian before the book was issued. The note records that existing condition.\n\nB. Incorrect. The same book was issued after the note; no replacement is mentioned.\n\nC. Incorrect. Recording existing damage does not mean it was repaired.\n\nD. Incorrect. The torn corner was already present before the loan, not created by Leena afterwards.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original passages and contexts; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-comprehension-vocabulary-p01-003",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Distinguish a measured result from a prediction explicitly attributed to a schedule",
+    "difficulty": "easy",
+    "text": "Read: The printed schedule estimated that a guided walk would take 50 minutes. At the finish, the guide checked her watch and entered 43 minutes in the activity record. She did not change the printed schedule. Which duration represents the walk that actually took place?",
+    "options": [
+      "50 minutes from the estimate",
+      "93 minutes by adding both figures",
+      "7 minutes from the difference",
+      "43 minutes from the activity record"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Fifty minutes was the estimate made before the walk, not the measured duration.",
+      "The two numbers describe the same walk in different ways and should not be added.",
+      "Seven minutes is the difference between the estimated and actual durations, not the duration itself.",
+      "The guide measured 43 minutes after completing the walk and entered that actual duration in the record."
+    ],
+    "rationale": "A. Incorrect. Fifty minutes was the estimate made before the walk, not the measured duration.\n\nB. Incorrect. The two numbers describe the same walk in different ways and should not be added.\n\nC. Incorrect. Seven minutes is the difference between the estimated and actual durations, not the duration itself.\n\nD. Correct. The guide measured 43 minutes after completing the walk and entered that actual duration in the record.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original passages and contexts; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-comprehension-vocabulary-p01-004",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Extract the action immediately preceding a specified event in a chronological passage",
+    "difficulty": "easy",
+    "text": "Read: The volunteer counted the donated exercise books, attached a label to each box and then sealed the boxes. Finally, she carried them to the collection table. What did she do immediately before sealing the boxes?",
+    "options": [
+      "Carried them to the collection table",
+      "Attached a label to each box",
+      "Counted the exercise books",
+      "Opened the sealed boxes again"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Carrying the boxes happened after sealing them.",
+      "The sequence says she attached labels and then sealed the boxes. Labelling was the immediately preceding action.",
+      "Counting happened before labelling, so it was not the action immediately before sealing.",
+      "The passage does not say that she reopened any box."
+    ],
+    "rationale": "A. Incorrect. Carrying the boxes happened after sealing them.\n\nB. Correct. The sequence says she attached labels and then sealed the boxes. Labelling was the immediately preceding action.\n\nC. Incorrect. Counting happened before labelling, so it was not the action immediately before sealing.\n\nD. Incorrect. The passage does not say that she reopened any box.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original passages and contexts; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-comprehension-vocabulary-p01-005",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify damp as slightly wet rather than completely soaked",
+    "difficulty": "easy",
+    "text": "The towel was still damp after hanging outside for an hour. What does damp mean?",
+    "options": [
+      "Completely dry",
+      "Slightly wet",
+      "Very heavy",
+      "Unusually cold"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "A completely dry towel has no moisture, unlike a damp one.",
+      "Damp means containing a small amount of moisture, or slightly wet.",
+      "Heaviness concerns weight, which is not the meaning of damp.",
+      "A damp towel may feel cool, but damp refers to moisture, not temperature."
+    ],
+    "rationale": "A. Incorrect. A completely dry towel has no moisture, unlike a damp one.\n\nB. Correct. Damp means containing a small amount of moisture, or slightly wet.\n\nC. Incorrect. Heaviness concerns weight, which is not the meaning of damp.\n\nD. Incorrect. A damp towel may feel cool, but damp refers to moisture, not temperature.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original passages and contexts; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-comprehension-vocabulary-p01-006",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Identify urban as the contextual opposite of rural",
+    "difficulty": "easy",
+    "text": "Choose the opposite of rural in the phrase a rural area.",
+    "options": [
+      "Agricultural",
+      "Remote",
+      "Urban",
+      "Quiet"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Agricultural areas are often rural, so this is not the opposite.",
+      "Remote describes distance from other places; a rural area may be remote, but the terms are not opposites.",
+      "Rural refers to the countryside, while urban refers to towns and cities, the contextual opposite.",
+      "Quiet describes sound or activity rather than whether an area is in the countryside or a town."
+    ],
+    "rationale": "A. Incorrect. Agricultural areas are often rural, so this is not the opposite.\n\nB. Incorrect. Remote describes distance from other places; a rural area may be remote, but the terms are not opposites.\n\nC. Correct. Rural refers to the countryside, while urban refers to towns and cities, the contextual opposite.\n\nD. Incorrect. Quiet describes sound or activity rather than whether an area is in the countryside or a town.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original passages and contexts; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-comprehension-vocabulary-p01-007",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Recognise standard spelling of calendar",
+    "difficulty": "easy",
+    "text": "Choose the correctly spelt word for a chart showing the days and months of a year.",
+    "options": [
+      "Calendar",
+      "Calender",
+      "Callendar",
+      "Calandar"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Calendar is the correct standard spelling for a chart of dates.",
+      "Calender has e instead of a before the final r; it is not the spelling of the date chart.",
+      "Callendar adds an unnecessary second l.",
+      "Calandar has a instead of e after l, so it is incorrectly spelt."
+    ],
+    "rationale": "A. Correct. Calendar is the correct standard spelling for a chart of dates.\n\nB. Incorrect. Calender has e instead of a before the final r; it is not the spelling of the date chart.\n\nC. Incorrect. Callendar adds an unnecessary second l.\n\nD. Incorrect. Calandar has a instead of e after l, so it is incorrectly spelt.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original passages and contexts; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-comprehension-vocabulary-p01-008",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Interpret under one's nose as being very near but overlooked",
+    "difficulty": "easy",
+    "text": "Kavita searched the room for her keys, but they were under her nose on the table. What does under her nose mean here?",
+    "options": [
+      "The keys were hidden far away.",
+      "The keys belonged to someone else.",
+      "The table had been moved secretly.",
+      "The keys were very close and she had failed to notice them."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The expression suggests closeness, not a distant hiding place.",
+      "It does not describe who owns the keys.",
+      "The table's movement is not implied; the expression concerns how easily something should have been noticed.",
+      "Under one's nose means something is very near or obvious but has been overlooked."
+    ],
+    "rationale": "A. Incorrect. The expression suggests closeness, not a distant hiding place.\n\nB. Incorrect. It does not describe who owns the keys.\n\nC. Incorrect. The table's movement is not implied; the expression concerns how easily something should have been noticed.\n\nD. Correct. Under one's nose means something is very near or obvious but has been overlooked.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original passages and contexts; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-comprehension-vocabulary-p01-009",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Attribute an explicitly expressed judgement to the correct speaker in a multi-view passage",
+    "difficulty": "medium",
+    "text": "Read: At the planning meeting, the architect said the wider staircase would cost more than the original design. A resident replied that the extra width was necessary for people carrying bulky bags. The secretary recorded both views without giving an opinion. Which judgement was expressed by the resident?",
+    "options": [
+      "The wider staircase would cost less.",
+      "The secretary supported the design.",
+      "The original design had already been built.",
+      "The extra width was necessary for people carrying bulky bags."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The architect actually predicted a higher cost; the resident did not claim a lower cost.",
+      "The secretary recorded both views without expressing support or opposition.",
+      "Neither speaker says that the staircase had already been built.",
+      "The second sentence explicitly attributes the need for extra width to the resident."
+    ],
+    "rationale": "A. Incorrect. The architect actually predicted a higher cost; the resident did not claim a lower cost.\n\nB. Incorrect. The secretary recorded both views without expressing support or opposition.\n\nC. Incorrect. Neither speaker says that the staircase had already been built.\n\nD. Correct. The second sentence explicitly attributes the need for extra width to the resident.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original passages and contexts; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-comprehension-vocabulary-p01-010",
+    "chapterId": "english-comprehension",
+    "topicId": "interpretation",
+    "objective": "Interpret a figurative safety net from its practical role in supporting learners after setbacks",
+    "difficulty": "medium",
+    "text": "Read: The college introduced a small emergency fund for students whose travel money ran out. It was not meant to pay every student's regular expenses. The principal called it a safety net for those who faced an unexpected shortfall. What does safety net mean in this passage?",
+    "options": [
+      "A physical net used near college buses",
+      "A punishment for students who spent money",
+      "A backup source of help when a student faces an unexpected difficulty",
+      "A permanent payment to every student"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The phrase is figurative, not a description of a physical object.",
+      "The fund provides help rather than imposing a punishment.",
+      "A safety net is a form of protection or backup support. Here it helps students when an unexpected money shortage occurs.",
+      "The passage explicitly says the fund is not meant to cover every student's regular expenses."
+    ],
+    "rationale": "A. Incorrect. The phrase is figurative, not a description of a physical object.\n\nB. Incorrect. The fund provides help rather than imposing a punishment.\n\nC. Correct. A safety net is a form of protection or backup support. Here it helps students when an unexpected money shortage occurs.\n\nD. Incorrect. The passage explicitly says the fund is not meant to cover every student's regular expenses.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original passages and contexts; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-comprehension-vocabulary-p01-011",
+    "chapterId": "english-comprehension",
+    "topicId": "interpretation",
+    "objective": "Infer the statistical reporting scope clarified by a parenthetical qualification",
+    "difficulty": "medium",
+    "text": "Read: The centre recorded 120 visitors on Saturday (staff members were excluded from this count). It also remained open later than usual. The report did not record how many staff members were present. What is the function of the information in parentheses?",
+    "options": [
+      "It gives the number of staff members.",
+      "It clarifies which people were not included in the visitor total.",
+      "It explains why the centre stayed open later.",
+      "It says that exactly 120 staff members worked that day."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The parenthetical information excludes staff but does not provide their number.",
+      "The words in parentheses define the scope of the reported 120: staff members were not included.",
+      "The reason for the extended opening hours is not given in the parenthetical information.",
+      "The total of 120 refers to recorded visitors, not staff members."
+    ],
+    "rationale": "A. Incorrect. The parenthetical information excludes staff but does not provide their number.\n\nB. Correct. The words in parentheses define the scope of the reported 120: staff members were not included.\n\nC. Incorrect. The reason for the extended opening hours is not given in the parenthetical information.\n\nD. Incorrect. The total of 120 refers to recorded visitors, not staff members.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original passages and contexts; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-comprehension-vocabulary-p01-012",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Distinguish consideration of a proposed change from its actual approval or implementation",
+    "difficulty": "medium",
+    "text": "Read: A ferry operator proposed an additional evening sailing on weekends and submitted its application for the necessary port permission. The permission application is still pending. The operator said the sailing would be added only after that permission was granted. For now, the published departure schedule is unchanged. Which statement accurately reports the position at this point?",
+    "options": [
+      "The extra sailing is proposed but has not yet been authorised or added.",
+      "The extra sailing has already been authorised and is running.",
+      "The operator has permanently abandoned the proposed sailing.",
+      "The port has approved the proposal without any conditions."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The proposal and permission application are described, but the sailing is conditional on permission and the existing schedule is unchanged. No approval or implementation has occurred yet.",
+      "The passage says the sailing will be added only after permission and that the schedule remains unchanged.",
+      "Applying for permission shows the proposal remains under consideration; permanent abandonment is not stated.",
+      "The passage does not report any approval or its conditions."
+    ],
+    "rationale": "A. Correct. The proposal and permission application are described, but the sailing is conditional on permission and the existing schedule is unchanged. No approval or implementation has occurred yet.\n\nB. Incorrect. The passage says the sailing will be added only after permission and that the schedule remains unchanged.\n\nC. Incorrect. Applying for permission shows the proposal remains under consideration; permanent abandonment is not stated.\n\nD. Incorrect. The passage does not report any approval or its conditions.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original passages and contexts; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-comprehension-vocabulary-p01-013",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Infer intended audience of instructions from role-specific tasks and use of second person",
+    "difficulty": "medium",
+    "text": "Read: Before your first shift, collect a name badge from the reception desk. A coordinator will show you how to sort donated clothes and record each box. If a visitor asks about a donation receipt, direct them to the coordinator rather than issuing one yourself. Who is this passage mainly written for?",
+    "options": [
+      "Visitors who want to donate clothes",
+      "People applying for donation receipts",
+      "New volunteers starting work at the donation centre",
+      "Customers buying name badges from the reception desk"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Visitors donating clothes do not normally sort boxes or work shifts at the centre.",
+      "People requesting receipts are mentioned as people the reader may encounter, not the people being instructed.",
+      "The instructions refer to the reader's first shift, training from a coordinator, and assigned duties. These clues identify new volunteers preparing to work at the centre.",
+      "The badge is issued so volunteers can identify themselves. The passage is not advertising badges for sale."
+    ],
+    "rationale": "A. Incorrect. Visitors donating clothes do not normally sort boxes or work shifts at the centre.\n\nB. Incorrect. People requesting receipts are mentioned as people the reader may encounter, not the people being instructed.\n\nC. Correct. The instructions refer to the reader's first shift, training from a coordinator, and assigned duties. These clues identify new volunteers preparing to work at the centre.\n\nD. Incorrect. The badge is issued so volunteers can identify themselves. The passage is not advertising badges for sale.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original passages and contexts; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-comprehension-vocabulary-p01-014",
+    "chapterId": "english-vocabulary",
+    "topicId": "confusable-words",
+    "objective": "Distinguish complement meaning complete or enhance from compliment meaning praise",
+    "difficulty": "medium",
+    "text": "Choose the correct pair: The blue curtains ___ the cream walls, and the guest paid the decorator a ___.",
+    "options": [
+      "complement; compliment",
+      "compliment; complement",
+      "complement; complement",
+      "compliment; compliment"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Complement means combine well with something and improve its effect. A compliment is an expression of praise.",
+      "Curtains do not praise the walls, and a guest's praise is a compliment, not a complement in this context.",
+      "Complement fits the first blank but not the second. The guest expressed praise, so the noun is compliment.",
+      "Compliment fits the second blank, but the curtains enhance the walls rather than praise them."
+    ],
+    "rationale": "A. Correct. Complement means combine well with something and improve its effect. A compliment is an expression of praise.\n\nB. Incorrect. Curtains do not praise the walls, and a guest's praise is a compliment, not a complement in this context.\n\nC. Incorrect. Complement fits the first blank but not the second. The guest expressed praise, so the noun is compliment.\n\nD. Incorrect. Compliment fits the second blank, but the curtains enhance the walls rather than praise them.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original passages and contexts; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-comprehension-vocabulary-p01-015",
+    "chapterId": "english-vocabulary",
+    "topicId": "phrasal-verbs",
+    "objective": "Interpret look up to as admire or respect someone",
+    "difficulty": "medium",
+    "text": "The younger players look up to their coach because she treats everyone fairly and keeps learning herself. What does look up to mean here?",
+    "options": [
+      "Search for her name",
+      "Admire and respect her",
+      "Stand physically above her",
+      "Avoid speaking to her"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Searching for a name is look up, but the expression look up to someone has a different meaning.",
+      "To look up to someone means to admire or respect that person, matching the reasons given in the sentence.",
+      "The expression is figurative and does not describe the players' physical position.",
+      "Avoidance is not the meaning; the players have a positive view of their coach."
+    ],
+    "rationale": "A. Incorrect. Searching for a name is look up, but the expression look up to someone has a different meaning.\n\nB. Correct. To look up to someone means to admire or respect that person, matching the reasons given in the sentence.\n\nC. Incorrect. The expression is figurative and does not describe the players' physical position.\n\nD. Incorrect. Avoidance is not the meaning; the players have a positive view of their coach.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original passages and contexts; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-comprehension-vocabulary-p01-016",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Identify arbitrator as a person appointed to resolve a dispute by deciding an issue",
+    "difficulty": "medium",
+    "text": "Which single word means a neutral person appointed to hear both sides of a dispute and make a decision on it?",
+    "options": [
+      "Mediator",
+      "Spectator",
+      "Stenographer",
+      "Arbitrator"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "A mediator helps the disputing sides reach agreement but does not normally impose a decision on them.",
+      "A spectator watches an event without being appointed to resolve the dispute.",
+      "A stenographer records speech in shorthand or by specialised typing rather than deciding disputes.",
+      "An arbitrator is appointed to consider a dispute and issue a decision, which matches the role described."
+    ],
+    "rationale": "A. Incorrect. A mediator helps the disputing sides reach agreement but does not normally impose a decision on them.\n\nB. Incorrect. A spectator watches an event without being appointed to resolve the dispute.\n\nC. Incorrect. A stenographer records speech in shorthand or by specialised typing rather than deciding disputes.\n\nD. Correct. An arbitrator is appointed to consider a dispute and issue a decision, which matches the role described.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original passages and contexts; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-comprehension-vocabulary-p01-017",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Separate a jointly reported timing fact from incompatible causal explanations in two accounts",
+    "difficulty": "difficult",
+    "text": "Read two accounts of a craft stall's relocation. Market organiser: The stall moved from Hall A to Hall B because the rental charge for Hall A increased. At its new location the stall opens at 11 a.m., two hours later than before. Vendor: We moved because deliveries were difficult at the old entrance, not because of the rental charge. Our customers now find us in Hall B from 11 a.m., whereas we previously opened at 9 a.m. Which claim is supported by both accounts?",
+    "options": [
+      "Both writers identify the rental increase as the cause of the move.",
+      "Both writers agree that delivery difficulties caused the move.",
+      "The stall moved to Hall B and now opens two hours later than before.",
+      "The stall's income increased after the move."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The organiser presents the rental increase as the reason, but the vendor explicitly rejects that explanation.",
+      "The vendor cites delivery difficulties; the organiser does not confirm them as the cause.",
+      "Both accounts independently report Hall B as the new location and 11 a.m. as the opening time. Both indicate that it previously opened at 9 a.m., a two-hour difference. These facts agree even though the reasons for moving differ.",
+      "Neither account reports income figures or establishes whether revenue increased."
+    ],
+    "rationale": "A. Incorrect. The organiser presents the rental increase as the reason, but the vendor explicitly rejects that explanation.\n\nB. Incorrect. The vendor cites delivery difficulties; the organiser does not confirm them as the cause.\n\nC. Correct. Both accounts independently report Hall B as the new location and 11 a.m. as the opening time. Both indicate that it previously opened at 9 a.m., a two-hour difference. These facts agree even though the reasons for moving differ.\n\nD. Incorrect. Neither account reports income figures or establishes whether revenue increased.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original passages and contexts; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-comprehension-vocabulary-p01-018",
+    "chapterId": "english-comprehension",
+    "topicId": "interpretation",
+    "objective": "Explain why a narrative briefly returns to an earlier event to clarify a present reaction",
+    "difficulty": "difficult",
+    "text": "Read: At the end of the demonstration, Ravi kept his hand raised even after the instructor had answered the questions. Last month, he had left a workshop believing that he understood the instructions, only to discover at home that an important step was missing. This time, he wanted to check that he could repeat the procedure without help. Why does the writer briefly return to the earlier workshop?",
+    "options": [
+      "To change the setting of the current demonstration to Ravi's home",
+      "To explain the earlier experience that motivates Ravi's present caution",
+      "To show that Ravi had already mastered the current procedure",
+      "To prove that the two workshops took place on the same day"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The narrative remains at the current demonstration; the earlier event is recalled for context.",
+      "The earlier failure explains why Ravi now seeks further reassurance rather than leaving with an unchecked understanding.",
+      "The earlier experience showed a gap in understanding, and Ravi is still checking his present ability.",
+      "Last month distinguishes the earlier incident from this time; the events are not presented as simultaneous."
+    ],
+    "rationale": "A. Incorrect. The narrative remains at the current demonstration; the earlier event is recalled for context.\n\nB. Correct. The earlier failure explains why Ravi now seeks further reassurance rather than leaving with an unchecked understanding.\n\nC. Incorrect. The earlier experience showed a gap in understanding, and Ravi is still checking his present ability.\n\nD. Incorrect. Last month distinguishes the earlier incident from this time; the events are not presented as simultaneous.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original passages and contexts; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-comprehension-vocabulary-p01-019",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify abeyance as a state of temporary suspension rather than cancellation",
+    "difficulty": "difficult",
+    "text": "The council kept the renovation plan in abeyance until funding was confirmed. What does in abeyance mean here?",
+    "options": [
+      "Temporarily suspended",
+      "Permanently cancelled",
+      "Already completed",
+      "Publicly celebrated"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A plan in abeyance is temporarily inactive or suspended while a condition remains unresolved. The funding confirmation may allow it to resume.",
+      "Permanently cancelled would mean the plan will not resume, but the passage describes waiting for funding.",
+      "The plan is on hold, not completed.",
+      "The expression concerns the current status of the plan, not whether it receives public praise."
+    ],
+    "rationale": "A. Correct. A plan in abeyance is temporarily inactive or suspended while a condition remains unresolved. The funding confirmation may allow it to resume.\n\nB. Incorrect. Permanently cancelled would mean the plan will not resume, but the passage describes waiting for funding.\n\nC. Incorrect. The plan is on hold, not completed.\n\nD. Incorrect. The expression concerns the current status of the plan, not whether it receives public praise.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original passages and contexts; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:english-comprehension-vocabulary-p01-020",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Identify vindictive as the opposite of magnanimous in response to an offence",
+    "difficulty": "difficult",
+    "text": "Choose the opposite of magnanimous in the context of a person responding to an unfair remark.",
+    "options": [
+      "Forgiving",
+      "Charitable",
+      "Noble-minded",
+      "Vindictive"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Forgiving is close in meaning to magnanimous because it involves letting go of resentment.",
+      "Charitable describes generosity or kindness, which is consistent with magnanimity.",
+      "Noble-minded describes a generous attitude towards others and is not the opposite.",
+      "Vindictive describes someone eager to seek revenge, the opposite of the generous and forgiving attitude described here."
+    ],
+    "rationale": "A. Incorrect. Forgiving is close in meaning to magnanimous because it involves letting go of resentment.\n\nB. Incorrect. Charitable describes generosity or kindness, which is consistent with magnanimity.\n\nC. Incorrect. Noble-minded describes a generous attitude towards others and is not the opposite.\n\nD. Correct. Vindictive describes someone eager to seek revenge, the opposite of the generous and forgiving attitude described here.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original passages and contexts; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  }
+]

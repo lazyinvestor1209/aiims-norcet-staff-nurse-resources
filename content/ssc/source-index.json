@@ -335,6 +335,30 @@
         {
           "id": "high-court-jurisdiction",
           "name": "High Court Jurisdiction"
+        },
+        {
+          "id": "directive-principles",
+          "name": "Directive Principles"
+        },
+        {
+          "id": "vice-presidential-election",
+          "name": "Vice Presidential Election"
+        },
+        {
+          "id": "union-executive",
+          "name": "Union Executive"
+        },
+        {
+          "id": "government-budget-procedure",
+          "name": "Government Budget Procedure"
+        },
+        {
+          "id": "state-executive",
+          "name": "State Executive"
+        },
+        {
+          "id": "state-legislatures",
+          "name": "State Legislatures"
         }
       ]
     },
@@ -665,6 +689,26 @@
         {
           "id": "traditional-crafts",
           "name": "Traditional Crafts"
+        },
+        {
+          "id": "buddhist-architecture",
+          "name": "Buddhist Architecture"
+        },
+        {
+          "id": "traditional-textiles",
+          "name": "Traditional Textiles"
+        },
+        {
+          "id": "traditional-martial-arts",
+          "name": "Traditional Martial Arts"
+        },
+        {
+          "id": "puppetry",
+          "name": "Puppetry"
+        },
+        {
+          "id": "devotional-music",
+          "name": "Devotional Music"
         }
       ]
     },
@@ -1333,6 +1377,16 @@
       "path": "mocks/cgl-2026-tier1-mock-04/english.json",
       "count": 25,
       "sha256": "59c4cad73d6888617c5d33f3397e26454a5b28210ddcfe7337cb3f1043454d8b"
+    },
+    {
+      "path": "practice/english-comprehension-vocabulary-p01.json",
+      "count": 20,
+      "sha256": "869218845c0e8450bba2b553b06a936f5b19603f4c293b61c594907cb63a0a50"
+    },
+    {
+      "path": "practice/ga-polity-artculture-p01.json",
+      "count": 20,
+      "sha256": "7f2cd95d5935b2b2c0876193b763a5c6bb7b58a5488474935bcee289cef97304"
     }
   ],
   "mockManifests": [
@@ -1358,8 +1412,8 @@
     }
   ],
   "expectedCounts": {
-    "questionCount": 580,
-    "practiceQuestionCount": 180,
+    "questionCount": 620,
+    "practiceQuestionCount": 220,
     "mockQuestionCount": 400,
     "mockCount": 4
   }

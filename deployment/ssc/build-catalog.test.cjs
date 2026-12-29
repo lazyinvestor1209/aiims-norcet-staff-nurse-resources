@@ -12,6 +12,7 @@ if(data.questionCount===340){assert.equal(sha(raw),'befb8ac8dc595b4915957a236fa5
 if(data.questionCount===440){assert.equal(sha(raw),'9038c2e08465a0e00442a4816f1fd758db2db79e943f5fb16cccaaa9e070b72b');assert.deepEqual(S.catalogCounts(data),{total:440,practice:140,mock:300,chapters:19,practiceChapters:17,mocks:3});assert.equal(index.questionBatches.length,19);assert.equal(index.mockManifests.length,3);}
 if(data.questionCount===480){assert.equal(sha(raw),'99cfadd738f0f12507cedfd3f6870733e389146fe4a4bd4f814eea91e2c9d4ae');assert.deepEqual(S.catalogCounts(data),{total:480,practice:180,mock:300,chapters:19,practiceChapters:19,mocks:3});assert.equal(index.questionBatches.length,21);assert.equal(index.mockManifests.length,3);}
 if(data.questionCount===580){assert.equal(sha(raw),'e1942c938a1d16026aa49c5b5593cda6b293520cea9b83659810c91c0c3d4e69');assert.deepEqual(S.catalogCounts(data),{total:580,practice:180,mock:400,chapters:19,practiceChapters:19,mocks:4});assert.equal(index.questionBatches.length,25);assert.equal(index.mockManifests.length,4);}
+if(data.questionCount===620){assert.equal(sha(raw),'14ba404abc38afea1feacee11b0408ef6937b87c32362bb479bc129ff2207ffb');assert.deepEqual(S.catalogCounts(data),{total:620,practice:220,mock:400,chapters:19,practiceChapters:19,mocks:4});assert.equal(index.questionBatches.length,27);assert.equal(index.mockManifests.length,4);}
 assert.ok(Object.values(files).every(s=>Buffer.byteLength(s,'utf8')<=MAX_BYTES));assert.ok(index.questionBatches.every(ref=>ref.count<=MAX_QUESTIONS));
 const broken=(fn,re)=>{const f={...files},i=JSON.parse(f['source-index.json']);fn(f,i);f['source-index.json']=json(i);assert.throws(()=>compile(f),re)};
 const replace=(f,ref,fn)=>{const a=JSON.parse(f[ref.path]);fn(a);f[ref.path]=json(a);ref.sha256=sha(f[ref.path])};
@@ -83,6 +84,11 @@ console.log('SSC public v2 artifacts verified: '+publicOpts.bytes(bundle.manifes
 if(data.questionCount===580){
  assert.equal(publicOpts.bytes(bundle.manifest),43189);
  assert.equal(sha(bundle.manifest),'439bb9a44e20c421f55a8c9c78f4d360d0bc7ab37e009844b2e2a63487ff649a');
+ assert.equal(bundle.files.size,35);
+}
+if(data.questionCount===620){
+ assert.equal(publicOpts.bytes(bundle.manifest),45468);
+ assert.equal(sha(bundle.manifest),'bcee6935371f3250f28ad7bff82838080c0091ceea7588d098d5b226efdea34c');
  assert.equal(bundle.files.size,35);
 }
 // Actual filesystem checks in an isolated temporary root: idempotence, stale cleanup,
