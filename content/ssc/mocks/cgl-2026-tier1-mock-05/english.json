@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m05-e01",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify brittle as easily broken when bent",
+    "difficulty": "easy",
+    "text": "The dried twig was brittle and snapped when bent. What does brittle mean here?",
+    "options": [
+      "Flexible",
+      "Smooth",
+      "Easily broken",
+      "Very heavy"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Flexible means able to bend without breaking, the opposite of what happened to the twig.",
+      "Smooth describes a surface without roughness, not how easily something breaks.",
+      "Brittle describes an object that breaks easily rather than bending; the twig snapping illustrates this.",
+      "Very heavy describes weight, not susceptibility to breaking."
+    ],
+    "rationale": "A. Incorrect. Flexible means able to bend without breaking, the opposite of what happened to the twig.\n\nB. Incorrect. Smooth describes a surface without roughness, not how easily something breaks.\n\nC. Correct. Brittle describes an object that breaks easily rather than bending; the twig snapping illustrates this.\n\nD. Incorrect. Very heavy describes weight, not susceptibility to breaking.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-e02",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Identify fresh as contextual opposite of stale for food",
+    "difficulty": "easy",
+    "text": "Choose the opposite of stale in the phrase 'stale bread'.",
+    "options": [
+      "Fresh",
+      "Dry",
+      "Old",
+      "Hard"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Fresh describes bread that is newly made or still in good condition, the opposite of stale.",
+      "Dry describes a lack of moisture, which can be a feature of stale bread rather than its opposite.",
+      "Old describes bread that is no longer new and may be stale.",
+      "Hard bread can be a sign of staleness, but hard does not mean fresh."
+    ],
+    "rationale": "A. Correct. Fresh describes bread that is newly made or still in good condition, the opposite of stale.\n\nB. Incorrect. Dry describes a lack of moisture, which can be a feature of stale bread rather than its opposite.\n\nC. Incorrect. Old describes bread that is no longer new and may be stale.\n\nD. Incorrect. Hard bread can be a sign of staleness, but hard does not mean fresh.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-e03",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Recognise standard spelling of mischievous",
+    "difficulty": "easy",
+    "text": "Which spelling correctly describes someone who enjoys harmless tricks?",
+    "options": [
+      "Mischevious",
+      "Mischievious",
+      "Mischeivous",
+      "Mischievous"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Mischevious has the wrong letter sequence after sch.",
+      "Mischievious adds an unnecessary i after v. The correct ending is -vous, not -vious.",
+      "Mischeivous reverses the i and e in the middle of the standard spelling.",
+      "Mischievous is the standard spelling, ending in -vous without an extra i."
+    ],
+    "rationale": "A. Incorrect. Mischevious has the wrong letter sequence after sch.\n\nB. Incorrect. Mischievious adds an unnecessary i after v. The correct ending is -vous, not -vious.\n\nC. Incorrect. Mischeivous reverses the i and e in the middle of the standard spelling.\n\nD. Correct. Mischievous is the standard spelling, ending in -vous without an extra i.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-e04",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Identify aquarium as a container or facility for displaying aquatic life",
+    "difficulty": "easy",
+    "text": "Which word means a tank or facility in which living fish and other aquatic organisms are kept for display?",
+    "options": [
+      "Terrarium",
+      "Aquarium",
+      "Planetarium",
+      "Conservatory"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "A terrarium typically provides a controlled land habitat for plants or small animals.",
+      "An aquarium is a tank or facility where aquatic organisms are kept and displayed.",
+      "A planetarium shows information about the sky and celestial objects.",
+      "A conservatory is commonly a room or building used for growing plants or a school for the arts, not a fish display."
+    ],
+    "rationale": "A. Incorrect. A terrarium typically provides a controlled land habitat for plants or small animals.\n\nB. Correct. An aquarium is a tank or facility where aquatic organisms are kept and displayed.\n\nC. Incorrect. A planetarium shows information about the sky and celestial objects.\n\nD. Incorrect. A conservatory is commonly a room or building used for growing plants or a school for the arts, not a fish display.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-e05",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Interpret on thin ice as being in a risky position",
+    "difficulty": "easy",
+    "text": "After ignoring several warnings, the worker knew he was on thin ice. What does the idiom mean?",
+    "options": [
+      "Feeling very cold",
+      "Travelling slowly",
+      "Being completely safe",
+      "Being in a risky position"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The sentence uses an idiom; it is not describing the worker's temperature.",
+      "The phrase does not mean that someone moves slowly.",
+      "Being on thin ice is a warning about danger, not an assurance of safety.",
+      "On thin ice means being in a risky situation where another mistake may have serious consequences."
+    ],
+    "rationale": "A. Incorrect. The sentence uses an idiom; it is not describing the worker's temperature.\n\nB. Incorrect. The phrase does not mean that someone moves slowly.\n\nC. Incorrect. Being on thin ice is a warning about danger, not an assurance of safety.\n\nD. Correct. On thin ice means being in a risky situation where another mistake may have serious consequences.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-e06",
+    "chapterId": "english-vocabulary",
+    "topicId": "phrasal-verbs",
+    "objective": "Interpret hand in as submit a document",
+    "difficulty": "easy",
+    "text": "Please hand in your completed form at the reception desk. What does hand in mean?",
+    "options": [
+      "Submit",
+      "Withdraw",
+      "Rewrite",
+      "Hide"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Hand in means to give a document to the person or office responsible for receiving it, or submit it.",
+      "Withdraw would mean taking the form back rather than submitting it.",
+      "Rewrite means to write the form again, which is not requested.",
+      "Hide means conceal something, the opposite of giving it to the reception desk."
+    ],
+    "rationale": "A. Correct. Hand in means to give a document to the person or office responsible for receiving it, or submit it.\n\nB. Incorrect. Withdraw would mean taking the form back rather than submitting it.\n\nC. Incorrect. Rewrite means to write the form again, which is not requested.\n\nD. Incorrect. Hide means conceal something, the opposite of giving it to the reception desk.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-e07",
+    "chapterId": "english-grammar",
+    "topicId": "pronouns",
+    "objective": "Use an independent possessive pronoun without a following noun",
+    "difficulty": "easy",
+    "text": "Complete the sentence: 'This pen is yours, and that one is ___.'",
+    "options": [
+      "my",
+      "me",
+      "mine",
+      "I"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "My is a possessive determiner and normally needs a following noun, as in my pen.",
+      "Me is an object pronoun and does not express ownership by itself.",
+      "Mine is an independent possessive pronoun. It correctly means my pen without repeating pen.",
+      "I is a subject pronoun, not a possessive form."
+    ],
+    "rationale": "A. Incorrect. My is a possessive determiner and normally needs a following noun, as in my pen.\n\nB. Incorrect. Me is an object pronoun and does not express ownership by itself.\n\nC. Correct. Mine is an independent possessive pronoun. It correctly means my pen without repeating pen.\n\nD. Incorrect. I is a subject pronoun, not a possessive form.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-e08",
+    "chapterId": "english-grammar",
+    "topicId": "noun-plurals",
+    "objective": "Recognise a noun whose singular and plural forms are identical",
+    "difficulty": "easy",
+    "text": "Choose the correct word: 'The farmer counted twelve ___ in the field.'",
+    "options": [
+      "sheeps",
+      "sheep",
+      "sheepes",
+      "a sheep"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Sheeps is not the standard plural of sheep.",
+      "Sheep has the same singular and plural form; twelve sheep is correct.",
+      "Sheepes adds an unnecessary plural ending.",
+      "A sheep refers to a single animal and cannot follow twelve in this construction."
+    ],
+    "rationale": "A. Incorrect. Sheeps is not the standard plural of sheep.\n\nB. Correct. Sheep has the same singular and plural form; twelve sheep is correct.\n\nC. Incorrect. Sheepes adds an unnecessary plural ending.\n\nD. Incorrect. A sheep refers to a single animal and cannot follow twelve in this construction.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-e09",
+    "chapterId": "english-grammar",
+    "topicId": "prepositions",
+    "objective": "Use during before a named event or period rather than a duration expression",
+    "difficulty": "easy",
+    "text": "Complete the sentence: 'A loud noise interrupted the speech ___ the ceremony, while the speaker was addressing the audience.'",
+    "options": [
+      "since",
+      "for",
+      "from",
+      "during"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Since indicates a starting point for an action that continues; the noise interrupted the speech at a particular moment.",
+      "For normally introduces a duration or purpose, not the time within this named event in which the interruption occurred.",
+      "From signals a starting point or source; it does not identify when the interruption occurred within the ceremony.",
+      "During places the interruption within the time of the ceremony, as confirmed by the speaker already addressing the audience."
+    ],
+    "rationale": "A. Incorrect. Since indicates a starting point for an action that continues; the noise interrupted the speech at a particular moment.\n\nB. Incorrect. For normally introduces a duration or purpose, not the time within this named event in which the interruption occurred.\n\nC. Incorrect. From signals a starting point or source; it does not identify when the interruption occurred within the ceremony.\n\nD. Correct. During places the interruption within the time of the ceremony, as confirmed by the speaker already addressing the audience.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-e10",
+    "chapterId": "english-grammar",
+    "topicId": "parts-of-speech",
+    "objective": "Identify a coordinating conjunction joining two alternatives",
+    "difficulty": "easy",
+    "text": "In the sentence 'You may choose tea or coffee,' which word is a conjunction?",
+    "options": [
+      "choose",
+      "tea",
+      "or",
+      "coffee"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Choose is a verb describing what the person can do.",
+      "Tea is a noun naming one of the drinks.",
+      "Or connects the two alternatives, tea and coffee, so it is a coordinating conjunction.",
+      "Coffee is a noun naming the other drink."
+    ],
+    "rationale": "A. Incorrect. Choose is a verb describing what the person can do.\n\nB. Incorrect. Tea is a noun naming one of the drinks.\n\nC. Correct. Or connects the two alternatives, tea and coffee, so it is a coordinating conjunction.\n\nD. Incorrect. Coffee is a noun naming the other drink.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-e11",
+    "chapterId": "english-grammar",
+    "topicId": "relative-pronouns",
+    "objective": "Use quantifier plus of whom to refer to human antecedents in non-defining relative clause",
+    "difficulty": "medium",
+    "text": "Three volunteers arrived, two of ___ had worked here before.",
+    "options": [
+      "whom",
+      "which",
+      "who",
+      "whose"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "In a formal relative clause, whom follows the preposition of and refers to the people already mentioned: two of whom.",
+      "Which refers to things or animals in this use, not the three people.",
+      "After of, the formal object form whom is required in this construction.",
+      "Whose expresses possession; two of whose would need a following noun to complete the meaning."
+    ],
+    "rationale": "A. Correct. In a formal relative clause, whom follows the preposition of and refers to the people already mentioned: two of whom.\n\nB. Incorrect. Which refers to things or animals in this use, not the three people.\n\nC. Incorrect. After of, the formal object form whom is required in this construction.\n\nD. Incorrect. Whose expresses possession; two of whose would need a following noun to complete the meaning.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-e12",
+    "chapterId": "english-grammar",
+    "topicId": "verb-patterns",
+    "objective": "Use prefer plus noun or gerund followed by to plus parallel noun or gerund",
+    "difficulty": "medium",
+    "text": "Choose the standard construction: 'My sister prefers cycling to the office ___ driving there.'",
+    "options": [
+      "than",
+      "to",
+      "for",
+      "from"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The comparative word than does not follow prefer in this standard preference construction.",
+      "Prefer X to Y compares two alternatives. Cycling and driving are parallel -ing forms, linked here by to.",
+      "For does not establish the comparison between the two activities.",
+      "From indicates separation or source, not the preferred construction comparing activities."
+    ],
+    "rationale": "A. Incorrect. The comparative word than does not follow prefer in this standard preference construction.\n\nB. Correct. Prefer X to Y compares two alternatives. Cycling and driving are parallel -ing forms, linked here by to.\n\nC. Incorrect. For does not establish the comparison between the two activities.\n\nD. Incorrect. From indicates separation or source, not the preferred construction comparing activities.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-e13",
+    "chapterId": "english-grammar",
+    "topicId": "voice",
+    "objective": "Use have plus object plus past participle to express arranging for a service",
+    "difficulty": "medium",
+    "text": "Nina did not repair her watch herself; she paid a technician to do it. Which sentence best expresses this using the causative construction with have?",
+    "options": [
+      "Nina had repaired her watch herself.",
+      "Nina had her watch repair.",
+      "Nina had repairing her watch.",
+      "Nina had her watch repaired."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Had repaired is the past perfect; herself explicitly contradicts the stated arrangement for someone else to repair the watch.",
+      "The object her watch receives the action, so the verb must be a past participle, repaired, rather than repair.",
+      "This construction does not use an -ing verb immediately after had followed by the object in this order.",
+      "Had her watch repaired uses have + object + past participle to express arranging for another person to carry out a service."
+    ],
+    "rationale": "A. Incorrect. Had repaired is the past perfect; herself explicitly contradicts the stated arrangement for someone else to repair the watch.\n\nB. Incorrect. The object her watch receives the action, so the verb must be a past participle, repaired, rather than repair.\n\nC. Incorrect. This construction does not use an -ing verb immediately after had followed by the object in this order.\n\nD. Correct. Had her watch repaired uses have + object + past participle to express arranging for another person to carry out a service.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-e14",
+    "chapterId": "english-grammar",
+    "topicId": "sentence-improvement",
+    "objective": "Choose the matching auxiliary in a positive agreement response beginning with so",
+    "difficulty": "medium",
+    "text": "A says, 'I have completed the application.' B also completed it and wants to agree using so with the same auxiliary as A. Which reply is correct?",
+    "options": [
+      "So did I.",
+      "So am I.",
+      "So have I.",
+      "So I have completed."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Did matches a simple past statement, whereas A uses the present perfect with have.",
+      "Am would match a statement using the present form of be, not the present perfect.",
+      "So have I is the standard positive agreement structure, using the same auxiliary have as A.",
+      "This is not the standard short agreement structure with inversion; it also leaves the repeated verb incomplete in this context."
+    ],
+    "rationale": "A. Incorrect. Did matches a simple past statement, whereas A uses the present perfect with have.\n\nB. Incorrect. Am would match a statement using the present form of be, not the present perfect.\n\nC. Correct. So have I is the standard positive agreement structure, using the same auxiliary have as A.\n\nD. Incorrect. This is not the standard short agreement structure with inversion; it also leaves the repeated verb incomplete in this context.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-e15",
+    "chapterId": "english-vocabulary",
+    "topicId": "confusable-words",
+    "objective": "Distinguish beside meaning next to from besides meaning in addition to",
+    "difficulty": "medium",
+    "text": "Complete both blanks: 'The lamp stands ___ the sofa. ___ the lamp, the room has two ceiling lights.'",
+    "options": [
+      "besides; Beside",
+      "beside; Besides",
+      "beside; Beside",
+      "besides; Besides"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Besides means in addition to, not next to; Beside does not introduce the additional ceiling lights correctly.",
+      "Beside means next to the sofa, while Besides means in addition to the lamp. Both meanings match the sentence.",
+      "The second Beside indicates position instead of addition, so it does not convey the intended list of lights.",
+      "The first besides would express addition rather than the lamp's position next to the sofa."
+    ],
+    "rationale": "A. Incorrect. Besides means in addition to, not next to; Beside does not introduce the additional ceiling lights correctly.\n\nB. Correct. Beside means next to the sofa, while Besides means in addition to the lamp. Both meanings match the sentence.\n\nC. Incorrect. The second Beside indicates position instead of addition, so it does not convey the intended list of lights.\n\nD. Incorrect. The first besides would express addition rather than the lamp's position next to the sofa.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-e16",
+    "chapterId": "english-grammar",
+    "topicId": "pronouns",
+    "objective": "Use one to substitute for a singular count noun when referring to a different member of the same class",
+    "difficulty": "medium",
+    "text": "Rina returned her broken umbrella and bought a different umbrella. Replace the repeated noun in 'She bought a new umbrella' with the correct substitute.",
+    "options": [
+      "She bought a new one.",
+      "She bought a new it.",
+      "She bought a new them.",
+      "She bought a new ones."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "One replaces the singular count noun umbrella while new shows she bought a different example of the same object type.",
+      "It identifies a specific object and cannot follow a new as a noun substitute in this structure.",
+      "Them is a plural object pronoun and cannot follow a new as a noun substitute.",
+      "Ones is plural, but the article a and the context require a single umbrella."
+    ],
+    "rationale": "A. Correct. One replaces the singular count noun umbrella while new shows she bought a different example of the same object type.\n\nB. Incorrect. It identifies a specific object and cannot follow a new as a noun substitute in this structure.\n\nC. Incorrect. Them is a plural object pronoun and cannot follow a new as a noun substitute.\n\nD. Incorrect. Ones is plural, but the article a and the context require a single umbrella.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-e17",
+    "chapterId": "english-grammar",
+    "topicId": "conjunctions",
+    "objective": "Interpret whatever as a concessive conditional that makes the result independent of the choice",
+    "difficulty": "medium",
+    "text": "'Whatever route we take, we must reach the station before noon.' Which statement preserves the meaning?",
+    "options": [
+      "Only one route leads to the station before noon.",
+      "We may arrive after noon if we choose the longer route.",
+      "We must decide which route to take after noon.",
+      "No matter which route we choose, the noon deadline remains."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The sentence sets the same deadline for any chosen route, not just one route.",
+      "The deadline does not change according to the route's length.",
+      "The sentence concerns the required arrival time; it does not say that the choice is made after noon.",
+      "Whatever route introduces an unrestricted choice while the main clause states the same requirement in every case."
+    ],
+    "rationale": "A. Incorrect. The sentence sets the same deadline for any chosen route, not just one route.\n\nB. Incorrect. The deadline does not change according to the route's length.\n\nC. Incorrect. The sentence concerns the required arrival time; it does not say that the choice is made after noon.\n\nD. Correct. Whatever route introduces an unrestricted choice while the main clause states the same requirement in every case.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-e18",
+    "chapterId": "english-grammar",
+    "topicId": "tenses",
+    "objective": "Recognise used to plus base verb for a former repeated activity that no longer happens",
+    "difficulty": "medium",
+    "text": "Choose the sentence that clearly describes a regular past activity that has stopped.",
+    "options": [
+      "She is used to walking to work.",
+      "She used to walk to work, but now she cycles.",
+      "She gets used to walking to work.",
+      "She will be walking to work tomorrow."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Is used to walking means she is accustomed to the activity; it does not say she has stopped.",
+      "Used to walk describes a past habit, and but now she cycles makes the change explicit.",
+      "Gets used to walking describes becoming accustomed to it, not a finished past habit.",
+      "Will be walking refers to a future activity, not an earlier habit that has ended."
+    ],
+    "rationale": "A. Incorrect. Is used to walking means she is accustomed to the activity; it does not say she has stopped.\n\nB. Correct. Used to walk describes a past habit, and but now she cycles makes the change explicit.\n\nC. Incorrect. Gets used to walking describes becoming accustomed to it, not a finished past habit.\n\nD. Incorrect. Will be walking refers to a future activity, not an earlier habit that has ended.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-e19",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Identify a deliberate contrast between two methods of showing a process within a passage",
+    "difficulty": "medium",
+    "text": "Read: 'The town archive displays a restored clock beside one that remains dismantled. The restored clock shows what the mechanism looked like when complete. The dismantled clock reveals the connections that a closed case normally hides.' Why are both clocks displayed together?",
+    "options": [
+      "To prove that all restored clocks are inaccurate",
+      "To show that the dismantled clock is older",
+      "To let visitors see both the finished appearance and hidden workings",
+      "To persuade visitors that clocks should never be repaired"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Nothing in the passage concerns accuracy or makes a general claim against restored clocks.",
+      "The passage gives different display conditions, not evidence of the clocks' relative ages.",
+      "The two displays give complementary views: the complete appearance and the internal connections that are normally hidden.",
+      "One clock is restored and the other remains open for demonstration; the passage does not argue against repairs."
+    ],
+    "rationale": "A. Incorrect. Nothing in the passage concerns accuracy or makes a general claim against restored clocks.\n\nB. Incorrect. The passage gives different display conditions, not evidence of the clocks' relative ages.\n\nC. Correct. The two displays give complementary views: the complete appearance and the internal connections that are normally hidden.\n\nD. Incorrect. One clock is restored and the other remains open for demonstration; the passage does not argue against repairs.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-e20",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Interpret the practical meaning of a repeated descriptive phrase from contrasting examples",
+    "difficulty": "medium",
+    "text": "Read: 'During orientation, the guide called the town's old water tower a silent record. Its unused pipes showed where water once entered, and the painted height marks showed how the level was monitored. The guide explained that even without written notes, the structure preserved evidence of former routines.' Why is the tower described as a silent record?",
+    "options": [
+      "It contains recordings that have no sound.",
+      "It has never been used to store water.",
+      "It is a building where the guide keeps written diaries.",
+      "Its physical features preserve information without written or spoken descriptions."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "No sound recordings are described. Silent record is a figurative description.",
+      "The pipes and height marks specifically provide evidence of the tower's earlier use.",
+      "The passage says the structure preserves evidence even without written notes; diaries are not mentioned.",
+      "The physical remains reveal how the tower was used, even though they do not communicate through words or sound."
+    ],
+    "rationale": "A. Incorrect. No sound recordings are described. Silent record is a figurative description.\n\nB. Incorrect. The pipes and height marks specifically provide evidence of the tower's earlier use.\n\nC. Incorrect. The passage says the structure preserves evidence even without written notes; diaries are not mentioned.\n\nD. Correct. The physical remains reveal how the tower was used, even though they do not communicate through words or sound.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-e21",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify exculpate as clear someone of blame on evidence",
+    "difficulty": "difficult",
+    "text": "The timestamped records helped exculpate the clerk. Which meaning of exculpate fits this context?",
+    "options": [
+      "Impose a stricter penalty on",
+      "Clear someone of blame",
+      "Hide relevant evidence from",
+      "Delay a final decision about"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Exculpating someone removes or counters blame; imposing a penalty does not do that.",
+      "Exculpate means to show or establish that someone is not blameworthy. The records help clear the clerk.",
+      "Hiding evidence is concealment, whereas the records here help determine responsibility.",
+      "Exculpate does not simply mean delay an investigation. It concerns clearing someone of blame."
+    ],
+    "rationale": "A. Incorrect. Exculpating someone removes or counters blame; imposing a penalty does not do that.\n\nB. Correct. Exculpate means to show or establish that someone is not blameworthy. The records help clear the clerk.\n\nC. Incorrect. Hiding evidence is concealment, whereas the records here help determine responsibility.\n\nD. Incorrect. Exculpate does not simply mean delay an investigation. It concerns clearing someone of blame.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-e22",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify meretricious as superficially attractive but lacking real quality",
+    "difficulty": "difficult",
+    "text": "The reviewer called the exhibition's decoration meretricious. Which phrase best captures this judgement?",
+    "options": [
+      "Quietly understated and modest",
+      "Technically demanding and precise",
+      "Plain but extremely durable",
+      "Showily attractive but lacking genuine quality"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Meretricious suggests showy attraction, not modest restraint.",
+      "The word is about superficial attraction or value, not technical complexity or accuracy.",
+      "A meretricious object need not be plain or durable; the term criticises misleading showiness.",
+      "Meretricious describes attractiveness that is only superficial, with little genuine value or quality."
+    ],
+    "rationale": "A. Incorrect. Meretricious suggests showy attraction, not modest restraint.\n\nB. Incorrect. The word is about superficial attraction or value, not technical complexity or accuracy.\n\nC. Incorrect. A meretricious object need not be plain or durable; the term criticises misleading showiness.\n\nD. Correct. Meretricious describes attractiveness that is only superficial, with little genuine value or quality.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-e23",
+    "chapterId": "english-grammar",
+    "topicId": "verb-forms",
+    "objective": "Choose a perfect passive participial clause for an action completed earlier upon the subject",
+    "difficulty": "difficult",
+    "text": "Choose the sentence that clearly shows that the documents had already been checked by someone before they reached the dispatch desk.",
+    "options": [
+      "Having been checked, the documents reached the dispatch desk.",
+      "Having checked, the documents reached the dispatch desk.",
+      "Having been checking, the documents reached the dispatch desk.",
+      "Having checked the documents, the dispatch desk received them."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Having been checked is a perfect passive participial clause. It shows the documents received an action that was complete before the main event.",
+      "Having checked is active and incorrectly suggests that the documents themselves performed the checking.",
+      "Having been checking describes a continuing active process, not the documents receiving a completed check.",
+      "The subject of the main clause is the dispatch desk; as written it suggests that the desk performed the checking, which does not express the intended sequence clearly."
+    ],
+    "rationale": "A. Correct. Having been checked is a perfect passive participial clause. It shows the documents received an action that was complete before the main event.\n\nB. Incorrect. Having checked is active and incorrectly suggests that the documents themselves performed the checking.\n\nC. Incorrect. Having been checking describes a continuing active process, not the documents receiving a completed check.\n\nD. Incorrect. The subject of the main clause is the dispatch desk; as written it suggests that the desk performed the checking, which does not express the intended sequence clearly.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-e24",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Infer why an author distinguishes a reversible trial from a permanent change under uncertainty",
+    "difficulty": "difficult",
+    "text": "Read: 'The museum is considering covering a damaged wall with a new panel. It first hung a removable sample in a less exposed corner. The sample is not intended to prove that covering the entire wall is best. Instead, it lets the team observe how light and moisture affect the material before committing to an installation that would be costly to reverse.' Which principle best explains the team's approach?",
+    "options": [
+      "An initial trial is useful only when it confirms the chosen plan.",
+      "A permanent change should be made first, so the trial has realistic conditions.",
+      "When evidence is incomplete, a reversible trial can inform a costly decision before commitment.",
+      "The cheapest possible material should always replace damaged surfaces."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The passage explicitly says the sample is not intended to prove the final plan is best; it is useful even if results suggest a different plan.",
+      "Permanent installation comes after the trial because reversing it would be costly, not before.",
+      "The team uses a removable sample to gain information about uncertain conditions before committing to a costly-to-reverse change.",
+      "The passage does not compare material prices or claim cheapest is always best; the focus is reducing uncertainty."
+    ],
+    "rationale": "A. Incorrect. The passage explicitly says the sample is not intended to prove the final plan is best; it is useful even if results suggest a different plan.\n\nB. Incorrect. Permanent installation comes after the trial because reversing it would be costly, not before.\n\nC. Correct. The team uses a removable sample to gain information about uncertain conditions before committing to a costly-to-reverse change.\n\nD. Incorrect. The passage does not compare material prices or claim cheapest is always best; the focus is reducing uncertainty.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:cgl-t1-m05-e25",
+    "chapterId": "english-vocabulary",
+    "topicId": "confusable-words",
+    "objective": "Distinguish proscribe meaning formally forbid from prescribe meaning formally direct or specify",
+    "difficulty": "difficult",
+    "text": "A safety rule may proscribe one method and prescribe another. Which interpretation is correct?",
+    "options": [
+      "Forbid the first method and specify the second as required",
+      "Require the first method and forbid the second",
+      "Describe both methods neutrally without making any rule",
+      "Delay decisions about both methods"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Proscribe means to forbid officially; prescribe means to direct or specify what is to be done. The rule forbids the first method and directs the use of the second.",
+      "This reverses the meanings. Proscribe forbids, whereas prescribe gives a direction.",
+      "Both verbs express a rule or direction, not merely a neutral description.",
+      "Neither word means to delay a decision; the contrast concerns forbidding one method and directing another."
+    ],
+    "rationale": "A. Correct. Proscribe means to forbid officially; prescribe means to direct or specify what is to be done. The rule forbids the first method and directs the use of the second.\n\nB. Incorrect. This reverses the meanings. Proscribe forbids, whereas prescribe gives a direction.\n\nC. Incorrect. Both verbs express a rule or direction, not merely a neutral description.\n\nD. Incorrect. Neither word means to delay a decision; the contrast concerns forbidding one method and directing another.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-05"
+  }
+]
