@@ -137,6 +137,7 @@
         "review_model": "gemini-3.1-flash-lite"
       },
       "content_mode": "image_concept",
+      "creation_id": "18135934633865054",
       "diagram": "bone",
       "evidence": [
         {
@@ -151,7 +152,7 @@
       "media_ref": "refs/heads/sarkaripe-social-media/2026-12-29-13",
       "permalink_verified": false,
       "questions": [],
-      "status": "reserved",
+      "status": "publishing",
       "stems": [],
       "topic": "Compact and spongy bone"
     },
