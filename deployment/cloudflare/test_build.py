@@ -424,6 +424,22 @@ class SscLandingTest(unittest.TestCase):
             mts_mocks = [m for m in mocks if m["profileId"] == "mts-2025-cbe"]
             self.assertTrue(mts_mocks, "Reviewed MTS grouped-session candidate is required")
             mock_html = first["ssc/mock-tests/index.html"].decode()
+            home_html = first["ssc/index.html"].decode()
+            for label in ("SSC CGL", "SSC CHSL", "SSC MTS", "SSC CPO"):
+                self.assertIn(label, builder.published_mock_families(mocks))
+                self.assertIn(label, home_html)
+                self.assertIn(label, mock_html)
+            self.assertEqual(builder.published_mock_families([{"profileId": "cgl-test"}]), ["SSC CGL"])
+            self.assertEqual(builder.published_mock_families([{"profileId": "irrelevant-profile"}]), [])
+            for phrase in ("RRB NTPC and Group D", "IBPS and SBI", "SSC GD, police and state recruitment",
+                           "not dedicated full mock tests for banking, railway, police or state-specific patterns"):
+                self.assertIn(phrase, home_html)
+            for href in ("https://www.rrbcdg.gov.in/", "https://www.ibps.in/",
+                         "https://sbi.co.in/web/careers", "https://uppbpb.gov.in/"):
+                self.assertIn(f'href="{href}" rel="noopener noreferrer"', home_html)
+            self.assertIn('href="chapters/quant-data-interpretation/"', home_html)
+            self.assertNotIn("NEET mock test", home_html)
+            self.assertNotIn("JEE mock test", home_html)
             self.assertIn("Session I: no negative marking; Session II: −1 incorrect", mock_html)
             self.assertNotIn("−None incorrect", mock_html)
             self.assertNotIn("−null incorrect", mock_html)
