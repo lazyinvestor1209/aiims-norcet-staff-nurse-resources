@@ -1410,6 +1410,11 @@ def expand_folders(page, kind="metric", only=None):
     return card
 
 def verify_exam_switcher(browser):
+    manifest=json.loads((site/'ssc-data/v2/manifest.json').read_bytes())
+    practice_chapters=[c for c in manifest['chapters'] if c['practiceCount']>0]
+    expected_chapter_ids={c['id'] for c in practice_chapters}
+    expected_study_areas=len({c['subject'] for c in practice_chapters})
+    assert expected_chapter_ids and expected_study_areas
     for width,height in [(1440,900),(390,844),(320,720)]:
         with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce") as context:
             page=context.new_page()
@@ -1530,6 +1535,28 @@ def verify_exam_switcher(browser):
                 expect(page.locator("#metrics .streak-year-day[data-day='"+union["ssc"]+"']")).to_have_attribute("data-status","done")
             expect(page.locator(".exam-family-count[data-family=nursing]")).to_have_count(0)
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Library",exact=True).click()
+            expect(page.locator("#library .library-deck-title")).to_have_text("SSC chapter library")
+            expect(page.locator("#library.exam-library-view .exam-library-heading")).to_have_count(1)
+            expect(page.locator("#library .exam-library-deck .exam-library-grid")).to_have_count(expected_study_areas)
+            expect(page.locator("#library .exam-library-grid .chapter-card.exam-family-card")).to_have_count(0)
+            expect(page.locator("#library #library-overview .stat")).to_have_count(5)
+            expect(page.locator("#library .study-area-panel")).to_have_count(expected_study_areas)
+            cards=page.locator("#library .ssc-library-grid .chapter")
+            expect(cards).to_have_count(len(expected_chapter_ids))
+            actual_chapter_ids=cards.evaluate_all("els=>els.map(e=>new URL(e.href).searchParams.get('chapter'))")
+            assert len(actual_chapter_ids)==len(set(actual_chapter_ids)) and set(actual_chapter_ids)==expected_chapter_ids, "Library must expose each published practice chapter exactly once"
+            assert cards.evaluate_all("els=>els.every(e=>new URL(e.href).searchParams.get('exam')==='ssc')")
+            assert page.locator("#library .study-area-panel").evaluate_all("els=>els.every(e=>e.open)")
+            assert page.locator("#library .study-area-panel>summary").evaluate_all("els=>els.every(e=>getComputedStyle(e,'::after').content!=='none')"), "Study groups need the shared disclosure indicator"
+            first_group=page.locator("#library .study-area-panel").first
+            first_group.locator("summary").click()
+            assert not first_group.evaluate("e=>e.open")
+            first_group.locator("summary").click()
+            assert first_group.evaluate("e=>e.open")
+            assert page.locator("#library .study-area-panel>summary").evaluate_all("els=>els.every(e=>e.getBoundingClientRect().right-e.querySelector(\".group-count\").getBoundingClientRect().right<=55)"), "Study-area counts should align to the right"
+            assert page.evaluate("""()=>{const h=document.querySelector('.ssc-library-heading'),copy=h.firstElementChild,b=h.getBoundingClientRect(),c=copy.getBoundingClientRect();return c.left-b.left>=6}"""), "SSC chapter heading needs a readable gutter"
+            assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2"), "SSC chapter library overflow"
+            assert page.locator("#library .ssc-library-grid").evaluate_all("els=>els.every(e=>{const n=getComputedStyle(e).gridTemplateColumns.split(' ').length;return n===(innerWidth<=700?1:2)})"), "SSC chapter grid does not match Nursing breakpoints"
             expect(page.get_by_role("link",name="Arithmetic",exact=False).first).to_be_visible()
             page.get_by_role("link",name="Arithmetic",exact=False).first.click()
             expect(page.locator("#ssc-question-reader")).to_be_visible()
@@ -2476,6 +2503,7 @@ try:
         assert __import__("urllib.parse",fromlist=["parse_qs"]).parse_qs(__import__("urllib.parse",fromlist=["urlsplit"]).urlsplit(page.url).query)["library"]==["1"]
         expect(cards).to_have_count(count,timeout=30000)
         expect(page.locator("#library #library-overview")).to_be_visible()
+        expect(page.locator("#library .library-deck-title")).to_have_text("Staff Nurse chapter library")
         totals=json.loads((site/"study-metrics.json").read_text(encoding="utf-8"))["totals"]
         kinds=("mcq","mock","pyq","imported","embedded")
         expect(page.locator("#mcq-total")).to_have_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",sum(totals[k] for k in kinds)))
