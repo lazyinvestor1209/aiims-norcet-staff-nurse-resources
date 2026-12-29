@@ -325,7 +325,7 @@
     "topicId": "national-movement",
     "objective": "Associate 1916 Lucknow Pact with cooperation between Congress and Muslim League",
     "difficulty": "medium",
-    "text": "Which political agreement brought the Indian National Congress and the All-India Muslim League into a common constitutional reform arrangement at Lucknow in 1916?",
+    "text": "Which political agreement brought the Indian National Congress and the All-India Muslim League into a common constitutional reform arrangement in 1916?",
     "options": [
       "Lucknow Pact",
       "Gandhi-Irwin Pact",
@@ -453,7 +453,7 @@
     "topicId": "balance-of-payments",
     "objective": "Classify inward foreign direct investment as financial-account transaction rather than current-account export income",
     "difficulty": "medium",
-    "text": "In balance-of-payments accounting under IMF BPM6 terminology, a foreign company purchases shares that give it 20% of the voting power in an Indian enterprise. Which category records this direct investment flow?",
+    "text": "In balance-of-payments accounting under IMF BPM6 terminology, a nonresident company purchases shares that give it 20% of the voting power in an Indian-resident enterprise. Which category records this direct investment flow?",
     "options": [
       "Current account goods export",
       "Current account personal transfers",
@@ -567,7 +567,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. ISRO National Remote Sensing Centre, Glacial Lake Atlas of Indian Himalayan River Basins, Indus source PDF p63: https://www.nrsc.gov.in/nrscnew/assets/pdf/atlas/glaciallake/IHR_GlacialLake_Atlas.pdf#page=63. Author source and solution check complete; independent review pending."
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. ISRO National Remote Sensing Centre, Glacial Lake Atlas of Indian Himalayan River Basins, Indus source PDF p29: https://www.nrsc.gov.in/nrscnew/assets/pdf/atlas/glaciallake/IHR_GlacialLake_Atlas.pdf#page=29; National Institute of Hydrology, Indus headwater study area: https://online.nihroorkee.gov.in/NMSHE/sp2_studyarea.html. Author source and solution check complete; independent review pending."
     },
     "examProfiles": [
       "chsl-2026-tier1"
@@ -599,7 +599,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Government of India, Indian Economic Service, Arthapedia Bank Rate (Section49 definition): https://ies.gov.in/arthapedia/concept/bank-rate. Author source and solution check complete; independent review pending."
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Government of India, Indian Economic Service, Arthapedia Bank Rate (Section49 definition): https://ies.gov.in/arthapedia/concept/bank-rate. India Code, RBI Act 1934, §49 PDF p55: https://www.indiacode.nic.in/bitstream/123456789/9176/1/a1934-2reserve.pdf#page=55. Author source and solution check complete; independent review pending."
     },
     "examProfiles": [
       "chsl-2026-tier1"
@@ -677,7 +677,7 @@
     "topicId": "price-indices",
     "objective": "Calculate exact real return on savings from nominal interest and price inflation by comparing purchasing power",
     "difficulty": "difficult",
-    "text": "A savings deposit of ₹10,000 earns 8% over one year. Prices rise by 5% during that year. Ignoring tax and fees, what is the approximate exact real return, calculated using purchasing power at the start of the year?",
+    "text": "A savings deposit of ₹10,000 earns 8% over one year. Prices rise by 5% during that year. Ignoring tax and fees, what is the real return, rounded to two decimal places, calculated using purchasing power at the start of the year?",
     "options": [
       "3.00%",
       "8.00%",

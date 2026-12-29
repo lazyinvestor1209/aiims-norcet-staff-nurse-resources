@@ -1,5 +1,5 @@
 {
-  "status": "AUTHOR_CHECK_PASS_PEER_REVIEW_PENDING",
+  "status": "AUTHOR_CHECK_PASS_PEER_REQUESTED_CORRECTIONS_APPLIED",
   "profile": "chsl-2026-tier1",
   "mockId": "chsl-2026-tier1-mock-03",
   "questionCount": 25,
@@ -37,6 +37,6 @@
     }
   ],
   "sourceNotes": "Official SSC CHSL 2026 syllabus scope based on previously verified MPR notice; direct PDF fetch currently unavailable through web tool. Item-specific official/primary sources verified through direct authoritative institutional pages or indexed primary PDF excerpts. All stems, answer alternatives and explanations original; no PYQ claim. For integration only after independent peer review.",
-  "independentReview": "pending",
+  "independentReview": "Initial peer review all key/rationale content pass; requested G11 stem, G15 residency, G18 source locator, G19 direct statute and G22 wording corrected. Final exact independent readback pending.",
   "catalogMutation": false
 }
