@@ -24,7 +24,7 @@ jobs:
           for script in media titles study-ui build-metrics app progress routine quiz study-routes ssc-catalog ssc-reader ssc-source-v2; do
             node --check "website/$script.js" 2>/dev/null || { test "$script" = build-metrics && node --check website/build-metrics.cjs; }
           done
-          for test in media titles progress routine quiz study-routes ssc-catalog ssc-source-v2 exam-focus; do
+          for test in media titles progress routine quiz study-routes ssc-catalog ssc-source-v2 exam-focus study-backup; do
             node "website/$test.test.cjs"
           done
           python -m py_compile website/browser-smoke.py
@@ -51,5 +51,7 @@ jobs:
         run: python website/build-site-data.py
       - name: SSC shared progress, series and button layout at desktop and phone widths
         run: python website/ssc-progress-polish-smoke.py
+      - name: Study backup transfer across isolated browser origins
+        run: python website/study-backup-smoke.py
       - name: Browser integration at desktop and mobile widths
         run: python website/browser-smoke.py
