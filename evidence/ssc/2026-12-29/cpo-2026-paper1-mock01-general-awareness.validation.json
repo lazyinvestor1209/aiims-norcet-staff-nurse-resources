@@ -1,0 +1,30 @@
+{
+  "status": "AUTHOR_CHECK_PASS_PEER_REVIEW_PENDING",
+  "profile": "cpo-2026-paper1",
+  "mockId": "cpo-2026-paper1-mock-01",
+  "questionCount": 25,
+  "optionRationales": 100,
+  "difficulty": {
+    "easy": 10,
+    "medium": 10,
+    "difficult": 5
+  },
+  "answerDistribution": {
+    "A": 6,
+    "B": 6,
+    "C": 6,
+    "D": 7
+  },
+  "answerKey": "CBDAADCBDBACDACBDACDBADCB",
+  "baseCommit": "0409f523a1b4e6ba2c66c7b087d98b5a4908f013",
+  "comparison": {
+    "activeCatalog": 1420,
+    "priorCandidate917": "a6864bada6149ab12e928a6b737da304542e5f05",
+    "normalizedDuplicateMatches": 0,
+    "semanticReview": "Reviewed all prior General Awareness objectives, including merged CHSL M03 and MTS M02; each item checks distinct fact or calculation. No equivalent learning objective identified. Intra-section distinct. Shared syllabus topics are intentionally retained."
+  },
+  "newTaxonomy": [],
+  "sourceNotes": "SSC CPO 2026 official notice §12.9.1.2 p18, official MPR mirror verified by exam pattern researcher; official main link inaccessible through web tool on this turn. Each item-specific citation verified via direct authoritative institutional source or indexed primary PDF excerpt. All stems/options/explanations original, no PYQ claim. All printed keys and calculations self-checked, pending independent review.",
+  "independentReview": "pending",
+  "catalogMutation": false
+}
