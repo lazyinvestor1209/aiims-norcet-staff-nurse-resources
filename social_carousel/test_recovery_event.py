@@ -5,20 +5,20 @@ from recovery_event import validate, TZ
 
 class TestRecoveryEvent(unittest.TestCase):
     def setUp(self):
-        self.now=dt.datetime(2026,12,28,13,10,tzinfo=TZ)
+        self.now=dt.datetime(2026,12,29,13,10,tzinfo=TZ)
         self.env={"GITHUB_EVENT_NAME":"issue_comment","GITHUB_REF":"refs/heads/main",
                   "GITHUB_REPOSITORY":"lazyinvestor1209/aiims-norcet-staff-nurse-resources","GITHUB_RUN_ATTEMPT":"1"}
         owner={"id":360935507,"login":"lazyinvestor1209"}
         self.payload={"action":"created","repository":{"full_name":self.env["GITHUB_REPOSITORY"],"default_branch":"main","owner":owner.copy()},
           "issue":{"number":800,"locked":True,"state":"open"},"sender":owner.copy(),
-          "comment":{"id":42,"user":owner.copy(),"author_association":"OWNER","body":"probe 2026-12-28 13",
-                     "created_at":"2026-12-28T07:39:00Z","updated_at":"2026-12-28T07:39:00Z"}}
+          "comment":{"id":42,"user":owner.copy(),"author_association":"OWNER","body":"probe 2026-12-29 13",
+                     "created_at":"2026-12-29T07:39:00Z","updated_at":"2026-12-29T07:39:00Z"}}
     def test_probe_and_recover(self):
         self.assertEqual(validate(self.payload,self.now,self.env),("probe",13))
-        self.payload["comment"]["body"]="recover 2026-12-28 13"
+        self.payload["comment"]["body"]="recover 2026-12-29 13"
         self.assertEqual(validate(self.payload,self.now,self.env),("recover",13))
     def test_all_slots_on_future_calendar_date(self):
-        for hour in (6,13,18):
+        for hour in (8,13,20):
             with self.subTest(hour=hour):
                 now=dt.datetime(2027,1,1,hour,10,tzinfo=TZ)
                 candidate=copy.deepcopy(self.payload)
@@ -26,8 +26,8 @@ class TestRecoveryEvent(unittest.TestCase):
                 stamp=(now-dt.timedelta(minutes=1)).astimezone(dt.timezone.utc).isoformat()
                 candidate["comment"]["created_at"]=candidate["comment"]["updated_at"]=stamp
                 self.assertEqual(validate(candidate,now,self.env),("recover",hour))
-    def test_morning_recovery_closes_before_paired_reel(self):
-        now=dt.datetime(2026,12,29,6,46,tzinfo=TZ)
+    def test_old_morning_recovery_rejected(self):
+        now=dt.datetime(2026,12,29,6,15,tzinfo=TZ)
         data=copy.deepcopy(self.payload);data["comment"]["body"]="recover 2026-12-29 06"
         stamp=(now-dt.timedelta(minutes=1)).astimezone(dt.timezone.utc).isoformat()
         data["comment"]["created_at"]=data["comment"]["updated_at"]=stamp
@@ -54,47 +54,18 @@ class TestRecoveryEvent(unittest.TestCase):
         for key,value in [("GITHUB_EVENT_NAME","push"),("GITHUB_REF","refs/heads/stale"),("GITHUB_REPOSITORY","other/r"),("GITHUB_RUN_ATTEMPT","2")]:
             with self.subTest(key=key), self.assertRaises(ValueError):
                 validate(self.payload,self.now,dict(self.env,**{key:value}))
-        for now in [dt.datetime(2026,12,28,13,22,tzinfo=TZ),dt.datetime(2026,12,28,14,31,tzinfo=TZ),dt.datetime(2026,12,29,13,10,tzinfo=TZ),dt.datetime(2026,12,28,13,8,tzinfo=TZ)]:
+        for now in [dt.datetime(2026,12,29,13,22,tzinfo=TZ),dt.datetime(2026,12,29,14,31,tzinfo=TZ),dt.datetime(2026,12,30,13,10,tzinfo=TZ),dt.datetime(2026,12,29,13,8,tzinfo=TZ)]:
             with self.assertRaises(ValueError):
                 validate(self.payload,now,self.env)
 
-    def manual_payload(self, now):
-        data=copy.deepcopy(self.payload)
-        data["comment"]["body"]="manual-carousel 2026-12-29"
-        stamp=(now-dt.timedelta(minutes=1)).astimezone(dt.timezone.utc).isoformat()
-        data["comment"]["created_at"]=data["comment"]["updated_at"]=stamp
-        return data
-
-    def test_one_time_manual_windows(self):
-        for hour,minute in [(7,25),(8,0),(9,30)]:
-            now=dt.datetime(2026,12,29,hour,minute,tzinfo=TZ)
-            self.assertEqual(validate(self.manual_payload(now),now,self.env),("manual_once",13))
-        for now in (dt.datetime(2026,12,29,7,24,tzinfo=TZ),
-                    dt.datetime(2026,12,29,9,31,tzinfo=TZ),
-                    dt.datetime(2026,12,28,8,0,tzinfo=TZ),
-                    dt.datetime(2026,12,30,8,0,tzinfo=TZ)):
-            with self.subTest(now=now), self.assertRaises(ValueError):
-                validate(self.manual_payload(now),now,self.env)
-
-    def test_manual_exact_owner_comment_and_freshness(self):
-        now=dt.datetime(2026,12,29,8,0,tzinfo=TZ)
-        for path,key,value in [
-            (("comment",),"body","manual-carousel 2026-12-30"),
-            (("comment",),"body","manual-carousel 2026-12-29\n"),
-            (("comment",),"updated_at","2026-12-29T02:20:00Z"),
-            (("comment","user"),"id",1),
-            (("sender",),"id",1),
-            (("issue",),"number",820),
-            (("issue",),"locked",False),
-        ]:
-            data=self.manual_payload(now)
-            node=data
-            for name in path: node=node[name]
-            node[key]=value
-            with self.subTest(path=path,key=key), self.assertRaises(ValueError):
+    def test_cutover_and_retired_owner_manual_command(self):
+        for day,hour,body in ((dt.date(2026,12,29),8,"recover 2026-12-29 08"),
+                              (dt.date(2026,12,29),8,"manual-carousel 2026-12-29"),
+                              (dt.date(2026,12,29),18,"recover 2026-12-29 18"),
+                              (dt.date(2026,12,28),13,"recover 2026-12-28 13")):
+            now=dt.datetime.combine(day,dt.time(hour,5),tzinfo=TZ)
+            data=copy.deepcopy(self.payload);data["comment"]["body"]=body
+            stamp=(now-dt.timedelta(minutes=1)).astimezone(dt.timezone.utc).isoformat()
+            data["comment"]["created_at"]=data["comment"]["updated_at"]=stamp
+            with self.subTest(body=body), self.assertRaises(ValueError):
                 validate(data,now,self.env)
-        stale=self.manual_payload(now)
-        stamp=(now-dt.timedelta(minutes=11)).astimezone(dt.timezone.utc).isoformat()
-        stale["comment"]["created_at"]=stale["comment"]["updated_at"]=stamp
-        with self.assertRaises(ValueError): validate(stale,now,self.env)
-        with self.assertRaises(ValueError): validate(self.manual_payload(now),now,dict(self.env,GITHUB_RUN_ATTEMPT="2"))

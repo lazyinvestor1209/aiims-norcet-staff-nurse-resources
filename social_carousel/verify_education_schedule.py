@@ -1,47 +1,49 @@
-"""Real, non-publishing readiness for the approved educational schedule."""
+"""Real, non-publishing readiness for the approved 08/13/20 carousel schedule."""
 import datetime as dt
-from publisher import ROOT,fresh_state,prepare_slot,remember_questions,load_bank,near_duplicate,historical_stems
-from education_schedule import paired_question_for_day
-from paired_topics import PAIRS, future_pair_ids
+from collections import Counter
+from publisher import ROOT,fresh_state,prepare_slot,remember_questions,load_bank
+from education_schedule import LESSONS,MORNING_LESSONS,VISUAL_LESSONS
+from image_questions import load_images
 
 def main():
     bank=load_bank(ROOT);ledger=fresh_state()
-    used=set()
-    from daily_reel_publisher import eligible_facts
-    from daily_reel_preview import candidates, question_frame, answer_frame, design
-    protected=future_pair_ids(ledger)
-    assert protected and not set(q.id for q in eligible_facts(ROOT,ledger,bank)) & protected
-    assert not set(q.id for q in candidates(ROOT,ledger)) & protected
-    for aid in ("fact:skeletal-synovial-lubrication","fact:ipc-before-contact"):
-        anchor=next(q for q in bank if q.id==aid)
-        assert anchor.difficulty=="Easy" and aid in protected
-        assert question_frame(design.background(),anchor,15).size==(1080,1920)
-        assert answer_frame(design.background(),anchor).size==(1080,1920)
-    for i in range(len(PAIRS)):
-        day=dt.date(2026,12,29)+dt.timedelta(days=i)
-        for hour in ((6,13,18) if i<10 else (6,)):
+    concepts=set();diagrams=set();question_ids=set()
+    # Simulate ten complete days on an isolated ledger, never a real publish.
+    for i in range(10):
+        day=dt.date(2026,12,30)+dt.timedelta(days=i)
+        for hour in (8,13,20):
             q,slides,cap,meta,evidence=prepare_slot(bank,ledger,hour,day,ROOT)
-            assert not q and len(slides)==6 and all(im.size==(1080,1350) for im in slides)
-            assert meta["concept_id"] not in used
+            assert len(slides)==6 and all(im.size==(1080,1350) for im in slides)
             assert meta["evidence"] and len(cap)<=2200
-            used.add(meta["concept_id"])
-            ledger["slots"][f"{day.isoformat()}-{hour:02d}"]={"status":"published","permalink":"https://www.instagram.com/p/preview-only/","permalink_verified":True,**meta}
-            if hour==6:
-                from daily_reel_publisher import paired_parent,eligible_facts
-                key,_,question=paired_parent(ledger,day,bank)
-                assert question in eligible_facts(ROOT,ledger,bank,key)
-                assert question not in eligible_facts(ROOT,ledger,bank)
-                remember_questions(ledger,[question],bank)
-                ledger["slots"]["reel-"+day.isoformat()+"-07"]={"status":"published","questions":[question.id],"stems":[question.stem_hash]}
-    assert len(ledger["used_ids"])==len(PAIRS) and len(used)==len(PAIRS)+20
-    from concept_reel_preview import REEL_LESSONS,teaching_frame
-    import reel_preview as design
-    seen=set(used)
-    for lesson in REEL_LESSONS:
-        assert lesson["id"] not in seen and lesson["source"].startswith("https://")
-        seen.add(lesson["id"])
-        for page in range(5):
-            assert teaching_frame(design.background(),lesson,page,phase=0.5).size==(1080,1920)
-    assert len(REEL_LESSONS)==14
-    print(f"Verified {len(used)} educational carousels and {len(ledger['used_ids'])} distinct morning pairs; no publication.")
+            assert not any(k.startswith("paired_") for k in meta)
+            if hour in (8,20):
+                assert not q and meta["content_mode"]=="concept" and not meta["questions"] and not meta["stems"]
+                assert meta["concept_id"] not in concepts
+                concepts.add(meta["concept_id"])
+            else:
+                assert meta["content_mode"]=="image" and meta["image_id"]==q[0].id
+                assert meta["image_asset_blob"] not in diagrams and len(q)==3
+                assert Counter(x.difficulty for x in q)=={"Easy":2,"Medium":1}
+                assert q[-1].difficulty=="Easy" and not ({x.id for x in q}&question_ids)
+                assert "original reviewed schematic" in cap
+                diagrams.add(meta["image_asset_blob"])
+                question_ids.update(x.id for x in q)
+                remember_questions(ledger,q,bank)
+            ledger["slots"][f"{day.isoformat()}-{hour:02d}"]={"status":"reserved",**meta}
+    assert len(concepts)==20 and len(diagrams)==10 and len(question_ids)==30
+    # Exhaustion must never substitute a different format or recycle.
+    exhausted=fresh_state()
+    for i,item in enumerate(load_images(ROOT)):
+        exhausted["slots"][str(i)]={"image_asset_blob":item.asset_blob}
+        remember_questions(exhausted,[item.question])
+    try:prepare_slot(bank,exhausted,13,dt.date(2026,12,30),ROOT)
+    except RuntimeError as exc: assert "No unused reviewed image" in str(exc)
+    else:raise AssertionError("Exhausted image reserve did not fail closed.")
+    exhausted=fresh_state()
+    for i,lesson in enumerate((*LESSONS,*MORNING_LESSONS,*VISUAL_LESSONS)):
+        exhausted["slots"][str(i)]={"concept_id":lesson["id"]}
+    try:prepare_slot(bank,exhausted,8,dt.date(2026,12,30),ROOT)
+    except RuntimeError as exc: assert "No unused reviewed concept" in str(exc)
+    else:raise AssertionError("Exhausted concept reserve did not fail closed.")
+    print(f"Verified {len(concepts)} distinct unpaired concepts, {len(diagrams)} distinct original image MCQ carousels, {len(question_ids)} question IDs; exhausted reserves fail closed. No publication.")
 if __name__=="__main__":main()

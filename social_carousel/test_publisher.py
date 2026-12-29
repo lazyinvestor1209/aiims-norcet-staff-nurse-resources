@@ -40,12 +40,12 @@ class TestPublisher(unittest.TestCase):
         with patch.dict(os.environ,context,clear=True):
             with self.assertRaises(RuntimeError):authorized_carousel(dt.datetime(2026,12,28,18,0,tzinfo=TZ))
 
-    def test_one_time_manual_carousel_keeps_nominal_slots_isolated(self):
+    def test_retired_manual_carousel_keeps_historical_ledger_isolated(self):
         context={"GITHUB_REF":"refs/heads/main","GITHUB_RUN_ATTEMPT":"1","GITHUB_REPOSITORY":"lazyinvestor1209/aiims-norcet-staff-nurse-resources","GITHUB_REPOSITORY_ID":"1471139370","GITHUB_EVENT_NAME":"issue_comment","IG_PUBLISH_ENABLED":"true"}
         now=dt.datetime(2026,12,29,8,0,tzinfo=TZ)
         key="manual-carousel-2026-12-29"
         with patch.dict(os.environ,context,clear=True),patch("publisher.event_mode",return_value=("manual_once",13)):
-            self.assertEqual(authorized_carousel(now),(key,13))
+            with self.assertRaises(RuntimeError): authorized_carousel(now)
         with patch.dict(os.environ,context,clear=True),patch("publisher.event_mode",return_value=("probe",13)):
             with self.assertRaises(RuntimeError): authorized_carousel(now)
         with patch.dict(os.environ,context,clear=True),patch("publisher.event_mode",return_value=("recover",6)):
@@ -56,7 +56,8 @@ class TestPublisher(unittest.TestCase):
         self.assertIsNone(existing_slot(data,"2026-12-29-06"))
         self.assertIsNone(existing_slot(data,"reel-2026-12-29-07"))
         self.assertIsNone(existing_slot(data,"2026-12-29-13"))
-        self.assertIsNone(existing_slot(data,"2026-12-29-18"))
+        self.assertIsNone(existing_slot(data,"2026-12-29-08"))
+        self.assertIsNone(existing_slot(data,"2026-12-29-20"))
         self.assertFalse(unresolved_publication(data))
         data["slots"][key]["status"]="publishing"
         self.assertTrue(unresolved_publication(data))
@@ -80,19 +81,21 @@ class TestPublisher(unittest.TestCase):
 
     def test_slots(self):
         for cron,h in CRONS.items():
-            t=dt.datetime(2026,12,28,h,5,tzinfo=TZ)
-            self.assertEqual(slot_for(t,cron),(f"2026-12-28-{h:02d}",h))
+            t=dt.datetime(2026,12,30,h,5,tzinfo=TZ)
+            self.assertEqual(slot_for(t,cron),(f"2026-12-30-{h:02d}",h))
         with self.assertRaises(ValueError): slot_for(dt.datetime(2026,12,28,8,0,tzinfo=TZ),"30 0 * * *")
         with self.assertRaises(ValueError): slot_for(dt.datetime(2026,12,28,6,0,tzinfo=TZ),"unknown")
     def test_only_regular_crons(self):
-        self.assertEqual(SLOTS,[6,13,18])
-        for old in ('30 5 * * *','30 8 * * *','30 16 * * *'):
+        self.assertEqual(SLOTS,[8,13,20])
+        for old in ('30 0 * * *','30 5 * * *','30 8 * * *','30 12 * * *','30 16 * * *'):
             with self.assertRaises(ValueError): slot_for(dt.datetime(2026,12,29,13,0,tzinfo=TZ),old)
         with self.assertRaises(ValueError): slot_for(dt.datetime(2026,12,29,6,46,tzinfo=TZ),'30 0 * * *')
-        for h in (11,14,22):
+        for h in (6,7,11,14,18,22):
             with self.assertRaises(ValueError): active_education_slot([],fresh_state(),h,dt.date(2026,12,29))
         with self.assertRaises(ValueError):
             slot_for(dt.datetime(2026,12,28,10,55,tzinfo=TZ),"25 5 28 12 *")
+        with self.assertRaises(ValueError): slot_for(dt.datetime(2026,12,29,8,10,tzinfo=TZ),"30 2 * * *")
+        self.assertEqual(slot_for(dt.datetime(2026,12,29,13,10,tzinfo=TZ),"30 7 * * *"),("2026-12-29-13",13))
     def test_transition_slot_alias(self):
         data=fresh_state()
         self.assertIsNone(existing_slot(data,"2026-12-28-11"))

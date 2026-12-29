@@ -1,6 +1,6 @@
-"""Reviewed non-question carousel content for the 06/13/18 IST schedule.
-The existing six-slide brand is retained. All diagrams below are original
-schematics, not exam images, and all revision cards are source-linked teaching.
+"""Reviewed concept carousel content and retained historical teaching formats.
+Current 08/20 concept slots are unpaired; all previous review records remain.
+Original schematics are teaching aids, not exam images.
 """
 from pathlib import Path
 from PIL import ImageDraw
@@ -295,5 +295,35 @@ def prepare_education(bank,ledger,h,day,promo,near_duplicate,historical_stems,ro
     metadata.update({"topic":lesson["topic"],"questions":[],"stems":[],"content_generation":origin,
                      "evidence":[{"source":lesson["source_name"],"links":[lesson["source"]]+([lesson["extra_source"]] if lesson.get("extra_source") else [])}]})
     if len(slides)!=5 or promo.size!=(1080,1350): raise RuntimeError("Invalid six-slide education carousel.")
+    slides.append(promo)
+    return [],slides,cap,metadata,lesson
+
+
+def prepare_unpaired_concept(ledger,promo,*,gemini=False,require_gemini=False):
+    """Current 08/20 concept format, with no question or pair reservation."""
+    from gemini_concept import render_or_fallback
+    used=_used_concepts(ledger)|{v.get("concept_reel_id") for v in ledger.get("slots",{}).values()}
+    regular=[l for l in (*LESSONS,*MORNING_LESSONS) if l["id"] not in used]
+    visual=[l for l in VISUAL_LESSONS if l["id"] not in used]
+    count=len({l["id"] for l in (*regular,*visual)})
+    if not count:
+        _reserve_low("CONCEPT",0)
+        raise RuntimeError("No unused reviewed concept lesson. No publication.")
+    if count-1<20: print(f"CONCEPT_RESERVE_LOW: {count-1} unused reviewed lessons after selection; replenish before exhaustion.",flush=True)
+    if regular:
+        anchor=regular[0]
+        lesson,slides,origin=render_or_fallback(anchor,"concept",render_lesson,gemini=gemini,required=require_gemini)
+        cap=lesson_caption(lesson)
+        concept_format="five_teaching_cards"
+    else:
+        anchor=visual[0]
+        lesson,slides,origin=render_or_fallback(anchor,"image_concept",_visual,gemini=gemini,required=require_gemini)
+        cap=_visual_caption(lesson)
+        concept_format="five_illustrated_teaching_cards"
+    metadata={"content_mode":"concept","concept_id":lesson["id"],"concept_format":concept_format,
+              "topic":lesson["topic"],"questions":[],"stems":[],"content_generation":origin,
+              "evidence":[{"source":lesson["source_name"],"links":[lesson["source"]]+([lesson["extra_source"]] if lesson.get("extra_source") else [])}]}
+    if len(slides)!=5 or promo.size!=(1080,1350):
+        raise RuntimeError("Invalid six-slide concept carousel.")
     slides.append(promo)
     return [],slides,cap,metadata,lesson

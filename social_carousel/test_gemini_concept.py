@@ -14,7 +14,6 @@ from gemini_mcq import Gemini, Rejected, PRIMARY, LITE, LITE_REVIEW
 from publisher import fresh_state, prepare_slot, ROOT
 from question_bank import load_bank
 from concept_reel_preview import REEL_LESSONS, preflight_concept
-from daily_reel_publisher import prepare_reel, verify_concept_preview
 
 DAY = dt.date(2026,12,29)
 ANCHOR = REEL_LESSONS[0]
@@ -103,9 +102,9 @@ class GeminiConceptTests(unittest.TestCase):
                 render_or_fallback(ANCHOR,MODE,Mock(),gemini=True,required=True)
 
     @patch.dict(os.environ,{"IG_GEMINI_ENABLED":"true","GEMINI_API_KEY":"fixture"})
-    def test_three_carousel_slots_actual_render_quota_fallback_and_metadata(self):
+    def test_two_concept_carousels_actual_render_quota_fallback_and_metadata(self):
         bank=load_bank(ROOT)
-        for hour in (6,13,18):
+        for hour in (8,20):
             ledger=fresh_state();snapshot=copy.deepcopy(ledger)
             _,base,caption,meta,lesson=prepare_slot(bank,ledger,hour,DAY)
             api=Gemini("fixture")
@@ -118,23 +117,37 @@ class GeminiConceptTests(unittest.TestCase):
                 self.assertEqual([im.tobytes() for im in images],[im.tobytes() for im in base])
 
     @patch.dict(os.environ,{"IG_GEMINI_ENABLED":"true","GEMINI_API_KEY":"fixture"})
-    def test_22_reel_quota_fallback_preserves_selected_lesson(self):
-        api=Gemini("fixture");ledger=fresh_state()
-        with patch.object(api.opener,"open",side_effect=[quota(),quota()]) as op,patch("gemini_concept.Gemini",return_value=api),patch("concept_reel_preview.render_concept_reel") as render,patch("daily_reel_publisher.verify_concept_preview",return_value=("caption",{},{})) as verify:
-            _,_,_,meta=prepare_reel(ROOT,Path("unused"),ledger,[],DAY,22,gemini=True)
-            self.assertEqual(meta["content_generation"],{"origin":"verified-bank","reason":"Gemini HTTP 429"})
-            self.assertEqual(meta["concept_id"],ANCHOR["id"]);self.assertEqual(op.call_count,2)
-            self.assertEqual(render.call_args.kwargs["lesson"],ANCHOR)
-            self.assertIsNone(render.call_args.kwargs["draft"])
-            self.assertIsNone(verify.call_args.kwargs["draft"])
+    def test_retained_concept_reel_quota_fallback_offline(self):
+        api=Gemini("fixture"); render=Mock(return_value="baseline")
+        with patch.object(api.opener,"open",side_effect=[quota(),quota()]) as op,patch("gemini_concept.Gemini",return_value=api):
+            lesson,result,origin=render_or_fallback(ANCHOR,MODE,render,gemini=True)
+            self.assertEqual(origin,{"origin":"verified-bank","reason":"Gemini HTTP 429"})
+            self.assertEqual((lesson,result),(ANCHOR,"baseline"));self.assertEqual(op.call_count,2)
+            render.assert_called_once_with(ANCHOR)
 
     @patch.dict(os.environ,{"IG_GEMINI_ENABLED":"true","GEMINI_API_KEY":"fixture"})
-    def test_22_reel_success_renders_reviewed_draft(self):
+    def test_retained_concept_reel_reviewed_draft_offline(self):
         client=Mock();client.call.side_effect=[DRAFT_ROWS,REVIEWS]
-        with patch("gemini_concept.Gemini",return_value=client),patch("concept_reel_preview.render_concept_reel") as render,patch("daily_reel_publisher.verify_concept_preview",return_value=("caption",{},{})):
-            _,_,_,meta=prepare_reel(ROOT,Path("unused"),fresh_state(),[],DAY,22,gemini=True)
-            self.assertEqual(meta["content_generation"]["origin"],"gemini-reviewed")
-            self.assertTrue(bound_to_source(ANCHOR,render.call_args.kwargs["draft"],MODE))
+        render=Mock(return_value="reviewed")
+        with patch("gemini_concept.Gemini",return_value=client):
+            lesson,result,origin=render_or_fallback(ANCHOR,MODE,render,gemini=True)
+            self.assertEqual(origin["origin"],"gemini-reviewed")
+            self.assertTrue(bound_to_source(ANCHOR,lesson,MODE))
+            render.assert_called_once_with(lesson)
+
+    @patch.dict(os.environ,{"IG_GEMINI_ENABLED":"true","GEMINI_API_KEY":"fixture"})
+    def test_active_image_mcq_uses_only_reviewed_pinned_artwork_and_key(self):
+        bank=load_bank(ROOT);ledger=fresh_state();snapshot=copy.deepcopy(ledger)
+        with patch("gemini_concept.Gemini") as api:
+            chosen,images,cap,meta,evidence=prepare_slot(bank,ledger,13,DAY,gemini=True)
+            self.assertEqual(len(chosen),3);self.assertEqual(meta["image_id"],chosen[0].id)
+            self.assertEqual(meta["content_mode"],"image");self.assertTrue(meta["image_asset_blob"])
+            self.assertEqual(meta["content_generation"]["origin"],"verified-bank")
+            self.assertEqual(len(images),6);self.assertEqual(ledger,snapshot)
+            self.assertIn("original reviewed schematic",cap)
+            with self.assertRaisesRegex(RuntimeError,"Image MCQ uses the exact reviewed bank"):
+                prepare_slot(bank,ledger,13,DAY,gemini=True,require_gemini=True)
+            api.assert_not_called()
 
     @patch.dict(os.environ,{"IG_GEMINI_ENABLED":"true","GEMINI_API_KEY":"fixture"})
     def test_required_concept_acceptance_does_not_claim_fallback_success(self):
@@ -145,14 +158,13 @@ class GeminiConceptTests(unittest.TestCase):
         render.assert_not_called()
 
     @patch.dict(os.environ,{"IG_GEMINI_ENABLED":"true","GEMINI_API_KEY":"fixture"})
-    def test_all_three_carousels_accept_reviewed_draft_render_with_unchanged_promo(self):
+    def test_both_concept_carousels_accept_reviewed_draft_with_unchanged_promo(self):
         bank=load_bank(ROOT)
         replacements={
-            6:"When you breathe in, air moves through branching airways to tiny air sacs called alveoli.",
-            13:"The epidermis is above the dermis. Below them is a fatty layer called the subcutaneous tissue.",
-            18:"Before providing care, check two approved patient identifiers using the facility's identification policy.",
+            8:"The right side of the heart pumps oxygen-poor blood toward the lungs. The left side pumps oxygen-rich blood to the body.",
+            20:"The right heart sends blood to the lungs to collect oxygen. The left heart sends oxygen-rich blood around the body.",
         }
-        for hour in (6,13,18):
+        for hour in (8,20):
             ledger=fresh_state()
             _,base,caption,meta,anchor=prepare_slot(bank,ledger,hour,DAY)
             rows=[{"index":i,"explanation":c[2],"takeaway":c[3]} for i,c in enumerate(anchor["cards"],1)]
@@ -161,7 +173,7 @@ class GeminiConceptTests(unittest.TestCase):
             with self.subTest(hour=hour),patch("gemini_concept.Gemini",return_value=client):
                 _,images,cap,actual,draft=prepare_slot(bank,ledger,hour,DAY,gemini=True)
                 self.assertEqual(actual["content_generation"]["origin"],"gemini-reviewed")
-                self.assertTrue(bound_to_source(anchor,draft,{6:"concept",13:"image_concept",18:"revision"}[hour]))
+                self.assertTrue(bound_to_source(anchor,draft,"concept"))
                 self.assertEqual((cap,actual["concept_id"],actual["evidence"]),(caption,meta["concept_id"],meta["evidence"]))
                 self.assertNotEqual(images[0].tobytes(),base[0].tobytes())
                 self.assertEqual(images[-1].tobytes(),base[-1].tobytes())

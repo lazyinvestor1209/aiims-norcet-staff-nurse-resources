@@ -18,7 +18,9 @@ from verified_pyq import ROWS as VERIFIED_ROWS, load_verified, verified_evidence
 
 ROOT=Path(__file__).resolve().parents[1]
 TZ=ZoneInfo("Asia/Kolkata")
-CRONS={"30 0 * * *":6,"30 7 * * *":13,"30 12 * * *":18}
+CRONS={"30 2 * * *":8,"30 7 * * *":13,"30 14 * * *":20}
+CAROUSEL_CUTOVER=dt.date(2026,12,29)
+CAROUSEL_FIRST_HOUR=13
 SLOTS=list(CRONS.values())
 # Historical formats retained for offline editorial validation only.
 LEGACY_SLOTS=(6,11,14,18,22)
@@ -40,7 +42,8 @@ def slot_for(now,cron):
     if cron not in CRONS: raise ValueError("Unexpected schedule; no publishing.")
     h=CRONS[cron]
     target=now.replace(hour=h,minute=0,second=0,microsecond=0)
-    if not 0<=(now-target).total_seconds()<=(45 if h==6 else 90)*60: raise ValueError("Outside the scheduled delivery window.")
+    if target.date()<CAROUSEL_CUTOVER or (target.date()==CAROUSEL_CUTOVER and h<CAROUSEL_FIRST_HOUR): raise ValueError("Before the new carousel schedule cutover; no backfill.")
+    if not 0<=(now-target).total_seconds()<=90*60: raise ValueError("Outside the scheduled delivery window.")
     return f"{target.date().isoformat()}-{h:02d}", h
 
 def existing_slot(data, slot):
@@ -55,7 +58,7 @@ def existing_slot(data, slot):
 def test_slot_for(now):
     # The first test replaces today's nearest scheduled slot, avoiding a
     # second post for the same slot when the scheduler starts.
-    h=min(SLOTS,key=lambda h:abs((now-now.replace(hour=h,minute=0,second=0,microsecond=0)).total_seconds()))
+    h=min((6,13,18),key=lambda h:abs((now-now.replace(hour=h,minute=0,second=0,microsecond=0)).total_seconds()))
     return f"{now.date().isoformat()}-{h:02d}",h
 
 def test_confirmed(data):
@@ -410,39 +413,66 @@ def prepare_legacy_slot(bank,ledger,h,day,root=ROOT):
               "evidence":[{"path":q.path,"exam":q.exam,"links":q.evidence,"difficulty":q.difficulty} for q in chosen]})
     return chosen,slides,cap,metadata,[q.__dict__ for q in chosen]
 
+def prepare_active_image(bank,ledger,day,root=ROOT):
+    """One original image MCQ plus two reviewed companion MCQs; six slides."""
+    # Preserve historical paired reservations even though new posts no longer
+    # reserve future pairs. Never turn an abandoned old reservation into fresh content.
+    held_ids={v.get("paired_question_id") for v in ledger["slots"].values()}
+    held_hashes={v.get("paired_stem_hash") for v in ledger["slots"].values()}
+    held_texts={normalized_stem(v["paired_stem_text"]) for v in ledger["slots"].values()
+                if v.get("paired_stem_text")}
+    reserved=held_texts|{normalized_stem(row["stem"]) for row in VERIFIED_ROWS}
+    history=historical_stems(ledger,bank)|reserved
+    items=[x for x in load_images(root) if x.question.id not in held_ids and x.question.stem_hash not in held_hashes]
+    item=choose_image(items,ledger,history,near_duplicate)
+    used_ids=set(ledger["used_ids"]); used_hashes=set(ledger["used_stems"])
+    used_assets={v.get("image_asset_blob") for v in ledger["slots"].values()}
+    remaining=sum(x.question.id not in used_ids and x.question.stem_hash not in used_hashes and x.asset_blob not in used_assets and not any(near_duplicate(normalized_stem(x.question.stem),old) for old in history) for x in items)-1
+    if remaining<10: print(f"IMAGE_RESERVE_LOW: {remaining} unused reviewed image MCQs after selection; replenish original checked artwork before exhaustion.",flush=True)
+    q=item.question
+    first=[render_image_question(item),theme.answer(2,1,q.label,q.letter,q.options["ABCD".index(q.letter)],
+            simple_words(q.explanation),simple_words(q.tip),q.subject,difficulty=q.difficulty)]
+    practice=[x for x in bank if x.path!=IMAGE_BANK.as_posix() and x.id not in held_ids and x.stem_hash not in held_hashes]
+    chosen,slides=choose(practice,ledger,11,day,initial=(q,first),reserved=reserved)
+    metadata={"content_mode":"image","image_id":q.id,"image_asset":item.asset.as_posix(),
+              "image_asset_blob":item.asset_blob,"content_generation":{"origin":"verified-bank","reason":"pinned original image and reviewed key"},
+              "questions":[x.id for x in chosen],"stems":[x.stem_hash for x in chosen],
+              "evidence":[{"path":x.path,"exam":x.exam,"links":list(x.evidence),"difficulty":x.difficulty} for x in chosen]}
+    cap=caption(chosen,"").replace("NORCET & Staff Nurse MCQ Practice","Original image-based nursing practice",1)
+    cap+="\n\nQ1 uses an original reviewed schematic, not an official exam image. Clinical reference(s):\n"+"\n".join(q.evidence)
+    if len(cap)>2200: raise RuntimeError("Image MCQ caption exceeds platform limit.")
+    return chosen,slides,cap,metadata,[x.__dict__ for x in chosen]
+
 def prepare_slot(bank,ledger,h,day,root=ROOT,*,gemini=False,require_gemini=False):
-    """Only the approved three educational carousel formats are live."""
+    """Current approved 08/13/20 carousel formats; no new pairing."""
     if h not in SLOTS: raise ValueError("No active carousel at this hour.")
-    from education_schedule import prepare_education
-    promo=theme.promo(theme.SLIDE_COUNT,stats_for(day))
-    questions,slides,cap,metadata,evidence=prepare_education(bank,ledger,h,day,promo,near_duplicate,historical_stems,root,gemini=gemini,require_gemini=require_gemini)
-    if (questions or metadata.get("questions")!=[] or metadata.get("stems")!=[]
-            or len(slides)!=theme.SLIDE_COUNT or not all(im.size==(1080,1350) for im in slides)):
-        raise RuntimeError("Educational carousel must contain five teaching cards and promo, no scored MCQ.")
-    if metadata.get("content_mode")!={6:"concept",13:"image_concept",18:"revision"}[h]:
-        raise RuntimeError("Unexpected educational slot content type.")
-    identity=next((metadata.get(k) for k in ("concept_id","image_concept_id","revision_id") if metadata.get(k)),None)
-    prior_ids={entry.get(k) for entry in ledger["slots"].values() for k in
-               ("concept_id","image_concept_id","revision_id","concept_reel_id")}
-    if not identity or identity in prior_ids: raise RuntimeError("Educational lesson identity already used or missing.")
+    if h==13:
+        if require_gemini: raise RuntimeError("Image MCQ uses the exact reviewed bank; choose 8 or 20 for Gemini verification.")
+        questions,slides,cap,metadata,evidence=prepare_active_image(bank,ledger,day,root)
+        if (len(questions)!=3 or len({q.id for q in questions})!=3 or
+                sorted(q.difficulty for q in questions)!=["Easy","Easy","Medium"] or questions[-1].difficulty!="Easy" or
+                metadata.get("content_mode")!="image" or metadata.get("image_id")!=questions[0].id or
+                not metadata.get("image_asset_blob")):
+            raise RuntimeError("Image MCQ format or reviewed identity invalid.")
+    else:
+        from education_schedule import prepare_unpaired_concept
+        promo=theme.promo(theme.SLIDE_COUNT,stats_for(day))
+        questions,slides,cap,metadata,evidence=prepare_unpaired_concept(ledger,promo,gemini=gemini,require_gemini=require_gemini)
+        if (questions or metadata.get("questions")!=[] or metadata.get("stems")!=[] or
+                metadata.get("content_mode")!="concept" or any(k.startswith("paired_") for k in metadata)):
+            raise RuntimeError("Concept carousel must contain only unpaired teaching content and promotion.")
+        identity=metadata.get("concept_id")
+        prior_ids={entry.get(k) for entry in ledger["slots"].values() for k in
+                   ("concept_id","image_concept_id","revision_id","concept_reel_id")}
+        if not identity or identity in prior_ids:
+            raise RuntimeError("Educational lesson identity already used or missing.")
+    if len(slides)!=theme.SLIDE_COUNT or not all(im.size==(1080,1350) for im in slides):
+        raise RuntimeError("Carousel must contain six approved-sized slides.")
     refs=metadata.get("evidence")
     if not isinstance(refs,list) or not refs or any(not x.get("links") or any(not isinstance(u,str) or not u.startswith("https://") for u in x["links"]) for x in refs):
-        raise RuntimeError("Educational carousel lacks reviewed HTTPS evidence.")
-    if h==6:
-        from paired_topics import PAIRS
-        pair=next((q for q in bank if q.id==metadata.get("paired_question_id")),None)
-        held={v.get("paired_question_id") for v in ledger["slots"].values()}
-        held_hashes={v.get("paired_stem_hash") for v in ledger["slots"].values()}
-        held_stems={normalized_stem(v["paired_stem_text"]) for v in ledger["slots"].values() if v.get("paired_stem_text")}
-        history=historical_stems(ledger,bank)|held_stems|{normalized_stem(row["stem"]) for row in VERIFIED_ROWS}
-        if (pair is None or pair.id not in PAIRS.get(identity,()) or pair.difficulty!="Easy"
-                or pair.id in held or pair.stem_hash in held_hashes or pair.id in ledger["used_ids"]
-                or pair.stem_hash in ledger["used_stems"] or metadata.get("paired_stem_hash")!=pair.stem_hash
-                or normalized_stem(metadata.get("paired_stem_text",""))!=normalized_stem(pair.stem)
-                or any(near_duplicate(normalized_stem(pair.stem),old) for old in history)):
-            raise RuntimeError("Morning concept lacks a fresh reviewed paired Reel question.")
+        raise RuntimeError("Carousel lacks reviewed HTTPS evidence.")
     if not isinstance(cap,str) or not cap or len(cap)>2200:
-        raise RuntimeError("Educational carousel caption failed verification.")
+        raise RuntimeError("Carousel caption failed verification.")
     return questions,slides,cap,metadata,evidence
 
 def write_media(slides,folder):
@@ -492,9 +522,6 @@ def authorized_carousel(now):
     if event=="schedule": return slot_for(now,os.environ.get("IG_CRON",""))
     if event=="issue_comment":
         mode,h=event_mode(now)
-        if mode=="manual_once":
-            # Validator pins date/window, owner, fresh immutable comment and run attempt.
-            return "manual-carousel-2026-12-29", 13
         if mode!="recover": raise RuntimeError("Probe cannot publish.")
         return slot_for(now,next((c for c,hh in CRONS.items() if hh==h),None))
     raise RuntimeError("Live carousel requires schedule or fresh owner recovery.")
@@ -507,7 +534,7 @@ def main():
     ap.add_argument("--verify-account",action="store_true")
     ap.add_argument("--verify-gemini",action="store_true",help="Read-only live Gemini concept preview; no posting")
     ap.add_argument("--publish-test",action="store_true")
-    ap.add_argument("--slot",type=int,choices=SLOTS,default=6)
+    ap.add_argument("--slot",type=int,choices=SLOTS,default=8)
     ap.add_argument("--date",type=dt.date.fromisoformat,default=None)
     opts=ap.parse_args(); now=dt.datetime.now(TZ)
     if sum((opts.verify_account,opts.dry_run,opts.publish_test,opts.verify_gemini))>1: raise RuntimeError("Choose exactly one run mode.")
@@ -558,9 +585,6 @@ def main():
         if authorized_carousel(dt.datetime.now(TZ))!=(slot,h): raise RuntimeError("Carousel authorization changed before reservation.")
         check_carousel_checkout(opts.root)
         entry={"status":"reserved",**metadata,"caption":cap,"permalink_verified":False}
-        if slot=="manual-carousel-2026-12-29":
-            entry["manual_once"]=True
-            entry["manual_date"]="2026-12-29"
         state.data["slots"][slot]=entry
         if chosen: remember_questions(state.data,chosen,bank)
         state.save("Reserve "+slot+" before sending media")
