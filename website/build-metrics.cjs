@@ -285,6 +285,25 @@ console.log('PUBLICATION HOLD:',JSON.stringify(heldSummary));
 console.log('MISSION GOAL:',JSON.stringify(missionGoal));
 const output={schema:1,missionGoal,masterSeries,videoCatalog,historicalRecords,draftRecords,publicationHolds:heldSummary,generatedAt:new Date().toISOString(),sourceCommit:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),method:'Counts include questions with four answer choices in published chapter study files and reviewed root full-syllabus mocks, excluding unfinished draft question sets. Chapter totals and banks below exclude the separate master series. Draft records remain separately available. Some questions appear in both topic practice and mock tests. Reported exam questions may not be official papers. Theory counts use published theory documents, one topic per document; indexes, research notes and drafts are excluded. Notes without questions do not add to question counts.',chapters,totals,banks,resources};
 fs.writeFileSync(path.join(__dirname,'study-metrics.json'),JSON.stringify(output));
+// Fresh Home views only need count, title and video-ID metadata. Keep the exact
+// full inventory for readers, practice, personal progress and detailed insights.
+const homeRecord=({questionKeys,cacheFingerprint,...record})=>record;
+const homeMetrics={...output,homeSummary:true,
+ chapters:output.chapters.map(c=>({...c,records:c.records.map(homeRecord)})),
+ historicalRecords:output.historicalRecords.map(homeRecord),
+ draftRecords:output.draftRecords.map(homeRecord),
+ masterSeries:{...output.masterSeries,records:output.masterSeries.records.map(homeRecord),archives:output.masterSeries.archives.map(homeRecord)},
+ resources:Object.fromEntries(Object.entries(output.resources).map(([p,{anchors,...resource}])=>[p,resource])),
+ videoCatalog:Object.fromEntries(Object.entries(output.videoCatalog).map(([chapter,videos])=>[chapter,videos.map(({id,kind})=>({id,kind}))]))};
+assert.deepEqual(homeMetrics.totals,output.totals);
+assert.deepEqual(homeMetrics.banks,output.banks);
+assert.deepEqual(homeMetrics.missionGoal,output.missionGoal);
+assert.deepEqual(homeMetrics.chapters.map(c=>[c.id,c.totals,c.banks]),output.chapters.map(c=>[c.id,c.totals,c.banks]));
+assert(homeMetrics.chapters.every(c=>c.records.every(r=>!Object.hasOwn(r,'questionKeys'))));
+const homeBytes=JSON.stringify(homeMetrics);
+assert(Buffer.byteLength(homeBytes)<Buffer.byteLength(JSON.stringify(output)),'Home projection must be smaller than full inventory');
+fs.writeFileSync(path.join(__dirname,'study-home-metrics.json'),homeBytes);
+console.log('FRESH HOME INVENTORY:',JSON.stringify({bytes:Buffer.byteLength(homeBytes),fullBytes:Buffer.byteLength(JSON.stringify(output))}));
 console.log('STUDY METRICS:',JSON.stringify({chapters:chapters.length,totals,banks}), 'all per-file sums verified.');
 console.log('RESOURCE TITLES:',Object.keys(resources).length,'Markdown documents indexed with consistent display metadata.');
 const mixedConcepts=conceptPracticeAudit.filter(x=>x.slots>0),reviewConcepts=conceptPracticeAudit.filter(x=>!x.slots&&(x.questionHeadings||x.optionMarkers>=4||x.practiceHeadings));

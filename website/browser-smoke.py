@@ -2974,13 +2974,13 @@ def verify_centered_route_data_gate(browser):
     # Each case is isolated, and no live test attempt or synthetic learner data
     # is created. The DOM behind the loading icon must remain inaccessible.
     cases = [
-        ("?exam=nursing", "metrics", "#daily-study .daily-progress-label"),
+        ("?exam=nursing", "home_metrics", "#daily-study .daily-progress-label"),
         ("?exam=nursing&library=1", "metrics", "#chapters .chapter"),
         ("?exam=nursing&progress=1", "metrics", "#progress-filter-toggle"),
         ("?exam=nursing&metrics=1", "metrics", "#metrics-totals"),
         ("?exam=nursing&resume=1", "metrics", "#resume-page"),
         ("master-series.html", "metrics", "#catalog .series-overview"),
-        ("exams.html?exam=all", "metrics", "#home .exam-family-grid"),
+        ("exams.html?exam=all", "home_metrics", "#home .exam-family-grid"),
         ("exams.html?exam=ssc", "manifest", "#home.ssc-workspace"),
         ("exams.html?exam=ssc&library=1", "manifest", "#library.ssc-workspace .chapter"),
         ("exams.html?exam=ssc&progress=1", "manifest", "#progress-page.ssc-workspace .ssc-progress-overview"),
@@ -3002,7 +3002,7 @@ def verify_centered_route_data_gate(browser):
                   window.fetch=(input,init)=>{
                     const path=new URL(typeof input==='string'?input:input.url||String(input),location.href).pathname;
                     const manifest=path.endsWith('/ssc-data/v2/manifest.json');
-                    const matches=mode==='metrics'?path.endsWith('/study-metrics.json'):mode==='manifest'?manifest:path.includes('/ssc-data/v2/')&&!manifest;
+                    const matches=mode==='metrics'?path.endsWith('/study-metrics.json'):mode==='home_metrics'?path.endsWith('/study-home-metrics.json'):mode==='manifest'?manifest:path.includes('/ssc-data/v2/')&&!manifest;
                     if(!matches)return original(input,init);
                     window.__routeDataRequests++;
                     return gate.then(()=>original(input,init));
@@ -3034,7 +3034,7 @@ def verify_centered_route_data_gate(browser):
                     expect(page.locator(".completion-chapter").first).to_be_visible()
                 if "ts-open" in ready:
                     expect(page.locator(ready)).to_have_attribute("href","./exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1")
-                if kind=="metrics":
+                if kind in ("metrics","home_metrics"):
                     assert page.evaluate("window.__routeDataRequests")==1, route
                 if kind=="shard":
                     expect(page.get_by_role("button",name="Open Mock Test",exact=True)).to_be_visible()

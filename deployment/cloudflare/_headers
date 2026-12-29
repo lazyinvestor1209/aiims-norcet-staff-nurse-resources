@@ -9,6 +9,8 @@
   Cache-Control: no-cache
 /study-metrics.json
   Cache-Control: no-cache
+/study-home-metrics.json
+  Cache-Control: no-cache
 /site-catalog.json
   Cache-Control: no-cache
 

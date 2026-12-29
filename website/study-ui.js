@@ -1,6 +1,6 @@
 'use strict';
 const metricLabels={mcq:'Topic MCQs',mock:'Mock questions',pyq:'PYQ / reported practice',imported:'Imported practice',embedded:'Embedded questions'};
-let metricsPromise,resourceCatalog={};
+let metricsPromise,homeMetricsPromise,resourceCatalog={};
 function getResourceMeta(p,heading='',slots=null){return heading?resourceMeta(p,heading,slots??resourceCatalog[p]?.slots??null):(resourceCatalog[p]||resourceMeta(p,'',slots))}
 function knownTitle(p){return getResourceMeta(p).title}
 // Editorial checklists are not learning topics. Only suppress verified, zero-slot maps; never hide a question-bearing source.
@@ -24,7 +24,21 @@ function isArchivalEvidenceDoc(p,meta=getResourceMeta(p)){
 function isLearnerHiddenDoc(p,meta=getResourceMeta(p)){return isEditorialCoverageMap(p,meta)||isArchivalEvidenceDoc(p,meta)}
 function coverageMapDestination(p){const parts=p.split('/'),chapter='Chapters/'+parts[1]+'/';return parts.length>3&&['Concepts','MCQs','Mock-Tests','Previous-Year-Questions','External-Practice-MCQs','Revision'].includes(parts[2])?chapter+parts[2]+'/':chapter+'README.md'}
 function linkTitle(target,href,original){try{const hash=new URL(href).hash;if(hash){const label=cleanTitle(original),section=resourceCatalog[target]?.anchors?.[decodeURIComponent(hash.slice(1))];return /^(?:open|read|view|click|go to)(?:\s|$)|^(?:theory|MCQs?|notes|revision|details|source|here)$/i.test(label)?cleanTitle(section)||knownTitle(target):label||knownTitle(target)}}catch{}return knownTitle(target)}
-function getMetrics(){if(!metricsPromise)metricsPromise=fetch('./study-metrics.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Inventory is unavailable');return r.json()}).then(data=>{resourceCatalog=data.resources||{};studyInventory=data;if(typeof refreshPendingVideoLinks==='function')refreshPendingVideoLinks();return data}).catch(()=>null);return metricsPromise}
+function installMetrics(data){resourceCatalog=data.resources||{};studyInventory=data;if(typeof refreshPendingVideoLinks==='function')refreshPendingVideoLinks();return data}
+function getMetrics(){if(!metricsPromise)metricsPromise=fetch('./study-metrics.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Inventory is unavailable');return r.json()}).then(installMetrics).catch(()=>null);return metricsPromise}
+// Never calculate returning-learner question completion from a projection
+// without question keys. Detailed routes always call getMetrics directly.
+function hasHomeStudyActivity(){
+ try{const routine=loadRoutine();return [routine.banks,routine.days,routine.outcomes,loadCompletion()].some(value=>Object.keys(value||{}).length>0)}catch{return true}
+}
+function getHomeMetrics(){
+ if(metricsPromise||hasHomeStudyActivity())return getMetrics();
+ if(!homeMetricsPromise)homeMetricsPromise=fetch('./study-home-metrics.json',{cache:'no-cache'})
+  .then(r=>{if(!r.ok)throw Error('Home inventory unavailable');return r.json()})
+  .then(data=>{if(data?.schema!==1||data.homeSummary!==true||typeof data.sourceCommit!=='string'||!data.totals||!data.resources||!Array.isArray(data.chapters)||!Array.isArray(data.masterSeries?.records))throw Error('Invalid Home inventory');return metricsPromise||hasHomeStudyActivity()?getMetrics():installMetrics(data)})
+  .catch(()=>getMetrics());
+ return homeMetricsPromise
+}
 function displayTitle(s){return String(s||'').replace(/[*_\x60]/g,'').trim()}
 function studyLink(label,p){const a=node('a',label);a.href=route(p);return a}
 function metricCard(label,value){const c=node('div',undefined,'metric-tile');c.append(node('span',label),node('strong',Number(value||0).toLocaleString('en-IN')));return c}
