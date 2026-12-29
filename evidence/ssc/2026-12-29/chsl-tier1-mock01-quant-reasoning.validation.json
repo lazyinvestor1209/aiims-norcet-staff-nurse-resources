@@ -100,5 +100,11 @@
         "reasoning-logical/data-sufficiency"
       ]
     }
-  }
+  },
+  "optionOrder": "Fixed irregular balanced position sequences; each correct answer and every corresponding option rationale moved together; no cyclic repetition or >2 identical contiguous positions.",
+  "answerSequences": {
+    "quant": "CADCBABDCCADBCABDACDBBADC",
+    "reasoning": "ACDBABDACCBADCADBBCADCABD"
+  },
+  "changes": "Peer-precheck: q15 objective; q21 final partial shift; r05 uncle definition; r23 red count wording; official section locators; option-order recoding."
 }
