@@ -1,0 +1,41 @@
+{
+  "status": "AUTHOR_CHECK_PASS_PEER_REVIEW_PENDING",
+  "profile": "mts-2025-cbe",
+  "mockId": "mts-2025-cbe-mock-03",
+  "questionCount": 25,
+  "optionRationales": 100,
+  "difficulty": {
+    "easy": 10,
+    "medium": 10,
+    "difficult": 5
+  },
+  "answerDistribution": {
+    "A": 7,
+    "B": 6,
+    "C": 6,
+    "D": 6
+  },
+  "answerKey": "ACBDABDCABCDCABDCABDACBAD",
+  "baseCommit": "076eaca9ab52660e5dc07559b6b38d65511e8666",
+  "comparison": {
+    "activeCatalog": 1620,
+    "heldCHSLM04": "90e8314a82ca4067734f06c4b569c5c9a0bf54ce",
+    "totalCompared": 1720,
+    "normalizedDuplicateMatches": 0,
+    "semanticReview": "Compared 455 previous GA objectives and cross-domain questions. Kalibangan ploughed field distinct from Harappa excavator, weights and bricks; 1939 Congress president election distinct from Congress session and national movement questions; flag/anthem fundamental duty distinct from environmental duty or flag ratio; ribosome synthesis distinct from nucleus DNA location and lysosome degradation; Mars red planet distinct from Venus hottest/Mercury closest/Saturn Cassini/Jupiter largest; high rainfall location Meghalaya distinct from orographic mechanism; yoga observance distinct from UNESCO heritage inscription; Article45 below-six care distinct from Article21A schooling; Article153 multiple states permission distinct from governor term; cost push pressure not price index computation; seasonal unemployment distinct from disguised unemployment and unemployment rate; Article62 presidential vacancy full fresh term distinct from Panchayat remainder rule; GDP current production excludes old private resale distinct from value-added double count; lifting power distinct from sequential energy efficiency; ionic neutral formula unit mass distinct from empirical molecular formula determination; demographic balancing distinct from earlier population density. Coauthor numerical objectives received and checked."
+  },
+  "newTaxonomy": [
+    {
+      "chapterId": "ga-geography",
+      "topicId": "earthquakes",
+      "label": "Earthquakes and Seismic Geography"
+    }
+  ],
+  "heldTaxonomyDependencies": [
+    "ga-science/physics-motion",
+    "ga-science/chemistry-stoichiometry"
+  ],
+  "sourceNotes": "Official SSC MTS 2025 notice §14.6.3 p21 directly indexed confirms school-level through 10th standard scope; no 2026 notice assertion. Item-specific primary authority and school-level NCERT references verified via official page/indexed official PDF evidence. Hard calculations G22 ₹62000, G23 34 W, G24 Al2(SO4)3 342 u, G25 24120 and 0.5% checked. Original questions/answers/explanations not PYQ.",
+  "independentReview": "pending",
+  "catalogMutation": false
+}

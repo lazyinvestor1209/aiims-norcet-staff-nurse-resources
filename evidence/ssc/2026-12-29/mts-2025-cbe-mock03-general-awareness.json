@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:mts-2025-m03-g01",
+    "chapterId": "ga-history",
+    "topicId": "harappan-civilisation",
+    "objective": "Identify Kalibangan as the Harappan archaeological site with ploughed-field furrows",
+    "difficulty": "easy",
+    "text": "Which Harappan archaeological site in Rajasthan is particularly known for excavated traces of a ploughed field?",
+    "options": [
+      "Kalibangan",
+      "Lothal",
+      "Dholavira",
+      "Harappa"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Kalibangan excavations uncovered agricultural furrows arranged across one another, evidence of cultivation in the Early Harappan period.",
+      "Lothal is in Gujarat and is especially known for a large brick basin interpreted by archaeologists as a dock. The ploughed field described is at Kalibangan.",
+      "Dholavira is in Gujarat and is noted for its planned settlement and water-management features, not this famous ploughed-field find.",
+      "Harappa is in present-day Pakistan. The field with excavated crossing furrows in Rajasthan is at Kalibangan."
+    ],
+    "rationale": "A. Correct. Kalibangan excavations uncovered agricultural furrows arranged across one another, evidence of cultivation in the Early Harappan period.\n\nB. Incorrect. Lothal is in Gujarat and is especially known for a large brick basin interpreted by archaeologists as a dock. The ploughed field described is at Kalibangan.\n\nC. Incorrect. Dholavira is in Gujarat and is noted for its planned settlement and water-management features, not this famous ploughed-field find.\n\nD. Incorrect. Harappa is in present-day Pakistan. The field with excavated crossing furrows in Rajasthan is at Kalibangan.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC MTS CBE 2025 syllabus-aligned school-level practice, not PYQ and not a claim about the 2026 notice. SSC MTS and Havaldar 2025 notice, §14.6.3 p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. ASI, Excavations at Kalibangan: The Early Harappans, field excavation PDF p115: https://asi.gov.in/admin/publications/ePublicationReportsDetails/download/40#page=115. Author source and solution review complete; independent review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-g02",
+    "chapterId": "ga-history",
+    "topicId": "national-movement",
+    "objective": "Identify Subhas Chandra Bose as Indian National Congress president reelected in 1939",
+    "difficulty": "easy",
+    "text": "Who was re-elected President of the Indian National Congress in 1939 before later resigning from that office?",
+    "options": [
+      "Jawaharlal Nehru",
+      "Sardar Vallabhbhai Patel",
+      "Subhas Chandra Bose",
+      "Rajendra Prasad"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Nehru was an important Congress leader and served as President at other sessions, but Bose won the 1939 election described.",
+      "Patel played a major role in the independence movement. He was not the Congress President re-elected in 1939.",
+      "Bose was elected Congress President in 1938 and re-elected in 1939. He subsequently resigned following differences with other leaders.",
+      "Rajendra Prasad held important Congress roles and later became independent India's first President. Bose, rather than Prasad, won the 1939 Congress presidential election."
+    ],
+    "rationale": "A. Incorrect. Nehru was an important Congress leader and served as President at other sessions, but Bose won the 1939 election described.\n\nB. Incorrect. Patel played a major role in the independence movement. He was not the Congress President re-elected in 1939.\n\nC. Correct. Bose was elected Congress President in 1938 and re-elected in 1939. He subsequently resigned following differences with other leaders.\n\nD. Incorrect. Rajendra Prasad held important Congress roles and later became independent India's first President. Bose, rather than Prasad, won the 1939 Congress presidential election.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC MTS CBE 2025 syllabus-aligned school-level practice, not PYQ and not a claim about the 2026 notice. SSC MTS and Havaldar 2025 notice, §14.6.3 p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Ministry of Culture, Netaji Subhas Chandra Bose biography: https://culture.gov.in/netaji-subhas-chandra-bose; West Bengal Tourism biography: https://wbtourism.gov.in/legends-view-byId/63e0ad0c50952a1a1b0e960b/tsp.html. Author source and solution review complete; independent review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-g03",
+    "chapterId": "ga-polity",
+    "topicId": "fundamental-duties",
+    "objective": "Identify Article51A(a) fundamental duty to respect Constitution National Flag and National Anthem",
+    "difficulty": "easy",
+    "text": "Respecting the Constitution, the National Flag and the National Anthem is listed under which part of India's constitutional provisions?",
+    "options": [
+      "Directive Principles of State Policy",
+      "Fundamental Duties",
+      "Schedules on languages",
+      "Provisions on the Finance Commission"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Directive Principles guide the State in making laws and policies. The stated responsibility is directly listed as a citizen's duty.",
+      "Article 51A(a) lists this responsibility among the Fundamental Duties of Indian citizens.",
+      "The language schedules list or deal with languages, not this constitutional duty.",
+      "Finance Commission provisions address distribution of public revenue and related matters, not duties concerning national symbols."
+    ],
+    "rationale": "A. Incorrect. Directive Principles guide the State in making laws and policies. The stated responsibility is directly listed as a citizen's duty.\n\nB. Correct. Article 51A(a) lists this responsibility among the Fundamental Duties of Indian citizens.\n\nC. Incorrect. The language schedules list or deal with languages, not this constitutional duty.\n\nD. Incorrect. Finance Commission provisions address distribution of public revenue and related matters, not duties concerning national symbols.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC MTS CBE 2025 syllabus-aligned school-level practice, not PYQ and not a claim about the 2026 notice. SSC MTS and Havaldar 2025 notice, §14.6.3 p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Legislative Department Constitution of India, Article51A(a), PDF p107: https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf#page=107. Author source and solution review complete; independent review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-g04",
+    "chapterId": "ga-science",
+    "topicId": "cell-biology",
+    "objective": "Identify ribosomes as cellular structures responsible for protein synthesis",
+    "difficulty": "easy",
+    "text": "Which small cell structures assemble amino acids into proteins using genetic instructions?",
+    "options": [
+      "Lysosomes",
+      "Cell wall",
+      "Vacuoles",
+      "Ribosomes"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Lysosomes contain enzymes that break down unwanted material. They do not assemble proteins from genetic instructions.",
+      "The cell wall provides mechanical support in cells such as plant cells. It is not the site of protein assembly.",
+      "Vacuoles mainly store water and other substances and may help maintain plant cell pressure. They are not the cell's protein-building structures.",
+      "Ribosomes read messenger RNA and join amino acids to form proteins. Some are free in the cell and some attach to rough endoplasmic reticulum."
+    ],
+    "rationale": "A. Incorrect. Lysosomes contain enzymes that break down unwanted material. They do not assemble proteins from genetic instructions.\n\nB. Incorrect. The cell wall provides mechanical support in cells such as plant cells. It is not the site of protein assembly.\n\nC. Incorrect. Vacuoles mainly store water and other substances and may help maintain plant cell pressure. They are not the cell's protein-building structures.\n\nD. Correct. Ribosomes read messenger RNA and join amino acids to form proteins. Some are free in the cell and some attach to rough endoplasmic reticulum.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC MTS CBE 2025 syllabus-aligned school-level practice, not PYQ and not a claim about the 2026 notice. SSC MTS and Havaldar 2025 notice, §14.6.3 p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. NCERT Exploration Grade 9, Cell: Building Block of Life, PDF p10: https://www.ncert.nic.in/textbook/pdf/iesc102.pdf#page=10. Author source and solution review complete; independent review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-g05",
+    "chapterId": "ga-science",
+    "topicId": "physics-measurement",
+    "objective": "Identify newton as the SI unit of force",
+    "difficulty": "easy",
+    "text": "Which is the named SI unit of force?",
+    "options": [
+      "Newton",
+      "Watt",
+      "Joule",
+      "Pascal"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A newton, N, is the SI unit of force. A force of one newton accelerates a mass of one kilogram at one metre per second squared.",
+      "A watt measures power, which is energy transferred per unit time.",
+      "A joule is a unit of energy or work, equal to a newton metre, rather than the unit of force itself.",
+      "A pascal measures pressure, equivalent to force per unit area in newtons per square metre."
+    ],
+    "rationale": "A. Correct. A newton, N, is the SI unit of force. A force of one newton accelerates a mass of one kilogram at one metre per second squared.\n\nB. Incorrect. A watt measures power, which is energy transferred per unit time.\n\nC. Incorrect. A joule is a unit of energy or work, equal to a newton metre, rather than the unit of force itself.\n\nD. Incorrect. A pascal measures pressure, equivalent to force per unit area in newtons per square metre.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC MTS CBE 2025 syllabus-aligned school-level practice, not PYQ and not a claim about the 2026 notice. SSC MTS and Havaldar 2025 notice, §14.6.3 p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. NIST SP330 International System of Units, Table 4 PDF p31: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf#page=31. Author source and solution review complete; independent review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-g06",
+    "chapterId": "ga-science",
+    "topicId": "astronomy",
+    "objective": "Associate Red Planet nickname with Mars due iron oxides in surface material",
+    "difficulty": "easy",
+    "text": "Which planet is commonly called the Red Planet because of its reddish, iron oxide-rich surface material?",
+    "options": [
+      "Venus",
+      "Mars",
+      "Uranus",
+      "Saturn"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Venus is known for its dense atmosphere, but the Red Planet nickname refers to Mars.",
+      "Mars has reddish soil and dust containing oxidised iron, giving rise to the nickname Red Planet.",
+      "Uranus is an ice giant with a blue-green appearance. It is not the Red Planet.",
+      "Saturn is especially famous for its prominent rings. The described reddish surface belongs to Mars."
+    ],
+    "rationale": "A. Incorrect. Venus is known for its dense atmosphere, but the Red Planet nickname refers to Mars.\n\nB. Correct. Mars has reddish soil and dust containing oxidised iron, giving rise to the nickname Red Planet.\n\nC. Incorrect. Uranus is an ice giant with a blue-green appearance. It is not the Red Planet.\n\nD. Incorrect. Saturn is especially famous for its prominent rings. The described reddish surface belongs to Mars.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC MTS CBE 2025 syllabus-aligned school-level practice, not PYQ and not a claim about the 2026 notice. SSC MTS and Havaldar 2025 notice, §14.6.3 p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. NASA Science, Mars Facts, colour and surface oxidation: https://science.nasa.gov/mars/facts/. Author source and solution review complete; independent review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-g07",
+    "chapterId": "ga-geography",
+    "topicId": "indian-climate",
+    "objective": "Locate high-rainfall Mawsynram village in Meghalaya",
+    "difficulty": "easy",
+    "text": "Mawsynram, a village in the Khasi Hills known for very heavy rainfall, lies in which Indian state?",
+    "options": [
+      "Nagaland",
+      "Mizoram",
+      "Tripura",
+      "Meghalaya"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Nagaland is in northeastern India but is not the state containing Mawsynram.",
+      "Mizoram lies farther south in the northeastern region. Mawsynram is in Meghalaya.",
+      "Tripura is another northeastern state, not the location of Mawsynram.",
+      "Mawsynram is in the Khasi Hills of Meghalaya and receives heavy monsoon rainfall."
+    ],
+    "rationale": "A. Incorrect. Nagaland is in northeastern India but is not the state containing Mawsynram.\n\nB. Incorrect. Mizoram lies farther south in the northeastern region. Mawsynram is in Meghalaya.\n\nC. Incorrect. Tripura is another northeastern state, not the location of Mawsynram.\n\nD. Correct. Mawsynram is in the Khasi Hills of Meghalaya and receives heavy monsoon rainfall.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC MTS CBE 2025 syllabus-aligned school-level practice, not PYQ and not a claim about the 2026 notice. SSC MTS and Havaldar 2025 notice, §14.6.3 p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Meghalaya Government Shillong district page: https://meghalaya.gov.in/node/34292; India Meteorological Department MAUSAM Mawsynram rainfall study PDF p1: https://mausamjournal.imd.gov.in/index.php/MAUSAM/article/download/3486/3296/13719#page=1. Author source and solution review complete; independent review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-g08",
+    "chapterId": "ga-culture",
+    "topicId": "folk-dance",
+    "objective": "Recognise Ghoomar folk dance with twirling movements as Rajasthan tradition",
+    "difficulty": "easy",
+    "text": "Ghoomar, a traditional folk dance known for its graceful circular and twirling movements, is especially associated with which state?",
+    "options": [
+      "Assam",
+      "Odisha",
+      "Rajasthan",
+      "Punjab"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Assam has Bihu dance traditions, while Ghoomar is closely associated with Rajasthan.",
+      "Odisha has dance traditions including Odissi and several folk forms, but Ghoomar originates in Rajasthan.",
+      "Ghoomar is a traditional folk dance of Rajasthan, celebrated for its circular movements and colourful clothing.",
+      "Punjab is associated with Bhangra and Giddha. Ghoomar belongs to the traditional culture of Rajasthan."
+    ],
+    "rationale": "A. Incorrect. Assam has Bihu dance traditions, while Ghoomar is closely associated with Rajasthan.\n\nB. Incorrect. Odisha has dance traditions including Odissi and several folk forms, but Ghoomar originates in Rajasthan.\n\nC. Correct. Ghoomar is a traditional folk dance of Rajasthan, celebrated for its circular movements and colourful clothing.\n\nD. Incorrect. Punjab is associated with Bhangra and Giddha. Ghoomar belongs to the traditional culture of Rajasthan.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC MTS CBE 2025 syllabus-aligned school-level practice, not PYQ and not a claim about the 2026 notice. SSC MTS and Havaldar 2025 notice, §14.6.3 p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Rajasthan Tourism cultural programme, Ghoomar entry PDF p1: https://www.tourism.rajasthan.gov.in/content/dam/rajasthan-tourism/english/pdf/office-order-circulars/G20_Sherpa_Meeting.pdf#page=1. Author source and solution review complete; independent review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-g09",
+    "chapterId": "ga-static",
+    "topicId": "international-observances",
+    "objective": "Identify 21 June as annual UN International Day of Yoga",
+    "difficulty": "easy",
+    "text": "On which date is the United Nations International Day of Yoga observed every year?",
+    "options": [
+      "21 June",
+      "5 June",
+      "8 March",
+      "24 October"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The UN declared 21 June as the International Day of Yoga through resolution 69/131.",
+      "5 June is World Environment Day, not the date designated for Yoga Day.",
+      "8 March is International Women's Day, not International Day of Yoga.",
+      "24 October is United Nations Day, rather than the annual Yoga Day."
+    ],
+    "rationale": "A. Correct. The UN declared 21 June as the International Day of Yoga through resolution 69/131.\n\nB. Incorrect. 5 June is World Environment Day, not the date designated for Yoga Day.\n\nC. Incorrect. 8 March is International Women's Day, not International Day of Yoga.\n\nD. Incorrect. 24 October is United Nations Day, rather than the annual Yoga Day.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC MTS CBE 2025 syllabus-aligned school-level practice, not PYQ and not a claim about the 2026 notice. SSC MTS and Havaldar 2025 notice, §14.6.3 p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. United Nations International Day of Yoga official observance and resolution: https://www.un.org/en/observances/yoga-day. Author source and solution review complete; independent review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-g10",
+    "chapterId": "ga-neighbours",
+    "topicId": "national-languages",
+    "objective": "Identify Bangla as state language specified by Bangladesh Constitution Article3",
+    "difficulty": "easy",
+    "text": "Which language is specified as the state language in Article 3 of Bangladesh's Constitution?",
+    "options": [
+      "Nepali",
+      "Bangla",
+      "Sinhala",
+      "Dzongkha"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Nepali is associated with Nepal, not the state language specified by Bangladesh's Constitution.",
+      "Article 3 of Bangladesh's Constitution explicitly names Bangla as the state language.",
+      "Sinhala is an official language of Sri Lanka, not Bangladesh's constitutionally specified state language.",
+      "Dzongkha is Bhutan's national language. Bangladesh's Article 3 names Bangla."
+    ],
+    "rationale": "A. Incorrect. Nepali is associated with Nepal, not the state language specified by Bangladesh's Constitution.\n\nB. Correct. Article 3 of Bangladesh's Constitution explicitly names Bangla as the state language.\n\nC. Incorrect. Sinhala is an official language of Sri Lanka, not Bangladesh's constitutionally specified state language.\n\nD. Incorrect. Dzongkha is Bhutan's national language. Bangladesh's Article 3 names Bangla.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC MTS CBE 2025 syllabus-aligned school-level practice, not PYQ and not a claim about the 2026 notice. SSC MTS and Havaldar 2025 notice, §14.6.3 p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Bangladesh Ministry of Law, Constitution Article 3: https://bdlaws.minlaw.gov.bd/act-print-367/section-print-24550.html. Author source and solution review complete; independent review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-g11",
+    "chapterId": "ga-history",
+    "topicId": "medieval-india",
+    "objective": "Associate Ajmer Sharif Dargah with Sufi saint Khwaja Moinuddin Chishti",
+    "difficulty": "medium",
+    "text": "A visitor goes to Ajmer Sharif Dargah, a famous Sufi shrine in Rajasthan. Which saint's final resting place is there?",
+    "options": [
+      "Nizamuddin Auliya",
+      "Guru Nanak",
+      "Khwaja Moinuddin Chishti",
+      "Kabir"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Nizamuddin Auliya is another prominent Chishti Sufi saint, associated with Delhi rather than the shrine at Ajmer.",
+      "Guru Nanak was the first Sikh Guru. He is not the Sufi saint whose shrine is at Ajmer.",
+      "The Ajmer Sharif Dargah is the resting place of Khwaja Moinuddin Chishti, a highly respected Sufi saint.",
+      "Kabir was a poet-saint associated with the Bhakti tradition. Ajmer Sharif is specifically the shrine of Moinuddin Chishti."
+    ],
+    "rationale": "A. Incorrect. Nizamuddin Auliya is another prominent Chishti Sufi saint, associated with Delhi rather than the shrine at Ajmer.\n\nB. Incorrect. Guru Nanak was the first Sikh Guru. He is not the Sufi saint whose shrine is at Ajmer.\n\nC. Correct. The Ajmer Sharif Dargah is the resting place of Khwaja Moinuddin Chishti, a highly respected Sufi saint.\n\nD. Incorrect. Kabir was a poet-saint associated with the Bhakti tradition. Ajmer Sharif is specifically the shrine of Moinuddin Chishti.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC MTS CBE 2025 syllabus-aligned school-level practice, not PYQ and not a claim about the 2026 notice. SSC MTS and Havaldar 2025 notice, §14.6.3 p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Rajasthan Department of Tourism, Ajmer Sharif Dargah: https://www.tourism.rajasthan.gov.in/the-ajmer-sharif-dargah.html; Ministry of Tourism, Incredible India, Ajmer Sharif: https://www.incredibleindia.gov.in/en/rajasthan/ajmer/ajmer-sharif. Author source and solution review complete; independent review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-g12",
+    "chapterId": "ga-history",
+    "topicId": "colonial-constitutional-reforms",
+    "objective": "Recognise absence of Indian members as cause of opposition to Simon Commission",
+    "difficulty": "medium",
+    "text": "Why did many Indian political groups oppose the Simon Commission when it was sent to review constitutional reforms?",
+    "options": [
+      "It was composed entirely of Indian elected representatives",
+      "It had been appointed by the Indian Constituent Assembly after independence",
+      "It had been created solely to organise a new Indian university",
+      "It had no Indian member"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This says the opposite of what occurred. The absence of Indian representation was a key reason for protest.",
+      "The commission was a colonial-era body, long before independent India's Constituent Assembly completed the Constitution.",
+      "The commission reviewed India's constitutional system and possible changes. Its primary purpose was not establishing a university.",
+      "The commission was appointed by the British government to examine constitutional arrangements in India but did not include any Indian member. This exclusion became a major grievance."
+    ],
+    "rationale": "A. Incorrect. This says the opposite of what occurred. The absence of Indian representation was a key reason for protest.\n\nB. Incorrect. The commission was a colonial-era body, long before independent India's Constituent Assembly completed the Constitution.\n\nC. Incorrect. The commission reviewed India's constitutional system and possible changes. Its primary purpose was not establishing a university.\n\nD. Correct. The commission was appointed by the British government to examine constitutional arrangements in India but did not include any Indian member. This exclusion became a major grievance.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC MTS CBE 2025 syllabus-aligned school-level practice, not PYQ and not a claim about the 2026 notice. SSC MTS and Havaldar 2025 notice, §14.6.3 p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. NCERT India and the Contemporary World II, Nationalism in India, Simon Commission discussion PDF p10: https://www.ncert.nic.in/textbook/pdf/jess302.pdf#page=10. Author source and solution review complete; independent review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-g13",
+    "chapterId": "ga-polity",
+    "topicId": "directive-principles",
+    "objective": "Apply Article45 early childhood education and care Directive Principle for children below six years",
+    "difficulty": "medium",
+    "text": "Which Directive Principle specifically asks the State to endeavour to provide early childhood care and education until children complete six years of age?",
+    "options": [
+      "Article 21A",
+      "Article 44",
+      "Article 45",
+      "Article 50"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Article 21A concerns the fundamental right to free and compulsory education for children aged six to fourteen. The question concerns younger children and a Directive Principle.",
+      "Article 44 concerns the aim of a uniform civil code. It is unrelated to the early childhood care clause.",
+      "Article 45 provides the Directive Principle concerning early childhood care and education for children below six years.",
+      "Article 50 concerns separating the judiciary from the executive in the State's public services. It does not cover early childhood care."
+    ],
+    "rationale": "A. Incorrect. Article 21A concerns the fundamental right to free and compulsory education for children aged six to fourteen. The question concerns younger children and a Directive Principle.\n\nB. Incorrect. Article 44 concerns the aim of a uniform civil code. It is unrelated to the early childhood care clause.\n\nC. Correct. Article 45 provides the Directive Principle concerning early childhood care and education for children below six years.\n\nD. Incorrect. Article 50 concerns separating the judiciary from the executive in the State's public services. It does not cover early childhood care.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC MTS CBE 2025 syllabus-aligned school-level practice, not PYQ and not a claim about the 2026 notice. SSC MTS and Havaldar 2025 notice, §14.6.3 p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Legislative Department Constitution of India, Article45, printed p23 PDF p53: https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=53. Author source and solution review complete; independent review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-g14",
+    "chapterId": "ga-polity",
+    "topicId": "state-executive",
+    "objective": "Apply Article153 proviso allowing same person as Governor for more than one State",
+    "difficulty": "medium",
+    "text": "Under the Constitution, can one person be appointed Governor of two different Indian states at the same time?",
+    "options": [
+      "Yes; Article 153 expressly permits the same person to be Governor of two or more states.",
+      "No; each person is constitutionally limited to only one state.",
+      "Yes, but only if one of the two is a Union territory.",
+      "No; only Chief Ministers can hold the gubernatorial office in two states."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The proviso to Article 153 expressly permits one person to be appointed Governor of two or more states. Separate individuals are not mandatory.",
+      "The requirement of a Governor for each state is subject to the proviso allowing the same person to serve more than one state.",
+      "The permission concerns two or more states and does not require any Union territory to be included.",
+      "Governors and Chief Ministers are distinct constitutional offices. This restriction does not exist in Article 153."
+    ],
+    "rationale": "A. Correct. The proviso to Article 153 expressly permits one person to be appointed Governor of two or more states. Separate individuals are not mandatory.\n\nB. Incorrect. The requirement of a Governor for each state is subject to the proviso allowing the same person to serve more than one state.\n\nC. Incorrect. The permission concerns two or more states and does not require any Union territory to be included.\n\nD. Incorrect. Governors and Chief Ministers are distinct constitutional offices. This restriction does not exist in Article 153.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC MTS CBE 2025 syllabus-aligned school-level practice, not PYQ and not a claim about the 2026 notice. SSC MTS and Havaldar 2025 notice, §14.6.3 p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Legislative Department Constitution of India, Article153, PDF p197: https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf#page=197. Author source and solution review complete; independent review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-g15",
+    "chapterId": "ga-economy",
+    "topicId": "price-indices",
+    "objective": "Recognise input-cost shock as cost-push inflation rather than demand-pull inflation",
+    "difficulty": "medium",
+    "text": "A widespread increase in electricity and raw-material costs makes many businesses raise their selling prices, even though consumer demand has not increased. Which kind of inflationary pressure does this best illustrate?",
+    "options": [
+      "Demand-pull inflation",
+      "Cost-push inflation",
+      "Deflation",
+      "Disinflation"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Demand-pull inflation comes from demand increasing relative to available supply. The example instead describes rising input costs with unchanged demand.",
+      "Cost-push inflation arises when higher production costs or supply disruptions lead to higher prices across the economy. It can occur even without stronger demand.",
+      "Deflation means a fall in the overall price level. Broad price increases are the opposite.",
+      "Disinflation means a slowdown in the rate of inflation. The example describes a source of upward price pressure, not slowing inflation."
+    ],
+    "rationale": "A. Incorrect. Demand-pull inflation comes from demand increasing relative to available supply. The example instead describes rising input costs with unchanged demand.\n\nB. Correct. Cost-push inflation arises when higher production costs or supply disruptions lead to higher prices across the economy. It can occur even without stronger demand.\n\nC. Incorrect. Deflation means a fall in the overall price level. Broad price increases are the opposite.\n\nD. Incorrect. Disinflation means a slowdown in the rate of inflation. The example describes a source of upward price pressure, not slowing inflation.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC MTS CBE 2025 syllabus-aligned school-level practice, not PYQ and not a claim about the 2026 notice. SSC MTS and Havaldar 2025 notice, §14.6.3 p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. RBI monetary policy statement discussion of cost-push supply shocks versus demand-pull inflation: https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62974; RBI speech on inflation pressures: https://www.rbi.org.in/Scripts/BS_SpeechesView.aspx?Id=1317. Author source and solution review complete; independent review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-g16",
+    "chapterId": "ga-science",
+    "topicId": "physics-motion",
+    "objective": "Explain reduction of resisting force when sliding replaced by rolling under ordinary comparable conditions",
+    "difficulty": "medium",
+    "text": "At a warehouse, a crate must be moved along a horizontal platform. A worker finds that a platform fitted with freely turning cylindrical rollers needs less steady pushing force than a plain platform with the crate sliding on it. Which principle explains this difference?",
+    "options": [
+      "The weight of the box becomes zero.",
+      "The rollers completely remove all contact forces.",
+      "The mass of the box is reduced by rolling.",
+      "Rolling resistance is usually less than sliding friction under comparable conditions."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The box's gravitational weight remains essentially unchanged. Its supporting arrangement changes how strongly motion is resisted.",
+      "The rollers still contact the box and floor and exert supporting forces. Friction is reduced, not necessarily entirely eliminated.",
+      "Changing from sliding to rolling does not remove material from the box. Its mass is unchanged.",
+      "Rolling resistance under ordinary comparable conditions is generally less than sliding friction. The rollers therefore reduce the force needed to move the box."
+    ],
+    "rationale": "A. Incorrect. The box's gravitational weight remains essentially unchanged. Its supporting arrangement changes how strongly motion is resisted.\n\nB. Incorrect. The rollers still contact the box and floor and exert supporting forces. Friction is reduced, not necessarily entirely eliminated.\n\nC. Incorrect. Changing from sliding to rolling does not remove material from the box. Its mass is unchanged.\n\nD. Correct. Rolling resistance under ordinary comparable conditions is generally less than sliding friction. The rollers therefore reduce the force needed to move the box.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC MTS CBE 2025 syllabus-aligned school-level practice, not PYQ and not a claim about the 2026 notice. SSC MTS and Havaldar 2025 notice, §14.6.3 p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. NCERT Class XI physics laboratory manual, Activity4 rolling versus sliding friction, PDF p13: https://ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classXI/physics/kelm108.pdf#page=13; NCERT Class VIII science learning indicators for rolling and sliding friction, PDF p70: https://ncert.nic.in/dee/pdf/guidelines16.12.2013.pdf#page=70. Author source and solution review complete; independent review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-g17",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-common-salts",
+    "objective": "Identify calcium and magnesium ions as principal causes of hard water soap scum",
+    "difficulty": "medium",
+    "text": "A water sample forms a stubborn insoluble scum with soap and produces very little lather. Which dissolved ions are mainly responsible for this common property of hard water?",
+    "options": [
+      "Sodium and potassium ions",
+      "Nitrate and chloride ions alone",
+      "Calcium and magnesium ions",
+      "Hydrogen and hydroxide ions alone"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Sodium and potassium ions are not the principal causes of ordinary water hardness. Many soaps are sodium or potassium salts of fatty acids.",
+      "Nitrate and chloride ions themselves do not define water hardness, though salts containing calcium or magnesium may have these anions.",
+      "Dissolved calcium and magnesium ions react with ordinary soap to form insoluble compounds. The resulting scum reduces lather and effective soap action.",
+      "Hydrogen and hydroxide ions relate to acidity and basicity. Ordinary hardness primarily reflects calcium and magnesium ions."
+    ],
+    "rationale": "A. Incorrect. Sodium and potassium ions are not the principal causes of ordinary water hardness. Many soaps are sodium or potassium salts of fatty acids.\n\nB. Incorrect. Nitrate and chloride ions themselves do not define water hardness, though salts containing calcium or magnesium may have these anions.\n\nC. Correct. Dissolved calcium and magnesium ions react with ordinary soap to form insoluble compounds. The resulting scum reduces lather and effective soap action.\n\nD. Incorrect. Hydrogen and hydroxide ions relate to acidity and basicity. Ordinary hardness primarily reflects calcium and magnesium ions.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC MTS CBE 2025 syllabus-aligned school-level practice, not PYQ and not a claim about the 2026 notice. SSC MTS and Havaldar 2025 notice, §14.6.3 p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. NCERT Class X Science laboratory manual, Experiment22 hard water and soap, PDF p77: https://ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classX/science/jelm102.pdf#page=77. Author source and solution review complete; independent review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-g18",
+    "chapterId": "ga-geography",
+    "topicId": "earthquakes",
+    "objective": "Distinguish earthquake epicentre at surface from underground focus",
+    "difficulty": "medium",
+    "text": "An earthquake begins at point X inside Earth's crust. Point Y is directly above X on Earth's surface. What is point Y called?",
+    "options": [
+      "Epicentre",
+      "Focus",
+      "Fault",
+      "Seismograph"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The epicentre is the surface point directly above the earthquake's underground focus or hypocentre. Therefore Y is the epicentre.",
+      "The focus is the underground place where rupture begins, represented by X rather than Y.",
+      "A fault is a fracture or zone of displacement in rocks. It is not the name of the surface point above the focus.",
+      "A seismograph is an instrument used to record ground motion, not the earthquake's surface location."
+    ],
+    "rationale": "A. Correct. The epicentre is the surface point directly above the earthquake's underground focus or hypocentre. Therefore Y is the epicentre.\n\nB. Incorrect. The focus is the underground place where rupture begins, represented by X rather than Y.\n\nC. Incorrect. A fault is a fracture or zone of displacement in rocks. It is not the name of the surface point above the focus.\n\nD. Incorrect. A seismograph is an instrument used to record ground motion, not the earthquake's surface location.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC MTS CBE 2025 syllabus-aligned school-level practice, not PYQ and not a claim about the 2026 notice. SSC MTS and Havaldar 2025 notice, §14.6.3 p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. US Geological Survey, Earthquake Hazards Program glossary and epicentre/hypocentre diagram: https://www.usgs.gov/glossary/earthquake-hazards-program; https://www.usgs.gov/media/images/epicenter-hypocentergif. Author source and solution review complete; independent review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-g19",
+    "chapterId": "ga-economy",
+    "topicId": "employment",
+    "objective": "Distinguish seasonal unemployment from cyclical, structural and disguised unemployment",
+    "difficulty": "medium",
+    "text": "A farm worker finds paid employment every sowing and harvesting season but actively seeks work without success during the predictable period between these seasons. What type of unemployment occurs in the gap?",
+    "options": [
+      "Disguised unemployment",
+      "Seasonal unemployment",
+      "Cyclical unemployment",
+      "Structural unemployment"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Disguised unemployment occurs when extra workers appear employed but removing them would not reduce output. Here the worker has no job during recurring quiet periods.",
+      "The recurring lack of work is tied to the seasonal pattern of agricultural work. This is seasonal unemployment.",
+      "Cyclical unemployment is associated with broad economic downturns. The stated gap occurs regularly according to the agricultural seasons.",
+      "Structural unemployment comes from changes in job requirements or mismatch of workforce skills. The example instead describes recurring seasonal demand for labour."
+    ],
+    "rationale": "A. Incorrect. Disguised unemployment occurs when extra workers appear employed but removing them would not reduce output. Here the worker has no job during recurring quiet periods.\n\nB. Correct. The recurring lack of work is tied to the seasonal pattern of agricultural work. This is seasonal unemployment.\n\nC. Incorrect. Cyclical unemployment is associated with broad economic downturns. The stated gap occurs regularly according to the agricultural seasons.\n\nD. Incorrect. Structural unemployment comes from changes in job requirements or mismatch of workforce skills. The example instead describes recurring seasonal demand for labour.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC MTS CBE 2025 syllabus-aligned school-level practice, not PYQ and not a claim about the 2026 notice. SSC MTS and Havaldar 2025 notice, §14.6.3 p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. IGNOU eGyanKosh Unit8, §8.3.1 Seasonal Unemployment PDF p6: https://egyankosh.ac.in/bitstream/123456789/19005/1/Unit-8.pdf#page=6; Unit8 types of unemployment PDF p19: https://egyankosh.ac.in/bitstream/123456789/84833/3/Block-3.pdf#page=19. Author source and solution review complete; independent review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-g20",
+    "chapterId": "ga-culture",
+    "topicId": "classical-music",
+    "objective": "Recognise sarod as plucked string instrument rather than bowed, wind or percussion instrument",
+    "difficulty": "medium",
+    "text": "An instrument in a Hindustani ensemble has strings plucked with a plectrum, a skin-covered resonator and sympathetic strings. Which instrument matches this description?",
+    "options": [
+      "Tabla",
+      "Shehnai",
+      "Sarangi",
+      "Sarod"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Tabla is a pair of struck drums. It produces sound through vibrating membranes rather than plucked melodic strings.",
+      "Shehnai is a wind instrument with a reed. Sound comes from blown air, not from plucked strings.",
+      "Sarangi has strings and a skin-covered resonator, but the principal strings are normally played with a bow rather than plucked with a plectrum.",
+      "The sarod is a plucked string instrument used in Hindustani classical music. It has a skin-covered resonator and sympathetic strings."
+    ],
+    "rationale": "A. Incorrect. Tabla is a pair of struck drums. It produces sound through vibrating membranes rather than plucked melodic strings.\n\nB. Incorrect. Shehnai is a wind instrument with a reed. Sound comes from blown air, not from plucked strings.\n\nC. Incorrect. Sarangi has strings and a skin-covered resonator, but the principal strings are normally played with a bow rather than plucked with a plectrum.\n\nD. Correct. The sarod is a plucked string instrument used in Hindustani classical music. It has a skin-covered resonator and sympathetic strings.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC MTS CBE 2025 syllabus-aligned school-level practice, not PYQ and not a claim about the 2026 notice. SSC MTS and Havaldar 2025 notice, §14.6.3 p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Metropolitan Museum of Art, Sarod instrument collection item 89.4.171: https://www.metmuseum.org/art/collection/search/500717; instrument comparison: https://www.metmuseum.org/essays/musical-instruments-of-the-indian-subcontinent; IGNCA Sangeet Deergha Sarod: https://sansadkikala.ignca.gov.in/details/sangeet-deergha/en?goto=1. Author source and solution review complete; independent review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-g21",
+    "chapterId": "ga-polity",
+    "topicId": "union-executive",
+    "objective": "Apply Article62(2) special presidential election deadline and full newly elected term after casual vacancy",
+    "difficulty": "difficult",
+    "text": "A President of India resigns with two years of the five-year term still remaining. What does Article 62(2) require regarding the election and normal term of the successor elected to fill this vacancy?",
+    "options": [
+      "The election must be held as soon as possible and within six months; the elected successor is entitled to a fresh full five-year term, subject to Article 56.",
+      "The election can wait for the end of the original two remaining years; the successor then gets five years.",
+      "The election must be held within six months, but the successor can serve only the original remaining two years.",
+      "The Vice-President automatically becomes the elected President for the rest of the original term, with no new election needed."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A resignation creates a casual vacancy in the Presidency. Article 62(2) requires an election as soon as possible, not later than six months, and gives the elected successor a full five-year term subject to Article 56.",
+      "Article 62(2) does not allow the casual vacancy election to wait until the previous President's term would have ended. The election deadline is six months at most.",
+      "The six-month election deadline is correct, but the elected President is entitled to a new full five-year term, not just the unserved part of the predecessor's term.",
+      "The Vice-President can act as President under the constitutional arrangements for vacancies, but that does not remove the requirement to elect a new President within six months."
+    ],
+    "rationale": "A. Correct. A resignation creates a casual vacancy in the Presidency. Article 62(2) requires an election as soon as possible, not later than six months, and gives the elected successor a full five-year term subject to Article 56.\n\nB. Incorrect. Article 62(2) does not allow the casual vacancy election to wait until the previous President's term would have ended. The election deadline is six months at most.\n\nC. Incorrect. The six-month election deadline is correct, but the elected President is entitled to a new full five-year term, not just the unserved part of the predecessor's term.\n\nD. Incorrect. The Vice-President can act as President under the constitutional arrangements for vacancies, but that does not remove the requirement to elect a new President within six months.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC MTS CBE 2025 syllabus-aligned school-level practice, not PYQ and not a claim about the 2026 notice. SSC MTS and Havaldar 2025 notice, §14.6.3 p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. Legislative Department, Extracts from the Constitution, Article62(2) and Article65 context, PDF p12: https://www.legislative.gov.in/static/uploads/2025/07/9114eab35ed1da6c31fa85a82e400b28.pdf#page=12. Author source and solution review complete; independent review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-g22",
+    "chapterId": "ga-economy",
+    "topicId": "national-income",
+    "objective": "Calculate current GDP contribution separating new final goods and services from private resale of existing goods",
+    "difficulty": "difficult",
+    "text": "This year a domestic shop sells newly produced finished furniture worth ₹60,000. A household privately resells its old bicycle, which was produced and counted in an earlier year, for ₹5,000. A mechanic performs a newly supplied repair service for a household worth ₹2,000. Assuming no imports, intermediate-input double counting or other adjustments, what amount of current-year domestic production do these final transactions represent?",
+    "options": [
+      "₹67,000",
+      "₹65,000",
+      "₹62,000",
+      "₹60,000"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "₹67,000 adds the existing bicycle resale as though it were newly produced this year. GDP measures current production, so the ₹5,000 must be excluded.",
+      "₹65,000 adds the old bicycle value but leaves out the newly supplied repair service. Both choices are incorrect: new services are included, old goods resale is not.",
+      "Current production includes newly made furniture worth ₹60,000 and the newly performed repair service worth ₹2,000. The old bicycle is not newly produced this year, so its private resale adds no new production. Total = ₹60,000 + ₹2,000 = ₹62,000.",
+      "₹60,000 counts only newly made furniture and misses the ₹2,000 repair service. Newly produced final services also contribute to GDP."
+    ],
+    "rationale": "A. Incorrect. ₹67,000 adds the existing bicycle resale as though it were newly produced this year. GDP measures current production, so the ₹5,000 must be excluded.\n\nB. Incorrect. ₹65,000 adds the old bicycle value but leaves out the newly supplied repair service. Both choices are incorrect: new services are included, old goods resale is not.\n\nC. Correct. Current production includes newly made furniture worth ₹60,000 and the newly performed repair service worth ₹2,000. The old bicycle is not newly produced this year, so its private resale adds no new production. Total = ₹60,000 + ₹2,000 = ₹62,000.\n\nD. Incorrect. ₹60,000 counts only newly made furniture and misses the ₹2,000 repair service. Newly produced final services also contribute to GDP.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC MTS CBE 2025 syllabus-aligned school-level practice, not PYQ and not a claim about the 2026 notice. SSC MTS and Havaldar 2025 notice, §14.6.3 p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. NCERT Class X Economics, Sectors of Indian Economy, GDP as current final goods and services, PDF p6: https://www.ncert.nic.in/textbook/pdf/jess202.pdf#page=6; US BEA GDP primer, production period discussion PDF p7: https://www.bea.gov/sites/default/files/methodologies/nipa_primer.pdf#page=7; US BEA accounting of secondhand assets and current production exceptions PDF p201: https://www.bea.gov/sites/default/files/methodologies/nipa-handbook-all-chapters.pdf#page=201. Author source and solution review complete; independent review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-g23",
+    "chapterId": "ga-science",
+    "topicId": "work-energy",
+    "objective": "Calculate average useful mechanical lifting power for two sets of loads by summing mgh and dividing elapsed time",
+    "difficulty": "difficult",
+    "text": "A warehouse lifting mechanism lifts twelve 5 kg boxes through a vertical height of 3 m and eight 4 kg boxes through a vertical height of 5 m. All lifting takes a total of 100 seconds. Ignoring other work and taking g = 10 m/s², what is the average useful power against gravity?",
+    "options": [
+      "18 W",
+      "34 W",
+      "16 W",
+      "3,400 W"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "18 W counts only the first group: 1,800 J ÷ 100 s. The second group's 1,600 J must also be included.",
+      "First group total mass = 12 × 5 = 60 kg; work = mgh = 60 × 10 × 3 = 1,800 J. Second group total mass = 8 × 4 = 32 kg; work = 32 × 10 × 5 = 1,600 J. Combined work = 3,400 J. Average power = 3,400 ÷ 100 = 34 W.",
+      "16 W counts only the second group: 1,600 J ÷ 100 s. The first group's 1,800 J also contributes to useful work.",
+      "3,400 is the total work in joules, not the average power in watts. Divide by the full 100-second interval to obtain 34 W."
+    ],
+    "rationale": "A. Incorrect. 18 W counts only the first group: 1,800 J ÷ 100 s. The second group's 1,600 J must also be included.\n\nB. Correct. First group total mass = 12 × 5 = 60 kg; work = mgh = 60 × 10 × 3 = 1,800 J. Second group total mass = 8 × 4 = 32 kg; work = 32 × 10 × 5 = 1,600 J. Combined work = 3,400 J. Average power = 3,400 ÷ 100 = 34 W.\n\nC. Incorrect. 16 W counts only the second group: 1,600 J ÷ 100 s. The first group's 1,800 J also contributes to useful work.\n\nD. Incorrect. 3,400 is the total work in joules, not the average power in watts. Divide by the full 100-second interval to obtain 34 W.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC MTS CBE 2025 syllabus-aligned school-level practice, not PYQ and not a claim about the 2026 notice. SSC MTS and Havaldar 2025 notice, §14.6.3 p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. NCERT Work, Energy and Power, §5.10 average power PDF p13: https://ncert.nic.in/textbook/pdf/keph105.pdf#page=13; NCERT Class IX science exemplar explanations of mgh and P=W/t PDF p48: https://ncert.nic.in/pdf/publication/exemplarproblem/classIX/science/ieep1an.pdf#page=48. Author source and solution review complete; independent review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-g24",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-stoichiometry",
+    "objective": "Construct neutral aluminium sulphate formula from ion charges and calculate formula unit mass",
+    "difficulty": "difficult",
+    "text": "A neutral aluminium sulphate compound contains Al³⁺ and SO₄²⁻ ions. Using atomic masses Al = 27 u, S = 32 u and O = 16 u, which option gives the correct formula and approximate formula unit mass?",
+    "options": [
+      "Al₂(SO₄)₃; 342 u",
+      "Al₃(SO₄)₂; 273 u",
+      "Al₂(SO₄)₃; 214 u",
+      "AlSO₄; 123 u"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Two Al³⁺ give +6 and three SO₄²⁻ give −6, so the formula is Al₂(SO₄)₃. Each SO₄ group has mass 32 + 4 × 16 = 96 u. Total = 2 × 27 + 3 × 96 = 54 + 288 = 342 u.",
+      "Al₃(SO₄)₂ has total charge +9 − 4 = +5, not zero. Although 3 × 27 + 2 × 96 = 273 u, the ion ratio is not neutral.",
+      "The formula is correct, but the formula unit mass is not 214 u. The three groups contain three sulfur atoms and twelve oxygen atoms: 54 + 96 + 192 = 342 u.",
+      "AlSO₄ has charge +3 − 2 = +1, not zero. Its stated mass of 123 u comes from a non-neutral ratio. The correct formula uses two aluminium ions and three sulphate ions."
+    ],
+    "rationale": "A. Correct. Two Al³⁺ give +6 and three SO₄²⁻ give −6, so the formula is Al₂(SO₄)₃. Each SO₄ group has mass 32 + 4 × 16 = 96 u. Total = 2 × 27 + 3 × 96 = 54 + 288 = 342 u.\n\nB. Incorrect. Al₃(SO₄)₂ has total charge +9 − 4 = +5, not zero. Although 3 × 27 + 2 × 96 = 273 u, the ion ratio is not neutral.\n\nC. Incorrect. The formula is correct, but the formula unit mass is not 214 u. The three groups contain three sulfur atoms and twelve oxygen atoms: 54 + 96 + 192 = 342 u.\n\nD. Incorrect. AlSO₄ has charge +3 − 2 = +1, not zero. Its stated mass of 123 u comes from a non-neutral ratio. The correct formula uses two aluminium ions and three sulphate ions.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC MTS CBE 2025 syllabus-aligned school-level practice, not PYQ and not a claim about the 2026 notice. SSC MTS and Havaldar 2025 notice, §14.6.3 p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. NCERT Secondary Stage Grade9 syllabus, chemical formulae and formula unit mass PDF pp27–28: https://www.ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf#page=27 and https://www.ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_2.pdf#page=28; NCERT chemistry laboratory manual aluminium sulphate formula PDF p3: https://ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classXI/chemistry/kelm203.pdf#page=3. Author source and solution review complete; independent review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-g25",
+    "chapterId": "ga-geography",
+    "topicId": "population",
+    "objective": "Calculate demographic change combining births deaths inward and outward migration and base population growth percentage",
+    "difficulty": "difficult",
+    "text": "A town starts the year with 24,000 residents. During the year there are 620 births, 220 deaths, 200 people move into the town and 480 move out. Assuming no other changes, what are the year-end population and growth rate relative to the starting population?",
+    "options": [
+      "24,400 and about 1.67%",
+      "24,680 and about 2.83%",
+      "23,720 and about −1.17%",
+      "24,120 and 0.5%"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "24,400 and about 1.67% count only the natural increase of 400, ignoring net outward migration of 280.",
+      "24,680 treats the magnitude of net outward migration, 280, as a population increase instead of a decrease. The migration sign must be negative.",
+      "23,720 and about −1.17% count only the net migration loss of 280. Natural increase of 400 must also be included.",
+      "Natural increase = 620 − 220 = 400. Net migration = 200 − 480 = −280. Overall increase = 400 − 280 = 120. Year-end population = 24,120. Growth rate = (120 ÷ 24,000) × 100 = 0.5%."
+    ],
+    "rationale": "A. Incorrect. 24,400 and about 1.67% count only the natural increase of 400, ignoring net outward migration of 280.\n\nB. Incorrect. 24,680 treats the magnitude of net outward migration, 280, as a population increase instead of a decrease. The migration sign must be negative.\n\nC. Incorrect. 23,720 and about −1.17% count only the net migration loss of 280. Natural increase of 400 must also be included.\n\nD. Correct. Natural increase = 620 − 220 = 400. Net migration = 200 − 480 = −280. Overall increase = 400 − 280 = 120. Year-end population = 24,120. Growth rate = (120 ÷ 24,000) × 100 = 0.5%.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC MTS CBE 2025 syllabus-aligned school-level practice, not PYQ and not a claim about the 2026 notice. SSC MTS and Havaldar 2025 notice, §14.6.3 p21: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_of_adv_mts_2025.pdf#page=21. NCERT India People and Economy, population growth natural and induced components PDF p5: https://ncert.nic.in/textbook/pdf/legy201.pdf#page=5; US Census Bureau demographic balancing equation PDF p1: https://www2.census.gov/programs-surveys/popest/technical-documentation/methodology/2020-2022/methods-statement-v2022.pdf#page=1. Author source and solution review complete; independent review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  }
+]
