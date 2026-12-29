@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m01-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "semantic-analogy",
+    "objective": "Relate a written work to its constituent structural unit",
+    "difficulty": "easy",
+    "text": "Novel : chapter :: poem : ?",
+    "options": [
+      "Stanza",
+      "Cover",
+      "Index",
+      "Author"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A chapter is a structural unit of a novel; a stanza is a structural grouping of lines in a poem.",
+      "A cover is external packaging, not a structural unit of a poem.",
+      "An index helps navigation, not a grouping of poem lines.",
+      "An author creates the work, rather than being one of its parts."
+    ],
+    "rationale": "A. Correct. A chapter is a structural unit of a novel; a stanza is a structural grouping of lines in a poem.\n\nB. Incorrect. A cover is external packaging, not a structural unit of a poem.\n\nC. Incorrect. An index helps navigation, not a grouping of poem lines.\n\nD. Incorrect. An author creates the work, rather than being one of its parts.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Continue a series with successive differences decreasing by a constant",
+    "difficulty": "easy",
+    "text": "Find the next number: 4, 14, 22, 28, 32, ?",
+    "options": [
+      "38",
+      "36",
+      "34",
+      "40"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "38 returns to increment 6.",
+      "36 repeats the last increment of 4.",
+      "Differences are +10,+8,+6,+4. The increments reduce by 2 each time, so next is +2; 32+2=34.",
+      "40 adds 8 instead of 2."
+    ],
+    "rationale": "A. Incorrect. 38 returns to increment 6.\n\nB. Incorrect. 36 repeats the last increment of 4.\n\nC. Correct. Differences are +10,+8,+6,+4. The increments reduce by 2 each time, so next is +2; 32+2=34.\n\nD. Incorrect. 40 adds 8 instead of 2.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Encode each letter as its reverse-alphabet position",
+    "difficulty": "easy",
+    "text": "A code gives A=26, B=25, C=24, and so on until Z=1. What is the code for DAY?",
+    "options": [
+      "4-1-25",
+      "4-26-25",
+      "23-1-2",
+      "23-26-2"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "4-1-25 uses normal alphabet positions.",
+      "D and Y have been left in ordinary positions.",
+      "A must be 26, not 1.",
+      "Reverse alphabet position=27−ordinary position. D=27−4=23; A=27−1=26; Y=27−25=2. Thus 23-26-2."
+    ],
+    "rationale": "A. Incorrect. 4-1-25 uses normal alphabet positions.\n\nB. Incorrect. D and Y have been left in ordinary positions.\n\nC. Incorrect. A must be 26, not 1.\n\nD. Correct. Reverse alphabet position=27−ordinary position. D=27−4=23; A=27−1=26; Y=27−25=2. Thus 23-26-2.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "classification",
+    "objective": "Recognise a number pair where the second is the first with digits reversed",
+    "difficulty": "easy",
+    "text": "Which pair follows the rule: the second number is the first number with its digits reversed?",
+    "options": [
+      "32, 24",
+      "46, 64",
+      "81, 81",
+      "23, 33"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Reversing 32 would give 23, not 24.",
+      "Reversing 46 puts the 6 first and 4 last, giving 64.",
+      "Reversing 81 would give 18.",
+      "Reversing 23 would give 32."
+    ],
+    "rationale": "A. Incorrect. Reversing 32 would give 23, not 24.\n\nB. Correct. Reversing 46 puts the 6 first and 4 last, giving 64.\n\nC. Incorrect. Reversing 81 would give 18.\n\nD. Incorrect. Reversing 23 would give 32.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "blood-relations",
+    "objective": "Infer maternal grandfather through a mother's father",
+    "difficulty": "easy",
+    "text": "Reena's mother is Anita. Anita's father is Dev. How is Dev related to Reena?",
+    "options": [
+      "Maternal grandfather",
+      "Uncle",
+      "Brother",
+      "Father"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Dev is Anita's father, and Anita is Reena's mother. Therefore Dev is Reena's maternal grandfather.",
+      "An uncle is a parent's brother or the spouse of a parent's sibling.",
+      "A brother would share a generation with Reena.",
+      "Anita, not Dev, is Reena's parent; Dev is one generation above Anita."
+    ],
+    "rationale": "A. Correct. Dev is Anita's father, and Anita is Reena's mother. Therefore Dev is Reena's maternal grandfather.\n\nB. Incorrect. An uncle is a parent's brother or the spouse of a parent's sibling.\n\nC. Incorrect. A brother would share a generation with Reena.\n\nD. Incorrect. Anita, not Dev, is Reena's parent; Dev is one generation above Anita.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "spatial-orientation",
+    "objective": "Infer straight-line displacement direction from equal opposite horizontal moves and a remaining vertical move",
+    "difficulty": "easy",
+    "text": "Ravi walks 4 km east, 3 km north, then 4 km west. In which direction is he from his starting point?",
+    "options": [
+      "South",
+      "North",
+      "East",
+      "West"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "There is no southward displacement.",
+      "The east and west moves cancel: 4−4=0 km horizontally. The remaining displacement is 3 km north.",
+      "East is cancelled by west.",
+      "West is cancelled by east."
+    ],
+    "rationale": "A. Incorrect. There is no southward displacement.\n\nB. Correct. The east and west moves cancel: 4−4=0 km horizontally. The remaining displacement is 3 km north.\n\nC. Incorrect. East is cancelled by west.\n\nD. Incorrect. West is cancelled by east.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "letter-series",
+    "objective": "Continue a letter series based on increasing alphabet jumps",
+    "difficulty": "easy",
+    "text": "What comes next: A, C, F, J, O, ?",
+    "options": [
+      "S",
+      "V",
+      "T",
+      "U"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "S is four positions after O, but the next jump is six.",
+      "V is seven positions after O.",
+      "T is five positions after O, repeating the previous jump.",
+      "Ordinary positions are 1,3,6,10,15. Differences are +2,+3,+4,+5; next is +6. 15+6=21, which is U."
+    ],
+    "rationale": "A. Incorrect. S is four positions after O, but the next jump is six.\n\nB. Incorrect. V is seven positions after O.\n\nC. Incorrect. T is five positions after O, repeating the previous jump.\n\nD. Correct. Ordinary positions are 1,3,6,10,15. Differences are +2,+3,+4,+5; next is +6. 15+6=21, which is U.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "objective": "Count letters strictly between two alphabetic endpoints in the standard alphabet",
+    "difficulty": "easy",
+    "text": "How many letters are strictly between H and N in the English alphabet?",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "7"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The letters after H and before N are I, J, K, L, M: five letters. Alternatively 14−8−1=5.",
+      "Six includes one endpoint.",
+      "Four misses one of I,J,K,L,M.",
+      "Seven includes both endpoints."
+    ],
+    "rationale": "A. Correct. The letters after H and before N are I, J, K, L, M: five letters. Alternatively 14−8−1=5.\n\nB. Incorrect. Six includes one endpoint.\n\nC. Incorrect. Four misses one of I,J,K,L,M.\n\nD. Incorrect. Seven includes both endpoints.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "syllogism",
+    "objective": "Infer that members of a subset cannot belong to a set disjoint from its superset",
+    "difficulty": "easy",
+    "text": "All pens are writing tools. No writing tool in this collection is food. Which conclusion must follow?",
+    "options": [
+      "All food is pens",
+      "Some pens are food",
+      "No pen in this collection is food",
+      "All writing tools are pens"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The statements do not make all foods pens.",
+      "Pens are writing tools, and writing tools are excluded from food.",
+      "Every pen belongs to writing tools, and no writing tool belongs to food. Therefore no pen can belong to food.",
+      "The first statement only includes pens within writing tools, not the reverse."
+    ],
+    "rationale": "A. Incorrect. The statements do not make all foods pens.\n\nB. Incorrect. Pens are writing tools, and writing tools are excluded from food.\n\nC. Correct. Every pen belongs to writing tools, and no writing tool belongs to food. Therefore no pen can belong to food.\n\nD. Incorrect. The first statement only includes pens within writing tools, not the reverse.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "indexing",
+    "objective": "Identify the middle position of an odd-length sequence",
+    "difficulty": "easy",
+    "text": "Eleven cards are laid in a numbered row from 1 to 11. Which card has the same number of cards on both sides?",
+    "options": [
+      "7",
+      "5",
+      "6",
+      "11"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Position 7 has six before it and four after it.",
+      "Position 5 has four before it and six after it.",
+      "There are five preceding cards (1–5) and five following cards (7–11), so position 6 is the middle.",
+      "Position 11 has ten before it and none after it."
+    ],
+    "rationale": "A. Incorrect. Position 7 has six before it and four after it.\n\nB. Incorrect. Position 5 has four before it and six after it.\n\nC. Correct. There are five preceding cards (1–5) and five following cards (7–11), so position 6 is the middle.\n\nD. Incorrect. Position 11 has ten before it and none after it.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Find number of full calendar weeks from a known day-of-week alignment at start and end",
+    "difficulty": "medium",
+    "text": "A 31-day month begins on a Wednesday. A complete Monday-to-Sunday week must contain only dates in that month. How many complete such weeks occur?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Two misses one complete week.",
+      "The first Monday is day 6. Complete Monday–Sunday weeks are days 6–12, 13–19, 20–26. The next Monday is day 27 and its Sunday falls outside the month, so there are three.",
+      "Four would include the incomplete final week.",
+      "Five complete weeks would require 35 days."
+    ],
+    "rationale": "A. Incorrect. Two misses one complete week.\n\nB. Correct. The first Monday is day 6. Complete Monday–Sunday weeks are days 6–12, 13–19, 20–26. The next Monday is day 27 and its Sunday falls outside the month, so there are three.\n\nC. Incorrect. Four would include the incomplete final week.\n\nD. Incorrect. Five complete weeks would require 35 days.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Determine opposite faces of a cube from an explicit cross-shaped net",
+    "difficulty": "medium",
+    "text": "A cube net has four squares in a straight row labelled A, B, C, D from left to right. Square E is directly above B and F directly below B. Which face becomes opposite B when folded?",
+    "options": [
+      "D",
+      "C",
+      "A",
+      "E"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Fold the four-square strip around the cube. Opposite faces are A and C, B and D. E and F close the two ends. Thus D is opposite B.",
+      "C touches B directly and becomes adjacent.",
+      "A touches B along an edge in the net, so it becomes adjacent.",
+      "E is attached to B and folds to an adjacent face."
+    ],
+    "rationale": "A. Correct. Fold the four-square strip around the cube. Opposite faces are A and C, B and D. E and F close the two ends. Thus D is opposite B.\n\nB. Incorrect. C touches B directly and becomes adjacent.\n\nC. Incorrect. A touches B along an edge in the net, so it becomes adjacent.\n\nD. Incorrect. E is attached to B and folds to an adjacent face.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "arithmetical-reasoning",
+    "objective": "Solve age difference invariant with a past sum condition",
+    "difficulty": "medium",
+    "text": "A mother is 24 years older than her daughter. Five years ago their ages added to 40. How old is the daughter now?",
+    "options": [
+      "8",
+      "10",
+      "18",
+      "13"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "8 is the daughter's age five years ago.",
+      "At age 10 the mother's age would be 34; past sum=34, not 40.",
+      "At 18 the past sum would be 50.",
+      "Five years ago their total was 40, so now it is 40+5+5=50. Let current daughter age d. Mother=d+24. Then 2d+24=50, so 2d=26, d=13."
+    ],
+    "rationale": "A. Incorrect. 8 is the daughter's age five years ago.\n\nB. Incorrect. At age 10 the mother's age would be 34; past sum=34, not 40.\n\nC. Incorrect. At 18 the past sum would be 50.\n\nD. Correct. Five years ago their total was 40, so now it is 40+5+5=50. Let current daughter age d. Mother=d+24. Then 2d+24=50, so 2d=26, d=13.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Infer a person's unique position from two ordered intervals and fixed gaps",
+    "difficulty": "medium",
+    "text": "Five people M, N, P, Q, R stand in a single row. N is at position 2. Exactly one person stands between N and Q. M is immediately to the left of Q. P stands somewhere to the right of Q. Who is in position 1?",
+    "options": [
+      "P",
+      "M",
+      "R",
+      "Q"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "P must be right of Q at 5.",
+      "M must be immediately left of Q at 3.",
+      "N=2. Q must be 4 (position 0 is impossible). M=3. P must be 5, to the right of Q. The only remaining person R is in position 1.",
+      "Q must be in position 4 to leave position 3 between N and Q."
+    ],
+    "rationale": "A. Incorrect. P must be right of Q at 5.\n\nB. Incorrect. M must be immediately left of Q at 3.\n\nC. Correct. N=2. Q must be 4 (position 0 is impossible). M=3. P must be 5, to the right of Q. The only remaining person R is in position 1.\n\nD. Incorrect. Q must be in position 4 to leave position 3 between N and Q.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "symbolic-operations",
+    "objective": "Evaluate arithmetic expression after replacing operation symbols according to a stated mapping",
+    "difficulty": "medium",
+    "text": "If + means × and × means −, evaluate 8 + 3 × 5 using ordinary precedence after replacing symbols.",
+    "options": [
+      "19",
+      "14",
+      "24",
+      "3"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Replace the symbols: 8×3−5. Multiply first: 8×3=24. Subtract 5 to get 19.",
+      "14 is not the value after multiplying 8 and 3 and subtracting 5.",
+      "24 omits the subtraction.",
+      "3 is not the result after applying the instructed operations."
+    ],
+    "rationale": "A. Correct. Replace the symbols: 8×3−5. Multiply first: 8×3=24. Subtract 5 to get 19.\n\nB. Incorrect. 14 is not the value after multiplying 8 and 3 and subtracting 5.\n\nC. Incorrect. 24 omits the subtraction.\n\nD. Incorrect. 3 is not the result after applying the instructed operations.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-analogy",
+    "objective": "Apply sum of squares of individual digits to a two-digit input",
+    "difficulty": "medium",
+    "text": "Using the same rule, 23 : 13 and 41 : 17, then 65 : ?",
+    "options": [
+      "22",
+      "30",
+      "36",
+      "61"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "22 is not the sum of the squares of 6 and 5.",
+      "30 is their product.",
+      "36 includes only the square of the first digit.",
+      "For 23, 2²+3²=4+9=13; for 41, 4²+1²=16+1=17. So 65 gives 6²+5²=36+25=61."
+    ],
+    "rationale": "A. Incorrect. 22 is not the sum of the squares of 6 and 5.\n\nB. Incorrect. 30 is their product.\n\nC. Incorrect. 36 includes only the square of the first digit.\n\nD. Correct. For 23, 2²+3²=4+9=13; for 41, 4²+1²=16+1=17. So 65 gives 6²+5²=36+25=61.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "statement-inference",
+    "objective": "Apply conditional reasoning distinguishing sufficient from necessary conditions",
+    "difficulty": "medium",
+    "text": "A club rule says: anyone completing all ten workshops receives a certificate. Meera received a certificate. What must be true from this rule alone?",
+    "options": [
+      "She completed all ten workshops",
+      "Her workshop completion cannot be determined",
+      "No one else received a certificate",
+      "She completed none"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The stated rule gives a sufficient condition but does not say certificates are awarded only for completing workshops.",
+      "Completing all ten guarantees a certificate, but other reasons are not excluded. Thus the certificate alone cannot reveal how many workshops Meera completed.",
+      "The rule gives no information about others.",
+      "Receiving a certificate does not establish that she completed no workshops."
+    ],
+    "rationale": "A. Incorrect. The stated rule gives a sufficient condition but does not say certificates are awarded only for completing workshops.\n\nB. Correct. Completing all ten guarantees a certificate, but other reasons are not excluded. Thus the certificate alone cannot reveal how many workshops Meera completed.\n\nC. Incorrect. The rule gives no information about others.\n\nD. Incorrect. Receiving a certificate does not establish that she completed no workshops.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-completion",
+    "objective": "Infer a missing symbol in a rectangular grid using cyclic row shift",
+    "difficulty": "medium",
+    "text": "A 3×3 grid has rows: ▲ ● ■; ● ■ ▲; ■ ▲ ?. In each next row, symbols shift one place left, and the first moves to the end. What replaces ?",
+    "options": [
+      "▲",
+      "●",
+      "■",
+      "◆"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "▲ already occupies the middle cell of row 3.",
+      "Shift row 2 (● ■ ▲) one place left: ■ ▲ ●. The missing symbol is ●.",
+      "■ already occupies the first cell of row 3.",
+      "◆ does not occur in the starting pattern."
+    ],
+    "rationale": "A. Incorrect. ▲ already occupies the middle cell of row 3.\n\nB. Correct. Shift row 2 (● ■ ▲) one place left: ■ ▲ ●. The missing symbol is ●.\n\nC. Incorrect. ■ already occupies the first cell of row 3.\n\nD. Incorrect. ◆ does not occur in the starting pattern.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Choose minimum number of boxes to pack indivisible grouped items of unequal lengths into identical capacity",
+    "difficulty": "medium",
+    "text": "Four indivisible items of sizes 7, 6, 4 and 3 must be packed in boxes each of capacity 10. Items can share a box if their total size is at most 10. What is the minimum number of boxes?",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "All items total 20, which exceeds one box's capacity.",
+      "Three is possible but not minimal because the two pairs fit.",
+      "The total size is 7+6+4+3=20, so at least two boxes are necessary. Pair 7 with 3 and 6 with 4, each exactly 10. This achieves two boxes, hence is optimal.",
+      "Four uses one box per item, but items can be paired."
+    ],
+    "rationale": "A. Incorrect. All items total 20, which exceeds one box's capacity.\n\nB. Incorrect. Three is possible but not minimal because the two pairs fit.\n\nC. Correct. The total size is 7+6+4+3=20, so at least two boxes are necessary. Pair 7 with 3 and 6 with 4, each exactly 10. This achieves two boxes, hence is optimal.\n\nD. Incorrect. Four uses one box per item, but items can be paired.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "critical-thinking",
+    "objective": "Identify a counterexample that disproves a universal numeric statement",
+    "difficulty": "medium",
+    "text": "Which option disproves the statement 'Every number ending in 2 is divisible by 4'?",
+    "options": [
+      "22",
+      "32",
+      "12",
+      "52"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "22 ends in 2 but is not divisible by 4: 22=4×5+2. This single counterexample disproves the universal statement.",
+      "32 is divisible by 4 (8×4).",
+      "12 is divisible by 4 (3×4). It supports the statement.",
+      "52 is divisible by 4 (13×4)."
+    ],
+    "rationale": "A. Correct. 22 ends in 2 but is not divisible by 4: 22=4×5+2. This single counterexample disproves the universal statement.\n\nB. Incorrect. 32 is divisible by 4 (8×4).\n\nC. Incorrect. 12 is divisible by 4 (3×4). It supports the statement.\n\nD. Incorrect. 52 is divisible by 4 (13×4).",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-r21",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Enumerate positions satisfying both separation and fixed position in a five-item permutation",
+    "difficulty": "difficult",
+    "text": "Five different books A, B, C, D, E are arranged in a row. C is always in the middle position. Exactly two books stand between A and B. How many arrangements satisfy both conditions?",
+    "options": [
+      "16",
+      "4",
+      "12",
+      "8"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Sixteen doubles the two remaining positions' possibilities.",
+      "Four omits the two possible orders of D,E.",
+      "Twelve would assume three eligible position pairs; there are only two.",
+      "C occupies position 3. A and B must be separated by 3 positions: positions (1,4) or (2,5). Each pair permits two orders for A,B. Remaining two positions permit 2! =2 orders for D,E. Total=2×2×2=8."
+    ],
+    "rationale": "A. Incorrect. Sixteen doubles the two remaining positions' possibilities.\n\nB. Incorrect. Four omits the two possible orders of D,E.\n\nC. Incorrect. Twelve would assume three eligible position pairs; there are only two.\n\nD. Correct. C occupies position 3. A and B must be separated by 3 positions: positions (1,4) or (2,5). Each pair permits two orders for A,B. Remaining two positions permit 2! =2 orders for D,E. Total=2×2×2=8.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-r22",
+    "chapterId": "reasoning-logical",
+    "topicId": "venn",
+    "objective": "Find exactly one of three category counts using inclusive pair intersections and triple intersection",
+    "difficulty": "difficult",
+    "text": "In a class, 30 students play cricket, 24 football and 20 badminton. Exactly 10 play both cricket and football, 8 both cricket and badminton, and 6 both football and badminton; these pair counts include the 4 students who play all three. How many play exactly one of these sports?",
+    "options": [
+      "34",
+      "28",
+      "38",
+      "40"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "34 subtracts too many memberships; each exclusive count is obtained by subtracting both pair counts and adding back the triple.",
+      "28 is not the sum of the three exclusive category counts.",
+      "Cricket only=30−10−8+4=16. Football only=24−10−6+4=12. Badminton only=20−8−6+4=10. Add 16+12+10=38. The triple is added back because it was subtracted twice from each applicable count.",
+      "40 overcounts the exclusive memberships."
+    ],
+    "rationale": "A. Incorrect. 34 subtracts too many memberships; each exclusive count is obtained by subtracting both pair counts and adding back the triple.\n\nB. Incorrect. 28 is not the sum of the three exclusive category counts.\n\nC. Correct. Cricket only=30−10−8+4=16. Football only=24−10−6+4=12. Badminton only=20−8−6+4=10. Add 16+12+10=38. The triple is added back because it was subtracted twice from each applicable count.\n\nD. Incorrect. 40 overcounts the exclusive memberships.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-r23",
+    "chapterId": "reasoning-logical",
+    "topicId": "data-sufficiency",
+    "objective": "Choose sufficient combination of two constraints identifying unknown positive integer counts under distinct remaining possibilities",
+    "difficulty": "difficult",
+    "text": "A box contains only red and blue balls, both colours present. How many blue balls are there? Statement I: There are 14 balls in total. Statement II: The red ball count is twice the number of blue balls, plus two. Which information is sufficient?",
+    "options": [
+      "Both together, neither alone",
+      "I alone",
+      "II alone",
+      "Neither even together"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Let blue=b, red=2b+2. I gives red+blue=14, so 3b+2=14, 3b=12, b=4. II alone permits many positive b; I alone permits many splits. Together they determine exactly four blue balls.",
+      "A total of 14 allows many red/blue combinations.",
+      "The ratio-plus-two condition permits many totals; it cannot determine b on its own.",
+      "Combining both equations yields a unique positive answer."
+    ],
+    "rationale": "A. Correct. Let blue=b, red=2b+2. I gives red+blue=14, so 3b+2=14, 3b=12, b=4. II alone permits many positive b; I alone permits many splits. Together they determine exactly four blue balls.\n\nB. Incorrect. A total of 14 allows many red/blue combinations.\n\nC. Incorrect. The ratio-plus-two condition permits many totals; it cannot determine b on its own.\n\nD. Incorrect. Combining both equations yields a unique positive answer.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-r24",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Count total unit cube faces exposed when a corner cube is removed from a solid block",
+    "difficulty": "difficult",
+    "text": "A solid 2×2×2 block is made from eight unit cubes. Remove one corner unit cube. How many unit-square faces of the remaining block are exposed?",
+    "options": [
+      "21",
+      "24",
+      "27",
+      "18"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "21 subtracts three external faces but ignores the three newly exposed faces.",
+      "Initial surface area=6×2×2=24 unit faces. Removing a corner cube removes three external faces and reveals three previously internal faces of its neighbours. Net change is zero; 24 remain.",
+      "27 adds newly exposed faces but does not subtract the three faces of the removed cube.",
+      "18 subtracts six faces without counting newly exposed faces."
+    ],
+    "rationale": "A. Incorrect. 21 subtracts three external faces but ignores the three newly exposed faces.\n\nB. Correct. Initial surface area=6×2×2=24 unit faces. Removing a corner cube removes three external faces and reveals three previously internal faces of its neighbours. Net change is zero; 24 remain.\n\nC. Incorrect. 27 adds newly exposed faces but does not subtract the three faces of the removed cube.\n\nD. Incorrect. 18 subtracts six faces without counting newly exposed faces.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-r25",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Recover number of original units using successive fixed-size removals and remainder-dependent split",
+    "difficulty": "difficult",
+    "text": "A box has some tokens. First, 6 are taken out. Then half of what remains is removed. Next, 4 more are removed, leaving 7. How many tokens were in the box initially?",
+    "options": [
+      "22",
+      "24",
+      "26",
+      "28"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Starting at 22: after removing 6, half of 16 remains 8; minus 4 leaves 4, not 7.",
+      "24 gives 18, then 9, then 5.",
+      "26 gives 20, then 10, then 6.",
+      "Work backwards: before removing 4, there were 7+4=11. This is half the number after the first removal, so there were 11×2=22 then. Add the first 6 removed: original=22+6=28."
+    ],
+    "rationale": "A. Incorrect. Starting at 22: after removing 6, half of 16 remains 8; minus 4 leaves 4, not 7.\n\nB. Incorrect. 24 gives 18, then 9, then 5.\n\nC. Incorrect. 26 gives 20, then 10, then 6.\n\nD. Correct. Work backwards: before removing 4, there were 7+4=11. This is half the number after the first removal, so there were 11×2=22 then. Add the first 6 removed: original=22+6=28.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  }
+]

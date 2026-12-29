@@ -1,0 +1,285 @@
+{
+  "status": "Independent section-level content review PASS; evidence only; active integration and CI pending",
+  "source": "Original CHSL mock-exclusive, not PYQ; 2026 notice 7 Sep 2026 HQ-C1102/5/2026-C-1.",
+  "profile": {
+    "id": "chsl-2026-tier1",
+    "notice": "https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=16",
+    "subjects": [
+      "english",
+      "reasoning",
+      "quant",
+      "general-awareness"
+    ],
+    "counts": [
+      25,
+      25,
+      25,
+      25
+    ],
+    "mins": [
+      15,
+      15,
+      15,
+      15
+    ],
+    "mark": 2,
+    "penalty": 0.5,
+    "qualifying": [],
+    "questions": 100,
+    "minutes": 60
+  },
+  "manifest": "chsl-2026-tier1-mock-01",
+  "counts": {
+    "questions": 100,
+    "easy": 40,
+    "medium": 40,
+    "difficult": 20,
+    "answerKeys": {
+      "A": 25,
+      "B": 25,
+      "C": 25,
+      "D": 25
+    },
+    "optionRationales": 400
+  },
+  "priorChecked": 840,
+  "exactDuplicateFields": [
+    "id",
+    "text",
+    "objective",
+    "rationale"
+  ],
+  "exactDuplicateCount": 0,
+  "reviewedEvidence": {
+    "quant": {
+      "commit": "c49d64a2da42e5489258fdb2d599f67e8d183457",
+      "blob": "8addc07325632e3507ce46a93749de8aae90c878",
+      "reviewer": "independent Q/R peer; final PASS"
+    },
+    "reasoning": {
+      "commit": "c49d64a2da42e5489258fdb2d599f67e8d183457",
+      "blob": "07c74d81475c6ff56d923042f070814694d5f770",
+      "reviewer": "independent Q/R peer; final PASS"
+    },
+    "english": {
+      "commit": "ac1b10a276d0b1a03912045813c75ee07daaf128",
+      "blob": "7da363560a28a2f36fd4fa0aeb8caea1a1bda651",
+      "reviewer": "independent English review; e06/e24 corrected, final PASS"
+    },
+    "generalAwareness": {
+      "commit": "7047104e1e1fcfcc87e09079b2e8976235711b70",
+      "blob": "22b8f23b7a8f061ba3581d0c81bb72ff0e69bd19",
+      "reviewer": "independent GA review, g14 precision corrected, final PASS"
+    }
+  },
+  "metadataChangesOnly": [
+    "reviewed=true",
+    "source.reference pending → reviewed",
+    "explicit GA topic normalization, no change to question/key/option/rationale"
+  ],
+  "topicChanges": [
+    {
+      "id": "ssc:chsl-t1-m01-g02",
+      "from": "modern-india",
+      "to": "national-movement"
+    },
+    {
+      "id": "ssc:chsl-t1-m01-g03",
+      "from": "rights",
+      "to": "fundamental-rights"
+    },
+    {
+      "id": "ssc:chsl-t1-m01-g07",
+      "from": "architecture",
+      "to": "temple-architecture"
+    },
+    {
+      "id": "ssc:chsl-t1-m01-g08",
+      "from": "chemistry",
+      "to": "chemistry-metal-properties"
+    },
+    {
+      "id": "ssc:chsl-t1-m01-g11",
+      "from": "modern-india",
+      "to": "colonial-economy"
+    },
+    {
+      "id": "ssc:chsl-t1-m01-g12",
+      "from": "soils",
+      "to": "indian-soils"
+    },
+    {
+      "id": "ssc:chsl-t1-m01-g14",
+      "from": "legislature",
+      "to": "parliamentary-procedure"
+    },
+    {
+      "id": "ssc:chsl-t1-m01-g15",
+      "from": "mechanics",
+      "to": "physics-pressure"
+    },
+    {
+      "id": "ssc:chsl-t1-m01-g16",
+      "from": "chemistry",
+      "to": "chemistry-common-salts"
+    },
+    {
+      "id": "ssc:chsl-t1-m01-g18",
+      "from": "optics",
+      "to": "physics-optics"
+    },
+    {
+      "id": "ssc:chsl-t1-m01-g20",
+      "from": "modern-india",
+      "to": "national-movement"
+    },
+    {
+      "id": "ssc:chsl-t1-m01-g22",
+      "from": "measurement",
+      "to": "physics-measurement"
+    },
+    {
+      "id": "ssc:chsl-t1-m01-g25",
+      "from": "modern-india",
+      "to": "national-movement"
+    }
+  ],
+  "newTopicPairs": [
+    "ga-static/international-observances",
+    "ga-geography/natural-heritage",
+    "ga-science/chemistry-metal-properties",
+    "ga-science/physics-pressure",
+    "ga-economy/production-costs",
+    "ga-culture/intangible-heritage"
+  ],
+  "topicsBySection": {
+    "quant": [
+      "quant-number-system/fractions",
+      "quant-arithmetic/percentages",
+      "quant-arithmetic/profit-loss",
+      "quant-arithmetic/time-work",
+      "quant-geometry/triangle-properties",
+      "quant-mensuration/circle-lengths",
+      "quant-number-system/factors",
+      "quant-trigonometry/standard-ratios",
+      "quant-data-interpretation/bar-diagrams",
+      "quant-algebra/linear-equations",
+      "quant-arithmetic/ratio-proportion",
+      "quant-arithmetic/simple-interest",
+      "quant-arithmetic/time-distance",
+      "quant-number-system/whole-number-computation",
+      "quant-algebra/algebraic-identities",
+      "quant-geometry/parallel-lines",
+      "quant-mensuration/cuboids",
+      "quant-trigonometry/right-triangle-ratios",
+      "quant-data-interpretation/pie-charts",
+      "quant-arithmetic/compound-interest",
+      "quant-mensuration/quadrilaterals",
+      "quant-arithmetic/mixture-alligation"
+    ],
+    "reasoning": [
+      "reasoning-logical/semantic-analogy",
+      "reasoning-logical/number-series",
+      "reasoning-logical/coding",
+      "reasoning-logical/classification",
+      "reasoning-logical/blood-relations",
+      "reasoning-logical/spatial-orientation",
+      "reasoning-logical/letter-series",
+      "reasoning-logical/word-building",
+      "reasoning-logical/syllogism",
+      "reasoning-logical/indexing",
+      "reasoning-logical/calendar",
+      "reasoning-logical/space-visualization",
+      "reasoning-logical/arithmetical-reasoning",
+      "reasoning-logical/arrangement",
+      "reasoning-logical/symbolic-operations",
+      "reasoning-logical/number-analogy",
+      "reasoning-logical/statement-inference",
+      "reasoning-logical/figural-completion",
+      "reasoning-logical/problem-solving",
+      "reasoning-logical/critical-thinking",
+      "reasoning-logical/venn",
+      "reasoning-logical/data-sufficiency"
+    ],
+    "general-awareness": [
+      "ga-science/plant-physiology",
+      "ga-history/national-movement",
+      "ga-polity/fundamental-rights",
+      "ga-science/space-research",
+      "ga-static/international-observances",
+      "ga-geography/natural-heritage",
+      "ga-culture/temple-architecture",
+      "ga-science/chemistry-metal-properties",
+      "ga-neighbours/neighbouring-heritage",
+      "ga-economy/demand",
+      "ga-history/colonial-economy",
+      "ga-geography/indian-soils",
+      "ga-geography/coastal-landforms",
+      "ga-polity/parliamentary-procedure",
+      "ga-science/physics-pressure",
+      "ga-science/chemistry-common-salts",
+      "ga-economy/production-costs",
+      "ga-science/physics-optics",
+      "ga-culture/intangible-heritage",
+      "ga-polity/constitutional-offices",
+      "ga-science/physics-measurement",
+      "ga-science/chemical-reactions"
+    ],
+    "english": [
+      "english-vocabulary/synonyms",
+      "english-vocabulary/antonyms",
+      "english-vocabulary/spelling",
+      "english-vocabulary/idioms",
+      "english-vocabulary/one-word-substitution",
+      "english-vocabulary/phrasal-verbs",
+      "english-grammar/subject-verb-agreement",
+      "english-vocabulary/homophones",
+      "english-grammar/prepositions",
+      "english-grammar/articles",
+      "english-grammar/voice",
+      "english-grammar/reported-speech",
+      "english-grammar/conjunctions",
+      "english-grammar/sentence-improvement",
+      "english-grammar/modal-verbs",
+      "english-grammar/relative-clauses",
+      "english-vocabulary/confusable-words",
+      "english-comprehension/sentence-order",
+      "english-comprehension/reading-comprehension",
+      "english-comprehension/cloze-test",
+      "english-grammar/verb-patterns",
+      "english-comprehension/interpretation"
+    ]
+  },
+  "keySequences": {
+    "quant": "CADCBABDCCADBCABDACDBBADC",
+    "reasoning": "ACDBABDACCBADCADBBCADCABD",
+    "general-awareness": "BDACDABDCABDACDBACDCBADCB",
+    "english": "BBDACDACAABCCDBDBBADCABCD"
+  },
+  "sourceIndexWarning": "Prospective index based exact reviewed M06 820 (220 practice+600 mock), not current main. Recompose on live latest main after prior M05/M06 release and any other approved additions. Pending GA20 included only in dedup corpus, not prospective counts. Do not replace live index blindly.",
+  "sourceComposerResult": {
+    "oldV1": "c9aaf4d9b5009806a38df12bb318caa2f4612e5ceb6ac2c28a709242ad41f88d",
+    "oldV2": "99150b37f3debd486b61df63961a4d57db548e123a45d8c2129987d8fd0ef2f9",
+    "newV1": "5c629173550c75f54200b7cc3eead1f596a704d82d4390dc2d3dd2dcd236d741",
+    "newV2": "5ae35ae2e8ec27602c11e76d79294a10fd64f696adfa32e7138ad92e9b26fdd0",
+    "manifestBytes": 58791,
+    "shards": 47,
+    "counts": {
+      "questionCount": 920,
+      "practiceQuestionCount": 220,
+      "mockQuestionCount": 700,
+      "mockCount": 7
+    },
+    "prior820Exact": true,
+    "priorSixManifestsExact": true,
+    "priorSixPublicMockShardsExact": true,
+    "sourceDigests": {
+      "mocks/chsl-2026-tier1-mock-01/english.json": "0b397f786b43d4f756823b71877b108bd82645c70c67ad07129294eb1bbd172e",
+      "mocks/chsl-2026-tier1-mock-01/reasoning.json": "6b355db3c9f2bff4be2adffab814c98247d2246b2bfb25d87d98aeb050494646",
+      "mocks/chsl-2026-tier1-mock-01/quant.json": "a665829d2de283206fc310ae0b95a9f4404d90bd772c0279a4bffe102b7aa692",
+      "mocks/chsl-2026-tier1-mock-01/general-awareness.json": "0ed6100bb62585be4a24fa920676ea5dff6cac130873029fe68a7ad75ef370e8",
+      "mocks/chsl-2026-tier1-mock-01/manifest.json": "0fe15b3d4c0f9e4677dd038ea4c50c8cedd8fb08da466875804e71ebf10f9202",
+      "source-index.json": "8798a8769c6f2931a20ce00ff0a3d69e7486d92b648740172f68f7119b62a6cd"
+    }
+  }
+}
