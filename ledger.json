@@ -93,6 +93,7 @@
         "cover.jpg": "86c30c1b62a99204424c7ded84fd3a2e53c6484d55ce48c35391a2188f250cf8",
         "reel.mp4": "9e2ad025dfa8c1716651dc776fb0783fe5029fb3f3e05f9cee2c58eda2886171"
       },
+      "creation_id": "17891111208533697",
       "kind": "mcq_reel",
       "media_commit": "3cca2d73fc3e6ac4cf8f6d26624daf5c38f932e0",
       "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-29-1800",
@@ -101,7 +102,7 @@
         "math-work-55"
       ],
       "source": "gemini",
-      "status": "reserved",
+      "status": "publishing",
       "topic_evidence": {
         "Time and work": [
           "https://www.uttarmala.com/exams/ssc-cgl/analysis/"
