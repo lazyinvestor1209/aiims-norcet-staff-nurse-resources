@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m06-q01",
+    "chapterId": "quant-number-system",
+    "topicId": "divisibility",
+    "objective": "Apply final three-digit test for divisibility by eight to a larger integer",
+    "difficulty": "easy",
+    "text": "Which of these integers is divisible by 8?",
+    "options": [
+      "4,314",
+      "4,312",
+      "4,318",
+      "4,310"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 314 leaves remainder 2 when divided by 8.\n\nB. Correct. A number is divisible by 8 if its last three digits are divisible by 8. Here 312÷8=39 exactly, so 4312 is divisible by 8.\n\nC. Incorrect. 318 leaves remainder 6 when divided by 8.\n\nD. Incorrect. 310 leaves remainder 6 when divided by 8.",
+    "optionRationales": [
+      "314 leaves remainder 2 when divided by 8.",
+      "A number is divisible by 8 if its last three digits are divisible by 8. Here 312÷8=39 exactly, so 4312 is divisible by 8.",
+      "318 leaves remainder 6 when divided by 8.",
+      "310 leaves remainder 6 when divided by 8."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-q02",
+    "chapterId": "quant-algebra",
+    "topicId": "monomials",
+    "objective": "Recognise a monomial's numerical value after substituting two positive variables",
+    "difficulty": "easy",
+    "text": "What is the value of 3ab² when a=2 and b=4?",
+    "options": [
+      "72",
+      "24",
+      "48",
+      "96"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This does not correctly evaluate the product after replacing both variables.\n\nB. Incorrect. This calculates 3×2×4 and omits the square on b.\n\nC. Incorrect. This uses an incorrect power or multiplier; 4² is 16, not 8.\n\nD. Correct. Substitute the two values:3×2×4²=3×2×16=96.",
+    "optionRationales": [
+      "This does not correctly evaluate the product after replacing both variables.",
+      "This calculates 3×2×4 and omits the square on b.",
+      "This uses an incorrect power or multiplier; 4² is 16, not 8.",
+      "Substitute the two values:3×2×4²=3×2×16=96."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-q03",
+    "chapterId": "quant-mensuration",
+    "topicId": "volume-units",
+    "objective": "Convert cubic centimetres into millilitres using their equal volume definitions",
+    "difficulty": "easy",
+    "text": "A measuring container holds 375 cm³. What is its capacity in mL?",
+    "options": [
+      "3750 mL",
+      "0.375 mL",
+      "375 mL",
+      "3.75 mL"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This incorrectly multiplies by 10.\n\nB. Incorrect. 0.375 would be the capacity in litres.\n\nC. Correct. One cubic centimetre equals one millilitre, so 375 cm³ is exactly 375 mL.\n\nD. Incorrect. This incorrectly divides by 100 when the units are equal.",
+    "optionRationales": [
+      "This incorrectly multiplies by 10.",
+      "0.375 would be the capacity in litres.",
+      "One cubic centimetre equals one millilitre, so 375 cm³ is exactly 375 mL.",
+      "This incorrectly divides by 100 when the units are equal."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-q04",
+    "chapterId": "quant-geometry",
+    "topicId": "triangle-centres",
+    "objective": "Classify circumcentre location relative to an obtuse triangle",
+    "difficulty": "easy",
+    "text": "Where does the circumcentre of an obtuse-angled triangle lie?",
+    "options": [
+      "Outside the triangle",
+      "On the longest side",
+      "Inside the triangle",
+      "Always at the obtuse vertex"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The perpendicular bisectors meet outside an obtuse triangle. The circumcentre is still equidistant from all three vertices.\n\nB. Incorrect. The circumcentre lies at the midpoint of the hypotenuse for a right triangle, not generally for an obtuse one.\n\nC. Incorrect. For an acute triangle, the circumcentre lies inside. An obtuse triangle has it outside.\n\nD. Incorrect. The obtuse vertex is not equidistant from itself and the other vertices.",
+    "optionRationales": [
+      "The perpendicular bisectors meet outside an obtuse triangle. The circumcentre is still equidistant from all three vertices.",
+      "The circumcentre lies at the midpoint of the hypotenuse for a right triangle, not generally for an obtuse one.",
+      "For an acute triangle, the circumcentre lies inside. An obtuse triangle has it outside.",
+      "The obtuse vertex is not equidistant from itself and the other vertices."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-q05",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Calculate a vehicle's distance during a stated fraction of one hour from its hourly rate",
+    "difficulty": "easy",
+    "text": "A vehicle travels at constant 72 km/h. How far does it travel in 25 minutes?",
+    "options": [
+      "30 km",
+      "45 km",
+      "1800 km",
+      "18 km"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Distance=speed×time. Convert 25 minutes to 25/60 hours. Distance=72×25/60=6×5=30 km.\n\nB. Incorrect. 45 km corresponds to 37.5 minutes, not 25.\n\nC. Incorrect. This multiplies by 25 without converting minutes into hours.\n\nD. Incorrect. 18 km corresponds to 15 minutes at this speed.",
+    "optionRationales": [
+      "Distance=speed×time. Convert 25 minutes to 25/60 hours. Distance=72×25/60=6×5=30 km.",
+      "45 km corresponds to 37.5 minutes, not 25.",
+      "This multiplies by 25 without converting minutes into hours.",
+      "18 km corresponds to 15 minutes at this speed."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-q06",
+    "chapterId": "quant-number-system",
+    "topicId": "decimal-computation",
+    "objective": "Recognise the exact value of a decimal multiplied by a power of ten",
+    "difficulty": "easy",
+    "text": "Calculate 0.067×1000.",
+    "options": [
+      "670",
+      "6.7",
+      "67",
+      "0.67"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This would require multiplying by 10000.\n\nB. Incorrect. This is the result of multiplying by 100.\n\nC. Correct. Multiplying by 1000 moves the decimal point three places right:0.067→0.67→6.7→67.\n\nD. Incorrect. This is the result of multiplying by 10.",
+    "optionRationales": [
+      "This would require multiplying by 10000.",
+      "This is the result of multiplying by 100.",
+      "Multiplying by 1000 moves the decimal point three places right:0.067→0.67→6.7→67.",
+      "This is the result of multiplying by 10."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-q07",
+    "chapterId": "quant-geometry",
+    "topicId": "parallel-lines",
+    "objective": "Infer alternate exterior angle equality for a transversal through two parallel lines",
+    "difficulty": "easy",
+    "text": "Two parallel lines are crossed by one transversal. One exterior angle measures 124°. What is its alternate exterior angle?",
+    "options": [
+      "56°",
+      "62°",
+      "248°",
+      "124°"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 56° is the supplementary adjacent angle, not the alternate exterior angle.\n\nB. Incorrect. This halves the given angle, but the relation is equality.\n\nC. Incorrect. This doubles the angle, exceeding a straight angle.\n\nD. Correct. Alternate exterior angles are outside the parallel lines and on opposite sides of the transversal. They are equal when lines are parallel, so the angle is 124°.",
+    "optionRationales": [
+      "56° is the supplementary adjacent angle, not the alternate exterior angle.",
+      "This halves the given angle, but the relation is equality.",
+      "This doubles the angle, exceeding a straight angle.",
+      "Alternate exterior angles are outside the parallel lines and on opposite sides of the transversal. They are equal when lines are parallel, so the angle is 124°."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-q08",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Calculate a discount amount rather than a discounted price from a known marked price",
+    "difficulty": "easy",
+    "text": "An item marked ₹840 has a 15% discount. How much money is reduced from its marked price?",
+    "options": [
+      "₹84",
+      "₹126",
+      "₹105",
+      "₹714"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. ₹84 is only the 10% part of the discount.\n\nB. Correct. Discount amount = marked price×discount rate/100=840×15/100. Calculate 84+42=126. The amount reduced is ₹126.\n\nC. Incorrect. ₹105 is not 15% of ₹840; it corresponds to 12.5%.\n\nD. Incorrect. ₹714 is the final price after subtracting ₹126, not the discount amount.",
+    "optionRationales": [
+      "₹84 is only the 10% part of the discount.",
+      "Discount amount = marked price×discount rate/100=840×15/100. Calculate 84+42=126. The amount reduced is ₹126.",
+      "₹105 is not 15% of ₹840; it corresponds to 12.5%.",
+      "₹714 is the final price after subtracting ₹126, not the discount amount."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-q09",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "histograms",
+    "objective": "Distinguish a frequency density from total frequency when class width is not one",
+    "difficulty": "easy",
+    "text": "A histogram bar of class width 5 has frequency density 8. What is the frequency of the class?",
+    "options": [
+      "1.6",
+      "8",
+      "40",
+      "13"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This divides density by width, which is not the frequency formula.\n\nB. Incorrect. 8 is the density or frequency per unit class width, not total frequency.\n\nC. Correct. Frequency equals class width×frequency density. Here 5×8=40 observations.\n\nD. Incorrect. This adds width and density instead of multiplying.",
+    "optionRationales": [
+      "This divides density by width, which is not the frequency formula.",
+      "8 is the density or frequency per unit class width, not total frequency.",
+      "Frequency equals class width×frequency density. Here 5×8=40 observations.",
+      "This adds width and density instead of multiplying."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-q10",
+    "chapterId": "quant-trigonometry",
+    "topicId": "standard-ratios",
+    "objective": "Recall tangent of thirty degrees from the opposite and adjacent sides of a half-equilateral triangle",
+    "difficulty": "easy",
+    "text": "What is tan 30°?",
+    "options": [
+      "√3",
+      "1/2",
+      "1/√3",
+      "√3/2"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. √3 is tan60°, the reciprocal of tan30°.\n\nB. Incorrect. 1/2 is sin30°, opposite divided by hypotenuse.\n\nC. Correct. Halving an equilateral triangle of side 2 gives perpendicular legs 1 and √3 with hypotenuse 2. The 30° angle has opposite leg 1 and adjacent leg √3, so tan30°=1/√3.\n\nD. Incorrect. √3/2 is cos30°, adjacent divided by hypotenuse.",
+    "optionRationales": [
+      "√3 is tan60°, the reciprocal of tan30°.",
+      "1/2 is sin30°, opposite divided by hypotenuse.",
+      "Halving an equilateral triangle of side 2 gives perpendicular legs 1 and √3 with hypotenuse 2. The 30° angle has opposite leg 1 and adjacent leg √3, so tan30°=1/√3.",
+      "√3/2 is cos30°, adjacent divided by hypotenuse."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Find combined percentage of a population after a known absolute subset leaves",
+    "difficulty": "medium",
+    "text": "A group contains 120 people, 30 of whom are volunteers. Ten non-volunteers leave. What percentage of the remaining group are volunteers? Round to one decimal place.",
+    "options": [
+      "27.3%",
+      "18.2%",
+      "30.0%",
+      "25.0%"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Volunteers remain 30. The group falls to 120−10=110. New share=30/110×100=27.2727…%, rounded to one decimal place=27.3%.\n\nB. Incorrect. 18.2% would use only 20 volunteers, but no volunteers left.\n\nC. Incorrect. 30 is the volunteer headcount, not their percentage in the smaller group.\n\nD. Incorrect. 25% was the original proportion, 30/120×100, before ten people left.",
+    "optionRationales": [
+      "Volunteers remain 30. The group falls to 120−10=110. New share=30/110×100=27.2727…%, rounded to one decimal place=27.3%.",
+      "18.2% would use only 20 volunteers, but no volunteers left.",
+      "30 is the volunteer headcount, not their percentage in the smaller group.",
+      "25% was the original proportion, 30/120×100, before ten people left."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-q12",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Calculate final interest over a part-year after changing the principal by adding a known deposit",
+    "difficulty": "medium",
+    "text": "An account earns simple interest at 8% per year. ₹5,000 is deposited for the first six months. At that point another ₹2,000 is deposited, and both sums remain until the end of the year. What is total interest?",
+    "options": [
+      "₹80",
+      "₹480",
+      "₹560",
+      "₹400"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. ₹80 is interest only on the second deposit.\n\nB. Correct. For the first ₹5000 over one year, interest=5000×8/100=400. The extra ₹2000 earns six months of interest:2000×8/100×1/2=80. Total ₹400+₹80=₹480.\n\nC. Incorrect. ₹560 assumes all ₹7000 was deposited for a full year, but the second deposit earns only six months.\n\nD. Incorrect. ₹400 is interest only on the first deposit.",
+    "optionRationales": [
+      "₹80 is interest only on the second deposit.",
+      "For the first ₹5000 over one year, interest=5000×8/100=400. The extra ₹2000 earns six months of interest:2000×8/100×1/2=80. Total ₹400+₹80=₹480.",
+      "₹560 assumes all ₹7000 was deposited for a full year, but the second deposit earns only six months.",
+      "₹400 is interest only on the first deposit."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-q13",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Infer a trip's scheduled distance from total time and two stage speeds when one stage is twice the other's distance",
+    "difficulty": "medium",
+    "text": "A car covers distance x at 40 km/h and another distance 2x at 60 km/h. The total driving time is 2 hours 20 minutes. What is the total distance?",
+    "options": [
+      "40 km",
+      "100 km",
+      "120 km",
+      "140 km"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 40 km is only the shorter segment.\n\nB. Incorrect. 100 km does not satisfy the stated total time and distance ratio.\n\nC. Correct. Let the shorter distance be x. Total time=x/40+2x/60 = x/40+x/30=7x/120 hours. Convert 2 h20 min to 2+1/3=7/3 hours. Thus 7x/120=7/3, so x=40 km. Total=3x=120 km.\n\nD. Incorrect. 140 km would require a longer time at the two stated speeds.",
+    "optionRationales": [
+      "40 km is only the shorter segment.",
+      "100 km does not satisfy the stated total time and distance ratio.",
+      "Let the shorter distance be x. Total time=x/40+2x/60 = x/40+x/30=7x/120 hours. Convert 2 h20 min to 2+1/3=7/3 hours. Thus 7x/120=7/3, so x=40 km. Total=3x=120 km.",
+      "140 km would require a longer time at the two stated speeds."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-q14",
+    "chapterId": "quant-number-system",
+    "topicId": "division-algorithm",
+    "objective": "Count possible positive remainders when divisor and quotient are fixed under an additional lower bound",
+    "difficulty": "medium",
+    "text": "When a positive integer N is divided by 13, the quotient is 6. If N>85, how many different integer values can N take?",
+    "options": [
+      "13",
+      "12",
+      "6",
+      "5"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. There are 13 possible remainders before imposing N>85.\n\nB. Incorrect. 12 counts all positive remainders but ignores the lower bound.\n\nC. Incorrect. This includes r=7, giving N=85, which fails the strict inequality.\n\nD. Correct. Division algorithm N=13×6+r=78+r, with 0≤r≤12. The condition 78+r>85 gives r>7. Allowed r are 8,9,10,11,12: five values.",
+    "optionRationales": [
+      "There are 13 possible remainders before imposing N>85.",
+      "12 counts all positive remainders but ignores the lower bound.",
+      "This includes r=7, giving N=85, which fails the strict inequality.",
+      "Division algorithm N=13×6+r=78+r, with 0≤r≤12. The condition 78+r>85 gives r>7. Allowed r are 8,9,10,11,12: five values."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-q15",
+    "chapterId": "quant-algebra",
+    "topicId": "algebraic-identities",
+    "objective": "Evaluate the difference of two squared binomials containing equal unknown and opposite constants",
+    "difficulty": "medium",
+    "text": "If x=7, calculate (x+5)²−(x−5)² using an identity.",
+    "options": [
+      "144",
+      "100",
+      "140",
+      "24"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 144 is (7+5)² alone; subtract (7−5)²=4.\n\nB. Incorrect. 100 is the square of the difference 10, not the difference of squared expressions.\n\nC. Correct. Difference of squares a²−b²=(a−b)(a+b). Let a=x+5, b=x−5. Then a−b=10 and a+b=2x. Product=20x=20×7=140.\n\nD. Incorrect. 24 is not the product of the sum and difference; adding or subtracting the inner terms alone is insufficient.",
+    "optionRationales": [
+      "144 is (7+5)² alone; subtract (7−5)²=4.",
+      "100 is the square of the difference 10, not the difference of squared expressions.",
+      "Difference of squares a²−b²=(a−b)(a+b). Let a=x+5, b=x−5. Then a−b=10 and a+b=2x. Product=20x=20×7=140.",
+      "24 is not the product of the sum and difference; adding or subtracting the inner terms alone is insufficient."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-q16",
+    "chapterId": "quant-geometry",
+    "topicId": "triangle-properties",
+    "objective": "Recover perimeter of an isosceles triangle from altitude and one base angle using standard tangent",
+    "difficulty": "medium",
+    "text": "An isosceles triangle has base angles 45° and perpendicular altitude from the apex to the base of 9 cm. Find its perimeter in terms of √2.",
+    "options": [
+      "18+18√2 cm",
+      "18+9√2 cm",
+      "9+18√2 cm",
+      "36 cm"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The altitude bisects the base. Each right half has a 45° acute angle, so the half-base equals the altitude 9. Base=18. Each equal side is √(9²+9²)=9√2. Perimeter=18+2×9√2=18+18√2 cm.\n\nB. Incorrect. This counts only one of the equal sides.\n\nC. Incorrect. This counts only half of the base.\n\nD. Incorrect. This assumes the sloping sides both equal 9 cm, but they are longer than the altitude.",
+    "optionRationales": [
+      "The altitude bisects the base. Each right half has a 45° acute angle, so the half-base equals the altitude 9. Base=18. Each equal side is √(9²+9²)=9√2. Perimeter=18+2×9√2=18+18√2 cm.",
+      "This counts only one of the equal sides.",
+      "This counts only half of the base.",
+      "This assumes the sloping sides both equal 9 cm, but they are longer than the altitude."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-q17",
+    "chapterId": "quant-mensuration",
+    "topicId": "circle-areas",
+    "objective": "Compare perimeter and area scales after doubling only the radius of a circle",
+    "difficulty": "medium",
+    "text": "A circle's radius is doubled. Which statement correctly compares its new circumference and area with their original values?",
+    "options": [
+      "Both become four times.",
+      "Circumference stays the same; area doubles.",
+      "Both double.",
+      "Circumference doubles; area becomes four times."
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Circumference depends linearly on radius, so it doubles rather than becoming four times.\n\nB. Incorrect. Both quantities increase; neither is unchanged.\n\nC. Incorrect. Area depends on radius squared, so it does not merely double.\n\nD. Correct. Circumference C=2πr is proportional to r, so replacing r with 2r makes C twice as large. Area A=πr² becomes π(2r)²=4πr², four times as large.",
+    "optionRationales": [
+      "Circumference depends linearly on radius, so it doubles rather than becoming four times.",
+      "Both quantities increase; neither is unchanged.",
+      "Area depends on radius squared, so it does not merely double.",
+      "Circumference C=2πr is proportional to r, so replacing r with 2r makes C twice as large. Area A=πr² becomes π(2r)²=4πr², four times as large."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-q18",
+    "chapterId": "quant-trigonometry",
+    "topicId": "trigonometric-expressions",
+    "objective": "Compute a ratio involving one plus cosine and sine using a standard-angle substitution",
+    "difficulty": "medium",
+    "text": "Evaluate (1−cos 60°)/sin 60°.",
+    "options": [
+      "√3/2",
+      "1/√3",
+      "√3",
+      "1/2"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. √3/2 is the denominator, not the final quotient.\n\nB. Correct. Use cos60°=1/2 and sin60°=√3/2. The numerator is 1−1/2=1/2. Divide by √3/2: (1/2)×(2/√3)=1/√3.\n\nC. Incorrect. This inverts the correct quotient.\n\nD. Incorrect. 1/2 is just the numerator, before dividing by sin60°.",
+    "optionRationales": [
+      "√3/2 is the denominator, not the final quotient.",
+      "Use cos60°=1/2 and sin60°=√3/2. The numerator is 1−1/2=1/2. Divide by √3/2: (1/2)×(2/√3)=1/√3.",
+      "This inverts the correct quotient.",
+      "1/2 is just the numerator, before dividing by sin60°."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-q19",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "bar-diagrams",
+    "objective": "Calculate combined difference between two categories after correcting only one recorded value",
+    "difficulty": "medium",
+    "text": "A chart initially shows 84 books lent in March and 67 in April. Six March loans were entered twice, while April's value is correct. What is the revised March–April difference?",
+    "options": [
+      "11",
+      "17",
+      "5",
+      "23"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Correct March by subtracting the six duplicate entries:84−6=78. April remains 67. Revised difference=78−67=11.\n\nB. Incorrect. 17 is the original difference 84−67 before the correction.\n\nC. Incorrect. This would subtract the same six duplicates twice, rather than once.\n\nD. Incorrect. This adds the duplicate entries instead of subtracting them.",
+    "optionRationales": [
+      "Correct March by subtracting the six duplicate entries:84−6=78. April remains 67. Revised difference=78−67=11.",
+      "17 is the original difference 84−67 before the correction.",
+      "This would subtract the same six duplicates twice, rather than once.",
+      "This adds the duplicate entries instead of subtracting them."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-q20",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Recover the smaller number after a fixed transfer reverses the ratio",
+    "difficulty": "medium",
+    "text": "Two accounts hold amounts in the ratio 2:3. Transferring ₹50 from the larger account to the smaller makes their ratio 3:2. What was the smaller original amount?",
+    "options": [
+      "₹200",
+      "₹50",
+      "₹150",
+      "₹100"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. ₹200 would require k=100 and the transfer would not reverse the ratio.\n\nB. Incorrect. ₹50 is the transfer amount and the ratio scale k, not the smaller balance.\n\nC. Incorrect. ₹150 is the original larger amount.\n\nD. Correct. Let amounts be 2k and 3k. After transfer the ratio (2k+50)/(3k−50)=3/2. Cross-multiply:4k+100=9k−150. Therefore 250=5k, k=50. Original smaller amount=2k=₹100.",
+    "optionRationales": [
+      "₹200 would require k=100 and the transfer would not reverse the ratio.",
+      "₹50 is the transfer amount and the ratio scale k, not the smaller balance.",
+      "₹150 is the original larger amount.",
+      "Let amounts be 2k and 3k. After transfer the ratio (2k+50)/(3k−50)=3/2. Cross-multiply:4k+100=9k−150. Therefore 250=5k, k=50. Original smaller amount=2k=₹100."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-q21",
+    "chapterId": "quant-arithmetic",
+    "topicId": "mixture-alligation",
+    "objective": "Recover both original solution concentrations from two reverse-volume mixing experiments",
+    "difficulty": "difficult",
+    "text": "Two solutions X and Y contain the same solute at unknown strengths. Mixing 2 litres of X with 3 litres of Y gives 34% concentration. Mixing 3 litres of X with 2 litres of Y gives 41%. Assume volumes add. What is X's concentration?",
+    "options": [
+      "34%",
+      "20%",
+      "55%",
+      "41%"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 34% is the first combined mixture, not X.\n\nB. Incorrect. 20% is Y's concentration, not X's.\n\nC. Correct. Let concentrations in percentage units be x and y. First mixture:2x+3y=5×34=170. Second:3x+2y=5×41=205. Multiply the first equation by 2:4x+6y=340. Multiply the second by 3:9x+6y=615. Subtract:5x=275, x=55%. Check y=20%, so both weighted concentrations match.\n\nD. Incorrect. 41% is the second combined mixture, not the pure X concentration.",
+    "optionRationales": [
+      "34% is the first combined mixture, not X.",
+      "20% is Y's concentration, not X's.",
+      "Let concentrations in percentage units be x and y. First mixture:2x+3y=5×34=170. Second:3x+2y=5×41=205. Multiply the first equation by 2:4x+6y=340. Multiply the second by 3:9x+6y=615. Subtract:5x=275, x=55%. Check y=20%, so both weighted concentrations match.",
+      "41% is the second combined mixture, not the pure X concentration."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-q22",
+    "chapterId": "quant-number-system",
+    "topicId": "factors",
+    "objective": "Find the ratio of even to odd divisors from prime-power exponents",
+    "difficulty": "difficult",
+    "text": "What is the ratio of the number of even positive divisors of 360 to the number of odd positive divisors?",
+    "options": [
+      "3:1",
+      "1:3",
+      "4:1",
+      "2:1"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Prime factorisation:360=2³×3²×5. Each odd divisor takes 2⁰, 0–2 powers of 3 and 0–1 power of 5, giving 1×3×2=6 odd divisors. Even divisors use 2¹,2²,2³ in 3 ways, same choices for other factors, giving 3×3×2=18. Ratio18:6=3:1.\n\nB. Incorrect. This is the reverse order of the requested ratio.\n\nC. Incorrect. 4 counts all possible exponents of 2 from 0 through 3, but the zero exponent belongs to odd divisors.\n\nD. Incorrect. There are three positive exponents of 2, not just two.",
+    "optionRationales": [
+      "Prime factorisation:360=2³×3²×5. Each odd divisor takes 2⁰, 0–2 powers of 3 and 0–1 power of 5, giving 1×3×2=6 odd divisors. Even divisors use 2¹,2²,2³ in 3 ways, same choices for other factors, giving 3×3×2=18. Ratio18:6=3:1.",
+      "This is the reverse order of the requested ratio.",
+      "4 counts all possible exponents of 2 from 0 through 3, but the zero exponent belongs to odd divisors.",
+      "There are three positive exponents of 2, not just two."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-q23",
+    "chapterId": "quant-mensuration",
+    "topicId": "triangle-areas",
+    "objective": "Infer equal corner-cut length from a square-derived octagon's exact perimeter then calculate remaining area",
+    "difficulty": "difficult",
+    "text": "A square sheet has side 20 cm. Four identical right isosceles triangles are cut from its corners, each with its equal perpendicular legs along the square's edges. The remaining octagon has perimeter (40+20√2) cm. What area remains?",
+    "options": [
+      "375 cm²",
+      "350 cm²",
+      "400 cm²",
+      "300 cm²"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This subtracts only two triangular areas, not four.\n\nB. Correct. Let each removed leg have length x. The four straight original sides each retain 20−2x, and each new diagonal cut has length x√2. Perimeter=4(20−2x)+4x√2=80−8x+4x√2. Equate to 40+20√2: (8−4√2)x=40−20√2=5(8−4√2), hence x=5. Each removed area=½×5×5=12.5; four remove 50. Original 400−50=350 cm².\n\nC. Incorrect. 400 is the uncut square's area before removing the corners.\n\nD. Incorrect. This treats each removed triangle as a whole 5×5 square, omitting the one-half factor.",
+    "optionRationales": [
+      "This subtracts only two triangular areas, not four.",
+      "Let each removed leg have length x. The four straight original sides each retain 20−2x, and each new diagonal cut has length x√2. Perimeter=4(20−2x)+4x√2=80−8x+4x√2. Equate to 40+20√2: (8−4√2)x=40−20√2=5(8−4√2), hence x=5. Each removed area=½×5×5=12.5; four remove 50. Original 400−50=350 cm².",
+      "400 is the uncut square's area before removing the corners.",
+      "This treats each removed triangle as a whole 5×5 square, omitting the one-half factor."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-q24",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Calculate equal end-of-year loan instalments by accumulating both instalments and principal to a common future date",
+    "difficulty": "difficult",
+    "text": "An item costs ₹21,000 in cash. Instead, the buyer pays two equal instalments at the end of year 1 and year 2. Interest on the unpaid balance compounds annually at 10%. What is each instalment, assuming no other fees?",
+    "options": [
+      "₹11,550",
+      "₹10,500",
+      "₹12,705",
+      "₹12,100"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. ₹11550 is half the balance after one year's interest only and does not clear the remaining balance after the second year.\n\nB. Incorrect. ₹10500 is half the original price without interest and would not repay the balance.\n\nC. Incorrect. ₹12705 assumes both payments occur jointly at year 2, but the first is earlier and reduces later interest.\n\nD. Correct. Let each payment be P. At the end of year 2, the cash price grows to 21000×(1.1)²=25410 without payments. The first payment reduces the year-2 balance by 1.1P because it is made a year earlier. The second reduces it by P. Thus 2.1P=25410, P=₹12100. Check: end of year 1 balance=23100−12100=11000, which grows to 12100 by year 2 and is cleared by the second instalment.",
+    "optionRationales": [
+      "₹11550 is half the balance after one year's interest only and does not clear the remaining balance after the second year.",
+      "₹10500 is half the original price without interest and would not repay the balance.",
+      "₹12705 assumes both payments occur jointly at year 2, but the first is earlier and reduces later interest.",
+      "Let each payment be P. At the end of year 2, the cash price grows to 21000×(1.1)²=25410 without payments. The first payment reduces the year-2 balance by 1.1P because it is made a year earlier. The second reduces it by P. Thus 2.1P=25410, P=₹12100. Check: end of year 1 balance=23100−12100=11000, which grows to 12100 by year 2 and is cleared by the second instalment."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-q25",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "bar-diagrams",
+    "objective": "Derive a missing year's expenditure from a chart when two period totals have a given ratio after fixed adjustment",
+    "difficulty": "difficult",
+    "text": "A store's bar chart gives expenses in four quarters: ₹48,000, ₹36,000, ₹54,000, and an unknown fourth-quarter expense. A fixed reimbursement of ₹6,000 reduces the fourth-quarter expense only. After that reduction, the second half-year's expenses are 5/4 of the first half-year's expenses. What was the original fourth-quarter expense?",
+    "options": [
+      "₹51,000",
+      "₹57,000",
+      "₹63,000",
+      "₹45,000"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. ₹51000 is the fourth-quarter net expense after reimbursement, not original.\n\nB. Correct. First-half total=48000+36000=84000. Required second-half total=5/4×84000=105000. The net fourth-quarter amount is 105000−54000=51000. Since a ₹6000 reimbursement reduced it, original amount=51000+6000=₹57000.\n\nC. Incorrect. This adds the reimbursement twice.\n\nD. Incorrect. This subtracts the reimbursement instead of restoring it.",
+    "optionRationales": [
+      "₹51000 is the fourth-quarter net expense after reimbursement, not original.",
+      "First-half total=48000+36000=84000. Required second-half total=5/4×84000=105000. The net fourth-quarter amount is 105000−54000=51000. Since a ₹6000 reimbursement reduced it, original amount=51000+6000=₹57000.",
+      "This adds the reimbursement twice.",
+      "This subtracts the reimbursement instead of restoring it."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier-I mock-exclusive practice, not a previous-year question. Official SSC CHSL 2026 Notice §13.10.3, pp21–22, quantitative aptitude syllabus: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario and school-level mathematical solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  }
+]
