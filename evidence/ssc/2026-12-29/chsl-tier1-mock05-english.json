@@ -261,21 +261,21 @@
     "topicId": "parts-of-speech",
     "objective": "Identify a finite verb expressing a past action in a simple sentence",
     "difficulty": "easy",
-    "text": "In the sentence 'The mechanic repaired the bicycle yesterday', which word is the verb?",
+    "text": "In the sentence 'The gardener watered the plants before breakfast', which word is the verb?",
     "options": [
-      "Mechanic",
-      "Bicycle",
-      "Yesterday",
-      "Repaired"
+      "Gardener",
+      "Plants",
+      "Before",
+      "Watered"
     ],
     "answer": 3,
     "optionRationales": [
-      "Mechanic is a noun naming the person performing the action. It is the subject.",
-      "Bicycle is the noun naming the object that was repaired. It receives the action.",
-      "Yesterday is an adverb of time in this sentence. It tells when the action occurred.",
-      "Repaired states what the mechanic did. It is the finite past-tense verb of the sentence."
+      "Gardener is a noun naming the person doing the action. It is part of the grammatical subject.",
+      "Plants is a noun naming the things that received the action of watering. It is part of the direct object.",
+      "Before introduces the phrase before breakfast, which tells when the action took place. It functions as a preposition here.",
+      "Watered states the action performed by the gardener. It is the finite past-tense verb of the sentence."
     ],
-    "rationale": "A. Incorrect. Mechanic is a noun naming the person performing the action. It is the subject.\n\nB. Incorrect. Bicycle is the noun naming the object that was repaired. It receives the action.\n\nC. Incorrect. Yesterday is an adverb of time in this sentence. It tells when the action occurred.\n\nD. Correct. Repaired states what the mechanic did. It is the finite past-tense verb of the sentence.",
+    "rationale": "A. Incorrect. Gardener is a noun naming the person doing the action. It is part of the grammatical subject.\n\nB. Incorrect. Plants is a noun naming the things that received the action of watering. It is part of the direct object.\n\nC. Incorrect. Before introduces the phrase before breakfast, which tells when the action took place. It functions as a preposition here.\n\nD. Correct. Watered states the action performed by the gardener. It is the finite past-tense verb of the sentence.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -739,23 +739,23 @@
     "id": "ssc:chsl-t1-m05-e24",
     "chapterId": "english-comprehension",
     "topicId": "interpretation",
-    "objective": "Infer why an author preserves a negative result alongside a successful trial to prevent misleading selective reporting",
+    "objective": "Infer why a training manual identifies a composite illustration as fictional rather than presenting it as documentary evidence about a real person",
     "difficulty": "difficult",
-    "text": "Read the passage: A workshop tested a new tool on five types of wood. It saved time on four soft woods but caused damage to the fifth, a hard wood. The report includes a detailed account of the unsuccessful fifth trial, even though the organisers could have highlighted only the four successes. Which inference is best supported?",
+    "text": "Read the passage: A library's training manual follows a visitor named Kavya through several difficulties with the catalogue. A note explains that Kavya is invented; the difficulties were drawn from recurring questions asked by different visitors. The note also says that no single visitor experienced the entire sequence. Why does the writer include this note?",
     "options": [
-      "The report proves the tool should never be used on any wood.",
-      "The organisers deliberately damaged the hard wood to make it a negative example.",
-      "The report aims to show both the tool's benefit and the limit of the evidence supporting its general use.",
-      "The unsuccessful trial must be removed because it differs from the other tests."
+      "To establish that all the difficulties were recorded during one visitor's appointment.",
+      "To indicate that the difficulties have no basis in visitors' real questions.",
+      "To distinguish a useful illustrative story from a factual account of one actual visitor's experience.",
+      "To show that every difficulty occurred equally often among all visitors."
     ],
     "answer": 2,
     "optionRationales": [
-      "Four trials saved time. One unsuccessful trial indicates a limitation, not that the tool has no suitable use.",
-      "The passage reports damage as an observed result. It does not give any evidence of deliberately causing it.",
-      "The tool helped on four types but failed on the fifth. Including that failure prevents readers from wrongly assuming that the successful results apply to every type of wood.",
-      "Removing a relevant unsuccessful result would hide a limitation. The passage explains that the report deliberately retains the result."
+      "The note explicitly says that the sequence combines problems from different visitors, not one appointment.",
+      "The note explains that the difficulties were drawn from recurring real questions. Only the fictional character and combined sequence are invented.",
+      "The writer combines difficulties that different visitors encountered into one accessible story. Disclosing that the character is fictional makes the illustration useful without presenting the combined events as a real individual's history.",
+      "The manual says that the questions recurred, but it provides no numerical frequency for each difficulty. The note does not establish equal occurrence."
     ],
-    "rationale": "A. Incorrect. Four trials saved time. One unsuccessful trial indicates a limitation, not that the tool has no suitable use.\n\nB. Incorrect. The passage reports damage as an observed result. It does not give any evidence of deliberately causing it.\n\nC. Correct. The tool helped on four types but failed on the fifth. Including that failure prevents readers from wrongly assuming that the successful results apply to every type of wood.\n\nD. Incorrect. Removing a relevant unsuccessful result would hide a limitation. The passage explains that the report deliberately retains the result.",
+    "rationale": "A. Incorrect. The note explicitly says that the sequence combines problems from different visitors, not one appointment.\n\nB. Incorrect. The note explains that the difficulties were drawn from recurring real questions. Only the fictional character and combined sequence are invented.\n\nC. Correct. The writer combines difficulties that different visitors encountered into one accessible story. Disclosing that the character is fictional makes the illustration useful without presenting the combined events as a real individual's history.\n\nD. Incorrect. The manual says that the questions recurred, but it provides no numerical frequency for each difficulty. The note does not establish equal occurrence.",
     "reviewed": false,
     "source": {
       "kind": "original",
