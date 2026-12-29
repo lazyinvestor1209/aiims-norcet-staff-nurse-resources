@@ -2689,6 +2689,80 @@ def verify_cgl_m08_mock(browser):
             print(f'CGL M08 actual start, exact options, scoring and persisted review {width}x{height} passed.',flush=True)
 
 
+def verify_progress_filter_loading(browser):
+    # Hold the inventory fetch explicitly. No timing/sleep assumptions or shared learner state.
+    gate = """(() => {
+      const original=window.fetch.bind(window);
+      let release;
+      const hold=new Promise(resolve=>release=resolve);
+      window.__releaseProgressMetrics=()=>release();
+      window.fetch=(input,init)=>{
+        const path=new URL(typeof input==='string'?input:input.url||String(input),location.href).pathname;
+        if(path.endsWith('/study-metrics.json')){
+          window.__progressMetricsHeld=true;
+          return hold.then(()=>original(input,init));
+        }
+        return original(input,init);
+      };
+    })()"""
+    sample="Chapters/Respiratory-System/MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md"
+    for width,height in [(1440,900),(390,844)]:
+        with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce") as ctx:
+            ctx.add_init_script(gate)
+            page=ctx.new_page()
+            page.goto(base+"?progress=1&chapter=Respiratory-System",wait_until="domcontentloaded")
+            page.wait_for_function("window.__progressMetricsHeld===true")
+            expect(page.locator("#progress-page")).to_be_visible()
+            expect(page.locator("#progress-list")).to_have_attribute("aria-busy","true")
+            expect(page.locator("#progress-status")).to_have_text("Loading study checklist…")
+            for control in ("#progress-filter-toggle","#progress-chapter","#progress-kind","#progress-search","#progress-filter","#clear-progress","#reset-progress"):
+                expect(page.locator(control)).to_be_disabled()
+            # A disabled native click cannot open the panel or drop a user selection during boot.
+            page.locator("#progress-filter-toggle").evaluate("(e)=>e.click()")
+            expect(page.locator("#progress-filter-toggle")).to_have_attribute("aria-expanded","false")
+            expect(page.locator("#progress-filter-panel")).not_to_have_attribute("open","")
+            page.evaluate("window.__releaseProgressMetrics()")
+            expect(page.locator("#progress-list")).to_have_attribute("aria-busy","false",timeout=30000)
+            expect(page.locator("#progress-filter-toggle")).to_be_enabled()
+            expect(page.locator("#progress-chapter")).to_have_value("Respiratory-System")
+            expect(page.locator(".completion-chapter")).to_have_count(1)
+            # A single genuine checked resource in this isolated test context.
+            expand_folders(page,"progress","mcq")
+            bank=page.locator(".completion-resource input[data-progress-path="+json.dumps(sample)+"]")
+            expect(bank).to_be_visible()
+            bank.check()
+            expect(bank).to_be_checked()
+            page.locator("#progress-filter-toggle").click()
+            page.locator("#progress-filter").select_option("done")
+            expect(page.locator("#progress-filter")).to_have_value("done")
+            expand_folders(page,"progress","mcq")
+            expect(page.locator("#progress-filter")).to_have_value("done")
+            expect(page.locator(".completion-resource")).to_have_count(1)
+            expect(page.locator(".completion-resource input[data-progress-path]")).to_have_attribute("data-progress-path",sample)
+            no_overflow(page)
+            # URL-backed video filters share initialization; preserve their requested state.
+            page.goto(base+"?progress=1&chapter=Respiratory-System&kind=videos&videoStatus=pending",wait_until="domcontentloaded")
+            page.wait_for_function("window.__progressMetricsHeld===true")
+            expect(page.locator("#progress-filter")).to_be_disabled()
+            page.evaluate("window.__releaseProgressMetrics()")
+            expect(page.locator("#progress-list")).to_have_attribute("aria-busy","false",timeout=30000)
+            expect(page.locator("#progress-kind")).to_have_value("videos")
+            expect(page.locator("#progress-filter")).to_have_value("pending")
+            expect(page.locator("#progress-chapter")).to_have_value("Respiratory-System")
+            no_overflow(page)
+            # Failed inventory must leave controls inert and reveal a truthful status.
+            page.route("**/study-metrics.json*",lambda route:route.abort())
+            page.goto(base+"?progress=1&chapter=Respiratory-System",wait_until="domcontentloaded")
+            page.wait_for_function("window.__progressMetricsHeld===true")
+            page.evaluate("window.__releaseProgressMetrics()")
+            expect(page.locator("#progress-list")).to_have_attribute("aria-busy","false",timeout=30000)
+            expect(page.locator("#progress-status")).to_have_text("Study inventory unavailable. Your saved progress is unchanged.")
+            expect(page.locator("#progress-filter-toggle")).to_be_disabled()
+            expect(page.locator("#reset-progress")).to_be_disabled()
+            expect(page.locator(".completion-resource")).to_have_count(0)
+    print("Progress loading gate: delayed and failed inventory, disabled early controls, exact completed filter and video URL state passed at 1440/390.",flush=True)
+
+
 def verify_stable_workspace_paint(browser):
     probe = """(() => {
       const result = window.__workspacePaint = {guardSeen:false, frames:0, wrongFrames:[]};
@@ -2760,6 +2834,7 @@ try:
     with sync_playwright() as p:
         browser = p.chromium.launch()
         verify_stable_workspace_paint(browser)
+        verify_progress_filter_loading(browser)
         verify_exam_switcher(browser)
         verify_ssc_full_mock_fixture(browser)
         verify_ssc_v2_network_and_offline(browser)
