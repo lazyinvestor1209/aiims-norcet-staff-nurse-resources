@@ -719,21 +719,14 @@ html.studio-react #home .hero-mock-series::before{width:23px;height:23px;justify
 }
 @media(min-width:701px){.studio-react #home .hero h1{font-size:clamp(28px,3.1vw,40px)}}
 
-/* Stable initial paint for every interactive workspace. The marker exists only
-   while JavaScript is mounting the selected route, never on public SEO pages
-   or when JavaScript is disabled. Keep the saved theme and original links. */
-html[data-workspace-boot="pending"] body > :is(.topbar,main,footer){visibility:hidden!important;pointer-events:none}
-html[data-workspace-boot="pending"] body::before{content:"";position:fixed;inset:0 0 auto;height:var(--studio-top);background:var(--paper);border-bottom:1px solid var(--line);pointer-events:none}
-@media(min-width:701px){html[data-workspace-boot="pending"] body::after{content:"";position:fixed;inset:var(--studio-top) auto 0 0;width:var(--rail);background:var(--paper);border-right:1px solid var(--line);pointer-events:none}}
-/* Show a themed, correctly labelled destination while deferred scripts load.
-   The real shell and all original links still replace it atomically. */
-.workspace-startup{position:fixed;z-index:60;inset:var(--studio-top) 0 0;padding:clamp(20px,3vw,40px);color:var(--ink);background:var(--bg);font-family:var(--ui-font);overflow:auto}
-.workspace-startup-family{display:block;color:var(--muted);font-size:.8rem;font-weight:650}
-.workspace-startup-title{margin:.25rem 0 1rem;font-size:clamp(1.5rem,2.7vw,2rem);font-weight:700;line-height:1.25}
-.workspace-startup-panel{display:flex;gap:.75rem;align-items:center;max-width:36rem;padding:1rem 1.25rem;border:1px solid var(--line);border-radius:var(--panel-radius);background:var(--paper);color:var(--muted)}
-.workspace-startup-panel p{margin:0;font-size:.9rem}
-.workspace-startup-indicator{flex:none;width:1.15rem;height:1.15rem;border:2px solid var(--line);border-top-color:var(--accent);border-radius:50%}
-@media(min-width:701px){.workspace-startup{inset-inline-start:var(--rail)}}
+/* Single centered icon while the selected interactive workspace initializes. */
+html[data-workspace-boot="pending"] body > :is(.topbar,main,footer,.skip,.master-skip,#back-top){visibility:hidden!important;pointer-events:none}
+.workspace-startup{position:fixed;z-index:1000;inset:0;display:grid;place-items:center;padding:20px;color:var(--ink);background:var(--bg);font-family:var(--ui-font);overflow:auto}
+.workspace-startup-panel{display:grid;place-items:center;gap:12px;max-width:28rem}
+.workspace-startup-message{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.workspace-startup-indicator{display:block;width:34px;height:34px;box-sizing:border-box;border:3px solid var(--line);border-top-color:var(--accent);border-radius:50%}
+.workspace-startup-panel[data-error]{padding:1rem 1.25rem;border:1px solid var(--line);border-radius:var(--panel-radius);background:var(--paper);text-align:center}
+.workspace-startup-panel[data-error] p{margin:0;color:var(--ink)}
 @media(prefers-reduced-motion:no-preference){.workspace-startup-indicator{animation:workspace-loading-spin .85s linear infinite}@keyframes workspace-loading-spin{to{transform:rotate(360deg)}}}
 /* Browser-native same-origin paint handoff; not a client-side router. Avoid
    a full-page opacity crossfade, and leave reduced-motion browsers untouched. */
