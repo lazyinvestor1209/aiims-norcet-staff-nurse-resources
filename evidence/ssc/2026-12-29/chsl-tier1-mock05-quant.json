@@ -130,23 +130,23 @@
   {
     "id": "ssc:chsl-t1-m05-q05",
     "chapterId": "quant-algebra",
-    "topicId": "coordinates",
-    "objective": "Reflect a point across the x-axis by reversing only its y-coordinate",
+    "topicId": "linear-graphs",
+    "objective": "Identify a straight-line equation by its constant negative change in y for a unit increase in x",
     "difficulty": "easy",
-    "text": "Point P has coordinates (−4, 7). What are the coordinates of its reflection across the x-axis?",
+    "text": "Which straight-line equation describes a graph where y decreases by 3 every time x increases by 1?",
     "options": [
-      "(−4, −7)",
-      "(−7, 4)",
-      "(4, 7)",
-      "(4, −7)"
+      "y=−3x+7",
+      "y=3x−7",
+      "y=−x−3",
+      "y=−3"
     ],
     "answer": 0,
-    "rationale": "A. Correct. Reflection across the horizontal x-axis keeps the horizontal position x unchanged and reverses the vertical position y. Thus (x,y) becomes (x,−y). For (−4,7), the reflected point is (−4,−7).\n\nB. Incorrect. (−7,4) changes both the values and their positions. Reflection across the x-axis never swaps the two coordinates.\n\nC. Incorrect. (4,7) reverses only x, which is reflection across the y-axis instead.\n\nD. Incorrect. (4,−7) reverses both signs, which corresponds to reflection through the origin, not across the x-axis alone.",
+    "rationale": "A. Correct. In y=mx+c, m tells how much y changes for a unit increase in x. Here m=−3, so increasing x by 1 changes y by −3. For example, x=0 gives y=7, and x=1 gives y=4, a decrease of 3. The constant 7 sets the starting y-value, not the rate of change.\n\nB. Incorrect. The coefficient of x is +3, so y increases by 3 when x increases by 1. At x=0, y=−7; at x=1, y=−4, an increase of 3.\n\nC. Incorrect. The coefficient of x is −1. At x=0, y=−3; at x=1, y=−4. The decrease is 1, not 3.\n\nD. Incorrect. The equation y=−3 represents a horizontal line with constant y-coordinate. Changing x has no effect on y, so the change is zero.",
     "optionRationales": [
-      "Reflection across the horizontal x-axis keeps the horizontal position x unchanged and reverses the vertical position y. Thus (x,y) becomes (x,−y). For (−4,7), the reflected point is (−4,−7).",
-      "(−7,4) changes both the values and their positions. Reflection across the x-axis never swaps the two coordinates.",
-      "(4,7) reverses only x, which is reflection across the y-axis instead.",
-      "(4,−7) reverses both signs, which corresponds to reflection through the origin, not across the x-axis alone."
+      "In y=mx+c, m tells how much y changes for a unit increase in x. Here m=−3, so increasing x by 1 changes y by −3. For example, x=0 gives y=7, and x=1 gives y=4, a decrease of 3. The constant 7 sets the starting y-value, not the rate of change.",
+      "The coefficient of x is +3, so y increases by 3 when x increases by 1. At x=0, y=−7; at x=1, y=−4, an increase of 3.",
+      "The coefficient of x is −1. At x=0, y=−3; at x=1, y=−4. The decrease is 1, not 3.",
+      "The equation y=−3 represents a horizontal line with constant y-coordinate. Changing x has no effect on y, so the change is zero."
     ],
     "reviewed": false,
     "source": {

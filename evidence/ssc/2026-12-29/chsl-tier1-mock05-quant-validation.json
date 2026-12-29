@@ -132,5 +132,6 @@
   "newTaxonomy": 0,
   "canonicalRationales": true,
   "source": "Official SSC CHSL 2026 notice §13.10.3 p22 verified by regional SSC mirror; all questions original and not PYQ",
-  "reviewed": false
+  "reviewed": false,
+  "peerCorrection": "Q05 replaced (duplicate-prone reflection → negative rate of change from straight-line equation), key A/easy retained; independent readback pending."
 }
