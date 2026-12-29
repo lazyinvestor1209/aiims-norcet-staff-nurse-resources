@@ -1,0 +1,85 @@
+{
+  "status": "Reviewed evidence only; not active/live until guarded release",
+  "sourceBase": "076eaca9ab52660e5dc07559b6b38d65511e8666",
+  "review": "Independent exact PASS E manual_gate; R mock_ui; Q library_ui; GA ssc_progress_polish. All 400 option explanations and all original keys independently checked. Cross dedup current1620 plus new100.",
+  "candidateBlobs": {
+    "english": "b04dbf7721ab68c6ce8bb0470f8cd63352186824",
+    "reasoning": "7a1a9f9cd64cc033b11bf1d0172190423cb639c0",
+    "quant": "2039332c783dd1bce3ec48522971261f0b4f76fd",
+    "generalAwareness": "77ef392d78868634cd11de50d4b124d479b569d5"
+  },
+  "promotion": "Only reviewed flag and review status suffix changed. All learner content immutable.",
+  "officialPattern": "CHSL 2026 notice §13.8 pp16–17 / §13.10 pp21–22; 4×25, 15 min each; +2/−0.5/0; 100 total/60min.",
+  "source": "https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21",
+  "keys": [
+    "BDDABCDBADDAABCBDCCADBCAC",
+    "AACBBACBDADDACBACDCCDDABB",
+    "BACDDABDDBDABCDCBCAACBACC",
+    "CADBBDACBDCBADABCDABDBACC"
+  ],
+  "difficulty": [
+    40,
+    40,
+    20
+  ],
+  "answerCounts": [
+    25,
+    25,
+    25,
+    25
+  ],
+  "prospective": {
+    "counts": {
+      "total": 1720,
+      "practice": 240,
+      "mock": 1480,
+      "chapters": 19,
+      "practiceChapters": 19,
+      "mocks": 15
+    },
+    "v1": "8e8056bc0fa8ef00b1125ffc6eed6f7beed619f696b90ff069e5432fed229bdf",
+    "v2": "9d90d6a12af7d0d35814f4113c4489d3992e9cdb8f503bbd1814c6ac1c4f763e",
+    "manifestBytes": 89198,
+    "shards": 79,
+    "indexDigest": "87f0dd30a421bfaaae152a261810f5cc849ed8a2ca27fce4dbdad75d93f07c1a",
+    "prior1620": true,
+    "prior14": true,
+    "priorMockMeta": true,
+    "priorPublicShards": true,
+    "newTopics": [
+      [
+        "ga-neighbours",
+        "national-capitals",
+        "National Capitals"
+      ],
+      [
+        "ga-economy",
+        "human-capital",
+        "Human Capital"
+      ],
+      [
+        "ga-economy",
+        "consumer-budget",
+        "Consumer Budget"
+      ],
+      [
+        "ga-science",
+        "physics-motion",
+        "Motion and Forces"
+      ],
+      [
+        "ga-science",
+        "chemistry-stoichiometry",
+        "Stoichiometry"
+      ]
+    ],
+    "sourceDigests": {
+      "mocks/chsl-2026-tier1-mock-04/english.json": "3e7f750b90ca5379d86c39ddfe66aa9add56b9f0dfe1dd7d83baca34bca7d29c",
+      "mocks/chsl-2026-tier1-mock-04/reasoning.json": "4da606ccfad7da78fece53294031cef36d11d1556e447a7dd54d45dde8ca1020",
+      "mocks/chsl-2026-tier1-mock-04/quant.json": "4b69b1bbc07899ceefb41f7ca582b1c8c7506ad88c232d605195372dbb95233c",
+      "mocks/chsl-2026-tier1-mock-04/general-awareness.json": "6e7f27be1c68124d23bb870c750c310359f401fd155c8407bde39feeb56c6824",
+      "mocks/chsl-2026-tier1-mock-04/manifest.json": "dd8a61b26d109fc22e7bec3feda96f19a2b60cf7c4a1eb1359284b06f7723a63",
+      "source-index.json": "87f0dd30a421bfaaae152a261810f5cc849ed8a2ca27fce4dbdad75d93f07c1a"
+    }
+  }
+}
