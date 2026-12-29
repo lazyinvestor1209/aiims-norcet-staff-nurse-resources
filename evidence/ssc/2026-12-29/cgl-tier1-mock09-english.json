@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m09-e01",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Recognise plausible as believable or apparently reasonable",
+    "difficulty": "easy",
+    "text": "The technician offered a plausible explanation for the delay. What does plausible mean?",
+    "options": [
+      "Impossible",
+      "Believable",
+      "Very noisy",
+      "Unrelated"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Impossible means unable to happen; the explanation is described as reasonable enough to believe, not impossible.",
+      "Plausible means appearing reasonable or believable, even if it has not yet been proved true. This meaning fits the technician's explanation.",
+      "Very noisy describes sound level, which is not the quality of the explanation being considered.",
+      "Unrelated means not connected with the subject, whereas the explanation addresses the delay."
+    ],
+    "rationale": "A. Incorrect. Impossible means unable to happen; the explanation is described as reasonable enough to believe, not impossible.\n\nB. Correct. Plausible means appearing reasonable or believable, even if it has not yet been proved true. This meaning fits the technician's explanation.\n\nC. Incorrect. Very noisy describes sound level, which is not the quality of the explanation being considered.\n\nD. Incorrect. Unrelated means not connected with the subject, whereas the explanation addresses the delay.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL 2026 Tier-I mock-exclusive English practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original authored language scenario and answer explanation; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-e02",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Recognise exterior as the opposite of interior when describing parts of a building",
+    "difficulty": "easy",
+    "text": "Which word is opposite in meaning to interior in 'The interior walls were painted'?",
+    "options": [
+      "Upper",
+      "Central",
+      "Exterior",
+      "Colourful"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Upper refers to a higher position; it does not contrast inside with outside.",
+      "Central means in or near the middle, which may still be inside the building.",
+      "Interior means inside; exterior means outside or relating to the outer part of the building.",
+      "Colourful means having many colours and can describe either an interior or an exterior."
+    ],
+    "rationale": "A. Incorrect. Upper refers to a higher position; it does not contrast inside with outside.\n\nB. Incorrect. Central means in or near the middle, which may still be inside the building.\n\nC. Correct. Interior means inside; exterior means outside or relating to the outer part of the building.\n\nD. Incorrect. Colourful means having many colours and can describe either an interior or an exterior.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL 2026 Tier-I mock-exclusive English practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original authored language scenario and answer explanation; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-e03",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Recognise standard spelling of guarantee",
+    "difficulty": "easy",
+    "text": "Complete: 'The shop provides a one-year ___ on this appliance.' Choose the correctly spelled word.",
+    "options": [
+      "Garantee",
+      "Guarantee",
+      "Guarentee",
+      "Guarantie"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Garantee is missing the u after g. The standard spelling begins gua.",
+      "Guarantee is the correct spelling: g-u-a-r-a-n-t-e-e. It refers here to the shop's promise concerning the appliance.",
+      "Guarentee incorrectly uses e instead of the second a in guarantee.",
+      "Guarantie uses ie rather than the required ee at the end of the word."
+    ],
+    "rationale": "A. Incorrect. Garantee is missing the u after g. The standard spelling begins gua.\n\nB. Correct. Guarantee is the correct spelling: g-u-a-r-a-n-t-e-e. It refers here to the shop's promise concerning the appliance.\n\nC. Incorrect. Guarentee incorrectly uses e instead of the second a in guarantee.\n\nD. Incorrect. Guarantie uses ie rather than the required ee at the end of the word.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL 2026 Tier-I mock-exclusive English practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original authored language scenario and answer explanation; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-e04",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Interpret on cloud nine as feeling extremely happy",
+    "difficulty": "easy",
+    "text": "After getting the scholarship, Neha was on cloud nine. What does the idiom mean?",
+    "options": [
+      "She was feeling ill.",
+      "She was very confused.",
+      "She was travelling by air.",
+      "She was extremely happy."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Feeling ill describes poor health rather than the joyful feeling associated with the idiom.",
+      "Being confused means not understanding something, not being delighted by good news.",
+      "The idiom is figurative; it does not refer to flying or being among clouds.",
+      "On cloud nine means feeling extremely happy or delighted. Winning the scholarship gives Neha a reason to feel this way."
+    ],
+    "rationale": "A. Incorrect. Feeling ill describes poor health rather than the joyful feeling associated with the idiom.\n\nB. Incorrect. Being confused means not understanding something, not being delighted by good news.\n\nC. Incorrect. The idiom is figurative; it does not refer to flying or being among clouds.\n\nD. Correct. On cloud nine means feeling extremely happy or delighted. Winning the scholarship gives Neha a reason to feel this way.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL 2026 Tier-I mock-exclusive English practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original authored language scenario and answer explanation; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-e05",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Identify a cartographer as a person who makes maps",
+    "difficulty": "easy",
+    "text": "What is a person who specialises in making maps called?",
+    "options": [
+      "Cartographer",
+      "Choreographer",
+      "Calligrapher",
+      "Photographer"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A cartographer creates or prepares maps showing geographical information, so this is the word for the described profession.",
+      "A choreographer designs movements for dances and other performances.",
+      "A calligrapher specialises in artistic handwriting or lettering, not mapmaking.",
+      "A photographer creates photographs using a camera; making maps is the cartographer's specific work."
+    ],
+    "rationale": "A. Correct. A cartographer creates or prepares maps showing geographical information, so this is the word for the described profession.\n\nB. Incorrect. A choreographer designs movements for dances and other performances.\n\nC. Incorrect. A calligrapher specialises in artistic handwriting or lettering, not mapmaking.\n\nD. Incorrect. A photographer creates photographs using a camera; making maps is the cartographer's specific work.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL 2026 Tier-I mock-exclusive English practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original authored language scenario and answer explanation; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-e06",
+    "chapterId": "english-vocabulary",
+    "topicId": "phrasal-verbs",
+    "objective": "Interpret bring up as introduce a subject in conversation",
+    "difficulty": "easy",
+    "text": "During the meeting, Ritu brought up the issue of delayed deliveries. What does brought up mean?",
+    "options": [
+      "Carried an object upstairs",
+      "Mentioned the issue",
+      "Solved the issue completely",
+      "Forgot the issue"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Carrying something upstairs is a literal movement, but in this sentence the object is an issue discussed in a meeting.",
+      "Bring up can mean introduce or mention a topic for discussion. Ritu raised the issue of delayed deliveries.",
+      "Mentioning a problem does not establish that it was fully solved; bring up only describes introducing it.",
+      "Forgetting the issue would be the opposite of mentioning it during the discussion."
+    ],
+    "rationale": "A. Incorrect. Carrying something upstairs is a literal movement, but in this sentence the object is an issue discussed in a meeting.\n\nB. Correct. Bring up can mean introduce or mention a topic for discussion. Ritu raised the issue of delayed deliveries.\n\nC. Incorrect. Mentioning a problem does not establish that it was fully solved; bring up only describes introducing it.\n\nD. Incorrect. Forgetting the issue would be the opposite of mentioning it during the discussion.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL 2026 Tier-I mock-exclusive English practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original authored language scenario and answer explanation; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-e07",
+    "chapterId": "english-grammar",
+    "topicId": "noun-plurals",
+    "objective": "Recognise the irregular plural geese of goose",
+    "difficulty": "easy",
+    "text": "Choose the correct plural form of goose.",
+    "options": [
+      "Gooses",
+      "Geese",
+      "Goose",
+      "Geeses"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Gooses incorrectly adds s to a noun with the irregular standard plural geese.",
+      "Geese is the standard plural form of goose: one goose, two geese.",
+      "Goose is the singular form, not the ordinary plural of this bird.",
+      "Geeses adds an extra s to geese, which is already plural."
+    ],
+    "rationale": "A. Incorrect. Gooses incorrectly adds s to a noun with the irregular standard plural geese.\n\nB. Correct. Geese is the standard plural form of goose: one goose, two geese.\n\nC. Incorrect. Goose is the singular form, not the ordinary plural of this bird.\n\nD. Incorrect. Geeses adds an extra s to geese, which is already plural.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL 2026 Tier-I mock-exclusive English practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original authored language scenario and answer explanation; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-e08",
+    "chapterId": "english-grammar",
+    "topicId": "quantifiers",
+    "objective": "Use much with an uncountable noun in a negative sentence",
+    "difficulty": "easy",
+    "text": "Complete: 'There isn't ___ furniture in the new office.'",
+    "options": [
+      "many",
+      "several",
+      "a few",
+      "much"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Many is used with countable plural nouns, such as chairs; furniture is normally uncountable.",
+      "Several modifies countable plural nouns and therefore does not fit the uncountable furniture.",
+      "A few refers to a small number of countable items and cannot directly quantify furniture.",
+      "Much is used with uncountable nouns, especially in questions and negative sentences. There isn't much furniture is standard English."
+    ],
+    "rationale": "A. Incorrect. Many is used with countable plural nouns, such as chairs; furniture is normally uncountable.\n\nB. Incorrect. Several modifies countable plural nouns and therefore does not fit the uncountable furniture.\n\nC. Incorrect. A few refers to a small number of countable items and cannot directly quantify furniture.\n\nD. Correct. Much is used with uncountable nouns, especially in questions and negative sentences. There isn't much furniture is standard English.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL 2026 Tier-I mock-exclusive English practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original authored language scenario and answer explanation; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-e09",
+    "chapterId": "english-grammar",
+    "topicId": "adverbs",
+    "objective": "Recognise there as an adverb of place indicating where an action occurs",
+    "difficulty": "easy",
+    "text": "Which word tells where the speaker found the keys in 'I found the keys there yesterday'?",
+    "options": [
+      "there",
+      "yesterday",
+      "found",
+      "keys"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "There is an adverb of place referring to a location. It tells where the keys were found.",
+      "Yesterday is an adverb of time and tells when, not where.",
+      "Found is the main verb describing the action.",
+      "Keys is the noun naming the objects that were found, not the location."
+    ],
+    "rationale": "A. Correct. There is an adverb of place referring to a location. It tells where the keys were found.\n\nB. Incorrect. Yesterday is an adverb of time and tells when, not where.\n\nC. Incorrect. Found is the main verb describing the action.\n\nD. Incorrect. Keys is the noun naming the objects that were found, not the location.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL 2026 Tier-I mock-exclusive English practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original authored language scenario and answer explanation; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-e10",
+    "chapterId": "english-grammar",
+    "topicId": "prepositions",
+    "objective": "Use among for distribution within a group of more than two people without individual pairing",
+    "difficulty": "easy",
+    "text": "Complete: 'The food was shared ___ the crowd of people gathered outside.'",
+    "options": [
+      "through",
+      "under",
+      "among",
+      "along"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Through normally indicates passage from one end or side to another and does not show distribution to members of this group.",
+      "Under refers to a position below or under authority, not sharing within a group.",
+      "Among refers to distribution or relations within a group. Shared among the crowd means members of the crowd received portions.",
+      "Along refers to movement or position following a line or direction, not distribution within the crowd."
+    ],
+    "rationale": "A. Incorrect. Through normally indicates passage from one end or side to another and does not show distribution to members of this group.\n\nB. Incorrect. Under refers to a position below or under authority, not sharing within a group.\n\nC. Correct. Among refers to distribution or relations within a group. Shared among the crowd means members of the crowd received portions.\n\nD. Incorrect. Along refers to movement or position following a line or direction, not distribution within the crowd.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL 2026 Tier-I mock-exclusive English practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original authored language scenario and answer explanation; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-e11",
+    "chapterId": "english-grammar",
+    "topicId": "voice",
+    "objective": "Convert a simple-past yes-no active question to passive while keeping interrogative structure",
+    "difficulty": "medium",
+    "text": "Change to the passive voice: 'Did the clerk print the receipt?'",
+    "options": [
+      "Did the receipt print the clerk?",
+      "The receipt was printed by the clerk.",
+      "Was the receipt printed by the clerk?",
+      "Is the receipt printed by the clerk?"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This reverses the roles and makes the receipt the performer of the action, rather than its receiver.",
+      "This is passive and past tense but is a statement, not a question. The original interrogative form must be preserved.",
+      "The active object the receipt becomes the subject. Use Was + subject + past participle + by-agent for a simple-past passive question.",
+      "This is a passive question in the present tense; it changes the past time of the original question."
+    ],
+    "rationale": "A. Incorrect. This reverses the roles and makes the receipt the performer of the action, rather than its receiver.\n\nB. Incorrect. This is passive and past tense but is a statement, not a question. The original interrogative form must be preserved.\n\nC. Correct. The active object the receipt becomes the subject. Use Was + subject + past participle + by-agent for a simple-past passive question.\n\nD. Incorrect. This is a passive question in the present tense; it changes the past time of the original question.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL 2026 Tier-I mock-exclusive English practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original authored language scenario and answer explanation; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-e12",
+    "chapterId": "english-grammar",
+    "topicId": "reported-speech",
+    "objective": "Backshift will to would in a future event reported from a past viewpoint",
+    "difficulty": "medium",
+    "text": "On Monday, Tara said, 'I will leave on Tuesday.' On Wednesday, report her Monday statement using the standard backshift while preserving the date.",
+    "options": [
+      "Tara said that she had left on Monday.",
+      "Tara said that she will leave on Tuesday.",
+      "Tara says she left on Tuesday.",
+      "Tara said that she would leave on Tuesday."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Had left changes a planned future action into an already completed earlier action and also changes the day.",
+      "Will could be retained in other contexts when a future statement remains current, but the question explicitly asks for conventional backshift after the original planned date.",
+      "Says changes the reporting time to the present and left presents an actual departure rather than the stated plan.",
+      "With said as the past reporting verb, will normally becomes would in backshifted indirect speech. The named weekday Tuesday is retained."
+    ],
+    "rationale": "A. Incorrect. Had left changes a planned future action into an already completed earlier action and also changes the day.\n\nB. Incorrect. Will could be retained in other contexts when a future statement remains current, but the question explicitly asks for conventional backshift after the original planned date.\n\nC. Incorrect. Says changes the reporting time to the present and left presents an actual departure rather than the stated plan.\n\nD. Correct. With said as the past reporting verb, will normally becomes would in backshifted indirect speech. The named weekday Tuesday is retained.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL 2026 Tier-I mock-exclusive English practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original authored language scenario and answer explanation; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-e13",
+    "chapterId": "english-grammar",
+    "topicId": "verb-patterns",
+    "objective": "Use an object followed by to-infinitive after persuade to express influence over another person's action",
+    "difficulty": "medium",
+    "text": "Complete: 'The coach persuaded the team ___ again after the defeat.'",
+    "options": [
+      "to practise",
+      "practising",
+      "practised",
+      "practise"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Persuade + object + to-infinitive is the standard pattern when convincing someone to do an action. The team is persuaded to practise again.",
+      "Practising does not fit the usual persuade someone to do something construction.",
+      "Practised is a finite or participial past form and cannot complete persuaded the team in the intended construction.",
+      "The bare infinitive practise is unsuitable here; persuade requires the to-infinitive after the object."
+    ],
+    "rationale": "A. Correct. Persuade + object + to-infinitive is the standard pattern when convincing someone to do an action. The team is persuaded to practise again.\n\nB. Incorrect. Practising does not fit the usual persuade someone to do something construction.\n\nC. Incorrect. Practised is a finite or participial past form and cannot complete persuaded the team in the intended construction.\n\nD. Incorrect. The bare infinitive practise is unsuitable here; persuade requires the to-infinitive after the object.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL 2026 Tier-I mock-exclusive English practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original authored language scenario and answer explanation; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-e14",
+    "chapterId": "english-grammar",
+    "topicId": "subject-verb-agreement",
+    "objective": "Use plural agreement with a number of as meaning several unlike the number of",
+    "difficulty": "medium",
+    "text": "Complete: 'A number of applicants ___ waiting outside the office.'",
+    "options": [
+      "is",
+      "has",
+      "was",
+      "are"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Is is singular, but a number of applicants means several applicants, requiring plural agreement.",
+      "Has is singular and cannot form the intended present continuous phrase with waiting.",
+      "Was is singular past tense and does not agree with the plural group; the present continuous form is intended.",
+      "A number of + plural noun normally takes a plural verb because it means several. The phrase here is are waiting."
+    ],
+    "rationale": "A. Incorrect. Is is singular, but a number of applicants means several applicants, requiring plural agreement.\n\nB. Incorrect. Has is singular and cannot form the intended present continuous phrase with waiting.\n\nC. Incorrect. Was is singular past tense and does not agree with the plural group; the present continuous form is intended.\n\nD. Correct. A number of + plural noun normally takes a plural verb because it means several. The phrase here is are waiting.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL 2026 Tier-I mock-exclusive English practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original authored language scenario and answer explanation; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-e15",
+    "chapterId": "english-grammar",
+    "topicId": "relative-pronouns",
+    "objective": "Use what as a fused relative meaning the thing that without an expressed antecedent",
+    "difficulty": "medium",
+    "text": "Choose the word meaning 'the thing that': 'Please show me ___ you found in the bag.'",
+    "options": [
+      "which",
+      "what",
+      "that",
+      "whose"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Which normally refers to a supplied noun or to a selection from a specified group; the intended meaning here includes the noun itself.",
+      "What can function as a fused relative meaning the thing that. Show me what you found means show me the thing that you found.",
+      "That can introduce a relative clause after a noun, such as the thing that you found, but it cannot replace the entire noun phrase in this sentence.",
+      "Whose expresses possession and would need a possessed item or a distinct possessive context, neither of which is intended."
+    ],
+    "rationale": "A. Incorrect. Which normally refers to a supplied noun or to a selection from a specified group; the intended meaning here includes the noun itself.\n\nB. Correct. What can function as a fused relative meaning the thing that. Show me what you found means show me the thing that you found.\n\nC. Incorrect. That can introduce a relative clause after a noun, such as the thing that you found, but it cannot replace the entire noun phrase in this sentence.\n\nD. Incorrect. Whose expresses possession and would need a possessed item or a distinct possessive context, neither of which is intended.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL 2026 Tier-I mock-exclusive English practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original authored language scenario and answer explanation; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-e16",
+    "chapterId": "english-vocabulary",
+    "topicId": "confusable-words",
+    "objective": "Distinguish lay as placing something from lie as resting in a position",
+    "difficulty": "medium",
+    "text": "Choose the correctly formed sentence describing placing a document on a desk now.",
+    "options": [
+      "I lie the document on the desk.",
+      "I lay on the document the desk.",
+      "I lay the document on the desk.",
+      "I lied the document on the desk."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Lie meaning rest or recline normally has no direct object and cannot take the document as the thing placed.",
+      "Although lay can take an object, this sentence puts the preposition on in the wrong place and does not express placing the document on the desk.",
+      "Lay means put or place something down and takes a direct object: I lay the document on the desk.",
+      "Lied is the past form of lie meaning speak falsely; it does not describe placing an object."
+    ],
+    "rationale": "A. Incorrect. Lie meaning rest or recline normally has no direct object and cannot take the document as the thing placed.\n\nB. Incorrect. Although lay can take an object, this sentence puts the preposition on in the wrong place and does not express placing the document on the desk.\n\nC. Correct. Lay means put or place something down and takes a direct object: I lay the document on the desk.\n\nD. Incorrect. Lied is the past form of lie meaning speak falsely; it does not describe placing an object.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL 2026 Tier-I mock-exclusive English practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original authored language scenario and answer explanation; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-e17",
+    "chapterId": "english-grammar",
+    "topicId": "punctuation",
+    "objective": "Recognise the apostrophe in a contraction of have after should",
+    "difficulty": "medium",
+    "text": "Choose the correctly written contraction of should have in 'You should have checked the address.'",
+    "options": [
+      "should of",
+      "should've",
+      "should'of",
+      "shouldve"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Should of is a spelling error based on the similar sound of the contraction; the auxiliary verb is have, not of.",
+      "Should've is the contraction of should have. The apostrophe marks the letters omitted from have and represents the intended verb.",
+      "Should'of incorrectly keeps the preposition of, which is not the auxiliary required after should.",
+      "Shouldve leaves out the apostrophe needed to mark the omitted letters in this standard contraction."
+    ],
+    "rationale": "A. Incorrect. Should of is a spelling error based on the similar sound of the contraction; the auxiliary verb is have, not of.\n\nB. Correct. Should've is the contraction of should have. The apostrophe marks the letters omitted from have and represents the intended verb.\n\nC. Incorrect. Should'of incorrectly keeps the preposition of, which is not the auxiliary required after should.\n\nD. Incorrect. Shouldve leaves out the apostrophe needed to mark the omitted letters in this standard contraction.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL 2026 Tier-I mock-exclusive English practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original authored language scenario and answer explanation; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-e18",
+    "chapterId": "english-grammar",
+    "topicId": "verb-forms",
+    "objective": "Distinguish present participle in a reduced adverbial clause expressing concurrent actions",
+    "difficulty": "medium",
+    "text": "Choose the version that means the same person read a map while walking towards the station.",
+    "options": [
+      "Walking towards the station, Aditi read a map.",
+      "Walked towards the station, Aditi reading a map.",
+      "To walk towards the station, Aditi read a map.",
+      "The map walking towards the station, Aditi read it."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The introductory -ing clause shares its subject with Aditi, so she walks while reading a map. It expresses two simultaneous actions.",
+      "Walked is a past form and leaves the second part without a suitable finite main verb; this is not the intended well-formed sentence.",
+      "The to-infinitive generally introduces a purpose, suggesting reading a map in order to walk towards the station, not explicitly simultaneous action.",
+      "This version makes the map the apparent actor walking towards the station, rather than Aditi."
+    ],
+    "rationale": "A. Correct. The introductory -ing clause shares its subject with Aditi, so she walks while reading a map. It expresses two simultaneous actions.\n\nB. Incorrect. Walked is a past form and leaves the second part without a suitable finite main verb; this is not the intended well-formed sentence.\n\nC. Incorrect. The to-infinitive generally introduces a purpose, suggesting reading a map in order to walk towards the station, not explicitly simultaneous action.\n\nD. Incorrect. This version makes the map the apparent actor walking towards the station, rather than Aditi.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL 2026 Tier-I mock-exclusive English practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original authored language scenario and answer explanation; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-e19",
+    "chapterId": "english-grammar",
+    "topicId": "sentence-improvement",
+    "objective": "Repair a misplaced adverbial phrase that wrongly attaches a location to the object instead of the intended speaker",
+    "difficulty": "medium",
+    "text": "A teacher standing near the door used a microphone to make an announcement. Which sentence clearly places the teacher, not the microphone, near the door?",
+    "options": [
+      "The teacher near the door made an announcement using a microphone.",
+      "The teacher made an announcement using a microphone near the door.",
+      "Near a microphone, the teacher made an announcement about the door.",
+      "The teacher made an announcement about a microphone near the door."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The phrase near the door immediately follows the teacher and clearly identifies the teacher's location. Using a microphone describes the means of announcing.",
+      "The phrase near the door follows microphone and could describe the microphone's location, leaving the teacher's location unclear.",
+      "Near a microphone describes a different location and about the door changes the subject of the announcement.",
+      "This sentence makes a microphone near the door the topic of the announcement, rather than the instrument used by the teacher."
+    ],
+    "rationale": "A. Correct. The phrase near the door immediately follows the teacher and clearly identifies the teacher's location. Using a microphone describes the means of announcing.\n\nB. Incorrect. The phrase near the door follows microphone and could describe the microphone's location, leaving the teacher's location unclear.\n\nC. Incorrect. Near a microphone describes a different location and about the door changes the subject of the announcement.\n\nD. Incorrect. This sentence makes a microphone near the door the topic of the announcement, rather than the instrument used by the teacher.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL 2026 Tier-I mock-exclusive English practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original authored language scenario and answer explanation; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-e20",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Infer the effect of printing a map at two different scales from a passage distinguishing coverage and visible detail",
+    "difficulty": "medium",
+    "text": "A visitor centre provides a large-scale map of a small garden showing individual benches and gates. It also offers a map of the whole district, on the same-sized sheet, showing only major roads and landmarks. Why are the benches omitted from the district map?",
+    "options": [
+      "Because the garden contains no benches",
+      "Because the district map has incorrect boundaries",
+      "Because the visitor centre wants to discourage people from resting",
+      "Because covering a larger area on the same sheet requires leaving out small details"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The garden map explicitly shows individual benches, so the benches exist.",
+      "The passage does not describe the district boundaries as incorrect; it describes the different amount of information displayed.",
+      "The stated difference concerns map coverage and detail, not a policy about resting.",
+      "The district map represents a much larger area on the same sheet, so small features such as benches cannot be shown as clearly. It focuses on major features."
+    ],
+    "rationale": "A. Incorrect. The garden map explicitly shows individual benches, so the benches exist.\n\nB. Incorrect. The passage does not describe the district boundaries as incorrect; it describes the different amount of information displayed.\n\nC. Incorrect. The stated difference concerns map coverage and detail, not a policy about resting.\n\nD. Correct. The district map represents a much larger area on the same sheet, so small features such as benches cannot be shown as clearly. It focuses on major features.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL 2026 Tier-I mock-exclusive English practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original authored language scenario and answer explanation; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-e21",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify obviate as remove the need for a previously required action",
+    "difficulty": "difficult",
+    "text": "The automatic reminder obviates the need for staff to make a separate telephone call. What does obviates mean?",
+    "options": [
+      "Creates",
+      "Delays",
+      "Removes",
+      "Complicates"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Creates means brings something into existence, the opposite of removing a need.",
+      "Delays means postpones an action. The reminder makes the separate call unnecessary, rather than merely postponing it.",
+      "Obviate means remove a need or prevent something from being necessary. The automatic reminder makes the separate call unnecessary.",
+      "Complicates means makes something more difficult, whereas the reminder avoids the need for that additional action."
+    ],
+    "rationale": "A. Incorrect. Creates means brings something into existence, the opposite of removing a need.\n\nB. Incorrect. Delays means postpones an action. The reminder makes the separate call unnecessary, rather than merely postponing it.\n\nC. Correct. Obviate means remove a need or prevent something from being necessary. The automatic reminder makes the separate call unnecessary.\n\nD. Incorrect. Complicates means makes something more difficult, whereas the reminder avoids the need for that additional action.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL 2026 Tier-I mock-exclusive English practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original authored language scenario and answer explanation; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-e22",
+    "chapterId": "english-grammar",
+    "topicId": "sentence-improvement",
+    "objective": "Recognise an it-cleft construction emphasising the actor rather than time place or object",
+    "difficulty": "difficult",
+    "text": "Which cleft sentence specifically emphasises who found the missing key, rather than where or when it was found or what was found?",
+    "options": [
+      "It was in the hallway that Leela found the missing key.",
+      "It was on Monday that Leela found the missing key.",
+      "It was the missing key that Leela found in the hallway.",
+      "It was Leela who found the missing key on Monday."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This cleft puts the hallway in the focus position after it was, so it emphasises the place.",
+      "This cleft puts Monday in the focus position, so it emphasises the time.",
+      "This cleft puts the missing key in the focus position, so it emphasises the object found.",
+      "In an it-cleft, the element placed directly after it was is highlighted. Leela occupies that position, so the sentence emphasises the actor who found the key."
+    ],
+    "rationale": "A. Incorrect. This cleft puts the hallway in the focus position after it was, so it emphasises the place.\n\nB. Incorrect. This cleft puts Monday in the focus position, so it emphasises the time.\n\nC. Incorrect. This cleft puts the missing key in the focus position, so it emphasises the object found.\n\nD. Correct. In an it-cleft, the element placed directly after it was is highlighted. Leela occupies that position, so the sentence emphasises the actor who found the key.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL 2026 Tier-I mock-exclusive English practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original authored language scenario and answer explanation; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-e23",
+    "chapterId": "english-grammar",
+    "topicId": "conditionals",
+    "objective": "Interpret unless with past counterfactual condition when the main clause describes an unreal past result",
+    "difficulty": "difficult",
+    "text": "Which sentence means that without the replacement battery, the clock would have stopped yesterday?",
+    "options": [
+      "The clock would stop yesterday unless the battery is replaced.",
+      "The clock will stop unless the battery is replaced tomorrow.",
+      "The clock stopped unless the battery had been replaced.",
+      "The clock would have stopped yesterday unless the battery had been replaced."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This combines would stop with yesterday and a present-tense condition, so it fails to express the stated unreal past result.",
+      "This is a forward-looking conditional about a future replacement, not an alternative past outcome.",
+      "Stopped presents an actual past action rather than the counterfactual would have stopped required by the stated meaning.",
+      "Unless means if not. The past perfect had been replaced expresses the earlier condition, and would have stopped expresses the unreal past result if that condition had not occurred."
+    ],
+    "rationale": "A. Incorrect. This combines would stop with yesterday and a present-tense condition, so it fails to express the stated unreal past result.\n\nB. Incorrect. This is a forward-looking conditional about a future replacement, not an alternative past outcome.\n\nC. Incorrect. Stopped presents an actual past action rather than the counterfactual would have stopped required by the stated meaning.\n\nD. Correct. Unless means if not. The past perfect had been replaced expresses the earlier condition, and would have stopped expresses the unreal past result if that condition had not occurred.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL 2026 Tier-I mock-exclusive English practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original authored language scenario and answer explanation; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-e24",
+    "chapterId": "english-comprehension",
+    "topicId": "interpretation",
+    "objective": "Infer why a first-person narrator explicitly acknowledges personal bias before describing a disagreement",
+    "difficulty": "difficult",
+    "text": "In a story, the narrator says, 'I had wanted our team to win, so I remember being upset with the referee. Another spectator later told me the decision was fair. I cannot pretend that I watched the match without favouring our side.' What is the narrator acknowledging?",
+    "options": [
+      "Personal loyalty may have influenced the narrator's interpretation of the decision.",
+      "The referee definitely made a wrong decision.",
+      "The narrator was absent from the match.",
+      "The spectator's account is false because it differs from the narrator's."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The narrator admits favouring the team, which could shape how the referee's decision appeared. This acknowledges a possible personal bias.",
+      "The narrator reports feeling upset but does not prove the decision was wrong; another spectator considered it fair.",
+      "The narrator describes watching the match and remembering a feeling, so absence is not supported.",
+      "The two accounts differ, but disagreement alone does not make the other spectator's account false. The narrator admits a personal preference."
+    ],
+    "rationale": "A. Correct. The narrator admits favouring the team, which could shape how the referee's decision appeared. This acknowledges a possible personal bias.\n\nB. Incorrect. The narrator reports feeling upset but does not prove the decision was wrong; another spectator considered it fair.\n\nC. Incorrect. The narrator describes watching the match and remembering a feeling, so absence is not supported.\n\nD. Incorrect. The two accounts differ, but disagreement alone does not make the other spectator's account false. The narrator admits a personal preference.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL 2026 Tier-I mock-exclusive English practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original authored language scenario and answer explanation; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  },
+  {
+    "id": "ssc:cgl-t1-m09-e25",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Use tacit to describe an understanding conveyed without explicit words",
+    "difficulty": "difficult",
+    "text": "Choose the best word: 'Although neither colleague stated the arrangement aloud, both understood that the first to arrive would open the office. They had a ___ agreement.'",
+    "options": [
+      "written",
+      "temporary",
+      "tacit",
+      "public"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Written describes an agreement recorded in writing, but the passage does not say any document was prepared.",
+      "Temporary refers to duration and does not explain that the agreement was understood without being stated.",
+      "Tacit means understood or implied without being openly stated. Both colleagues understood the arrangement even though they did not say it aloud.",
+      "Public means openly available or known to others. Nothing establishes that the agreement was announced outside the two colleagues."
+    ],
+    "rationale": "A. Incorrect. Written describes an agreement recorded in writing, but the passage does not say any document was prepared.\n\nB. Incorrect. Temporary refers to duration and does not explain that the agreement was understood without being stated.\n\nC. Correct. Tacit means understood or implied without being openly stated. Both colleagues understood the arrangement even though they did not say it aloud.\n\nD. Incorrect. Public means openly available or known to others. Nothing establishes that the agreement was announced outside the two colleagues.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL 2026 Tier-I mock-exclusive English practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original authored language scenario and answer explanation; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-09"
+  }
+]
