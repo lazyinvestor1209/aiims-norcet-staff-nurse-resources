@@ -83,6 +83,7 @@ class PackagingTest(unittest.TestCase):
                     self.assertIn(rule + "\n  ! X-Robots-Tag\n", headers)
                 for private in ("source-cache/Chapters/example.md", "study-backup.html",
                                 "master-series", "ssc-data/v2/manifest.json",
+                                "_static/" + "a" * 64 + "/studio.css",
                                 "nursing/hidden/nested/", "ssc/chapters/hidden/private/",
                                 "nursing/hidden/file.html", "unrecognized-path"):
                     self.assertIsNone(public_rule(host + "/" + private), (host, private))
@@ -149,6 +150,12 @@ class PublicIndexPolicyTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "at most 100"):
                 verify_header_config(headers+"".join(
                     f"\n/unreviewed-{i}\n  X-Robots-Tag: noindex\n" for i in range(101)))
+            with self.assertRaisesRegex(ValueError, "Fingerprint cache rule"):
+                verify_header_config(headers.replace("max-age=31536000, immutable", "max-age=0"))
+            with self.assertRaisesRegex(ValueError, "Unexpected header rule"):
+                verify_header_config(headers.replace("/_static/*", "/*/assets/*"))
+            with self.assertRaisesRegex(ValueError, "Unexpected public-index"):
+                verify_header_config(headers.replace("  Cache-Control: public, max-age=31536000, immutable", "  ! X-Robots-Tag"))
             (site/"robots.txt").write_text("Sitemap: https://sarkaripe.pages.dev/sitemap.xml\n")
             with self.assertRaisesRegex(ValueError, "www sitemap"):
                 validate_public_index_policy(site)

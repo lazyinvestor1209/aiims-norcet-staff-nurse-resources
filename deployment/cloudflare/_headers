@@ -173,3 +173,8 @@ https://sarkaripe.pages.dev/ssc/chapters/:chapter/
 
 https://sarkaripe.pages.dev/source-cache/*
   X-Robots-Tag: noindex
+
+# Only final SHA-256-addressed JS and CSS in the generated namespace.
+# Keep original paths, HTML, manifests, learner data and every security header unchanged.
+/_static/*
+  Cache-Control: public, max-age=31536000, immutable
