@@ -6,6 +6,8 @@ import unittest
 from fractions import Fraction
 from unittest.mock import patch
 
+# The production entrypoint configures the shared Nursing template import path.
+import publish
 from bank import bank, indexed_bank, choose, SLOTS, subject_for, SUBJECTS
 from renewable import variant, TOPIC_KEYS
 from priority import TOPICS
