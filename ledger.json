@@ -128,6 +128,33 @@
       "stems": [],
       "topic": "Patient identification"
     },
+    "2026-12-29-cron-test-nursing": {
+      "caption": "\ud83e\ude7a Nursing visual concept | Four components of blood\n\nFive illustrated teaching cards with simple labels and memory cues. Original educational schematics, not exam images or diagnostic illustrations.\n\nEducational source: NIH NHLBI\nhttps://www.nhlbi.nih.gov/sites/default/files/publications/nhlbi-ospeec-your-guide-to-anemia-booklet-release-508.pdf#page=7\n\nFree nursing practice: https://sarkaripe.pages.dev/ (link in bio)\nTelegram: https://t.me/sarkaripenursing\n#NORCET #StaffNurse #NursingConcepts #SarkariPeNursing",
+      "concept_id": "visual-blood-components-v1",
+      "content_generation": {
+        "draft_model": "gemini-3.5-flash-lite",
+        "origin": "gemini-reviewed",
+        "review_model": "gemini-3.1-flash-lite"
+      },
+      "content_mode": "image_concept",
+      "diagram": "blood",
+      "evidence": [
+        {
+          "links": [
+            "https://www.nhlbi.nih.gov/sites/default/files/publications/nhlbi-ospeec-your-guide-to-anemia-booklet-release-508.pdf#page=7"
+          ],
+          "source": "NIH NHLBI"
+        }
+      ],
+      "github_run_id": "52443834305",
+      "image_concept_id": "visual-blood-components-v1",
+      "permalink_verified": false,
+      "questions": [],
+      "status": "reserved",
+      "stems": [],
+      "topic": "Four components of blood",
+      "trigger": "extra_cron_recovery"
+    },
     "manual-carousel-2026-12-29": {
       "caption": "\ud83e\ude7a Nursing visual concept | Layers of the skin\n\nFive illustrated teaching cards with simple labels and memory cues. Original educational schematics, not exam images or diagnostic illustrations.\n\nEducational source: NIH NCI SEER\nhttps://training.seer.cancer.gov/melanoma/anatomy/layers.html\n\nFree nursing practice: https://sarkaripe.pages.dev/ (link in bio)\nTelegram: https://t.me/sarkaripenursing\n#NORCET #StaffNurse #NursingConcepts #SarkariPeNursing",
       "concept_id": "visual-skin-layers-v1",
