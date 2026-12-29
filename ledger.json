@@ -128,6 +128,33 @@
       "stems": [],
       "topic": "Patient identification"
     },
+    "manual-carousel-2026-12-29": {
+      "caption": "\ud83e\ude7a Nursing visual concept | Layers of the skin\n\nFive illustrated teaching cards with simple labels and memory cues. Original educational schematics, not exam images or diagnostic illustrations.\n\nEducational source: NIH NCI SEER\nhttps://training.seer.cancer.gov/melanoma/anatomy/layers.html\n\nFree nursing practice: https://sarkaripe.pages.dev/ (link in bio)\nTelegram: https://t.me/sarkaripenursing\n#NORCET #StaffNurse #NursingConcepts #SarkariPeNursing",
+      "concept_id": "visual-skin-layers-v1",
+      "content_generation": {
+        "draft_model": "gemini-3.5-flash-lite",
+        "origin": "gemini-reviewed",
+        "review_model": "gemini-3.1-flash-lite"
+      },
+      "content_mode": "image_concept",
+      "diagram": "skin",
+      "evidence": [
+        {
+          "links": [
+            "https://training.seer.cancer.gov/melanoma/anatomy/layers.html"
+          ],
+          "source": "NIH NCI SEER"
+        }
+      ],
+      "image_concept_id": "visual-skin-layers-v1",
+      "manual_date": "2026-12-29",
+      "manual_once": true,
+      "permalink_verified": false,
+      "questions": [],
+      "status": "reserved",
+      "stems": [],
+      "topic": "Layers of the skin"
+    },
     "reel-2026-12-28-20": {
       "asset_sha256": {
         "cover.jpg": "5890b58406a13e91affb2cce16ec69033d9ab9edab6c6086b1eab3236f68858f",
