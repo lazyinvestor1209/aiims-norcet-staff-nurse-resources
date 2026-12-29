@@ -6,6 +6,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 from seo import add_seo_metadata
+from trust import apply_trust_footers
 
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
@@ -96,6 +97,7 @@ def main():
         stage = Path(temp) / "public"
         stage.mkdir()
         count, size = package(SITE, stage, commit)
+        apply_trust_footers(stage)
         add_seo_metadata(stage)
         size = sum(p.stat().st_size for p in stage.rglob("*") if p.is_file())
         if OUTPUT.is_symlink() or (OUTPUT.exists() and not OUTPUT.is_dir()):

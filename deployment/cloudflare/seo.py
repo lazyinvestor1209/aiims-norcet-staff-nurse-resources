@@ -20,6 +20,7 @@ HUBS = {
         "Prepare for NORCET and Staff Nurse exams with free chapter-wise nursing revision, MCQs, mock tests, previous-year practice and answer explanations."),
 }
 DESCRIPTIONS = {
+    "/disclaimer": "Read SarkariPe's independent exam preparation disclaimer, limitations of practice material, official exam verification guidance and correction process.",
     "/about": "Learn about SarkariPe, an independent study platform offering free NORCET, Staff Nurse and SSC preparation, practice questions and revision tools.",
     "/editorial": "Read how SarkariPe labels original and previous-year practice, checks educational sources, handles clinical information and welcomes corrections.",
     "/privacy": "Understand how SarkariPe stores study progress on your device, handles contact requests, uses hosting services and describes your privacy choices.",

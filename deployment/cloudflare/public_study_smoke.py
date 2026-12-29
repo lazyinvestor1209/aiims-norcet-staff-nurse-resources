@@ -22,6 +22,8 @@ def check_page(page, width, route, canonical):
     assert page.locator("h1").count() == 1, route
     assert page.locator("link[rel=canonical]").get_attribute("href") == canonical, route
     assert page.locator("meta[name=robots][content*=noindex]").count() == 0, route
+    assert page.locator('footer a[href="/disclaimer"]').count() == 1, route
+    assert "Verify exam details on official government websites." in page.locator("footer").inner_text(), route
     dims = page.evaluate("""() => ({
       actual: document.documentElement.clientWidth,
       width: document.documentElement.scrollWidth,
@@ -63,7 +65,7 @@ def main():
     # Verify existing native Nursing and legal pages along with every new SSC route.
     routes = ss + [url for url in locs if url.startswith(ORIGIN+"/nursing/")
                    or urlsplit(url).path in ("/norcet/mock-tests/", "/study-directory", "/about",
-                                             "/contact", "/editorial", "/privacy", "/terms")]
+                                             "/contact", "/editorial", "/privacy", "/terms", "/disclaimer")]
     headers = (ROOT/"_headers").read_text()
     assert "/*\n" in headers and "X-Robots-Tag: noindex" in headers
     for url in ss:
@@ -75,7 +77,7 @@ def main():
         base = "http://127.0.0.1:" + str(server.server_port)
         with sync_playwright() as playwright:
             browser = playwright.chromium.launch()
-            for width in (320, 390, 1440):
+            for width in (320, 360, 390, 1440):
                 context = browser.new_context(viewport={"width": width, "height": 900}, java_script_enabled=False)
                 # Keep the offline candidate test independent of external tracking, fonts and media.
                 context.route("**/*", lambda route: route.continue_() if route.request.url.startswith(base)
@@ -109,7 +111,7 @@ def main():
     finally:
         server.shutdown()
         server.server_close()
-    print(f"Native public study pages and policies: {len(routes)} routes at 320, 390 and 1440px; metadata, grid, focus and examples passed.")
+    print(f"Native public study pages and policies: {len(routes)} routes at 320, 360, 390 and 1440px; metadata, grid, focus and examples passed.")
 
 
 if __name__ == "__main__":
