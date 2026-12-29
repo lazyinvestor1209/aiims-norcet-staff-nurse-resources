@@ -24,7 +24,7 @@
  function frame(){
   document.getElementById('exam-brand-context').textContent=selected?selected.name.toUpperCase():'EXAMS';
   document.getElementById('exam-brand-home').href=E.href(id);
-  document.title=(view==='home'?(selected?selected.name+' preparation':'SarkariPe Exams'):labels[view]+' · '+(selected?selected.name:'All exams'))+' | SarkariPe';
+  document.title=id==='all'&&view==='home'?'SarkariPe Exams | Free Government Exam Practice':(view==='home'?(selected?selected.name+' preparation':'SarkariPe Exams'):labels[view]+' · '+(selected?selected.name:'All exams'))+' | SarkariPe';
   routeTitle.textContent=labels[view]||'Home';
   const wide=matchMedia('(min-width:701px)'),navLink=key=>{const a=link('',E.href(id,key));a.title=labels[key];if(view===key)a.setAttribute('aria-current','page');a.append(icon(key),n('span',labels[key]));return a};
   const drawNav=()=>{
