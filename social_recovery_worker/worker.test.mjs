@@ -4,12 +4,12 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import worker,{RecoveryCoordinator,runRecovery} from "./worker.mjs";
 import {GitHub} from "./github.mjs";
-import {dueSlots,ROUTES,REPO,REPO_ID,OWNER,OWNER_ID} from "./registry.mjs";
+import {dueSlots,ROUTES,REPO,REPO_ID,OWNER,OWNER_ID,ASSET_IDS} from "./registry.mjs";
 import {slotStatus} from "./ledger.mjs";
 
 const BASE="https://api.github.com/repos/"+REPO;
 const DAY="2031-05-02";
-const at=(hour,minute=10)=>Date.parse(DAY+"T"+String(hour).padStart(2,"0")+":"+String(minute).padStart(2,"0")+":00Z")-330*60_000;
+const at=(hour,minute=10)=>Date.parse(DAY+"T"+String(hour).padStart(2,"0")+":00:00Z")+(minute-330)*60_000;
 const main="a".repeat(40),state="b".repeat(40);
 const media=(kind="p")=>({status:"published",media_id:"12345",permalink_verified:true,permalink:"https://www.instagram.com/"+kind+"/Example/"});
 const person={login:OWNER,id:OWNER_ID};
@@ -33,8 +33,8 @@ class MemoryStorage {
   }
 }
 function fake(slot) {
-  const ctx={slot,posts:[],reads:[],comments:[],runs:{},vars:{IG_USER_ID:"10",IG_PUBLISH_ENABLED:"true",
-    IG_REEL_PUBLISH_ENABLED:"true",EXAMS_IG_USER_ID:"20",EXAMS_IG_PUBLISH_ENABLED:"true",EXAMS_IG_TOKEN_SOURCE:"dedicated"},
+  const ctx={slot,posts:[],reads:[],comments:[],runs:{},vars:{IG_USER_ID:ASSET_IDS.nursing,IG_PUBLISH_ENABLED:"true",
+    IG_REEL_PUBLISH_ENABLED:"true",EXAMS_IG_USER_ID:ASSET_IDS.exams,EXAMS_IG_PUBLISH_ENABLED:"true",EXAMS_IG_TOKEN_SOURCE:"dedicated"},
     ledger:ledgerFor(slot.route.account),repo:{id:REPO_ID,full_name:REPO,owner:person,default_branch:"main",archived:false,fork:false,disabled:false},
     owner:person,mainCount:0,issueLocked:true,drift:false,pinMismatch:false,failPost:false,failReadback:false,
     jobs:{total_count:1,jobs:[{name:"publish",status:"completed",conclusion:"skipped"}]},commentStamp:null,commentTruncated:false,workflowReads:0};
@@ -57,7 +57,7 @@ function fake(slot) {
       return ctx.failPost?json({},500):json(c,201);
     }
     assert.equal(init.method,"GET");ctx.reads.push(path);
-    if(path==="/user")return json(ctx.owner);
+    if(path==="/user")return ctx.userStatus?json({},ctx.userStatus):json(ctx.owner);
     const repoPath="/repos/"+REPO;
     if(path===repoPath)return json(ctx.repo);
     const tail=path.slice(repoPath.length);
@@ -85,7 +85,7 @@ function fake(slot) {
     if(tail.startsWith("/actions/workflows/")) {
       const parts=tail.split("/");const route=routeByWorkflow(parts[3]);assert.ok(route);
       if(parts[4]==="runs"){
-        const runs=ctx.runs[route.id]??[];
+        const runs=ctx.runsAfterClaim&&ctx.mainCount>=3?(ctx.runsAfterClaim[route.id]??ctx.runs[route.id]??[]):(ctx.runs[route.id]??[]);
         return json({total_count:ctx.truncated?101:runs.length,workflow_runs:runs});
       }
       ctx.workflowReads++;
@@ -114,7 +114,9 @@ test("the exact ten nominal slots; time boundaries in IST",()=>{
   for(const r of ROUTES)for(const h of r.hours) {
     const s=due(r.id,h);assert.ok(s);assert.equal(s.command,r.prefix+" "+DAY+" "+String(h).padStart(2,"0"));
     assert.ok(!dueSlots(at(h,9)).some(x=>x.recoveryKey===s.recoveryKey));
-    assert.ok(!dueSlots(at(h,18)).some(x=>x.recoveryKey===s.recoveryKey));
+    const last=s.publishWindow===45?27:62;
+    assert.ok(dueSlots(at(h,last)).some(x=>x.recoveryKey===s.recoveryKey));
+    assert.ok(!dueSlots(at(h,last)+1).some(x=>x.recoveryKey===s.recoveryKey));
     assert.ok(dueSlots(at(h,15)).some(x=>x.recoveryKey===s.recoveryKey));
   }
   assert.deepEqual(dueSlots(at(5)),[]);
@@ -185,6 +187,7 @@ test("missing owner, disabled, changed workflow, locked issue and pause all fail
     [c=>c.issueLocked=false,"locked-issue-unavailable"],
     [c=>c.vars.EXAMS_IG_PUBLISH_ENABLED="false","publisher-paused-or-unconfigured"],
     [c=>delete c.vars.EXAMS_IG_USER_ID,"publisher-paused-or-unconfigured"],
+    [c=>c.vars.EXAMS_IG_USER_ID=ASSET_IDS.nursing,"publisher-paused-or-unconfigured"],
     [c=>c.truncated=true,"workflow-history-incomplete"],
   ]){const ctx=fake(s);change(ctx);assert.equal((await run(s,ctx)).status,wanted);assert.equal(ctx.posts.length,0);}
 });
@@ -208,7 +211,7 @@ test("skipped primary publish job or terminal failed primary with clean ledger a
     const ns=due(id,h),nc=fake(ns);nc.runs[ns.route.id]=[workflowRun(nc,ns.route,"completed","success")];
     assert.equal((await run(ns,nc)).status,"recovery-comment-confirmed");
     assert.equal(nc.posts.length,1);assert.ok(nc.reads.length+nc.posts.length<=48);
-    assert.equal(nc.reads.filter(p=>p.includes("/contents/")&&!p.endsWith("ledger.json")&&!p.endsWith("publisher.py")).length,4,"pins read once across two account routes");
+    assert.equal(nc.reads.filter(p=>p.includes("/contents/")&&!p.endsWith("ledger.json")&&!p.endsWith("publisher.py")).length,5,"workflow/gate and one identity-path pin read once across two account routes");
   }
 });
 test("previous recovery or edited owner comment prevents another comment",async()=>{
@@ -256,4 +259,98 @@ test("out-of-window or future POST creation timestamp stays uncertain and never 
     assert.equal((await storage.get("claim")).status,"uncertain");
     assert.equal((await run(s,ctx,{storage})).status,"already-claimed");assert.equal(ctx.posts.length,1);
   }
+});
+
+test("late active primary defers, then clean terminal failure recovers at +20/+45; late success wins",async()=>{
+  for(const [id,h,later] of [["nursing-carousel",6,20],["exams",10,45]]){
+    const s=due(id,h),ctx=fake(s),storage=new MemoryStorage();
+    ctx.runs[id]=[workflowRun(ctx,s.route,"in_progress")];
+    assert.equal((await run(s,ctx,{storage,clock:()=>at(h,10)})).status,"publisher-active");
+    assert.equal((await run(s,ctx,{storage,clock:()=>at(h,15)})).status,"publisher-active");
+    assert.equal(await storage.get("claim"),undefined);
+    ctx.runs[id]=[workflowRun(ctx,s.route,"completed","failure")];
+    ctx.commentStamp=new Date(at(h,later)).toISOString();
+    assert.equal((await run(s,ctx,{storage,clock:()=>at(h,later)})).status,"recovery-comment-confirmed");
+    assert.equal(ctx.posts.length,1);
+  }
+  const s=due("nursing-carousel",6),ctx=fake(s),storage=new MemoryStorage();
+  ctx.runs[s.route.id]=[workflowRun(ctx,s.route,"in_progress")];
+  assert.equal((await run(s,ctx,{storage,clock:()=>at(6,15)})).status,"publisher-active");
+  ctx.ledger.slots[s.nominalKey]=publishEntry(s.route,s);
+  ctx.runs[s.route.id]=[workflowRun(ctx,s.route,"completed","success")];
+  assert.equal((await run(s,ctx,{storage,clock:()=>at(6,20)})).status,"already-published");
+  assert.equal(ctx.posts.length,0);
+});
+test("a provable stopped-before-post can reclaim only on a later tick after fresh refs and checks",async()=>{
+  const s=due("exams",10),ctx=fake(s),storage=new MemoryStorage();ctx.drift=true;
+  assert.equal((await run(s,ctx,{storage,clock:()=>at(10,10)})).status,"state-changed");
+  const first=await storage.get("claim");
+  assert.equal(first.status,"stopped-before-post");assert.equal(first.attempt,1);assert.equal(ctx.posts.length,0);
+  ctx.drift=false;
+  assert.equal((await run(s,ctx,{storage,clock:()=>at(10,10)})).status,"already-claimed");
+  ctx.commentStamp=new Date(at(10,20)).toISOString();
+  const out=await Promise.all([run(s,ctx,{storage,clock:()=>at(10,20)}),run(s,ctx,{storage,clock:()=>at(10,20)})]);
+  assert.ok(out.some(x=>x.status==="recovery-comment-confirmed"));assert.equal(ctx.posts.length,1);
+  assert.equal((await storage.get("claim")).attempt,2);
+});
+test("primary appears after claim; next tick accepts verified publication instead of sending",async()=>{
+  const s=due("nursing-carousel",13),ctx=fake(s),storage=new MemoryStorage();
+  ctx.runsAfterClaim={[s.route.id]:[workflowRun(ctx,s.route,"queued")]};
+  assert.equal((await run(s,ctx,{storage,clock:()=>at(13,10)})).status,"publisher-active");
+  assert.equal((await storage.get("claim")).status,"stopped-before-post");
+  ctx.ledger.slots[s.nominalKey]=publishEntry(s.route,s);
+  assert.equal((await run(s,ctx,{storage,clock:()=>at(13,20)})).status,"already-published");
+  assert.equal(ctx.posts.length,0);
+});
+test("durable sending/uncertain/sent, malformed or exhausted claims never reclaim; pre-POST retry still checks exact comment",async()=>{
+  const s=due("exams",10),stamp=new Date(at(10,10)).toISOString();
+  for(const prior of [
+    {key:s.recoveryKey,status:"sending",attempt:1,at:stamp},
+    {key:s.recoveryKey,status:"uncertain",attempt:1,at:stamp},
+    {key:s.recoveryKey,status:"sent",attempt:1,at:stamp},
+    {key:s.recoveryKey,status:"stopped-before-post",attempt:12,at:stamp},
+    {key:s.recoveryKey,status:"stopped-before-post",attempt:0,at:stamp},
+    {key:"wrong",status:"stopped-before-post",attempt:1,at:stamp}
+  ]){
+    const ctx=fake(s),storage=new MemoryStorage();await storage.put("claim",prior);
+    assert.equal((await run(s,ctx,{storage,clock:()=>at(10,30)})).status,"already-claimed");
+    assert.equal(ctx.posts.length,0);
+  }
+  const ctx=fake(s),storage=new MemoryStorage();
+  await storage.put("claim",{key:s.recoveryKey,status:"stopped-before-post",at:stamp});
+  ctx.comments.push({id:4,body:s.command,user:person,author_association:"OWNER",created_at:stamp,updated_at:stamp});
+  assert.equal((await run(s,ctx,{storage,clock:()=>at(10,30)})).status,"owner-recovery-already-requested");
+  assert.equal(ctx.posts.length,0);
+});
+test("expired/missing token and permission/rate errors expose only fixed reasons; later valid token still eligible",async()=>{
+  const s=due("exams",10);
+  for(const [status,reason] of [[401,"github-token-invalid-or-expired"],[403,"github-permission-or-rate-limit"],[429,"github-rate-limited"]]){
+    const ctx=fake(s),storage=new MemoryStorage();ctx.userStatus=status;
+    assert.deepEqual(await run(s,ctx,{storage}),{route:s.route.id,slot:s.nominalKey,status:reason});
+    assert.equal(await storage.get("claim"),undefined);assert.equal(ctx.posts.length,0);
+    ctx.userStatus=null;ctx.commentStamp=new Date(at(10,20)).toISOString();
+    assert.equal((await run(s,ctx,{storage,clock:()=>at(10,20)})).status,"recovery-comment-confirmed");
+  }
+  assert.throws(()=>new GitHub(""),e=>e.code==="token-not-configured");
+  const n=due("nursing-carousel",13),nc=fake(n);
+  nc.vars.IG_USER_ID=ASSET_IDS.exams;
+  assert.equal((await run(n,nc)).status,"publisher-paused-or-unconfigured");
+  assert.equal(nc.posts.length,0);
+});
+test("real Cron handles +60 across next IST hour; outside wall-clock cutoff does not delegate",async()=>{
+  const originalFetch=globalThis.fetch,originalNow=Date.now;
+  const s=due("exams",10),ctx=fake(s); Date.now=()=>at(10,60);
+  globalThis.fetch=ctx.fetch;const objects=new Map();
+  try{
+    const env={GH_RECOVERY_TOKEN:"test-only-owner-token",RECOVERY_COORDINATOR:{
+      idFromName:key=>key,get:key=>({fetch:(url,init)=>{
+        if(!objects.has(key))objects.set(key,new RecoveryCoordinator({storage:new MemoryStorage()},env));
+        return objects.get(key).fetch(new Request(url,init));
+      }})}};
+    const out=await worker.scheduled({cron:"*/5 * * * *",scheduledTime:at(10,60)},env);
+    assert.deepEqual(out,[{route:s.route.id,slot:s.nominalKey,status:"audit-would-recover"}]);
+    Date.now=()=>at(10,62)+1;
+    assert.deepEqual(await worker.scheduled({cron:"*/5 * * * *",scheduledTime:at(10,60)},env),[]);
+    assert.equal(ctx.posts.length,0);
+  }finally{Date.now=originalNow;globalThis.fetch=originalFetch;}
 });

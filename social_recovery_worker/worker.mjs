@@ -1,4 +1,4 @@
-import {dueSlots,isDue,FIRST_MINUTE,LAST_MINUTE} from "./registry.mjs";
+import {dueSlots,isDue} from "./registry.mjs";
 import {GitHub,Closed} from "./github.mjs";
 import {slotStatus} from "./ledger.mjs";
 
@@ -18,29 +18,45 @@ async function snapshot(github,slot,clock,prior=null) {
     github.assertNoPrimary(slot,main,clock(),prior?.ids??null)]);
   return {main,state,ids};
 }
+// Durable "sending" is intentionally never reclaimed: a crash can occur at
+// any point after the first write. Only the explicit catch path before POST
+// can write stopped-before-post. A later tick may recheck that proof.
+const MAX_PREPOST_CLAIMS=12;
+const PREPOST_COOLDOWN=60_000;
+function nextAttempt(prior,slot,now) {
+  if(prior===undefined)return 1;
+  if(!prior || prior.key!==slot.recoveryKey || prior.status!=="stopped-before-post")return 0;
+  const at=Date.parse(prior.at),attempt=prior.attempt===undefined?1:prior.attempt;
+  if(!Number.isFinite(at)||now-at<PREPOST_COOLDOWN||
+     !Number.isSafeInteger(attempt)||attempt<1||attempt>=MAX_PREPOST_CLAIMS)return 0;
+  return attempt+1;
+}
 async function claim(storage,slot,clock) {
-  const ok=await storage.transaction(async txn => {
-    if(await txn.get("claim"))return false;
-    await txn.put("claim",{key:slot.recoveryKey,status:"sending",at:new Date(clock()).toISOString()});
-    return true;
+  const attempt=await storage.transaction(async txn => {
+    const now=clock();
+    if(!isDue(slot,now))return 0;
+    const number=nextAttempt(await txn.get("claim"),slot,now);
+    if(!number)return 0;
+    await txn.put("claim",{key:slot.recoveryKey,status:"sending",attempt:number,at:new Date(now).toISOString()});
+    return number;
   });
-  if(ok)await storage.sync();
-  return ok;
+  if(attempt)await storage.sync();
+  return attempt;
 }
 
 export async function runRecovery({slot,github,storage,clock=Date.now,armed=false}) {
-  let claimed=false,postAttempted=false;
+  let attempt=0,postAttempted=false;
   try {
     if(!isDue(slot,clock()))return result(slot,"outside-fallback-window");
-    if(armed&&await storage.get("claim"))return result(slot,"already-claimed");
+    if(armed&&!nextAttempt(await storage.get("claim"),slot,clock()))return result(slot,"already-claimed");
     const first=await snapshot(github,slot,clock);
     if(!armed)return result(slot,"audit-would-recover");
     // Re-read independent live state before taking an atomic, durable claim.
     const second=await snapshot(github,slot,clock,first);
     if(first.main!==second.main||first.state!==second.state)throw new Closed("state-changed");
     if(!isDue(slot,clock()))throw new Closed("outside-fallback-window");
-    if(!await claim(storage,slot,clock))return result(slot,"already-claimed");
-    claimed=true;
+    attempt=await claim(storage,slot,clock);
+    if(!attempt)return result(slot,isDue(slot,clock())?"already-claimed":"outside-fallback-window");
     // Last readback checks mutable opt-in/pause, issue and comment state plus
     // both refs, immediately before sending the single exact recovery command.
     await github.identity();
@@ -51,19 +67,19 @@ export async function runRecovery({slot,github,storage,clock=Date.now,armed=fals
     if(!isDue(slot,clock()))throw new Closed("outside-fallback-window");
     postAttempted=true;
     const commentId=await github.postRecovery(slot,clock);
-    await storage.put("claim",{key:slot.recoveryKey,status:"sent",commentId,at:new Date(clock()).toISOString()});
+    await storage.put("claim",{key:slot.recoveryKey,status:"sent",attempt,commentId,at:new Date(clock()).toISOString()});
     await storage.sync();
     return result(slot,"recovery-comment-confirmed",{commentId});
   } catch(error) {
     const code=stopped(error);
     // A transport/response/writeback error after POST is not proof of absence.
     // The durable claim remains occupied forever for this slot.
-    if(claimed) {
+    if(attempt) {
       try {
         await storage.put("claim",{key:slot.recoveryKey,status:postAttempted?"uncertain":"stopped-before-post",
-          reason:code,at:new Date(clock()).toISOString()});
+          reason:code,attempt,at:new Date(clock()).toISOString()});
         await storage.sync();
-      } catch { /* original durable claim remains authoritative; never retry */ }
+      } catch { /* original sending claim remains authoritative; never retry */ }
     }
     return result(slot,postAttempted?"comment-outcome-unknown":code);
   }

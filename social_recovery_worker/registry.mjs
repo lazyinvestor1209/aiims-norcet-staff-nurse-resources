@@ -5,7 +5,11 @@ export const REPO_ID = 1471139370;
 export const OWNER = "lazyinvestor1209";
 export const OWNER_ID = 360935507;
 export const FIRST_MINUTE = 10;
-export const LAST_MINUTE = 17;
+// Last five-minute ticks +25/+60, with at most two minutes of wall-clock grace.
+// The existing publisher still needs time for its gate and generation (15/20 min job limits).
+export const LAST_MINUTE_SHORT = 27;
+export const LAST_MINUTE_LONG = 62;
+export const ASSET_IDS = Object.freeze({nursing:"17841425951616122",exams:"17841476010893269"});
 const make = (id, account, issue, prefix, branch, kind, hours, workflow, workflowSha, gate, gateSha) =>
   Object.freeze({id, account, issue, prefix, branch, kind, hours:Object.freeze(hours), workflow, workflowSha, gate, gateSha});
 export const ROUTES = Object.freeze([
@@ -22,20 +26,27 @@ export const ROUTES = Object.freeze([
 const SHA = /^[a-f0-9]{40}$/;
 export function dueSlots(now) {
   if (!Number.isFinite(now)) return [];
-  const shifted = new Date(now + 330*60_000);
-  const day = shifted.toISOString().slice(0,10);
-  const hour = shifted.getUTCHours();
-  const nominal = Date.parse(day+"T"+String(hour).padStart(2,"0")+":00:00Z")-330*60_000;
-  const elapsed = (now-nominal)/60_000;
-  if (elapsed < FIRST_MINUTE || elapsed > LAST_MINUTE) return [];
-  return ROUTES.filter(r => r.hours.includes(hour)).map(r => {
-    const hh = String(hour).padStart(2,"0");
-    const nominalKey = r.account === "exams" ? day+"-"+hh+"00" :
-      (r.kind === "reel" ? "reel-" : "")+day+"-"+hh;
-    const recoveryKey = REPO_ID+":"+r.id+":"+nominalKey;
-    return {route:r, day, hour, nominal, nominalKey, recoveryKey,
-      cutoff:nominal+LAST_MINUTE*60_000, publishWindow:r.account==="nursing" && [6,7].includes(hour)?45:90,
-      command:r.prefix+" "+day+" "+hh};
+  const istOffset = 330*60_000;
+  const currentHour = Math.floor((now+istOffset)/3_600_000)*3_600_000-istOffset;
+  // A long slot's +60 tick is in the next clock hour; keep the previous
+  // nominal hour explicitly rather than silently dropping that recovery.
+  return [currentHour,currentHour-3_600_000].flatMap(nominal => {
+    const shifted = new Date(nominal+istOffset);
+    const day = shifted.toISOString().slice(0,10);
+    const hour = shifted.getUTCHours();
+    const elapsed = (now-nominal)/60_000;
+    return ROUTES.filter(r => r.hours.includes(hour)).flatMap(r => {
+      const publishWindow=r.account==="nursing" && [6,7].includes(hour)?45:90;
+      const latest=publishWindow===45?LAST_MINUTE_SHORT:LAST_MINUTE_LONG;
+      if(elapsed<FIRST_MINUTE || elapsed>latest)return [];
+      const hh=String(hour).padStart(2,"0");
+      const nominalKey=r.account==="exams"?day+"-"+hh+"00":
+        (r.kind==="reel"?"reel-":"")+day+"-"+hh;
+      const recoveryKey=REPO_ID+":"+r.id+":"+nominalKey;
+      return [{route:r,day,hour,nominal,nominalKey,recoveryKey,
+        cutoff:nominal+latest*60_000,publishWindow,
+        command:r.prefix+" "+day+" "+hh}];
+    });
   });
 }
 export function isDue(slot,now) {
