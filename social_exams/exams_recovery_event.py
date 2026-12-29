@@ -69,7 +69,13 @@ def event_mode(now,environ=None,initial=True):
         return validate(json.load(fh),now,env,initial)
 
 if __name__=="__main__":
-    mode,_,_=event_mode(dt.datetime.now(TZ))
+    import sys
+    sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"social_carousel"))
+    from manual_publish_event import manual_event,verify_live_manual
+    now=dt.datetime.now(TZ)
+    manual=manual_event("exams",now)
+    if manual:verify_live_manual(manual)
+    mode="manual" if manual else event_mode(now)[0]
     # Fixed enum only. Never pass the body, timestamp or user fields to shell.
     with Path(os.environ["GITHUB_OUTPUT"]).open("a",encoding="utf-8") as fh:
         fh.write("mode="+mode+"\n")
