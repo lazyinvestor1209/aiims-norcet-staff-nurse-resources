@@ -1,0 +1,20 @@
+name = "sarkaripe-recovery-watchdog"
+main = "worker.mjs"
+compatibility_date = "2026-01-01"
+workers_dev = false
+preview_urls = false
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[[durable_objects.bindings]]
+name = "RECOVERY_COORDINATOR"
+class_name = "RecoveryCoordinator"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["RecoveryCoordinator"]
+
+[observability]
+enabled = true
+head_sampling_rate = 1
