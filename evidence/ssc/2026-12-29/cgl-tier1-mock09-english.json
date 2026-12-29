@@ -355,23 +355,23 @@
     "id": "ssc:cgl-t1-m09-e12",
     "chapterId": "english-grammar",
     "topicId": "reported-speech",
-    "objective": "Backshift will to would in a future event reported from a past viewpoint",
+    "objective": "Report an explicit invitation using invited plus object plus positive to-infinitive",
     "difficulty": "medium",
-    "text": "On Monday, Tara said, 'I will leave on Tuesday.' On Wednesday, report her Monday statement using the standard backshift while preserving the date.",
+    "text": "Kiran said to Rohan, 'Would you like to join us for dinner?' Kiran was inviting Rohan. Choose the indirect report that preserves the invitation.",
     "options": [
-      "Tara said that she had left on Monday.",
-      "Tara said that she will leave on Tuesday.",
-      "Tara says she left on Tuesday.",
-      "Tara said that she would leave on Tuesday."
+      "Kiran ordered Rohan to join them for dinner.",
+      "Kiran promised Rohan that she would join him for dinner.",
+      "Kiran advised Rohan not to join them for dinner.",
+      "Kiran invited Rohan to join them for dinner."
     ],
     "answer": 3,
     "optionRationales": [
-      "Had left changes a planned future action into an already completed earlier action and also changes the day.",
-      "Will could be retained in other contexts when a future statement remains current, but the question explicitly asks for conventional backshift after the original planned date.",
-      "Says changes the reporting time to the present and left presents an actual departure rather than the stated plan.",
-      "With said as the past reporting verb, will normally becomes would in backshifted indirect speech. The named weekday Tuesday is retained."
+      "Ordered changes a friendly invitation into a command, which is not the original purpose of Kiran's words.",
+      "Promised changes the speaker's action into a personal commitment; Kiran is asking Rohan to join the group.",
+      "Advised not to reverses the meaning by discouraging Rohan from attending instead of welcoming him.",
+      "Invited + person + to-infinitive reports an invitation. Invited Rohan to join them for dinner preserves the meaning, with us changing to them in the reporter's perspective."
     ],
-    "rationale": "A. Incorrect. Had left changes a planned future action into an already completed earlier action and also changes the day.\n\nB. Incorrect. Will could be retained in other contexts when a future statement remains current, but the question explicitly asks for conventional backshift after the original planned date.\n\nC. Incorrect. Says changes the reporting time to the present and left presents an actual departure rather than the stated plan.\n\nD. Correct. With said as the past reporting verb, will normally becomes would in backshifted indirect speech. The named weekday Tuesday is retained.",
+    "rationale": "A. Incorrect. Ordered changes a friendly invitation into a command, which is not the original purpose of Kiran's words.\n\nB. Incorrect. Promised changes the speaker's action into a personal commitment; Kiran is asking Rohan to join the group.\n\nC. Incorrect. Advised not to reverses the meaning by discouraging Rohan from attending instead of welcoming him.\n\nD. Correct. Invited + person + to-infinitive reports an invitation. Invited Rohan to join them for dinner preserves the meaning, with us changing to them in the reporter's perspective.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -579,7 +579,7 @@
     "id": "ssc:cgl-t1-m09-e19",
     "chapterId": "english-grammar",
     "topicId": "sentence-improvement",
-    "objective": "Repair a misplaced adverbial phrase that wrongly attaches a location to the object instead of the intended speaker",
+    "objective": "Repair a misplaced prepositional location phrase so it clearly modifies the intended speaker",
     "difficulty": "medium",
     "text": "A teacher standing near the door used a microphone to make an announcement. Which sentence clearly places the teacher, not the microphone, near the door?",
     "options": [
@@ -773,7 +773,7 @@
     "topicId": "cloze-test",
     "objective": "Use tacit to describe an understanding conveyed without explicit words",
     "difficulty": "difficult",
-    "text": "Choose the best word: 'Although neither colleague stated the arrangement aloud, both understood that the first to arrive would open the office. They had a ___ agreement.'",
+    "text": "Choose the best word: 'Neither colleague spoke nor wrote the arrangement, but both understood that the first to arrive would open the office. They had a ___ agreement.'",
     "options": [
       "written",
       "temporary",
@@ -782,12 +782,12 @@
     ],
     "answer": 2,
     "optionRationales": [
-      "Written describes an agreement recorded in writing, but the passage does not say any document was prepared.",
-      "Temporary refers to duration and does not explain that the agreement was understood without being stated.",
-      "Tacit means understood or implied without being openly stated. Both colleagues understood the arrangement even though they did not say it aloud.",
-      "Public means openly available or known to others. Nothing establishes that the agreement was announced outside the two colleagues."
+      "Written describes an agreement recorded in writing, but the passage explicitly states neither colleague wrote the arrangement.",
+      "Temporary refers to the duration of an agreement; it does not explain that the understanding was neither spoken nor written.",
+      "Tacit means understood or implied without being openly expressed. Both colleagues understood the arrangement although neither spoke nor wrote it.",
+      "Public means openly available or known to others. Nothing establishes that the arrangement was announced beyond the two colleagues."
     ],
-    "rationale": "A. Incorrect. Written describes an agreement recorded in writing, but the passage does not say any document was prepared.\n\nB. Incorrect. Temporary refers to duration and does not explain that the agreement was understood without being stated.\n\nC. Correct. Tacit means understood or implied without being openly stated. Both colleagues understood the arrangement even though they did not say it aloud.\n\nD. Incorrect. Public means openly available or known to others. Nothing establishes that the agreement was announced outside the two colleagues.",
+    "rationale": "A. Incorrect. Written describes an agreement recorded in writing, but the passage explicitly states neither colleague wrote the arrangement.\n\nB. Incorrect. Temporary refers to the duration of an agreement; it does not explain that the understanding was neither spoken nor written.\n\nC. Correct. Tacit means understood or implied without being openly expressed. Both colleagues understood the arrangement although neither spoke nor wrote it.\n\nD. Incorrect. Public means openly available or known to others. Nothing establishes that the arrangement was announced beyond the two colleagues.",
     "reviewed": false,
     "source": {
       "kind": "original",
