@@ -1,0 +1,20 @@
+{
+  "status": "author-verified evidence only; independent peer review pending",
+  "comparison": "1910 exact prospective catalog + CHSL M05 GA candidate25 exact cb80be4bccf93c6f0cf984adb820048263de7a88; no normalized ID/text/objective/rationale duplicate. All prior reasoning topics scanned for semantic overlap; exact peer gate required.",
+  "source": "Official CHSL 2026 §13.10.2 p21 previously verified",
+  "count": 25,
+  "difficulty": [
+    10,
+    10,
+    5
+  ],
+  "keys": [
+    7,
+    6,
+    6,
+    6
+  ],
+  "sequence": "ACDBADBCAADBCBDCABDACDBCA",
+  "rationales": 100,
+  "sha256": "5d768df6f60755bf0afe9453d4f901280f26977c9934ef8458072df97f08f24e"
+}
