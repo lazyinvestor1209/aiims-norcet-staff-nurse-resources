@@ -1992,7 +1992,7 @@ def verify_ssc_full_mock_fixture(browser):
             page.get_by_role("button",name="Save and Leave",exact=True).click()
             saved_entry=page.locator('[data-ssc-attempt="'+before_leave["id"]+'"]')
             expect(saved_entry).to_be_visible(timeout=30000)
-            saved_entry.get_by_text("Resume Saved Test",exact=True).click()
+            saved_entry.get_by_text("Resume saved test",exact=True).click()
             question(page,99)
             after_leave=only_attempt(page,"flexible")
             assert after_leave["id"]==before_leave["id"] and after_leave["startedAt"]==before_leave["startedAt"]
