@@ -1,4 +1,4 @@
-"""Safe scheduled publishing of six-card SarkariPe Nursing quizzes.
+"""Safe scheduled publishing of six-card JustMockAI Nursing quizzes.
 
 Credentials never enter git, captions, logs, or command-line arguments.
 Live operation is deliberately opt-in and restricted to the verified account.
@@ -11,6 +11,7 @@ from zoneinfo import ZoneInfo
 from urllib import request, parse, error
 from question_bank import load_bank, fingerprint, normalized_stem
 import approved_template as theme
+import nursing_brand as nursing
 from recovery_event import event_mode
 from manual_publish_event import manual_event,verify_live_manual
 from concept_lessons import choose_lesson, render_lesson, lesson_caption
@@ -206,9 +207,12 @@ class Meta:
         # system-user account-discovery edge, whose permission can be revoked.
         user=required_nursing_user_id(self.user_id)
         result=self.call(user,{"fields":"id,username"})
-        name=result.get("username")
-        if str(result.get("id",""))!=user or not isinstance(name,str) or name.lower()!=ACCOUNT:
-            raise RuntimeError("Token is not for @"+ACCOUNT)
+        name=nursing.confirmed_username(result.get("id",""),result.get("username"))
+        # Rechecks in the same publisher process must see the same username.
+        if getattr(self,"_verified_username",name)!=name:
+            raise RuntimeError("Instagram Nursing account username changed mid-run; no further publication.")
+        self._verified_username=name
+        nursing.bind_verified_username(user,name)
         return user
     def verify_quota(self,user):
         rows=self.call(user+"/content_publishing_limit",{"fields":"quota_usage,config"}).get("data",[])
@@ -255,8 +259,8 @@ class Meta:
         return media
 
 def required_nursing_user_id(value):
-    if not isinstance(value,str) or not re.fullmatch(r"[1-9][0-9]*",value):
-        raise RuntimeError("Set repository Actions variable IG_USER_ID to the numeric Instagram Graph account ID for @"+ACCOUNT+". Account discovery is disabled.")
+    if not isinstance(value,str) or value!=nursing.ACCOUNT_ID:
+        raise RuntimeError("IG_USER_ID must match the immutable authorized Nursing Graph account ID. Account discovery is disabled.")
     return value
 
 def connected_meta():
@@ -353,10 +357,10 @@ def caption(questions,slot):
     return (f"🩺 NORCET & Staff Nurse MCQ Practice | {subjects}\n\n"
             "Two MCQs with answers, plus an easy bonus challenge! Swipe to revise, then solve Q3.\n\n"+provenance+
             "\nThese are source-linked or original exam-pattern practice questions, not verbatim official exam papers.\n\n"
-            "💬 What's your answer to Q3? Comment A, B, C or D and tell us why. No answer revealed here. Share with a study friend, save for future revision, and follow @sarkaripe.nursing.\n"
-            "Practise more for FREE: https://sarkaripe.pages.dev/ (link in bio)\n"
+            f"💬 What's your answer to Q3? Comment A, B, C or D and tell us why. No answer revealed here. Share with a study friend, save for future revision, and follow {nursing.handle()}.\n"
+            f"Practise more for FREE: {nursing.URL} (link in bio)\n"
             "Telegram: https://t.me/sarkaripenursing\n\n"
-            "#NORCET #AIIMSNORCET #StaffNurse #NursingOfficer #SarkariPeNursing")
+            "#NORCET #AIIMSNORCET #StaffNurse #NursingOfficer "+nursing.HASHTAG)
 
 def prepare_legacy_slot(bank,ledger,h,day,root=ROOT):
     """Offline validation of retained historical quiz/PYQ/image templates; never scheduled."""
@@ -398,8 +402,8 @@ def prepare_legacy_slot(bank,ledger,h,day,root=ROOT):
              "These independently worded practice adaptations are based on authenticated official papers and final answer keys; not verbatim questions.\n"
              +sources+"\nOfficial paper and final key references:\n"+links+
              "\n\nSwipe for two answers, then comment A/B/C/D for the bonus Q3. Save and share for revision."
-             "\nFree practice: https://sarkaripe.pages.dev/ | @sarkaripe.nursing\nTelegram: https://t.me/sarkaripenursing"
-             "\n#NursingOfficer #StaffNurse #PreviousYearQuestions #SarkariPeNursing")
+             f"\nFree practice: {nursing.URL} | {nursing.handle()}\nTelegram: https://t.me/sarkaripenursing"
+             "\n#NursingOfficer #StaffNurse #PreviousYearQuestions "+nursing.HASHTAG)
         if len(cap)>2200: raise RuntimeError("Verified source caption exceeds platform limit.")
         metadata.update({"questions":[q.id for q in chosen],"stems":[q.stem_hash for q in chosen],"evidence":evidence})
         return chosen,slides,cap,metadata,evidence
@@ -566,7 +570,7 @@ def main():
                 or os.environ.get("GITHUB_REPOSITORY")!="lazyinvestor1209/aiims-norcet-staff-nurse-resources"):
             raise RuntimeError("Account verification requires manual dispatch on main.")
         meta=connected_meta(); verify_nursing_account(meta)
-        print("Read-only Meta authorization verified for @"+ACCOUNT+"; no post created."); return
+        print("Read-only Meta authorization verified for "+nursing.handle()+"; no post created."); return
     bank=load_bank(opts.root)
     print(f"Eligible bank entries: {len(bank)}",flush=True)
     print("Classified bank entries: "+", ".join(f"{d}: {sum(q.difficulty==d for q in bank)}" for d in ("Easy","Medium","Difficult")),flush=True)
@@ -601,7 +605,7 @@ def main():
             if prior["status"]!="published": raise RuntimeError("Prior incomplete/ambiguous slot must be reconciled manually.")
             return
         user=verify_nursing_account(meta)
-        print("Verified exact Instagram account @"+ACCOUNT+" before publication.")
+        print("Verified exact Instagram account "+nursing.handle()+" before publication.")
         manual=manual_event("nursing",now) if isinstance(h,str) else None
         if manual is not None:
             chosen,images,cap,metadata,_=prepare_manual_carousel(bank,state.data,h,manual.created_at.astimezone(TZ).date(),root=opts.root,gemini=True)

@@ -4,6 +4,7 @@ Uses the shared account, quota, ledger and concurrency safeguards. Only the
 new daily schedule or exact locked owner recovery event can reach publication.
 The renderer selects fresh, independently checked original fact-bank entries.
 """
+import nursing_brand as nursing
 import argparse
 import datetime as dt
 from fractions import Fraction
@@ -116,8 +117,8 @@ def verify_daily_preview(root,folder,ledger,bank,expected_id=None,allow_pair_slo
             or e.get("answer_seconds")!=7 or e.get("duration_seconds")!=27 or e.get("audio")!=AUDIO_DESCRIPTOR):
         raise RuntimeError("Daily Reel evidence does not match eligible reviewed fact or approved timing.")
     caption=(folder/"caption.txt").read_text(encoding="utf-8").strip()
-    if (not caption or len(caption)>2200 or "@sarkaripe.nursing" not in caption
-            or "sarkaripe.pages.dev" not in caption or "Original exam-pattern practice, not an official PYQ." not in caption
+    if (not caption or len(caption)>2200 or nursing.handle() not in caption
+            or nursing.URL not in caption or "Original exam-pattern practice, not an official PYQ." not in caption
             or "Comment A, B, C or D" not in caption
             or any(ref not in caption for ref in q.evidence)):
         raise RuntimeError("Daily Reel caption/source verification failed.")
@@ -210,8 +211,8 @@ def verify_concept_preview(folder,ledger,lesson,inventory,draft=None):
     elif "draft_cards" in e:
         raise RuntimeError("Unexpected concept AI draft evidence.")
     caption=(folder/"caption.txt").read_text(encoding="utf-8").strip()
-    if (not caption or len(caption)>2200 or "@sarkaripe.nursing" not in caption
-            or "sarkaripe.pages.dev" not in caption or lesson["source"] not in caption
+    if (not caption or len(caption)>2200 or nursing.handle() not in caption
+            or nursing.URL not in caption or lesson["source"] not in caption
             or caption!=concept_caption(expected).strip()):
         raise RuntimeError("Concept Reel caption lacks reviewed source/brand.")
     return caption,verify_daily_assets(folder,seconds=50),e

@@ -2,6 +2,7 @@
 import argparse, datetime as dt, hashlib, json, math, re, subprocess, wave
 from array import array
 from pathlib import Path
+import nursing_brand as nursing
 from PIL import ImageDraw
 from question_bank import load_bank, normalized_stem, fingerprint
 from fact_bank import REL as FACTS, SOURCES as FACT_SOURCES
@@ -234,9 +235,9 @@ def render_daily_reel(output,root=ROOT,ledger=None,day=None,question=None,draft=
     audio.unlink()
     caption=(f"NORCET-style nursing MCQ • {q.difficulty} | {q.subject}\n\n{q.stem}\n"
              +f"Correct answer: {q.letter}. {q.options['ABCD'.index(q.letter)]}. {q.explanation}\n\n"
-             +"Comment A, B, C or D before the answer reveal. Save this reel and share with a study friend. Follow @sarkaripe.nursing for more. Free nursing practice: sarkaripe.pages.dev (link in bio).\n"
+             +f"Comment A, B, C or D before the answer reveal. Save this reel and share with a study friend. Follow {nursing.handle()} for more. Free nursing practice: {nursing.URL} (link in bio).\n"
              +f"Reference: {q.evidence[0]}. Original exam-pattern practice, not an official PYQ.\n"
-             +"#NORCET #StaffNurse #NursingOfficer #SarkariPeNursing")
+             +"#NORCET #StaffNurse #NursingOfficer " + nursing.HASHTAG)
     (out/"caption.txt").write_text(caption+"\n",encoding="utf-8")
     (out/"evidence.json").write_text(json.dumps(evidence,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     return evidence

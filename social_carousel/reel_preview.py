@@ -1,9 +1,10 @@
-"""Preview-only SarkariPe vertical quiz reel. No network, credentials, or publishing."""
+"""Preview-only JustMockAI Nursing vertical quiz reel. No network, credentials, or publishing."""
 import argparse, datetime as dt, hashlib, json, math, os, re, subprocess, unicodedata, wave
 from array import array
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 import approved_template as theme
+import nursing_brand as nursing
 
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE="Chapters/Infection-Control-and-Microbiology/MCQs/18S-Essential-Fungal-Infection-Basics-Easy-20-MCQs.md"
@@ -71,8 +72,8 @@ def background():
 
 def header(im,d,tag):
     d.rectangle((0,0,W,12),fill=BLUE)
-    theme.paste_logo(im,86,160,86)
-    theme.wordmark(d,190,166,52)
+    theme.nursing_paste_logo(im,86,160,86)
+    theme.nursing_wordmark(d,190,166,52,max_x=550)
     tx(d,(192,227),"N U R S I N G",21,MUTED,True)
     # Shared compact audience label across original educational quiz, answer,
     # concept, promotion and cover frames; never an official-question claim.
@@ -87,8 +88,8 @@ def header(im,d,tag):
     tx(d,(112,303),tag,27,BLUE,True)
 def footer(d):
     d.line((86,1507,994,1507),fill=BORDER,width=3)
-    tx(d,(86,1540),"sarkaripe.pages.dev",33,BLUE,True)
-    tx(d,(86,1592),"@sarkaripe.nursing",28,MUTED,True)
+    tx(d,(86,1540),nursing.DOMAIN,33,BLUE,True)
+    tx(d,(86,1592),nursing.handle(),28,MUTED,True)
 def question_frame(base,remaining):
     im=base.copy();d=ImageDraw.Draw(im);header(im,d,"INFECTION CONTROL   •   EASY")
     tx(d,(86,386),"12 SECOND QUIZ",26,BLUE,True)
@@ -121,7 +122,7 @@ def answer_frame(base):
     footer(d);return im
 
 def cta_frame(base,prompt="Comment A, B, C or D!"):
-    im=base.copy();d=ImageDraw.Draw(im);header(im,d,"STUDY WITH SARKARIPE")
+    im=base.copy();d=ImageDraw.Draw(im);header(im,d,"STUDY WITH JUSTMOCKAI")
     rr(d,(86,432,994,1046),32,DEEP)
     tx(d,(132,485),"Want more?",61,WHITE,True)
     text_block(d,132,598,"Free nursing MCQs and NORCET mock tests.",57,810,WHITE,True,1.22,max_y=895)
@@ -234,9 +235,9 @@ def render_reel(output,root=ROOT,ledger=None):
     audio.unlink()
     caption=("NORCET-style nursing MCQ • Easy | Infection Control\n\n"
              "Which medicine can raise candidiasis risk? The correct answer is D: antibacterial antibiotics. "
-             +EXPLANATION+"\n\nSave this reel and share with a study friend. Follow @sarkaripe.nursing for more. Free nursing practice: sarkaripe.pages.dev (link in bio).\n"
+             +EXPLANATION+f"\n\nSave this reel and share with a study friend. Follow {nursing.handle()} for more. Free nursing practice: {nursing.URL} (link in bio).\n"
              "Source: CDC candidiasis risk factors. Original exam-pattern practice, not an official PYQ.\n"
-             "#NORCET #StaffNurse #NursingOfficer #SarkariPeNursing")
+             "#NORCET #StaffNurse #NursingOfficer " + nursing.HASHTAG)
     (out/"caption.txt").write_text(caption+"\n",encoding="utf-8")
     (out/"evidence.json").write_text(json.dumps(evidence,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     return evidence
