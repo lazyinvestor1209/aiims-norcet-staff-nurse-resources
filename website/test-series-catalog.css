@@ -14,7 +14,7 @@
 .ts-card[data-status=available] .ts-state{background:var(--accent-bg);border-color:var(--ds-action-border,var(--accent));color:var(--link)}
 .ts-card h2{font-size:18px;line-height:1.25;color:var(--ink);margin:0;overflow-wrap:anywhere}.ts-stage{background:transparent}
 .ts-description,.ts-marking{font-size:12px;line-height:1.4;margin:0}
-.ts-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.ts-fact{display:flex;flex-direction:column;gap:2px;padding:8px;border:1px solid var(--line);border-radius:9px;background:var(--bg);min-width:0}.ts-fact strong{font-variant-numeric:tabular-nums;font-size:16px;color:var(--ink)}.ts-fact span{font-size:11px;color:var(--muted)}
+.ts-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.ts-fact{display:flex;flex-direction:column;gap:1px;padding:6px 8px;border:1px solid var(--line);border-radius:9px;background:var(--bg);min-width:0}.ts-fact strong{font-variant-numeric:tabular-nums;font-size:16px;color:var(--ink)}.ts-fact span{font-size:11px;color:var(--muted)}
 .ts-actions{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:auto;padding-top:6px;font-size:12px}
 .ts-open{display:inline-flex;align-items:center;justify-content:center;position:relative;isolation:isolate;min-height:44px;padding:6px 12px;border-radius:8px;background:transparent;color:var(--ds-on-action,#fff);font-weight:700;text-decoration:none}
 .ts-open::before{content:"";position:absolute;inset:6px 0;pointer-events:none;z-index:-1;background:var(--ds-action,var(--accent));border:1px solid var(--ds-action-border,var(--accent));border-radius:8px}.ts-source{display:inline-flex;align-items:center;min-height:44px;color:var(--link);text-decoration:underline}
@@ -39,5 +39,5 @@
 html[data-exam=ssc] .ts-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:9px}
 html[data-exam=ssc] .ts-card{padding:11px;gap:6px}
 html[data-exam=ssc] .ts-card h2{font-size:16px}
-html[data-exam=ssc] .ts-fact{padding:6px}
+html[data-exam=ssc] .ts-fact{padding:5px 7px}
 @media(max-width:500px){html[data-exam=ssc] .ts-grid{grid-template-columns:minmax(0,1fr)}}

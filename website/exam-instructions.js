@@ -37,6 +37,27 @@
   note.append(node('strong','All India Rank · Coming soon','exam-rank-label'),node('p','National ranks and leaderboards are not available yet.','exam-rank-copy'));
   return note;
  }
+ // Pointer activation for a discovery card. Its existing anchor or native button remains the
+ // single native Tab/Enter target; links, text selection and secondary controls
+ // keep their own behaviour. No synthetic navigation to a guessed destination.
+ function linkCard(card,primary){
+  if(!card||!primary||!card.contains(primary))return false;
+  if(primary.tagName==='A'){
+   if(!primary.hasAttribute('href'))return false;
+   let target;try{target=new URL(primary.href,location.href)}catch{return false}
+   if(target.origin!==location.origin||!/^https?:$/.test(target.protocol)||primary.target&&primary.target!=='_self')return false;
+  }else if(primary.tagName!=='BUTTON'||primary.type!=='button'||primary.disabled)return false;
+  if(card.classList.contains('exam-clickable-card'))return false;
+  card.classList.add('exam-clickable-card');primary.classList.add('exam-card-primary-link');
+  card.addEventListener('click',event=>{
+   if(primary.disabled||event.defaultPrevented||event.button!==0||event.ctrlKey||event.metaKey||event.altKey||event.shiftKey)return;
+   if(event.target?.closest?.('a,button,input,select,textarea,label,summary,[role="button"],[role="link"],[contenteditable],[tabindex],video,audio'))return;
+   const selection=window.getSelection?.();
+   if(selection&&!selection.isCollapsed&&selection.rangeCount&&selection.getRangeAt(0).intersectsNode(card))return;
+   primary.click();
+  });
+  return true;
+ }
  function seriesGrid(className=''){return node('div',undefined,(className+' exam-series-grid').trim())}
  function paletteDisclosure(label,className=''){const details=node('details',undefined,(className+' exam-simulator-palette-disclosure').trim());details.open=true;details.append(node('summary',label));return details}
  // Decorate the existing engine-owned nodes; no moving or serializing learner
@@ -188,5 +209,5 @@
  document.addEventListener('fullscreenchange',syncControls);
  document.addEventListener('visibilitychange',()=>{if(document.hidden)stopCamera()});
  window.addEventListener('pagehide',event=>{if(event?.persisted){stopCamera();exitFullscreen()}else endSession()});
- window.SarkariPeExamInstructions=Object.freeze({open,masterRules,chapterRules,guest,beginSession,endSession,focusControls,stopCamera,seriesCard,seriesGrid,rankNotice,paletteDisclosure,decorateSimulator,SSC_CGL_TIER1});
+ window.SarkariPeExamInstructions=Object.freeze({open,masterRules,chapterRules,guest,beginSession,endSession,focusControls,stopCamera,seriesCard,seriesGrid,linkCard,rankNotice,paletteDisclosure,decorateSimulator,SSC_CGL_TIER1});
 })();

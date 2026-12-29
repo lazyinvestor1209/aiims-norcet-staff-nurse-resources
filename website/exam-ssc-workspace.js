@@ -170,7 +170,7 @@
    const host=n('section','','ssc-mock-series');host.dataset.sscSeries=route.series;
    const tests=route.seriesMocks||[],first=tests[0],p=dataAPI.profiles.find(x=>x.id===route.series);
    const title=first?.seriesTitle||'SSC mock series';
-   const top=sharedHeading(title,p.questions+' questions · '+p.minutes+' minutes · +'+p.mark+' correct'+(p.timedWindows?' · Session I: no penalty / Session II: −1 wrong':' / −'+p.penalty+' incorrect'),{kicker:'SSC PREPARATION',action:link('← All SSC test series',href('mocks'),'panel-text-link ssc-mock-back')});
+   const top=sharedHeading(title,p.questions+' questions · '+p.minutes+' min · +'+p.mark+' correct'+(p.timedWindows?' · Session I: no penalty / Session II: −1 wrong':' / −'+p.penalty+' incorrect'),{kicker:'SSC PREPARATION',action:link('← All SSC test series',href('mocks'),'panel-text-link ssc-mock-back')});
    top.classList.add('exam-page-heading','ssc-mock-series-heading');
    const saved=attempts(route.series),historyStatus=savedHistoryStatus(),best=mode=>{const scores=saved.filter(a=>a.completedAt!==null&&(a.mode||'strict')===mode&&Number.isFinite(a.result?.score)).map(a=>a.result.score);return scores.length?String(Math.max(...scores)):'—'};
    top.append(stats([['Published full mocks',number(tests.length)],[historyStatus.unreadable>0?'Readable attempts':'Tests attempted',historyStatus.parseError?'Unavailable':number(saved.length)],['Strict best score',historyStatus.parseError?'Unavailable':best('strict')],['Flexible best score',historyStatus.parseError?'Unavailable':best('flexible')]]));
@@ -180,9 +180,10 @@
     const meta=m.questions+' questions · '+m.minutes+' min · '+(m.questions*m.correctMarks)+' marks';
     const frame=shared?.seriesCard?.({title:m.title,meta,headingTag:'h2',className:'ssc-mock-series-card',actionsClass:'ssc-mock-series-card-actions'});
     const item=frame?.card||n('article','','ssc-mock-series-card');item.dataset.sscMock=m.id;
-    const open=link('Open test',E.href('ssc','mocks',{series:route.series,mock:m.id}),'studio-action ssc-mock-entry-action');
+    const open=link('Open Mock Test',E.href('ssc','mocks',{series:route.series,mock:m.id}),'studio-action ssc-mock-entry-action');
     if(frame){frame.actions.append(open);item.append(frame.actions)}else{const copy=n('div');copy.append(n('h2',m.title),n('p',meta,'muted'));item.append(copy,open)}
-    grid.append(item)
+    const title=item.querySelector('h2');if(title){title.id='ssc-mock-card-title-'+m.id;open.setAttribute('aria-describedby',title.id)}
+    shared?.linkCard?.(item,open);grid.append(item)
    }
    host.append(sectionPanel('Available mock tests',grid),sectionPanel('Mock test history',history('resume',{series:route.series})));return host
   }
