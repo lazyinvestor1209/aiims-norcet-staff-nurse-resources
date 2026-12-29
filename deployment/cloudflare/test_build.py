@@ -6,6 +6,9 @@ from unittest.mock import patch
 from pathlib import Path
 from build import package, REQUIRED
 from build_sarkaripe import add_search_console_verification, SEARCH_CONSOLE_TAG
+from seo import add_seo_metadata, Head, ORIGIN
+import re
+import subprocess
 
 
 class PackagingTest(unittest.TestCase):
@@ -87,6 +90,88 @@ class SearchConsoleTest(unittest.TestCase):
                     self.assertEqual(result.count(SEARCH_CONSOLE_TAG), 1)
                     self.assertIn(SEARCH_CONSOLE_TAG, result.split("</head>")[0])
                     self.assertEqual(result.replace("  " + SEARCH_CONSOLE_TAG + "\n", ""), original)
+
+
+class SeoMetadataTest(unittest.TestCase):
+    def test_canonical_social_schema_and_private_boundary(self):
+        with tempfile.TemporaryDirectory() as temp:
+            site = Path(temp)
+            (site / "seo-share.png").write_bytes(b"image fixture")
+            urls = [ORIGIN + "/?exam=nursing", ORIGIN + "/exams?exam=all",
+                    ORIGIN + "/nursing/nursing-foundations/"]
+            (site / "sitemap.xml").write_text(
+                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
+                ''.join('<url><loc>' + url + '</loc></url>' for url in urls) + '</urlset>')
+            template = ('<html><head><title>{title}</title><meta name="description" content="Old">'
+                        '{extra}</head><body><main><h1>{heading}</h1></main></body></html>')
+            hub_script = '<script src="./exam-registry.js?v=1"></script>'
+            paths = [site / "index.html", site / "exams.html",
+                     site / "nursing/nursing-foundations/index.html"]
+            for path, url in zip(paths, urls):
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text(template.format(title=path.name, heading="Nursing Foundations",
+                    extra=hub_script if path.parent == site else '<link rel="canonical" href="' + url + '">'))
+            private = site / "study-backup.html"
+            private.write_text("must not change")
+            add_seo_metadata(site)
+            for path, url in zip(paths, urls):
+                value = path.read_text()
+                parsed = Head()
+                parsed.feed(value)
+                self.assertEqual(parsed.canonicals, [url] if path.parent != site else [])
+                self.assertEqual(parsed.meta["og:url"], url)
+                self.assertEqual(parsed.meta["twitter:card"], "summary_large_image")
+                self.assertTrue(130 <= len(parsed.meta["description"]) <= 160)
+                data = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', value).group(1))
+                self.assertEqual(data["@context"], "https://schema.org")
+                self.assertEqual(data["@graph"][2]["url"], url)
+                self.assertEqual("BreadcrumbList" in [x["@type"] for x in data["@graph"]], path.parent != site)
+                if path.parent == site:
+                    self.assertLess(value.index('property="og:url"'), value.index(hub_script))
+            originals = [path.read_text() for path in paths]
+            add_seo_metadata(site)
+            self.assertEqual([path.read_text() for path in paths], originals)
+            self.assertEqual(private.read_text(), "must not change")
+
+    def test_exact_rendered_shared_route_canonicals(self):
+        script = Path(__file__).resolve().parents[2] / "website/exam-registry.js"
+        subprocess.run(["node", "-e", '''
+const assert = require('node:assert/strict');
+require(process.argv[1]);
+const E = globalThis.SarkariPeExams;
+function boot(path, entry, expected, noindex, schema) {
+  const nodes = new Map();
+  const head = {
+    querySelector(q) {
+      if(q === 'link[rel="canonical"]') return nodes.get('canonical');
+      if(q === 'meta[name="robots"]') return nodes.get('robots');
+      if(q === 'meta[name="description"]') return nodes.get('description');
+      if(q === 'meta[property="og:url"]') return nodes.get('social');
+    },
+    append(node) { nodes.set(node.rel || node.name, node); },
+    querySelectorAll(q) {
+      return q === 'script[type="application/ld+json"]' && nodes.has('schema')
+        ? [{remove(){nodes.delete('schema')}}] : [];
+    }
+  };
+  nodes.set('schema', {}); nodes.set('description', {}); nodes.set('social', {});
+  global.document = {head,documentElement:{dataset:{}},createElement(){return {}}};
+  global.location = {href:'https://sarkaripe.pages.dev'+path,replace(){throw Error('Unexpected redirect')}};
+  global.localStorage = {getItem(){return 'all'},setItem(){}};
+  E.boot(entry);
+  assert.equal(nodes.get('canonical').href, expected);
+  assert.equal(nodes.get('social').content, expected);
+  assert.equal(nodes.get('robots')?.content, noindex ? 'noindex, follow' : undefined);
+  assert.equal(nodes.has('schema'), schema);
+}
+const origin='https://sarkaripe.pages.dev';
+boot('/?exam=nursing','nursing',origin+'/?exam=nursing',false,true);
+boot('/exams?exam=all','shared',origin+'/exams?exam=all',false,true);
+boot('/?library=1','nursing',origin+'/?exam=nursing&library=1',true,false);
+boot('/?saved=1','nursing',origin+'/?exam=nursing',true,false);
+boot('/exams?exam=ssc','shared',origin+'/exams?exam=ssc',true,false);
+boot('/?doc=Chapters%2FNursing-Foundations%2FREADME.md','nursing',origin+'/nursing/nursing-foundations/',false,false);
+''', str(script)], check=True)
 
 
 if __name__ == "__main__":

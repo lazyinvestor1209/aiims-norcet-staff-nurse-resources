@@ -63,10 +63,16 @@
   }
   let link=head.querySelector('link[rel="canonical"]');if(!link){link=d.createElement('link');link.rel='canonical';head.append(link);}link.href=canonical.href;
   let robots=head.querySelector('meta[name="robots"]');
-  if(selection.id==='ssc'||pending||privateView||privateReader){if(!robots){robots=d.createElement('meta');robots.name='robots';head.append(robots);}robots.content='noindex, follow';}
+  if(selection.id==='ssc'||pending||privateView||privateReader||selection.view==='library'||selection.view==='mocks'){if(!robots){robots=d.createElement('meta');robots.name='robots';head.append(robots);}robots.content='noindex, follow';}
+  const socialUrl=head.querySelector('meta[property="og:url"]');if(socialUrl)socialUrl.content=canonical.href;
+  // The static public hub JSON-LD describes only that hub, not personal,
+  // reader, test-session or provisional SSC routes sharing the HTML shell.
+  if(selection.view!=='home'||selection.id==='ssc'){
+   for(const tag of head.querySelectorAll('script[type="application/ld+json"]'))tag.remove();
+  }
   const desc=head.querySelector('meta[name="description"]');
   if(desc&&selection.id==='ssc')desc.content=pending?'Explore upcoming SSC exam preparation on SarkariPe. SSC study resources are being prepared.':'Prepare for SSC exams on SarkariPe. Browse reviewed practice questions and currently published mock tests.';
-  else if(desc&&selection.id==='all')desc.content='Choose your SarkariPe exam workspace. Free NORCET and Staff Nurse practice and initial SSC arithmetic questions.';
+  else if(desc&&selection.id==='all')desc.content='Prepare for NORCET, Staff Nurse and SSC with SarkariPe. Find free chapter-wise practice, mock tests, answer explanations and independent study resources.';
  }
  function boot(entry){
   const url=new URL(global.location.href),selection=resolve(url,getPreference()),p=url.searchParams;
