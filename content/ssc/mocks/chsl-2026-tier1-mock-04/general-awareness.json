@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m04-g01",
+    "chapterId": "ga-history",
+    "topicId": "harappan-civilisation",
+    "objective": "Recognise standardised Harappan brick dimensions expressed in length breadth height order",
+    "difficulty": "easy",
+    "text": "Harappan towns used bricks of standardised proportions. Which ratio gives their typical length : breadth : height?",
+    "options": [
+      "2 : 4 : 1",
+      "1 : 2 : 4",
+      "4 : 2 : 1",
+      "4 : 1 : 2"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "2 : 4 : 1 reverses the typical length and breadth. The length, not the breadth, is four times the height.",
+      "1 : 2 : 4 gives height as the largest dimension, whereas typical Harappan brick height was the smallest of the three dimensions.",
+      "Harappan bricks were characteristically standardised with length four times the height and breadth twice the height. Taking height as one unit gives 4 : 2 : 1.",
+      "4 : 1 : 2 makes breadth half the height, rather than twice the height."
+    ],
+    "rationale": "A. Incorrect. 2 : 4 : 1 reverses the typical length and breadth. The length, not the breadth, is four times the height.\n\nB. Incorrect. 1 : 2 : 4 gives height as the largest dimension, whereas typical Harappan brick height was the smallest of the three dimensions.\n\nC. Correct. Harappan bricks were characteristically standardised with length four times the height and breadth twice the height. Taking height as one unit gives 4 : 2 : 1.\n\nD. Incorrect. 4 : 1 : 2 makes breadth half the height, rather than twice the height.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NCERT Themes in Indian History I, Harappan town planning, PDF p6: https://ncert.nic.in/textbook/pdf/lehs101.pdf#page=6. Author source and solution review complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-g02",
+    "chapterId": "ga-history",
+    "topicId": "ancient-inscriptions",
+    "objective": "Identify Harishena as composer of the Prayaga Prashasti of Samudragupta",
+    "difficulty": "easy",
+    "text": "Who composed the Sanskrit inscription praising Gupta ruler Samudragupta known as the Prayaga Prashasti?",
+    "options": [
+      "Harishena",
+      "Kalhana",
+      "Banabhatta",
+      "Ravikirti"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Harishena, a court figure of Samudragupta, composed the well-known praise inscription on the Allahabad pillar at Prayagraj.",
+      "Kalhana wrote Rajatarangini, a historical chronicle associated with Kashmir, rather than the Prayaga Prashasti.",
+      "Banabhatta wrote Harshacharita, a literary account of Harsha, not the Gupta pillar inscription.",
+      "Ravikirti composed the Aihole inscription praising Chalukya ruler Pulakeshin II, not Samudragupta."
+    ],
+    "rationale": "A. Correct. Harishena, a court figure of Samudragupta, composed the well-known praise inscription on the Allahabad pillar at Prayagraj.\n\nB. Incorrect. Kalhana wrote Rajatarangini, a historical chronicle associated with Kashmir, rather than the Prayaga Prashasti.\n\nC. Incorrect. Banabhatta wrote Harshacharita, a literary account of Harsha, not the Gupta pillar inscription.\n\nD. Incorrect. Ravikirti composed the Aihole inscription praising Chalukya ruler Pulakeshin II, not Samudragupta.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. ASI Bharatiya Shilalekh Resource Initiative, Allahabad pillar inscription: https://bharatshri.asi.gov.in/gallery?lang=en; National Mission for Clean Ganga cultural documentation of Prayagraj PDF p26: https://cdn.s3waas.gov.in/s3cd00692c3bfe59267d5ecfac5310286c/uploads/2026/03/17727753489235.pdf#page=26. Author source and solution review complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-g03",
+    "chapterId": "ga-polity",
+    "topicId": "fundamental-rights",
+    "objective": "Identify Article30(1) right of religious and linguistic minorities to establish educational institutions",
+    "difficulty": "easy",
+    "text": "Which Article gives religious and linguistic minorities the right to establish and administer educational institutions of their choice?",
+    "options": [
+      "Article 17",
+      "Article 23",
+      "Article 32",
+      "Article 30"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Article 17 abolishes untouchability. It does not contain the particular minority education right.",
+      "Article 23 prohibits trafficking and forced labour. The minority education right is found in Article 30.",
+      "Article 32 provides constitutional remedies for enforcing fundamental rights. It is not the substantive minority institution provision.",
+      "Article 30(1) protects the right of minorities based on religion or language to establish and administer educational institutions of their choice."
+    ],
+    "rationale": "A. Incorrect. Article 17 abolishes untouchability. It does not contain the particular minority education right.\n\nB. Incorrect. Article 23 prohibits trafficking and forced labour. The minority education right is found in Article 30.\n\nC. Incorrect. Article 32 provides constitutional remedies for enforcing fundamental rights. It is not the substantive minority institution provision.\n\nD. Correct. Article 30(1) protects the right of minorities based on religion or language to establish and administer educational institutions of their choice.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Legislative Department Constitution of India, Article30(1) PDF p87: https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf#page=87. Author source and solution review complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-g04",
+    "chapterId": "ga-science",
+    "topicId": "human-physiology",
+    "objective": "Identify bone marrow as main production site of red blood cells in healthy adults",
+    "difficulty": "easy",
+    "text": "In a healthy adult, where are red blood cells mainly produced?",
+    "options": [
+      "Gallbladder",
+      "Red bone marrow",
+      "Thyroid gland",
+      "Pancreas"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The gallbladder stores and concentrates bile. It is not the normal site of blood-cell production.",
+      "Blood-forming stem cells in red bone marrow produce red blood cells, along with other blood cell types.",
+      "The thyroid produces hormones involved in metabolism. It is not the normal main site of red blood cell formation.",
+      "The pancreas produces digestive enzymes and hormones such as insulin. It is not the main source of red blood cells."
+    ],
+    "rationale": "A. Incorrect. The gallbladder stores and concentrates bile. It is not the normal site of blood-cell production.\n\nB. Correct. Blood-forming stem cells in red bone marrow produce red blood cells, along with other blood cell types.\n\nC. Incorrect. The thyroid produces hormones involved in metabolism. It is not the normal main site of red blood cell formation.\n\nD. Incorrect. The pancreas produces digestive enzymes and hormones such as insulin. It is not the main source of red blood cells.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NIH NHLBI, bone marrow blood-cell production, aplastic anemia explanation: https://www.nhlbi.nih.gov/health/anemia/aplastic-anemia. Author source and solution review complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-g05",
+    "chapterId": "ga-science",
+    "topicId": "physics-measurement",
+    "objective": "Identify becquerel as named SI unit of radionuclide activity",
+    "difficulty": "easy",
+    "text": "Which named SI unit is used for the activity of a radioactive substance, measured as nuclear transformations per second?",
+    "options": [
+      "Gray",
+      "Becquerel",
+      "Sievert",
+      "Watt"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The gray measures absorbed radiation energy per unit mass, not activity.",
+      "The becquerel, Bq, measures radionuclide activity. One Bq corresponds to one nuclear transformation per second.",
+      "The sievert is used for radiation dose quantities accounting for biological effects. It does not measure transformations per second.",
+      "The watt measures power, or energy transferred per second, rather than radioactive activity."
+    ],
+    "rationale": "A. Incorrect. The gray measures absorbed radiation energy per unit mass, not activity.\n\nB. Correct. The becquerel, Bq, measures radionuclide activity. One Bq corresponds to one nuclear transformation per second.\n\nC. Incorrect. The sievert is used for radiation dose quantities accounting for biological effects. It does not measure transformations per second.\n\nD. Incorrect. The watt measures power, or energy transferred per second, rather than radioactive activity.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NIST SI derived units table PDF p1: https://www.nist.gov/system/files/documents/2017/03/29/si-base-units.pdf#page=1; NIST primary radionuclide standards: https://www.nist.gov/programs-projects/basic-metrology-primary-standards-radionuclides. Author source and solution review complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-g06",
+    "chapterId": "ga-science",
+    "topicId": "astronomy",
+    "objective": "Identify Saturn as planet orbited and studied by NASA Cassini mission with prominent ring system",
+    "difficulty": "easy",
+    "text": "NASA's Cassini spacecraft extensively studied the prominent icy ring system of which planet?",
+    "options": [
+      "Mars",
+      "Mercury",
+      "Earth",
+      "Saturn"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Mars is a rocky planet investigated by several spacecraft, but Cassini's principal mission was Saturn and its system.",
+      "Mercury is the innermost planet, not the destination of Cassini's Saturn ring investigations.",
+      "Earth is our planet and the spacecraft launch origin, not the planet whose extensive rings Cassini studied.",
+      "Cassini orbited Saturn and studied its extensive ring system, which contains large numbers of ice particles and other material."
+    ],
+    "rationale": "A. Incorrect. Mars is a rocky planet investigated by several spacecraft, but Cassini's principal mission was Saturn and its system.\n\nB. Incorrect. Mercury is the innermost planet, not the destination of Cassini's Saturn ring investigations.\n\nC. Incorrect. Earth is our planet and the spacecraft launch origin, not the planet whose extensive rings Cassini studied.\n\nD. Correct. Cassini orbited Saturn and studied its extensive ring system, which contains large numbers of ice particles and other material.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NASA Science Saturn facts and Cassini mission: https://science.nasa.gov/saturn/facts/; https://science.nasa.gov/mission/cassini/faq/. Author source and solution review complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-g07",
+    "chapterId": "ga-geography",
+    "topicId": "india-location",
+    "objective": "Identify Rajasthan as India largest State by geographical area",
+    "difficulty": "easy",
+    "text": "Which Indian state has the largest geographical area?",
+    "options": [
+      "Rajasthan",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Uttar Pradesh"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Rajasthan has India's largest area among states, roughly 3.42 lakh square kilometres.",
+      "Madhya Pradesh covers a large central Indian territory, but its geographical area is smaller than Rajasthan's.",
+      "Maharashtra is one of India's largest states, but Rajasthan has greater area.",
+      "Uttar Pradesh has a very large population and area; population size does not make it India's largest state by geographical area."
+    ],
+    "rationale": "A. Correct. Rajasthan has India's largest area among states, roughly 3.42 lakh square kilometres.\n\nB. Incorrect. Madhya Pradesh covers a large central Indian territory, but its geographical area is smaller than Rajasthan's.\n\nC. Incorrect. Maharashtra is one of India's largest states, but Rajasthan has greater area.\n\nD. Incorrect. Uttar Pradesh has a very large population and area; population size does not make it India's largest state by geographical area.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Government of Rajasthan, Rajasthan factfile: https://rising.rajasthan.gov.in/rajasthan-factfile. Author source and solution review complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-g08",
+    "chapterId": "ga-culture",
+    "topicId": "folk-dance",
+    "objective": "Associate Bhangra folk dance and harvest celebration roots with Punjab",
+    "difficulty": "easy",
+    "text": "Bhangra, an energetic folk dance traditionally connected with the harvest season, is especially associated with which Indian state?",
+    "options": [
+      "Gujarat",
+      "Kerala",
+      "Punjab",
+      "Odisha"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Gujarat is associated with Garba and Dandiya Raas; Bhangra is traditionally linked to Punjab.",
+      "Kerala has distinctive dance forms such as Kathakali and Mohiniyattam. Bhangra is associated with Punjab.",
+      "Bhangra is a well-known folk dance of Punjab, historically associated with agricultural life and harvest celebrations.",
+      "Odisha is associated with dance traditions such as Odissi. Bhangra's traditional regional roots are Punjabi."
+    ],
+    "rationale": "A. Incorrect. Gujarat is associated with Garba and Dandiya Raas; Bhangra is traditionally linked to Punjab.\n\nB. Incorrect. Kerala has distinctive dance forms such as Kathakali and Mohiniyattam. Bhangra is associated with Punjab.\n\nC. Correct. Bhangra is a well-known folk dance of Punjab, historically associated with agricultural life and harvest celebrations.\n\nD. Incorrect. Odisha is associated with dance traditions such as Odissi. Bhangra's traditional regional roots are Punjabi.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Ministry of Tourism, Incredible India, Amritsar arts and crafts: https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/amritsar/arts-and-crafts.html. Author source and solution review complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-g09",
+    "chapterId": "ga-static",
+    "topicId": "national-symbols",
+    "objective": "Identify Chaitra as first month of official Saka National Calendar",
+    "difficulty": "easy",
+    "text": "What is the first month of India's official National Calendar based on the Saka Era?",
+    "options": [
+      "Vaisakha",
+      "Chaitra",
+      "Kartika",
+      "Magha"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Vaisakha follows Chaitra; it is not the opening month of the national calendar.",
+      "Chaitra begins the official Saka National Calendar. In a normal Gregorian year its first day corresponds to 22 March.",
+      "Kartika is a later month, not the first month of this calendar.",
+      "Magha occurs near the end of the national calendar year, not the beginning."
+    ],
+    "rationale": "A. Incorrect. Vaisakha follows Chaitra; it is not the opening month of the national calendar.\n\nB. Correct. Chaitra begins the official Saka National Calendar. In a normal Gregorian year its first day corresponds to 22 March.\n\nC. Incorrect. Kartika is a later month, not the first month of this calendar.\n\nD. Incorrect. Magha occurs near the end of the national calendar year, not the beginning.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. India Meteorological Department Positional Astronomy Centre, Rashtriya Panchanga explanation and month table: https://packolkata.imd.gov.in/panchang/en/explanation. Author source and solution review complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-g10",
+    "chapterId": "ga-neighbours",
+    "topicId": "national-capitals",
+    "objective": "Locate Bhutan national capital in Thimphu",
+    "difficulty": "easy",
+    "text": "Which city is the capital of Bhutan?",
+    "options": [
+      "Paro",
+      "Punakha",
+      "Phuentsholing",
+      "Thimphu"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Paro is a major Bhutanese town with an international airport, but it is not the national capital.",
+      "Punakha is historically important and served as Bhutan's capital in the past. The current capital is Thimphu.",
+      "Phuentsholing is a trading town near the Indian border. The national capital is Thimphu.",
+      "Thimphu is the current capital of Bhutan and its principal political and administrative centre."
+    ],
+    "rationale": "A. Incorrect. Paro is a major Bhutanese town with an international airport, but it is not the national capital.\n\nB. Incorrect. Punakha is historically important and served as Bhutan's capital in the past. The current capital is Thimphu.\n\nC. Incorrect. Phuentsholing is a trading town near the Indian border. The national capital is Thimphu.\n\nD. Correct. Thimphu is the current capital of Bhutan and its principal political and administrative centre.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Bhutan Ministry of Infrastructure and Transport, Annual Information Bulletin 2025, PDF p82: https://moit.gov.bt/wp-content/uploads/2026/07/Annual-information-bulletin-2025-.pdf#page=82. Author source and solution review complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-g11",
+    "chapterId": "ga-history",
+    "topicId": "delhi-sultanate",
+    "objective": "Identify Alauddin Khalji market regulation price fixation and royal grain storage",
+    "difficulty": "medium",
+    "text": "Which Delhi Sultan introduced a system of fixed market prices, supervised grain merchants and royal grain stores as part of his extensive market-control policy?",
+    "options": [
+      "Iltutmish",
+      "Ibrahim Lodi",
+      "Alauddin Khalji",
+      "Ghiyasuddin Balban"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Iltutmish belonged to the earlier Mamluk dynasty. The particular organised market-control scheme described is associated with Alauddin Khalji.",
+      "Ibrahim Lodi was a later Delhi Sultan. The specified market regulations date to Alauddin Khalji's reign.",
+      "Alauddin Khalji implemented extensive market controls that included fixing grain prices, supervision of merchants and maintaining grain stocks.",
+      "Balban ruled before the Khalji dynasty. He is not associated with the detailed grain-price and market-control system described."
+    ],
+    "rationale": "A. Incorrect. Iltutmish belonged to the earlier Mamluk dynasty. The particular organised market-control scheme described is associated with Alauddin Khalji.\n\nB. Incorrect. Ibrahim Lodi was a later Delhi Sultan. The specified market regulations date to Alauddin Khalji's reign.\n\nC. Correct. Alauddin Khalji implemented extensive market controls that included fixing grain prices, supervision of merchants and maintaining grain stocks.\n\nD. Incorrect. Balban ruled before the Khalji dynasty. He is not associated with the detailed grain-price and market-control system described.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. IGNOU eGyanKosh State and Economy, §20.7 Alauddin Khalji’s market control measures, PDF p9: https://www.egyankosh.ac.in/bitstream/123456789/99949/1/Unit-20.pdf#page=9. Author source and solution review complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-g12",
+    "chapterId": "ga-history",
+    "topicId": "colonial-constitutional-reforms",
+    "objective": "Recognise limited nomination of nonofficials into legislative Governor-General council through Indian Councils Act1861",
+    "difficulty": "medium",
+    "text": "Which Act made an early provision to nominate a few non-official members to the Governor-General's Council when it met for legislative work?",
+    "options": [
+      "Regulating Act 1773",
+      "Indian Councils Act 1861",
+      "Government of India Act 1858",
+      "Indian Councils Act 1909"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The 1773 Regulating Act reorganised Company government and created its Governor-General and council. The provision described belongs to the 1861 Act.",
+      "The Indian Councils Act 1861 allowed a limited number of non-official members to be nominated when the Governor-General's Council carried out legislative business. It was an early step in legislative representation.",
+      "The 1858 Act transferred government from the East India Company to the British Crown. The specified limited legislative nomination came in 1861.",
+      "The 1909 reforms came much later and expanded electoral and legislative arrangements. They were not the early nomination measure of 1861."
+    ],
+    "rationale": "A. Incorrect. The 1773 Regulating Act reorganised Company government and created its Governor-General and council. The provision described belongs to the 1861 Act.\n\nB. Correct. The Indian Councils Act 1861 allowed a limited number of non-official members to be nominated when the Governor-General's Council carried out legislative business. It was an early step in legislative representation.\n\nC. Incorrect. The 1858 Act transferred government from the East India Company to the British Crown. The specified limited legislative nomination came in 1861.\n\nD. Incorrect. The 1909 reforms came much later and expanded electoral and legislative arrangements. They were not the early nomination measure of 1861.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Parliament of India, Development of Parliamentary Institutions in Modern Times, p30: https://www.sansad.in/docs/flipbooks/Book/library/Parliament_of_India/files/basic-html/page30.html. Author source and solution review complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-g13",
+    "chapterId": "ga-polity",
+    "topicId": "directive-principles",
+    "objective": "Distinguish specific equal pay for equal work constitutional Directive Principle Article39(d)",
+    "difficulty": "medium",
+    "text": "Under the Directive Principles, which clause asks the State to direct its policy towards equal pay for equal work for men and women?",
+    "options": [
+      "Article 39(d)",
+      "Article 39(b)",
+      "Article 39(a)",
+      "Article 39(c)"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Article 39(d) expressly covers equal pay for equal work for men and women.",
+      "Article 39(b) concerns distribution of material resources to serve the common good. It does not state the equal pay principle.",
+      "Article 39(a) concerns adequate means of livelihood for men and women. The specific equal work and pay rule is in clause (d).",
+      "Article 39(c) addresses harmful concentration of wealth and means of production, rather than the equal pay provision."
+    ],
+    "rationale": "A. Correct. Article 39(d) expressly covers equal pay for equal work for men and women.\n\nB. Incorrect. Article 39(b) concerns distribution of material resources to serve the common good. It does not state the equal pay principle.\n\nC. Incorrect. Article 39(a) concerns adequate means of livelihood for men and women. The specific equal work and pay rule is in clause (d).\n\nD. Incorrect. Article 39(c) addresses harmful concentration of wealth and means of production, rather than the equal pay provision.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Legislative Department Constitution of India, Article39(a)-(d), PDF p99: https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf#page=99. Author source and solution review complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-g14",
+    "chapterId": "ga-polity",
+    "topicId": "constitutional-offices",
+    "objective": "Apply Article148(4) bar on further Union or State government office after CAG tenure",
+    "difficulty": "medium",
+    "text": "A former Comptroller and Auditor General of India leaves office. Which restriction follows directly from Article 148(4)?",
+    "options": [
+      "Eligibility for any State office but not for Union office",
+      "Eligibility for any Union office but not for State office",
+      "A mandatory five-year wait followed by automatic eligibility for both",
+      "Ineligibility for further office under either the Union or a State government"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The constitutional restriction also applies to offices under State governments. State office is not exempted.",
+      "The provision also bars further office under the Government of India; Union office is not exempted.",
+      "Article 148(4) does not establish a five-year waiting period that restores eligibility. Its restriction applies after the CAG ceases to hold the office.",
+      "Article 148(4) bars the former CAG from holding further office under the Government of India or any State government. This supports the independence of the audit office."
+    ],
+    "rationale": "A. Incorrect. The constitutional restriction also applies to offices under State governments. State office is not exempted.\n\nB. Incorrect. The provision also bars further office under the Government of India; Union office is not exempted.\n\nC. Incorrect. Article 148(4) does not establish a five-year waiting period that restores eligibility. Its restriction applies after the CAG ceases to hold the office.\n\nD. Correct. Article 148(4) bars the former CAG from holding further office under the Government of India or any State government. This supports the independence of the audit office.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. CAG of India, Constitutional provisions related to CAG, Article148(4): https://www.cag.gov.in/en/pages/single/2. Author source and solution review complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-g15",
+    "chapterId": "ga-economy",
+    "topicId": "public-finance",
+    "objective": "Explain automatic stabilising effect of proportional income tax in downturn",
+    "difficulty": "medium",
+    "text": "Suppose output and taxable household income fall in a recession. The proportional income tax rate stays unchanged, so household tax payments also fall without a new government decision. Why does this operate as an automatic stabiliser?",
+    "options": [
+      "Disposable income falls by a smaller absolute amount than gross income, moderating the fall in consumer spending",
+      "The unchanged rate means total tax income cannot change",
+      "Tax payments rise as household income falls, reinforcing the downturn",
+      "It requires Parliament to approve an entirely new tax rule each time income changes"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "An unchanged proportional tax rate applies to a smaller income base. Lower tax payments cushion the decrease in disposable income: its absolute fall is smaller than the fall in gross income, although the percentage changes can be equal. This can moderate the decline in spending.",
+      "An unchanged tax rate does not imply fixed tax revenue. Revenue changes when taxable income changes.",
+      "With proportional income tax, lower taxable income leads to lower payments, not higher payments at the same rate.",
+      "The adjustment occurs under an existing tax rule without a fresh decision. That is why it is automatic rather than discretionary."
+    ],
+    "rationale": "A. Correct. An unchanged proportional tax rate applies to a smaller income base. Lower tax payments cushion the decrease in disposable income: its absolute fall is smaller than the fall in gross income, although the percentage changes can be equal. This can moderate the decline in spending.\n\nB. Incorrect. An unchanged tax rate does not imply fixed tax revenue. Revenue changes when taxable income changes.\n\nC. Incorrect. With proportional income tax, lower taxable income leads to lower payments, not higher payments at the same rate.\n\nD. Incorrect. The adjustment occurs under an existing tax rule without a fresh decision. That is why it is automatic rather than discretionary.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NCERT Introductory Macroeconomics, Government Budget and Economy, automatic stabiliser discussion printed p77 PDF p12: https://ncert.nic.in/textbook/pdf/leec105.pdf#page=12. Author source and solution review complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-g16",
+    "chapterId": "ga-science",
+    "topicId": "physics-optics",
+    "objective": "Recognise Tyndall effect as light scattering by suspended or colloidal particles",
+    "difficulty": "medium",
+    "text": "A narrow light beam is passed through clear sugar solution and through a cloudy colloid. The beam's path is visible from the side in the colloid but not in the clear solution. Which effect accounts for the visible path?",
+    "options": [
+      "Total internal reflection",
+      "Tyndall effect",
+      "Electrolysis",
+      "Magnetic induction"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Total internal reflection occurs under particular conditions at a boundary between optical media. It is not the cause of the beam becoming visible through scattering.",
+      "Dispersed colloidal particles scatter incident light in different directions, allowing the beam path to be seen from the side. This is the Tyndall effect.",
+      "Electrolysis uses electric current to drive chemical changes. No such process is needed for the observed scattering.",
+      "Magnetic induction concerns magnetic fields or magnetisation, not the visibility of a beam due to particles scattering light."
+    ],
+    "rationale": "A. Incorrect. Total internal reflection occurs under particular conditions at a boundary between optical media. It is not the cause of the beam becoming visible through scattering.\n\nB. Correct. Dispersed colloidal particles scatter incident light in different directions, allowing the beam path to be seen from the side. This is the Tyndall effect.\n\nC. Incorrect. Electrolysis uses electric current to drive chemical changes. No such process is needed for the observed scattering.\n\nD. Incorrect. Magnetic induction concerns magnetic fields or magnetisation, not the visibility of a beam due to particles scattering light.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NCERT Exploration Grade 9, §5.5 Tyndall effect PDF p16: https://ncert.nic.in/textbook/pdf/iesc105.pdf#page=16. Author source and solution review complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-g17",
+    "chapterId": "ga-science",
+    "topicId": "atomic-structure",
+    "objective": "Distinguish isobars by equal mass number and unequal atomic numbers from isotopes",
+    "difficulty": "medium",
+    "text": "Atom P has 16 protons and 20 neutrons. Atom Q has 18 protons and 18 neutrons. How are these two atoms classified relative to one another?",
+    "options": [
+      "Isotopes of the same element",
+      "Atoms with equal neutron numbers",
+      "Isobars",
+      "Atoms of the same element"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Isotopes must have the same proton number but different neutron numbers. Here the proton numbers are 16 and 18.",
+      "The neutron counts are 20 and 18, which are not equal.",
+      "Mass number of P = 16 + 20 = 36; mass number of Q = 18 + 18 = 36. Their proton numbers differ, so they are different elements with equal mass numbers: isobars.",
+      "Element identity depends on proton number. P and Q differ in proton number and therefore cannot be atoms of the same element."
+    ],
+    "rationale": "A. Incorrect. Isotopes must have the same proton number but different neutron numbers. Here the proton numbers are 16 and 18.\n\nB. Incorrect. The neutron counts are 20 and 18, which are not equal.\n\nC. Correct. Mass number of P = 16 + 20 = 36; mass number of Q = 18 + 18 = 36. Their proton numbers differ, so they are different elements with equal mass numbers: isobars.\n\nD. Incorrect. Element identity depends on proton number. P and Q differ in proton number and therefore cannot be atoms of the same element.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NCERT Exploration Grade 9, §8.9.2 Isobars PDF p17: https://ncert.nic.in/textbook/pdf/iesc108.pdf#page=17. Author source and solution review complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-g18",
+    "chapterId": "ga-geography",
+    "topicId": "river-systems",
+    "objective": "Identify Teesta tributary of Brahmaputra that flows through Sikkim West Bengal and Bangladesh",
+    "difficulty": "medium",
+    "text": "The Teesta flows through Sikkim and West Bengal before entering Bangladesh. It joins the river system of which major river there?",
+    "options": [
+      "Godavari",
+      "Mahanadi",
+      "Narmada",
+      "Brahmaputra"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Godavari is a peninsular river flowing towards the Bay of Bengal; Teesta does not feed it.",
+      "Mahanadi drains parts of central and eastern peninsular India and reaches the Bay of Bengal in Odisha. It is not the Teesta's parent river.",
+      "Narmada flows west across central India to the Arabian Sea. It is geographically separate from the Teesta basin.",
+      "Teesta is a major tributary of the Brahmaputra. It drains Himalayan regions in Sikkim and West Bengal and joins the Brahmaputra system in Bangladesh."
+    ],
+    "rationale": "A. Incorrect. Godavari is a peninsular river flowing towards the Bay of Bengal; Teesta does not feed it.\n\nB. Incorrect. Mahanadi drains parts of central and eastern peninsular India and reaches the Bay of Bengal in Odisha. It is not the Teesta's parent river.\n\nC. Incorrect. Narmada flows west across central India to the Arabian Sea. It is geographically separate from the Teesta basin.\n\nD. Correct. Teesta is a major tributary of the Brahmaputra. It drains Himalayan regions in Sikkim and West Bengal and joins the Brahmaputra system in Bangladesh.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Ministry of Environment, Teesta River Basin Study chapter 4 hydrology PDF p86: https://www.moef.gov.in/uploads/2023/03/New%20Teesta%20Final%20Report%2011052022%20compressed.pdf#page=86; Sikkim government geography: https://www.sikkim.gov.in/department/departmentmenudetails?url=Menu%3Dtourism-civil-aviation-department%2Fgeography. Author source and solution review complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-g19",
+    "chapterId": "ga-economy",
+    "topicId": "human-capital",
+    "objective": "Recognise training and health investment as building human capital rather than physical assets",
+    "difficulty": "medium",
+    "text": "A district invests in vocational training and nutrition programmes to improve workers' long-term productive ability. Which type of capital is directly being developed?",
+    "options": [
+      "Human capital",
+      "Physical capital only",
+      "Financial capital only",
+      "Natural capital"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Education, skills and health develop people's capacity to work and participate productively. These investments directly improve human capital.",
+      "Physical capital consists of productive equipment, buildings and infrastructure. Training and nutrition primarily improve people rather than machinery.",
+      "Financial capital concerns funds and financial resources. Money finances the programmes, but their direct purpose is developing people's capabilities.",
+      "Natural capital consists of environmental resources and ecosystems. The stated programmes focus on human skills and health instead."
+    ],
+    "rationale": "A. Correct. Education, skills and health develop people's capacity to work and participate productively. These investments directly improve human capital.\n\nB. Incorrect. Physical capital consists of productive equipment, buildings and infrastructure. Training and nutrition primarily improve people rather than machinery.\n\nC. Incorrect. Financial capital concerns funds and financial resources. Money finances the programmes, but their direct purpose is developing people's capabilities.\n\nD. Incorrect. Natural capital consists of environmental resources and ecosystems. The stated programmes focus on human skills and health instead.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. World Bank Human Capital Data Portal, definition and investment overview: https://humancapital.worldbank.org/en/about; World Bank Human Capital Project FAQ PDF p1: https://pubdocs.worldbank.org/en/929181537976015329/public-FAQs-on-HCP-and-HCI-Sept25-document.pdf#page=1. Author source and solution review complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-g20",
+    "chapterId": "ga-culture",
+    "topicId": "traditional-theatre",
+    "objective": "Recognise coastal Karnataka Tenkutittu and Badagutittu schools of Yakshagana traditional theatre",
+    "difficulty": "medium",
+    "text": "Tenkutittu and Badagutittu are regional styles of a coastal Karnataka theatre tradition combining colourful costume, dialogue, dance and music. Which tradition is this?",
+    "options": [
+      "Ravana Chhaya",
+      "Yakshagana",
+      "Koodiyattam",
+      "Mudiyettu"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Ravana Chhaya is a shadow puppet tradition associated with Odisha, rather than the coastal styles named here.",
+      "Tenkutittu and Badagutittu are recognised regional schools of Yakshagana, a traditional musical dance-drama associated especially with coastal Karnataka.",
+      "Koodiyattam is a Sanskrit theatre tradition of Kerala. The named coastal Karnataka schools belong to Yakshagana.",
+      "Mudiyettu is a ritual theatre and dance-drama tradition of Kerala. It is not the tradition with these two named styles."
+    ],
+    "rationale": "A. Incorrect. Ravana Chhaya is a shadow puppet tradition associated with Odisha, rather than the coastal styles named here.\n\nB. Correct. Tenkutittu and Badagutittu are recognised regional schools of Yakshagana, a traditional musical dance-drama associated especially with coastal Karnataka.\n\nC. Incorrect. Koodiyattam is a Sanskrit theatre tradition of Kerala. The named coastal Karnataka schools belong to Yakshagana.\n\nD. Incorrect. Mudiyettu is a ritual theatre and dance-drama tradition of Kerala. It is not the tradition with these two named styles.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. IGNCA Traditional Theatre Festival, coastal Karnataka Yakshagana regional style discussion: https://ignca.gov.in/traditional-theatre-festival/; Sangeet Natak Akademi intangible cultural heritage register item164: https://sangeetnatak.gov.in/sections/ICH. Author source and solution review complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-g21",
+    "chapterId": "ga-polity",
+    "topicId": "local-government",
+    "objective": "Apply Article243E six-month election deadline exception and remainder-only term after early Panchayat dissolution",
+    "difficulty": "difficult",
+    "text": "Panchayat A is dissolved with 14 months of its original five-year term remaining. Panchayat B is dissolved with only four months remaining. Under Article 243E, which statement is correct?",
+    "options": [
+      "Both replacements must be elected within six months and each begins a fresh five-year term.",
+      "A can wait until the original term ends, but B must immediately have an interim election.",
+      "Neither has to hold an interim election because both were dissolved before the original term expired.",
+      "A must have an election completed within six months of dissolution, and its replacement serves only until the original term would have expired; B need not have an interim election for its four remaining months."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "B has less than six months left, so the Constitution does not require an interim election. A's replacement does not receive a new five-year term; it serves the remaining period.",
+      "This reverses the exception. A has more than six months left and must have an election within six months. B has less than six months left and the exception applies.",
+      "Early dissolution does not automatically eliminate the election requirement. Only the less-than-six-month remainder exception applies to B.",
+      "Article 243E(3) requires elections within six months after early dissolution unless the remaining term is less than six months. A has 14 months left, while B has only four. Article 243E(4) restricts any replacement elected after early dissolution to the period still left before the original term's expiry."
+    ],
+    "rationale": "A. Incorrect. B has less than six months left, so the Constitution does not require an interim election. A's replacement does not receive a new five-year term; it serves the remaining period.\n\nB. Incorrect. This reverses the exception. A has more than six months left and must have an election within six months. B has less than six months left and the exception applies.\n\nC. Incorrect. Early dissolution does not automatically eliminate the election requirement. Only the less-than-six-month remainder exception applies to B.\n\nD. Correct. Article 243E(3) requires elections within six months after early dissolution unless the remaining term is less than six months. A has 14 months left, while B has only four. Article 243E(4) restricts any replacement elected after early dissolution to the period still left before the original term's expiry.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Legislative Department Constitution of India, Article243E(3)–(4), printed p122 PDF p153: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=153. Author source and solution review complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-g22",
+    "chapterId": "ga-economy",
+    "topicId": "consumer-budget",
+    "objective": "Infer changes in consumer budget intercepts and trade-off when income and one good price change",
+    "difficulty": "difficult",
+    "text": "A household has a budget of ₹600 for two goods. Good A costs ₹40 and good B costs ₹20 per unit. Later the budget rises to ₹720, A's price rises to ₹60 and B's price stays ₹20. Which combination correctly gives the maximum units of A alone, B alone, and the absolute slope of the new budget line with A on the horizontal axis?",
+    "options": [
+      "18 A, 36 B, slope 2",
+      "12 A, 36 B, slope 3",
+      "12 A, 30 B, slope 2",
+      "15 A, 36 B, slope 1/3"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "18 A uses the new budget but the old price of A: 720 ÷ 40 = 18. Slope 2 also uses the old price ratio. The new A price is ₹60.",
+      "The new budget line is 60A + 20B = 720. With B = 0, A = 720 ÷ 60 = 12. With A = 0, B = 720 ÷ 20 = 36. Rearranging B = 36 − 3A gives slope −3 and absolute slope 3.",
+      "12 A is correct, but 30 B uses the old budget, and slope 2 uses the old price ratio. With the new budget and prices, B is 36 and the absolute slope is 3.",
+      "15 A is the old A-only maximum, while slope 1/3 inverts the price ratio for the stated horizontal and vertical axes. The new absolute slope is 60 ÷ 20 = 3."
+    ],
+    "rationale": "A. Incorrect. 18 A uses the new budget but the old price of A: 720 ÷ 40 = 18. Slope 2 also uses the old price ratio. The new A price is ₹60.\n\nB. Correct. The new budget line is 60A + 20B = 720. With B = 0, A = 720 ÷ 60 = 12. With A = 0, B = 720 ÷ 20 = 36. Rearranging B = 36 − 3A gives slope −3 and absolute slope 3.\n\nC. Incorrect. 12 A is correct, but 30 B uses the old budget, and slope 2 uses the old price ratio. With the new budget and prices, B is 36 and the absolute slope is 3.\n\nD. Incorrect. 15 A is the old A-only maximum, while slope 1/3 inverts the price ratio for the stated horizontal and vertical axes. The new absolute slope is 60 ÷ 20 = 3.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NCERT Introductory Microeconomics, consumer budget equations and slope, printed pp16–17 PDF pp9–10: https://www.ncert.nic.in/textbook/pdf/leec202.pdf#page=9 and https://www.ncert.nic.in/textbook/pdf/leec202.pdf#page=10. Author source and solution review complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-g23",
+    "chapterId": "ga-science",
+    "topicId": "physics-motion",
+    "objective": "Infer mass and lift acceleration from paired apparent weight readings with opposite acceleration directions",
+    "difficulty": "difficult",
+    "text": "A person stands on a scale in a lift. When the lift accelerates upward at a constant magnitude a, the scale reads 720 N. When it accelerates downward with the same magnitude, the scale reads 480 N. Find the person's mass and acceleration magnitude. Take g = 10 m/s².",
+    "options": [
+      "60 kg and 2 m/s²",
+      "72 kg and 2 m/s²",
+      "48 kg and 4 m/s²",
+      "60 kg and 4 m/s²"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Upward acceleration: normal force m(g+a) = 720. Downward acceleration: m(g−a) = 480. Adding: 2mg = 1,200, so m = 1,200 ÷ 20 = 60 kg. Subtracting: 2ma = 240, so a = 240 ÷ 120 = 2 m/s².",
+      "72 kg treats the 720 N apparent reading as true weight by dividing it by g. The lift is accelerating, so the true weight is the mean of the two readings, 600 N.",
+      "48 kg treats 480 N as true weight, ignoring downward acceleration. Neither this mass nor the given 4 m/s² satisfies the two readings.",
+      "The mass is correct, but the reading difference is 2ma, not ma. Divide 240 by twice the mass, 120, to obtain 2 m/s²."
+    ],
+    "rationale": "A. Correct. Upward acceleration: normal force m(g+a) = 720. Downward acceleration: m(g−a) = 480. Adding: 2mg = 1,200, so m = 1,200 ÷ 20 = 60 kg. Subtracting: 2ma = 240, so a = 240 ÷ 120 = 2 m/s².\n\nB. Incorrect. 72 kg treats the 720 N apparent reading as true weight by dividing it by g. The lift is accelerating, so the true weight is the mean of the two readings, 600 N.\n\nC. Incorrect. 48 kg treats 480 N as true weight, ignoring downward acceleration. Neither this mass nor the given 4 m/s² satisfies the two readings.\n\nD. Incorrect. The mass is correct, but the reading difference is 2ma, not ma. Divide 240 by twice the mass, 120, to obtain 2 m/s².",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. OpenStax College Physics Section Summary, normal force during acceleration and Newton's second law: https://openstax.org/books/college-physics/pages/4-section-summary; Apparent weight explanation: https://openstax.org/books/astronomy/pages/24-1-introducing-general-relativity. Author source and solution review complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-g24",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-stoichiometry",
+    "objective": "Determine empirical ratio then molecular formula from measured element masses and molar mass",
+    "difficulty": "difficult",
+    "text": "A pure molecular compound contains 12 g of carbon, 2 g of hydrogen and 8 g of oxygen in one sample. Its molar mass is 88 g/mol. Using atomic masses C = 12, H = 1, O = 16, find its molecular formula.",
+    "options": [
+      "C2H4O",
+      "CH2O",
+      "C4H8O2",
+      "C4H4O4"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "C2H4O is the empirical formula resulting from the mole ratio, but its molar mass is only 44 g/mol. The molecular formula must have twice those subscripts.",
+      "CH2O gives a 1:2:1 ratio and formula mass 30, incompatible with the measured 1:2:0.5 mole ratio and 88 g/mol molar mass.",
+      "Convert each element mass into moles: C = 12/12 = 1; H = 2/1 = 2; O = 8/16 = 0.5. Divide by the smallest, 0.5, giving 2:4:1. Empirical formula = C2H4O and its formula mass = 24 + 4 + 16 = 44. Molar mass 88 ÷ 44 = 2, so multiply every empirical subscript by two: C4H8O2.",
+      "C4H4O4 has a 1:1:1 ratio and molar mass 48 + 4 + 64 = 116 g/mol. Both contradict the measured composition and molar mass."
+    ],
+    "rationale": "A. Incorrect. C2H4O is the empirical formula resulting from the mole ratio, but its molar mass is only 44 g/mol. The molecular formula must have twice those subscripts.\n\nB. Incorrect. CH2O gives a 1:2:1 ratio and formula mass 30, incompatible with the measured 1:2:0.5 mole ratio and 88 g/mol molar mass.\n\nC. Correct. Convert each element mass into moles: C = 12/12 = 1; H = 2/1 = 2; O = 8/16 = 0.5. Divide by the smallest, 0.5, giving 2:4:1. Empirical formula = C2H4O and its formula mass = 24 + 4 + 16 = 44. Molar mass 88 ÷ 44 = 2, so multiply every empirical subscript by two: C4H8O2.\n\nD. Incorrect. C4H4O4 has a 1:1:1 ratio and molar mass 48 + 4 + 64 = 116 g/mol. Both contradict the measured composition and molar mass.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NCERT Some Basic Concepts of Chemistry, §1.9.1 empirical/molecular formula method PDF pp19–20: https://ncert.nic.in/textbook/pdf/kech101.pdf#page=19 and https://ncert.nic.in/textbook/pdf/kech101.pdf#page=20. Author source and solution review complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-g25",
+    "chapterId": "ga-geography",
+    "topicId": "atmospheric-processes",
+    "objective": "Calculate relative humidity after saturation by cooling and rewarming without evaporating condensate",
+    "difficulty": "difficult",
+    "text": "An air parcel initially has relative humidity 45% and saturation vapour pressure 40 hPa. At constant total pressure it cools until the saturation vapour pressure is 15 hPa; excess vapour condenses and the liquid is removed. It is then warmed at the same total pressure without gaining or losing water vapour until saturation vapour pressure becomes 30 hPa. Assuming equilibrium, what are its relative humidities just after condensation and after warming?",
+    "options": [
+      "120% and 60%",
+      "100% and 60%",
+      "100% and 50%",
+      "45% and 50%"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "These values retain the original actual vapour pressure of 18 hPa throughout. At equilibrium after cooling, 18 hPa cannot persist when saturation pressure is 15 hPa; condensation reduces the vapour pressure.",
+      "The first value is correct, but 60% uses the original 18 hPa after warming. Condensate has been removed, leaving 15 hPa of actual vapour pressure and RH 50%.",
+      "Initial actual vapour pressure = 0.45 × 40 = 18 hPa. Cooling reduces the saturation value to 15 hPa, so condensation removes excess vapour until actual pressure is 15 hPa and RH is 100%. After condensate removal, constant-pressure warming without changing vapour content keeps actual vapour pressure at 15 hPa. RH = (15/30) × 100 = 50%.",
+      "The first value incorrectly retains the original 45% despite saturation and condensation. At the end of cooling, RH is 100%. The later 50% is correct."
+    ],
+    "rationale": "A. Incorrect. These values retain the original actual vapour pressure of 18 hPa throughout. At equilibrium after cooling, 18 hPa cannot persist when saturation pressure is 15 hPa; condensation reduces the vapour pressure.\n\nB. Incorrect. The first value is correct, but 60% uses the original 18 hPa after warming. Condensate has been removed, leaving 15 hPa of actual vapour pressure and RH 50%.\n\nC. Correct. Initial actual vapour pressure = 0.45 × 40 = 18 hPa. Cooling reduces the saturation value to 15 hPa, so condensation removes excess vapour until actual pressure is 15 hPa and RH is 100%. After condensate removal, constant-pressure warming without changing vapour content keeps actual vapour pressure at 15 hPa. RH = (15/30) × 100 = 50%.\n\nD. Incorrect. The first value incorrectly retains the original 45% despite saturation and condensation. At the end of cooling, RH is 100%. The later 50% is correct.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive SSC CHSL Tier I 2026 syllabus-aligned practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22: https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. US National Weather Service, atmospheric water vapour and relative humidity definition, technical memorandum PDF p22: https://preview.weather.gov/media/wrh/online_publications/TMs/TM-18.pdf#page=22; Discussion on Humidity: https://www.weather.gov/lmk/humidity. Author source and solution review complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  }
+]
