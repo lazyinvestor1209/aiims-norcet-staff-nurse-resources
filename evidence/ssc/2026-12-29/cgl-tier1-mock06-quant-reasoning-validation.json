@@ -47,7 +47,7 @@
     },
     {
       "path": "cgl-tier1-mock06-reasoning.json",
-      "sha256": "93e832667360776dc191262ddddca41c99721e7c5286b9a849afce32292db701"
+      "sha256": "6c25981613849c1d641eb25e8eaf7021219688347a77b93379437c501069dd85"
     }
   ],
   "quantAuthorRecalculation": [
@@ -384,6 +384,7 @@
     ],
     "correctedAllSources": true,
     "keysIdsDifficultyPreserved": true,
-    "reviewPending": true
+    "reviewPending": true,
+    "followup": "Removed an inaccurate incidental claim about condition-specific minima in r18. Route C is fastest in wet conditions, but the correct minimax comparison is unchanged."
   }
 }

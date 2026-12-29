@@ -560,10 +560,10 @@
     "optionRationales": [
       "Route A's worst-case time is 42 minutes.",
       "Route B's worst-case time is 36 minutes.",
-      "For each route take its largest time: A=42, B=36, C=33, D=40. Compare these worst cases: 33<36<40<42. Route C has the smallest worst-case time and is selected, even though it has no individual minimum among the given conditions.",
+      "For each route take its largest time: A=42, B=36, C=33, D=40. Compare these worst cases: 33<36<40<42. Route C has the smallest worst-case time and is selected.",
       "Route D's worst-case time is 40 minutes."
     ],
-    "rationale": "A. Incorrect. Route A's worst-case time is 42 minutes.\n\nB. Incorrect. Route B's worst-case time is 36 minutes.\n\nC. Correct. For each route take its largest time: A=42, B=36, C=33, D=40. Compare these worst cases: 33<36<40<42. Route C has the smallest worst-case time and is selected, even though it has no individual minimum among the given conditions.\n\nD. Incorrect. Route D's worst-case time is 40 minutes.",
+    "rationale": "A. Incorrect. Route A's worst-case time is 42 minutes.\n\nB. Incorrect. Route B's worst-case time is 36 minutes.\n\nC. Correct. For each route take its largest time: A=42, B=36, C=33, D=40. Compare these worst cases: 33<36<40<42. Route C has the smallest worst-case time and is selected.\n\nD. Incorrect. Route D's worst-case time is 40 minutes.",
     "reviewed": false,
     "source": {
       "kind": "original",
