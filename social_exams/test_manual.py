@@ -33,7 +33,9 @@ class ManualExamsTests(unittest.TestCase):
                         self.assertEqual(media.kind,m.KINDS[command])
                         self.assertIn(media.seconds,(56,51))
                         self.assertTrue(all(im.size==(1080,1920) for im in media.frames))
-                    self.assertIn("sarkaripe",caption.lower())
+                    self.assertIn("@sarkaripe.exams",caption)
+                    self.assertIn("www.justmockai.com",caption)
+                    self.assertIn("#JustMockAI",caption)
                     if command=="visual":self.assertIn(questions[0].topic,m.DIAGRAMS)
                     used.extend(q.id for q in questions);stems.extend(q.fingerprint for q in questions)
 
@@ -43,16 +45,16 @@ class ManualExamsTests(unittest.TestCase):
                 data=p.fresh()
                 data["slots"]["2031-03-04-0600"]={"status":"published"}
                 state=Mock(data=data)
-                api=Mock();api.publish.return_value="12345";api.build.return_value="99"
+                api=Mock(verified_username=p.ACCOUNT);api.publish.return_value="12345";api.build.return_value="99"
                 api.verified_permalink.return_value="https://www.instagram.com/p/Example/"
                 hosted=Mock(ref="refs/heads/temporary",commit="f"*40)
                 e=event(command,i+1)
                 questions=m.select(command,e.key,[],[])
-                with patch.object(p,"authorize_manual",return_value=e),patch.object(p,"configured_exams_user_id"),patch.object(p,"current_main"),patch.object(p,"State",return_value=state),patch.object(p.tempfile,"TemporaryDirectory",return_value=SimpleNamespace(name="/tmp/exams-manual-test",cleanup=lambda:None)),patch.object(p,"meta",return_value=api),patch.object(p,"verify_account",return_value="202"),patch.object(p,"build_manual",return_value=(questions,[],"caption","reviewed_bank")),patch.object(p,"build") as scheduled,patch.object(p,"encode",return_value={"reel.mp4":"x","cover.jpg":"y"}),patch.object(p,"TemporaryMedia",return_value=hosted),patch.object(p,"TemporaryReelMedia",return_value=hosted),patch.object(p,"validate_public_images"),patch.object(p,"validate_public_reel"),patch.object(p,"build_reel",return_value="99"),patch.object(p,"verified_reel_permalink",return_value="https://www.instagram.com/reel/Example/"):
+                with patch.object(p,"authorize_manual",return_value=e),patch.object(p,"configured_exams_user_id"),patch.object(p,"current_main"),patch.object(p,"State",return_value=state),patch.object(p.tempfile,"TemporaryDirectory",return_value=SimpleNamespace(name="/tmp/exams-manual-test",cleanup=lambda:None)),patch.object(p,"meta",return_value=api),patch.object(p,"verify_account",return_value="17841476010893269"),patch.object(p,"build_manual",return_value=(questions,[],"caption","reviewed_bank")),patch.object(p,"build") as scheduled,patch.object(p,"encode",return_value={"reel.mp4":"x","cover.jpg":"y"}),patch.object(p,"TemporaryMedia",return_value=hosted),patch.object(p,"TemporaryReelMedia",return_value=hosted),patch.object(p,"validate_public_images"),patch.object(p,"validate_public_reel"),patch.object(p,"build_reel",return_value="99"),patch.object(p,"verified_reel_permalink",return_value="https://www.instagram.com/reel/Example/"):
                     p.live(trigger="owner_manual",manual=True)
                     p.live(trigger="owner_manual",manual=True)
                     scheduled.assert_not_called()
-                    api.publish.assert_called_once_with("202","99")
+                    api.publish.assert_called_once_with("17841476010893269","99")
                 self.assertEqual(len(data["slots"]),2)
                 self.assertEqual(data["slots"]["2031-03-04-0600"],{"status":"published"})
                 entry=data["slots"][e.key]
@@ -66,7 +68,7 @@ class ManualExamsTests(unittest.TestCase):
     def test_comment_changed_before_reservation_never_publishes(self):
         e=event("mcq");data=p.fresh();state=Mock(data=data)
         questions=m.select(e.command,e.key,[],[])
-        with patch.object(p,"authorize_manual",side_effect=[e,ValueError("edited")]),patch.object(p,"configured_exams_user_id"),patch.object(p,"current_main"),patch.object(p,"State",return_value=state),patch.object(p.tempfile,"TemporaryDirectory",return_value=SimpleNamespace(name="/tmp/exams-manual-test",cleanup=lambda:None)),patch.object(p,"meta",return_value=Mock()) as meta,patch.object(p,"verify_account",return_value="202"),patch.object(p,"build_manual",return_value=(questions,[],"caption","reviewed_bank")),patch.object(p,"TemporaryMedia") as host:
+        with patch.object(p,"authorize_manual",side_effect=[e,ValueError("edited")]),patch.object(p,"configured_exams_user_id"),patch.object(p,"current_main"),patch.object(p,"State",return_value=state),patch.object(p.tempfile,"TemporaryDirectory",return_value=SimpleNamespace(name="/tmp/exams-manual-test",cleanup=lambda:None)),patch.object(p,"meta",return_value=Mock(verified_username=p.ACCOUNT)) as meta,patch.object(p,"verify_account",return_value="17841476010893269"),patch.object(p,"build_manual",return_value=(questions,[],"caption","reviewed_bank")),patch.object(p,"TemporaryMedia") as host:
             with self.assertRaisesRegex(ValueError,"edited"):p.live(trigger="owner_manual",manual=True)
             host.assert_not_called();state.save.assert_not_called();meta.return_value.publish.assert_not_called()
             self.assertEqual(data["slots"],{})
@@ -74,8 +76,8 @@ class ManualExamsTests(unittest.TestCase):
     def test_pre_intent_manual_failure_does_not_block_nominal_but_replay_stays_closed(self):
         e=event("mcq");data=p.fresh();state=Mock(data=data)
         questions=m.select(e.command,e.key,[],[])
-        api=Mock(); hosted=Mock(ref="refs/heads/temporary",commit="f"*40)
-        with patch.object(p,"authorize_manual",side_effect=[e,e,ValueError("edited"),e]),patch.object(p,"configured_exams_user_id"),patch.object(p,"current_main"),patch.object(p,"State",return_value=state),patch.object(p.tempfile,"TemporaryDirectory",return_value=SimpleNamespace(name="/tmp/exams-manual-test",cleanup=lambda:None)),patch.object(p,"meta",return_value=api),patch.object(p,"verify_account",return_value="202"),patch.object(p,"build_manual",return_value=(questions,[],"caption","reviewed_bank")),patch.object(p,"TemporaryMedia",return_value=hosted),patch.object(p,"validate_public_images"):
+        api=Mock(verified_username=p.ACCOUNT); hosted=Mock(ref="refs/heads/temporary",commit="f"*40)
+        with patch.object(p,"authorize_manual",side_effect=[e,e,ValueError("edited"),e]),patch.object(p,"configured_exams_user_id"),patch.object(p,"current_main"),patch.object(p,"State",return_value=state),patch.object(p.tempfile,"TemporaryDirectory",return_value=SimpleNamespace(name="/tmp/exams-manual-test",cleanup=lambda:None)),patch.object(p,"meta",return_value=api),patch.object(p,"verify_account",return_value="17841476010893269"),patch.object(p,"build_manual",return_value=(questions,[],"caption","reviewed_bank")),patch.object(p,"TemporaryMedia",return_value=hosted),patch.object(p,"validate_public_images"):
             with self.assertRaisesRegex(ValueError,"edited"):p.live(trigger="owner_manual",manual=True)
             p.validate_state(data)
             entry=data["slots"][e.key]
@@ -99,9 +101,9 @@ class ManualExamsTests(unittest.TestCase):
     def test_ambiguous_after_durable_intent_stays_blocked(self):
         e=event("mcq");data=p.fresh();state=Mock(data=data)
         questions=m.select(e.command,e.key,[],[])
-        api=Mock();api.build.return_value="99"
+        api=Mock(verified_username=p.ACCOUNT);api.build.return_value="99"
         hosted=Mock(ref="refs/heads/temporary",commit="f"*40)
-        with patch.object(p,"authorize_manual",side_effect=[e,e,e,ValueError("edited after intent")]),patch.object(p,"configured_exams_user_id"),patch.object(p,"current_main"),patch.object(p,"State",return_value=state),patch.object(p.tempfile,"TemporaryDirectory",return_value=SimpleNamespace(name="/tmp/exams-manual-test",cleanup=lambda:None)),patch.object(p,"meta",return_value=api),patch.object(p,"verify_account",return_value="202"),patch.object(p,"build_manual",return_value=(questions,[],"caption","reviewed_bank")),patch.object(p,"TemporaryMedia",return_value=hosted),patch.object(p,"validate_public_images"):
+        with patch.object(p,"authorize_manual",side_effect=[e,e,e,ValueError("edited after intent")]),patch.object(p,"configured_exams_user_id"),patch.object(p,"current_main"),patch.object(p,"State",return_value=state),patch.object(p.tempfile,"TemporaryDirectory",return_value=SimpleNamespace(name="/tmp/exams-manual-test",cleanup=lambda:None)),patch.object(p,"meta",return_value=api),patch.object(p,"verify_account",return_value="17841476010893269"),patch.object(p,"build_manual",return_value=(questions,[],"caption","reviewed_bank")),patch.object(p,"TemporaryMedia",return_value=hosted),patch.object(p,"validate_public_images"):
             with self.assertRaisesRegex(ValueError,"edited after intent"):p.live(trigger="owner_manual",manual=True)
             api.publish.assert_not_called()
             self.assertEqual(data["slots"][e.key]["status"],"publishing")

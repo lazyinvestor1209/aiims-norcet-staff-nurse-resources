@@ -1,6 +1,6 @@
-# SarkariPe Exams Instagram publisher
+# JustMockAI Exams Instagram publisher
 
-Target only **@sarkaripe.exams**. Do not modify Nursing automation, templates, credentials,
+Target the existing immutable Exams Instagram account only. Its legacy profile is **@sarkaripe.exams**, and the approved rename is **@justmockai.exams**; the new username is accepted only for the same pinned numeric Graph ID. Offline previews intentionally retain the old handle; live posts use the exact username verified by Meta before rendering, and recheck it before reserve and intent. Do not modify Nursing automation, templates, credentials,
 state or website. Preserve source IDs and existing confirmed ledger entries.
 
 ## Owner-approved daily schedule (IST)
@@ -21,7 +21,7 @@ state or website. Preserve source IDs and existing confirmed ledger entries.
   no rerun publication, and recognize existing legacy :30 slot entries on migration.
 
 ## Brand and content
-- Fixed navy, ivory, amber, mint answer panel and official blue logo/Pe wordmark.
+- Fixed navy, ivory, amber and mint answer panel. Use the official website favicon and JustMockAI wordmark (navy #163B66 JustMock and violet #6D28D9 AI), with white contrast plaque on dark header.
   SSC CGL · CHSL · MTS labels; CGL PAST-EXAM TOPIC and ORIGINAL PRACTICE describe
   evidence truthfully (not authenticated PYQs). 1080×1350 carousel, 1080×1920 Reel.
 - All answers use natural, detailed plain English, simple calculations, reasons and
@@ -33,7 +33,7 @@ state or website. Preserve source IDs and existing confirmed ledger entries.
   templates. Missing/quota-limited/rejected Gemini or unsuitable draft uses the original
   reviewed bank, never Nursing's credentials. Live verify-gemini requires actual AI success.
 - 1,005 eligible original practice items across 16 observed topics are the initial bank, not the long-term limit. Renewable checked exercises generate new parameter combinations at runtime; factual/vocabulary revision is labelled, never counted as a fresh fact. Replenish authoritative source cards regularly for genuinely new GK and vocabulary facts. The five-year inventory simulation exercises 7,308 slots and 16,443 question slots with no API calls; this is not an uptime guarantee. Keep the randomized balanced subject rotation and honest provenance.
-- Approved slide 6 makes sarkaripe.pages.dev prominent, offers a daily study streak and
+- Approved slide 6 makes www.justmockai.com prominent, offers a daily study streak and
   advertises verified available free SSC MCQs, full mocks, daily practice, accuracy and practice
   history without hard-coded question counts. No unverified claims,
   fake counts or misleading links. Update wording only after verified feature launch.
@@ -46,7 +46,7 @@ state or website. Preserve source IDs and existing confirmed ledger entries.
 1. Keep `EXAMS_IG_USER_ID` as the exact numeric Exams Graph account ID, never Nursing's.
 2. Store dedicated `EXAMS_IG_ACCESS_TOKEN` and separate `EXAMS_GEMINI_API_KEY` as Actions
    secrets. Set variable `EXAMS_IG_TOKEN_SOURCE=dedicated`; no Nursing/shared token fallback.
-3. Run **verify-dedicated-token** on main; exact ID/username/available publishing quota,
+3. Run **verify-dedicated-token** on main; exact ID/allowed current username/available publishing quota,
    no media or ledger writes. Success marker: EXAMS_ACCOUNT_VERIFIED.
 4. Run **verify-gemini** for slots 6, 10, 14, 18 as needed; requires live approved Gemini draft. An exact-main push with [exams-gemini-check] in the commit message also performs a read-only slot-6 verification without an Instagram token. Fixed EXAMS_GEMINI_DRAFT/REVIEW/FINAL categories report safe HTTP, schema, numeric, review and layout failures. At most four API calls across primary, alternate and review; no raw responses/credentials.
    **preview** creates reviewed-bank artifacts without credentials. Inspect before enabling.
@@ -81,4 +81,4 @@ ledger state manually before enabling more posts. Reverify credential access aft
   visual and formula lessons. Captions ask the same specific response. Keep the
   question and all options large, strongly contrasting and within mobile-safe zones.
 - Do not change publishing schedule, credentials, owner gates, ledgers, question
-  identities, recovery controls, duplicate prevention, brand colours or audio source.
+  identities, recovery controls, duplicate prevention, approved JustMockAI brand colours or audio source.

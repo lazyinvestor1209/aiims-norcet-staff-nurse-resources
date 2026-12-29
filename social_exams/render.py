@@ -1,4 +1,4 @@
-"""SarkariPe Exams visual identity v2: deep navy, warm ivory and amber.
+"""JustMockAI Exams visual identity v2: deep navy, warm ivory and amber.
 Every card uses the same fixed template family; Nursing artwork is untouched.
 """
 from PIL import Image,ImageDraw
@@ -6,9 +6,8 @@ from hashlib import sha256
 import approved_template as t
 from bank import subject_for
 from priority import eligible
+from branding import NAME, DOMAIN, current_handle, paste_logo, wordmark, WORDMARK_NAVY
 
-HANDLE="@sarkaripe.exams"
-DOMAIN="sarkaripe.pages.dev"
 LABEL="CGL PAST-EXAM TOPIC"
 PROVENANCE="ORIGINAL PRACTICE"
 NAVY="#102B3D"; IVORY="#F9F6EE"; WHITE="#FFFFFF"; MUTED="#56636D"
@@ -19,9 +18,8 @@ def page(number,topic=None):
     im=Image.new("RGB",(1080,1350),IVORY); d=ImageDraw.Draw(im)
     d.rectangle((0,0,1080,156),fill=NAVY)
     d.rectangle((0,156,1080,166),fill=AMBER)
-    t.paste_logo(im,58,39,73)
-    t.tx(d,(150,42),"Sarkari",47,WHITE,True)
-    t.tx(d,(150+t.tw(d,"Sarkari",47,True),42),"Pe",47,"#70B9FF",True)
+    paste_logo(im,58,39,73)
+    wordmark(d,150,42,43,plaque=True)
     t.tx(d,(153,105),"E X A M S",19,AMBER,True)
     t.tx(d,(1020,48),"SSC CGL · CHSL · MTS",27,WHITE,True,"rt")
     t.tx(d,(1020,93),"Government exam practice",23,"#DAE5E6",False,"rt")
@@ -38,7 +36,7 @@ def page(number,topic=None):
         t.tx(d,(1002,272),difficulty,25,ink,True,"rt")
     d.rectangle((0,1227,1080,1350),fill=NAVY)
     t.icon(d,60,1267,"instagram",34,WHITE,3)
-    t.tx(d,(110,1266),HANDLE,30,WHITE,True)
+    t.tx(d,(110,1266),current_handle(),30,WHITE,True)
     for i in range(6):
         t.rr(d,(802+i*25,1280,820+i*25,1287),3,AMBER if i==number-1 else "#57707E")
     t.tx(d,(1020,1271),f"{number}/6",23,WHITE,False,"rt")
@@ -115,11 +113,11 @@ def promo(prompt="Comment your Q3 answer: A, B, C or D!"):
     im,d=page(6)
     # Website-first hero, using the existing blue logo and official brand colours.
     t.rr(d,(60,199,1020,482),28,WHITE,LINE,2)
-    t.paste_logo(im,91,249,128)
+    paste_logo(im,91,249,128)
     t.tx(d,(253,229),"VISIT OUR WEBSITE",25,AMBER_DARK,True)
-    t.wordmark(d,247,279,75)
+    wordmark(d,247,279,75)
     t.tx(d,(253,381),"Your free exam preparation hub",33,NAVY,True)
-    t.rr(d,(60,506,1020,619),22,t.BRAND)
+    t.rr(d,(60,506,1020,619),22,WORDMARK_NAVY)
     t.icon(d,92,543,"globe",39,WHITE,4)
     t.tx(d,(153,536),DOMAIN,44,WHITE,True)
     t.icon(d,947,543,"arrow-up-right",40,WHITE,4)
@@ -136,11 +134,11 @@ def promo(prompt="Comment your Q3 answer: A, B, C or D!"):
     for i,(ico,label) in enumerate([("book","Free MCQs & full mock tests"),("calendar","Daily question practice"),("chart","Accuracy & practice history")]):
         y=846+i*79
         t.rr(d,(60,y,1020,y+68),16,WHITE,LINE,2)
-        t.icon(d,86,y+17,ico,34,t.BRAND,3)
+        t.icon(d,86,y+17,ico,34,WORDMARK_NAVY,3)
         t.tx(d,(142,y+18),label,31,NAVY,True)
     t.rr(d,(60,1095,1020,1193),19,NAVY)
     fit(d,88,1109,prompt,843,43,(30,28,26,24),WHITE,True,1.13)
-    t.tx(d,(88,1154),"Follow and try free mocks on SarkariPe.",23,"#DCEAF1")
+    t.tx(d,(88,1154),f"Follow and try free mocks on {NAME}.",23,"#DCEAF1")
     t.icon(d,946,1127,"arrow",34,AMBER,4)
     return im
 
@@ -190,7 +188,7 @@ def caption(questions,hour,day=None):
           "Try questions 1 and 2 before swiping to the answers. Comment your answer to Question 3: A, B, C or D. ")
     return (f"SSC CGL-style {subject_for(hour,day).lower()} | Past-exam topics • {provenance}\n\n"
         +lead+
-        "Save this post to revise later and follow @sarkaripe.exams for more. Visit sarkaripe.pages.dev to explore the free study workspace.\n\n"
+        f"Save this post to revise later and follow {current_handle()} for more. Visit {DOMAIN} to explore the free {NAME} study workspace.\n\n"
         f"{provenance}, not an official previous-year paper. The topics are selected from reported past patterns and the SSC syllabus. "
         "Independent exam preparation.\n"
-        "#SSC #SSCCGL #SSCCHSL #GovernmentExams #SarkariPe #ExamPreparation")
+        "#SSC #SSCCGL #SSCCHSL #GovernmentExams #JustMockAI #ExamPreparation")
