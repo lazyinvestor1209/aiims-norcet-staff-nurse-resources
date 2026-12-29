@@ -334,12 +334,12 @@
     ],
     "answer": 0,
     "optionRationales": [
-      "Two hours denotes a single amount of time in this sentence. When a duration is considered as one quantity, singular agreement is natural: is enough time.",
+      "Two hours denotes a single amount of time in this sentence. When a duration is considered as one quantity, singular agreement is natural: is sufficient for this task.",
       "Have been is plural present-perfect auxiliary agreement. The statement is a present evaluation using singular is.",
       "Are would treat the hours as separate plural entities, but the sentence assesses the total duration as one amount.",
       "Were is plural past tense and does not match the intended present judgement of a single duration."
     ],
-    "rationale": "A. Correct. Two hours denotes a single amount of time in this sentence. When a duration is considered as one quantity, singular agreement is natural: is enough time.\n\nB. Incorrect. Have been is plural present-perfect auxiliary agreement. The statement is a present evaluation using singular is.\n\nC. Incorrect. Are would treat the hours as separate plural entities, but the sentence assesses the total duration as one amount.\n\nD. Incorrect. Were is plural past tense and does not match the intended present judgement of a single duration.",
+    "rationale": "A. Correct. Two hours denotes a single amount of time in this sentence. When a duration is considered as one quantity, singular agreement is natural: is sufficient for this task.\n\nB. Incorrect. Have been is plural present-perfect auxiliary agreement. The statement is a present evaluation using singular is.\n\nC. Incorrect. Are would treat the hours as separate plural entities, but the sentence assesses the total duration as one amount.\n\nD. Incorrect. Were is plural past tense and does not match the intended present judgement of a single duration.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -485,7 +485,7 @@
     "topicId": "confusable-words",
     "objective": "Distinguish imminent as about to happen from eminent as distinguished in status",
     "difficulty": "medium",
-    "text": "Choose the correct word: 'Dark clouds and thunder suggested that a storm was ___.'",
+    "text": "Choose the word meaning 'about to happen': 'The weather report warned that a storm would reach the town within minutes; it was ___.'",
     "options": [
       "emissary",
       "immense",
@@ -497,9 +497,9 @@
       "An emissary is a person sent on a mission or as a representative. The word does not describe an approaching storm.",
       "Immense means extremely large. The sentence describes nearness in time, not necessarily the storm's size.",
       "Eminent means famous, distinguished or highly regarded, usually describing a person or position. It does not mean about to happen.",
-      "Imminent means likely to happen very soon. The dark clouds and thunder indicate that a storm may be approaching."
+      "Imminent means likely to happen very soon. The report says that the storm would reach the town within minutes, which establishes nearness in time."
     ],
-    "rationale": "A. Incorrect. An emissary is a person sent on a mission or as a representative. The word does not describe an approaching storm.\n\nB. Incorrect. Immense means extremely large. The sentence describes nearness in time, not necessarily the storm's size.\n\nC. Incorrect. Eminent means famous, distinguished or highly regarded, usually describing a person or position. It does not mean about to happen.\n\nD. Correct. Imminent means likely to happen very soon. The dark clouds and thunder indicate that a storm may be approaching.",
+    "rationale": "A. Incorrect. An emissary is a person sent on a mission or as a representative. The word does not describe an approaching storm.\n\nB. Incorrect. Immense means extremely large. The sentence describes nearness in time, not necessarily the storm's size.\n\nC. Incorrect. Eminent means famous, distinguished or highly regarded, usually describing a person or position. It does not mean about to happen.\n\nD. Correct. Imminent means likely to happen very soon. The report says that the storm would reach the town within minutes, which establishes nearness in time.",
     "reviewed": false,
     "source": {
       "kind": "original",
