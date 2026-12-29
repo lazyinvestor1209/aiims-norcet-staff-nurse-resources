@@ -5,6 +5,7 @@ const progressTypes={theory:'Theory topics',mcq:'MCQ banks',mock:'Mock tests',py
 const studyFolderKind=k=>['imported','embedded'].includes(k)?'mcq':(['theory','mcq','mock','pyq'].includes(k)?k:'other');
 const studyFolderLabel=k=>({theory:'Theory',mcq:'MCQ practice',mock:'Mock tests',pyq:'Previous-year questions',other:'Other resources'}[k]||k);
 let progressCatalog=null;
+let progressPageLoad=0;
 function countSlots(md){
  const clean=md.replace(/<!--[\s\S]*?-->/g,'').replace(/<details\b[^>]*>[\s\S]*?<\/details>/gi,'').replace(/^\s*\x60{3,}[^\n]*\n[\s\S]*?^\s*\x60{3,}[^\n]*$/gm,'');
  const lines=clean.split(/\r?\n/);let expect=0,count=0;
@@ -414,10 +415,18 @@ function youtubeVideoFolder(chapter,type,videos,records,search='',expanded=new S
  section.open=expanded.has(section.dataset.videoDisclosure);if(section.open)populate();section.ontoggle=()=>{if(section.open)populate()};return section;
 }
 async function showProgress(){
- $('home').hidden=true;$('reader').hidden=true;$('metrics').hidden=true;$('progress-page').hidden=false;document.title='My progress | SarkariPe Nursing';
- const [data,catalog]=await Promise.all([getMetrics(),getCatalog()]);if(!data){$('progress-status').textContent='Study inventory unavailable. Your saved progress is unchanged.';return}
- const records=completionRecords(data);progressCatalog=records;
+ const page=$('progress-page'),load=++progressPageLoad;
  const chapter=$('progress-chapter'),kind=$('progress-kind'),query=$('progress-search'),filter=$('progress-filter'),list=$('progress-list'),summary=$('progress-summary'),message=$('progress-status');
+ const controls=[$('progress-filter-toggle'),chapter,kind,query,filter,$('clear-progress'),$('reset-progress')];
+ // The shell may paint before the asynchronous inventory arrives. Do not accept
+ // filter/reset interactions until the matching controls, handlers and rows exist.
+ controls.forEach(control=>control.disabled=true);list.setAttribute('aria-busy','true');
+ $('home').hidden=true;$('reader').hidden=true;$('metrics').hidden=true;page.hidden=false;document.title='My progress | SarkariPe Nursing';
+ try{
+ const [data,catalog]=await Promise.all([getMetrics(),getCatalog()]);
+ if(load!==progressPageLoad||!page.isConnected||page.hidden)return;
+ if(!data){message.textContent='Study inventory unavailable. Your saved progress is unchanged.';return}
+ const records=completionRecords(data);progressCatalog=records;
  for(const c of data.chapters){const o=node('option',c.name);o.value=c.id;chapter.append(o)}for(const [key,label] of Object.entries(progressTypes)){if(['imported','embedded'].includes(key))continue;const o=node('option',key==='mcq'?'Practice questions':label);o.value=key;kind.append(o)}const videoOption=node('option','YouTube videos');videoOption.value='videos';kind.append(videoOption)
  const requested=params.get('chapter');if(data.chapters.some(c=>c.id===requested))chapter.value=requested;if(params.get('kind')==='videos')kind.value='videos';
  const opened=new Set(),openedGroups=new Set(),openedVideos=new Set();
@@ -519,6 +528,8 @@ const marks=loadCompletion(),routine=loadRoutine(),scoped=scope(),s=completionSu
  chapter.onchange=()=>{syncProgressUrl();draw(true)};
  kind.onchange=()=>{syncVideoFilter();syncProgressUrl();draw(true)};query.oninput=()=>draw(true);filter.onchange=()=>{syncProgressUrl();draw(true)};$('clear-progress').onclick=()=>{chapter.value='';kind.value='';syncVideoFilter();writtenFilter='';videoFilter='';filter.value='';query.value='';chapter.onchange();query.focus()};
  const resetAll=$('reset-progress'),resetScope=$('reset-progress-scope');function syncResetScope(){resetAll.textContent=chapter.value?'Reset chapter progress':'Reset all progress';resetScope.textContent=chapter.value?'Selected: '+chapter.options[chapter.selectedIndex].textContent:'All chapters selected.'}syncResetScope();chapter.addEventListener('change',syncResetScope);resetAll.onclick=()=>resetCompletionScope(scope(),chapter.value?'this chapter':'all tracked chapters');
- message.tabIndex=-1;document.addEventListener('video-progress-change',()=>{if(kind.value==='videos'&&filter.value)draw()});document.addEventListener('study-progress-change',()=>{if(kind.value!=='videos'&&filter.value)draw()});draw(true);
+ message.tabIndex=-1;document.addEventListener('video-progress-change',()=>{if(load===progressPageLoad&&page.isConnected&&!page.hidden&&kind.value==='videos'&&filter.value)draw()});document.addEventListener('study-progress-change',()=>{if(load===progressPageLoad&&page.isConnected&&!page.hidden&&kind.value!=='videos'&&filter.value)draw()});draw(true);
+ controls.forEach(control=>control.disabled=false);
+ }finally{if(load===progressPageLoad)list.setAttribute('aria-busy','false')}
 }
 if(typeof module!=='undefined')module.exports={normalizeVideoStatus,pendingVideoHref,filterStudyVideos,videoCompletionMetrics,resourceInScope,scopedInventoryRecords,uniqueVideoCount,scopedVideoCounts,videoCountText,sectionResourceText,parseVideoRecent,parseVideoDone,validVideoId,videoProvider,verifiedVideoProvider,videoProviderBadge,videoCreatorLabel,videoDuration,noteVideoId,noteVideoTarget,videoRank,compareStudyVideos,recommendedStudyVideos,chapterStudyPriority,priorityNames,completionRecords,completionState,completionSummary,clearScope,countSlots,mockSummary,mockCountText,inventoryLabelParts,progressTagInfo,resourceProgressPercent,aggregateProgress,theoryRecords,theoryCountText};
