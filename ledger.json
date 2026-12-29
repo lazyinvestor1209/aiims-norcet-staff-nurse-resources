@@ -384,6 +384,41 @@
       ],
       "trigger": "recover"
     },
+    "reel-2026-12-29-22": {
+      "asset_sha256": {
+        "cover.jpg": "4092a54041bf99ca0858bba4b9393df36537d741c1475ba4985fdee2859a8375",
+        "reel.mp4": "61d2b38b059def1db5d8f4f609fa899d308f8eec79a5f6db1aa28ba92c2ac331"
+      },
+      "caption": "Nursing concept revision | How hormone signals work\n\n1. Chemical messages: Hormones are chemical signals that help regulate body functions, acting as messengers to control various systems.\n2. Signals travel in blood: Endocrine glands release hormones directly into the circulation (bloodstream) without using a duct.\n3. Target cells recognise signals: A target cell needs the right matching receptor to recognize and respond to a particular hormone signal.\n4. Negative feedback: Negative feedback means hormone systems respond to a change by reducing the original disturbance to maintain balance.\n5. Together they regulate the body: Different endocrine glands like the pituitary, thyroid, and adrenals work as a connected regulatory system.\n\nEducational source: NIH/NCI SEER\nhttps://training.seer.cancer.gov/anatomy/endocrine/review.html\n\nComment one key point about How hormone signals work you will remember. Save and share with a study friend. Follow @justmockai.nursing. Free practice: https://www.justmockai.com/ (link in bio).\n#NORCET #NursingConcepts #StaffNurse #JustMockAINursing",
+      "concept_id": "reel-concept-hormone-signals-v1",
+      "concept_reel_id": "reel-concept-hormone-signals-v1",
+      "content_generation": {
+        "draft_model": "gemini-3.5-flash-lite",
+        "origin": "gemini-reviewed",
+        "review_model": "gemini-3.1-flash-lite"
+      },
+      "content_mode": "concept_reel",
+      "evidence": [
+        {
+          "duration_seconds": 50,
+          "links": [
+            "https://training.seer.cancer.gov/anatomy/endocrine/review.html"
+          ],
+          "source": "NIH/NCI SEER"
+        }
+      ],
+      "github_run_id": "52564851837",
+      "local_date": "2026-12-29",
+      "nominal_ist": "22:00",
+      "nominal_slot": false,
+      "owner_comment_id": 8192383627,
+      "permalink_verified": false,
+      "questions": [],
+      "status": "reserved",
+      "stems": [],
+      "topic": "How hormone signals work",
+      "trigger": "recover"
+    },
     "reel-test-2026-12-28": {
       "asset_sha256": {
         "cover.jpg": "599a31b53f4ef0fdfeeed8bb82cba058872d230a92fa108e65331ae7a940d5ba",
