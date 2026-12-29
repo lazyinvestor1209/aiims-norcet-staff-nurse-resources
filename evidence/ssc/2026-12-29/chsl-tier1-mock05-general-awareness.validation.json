@@ -1,0 +1,30 @@
+{
+  "status": "AUTHOR_CHECK_PASS_PEER_REVIEW_PENDING",
+  "scope": "SSC CHSL Tier I Mock05 GA candidate, evidence only",
+  "profile": "chsl-2026-tier1",
+  "mockId": "chsl-2026-tier1-mock-05",
+  "questionCount": 25,
+  "optionRationales": 100,
+  "difficulty": {
+    "easy": 10,
+    "medium": 10,
+    "difficult": 5
+  },
+  "keyCounts": {
+    "A": 6,
+    "B": 7,
+    "C": 6,
+    "D": 6
+  },
+  "answerPattern": "ABDCBBADCBACDBCADBCDABACD",
+  "compared": 1910,
+  "comparisonRefs": [
+    "794932c6b55a196105ef07919b6454c622f73506",
+    "8cdc6f9d7f804073f5dabfd44e6be13a50ae15ce",
+    "f7326d17431fcec448e677621dc4a860afa153db"
+  ],
+  "exactDuplicates": [],
+  "semanticReview": "Compared all prior GA learning objectives, numerical cross-domain. Distinct supply elasticity, hydrate water percentage, dependency ratio, Lorenz share comparison and acceleration phases. Independent peer required.",
+  "newTaxonomy": [],
+  "verified": "25 original, 100 option rationales and author source/solution review complete. No active catalog change."
+}
