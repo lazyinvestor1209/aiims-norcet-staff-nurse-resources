@@ -1,0 +1,39 @@
+{
+  "status": "Independently reviewed evidence only; not active; presumes held MTS M03 is integrated before using source-index.",
+  "activeBase": "2fec1d9063ecf57a01071667a2a5d0196c07021f",
+  "prospectiveBaseline": "MTS M03 reviewed evidence8cdc6f9d7f804073f5dabfd44e6be13a50ae15ce",
+  "officialNotice": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30",
+  "officialScope": "2026 Tier I official pattern §13.10; 4×25, 15 min each, +2/-0.5. Original questions, not PYQ.",
+  "reviewedCandidateBlobs": {
+    "reasoning": "54f0ed4d7545645ed8ab95b91fb12634e66c0014",
+    "general-awareness": "82d11260ba62eb9d11231c017e0abbd0f4aadf59",
+    "quant": "5acaa00ad9f4c9a72adba661798882b2d90113b9",
+    "english": "d1933b0df3283bc1fe3b85929089bc6fec250a6e"
+  },
+  "peerReview": "All four final exact candidates independently approved; only reviewed=true and source review status changed. Cross-candidate no duplicate normalized id/stem/objective/rationale among 1910. 400 detailed option explanations, 40E/40M/20D and each answer letter 25. No topics added.",
+  "build": {
+    "counts": {
+      "total": 1910,
+      "practice": 240,
+      "mock": 1670,
+      "chapters": 19,
+      "practiceChapters": 19,
+      "mocks": 17
+    },
+    "v1": "42da5bf0a5e8c2049d9c63c0bf8ee57a18d12e6935d5923e8431fda02575db52",
+    "v2": "ebd53e5ad283bcb92c3e9ba0ffe85618b681526a33ab00141f13bc16eb47cbd2",
+    "manifestBytes": 96162,
+    "shards": 87,
+    "prior1810": true,
+    "prior16": true,
+    "priorPublicShards": true,
+    "sourceDigests": {
+      "mocks/cgl-2026-tier1-mock-09/reasoning.json": "383001614e16135f95b7a2b8094219992d5e9162bebfe9a452b205ef876d01f6",
+      "mocks/cgl-2026-tier1-mock-09/general-awareness.json": "8bcf4ba1e88073ac3be53e5d6f123e275735e940ebb1d7d744eb861da003f6a2",
+      "mocks/cgl-2026-tier1-mock-09/quant.json": "8f2ea0803326a7ea508fa1b97d528ffc5f2f00f2f2f06df074ed1fb777f6e1dc",
+      "mocks/cgl-2026-tier1-mock-09/english.json": "501730d392988eef5320475195e730d1fd8c0f943f54c18ede89825ed07a0906",
+      "mocks/cgl-2026-tier1-mock-09/manifest.json": "33b24a43a68dc4c1b6707be88ce05d854a07afb7b72fed14cecc522e66064dea",
+      "source-index.json": "f8de0ca661ee332e2d9fd5790f8bbb8a9d1dcad2117d301826fbf9f2691e2efb"
+    }
+  }
+}
