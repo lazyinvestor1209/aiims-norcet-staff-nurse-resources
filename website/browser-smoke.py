@@ -1537,7 +1537,8 @@ def verify_exam_switcher(browser):
             expect(cards).to_have_count(19)
             assert cards.evaluate_all("els=>new Set(els.map(e=>new URL(e.href).searchParams.get('chapter'))).size===19 && els.every(e=>new URL(e.href).searchParams.get('exam')==='ssc')")
             assert page.locator("#library .study-area-panel").evaluate_all("els=>els.every(e=>e.open)")
-            assert page.evaluate("""()=>{const h=document.querySelector('.ssc-library-heading'),copy=h.firstElementChild,b=h.getBoundingClientRect(),c=copy.getBoundingClientRect();return c.left-b.left>=6&&document.documentElement.scrollWidth<=innerWidth+2}"""), "SSC chapter heading needs a readable gutter"
+            assert page.evaluate("""()=>{const h=document.querySelector('.ssc-library-heading'),copy=h.firstElementChild,b=h.getBoundingClientRect(),c=copy.getBoundingClientRect();return c.left-b.left>=6}"""), "SSC chapter heading needs a readable gutter"
+            assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2"), "SSC chapter library overflow"
             assert page.locator("#library .ssc-library-grid").evaluate_all("els=>els.every(e=>{const n=getComputedStyle(e).gridTemplateColumns.split(' ').length;return n===(innerWidth<=700?1:2)})"), "SSC chapter grid does not match Nursing breakpoints"
             expect(page.get_by_role("link",name="Arithmetic",exact=False).first).to_be_visible()
             page.get_by_role("link",name="Arithmetic",exact=False).first.click()
