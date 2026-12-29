@@ -1,0 +1,30 @@
+{
+  "count": 25,
+  "keys": [
+    6,
+    6,
+    6,
+    7
+  ],
+  "difficulty": [
+    10,
+    10,
+    5
+  ],
+  "base": 740,
+  "exact": [],
+  "same": [],
+  "reviewedFalse": true,
+  "optionRationales": 100,
+  "schema": true,
+  "authorReview": "Original objectives manually compared against 740 baseline items, including the 20 economy/geography practice candidates. Distinct tested facts/operations; article 109 deemed passage distinct from earlier article 108 joint-sitting rule; jagir revenue assignment distinct from previous sawar rank and iqtas; repo temporary transaction distinct from previous outright liquidity purchase. Source checks use official NCERT pages, Ministry of Legislative Affairs Constitution and UNESCO heritage facts. Full independent peer review required.",
+  "numericCheck": {
+    "g17": "Tt × tt -> 1/2 tt",
+    "g19": "2²×5×30=600",
+    "g20": "25%/25%=1",
+    "g22": "(40+60+20)/(1−0.75)=480",
+    "g23": "Rp=1/(1/6+1/3)=2; I=12/(2+4)=2",
+    "g25": "50000×0.1²−50000×0.1³=450"
+  },
+  "status": "PENDING INDEPENDENT REVIEW"
+}
