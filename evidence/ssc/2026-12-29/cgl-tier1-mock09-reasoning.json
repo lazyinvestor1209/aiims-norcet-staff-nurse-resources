@@ -143,11 +143,11 @@
     "answer": 0,
     "optionRationales": [
       "A person whose biological mother is Meena is her biological child.",
-      "A sibling shares one or both biological parents; birth from Meena does not establish that.",
+      "The stated mother-child relationship does not establish that Rahul and Meena share a parent.",
       "This reverses the stated relationship.",
       "A spouse relationship is created through marriage, not biological birth."
     ],
-    "rationale": "A. Correct. A person whose biological mother is Meena is her biological child.\n\nB. Incorrect. A sibling shares one or both biological parents; birth from Meena does not establish that.\n\nC. Incorrect. This reverses the stated relationship.\n\nD. Incorrect. A spouse relationship is created through marriage, not biological birth.",
+    "rationale": "A. Correct. A person whose biological mother is Meena is her biological child.\n\nB. Incorrect. The stated mother-child relationship does not establish that Rahul and Meena share a parent.\n\nC. Incorrect. This reverses the stated relationship.\n\nD. Incorrect. A spouse relationship is created through marriage, not biological birth.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -514,24 +514,24 @@
   {
     "id": "ssc:cgl-t1-m09-r17",
     "chapterId": "reasoning-logical",
-    "topicId": "critical-thinking",
-    "objective": "Distinguish failure to observe a hidden feature from evidence that the feature is absent",
+    "topicId": "inference",
+    "objective": "Identify an additional strict weight comparison that contradicts a partial order by introducing a cycle",
     "difficulty": "medium",
-    "text": "A technician looks only at the outside of a sealed opaque box, sees no label inside, and concludes it contains no label. Which issue makes the conclusion unjustified?",
+    "text": "Five objects have different weights. A is lighter than B, B is lighter than C, and D is heavier than C. E has no known comparison with the others. Which additional statement cannot be true with all these facts?",
     "options": [
-      "The outside was observed too many times",
-      "Labels cannot exist in sealed boxes",
-      "An opaque box must always have a label",
-      "The observation method cannot reveal the inside of the opaque box"
+      "E is lighter than A",
+      "C is lighter than E",
+      "B is lighter than D",
+      "D is lighter than A"
     ],
     "answer": 3,
     "optionRationales": [
-      "Frequency of looking does not address the access limitation.",
-      "This assumption is not supported; a label can be sealed inside.",
-      "Opacity does not prove the existence of a label either.",
-      "Looking at the outside provides no evidence about hidden contents. The technician needs a way to inspect the inside."
+      "E may be the lightest object without contradicting the given chain.",
+      "E could be placed between C and D or above D; the given facts impose no order on E.",
+      "A<B<C<D already implies B<D; this statement is consistent.",
+      "The given chain is A<B<C<D. If D were lighter than A, it would produce A<B<C<D<A, an impossible strict ordering cycle."
     ],
-    "rationale": "A. Incorrect. Frequency of looking does not address the access limitation.\n\nB. Incorrect. This assumption is not supported; a label can be sealed inside.\n\nC. Incorrect. Opacity does not prove the existence of a label either.\n\nD. Correct. Looking at the outside provides no evidence about hidden contents. The technician needs a way to inspect the inside.",
+    "rationale": "A. Incorrect. E may be the lightest object without contradicting the given chain.\n\nB. Incorrect. E could be placed between C and D or above D; the given facts impose no order on E.\n\nC. Incorrect. A<B<C<D already implies B<D; this statement is consistent.\n\nD. Correct. The given chain is A<B<C<D. If D were lighter than A, it would produce A<B<C<D<A, an impossible strict ordering cycle.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -549,7 +549,7 @@
     "topicId": "decision-making",
     "objective": "Apply a rule selecting the lowest identified-number qualifying candidate when the highest score is explicitly irrelevant",
     "difficulty": "medium",
-    "text": "A fund gives an available place to the first qualifying applicant in application-number order, not to the highest scorer. To qualify, score must be at least 60 and all paperwork complete. Which applicant receives the place?",
+    "text": "A fund gives an available place to the first qualifying applicant in application-number order, not to the highest scorer. To qualify, the score must be at least 60 and all paperwork complete. Which of the listed applicants receives the place?",
     "options": [
       "Application 4, score 62, paperwork complete",
       "Application 2, score 59, paperwork complete",

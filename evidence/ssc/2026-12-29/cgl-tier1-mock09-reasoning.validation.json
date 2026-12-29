@@ -23,6 +23,7 @@
   "rationaleCount": 100,
   "normalizedDuplicateCount": 0,
   "source": "SSC CGL 2026 notice §13.10.1 p30",
-  "sha256": "8fe492dfa7d033202acc75b8ed4d4230a2cd0a84b0fbb1dff963eccaa3176a41",
-  "scope": "Evidence only; never active until independent peer review and release gate."
+  "sha256": "01684270fd2fc5699e5162f7b35adbdb9dd338353ea74b02c97ef1697b1618cb",
+  "scope": "Evidence only; never active until independent peer review and release gate.",
+  "revision": "R05 distractor precise, R17 new strict weight-order-cycle contradiction, R18 listed applicants explicit; exact keys unchanged. Independent final review pending."
 }
