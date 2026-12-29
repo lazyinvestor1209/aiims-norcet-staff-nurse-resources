@@ -1,0 +1,642 @@
+[
+  {
+    "id": "ssc:mts-2025-m01-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "semantic-analogy",
+    "objective": "Match a living creature with its usual means of movement",
+    "difficulty": "easy",
+    "text": "Fish : swim :: bird : ?",
+    "options": [
+      "Bark",
+      "Crawl",
+      "Fly",
+      "Dig"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Barking is a sound, not a bird's means of movement.",
+      "Crawling is usually associated with some ground animals rather than birds' characteristic air movement.",
+      "A fish usually moves through water by swimming. Most birds move through the air by flying. The relationship is creature to its characteristic means of movement.",
+      "Digging is an activity, not the characteristic way a bird moves through air."
+    ],
+    "rationale": "A. Incorrect. Barking is a sound, not a bird's means of movement.\n\nB. Incorrect. Crawling is usually associated with some ground animals rather than birds' characteristic air movement.\n\nC. Correct. A fish usually moves through water by swimming. Most birds move through the air by flying. The relationship is creature to its characteristic means of movement.\n\nD. Incorrect. Digging is an activity, not the characteristic way a bird moves through air.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Continue a number series with a fixed negative difference",
+    "difficulty": "easy",
+    "text": "Find the next number: 42,37,32,27, ?",
+    "options": [
+      "22",
+      "32",
+      "23",
+      "17"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Each term is 5 less than the previous one: 42−5=37, 37−5=32, 32−5=27. Therefore 27−5=22.",
+      "This moves one step back in the list rather than forward.",
+      "This subtracts 4 instead of 5.",
+      "This subtracts 10 and skips the next term."
+    ],
+    "rationale": "A. Correct. Each term is 5 less than the previous one: 42−5=37, 37−5=32, 32−5=27. Therefore 27−5=22.\n\nB. Incorrect. This moves one step back in the list rather than forward.\n\nC. Incorrect. This subtracts 4 instead of 5.\n\nD. Incorrect. This subtracts 10 and skips the next term.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Encode a word using each letter's ordinary alphabetical position",
+    "difficulty": "easy",
+    "text": "In a code, A=1, B=2 and so on up to Z=26. What is the code for FISH?",
+    "options": [
+      "6-8-19-9",
+      "6-9-19-8",
+      "5-9-19-8",
+      "6-9-18-8"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This exchanges the positions of I and H.",
+      "F is the sixth letter, I the ninth, S the nineteenth and H the eighth. Therefore the code is 6-9-19-8.",
+      "The fifth letter is E, not F.",
+      "The eighteenth letter is R, not S."
+    ],
+    "rationale": "A. Incorrect. This exchanges the positions of I and H.\n\nB. Correct. F is the sixth letter, I the ninth, S the nineteenth and H the eighth. Therefore the code is 6-9-19-8.\n\nC. Incorrect. The fifth letter is E, not F.\n\nD. Incorrect. The eighteenth letter is R, not S.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "visual-discrimination",
+    "objective": "Identify a word containing an adjacent identical letter pair",
+    "difficulty": "easy",
+    "text": "Which word contains two identical letters directly next to each other?",
+    "options": [
+      "APPLE",
+      "PAPER",
+      "PLANT",
+      "ALARM"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "APPLE is A-P-P-L-E. The two P letters are immediately next to one another.",
+      "P occurs twice, but A separates the two occurrences.",
+      "All its letters are different.",
+      "A occurs twice, but L separates those occurrences."
+    ],
+    "rationale": "A. Correct. APPLE is A-P-P-L-E. The two P letters are immediately next to one another.\n\nB. Incorrect. P occurs twice, but A separates the two occurrences.\n\nC. Incorrect. All its letters are different.\n\nD. Incorrect. A occurs twice, but L separates those occurrences.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "spatial-orientation",
+    "objective": "Reverse a stated cardinal direction when exchanging reference locations",
+    "difficulty": "easy",
+    "text": "A clinic is directly south of a school. In which direction is the school from the clinic?",
+    "options": [
+      "South",
+      "North",
+      "East",
+      "West"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This is the direction of the clinic from the school, not the requested reverse.",
+      "South and north are opposite directions. If the clinic is south of the school, then looking from the clinic toward the school means going north.",
+      "There is no eastward displacement in the description.",
+      "There is no westward displacement in the description."
+    ],
+    "rationale": "A. Incorrect. This is the direction of the clinic from the school, not the requested reverse.\n\nB. Correct. South and north are opposite directions. If the clinic is south of the school, then looking from the clinic toward the school means going north.\n\nC. Incorrect. There is no eastward displacement in the description.\n\nD. Incorrect. There is no westward displacement in the description.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "arithmetical-reasoning",
+    "objective": "Calculate a younger person's age at a later date from a known age difference",
+    "difficulty": "easy",
+    "text": "Mina is 17 years old and is three years older than her brother. How old will her brother be in five years?",
+    "options": [
+      "22 years",
+      "14 years",
+      "20 years",
+      "19 years"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This is Mina's age in five years, 17+5.",
+      "This is her brother's age now, not in five years.",
+      "Mina is 3 years older than her brother, not 2, so his later age is 19.",
+      "Her brother's current age is 17−3=14 years. Five years later, he will be 14+5=19 years old."
+    ],
+    "rationale": "A. Incorrect. This is Mina's age in five years, 17+5.\n\nB. Incorrect. This is her brother's age now, not in five years.\n\nC. Incorrect. Mina is 3 years older than her brother, not 2, so his later age is 19.\n\nD. Correct. Her brother's current age is 17−3=14 years. Five years later, he will be 14+5=19 years old.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "objective": "Identify a familiar fruit name from a complete jumbled letter multiset",
+    "difficulty": "easy",
+    "text": "The letters N O G A M are jumbled. Which fruit name can be formed using every letter exactly once?",
+    "options": [
+      "MELON",
+      "MANGO",
+      "GUAVA",
+      "GRAPE"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "It needs E and L, which are not available.",
+      "Rearrange N,O,G,A,M into M-A-N-G-O. It uses all five letters once and names a fruit.",
+      "It needs U, V and two A letters, which are not available.",
+      "It needs R, P and E, which are not available."
+    ],
+    "rationale": "A. Incorrect. It needs E and L, which are not available.\n\nB. Correct. Rearrange N,O,G,A,M into M-A-N-G-O. It uses all five letters once and names a fruit.\n\nC. Incorrect. It needs U, V and two A letters, which are not available.\n\nD. Incorrect. It needs R, P and E, which are not available.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-classification",
+    "objective": "Recognise the integer divisible by five but not by ten",
+    "difficulty": "easy",
+    "text": "Which number is divisible by 5 but not by 10?",
+    "options": [
+      "30",
+      "42",
+      "70",
+      "45"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "It is divisible by both 5 and 10.",
+      "It is not divisible by 5 because it ends in 2.",
+      "It is divisible by both 5 and 10.",
+      "A number ending in 0 or 5 is divisible by 5; only a number ending in 0 is divisible by 10. 45 ends in 5, so it satisfies both conditions."
+    ],
+    "rationale": "A. Incorrect. It is divisible by both 5 and 10.\n\nB. Incorrect. It is not divisible by 5 because it ends in 2.\n\nC. Incorrect. It is divisible by both 5 and 10.\n\nD. Correct. A number ending in 0 or 5 is divisible by 5; only a number ending in 0 is divisible by 10. 45 ends in 5, so it satisfies both conditions.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Encode vowels using a cyclic successor rule while leaving consonants unchanged",
+    "difficulty": "medium",
+    "text": "A code replaces each vowel by the next vowel in the cycle A→E→I→O→U→A. Every consonant stays the same. What is the code for TUNE?",
+    "options": [
+      "TUNO",
+      "TANI",
+      "TONE",
+      "VANI"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "U should become A, and E should become I.",
+      "T and N are consonants and remain unchanged. U is followed by A in the cycle, and E is followed by I. The result is T-A-N-I.",
+      "This changes U to O, which moves backward rather than forward in the cycle.",
+      "This incorrectly changes consonant T, which must stay unchanged."
+    ],
+    "rationale": "A. Incorrect. U should become A, and E should become I.\n\nB. Correct. T and N are consonants and remain unchanged. U is followed by A in the cycle, and E is followed by I. The result is T-A-N-I.\n\nC. Incorrect. This changes U to O, which moves backward rather than forward in the cycle.\n\nD. Incorrect. This incorrectly changes consonant T, which must stay unchanged.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Infer birth year using age reached on a specified birthday with no ambiguity about elapsed years",
+    "difficulty": "medium",
+    "text": "Neha celebrates her 18th birthday on 12 May 2025. In which year was she born?",
+    "options": [
+      "2006",
+      "2008",
+      "2007",
+      "2043"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "She would turn 19 in 2025 if born on 12 May 2006.",
+      "She would turn 17 in 2025 if born on 12 May 2008.",
+      "She becomes exactly 18 on that date. Birth year=2025−18=2007. Her birthday is 12 May 2007.",
+      "This adds 18 instead of counting back to birth."
+    ],
+    "rationale": "A. Incorrect. She would turn 19 in 2025 if born on 12 May 2006.\n\nB. Incorrect. She would turn 17 in 2025 if born on 12 May 2008.\n\nC. Correct. She becomes exactly 18 on that date. Birth year=2025−18=2007. Her birthday is 12 May 2007.\n\nD. Incorrect. This adds 18 instead of counting back to birth.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Count working days in a stated period after weekends and one distinct holiday",
+    "difficulty": "medium",
+    "text": "A work schedule covers 14 consecutive calendar days, beginning on Monday. Saturdays and Sundays are non-working days. The second Wednesday is also a holiday. How many working days are in this period?",
+    "options": [
+      "9",
+      "10",
+      "8",
+      "13"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Fourteen days make exactly two weeks. Each week has five weekdays, giving 2×5=10 weekdays. Remove the second Wednesday holiday, which is a separate weekday: 10−1=9.",
+      "This excludes weekends but forgets the extra Wednesday holiday.",
+      "This removes two additional weekdays instead of one.",
+      "This removes only the named holiday and ignores four weekend days."
+    ],
+    "rationale": "A. Correct. Fourteen days make exactly two weeks. Each week has five weekdays, giving 2×5=10 weekdays. Remove the second Wednesday holiday, which is a separate weekday: 10−1=9.\n\nB. Incorrect. This excludes weekends but forgets the extra Wednesday holiday.\n\nC. Incorrect. This removes two additional weekdays instead of one.\n\nD. Incorrect. This removes only the named holiday and ignores four weekend days.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "clock-reasoning",
+    "objective": "Recover actual time across noon when a clock is fast by a known constant offset",
+    "difficulty": "medium",
+    "text": "A clock is 10 minutes fast. It shows 12:05 p.m. What is the correct time?",
+    "options": [
+      "11:55 a.m.",
+      "12:15 p.m.",
+      "12:05 p.m.",
+      "11:55 p.m."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A fast clock shows a time 10 minutes ahead of the actual time. Subtract 10 minutes from 12:05 p.m.: first subtract 5 minutes to reach 12 noon, then another 5 minutes gives 11:55 a.m.",
+      "This adds the offset instead of subtracting it.",
+      "This ignores that the clock is fast.",
+      "The time is just before noon, not just before midnight."
+    ],
+    "rationale": "A. Correct. A fast clock shows a time 10 minutes ahead of the actual time. Subtract 10 minutes from 12:05 p.m.: first subtract 5 minutes to reach 12 noon, then another 5 minutes gives 11:55 a.m.\n\nB. Incorrect. This adds the offset instead of subtracting it.\n\nC. Incorrect. This ignores that the clock is fast.\n\nD. Incorrect. The time is just before noon, not just before midnight.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-completion",
+    "objective": "Count triangles of all sizes in a square with both diagonals drawn",
+    "difficulty": "medium",
+    "text": "A square ABCD has both diagonals AC and BD drawn, crossing at O. Counting only triangles whose sides are drawn line segments (or parts of those lines), how many triangles are there in total?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This counts only one group (small or large), not both.",
+      "This misses two of the eight triangles.",
+      "There are four small triangles AOB,BOC,COD,DOA. There are also four larger triangles ABC,BCD,CDA,DAB, formed by a diagonal and two sides. No other triangle uses only the drawn lines. Total=4+4=8.",
+      "There are only four small and four three-corner triangles; no extra triangles can be formed."
+    ],
+    "rationale": "A. Incorrect. This counts only one group (small or large), not both.\n\nB. Incorrect. This misses two of the eight triangles.\n\nC. Correct. There are four small triangles AOB,BOC,COD,DOA. There are also four larger triangles ABC,BCD,CDA,DAB, formed by a diagonal and two sides. No other triangle uses only the drawn lines. Total=4+4=8.\n\nD. Incorrect. There are only four small and four three-corner triangles; no extra triangles can be formed.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "indexing",
+    "objective": "Sort mixed letter-number tags by the stated number-first and letter tie-break ordering",
+    "difficulty": "medium",
+    "text": "Tags P12, B7, A12 and C7 are sorted by their numbers from smallest to largest. When two numbers are equal, sort those tags by letter in alphabetical order. Which tag is third?",
+    "options": [
+      "B7",
+      "C7",
+      "P12",
+      "A12"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This is first.",
+      "This is second.",
+      "This is fourth after A12.",
+      "Number 7 comes before 12; between B7 and C7, B comes first. With number12, A12 precedes P12. Final order B7,C7,A12,P12. Third is A12."
+    ],
+    "rationale": "A. Incorrect. This is first.\n\nB. Incorrect. This is second.\n\nC. Incorrect. This is fourth after A12.\n\nD. Correct. Number 7 comes before 12; between B7 and C7, B comes first. With number12, A12 precedes P12. Final order B7,C7,A12,P12. Third is A12.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Find the minimum count of coins needed for an exact payment under fixed denominations",
+    "difficulty": "medium",
+    "text": "An exact payment of ₹17 must be made using only ₹10, ₹5, ₹2 and ₹1 coins. There are enough coins of each value. What is the minimum number of coins required?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "5"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "No permitted pair of coins totals ₹17.",
+      "Three coins already pay exactly ₹17, so four is not minimal.",
+      "Choose ₹10+₹5+₹2=₹17 using three coins. One coin cannot be ₹17. Two coins cannot total ₹17: pairing ₹10 with an available coin gives 20,15,12 or 11; without ₹10, the maximum two-coin sum is 10. Thus three is minimal.",
+      "A payment of five coins is possible but uses more coins than necessary."
+    ],
+    "rationale": "A. Incorrect. No permitted pair of coins totals ₹17.\n\nB. Incorrect. Three coins already pay exactly ₹17, so four is not minimal.\n\nC. Correct. Choose ₹10+₹5+₹2=₹17 using three coins. One coin cannot be ₹17. Two coins cannot total ₹17: pairing ₹10 with an available coin gives 20,15,12 or 11; without ₹10, the maximum two-coin sum is 10. Thus three is minimal.\n\nD. Incorrect. A payment of five coins is possible but uses more coins than necessary.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "arithmetical-reasoning",
+    "objective": "Recover one number satisfying two independent multi-step arithmetic rules",
+    "difficulty": "medium",
+    "text": "A mystery number is multiplied by 3 and then increased by 4 to produce 31. The same number, multiplied by 2 and then decreased by 5, produces 13. What is the mystery number?",
+    "options": [
+      "11",
+      "13",
+      "9",
+      "27"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "3×11+4=37, not 31; 2×11−5=17, not 13.",
+      "This repeats the second rule's final result rather than recovering the original.",
+      "Reverse the first rule: 31−4=27, then 27÷3=9. Check the second rule: 9×2−5=18−5=13. Both conditions hold for 9.",
+      "This undoes the addition of 4 in the first rule but not the multiplication by 3."
+    ],
+    "rationale": "A. Incorrect. 3×11+4=37, not 31; 2×11−5=17, not 13.\n\nB. Incorrect. This repeats the second rule's final result rather than recovering the original.\n\nC. Correct. Reverse the first rule: 31−4=27, then 27÷3=9. Check the second rule: 9×2−5=18−5=13. Both conditions hold for 9.\n\nD. Incorrect. This undoes the addition of 4 in the first rule but not the multiplication by 3.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Reconstruct a complete weight ranking from linked comparisons and identify the middle item",
+    "difficulty": "difficult",
+    "text": "Five boxes K,J,M,P,R have different weights. K is heavier than M. J is heavier than M but lighter than K. M is heavier than P. P is heavier than R. Which box is third when arranged from heaviest to lightest?",
+    "options": [
+      "J",
+      "M",
+      "P",
+      "R"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "J is second, between K and M.",
+      "J lies between K and M, so K>J>M. Also M>P>R. Combine the comparisons: K>J>M>P>R. The third box is M.",
+      "P is fourth, below M and above R.",
+      "R is fifth and lightest."
+    ],
+    "rationale": "A. Incorrect. J is second, between K and M.\n\nB. Correct. J lies between K and M, so K>J>M. Also M>P>R. Combine the comparisons: K>J>M>P>R. The third box is M.\n\nC. Incorrect. P is fourth, below M and above R.\n\nD. Incorrect. R is fifth and lightest.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Find a unique locker assignment by propagating a single fixed permitted locker through all-different constraints",
+    "difficulty": "difficult",
+    "text": "Four learners A,B,C,D each use a different locker numbered 1,2,3,4. A can use 2 or 3; B can use 1 or 3; C can use 1 or 4; D can use only 2. Which locker must C use?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Locker1 is used by B after A takes locker3.",
+      "Locker2 is fixed for D and is not permitted for C.",
+      "Locker3 is forced for A and is not permitted for C.",
+      "D must use 2. Then A cannot use 2, so A uses 3. B cannot use 3, so B uses 1. All of 1,2,3 are now occupied, so C must use the remaining permitted locker 4."
+    ],
+    "rationale": "A. Incorrect. Locker1 is used by B after A takes locker3.\n\nB. Incorrect. Locker2 is fixed for D and is not permitted for C.\n\nC. Incorrect. Locker3 is forced for A and is not permitted for C.\n\nD. Correct. D must use 2. Then A cannot use 2, so A uses 3. B cannot use 3, so B uses 1. All of 1,2,3 are now occupied, so C must use the remaining permitted locker 4.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Count scheduled events on a fixed three-day cycle while excluding weekend dates",
+    "difficulty": "difficult",
+    "text": "A fitness class is scheduled every three calendar days beginning on day 1 of a 28-day month. Day 1 is Wednesday. Classes that fall on Saturday or Sunday are cancelled, but the three-day schedule does not shift. How many classes take place during the month?",
+    "options": [
+      "7",
+      "10",
+      "8",
+      "6"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Scheduled dates are 1,4,7,10,13,16,19,22,25,28: ten dates. Their weekdays in order are Wed,Sat,Tue,Fri,Mon,Thu,Sun,Wed,Sat,Tue. Cancel day4 (Sat), day19 (Sun) and day25 (Sat): 10−3=7 classes.",
+      "This counts every scheduled date and ignores weekend cancellations.",
+      "This misses one of the three weekend dates and cancels only two.",
+      "This incorrectly cancels four scheduled dates; only three fall on a weekend."
+    ],
+    "rationale": "A. Correct. Scheduled dates are 1,4,7,10,13,16,19,22,25,28: ten dates. Their weekdays in order are Wed,Sat,Tue,Fri,Mon,Thu,Sun,Wed,Sat,Tue. Cancel day4 (Sat), day19 (Sun) and day25 (Sat): 10−3=7 classes.\n\nB. Incorrect. This counts every scheduled date and ignores weekend cancellations.\n\nC. Incorrect. This misses one of the three weekend dates and cancels only two.\n\nD. Incorrect. This incorrectly cancels four scheduled dates; only three fall on a weekend.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "arithmetical-reasoning",
+    "objective": "Solve the oldest of three ages using a combined sum and two relative-age relations",
+    "difficulty": "difficult",
+    "text": "A, B and C have a total age of 53 years. A is five years older than B. C is twice as old as B. How old is the oldest person?",
+    "options": [
+      "12 years",
+      "17 years",
+      "26 years",
+      "24 years"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This is B's age, the youngest.",
+      "This is A's age, not the oldest.",
+      "This does not satisfy the stated age sum and relative-age conditions.",
+      "Let B's age be b. Then A=b+5 and C=2b. Total b+(b+5)+2b=53. Combine: 4b+5=53. Subtract5:4b=48; divide by4:b=12. A=17 and C=24. The oldest is C, aged24."
+    ],
+    "rationale": "A. Incorrect. This is B's age, the youngest.\n\nB. Incorrect. This is A's age, not the oldest.\n\nC. Incorrect. This does not satisfy the stated age sum and relative-age conditions.\n\nD. Correct. Let B's age be b. Then A=b+5 and C=2b. Total b+(b+5)+2b=53. Combine: 4b+5=53. Subtract5:4b=48; divide by4:b=12. A=17 and C=24. The oldest is C, aged24.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS CBE 2025-pattern syllabus-aligned mock practice, not a previous-year question. SSC MTS 2025 notice §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  }
+]

@@ -1,0 +1,88 @@
+{
+  "status": "candidate; independent peer review pending",
+  "base": "d6c2cd66be6b310aea505565ce5968cd339dff11",
+  "activeRowsCompared": 1140,
+  "activeSourceBlobs": 58,
+  "heldArtifacts": "Other MTS GA/English author developing separate sections; final cross-candidate check required after exact artifacts available.",
+  "profile": "mts-2025-cbe",
+  "mockId": "mts-2025-cbe-mock-01",
+  "officialPattern": {
+    "notice": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=19",
+    "sessionOne": {
+      "questions": 40,
+      "minutes": 45,
+      "mark": 3,
+      "negative": 0,
+      "sectionOrder": [
+        "quant",
+        "reasoning"
+      ],
+      "sectionCounts": [
+        20,
+        20
+      ]
+    },
+    "sessionTwo": {
+      "questions": 50,
+      "minutes": 45,
+      "mark": 3,
+      "negative": 1,
+      "sectionOrder": [
+        "general-awareness",
+        "english"
+      ],
+      "sectionCounts": [
+        25,
+        25
+      ]
+    },
+    "mandatoryBothSessions": "§14.5.1–5 pp19–20; no separate per-subject timers",
+    "syllabus": "§14.6.1 pp20–21 and §14.6.2 p21 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21",
+    "label": "2025 pattern only; no 2026 claim"
+  },
+  "sections": [
+    {
+      "path": "evidence/ssc/2026-12-29/mts-2025-cbe-mock01-quant.json",
+      "sha256": "9bdca72d1877c3aa608b137ae65a65c0e6739ce823b48f981f084e724ae3dbf0",
+      "questions": 20,
+      "levels": {
+        "easy": 8,
+        "medium": 8,
+        "difficult": 4
+      },
+      "keyCounts": {
+        "A": 5,
+        "B": 5,
+        "C": 5,
+        "D": 5
+      },
+      "keys": "ADDCBBDABDABDCABCCAC"
+    },
+    {
+      "path": "evidence/ssc/2026-12-29/mts-2025-cbe-mock01-reasoning.json",
+      "sha256": "341c0bec3601d68b332ef19f6052cf2946f562698d1b4857ba44845ceacc00fc",
+      "questions": 20,
+      "levels": {
+        "easy": 8,
+        "medium": 8,
+        "difficult": 4
+      },
+      "keyCounts": {
+        "A": 5,
+        "B": 5,
+        "C": 5,
+        "D": 5
+      },
+      "keys": "CABABDBDBCAACDCCBDAD"
+    }
+  ],
+  "authorChecks": [
+    "40 unique original IDs, stems, objectives and rationale texts; zero normalized collisions vs exact 1140 active source + intra40",
+    "All 40 option sets have four distinct options and four aligned rationales, 160 total",
+    "Genuine school-level numerical/mathematical and reasoning coverage listed in official syllabus; no unsupported higher-level math",
+    "Numerical steps use named formulas, explicit substitutions, arithmetic steps and units",
+    "All questions reviewed:false pending independent factual, rationale, difficulty, source and semantic review",
+    "No new taxonomy required; existing chapter/topic labels verified",
+    "No catalog, profile engine, UI, social or live deployment changes"
+  ]
+}
