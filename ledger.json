@@ -177,11 +177,12 @@
         }
       ],
       "media_commit": "ce9fc9e8fc0f6edb7cc6a32d3d80a858911f404f",
+      "media_id": "18035763251873490",
       "media_ref": "refs/heads/sarkaripe-social-media/2026-12-29-18",
       "permalink_verified": false,
       "questions": [],
       "revision_id": "concept-medication-reconciliation-transitions-v1",
-      "status": "publishing",
+      "status": "published",
       "stems": [],
       "topic": "Medication reconciliation"
     },
