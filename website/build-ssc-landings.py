@@ -71,6 +71,49 @@ def link(href, text):
     return f'<a href="{e(href)}">{e(text)}</a>'
 
 
+# Map only profiles present in the published catalogue, not unsupported exams.
+MOCK_PROFILE_LABELS = {"cgl": "SSC CGL", "chsl": "SSC CHSL", "mts": "SSC MTS", "cpo": "SSC CPO", "gd": "SSC GD"}
+
+
+def published_mock_families(mocks):
+    families = {m["profileId"].split("-", 1)[0] for m in mocks}
+    return [label for key, label in MOCK_PROFILE_LABELS.items() if key in families]
+
+
+def published_mock_overview(mocks):
+    labels = published_mock_families(mocks)
+    return (f'<p>Published full mock test profiles include {e(", ".join(labels))}. '
+            'Choose the relevant exam pattern and check each paper\'s duration and marking before starting.</p>') if labels else ""
+
+
+def official_link(href, text):
+    return f'<a href="{e(href)}" rel="noopener noreferrer">{e(text)}</a>'
+
+
+def common_syllabus_section():
+    # Cross-exam advice only: these are independent SSC topics, not a separate
+    # RRB, bank, police or state exam inventory.
+    return (
+        '<h2>Free MCQ practice for common recruitment exam topics</h2>'
+        '<p>Preparing for another government recruitment exam? These SSC topic guides can help where your syllabus overlaps. '
+        'Start with the relevant topic, check the answer explanation and then retry a similar question.</p>'
+        '<ul>'
+        f'<li><strong>Railway recruitment (RRB NTPC and Group D):</strong> revise {link("chapters/quant-arithmetic/", "arithmetic")}, '
+        f'{link("chapters/reasoning-logical/", "logical reasoning")} and {link("chapters/ga-static/", "general awareness")}. '
+        f'Check the official {official_link("https://www.rrbcdg.gov.in/", "Railway Recruitment Board notices")} for your post.</li>'
+        f'<li><strong>Banking recruitment (IBPS and SBI):</strong> practise {link("chapters/quant-data-interpretation/", "data interpretation")}, '
+        f'{link("chapters/reasoning-logical/", "reasoning")} and {link("chapters/english-comprehension/", "English comprehension")}. '
+        f'Check the applicable {official_link("https://www.ibps.in/", "IBPS")} or {official_link("https://sbi.co.in/web/careers", "SBI Careers")} notice.</li>'
+        f'<li><strong>SSC GD, police and state recruitment:</strong> select the shared {link("chapters/quant-number-system/", "number system")}, '
+        f'{link("chapters/ga-polity/", "Indian polity")} and reasoning topics relevant to your notice. '
+        f'Check the {official_link("https://ssc.gov.in/", "SSC portal")} or your state recruitment authority, such as the '
+        f'{official_link("https://uppbpb.gov.in/", "UP Police Recruitment and Promotion Board")}.</li>'
+        '</ul>'
+        '<p>These links open existing SSC chapter practice, not dedicated full mock tests for banking, railway, police or state-specific patterns. '
+        'Check the current official notice for your syllabus, including language, regional knowledge, subject weight and selection stages.</p>'
+    )
+
+
 def metadata(name, guide):
     title = f"{name} | SSC Practice MCQs & Revision | JustMockAI"
     description = guide["description"]
@@ -219,8 +262,10 @@ def build(site, guides_path=None):
             'Use the interactive library for the complete available practice, then take a mock to work on timing. '
             'Coverage varies by chapter; this is not a claim of complete syllabus coverage or official previous-year papers.</p>'
             f'<p>{link(workspace("../", library=1), "Open SSC practice library")} · {link("mock-tests/", "Browse SSC mock tests")}</p>'
-            f'<h2>Study chapters by subject</h2>{"".join(groups)}'
-            '<h2>How to use the study guides</h2><p>Start by recalling the topic rule without looking at the answer. '
+            + published_mock_overview(mocks)
+            + f'<h2>Study chapters by subject</h2>{"".join(groups)}'
+            + common_syllabus_section()
+            + '<h2>How to use the study guides</h2><p>Start by recalling the topic rule without looking at the answer. '
             'Try the original sample, read all the option explanations, and repeat a similar question in the practice library. '
             'Use full mock tests when ready to practise multiple sections together. Review the official exam notice for current eligibility, syllabus and exam rules.</p>'
             f'<p>{link("../exams.html?exam=all", "Browse other exams")} · {link("../study-directory.html", "Nursing chapter guides")}</p>')
@@ -300,7 +345,8 @@ def build(site, guides_path=None):
     mock_body = (f'<nav aria-label="Breadcrumb">{link("../", "SSC preparation")} / Mock tests</nav>'
                  f'<p>Practise using {len(mocks)} published original full mock tests containing {data["mockQuestionCount"]} questions. '
                  'Each test displays its applicable profile, duration and marking scheme. These tests are independent practice papers, not official previous-year examinations.</p>'
-                 f'<h2>Available full mock tests</h2><ul class="public-study-grid">{"".join(rows)}</ul>'
+                 + published_mock_overview(mocks)
+                 + f'<h2>Available full mock tests</h2><ul class="public-study-grid">{"".join(rows)}</ul>'
                  '<h2>How to use a mock test</h2><p>Read the instructions and choose the available practice or simulation mode before starting. '
                  'Review unanswered or marked questions using the question navigation, subject to the selected mode. '
                  'Strict mode follows the listed sectional timing rules; flexible practice allows you to practise at your own pace. '
