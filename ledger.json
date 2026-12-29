@@ -398,6 +398,7 @@
         "review_model": "gemini-3.1-flash-lite"
       },
       "content_mode": "concept_reel",
+      "creation_id": "18136026058865054",
       "evidence": [
         {
           "duration_seconds": 50,
@@ -416,7 +417,7 @@
       "owner_comment_id": 8192383627,
       "permalink_verified": false,
       "questions": [],
-      "status": "reserved",
+      "status": "publishing",
       "stems": [],
       "topic": "How hormone signals work",
       "trigger": "recover"
