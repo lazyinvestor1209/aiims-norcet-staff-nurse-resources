@@ -592,9 +592,9 @@ html:not(.studio-react) #home .hero-library{min-width:0;padding:6px;gap:5px}
 html:not(.studio-react) #home .hero-category-active{display:flex;gap:7px;flex-wrap:wrap}
 #home .hero-mock-series:focus-visible{outline:2px solid #fff;outline-offset:3px}
 
-/* Scalable SarkariPe identity: parent wordmark and a separate exam context. */
-:root{--sarkaripe-brand-blue:var(--ds-action,var(--theme-action,#635bff))}
-:root[data-theme="dark"]{--sarkaripe-brand-blue:var(--ds-action,var(--theme-action,#a7ceff))}
+/* Scalable JustMockAI identity: parent wordmark and a separate exam context. */
+:root{--sarkaripe-brand-blue:var(--justmock-brand-accent,#1b609e)}
+:root[data-theme="dark"]{--sarkaripe-brand-blue:var(--justmock-brand-accent,#91d4ff)}
 .topbar .brand .brand-mark,.studio-react .brand-mark{background:none;box-shadow:none;display:grid;place-items:center;flex:none;padding:0;overflow:hidden}
 .topbar .brand-mark img{width:100%;height:100%;display:block;object-fit:contain}
 .topbar .brand .brand-accent,.studio-react .brand-accent,.footer-wordmark .brand-accent,.policy-brand .brand-accent{color:var(--sarkaripe-brand-blue)}
@@ -642,7 +642,7 @@ html:not(.studio-react) #home .hero-category-active{display:flex;gap:7px;flex-wr
 }
 @media(max-width:360px){.topbar .theme-picker-slot select{width:98px;font-size:11px}}
 
-/* Optical wordmark spacing; retain the exact SarkariPe text and shared blue accent. */
+/* Optical wordmark spacing; retain the exact JustMockAI text and shared blue accent. */
 .topbar .brand .brand-accent,.footer-wordmark .brand-accent,.policy-brand .brand-accent{display:inline-block;margin-inline-start:.06em}
 /* Compact quick-find; native modal, shortcuts and focus handling stay in the existing shell. */
 .studio-react .studio-find{min-width:152px;gap:8px;padding-inline:10px}

@@ -71,8 +71,8 @@
    for(const tag of head.querySelectorAll('script[type="application/ld+json"]'))tag.remove();
   }
   const desc=head.querySelector('meta[name="description"]');
-  if(desc&&selection.id==='ssc')desc.content=pending?'Explore upcoming SSC exam preparation on SarkariPe. SSC study resources are being prepared.':'Prepare for SSC exams on SarkariPe. Browse reviewed practice questions and currently published mock tests.';
-  else if(desc&&selection.id==='all')desc.content='Prepare for NORCET, Staff Nurse and SSC with SarkariPe. Find free chapter-wise practice, mock tests, answer explanations and independent study resources.';
+  if(desc&&selection.id==='ssc')desc.content=pending?'Explore upcoming SSC exam preparation on JustMockAI. SSC study resources are being prepared.':'Prepare for SSC exams on JustMockAI. Browse reviewed practice questions and currently published mock tests.';
+  else if(desc&&selection.id==='all')desc.content='Prepare for NORCET, Staff Nurse and SSC with JustMockAI. Find free chapter-wise practice, mock tests, answer explanations and independent study resources.';
  }
  // Do not paint the legacy fallback shell while the deferred workspace builds
  // its real navigation. No-JS users keep the original crawlable HTML, and a

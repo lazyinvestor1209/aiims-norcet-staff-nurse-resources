@@ -103,7 +103,7 @@ function mountMetricsStreak(){
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
 }
 async function showMetrics(){
- $('home').hidden=true;$('reader').hidden=true;$('metrics').hidden=false;document.title='Study metrics | SarkariPe Nursing';mountMetricsStreak();mountStudyHistory();
+ $('home').hidden=true;$('reader').hidden=true;$('metrics').hidden=false;document.title='Study metrics | JustMockAI Nursing';mountMetricsStreak();mountStudyHistory();
  const data=await getMetrics();if(!data){$('metrics-status').textContent='Question counts could not load. Your study progress is safe.';const retry=node('button','Try again');retry.type='button';retry.onclick=()=>location.reload();$('metrics-status').after(retry);return}
  progressCatalog=completionRecords(data);const requested=params.get('chapter'),select=$('metrics-chapter'),grid=$('metrics-totals');
  for(const c of data.chapters){const o=node('option',c.name);o.value=c.id;select.append(o)}if(data.chapters.some(c=>c.id===requested))select.value=requested;

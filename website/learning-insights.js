@@ -89,7 +89,7 @@ const LearningInsights=(()=>{
  function saveChallenge(store,challenge){if(!challenge)return;try{store.setItem(challengeKey,JSON.stringify({day:challenge.day,path:challenge.path}))}catch{}}
  function timingLabel(ms){if(!Number.isFinite(ms))return 'Not recorded';const seconds=Math.round(ms/1000);return seconds>=60?Math.floor(seconds/60)+'m '+seconds%60+'s':seconds+'s'}
  function weakTopics(row){return row.topics.slice(0,3)}
- function shareText(streak,challenge){return 'SarkariPe Nursing • Daily challenge: '+challenge.checked+'/'+challenge.target+' questions checked. Study streak: '+streak.current+' day'+(streak.current===1?'':'s')+'.'}
+ function shareText(streak,challenge){return 'JustMockAI Nursing • Daily challenge: '+challenge.checked+'/'+challenge.target+' questions checked. Study streak: '+streak.current+' day'+(streak.current===1?'':'s')+'.'}
  return {studyStreak,activeBanks,chapterRows,conceptForTopic,masterSubjects,masterHistory,chooseChallenge,savedChallenge,saveChallenge,timingLabel,weakTopics,shareText};
 })();
 function mountLearningInsights(){
