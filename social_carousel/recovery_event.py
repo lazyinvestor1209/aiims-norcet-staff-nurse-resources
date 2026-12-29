@@ -72,7 +72,15 @@ def event_mode(now, environ=None):
         return validate(json.load(fh), now, env)
 
 if __name__ == "__main__":
-    mode, _hour = event_mode(dt.datetime.now(TZ))
+    from manual_publish_event import manual_event,verify_live_manual
+    now=dt.datetime.now(TZ)
+    manual=manual_event("nursing",now)
+    if manual is not None:
+        if manual.kind!="carousel": raise ValueError("Not a manual carousel command.")
+        verify_live_manual(manual)
+        mode="manual"
+    else:
+        mode, _hour = event_mode(now)
     # Only fixed enum output, never the event body or secret.
     with Path(os.environ["GITHUB_OUTPUT"]).open("a", encoding="utf-8") as fh:
         fh.write("mode=" + mode + "\n")

@@ -12,6 +12,7 @@ from urllib import request, parse, error
 from question_bank import load_bank, fingerprint, normalized_stem
 import approved_template as theme
 from recovery_event import event_mode
+from manual_publish_event import manual_event,verify_live_manual
 from concept_lessons import choose_lesson, render_lesson, lesson_caption
 from image_questions import BANK as IMAGE_BANK, load_images, choose_image, render_image_question
 from verified_pyq import ROWS as VERIFIED_ROWS, load_verified, verified_evidence, eligible_verified, full_posts
@@ -410,12 +411,12 @@ def prepare_legacy_slot(bank,ledger,h,day,root=ROOT):
               "evidence":[{"path":q.path,"exam":q.exam,"links":q.evidence,"difficulty":q.difficulty} for q in chosen]})
     return chosen,slides,cap,metadata,[q.__dict__ for q in chosen]
 
-def prepare_slot(bank,ledger,h,day,root=ROOT,*,gemini=False,require_gemini=False):
+def prepare_slot(bank,ledger,h,day,root=ROOT,*,gemini=False,require_gemini=False,standalone=False):
     """Only the approved three educational carousel formats are live."""
     if h not in SLOTS: raise ValueError("No active carousel at this hour.")
     from education_schedule import prepare_education
     promo=theme.promo(theme.SLIDE_COUNT,stats_for(day))
-    questions,slides,cap,metadata,evidence=prepare_education(bank,ledger,h,day,promo,near_duplicate,historical_stems,root,gemini=gemini,require_gemini=require_gemini)
+    questions,slides,cap,metadata,evidence=prepare_education(bank,ledger,h,day,promo,near_duplicate,historical_stems,root,gemini=gemini,require_gemini=require_gemini,standalone=standalone)
     if (questions or metadata.get("questions")!=[] or metadata.get("stems")!=[]
             or len(slides)!=theme.SLIDE_COUNT or not all(im.size==(1080,1350) for im in slides)):
         raise RuntimeError("Educational carousel must contain five teaching cards and promo, no scored MCQ.")
@@ -428,7 +429,7 @@ def prepare_slot(bank,ledger,h,day,root=ROOT,*,gemini=False,require_gemini=False
     refs=metadata.get("evidence")
     if not isinstance(refs,list) or not refs or any(not x.get("links") or any(not isinstance(u,str) or not u.startswith("https://") for u in x["links"]) for x in refs):
         raise RuntimeError("Educational carousel lacks reviewed HTTPS evidence.")
-    if h==6:
+    if h==6 and not standalone:
         from paired_topics import PAIRS
         pair=next((q for q in bank if q.id==metadata.get("paired_question_id")),None)
         held={v.get("paired_question_id") for v in ledger["slots"].values()}
@@ -444,6 +445,49 @@ def prepare_slot(bank,ledger,h,day,root=ROOT,*,gemini=False,require_gemini=False
     if not isinstance(cap,str) or not cap or len(cap)>2200:
         raise RuntimeError("Educational carousel caption failed verification.")
     return questions,slides,cap,metadata,evidence
+
+def prepare_manual_carousel(bank,ledger,command,day,root=ROOT,*,gemini=False):
+    """Fresh standalone content using reviewed sources and existing six-card brand."""
+    if command in ("concept","visual"):
+        return prepare_slot(bank,ledger,6 if command=="concept" else 13,day,
+                            root=root,gemini=gemini,standalone=True)
+    if command!="mcq": raise ValueError("Not a manual carousel command.")
+    # Never take a fact already held for a scheduled paired quiz.
+    held_ids={v.get("paired_question_id") for v in ledger["slots"].values()}
+    held_hashes={v.get("paired_stem_hash") for v in ledger["slots"].values()}
+    held_stems={normalized_stem(v["paired_stem_text"]) for v in ledger["slots"].values() if v.get("paired_stem_text")}
+    eligible=[q for q in bank if q.id not in held_ids and q.stem_hash not in held_hashes
+              and not any(near_duplicate(normalized_stem(q.stem),old) for old in held_stems)]
+    chosen,slides,cap,metadata,evidence=prepare_legacy_slot(eligible,ledger,6,day,root)
+    # Reviewed bank is a safe fallback; approved Gemini MCQ drafting only supports one Easy
+    # original source anchor per call, never rewriting distractors, keys or source provenance.
+    if gemini:
+        from daily_reel_publisher import gemini_draft
+        from copy import deepcopy
+        selected=list(chosen); origins=[]
+        for i,q in enumerate(chosen):
+            if q.difficulty!="Easy" or q.label!="NORCET-style practice" or q.exam!=q.label:
+                origins.append({"origin":"verified-bank"}); continue
+            simulated=deepcopy(ledger)
+            remember_questions(simulated,[old for j,old in enumerate(selected) if j!=i],bank)
+            draft,origin=gemini_draft(q,simulated,bank)
+            if draft is not None:
+                try:
+                    pair=render(draft,i+1) if i<2 else [theme.question(5,3,draft.label,draft.stem,draft.options,draft.subject,challenge=True,difficulty=draft.difficulty)]
+                except (AssertionError,ValueError):
+                    origin={"origin":"verified-bank","reason":"draft does not fit carousel"}
+                else:
+                    slides[i*2:i*2+len(pair)]=pair
+                    selected[i]=draft
+            origins.append(origin)
+        chosen=selected
+        metadata.update(questions=[q.id for q in chosen],stems=[q.stem_hash for q in chosen],
+                        question_generation=origins)
+        cap=caption(chosen,"")
+        evidence=[q.__dict__ for q in chosen]
+    if len(slides)!=theme.SLIDE_COUNT or len(cap)>2200:
+        raise RuntimeError("Manual MCQ carousel failed template validation.")
+    return chosen,slides,cap,metadata,evidence
 
 def write_media(slides,folder):
     if len(slides)!=theme.SLIDE_COUNT: raise RuntimeError("Expected exactly six carousel images.")
@@ -481,7 +525,7 @@ def check_carousel_checkout(root):
             or run_git(root,"ls-remote","--heads","origin","refs/heads/main").split()[:1]!=[sha]):
         raise RuntimeError("Carousel event did not check out exact current main.")
 
-def authorized_carousel(now):
+def authorized_carousel(now,*,initial=True):
     if (os.environ.get("GITHUB_REF")!="refs/heads/main" or os.environ.get("GITHUB_RUN_ATTEMPT")!="1"
             or os.environ.get("GITHUB_REPOSITORY")!="lazyinvestor1209/aiims-norcet-staff-nurse-resources"
             or os.environ.get("GITHUB_REPOSITORY_ID")!="1471139370"):
@@ -491,6 +535,11 @@ def authorized_carousel(now):
     event=os.environ.get("GITHUB_EVENT_NAME")
     if event=="schedule": return slot_for(now,os.environ.get("IG_CRON",""))
     if event=="issue_comment":
+        manual=manual_event("nursing",now,initial=initial)
+        if manual is not None:
+            if manual.kind!="carousel": raise RuntimeError("Not a manual carousel command.")
+            verify_live_manual(manual)
+            return manual.key, manual.command
         mode,h=event_mode(now)
         if mode=="manual_once":
             # Validator pins date/window, owner, fresh immutable comment and run attempt.
@@ -553,16 +602,33 @@ def main():
             return
         user=verify_nursing_account(meta)
         print("Verified exact Instagram account @"+ACCOUNT+" before publication.")
-        chosen,images,cap,metadata,_=prepare_slot(bank,state.data,h,now.date(),root=opts.root,gemini=True)
+        manual=manual_event("nursing",now) if isinstance(h,str) else None
+        if manual is not None:
+            chosen,images,cap,metadata,_=prepare_manual_carousel(bank,state.data,h,manual.created_at.astimezone(TZ).date(),root=opts.root,gemini=True)
+        else:
+            chosen,images,cap,metadata,_=prepare_slot(bank,state.data,h,now.date(),root=opts.root,gemini=True)
         verify_nursing_account(meta,user)
-        if authorized_carousel(dt.datetime.now(TZ))!=(slot,h): raise RuntimeError("Carousel authorization changed before reservation.")
+        if authorized_carousel(dt.datetime.now(TZ),initial=False)!=(slot,h): raise RuntimeError("Carousel authorization changed before reservation.")
         check_carousel_checkout(opts.root)
         entry={"status":"reserved",**metadata,"caption":cap,"permalink_verified":False}
+        if manual is not None:
+            entry.update(publishing_source="manual_comment",content_type=manual.command,
+                         owner_comment_id=manual.comment_id,github_run_id=manual.run_id,
+                         nominal_slot=False)
         if slot=="manual-carousel-2026-12-29":
             entry["manual_once"]=True
             entry["manual_date"]="2026-12-29"
         state.data["slots"][slot]=entry
-        if chosen: remember_questions(state.data,chosen,bank)
+        if chosen:
+            remember_questions(state.data,chosen,bank)
+            if manual is not None:
+                # Reserve source as well as draft fingerprints to exclude both forever.
+                anchors={q.id:q for q in bank}
+                for q in chosen:
+                    anchor=anchors[q.id]
+                    if anchor.stem_hash not in state.data["used_stems"]:
+                        state.data["used_stems"].append(anchor.stem_hash)
+                    state.data["used_stem_texts"]=sorted(set(state.data["used_stem_texts"])|{normalized_stem(anchor.stem)})
         state.save("Reserve "+slot+" before sending media")
         hosted=TemporaryMedia(opts.root,slot,images)
         entry.update(media_ref=hosted.ref,media_commit=hosted.commit)
@@ -571,11 +637,17 @@ def main():
         validate_public_images(urls)
         container=meta.build(user,urls,cap)
         verify_nursing_account(meta,user)
-        if authorized_carousel(dt.datetime.now(TZ))!=(slot,h): raise RuntimeError("Carousel authorization changed before publish intent.")
+        if authorized_carousel(dt.datetime.now(TZ),initial=False)!=(slot,h): raise RuntimeError("Carousel authorization changed before publish intent.")
         check_carousel_checkout(opts.root)
         # Durable write-ahead intent is mandatory before the only media_publish call.
         entry.update(status="publishing",creation_id=container,media_ref=hosted.ref)
         state.save("Record " + slot + " publish intent")
+        if manual is not None:
+            # An edit/deletion after the durable intent must fail closed; retain the intent
+            # for reconciliation and never mark it as a safe pre-intent failure.
+            check_carousel_checkout(opts.root)
+            if authorized_carousel(dt.datetime.now(TZ),initial=False)!=(slot,h):
+                raise RuntimeError("Manual carousel authorization changed after intent.")
         media_id=meta.publish(user,container)
         entry.update(status="published",media_id=media_id)
         state.save("Record confirmed Instagram media " + slot)

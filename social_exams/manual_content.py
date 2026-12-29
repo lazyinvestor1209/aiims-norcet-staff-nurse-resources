@@ -1,0 +1,105 @@
+"""Reviewed, comment-keyed Exams content; no scheduled-slot side effects."""
+import random
+from collections import Counter
+from bank import indexed_bank, original_id
+from priority import TOPICS, eligible
+from renewable import variant, TOPIC_KEYS, KEY_TOPICS
+from reels import RULES, concept_plan, timed_plan, reel_caption
+from render import render, page, promo, fit, NAVY, AMBER_DARK, MINT, GREEN, WHITE, LINE, HANDLE
+import approved_template as t
+
+COUNTS={"mcq":3,"concept":2,"visual":2,"quiz":2,"reel":1}
+KINDS={"mcq":"carousel","concept":"carousel","visual":"carousel","quiz":"mcq_reel","reel":"concept_reel"}
+# Original, independently checked diagrams illustrating only the named rule.
+DIAGRAMS={
+    "Percentage": ("Total value","Multiply by %","Divide by 100","Part of the total"),
+    "Averages": ("Values","Add the values","Divide by count","Average"),
+    "Ratio and proportion": ("Total amount","Add ratio parts","Find one part","Multiply by required parts"),
+    "Profit and loss": ("Selling price","Subtract cost price","Divide by cost; multiply by 100","Profit percentage"),
+    "Time and work": ("One worker's time","Count equal workers","Divide time by count","Time together"),
+    "Number series": ("Term 1","Compare gaps","Apply same rule","Find next term"),
+}
+
+def select(command,key,used,prior_stems):
+    count=COUNTS[command]
+    rng=random.Random("exams-manual-v1:"+key)
+    used=set(used)
+    stems=set(prior_stems)
+    base=indexed_bank()
+    consumed=Counter()
+    for qid in used:
+        original=original_id(qid)
+        if original in base: consumed[base[original].topic]+=1
+        elif original.startswith("renew-"):
+            topic=KEY_TOPICS.get(original.split("-")[1])
+            if topic: consumed[topic]+=1
+    topics=[topic for topic in TOPICS
+            if (command!="visual" or topic in DIAGRAMS)
+            and (command not in ("concept","reel","visual") or topic in RULES)]
+    rng.shuffle(topics)
+    topics.sort(key=lambda topic:(consumed[topic]/TOPICS[topic][1],-TOPICS[topic][1]))
+    for topic in topics:
+        pool=[q for q in base.values() if q.topic==topic and q.id not in used and q.fingerprint not in stems]
+        rng.shuffle(pool)
+        if len(pool)<count and topic in TOPIC_KEYS:
+            for _ in range(80):
+                q=variant(topic,rng)
+                if q.id not in used and q.fingerprint not in stems and all(x.id!=q.id and x.fingerprint!=q.fingerprint for x in pool):
+                    pool.append(q)
+                if len(pool)>=count: break
+        distinct=[]
+        for q in pool:
+            if eligible(q) and all(x.id!=q.id and x.fingerprint!=q.fingerprint for x in distinct):
+                distinct.append(q)
+            if len(distinct)==count:return distinct
+    raise RuntimeError("No fresh reviewed Exams content available.")
+
+def teaching_card(number,q,heading,title,copy,tip=None):
+    im,d=page(number,q)
+    t.tx(d,(60,331),heading,25,AMBER_DARK,True)
+    fit(d,60,390,title,960,235,(53,48,43,39,36),NAVY,True,1.18)
+    t.rr(d,(60,638,1020,996),22,WHITE,LINE,2)
+    fit(d,89,670,copy,902,300,(42,38,35,32,30),NAVY,False,1.24)
+    if tip:
+        t.rr(d,(60,1020,1020,1193),20,MINT)
+        fit(d,89,1055,tip,902,113,(32,30,28),GREEN,True,1.2)
+    return im
+
+def diagram(q,number):
+    im,d=page(number,q)
+    t.tx(d,(60,330),"VISUAL METHOD",26,AMBER_DARK,True)
+    for index,label in enumerate(DIAGRAMS[q.topic]):
+        y=398+index*195
+        t.rr(d,(100,y,980,y+132),20,MINT if index==3 else WHITE,LINE,2)
+        t.tx(d,(136,y+22),f"STEP {index+1}",24,AMBER_DARK,True)
+        fit(d,136,y+70,label,790,58,(37,34,31,28),NAVY,True,1.15)
+        if index!=3:
+            d.line((540,y+137,540,y+170),fill=NAVY,width=5)
+            d.polygon(((525,y+168),(555,y+168),(540,y+185)),fill=NAVY)
+    return im
+
+def teaching(questions,visual=False):
+    a,b=questions
+    if a.topic!=b.topic or a.id==b.id:raise ValueError("Distinct same-topic examples required.")
+    intro,rule=RULES[a.topic]
+    return [teaching_card(1,a,"CONCEPT REVISION",a.topic,intro),
+            diagram(a,2) if visual else teaching_card(2,a,"THE RULE","Remember this method",rule),
+            teaching_card(3,a,"WORKED EXAMPLE 01",a.stem,a.explanation,"Answer: "+a.correct),
+            teaching_card(4,b,"WORKED EXAMPLE 02",b.stem,b.explanation,"Answer: "+b.correct),
+            teaching_card(5,b,"QUICK REVISION","Take this into the exam",b.tip),
+            promo()]
+
+def renderer(command):
+    return {"mcq":render,"concept":teaching,"visual":lambda q:teaching(q,True),
+            "quiz":timed_plan,"reel":concept_plan}[command]
+
+def manual_caption(questions,command):
+    if command in ("quiz","reel"):return reel_caption(questions,KINDS[command])
+    topic=questions[0].topic
+    lead=({"mcq":"Try questions 1 and 2 before swiping to the answers. Comment your answer to Question 3.",
+           "concept":"Read the simple concept and two worked examples. Save this for revision.",
+           "visual":"Follow the illustrated method and two worked examples. Save the visual guide for revision."}[command])
+    return (f"SSC CGL-style {topic} | Past-exam topic • Original practice\n\n"
+            f"{lead} Follow {HANDLE} for daily revision. Visit sarkaripe.pages.dev.\n\n"
+            "Original practice, not an official previous-year paper. Independent exam preparation.\n"
+            "#SSC #SSCCGL #SSCCHSL #GovernmentExams #SarkariPe #ExamPreparation")
