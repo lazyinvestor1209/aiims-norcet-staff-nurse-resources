@@ -34,6 +34,8 @@
     "2026-12-29-cron-test-exams": {
       "github_run_id": "52443842675",
       "kind": "carousel",
+      "media_commit": "f98da05eeb743ea61e721589124f893208a8d68f",
+      "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-29-cron-test-exams",
       "questions": [
         "reason-analogy-20",
         "reason-analogy-89",
