@@ -448,6 +448,38 @@
         {
           "id": "currencies",
           "name": "Currencies"
+        },
+        {
+          "id": "national-languages",
+          "name": "National Languages"
+        },
+        {
+          "id": "island-geography",
+          "name": "Island Geography"
+        },
+        {
+          "id": "national-symbols",
+          "name": "National Symbols"
+        },
+        {
+          "id": "shared-natural-heritage",
+          "name": "Shared Natural Heritage"
+        },
+        {
+          "id": "indian-land-boundaries",
+          "name": "Indian Land Boundaries"
+        },
+        {
+          "id": "neighbouring-heritage",
+          "name": "Neighbouring Heritage"
+        },
+        {
+          "id": "regional-cultural-relations",
+          "name": "Regional Cultural Relations"
+        },
+        {
+          "id": "historical-bilateral-treaties",
+          "name": "Historical Bilateral Treaties"
         }
       ]
     },
@@ -459,6 +491,22 @@
         {
           "id": "sports",
           "name": "Sports"
+        },
+        {
+          "id": "national-symbols",
+          "name": "National Symbols"
+        },
+        {
+          "id": "national-observances",
+          "name": "National Observances"
+        },
+        {
+          "id": "sports-awards",
+          "name": "Sports Awards"
+        },
+        {
+          "id": "international-organisations",
+          "name": "International Organisations"
         }
       ]
     },
@@ -698,6 +746,26 @@
         {
           "id": "triangle-medians",
           "name": "Triangle Medians"
+        },
+        {
+          "id": "line-angles",
+          "name": "Line Angles"
+        },
+        {
+          "id": "perpendicular-bisectors",
+          "name": "Perpendicular Bisectors"
+        },
+        {
+          "id": "parallel-lines",
+          "name": "Parallel Lines"
+        },
+        {
+          "id": "circle-chords",
+          "name": "Circle Chords"
+        },
+        {
+          "id": "triangle-proportionality",
+          "name": "Triangle Proportionality"
         }
       ]
     },
@@ -780,6 +848,22 @@
         {
           "id": "standard-identities",
           "name": "Standard Trigonometric Identities"
+        },
+        {
+          "id": "right-triangle-ratios",
+          "name": "Right Triangle Ratios"
+        },
+        {
+          "id": "heights-and-distances",
+          "name": "Heights And Distances"
+        },
+        {
+          "id": "angle-measurement",
+          "name": "Angle Measurement"
+        },
+        {
+          "id": "trigonometric-expressions",
+          "name": "Trigonometric Expressions"
         }
       ]
     },
@@ -1087,6 +1171,16 @@
       "path": "mocks/cgl-2026-tier1-mock-03/english.json",
       "count": 25,
       "sha256": "42e8c7045b5f6cbe928a458855f322dbe54490c0889febe333a2be0e447c576e"
+    },
+    {
+      "path": "practice/ga-neighbours-static-p01.json",
+      "count": 20,
+      "sha256": "99cb6e18f9508ac46ebd2dc20bc13695b104993a3777089281820cbf1d7949ba"
+    },
+    {
+      "path": "practice/quant-geo-trig-p01.json",
+      "count": 20,
+      "sha256": "c41d3ee17fc9db88e75c41dc8331aea56706026ed5483e8436c806342b6c1d59"
     }
   ],
   "mockManifests": [
@@ -1107,8 +1201,8 @@
     }
   ],
   "expectedCounts": {
-    "questionCount": 440,
-    "practiceQuestionCount": 140,
+    "questionCount": 480,
+    "practiceQuestionCount": 180,
     "mockQuestionCount": 300,
     "mockCount": 3
   }

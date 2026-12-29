@@ -1,0 +1,642 @@
+[
+  {
+    "id": "ssc:quant-geo-trig-p01-001",
+    "chapterId": "quant-geometry",
+    "topicId": "line-angles",
+    "objective": "Identify a vertically opposite angle at the intersection of two lines",
+    "difficulty": "easy",
+    "text": "Two straight lines AB and CD intersect at O. If angle AOC is 68°, what is angle BOD?",
+    "options": [
+      "112°",
+      "68°",
+      "34°",
+      "136°"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "112° is the supplementary angle beside angle AOC, not the angle directly opposite it.",
+      "Angle AOC and angle BOD are vertically opposite angles. Such angles are equal, so angle BOD is 68°.",
+      "Vertically opposite angles are equal, not half of each other.",
+      "136° doubles 68°, but opposite angles have the same measure."
+    ],
+    "rationale": "A. Incorrect. 112° is the supplementary angle beside angle AOC, not the angle directly opposite it.\n\nB. Correct. Angle AOC and angle BOD are vertically opposite angles. Such angles are equal, so angle BOD is 68°.\n\nC. Incorrect. Vertically opposite angles are equal, not half of each other.\n\nD. Incorrect. 136° doubles 68°, but opposite angles have the same measure.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.3 p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:quant-geo-trig-p01-002",
+    "chapterId": "quant-geometry",
+    "topicId": "perpendicular-bisectors",
+    "objective": "Recognise the locus of points equidistant from the endpoints of a segment",
+    "difficulty": "easy",
+    "text": "Points A and B are distinct. Which line contains all points that are equally far from A and B?",
+    "options": [
+      "The perpendicular bisector of AB",
+      "The line passing through A and B",
+      "Any line parallel to AB",
+      "A line through A perpendicular to AB"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The perpendicular bisector crosses AB at its midpoint at 90°. Every point on it has equal distances to A and B, and every equidistant point lies on it.",
+      "On line AB, only its midpoint is equidistant from the two endpoints. The entire line is not the required locus.",
+      "A parallel line generally contains points at unequal distances from A and B.",
+      "A line perpendicular to AB at A does not pass through the midpoint, so its points are not equidistant from A and B."
+    ],
+    "rationale": "A. Correct. The perpendicular bisector crosses AB at its midpoint at 90°. Every point on it has equal distances to A and B, and every equidistant point lies on it.\n\nB. Incorrect. On line AB, only its midpoint is equidistant from the two endpoints. The entire line is not the required locus.\n\nC. Incorrect. A parallel line generally contains points at unequal distances from A and B.\n\nD. Incorrect. A line perpendicular to AB at A does not pass through the midpoint, so its points are not equidistant from A and B.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.3 p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:quant-geo-trig-p01-003",
+    "chapterId": "quant-geometry",
+    "topicId": "triangle-centres",
+    "objective": "Identify the circumcentre of a triangle by the lines whose intersection defines it",
+    "difficulty": "easy",
+    "text": "Which centre of a triangle is the common intersection of the perpendicular bisectors of its three sides?",
+    "options": [
+      "Centroid",
+      "Incentre",
+      "Orthocentre",
+      "Circumcentre"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The centroid is the intersection of the medians, each joining a vertex to the midpoint of the opposite side.",
+      "The incentre is the intersection of the internal angle bisectors and is equally far from the three sides.",
+      "The orthocentre is the intersection of the altitudes, which are lines through vertices perpendicular to opposite sides.",
+      "The perpendicular bisectors meet at the circumcentre, which is equally far from the three vertices and forms the centre of the circumcircle."
+    ],
+    "rationale": "A. Incorrect. The centroid is the intersection of the medians, each joining a vertex to the midpoint of the opposite side.\n\nB. Incorrect. The incentre is the intersection of the internal angle bisectors and is equally far from the three sides.\n\nC. Incorrect. The orthocentre is the intersection of the altitudes, which are lines through vertices perpendicular to opposite sides.\n\nD. Correct. The perpendicular bisectors meet at the circumcentre, which is equally far from the three vertices and forms the centre of the circumcircle.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.3 p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:quant-geo-trig-p01-004",
+    "chapterId": "quant-geometry",
+    "topicId": "parallel-lines",
+    "objective": "Apply equality of corresponding angles formed by a transversal of parallel lines",
+    "difficulty": "easy",
+    "text": "Two parallel lines are cut by a transversal. An angle at the first intersection measures 73°. What is the angle in the corresponding position at the second intersection?",
+    "options": [
+      "107°",
+      "36.5°",
+      "73°",
+      "146°"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "107° is the supplement of 73°, not the angle in the corresponding position.",
+      "Corresponding angles are equal rather than one being half the other.",
+      "For parallel lines, the angles in the same relative position at the two intersections are equal, so the angle is 73°.",
+      "146° is twice 73°, which is not the corresponding-angle rule."
+    ],
+    "rationale": "A. Incorrect. 107° is the supplement of 73°, not the angle in the corresponding position.\n\nB. Incorrect. Corresponding angles are equal rather than one being half the other.\n\nC. Correct. For parallel lines, the angles in the same relative position at the two intersections are equal, so the angle is 73°.\n\nD. Incorrect. 146° is twice 73°, which is not the corresponding-angle rule.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.3 p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:quant-geo-trig-p01-005",
+    "chapterId": "quant-geometry",
+    "topicId": "circle-tangents",
+    "objective": "Apply the tangent-chord theorem to the angle subtended in the alternate segment",
+    "difficulty": "medium",
+    "text": "A tangent touches a circle at A, and AB is a chord. The acute angle between the tangent and AB is 42°. Point C lies on the major arc AB. What is angle ACB?",
+    "options": [
+      "21°",
+      "42°",
+      "84°",
+      "48°"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "21° halves the tangent-chord angle, but the angle in the alternate segment equals it.",
+      "The tangent-chord theorem states that the acute angle between the tangent and chord equals the angle subtended by the chord in the alternate segment. Since C lies on the major arc, angle ACB is 42°.",
+      "84° would be the central angle subtended by the minor arc, not angle ACB at the circumference.",
+      "48° is the complement of 42°, not the angle given by the tangent-chord theorem."
+    ],
+    "rationale": "A. Incorrect. 21° halves the tangent-chord angle, but the angle in the alternate segment equals it.\n\nB. Correct. The tangent-chord theorem states that the acute angle between the tangent and chord equals the angle subtended by the chord in the alternate segment. Since C lies on the major arc, angle ACB is 42°.\n\nC. Incorrect. 84° would be the central angle subtended by the minor arc, not angle ACB at the circumference.\n\nD. Incorrect. 48° is the complement of 42°, not the angle given by the tangent-chord theorem.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.3 p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:quant-geo-trig-p01-006",
+    "chapterId": "quant-geometry",
+    "topicId": "circle-chords",
+    "objective": "Use equal chords to equate algebraic expressions for minor central angles",
+    "difficulty": "medium",
+    "text": "In the same circle with centre O, chords AB and CD are equal. Their minor central angles are (3x+15)° and (5x−25)°. What is the measure of either central angle?",
+    "options": [
+      "20°",
+      "60°",
+      "100°",
+      "75°"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "20 is the value of x after equating the angle expressions, not the angle measure.",
+      "60 is 3x when x=20, but the first angle expression also includes 15°.",
+      "100 is 5x when x=20, but the second angle expression subtracts 25°.",
+      "Equal chords in the same circle subtend equal minor central angles. Thus 3x+15=5x−25, so x=20. Substituting gives 3×20+15=75°."
+    ],
+    "rationale": "A. Incorrect. 20 is the value of x after equating the angle expressions, not the angle measure.\n\nB. Incorrect. 60 is 3x when x=20, but the first angle expression also includes 15°.\n\nC. Incorrect. 100 is 5x when x=20, but the second angle expression subtracts 25°.\n\nD. Correct. Equal chords in the same circle subtend equal minor central angles. Thus 3x+15=5x−25, so x=20. Substituting gives 3×20+15=75°.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.3 p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:quant-geo-trig-p01-007",
+    "chapterId": "quant-geometry",
+    "topicId": "triangle-proportionality",
+    "objective": "Apply the basic proportionality theorem to a ratio of divided side segments",
+    "difficulty": "medium",
+    "text": "In triangle ABC, D lies on AB and E lies on AC, with DE parallel to BC. If AD=6 cm, DB=4 cm and AE=9 cm, find EC.",
+    "options": [
+      "6 cm",
+      "13.5 cm",
+      "15 cm",
+      "4 cm"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A line parallel to one side of a triangle divides the other two sides proportionally. Thus AD:DB=AE:EC, so 6:4=9:EC and EC=9×4/6=6 cm.",
+      "13.5 uses the ratio in reverse by multiplying 9 by 6/4 rather than 4/6.",
+      "15 cm is the whole side AC=9+6, not the required segment EC.",
+      "4 cm is DB. The corresponding segment EC is scaled by AE/AD=9/6, giving 6 cm."
+    ],
+    "rationale": "A. Correct. A line parallel to one side of a triangle divides the other two sides proportionally. Thus AD:DB=AE:EC, so 6:4=9:EC and EC=9×4/6=6 cm.\n\nB. Incorrect. 13.5 uses the ratio in reverse by multiplying 9 by 6/4 rather than 4/6.\n\nC. Incorrect. 15 cm is the whole side AC=9+6, not the required segment EC.\n\nD. Incorrect. 4 cm is DB. The corresponding segment EC is scaled by AE/AD=9/6, giving 6 cm.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.3 p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:quant-geo-trig-p01-008",
+    "chapterId": "quant-geometry",
+    "topicId": "triangle-angle-bisectors",
+    "objective": "Derive the angle between the bisectors of adjacent internal and external angles at a vertex",
+    "difficulty": "medium",
+    "text": "At vertex A of a triangle, one side is extended to form an exterior angle adjacent to its interior angle. What is the smaller angle between the internal angle bisector and the bisector of this adjacent exterior angle?",
+    "options": [
+      "45°",
+      "60°",
+      "90°",
+      "180°"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "45° would be half a right angle, but the two original adjacent angles together form a straight angle.",
+      "60° is not fixed by a triangle's interior angle at A; the result here is independent of that angle.",
+      "The adjacent interior and exterior angles sum to 180°. Their bisectors halve each angle, so the angle between the two bisectors is 180°/2=90°.",
+      "180° is the sum of the original adjacent angles before bisecting them."
+    ],
+    "rationale": "A. Incorrect. 45° would be half a right angle, but the two original adjacent angles together form a straight angle.\n\nB. Incorrect. 60° is not fixed by a triangle's interior angle at A; the result here is independent of that angle.\n\nC. Correct. The adjacent interior and exterior angles sum to 180°. Their bisectors halve each angle, so the angle between the two bisectors is 180°/2=90°.\n\nD. Incorrect. 180° is the sum of the original adjacent angles before bisecting them.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.3 p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:quant-geo-trig-p01-009",
+    "chapterId": "quant-geometry",
+    "topicId": "circle-chords",
+    "objective": "Find a common chord of intersecting circles by subtracting radius equations and recovering half-chord",
+    "difficulty": "difficult",
+    "text": "Two circles have radii 13 cm and 15 cm. Their centres are 14 cm apart, and the circles intersect at two points. What is the length of their common chord?",
+    "options": [
+      "12 cm",
+      "28 cm",
+      "24 cm",
+      "10 cm"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "12 cm is half of the common chord, not its full length.",
+      "28 cm is twice the distance between the centres, which is unrelated to the chord length directly.",
+      "The line joining the centres bisects the common chord at right angles. Let the midpoint be x cm from the centre of the 13 cm circle and let h be half the chord. Then x²+h²=169 and (14−x)²+h²=225. Subtracting gives 196−28x=56, so x=5. Thus h²=169−25=144, h=12, and the full chord is 24 cm.",
+      "10 cm is twice the 5 cm distance from the smaller circle's centre to the chord; it does not measure the chord itself."
+    ],
+    "rationale": "A. Incorrect. 12 cm is half of the common chord, not its full length.\n\nB. Incorrect. 28 cm is twice the distance between the centres, which is unrelated to the chord length directly.\n\nC. Correct. The line joining the centres bisects the common chord at right angles. Let the midpoint be x cm from the centre of the 13 cm circle and let h be half the chord. Then x²+h²=169 and (14−x)²+h²=225. Subtracting gives 196−28x=56, so x=5. Thus h²=169−25=144, h=12, and the full chord is 24 cm.\n\nD. Incorrect. 10 cm is twice the 5 cm distance from the smaller circle's centre to the chord; it does not measure the chord itself.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.3 p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:quant-geo-trig-p01-010",
+    "chapterId": "quant-geometry",
+    "topicId": "triangle-centres",
+    "objective": "Combine Heron's formula and area divided by semiperimeter to find the inradius of a non-right triangle",
+    "difficulty": "difficult",
+    "text": "A triangle has side lengths 9 cm, 10 cm and 17 cm. What is the radius of its inscribed circle?",
+    "options": [
+      "4 cm",
+      "2 cm",
+      "3 cm",
+      "6 cm"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "4 cm is twice the inradius, which would be the incircle's diameter.",
+      "The semiperimeter is (9+10+17)/2=18 cm. Heron's formula gives the area √[18×9×8×1]=36 cm². Triangle area equals inradius times semiperimeter, so r=36/18=2 cm.",
+      "3 cm would give an area of 3×18=54 cm², which is inconsistent with the side lengths.",
+      "6 cm is three times the actual inradius; the area-to-semiperimeter calculation gives 2 cm."
+    ],
+    "rationale": "A. Incorrect. 4 cm is twice the inradius, which would be the incircle's diameter.\n\nB. Correct. The semiperimeter is (9+10+17)/2=18 cm. Heron's formula gives the area √[18×9×8×1]=36 cm². Triangle area equals inradius times semiperimeter, so r=36/18=2 cm.\n\nC. Incorrect. 3 cm would give an area of 3×18=54 cm², which is inconsistent with the side lengths.\n\nD. Incorrect. 6 cm is three times the actual inradius; the area-to-semiperimeter calculation gives 2 cm.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.3 p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:quant-geo-trig-p01-011",
+    "chapterId": "quant-trigonometry",
+    "topicId": "right-triangle-ratios",
+    "objective": "Identify adjacent leg to an acute reference angle without confusing it with the hypotenuse",
+    "difficulty": "easy",
+    "text": "Triangle ABC is right-angled at B. Relative to angle A, which side is the adjacent leg (not the hypotenuse)?",
+    "options": [
+      "BC",
+      "AC",
+      "Neither AB nor BC",
+      "AB"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "BC does not touch vertex A, so it is the opposite leg relative to angle A.",
+      "AC is opposite the right angle and is the hypotenuse. The question asks for the adjacent leg.",
+      "AB is one of the two legs and meets angle A, so there is an adjacent leg among those sides.",
+      "AB touches angle A and is not the hypotenuse. It is the adjacent leg relative to angle A."
+    ],
+    "rationale": "A. Incorrect. BC does not touch vertex A, so it is the opposite leg relative to angle A.\n\nB. Incorrect. AC is opposite the right angle and is the hypotenuse. The question asks for the adjacent leg.\n\nC. Incorrect. AB is one of the two legs and meets angle A, so there is an adjacent leg among those sides.\n\nD. Correct. AB touches angle A and is not the hypotenuse. It is the adjacent leg relative to angle A.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.3 p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:quant-geo-trig-p01-012",
+    "chapterId": "quant-trigonometry",
+    "topicId": "standard-ratios",
+    "objective": "Evaluate secant at zero degrees using the reciprocal of cosine",
+    "difficulty": "easy",
+    "text": "What is the exact value of sec 0°?",
+    "options": [
+      "1",
+      "0",
+      "Undefined",
+      "√3"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Secant is the reciprocal of cosine. Since cos 0°=1, sec 0°=1/1=1.",
+      "Zero is the value of sin 0°, not sec 0°. Secant at this angle is one.",
+      "Secant is undefined when cosine is zero. Cosine is one at 0°, so secant is defined.",
+      "√3 is associated with other standard trigonometric ratios, not sec 0°."
+    ],
+    "rationale": "A. Correct. Secant is the reciprocal of cosine. Since cos 0°=1, sec 0°=1/1=1.\n\nB. Incorrect. Zero is the value of sin 0°, not sec 0°. Secant at this angle is one.\n\nC. Incorrect. Secant is undefined when cosine is zero. Cosine is one at 0°, so secant is defined.\n\nD. Incorrect. √3 is associated with other standard trigonometric ratios, not sec 0°.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.3 p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:quant-geo-trig-p01-013",
+    "chapterId": "quant-trigonometry",
+    "topicId": "heights-and-distances",
+    "objective": "Identify the horizontal reference line for an angle of depression",
+    "difficulty": "easy",
+    "text": "An observer at the top of a building looks down at an object on the ground. The angle of depression is the angle between the line of sight and which reference line?",
+    "options": [
+      "The vertical wall",
+      "The vertical line through the object",
+      "The horizontal line through the observer",
+      "A line joining the object to the base of the building at ground level"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The vertical wall is not the reference line for an angle of depression; the angle from vertical would be complementary.",
+      "A vertical line through the object is not the horizontal reference through the observer.",
+      "The angle of depression is measured downward from the horizontal line through the observer to the line of sight.",
+      "The ground line is horizontal, but it does not meet the line of sight at the observer as the proper angular reference does."
+    ],
+    "rationale": "A. Incorrect. The vertical wall is not the reference line for an angle of depression; the angle from vertical would be complementary.\n\nB. Incorrect. A vertical line through the object is not the horizontal reference through the observer.\n\nC. Correct. The angle of depression is measured downward from the horizontal line through the observer to the line of sight.\n\nD. Incorrect. The ground line is horizontal, but it does not meet the line of sight at the observer as the proper angular reference does.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.3 p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:quant-geo-trig-p01-014",
+    "chapterId": "quant-trigonometry",
+    "topicId": "standard-ratios",
+    "objective": "Determine the range of secant for a strictly acute angle from the reciprocal cosine relation",
+    "difficulty": "easy",
+    "text": "For an angle θ with 0°<θ<90°, which statement about sec θ must be true?",
+    "options": [
+      "sec θ>1",
+      "sec θ=0",
+      "0<sec θ<1",
+      "sec θ is undefined"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "For a strictly acute angle, cosine is greater than zero and less than one. Its reciprocal secant must therefore be greater than one.",
+      "The reciprocal of a positive nonzero cosine cannot equal zero.",
+      "A positive number smaller than one has a reciprocal greater than one, not smaller than one.",
+      "Secant is undefined only when cosine is zero. Cosine is positive for every strictly acute angle."
+    ],
+    "rationale": "A. Correct. For a strictly acute angle, cosine is greater than zero and less than one. Its reciprocal secant must therefore be greater than one.\n\nB. Incorrect. The reciprocal of a positive nonzero cosine cannot equal zero.\n\nC. Incorrect. A positive number smaller than one has a reciprocal greater than one, not smaller than one.\n\nD. Incorrect. Secant is undefined only when cosine is zero. Cosine is positive for every strictly acute angle.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.3 p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:quant-geo-trig-p01-015",
+    "chapterId": "quant-trigonometry",
+    "topicId": "angle-measurement",
+    "objective": "Add two sexagesimal angle measures by carrying minutes and express the result in decimal degrees",
+    "difficulty": "medium",
+    "text": "Add the angles 27°36′ and 12°48′, where 60 minutes make one degree. Express the total in decimal degrees.",
+    "options": [
+      "39.84°",
+      "40.4°",
+      "40.24°",
+      "39.4°"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Adding degree and minute digits separately gives 39 degrees and 84 minutes, but writing 39.84° treats minutes as hundredths rather than sixtieths of a degree.",
+      "Add the degrees and minutes: 39°84′. Carry 60′ as one degree to obtain 40°24′. Since 24/60=0.4, the result is 40.4°.",
+      "40°24′ is correct in degrees and minutes, but 24 minutes is 0.4°, not 0.24°.",
+      "39.4° converts 24 minutes correctly but forgets to carry the extra degree from 84 minutes."
+    ],
+    "rationale": "A. Incorrect. Adding degree and minute digits separately gives 39 degrees and 84 minutes, but writing 39.84° treats minutes as hundredths rather than sixtieths of a degree.\n\nB. Correct. Add the degrees and minutes: 39°84′. Carry 60′ as one degree to obtain 40°24′. Since 24/60=0.4, the result is 40.4°.\n\nC. Incorrect. 40°24′ is correct in degrees and minutes, but 24 minutes is 0.4°, not 0.24°.\n\nD. Incorrect. 39.4° converts 24 minutes correctly but forgets to carry the extra degree from 84 minutes.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.3 p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:quant-geo-trig-p01-016",
+    "chapterId": "quant-trigonometry",
+    "topicId": "trigonometric-expressions",
+    "objective": "Simplify a sine-cosine quotient by dividing by sine and using given cotangent without reconstructing triangle sides",
+    "difficulty": "medium",
+    "text": "For an acute angle θ with cot θ=3/4, evaluate (sin θ+cos θ)/(sin θ−cos θ).",
+    "options": [
+      "1/7",
+      "−7",
+      "4/7",
+      "7"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "1/7 reverses the required quotient, placing its smaller denominator above its numerator.",
+      "The denominator is positive here because cos θ/sin θ=3/4<1, so the required value is positive, not negative.",
+      "4/7 does not result from the required division. Dividing each term by sin θ gives numerator 7/4 and denominator 1/4.",
+      "Divide numerator and denominator by sin θ, which is positive for an acute angle. The ratio becomes (1+cot θ)/(1−cot θ)=(1+3/4)/(1−3/4)=7."
+    ],
+    "rationale": "A. Incorrect. 1/7 reverses the required quotient, placing its smaller denominator above its numerator.\n\nB. Incorrect. The denominator is positive here because cos θ/sin θ=3/4<1, so the required value is positive, not negative.\n\nC. Incorrect. 4/7 does not result from the required division. Dividing each term by sin θ gives numerator 7/4 and denominator 1/4.\n\nD. Correct. Divide numerator and denominator by sin θ, which is positive for an acute angle. The ratio becomes (1+cot θ)/(1−cot θ)=(1+3/4)/(1−3/4)=7.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.3 p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:quant-geo-trig-p01-017",
+    "chapterId": "quant-trigonometry",
+    "topicId": "standard-ratios",
+    "objective": "Combine standard tangent-derived inclinations of two opposite rises to find the angle between their rays",
+    "difficulty": "medium",
+    "text": "Two straight ramps rise from the same point on level ground, one upward to the left and the other upward to the right. The tangent of the left ramp's acute inclination to the horizontal is 1, and that of the right ramp is 1/√3. What is the angle between the two upward rays?",
+    "options": [
+      "105°",
+      "75°",
+      "15°",
+      "135°"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The inclinations are 45° and 30° because tan45°=1 and tan30°=1/√3. The two ramps rise on opposite sides of the horizontal line, so the angle between their upward rays is 180−45−30=105°.",
+      "75° is the sum of the two inclinations, which is supplementary to the angle between the upward rays in this arrangement.",
+      "15° is the difference of the inclinations; that would describe two upward rays on the same side of the horizontal.",
+      "135° subtracts 45° from the straight angle but ignores the 30° inclination of the other ramp."
+    ],
+    "rationale": "A. Correct. The inclinations are 45° and 30° because tan45°=1 and tan30°=1/√3. The two ramps rise on opposite sides of the horizontal line, so the angle between their upward rays is 180−45−30=105°.\n\nB. Incorrect. 75° is the sum of the two inclinations, which is supplementary to the angle between the upward rays in this arrangement.\n\nC. Incorrect. 15° is the difference of the inclinations; that would describe two upward rays on the same side of the horizontal.\n\nD. Incorrect. 135° subtracts 45° from the straight angle but ignores the 30° inclination of the other ramp.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.3 p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:quant-geo-trig-p01-018",
+    "chapterId": "quant-trigonometry",
+    "topicId": "complementary-angles",
+    "objective": "Combine equality of sine and complementary cosine with a given angle difference",
+    "difficulty": "medium",
+    "text": "Acute angles A and B satisfy sin A=cos B and A−B=20°. What is angle A?",
+    "options": [
+      "35°",
+      "45°",
+      "70°",
+      "55°"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "35° is angle B after solving the sum and difference equations, not A.",
+      "45° would make A and B equal if their sum were 90°, but their difference is 20°.",
+      "70° results from subtracting 20° from 90° without using both equations correctly.",
+      "For acute angles, cos B=sin(90°−B), and sine is one-to-one on the acute range. Hence A+B=90°. Combining with A−B=20° gives 2A=110°, so A=55°."
+    ],
+    "rationale": "A. Incorrect. 35° is angle B after solving the sum and difference equations, not A.\n\nB. Incorrect. 45° would make A and B equal if their sum were 90°, but their difference is 20°.\n\nC. Incorrect. 70° results from subtracting 20° from 90° without using both equations correctly.\n\nD. Correct. For acute angles, cos B=sin(90°−B), and sine is one-to-one on the acute range. Hence A+B=90°. Combining with A−B=20° gives 2A=110°, so A=55°.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.3 p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:quant-geo-trig-p01-019",
+    "chapterId": "quant-trigonometry",
+    "topicId": "heights-and-distances",
+    "objective": "Combine depression to a building foot and elevation to its roof from an elevated observation point",
+    "difficulty": "difficult",
+    "text": "Two vertical buildings stand on level ground. From the roof of an 18 m building, the angle of depression to the foot of the second building is 30°, and the angle of elevation to its roof is 45°. What is the height of the second building?",
+    "options": [
+      "18√3 m",
+      "18(√3−1) m",
+      "18(1+√3) m",
+      "36 m"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "18√3 m is the horizontal distance between the buildings and also the vertical rise from the observer to the second roof because the elevation is 45°. It omits the observer's height above ground.",
+      "Subtracting 18 would move below the observer's level, while the second roof is above that level.",
+      "Let d be horizontal distance. The depression angle gives tan30°=18/d, so d=18√3. The 45° elevation gives roof rise above the observer equal to d. Add the observer's height: 18+18√3=18(1+√3) m.",
+      "36 m assumes the rise above the observer is 18 m, but the 30° depression establishes a horizontal distance of 18√3 m, not 18 m."
+    ],
+    "rationale": "A. Incorrect. 18√3 m is the horizontal distance between the buildings and also the vertical rise from the observer to the second roof because the elevation is 45°. It omits the observer's height above ground.\n\nB. Incorrect. Subtracting 18 would move below the observer's level, while the second roof is above that level.\n\nC. Correct. Let d be horizontal distance. The depression angle gives tan30°=18/d, so d=18√3. The 45° elevation gives roof rise above the observer equal to d. Add the observer's height: 18+18√3=18(1+√3) m.\n\nD. Incorrect. 36 m assumes the rise above the observer is 18 m, but the 30° depression establishes a horizontal distance of 18√3 m, not 18 m.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.3 p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:quant-geo-trig-p01-020",
+    "chapterId": "quant-trigonometry",
+    "topicId": "heights-and-distances",
+    "objective": "Find pole height above a rooftop from two elevations measured at the same ground point",
+    "difficulty": "difficult",
+    "text": "A vertical pole stands on the roof of a building directly above its base. From a ground point 15√3 m from the building, the angle of elevation to the roof at the pole's foot is 30°, while the angle to the pole's top is 60°. What is the height of the pole alone?",
+    "options": [
+      "45 m",
+      "30 m",
+      "15 m",
+      "60 m"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "45 m is the total height to the top of the pole, including the building.",
+      "The roof height is 15√3×tan30°=15 m. The total height is 15√3×tan60°=45 m. The pole alone is the difference, 45−15=30 m.",
+      "15 m is the height of the building up to its roof, not the additional pole.",
+      "60 m adds the roof height to the already combined height of 45 m, instead of subtracting it."
+    ],
+    "rationale": "A. Incorrect. 45 m is the total height to the top of the pole, including the building.\n\nB. Correct. The roof height is 15√3×tan30°=15 m. The total height is 15√3×tan60°=45 m. The pole alone is the difference, 45−15=30 m.\n\nC. Incorrect. 15 m is the height of the building up to its roof, not the additional pole.\n\nD. Incorrect. 60 m adds the roof height to the already combined height of 45 m, instead of subtracting it.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original chapter practice, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31 and SSC CHSL 2026 notice §13.10.3 p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1",
+      "chsl-2026-tier1"
+    ],
+    "purpose": "practice"
+  }
+]
