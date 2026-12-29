@@ -25,5 +25,6 @@
   "newTaxonomy": [],
   "verified": "Author primary source and printed answer/rationale review complete; independent review pending; no active catalog changes.",
   "stagingBase": "3d3704740056dc59f05ae42e84e07aecaeee3950",
-  "stagingBaseSSCCorpusVerifiedIdentical": true
+  "stagingBaseSSCCorpusVerifiedIdentical": true,
+  "sourceReviewRevision": "Peer source precision corrections only G01/G02/G10/G11/G12; final independent readback pending. All non-source fields unchanged."
 }
