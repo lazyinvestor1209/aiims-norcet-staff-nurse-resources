@@ -16,6 +16,7 @@ from urllib import request,error,parse
 from zoneinfo import ZoneInfo
 from publisher import Meta, NoRedirect, run_git, validate_public_images, write_media, DEFAULT_API_VERSION
 from bank import CRONS, SLOTS, choose, history_dates
+from exams_recovery_event import event_mode
 from priority import TOPICS
 from reels import timed_plan, concept_plan, encode, reel_caption, MCQ_SECONDS, CONCEPT_SECONDS
 from ai import prepare
@@ -116,6 +117,13 @@ def authorize(now):
         raise RuntimeError("Select verified Exams token source before publishing.")
     return slot_for(now,os.environ.get("EXAMS_IG_CRON",""))
 
+def authorize_owner(now):
+    main_context("issue_comment")
+    if os.environ.get("EXAMS_IG_PUBLISH_ENABLED")!="true" or os.environ.get("EXAMS_IG_TOKEN_SOURCE")!="dedicated":
+        raise RuntimeError("Exams publishing disabled or dedicated token not selected.")
+    _,slot,hour=event_mode(now,initial=False)
+    return slot,hour
+
 def current_main(root):
     sha=os.environ.get("GITHUB_SHA","")
     if (not re.fullmatch("[a-f0-9]{40}",sha) or run_git(root,"rev-parse","HEAD")!=sha
@@ -167,7 +175,7 @@ class State:
 class TemporaryMedia:
     def __init__(self,root,slot,images):
         self.root=root; self.ref=MEDIA_PREFIX+slot
-        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}-\d{4}",slot): raise RuntimeError("Invalid media slot.")
+        if not re.fullmatch(r"(?:\d{4}-\d{2}-\d{2}-\d{4}|2026-12-29-extra)",slot): raise RuntimeError("Invalid media slot.")
         if run_git(root,"ls-remote","--heads","origin",self.ref):
             raise RuntimeError("Exams temporary media already exists.")
         with tempfile.TemporaryDirectory() as tmp:
@@ -286,7 +294,7 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule"):
     state=State(root)
     reel_tmp=tempfile.TemporaryDirectory()
     try:
-        if slot in state.data["slots"] or slot[:-2]+"30" in state.data["slots"]:
+        if slot in state.data["slots"] or (slot.endswith("00") and slot[:-2]+"30" in state.data["slots"]):
             print("Exams slot already published; no duplicate."); return
         if gate is not None and not gate(state.data,now):
             print("One-time Exams launch gate not yet eligible; no publication.");return
@@ -360,7 +368,11 @@ def main():
         (args.output/"caption.txt").write_text(cap)
         print("Exams preview only; no Instagram access or state changes.")
         if require: print("EXAMS_GEMINI_VERIFIED: validated live content.")
-    else: live()
+    else:
+        if os.environ.get("GITHUB_EVENT_NAME")=="issue_comment":
+            mode,_,_=event_mode(dt.datetime.now(TZ),initial=False)
+            live(authorize_fn=authorize_owner,trigger="owner_recovery" if mode=="recover" else "owner_extra")
+        else: live()
 
 if __name__=="__main__":
     try: main()
