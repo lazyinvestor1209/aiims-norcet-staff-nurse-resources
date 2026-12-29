@@ -1862,52 +1862,6 @@ def verify_ssc_full_mock_fixture(browser):
             expect(page.locator("#daily-study .daily-total strong")).to_have_text("3 MCQs")
             expect(page.locator(".hero-mock-series")).to_contain_text("1 published test")
             # Mock-only chapters and records must never appear in the real practice bank.
-            # M03: actual strict and flexible modes, with distinct question IDs for unique study activity.
-            for mode,indices in (("strict",(0,1)),("flexible",(98,99))):
-                prior=page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)
-                page.goto(base+"exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1",wait_until="domcontentloaded")
-                test=page.locator('[data-ssc-mock="cgl-2026-tier1-mock-03"]')
-                expect(test).to_contain_text(mock03["title"])
-                test.get_by_text("Open test",exact=True).click()
-                expect(page.locator("#ssc-mock-reader")).to_be_visible(timeout=30000)
-                page.get_by_role("button",name="Start test",exact=True).click()
-                dialog=page.locator("dialog.exam-instructions[open]")
-                expect(dialog.get_by_role("heading",name="General instructions",exact=True)).to_be_visible()
-                dialog.get_by_role("button",name="Next",exact=True).click()
-                dialog.locator(f'input[name="exam-instructions-mode"][value="{mode}"]').check()
-                ready_button=dialog.get_by_role("button",name="I am ready to begin",exact=True)
-                expect(ready_button).to_be_disabled()
-                dialog.get_by_role("checkbox",name="I have read and understood the instructions.").check()
-                ready_button.click()
-                active=page.locator(".ssc-mock-exam")
-                expect(active).to_have_attribute("data-ssc-mode",mode,timeout=30000)
-                for pos,i in enumerate(indices):
-                    q=by_id[mock03["questionIds"][i]]
-                    if i!=0:
-                        active.locator(f'[data-question-index="{i}"]').click()
-                    expect(active.locator(".ssc-mock-stem")).to_have_text(q["text"])
-                    for j,opt in enumerate(q["options"]):
-                        expect(active.locator(".ssc-option-text").nth(j)).to_have_text("ABCD"[j]+". "+opt)
-                    expect(active).not_to_contain_text(q["optionRationales"][q["answer"]])
-                    active.locator("input[name=ssc-mock-choice]").nth((q["answer"]+pos)%4).check()
-                page.once("dialog",lambda d:d.accept())
-                page.get_by_role("button",name="Submit test",exact=True).click()
-                result=page.locator("#ssc-mock-result")
-                expect(result).to_be_visible(timeout=10000)
-                for key,value in [("right","1"),("wrong","1"),("blank","98"),("score","1.5")]:
-                    expect(result).to_have_attribute("data-"+key,value)
-                records=page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)
-                assert len(records)==len(prior)+1
-                by_attempt={a["id"]:a for a in records}
-                assert all(by_attempt[a["id"]]==a for a in prior),"M03 changed earlier mock history"
-                fresh=[a for a in records if a["id"] not in {p["id"] for p in prior}][0]
-                assert fresh["mockId"]==mock03["id"] and fresh["mode"]==mode
-                assert [q["id"] for q in fresh["questionOrder"]]==mock03["questionIds"]
-                assert set(fresh["answers"])=={mock03["questionIds"][i] for i in indices}
-                page.reload(wait_until="domcontentloaded")
-                expect(result).to_have_attribute("data-score","1.5",timeout=30000)
-                assert page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)==records
-                no_overflow(page)
             page.goto(base+"exams.html?exam=ssc&library=1",wait_until="domcontentloaded")
             expect(page.get_by_role("link",name="Arithmetic",exact=False).first).to_be_visible(timeout=30000)
             expect(page.get_by_text("TEST ONLY",exact=False)).to_have_count(0)
@@ -2032,6 +1986,52 @@ def verify_ssc_published_mock(browser):
             expect(result).to_have_attribute("data-score","1.5",timeout=30000)
             assert page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)==results
             no_overflow(page)
+            # M03: actual strict and flexible modes, with distinct question IDs for unique study activity.
+            for mode,indices in (("strict",(0,1)),("flexible",(98,99))):
+                prior=page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)
+                page.goto(base+"exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1",wait_until="domcontentloaded")
+                test=page.locator('[data-ssc-mock="cgl-2026-tier1-mock-03"]')
+                expect(test).to_contain_text(mock03["title"])
+                test.get_by_text("Open test",exact=True).click()
+                expect(page.locator("#ssc-mock-reader")).to_be_visible(timeout=30000)
+                page.get_by_role("button",name="Start test",exact=True).click()
+                dialog=page.locator("dialog.exam-instructions[open]")
+                expect(dialog.get_by_role("heading",name="General instructions",exact=True)).to_be_visible()
+                dialog.get_by_role("button",name="Next",exact=True).click()
+                dialog.locator(f'input[name="exam-instructions-mode"][value="{mode}"]').check()
+                ready_button=dialog.get_by_role("button",name="I am ready to begin",exact=True)
+                expect(ready_button).to_be_disabled()
+                dialog.get_by_role("checkbox",name="I have read and understood the instructions.").check()
+                ready_button.click()
+                active=page.locator(".ssc-mock-exam")
+                expect(active).to_have_attribute("data-ssc-mode",mode,timeout=30000)
+                for pos,i in enumerate(indices):
+                    q=by_id[mock03["questionIds"][i]]
+                    if i!=0:
+                        active.locator(f'[data-question-index="{i}"]').click()
+                    expect(active.locator(".ssc-mock-stem")).to_have_text(q["text"])
+                    for j,opt in enumerate(q["options"]):
+                        expect(active.locator(".ssc-option-text").nth(j)).to_have_text("ABCD"[j]+". "+opt)
+                    expect(active).not_to_contain_text(q["optionRationales"][q["answer"]])
+                    active.locator("input[name=ssc-mock-choice]").nth((q["answer"]+pos)%4).check()
+                page.once("dialog",lambda d:d.accept())
+                page.get_by_role("button",name="Submit test",exact=True).click()
+                result=page.locator("#ssc-mock-result")
+                expect(result).to_be_visible(timeout=10000)
+                for key,value in [("right","1"),("wrong","1"),("blank","98"),("score","1.5")]:
+                    expect(result).to_have_attribute("data-"+key,value)
+                records=page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)
+                assert len(records)==len(prior)+1
+                by_attempt={a["id"]:a for a in records}
+                assert all(by_attempt[a["id"]]==a for a in prior),"M03 changed earlier mock history"
+                fresh=[a for a in records if a["id"] not in {p["id"] for p in prior}][0]
+                assert fresh["mockId"]==mock03["id"] and fresh["mode"]==mode
+                assert [q["id"] for q in fresh["questionOrder"]]==mock03["questionIds"]
+                assert set(fresh["answers"])=={mock03["questionIds"][i] for i in indices}
+                page.reload(wait_until="domcontentloaded")
+                expect(result).to_have_attribute("data-score","1.5",timeout=30000)
+                assert page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)==records
+                no_overflow(page)
             page.goto(base+"exams.html?exam=ssc&library=1",wait_until="domcontentloaded")
             expect(page.get_by_role("link",name="Arithmetic",exact=False).first).to_be_visible(timeout=30000)
             practice_chapters={"quant-arithmetic","reasoning-logical","english-grammar","english-vocabulary","english-comprehension","ga-history","ga-polity","ga-economy","ga-science","ga-geography","ga-culture","quant-number-system","quant-algebra","quant-geometry","quant-mensuration","quant-trigonometry","quant-data-interpretation"}
