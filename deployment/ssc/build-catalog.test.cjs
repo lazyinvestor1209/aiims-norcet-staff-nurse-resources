@@ -12,7 +12,20 @@ if(data.questionCount===340){assert.equal(sha(raw),'befb8ac8dc595b4915957a236fa5
 if(data.questionCount===440){assert.equal(sha(raw),'9038c2e08465a0e00442a4816f1fd758db2db79e943f5fb16cccaaa9e070b72b');assert.deepEqual(S.catalogCounts(data),{total:440,practice:140,mock:300,chapters:19,practiceChapters:17,mocks:3});assert.equal(index.questionBatches.length,19);assert.equal(index.mockManifests.length,3);}
 if(data.questionCount===480){assert.equal(sha(raw),'99cfadd738f0f12507cedfd3f6870733e389146fe4a4bd4f814eea91e2c9d4ae');assert.deepEqual(S.catalogCounts(data),{total:480,practice:180,mock:300,chapters:19,practiceChapters:19,mocks:3});assert.equal(index.questionBatches.length,21);assert.equal(index.mockManifests.length,3);}
 if(data.questionCount===580){assert.equal(sha(raw),'e1942c938a1d16026aa49c5b5593cda6b293520cea9b83659810c91c0c3d4e69');assert.deepEqual(S.catalogCounts(data),{total:580,practice:180,mock:400,chapters:19,practiceChapters:19,mocks:4});assert.equal(index.questionBatches.length,25);assert.equal(index.mockManifests.length,4);}
-if(data.questionCount===620){assert.equal(sha(raw),'14ba404abc38afea1feacee11b0408ef6937b87c32362bb479bc129ff2207ffb');assert.deepEqual(S.catalogCounts(data),{total:620,practice:220,mock:400,chapters:19,practiceChapters:19,mocks:4});assert.equal(index.questionBatches.length,27);assert.equal(index.mockManifests.length,4);}
+if(data.questionCount===620){assert.equal(sha(raw),'dd02e6ae0ae32f781ed2d174117f9122a4e3fef14eaa39db2349ff1913e427ce');assert.deepEqual(S.catalogCounts(data),{total:620,practice:220,mock:400,chapters:19,practiceChapters:19,mocks:4});assert.equal(index.questionBatches.length,27);assert.equal(index.mockManifests.length,4);}
+// Explicit explanation-only revision: keep the original practice identity, answer keys,
+// exam/source metadata and distractors pinned, without rewriting saved mock snapshots.
+const revisedArithmetic=JSON.parse(files['practice/arith-p02.json']);
+assert.equal(revisedArithmetic.length,20);
+const frozenArithmetic=revisedArithmetic.map(q=>{const {rationale,optionRationales,...rest}=q;return {...rest,distractors:optionRationales.map((r,j)=>j===q.answer?null:r)}});
+assert.equal(sha(JSON.stringify(frozenArithmetic)),'68c1a58f24323944cfb6a22028e583ce19e5a749bc5c419b093fab77b7568af6');
+for(const q of revisedArithmetic){
+ assert.equal(q.optionRationales.length,4);
+ assert.equal(q.rationale,q.optionRationales.map((r,j)=>'ABCD'[j]+'. '+(j===q.answer?'Correct.':'Incorrect.')+' '+r).join('\n\n'));
+}
+const arithmeticById=new Map(revisedArithmetic.map(q=>[q.id,q.optionRationales[q.answer]]));
+assert.match(arithmeticById.get('ssc:arith-p02-009'),/1\/12 \+ 1\/20 − 1\/15[\s\S]*1 ÷ \(1\/30\) = 30 days/);
+assert.match(arithmeticById.get('ssc:arith-p02-017'),/first half[\s\S]*8 hours[\s\S]*second half[\s\S]*4 hours[\s\S]*12 hours/);
 assert.ok(Object.values(files).every(s=>Buffer.byteLength(s,'utf8')<=MAX_BYTES));assert.ok(index.questionBatches.every(ref=>ref.count<=MAX_QUESTIONS));
 const broken=(fn,re)=>{const f={...files},i=JSON.parse(f['source-index.json']);fn(f,i);f['source-index.json']=json(i);assert.throws(()=>compile(f),re)};
 const replace=(f,ref,fn)=>{const a=JSON.parse(f[ref.path]);fn(a);f[ref.path]=json(a);ref.sha256=sha(f[ref.path])};
@@ -88,7 +101,7 @@ if(data.questionCount===580){
 }
 if(data.questionCount===620){
  assert.equal(publicOpts.bytes(bundle.manifest),45468);
- assert.equal(sha(bundle.manifest),'bcee6935371f3250f28ad7bff82838080c0091ceea7588d098d5b226efdea34c');
+ assert.equal(sha(bundle.manifest),'4b6ed8b60b192df83bb7c5cc86b756a39ffef39dbc0ccd1d4a745f1e71187c2f');
  assert.equal(bundle.files.size,35);
 }
 // Actual filesystem checks in an isolated temporary root: idempotence, stale cleanup,
