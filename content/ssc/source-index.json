@@ -256,6 +256,22 @@
         {
           "id": "ancient-religions",
           "name": "Ancient Religions"
+        },
+        {
+          "id": "ancient-inscriptions",
+          "name": "Ancient Inscriptions"
+        },
+        {
+          "id": "intellectual-institutions",
+          "name": "Intellectual Institutions"
+        },
+        {
+          "id": "colonial-education",
+          "name": "Colonial Education"
+        },
+        {
+          "id": "modern-india",
+          "name": "Modern India"
         }
       ]
     },
@@ -359,6 +375,22 @@
         {
           "id": "state-legislatures",
           "name": "State Legislatures"
+        },
+        {
+          "id": "official-language",
+          "name": "Official Language"
+        },
+        {
+          "id": "constitutional-offices",
+          "name": "Constitutional Offices"
+        },
+        {
+          "id": "rights",
+          "name": "Constitutional Rights and Remedies"
+        },
+        {
+          "id": "legislature",
+          "name": "Legislative Procedures"
         }
       ]
     },
@@ -414,6 +446,62 @@
         {
           "id": "economic-institutions",
           "name": "Economic Institutions"
+        },
+        {
+          "id": "price-indices",
+          "name": "Price Indices"
+        },
+        {
+          "id": "consumption-saving",
+          "name": "Consumption Saving"
+        },
+        {
+          "id": "international-trade",
+          "name": "International Trade"
+        },
+        {
+          "id": "market-structure",
+          "name": "Market Structures"
+        },
+        {
+          "id": "banking",
+          "name": "Banking Operations"
+        },
+        {
+          "id": "demand",
+          "name": "Demand and Elasticity"
+        },
+        {
+          "id": "macroeconomics",
+          "name": "Macroeconomic Equilibrium"
+        },
+        {
+          "id": "production-costs",
+          "name": "Production and Costs"
+        },
+        {
+          "id": "economic-sectors",
+          "name": "Economic Sectors"
+        },
+        {
+          "id": "public-private-sectors",
+          "name": "Public and Private Sectors"
+        },
+        {
+          "id": "stock-flow",
+          "name": "Stocks and Flows"
+        },
+        {
+          "id": "gdp-welfare",
+          "name": "GDP and Welfare"
+        },
+        {
+          "id": "demand-supply",
+          "name": "Demand and Supply"
+        },
+        {
+          "id": "capital-formation",
+          "name": "Capital Formation"
         }
       ]
     },
@@ -509,6 +597,66 @@
         {
           "id": "physics-buoyancy",
           "name": "Physics Buoyancy"
+        },
+        {
+          "id": "chemical-elements",
+          "name": "Chemical Elements"
+        },
+        {
+          "id": "human-respiration",
+          "name": "Human Respiration"
+        },
+        {
+          "id": "work-energy",
+          "name": "Work Energy"
+        },
+        {
+          "id": "human-digestion",
+          "name": "Human Digestion"
+        },
+        {
+          "id": "mixture-separation",
+          "name": "Mixture Separation"
+        },
+        {
+          "id": "thermal-physics",
+          "name": "Thermal Physics"
+        },
+        {
+          "id": "electricity-transformers",
+          "name": "Electricity Transformers"
+        },
+        {
+          "id": "atomic-structure",
+          "name": "Atomic Structure"
+        },
+        {
+          "id": "plant-physiology",
+          "name": "Plant Physiology"
+        },
+        {
+          "id": "human-physiology",
+          "name": "Human Physiology"
+        },
+        {
+          "id": "genetics",
+          "name": "Mendelian Genetics"
+        },
+        {
+          "id": "electricity",
+          "name": "Electrical Circuits and Heating"
+        },
+        {
+          "id": "ecology",
+          "name": "Ecology and Energy Flow"
+        },
+        {
+          "id": "chemistry-metal-properties",
+          "name": "Metals and Their Properties"
+        },
+        {
+          "id": "physics-pressure",
+          "name": "Pressure"
         }
       ]
     },
@@ -552,6 +700,10 @@
         {
           "id": "historical-bilateral-treaties",
           "name": "Historical Bilateral Treaties"
+        },
+        {
+          "id": "regional-organisations",
+          "name": "Regional Organisations"
         }
       ]
     },
@@ -583,6 +735,10 @@
         {
           "id": "national-institutions",
           "name": "National Institutions"
+        },
+        {
+          "id": "international-observances",
+          "name": "International Observances"
         }
       ]
     },
@@ -642,6 +798,42 @@
         {
           "id": "coastal-landforms",
           "name": "Coastal Landforms"
+        },
+        {
+          "id": "indian-rivers",
+          "name": "Indian Rivers"
+        },
+        {
+          "id": "desert-landforms",
+          "name": "Desert Landforms"
+        },
+        {
+          "id": "river-systems",
+          "name": "Indian River Systems"
+        },
+        {
+          "id": "physiography",
+          "name": "Indian Physiography"
+        },
+        {
+          "id": "natural-heritage",
+          "name": "Natural Heritage"
+        },
+        {
+          "id": "india-location",
+          "name": "India: Location"
+        },
+        {
+          "id": "peninsular-plateau",
+          "name": "Peninsular Plateau"
+        },
+        {
+          "id": "longitude-time",
+          "name": "Longitude and Time"
+        },
+        {
+          "id": "physical-divisions",
+          "name": "Physical Divisions"
         }
       ]
     },
@@ -709,6 +901,22 @@
         {
           "id": "devotional-music",
           "name": "Devotional Music"
+        },
+        {
+          "id": "traditional-painting",
+          "name": "Traditional Painting"
+        },
+        {
+          "id": "classical-music",
+          "name": "Classical Music"
+        },
+        {
+          "id": "architecture",
+          "name": "Historic Architecture"
+        },
+        {
+          "id": "intangible-heritage",
+          "name": "Intangible Cultural Heritage"
         }
       ]
     },
@@ -776,6 +984,10 @@
         {
           "id": "remainders",
           "name": "Remainders"
+        },
+        {
+          "id": "constrained-divisors",
+          "name": "Constrained Divisors"
         }
       ]
     },
@@ -977,6 +1189,10 @@
         {
           "id": "composite-surfaces",
           "name": "Composite Surfaces"
+        },
+        {
+          "id": "circle-segments",
+          "name": "Circle Segments"
         }
       ]
     },
@@ -1387,6 +1603,71 @@
       "path": "practice/ga-polity-artculture-p01.json",
       "count": 20,
       "sha256": "7f2cd95d5935b2b2c0876193b763a5c6bb7b58a5488474935bcee289cef97304"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-05/reasoning.json",
+      "count": 25,
+      "sha256": "4920539f247b3a9e6220eb2ca49339393473bf6350fba678b3c543cb9d8027fb"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-05/general-awareness.json",
+      "count": 25,
+      "sha256": "25f2b4a3ff400b783bcd17212376906956c891de4d8af53e92bea7c8458e29cf"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-05/quant.json",
+      "count": 25,
+      "sha256": "525c3390c21e5d7ec8c59965e9c1a725d07b351329979be8fbd2121abbb72ab0"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-05/english.json",
+      "count": 25,
+      "sha256": "2c761743738aaf32fb9c0e53d06ff560db7731acb5e043015276eda02d753f3b"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-06/reasoning.json",
+      "count": 25,
+      "sha256": "ae3d480f814ee3406dc53810572dae7bef564386c012c79c7daa47f39fdc2652"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-06/general-awareness.json",
+      "count": 25,
+      "sha256": "68a1699458db1f48b8c8b207e7653a54f339f48eb6182173306d50948da8b4ce"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-06/quant.json",
+      "count": 25,
+      "sha256": "23f349bbbb527c02610e01a4fd412b74999b97e4bed59fe672f338e590e9d786"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-06/english.json",
+      "count": 25,
+      "sha256": "a21b7663c4e75ed2f0b3e46e3bd196e547b84442b3d22646a22ae20f03fb6624"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-01/english.json",
+      "sha256": "0b397f786b43d4f756823b71877b108bd82645c70c67ad07129294eb1bbd172e",
+      "count": 25
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-01/reasoning.json",
+      "sha256": "6b355db3c9f2bff4be2adffab814c98247d2246b2bfb25d87d98aeb050494646",
+      "count": 25
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-01/quant.json",
+      "sha256": "a665829d2de283206fc310ae0b95a9f4404d90bd772c0279a4bffe102b7aa692",
+      "count": 25
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-01/general-awareness.json",
+      "sha256": "0ed6100bb62585be4a24fa920676ea5dff6cac130873029fe68a7ad75ef370e8",
+      "count": 25
+    },
+    {
+      "path": "practice/ga-economy-geography-p01.json",
+      "count": 20,
+      "sha256": "fbfa16a51eaebaf8d59f2b13b20eaf24cd0aa0f872141da47e848a47423ce229"
     }
   ],
   "mockManifests": [
@@ -1409,12 +1690,27 @@
       "path": "mocks/cgl-2026-tier1-mock-04/manifest.json",
       "count": 1,
       "sha256": "7d9ad8ccbc4884ca7cb27b3efb9b829064bc27a2704b70ae51cdf64264634003"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-05/manifest.json",
+      "count": 1,
+      "sha256": "4da4768b703416b9065229b855b90aa94ba1b4c826a469056924922df0272095"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-06/manifest.json",
+      "count": 1,
+      "sha256": "36da688401ed65c91995597e5b4435bba2c5aac732064bbc8b25d2459eb97823"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-01/manifest.json",
+      "sha256": "0fe15b3d4c0f9e4677dd038ea4c50c8cedd8fb08da466875804e71ebf10f9202",
+      "count": 1
     }
   ],
   "expectedCounts": {
-    "questionCount": 620,
-    "practiceQuestionCount": 220,
-    "mockQuestionCount": 400,
-    "mockCount": 4
+    "questionCount": 940,
+    "practiceQuestionCount": 240,
+    "mockQuestionCount": 700,
+    "mockCount": 7
   }
 }
