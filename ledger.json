@@ -167,6 +167,7 @@
         "review_model": "gemini-3.1-flash-lite"
       },
       "content_mode": "revision",
+      "creation_id": "18135982414865054",
       "evidence": [
         {
           "links": [
@@ -180,7 +181,7 @@
       "permalink_verified": false,
       "questions": [],
       "revision_id": "concept-medication-reconciliation-transitions-v1",
-      "status": "reserved",
+      "status": "publishing",
       "stems": [],
       "topic": "Medication reconciliation"
     },
