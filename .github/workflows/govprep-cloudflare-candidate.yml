@@ -27,6 +27,7 @@ jobs:
           node deployment/ssc/build-catalog.cjs
           node deployment/ssc/build-catalog.test.cjs
           node website/ssc-catalog.test.cjs
+          node website/ssc-source-v2.test.cjs
       - name: Offline packaging regression
         run: python3 deployment/cloudflare/test_build.py
       - name: Build complete static candidate from exact checkout

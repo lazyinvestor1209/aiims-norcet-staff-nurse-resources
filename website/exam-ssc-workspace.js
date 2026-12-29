@@ -50,11 +50,13 @@
   const amount=x=>Number.isSafeInteger(x)&&x>=0?number(x):'Unavailable';
   const sourceEmpty=row.upcoming===true,ready=row.loaded===true;
   const zero={solved:0,correct:0,incorrect:0,graded:0,accuracy:null,unanswered:0,unknown:0};
-  const dataAPI=root.SarkariPeSSCData;const hasBank=Boolean(ready&&!sourceEmpty&&dataAPI&&row.catalog?.questions?.length);const counts=hasBank?(dataAPI.catalogCounts?dataAPI.catalogCounts(row.catalog):{total:row.questions,practice:row.questions,mock:0,chapters:row.chapters,practiceChapters:row.chapters,mocks:0}):{total:0,practice:0,mock:0,chapters:0,practiceChapters:0,mocks:0};const practiceQuestions=hasBank?(dataAPI.practiceQuestions?dataAPI.practiceQuestions(row.catalog):row.catalog.questions):[];
+  const dataAPI=root.SarkariPeSSCData;const hasBank=Boolean(ready&&!sourceEmpty&&dataAPI&&row.questions>0);const counts=hasBank?dataAPI.catalogCounts(row.catalog):{total:0,practice:0,mock:0,chapters:0,practiceChapters:0,mocks:0};
+  const chapterCountFor=c=>row.catalog?.schema===2?c.practiceCount:dataAPI.practiceQuestions(row.catalog).filter(q=>q.chapterId===c.id).length;
+  const topicCountFor=(c,t)=>row.catalog?.schema===2?t.practiceCount:dataAPI.practiceQuestions(row.catalog).filter(q=>q.chapterId===c.id&&q.topicId===t.id).length;
   let storage=null;try{storage=root.localStorage}catch{}
   const store=streakStore(storage),S=root.NursingStreak;
   const practice=()=>hasBank?dataAPI.practiceSummary(storage,row.catalog):{unique:0,daily:zero,weekly:zero,monthly:zero};
-  const activity=()=>{if(!hasBank)return {unique:0,daily:zero,weekly:zero,monthly:zero,days:{}};if(dataAPI.activitySummary)return dataAPI.activitySummary(storage,row.catalog);const result=practice(),days={};for(const r of dataAPI.practiceRecords(storage))if(practiceQuestions.some(q=>q.id===r.id))(days[r.day]||=[]).push(r.id);return {...result,days}};
+  const activity=()=>hasBank?dataAPI.activitySummary(storage,row.catalog):{unique:0,daily:zero,weekly:zero,monthly:zero,days:{}};
   const routine=()=>{const result=emptyRoutine();for(const [day,ids] of Object.entries(activity().days||{}))if(DAY.test(day)&&Array.isArray(ids)&&ids.length)result.days[day]={'ssc-study':ids};return result};
   const label=ready?(sourceEmpty?'Coming soon':'Study workspace'):'Catalog unavailable';
   const mockCount=ready?amount(row.mocks):'Unavailable';
@@ -174,22 +176,23 @@
    for(const m of tests){const item=n('article','','ssc-mock-series-card'),copy=n('div');item.dataset.sscMock=m.id;copy.append(n('h2',m.title),n('p',m.questions+' questions · '+m.minutes+' min · '+(m.questions*m.correctMarks)+' marks','muted'));item.append(copy,link('Open test',E.href('ssc','mocks',{series:route.series,mock:m.id}),'studio-action ssc-mock-entry-action'));grid.append(item)}
    host.append(sectionPanel('Available mock tests',grid),sectionPanel('Mock test history',history('resume',{series:route.series})));return host
   }
+  function mountVerified(reader,load,mount){let generation=0;async function start(){const token=++generation,loading=n('p','Loading study resources…','muted');loading.setAttribute('role','status');reader.replaceChildren(loading);try{const data=await Promise.resolve().then(load);if(reader.isConnected&&token===generation)mount(data)}catch{if(!reader.isConnected||token!==generation)return;const error=n('p','Study resources could not be loaded. Your saved progress is safe.','ssc-mock-error');error.setAttribute('role','alert');const retry=n('button','Retry','studio-action');retry.type='button';retry.onclick=start;reader.replaceChildren(error,retry)}}start();}
   function catalog(kind){
    const host=n('div');
    if(kind==='chapters'&&hasBank){
     const p=new URLSearchParams(location.search),chapter=row.catalog.chapters.find(c=>c.id===p.get('chapter')),topic=p.get('topic');
-    if(chapter&&practiceQuestions.some(q=>q.chapterId===chapter.id)){
+    if(chapter&&chapterCountFor(chapter)>0){
      const selection=chapter.topics.find(t=>t.id===topic);
      const header=n('div','','ssc-chapter-heading');header.append(link('← All SSC chapters',href('library'),'panel-text-link'),n('h2',chapter.name));host.append(header);
      const chooser=n('details','','ssc-topic-chooser'),summary=n('summary'),current=n('span',selection?selection.name:'All topics','ssc-topic-selection');
      summary.append(n('span','Practice topics'),current);const topics=n('div','','chapter-grid exam-family-grid');
-     const allCount=practiceQuestions.filter(q=>q.chapterId===chapter.id).length;
+     const allCount=chapterCountFor(chapter);
      const addTopic=(name,count,params,active)=>{const item=card(name,count+' reviewed questions',E.href('ssc','library',params),'library');if(active){const anchor=item.matches('a')?item:item.querySelector('a');anchor?.setAttribute('aria-current','page');item.classList.add('ssc-topic-current')}topics.append(item)};
      addTopic('All topics',allCount,{chapter:chapter.id},!topic);
-     for(const t of chapter.topics){const count=practiceQuestions.filter(q=>q.chapterId===chapter.id&&q.topicId===t.id).length;if(count)addTopic(t.name,count,{chapter:chapter.id,topic:t.id},topic===t.id)}
-     chooser.append(summary,topics);host.append(chooser);const reader=n('div');reader.id='ssc-question-reader';host.append(reader);root.SarkariPeSSCReader.mountPractice(reader,row.catalog,chapter.id,topic);return host
+     for(const t of chapter.topics){const count=topicCountFor(chapter,t);if(count)addTopic(t.name,count,{chapter:chapter.id,topic:t.id},topic===t.id)}
+     chooser.append(summary,topics);host.append(chooser);const reader=n('div');reader.id='ssc-question-reader';host.append(reader);mountVerified(reader,()=>row.loader.practice(row.catalog,chapter.id),data=>root.SarkariPeSSCReader.mountPractice(reader,data,chapter.id,topic));return host
     }
-    const grid=n('div','','chapter-grid exam-family-grid');for(const c of row.catalog.chapters){const count=practiceQuestions.filter(q=>q.chapterId===c.id).length;if(count)grid.append(card(c.name,c.subject+' · '+count+' reviewed practice questions',E.href('ssc','library',{chapter:c.id}),'library'))}host.append(grid);return host
+    const grid=n('div','','chapter-grid exam-family-grid');for(const c of row.catalog.chapters){const count=chapterCountFor(c);if(count)grid.append(card(c.name,c.subject+' · '+count+' reviewed practice questions',E.href('ssc','library',{chapter:c.id}),'library'))}host.append(grid);return host
    }
    host.append(manifestList(row,kind));
    if(sourceEmpty)host.append(tracks());
@@ -208,7 +211,7 @@
   }else if(view==='library'){
    surface.append(heading('Chapters','Browse SSC study topics and practice resources.',false),sectionPanel('Library overview',resources(),{open:!row.catalog?.chapters?.some(c=>c.id===new URLSearchParams(location.search).get('chapter'))}),sectionPanel('SSC chapter library',catalog('chapters')));
   }else if(view==='mocks'&&route&&!route.invalid){
-   if(route.mockId){const reader=n('div');reader.id='ssc-mock-reader';surface.append(reader);const back=route.seriesMocks.length?E.href('ssc','mocks',{series:route.series}):href('mocks');root.SarkariPeSSCReader.mountMock(reader,row.loaded?row.catalog:null,route.mockId,storage,{seriesId:route.series,seriesHref:back,attemptId:route.attemptId})}
+   if(route.mockId){const reader=n('div');reader.id='ssc-mock-reader';surface.append(reader);const back=route.seriesMocks.length?E.href('ssc','mocks',{series:route.series}):href('mocks');const options={seriesId:route.series,seriesHref:back,attemptId:route.attemptId};if(route.attemptId)root.SarkariPeSSCReader.mountMock(reader,null,route.mockId,storage,options);else mountVerified(reader,()=>row.loader.mock(row.catalog,route.mockId),data=>root.SarkariPeSSCReader.mountMock(reader,data,route.mockId,storage,options))}
    else surface.append(mockSeries());
   }else if(view==='mocks'){
    surface.append(heading('SSC full mock series','Practise complete SSC exams when the first tests become available.'),sectionPanel('Mock test history',history('resume')));

@@ -1,0 +1,25 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
+const S=require('./ssc-catalog.js'),V=require('./ssc-source-v2.js');
+const dir=path.join(__dirname,'ssc-data','v2'),v1=JSON.parse(fs.readFileSync(path.join(__dirname,'ssc-catalog.json'),'utf8')),manifest=JSON.parse(fs.readFileSync(path.join(dir,'manifest.json'),'utf8'));
+const SHA=b=>crypto.createHash('sha256').update(b).digest('hex'),decode=b=>new TextDecoder('utf-8',{fatal:true}).decode(b),clone=x=>JSON.parse(JSON.stringify(x));
+function fixture(){const requests=[],overrides=new Map;const fetchImpl=async url=>{requests.push(url);const name=new URL(url).pathname.split('/').at(-1);if(overrides.get(name)===null)return {ok:false,url};const body=overrides.get(name)??fs.readFileSync(path.join(dir,name));return {ok:true,url,headers:{get:()=>null},arrayBuffer:async()=>Uint8Array.from(body).buffer}};const loader=V.createLoader({dataAPI:S,baseURL:'https://example.test/exams.html?exam=ssc',fetchImpl,sha256:async b=>SHA(b),decode});return {requests,overrides,loader}}
+(async()=>{
+ const f=fixture(),m=await f.loader.manifest();assert.deepEqual(S.catalogCounts(m),S.catalogCounts(v1));assert.equal(f.requests.length,1);assert.equal(SHA(fs.readFileSync(path.join(__dirname,'ssc-catalog.json'))),m.catalogSha256);
+ const selected=m.chapters.find(c=>c.practiceCount>0),practice=await f.loader.practice(m,selected.id);assert.deepEqual(practice.questions,v1.questions.filter(q=>q.chapterId===selected.id&&(q.purpose===undefined||q.purpose==='practice')));assert.equal(f.requests.length,1+selected.practiceShards.length);
+ await f.loader.practice(m,selected.id);assert.equal(f.requests.length,1+selected.practiceShards.length);
+ const target=m.mocks[0],mock=await f.loader.mock(m,target.id);assert.equal(f.requests.length,1+selected.practiceShards.length+target.sections.length);assert.deepEqual(mock.mocks,[v1.mocks[0]]);assert.deepEqual(S.makeAttempt(mock,target.id,1000,'strict').questionOrder,S.makeAttempt(v1,target.id,1000,'strict').questionOrder);
+ const storage={rows:new Map,getItem(k){return this.rows.get(k)??null},setItem(k,v){this.rows.set(k,v)}};const date=new Date(2030,1,1);S.recordPractice(storage,practice.questions[0],practice.questions[0].answer,date);const before=JSON.stringify([...storage.rows]);assert.deepEqual(S.practiceSummary(storage,m,date),S.practiceSummary(storage,v1,date));assert.deepEqual(S.activitySummary(storage,m,date),S.activitySummary(storage,v1,date));assert.equal(JSON.stringify([...storage.rows]),before);
+ const invalid=(fn,re)=>{const x=clone(m);fn(x);assert.throws(()=>V.validateManifest(x,S.profiles),re)};
+ invalid(x=>{x.schema=1},/manifest/);invalid(x=>{x.chapters.find(c=>c.practiceCount).practiceShards[0].path='https://wrong.example/data.json'},/descriptor/);
+ invalid(x=>{x.chapters.find(c=>c.practiceCount).practiceShards[0].byteCount=V.MAX_SHARD_BYTES+1},/descriptor/);
+ invalid(x=>{x.chapters.find(c=>c.practiceCount).practiceShards[0].count=51},/descriptor/);
+ invalid(x=>{x.practiceQuestionCount++},/totals/);invalid(x=>{x.chapters.find(c=>c.practiceCount).topics[0].practiceCount++},/counts/);
+ invalid(x=>{const a=x.chapters.filter(c=>c.practiceCount>0);a[1].practiceIds[0]=a[0].practiceIds[0]},/Duplicate/);
+ invalid(x=>{x.mocks[0].sections.reverse()},/section/);invalid(x=>{x.mocks[0].questionIds[0]=selected.practiceIds[0]},/Duplicate/);
+ const last=target.sections.at(-1).path.split('/').at(-1),bytes=fs.readFileSync(path.join(dir,last));
+ const bad=fixture();const badMeta=await bad.loader.manifest();const corrupt=Buffer.from(bytes);corrupt[0]^=1;bad.overrides.set(last,corrupt);await assert.rejects(()=>bad.loader.mock(badMeta,target.id),/digest mismatch/);bad.overrides.set(last,null);await assert.rejects(()=>bad.loader.mock(badMeta,target.id),/unavailable/);bad.overrides.delete(last);assert.equal((await bad.loader.mock(badMeta,target.id)).questions.length,target.questions);
+ const modified=fixture(),modifiedMeta=clone(m),first=modifiedMeta.mocks[0].sections[0],old=first.path.split('/').at(-1),rows=JSON.parse(fs.readFileSync(path.join(dir,old),'utf8'));rows[0].mockId='wrong-owner';const changed=Buffer.from(JSON.stringify(rows)+'\n'),digest=SHA(changed),name=digest+'.json';first.path='./ssc-data/v2/'+name;first.sha256=digest;first.byteCount=changed.length;modified.overrides.set(name,changed);await assert.rejects(()=>modified.loader.mock(modifiedMeta,target.id),/membership mismatch/);
+ assert.ok([...f.requests,...bad.requests,...modified.requests].every(url=>!url.endsWith('ssc-catalog.json')));
+ console.log('SSC v2 metadata, selected verified shards, snapshot parity, no-write summary, invalid descriptors, corruption/missing/retry and wrong ownership passed');
+})().catch(error=>{console.error(error);process.exitCode=1});
