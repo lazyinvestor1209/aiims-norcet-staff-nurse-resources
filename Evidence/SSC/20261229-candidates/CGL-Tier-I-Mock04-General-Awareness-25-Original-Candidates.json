@@ -1,0 +1,959 @@
+{
+  "schema": 1,
+  "exam": "ssc",
+  "publicationStatus": "evidence-only-not-active",
+  "questionCount": 25,
+  "chapters": [
+    {
+      "id": "ga-history",
+      "name": "History",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "harappan-civilisation",
+          "name": "Harappan Civilisation"
+        },
+        {
+          "id": "ancient-religions",
+          "name": "Ancient Religions"
+        },
+        {
+          "id": "company-expansion",
+          "name": "Company Expansion"
+        },
+        {
+          "id": "mughal-administration",
+          "name": "Mughal Administration"
+        },
+        {
+          "id": "colonial-constitutional-reforms",
+          "name": "Colonial Constitutional Reforms"
+        }
+      ]
+    },
+    {
+      "id": "ga-polity",
+      "name": "Indian Polity",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "fundamental-rights",
+          "name": "Fundamental Rights"
+        },
+        {
+          "id": "statutory-bodies",
+          "name": "Statutory Bodies"
+        },
+        {
+          "id": "presidential-powers",
+          "name": "Presidential Powers"
+        },
+        {
+          "id": "high-court-jurisdiction",
+          "name": "High Court Jurisdiction"
+        },
+        {
+          "id": "federalism",
+          "name": "Federalism"
+        }
+      ]
+    },
+    {
+      "id": "ga-economy",
+      "name": "Economy",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "economic-institutions",
+          "name": "Economic Institutions"
+        },
+        {
+          "id": "money-banking",
+          "name": "Money Banking"
+        },
+        {
+          "id": "national-income",
+          "name": "National Income"
+        }
+      ]
+    },
+    {
+      "id": "ga-science",
+      "name": "General Science and Research",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "biomolecules",
+          "name": "Biomolecules"
+        },
+        {
+          "id": "physics-measurement",
+          "name": "Physics Measurement"
+        },
+        {
+          "id": "physics-thermal",
+          "name": "Physics Thermal"
+        },
+        {
+          "id": "chemical-reactions",
+          "name": "Chemical Reactions"
+        },
+        {
+          "id": "ecological-relationships",
+          "name": "Ecological Relationships"
+        },
+        {
+          "id": "physics-buoyancy",
+          "name": "Physics Buoyancy"
+        }
+      ]
+    },
+    {
+      "id": "ga-geography",
+      "name": "Geography",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "indian-wetlands",
+          "name": "Indian Wetlands"
+        },
+        {
+          "id": "coastal-landforms",
+          "name": "Coastal Landforms"
+        },
+        {
+          "id": "atmospheric-processes",
+          "name": "Atmospheric Processes"
+        }
+      ]
+    },
+    {
+      "id": "ga-culture",
+      "name": "Art and Culture",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "classical-dance",
+          "name": "Classical Dance"
+        },
+        {
+          "id": "traditional-crafts",
+          "name": "Traditional Crafts"
+        }
+      ]
+    },
+    {
+      "id": "ga-static",
+      "name": "Static General Awareness",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "national-institutions",
+          "name": "National Institutions"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ssc:cgl-t1-m04-g01",
+      "chapterId": "ga-history",
+      "topicId": "harappan-civilisation",
+      "objective": "Identify commonly used stone in standard cubical Harappan weights",
+      "difficulty": "easy",
+      "text": "Archaeologists have found carefully standardised cubical weights used in Harappan trade. Which stone was commonly used to make these weights?",
+      "options": [
+        "Marble",
+        "Chert",
+        "Pumice",
+        "Coal"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Marble is a building and sculptural stone, but it is not the material described for these typical weights.",
+        "NCERT describes Harappan exchange weights as commonly made of chert, a hard stone, and generally cubical.",
+        "Pumice is a porous volcanic rock, not the usual stone of the standardised weights.",
+        "Coal is not the characteristic material identified for these archaeological weights."
+      ],
+      "rationale": "A. Incorrect. Marble is a building and sculptural stone, but it is not the material described for these typical weights.\n\nB. Correct. NCERT describes Harappan exchange weights as commonly made of chert, a hard stone, and generally cubical.\n\nC. Incorrect. Pumice is a porous volcanic rock, not the usual stone of the standardised weights.\n\nD. Incorrect. Coal is not the characteristic material identified for these archaeological weights.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://ncert.nic.in/textbook/pdf/lehs101.pdf#page=15. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-04"
+    },
+    {
+      "id": "ssc:cgl-t1-m04-g02",
+      "chapterId": "ga-history",
+      "topicId": "ancient-religions",
+      "objective": "Associate Buddha's first sermon after enlightenment with Sarnath",
+      "difficulty": "easy",
+      "text": "According to Buddhist tradition, where did Gautama Buddha deliver his first sermon after attaining enlightenment?",
+      "options": [
+        "Sarnath",
+        "Pataliputra",
+        "Pattadakal",
+        "Sanchi"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Sarnath near Varanasi is traditionally identified as the place where the Buddha first taught his disciples after enlightenment.",
+        "Pataliputra was an important ancient political centre but is not the traditional first-sermon location.",
+        "Pattadakal is a temple complex in Karnataka, not the place identified with this event.",
+        "Sanchi is a major Buddhist monument site, but the first sermon is associated with Sarnath."
+      ],
+      "rationale": "A. Correct. Sarnath near Varanasi is traditionally identified as the place where the Buddha first taught his disciples after enlightenment.\n\nB. Incorrect. Pataliputra was an important ancient political centre but is not the traditional first-sermon location.\n\nC. Incorrect. Pattadakal is a temple complex in Karnataka, not the place identified with this event.\n\nD. Incorrect. Sanchi is a major Buddhist monument site, but the first sermon is associated with Sarnath.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://www.nri.up.gov.in/article/en/sarnath ; https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=117117. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-04"
+    },
+    {
+      "id": "ssc:cgl-t1-m04-g03",
+      "chapterId": "ga-polity",
+      "topicId": "fundamental-rights",
+      "objective": "Identify explicit prohibition of trafficking and forced labour under Article 23",
+      "difficulty": "easy",
+      "text": "Which article of India's Constitution expressly prohibits trafficking in human beings and begar (forced labour)?",
+      "options": [
+        "Article 14",
+        "Article 19",
+        "Article 23",
+        "Article 25"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Article 14 concerns equality before the law and equal legal protection.",
+        "Article 19 addresses specified freedoms of citizens; it is not this explicit forced-labour prohibition.",
+        "Article 23 prohibits human trafficking, begar and other comparable forced labour; breach is punishable according to law.",
+        "Article 25 addresses freedom of conscience and religion, not this prohibition."
+      ],
+      "rationale": "A. Incorrect. Article 14 concerns equality before the law and equal legal protection.\n\nB. Incorrect. Article 19 addresses specified freedoms of citizens; it is not this explicit forced-labour prohibition.\n\nC. Correct. Article 23 prohibits human trafficking, begar and other comparable forced labour; breach is punishable according to law.\n\nD. Incorrect. Article 25 addresses freedom of conscience and religion, not this prohibition.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=45. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-04"
+    },
+    {
+      "id": "ssc:cgl-t1-m04-g04",
+      "chapterId": "ga-polity",
+      "topicId": "statutory-bodies",
+      "objective": "Identify National Green Tribunal by specialist environmental dispute mandate",
+      "difficulty": "easy",
+      "text": "Which specialised Indian body was established under a 2010 Act for expeditious resolution of cases concerning environmental protection and natural-resource conservation?",
+      "options": [
+        "National Human Rights Commission",
+        "Finance Commission",
+        "Central Information Commission",
+        "National Green Tribunal"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "The National Human Rights Commission has a human-rights mandate rather than the specific environmental tribunal mandate.",
+        "The Finance Commission concerns financial relations and recommendations, not this category of environmental disputes.",
+        "The Central Information Commission deals with information-access matters under its own law.",
+        "The National Green Tribunal was established under the National Green Tribunal Act, 2010 to hear specified environmental cases and related claims."
+      ],
+      "rationale": "A. Incorrect. The National Human Rights Commission has a human-rights mandate rather than the specific environmental tribunal mandate.\n\nB. Incorrect. The Finance Commission concerns financial relations and recommendations, not this category of environmental disputes.\n\nC. Incorrect. The Central Information Commission deals with information-access matters under its own law.\n\nD. Correct. The National Green Tribunal was established under the National Green Tribunal Act, 2010 to hear specified environmental cases and related claims.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://www.greentribunal.gov.in/about-us. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-04"
+    },
+    {
+      "id": "ssc:cgl-t1-m04-g05",
+      "chapterId": "ga-economy",
+      "topicId": "economic-institutions",
+      "objective": "Identify NITI Aayog as 2015 successor of Planning Commission",
+      "difficulty": "easy",
+      "text": "Which institution replaced India's Planning Commission in January 2015?",
+      "options": [
+        "Reserve Bank of India",
+        "Central Information Commission",
+        "NITI Aayog",
+        "National Statistical Office"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "RBI is the central bank and was not established as the replacement for the Planning Commission.",
+        "The Information Commission deals with access to information rather than national development policy.",
+        "NITI Aayog was created by Cabinet resolution on 1 January 2015 as the successor to the Planning Commission.",
+        "The National Statistical Office produces official statistics, not the body that replaced the Planning Commission."
+      ],
+      "rationale": "A. Incorrect. RBI is the central bank and was not established as the replacement for the Planning Commission.\n\nB. Incorrect. The Information Commission deals with access to information rather than national development policy.\n\nC. Correct. NITI Aayog was created by Cabinet resolution on 1 January 2015 as the successor to the Planning Commission.\n\nD. Incorrect. The National Statistical Office produces official statistics, not the body that replaced the Planning Commission.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://www.niti.gov.in/node/344. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-04"
+    },
+    {
+      "id": "ssc:cgl-t1-m04-g06",
+      "chapterId": "ga-science",
+      "topicId": "biomolecules",
+      "objective": "Recognise glycogen as principal storage carbohydrate in animals",
+      "difficulty": "easy",
+      "text": "Which polysaccharide is commonly used by animal cells to store glucose for later energy use?",
+      "options": [
+        "Glycogen",
+        "Cellulose",
+        "Chitin",
+        "Pectin"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Animals store glucose units in the branched polysaccharide glycogen, which can be broken down when energy is required.",
+        "Cellulose has a structural role in plant cell walls rather than serving as the main animal glucose store.",
+        "Chitin gives structural support to arthropod exoskeletons and fungal walls, not the main glucose reserve in animal cells.",
+        "Pectin has structural roles in plant tissues and is not the animal storage carbohydrate."
+      ],
+      "rationale": "A. Correct. Animals store glucose units in the branched polysaccharide glycogen, which can be broken down when energy is required.\n\nB. Incorrect. Cellulose has a structural role in plant cell walls rather than serving as the main animal glucose store.\n\nC. Incorrect. Chitin gives structural support to arthropod exoskeletons and fungal walls, not the main glucose reserve in animal cells.\n\nD. Incorrect. Pectin has structural roles in plant tissues and is not the animal storage carbohydrate.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://ncert.nic.in/textbook/pdf/kebt103.pdf#page=7. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-04"
+    },
+    {
+      "id": "ssc:cgl-t1-m04-g07",
+      "chapterId": "ga-science",
+      "topicId": "physics-measurement",
+      "objective": "Identify SI unit of electrical capacitance",
+      "difficulty": "easy",
+      "text": "Which SI derived unit is used to express electrical capacitance?",
+      "options": [
+        "Tesla",
+        "Farad",
+        "Weber",
+        "Henry"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Tesla measures magnetic flux density, not electrical capacitance.",
+        "The farad is the SI unit of capacitance, which describes the charge stored per volt.",
+        "Weber measures magnetic flux, not capacitance.",
+        "Henry measures inductance, a different electrical property."
+      ],
+      "rationale": "A. Incorrect. Tesla measures magnetic flux density, not electrical capacitance.\n\nB. Correct. The farad is the SI unit of capacitance, which describes the charge stored per volt.\n\nC. Incorrect. Weber measures magnetic flux, not capacitance.\n\nD. Incorrect. Henry measures inductance, a different electrical property.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf#page=23. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-04"
+    },
+    {
+      "id": "ssc:cgl-t1-m04-g08",
+      "chapterId": "ga-geography",
+      "topicId": "indian-wetlands",
+      "objective": "Associate Wular freshwater lake with the Jhelum River",
+      "difficulty": "easy",
+      "text": "Which freshwater lake in the Kashmir Valley has the Jhelum River flowing through it?",
+      "options": [
+        "Wular",
+        "Pulicat",
+        "Lonar",
+        "Sambhar"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "The Ramsar information sheet identifies Wular as a freshwater wetland through which the Jhelum passes.",
+        "Pulicat is a coastal lagoon on the eastern coast, not a Jhelum-connected lake.",
+        "Lonar is a crater lake in Maharashtra, not a Kashmir Valley lake.",
+        "Sambhar is a saline lake in Rajasthan, not the freshwater lake in the Jhelum system."
+      ],
+      "rationale": "A. Correct. The Ramsar information sheet identifies Wular as a freshwater wetland through which the Jhelum passes.\n\nB. Incorrect. Pulicat is a coastal lagoon on the eastern coast, not a Jhelum-connected lake.\n\nC. Incorrect. Lonar is a crater lake in Maharashtra, not a Kashmir Valley lake.\n\nD. Incorrect. Sambhar is a saline lake in Rajasthan, not the freshwater lake in the Jhelum system.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://rsis.ramsar.org/RISapp/files/RISrep/IN461RIS.pdf#page=1. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-04"
+    },
+    {
+      "id": "ssc:cgl-t1-m04-g09",
+      "chapterId": "ga-culture",
+      "topicId": "classical-dance",
+      "objective": "Identify Kathak by name derived from story narration",
+      "difficulty": "easy",
+      "text": "Which Indian classical dance takes its name from the word katha, meaning a story, and developed from a storytelling tradition?",
+      "options": [
+        "Odissi",
+        "Kuchipudi",
+        "Manipuri",
+        "Kathak"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "Odissi is associated with Odisha; the stated word origin refers to another dance.",
+        "Kuchipudi takes its name from a village in Andhra Pradesh, not the word katha.",
+        "Manipuri is named for its regional tradition in Manipur, not the word katha.",
+        "Kathak takes its name from katha and is linked with narrators known as Kathakars."
+      ],
+      "rationale": "A. Incorrect. Odissi is associated with Odisha; the stated word origin refers to another dance.\n\nB. Incorrect. Kuchipudi takes its name from a village in Andhra Pradesh, not the word katha.\n\nC. Incorrect. Manipuri is named for its regional tradition in Manipur, not the word katha.\n\nD. Correct. Kathak takes its name from katha and is linked with narrators known as Kathakars.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://ccrtindia.gov.in/wp-content/uploads/2020/09/Pub_Dance_Kathak.pdf#page=4. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-04"
+    },
+    {
+      "id": "ssc:cgl-t1-m04-g10",
+      "chapterId": "ga-static",
+      "topicId": "national-institutions",
+      "objective": "Identify National Archives as custodian of enduring-value government records",
+      "difficulty": "easy",
+      "text": "Which national institution preserves records of enduring value created by the Government of India?",
+      "options": [
+        "National Museum",
+        "National Book Trust",
+        "National Archives of India",
+        "National Council of Educational Research and Training"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "The National Museum primarily collects and displays cultural and historical objects, not the central archival record function described.",
+        "National Book Trust promotes books and reading, not the government-record custody function.",
+        "The National Archives of India preserves enduring government records for administrative and scholarly use.",
+        "NCERT develops educational materials and supports school education, not the central archival responsibility."
+      ],
+      "rationale": "A. Incorrect. The National Museum primarily collects and displays cultural and historical objects, not the central archival record function described.\n\nB. Incorrect. National Book Trust promotes books and reading, not the government-record custody function.\n\nC. Correct. The National Archives of India preserves enduring government records for administrative and scholarly use.\n\nD. Incorrect. NCERT develops educational materials and supports school education, not the central archival responsibility.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://nationalarchives.nic.in/en/about-us. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-04"
+    },
+    {
+      "id": "ssc:cgl-t1-m04-g11",
+      "chapterId": "ga-history",
+      "topicId": "company-expansion",
+      "objective": "Infer political and financial condition imposed under Subsidiary Alliance",
+      "difficulty": "medium",
+      "text": "An Indian ruler accepted British military protection but had to pay for the stationed British contingent and obtain permission before making alliances or waging war. Which colonial policy best fits these conditions?",
+      "options": [
+        "Subsidiary Alliance",
+        "Permanent Settlement",
+        "Ryotwari Settlement",
+        "Doctrine of Lapse"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "A Subsidiary Alliance offered British protection while imposing the cost of troops and restrictions on the ruler's independent dealings.",
+        "The Permanent Settlement concerned land revenue fixed through zamindars rather than this military arrangement.",
+        "The Ryotwari system principally concerned land revenue assessment of cultivators, not foreign relations of rulers.",
+        "The Doctrine of Lapse related to annexation based on succession, not the protection-and-subsidy treaty arrangement described."
+      ],
+      "rationale": "A. Correct. A Subsidiary Alliance offered British protection while imposing the cost of troops and restrictions on the ruler's independent dealings.\n\nB. Incorrect. The Permanent Settlement concerned land revenue fixed through zamindars rather than this military arrangement.\n\nC. Incorrect. The Ryotwari system principally concerned land revenue assessment of cultivators, not foreign relations of rulers.\n\nD. Incorrect. The Doctrine of Lapse related to annexation based on succession, not the protection-and-subsidy treaty arrangement described.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson16.pdf#page=7. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-04"
+    },
+    {
+      "id": "ssc:cgl-t1-m04-g12",
+      "chapterId": "ga-history",
+      "topicId": "mughal-administration",
+      "objective": "Recognise crop-specific cash revenue rates based on Todar Mal's survey as zabt",
+      "difficulty": "medium",
+      "text": "Under Akbar, a revenue administrator uses surveyed crop yields, prices and cultivated areas to fix cash revenue rates for individual crops in different revenue circles. Which Mughal revenue system does this describe?",
+      "options": [
+        "Iqta",
+        "Mansab",
+        "Sawar",
+        "Zabt"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "Iqta was associated with revenue assignments, especially under the Delhi Sultanate, not this surveyed Mughal crop-rate system.",
+        "Mansab indicated an official rank and responsibilities, not the described revenue assessment method.",
+        "Sawar concerned cavalry obligations within the mansabdari structure, rather than crop-based cash assessments.",
+        "Zabt was the system based on careful surveys and locally scheduled cash revenue rates, associated with Todar Mal."
+      ],
+      "rationale": "A. Incorrect. Iqta was associated with revenue assignments, especially under the Delhi Sultanate, not this surveyed Mughal crop-rate system.\n\nB. Incorrect. Mansab indicated an official rank and responsibilities, not the described revenue assessment method.\n\nC. Incorrect. Sawar concerned cavalry obligations within the mansabdari structure, rather than crop-based cash assessments.\n\nD. Correct. Zabt was the system based on careful surveys and locally scheduled cash revenue rates, associated with Todar Mal.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://ncert.nic.in/textbook/pdf/gess104.pdf#page=5. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-04"
+    },
+    {
+      "id": "ssc:cgl-t1-m04-g13",
+      "chapterId": "ga-polity",
+      "topicId": "presidential-powers",
+      "objective": "Apply Article72 explicit inclusion of court-martial sentences",
+      "difficulty": "medium",
+      "text": "Which of the following types of sentence is expressly included in Article 72(1)(a), defining the President of India's clemency power?",
+      "options": [
+        "A civil court's ordinary order for unpaid rent",
+        "A sentence awarded by a court-martial",
+        "A private arbitration award",
+        "A penalty imposed only by a voluntary club"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "An ordinary civil rent order is not the court-martial category expressly named in this clause.",
+        "Article 72(1)(a) expressly includes punishment or sentence awarded by a court-martial.",
+        "Private arbitration awards are not the criminal sentencing category named in this provision.",
+        "A club's private disciplinary penalty is not a court-martial sentence."
+      ],
+      "rationale": "A. Incorrect. An ordinary civil rent order is not the court-martial category expressly named in this clause.\n\nB. Correct. Article 72(1)(a) expressly includes punishment or sentence awarded by a court-martial.\n\nC. Incorrect. Private arbitration awards are not the criminal sentencing category named in this provision.\n\nD. Incorrect. A club's private disciplinary penalty is not a court-martial sentence.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=63. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-04"
+    },
+    {
+      "id": "ssc:cgl-t1-m04-g14",
+      "chapterId": "ga-polity",
+      "topicId": "high-court-jurisdiction",
+      "objective": "Recognise wider constitutional purpose of High Court writ jurisdiction under Article226",
+      "difficulty": "medium",
+      "text": "A law student compares constitutional writ powers and asks whether Article 226(1) limits a High Court to enforcing Fundamental Rights only. What does that clause say?",
+      "options": [
+        "It limits writs solely to Article 21",
+        "It limits writs solely to Fundamental Rights",
+        "It permits writs for Fundamental Rights and for other purposes as well",
+        "It permits writs only following an emergency proclamation"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Article 226 does not restrict writs to a single Fundamental Right such as Article 21.",
+        "The constitutional wording includes other purposes, so the power is not confined to Fundamental Rights.",
+        "Article 226(1) authorises High Court writs to enforce Part III rights and also for other purposes, subject to the applicable constitutional and legal requirements.",
+        "The provision is not dependent on an emergency proclamation."
+      ],
+      "rationale": "A. Incorrect. Article 226 does not restrict writs to a single Fundamental Right such as Article 21.\n\nB. Incorrect. The constitutional wording includes other purposes, so the power is not confined to Fundamental Rights.\n\nC. Correct. Article 226(1) authorises High Court writs to enforce Part III rights and also for other purposes, subject to the applicable constitutional and legal requirements.\n\nD. Incorrect. The provision is not dependent on an emergency proclamation.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=135. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-04"
+    },
+    {
+      "id": "ssc:cgl-t1-m04-g15",
+      "chapterId": "ga-economy",
+      "topicId": "money-banking",
+      "objective": "Compute simple deposit expansion limit using hypothetical reserve ratio",
+      "difficulty": "medium",
+      "text": "In a simplified banking model with no cash leakage or excess reserves, new reserves of ₹80 crore enter the banking system. The required reserve ratio is 25%. What maximum total deposit amount can those reserves support, including the initial deposit?",
+      "options": [
+        "₹320 crore",
+        "₹240 crore",
+        "₹80 crore",
+        "₹20 crore"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "The simple deposit multiplier is 1/0.25=4, so the total deposit amount supported is 80×4=₹320 crore.",
+        "₹240 crore is the expansion beyond the initial ₹80 crore deposit, whereas the question asks for total supported deposits.",
+        "₹80 crore is the initial reserve amount; under the stated model deposits may expand beyond it.",
+        "This is 25% of the initial reserves; the reserve fraction should instead be used as the divisor for total supported deposits."
+      ],
+      "rationale": "A. Correct. The simple deposit multiplier is 1/0.25=4, so the total deposit amount supported is 80×4=₹320 crore.\n\nB. Incorrect. ₹240 crore is the expansion beyond the initial ₹80 crore deposit, whereas the question asks for total supported deposits.\n\nC. Incorrect. ₹80 crore is the initial reserve amount; under the stated model deposits may expand beyond it.\n\nD. Incorrect. This is 25% of the initial reserves; the reserve fraction should instead be used as the divisor for total supported deposits.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://ncert.nic.in/textbook/pdf/leec103.pdf#page=7. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-04"
+    },
+    {
+      "id": "ssc:cgl-t1-m04-g16",
+      "chapterId": "ga-science",
+      "topicId": "physics-thermal",
+      "objective": "Compare temperature changes during equal-energy heating using specific heat capacities",
+      "difficulty": "medium",
+      "text": "Equal masses of water and copper start at the same temperature and receive equal amounts of heat without losses or a change of state. Which warms by the smaller number of degrees?",
+      "options": [
+        "Copper, because it is a metal",
+        "Both warm by exactly the same amount",
+        "Water, because its specific heat capacity is greater",
+        "Water, because its density is necessarily greater than copper's"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Being a metal does not mean copper has a larger specific heat capacity; its value is much lower than water's.",
+        "Equal heat and equal mass do not produce equal temperature changes when the materials have different specific heat capacities.",
+        "For fixed heat Q and mass m, the rise in temperature equals Q/(mc). Water has the greater specific heat capacity c, so its temperature rises less.",
+        "The determining property here is specific heat capacity, not a claim about density; copper is denser than water."
+      ],
+      "rationale": "A. Incorrect. Being a metal does not mean copper has a larger specific heat capacity; its value is much lower than water's.\n\nB. Incorrect. Equal heat and equal mass do not produce equal temperature changes when the materials have different specific heat capacities.\n\nC. Correct. For fixed heat Q and mass m, the rise in temperature equals Q/(mc). Water has the greater specific heat capacity c, so its temperature rises less.\n\nD. Incorrect. The determining property here is specific heat capacity, not a claim about density; copper is denser than water.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://ncert.nic.in/textbook/pdf/keph203.pdf#page=8. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-04"
+    },
+    {
+      "id": "ssc:cgl-t1-m04-g17",
+      "chapterId": "ga-science",
+      "topicId": "chemical-reactions",
+      "objective": "Identify product salt and water from complete HCl NaOH neutralisation",
+      "difficulty": "medium",
+      "text": "Dilute hydrochloric acid and aqueous sodium hydroxide react in exactly equal reacting amounts. What products are formed in this neutralisation?",
+      "options": [
+        "Sodium carbonate and hydrogen",
+        "Sodium oxide and chlorine",
+        "Hydrogen and oxygen",
+        "Sodium chloride and water"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "There is no carbon-bearing reactant to form sodium carbonate, and this is not the stated reaction.",
+        "Neutralisation of these particular acid and base solutions does not form sodium oxide and chlorine.",
+        "Hydrogen and oxygen are not the products of this neutralisation; that pair is associated with water electrolysis under suitable conditions.",
+        "The acid and base neutralise: HCl + NaOH → NaCl + H₂O. The salt produced is sodium chloride."
+      ],
+      "rationale": "A. Incorrect. There is no carbon-bearing reactant to form sodium carbonate, and this is not the stated reaction.\n\nB. Incorrect. Neutralisation of these particular acid and base solutions does not form sodium oxide and chlorine.\n\nC. Incorrect. Hydrogen and oxygen are not the products of this neutralisation; that pair is associated with water electrolysis under suitable conditions.\n\nD. Correct. The acid and base neutralise: HCl + NaOH → NaCl + H₂O. The salt produced is sodium chloride.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://www.ncert.nic.in/textbook/pdf/gesc104.pdf#page=8 ; https://www.ncert.nic.in/textbook/pdf/jesc102.pdf#page=5. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-04"
+    },
+    {
+      "id": "ssc:cgl-t1-m04-g18",
+      "chapterId": "ga-geography",
+      "topicId": "coastal-landforms",
+      "objective": "Distinguish wave-deposited coastal bars and spits from erosional landforms",
+      "difficulty": "medium",
+      "text": "Which pair consists of coastal landforms formed mainly by deposition from waves and currents rather than by wave erosion?",
+      "options": [
+        "Sea cliff and wave-cut platform",
+        "Sand bar and spit",
+        "Sea cave and sea arch",
+        "Sea stack and sea cliff"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Sea cliffs and wave-cut platforms are commonly formed through erosion of rock.",
+        "Bars and spits develop through accumulation of sand or other sediment carried by waves and currents.",
+        "Waves erode rock to form caves and arches; this is not mainly deposition.",
+        "Sea stacks and cliffs are characteristic erosional features, not a pair of sediment-deposited landforms."
+      ],
+      "rationale": "A. Incorrect. Sea cliffs and wave-cut platforms are commonly formed through erosion of rock.\n\nB. Correct. Bars and spits develop through accumulation of sand or other sediment carried by waves and currents.\n\nC. Incorrect. Waves erode rock to form caves and arches; this is not mainly deposition.\n\nD. Incorrect. Sea stacks and cliffs are characteristic erosional features, not a pair of sediment-deposited landforms.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://edustud.nic.in/edu/SupportMaterial202627/11/Class11_2026_2027_Geography_English_Medium.pdf#page=76. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-04"
+    },
+    {
+      "id": "ssc:cgl-t1-m04-g19",
+      "chapterId": "ga-culture",
+      "topicId": "traditional-crafts",
+      "objective": "Recognise Dhokra as traditional lost-wax metal-casting craft",
+      "difficulty": "medium",
+      "text": "An artisan creates a wax model of a decorative figure, makes a surrounding mould and replaces the wax with molten non-ferrous metal. Which Indian traditional craft is especially associated with this technique?",
+      "options": [
+        "Dhokra",
+        "Madhubani painting",
+        "Phulkari embroidery",
+        "Blue pottery"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Dhokra artisans use the lost-wax casting technique to produce metal objects; the wax model is removed so the resulting space can be cast in metal.",
+        "Madhubani is a painting tradition, not the described metal casting technique.",
+        "Phulkari is a textile embroidery tradition rather than lost-wax metal casting.",
+        "Blue pottery involves ceramic craft, not this wax-model method of casting metal."
+      ],
+      "rationale": "A. Correct. Dhokra artisans use the lost-wax casting technique to produce metal objects; the wax model is removed so the resulting space can be cast in metal.\n\nB. Incorrect. Madhubani is a painting tradition, not the described metal casting technique.\n\nC. Incorrect. Phulkari is a textile embroidery tradition rather than lost-wax metal casting.\n\nD. Incorrect. Blue pottery involves ceramic craft, not this wax-model method of casting metal.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://www.indiaculture.gov.in/sites/default/files/annual-reports/Final_English_Annual_Report_23-24_for_Net_29082024.pdf#page=45 ; https://www.incredibleindia.gov.in/en/chhattisgarh/bastar-dhokra. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-04"
+    },
+    {
+      "id": "ssc:cgl-t1-m04-g20",
+      "chapterId": "ga-science",
+      "topicId": "ecological-relationships",
+      "objective": "Recognise symbiotic resource exchange between fungal and photosynthetic lichen partners",
+      "difficulty": "medium",
+      "text": "A lichen on tree bark contains a fungal partner and a photosynthetic partner. Which statement best describes their typical division of roles?",
+      "options": [
+        "The fungal partner performs photosynthesis while the other only anchors it",
+        "Both are flowering plants with roots",
+        "The photosynthetic partner supplies organic food, while the fungus provides a protective structure and access to water and minerals",
+        "The fungus always kills and digests the photosynthetic partner"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Fungi do not perform photosynthesis; the photosynthetic partner produces the food.",
+        "Lichens are not two flowering plants and do not have ordinary roots like them.",
+        "The photosynthetic partner makes food, while fungal structures provide shelter and support access to water and minerals. This is the usual textbook symbiotic relationship.",
+        "The usual lichen association is a persistent partnership rather than the fungus simply killing and digesting its photosynthetic partner."
+      ],
+      "rationale": "A. Incorrect. Fungi do not perform photosynthesis; the photosynthetic partner produces the food.\n\nB. Incorrect. Lichens are not two flowering plants and do not have ordinary roots like them.\n\nC. Correct. The photosynthetic partner makes food, while fungal structures provide shelter and support access to water and minerals. This is the usual textbook symbiotic relationship.\n\nD. Incorrect. The usual lichen association is a persistent partnership rather than the fungus simply killing and digesting its photosynthetic partner.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://ncert.nic.in/pdf/publication/otherpublications/Teachers_Handbook_for_Class_7_Science.pdf#page=24. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-04"
+    },
+    {
+      "id": "ssc:cgl-t1-m04-g21",
+      "chapterId": "ga-polity",
+      "topicId": "federalism",
+      "objective": "Apply Article252 adoption of Parliamentary State-matter law by additional State",
+      "difficulty": "difficult",
+      "text": "Under Article 252, Parliament has already made a law for two consenting States on a matter otherwise outside its ordinary State-law competence. A different State later wishes to adopt that very law. What procedure does Article 252(1) expressly allow?",
+      "options": [
+        "The different State automatically becomes bound without any action",
+        "The different State may adopt the law by a resolution of its House, or each House if it has two",
+        "The President must impose a national emergency first",
+        "The different State may rewrite the Parliamentary law unilaterally as if it were its own original Act"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "The law initially applies to the consenting States; another State's adoption is not automatic.",
+        "Article 252(1) expressly permits another State to adopt the Parliamentary law by a resolution of its legislative House or, if bicameral, each House.",
+        "The constitutional mechanism is based on State consent and adoption resolutions, not an emergency proclamation.",
+        "Article 252 provides a specific adoption process; clause (2) also restricts State legislatures from amending or repealing an Act so passed."
+      ],
+      "rationale": "A. Incorrect. The law initially applies to the consenting States; another State's adoption is not automatic.\n\nB. Correct. Article 252(1) expressly permits another State to adopt the Parliamentary law by a resolution of its legislative House or, if bicameral, each House.\n\nC. Incorrect. The constitutional mechanism is based on State consent and adoption resolutions, not an emergency proclamation.\n\nD. Incorrect. Article 252 provides a specific adoption process; clause (2) also restricts State legislatures from amending or repealing an Act so passed.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=178 ; https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=179. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-04"
+    },
+    {
+      "id": "ssc:cgl-t1-m04-g22",
+      "chapterId": "ga-history",
+      "topicId": "colonial-constitutional-reforms",
+      "objective": "Distinguish proposed federation membership provisions of Government of India Act 1935",
+      "difficulty": "difficult",
+      "text": "Under the proposed All-India Federation in the Government of India Act, 1935, how did the membership provisions differ between British Indian provinces and princely states?",
+      "options": [
+        "Membership was voluntary for both",
+        "Membership was compulsory for princely states but voluntary for provinces",
+        "Both categories had to join automatically",
+        "Membership was compulsory for British Indian provinces but voluntary for princely states"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "The proposed structure did not make provincial membership voluntary.",
+        "This reverses the provisions described in the Act's federal plan.",
+        "Princely states were given a choice rather than being automatically brought into the proposed federation.",
+        "The plan required British Indian provinces to join; accession by princely states was voluntary. This concerns the proposed federation, not a claim that it was fully implemented."
+      ],
+      "rationale": "A. Incorrect. The proposed structure did not make provincial membership voluntary.\n\nB. Incorrect. This reverses the provisions described in the Act's federal plan.\n\nC. Incorrect. Princely states were given a choice rather than being automatically brought into the proposed federation.\n\nD. Correct. The plan required British Indian provinces to join; accession by princely states was voluntary. This concerns the proposed federation, not a claim that it was fully implemented.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://digital.nios.ac.in/content/213en/Lesson-08.pdf#page=17. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-04"
+    },
+    {
+      "id": "ssc:cgl-t1-m04-g23",
+      "chapterId": "ga-economy",
+      "topicId": "national-income",
+      "objective": "Recover missing imports from GDP expenditure identity",
+      "difficulty": "difficult",
+      "text": "In a hypothetical economy, GDP is 900 units. Household consumption is 480 units, gross investment 150 units, government final consumption 210 units and exports 100 units. These categories are measured consistently for the expenditure method and include imported components where applicable; there is no statistical discrepancy. What is the value of total imports?",
+      "options": [
+        "100 units",
+        "60 units",
+        "40 units",
+        "840 units"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "100 is the export value, not the import value obtained from the identity.",
+        "This would produce GDP of 880 units, not the stated 900.",
+        "GDP=C+I+G+X−M. Thus M=480+150+210+100−900=40 units.",
+        "840 is household consumption plus investment plus government final consumption, before net exports."
+      ],
+      "rationale": "A. Incorrect. 100 is the export value, not the import value obtained from the identity.\n\nB. Incorrect. This would produce GDP of 880 units, not the stated 900.\n\nC. Correct. GDP=C+I+G+X−M. Thus M=480+150+210+100−900=40 units.\n\nD. Incorrect. 840 is household consumption plus investment plus government final consumption, before net exports.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://ncert.nic.in/textbook/pdf/leec102.pdf#page=14. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-04"
+    },
+    {
+      "id": "ssc:cgl-t1-m04-g24",
+      "chapterId": "ga-science",
+      "topicId": "physics-buoyancy",
+      "objective": "Calculate new submerged fraction of floating body when liquid density changes",
+      "difficulty": "difficult",
+      "text": "A rigid object floats in water with three-fifths of its volume submerged. It is transferred to a different liquid whose density is four-fifths that of water. The object again floats freely at rest, without absorbing liquid. What fraction of its volume is submerged now?",
+      "options": [
+        "12/25",
+        "4/5",
+        "3/5",
+        "3/4"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "12/25 multiplies the old fraction by the new liquid's relative density; a less dense liquid must instead displace a larger volume for the same supported weight.",
+        "4/5 is the relative density of the second liquid, not the fraction of this object it submerges.",
+        "The submerged fraction was 3/5 in water, but it changes when liquid density changes.",
+        "For floating equilibrium, the displaced liquid's weight equals the object's weight. The new submerged fraction is (3/5)/(4/5)=3/4."
+      ],
+      "rationale": "A. Incorrect. 12/25 multiplies the old fraction by the new liquid's relative density; a less dense liquid must instead displace a larger volume for the same supported weight.\n\nB. Incorrect. 4/5 is the relative density of the second liquid, not the fraction of this object it submerges.\n\nC. Incorrect. The submerged fraction was 3/5 in water, but it changes when liquid density changes.\n\nD. Correct. For floating equilibrium, the displaced liquid's weight equals the object's weight. The new submerged fraction is (3/5)/(4/5)=3/4.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://ncert.nic.in/textbook/pdf/hecu105.pdf#page=15. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-04"
+    },
+    {
+      "id": "ssc:cgl-t1-m04-g25",
+      "chapterId": "ga-geography",
+      "topicId": "atmospheric-processes",
+      "objective": "Compute temperature of ascending air parcel across prescribed dry and saturated cooling intervals",
+      "difficulty": "difficult",
+      "text": "An idealised rising air parcel begins at 28°C. Assume it cools by exactly 1°C per 100 m during its first 600 m of ascent, and by 0.6°C per 100 m during the next 900 m after saturation. Ignoring every other temperature-changing process, what is its final temperature?",
+      "options": [
+        "13°C",
+        "16.6°C",
+        "19°C",
+        "22.6°C"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "13°C assumes the 1°C per 100 m rate applies to all 1,500 m, instead of changing after 600 m.",
+        "Cooling is 6×1=6°C in the first segment and 9×0.6=5.4°C in the second. Total cooling is 11.4°C, giving 28−11.4=16.6°C.",
+        "19°C assumes the 0.6°C per 100 m rate applies to the entire ascent.",
+        "22.6°C subtracts only the second segment's cooling and misses the first 6°C."
+      ],
+      "rationale": "A. Incorrect. 13°C assumes the 1°C per 100 m rate applies to all 1,500 m, instead of changing after 600 m.\n\nB. Correct. Cooling is 6×1=6°C in the first segment and 9×0.6=5.4°C in the second. Total cooling is 11.4°C, giving 28−11.4=16.6°C.\n\nC. Incorrect. 19°C assumes the 0.6°C per 100 m rate applies to the entire ascent.\n\nD. Incorrect. 22.6°C subtracts only the second segment's cooling and misses the first 6°C.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://ncert.nic.in/textbook/pdf/kegy2gl.pdf#page=1. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-04"
+    }
+  ]
+}
