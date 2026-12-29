@@ -1,0 +1,39 @@
+{
+  "status": "Independently reviewed evidence only, not active. Requires prior held MTS M03 and CGL M09 integrated before this source-index is used.",
+  "activeBase": "2fec1d9063ecf57a01071667a2a5d0196c07021f",
+  "prospectiveBaseline": "MTS M03 reviewed8cdc6f9d7f804073f5dabfd44e6be13a50ae15ce; CGL M09 reviewed f7326d17431fcec448e677621dc4a860afa153db",
+  "officialNotice": "https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21",
+  "officialScope": "2026 CHSL Tier I §13.8 and §13.10, 4×25,15 min each,+2/−0.5",
+  "reviewedCandidateBlobs": {
+    "english": "fd5014fd6713f9e667beff4f4cd7e7b1058c68d4",
+    "reasoning": "d89e6c8237f316fd49c536bb28914c3de10dcadc",
+    "quant": "5ad67afad0ad317a0d277143d3e4797fdd3a6865",
+    "general-awareness": "8dcd50ea85ddbd4ce90c6c8d5135469914da8d7b"
+  },
+  "peerReview": "All four exact independent final PASS; only reviewed=true and source review status promoted. 2010 unique normalized ID/text/objective/rationale, 400 option explanations, 40E/40M/20D, 25 keys per A-D, no new topic. Existing history intact.",
+  "build": {
+    "counts": {
+      "total": 2010,
+      "practice": 240,
+      "mock": 1770,
+      "chapters": 19,
+      "practiceChapters": 19,
+      "mocks": 18
+    },
+    "v1": "d7e1da1b30fd4360e247df75794ae1902bc9a1a1579519281a81e47b201e1147",
+    "v2": "e7f2177c0b2ab4746874283cb7f552ec0b5a561cc5aaaa356b2514adb9584e65",
+    "manifestBytes": 99596,
+    "shards": 91,
+    "prior1910": true,
+    "prior17": true,
+    "priorPublicShards": true,
+    "sourceDigests": {
+      "mocks/chsl-2026-tier1-mock-05/english.json": "beb613dcd584cbf1bad8583cc08b4f5603c18da6f7469165a9b5cecbc7cfb48c",
+      "mocks/chsl-2026-tier1-mock-05/reasoning.json": "48f8f65d03f1228bc9d8d09f6da4e638b067eb5f16ca8a5d39754c2b4c1c2dc0",
+      "mocks/chsl-2026-tier1-mock-05/quant.json": "9e31c1a84bcd7016afee8f0e7c1bf663b7c2274403cda944b6dcd095973b7fb9",
+      "mocks/chsl-2026-tier1-mock-05/general-awareness.json": "343b1c6d91806d6968f682eb448ba08fab047fdc29be1519f7fc05b37ec5e236",
+      "mocks/chsl-2026-tier1-mock-05/manifest.json": "7d77c6baa6cc7e58ad3127f441533d41ae6b36bf6f71d73a2bd2200860153b33",
+      "source-index.json": "a9164ef93c3093c695d3be8808eee323b766246a4101267304cb7aba2bb22055"
+    }
+  }
+}
