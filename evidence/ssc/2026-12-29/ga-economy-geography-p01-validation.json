@@ -93,12 +93,12 @@
     "deflator": "NCERT Introductory Macroeconomics, Ch 2 p29, §2.4 (GDP deflator): https://ncert.nic.in/textbook/pdf/leec102.pdf#page=21",
     "nnp": "NCERT Introductory Macroeconomics, Ch 2 p25, §2.3 (net national product at factor cost): https://ncert.nic.in/textbook/pdf/leec102.pdf#page=17",
     "ist": "NCERT Contemporary India-I, Ch 1 p2 (standard meridian): https://ncert.nic.in/textbook/pdf/iess101.pdf#page=2",
-    "soil": "NCERT Resources and Development, Ch 1 p7 (black and alluvial soils): https://www.ncert.nic.in/textbook/pdf/jess101.pdf#page=7",
+    "soil": "NCERT Resources and Development, Ch 1 printed p7 (black and alluvial soils, clay/basalt and moisture): https://www.ncert.nic.in/textbook/pdf/jess101.pdf#page=7; printed p9 (deep cracks): https://www.ncert.nic.in/textbook/pdf/jess101.pdf#page=9",
     "god": "NCERT Journey of a River, Ch 2 p1 (Godavari source): https://ncert.nic.in/textbook/pdf/eeev102.pdf#page=1",
     "himal": "NCERT Contemporary India-I, Ch 2 p10 (Himalayan duns and Purvachal): https://www.ncert.nic.in/textbook/pdf/iess102.pdf#page=4",
     "plateau": "NCERT Contemporary India-I, Ch 2 p12 (Peninsular Plateau and Ghats): https://www.ncert.nic.in/textbook/pdf/iess102.pdf#page=6",
     "time": "NCERT Practical Work in Geography-I, chapter on latitude, longitude and time (Hindi edition), p28 (4 minutes per degree; east ahead): https://ncert.nic.in/textbook/pdf/khgy303.pdf#page=5",
-    "geol": "NCERT India Physical Environment, Ch 2 p3 (Himalayan and Peninsular landforms/geological contrast): https://ncert.nic.in/textbook/pdf/kegy102.pdf#page=3"
+    "geol": "NCERT India Physical Environment, Ch 2 printed pp8–9 (PDF pp2–3, Himalayan and Peninsular landforms, geological contrast and northern plain): https://ncert.nic.in/textbook/pdf/kegy102.pdf#page=2; https://ncert.nic.in/textbook/pdf/kegy102.pdf#page=3"
   },
   "semanticReview": "Author checked all current and M05 GA learning objectives and nearest lexical matches. Adjacent concepts retained only where the target skill differs, e.g. prior GNP from foreign income vs NNP at factor cost; Narmada mouth vs Godavari headwater; prior elapsed time across midnight vs longitude-derived local solar time. Independent reviewer still required."
 }
