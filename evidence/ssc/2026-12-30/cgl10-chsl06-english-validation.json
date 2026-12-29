@@ -1,0 +1,27 @@
+{
+  "status": "author-verified; independent review pending",
+  "activePlusApprovedBaseline": {
+    "commit": "e8132876b09b2f53d724438f9fcdae1ad28b7bd9",
+    "questions": 2010
+  },
+  "activeMainAtCheck": "0b7c6313fb100b13de57f1b5ebd8619338ec6d4c",
+  "candidateQuestionCount": 50,
+  "allFourRationales": 200,
+  "normalizedCollisionCount": {
+    "ids": 0,
+    "stems": 0,
+    "objectives": 0
+  },
+  "difficultyEach": {
+    "easy": 10,
+    "medium": 10,
+    "difficult": 5
+  },
+  "keys": {
+    "cgl": "BDACDBCADCBACDABDCABDACBD",
+    "chsl": "ACDDBACBDCADBCBDACDBCABDA"
+  },
+  "semanticReview": "All earlier 490 English learning objectives inspected and both new sections compared. Distinct vocabulary, grammar and comprehension objectives. Shared exam skills do not repeat exact target objectives; new passages original. Lexical spelling words are different; no copied source questions.",
+  "provenance": "Original syllabus-aligned practice, not PYQ. Official notices referenced solely for scope; independent peer review required; no public catalog integration.",
+  "remaining": "Compare exact concurrent CGL10/CHSL06 Q/R/GA candidate packets once staged; independent peer content review, then lead-controlled promotion."
+}
