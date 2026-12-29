@@ -386,24 +386,24 @@
   {
     "id": "ssc:chsl-t1-m02-q13",
     "chapterId": "quant-algebra",
-    "topicId": "coordinates",
-    "objective": "Find a segment midpoint by taking the mean of each coordinate",
+    "topicId": "linear-graphs",
+    "objective": "Read an intermediate ordinate on a straight-line graph from its two axis intercepts",
     "difficulty": "medium",
-    "text": "What is the midpoint of points (−3,5) and (7,−1)?",
+    "text": "A straight-line graph passes through (0,8) and (4,0). What is its y-coordinate when x=3?",
     "options": [
-      "(4,4)",
-      "(5,3)",
-      "(−2,2)",
-      "(2,2)"
+      "6",
+      "3",
+      "0",
+      "2"
     ],
     "answer": 3,
     "optionRationales": [
-      "These are the coordinate sums, not their means.",
-      "This uses halves of the coordinate differences instead of sums.",
-      "The x-coordinate is positive because −3+7=4.",
-      "Midpoint=((x₁+x₂)/2,(y₁+y₂)/2). x=(−3+7)/2=4/2=2; y=(5−1)/2=4/2=2."
+      "This is the magnitude of the decrease from y=8; subtract it from the intercept.",
+      "This repeats the x-coordinate instead of finding the y-coordinate.",
+      "The graph reaches y=0 only at x=4, not x=3.",
+      "For every increase of 4 in x, y decreases by 8, so the rate of change is (0−8)/(4−0)=−2. Start at y=8 when x=0. At x=3, change in y=−2×3=−6. Therefore y=8−6=2. Equivalently, the linear equation is y=8−2x."
     ],
-    "rationale": "A. Incorrect. These are the coordinate sums, not their means.\n\nB. Incorrect. This uses halves of the coordinate differences instead of sums.\n\nC. Incorrect. The x-coordinate is positive because −3+7=4.\n\nD. Correct. Midpoint=((x₁+x₂)/2,(y₁+y₂)/2). x=(−3+7)/2=4/2=2; y=(5−1)/2=4/2=2.",
+    "rationale": "A. Incorrect. This is the magnitude of the decrease from y=8; subtract it from the intercept.\n\nB. Incorrect. This repeats the x-coordinate instead of finding the y-coordinate.\n\nC. Incorrect. The graph reaches y=0 only at x=4, not x=3.\n\nD. Correct. For every increase of 4 in x, y decreases by 8, so the rate of change is (0−8)/(4−0)=−2. Start at y=8 when x=0. At x=3, change in y=−2×3=−6. Therefore y=8−6=2. Equivalently, the linear equation is y=8−2x.",
     "reviewed": false,
     "source": {
       "kind": "original",

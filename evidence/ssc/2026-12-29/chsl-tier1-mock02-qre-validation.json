@@ -20,7 +20,8 @@
     "Irregular shuffled keys with no run of 3 identical positions or repeated obvious cycle",
     "Zero exact normalized ID/stem/objective collisions against 940 active + M07 English25 and intra75",
     "Manual same-topic objective comparison and concurrent author topic coordination; full independent cross-candidate semantic audit pending",
-    "No active catalog/website production changes"
+    "No active catalog/website production changes",
+    "Initial independent reviewer requested replacing Q13 coordinate midpoint with explicitly listed CHSL linear graph topic; same medium difficulty and D answer position. E01 rationale uses gender-neutral traveller. Both corrections pending final independent readback."
   ],
   "requiredAdditiveTopics": [
     {
@@ -78,5 +79,6 @@
         "D": 6
       }
     }
-  ]
+  ],
+  "correctionNote": "R05 direct diagonal position retained by agreement; concurrent CGL M07 author is replacing near objective in its own branch."
 }
