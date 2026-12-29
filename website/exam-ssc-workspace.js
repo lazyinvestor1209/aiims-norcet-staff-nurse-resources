@@ -192,7 +192,18 @@
      for(const t of chapter.topics){const count=topicCountFor(chapter,t);if(count)addTopic(t.name,count,{chapter:chapter.id,topic:t.id},topic===t.id)}
      chooser.append(summary,topics);host.append(chooser);const reader=n('div');reader.id='ssc-question-reader';host.append(reader);mountVerified(reader,()=>row.loader.practice(row.catalog,chapter.id),data=>root.SarkariPeSSCReader.mountPractice(reader,data,chapter.id,topic));return host
     }
-    const grid=n('div','','chapter-grid exam-family-grid');for(const c of row.catalog.chapters){const count=chapterCountFor(c);if(count)grid.append(card(c.name,c.subject+' · '+count+' reviewed practice questions',E.href('ssc','library',{chapter:c.id}),'library'))}host.append(grid);return host
+    // Reuse the Nursing library's study-area panels and chapter cards.
+    // Only published, nonempty SSC chapters are listed; their links are unchanged.
+    host.className='cards ssc-chapter-deck';
+    const names={quant:'Quantitative Aptitude',reasoning:'General Intelligence & Reasoning','general-awareness':'General Awareness',english:'English'};
+    const groups=new Map();
+    for(const c of row.catalog.chapters){const count=chapterCountFor(c);if(!count)continue;if(!groups.has(c.subject))groups.set(c.subject,[]);groups.get(c.subject).push({chapter:c,count})}
+    for(const [subject,chapters] of groups){
+     const area=n('details','','study-area-panel');area.open=true;const summary=n('summary');summary.append(n('span',names[subject]||subject),n('span',chapters.length+' '+(chapters.length===1?'chapter':'chapters'),'group-count'));
+     const grid=n('div','','chapter-grid ssc-library-grid');for(const {chapter:c,count} of chapters){const item=card(c.name,count+' reviewed practice questions',E.href('ssc','library',{chapter:c.id}),'library');item.classList.remove('exam-family-card');grid.append(item)}
+     area.append(summary,grid);host.append(area)
+    }
+    return host
    }
    host.append(manifestList(row,kind));
    if(sourceEmpty)host.append(tracks());
@@ -209,7 +220,17 @@
    surface.id='home';
    surface.append(hero(),daily(),sectionPanel('My performance',performance()),sectionPanel('Recent study',history('resume',{preview:true})),sectionPanel('Bookmarked questions',history('saved',{preview:true}),{open:false}),sectionPanel('Your workspace',workspaceCards(),{open:false}));
   }else if(view==='library'){
-   surface.append(heading('Chapters','Browse SSC study topics and practice resources.',false),sectionPanel('Library overview',resources(),{open:!row.catalog?.chapters?.some(c=>c.id===new URLSearchParams(location.search).get('chapter'))}),sectionPanel('SSC chapter library',catalog('chapters')));
+   const selectedChapter=row.catalog?.chapters?.some(c=>c.id===new URLSearchParams(location.search).get('chapter'));
+   surface.classList.add('ssc-library-view');
+   const head=heading('Chapters','Browse SSC study topics and practice resources.',false);head.classList.add('ssc-library-heading');
+   const overview=sectionPanel('Library overview',resources(),{open:!selectedChapter});
+   if(!selectedChapter){
+    // Apply the shared #library skin to the chapter deck, not the practice reader.
+    surface.id='library';surface.classList.add('library','compact-library');
+    overview.id='library-overview';overview.classList.add('library-overview');
+    const chapters=catalog('chapters');chapters.id='chapters';
+    const deckHeading=n('div','','section-heading');deckHeading.append(n('h2','SSC chapter library','library-deck-title'));surface.append(head,overview,deckHeading,chapters);
+   }else surface.append(head,overview,sectionPanel('SSC chapter library',catalog('chapters')));
   }else if(view==='mocks'&&route&&!route.invalid){
    if(route.mockId){const reader=n('div');reader.id='ssc-mock-reader';surface.append(reader);const back=route.seriesMocks.length?E.href('ssc','mocks',{series:route.series}):href('mocks');const options={seriesId:route.series,seriesHref:back,attemptId:route.attemptId};if(route.attemptId)root.SarkariPeSSCReader.mountMock(reader,null,route.mockId,storage,options);else mountVerified(reader,()=>row.loader.mock(row.catalog,route.mockId),data=>root.SarkariPeSSCReader.mountMock(reader,data,route.mockId,storage,options))}
    else surface.append(mockSeries());
