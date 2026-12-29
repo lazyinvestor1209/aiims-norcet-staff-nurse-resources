@@ -1,0 +1,495 @@
+{
+  "schema": 1,
+  "scope": "Evidence-only reviewed M06 candidate. Not active until separately integrated and CI/preview released. All 100 new questions peer-reviewed, no actual PYQ claim.",
+  "mockId": "cgl-2026-tier1-mock-06",
+  "baseForAssembly": "Exact #889 M05 candidate ccf8560dfa9f3e710c0e1d1befc6b0c9cc3564aa (720), with GA20 candidate used for dedup only",
+  "reviewEvidence": {
+    "quantAndReasoning": {
+      "commit": "7742bb25ad02e01995ab72f677577546568d4aea",
+      "quantBlob": "037b83e3ba089408fc43a665c033655f6b05cf61",
+      "reasoningBlob": "7ee119e1185988e86237dbe717511cb842f6c1f7",
+      "review": "Independent manual_gate final PASS on exact corrected Q/R; 50 keys and 200 rationales."
+    },
+    "english": {
+      "commit": "be41b02069247e1ffde4ca1d9b6e07078ae26386",
+      "blob": "4bdeb890a402e0779d59db0603dc41a8917939f0",
+      "review": "Independent section reviewer PASS after e07 precise objective correction; 25 keys and 100 rationales."
+    },
+    "generalAwareness": {
+      "commit": "54e96a899a31b99152d770e42cf5bc9169603f35",
+      "blob": "5be851a604014085ba567616c5fd16441b6d8a54",
+      "review": "Independent section reviewer PASS after objective and primary source locator corrections, 25 keys and 100 rationales. Explicit topic extensions independently checked."
+    }
+  },
+  "contentIdentity": "All 100 original keys, difficulty, text, options, topic IDs, objectives and rationales exactly preserved from final reviewed evidence. Only reviewed status and honest review suffix in source.reference updated.",
+  "officialBlueprint": "SSC CGL Tier I 2026 Notice §13.10, four sections of 25 questions, 15 minutes each, 60 minutes total, +2/-0.5. https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Difficulty distribution 40/40/20 is internal, not actual SSC prior paper measurement.",
+  "stats": {
+    "count": 100,
+    "difficulty": [
+      40,
+      40,
+      20
+    ],
+    "keys": [
+      25,
+      25,
+      25,
+      25
+    ],
+    "sections": {
+      "reasoning": {
+        "count": 25,
+        "difficulty": [
+          10,
+          10,
+          5
+        ],
+        "keys": [
+          7,
+          6,
+          6,
+          6
+        ]
+      },
+      "general-awareness": {
+        "count": 25,
+        "difficulty": [
+          10,
+          10,
+          5
+        ],
+        "keys": [
+          6,
+          6,
+          6,
+          7
+        ]
+      },
+      "quant": {
+        "count": 25,
+        "difficulty": [
+          10,
+          10,
+          5
+        ],
+        "keys": [
+          6,
+          6,
+          7,
+          6
+        ]
+      },
+      "english": {
+        "count": 25,
+        "difficulty": [
+          10,
+          10,
+          5
+        ],
+        "keys": [
+          6,
+          7,
+          6,
+          6
+        ]
+      }
+    },
+    "compareCount": 740,
+    "collisions": {
+      "id": [],
+      "text": [],
+      "objective": [],
+      "rationale": []
+    },
+    "validOptions": true
+  },
+  "topicTaxonomy": {
+    "newChapterTopicPairs": [
+      {
+        "chapterId": "ga-history",
+        "id": "modern-india",
+        "name": "Modern India",
+        "questionIds": [
+          "ssc:cgl-t1-m06-g01",
+          "ssc:cgl-t1-m06-g24"
+        ],
+        "overlapNote": "Existing national-movement is narrower; consider mapping at integration if avoiding parallel topic labels."
+      },
+      {
+        "chapterId": "ga-polity",
+        "id": "rights",
+        "name": "Constitutional Rights and Remedies",
+        "questionIds": [
+          "ssc:cgl-t1-m06-g03"
+        ],
+        "overlapNote": "Existing fundamental-rights is closely related; preserve approved exact topicId in evidence, consider mapping at integration."
+      },
+      {
+        "chapterId": "ga-science",
+        "id": "plant-physiology",
+        "name": "Plant Physiology",
+        "questionIds": [
+          "ssc:cgl-t1-m06-g04",
+          "ssc:cgl-t1-m06-g11"
+        ]
+      },
+      {
+        "chapterId": "ga-science",
+        "id": "human-physiology",
+        "name": "Human Physiology",
+        "questionIds": [
+          "ssc:cgl-t1-m06-g05"
+        ]
+      },
+      {
+        "chapterId": "ga-culture",
+        "id": "architecture",
+        "name": "Historic Architecture",
+        "questionIds": [
+          "ssc:cgl-t1-m06-g06",
+          "ssc:cgl-t1-m06-g10",
+          "ssc:cgl-t1-m06-g13"
+        ]
+      },
+      {
+        "chapterId": "ga-geography",
+        "id": "river-systems",
+        "name": "Indian River Systems",
+        "questionIds": [
+          "ssc:cgl-t1-m06-g07"
+        ]
+      },
+      {
+        "chapterId": "ga-economy",
+        "id": "market-structure",
+        "name": "Market Structures",
+        "questionIds": [
+          "ssc:cgl-t1-m06-g08"
+        ]
+      },
+      {
+        "chapterId": "ga-economy",
+        "id": "banking",
+        "name": "Banking Operations",
+        "questionIds": [
+          "ssc:cgl-t1-m06-g14"
+        ],
+        "overlapNote": "Existing monetary-operations encompasses repo; author-proposed ID is preserved here."
+      },
+      {
+        "chapterId": "ga-geography",
+        "id": "physiography",
+        "name": "Indian Physiography",
+        "questionIds": [
+          "ssc:cgl-t1-m06-g15"
+        ],
+        "overlapNote": "Existing northern-plains relates to doabs; mapping is possible at integration."
+      },
+      {
+        "chapterId": "ga-polity",
+        "id": "legislature",
+        "name": "Legislative Procedures",
+        "questionIds": [
+          "ssc:cgl-t1-m06-g16",
+          "ssc:cgl-t1-m06-g21"
+        ],
+        "overlapNote": "Existing legislative-procedure is equivalent for these two items; preserve exact reviewed candidate pending integration decision."
+      },
+      {
+        "chapterId": "ga-science",
+        "id": "genetics",
+        "name": "Mendelian Genetics",
+        "questionIds": [
+          "ssc:cgl-t1-m06-g17"
+        ]
+      },
+      {
+        "chapterId": "ga-science",
+        "id": "electricity",
+        "name": "Electrical Circuits and Heating",
+        "questionIds": [
+          "ssc:cgl-t1-m06-g19",
+          "ssc:cgl-t1-m06-g23"
+        ],
+        "overlapNote": "Existing physics-electricity is closely equivalent; consider mapping not duplicating categories at integration."
+      },
+      {
+        "chapterId": "ga-economy",
+        "id": "demand",
+        "name": "Demand and Elasticity",
+        "questionIds": [
+          "ssc:cgl-t1-m06-g20"
+        ]
+      },
+      {
+        "chapterId": "ga-economy",
+        "id": "macroeconomics",
+        "name": "Macroeconomic Equilibrium",
+        "questionIds": [
+          "ssc:cgl-t1-m06-g22"
+        ]
+      },
+      {
+        "chapterId": "ga-science",
+        "id": "ecology",
+        "name": "Ecology and Energy Flow",
+        "questionIds": [
+          "ssc:cgl-t1-m06-g25"
+        ]
+      }
+    ],
+    "existingTopicQuestionIds": {
+      "reasoning-logical|semantic-analogy": [
+        "ssc:cgl-t1-m06-r01"
+      ],
+      "reasoning-logical|spatial-orientation": [
+        "ssc:cgl-t1-m06-r02"
+      ],
+      "reasoning-logical|classification": [
+        "ssc:cgl-t1-m06-r03"
+      ],
+      "reasoning-logical|number-analogy": [
+        "ssc:cgl-t1-m06-r04"
+      ],
+      "reasoning-logical|arrangement": [
+        "ssc:cgl-t1-m06-r05",
+        "ssc:cgl-t1-m06-r12",
+        "ssc:cgl-t1-m06-r17",
+        "ssc:cgl-t1-m06-r21",
+        "ssc:cgl-t1-m06-r24"
+      ],
+      "reasoning-logical|calendar": [
+        "ssc:cgl-t1-m06-r06"
+      ],
+      "reasoning-logical|coding": [
+        "ssc:cgl-t1-m06-r07",
+        "ssc:cgl-t1-m06-r19"
+      ],
+      "reasoning-logical|figural-completion": [
+        "ssc:cgl-t1-m06-r08"
+      ],
+      "reasoning-logical|blood-relations": [
+        "ssc:cgl-t1-m06-r09"
+      ],
+      "reasoning-logical|statement-inference": [
+        "ssc:cgl-t1-m06-r10"
+      ],
+      "reasoning-logical|syllogism": [
+        "ssc:cgl-t1-m06-r11"
+      ],
+      "reasoning-logical|space-visualization": [
+        "ssc:cgl-t1-m06-r13"
+      ],
+      "reasoning-logical|venn": [
+        "ssc:cgl-t1-m06-r14"
+      ],
+      "reasoning-logical|clock-reasoning": [
+        "ssc:cgl-t1-m06-r15"
+      ],
+      "reasoning-logical|number-series": [
+        "ssc:cgl-t1-m06-r16"
+      ],
+      "reasoning-logical|decision-making": [
+        "ssc:cgl-t1-m06-r18"
+      ],
+      "reasoning-logical|problem-solving": [
+        "ssc:cgl-t1-m06-r20",
+        "ssc:cgl-t1-m06-r22",
+        "ssc:cgl-t1-m06-r25"
+      ],
+      "reasoning-logical|data-sufficiency": [
+        "ssc:cgl-t1-m06-r23"
+      ],
+      "ga-history|medieval-india": [
+        "ssc:cgl-t1-m06-g02",
+        "ssc:cgl-t1-m06-g12",
+        "ssc:cgl-t1-m06-g18"
+      ],
+      "ga-polity|constitutional-offices": [
+        "ssc:cgl-t1-m06-g09"
+      ],
+      "quant-number-system|divisibility": [
+        "ssc:cgl-t1-m06-q01"
+      ],
+      "quant-arithmetic|percentages": [
+        "ssc:cgl-t1-m06-q02"
+      ],
+      "quant-arithmetic|averages": [
+        "ssc:cgl-t1-m06-q03"
+      ],
+      "quant-algebra|integer-exponents": [
+        "ssc:cgl-t1-m06-q04"
+      ],
+      "quant-geometry|triangle-properties": [
+        "ssc:cgl-t1-m06-q05"
+      ],
+      "quant-trigonometry|standard-identities": [
+        "ssc:cgl-t1-m06-q06"
+      ],
+      "quant-mensuration|volume-units": [
+        "ssc:cgl-t1-m06-q07"
+      ],
+      "quant-number-system|factors": [
+        "ssc:cgl-t1-m06-q08"
+      ],
+      "quant-data-interpretation|bar-diagrams": [
+        "ssc:cgl-t1-m06-q09"
+      ],
+      "quant-geometry|circle-chords": [
+        "ssc:cgl-t1-m06-q10",
+        "ssc:cgl-t1-m06-q22"
+      ],
+      "quant-arithmetic|compound-interest": [
+        "ssc:cgl-t1-m06-q11"
+      ],
+      "quant-arithmetic|time-work": [
+        "ssc:cgl-t1-m06-q12"
+      ],
+      "quant-algebra|factorisation": [
+        "ssc:cgl-t1-m06-q13"
+      ],
+      "quant-geometry|similar-triangles": [
+        "ssc:cgl-t1-m06-q14"
+      ],
+      "quant-mensuration|spheres": [
+        "ssc:cgl-t1-m06-q15"
+      ],
+      "quant-trigonometry|heights-distances": [
+        "ssc:cgl-t1-m06-q16"
+      ],
+      "quant-number-system|remainders": [
+        "ssc:cgl-t1-m06-q17",
+        "ssc:cgl-t1-m06-q24"
+      ],
+      "quant-arithmetic|mixture-alligation": [
+        "ssc:cgl-t1-m06-q18"
+      ],
+      "quant-data-interpretation|histograms": [
+        "ssc:cgl-t1-m06-q19"
+      ],
+      "quant-algebra|algebraic-identities": [
+        "ssc:cgl-t1-m06-q20"
+      ],
+      "quant-arithmetic|partnership": [
+        "ssc:cgl-t1-m06-q21"
+      ],
+      "quant-mensuration|composite-surfaces": [
+        "ssc:cgl-t1-m06-q23"
+      ],
+      "quant-data-interpretation|pie-charts": [
+        "ssc:cgl-t1-m06-q25"
+      ],
+      "english-vocabulary|synonyms": [
+        "ssc:cgl-t1-m06-e01",
+        "ssc:cgl-t1-m06-e21",
+        "ssc:cgl-t1-m06-e25"
+      ],
+      "english-vocabulary|antonyms": [
+        "ssc:cgl-t1-m06-e02"
+      ],
+      "english-vocabulary|spelling": [
+        "ssc:cgl-t1-m06-e03"
+      ],
+      "english-vocabulary|idioms": [
+        "ssc:cgl-t1-m06-e04"
+      ],
+      "english-vocabulary|one-word-substitution": [
+        "ssc:cgl-t1-m06-e05"
+      ],
+      "english-vocabulary|phrasal-verbs": [
+        "ssc:cgl-t1-m06-e06"
+      ],
+      "english-grammar|articles": [
+        "ssc:cgl-t1-m06-e07"
+      ],
+      "english-grammar|pronouns": [
+        "ssc:cgl-t1-m06-e08"
+      ],
+      "english-grammar|prepositions": [
+        "ssc:cgl-t1-m06-e09"
+      ],
+      "english-grammar|subject-verb-agreement": [
+        "ssc:cgl-t1-m06-e10"
+      ],
+      "english-grammar|voice": [
+        "ssc:cgl-t1-m06-e11"
+      ],
+      "english-grammar|reported-speech": [
+        "ssc:cgl-t1-m06-e12"
+      ],
+      "english-grammar|conjunctions": [
+        "ssc:cgl-t1-m06-e13"
+      ],
+      "english-grammar|quantifiers": [
+        "ssc:cgl-t1-m06-e14"
+      ],
+      "english-grammar|sentence-improvement": [
+        "ssc:cgl-t1-m06-e15",
+        "ssc:cgl-t1-m06-e23"
+      ],
+      "english-comprehension|sentence-order": [
+        "ssc:cgl-t1-m06-e16"
+      ],
+      "english-vocabulary|confusable-words": [
+        "ssc:cgl-t1-m06-e17"
+      ],
+      "english-grammar|verb-patterns": [
+        "ssc:cgl-t1-m06-e18"
+      ],
+      "english-comprehension|reading-comprehension": [
+        "ssc:cgl-t1-m06-e19"
+      ],
+      "english-comprehension|cloze-test": [
+        "ssc:cgl-t1-m06-e20"
+      ],
+      "english-grammar|conditionals": [
+        "ssc:cgl-t1-m06-e22"
+      ],
+      "english-comprehension|interpretation": [
+        "ssc:cgl-t1-m06-e24"
+      ]
+    },
+    "notes": "15 explicit author-proposed topic pairs covering 21 GA rows; potential synonymous taxonomies noted. Candidate preserves reviewed IDs exactly. Integrator should choose whether to map similar aliases via a separately-reviewed metadata-only revision; current prospective composer adds all 15 explicitly."
+  },
+  "prospectiveBuild": {
+    "oldV1": "ace1fac4c3e3c2fc2fb238bde9d54da9b2ee140b25601abec839c20664a7a565",
+    "newV1": "c9aaf4d9b5009806a38df12bb318caa2f4612e5ceb6ac2c28a709242ad41f88d",
+    "newV2": "99150b37f3debd486b61df63961a4d57db548e123a45d8c2129987d8fd0ef2f9",
+    "manifestBytes": 54878,
+    "shards": 43,
+    "prior720Exact": true,
+    "priorFiveManifestsExact": true,
+    "priorFivePublicMockShardsExact": true,
+    "counts": {
+      "total": 820,
+      "practice": 220,
+      "mock": 600,
+      "chapters": 19,
+      "practiceChapters": 19,
+      "mocks": 6
+    },
+    "sourceDigests": [
+      {
+        "path": "mocks/cgl-2026-tier1-mock-06/reasoning.json",
+        "sha256": "ae3d480f814ee3406dc53810572dae7bef564386c012c79c7daa47f39fdc2652"
+      },
+      {
+        "path": "mocks/cgl-2026-tier1-mock-06/general-awareness.json",
+        "sha256": "68a1699458db1f48b8c8b207e7653a54f339f48eb6182173306d50948da8b4ce"
+      },
+      {
+        "path": "mocks/cgl-2026-tier1-mock-06/quant.json",
+        "sha256": "23f349bbbb527c02610e01a4fd412b74999b97e4bed59fe672f338e590e9d786"
+      },
+      {
+        "path": "mocks/cgl-2026-tier1-mock-06/english.json",
+        "sha256": "a21b7663c4e75ed2f0b3e46e3bd196e547b84442b3d22646a22ae20f03fb6624"
+      },
+      {
+        "path": "mocks/cgl-2026-tier1-mock-06/manifest.json",
+        "sha256": "36da688401ed65c91995597e5b4435bba2c5aac732064bbc8b25d2459eb97823"
+      }
+    ]
+  },
+  "validation": "Real checked-in v1 and v2 compose implementations executed in memory. Source SHA checks valid, 820 prospective total, prior 720 questions + five mock manifests + public mock shards exact. No actual public deployment or live release."
+}
