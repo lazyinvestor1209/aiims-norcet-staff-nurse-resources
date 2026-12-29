@@ -2919,7 +2919,7 @@ def verify_centered_route_data_gate(browser):
     cases = [
         ("?exam=nursing", "metrics", "#daily-study .daily-progress-label"),
         ("?exam=nursing&library=1", "metrics", "#chapters .chapter"),
-        ("?exam=nursing&progress=1", "metrics", "#progress-filter"),
+        ("?exam=nursing&progress=1", "metrics", "#progress-filter-toggle"),
         ("?exam=nursing&metrics=1", "metrics", "#metrics-totals"),
         ("?exam=nursing&resume=1", "metrics", "#resume-page"),
         ("master-series.html", "metrics", "#catalog .series-overview"),
@@ -2970,6 +2970,10 @@ def verify_centered_route_data_gate(browser):
                 page.evaluate("window.__releaseRouteData()")
                 expect(page.locator("#workspace-startup")).to_have_count(0,timeout=30000)
                 expect(page.locator(ready).first).to_be_visible(timeout=30000)
+                if ready=="#progress-filter-toggle":
+                    expect(page.locator("#progress-filter")).to_be_enabled()
+                    expect(page.locator("#progress-list")).to_have_attribute("aria-busy","false")
+                    expect(page.locator(".completion-chapter").first).to_be_visible()
                 if kind=="metrics":
                     assert page.evaluate("window.__routeDataRequests")==1, route
                 if kind=="shard":
