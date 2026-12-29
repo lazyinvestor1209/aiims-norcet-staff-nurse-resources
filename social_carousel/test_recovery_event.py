@@ -57,3 +57,44 @@ class TestRecoveryEvent(unittest.TestCase):
         for now in [dt.datetime(2026,12,28,13,22,tzinfo=TZ),dt.datetime(2026,12,28,14,31,tzinfo=TZ),dt.datetime(2026,12,29,13,10,tzinfo=TZ),dt.datetime(2026,12,28,13,8,tzinfo=TZ)]:
             with self.assertRaises(ValueError):
                 validate(self.payload,now,self.env)
+
+    def manual_payload(self, now):
+        data=copy.deepcopy(self.payload)
+        data["comment"]["body"]="manual-carousel 2026-12-29"
+        stamp=(now-dt.timedelta(minutes=1)).astimezone(dt.timezone.utc).isoformat()
+        data["comment"]["created_at"]=data["comment"]["updated_at"]=stamp
+        return data
+
+    def test_one_time_manual_windows(self):
+        for hour,minute in [(7,25),(8,0),(9,30)]:
+            now=dt.datetime(2026,12,29,hour,minute,tzinfo=TZ)
+            self.assertEqual(validate(self.manual_payload(now),now,self.env),("manual_once",13))
+        for now in (dt.datetime(2026,12,29,7,24,tzinfo=TZ),
+                    dt.datetime(2026,12,29,9,31,tzinfo=TZ),
+                    dt.datetime(2026,12,28,8,0,tzinfo=TZ),
+                    dt.datetime(2026,12,30,8,0,tzinfo=TZ)):
+            with self.subTest(now=now), self.assertRaises(ValueError):
+                validate(self.manual_payload(now),now,self.env)
+
+    def test_manual_exact_owner_comment_and_freshness(self):
+        now=dt.datetime(2026,12,29,8,0,tzinfo=TZ)
+        for path,key,value in [
+            (("comment",),"body","manual-carousel 2026-12-30"),
+            (("comment",),"body","manual-carousel 2026-12-29\n"),
+            (("comment",),"updated_at","2026-12-29T02:20:00Z"),
+            (("comment","user"),"id",1),
+            (("sender",),"id",1),
+            (("issue",),"number",820),
+            (("issue",),"locked",False),
+        ]:
+            data=self.manual_payload(now)
+            node=data
+            for name in path: node=node[name]
+            node[key]=value
+            with self.subTest(path=path,key=key), self.assertRaises(ValueError):
+                validate(data,now,self.env)
+        stale=self.manual_payload(now)
+        stamp=(now-dt.timedelta(minutes=11)).astimezone(dt.timezone.utc).isoformat()
+        stale["comment"]["created_at"]=stale["comment"]["updated_at"]=stamp
+        with self.assertRaises(ValueError): validate(stale,now,self.env)
+        with self.assertRaises(ValueError): validate(self.manual_payload(now),now,dict(self.env,GITHUB_RUN_ATTEMPT="2"))
