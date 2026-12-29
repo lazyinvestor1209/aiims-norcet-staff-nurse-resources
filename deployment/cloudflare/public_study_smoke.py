@@ -1,5 +1,8 @@
 """Inspect native public study pages in the packaged candidate (no deployment)."""
 from functools import partial
+import gzip
+import io
+import json
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from threading import Thread
@@ -15,6 +18,27 @@ class QuietHandler(SimpleHTTPRequestHandler):
     def log_message(self, *args):
         pass
 
+    def send_head(self):
+        # Model compressed delivery separately from the original worst-case
+        # uncompressed fixture. Production Cloudflare negotiates br;
+        # gzip is a reproducible local compression proxy.
+        path = Path(self.translate_path(self.path))
+        if path.is_dir():
+            path = path / "index.html"
+        if (self.headers.get("X-SarkariPe-Lab-Encoding") == "gzip"
+                and "gzip" in self.headers.get("Accept-Encoding", "")
+                and path.is_file()
+                and path.suffix.lower() in (".html", ".css", ".js", ".json", ".svg", ".xml", ".md", ".txt")):
+            body = gzip.compress(path.read_bytes(), compresslevel=6, mtime=0)
+            self.send_response(200)
+            self.send_header("Content-Type", self.guess_type(str(path)))
+            self.send_header("Content-Encoding", "gzip")
+            self.send_header("Vary", "Accept-Encoding")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            return io.BytesIO(body)
+        return super().send_head()
+
 
 def check_page(page, width, route, canonical):
     response = page.goto(route, wait_until="domcontentloaded")
@@ -22,6 +46,8 @@ def check_page(page, width, route, canonical):
     assert page.locator("h1").count() == 1, route
     assert page.locator("link[rel=canonical]").get_attribute("href") == canonical, route
     assert page.locator("meta[name=robots][content*=noindex]").count() == 0, route
+    assert page.locator('footer a[href="/disclaimer"]').count() == 1, route
+    assert "Verify exam details on official government websites." in page.locator("footer").inner_text(), route
     dims = page.evaluate("""() => ({
       actual: document.documentElement.clientWidth,
       width: document.documentElement.scrollWidth,
@@ -56,6 +82,74 @@ def check_page(page, width, route, canonical):
             assert card.evaluate("(el)=>getComputedStyle(el).transform") != "none", route
 
 
+def check_mobile_lab(browser, base):
+    # Cold mobile lab observations, not Google field Core Web Vitals or a
+    # claim about actual 4G connections. Capture measured values from Chromium.
+    routes = (
+        ("/nursing/nursing-foundations/", ORIGIN + "/nursing/nursing-foundations/"),
+        ("/ssc/", ORIGIN + "/ssc/"),
+        ("/index.html?exam=nursing", ORIGIN + "/?exam=nursing"),
+        ("/exams.html?exam=all", ORIGIN + "/exams?exam=all"),
+    )
+    # Retain raw baseline and measure compressed delivery separately.
+    for encoding, (target, canonical) in (
+        [("identity", route) for route in routes[2:]]
+        + [("gzip", route) for route in routes]
+    ):
+        context = browser.new_context(viewport={"width":360, "height":800}, is_mobile=True, has_touch=True,
+                                      extra_http_headers={"X-SarkariPe-Lab-Encoding":encoding})
+        context.route("**/*", lambda route: route.continue_() if route.request.url.startswith(base) else route.abort())
+        page = context.new_page()
+        errors = []
+        page.on("pageerror", lambda error: errors.append(str(error)))
+        console_errors = []
+        page.on("console", lambda message: console_errors.append(
+            {"text":message.text,"url":message.location.get("url","")}) if message.type == "error" else None)
+        page.add_init_script("""(() => {
+          window.__lab = {cls:0,lcp:null,element:null};
+          new PerformanceObserver(list => {
+            for (const e of list.getEntries()) if (!e.hadRecentInput) window.__lab.cls += e.value;
+          }).observe({type:'layout-shift',buffered:true});
+          new PerformanceObserver(list => {
+            for (const e of list.getEntries()) {
+              window.__lab.lcp = e.startTime;
+              window.__lab.element = e.element ? {tag:e.element.tagName,id:e.element.id,classes:e.element.className?.toString().slice(0,150)} : null;
+            }
+          }).observe({type:'largest-contentful-paint',buffered:true});
+        })()""")
+        cdp = context.new_cdp_session(page)
+        cdp.send("Network.enable")
+        cdp.send("Network.setCacheDisabled", {"cacheDisabled":True})
+        cdp.send("Network.emulateNetworkConditions", {"offline":False,"latency":150,
+            "downloadThroughput":200000,"uploadThroughput":93750,"connectionType":"cellular4g"})
+        response = page.goto(base+target, wait_until="load", timeout=90000)
+        assert response and response.status == 200, target
+        page.wait_for_function("!document.documentElement.dataset.workspaceBoot && document.querySelector('main')", timeout=30000)
+        page.locator("h1:visible").first.wait_for(state="visible", timeout=30000)
+        assert page.locator("h1:visible").count() == 1, target
+        assert page.locator("link[rel=canonical]").count() == 1, target
+        assert page.locator("link[rel=canonical]").get_attribute("href") == canonical, target
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"), target
+        page.wait_for_timeout(1000)
+        measured = page.evaluate("""() => {
+          const nav=performance.getEntriesByType('navigation')[0];
+          const entries=[nav,...performance.getEntriesByType('resource')];
+          return {...window.__lab,load:nav.loadEventEnd,encodedBytes:entries.reduce((n,e)=>n+e.encodedBodySize,0),
+            decodedBytes:entries.reduce((n,e)=>n+e.decodedBodySize,0),
+            largestResources:entries.filter(e=>e.encodedBodySize>0).sort((a,b)=>b.encodedBodySize-a.encodedBodySize).slice(0,5).map(e=>({path:new URL(e.name).pathname,bytes:e.encodedBodySize,end:Math.round(e.responseEnd)}))};
+        }""")
+        measured["lcpBand"] = ("good" if measured["lcp"] <= 2500 else
+                               "needs improvement" if measured["lcp"] <= 4000 else "poor") if measured["lcp"] is not None else "unmeasured"
+        # External requests are deliberately aborted by the offline fixture.
+        local_console = [e for e in console_errors if e["url"].startswith(base) or
+                         (not e["url"] and "ERR_FAILED" not in e["text"])]
+        print("360px simulated 4G lab", encoding, target, json.dumps(measured), flush=True)
+        assert measured["lcp"] is not None, (target, measured)
+        assert not errors and not local_console, (target, errors, local_console)
+        assert measured["cls"] <= 0.1, (target, measured)
+        context.close()
+
+
 def main():
     locs = [node.text for node in ET.parse(ROOT/"sitemap.xml").iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
     ss = [url for url in locs if url.startswith(ORIGIN + "/ssc/")]
@@ -63,7 +157,7 @@ def main():
     # Verify existing native Nursing and legal pages along with every new SSC route.
     routes = ss + [url for url in locs if url.startswith(ORIGIN+"/nursing/")
                    or urlsplit(url).path in ("/norcet/mock-tests/", "/study-directory", "/about",
-                                             "/contact", "/editorial", "/privacy", "/terms")]
+                                             "/contact", "/editorial", "/privacy", "/terms", "/disclaimer")]
     headers = (ROOT/"_headers").read_text()
     assert "/*\n" in headers and "X-Robots-Tag: noindex" in headers
     for url in ss:
@@ -75,7 +169,7 @@ def main():
         base = "http://127.0.0.1:" + str(server.server_port)
         with sync_playwright() as playwright:
             browser = playwright.chromium.launch()
-            for width in (320, 390, 1440):
+            for width in (320, 360, 390, 1440):
                 context = browser.new_context(viewport={"width": width, "height": 900}, java_script_enabled=False)
                 # Keep the offline candidate test independent of external tracking, fonts and media.
                 context.route("**/*", lambda route: route.continue_() if route.request.url.startswith(base)
@@ -105,11 +199,12 @@ def main():
                     assert link.get_attribute("href") == href and link.bounding_box()["height"] >= 44
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
                 context.close()
+            check_mobile_lab(browser, base)
             browser.close()
     finally:
         server.shutdown()
         server.server_close()
-    print(f"Native public study pages and policies: {len(routes)} routes at 320, 390 and 1440px; metadata, grid, focus and examples passed.")
+    print(f"Native public study pages and policies: {len(routes)} routes at 320, 360, 390 and 1440px; metadata, grid, focus and examples passed.")
 
 
 if __name__ == "__main__":

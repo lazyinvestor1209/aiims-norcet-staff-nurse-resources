@@ -7,6 +7,7 @@ from pathlib import Path
 from build import package, REQUIRED
 from build_sarkaripe import add_search_console_verification, SEARCH_CONSOLE_TAG
 from seo import add_seo_metadata, Head, ORIGIN
+from trust import add_trust_footer, NOTICE, LINK
 import re
 import subprocess
 import importlib.util
@@ -51,7 +52,16 @@ class PackagingTest(unittest.TestCase):
             headers = (output / "_headers").read_text(encoding="utf-8")
             self.assertTrue(headers.startswith("/*\n"))
             self.assertIn("  X-Robots-Tag: noindex\n", headers)
-            public = ("", "exams", "about", "editorial", "privacy", "terms", "contact",
+            self.assertIn("frame-ancestors 'none'; object-src 'none'; base-uri 'self'", headers)
+            self.assertIn("X-Frame-Options: DENY", headers)
+            self.assertIn("camera=(self), fullscreen=(self), microphone=(), geolocation=()", headers)
+            missing = (output / "404.html").read_text(encoding="utf-8")
+            self.assertIn('name="robots" content="noindex, follow"', missing)
+            for route in ('/exams?exam=all', '/exams?exam=ssc', '/?exam=nursing', '/contact'):
+                self.assertIn('href="' + route + '"', missing)
+            self.assertIn(NOTICE, missing)
+
+            public = ("", "exams", "about", "editorial", "privacy", "terms", "contact", "disclaimer",
                       "study-directory", "norcet/mock-tests/", "robots.txt", "sitemap.xml")
             chapter_ids = ["anatomy-and-physiology","biochemistry-and-pathology","cardiovascular-system","child-health-nursing","communicable-and-tropical-diseases","community-health-nursing","emergency-and-critical-care-nursing","endocrine-system","eye-and-ent-nursing","fluids-electrolytes-and-acid-base","gastrointestinal-system","general-knowledge-and-aptitude","geriatric-nursing","gynecological-and-reproductive-nursing","hematology-and-blood-disorders","hepatobiliary-and-pancreatic-system","immunology-allergy-and-rheumatology","infection-control-and-microbiology","integumentary-system-and-burns","mental-health-nursing","musculoskeletal-system","neonatal-nursing","nervous-system","neurological-system","nursing-foundations","nursing-management-and-education","nursing-research-and-statistics","nutrition-and-dietetics","obstetric-and-midwifery-nursing","oncology-and-palliative-care","perioperative-nursing","pharmacology","professional-ethics-law-and-informatics","psychology-and-sociology","renal-and-urinary-system","respiratory-system"]
             public += tuple("nursing/" + chapter + "/" for chapter in chapter_ids)
@@ -78,6 +88,18 @@ class PackagingTest(unittest.TestCase):
             (site / REQUIRED[-1]).unlink()
             with self.assertRaisesRegex(RuntimeError, "Missing required"):
                 package(site, output, "candidate")
+
+
+class TrustFooterTest(unittest.TestCase):
+    def test_existing_footer_and_utility(self):
+        original = '<html><body><footer class="sarkaripe-footer"><span class="footer-brand-line"><strong>Sarkari<span>Pe</span></strong> · Independent study resource</span><nav class="site-policy-links"><a href="/contact">Contact</a></nav></footer></body></html>'
+        for raw in (original, '<html><body><main>Utility</main></body></html>'):
+            final = add_trust_footer(raw)
+            self.assertEqual(final.count(NOTICE), 1)
+            self.assertEqual(final.count(LINK), 1)
+            self.assertEqual(final.count('<footer'), 1)
+            self.assertIn('href="/contact"', final)
+            self.assertEqual(add_trust_footer(final), final)
 
 
 class SearchConsoleTest(unittest.TestCase):
