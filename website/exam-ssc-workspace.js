@@ -65,8 +65,16 @@
   const countLabel=ready&&sourceEmpty?'0 published tests · Coming soon':ready?mockCount+' published tests':'Catalog unavailable';
   const statusCopy=sourceEmpty?'SSC questions and mock tests are coming soon.':ready?(counts.practice+' original practice questions available. '+(counts.mock?counts.mock+' additional mock questions. ':'')+'Full mock tests '+(Number.isSafeInteger(row.mocks)&&row.mocks>0?'are available.':'are not yet published.')):'SSC study resources could not be loaded. Try again later.';
   surface.replaceChildren();surface.classList.add('ssc-workspace');surface.dataset.family='ssc';
-  const sectionPanel=(title,content,{open=true,count}={})=>panel(title,content,{open,count,variant:'ssc-panel',titleTag:'span'});
-  const heading=(title,description,library=true)=>sharedHeading(title,description,{kicker:'SSC PREPARATION',action:library?link('Library',href('library'),'studio-action'):null});
+  // Opt the ordinary study/discovery pages into the shared heading, stats
+  // and action styles. Keep the practice and active mock readers untouched.
+  const standardView=['progress','metrics','saved','resume'].includes(view)||(view==='mocks'&&(!route||route.invalid||!route.mockId));
+  surface.classList.toggle('exam-standard-view',standardView);
+  const sectionPanel=(title,content,{open=true,count}={})=>panel(title,content,{open,count,variant:standardView?'ssc-panel exam-shared-panel':'ssc-panel',titleTag:'span'});
+  const heading=(title,description,library=true)=>{
+   const head=sharedHeading(title,description,{kicker:'SSC PREPARATION',action:library?link('Library',href('library'),'studio-action'):null});
+   if(standardView)head.classList.add('exam-page-heading');
+   return head
+  };
   function audience(){const box=n('nav','','eyebrow hero-exam-category');box.setAttribute('aria-label','Exam category');const badge=n('span','','hero-category-active');badge.setAttribute('aria-current','page');badge.append(n('span','SSC'),n('span','STAFF SELECTION COMMISSION'));box.append(badge);return box}
   function tracks(){
    const box=n('section','','ssc-exam-tracks');box.setAttribute('aria-label','Planned SSC exam tracks');
@@ -161,10 +169,12 @@
   function mockSeries(){
    const host=n('section','','ssc-mock-series');host.dataset.sscSeries=route.series;
    const tests=route.seriesMocks||[],first=tests[0],p=dataAPI.profiles.find(x=>x.id===route.series);
-   const title=first?.seriesTitle||'SSC mock series',top=n('header','','ssc-mock-series-heading');
-   top.append(link('← All SSC test series',href('mocks'),'panel-text-link ssc-mock-back'),n('h1',title),n('p',p.questions+' questions · '+p.minutes+' minutes · +'+p.mark+' correct / −'+p.penalty+' incorrect','muted'));host.append(top);
+   const title=first?.seriesTitle||'SSC mock series';
+   const top=sharedHeading(title,p.questions+' questions · '+p.minutes+' minutes · +'+p.mark+' correct / −'+p.penalty+' incorrect',{kicker:'SSC PREPARATION',action:link('← All SSC test series',href('mocks'),'panel-text-link ssc-mock-back')});
+   top.classList.add('exam-page-heading','ssc-mock-series-heading');
    const saved=attempts(route.series),historyStatus=savedHistoryStatus(),best=mode=>{const scores=saved.filter(a=>a.completedAt!==null&&(a.mode||'strict')===mode&&Number.isFinite(a.result?.score)).map(a=>a.result.score);return scores.length?String(Math.max(...scores)):'—'};
-   host.append(stats([['Published full mocks',number(tests.length)],[historyStatus.unreadable>0?'Readable attempts':'Tests attempted',historyStatus.parseError?'Unavailable':number(saved.length)],['Strict best score',historyStatus.parseError?'Unavailable':best('strict')],['Flexible best score',historyStatus.parseError?'Unavailable':best('flexible')]]));
+   top.append(stats([['Published full mocks',number(tests.length)],[historyStatus.unreadable>0?'Readable attempts':'Tests attempted',historyStatus.parseError?'Unavailable':number(saved.length)],['Strict best score',historyStatus.parseError?'Unavailable':best('strict')],['Flexible best score',historyStatus.parseError?'Unavailable':best('flexible')]]));
+   host.append(top);
    const shared=root.SarkariPeExamInstructions,grid=shared?.seriesGrid?.('ssc-mock-series-grid')||n('div','','ssc-mock-series-grid');
    for(const m of tests){
     const meta=m.questions+' questions · '+m.minutes+' min · '+(m.questions*m.correctMarks)+' marks';
