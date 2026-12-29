@@ -1,0 +1,29 @@
+{
+  "scope": "SSC CGL Tier I Mock09 General Awareness candidate; evidence only; independent review pending",
+  "questions": 25,
+  "optionRationales": 100,
+  "difficulty": {
+    "easy": 10,
+    "medium": 10,
+    "difficult": 5
+  },
+  "keyCounts": {
+    "A": 6,
+    "B": 7,
+    "C": 6,
+    "D": 6
+  },
+  "answerPattern": "BCADBACDBACDBDBACDABCDBAC",
+  "compared": 1810,
+  "comparisonRefs": [
+    "076eaca9ab52660e5dc07559b6b38d65511e8666",
+    "90e8314a82ca4067734f06c4b569c5c9a0bf54ce",
+    "8cdc6f9d7f804073f5dabfd44e6be13a50ae15ce"
+  ],
+  "exactDuplicates": [],
+  "semanticReview": "Reviewed prior General Awareness objectives and current coauthor Quant objectives; no repeated learning objective identified.",
+  "newTaxonomy": [],
+  "verified": "Author primary source and printed answer/rationale review complete; independent review pending; no active catalog changes.",
+  "stagingBase": "3d3704740056dc59f05ae42e84e07aecaeee3950",
+  "stagingBaseSSCCorpusVerifiedIdentical": true
+}
