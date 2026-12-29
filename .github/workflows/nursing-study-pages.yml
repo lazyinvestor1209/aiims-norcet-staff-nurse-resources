@@ -35,6 +35,7 @@ jobs:
           node deployment/ssc/build-catalog.cjs
           node deployment/ssc/build-catalog.test.cjs
           node website/ssc-catalog.test.cjs
+          node website/ssc-source-v2.test.cjs
       - name: Check website scripts and parser
         run: |
           node --check website/media.js

@@ -19,7 +19,8 @@ profile('chsl-2026-tier2-session1',CHSL+'#page=17',['quant','reasoning','english
 const byId=(items,id)=>items.find(x=>x.id===id);
 const purpose=q=>q.purpose===undefined?'practice':q.purpose;
 function practiceQuestions(data){return (data?.questions||[]).filter(q=>purpose(q)==='practice')}
-function catalogCounts(data){const practice=practiceQuestions(data),mock=(data?.questions||[]).filter(q=>purpose(q)==='mock');return {total:practice.length+mock.length,practice:practice.length,mock:mock.length,chapters:(data?.chapters||[]).length,practiceChapters:new Set(practice.map(q=>q.chapterId)).size,mocks:(data?.mocks||[]).length}}
+function practiceIds(data){return data?.schema===2?(data.chapters||[]).flatMap(c=>c.practiceIds||[]):practiceQuestions(data).map(q=>q.id)}
+function catalogCounts(data){if(data?.schema===2)return {total:data.questionCount,practice:data.practiceQuestionCount,mock:data.mockQuestionCount,chapters:data.chapters.length,practiceChapters:data.chapters.filter(c=>c.practiceCount>0).length,mocks:data.mocks.length};const practice=practiceQuestions(data),mock=(data?.questions||[]).filter(q=>purpose(q)==='mock');return {total:practice.length+mock.length,practice:practice.length,mock:mock.length,chapters:(data?.chapters||[]).length,practiceChapters:new Set(practice.map(q=>q.chapterId)).size,mocks:(data?.mocks||[]).length}}
 function validate(data){
  need(data&&data.schema===1&&data.exam==='ssc','Invalid SSC schema');
  const chapters=list(data.chapters,'Missing chapters'),questions=list(data.questions,'Missing question bank'),mocks=list(data.mocks,'Missing mocks');
@@ -189,14 +190,14 @@ function summary(records,date){
  const stats=rows=>{const correct=rows.filter(r=>r.correct===true).length,incorrect=rows.filter(r=>r.correct===false).length,solved=rows.length,graded=correct+incorrect;return {solved,correct,incorrect,graded,accuracy:graded?correct/graded:null,unanswered:0,unknown:solved-graded}};
  return {unique:new Set(records.map(r=>r.id)).size,daily:stats(records.filter(r=>r.day===today)),weekly:stats(records.filter(r=>r.day>=start&&r.day<=today)),monthly:stats(records.filter(r=>r.day.slice(0,7)===month&&r.day<=today))};
 }
-function practiceSummary(storage,data,date=new Date()){const ids=new Set(practiceQuestions(data).map(q=>q.id));return summary(practiceRecords(storage).filter(r=>ids.has(r.id)),date)}
+function practiceSummary(storage,data,date=new Date()){const ids=new Set(practiceIds(data));return summary(practiceRecords(storage).filter(r=>ids.has(r.id)),date)}
 function recordMockActivity(storage,a,index,now=Date.now()){
  const id=a.questionOrder?.[index]?.id,day=a.lastAnswerDay?.[id];if(a.completedAt!=null||!qid(id)||!Number.isInteger(a.answers?.[id])||!validDay(day)||!a.answerDays?.[id]?.includes(day))return false;
  // The deduplicated marker is written only after the corresponding attempt save succeeds.
  return true;
 }
 function activitySummary(storage,data,date=new Date()){
- const ids=new Set(practiceQuestions(data).map(q=>q.id)),byDay=new Map;
+ const ids=new Set(practiceIds(data)),byDay=new Map;
  const key=(id,day)=>id+'|'+day;
  for(const r of practiceRecords(storage))if(ids.has(r.id))byDay.set(key(r.id,r.day),r);
  for(const a of load(storage)){
@@ -217,6 +218,6 @@ function activitySummary(storage,data,date=new Date()){
  }
  const rows=[...byDay.values()],days={};for(const r of rows)(days[r.day]??=[]).push(r.id);return {...summary(rows,date),days};
 }
-const api=Object.freeze({practiceKey,practiceRecords,recordPractice,practiceSummary,practiceQuestions,catalogCounts,activitySummary,recordMockActivity,profiles,validate,sectionAt,makeAttempt,attemptWindow,canUse,choose,mark,pause,resume,finish,load,historyStatus,save,storageKey});
+const api=Object.freeze({practiceKey,practiceRecords,recordPractice,practiceSummary,practiceQuestions,practiceIds,catalogCounts,activitySummary,recordMockActivity,profiles,validate,sectionAt,makeAttempt,attemptWindow,canUse,choose,mark,pause,resume,finish,load,historyStatus,save,storageKey});
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else g.SarkariPeSSCData=api;
 })(typeof window==='undefined'?globalThis:window);

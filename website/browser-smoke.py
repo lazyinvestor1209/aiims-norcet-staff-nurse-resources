@@ -1641,7 +1641,24 @@ def verify_ssc_full_mock_fixture(browser):
     payload["practiceQuestionCount"]=20
     payload["mockQuestionCount"]=100
     payload["mocks"]=[{"id":mock_id,"title":"TEST ONLY SSC CGL Tier I Mock","profileId":profile_id,"version":1,"questionIds":[q["id"] for q in fixture_questions],"seriesId":profile_id,"seriesTitle":"TEST ONLY SSC CGL","stage":"Tier I","questions":100,"minutes":60,"correctMarks":2,"penalty":.5,"seriesHref":"./exams.html?"+urlencode({"exam":"ssc","mocks":"1","series":profile_id})}]
-    catalog_url=base+"ssc-catalog.json"
+    # Match the production v2 format using the in-memory synthetic payload only.
+    import hashlib
+    public_files={}
+    def compact(value): return (json.dumps(value,ensure_ascii=False,separators=(',',':'))+'\n').encode('utf-8')
+    def pack(rows):
+        body=compact(rows); digest=hashlib.sha256(body).hexdigest(); name=digest+'.json'; public_files[name]=body
+        return {'path':'./ssc-data/v2/'+name,'sha256':digest,'byteCount':len(body),'count':len(rows)}
+    fixture_chapters=[]
+    for ch in payload['chapters']:
+        rows=[q for q in payload['questions'] if q.get('purpose','practice')=='practice' and q['chapterId']==ch['id']]
+        fixture_chapters.append(dict(ch,practiceCount=len(rows),practiceIds=[q['id'] for q in rows],practiceShards=[pack(rows)] if rows else [],topics=[dict(t,practiceCount=sum(q['topicId']==t['id'] for q in rows)) for t in ch['topics']]))
+    fixture_mock=dict(payload['mocks'][0],sections=[dict(pack(fixture_questions[i*25:(i+1)*25]),subject=subject) for i,subject in enumerate(subjects)])
+    public_files['manifest.json']=compact({'schema':2,'exam':'ssc','catalogSha256':hashlib.sha256(compact(payload)).hexdigest(),'questionCount':120,'practiceQuestionCount':20,'mockQuestionCount':100,'chapters':fixture_chapters,'mocks':[fixture_mock]})
+    catalog_url=base+'ssc-data/v2/*'
+    def fixture_route(route):
+        name=route.request.url.rsplit('/',1)[-1]
+        if name not in public_files: return route.fulfill(status=404,body='Not found')
+        return route.fulfill(content_type='application/json',body=public_files[name])
     discovery=base+"exams.html?"+urlencode({"exam":"ssc","mocks":"1"})
     series_url=base+"exams.html?"+urlencode({"exam":"ssc","mocks":"1","series":profile_id})
     attempt_key="sarkaripe-exam:ssc:attempts:v1"
@@ -1710,7 +1727,7 @@ def verify_ssc_full_mock_fixture(browser):
             page=context.new_page()
             # Exact same-origin catalog interception. Never serve or write the
             # synthetic material to a real website, file, or persistent profile.
-            page.route(catalog_url,lambda route:route.fulfill(json=payload))
+            page.route(catalog_url,fixture_route)
             page.clock.install(time=datetime(2026,12,29,12,0,tzinfo=timezone.utc))
             page.goto(discovery,wait_until="domcontentloaded")
             series=page.locator('.ts-card[data-series-id="'+profile_id+'"]')
@@ -1876,6 +1893,88 @@ def verify_ssc_full_mock_fixture(browser):
             assert actual==live,"Synthetic fixture escaped its isolated catalog route"
             assert catalog_path.read_bytes()==live_bytes,"Browser test rewrote live catalog"
             print(f"SSC synthetic 100-question mock {width}x{height}: discovery/instructions, strict sections/expiry, flexible pause/resume, score/history, unique activity and practice isolation passed.",flush=True)
+
+def verify_ssc_v2_network_and_offline(browser):
+    """Only metadata on overview, verified body shards before starts, snapshot-only resume."""
+    manifest=json.loads((site/'ssc-data/v2/manifest.json').read_bytes())
+    data=json.loads((site/'ssc-catalog.json').read_bytes())
+    mock=manifest['mocks'][0]
+    chapter=next(c for c in manifest['chapters'] if c['id']=='quant-arithmetic')
+    manifest_path='ssc-data/v2/manifest.json'
+    shard_prefix='ssc-data/v2/'
+    attempt_key='sarkaripe-exam:ssc:attempts:v1'
+    def requested(urls):
+        return [url.split('?',1)[0].rsplit('/',1)[-1] for url in urls if shard_prefix in url]
+    def unchanged(page,before):
+        assert page.evaluate("k=>localStorage.getItem(k)",attempt_key)==before
+    for width,height in [(1440,900),(390,844)]:
+        with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce",service_workers="block") as context:
+            page=context.new_page(); urls=[]
+            page.on('request',lambda req:urls.append(req.url))
+            for query in ['exam=all','exam=ssc','exam=ssc&library=1','exam=ssc&progress=1','exam=ssc&metrics=1','exam=ssc&mocks=1','exam=ssc&mocks=1&series='+mock['profileId']]:
+                urls.clear()
+                with page.expect_response(lambda response: manifest_path in response.url and response.status==200):
+                    page.goto(base+'exams.html?'+query,wait_until='domcontentloaded')
+                if 'mocks=1&series=' in query:
+                    expect(page.locator('[data-ssc-series]')).to_be_visible(timeout=30000)
+                elif 'mocks=1' in query:
+                    expect(page.locator('.ts-result')).to_contain_text('available series',timeout=30000)
+                elif query == 'exam=ssc':
+                    expect(page.locator('#exam-main')).to_contain_text(str(manifest['practiceQuestionCount'])+' original practice questions available.',timeout=30000)
+                    expect(page.locator('#exam-main')).to_contain_text(str(manifest['mockQuestionCount'])+' additional mock questions.',timeout=30000)
+                elif 'exam=ssc' in query:
+                    expect(page.locator('#exam-main')).to_contain_text(str(manifest['questionCount']),timeout=30000)
+                else:
+                    expect(page.locator('.exam-family-count[data-family="ssc"]')).to_contain_text(str(manifest['questionCount']),timeout=30000)
+                assert requested(urls)==['manifest.json'],(query,requested(urls))
+                assert not any('ssc-catalog.json' in url for url in urls)
+            urls.clear()
+            page.goto(base+'exams.html?exam=ssc&library=1&chapter='+chapter['id'],wait_until='domcontentloaded')
+            expect(page.locator('#ssc-question-reader')).to_contain_text('Question 1 / '+str(chapter['practiceCount']),timeout=30000)
+            assert sorted(requested(urls))==sorted(['manifest.json']+[r['path'].rsplit('/',1)[-1] for r in chapter['practiceShards']])
+            assert not any('ssc-catalog.json' in url for url in urls)
+            nursing_before=page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).map(k=>[k,localStorage.getItem(k)]))""")
+            before=page.evaluate("k=>localStorage.getItem(k)",attempt_key)
+            bad=mock['sections'][-1]['path'].rsplit('/',1)[-1]; bad_url=base+shard_prefix+bad
+            body=(site/'ssc-data/v2'/bad).read_bytes()
+            tampered=bytes([body[0]^1])+body[1:]
+            route_query='exam=ssc&mocks=1&series='+mock['profileId']+'&mock='+mock['id']
+            for missing in (False,True):
+                def failing(route):
+                    if missing: return route.fulfill(status=404,body='Not found')
+                    return route.fulfill(content_type='application/json',body=tampered)
+                page.route(bad_url,failing); urls.clear()
+                page.goto(base+'exams.html?'+route_query,wait_until='domcontentloaded')
+                expect(page.locator('#ssc-mock-reader [role=alert]')).to_be_visible(timeout=30000)
+                expect(page.get_by_role('button',name='Start test',exact=True)).to_have_count(0)
+                unchanged(page,before)
+                assert sorted(requested(urls))==sorted(['manifest.json']+[r['path'].rsplit('/',1)[-1] for r in mock['sections']])
+                assert not any('ssc-catalog.json' in url for url in urls)
+                page.unroute(bad_url)
+            urls.clear()
+            page.get_by_role('button',name='Retry',exact=True).click()
+            expect(page.get_by_role('button',name='Start test',exact=True)).to_be_visible(timeout=30000)
+            assert requested(urls)==[bad],requested(urls)
+            unchanged(page,before)
+            # Create only isolated test snapshots; the migration itself never
+            # modifies any student history or writes a new saved attempt.
+            saved=page.evaluate("""({data,mock,key})=>{const S=SarkariPeSSCData,now=Date.now();const active=S.makeAttempt(data,mock,now,'flexible');S.choose(active,0,active.questionOrder[0].answer,now);S.pause(active,now);S.save(localStorage,active);const done=S.makeAttempt(data,mock,now,'strict');S.choose(done,0,done.questionOrder[0].answer,now);S.finish(done,now);S.save(localStorage,done);return {active:active.id,done:done.id,raw:localStorage.getItem(key)}}""",{"data":data,"mock":mock['id'],"key":attempt_key})
+            def unavailable(route): return route.abort()
+            page.route(base+shard_prefix+'*',unavailable)
+            urls.clear()
+            page.goto(base+'exams.html?'+route_query+'&attempt='+saved['active'],wait_until='domcontentloaded')
+            expect(page.locator('.ssc-mock-exam')).to_have_attribute('data-ssc-mode','flexible',timeout=30000)
+            expect(page.get_by_role('button',name='Resume timer',exact=True)).to_be_visible()
+            assert requested(urls)==[],requested(urls)
+            unchanged(page,saved['raw'])
+            urls.clear()
+            page.goto(base+'exams.html?'+route_query+'&attempt='+saved['done'],wait_until='domcontentloaded')
+            expect(page.locator('#ssc-mock-result')).to_be_visible(timeout=30000)
+            expect(page.locator('#ssc-mock-result')).to_have_attribute('data-score','2')
+            assert requested(urls)==[],requested(urls)
+            unchanged(page,saved['raw'])
+            assert page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).map(k=>[k,localStorage.getItem(k)]))""")==nursing_before
+            print(f'SSC v2 {width}x{height}: metadata-only overview, selected shards, corrupt/missing failure, retry, snapshot-only offline resume/results passed.',flush=True)
 
 def verify_ssc_published_mock(browser):
     """Check four actual SSC mocks in fresh local browser contexts, without interception."""
@@ -2148,6 +2247,7 @@ try:
         browser = p.chromium.launch()
         verify_exam_switcher(browser)
         verify_ssc_full_mock_fixture(browser)
+        verify_ssc_v2_network_and_offline(browser)
         verify_ssc_published_mock(browser)
         verify_study_backup(browser)
         desktop = browser.new_context(viewport={"width": 1440, "height": 900})
