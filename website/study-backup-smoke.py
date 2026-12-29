@@ -123,7 +123,7 @@ try:
                 origin=urls[1].rsplit("/",1)[0]
                 dst.goto(origin+"/exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1&mock=example&attempt=ssc-ui-fixture")
                 expect(dst.locator(".ssc-mock-stem")).to_have_text("Synthetic 0",timeout=30000)
-                expect(dst.get_by_role("button",name="Resume timer")).to_be_visible()
+                expect(dst.get_by_role("button",name="Resume Timer")).to_be_visible()
                 assert dst.evaluate("SarkariPeSSCData.load(localStorage).find(a=>a.id==='ssc-ui-fixture').answers['ssc:fixture-0']")==0
                 dst.goto(origin+"/exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1&mock=example&attempt=ssc-ui-result")
                 expect(dst.locator("#ssc-mock-result")).to_have_attribute("data-right","1",timeout=30000)
@@ -137,10 +137,10 @@ try:
                 expect(dst.locator("#ssc-mock-result")).to_contain_text("Session II · 2 / 150")
                 assert dst.evaluate("id=>SarkariPeSSCData.load(localStorage).find(a=>a.id===id)",done_mts["id"])==done_mts
                 dst.goto(mts_url+paused_mts["id"])
-                expect(dst.get_by_role("button",name="Resume timer")).to_be_visible(timeout=30000)
+                expect(dst.get_by_role("button",name="Resume Timer")).to_be_visible(timeout=30000)
                 assert dst.evaluate("id=>SarkariPeSSCData.load(localStorage).find(a=>a.id===id)",paused_mts["id"])==paused_mts
-                dst.get_by_role("button",name="Resume timer").click()
-                expect(dst.get_by_role("button",name="Pause timer")).to_be_visible(timeout=30000)
+                dst.get_by_role("button",name="Resume Timer").click()
+                expect(dst.get_by_role("button",name="Pause Timer")).to_be_visible(timeout=30000)
                 resumed_mts=dst.evaluate("id=>SarkariPeSSCData.load(localStorage).find(a=>a.id===id)",paused_mts["id"])
                 assert resumed_mts["pausedAt"] is None and resumed_mts["elapsedMs"]>=1000
                 for field in ("startedAt","profileSnapshot","questionOrder","answers","answerDays","lastAnswerDay"):
@@ -150,10 +150,10 @@ try:
                 expect(dst.locator("#ssc-mock-result")).to_have_attribute("data-score","0.75",timeout=30000)
                 assert dst.evaluate("id=>SarkariPeSSCData.load(localStorage).find(a=>a.id===id)",done_cpo["id"])==done_cpo
                 dst.goto(cpo_url+paused_cpo["id"])
-                expect(dst.get_by_role("button",name="Resume timer")).to_be_visible(timeout=30000)
+                expect(dst.get_by_role("button",name="Resume Timer")).to_be_visible(timeout=30000)
                 assert dst.evaluate("id=>SarkariPeSSCData.load(localStorage).find(a=>a.id===id)",paused_cpo["id"])==paused_cpo
-                dst.get_by_role("button",name="Resume timer").click()
-                expect(dst.get_by_role("button",name="Pause timer")).to_be_visible(timeout=30000)
+                dst.get_by_role("button",name="Resume Timer").click()
+                expect(dst.get_by_role("button",name="Pause Timer")).to_be_visible(timeout=30000)
                 resumed_cpo=dst.evaluate("id=>SarkariPeSSCData.load(localStorage).find(a=>a.id===id)",paused_cpo["id"])
                 assert resumed_cpo["pausedAt"] is None and resumed_cpo["elapsedMs"]>=1000
                 for field in ("startedAt","profileSnapshot","questionOrder","answers","answerDays","lastAnswerDay"):
@@ -183,13 +183,13 @@ try:
                 expect(dst.locator("#results")).to_contain_text("Individual answer review is unavailable")
                 expect(dst.locator("#results .answer-review")).to_have_count(0)
                 assert dst.evaluate("k=>localStorage.getItem(k)","nursing-master-series-v1:history:"+saved_paper)==exported["nursing-master-series-v1:history:"+saved_paper]
-                dst.get_by_role("button",name="Back to mock series").click()
+                dst.get_by_role("button",name="Back to Mock Series").click()
                 card=dst.locator(".card[data-paper]").filter(has=dst.locator(".latest-score"))
                 card.get_by_role("button",name="Resume paused practice").click()
                 expect(dst.get_by_text("Practice paused",exact=True)).to_be_visible(timeout=30000)
-                dst.get_by_role("button",name="Resume timer").click()
+                dst.get_by_role("button",name="Resume Timer").click()
                 expect(dst.locator("#exam .palette button").first).to_be_visible(timeout=30000)
-                dst.get_by_role("button",name="Next",exact=True).click()
+                dst.get_by_role("button",name="Next Question",exact=True).click()
                 resumed=dst.evaluate("k=>JSON.parse(localStorage.getItem(k))",active_key)
                 assert resumed["id"]=="flex-fixture" and resumed["current"]==1 and "pausedAt" not in resumed
                 assert resumed["answers"]=={} and resumed["timing"]["questionMs"]

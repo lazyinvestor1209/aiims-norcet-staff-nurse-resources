@@ -156,6 +156,37 @@ html.studio-react .exam-workspace-page .exam-simulator-shell .exam-simulator-col
  }
 }
 
+/* Shared modal and action treatment for full mock attempts only. */
+:root{--exam-violet-action:#6d28d9;--exam-violet-hover:#5b21b6;--exam-violet-on:#fff;--exam-violet-ink:#6d28d9}
+:root[data-theme="dark"]{--exam-violet-action:#c4b5fd;--exam-violet-hover:#ddd6fe;--exam-violet-on:#231443;--exam-violet-ink:#c4b5fd}
+.exam-instructions-preview{margin:0;padding:10px 12px;border:1px solid var(--line);border-radius:var(--ds-radius,10px);background:var(--bg);color:var(--ink)}
+.exam-instructions-rules>a{display:inline-flex;min-height:44px;align-items:center;margin-top:4px}
+dialog.exam-action-dialog{box-sizing:border-box;position:fixed;inset:0;margin:auto;width:min(440px,calc(100vw - 28px));max-height:calc(100dvh - 24px);padding:0;border:1px solid var(--line);border-radius:var(--panel-radius,16px);color:var(--ink);background:var(--paper);overflow:auto;box-shadow:0 14px 60px rgba(0,0,0,.28);font:400 14px/1.5 var(--ui-font,system-ui,sans-serif)}
+dialog.exam-action-dialog::backdrop{background:rgba(13,19,33,.54)}
+.exam-action-panel{display:grid;gap:12px;padding:clamp(16px,4vw,26px)}
+.exam-action-title{margin:0;font-size:clamp(20px,4vw,24px);font-weight:750;line-height:1.25;color:var(--exam-violet-ink);overflow-wrap:anywhere}
+.exam-action-message{margin:0;color:var(--ink);overflow-wrap:anywhere}
+.exam-action-buttons{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px}
+.exam-action-buttons button,.exam-focus-controls button,.exam-camera-toggle,.exam-result-back{appearance:none;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:6px 12px;border-radius:var(--ds-radius,9px);font:700 12px/1.35 var(--ui-font,system-ui,sans-serif);cursor:pointer;text-decoration:none}
+.exam-action-buttons .exam-action-secondary{border:1px solid var(--line);background:var(--paper);color:var(--ink)}
+.exam-action-buttons .exam-action-primary,.exam-focus-controls button,.exam-camera-toggle,.exam-result-surface .exam-result-back{border:1px solid var(--exam-violet-action);background:var(--exam-violet-action);color:var(--exam-violet-on)}
+.exam-action-dialog :is(button):focus-visible,.exam-focus-controls button:focus-visible,.exam-camera-toggle:focus-visible,.exam-result-back:focus-visible{outline:2px solid var(--exam-violet-ink);outline-offset:3px}
+.exam-completion-symbol{display:grid;place-items:center;width:48px;height:48px;border:1px solid var(--exam-violet-action);border-radius:50%;color:var(--exam-violet-ink);background:color-mix(in srgb,var(--exam-violet-action) 12%,var(--paper));font-size:27px;font-weight:750}
+html[data-exam=ssc] .ssc-mock-reader .ssc-practice-action.exam-action-accent{color:var(--exam-violet-on)}
+html[data-exam=ssc] .ssc-mock-reader .ssc-practice-action.exam-action-accent::before{background:var(--exam-violet-action);border-color:var(--exam-violet-action)}
+html.studio-react .master-series-page :is(#exam,#results) button.exam-action-accent{background:var(--exam-violet-action);border-color:var(--exam-violet-action);color:var(--exam-violet-on)}
+html.studio-react .master-series-page :is(#exam,#results) button.exam-action-accent::before{background:var(--exam-violet-action);border-color:var(--exam-violet-action)}
+.exam-result-surface .exam-result-kicker{font:750 13px/1.3 var(--ui-font,system-ui,sans-serif);color:var(--exam-violet-ink);margin:0;letter-spacing:.03em}
+html[data-exam=ssc] .exam-result-surface .ssc-mock-result-heading h2,.master-series-page .exam-result-surface .result-title{font-size:clamp(21px,3vw,30px);font-weight:780;line-height:1.25;color:var(--exam-violet-ink);margin:0}
+.exam-result-surface .ssc-mock-pagination{background:var(--paper);padding:4px 0}
+@media(hover:hover) and (pointer:fine){
+ .exam-action-buttons .exam-action-primary:hover,.exam-focus-controls button:hover,.exam-camera-toggle:hover,.exam-result-surface .exam-result-back:hover{background:var(--exam-violet-hover);border-color:var(--exam-violet-hover);color:var(--exam-violet-on)}
+ html[data-exam=ssc] .ssc-mock-reader .ssc-practice-action.exam-action-accent:not(:disabled):hover::before{background:var(--exam-violet-hover);border-color:var(--exam-violet-hover)}
+ html.studio-react .master-series-page :is(#exam,#results) button.exam-action-accent:not(:disabled):hover{background:var(--exam-violet-hover);border-color:var(--exam-violet-hover);color:var(--exam-violet-on)}
+}
+@media(max-width:600px){.exam-action-buttons button{flex:1 1 auto}.exam-focus-controls button,.exam-camera-toggle{font-size:11px;padding-inline:8px}}
+@media(prefers-reduced-motion:reduce){.exam-action-dialog *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
 /* Native primary anchor or button activates the discovery card on pointer clicks. Its
    own focus indicator stays visible; secondary actions remain separate. */
 .exam-clickable-card{cursor:pointer}
