@@ -1919,6 +1919,9 @@ def verify_ssc_v2_network_and_offline(browser):
                     expect(page.locator('[data-ssc-series]')).to_be_visible(timeout=30000)
                 elif 'mocks=1' in query:
                     expect(page.locator('.ts-result')).to_contain_text('available series',timeout=30000)
+                elif query == 'exam=ssc':
+                    expect(page.locator('#exam-main')).to_contain_text(str(manifest['practiceQuestionCount'])+' original practice questions available.',timeout=30000)
+                    expect(page.locator('#exam-main')).to_contain_text(str(manifest['mockQuestionCount'])+' additional mock questions.',timeout=30000)
                 elif 'exam=ssc' in query:
                     expect(page.locator('#exam-main')).to_contain_text(str(manifest['questionCount']),timeout=30000)
                 else:
