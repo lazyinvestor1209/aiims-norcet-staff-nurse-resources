@@ -1,0 +1,87 @@
+{
+  "status": "Reviewed evidence, not active or live; prospective compose requires new registered CPO scalar profile. No runtime/active writes in this evidence branch.",
+  "sourceBase": "0409f523a1b4e6ba2c66c7b087d98b5a4908f013",
+  "review": "Independent peer PASS reasoning mock_ui, GA ssc_progress_polish, quant library_ui, English manual_gate; all exact, cross dedup 1420 and intra100",
+  "candidateBlobs": {
+    "reasoning": "65ca5658da2a3b3dd6a2f736cc401faeb170acd3",
+    "generalAwareness": "9d206fac1316243aeac76cea55f766cf4113819b",
+    "quant": "b78c11cf515f792658c5aea6fabefc5a02bac99b",
+    "english": "8d19e2106b1ad90666a91a8ec59aedc6fe66ed57"
+  },
+  "promotion": "Only reviewed flag and peer review status suffix changed",
+  "officialPattern": "SSC CPO/SI 2026 official Notice §12.1–2 p16; syllabus §12.9 pp17–18. Paper I 100 Q four sequential 25 Q/15m sections (Reasoning, General Awareness, Quant, English), +1 correct/−0.25 wrong/0 skipped; no qualifying objective module. No Paper II/PET/PST in scope. English-only standard-time practice; official language/eligible accommodations not implemented.",
+  "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16",
+  "profile": {
+    "id": "cpo-2026-paper1",
+    "notice": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16",
+    "subjects": [
+      "reasoning",
+      "general-awareness",
+      "quant",
+      "english"
+    ],
+    "counts": [
+      25,
+      25,
+      25,
+      25
+    ],
+    "mins": [
+      15,
+      15,
+      15,
+      15
+    ],
+    "mark": 1,
+    "penalty": 0.25,
+    "qualifying": [],
+    "questions": 100,
+    "minutes": 60
+  },
+  "keys": [
+    "AABADDCCADBBADDCCABDCCBAB",
+    "CBDAADCBDBACDACBDACDBADCB",
+    "CADBCDABCABDCADBCDACBADBC",
+    "DAADBBDACCABBCDBBDAACCDCB"
+  ],
+  "difficulty": [
+    40,
+    40,
+    20
+  ],
+  "answerCounts": [
+    25,
+    25,
+    25,
+    25
+  ],
+  "prospective": {
+    "counts": {
+      "total": 1520,
+      "practice": 240,
+      "mock": 1280,
+      "chapters": 19,
+      "practiceChapters": 19,
+      "mocks": 13
+    },
+    "v1": "f8dba26ccf5d8223d48c71e71355855de54187173a084ac37d600f51a2c46c8a",
+    "v2": "cabd6d2ad80f0605dc05ff557d389b113f792d30fc816ed93c3ce9a970f0884e",
+    "manifestBytes": 82024,
+    "shards": 71,
+    "indexDigest": "6ed6c50b83ea9779f291a09b03c066e10b92f9ca38f26ae1d1fd422e4450550d",
+    "prior1420": true,
+    "prior12": true,
+    "priorPublicShards": true,
+    "priorMockMeta": true,
+    "priorPracticeShards": true,
+    "newTopics": [],
+    "sourceDigests": {
+      "mocks/cpo-2026-paper1-mock-01/reasoning.json": "273d1034f7a52c22c196149e610d29a552fba332e95d31fc622ea3d1c26dfd59",
+      "mocks/cpo-2026-paper1-mock-01/general-awareness.json": "8200029a8660351af27c9623939b156baeb2e2a3b974994fedda2c4d2d820b43",
+      "mocks/cpo-2026-paper1-mock-01/quant.json": "bb1565dcd617475247e29c7c90e69b59f2a5dc64a6c702b137a6f193f2be9805",
+      "mocks/cpo-2026-paper1-mock-01/english.json": "9a92ffb80a76c02940b4b91098791da2c7beaffae38abe5d2b831f091d6f2ac5",
+      "mocks/cpo-2026-paper1-mock-01/manifest.json": "1c4a3ef82f4a6495e94637a40361387ea68a00d578c133680d1bc82c09b4ea10",
+      "source-index.json": "6ed6c50b83ea9779f291a09b03c066e10b92f9ca38f26ae1d1fd422e4450550d"
+    }
+  }
+}
