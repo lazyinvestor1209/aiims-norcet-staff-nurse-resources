@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m06-e01",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify docile as easily managed and willing to remain calm in context",
+    "difficulty": "easy",
+    "text": "The normally docile pony stood calmly while the groom brushed it. What does docile mean here?",
+    "options": [
+      "Gentle and easily managed",
+      "Extremely fast",
+      "Unusually hungry",
+      "Very expensive"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Docile describes an animal that is gentle and easy to manage. The pony stood calmly during brushing.",
+      "The sentence describes behaviour, not speed.",
+      "Hunger is not mentioned. Remaining calm does not mean the pony was hungry.",
+      "No price or value is stated, so expensive is unrelated."
+    ],
+    "rationale": "A. Correct. Docile describes an animal that is gentle and easy to manage. The pony stood calmly during brushing.\n\nB. Incorrect. The sentence describes behaviour, not speed.\n\nC. Incorrect. Hunger is not mentioned. Remaining calm does not mean the pony was hungry.\n\nD. Incorrect. No price or value is stated, so expensive is unrelated.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-e02",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Recognise guilty as the contextual opposite of innocent in a finding about wrongdoing",
+    "difficulty": "easy",
+    "text": "Choose the antonym of innocent in 'The enquiry found the assistant innocent of the charge.'",
+    "options": [
+      "Faultless",
+      "Blameless",
+      "Guilty",
+      "Uninvolved"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Faultless can describe someone free from fault. It does not mean responsible for wrongdoing.",
+      "Blameless means free from blame, which is similar to innocent.",
+      "In this context innocent means not responsible for the wrongdoing. Guilty is its opposite.",
+      "Uninvolved means not taking part. It may support a finding of innocence but is not the opposite."
+    ],
+    "rationale": "A. Incorrect. Faultless can describe someone free from fault. It does not mean responsible for wrongdoing.\n\nB. Incorrect. Blameless means free from blame, which is similar to innocent.\n\nC. Correct. In this context innocent means not responsible for the wrongdoing. Guilty is its opposite.\n\nD. Incorrect. Uninvolved means not taking part. It may support a finding of innocence but is not the opposite.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-e03",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Recognise the standard spelling of beginning with double n at the suffix boundary",
+    "difficulty": "easy",
+    "text": "Select the correctly spelled word for the start of something.",
+    "options": [
+      "beggining",
+      "begininng",
+      "begining",
+      "beginning"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Beggining incorrectly doubles g and omits the required doubled n.",
+      "Begininng misplaces the letters of the -ing suffix. The standard form is beginning.",
+      "Begining omits the required doubled n before the suffix.",
+      "Beginning is formed from begin plus -ing, doubling the final n before the suffix."
+    ],
+    "rationale": "A. Incorrect. Beggining incorrectly doubles g and omits the required doubled n.\n\nB. Incorrect. Begininng misplaces the letters of the -ing suffix. The standard form is beginning.\n\nC. Incorrect. Begining omits the required doubled n before the suffix.\n\nD. Correct. Beginning is formed from begin plus -ing, doubling the final n before the suffix.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-e04",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Interpret bark up the wrong tree as pursue an incorrect explanation or target",
+    "difficulty": "easy",
+    "text": "The technicians blamed the printer for missing pages, but the document itself was incomplete. A colleague said they were barking up the wrong tree. What did the colleague mean?",
+    "options": [
+      "They should have spoken more loudly.",
+      "They had already solved the problem.",
+      "They needed to repair a tree.",
+      "They were pursuing the wrong explanation."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The expression criticises their chosen explanation, not the volume of their speech.",
+      "The technicians had not yet identified the correct source of the problem, so the task was not solved.",
+      "This is a figurative expression; no tree or outdoor repair is involved.",
+      "The idiom means looking in the wrong direction or pursuing the wrong cause. The actual problem was the document, not the printer."
+    ],
+    "rationale": "A. Incorrect. The expression criticises their chosen explanation, not the volume of their speech.\n\nB. Incorrect. The technicians had not yet identified the correct source of the problem, so the task was not solved.\n\nC. Incorrect. This is a figurative expression; no tree or outdoor repair is involved.\n\nD. Correct. The idiom means looking in the wrong direction or pursuing the wrong cause. The actual problem was the document, not the printer.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-e05",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Identify a tailor as someone whose occupation involves making and altering clothes",
+    "difficulty": "easy",
+    "text": "Choose the word for a person whose occupation is making or altering fitted clothes.",
+    "options": [
+      "Plumber",
+      "Tailor",
+      "Baker",
+      "Carpenter"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "A plumber installs or repairs water pipes and related fittings.",
+      "A tailor makes or alters garments to fit a person. This directly matches the described occupation.",
+      "A baker prepares bread and other baked food, not fitted clothing.",
+      "A carpenter makes or repairs wooden structures and objects."
+    ],
+    "rationale": "A. Incorrect. A plumber installs or repairs water pipes and related fittings.\n\nB. Correct. A tailor makes or alters garments to fit a person. This directly matches the described occupation.\n\nC. Incorrect. A baker prepares bread and other baked food, not fitted clothing.\n\nD. Incorrect. A carpenter makes or repairs wooden structures and objects.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-e06",
+    "chapterId": "english-vocabulary",
+    "topicId": "phrasal-verbs",
+    "objective": "Interpret pick up as collect a person or item from a stated location",
+    "difficulty": "easy",
+    "text": "The courier will pick up the parcel from the reception desk at noon. What does pick up mean?",
+    "options": [
+      "Collect",
+      "Drop",
+      "Delay",
+      "Reject"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Pick up means collect a person or thing from a place. The courier will collect the parcel from reception.",
+      "Drop can mean release or leave something. The courier is taking the parcel away from reception.",
+      "Delay means postpone. Noon is the arranged time and there is no suggestion of postponement.",
+      "Reject means refuse to accept. The sentence describes a planned collection, not refusal."
+    ],
+    "rationale": "A. Correct. Pick up means collect a person or thing from a place. The courier will collect the parcel from reception.\n\nB. Incorrect. Drop can mean release or leave something. The courier is taking the parcel away from reception.\n\nC. Incorrect. Delay means postpone. Noon is the arranged time and there is no suggestion of postponement.\n\nD. Incorrect. Reject means refuse to accept. The sentence describes a planned collection, not refusal.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-e07",
+    "chapterId": "english-grammar",
+    "topicId": "noun-plurals",
+    "objective": "Recognise the standard plural knives of knife",
+    "difficulty": "easy",
+    "text": "Choose the standard plural: 'The cook placed three ___ on the tray.'",
+    "options": [
+      "knifes",
+      "knife",
+      "knives",
+      "knivs"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Knifes can occur as a verb form, but it is not the standard plural noun for the cutting tools.",
+      "Knife is singular. The number three calls for a plural noun.",
+      "Knife changes the final f sound to v in its plural spelling: knives. The number three requires plural form.",
+      "Knivs is not a standard spelling. The plural is knives, with the ending -ves."
+    ],
+    "rationale": "A. Incorrect. Knifes can occur as a verb form, but it is not the standard plural noun for the cutting tools.\n\nB. Incorrect. Knife is singular. The number three calls for a plural noun.\n\nC. Correct. Knife changes the final f sound to v in its plural spelling: knives. The number three requires plural form.\n\nD. Incorrect. Knivs is not a standard spelling. The plural is knives, with the ending -ves.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-e08",
+    "chapterId": "english-grammar",
+    "topicId": "prepositions",
+    "objective": "Use through for movement inside and out the other end of an enclosed passage",
+    "difficulty": "easy",
+    "text": "Complete the sentence: 'The train travelled ___ the tunnel from one entrance to the other.'",
+    "options": [
+      "beside",
+      "through",
+      "above",
+      "towards"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Beside means next to. The train travelled inside the tunnel.",
+      "Through describes movement into, within and out the other side of a passage. It fits the tunnel journey.",
+      "Above describes movement or position at a higher level, not inside the tunnel.",
+      "Towards indicates movement in the direction of an object, but does not establish passage inside and out the far end."
+    ],
+    "rationale": "A. Incorrect. Beside means next to. The train travelled inside the tunnel.\n\nB. Correct. Through describes movement into, within and out the other side of a passage. It fits the tunnel journey.\n\nC. Incorrect. Above describes movement or position at a higher level, not inside the tunnel.\n\nD. Incorrect. Towards indicates movement in the direction of an object, but does not establish passage inside and out the far end.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-e09",
+    "chapterId": "english-grammar",
+    "topicId": "parts-of-speech",
+    "objective": "Identify a collective noun referring to a group of ships as a unit",
+    "difficulty": "easy",
+    "text": "In 'A fleet of ships entered the harbour', what kind of noun is fleet?",
+    "options": [
+      "Adverb",
+      "Abstract noun",
+      "Proper noun",
+      "Collective noun"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "An adverb modifies a verb, adjective or another adverb. Fleet is the noun naming the group.",
+      "An abstract noun names an idea, quality or state. A fleet is a group of physical ships.",
+      "A proper noun names a particular person, place or entity. Fleet is used generically, not as a name.",
+      "A collective noun names a group regarded as a unit. Fleet here refers to a group of ships."
+    ],
+    "rationale": "A. Incorrect. An adverb modifies a verb, adjective or another adverb. Fleet is the noun naming the group.\n\nB. Incorrect. An abstract noun names an idea, quality or state. A fleet is a group of physical ships.\n\nC. Incorrect. A proper noun names a particular person, place or entity. Fleet is used generically, not as a name.\n\nD. Correct. A collective noun names a group regarded as a unit. Fleet here refers to a group of ships.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-e10",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Extract the item visitors are explicitly instructed to bring from a short original message",
+    "difficulty": "easy",
+    "text": "Read the message: 'The photography club meets at 4 p.m. beside the school gate. Students should bring their own notebooks. Cameras will be supplied by the club.' What must students bring?",
+    "options": [
+      "Tripods supplied by the club",
+      "School gate passes",
+      "Their own notebooks",
+      "Club cameras"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Tripods are not mentioned in the message. The only stated item to bring is a notebook.",
+      "The school gate is the meeting place; no gate pass requirement is stated.",
+      "The message explicitly says students should bring their own notebooks.",
+      "The club supplies cameras, so students are not instructed to bring them."
+    ],
+    "rationale": "A. Incorrect. Tripods are not mentioned in the message. The only stated item to bring is a notebook.\n\nB. Incorrect. The school gate is the meeting place; no gate pass requirement is stated.\n\nC. Correct. The message explicitly says students should bring their own notebooks.\n\nD. Incorrect. The club supplies cameras, so students are not instructed to bring them.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-e11",
+    "chapterId": "english-grammar",
+    "topicId": "subject-verb-agreement",
+    "objective": "Use singular agreement when a plural-form expression of duration is treated as one amount",
+    "difficulty": "medium",
+    "text": "Choose the standard verb when the duration is expressly treated as a single allowance: 'Two hours, considered as one time period, ___ sufficient for this task.'",
+    "options": [
+      "is",
+      "have been",
+      "are",
+      "were"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Two hours denotes a single amount of time in this sentence. When a duration is considered as one quantity, singular agreement is natural: is enough time.",
+      "Have been is plural present-perfect auxiliary agreement. The statement is a present evaluation using singular is.",
+      "Are would treat the hours as separate plural entities, but the sentence assesses the total duration as one amount.",
+      "Were is plural past tense and does not match the intended present judgement of a single duration."
+    ],
+    "rationale": "A. Correct. Two hours denotes a single amount of time in this sentence. When a duration is considered as one quantity, singular agreement is natural: is enough time.\n\nB. Incorrect. Have been is plural present-perfect auxiliary agreement. The statement is a present evaluation using singular is.\n\nC. Incorrect. Are would treat the hours as separate plural entities, but the sentence assesses the total duration as one amount.\n\nD. Incorrect. Were is plural past tense and does not match the intended present judgement of a single duration.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-e12",
+    "chapterId": "english-grammar",
+    "topicId": "articles",
+    "objective": "Use definite article before an ordinal specifying a unique position in an ordered list",
+    "difficulty": "medium",
+    "text": "Fill in the blank: 'This is ___ third paragraph of the notice, not the second.'",
+    "options": [
+      "a",
+      "some",
+      "an",
+      "the"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "A third paragraph could mean one additional paragraph, but the contrast with the second identifies the specific third position.",
+      "Some cannot identify one uniquely positioned paragraph in this context.",
+      "An is used before a vowel sound; third begins with a consonant sound and the ordinal position is definite.",
+      "The definite article identifies a specific position in the notice. Third marks the unique third paragraph in its ordered sequence."
+    ],
+    "rationale": "A. Incorrect. A third paragraph could mean one additional paragraph, but the contrast with the second identifies the specific third position.\n\nB. Incorrect. Some cannot identify one uniquely positioned paragraph in this context.\n\nC. Incorrect. An is used before a vowel sound; third begins with a consonant sound and the ordinal position is definite.\n\nD. Correct. The definite article identifies a specific position in the notice. Third marks the unique third paragraph in its ordered sequence.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-e13",
+    "chapterId": "english-grammar",
+    "topicId": "tenses",
+    "objective": "Use future continuous for an activity expected to be in progress at an explicitly future time",
+    "difficulty": "medium",
+    "text": "Choose the best form: 'At exactly 10 a.m. tomorrow, the technicians ___ the new system; the installation is scheduled from 9 to 11.'",
+    "options": [
+      "installed",
+      "will be installing",
+      "have been installing",
+      "will have installed"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Installed is simple past and would describe an earlier completed event, not tomorrow's ongoing installation.",
+      "The activity will be in progress at 10 a.m. tomorrow because the scheduled interval is 9–11. Future continuous uses will be plus the -ing form.",
+      "Have been installing is present perfect continuous, relating an activity up to the present. The target time is explicitly tomorrow.",
+      "Will have installed describes completion by a future time. The schedule indicates installation will still be in progress at 10."
+    ],
+    "rationale": "A. Incorrect. Installed is simple past and would describe an earlier completed event, not tomorrow's ongoing installation.\n\nB. Correct. The activity will be in progress at 10 a.m. tomorrow because the scheduled interval is 9–11. Future continuous uses will be plus the -ing form.\n\nC. Incorrect. Have been installing is present perfect continuous, relating an activity up to the present. The target time is explicitly tomorrow.\n\nD. Incorrect. Will have installed describes completion by a future time. The schedule indicates installation will still be in progress at 10.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-e14",
+    "chapterId": "english-grammar",
+    "topicId": "voice",
+    "objective": "Use a to-infinitive in the passive causative construction be made to perform an action",
+    "difficulty": "medium",
+    "text": "Change the active sentence into the correct passive form: 'The supervisor made the trainees repeat the safety instructions.'",
+    "options": [
+      "The safety instructions were made to repeat the trainees.",
+      "The trainees were made repeat the safety instructions by the supervisor.",
+      "The trainees were made to repeat the safety instructions by the supervisor.",
+      "The trainees were making to repeat the safety instructions."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This reverses the roles: the trainees are the people required to repeat the instructions, which cannot themselves repeat the trainees.",
+      "Passive made requires the to-infinitive. Removing to creates a non-standard construction.",
+      "In the active causative, make takes an object and bare infinitive. In the passive, the object becomes subject, and were made is followed by to repeat.",
+      "Were making is an active continuous form. It does not convey that the supervisor compelled the trainees."
+    ],
+    "rationale": "A. Incorrect. This reverses the roles: the trainees are the people required to repeat the instructions, which cannot themselves repeat the trainees.\n\nB. Incorrect. Passive made requires the to-infinitive. Removing to creates a non-standard construction.\n\nC. Correct. In the active causative, make takes an object and bare infinitive. In the passive, the object becomes subject, and were made is followed by to repeat.\n\nD. Incorrect. Were making is an active continuous form. It does not convey that the supervisor compelled the trainees.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-e15",
+    "chapterId": "english-grammar",
+    "topicId": "sentence-improvement",
+    "objective": "Remove redundant back after return when conveying movement to a place already visited",
+    "difficulty": "medium",
+    "text": "Select the most concise standard version without changing the meaning: 'After lunch, we returned back to the office.'",
+    "options": [
+      "After lunch, we returned to back the office.",
+      "After lunch, we returned to the office.",
+      "After lunch, we went back returned the office.",
+      "After lunch, we returned again back the office."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "To back the office is not a grammatical destination phrase in this sentence.",
+      "Return already means go or come back to a previous place. Removing the redundant back keeps the meaning clear and concise.",
+      "Went back and returned express the same movement and cannot be placed together in this way.",
+      "Again back adds redundant wording and the preposition to is missing before the office."
+    ],
+    "rationale": "A. Incorrect. To back the office is not a grammatical destination phrase in this sentence.\n\nB. Correct. Return already means go or come back to a previous place. Removing the redundant back keeps the meaning clear and concise.\n\nC. Incorrect. Went back and returned express the same movement and cannot be placed together in this way.\n\nD. Incorrect. Again back adds redundant wording and the preposition to is missing before the office.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-e16",
+    "chapterId": "english-vocabulary",
+    "topicId": "confusable-words",
+    "objective": "Distinguish imminent as about to happen from eminent as distinguished in status",
+    "difficulty": "medium",
+    "text": "Choose the correct word: 'Dark clouds and thunder suggested that a storm was ___.'",
+    "options": [
+      "emissary",
+      "immense",
+      "eminent",
+      "imminent"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "An emissary is a person sent on a mission or as a representative. The word does not describe an approaching storm.",
+      "Immense means extremely large. The sentence describes nearness in time, not necessarily the storm's size.",
+      "Eminent means famous, distinguished or highly regarded, usually describing a person or position. It does not mean about to happen.",
+      "Imminent means likely to happen very soon. The dark clouds and thunder indicate that a storm may be approaching."
+    ],
+    "rationale": "A. Incorrect. An emissary is a person sent on a mission or as a representative. The word does not describe an approaching storm.\n\nB. Incorrect. Immense means extremely large. The sentence describes nearness in time, not necessarily the storm's size.\n\nC. Incorrect. Eminent means famous, distinguished or highly regarded, usually describing a person or position. It does not mean about to happen.\n\nD. Correct. Imminent means likely to happen very soon. The dark clouds and thunder indicate that a storm may be approaching.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-e17",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Interpret keep a straight face as refrain from visibly laughing despite amusement",
+    "difficulty": "medium",
+    "text": "The actor had to keep a straight face while his colleague delivered a ridiculous line. What did he have to do?",
+    "options": [
+      "Keep his expression serious without laughing",
+      "Speak in a louder voice",
+      "Stare only straight ahead",
+      "Stand perfectly upright"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Keeping a straight face means retaining a serious expression even when something is funny. The ridiculous line provides that context.",
+      "The idiom has nothing to do with how loudly he speaks.",
+      "The expression concerns facial reaction, not the direction in which the actor looks.",
+      "Standing upright refers to posture, not whether the actor suppresses laughter."
+    ],
+    "rationale": "A. Correct. Keeping a straight face means retaining a serious expression even when something is funny. The ridiculous line provides that context.\n\nB. Incorrect. The idiom has nothing to do with how loudly he speaks.\n\nC. Incorrect. The expression concerns facial reaction, not the direction in which the actor looks.\n\nD. Incorrect. Standing upright refers to posture, not whether the actor suppresses laughter.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-e18",
+    "chapterId": "english-comprehension",
+    "topicId": "sentence-order",
+    "objective": "Arrange a comparison paragraph by introducing two objects then linking the first and contrasted second before drawing a conclusion",
+    "difficulty": "medium",
+    "text": "Arrange the sentences into a coherent paragraph. P: The second tray, by contrast, was kept in shade, although both received the same quantity of water. Q: This comparison helped the class discuss the role of sunlight. R: To compare sunlight exposure, the class placed two trays of seedlings in different parts of the room. S: The first tray was placed near a bright window.",
+    "options": [
+      "S-P-Q-R",
+      "Q-R-P-S",
+      "R-S-P-Q",
+      "P-R-Q-S"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "S mentions the first tray before R establishes the comparison, and Q concludes before R introduces the overall experiment.",
+      "Q refers to this comparison before any description of it. P precedes the first tray and therefore lacks its contrast.",
+      "R introduces the two trays and the purpose of the comparison. S describes the first tray, P contrasts the second, and Q draws a conclusion from both observations.",
+      "P begins with the second tray by contrast without a preceding first-tray description. Q also appears before S completes the comparison."
+    ],
+    "rationale": "A. Incorrect. S mentions the first tray before R establishes the comparison, and Q concludes before R introduces the overall experiment.\n\nB. Incorrect. Q refers to this comparison before any description of it. P precedes the first tray and therefore lacks its contrast.\n\nC. Correct. R introduces the two trays and the purpose of the comparison. S describes the first tray, P contrasts the second, and Q draws a conclusion from both observations.\n\nD. Incorrect. P begins with the second tray by contrast without a preceding first-tray description. Q also appears before S completes the comparison.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-e19",
+    "chapterId": "english-comprehension",
+    "topicId": "word-reference",
+    "objective": "Identify such steps as reference to the two explicitly mentioned preceding actions",
+    "difficulty": "medium",
+    "text": "Read the passage: 'The café began serving water in reusable glasses and stopped offering plastic straws unless requested. Such steps reduced the amount of single-use waste.' What are such steps?",
+    "options": [
+      "Serving water only in plastic cups",
+      "Increasing the number of straws offered",
+      "Measuring the café's daily sales",
+      "Serving water in reusable glasses and limiting plastic straws"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The passage says reusable glasses, not only plastic cups.",
+      "The café limited straws rather than increasing the number offered.",
+      "Sales measurements are not mentioned. The phrase points to the preceding waste-reduction actions.",
+      "Such steps refers to the two actions described immediately before it: reusable glasses and restricted straws."
+    ],
+    "rationale": "A. Incorrect. The passage says reusable glasses, not only plastic cups.\n\nB. Incorrect. The café limited straws rather than increasing the number offered.\n\nC. Incorrect. Sales measurements are not mentioned. The phrase points to the preceding waste-reduction actions.\n\nD. Correct. Such steps refers to the two actions described immediately before it: reusable glasses and restricted straws.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-e20",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Use therefore as a sentence-level connector expressing a conclusion drawn from a stated reason",
+    "difficulty": "medium",
+    "text": "Choose the best completion: 'The road is closed for repairs. ___, buses will use the temporary route.'",
+    "options": [
+      "Meanwhile",
+      "Therefore",
+      "Nevertheless",
+      "Similarly"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Meanwhile signals events occurring at the same time, but does not explicitly express the logical result.",
+      "Therefore introduces a consequence or conclusion. The closure explains why buses must use a different route.",
+      "Nevertheless introduces contrast despite a preceding fact. Using a temporary route is a consequence of closure, not an unexpected contrast.",
+      "Similarly introduces a comparison with a like action. No parallel action is supplied here."
+    ],
+    "rationale": "A. Incorrect. Meanwhile signals events occurring at the same time, but does not explicitly express the logical result.\n\nB. Correct. Therefore introduces a consequence or conclusion. The closure explains why buses must use a different route.\n\nC. Incorrect. Nevertheless introduces contrast despite a preceding fact. Using a temporary route is a consequence of closure, not an unexpected contrast.\n\nD. Incorrect. Similarly introduces a comparison with a like action. No parallel action is supplied here.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-e21",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify equivocal as ambiguous or open to different interpretations",
+    "difficulty": "difficult",
+    "text": "The spokesperson gave an equivocal reply: one listener understood it as a promise, while another heard no commitment at all. What does equivocal mean?",
+    "options": [
+      "Completely irrelevant to the discussion",
+      "Delivered with exceptional speed",
+      "Open to more than one interpretation",
+      "Unmistakably clear"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The answer could concern the discussion and still be ambiguous. Nothing says it was irrelevant.",
+      "The distinction is about meaning, not how fast the reply was spoken.",
+      "Equivocal means ambiguous or capable of different interpretations. The listeners drew conflicting meanings from the same reply.",
+      "Unmistakably clear is opposite to the ambiguity shown by the listeners' different interpretations."
+    ],
+    "rationale": "A. Incorrect. The answer could concern the discussion and still be ambiguous. Nothing says it was irrelevant.\n\nB. Incorrect. The distinction is about meaning, not how fast the reply was spoken.\n\nC. Correct. Equivocal means ambiguous or capable of different interpretations. The listeners drew conflicting meanings from the same reply.\n\nD. Incorrect. Unmistakably clear is opposite to the ambiguity shown by the listeners' different interpretations.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-e22",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Identify a numismatist as a specialist or collector studying coins and currency",
+    "difficulty": "difficult",
+    "text": "Choose the word for a person who studies or collects coins and other forms of currency.",
+    "options": [
+      "Numismatist",
+      "Calligrapher",
+      "Geologist",
+      "Philatelist"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A numismatist studies or collects coins and currency, including their historical origin and design.",
+      "A calligrapher practises decorative or skilful handwriting. That is not coin study or collecting.",
+      "A geologist studies rocks, Earth materials and geological processes.",
+      "A philatelist studies or collects postage stamps rather than currency."
+    ],
+    "rationale": "A. Correct. A numismatist studies or collects coins and currency, including their historical origin and design.\n\nB. Incorrect. A calligrapher practises decorative or skilful handwriting. That is not coin study or collecting.\n\nC. Incorrect. A geologist studies rocks, Earth materials and geological processes.\n\nD. Incorrect. A philatelist studies or collects postage stamps rather than currency.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-e23",
+    "chapterId": "english-grammar",
+    "topicId": "sentence-improvement",
+    "objective": "Apply subject-auxiliary inversion after a fronted restrictive only by phrase",
+    "difficulty": "difficult",
+    "text": "Choose the standard version: 'Only by carefully checking the labels the volunteers discovered the mistake.'",
+    "options": [
+      "Only by carefully checking the labels the volunteers discover the mistake yesterday.",
+      "Only by carefully checking the labels did the volunteers discover the mistake.",
+      "Only by carefully checking the labels the volunteers did discover the mistake.",
+      "Only by carefully checking the labels did the volunteers discovered the mistake."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The sentence has no inversion, and the simple present discover conflicts with the explicitly past time yesterday.",
+      "A fronted restrictive phrase beginning Only by requires subject-auxiliary inversion in the main clause. Did precedes the volunteers and is followed by the base verb discover.",
+      "The auxiliary remains after the subject, missing the required inversion after the fronted Only by phrase.",
+      "Did supplies the past tense, so the following verb must be discover, not discovered."
+    ],
+    "rationale": "A. Incorrect. The sentence has no inversion, and the simple present discover conflicts with the explicitly past time yesterday.\n\nB. Correct. A fronted restrictive phrase beginning Only by requires subject-auxiliary inversion in the main clause. Did precedes the volunteers and is followed by the base verb discover.\n\nC. Incorrect. The auxiliary remains after the subject, missing the required inversion after the fronted Only by phrase.\n\nD. Incorrect. Did supplies the past tense, so the following verb must be discover, not discovered.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-e24",
+    "chapterId": "english-comprehension",
+    "topicId": "interpretation",
+    "objective": "Identify the necessary assumption behind a recommendation to replace two differently located collection boxes with one",
+    "difficulty": "difficult",
+    "text": "Read the passage: 'A library has two book-return boxes at separate entrances. Both are roughly half full at the end of most days. A manager suggests replacing them with one box of the same size to reduce collection work, arguing that the combined daily volume should fit. She proposes placing it at the main entrance.' Which assumption is necessary if the proposal is to work without inconvenience?",
+    "options": [
+      "The two existing boxes contain exactly equal numbers of books every day.",
+      "The library will stop receiving returned books on busy days.",
+      "Every visitor enters the library through the main entrance already.",
+      "Users of the other entrance can reasonably reach the main-entrance box."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The proposal depends on combined capacity, not exact equality of the separate contributions every day.",
+      "Stopping returns on busy days would defeat the purpose of the return boxes. It is not necessary for the proposal to work.",
+      "It is not necessary for every visitor to use the main entrance already. Users of the other entrance may take an easy route to the single box.",
+      "Capacity alone does not address location. For one box to serve both entrances without inconvenience, people who used the other box must be able to reach the remaining one reasonably easily."
+    ],
+    "rationale": "A. Incorrect. The proposal depends on combined capacity, not exact equality of the separate contributions every day.\n\nB. Incorrect. Stopping returns on busy days would defeat the purpose of the return boxes. It is not necessary for the proposal to work.\n\nC. Incorrect. It is not necessary for every visitor to use the main entrance already. Users of the other entrance may take an easy route to the single box.\n\nD. Correct. Capacity alone does not address location. For one box to serve both entrances without inconvenience, people who used the other box must be able to reach the remaining one reasonably easily.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-e25",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Use dispel to describe removing a misconception or uncertainty through clear information",
+    "difficulty": "difficult",
+    "text": "Choose the best word: 'To ___ rumours about the revised timetable, the principal published the exact schedule on the noticeboard.'",
+    "options": [
+      "dispel",
+      "foster",
+      "withhold",
+      "prolong"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Dispel means remove or clear away a doubtful belief, fear or rumour. Publishing exact information can correct speculation about the timetable.",
+      "Foster means encourage or promote. The notice is intended to remove rumours, not encourage them.",
+      "Withhold means keep something back, often information. The principal released the schedule instead of keeping it back.",
+      "Prolong means make something last longer. Publishing exact information is intended to end speculation, not extend it."
+    ],
+    "rationale": "A. Correct. Dispel means remove or clear away a doubtful belief, fear or rumour. Publishing exact information can correct speculation about the timetable.\n\nB. Incorrect. Foster means encourage or promote. The notice is intended to remove rumours, not encourage them.\n\nC. Incorrect. Withhold means keep something back, often information. The principal released the schedule instead of keeping it back.\n\nD. Incorrect. Prolong means make something last longer. Publishing exact information is intended to end speculation, not extend it.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  }
+]
