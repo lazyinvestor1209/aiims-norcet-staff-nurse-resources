@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "status": "Author reviewed; independent peer review pending",
+  "baseCommit": "0409f523a1b4e6ba2c66c7b087d98b5a4908f013",
+  "baseTree": "28d6dbe71963ba6b6a79aa0e049ca9e20270c6cf",
+  "baseCatalogCount": 1420,
+  "profileId": "cpo-2026-paper1",
+  "mockId": "cpo-2026-paper1-mock-01",
+  "section": "reasoning",
+  "officialSyllabus": "SSC CPO 2026 notice §12.9.1.1 p17",
+  "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17",
+  "count": 25,
+  "difficulty": [
+    10,
+    10,
+    5
+  ],
+  "answerDistribution": [
+    7,
+    6,
+    6,
+    6
+  ],
+  "answerKey": "AABADDCCADBBADDCCABDCCBAB",
+  "optionRationales": 100,
+  "sha256": "d07649abf085954a6a13df0610a9aee7c5d607b34151918e6db6aac90b8036a3",
+  "normalization": "NFKC lowercase Unicode letters/numbers only",
+  "duplicateChecks": {
+    "canonical1420AndIntra25": {
+      "id": 0,
+      "text": 0,
+      "objective": 0,
+      "rationale": 0
+    },
+    "crossCandidate": "Pending exact other CPO section artifacts; all other sections are independently authored."
+  },
+  "taxonomyChanges": 0,
+  "publication": "Evidence only; no catalog, runtime, or main changes."
+}
