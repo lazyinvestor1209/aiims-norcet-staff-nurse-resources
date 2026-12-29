@@ -163,7 +163,7 @@ def question(page,num,exam,stem,opts,subject,challenge=False,difficulty=None):
         tx(d,(64,1114),'Think of your answer, then swipe.',27,BRAND,True)
         icon(d,978,1111,'arrow',34,BRAND,4)
     footer(d,page)
-    return promo_comment_prompt(im,'Comment Q3: A, B, C or D. Save & share!')
+    return im
 def answer(page,num,exam,letter,title,explain,tip,subject,difficulty=None):
     im=bg();d=ImageDraw.Draw(im);header(im,d,subject)
     rr(d,(36,166,1044,1191),32,DEEP)
@@ -230,4 +230,4 @@ def promo(page=6,stats=None):
     icon(d,69,1111,'telegram',34,BRAND,3);tx(d,(119,1112),TG,28,BRAND,True)
     tx(d,(1016,1165),'FOLLOW US',23,BRAND,True,'rt')
     footer(d,page)
-    return im
+    return promo_comment_prompt(im,'Comment Q3: A, B, C or D. Save & share!')
