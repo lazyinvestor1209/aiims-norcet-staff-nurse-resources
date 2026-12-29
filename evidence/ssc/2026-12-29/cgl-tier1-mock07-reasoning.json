@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m07-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "semantic-analogy",
+    "objective": "Relate an item to its intended protective container",
+    "difficulty": "easy",
+    "text": "Spectacles : case :: letter : ?",
+    "options": [
+      "Pen",
+      "Stamp",
+      "Envelope",
+      "Postbox"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "A pen is a tool for writing a letter, not its container.",
+      "A stamp indicates postage, not a container.",
+      "A case encloses spectacles for protection; an envelope encloses a letter for protection and delivery.",
+      "A postbox collects letters for delivery; it is not the immediate envelope around one letter."
+    ],
+    "rationale": "A. Incorrect. A pen is a tool for writing a letter, not its container.\n\nB. Incorrect. A stamp indicates postage, not a container.\n\nC. Correct. A case encloses spectacles for protection; an envelope encloses a letter for protection and delivery.\n\nD. Incorrect. A postbox collects letters for delivery; it is not the immediate envelope around one letter.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Continue a sequence whose consecutive differences repeat in an alternating two-step pattern",
+    "difficulty": "easy",
+    "text": "Complete: 6, 10, 17, 21, 28, 32, ?",
+    "options": [
+      "39",
+      "36",
+      "43",
+      "40"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Differences are +4,+7,+4,+7,+4. The next repeated increment is +7, so 32+7=39.",
+      "36 adds 4 twice in succession.",
+      "43 adds both increments at once, skipping a term.",
+      "40 adds 8, which does not follow the repeated increments."
+    ],
+    "rationale": "A. Correct. Differences are +4,+7,+4,+7,+4. The next repeated increment is +7, so 32+7=39.\n\nB. Incorrect. 36 adds 4 twice in succession.\n\nC. Incorrect. 43 adds both increments at once, skipping a term.\n\nD. Incorrect. 40 adds 8, which does not follow the repeated increments.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "classification",
+    "objective": "Classify a four-letter string by the equality pattern of outer and inner positions",
+    "difficulty": "easy",
+    "text": "Which string has the pattern XYYX, where X and Y stand for different letters?",
+    "options": [
+      "AABB",
+      "MNMN",
+      "ABAB",
+      "MNNM"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "AABB follows XXYY.",
+      "MNMN alternates M and N, following XYXY.",
+      "ABAB follows XYXY.",
+      "MNNM is M N N M: first and last the same, middle two the other same letter, so XYYX."
+    ],
+    "rationale": "A. Incorrect. AABB follows XXYY.\n\nB. Incorrect. MNMN alternates M and N, following XYXY.\n\nC. Incorrect. ABAB follows XYXY.\n\nD. Correct. MNNM is M N N M: first and last the same, middle two the other same letter, so XYYX.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "letter-series",
+    "objective": "Continue two interleaved alphabetic sequences with distinct fixed steps",
+    "difficulty": "easy",
+    "text": "Complete the series A, Z, C, W, E, T, G, ?",
+    "options": [
+      "Q",
+      "S",
+      "P",
+      "R"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Odd positions are A,C,E,G advancing two; even positions Z,W,T move backwards three letters. T−3=Q.",
+      "S is only one step backwards from T.",
+      "P is four steps backwards from T.",
+      "R is two steps backwards."
+    ],
+    "rationale": "A. Correct. Odd positions are A,C,E,G advancing two; even positions Z,W,T move backwards three letters. T−3=Q.\n\nB. Incorrect. S is only one step backwards from T.\n\nC. Incorrect. P is four steps backwards from T.\n\nD. Incorrect. R is two steps backwards.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "spatial-orientation",
+    "objective": "Infer relative bearing between two positions on perpendicular directions from the same origin",
+    "difficulty": "easy",
+    "text": "On a map with north at the top, P is directly north of the starting point and Q is directly east. In which general direction is Q from P?",
+    "options": [
+      "North-west",
+      "North-east",
+      "South-east",
+      "South-west"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "North-west is above and left.",
+      "North-east would be above and right of P; Q is below P.",
+      "Travel from P down toward the starting horizontal level and right toward Q. Down means south and right means east, so Q is south-east of P.",
+      "South-west is down and left, but Q is east."
+    ],
+    "rationale": "A. Incorrect. North-west is above and left.\n\nB. Incorrect. North-east would be above and right of P; Q is below P.\n\nC. Correct. Travel from P down toward the starting horizontal level and right toward Q. Down means south and right means east, so Q is south-east of P.\n\nD. Incorrect. South-west is down and left, but Q is east.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "arithmetical-reasoning",
+    "objective": "Use comparison of equal positive multipliers to identify an inequality preserved under multiplication",
+    "difficulty": "easy",
+    "text": "If 7>4, which statement must be true when both numbers are multiplied by the same positive number k?",
+    "options": [
+      "7+k<4+k",
+      "7k<4k",
+      "7k>4k",
+      "7k=4k"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Adding an equal quantity also preserves the original greater-than relation, not less-than.",
+      "Multiplying by a positive number does not reverse the inequality.",
+      "A positive multiplier preserves order. Since 7−4=3>0, 7k−4k=3k>0, so 7k>4k.",
+      "Equality cannot result for any positive k."
+    ],
+    "rationale": "A. Incorrect. Adding an equal quantity also preserves the original greater-than relation, not less-than.\n\nB. Incorrect. Multiplying by a positive number does not reverse the inequality.\n\nC. Correct. A positive multiplier preserves order. Since 7−4=3>0, 7k−4k=3k>0, so 7k>4k.\n\nD. Incorrect. Equality cannot result for any positive k.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "objective": "Find the number of letters remaining when every vowel is removed from a fixed word",
+    "difficulty": "easy",
+    "text": "Remove all vowels A, E, I, O, U from the word EDUCATION. How many letters remain?",
+    "options": [
+      "3",
+      "5",
+      "9",
+      "4"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Three omits one of the four consonants.",
+      "Five is the number of vowels removed.",
+      "Nine is the original length.",
+      "The nine letters are E D U C A T I O N. Remove E,U,A,I,O. D,C,T,N remain, four letters."
+    ],
+    "rationale": "A. Incorrect. Three omits one of the four consonants.\n\nB. Incorrect. Five is the number of vowels removed.\n\nC. Incorrect. Nine is the original length.\n\nD. Correct. The nine letters are E D U C A T I O N. Remove E,U,A,I,O. D,C,T,N remain, four letters.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "visual-discrimination",
+    "objective": "Identify counterpart after exchanging filled and empty cells in a fixed binary pattern",
+    "difficulty": "easy",
+    "text": "A row is ● ○ ○ ● ○. Interchange every filled circle ● with an empty circle ○, and vice versa, without moving positions. What is the new row?",
+    "options": [
+      "○ ○ ● ● ○",
+      "○ ● ○ ○ ●",
+      "● ○ ○ ● ○",
+      "○ ● ● ○ ●"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This does not swap every position.",
+      "The third cell should be filled and fourth empty; the third is incorrectly empty.",
+      "This is unchanged.",
+      "The original positions 1 and 4 are filled, so they become empty. Positions 2,3,5 become filled. Result ○ ● ● ○ ●."
+    ],
+    "rationale": "A. Incorrect. This does not swap every position.\n\nB. Incorrect. The third cell should be filled and fourth empty; the third is incorrectly empty.\n\nC. Incorrect. This is unchanged.\n\nD. Correct. The original positions 1 and 4 are filled, so they become empty. Positions 2,3,5 become filled. Result ○ ● ● ○ ●.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Identify whether a date exists from the ordinary month length rather than leap-day rule",
+    "difficulty": "easy",
+    "text": "Which written date does not exist in the Gregorian calendar in any year?",
+    "options": [
+      "30 September",
+      "30 February",
+      "31 March",
+      "29 February"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "September has 30 days.",
+      "February has 28 days in ordinary years and 29 in leap years; 30 February is never valid.",
+      "March always has 31 days.",
+      "29 February exists in leap years."
+    ],
+    "rationale": "A. Incorrect. September has 30 days.\n\nB. Correct. February has 28 days in ordinary years and 29 in leap years; 30 February is never valid.\n\nC. Incorrect. March always has 31 days.\n\nD. Incorrect. 29 February exists in leap years.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-classification",
+    "objective": "Identify composite number that is a product of exactly two distinct given primes",
+    "difficulty": "easy",
+    "text": "Which number equals the product of exactly the two distinct prime numbers 7 and 11?",
+    "options": [
+      "121",
+      "18",
+      "49",
+      "77"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "121=11×11 also repeats one prime.",
+      "18 is their sum.",
+      "49=7×7 uses the same prime twice.",
+      "7×11=77. Both factors are distinct primes and their product is the required number."
+    ],
+    "rationale": "A. Incorrect. 121=11×11 also repeats one prime.\n\nB. Incorrect. 18 is their sum.\n\nC. Incorrect. 49=7×7 uses the same prime twice.\n\nD. Correct. 7×11=77. Both factors are distinct primes and their product is the required number.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Decode adjacent symbol-pair swaps with an unchanged unpaired final symbol",
+    "difficulty": "medium",
+    "text": "A code swaps the first and second letters, third and fourth letters, and so on. If the final letter has no partner, it stays in place. How is TABLE encoded?",
+    "options": [
+      "TALBE",
+      "ATBLE",
+      "ATBEL",
+      "ATLBE"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "TALBE leaves the first pair TA unswapped.",
+      "ATBLE swaps only the first pair, leaving B and L unchanged.",
+      "ATBEL wrongly moves unpaired E from the last position.",
+      "Pair TA becomes AT; pair BL becomes LB; E remains at the end. Concatenate AT+LB+E=ATLBE."
+    ],
+    "rationale": "A. Incorrect. TALBE leaves the first pair TA unswapped.\n\nB. Incorrect. ATBLE swaps only the first pair, leaving B and L unchanged.\n\nC. Incorrect. ATBEL wrongly moves unpaired E from the last position.\n\nD. Correct. Pair TA becomes AT; pair BL becomes LB; E remains at the end. Concatenate AT+LB+E=ATLBE.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "syllogism",
+    "objective": "Recognise that two subsets of the same larger category need not overlap",
+    "difficulty": "medium",
+    "text": "All P are R, and all Q are R. Nothing else is known. Which conclusion must follow?",
+    "options": [
+      "Some P must be Q",
+      "All objects in P or Q are R",
+      "All P are Q",
+      "No P is Q"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The statements do not force any overlap or establish the existence of P or Q.",
+      "Any object in P is R by the first statement, and any object in Q is R by the second. Therefore their union is contained within R.",
+      "Belonging to the same larger category does not make P a subset of Q.",
+      "P and Q may overlap or be disjoint; no definite conclusion about overlap follows."
+    ],
+    "rationale": "A. Incorrect. The statements do not force any overlap or establish the existence of P or Q.\n\nB. Correct. Any object in P is R by the first statement, and any object in Q is R by the second. Therefore their union is contained within R.\n\nC. Incorrect. Belonging to the same larger category does not make P a subset of Q.\n\nD. Incorrect. P and Q may overlap or be disjoint; no definite conclusion about overlap follows.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Determine a required object from fixed endpoint occupancy and exclusion of adjacency",
+    "difficulty": "medium",
+    "text": "Four different folders A, B, C, D are laid in a row. A occupies the left end and B cannot be next to A or D. Which folder must occupy the right end?",
+    "options": [
+      "D",
+      "C",
+      "B",
+      "A"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "B would have to be in position 3 if D were at position 4, making B adjacent to D.",
+      "C must be in position 3 between D and B.",
+      "B cannot be in position 2 because A is at 1. If B were in position 3, both positions 2 and 4 would neighbour B, so D could not be placed. Thus B must be in position 4, with C at 3 and D at 2.",
+      "A is already fixed at the left end."
+    ],
+    "rationale": "A. Incorrect. B would have to be in position 3 if D were at position 4, making B adjacent to D.\n\nB. Incorrect. C must be in position 3 between D and B.\n\nC. Correct. B cannot be in position 2 because A is at 1. If B were in position 3, both positions 2 and 4 would neighbour B, so D could not be placed. Thus B must be in position 4, with C at 3 and D at 2.\n\nD. Incorrect. A is already fixed at the left end.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "clock-reasoning",
+    "objective": "Recognise that a constant clock offset cancels when calculating elapsed time",
+    "difficulty": "medium",
+    "text": "At actual noon, a clock shows 12:08 because it is exactly eight minutes fast. Its error stays constant. A meeting later begins when this clock shows 13:35 and ends when it shows 14:20. What was the actual elapsed meeting time?",
+    "options": [
+      "53 min",
+      "37 min",
+      "45 min",
+      "1 h 5 min"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Adding eight to the difference incorrectly treats constant offset as elapsed time.",
+      "Subtracting eight minutes from the difference incorrectly applies a constant offset twice in different ways.",
+      "Actual start=13:27 and actual end=14:12. Difference: 13:27 to 14:00 is 33 minutes, plus 12=45. Shortcut: the same offset cancels in both times, so 14:20−13:35=45 min.",
+      "65 minutes exceeds the difference between the recorded times."
+    ],
+    "rationale": "A. Incorrect. Adding eight to the difference incorrectly treats constant offset as elapsed time.\n\nB. Incorrect. Subtracting eight minutes from the difference incorrectly applies a constant offset twice in different ways.\n\nC. Correct. Actual start=13:27 and actual end=14:12. Difference: 13:27 to 14:00 is 33 minutes, plus 12=45. Shortcut: the same offset cancels in both times, so 14:20−13:35=45 min.\n\nD. Incorrect. 65 minutes exceeds the difference between the recorded times.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Determine maximum number of whole batches with simultaneous resource constraints and surplus",
+    "difficulty": "medium",
+    "text": "One batch of a mixture needs 3 units of A and 5 units of B. A store has 23 units A and 38 units B. How many complete batches can it make without replenishment?",
+    "options": [
+      "8",
+      "7",
+      "9",
+      "6"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Eight requires 24 A and 40 B, exceeding both amounts.",
+      "A permits floor(23÷3)=7 batches (2 A left). B permits floor(38÷5)=7 (3 B left). Both constraints must hold, so the maximum is 7.",
+      "Nine requires even more resources.",
+      "Six is possible, but seven batches require 21 A and 35 B, which fit."
+    ],
+    "rationale": "A. Incorrect. Eight requires 24 A and 40 B, exceeding both amounts.\n\nB. Correct. A permits floor(23÷3)=7 batches (2 A left). B permits floor(38÷5)=7 (3 B left). Both constraints must hold, so the maximum is 7.\n\nC. Incorrect. Nine requires even more resources.\n\nD. Incorrect. Six is possible, but seven batches require 21 A and 35 B, which fit.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-analogy",
+    "objective": "Apply a transformation taking a two-digit number to the absolute difference of its squared digits",
+    "difficulty": "medium",
+    "text": "If 42 : 12 and 83 : 55, what is 75 : ?",
+    "options": [
+      "26",
+      "24",
+      "28",
+      "14"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "26 is not the squared-digit difference.",
+      "The rule is |tens²−units²|. 42 gives |16−4|=12; 83 gives |64−9|=55. For 75, |49−25|=24.",
+      "28 does not equal the squared-digit difference.",
+      "14 is twice 7, unrelated to the rule."
+    ],
+    "rationale": "A. Incorrect. 26 is not the squared-digit difference.\n\nB. Correct. The rule is |tens²−units²|. 42 gives |16−4|=12; 83 gives |64−9|=55. For 75, |49−25|=24.\n\nC. Incorrect. 28 does not equal the squared-digit difference.\n\nD. Incorrect. 14 is twice 7, unrelated to the rule.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "critical-thinking",
+    "objective": "Identify an experiment that controls the relevant comparison factor and isolates one intervention",
+    "difficulty": "medium",
+    "text": "To test whether a new study technique improves scores, which comparison best isolates its effect?",
+    "options": [
+      "Randomly assign similar students to new/old techniques, use the same test and equal study time",
+      "Compare new technique users with people who took an easier test",
+      "Compare last year's highest score with this year's lowest score",
+      "Ask only students who like the new technique"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Random assignment helps balance background differences. Keeping test and study time the same reduces competing explanations, allowing a fair comparison of techniques.",
+      "Different test difficulty confounds the effect of the technique.",
+      "Comparing extreme scores across years introduces unrelated differences and does not isolate the technique.",
+      "Self-selected favourable opinions do not measure scores fairly."
+    ],
+    "rationale": "A. Correct. Random assignment helps balance background differences. Keeping test and study time the same reduces competing explanations, allowing a fair comparison of techniques.\n\nB. Incorrect. Different test difficulty confounds the effect of the technique.\n\nC. Incorrect. Comparing extreme scores across years introduces unrelated differences and does not isolate the technique.\n\nD. Incorrect. Self-selected favourable opinions do not measure scores fairly.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Find count of squares touching an exterior boundary in a rectangular unit-cell grid",
+    "difficulty": "medium",
+    "text": "A grid has 5 rows and 7 columns of unit squares. How many cells touch the outer boundary by at least one full edge?",
+    "options": [
+      "15",
+      "24",
+      "35",
+      "20"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "15 is the number of interior cells.",
+      "24 double-counts the four corner cells while adding two rows and two columns.",
+      "35 counts every square.",
+      "Total cells=5×7=35. Interior cells=3×5=15 (remove the outer row and column at both sides). Boundary cells=35−15=20. Alternatively 7+7+3+3=20."
+    ],
+    "rationale": "A. Incorrect. 15 is the number of interior cells.\n\nB. Incorrect. 24 double-counts the four corner cells while adding two rows and two columns.\n\nC. Incorrect. 35 counts every square.\n\nD. Correct. Total cells=5×7=35. Interior cells=3×5=15 (remove the outer row and column at both sides). Boundary cells=35−15=20. Alternatively 7+7+3+3=20.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "data-sufficiency",
+    "objective": "Recognise which statement uniquely determines direction of a net displacement without knowing exact distance",
+    "difficulty": "medium",
+    "text": "A person walks only east and west, then stops. In which direction from the start are they? I: Total eastward distance exceeds total westward distance. II: The total distance walked is 12 km. Which statement is sufficient?",
+    "options": [
+      "Both required",
+      "Only I",
+      "Only II",
+      "Neither sufficient"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "I already gives the direction; II is unnecessary.",
+      "If eastward distance exceeds westward distance, net displacement is east, irrespective of its magnitude. Twelve kilometres total could be distributed in many ways.",
+      "Total distance alone does not specify east versus west.",
+      "I is sufficient because the eastward total exceeds the westward total."
+    ],
+    "rationale": "A. Incorrect. I already gives the direction; II is unnecessary.\n\nB. Correct. If eastward distance exceeds westward distance, net displacement is east, irrespective of its magnitude. Twelve kilometres total could be distributed in many ways.\n\nC. Incorrect. Total distance alone does not specify east versus west.\n\nD. Incorrect. I is sufficient because the eastward total exceeds the westward total.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-completion",
+    "objective": "Infer missing cell under main-diagonal reflection from an explicitly labelled grid",
+    "difficulty": "medium",
+    "text": "A 3×3 grid's entries mirror across its main diagonal from top-left to bottom-right. The rows are A B C; B D ?; C E F. What replaces ?",
+    "options": [
+      "E",
+      "F",
+      "B",
+      "C"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The missing cell in row 2 column 3 mirrors the cell in row 3 column 2, which is E.",
+      "F is on the diagonal and reflects to itself.",
+      "B is the pair in row 1 column 2 and row 2 column 1.",
+      "C is the pair in row 1 column 3 and row 3 column 1."
+    ],
+    "rationale": "A. Correct. The missing cell in row 2 column 3 mirrors the cell in row 3 column 2, which is E.\n\nB. Incorrect. F is on the diagonal and reflects to itself.\n\nC. Incorrect. B is the pair in row 1 column 2 and row 2 column 1.\n\nD. Incorrect. C is the pair in row 1 column 3 and row 3 column 1.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-r21",
+    "chapterId": "reasoning-logical",
+    "topicId": "clock-reasoning",
+    "objective": "Calculate time span from chime intervals and combine events separated by a fixed hour schedule",
+    "difficulty": "difficult",
+    "text": "A clock sounds its first chime exactly on each hour, then sounds equally spaced chimes for that hour number. The interval between successive chimes is the same at every hour. At 5 o'clock its first and last chimes are 8 seconds apart. What is the time between the last chime at 5 and the last chime at 8 on the same day?",
+    "options": [
+      "3 h 6 s",
+      "3 h",
+      "3 h 14 s",
+      "3 h 8 s"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Five chimes have four gaps; gap=8÷4=2 seconds. At 8 there are seven gaps lasting 7×2=14 seconds. Last chime at 5 is 05:00:08, at 8 is 08:00:14. Difference=3 hours+6 seconds.",
+      "The finishing offset increases from 8 to 14 seconds, adding six seconds to three hours.",
+      "14 seconds is the total duration of the eight chimes; subtract the earlier eight seconds.",
+      "8 seconds is the duration of the five chimes, not the difference between the two hour-chime durations."
+    ],
+    "rationale": "A. Correct. Five chimes have four gaps; gap=8÷4=2 seconds. At 8 there are seven gaps lasting 7×2=14 seconds. Last chime at 5 is 05:00:08, at 8 is 08:00:14. Difference=3 hours+6 seconds.\n\nB. Incorrect. The finishing offset increases from 8 to 14 seconds, adding six seconds to three hours.\n\nC. Incorrect. 14 seconds is the total duration of the eight chimes; subtract the earlier eight seconds.\n\nD. Incorrect. 8 seconds is the duration of the five chimes, not the difference between the two hour-chime durations.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-r22",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Count ordered selections of four distinct people into named positions when two specified people must be adjacent",
+    "difficulty": "difficult",
+    "text": "Five named candidates A, B, C, D, E are available. A panel consists of exactly four people seated in a row. It must include both A and B, who must sit next to each other. How many different ordered panels are possible?",
+    "options": [
+      "18",
+      "48",
+      "36",
+      "24"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "18 counts only one internal order of A and B.",
+      "48 exceeds the three possible other-person sets multiplied by 12 orders each.",
+      "Choose two of C,D,E in 3 ways. Treat A,B as a block; there are three objects (block and two people), which can be arranged in 3!=6 ways. The block can be AB or BA (2 ways). Total=3×6×2=36.",
+      "24 does not count all three possible choices of the two other candidates with the required adjacency."
+    ],
+    "rationale": "A. Incorrect. 18 counts only one internal order of A and B.\n\nB. Incorrect. 48 exceeds the three possible other-person sets multiplied by 12 orders each.\n\nC. Correct. Choose two of C,D,E in 3 ways. Treat A,B as a block; there are three objects (block and two people), which can be arranged in 3!=6 ways. The block can be AB or BA (2 ways). Total=3×6×2=36.\n\nD. Incorrect. 24 does not count all three possible choices of the two other candidates with the required adjacency.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-r23",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Find the original three-digit code from two independent pairwise digit-sum constraints and an ordering constraint",
+    "difficulty": "difficult",
+    "text": "A code is made of three distinct digits A,B,C. A+B=9, B+C=8 and A is exactly twice C. What is ABC?",
+    "options": [
+      "271",
+      "531",
+      "711",
+      "432"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "From A+B=9 and B+C=8, subtract: A−C=1. As A=2C, 2C−C=1 so C=1 and A=2. Then B=9−2=7. Check B+C=7+1=8; code=271.",
+      "5+3=8, not 9.",
+      "7+1=8, not 9; also B and C repeat.",
+      "4+3=7, not 9."
+    ],
+    "rationale": "A. Correct. From A+B=9 and B+C=8, subtract: A−C=1. As A=2C, 2C−C=1 so C=1 and A=2. Then B=9−2=7. Check B+C=7+1=8; code=271.\n\nB. Incorrect. 5+3=8, not 9.\n\nC. Incorrect. 7+1=8, not 9; also B and C repeat.\n\nD. Incorrect. 4+3=7, not 9.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-r24",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Determine surface area of a stack of decreasing-width single-unit-thick staircase layers by counting projected faces and risers",
+    "difficulty": "difficult",
+    "text": "A solid staircase of unit cubes has four horizontal layers, each one cube high and three cubes deep. From bottom to top their widths are 4, 3, 2, 1; all align against the same left and front edges. How many unit-square faces lie on its exterior, including the base?",
+    "options": [
+      "68",
+      "52",
+      "60",
+      "48"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Front and back each show staircase areas 4+3+2+1=10, so together 20. Left side is 4×3=12. Right-facing risers total four one-high faces of depth 3, giving 12. Bottom area=4×3=12. Top-facing treads total four width-one strips of depth 3=12. Total=20+12+12+12+12=68.",
+      "52 is too low. The front and back total 20 and the other four exterior orientations total 12 each, so the correct total is 68.",
+      "60 would leave eight of the 68 exterior unit squares uncounted. Count front/back 20 and the remaining four orientations at 12 each.",
+      "48 is the sum of the four face-orientation totals of 12 each, omitting the 20 front-and-back unit faces."
+    ],
+    "rationale": "A. Correct. Front and back each show staircase areas 4+3+2+1=10, so together 20. Left side is 4×3=12. Right-facing risers total four one-high faces of depth 3, giving 12. Bottom area=4×3=12. Top-facing treads total four width-one strips of depth 3=12. Total=20+12+12+12+12=68.\n\nB. Incorrect. 52 is too low. The front and back total 20 and the other four exterior orientations total 12 each, so the correct total is 68.\n\nC. Incorrect. 60 would leave eight of the 68 exterior unit squares uncounted. Count front/back 20 and the remaining four orientations at 12 each.\n\nD. Incorrect. 48 is the sum of the four face-orientation totals of 12 each, omitting the 20 front-and-back unit faces.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-r25",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Deduce minimum number of rounds in a knockout competition with byes and one loss eliminating a team",
+    "difficulty": "difficult",
+    "text": "A knockout competition has 11 teams and each match eliminates exactly one team. Teams cannot play more than one match per round, and any unmatched team gets a bye. What is the smallest number of rounds needed to finish with one winner?",
+    "options": [
+      "5",
+      "4",
+      "10",
+      "3"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Five rounds are unnecessary; four suffice.",
+      "Use as many simultaneous matches as possible: 11→6 survivors (5 matches, one bye), 6→3, 3→2, 2→1. Four rounds suffice. Three cannot suffice because at most eight original teams can feed one final winner after three rounds.",
+      "Ten is the total number of matches, not rounds.",
+      "Three rounds can reduce at most 8 teams to one if matches are paired optimally; 11 requires more."
+    ],
+    "rationale": "A. Incorrect. Five rounds are unnecessary; four suffice.\n\nB. Correct. Use as many simultaneous matches as possible: 11→6 survivors (5 matches, one bye), 6→3, 3→2, 2→1. Four rounds suffice. Three cannot suffice because at most eight original teams can feed one final winner after three rounds.\n\nC. Incorrect. Ten is the total number of matches, not rounds.\n\nD. Incorrect. Three rounds can reduce at most 8 teams to one if matches are paired optimally; 11 requires more.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  }
+]

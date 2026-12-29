@@ -1,0 +1,28 @@
+{
+  "status": "AUTHOR_VERIFIED_PENDING_INDEPENDENT_PEER",
+  "priorCatalog": "0ed33c94331b692f80b06a01842dc01d64040973",
+  "priorCount": 940,
+  "exactDuplicateFields": [
+    "id",
+    "text",
+    "objective",
+    "rationale"
+  ],
+  "exactDuplicates": 0,
+  "sectionCounts": {
+    "quant": 25,
+    "reasoning": 25
+  },
+  "difficulty": "10 easy/10 medium/5 difficult each",
+  "answerSequences": {
+    "quant": "BAADBADACCDBDDBCBCACACCDB",
+    "reasoning": "CADACCDDBDDBCCBBADBAACAAB"
+  },
+  "mockId": "cgl-2026-tier1-mock-07",
+  "source": "SSC CGL 2026 notice §13.10 pp30–31; 4×25/15m, +2/−0.5, 60 min. Original, not PYQ.",
+  "crossDraftCoordination": "CHSL M02 author consulted before final writing; changed Q02/Q09/Q12/Q22 and R02/R21/R24 to avoid objective overlaps. Final exact cross-draft review pending.",
+  "sourceDigests": {
+    "evidence/ssc/2026-12-29/cgl-tier1-mock07-quant.json": "9e97bcb961d642fe6d11bb26e4f031a223867815e2da4ff9c5ed6ced03a57633",
+    "evidence/ssc/2026-12-29/cgl-tier1-mock07-reasoning.json": "7ed3d410da1157716c5585532f66f5d4fbc77ab34a97a1c5d89f4258e70af494"
+  }
+}

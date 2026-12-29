@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m07-q01",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Distinguish a percentage-point change from the percentage change in an existing rate",
+    "difficulty": "easy",
+    "text": "A scholarship selection rate rises from 18% to 24%. By how many percentage points has it risen?",
+    "options": [
+      "24 percentage points",
+      "6 percentage points",
+      "33⅓ percentage points",
+      "42 percentage points"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "24% is the new selection rate, not the increase.",
+      "A percentage-point change is the direct difference between two percentages: 24−18=6 percentage points.",
+      "33⅓% is the relative increase in the old rate, since 6÷18×100=33⅓%. It is not the percentage-point change.",
+      "42 is the sum of the old and new rates, not their difference."
+    ],
+    "rationale": "A. Incorrect. 24% is the new selection rate, not the increase.\n\nB. Correct. A percentage-point change is the direct difference between two percentages: 24−18=6 percentage points.\n\nC. Incorrect. 33⅓% is the relative increase in the old rate, since 6÷18×100=33⅓%. It is not the percentage-point change.\n\nD. Incorrect. 42 is the sum of the old and new rates, not their difference.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-q02",
+    "chapterId": "quant-number-system",
+    "topicId": "decimal-place-value",
+    "objective": "Round a terminating decimal to nearest tenth using hundredths digit",
+    "difficulty": "easy",
+    "text": "Round 8.46 to the nearest tenth.",
+    "options": [
+      "8.5",
+      "9.0",
+      "8.46",
+      "8.4"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The tenths digit is 4 and hundredths is 6. Since 6 is at least 5, increase the tenths digit to 5. Rounded value=8.5.",
+      "9.0 is not the nearest tenth; 8.5 is only 0.04 away.",
+      "8.46 still has two decimal places.",
+      "8.4 truncates after the tenths digit rather than rounding."
+    ],
+    "rationale": "A. Correct. The tenths digit is 4 and hundredths is 6. Since 6 is at least 5, increase the tenths digit to 5. Rounded value=8.5.\n\nB. Incorrect. 9.0 is not the nearest tenth; 8.5 is only 0.04 away.\n\nC. Incorrect. 8.46 still has two decimal places.\n\nD. Incorrect. 8.4 truncates after the tenths digit rather than rounding.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-q03",
+    "chapterId": "quant-algebra",
+    "topicId": "integer-exponents",
+    "objective": "Combine positive integer powers with identical bases by adding exponents",
+    "difficulty": "easy",
+    "text": "Simplify 5³ × 5².",
+    "options": [
+      "5⁵",
+      "25⁵",
+      "10⁵",
+      "5⁶"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "When powers share a base, a^m×a^n=a^(m+n). There are three factors of 5 followed by two more. So 5³×5²=5^(3+2)=5⁵.",
+      "The base remains 5, not 25.",
+      "The bases are not added; only the exponents are added.",
+      "Multiplying the exponents (3×2) would be correct for (5³)², not this product."
+    ],
+    "rationale": "A. Correct. When powers share a base, a^m×a^n=a^(m+n). There are three factors of 5 followed by two more. So 5³×5²=5^(3+2)=5⁵.\n\nB. Incorrect. The base remains 5, not 25.\n\nC. Incorrect. The bases are not added; only the exponents are added.\n\nD. Incorrect. Multiplying the exponents (3×2) would be correct for (5³)², not this product.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-q04",
+    "chapterId": "quant-geometry",
+    "topicId": "line-angles",
+    "objective": "Recover an angle complementary to a known angle from a right angle",
+    "difficulty": "easy",
+    "text": "Two adjacent angles form a right angle. One is 37°. What is the other?",
+    "options": [
+      "90°",
+      "37°",
+      "143°",
+      "53°"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "90° is the entire right angle, not the other part.",
+      "Two 37° angles total 74°, not 90°.",
+      "143° is the supplement (180−37), not the complement.",
+      "Complementary angles sum to 90°. The other angle is 90−37=53°."
+    ],
+    "rationale": "A. Incorrect. 90° is the entire right angle, not the other part.\n\nB. Incorrect. Two 37° angles total 74°, not 90°.\n\nC. Incorrect. 143° is the supplement (180−37), not the complement.\n\nD. Correct. Complementary angles sum to 90°. The other angle is 90−37=53°.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-q05",
+    "chapterId": "quant-mensuration",
+    "topicId": "triangle-areas",
+    "objective": "Calculate the area of a right triangle from its two perpendicular legs",
+    "difficulty": "easy",
+    "text": "A right triangle has perpendicular legs of length 9 cm and 12 cm. What is its area?",
+    "options": [
+      "108 cm²",
+      "54 cm²",
+      "60 cm²",
+      "42 cm²"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "108 omits the factor ½.",
+      "Area=½×base×perpendicular height. Use 9 and 12 because they meet at 90°: ½×9×12=108÷2=54 cm².",
+      "An area of 60 cm² would require a base-height product of 120; the given legs multiply to 108.",
+      "An area of 42 cm² would require a base-height product of 84, but 9×12=108."
+    ],
+    "rationale": "A. Incorrect. 108 omits the factor ½.\n\nB. Correct. Area=½×base×perpendicular height. Use 9 and 12 because they meet at 90°: ½×9×12=108÷2=54 cm².\n\nC. Incorrect. An area of 60 cm² would require a base-height product of 120; the given legs multiply to 108.\n\nD. Incorrect. An area of 42 cm² would require a base-height product of 84, but 9×12=108.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-q06",
+    "chapterId": "quant-trigonometry",
+    "topicId": "standard-ratios",
+    "objective": "Evaluate cosecant of ninety degrees using sine's reciprocal",
+    "difficulty": "easy",
+    "text": "What is cosec 90°?",
+    "options": [
+      "1",
+      "0",
+      "√3",
+      "Undefined"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Cosecant is 1/sine. Since sin 90°=1, cosec 90°=1÷1=1.",
+      "Sine 90° equals one, not zero.",
+      "√3 is not the reciprocal of sin 90°.",
+      "Cosecant is undefined when sine equals zero, as at 0°, not 90°."
+    ],
+    "rationale": "A. Correct. Cosecant is 1/sine. Since sin 90°=1, cosec 90°=1÷1=1.\n\nB. Incorrect. Sine 90° equals one, not zero.\n\nC. Incorrect. √3 is not the reciprocal of sin 90°.\n\nD. Incorrect. Cosecant is undefined when sine equals zero, as at 0°, not 90°.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-q07",
+    "chapterId": "quant-arithmetic",
+    "topicId": "averages",
+    "objective": "Recover a group's sum from its count and arithmetic mean",
+    "difficulty": "easy",
+    "text": "The mean of eight scores is 17. What is their total?",
+    "options": [
+      "17",
+      "25",
+      "9",
+      "136"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "17 is the mean of the scores, not their total.",
+      "25 adds the mean and count, which does not reconstruct the total.",
+      "9 subtracts the count from the mean.",
+      "Mean=sum÷count. Rearrange: sum=mean×count=17×8=136."
+    ],
+    "rationale": "A. Incorrect. 17 is the mean of the scores, not their total.\n\nB. Incorrect. 25 adds the mean and count, which does not reconstruct the total.\n\nC. Incorrect. 9 subtracts the count from the mean.\n\nD. Correct. Mean=sum÷count. Rearrange: sum=mean×count=17×8=136.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-q08",
+    "chapterId": "quant-number-system",
+    "topicId": "fractions",
+    "objective": "Divide one fraction by another through reciprocal multiplication",
+    "difficulty": "easy",
+    "text": "Evaluate (3/8) ÷ (9/16).",
+    "options": [
+      "2/3",
+      "27/128",
+      "3/2",
+      "9/24"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "To divide by a fraction, multiply by its reciprocal: 3/8×16/9. Cancel 16÷8=2 and 3÷9=1/3. Result=2/3.",
+      "27/128 multiplies the fractions without taking the reciprocal of the divisor.",
+      "3/2 reverses the required result.",
+      "9/24 does not follow fraction division: multiplying by 16/9 gives 48/72."
+    ],
+    "rationale": "A. Correct. To divide by a fraction, multiply by its reciprocal: 3/8×16/9. Cancel 16÷8=2 and 3÷9=1/3. Result=2/3.\n\nB. Incorrect. 27/128 multiplies the fractions without taking the reciprocal of the divisor.\n\nC. Incorrect. 3/2 reverses the required result.\n\nD. Incorrect. 9/24 does not follow fraction division: multiplying by 16/9 gives 48/72.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-q09",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "bar-diagrams",
+    "objective": "Find the median of a small ordered dataset represented by frequencies",
+    "difficulty": "easy",
+    "text": "A frequency chart shows that the value 1 occurs twice, 2 occurs four times, 3 occurs three times and 4 occurs twice. What is the median?",
+    "options": [
+      "2.5",
+      "3",
+      "2",
+      "6"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "2.5 is the midpoint between 2 and 3, but the odd total count has a single middle observation.",
+      "Value 3 begins at position 7, beyond the middle.",
+      "Total count=2+4+3+2=11. The median is the (11+1)/2=6th observation in ascending order. Positions 1–2 are value 1 and positions 3–6 are value 2; the sixth is 2.",
+      "6 is the observation's position, not its value."
+    ],
+    "rationale": "A. Incorrect. 2.5 is the midpoint between 2 and 3, but the odd total count has a single middle observation.\n\nB. Incorrect. Value 3 begins at position 7, beyond the middle.\n\nC. Correct. Total count=2+4+3+2=11. The median is the (11+1)/2=6th observation in ascending order. Positions 1–2 are value 1 and positions 3–6 are value 2; the sixth is 2.\n\nD. Incorrect. 6 is the observation's position, not its value.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-q10",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Recover an annual simple-interest rate from known principal, interest and years",
+    "difficulty": "easy",
+    "text": "A sum of ₹3,000 earns ₹360 simple interest in 2 years. What annual interest rate applies?",
+    "options": [
+      "18%",
+      "8%",
+      "6%",
+      "12%"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "18% would produce ₹1,080, not ₹360.",
+      "8% would produce 3000×8×2/100=₹480.",
+      "Simple interest=P×R×T/100. Rearrange: R=I×100/(P×T)=360×100/(3000×2)=36000÷6000=6% per annum.",
+      "12% is the total two-year interest percentage; it must be divided by two for annual rate."
+    ],
+    "rationale": "A. Incorrect. 18% would produce ₹1,080, not ₹360.\n\nB. Incorrect. 8% would produce 3000×8×2/100=₹480.\n\nC. Correct. Simple interest=P×R×T/100. Rearrange: R=I×100/(P×T)=360×100/(3000×2)=36000÷6000=6% per annum.\n\nD. Incorrect. 12% is the total two-year interest percentage; it must be divided by two for annual rate.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Recover original population when final population follows consecutive equal percentage decreases",
+    "difficulty": "medium",
+    "text": "After decreasing by 10% each year for two years, a town's measured population is 8,100. What was the original population?",
+    "options": [
+      "10,125",
+      "9,000",
+      "9,720",
+      "10,000"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "10,125 assumes a 20% total decrease (8100÷0.8), but consecutive percentages compound.",
+      "9,000 accounts for only one decrease because 9000×0.9=8100.",
+      "9,720 is a 20% increase from the final value, not the inverse of two 10% decreases.",
+      "Each 10% decrease multiplies by 0.90. Two give 0.9×0.9=0.81. Original×0.81=8100, so original=8100÷0.81=10,000."
+    ],
+    "rationale": "A. Incorrect. 10,125 assumes a 20% total decrease (8100÷0.8), but consecutive percentages compound.\n\nB. Incorrect. 9,000 accounts for only one decrease because 9000×0.9=8100.\n\nC. Incorrect. 9,720 is a 20% increase from the final value, not the inverse of two 10% decreases.\n\nD. Correct. Each 10% decrease multiplies by 0.90. Two give 0.9×0.9=0.81. Original×0.81=8100, so original=8100÷0.81=10,000.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-q12",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Find time until the age ratio reaches a specified value using unchanged age difference",
+    "difficulty": "medium",
+    "text": "A parent is 36 years old and the child is 12. After how many years will the parent's age be twice the child's age?",
+    "options": [
+      "24 years",
+      "12 years",
+      "6 years",
+      "18 years"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "After 24 years, ages 60 and 36 do not form 2:1.",
+      "Let t years pass. Parent=36+t, child=12+t. Require 36+t=2(12+t)=24+2t. Subtract 24+t from both sides: 12=t. Check: 48 and 24.",
+      "After 6 years, ages 42 and 18 do not form 2:1.",
+      "After 18 years, ages 54 and 30 do not form 2:1."
+    ],
+    "rationale": "A. Incorrect. After 24 years, ages 60 and 36 do not form 2:1.\n\nB. Correct. Let t years pass. Parent=36+t, child=12+t. Require 36+t=2(12+t)=24+2t. Subtract 24+t from both sides: 12=t. Check: 48 and 24.\n\nC. Incorrect. After 6 years, ages 42 and 18 do not form 2:1.\n\nD. Incorrect. After 18 years, ages 54 and 30 do not form 2:1.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-q13",
+    "chapterId": "quant-arithmetic",
+    "topicId": "averages",
+    "objective": "Correct a mean after discovering that one observation was recorded with digits transposed",
+    "difficulty": "medium",
+    "text": "The average of 12 scores was computed as 46. Later a score recorded as 63 was found to be 36. What is the corrected average?",
+    "options": [
+      "48.25",
+      "44",
+      "45",
+      "43.75"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "48.25 adds the correction rather than subtracting it.",
+      "44 rounds off 43.75; no rounding is requested.",
+      "45 subtracts only 12 from the total instead of the full 27.",
+      "Original sum=12×46=552. The erroneous score was 27 too high (63−36). Correct sum=552−27=525. Correct mean=525÷12=43.75."
+    ],
+    "rationale": "A. Incorrect. 48.25 adds the correction rather than subtracting it.\n\nB. Incorrect. 44 rounds off 43.75; no rounding is requested.\n\nC. Incorrect. 45 subtracts only 12 from the total instead of the full 27.\n\nD. Correct. Original sum=12×46=552. The erroneous score was 27 too high (63−36). Correct sum=552−27=525. Correct mean=525÷12=43.75.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-q14",
+    "chapterId": "quant-mensuration",
+    "topicId": "regular-polygons",
+    "objective": "Find each interior angle of a regular polygon using the interior angle sum formula",
+    "difficulty": "medium",
+    "text": "What is each interior angle of a regular decagon?",
+    "options": [
+      "135°",
+      "36°",
+      "160°",
+      "144°"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "135° is the interior angle of a regular octagon.",
+      "36° is its exterior angle, 360÷10.",
+      "160° is the regular 18-gon's interior angle, not that of a decagon.",
+      "A decagon has n=10 sides. Interior-angle sum=(n−2)×180=8×180=1440°. Divide by ten equal angles: 1440÷10=144°."
+    ],
+    "rationale": "A. Incorrect. 135° is the interior angle of a regular octagon.\n\nB. Incorrect. 36° is its exterior angle, 360÷10.\n\nC. Incorrect. 160° is the regular 18-gon's interior angle, not that of a decagon.\n\nD. Correct. A decagon has n=10 sides. Interior-angle sum=(n−2)×180=8×180=1440°. Divide by ten equal angles: 1440÷10=144°.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-q15",
+    "chapterId": "quant-geometry",
+    "topicId": "circle-chords",
+    "objective": "Determine central angle subtended by a chord equal to the radius",
+    "difficulty": "medium",
+    "text": "A circle has centre O and radius 7 cm. A chord AB also measures 7 cm. What is the smaller angle AOB?",
+    "options": [
+      "30°",
+      "60°",
+      "120°",
+      "90°"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "30° would require a smaller chord than the radius.",
+      "OA=OB=AB=7 cm, so triangle AOB is equilateral. Its angles total 180°, and each equals 180÷3=60°.",
+      "120° would correspond to a longer chord.",
+      "90° gives a chord longer than the radius, of length 7√2."
+    ],
+    "rationale": "A. Incorrect. 30° would require a smaller chord than the radius.\n\nB. Correct. OA=OB=AB=7 cm, so triangle AOB is equilateral. Its angles total 180°, and each equals 180÷3=60°.\n\nC. Incorrect. 120° would correspond to a longer chord.\n\nD. Incorrect. 90° gives a chord longer than the radius, of length 7√2.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-q16",
+    "chapterId": "quant-algebra",
+    "topicId": "factorisation",
+    "objective": "Factorise a quadratic trinomial with a non-unit leading coefficient using split middle term",
+    "difficulty": "medium",
+    "text": "Factorise 6x²+7x+2.",
+    "options": [
+      "(3x+1)(2x+2)",
+      "(6x+1)(x+2)",
+      "(3x+2)(2x+1)",
+      "(3x−2)(2x−1)"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This expands to 6x²+8x+2, not 6x²+7x+2.",
+      "This expands to 6x²+13x+2, not 6x²+7x+2.",
+      "Multiply leading coefficient and constant: 6×2=12. Find two integers with product 12 and sum 7: 3 and 4. Split 7x as 3x+4x. Then 6x²+3x+4x+2=3x(2x+1)+2(2x+1)=(3x+2)(2x+1).",
+      "This expands to 6x²−7x+2."
+    ],
+    "rationale": "A. Incorrect. This expands to 6x²+8x+2, not 6x²+7x+2.\n\nB. Incorrect. This expands to 6x²+13x+2, not 6x²+7x+2.\n\nC. Correct. Multiply leading coefficient and constant: 6×2=12. Find two integers with product 12 and sum 7: 3 and 4. Split 7x as 3x+4x. Then 6x²+3x+4x+2=3x(2x+1)+2(2x+1)=(3x+2)(2x+1).\n\nD. Incorrect. This expands to 6x²−7x+2.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-q17",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Recover the marked price that produces a desired profit after a percentage discount",
+    "difficulty": "medium",
+    "text": "A seller buys an article for ₹800 and wants a 20% profit after giving a 25% discount on its marked price. What marked price should be set?",
+    "options": [
+      "₹960",
+      "₹1,280",
+      "₹1,060",
+      "₹1,200"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "₹960 is needed selling price, before finding the marked price.",
+      "Required selling price=800×(1+20/100)=800×1.2=960. After 25% discount, selling price=75% of marked price=M×0.75. Thus M=960÷0.75=₹1,280. Check: 25% of 1280=320; paid 960.",
+      "₹1,060 would become ₹795 after discount, a loss.",
+      "Discounting 1200 by 25% leaves ₹900, only ₹100 profit."
+    ],
+    "rationale": "A. Incorrect. ₹960 is needed selling price, before finding the marked price.\n\nB. Correct. Required selling price=800×(1+20/100)=800×1.2=960. After 25% discount, selling price=75% of marked price=M×0.75. Thus M=960÷0.75=₹1,280. Check: 25% of 1280=320; paid 960.\n\nC. Incorrect. ₹1,060 would become ₹795 after discount, a loss.\n\nD. Incorrect. Discounting 1200 by 25% leaves ₹900, only ₹100 profit.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-q18",
+    "chapterId": "quant-trigonometry",
+    "topicId": "trigonometric-expressions",
+    "objective": "Simplify a ratio involving secant and tangent via sine without re-solving a triangle",
+    "difficulty": "medium",
+    "text": "For an acute angle θ, sin θ=3/5. Find tan θ/sec θ.",
+    "options": [
+      "3/4",
+      "5/3",
+      "3/5",
+      "4/5"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "3/4 is tan θ, not the ratio with secant.",
+      "5/3 is cosec θ, the reciprocal of sine.",
+      "Use tan θ=sin θ/cos θ and sec θ=1/cos θ. Their ratio is (sin θ/cos θ) ÷ (1/cos θ)=sin θ. Substitute 3/5.",
+      "4/5 is cos θ."
+    ],
+    "rationale": "A. Incorrect. 3/4 is tan θ, not the ratio with secant.\n\nB. Incorrect. 5/3 is cosec θ, the reciprocal of sine.\n\nC. Correct. Use tan θ=sin θ/cos θ and sec θ=1/cos θ. Their ratio is (sin θ/cos θ) ÷ (1/cos θ)=sin θ. Substitute 3/5.\n\nD. Incorrect. 4/5 is cos θ.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-q19",
+    "chapterId": "quant-number-system",
+    "topicId": "divisibility",
+    "objective": "Find the least number to subtract to make an integer divisible simultaneously by two noncoprime divisors",
+    "difficulty": "medium",
+    "text": "What smallest nonnegative integer must be subtracted from 1,037 to obtain a multiple of both 12 and 18?",
+    "options": [
+      "29",
+      "5",
+      "35",
+      "17"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "LCM of 12=2²×3 and 18=2×3² is 2²×3²=36. 36×28=1008 and 36×29=1044>1037. Subtract remainder 1037−1008=29.",
+      "1037−5=1032, not divisible by 18.",
+      "1037−35=1002, not divisible by 36.",
+      "1037−17=1020, not divisible by 18."
+    ],
+    "rationale": "A. Correct. LCM of 12=2²×3 and 18=2×3² is 2²×3²=36. 36×28=1008 and 36×29=1044>1037. Subtract remainder 1037−1008=29.\n\nB. Incorrect. 1037−5=1032, not divisible by 18.\n\nC. Incorrect. 1037−35=1002, not divisible by 36.\n\nD. Incorrect. 1037−17=1020, not divisible by 18.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-q20",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "pie-charts",
+    "objective": "Determine ratio of categories using given pie angles and totals from two different groups",
+    "difficulty": "medium",
+    "text": "Two pie charts show expenditures of ₹9,000 and ₹12,000. The food sectors measure 120° and 90° respectively. What is the ratio of the two food expenditures, in that order?",
+    "options": [
+      "3:4",
+      "2:3",
+      "1:1",
+      "4:3"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "3:4 compares only total expenditures.",
+      "2:3 is not their calculated food ratio.",
+      "Food 1=9000×120/360=9000÷3=3000. Food 2=12000×90/360=12000÷4=3000. Ratio=3000:3000=1:1.",
+      "4:3 compares only angles, ignoring differing totals."
+    ],
+    "rationale": "A. Incorrect. 3:4 compares only total expenditures.\n\nB. Incorrect. 2:3 is not their calculated food ratio.\n\nC. Correct. Food 1=9000×120/360=9000÷3=3000. Food 2=12000×90/360=12000÷4=3000. Ratio=3000:3000=1:1.\n\nD. Incorrect. 4:3 compares only angles, ignoring differing totals.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-q21",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Find project duration with one worker leaving and a subsequent efficiency change by the remaining worker",
+    "difficulty": "difficult",
+    "text": "A completes a task in 15 days and B in 20 days. Both work for 4 days. Then A leaves and B works alone at twice his original efficiency until completion. How long does the whole task take?",
+    "options": [
+      "9⅓ days",
+      "12 days",
+      "13⅓ days",
+      "10 days"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Take total work=LCM(15,20)=60 units. A's rate=60÷15=4 units/day; B's=60÷20=3. Together in 4 days do 4×7=28 units. Left=60−28=32. B's doubled rate=6 units/day. Remaining time=32÷6=5⅓ days. Total=4+5⅓=9⅓ days.",
+      "12 days would give B eight extra days, or 48 units, more than 32 needed.",
+      "13⅓ assumes a lower rate than B's doubled rate.",
+      "10 days overestimates the required 5⅓ days alone by two thirds."
+    ],
+    "rationale": "A. Correct. Take total work=LCM(15,20)=60 units. A's rate=60÷15=4 units/day; B's=60÷20=3. Together in 4 days do 4×7=28 units. Left=60−28=32. B's doubled rate=6 units/day. Remaining time=32÷6=5⅓ days. Total=4+5⅓=9⅓ days.\n\nB. Incorrect. 12 days would give B eight extra days, or 48 units, more than 32 needed.\n\nC. Incorrect. 13⅓ assumes a lower rate than B's doubled rate.\n\nD. Incorrect. 10 days overestimates the required 5⅓ days alone by two thirds.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-q22",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Find a uniform markup required for a target aggregate profit when different fractions sell at different discounts",
+    "difficulty": "difficult",
+    "text": "A shop buys 40 identical items for the same unit cost and sets one marked price per item. Ten items sell at 40% discount and the remaining 30 sell at 20% discount, all from that marked price. What markup percentage on cost was required to make 12.5% overall profit?",
+    "options": [
+      "62.5%",
+      "37.5%",
+      "50%",
+      "42.5%"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "62.5% gives average sales 0.75×1.625C=1.21875C, or 21.875% profit, not 12.5%.",
+      "A markup of 37.5% gives marked price 1.375C and average selling price 0.75×1.375C=1.03125C, only 3.125% profit.",
+      "Let cost per item=C and marked price=M. Total sales=10×0.6M+30×0.8M=6M+24M=30M. Total cost=40C. A 12.5% profit requires sales=40C×1.125=45C. Thus 30M=45C and M=1.5C. Markup=(1.5C−C)/C×100=50%. Shortcut: weighted sale fraction is 30/40=0.75, so M/C=1.125/0.75=1.5.",
+      "42.5% adds 12.5% profit to 30% without considering discounts are applied to marked price or the weighted discount."
+    ],
+    "rationale": "A. Incorrect. 62.5% gives average sales 0.75×1.625C=1.21875C, or 21.875% profit, not 12.5%.\n\nB. Incorrect. A markup of 37.5% gives marked price 1.375C and average selling price 0.75×1.375C=1.03125C, only 3.125% profit.\n\nC. Correct. Let cost per item=C and marked price=M. Total sales=10×0.6M+30×0.8M=6M+24M=30M. Total cost=40C. A 12.5% profit requires sales=40C×1.125=45C. Thus 30M=45C and M=1.5C. Markup=(1.5C−C)/C×100=50%. Shortcut: weighted sale fraction is 30/40=0.75, so M/C=1.125/0.75=1.5.\n\nD. Incorrect. 42.5% adds 12.5% profit to 30% without considering discounts are applied to marked price or the weighted discount.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-q23",
+    "chapterId": "quant-geometry",
+    "topicId": "triangle-properties",
+    "objective": "Calculate side of an equilateral triangle inscribed inside a circle from circumradius",
+    "difficulty": "difficult",
+    "text": "An equilateral triangle is inscribed in a circle of radius 10 cm. Find its side length.",
+    "options": [
+      "5√3 cm",
+      "10√2 cm",
+      "10√3 cm",
+      "20 cm"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "5√3 is half the side.",
+      "10√2 is the length of a chord subtending 90°, not the 120° arc between adjacent vertices.",
+      "The three central angles are equal: 360÷3=120°. Drop a perpendicular from the centre to one side; it bisects the chord and central angle into 60°. Half-side=10 sin60°=10×√3/2=5√3. Thus side=10√3 cm.",
+      "20 is the circle's diameter, larger than the side."
+    ],
+    "rationale": "A. Incorrect. 5√3 is half the side.\n\nB. Incorrect. 10√2 is the length of a chord subtending 90°, not the 120° arc between adjacent vertices.\n\nC. Correct. The three central angles are equal: 360÷3=120°. Drop a perpendicular from the centre to one side; it bisects the chord and central angle into 60°. Half-side=10 sin60°=10×√3/2=5√3. Thus side=10√3 cm.\n\nD. Incorrect. 20 is the circle's diameter, larger than the side.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-q24",
+    "chapterId": "quant-mensuration",
+    "topicId": "composite-surfaces",
+    "objective": "Determine cost of painting inner and outer curved surfaces of a hollow cylinder with different radii",
+    "difficulty": "difficult",
+    "text": "A hollow cylindrical pipe open at both ends has inner radius 5 cm, outer radius 7 cm and length 30 cm. Both curved surfaces are painted but not the flat end rings. At ₹0.70 per cm², what is the painting cost? Use π=22/7.",
+    "options": [
+      "₹924",
+      "₹792",
+      "₹462",
+      "₹1,584"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "₹924 is the cost of the outer curved surface only.",
+      "₹792 is half the total painting cost, corresponding to using πrℓ instead of 2πrℓ for both surfaces.",
+      "₹462 is half the cost of the outer curved surface, not the entire pipe.",
+      "Outer curved area=2π×7×30=420π cm². Inner curved area=2π×5×30=300π cm². Combined=720π=720×22/7=15840/7 cm². Cost=(15840/7)×0.70=1584 rupees."
+    ],
+    "rationale": "A. Incorrect. ₹924 is the cost of the outer curved surface only.\n\nB. Incorrect. ₹792 is half the total painting cost, corresponding to using πrℓ instead of 2πrℓ for both surfaces.\n\nC. Incorrect. ₹462 is half the cost of the outer curved surface, not the entire pipe.\n\nD. Correct. Outer curved area=2π×7×30=420π cm². Inner curved area=2π×5×30=300π cm². Combined=720π=720×22/7=15840/7 cm². Cost=(15840/7)×0.70=1584 rupees.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-q25",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "bar-diagrams",
+    "objective": "Recover missing frequency from a known mean and a bar chart of values and counts",
+    "difficulty": "difficult",
+    "text": "A frequency bar chart has values 10, 20, 30 and 40 with frequencies 4, 5, x and 3. If the mean is 25, what is x?",
+    "options": [
+      "7",
+      "8",
+      "5",
+      "10"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "x=7 gives sum 470 over 19 observations, which is about 24.74, not 25.",
+      "Weighted total=10×4+20×5+30x+40×3=260+30x. Count=4+5+x+3=12+x. Mean=(260+30x)/(12+x)=25. Multiply: 260+30x=300+25x. Thus 5x=40, x=8. Check 500÷20=25.",
+      "x=5 gives 410 over 17 observations, about 24.12.",
+      "x=10 gives total 560 over 22 observations, about 25.45."
+    ],
+    "rationale": "A. Incorrect. x=7 gives sum 470 over 19 observations, which is about 24.74, not 25.\n\nB. Correct. Weighted total=10×4+20×5+30x+40×3=260+30x. Count=4+5+x+3=12+x. Mean=(260+30x)/(12+x)=25. Multiply: 260+30x=300+25x. Thus 5x=40, x=8. Check 500÷20=25.\n\nC. Incorrect. x=5 gives 410 over 17 observations, about 24.12.\n\nD. Incorrect. x=10 gives total 560 over 22 observations, about 25.45.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CGL Tier-I mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.3 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original scenario and author verification; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  }
+]
