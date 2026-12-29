@@ -3,7 +3,7 @@
     "id": "ssc:mts-2025-m03-r01",
     "chapterId": "reasoning-logical",
     "topicId": "analogy",
-    "objective": "Match complementary parts designed to fasten together",
+    "objective": "Match complementary components designed to fit together",
     "difficulty": "easy",
     "text": "A screw is paired with a matching nut. In the same way, a plug used in an electrical connection is paired with which component?",
     "options": [
@@ -35,23 +35,23 @@
     "id": "ssc:mts-2025-m03-r02",
     "chapterId": "reasoning-logical",
     "topicId": "number-classification",
-    "objective": "Identify a numerical code whose first and second digits sum to its third digit",
+    "objective": "Identify a three-digit code whose middle digit equals the first digit divided by its nonzero last digit",
     "difficulty": "easy",
-    "text": "Which three-digit code follows the rule: the first digit plus the second digit equals the third digit?",
+    "text": "Which three-digit code obeys this rule: divide the first digit by the last digit, and the result must equal the middle digit?",
     "options": [
-      "346",
-      "458",
-      "257",
-      "368"
+      "963",
+      "642",
+      "824",
+      "733"
     ],
     "answer": 2,
     "optionRationales": [
-      "3+4=7, not 6.",
-      "4+5=9, not 8.",
-      "2+5=7, matching the last digit.",
-      "3+6=9, not 8."
+      "9÷3=3, not 6.",
+      "6÷2=3, not 4.",
+      "The first and last digits are 8 and 4. 8÷4=2, which matches the middle digit.",
+      "7÷3 is not the integer 3 shown in the middle."
     ],
-    "rationale": "A. Incorrect. 3+4=7, not 6.\n\nB. Incorrect. 4+5=9, not 8.\n\nC. Correct. 2+5=7, matching the last digit.\n\nD. Incorrect. 3+6=9, not 8.",
+    "rationale": "A. Incorrect. 9÷3=3, not 6.\n\nB. Incorrect. 6÷2=3, not 4.\n\nC. Correct. The first and last digits are 8 and 4. 8÷4=2, which matches the middle digit.\n\nD. Incorrect. 7÷3 is not the integer 3 shown in the middle.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -302,12 +302,12 @@
     ],
     "answer": 3,
     "optionRationales": [
-      "This subtracts three rather than adding after cleaning.",
+      "12 May is three days before the inspection, not three days after cleaning.",
       "That is the inspection date; painting is one day after it.",
       "This adds three days to the inspection instead of cleaning.",
       "Cleaning is 13 May. Adding three days gives 16 May."
     ],
-    "rationale": "A. Incorrect. This subtracts three rather than adding after cleaning.\n\nB. Incorrect. That is the inspection date; painting is one day after it.\n\nC. Incorrect. This adds three days to the inspection instead of cleaning.\n\nD. Correct. Cleaning is 13 May. Adding three days gives 16 May.",
+    "rationale": "A. Incorrect. 12 May is three days before the inspection, not three days after cleaning.\n\nB. Incorrect. That is the inspection date; painting is one day after it.\n\nC. Incorrect. This adds three days to the inspection instead of cleaning.\n\nD. Correct. Cleaning is 13 May. Adding three days gives 16 May.",
     "reviewed": false,
     "source": {
       "kind": "original",

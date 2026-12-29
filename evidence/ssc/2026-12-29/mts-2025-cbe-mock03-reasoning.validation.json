@@ -2,7 +2,7 @@
   "schema": 1,
   "status": "author-reviewed; independent peer review pending",
   "sourceBase": "076eaca9ab52660e5dc07559b6b38d65511e8666",
-  "comparisonCount": 1720,
+  "comparisonCount": 1765,
   "heldEvidence": "90e8314a82ca4067734f06c4b569c5c9a0bf54ce",
   "questionCount": 20,
   "difficulty": {
@@ -20,6 +20,7 @@
   "rationaleCount": 80,
   "normalizedDuplicateCount": 0,
   "source": "SSC MTS 2025 notice §14.6.2 p21",
-  "sha256": "c3614a3fb8699df494f6ace07273e18ca2879ebef1a6a0cf266e8332db7ec26a",
-  "scope": "Evidence only; never active until independent peer review and release gate."
+  "sha256": "e1c75b052aab2cac2bb1241af75cf9bc8571e19a1bcebfb74444df4272c33bd1",
+  "scope": "Evidence only; never active until independent peer review and release gate.",
+  "revision": "R01 complementary fit objective, R02 division relation, R10 date distractor correction; exact keys unchanged. Independent final review pending."
 }
