@@ -36,6 +36,7 @@
         "cover.jpg": "32f7860e6f22d32bb0907deb1666e6562fa14eb7eb6b4c78af02128a640de972",
         "reel.mp4": "4646740d0e5c5f2a16ec368dd24c256a5da6ace516665be10b25b4fd8f2c00b6"
       },
+      "creation_id": "17891043021533697",
       "kind": "concept_reel",
       "media_commit": "9d388c1ee51d6f441b2c5b7e7840953e75114528",
       "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-29-1000",
@@ -43,7 +44,7 @@
         "math-percent-84"
       ],
       "source": "gemini",
-      "status": "reserved",
+      "status": "publishing",
       "topic_evidence": {
         "Percentage": [
           "https://www.practicemock.com/pricing/marketing/files/pdf/ssc-cgl-pyq-2024-tier---1-%2825-09-2024%29-shift-2.pdf"
