@@ -1,0 +1,104 @@
+{
+  "status": "AUTHOR_VERIFIED_PENDING_INDEPENDENT_PEER",
+  "profile": "chsl-2026-tier1",
+  "mockId": "chsl-2026-tier1-mock-01",
+  "pattern": {
+    "questionCount": 100,
+    "sections": 4,
+    "questionsPerSection": 25,
+    "sectionMinutes": 15,
+    "durationMinutes": 60,
+    "marksCorrect": 2,
+    "marksWrong": -0.5,
+    "marksSkipped": 0
+  },
+  "source": "SSC CHSL 2026 notice §13.8, §13.10 pp16–17,21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22",
+  "priorCorpusCount": 840,
+  "exactDuplicateFields": [
+    "id",
+    "text",
+    "objective",
+    "rationale"
+  ],
+  "exactDuplicates": 0,
+  "reviewed": false,
+  "sourceProvenance": "Original, not PYQ",
+  "sections": {
+    "quant": {
+      "count": 25,
+      "difficulty": {
+        "easy": 10,
+        "medium": 10,
+        "difficult": 5
+      },
+      "answerKeys": {
+        "A": 6,
+        "B": 6,
+        "C": 7,
+        "D": 6
+      },
+      "topicMap": [
+        "quant-number-system/fractions",
+        "quant-arithmetic/percentages",
+        "quant-arithmetic/profit-loss",
+        "quant-arithmetic/time-work",
+        "quant-geometry/triangle-properties",
+        "quant-mensuration/circle-lengths",
+        "quant-number-system/factors",
+        "quant-trigonometry/standard-ratios",
+        "quant-data-interpretation/bar-diagrams",
+        "quant-algebra/linear-equations",
+        "quant-arithmetic/ratio-proportion",
+        "quant-arithmetic/simple-interest",
+        "quant-arithmetic/time-distance",
+        "quant-number-system/whole-number-computation",
+        "quant-algebra/algebraic-identities",
+        "quant-geometry/parallel-lines",
+        "quant-mensuration/cuboids",
+        "quant-trigonometry/right-triangle-ratios",
+        "quant-data-interpretation/pie-charts",
+        "quant-arithmetic/compound-interest",
+        "quant-mensuration/quadrilaterals",
+        "quant-arithmetic/mixture-alligation"
+      ]
+    },
+    "reasoning": {
+      "count": 25,
+      "difficulty": {
+        "easy": 10,
+        "medium": 10,
+        "difficult": 5
+      },
+      "answerKeys": {
+        "A": 7,
+        "B": 6,
+        "C": 6,
+        "D": 6
+      },
+      "topicMap": [
+        "reasoning-logical/semantic-analogy",
+        "reasoning-logical/number-series",
+        "reasoning-logical/coding",
+        "reasoning-logical/classification",
+        "reasoning-logical/blood-relations",
+        "reasoning-logical/spatial-orientation",
+        "reasoning-logical/letter-series",
+        "reasoning-logical/word-building",
+        "reasoning-logical/syllogism",
+        "reasoning-logical/indexing",
+        "reasoning-logical/calendar",
+        "reasoning-logical/space-visualization",
+        "reasoning-logical/arithmetical-reasoning",
+        "reasoning-logical/arrangement",
+        "reasoning-logical/symbolic-operations",
+        "reasoning-logical/number-analogy",
+        "reasoning-logical/statement-inference",
+        "reasoning-logical/figural-completion",
+        "reasoning-logical/problem-solving",
+        "reasoning-logical/critical-thinking",
+        "reasoning-logical/venn",
+        "reasoning-logical/data-sufficiency"
+      ]
+    }
+  }
+}

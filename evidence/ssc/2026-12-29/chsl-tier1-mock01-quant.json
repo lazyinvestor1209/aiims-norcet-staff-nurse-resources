@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m01-q01",
+    "chapterId": "quant-number-system",
+    "topicId": "fractions",
+    "objective": "Multiply proper fractions and cancel common factors before multiplying",
+    "difficulty": "easy",
+    "text": "What is 7/15 × 10/21?",
+    "options": [
+      "2/9",
+      "7/9",
+      "1/3",
+      "3/2"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Cancel 7 with 21 to get 1 and 3. Cancel 10 with 15 to get 2 and 3. Multiply numerators 1×2=2 and denominators 3×3=9. The result is 2/9.",
+      "7/9 leaves an extra factor of seven after cancellation.",
+      "1/3 is only the reduced first cancellation 7/21, ignoring 10/15.",
+      "3/2 inverts the second reduced fraction; multiplication does not require reciprocals."
+    ],
+    "rationale": "A. Correct. Cancel 7 with 21 to get 1 and 3. Cancel 10 with 15 to get 2 and 3. Multiply numerators 1×2=2 and denominators 3×3=9. The result is 2/9.\n\nB. Incorrect. 7/9 leaves an extra factor of seven after cancellation.\n\nC. Incorrect. 1/3 is only the reduced first cancellation 7/21, ignoring 10/15.\n\nD. Incorrect. 3/2 inverts the second reduced fraction; multiplication does not require reciprocals.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-q02",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Express a fractional percentage as a fraction of a specified quantity",
+    "difficulty": "easy",
+    "text": "What is 12.5% of ₹640?",
+    "options": [
+      "₹64",
+      "₹80",
+      "₹125",
+      "₹160"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "₹64 is 10% of ₹640.",
+      "12.5% =12.5/100=1/8. Therefore 640÷8=₹80.",
+      "₹125 confuses the decimal rate with an amount.",
+      "₹160 is one quarter, or 25%, of ₹640."
+    ],
+    "rationale": "A. Incorrect. ₹64 is 10% of ₹640.\n\nB. Correct. 12.5% =12.5/100=1/8. Therefore 640÷8=₹80.\n\nC. Incorrect. ₹125 confuses the decimal rate with an amount.\n\nD. Incorrect. ₹160 is one quarter, or 25%, of ₹640.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-q03",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Find loss percentage from cost price and selling price",
+    "difficulty": "easy",
+    "text": "A bag costing ₹750 is sold for ₹690. Find the loss percentage.",
+    "options": [
+      "6%",
+      "8.7%",
+      "8%",
+      "60%"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "6% would mean a loss of ₹45.",
+      "8.7% uses the selling price as denominator, not the cost price.",
+      "Loss=750−690=₹60. Loss percentage=loss÷cost price×100=60÷750×100=8%.",
+      "60 is the rupee loss, not its percentage."
+    ],
+    "rationale": "A. Incorrect. 6% would mean a loss of ₹45.\n\nB. Incorrect. 8.7% uses the selling price as denominator, not the cost price.\n\nC. Correct. Loss=750−690=₹60. Loss percentage=loss÷cost price×100=60÷750×100=8%.\n\nD. Incorrect. 60 is the rupee loss, not its percentage.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-q04",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Calculate daily output of equal workers from total output",
+    "difficulty": "easy",
+    "text": "Five workers make 60 identical items in 4 days at equal constant daily rates. How many items does each worker make per day?",
+    "options": [
+      "12",
+      "15",
+      "4",
+      "3"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "12 is each worker's four-day output.",
+      "15 is the team's daily output.",
+      "4 is the number of working days.",
+      "Each worker-day contributes equally. Worker-days=5×4=20. Items per worker-day=60÷20=3."
+    ],
+    "rationale": "A. Incorrect. 12 is each worker's four-day output.\n\nB. Incorrect. 15 is the team's daily output.\n\nC. Incorrect. 4 is the number of working days.\n\nD. Correct. Each worker-day contributes equally. Worker-days=5×4=20. Items per worker-day=60÷20=3.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-q05",
+    "chapterId": "quant-geometry",
+    "topicId": "triangle-properties",
+    "objective": "Find the third angle of an isosceles triangle from its apex angle",
+    "difficulty": "easy",
+    "text": "An isosceles triangle has an apex angle of 44°. What is each equal base angle?",
+    "options": [
+      "68°",
+      "44°",
+      "88°",
+      "136°"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "All three angles sum to 180°. The two equal base angles together sum to 180−44=136°. Each is 136÷2=68°.",
+      "44° is the apex angle.",
+      "88° is twice the apex angle and would make the total too large.",
+      "136° is the sum of both base angles."
+    ],
+    "rationale": "A. Correct. All three angles sum to 180°. The two equal base angles together sum to 180−44=136°. Each is 136÷2=68°.\n\nB. Incorrect. 44° is the apex angle.\n\nC. Incorrect. 88° is twice the apex angle and would make the total too large.\n\nD. Incorrect. 136° is the sum of both base angles.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-q06",
+    "chapterId": "quant-mensuration",
+    "topicId": "circle-lengths",
+    "objective": "Calculate circumference using diameter directly",
+    "difficulty": "easy",
+    "text": "A circular track has diameter 42 m. What is its circumference? Use π=22/7.",
+    "options": [
+      "66 m",
+      "132 m",
+      "264 m",
+      "1,386 m"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "66 m would be the length of a semicircle's curved edge.",
+      "Circumference=π×diameter=(22/7)×42=22×6=132 m.",
+      "264 m doubles the given diameter in the formula.",
+      "1,386 is the enclosed area in square metres, not a length."
+    ],
+    "rationale": "A. Incorrect. 66 m would be the length of a semicircle's curved edge.\n\nB. Correct. Circumference=π×diameter=(22/7)×42=22×6=132 m.\n\nC. Incorrect. 264 m doubles the given diameter in the formula.\n\nD. Incorrect. 1,386 is the enclosed area in square metres, not a length.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-q07",
+    "chapterId": "quant-number-system",
+    "topicId": "factors",
+    "objective": "Count positive divisors of a small prime square",
+    "difficulty": "easy",
+    "text": "How many positive divisors does 49 have?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "7"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "2 excludes the divisor 7.",
+      "4 would be the number of divisors of a product of two different primes.",
+      "49=7×7. Its positive divisors are exactly 1, 7 and 49. So there are 3.",
+      "7 is one divisor, not the number of divisors."
+    ],
+    "rationale": "A. Incorrect. 2 excludes the divisor 7.\n\nB. Incorrect. 4 would be the number of divisors of a product of two different primes.\n\nC. Correct. 49=7×7. Its positive divisors are exactly 1, 7 and 49. So there are 3.\n\nD. Incorrect. 7 is one divisor, not the number of divisors.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-q08",
+    "chapterId": "quant-trigonometry",
+    "topicId": "standard-ratios",
+    "objective": "Evaluate cosine of thirty degrees from a standard right triangle",
+    "difficulty": "easy",
+    "text": "What is cos 30°?",
+    "options": [
+      "1/2",
+      "1/√3",
+      "1",
+      "√3/2"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "1/2 equals sin 30°.",
+      "1/√3 equals tan 30°.",
+      "1 equals cos 0°.",
+      "In a 30°–60°–90° right triangle, sides opposite those angles are 1, √3 and 2. Cosine=adjacent/hypotenuse=√3/2."
+    ],
+    "rationale": "A. Incorrect. 1/2 equals sin 30°.\n\nB. Incorrect. 1/√3 equals tan 30°.\n\nC. Incorrect. 1 equals cos 0°.\n\nD. Correct. In a 30°–60°–90° right triangle, sides opposite those angles are 1, √3 and 2. Cosine=adjacent/hypotenuse=√3/2.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-q09",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "bar-diagrams",
+    "objective": "Determine the range of values represented by a simple bar chart",
+    "difficulty": "easy",
+    "text": "Four bar heights represent daily visitors: 42, 56, 38, 61. What is the range?",
+    "options": [
+      "23",
+      "19",
+      "61",
+      "197"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Range=largest−smallest. Largest=61 and smallest=38. Therefore 61−38=23 visitors.",
+      "19 is 61−42, not the difference between the two extremes.",
+      "61 is the maximum, not the range.",
+      "197 is the total of the four values."
+    ],
+    "rationale": "A. Correct. Range=largest−smallest. Largest=61 and smallest=38. Therefore 61−38=23 visitors.\n\nB. Incorrect. 19 is 61−42, not the difference between the two extremes.\n\nC. Incorrect. 61 is the maximum, not the range.\n\nD. Incorrect. 197 is the total of the four values.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-q10",
+    "chapterId": "quant-algebra",
+    "topicId": "linear-equations",
+    "objective": "Find an unknown from an equation with a constant term multiplied by a bracket",
+    "difficulty": "easy",
+    "text": "Solve 4(x−3)=20.",
+    "options": [
+      "5",
+      "8",
+      "2",
+      "17"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "5 is x−3, not x.",
+      "Divide both sides by 4: x−3=5. Add 3 to both sides: x=8. Check: 4×(8−3)=20.",
+      "2 comes from subtracting 3 instead of adding it.",
+      "17 does not satisfy the equation: 4×14=56."
+    ],
+    "rationale": "A. Incorrect. 5 is x−3, not x.\n\nB. Correct. Divide both sides by 4: x−3=5. Add 3 to both sides: x=8. Check: 4×(8−3)=20.\n\nC. Incorrect. 2 comes from subtracting 3 instead of adding it.\n\nD. Incorrect. 17 does not satisfy the equation: 4×14=56.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Split an amount among three people from two linked pairwise ratios",
+    "difficulty": "medium",
+    "text": "A:B=2:3 and B:C=4:5. Divide ₹700 so the ratios hold. How much does C receive?",
+    "options": [
+      "₹240",
+      "₹280",
+      "₹300",
+      "₹350"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "₹240 is B's share.",
+      "₹280 does not preserve the common B ratio.",
+      "Make B equal in both ratios: A:B=8:12 and B:C=12:15. Thus A:B:C=8:12:15. Total parts=35; one part=700÷35=₹20. C gets 15×20=₹300.",
+      "₹350 assigns half the money to C instead of 15/35."
+    ],
+    "rationale": "A. Incorrect. ₹240 is B's share.\n\nB. Incorrect. ₹280 does not preserve the common B ratio.\n\nC. Correct. Make B equal in both ratios: A:B=8:12 and B:C=12:15. Thus A:B:C=8:12:15. Total parts=35; one part=700÷35=₹20. C gets 15×20=₹300.\n\nD. Incorrect. ₹350 assigns half the money to C instead of 15/35.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-q12",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Calculate an elapsed time in months from annual simple interest",
+    "difficulty": "medium",
+    "text": "At 8% per annum simple interest, ₹9,000 earns ₹540. For how many months was it invested?",
+    "options": [
+      "6",
+      "8",
+      "12",
+      "9"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "6 months gives interest ₹360.",
+      "8 months gives ₹480.",
+      "12 months gives ₹720.",
+      "Simple interest=principal×annual rate×years/100. Annual interest=9000×8/100=720. Time=540/720=3/4 year. Months=12×3/4=9."
+    ],
+    "rationale": "A. Incorrect. 6 months gives interest ₹360.\n\nB. Incorrect. 8 months gives ₹480.\n\nC. Incorrect. 12 months gives ₹720.\n\nD. Correct. Simple interest=principal×annual rate×years/100. Annual interest=9000×8/100=720. Time=540/720=3/4 year. Months=12×3/4=9.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-q13",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Calculate average speed over a round trip covering equal distances at distinct speeds",
+    "difficulty": "medium",
+    "text": "A bus travels 60 km outward at 40 km/h and the same distance back at 60 km/h. What is its average speed?",
+    "options": [
+      "48 km/h",
+      "50 km/h",
+      "40 km/h",
+      "52 km/h"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Outward time=60÷40=1.5 h. Return time=60÷60=1 h. Total distance=120 km; total time=2.5 h. Average speed=120÷2.5=48 km/h. Shortcut for equal distances: 2ab/(a+b)=2×40×60/100=48.",
+      "50 is the arithmetic mean of speeds, which requires equal times.",
+      "40 is only the outward speed.",
+      "52 exceeds the time-weighted result because the slower leg takes longer."
+    ],
+    "rationale": "A. Correct. Outward time=60÷40=1.5 h. Return time=60÷60=1 h. Total distance=120 km; total time=2.5 h. Average speed=120÷2.5=48 km/h. Shortcut for equal distances: 2ab/(a+b)=2×40×60/100=48.\n\nB. Incorrect. 50 is the arithmetic mean of speeds, which requires equal times.\n\nC. Incorrect. 40 is only the outward speed.\n\nD. Incorrect. 52 exceeds the time-weighted result because the slower leg takes longer.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-q14",
+    "chapterId": "quant-number-system",
+    "topicId": "whole-number-computation",
+    "objective": "Find the smallest positive integer that must be added to reach a perfect square",
+    "difficulty": "medium",
+    "text": "What is the smallest positive integer to add to 143 to make a perfect square?",
+    "options": [
+      "12",
+      "1",
+      "26",
+      "13"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "143+12=155, not a square.",
+      "11²=121, 12²=144. The next perfect square above 143 is 144, so add 144−143=1.",
+      "143+26=169 is a square, but 26 is not the smallest addition.",
+      "143+13=156, not a square."
+    ],
+    "rationale": "A. Incorrect. 143+12=155, not a square.\n\nB. Correct. 11²=121, 12²=144. The next perfect square above 143 is 144, so add 144−143=1.\n\nC. Incorrect. 143+26=169 is a square, but 26 is not the smallest addition.\n\nD. Incorrect. 143+13=156, not a square.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-q15",
+    "chapterId": "quant-algebra",
+    "topicId": "algebraic-identities",
+    "objective": "Evaluate a difference of squares of two adjacent large values without expanding squares",
+    "difficulty": "medium",
+    "text": "Find 103²−97².",
+    "options": [
+      "36",
+      "600",
+      "1,200",
+      "10,600"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "36 is (103−97)², not the difference of squares.",
+      "600 is half the correct value.",
+      "Use a²−b²=(a−b)(a+b). Here 103−97=6 and 103+97=200. Product=6×200=1,200.",
+      "10,600 is neither the difference of squares nor the product of the two factors."
+    ],
+    "rationale": "A. Incorrect. 36 is (103−97)², not the difference of squares.\n\nB. Incorrect. 600 is half the correct value.\n\nC. Correct. Use a²−b²=(a−b)(a+b). Here 103−97=6 and 103+97=200. Product=6×200=1,200.\n\nD. Incorrect. 10,600 is neither the difference of squares nor the product of the two factors.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-q16",
+    "chapterId": "quant-geometry",
+    "topicId": "parallel-lines",
+    "objective": "Recover unknown co-interior angle using supplementary relationship",
+    "difficulty": "medium",
+    "text": "Two parallel lines are intersected by a transversal. Co-interior angles on the same side are (3x+10)° and (2x−5)°. Find x.",
+    "options": [
+      "15",
+      "31",
+      "37",
+      "35"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "x=15 makes the two angles sum to 80°, not 180°.",
+      "x=31 makes their total 160°.",
+      "x=37 makes their total 190°.",
+      "Co-interior angles sum to 180°. (3x+10)+(2x−5)=180. Combine: 5x+5=180. Subtract 5: 5x=175. Divide by 5: x=35. Check 115°+65°=180°."
+    ],
+    "rationale": "A. Incorrect. x=15 makes the two angles sum to 80°, not 180°.\n\nB. Incorrect. x=31 makes their total 160°.\n\nC. Incorrect. x=37 makes their total 190°.\n\nD. Correct. Co-interior angles sum to 180°. (3x+10)+(2x−5)=180. Combine: 5x+5=180. Subtract 5: 5x=175. Divide by 5: x=35. Check 115°+65°=180°.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-q17",
+    "chapterId": "quant-mensuration",
+    "topicId": "cuboids",
+    "objective": "Find number of small cuboids packed in a larger cuboid with specified edge alignment",
+    "difficulty": "medium",
+    "text": "A box of internal dimensions 60 cm × 40 cm × 30 cm is filled with identical bricks of 10 cm × 8 cm × 5 cm, with corresponding edges parallel. How many bricks exactly fill it?",
+    "options": [
+      "180",
+      "90",
+      "60",
+      "120"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Along the three directions the counts are 60÷10=6, 40÷8=5, 30÷5=6. Multiply 6×5×6=180 bricks.",
+      "90 omits half the layers.",
+      "60 is not the product of the three directional counts.",
+      "120 would leave 60 brick spaces empty."
+    ],
+    "rationale": "A. Correct. Along the three directions the counts are 60÷10=6, 40÷8=5, 30÷5=6. Multiply 6×5×6=180 bricks.\n\nB. Incorrect. 90 omits half the layers.\n\nC. Incorrect. 60 is not the product of the three directional counts.\n\nD. Incorrect. 120 would leave 60 brick spaces empty.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-q18",
+    "chapterId": "quant-trigonometry",
+    "topicId": "right-triangle-ratios",
+    "objective": "Find tangent from given hypotenuse and adjacent leg using Pythagoras",
+    "difficulty": "medium",
+    "text": "A right triangle has hypotenuse 13 cm and leg adjacent to angle θ of length 12 cm. What is tan θ?",
+    "options": [
+      "5/13",
+      "5/12",
+      "12/5",
+      "12/13"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "5/13 is sine of θ.",
+      "Pythagoras: opposite²=13²−12²=169−144=25, so opposite=5 cm. Tangent=opposite/adjacent=5/12.",
+      "12/5 is cotangent.",
+      "12/13 is cosine."
+    ],
+    "rationale": "A. Incorrect. 5/13 is sine of θ.\n\nB. Correct. Pythagoras: opposite²=13²−12²=169−144=25, so opposite=5 cm. Tangent=opposite/adjacent=5/12.\n\nC. Incorrect. 12/5 is cotangent.\n\nD. Incorrect. 12/13 is cosine.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-q19",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "pie-charts",
+    "objective": "Calculate category quantity from central angle and a known total",
+    "difficulty": "medium",
+    "text": "In a pie chart of 480 books, the history sector is 75°. How many history books are represented?",
+    "options": [
+      "75",
+      "120",
+      "100",
+      "80"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "75 is the angle in degrees, not the book count.",
+      "120 is a 90° sector.",
+      "A full circle of 360° represents 480 books. History fraction=75/360=5/24. Books=480×5/24=20×5=100.",
+      "80 would correspond to 60°."
+    ],
+    "rationale": "A. Incorrect. 75 is the angle in degrees, not the book count.\n\nB. Incorrect. 120 is a 90° sector.\n\nC. Correct. A full circle of 360° represents 480 books. History fraction=75/360=5/24. Books=480×5/24=20×5=100.\n\nD. Incorrect. 80 would correspond to 60°.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-q20",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Calculate compound amount over one year with half-yearly compounding",
+    "difficulty": "medium",
+    "text": "₹5,000 is invested for 1 year at 12% per annum compounded half-yearly. What is the compound amount?",
+    "options": [
+      "₹5,600",
+      "₹5,636",
+      "₹5,300",
+      "₹5,618"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "₹5,600 uses simple interest, or one annual compounding period.",
+      "₹5,636 overstates the second-period interest.",
+      "₹5,300 is the balance after only the first half-year.",
+      "Half-year rate=12%÷2=6%. There are two periods. First balance=5000×1.06=5300. Second balance=5300×1.06=5618. Therefore amount=₹5,618."
+    ],
+    "rationale": "A. Incorrect. ₹5,600 uses simple interest, or one annual compounding period.\n\nB. Incorrect. ₹5,636 overstates the second-period interest.\n\nC. Incorrect. ₹5,300 is the balance after only the first half-year.\n\nD. Correct. Half-year rate=12%÷2=6%. There are two periods. First balance=5000×1.06=5300. Second balance=5300×1.06=5618. Therefore amount=₹5,618.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-q21",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-work",
+    "objective": "Calculate work time with alternating equal-length daily shifts by workers of unequal efficiency",
+    "difficulty": "difficult",
+    "text": "A can finish a job in 12 days and B in 18 days. They work on alternate full days, starting with A. How long until the job is complete?",
+    "options": [
+      "14 days + 1/3 day",
+      "15 days",
+      "14 days + 2/3 day",
+      "13 days"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Use 36 work units: A completes 36÷12=3 units/day and B 36÷18=2 units/day. In each two days they finish 5 units. After 14 days, 7×5=35 units are done. A works on day 15 and needs 1÷3 day for the last unit. Total=14 days + 1/3 day.",
+      "After 14 days only one unit remains; A needs one third of a day, not a whole day.",
+      "Two thirds would use 1.5 units/day, not A's rate of 3.",
+      "After 13 days, they have completed 6×5+3=33 units, short of 36."
+    ],
+    "rationale": "A. Correct. Use 36 work units: A completes 36÷12=3 units/day and B 36÷18=2 units/day. In each two days they finish 5 units. After 14 days, 7×5=35 units are done. A works on day 15 and needs 1÷3 day for the last unit. Total=14 days + 1/3 day.\n\nB. Incorrect. After 14 days only one unit remains; A needs one third of a day, not a whole day.\n\nC. Incorrect. Two thirds would use 1.5 units/day, not A's rate of 3.\n\nD. Incorrect. After 13 days, they have completed 6×5+3=33 units, short of 36.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-q22",
+    "chapterId": "quant-number-system",
+    "topicId": "fractions",
+    "objective": "Evaluate nested fraction with different operations using denominator-first simplification",
+    "difficulty": "difficult",
+    "text": "Evaluate 1 ÷ (1/2 + 1/(3 + 1/2)).",
+    "options": [
+      "7/9",
+      "14/11",
+      "11/14",
+      "9/7"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "7/9 is neither the inner total nor its reciprocal.",
+      "Start inside: 3+1/2=7/2. Then 1÷(7/2)=2/7. Add 1/2+2/7=7/14+4/14=11/14. Divide 1 by this fraction, multiplying by its reciprocal: 14/11.",
+      "11/14 is the denominator within parentheses, not the final answer.",
+      "9/7 does not follow the order of operations or fraction addition."
+    ],
+    "rationale": "A. Incorrect. 7/9 is neither the inner total nor its reciprocal.\n\nB. Correct. Start inside: 3+1/2=7/2. Then 1÷(7/2)=2/7. Add 1/2+2/7=7/14+4/14=11/14. Divide 1 by this fraction, multiplying by its reciprocal: 14/11.\n\nC. Incorrect. 11/14 is the denominator within parentheses, not the final answer.\n\nD. Incorrect. 9/7 does not follow the order of operations or fraction addition.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-q23",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Determine loss when two articles sell at equal prices and opposite equal percentage rates",
+    "difficulty": "difficult",
+    "text": "Two articles each sell for ₹480. One is sold at a 20% profit and the other at a 20% loss. What is the overall loss percentage?",
+    "options": [
+      "0%",
+      "2%",
+      "4%",
+      "8%"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The original costs differ, so equal percentages do not cancel.",
+      "2% understates the loss.",
+      "Profit article sells for 120% of cost: cost=480÷1.20=400. Loss article sells for 80% of cost: cost=480÷0.80=600. Total cost=1000; total selling price=960. Loss=40, loss%=40÷1000×100=4%. Shortcut for equal selling prices and equal opposite percentages r: loss%=r²/100=400/100=4%.",
+      "8% would mean a ₹80 loss, but actual loss is ₹40."
+    ],
+    "rationale": "A. Incorrect. The original costs differ, so equal percentages do not cancel.\n\nB. Incorrect. 2% understates the loss.\n\nC. Correct. Profit article sells for 120% of cost: cost=480÷1.20=400. Loss article sells for 80% of cost: cost=480÷0.80=600. Total cost=1000; total selling price=960. Loss=40, loss%=40÷1000×100=4%. Shortcut for equal selling prices and equal opposite percentages r: loss%=r²/100=400/100=4%.\n\nD. Incorrect. 8% would mean a ₹80 loss, but actual loss is ₹40.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-q24",
+    "chapterId": "quant-mensuration",
+    "topicId": "quadrilaterals",
+    "objective": "Calculate area of a trapezium through parallel side lengths and a slanted side forming a right triangle",
+    "difficulty": "difficult",
+    "text": "A right trapezium has parallel sides 12 cm and 20 cm. The non-perpendicular side is 17 cm. What is its area?",
+    "options": [
+      "136 cm²",
+      "272 cm²",
+      "204 cm²",
+      "240 cm²"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "136 uses 8.5 as height rather than the actual perpendicular distance.",
+      "272 uses the slant side 17 as height.",
+      "204 would require height 12.75 cm, not the calculated height.",
+      "The difference between parallel sides is 20−12=8 cm. This and the height form the legs of a right triangle with slant side 17. Height²=289−64=225; height=15. Area=½×(12+20)×15=16×15=240 cm²."
+    ],
+    "rationale": "A. Incorrect. 136 uses 8.5 as height rather than the actual perpendicular distance.\n\nB. Incorrect. 272 uses the slant side 17 as height.\n\nC. Incorrect. 204 would require height 12.75 cm, not the calculated height.\n\nD. Correct. The difference between parallel sides is 20−12=8 cm. This and the height form the legs of a right triangle with slant side 17. Height²=289−64=225; height=15. Area=½×(12+20)×15=16×15=240 cm².",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-q25",
+    "chapterId": "quant-arithmetic",
+    "topicId": "mixture-alligation",
+    "objective": "Determine repeated replacement dilution after equal-volume withdrawals and water refills",
+    "difficulty": "difficult",
+    "text": "A 40 L vessel is full of milk. Remove 10 L, refill with water, mix thoroughly, then repeat once. How much milk remains?",
+    "options": [
+      "20 L",
+      "30 L",
+      "22.5 L",
+      "25 L"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "20 subtracts 10 L of pure milk twice; the second withdrawal contains some water.",
+      "30 is the milk amount after the first replacement only.",
+      "After first replacement milk=40−10=30 L in 40 L. The second withdrawal removes 10×30/40=7.5 L milk. Milk left=30−7.5=22.5 L. Shortcut: 40×(1−10/40)²=40×(3/4)²=22.5 L.",
+      "25 is too much: the second withdrawal removes 7.5 L milk, not 5 L."
+    ],
+    "rationale": "A. Incorrect. 20 subtracts 10 L of pure milk twice; the second withdrawal contains some water.\n\nB. Incorrect. 30 is the milk amount after the first replacement only.\n\nC. Correct. After first replacement milk=40−10=30 L in 40 L. The second withdrawal removes 10×30/40=7.5 L milk. Milk left=30−7.5=22.5 L. Shortcut: 40×(1−10/40)²=40×(3/4)²=22.5 L.\n\nD. Incorrect. 25 is too much: the second withdrawal removes 7.5 L milk, not 5 L.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned SSC CHSL Tier-I mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  }
+]
