@@ -293,13 +293,21 @@ const homeMetrics={...output,homeSummary:true,
  historicalRecords:output.historicalRecords.map(homeRecord),
  draftRecords:output.draftRecords.map(homeRecord),
  masterSeries:{...output.masterSeries,records:output.masterSeries.records.map(homeRecord),archives:output.masterSeries.archives.map(homeRecord)},
- resources:Object.fromEntries(Object.entries(output.resources).map(([p,{anchors,...resource}])=>[p,resource])),
+ // The Home surface uses the exact display title, classification, flags and
+ // counts; detailed reader subtitle, chapter, source title and anchors belong
+ // to the full inventory and are not needed for Home navigation.
+ resources:Object.fromEntries(Object.entries(output.resources).map(([p,{anchors,chapter,sourceTitle,subtitle,...resource}])=>[p,resource])),
  videoCatalog:Object.fromEntries(Object.entries(output.videoCatalog).map(([chapter,videos])=>[chapter,videos.map(({id,kind})=>({id,kind}))]))};
 assert.deepEqual(homeMetrics.totals,output.totals);
 assert.deepEqual(homeMetrics.banks,output.banks);
 assert.deepEqual(homeMetrics.missionGoal,output.missionGoal);
 assert.deepEqual(homeMetrics.chapters.map(c=>[c.id,c.totals,c.banks]),output.chapters.map(c=>[c.id,c.totals,c.banks]));
 assert(homeMetrics.chapters.every(c=>c.records.every(r=>!Object.hasOwn(r,'questionKeys'))));
+assert.deepEqual(Object.keys(homeMetrics.resources),Object.keys(output.resources));
+for(const [p,resource] of Object.entries(homeMetrics.resources)){
+ const {anchors,chapter,sourceTitle,subtitle,...expected}=output.resources[p];
+ assert.deepEqual(resource,expected);
+}
 const homeBytes=JSON.stringify(homeMetrics);
 assert(Buffer.byteLength(homeBytes)<Buffer.byteLength(JSON.stringify(output)),'Home projection must be smaller than full inventory');
 fs.writeFileSync(path.join(__dirname,'study-home-metrics.json'),homeBytes);

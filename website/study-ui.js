@@ -33,8 +33,8 @@ function hasHomeStudyActivity(){
 }
 function getHomeMetrics(){
  if(metricsPromise||hasHomeStudyActivity())return getMetrics();
- if(!homeMetricsPromise)homeMetricsPromise=fetch('./study-home-metrics.json',{cache:'no-cache'})
-  .then(r=>{if(!r.ok)throw Error('Home inventory unavailable');return r.json()})
+ if(!homeMetricsPromise)homeMetricsPromise=(globalThis.SarkariPeExams?.earlyHomeInventory?.()||
+  fetch('./study-home-metrics.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Home inventory unavailable');return r.json()}))
   .then(data=>{if(data?.schema!==1||data.homeSummary!==true||typeof data.sourceCommit!=='string'||!data.totals||!data.resources||!Array.isArray(data.chapters)||!Array.isArray(data.masterSeries?.records))throw Error('Invalid Home inventory');return metricsPromise||hasHomeStudyActivity()?getMetrics():installMetrics(data)})
   .catch(()=>getMetrics());
  return homeMetricsPromise
