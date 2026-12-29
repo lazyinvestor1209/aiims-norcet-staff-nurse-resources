@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m04-q01",
+    "chapterId": "quant-number-system",
+    "topicId": "rational-numbers",
+    "objective": "Distinguish an irrational square root from rational numbers",
+    "difficulty": "easy",
+    "text": "Which of these numbers is irrational?",
+    "options": [
+      "√3",
+      "−7/9",
+      "0.125",
+      "√49"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "3 is not a perfect square, so √3 cannot be expressed as a ratio of integers.",
+      "−7/9 is already a ratio of integers with a nonzero denominator.",
+      "0.125 equals 1/8, so it is rational.",
+      "√49=7, which is an integer and therefore rational."
+    ],
+    "rationale": "A. Correct. 3 is not a perfect square, so √3 cannot be expressed as a ratio of integers.\n\nB. Incorrect. −7/9 is already a ratio of integers with a nonzero denominator.\n\nC. Incorrect. 0.125 equals 1/8, so it is rational.\n\nD. Incorrect. √49=7, which is an integer and therefore rational.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-q02",
+    "chapterId": "quant-number-system",
+    "topicId": "division-algorithm",
+    "objective": "Recover dividend from divisor quotient and remainder",
+    "difficulty": "easy",
+    "text": "A positive integer divided by 9 gives quotient 14 and remainder 5. What is the integer?",
+    "options": [
+      "19",
+      "126",
+      "121",
+      "131"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Adding the quotient and remainder ignores the divisor.",
+      "9×14=126 accounts for the complete groups but omits the remainder.",
+      "121 subtracts the remainder; the remainder must be added.",
+      "Dividend=divisor×quotient+remainder=9×14+5=131."
+    ],
+    "rationale": "A. Incorrect. Adding the quotient and remainder ignores the divisor.\n\nB. Incorrect. 9×14=126 accounts for the complete groups but omits the remainder.\n\nC. Incorrect. 121 subtracts the remainder; the remainder must be added.\n\nD. Correct. Dividend=divisor×quotient+remainder=9×14+5=131.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-q03",
+    "chapterId": "quant-number-system",
+    "topicId": "signed-numbers",
+    "objective": "Add signed integers across zero on number line",
+    "difficulty": "easy",
+    "text": "The temperature is −6°C at dawn and rises by 11°C. What is the new temperature?",
+    "options": [
+      "−17°C",
+      "5°C",
+      "17°C",
+      "−5°C"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "−17°C would mean a fall of 11°C rather than a rise.",
+      "Starting at −6 and moving 11 units upwards gives −6+11=5°C.",
+      "17°C adds the magnitudes, ignoring the original negative sign.",
+      "−5°C would be a rise of only 1°C."
+    ],
+    "rationale": "A. Incorrect. −17°C would mean a fall of 11°C rather than a rise.\n\nB. Correct. Starting at −6 and moving 11 units upwards gives −6+11=5°C.\n\nC. Incorrect. 17°C adds the magnitudes, ignoring the original negative sign.\n\nD. Incorrect. −5°C would be a rise of only 1°C.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-q04",
+    "chapterId": "quant-algebra",
+    "topicId": "polynomial-terms",
+    "objective": "Identify constant term after a product is expanded",
+    "difficulty": "easy",
+    "text": "What is the constant term of (2x+3)(x−5)?",
+    "options": [
+      "2",
+      "−7",
+      "−15",
+      "3"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "2 is the coefficient of x², not the constant.",
+      "−7 is the coefficient of x after expansion, not the constant.",
+      "The term independent of x comes from multiplying 3 by −5, giving −15.",
+      "3 is one of the input constants, not their product."
+    ],
+    "rationale": "A. Incorrect. 2 is the coefficient of x², not the constant.\n\nB. Incorrect. −7 is the coefficient of x after expansion, not the constant.\n\nC. Correct. The term independent of x comes from multiplying 3 by −5, giving −15.\n\nD. Incorrect. 3 is one of the input constants, not their product.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-q05",
+    "chapterId": "quant-algebra",
+    "topicId": "linear-graphs",
+    "objective": "Locate a line's intersection with y-axis by setting x to zero",
+    "difficulty": "easy",
+    "text": "Where does the graph of 2x+3y=12 meet the y-axis?",
+    "options": [
+      "(0,4)",
+      "(6,0)",
+      "(0,6)",
+      "(4,0)"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "At every point on the y-axis x=0. Thus 3y=12 and y=4.",
+      "This is the x-intercept, found by setting y=0, not the y-intercept.",
+      "Substitution gives 18 instead of 12.",
+      "This point is on the x-axis, not the y-axis, and does not satisfy the equation."
+    ],
+    "rationale": "A. Correct. At every point on the y-axis x=0. Thus 3y=12 and y=4.\n\nB. Incorrect. This is the x-intercept, found by setting y=0, not the y-intercept.\n\nC. Incorrect. Substitution gives 18 instead of 12.\n\nD. Incorrect. This point is on the x-axis, not the y-axis, and does not satisfy the equation.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-q06",
+    "chapterId": "quant-geometry",
+    "topicId": "rectangle-properties",
+    "objective": "Identify equal diagonals of a rectangle",
+    "difficulty": "easy",
+    "text": "ABCD is a rectangle with consecutive vertices named in order. If diagonal AC is 17 cm, what is diagonal BD?",
+    "options": [
+      "8.5 cm",
+      "17 cm",
+      "34 cm",
+      "Cannot be determined"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "8.5 cm is half a diagonal, not its full length.",
+      "The diagonals of every rectangle have equal lengths, so BD=AC=17 cm.",
+      "The second diagonal is not twice the first.",
+      "Equality of the diagonals is sufficient without knowing the sides."
+    ],
+    "rationale": "A. Incorrect. 8.5 cm is half a diagonal, not its full length.\n\nB. Correct. The diagonals of every rectangle have equal lengths, so BD=AC=17 cm.\n\nC. Incorrect. The second diagonal is not twice the first.\n\nD. Incorrect. Equality of the diagonals is sufficient without knowing the sides.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-q07",
+    "chapterId": "quant-mensuration",
+    "topicId": "cuboid-edges",
+    "objective": "Calculate total length of all edges of a cuboidal frame",
+    "difficulty": "easy",
+    "text": "A rectangular wire-frame box is 8 cm long, 5 cm wide and 3 cm high. What is the total length of wire in its twelve edges, with no overlaps or extra wire?",
+    "options": [
+      "16 cm",
+      "32 cm",
+      "48 cm",
+      "64 cm"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "16 cm counts only one edge of each dimension.",
+      "32 cm counts two edges of each dimension, rather than four.",
+      "48 cm counts three edges of each dimension, rather than four.",
+      "There are four edges of each length, width and height. Total=4(8+5+3)=64 cm."
+    ],
+    "rationale": "A. Incorrect. 16 cm counts only one edge of each dimension.\n\nB. Incorrect. 32 cm counts two edges of each dimension, rather than four.\n\nC. Incorrect. 48 cm counts three edges of each dimension, rather than four.\n\nD. Correct. There are four edges of each length, width and height. Total=4(8+5+3)=64 cm.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-q08",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "frequency-polygons",
+    "objective": "Interpret a frequency polygon point lying on the horizontal axis",
+    "difficulty": "easy",
+    "text": "A frequency polygon has a point at class midpoint 45 with frequency 0. What does that point show?",
+    "options": [
+      "Exactly 45 observations are in the class",
+      "Class 45 has the greatest frequency",
+      "No observation is in that class",
+      "The class width is 45"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "45 is the midpoint coordinate, not the number of observations.",
+      "Zero frequency alone cannot establish that this is the greatest frequency; it tells us the class is empty.",
+      "A frequency of zero means there are no observations in the represented class.",
+      "A class midpoint does not determine its width by itself."
+    ],
+    "rationale": "A. Incorrect. 45 is the midpoint coordinate, not the number of observations.\n\nB. Incorrect. Zero frequency alone cannot establish that this is the greatest frequency; it tells us the class is empty.\n\nC. Correct. A frequency of zero means there are no observations in the represented class.\n\nD. Incorrect. A class midpoint does not determine its width by itself.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-q09",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Compare prices of different pack sizes by cost per unit",
+    "difficulty": "easy",
+    "text": "Identical rice is sold in a 3 kg pack for ₹180 and a 5 kg pack for ₹290. Which pack costs less per kilogram?",
+    "options": [
+      "The 3 kg pack by ₹2/kg",
+      "The 5 kg pack by ₹2/kg",
+      "The 5 kg pack by ₹10/kg",
+      "Both have the same cost per kilogram"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The 3 kg pack costs ₹60/kg, more than the 5 kg pack.",
+      "The prices per kilogram are ₹180/3=₹60 and ₹290/5=₹58. The 5 kg pack is cheaper by ₹2 per kilogram.",
+      "The difference between the unit prices is ₹2, not ₹10.",
+      "₹60/kg and ₹58/kg are different rates."
+    ],
+    "rationale": "A. Incorrect. The 3 kg pack costs ₹60/kg, more than the 5 kg pack.\n\nB. Correct. The prices per kilogram are ₹180/3=₹60 and ₹290/5=₹58. The 5 kg pack is cheaper by ₹2 per kilogram.\n\nC. Incorrect. The difference between the unit prices is ₹2, not ₹10.\n\nD. Incorrect. ₹60/kg and ₹58/kg are different rates.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-q10",
+    "chapterId": "quant-mensuration",
+    "topicId": "quadrilaterals",
+    "objective": "Compare perimeter of rectangles with equal area but unequal dimensions",
+    "difficulty": "easy",
+    "text": "Two rectangular sheets have equal area: one measures 3 cm by 8 cm and the other 4 cm by 6 cm. Which has the greater perimeter, and by how much?",
+    "options": [
+      "The 3 cm by 8 cm sheet, by 2 cm",
+      "The 4 cm by 6 cm sheet, by 2 cm",
+      "The 3 cm by 8 cm sheet, by 4 cm",
+      "Both have the same perimeter"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Their areas are both 24 cm², but perimeters are 2(3+8)=22 cm and 2(4+6)=20 cm. The first is greater by 2 cm.",
+      "The second perimeter is 20 cm, less than the first perimeter of 22 cm.",
+      "The difference is 22−20=2 cm, not 4 cm.",
+      "Equal areas do not require equal perimeters; these perimeters are 22 cm and 20 cm."
+    ],
+    "rationale": "A. Correct. Their areas are both 24 cm², but perimeters are 2(3+8)=22 cm and 2(4+6)=20 cm. The first is greater by 2 cm.\n\nB. Incorrect. The second perimeter is 20 cm, less than the first perimeter of 22 cm.\n\nC. Incorrect. The difference is 22−20=2 cm, not 4 cm.\n\nD. Incorrect. Equal areas do not require equal perimeters; these perimeters are 22 cm and 20 cm.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate required percentage of remaining budget to reach a fixed spending target",
+    "difficulty": "medium",
+    "text": "A project has spent 30% of its original budget. Its manager wants the combined spending to reach 72% of the original budget. What percentage of the money currently remaining must be spent next?",
+    "options": [
+      "42%",
+      "72%",
+      "60%",
+      "70%"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "42% is the additional share of the original budget, not of the remaining money.",
+      "72% is the desired cumulative spending relative to the original budget.",
+      "For an original budget of 100 units, 70 remain. Additional expense is 72−30=42, which is 42/70×100=60% of the remaining budget.",
+      "70% is the amount still available as a share of the original budget."
+    ],
+    "rationale": "A. Incorrect. 42% is the additional share of the original budget, not of the remaining money.\n\nB. Incorrect. 72% is the desired cumulative spending relative to the original budget.\n\nC. Correct. For an original budget of 100 units, 70 remain. Additional expense is 72−30=42, which is 42/70×100=60% of the remaining budget.\n\nD. Incorrect. 70% is the amount still available as a share of the original budget.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-q12",
+    "chapterId": "quant-geometry",
+    "topicId": "similar-triangles",
+    "objective": "Use ratio of corresponding perimeters to infer a missing corresponding side",
+    "difficulty": "medium",
+    "text": "Two similar triangles have perimeters 42 cm and 63 cm. A particular side of the smaller triangle measures 12 cm. What is the corresponding side of the larger triangle?",
+    "options": [
+      "8 cm",
+      "21 cm",
+      "27 cm",
+      "18 cm"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "8 cm scales down by 42/63, but the larger triangle needs an enlargement.",
+      "21 cm is the difference between the perimeters, not the corresponding side.",
+      "27 cm applies the square of the linear ratio; sides scale linearly.",
+      "Corresponding sides have the same ratio as the perimeters, 63/42=3/2. Hence the side is 12×3/2=18 cm."
+    ],
+    "rationale": "A. Incorrect. 8 cm scales down by 42/63, but the larger triangle needs an enlargement.\n\nB. Incorrect. 21 cm is the difference between the perimeters, not the corresponding side.\n\nC. Incorrect. 27 cm applies the square of the linear ratio; sides scale linearly.\n\nD. Correct. Corresponding sides have the same ratio as the perimeters, 63/42=3/2. Hence the side is 12×3/2=18 cm.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-q13",
+    "chapterId": "quant-number-system",
+    "topicId": "remainders",
+    "objective": "Combine two remainders then reduce their sum modulo a common divisor",
+    "difficulty": "medium",
+    "text": "The positive integers p and q leave remainders 6 and 8 respectively when divided by 9. What remainder does p+q leave when divided by 9?",
+    "options": [
+      "5",
+      "14",
+      "2",
+      "8"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Write p=9a+6 and q=9b+8. Their sum is 9(a+b)+14=9(a+b+1)+5, so its remainder is 5.",
+      "14 is the sum of the remainders, but a remainder on division by 9 must be less than 9.",
+      "2 is the difference of the original remainders, not the required sum remainder.",
+      "8 ignores the remainder contributed by p."
+    ],
+    "rationale": "A. Correct. Write p=9a+6 and q=9b+8. Their sum is 9(a+b)+14=9(a+b+1)+5, so its remainder is 5.\n\nB. Incorrect. 14 is the sum of the remainders, but a remainder on division by 9 must be less than 9.\n\nC. Incorrect. 2 is the difference of the original remainders, not the required sum remainder.\n\nD. Incorrect. 8 ignores the remainder contributed by p.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-q14",
+    "chapterId": "quant-algebra",
+    "topicId": "linear-equations",
+    "objective": "Solve linear equation containing two fractions with different denominators and variable in both numerators",
+    "difficulty": "medium",
+    "text": "Solve (x+2)/3 − (x−1)/4 = 2.",
+    "options": [
+      "7",
+      "13",
+      "24",
+      "35"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Substituting 7 gives 9/3−6/4=1.5, not 2.",
+      "Multiply the equation by 12: 4(x+2)−3(x−1)=24. Expanding gives x+11=24, so x=13.",
+      "24 is the right side after clearing denominators; the left side simplifies to x+11, not x.",
+      "Adding 11 to 24 instead of subtracting gives 35, which does not satisfy the equation."
+    ],
+    "rationale": "A. Incorrect. Substituting 7 gives 9/3−6/4=1.5, not 2.\n\nB. Correct. Multiply the equation by 12: 4(x+2)−3(x−1)=24. Expanding gives x+11=24, so x=13.\n\nC. Incorrect. 24 is the right side after clearing denominators; the left side simplifies to x+11, not x.\n\nD. Incorrect. Adding 11 to 24 instead of subtracting gives 35, which does not satisfy the equation.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-q15",
+    "chapterId": "quant-arithmetic",
+    "topicId": "mixture-alligation",
+    "objective": "Find price of one ingredient when blended product sells at a stated loss",
+    "difficulty": "medium",
+    "text": "A merchant mixes 8 kg of grain costing ₹40/kg with 12 kg of another grain. The 20 kg mixture is sold for ₹47.50/kg at a loss of 5% on total cost. What was the cost per kg of the second grain?",
+    "options": [
+      "₹47.50/kg",
+      "₹50/kg",
+      "₹52.50/kg",
+      "₹56⅔/kg"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "₹47.50 is the sale price per kilogram of the mixture, not the second grain's cost.",
+      "₹50 is the cost per kilogram of the mixed grain, not the second ingredient.",
+      "At ₹52.50 for the second ingredient, cost would be ₹950 and the sale would break even.",
+      "Sale proceeds=20×47.50=₹950, which is 95% of cost, so cost=₹1,000. First grain cost=8×40=₹320; second cost=₹680 for 12 kg, or ₹56⅔/kg."
+    ],
+    "rationale": "A. Incorrect. ₹47.50 is the sale price per kilogram of the mixture, not the second grain's cost.\n\nB. Incorrect. ₹50 is the cost per kilogram of the mixed grain, not the second ingredient.\n\nC. Incorrect. At ₹52.50 for the second ingredient, cost would be ₹950 and the sale would break even.\n\nD. Correct. Sale proceeds=20×47.50=₹950, which is 95% of cost, so cost=₹1,000. First grain cost=8×40=₹320; second cost=₹680 for 12 kg, or ₹56⅔/kg.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-q16",
+    "chapterId": "quant-mensuration",
+    "topicId": "rectangular-surfaces",
+    "objective": "Determine paintable wall area after excluding rectangular openings",
+    "difficulty": "medium",
+    "text": "A room is 6 m long, 4 m wide and 3 m high. Only the four vertical walls are painted. A door measuring 2 m by 1 m and two windows each measuring 1.5 m by 1 m are not painted. What area is painted?",
+    "options": [
+      "60 m²",
+      "57 m²",
+      "55 m²",
+      "79 m²"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "60 m² is the combined wall area before excluding openings.",
+      "57 m² excludes the two windows but not the door.",
+      "The wall area is 2(6+4)×3=60 m². Exclude the 2 m² door and two windows totalling 3 m², leaving 55 m².",
+      "79 m² adds the floor area of 24 m² to the correct wall area, although the floor is not painted."
+    ],
+    "rationale": "A. Incorrect. 60 m² is the combined wall area before excluding openings.\n\nB. Incorrect. 57 m² excludes the two windows but not the door.\n\nC. Correct. The wall area is 2(6+4)×3=60 m². Exclude the 2 m² door and two windows totalling 3 m², leaving 55 m².\n\nD. Incorrect. 79 m² adds the floor area of 24 m² to the correct wall area, although the floor is not painted.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-q17",
+    "chapterId": "quant-trigonometry",
+    "topicId": "heights-distances",
+    "objective": "Use sine of ramp inclination to infer inclined travel distance from vertical rise",
+    "difficulty": "medium",
+    "text": "A straight ramp rises at 30° above the horizontal. Its upper end is 3 m vertically above its lower end. What is the length measured along the ramp?",
+    "options": [
+      "6 m",
+      "3√3 m",
+      "3 m",
+      "3/2 m"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The ramp is the hypotenuse. sin 30°=rise/ramp length=1/2, so the ramp is 3/(1/2)=6 m.",
+      "3√3 m is the horizontal distance, not the inclined length.",
+      "3 m is the vertical rise alone.",
+      "Multiplying the rise by 1/2 makes the ramp shorter than its vertical component, which is impossible."
+    ],
+    "rationale": "A. Correct. The ramp is the hypotenuse. sin 30°=rise/ramp length=1/2, so the ramp is 3/(1/2)=6 m.\n\nB. Incorrect. 3√3 m is the horizontal distance, not the inclined length.\n\nC. Incorrect. 3 m is the vertical rise alone.\n\nD. Incorrect. Multiplying the rise by 1/2 makes the ramp shorter than its vertical component, which is impossible.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-q18",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "bar-diagrams",
+    "objective": "Convert charted production rates over unequal operating times into total output ratio",
+    "difficulty": "medium",
+    "text": "A bar chart compares two machines' output rates: P produces 18 units per hour and Q produces 24 units per hour. P runs for 8 hours and Q for 5 hours. What is the ratio of their actual outputs P:Q?",
+    "options": [
+      "3:4",
+      "6:5",
+      "8:5",
+      "5:6"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "3:4 compares hourly rates alone and ignores the different operating durations.",
+      "P makes 18×8=144 units and Q makes 24×5=120. Their output ratio 144:120 reduces to 6:5.",
+      "8:5 is the ratio of operating times alone.",
+      "5:6 reverses the correct output ratio."
+    ],
+    "rationale": "A. Incorrect. 3:4 compares hourly rates alone and ignores the different operating durations.\n\nB. Correct. P makes 18×8=144 units and Q makes 24×5=120. Their output ratio 144:120 reduces to 6:5.\n\nC. Incorrect. 8:5 is the ratio of operating times alone.\n\nD. Incorrect. 5:6 reverses the correct output ratio.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-q19",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Compare capped discount with fixed coupon for a single bill",
+    "difficulty": "medium",
+    "text": "A shop allows only one of two coupons on a ₹1,200 purchase: Coupon P gives 25% off up to a maximum discount of ₹240; Coupon Q gives a flat ₹270 off. How much less is paid using the better coupon rather than the other coupon?",
+    "options": [
+      "₹0",
+      "₹60",
+      "₹300",
+      "₹30"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The capped and flat discounts are different, so payments differ.",
+      "₹60 is the reduction from the uncapped 25% amount to the cap, not the difference between coupons.",
+      "₹300 is the uncapped percentage discount, which is not available here.",
+      "P would give ₹300 before the cap, so its actual discount is ₹240. Q gives ₹270. The better coupon saves ₹270−₹240=₹30 more."
+    ],
+    "rationale": "A. Incorrect. The capped and flat discounts are different, so payments differ.\n\nB. Incorrect. ₹60 is the reduction from the uncapped 25% amount to the cap, not the difference between coupons.\n\nC. Incorrect. ₹300 is the uncapped percentage discount, which is not available here.\n\nD. Correct. P would give ₹300 before the cap, so its actual discount is ₹240. Q gives ₹270. The better coupon saves ₹270−₹240=₹30 more.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-q20",
+    "chapterId": "quant-geometry",
+    "topicId": "circle-tangency",
+    "objective": "Find perimeter of triangle joining centres of three pairwise externally tangent circles",
+    "difficulty": "medium",
+    "text": "Three circles of radii 3 cm, 4 cm and 5 cm touch each other externally in pairs. Straight lines join their centres to form a triangle. What is its perimeter?",
+    "options": [
+      "12 cm",
+      "18 cm",
+      "24 cm",
+      "36 cm"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "12 cm is only the sum of the three radii.",
+      "18 cm does not include all three centre-to-centre distances.",
+      "Externally touching circles have centre separation equal to the sum of their radii. The sides are 3+4=7, 4+5=9 and 5+3=8 cm; perimeter=24 cm.",
+      "36 cm would count each radius three times; each contributes to only two sides."
+    ],
+    "rationale": "A. Incorrect. 12 cm is only the sum of the three radii.\n\nB. Incorrect. 18 cm does not include all three centre-to-centre distances.\n\nC. Correct. Externally touching circles have centre separation equal to the sum of their radii. The sides are 3+4=7, 4+5=9 and 5+3=8 cm; perimeter=24 cm.\n\nD. Incorrect. 36 cm would count each radius three times; each contributes to only two sides.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-q21",
+    "chapterId": "quant-number-system",
+    "topicId": "whole-number-computation",
+    "objective": "Find sum of two-digit integers in a given remainder class using evenly spaced endpoints",
+    "difficulty": "difficult",
+    "text": "What is the sum of all two-digit positive integers that leave remainder 4 when divided by 7?",
+    "options": [
+      "689",
+      "728",
+      "819",
+      "676"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The first is 11 and the last is 95. With spacing 7, there are (95−11)/7+1=13 numbers. Their mean is (11+95)/2=53, so the sum is 13×53=689.",
+      "728 is not 13×53; it comes from an incorrect total or endpoint.",
+      "819 is far above the sum for this sequence; there are only 13 terms with mean 53.",
+      "676 uses a mean of 52 instead of 53."
+    ],
+    "rationale": "A. Correct. The first is 11 and the last is 95. With spacing 7, there are (95−11)/7+1=13 numbers. Their mean is (11+95)/2=53, so the sum is 13×53=689.\n\nB. Incorrect. 728 is not 13×53; it comes from an incorrect total or endpoint.\n\nC. Incorrect. 819 is far above the sum for this sequence; there are only 13 terms with mean 53.\n\nD. Incorrect. 676 uses a mean of 52 instead of 53.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-q22",
+    "chapterId": "quant-algebra",
+    "topicId": "algebraic-identities",
+    "objective": "Recover product of two numbers from their sum and sum of cubes",
+    "difficulty": "difficult",
+    "text": "Real numbers a and b satisfy a+b=7 and a³+b³=133. Find ab.",
+    "options": [
+      "7",
+      "21",
+      "10",
+      "30"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "If ab=7, then a³+b³ would be 343−3×7×7=196, not 133.",
+      "If ab=21, the cube-sum identity would give 343−441=−98, not 133.",
+      "Use (a+b)³=a³+b³+3ab(a+b). Thus 343=133+21ab. Hence ab=210/21=10.",
+      "30 would give 133+630=763 instead of 343 when substituted into the identity."
+    ],
+    "rationale": "A. Incorrect. If ab=7, then a³+b³ would be 343−3×7×7=196, not 133.\n\nB. Incorrect. If ab=21, the cube-sum identity would give 343−441=−98, not 133.\n\nC. Correct. Use (a+b)³=a³+b³+3ab(a+b). Thus 343=133+21ab. Hence ab=210/21=10.\n\nD. Incorrect. 30 would give 133+630=763 instead of 343 when substituted into the identity.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-q23",
+    "chapterId": "quant-mensuration",
+    "topicId": "composite-surfaces",
+    "objective": "Calculate net surface area after a rectangular blind cavity is cut into a cuboid",
+    "difficulty": "difficult",
+    "text": "A solid cube of side 10 cm has a square recess cut straight down from the centre of its top face. The recess has a 4 cm by 4 cm opening and depth 3 cm, with vertical walls and a flat base; it does not reach another outside face. What is the total exposed surface area of the remaining solid?",
+    "options": [
+      "584 cm²",
+      "648 cm²",
+      "632 cm²",
+      "664 cm²"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "584 subtracts the opening from the cube's surface without counting any newly exposed faces.",
+      "Original area is 6×100=600 cm². The 16 cm² top opening is replaced by an equally sized floor; four internal walls add 4×4×3=48 cm². Total=648 cm².",
+      "632 also adds the four walls but subtracts the opening without adding back the recess floor.",
+      "664 adds both walls and floor without subtracting the original top opening."
+    ],
+    "rationale": "A. Incorrect. 584 subtracts the opening from the cube's surface without counting any newly exposed faces.\n\nB. Correct. Original area is 6×100=600 cm². The 16 cm² top opening is replaced by an equally sized floor; four internal walls add 4×4×3=48 cm². Total=648 cm².\n\nC. Incorrect. 632 also adds the four walls but subtracts the opening without adding back the recess floor.\n\nD. Incorrect. 664 adds both walls and floor without subtracting the original top opening.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-q24",
+    "chapterId": "quant-trigonometry",
+    "topicId": "heights-distances",
+    "objective": "Find simultaneous horizontal shift of ladder foot from successive inclinations at unchanged ladder length",
+    "difficulty": "difficult",
+    "text": "A rigid ladder 12 m long leans against a vertical wall on level ground. Its foot moves farther away from that wall, changing its angle with the ground from 60° to 30°, while both ends stay in contact with ground and wall. How far does its foot move?",
+    "options": [
+      "6√3 m",
+      "12 m",
+      "6(√3+1) m",
+      "6(√3−1) m"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "6√3 m is the final distance from the wall, not the movement.",
+      "12 m is the ladder length, not the change of horizontal distance.",
+      "6(√3+1) adds the two horizontal distances instead of subtracting.",
+      "Horizontal distance is ladder length times cosine of inclination. Initially 12×1/2=6 m; finally 12×√3/2=6√3 m. The foot moves 6(√3−1) m."
+    ],
+    "rationale": "A. Incorrect. 6√3 m is the final distance from the wall, not the movement.\n\nB. Incorrect. 12 m is the ladder length, not the change of horizontal distance.\n\nC. Incorrect. 6(√3+1) adds the two horizontal distances instead of subtracting.\n\nD. Correct. Horizontal distance is ladder length times cosine of inclination. Initially 12×1/2=6 m; finally 12×√3/2=6√3 m. The foot moves 6(√3−1) m.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-q25",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "bar-diagrams",
+    "objective": "Combine category quantities from a chart with changing unit prices to compare revenues",
+    "difficulty": "difficult",
+    "text": "Two bar charts show quantities sold of items P and Q. On Monday P sells 30 units and Q sells 20; on Tuesday P sells 24 units and Q sells 36. Monday unit prices are ₹40 for P and ₹60 for Q. Tuesday prices are ₹50 for P and ₹45 for Q. By what percentage does total sales revenue increase from Monday to Tuesday?",
+    "options": [
+      "17.5%",
+      "20%",
+      "25%",
+      "12.5%"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Monday revenue=30×40+20×60=₹2,400. Tuesday=24×50+36×45=₹2,820. Increase=420/2400×100=17.5%.",
+      "20% compares total unit counts (60 versus 50), not revenue.",
+      "25% is the increase in P's unit price only, not the revenue change for both items.",
+      "12.5% would mean an increase of ₹300, but the combined revenue increases by ₹420."
+    ],
+    "rationale": "A. Correct. Monday revenue=30×40+20×60=₹2,400. Tuesday=24×50+36×45=₹2,820. Increase=420/2400×100=17.5%.\n\nB. Incorrect. 20% compares total unit counts (60 versus 50), not revenue.\n\nC. Incorrect. 25% is the increase in P's unit price only, not the revenue change for both items.\n\nD. Incorrect. 12.5% would mean an increase of ₹300, but the combined revenue increases by ₹420.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  }
+]
