@@ -1,0 +1,79 @@
+{
+  "status": "reviewed candidate, not active or live",
+  "sourceBase": "ec17fd4d36ad841d39ee14287fd40a4073907110",
+  "review": "Independent peer review PASS: Q/R mock_ui; GA/E manual_gate; exact cross review vs active1230 and CHSL M03 candidate",
+  "candidateBlobs": {
+    "quant": "c100c052505696d03ae9ca6737e124c37b99823c",
+    "reasoning": "cea0145aef7436b3f9a563fe08b13ecbc58c67f7",
+    "generalAwareness": "5d27fa504a4f43bd6aabbd76b01df527e68eadf0",
+    "english": "e53fceb3a57698680d20467126a40b7563abf541"
+  },
+  "promotion": "Only reviewed false→true and pending review suffix→completed; learner content and IDs unchanged",
+  "officialPattern": "MTS 2025 notice §14.5 pp19–20, standard 90Q/90m, grouped sessions 40/45 +3/0 and 50/45 +3/−1; no 2026 claim",
+  "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=19",
+  "keys": [
+    "BDBCADAABABCCDCBCDAD",
+    "DACACCBDABBDBADBCDAC",
+    "BDACBADCABDCACBDABCDACBDA",
+    "BCADBDACBADCBACBDCADBCDAB"
+  ],
+  "difficulty": [
+    36,
+    36,
+    18
+  ],
+  "answerCounts": [
+    23,
+    23,
+    22,
+    22
+  ],
+  "prospectiveStandalone": {
+    "counts": {
+      "total": 1320,
+      "practice": 240,
+      "mock": 1080,
+      "chapters": 19,
+      "practiceChapters": 19,
+      "mocks": 11
+    },
+    "v1": "437e1f55a61b2b08019d0fb3c83bc5678d276373a6d7a6a05fc73af710db0b83",
+    "v2": "9cfa7f60c441fb399521871fa5de20fb685241a2db598b55ba8ccb23147e20b0",
+    "manifestBytes": 74600,
+    "shards": 63,
+    "indexDigest": "874f68e9408c51553f3d1c6dfa29adc4ef266a64d962e9d24bbd853424dbfc34",
+    "prior1230": true,
+    "prior10": true,
+    "priorPublicShards": true,
+    "newTopics": [
+      [
+        "ga-history",
+        "mauryan-administration",
+        "Mauryan Administration"
+      ],
+      [
+        "ga-geography",
+        "agricultural-seasons",
+        "Agricultural Seasons"
+      ],
+      [
+        "ga-economy",
+        "agricultural-development",
+        "Agricultural Development"
+      ],
+      [
+        "ga-geography",
+        "population",
+        "Population"
+      ]
+    ],
+    "sourceDigests": {
+      "mocks/mts-2025-cbe-mock-02/quant.json": "d90ed447d5d95d811bdbf1cee1cc1046f55d48136039bf8204fd645443d667cc",
+      "mocks/mts-2025-cbe-mock-02/reasoning.json": "ce56165bb11bcf48c20f92b22036be67ff299cbd40e36c33a66436c256f75d84",
+      "mocks/mts-2025-cbe-mock-02/general-awareness.json": "c56bac55c8acbf02cd9691fd69602ac7b91f14ac31af41ef592cf5f98c71c6b7",
+      "mocks/mts-2025-cbe-mock-02/english.json": "8dc77ebd55541215d7af2b6b9885535699c80715754cbdcc8661bd0873b4d019",
+      "mocks/mts-2025-cbe-mock-02/manifest.json": "24a3bac9e0b4ef1325c6342312bae615a48f655bd183feb44be3f85337d6f6ea",
+      "source-index.json": "874f68e9408c51553f3d1c6dfa29adc4ef266a64d962e9d24bbd853424dbfc34"
+    }
+  }
+}

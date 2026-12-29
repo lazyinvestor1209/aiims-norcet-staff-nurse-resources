@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:mts-2025-m02-g01",
+    "chapterId": "ga-science",
+    "topicId": "human-physiology",
+    "objective": "Identify iodine as dietary mineral needed for thyroid hormone production",
+    "difficulty": "easy",
+    "text": "Long-term lack of which mineral may cause enlargement of the thyroid gland (goitre)?",
+    "options": [
+      "Calcium",
+      "Iodine",
+      "Sodium",
+      "Potassium"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Calcium supports bones, teeth and other physiological functions, but is not the mineral needed to make thyroid hormones.\n\nB. Correct. Iodine is needed for thyroid hormone production. A prolonged lack can lead to enlargement of the thyroid; goitre has other possible causes too.\n\nC. Incorrect. Sodium helps regulate fluid balance and nerve activity but is not the required thyroid-hormone mineral.\n\nD. Incorrect. Potassium contributes to nerve and muscle function; it does not replace iodine in thyroid hormone synthesis.",
+    "optionRationales": [
+      "Calcium supports bones, teeth and other physiological functions, but is not the mineral needed to make thyroid hormones.",
+      "Iodine is needed for thyroid hormone production. A prolonged lack can lead to enlargement of the thyroid; goitre has other possible causes too.",
+      "Sodium helps regulate fluid balance and nerve activity but is not the required thyroid-hormone mineral.",
+      "Potassium contributes to nerve and muscle function; it does not replace iodine in thyroid hormone synthesis."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. NCERT Class 10 Control and Coordination https://www.ncert.nic.in/textbook/pdf/jesc106.pdf#page=11. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-g02",
+    "chapterId": "ga-polity",
+    "topicId": "fundamental-rights",
+    "objective": "Identify freedom of speech and expression as the specific right in Article 19(1)(a)",
+    "difficulty": "easy",
+    "text": "Which freedom is specifically protected for citizens under Article 19(1)(a) of India's Constitution, subject to permitted restrictions?",
+    "options": [
+      "Freedom to form associations",
+      "Freedom to reside anywhere in India",
+      "Freedom to practise a profession",
+      "Freedom of speech and expression"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Freedom to form associations belongs to Article 19(1)(c), not clause (a).\n\nB. Incorrect. Residence and settlement are covered by Article 19(1)(e).\n\nC. Incorrect. Profession, occupation, trade or business is addressed by Article 19(1)(g).\n\nD. Correct. Article 19(1)(a) provides freedom of speech and expression for citizens. Article 19(2) allows specified reasonable restrictions.",
+    "optionRationales": [
+      "Freedom to form associations belongs to Article 19(1)(c), not clause (a).",
+      "Residence and settlement are covered by Article 19(1)(e).",
+      "Profession, occupation, trade or business is addressed by Article 19(1)(g).",
+      "Article 19(1)(a) provides freedom of speech and expression for citizens. Article 19(2) allows specified reasonable restrictions."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Constitution of India Article 19 https://www.legislative.gov.in/static/uploads/2025/08/7af1daa22d65f9d04c00ae9b9aa5a799.pdf#page=70. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-g03",
+    "chapterId": "ga-history",
+    "topicId": "harappan-civilisation",
+    "objective": "Locate UNESCO-listed Dholavira Harappan site in Gujarat",
+    "difficulty": "easy",
+    "text": "Dholavira, an ancient Harappan city on Khadir Island in the Rann of Kachchh, is in which present-day Indian state?",
+    "options": [
+      "Gujarat",
+      "Punjab",
+      "Haryana",
+      "Rajasthan"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. UNESCO locates Dholavira on Khadir Island in Gujarat, where remains of the planned Harappan settlement are preserved.\n\nB. Incorrect. Punjab has important archaeological sites, but not Dholavira in Kachchh.\n\nC. Incorrect. Haryana has Harappan sites such as Rakhigarhi, but Dholavira is in another state.\n\nD. Incorrect. Rajasthan contains Harappan sites, including Kalibangan, but the Khadir Island site is in Gujarat.",
+    "optionRationales": [
+      "UNESCO locates Dholavira on Khadir Island in Gujarat, where remains of the planned Harappan settlement are preserved.",
+      "Punjab has important archaeological sites, but not Dholavira in Kachchh.",
+      "Haryana has Harappan sites such as Rakhigarhi, but Dholavira is in another state.",
+      "Rajasthan contains Harappan sites, including Kalibangan, but the Khadir Island site is in Gujarat."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. UNESCO World Heritage Centre, Dholavira https://whc.unesco.org/en/list/1645. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-g04",
+    "chapterId": "ga-geography",
+    "topicId": "india-location",
+    "objective": "Identify Gangtok as Sikkim's state capital",
+    "difficulty": "easy",
+    "text": "What is the capital of Sikkim?",
+    "options": [
+      "Aizawl",
+      "Kohima",
+      "Gangtok",
+      "Agartala"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Aizawl is the capital of Mizoram.\n\nB. Incorrect. Kohima is the capital of Nagaland.\n\nC. Correct. Gangtok is the capital of Sikkim, in the eastern Himalayan region.\n\nD. Incorrect. Agartala is the capital of Tripura.",
+    "optionRationales": [
+      "Aizawl is the capital of Mizoram.",
+      "Kohima is the capital of Nagaland.",
+      "Gangtok is the capital of Sikkim, in the eastern Himalayan region.",
+      "Agartala is the capital of Tripura."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Government of Sikkim, Gangtok project report §2.1 https://www.sikkim.gov.in/uploads/DeptUploads/Techno_EconomicGangtok_Cable_Car_20240509.pdf#page=42. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-g05",
+    "chapterId": "ga-science",
+    "topicId": "astronomy",
+    "objective": "Identify Jupiter as the largest Solar System planet",
+    "difficulty": "easy",
+    "text": "Which planet has the greatest diameter in our Solar System?",
+    "options": [
+      "Neptune",
+      "Jupiter",
+      "Saturn",
+      "Earth"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Neptune is a large outer planet, but its diameter is much smaller than Jupiter's.\n\nB. Correct. Jupiter is the largest planet, with the greatest diameter and mass of all eight planets.\n\nC. Incorrect. Saturn is the second-largest planet, smaller than Jupiter.\n\nD. Incorrect. Earth is the largest rocky planet but much smaller than Jupiter.",
+    "optionRationales": [
+      "Neptune is a large outer planet, but its diameter is much smaller than Jupiter's.",
+      "Jupiter is the largest planet, with the greatest diameter and mass of all eight planets.",
+      "Saturn is the second-largest planet, smaller than Jupiter.",
+      "Earth is the largest rocky planet but much smaller than Jupiter."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. NASA Solar System Exploration, Planet Sizes and Locations https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-g06",
+    "chapterId": "ga-science",
+    "topicId": "physics-measurement",
+    "objective": "Identify hertz as the SI derived unit of frequency",
+    "difficulty": "easy",
+    "text": "Which SI unit measures the frequency of a periodic vibration?",
+    "options": [
+      "Hertz",
+      "Watt",
+      "Pascal",
+      "Joule"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Hertz (Hz) means one cycle per second. It measures how often periodic motion repeats.\n\nB. Incorrect. Watt is the SI unit of power, energy per unit time.\n\nC. Incorrect. Pascal measures pressure, force divided by area.\n\nD. Incorrect. Joule measures energy or work, not cycles per second.",
+    "optionRationales": [
+      "Hertz (Hz) means one cycle per second. It measures how often periodic motion repeats.",
+      "Watt is the SI unit of power, energy per unit time.",
+      "Pascal measures pressure, force divided by area.",
+      "Joule measures energy or work, not cycles per second."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. BIPM SI Brochure 9th ed., distinction among derived quantities p26 https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf/2d2b50bf-f2b4-9661-f402-5f9d66e4b507?download=true&t=1755505263740&version=6.0#page=26. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-g07",
+    "chapterId": "ga-culture",
+    "topicId": "classical-dance",
+    "objective": "Identify Andhra Pradesh as the region of origin of Kuchipudi dance",
+    "difficulty": "easy",
+    "text": "Kuchipudi, a classical dance tradition named after a village, originated in which state?",
+    "options": [
+      "Odisha",
+      "Assam",
+      "Kerala",
+      "Andhra Pradesh"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Odisha is associated with Odissi; the village giving Kuchipudi its name lies elsewhere.\n\nB. Incorrect. Assam is associated with Sattriya, not the Kuchipudi village.\n\nC. Incorrect. Kerala is associated with dance traditions such as Kathakali and Mohiniyattam.\n\nD. Correct. The village called Kuchipudi is in Andhra Pradesh. The classical tradition developed from the region's dance-drama practices.",
+    "optionRationales": [
+      "Odisha is associated with Odissi; the village giving Kuchipudi its name lies elsewhere.",
+      "Assam is associated with Sattriya, not the Kuchipudi village.",
+      "Kerala is associated with dance traditions such as Kathakali and Mohiniyattam.",
+      "The village called Kuchipudi is in Andhra Pradesh. The classical tradition developed from the region's dance-drama practices."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. CCRT Kuchipudi Dance booklet p4 https://ccrtindia.gov.in/wp-content/uploads/2020/09/Pub_Dance_Kuchipudi.pdf#page=4. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-g08",
+    "chapterId": "ga-economy",
+    "topicId": "banking",
+    "objective": "Identify Mumbai as the permanent location of RBI's Central Office",
+    "difficulty": "easy",
+    "text": "In which city is the Reserve Bank of India's Central Office located?",
+    "options": [
+      "Chennai",
+      "Kolkata",
+      "Mumbai",
+      "New Delhi"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Chennai has an RBI regional office, but not the Central Office.\n\nB. Incorrect. RBI's Central Office was initially established in Kolkata, then permanently moved in 1937.\n\nC. Correct. The Central Office was moved permanently to Mumbai in 1937.\n\nD. Incorrect. New Delhi has important government and RBI offices but is not the location of the RBI Central Office.",
+    "optionRationales": [
+      "Chennai has an RBI regional office, but not the Central Office.",
+      "RBI's Central Office was initially established in Kolkata, then permanently moved in 1937.",
+      "The Central Office was moved permanently to Mumbai in 1937.",
+      "New Delhi has important government and RBI offices but is not the location of the RBI Central Office."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. RBI About Us, history https://rbi.org.in/scripts/AboutUsDisplay.aspx. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-g09",
+    "chapterId": "ga-history",
+    "topicId": "modern-india",
+    "objective": "Associate Vinoba Bhave with the Bhoodan land-donation movement",
+    "difficulty": "easy",
+    "text": "Which Gandhian social reformer led the Bhoodan movement encouraging voluntary land donations?",
+    "options": [
+      "Vinoba Bhave",
+      "Gopal Krishna Gokhale",
+      "Bal Gangadhar Tilak",
+      "Dadabhai Naoroji"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Acharya Vinoba Bhave spearheaded the Bhoodan movement, encouraging people to donate land voluntarily.\n\nB. Incorrect. Gokhale was an earlier nationalist and founder of the Servants of India Society, rather than the Bhoodan leader.\n\nC. Incorrect. Tilak was an earlier nationalist leader, not the leader of the post-independence Bhoodan movement.\n\nD. Incorrect. Naoroji developed the drain-of-wealth critique of colonial rule; he did not lead Bhoodan.",
+    "optionRationales": [
+      "Acharya Vinoba Bhave spearheaded the Bhoodan movement, encouraging people to donate land voluntarily.",
+      "Gokhale was an earlier nationalist and founder of the Servants of India Society, rather than the Bhoodan leader.",
+      "Tilak was an earlier nationalist leader, not the leader of the post-independence Bhoodan movement.",
+      "Naoroji developed the drain-of-wealth critique of colonial rule; he did not lead Bhoodan."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. PIB Films Division, tribute to Acharya Vinoba Bhave https://www.pib.gov.in/PressReleasePage.aspx?PRID=1753907&lang=2&reg=48. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-g10",
+    "chapterId": "ga-static",
+    "topicId": "national-symbols",
+    "objective": "Identify banyan as India's national tree",
+    "difficulty": "easy",
+    "text": "Which tree, recognised for its long-lived spreading branches and hanging roots, is India's national tree?",
+    "options": [
+      "Neem",
+      "Banyan",
+      "Teak",
+      "Deodar"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Neem is a widespread tree but is not designated India's national tree.\n\nB. Correct. Banyan (Ficus benghalensis) forms aerial roots that can grow into supporting trunks. It is India's national tree.\n\nC. Incorrect. Teak is well known for timber, not as India's national tree.\n\nD. Incorrect. Deodar is a Himalayan conifer, not the national tree.",
+    "optionRationales": [
+      "Neem is a widespread tree but is not designated India's national tree.",
+      "Banyan (Ficus benghalensis) forms aerial roots that can grow into supporting trunks. It is India's national tree.",
+      "Teak is well known for timber, not as India's national tree.",
+      "Deodar is a Himalayan conifer, not the national tree."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Indian Council of Forestry Research and Education, Van Sangyan p22 https://www.icfre.gov.in/pdf/emagazine-file/emagazine81.pdf#page=22 ; Embassy of India national symbols https://www.indianembassyzagreb.gov.in/page/national-symbols/. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-g11",
+    "chapterId": "ga-history",
+    "topicId": "mauryan-administration",
+    "objective": "Identify Pataliputra as imperial capital of the Mauryan dynasty",
+    "difficulty": "medium",
+    "text": "A student reading about the court of Chandragupta Maurya wants to identify its imperial capital near present-day Patna. Which ancient city is meant?",
+    "options": [
+      "Ujjain",
+      "Taxila",
+      "Kanchipuram",
+      "Pataliputra"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Ujjain was an important ancient city in central India, not the capital near Patna.\n\nB. Incorrect. Taxila was a major ancient centre in the north-west, not the city near present-day Patna.\n\nC. Incorrect. Kanchipuram lies in southern India and was associated with the Pallavas, not the Mauryan capital near Patna.\n\nD. Correct. Pataliputra, near modern Patna, became the Mauryan imperial capital. Excavations around Patna have revealed remains from that ancient settlement.",
+    "optionRationales": [
+      "Ujjain was an important ancient city in central India, not the capital near Patna.",
+      "Taxila was a major ancient centre in the north-west, not the city near present-day Patna.",
+      "Kanchipuram lies in southern India and was associated with the Pallavas, not the Mauryan capital near Patna.",
+      "Pataliputra, near modern Patna, became the Mauryan imperial capital. Excavations around Patna have revealed remains from that ancient settlement."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. ASI archaeological report hosted by IGNCA, Explorations and Excavations p57 https://ignca.gov.in/Asi_data/35603.pdf#page=66. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-g12",
+    "chapterId": "ga-polity",
+    "topicId": "fundamental-rights",
+    "objective": "Apply place-of-birth nondiscrimination protection of Article15(1)",
+    "difficulty": "medium",
+    "text": "Article 15(1) forbids the State from discriminating against a citizen on specified grounds alone. Which of the following is explicitly listed in that clause?",
+    "options": [
+      "Age",
+      "Educational qualification",
+      "Place of birth",
+      "Profession"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Age is not explicitly listed among the grounds in Article 15(1).\n\nB. Incorrect. Educational qualification may be relevant to eligibility requirements, but is not one of the clause's stated grounds.\n\nC. Correct. Article 15(1) lists religion, race, caste, sex and place of birth as grounds on which the State must not discriminate against a citizen on that ground alone.\n\nD. Incorrect. Profession is not one of the specific grounds named in Article 15(1).",
+    "optionRationales": [
+      "Age is not explicitly listed among the grounds in Article 15(1).",
+      "Educational qualification may be relevant to eligibility requirements, but is not one of the clause's stated grounds.",
+      "Article 15(1) lists religion, race, caste, sex and place of birth as grounds on which the State must not discriminate against a citizen on that ground alone.",
+      "Profession is not one of the specific grounds named in Article 15(1)."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Constitution of India Article 15(1) https://www.legislative.gov.in/static/uploads/2025/08/7af1daa22d65f9d04c00ae9b9aa5a799.pdf#page=64. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-g13",
+    "chapterId": "ga-science",
+    "topicId": "human-physiology",
+    "objective": "Identify leukocytes as blood cells involved in immune defence",
+    "difficulty": "medium",
+    "text": "When germs enter the body, which blood component includes cells that help fight infection?",
+    "options": [
+      "White blood cells",
+      "Platelets",
+      "Plasma water alone",
+      "Red blood cells"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. White blood cells include several types that help recognise and fight infections as part of immune defence.\n\nB. Incorrect. Platelets mainly participate in blood clotting, not the primary cellular immune response.\n\nC. Incorrect. Plasma carries dissolved substances, but water alone does not fight infection as immune cells do.\n\nD. Incorrect. Red blood cells mainly transport respiratory gases and are not the cells chiefly responsible for fighting germs.",
+    "optionRationales": [
+      "White blood cells include several types that help recognise and fight infections as part of immune defence.",
+      "Platelets mainly participate in blood clotting, not the primary cellular immune response.",
+      "Plasma carries dissolved substances, but water alone does not fight infection as immune cells do.",
+      "Red blood cells mainly transport respiratory gases and are not the cells chiefly responsible for fighting germs."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. NCERT Class 7 Transportation in Animals and Plants https://www.ncert.nic.in/textbook/pdf/gesc107.pdf#page=2. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-g14",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-ph",
+    "objective": "Infer basic nature from turmeric indicator colour change",
+    "difficulty": "medium",
+    "text": "A yellow turmeric-paper strip turns reddish-brown when touched with a drop of an unknown colourless aqueous solution. Which conclusion is supported by the indicator test?",
+    "options": [
+      "The solution must be pure water.",
+      "The solution is definitely acidic.",
+      "The solution is basic.",
+      "The solution must contain table salt only."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Pure water is neutral and does not produce this characteristic basic colour change.\n\nB. Incorrect. Turmeric remains broadly yellow in acidic solutions; the reddish-brown change indicates the opposite.\n\nC. Correct. Turmeric is a natural indicator. It changes from yellow towards red-brown in a basic solution.\n\nD. Incorrect. Turmeric tests acid-base behaviour, not the precise chemical identity; it does not establish that table salt is present.",
+    "optionRationales": [
+      "Pure water is neutral and does not produce this characteristic basic colour change.",
+      "Turmeric remains broadly yellow in acidic solutions; the reddish-brown change indicates the opposite.",
+      "Turmeric is a natural indicator. It changes from yellow towards red-brown in a basic solution.",
+      "Turmeric tests acid-base behaviour, not the precise chemical identity; it does not establish that table salt is present."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. NCERT Class 7 Acids, Bases and Salts, turmeric indicator activity https://ncert.nic.in/textbook/pdf/gesc104.pdf#page=4. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-g15",
+    "chapterId": "ga-geography",
+    "topicId": "agricultural-seasons",
+    "objective": "Identify wheat as a common winter-season rabi crop",
+    "difficulty": "medium",
+    "text": "A farmer in northern India sows a crop in the winter season and harvests it in spring or early summer. Which of the listed crops is a typical rabi example?",
+    "options": [
+      "Paddy grown in the rainy season",
+      "Wheat",
+      "Jute",
+      "Kharif maize"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Rainy-season paddy is a typical kharif crop.\n\nB. Correct. Wheat is a major rabi crop in northern India. Rabi crops are commonly sown during the cooler months and harvested in spring or early summer.\n\nC. Incorrect. Jute is usually cultivated as a kharif crop in India.\n\nD. Incorrect. The option specifically names kharif maize, a rainy-season crop.",
+    "optionRationales": [
+      "Rainy-season paddy is a typical kharif crop.",
+      "Wheat is a major rabi crop in northern India. Rabi crops are commonly sown during the cooler months and harvested in spring or early summer.",
+      "Jute is usually cultivated as a kharif crop in India.",
+      "The option specifically names kharif maize, a rainy-season crop."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. NCERT Class 10 Contemporary India II, Agriculture, cropping seasons https://www.ncert.nic.in/textbook/pdf/jess104.pdf#page=3. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-g16",
+    "chapterId": "ga-economy",
+    "topicId": "banking",
+    "objective": "Distinguish formal bank lending from informal private loans",
+    "difficulty": "medium",
+    "text": "A shopkeeper obtains a loan from a regulated commercial bank, rather than from a neighbour or local moneylender. Which category best describes the bank loan?",
+    "options": [
+      "Informal loan from relatives",
+      "Informal moneylender finance",
+      "Donation rather than credit",
+      "Formal sector credit"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The lender is a regulated bank, not a relative lending informally.\n\nB. Incorrect. A local moneylender is an example of informal finance; the borrower used a commercial bank.\n\nC. Incorrect. A loan creates a repayment obligation, unlike a donation.\n\nD. Correct. Banks and regulated cooperative institutions are examples of formal sector sources of credit. Such lending operates through recognised financial institutions.",
+    "optionRationales": [
+      "The lender is a regulated bank, not a relative lending informally.",
+      "A local moneylender is an example of informal finance; the borrower used a commercial bank.",
+      "A loan creates a repayment obligation, unlike a donation.",
+      "Banks and regulated cooperative institutions are examples of formal sector sources of credit. Such lending operates through recognised financial institutions."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. NCERT Class 10 Understanding Economic Development, Money and Credit https://www.ncert.nic.in/textbook/pdf/jess203.pdf#page=11. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-g17",
+    "chapterId": "ga-economy",
+    "topicId": "agricultural-development",
+    "objective": "Recognise high-yielding seed varieties and irrigation as Green Revolution inputs",
+    "difficulty": "medium",
+    "text": "Which combination was a major part of India's Green Revolution in food-grain production?",
+    "options": [
+      "Improved high-yielding seeds and expanded irrigation",
+      "Replacing grain farming entirely with dairy farming",
+      "Using only imported food rather than growing crops",
+      "Removing all irrigation from crop fields"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. High-yielding crop varieties, more reliable irrigation and improved inputs helped raise food-grain output, especially wheat and rice.\n\nB. Incorrect. Dairy production is a different sector; increasing milk output is associated with the White Revolution.\n\nC. Incorrect. The Green Revolution aimed to increase domestic agricultural production, not replace it with imports.\n\nD. Incorrect. Reliable irrigation was an important input, not something removed from fields.",
+    "optionRationales": [
+      "High-yielding crop varieties, more reliable irrigation and improved inputs helped raise food-grain output, especially wheat and rice.",
+      "Dairy production is a different sector; increasing milk output is associated with the White Revolution.",
+      "The Green Revolution aimed to increase domestic agricultural production, not replace it with imports.",
+      "Reliable irrigation was an important input, not something removed from fields."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. NCERT Grade 7 Exploring Society India and Beyond, contemporary agriculture https://ncert.nic.in/textbook/pdf/gees201.pdf#page=21. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-g18",
+    "chapterId": "ga-geography",
+    "topicId": "india-location",
+    "objective": "Identify Madhya Pradesh as intersected by Tropic of Cancer",
+    "difficulty": "medium",
+    "text": "The Tropic of Cancer passes through which of the following states of central India?",
+    "options": [
+      "Kerala",
+      "Madhya Pradesh",
+      "Tamil Nadu",
+      "Punjab"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Kerala lies well south of the Tropic of Cancer.\n\nB. Correct. Near latitude 23.5° N, the Tropic of Cancer crosses Madhya Pradesh approximately through its middle.\n\nC. Incorrect. Tamil Nadu lies south of this latitude.\n\nD. Incorrect. Punjab lies north of the Tropic of Cancer.",
+    "optionRationales": [
+      "Kerala lies well south of the Tropic of Cancer.",
+      "Near latitude 23.5° N, the Tropic of Cancer crosses Madhya Pradesh approximately through its middle.",
+      "Tamil Nadu lies south of this latitude.",
+      "Punjab lies north of the Tropic of Cancer."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. NCERT Madhya Pradesh demographic profile §1.1 https://ncert.nic.in/dee/pdf/MP_Study.pdf#page=32. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-g19",
+    "chapterId": "ga-culture",
+    "topicId": "traditional-painting",
+    "objective": "Associate Madhubani or Mithila painting with Bihar",
+    "difficulty": "medium",
+    "text": "Which state is particularly associated with the traditional Madhubani painting style of the Mithila region?",
+    "options": [
+      "Goa",
+      "Himachal Pradesh",
+      "Bihar",
+      "Punjab"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Goa has distinct artistic traditions; it is not the state associated with Madhubani.\n\nB. Incorrect. Himachal Pradesh has well-known hill painting traditions, but Madhubani is associated with Mithila.\n\nC. Correct. Madhubani, also called Mithila painting, is strongly associated with Bihar's Mithila region. Traditional works often use decorative patterns and figures.\n\nD. Incorrect. Punjab has its own artistic traditions, but the Madhubani tradition has roots in the Mithila region.",
+    "optionRationales": [
+      "Goa has distinct artistic traditions; it is not the state associated with Madhubani.",
+      "Himachal Pradesh has well-known hill painting traditions, but Madhubani is associated with Mithila.",
+      "Madhubani, also called Mithila painting, is strongly associated with Bihar's Mithila region. Traditional works often use decorative patterns and figures.",
+      "Punjab has its own artistic traditions, but the Madhubani tradition has roots in the Mithila region."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. CCRT Living Traditions, Tribal Painting, Madhubani https://ccrtindia.gov.in/wp-content/uploads/2021/05/Living-of-Tradition-Tribal-Painting.pdf#page=56. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-g20",
+    "chapterId": "ga-history",
+    "topicId": "modern-india",
+    "objective": "Identify Raja Rammohun Roy as founder of Brahmo Sabha later Brahmo Samaj",
+    "difficulty": "medium",
+    "text": "Who founded the reform association called Brahmo Sabha in Calcutta, later known as Brahmo Samaj?",
+    "options": [
+      "Swami Dayananda Saraswati",
+      "Swami Vivekananda",
+      "Jyotirao Phule",
+      "Raja Rammohun Roy"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Dayananda Saraswati is associated with Arya Samaj, not the original Brahmo Sabha.\n\nB. Incorrect. Vivekananda founded the Ramakrishna Mission; he was not founder of Brahmo Sabha.\n\nC. Incorrect. Phule founded the Satyashodhak Samaj and worked for social reform; the Brahmo Sabha was a different organisation.\n\nD. Correct. Raja Rammohun Roy founded Brahmo Sabha, later called Brahmo Samaj, as a reform association in Calcutta.",
+    "optionRationales": [
+      "Dayananda Saraswati is associated with Arya Samaj, not the original Brahmo Sabha.",
+      "Vivekananda founded the Ramakrishna Mission; he was not founder of Brahmo Sabha.",
+      "Phule founded the Satyashodhak Samaj and worked for social reform; the Brahmo Sabha was a different organisation.",
+      "Raja Rammohun Roy founded Brahmo Sabha, later called Brahmo Samaj, as a reform association in Calcutta."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. NCERT Class 8 Our Pasts III, Women Caste and Reform https://ncert.nic.in/textbook/pdf/hess207.pdf#page=2. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-g21",
+    "chapterId": "ga-science",
+    "topicId": "chemical-reactions",
+    "objective": "Apply mass conservation by accounting for mass of gas escaping after a closed-system reaction",
+    "difficulty": "difficult",
+    "text": "In a hypothetical chemistry demonstration, substances react in a sealed container. The container and contents weigh 250 g both before and after the reaction. After the gas alone is released, the remaining container and contents weigh 244 g. Which conclusion accounts for the measurements?",
+    "options": [
+      "6 g of gas left the container; mass was conserved when the gas is included.",
+      "6 g of matter vanished in the sealed reaction.",
+      "244 g of gas left the container.",
+      "The gas gained 250 g of mass after the container opened."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The system stayed at 250 g while sealed. After gas escapes, 250−244=6 g has left. Including the 6 g of released gas with the remaining 244 g restores 250 g, consistent with conservation of mass.\n\nB. Incorrect. The two sealed-system measurements are both 250 g. The later decrease occurs because gas leaves, not because matter vanished in the sealed reaction.\n\nC. Incorrect. 244 g is the mass still in the container, not the mass of gas released. Released mass is the difference, 6 g.\n\nD. Incorrect. 250 g is the total original sealed-system mass. No evidence shows that the escaping gas gained this mass; the recorded decrease is 6 g.",
+    "optionRationales": [
+      "The system stayed at 250 g while sealed. After gas escapes, 250−244=6 g has left. Including the 6 g of released gas with the remaining 244 g restores 250 g, consistent with conservation of mass.",
+      "The two sealed-system measurements are both 250 g. The later decrease occurs because gas leaves, not because matter vanished in the sealed reaction.",
+      "244 g is the mass still in the container, not the mass of gas released. Released mass is the difference, 6 g.",
+      "250 g is the total original sealed-system mass. No evidence shows that the escaping gas gained this mass; the recorded decrease is 6 g."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. NCERT Manual of Secondary Science Kit, 9.3.1 conservation of mass https://www.ncert.nic.in/pdf/school-kit/Manual_Sci_KitClass%20IX%20%26%20X.pdf#page=53 ; NCERT School Science, gas retained in closed system https://ncert.nic.in/pdf/publication/journalsandperiodicals/schoolscience/SchoolSciencedec2018.pdf#page=28. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-g22",
+    "chapterId": "ga-science",
+    "topicId": "electricity",
+    "objective": "Calculate voltage division in two series resistors from common current",
+    "difficulty": "difficult",
+    "text": "Two resistors of 2 Ω and 4 Ω are connected in series to an ideal 12 V battery. Ignore wire resistance. What potential difference is across the 4 Ω resistor?",
+    "options": [
+      "2 V",
+      "4 V",
+      "8 V",
+      "12 V"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 2 is the common current in amperes, not the voltage across the 4 Ω resistor.\n\nB. Incorrect. 4 V is the voltage across the 2 Ω resistor: 2 A×2 Ω.\n\nC. Correct. Series resistance=2+4=6 Ω. Current=12÷6=2 A. Across 4 Ω, voltage=IR=2×4=8 V.\n\nD. Incorrect. 12 V is the battery voltage shared by both resistors; the 4 Ω resistor alone gets 8 V.",
+    "optionRationales": [
+      "2 is the common current in amperes, not the voltage across the 4 Ω resistor.",
+      "4 V is the voltage across the 2 Ω resistor: 2 A×2 Ω.",
+      "Series resistance=2+4=6 Ω. Current=12÷6=2 A. Across 4 Ω, voltage=IR=2×4=8 V.",
+      "12 V is the battery voltage shared by both resistors; the 4 Ω resistor alone gets 8 V."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. NCERT Class 10 Electricity, series resistors https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=14 ; NCERT Secondary Science Kit Activity 10.10.4 https://www.ncert.nic.in/pdf/school-kit/Manual_Sci_KitClass%20IX%20%26%20X.pdf#page=184. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-g23",
+    "chapterId": "ga-science",
+    "topicId": "ecology",
+    "objective": "Infer direct changes in feeding pressure after a consumer declines in a stated simple chain",
+    "difficulty": "difficult",
+    "text": "In a simplified feeding chain, plants are eaten by insects, insects by frogs, and frogs by snakes. Frog numbers drop suddenly. Assume the other species do not immediately change their feeding behaviour. Which immediate effects are expected?",
+    "options": [
+      "Greater predation pressure on insects and more frog prey for snakes",
+      "Less predation pressure on insects and less available frog prey for snakes",
+      "More available frog prey for snakes and unchanged insect predation pressure",
+      "No change in feeding opportunities anywhere in the chain"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Fewer frogs means fewer insect predators, not greater pressure, and fewer frogs available to snakes.\n\nB. Correct. Fewer frogs can reduce the predation pressure they place on insects while simultaneously reducing the frog prey available to snakes. Other long-term changes are not assumed.\n\nC. Incorrect. A decline in frogs cannot provide more frog prey under the fixed-behaviour assumptions, and their consumption pressure on insects can decrease.\n\nD. Incorrect. In this simple chain frogs connect insects and snakes. Altering their abundance directly changes the feeding interactions on both sides.",
+    "optionRationales": [
+      "Fewer frogs means fewer insect predators, not greater pressure, and fewer frogs available to snakes.",
+      "Fewer frogs can reduce the predation pressure they place on insects while simultaneously reducing the frog prey available to snakes. Other long-term changes are not assumed.",
+      "A decline in frogs cannot provide more frog prey under the fixed-behaviour assumptions, and their consumption pressure on insects can decrease.",
+      "In this simple chain frogs connect insects and snakes. Altering their abundance directly changes the feeding interactions on both sides."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. NCERT Class 10 Our Environment, food chains and webs https://www.ncert.nic.in/textbook/pdf/jesc113.pdf#page=3. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-g24",
+    "chapterId": "ga-polity",
+    "topicId": "fundamental-rights",
+    "objective": "Apply constitutional protection against prosecution and punishment twice for same offence",
+    "difficulty": "difficult",
+    "text": "For the same offence, a person has already been prosecuted and punished by a competent criminal court. Which constitutional provision expressly says a person shall not be prosecuted and punished for that same offence more than once?",
+    "options": [
+      "Article 20(1)",
+      "Article 22(1)",
+      "Article 20(3)",
+      "Article 20(2)"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Article 20(1) protects against retrospective criminal conviction and greater punishment than the applicable law allowed, not repeated prosecution and punishment.\n\nB. Incorrect. Article 22(1) concerns safeguards relating to arrest, including information and legal consultation.\n\nC. Incorrect. Article 20(3) protects an accused from being compelled to be a witness against themselves.\n\nD. Correct. Article 20(2) directly contains the restriction against being prosecuted and punished for the same offence more than once. Both conditions are specified in the stem.",
+    "optionRationales": [
+      "Article 20(1) protects against retrospective criminal conviction and greater punishment than the applicable law allowed, not repeated prosecution and punishment.",
+      "Article 22(1) concerns safeguards relating to arrest, including information and legal consultation.",
+      "Article 20(3) protects an accused from being compelled to be a witness against themselves.",
+      "Article 20(2) directly contains the restriction against being prosecuted and punished for the same offence more than once. Both conditions are specified in the stem."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Constitution of India Article20 https://www.legislative.gov.in/static/uploads/2025/08/7af1daa22d65f9d04c00ae9b9aa5a799.pdf#page=72. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  },
+  {
+    "id": "ssc:mts-2025-m02-g25",
+    "chapterId": "ga-geography",
+    "topicId": "population",
+    "objective": "Calculate merged population density using combined population divided by combined area",
+    "difficulty": "difficult",
+    "text": "Town X has 18,000 people over 60 km²; town Y has 30,000 people over 40 km². The two non-overlapping towns are combined into one district with no population or boundary change. What is the combined population density? Use density=population÷area.",
+    "options": [
+      "480 people/km²",
+      "525 people/km²",
+      "1,050 people/km²",
+      "1,200 people/km²"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Total population=18,000+30,000=48,000. Total area=60+40=100 km². Divide 48,000 by 100 to get 480 people/km².\n\nB. Incorrect. 525 is the unweighted mean of the two separate densities, 300 and 750. The areas differ, so that mean does not represent the combined district.\n\nC. Incorrect. 1,050 is the sum of the separate densities 300+750. Densities cannot simply be added for the combined area.\n\nD. Incorrect. 1,200 divides combined population by the 40 km² area of Y alone. Both areas must be included.",
+    "optionRationales": [
+      "Total population=18,000+30,000=48,000. Total area=60+40=100 km². Divide 48,000 by 100 to get 480 people/km².",
+      "525 is the unweighted mean of the two separate densities, 300 and 750. The areas differ, so that mean does not represent the combined district.",
+      "1,050 is the sum of the separate densities 300+750. Densities cannot simply be added for the combined area.",
+      "1,200 divides combined population by the 40 km² area of Y alone. Both areas must be included."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Census India District Census Handbook Tapi, population density definition p45 https://censusindia.gov.in/nada/index.php/catalog/420/download/1328/DH_2011_2426_PART_A_DCHB_TAPI.pdf#page=55. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-02"
+  }
+]
