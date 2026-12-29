@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m05-e01",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify tranquil as calm and peaceful in a descriptive context",
+    "difficulty": "easy",
+    "text": "The garden was tranquil after the visitors left. Only the birds could be heard. What does tranquil mean?",
+    "options": [
+      "Noisy and crowded",
+      "Very expensive",
+      "Difficult to enter",
+      "Calm and peaceful"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "A noisy, crowded place contains activity and sound. The sentence describes the opposite.",
+      "Expense describes cost, for which the passage gives no information. Tranquil has nothing to do with price.",
+      "Difficulty of entry concerns access, not the calmness of the garden. No barrier to entry is described.",
+      "Tranquil describes a calm, peaceful place or state. The quiet garden after the visitors have left fits this meaning."
+    ],
+    "rationale": "A. Incorrect. A noisy, crowded place contains activity and sound. The sentence describes the opposite.\n\nB. Incorrect. Expense describes cost, for which the passage gives no information. Tranquil has nothing to do with price.\n\nC. Incorrect. Difficulty of entry concerns access, not the calmness of the garden. No barrier to entry is described.\n\nD. Correct. Tranquil describes a calm, peaceful place or state. The quiet garden after the visitors have left fits this meaning.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-e02",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Identify natural as the opposite of artificial in describing a source of light",
+    "difficulty": "easy",
+    "text": "Choose the opposite of artificial in the phrase 'artificial light'.",
+    "options": [
+      "Brilliant",
+      "Natural",
+      "Electrical",
+      "Dim"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Brilliant describes the intensity of light. Artificial light can also be brilliant.",
+      "Artificial light is produced by human-made equipment such as a lamp. Natural light comes from a natural source, such as the Sun.",
+      "Electrical describes one way of producing artificial light. It does not express the opposite of artificial.",
+      "Dim describes weak light. Either natural or artificial light may be dim."
+    ],
+    "rationale": "A. Incorrect. Brilliant describes the intensity of light. Artificial light can also be brilliant.\n\nB. Correct. Artificial light is produced by human-made equipment such as a lamp. Natural light comes from a natural source, such as the Sun.\n\nC. Incorrect. Electrical describes one way of producing artificial light. It does not express the opposite of artificial.\n\nD. Incorrect. Dim describes weak light. Either natural or artificial light may be dim.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-e03",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Recognise standard spelling of recommend with single c and double m",
+    "difficulty": "easy",
+    "text": "Choose the correctly spelt word.",
+    "options": [
+      "Recommend",
+      "Reccomend",
+      "Recomend",
+      "Reccommend"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Recommend is spelt r-e-c-o-m-m-e-n-d. It contains one c and two m letters.",
+      "This incorrectly doubles the c and leaves only one m. The standard sequence is c-o-m-m.",
+      "This leaves out one m. The correct word has two consecutive m letters.",
+      "This incorrectly doubles the c. The correct word has one c and two m letters."
+    ],
+    "rationale": "A. Correct. Recommend is spelt r-e-c-o-m-m-e-n-d. It contains one c and two m letters.\n\nB. Incorrect. This incorrectly doubles the c and leaves only one m. The standard sequence is c-o-m-m.\n\nC. Incorrect. This leaves out one m. The correct word has two consecutive m letters.\n\nD. Incorrect. This incorrectly doubles the c. The correct word has one c and two m letters.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-e04",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Interpret at the eleventh hour as at the last possible moment",
+    "difficulty": "easy",
+    "text": "The team submitted its application at the eleventh hour, just before the deadline. What does the idiom mean?",
+    "options": [
+      "Exactly eleven hours early",
+      "At the last possible moment",
+      "At the beginning of the day",
+      "After the deadline had passed"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The expression is idiomatic, not a measurement of eleven hours. The submission was late in the available period.",
+      "At the eleventh hour means when almost no time remains before something must be completed. The team submitted immediately before the deadline.",
+      "The phrase refers to a deadline being very near, not to the start of a day.",
+      "The passage explicitly says the application was submitted before the deadline, not after it."
+    ],
+    "rationale": "A. Incorrect. The expression is idiomatic, not a measurement of eleven hours. The submission was late in the available period.\n\nB. Correct. At the eleventh hour means when almost no time remains before something must be completed. The team submitted immediately before the deadline.\n\nC. Incorrect. The phrase refers to a deadline being very near, not to the start of a day.\n\nD. Incorrect. The passage explicitly says the application was submitted before the deadline, not after it.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-e05",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Identify ornithologist as a scientist who studies birds",
+    "difficulty": "easy",
+    "text": "Choose the word for a scientist who studies birds.",
+    "options": [
+      "Ornithologist",
+      "Geologist",
+      "Meteorologist",
+      "Seismologist"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Ornithology is the scientific study of birds, including their behaviour, distribution and biology. A person working in this field is an ornithologist.",
+      "A geologist studies Earth and its rocks, not birds.",
+      "A meteorologist studies weather and atmospheric processes rather than birds.",
+      "A seismologist studies earthquakes and seismic waves. It is a different scientific field."
+    ],
+    "rationale": "A. Correct. Ornithology is the scientific study of birds, including their behaviour, distribution and biology. A person working in this field is an ornithologist.\n\nB. Incorrect. A geologist studies Earth and its rocks, not birds.\n\nC. Incorrect. A meteorologist studies weather and atmospheric processes rather than birds.\n\nD. Incorrect. A seismologist studies earthquakes and seismic waves. It is a different scientific field.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-e06",
+    "chapterId": "english-vocabulary",
+    "topicId": "phrasal-verbs",
+    "objective": "Interpret set aside as reserve something for a particular purpose",
+    "difficulty": "easy",
+    "text": "Ravi sets aside a small amount of money every week for his examination fee. What does sets aside mean?",
+    "options": [
+      "Spends immediately",
+      "Borrows from others",
+      "Loses accidentally",
+      "Reserves"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Spending immediately would use the money rather than keeping it for the fee.",
+      "Borrowing involves receiving money that must be repaid. The sentence does not mention a lender.",
+      "Losing money is not a deliberate saving action. Ravi intentionally keeps the amount.",
+      "To set something aside means to keep it for a particular future use. Ravi reserves some money for his examination fee."
+    ],
+    "rationale": "A. Incorrect. Spending immediately would use the money rather than keeping it for the fee.\n\nB. Incorrect. Borrowing involves receiving money that must be repaid. The sentence does not mention a lender.\n\nC. Incorrect. Losing money is not a deliberate saving action. Ravi intentionally keeps the amount.\n\nD. Correct. To set something aside means to keep it for a particular future use. Ravi reserves some money for his examination fee.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-e07",
+    "chapterId": "english-grammar",
+    "topicId": "noun-plurals",
+    "objective": "Recognise irregular plural women of woman",
+    "difficulty": "easy",
+    "text": "Choose the standard plural of woman.",
+    "options": [
+      "Women",
+      "Womans",
+      "Womens",
+      "Womanes"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Woman has the irregular plural women. The vowel changes, and the usual -s ending is not added.",
+      "Adding -s is common for regular nouns, but woman is irregular.",
+      "Women is already plural. Adding s again produces a nonstandard plural.",
+      "The word does not form its plural by adding -es. The standard plural is women."
+    ],
+    "rationale": "A. Correct. Woman has the irregular plural women. The vowel changes, and the usual -s ending is not added.\n\nB. Incorrect. Adding -s is common for regular nouns, but woman is irregular.\n\nC. Incorrect. Women is already plural. Adding s again produces a nonstandard plural.\n\nD. Incorrect. The word does not form its plural by adding -es. The standard plural is women.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-e08",
+    "chapterId": "english-grammar",
+    "topicId": "articles",
+    "objective": "Use the definite article before the conventional plural name of a mountain range",
+    "difficulty": "easy",
+    "text": "Complete the sentence: ___ Alps stretch across several European countries.",
+    "options": [
+      "A",
+      "An",
+      "The",
+      "No article"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "A cannot introduce the plural name Alps and would suggest an unspecified singular item.",
+      "An introduces an unspecified singular countable noun beginning with a vowel sound. Alps is a named mountain range.",
+      "English conventionally uses the definite article before the names of mountain ranges, such as the Alps. The name identifies a particular range.",
+      "Some geographical names do not take an article, but the conventional English form is the Alps."
+    ],
+    "rationale": "A. Incorrect. A cannot introduce the plural name Alps and would suggest an unspecified singular item.\n\nB. Incorrect. An introduces an unspecified singular countable noun beginning with a vowel sound. Alps is a named mountain range.\n\nC. Correct. English conventionally uses the definite article before the names of mountain ranges, such as the Alps. The name identifies a particular range.\n\nD. Incorrect. Some geographical names do not take an article, but the conventional English form is the Alps.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-e09",
+    "chapterId": "english-grammar",
+    "topicId": "parts-of-speech",
+    "objective": "Identify a finite verb expressing a past action in a simple sentence",
+    "difficulty": "easy",
+    "text": "In the sentence 'The mechanic repaired the bicycle yesterday', which word is the verb?",
+    "options": [
+      "Mechanic",
+      "Bicycle",
+      "Yesterday",
+      "Repaired"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Mechanic is a noun naming the person performing the action. It is the subject.",
+      "Bicycle is the noun naming the object that was repaired. It receives the action.",
+      "Yesterday is an adverb of time in this sentence. It tells when the action occurred.",
+      "Repaired states what the mechanic did. It is the finite past-tense verb of the sentence."
+    ],
+    "rationale": "A. Incorrect. Mechanic is a noun naming the person performing the action. It is the subject.\n\nB. Incorrect. Bicycle is the noun naming the object that was repaired. It receives the action.\n\nC. Incorrect. Yesterday is an adverb of time in this sentence. It tells when the action occurred.\n\nD. Correct. Repaired states what the mechanic did. It is the finite past-tense verb of the sentence.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-e10",
+    "chapterId": "english-grammar",
+    "topicId": "prepositions",
+    "objective": "Use against to express physical contact and support between an object and a surface",
+    "difficulty": "easy",
+    "text": "Complete the sentence: She rested the ladder ___ the wall so that it would not fall backwards.",
+    "options": [
+      "Across",
+      "Through",
+      "Against",
+      "Above"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Across describes movement or position from one side to another. It does not express leaning on the wall.",
+      "Through indicates passage from one side of something to the other. The ladder does not pass through the wall.",
+      "Against expresses contact with a supporting surface. Here the ladder touches and leans on the wall.",
+      "Above means higher than something. It does not convey the ladder's supportive contact with the wall."
+    ],
+    "rationale": "A. Incorrect. Across describes movement or position from one side to another. It does not express leaning on the wall.\n\nB. Incorrect. Through indicates passage from one side of something to the other. The ladder does not pass through the wall.\n\nC. Correct. Against expresses contact with a supporting surface. Here the ladder touches and leans on the wall.\n\nD. Incorrect. Above means higher than something. It does not convey the ladder's supportive contact with the wall.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-e11",
+    "chapterId": "english-grammar",
+    "topicId": "voice",
+    "objective": "Convert a passive clause to active voice while preserving the original agent and tense",
+    "difficulty": "medium",
+    "text": "Choose the active form of: 'The broken windows have been replaced by the caretaker.'",
+    "options": [
+      "The caretaker had replaced the broken windows.",
+      "The broken windows have replaced the caretaker.",
+      "The caretaker is replacing the broken windows.",
+      "The caretaker has replaced the broken windows."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Had replaced is past perfect, while the original uses present perfect. The time relationship has changed.",
+      "This reverses the agent and object. The caretaker performed the replacement, not the windows.",
+      "Is replacing is present continuous and suggests the work is in progress. The original describes completed replacement with present relevance.",
+      "The by-phrase supplies the active subject, the caretaker. Present perfect passive have been replaced becomes present perfect active has replaced with the singular subject; the windows become the object."
+    ],
+    "rationale": "A. Incorrect. Had replaced is past perfect, while the original uses present perfect. The time relationship has changed.\n\nB. Incorrect. This reverses the agent and object. The caretaker performed the replacement, not the windows.\n\nC. Incorrect. Is replacing is present continuous and suggests the work is in progress. The original describes completed replacement with present relevance.\n\nD. Correct. The by-phrase supplies the active subject, the caretaker. Present perfect passive have been replaced becomes present perfect active has replaced with the singular subject; the windows become the object.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-e12",
+    "chapterId": "english-grammar",
+    "topicId": "reported-speech",
+    "objective": "Report a direct refusal using refused plus the positive to-infinitive",
+    "difficulty": "medium",
+    "text": "Mira said, 'No, I will not sign the form.' Choose the indirect report that specifically expresses her refusal.",
+    "options": [
+      "Mira refused not to sign the form.",
+      "Mira agreed to sign the form.",
+      "Mira refused to sign the form.",
+      "Mira refused signing the form."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Refused not to sign means she rejected the option of leaving it unsigned. This reverses the meaning.",
+      "Agreed expresses consent. Her direct words explicitly reject signing.",
+      "Refused to sign reports the decision not to perform the action. The to-infinitive stays positive because refused already carries the negative meaning.",
+      "Refuse normally takes a to-infinitive when reporting a refusal to take an action. Refused signing is not the standard construction here."
+    ],
+    "rationale": "A. Incorrect. Refused not to sign means she rejected the option of leaving it unsigned. This reverses the meaning.\n\nB. Incorrect. Agreed expresses consent. Her direct words explicitly reject signing.\n\nC. Correct. Refused to sign reports the decision not to perform the action. The to-infinitive stays positive because refused already carries the negative meaning.\n\nD. Incorrect. Refuse normally takes a to-infinitive when reporting a refusal to take an action. Refused signing is not the standard construction here.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-e13",
+    "chapterId": "english-grammar",
+    "topicId": "sentence-improvement",
+    "objective": "Use neither plus auxiliary and subject for negative agreement",
+    "difficulty": "medium",
+    "text": "Choose the standard reply expressing the same negative preference: 'I do not drink coffee.' — '___.'",
+    "options": [
+      "Neither I do",
+      "Neither do I",
+      "So do I",
+      "Neither have I"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "In this short agreement construction, the auxiliary precedes the subject: neither do I.",
+      "Neither followed by do and I expresses agreement with a negative simple-present statement. Do matches the tense of drink and the first-person subject.",
+      "So do I expresses agreement with a positive statement. It would not match the negative preference.",
+      "Have I matches a present-perfect statement, such as I have not drunk coffee. The given statement is in the simple present."
+    ],
+    "rationale": "A. Incorrect. In this short agreement construction, the auxiliary precedes the subject: neither do I.\n\nB. Correct. Neither followed by do and I expresses agreement with a negative simple-present statement. Do matches the tense of drink and the first-person subject.\n\nC. Incorrect. So do I expresses agreement with a positive statement. It would not match the negative preference.\n\nD. Incorrect. Have I matches a present-perfect statement, such as I have not drunk coffee. The given statement is in the simple present.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-e14",
+    "chapterId": "english-grammar",
+    "topicId": "verb-patterns",
+    "objective": "Use afford followed by a to-infinitive to express having sufficient means",
+    "difficulty": "medium",
+    "text": "Choose the standard completion: As the repair costs too much, we cannot afford ___ it today.",
+    "options": [
+      "Paying for",
+      "Paid for",
+      "Pay for",
+      "To pay for"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Paying is a gerund. The conventional pattern here is afford to pay, not afford paying.",
+      "Paid is a past-tense or past-participle form, which cannot directly complete afford in this sentence.",
+      "The bare infinitive omits the required to after afford. The modal cannot applies to afford, not directly to pay.",
+      "Afford takes a to-infinitive when followed by an action: cannot afford to pay. For introduces the repair as what will be paid for."
+    ],
+    "rationale": "A. Incorrect. Paying is a gerund. The conventional pattern here is afford to pay, not afford paying.\n\nB. Incorrect. Paid is a past-tense or past-participle form, which cannot directly complete afford in this sentence.\n\nC. Incorrect. The bare infinitive omits the required to after afford. The modal cannot applies to afford, not directly to pay.\n\nD. Correct. Afford takes a to-infinitive when followed by an action: cannot afford to pay. For introduces the repair as what will be paid for.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-e15",
+    "chapterId": "english-grammar",
+    "topicId": "sentence-improvement",
+    "objective": "Remove the unnecessary preposition after transitive discuss when naming its direct object",
+    "difficulty": "medium",
+    "text": "Choose the standard correction for: 'The committee discussed about the proposal before voting.'",
+    "options": [
+      "Discussed on the proposal",
+      "Discussed over the proposal",
+      "Discussed the proposal",
+      "Discussed to the proposal"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "On is unnecessary after discuss in standard English because the proposal is the direct object.",
+      "Over does not belong between discuss and its direct object in this sentence.",
+      "Discuss is transitive and directly takes the topic or issue as its object. No about is needed: discussed the proposal.",
+      "To is not the preposition for introducing the object of discuss. A proposal is discussed directly."
+    ],
+    "rationale": "A. Incorrect. On is unnecessary after discuss in standard English because the proposal is the direct object.\n\nB. Incorrect. Over does not belong between discuss and its direct object in this sentence.\n\nC. Correct. Discuss is transitive and directly takes the topic or issue as its object. No about is needed: discussed the proposal.\n\nD. Incorrect. To is not the preposition for introducing the object of discuss. A proposal is discussed directly.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-e16",
+    "chapterId": "english-grammar",
+    "topicId": "comparatives",
+    "objective": "Use the comparative adjective rather than superlative to select one of exactly two alternatives",
+    "difficulty": "medium",
+    "text": "In formal exam English, choose the standard completion: Of the two routes shown, the northern route is the ___.",
+    "options": [
+      "Shortest",
+      "Shorter",
+      "Most short",
+      "More shorter"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The superlative normally identifies an extreme among three or more alternatives. Formal exam English uses the comparative for exactly two.",
+      "The comparative shorter compares exactly two routes. The definite article identifies the one with the lesser length.",
+      "Short forms its comparative with -er, not with most. Most short is not the standard form.",
+      "Shorter already expresses comparative degree. Adding more creates a double comparative."
+    ],
+    "rationale": "A. Incorrect. The superlative normally identifies an extreme among three or more alternatives. Formal exam English uses the comparative for exactly two.\n\nB. Correct. The comparative shorter compares exactly two routes. The definite article identifies the one with the lesser length.\n\nC. Incorrect. Short forms its comparative with -er, not with most. Most short is not the standard form.\n\nD. Incorrect. Shorter already expresses comparative degree. Adding more creates a double comparative.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-e17",
+    "chapterId": "english-grammar",
+    "topicId": "verb-forms",
+    "objective": "Identify a gerund phrase functioning as subject of a sentence",
+    "difficulty": "medium",
+    "text": "Which expression functions as the grammatical subject in 'Reading the instructions carefully prevents avoidable errors'?",
+    "options": [
+      "The instructions",
+      "Prevents avoidable errors",
+      "Reading the instructions carefully",
+      "Avoidable errors"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The instructions is the object of reading inside the gerund phrase, not the subject of the complete sentence.",
+      "This is the predicate, which states what the subject does. It includes the finite verb prevents.",
+      "The complete -ing phrase names the activity that prevents errors, so it functions as a singular noun-like subject. Prevents is the finite verb.",
+      "Avoidable errors receives the action of prevents. It is the direct object of the main verb."
+    ],
+    "rationale": "A. Incorrect. The instructions is the object of reading inside the gerund phrase, not the subject of the complete sentence.\n\nB. Incorrect. This is the predicate, which states what the subject does. It includes the finite verb prevents.\n\nC. Correct. The complete -ing phrase names the activity that prevents errors, so it functions as a singular noun-like subject. Prevents is the finite verb.\n\nD. Incorrect. Avoidable errors receives the action of prevents. It is the direct object of the main verb.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-e18",
+    "chapterId": "english-vocabulary",
+    "topicId": "confusable-words",
+    "objective": "Distinguish council meaning a decision-making group from counsel meaning advice",
+    "difficulty": "medium",
+    "text": "Choose the correct word: The elected local ___ approved the repair budget after a public meeting.",
+    "options": [
+      "Council",
+      "Counsel",
+      "Consul",
+      "Console"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A council is an organised group that makes decisions or advises on public matters. The elected local group approved a budget.",
+      "Counsel can mean advice or a legal adviser. It does not describe the elected decision-making group in this sentence.",
+      "A consul is an official representative of a country in a foreign place. This is not the local group approving the budget.",
+      "Console may mean a control panel, or as a verb, to comfort. Neither meaning fits a local elected body."
+    ],
+    "rationale": "A. Correct. A council is an organised group that makes decisions or advises on public matters. The elected local group approved a budget.\n\nB. Incorrect. Counsel can mean advice or a legal adviser. It does not describe the elected decision-making group in this sentence.\n\nC. Incorrect. A consul is an official representative of a country in a foreign place. This is not the local group approving the budget.\n\nD. Incorrect. Console may mean a control panel, or as a verb, to comfort. Neither meaning fits a local elected body.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-e19",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Infer why a display labels a replica as a replica instead of leaving visitors to infer authenticity",
+    "difficulty": "medium",
+    "text": "Read the passage: A craft museum places a replica of a fragile wooden tool beside the original, which is behind glass. Visitors can handle the replica to understand how the tool was held. Both objects have clear labels stating which one is original and which is a replica. Why are the labels particularly important?",
+    "options": [
+      "They show that both objects were made in the same historical period.",
+      "They allow handling-based learning without misleading visitors about authenticity.",
+      "They instruct visitors to open the glass case.",
+      "They make handling the replica unnecessary."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The passage distinguishes the original from the replica. It does not give the dates of manufacture or claim they are the same.",
+      "The replica is provided for practical learning, while the original is protected. Clear labels prevent visitors from mistaking the copy for the authentic object.",
+      "The original remains behind glass, and the replica is the object visitors can handle. The labels do not invite opening the case.",
+      "The labels address identity, while handling addresses how the tool was held. These are different educational purposes."
+    ],
+    "rationale": "A. Incorrect. The passage distinguishes the original from the replica. It does not give the dates of manufacture or claim they are the same.\n\nB. Correct. The replica is provided for practical learning, while the original is protected. Clear labels prevent visitors from mistaking the copy for the authentic object.\n\nC. Incorrect. The original remains behind glass, and the replica is the object visitors can handle. The labels do not invite opening the case.\n\nD. Incorrect. The labels address identity, while handling addresses how the tool was held. These are different educational purposes.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-e20",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Select subsequently to express the later step of a process described with explicit temporal order",
+    "difficulty": "medium",
+    "text": "Choose the adverb that explicitly indicates a later step in this passage: The editor first checked all quotations against the source. She corrected the page numbers once that review was complete. She ___ sent the final manuscript to the printer.",
+    "options": [
+      "Subsequently",
+      "Previously",
+      "Simultaneously",
+      "Accidentally"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Subsequently means afterwards or later. The passage presents the printer submission as the step following quotation checks and page-number corrections.",
+      "Previously means earlier or before the stated event. It conflicts with the sequence in which submission follows the corrections.",
+      "Simultaneously means at the same time. The passage describes successive steps, not events occurring together.",
+      "Accidentally means unintentionally. Nothing in the passage suggests that sending the completed manuscript was a mistake."
+    ],
+    "rationale": "A. Correct. Subsequently means afterwards or later. The passage presents the printer submission as the step following quotation checks and page-number corrections.\n\nB. Incorrect. Previously means earlier or before the stated event. It conflicts with the sequence in which submission follows the corrections.\n\nC. Incorrect. Simultaneously means at the same time. The passage describes successive steps, not events occurring together.\n\nD. Incorrect. Accidentally means unintentionally. Nothing in the passage suggests that sending the completed manuscript was a mistake.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-e21",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify anachronistic as belonging to the wrong historical period",
+    "difficulty": "difficult",
+    "text": "A drama set in the eighteenth century shows a character using a modern smartphone. The reviewer calls the scene anachronistic. What does this mean?",
+    "options": [
+      "Difficult to understand",
+      "Repeated too often",
+      "Accurately researched",
+      "Historically out of place"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "A scene can be clear to viewers even if a detail belongs to the wrong period. Confusion is not the defining feature of anachronistic.",
+      "Frequent repetition is unrelated to whether a detail belongs in a particular historical period.",
+      "An object from a later era undermines historical accuracy rather than demonstrating careful period research.",
+      "An anachronism is something placed in a time period to which it does not belong. A modern smartphone in an eighteenth-century scene is historically out of place."
+    ],
+    "rationale": "A. Incorrect. A scene can be clear to viewers even if a detail belongs to the wrong period. Confusion is not the defining feature of anachronistic.\n\nB. Incorrect. Frequent repetition is unrelated to whether a detail belongs in a particular historical period.\n\nC. Incorrect. An object from a later era undermines historical accuracy rather than demonstrating careful period research.\n\nD. Correct. An anachronism is something placed in a time period to which it does not belong. A modern smartphone in an eighteenth-century scene is historically out of place.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-e22",
+    "chapterId": "english-grammar",
+    "topicId": "subject-verb-agreement",
+    "objective": "Match partitive fraction subjects to the number of their noun complements rather than the fraction numerator",
+    "difficulty": "difficult",
+    "text": "Choose the grammatically correct sentence.",
+    "options": [
+      "Two-thirds of the equipment were checked, and two-thirds of the boxes were labelled.",
+      "Two-thirds of the equipment was checked, and two-thirds of the boxes were labelled.",
+      "Two-thirds of the equipment was checked, and two-thirds of the boxes was labelled.",
+      "Two-thirds of the equipment were checked, and two-thirds of the boxes was labelled."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Were is correct for the plural boxes, but equipment is an uncountable singular noun. It requires was in this sentence.",
+      "Agreement in these fraction phrases follows the noun being measured. Equipment is an uncountable singular noun, so was is correct; boxes is plural, so were is correct.",
+      "Was correctly matches equipment. Boxes is plural, so the second verb must be were.",
+      "Both agreement choices are wrong. The singular equipment requires was and the plural boxes requires were."
+    ],
+    "rationale": "A. Incorrect. Were is correct for the plural boxes, but equipment is an uncountable singular noun. It requires was in this sentence.\n\nB. Correct. Agreement in these fraction phrases follows the noun being measured. Equipment is an uncountable singular noun, so was is correct; boxes is plural, so were is correct.\n\nC. Incorrect. Was correctly matches equipment. Boxes is plural, so the second verb must be were.\n\nD. Incorrect. Both agreement choices are wrong. The singular equipment requires was and the plural boxes requires were.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-e23",
+    "chapterId": "english-grammar",
+    "topicId": "punctuation",
+    "objective": "Correctly punctuate two independent clauses connected by the conjunctive adverb however",
+    "difficulty": "difficult",
+    "text": "Choose the sentence with conventional punctuation connecting two complete clauses.",
+    "options": [
+      "The file was incomplete; however, the missing page was found later.",
+      "The file was incomplete, however, the missing page was found later.",
+      "The file was incomplete however the missing page was found later.",
+      "The file was incomplete; however the missing page, was found later."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A semicolon can separate two complete independent clauses related by however. The comma after however marks the introductory transition in the second clause.",
+      "A comma alone cannot join these two independent clauses. This creates a comma splice even with a transitional adverb.",
+      "There is no boundary punctuation between the independent clauses, producing a run-on sentence.",
+      "The transition needs a comma after however in this construction. The comma after page wrongly separates the subject from its verb."
+    ],
+    "rationale": "A. Correct. A semicolon can separate two complete independent clauses related by however. The comma after however marks the introductory transition in the second clause.\n\nB. Incorrect. A comma alone cannot join these two independent clauses. This creates a comma splice even with a transitional adverb.\n\nC. Incorrect. There is no boundary punctuation between the independent clauses, producing a run-on sentence.\n\nD. Incorrect. The transition needs a comma after however in this construction. The comma after page wrongly separates the subject from its verb.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-e24",
+    "chapterId": "english-comprehension",
+    "topicId": "interpretation",
+    "objective": "Infer why an author preserves a negative result alongside a successful trial to prevent misleading selective reporting",
+    "difficulty": "difficult",
+    "text": "Read the passage: A workshop tested a new tool on five types of wood. It saved time on four soft woods but caused damage to the fifth, a hard wood. The report includes a detailed account of the unsuccessful fifth trial, even though the organisers could have highlighted only the four successes. Which inference is best supported?",
+    "options": [
+      "The report proves the tool should never be used on any wood.",
+      "The organisers deliberately damaged the hard wood to make it a negative example.",
+      "The report aims to show both the tool's benefit and the limit of the evidence supporting its general use.",
+      "The unsuccessful trial must be removed because it differs from the other tests."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Four trials saved time. One unsuccessful trial indicates a limitation, not that the tool has no suitable use.",
+      "The passage reports damage as an observed result. It does not give any evidence of deliberately causing it.",
+      "The tool helped on four types but failed on the fifth. Including that failure prevents readers from wrongly assuming that the successful results apply to every type of wood.",
+      "Removing a relevant unsuccessful result would hide a limitation. The passage explains that the report deliberately retains the result."
+    ],
+    "rationale": "A. Incorrect. Four trials saved time. One unsuccessful trial indicates a limitation, not that the tool has no suitable use.\n\nB. Incorrect. The passage reports damage as an observed result. It does not give any evidence of deliberately causing it.\n\nC. Correct. The tool helped on four types but failed on the fifth. Including that failure prevents readers from wrongly assuming that the successful results apply to every type of wood.\n\nD. Incorrect. Removing a relevant unsuccessful result would hide a limitation. The passage explains that the report deliberately retains the result.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  },
+  {
+    "id": "ssc:chsl-t1-m05-e25",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify disparate as fundamentally different or unlike in a comparison of source materials",
+    "difficulty": "difficult",
+    "text": "The editor compiled the report from disparate sources: a diary, a weather record and a formal interview. What does disparate mean?",
+    "options": [
+      "Identical in format",
+      "Placed in chronological order",
+      "Completely unreliable",
+      "Different in character or kind"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "A diary, weather record and interview do not share a single identical format. Disparate expresses their differences.",
+      "The sentence lists different source types, not the dates or order in which they were created.",
+      "Disparate describes difference, not reliability. Sources of different kinds may each be accurate and useful.",
+      "Disparate means unlike or different in nature. The examples are distinct types of information sources, even though they are all used in one report."
+    ],
+    "rationale": "A. Incorrect. A diary, weather record and interview do not share a single identical format. Disparate expresses their differences.\n\nB. Incorrect. The sentence lists different source types, not the dates or order in which they were created.\n\nC. Incorrect. Disparate describes difference, not reliability. Sources of different kinds may each be accurate and useful.\n\nD. Correct. Disparate means unlike or different in nature. The examples are distinct types of information sources, even though they are all used in one report.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-05"
+  }
+]
