@@ -158,6 +158,30 @@
       "stems": [],
       "topic": "Compact and spongy bone"
     },
+    "2026-12-29-18": {
+      "caption": "\ud83e\ude7a Evening nursing revision | Medication reconciliation\n\nFive key concepts with practical nursing examples and short memory cues. Comment one key point about Medication reconciliation that you will remember. Save the full lesson for revision.\n\nEducational source: WHO\nhttps://www.who.int/docs/default-source/patient-safety/9789241511599-eng.pdf#page=11\n\nFree nursing practice: https://sarkaripe.pages.dev/ (link in bio)\nTelegram: https://t.me/sarkaripenursing\n#NORCET #StaffNurse #NursingRevision #SarkariPeNursing",
+      "concept_id": "concept-medication-reconciliation-transitions-v1",
+      "content_generation": {
+        "draft_model": "gemini-3.5-flash-lite",
+        "origin": "gemini-reviewed",
+        "review_model": "gemini-3.1-flash-lite"
+      },
+      "content_mode": "revision",
+      "evidence": [
+        {
+          "links": [
+            "https://www.who.int/docs/default-source/patient-safety/9789241511599-eng.pdf#page=11"
+          ],
+          "source": "WHO"
+        }
+      ],
+      "permalink_verified": false,
+      "questions": [],
+      "revision_id": "concept-medication-reconciliation-transitions-v1",
+      "status": "reserved",
+      "stems": [],
+      "topic": "Medication reconciliation"
+    },
     "2026-12-29-cron-test-nursing": {
       "caption": "\ud83e\ude7a Nursing visual concept | Four components of blood\n\nFive illustrated teaching cards with simple labels and memory cues. Original educational schematics, not exam images or diagnostic illustrations.\n\nEducational source: NIH NHLBI\nhttps://www.nhlbi.nih.gov/sites/default/files/publications/nhlbi-ospeec-your-guide-to-anemia-booklet-release-508.pdf#page=7\n\nFree nursing practice: https://sarkaripe.pages.dev/ (link in bio)\nTelegram: https://t.me/sarkaripenursing\n#NORCET #StaffNurse #NursingConcepts #SarkariPeNursing",
       "concept_id": "visual-blood-components-v1",
