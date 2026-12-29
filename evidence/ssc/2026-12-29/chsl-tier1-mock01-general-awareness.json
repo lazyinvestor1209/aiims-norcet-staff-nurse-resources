@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m01-g01",
+    "chapterId": "ga-science",
+    "topicId": "plant-physiology",
+    "objective": "Recognise chlorophyll as green light-absorbing pigment in photosynthesis",
+    "difficulty": "easy",
+    "text": "Which green pigment in plant leaves helps capture light energy for photosynthesis?",
+    "options": [
+      "Haemoglobin",
+      "Chlorophyll",
+      "Melanin",
+      "Keratin"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Haemoglobin carries oxygen in red blood cells, not light energy in plants.\n\nB. Correct. Chlorophyll absorbs light energy for photosynthesis in chloroplasts.\n\nC. Incorrect. Melanin is a pigment associated with colour in human skin, hair and eyes; it is not the main green plant pigment.\n\nD. Incorrect. Keratin is a structural protein in hair and nails, not a photosynthetic pigment.",
+    "optionRationales": [
+      "Haemoglobin carries oxygen in red blood cells, not light energy in plants.",
+      "Chlorophyll absorbs light energy for photosynthesis in chloroplasts.",
+      "Melanin is a pigment associated with colour in human skin, hair and eyes; it is not the main green plant pigment.",
+      "Keratin is a structural protein in hair and nails, not a photosynthetic pigment."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL mock-exclusive practice (not PYQ). Official SSC CHSL 2026 notice 7 Sep 2026, §13.10 pp21–22 https://sscsr.gov.in/indexes/pdf_view?file=mNYzo7wmWcID%2BSzXsgj%2BrKB9tL3VouHG75dzxKKWI4CJwE2sg%2BlLWoMxifPJDeOoNK7kQiBsuzEe6TDK9xdQFcUCUZKzElszPL8Fx3ljINWVTXnpywkIckqD6DevjXUlyixONHy5cIq%2F3Tm%2BqU5Jgw%3D%3D&token=0751b216aaad6eb2457b2f2525895d3c1b08a045dff15168677420b38fe7afb1#page=21. NCERT Curiosity grade 7 p146 https://www.ncert.nic.in/textbook/pdf/gecu110.pdf#page=10. Candidate pending independent review."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-g02",
+    "chapterId": "ga-history",
+    "topicId": "modern-india",
+    "objective": "Identify indigo cultivation as grievance behind Champaran Satyagraha",
+    "difficulty": "easy",
+    "text": "Gandhi's Champaran campaign in 1917 responded to the grievances of cultivators of which crop?",
+    "options": [
+      "Tea",
+      "Cotton",
+      "Jute",
+      "Indigo"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Tea plantation labour issues existed, but Champaran concerned a different crop.\n\nB. Incorrect. Cotton was important to textile production, but it was not the grievance of this campaign.\n\nC. Incorrect. Jute is a fibre crop unrelated to the central Champaran dispute.\n\nD. Correct. The campaign supported Bihar's indigo cultivators who faced unfair conditions imposed by planters.",
+    "optionRationales": [
+      "Tea plantation labour issues existed, but Champaran concerned a different crop.",
+      "Cotton was important to textile production, but it was not the grievance of this campaign.",
+      "Jute is a fibre crop unrelated to the central Champaran dispute.",
+      "The campaign supported Bihar's indigo cultivators who faced unfair conditions imposed by planters."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL mock-exclusive practice (not PYQ). Official SSC CHSL 2026 notice 7 Sep 2026, §13.10 pp21–22 https://sscsr.gov.in/indexes/pdf_view?file=mNYzo7wmWcID%2BSzXsgj%2BrKB9tL3VouHG75dzxKKWI4CJwE2sg%2BlLWoMxifPJDeOoNK7kQiBsuzEe6TDK9xdQFcUCUZKzElszPL8Fx3ljINWVTXnpywkIckqD6DevjXUlyixONHy5cIq%2F3Tm%2BqU5Jgw%3D%3D&token=0751b216aaad6eb2457b2f2525895d3c1b08a045dff15168677420b38fe7afb1#page=21. NCERT Our Pasts III p37 https://ncert.nic.in/textbook/pdf/hess203.pdf#page=12. Candidate pending independent review."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-g03",
+    "chapterId": "ga-polity",
+    "topicId": "rights",
+    "objective": "Identify untouchability abolition under Article17",
+    "difficulty": "easy",
+    "text": "Which Article explicitly abolishes untouchability and forbids its practice?",
+    "options": [
+      "Article 17",
+      "Article 21A",
+      "Article 44",
+      "Article 76"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Article 17 abolishes untouchability, outlaws the practice and provides for punishment according to law.\n\nB. Incorrect. Article 21A concerns free and compulsory education within the specified age range.\n\nC. Incorrect. Article 44 directs the State toward a uniform civil code; it is not the untouchability provision.\n\nD. Incorrect. Article 76 establishes the Attorney General for India.",
+    "optionRationales": [
+      "Article 17 abolishes untouchability, outlaws the practice and provides for punishment according to law.",
+      "Article 21A concerns free and compulsory education within the specified age range.",
+      "Article 44 directs the State toward a uniform civil code; it is not the untouchability provision.",
+      "Article 76 establishes the Attorney General for India."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL mock-exclusive practice (not PYQ). Official SSC CHSL 2026 notice 7 Sep 2026, §13.10 pp21–22 https://sscsr.gov.in/indexes/pdf_view?file=mNYzo7wmWcID%2BSzXsgj%2BrKB9tL3VouHG75dzxKKWI4CJwE2sg%2BlLWoMxifPJDeOoNK7kQiBsuzEe6TDK9xdQFcUCUZKzElszPL8Fx3ljINWVTXnpywkIckqD6DevjXUlyixONHy5cIq%2F3Tm%2BqU5Jgw%3D%3D&token=0751b216aaad6eb2457b2f2525895d3c1b08a045dff15168677420b38fe7afb1#page=21. Legislative Department Constitution Article 17 https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf. Candidate pending independent review."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-g04",
+    "chapterId": "ga-science",
+    "topicId": "space-research",
+    "objective": "Identify Aditya-L1 solar study mission",
+    "difficulty": "easy",
+    "text": "What is the main object studied by India's Aditya-L1 space observatory?",
+    "options": [
+      "Mars",
+      "Earth's Moon",
+      "The Sun",
+      "Venus"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Mars was the subject of India's Mars Orbiter Mission, not Aditya-L1.\n\nB. Incorrect. India's Chandrayaan missions study the Moon.\n\nC. Correct. Aditya-L1 is India's solar observatory, designed to investigate the Sun and related space-weather phenomena.\n\nD. Incorrect. Venus is a planet, whereas Aditya-L1 is specifically a solar mission.",
+    "optionRationales": [
+      "Mars was the subject of India's Mars Orbiter Mission, not Aditya-L1.",
+      "India's Chandrayaan missions study the Moon.",
+      "Aditya-L1 is India's solar observatory, designed to investigate the Sun and related space-weather phenomena.",
+      "Venus is a planet, whereas Aditya-L1 is specifically a solar mission."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL mock-exclusive practice (not PYQ). Official SSC CHSL 2026 notice 7 Sep 2026, §13.10 pp21–22 https://sscsr.gov.in/indexes/pdf_view?file=mNYzo7wmWcID%2BSzXsgj%2BrKB9tL3VouHG75dzxKKWI4CJwE2sg%2BlLWoMxifPJDeOoNK7kQiBsuzEe6TDK9xdQFcUCUZKzElszPL8Fx3ljINWVTXnpywkIckqD6DevjXUlyixONHy5cIq%2F3Tm%2BqU5Jgw%3D%3D&token=0751b216aaad6eb2457b2f2525895d3c1b08a045dff15168677420b38fe7afb1#page=21. ISRO Aditya-L1 mission https://www.isro.gov.in/Aditya_L1.html. Candidate pending independent review."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-g05",
+    "chapterId": "ga-static",
+    "topicId": "international-observances",
+    "objective": "Recognise annual date of World Environment Day",
+    "difficulty": "easy",
+    "text": "On which date does the United Nations observe World Environment Day annually?",
+    "options": [
+      "21 March",
+      "22 April",
+      "16 September",
+      "5 June"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 21 March is not the UN-designated date for World Environment Day.\n\nB. Incorrect. 22 April is a different date, not the June observance specified by the United Nations.\n\nC. Incorrect. 16 September is not the date designated by the UN for this observance.\n\nD. Correct. The UN designated 5 June as World Environment Day, which has been celebrated annually since 1973.",
+    "optionRationales": [
+      "21 March is not the UN-designated date for World Environment Day.",
+      "22 April is a different date, not the June observance specified by the United Nations.",
+      "16 September is not the date designated by the UN for this observance.",
+      "The UN designated 5 June as World Environment Day, which has been celebrated annually since 1973."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL mock-exclusive practice (not PYQ). Official SSC CHSL 2026 notice 7 Sep 2026, §13.10 pp21–22 https://sscsr.gov.in/indexes/pdf_view?file=mNYzo7wmWcID%2BSzXsgj%2BrKB9tL3VouHG75dzxKKWI4CJwE2sg%2BlLWoMxifPJDeOoNK7kQiBsuzEe6TDK9xdQFcUCUZKzElszPL8Fx3ljINWVTXnpywkIckqD6DevjXUlyixONHy5cIq%2F3Tm%2BqU5Jgw%3D%3D&token=0751b216aaad6eb2457b2f2525895d3c1b08a045dff15168677420b38fe7afb1#page=21. UN World Environment Day background https://www.un.org/en/observances/environment-day/background. Candidate pending independent review."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-g06",
+    "chapterId": "ga-geography",
+    "topicId": "natural-heritage",
+    "objective": "Associate Kaziranga with Assam one-horned rhinoceros habitat",
+    "difficulty": "easy",
+    "text": "Kaziranga National Park, known for Indian one-horned rhinoceroses, is in which state?",
+    "options": [
+      "Assam",
+      "Rajasthan",
+      "Kerala",
+      "Himachal Pradesh"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Kaziranga is in Assam's Brahmaputra floodplain, noted for tall grassland and rhino habitat.\n\nB. Incorrect. Rajasthan has different wildlife reserves, but Kaziranga is in northeast India.\n\nC. Incorrect. Kerala has protected forests of the Western Ghats, not Kaziranga.\n\nD. Incorrect. Himachal Pradesh is in the Himalayas; Kaziranga is in Assam.",
+    "optionRationales": [
+      "Kaziranga is in Assam's Brahmaputra floodplain, noted for tall grassland and rhino habitat.",
+      "Rajasthan has different wildlife reserves, but Kaziranga is in northeast India.",
+      "Kerala has protected forests of the Western Ghats, not Kaziranga.",
+      "Himachal Pradesh is in the Himalayas; Kaziranga is in Assam."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL mock-exclusive practice (not PYQ). Official SSC CHSL 2026 notice 7 Sep 2026, §13.10 pp21–22 https://sscsr.gov.in/indexes/pdf_view?file=mNYzo7wmWcID%2BSzXsgj%2BrKB9tL3VouHG75dzxKKWI4CJwE2sg%2BlLWoMxifPJDeOoNK7kQiBsuzEe6TDK9xdQFcUCUZKzElszPL8Fx3ljINWVTXnpywkIckqD6DevjXUlyixONHy5cIq%2F3Tm%2BqU5Jgw%3D%3D&token=0751b216aaad6eb2457b2f2525895d3c1b08a045dff15168677420b38fe7afb1#page=21. UNESCO Kaziranga https://whc.unesco.org/en/list/337/. Candidate pending independent review."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-g07",
+    "chapterId": "ga-culture",
+    "topicId": "architecture",
+    "objective": "Identify Chola ruler patron of Brihadisvara at Thanjavur",
+    "difficulty": "easy",
+    "text": "Which Chola king commissioned the Brihadisvara Temple at Thanjavur?",
+    "options": [
+      "Rajendra II",
+      "Rajaraja I",
+      "Kulottunga III",
+      "Rajaraja II"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Rajendra II ruled later; the Thanjavur temple was established earlier.\n\nB. Correct. Rajaraja I commissioned the great Thanjavur temple, consecrated early in the 11th century.\n\nC. Incorrect. Kulottunga III belonged to a later Chola period.\n\nD. Incorrect. Rajaraja II is associated with the Airavatesvara Temple at Darasuram, not the original Thanjavur monument.",
+    "optionRationales": [
+      "Rajendra II ruled later; the Thanjavur temple was established earlier.",
+      "Rajaraja I commissioned the great Thanjavur temple, consecrated early in the 11th century.",
+      "Kulottunga III belonged to a later Chola period.",
+      "Rajaraja II is associated with the Airavatesvara Temple at Darasuram, not the original Thanjavur monument."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL mock-exclusive practice (not PYQ). Official SSC CHSL 2026 notice 7 Sep 2026, §13.10 pp21–22 https://sscsr.gov.in/indexes/pdf_view?file=mNYzo7wmWcID%2BSzXsgj%2BrKB9tL3VouHG75dzxKKWI4CJwE2sg%2BlLWoMxifPJDeOoNK7kQiBsuzEe6TDK9xdQFcUCUZKzElszPL8Fx3ljINWVTXnpywkIckqD6DevjXUlyixONHy5cIq%2F3Tm%2BqU5Jgw%3D%3D&token=0751b216aaad6eb2457b2f2525895d3c1b08a045dff15168677420b38fe7afb1#page=21. UNESCO Great Living Chola Temples https://whc.unesco.org/en/list/250. Candidate pending independent review."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-g08",
+    "chapterId": "ga-science",
+    "topicId": "chemistry",
+    "objective": "Identify malleability as ability of metal to form sheets",
+    "difficulty": "easy",
+    "text": "A jeweller hammers a piece of gold into a thin sheet without breaking it. Which property of gold makes this possible?",
+    "options": [
+      "Brittleness",
+      "Solubility",
+      "Elasticity",
+      "Malleability"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Brittleness is the tendency to break rather than change shape under force.\n\nB. Incorrect. Solubility refers to dissolving in a solvent, not flattening a solid.\n\nC. Incorrect. Elasticity describes returning to the original shape after a force is removed; the hammered sheet remains changed in shape.\n\nD. Correct. Malleability allows a metal to be permanently formed into a thin sheet under pressure or hammering.",
+    "optionRationales": [
+      "Brittleness is the tendency to break rather than change shape under force.",
+      "Solubility refers to dissolving in a solvent, not flattening a solid.",
+      "Elasticity describes returning to the original shape after a force is removed; the hammered sheet remains changed in shape.",
+      "Malleability allows a metal to be permanently formed into a thin sheet under pressure or hammering."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL mock-exclusive practice (not PYQ). Official SSC CHSL 2026 notice 7 Sep 2026, §13.10 pp21–22 https://sscsr.gov.in/indexes/pdf_view?file=mNYzo7wmWcID%2BSzXsgj%2BrKB9tL3VouHG75dzxKKWI4CJwE2sg%2BlLWoMxifPJDeOoNK7kQiBsuzEe6TDK9xdQFcUCUZKzElszPL8Fx3ljINWVTXnpywkIckqD6DevjXUlyixONHy5cIq%2F3Tm%2BqU5Jgw%3D%3D&token=0751b216aaad6eb2457b2f2525895d3c1b08a045dff15168677420b38fe7afb1#page=21. NCERT Curiosity grade 7 p43 https://www.ncert.nic.in/textbook/pdf/gecu104.pdf#page=3. Candidate pending independent review."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-g09",
+    "chapterId": "ga-neighbours",
+    "topicId": "neighbouring-heritage",
+    "objective": "Locate Somapura Mahavihara at Paharpur in Bangladesh",
+    "difficulty": "easy",
+    "text": "The historic Buddhist monastery ruins at Paharpur, known as Somapura Mahavihara, are in which country?",
+    "options": [
+      "Nepal",
+      "Sri Lanka",
+      "Bangladesh",
+      "Bhutan"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Nepal has important Buddhist sites, but Paharpur's monastery lies in Bangladesh.\n\nB. Incorrect. Sri Lanka has ancient Buddhist monuments, but not this site.\n\nC. Correct. Paharpur is in Naogaon district in northwestern Bangladesh and preserves a historic monastic complex.\n\nD. Incorrect. Bhutan has Buddhist monasteries of its own, but Paharpur is outside Bhutan.",
+    "optionRationales": [
+      "Nepal has important Buddhist sites, but Paharpur's monastery lies in Bangladesh.",
+      "Sri Lanka has ancient Buddhist monuments, but not this site.",
+      "Paharpur is in Naogaon district in northwestern Bangladesh and preserves a historic monastic complex.",
+      "Bhutan has Buddhist monasteries of its own, but Paharpur is outside Bhutan."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL mock-exclusive practice (not PYQ). Official SSC CHSL 2026 notice 7 Sep 2026, §13.10 pp21–22 https://sscsr.gov.in/indexes/pdf_view?file=mNYzo7wmWcID%2BSzXsgj%2BrKB9tL3VouHG75dzxKKWI4CJwE2sg%2BlLWoMxifPJDeOoNK7kQiBsuzEe6TDK9xdQFcUCUZKzElszPL8Fx3ljINWVTXnpywkIckqD6DevjXUlyixONHy5cIq%2F3Tm%2BqU5Jgw%3D%3D&token=0751b216aaad6eb2457b2f2525895d3c1b08a045dff15168677420b38fe7afb1#page=21. UNESCO Ruins of the Buddhist Vihara at Paharpur https://whc.unesco.org/en/list/322. Candidate pending independent review."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-g10",
+    "chapterId": "ga-economy",
+    "topicId": "demand",
+    "objective": "Recognise normal good by rising demand with income",
+    "difficulty": "easy",
+    "text": "All else equal, demand for a product increases when consumers' incomes rise. What type of good is this?",
+    "options": [
+      "Normal good",
+      "Inferior good",
+      "Free good",
+      "Fixed asset"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. For a normal good, people tend to demand more as their income rises, with other factors unchanged.\n\nB. Incorrect. For an inferior good, demand decreases as income rises.\n\nC. Incorrect. A free good is available without an economic price in the relevant context; the question is about the response to income.\n\nD. Incorrect. A fixed asset is held for long-term use in production, not a classification of a product's income-demand response.",
+    "optionRationales": [
+      "For a normal good, people tend to demand more as their income rises, with other factors unchanged.",
+      "For an inferior good, demand decreases as income rises.",
+      "A free good is available without an economic price in the relevant context; the question is about the response to income.",
+      "A fixed asset is held for long-term use in production, not a classification of a product's income-demand response."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL mock-exclusive practice (not PYQ). Official SSC CHSL 2026 notice 7 Sep 2026, §13.10 pp21–22 https://sscsr.gov.in/indexes/pdf_view?file=mNYzo7wmWcID%2BSzXsgj%2BrKB9tL3VouHG75dzxKKWI4CJwE2sg%2BlLWoMxifPJDeOoNK7kQiBsuzEe6TDK9xdQFcUCUZKzElszPL8Fx3ljINWVTXnpywkIckqD6DevjXUlyixONHy5cIq%2F3Tm%2BqU5Jgw%3D%3D&token=0751b216aaad6eb2457b2f2525895d3c1b08a045dff15168677420b38fe7afb1#page=21. NCERT Introductory Microeconomics glossary p89 https://ncert.nic.in/textbook/pdf/leec2gl.pdf#page=2. Candidate pending independent review."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-g11",
+    "chapterId": "ga-history",
+    "topicId": "modern-india",
+    "objective": "Recognise Mahalwari periodic village revenue assessment",
+    "difficulty": "medium",
+    "text": "A colonial official calculates revenue from the combined plots of a village, assigns collection to its headman and revises the demand periodically. Which system best matches this description?",
+    "options": [
+      "Permanent Settlement",
+      "Mahalwari",
+      "Ryotwari",
+      "Subsidiary Alliance"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Permanent Settlement fixed the revenue demand permanently, unlike the periodic reassessment in the question.\n\nB. Correct. Mahalwari treated a village or group of villages as a revenue unit, with periodic revision and collection entrusted to the headman.\n\nC. Incorrect. Ryotwari made revenue settlements directly with individual cultivators.\n\nD. Incorrect. Subsidiary Alliance was a political and military arrangement with rulers, not this village land-revenue system.",
+    "optionRationales": [
+      "Permanent Settlement fixed the revenue demand permanently, unlike the periodic reassessment in the question.",
+      "Mahalwari treated a village or group of villages as a revenue unit, with periodic revision and collection entrusted to the headman.",
+      "Ryotwari made revenue settlements directly with individual cultivators.",
+      "Subsidiary Alliance was a political and military arrangement with rulers, not this village land-revenue system."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL mock-exclusive practice (not PYQ). Official SSC CHSL 2026 notice 7 Sep 2026, §13.10 pp21–22 https://sscsr.gov.in/indexes/pdf_view?file=mNYzo7wmWcID%2BSzXsgj%2BrKB9tL3VouHG75dzxKKWI4CJwE2sg%2BlLWoMxifPJDeOoNK7kQiBsuzEe6TDK9xdQFcUCUZKzElszPL8Fx3ljINWVTXnpywkIckqD6DevjXUlyixONHy5cIq%2F3Tm%2BqU5Jgw%3D%3D&token=0751b216aaad6eb2457b2f2525895d3c1b08a045dff15168677420b38fe7afb1#page=21. NCERT Our Pasts III p29 https://ncert.nic.in/textbook/pdf/hess203.pdf#page=4. Candidate pending independent review."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-g12",
+    "chapterId": "ga-geography",
+    "topicId": "soils",
+    "objective": "Explain red soil coloration by oxidised iron",
+    "difficulty": "medium",
+    "text": "A soil sample from old weathered rocks has a reddish colour because one of its minerals reacts with air and moisture. Which element accounts for the reddish colour?",
+    "options": [
+      "Calcium",
+      "Nitrogen",
+      "Potassium",
+      "Iron"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Calcium compounds occur in soils but are not the usual red pigment described here.\n\nB. Incorrect. Nitrogen is a plant nutrient, not the pigment produced by oxidation in red soil.\n\nC. Incorrect. Potassium supports plant growth but is not the reason red soils appear red.\n\nD. Correct. Iron-bearing minerals can oxidise to form reddish iron compounds, giving red soil its characteristic colour.",
+    "optionRationales": [
+      "Calcium compounds occur in soils but are not the usual red pigment described here.",
+      "Nitrogen is a plant nutrient, not the pigment produced by oxidation in red soil.",
+      "Potassium supports plant growth but is not the reason red soils appear red.",
+      "Iron-bearing minerals can oxidise to form reddish iron compounds, giving red soil its characteristic colour."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL mock-exclusive practice (not PYQ). Official SSC CHSL 2026 notice 7 Sep 2026, §13.10 pp21–22 https://sscsr.gov.in/indexes/pdf_view?file=mNYzo7wmWcID%2BSzXsgj%2BrKB9tL3VouHG75dzxKKWI4CJwE2sg%2BlLWoMxifPJDeOoNK7kQiBsuzEe6TDK9xdQFcUCUZKzElszPL8Fx3ljINWVTXnpywkIckqD6DevjXUlyixONHy5cIq%2F3Tm%2BqU5Jgw%3D%3D&token=0751b216aaad6eb2457b2f2525895d3c1b08a045dff15168677420b38fe7afb1#page=21. NCERT Exploring Society grade 7 part 2 p12 https://ncert.nic.in/textbook/pdf/gees201.pdf#page=12. Candidate pending independent review."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-g13",
+    "chapterId": "ga-geography",
+    "topicId": "coastal-landforms",
+    "objective": "Associate Malabar coastal backwaters with Kerala",
+    "difficulty": "medium",
+    "text": "A traveller visits a stretch of India's western coast famous for navigable backwaters locally called kayals. Which coast is particularly associated with them?",
+    "options": [
+      "Malabar Coast",
+      "Coromandel Coast",
+      "Northern Circars",
+      "Saurashtra Coast"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The Malabar stretch, especially Kerala, is known for its backwaters or kayals, used for navigation and fishing.\n\nB. Incorrect. The Coromandel is on the eastern coast, along the Bay of Bengal.\n\nC. Incorrect. The Northern Circars also lie along the eastern coast, not the Kerala backwaters.\n\nD. Incorrect. The Saurashtra shore is in Gujarat; it is not the Malabar backwater region.",
+    "optionRationales": [
+      "The Malabar stretch, especially Kerala, is known for its backwaters or kayals, used for navigation and fishing.",
+      "The Coromandel is on the eastern coast, along the Bay of Bengal.",
+      "The Northern Circars also lie along the eastern coast, not the Kerala backwaters.",
+      "The Saurashtra shore is in Gujarat; it is not the Malabar backwater region."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL mock-exclusive practice (not PYQ). Official SSC CHSL 2026 notice 7 Sep 2026, §13.10 pp21–22 https://sscsr.gov.in/indexes/pdf_view?file=mNYzo7wmWcID%2BSzXsgj%2BrKB9tL3VouHG75dzxKKWI4CJwE2sg%2BlLWoMxifPJDeOoNK7kQiBsuzEe6TDK9xdQFcUCUZKzElszPL8Fx3ljINWVTXnpywkIckqD6DevjXUlyixONHy5cIq%2F3Tm%2BqU5Jgw%3D%3D&token=0751b216aaad6eb2457b2f2525895d3c1b08a045dff15168677420b38fe7afb1#page=21. NCERT India Physical Environment p14 https://ncert.nic.in/textbook/pdf/kegy102.pdf#page=8. Candidate pending independent review."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-g14",
+    "chapterId": "ga-polity",
+    "topicId": "legislature",
+    "objective": "Apply Article85 maximum interval between parliamentary sessions",
+    "difficulty": "medium",
+    "text": "Under Article 85, what is the maximum time that may intervene between the last sitting of one parliamentary session and the first sitting of the next?",
+    "options": [
+      "Three months",
+      "Four months",
+      "Six months",
+      "Twelve months"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Article 85 does not prescribe a three-month maximum.\n\nB. Incorrect. Four months is below the specified maximum but is not that maximum.\n\nC. Correct. The Constitution states that six months must not intervene between the specified sittings.\n\nD. Incorrect. A twelve-month gap would breach the six-month limit.",
+    "optionRationales": [
+      "Article 85 does not prescribe a three-month maximum.",
+      "Four months is below the specified maximum but is not that maximum.",
+      "The Constitution states that six months must not intervene between the specified sittings.",
+      "A twelve-month gap would breach the six-month limit."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL mock-exclusive practice (not PYQ). Official SSC CHSL 2026 notice 7 Sep 2026, §13.10 pp21–22 https://sscsr.gov.in/indexes/pdf_view?file=mNYzo7wmWcID%2BSzXsgj%2BrKB9tL3VouHG75dzxKKWI4CJwE2sg%2BlLWoMxifPJDeOoNK7kQiBsuzEe6TDK9xdQFcUCUZKzElszPL8Fx3ljINWVTXnpywkIckqD6DevjXUlyixONHy5cIq%2F3Tm%2BqU5Jgw%3D%3D&token=0751b216aaad6eb2457b2f2525895d3c1b08a045dff15168677420b38fe7afb1#page=21. Legislative Department Constitution Article 85(1) https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf. Candidate pending independent review."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-g15",
+    "chapterId": "ga-science",
+    "topicId": "mechanics",
+    "objective": "Infer pressure change when contact area changes at fixed perpendicular force",
+    "difficulty": "medium",
+    "text": "A box rests flat on a surface. It is turned so the same weight acts on a face with one-third of the original area. What happens to its pressure on the surface?",
+    "options": [
+      "Falls to one-third",
+      "Stays unchanged",
+      "Doubles",
+      "Triples"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Pressure reduces when area increases, not when the area becomes smaller at the same force.\n\nB. Incorrect. Force stays unchanged, but the pressure depends on the changed area.\n\nC. Incorrect. Doubling would correspond to halving area, not dividing it by three.\n\nD. Correct. P=F/A. New area=A/3, so new pressure=F/(A/3)=3F/A. The pressure is three times the original.",
+    "optionRationales": [
+      "Pressure reduces when area increases, not when the area becomes smaller at the same force.",
+      "Force stays unchanged, but the pressure depends on the changed area.",
+      "Doubling would correspond to halving area, not dividing it by three.",
+      "P=F/A. New area=A/3, so new pressure=F/(A/3)=3F/A. The pressure is three times the original."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL mock-exclusive practice (not PYQ). Official SSC CHSL 2026 notice 7 Sep 2026, §13.10 pp21–22 https://sscsr.gov.in/indexes/pdf_view?file=mNYzo7wmWcID%2BSzXsgj%2BrKB9tL3VouHG75dzxKKWI4CJwE2sg%2BlLWoMxifPJDeOoNK7kQiBsuzEe6TDK9xdQFcUCUZKzElszPL8Fx3ljINWVTXnpywkIckqD6DevjXUlyixONHy5cIq%2F3Tm%2BqU5Jgw%3D%3D&token=0751b216aaad6eb2457b2f2525895d3c1b08a045dff15168677420b38fe7afb1#page=21. NCERT Curiosity grade 8 p81 https://www.ncert.nic.in/textbook/pdf/hecu106.pdf#page=2. Candidate pending independent review."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-g16",
+    "chapterId": "ga-science",
+    "topicId": "chemistry",
+    "objective": "Identify carbon dioxide released by heated baking soda",
+    "difficulty": "medium",
+    "text": "During baking, sodium hydrogencarbonate decomposes on heating and a released gas makes cakes rise. Which gas causes this effect?",
+    "options": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Hydrogen",
+      "Nitrogen"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Oxygen is not released by the decomposition reaction of baking soda.\n\nB. Correct. Heating NaHCO₃ gives sodium carbonate, water and carbon dioxide. Bubbles of CO₂ create air spaces in the batter.\n\nC. Incorrect. Hydrogen is not a product of the thermal decomposition of baking soda.\n\nD. Incorrect. Nitrogen is not present in sodium hydrogencarbonate and does not form in this reaction.",
+    "optionRationales": [
+      "Oxygen is not released by the decomposition reaction of baking soda.",
+      "Heating NaHCO₃ gives sodium carbonate, water and carbon dioxide. Bubbles of CO₂ create air spaces in the batter.",
+      "Hydrogen is not a product of the thermal decomposition of baking soda.",
+      "Nitrogen is not present in sodium hydrogencarbonate and does not form in this reaction."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL mock-exclusive practice (not PYQ). Official SSC CHSL 2026 notice 7 Sep 2026, §13.10 pp21–22 https://sscsr.gov.in/indexes/pdf_view?file=mNYzo7wmWcID%2BSzXsgj%2BrKB9tL3VouHG75dzxKKWI4CJwE2sg%2BlLWoMxifPJDeOoNK7kQiBsuzEe6TDK9xdQFcUCUZKzElszPL8Fx3ljINWVTXnpywkIckqD6DevjXUlyixONHy5cIq%2F3Tm%2BqU5Jgw%3D%3D&token=0751b216aaad6eb2457b2f2525895d3c1b08a045dff15168677420b38fe7afb1#page=21. NCERT Acids Bases and Salts p31 https://www.ncert.nic.in/textbook/pdf/jesc102.pdf#page=15. Candidate pending independent review."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-g17",
+    "chapterId": "ga-economy",
+    "topicId": "production-costs",
+    "objective": "Calculate marginal cost from one additional unit",
+    "difficulty": "medium",
+    "text": "A workshop's total cost is Rs 1,800 for 20 units and Rs 1,865 for 21 units. What is the marginal cost of the 21st unit?",
+    "options": [
+      "Rs 65",
+      "Rs 90",
+      "Rs 88.81",
+      "Rs 1,865"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Marginal cost is the extra cost for one more unit. Output increases by 21−20=1. Cost increases by 1,865−1,800=65. Marginal cost=65/1=Rs 65.\n\nB. Incorrect. Rs 90 is the old average cost, 1,800/20.\n\nC. Incorrect. Rs 88.81 is approximately the new average cost, 1,865/21.\n\nD. Incorrect. Rs 1,865 is total cost for 21 units, not the extra cost of the 21st.",
+    "optionRationales": [
+      "Marginal cost is the extra cost for one more unit. Output increases by 21−20=1. Cost increases by 1,865−1,800=65. Marginal cost=65/1=Rs 65.",
+      "Rs 90 is the old average cost, 1,800/20.",
+      "Rs 88.81 is approximately the new average cost, 1,865/21.",
+      "Rs 1,865 is total cost for 21 units, not the extra cost of the 21st."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL mock-exclusive practice (not PYQ). Official SSC CHSL 2026 notice 7 Sep 2026, §13.10 pp21–22 https://sscsr.gov.in/indexes/pdf_view?file=mNYzo7wmWcID%2BSzXsgj%2BrKB9tL3VouHG75dzxKKWI4CJwE2sg%2BlLWoMxifPJDeOoNK7kQiBsuzEe6TDK9xdQFcUCUZKzElszPL8Fx3ljINWVTXnpywkIckqD6DevjXUlyixONHy5cIq%2F3Tm%2BqU5Jgw%3D%3D&token=0751b216aaad6eb2457b2f2525895d3c1b08a045dff15168677420b38fe7afb1#page=21. NCERT Introductory Microeconomics p44 eq3.11 https://ncert.nic.in/textbook/pdf/leec203.pdf#page=9. Candidate pending independent review."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-g18",
+    "chapterId": "ga-science",
+    "topicId": "optics",
+    "objective": "Recognise real convergence of parallel rays by concave mirror",
+    "difficulty": "medium",
+    "text": "A beam travelling parallel to the principal axis strikes a spherical mirror and the reflected rays physically meet in front of the mirror. Which mirror is this?",
+    "options": [
+      "Plane mirror",
+      "Convex spherical mirror",
+      "Concave spherical mirror",
+      "Ordinary transparent glass pane"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. A plane mirror reflects parallel rays without bringing them to a common focus.\n\nB. Incorrect. A convex mirror spreads reflected rays, which appear to originate from a virtual point behind it.\n\nC. Correct. A concave mirror converges rays near the axis to a real focus in front of the reflecting surface.\n\nD. Incorrect. A transparent pane transmits or refracts light rather than acting as the concave spherical reflector described.",
+    "optionRationales": [
+      "A plane mirror reflects parallel rays without bringing them to a common focus.",
+      "A convex mirror spreads reflected rays, which appear to originate from a virtual point behind it.",
+      "A concave mirror converges rays near the axis to a real focus in front of the reflecting surface.",
+      "A transparent pane transmits or refracts light rather than acting as the concave spherical reflector described."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL mock-exclusive practice (not PYQ). Official SSC CHSL 2026 notice 7 Sep 2026, §13.10 pp21–22 https://sscsr.gov.in/indexes/pdf_view?file=mNYzo7wmWcID%2BSzXsgj%2BrKB9tL3VouHG75dzxKKWI4CJwE2sg%2BlLWoMxifPJDeOoNK7kQiBsuzEe6TDK9xdQFcUCUZKzElszPL8Fx3ljINWVTXnpywkIckqD6DevjXUlyixONHy5cIq%2F3Tm%2BqU5Jgw%3D%3D&token=0751b216aaad6eb2457b2f2525895d3c1b08a045dff15168677420b38fe7afb1#page=21. NCERT Light Reflection and Refraction p136 https://www.ncert.nic.in/textbook/pdf/jesc109.pdf#page=3. Candidate pending independent review."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-g19",
+    "chapterId": "ga-culture",
+    "topicId": "intangible-heritage",
+    "objective": "Recognise yoga as UNESCO representative intangible heritage in 2016",
+    "difficulty": "medium",
+    "text": "Which Indian tradition, emphasising disciplined physical and mental practices, was inscribed by UNESCO on its Representative List of Intangible Cultural Heritage in 2016?",
+    "options": [
+      "Hampi's stone monuments",
+      "Kaziranga's rhino habitat",
+      "Konark's stone temple",
+      "Yoga"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Hampi is a group of physical monuments on the World Heritage List.\n\nB. Incorrect. Kaziranga is a natural World Heritage property, not a living cultural practice.\n\nC. Incorrect. Konark is a built World Heritage monument, not an intangible tradition.\n\nD. Correct. Yoga was inscribed in 2016 and represents a living tradition transmitted through practice and teaching.",
+    "optionRationales": [
+      "Hampi is a group of physical monuments on the World Heritage List.",
+      "Kaziranga is a natural World Heritage property, not a living cultural practice.",
+      "Konark is a built World Heritage monument, not an intangible tradition.",
+      "Yoga was inscribed in 2016 and represents a living tradition transmitted through practice and teaching."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL mock-exclusive practice (not PYQ). Official SSC CHSL 2026 notice 7 Sep 2026, §13.10 pp21–22 https://sscsr.gov.in/indexes/pdf_view?file=mNYzo7wmWcID%2BSzXsgj%2BrKB9tL3VouHG75dzxKKWI4CJwE2sg%2BlLWoMxifPJDeOoNK7kQiBsuzEe6TDK9xdQFcUCUZKzElszPL8Fx3ljINWVTXnpywkIckqD6DevjXUlyixONHy5cIq%2F3Tm%2BqU5Jgw%3D%3D&token=0751b216aaad6eb2457b2f2525895d3c1b08a045dff15168677420b38fe7afb1#page=21. UNESCO Yoga inscription decision https://ich.unesco.org/en/decisions/11.COM/10.B.17. Candidate pending independent review."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-g20",
+    "chapterId": "ga-history",
+    "topicId": "modern-india",
+    "objective": "Associate Bardoli Satyagraha with land revenue resistance",
+    "difficulty": "medium",
+    "text": "The 1928 Bardoli Satyagraha in Gujarat centred on resistance to what kind of colonial demand?",
+    "options": [
+      "Salt monopoly",
+      "Restrictions on the vernacular press",
+      "Land revenue",
+      "Compulsory overseas military service"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The salt monopoly was challenged especially during the 1930 Dandi movement, not Bardoli's main grievance.\n\nB. Incorrect. The colonial press restrictions were a different political issue.\n\nC. Correct. Bardoli's campaign involved peasants refusing to pay enhanced land revenue, a form of non-tax protest.\n\nD. Incorrect. Compulsory service overseas was not the focus of the Bardoli movement.",
+    "optionRationales": [
+      "The salt monopoly was challenged especially during the 1930 Dandi movement, not Bardoli's main grievance.",
+      "The colonial press restrictions were a different political issue.",
+      "Bardoli's campaign involved peasants refusing to pay enhanced land revenue, a form of non-tax protest.",
+      "Compulsory service overseas was not the focus of the Bardoli movement."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL mock-exclusive practice (not PYQ). Official SSC CHSL 2026 notice 7 Sep 2026, §13.10 pp21–22 https://sscsr.gov.in/indexes/pdf_view?file=mNYzo7wmWcID%2BSzXsgj%2BrKB9tL3VouHG75dzxKKWI4CJwE2sg%2BlLWoMxifPJDeOoNK7kQiBsuzEe6TDK9xdQFcUCUZKzElszPL8Fx3ljINWVTXnpywkIckqD6DevjXUlyixONHy5cIq%2F3Tm%2BqU5Jgw%3D%3D&token=0751b216aaad6eb2457b2f2525895d3c1b08a045dff15168677420b38fe7afb1#page=21. NCERT Social Change and Development in India p118 https://ncert.nic.in/textbook/pdf/lesy208.pdf#page=10. Candidate pending independent review."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-g21",
+    "chapterId": "ga-polity",
+    "topicId": "constitutional-offices",
+    "objective": "Apply Article67(b) removal of Vice President with effective majority and Lok Sabha agreement",
+    "difficulty": "difficult",
+    "text": "Rajya Sabha has 230 sitting members after vacancies. A motion to remove the Vice-President is proposed after the required notice. If 190 members vote, what minimum number of Rajya Sabha affirmative votes is necessary before the motion can be agreed to by Lok Sabha?",
+    "options": [
+      "96",
+      "116",
+      "154",
+      "190"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 96 is a majority of the 190 present and voting. Article 67(b) instead requires a majority of all the then members of Rajya Sabha.\n\nB. Correct. All current members number 230. More than half is 230/2+1=116. The motion must also be agreed to by Lok Sabha, after at least 14 days of notice before the motion is moved.\n\nC. Incorrect. 154 is approximately two-thirds of all 230, but this provision specifies a majority of all then members, not a two-thirds majority.\n\nD. Incorrect. 190 would require unanimous support of the voting members. That is not the constitutional threshold.",
+    "optionRationales": [
+      "96 is a majority of the 190 present and voting. Article 67(b) instead requires a majority of all the then members of Rajya Sabha.",
+      "All current members number 230. More than half is 230/2+1=116. The motion must also be agreed to by Lok Sabha, after at least 14 days of notice before the motion is moved.",
+      "154 is approximately two-thirds of all 230, but this provision specifies a majority of all then members, not a two-thirds majority.",
+      "190 would require unanimous support of the voting members. That is not the constitutional threshold."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL mock-exclusive practice (not PYQ). Official SSC CHSL 2026 notice 7 Sep 2026, §13.10 pp21–22 https://sscsr.gov.in/indexes/pdf_view?file=mNYzo7wmWcID%2BSzXsgj%2BrKB9tL3VouHG75dzxKKWI4CJwE2sg%2BlLWoMxifPJDeOoNK7kQiBsuzEe6TDK9xdQFcUCUZKzElszPL8Fx3ljINWVTXnpywkIckqD6DevjXUlyixONHy5cIq%2F3Tm%2BqU5Jgw%3D%3D&token=0751b216aaad6eb2457b2f2525895d3c1b08a045dff15168677420b38fe7afb1#page=21. Legislative Department Constitution Article 67(b) https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf. Candidate pending independent review."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-g22",
+    "chapterId": "ga-science",
+    "topicId": "measurement",
+    "objective": "Calculate irregular object density with displacement and SI conversion",
+    "difficulty": "difficult",
+    "text": "A fully submerged, non-porous metal sample has mass 156 g. A measuring cylinder reads 40 mL before immersion and 60 mL afterwards. What is the object's density in kg/m³?",
+    "options": [
+      "7,800",
+      "7.8",
+      "780",
+      "2,600"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Volume displaced=60−40=20 mL=20 cm³. Density=156/20=7.8 g/cm³. Since 1 g/cm³=1,000 kg/m³, density=7.8×1,000=7,800 kg/m³.\n\nB. Incorrect. 7.8 is the value in g/cm³, before conversion to SI units.\n\nC. Incorrect. 780 uses an incorrect factor of 100 instead of 1,000.\n\nD. Incorrect. 2,600 results from treating the final reading 60 mL as the object's volume instead of measuring displacement.",
+    "optionRationales": [
+      "Volume displaced=60−40=20 mL=20 cm³. Density=156/20=7.8 g/cm³. Since 1 g/cm³=1,000 kg/m³, density=7.8×1,000=7,800 kg/m³.",
+      "7.8 is the value in g/cm³, before conversion to SI units.",
+      "780 uses an incorrect factor of 100 instead of 1,000.",
+      "2,600 results from treating the final reading 60 mL as the object's volume instead of measuring displacement."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL mock-exclusive practice (not PYQ). Official SSC CHSL 2026 notice 7 Sep 2026, §13.10 pp21–22 https://sscsr.gov.in/indexes/pdf_view?file=mNYzo7wmWcID%2BSzXsgj%2BrKB9tL3VouHG75dzxKKWI4CJwE2sg%2BlLWoMxifPJDeOoNK7kQiBsuzEe6TDK9xdQFcUCUZKzElszPL8Fx3ljINWVTXnpywkIckqD6DevjXUlyixONHy5cIq%2F3Tm%2BqU5Jgw%3D%3D&token=0751b216aaad6eb2457b2f2525895d3c1b08a045dff15168677420b38fe7afb1#page=21. NCERT Curiosity grade 8 pp141,146 https://www.ncert.nic.in/textbook/pdf/hecu109.pdf#page=8 ; https://www.ncert.nic.in/textbook/pdf/hecu109.pdf#page=13. Candidate pending independent review."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-g23",
+    "chapterId": "ga-science",
+    "topicId": "chemical-reactions",
+    "objective": "Infer order of metal reactivity from pairwise displacement observations",
+    "difficulty": "difficult",
+    "text": "Three unfamiliar metals P, Q and R form soluble salts. P displaces Q from its salt solution; R displaces P; Q cannot displace R. Which order is correct, from most reactive to least reactive?",
+    "options": [
+      "P > R > Q",
+      "Q > R > P",
+      "Q > P > R",
+      "R > P > Q"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. R displaced P, proving R is more reactive than P, so P cannot be ranked above R.\n\nB. Incorrect. Q cannot displace R, and P displaces Q. Q cannot be the most reactive.\n\nC. Incorrect. Both P and R are more reactive than Q, so this order reverses the observations.\n\nD. Correct. Displacement by a metal shows it is more reactive than the metal in the salt. P>Q and R>P imply R>P>Q; Q's inability to displace R is consistent.",
+    "optionRationales": [
+      "R displaced P, proving R is more reactive than P, so P cannot be ranked above R.",
+      "Q cannot displace R, and P displaces Q. Q cannot be the most reactive.",
+      "Both P and R are more reactive than Q, so this order reverses the observations.",
+      "Displacement by a metal shows it is more reactive than the metal in the salt. P>Q and R>P imply R>P>Q; Q's inability to displace R is consistent."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL mock-exclusive practice (not PYQ). Official SSC CHSL 2026 notice 7 Sep 2026, §13.10 pp21–22 https://sscsr.gov.in/indexes/pdf_view?file=mNYzo7wmWcID%2BSzXsgj%2BrKB9tL3VouHG75dzxKKWI4CJwE2sg%2BlLWoMxifPJDeOoNK7kQiBsuzEe6TDK9xdQFcUCUZKzElszPL8Fx3ljINWVTXnpywkIckqD6DevjXUlyixONHy5cIq%2F3Tm%2BqU5Jgw%3D%3D&token=0751b216aaad6eb2457b2f2525895d3c1b08a045dff15168677420b38fe7afb1#page=21. NCERT Science Laboratory Manual class X experiment 11 p51 https://www.ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classX/science/jelm102.pdf#page=39. Candidate pending independent review."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-g24",
+    "chapterId": "ga-economy",
+    "topicId": "production-costs",
+    "objective": "Compute output from total fixed and average variable cost identities",
+    "difficulty": "difficult",
+    "text": "A factory's total cost is Rs 6,600, total fixed cost Rs 1,200 and average variable cost Rs 45 per unit. How many units were produced?",
+    "options": [
+      "146.67",
+      "26.67",
+      "120",
+      "150"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Dividing total cost by variable cost per unit incorrectly includes fixed cost; 6,600/45 is not the output.\n\nB. Incorrect. 1,200/45 divides fixed cost by average variable cost, unrelated to actual output.\n\nC. Correct. Total variable cost=6,600−1,200=5,400. AVC=TVC/output, so output=TVC/AVC=5,400/45=120 units. Check: 120×45+1,200=6,600.\n\nD. Incorrect. 150 units would generate variable cost 150×45=6,750, exceeding the total cost even before fixed costs.",
+    "optionRationales": [
+      "Dividing total cost by variable cost per unit incorrectly includes fixed cost; 6,600/45 is not the output.",
+      "1,200/45 divides fixed cost by average variable cost, unrelated to actual output.",
+      "Total variable cost=6,600−1,200=5,400. AVC=TVC/output, so output=TVC/AVC=5,400/45=120 units. Check: 120×45+1,200=6,600.",
+      "150 units would generate variable cost 150×45=6,750, exceeding the total cost even before fixed costs."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL mock-exclusive practice (not PYQ). Official SSC CHSL 2026 notice 7 Sep 2026, §13.10 pp21–22 https://sscsr.gov.in/indexes/pdf_view?file=mNYzo7wmWcID%2BSzXsgj%2BrKB9tL3VouHG75dzxKKWI4CJwE2sg%2BlLWoMxifPJDeOoNK7kQiBsuzEe6TDK9xdQFcUCUZKzElszPL8Fx3ljINWVTXnpywkIckqD6DevjXUlyixONHy5cIq%2F3Tm%2BqU5Jgw%3D%3D&token=0751b216aaad6eb2457b2f2525895d3c1b08a045dff15168677420b38fe7afb1#page=21. NCERT Production and Costs p44 eq3.6 and eq3.8 https://ncert.nic.in/textbook/pdf/leec203.pdf#page=9. Candidate pending independent review."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  },
+  {
+    "id": "ssc:chsl-t1-m01-g25",
+    "chapterId": "ga-history",
+    "topicId": "modern-india",
+    "objective": "Recognise Tebhaga sharecropper demand of two-thirds produce",
+    "difficulty": "difficult",
+    "text": "In the 1946–47 Tebhaga movement, sharecroppers in Bengal sought a larger proportion of their produce. What change was demanded?",
+    "options": [
+      "A shift from two-thirds to one-half of the produce for cultivators",
+      "A shift from one-half to two-thirds of the produce for cultivators",
+      "A fixed cash salary replacing all produce shares",
+      "A separate electorate for agricultural workers"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The movement sought to increase the share retained by cultivators, not reduce it.\n\nB. Correct. Sharecroppers demanded two-thirds of the harvest instead of the customary one-half, hence the name Tebhaga.\n\nC. Incorrect. The demand concerned the fraction of produce shared, not conversion to a fixed wage.\n\nD. Incorrect. It concerned agrarian economic rights and harvest shares, not electoral representation.",
+    "optionRationales": [
+      "The movement sought to increase the share retained by cultivators, not reduce it.",
+      "Sharecroppers demanded two-thirds of the harvest instead of the customary one-half, hence the name Tebhaga.",
+      "The demand concerned the fraction of produce shared, not conversion to a fixed wage.",
+      "It concerned agrarian economic rights and harvest shares, not electoral representation."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CHSL mock-exclusive practice (not PYQ). Official SSC CHSL 2026 notice 7 Sep 2026, §13.10 pp21–22 https://sscsr.gov.in/indexes/pdf_view?file=mNYzo7wmWcID%2BSzXsgj%2BrKB9tL3VouHG75dzxKKWI4CJwE2sg%2BlLWoMxifPJDeOoNK7kQiBsuzEe6TDK9xdQFcUCUZKzElszPL8Fx3ljINWVTXnpywkIckqD6DevjXUlyixONHy5cIq%2F3Tm%2BqU5Jgw%3D%3D&token=0751b216aaad6eb2457b2f2525895d3c1b08a045dff15168677420b38fe7afb1#page=21. NCERT Social Change and Development in India p118 https://ncert.nic.in/textbook/pdf/lesy208.pdf#page=10. Candidate pending independent review."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-01"
+  }
+]

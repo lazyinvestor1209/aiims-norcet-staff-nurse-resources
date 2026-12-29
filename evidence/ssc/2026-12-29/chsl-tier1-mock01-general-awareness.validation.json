@@ -1,0 +1,45 @@
+{
+  "count": 25,
+  "keys": [
+    6,
+    6,
+    6,
+    7
+  ],
+  "difficulty": [
+    10,
+    10,
+    5
+  ],
+  "base": 840,
+  "exact": [],
+  "same": [],
+  "reviewedFalse": true,
+  "optionRationales": 100,
+  "schema": true,
+  "proposedNewChapterTopicIds": [
+    "ga-static|international-observances",
+    "ga-geography|natural-heritage",
+    "ga-science|chemistry",
+    "ga-geography|soils",
+    "ga-science|mechanics",
+    "ga-economy|production-costs",
+    "ga-science|optics",
+    "ga-culture|intangible-heritage",
+    "ga-science|measurement"
+  ],
+  "affectedRows": 11,
+  "status": "PENDING INDEPENDENT REVIEW",
+  "authorReview": "Original objectives manually compared to all 840 baseline question objectives (720 prior, exact GA20 and exact M06 100). No repeated learning objectives; Article67(b) removal distinct from prior Vice President election and President impeachment. Mahalwari village assessment distinct from Ryotwari direct assessment. New mechanics and chemistry objectives distinct from earlier safety fuse/neutralisation. Independent review required. Other CHSL section candidates not yet staged; compare at assembly.",
+  "numericCheck": {
+    "g15": "F/(A/3)=3F/A",
+    "g17": "(1865−1800)/(21−20)=65",
+    "g21": "floor(230/2)+1=116",
+    "g22": "156/(60−40)×1000=7800",
+    "g23": "R>P and P>Q => R>P>Q",
+    "g24": "(6600−1200)/45=120"
+  },
+  "profile": "CHSL 2026 Tier I: 100Q, four sections with 25 each, 15 minutes per section +2/−0.5/0. 10E10M5D is an editorial quota, not measured official shift distribution.",
+  "priorM06Commit": "51bc285fda0281254cd364caafade029b60581fa",
+  "priorGA20Commit": "6d4e8e93235fdfc1b7cf67fb5723ac8bb2492389"
+}
