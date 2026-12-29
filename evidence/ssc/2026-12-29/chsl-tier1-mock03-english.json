@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m03-e01",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify gregarious as enjoying the company of other people",
+    "difficulty": "easy",
+    "text": "Mina is gregarious: she enjoys joining groups and chatting with new people. What does gregarious mean here?",
+    "options": [
+      "Shy",
+      "Forgetful",
+      "Sociable",
+      "Silent"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "A shy person may feel uncomfortable around unfamiliar people. Mina enjoys meeting them.",
+      "Forgetful means often failing to remember things. The sentence describes social behaviour, not memory.",
+      "Gregarious describes a person who enjoys being with others. Mina actively joins groups and talks to new people, so sociable is the closest meaning.",
+      "Silent means not speaking. Mina enjoys chatting, which is different."
+    ],
+    "rationale": "A. Incorrect. A shy person may feel uncomfortable around unfamiliar people. Mina enjoys meeting them.\n\nB. Incorrect. Forgetful means often failing to remember things. The sentence describes social behaviour, not memory.\n\nC. Correct. Gregarious describes a person who enjoys being with others. Mina actively joins groups and talks to new people, so sociable is the closest meaning.\n\nD. Incorrect. Silent means not speaking. Mina enjoys chatting, which is different.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-e02",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Recognise friendly as the opposite of hostile behaviour",
+    "difficulty": "easy",
+    "text": "Choose the opposite of hostile in the phrase 'a hostile reception'.",
+    "options": [
+      "Aggressive",
+      "Friendly",
+      "Unwelcoming",
+      "Angry"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Aggressive describes threatening or forceful behaviour, which is close to hostile rather than its opposite.",
+      "Hostile means unfriendly, opposed or aggressive. A friendly reception welcomes the person instead of showing opposition.",
+      "Unwelcoming means not making someone feel welcome. It is similar to hostile.",
+      "Angry describes strong displeasure and can be associated with hostility; it is not its opposite."
+    ],
+    "rationale": "A. Incorrect. Aggressive describes threatening or forceful behaviour, which is close to hostile rather than its opposite.\n\nB. Correct. Hostile means unfriendly, opposed or aggressive. A friendly reception welcomes the person instead of showing opposition.\n\nC. Incorrect. Unwelcoming means not making someone feel welcome. It is similar to hostile.\n\nD. Incorrect. Angry describes strong displeasure and can be associated with hostility; it is not its opposite.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-e03",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Recognise standard spelling of conscience",
+    "difficulty": "easy",
+    "text": "Which word is correctly spelled?",
+    "options": [
+      "Consciense",
+      "Concience",
+      "Consience",
+      "Conscience"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The ending should be 'ence', not 'ense'. This changes the second c to an incorrect s.",
+      "This omits the s before the c in the middle. The correct sequence is 'nsci'.",
+      "This omits the c after s. The middle sequence is 'sci', so this spelling is incomplete.",
+      "Conscience, the inner sense of right and wrong, is spelled c-o-n-s-c-i-e-n-c-e. Notice the sequence 'sci' followed by 'ence'."
+    ],
+    "rationale": "A. Incorrect. The ending should be 'ence', not 'ense'. This changes the second c to an incorrect s.\n\nB. Incorrect. This omits the s before the c in the middle. The correct sequence is 'nsci'.\n\nC. Incorrect. This omits the c after s. The middle sequence is 'sci', so this spelling is incomplete.\n\nD. Correct. Conscience, the inner sense of right and wrong, is spelled c-o-n-s-c-i-e-n-c-e. Notice the sequence 'sci' followed by 'ence'.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-e04",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Interpret burn the midnight oil as working or studying late into the night",
+    "difficulty": "easy",
+    "text": "Leena had to burn the midnight oil to finish her project before the deadline. What does the idiom mean?",
+    "options": [
+      "Waste a useful resource",
+      "Start a fire",
+      "Work late into the night",
+      "Take a long break"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The phrase is not about wasting oil or money. It describes staying up late to work.",
+      "The oil is figurative. Nothing in the situation suggests that Leena starts an actual fire.",
+      "The idiom comes from the idea of using a lamp late at night. Here, Leena continues working well past her usual hours to finish the project.",
+      "A break would interrupt work, whereas burning the midnight oil means continuing the work late into the night."
+    ],
+    "rationale": "A. Incorrect. The phrase is not about wasting oil or money. It describes staying up late to work.\n\nB. Incorrect. The oil is figurative. Nothing in the situation suggests that Leena starts an actual fire.\n\nC. Correct. The idiom comes from the idea of using a lamp late at night. Here, Leena continues working well past her usual hours to finish the project.\n\nD. Incorrect. A break would interrupt work, whereas burning the midnight oil means continuing the work late into the night.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-e05",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Identify an archivist as a person who manages and preserves archival records",
+    "difficulty": "easy",
+    "text": "A person whose profession is to organise and preserve historical records and documents is called an:",
+    "options": [
+      "Architect",
+      "Cartographer",
+      "Archivist",
+      "Editor"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "An architect designs buildings and related spaces, not archival records.",
+      "A cartographer makes or studies maps. The stated work concerns historical records in general.",
+      "An archivist looks after records such as letters, official papers and historical documents, organising and preserving them for future access.",
+      "An editor prepares or checks text for publication. Preserving and organising archival records is the job described here."
+    ],
+    "rationale": "A. Incorrect. An architect designs buildings and related spaces, not archival records.\n\nB. Incorrect. A cartographer makes or studies maps. The stated work concerns historical records in general.\n\nC. Correct. An archivist looks after records such as letters, official papers and historical documents, organising and preserving them for future access.\n\nD. Incorrect. An editor prepares or checks text for publication. Preserving and organising archival records is the job described here.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-e06",
+    "chapterId": "english-vocabulary",
+    "topicId": "phrasal-verbs",
+    "objective": "Interpret look into as investigate a reported problem",
+    "difficulty": "easy",
+    "text": "The manager promised to look into the complaint. What does look into mean here?",
+    "options": [
+      "Ignore",
+      "Investigate",
+      "Withdraw",
+      "Announce"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "To ignore a complaint is to pay no attention to it; that is the opposite of investigating.",
+      "Look into means examine a matter to discover what happened or determine whether a problem exists. The manager intends to investigate the complaint.",
+      "To withdraw a complaint is to take it back. The manager is examining it, not removing it.",
+      "Announcing something means making it known publicly. Looking into it involves trying to understand or verify it."
+    ],
+    "rationale": "A. Incorrect. To ignore a complaint is to pay no attention to it; that is the opposite of investigating.\n\nB. Correct. Look into means examine a matter to discover what happened or determine whether a problem exists. The manager intends to investigate the complaint.\n\nC. Incorrect. To withdraw a complaint is to take it back. The manager is examining it, not removing it.\n\nD. Incorrect. Announcing something means making it known publicly. Looking into it involves trying to understand or verify it.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-e07",
+    "chapterId": "english-grammar",
+    "topicId": "noun-plurals",
+    "objective": "Recognise oxen as the irregular plural of ox",
+    "difficulty": "easy",
+    "text": "Choose the correct plural form of ox.",
+    "options": [
+      "Oxes",
+      "Ox",
+      "Oxen",
+      "Oxens"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Adding es is a common plural rule, but ox is an exception. Its usual plural is oxen.",
+      "Ox is the singular form. More than one is referred to as oxen.",
+      "Ox has the irregular plural oxen. Unlike most English nouns, it does not form the standard plural by simply adding s or es.",
+      "Oxen is already plural. Adding another s produces a nonstandard form."
+    ],
+    "rationale": "A. Incorrect. Adding es is a common plural rule, but ox is an exception. Its usual plural is oxen.\n\nB. Incorrect. Ox is the singular form. More than one is referred to as oxen.\n\nC. Correct. Ox has the irregular plural oxen. Unlike most English nouns, it does not form the standard plural by simply adding s or es.\n\nD. Incorrect. Oxen is already plural. Adding another s produces a nonstandard form.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-e08",
+    "chapterId": "english-grammar",
+    "topicId": "comparatives",
+    "objective": "Form the comparative of heavy by changing terminal consonant plus y to ier",
+    "difficulty": "easy",
+    "text": "This box weighs more than that one. Complete: This box is ___ than that one.",
+    "options": [
+      "heavier",
+      "heavyer",
+      "heaviest",
+      "heavies"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Heavy ends with a consonant followed by y. For the comparative, change y to i and add er: heavy becomes heavier. The word than introduces the comparison.",
+      "This adds er without changing y to i. The standard comparative spelling is heavier.",
+      "Heaviest is the superlative, used to describe the highest weight within a group. The sentence compares two boxes.",
+      "Heavies is not the comparative adjective. The required suffix is ier after changing the y."
+    ],
+    "rationale": "A. Correct. Heavy ends with a consonant followed by y. For the comparative, change y to i and add er: heavy becomes heavier. The word than introduces the comparison.\n\nB. Incorrect. This adds er without changing y to i. The standard comparative spelling is heavier.\n\nC. Incorrect. Heaviest is the superlative, used to describe the highest weight within a group. The sentence compares two boxes.\n\nD. Incorrect. Heavies is not the comparative adjective. The required suffix is ier after changing the y.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-e09",
+    "chapterId": "english-grammar",
+    "topicId": "prepositions",
+    "objective": "Use arrive at before a specific small destination such as a station",
+    "difficulty": "easy",
+    "text": "Their train arrived ___ the station at six in the morning.",
+    "options": [
+      "to",
+      "on",
+      "at",
+      "in"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Although go to the station is correct, arrive normally takes at or in, not to.",
+      "On usually indicates contact with a surface or a time such as a day. A station is the destination, so at is appropriate.",
+      "Arrive at is used for a particular point or place, such as a station. Arrived at the station is the usual standard expression.",
+      "Arrive in is generally used for a larger area, such as a city or country. Here the station is the specific point of arrival."
+    ],
+    "rationale": "A. Incorrect. Although go to the station is correct, arrive normally takes at or in, not to.\n\nB. Incorrect. On usually indicates contact with a surface or a time such as a day. A station is the destination, so at is appropriate.\n\nC. Correct. Arrive at is used for a particular point or place, such as a station. Arrived at the station is the usual standard expression.\n\nD. Incorrect. Arrive in is generally used for a larger area, such as a city or country. Here the station is the specific point of arrival.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-e10",
+    "chapterId": "english-grammar",
+    "topicId": "parts-of-speech",
+    "objective": "Identify an abstract noun naming a quality rather than a physical object",
+    "difficulty": "easy",
+    "text": "Which of these words is an abstract noun?",
+    "options": [
+      "Chair",
+      "Bottle",
+      "Pebble",
+      "Courage"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "A chair is a physical object used for sitting. It is a concrete noun.",
+      "A bottle is a physical container. It is a concrete noun.",
+      "A pebble is a small stone that can be seen and touched, so it is concrete rather than abstract.",
+      "Courage names a quality, the ability to face difficulty or danger. It is an idea or characteristic rather than a physical object that can be touched."
+    ],
+    "rationale": "A. Incorrect. A chair is a physical object used for sitting. It is a concrete noun.\n\nB. Incorrect. A bottle is a physical container. It is a concrete noun.\n\nC. Incorrect. A pebble is a small stone that can be seen and touched, so it is concrete rather than abstract.\n\nD. Correct. Courage names a quality, the ability to face difficulty or danger. It is an idea or characteristic rather than a physical object that can be touched.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-e11",
+    "chapterId": "english-grammar",
+    "topicId": "voice",
+    "objective": "Convert active simple future to passive simple future with will be and past participle",
+    "difficulty": "medium",
+    "text": "Change to passive voice: 'The museum will display the painting next month.'",
+    "options": [
+      "The painting will be displayed by the museum next month.",
+      "The painting will display the museum next month.",
+      "The painting is displayed by the museum next month.",
+      "The painting will be displaying by the museum next month."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The object, the painting, becomes the subject. Keep the future auxiliary will, add be, and use the past participle displayed. The original subject can follow by.",
+      "This keeps an active verb and incorrectly makes the painting perform the action.",
+      "Is displayed forms a simple present passive. It does not retain the explicit will of the original future sentence.",
+      "Will be displaying is a future continuous active verb form. The simple future passive needs will be displayed."
+    ],
+    "rationale": "A. Correct. The object, the painting, becomes the subject. Keep the future auxiliary will, add be, and use the past participle displayed. The original subject can follow by.\n\nB. Incorrect. This keeps an active verb and incorrectly makes the painting perform the action.\n\nC. Incorrect. Is displayed forms a simple present passive. It does not retain the explicit will of the original future sentence.\n\nD. Incorrect. Will be displaying is a future continuous active verb form. The simple future passive needs will be displayed.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-e12",
+    "chapterId": "english-grammar",
+    "topicId": "reported-speech",
+    "objective": "Report a direct past wh-question with subject-verb order and backshift from did to past perfect",
+    "difficulty": "medium",
+    "text": "The officer asked me, 'Where did you keep the key?' Choose the correct reported-speech version using conventional backshift.",
+    "options": [
+      "The officer asked me where had I kept the key.",
+      "The officer asked me where I had kept the key.",
+      "The officer asked me where did I keep the key.",
+      "The officer asked me whether I had kept the key."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The auxiliary had appears before the subject I, which is question order. A reported wh-question uses statement order.",
+      "The question word where stays. In reported speech, use statement order, I had kept, rather than question order. With asked in the past, the direct simple past did keep conventionally backshifts to past perfect had kept; you becomes I.",
+      "This retains the direct question's did and inversion instead of using statement order with backshift.",
+      "Whether introduces a yes-or-no question. The original asks for a location using where; changing it to whether loses that information."
+    ],
+    "rationale": "A. Incorrect. The auxiliary had appears before the subject I, which is question order. A reported wh-question uses statement order.\n\nB. Correct. The question word where stays. In reported speech, use statement order, I had kept, rather than question order. With asked in the past, the direct simple past did keep conventionally backshifts to past perfect had kept; you becomes I.\n\nC. Incorrect. This retains the direct question's did and inversion instead of using statement order with backshift.\n\nD. Incorrect. Whether introduces a yes-or-no question. The original asks for a location using where; changing it to whether loses that information.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-e13",
+    "chapterId": "english-grammar",
+    "topicId": "verb-patterns",
+    "objective": "Use an -ing form after be worth when describing an activity that deserves effort",
+    "difficulty": "medium",
+    "text": "Choose the correct sentence.",
+    "options": [
+      "The old bridge is worth visiting.",
+      "The old bridge is worth to visit.",
+      "The old bridge is worth visit.",
+      "The old bridge is worth visited."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "When an action deserves time or effort, use be worth followed by the -ing form. Visiting is the correct form in 'worth visiting'.",
+      "Worth is not normally followed by a to-infinitive in this construction. Use worth visiting.",
+      "The bare verb visit cannot directly follow worth to express the activity in this sentence.",
+      "Visited is the past participle. The construction calls for the -ing form visiting, even though the bridge receives the visit."
+    ],
+    "rationale": "A. Correct. When an action deserves time or effort, use be worth followed by the -ing form. Visiting is the correct form in 'worth visiting'.\n\nB. Incorrect. Worth is not normally followed by a to-infinitive in this construction. Use worth visiting.\n\nC. Incorrect. The bare verb visit cannot directly follow worth to express the activity in this sentence.\n\nD. Incorrect. Visited is the past participle. The construction calls for the -ing form visiting, even though the bridge receives the visit.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-e14",
+    "chapterId": "english-grammar",
+    "topicId": "modal-verbs",
+    "objective": "Interpret could have plus past participle as an unrealised past possibility in an explicit context",
+    "difficulty": "medium",
+    "text": "I could have caught the earlier bus, but I chose to wait for my friend. What does could have caught express here?",
+    "options": [
+      "An obligation that had to be obeyed",
+      "A possibility in the past that was not taken",
+      "A definite completed past action",
+      "A plan to catch a bus in the future"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "An obligation might be expressed by had to or should have, depending on context. Could have does not state a requirement here.",
+      "Could have plus a past participle can express a past possibility. The words 'but I chose to wait' make clear that the speaker had the chance to catch the bus but did not do so.",
+      "The sentence explicitly says the speaker chose to wait instead. The earlier bus was not caught.",
+      "The speaker describes a past choice, using could have caught. The phrase is not a future plan."
+    ],
+    "rationale": "A. Incorrect. An obligation might be expressed by had to or should have, depending on context. Could have does not state a requirement here.\n\nB. Correct. Could have plus a past participle can express a past possibility. The words 'but I chose to wait' make clear that the speaker had the chance to catch the bus but did not do so.\n\nC. Incorrect. The sentence explicitly says the speaker chose to wait instead. The earlier bus was not caught.\n\nD. Incorrect. The speaker describes a past choice, using could have caught. The phrase is not a future plan.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-e15",
+    "chapterId": "english-grammar",
+    "topicId": "conjunctions",
+    "objective": "Use either with or to connect mutually alternative choices",
+    "difficulty": "medium",
+    "text": "Complete: 'You may either collect the certificate today ___ ask us to send it by post.'",
+    "options": [
+      "or",
+      "and",
+      "nor",
+      "but"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The correlative pair either...or presents alternatives. The two verb phrases collect the certificate and ask us to send it are the available choices.",
+      "And joins items that can go together. It does not complete the conventional either...or pair.",
+      "Nor belongs with neither when both alternatives are rejected. Here one of the alternatives may be chosen.",
+      "But introduces contrast. It is not the second part of the either...or construction."
+    ],
+    "rationale": "A. Correct. The correlative pair either...or presents alternatives. The two verb phrases collect the certificate and ask us to send it are the available choices.\n\nB. Incorrect. And joins items that can go together. It does not complete the conventional either...or pair.\n\nC. Incorrect. Nor belongs with neither when both alternatives are rejected. Here one of the alternatives may be chosen.\n\nD. Incorrect. But introduces contrast. It is not the second part of the either...or construction.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-e16",
+    "chapterId": "english-grammar",
+    "topicId": "punctuation",
+    "objective": "Use a comma after reporting verb and quotation marks around complete direct speech",
+    "difficulty": "medium",
+    "text": "Which sentence correctly presents the speaker's exact words using standard direct-speech punctuation?",
+    "options": [
+      "Ravi said “The gate is open”.",
+      "Ravi said, The gate is open.",
+      "Ravi said, “The gate is open,”",
+      "Ravi said, “The gate is open.”"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The reporting clause lacks the separating comma, and the complete quoted sentence's full stop is placed outside the closing quotation mark.",
+      "The comma is present, but quotation marks are missing. The question asks for punctuation that identifies the exact spoken words.",
+      "A complete stand-alone quoted statement should end with a full stop inside the closing quotation mark. The final comma is suitable only when the sentence continues with an attached reporting clause, which is absent here.",
+      "A comma separates the reporting clause Ravi said from the quoted speech. Quotation marks enclose the complete spoken sentence, which begins with a capital letter and ends with its full stop inside the quotation marks."
+    ],
+    "rationale": "A. Incorrect. The reporting clause lacks the separating comma, and the complete quoted sentence's full stop is placed outside the closing quotation mark.\n\nB. Incorrect. The comma is present, but quotation marks are missing. The question asks for punctuation that identifies the exact spoken words.\n\nC. Incorrect. A complete stand-alone quoted statement should end with a full stop inside the closing quotation mark. The final comma is suitable only when the sentence continues with an attached reporting clause, which is absent here.\n\nD. Correct. A comma separates the reporting clause Ravi said from the quoted speech. Quotation marks enclose the complete spoken sentence, which begins with a capital letter and ends with its full stop inside the quotation marks.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-e17",
+    "chapterId": "english-vocabulary",
+    "topicId": "confusable-words",
+    "objective": "Distinguish emigrate as leaving one's country from immigrate as entering another country to settle",
+    "difficulty": "medium",
+    "text": "Choose the best word: 'They decided to ___ from their home country and settle permanently abroad.'",
+    "options": [
+      "immigrate",
+      "commute",
+      "evacuate",
+      "emigrate"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Immigrate describes entering another country to settle. It is normally used with the destination rather than departure from one's home country.",
+      "Commute means travel regularly between home and work or study. It does not mean leaving a country permanently.",
+      "Evacuate means leave a dangerous place for safety. The sentence describes a decision to settle abroad, with no emergency or danger stated.",
+      "Emigrate means leave one's country to live in another. The phrase 'from their home country' describes departure, not arrival."
+    ],
+    "rationale": "A. Incorrect. Immigrate describes entering another country to settle. It is normally used with the destination rather than departure from one's home country.\n\nB. Incorrect. Commute means travel regularly between home and work or study. It does not mean leaving a country permanently.\n\nC. Incorrect. Evacuate means leave a dangerous place for safety. The sentence describes a decision to settle abroad, with no emergency or danger stated.\n\nD. Correct. Emigrate means leave one's country to live in another. The phrase 'from their home country' describes departure, not arrival.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-e18",
+    "chapterId": "english-grammar",
+    "topicId": "subject-verb-agreement",
+    "objective": "Keep main-subject agreement when as well as introduces a supplementary noun phrase",
+    "difficulty": "medium",
+    "text": "Complete: 'The librarian, as well as two volunteers, ___ responsible for checking the returned books.'",
+    "options": [
+      "are",
+      "is",
+      "am",
+      "were"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Are would agree with a plural subject such as the librarian and two volunteers. Here the phrase as well as is supplementary.",
+      "The main subject is the singular librarian. The phrase as well as two volunteers adds information but does not create a plural subject in this construction. The singular verb is agrees with librarian.",
+      "Am is used with the first-person singular pronoun I, not the singular noun librarian.",
+      "Were is plural past tense (or used in certain hypothetical constructions). The sentence is a normal statement about the singular librarian, so is is the correct offered verb."
+    ],
+    "rationale": "A. Incorrect. Are would agree with a plural subject such as the librarian and two volunteers. Here the phrase as well as is supplementary.\n\nB. Correct. The main subject is the singular librarian. The phrase as well as two volunteers adds information but does not create a plural subject in this construction. The singular verb is agrees with librarian.\n\nC. Incorrect. Am is used with the first-person singular pronoun I, not the singular noun librarian.\n\nD. Incorrect. Were is plural past tense (or used in certain hypothetical constructions). The sentence is a normal statement about the singular librarian, so is is the correct offered verb.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-e19",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Infer a training rotation's purpose from evidence that each participant must acquire both skills",
+    "difficulty": "medium",
+    "text": "Read the passage: 'A craft workshop once allowed participants to choose their favourite task each week. Experienced participants usually handled the cutting tools, while beginners packed the finished materials. The organiser now alternates the two tasks across groups. Each group receives guidance before using the tools. Everyone must demonstrate both skills before receiving a completion certificate.' Why did the organiser most likely introduce the rotation?",
+    "options": [
+      "To let every participant gain experience in both tasks",
+      "To stop beginners from learning how to cut materials",
+      "To remove the completion certificate",
+      "To let experienced participants choose only cutting"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The old system kept beginners mainly in packing while experienced participants did cutting. The new rotation and guidance expose each group to both tasks, which is necessary for the certificate.",
+      "The passage says each group receives guidance before using the tools. This gives beginners a chance to learn cutting rather than preventing it.",
+      "The certificate remains and requires a demonstration of both skills. The rotation supports that requirement.",
+      "The earlier system had this pattern. Alternating tasks replaces it so each group gains wider experience."
+    ],
+    "rationale": "A. Correct. The old system kept beginners mainly in packing while experienced participants did cutting. The new rotation and guidance expose each group to both tasks, which is necessary for the certificate.\n\nB. Incorrect. The passage says each group receives guidance before using the tools. This gives beginners a chance to learn cutting rather than preventing it.\n\nC. Incorrect. The certificate remains and requires a demonstration of both skills. The rotation supports that requirement.\n\nD. Incorrect. The earlier system had this pattern. Alternating tasks replaces it so each group gains wider experience.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-e20",
+    "chapterId": "english-comprehension",
+    "topicId": "sentence-order",
+    "objective": "Sequence an explanation by connecting a mistaken expectation, observed contradiction, investigation and conclusion",
+    "difficulty": "medium",
+    "text": "Arrange the four sentences into a coherent paragraph. P. The team expected the heavier cart to travel farther down the ramp. Q. Surprisingly, the two carts stopped at almost the same point. R. To explain that result, they inspected the wheels and discovered that the heavier cart had much more friction. S. This finding showed why mass alone had not determined the stopping distance.",
+    "options": [
+      "Q-S-P-R",
+      "P-Q-R-S",
+      "R-P-S-Q",
+      "P-R-S-Q"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Q opens with 'Surprisingly' before stating the expectation, and S refers to a finding that has not yet been described.",
+      "P introduces the expectation and both carts. Q contrasts that expectation with what happened. R explicitly says 'that result', referring to the observation in Q, and describes the investigation it prompted. S refers to the finding in R and concludes the explanation.",
+      "R starts with 'They' before introducing the team. S then concludes before the surprising observation Q appears.",
+      "R would refer to 'that result' before Q has given the observed result. S also concludes the explanation before Q describes the surprising outcome."
+    ],
+    "rationale": "A. Incorrect. Q opens with 'Surprisingly' before stating the expectation, and S refers to a finding that has not yet been described.\n\nB. Correct. P introduces the expectation and both carts. Q contrasts that expectation with what happened. R explicitly says 'that result', referring to the observation in Q, and describes the investigation it prompted. S refers to the finding in R and concludes the explanation.\n\nC. Incorrect. R starts with 'They' before introducing the team. S then concludes before the surprising observation Q appears.\n\nD. Incorrect. R would refer to 'that result' before Q has given the observed result. S also concludes the explanation before Q describes the surprising outcome.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-e21",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify equanimity as remaining calm and composed under pressure",
+    "difficulty": "difficult",
+    "text": "Despite repeated interruptions and a tight deadline, the supervisor dealt with the team with equanimity. What is the closest meaning of equanimity?",
+    "options": [
+      "Deliberate confusion",
+      "Sudden impatience",
+      "Unquestioning obedience",
+      "Mental calmness and composure"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Confusion means not understanding clearly. Equanimity is about remaining emotionally steady, not being confused.",
+      "Impatience involves becoming annoyed while waiting or dealing with delays. Equanimity suggests the opposite reaction.",
+      "Obedience means following orders. The passage describes how the supervisor deals with stress, not whether the supervisor obeys someone.",
+      "Equanimity means a calm and balanced state of mind, especially under pressure. The supervisor remains composed in a stressful situation."
+    ],
+    "rationale": "A. Incorrect. Confusion means not understanding clearly. Equanimity is about remaining emotionally steady, not being confused.\n\nB. Incorrect. Impatience involves becoming annoyed while waiting or dealing with delays. Equanimity suggests the opposite reaction.\n\nC. Incorrect. Obedience means following orders. The passage describes how the supervisor deals with stress, not whether the supervisor obeys someone.\n\nD. Correct. Equanimity means a calm and balanced state of mind, especially under pressure. The supervisor remains composed in a stressful situation.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-e22",
+    "chapterId": "english-grammar",
+    "topicId": "verb-forms",
+    "objective": "Identify the independent subject and earlier completed action in a perfect participial absolute clause",
+    "difficulty": "difficult",
+    "text": "Choose the sentence that preserves the meaning: 'The last bus having left, Rina decided to walk home.'",
+    "options": [
+      "Rina had left the last bus before deciding to walk home.",
+      "Before the last bus left, Rina decided to walk home.",
+      "The last bus decided to walk home after Rina left.",
+      "After the last bus had left, Rina decided to walk home."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This wrongly makes Rina the subject of left. The original says the bus departed, not that Rina left the bus.",
+      "This reverses the time order. Having left shows that the bus's departure was complete before her decision.",
+      "This swaps the subjects and produces an impossible literal meaning. Rina decides to walk; the bus leaves.",
+      "The opening absolute clause has its own subject, the last bus. Having left indicates a completed earlier action. Rina makes her decision afterwards, so the chosen sentence preserves both subjects and the sequence."
+    ],
+    "rationale": "A. Incorrect. This wrongly makes Rina the subject of left. The original says the bus departed, not that Rina left the bus.\n\nB. Incorrect. This reverses the time order. Having left shows that the bus's departure was complete before her decision.\n\nC. Incorrect. This swaps the subjects and produces an impossible literal meaning. Rina decides to walk; the bus leaves.\n\nD. Correct. The opening absolute clause has its own subject, the last bus. Having left indicates a completed earlier action. Rina makes her decision afterwards, so the chosen sentence preserves both subjects and the sequence.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-e23",
+    "chapterId": "english-grammar",
+    "topicId": "verb-forms",
+    "objective": "Use perfect passive infinitive after seem to express an earlier completed action received by the subject",
+    "difficulty": "difficult",
+    "text": "A clerk examines a file today and finds that a signature was added yesterday. Complete: 'The document appears ___ before the office closed yesterday.'",
+    "options": [
+      "to have signed",
+      "to have been signed",
+      "to be signing",
+      "having been signed"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This is a perfect active infinitive and makes the document itself perform the signing. A document receives the signature.",
+      "Appear here takes an infinitive. To show that the signing was already completed before the current observation, use the perfect infinitive to have. Because the document received the action, use the passive form been signed. Together: to have been signed.",
+      "This is a continuous active infinitive, suggesting an ongoing action performed by the document. The signing was already complete yesterday.",
+      "This is a perfect passive participle, but it does not supply the required to-infinitive after appears in this construction."
+    ],
+    "rationale": "A. Incorrect. This is a perfect active infinitive and makes the document itself perform the signing. A document receives the signature.\n\nB. Correct. Appear here takes an infinitive. To show that the signing was already completed before the current observation, use the perfect infinitive to have. Because the document received the action, use the passive form been signed. Together: to have been signed.\n\nC. Incorrect. This is a continuous active infinitive, suggesting an ongoing action performed by the document. The signing was already complete yesterday.\n\nD. Incorrect. This is a perfect passive participle, but it does not supply the required to-infinitive after appears in this construction.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-e24",
+    "chapterId": "english-comprehension",
+    "topicId": "interpretation",
+    "objective": "Infer the purpose of changing the order of information to encourage independent observation before interpretation",
+    "difficulty": "difficult",
+    "text": "Read the passage: 'In one gallery, every visitor used to read the written description of a painting before looking closely at it. During a trial, the gallery invited visitors to spend a minute observing first, then read the label. Many described details that previous visitors had not mentioned. The labels were retained; only their place in the viewing routine changed.' What does the trial most strongly suggest about the altered viewing routine?",
+    "options": [
+      "Observing first may help visitors notice details without being guided by the label",
+      "Written descriptions should be permanently removed from galleries",
+      "The paintings themselves became more detailed during the trial",
+      "Visitors could no longer learn the descriptions of the paintings"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The trial changes the order of observation and reading, not the information supplied. More visitors mention details after observing first, suggesting that early labels may guide which details they notice.",
+      "The passage explicitly says labels were retained. It provides no evidence for removing them.",
+      "The paintings did not change; only the viewing routine changed. The reported differences are in what visitors noticed.",
+      "Visitors still read the labels after observing. The trial delays the description rather than preventing access to it."
+    ],
+    "rationale": "A. Correct. The trial changes the order of observation and reading, not the information supplied. More visitors mention details after observing first, suggesting that early labels may guide which details they notice.\n\nB. Incorrect. The passage explicitly says labels were retained. It provides no evidence for removing them.\n\nC. Incorrect. The paintings did not change; only the viewing routine changed. The reported differences are in what visitors noticed.\n\nD. Incorrect. Visitors still read the labels after observing. The trial delays the description rather than preventing access to it.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-e25",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Use delineate to describe defining the boundaries and responsibilities of separate roles",
+    "difficulty": "difficult",
+    "text": "Choose the word that best completes the sentence: 'The agreement must ___ the responsibilities of each department so that no duty is assigned to both without a clear reason.'",
+    "options": [
+      "obscure",
+      "abolish",
+      "delineate",
+      "duplicate"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Obscure means make unclear or difficult to understand. That would worsen the confusion about responsibilities.",
+      "Abolish means formally put an end to something. The duties need to be assigned clearly, not eliminated.",
+      "Delineate means describe or mark out something clearly, especially its boundaries. The agreement needs to specify which responsibilities belong to each department to avoid unnecessary overlap.",
+      "Duplicate means make a copy or repeat something. The agreement is supposed to prevent needless repetition of duties, not create it."
+    ],
+    "rationale": "A. Incorrect. Obscure means make unclear or difficult to understand. That would worsen the confusion about responsibilities.\n\nB. Incorrect. Abolish means formally put an end to something. The duties need to be assigned clearly, not eliminated.\n\nC. Correct. Delineate means describe or mark out something clearly, especially its boundaries. The agreement needs to specify which responsibilities belong to each department to avoid unnecessary overlap.\n\nD. Incorrect. Duplicate means make a copy or repeat something. The agreement is supposed to prevent needless repetition of duties, not create it.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  }
+]
