@@ -12,10 +12,10 @@ from pathlib import Path
 import build
 from asset_fingerprints import fingerprint_assets
 
-PUBLIC_HOST = "https://www.justmockai.com"
+PUBLIC_HOST = "https://justmockai.com"
 # Existing public HTML ownership proof issued for the earlier pages.dev URL prefix.
 # Preserve this proof for the legacy property; it does not establish verification
-# for www.justmockai.com. No new verification token is assumed.
+# for justmockai.com. No new verification token is assumed.
 SEARCH_CONSOLE_TAG = '<meta name="google-site-verification" content="MGR2S4-n0xnEVecUZwgQdTa2IpsklqxaPng351V5Qoc" />'
 OLD_MARK = '<span>Nursing<span class="brand-accent">Study</span><small>H U B</small></span>'
 NEW_MARK = '<span>JustMock<span class="brand-accent">AI</span><small>NURSING</small></span>'

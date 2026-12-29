@@ -15,7 +15,7 @@ FONT=Path('/usr/share/fonts/truetype/artifacts/inter')
 NAVY='#162B42'; BRAND='#245EA7'; SKY='#E7F5FF'; SKY2='#C8E8FD'
 DEEP='#164F80'; WHITE='#FFFFFF'; INK=NAVY; MUTED='#465C73'; BORDER='#C8DEED'
 BLUE='#245EA7'; AQUA='#B9F4DF'; CHECK='#127B61'; DARK_LINE='#3B7199'
-IG='@sarkaripe.nursing'; DOMAIN='sarkaripe.pages.dev'; TG='t.me/sarkaripenursing'
+IG='@sarkaripe.nursing'; DOMAIN=nursing.DOMAIN; TG='t.me/sarkaripenursing'
 LOGO_SVG='''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title"><title id="title">SarkariPe</title><rect width="64" height="64" rx="15" fill="#245EA7"/><path fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" d="M31 43c-6-5-13-7-21-6V16c8-1 15 1 21 6v21Zm0 0c6-5 13-7 21-6v-9M31 22c5-4 10-6 16-6"/><path fill="none" stroke="#B9F4DF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="m40 25 5 5 10-12"/></svg>'''
 @lru_cache(maxsize=2)
 def font_path(bold):

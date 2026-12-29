@@ -1,8 +1,18 @@
 # JustMockAI canonical domain release gate
 
-Primary canonical URL: `https://www.justmockai.com`. The apex `https://justmockai.com`
+Primary canonical URL: `https://justmockai.com`. The former primary `https://www.justmockai.com`
 and earlier `https://sarkaripe.pages.dev` remain working public aliases; do not
 delete either or redirect learner sessions to a different origin.
+
+**Safe migration order:** deploy canonical annotations and apex-only sitemap first while
+preserving both aliases and active tests. At each old origin, learners can explicitly
+open `/study-backup.html`, finish or save timed attempts, export a private file, then
+open `https://justmockai.com/study-backup.html`, preview and import. The backup works
+without login or upload; receiving-browser conflicts are preserved. Do not activate a
+blanket www redirect while old-origin progress still needs access. A later separately
+owner-approved Cloudflare 301 may preserve path and query only after a migration grace
+period and a verified www-origin backup carve-out. Never redirect pages.dev or force
+transfer active exams. No DNS or redirect rules are implemented in this change.
 
 - Use [Google Search Central's canonical guidance](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls):
   prefer a consistent self-canonical on the primary and equivalent canonical

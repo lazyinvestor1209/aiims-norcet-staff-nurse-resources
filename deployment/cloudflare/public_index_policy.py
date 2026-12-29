@@ -1,4 +1,4 @@
-"""Fail-closed build guards for the public www primary and two retained aliases.
+"""Fail-closed build guards for the public apex primary and two retained aliases.
 
 Cloudflare Pages allows at most 100 _headers rules. Named placeholders match
 only one path segment (not '/'), unlike splats. The two generated chapter
@@ -12,8 +12,8 @@ from urllib.parse import urlsplit
 from xml.etree import ElementTree as ET
 from seo import Head
 
-PRIMARY_ORIGIN = "https://www.justmockai.com"
-PUBLIC_ORIGINS = (PRIMARY_ORIGIN, "https://justmockai.com", "https://sarkaripe.pages.dev")
+PRIMARY_ORIGIN = "https://justmockai.com"
+PUBLIC_ORIGINS = (PRIMARY_ORIGIN, "https://www.justmockai.com", "https://sarkaripe.pages.dev")
 TOP_LEVEL = (
     "/", "/exams", "/about", "/editorial", "/privacy", "/terms", "/contact",
     "/disclaimer", "/study-directory", "/norcet/mock-tests/", "/robots.txt",
@@ -136,7 +136,7 @@ def validate_public_index_policy(site):
     robots = (site / "robots.txt").read_text(encoding="utf-8")
     if [line.strip() for line in robots.splitlines() if line.lower().startswith("sitemap:")] != [
             "Sitemap: " + PRIMARY_ORIGIN + "/sitemap.xml"]:
-        raise ValueError("robots.txt must name only the www sitemap")
+        raise ValueError("robots.txt must name only the apex sitemap")
     not_found = Head()
     not_found.feed((site / "404.html").read_text(encoding="utf-8"))
     if "noindex" not in not_found.meta.get("robots", "").lower():

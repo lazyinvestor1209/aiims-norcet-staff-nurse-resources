@@ -12,7 +12,7 @@ from playwright.sync_api import sync_playwright
 from public_index_policy import PUBLIC_ORIGINS, public_rule, validate_public_index_policy
 
 ROOT = Path(__file__).resolve().parent / "public"
-ORIGIN = "https://www.justmockai.com"
+ORIGIN = "https://justmockai.com"
 
 
 class QuietHandler(SimpleHTTPRequestHandler):

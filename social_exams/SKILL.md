@@ -33,7 +33,7 @@ state or website. Preserve source IDs and existing confirmed ledger entries.
   templates. Missing/quota-limited/rejected Gemini or unsuitable draft uses the original
   reviewed bank, never Nursing's credentials. Live verify-gemini requires actual AI success.
 - 1,005 eligible original practice items across 16 observed topics are the initial bank, not the long-term limit. Renewable checked exercises generate new parameter combinations at runtime; factual/vocabulary revision is labelled, never counted as a fresh fact. Replenish authoritative source cards regularly for genuinely new GK and vocabulary facts. The five-year inventory simulation exercises 7,308 slots and 16,443 question slots with no API calls; this is not an uptime guarantee. Keep the randomized balanced subject rotation and honest provenance.
-- Approved slide 6 makes www.justmockai.com prominent, offers a daily study streak and
+- Approved slide 6 makes justmockai.com prominent, offers a daily study streak and
   advertises verified available free SSC MCQs, full mocks, daily practice, accuracy and practice
   history without hard-coded question counts. No unverified claims,
   fake counts or misleading links. Update wording only after verified feature launch.

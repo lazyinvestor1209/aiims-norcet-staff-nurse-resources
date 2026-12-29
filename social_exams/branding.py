@@ -13,7 +13,7 @@ import subprocess,tempfile
 import approved_template as t
 
 NAME="JustMockAI"
-DOMAIN="www.justmockai.com"
+DOMAIN="justmockai.com"
 LEGACY_ACCOUNT="sarkaripe.exams"
 RENAMED_ACCOUNT="justmockai.exams"
 EXACT_EXAMS_ID="17841476010893269"

@@ -13,7 +13,7 @@
   Cache-Control: no-cache
 
 # These three exact verified public hosts serve the same site. Their public
-# pages point to www.justmockai.com with canonical annotations. Preview hosts
+# pages point to justmockai.com with canonical annotations. Preview hosts
 # and all other paths keep the default noindex. Named chapter placeholders
 # match a single segment only; the build verifies the entire packaged native
 # chapter inventory. Missing chapter routes serve the noindex 404 page.

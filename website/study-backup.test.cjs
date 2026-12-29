@@ -1,7 +1,7 @@
 'use strict';
 const assert=require('node:assert/strict');
 const B=require('./study-backup.js'),S=require('./ssc-catalog.js');
-const sourceOrigin='https://sarkaripe.pages.dev',destOrigin='https://www.justmockai.com';
+const sourceOrigin='https://sarkaripe.pages.dev',destOrigin='https://justmockai.com';
 const day='2026-12-29',path='Chapters/Nursing-Foundations/MCQs/Bank.md',paper='Mock-Tests/Archived-Paper.md',now=1798502400000;
 const prefix='nursing-master-series-v1:',sscAttempts=S.storageKey,sscPractice=S.practiceKey;
 function store(entries={}){
@@ -44,6 +44,15 @@ assert.deepEqual(dest.dump(),empty);assert.equal(p.summary.add,Object.keys(keys)
 assert.equal(B.apply(p,dest),Object.keys(keys).length);assert.deepEqual(dest.dump(),keys);assert.deepEqual(src.dump(),before);
 assert.equal(S.historyStatus(dest).valid,3);assert.equal(B.plan(decoded,dest).changes.length,0);
 assert.equal(B.snapshot(dest,destOrigin,new Date(now)).origin,destOrigin);
+// The former www origin has independent browser data. Explicit transfer to apex
+// must be as lossless and idempotent as the retained pages.dev migration.
+const wwwOrigin='https://www.justmockai.com',wwwStore=store(keys),wwwBefore=wwwStore.dump();
+const wwwBackup=B.decode(J(B.snapshot(wwwStore,wwwOrigin,new Date(now)))),apexStore=store();
+assert.equal(wwwBackup.origin,wwwOrigin);
+assert.equal(B.apply(B.plan(wwwBackup,apexStore),apexStore),Object.keys(keys).length);
+assert.deepEqual(apexStore.dump(),keys);assert.deepEqual(wwwStore.dump(),wwwBefore);
+assert.equal(B.snapshot(apexStore,destOrigin,new Date(now)).origin,destOrigin);
+assert.equal(B.plan(wwwBackup,apexStore).changes.length,0);
 const changed={...complete,revision:99};
 const p2={...practice,answer:2,correct:false};
 const fresh=ssc('ssc-new-destination');

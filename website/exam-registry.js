@@ -51,7 +51,7 @@
  // canonical after resolving the route; never modify the HTTP preview protection.
  function applyRouteMetadata(selection,url){
   const d=global.document,head=d.head;if(!head)return;
-  const p=url.searchParams,origin='https://www.justmockai.com',privateViews=['progress','metrics','saved','resume'];
+  const p=url.searchParams,origin='https://justmockai.com',privateViews=['progress','metrics','saved','resume'];
   const pending=selection.id==='ssc'&&!family('ssc')?.available;
   const privateView=privateViews.includes(selection.view);
   let canonical=new URL(selection.id==='nursing'?'/':'/exams',origin);
