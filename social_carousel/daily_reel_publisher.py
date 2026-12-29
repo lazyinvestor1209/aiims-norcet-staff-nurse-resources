@@ -42,11 +42,9 @@ def eligible_facts(root,ledger,bank,allow_pair_slot=None):
     history=historical_stems(ledger,bank)
     reserved={normalized_stem(row["stem"]) for row in RESERVED_PYQ}
     history.update(reserved)
-    held=[entry for key,entry in ledger["slots"].items() if key!=allow_pair_slot]
+    if allow_pair_slot is not None: raise ValueError("Historical paired reservation override retired.")
+    held=list(ledger["slots"].values())
     held_ids={entry.get("paired_question_id") for entry in held}
-    if allow_pair_slot is None:
-        from paired_topics import future_pair_ids
-        held_ids.update(future_pair_ids(ledger))
     held_hashes={entry.get("paired_stem_hash") for entry in held}
     history.update(normalized_stem(entry["paired_stem_text"]) for entry in held if entry.get("paired_stem_text"))
     by_id={q.id:q for q in bank}
@@ -127,7 +125,7 @@ def verify_daily_preview(root,folder,ledger,bank,expected_id=None,allow_pair_slo
 class TemporaryDailyReelMedia:
     """Host only the approved current nominal Reel MP4 and cover."""
     def __init__(self,root,folder,slot):
-        if not re.fullmatch(r"reel-[0-9]{4}-[0-9]{2}-[0-9]{2}-(07|20|22)",slot):
+        if not re.fullmatch(r"reel-[0-9]{4}-[0-9]{2}-[0-9]{2}-(06|18|22)",slot):
             raise RuntimeError("Invalid daily Reel slot.")
         self.repo=root;self.ref="refs/heads/sarkaripe-social-media/"+slot
         if run_git(root,"ls-remote","--heads","origin",self.ref):
@@ -164,52 +162,6 @@ def reel_bootstrap_confirmed(ledger):
     return (test_confirmed(ledger) and prior.get("status")=="published"
             and prior.get("content_mode")=="reel_test" and prior.get("permalink_verified") is True
             and bool(prior.get("permalink")))
-
-CONCEPT_AUDIO="Original soft tonal piano/mallet focus instrumental; gentle spaced notes, no countdown ticks, sampled music, noise or rain"
-
-def paired_parent(ledger,day,bank):
-    key=day.isoformat()+"-06"
-    parent=ledger["slots"].get(key,{})
-    if (parent.get("status")!="published" or not re.fullmatch(r"https://(?:www\.)?instagram\.com/p/[A-Za-z0-9_-]+/?",parent.get("permalink",""))
-            or parent.get("permalink_verified") is not True
-            or parent.get("content_mode")!="concept" or not parent.get("concept_id")):
-        raise RuntimeError("07 Reel requires verified same-day 06 concept; no substitute.")
-    from paired_topics import PAIRS
-    q=next((q for q in bank if q.id==parent.get("paired_question_id")),None)
-    if (q is None or q.difficulty!="Easy" or q.id not in PAIRS.get(parent["concept_id"],())
-            or q.stem_hash!=parent.get("paired_stem_hash")
-            or normalized_stem(q.stem)!=normalized_stem(parent.get("paired_stem_text",""))):
-        raise RuntimeError("07 Reel paired source identity changed; no substitute.")
-    return key,parent,q
-
-def verify_concept_preview(folder,ledger,lesson,inventory,draft=None):
-    if lesson not in inventory:
-        raise RuntimeError("Concept Reel lesson not in reviewed inventory.")
-    used={entry.get(k) for entry in ledger["slots"].values() for k in
-          ("concept_id","image_concept_id","revision_id","concept_reel_id")}
-    if lesson["id"] in used: raise RuntimeError("Concept Reel teaching ID already reserved.")
-    e=json.loads((folder/"evidence.json").read_text(encoding="utf-8"))
-    if (e.get("content_mode")!="concept_reel" or e.get("concept_id")!=lesson["id"]
-            or e.get("topic")!=lesson["topic"] or e.get("subject")!=lesson["subject"]
-            or e.get("source")!=lesson["source"] or e.get("source_name")!=lesson["source_name"]
-            or not lesson["source"].startswith("https://") or e.get("duration_seconds")!=50
-            or e.get("teaching_cards")!=5 or e.get("teaching_seconds_each")!=9 or e.get("audio")!=CONCEPT_AUDIO):
-        raise RuntimeError("Concept Reel evidence/source/timing mismatch.")
-    from gemini_concept import bound_to_source
-    from concept_reel_preview import concept_caption
-    expected=lesson
-    if draft is not None:
-        if not bound_to_source(lesson,draft,"concept_reel") or e.get("draft_cards")!=json.loads(json.dumps(draft["cards"])):
-            raise RuntimeError("Concept Reel AI draft evidence/source binding failed.")
-        expected=draft
-    elif "draft_cards" in e:
-        raise RuntimeError("Unexpected concept AI draft evidence.")
-    caption=(folder/"caption.txt").read_text(encoding="utf-8").strip()
-    if (not caption or len(caption)>2200 or "@sarkaripe.nursing" not in caption
-            or "sarkaripe.pages.dev" not in caption or lesson["source"] not in caption
-            or caption!=concept_caption(expected).strip()):
-        raise RuntimeError("Concept Reel caption lacks reviewed source/brand.")
-    return caption,verify_daily_assets(folder,seconds=50),e
 
 def gemini_draft(anchor,ledger,bank,required=False):
     """Conservatively draft one eligible practice question; never change its key.
@@ -252,41 +204,23 @@ def gemini_draft(anchor,ledger,bank,required=False):
                   "source_stem_hash":anchor.stem_hash}
 
 def prepare_reel(root,folder,ledger,bank,day,hour,*,gemini=False,require_gemini=False):
-    if hour==22:
-        from concept_reel_preview import select_concept_reel,render_concept_reel,REEL_LESSONS,preflight_concept
-        from gemini_concept import render_or_fallback
-        lesson=select_concept_reel(root,ledger,day)
-        selected,_,origin=render_or_fallback(lesson,"concept_reel",preflight_concept,gemini=gemini,required=require_gemini)
-        draft=selected if origin["origin"]=="gemini-reviewed" else None
-        render_concept_reel(folder,root=root,ledger=ledger,day=day,lesson=lesson,draft=draft)
-        caption,hashes,evidence=verify_concept_preview(folder,ledger,lesson,REEL_LESSONS,draft=draft)
-        metadata={"content_mode":"concept_reel","concept_id":lesson["id"],"concept_reel_id":lesson["id"],
-                  "topic":lesson["topic"],"questions":[],"stems":[],"content_generation":origin,
-                  "evidence":[{"source":lesson["source_name"],"links":[lesson["source"]],"duration_seconds":50}]}
-        return [],caption,hashes,metadata
-    if hour not in (7,20): raise RuntimeError("Unknown Reel slot.")
+    if hour not in (6,18,22): raise RuntimeError("Unknown Reel slot.")
     from daily_reel_preview import select_daily_question,render_daily_reel
-    parent_key=None;parent=None
-    if hour==7:
-        parent_key,parent,selected=paired_parent(ledger,day,bank)
-    else:
-        selected=select_daily_question(root,ledger,day)
-    allowed={q.id:q for q in eligible_facts(root,ledger,bank,parent_key)}
+    selected=select_daily_question(root,ledger,day,hour=hour)
+    allowed={q.id:q for q in eligible_facts(root,ledger,bank)}
     if selected.difficulty!="Easy" or allowed.get(selected.id)!=selected:
         if not allowed: print("DAILY_REEL_RESERVE_LOW: 0 eligible reviewed facts; no publication.",flush=True)
-        raise RuntimeError("Selected Reel question is not explicitly Easy, unreviewed, used, or held for another morning.")
+        raise RuntimeError("Selected Reel question is not explicitly Easy, unreviewed, used, or held by a historical reservation.")
     draft,origin=gemini_draft(selected,ledger,bank,required=require_gemini) if gemini else (None,{"origin":"verified-bank","reason":"preview"})
-    render_daily_reel(folder,root=root,ledger=ledger,day=day,question=selected,draft=draft)
-    q,caption,hashes,remaining=verify_daily_preview(root,folder,ledger,bank,expected_id=selected.id,allow_pair_slot=parent_key,draft=draft)
-    metadata={"content_mode":"paired_mcq_reel" if hour==7 else "daily_reel",
-              "questions":[q.id],"stems":[q.stem_hash],"eligible_reel_candidates_remaining":remaining,
+    render_daily_reel(folder,root=root,ledger=ledger,day=day,question=selected,draft=draft,hour=hour)
+    q,caption,hashes,remaining=verify_daily_preview(root,folder,ledger,bank,expected_id=selected.id,draft=draft)
+    metadata={"content_mode":"daily_reel","questions":[q.id],"stems":[q.stem_hash],
+              "eligible_reel_candidates_remaining":remaining,
               "evidence":[{"path":q.path,"source_blob":source_blob(root),"source_locator":q.id,
                            "links":list(q.evidence),"difficulty":q.difficulty,"answer_reveal_seconds":15,
                            "duration_seconds":27}]}
     metadata["question_generation"]=origin
-    if parent_key:
-        metadata.update(parent_slot=parent_key,paired_concept_id=parent["concept_id"])
-    if remaining<7: print(f"DAILY_REEL_RESERVE_LOW: {remaining} unused reviewed candidate facts after selection; replenish.",flush=True)
+    if remaining<30: print(f"DAILY_REEL_RESERVE_LOW: {remaining} unused reviewed candidate facts after selection; replenish before exhaustion (three Reels/day).",flush=True)
     return [q],caption,hashes,metadata
 
 def publish_daily(root):
@@ -360,7 +294,7 @@ def main():
     ap.add_argument("--preview-all",type=Path)
     ap.add_argument("--verify-gemini",type=Path,help="Read-only live API + reviewed Reel preview; never publish")
     ap.add_argument("--date",type=dt.date.fromisoformat,default=None)
-    ap.add_argument("--gemini-slot",type=int,choices=(20,22),default=20,help="Manual verification only: MCQ or concept Reel")
+    ap.add_argument("--gemini-slot",type=int,choices=(6,18,22),default=18,help="Manual verification only: timed MCQ Reel")
     opts=ap.parse_args()
     if opts.verify_gemini:
         if opts.preview_all or opts.date is not None:
@@ -372,13 +306,10 @@ def main():
         print("GEMINI_VERIFIED: reviewed source-bound draft and original template, no publishing or state mutation.")
         return
     if opts.preview_all:
-        from publisher import fresh_state,prepare_slot
+        from publisher import fresh_state
         day=opts.date or dt.datetime.now(TZ).date()
         bank=load_bank(ROOT);ledger=fresh_state()
-        _,slides,_,morning,_=prepare_slot(bank,ledger,6,day,root=ROOT)
-        if len(slides)!=6: raise RuntimeError("Morning pair preview failed.")
-        ledger["slots"][day.isoformat()+"-06"]={"status":"published","permalink":"https://www.instagram.com/p/preview-only/","permalink_verified":True,**morning}
-        for hour in (7,20,22):
+        for hour in (6,18,22):
             folder=opts.preview_all/f"{hour:02d}"
             questions,_,_,metadata=prepare_reel(ROOT,folder,ledger,bank,day,hour)
             if questions: remember_questions(ledger,questions,bank)

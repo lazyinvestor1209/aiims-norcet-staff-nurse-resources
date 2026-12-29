@@ -16,13 +16,13 @@ from daily_reel_event import (validate,Trigger,REPOSITORY,REPO_ID,OWNER_ID,OWNER
 import daily_reel_publisher as p
 
 DAY=dt.date(2026,12,29)
-NOW=dt.datetime(2026,12,29,14,30,tzinfo=dt.timezone.utc)
+NOW=dt.datetime(2026,12,29,12,30,tzinfo=dt.timezone.utc)
 CREATED=NOW.isoformat().replace("+00:00","Z")
 ENV={"GITHUB_EVENT_NAME":"schedule","GITHUB_REF":"refs/heads/main","GITHUB_REPOSITORY":REPOSITORY,
      "GITHUB_REPOSITORY_ID":str(REPO_ID),"GITHUB_REPOSITORY_OWNER_ID":str(OWNER_ID),
      "GITHUB_WORKFLOW_REF":WORKFLOW_REF,"GITHUB_RUN_ATTEMPT":"1","GITHUB_RUN_ID":"98765"}
 RECOVER_ENV={**ENV,"GITHUB_EVENT_NAME":"issue_comment"}
-TRIGGER=Trigger(DAY,20,"schedule",None,"98765")
+TRIGGER=Trigger(DAY,18,"schedule",None,"98765")
 
 def repository():
     return {"full_name":REPOSITORY,"id":REPO_ID,"fork":False,"default_branch":"main","owner":{"id":OWNER_ID}}
@@ -30,50 +30,63 @@ def repository():
 def recovery():
     return {"action":"created","repository":repository(),"issue":{"number":ISSUE,"locked":True,"state":"open"},
             "sender":{"id":OWNER_ID,"login":OWNER_LOGIN},"comment":{"id":12345,"user":{"id":OWNER_ID,"login":OWNER_LOGIN},
-             "author_association":"OWNER","body":"reel-recover "+DAY.isoformat()+" 20","created_at":CREATED,"updated_at":CREATED}}
+             "author_association":"OWNER","body":"reel-recover "+DAY.isoformat()+" 18","created_at":CREATED,"updated_at":CREATED}}
 
 class DailyGateTests(unittest.TestCase):
     def test_same_nominal_slot_for_schedule_and_recovery(self):
-        n=validate({"schedule":"30 14 * * *"},NOW,ENV)
+        n=validate({"schedule":"30 12 * * *"},NOW,ENV)
         r=validate(recovery(),NOW,RECOVER_ENV)
         self.assertEqual(n,TRIGGER)
         self.assertEqual(r.slot,n.slot)
-        self.assertEqual(n.slot,"reel-2026-12-29-20")
+        self.assertEqual(n.slot,"reel-2026-12-29-18")
         self.assertNotEqual(n.slot,"reel-test-2026-12-28")
     def test_no_today_or_out_of_window_or_wrong_cron(self):
         for now in (NOW-dt.timedelta(days=2),NOW-dt.timedelta(seconds=1),NOW+dt.timedelta(seconds=5401)):
-            with self.assertRaises(ValueError):validate({"schedule":"30 14 * * *"},now,ENV)
-        with self.assertRaises(ValueError):validate({"schedule":"45 14 * * *"},NOW,ENV)
-        with self.assertRaises(ValueError):validate({"schedule":"30 14 * * *","repository":{**repository(),"fork":True}},NOW,ENV)
+            with self.assertRaises(ValueError):validate({"schedule":"30 12 * * *"},now,ENV)
+        with self.assertRaises(ValueError):validate({"schedule":"45 12 * * *"},NOW,ENV)
+        with self.assertRaises(ValueError):validate({"schedule":"30 12 * * *","repository":{**repository(),"fork":True}},NOW,ENV)
     def test_all_three_slots_and_no_past_morning_backfill(self):
+        tomorrow=DAY+dt.timedelta(days=1)
         for cron,hour in CRONS.items():
-            now=dt.datetime.combine(DAY,dt.time(hour,5),tzinfo=TZ)
+            now=dt.datetime.combine(tomorrow,dt.time(hour,5),tzinfo=TZ)
             trigger=validate({"schedule":cron},now,ENV)
             self.assertEqual(trigger.hour,hour)
-            self.assertEqual(trigger.slot,f"reel-{DAY.isoformat()}-{hour:02d}")
-        with self.assertRaises(ValueError):validate({"schedule":"30 1 * * *"},NOW,ENV)
+            self.assertEqual(trigger.slot,f"reel-{tomorrow.isoformat()}-{hour:02d}")
+            data=recovery();stamp=now.astimezone(dt.timezone.utc).isoformat()
+            data["comment"].update(body=f"reel-recover {tomorrow.isoformat()} {hour:02d}",created_at=stamp,updated_at=stamp)
+            self.assertEqual(validate(data,now,RECOVER_ENV).slot,trigger.slot)
+        for old in ("30 1 * * *","30 14 * * *"):
+            with self.assertRaises(ValueError):validate({"schedule":old},NOW,ENV)
         with self.assertRaises(ValueError):
-            validate({"schedule":"30 1 * * *"},dt.datetime.combine(DAY,dt.time(7,46),tzinfo=TZ),ENV)
+            validate({"schedule":"30 0 * * *"},dt.datetime.combine(DAY,dt.time(6,5),tzinfo=TZ),ENV)
+        with self.assertRaises(ValueError):
+            validate({"schedule":"30 0 * * *"},dt.datetime.combine(tomorrow,dt.time(6,46),tzinfo=TZ),ENV)
+        for hour in (7,20):
+            data=recovery();data["comment"]["body"]=f"reel-recover {DAY.isoformat()} {hour:02d}"
+            with self.assertRaises(ValueError):validate(data,NOW,RECOVER_ENV)
     def test_wrong_runner_context_rejected(self):
         for key,val in (("GITHUB_EVENT_NAME","workflow_dispatch"),("GITHUB_EVENT_NAME","push"),
                         ("GITHUB_EVENT_NAME","pull_request"),("GITHUB_REF","refs/heads/other"),
                         ("GITHUB_REPOSITORY","other/repo"),("GITHUB_REPOSITORY_ID","1"),
                         ("GITHUB_REPOSITORY_OWNER_ID","2"),("GITHUB_WORKFLOW_REF","other"),
                         ("GITHUB_RUN_ATTEMPT","2"),("GITHUB_RUN_ID","invalid")):
-            with self.subTest(key=key),self.assertRaises(ValueError):validate({"schedule":"30 14 * * *"},NOW,{**ENV,key:val})
+            with self.subTest(key=key),self.assertRaises(ValueError):validate({"schedule":"30 12 * * *"},NOW,{**ENV,key:val})
     def test_recovery_owner_issue_date_and_time(self):
         for path,val in (("action","edited"),("repository.fork",True),("repository.id",1),
                          ("repository.default_branch","dev"),("issue.number",812),("issue.number",800),
                          ("issue.locked",False),("issue.state","closed"),("issue.pull_request",{}),
                          ("sender.id",1),("sender.login","other"),("comment.user.id",1),
                          ("comment.user.login","other"),("comment.author_association","MEMBER"),
-                         ("comment.body","reel-recover 2026-12-28 20"),("comment.body","reel-recover 2026-12-29 20 "),
+                         ("comment.body","reel-recover 2026-12-28 18"),("comment.body","reel-recover 2026-12-29 18 "),
                          ("comment.updated_at","changed"),("comment.id",True)):
             data=recovery();x=data;parts=path.split(".")
             for k in parts[:-1]:x=x[k]
             x[parts[-1]]=val
             with self.subTest(path=path),self.assertRaises(ValueError):validate(data,NOW,RECOVER_ENV)
         with self.assertRaises(ValueError):validate(recovery(),NOW+dt.timedelta(seconds=601),RECOVER_ENV)
+        data=recovery();stamp=(NOW-dt.timedelta(seconds=1)).isoformat()
+        data["comment"].update(created_at=stamp,updated_at=stamp)
+        with self.assertRaises(ValueError):validate(data,NOW,RECOVER_ENV)
 
 class FactGuardTests(unittest.TestCase):
     def test_fact_pool_exact_and_duplicate_guard(self):
@@ -84,57 +97,45 @@ class FactGuardTests(unittest.TestCase):
             data=fresh_state();data[key].append(value)
             with self.subTest(key=key):self.assertNotIn(q,p.eligible_facts(p.ROOT,data,bank))
         self.assertNotIn(q,p.eligible_facts(p.ROOT,fresh_state(),[]))
-    def test_ten_daily_selections_use_fresh_canonical_facts(self):
+    def test_thirty_selections_three_per_day_use_fresh_canonical_facts(self):
         from daily_reel_preview import select_daily_question
         bank=load_bank(p.ROOT);state=fresh_state()
         selected_ids=set();selected_stems=set()
         for offset in range(10):
             day=FIRST_DAY+dt.timedelta(days=offset)
-            q=select_daily_question(p.ROOT,state,day)
-            self.assertIn(q,p.eligible_facts(p.ROOT,state,bank))
-            self.assertEqual(q.difficulty,"Easy")
-            self.assertNotIn(q.id,selected_ids);self.assertNotIn(q.stem_hash,selected_stems)
-            selected_ids.add(q.id);selected_stems.add(q.stem_hash)
-            remember_questions(state,[q],bank)
-        self.assertEqual(len(selected_ids),10)
+            for hour in (6,18,22):
+                q=select_daily_question(p.ROOT,state,day,hour=hour)
+                self.assertIn(q,p.eligible_facts(p.ROOT,state,bank))
+                self.assertEqual(q.difficulty,"Easy")
+                self.assertNotIn(q.id,selected_ids);self.assertNotIn(q.stem_hash,selected_stems)
+                selected_ids.add(q.id);selected_stems.add(q.stem_hash)
+                remember_questions(state,[q],bank)
+        self.assertEqual(len(selected_ids),30)
 
-    def test_morning_pair_held_for_07_and_exact_parent_required(self):
+    def test_historical_pair_retained_but_no_future_hold_or_override(self):
         from paired_topics import PAIRS
+        from daily_reel_preview import candidates
         bank=load_facts(p.ROOT)
         cid=next(iter(PAIRS));qid=PAIRS[cid][0]
         q=next(x for x in bank if x.id==qid)
         state=fresh_state();key=DAY.isoformat()+"-06"
+        self.assertIn(q,p.eligible_facts(p.ROOT,state,bank))
+        self.assertIn(q,list(candidates(p.ROOT,state)))
+        historical={"status":"published","permalink_verified":True,"permalink":"https://www.instagram.com/p/morning/",
+                    "content_mode":"concept","concept_id":cid,"paired_question_id":q.id,
+                    "paired_stem_hash":q.stem_hash,"paired_stem_text":q.stem}
+        state["slots"][key]=copy.deepcopy(historical)
         self.assertNotIn(q,p.eligible_facts(p.ROOT,state,bank))
-        with self.assertRaises(RuntimeError):p.paired_parent(state,DAY,bank)
-        state["slots"][key]={"status":"published","permalink_verified":True,"permalink":"https://www.instagram.com/p/morning/",
-                           "content_mode":"concept","concept_id":cid,"paired_question_id":q.id,
-                           "paired_stem_hash":q.stem_hash,"paired_stem_text":q.stem}
-        got,parent,paired=p.paired_parent(state,DAY,bank)
-        self.assertEqual((got,paired),(key,q))
-        state["slots"][key]["permalink"]="https://example.com/p/morning/"
-        with self.assertRaises(RuntimeError):p.paired_parent(state,DAY,bank)
-        state["slots"][key]["permalink"]="https://www.instagram.com/p/morning/"
-        self.assertNotIn(q,p.eligible_facts(p.ROOT,state,bank))
-        self.assertIn(q,p.eligible_facts(p.ROOT,state,bank,key))
-        state["used_ids"].append(q.id)
-        self.assertNotIn(q,p.eligible_facts(p.ROOT,state,bank,key))
-        state["slots"][key]["paired_stem_hash"]="incorrect"
-        with self.assertRaises(RuntimeError):p.paired_parent(state,DAY,bank)
+        self.assertNotIn(q,list(candidates(p.ROOT,state)))
+        with self.assertRaises(ValueError):p.eligible_facts(p.ROOT,state,bank,key)
+        with self.assertRaises(ValueError):list(candidates(p.ROOT,state,allow_reserved_id=q.id))
+        self.assertEqual(state["slots"][key],historical)
 
-    def test_medium_fact_and_morning_pair_explicitly_excluded(self):
+    def test_medium_fact_explicitly_excluded(self):
         from daily_reel_preview import candidates,select_daily_question
-        from education_schedule import _eligible_pair
         bank=load_facts(p.ROOT);medium=next(q for q in bank if q.id=="fact:resp-ventilation")
         self.assertEqual(medium.difficulty,"Medium")
         self.assertNotIn(medium,p.eligible_facts(p.ROOT,fresh_state(),bank))
-        self.assertFalse(_eligible_pair(medium,fresh_state(),bank,p.near_duplicate,p.historical_stems))
-        data=fresh_state()
-        data["slots"][DAY.isoformat()+"-06"]={"status":"published","permalink_verified":True,
-            "permalink":"https://www.instagram.com/p/morning/","content_mode":"concept",
-            "concept_id":"concept-gas-exchange-v1","paired_question_id":medium.id,
-            "paired_stem_hash":medium.stem_hash,"paired_stem_text":p.normalized_stem(medium.stem)}
-        with self.assertRaisesRegex(RuntimeError,"paired source identity changed"):
-            p.paired_parent(data,DAY,bank)
         with patch("daily_reel_preview.load_bank",return_value=[medium]):
             self.assertEqual(list(candidates(p.ROOT,fresh_state())),[])
             with self.assertRaisesRegex(RuntimeError,"No unused reviewed Easy fact"):
@@ -151,13 +152,10 @@ class FactGuardTests(unittest.TestCase):
         self.assertIn("Comment A / B / C / D",drawn)
         self.assertNotIn("PREVIOUS YEAR QUESTION",drawn)
 
-    def test_concept_reel_rejects_previously_used_teaching_id(self):
-        from concept_reel_preview import REEL_LESSONS
-        lesson=REEL_LESSONS[0];state=fresh_state()
-        state["slots"]["old"]={"concept_id":lesson["id"]}
-        with self.assertRaisesRegex(RuntimeError,"already reserved"):
-            p.verify_concept_preview(Path("preview"),state,lesson,REEL_LESSONS)
-
+    def test_old_reel_slots_rejected_before_render(self):
+        for hour in (7,20):
+            with self.assertRaisesRegex(RuntimeError,"Unknown Reel slot"):
+                p.prepare_reel(p.ROOT,Path("preview"),fresh_state(),[],DAY,hour)
     def test_preview_rejects_old_timing_or_wrong_source_before_media(self):
         q=next(x for x in load_facts(p.ROOT) if x.id=="fact:neuro-cns")
         e={"id":q.id,"stem":q.stem,"stem_hash":q.stem_hash,"source":p.REL.as_posix(),
@@ -254,7 +252,7 @@ class DailyPublisherTests(unittest.TestCase):
         self.assertEqual(self.state.data["test_slot"],"2026-12-28-06")
         self.host.remove_confirmed.assert_called_once()
         # Recovery and native use the same daily slot.
-        p.require_trigger.return_value=Trigger(DAY,20,"recover",12345,"98766")
+        p.require_trigger.return_value=Trigger(DAY,18,"recover",12345,"98766")
         p.publish_daily(p.ROOT)
         self.meta.publish.assert_called_once();self.render.assert_called_once()
     def assert_quota_fallback_publishes_same_question(self,trigger,q):
@@ -279,26 +277,25 @@ class DailyPublisherTests(unittest.TestCase):
             self.meta.publish.assert_called_once()
             self.render.assert_called_once()
 
-    def test_20_quota_failure_falls_back_and_publishes_once(self):
+    def test_18_quota_failure_falls_back_and_publishes_once(self):
         self.assert_quota_fallback_publishes_same_question(TRIGGER,self.q)
 
-    def test_07_quota_failure_preserves_verified_morning_pair_and_publishes_once(self):
-        paired=next(q for q in load_facts(p.ROOT) if q.id=="fact:resp-alveoli")
-        parent_key=DAY.isoformat()+"-06"
-        parent={"status":"published","media_id":"999","permalink_verified":True,"permalink":"https://www.instagram.com/p/morning/",
-                "content_mode":"concept","concept_id":"concept-gas-exchange-v1",
-                "paired_question_id":paired.id,"paired_stem_hash":paired.stem_hash,
-                "paired_stem_text":p.normalized_stem(paired.stem)}
-        self.state.data["slots"][parent_key]=copy.deepcopy(parent)
-        trigger=Trigger(DAY,7,"schedule",None,"98765")
-        p.require_trigger.return_value=trigger
-        p.load_bank.return_value=[paired]
-        p.eligible_facts.return_value=[paired]
-        p.verify_daily_preview.return_value=(paired,"caption",{"reel.mp4":"aa","cover.jpg":"bb"},10)
-        self.assert_quota_fallback_publishes_same_question(trigger,paired)
-        self.assertEqual(self.state.data["slots"][parent_key],parent)
-        self.assertEqual(self.state.data["slots"][trigger.slot]["parent_slot"],parent_key)
-        self.select.assert_not_called()
+    def test_06_and_22_quota_fallback_independent_no_parent(self):
+        for hour in (6,22):
+            with self.subTest(hour=hour):
+                self.state.data=fresh_state()
+                self.state.data["test_slot"]="2026-12-28-06"
+                self.state.data["slots"]=copy.deepcopy(self.old)
+                self.state.saved.clear()
+                self.meta.publish.reset_mock();self.render.reset_mock();self.select.reset_mock()
+                trigger=Trigger(DAY+dt.timedelta(days=1),hour,"schedule",None,"98765")
+                p.require_trigger.return_value=trigger
+                self.assert_quota_fallback_publishes_same_question(trigger,self.q)
+                entry=self.state.data["slots"][trigger.slot]
+                self.assertEqual(entry["content_mode"],"daily_reel")
+                self.assertNotIn("parent_slot",entry)
+                self.select.assert_called_once_with(p.ROOT,self.state.data,trigger.day,hour=hour)
+                for key,value in self.old.items():self.assertEqual(self.state.data["slots"][key],value)
 
     def test_pause_and_missing_bootstrap_or_ambiguous_past_slot(self):
         with patch.dict(os.environ,{"IG_REEL_PUBLISH_ENABLED":"false"}):p.publish_daily(p.ROOT)
@@ -338,7 +335,7 @@ class DailyPublisherTests(unittest.TestCase):
         self.assertEqual(self.state.data["slots"][TRIGGER.slot]["status"],"published")
         self.assertFalse(self.state.data["slots"][TRIGGER.slot]["permalink_verified"])
         self.host.remove_confirmed.assert_not_called()
-        p.require_trigger.return_value=Trigger(DAY+dt.timedelta(days=1),20,"schedule",None,"999")
+        p.require_trigger.return_value=Trigger(DAY+dt.timedelta(days=1),18,"schedule",None,"999")
         with self.assertRaises(RuntimeError):p.publish_daily(p.ROOT)
         self.meta.publish.assert_called_once()
     def test_expiry_before_intent_never_publish(self):

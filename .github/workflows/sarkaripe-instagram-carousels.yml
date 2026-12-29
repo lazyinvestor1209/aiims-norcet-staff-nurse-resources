@@ -1,6 +1,6 @@
 name: SarkariPe Nursing Instagram carousels
 
-# UTC times correspond to 06:00 concept, 13:00 visual concept, 18:00 revision Asia/Kolkata.
+# UTC times correspond to 08:00 concept, 13:00 image MCQ, 20:00 concept Asia/Kolkata.
 # Scheduled execution only occurs after this file is merged to the default branch.
 on:
   # The verified bootstrap is complete. Workflow edits run preview only.
@@ -9,9 +9,9 @@ on:
     paths:
       - '.github/workflows/sarkaripe-instagram-carousels.yml'
   schedule:
-    - cron: '30 0 * * *'
+    - cron: '30 2 * * *'
     - cron: '30 7 * * *'
-    - cron: '30 12 * * *'
+    - cron: '30 14 * * *'
   issue_comment:
     types: [created]
   workflow_dispatch:
@@ -27,8 +27,8 @@ on:
       slot:
         description: 'IST slot for dry-run preview (no Instagram write)'
         type: choice
-        default: '6'
-        options: ['6', '13', '18']
+        default: '8'
+        options: ['8', '13', '20']
   pull_request:
     paths:
       - 'social_carousel/**'
@@ -55,7 +55,7 @@ jobs:
           /usr/bin/python3 social_carousel/verify_education_schedule.py
       - name: Render one non-publishing preview
         env:
-          PREVIEW_SLOT: ${{ inputs.slot || '6' }}
+          PREVIEW_SLOT: ${{ inputs.slot || '8' }}
         run: /usr/bin/python3 social_carousel/publisher.py --dry-run --slot "$PREVIEW_SLOT"
       - uses: actions/upload-artifact@v4
         with:
@@ -121,7 +121,7 @@ jobs:
 
   publish:
     needs: [preview, recovery-gate]
-    if: always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'schedule' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'issue_comment' && needs.recovery-gate.result == 'success' && (needs.recovery-gate.outputs.mode == 'recover' || needs.recovery-gate.outputs.mode == 'manual_once') && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')))
+    if: always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'schedule' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'issue_comment' && needs.recovery-gate.result == 'success' && needs.recovery-gate.outputs.mode == 'recover' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')))
     concurrency:
       group: sarkaripe-instagram-publisher
       cancel-in-progress: false
