@@ -32,4 +32,85 @@ broken((f,i)=>{replace(f,mocks(i)[0],x=>{x[0].mockId='wrong-owner'})},/ownership
 broken((f,i)=>{const a=mocks(i)[0];const q=JSON.parse(f[mocks(i)[1].path])[0];replace(f,a,x=>{x[0].chapterId=q.chapterId;x[0].topicId=q.topicId})},/subject/);
 broken((f,i)=>{replace(f,mocks(i)[0],x=>{x[0].difficulty=x[0].difficulty==='easy'?'medium':'easy'})},/difficulty mix/);
 broken((f,i)=>{replace(f,i.mockManifests[0],m=>{m.questionIds[0]=m.questionIds[1]})},/Incorrect mock size/);
+// Public v2 is additive: exact records, order, digest, counts and coverage.
+const {composePublic,writePublic,MAX_PUBLIC_SHARD_BYTES,MAX_PRACTICE_SHARD_QUESTIONS}=require('./build-public-catalog.cjs');
+const publicOpts={validate:S.validate,profiles:S.profiles,catalogCounts:S.catalogCounts,bytes:s=>Buffer.byteLength(s,'utf8'),sha256:sha};
+const bundle=composePublic(raw,publicOpts),manifest=JSON.parse(bundle.manifest);
+assert.equal(manifest.schema,2);assert.equal(manifest.exam,'ssc');assert.equal(manifest.catalogSha256,sha(raw));
+assert.equal(manifest.questionCount,data.questionCount);assert.equal(manifest.practiceQuestionCount,S.catalogCounts(data).practice);assert.equal(manifest.mockQuestionCount,S.catalogCounts(data).mock);
+assert.deepEqual(composePublic(raw,publicOpts),bundle);
+const publicDir=path.join(root,'website','ssc-data','v2'),seenIds=new Set,seenRefs=new Set,byId=new Map(data.questions.map(q=>[q.id,q]));
+assert.equal(fs.readFileSync(path.join(publicDir,'manifest.json'),'utf8'),bundle.manifest);
+assert.deepEqual(fs.readdirSync(publicDir).sort(),[...bundle.files.keys(),'manifest.json'].sort());
+const readPublic=ref=>{
+ assert.match(ref.path,/^\.\/ssc-data\/v2\/[0-9a-f]{64}\.json$/);
+ assert.equal(ref.path,'./ssc-data/v2/'+ref.sha256+'.json');assert.ok(!seenRefs.has(ref.path));seenRefs.add(ref.path);
+ const content=bundle.files.get(ref.sha256+'.json');assert.equal(fs.readFileSync(path.join(publicDir,ref.sha256+'.json'),'utf8'),content);
+ assert.equal(sha(content),ref.sha256);assert.equal(publicOpts.bytes(content),ref.byteCount);assert.ok(ref.byteCount<=MAX_PUBLIC_SHARD_BYTES);
+ const rows=JSON.parse(content);assert.equal(rows.length,ref.count);assert.ok(rows.length>0&&rows.length<=MAX_PRACTICE_SHARD_QUESTIONS);
+ for(const row of rows){assert.ok(!seenIds.has(row.id));seenIds.add(row.id);assert.deepEqual(row,byId.get(row.id))}
+ return rows;
+};
+for(const ch of manifest.chapters){
+ const {practiceCount,practiceIds,practiceShards,topics,...meta}=ch,source=data.chapters.find(c=>c.id===ch.id);
+ assert.deepEqual({...meta,topics:topics.map(({practiceCount,...t})=>t)},source);
+ const rows=practiceShards.flatMap(readPublic),expected=S.practiceQuestions(data).filter(q=>q.chapterId===ch.id);
+ assert.deepEqual(rows,expected);assert.deepEqual(practiceIds,expected.map(q=>q.id));assert.equal(practiceCount,rows.length);
+ for(const topic of topics)assert.equal(topic.practiceCount,expected.filter(q=>q.topicId===topic.id).length);
+}
+for(const mock of manifest.mocks){
+ const {sections,...meta}=mock,source=data.mocks.find(m=>m.id===mock.id),profile=S.profiles.find(p=>p.id===mock.profileId);
+ assert.deepEqual(meta,source);assert.deepEqual(sections.map(s=>s.subject),profile.subjects);assert.deepEqual(sections.map(s=>s.count),profile.counts);
+ assert.deepEqual(sections.flatMap(readPublic).map(q=>q.id),source.questionIds);
+}
+assert.equal(seenIds.size,data.questionCount);assert.equal(seenRefs.size,bundle.files.size);
+assert.ok(!/"(?:text|options|answer|rationale|optionRationales|source|objective)":/.test(bundle.manifest),'Public manifest must not carry question bodies or source');
+console.log('SSC public v2 artifacts verified: '+publicOpts.bytes(bundle.manifest)+' manifest bytes, '+bundle.files.size+' hashed shards.');
+// Verify byte bounds and split behavior without adding any synthetic content to output.
+{
+ const grown=structuredClone(data),sample=grown.questions.find(q=>q.id==='ssc:arith-p01-001');
+ for(let i=0;i<11;i++)grown.questions.push({...sample,id:'ssc:public-split-fixture-'+i,text:'Synthetic in-memory public shard boundary '+i,objective:'Synthetic public shard objective '+i});
+ grown.questionCount+=11;grown.practiceQuestionCount+=11;
+ const split=composePublic(json(grown),publicOpts),m=JSON.parse(split.manifest),arith=m.chapters.find(c=>c.id==='quant-arithmetic');
+ assert.deepEqual(arith.practiceShards.map(r=>r.count),[50,1]);
+ assert.equal(arith.practiceCount,51);assert.equal(arith.practiceIds.length,51);
+ assert.ok([...split.files.values()].every(s=>publicOpts.bytes(s)<=MAX_PUBLIC_SHARD_BYTES));
+ const huge=structuredClone(grown);huge.questions.at(-1).text='x'.repeat(MAX_PUBLIC_SHARD_BYTES+1);
+ assert.throws(()=>composePublic(json(huge),publicOpts),/byte limit/);
+ const invalid=structuredClone(data);invalid.questions[0].reviewed=false;
+ assert.throws(()=>composePublic(json(invalid),publicOpts),/Unreviewed/);
+}
+if(data.questionCount===580){
+ assert.equal(publicOpts.bytes(bundle.manifest),43189);
+ assert.equal(sha(bundle.manifest),'439bb9a44e20c421f55a8c9c78f4d360d0bc7ab37e009844b2e2a63487ff649a');
+ assert.equal(bundle.files.size,35);
+}
+// Actual filesystem checks in an isolated temporary root: idempotence, stale cleanup,
+// immutable hash mismatch, and unrecognised/symlink output refusal.
+const temporary=fs.mkdtempSync(path.join(require('node:os').tmpdir(),'ssc-public-test-'));
+try{
+ fs.mkdirSync(path.join(temporary,'website'));
+ writePublic(temporary,bundle);
+ const dir=path.join(temporary,'website','ssc-data','v2'),manifestPath=path.join(dir,'manifest.json');
+ assert.equal(fs.readFileSync(manifestPath,'utf8'),bundle.manifest);
+ writePublic(temporary,bundle);
+ assert.deepEqual(fs.readdirSync(dir).sort(),[...bundle.files.keys(),'manifest.json'].sort());
+ const [firstName,firstContent]=[...bundle.files][0],firstPath=path.join(dir,firstName);
+ fs.writeFileSync(firstPath,'corrupt','utf8');
+ assert.throws(()=>writePublic(temporary,bundle),/content-addressed shard mismatch/);
+ assert.equal(fs.readFileSync(manifestPath,'utf8'),bundle.manifest);
+ fs.writeFileSync(firstPath,firstContent,'utf8');
+ const stale='Old generated shard\n',stalePath=path.join(dir,sha(stale)+'.json');
+ assert.equal(fs.existsSync(stalePath),false);fs.writeFileSync(stalePath,stale,'utf8');
+ writePublic(temporary,bundle);assert.equal(fs.existsSync(stalePath),false);
+ const foreign=path.join(dir,'unrecognised.txt');fs.writeFileSync(foreign,'leave me','utf8');
+ assert.throws(()=>writePublic(temporary,bundle),/Unexpected public SSC output file/);
+ assert.equal(fs.readFileSync(foreign,'utf8'),'leave me');fs.unlinkSync(foreign);
+ if(process.platform!=='win32'){
+  const outside=path.join(temporary,'outside.json'),linkPath=path.join(dir,'0'.repeat(64)+'.json');
+  fs.writeFileSync(outside,'outside data','utf8');fs.symlinkSync(outside,linkPath);
+  assert.throws(()=>writePublic(temporary,bundle),/Unexpected public SSC output file/);
+  assert.equal(fs.readFileSync(outside,'utf8'),'outside data');
+ }
+}finally{fs.rmSync(temporary,{recursive:true,force:true})}
 console.log('SSC source composition and failure-closed checks passed.');

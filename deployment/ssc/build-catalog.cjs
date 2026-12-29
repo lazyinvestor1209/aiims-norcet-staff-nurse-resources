@@ -43,8 +43,12 @@ function build(root){
  need(fs.lstatSync(path.join(root,'content')).isDirectory()&&!fs.lstatSync(path.join(root,'content')).isSymbolicLink()&&fs.lstatSync(base).isDirectory()&&!fs.lstatSync(base).isSymbolicLink(),'Unsafe SSC source root');
  const inventory=[];function walk(dir,relative=''){for(const item of fs.readdirSync(dir,{withFileTypes:true})){const rel=relative?relative+'/'+item.name:item.name,full=path.join(dir,item.name);need(!item.isSymbolicLink(),'Unexpected SSC source symlink');if(item.isDirectory())walk(full,rel);else {need(item.isFile()&&(rel==='source-index.json'||safePath(rel)),'Unexpected SSC source file: '+rel);inventory.push(rel)}}}walk(base);
  const raw=compose({read:p=>{need(inventory.includes(p),'Missing SSC source: '+p);return decoder.decode(fs.readFileSync(path.join(base,p)))},list:()=>inventory,bytes:s=>Buffer.byteLength(s,'utf8'),sha256:s=>crypto.createHash('sha256').update(s,'utf8').digest('hex'),validate:S.validate,catalogCounts:S.catalogCounts});
- if(fs.existsSync(output)){need(!fs.lstatSync(output).isSymbolicLink()&&fs.lstatSync(output).isFile(),'Unsafe SSC output');if(fs.readFileSync(output,'utf8')===raw)return raw;}
+ // Generate public v2 artifacts even if the unchanged v1 already exists.
+ const {composePublic,writePublic}=require('./build-public-catalog.cjs');
+ const bundle=composePublic(raw,{validate:S.validate,profiles:S.profiles,catalogCounts:S.catalogCounts,bytes:s=>Buffer.byteLength(s,'utf8'),sha256:s=>crypto.createHash('sha256').update(s,'utf8').digest('hex')});
+ if(fs.existsSync(output)){need(!fs.lstatSync(output).isSymbolicLink()&&fs.lstatSync(output).isFile(),'Unsafe SSC output');if(fs.readFileSync(output,'utf8')===raw){writePublic(root,bundle);return raw;}}
  const temp=fs.mkdtempSync(path.join(path.dirname(output),'.ssc-build-'));try{const file=path.join(temp,'catalog.json');fs.writeFileSync(file,raw,'utf8');fs.renameSync(file,output)}finally{fs.rmSync(temp,{recursive:true,force:true})}
+ writePublic(root,bundle);
  return raw;
 }
 if(require.main===module){const raw=build(require('node:path').resolve(__dirname,'../..'));console.log('SSC catalog generated:',Buffer.byteLength(raw),'bytes')}
