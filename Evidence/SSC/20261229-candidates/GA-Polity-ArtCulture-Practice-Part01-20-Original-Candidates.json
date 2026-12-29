@@ -1,0 +1,712 @@
+{
+  "schema": 1,
+  "exam": "ssc",
+  "publicationStatus": "evidence-only-not-active",
+  "questionCount": 20,
+  "chapters": [
+    {
+      "id": "ga-polity",
+      "name": "Indian Polity",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "directive-principles",
+          "name": "Directive Principles"
+        },
+        {
+          "id": "vice-presidential-election",
+          "name": "Vice Presidential Election"
+        },
+        {
+          "id": "union-executive",
+          "name": "Union Executive"
+        },
+        {
+          "id": "local-government",
+          "name": "Local Government"
+        },
+        {
+          "id": "government-budget-procedure",
+          "name": "Government Budget Procedure"
+        },
+        {
+          "id": "parliamentary-composition",
+          "name": "Parliamentary Composition"
+        },
+        {
+          "id": "state-executive",
+          "name": "State Executive"
+        },
+        {
+          "id": "federalism",
+          "name": "Federalism"
+        },
+        {
+          "id": "state-legislatures",
+          "name": "State Legislatures"
+        }
+      ]
+    },
+    {
+      "id": "ga-culture",
+      "name": "Art and Culture",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "buddhist-architecture",
+          "name": "Buddhist Architecture"
+        },
+        {
+          "id": "traditional-textiles",
+          "name": "Traditional Textiles"
+        },
+        {
+          "id": "traditional-martial-arts",
+          "name": "Traditional Martial Arts"
+        },
+        {
+          "id": "puppetry",
+          "name": "Puppetry"
+        },
+        {
+          "id": "festivals",
+          "name": "Festivals"
+        },
+        {
+          "id": "devotional-music",
+          "name": "Devotional Music"
+        },
+        {
+          "id": "temple-architecture",
+          "name": "Temple Architecture"
+        },
+        {
+          "id": "ancient-literature",
+          "name": "Ancient Literature"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ssc:ga-polity-p01-001",
+      "chapterId": "ga-polity",
+      "topicId": "directive-principles",
+      "objective": "Identify constitutional directive for organisation of village panchayats",
+      "difficulty": "easy",
+      "text": "Which Directive Principle in India's Constitution asks the State to organise village panchayats as units of self-government?",
+      "options": [
+        "Article 39A",
+        "Article 48A",
+        "Article 40",
+        "Article 50"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Article 39A addresses equal justice and free legal aid, not the organisation of village panchayats.",
+        "Article 48A concerns environmental protection, not setting up village self-government.",
+        "Article 40 directs the State to organise village panchayats and provide the authority needed for them to function as units of self-government.",
+        "Article 50 concerns separating the judiciary from the executive in public services."
+      ],
+      "rationale": "A. Incorrect. Article 39A addresses equal justice and free legal aid, not the organisation of village panchayats.\n\nB. Incorrect. Article 48A concerns environmental protection, not setting up village self-government.\n\nC. Correct. Article 40 directs the State to organise village panchayats and provide the authority needed for them to function as units of self-government.\n\nD. Incorrect. Article 50 concerns separating the judiciary from the executive in public services.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=53 ; https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=55. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-polity-p01-002",
+      "chapterId": "ga-polity",
+      "topicId": "vice-presidential-election",
+      "objective": "Recognise composition of Vice-Presidential electoral college including nominated parliamentarians",
+      "difficulty": "easy",
+      "text": "Under Article 66(1), who forms the electoral college that elects the Vice-President of India?",
+      "options": [
+        "Only the elected members of Lok Sabha",
+        "Members of both Houses of Parliament, including nominated members",
+        "Only members of State Legislative Assemblies",
+        "All registered voters in India"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Membership is not restricted to elected Lok Sabha members; the other House also participates.",
+        "Article 66(1) specifies members of both Houses of Parliament without limiting them to elected members, so nominated parliamentarians are included.",
+        "State Legislative Assembly members do not form the Vice-Presidential electoral college.",
+        "The election is indirect, not a nationwide direct election by registered voters."
+      ],
+      "rationale": "A. Incorrect. Membership is not restricted to elected Lok Sabha members; the other House also participates.\n\nB. Correct. Article 66(1) specifies members of both Houses of Parliament without limiting them to elected members, so nominated parliamentarians are included.\n\nC. Incorrect. State Legislative Assembly members do not form the Vice-Presidential electoral college.\n\nD. Incorrect. The election is indirect, not a nationwide direct election by registered voters.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=61. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-polity-p01-003",
+      "chapterId": "ga-polity",
+      "topicId": "union-executive",
+      "objective": "Identify constitutional holder of Union executive power under Article53",
+      "difficulty": "easy",
+      "text": "Article 53(1) formally vests the executive power of the Union in which office?",
+      "options": [
+        "President of India",
+        "Speaker of Lok Sabha",
+        "Chief Justice of India",
+        "Chairperson of the Finance Commission"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "The Constitution formally vests Union executive power in the President, with its exercise governed by the Constitution.",
+        "The Speaker presides over the Lok Sabha rather than holding the Union executive power under this article.",
+        "The Chief Justice heads the Supreme Court; this constitutional executive power is not vested there.",
+        "The Finance Commission's Chairperson does not hold Union executive power."
+      ],
+      "rationale": "A. Correct. The Constitution formally vests Union executive power in the President, with its exercise governed by the Constitution.\n\nB. Incorrect. The Speaker presides over the Lok Sabha rather than holding the Union executive power under this article.\n\nC. Incorrect. The Chief Justice heads the Supreme Court; this constitutional executive power is not vested there.\n\nD. Incorrect. The Finance Commission's Chairperson does not hold Union executive power.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=57. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-polity-p01-004",
+      "chapterId": "ga-polity",
+      "topicId": "union-executive",
+      "objective": "Recognise collective responsibility of Union Council of Ministers to Lok Sabha",
+      "difficulty": "easy",
+      "text": "Under Article 75(3), to which body is the Union Council of Ministers collectively responsible?",
+      "options": [
+        "Supreme Court",
+        "Rajya Sabha alone",
+        "Finance Commission",
+        "Lok Sabha"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "The Court exercises judicial functions, but Article 75(3) specifies parliamentary responsibility to a particular House.",
+        "The Council is not collectively responsible to the Rajya Sabha alone under this clause.",
+        "The Finance Commission makes financial recommendations rather than receiving this collective responsibility.",
+        "The House of the People, or Lok Sabha, is the body specified in Article 75(3)."
+      ],
+      "rationale": "A. Incorrect. The Court exercises judicial functions, but Article 75(3) specifies parliamentary responsibility to a particular House.\n\nB. Incorrect. The Council is not collectively responsible to the Rajya Sabha alone under this clause.\n\nC. Incorrect. The Finance Commission makes financial recommendations rather than receiving this collective responsibility.\n\nD. Correct. The House of the People, or Lok Sabha, is the body specified in Article 75(3).",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=65. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-polity-p01-005",
+      "chapterId": "ga-polity",
+      "topicId": "local-government",
+      "objective": "Apply Article243D(3) minimum women reservation to direct Panchayat seats",
+      "difficulty": "medium",
+      "text": "A hypothetical Panchayat has 48 seats to be filled by direct election. Under the constitutional minimum in Article 243D(3), how many of these seats must be reserved for women, including reserved seats for women from Scheduled Castes and Scheduled Tribes?",
+      "options": [
+        "16",
+        "12",
+        "24",
+        "32"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "The constitutional minimum is one-third of all directly elected seats, including the specified reserved categories. 48÷3=16.",
+        "12 would be one-fourth of the seats, less than the stated constitutional minimum.",
+        "24 is half the seats. Some State laws may prescribe more, but Article 243D(3) alone sets a one-third minimum.",
+        "32 is two-thirds, not the minimum specified by this clause."
+      ],
+      "rationale": "A. Correct. The constitutional minimum is one-third of all directly elected seats, including the specified reserved categories. 48÷3=16.\n\nB. Incorrect. 12 would be one-fourth of the seats, less than the stated constitutional minimum.\n\nC. Incorrect. 24 is half the seats. Some State laws may prescribe more, but Article 243D(3) alone sets a one-third minimum.\n\nD. Incorrect. 32 is two-thirds, not the minimum specified by this clause.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=152. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-polity-p01-006",
+      "chapterId": "ga-polity",
+      "topicId": "government-budget-procedure",
+      "objective": "Distinguish parliamentary discussion from voting on expenditure charged on Consolidated Fund",
+      "difficulty": "medium",
+      "text": "Under Article 113(1), how may Parliament deal with estimated expenditure that is charged on the Consolidated Fund of India?",
+      "options": [
+        "Neither House may discuss it",
+        "Both Houses must vote to approve it",
+        "Either House may discuss it, but it is not submitted to the vote of Parliament",
+        "Only Rajya Sabha may vote on it"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "The Constitution permits discussion of these estimates in either House.",
+        "Charged expenditure is expressly excluded from the parliamentary vote under this clause.",
+        "Article 113(1) permits discussion while excluding charged expenditure from the vote of Parliament. This distinguishes discussion from voting authority.",
+        "The clause does not create a special Rajya Sabha vote for charged expenditure."
+      ],
+      "rationale": "A. Incorrect. The Constitution permits discussion of these estimates in either House.\n\nB. Incorrect. Charged expenditure is expressly excluded from the parliamentary vote under this clause.\n\nC. Correct. Article 113(1) permits discussion while excluding charged expenditure from the vote of Parliament. This distinguishes discussion from voting authority.\n\nD. Incorrect. The clause does not create a special Rajya Sabha vote for charged expenditure.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=83. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-polity-p01-007",
+      "chapterId": "ga-polity",
+      "topicId": "parliamentary-composition",
+      "objective": "Identify explicitly named expertise categories for nominated Rajya Sabha members",
+      "difficulty": "medium",
+      "text": "Which list contains all four fields of special knowledge or practical experience expressly named in Article 80(3) for members nominated to the Rajya Sabha?",
+      "options": [
+        "Agriculture, medicine, commerce and law",
+        "Defence, engineering, banking and sports",
+        "Administration, trade, teaching and journalism",
+        "Literature, science, art and social service"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "These professions do not reproduce the four fields expressly listed in the constitutional provision.",
+        "Although such experience can be valuable, these are not the four categories named in Article 80(3).",
+        "This list does not match the article's specified areas.",
+        "Article 80(3) expressly names literature, science, art and social service for its nominated-member provision."
+      ],
+      "rationale": "A. Incorrect. These professions do not reproduce the four fields expressly listed in the constitutional provision.\n\nB. Incorrect. Although such experience can be valuable, these are not the four categories named in Article 80(3).\n\nC. Incorrect. This list does not match the article's specified areas.\n\nD. Correct. Article 80(3) expressly names literature, science, art and social service for its nominated-member provision.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=67. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-polity-p01-008",
+      "chapterId": "ga-polity",
+      "topicId": "state-executive",
+      "objective": "Distinguish Governor's ordinary five-year term from unconditional fixed tenure",
+      "difficulty": "medium",
+      "text": "Which statement accurately describes a State Governor's term under Article 156 of India's Constitution?",
+      "options": [
+        "The Governor always holds office for exactly six years",
+        "The ordinary term is five years, subject to the other provisions of Article 156",
+        "The Governor remains in office only while a State Chief Minister consents",
+        "The term is fixed at three years without exception"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Article 156 specifies five years as the ordinary term, not six.",
+        "Article 156(3) gives a five-year term subject to preceding clauses, including the President's pleasure; its proviso also permits continuation until a successor enters office.",
+        "The constitutional term is not subject to the personal consent of the Chief Minister.",
+        "The article does not specify an unconditional three-year term."
+      ],
+      "rationale": "A. Incorrect. Article 156 specifies five years as the ordinary term, not six.\n\nB. Correct. Article 156(3) gives a five-year term subject to preceding clauses, including the President's pleasure; its proviso also permits continuation until a successor enters office.\n\nC. Incorrect. The constitutional term is not subject to the personal consent of the Chief Minister.\n\nD. Incorrect. The article does not specify an unconditional three-year term.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=101 ; https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=102. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-polity-p01-009",
+      "chapterId": "ga-polity",
+      "topicId": "federalism",
+      "objective": "Apply Article253 special legislative competence for implementing international agreements",
+      "difficulty": "difficult",
+      "text": "A hypothetical international treaty requires India to implement a measure that ordinarily falls within the State List. Which constitutional provision expressly empowers Parliament to legislate to implement international agreements, despite the ordinary distribution of legislative subjects?",
+      "options": [
+        "Article 40",
+        "Article 75",
+        "Article 243D",
+        "Article 253"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "Article 40 is a Directive Principle about village panchayats, not international treaty implementation.",
+        "Article 75 deals with Union Ministers and does not confer this special legislative competence.",
+        "Article 243D concerns seat reservation in Panchayats, not treaty-related parliamentary lawmaking.",
+        "Article 253 gives Parliament power to make laws to implement treaties, international agreements or decisions of international bodies notwithstanding the preceding provisions on legislative relations."
+      ],
+      "rationale": "A. Incorrect. Article 40 is a Directive Principle about village panchayats, not international treaty implementation.\n\nB. Incorrect. Article 75 deals with Union Ministers and does not confer this special legislative competence.\n\nC. Incorrect. Article 243D concerns seat reservation in Panchayats, not treaty-related parliamentary lawmaking.\n\nD. Correct. Article 253 gives Parliament power to make laws to implement treaties, international agreements or decisions of international bodies notwithstanding the preceding provisions on legislative relations.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=179. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-polity-p01-010",
+      "chapterId": "ga-polity",
+      "topicId": "state-legislatures",
+      "objective": "Apply both Article169 special-majority conditions to Legislative Assembly resolution",
+      "difficulty": "difficult",
+      "text": "Under Article 169(1), a State Legislative Assembly with 180 total members votes on a resolution asking Parliament to create a Legislative Council. Exactly 120 members are present and vote. What is the smallest number of affirmative votes that satisfies BOTH constitutional majority requirements?",
+      "options": [
+        "91",
+        "80",
+        "90",
+        "120"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "The resolution needs more than half of the Assembly's total membership, so at least 91 votes, and at least two-thirds of the 120 present and voting, or 80. Both conditions are first satisfied at 91.",
+        "80 satisfies the two-thirds-of-votes-cast requirement but is not a majority of the full 180-member Assembly.",
+        "90 is exactly half of the total membership, not a majority of it.",
+        "Unanimity among the 120 members voting is not required because 91 satisfies both thresholds."
+      ],
+      "rationale": "A. Correct. The resolution needs more than half of the Assembly's total membership, so at least 91 votes, and at least two-thirds of the 120 present and voting, or 80. Both conditions are first satisfied at 91.\n\nB. Incorrect. 80 satisfies the two-thirds-of-votes-cast requirement but is not a majority of the full 180-member Assembly.\n\nC. Incorrect. 90 is exactly half of the total membership, not a majority of it.\n\nD. Incorrect. Unanimity among the 120 members voting is not required because 91 satisfies both thresholds.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=107. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-culture-p01-001",
+      "chapterId": "ga-culture",
+      "topicId": "buddhist-architecture",
+      "objective": "Recognise harmika as the square railing structure above a Buddhist stupa dome",
+      "difficulty": "easy",
+      "text": "What is the architectural name for the small square railing-like structure at the top of the dome of a traditional Buddhist stupa?",
+      "options": [
+        "Mandapa",
+        "Harmika",
+        "Gopuram",
+        "Mihrab"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "A mandapa is a hall or pavilion, not this element on the top of a stupa.",
+        "The harmika is the square railing-like structure above the stupa's rounded mound.",
+        "A gopuram is an entrance tower associated particularly with South Indian temple complexes, not the square top structure of a stupa.",
+        "A mihrab is a directional prayer niche in mosque architecture, not a stupa feature."
+      ],
+      "rationale": "A. Incorrect. A mandapa is a hall or pavilion, not this element on the top of a stupa.\n\nB. Correct. The harmika is the square railing-like structure above the stupa's rounded mound.\n\nC. Incorrect. A gopuram is an entrance tower associated particularly with South Indian temple complexes, not the square top structure of a stupa.\n\nD. Incorrect. A mihrab is a directional prayer niche in mosque architecture, not a stupa feature.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://ccrtindia.gov.in/wp-content/uploads/2020/09/Pub_WCHS1.pdf#page=10. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-culture-p01-002",
+      "chapterId": "ga-culture",
+      "topicId": "traditional-textiles",
+      "objective": "Recognise Kalamkari textile decoration using hand painting or block printing",
+      "difficulty": "easy",
+      "text": "Which Indian textile art is especially associated with designs applied by hand painting with a pen or by hand block printing on fabric?",
+      "options": [
+        "Bidriware",
+        "Marble inlay",
+        "Kalamkari",
+        "Terracotta sculpture"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Bidriware is a decorated metal craft, rather than the fabric process described.",
+        "Marble inlay decorates stone surfaces, not this traditional painted or printed fabric.",
+        "Kalamkari is a textile art in which intricate motifs are created with a pen or carved printing blocks, including an established block-printing tradition in Andhra Pradesh.",
+        "Terracotta sculpture uses shaped and fired clay, not painted or printed textiles."
+      ],
+      "rationale": "A. Incorrect. Bidriware is a decorated metal craft, rather than the fabric process described.\n\nB. Incorrect. Marble inlay decorates stone surfaces, not this traditional painted or printed fabric.\n\nC. Correct. Kalamkari is a textile art in which intricate motifs are created with a pen or carved printing blocks, including an established block-printing tradition in Andhra Pradesh.\n\nD. Incorrect. Terracotta sculpture uses shaped and fired clay, not painted or printed textiles.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://www.india.gov.in/explore-india/odop/details/machilipatnam-kalamkari ; https://www.india.gov.in/explore-india/odop/details/kalamkari-block-printing ; https://handlooms.ap.gov.in/odopdistrict.html ; https://krishna.ap.gov.in/one-district-one-product/. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-culture-p01-003",
+      "chapterId": "ga-culture",
+      "topicId": "traditional-martial-arts",
+      "objective": "Identify traditional Kerala martial art Kalaripayattu",
+      "difficulty": "easy",
+      "text": "Which of these is a traditional martial art of Kerala, rather than a dance or theatre tradition?",
+      "options": [
+        "Mohiniyattam",
+        "Kutiyattam",
+        "Kathakali",
+        "Kalaripayattu"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "Mohiniyattam is a classical dance form, not the stated martial art.",
+        "Kutiyattam is a Sanskrit theatre tradition, not a martial-art discipline.",
+        "Kathakali is dance-drama, even though its performers may draw on physical training traditions.",
+        "Kalaripayattu is a traditional Kerala martial-art practice and an important part of regional cultural heritage."
+      ],
+      "rationale": "A. Incorrect. Mohiniyattam is a classical dance form, not the stated martial art.\n\nB. Incorrect. Kutiyattam is a Sanskrit theatre tradition, not a martial-art discipline.\n\nC. Incorrect. Kathakali is dance-drama, even though its performers may draw on physical training traditions.\n\nD. Correct. Kalaripayattu is a traditional Kerala martial-art practice and an important part of regional cultural heritage.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://www.keralatourism.org/kalaripayattu/. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-culture-p01-004",
+      "chapterId": "ga-culture",
+      "topicId": "puppetry",
+      "objective": "Identify Ravana Chhaya as Odisha shadow puppetry",
+      "difficulty": "easy",
+      "text": "The Odisha performing tradition called Ravana Chhaya uses figures held in front of a lighted screen. What kind of performance is it?",
+      "options": [
+        "Shadow puppetry",
+        "Metal casting",
+        "Mural painting",
+        "Textile embroidery"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Ravana Chhaya is a shadow-puppet tradition of Odisha, in which figures cast silhouettes onto a screen.",
+        "Metal casting creates objects from moulds; this tradition involves a live shadow performance.",
+        "Mural painting produces images on walls rather than moving silhouettes on a screen.",
+        "Embroidery decorates textiles with stitches, not a shadow theatre performance."
+      ],
+      "rationale": "A. Correct. Ravana Chhaya is a shadow-puppet tradition of Odisha, in which figures cast silhouettes onto a screen.\n\nB. Incorrect. Metal casting creates objects from moulds; this tradition involves a live shadow performance.\n\nC. Incorrect. Mural painting produces images on walls rather than moving silhouettes on a screen.\n\nD. Incorrect. Embroidery decorates textiles with stitches, not a shadow theatre performance.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://postagestamps.gov.in/Pdf/2026/Brochure%20-%20Puppets%20of%20India%20.pdf#page=10 ; https://ccrtindia.gov.in/scholarship-fellowship/scheme-for-scholarships-to-young-artistes/ ; https://anugola.odisha.gov.in/en/tourism-art-and-culture. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-culture-p01-005",
+      "chapterId": "ga-culture",
+      "topicId": "festivals",
+      "objective": "Identify four traditional rotating Kumbh Mela pilgrimage sites",
+      "difficulty": "medium",
+      "text": "Which combination consists of the four traditional pilgrimage venues among which the Kumbh Mela rotates?",
+      "options": [
+        "Haridwar, Varanasi, Ujjain and Nashik",
+        "Prayagraj, Haridwar, Ujjain and Nashik",
+        "Prayagraj, Mathura, Ujjain and Gaya",
+        "Nashik, Ayodhya, Puri and Haridwar"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Varanasi is an important pilgrimage city, but the four traditional rotating Kumbh venues include Prayagraj instead.",
+        "The four traditional rotating venues are Prayagraj, Haridwar, Ujjain and Nashik-Trimbakeshwar.",
+        "Mathura and Gaya are important pilgrimage sites, but are not in this four-venue list.",
+        "Ayodhya and Puri are not among the four traditional rotating Kumbh locations."
+      ],
+      "rationale": "A. Incorrect. Varanasi is an important pilgrimage city, but the four traditional rotating Kumbh venues include Prayagraj instead.\n\nB. Correct. The four traditional rotating venues are Prayagraj, Haridwar, Ujjain and Nashik-Trimbakeshwar.\n\nC. Incorrect. Mathura and Gaya are important pilgrimage sites, but are not in this four-venue list.\n\nD. Incorrect. Ayodhya and Puri are not among the four traditional rotating Kumbh locations.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://simhasthamahakumbh.maharashtra.gov.in/what-is-the-kumbh-mela ; https://ich.unesco.org/doc/src/33484-EN.pdf#page=6. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-culture-p01-006",
+      "chapterId": "ga-culture",
+      "topicId": "traditional-textiles",
+      "objective": "Associate Lucknow's Chikankari tradition with fine embroidery",
+      "difficulty": "medium",
+      "text": "An exhibition describes Lucknow's traditional Chikankari work. Which technique should visitors expect to see at its craft demonstration?",
+      "options": [
+        "Carving stone into relief figures",
+        "Casting metal in a mould",
+        "Working delicate embroidery stitches on fabric",
+        "Shaping clay on a potter's wheel"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Stone carving is a sculptural craft, not the textile technique used in Chikankari.",
+        "Metal casting is not the needle-and-thread work described by the Lucknow craft.",
+        "Chikankari is a delicate embroidery tradition of Lucknow, involving fine threadwork on fabric.",
+        "Pottery creates objects from clay rather than decorating fabric with embroidery."
+      ],
+      "rationale": "A. Incorrect. Stone carving is a sculptural craft, not the textile technique used in Chikankari.\n\nB. Incorrect. Metal casting is not the needle-and-thread work described by the Lucknow craft.\n\nC. Correct. Chikankari is a delicate embroidery tradition of Lucknow, involving fine threadwork on fabric.\n\nD. Incorrect. Pottery creates objects from clay rather than decorating fabric with embroidery.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://www.india.gov.in/explore-india/odop/details/lucknow-chikan-craft-lucknow-zardozi ; https://nri.up.gov.in/en/page/art-and-craft. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-culture-p01-007",
+      "chapterId": "ga-culture",
+      "topicId": "devotional-music",
+      "objective": "Recognise Qawwali as Sufi devotional group singing tradition",
+      "difficulty": "medium",
+      "text": "A musical gathering at a Sufi shrine features devotional poetry performed by a group of singers with rhythmic handclapping and instruments such as a harmonium and dholak. Which tradition best matches the description?",
+      "options": [
+        "Dhrupad",
+        "Tarana",
+        "Thumri",
+        "Qawwali"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "Dhrupad is a Hindustani classical vocal genre, but the specified shrine-based group singing and rhythmic accompaniment point to another tradition.",
+        "Tarana is a classical vocal form using rhythmic syllables; it is not the specific devotional assembly described here.",
+        "Thumri is a light-classical vocal genre, not the group Sufi devotional form described.",
+        "Qawwali is a Sufi devotional singing tradition often performed by groups, using rhythmic clapping and instrumental support."
+      ],
+      "rationale": "A. Incorrect. Dhrupad is a Hindustani classical vocal genre, but the specified shrine-based group singing and rhythmic accompaniment point to another tradition.\n\nB. Incorrect. Tarana is a classical vocal form using rhythmic syllables; it is not the specific devotional assembly described here.\n\nC. Incorrect. Thumri is a light-classical vocal genre, not the group Sufi devotional form described.\n\nD. Correct. Qawwali is a Sufi devotional singing tradition often performed by groups, using rhythmic clapping and instrumental support.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://ignca.gov.in/ICH/ich_detail/ich00023.pdf#page=1 ; https://archive.unesco-ichcap.org/eng/ek/sub2017_2/pdf_file/handbook_cd3.pdf#page=3. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-culture-p01-008",
+      "chapterId": "ga-culture",
+      "topicId": "traditional-textiles",
+      "objective": "Identify characteristic oil used to prepare Rogan textile-painting paste in Kutch",
+      "difficulty": "medium",
+      "text": "In the documented Rogan textile-painting technique of Kutch, a thick coloured paste is prepared using a particular plant-derived oil. Which oil is notably used in this process?",
+      "options": [
+        "Castor oil",
+        "Coconut oil",
+        "Mustard oil",
+        "Olive oil"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Castor oil is notably used in Kutch Rogan painting: it is processed into a thick medium for coloured designs on fabric.",
+        "Coconut oil is not the oil identified in the documented Rogan craft description used here.",
+        "Mustard oil is not the characteristic oil named in the Kutch Rogan painting source.",
+        "Olive oil is not the oil identified for this traditional textile-painting method."
+      ],
+      "rationale": "A. Correct. Castor oil is notably used in Kutch Rogan painting: it is processed into a thick medium for coloured designs on fabric.\n\nB. Incorrect. Coconut oil is not the oil identified in the documented Rogan craft description used here.\n\nC. Incorrect. Mustard oil is not the characteristic oil named in the Kutch Rogan painting source.\n\nD. Incorrect. Olive oil is not the oil identified for this traditional textile-painting method.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://www.handicrafts.nic.in/pdf/dc_hc_tender_ncdpd_adc_ng_20150121.pdf#page=4 ; https://www.incredibleindia.gov.in/en/gujarat/kutch/crafts-of-kutch-rogan-art ; https://ignca.gov.in/PDF_data/Report_Mapping_Indian_Textiles.pdf#page=107. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-culture-p01-009",
+      "chapterId": "ga-culture",
+      "topicId": "temple-architecture",
+      "objective": "Identify Panchayatana temple layout from one principal shrine and four corner shrines",
+      "difficulty": "difficult",
+      "text": "An archaeological site plan shows a principal temple surrounded by four smaller shrines, one at each corner of the enclosure. Which architectural layout is this arrangement characteristically called?",
+      "options": [
+        "A single-sanctum-only layout",
+        "Panchayatana",
+        "A chaitya hall",
+        "A stepped well complex"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "A single-sanctum-only design would not include the four subsidiary shrines described here.",
+        "The Panchayatana arrangement consists of a main shrine and four subsidiary shrines, characteristically at the corners, producing five shrines in total.",
+        "A chaitya is a Buddhist prayer-hall form; it is not the name of this five-shrine layout.",
+        "A stepped well is built to access water through descending steps, not this temple arrangement."
+      ],
+      "rationale": "A. Incorrect. A single-sanctum-only design would not include the four subsidiary shrines described here.\n\nB. Correct. The Panchayatana arrangement consists of a main shrine and four subsidiary shrines, characteristically at the corners, producing five shrines in total.\n\nC. Incorrect. A chaitya is a Buddhist prayer-hall form; it is not the name of this five-shrine layout.\n\nD. Incorrect. A stepped well is built to access water through descending steps, not this temple arrangement.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://www.asiguwahaticircle.gov.in/sivadol%20negheriting.html ; https://www.asiguwahaticircle.gov.in/publication/Suryapahar%20Museum%20at%20a%20glance.pdf#page=4. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    },
+    {
+      "id": "ssc:ga-culture-p01-010",
+      "chapterId": "ga-culture",
+      "topicId": "ancient-literature",
+      "objective": "Distinguish Vinaya Pitaka discipline from Sutta Pitaka discourses",
+      "difficulty": "difficult",
+      "text": "A researcher examines two sections of the Buddhist Tipitaka. The first deals with rules and conduct for monastics; the second preserves the Buddha's discourses. Which pair names those two sections in the correct order?",
+      "options": [
+        "Sutta Pitaka – Vinaya Pitaka",
+        "Abhidhamma Pitaka – Vinaya Pitaka",
+        "Vinaya Pitaka – Sutta Pitaka",
+        "Sutta Pitaka – Abhidhamma Pitaka"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "This reverses the order of the collection for discipline and the collection of discourses.",
+        "Abhidhamma concerns systematic doctrinal analysis; Vinaya concerns discipline, not the second section described as discourses.",
+        "Vinaya Pitaka is the collection of monastic disciplinary rules; Sutta Pitaka is the collection of discourses. This matches both sections in order.",
+        "Sutta is the discourse collection, not the first section on discipline; Abhidhamma is not the collection of discourses described."
+      ],
+      "rationale": "A. Incorrect. This reverses the order of the collection for discipline and the collection of discourses.\n\nB. Incorrect. Abhidhamma concerns systematic doctrinal analysis; Vinaya concerns discipline, not the second section described as discourses.\n\nC. Correct. Vinaya Pitaka is the collection of monastic disciplinary rules; Sutta Pitaka is the collection of discourses. This matches both sections in order.\n\nD. Incorrect. Sutta is the discourse collection, not the first section on discipline; Abhidhamma is not the collection of discourses described.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original chapter practice question, not PYQ. Official concept references: https://ignca.gov.in/online-digital-resources/jataka-stories/glossary/ ; https://ignca.gov.in/Asi_data/66430.pdf#page=143 ; https://ignca.gov.in/PDF_data/IGNCA_buddhagaya_report.pdf#page=31. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "practice"
+    }
+  ]
+}
