@@ -489,7 +489,10 @@ def authorized_carousel(now):
     if os.environ.get("IG_PUBLISH_ENABLED","") not in ("","true"):
         raise RuntimeError("Live carousel paused.")
     event=os.environ.get("GITHUB_EVENT_NAME")
-    if event=="schedule": return slot_for(now,os.environ.get("IG_CRON",""))
+    if event=="schedule":
+        from temporary_cron_test import CRON as TEST_CRON, authorize as authorize_test
+        if os.environ.get("IG_CRON")==TEST_CRON:return authorize_test("nursing",now)
+        return slot_for(now,os.environ.get("IG_CRON",""))
     if event=="issue_comment":
         mode,h=event_mode(now)
         if mode=="manual_once":
@@ -558,6 +561,8 @@ def main():
         if authorized_carousel(dt.datetime.now(TZ))!=(slot,h): raise RuntimeError("Carousel authorization changed before reservation.")
         check_carousel_checkout(opts.root)
         entry={"status":"reserved",**metadata,"caption":cap,"permalink_verified":False}
+        if slot=="2026-12-29-cron-test-nursing":
+            entry.update(trigger="extra_cron_test",github_run_id=os.environ["GITHUB_RUN_ID"])
         if slot=="manual-carousel-2026-12-29":
             entry["manual_once"]=True
             entry["manual_date"]="2026-12-29"
