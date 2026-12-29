@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m04-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "semantic-analogy",
+    "text": "A buyer is to a seller as a tenant is to which person?",
+    "options": [
+      "Builder",
+      "Landlord",
+      "Neighbour",
+      "Plumber"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. A builder constructs a building; that role does not define the other side of a rental agreement.\n\nB. Correct. A buyer and seller occupy opposite roles in a sale. A tenant and landlord occupy corresponding opposite roles in a rental agreement.\n\nC. Incorrect. A neighbour lives nearby but does not necessarily rent the tenant's accommodation.\n\nD. Incorrect. A plumber repairs pipes; that is unconnected to the other role in a rental agreement.",
+    "difficulty": "easy",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned mock-only question, not PYQ. SSC CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Match two roles defined by opposite sides of the same exchange",
+    "optionRationales": [
+      "A builder constructs a building; that role does not define the other side of a rental agreement.",
+      "A buyer and seller occupy opposite roles in a sale. A tenant and landlord occupy corresponding opposite roles in a rental agreement.",
+      "A neighbour lives nearby but does not necessarily rent the tenant's accommodation.",
+      "A plumber repairs pipes; that is unconnected to the other role in a rental agreement."
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "spatial-orientation",
+    "text": "Two signs are placed at opposite ends of a straight horizontal shelf, one at its left end and one at its right end. Which pair of arrows, written in left-sign then right-sign order, points toward the centre of the shelf from both ends?",
+    "options": [
+      "←, ←",
+      "←, →",
+      "→, →",
+      "→, ←"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The left sign would point away from the centre; only the right sign points inward.\n\nB. Incorrect. Both arrows point away from the centre.\n\nC. Incorrect. The left arrow points inward, but the right arrow points away from the centre.\n\nD. Correct. The left sign must point right, and the right sign must point left. Both then point inward.",
+    "difficulty": "easy",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned mock-only question, not PYQ. SSC CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Recognise two arrows converging along a straight horizontal line",
+    "optionRationales": [
+      "The left sign would point away from the centre; only the right sign points inward.",
+      "Both arrows point away from the centre.",
+      "The left arrow points inward, but the right arrow points away from the centre.",
+      "The left sign must point right, and the right sign must point left. Both then point inward."
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-classification",
+    "text": "Which collection of four numbers can be separated into two disjoint pairs having equal sums, using every number exactly once?",
+    "options": [
+      "2, 4, 7, 9",
+      "1, 4, 6, 8",
+      "2, 3, 6, 8",
+      "1, 2, 5, 7"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The pairs 2+9 and 4+7 each total 11.\n\nB. Incorrect. The total is 19, so it cannot be divided into two equal integer sums.\n\nC. Incorrect. The total is 19, which is odd and cannot be split into two equal integer sums.\n\nD. Incorrect. The total is 15, which is odd and cannot be split into two equal integer sums.",
+    "difficulty": "easy",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned mock-only question, not PYQ. SSC CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Partition four distinct numbers into two pairs with equal sums",
+    "optionRationales": [
+      "The pairs 2+9 and 4+7 each total 11.",
+      "The total is 19, so it cannot be divided into two equal integer sums.",
+      "The total is 19, which is odd and cannot be split into two equal integer sums.",
+      "The total is 15, which is odd and cannot be split into two equal integer sums."
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "classification",
+    "text": "A label is valid if it contains exactly one hyphen, with at least one character on each side. Which label is valid?",
+    "options": [
+      "-AB",
+      "A-B2",
+      "AB-",
+      "A--B"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. There is nothing before the hyphen, so the first field is empty.\n\nB. Correct. It contains one hyphen, with A before it and B2 after it. Both fields are nonempty.\n\nC. Incorrect. There is nothing after the hyphen, so the second field is empty.\n\nD. Incorrect. There are two hyphens, but the rule allows exactly one.",
+    "difficulty": "easy",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned mock-only question, not PYQ. SSC CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Distinguish a formatting rule requiring a single separator and two nonempty fields",
+    "optionRationales": [
+      "There is nothing before the hyphen, so the first field is empty.",
+      "It contains one hyphen, with A before it and B2 after it. Both fields are nonempty.",
+      "There is nothing after the hyphen, so the second field is empty.",
+      "There are two hyphens, but the rule allows exactly one."
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "text": "Treat A, E, I, O and U as vowels. Which word contains exactly two different vowel letters?",
+    "options": [
+      "LEVEL",
+      "AUDIO",
+      "PAPER",
+      "CIVIC"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. LEVEL contains E twice, but only one different vowel letter.\n\nB. Incorrect. AUDIO contains A, U, I and O, four different vowel letters.\n\nC. Correct. PAPER contains A and E, exactly two different vowel letters.\n\nD. Incorrect. CIVIC contains I twice but no other vowel letter, so it has only one different vowel.",
+    "difficulty": "easy",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned mock-only question, not PYQ. SSC CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Count different vowel letters rather than repeated vowel occurrences",
+    "optionRationales": [
+      "LEVEL contains E twice, but only one different vowel letter.",
+      "AUDIO contains A, U, I and O, four different vowel letters.",
+      "PAPER contains A and E, exactly two different vowel letters.",
+      "CIVIC contains I twice but no other vowel letter, so it has only one different vowel."
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "symbolic-classification",
+    "text": "In a row of three symbols, the middle symbol must match exactly one of the two end symbols. Which row meets this rule?",
+    "options": [
+      "○ △ □",
+      "○ ○ ○",
+      "△ ○ ○",
+      "△ ○ △"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The middle triangle matches neither end symbol.\n\nB. Incorrect. The middle circle matches both ends, not exactly one.\n\nC. Correct. The middle circle matches the right circle but not the left triangle.\n\nD. Incorrect. The middle circle matches neither triangle.",
+    "difficulty": "easy",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned mock-only question, not PYQ. SSC CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Recognise equality to exactly one neighbour in a three-symbol row",
+    "optionRationales": [
+      "The middle triangle matches neither end symbol.",
+      "The middle circle matches both ends, not exactly one.",
+      "The middle circle matches the right circle but not the left triangle.",
+      "The middle circle matches neither triangle."
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-classification",
+    "text": "Three unit squares form an L shape: two squares side by side in the top row, and one directly beneath the left square. Counting only unit edges on the outside boundary, how many exposed edges are there?",
+    "options": [
+      "6",
+      "10",
+      "12",
+      "8"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Six omits two exposed edges.\n\nB. Incorrect. Ten would result if only one shared edge pair were removed. There are two full shared edges.\n\nC. Incorrect. Twelve counts all four edges of each of the three squares, including internal edges twice.\n\nD. Correct. There are 3×4=12 edge occurrences. The two shared edges each remove two occurrences from the outside boundary, leaving 12−4=8.",
+    "difficulty": "easy",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned mock-only question, not PYQ. SSC CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Count exposed boundary edges of an L-shaped arrangement of unit squares",
+    "optionRationales": [
+      "Six omits two exposed edges.",
+      "Ten would result if only one shared edge pair were removed. There are two full shared edges.",
+      "Twelve counts all four edges of each of the three squares, including internal edges twice.",
+      "There are 3×4=12 edge occurrences. The two shared edges each remove two occurrences from the outside boundary, leaving 12−4=8."
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "arithmetical-reasoning",
+    "text": "Two numbers differ by 9. Which operation is guaranteed to keep their difference equal to 9?",
+    "options": [
+      "Add 5 to both numbers",
+      "Multiply both by 2",
+      "Add 5 to the larger number only",
+      "Subtract 2 from the smaller number only"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Adding the same amount to both leaves their difference unchanged.\n\nB. Incorrect. Multiplying both by 2 doubles their difference to 18.\n\nC. Incorrect. Adding 5 only to the larger number increases the difference to 14.\n\nD. Incorrect. Subtracting 2 only from the smaller number increases the difference to 11.",
+    "difficulty": "easy",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned mock-only question, not PYQ. SSC CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Identify an operation on two numbers that preserves their original difference",
+    "optionRationales": [
+      "Adding the same amount to both leaves their difference unchanged.",
+      "Multiplying both by 2 doubles their difference to 18.",
+      "Adding 5 only to the larger number increases the difference to 14.",
+      "Subtracting 2 only from the smaller number increases the difference to 11."
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "critical-thinking",
+    "text": "A student must choose a different fruit on each of three consecutive days. Which three-day list follows the rule?",
+    "options": [
+      "Apple, banana, apple",
+      "Mango, mango, orange",
+      "Orange, banana, banana",
+      "Apple, mango, orange"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Apple occurs on both the first and third days.\n\nB. Incorrect. Mango occurs on both the first and second days.\n\nC. Incorrect. Banana occurs on both the second and third days.\n\nD. Correct. Apple, mango and orange are all different, so no fruit repeats.",
+    "difficulty": "easy",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned mock-only question, not PYQ. SSC CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Recognise an example that satisfies a stated non-repeating choice rule",
+    "optionRationales": [
+      "Apple occurs on both the first and third days.",
+      "Mango occurs on both the first and second days.",
+      "Banana occurs on both the second and third days.",
+      "Apple, mango and orange are all different, so no fruit repeats."
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-classification",
+    "text": "Which three-digit number is divisible by its first digit but not by its last digit?",
+    "options": [
+      "246",
+      "327",
+      "527",
+      "164"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 246 is divisible by both 2 and 6, so it fails the requirement that the last digit not divide it.\n\nB. Correct. 327 is divisible by 3 because its digits sum to 12. It leaves remainder 5 when divided by 7, so it is not divisible by its last digit.\n\nC. Incorrect. 527 ends in 7 and is not divisible by its first digit 5, since it does not end in 0 or 5.\n\nD. Incorrect. 164 is divisible by 1 and by 4, so it does not meet the second condition.",
+    "difficulty": "easy",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned mock-only question, not PYQ. SSC CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Identify a three-digit number divisible by its first digit but not its last digit",
+    "optionRationales": [
+      "246 is divisible by both 2 and 6, so it fails the requirement that the last digit not divide it.",
+      "327 is divisible by 3 because its digits sum to 12. It leaves remainder 5 when divided by 7, so it is not divisible by its last digit.",
+      "527 ends in 7 and is not divisible by its first digit 5, since it does not end in 0 or 5.",
+      "164 is divisible by 1 and by 4, so it does not meet the second condition."
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "text": "Five beads are arranged in a circular ring. Each bead must have a different colour from both of its immediate neighbours, including the first and fifth beads. What is the minimum number of colours needed?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "5"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Two colours alternating around an odd-length ring would make the first and fifth beads the same. Three colours suffice, for example red, blue, red, blue, green.\n\nB. Incorrect. Alternating two colours gives red, blue, red, blue, red. The first and last beads touch and would have the same colour.\n\nC. Incorrect. Four colours work, but the example with three shows that four is not the minimum.\n\nD. Incorrect. Five different colours are unnecessary because a colour can be reused on nonadjacent beads.",
+    "difficulty": "medium",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned mock-only question, not PYQ. SSC CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Determine the minimum colours needed for an odd cycle with adjacent positions different",
+    "optionRationales": [
+      "Two colours alternating around an odd-length ring would make the first and fifth beads the same. Three colours suffice, for example red, blue, red, blue, green.",
+      "Alternating two colours gives red, blue, red, blue, red. The first and last beads touch and would have the same colour.",
+      "Four colours work, but the example with three shows that four is not the minimum.",
+      "Five different colours are unnecessary because a colour can be reused on nonadjacent beads."
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "indexing",
+    "text": "A list initially contains P, Q, R and S in that order. First insert T immediately before the item currently in position 3. Then insert U immediately after the item currently in position 4 of the updated list. What is the final list?",
+    "options": [
+      "P Q T U R S",
+      "P Q R T U S",
+      "P Q T R U S",
+      "P T Q R U S"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. After the first insertion, position 4 is R, not T. U must be placed after R.\n\nB. Incorrect. T must go before the original position-3 item R, not after it.\n\nC. Correct. The first insertion gives P Q T R S. R is now position 4, so U is inserted after R, giving P Q T R U S.\n\nD. Incorrect. T is inserted before position 3 (R), not before Q in position 2.",
+    "difficulty": "medium",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned mock-only question, not PYQ. SSC CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Reconstruct a list after item insertion using explicit changing position labels",
+    "optionRationales": [
+      "After the first insertion, position 4 is R, not T. U must be placed after R.",
+      "T must go before the original position-3 item R, not after it.",
+      "The first insertion gives P Q T R S. R is now position 4, so U is inserted after R, giving P Q T R U S.",
+      "T is inserted before position 3 (R), not before Q in position 2."
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "text": "A two-letter code is formed from A, E, K and M, with a letter allowed to repeat. Exactly one of the two positions must contain a vowel, A or E. How many codes are possible?",
+    "options": [
+      "4",
+      "8",
+      "12",
+      "16"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Four counts only the arrangements with the vowel in one fixed position. It could be first or second.\n\nB. Correct. Choose the vowel position in two ways, its letter in two ways, and the consonant in two ways. There are 2×2×2=8 valid codes.\n\nC. Incorrect. Twelve includes some codes with either two vowels or two consonants, which are forbidden.\n\nD. Incorrect. Sixteen is the count with any of four letters at both positions and no vowel rule.",
+    "difficulty": "medium",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned mock-only question, not PYQ. SSC CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Count valid two-letter codes with one vowel at either end but not both",
+    "optionRationales": [
+      "Four counts only the arrangements with the vowel in one fixed position. It could be first or second.",
+      "Choose the vowel position in two ways, its letter in two ways, and the consonant in two ways. There are 2×2×2=8 valid codes.",
+      "Twelve includes some codes with either two vowels or two consonants, which are forbidden.",
+      "Sixteen is the count with any of four letters at both positions and no vowel rule."
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "text": "The terms of a sequence have alternating positive and negative signs. Their absolute values are 2, 5, 10 and 17, increasing by consecutive odd numbers 3, 5 and 7. If the terms are 2, −5, 10, −17, what is the next term?",
+    "options": [
+      "−26",
+      "24",
+      "−24",
+      "26"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The next absolute value is 26, but the sign must alternate from negative to positive.\n\nB. Incorrect. The next increment is 9, not 7. Adding 7 again would give 24.\n\nC. Incorrect. This incorrectly repeats the negative sign and the most recent increment.\n\nD. Correct. The next odd increment is 9, so the absolute value is 17+9=26. The sign changes to positive, giving 26.",
+    "difficulty": "medium",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned mock-only question, not PYQ. SSC CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Continue a sequence with alternating sign and absolute values increasing by odd increments",
+    "optionRationales": [
+      "The next absolute value is 26, but the sign must alternate from negative to positive.",
+      "The next increment is 9, not 7. Adding 7 again would give 24.",
+      "This incorrectly repeats the negative sign and the most recent increment.",
+      "The next odd increment is 9, so the absolute value is 17+9=26. The sign changes to positive, giving 26."
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "text": "Four cards are in the order D, B, A, C. They must be arranged alphabetically as A, B, C, D. In one move, only two immediately neighbouring cards may be swapped. What is the minimum number of moves?",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "6"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. D is out of order with B, A and C, and B is out of order with A. Each adjacent swap can remove at most one such pair, so at least four moves are needed. Four suffice: DBAC→BDAC→BADC→BACD→ABCD.\n\nB. Incorrect. Two moves cannot remove all four initially out-of-order pairs; each adjacent swap removes at most one.\n\nC. Incorrect. Moving D to the last position takes three adjacent swaps, but B and A still need one swap.\n\nD. Incorrect. Six moves are not necessary because a four-move sequence reaches the required order.",
+    "difficulty": "medium",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned mock-only question, not PYQ. SSC CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Minimise adjacent-only swaps by counting out-of-order pairs",
+    "optionRationales": [
+      "D is out of order with B, A and C, and B is out of order with A. Each adjacent swap can remove at most one such pair, so at least four moves are needed. Four suffice: DBAC→BDAC→BADC→BACD→ABCD.",
+      "Two moves cannot remove all four initially out-of-order pairs; each adjacent swap removes at most one.",
+      "Moving D to the last position takes three adjacent swaps, but B and A still need one swap.",
+      "Six moves are not necessary because a four-move sequence reaches the required order."
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "text": "A network is a tree: any two vertices are joined by exactly one simple path. The path from root O to X has 7 edges and the path from O to Y has 5 edges. The path from X to Y has 6 edges. How many edges are shared by the two paths starting at O?",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "6"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Two shared edges would leave 7+5−4=8 edges between X and Y, not six.\n\nB. Correct. The shared part is used in both root paths but not in the direct X–Y path. If it contains k edges, 7+5−2k=6, so k=3.\n\nC. Incorrect. Five shared edges would put Y on the O–X path, leaving a distance of only two edges.\n\nD. Incorrect. Six exceeds the total length of the shorter O–Y path, which has only five edges.",
+    "difficulty": "medium",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned mock-only question, not PYQ. SSC CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Count shared edges of two root paths in a tree from their path lengths and mutual distance",
+    "optionRationales": [
+      "Two shared edges would leave 7+5−4=8 edges between X and Y, not six.",
+      "The shared part is used in both root paths but not in the direct X–Y path. If it contains k edges, 7+5−2k=6, so k=3.",
+      "Five shared edges would put Y on the O–X path, leaving a distance of only two edges.",
+      "Six exceeds the total length of the shorter O–Y path, which has only five edges."
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "visual-discrimination",
+    "text": "The reference row of six cells is X . X . . X, where X is a marked cell and a dot is empty. Which option has exactly the same number of marked cells as the reference, but no marked cell in the same position?",
+    "options": [
+      "X X . . . X",
+      ". X X . X .",
+      ". X . X X .",
+      ". X . . X ."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. It has three marks, but the first and sixth positions are shared with the reference.\n\nB. Incorrect. It has three marks, but the third position is marked in both rows.\n\nC. Correct. The reference marks positions 1, 3 and 6. This row marks positions 2, 4 and 5. Both have three marks and their marked positions never coincide.\n\nD. Incorrect. It has only two marks, at positions 2 and 5, so its number of marks is different.",
+    "difficulty": "medium",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned mock-only question, not PYQ. SSC CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Identify a grid row that has the same count of marked cells but a different position pattern",
+    "optionRationales": [
+      "It has three marks, but the first and sixth positions are shared with the reference.",
+      "It has three marks, but the third position is marked in both rows.",
+      "The reference marks positions 1, 3 and 6. This row marks positions 2, 4 and 5. Both have three marks and their marked positions never coincide.",
+      "It has only two marks, at positions 2 and 5, so its number of marks is different."
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "text": "Five distinct points A, B, C, D and E lie on a flat sheet. A, B and C lie on one straight line. No other set of three of the five points is collinear. How many different non-degenerate triangles can be formed by choosing any three of the five points as vertices?",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "9"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Six omits valid choices of vertices; there are ten possible three-point selections before exclusions.\n\nB. Incorrect. Eight would exclude two triples, but the stem identifies only one collinear triple.\n\nC. Incorrect. Ten counts all three-point selections, including the collinear triple A, B, C, which cannot form a non-degenerate triangle.\n\nD. Correct. Choose any three of five points, giving 5×4×3/(3×2×1)=10 choices. Exactly one choice, A B C, is collinear, leaving 10−1=9 triangles.",
+    "difficulty": "medium",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned mock-only question, not PYQ. SSC CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Count non-collinear triangles selectable from five points when exactly one triple is collinear",
+    "optionRationales": [
+      "Six omits valid choices of vertices; there are ten possible three-point selections before exclusions.",
+      "Eight would exclude two triples, but the stem identifies only one collinear triple.",
+      "Ten counts all three-point selections, including the collinear triple A, B, C, which cannot form a non-degenerate triangle.",
+      "Choose any three of five points, giving 5×4×3/(3×2×1)=10 choices. Exactly one choice, A B C, is collinear, leaving 10−1=9 triangles."
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "critical-thinking",
+    "text": "Two reports record times for two different events: 09:12 on clock P and 09:15 on clock Q. The clocks may not agree with one another. Which additional information would establish which event actually happened first?",
+    "options": [
+      "How the readings of clocks P and Q relate to the same accurate time at the events",
+      "The colour of the two clock faces",
+      "The number of people who read each report",
+      "Whether the two reports use the same font"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Knowing the difference between each clock reading and a common accurate time lets the events be compared on one time scale.\n\nB. Incorrect. Clock colours do not establish the time offset between the clocks.\n\nC. Incorrect. The number of readers has no bearing on when the events occurred.\n\nD. Incorrect. A common font does not guarantee that different clocks show the same time.",
+    "difficulty": "medium",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned mock-only question, not PYQ. SSC CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Identify the necessary missing fact for comparing timestamps recorded by different clocks",
+    "optionRationales": [
+      "Knowing the difference between each clock reading and a common accurate time lets the events be compared on one time scale.",
+      "Clock colours do not establish the time offset between the clocks.",
+      "The number of readers has no bearing on when the events occurred.",
+      "A common font does not guarantee that different clocks show the same time."
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "text": "A meeting was held on 4 June and another on 16 June of the same year. A third meeting is scheduled on the date exactly halfway between them, counting equal elapsed days from each meeting. What is the date?",
+    "options": [
+      "9 June",
+      "10 June",
+      "11 June",
+      "12 June"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 9 June is five elapsed days after 4 June and seven before 16 June, not halfway.\n\nB. Correct. The meetings are twelve elapsed days apart. Half is six, so 4 June plus six days is 10 June, also six days before 16 June.\n\nC. Incorrect. 11 June is seven days after 4 June and five before 16 June.\n\nD. Incorrect. 12 June is eight days after 4 June and four before 16 June.",
+    "difficulty": "medium",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned mock-only question, not PYQ. SSC CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Find the calendar midpoint of two dates by equal elapsed-day intervals",
+    "optionRationales": [
+      "9 June is five elapsed days after 4 June and seven before 16 June, not halfway.",
+      "The meetings are twelve elapsed days apart. Half is six, so 4 June plus six days is 10 June, also six days before 16 June.",
+      "11 June is seven days after 4 June and five before 16 June.",
+      "12 June is eight days after 4 June and four before 16 June."
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-r21",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "text": "A strip has eight cells in one row. Place a two-cell block and a three-cell block on it, each covering consecutive cells. Blocks must not overlap, and at least one empty cell must separate them. The two blocks are distinguishable by their lengths. How many placements are possible?",
+    "options": [
+      "6",
+      "10",
+      "12",
+      "18"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Six counts the placements in only one order of the two distinguishable blocks.\n\nB. Incorrect. Ten omits some placements with the three-cell block before the two-cell block.\n\nC. Correct. Five cells are occupied and one of the other three cells must separate the blocks. The two remaining empty cells can be distributed among the left end, gap and right end in six ways. There are two orders of the blocks, giving 6×2=12.\n\nD. Incorrect. Eighteen assumes more gap distributions than are available once the mandatory separating cell is reserved.",
+    "difficulty": "difficult",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned mock-only question, not PYQ. SSC CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Count placements of two different length blocks on a strip with at least one separating cell",
+    "optionRationales": [
+      "Six counts the placements in only one order of the two distinguishable blocks.",
+      "Ten omits some placements with the three-cell block before the two-cell block.",
+      "Five cells are occupied and one of the other three cells must separate the blocks. The two remaining empty cells can be distributed among the left end, gap and right end in six ways. There are two orders of the blocks, giving 6×2=12.",
+      "Eighteen assumes more gap distributions than are available once the mandatory separating cell is reserved."
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-r22",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-classification",
+    "text": "Use the digits 0, 2, 3, 5, 7 and 9 exactly once in total to form two three-digit numbers. Neither number may start with 0. What is the greatest possible difference between the larger number and the smaller number?",
+    "options": [
+      "756",
+      "740",
+      "745",
+      "772"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 756 is below 772. The proposed maximum cannot be 756 when the valid numbers 975 and 203 already differ by 772.\n\nB. Incorrect. 740 is below the maximum; the largest digits can occupy the higher-value positions of the greater number.\n\nC. Incorrect. 745 is not maximal. Putting 9 in the hundreds position of the larger number and 2 in the hundreds position of the smaller number leaves more room for maximising the remaining difference.\n\nD. Correct. For the largest difference, choose hundreds digits 9 and 2, then maximise the tens difference using 7 and 0, and the units difference using 5 and 3. The numbers 975 and 203 differ by 772.",
+    "difficulty": "difficult",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned mock-only question, not PYQ. SSC CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Maximise difference of two three-digit numbers when each of six digits is used exactly once",
+    "optionRationales": [
+      "756 is below 772. The proposed maximum cannot be 756 when the valid numbers 975 and 203 already differ by 772.",
+      "740 is below the maximum; the largest digits can occupy the higher-value positions of the greater number.",
+      "745 is not maximal. Putting 9 in the hundreds position of the larger number and 2 in the hundreds position of the smaller number leaves more room for maximising the remaining difference.",
+      "For the largest difference, choose hundreds digits 9 and 2, then maximise the tens difference using 7 and 0, and the units difference using 5 and 3. The numbers 975 and 203 differ by 772."
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-r23",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-completion",
+    "text": "Six positions form a circle. Place exactly three black beads and three white beads, one at each position. Two patterns are considered identical if rotating the circle makes them match. Reflections are not automatically considered identical. How many distinct patterns are possible?",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "20"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Three would merge the two opposite cyclic orders of the gap pattern (2,1,0) even though they are not rotations of one another.\n\nB. Correct. Read clockwise and count white beads between consecutive black beads. The three gap counts total 3. Up to rotation, the possible gap patterns are (3,0,0), (2,1,0), (2,0,1), and (1,1,1). That gives four circular patterns.\n\nC. Incorrect. Six would count some rotated versions of the same gap sequence as different patterns.\n\nD. Incorrect. Twenty is the number of ways to choose three marked positions among six fixed numbered positions. It counts rotated copies separately.",
+    "difficulty": "difficult",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned mock-only question, not PYQ. SSC CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Count circular two-colour patterns up to rotation but not reflection using gap sequences",
+    "optionRationales": [
+      "Three would merge the two opposite cyclic orders of the gap pattern (2,1,0) even though they are not rotations of one another.",
+      "Read clockwise and count white beads between consecutive black beads. The three gap counts total 3. Up to rotation, the possible gap patterns are (3,0,0), (2,1,0), (2,0,1), and (1,1,1). That gives four circular patterns.",
+      "Six would count some rotated versions of the same gap sequence as different patterns.",
+      "Twenty is the number of ways to choose three marked positions among six fixed numbered positions. It counts rotated copies separately."
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-r24",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "text": "Eight distinct points A, B, C, D, E, F, G and H occur in that order around a circle. A straight chord AD is drawn. How many chords joining two of the remaining six points cross AD at a point strictly inside the circle?",
+    "options": [
+      "8",
+      "6",
+      "12",
+      "15"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. B and C lie on one open arc from A to D; E, F, G and H lie on the other. A chord crosses AD internally exactly when its endpoints lie on opposite arcs, giving 2×4=8.\n\nB. Incorrect. Six would omit two of the possible cross-arc pairs.\n\nC. Incorrect. Twelve overcounts; there are only two eligible endpoints on one arc and four on the other.\n\nD. Incorrect. Fifteen counts all unordered pairs among six points, including pairs on the same arc that do not cross AD.",
+    "difficulty": "difficult",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned mock-only question, not PYQ. SSC CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Count crossing chords connecting vertices on opposite open arcs of a circle",
+    "optionRationales": [
+      "B and C lie on one open arc from A to D; E, F, G and H lie on the other. A chord crosses AD internally exactly when its endpoints lie on opposite arcs, giving 2×4=8.",
+      "Six would omit two of the possible cross-arc pairs.",
+      "Twelve overcounts; there are only two eligible endpoints on one arc and four on the other.",
+      "Fifteen counts all unordered pairs among six points, including pairs on the same arc that do not cross AD."
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-r25",
+    "chapterId": "reasoning-logical",
+    "topicId": "arithmetical-reasoning",
+    "text": "Four boxes A, B, C and D have unknown weights. Six signed weight differences in kilograms are recorded: A−B=2, A−C=6, A−D=9, B−C=3, B−D=7, C−D=4. Exactly one of the six readings is wrong. Which single correction makes all six consistent?",
+    "options": [
+      "Change A−B to 3",
+      "Change B−D to 6",
+      "Change A−C to 5",
+      "Change C−D to 3"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Changing A−B leaves A−D−(C−D)=9−4=5, which still contradicts the recorded A−C=6.\n\nB. Incorrect. Changing B−D leaves A−C=6 contradicted by A−B+B−C=2+3=5.\n\nC. Correct. Both independent paths give A−C=2+3=5 and A−D−(C−D)=9−4=5. All other differences are consistent, for example D=1, C=5, B=8, A=10. Correct A−C to 5.\n\nD. Incorrect. Changing C−D leaves A−B+B−C=5, which still contradicts A−C=6.",
+    "difficulty": "difficult",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original syllabus-aligned mock-only question, not PYQ. SSC CGL 2026 §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "objective": "Locate and correct the sole inconsistent signed difference using redundant comparison paths",
+    "optionRationales": [
+      "Changing A−B leaves A−D−(C−D)=9−4=5, which still contradicts the recorded A−C=6.",
+      "Changing B−D leaves A−C=6 contradicted by A−B+B−C=2+3=5.",
+      "Both independent paths give A−C=2+3=5 and A−D−(C−D)=9−4=5. All other differences are consistent, for example D=1, C=5, B=8, A=10. Correct A−C to 5.",
+      "Changing C−D leaves A−B+B−C=5, which still contradicts A−C=6."
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  }
+]

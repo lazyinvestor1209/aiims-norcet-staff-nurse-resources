@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m04-e01",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify sparse as thinly scattered rather than dense",
+    "difficulty": "easy",
+    "text": "The hillside had sparse vegetation, with large areas of bare ground. What does sparse mean?",
+    "options": [
+      "Very colourful",
+      "Closely packed",
+      "Thinly scattered",
+      "Tall and strong"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Colour is not the characteristic described; the bare patches show how little vegetation is present.",
+      "Closely packed vegetation would leave few gaps, the opposite of this context.",
+      "Sparse means occurring in small amounts or spread thinly, which explains the large bare areas.",
+      "Height and strength are unrelated to how closely plants are spread."
+    ],
+    "rationale": "A. Incorrect. Colour is not the characteristic described; the bare patches show how little vegetation is present.\n\nB. Incorrect. Closely packed vegetation would leave few gaps, the opposite of this context.\n\nC. Correct. Sparse means occurring in small amounts or spread thinly, which explains the large bare areas.\n\nD. Incorrect. Height and strength are unrelated to how closely plants are spread.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-e02",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Identify occupied as the contextual opposite of vacant",
+    "difficulty": "easy",
+    "text": "Choose the opposite of vacant in the phrase a vacant seat.",
+    "options": [
+      "Reserved",
+      "Occupied",
+      "Broken",
+      "Narrow"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Reserved can describe a seat set aside for someone, but it may still be empty.",
+      "Vacant means empty or unoccupied. Occupied means someone is using the seat, the direct opposite.",
+      "Broken describes condition, not whether a person is using the seat.",
+      "Narrow describes size, not occupancy."
+    ],
+    "rationale": "A. Incorrect. Reserved can describe a seat set aside for someone, but it may still be empty.\n\nB. Correct. Vacant means empty or unoccupied. Occupied means someone is using the seat, the direct opposite.\n\nC. Incorrect. Broken describes condition, not whether a person is using the seat.\n\nD. Incorrect. Narrow describes size, not occupancy.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-e03",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Recognise standard spelling of vacuum",
+    "difficulty": "easy",
+    "text": "Choose the correctly spelt word meaning a space containing little or no matter.",
+    "options": [
+      "Vacuum",
+      "Vaccum",
+      "Vacum",
+      "Vacuume"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Vacuum is the standard spelling, with two consecutive u letters and one c.",
+      "Vaccum wrongly doubles c and has only one u.",
+      "Vacum omits the second u.",
+      "Vacuume adds an unnecessary final e."
+    ],
+    "rationale": "A. Correct. Vacuum is the standard spelling, with two consecutive u letters and one c.\n\nB. Incorrect. Vaccum wrongly doubles c and has only one u.\n\nC. Incorrect. Vacum omits the second u.\n\nD. Incorrect. Vacuume adds an unnecessary final e.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-e04",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Interpret keep one's fingers crossed as hoping for a favourable outcome",
+    "difficulty": "easy",
+    "text": "I am keeping my fingers crossed for the interview result. What does the expression mean?",
+    "options": [
+      "I am hiding the result.",
+      "I am planning to avoid the interview.",
+      "I know I have been selected.",
+      "I hope the result will be favourable."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The idiom does not refer to concealing information.",
+      "It expresses hope, not avoidance of the interview.",
+      "Hoping for success does not mean that selection is already certain.",
+      "Keeping one's fingers crossed means hoping that something will turn out well."
+    ],
+    "rationale": "A. Incorrect. The idiom does not refer to concealing information.\n\nB. Incorrect. It expresses hope, not avoidance of the interview.\n\nC. Incorrect. Hoping for success does not mean that selection is already certain.\n\nD. Correct. Keeping one's fingers crossed means hoping that something will turn out well.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-e05",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Identify granary as a building for storing grain",
+    "difficulty": "easy",
+    "text": "Which single word means a building used for storing grain?",
+    "options": [
+      "Greenhouse",
+      "Granary",
+      "Dairy",
+      "Bakery"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "A greenhouse is used to grow plants under controlled conditions.",
+      "A granary is a building or storehouse used to keep harvested grain.",
+      "A dairy is associated with milk and milk products.",
+      "A bakery is a place where bread and other baked goods are made or sold."
+    ],
+    "rationale": "A. Incorrect. A greenhouse is used to grow plants under controlled conditions.\n\nB. Correct. A granary is a building or storehouse used to keep harvested grain.\n\nC. Incorrect. A dairy is associated with milk and milk products.\n\nD. Incorrect. A bakery is a place where bread and other baked goods are made or sold.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-e06",
+    "chapterId": "english-grammar",
+    "topicId": "noun-plurals",
+    "objective": "Recognise the irregular plural phenomena of phenomenon",
+    "difficulty": "easy",
+    "text": "Complete the sentence: The scientist recorded two unusual ___ during the experiment.",
+    "options": [
+      "phenomenons",
+      "phenomenon",
+      "phenomena",
+      "phenomenas"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Phenomenons is not the standard plural form of phenomenon.",
+      "Phenomenon is singular and does not fit the word two.",
+      "Phenomena is the standard plural of phenomenon and correctly describes more than one event.",
+      "Phenomena is already plural, so adding s is unnecessary and incorrect."
+    ],
+    "rationale": "A. Incorrect. Phenomenons is not the standard plural form of phenomenon.\n\nB. Incorrect. Phenomenon is singular and does not fit the word two.\n\nC. Correct. Phenomena is the standard plural of phenomenon and correctly describes more than one event.\n\nD. Incorrect. Phenomena is already plural, so adding s is unnecessary and incorrect.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-e07",
+    "chapterId": "english-grammar",
+    "topicId": "prepositions",
+    "objective": "Select on after keen when expressing enthusiasm for an activity",
+    "difficulty": "easy",
+    "text": "Complete the sentence: Naina is keen ___ learning how to swim.",
+    "options": [
+      "on",
+      "at",
+      "to",
+      "for"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Keen on is the usual expression before an activity in the -ing form.",
+      "Good at can describe ability, but keen at does not express enthusiasm in this construction.",
+      "Keen to can be followed by the base verb learn, but it cannot be followed by learning in this sentence.",
+      "Keen for may introduce some noun phrases expressing desire, but keen for learning is not the standard construction here."
+    ],
+    "rationale": "A. Correct. Keen on is the usual expression before an activity in the -ing form.\n\nB. Incorrect. Good at can describe ability, but keen at does not express enthusiasm in this construction.\n\nC. Incorrect. Keen to can be followed by the base verb learn, but it cannot be followed by learning in this sentence.\n\nD. Incorrect. Keen for may introduce some noun phrases expressing desire, but keen for learning is not the standard construction here.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-e08",
+    "chapterId": "english-grammar",
+    "topicId": "possessives-and-contractions",
+    "objective": "Distinguish possessive its from contraction it's",
+    "difficulty": "easy",
+    "text": "Choose the correct pair: The bird repaired ___ nest because ___ expecting heavy rain.",
+    "options": [
+      "it's; its",
+      "its; its",
+      "it's; it's",
+      "its; it's"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The first blank needs possession and the second needs the contraction it is; this pair reverses them.",
+      "Its correctly shows ownership in the first blank, but the second requires a subject and verb: it is.",
+      "It's is a contraction of it is or it has. It cannot show ownership of the nest in this sentence.",
+      "Its indicates that the nest belongs to the bird. It's means it is, so it's expecting heavy rain is correct."
+    ],
+    "rationale": "A. Incorrect. The first blank needs possession and the second needs the contraction it is; this pair reverses them.\n\nB. Incorrect. Its correctly shows ownership in the first blank, but the second requires a subject and verb: it is.\n\nC. Incorrect. It's is a contraction of it is or it has. It cannot show ownership of the nest in this sentence.\n\nD. Correct. Its indicates that the nest belongs to the bird. It's means it is, so it's expecting heavy rain is correct.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-e09",
+    "chapterId": "english-grammar",
+    "topicId": "negation",
+    "objective": "Choose standard single-negation construction using anybody after not",
+    "difficulty": "easy",
+    "text": "Choose the sentence meaning that the speaker saw no person, using formal standard English.",
+    "options": [
+      "I did not see nobody.",
+      "I did not saw anybody.",
+      "I did not see anybody.",
+      "I did not see somebody at all."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Not and nobody produce double negation, which is not the standard way to express this meaning in formal English.",
+      "After did, the main verb uses its base form see, not saw.",
+      "Did not supplies the negative meaning and anybody is appropriate after it. The verb see remains in its base form.",
+      "Somebody normally refers to a particular or unspecified person; with not, this wording can suggest a particular person was not seen rather than clearly that nobody was seen."
+    ],
+    "rationale": "A. Incorrect. Not and nobody produce double negation, which is not the standard way to express this meaning in formal English.\n\nB. Incorrect. After did, the main verb uses its base form see, not saw.\n\nC. Correct. Did not supplies the negative meaning and anybody is appropriate after it. The verb see remains in its base form.\n\nD. Incorrect. Somebody normally refers to a particular or unspecified person; with not, this wording can suggest a particular person was not seen rather than clearly that nobody was seen.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-e10",
+    "chapterId": "english-grammar",
+    "topicId": "parts-of-speech",
+    "objective": "Identify an interjection expressing a sudden feeling",
+    "difficulty": "easy",
+    "text": "In the sentence Oh! I forgot my notebook, what part of speech is Oh?",
+    "options": [
+      "Adjective",
+      "Adverb",
+      "Pronoun",
+      "Interjection"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "An adjective describes a noun; Oh does not describe the notebook or any other noun.",
+      "An adverb modifies a verb, adjective or other adverb. Oh instead expresses a sudden reaction.",
+      "A pronoun stands in place of a noun. Oh does not refer to a person or thing.",
+      "An interjection expresses a sudden feeling or reaction and may stand apart from the rest of the sentence."
+    ],
+    "rationale": "A. Incorrect. An adjective describes a noun; Oh does not describe the notebook or any other noun.\n\nB. Incorrect. An adverb modifies a verb, adjective or other adverb. Oh instead expresses a sudden reaction.\n\nC. Incorrect. A pronoun stands in place of a noun. Oh does not refer to a person or thing.\n\nD. Correct. An interjection expresses a sudden feeling or reaction and may stand apart from the rest of the sentence.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-e11",
+    "chapterId": "english-grammar",
+    "topicId": "verb-patterns",
+    "objective": "Use a to-infinitive after allow plus object in an active sentence",
+    "difficulty": "medium",
+    "text": "Complete the sentence: The guide allowed visitors ___ photographs in the courtyard.",
+    "options": [
+      "to take",
+      "taking",
+      "take",
+      "took"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The active pattern allow plus object uses a to-infinitive: allowed visitors to take photographs.",
+      "Allow can be followed directly by an -ing form in a different construction, but with visitors as the object here the standard form is to take.",
+      "A bare infinitive works after certain verbs such as let, but not after allow plus object.",
+      "Took is past tense. The tense is already expressed by allowed, and the following verb requires the to-infinitive."
+    ],
+    "rationale": "A. Correct. The active pattern allow plus object uses a to-infinitive: allowed visitors to take photographs.\n\nB. Incorrect. Allow can be followed directly by an -ing form in a different construction, but with visitors as the object here the standard form is to take.\n\nC. Incorrect. A bare infinitive works after certain verbs such as let, but not after allow plus object.\n\nD. Incorrect. Took is past tense. The tense is already expressed by allowed, and the following verb requires the to-infinitive.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-e12",
+    "chapterId": "english-grammar",
+    "topicId": "modal-verbs",
+    "objective": "Interpret may as well as a reasonable option when there is no better alternative",
+    "difficulty": "medium",
+    "text": "The next bus is an hour away and the station is only a short walk. We may as well walk. What does the last sentence mean?",
+    "options": [
+      "Walking is prohibited.",
+      "Walking seems a reasonable choice in these circumstances.",
+      "We are required by law to walk.",
+      "We walked to the station yesterday."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "May as well does not express prohibition; it suggests taking an available action.",
+      "May as well suggests there is no clear advantage in doing otherwise, so walking is a reasonable choice.",
+      "The expression makes a suggestion, not a legal requirement.",
+      "It concerns a possible present or future action, not something completed yesterday."
+    ],
+    "rationale": "A. Incorrect. May as well does not express prohibition; it suggests taking an available action.\n\nB. Correct. May as well suggests there is no clear advantage in doing otherwise, so walking is a reasonable choice.\n\nC. Incorrect. The expression makes a suggestion, not a legal requirement.\n\nD. Incorrect. It concerns a possible present or future action, not something completed yesterday.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-e13",
+    "chapterId": "english-grammar",
+    "topicId": "adverbs",
+    "objective": "Distinguish already for surprisingly early completion from yet in a negative expectation",
+    "difficulty": "medium",
+    "text": "Choose the pair that fits the intended meanings: The train has ___ arrived, ahead of schedule. The connecting bus has not arrived ___.",
+    "options": [
+      "yet; already",
+      "yet; yet",
+      "already; yet",
+      "already; already"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Yet is not the usual choice for the first affirmative statement about something completed earlier than expected; the negative second clause normally takes yet.",
+      "The second word fits, but the positive first statement about an early arrival needs already.",
+      "Already indicates completion earlier than expected; yet is standard in a negative present-perfect clause about something expected but not completed.",
+      "Already fits the first blank, but yet is needed to express that the connecting bus is still awaited."
+    ],
+    "rationale": "A. Incorrect. Yet is not the usual choice for the first affirmative statement about something completed earlier than expected; the negative second clause normally takes yet.\n\nB. Incorrect. The second word fits, but the positive first statement about an early arrival needs already.\n\nC. Correct. Already indicates completion earlier than expected; yet is standard in a negative present-perfect clause about something expected but not completed.\n\nD. Incorrect. Already fits the first blank, but yet is needed to express that the connecting bus is still awaited.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-e14",
+    "chapterId": "english-grammar",
+    "topicId": "compound-modifiers",
+    "objective": "Use a singular hyphenated unit noun in a compound modifier before a noun",
+    "difficulty": "medium",
+    "text": "Choose the properly formed compound modifier: The class took ___ break.",
+    "options": [
+      "a five minutes",
+      "a five-minutes",
+      "a five minute's",
+      "a five-minute"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Minutes is incorrectly plural in this compound adjective before break; the unit is normally singular.",
+      "A hyphen is needed but the unit noun must still be singular: five-minute, not five-minutes.",
+      "Minute's incorrectly adds a possessive apostrophe; this expression describes the duration of the break.",
+      "A number-and-unit compound modifier before a noun is normally hyphenated and uses a singular unit: a five-minute break."
+    ],
+    "rationale": "A. Incorrect. Minutes is incorrectly plural in this compound adjective before break; the unit is normally singular.\n\nB. Incorrect. A hyphen is needed but the unit noun must still be singular: five-minute, not five-minutes.\n\nC. Incorrect. Minute's incorrectly adds a possessive apostrophe; this expression describes the duration of the break.\n\nD. Correct. A number-and-unit compound modifier before a noun is normally hyphenated and uses a singular unit: a five-minute break.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-e15",
+    "chapterId": "english-grammar",
+    "topicId": "relative-adverbs",
+    "objective": "Use whereby to introduce a means or mechanism expressed in a relative clause",
+    "difficulty": "medium",
+    "text": "Choose the word meaning by means of which: They adopted a system ___ every member could track requests.",
+    "options": [
+      "because",
+      "whereby",
+      "whose",
+      "wherever"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Because introduces a cause, not the mechanism provided by the system.",
+      "Whereby means by means of which. The system is the mechanism through which every member could track requests.",
+      "Whose indicates possession and needs a following noun; it does not express the required mechanism.",
+      "Wherever means in any place where, rather than by means of a particular system."
+    ],
+    "rationale": "A. Incorrect. Because introduces a cause, not the mechanism provided by the system.\n\nB. Correct. Whereby means by means of which. The system is the mechanism through which every member could track requests.\n\nC. Incorrect. Whose indicates possession and needs a following noun; it does not express the required mechanism.\n\nD. Incorrect. Wherever means in any place where, rather than by means of a particular system.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-e16",
+    "chapterId": "english-grammar",
+    "topicId": "punctuation",
+    "objective": "Set off a person directly addressed from the rest of a sentence using a comma",
+    "difficulty": "medium",
+    "text": "Choose the correctly punctuated request addressed directly to Arun.",
+    "options": [
+      "Please wait, Arun.",
+      "Please, wait Arun.",
+      "Please wait Arun.",
+      "Please wait, Arun,"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A comma separates a name used in direct address from the preceding request, and the period ends the sentence.",
+      "The comma after please does not separate the name Arun from the request addressed to him.",
+      "This omits the comma needed before a name used in direct address in formal writing.",
+      "The first comma correctly separates the name, but the sentence must end with a period rather than another comma."
+    ],
+    "rationale": "A. Correct. A comma separates a name used in direct address from the preceding request, and the period ends the sentence.\n\nB. Incorrect. The comma after please does not separate the name Arun from the request addressed to him.\n\nC. Incorrect. This omits the comma needed before a name used in direct address in formal writing.\n\nD. Incorrect. The first comma correctly separates the name, but the sentence must end with a period rather than another comma.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-e17",
+    "chapterId": "english-grammar",
+    "topicId": "verb-patterns",
+    "objective": "Use a gerund after deny to refer to an action someone claims not to have performed",
+    "difficulty": "medium",
+    "text": "Complete the sentence: The cashier denied ___ the missing receipt.",
+    "options": [
+      "take",
+      "to take",
+      "took",
+      "taking"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Deny does not normally take a bare infinitive naming the disputed action.",
+      "The usual pattern is deny doing something rather than deny to do something.",
+      "Took is a finite past-tense verb; this construction requires an -ing form after denied.",
+      "Denied taking the missing receipt means the cashier claimed not to have taken it."
+    ],
+    "rationale": "A. Incorrect. Deny does not normally take a bare infinitive naming the disputed action.\n\nB. Incorrect. The usual pattern is deny doing something rather than deny to do something.\n\nC. Incorrect. Took is a finite past-tense verb; this construction requires an -ing form after denied.\n\nD. Correct. Denied taking the missing receipt means the cashier claimed not to have taken it.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-e18",
+    "chapterId": "english-grammar",
+    "topicId": "verb-patterns",
+    "objective": "Recognise passive meaning of need followed by a gerund when the subject receives the action",
+    "difficulty": "medium",
+    "text": "Which sentence has the same meaning as The windows need cleaning?",
+    "options": [
+      "The windows need to clean something else.",
+      "The windows have already been cleaned.",
+      "The windows need to be cleaned.",
+      "The windows are cleaning themselves."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The windows receive the action rather than perform the cleaning themselves.",
+      "Need cleaning expresses a present need, not a completed action.",
+      "Need followed by an -ing form can have passive meaning with a thing requiring work. The windows need cleaning means they need to be cleaned.",
+      "The original does not suggest the windows perform the action."
+    ],
+    "rationale": "A. Incorrect. The windows receive the action rather than perform the cleaning themselves.\n\nB. Incorrect. Need cleaning expresses a present need, not a completed action.\n\nC. Correct. Need followed by an -ing form can have passive meaning with a thing requiring work. The windows need cleaning means they need to be cleaned.\n\nD. Incorrect. The original does not suggest the windows perform the action.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-e19",
+    "chapterId": "english-vocabulary",
+    "topicId": "confusable-words",
+    "objective": "Distinguish adverse meaning unfavourable from averse meaning opposed or reluctant",
+    "difficulty": "medium",
+    "text": "Choose the correct pair: The flight was delayed by ___ weather, and the pilot was ___ to flying without reliable instruments.",
+    "options": [
+      "adverse; averse",
+      "averse; adverse",
+      "adverse; adverse",
+      "averse; averse"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Adverse means unfavourable, so it describes difficult weather. Averse means opposed or reluctant and is used with to before the activity.",
+      "Averse describes a person's reluctance rather than unfavourable weather; adverse does not express the pilot's personal reluctance.",
+      "Adverse fits the first blank, but averse to is the usual expression of reluctance.",
+      "Averse fits the second blank but does not describe unfavourable weather in the first."
+    ],
+    "rationale": "A. Correct. Adverse means unfavourable, so it describes difficult weather. Averse means opposed or reluctant and is used with to before the activity.\n\nB. Incorrect. Averse describes a person's reluctance rather than unfavourable weather; adverse does not express the pilot's personal reluctance.\n\nC. Incorrect. Adverse fits the first blank, but averse to is the usual expression of reluctance.\n\nD. Incorrect. Averse fits the second blank but does not describe unfavourable weather in the first.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-e20",
+    "chapterId": "english-comprehension",
+    "topicId": "word-reference",
+    "objective": "Interpret a demonstrative pronoun referring to a prior action rather than a single preceding noun",
+    "difficulty": "medium",
+    "text": "Read: The hall was still in use by another group. The students waited in the corridor rather than entering immediately. This kept the meeting undisturbed. What does This refer to?",
+    "options": [
+      "The hall itself",
+      "The students' decision to wait outside",
+      "The corridor itself",
+      "The other group's meeting"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The hall is the location, but it is not the action that prevented disturbance.",
+      "This refers to the whole preceding action: the students waited outside instead of entering. Their decision kept the meeting undisturbed.",
+      "The corridor is where they waited, not the decision that prevented disturbance.",
+      "The meeting was kept undisturbed; it was not the action taken to protect itself."
+    ],
+    "rationale": "A. Incorrect. The hall is the location, but it is not the action that prevented disturbance.\n\nB. Correct. This refers to the whole preceding action: the students waited outside instead of entering. Their decision kept the meeting undisturbed.\n\nC. Incorrect. The corridor is where they waited, not the decision that prevented disturbance.\n\nD. Incorrect. The meeting was kept undisturbed; it was not the action taken to protect itself.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-e21",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify sanguine as optimistic about a future outcome despite difficulties",
+    "difficulty": "difficult",
+    "text": "Despite several delays, the project leader remained sanguine about finishing the work on time. What does sanguine mean here?",
+    "options": [
+      "Unwilling to discuss the work",
+      "Angry about the delays",
+      "Certain that failure was unavoidable",
+      "Optimistic about the outcome"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Refusing to discuss an issue is not the meaning of sanguine.",
+      "The word describes a hopeful outlook rather than anger.",
+      "Expecting unavoidable failure is the opposite of the optimistic meaning in this sentence.",
+      "Sanguine means hopeful or optimistic, particularly in a difficult situation."
+    ],
+    "rationale": "A. Incorrect. Refusing to discuss an issue is not the meaning of sanguine.\n\nB. Incorrect. The word describes a hopeful outlook rather than anger.\n\nC. Incorrect. Expecting unavoidable failure is the opposite of the optimistic meaning in this sentence.\n\nD. Correct. Sanguine means hopeful or optimistic, particularly in a difficult situation.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-e22",
+    "chapterId": "english-grammar",
+    "topicId": "conditionals",
+    "objective": "Use mixed conditional with an unreal past condition and an unreal present result",
+    "difficulty": "difficult",
+    "text": "Complete the sentence to describe a past failure with a present consequence: If the caretaker had repaired the gate last week, it ___ properly now.",
+    "options": [
+      "will be working",
+      "would have worked yesterday",
+      "would be working",
+      "had been working"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Will expresses a future result, whereas the condition is an unreal past event and the result concerns the present.",
+      "Would have worked yesterday places the hypothetical result in the past; the sentence specifies now.",
+      "Had repaired expresses the unreal past condition. Would be working expresses the hypothetical present result, so the sentence is a mixed conditional.",
+      "Had been working is a past-perfect continuous form, not the hypothetical present result required here."
+    ],
+    "rationale": "A. Incorrect. Will expresses a future result, whereas the condition is an unreal past event and the result concerns the present.\n\nB. Incorrect. Would have worked yesterday places the hypothetical result in the past; the sentence specifies now.\n\nC. Correct. Had repaired expresses the unreal past condition. Would be working expresses the hypothetical present result, so the sentence is a mixed conditional.\n\nD. Incorrect. Had been working is a past-perfect continuous form, not the hypothetical present result required here.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-e23",
+    "chapterId": "english-grammar",
+    "topicId": "tenses",
+    "objective": "Use past-tense verb after it is high time to express an overdue present action",
+    "difficulty": "difficult",
+    "text": "Choose the conventional formal completion: It is high time the committee ___ a decision.",
+    "options": [
+      "takes",
+      "took",
+      "has taken",
+      "will take"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The present-tense takes is not the conventional formal construction following it is high time in this meaning.",
+      "It is high time is followed by a past-tense form to suggest that an action should already have happened. Took expresses this overdue action.",
+      "Has taken would suggest the decision has already been made, while the expression calls for a decision now.",
+      "Will take expresses future time and does not fit the established high-time construction."
+    ],
+    "rationale": "A. Incorrect. The present-tense takes is not the conventional formal construction following it is high time in this meaning.\n\nB. Correct. It is high time is followed by a past-tense form to suggest that an action should already have happened. Took expresses this overdue action.\n\nC. Incorrect. Has taken would suggest the decision has already been made, while the expression calls for a decision now.\n\nD. Incorrect. Will take expresses future time and does not fit the established high-time construction.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-e24",
+    "chapterId": "english-comprehension",
+    "topicId": "interpretation",
+    "objective": "Identify a rhetorical question introduced to make readers evaluate a practical limitation rather than answer literally",
+    "difficulty": "difficult",
+    "text": "Read: The designer argued that an information board crowded with labels was not automatically useful. Would a first-time visitor want to read twenty labels before finding the exit? She recommended making the essential directions prominent and leaving detailed information on a separate board. Why is the middle sentence phrased as a question?",
+    "options": [
+      "To encourage the reader to consider a visitor's difficulty and support the recommendation",
+      "To ask for an exact survey count of visitors who read all twenty labels",
+      "To show that every visitor refuses to read instructions",
+      "To announce that the information board will be removed entirely"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The question is rhetorical: it prompts the reader to imagine the practical difficulty of finding the exit and prepares the recommendation to prioritise essential directions.",
+      "The passage seeks the reader's judgement; it does not request or provide survey data.",
+      "It raises a practical concern rather than asserting that every visitor behaves identically.",
+      "The recommendation is to reorganise the information across boards, not remove it entirely."
+    ],
+    "rationale": "A. Correct. The question is rhetorical: it prompts the reader to imagine the practical difficulty of finding the exit and prepares the recommendation to prioritise essential directions.\n\nB. Incorrect. The passage seeks the reader's judgement; it does not request or provide survey data.\n\nC. Incorrect. It raises a practical concern rather than asserting that every visitor behaves identically.\n\nD. Incorrect. The recommendation is to reorganise the information across boards, not remove it entirely.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:cgl-t1-m04-e25",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Interpret attenuate as reduce the strength or intensity rather than eliminate entirely",
+    "difficulty": "difficult",
+    "text": "Complete the passage: The insulation did not stop sound from entering the room completely. It did, however, noticeably reduce the intensity of the noise. The material was designed to ___ the sound.",
+    "options": [
+      "amplify",
+      "replicate",
+      "obliterate",
+      "attenuate"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Amplify means increase the strength or volume, the opposite of what the material did.",
+      "Replicate means reproduce or make a copy; it does not describe weakening sound.",
+      "Obliterate means remove or destroy completely. The passage explicitly says the sound was not completely stopped.",
+      "Attenuate means reduce the strength or intensity of something, matching the reduction in noise without total elimination."
+    ],
+    "rationale": "A. Incorrect. Amplify means increase the strength or volume, the opposite of what the material did.\n\nB. Incorrect. Replicate means reproduce or make a copy; it does not describe weakening sound.\n\nC. Incorrect. Obliterate means remove or destroy completely. The passage explicitly says the sound was not completely stopped.\n\nD. Correct. Attenuate means reduce the strength or intensity of something, matching the reduction in noise without total elimination.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original passages and options; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-04"
+  }
+]

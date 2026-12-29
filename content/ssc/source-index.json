@@ -181,6 +181,18 @@
         {
           "id": "arithmetical-reasoning",
           "name": "Arithmetical reasoning"
+        },
+        {
+          "id": "symbolic-classification",
+          "name": "Symbolic classification"
+        },
+        {
+          "id": "figural-classification",
+          "name": "Figural classification"
+        },
+        {
+          "id": "visual-discrimination",
+          "name": "Visual discrimination"
         }
       ]
     },
@@ -240,6 +252,10 @@
         {
           "id": "mauryan-monuments",
           "name": "Mauryan Monuments"
+        },
+        {
+          "id": "ancient-religions",
+          "name": "Ancient Religions"
         }
       ]
     },
@@ -307,6 +323,18 @@
         {
           "id": "presidential-ordinance",
           "name": "Presidential Ordinance"
+        },
+        {
+          "id": "statutory-bodies",
+          "name": "Statutory Bodies"
+        },
+        {
+          "id": "presidential-powers",
+          "name": "Presidential Powers"
+        },
+        {
+          "id": "high-court-jurisdiction",
+          "name": "High Court Jurisdiction"
         }
       ]
     },
@@ -358,6 +386,10 @@
         {
           "id": "balance-of-payments",
           "name": "Balance Of Payments"
+        },
+        {
+          "id": "economic-institutions",
+          "name": "Economic Institutions"
         }
       ]
     },
@@ -437,6 +469,22 @@
         {
           "id": "chemistry-ph",
           "name": "Chemistry Ph"
+        },
+        {
+          "id": "biomolecules",
+          "name": "Biomolecules"
+        },
+        {
+          "id": "chemical-reactions",
+          "name": "Chemical Reactions"
+        },
+        {
+          "id": "ecological-relationships",
+          "name": "Ecological Relationships"
+        },
+        {
+          "id": "physics-buoyancy",
+          "name": "Physics Buoyancy"
         }
       ]
     },
@@ -507,6 +555,10 @@
         {
           "id": "international-organisations",
           "name": "International Organisations"
+        },
+        {
+          "id": "national-institutions",
+          "name": "National Institutions"
         }
       ]
     },
@@ -562,6 +614,10 @@
         {
           "id": "coral-reefs",
           "name": "Coral Reefs"
+        },
+        {
+          "id": "coastal-landforms",
+          "name": "Coastal Landforms"
         }
       ]
     },
@@ -601,6 +657,14 @@
         {
           "id": "epic-performance",
           "name": "Epic Performance"
+        },
+        {
+          "id": "classical-dance",
+          "name": "Classical Dance"
+        },
+        {
+          "id": "traditional-crafts",
+          "name": "Traditional Crafts"
         }
       ]
     },
@@ -656,6 +720,18 @@
         {
           "id": "factors",
           "name": "Factors"
+        },
+        {
+          "id": "rational-numbers",
+          "name": "Rational Numbers"
+        },
+        {
+          "id": "division-algorithm",
+          "name": "Division Algorithm"
+        },
+        {
+          "id": "remainders",
+          "name": "Remainders"
         }
       ]
     },
@@ -695,6 +771,14 @@
         {
           "id": "sign-of-products",
           "name": "Sign Of Products"
+        },
+        {
+          "id": "polynomial-terms",
+          "name": "Polynomial Terms"
+        },
+        {
+          "id": "linear-equations",
+          "name": "Linear Equations"
         }
       ]
     },
@@ -766,6 +850,18 @@
         {
           "id": "triangle-proportionality",
           "name": "Triangle Proportionality"
+        },
+        {
+          "id": "rectangle-properties",
+          "name": "Rectangle Properties"
+        },
+        {
+          "id": "similar-triangles",
+          "name": "Similar Triangles"
+        },
+        {
+          "id": "circle-tangency",
+          "name": "Circle Tangency"
         }
       ]
     },
@@ -825,6 +921,18 @@
         {
           "id": "arc-lengths",
           "name": "Arc Lengths"
+        },
+        {
+          "id": "cuboid-edges",
+          "name": "Cuboid Edges"
+        },
+        {
+          "id": "rectangular-surfaces",
+          "name": "Rectangular Surfaces"
+        },
+        {
+          "id": "composite-surfaces",
+          "name": "Composite Surfaces"
         }
       ]
     },
@@ -1006,6 +1114,30 @@
         {
           "id": "adjectives-and-adverbs",
           "name": "Adjectives and Adverbs"
+        },
+        {
+          "id": "possessives-and-contractions",
+          "name": "Possessives And Contractions"
+        },
+        {
+          "id": "negation",
+          "name": "Negation"
+        },
+        {
+          "id": "adverbs",
+          "name": "Adverbs"
+        },
+        {
+          "id": "compound-modifiers",
+          "name": "Compound Modifiers"
+        },
+        {
+          "id": "relative-adverbs",
+          "name": "Relative Adverbs"
+        },
+        {
+          "id": "conditionals",
+          "name": "Conditionals"
         }
       ]
     },
@@ -1181,6 +1313,26 @@
       "path": "practice/quant-geo-trig-p01.json",
       "count": 20,
       "sha256": "c41d3ee17fc9db88e75c41dc8331aea56706026ed5483e8436c806342b6c1d59"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-04/reasoning.json",
+      "count": 25,
+      "sha256": "008fb30040e425d4b0d5cb17b1ea4252b0b94267213e5ebe80eab3cfc4432798"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-04/general-awareness.json",
+      "count": 25,
+      "sha256": "6e482a5577771fb1b2e767f858d1cdfb124e9b2b4c170a99d6034b6ef3f36766"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-04/quant.json",
+      "count": 25,
+      "sha256": "0dc0b9fd3bc09cd8a8ead02d6436dd7a358cf5caf2940df81d3d712efa07d25d"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-04/english.json",
+      "count": 25,
+      "sha256": "59c4cad73d6888617c5d33f3397e26454a5b28210ddcfe7337cb3f1043454d8b"
     }
   ],
   "mockManifests": [
@@ -1198,12 +1350,17 @@
       "path": "mocks/cgl-2026-tier1-mock-03/manifest.json",
       "count": 1,
       "sha256": "6a6b88b85037f213c0f4467a17086229085f7b6eaff0453f209eb35945cbfcc0"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-04/manifest.json",
+      "count": 1,
+      "sha256": "7d9ad8ccbc4884ca7cb27b3efb9b829064bc27a2704b70ae51cdf64264634003"
     }
   ],
   "expectedCounts": {
-    "questionCount": 480,
+    "questionCount": 580,
     "practiceQuestionCount": 180,
-    "mockQuestionCount": 300,
-    "mockCount": 3
+    "mockQuestionCount": 400,
+    "mockCount": 4
   }
 }

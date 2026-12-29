@@ -1440,7 +1440,7 @@ def verify_exam_switcher(browser):
             page.wait_for_function("""()=>[...document.querySelectorAll('.exam-chooser-grid img.ts-family-image')].every(img=>img.complete&&img.naturalWidth>0&&img.alt==='')""")
             expect(page.get_by_text("Questions solved today",exact=True)).to_be_visible()
             expect(page.get_by_text("Daily study streak",exact=True)).to_be_visible()
-            expect(page.locator(".exam-family-count[data-family=ssc]")).to_have_text("480 questions")
+            expect(page.locator(".exam-family-count[data-family=ssc]")).to_have_text("580 questions")
             # Cross-exam discovery uses real active records and remains read-only.
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Test series",exact=True).click()
             expect(page.get_by_role("heading",name="Test series",exact=True)).to_be_visible(timeout=30000)
@@ -1473,7 +1473,7 @@ def verify_exam_switcher(browser):
             expect(page.locator(".ts-card")).to_have_count(0)
             expect(page.get_by_text("No published series match this search.",exact=True)).to_be_visible()
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Home",exact=True).click()
-            expect(page.locator(".exam-family-count[data-family=ssc]")).to_have_text("480 questions",timeout=30000)
+            expect(page.locator(".exam-family-count[data-family=ssc]")).to_have_text("580 questions",timeout=30000)
             fixture=page.evaluate("""p=>{const saved=JSON.stringify([{path:p,stem:'Existing saved question fixture'}]), recent=JSON.stringify([{path:p}]);localStorage.setItem('nursing-marks-v1',saved);localStorage.setItem('nursing-recent-v1',recent);localStorage.setItem('nursing-completion-v1','{}');const day=localDay(),routine=JSON.stringify({days:{[day]:{[p]:['fixture-one','fixture-two']}},banks:{},outcomes:{[day]:{[p]:{'fixture-one':'correct','fixture-two':'incorrect'}}}});localStorage.setItem('nursing-routine-v1',routine);return {saved,recent,routine}}""",sample)
             page.reload(wait_until="domcontentloaded")
             expect(page.get_by_text("Existing saved question fixture",exact=True)).to_be_visible(timeout=30000)
@@ -1485,9 +1485,9 @@ def verify_exam_switcher(browser):
             expect(page.get_by_role("heading",name="SSC Preparation")).to_be_visible()
             expect(page.get_by_text("Existing saved question fixture",exact=True)).to_have_count(0)
             expect(page.locator("#daily-study .daily-total strong")).to_have_text("0 MCQs")
-            expect(page.locator(".hero-mock-series")).to_contain_text("3 published tests")
+            expect(page.locator(".hero-mock-series")).to_contain_text("4 published tests")
             expect(page.locator(".ssc-hero-description")).to_contain_text("180 original practice questions")
-            expect(page.locator(".ssc-hero-description")).to_contain_text("300 additional mock questions")
+            expect(page.locator(".ssc-hero-description")).to_contain_text("400 additional mock questions")
             expect(page.locator(".ssc-hero-description")).to_contain_text("Full mock tests are available.")
             # The SSC mock card must sit below the title with a normal-width text column.
             geometry=page.evaluate("""()=>{const hero=document.querySelector('.ssc-hero'),heading=hero.querySelector('h1'),mock=hero.querySelector('.hero-mock-series'),copy=mock.querySelector('.ssc-mock-copy'),arrow=mock.querySelector('.ssc-mock-arrow'),side=hero.querySelector('.studio-hero-side'),r=e=>{const b=e.getBoundingClientRect();return {x:b.x,y:b.y,w:b.width,h:b.height,right:b.right,bottom:b.bottom}};return {heading:r(heading),hero:r(hero),mock:r(mock),copy:r(copy),arrow:r(arrow),side:r(side),children:mock.children.length,columns:getComputedStyle(mock).gridTemplateColumns}}""")
@@ -1607,8 +1607,8 @@ def verify_ssc_full_mock_fixture(browser):
     catalog_path=site/"ssc-catalog.json"
     live_bytes=catalog_path.read_bytes()
     live=json.loads(live_bytes)
-    assert live["questionCount"]==len(live["questions"])==480 and len(live["mocks"])==3
-    assert live["practiceQuestionCount"]==180 and live["mockQuestionCount"]==300
+    assert live["questionCount"]==len(live["questions"])==580 and len(live["mocks"])==4
+    assert live["practiceQuestionCount"]==180 and live["mockQuestionCount"]==400
     assert live["mocks"][0]["id"]=="cgl-2026-tier1-mock-01"
     payload=json.loads(live_bytes)
     # Retain only a copy of the original P01 practice objects in this isolated fixture.
@@ -1878,15 +1878,16 @@ def verify_ssc_full_mock_fixture(browser):
             print(f"SSC synthetic 100-question mock {width}x{height}: discovery/instructions, strict sections/expiry, flexible pause/resume, score/history, unique activity and practice isolation passed.",flush=True)
 
 def verify_ssc_published_mock(browser):
-    """Check three actual SSC mocks in fresh local browser contexts, without interception."""
+    """Check four actual SSC mocks in fresh local browser contexts, without interception."""
     data=json.loads((site/"ssc-catalog.json").read_bytes())
-    assert data["questionCount"]==480 and data["practiceQuestionCount"]==180 and data["mockQuestionCount"]==300
-    assert len(data["mocks"])==3
-    mock,mock02,mock03=data["mocks"]
+    assert data["questionCount"]==580 and data["practiceQuestionCount"]==180 and data["mockQuestionCount"]==400
+    assert len(data["mocks"])==4
+    mock,mock02,mock03,mock04=data["mocks"]
     assert mock["id"]=="cgl-2026-tier1-mock-01" and len(mock["questionIds"])==100
     assert mock02["id"]=="cgl-2026-tier1-mock-02" and len(mock02["questionIds"])==100
     assert mock03["id"]=="cgl-2026-tier1-mock-03" and len(mock03["questionIds"])==100
-    assert len(set(mock["questionIds"]+mock02["questionIds"]+mock03["questionIds"]))==300
+    assert mock04["id"]=="cgl-2026-tier1-mock-04" and len(mock04["questionIds"])==100
+    assert len(set(mock["questionIds"]+mock02["questionIds"]+mock03["questionIds"]+mock04["questionIds"]))==400
     by_id={q["id"]:q for q in data["questions"]}
     first,second=[by_id[qid] for qid in mock["questionIds"][:2]]
     assert first["id"]=="ssc:cgl-t1-m01-r01" and second["id"]=="ssc:cgl-t1-m01-r02"
@@ -1905,7 +1906,8 @@ def verify_ssc_published_mock(browser):
             nursing=page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).sort().map(k=>[k,localStorage.getItem(k)]))""")
             series.get_by_role("link",name="Open series ›",exact=True).click()
             expect(page.locator('[data-ssc-series="cgl-2026-tier1"]')).to_be_visible(timeout=30000)
-            expect(page.locator("[data-ssc-mock]")).to_have_count(3)
+            expect(page.locator("[data-ssc-mock]")).to_have_count(4)
+            expect(page.locator('[data-ssc-mock="cgl-2026-tier1-mock-04"]')).to_contain_text(mock04["title"])
             expect(page.locator('[data-ssc-mock="cgl-2026-tier1-mock-03"]')).to_contain_text(mock03["title"])
             expect(page.locator('[data-ssc-mock="cgl-2026-tier1-mock-02"]')).to_contain_text(mock02["title"])
             test=page.locator('[data-ssc-mock="cgl-2026-tier1-mock-01"]')
@@ -2032,6 +2034,52 @@ def verify_ssc_published_mock(browser):
                 expect(result).to_have_attribute("data-score","1.5",timeout=30000)
                 assert page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)==records
                 no_overflow(page)
+            # M04: actual strict and flexible modes, with distinct question IDs for unique study activity.
+            for mode,indices in (("strict",(0,1)),("flexible",(98,99))):
+                prior=page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)
+                page.goto(base+"exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1",wait_until="domcontentloaded")
+                test=page.locator('[data-ssc-mock="cgl-2026-tier1-mock-04"]')
+                expect(test).to_contain_text(mock04["title"])
+                test.get_by_text("Open test",exact=True).click()
+                expect(page.locator("#ssc-mock-reader")).to_be_visible(timeout=30000)
+                page.get_by_role("button",name="Start test",exact=True).click()
+                dialog=page.locator("dialog.exam-instructions[open]")
+                expect(dialog.get_by_role("heading",name="General instructions",exact=True)).to_be_visible()
+                dialog.get_by_role("button",name="Next",exact=True).click()
+                dialog.locator(f'input[name="exam-instructions-mode"][value="{mode}"]').check()
+                ready_button=dialog.get_by_role("button",name="I am ready to begin",exact=True)
+                expect(ready_button).to_be_disabled()
+                dialog.get_by_role("checkbox",name="I have read and understood the instructions.").check()
+                ready_button.click()
+                active=page.locator(".ssc-mock-exam")
+                expect(active).to_have_attribute("data-ssc-mode",mode,timeout=30000)
+                for pos,i in enumerate(indices):
+                    q=by_id[mock04["questionIds"][i]]
+                    if i!=0:
+                        active.locator(f'[data-question-index="{i}"]').click()
+                    expect(active.locator(".ssc-mock-stem")).to_have_text(q["text"])
+                    for j,opt in enumerate(q["options"]):
+                        expect(active.locator(".ssc-option-text").nth(j)).to_have_text("ABCD"[j]+". "+opt)
+                    expect(active).not_to_contain_text(q["optionRationales"][q["answer"]])
+                    active.locator("input[name=ssc-mock-choice]").nth((q["answer"]+pos)%4).check()
+                page.once("dialog",lambda d:d.accept())
+                page.get_by_role("button",name="Submit test",exact=True).click()
+                result=page.locator("#ssc-mock-result")
+                expect(result).to_be_visible(timeout=10000)
+                for key,value in [("right","1"),("wrong","1"),("blank","98"),("score","1.5")]:
+                    expect(result).to_have_attribute("data-"+key,value)
+                records=page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)
+                assert len(records)==len(prior)+1
+                by_attempt={a["id"]:a for a in records}
+                assert all(by_attempt[a["id"]]==a for a in prior),"M04 changed earlier mock history"
+                fresh=[a for a in records if a["id"] not in {p["id"] for p in prior}][0]
+                assert fresh["mockId"]==mock04["id"] and fresh["mode"]==mode
+                assert [q["id"] for q in fresh["questionOrder"]]==mock04["questionIds"]
+                assert set(fresh["answers"])=={mock04["questionIds"][i] for i in indices}
+                page.reload(wait_until="domcontentloaded")
+                expect(result).to_have_attribute("data-score","1.5",timeout=30000)
+                assert page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)==records
+                no_overflow(page)
             page.goto(base+"exams.html?exam=ssc&library=1",wait_until="domcontentloaded")
             expect(page.get_by_role("link",name="Arithmetic",exact=False).first).to_be_visible(timeout=30000)
             practice_chapters={"quant-arithmetic","reasoning-logical","english-grammar","english-vocabulary","english-comprehension","ga-history","ga-polity","ga-economy","ga-science","ga-geography","ga-culture","quant-number-system","quant-algebra","quant-geometry","quant-mensuration","quant-trigonometry","quant-data-interpretation","ga-neighbours","ga-static"}
@@ -2089,10 +2137,10 @@ def verify_ssc_published_mock(browser):
             assert sorted(practice_ids)==sorted(["ssc:arith-p02-001","ssc:reasoning-practice-001-001","ssc:reasoning-practice-002-005","ssc:quant-foundation-p01-001","ssc:quant-foundation-p01-004","ssc:quant-foundation-p01-006","ssc:quant-foundation-p01-007","ssc:quant-foundation-p01-014","ssc:quant-foundation-p01-008","ssc:english-p01-001","ssc:english-p01-003","ssc:english-p01-008","ssc:ga-p01-001","ssc:ga-p01-006","ssc:ga-p01-007","ssc:ga-p01-004","ssc:ga-p01-005","ssc:ga-p01-003","ssc:ga-neighbours-p01-001","ssc:ga-static-p01-001","ssc:quant-geo-trig-p01-001","ssc:quant-geo-trig-p01-011"])
             study=page.evaluate("""data=>({practice:SarkariPeSSCData.practiceSummary(localStorage,data).daily,all:SarkariPeSSCData.activitySummary(localStorage,data).daily})""",data)
             assert study["practice"]["solved"]==22 and study["practice"]["correct"]==22
-            assert study["all"]["solved"]==30 and study["all"]["graded"]==30
+            assert study["all"]["solved"]==34 and study["all"]["graded"]==34
             assert page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).sort().map(k=>[k,localStorage.getItem(k)]))""")==nursing
             no_overflow(page)
-            print(f"SSC three real 100-question mocks and practice banks {width}x{height}: exact published entry, options, score, reload, practice isolation and separate counts passed.",flush=True)
+            print(f"SSC four real 100-question mocks and practice banks {width}x{height}: exact published entry, options, score, reload, practice isolation and separate counts passed.",flush=True)
 
 
 try:
