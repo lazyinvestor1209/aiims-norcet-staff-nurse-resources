@@ -162,24 +162,24 @@
   {
     "id": "ssc:chsl-t1-m05-r06",
     "chapterId": "reasoning-logical",
-    "topicId": "spatial-orientation",
-    "objective": "Identify two standard intermediate compass directions that lie on the same straight line but face opposite ways",
+    "topicId": "clock-reasoning",
+    "objective": "Interpret a verbal clock reading stated as minutes before the next hour",
     "difficulty": "easy",
-    "text": "Which pair of compass directions are exactly opposite each other?",
+    "text": "An invitation says a meeting starts at 'twenty minutes to four in the afternoon'. Which clock reading is meant?",
     "options": [
-      "North-east and South-east",
-      "South and West",
-      "North-west and North-east",
-      "North-east and South-west"
+      "4:20 p.m.",
+      "3:20 p.m.",
+      "4:40 p.m.",
+      "3:40 p.m."
     ],
     "answer": 3,
     "optionRationales": [
-      "North-east and South-east are separated by 90°, not 180°.",
-      "South and West are a quarter-turn apart (90°), not opposite.",
-      "North-west and North-east flank North and are 90° apart.",
-      "North-east lies between North and East. South-west lies between South and West, separated by exactly 180° from North-east."
+      "4:20 p.m. means twenty minutes after four, not before it.",
+      "3:20 p.m. is forty minutes before four because 4:00−3:20=40 minutes.",
+      "4:40 p.m. is forty minutes after four, rather than twenty minutes before.",
+      "Start at 4:00 p.m. and subtract 20 minutes. Borrow one hour as 60 minutes: 3:(60−20)=3:40 p.m. This is twenty minutes before four."
     ],
-    "rationale": "A. Incorrect. North-east and South-east are separated by 90°, not 180°.\n\nB. Incorrect. South and West are a quarter-turn apart (90°), not opposite.\n\nC. Incorrect. North-west and North-east flank North and are 90° apart.\n\nD. Correct. North-east lies between North and East. South-west lies between South and West, separated by exactly 180° from North-east.",
+    "rationale": "A. Incorrect. 4:20 p.m. means twenty minutes after four, not before it.\n\nB. Incorrect. 3:20 p.m. is forty minutes before four because 4:00−3:20=40 minutes.\n\nC. Incorrect. 4:40 p.m. is forty minutes after four, rather than twenty minutes before.\n\nD. Correct. Start at 4:00 p.m. and subtract 20 minutes. Borrow one hour as 60 minutes: 3:(60−20)=3:40 p.m. This is twenty minutes before four.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -430,12 +430,12 @@
     ],
     "answer": 1,
     "optionRationales": [
-      "8 is the difference 14−6; it includes one endpoint when used as a count of gaps.",
+      "8 counts the intervals between ranks 6 and 14 (14−6=8). The number of people strictly between the two ends is one fewer, namely 7.",
       "Omar's front position is 18−5+1=14. Nina is at position 6. Positions strictly between them are 7 through 13, so count=14−6−1=7.",
       "6 misses one of the seven positions 7,8,9,10,11,12,13.",
       "9 would require two additional positions, but the stated ranks fix both endpoints."
     ],
-    "rationale": "A. Incorrect. 8 is the difference 14−6; it includes one endpoint when used as a count of gaps.\n\nB. Correct. Omar's front position is 18−5+1=14. Nina is at position 6. Positions strictly between them are 7 through 13, so count=14−6−1=7.\n\nC. Incorrect. 6 misses one of the seven positions 7,8,9,10,11,12,13.\n\nD. Incorrect. 9 would require two additional positions, but the stated ranks fix both endpoints.",
+    "rationale": "A. Incorrect. 8 counts the intervals between ranks 6 and 14 (14−6=8). The number of people strictly between the two ends is one fewer, namely 7.\n\nB. Correct. Omar's front position is 18−5+1=14. Nina is at position 6. Positions strictly between them are 7 through 13, so count=14−6−1=7.\n\nC. Incorrect. 6 misses one of the seven positions 7,8,9,10,11,12,13.\n\nD. Incorrect. 9 would require two additional positions, but the stated ranks fix both endpoints.",
     "reviewed": false,
     "source": {
       "kind": "original",

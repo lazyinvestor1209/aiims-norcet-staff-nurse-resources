@@ -1,7 +1,6 @@
 {
-  "status": "author-verified evidence only; independent peer review pending",
-  "comparison": "1910 exact prospective catalog + CHSL M05 GA candidate25 exact cb80be4bccf93c6f0cf984adb820048263de7a88; no normalized ID/text/objective/rationale duplicate. All prior reasoning topics scanned for semantic overlap; exact peer gate required.",
-  "source": "Official CHSL 2026 §13.10.2 p21 previously verified",
+  "status": "author-verified revised evidence only, final independent peer readback pending",
+  "comparison": "1910 + exact CHSL M05 GA25. R06 original opposite-compass item replaced by clock-reading objective after peer semantic hold; R14 one distractor explanation precision. Other 23 items and answer order unchanged",
   "count": 25,
   "difficulty": [
     10,
@@ -16,5 +15,5 @@
   ],
   "sequence": "ACDBADBCAADBCBDCABDACDBCA",
   "rationales": 100,
-  "sha256": "5d768df6f60755bf0afe9453d4f901280f26977c9934ef8458072df97f08f24e"
+  "sha256": "632a2cbd41d82e7097ea80a2ecc341f9af0877c7a6cec196904e5bb6aadb15b9"
 }
