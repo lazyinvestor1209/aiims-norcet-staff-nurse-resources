@@ -154,6 +154,70 @@ https://sarkaripe.pages.dev/nursing/renal-and-urinary-system/
 https://sarkaripe.pages.dev/nursing/respiratory-system/
   ! X-Robots-Tag
 
+# Native SSC guides and published mock catalog; exact production URLs only.
+https://sarkaripe.pages.dev/ssc/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/ssc/chapters/quant-arithmetic/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/ssc/chapters/reasoning-logical/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/ssc/chapters/ga-history/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/ssc/chapters/ga-polity/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/ssc/chapters/ga-economy/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/ssc/chapters/ga-science/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/ssc/chapters/ga-neighbours/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/ssc/chapters/ga-static/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/ssc/chapters/ga-geography/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/ssc/chapters/ga-culture/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/ssc/chapters/quant-number-system/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/ssc/chapters/quant-algebra/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/ssc/chapters/quant-geometry/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/ssc/chapters/quant-mensuration/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/ssc/chapters/quant-trigonometry/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/ssc/chapters/quant-data-interpretation/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/ssc/chapters/english-grammar/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/ssc/chapters/english-vocabulary/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/ssc/chapters/english-comprehension/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/ssc/mock-tests/
+  ! X-Robots-Tag
+
 # The reader needs these assets for rendering, but raw copies are not landing pages.
 https://sarkaripe.pages.dev/source-cache/*
   X-Robots-Tag: noindex
