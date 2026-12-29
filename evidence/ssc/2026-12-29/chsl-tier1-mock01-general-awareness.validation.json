@@ -41,5 +41,15 @@
   },
   "profile": "CHSL 2026 Tier I: 100Q, four sections with 25 each, 15 minutes per section +2/−0.5/0. 10E10M5D is an editorial quota, not measured official shift distribution.",
   "priorM06Commit": "51bc285fda0281254cd364caafade029b60581fa",
-  "priorGA20Commit": "6d4e8e93235fdfc1b7cf67fb5723ac8bb2492389"
+  "priorGA20Commit": "6d4e8e93235fdfc1b7cf67fb5723ac8bb2492389",
+  "peerReviewCorrections": {
+    "g14": "Stem now asks which interval Article 85 states must not intervene, rather than implying exactly six months is permissible. Options, answer and rationales untouched."
+  },
+  "officialNoticeSupplement": "SSC MPR direct PDF: https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf (verified document title, 7 Sep 2026, file HQ-C1102/5/2026-C-1, 88 pages; peer verified syllabus at page22). Existing Southern Region citation remains item-specific official source; MPR viewer transiently failed upon re-opening page 22.",
+  "crossSection": {
+    "ref": "299cb4111b6dacefdd511ea4295762ccfc151f0c",
+    "count": 50,
+    "exactMatches": 0,
+    "semanticObjectiveReview": "No same tested learning objectives."
+  }
 }

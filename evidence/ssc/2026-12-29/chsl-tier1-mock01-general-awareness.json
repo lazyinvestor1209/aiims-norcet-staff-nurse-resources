@@ -421,7 +421,7 @@
     "topicId": "legislature",
     "objective": "Apply Article85 maximum interval between parliamentary sessions",
     "difficulty": "medium",
-    "text": "Under Article 85, what is the maximum time that may intervene between the last sitting of one parliamentary session and the first sitting of the next?",
+    "text": "Which interval does Article 85 explicitly say must not intervene between the last sitting of one parliamentary session and the first sitting of the next?",
     "options": [
       "Three months",
       "Four months",
