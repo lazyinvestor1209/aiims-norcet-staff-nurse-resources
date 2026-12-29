@@ -13,7 +13,7 @@ import shutil
 import tempfile
 from xml.etree import ElementTree as ET
 
-ORIGIN = "https://sarkaripe.pages.dev"
+ORIGIN = "https://www.justmockai.com"
 # Editorially written study guidance, not clinical treatment instructions.
 GUIDES = {
     "Anatomy-and-Physiology": ("Revise the structures and functions of the body together, from cells and tissues to organ systems. Relate normal physiology to changes you may observe while assessing a patient.", "Draw a simple organ-system pathway, identify its normal function, then explain how an abnormal finding might arise."),

@@ -7,6 +7,8 @@ from pathlib import Path
 from build import package, REQUIRED
 from build_sarkaripe import add_search_console_verification, SEARCH_CONSOLE_TAG, brand, HTML_FILES
 from seo import add_seo_metadata, Head, ORIGIN
+from public_index_policy import (PRIMARY_ORIGIN, PUBLIC_ORIGINS, public_rule,
+                                 verify_header_config, validate_public_index_policy)
 from trust import add_trust_footer, NOTICE, LINK, apply_trust_footers
 import re
 import subprocess
@@ -72,14 +74,26 @@ class PackagingTest(unittest.TestCase):
             self.assertFalse((output / "nursing/.generated-chapter-landings").exists())
             self.assertTrue((output / "ssc/chapters/quant-arithmetic/index.html").is_file())
             self.assertFalse((output / "ssc/.generated-ssc-landings").exists())
-            self.assertNotIn("https://sarkaripe.pages.dev/ssc/*\n  ! X-Robots-Tag", headers)
-            for path in public:
-                self.assertIn("https://sarkaripe.pages.dev/" + path +
-                              "\n  ! X-Robots-Tag\n", headers)
-            self.assertEqual(headers.count("! X-Robots-Tag"), len(public))
-            self.assertNotIn("https://sarkaripe.pages.dev/*\n  ! X-Robots-Tag", headers)
-            self.assertNotIn("https://sarkaripe.pages.dev/nursing/*\n  ! X-Robots-Tag", headers)
-            self.assertIn("https://sarkaripe.pages.dev/source-cache/*\n  X-Robots-Tag: noindex", headers)
+            verify_header_config(headers)
+            self.assertEqual(PRIMARY_ORIGIN, ORIGIN)
+            for host in PUBLIC_ORIGINS:
+                for path in public:
+                    rule = public_rule(host + "/" + path)
+                    self.assertIsNotNone(rule, (host, path))
+                    self.assertIn(rule + "\n  ! X-Robots-Tag\n", headers)
+                for private in ("source-cache/Chapters/example.md", "study-backup.html",
+                                "master-series", "ssc-data/v2/manifest.json",
+                                "nursing/hidden/nested/", "ssc/chapters/hidden/private/",
+                                "nursing/hidden/file.html", "unrecognized-path"):
+                    self.assertIsNone(public_rule(host + "/" + private), (host, private))
+                self.assertNotIn(host + "/*\n  ! X-Robots-Tag", headers)
+                self.assertNotIn(host + "/nursing/*\n  ! X-Robots-Tag", headers)
+                self.assertNotIn(host + "/ssc/*\n  ! X-Robots-Tag", headers)
+                self.assertIn(host + "/source-cache/*\n  X-Robots-Tag: noindex", headers)
+            for host in ("https://hash.sarkaripe.pages.dev", "https://branch.sarkaripe.pages.dev",
+                         "https://unknown.justmockai.com", "https://other.example"):
+                for path in public:
+                    self.assertIsNone(public_rule(host + "/" + path), (host, path))
             self.assertTrue((output / "exams/ssc/src/app.js").exists())
             for name in ("quiz.test.cjs", "build-site-data.py", ".env"):
                 self.assertFalse((output / name).exists())
@@ -88,6 +102,60 @@ class PackagingTest(unittest.TestCase):
             (site / REQUIRED[-1]).unlink()
             with self.assertRaisesRegex(RuntimeError, "Missing required"):
                 package(site, output, "candidate")
+
+
+class PublicIndexPolicyTest(unittest.TestCase):
+    def test_bounded_patterns_fail_closed_on_unlisted_native_files(self):
+        root = Path(__file__).resolve().parents[2]
+        with tempfile.TemporaryDirectory() as temp:
+            site = Path(temp)
+            for name in ("sitemap.xml", "robots.txt"):
+                (site/name).write_bytes((root/"website"/name).read_bytes())
+            for name in ("_headers", "404.html"):
+                (site/name).write_bytes((root/"deployment/cloudflare"/name).read_bytes())
+            urls = [p.text for p in ET.parse(site/"sitemap.xml").iter(
+                "{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
+            for url in urls:
+                if "/nursing/" not in url and "/ssc/chapters/" not in url:
+                    continue
+                path = site / url.removeprefix(ORIGIN + "/") / "index.html"
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text('<html><head><link rel="canonical" href="' + url +
+                                '"></head></html>', encoding="utf-8")
+            validate_public_index_policy(site)
+            # The bounded rule only has an unknown-slug match at this one level,
+            # but its asset must not exist. Live Pages should return noindex 404.
+            missing = site/"nursing/not-a-real-chapter/index.html"
+            self.assertFalse(missing.exists())
+            for host in PUBLIC_ORIGINS:
+                self.assertEqual(public_rule(host + "/nursing/not-a-real-chapter/"),
+                                 host + "/nursing/:chapter/")
+                self.assertIsNone(public_rule(host + "/nursing/not-a-real-chapter/private/"))
+            missing.parent.mkdir()
+            missing.write_text("Unexpected private page", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "chapter inventory differs"):
+                validate_public_index_policy(site)
+            missing.unlink()
+            child = site/"ssc/chapters/quant-arithmetic/private.json"
+            child.write_text("{}", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "chapter inventory differs"):
+                validate_public_index_policy(site)
+            child.unlink()
+            headers = (site/"_headers").read_text()
+            with self.assertRaisesRegex(ValueError, "Unexpected public-index"):
+                verify_header_config(headers + "\nhttps://unknown.justmockai.com/\n  ! X-Robots-Tag\n")
+            with self.assertRaisesRegex(ValueError, "Unexpected public-index"):
+                verify_header_config(headers.replace("/nursing/:chapter/", "/nursing/*"))
+            with self.assertRaisesRegex(ValueError, "at most 100"):
+                verify_header_config(headers+"".join(
+                    f"\n/unreviewed-{i}\n  X-Robots-Tag: noindex\n" for i in range(101)))
+            (site/"robots.txt").write_text("Sitemap: https://sarkaripe.pages.dev/sitemap.xml\n")
+            with self.assertRaisesRegex(ValueError, "www sitemap"):
+                validate_public_index_policy(site)
+            (site/"robots.txt").write_bytes((root/"website"/"robots.txt").read_bytes())
+            (site/"404.html").write_text("<html><head></head></html>")
+            with self.assertRaisesRegex(ValueError, "404 must remain noindex"):
+                validate_public_index_policy(site)
 
 
 class StartupPackagingTest(unittest.TestCase):
@@ -122,7 +190,7 @@ class StartupPackagingTest(unittest.TestCase):
                 # script after the old navigation/main has already been parsed.
                 self.assertRegex(html, r'<body\b[^>]*>\s*<script>window\.SarkariPeExams\?\.mountStartup\(\)</script>')
                 self.assertEqual(html.count("mountStartup()"), 1, name)
-                for ref in ("exam-registry.js?v=1.5-visible-loading-justmockai-ssc-first",
+                for ref in ("exam-registry.js?v=1.5-visible-loading-justmockai-ssc-first-www",
                             "studio.css?v=18.9-visible-loading-justmockai",
                             "brand.css?v=2-violet-justmockai", "favicon.svg?v=3-justmockai"):
                     self.assertIn(ref, html, name)
@@ -230,7 +298,7 @@ class SeoMetadataTest(unittest.TestCase):
 const assert = require('node:assert/strict');
 require(process.argv[1]);
 const E = globalThis.SarkariPeExams;
-function boot(path, entry, expected, noindex, schema) {
+function boot(serving, path, entry, expected, noindex, schema) {
   const nodes = new Map();
   const head = {
     querySelector(q) {
@@ -247,7 +315,7 @@ function boot(path, entry, expected, noindex, schema) {
   };
   nodes.set('schema', {}); nodes.set('description', {}); nodes.set('social', {});
   global.document = {head,documentElement:{dataset:{}},createElement(){return {}}};
-  global.location = {href:'https://sarkaripe.pages.dev'+path,replace(){throw Error('Unexpected redirect')}};
+  global.location = {href:serving+path,replace(){throw Error('Unexpected redirect')}};
   global.localStorage = {getItem(){return 'all'},setItem(){}};
   E.boot(entry);
   assert.equal(nodes.get('canonical').href, expected);
@@ -255,16 +323,28 @@ function boot(path, entry, expected, noindex, schema) {
   assert.equal(nodes.get('robots')?.content, noindex ? 'noindex, follow' : undefined);
   assert.equal(nodes.has('schema'), schema);
 }
-const origin='https://sarkaripe.pages.dev';
-boot('/?exam=nursing','nursing',origin+'/?exam=nursing',false,true);
-boot('/exams?exam=all','shared',origin+'/exams?exam=all',false,true);
-boot('/?library=1','nursing',origin+'/?exam=nursing&library=1',true,false);
-boot('/?saved=1','nursing',origin+'/?exam=nursing',true,false);
-boot('/exams?exam=ssc','shared',origin+'/exams?exam=ssc',true,false);
-boot('/exams?exam=ssc&library=1&chapter=quant-arithmetic','shared',origin+'/exams?exam=ssc&library=1',true,false);
-boot('/exams?exam=ssc&saved=1','shared',origin+'/exams?exam=ssc',true,false);
-boot('/exams?exam=ssc&mocks=1&series=cgl-2026-tier1&mock=cgl-2026-tier1-mock-01','shared',origin+'/exams?exam=ssc&mocks=1',true,false);
-boot('/?doc=Chapters%2FNursing-Foundations%2FREADME.md','nursing',origin+'/nursing/nursing-foundations/',false,false);
+const origin='https://www.justmockai.com';
+for (const serving of [origin,'https://justmockai.com','https://sarkaripe.pages.dev','https://hash.sarkaripe.pages.dev']) {
+boot(serving,'/?exam=nursing','nursing',origin+'/?exam=nursing',false,true);
+boot(serving,'/exams?exam=all','shared',origin+'/exams?exam=all',false,true);
+boot(serving,'/?library=1','nursing',origin+'/?exam=nursing&library=1',true,false);
+boot(serving,'/?saved=1','nursing',origin+'/?exam=nursing',true,false);
+boot(serving,'/exams?exam=ssc','shared',origin+'/exams?exam=ssc',true,false);
+boot(serving,'/exams?exam=ssc&library=1&chapter=quant-arithmetic','shared',origin+'/exams?exam=ssc&library=1',true,false);
+boot(serving,'/exams?exam=ssc&saved=1','shared',origin+'/exams?exam=ssc',true,false);
+boot(serving,'/exams?exam=ssc&mocks=1&series=cgl-2026-tier1&mock=cgl-2026-tier1-mock-01','shared',origin+'/exams?exam=ssc&mocks=1',true,false);
+boot(serving,'/?doc=Chapters%2FNursing-Foundations%2FREADME.md','nursing',origin+'/nursing/nursing-foundations/',false,false);
+boot(serving,'/exams?exam=ssc&mocks=1&series=cgl-2026-tier1&mock=cgl-2026-tier1-mock-01&attempt=private-attempt','shared',origin+'/exams?exam=ssc&mocks=1',true,false);
+}
+for (const serving of [origin,'https://justmockai.com','https://sarkaripe.pages.dev']) {
+  let destination;
+  global.document={head:null,documentElement:{dataset:{}}};
+  global.location={href:serving+'/?exam=ssc&mocks=1&series=series-1&mock=mock-1&attempt=existing-attempt',replace(value){destination=new URL(value)}};
+  E.boot('nursing');
+  assert.equal(destination.origin,serving);
+  assert.equal(destination.searchParams.get('attempt'),'existing-attempt');
+  assert.equal(destination.searchParams.get('series'),'series-1');
+}
 ''', str(script)], check=True)
 
 
