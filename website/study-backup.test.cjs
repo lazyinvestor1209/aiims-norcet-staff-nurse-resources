@@ -11,7 +11,7 @@ const J=JSON.stringify;
 const history={id:'completed-nursing-test',path,mode:'timed',score:1,percentage:100,total:1,correct:1,wrong:0,skipped:0,completedAt:now};
 const timing={path,fingerprint:'abc-3',attemptId:'a1',mode:'timed',outcome:'correct',completedAt:now,durationMs:1234};
 const answer={day,path,fingerprint:'abc-3',attemptId:'a1',at:now,outcome:'correct'};
-const attempt={signature:'v1-signature',selected:{a:'A'},answerActivity:{a:{day,at:now}},deadline:now+60000,finished:false};
+const attempt={signature:'v1-signature',selected:{a:'A'},answerActivity:{a:{day,at:now}},deadline:now+60000,finished:false,penalty:1/3,at:0,submitReason:'submitted',completedAt:null};
 const master={id:'old-norcet',signature:'old-v1',start:now,lastSeen:now+60000,answers:{a:'B'},marked:{},answerActivity:{a:{day,at:now}},timing:{version:1,questionMs:{a:1500}}};
 const flexible={...master,id:'flex-norcet',mode:'flexible',pausedAt:now+60000,pausedMs:0,clockRevision:1};
 function ssc(id,mode='strict'){
@@ -32,8 +32,8 @@ const keys={
  ['nursing-attempt-v1:'+path]:J(attempt),['nursing-test-history-v1:'+encodeURIComponent(path)+':'+history.id]:J(history),
  ['nursing-question-timing-v1:'+encodeURIComponent(path)+':abc-3:a1']:J(timing),
  ['nursing-study-streak-day-v1:'+day]:'1',['nursing-study-answer-v1:'+J([day,path,answer.fingerprint])]:J(answer),
- [prefix+'active:'+paper]:J(master),[prefix+'history:'+paper]:J([{...master,finishedAt:now+60000,outcome:{score:1,total:160}}]),
- [prefix+'flex:active:'+paper]:J(flexible),[prefix+'flex:history:'+paper]:J([{...flexible,finishedAt:now+60000,outcome:{score:1,total:160}}]),
+ [prefix+'active:'+paper]:J(master),[prefix+'history:'+paper]:J([{...master,id:'completed-norcet',finishedAt:now+60000,outcome:{score:1,total:160,correct:1,wrong:0,skipped:159}}]),
+ [prefix+'flex:active:'+paper]:J(flexible),[prefix+'flex:history:'+paper]:J([{...flexible,id:'completed-flex',finishedAt:now+60000,outcome:{score:1,total:160,correct:1,wrong:0,skipped:159}}]),
  ['sarkaripe-exam:ssc:study-day-v1:'+day]:'1',[sscPractice]:J([practice]),[sscAttempts]:J([strict,flex,complete])
 };
 const src=store({...keys,'foreign-auth-token':'EXCLUDED','nursing-weekly-shared-private-token-v1':'PRIVATE','sarkaripe-exam:ssc:token':'EXCLUDED','nursing-study-streak-day-v1:2026-02-31':'1'});
@@ -56,6 +56,11 @@ assert.deepEqual(JSON.parse(conflict.getItem(sscAttempts)),[changed,fresh,strict
 assert.equal(JSON.parse(conflict.getItem(prefix+'active:'+paper)).id,'destination-nursing');
 assert.deepEqual(JSON.parse(conflict.getItem('nursing-routine-v1')).streakDeferred[day][path],[]);
 assert.equal(JSON.parse(conflict.getItem('nursing-marks-v1')).length,2);
+const legacyRow={id:'legacy-summary',finishedAt:now,outcome:{score:15,total:160}};
+const legacyStore=store({[prefix+'history:'+paper]:J([legacyRow])});
+const legacyFile=B.decode(J(B.snapshot(legacyStore,sourceOrigin,new Date(now))));
+assert.deepEqual(JSON.parse(legacyFile.entries[0].value),[legacyRow]);
+const legacyDest=store();B.apply(B.plan(legacyFile,legacyDest),legacyDest);assert.deepEqual(legacyDest.dump(),legacyStore.dump());
 const v1={...file,version:1,entries:file.entries.filter(x=>['nursing-theme','nursing-marks-v1'].includes(x.key))};
 assert.equal(B.decode(J(v1)).entries.length,2);
 const withEntry=e=>J({...file,entries:[e]});
@@ -69,7 +74,17 @@ for(const e of [
  {key:sscAttempts,value:J([strict,strict])},
  {key:sscPractice,value:J([practice,practice])},
  {key:'nursing-study-answer-v1:'+J([day,path,'different-1']),value:J(answer)},
- {key:prefix+'flex:active:'+paper,value:J(master)}
+ {key:prefix+'flex:active:'+paper,value:J(master)},
+ {key:prefix+'history:'+paper,value:J([{...master,finishedAt:now,outcome:{}}])},
+ {key:prefix+'history:'+paper,value:J([{id:'bad',finishedAt:now,outcome:{score:'oops',total:160}}])},
+ {key:prefix+'active:'+paper,value:J({...master,finishedAt:now,outcome:{}})},
+ {key:'nursing-attempt-v1:'+path,value:J({...attempt,penalty:9})},
+ {key:'nursing-attempt-v1:'+path,value:J({...attempt,at:-1})},
+ {key:'nursing-attempt-v1:'+path,value:J({...attempt,selected:{a:'Z'}})},
+ {key:'nursing-marks-v1',value:J([{path,stem:'test',token:'SECRET'}])},
+ {key:'nursing-recent-v1',value:J([{path,arbitrary:'SECRET'}])},
+ {key:'nursing-routine-v1',value:J({days:{},banks:{[path]:{questions:{a:{right:true,due:day,arbitrary:'SECRET'}}}}})},
+ {key:sscAttempts,value:J([{...strict,questionOrder:strict.questionOrder.map((q,i)=>i===0?{...q,source:{...q.source,arbitrary:'SECRET'}}:q)}])}
 ])assert.throws(()=>B.decode(withEntry(e)));
 assert.throws(()=>B.decode(J({...file,entries:[file.entries[0],file.entries[0]]})));
 assert.throws(()=>B.decode(J({...file,version:999})));
@@ -77,6 +92,19 @@ assert.throws(()=>B.decode(J({...file,omitted:-1})));
 assert.throws(()=>B.decode(' '.repeat(B.MAX_BYTES+1)));
 assert.throws(()=>B.decode('é'.repeat(B.MAX_BYTES/2+1)));
 assert.equal(Object.prototype.polluted,undefined);
+// Cross-key same-paper/mode identity conflicts cannot replace destination
+// active or historical snapshots on import, or via a later finish.
+const liveKey=prefix+'active:'+paper,historyKey=prefix+'history:'+paper;
+const result={...master,finishedAt:now+60000,outcome:{score:1,total:160,correct:1,wrong:0,skipped:159}};
+const only=(k,v)=>B.decode(withEntry({key:k,value:J(v)}));
+const hasActive=store({[liveKey]:J(master)});
+const incomingHistory=only(historyKey,[result]);const ph=B.plan(incomingHistory,hasActive);assert.equal(ph.summary.conflicts,1);assert.equal(ph.changes.length,0);assert.equal(hasActive.getItem(liveKey),J(master));
+const hasHistory=store({[historyKey]:J([result])});const pa=B.plan(only(liveKey,master),hasHistory);assert.equal(pa.summary.conflicts,1);assert.equal(pa.changes.length,0);assert.equal(hasHistory.getItem(historyKey),J([result]));
+const identical=B.decode(J({...file,entries:[{key:liveKey,value:J(result)},{key:historyKey,value:J([result])}]}));
+const both=store();B.apply(B.plan(identical,both),both);assert.equal(both.getItem(liveKey),J(result));assert.equal(both.getItem(historyKey),J([result]));
+const conflictingPair=B.decode(J({...file,entries:[{key:liveKey,value:J(master)},{key:historyKey,value:J([result])}]}));
+const emptyPair=store(),pc=B.plan(conflictingPair,emptyPair);assert.equal(pc.summary.conflicts,1);B.apply(pc,emptyPair);assert.equal(emptyPair.getItem(liveKey),null);assert.equal(emptyPair.getItem(historyKey),J([result]));
+const changedCounterpart=store(),counterPlan=B.plan(only(historyKey,[result]),changedCounterpart);changedCounterpart.setItem(liveKey,J(master));assert.throws(()=>B.apply(counterPlan,changedCounterpart));
 const corrupt=store({[sscAttempts]:J([strict,{...flex,questionOrder:[]}])});
 const rescued=B.snapshot(corrupt,sourceOrigin,new Date(now));assert.equal(rescued.omitted,1);assert.deepEqual(JSON.parse(rescued.entries[0].value),[strict]);
 assert.equal(JSON.parse(corrupt.getItem(sscAttempts)).length,2);

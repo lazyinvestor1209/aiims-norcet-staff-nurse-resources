@@ -11,12 +11,15 @@ servers = [ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandle
 for server in servers:
     Thread(target=server.serve_forever, daemon=True).start()
 urls = [f"http://127.0.0.1:{s.server_port}/study-backup.html" for s in servers]
-seed = """() => {
+seed = """async () => {
   const day='2026-12-29',p='Chapters/Nursing-Foundations/MCQs/Bank.md',m='Mock-Tests/Archive.md';
   const D=window.SarkariPeSSCData,profile=D.profiles[0],now=Date.now();
+  const metrics=await (await fetch('./study-metrics.json')).json(),published=metrics.masterSeries.records.find(r=>r.profile==='norcet-mains-practice');
   const q=Array.from({length:profile.questions},(_,i)=>({id:'ssc:fixture-'+i,text:'Synthetic '+i,options:['a','b','c','d'],answer:0,rationale:'Synthetic explanation',source:{kind:'original',reference:'Synthetic test'},chapterId:'arithmetic',topicId:'number-system'}));
   const a={schema:1,family:'ssc',id:'ssc-ui-fixture',mockId:'example',profileId:profile.id,mockVersion:1,mode:'flexible',profileSnapshot:JSON.parse(JSON.stringify(profile)),startedAt:now,questionOrder:q,answers:{},marked:[],answerDays:{},lastAnswerDay:{},completedAt:null,result:null,elapsedMs:0,activeSince:now,activeBaseMs:0,pausedAt:null};
   D.choose(a,0,0,now);D.pause(a,now+1000);D.save(localStorage,a);
+  const completed={...JSON.parse(JSON.stringify(a)),id:'ssc-ui-result',mode:'strict',pausedAt:null,activeSince:now,activeBaseMs:0,completedAt:null,result:null};D.finish(completed,now+2000);D.save(localStorage,completed);
+  localStorage.setItem('nursing-master-series-v1:history:'+published.path,JSON.stringify([{id:'legacy-ui-summary',finishedAt:now,outcome:{score:1,total:published.scoreable,correct:1,wrong:0,skipped:published.scoreable-1}}]));
   localStorage.setItem('nursing-marks-v1',JSON.stringify([{path:p,stem:'Source mark'}]));
   localStorage.setItem('nursing-study-streak-day-v1:'+day,'1');
   localStorage.setItem('nursing-study-answer-v1:'+JSON.stringify([day,p,'abc-3']),JSON.stringify({day,path:p,fingerprint:'abc-3',at:now,attemptId:'fixture',outcome:'correct'}));
@@ -73,9 +76,33 @@ try:
             assert result["nursing-theme"]=="dark"
             assert "sarkaripe-theme-preset-v1" not in result
             assert len(json.loads(result["nursing-marks-v1"]))==2
-            assert dst.evaluate("SarkariPeSSCData.historyStatus(localStorage).valid")==1
+            assert dst.evaluate("SarkariPeSSCData.historyStatus(localStorage).valid")==2
             assert src.evaluate("Object.fromEntries(Object.entries(localStorage))")==before
             assert dst.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
+            # Read back real consumer screens using synthetic restored snapshots;
+            # no real student records and no answer submissions.
+            if width==1440:
+                origin=urls[1].rsplit("/",1)[0]
+                dst.goto(origin+"/exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1&mock=example&attempt=ssc-ui-fixture")
+                expect(dst.locator(".ssc-mock-stem")).to_have_text("Synthetic 0",timeout=30000)
+                expect(dst.get_by_role("button",name="Resume timer")).to_be_visible()
+                assert dst.evaluate("SarkariPeSSCData.load(localStorage).find(a=>a.id==='ssc-ui-fixture').answers['ssc:fixture-0']")==0
+                dst.goto(origin+"/exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1&mock=example&attempt=ssc-ui-result")
+                expect(dst.locator("#ssc-mock-result")).to_have_attribute("data-right","1",timeout=30000)
+                expect(dst.locator("#ssc-mock-result")).to_have_attribute("data-score","2")
+                expect(dst.locator(".ssc-mock-review-card").first).to_contain_text("Synthetic 0")
+                assert dst.evaluate("SarkariPeSSCData.load(localStorage).find(a=>a.id==='ssc-ui-result').result.score")==2
+                dst.goto(origin+"/master-series.html")
+                saved_paper=next(k.split(":history:",1)[1] for k in exported if k.startswith("nursing-master-series-v1:history:"))
+                card=dst.locator(".card[data-paper]").filter(has=dst.locator(".latest-score"))
+                expect(card).to_have_count(1,timeout=30000)
+                assert card.get_attribute("data-paper")==saved_paper
+                card.locator("details.history > summary").click()
+                card.locator(".master-history-body > button").first.click()
+                expect(dst.locator("#results .result-score-heading h3")).to_contain_text("Score: 1.00 /",timeout=30000)
+                expect(dst.locator("#results")).to_contain_text("Individual answer review is unavailable")
+                expect(dst.locator("#results .answer-review")).to_have_count(0)
+                assert dst.evaluate("k=>localStorage.getItem(k)","nursing-master-series-v1:history:"+saved_paper)==exported["nursing-master-series-v1:history:"+saved_paper]
             assert not bad_requests,bad_requests
             context.close()
         browser.close()

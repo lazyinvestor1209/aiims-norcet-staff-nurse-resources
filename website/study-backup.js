@@ -29,8 +29,29 @@ const StudyBackup=(()=>{
   }
   return null;
  }
- function clean(v,depth=0){if(depth>32)throw Error('Backup nesting is too deep.');if(Array.isArray(v)){for(const x of v)clean(x,depth+1)}else if(object(v)){for(const [k,x] of Object.entries(v)){if(bad.has(k)||/^(?:password|passwd|credentials?|access[_-]?token|refresh[_-]?token|auth[_-]?token|authorization|api[_-]?key|secret|cookie|session[_-]?token)$/i.test(k))throw Error('Invalid property in backup.');if(k.length>8192)throw Error('Backup property is too long.');clean(x,depth+1)}}}
+ function clean(v,depth=0){if(depth>32)throw Error('Backup nesting is too deep.');if(Array.isArray(v)){for(const x of v)clean(x,depth+1)}else if(object(v)){for(const [k,x] of Object.entries(v)){if(bad.has(k)||/^(?:password|passwd|credentials?|token|session|access[_-]?token|refresh[_-]?token|auth[_-]?token|authorization|api[_-]?key|client[_-]?secret|secret|cookie|session[_-]?token)$/i.test(k))throw Error('Invalid property in backup.');if(k.length>8192)throw Error('Backup property is too long.');clean(x,depth+1)}}}
  function records(x,valid){return Array.isArray(x)&&x.length<=MAX_ENTRIES&&x.every(valid)}
+ const fields=(x,allowed)=>object(x)&&Object.keys(x).every(k=>allowed.split(' ').includes(k));
+ const nonneg=n=>Number.isFinite(n)&&n>=0&&n<=Number.MAX_SAFE_INTEGER;
+ const integer=n=>Number.isSafeInteger(n)&&n>=0;
+ const optional=(x,k,valid)=>!own(x,k)||valid(x[k]);
+ const optTime=(x,k)=>optional(x,k,v=>v===null||nonneg(v));
+ const choice=v=>['A','B','C','D'].includes(v);
+ const idMap=(x,valid)=>object(x)&&Object.keys(x).length<=10000&&Object.entries(x).every(([k,v])=>text(k,8192)&&valid(v));
+ const answerEvents=x=>idMap(x,v=>v===null||fields(v,'day at')&&date(v.day)&&nonneg(v.at));
+ const durations=x=>idMap(x,nonneg);
+ const scoreCounts=x=>[x.correct,x.wrong,x.skipped].every(integer)&&x.correct+x.wrong+x.skipped===x.total;
+ const score=x=>fields(x,'score total correct wrong skipped')&&Number.isFinite(x.score)&&integer(x.total)&&x.total>0&&x.total<=10000&&scoreCounts(x);
+ const legacyScore=x=>fields(x,'score total correct wrong skipped')&&Number.isFinite(x.score)&&integer(x.total)&&x.total>0&&x.total<=10000&&(scoreCounts(x)||['correct','wrong','skipped'].every(k=>!own(x,k)));
+ const subject=x=>fields(x,'chapter attempted correct wrong skipped activeMs activeMsPartial')&&text(x.chapter,200)&&['attempted','correct','wrong','skipped'].every(k=>optional(x,k,integer))&&optional(x,'activeMs',v=>v===null||nonneg(v))&&optional(x,'activeMsPartial',v=>typeof v==='boolean');
+ const masterTiming=x=>fields(x,'version partial questionMs sectionMs durationMs sectionElapsedMs')&&optional(x,'version',v=>v===1)&&optional(x,'partial',v=>typeof v==='boolean')&&['questionMs','sectionMs','sectionElapsedMs'].every(k=>optional(x,k,durations))&&optional(x,'durationMs',nonneg);
+ const chapterAttempt=x=>fields(x,'signature selected answerActivity finished deadline penalty at submitReason completedAt durationMs timingVersion startedAt questionMs')&&text(x.signature)&&idMap(x.selected,choice)&&nonneg(x.deadline)&&[0,1/3].includes(x.penalty)&&integer(x.at)&&x.at<10000&&typeof x.finished==='boolean'&&optional(x,'answerActivity',answerEvents)&&optional(x,'submitReason',v=>v===null||['submitted','expired'].includes(v))&&optTime(x,'completedAt')&&optTime(x,'startedAt')&&optional(x,'durationMs',nonneg)&&optional(x,'timingVersion',v=>v===1)&&optional(x,'questionMs',durations);
+ const masterFields='id signature start lastSeen answers answerActivity marked mode timing current finishedAt outcome subjects pausedAt pausedMs clockRevision convertedToFlexible';
+ const masterCore=(x,k,history=false)=>fields(x,masterFields)&&text(x.id)&&text(x.signature)&&masterMode(x,k)&&(masterClock(x)||history&&!own(x,'start')&&!own(x,'lastSeen')&&!['pausedAt','pausedMs','clockRevision'].some(f=>own(x,f)))&&idMap(x.answers,choice)&&idMap(x.marked,v=>typeof v==='boolean')&&optional(x,'answerActivity',answerEvents)&&optional(x,'timing',masterTiming)&&optional(x,'current',v=>integer(v)&&v<10000)&&optional(x,'convertedToFlexible',v=>typeof v==='boolean')&&optional(x,'subjects',v=>records(v,subject))&&optTime(x,'finishedAt')&&optional(x,'outcome',v=>v===null||score(v))&&(x.finishedAt==null||score(x.outcome));
+ // Older installations could retain only score metadata. These rows have
+ // no signature or answer snapshot and the existing reader treats them as
+ // historical summaries, never a resumable or per-question result.
+ const legacyMaster=(x,k)=>fields(x,'id mode finishedAt outcome timing subjects')&&text(x.id)&&masterMode(x,k)&&nonneg(x.finishedAt)&&x.finishedAt>0&&legacyScore(x.outcome)&&optional(x,'timing',masterTiming)&&optional(x,'subjects',v=>records(v,subject));
  const distinct=(x,key)=>new Set(x.map(key)).size===x.length;
  const safeId=s=>typeof s==='string'&&/^[a-z0-9][a-z0-9-]{0,95}$/.test(s);
  const sscQuestionId=s=>typeof s==='string'&&/^ssc:[a-z0-9][a-z0-9-]{0,95}$/.test(s);
@@ -38,12 +59,16 @@ const StudyBackup=(()=>{
  const sscPracticeRow=r=>object(r)&&sscQuestionId(r.id)&&date(r.day)&&Number.isInteger(r.answer)&&r.answer>=0&&r.answer<4&&typeof r.correct==='boolean'&&(!own(r,'chapterId')||safeId(r.chapterId))&&(!own(r,'topicId')||safeId(r.topicId))&&Object.keys(r).every(k=>['id','day','answer','correct','chapterId','topicId'].includes(k));
  function sscAttemptRow(r){
   if(!SSC||!object(r)||!Object.keys(r).every(k=>['schema','family','id','profileId','mockId','mockTitle','title','mockVersion','mode','profileSnapshot','startedAt','revision','updatedAt','elapsedMs','activeSince','activeBaseMs','pausedAt','lastIndex','questionOrder','answers','marked','answerDays','lastAnswerDay','completedAt','result'].includes(k)))return false;
+  if(!optional(r,'profileSnapshot',p=>p===null||fields(p,'id notice subjects counts mins mark penalty qualifying questions minutes')))return false;
+  if(!records(r.questionOrder,q=>fields(q,'id text options answer rationale source chapterId topicId difficulty optionRationales')&&optional(q,'source',s=>fields(s,'kind reference'))&&optional(q,'difficulty',v=>['easy','medium','difficult'].includes(v))))return false;
+  if(!optional(r,'result',v=>v===null||fields(v,'score right wrong blank elapsedMs sections qualifying')&&['sections','qualifying'].every(k=>records(v[k],row=>fields(row,'subject qualifying right wrong blank score')))))return false;
+  if(!['mockTitle','title'].every(k=>optional(r,k,v=>text(v,8192))))return false;
   const storage={getItem:key=>key===SATTEMPT?JSON.stringify([r]):null};
   return SSC.historyStatus(storage).valid===1;
  }
  const dayRecords=x=>object(x)&&Object.entries(x).every(([d,rows])=>date(d)&&object(rows)&&Object.entries(rows).every(([p,ids])=>safePath(p)&&records(ids,id=>text(id))));
  const masterMode=(row,k)=>k.startsWith(MASTER+'flex:')?row.mode==='flexible':row.mode===undefined||row.mode==='strict';
- const masterClock=x=>Number.isFinite(x.start)&&Number.isFinite(x.lastSeen)&&x.lastSeen>=x.start&&(!own(x,'pausedMs')||Number.isFinite(x.pausedMs)&&x.pausedMs>=0&&x.pausedMs<=x.lastSeen-x.start)&&(!own(x,'pausedAt')||Number.isFinite(x.pausedAt)&&x.pausedAt>=x.start+(x.pausedMs||0)&&x.pausedAt<=x.lastSeen)&&(!own(x,'clockRevision')||Number.isSafeInteger(x.clockRevision)&&x.clockRevision>=0);
+ const masterClock=x=>nonneg(x.start)&&nonneg(x.lastSeen)&&x.lastSeen>=x.start&&(!own(x,'pausedMs')||Number.isFinite(x.pausedMs)&&x.pausedMs>=0&&x.pausedMs<=x.lastSeen-x.start)&&(!own(x,'pausedAt')||Number.isFinite(x.pausedAt)&&x.pausedAt>=x.start+(x.pausedMs||0)&&x.pausedAt<=x.lastSeen)&&(!own(x,'clockRevision')||Number.isSafeInteger(x.clockRevision)&&x.clockRevision>=0);
 
  function parse(k,v){const kind=category(k);if(!kind||typeof v!=='string'||byteSize(v)>MAX_BYTES)throw Error('Invalid or unsupported study record.');
   if(kind==='day'){if(v!=='1')throw Error('Invalid study day.');return v}
@@ -58,19 +83,19 @@ const StudyBackup=(()=>{
   if(kind==='answer')valid=object(x)&&date(x.day)&&safePath(x.path)&&x.path.endsWith('.md')&&Number.isFinite(x.at)&&x.at>=0&&typeof x.fingerprint==='string'&&/^[0-9a-f]+-\d+$/.test(x.fingerprint)&&text(x.attemptId,8192)&&(!own(x,'outcome')||['correct','incorrect'].includes(x.outcome))&&Object.keys(x).every(p=>['day','path','at','fingerprint','attemptId','outcome'].includes(p))&&k===ANSWER+JSON.stringify([x.day,x.path,x.fingerprint]);
   else if(k===SPRACTICE)valid=records(x,sscPracticeRow)&&distinct(x,r=>JSON.stringify([r.day,r.id]));
   else if(k===SATTEMPT)valid=records(x,sscAttemptRow)&&distinct(x,r=>r.id);
-  else if(k==='nursing-marks-v1')valid=records(x,row=>object(row)&&safePath(row.path)&&typeof row.stem==='string'&&row.stem.length>0&&row.stem.length<=65536&&!row.stem.includes('\u0000'));
-  else if(k==='nursing-recent-v1')valid=records(x,row=>object(row)&&safePath(row.path));
+  else if(k==='nursing-marks-v1')valid=records(x,row=>fields(row,'path stem')&&safePath(row.path)&&typeof row.stem==='string'&&row.stem.length>0&&row.stem.length<=65536&&!row.stem.includes('\u0000'));
+  else if(k==='nursing-recent-v1')valid=records(x,row=>fields(row,'path')&&safePath(row.path));
   else if(k==='nursing-video-done-v1')valid=records(x,vid);
-  else if(k==='nursing-video-recent-v1')valid=records(x,row=>object(row)&&vid(row.id)&&typeof row.title==='string'&&['theory','mcq','pyq'].includes(row.kind)&&text(row.chapter));
-  else if(k==='nursing-completion-v1')valid=object(x)&&Object.entries(x).every(([p,row])=>safePath(p)&&object(row));
-  else if(k==='nursing-routine-v1')valid=object(x)&&object(x.days)&&object(x.banks)&&(!own(x,'outcomes')||object(x.outcomes))&&(!own(x,'streakDeferred')||dayRecords(x.streakDeferred))&&Object.entries(x.days).every(([d,rows])=>date(d)&&object(rows)&&Object.entries(rows).every(([p,ids])=>safePath(p)&&records(ids,id=>text(id))))&&Object.entries(x.banks).every(([p,row])=>safePath(p)&&object(row)&&object(row.questions)&&Object.values(row.questions).every(q=>object(q)&&typeof q.right==='boolean'&&date(q.due)))&&Object.entries(x.outcomes||{}).every(([d,rows])=>date(d)&&object(rows)&&Object.entries(rows).every(([p,values])=>safePath(p)&&object(values)&&Object.values(values).every(v=>['correct','incorrect','skipped'].includes(v))));
-  else if(k==='nursing-daily-challenge-v1')valid=object(x)&&date(x.day)&&safePath(x.path);
-  else if(k==='nursing-local-weekly-mock-v1')valid=object(x)&&text(x.week)&&safePath(x.path)&&text(x.signature);
-  else if(kind==='attempt')valid=object(x)&&text(x.signature)&&object(x.selected)&&Number.isFinite(x.deadline)&&typeof x.finished==='boolean';
-  else if(kind==='history')valid=object(x)&&safePath(x.path)&&text(x.id)&&k===HISTORY+encodeURIComponent(x.path)+':'+x.id&&['timed','learning'].includes(x.mode)&&Number.isFinite(x.score)&&Number.isInteger(x.total)&&x.total>0&&[x.correct,x.wrong,x.skipped].every(n=>Number.isInteger(n)&&n>=0)&&x.correct+x.wrong+x.skipped===x.total;
-  else if(kind==='timing')valid=object(x)&&safePath(x.path)&&text(x.fingerprint,256)&&text(x.attemptId,200)&&k===TIMING+encodeURIComponent(x.path)+':'+encodeURIComponent(x.fingerprint)+':'+encodeURIComponent(x.attemptId)&&['timed','learning','quick','review','remaining','mistakes','saved','weak','pyq','master','master-prelims','master-mains'].includes(x.mode)&&['correct','incorrect','skipped'].includes(x.outcome)&&(x.durationMs===null||(Number.isFinite(x.durationMs)&&x.durationMs>=0))&&(x.completedAt===null||Number.isFinite(x.completedAt));
-  else if(kind==='master-active')valid=object(x)&&text(x.id)&&text(x.signature)&&masterMode(x,k)&&masterClock(x)&&object(x.answers)&&object(x.marked);
-  else if(kind==='master-history')valid=records(x,row=>object(row)&&text(row.id)&&text(row.signature)&&masterMode(row,k)&&object(row.answers)&&object(row.marked)&&Number.isFinite(row.finishedAt)&&object(row.outcome))&&distinct(x,row=>row.id);
+  else if(k==='nursing-video-recent-v1')valid=records(x,row=>fields(row,'id title kind chapter')&&vid(row.id)&&typeof row.title==='string'&&['theory','mcq','pyq'].includes(row.kind)&&text(row.chapter));
+  else if(k==='nursing-completion-v1')valid=object(x)&&Object.entries(x).every(([p,row])=>safePath(p)&&fields(row,'slots signature at mode')&&optional(row,'slots',integer)&&optional(row,'signature',v=>v===null||text(v))&&optional(row,'at',v=>typeof v==='string'&&Number.isFinite(Date.parse(v)))&&optional(row,'mode',v=>['pending','manual','done'].includes(v)));
+  else if(k==='nursing-routine-v1')valid=fields(x,'goal days banks outcomes streakDeferred')&&optional(x,'goal',integer)&&object(x.days)&&object(x.banks)&&(!own(x,'outcomes')||object(x.outcomes))&&(!own(x,'streakDeferred')||dayRecords(x.streakDeferred))&&Object.entries(x.days).every(([d,rows])=>date(d)&&object(rows)&&Object.entries(rows).every(([p,ids])=>safePath(p)&&records(ids,id=>text(id))))&&Object.entries(x.banks).every(([p,row])=>safePath(p)&&fields(row,'questions total last')&&optional(row,'total',integer)&&optional(row,'last',v=>v===''||date(v))&&idMap(row.questions,q=>fields(q,'right due')&&typeof q.right==='boolean'&&date(q.due)))&&Object.entries(x.outcomes||{}).every(([d,rows])=>date(d)&&object(rows)&&Object.entries(rows).every(([p,values])=>safePath(p)&&object(values)&&Object.values(values).every(v=>['correct','incorrect','skipped'].includes(v))));
+  else if(k==='nursing-daily-challenge-v1')valid=fields(x,'day path')&&date(x.day)&&safePath(x.path);
+  else if(k==='nursing-local-weekly-mock-v1')valid=fields(x,'week path signature')&&text(x.week)&&safePath(x.path)&&text(x.signature);
+  else if(kind==='attempt')valid=chapterAttempt(x);
+  else if(kind==='history')valid=fields(x,'path id mode kind completedAt correct wrong skipped score total answered percentage accuracy penalty elapsedMs')&&optional(x,'kind',v=>['Mock test','PYQ practice','MCQ practice'].includes(v))&&optional(x,'answered',integer)&&Number.isFinite(x.percentage)&&optional(x,'accuracy',v=>v===null||Number.isFinite(v))&&optional(x,'penalty',v=>[0,1/3].includes(v))&&optional(x,'elapsedMs',nonneg)&&(x.completedAt===null||nonneg(x.completedAt))&&safePath(x.path)&&/^Chapters\/[^/]+\/.+\.md$/i.test(x.path)&&text(x.id)&&k===HISTORY+encodeURIComponent(x.path)+':'+x.id&&['timed','learning'].includes(x.mode)&&Number.isFinite(x.score)&&Number.isInteger(x.total)&&x.total>0&&[x.correct,x.wrong,x.skipped].every(n=>Number.isInteger(n)&&n>=0)&&x.correct+x.wrong+x.skipped===x.total;
+  else if(kind==='timing')valid=fields(x,'path fingerprint attemptId mode outcome durationMs completedAt questionNumber')&&optional(x,'questionNumber',v=>integer(v)&&v>0&&v<=10000)&&safePath(x.path)&&text(x.fingerprint,256)&&text(x.attemptId,200)&&k===TIMING+encodeURIComponent(x.path)+':'+encodeURIComponent(x.fingerprint)+':'+encodeURIComponent(x.attemptId)&&['timed','learning','quick','review','remaining','mistakes','saved','weak','pyq','master','master-prelims','master-mains'].includes(x.mode)&&['correct','incorrect','skipped'].includes(x.outcome)&&(x.durationMs===null||nonneg(x.durationMs))&&(x.completedAt===null||nonneg(x.completedAt));
+  else if(kind==='master-active')valid=masterCore(x,k);
+  else if(kind==='master-history')valid=records(x,row=>legacyMaster(row,k)||masterCore(row,k,true)&&nonneg(row.finishedAt)&&row.finishedAt>0&&score(row.outcome))&&distinct(x,row=>row.id);
   if(!valid)throw Error('A study record has an unsupported format: '+k.split(':')[0]);return x;
  }
  function snapshot(store,origin,now=new Date()){const entries=[],ignored=[];for(let i=0;i<store.length;i++){const key=store.key(i);if(typeof key!=='string'||!category(key))continue;const value=store.getItem(key);if(value===null)continue;try{parse(key,value)}catch{
@@ -124,12 +149,48 @@ const StudyBackup=(()=>{
   }else value=select(stored,incoming);
   return {value,conflicts}
  }
- function plan(file,store){const changes=[],guards=['nursing-theme','sarkaripe-theme-preset-v1'].map(key=>({key,before:store.getItem(key)})),summary={add:0,merge:0,same:0,conflicts:0,conflictKeys:0};for(const {key,value} of file.entries){parse(key,value);const before=store.getItem(key);if(before===null){
-  if(key==='sarkaripe-theme-preset-v1'){const legacy=store.getItem('nursing-theme');if(legacy!==null&&value!==(legacy==='dark'?'midnight':legacy==='light'?'sky':null)){summary.conflicts++;summary.conflictKeys++;continue}}
-  if(key==='nursing-theme'){const preset=store.getItem('sarkaripe-theme-preset-v1');if(preset!==null&&(!themeScheme(preset)||themeScheme(preset)!==value)){summary.conflicts++;summary.conflictKeys++;continue}}
-  changes.push({key,before,after:value});summary.add++;continue}if(before===value){summary.same++;continue}let current;try{current=parse(key,before)}catch{summary.conflicts++;summary.conflictKeys++;continue}const source=parse(key,value),result=merge(current,source,key);summary.conflicts+=result.conflicts;if(result.conflicts)summary.conflictKeys++;if(equal(current,result.value)){if(!result.conflicts)summary.same++;continue}const after=JSON.stringify(result.value);parse(key,after);changes.push({key,before,after});summary.merge++}return {changes,summary,guards}}
+ // Master-series active/history keys are two views of the same attempt.
+ // Never import a differing representation of an existing ID across those keys:
+ // finishing a resumed active attempt otherwise replaces its historical result.
+ function masterPair(key){const kind=category(key);if(kind!=='master-active'&&kind!=='master-history')return null;
+  const p=key.startsWith(MASTER+'flex:')?MASTER+'flex:':MASTER,type=kind==='master-active'?'active':'history',path=key.slice((p+type+':').length);
+  return {active:p+'active:'+path,history:p+'history:'+path,type};
+ }
+ function plan(file,store){
+  const changes=[],guardMap=new Map(['nursing-theme','sarkaripe-theme-preset-v1'].map(key=>[key,store.getItem(key)])),incoming=new Map(file.entries.map(e=>[e.key,e.value]));
+  const summary={add:0,merge:0,same:0,conflicts:0,conflictKeys:0};
+  const guarded=key=>{if(!guardMap.has(key))guardMap.set(key,store.getItem(key));return guardMap.get(key)};
+  for(const {key,value:raw} of file.entries){
+   let value=raw,source=parse(key,value),conflicts=0;const before=store.getItem(key),pair=masterPair(key);
+   const countConflict=()=>{summary.conflicts+=conflicts;summary.conflictKeys++};
+   if(pair){
+    const activeRaw=guarded(pair.active),historyRaw=guarded(pair.history);
+    try{
+     if(pair.type==='active'){
+      const saved=historyRaw===null?[]:parse(pair.history,historyRaw),other=incoming.has(pair.history)?parse(pair.history,incoming.get(pair.history)):[];
+      if([...saved,...other].some(r=>r.id===source.id&&!equal(r,source))){conflicts++;countConflict();continue}
+     }else if(activeRaw!==null){
+      const active=parse(pair.active,activeRaw),rows=source.filter(r=>r.id!==active.id||equal(r,active));
+      conflicts+=source.length-rows.length;
+      if(conflicts){source=rows;value=JSON.stringify(rows);if(!rows.length){countConflict();continue}}
+     }
+    }catch{conflicts++;countConflict();continue}
+   }
+   if(before===null){
+    if(key==='sarkaripe-theme-preset-v1'){const legacy=guarded('nursing-theme');if(legacy!==null&&value!==(legacy==='dark'?'midnight':legacy==='light'?'sky':null)){conflicts++;countConflict();continue}}
+    if(key==='nursing-theme'){const preset=guarded('sarkaripe-theme-preset-v1');if(preset!==null&&(!themeScheme(preset)||themeScheme(preset)!==value)){conflicts++;countConflict();continue}}
+    changes.push({key,before,after:value});summary.add++;if(conflicts)countConflict();continue
+   }
+   if(before===value){if(conflicts)countConflict();else summary.same++;continue}
+   let current;try{current=parse(key,before)}catch{conflicts++;countConflict();continue}
+   const result=merge(current,source,key);conflicts+=result.conflicts;if(conflicts)countConflict();
+   if(equal(current,result.value)){if(!conflicts)summary.same++;continue}
+   const after=JSON.stringify(result.value);parse(key,after);changes.push({key,before,after});summary.merge++
+  }
+  return {changes,summary,guards:[...guardMap].map(([key,before])=>({key,before}))}
+ }
  function apply(plan,store){for(const e of plan.changes)parse(e.key,e.after);if([...plan.changes,...(plan.guards||[])].some(e=>store.getItem(e.key)!==e.before))throw Error('Study data changed after preview. Preview again before importing.');
-  const written=[];try{for(const e of plan.changes){if(store.getItem(e.key)!==e.before)throw Error('Study data changed during import.');store.setItem(e.key,e.after);written.push(e);if(store.getItem(e.key)!==e.after)throw Error('Could not verify imported data.')}return written.length}
+  const expected=new Map((plan.guards||[]).map(e=>[e.key,e.before]));const written=[];try{for(const e of plan.changes){if(store.getItem(e.key)!==e.before)throw Error('Study data changed during import.');const pair=masterPair(e.key),related=pair?[pair.active,pair.history]:['nursing-theme','sarkaripe-theme-preset-v1'].includes(e.key)?['nursing-theme','sarkaripe-theme-preset-v1']:[];if(related.some(k=>expected.has(k)&&store.getItem(k)!==expected.get(k)))throw Error('Related study record changed during import.');store.setItem(e.key,e.after);written.push(e);expected.set(e.key,e.after);if(store.getItem(e.key)!==e.after)throw Error('Could not verify imported data.')}return written.length}
   catch(error){let rollback=true;for(const e of written.reverse()){try{if(store.getItem(e.key)!==e.after){rollback=false;continue}if(e.before===null)store.removeItem(e.key);else store.setItem(e.key,e.before);if(store.getItem(e.key)!==e.before)rollback=false}catch{rollback=false}}throw Error(rollback?'Import could not be saved. Changes were rolled back; your backup is safe.':'Import was interrupted. Keep both backup files; some records may have been saved.')}
  }
  return {snapshot,decode,plan,apply,category,MAX_BYTES};
