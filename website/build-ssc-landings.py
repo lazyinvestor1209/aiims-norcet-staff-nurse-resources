@@ -1,0 +1,331 @@
+"""Build clean static SSC study landings from the validated public catalog.
+
+The interactive SSC workspace, attempts, scored question IDs, and public
+catalogs are not modified by these editorial projections. Only reviewed
+original practice excerpts, never mock questions or private records, appear
+on the static pages. Counts reflect each exact published catalog build.
+"""
+import json
+import re
+import shutil
+import tempfile
+from html import escape
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urlencode, urlsplit, urljoin
+from xml.etree import ElementTree as ET
+
+ORIGIN = "https://sarkaripe.pages.dev"
+MARKER = ".generated-ssc-landings"
+SUBJECTS = {"quant": "Quantitative Aptitude", "reasoning": "General Intelligence and Reasoning",
+            "general-awareness": "General Awareness", "english": "English Comprehension"}
+SOURCE_LABELS = {
+    "ssc.gov.in": "Staff Selection Commission syllabus notice",
+    "sscmpr.gov.in": "SSC regional office syllabus notice",
+    "ncert.nic.in": "NCERT textbook", "www.ncert.nic.in": "NCERT textbook",
+    "www.legislative.gov.in": "Legislative Department, Constitution of India",
+    "cbic-gst.gov.in": "Central Board of Indirect Taxes and Customs",
+    "nghm.mnre.gov.in": "Ministry of New and Renewable Energy",
+    "dlgdm.gov.bt": "Government of Bhutan, Constitution",
+    "www.atollsofmaldives.gov.mv": "Official Maldives atoll information",
+    "nic.gov.np": "Government of Nepal, Constitution",
+    "moef.gov.in": "Ministry of Environment, Forest and Climate Change",
+    "www.pib.gov.in": "Press Information Bureau",
+    "yas.gov.in": "Ministry of Youth Affairs and Sports",
+    "www.usgs.gov": "US Geological Survey",
+    "www.keralasoils.gov.in": "Kerala Soil Museum",
+    "rsis.ramsar.org": "Ramsar Sites Information Service",
+    "jorhat.assam.gov.in": "Assam district government record",
+    "culturalaffairs.assam.gov.in": "Assam Department of Cultural Affairs",
+    "whc.unesco.org": "UNESCO World Heritage Centre",
+    "ccrtindia.gov.in": "Centre for Cultural Resources and Training",
+}
+HOME_DESCRIPTION = ("Prepare for SSC exams with free reviewed chapter-wise practice, step-by-step explanations, "
+                    "published mock tests and clear study guides on independent SarkariPe.")
+MOCK_DESCRIPTION = ("Browse published SSC mock tests with current question counts, durations, scoring rules "
+                    "and links to the timed practice workspace on independent SarkariPe.")
+
+
+def e(value):
+    return escape(str(value), quote=True)
+
+
+def need(ok, message):
+    if not ok:
+        raise ValueError(message)
+
+
+def safe_id(value):
+    return isinstance(value, str) and bool(re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", value))
+
+
+def public_paths(chapter_ids):
+    return ["/ssc/", *("/ssc/chapters/" + cid + "/" for cid in chapter_ids), "/ssc/mock-tests/"]
+
+
+def workspace(prefix, **params):
+    return prefix + "exams.html?" + urlencode({"exam": "ssc", **params})
+
+
+def link(href, text):
+    return f'<a href="{e(href)}">{e(text)}</a>'
+
+
+def metadata(name, guide):
+    title = f"{name} | SSC Practice MCQs & Revision | SarkariPe"
+    description = guide["description"]
+    need(isinstance(description, str) and 130 <= len(description) <= 160,
+         "Static chapter description needs editorial review: " + name)
+    return title, description
+
+
+def references(question):
+    source = question.get("source", {})
+    need(source.get("kind") == "original" and isinstance(source.get("reference"), str),
+         "Only source-reviewed original questions are eligible")
+    # The reference field is editorial evidence; do not display internal evidence
+    # prose or repository paths. Preserve only exact approved authoritative URLs.
+    urls = list(dict.fromkeys(u.rstrip(".;") for u in re.findall(r"https://[^\s),]+", source["reference"])))
+    need(urls, "Practice excerpt has no reviewed reference")
+    out = []
+    for url in urls:
+        parsed = urlsplit(url)
+        need(parsed.scheme == "https" and parsed.hostname in SOURCE_LABELS
+             and parsed.netloc == parsed.hostname and parsed.username is None,
+             "Review a changed or non-primary reference before exposing it")
+        label = SOURCE_LABELS[parsed.hostname]
+        if parsed.fragment.startswith("page="):
+            label += " · page " + parsed.fragment[5:]
+        out.append((url, label))
+    return out
+
+
+def excerpt(question, topic):
+    need(question.get("reviewed") is True and question.get("purpose", "practice") == "practice"
+         and question.get("mockId") is None, "Unreviewed or nonpractice excerpt")
+    options, rationale, answer = question.get("options"), question.get("optionRationales"), question.get("answer")
+    need(isinstance(options, list) and len(options) == 4 and isinstance(rationale, list) and len(rationale) == 4
+         and type(answer) is int and 0 <= answer <= 3 and all(isinstance(x, str) and x.strip() for x in options+rationale),
+         "Invalid excerpt options or key")
+    choices = "".join(f"<li>{e(choice)}</li>" for choice in options)
+    key = e("ABCD"[answer] + ". " + options[answer])
+    reasons = "".join(f"<li><strong>{'ABCD'[i]}. {'Correct' if i == answer else 'Incorrect'}</strong>: {e(reason)}</li>"
+                      for i, reason in enumerate(rationale))
+    source_links = " · ".join(link(url, label) for url, label in references(question))
+    return (f'<section class="study-example"><h3>{e(topic)} · practice example</h3><p>{e(question["text"])}</p>'
+            f'<ol type="A">{choices}</ol><details><summary>Answer and explanation</summary>'
+            f'<p><strong>{key}</strong></p><ul>{reasons}</ul></details>'
+            f'<p><small>Reviewed references: {source_links}. Original practice, not a previous-year question.</small></p></section>')
+
+
+class PageParser(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.headings = 0
+        self.titles = 0
+        self.canonicals = []
+        self.descriptions = []
+        self.links = []
+        self.scripts = 0
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "h1":
+            self.headings += 1
+        elif tag == "title":
+            self.titles += 1
+        elif tag == "link" and a.get("rel") == "canonical":
+            self.canonicals.append(a.get("href"))
+        elif tag == "meta" and a.get("name") == "description":
+            self.descriptions.append(a.get("content"))
+        elif tag == "a":
+            self.links.append(a.get("href"))
+        elif tag == "script":
+            self.scripts += 1
+
+
+def render_page(prefix, route, title, description, heading, body, footer):
+    canonical = ORIGIN + route
+    # Match the site's existing native Nursing policy-page wrapper and styles.
+    footer = footer.replace('class="sarkaripe-footer"', 'class="policy-footer sarkaripe-footer"', 1)
+    footer = footer.replace('class="footer-context">Exams<', 'class="footer-context">SSC<')
+    footer = re.sub(r'(href|src)="\./', lambda m: m.group(1) + '="' + prefix, footer)
+    html = f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{e(title)}</title><meta name="description" content="{e(description)}"><link rel="canonical" href="{e(canonical)}">
+<link rel="icon" href="{prefix}favicon.svg?v=2-sarkaripe"><link rel="stylesheet" href="{prefix}studio.css?v=3-studio-compact"><link rel="stylesheet" href="{prefix}community-footer.css?v=1"><link rel="stylesheet" href="{prefix}public-study.css?v=1">
+</head><body class="policy-page public-study-page"><header class="policy-header"><div><a class="policy-brand" href="{prefix}ssc/"><img src="{prefix}favicon.svg?v=2-sarkaripe" width="32" height="32" alt=""><span>Sarkari<span class="brand-accent">Pe</span></span><span class="policy-brand-context">SSC</span></a><a class="policy-navlink" href="{prefix}exams.html?exam=ssc">SSC workspace</a></div></header>
+<main class="policy-main"><article class="policy-article"><h1>{e(heading)}</h1>{body}
+<p>Independent educational study resource, not the Staff Selection Commission or an official examination service. {link(prefix+"editorial.html", "Editorial policy")} · {link(prefix+"contact.html", "Report a question or correction")} · {link("https://ssc.gov.in/", "Official SSC portal")}.</p></article></main>{footer}</body></html>
+"""
+    parser = PageParser()
+    parser.feed(html)
+    need(parser.headings == parser.titles == 1 and parser.canonicals == [canonical]
+         and parser.descriptions == [description] and 130 <= len(description) <= 160
+         and parser.scripts == 0, "Invalid public page metadata: " + route)
+    for href in parser.links:
+        parsed = urlsplit(href)
+        need(not parsed.scheme or (parsed.scheme == "https" and bool(parsed.netloc)), "Unsafe generated link")
+    return html
+
+
+def build(site, guides_path=None):
+    site = Path(site)
+    data = json.loads((site/"ssc-catalog.json").read_text(encoding="utf-8"))
+    guide_catalog = json.loads(Path(guides_path or site.parent/"deployment/ssc/chapter-landing-guides.json").read_text(encoding="utf-8"))
+    need(data.get("schema") == 1 and data.get("exam") == "ssc" and guide_catalog.get("schema") == 1,
+         "SSC public catalog or guides schema mismatch")
+    guides = guide_catalog["chapters"]
+    chapters = data["chapters"]
+    ids = [chapter["id"] for chapter in chapters]
+    need(all(safe_id(cid) for cid in ids) and len(ids) == len(set(ids)) and set(ids) == set(guides),
+         "Review changed SSC chapter inventory before publishing native landings")
+    questions = data["questions"]
+    by_id = {q["id"]: q for q in questions}
+    practice = [q for q in questions if q.get("purpose", "practice") == "practice"]
+    mocks = data["mocks"]
+    need(len(by_id) == len(questions) == data["questionCount"]
+         and len(practice) == data["practiceQuestionCount"]
+         and len(questions) - len(practice) == data["mockQuestionCount"]
+         and sum(m["questions"] for m in mocks) == data["mockQuestionCount"]
+         and bool(mocks), "SSC counts or published mock inventory inconsistent")
+    paths = public_paths(ids)
+    sitemap = [p.text for p in ET.parse(site/"sitemap.xml").iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
+    need(len(sitemap) == len(set(sitemap))
+         and {u for u in sitemap if u.startswith(ORIGIN + "/ssc/")} == {ORIGIN+p for p in paths},
+         "SSC sitemap does not match exact static landing routes")
+    footer_source = (site/"exams.html").read_text(encoding="utf-8")
+    footer = re.search(r"<footer\b[\s\S]*?</footer>", footer_source)
+    need(footer is not None, "Missing shared exam footer")
+    footer = footer.group()
+    counts = {cid: sum(q["chapterId"] == cid for q in practice) for cid in ids}
+    need(all(counts[cid] >= 3 for cid in ids) and sum(counts.values()) == len(practice),
+         "Missing reviewed SSC chapter practice")
+    need(all(chapter["subject"] in SUBJECTS for chapter in chapters), "Unknown SSC subject")
+    pages = {}
+    groups = []
+    for subject, label in SUBJECTS.items():
+        rows = []
+        for ch in chapters:
+            if ch["subject"] == subject:
+                cid = ch["id"]
+                rows.append(f'<li class="public-study-card"><a href="chapters/{e(cid)}/"><strong>{e(ch["name"])}</strong><span>{counts[cid]} practice questions</span></a></li>')
+        if rows:
+            groups.append(f'<h3>{e(label)}</h3><ul class="public-study-grid">{"".join(rows)}</ul>')
+    home = (f'<p>Prepare for SSC recruitment exams using free, independent practice resources. '
+            f'The current catalogue provides {len(practice)} chapter practice questions across {len(ids)} chapters, '
+            f'plus {len(mocks)} published full mock tests containing {data["mockQuestionCount"]} separate mock questions.</p>'
+            '<p>Begin with a chapter guide, try its example questions and check the explanations. '
+            'Use the interactive library for the complete available practice, then take a mock to work on timing. '
+            'Coverage varies by chapter; this is not a claim of complete syllabus coverage or official previous-year papers.</p>'
+            f'<p>{link(workspace("../", library=1), "Open SSC practice library")} · {link("mock-tests/", "Browse SSC mock tests")}</p>'
+            f'<h2>Study chapters by subject</h2>{"".join(groups)}'
+            '<h2>How to use the study guides</h2><p>Start by recalling the topic rule without looking at the answer. '
+            'Try the original sample, read all the option explanations, and repeat a similar question in the practice library. '
+            'Use full mock tests when ready to practise multiple sections together. Review the official exam notice for current eligibility, syllabus and exam rules.</p>'
+            f'<p>{link("../exams.html?exam=all", "Browse other exams")} · {link("../study-directory.html", "Nursing chapter guides")}</p>')
+    pages["index.html"] = render_page("../", "/ssc/", "Free SSC preparation | Practice MCQs & Mock Tests | SarkariPe",
+                                      HOME_DESCRIPTION, "SSC preparation", home, footer)
+
+    titles = set()
+    descriptions = {HOME_DESCRIPTION, MOCK_DESCRIPTION}
+    sample_seen = set()
+    for ch in chapters:
+        cid, name = ch["id"], ch["name"]
+        guide = guides[cid]
+        need(all(isinstance(guide.get(k), str) and guide[k].strip()
+                 for k in ("intro", "revision", "mistake", "description"))
+             and len(" ".join(guide[k] for k in ("intro", "revision", "mistake")).split()) >= 70,
+             "Thin or missing chapter guide: " + cid)
+        sample_ids = guide["sampleIds"]
+        topics = {topic["id"]: topic["name"] for topic in ch["topics"]}
+        need(len(sample_ids) == len(set(sample_ids)) == 3 and not sample_seen.intersection(sample_ids),
+             "Review three exact original sample IDs per chapter")
+        sample_seen.update(sample_ids)
+        topic_counts = {}
+        for q in practice:
+            if q["chapterId"] == cid:
+                need(q["topicId"] in topics and q.get("reviewed") is True, "Invalid chapter topic or review status")
+                topic_counts[q["topicId"]] = topic_counts.get(q["topicId"], 0) + 1
+        samples = []
+        for qid in sample_ids:
+            q = by_id.get(qid, {})
+            need(q.get("chapterId") == cid and q.get("topicId") in topic_counts, "Missing or moved chapter example")
+            samples.append(excerpt(q, topics[q["topicId"]]))
+        prefix = "../../../"
+        chapter_link = workspace(prefix, library=1, chapter=cid)
+        topic_rows = "".join(f'<li>{link(workspace(prefix, library=1, chapter=cid, topic=tid), topics[tid])} · {total} questions</li>'
+                             for tid,total in topic_counts.items())
+        nearby = [item for item in chapters if item["subject"] == ch["subject"] and item["id"] != cid][:3]
+        nearby_links = "".join(f'<li>{link("../"+item["id"]+"/", item["name"])}</li>' for item in nearby)
+        body = (f'<nav aria-label="Breadcrumb">{link("../../", "SSC preparation")} / {e(name)}</nav>'
+                f'<p>{e(guide["intro"])}</p><p>{counts[cid]} reviewed original practice questions available in this chapter. '
+                f'{link(chapter_link, "Open the interactive chapter")}</p>'
+                f'<h2>Available practice topics</h2><ul>{topic_rows}</ul>'
+                f'<h2>Try three original practice questions</h2><p>These are existing examples from the chapter bank, not additional scored questions.</p>{"".join(samples)}'
+                f'<h2>How to revise {e(name)}</h2><p>{e(guide["revision"])}</p><h2>Common mistake to avoid</h2><p>{e(guide["mistake"])}</p>'
+                f'<p>{link(chapter_link, "Practise the complete available chapter bank")} · {link("../../mock-tests/", "SSC mock tests")} · {link("../../", "All SSC chapters")}</p>'
+                + (f'<h2>Related chapters</h2><ul>{nearby_links}</ul>' if nearby else ''))
+        title, description = metadata(name, guide)
+        need(title not in titles and description not in descriptions, "Duplicate SSC static metadata")
+        titles.add(title)
+        descriptions.add(description)
+        path = f"chapters/{cid}/index.html"
+        pages[path] = render_page(prefix, f"/ssc/chapters/{cid}/", title, description, name, body, footer)
+
+    rows = []
+    for mock in mocks:
+        need(safe_id(mock["id"]) and safe_id(mock["seriesId"]) and safe_id(mock["profileId"]),
+             "Invalid published SSC mock route")
+        href = workspace("../../", mocks=1, series=mock["seriesId"], mock=mock["id"])
+        rows.append(f'<li class="public-study-card"><a href="{e(href)}"><strong>{e(mock["title"])}</strong><span>{mock["questions"]} questions · {mock["minutes"]} minutes · '
+                    f'+{e(mock["correctMarks"])} correct, −{e(mock["penalty"])} incorrect</span></a></li>')
+    mock_body = (f'<nav aria-label="Breadcrumb">{link("../", "SSC preparation")} / Mock tests</nav>'
+                 f'<p>Practise using {len(mocks)} published original full mock tests containing {data["mockQuestionCount"]} questions. '
+                 'Each test displays its applicable profile, duration and marking scheme. These tests are independent practice papers, not official previous-year examinations.</p>'
+                 f'<h2>Available full mock tests</h2><ul class="public-study-grid">{"".join(rows)}</ul>'
+                 '<h2>How to use a mock test</h2><p>Read the instructions and choose the available practice or simulation mode before starting. '
+                 'Review unanswered or marked questions using the question navigation, subject to the selected mode. '
+                 'Strict mode follows the listed sectional timing rules; flexible practice allows you to practise at your own pace. '
+                 'Check your score, answer explanations and mistakes after submitting a test, then revise the weaker topics separately.</p>'
+                 f'<p>{link(workspace("../../", mocks=1), "Open the mock test workspace")} · {link("../", "Revise SSC chapter practice")}</p>')
+    pages["mock-tests/index.html"] = render_page("../../", "/ssc/mock-tests/", "Free SSC Mock Tests | SarkariPe",
+                                                 MOCK_DESCRIPTION, "Free SSC mock tests", mock_body, footer)
+    need(len(pages) == len(paths) and len(sample_seen) == 3 * len(ids), "Incomplete SSC static inventory")
+    # Verify every generated internal link against an exact landing or existing
+    # static workspace/trust file; external links have already been validated.
+    for path, html in pages.items():
+        parser = PageParser()
+        parser.feed(html)
+        canonical = ORIGIN + "/ssc/" + path.removesuffix("index.html")
+        for href in parser.links:
+            target = urlsplit(urljoin(canonical, href))
+            if target.netloc != urlsplit(ORIGIN).netloc:
+                continue
+            if target.path.startswith("/ssc/"):
+                need(target.path in paths and not target.query, "Broken SSC canonical link: " + href)
+            else:
+                need(target.path in {"/exams.html", "/editorial.html", "/contact.html",
+                                     "/about.html", "/privacy.html", "/terms.html", "/study-directory.html"}
+                     and (site/target.path.lstrip("/")).is_file(), "Broken shared-site link: " + href)
+    destination = site/"ssc"
+    need(not destination.is_symlink() and (not destination.exists() or
+         ((destination/MARKER).is_file() and not (destination/MARKER).is_symlink())),
+         "Refusing to overwrite non-generated SSC pages")
+    with tempfile.TemporaryDirectory(prefix=".ssc-landings-", dir=site) as temp:
+        stage = Path(temp)/"ssc"
+        stage.mkdir()
+        (stage/MARKER).write_text("Generated by build-ssc-landings.py\n", encoding="utf-8")
+        for path, html in pages.items():
+            target = stage/path
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_text(html, encoding="utf-8")
+        if destination.exists():
+            shutil.rmtree(destination)
+        stage.rename(destination)
+    print(f"STATIC SSC LANDINGS: {len(pages)} distinct HTML pages; {len(sample_seen)} existing practice excerpts; "
+          f"{len(mocks)} published mock links", flush=True)
+
+
+if __name__ == "__main__":
+    build(Path(__file__).resolve().parent)

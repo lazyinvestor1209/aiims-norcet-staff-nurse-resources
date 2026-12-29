@@ -7,6 +7,11 @@ on:
       - 'content/ssc/**'
       - 'deployment/ssc/**'
       - 'website/build-site-data.py'
+      - 'website/build-ssc-landings.py'
+      - 'website/build-chapter-landings.py'
+      - 'website/public-study.css'
+      - 'website/study-directory.html'
+      - 'website/sitemap.xml'
       - '.github/workflows/govprep-cloudflare-candidate.yml'
   workflow_dispatch:
 permissions:
@@ -17,7 +22,7 @@ concurrency:
 jobs:
   package:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
@@ -32,3 +37,9 @@ jobs:
         run: python3 deployment/cloudflare/test_build.py
       - name: Build complete static candidate from exact checkout
         run: python3 deployment/cloudflare/build.py
+      - name: Install Chromium for native public guide checks
+        run: |
+          python -m pip install playwright==1.56.0
+          python -m playwright install --with-deps chromium
+      - name: Check native public guide layout and indexing metadata
+        run: python3 deployment/cloudflare/public_study_smoke.py
