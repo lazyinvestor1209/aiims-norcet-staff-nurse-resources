@@ -30,6 +30,13 @@
   const actions=node('div',undefined,(actionsClass+' exam-series-card-actions').trim());
   return {card,actions};
  }
+ // Shared, informational catalog-only status. No rank, percentile, backend,
+ // interaction, account or estimate is provided by this announcement.
+ function rankNotice(){
+  const note=node('aside',undefined,'exam-rank-notice');note.setAttribute('aria-label','All India Rank availability');
+  note.append(node('strong','All India Rank · Coming soon','exam-rank-label'),node('p','National ranks and leaderboards are not available yet.','exam-rank-copy'));
+  return note;
+ }
  function seriesGrid(className=''){return node('div',undefined,(className+' exam-series-grid').trim())}
  function paletteDisclosure(label,className=''){const details=node('details',undefined,(className+' exam-simulator-palette-disclosure').trim());details.open=true;details.append(node('summary',label));return details}
  // Decorate the existing engine-owned nodes; no moving or serializing learner
@@ -181,5 +188,5 @@
  document.addEventListener('fullscreenchange',syncControls);
  document.addEventListener('visibilitychange',()=>{if(document.hidden)stopCamera()});
  window.addEventListener('pagehide',event=>{if(event?.persisted){stopCamera();exitFullscreen()}else endSession()});
- window.SarkariPeExamInstructions=Object.freeze({open,masterRules,chapterRules,guest,beginSession,endSession,focusControls,stopCamera,seriesCard,seriesGrid,paletteDisclosure,decorateSimulator,SSC_CGL_TIER1});
+ window.SarkariPeExamInstructions=Object.freeze({open,masterRules,chapterRules,guest,beginSession,endSession,focusControls,stopCamera,seriesCard,seriesGrid,rankNotice,paletteDisclosure,decorateSimulator,SSC_CGL_TIER1});
 })();

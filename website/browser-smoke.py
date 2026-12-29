@@ -886,6 +886,8 @@ def verify_master_series(page, inventory):
         exam.keyboard.press("Escape")
         expect(exam.locator("body > .topbar")).to_be_visible()
         expect(exam.locator("#exam .question")).to_be_visible()
+        expect(exam.locator("#exam .exam-rank-notice")).to_have_count(0)
+        expect(exam.locator(".exam-rank-notice:visible")).to_have_count(0)
         exam.get_by_role("button",name="Enter focus",exact=True).click()
         expect(exam.locator("body > .topbar")).to_be_hidden()
         assert exam.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
@@ -2152,6 +2154,7 @@ def verify_ssc_published_mock(browser):
             ready_button.click()
             active=page.locator(".ssc-mock-exam")
             expect(active).to_have_attribute("data-ssc-mode","strict",timeout=30000)
+            expect(page.locator(".exam-rank-notice")).to_have_count(0)
             expect(active.locator(".ssc-mock-stem")).to_have_text(first["text"])
             for i,opt in enumerate(first["options"]):
                 expect(active.locator(".ssc-option-text").nth(i)).to_have_text("ABCD"[i]+". "+opt)

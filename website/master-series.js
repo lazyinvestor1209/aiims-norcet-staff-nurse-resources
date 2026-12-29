@@ -97,6 +97,7 @@
  }
  function drawCatalog(){
   if(timer)clearInterval(timer);timer=null;visit=null;say('');catalog.replaceChildren();view(catalog);
+  const rank=window.SarkariPeExamInstructions?.rankNotice?.();if(rank)catalog.append(rank);
   const list=series.records;byId('exam-context').textContent=seriesLabel()==='NORCET'?'NURSING':'EXAM PRACTICE';document.title=(seriesLabel()==='NORCET'?'NORCET mock test series':'Full mock test series')+' · SarkariPe';if(!list.length){catalog.append(node('p','No full-syllabus mock papers have been released yet. All papers are reviewed before becoming available.','card'));return}
   const mains=list.filter(r=>r.profile==='norcet-mains-practice'&&r.scoreable===160),allMains=mains.length===list.length;
   const ready=node('section',undefined,'series-overview');ready.setAttribute('aria-label','Exam format');

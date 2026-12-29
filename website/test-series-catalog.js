@@ -68,7 +68,7 @@
   function link(text,href,cls=''){const a=n('a',text,cls);a.href=href;return a;}
   const section=n('section','','ts-catalog'),hero=n('header','','ts-heading');
   hero.append(n('p','EXPLORE TEST SERIES','kicker'),n('h1',rows.length===1&&rows[0].f.id==='ssc'?'SSC test series':'Test series'),n('p','Browse free, published full mock tests. Other series will appear only when they are ready to practise.','muted'));
-  section.append(hero);
+  section.append(hero);const rank=root.SarkariPeExamInstructions?.rankNotice?.();if(rank)section.append(rank);
   const controls=n('div','','ts-controls'),searchLabel=n('label','Search test series','ts-search-label'),search=n('input','','ts-search');
   search.type='search';search.placeholder='Search exam, stage or subject';search.autocomplete='off';searchLabel.append(search);controls.append(searchLabel);
   const tabs=n('div','','ts-filters');tabs.setAttribute('aria-label','Filter by exam');
