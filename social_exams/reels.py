@@ -137,8 +137,8 @@ def promo_frame():
     t.tx(d,(90,1122),"Start your daily study streak",35,NAVY,True)
     t.tx(d,(90,1184),"Follow for daily SSC questions.",30,GREEN,True)
     t.rr(d,(64,1291,944,1518),18,WHITE,LINE,2)
-    t.tx(d,(90,1324),"FREE SSC PRACTICE — COMING SOON",25,AMBER_DARK,True)
-    fit(d,90,1374,"MCQs • Mock tests • Daily practice • Accuracy & history",820,113,(36,33,30),NAVY,True,1.23)
+    t.tx(d,(90,1324),"FREE SSC PRACTICE — AVAILABLE NOW",25,AMBER_DARK,True)
+    fit(d,90,1374,"Practice MCQs • Full mock tests • Study streak",820,113,(36,33,30),NAVY,True,1.23)
     return im
 
 def timed_plan(qs):
@@ -221,4 +221,4 @@ def verify_video(folder,wanted):
 def reel_caption(qs,kind):
     what="Learn the concept, simple rule, worked example and memory trick." if kind=="concept_reel" else "You have 25 seconds to solve the first question. Read the explanation, then comment A, B, C or D for the second question."
     provenance="Spaced revision" if any(q.revision_of for q in qs) else "Original practice"
-    return f"SSC CGL-style {qs[0].topic} | {provenance} on a past-exam topic\n\n{what} Follow {HANDLE} for daily practice. Visit {DOMAIN} for the study workspace. Free SSC MCQs and mock tests are coming soon.\n\n#SSC #SSCCGL #SSCCHSL #SarkariPe #ExamPreparation"
+    return f"SSC CGL-style {qs[0].topic} | {provenance} on a past-exam topic\n\n{what} Follow {HANDLE} for daily practice. Visit {DOMAIN} for the study workspace. Free SSC MCQs and mock tests are available.\n\n#SSC #SSCCGL #SSCCHSL #SarkariPe #ExamPreparation"

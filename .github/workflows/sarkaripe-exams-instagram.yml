@@ -10,11 +10,13 @@ on:
       - 'social_exams/**'
       - '.github/workflows/sarkaripe-exams-instagram.yml'
   schedule:
-    # IST 06:00 and 14:00 carousels, 10:00 concept Reel, 18:00 timed MCQ Reel.
+    # IST 06:00, 18:00, 22:00 timed MCQ Reels; 10:00, 20:00 concept carousels; 14:00 numerical MCQ carousel.
     - cron: '30 0 * * *'
     - cron: '30 4 * * *'
     - cron: '30 8 * * *'
     - cron: '30 12 * * *'
+    - cron: '30 14 * * *'
+    - cron: '30 16 * * *'
   issue_comment:
     types: [created]
   workflow_dispatch:
@@ -28,7 +30,7 @@ on:
         description: 'Preview format slot (IST hour)'
         type: choice
         default: '6'
-        options: ['6', '10', '14', '18']
+        options: ['6', '10', '14', '18', '20', '22']
 
 permissions:
   contents: read
@@ -53,7 +55,7 @@ jobs:
           if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
             /usr/bin/python3 social_exams/publish.py preview --slot "$EXAMS_PREVIEW_SLOT" --output "exams-preview/$EXAMS_PREVIEW_SLOT"
           else
-            for slot in 6 10 14 18; do
+            for slot in 6 10 14 18 20 22; do
               /usr/bin/python3 social_exams/publish.py preview --slot "$slot" --output "exams-preview/$slot"
             done
           fi
@@ -121,7 +123,7 @@ jobs:
   publish:
     needs: [owner-gate]
     # Fail CLOSED until the dedicated token and opt-in are configured.
-    if: always() && !cancelled() && github.ref == 'refs/heads/main' && github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && vars.EXAMS_IG_PUBLISH_ENABLED == 'true' && vars.EXAMS_IG_TOKEN_SOURCE == 'dedicated' && (github.event_name == 'schedule' || (github.event_name == 'issue_comment' && needs.owner-gate.result == 'success' && (needs.owner-gate.outputs.mode == 'recover' || needs.owner-gate.outputs.mode == 'extra')))
+    if: always() && !cancelled() && github.ref == 'refs/heads/main' && github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && vars.EXAMS_IG_PUBLISH_ENABLED == 'true' && vars.EXAMS_IG_TOKEN_SOURCE == 'dedicated' && (github.event_name == 'schedule' || (github.event_name == 'issue_comment' && needs.owner-gate.result == 'success' && needs.owner-gate.outputs.mode == 'recover'))
     runs-on: ubuntu-latest
     timeout-minutes: 20
     concurrency:

@@ -8,7 +8,7 @@ from unittest.mock import Mock
 from urllib.error import HTTPError
 import publish
 from ai import ExamsGemini, Diagnostic, prepare, CHECKS, PRIMARY, LITE, LITE_REVIEW
-from bank import bank, choose, SLOTS, REVISION_COOLDOWN, original_id, history_dates, subject_for
+from bank import bank, choose, SLOTS, REVISION_COOLDOWN, original_id, history_dates, subject_for, QUESTION_COUNTS,BASE_ROTATION
 from renewable import candidates, TOPIC_KEYS
 from priority import eligible
 
@@ -65,9 +65,12 @@ class RenewalTests(unittest.TestCase):
             self.assertEqual(len(qs),3)
             self.assertEqual(len({q.id for q in qs}),3)
             self.assertTrue(all(eligible(q) and q.difficulty=="Easy" and len(set(q.options))==4 for q in qs))
-            self.assertEqual(len(publish.renderer_for(6)(qs)),6)
-            self.assertEqual(publish.renderer_for(10)(qs[:1]).seconds,48)
-            self.assertEqual(publish.renderer_for(18)(qs[:2]).seconds,51)
+            self.assertEqual(len(publish.renderer_for(14)(qs)),6)
+            self.assertIs(publish.renderer_for(10),publish.renderer_for(20))
+            self.assertEqual(len(publish.renderer_for(10)(qs[:1])),6)
+            self.assertIs(publish.renderer_for(6),publish.renderer_for(18))
+            self.assertIs(publish.renderer_for(18),publish.renderer_for(22))
+            self.assertEqual(publish.renderer_for(6)(qs[:2]).seconds,51)
 
     def test_revision_labels_and_history_compatibility(self):
         from render import caption
@@ -83,17 +86,19 @@ class RenewalTests(unittest.TestCase):
             choose(hour,self.day,initial,history={qid:self.day for qid in initial})
 
     def test_five_years_without_provider_or_new_bank_files(self):
-        # Model all four daily slots for 1,827 days, including leap day.
+        # Model all six daily slots for 1,827 days, including leap day.
         # No API calls, rendering or publication: exercise inventory, not uptime.
         used=set();stems=set();seen={};revision=0;generated=0
         for offset in range(1827):
             day=self.day+dt.timedelta(days=offset)
-            subjects=set()
+            subjects=set();topics=set()
             for hour,kind in SLOTS.items():
-                qs=choose(hour,day,used,stems,seen)
-                self.assertEqual(len(qs),{"carousel":3,"concept_reel":1,"mcq_reel":2}[kind])
+                qs=choose(hour,day,used,stems,seen,day_topics=topics)
+                self.assertEqual(len(qs),QUESTION_COUNTS[kind])
                 self.assertEqual(len({q.topic for q in qs}),1)
-                self.assertNotIn(qs[0].subject,subjects);subjects.add(qs[0].subject)
+                self.assertNotIn(qs[0].topic,topics);topics.add(qs[0].topic)
+                if hour in BASE_ROTATION:
+                    self.assertNotIn(qs[0].subject,subjects);subjects.add(qs[0].subject)
                 for q in qs:
                     self.assertNotIn(q.id,used)
                     self.assertTrue(eligible(q) and q.difficulty=="Easy")
@@ -104,9 +109,10 @@ class RenewalTests(unittest.TestCase):
                         self.assertNotIn(q.fingerprint,stems)
                     if q.id.startswith("renew-"):generated+=1
                     used.add(q.id);stems.add(q.fingerprint);seen[original_id(q.id)]=day
-        self.assertEqual(len(used),16443)
+            self.assertEqual(len(subjects),4);self.assertEqual(len(topics),6)
+        self.assertEqual(len(used),20097)
         self.assertGreater(generated,7000)
         self.assertGreater(revision,0)
-        print(f"EXAMS_5_YEAR_SIMULATION_OK slots=7308 question_slots={len(used)} fresh_rule_variants={generated} spaced_revision_slots={revision}",flush=True)
+        print(f"EXAMS_5_YEAR_SIMULATION_OK slots=10962 question_slots={len(used)} fresh_rule_variants={generated} spaced_revision_slots={revision}",flush=True)
 
 if __name__=="__main__": unittest.main()

@@ -198,11 +198,28 @@ def bank():
 # A full cycle covers all four official SSC CGL Tier-I sections, without
 # pretending editorial topic weights are official exam frequencies.
 SUBJECTS=("Quantitative aptitude","Reasoning","English","General awareness")
-SLOTS={6:"carousel",10:"concept_reel",14:"carousel",18:"mcq_reel"}
-CRONS={"30 0 * * *":6,"30 4 * * *":10,"30 8 * * *":14,"30 12 * * *":18}
+SLOTS={6:"mcq_reel",10:"concept_carousel",14:"carousel",18:"mcq_reel",20:"concept_carousel",22:"mcq_reel"}
+CRONS={"30 0 * * *":6,"30 4 * * *":10,"30 8 * * *":14,"30 12 * * *":18,
+       "30 14 * * *":20,"30 16 * * *":22}
+BASE_ROTATION=(6,10,18,22)
+QUESTION_COUNTS={"carousel":3,"concept_carousel":1,"mcq_reel":2}
+NUMERICAL_REASONING={"Number series","Number analogy"}
+FORMULA_TOPICS={"Percentage","Profit and loss","Ratio and proportion","Time and work","Averages"}
+
 def subject_for(hour,day):
     if hour not in SLOTS: raise ValueError("Unknown Exams slot.")
-    return SUBJECTS[(day.toordinal()+list(SLOTS).index(hour))%4]
+    if hour==14:
+        return SUBJECTS[day.toordinal()%2]
+    if hour==20:
+        return SUBJECTS[0]
+    return SUBJECTS[(day.toordinal()+BASE_ROTATION.index(hour))%4]
+
+def slot_topic_allowed(hour,subject,topic):
+    if hour==14 and subject=="Reasoning":
+        return topic in NUMERICAL_REASONING
+    if hour==20:
+        return topic in FORMULA_TOPICS
+    return True
 
 REVISION_COOLDOWN=14
 
@@ -226,7 +243,30 @@ def indexed_bank():
     from priority import eligible
     return {q.id:q for q in bank() if eligible(q) and q.difficulty=="Easy"}
 
-def choose(hour,day,used,prior_stems=(),history=None):
+def topics_on_date(slots,day):
+    """Preserve same-day topic diversity, including legacy HH30 slot keys."""
+    from priority import TOPICS
+    from renewable import KEY_TOPICS
+    base=indexed_bank()
+    seen=set()
+    for key,entry in slots.items():
+        if not key.startswith(day.isoformat()+"-"): continue
+        topics=entry.get("topics")
+        if isinstance(topics,list) and topics and all(t in TOPICS for t in topics):
+            seen.update(topics)
+            continue
+        # Older entries may only list question IDs; derive the topic exactly.
+        ids=entry.get("questions")
+        if not isinstance(ids,list) or not ids: raise RuntimeError("Cannot identify same-day Exams topics.")
+        for qid in ids:
+            anchor=original_id(qid)
+            if anchor in base: seen.add(base[anchor].topic)
+            elif anchor.startswith("renew-") and KEY_TOPICS.get(anchor.split("-")[1]):
+                seen.add(KEY_TOPICS[anchor.split("-")[1]])
+            else: raise RuntimeError("Cannot identify a historic Exams topic.")
+    return seen
+
+def choose(hour,day,used,prior_stems=(),history=None,day_topics=()):
     from collections import Counter
     from priority import TOPICS
     from renewable import candidates, KEY_TOPICS
@@ -234,7 +274,8 @@ def choose(hour,day,used,prior_stems=(),history=None):
     rng=random.Random(f"exams-v4-{day.isoformat()}-{hour}")
     used=set(used); prior=set(prior_stems); history=history or {}
     subject=subject_for(hour,day)
-    count={"carousel":3,"concept_reel":1,"mcq_reel":2}[SLOTS[hour]]
+    count=QUESTION_COUNTS[SLOTS[hour]]
+    day_topics=set(day_topics)
     consumed=Counter()
     for qid in used:
         original=original_id(qid)
@@ -244,7 +285,7 @@ def choose(hour,day,used,prior_stems=(),history=None):
             if topic: consumed[topic]+=1
     groups={}
     for topic,(section,weight,_) in TOPICS.items():
-        if section!=subject: continue
+        if section!=subject or topic in day_topics or not slot_topic_allowed(hour,subject,topic): continue
         unused=[q for q in base.values() if q.topic==topic and q.id not in used and q.fingerprint not in prior]
         rng.shuffle(unused)
         # Formula/grammar examples replenish from checked rules, not a finite

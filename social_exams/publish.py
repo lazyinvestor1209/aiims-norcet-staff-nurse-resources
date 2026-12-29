@@ -15,12 +15,12 @@ import hashlib
 from urllib import request,error,parse
 from zoneinfo import ZoneInfo
 from publisher import Meta, NoRedirect, run_git, validate_public_images, write_media, DEFAULT_API_VERSION
-from bank import CRONS, SLOTS, choose, history_dates
+from bank import CRONS, SLOTS, choose, history_dates, topics_on_date
 from exams_recovery_event import event_mode
 from priority import TOPICS
 from reels import timed_plan, concept_plan, encode, reel_caption, MCQ_SECONDS, CONCEPT_SECONDS
 from ai import prepare
-from render import render,caption,HANDLE
+from render import render,caption,render_concept,concept_caption,HANDLE
 
 ACCOUNT="sarkaripe.exams"
 REPOSITORY="lazyinvestor1209/aiims-norcet-staff-nurse-resources"
@@ -121,7 +121,8 @@ def authorize_owner(now):
     main_context("issue_comment")
     if os.environ.get("EXAMS_IG_PUBLISH_ENABLED")!="true" or os.environ.get("EXAMS_IG_TOKEN_SOURCE")!="dedicated":
         raise RuntimeError("Exams publishing disabled or dedicated token not selected.")
-    _,slot,hour=event_mode(now,initial=False)
+    mode,slot,hour=event_mode(now,initial=False)
+    if mode!="recover": raise RuntimeError("Only nominal Exams recovery is allowed.")
     return slot,hour
 
 def current_main(root):
@@ -264,10 +265,10 @@ def verified_reel_permalink(api,user,media_id):
     return parse.urlunsplit(url)
 
 def renderer_for(hour):
-    return {"carousel":render,"concept_reel":concept_plan,"mcq_reel":timed_plan}[SLOTS[hour]]
+    return {"carousel":render,"concept_carousel":render_concept,"mcq_reel":timed_plan}[SLOTS[hour]]
 
-def build(hour,date,used,prior_stems=(),require=False,preview=False,history=None):
-    try: originals=choose(hour,date,used,prior_stems,history)
+def build(hour,date,used,prior_stems=(),require=False,preview=False,history=None,day_topics=()):
+    try: originals=choose(hour,date,used,prior_stems,history,day_topics)
     except RuntimeError:
         print("EXAMS_INVENTORY_NO_ELIGIBLE_QUESTIONS: check source coverage and cooldown.")
         raise
@@ -284,7 +285,9 @@ def build(hour,date,used,prior_stems=(),require=False,preview=False,history=None
         if any(q.revision_of for q in questions): mode="reviewed_revision"
         elif any(q.id.startswith("renew-") for q in questions): mode="validated_generator"
     print("Content source: "+mode,flush=True)
-    return questions,images,(caption(questions,hour,date) if SLOTS[hour]=="carousel" else reel_caption(questions,SLOTS[hour])),mode
+    kind=SLOTS[hour]
+    cap=caption(questions,hour,date) if kind=="carousel" else concept_caption(questions,hour,date) if kind=="concept_carousel" else reel_caption(questions,kind)
+    return questions,images,cap,mode
 
 def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule"):
     auth=authorize_fn or authorize
@@ -300,9 +303,9 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule"):
             print("One-time Exams launch gate not yet eligible; no publication.");return
         api=meta(); user=verify_account(api)
         print("Exact Exams account verified; no Nursing account accepted.",flush=True)
-        questions,images,cap,mode=build(hour,now.date(),state.data["used_ids"],state.data["used_stems"],history=history_dates(state.data["slots"]))
+        questions,images,cap,mode=build(hour,now.date(),state.data["used_ids"],state.data["used_stems"],history=history_dates(state.data["slots"]),day_topics=topics_on_date(state.data["slots"],now.date()))
         kind=SLOTS[hour]
-        if kind!="carousel":
+        if kind=="mcq_reel":
             folder=Path(reel_tmp.name)
             hashes=encode(images,folder)
         verify_account(api,user)
@@ -310,16 +313,16 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule"):
         if gate is not None and not gate(state.data,dt.datetime.now(TZ)):raise RuntimeError("One-time Exams launch gate closed.")
         current_main(root)
         entry={"status":"reserved","trigger":trigger,"kind":kind,"source":mode,"questions":[q.id for q in questions],"topics":[q.topic for q in questions],"topic_evidence":{q.topic:list(TOPICS[q.topic][2]) for q in questions}}
-        if kind!="carousel":entry["asset_sha256"]=hashes
+        if kind=="mcq_reel":entry["asset_sha256"]=hashes
         state.data["slots"][slot]=entry
         state.data["used_ids"].extend(q.id for q in questions)
         state.data["used_stems"].extend(q.fingerprint for q in questions)
         state.save("Reserve Exams slot "+slot)
-        hosted=TemporaryMedia(root,slot,images) if kind=="carousel" else TemporaryReelMedia(root,slot,folder)
+        hosted=TemporaryMedia(root,slot,images) if kind in ("carousel","concept_carousel") else TemporaryReelMedia(root,slot,folder)
         entry.update(media_ref=hosted.ref,media_commit=hosted.commit)
         state.save("Record Exams temporary media "+slot)
         urls=hosted.urls()
-        if kind=="carousel":
+        if kind in ("carousel","concept_carousel"):
             validate_public_images(urls);container=api.build(user,urls,cap)
         else:
             validate_public_reel(urls,folder,hashes);container=build_reel(api,user,urls,cap)
@@ -332,7 +335,7 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule"):
         mid=api.publish(user,container)
         entry.update(status="published",media_id=mid,permalink_verified=False)
         state.save("Record Exams confirmed media "+slot)
-        link=api.verified_permalink(mid) if kind=="carousel" else verified_reel_permalink(api,user,mid)
+        link=api.verified_permalink(mid) if kind in ("carousel","concept_carousel") else verified_reel_permalink(api,user,mid)
         entry.update(permalink=link,permalink_verified=True,verified_at=dt.datetime.now(dt.timezone.utc).isoformat())
         state.save("Verify Exams permalink "+slot)
         print("Verified Exams publication: "+link,flush=True)
@@ -363,15 +366,14 @@ def main():
                     raise RuntimeError("Gemini verification push marker missing.")
                 current_main(ROOT)
         q,images,cap,mode=build(args.slot,dt.datetime.now(TZ).date(),[],require=require,preview=not require)
-        if SLOTS[args.slot]=="carousel":write_media(images,args.output)
+        if SLOTS[args.slot] in ("carousel","concept_carousel"):write_media(images,args.output)
         else:encode(images,args.output)
         (args.output/"caption.txt").write_text(cap)
         print("Exams preview only; no Instagram access or state changes.")
         if require: print("EXAMS_GEMINI_VERIFIED: validated live content.")
     else:
         if os.environ.get("GITHUB_EVENT_NAME")=="issue_comment":
-            mode,_,_=event_mode(dt.datetime.now(TZ),initial=False)
-            live(authorize_fn=authorize_owner,trigger="owner_recovery" if mode=="recover" else "owner_extra")
+            live(authorize_fn=authorize_owner,trigger="owner_recovery")
         else: live()
 
 if __name__=="__main__":

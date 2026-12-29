@@ -42,15 +42,13 @@ class ExamsRecoveryTests(unittest.TestCase):
         self.assertEqual(r.validate(payload,at(10,25),env,initial=False)[0],"recover")
         with self.assertRaises(ValueError):r.validate(payload,at(10,32),env,initial=False)
 
-    def test_fixed_one_time_extra(self):
-        payload,env=fixture("exams-publish-now 2026-12-29",at(7,25))
-        self.assertEqual(r.validate(payload,at(7,26),env),("extra","2026-12-29-extra",6))
-        for body,stamp,now in [("exams-publish-now 2026-12-29",at(7,24),at(7,25)),("exams-publish-now 2026-12-29",at(9,29),at(9,31)),("exams-publish-now 2026-12-30",at(8),at(8)),("exams-publish-now 2026-12-29",at(8)+dt.timedelta(days=1),at(8)+dt.timedelta(days=1))]:
-            payload,env=fixture(body,stamp)
-            with self.assertRaises(ValueError):r.validate(payload,now,env)
+    def test_retired_extra_command_rejected(self):
+        for body in ("exams-publish-now 2026-12-29","exams-publish-now 2027-01-01"):
+            payload,env=fixture(body,at(8))
+            with self.assertRaises(ValueError):r.validate(payload,at(8),env)
 
-    def test_repeated_extra_and_recovered_nominal_skip_before_meta(self):
-        for slot,hour in [("2026-12-29-extra",6),("2026-12-29-0600",6),("2026-12-29-1000",10)]:
+    def test_recovered_nominal_skip_before_meta_and_historic_extra_preserved(self):
+        for slot,hour in [("2026-12-29-0600",6),("2026-12-29-1000",10),("2026-12-29-2000",20),("2026-12-29-2200",22)]:
             data=p.fresh();data["slots"][slot]={"status":"published"}
             state=Mock(data=data)
             with patch.dict(os.environ,{"EXAMS_IG_USER_ID":"202"}),patch.object(p,"current_main"),patch.object(p,"State",return_value=state),patch.object(p,"meta") as meta,patch.object(p.tempfile,"TemporaryDirectory",return_value=Mock()):
@@ -62,12 +60,18 @@ class ExamsRecoveryTests(unittest.TestCase):
             p.live(authorize_fn=lambda now:("2026-12-29-0600",6),trigger="owner_recovery")
             meta.assert_not_called();state.save.assert_not_called()
 
+    def test_historic_extra_ledger_remains_valid(self):
+        data=p.fresh()
+        data["slots"]["2026-12-29-extra"]={"status":"published","kind":"carousel","media_id":"123","permalink_verified":True,"permalink":"https://www.instagram.com/p/example/","topics":["Percentage"]}
+        p.validate_state(data)
+        self.assertEqual(p.topics_on_date(data["slots"],dt.date(2026,12,29)),{"Percentage"})
+
     def test_owner_publisher_requires_opt_in_and_dedicated(self):
-        with patch.object(p,"main_context"),patch.object(p,"event_mode",return_value=("extra","2026-12-29-extra",6)) as event:
-            with patch.dict(os.environ,{},clear=True),self.assertRaises(RuntimeError):p.authorize_owner(at(8))
-            with patch.dict(os.environ,{"EXAMS_IG_PUBLISH_ENABLED":"true","EXAMS_IG_TOKEN_SOURCE":"shared"},clear=True),self.assertRaises(RuntimeError):p.authorize_owner(at(8))
+        with patch.object(p,"main_context"),patch.object(p,"event_mode",return_value=("recover","2026-12-29-1000",10)) as event:
+            with patch.dict(os.environ,{},clear=True),self.assertRaises(RuntimeError):p.authorize_owner(at(10))
+            with patch.dict(os.environ,{"EXAMS_IG_PUBLISH_ENABLED":"true","EXAMS_IG_TOKEN_SOURCE":"shared"},clear=True),self.assertRaises(RuntimeError):p.authorize_owner(at(10))
             event.assert_not_called()
-            with patch.dict(os.environ,{"EXAMS_IG_PUBLISH_ENABLED":"true","EXAMS_IG_TOKEN_SOURCE":"dedicated"},clear=True):self.assertEqual(p.authorize_owner(at(8)),("2026-12-29-extra",6))
-            event.assert_called_once_with(at(8),initial=False)
+            with patch.dict(os.environ,{"EXAMS_IG_PUBLISH_ENABLED":"true","EXAMS_IG_TOKEN_SOURCE":"dedicated"},clear=True):self.assertEqual(p.authorize_owner(at(10)),("2026-12-29-1000",10))
+            event.assert_called_once_with(at(10),initial=False)
 
 if __name__=="__main__":unittest.main()

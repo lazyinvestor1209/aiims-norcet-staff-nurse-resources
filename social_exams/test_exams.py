@@ -7,12 +7,12 @@ from pathlib import Path
 
 # Load shared dependencies exactly as production entrypoint does.
 import publish as p
-from bank import bank,choose,CRONS,SLOTS,subject_for
+from bank import bank,choose,CRONS,SLOTS,subject_for,QUESTION_COUNTS,BASE_ROTATION,NUMERICAL_REASONING,FORMULA_TOPICS,topics_on_date
 from priority import TOPICS,eligible
 from reels import timed_plan,concept_plan,QUESTION_SECONDS,ANSWER_SECONDS,CHALLENGE_SECONDS,PROMO_SECONDS
 from ai import prepare,CHECKS
 from gemini_mcq import Unavailable, PRIMARY,LITE,LITE_REVIEW
-from render import render, caption
+from render import render, caption, render_concept, concept_caption
 
 DAY=dt.date(2026,12,28)
 
@@ -30,7 +30,7 @@ class FakeGemini:
         return [{"index":r["index"],"answer":r["source_answer"],**{k:True for k in CHECKS}} for r in records]
 
 class ExamsTests(unittest.TestCase):
-    def setUp(self): self.questions=choose(6,DAY,set())
+    def setUp(self): self.questions=choose(14,DAY,set())
     def test_direct_account_checks_only_exams(self):
         api=p.ExamsMeta("mock-token",user_id="202")
         api.call=Mock(return_value={"id":"202","username":"sarkaripe.exams"})
@@ -121,7 +121,7 @@ class ExamsTests(unittest.TestCase):
             os.environ["GITHUB_RUN_ATTEMPT"]="2"
             with self.assertRaises(RuntimeError): p.authorize(now)
         with self.assertRaises(RuntimeError):p.slot_for(now-dt.timedelta(minutes=1),"30 0 * * *")
-        self.assertEqual(len(CRONS),4)
+        self.assertEqual(CRONS,{"30 0 * * *":6,"30 4 * * *":10,"30 8 * * *":14,"30 12 * * *":18,"30 14 * * *":20,"30 16 * * *":22})
     def test_ledger_independent_and_ambiguous_intent_blocks(self):
         self.assertNotEqual(p.STATE_BRANCH,"sarkaripe-social-publisher-state")
         self.assertTrue(p.MEDIA_PREFIX.startswith("refs/heads/sarkaripe-exams-"))
@@ -182,7 +182,7 @@ class ExamsTests(unittest.TestCase):
         self.assertTrue(all(q.id.startswith("renew-") for q in renewable))
         self.assertFalse(all_ids.intersection(q.id for q in renewable))
     def test_every_slot_has_readable_six_card_preview(self):
-        for hour in (6,14):
+        for hour in (14,):
             with self.subTest(hour=hour):
                 questions=choose(hour,DAY,set()); images=render(questions)
                 self.assertEqual(len(images),6)
@@ -192,23 +192,52 @@ class ExamsTests(unittest.TestCase):
                 self.assertNotIn("nursing",cap.lower())
                 self.assertIn("not an official previous-year paper",cap)
                 self.assertNotIn("CORRECT ANSWER",cap)
-    def test_four_slots_and_topic_rotation(self):
+    def test_six_slots_and_topic_rotation(self):
         from collections import Counter
         used=set(); subjects=Counter()
+        self.assertEqual(SLOTS,{6:"mcq_reel",10:"concept_carousel",14:"carousel",18:"mcq_reel",20:"concept_carousel",22:"mcq_reel"})
         for offset in range(8):
             day=DAY+dt.timedelta(days=offset)
-            seen=set()
+            topics=set(); base_subjects=set()
             for h,kind in SLOTS.items():
-                qs=choose(h,day,used)
-                self.assertEqual(len(qs),{"carousel":3,"concept_reel":1,"mcq_reel":2}[kind])
+                qs=choose(h,day,used,day_topics=topics)
+                self.assertEqual(len(qs),QUESTION_COUNTS[kind])
                 self.assertEqual(len({q.topic for q in qs}),1)
                 self.assertTrue(all(eligible(q) and q.difficulty=="Easy" for q in qs))
                 self.assertFalse(used.intersection(q.id for q in qs))
-                self.assertNotIn(qs[0].subject,seen)
-                seen.add(qs[0].subject);subjects[h,qs[0].subject]+=1
+                self.assertNotIn(qs[0].topic,topics)
+                topics.add(qs[0].topic)
+                if h in BASE_ROTATION:
+                    self.assertNotIn(qs[0].subject,base_subjects)
+                    base_subjects.add(qs[0].subject);subjects[h,qs[0].subject]+=1
+                if h==14:
+                    self.assertIn(qs[0].subject,("Quantitative aptitude","Reasoning"))
+                    if qs[0].subject=="Reasoning":self.assertIn(qs[0].topic,NUMERICAL_REASONING)
+                if h==20:self.assertIn(qs[0].topic,FORMULA_TOPICS)
                 used.update(q.id for q in qs)
-            self.assertEqual(len(seen),4)
+            self.assertEqual(len(topics),6);self.assertEqual(len(base_subjects),4)
         self.assertEqual(set(subjects.values()),{2})
+
+    def test_concept_carousels_exact_six_cards(self):
+        for hour in (10,20):
+            qs=choose(hour,DAY,set())
+            self.assertEqual(len(qs),1)
+            images=render_concept(qs)
+            self.assertEqual(len(images),6)
+            self.assertTrue(all(im.size==(1080,1350) for im in images))
+            cap=concept_caption(qs,hour,DAY)
+            self.assertIn("worked example",cap)
+            self.assertIn("not an official previous-year paper",cap)
+            self.assertNotIn("Comment your answer to Question 3",cap)
+
+    def test_same_day_legacy_topics_are_preserved(self):
+        q=choose(14,DAY,set())[0]
+        slots={DAY.isoformat()+"-0630":{"questions":[q.id]},
+               (DAY-dt.timedelta(days=1)).isoformat()+"-1400":{"topics":["Vocabulary"]}}
+        self.assertEqual(topics_on_date(slots,DAY),{q.topic})
+        self.assertNotEqual(choose(14,DAY,set(),day_topics=topics_on_date(slots,DAY))[0].topic,q.topic)
+        with self.assertRaises(RuntimeError):
+            topics_on_date({DAY.isoformat()+"-0600":{"questions":["unknown"]}},DAY)
     def test_6_slide_sequence_challenge_unanswered(self):
         with patch("render.question",side_effect=lambda q,n,s:(q.id,n,s)),patch("render.answer",side_effect=lambda q,n,s:(q.id,n,s)),patch("render.promo",return_value="promo"):
             a,b,c=self.questions
@@ -227,7 +256,7 @@ class ExamsTests(unittest.TestCase):
             plan=concept_plan(choose(10,DAY,set()))
             self.assertEqual(plan.durations,[10,12,13,9,4]);self.assertEqual(plan.seconds,48)
     def test_reel_render_fit_and_original_audio_metadata(self):
-        for h in (10,18):
+        for h in (6,18,22):
             qs=choose(h,DAY,set());plan=p.renderer_for(h)(qs)
             self.assertTrue(all(i.size==(1080,1920) for i in plan.frames))
         from reels import reel_caption
@@ -274,18 +303,18 @@ class ExamsTests(unittest.TestCase):
         state=Mock(data=p.fresh())
         fake=Mock();fake.verify.return_value="202";fake.publish.return_value="303"
         fake.verified_permalink.return_value="https://www.instagram.com/p/example/"
-        host=Mock();host.ref="refs/heads/sarkaripe-exams-social-media/2026-12-28-0600"
+        host=Mock();host.ref="refs/heads/sarkaripe-exams-social-media/2026-12-28-1400"
         host.commit="a"*40
         def rendering(*args,**kwargs):
             self.assertEqual(fake.verify.call_count,1)
             self.assertEqual(fake.verify_quota.call_count,1)
             state.save.assert_not_called()
             return self.questions,[],"caption","reviewed_bank"
-        with patch.dict(os.environ,{"EXAMS_IG_USER_ID":"202"}),patch.object(p,"authorize",return_value=("2026-12-28-0600",6)),patch.object(p,"current_main"),patch.object(p,"State",return_value=state),patch.object(p,"meta",return_value=fake),patch.object(p,"build",side_effect=rendering),patch.object(p,"TemporaryMedia",return_value=host),patch.object(p,"validate_public_images"):
+        with patch.dict(os.environ,{"EXAMS_IG_USER_ID":"202"}),patch.object(p,"authorize",return_value=("2026-12-28-1400",14)),patch.object(p,"current_main"),patch.object(p,"State",return_value=state),patch.object(p,"meta",return_value=fake),patch.object(p,"build",side_effect=rendering),patch.object(p,"TemporaryMedia",return_value=host),patch.object(p,"validate_public_images"):
             p.live()
         self.assertEqual(fake.verify.call_count,3);self.assertEqual(fake.verify_quota.call_count,3)
         fake.publish.assert_called_once();host.remove_confirmed.assert_called_once()
-        self.assertTrue(state.data["slots"]["2026-12-28-0600"]["permalink_verified"])
+        self.assertTrue(state.data["slots"]["2026-12-28-1400"]["permalink_verified"])
     def test_changed_account_before_reserve_fails_closed(self):
         state=Mock(data=p.fresh())
         fake=Mock();fake.verify.side_effect=["202","101"]
@@ -295,10 +324,10 @@ class ExamsTests(unittest.TestCase):
     def test_lost_quota_before_intent_leaves_reserved_state_no_publish(self):
         state=Mock(data=p.fresh())
         fake=Mock();fake.verify.return_value="202";fake.verify_quota.side_effect=[None,None,RuntimeError("unavailable")]
-        host=Mock();host.ref="refs/heads/sarkaripe-exams-social-media/2026-12-28-0600";host.commit="a"*40
-        with patch.dict(os.environ,{"EXAMS_IG_USER_ID":"202"}),patch.object(p,"authorize",return_value=("2026-12-28-0600",6)),patch.object(p,"current_main"),patch.object(p,"State",return_value=state),patch.object(p,"meta",return_value=fake),patch.object(p,"build",return_value=(self.questions,[],"caption","reviewed_bank")),patch.object(p,"TemporaryMedia",return_value=host),patch.object(p,"validate_public_images"):
+        host=Mock();host.ref="refs/heads/sarkaripe-exams-social-media/2026-12-28-1400";host.commit="a"*40
+        with patch.dict(os.environ,{"EXAMS_IG_USER_ID":"202"}),patch.object(p,"authorize",return_value=("2026-12-28-1400",14)),patch.object(p,"current_main"),patch.object(p,"State",return_value=state),patch.object(p,"meta",return_value=fake),patch.object(p,"build",return_value=(self.questions,[],"caption","reviewed_bank")),patch.object(p,"TemporaryMedia",return_value=host),patch.object(p,"validate_public_images"):
             with self.assertRaisesRegex(RuntimeError,"quota not verified"):p.live()
-        self.assertEqual(state.data["slots"]["2026-12-28-0600"]["status"],"reserved")
+        self.assertEqual(state.data["slots"]["2026-12-28-1400"]["status"],"reserved")
         fake.publish.assert_not_called();host.remove_confirmed.assert_not_called()
     def test_scheduled_workflow_opt_in(self):
         wf=(p.ROOT/".github/workflows/sarkaripe-exams-instagram.yml").read_text()
@@ -310,6 +339,8 @@ class ExamsTests(unittest.TestCase):
         self.assertIn("issue_comment:",wf)
         self.assertIn("github.event.issue.number == 886",wf)
         self.assertIn("needs.owner-gate.result == 'success'",wf)
+        self.assertIn("needs.owner-gate.outputs.mode == 'recover'",wf)
+        self.assertNotIn("needs.owner-gate.outputs.mode == 'extra'",wf)
         self.assertIn("needs: [owner-gate]",wf)
         self.assertNotIn("pull_request_target:",wf)
         self.assertNotIn("secrets.IG_ACCESS_TOKEN",wf) # exact selected secret through indexed access

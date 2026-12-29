@@ -11,11 +11,8 @@ REPOSITORY_ID=1471139370
 OWNER_ID=360935507
 OWNER_LOGIN="lazyinvestor1209"
 ISSUE=886
-HOURS=(6,10,14,18)
+HOURS=(6,10,14,18,20,22)
 TZ=ZoneInfo("Asia/Kolkata")
-EXTRA_DAY=dt.date(2026,12,29)
-EXTRA_START=dt.datetime.combine(EXTRA_DAY,dt.time(7,25),tzinfo=TZ)
-EXTRA_END=dt.datetime.combine(EXTRA_DAY,dt.time(9,30),tzinfo=TZ)
 
 def validate(payload,now,environ,initial=True):
     if (environ.get("GITHUB_EVENT_NAME")!="issue_comment"
@@ -49,11 +46,7 @@ def validate(payload,now,environ,initial=True):
         raise ValueError("Exams owner command expired.")
     body=comment.get("body")
     local=now.astimezone(TZ)
-    if body=="exams-publish-now 2026-12-29":
-        if not EXTRA_START<=stamp<=local<=EXTRA_END:
-            raise ValueError("One-off Exams command outside approved window.")
-        return ("extra",EXTRA_DAY.isoformat()+"-extra",6)
-    match=re.fullmatch(r"exams-recover ([0-9]{4}-[0-9]{2}-[0-9]{2}) (06|10|14|18)",body) if isinstance(body,str) else None
+    match=re.fullmatch(r"exams-recover ([0-9]{4}-[0-9]{2}-[0-9]{2}) (06|10|14|18|20|22)",body) if isinstance(body,str) else None
     if match is None:
         raise ValueError("Exams owner command rejected.")
     try: day=dt.date.fromisoformat(match.group(1)); hour=int(match.group(2))

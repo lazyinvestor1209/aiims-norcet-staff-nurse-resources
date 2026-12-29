@@ -92,17 +92,17 @@ def promo():
     t.icon(d,92,543,"globe",39,WHITE,4)
     t.tx(d,(153,536),DOMAIN,44,WHITE,True)
     t.icon(d,947,543,"arrow-up-right",40,WHITE,4)
-    # Show the currently usable SSC streak separately from upcoming question features.
+    # Show verified SSC practice and study streak features.
     t.rr(d,(60,647,1020,765),22,MINT)
     t.icon(d,91,686,"calendar",41,GREEN,4)
     t.tx(d,(155,668),"Start your daily study streak",34,NAVY,True)
     t.tx(d,(155,712),"Check in every day and build consistency.",26,GREEN)
     t.tx(d,(60,798),"FREE SSC PRACTICE",28,AMBER_DARK,True)
-    text="COMING SOON"
+    text="AVAILABLE NOW"
     w=int(t.tw(d,text,22,True))+36
     t.rr(d,(1020-w,784,1020,827),14,AMBER)
     t.tx(d,(1002,795),text,22,NAVY,True,"rt")
-    for i,(ico,label) in enumerate([("book","Free MCQs & full mock tests"),("calendar","Daily question practice"),("chart","Accuracy & practice history")]):
+    for i,(ico,label) in enumerate([("book","Free SSC MCQs"),("calendar","Full SSC mock tests"),("chart","Chapter-wise practice")]):
         y=846+i*79
         t.rr(d,(60,y,1020,y+68),16,WHITE,LINE,2)
         t.icon(d,86,y+17,ico,34,t.BRAND,3)
@@ -130,3 +130,37 @@ def caption(questions,hour,day=None):
         f"{provenance}, not an official previous-year paper. The topics are selected from reported past patterns and the SSC syllabus. "
         "Independent exam preparation.\n"
         "#SSC #SSCCGL #SSCCHSL #GovernmentExams #SarkariPe #ExamPreparation")
+
+def concept_card(q,number,section,headline,copy,highlight=None):
+    im,d=page(number,q)
+    t.tx(d,(60,331),section,26,AMBER_DARK,True)
+    fit(d,60,386,headline,960,170,(52,48,44,40,36),NAVY,True,1.18)
+    t.rr(d,(60,585,1020,970),22,WHITE,LINE,2)
+    fit(d,89,627,copy,902,294,(43,40,37,34,31,28),NAVY,False,1.24)
+    if highlight:
+        t.rr(d,(60,991,1020,1193),19,MINT)
+        fit(d,89,1030,highlight,902,128,(38,35,32,29),GREEN,True,1.22)
+    return im
+
+def render_concept(questions):
+    # Import only at invocation, after render and reels are both loaded.
+    from reels import RULES
+    if len(questions)!=1 or not eligible(questions[0]):
+        raise ValueError("Exactly one reviewed concept example required.")
+    q=questions[0]
+    intro,rule=RULES[q.topic]
+    return [concept_card(q,1,"CONCEPT IN SIMPLE ENGLISH",q.topic,intro),
+            concept_card(q,2,"RULE / FORMULA","The method to remember",rule),
+            concept_card(q,3,"WORKED EXAMPLE","Try this example",q.stem),
+            concept_card(q,4,"SOLUTION","Answer: "+q.correct,q.explanation),
+            concept_card(q,5,"QUICK REVISION","Remember this",q.tip),
+            promo()]
+
+def concept_caption(questions,hour,day=None):
+    q=questions[0]
+    provenance="Spaced revision" if q.revision_of else "Original practice"
+    return (f"SSC CGL-style {q.topic.lower()} | Concept revision • {provenance}\n\n"
+            "Swipe for the rule, worked example, solution and quick revision. Save for later and follow @sarkaripe.exams. "
+            "Visit sarkaripe.pages.dev to explore the study workspace.\n\n"
+            f"{provenance}, not an official previous-year paper. Independent exam preparation.\n"
+            "#SSC #SSCCGL #SSCCHSL #GovernmentExams #SarkariPe #ExamPreparation")
