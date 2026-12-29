@@ -1,4 +1,4 @@
-"""Isolated, opt-in publishing for @sarkaripe.exams. No credential logging."""
+"""Isolated, opt-in publishing for the verified JustMockAI Exams account. No credential logging."""
 import sys
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
@@ -20,7 +20,8 @@ from exams_recovery_event import event_mode
 from priority import TOPICS
 from reels import timed_plan, concept_plan, encode, reel_caption, MCQ_SECONDS, CONCEPT_SECONDS
 from ai import prepare
-from render import render,caption,HANDLE
+from render import render,caption
+from branding import EXACT_EXAMS_ID, permitted_username, verified_profile
 from manual_publish_event import manual_event,verify_live_manual
 import manual_content
 
@@ -32,8 +33,8 @@ MEDIA_PREFIX="refs/heads/sarkaripe-exams-social-media/"
 TZ=ZoneInfo("Asia/Kolkata")
 
 def required_exams_user_id(value):
-    if not isinstance(value,str) or not re.fullmatch(r"[1-9][0-9]*",value):
-        raise RuntimeError("Set EXAMS_IG_USER_ID to the numeric Instagram Graph account ID for @sarkaripe.exams. Account discovery is disabled.")
+    if not isinstance(value,str) or value!=EXACT_EXAMS_ID:
+        raise RuntimeError("Set EXAMS_IG_USER_ID to the existing authorized Exams Graph account ID. Account discovery is disabled.")
     return value
 
 class ExamsIdentityError(RuntimeError):
@@ -53,8 +54,9 @@ class ExamsMeta(Meta):
             denial=re.match(r"^Instagram API HTTP (?:401|403)(?:;|$)|^Instagram API HTTP 400; Meta code (?:10|190|200)(?:/\d+)?;",str(exc))
             raise ExamsIdentityError("EXAMS_DIRECT_ACCOUNT_PERMISSION_DENIED" if denial else "EXAMS_DIRECT_ACCOUNT_UNAVAILABLE") from None
         name=result.get("username")
-        if str(result.get("id",""))!=user or not isinstance(name,str) or name.lower()!=ACCOUNT:
+        if str(result.get("id",""))!=user or not permitted_username(user,name):
             raise ExamsIdentityError("EXAMS_ACCOUNT_IDENTITY_MISMATCH")
+        self.verified_username=name.lower()
         return user
 
 def configured_exams_user_id():
@@ -62,7 +64,7 @@ def configured_exams_user_id():
         return required_exams_user_id(os.environ.get("EXAMS_IG_USER_ID",""))
     except RuntimeError:
         # Do not reveal the configured value, including malformed input.
-        print("EXAMS_CONFIG_ID_MISSING_OR_INVALID: set numeric EXAMS_IG_USER_ID for @sarkaripe.exams; discovery disabled.")
+        print("EXAMS_CONFIG_ID_MISSING_OR_INVALID: set the exact authorized EXAMS_IG_USER_ID; discovery disabled.")
         raise
 
 def meta():
@@ -77,10 +79,10 @@ def meta():
         print("EXAMS_CONFIG_TOKEN_OR_API_VERSION_INVALID: inspect the selected token and API version securely.")
         raise RuntimeError("Exams configuration invalid.") from None
 
-def verify_account(api,expected=None):
+def verify_account(api,expected=None,expected_username=None):
     try:
         user=api.verify()
-        if expected is not None and user!=expected:
+        if (expected is not None and user!=expected) or (expected_username is not None and api.verified_username!=expected_username):
             raise ExamsIdentityError("EXAMS_ACCOUNT_IDENTITY_MISMATCH")
     except ExamsIdentityError as exc:
         print(exc.category+": direct Exams identity check failed; inspect the configured asset and authorization.")
@@ -287,9 +289,9 @@ def verified_reel_permalink(api,user,media_id):
     url=parse.urlsplit(result.get("permalink",""))
     owner=result.get("owner",{}).get("id") if isinstance(result.get("owner",{}),dict) else None
     username=result.get("username")
-    owned=(str(owner)==user or isinstance(username,str) and username.lower()==ACCOUNT)
+    owned=(user==EXACT_EXAMS_ID and (str(owner)==user or permitted_username(user,username)))
     if owner is not None and str(owner)!=user:owned=False
-    if username is not None and (not isinstance(username,str) or username.lower()!=ACCOUNT):owned=False
+    if username is not None and not permitted_username(user,username):owned=False
     if (str(result.get("id",""))!=media_id or result.get("media_type")!="VIDEO" or result.get("media_product_type","REELS")!="REELS" or not owned or url.scheme!="https" or url.netloc not in ("www.instagram.com","instagram.com") or not re.fullmatch(r"/reel/[A-Za-z0-9_-]+/?",url.path) or url.query or url.fragment):
         raise RuntimeError("Exams Reel permalink/account could not be verified.")
     return parse.urlunsplit(url)
@@ -353,17 +355,19 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
         if gate is not None and not gate(state.data,now):
             print("One-time Exams launch gate not yet eligible; no publication.");return
         api=meta(); user=verify_account(api)
+        username=api.verified_username
         print("Exact Exams account verified; no Nursing account accepted.",flush=True)
-        if event:
-            questions,images,cap,mode=build_manual(event,state.data["used_ids"],state.data["used_stems"])
-            kind=manual_content.KINDS[event.command]
-        else:
-            questions,images,cap,mode=build(hour,now.date(),state.data["used_ids"],state.data["used_stems"],history=history_dates(state.data["slots"]))
-            kind=SLOTS[hour]
+        with verified_profile(user,username):
+            if event:
+                questions,images,cap,mode=build_manual(event,state.data["used_ids"],state.data["used_stems"])
+                kind=manual_content.KINDS[event.command]
+            else:
+                questions,images,cap,mode=build(hour,now.date(),state.data["used_ids"],state.data["used_stems"],history=history_dates(state.data["slots"]))
+                kind=SLOTS[hour]
         if kind!="carousel":
             folder=Path(reel_tmp.name)
             hashes=encode(images,folder)
-        verify_account(api,user)
+        verify_account(api,user,username)
         if not same_authorization(): raise RuntimeError("Slot window closed.")
         if gate is not None and not gate(state.data,dt.datetime.now(TZ)):raise RuntimeError("One-time Exams launch gate closed.")
         current_main(root)
@@ -383,7 +387,7 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
             validate_public_images(urls);container=api.build(user,urls,cap)
         else:
             validate_public_reel(urls,folder,hashes);container=build_reel(api,user,urls,cap)
-        verify_account(api,user)
+        verify_account(api,user,username)
         if not same_authorization(): raise RuntimeError("Slot window closed.")
         if gate is not None and not gate(state.data,dt.datetime.now(TZ)):raise RuntimeError("One-time Exams launch gate closed.")
         current_main(root)
@@ -418,7 +422,7 @@ def main():
     if args.mode=="verify-account":
         main_context("workflow_dispatch")
         api=meta(); user=verify_account(api)
-        print("EXAMS_ACCOUNT_VERIFIED: exact @sarkaripe.exams; no media created.")
+        print("EXAMS_ACCOUNT_VERIFIED: exact authorized Exams profile; no media created.")
     elif args.mode in ("preview","verify-gemini"):
         require=args.mode=="verify-gemini"
         if require:

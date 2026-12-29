@@ -53,12 +53,12 @@ class ExamsRecoveryTests(unittest.TestCase):
         for slot,hour in [("2026-12-29-extra",6),("2026-12-29-0600",6),("2026-12-29-1000",10)]:
             data=p.fresh();data["slots"][slot]={"status":"published"}
             state=Mock(data=data)
-            with patch.dict(os.environ,{"EXAMS_IG_USER_ID":"202"}),patch.object(p,"current_main"),patch.object(p,"State",return_value=state),patch.object(p,"meta") as meta,patch.object(p.tempfile,"TemporaryDirectory",return_value=Mock()):
+            with patch.dict(os.environ,{"EXAMS_IG_USER_ID":"17841476010893269"}),patch.object(p,"current_main"),patch.object(p,"State",return_value=state),patch.object(p,"meta") as meta,patch.object(p.tempfile,"TemporaryDirectory",return_value=Mock()):
                 p.live(authorize_fn=lambda now:(slot,hour),trigger="owner_recovery")
                 meta.assert_not_called();state.save.assert_not_called()
         data=p.fresh();data["slots"]["2026-12-29-0630"]={"status":"published"}
         state=Mock(data=data)
-        with patch.dict(os.environ,{"EXAMS_IG_USER_ID":"202"}),patch.object(p,"current_main"),patch.object(p,"State",return_value=state),patch.object(p,"meta") as meta,patch.object(p.tempfile,"TemporaryDirectory",return_value=Mock()):
+        with patch.dict(os.environ,{"EXAMS_IG_USER_ID":"17841476010893269"}),patch.object(p,"current_main"),patch.object(p,"State",return_value=state),patch.object(p,"meta") as meta,patch.object(p.tempfile,"TemporaryDirectory",return_value=Mock()):
             p.live(authorize_fn=lambda now:("2026-12-29-0600",6),trigger="owner_recovery")
             meta.assert_not_called();state.save.assert_not_called()
 

@@ -14,7 +14,8 @@ import wave
 from PIL import Image, ImageDraw
 import approved_template as t
 from render import (NAVY, IVORY, AMBER, AMBER_DARK, MINT, GREEN, WHITE, LINE, MUTED,
-                    HANDLE, DOMAIN, fit, calculation_panel)
+                    fit, calculation_panel)
+from branding import NAME, DOMAIN, current_handle, paste_logo, wordmark, wordmark_width, WORDMARK_NAVY
 from priority import eligible
 
 W,H=1080,1920
@@ -61,9 +62,8 @@ def base(q=None, section=""):
     # stays between y=155 and 1570, x=64 and 940.
     d.rectangle((0,0,W,257),fill=NAVY)
     d.rectangle((0,257,W,267),fill=AMBER)
-    t.paste_logo(im,66,150,67)
-    t.tx(d,(149,153),"Sarkari",46,WHITE,True)
-    t.tx(d,(149+t.tw(d,"Sarkari",46,True),153),"Pe",46,"#70B9FF",True)
+    paste_logo(im,66,150,67)
+    wordmark(d,149,153,39,plaque=True)
     t.tx(d,(149,211),"E X A M S",17,AMBER,True)
     t.tx(d,(944,159),"SSC CGL · CHSL · MTS",25,WHITE,True,"rt")
     t.tx(d,(944,208),"Government exam practice",19,"#DAE5E6",False,"rt")
@@ -77,7 +77,7 @@ def base(q=None, section=""):
     if section:t.tx(d,(64,456),section,25,AMBER_DARK,True)
     d.rectangle((0,1660,W,H),fill=NAVY)
     t.icon(d,66,1690,"instagram",33,WHITE,3)
-    t.tx(d,(112,1687),HANDLE,29,WHITE,True)
+    t.tx(d,(112,1687),current_handle(),29,WHITE,True)
     return im,d
 
 def question_frame(q,remaining=None,challenge=False):
@@ -133,11 +133,11 @@ def concept_frame(q,section,headline,copy,extra=None,worked=False):
 def promo_frame(prompt="Comment Q2: A, B, C or D!"):
     im,d=base()
     t.rr(d,(64,382,944,874),22,WHITE,LINE,2)
-    t.paste_logo(im,397,424,130)
+    paste_logo(im,397,424,130)
     t.tx(d,(504,578),"VISIT",32,AMBER_DARK,True,"mt")
-    width=t.tw(d,"SarkariPe",82,True); t.wordmark(d,(1008-width)/2,638,82)
+    width=wordmark_width(d,82); wordmark(d,(1008-width)/2,638,82)
     t.tx(d,(504,756),"Your free exam preparation hub",30,NAVY,True,"mt")
-    t.rr(d,(64,917,944,1050),22,t.BRAND)
+    t.rr(d,(64,917,944,1050),22,WORDMARK_NAVY)
     t.tx(d,(504,952),DOMAIN,45,WHITE,True,"mt")
     t.rr(d,(64,1092,944,1260),18,MINT)
     t.tx(d,(90,1122),"Start your daily study streak",35,NAVY,True)
@@ -227,4 +227,4 @@ def verify_video(folder,wanted):
 def reel_caption(qs,kind):
     what=(f"Learn the concept, rule, worked example and memory trick. Comment one {qs[0].topic.lower()} rule you will remember." if kind=="concept_reel" else f"You have {QUESTION_SECONDS} seconds to solve the first question. Read the explanation, then comment A, B, C or D for the second question.")
     provenance="Spaced revision" if any(q.revision_of for q in qs) else "Original practice"
-    return f"SSC CGL-style {qs[0].topic} | {provenance} on a past-exam topic\n\n{what} Follow {HANDLE} for daily practice. Visit {DOMAIN} for the study workspace. Try free SSC chapter practice and mock tests.\n\n#SSC #SSCCGL #SSCCHSL #SarkariPe #ExamPreparation"
+    return f"SSC CGL-style {qs[0].topic} | {provenance} on a past-exam topic\n\n{what} Follow {current_handle()} for daily practice. Visit {DOMAIN} for the {NAME} study workspace. Try free SSC chapter practice and mock tests.\n\n#SSC #SSCCGL #SSCCHSL #JustMockAI #ExamPreparation"

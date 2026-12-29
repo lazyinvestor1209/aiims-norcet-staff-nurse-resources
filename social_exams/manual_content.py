@@ -5,7 +5,8 @@ from bank import indexed_bank, original_id
 from priority import TOPICS, eligible
 from renewable import variant, TOPIC_KEYS, KEY_TOPICS
 from reels import RULES, concept_plan, timed_plan, reel_caption
-from render import mcq_carousel, page, promo, fit, calculation_panel, NAVY, AMBER_DARK, MINT, GREEN, WHITE, LINE, HANDLE
+from render import mcq_carousel, page, promo, fit, calculation_panel, NAVY, AMBER_DARK, MINT, GREEN, WHITE, LINE
+from branding import NAME, DOMAIN, current_handle
 import approved_template as t
 
 COUNTS={"mcq":3,"concept":2,"visual":2,"quiz":2,"reel":1}
@@ -103,6 +104,6 @@ def manual_caption(questions,command):
            "concept":f"Read the simple concept and two worked examples. Comment one {topic.lower()} rule you will remember. Save this for revision.",
            "visual":f"Follow the illustrated method and two worked examples. Comment which {topic.lower()} step you would use first."}[command])
     return (f"SSC CGL-style {topic} | Past-exam topic • Original practice\n\n"
-            f"{lead} Follow {HANDLE} for daily revision. Visit sarkaripe.pages.dev.\n\n"
+            f"{lead} Follow {current_handle()} for daily revision. Visit {DOMAIN} for free {NAME} practice.\n\n"
             "Original practice, not an official previous-year paper. Independent exam preparation.\n"
-            "#SSC #SSCCGL #SSCCHSL #GovernmentExams #SarkariPe #ExamPreparation")
+            "#SSC #SSCCGL #SSCCHSL #GovernmentExams #JustMockAI #ExamPreparation")
