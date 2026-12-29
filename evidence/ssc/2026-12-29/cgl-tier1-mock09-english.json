@@ -773,7 +773,7 @@
     "topicId": "cloze-test",
     "objective": "Use tacit to describe an understanding conveyed without explicit words",
     "difficulty": "difficult",
-    "text": "Choose the best word: 'Neither colleague spoke nor wrote the arrangement, but both understood that the first to arrive would open the office. They had a ___ agreement.'",
+    "text": "Choose the best word: 'Neither colleague stated the arrangement aloud or wrote it down, but both understood that the first to arrive would open the office. They had a ___ agreement.'",
     "options": [
       "written",
       "temporary",
@@ -782,12 +782,12 @@
     ],
     "answer": 2,
     "optionRationales": [
-      "Written describes an agreement recorded in writing, but the passage explicitly states neither colleague wrote the arrangement.",
-      "Temporary refers to the duration of an agreement; it does not explain that the understanding was neither spoken nor written.",
-      "Tacit means understood or implied without being openly expressed. Both colleagues understood the arrangement although neither spoke nor wrote it.",
+      "Written describes an agreement recorded in writing, but the passage explicitly states that neither colleague wrote the arrangement down.",
+      "Temporary refers to the duration of an agreement; it does not explain that the understanding was neither stated aloud nor written down.",
+      "Tacit means understood or implied without being openly expressed. Both colleagues understood the arrangement although neither stated it aloud nor wrote it down.",
       "Public means openly available or known to others. Nothing establishes that the arrangement was announced beyond the two colleagues."
     ],
-    "rationale": "A. Incorrect. Written describes an agreement recorded in writing, but the passage explicitly states neither colleague wrote the arrangement.\n\nB. Incorrect. Temporary refers to the duration of an agreement; it does not explain that the understanding was neither spoken nor written.\n\nC. Correct. Tacit means understood or implied without being openly expressed. Both colleagues understood the arrangement although neither spoke nor wrote it.\n\nD. Incorrect. Public means openly available or known to others. Nothing establishes that the arrangement was announced beyond the two colleagues.",
+    "rationale": "A. Incorrect. Written describes an agreement recorded in writing, but the passage explicitly states that neither colleague wrote the arrangement down.\n\nB. Incorrect. Temporary refers to the duration of an agreement; it does not explain that the understanding was neither stated aloud nor written down.\n\nC. Correct. Tacit means understood or implied without being openly expressed. Both colleagues understood the arrangement although neither stated it aloud nor wrote it down.\n\nD. Incorrect. Public means openly available or known to others. Nothing establishes that the arrangement was announced beyond the two colleagues.",
     "reviewed": false,
     "source": {
       "kind": "original",
