@@ -276,6 +276,10 @@
         {
           "id": "ancient-education",
           "name": "Ancient Education"
+        },
+        {
+          "id": "mauryan-administration",
+          "name": "Mauryan Administration"
         }
       ]
     },
@@ -506,6 +510,10 @@
         {
           "id": "capital-formation",
           "name": "Capital Formation"
+        },
+        {
+          "id": "agricultural-development",
+          "name": "Agricultural Development"
         }
       ]
     },
@@ -669,6 +677,14 @@
         {
           "id": "cell-biology",
           "name": "Cell Biology"
+        },
+        {
+          "id": "chemistry-solutions",
+          "name": "Chemistry Solutions"
+        },
+        {
+          "id": "physics-gravitation",
+          "name": "Gravitation"
         }
       ]
     },
@@ -850,6 +866,14 @@
         {
           "id": "glacial-landforms",
           "name": "Glacial Landforms"
+        },
+        {
+          "id": "agricultural-seasons",
+          "name": "Agricultural Seasons"
+        },
+        {
+          "id": "population",
+          "name": "Population"
         }
       ]
     },
@@ -1748,6 +1772,46 @@
       "path": "mocks/mts-2025-cbe-mock-01/english.json",
       "count": 25,
       "sha256": "77fc7209200d075fd66222ab5c08973e5fb845ac8544b849041e981e2288b2e8"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-03/english.json",
+      "count": 25,
+      "sha256": "6b15b73f0f6e1ac75ec42baa28296740e864b49df27ec0977450c65876106b96"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-03/reasoning.json",
+      "count": 25,
+      "sha256": "2030f88098bc133468638c9c11a751957c8141c8207997a71385ab5f59ec474a"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-03/quant.json",
+      "count": 25,
+      "sha256": "cd6c610938f167248eb8587375cd5d02a0969af0cf271f38fa1afc7ba60a62ea"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-03/general-awareness.json",
+      "count": 25,
+      "sha256": "97cd625d456d125897d4d2ada3804e80d8e4e58d5a714a0ba4498ce369867766"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-02/quant.json",
+      "count": 20,
+      "sha256": "d90ed447d5d95d811bdbf1cee1cc1046f55d48136039bf8204fd645443d667cc"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-02/reasoning.json",
+      "count": 20,
+      "sha256": "ce56165bb11bcf48c20f92b22036be67ff299cbd40e36c33a66436c256f75d84"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-02/general-awareness.json",
+      "count": 25,
+      "sha256": "c56bac55c8acbf02cd9691fd69602ac7b91f14ac31af41ef592cf5f98c71c6b7"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-02/english.json",
+      "count": 25,
+      "sha256": "8dc77ebd55541215d7af2b6b9885535699c80715754cbdcc8661bd0873b4d019"
     }
   ],
   "mockManifests": [
@@ -1800,12 +1864,22 @@
       "path": "mocks/mts-2025-cbe-mock-01/manifest.json",
       "count": 1,
       "sha256": "12c92db9c8ad13b72b24269e7308f9d1ec17b5903e3c4ceafd350588ba6e9b6b"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-03/manifest.json",
+      "count": 1,
+      "sha256": "3abbb40c82ec88f5e7ccd0aaef83925394a465064d0d677827c0e20d622406e9"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-02/manifest.json",
+      "count": 1,
+      "sha256": "24a3bac9e0b4ef1325c6342312bae615a48f655bd183feb44be3f85337d6f6ea"
     }
   ],
   "expectedCounts": {
-    "questionCount": 1230,
+    "questionCount": 1420,
     "practiceQuestionCount": 240,
-    "mockQuestionCount": 990,
-    "mockCount": 10
+    "mockQuestionCount": 1180,
+    "mockCount": 12
   }
 }
