@@ -12,16 +12,16 @@ from urllib.parse import urlsplit
 from xml.etree import ElementTree as ET
 
 ORIGIN = "https://sarkaripe.pages.dev"
-SHARE = ORIGIN + "/seo-share.png?v=2-justmockai"
+SHARE = ORIGIN + "/seo-share.png?v=3-justmockai-violet"
 HUBS = {
     "/exams?exam=all": ("exams.html", "JustMockAI Exams | Free Government Exam Practice",
-        "Prepare for NORCET, Staff Nurse and SSC with JustMockAI. Find free chapter-wise practice, mock tests, answer explanations and independent study resources."),
+        "Prepare for SSC, NORCET and Staff Nurse with JustMockAI. Find free chapter-wise practice, mock tests, answer explanations and independent study resources."),
     "/?exam=nursing": ("index.html", "JustMockAI Nursing | NORCET & Staff Nurse Practice",
         "Prepare for NORCET and Staff Nurse exams with free chapter-wise nursing revision, MCQs, mock tests, previous-year practice and answer explanations."),
 }
 DESCRIPTIONS = {
     "/disclaimer": "Read JustMockAI's independent exam preparation disclaimer, limitations of practice material, official exam verification guidance and correction process.",
-    "/about": "Learn about JustMockAI, an independent study platform offering free NORCET, Staff Nurse and SSC preparation, practice questions and revision tools.",
+    "/about": "Learn about JustMockAI, an independent study platform offering free SSC, NORCET and Staff Nurse preparation, practice questions and revision tools.",
     "/editorial": "Read how JustMockAI labels original and previous-year practice, checks educational sources, handles clinical information and welcomes corrections.",
     "/privacy": "Understand how JustMockAI stores study progress on your device, handles contact requests, uses hosting services and describes your privacy choices.",
     "/terms": "Read JustMockAI's terms for free educational practice, responsible use of study resources, independent exam preparation and browser-stored progress.",

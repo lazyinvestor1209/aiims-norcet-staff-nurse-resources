@@ -48,12 +48,13 @@ for filename in PUBLIC_FILES + ["../deployment/cloudflare/404.html"]:
     assert not re.search(r"\bSarkari\s*Pe\b|\bGovt?Prep\b",display,re.I), filename
     assert "JustMockAI" in display, filename
     assert 'JustMock<span class="brand-accent">AI</span>' in original, filename
-    assert 'brand.css?v=1-justmockai' in original and 'favicon.svg?v=3-justmockai' in original, filename
+    assert 'brand.css?v=2-violet-justmockai' in original and 'favicon.svg?v=3-justmockai' in original, filename
 
 # Verify the social card is a real 1200x630 PNG, not a stale or relabelled SVG.
 import struct
 png=(SITE/"seo-share.png").read_bytes()
 assert png[:8] == b"\x89PNG\r\n\x1a\n" and struct.unpack(">II",png[16:24])==(1200,630)
+assert "#6d28d9" in (SITE/"brand.css").read_text() and "#c4b5fd" in (SITE/"brand.css").read_text()
 assert "JustMockAI" in (SITE/"favicon.svg").read_text()
 
 class QuietHandler(SimpleHTTPRequestHandler):
@@ -76,16 +77,16 @@ def check_brand(page, selector):
       const probe=document.createElement('span');probe.style.color='var(--justmock-brand-accent)';e.append(probe);
       const expected=getComputedStyle(probe).color;probe.remove();
       const img=e.querySelector('img'); 
-      const utility=e.classList.contains('utility-brand');
       let contrast=null;
-      if(utility){
+      {
         let surface=e;while(surface&&getComputedStyle(surface).backgroundColor==='rgba(0, 0, 0, 0)')surface=surface.parentElement;
         const canvas=document.createElement('span');canvas.style.backgroundColor='Canvas';canvas.style.color='CanvasText';e.append(canvas);
         const bg=surface?getComputedStyle(surface).backgroundColor:getComputedStyle(canvas).backgroundColor;
         const color=getComputedStyle(e).color;canvas.remove();
         const luminance=c=>{const rgb=c.match(/[0-9.]+/g).slice(0,3).map(x=>Number(x)/255).map(x=>x<=.04045?x/12.92:Math.pow((x+.055)/1.055,2.4));return .2126*rgb[0]+.7152*rgb[1]+.0722*rgb[2]};
         const ratio=(f,b)=>(Math.max(luminance(f),luminance(b))+.05)/(Math.min(luminance(f),luminance(b))+.05);
-        contrast=Math.min(ratio(color,bg),ratio(s.color,bg));
+        contrast=ratio(s.color,bg);
+        if(e.classList.contains('utility-brand'))contrast=Math.min(contrast,ratio(color,bg));
       }
       const overlap=e.matches('header .brand')?[...e.parentElement.children].filter(x=>x!==e&&x.getBoundingClientRect().width>0&&x.getBoundingClientRect().height>0&&getComputedStyle(x).visibility!=='hidden'&&getComputedStyle(x).display!=='none').filter(x=>{
         const b=x.getBoundingClientRect(),ix=Math.min(b.right,r.right)-Math.max(b.left,r.left),iy=Math.min(b.bottom,r.bottom)-Math.max(b.top,r.top);
@@ -122,6 +123,12 @@ try:
                         check_brand(page,"header .brand")
                         check_brand(page,"footer .footer-wordmark")
                         assert page.evaluate("localStorage.getItem('sarkaripe-theme-preset-v1')") == preset
+                page.goto(base+"about.html",wait_until="load")
+                about=page.locator(".policy-article").inner_text()
+                assert about.index("Our SSC workspace") < about.index("Our Nursing workspace")
+                page.goto(base+"exams.html?exam=all",wait_until="domcontentloaded")
+                expect(page.locator(".exam-chooser-grid .exam-family-count")).to_have_count(2,timeout=30000)
+                assert page.locator(".exam-chooser-grid .exam-family-count").evaluate_all("nodes=>nodes.map(n=>n.dataset.family)")==["ssc","nursing"]
                 for url,selector in [("about.html",".policy-brand"),("study-directory.html",".policy-brand"),("ssc/index.html",".policy-brand"),("nursing/nursing-foundations/index.html",".policy-brand"),("contact.html",".policy-brand"),("disclaimer.html",".policy-brand"),("study-backup.html",".utility-brand"),("weekly-competition.html",".utility-brand")]:
                     page.goto(base+url,wait_until="load")
                     check_brand(page,selector)

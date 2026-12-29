@@ -122,9 +122,9 @@ class StartupPackagingTest(unittest.TestCase):
                 # script after the old navigation/main has already been parsed.
                 self.assertRegex(html, r'<body\b[^>]*>\s*<script>window\.SarkariPeExams\?\.mountStartup\(\)</script>')
                 self.assertEqual(html.count("mountStartup()"), 1, name)
-                for ref in ("exam-registry.js?v=1.5-visible-loading-justmockai",
+                for ref in ("exam-registry.js?v=1.5-visible-loading-justmockai-ssc-first",
                             "studio.css?v=18.9-visible-loading-justmockai",
-                            "brand.css?v=1-justmockai", "favicon.svg?v=3-justmockai"):
+                            "brand.css?v=2-violet-justmockai", "favicon.svg?v=3-justmockai"):
                     self.assertIn(ref, html, name)
                 self.assertIn('JustMock<span class="brand-accent">AI</span>', html, name)
                 self.assertNotIn('Sarkari<span class="brand-accent">Pe</span>', html, name)
@@ -207,7 +207,7 @@ class SeoMetadataTest(unittest.TestCase):
                 self.assertEqual(parsed.canonicals, [url] if path.parent != site else [])
                 self.assertEqual(parsed.meta["og:url"], url)
                 self.assertEqual(parsed.meta["og:site_name"], "JustMockAI")
-                self.assertEqual(parsed.meta["og:image"], ORIGIN + "/seo-share.png?v=2-justmockai")
+                self.assertEqual(parsed.meta["og:image"], ORIGIN + "/seo-share.png?v=3-justmockai-violet")
                 self.assertEqual(parsed.meta["og:image:alt"], "JustMockAI free exam preparation")
                 self.assertEqual(parsed.meta["twitter:card"], "summary_large_image")
                 self.assertTrue(130 <= len(parsed.meta["description"]) <= 160)
