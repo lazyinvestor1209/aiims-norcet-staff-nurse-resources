@@ -15,7 +15,7 @@ from pathlib import Path
 from urllib.parse import urlencode, urlsplit, urljoin
 from xml.etree import ElementTree as ET
 
-ORIGIN = "https://sarkaripe.pages.dev"
+ORIGIN = "https://www.justmockai.com"
 MARKER = ".generated-ssc-landings"
 SUBJECTS = {"quant": "Quantitative Aptitude", "reasoning": "General Intelligence and Reasoning",
             "general-awareness": "General Awareness", "english": "English Comprehension"}

@@ -1,7 +1,7 @@
 'use strict';
 const assert=require('node:assert/strict');
 const B=require('./study-backup.js'),S=require('./ssc-catalog.js');
-const sourceOrigin='https://sarkaripe.pages.dev',destOrigin='https://sarkaripe.com';
+const sourceOrigin='https://sarkaripe.pages.dev',destOrigin='https://www.justmockai.com';
 const day='2026-12-29',path='Chapters/Nursing-Foundations/MCQs/Bank.md',paper='Mock-Tests/Archived-Paper.md',now=1798502400000;
 const prefix='nursing-master-series-v1:',sscAttempts=S.storageKey,sscPractice=S.practiceKey;
 function store(entries={}){

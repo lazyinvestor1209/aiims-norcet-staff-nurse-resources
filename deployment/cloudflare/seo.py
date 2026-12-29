@@ -11,7 +11,7 @@ import re
 from urllib.parse import urlsplit
 from xml.etree import ElementTree as ET
 
-ORIGIN = "https://sarkaripe.pages.dev"
+ORIGIN = "https://www.justmockai.com"
 SHARE = ORIGIN + "/seo-share.png?v=3-justmockai-violet"
 HUBS = {
     "/exams?exam=all": ("exams.html", "JustMockAI Exams | Free Government Exam Practice",

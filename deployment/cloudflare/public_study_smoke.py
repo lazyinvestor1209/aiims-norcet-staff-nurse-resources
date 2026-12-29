@@ -9,9 +9,10 @@ from threading import Thread
 from urllib.parse import urlsplit
 from xml.etree import ElementTree as ET
 from playwright.sync_api import sync_playwright
+from public_index_policy import PUBLIC_ORIGINS, public_rule, validate_public_index_policy
 
 ROOT = Path(__file__).resolve().parent / "public"
-ORIGIN = "https://sarkaripe.pages.dev"
+ORIGIN = "https://www.justmockai.com"
 
 
 class QuietHandler(SimpleHTTPRequestHandler):
@@ -41,7 +42,9 @@ class QuietHandler(SimpleHTTPRequestHandler):
 
 
 def check_page(page, width, route, canonical):
-    response = page.goto(route, wait_until="domcontentloaded")
+    # Geometry depends on all local stylesheets; DOMContentLoaded can fire
+    # before style loading finishes on these script-free pages.
+    response = page.goto(route, wait_until="load")
     assert response and response.status == 200, route
     assert page.locator("h1").count() == 1, route
     assert page.locator("link[rel=canonical]").get_attribute("href") == canonical, route
@@ -66,7 +69,9 @@ def check_page(page, width, route, canonical):
     if detail.count():
         assert not detail.get_attribute("open"), route
         summary = detail.locator("summary")
-        assert summary.bounding_box()["height"] >= 44, route
+        summary_box = summary.bounding_box()
+        assert summary_box and summary_box["height"] >= 44, (route, width, summary_box,
+            summary.evaluate("(el)=>({minHeight:getComputedStyle(el).minHeight,display:getComputedStyle(el).display})"))
         summary.click()
         assert detail.evaluate("(el)=>el.open"), route
         summary.click()
@@ -160,8 +165,11 @@ def main():
                                              "/contact", "/editorial", "/privacy", "/terms", "/disclaimer")]
     headers = (ROOT/"_headers").read_text()
     assert "/*\n" in headers and "X-Robots-Tag: noindex" in headers
-    for url in ss:
-        assert url + "\n  ! X-Robots-Tag" in headers, url
+    validate_public_index_policy(ROOT)
+    for url in routes:
+        for origin in PUBLIC_ORIGINS:
+            rule = public_rule(origin + urlsplit(url).path)
+            assert rule and rule + "\n  ! X-Robots-Tag" in headers, url
     assert "/ssc/*\n  ! X-Robots-Tag" not in headers
     server = ThreadingHTTPServer(("127.0.0.1", 0), partial(QuietHandler, directory=ROOT))
     Thread(target=server.serve_forever, daemon=True).start()

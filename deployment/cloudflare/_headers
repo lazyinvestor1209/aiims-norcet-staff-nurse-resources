@@ -12,12 +12,120 @@
 /site-catalog.json
   Cache-Control: no-cache
 
-# Only the canonical public site is eligible for indexing. Never disable the
-# default noindex on branch/hash preview hosts. Do not unblock raw caches.
+# These three exact verified public hosts serve the same site. Their public
+# pages point to www.justmockai.com with canonical annotations. Preview hosts
+# and all other paths keep the default noindex. Named chapter placeholders
+# match a single segment only; the build verifies the entire packaged native
+# chapter inventory. Missing chapter routes serve the noindex 404 page.
+# Cloudflare Pages permits at most 100 rules; see public_index_policy.py.
+# https://www.justmockai.com
+https://www.justmockai.com/
+  ! X-Robots-Tag
+
+https://www.justmockai.com/exams
+  ! X-Robots-Tag
+
+https://www.justmockai.com/about
+  ! X-Robots-Tag
+
+https://www.justmockai.com/editorial
+  ! X-Robots-Tag
+
+https://www.justmockai.com/privacy
+  ! X-Robots-Tag
+
+https://www.justmockai.com/terms
+  ! X-Robots-Tag
+
+https://www.justmockai.com/contact
+  ! X-Robots-Tag
+
+https://www.justmockai.com/disclaimer
+  ! X-Robots-Tag
+
+https://www.justmockai.com/study-directory
+  ! X-Robots-Tag
+
+https://www.justmockai.com/norcet/mock-tests/
+  ! X-Robots-Tag
+
+https://www.justmockai.com/robots.txt
+  ! X-Robots-Tag
+
+https://www.justmockai.com/sitemap.xml
+  ! X-Robots-Tag
+
+https://www.justmockai.com/ssc/
+  ! X-Robots-Tag
+
+https://www.justmockai.com/ssc/mock-tests/
+  ! X-Robots-Tag
+
+https://www.justmockai.com/nursing/:chapter/
+  ! X-Robots-Tag
+
+https://www.justmockai.com/ssc/chapters/:chapter/
+  ! X-Robots-Tag
+
+https://www.justmockai.com/source-cache/*
+  X-Robots-Tag: noindex
+
+# https://justmockai.com
+https://justmockai.com/
+  ! X-Robots-Tag
+
+https://justmockai.com/exams
+  ! X-Robots-Tag
+
+https://justmockai.com/about
+  ! X-Robots-Tag
+
+https://justmockai.com/editorial
+  ! X-Robots-Tag
+
+https://justmockai.com/privacy
+  ! X-Robots-Tag
+
+https://justmockai.com/terms
+  ! X-Robots-Tag
+
+https://justmockai.com/contact
+  ! X-Robots-Tag
+
+https://justmockai.com/disclaimer
+  ! X-Robots-Tag
+
+https://justmockai.com/study-directory
+  ! X-Robots-Tag
+
+https://justmockai.com/norcet/mock-tests/
+  ! X-Robots-Tag
+
+https://justmockai.com/robots.txt
+  ! X-Robots-Tag
+
+https://justmockai.com/sitemap.xml
+  ! X-Robots-Tag
+
+https://justmockai.com/ssc/
+  ! X-Robots-Tag
+
+https://justmockai.com/ssc/mock-tests/
+  ! X-Robots-Tag
+
+https://justmockai.com/nursing/:chapter/
+  ! X-Robots-Tag
+
+https://justmockai.com/ssc/chapters/:chapter/
+  ! X-Robots-Tag
+
+https://justmockai.com/source-cache/*
+  X-Robots-Tag: noindex
+
+# https://sarkaripe.pages.dev
 https://sarkaripe.pages.dev/
   ! X-Robots-Tag
 
-# All-exam landing. Shared query-route placeholders and personal views set noindex in the renderer.
 https://sarkaripe.pages.dev/exams
   ! X-Robots-Tag
 
@@ -51,179 +159,17 @@ https://sarkaripe.pages.dev/robots.txt
 https://sarkaripe.pages.dev/sitemap.xml
   ! X-Robots-Tag
 
-# Native chapter overview pages, exact canonical host and paths only.
-https://sarkaripe.pages.dev/nursing/anatomy-and-physiology/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/biochemistry-and-pathology/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/cardiovascular-system/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/child-health-nursing/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/communicable-and-tropical-diseases/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/community-health-nursing/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/emergency-and-critical-care-nursing/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/endocrine-system/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/eye-and-ent-nursing/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/fluids-electrolytes-and-acid-base/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/gastrointestinal-system/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/general-knowledge-and-aptitude/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/geriatric-nursing/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/gynecological-and-reproductive-nursing/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/hematology-and-blood-disorders/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/hepatobiliary-and-pancreatic-system/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/immunology-allergy-and-rheumatology/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/infection-control-and-microbiology/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/integumentary-system-and-burns/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/mental-health-nursing/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/musculoskeletal-system/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/neonatal-nursing/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/nervous-system/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/neurological-system/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/nursing-foundations/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/nursing-management-and-education/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/nursing-research-and-statistics/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/nutrition-and-dietetics/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/obstetric-and-midwifery-nursing/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/oncology-and-palliative-care/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/perioperative-nursing/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/pharmacology/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/professional-ethics-law-and-informatics/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/psychology-and-sociology/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/renal-and-urinary-system/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/nursing/respiratory-system/
-  ! X-Robots-Tag
-
-# Native SSC guides and published mock catalog; exact production URLs only.
 https://sarkaripe.pages.dev/ssc/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/ssc/chapters/quant-arithmetic/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/ssc/chapters/reasoning-logical/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/ssc/chapters/ga-history/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/ssc/chapters/ga-polity/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/ssc/chapters/ga-economy/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/ssc/chapters/ga-science/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/ssc/chapters/ga-neighbours/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/ssc/chapters/ga-static/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/ssc/chapters/ga-geography/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/ssc/chapters/ga-culture/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/ssc/chapters/quant-number-system/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/ssc/chapters/quant-algebra/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/ssc/chapters/quant-geometry/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/ssc/chapters/quant-mensuration/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/ssc/chapters/quant-trigonometry/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/ssc/chapters/quant-data-interpretation/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/ssc/chapters/english-grammar/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/ssc/chapters/english-vocabulary/
-  ! X-Robots-Tag
-
-https://sarkaripe.pages.dev/ssc/chapters/english-comprehension/
   ! X-Robots-Tag
 
 https://sarkaripe.pages.dev/ssc/mock-tests/
   ! X-Robots-Tag
 
-# The reader needs these assets for rendering, but raw copies are not landing pages.
+https://sarkaripe.pages.dev/nursing/:chapter/
+  ! X-Robots-Tag
+
+https://sarkaripe.pages.dev/ssc/chapters/:chapter/
+  ! X-Robots-Tag
+
 https://sarkaripe.pages.dev/source-cache/*
   X-Robots-Tag: noindex
