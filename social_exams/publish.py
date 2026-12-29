@@ -115,8 +115,6 @@ def authorize(now):
         raise RuntimeError("Exams scheduled publishing is disabled.")
     if os.environ.get("EXAMS_IG_TOKEN_SOURCE")!="dedicated":
         raise RuntimeError("Select verified Exams token source before publishing.")
-    from temporary_cron_test import CRON as TEST_CRON, authorize as authorize_test
-    if os.environ.get("EXAMS_IG_CRON")==TEST_CRON:return authorize_test("exams",now)
     return slot_for(now,os.environ.get("EXAMS_IG_CRON",""))
 
 def authorize_owner(now):
@@ -177,7 +175,7 @@ class State:
 class TemporaryMedia:
     def __init__(self,root,slot,images):
         self.root=root; self.ref=MEDIA_PREFIX+slot
-        if not re.fullmatch(r"(?:\d{4}-\d{2}-\d{2}-\d{4}|2026-12-29-extra|2026-12-29-cron-test-exams)",slot): raise RuntimeError("Invalid media slot.")
+        if not re.fullmatch(r"(?:\d{4}-\d{2}-\d{2}-\d{4}|2026-12-29-extra)",slot): raise RuntimeError("Invalid media slot.")
         if run_git(root,"ls-remote","--heads","origin",self.ref):
             raise RuntimeError("Exams temporary media already exists.")
         with tempfile.TemporaryDirectory() as tmp:
@@ -313,7 +311,6 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule"):
         current_main(root)
         entry={"status":"reserved","trigger":trigger,"kind":kind,"source":mode,"questions":[q.id for q in questions],"topics":[q.topic for q in questions],"topic_evidence":{q.topic:list(TOPICS[q.topic][2]) for q in questions}}
         if kind!="carousel":entry["asset_sha256"]=hashes
-        if trigger=="extra_cron_test":entry["github_run_id"]=os.environ["GITHUB_RUN_ID"]
         state.data["slots"][slot]=entry
         state.data["used_ids"].extend(q.id for q in questions)
         state.data["used_stems"].extend(q.fingerprint for q in questions)
@@ -375,9 +372,7 @@ def main():
         if os.environ.get("GITHUB_EVENT_NAME")=="issue_comment":
             mode,_,_=event_mode(dt.datetime.now(TZ),initial=False)
             live(authorize_fn=authorize_owner,trigger="owner_recovery" if mode=="recover" else "owner_extra")
-        else:
-            from temporary_cron_test import CRON as TEST_CRON
-            live(trigger="extra_cron_test" if os.environ.get("EXAMS_IG_CRON")==TEST_CRON else "schedule")
+        else: live()
 
 if __name__=="__main__":
     try: main()
