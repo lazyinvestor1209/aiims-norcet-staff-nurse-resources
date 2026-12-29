@@ -1,0 +1,21 @@
+{
+  "candidate": 25,
+  "baseline": 2035,
+  "difficulty": {
+    "easy": 10,
+    "medium": 10,
+    "difficult": 5
+  },
+  "keys": "BDABBCACBCCDBBAAADDACDBCD",
+  "answerCounts": {
+    "B": 7,
+    "D": 6,
+    "A": 6,
+    "C": 6
+  },
+  "optionRationales": 100,
+  "exactDuplicates": [],
+  "newTaxonomy": [],
+  "independentReview": "pending",
+  "semanticReview": "Author checked prior general-awareness objectives and adjacent computational topics; peer independently verifies."
+}

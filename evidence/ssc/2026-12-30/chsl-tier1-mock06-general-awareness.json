@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m06-g01",
+    "chapterId": "ga-history",
+    "topicId": "mughal-administration",
+    "objective": "Identify the author of Ain-i-Akbari",
+    "difficulty": "easy",
+    "text": "Who compiled the Ain-i-Akbari, the detailed description of Akbar's administration?",
+    "options": [
+      "Tulsidas",
+      "Abul Fazl",
+      "Bana",
+      "Amir Khusrau"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Tulsidas is associated with the Ramcharitmanas, not this administrative work.\n\nB. Correct. Abul Fazl compiled the Ain-i-Akbari, which describes the imperial administration, revenue and court of Akbar.\n\nC. Incorrect. Bana was a Sanskrit court writer associated with Harsha.\n\nD. Incorrect. Amir Khusrau lived in the Delhi Sultanate period, before Akbar.",
+    "optionRationales": [
+      "Tulsidas is associated with the Ramcharitmanas, not this administrative work.",
+      "Abul Fazl compiled the Ain-i-Akbari, which describes the imperial administration, revenue and court of Akbar.",
+      "Bana was a Sanskrit court writer associated with Harsha.",
+      "Amir Khusrau lived in the Delhi Sultanate period, before Akbar."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NCERT Themes in Indian History II, chapter on agrarian society, PDF p2 https://www.ncert.nic.in/textbook/pdf/lehs204.pdf#page=2 Author factual/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-g02",
+    "chapterId": "ga-neighbours",
+    "topicId": "neighbouring-heritage",
+    "objective": "Identify the country containing Lumbini",
+    "difficulty": "easy",
+    "text": "In which present-day country is Lumbini, the traditional birthplace of Gautama Buddha?",
+    "options": [
+      "Bhutan",
+      "Sri Lanka",
+      "Bangladesh",
+      "Nepal"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Bhutan has Buddhist monasteries, but Lumbini is outside its borders.\n\nB. Incorrect. Sri Lanka has historic Buddhist sites, but not the birthplace at Lumbini.\n\nC. Incorrect. Bangladesh has Buddhist heritage sites such as Paharpur; Lumbini is not one of them.\n\nD. Correct. Lumbini lies in Nepal and is recognized by UNESCO as the birthplace of the Buddha.",
+    "optionRationales": [
+      "Bhutan has Buddhist monasteries, but Lumbini is outside its borders.",
+      "Sri Lanka has historic Buddhist sites, but not the birthplace at Lumbini.",
+      "Bangladesh has Buddhist heritage sites such as Paharpur; Lumbini is not one of them.",
+      "Lumbini lies in Nepal and is recognized by UNESCO as the birthplace of the Buddha."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. UNESCO World Heritage listing Lumbini https://whc.unesco.org/en/list/666/ Author factual/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-g03",
+    "chapterId": "ga-polity",
+    "topicId": "directive-principles",
+    "objective": "Identify the directive principle concerning humane work and maternity relief",
+    "difficulty": "easy",
+    "text": "Which constitutional Article directs the State to make provision for just and humane conditions of work and maternity relief?",
+    "options": [
+      "Article 42",
+      "Article 44",
+      "Article 40",
+      "Article 48"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Article 42 deals specifically with humane working conditions and maternity relief. It is a Directive Principle.\n\nB. Incorrect. Article 44 concerns a uniform civil code.\n\nC. Incorrect. Article 40 concerns village panchayats.\n\nD. Incorrect. Article 48 concerns agriculture and animal husbandry.",
+    "optionRationales": [
+      "Article 42 deals specifically with humane working conditions and maternity relief. It is a Directive Principle.",
+      "Article 44 concerns a uniform civil code.",
+      "Article 40 concerns village panchayats.",
+      "Article 48 concerns agriculture and animal husbandry."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Constitution of India, Legislative Department, Art42 https://www.legislative.gov.in/static/uploads/2025/08/c78ce4e13be9942f8011d79b6044b875.pdf#page=89 Author factual/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-g04",
+    "chapterId": "ga-polity",
+    "topicId": "parliamentary-composition",
+    "objective": "Identify the ex officio chair of the Council of States",
+    "difficulty": "easy",
+    "text": "Which officeholder serves as the ex officio Chairman of the Rajya Sabha?",
+    "options": [
+      "Speaker of Lok Sabha",
+      "Vice-President of India",
+      "Prime Minister",
+      "President of India"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The Speaker presides over the Lok Sabha, a different House.\n\nB. Correct. The Vice-President chairs the Rajya Sabha by virtue of holding that office, under Articles 64 and 89.\n\nC. Incorrect. The Prime Minister leads the Council of Ministers, not the Rajya Sabha chair.\n\nD. Incorrect. The President convenes Parliament according to the Constitution but is not the Rajya Sabha Chairman.",
+    "optionRationales": [
+      "The Speaker presides over the Lok Sabha, a different House.",
+      "The Vice-President chairs the Rajya Sabha by virtue of holding that office, under Articles 64 and 89.",
+      "The Prime Minister leads the Council of Ministers, not the Rajya Sabha chair.",
+      "The President convenes Parliament according to the Constitution but is not the Rajya Sabha Chairman."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Constitution of India, Art64 https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=60 Author factual/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-g05",
+    "chapterId": "ga-science",
+    "topicId": "biomolecules",
+    "objective": "Link thiamin deficiency with beriberi",
+    "difficulty": "easy",
+    "text": "Severe deficiency of which vitamin can cause beriberi?",
+    "options": [
+      "Vitamin C",
+      "Vitamin B1 (thiamin)",
+      "Vitamin D",
+      "Vitamin K"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Vitamin C deficiency classically causes scurvy.\n\nB. Correct. Thiamin is needed for energy metabolism. Severe deficiency may cause beriberi, affecting nerves or the cardiovascular system.\n\nC. Incorrect. Vitamin D deficiency can impair bone mineralization and cause rickets in children.\n\nD. Incorrect. Vitamin K is involved in blood clotting; its deficiency can increase bleeding.",
+    "optionRationales": [
+      "Vitamin C deficiency classically causes scurvy.",
+      "Thiamin is needed for energy metabolism. Severe deficiency may cause beriberi, affecting nerves or the cardiovascular system.",
+      "Vitamin D deficiency can impair bone mineralization and cause rickets in children.",
+      "Vitamin K is involved in blood clotting; its deficiency can increase bleeding."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NIH Office of Dietary Supplements, thiamin fact sheet https://ods.od.nih.gov/factsheets/thiamin-Consumer/ Author factual/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-g06",
+    "chapterId": "ga-science",
+    "topicId": "cell-biology",
+    "objective": "Identify selectively permeable cell boundary",
+    "difficulty": "easy",
+    "text": "Which structure forms the selectively permeable boundary around a cell's cytoplasm?",
+    "options": [
+      "Ribosome",
+      "Nucleolus",
+      "Plasma membrane",
+      "Mitochondrial matrix"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Ribosomes make proteins and do not form the cell boundary.\n\nB. Incorrect. The nucleolus is a region inside the nucleus involved in ribosome production.\n\nC. Correct. The plasma membrane separates cytoplasm from the surroundings and controls passage of substances.\n\nD. Incorrect. The mitochondrial matrix is inside a mitochondrion, not around the cytoplasm.",
+    "optionRationales": [
+      "Ribosomes make proteins and do not form the cell boundary.",
+      "The nucleolus is a region inside the nucleus involved in ribosome production.",
+      "The plasma membrane separates cytoplasm from the surroundings and controls passage of substances.",
+      "The mitochondrial matrix is inside a mitochondrion, not around the cytoplasm."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NIH NLM MeSH Cell Membrane https://www.ncbi.nlm.nih.gov/mesh/68002462 Author factual/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-g07",
+    "chapterId": "ga-science",
+    "topicId": "chemical-elements",
+    "objective": "Recognize sodium chemical symbol",
+    "difficulty": "easy",
+    "text": "Which symbol represents the element sodium?",
+    "options": [
+      "Na",
+      "S",
+      "Si",
+      "Sn"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Na identifies sodium, from its Latin-derived name natrium.\n\nB. Incorrect. S is sulfur.\n\nC. Incorrect. Si is silicon.\n\nD. Incorrect. Sn is tin, from stannum.",
+    "optionRationales": [
+      "Na identifies sodium, from its Latin-derived name natrium.",
+      "S is sulfur.",
+      "Si is silicon.",
+      "Sn is tin, from stannum."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NCERT Grade IX, atoms and molecules, symbol table https://ncert.nic.in/textbook/pdf/iesc108.pdf#page=10 Author factual/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-g08",
+    "chapterId": "ga-geography",
+    "topicId": "indian-rivers",
+    "objective": "Identify the sea receiving Mahanadi drainage",
+    "difficulty": "easy",
+    "text": "The Mahanadi river ultimately empties into which body of water?",
+    "options": [
+      "Arabian Sea",
+      "Gulf of Kutch",
+      "Bay of Bengal",
+      "Gulf of Mannar"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The Arabian Sea receives several west-flowing rivers, unlike the Mahanadi.\n\nB. Incorrect. The Gulf of Kutch is on India's western coast near Gujarat.\n\nC. Correct. The Mahanadi flows east through Odisha and reaches the Bay of Bengal.\n\nD. Incorrect. The Gulf of Mannar lies between southeastern India and Sri Lanka.",
+    "optionRationales": [
+      "The Arabian Sea receives several west-flowing rivers, unlike the Mahanadi.",
+      "The Gulf of Kutch is on India's western coast near Gujarat.",
+      "The Mahanadi flows east through Odisha and reaches the Bay of Bengal.",
+      "The Gulf of Mannar lies between southeastern India and Sri Lanka."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Central Water Commission, Water Resources Assessment of India 2024 PDF p166 https://cwc.gov.in/sites/default/files/reportwaterresourcesassessmentofindia2024_1.pdf#page=166 Author factual/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-g09",
+    "chapterId": "ga-culture",
+    "topicId": "festivals",
+    "objective": "Recognize floral pookalam during Onam",
+    "difficulty": "easy",
+    "text": "During Onam, what does a pookalam traditionally consist of?",
+    "options": [
+      "A wooden boat model",
+      "A decorative arrangement of flowers",
+      "A woven bamboo basket",
+      "A painted clay lamp"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Boat races are associated with Onam celebrations, but a pookalam is not a boat model.\n\nB. Correct. A pookalam is a decorative floral pattern, commonly made on the ground during Onam.\n\nC. Incorrect. A basket can carry flowers but is not the floral design itself.\n\nD. Incorrect. Lamps may be used for festive decoration, but the term refers to the flower arrangement.",
+    "optionRationales": [
+      "Boat races are associated with Onam celebrations, but a pookalam is not a boat model.",
+      "A pookalam is a decorative floral pattern, commonly made on the ground during Onam.",
+      "A basket can carry flowers but is not the floral design itself.",
+      "Lamps may be used for festive decoration, but the term refers to the flower arrangement."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Ministry of Tourism Incredible India, Onam Sadya https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/blogs/2020/onam-sadya.html Author factual/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-g10",
+    "chapterId": "ga-static",
+    "topicId": "international-organisations",
+    "objective": "Identify UNESCO headquarters city",
+    "difficulty": "easy",
+    "text": "Where is UNESCO headquartered?",
+    "options": [
+      "Geneva",
+      "Rome",
+      "Paris",
+      "Vienna"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Geneva hosts many international organizations, including WHO, but not UNESCO headquarters.\n\nB. Incorrect. Rome hosts FAO headquarters.\n\nC. Correct. UNESCO has its headquarters in Paris, France.\n\nD. Incorrect. Vienna hosts the IAEA headquarters.",
+    "optionRationales": [
+      "Geneva hosts many international organizations, including WHO, but not UNESCO headquarters.",
+      "Rome hosts FAO headquarters.",
+      "UNESCO has its headquarters in Paris, France.",
+      "Vienna hosts the IAEA headquarters."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. UNESCO official FAQ and contact https://www.unesco.org/en/faq Author factual/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-g11",
+    "chapterId": "ga-history",
+    "topicId": "mughal-administration",
+    "objective": "Infer imperial influence from coins bearing Nur Jahan's name",
+    "difficulty": "medium",
+    "text": "An inscription on a Mughal silver coin issued during Jahangir's reign bears an empress's name and title. Which empress is especially associated with this evidence of authority?",
+    "options": [
+      "Jahanara Begum",
+      "Mumtaz Mahal",
+      "Nur Jahan",
+      "Razia Sultan"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Jahanara was a daughter of Shah Jahan, associated with the next reign.\n\nB. Incorrect. Mumtaz Mahal was Shah Jahan's wife, not the empress identified on these Jahangir-era coins.\n\nC. Correct. Coins bearing Nur Jahan's title illustrate her unusual political influence during Jahangir's reign.\n\nD. Incorrect. Razia ruled the Delhi Sultanate centuries before the Mughals.",
+    "optionRationales": [
+      "Jahanara was a daughter of Shah Jahan, associated with the next reign.",
+      "Mumtaz Mahal was Shah Jahan's wife, not the empress identified on these Jahangir-era coins.",
+      "Coins bearing Nur Jahan's title illustrate her unusual political influence during Jahangir's reign.",
+      "Razia ruled the Delhi Sultanate centuries before the Mughals."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NCERT Our Pasts II, chapter Mughal Empire PDF p6 https://ncert.nic.in/textbook/pdf/gess104.pdf#page=6 Author factual/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-g12",
+    "chapterId": "ga-history",
+    "topicId": "harappan-civilisation",
+    "objective": "Infer use of Harappan clay sealings in exchange",
+    "difficulty": "medium",
+    "text": "Archaeologists discover a Harappan clay sealing with impressions suggesting that it once covered a tied package. Which use best explains such a sealing?",
+    "options": [
+      "Measuring grain weight directly",
+      "Making iron tools by hammering",
+      "Calculating the depth of a well",
+      "Identifying a sender and indicating whether a package was opened"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Harappan traders used weights to measure goods; a sealing is not a weighing device.\n\nB. Incorrect. Clay sealings are not tools for shaping iron.\n\nC. Incorrect. A sealing attached to a package is unrelated to measuring wells.\n\nD. Correct. A seal impression on clay attached to a package can identify its sender. An intact seal also indicates the package has not been opened without disturbing it.",
+    "optionRationales": [
+      "Harappan traders used weights to measure goods; a sealing is not a weighing device.",
+      "Clay sealings are not tools for shaping iron.",
+      "A sealing attached to a package is unrelated to measuring wells.",
+      "A seal impression on clay attached to a package can identify its sender. An intact seal also indicates the package has not been opened without disturbing it."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NCERT Themes in Indian History I PDF p15, seals and sealings https://ncert.nic.in/textbook/pdf/lehs101.pdf#page=15 Author factual/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-g13",
+    "chapterId": "ga-polity",
+    "topicId": "fundamental-duties",
+    "objective": "Identify scientific temper as constitutional duty",
+    "difficulty": "medium",
+    "text": "Which action most directly reflects the Fundamental Duty under Article 51A(h)?",
+    "options": [
+      "Giving up one's legal right to equality",
+      "Examining a claim through evidence and developing a spirit of inquiry",
+      "Paying a tax twice to demonstrate patriotism",
+      "Avoiding every discussion of scientific discoveries"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Fundamental Duties do not require surrender of equality rights.\n\nB. Correct. Article 51A(h) calls for scientific temper, humanism and the spirit of inquiry and reform. Testing claims with evidence reflects that aim.\n\nC. Incorrect. Tax obligations depend on law; paying twice is not required by this provision.\n\nD. Incorrect. Avoiding scientific inquiry is the opposite of developing scientific temper.",
+    "optionRationales": [
+      "Fundamental Duties do not require surrender of equality rights.",
+      "Article 51A(h) calls for scientific temper, humanism and the spirit of inquiry and reform. Testing claims with evidence reflects that aim.",
+      "Tax obligations depend on law; paying twice is not required by this provision.",
+      "Avoiding scientific inquiry is the opposite of developing scientific temper."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Constitution of India Art51A(h) https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf#page=107 Author factual/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-g14",
+    "chapterId": "ga-polity",
+    "topicId": "parliamentary-procedure",
+    "objective": "Apply Article 94 resignation addressee",
+    "difficulty": "medium",
+    "text": "Under Article 94(b), to whom must the Speaker of the Lok Sabha address a written resignation from the office of Speaker?",
+    "options": [
+      "President of India",
+      "Deputy Speaker",
+      "Prime Minister",
+      "Chairman of Rajya Sabha"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The President is not the constitutional addressee for this resignation.\n\nB. Correct. Article 94(b) specifies that the Speaker addresses a resignation to the Deputy Speaker.\n\nC. Incorrect. The Prime Minister leads the executive but does not receive the Speaker's resignation under this article.\n\nD. Incorrect. The Chairman of the Rajya Sabha presides over the other House.",
+    "optionRationales": [
+      "The President is not the constitutional addressee for this resignation.",
+      "Article 94(b) specifies that the Speaker addresses a resignation to the Deputy Speaker.",
+      "The Prime Minister leads the executive but does not receive the Speaker's resignation under this article.",
+      "The Chairman of the Rajya Sabha presides over the other House."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Constitution of India Art94(b) https://www.legislative.gov.in/static/uploads/2025/08/7af1daa22d65f9d04c00ae9b9aa5a799.pdf#page=130 Author factual/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-g15",
+    "chapterId": "ga-economy",
+    "topicId": "demand",
+    "objective": "Classify inferior good from income-driven demand decrease",
+    "difficulty": "medium",
+    "text": "A family's income rises. At unchanged prices and other conditions, its demand for a particular good falls. How is this good classified?",
+    "options": [
+      "Inferior good",
+      "Normal good",
+      "Complementary good",
+      "Public good"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. An inferior good is one for which demand decreases when consumer income increases, all other conditions held constant.\n\nB. Incorrect. For a normal good, demand increases with income, not decreases.\n\nC. Incorrect. Complementarity describes how the demand for one good responds to the price of another good.\n\nD. Incorrect. Public goods are defined by non-rivalry and non-excludability, not by this income response.",
+    "optionRationales": [
+      "An inferior good is one for which demand decreases when consumer income increases, all other conditions held constant.",
+      "For a normal good, demand increases with income, not decreases.",
+      "Complementarity describes how the demand for one good responds to the price of another good.",
+      "Public goods are defined by non-rivalry and non-excludability, not by this income response."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. OpenStax Principles of Economics 3e §3.2 https://openstax.org/books/principles-economics-3e/pages/3-2-shifts-in-demand-and-supply-for-goods-and-services Author factual/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-g16",
+    "chapterId": "ga-science",
+    "topicId": "chemical-reactions",
+    "objective": "Identify gas formed when zinc reacts with dilute hydrochloric acid",
+    "difficulty": "medium",
+    "text": "When zinc reacts with dilute hydrochloric acid, which gas is formed along with zinc chloride?",
+    "options": [
+      "Hydrogen",
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Zinc displaces hydrogen from the acid. The balanced equation is Zn + 2HCl → ZnCl₂ + H₂. The gas is hydrogen.\n\nB. Incorrect. Oxygen does not appear as a product of this displacement reaction.\n\nC. Incorrect. Carbon dioxide commonly forms when an acid reacts with a carbonate, but zinc is not a carbonate.\n\nD. Incorrect. Nitrogen is not a constituent of zinc or hydrochloric acid, so it cannot be the gas from this reaction.",
+    "optionRationales": [
+      "Zinc displaces hydrogen from the acid. The balanced equation is Zn + 2HCl → ZnCl₂ + H₂. The gas is hydrogen.",
+      "Oxygen does not appear as a product of this displacement reaction.",
+      "Carbon dioxide commonly forms when an acid reacts with a carbonate, but zinc is not a carbonate.",
+      "Nitrogen is not a constituent of zinc or hydrochloric acid, so it cannot be the gas from this reaction."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. OpenStax Chemistry 2e §18.5 https://openstax.org/books/chemistry-2e/pages/18-5-occurrence-preparation-and-compounds-of-hydrogen Author factual/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-g17",
+    "chapterId": "ga-science",
+    "topicId": "physics-optics",
+    "objective": "Explain blue sky using wavelength-dependent scattering",
+    "difficulty": "medium",
+    "text": "On a clear day, why does the sky appear predominantly blue when viewed away from the Sun?",
+    "options": [
+      "Air molecules scatter shorter visible wavelengths more strongly",
+      "Air produces blue light by burning oxygen",
+      "Clouds absorb every color except blue",
+      "The ocean reflects blue light onto the entire atmosphere"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Molecules in the atmosphere scatter shorter visible wavelengths more strongly than longer ones. Scattered blue light makes the clear sky look blue.\n\nB. Incorrect. Ordinary daytime sky is not caused by oxygen burning.\n\nC. Incorrect. The blue sky is observed even without clouds.\n\nD. Incorrect. The sea is not needed to explain the sky's color, which is visible over inland areas too.",
+    "optionRationales": [
+      "Molecules in the atmosphere scatter shorter visible wavelengths more strongly than longer ones. Scattered blue light makes the clear sky look blue.",
+      "Ordinary daytime sky is not caused by oxygen burning.",
+      "The blue sky is observed even without clouds.",
+      "The sea is not needed to explain the sky's color, which is visible over inland areas too."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NASA Space Place, Why Is the Sky Blue? https://spaceplace.nasa.gov/blue-sky/en/ Author factual/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-g18",
+    "chapterId": "ga-geography",
+    "topicId": "indian-soils",
+    "objective": "Recognize sheet erosion from broad uniform removal",
+    "difficulty": "medium",
+    "text": "After rain, a broad slope has lost a relatively thin layer of topsoil over a large area without deep channels. What type of water erosion best fits?",
+    "options": [
+      "Gully erosion",
+      "Riverbank erosion",
+      "Glacial erosion",
+      "Sheet erosion"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Gully erosion produces pronounced channels or trenches.\n\nB. Incorrect. Riverbank erosion occurs along the side of a river channel.\n\nC. Incorrect. Glacial erosion is caused by moving ice, not ordinary rainfall runoff.\n\nD. Correct. Sheet erosion removes a thin, relatively uniform layer from an exposed surface through rainfall and runoff.",
+    "optionRationales": [
+      "Gully erosion produces pronounced channels or trenches.",
+      "Riverbank erosion occurs along the side of a river channel.",
+      "Glacial erosion is caused by moving ice, not ordinary rainfall runoff.",
+      "Sheet erosion removes a thin, relatively uniform layer from an exposed surface through rainfall and runoff."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. FAO, soil erosion descriptions https://www.fao.org/4/R4082E/r4082e03.htm Author factual/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-g19",
+    "chapterId": "ga-culture",
+    "topicId": "folk-dance",
+    "objective": "Identify state associated with Dollu Kunitha drum dance",
+    "difficulty": "medium",
+    "text": "Dollu Kunitha, a vigorous traditional dance centered on drumming, is especially associated with which Indian state?",
+    "options": [
+      "Punjab",
+      "Assam",
+      "Odisha",
+      "Karnataka"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Punjab is associated with forms such as Bhangra.\n\nB. Incorrect. Assam is associated with forms such as Bihu.\n\nC. Incorrect. Odisha has its own dance traditions, including Odissi.\n\nD. Correct. Dollu Kunitha is a traditional Karnataka drum dance featuring rhythmic group performance.",
+    "optionRationales": [
+      "Punjab is associated with forms such as Bhangra.",
+      "Assam is associated with forms such as Bihu.",
+      "Odisha has its own dance traditions, including Odissi.",
+      "Dollu Kunitha is a traditional Karnataka drum dance featuring rhythmic group performance."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Karnataka Tourism official Dollu Kunitha https://karnatakatourism.org/en/experiences/dollu-kunitha/ Author factual/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-g20",
+    "chapterId": "ga-economy",
+    "topicId": "market-structure",
+    "objective": "Identify monopolistic competition from many differentiated sellers",
+    "difficulty": "medium",
+    "text": "In a town, numerous independent cafés sell similar drinks, but each differentiates itself through taste, brand, atmosphere or service. Which market structure best fits?",
+    "options": [
+      "Monopolistic competition",
+      "Pure monopoly",
+      "Perfect competition with homogeneous goods",
+      "Oligopoly with only a few dominant firms"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Monopolistic competition combines many sellers and differentiated products that are close substitutes.\n\nB. Incorrect. A pure monopoly has a single seller in the relevant market.\n\nC. Incorrect. Perfect competition assumes homogeneous products, unlike the differentiated cafés.\n\nD. Incorrect. Oligopoly features a small number of dominant sellers, unlike the numerous independent cafés described.",
+    "optionRationales": [
+      "Monopolistic competition combines many sellers and differentiated products that are close substitutes.",
+      "A pure monopoly has a single seller in the relevant market.",
+      "Perfect competition assumes homogeneous products, unlike the differentiated cafés.",
+      "Oligopoly features a small number of dominant sellers, unlike the numerous independent cafés described."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. OpenStax Principles of Economics 3e §10.1 https://openstax.org/books/principles-economics-3e/pages/10-1-monopolistic-competition Author factual/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-g21",
+    "chapterId": "ga-polity",
+    "topicId": "parliamentary-procedure",
+    "objective": "Apply Article 105(2) scope to committee speech and outside speech",
+    "difficulty": "difficult",
+    "text": "Consider two situations: (I) A civil proceeding is brought solely for words spoken by an MP in a parliamentary committee. (II) A civil proceeding is brought solely for words spoken by an MP at an unrelated private meeting outside Parliament. Which is expressly covered by the speech immunity in Article 105(2)?",
+    "options": [
+      "II only",
+      "Both I and II",
+      "I only",
+      "Neither I nor II"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Situation II is outside Parliament and its committees; it is not expressly covered by this speech provision.\n\nB. Incorrect. The provision is not a blanket immunity for every public or private statement by an MP.\n\nC. Correct. Article 105(2) protects an MP against court proceedings for things said or votes given in Parliament or its committees. Situation I fits that wording. Situation II is outside its stated scope.\n\nD. Incorrect. Situation I explicitly falls within the constitutional protection.",
+    "optionRationales": [
+      "Situation II is outside Parliament and its committees; it is not expressly covered by this speech provision.",
+      "The provision is not a blanket immunity for every public or private statement by an MP.",
+      "Article 105(2) protects an MP against court proceedings for things said or votes given in Parliament or its committees. Situation I fits that wording. Situation II is outside its stated scope.",
+      "Situation I explicitly falls within the constitutional protection."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Constitution of India Art105(2) https://www.legislative.gov.in/static/uploads/2025/06/95ef5bab4aa514de71c71e5118b3b517.pdf#page=185 Author factual/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-g22",
+    "chapterId": "ga-economy",
+    "topicId": "price-indices",
+    "objective": "Calculate fixed basket price inflation using item quantities and two periods",
+    "difficulty": "difficult",
+    "text": "A simplified fixed basket contains 4 kg of rice, 3 litres of milk and 2 bus journeys. Their base-period unit prices are ₹40, ₹60 and ₹30. Current prices are ₹50, ₹66 and ₹30. What is the percentage increase in the total cost of this unchanged basket?",
+    "options": [
+      "10%",
+      "58%",
+      "114.5%",
+      "14.5%"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 10% is not obtained from the full weighted basket; each price must first be multiplied by its quantity.\n\nB. Incorrect. 58 is the increase in rupees, not the percentage. Divide by the base ₹400 and multiply by 100.\n\nC. Incorrect. 114.5 is the new index when the base index is 100. Subtract 100 to get the 14.5% increase.\n\nD. Correct. Base cost = 4×40 + 3×60 + 2×30 = 160+180+60 = ₹400. Current cost = 4×50 + 3×66 + 2×30 = 200+198+60 = ₹458. Increase = ₹58. Percentage increase = 58÷400×100 = 14.5%.",
+    "optionRationales": [
+      "10% is not obtained from the full weighted basket; each price must first be multiplied by its quantity.",
+      "58 is the increase in rupees, not the percentage. Divide by the base ₹400 and multiply by 100.",
+      "114.5 is the new index when the base index is 100. Subtract 100 to get the 14.5% increase.",
+      "Base cost = 4×40 + 3×60 + 2×30 = 160+180+60 = ₹400. Current cost = 4×50 + 3×66 + 2×30 = 200+198+60 = ₹458. Increase = ₹58. Percentage increase = 58÷400×100 = 14.5%."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. OpenStax Principles of Economics 3e §22.1–22.2 https://openstax.org/books/principles-economics-3e/pages/22-1-tracking-inflation Author factual/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-g23",
+    "chapterId": "ga-science",
+    "topicId": "physics-optics",
+    "objective": "Find converging lens focal length and image height from real object and image distances",
+    "difficulty": "difficult",
+    "text": "A 3 cm tall object is 30 cm in front of a thin converging lens. Its real image appears 60 cm beyond the lens. Use 1/f = 1/u + 1/v with positive distance magnitudes. Which result is correct?",
+    "options": [
+      "Focal length 20 cm; upright image 6 cm tall",
+      "Focal length 20 cm; inverted image 6 cm tall",
+      "Focal length 90 cm; inverted image 6 cm tall",
+      "Focal length 30 cm; inverted image 1.5 cm tall"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The focal length and height magnitude are correct, but the real image here is inverted, not upright.\n\nB. Correct. 1/f = 1/30 + 1/60 = (2+1)/60 = 1/20, so f = 20 cm. Image-height magnitude = (60/30)×3 = 6 cm. The real image of a real object through this single converging lens is inverted.\n\nC. Incorrect. Adding the distance magnitudes gives 90 cm, but the thin-lens equation adds their reciprocals.\n\nD. Incorrect. The object distance is not the focal length. The linear magnification magnitude is 60/30 = 2, not 1/2.",
+    "optionRationales": [
+      "The focal length and height magnitude are correct, but the real image here is inverted, not upright.",
+      "1/f = 1/30 + 1/60 = (2+1)/60 = 1/20, so f = 20 cm. Image-height magnitude = (60/30)×3 = 6 cm. The real image of a real object through this single converging lens is inverted.",
+      "Adding the distance magnitudes gives 90 cm, but the thin-lens equation adds their reciprocals.",
+      "The object distance is not the focal length. The linear magnification magnitude is 60/30 = 2, not 1/2."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. OpenStax College Physics 2e §25.6 https://openstax.org/books/college-physics-2e/pages/25-6-image-formation-by-lenses Author factual/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-g24",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-solutions",
+    "objective": "Calculate mass percent after mixing solutions and removing only solvent",
+    "difficulty": "difficult",
+    "text": "150 g of an 8% salt solution is mixed with 250 g of a 20% solution of the same salt. Then 40 g of water alone is removed. No salt is lost. What is the final mass percentage of salt, rounded to two decimal places?",
+    "options": [
+      "15.50%",
+      "14.00%",
+      "17.22%",
+      "20.00%"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 62÷400×100=15.50% is the concentration before the 40 g water is removed.\n\nB. Incorrect. 14% averages 8% and 20% without accounting for the different masses or water removal.\n\nC. Correct. The first portion contains 150×0.08 = 12 g salt and the second contains 250×0.20 = 50 g. Total salt = 62 g. Final solution mass = 150+250−40 = 360 g. Mass percent = 62÷360×100 = 17.22% (rounded).\n\nD. Incorrect. 20% is the concentration of the second solution alone, not the calculated final mixture.",
+    "optionRationales": [
+      "62÷400×100=15.50% is the concentration before the 40 g water is removed.",
+      "14% averages 8% and 20% without accounting for the different masses or water removal.",
+      "The first portion contains 150×0.08 = 12 g salt and the second contains 250×0.20 = 50 g. Total salt = 62 g. Final solution mass = 150+250−40 = 360 g. Mass percent = 62÷360×100 = 17.22% (rounded).",
+      "20% is the concentration of the second solution alone, not the calculated final mixture."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. OpenStax Chemistry §3.4 PDF p167 https://assets.openstax.org/oscms-prodcms/media/documents/Chemistry-LR.pdf#page=167 Author factual/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:chsl-t1-m06-g25",
+    "chapterId": "ga-science",
+    "topicId": "astronomy",
+    "objective": "Compare noon solar altitudes using two latitudes and declination",
+    "difficulty": "difficult",
+    "text": "At local solar noon, assume solar altitude = 90° − |latitude − solar declination|, with north positive and south negative. On a day with declination +20°, compare locations at 28° N and 12° S. How much higher is the Sun at the northern location?",
+    "options": [
+      "8°",
+      "32°",
+      "40°",
+      "24°"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 8° is the northern location's solar zenith angle, not the difference between altitudes.\n\nB. Incorrect. 32° is the southern location's solar zenith angle, not the difference between altitudes.\n\nC. Incorrect. 40° is the separation between latitudes 28° N and 12° S, not the requested altitude difference under this declination.\n\nD. Correct. At 28° N, the absolute difference is |28−20|=8°, so altitude is 90−8=82°. At 12° S, use −12: |−12−20|=32°, so altitude is 90−32=58°. Difference = 82−58=24°.",
+    "optionRationales": [
+      "8° is the northern location's solar zenith angle, not the difference between altitudes.",
+      "32° is the southern location's solar zenith angle, not the difference between altitudes.",
+      "40° is the separation between latitudes 28° N and 12° S, not the requested altitude difference under this declination.",
+      "At 28° N, the absolute difference is |28−20|=8°, so altitude is 90−8=82°. At 12° S, use −12: |−12−20|=32°, so altitude is 90−32=58°. Difference = 82−58=24°."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original exam-syllabus aligned mock-exclusive practice, not PYQ. SSC CHSL 2026 notice §13.10 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. NOAA General Solar Position Calculations PDF p1, general zenith equation at hour angle zero https://www.gml.noaa.gov/grad/solcalc/solareqns.PDF#page=1 Author factual/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-06"
+  }
+]
