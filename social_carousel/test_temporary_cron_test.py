@@ -5,17 +5,17 @@ from temporary_cron_test import *
 
 class TemporaryCronTest(unittest.TestCase):
     def setUp(self):
-        self.now=dt.datetime(2026,12,29,3,0,tzinfo=UTC)
-        self.arm="2026-12-29T02:40:00Z"
+        self.now=NATIVE_START+dt.timedelta(minutes=1)
+        self.arm=ARM_CREATED
         self.own={"login":OWNER_LOGIN,"id":OWNER_ID}
         self.issue={"number":ISSUE,"state":"open","locked":True,"user":self.own,"comments":1}
-        self.comments=[{"id":1234,"body":COMMAND,"created_at":self.arm,"updated_at":self.arm,"user":self.own,"author_association":"OWNER"}]
+        self.comments=[{"id":ARM_ID,"body":COMMAND,"created_at":self.arm,"updated_at":self.arm,"user":self.own,"author_association":"OWNER"}]
         self.payload={"schedule":CRON}
         self.env={"GITHUB_EVENT_NAME":"schedule","GITHUB_REF":"refs/heads/main","GITHUB_REPOSITORY":REPO,
                   "GITHUB_REPOSITORY_ID":REPO_ID,"GITHUB_REPOSITORY_OWNER_ID":str(OWNER_ID),"GITHUB_RUN_ATTEMPT":"1",
                   "GITHUB_RUN_ID":"123","GITHUB_SHA":"a"*40}
         self.run={"id":123,"event":"schedule","run_attempt":1,"head_sha":"a"*40,"head_branch":"main",
-                  "repository":{"id":int(REPO_ID)},"head_repository":{"id":int(REPO_ID)},"created_at":"2026-12-29T02:50:00Z"}
+                  "repository":{"id":int(REPO_ID)},"head_repository":{"id":int(REPO_ID)},"created_at":"2026-12-29T03:30:00Z"}
     def check(self,account="nursing"):
         self.env["GITHUB_WORKFLOW_REF"]=REPO+"/"+PATHS[account]+"@refs/heads/main"
         self.run["path"]=PATHS[account]
@@ -32,7 +32,7 @@ class TemporaryCronTest(unittest.TestCase):
         self.payload["schedule"]="30 0 * * *"
         with self.assertRaises(ValueError):self.check()
     def test_early_run_even_if_delayed(self):
-        self.run["created_at"]="2026-12-29T02:49:59Z"
+        self.run["created_at"]="2026-12-29T03:29:59Z"
         self.assertFalse(self.check())
     def test_end_and_year(self):
         for now in (END,END+dt.timedelta(days=365),START-dt.timedelta(seconds=1)):
@@ -52,6 +52,37 @@ class TemporaryCronTest(unittest.TestCase):
             before=self.run[key];self.run[key]=value
             with self.assertRaises(ValueError):self.check()
             self.run[key]=before
+    def backup(self,account):
+        stamp="2026-12-29T03:40:00Z"
+        self.now=BACKUP_START+dt.timedelta(minutes=1)
+        self.env["GITHUB_EVENT_NAME"]="issue_comment";self.run.update(event="issue_comment",created_at=stamp)
+        comment={"id":23456,"body":BACKUP_COMMANDS[account],"created_at":stamp,"updated_at":stamp,
+                 "user":self.own,"author_association":"OWNER"}
+        self.comments.append(comment);self.issue["comments"]=len(self.comments)
+        self.payload={"action":"created","sender":self.own,"comment":copy.deepcopy(comment),
+          "issue":copy.deepcopy(self.issue),"repository":{"full_name":REPO,"id":int(REPO_ID),"default_branch":"main","fork":False,"owner":self.own}}
+    def test_backup_same_exact_keys_and_separate_accounts(self):
+        for account in SLOTS:
+            with self.subTest(account=account):
+                self.setUp();self.backup(account);self.assertTrue(self.check(account))
+                self.assertEqual(SLOTS[account][0],f"2026-12-29-cron-test-{account}")
+                other=next(x for x in SLOTS if x!=account)
+                with self.assertRaises(ValueError):self.check(other)
+    def test_backup_early_expired_replay_owner(self):
+        self.backup("nursing")
+        stamp="2026-12-29T03:39:59Z"
+        for c in (self.comments[-1],self.payload["comment"]):c.update(created_at=stamp,updated_at=stamp)
+        self.assertFalse(self.check());self.setUp();self.backup("nursing")
+        self.now=BACKUP_START+dt.timedelta(seconds=601);self.assertFalse(self.check())
+        self.setUp();self.backup("nursing")
+        self.comments.append(copy.deepcopy(self.comments[-1]));self.issue["comments"]=len(self.comments)
+        with self.assertRaises(ValueError):self.check()
+        self.setUp();self.backup("nursing");self.payload["sender"]={"id":9}
+        with self.assertRaises(ValueError):self.check()
+        self.setUp();self.backup("nursing");self.payload["action"]="edited"
+        with self.assertRaises(ValueError):self.check()
+        self.setUp();self.backup("nursing");self.env["GITHUB_RUN_ATTEMPT"]="2"
+        with self.assertRaises(ValueError):self.check()
     def test_owner_issue_locked_and_nonpr(self):
         self.issue["locked"]=False
         with self.assertRaises(ValueError):self.check()
