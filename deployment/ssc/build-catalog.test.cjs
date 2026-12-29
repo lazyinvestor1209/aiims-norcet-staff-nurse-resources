@@ -15,6 +15,7 @@ if(data.questionCount===580){assert.equal(sha(raw),'e1942c938a1d16026aa49c5b5593
 if(data.questionCount===620){assert.equal(sha(raw),'dd02e6ae0ae32f781ed2d174117f9122a4e3fef14eaa39db2349ff1913e427ce');assert.deepEqual(S.catalogCounts(data),{total:620,practice:220,mock:400,chapters:19,practiceChapters:19,mocks:4});assert.equal(index.questionBatches.length,27);assert.equal(index.mockManifests.length,4);}
 if(data.questionCount===720){assert.equal(sha(raw),'ace1fac4c3e3c2fc2fb238bde9d54da9b2ee140b25601abec839c20664a7a565');assert.deepEqual(S.catalogCounts(data),{total:720,practice:220,mock:500,chapters:19,practiceChapters:19,mocks:5});assert.equal(index.questionBatches.length,31);assert.equal(index.mockManifests.length,5);}
 if(data.questionCount===940){assert.equal(sha(raw),'a4b8baa8624c4b0486b0ecc670d8714aaf040eee7993562cdfdaf588616c2e5c');assert.deepEqual(S.catalogCounts(data),{total:940,practice:240,mock:700,chapters:19,practiceChapters:19,mocks:7});assert.equal(index.questionBatches.length,40);assert.equal(index.mockManifests.length,7);}
+if(data.questionCount===1140){assert.equal(sha(raw),'81a58fc3fc646b311ff5e02acde6160c79e72bdfb635a391420535fbc5153d57');assert.deepEqual(S.catalogCounts(data),{total:1140,practice:240,mock:900,chapters:19,practiceChapters:19,mocks:9});assert.equal(index.questionBatches.length,48);assert.equal(index.mockManifests.length,9);}
 // Explicit explanation-only revision: keep the original practice identity, answer keys,
 // exam/source metadata and distractors pinned, without rewriting saved mock snapshots.
 const revisedArithmetic=JSON.parse(files['practice/arith-p02.json']);
@@ -115,6 +116,11 @@ if(data.questionCount===940){
  assert.equal(publicOpts.bytes(bundle.manifest),60026);
  assert.equal(sha(bundle.manifest),'2f5d08ec8a5c7617013e342a19e3a2dc489fa379bc42d2e7d7b5f9b84ff2059a');
  assert.equal(bundle.files.size,47);
+}
+if(data.questionCount===1140){
+ assert.equal(publicOpts.bytes(bundle.manifest),67143);
+ assert.equal(sha(bundle.manifest),'03c0c7cbff294e3a5e8463a7b6d3bb470143c8b4d70330a83f512c928904ffec');
+ assert.equal(bundle.files.size,55);
 }
 // Actual filesystem checks in an isolated temporary root: idempotence, stale cleanup,
 // immutable hash mismatch, and unrecognised/symlink output refusal.

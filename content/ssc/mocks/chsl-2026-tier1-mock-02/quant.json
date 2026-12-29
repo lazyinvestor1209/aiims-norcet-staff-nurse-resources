@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m02-q01",
+    "chapterId": "quant-number-system",
+    "topicId": "decimal-computation",
+    "objective": "Add two decimals with unequal decimal-place lengths by aligning place values",
+    "difficulty": "easy",
+    "text": "Find 6.08 + 0.945.",
+    "options": [
+      "6.1025",
+      "7.745",
+      "7.025",
+      "6.925"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This places the carried unit after the decimal instead of before it.",
+      "This treats 0.08 as 0.8, changing its value.",
+      "Write 6.08 as 6.080. Align decimal places: 0.080+0.945=1.025, so 6+1.025=7.025.",
+      "Adding 0.945 to 6.08 must give more than 7."
+    ],
+    "rationale": "A. Incorrect. This places the carried unit after the decimal instead of before it.\n\nB. Incorrect. This treats 0.08 as 0.8, changing its value.\n\nC. Correct. Write 6.08 as 6.080. Align decimal places: 0.080+0.945=1.025, so 6+1.025=7.025.\n\nD. Incorrect. Adding 0.945 to 6.08 must give more than 7.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; Independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-q02",
+    "chapterId": "quant-number-system",
+    "topicId": "fractions",
+    "objective": "Calculate a specified fractional part of a whole-number count",
+    "difficulty": "easy",
+    "text": "A basket contains 35 apples. Two sevenths are green. How many green apples are there?",
+    "options": [
+      "5",
+      "14",
+      "10",
+      "25"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This counts just one seventh.",
+      "This multiplies 7 by 2 rather than using the basket total.",
+      "One seventh of 35 is 35÷7=5 apples. Two sevenths are 2×5=10 apples.",
+      "This is the number of apples that are not green, 35−10."
+    ],
+    "rationale": "A. Incorrect. This counts just one seventh.\n\nB. Incorrect. This multiplies 7 by 2 rather than using the basket total.\n\nC. Correct. One seventh of 35 is 35÷7=5 apples. Two sevenths are 2×5=10 apples.\n\nD. Incorrect. This is the number of apples that are not green, 35−10.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; Independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-q03",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Find selling price from cost price and a stated profit on cost",
+    "difficulty": "easy",
+    "text": "A lamp costs ₹320. It is sold at a profit of 25% on cost. Find its selling price.",
+    "options": [
+      "₹240",
+      "₹400",
+      "₹345",
+      "₹80"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This subtracts the profit as though it were a loss.",
+      "Profit=320×25/100=80 rupees. Selling price=cost+profit=320+80=₹400.",
+      "This adds 25 rupees instead of 25 percent.",
+      "This is the profit alone, not the total selling price."
+    ],
+    "rationale": "A. Incorrect. This subtracts the profit as though it were a loss.\n\nB. Correct. Profit=320×25/100=80 rupees. Selling price=cost+profit=320+80=₹400.\n\nC. Incorrect. This adds 25 rupees instead of 25 percent.\n\nD. Incorrect. This is the profit alone, not the total selling price.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; Independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-q04",
+    "chapterId": "quant-geometry",
+    "topicId": "line-angles",
+    "objective": "Find a missing angle using the full rotation around a point",
+    "difficulty": "easy",
+    "text": "Three adjacent angles around a point are 110°, 125° and x°. Find x.",
+    "options": [
+      "55°",
+      "235°",
+      "125°",
+      "70°"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This subtracts 125° from a straight angle rather than using the full turn.",
+      "This is the sum of the two known angles.",
+      "A full turn is 360°. Add the known angles: 110+125=235°. The missing angle is 360−235=125°.",
+      "This is 180°−110°, which uses only one angle and a straight line."
+    ],
+    "rationale": "A. Incorrect. This subtracts 125° from a straight angle rather than using the full turn.\n\nB. Incorrect. This is the sum of the two known angles.\n\nC. Correct. A full turn is 360°. Add the known angles: 110+125=235°. The missing angle is 360−235=125°.\n\nD. Incorrect. This is 180°−110°, which uses only one angle and a straight line.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; Independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-q05",
+    "chapterId": "quant-mensuration",
+    "topicId": "quadrilaterals",
+    "objective": "Recover perimeter of a square from one side length",
+    "difficulty": "easy",
+    "text": "A square garden has side length 17 m. What length of fencing is needed around its boundary?",
+    "options": [
+      "34 m",
+      "68 m",
+      "289 m",
+      "51 m"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This counts just two sides.",
+      "A square has four equal sides. Perimeter=4×side=4×17=68 m.",
+      "17²=289 is the area in square metres, not fencing length.",
+      "This counts three of the four sides."
+    ],
+    "rationale": "A. Incorrect. This counts just two sides.\n\nB. Correct. A square has four equal sides. Perimeter=4×side=4×17=68 m.\n\nC. Incorrect. 17²=289 is the area in square metres, not fencing length.\n\nD. Incorrect. This counts three of the four sides.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; Independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-q06",
+    "chapterId": "quant-number-system",
+    "topicId": "decimal-computation",
+    "objective": "Divide a decimal by a whole number using exact place value",
+    "difficulty": "easy",
+    "text": "Calculate 7.56 ÷ 6.",
+    "options": [
+      "1.26",
+      "0.126",
+      "12.6",
+      "1.06"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "7.56 equals 756 hundredths. 756÷6=126 hundredths, which is 1.26. Check: 6×1.26=7.56.",
+      "This moves the decimal one place too far left; 6×0.126=0.756.",
+      "This moves it one place too far right; 6×12.6=75.6.",
+      "6×1.06=6.36, not 7.56."
+    ],
+    "rationale": "A. Correct. 7.56 equals 756 hundredths. 756÷6=126 hundredths, which is 1.26. Check: 6×1.26=7.56.\n\nB. Incorrect. This moves the decimal one place too far left; 6×0.126=0.756.\n\nC. Incorrect. This moves it one place too far right; 6×12.6=75.6.\n\nD. Incorrect. 6×1.06=6.36, not 7.56.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; Independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-q07",
+    "chapterId": "quant-trigonometry",
+    "topicId": "angle-measurement",
+    "objective": "Convert a positive degree angle directly into radians",
+    "difficulty": "easy",
+    "text": "Express 150° in radians.",
+    "options": [
+      "3π/5",
+      "π/6",
+      "5π/6",
+      "6π/5"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This is 108°, from 3×180/5.",
+      "This represents 30°, not 150°.",
+      "180°=π radians. Multiply 150 by π/180: 150π/180. Divide numerator and denominator by 30: 5π/6.",
+      "This represents 216°; the degree-to-radian factor was used incorrectly."
+    ],
+    "rationale": "A. Incorrect. This is 108°, from 3×180/5.\n\nB. Incorrect. This represents 30°, not 150°.\n\nC. Correct. 180°=π radians. Multiply 150 by π/180: 150π/180. Divide numerator and denominator by 30: 5π/6.\n\nD. Incorrect. This represents 216°; the degree-to-radian factor was used incorrectly.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; Independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-q08",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "frequency-polygons",
+    "objective": "Identify modal class midpoint from the highest frequency-polygon point",
+    "difficulty": "easy",
+    "text": "A frequency polygon has class midpoints 10,20,30,40 with frequencies 3,9,6,2. Which midpoint belongs to the modal class?",
+    "options": [
+      "9",
+      "20",
+      "30",
+      "40"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "9 is the frequency, not a class midpoint.",
+      "The modal class has the greatest frequency. Compare 3,9,6,2: 9 is largest and belongs to midpoint 20.",
+      "Its frequency is 6, lower than 9.",
+      "Its frequency is only 2."
+    ],
+    "rationale": "A. Incorrect. 9 is the frequency, not a class midpoint.\n\nB. Correct. The modal class has the greatest frequency. Compare 3,9,6,2: 9 is largest and belongs to midpoint 20.\n\nC. Incorrect. Its frequency is 6, lower than 9.\n\nD. Incorrect. Its frequency is only 2.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; Independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-q09",
+    "chapterId": "quant-algebra",
+    "topicId": "monomials",
+    "objective": "Combine like terms by adding their signed numerical coefficients",
+    "difficulty": "easy",
+    "text": "Simplify 7x−3x+2x.",
+    "options": [
+      "2x",
+      "6x",
+      "6x²",
+      "12x"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This does not apply the signs correctly.",
+      "All three terms have the same variable x. Combine coefficients: 7−3+2=6. Thus the expression is 6x.",
+      "Adding like terms does not change the exponent of x.",
+      "This treats subtraction as addition."
+    ],
+    "rationale": "A. Incorrect. This does not apply the signs correctly.\n\nB. Correct. All three terms have the same variable x. Combine coefficients: 7−3+2=6. Thus the expression is 6x.\n\nC. Incorrect. Adding like terms does not change the exponent of x.\n\nD. Incorrect. This treats subtraction as addition.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; Independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-q10",
+    "chapterId": "quant-number-system",
+    "topicId": "factors",
+    "objective": "Recognise a prime integer by checking possible prime divisors up to its square root",
+    "difficulty": "easy",
+    "text": "Which number is prime?",
+    "options": [
+      "29",
+      "21",
+      "27",
+      "35"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A prime has exactly two positive divisors. Since √29 lies between 5 and 6, test primes 2,3,5. None divides 29, so it is prime.",
+      "21=3×7.",
+      "27=3×9.",
+      "35=5×7."
+    ],
+    "rationale": "A. Correct. A prime has exactly two positive divisors. Since √29 lies between 5 and 6, test primes 2,3,5. None divides 29, so it is prime.\n\nB. Incorrect. 21=3×7.\n\nC. Incorrect. 27=3×9.\n\nD. Incorrect. 35=5×7.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; Independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "mixture-alligation",
+    "objective": "Calculate percentage of a solute after adding only pure solute with additive masses",
+    "difficulty": "medium",
+    "text": "A 500 g mixture contains 100 g sugar. Add 100 g pure sugar without removing anything. What percentage of the new mixture is sugar?",
+    "options": [
+      "40%",
+      "33⅓%",
+      "20%",
+      "16⅔%"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This divides new sugar by the old total of 500 g.",
+      "New sugar=100+100=200 g. New total mass=500+100=600 g. Percentage=200/600×100=1/3×100=33⅓%.",
+      "This is the initial concentration, 100/500.",
+      "This divides the original 100 g sugar by the new total and ignores the added sugar."
+    ],
+    "rationale": "A. Incorrect. This divides new sugar by the old total of 500 g.\n\nB. Correct. New sugar=100+100=200 g. New total mass=500+100=600 g. Percentage=200/600×100=1/3×100=33⅓%.\n\nC. Incorrect. This is the initial concentration, 100/500.\n\nD. Incorrect. This divides the original 100 g sugar by the new total and ignores the added sugar.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; Independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-q12",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Add simple-interest amounts when annual rates change but principal stays fixed",
+    "difficulty": "medium",
+    "text": "₹8,000 earns simple interest at 5% during year one and 7% during year two. Principal stays fixed. What is the total interest?",
+    "options": [
+      "₹988",
+      "₹560",
+      "₹480",
+      "₹960"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This incorrectly compounds the first year's interest: 8400×7/100=588.",
+      "This counts only the second year's interest.",
+      "This takes an average annual rate of 6% but applies it for only one year.",
+      "Simple interest for a year=P×r/100. First year=8000×5/100=400. Second year=8000×7/100=560. Total interest=400+560=₹960."
+    ],
+    "rationale": "A. Incorrect. This incorrectly compounds the first year's interest: 8400×7/100=588.\n\nB. Incorrect. This counts only the second year's interest.\n\nC. Incorrect. This takes an average annual rate of 6% but applies it for only one year.\n\nD. Correct. Simple interest for a year=P×r/100. First year=8000×5/100=400. Second year=8000×7/100=560. Total interest=400+560=₹960.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; Independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-q13",
+    "chapterId": "quant-algebra",
+    "topicId": "linear-graphs",
+    "objective": "Read an intermediate ordinate on a straight-line graph from its two axis intercepts",
+    "difficulty": "medium",
+    "text": "A straight-line graph passes through (0,8) and (4,0). What is its y-coordinate when x=3?",
+    "options": [
+      "6",
+      "3",
+      "0",
+      "2"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This is the magnitude of the decrease from y=8; subtract it from the intercept.",
+      "This repeats the x-coordinate instead of finding the y-coordinate.",
+      "The graph reaches y=0 only at x=4, not x=3.",
+      "For every increase of 4 in x, y decreases by 8, so the rate of change is (0−8)/(4−0)=−2. Start at y=8 when x=0. At x=3, change in y=−2×3=−6. Therefore y=8−6=2. Equivalently, the linear equation is y=8−2x."
+    ],
+    "rationale": "A. Incorrect. This is the magnitude of the decrease from y=8; subtract it from the intercept.\n\nB. Incorrect. This repeats the x-coordinate instead of finding the y-coordinate.\n\nC. Incorrect. The graph reaches y=0 only at x=4, not x=3.\n\nD. Correct. For every increase of 4 in x, y decreases by 8, so the rate of change is (0−8)/(4−0)=−2. Start at y=8 when x=0. At x=3, change in y=−2×3=−6. Therefore y=8−6=2. Equivalently, the linear equation is y=8−2x.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; Independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-q14",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Use inverse proportion when a fixed amount is shared equally among different group sizes",
+    "difficulty": "medium",
+    "text": "A stock of fuel lasts 12 days when 8 identical machines use it at equal constant rates. How many days will it last for 6 machines?",
+    "options": [
+      "16 days",
+      "9 days",
+      "14 days",
+      "18 days"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Fuel supply is fixed, so machine-days are constant. Total=8×12=96 machine-days. Divide by 6 machines: 96÷6=16 days.",
+      "This treats the number of machines and duration as directly proportional.",
+      "This adds the difference in machine count to days, but the units differ.",
+      "6×18=108 machine-days, more than the stock supports."
+    ],
+    "rationale": "A. Correct. Fuel supply is fixed, so machine-days are constant. Total=8×12=96 machine-days. Divide by 6 machines: 96÷6=16 days.\n\nB. Incorrect. This treats the number of machines and duration as directly proportional.\n\nC. Incorrect. This adds the difference in machine count to days, but the units differ.\n\nD. Incorrect. 6×18=108 machine-days, more than the stock supports.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; Independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-q15",
+    "chapterId": "quant-geometry",
+    "topicId": "parallel-lines",
+    "objective": "Use equality of alternate interior angles to determine one unknown angle expression",
+    "difficulty": "medium",
+    "text": "A transversal crosses two parallel lines. A pair of alternate interior angles measures (4x−12)° and (2x+30)°. Find x.",
+    "options": [
+      "9",
+      "27",
+      "21",
+      "42"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This uses the difference 30−12 rather than the sum needed after moving −12.",
+      "Substitution gives 96° and 84°, not equal angles.",
+      "Alternate interior angles are equal: 4x−12=2x+30. Subtract 2x: 2x−12=30. Add 12: 2x=42. Divide by 2: x=21.",
+      "This is 2x, not x."
+    ],
+    "rationale": "A. Incorrect. This uses the difference 30−12 rather than the sum needed after moving −12.\n\nB. Incorrect. Substitution gives 96° and 84°, not equal angles.\n\nC. Correct. Alternate interior angles are equal: 4x−12=2x+30. Subtract 2x: 2x−12=30. Add 12: 2x=42. Divide by 2: x=21.\n\nD. Incorrect. This is 2x, not x.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; Independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-q16",
+    "chapterId": "quant-mensuration",
+    "topicId": "circle-areas",
+    "objective": "Subtract inner circular area from outer circular area to find an annulus",
+    "difficulty": "medium",
+    "text": "A circular path surrounds a circular garden. Outer radius is 14 m and inner radius is 7 m. Find the area of the path using π=22/7.",
+    "options": [
+      "616 m²",
+      "154 m²",
+      "770 m²",
+      "462 m²"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This is the outer disk area, including the garden.",
+      "This is the inner garden area, π×49.",
+      "This adds the outer and inner disk areas 616+154 instead of subtracting.",
+      "Path area=π(R²−r²). Square radii: 14²=196, 7²=49. Difference=147. Multiply (22/7)×147=22×21=462 m²."
+    ],
+    "rationale": "A. Incorrect. This is the outer disk area, including the garden.\n\nB. Incorrect. This is the inner garden area, π×49.\n\nC. Incorrect. This adds the outer and inner disk areas 616+154 instead of subtracting.\n\nD. Correct. Path area=π(R²−r²). Square radii: 14²=196, 7²=49. Difference=147. Multiply (22/7)×147=22×21=462 m².",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; Independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-q17",
+    "chapterId": "quant-mensuration",
+    "topicId": "cones",
+    "objective": "Calculate right circular cone volume from base radius and perpendicular height",
+    "difficulty": "medium",
+    "text": "A right circular cone has radius 6 cm and vertical height 9 cm. Find its volume in terms of π.",
+    "options": [
+      "324π cm³",
+      "54π cm³",
+      "162π cm³",
+      "108π cm³"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This uses the cylinder formula πr²h instead of one third of it.",
+      "This gives half the actual cone volume.",
+      "This divides the cylinder volume by two, not three.",
+      "Volume=(1/3)πr²h. Substitute (1/3)×π×6²×9=(1/3)×π×36×9=108π cm³."
+    ],
+    "rationale": "A. Incorrect. This uses the cylinder formula πr²h instead of one third of it.\n\nB. Incorrect. This gives half the actual cone volume.\n\nC. Incorrect. This divides the cylinder volume by two, not three.\n\nD. Correct. Volume=(1/3)πr²h. Substitute (1/3)×π×6²×9=(1/3)×π×36×9=108π cm³.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; Independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-q18",
+    "chapterId": "quant-trigonometry",
+    "topicId": "heights-and-distances",
+    "objective": "Find height directly from an elevation angle and known horizontal run",
+    "difficulty": "medium",
+    "text": "A student stands 18 m horizontally from the base of a vertical pole on level ground. From ground level the angle of elevation to its top is 30°. Find the pole's height.",
+    "options": [
+      "18√3 m",
+      "6√3 m",
+      "9 m",
+      "18 m"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This uses tan60° instead of tan30°.",
+      "tan θ=opposite/adjacent=height/18. tan30°=1/√3, so height=18/√3. Rationalise: 18√3/3=6√3 m.",
+      "This multiplies by sin30°, but 18 m is horizontal distance, not hypotenuse.",
+      "This would be the height at 45°."
+    ],
+    "rationale": "A. Incorrect. This uses tan60° instead of tan30°.\n\nB. Correct. tan θ=opposite/adjacent=height/18. tan30°=1/√3, so height=18/√3. Rationalise: 18√3/3=6√3 m.\n\nC. Incorrect. This multiplies by sin30°, but 18 m is horizontal distance, not hypotenuse.\n\nD. Incorrect. This would be the height at 45°.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; Independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-q19",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "bar-diagrams",
+    "objective": "Find one category as a percentage of the sum of values in a bar chart",
+    "difficulty": "medium",
+    "text": "A bar chart shows 44 red, 36 blue and 40 green bags. What percentage of all bags are blue?",
+    "options": [
+      "36%",
+      "33⅓%",
+      "90%",
+      "30%"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This treats the blue count as a percentage without dividing by total.",
+      "This is the green percentage, 40/120×100.",
+      "This uses blue divided by green, 36/40, not the total.",
+      "Total=44+36+40=120 bags. Blue percentage=36/120×100=3/10×100=30%."
+    ],
+    "rationale": "A. Incorrect. This treats the blue count as a percentage without dividing by total.\n\nB. Incorrect. This is the green percentage, 40/120×100.\n\nC. Incorrect. This uses blue divided by green, 36/40, not the total.\n\nD. Correct. Total=44+36+40=120 bags. Blue percentage=36/120×100=3/10×100=30%.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; Independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-q20",
+    "chapterId": "quant-arithmetic",
+    "topicId": "averages",
+    "objective": "Recover the number of consecutive even terms from their first term and arithmetic mean",
+    "difficulty": "medium",
+    "text": "A list of consecutive even numbers begins at 12 and has an arithmetic mean of 26. How many numbers are in the list?",
+    "options": [
+      "15",
+      "14",
+      "28",
+      "40"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "For equally spaced numbers, mean=(first+last)/2 because terms pair to the same sum. Let last=L: 26=(12+L)/2. Multiply by 2: 52=12+L, so L=40. Consecutive even numbers differ by 2; number of terms=(40−12)/2+1=14+1=15.",
+      "This counts the 14 gaps, not the 15 numbers including both endpoints.",
+      "This is last minus first, ignoring the step size of two.",
+      "This is the last number, not the number of terms."
+    ],
+    "rationale": "A. Correct. For equally spaced numbers, mean=(first+last)/2 because terms pair to the same sum. Let last=L: 26=(12+L)/2. Multiply by 2: 52=12+L, so L=40. Consecutive even numbers differ by 2; number of terms=(40−12)/2+1=14+1=15.\n\nB. Incorrect. This counts the 14 gaps, not the 15 numbers including both endpoints.\n\nC. Incorrect. This is last minus first, ignoring the step size of two.\n\nD. Incorrect. This is the last number, not the number of terms.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; Independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-q21",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Compute complete overtaking time of two trains moving in the same direction using relative speed and both lengths",
+    "difficulty": "difficult",
+    "text": "A 120 m train travels at 72 km/h and overtakes a 180 m train travelling at 54 km/h in the same direction. How long elapses from the faster train's front reaching the slower train's rear until its rear clears the slower train's front?",
+    "options": [
+      "24 seconds",
+      "36 seconds",
+      "60 seconds",
+      "15 seconds"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This uses only the faster train length, 120/5.",
+      "This uses only the slower train length, 180/5.",
+      "Required relative distance=120+180=300 m. Relative speed=72−54=18 km/h. Convert using ×5/18: 18×5/18=5 m/s. Time=relative distance÷relative speed=300÷5=60 s.",
+      "This uses the faster train's ground speed 72×5/18=20 m/s instead of relative speed."
+    ],
+    "rationale": "A. Incorrect. This uses only the faster train length, 120/5.\n\nB. Incorrect. This uses only the slower train length, 180/5.\n\nC. Correct. Required relative distance=120+180=300 m. Relative speed=72−54=18 km/h. Convert using ×5/18: 18×5/18=5 m/s. Time=relative distance÷relative speed=300÷5=60 s.\n\nD. Incorrect. This uses the faster train's ground speed 72×5/18=20 m/s instead of relative speed.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; Independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-q22",
+    "chapterId": "quant-algebra",
+    "topicId": "algebraic-identities",
+    "objective": "Recover positive sum from a given difference and product via a square identity",
+    "difficulty": "difficult",
+    "text": "Real numbers x and y satisfy xy=24, x−y=2 and x+y>0. Find x+y.",
+    "options": [
+      "−10",
+      "√52",
+      "100",
+      "10"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This is the negative square root, excluded by x+y>0.",
+      "This adds 2xy rather than 4xy to the difference squared.",
+      "This is the square of the requested sum, not the sum.",
+      "Identity: (x+y)²=(x−y)²+4xy. Substitute 2²+4×24=4+96=100. Taking the positive square root as stated gives x+y=10. Check x=6,y=4 gives product24 and difference2."
+    ],
+    "rationale": "A. Incorrect. This is the negative square root, excluded by x+y>0.\n\nB. Incorrect. This adds 2xy rather than 4xy to the difference squared.\n\nC. Incorrect. This is the square of the requested sum, not the sum.\n\nD. Correct. Identity: (x+y)²=(x−y)²+4xy. Substitute 2²+4×24=4+96=100. Taking the positive square root as stated gives x+y=10. Check x=6,y=4 gives product24 and difference2.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; Independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-q23",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Reverse a discounted invoice with percentage tax and separate fixed non-taxable delivery fee",
+    "difficulty": "difficult",
+    "text": "A hypothetical shop offers 15% off the marked price of an item, then adds 18% tax on the discounted price. A separate untaxed delivery fee is ₹60. The invoice totals ₹2,066. Find the marked price.",
+    "options": [
+      "₹2,000",
+      "₹1,700",
+      "₹2,006",
+      "₹2,060"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "First remove delivery: 2066−60=2006. With tax, amount=118% of discounted price. Discounted price=2006×100/118=1700. This is 85% of marked price. Marked price=1700×100/85=₹2000. Check: discount=300; tax=1700×0.18=306; 1700+306+60=2066.",
+      "This is the discounted pre-tax amount, not the marked price.",
+      "This is the total item amount after tax and discount but before delivery.",
+      "This includes the separate delivery fee in the marked price."
+    ],
+    "rationale": "A. Correct. First remove delivery: 2066−60=2006. With tax, amount=118% of discounted price. Discounted price=2006×100/118=1700. This is 85% of marked price. Marked price=1700×100/85=₹2000. Check: discount=300; tax=1700×0.18=306; 1700+306+60=2066.\n\nB. Incorrect. This is the discounted pre-tax amount, not the marked price.\n\nC. Incorrect. This is the total item amount after tax and discount but before delivery.\n\nD. Incorrect. This includes the separate delivery fee in the marked price.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; Independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-q24",
+    "chapterId": "quant-mensuration",
+    "topicId": "triangle-areas",
+    "objective": "Calculate equilateral triangular area from its perimeter and then total unit-area cost",
+    "difficulty": "difficult",
+    "text": "An equilateral triangular field has perimeter 60 m. The cost of spreading seed is ₹8 per square metre. Find the total cost in exact surd form.",
+    "options": [
+      "₹400√3",
+      "₹1,600√3",
+      "₹800√3",
+      "₹480"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This is half the calculated cost.",
+      "This omits the 1/2 in the triangle-area formula.",
+      "Side=60÷3=20 m. Half base=10 m. Altitude²=20²−10²=400−100=300, so altitude=10√3 m. Area=1/2×20×10√3=100√3 m². Cost=8×100√3=₹800√3.",
+      "This multiplies perimeter by area-based rate, using metres instead of square metres."
+    ],
+    "rationale": "A. Incorrect. This is half the calculated cost.\n\nB. Incorrect. This omits the 1/2 in the triangle-area formula.\n\nC. Correct. Side=60÷3=20 m. Half base=10 m. Altitude²=20²−10²=400−100=300, so altitude=10√3 m. Area=1/2×20×10√3=100√3 m². Cost=8×100√3=₹800√3.\n\nD. Incorrect. This multiplies perimeter by area-based rate, using metres instead of square metres.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; Independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-q25",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Recover incomes from separate income and expense ratios with equal known savings",
+    "difficulty": "difficult",
+    "text": "The monthly incomes of A and B are in the ratio 5:4, while their monthly expenses are in the ratio 3:1. Each saves ₹7,000 per month. What is A's monthly income?",
+    "options": [
+      "₹10,000",
+      "₹8,000",
+      "₹7,000",
+      "₹12,000"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Let incomes be 5x and 4x, expenses 3y and y. Equal savings give 5x−3y=7000 and 4x−y=7000. Subtract: x−2y=0, so x=2y. Substitute 4(2y)−y=7000: 7y=7000, y=1000, x=2000. A income=5×2000=₹10,000. Check expenses A=3000, B=1000, B income8000; both save7000.",
+      "This is B's income, 4x.",
+      "This is the monthly saving, not income.",
+      "If A earned 12000, the ratio forces B income9600; expenses to save7000 would be 5000 and2600, not 3:1."
+    ],
+    "rationale": "A. Correct. Let incomes be 5x and 4x, expenses 3y and y. Equal savings give 5x−3y=7000 and 4x−y=7000. Subtract: x−2y=0, so x=2y. Substitute 4(2y)−y=7000: 7y=7000, y=1000, x=2000. A income=5×2000=₹10,000. Check expenses A=3000, B=1000, B income8000; both save7000.\n\nB. Incorrect. This is B's income, 4x.\n\nC. Incorrect. This is the monthly saving, not income.\n\nD. Incorrect. If A earned 12000, the ratio forces B income9600; expenses to save7000 would be 5000 and2600, not 3:1.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Original author-verified scenario; Independent peer review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  }
+]
