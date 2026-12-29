@@ -1,0 +1,966 @@
+{
+  "schema": 1,
+  "exam": "ssc",
+  "publicationStatus": "evidence-only-not-active",
+  "questionCount": 25,
+  "chapters": [
+    {
+      "id": "ga-history",
+      "name": "History",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "ancient-inscriptions",
+          "name": "Ancient Inscriptions"
+        },
+        {
+          "id": "intellectual-institutions",
+          "name": "Intellectual Institutions"
+        },
+        {
+          "id": "colonial-education",
+          "name": "Colonial Education"
+        }
+      ]
+    },
+    {
+      "id": "ga-polity",
+      "name": "Indian Polity",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "official-language",
+          "name": "Official Language"
+        },
+        {
+          "id": "constitutional-offices",
+          "name": "Constitutional Offices"
+        },
+        {
+          "id": "emergency-provisions",
+          "name": "Emergency Provisions"
+        }
+      ]
+    },
+    {
+      "id": "ga-economy",
+      "name": "Economy",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "price-indices",
+          "name": "Price Indices"
+        },
+        {
+          "id": "consumption-saving",
+          "name": "Consumption Saving"
+        },
+        {
+          "id": "international-trade",
+          "name": "International Trade"
+        }
+      ]
+    },
+    {
+      "id": "ga-science",
+      "name": "General Science and Research",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "chemical-elements",
+          "name": "Chemical Elements"
+        },
+        {
+          "id": "human-respiration",
+          "name": "Human Respiration"
+        },
+        {
+          "id": "work-energy",
+          "name": "Work Energy"
+        },
+        {
+          "id": "human-digestion",
+          "name": "Human Digestion"
+        },
+        {
+          "id": "mixture-separation",
+          "name": "Mixture Separation"
+        },
+        {
+          "id": "thermal-physics",
+          "name": "Thermal Physics"
+        },
+        {
+          "id": "electricity-transformers",
+          "name": "Electricity Transformers"
+        },
+        {
+          "id": "atomic-structure",
+          "name": "Atomic Structure"
+        }
+      ]
+    },
+    {
+      "id": "ga-neighbours",
+      "name": "India and Neighbouring Countries",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "neighbouring-heritage",
+          "name": "Neighbouring Heritage"
+        },
+        {
+          "id": "regional-organisations",
+          "name": "Regional Organisations"
+        }
+      ]
+    },
+    {
+      "id": "ga-static",
+      "name": "Static General Awareness",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "national-observances",
+          "name": "National Observances"
+        }
+      ]
+    },
+    {
+      "id": "ga-geography",
+      "name": "Geography",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "indian-rivers",
+          "name": "Indian Rivers"
+        },
+        {
+          "id": "desert-landforms",
+          "name": "Desert Landforms"
+        },
+        {
+          "id": "fluvial-landforms",
+          "name": "Fluvial Landforms"
+        }
+      ]
+    },
+    {
+      "id": "ga-culture",
+      "name": "Art and Culture",
+      "subject": "general-awareness",
+      "topics": [
+        {
+          "id": "traditional-painting",
+          "name": "Traditional Painting"
+        },
+        {
+          "id": "classical-music",
+          "name": "Classical Music"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ssc:cgl-t1-m05-g01",
+      "chapterId": "ga-history",
+      "topicId": "ancient-inscriptions",
+      "objective": "Identify ruler praised in Ravikirti's Aihole inscription",
+      "difficulty": "easy",
+      "text": "The Aihole inscription composed by Ravikirti principally praises which ruler?",
+      "options": [
+        "Chandragupta Maurya",
+        "Harshavardhana",
+        "Pulakeshin II",
+        "Kanishka"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Chandragupta Maurya belonged to an earlier period of Indian history, long before this seventh-century inscription.",
+        "Harshavardhana was a contemporary ruler mentioned in the historical context, but the inscription is principally a praise of the Chalukya ruler.",
+        "The Aihole inscription composed by Ravikirti at the Meguti temple praises Chalukya ruler Pulakeshin II.",
+        "Kanishka belonged to the earlier Kushan dynasty, not the Chalukya dynasty."
+      ],
+      "rationale": "A. Incorrect. Chandragupta Maurya belonged to an earlier period of Indian history, long before this seventh-century inscription.\n\nB. Incorrect. Harshavardhana was a contemporary ruler mentioned in the historical context, but the inscription is principally a praise of the Chalukya ruler.\n\nC. Correct. The Aihole inscription composed by Ravikirti at the Meguti temple praises Chalukya ruler Pulakeshin II.\n\nD. Incorrect. Kanishka belonged to the earlier Kushan dynasty, not the Chalukya dynasty.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://mcrhrdi.gov.in/ITPJA2021/pdf/Telangana%20-%20Land%20%26%20People-FINAL%20Book.pdf#page=165. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-g02",
+      "chapterId": "ga-culture",
+      "topicId": "traditional-painting",
+      "objective": "Recognise Thanjavur devotional painting by gold foil over raised work",
+      "difficulty": "easy",
+      "text": "Which Indian painting tradition is known for rich devotional images decorated with gold foil over raised gesso work?",
+      "options": [
+        "Thanjavur painting",
+        "Warli painting",
+        "Phad painting",
+        "Gond painting"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Thanjavur paintings are known for gold foil embellishment over raised gesso work and often depict devotional figures.",
+        "Warli painting is known for simplified geometric figures and scenes, rather than this type of gilded devotional panel.",
+        "Phad is associated with narrative painted scrolls, not the characteristic gold foil and gesso technique described.",
+        "Gond painting uses distinctive patterned motifs, not the particular gilded relief technique named here."
+      ],
+      "rationale": "A. Correct. Thanjavur paintings are known for gold foil embellishment over raised gesso work and often depict devotional figures.\n\nB. Incorrect. Warli painting is known for simplified geometric figures and scenes, rather than this type of gilded devotional panel.\n\nC. Incorrect. Phad is associated with narrative painted scrolls, not the characteristic gold foil and gesso technique described.\n\nD. Incorrect. Gond painting uses distinctive patterned motifs, not the particular gilded relief technique named here.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://nationalmuseumindia.gov.in/en/thanjavur-paintings ; https://cse.ap.gov.in/loadsupdocumentuploadbyid?req_doc_id=2026-2027T08160032609191557303M4VZ#page=164. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-g03",
+      "chapterId": "ga-polity",
+      "topicId": "official-language",
+      "objective": "Identify script for Union official Hindi under Article 343",
+      "difficulty": "easy",
+      "text": "Under Article 343(1), Hindi as the official language of the Union is written in which script?",
+      "options": [
+        "Gurmukhi",
+        "Roman",
+        "Bengali",
+        "Devanagari"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "Gurmukhi is used for Punjabi, but Article 343 does not specify it for Hindi.",
+        "Roman is not the script named for Hindi in this constitutional provision.",
+        "The Bengali script is not the script stated in Article 343(1).",
+        "Article 343(1) identifies Hindi in the Devanagari script as the Union's official language. This does not mean India's other languages are not recognised."
+      ],
+      "rationale": "A. Incorrect. Gurmukhi is used for Punjabi, but Article 343 does not specify it for Hindi.\n\nB. Incorrect. Roman is not the script named for Hindi in this constitutional provision.\n\nC. Incorrect. The Bengali script is not the script stated in Article 343(1).\n\nD. Correct. Article 343(1) identifies Hindi in the Devanagari script as the Union's official language. This does not mean India's other languages are not recognised.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=234. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-g04",
+      "chapterId": "ga-static",
+      "topicId": "national-observances",
+      "objective": "Identify National Youth Day date in India",
+      "difficulty": "easy",
+      "text": "On which date is National Youth Day observed in India, marking Swami Vivekananda's birth anniversary?",
+      "options": [
+        "5 September",
+        "12 January",
+        "26 November",
+        "21 June"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "5 September is observed as Teachers' Day in India.",
+        "National Youth Day is observed on 12 January to mark Swami Vivekananda's birth anniversary.",
+        "26 November is observed as Constitution Day in India.",
+        "21 June is International Yoga Day, not National Youth Day."
+      ],
+      "rationale": "A. Incorrect. 5 September is observed as Teachers' Day in India.\n\nB. Correct. National Youth Day is observed on 12 January to mark Swami Vivekananda's birth anniversary.\n\nC. Incorrect. 26 November is observed as Constitution Day in India.\n\nD. Incorrect. 21 June is International Yoga Day, not National Youth Day.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://yas.nic.in/sites/default/files/CDN%20Annual%20report%208.1.2026_compressed-1-1-compressed.pdf#page=39. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-g05",
+      "chapterId": "ga-geography",
+      "topicId": "indian-rivers",
+      "objective": "Identify Narmada river outfall",
+      "difficulty": "easy",
+      "text": "Into which coastal water body does the Narmada River drain near Bharuch?",
+      "options": [
+        "Gulf of Mannar",
+        "Bay of Bengal",
+        "Gulf of Khambhat",
+        "Palk Bay"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "The Gulf of Mannar lies off the southeastern coast, far from the Narmada mouth.",
+        "The Narmada flows westwards, rather than entering the Bay of Bengal on the eastern side of India.",
+        "The river drains into the Arabian Sea through the Gulf of Khambhat near Bharuch in Gujarat.",
+        "Palk Bay lies between southeastern India and Sri Lanka, not at the Narmada's outfall."
+      ],
+      "rationale": "A. Incorrect. The Gulf of Mannar lies off the southeastern coast, far from the Narmada mouth.\n\nB. Incorrect. The Narmada flows westwards, rather than entering the Bay of Bengal on the eastern side of India.\n\nC. Correct. The river drains into the Arabian Sea through the Gulf of Khambhat near Bharuch in Gujarat.\n\nD. Incorrect. Palk Bay lies between southeastern India and Sri Lanka, not at the Narmada's outfall.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://cwc.gov.in/sites/default/files/volume-3.pdf#page=118 ; https://cwc.gov.in/sites/default/files/flood-appraisal-report-nbo-2024.pdf#page=17. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-g06",
+      "chapterId": "ga-science",
+      "topicId": "chemical-elements",
+      "objective": "Recognise tungsten chemical symbol",
+      "difficulty": "easy",
+      "text": "Which chemical symbol represents tungsten?",
+      "options": [
+        "T",
+        "W",
+        "Tu",
+        "Ts"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "T is not the accepted chemical symbol for tungsten.",
+        "Tungsten has the chemical symbol W, associated with the name wolfram.",
+        "Tu is not the accepted elemental symbol for tungsten.",
+        "Ts represents tennessine, not tungsten."
+      ],
+      "rationale": "A. Incorrect. T is not the accepted chemical symbol for tungsten.\n\nB. Correct. Tungsten has the chemical symbol W, associated with the name wolfram.\n\nC. Incorrect. Tu is not the accepted elemental symbol for tungsten.\n\nD. Incorrect. Ts represents tennessine, not tungsten.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://webbook.nist.gov/cgi/inchi/InChI%3D1S/W. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-g07",
+      "chapterId": "ga-geography",
+      "topicId": "desert-landforms",
+      "objective": "Recognise crescent-shaped barchan sand dunes",
+      "difficulty": "easy",
+      "text": "What is the geographical name for a crescent-shaped sand dune found in desert regions?",
+      "options": [
+        "Barchan",
+        "Oxbow lake",
+        "Moraine",
+        "Estuary"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Barchans are crescent-shaped dunes formed by wind moving sand.",
+        "An oxbow lake forms from a cut-off river bend and is not a dune.",
+        "A moraine is a deposit of material transported by a glacier.",
+        "An estuary is a river mouth where fresh and salt water mix, not a wind-formed dune."
+      ],
+      "rationale": "A. Correct. Barchans are crescent-shaped dunes formed by wind moving sand.\n\nB. Incorrect. An oxbow lake forms from a cut-off river bend and is not a dune.\n\nC. Incorrect. A moraine is a deposit of material transported by a glacier.\n\nD. Incorrect. An estuary is a river mouth where fresh and salt water mix, not a wind-formed dune.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://www.ncert.nic.in/textbook/pdf/iess102.pdf#page=7. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-g08",
+      "chapterId": "ga-economy",
+      "topicId": "price-indices",
+      "objective": "Identify consumer price index measure",
+      "difficulty": "easy",
+      "text": "Which indicator is designed to track changes in retail prices of goods and services purchased by households?",
+      "options": [
+        "Index of Industrial Production",
+        "Foreign exchange reserves",
+        "Gross capital formation",
+        "Consumer Price Index"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "The Index of Industrial Production tracks output rather than household retail prices.",
+        "Foreign exchange reserves are external financial assets, not a household price index.",
+        "Gross capital formation relates to investment in capital assets, not the prices households pay.",
+        "The Consumer Price Index tracks changes in selected retail prices of goods and services used by households."
+      ],
+      "rationale": "A. Incorrect. The Index of Industrial Production tracks output rather than household retail prices.\n\nB. Incorrect. Foreign exchange reserves are external financial assets, not a household price index.\n\nC. Incorrect. Gross capital formation relates to investment in capital assets, not the prices households pay.\n\nD. Correct. The Consumer Price Index tracks changes in selected retail prices of goods and services used by households.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://www.mospi.gov.in/uploads/latestreleasesfiles/1770893247472-Press%20Relase%20of%20CPI%20for%20Jan26.pdf#page=16. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-g09",
+      "chapterId": "ga-neighbours",
+      "topicId": "neighbouring-heritage",
+      "objective": "Locate Sagarmatha National Park in Nepal",
+      "difficulty": "easy",
+      "text": "Sagarmatha National Park, which contains the southern part of the Mount Everest landscape, is in which country?",
+      "options": [
+        "Bhutan",
+        "Myanmar",
+        "Nepal",
+        "Bangladesh"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Bhutan includes Himalayan mountain areas but not Sagarmatha National Park.",
+        "Myanmar has mountain ranges of its own, but Sagarmatha National Park is not there.",
+        "The national park lies in the Solu-Khumbu region of Nepal and includes the Everest landscape.",
+        "Bangladesh's landscape is chiefly lowland rather than the location of this high Himalayan park."
+      ],
+      "rationale": "A. Incorrect. Bhutan includes Himalayan mountain areas but not Sagarmatha National Park.\n\nB. Incorrect. Myanmar has mountain ranges of its own, but Sagarmatha National Park is not there.\n\nC. Correct. The national park lies in the Solu-Khumbu region of Nepal and includes the Everest landscape.\n\nD. Incorrect. Bangladesh's landscape is chiefly lowland rather than the location of this high Himalayan park.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://whc.unesco.org/en/list/120/. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-g10",
+      "chapterId": "ga-science",
+      "topicId": "human-respiration",
+      "objective": "Identify diaphragm movement during quiet inspiration",
+      "difficulty": "easy",
+      "text": "During normal quiet inhalation, what does the diaphragm do?",
+      "options": [
+        "Contracts and moves downward",
+        "Relaxes and moves upward",
+        "Stops moving while chest volume decreases",
+        "Contracts and moves upward"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Contraction flattens the diaphragm and moves it downward, increasing chest volume so air enters.",
+        "Relaxation and upward movement usually occur during quiet exhalation.",
+        "The chest expands during inhalation, not decreases, and the diaphragm actively contracts.",
+        "The diaphragm contracts downward during normal inhalation rather than upward."
+      ],
+      "rationale": "A. Correct. Contraction flattens the diaphragm and moves it downward, increasing chest volume so air enters.\n\nB. Incorrect. Relaxation and upward movement usually occur during quiet exhalation.\n\nC. Incorrect. The chest expands during inhalation, not decreases, and the diaphragm actively contracts.\n\nD. Incorrect. The diaphragm contracts downward during normal inhalation rather than upward.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://ncert.nic.in/textbook/pdf/iehp102.pdf#page=18. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-g11",
+      "chapterId": "ga-history",
+      "topicId": "intellectual-institutions",
+      "objective": "Identify founder of Asiatic Society in Calcutta in 1784",
+      "difficulty": "medium",
+      "text": "Which scholar founded the Asiatic Society in Calcutta in 1784 to promote systematic study of Asia?",
+      "options": [
+        "Max Müller",
+        "Sir William Jones",
+        "James Mill",
+        "Thomas Babington Macaulay"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Max Müller was a nineteenth-century scholar of languages and texts, not the founder of the society in 1784.",
+        "Sir William Jones founded the Asiatic Society on 15 January 1784 in Calcutta.",
+        "James Mill was a historian who wrote about British India, but he did not establish this society.",
+        "Thomas Babington Macaulay was active in the nineteenth century and was not the founder in 1784."
+      ],
+      "rationale": "A. Incorrect. Max Müller was a nineteenth-century scholar of languages and texts, not the founder of the society in 1784.\n\nB. Correct. Sir William Jones founded the Asiatic Society on 15 January 1784 in Calcutta.\n\nC. Incorrect. James Mill was a historian who wrote about British India, but he did not establish this society.\n\nD. Incorrect. Thomas Babington Macaulay was active in the nineteenth century and was not the founder in 1784.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://asiaticsocietykolkata.org/uploads/AS_RTI-23.pdf#page=1. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-g12",
+      "chapterId": "ga-history",
+      "topicId": "colonial-education",
+      "objective": "Identify Wood's Despatch recommendation for universities",
+      "difficulty": "medium",
+      "text": "Which educational document of 1854 recommended establishing universities in Calcutta, Bombay and Madras, leading toward the universities founded in 1857?",
+      "options": [
+        "The Hunter Commission report of 1882",
+        "The Indian Universities Act of 1904",
+        "The Charter Act of 1813",
+        "Wood's Despatch"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "The Hunter Commission report appeared later in 1882, after those universities were founded.",
+        "The Indian Universities Act of 1904 dealt with the university system much later than the foundational recommendation.",
+        "The Charter Act of 1813 provided for education spending but was not the 1854 document recommending those universities.",
+        "Wood's Despatch of 1854 proposed universities at Calcutta, Bombay and Madras; they were established in 1857."
+      ],
+      "rationale": "A. Incorrect. The Hunter Commission report appeared later in 1882, after those universities were founded.\n\nB. Incorrect. The Indian Universities Act of 1904 dealt with the university system much later than the foundational recommendation.\n\nC. Incorrect. The Charter Act of 1813 provided for education spending but was not the 1854 document recommending those universities.\n\nD. Correct. Wood's Despatch of 1854 proposed universities at Calcutta, Bombay and Madras; they were established in 1857.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=112183 ; https://www.ugc.gov.in/oldpdf/pub/report/7.pdf#page=55. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-g13",
+      "chapterId": "ga-polity",
+      "topicId": "constitutional-offices",
+      "objective": "Apply CAG constitutional removal protection",
+      "difficulty": "medium",
+      "text": "Which constitutional office-holder can be removed from office only in the same manner and on the same grounds as a Supreme Court judge, under Article 148(1)?",
+      "options": [
+        "Comptroller and Auditor-General",
+        "Attorney-General",
+        "Union Finance Minister",
+        "Governor of a State"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Article 148(1) protects the Comptroller and Auditor-General by giving the office this specified removal safeguard.",
+        "The Attorney-General holds office during the President's pleasure under Article 76, rather than under Article 148.",
+        "A Union minister is governed by the constitutional provisions for the Council of Ministers, not the CAG's protection.",
+        "A Governor holds office during the President's pleasure under Article 156; Article 148 concerns the CAG."
+      ],
+      "rationale": "A. Correct. Article 148(1) protects the Comptroller and Auditor-General by giving the office this specified removal safeguard.\n\nB. Incorrect. The Attorney-General holds office during the President's pleasure under Article 76, rather than under Article 148.\n\nC. Incorrect. A Union minister is governed by the constitutional provisions for the Council of Ministers, not the CAG's protection.\n\nD. Incorrect. A Governor holds office during the President's pleasure under Article 156; Article 148 concerns the CAG.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=99. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-g14",
+      "chapterId": "ga-economy",
+      "topicId": "consumption-saving",
+      "objective": "Calculate marginal propensity to save from change in income and consumption",
+      "difficulty": "medium",
+      "text": "In a simple economic model, a household's disposable income rises by ₹800 and its consumption rises by ₹560. What is the marginal propensity to save?",
+      "options": [
+        "0.70",
+        "0.24",
+        "0.30",
+        "1.30"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "560/800=0.70 is the marginal propensity to consume, not save.",
+        "₹240 is the amount of additional saving, but the ratio is 240/800, not 0.24.",
+        "Additional saving is 800−560=₹240. Marginal propensity to save equals 240/800=0.30.",
+        "Adding the marginal propensity to save to 1 is incorrect; saving and consumption shares of extra income add to 1."
+      ],
+      "rationale": "A. Incorrect. 560/800=0.70 is the marginal propensity to consume, not save.\n\nB. Incorrect. ₹240 is the amount of additional saving, but the ratio is 240/800, not 0.24.\n\nC. Correct. Additional saving is 800−560=₹240. Marginal propensity to save equals 240/800=0.30.\n\nD. Incorrect. Adding the marginal propensity to save to 1 is incorrect; saving and consumption shares of extra income add to 1.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://www.ncert.nic.in/textbook/pdf/leec104.pdf#page=3. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-g15",
+      "chapterId": "ga-science",
+      "topicId": "work-energy",
+      "objective": "Calculate work using force component along displacement",
+      "difficulty": "medium",
+      "text": "A force acting on a trolley has a horizontal component of 4 N in the direction of motion and a vertical component of 20 N. The trolley moves 3 m horizontally. How much work is done by this force?",
+      "options": [
+        "60 J",
+        "72 J",
+        "24 J",
+        "12 J"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "60 J multiplies the perpendicular vertical force by the horizontal displacement. That vertical component does no work in this motion.",
+        "72 J adds both force components before multiplying, even though the vertical component does no work.",
+        "24 J is not the product of the force component along motion and the displacement; that component is 4 N.",
+        "Only the horizontal component acts along the displacement. Work = 4×3=12 J."
+      ],
+      "rationale": "A. Incorrect. 60 J multiplies the perpendicular vertical force by the horizontal displacement. That vertical component does no work in this motion.\n\nB. Incorrect. 72 J adds both force components before multiplying, even though the vertical component does no work.\n\nC. Incorrect. 24 J is not the product of the force component along motion and the displacement; that component is 4 N.\n\nD. Correct. Only the horizontal component acts along the displacement. Work = 4×3=12 J.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://ncert.nic.in/textbook/pdf/keph105.pdf#page=4. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-g16",
+      "chapterId": "ga-geography",
+      "topicId": "fluvial-landforms",
+      "objective": "Infer river terrace origin from later downcutting of former floodplain",
+      "difficulty": "medium",
+      "text": "Along a river valley, flat steps of old floodplain material stand above the modern river level. Which process most directly explains these river terraces?",
+      "options": [
+        "Wind builds dunes across the river",
+        "The stream cuts down into an earlier valley floor or floodplain",
+        "The river mouth is filled directly by ocean waves",
+        "A glacier deposits a terminal moraine in the river bed"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Wind dunes are depositional landforms of wind, not the explanation for an elevated former floodplain.",
+        "Downward erosion leaves remnants of the older valley floor on the sides above the newer lower channel.",
+        "Wave deposits are coastal landforms and do not explain the former inland floodplain steps.",
+        "Moraines are glacial deposits, not the river-cut remnants described."
+      ],
+      "rationale": "A. Incorrect. Wind dunes are depositional landforms of wind, not the explanation for an elevated former floodplain.\n\nB. Correct. Downward erosion leaves remnants of the older valley floor on the sides above the newer lower channel.\n\nC. Incorrect. Wave deposits are coastal landforms and do not explain the former inland floodplain steps.\n\nD. Incorrect. Moraines are glacial deposits, not the river-cut remnants described.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://ciet.nic.in/moocspdf/Geography%2001/kegy_20701_e-text.pdf#page=11. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-g17",
+      "chapterId": "ga-culture",
+      "topicId": "classical-music",
+      "objective": "Associate Pakhawaj accompaniment with Dhrupad",
+      "difficulty": "medium",
+      "text": "Which instrument is traditionally used for rhythmic accompaniment in Hindustani Dhrupad singing?",
+      "options": [
+        "Bansuri",
+        "Sarangi",
+        "Pakhawaj",
+        "Santoor"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Bansuri is a flute, mainly a melodic instrument.",
+        "Sarangi is a bowed string instrument and is not the traditional drum accompaniment of Dhrupad.",
+        "Pakhawaj is a barrel-shaped percussion instrument traditionally associated with the rhythmic accompaniment of Dhrupad.",
+        "Santoor is a struck-string instrument, not the traditional Dhrupad accompanying drum."
+      ],
+      "rationale": "A. Incorrect. Bansuri is a flute, mainly a melodic instrument.\n\nB. Incorrect. Sarangi is a bowed string instrument and is not the traditional drum accompaniment of Dhrupad.\n\nC. Correct. Pakhawaj is a barrel-shaped percussion instrument traditionally associated with the rhythmic accompaniment of Dhrupad.\n\nD. Incorrect. Santoor is a struck-string instrument, not the traditional Dhrupad accompanying drum.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://www.sangeetnatak.gov.in/public/uploads/awardees/docs/Ram_Ashish_Pathak.pdf#page=1. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-g18",
+      "chapterId": "ga-science",
+      "topicId": "human-digestion",
+      "objective": "Explain how emulsification by bile salts aids digestion of fats",
+      "difficulty": "medium",
+      "text": "Why does the action of bile salts on large fat globules help fat digestion in the small intestine?",
+      "options": [
+        "It breaks the globules into smaller droplets, increasing the area available to lipase",
+        "It converts all fats directly into glucose",
+        "It makes the intestinal wall stop absorbing nutrients",
+        "It prevents pancreatic enzymes from acting"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Bile salts spread large fat globules into smaller droplets. This gives lipase more surface area on which to act.",
+        "Fats are not converted directly into glucose by bile salts; lipase breaks them into smaller fat digestion products.",
+        "Bile salts aid digestion, which supports nutrient absorption rather than stopping it.",
+        "Emulsification helps pancreatic lipase act on fats; it does not prevent pancreatic enzymes from working."
+      ],
+      "rationale": "A. Correct. Bile salts spread large fat globules into smaller droplets. This gives lipase more surface area on which to act.\n\nB. Incorrect. Fats are not converted directly into glucose by bile salts; lipase breaks them into smaller fat digestion products.\n\nC. Incorrect. Bile salts aid digestion, which supports nutrient absorption rather than stopping it.\n\nD. Incorrect. Emulsification helps pancreatic lipase act on fats; it does not prevent pancreatic enzymes from working.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=8. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-g19",
+      "chapterId": "ga-science",
+      "topicId": "mixture-separation",
+      "objective": "Select paper chromatography to separate dissolved dyes",
+      "difficulty": "medium",
+      "text": "A black ink contains several soluble dyes. A student wants to separate them using a paper strip and a suitable solvent. Which separation method is appropriate?",
+      "options": [
+        "Handpicking",
+        "Sieving",
+        "Magnetic separation",
+        "Paper chromatography"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "Handpicking is for visibly separable solid pieces and cannot separate dissolved dyes.",
+        "Sieving separates particles by size; dissolved dyes pass through an ordinary sieve.",
+        "Magnetic separation needs differences in magnetic behaviour, not just different colours.",
+        "Paper chromatography separates dyes because they travel at different rates with the solvent through the paper."
+      ],
+      "rationale": "A. Incorrect. Handpicking is for visibly separable solid pieces and cannot separate dissolved dyes.\n\nB. Incorrect. Sieving separates particles by size; dissolved dyes pass through an ordinary sieve.\n\nC. Incorrect. Magnetic separation needs differences in magnetic behaviour, not just different colours.\n\nD. Correct. Paper chromatography separates dyes because they travel at different rates with the solvent through the paper.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://ncert.nic.in/textbook/pdf/iesc105.pdf#page=11. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-g20",
+      "chapterId": "ga-neighbours",
+      "topicId": "regional-organisations",
+      "objective": "Identify first SAARC summit host from founding declaration",
+      "difficulty": "medium",
+      "text": "The declaration issued after the first SAARC summit in December 1985 was named for which host city?",
+      "options": [
+        "Kathmandu",
+        "Dhaka",
+        "Colombo",
+        "New Delhi"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Kathmandu is home to the SAARC Secretariat but did not host the first summit.",
+        "Dhaka hosted the first SAARC summit on 7–8 December 1985, and the declaration carries its name.",
+        "Colombo has hosted later meetings, but not the first summit.",
+        "New Delhi did not host the inaugural summit."
+      ],
+      "rationale": "A. Incorrect. Kathmandu is home to the SAARC Secretariat but did not host the first summit.\n\nB. Correct. Dhaka hosted the first SAARC summit on 7–8 December 1985, and the declaration carries its name.\n\nC. Incorrect. Colombo has hosted later meetings, but not the first summit.\n\nD. Incorrect. New Delhi did not host the inaugural summit.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://www.saarc-sec.org/medias/FirstSaarcSummitDhaka1985_2026_05_11_04_58_26.pdf#page=1. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-g21",
+      "chapterId": "ga-polity",
+      "topicId": "emergency-provisions",
+      "objective": "Apply Article352(8) written notice threshold and recipient when Lok Sabha not in session",
+      "difficulty": "difficult",
+      "text": "Assume the Lok Sabha has 520 total members and is not in session. Under Article 352(8), which minimum number and recipient of signatures can require a special sitting to consider disapproving a National Emergency proclamation?",
+      "options": [
+        "52 members, written notice to the President",
+        "52 members, written notice to the Speaker only",
+        "130 members, written notice to the President",
+        "260 members, written notice to the Prime Minister"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "The minimum is one-tenth of the total membership: 520/10=52. As the House is not in session, notice goes to the President. A special sitting is then required within fourteen days of receipt.",
+        "The number is correct, but the Speaker is the specified recipient when the House is in session, not when it is out of session.",
+        "130 is one-fourth of 520, a higher number than the one-tenth threshold.",
+        "The required fraction is one-tenth, not one-half, and the Prime Minister is not the specified recipient."
+      ],
+      "rationale": "A. Correct. The minimum is one-tenth of the total membership: 520/10=52. As the House is not in session, notice goes to the President. A special sitting is then required within fourteen days of receipt.\n\nB. Incorrect. The number is correct, but the Speaker is the specified recipient when the House is in session, not when it is out of session.\n\nC. Incorrect. 130 is one-fourth of 520, a higher number than the one-tenth threshold.\n\nD. Incorrect. The required fraction is one-tenth, not one-half, and the Prime Minister is not the specified recipient.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=241. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-g22",
+      "chapterId": "ga-economy",
+      "topicId": "international-trade",
+      "objective": "Compare opportunity costs to identify comparative advantage despite one country's absolute advantage",
+      "difficulty": "difficult",
+      "text": "Using the same quantity of resources, country P can produce either 12 units of cloth or 6 units of grain, while country Q can produce either 8 units of cloth or 2 units of grain. Assuming constant opportunity costs, which country has the comparative advantage in cloth?",
+      "options": [
+        "P, because 12 is larger than 8",
+        "P, because it gives up less grain per cloth unit",
+        "Q, because it gives up less grain per cloth unit",
+        "Neither country, because their grain outputs differ"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Absolute productivity does not determine comparative advantage by itself. The relative sacrifice of the alternative good matters.",
+        "P gives up 6/12=0.5 unit of grain per unit of cloth, more than Q's opportunity cost.",
+        "Q gives up 2/8=0.25 unit of grain per cloth unit, while P gives up 0.5. Q therefore has lower opportunity cost in cloth.",
+        "Different production trade-offs are precisely what allow comparative advantage; the grain outputs do not prevent comparison."
+      ],
+      "rationale": "A. Incorrect. Absolute productivity does not determine comparative advantage by itself. The relative sacrifice of the alternative good matters.\n\nB. Incorrect. P gives up 6/12=0.5 unit of grain per unit of cloth, more than Q's opportunity cost.\n\nC. Correct. Q gives up 2/8=0.25 unit of grain per cloth unit, while P gives up 0.5. Q therefore has lower opportunity cost in cloth.\n\nD. Incorrect. Different production trade-offs are precisely what allow comparative advantage; the grain outputs do not prevent comparison.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/trade. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-g23",
+      "chapterId": "ga-science",
+      "topicId": "thermal-physics",
+      "objective": "Derive unknown specific heat relative to water using isolated heat balance",
+      "difficulty": "difficult",
+      "text": "In an insulated container of negligible heat capacity, 100 g of a solid at 80°C is placed into 200 g of water at 20°C. They reach 30°C without any change of state. What is the solid's specific heat capacity as a fraction of water's specific heat capacity?",
+      "options": [
+        "0.20",
+        "0.50",
+        "2.50",
+        "0.40"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "0.20 ignores part of the mass and temperature relationship. The equation requires the heat gained by 200 g of water.",
+        "If the solid had half the specific heat capacity of water, its heat loss would be proportional to 100×50×0.5=2,500. The water gains heat proportional to 200×10=2,000, so the values would not balance.",
+        "2.50 reverses the correct ratio of specific heat capacities.",
+        "Heat lost by solid = heat gained by water: 100×50×c_s = 200×10×c_w. Dividing gives c_s/c_w=2,000/5,000=0.40."
+      ],
+      "rationale": "A. Incorrect. 0.20 ignores part of the mass and temperature relationship. The equation requires the heat gained by 200 g of water.\n\nB. Incorrect. If the solid had half the specific heat capacity of water, its heat loss would be proportional to 100×50×0.5=2,500. The water gains heat proportional to 200×10=2,000, so the values would not balance.\n\nC. Incorrect. 2.50 reverses the correct ratio of specific heat capacities.\n\nD. Correct. Heat lost by solid = heat gained by water: 100×50×c_s = 200×10×c_w. Dividing gives c_s/c_w=2,000/5,000=0.40.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://ncert.nic.in/division/dek/pdf/Manual_Secondary_Stage_Physics_Laboratory_Kit-11%2612_EN.pdf#page=84. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-g24",
+      "chapterId": "ga-science",
+      "topicId": "electricity-transformers",
+      "objective": "Use ideal transformer turns ratio and power conservation to calculate secondary current",
+      "difficulty": "difficult",
+      "text": "An ideal transformer has 800 primary turns and 200 secondary turns. With a primary RMS voltage of 240 V and current of 0.5 A, what is the secondary RMS current?",
+      "options": [
+        "0.125 A",
+        "2.0 A",
+        "0.5 A",
+        "4.0 A"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "0.125 A scales the current in the same direction as voltage. An ideal step-down transformer increases current instead.",
+        "Secondary voltage = 240×200/800=60 V. Power is conserved, so secondary current = 240×0.5/60=2.0 A.",
+        "0.5 A is the given primary current; with the changed voltage the secondary current also changes.",
+        "4.0 is the turns ratio, not the secondary current. It multiplies the primary 0.5 A to give 2.0 A."
+      ],
+      "rationale": "A. Incorrect. 0.125 A scales the current in the same direction as voltage. An ideal step-down transformer increases current instead.\n\nB. Correct. Secondary voltage = 240×200/800=60 V. Power is conserved, so secondary current = 240×0.5/60=2.0 A.\n\nC. Incorrect. 0.5 A is the given primary current; with the changed voltage the secondary current also changes.\n\nD. Incorrect. 4.0 is the turns ratio, not the secondary current. It multiplies the primary 0.5 A to give 2.0 A.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://ncert.nic.in/textbook/pdf/leph107.pdf#page=19. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-g25",
+      "chapterId": "ga-science",
+      "topicId": "atomic-structure",
+      "objective": "Infer percentage isotope abundance from mean atomic mass",
+      "difficulty": "difficult",
+      "text": "A hypothetical element has only two isotopes, of masses 22 u and 25 u. Its weighted average atomic mass is 23.2 u. What percentage of its atoms have mass 25 u?",
+      "options": [
+        "25%",
+        "60%",
+        "40%",
+        "80%"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "At 25% heavy-isotope abundance, the average would be 22+3×0.25=22.75 u.",
+        "60% is the lighter-isotope fraction for the stated average. As the heavy fraction it would give 23.8 u.",
+        "If x is the heavy-isotope fraction, 22(1−x)+25x=23.2. This gives 3x=1.2, so x=0.40 or 40%.",
+        "At 80%, the average would be 22+3×0.8=24.4 u."
+      ],
+      "rationale": "A. Incorrect. At 25% heavy-isotope abundance, the average would be 22+3×0.25=22.75 u.\n\nB. Incorrect. 60% is the lighter-isotope fraction for the stated average. As the heavy fraction it would give 23.8 u.\n\nC. Correct. If x is the heavy-isotope fraction, 22(1−x)+25x=23.2. This gives 3x=1.2, so x=0.40 or 40%.\n\nD. Incorrect. At 80%, the average would be 22+3×0.8=24.4 u.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive question, not PYQ. Official concept references: https://ncert.nic.in/textbook/pdf/iesc108.pdf#page=16 ; https://ncert.nic.in/textbook/pdf/kech101.pdf#page=17. Independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    }
+  ]
+}
