@@ -88,6 +88,29 @@
       "trigger": "owner_recovery",
       "verified_at": "2026-12-29T08:43:33.011321+00:00"
     },
+    "2026-12-29-1800": {
+      "asset_sha256": {
+        "cover.jpg": "86c30c1b62a99204424c7ded84fd3a2e53c6484d55ce48c35391a2188f250cf8",
+        "reel.mp4": "9e2ad025dfa8c1716651dc776fb0783fe5029fb3f3e05f9cee2c58eda2886171"
+      },
+      "kind": "mcq_reel",
+      "questions": [
+        "math-work-84",
+        "math-work-55"
+      ],
+      "source": "gemini",
+      "status": "reserved",
+      "topic_evidence": {
+        "Time and work": [
+          "https://www.uttarmala.com/exams/ssc-cgl/analysis/"
+        ]
+      },
+      "topics": [
+        "Time and work",
+        "Time and work"
+      ],
+      "trigger": "owner_recovery"
+    },
     "2026-12-29-cron-test-exams": {
       "creation_id": "17891028210533697",
       "github_run_id": "52443842675",
@@ -162,7 +185,9 @@
     "math-percent-84",
     "en-vocab-23",
     "en-vocab-30",
-    "en-vocab-20"
+    "en-vocab-20",
+    "math-work-84",
+    "math-work-55"
   ],
   "used_stems": [
     "9772e7de30e7938c49c9e46fd3ec6638cf10674edd3c0ac556792d5f09abac5d",
@@ -177,7 +202,9 @@
     "2930e94a8ad57eb07d46dfb7d546819a914d9e709422c37db39c6d2105f4a6ae",
     "4d367fa77ee083757887b1060dcb743ff74987dfc381ca3b9507253e2786c168",
     "62771408f8395846b43f64b0d6b6b393b1c11436a0075212aca52eae1fd320c3",
-    "cb6d2517d5efd30ce85d02df4d30892b430ae1fdf5b32b9238a23449ae5c5fd5"
+    "cb6d2517d5efd30ce85d02df4d30892b430ae1fdf5b32b9238a23449ae5c5fd5",
+    "490b07b004be76c07aeb02066a048fcec4dc0c4dfc600b31028797d89d403efc",
+    "45f5db93b24a665cf63e35fd90ddc78a9ba67ed8a37e642d01747aa29cd79db2"
   ],
   "version": 1
 }
