@@ -191,6 +191,17 @@ def answer(page,num,exam,letter,title,explain,tip,subject,difficulty=None):
     para(d,91,989,tip,tip_size,893,WHITE,True,1.26)
     footer(d,page)
     return im
+def promo_comment_prompt(image,prompt):
+    """Replace only the existing promo engagement band with one specific CTA."""
+    im=image.copy();d=ImageDraw.Draw(im)
+    rr(d,(64,929,1016,990),14,SKY2)
+    for size in (30,28,26,24):
+        lines=wrap(d,prompt,size,906,True)
+        if lines and all(tw(d,line,size,True)<=906 for line in lines) and len(lines)*size*1.12<=57:
+            para(d,85,932,prompt,size,906,BRAND,True,1.12)
+            return im
+    raise ValueError("Promotion comment prompt cannot fit safely.")
+
 def promo(page=6,stats=None):
     if page!=SLIDE_COUNT: raise ValueError("Promotion belongs on the sixth slide.")
     im=bg();d=ImageDraw.Draw(im);header(im,d,'YOUR STUDY PARTNER')
@@ -214,10 +225,9 @@ def promo(page=6,stats=None):
     tx(d,(91,827),'Start practising for FREE',36,WHITE,True)
     tx(d,(91,875),'Link in bio',23,'#E1F0FF')
     icon(d,953,838,'arrow',38,WHITE,4)
-    tx(d,(64,940),'Save this post and share it with friends.',32,BRAND,True)
     icon(d,69,1001,'globe',34,BRAND,3);tx(d,(119,1002),DOMAIN,29,BRAND,True)
     icon(d,69,1056,'instagram',34,BRAND,3);tx(d,(119,1057),IG,28,BRAND,True)
     icon(d,69,1111,'telegram',34,BRAND,3);tx(d,(119,1112),TG,28,BRAND,True)
     tx(d,(1016,1165),'FOLLOW US',23,BRAND,True,'rt')
     footer(d,page)
-    return im
+    return promo_comment_prompt(im,'Comment Q3: A, B, C or D. Save & share!')

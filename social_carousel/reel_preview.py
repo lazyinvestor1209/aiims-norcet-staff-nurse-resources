@@ -120,14 +120,20 @@ def answer_frame(base):
     tx(d,(123,1339),"Source: CDC • Candidiasis risk factors",26,"#D1EDFF")
     footer(d);return im
 
-def cta_frame(base):
+def cta_frame(base,prompt="Comment A, B, C or D!"):
     im=base.copy();d=ImageDraw.Draw(im);header(im,d,"STUDY WITH SARKARIPE")
     rr(d,(86,432,994,1046),32,DEEP)
     tx(d,(132,485),"Want more?",61,WHITE,True)
     text_block(d,132,598,"Free nursing MCQs and NORCET mock tests.",57,810,WHITE,True,1.22,max_y=895)
     tx(d,(132,953),"35,000+ unique practice & mock questions",32,"#D1EDFF",True)
     rr(d,(86,1103,994,1260),26,MINT)
-    tx(d,(540,1179),"SAVE & SHARE WITH A FRIEND",35,GREEN,True,"mm")
+    for size in (38,35,32,30,28):
+        lines=wrap(d,prompt,size,810,True)
+        if lines and all(tw(d,line,size,True)<=810 for line in lines) and len(lines)*size*1.18<=111:
+            text_block(d,132,1125,prompt,size,810,GREEN,True,1.18,max_y=1245)
+            break
+    else:
+        raise RuntimeError("Comment prompt cannot fit the safe promotion area.")
     tx(d,(540,1353),"Start for free • Link in bio",40,BLUE,True,"mm")
     footer(d);return im
 
