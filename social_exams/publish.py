@@ -144,12 +144,32 @@ def current_main(root):
 def fresh():
     return {"version":1,"account":ACCOUNT,"slots":{},"used_ids":[],"used_stems":[]}
 
+def known_manual_failure(slot,entry):
+    # A proven pre-intent failure cannot have published. Keep the key occupied
+    # and reject all ambiguous or malformed ledger records as before.
+    comment=entry.get("comment_id")
+    command=entry.get("content_type")
+    return (entry.get("status")=="failed_before_publish"
+            and entry.get("failure_stage")=="before_publish_intent"
+            and entry.get("trigger")=="owner_manual"
+            and entry.get("publishing_source")=="owner_manual"
+            and type(comment) is int and comment>0
+            and isinstance(slot,str)
+            and re.fullmatch(r"\d{4}-\d{2}-\d{2}-manual-exams-"+str(comment),slot) is not None
+            and isinstance(command,str) and command in manual_content.KINDS
+            and entry.get("kind")==manual_content.KINDS[command]
+            and isinstance(entry.get("workflow_run"),str)
+            and re.fullmatch(r"[1-9][0-9]*",entry["workflow_run"]) is not None
+            and all(k not in entry for k in ("creation_id","media_id","permalink","verified_at"))
+            and entry.get("permalink_verified",False) is False)
+
 def validate_state(data):
     if (data.get("version")!=1 or data.get("account")!=ACCOUNT
         or not isinstance(data.get("slots"),dict) or not isinstance(data.get("used_ids"),list)
         or not isinstance(data.get("used_stems"),list)):
         raise RuntimeError("Unknown or mismatched Exams ledger.")
-    for entry in data["slots"].values():
+    for slot,entry in data["slots"].items():
+        if known_manual_failure(slot,entry):continue
         if (entry.get("status")!="published" or entry.get("permalink_verified") is not True
             or not str(entry.get("media_id","")).isdigit()
             or not re.fullmatch(r"https://(?:www\.)?instagram\.com/"+("reel" if entry.get("kind") in ("concept_reel","mcq_reel") else "p")+r"/[A-Za-z0-9_-]+/?",entry.get("permalink",""))):
@@ -326,6 +346,7 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
     current_main(root)
     state=State(root)
     reel_tmp=tempfile.TemporaryDirectory()
+    entry=None; reservation_saved=False; intent_started=False
     try:
         if slot in state.data["slots"] or (not manual and slot.endswith("00") and slot[:-2]+"30" in state.data["slots"]):
             print("Exams slot already published; no duplicate."); return
@@ -353,6 +374,7 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
         state.data["used_ids"].extend(q.id for q in questions)
         state.data["used_stems"].extend(q.fingerprint for q in questions)
         state.save("Reserve Exams slot "+slot)
+        reservation_saved=True
         hosted=TemporaryMedia(root,slot,images) if kind=="carousel" else TemporaryReelMedia(root,slot,folder)
         entry.update(media_ref=hosted.ref,media_commit=hosted.commit)
         state.save("Record Exams temporary media "+slot)
@@ -366,7 +388,9 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
         if gate is not None and not gate(state.data,dt.datetime.now(TZ)):raise RuntimeError("One-time Exams launch gate closed.")
         current_main(root)
         entry.update(status="publishing",creation_id=container)
+        intent_started=True
         state.save("Record Exams publish intent "+slot)
+        if manual and not same_authorization():raise RuntimeError("Manual authorization changed after intent.")
         mid=api.publish(user,container)
         entry.update(status="published",media_id=mid,permalink_verified=False)
         state.save("Record Exams confirmed media "+slot)
@@ -376,6 +400,12 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
         print("Verified Exams publication: "+link,flush=True)
         try: hosted.remove_confirmed()
         except RuntimeError: print("Publication verified; temporary media cleanup requires review.")
+    except Exception:
+        if manual and reservation_saved and not intent_started and entry is not None:
+            entry.update(status="failed_before_publish",failure_stage="before_publish_intent")
+            try:state.save("Record known Exams manual pre-intent failure "+slot)
+            except RuntimeError:print("Manual failure status unavailable; retain reservation for reconciliation.")
+        raise
     finally:
         reel_tmp.cleanup();state.close()
 

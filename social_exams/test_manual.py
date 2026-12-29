@@ -71,6 +71,42 @@ class ManualExamsTests(unittest.TestCase):
             host.assert_not_called();state.save.assert_not_called();meta.return_value.publish.assert_not_called()
             self.assertEqual(data["slots"],{})
 
+    def test_pre_intent_manual_failure_does_not_block_nominal_but_replay_stays_closed(self):
+        e=event("mcq");data=p.fresh();state=Mock(data=data)
+        questions=m.select(e.command,e.key,[],[])
+        api=Mock(); hosted=Mock(ref="refs/heads/temporary",commit="f"*40)
+        with patch.object(p,"authorize_manual",side_effect=[e,e,ValueError("edited"),e]),patch.object(p,"configured_exams_user_id"),patch.object(p,"current_main"),patch.object(p,"State",return_value=state),patch.object(p.tempfile,"TemporaryDirectory",return_value=SimpleNamespace(name="/tmp/exams-manual-test",cleanup=lambda:None)),patch.object(p,"meta",return_value=api),patch.object(p,"verify_account",return_value="202"),patch.object(p,"build_manual",return_value=(questions,[],"caption","reviewed_bank")),patch.object(p,"TemporaryMedia",return_value=hosted),patch.object(p,"validate_public_images"):
+            with self.assertRaisesRegex(ValueError,"edited"):p.live(trigger="owner_manual",manual=True)
+            p.validate_state(data)
+            entry=data["slots"][e.key]
+            self.assertEqual(entry["status"],"failed_before_publish")
+            self.assertNotIn("creation_id",entry)
+            self.assertEqual(len(data["used_ids"]),len(questions))
+            p.live(trigger="owner_manual",manual=True)
+            api.publish.assert_not_called()
+        # A subsequent nominal slot can progress to account verification,
+        # and state validation permits only this exact type of safe failure.
+        with patch.object(p,"authorize",return_value=("2031-03-04-0600",6)),patch.object(p,"configured_exams_user_id"),patch.object(p,"current_main"),patch.object(p,"State",return_value=state),patch.object(p.tempfile,"TemporaryDirectory",return_value=SimpleNamespace(name="/tmp/exams-manual-test",cleanup=lambda:None)),patch.object(p,"meta",side_effect=RuntimeError("nominal reached")) as meta:
+            with self.assertRaisesRegex(RuntimeError,"nominal reached"):p.live()
+            meta.assert_called_once()
+        for change in ({"trigger":"schedule"},{"failure_stage":"unknown"},{"content_type":"other"},{"comment_id":999},{"workflow_run":"bad"},{"creation_id":"99"},{"media_id":"99"},{"permalink":"https://instagram.com/p/x/"},{"status":"publishing"}):
+            with self.subTest(change=change):
+                invalid=p.fresh();invalid["slots"][e.key]=dict(entry,**change)
+                with self.assertRaises(RuntimeError):p.validate_state(invalid)
+        scheduled=p.fresh();scheduled["slots"]["2031-03-04-0600"]=dict(entry)
+        with self.assertRaises(RuntimeError):p.validate_state(scheduled)
+
+    def test_ambiguous_after_durable_intent_stays_blocked(self):
+        e=event("mcq");data=p.fresh();state=Mock(data=data)
+        questions=m.select(e.command,e.key,[],[])
+        api=Mock();api.build.return_value="99"
+        hosted=Mock(ref="refs/heads/temporary",commit="f"*40)
+        with patch.object(p,"authorize_manual",side_effect=[e,e,e,ValueError("edited after intent")]),patch.object(p,"configured_exams_user_id"),patch.object(p,"current_main"),patch.object(p,"State",return_value=state),patch.object(p.tempfile,"TemporaryDirectory",return_value=SimpleNamespace(name="/tmp/exams-manual-test",cleanup=lambda:None)),patch.object(p,"meta",return_value=api),patch.object(p,"verify_account",return_value="202"),patch.object(p,"build_manual",return_value=(questions,[],"caption","reviewed_bank")),patch.object(p,"TemporaryMedia",return_value=hosted),patch.object(p,"validate_public_images"):
+            with self.assertRaisesRegex(ValueError,"edited after intent"):p.live(trigger="owner_manual",manual=True)
+            api.publish.assert_not_called()
+            self.assertEqual(data["slots"][e.key]["status"],"publishing")
+            with self.assertRaises(RuntimeError):p.validate_state(data)
+
     def test_different_comment_id_does_not_alias_manual_key_ending_in_00(self):
         e=event("mcq",100)
         data=p.fresh();data["slots"][event("mcq",130).key]={"status":"published"}
