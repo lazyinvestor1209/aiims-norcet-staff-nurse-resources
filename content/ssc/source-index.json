@@ -272,6 +272,10 @@
         {
           "id": "modern-india",
           "name": "Modern India"
+        },
+        {
+          "id": "ancient-education",
+          "name": "Ancient Education"
         }
       ]
     },
@@ -657,6 +661,14 @@
         {
           "id": "physics-pressure",
           "name": "Pressure"
+        },
+        {
+          "id": "cell-physiology",
+          "name": "Cell Physiology"
+        },
+        {
+          "id": "cell-biology",
+          "name": "Cell Biology"
         }
       ]
     },
@@ -834,6 +846,10 @@
         {
           "id": "physical-divisions",
           "name": "Physical Divisions"
+        },
+        {
+          "id": "glacial-landforms",
+          "name": "Glacial Landforms"
         }
       ]
     },
@@ -1193,6 +1209,10 @@
         {
           "id": "circle-segments",
           "name": "Circle Segments"
+        },
+        {
+          "id": "circle-areas",
+          "name": "Circle Areas"
         }
       ]
     },
@@ -1668,6 +1688,46 @@
       "path": "practice/ga-economy-geography-p01.json",
       "count": 20,
       "sha256": "fbfa16a51eaebaf8d59f2b13b20eaf24cd0aa0f872141da47e848a47423ce229"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-07/reasoning.json",
+      "sha256": "5bf6a8efcf332151dfc3444877bbfba30bf37a7187a1a2fee61c3ac73ae8a401",
+      "count": 25
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-07/general-awareness.json",
+      "sha256": "a184b104b1f769a85cc5df096a748b6fb9b0794c567c54d0ace0edef513e015a",
+      "count": 25
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-07/quant.json",
+      "sha256": "4621298612984ca99d303427ace4ed0779995a3d692d6657ca543b129d5392f9",
+      "count": 25
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-07/english.json",
+      "sha256": "7be4eb77572e831fc9fdf11a49e205ccc2620b14c216296353844c5540494fc5",
+      "count": 25
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-02/english.json",
+      "sha256": "27ac1b14ff4e4d40f9dd3c1e61778a2aab50acb67ac4512f3634907bbda14b81",
+      "count": 25
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-02/reasoning.json",
+      "sha256": "e0a86cbc3e367072d49f36757b51d716fab52195e12ff7698582fcd43ccc8148",
+      "count": 25
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-02/quant.json",
+      "sha256": "3732c4044babaac02065d0d872054331cf4f9db58a6803b55c0a853ae25af396",
+      "count": 25
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-02/general-awareness.json",
+      "sha256": "caa05f7a99dd47548d49c785c6998229196d86dc1f416ef51bdc219c229b41dd",
+      "count": 25
     }
   ],
   "mockManifests": [
@@ -1705,12 +1765,22 @@
       "path": "mocks/chsl-2026-tier1-mock-01/manifest.json",
       "sha256": "0fe15b3d4c0f9e4677dd038ea4c50c8cedd8fb08da466875804e71ebf10f9202",
       "count": 1
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-07/manifest.json",
+      "sha256": "c7ff652a29de82ae37df042fe6afa55d5db959a2a79c9ac812a69767f5b628db",
+      "count": 1
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-02/manifest.json",
+      "sha256": "564289bd36cd054183296a7c409155d40293c4c32669d7131698d4afb9f8dfa0",
+      "count": 1
     }
   ],
   "expectedCounts": {
-    "questionCount": 940,
+    "questionCount": 1140,
     "practiceQuestionCount": 240,
-    "mockQuestionCount": 700,
-    "mockCount": 7
+    "mockQuestionCount": 900,
+    "mockCount": 9
   }
 }

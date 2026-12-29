@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m02-g01",
+    "chapterId": "ga-history",
+    "topicId": "harappan-civilisation",
+    "objective": "Recognise Lothal as Gujarat Harappan site with basin interpreted by ASI as dock",
+    "difficulty": "easy",
+    "text": "Which Harappan site in Gujarat has the famous brick-walled basin identified by the Archaeological Survey of India's excavation report as a dock?",
+    "options": [
+      "Rakhigarhi",
+      "Mohenjodaro",
+      "Harappa",
+      "Lothal"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Rakhigarhi is in Haryana. The question concerns the basin excavated at Lothal in Gujarat.",
+      "Mohenjodaro lies in present-day Pakistan and is particularly known for its large urban settlement and Great Bath, not the Gujarat basin in this question.",
+      "Harappa is in present-day Pakistan and is the site after which the civilisation takes its name. It is not the Gujarat site described.",
+      "Lothal is a Harappan settlement in Gujarat. The excavators interpreted its large brick-walled basin as a dock connected with trade and access to water."
+    ],
+    "rationale": "A. Incorrect. Rakhigarhi is in Haryana. The question concerns the basin excavated at Lothal in Gujarat.\n\nB. Incorrect. Mohenjodaro lies in present-day Pakistan and is particularly known for its large urban settlement and Great Bath, not the Gujarat basin in this question.\n\nC. Incorrect. Harappa is in present-day Pakistan and is the site after which the civilisation takes its name. It is not the Gujarat site described.\n\nD. Correct. Lothal is a Harappan settlement in Gujarat. The excavators interpreted its large brick-walled basin as a dock connected with trade and access to water.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1) §13.10.4 printed p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Content source: ASI, Lothal excavation report, printed pp22,127 https://asi.nic.in/admin/publications/ePublicationReportsDetails/download/38#page=33; https://asi.nic.in/admin/publications/ePublicationReportsDetails/download/38#page=138. Original stem and distractors; independent review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-g02",
+    "chapterId": "ga-history",
+    "topicId": "national-movement",
+    "objective": "Identify Quit India as 1942 movement calling for immediate British withdrawal",
+    "difficulty": "easy",
+    "text": "Which national movement was launched in August 1942 with the demand that British rule in India should end immediately?",
+    "options": [
+      "Swadeshi Movement",
+      "Non-Cooperation Movement",
+      "Quit India Movement",
+      "Civil Disobedience Movement"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The Swadeshi movement became prominent after the 1905 Bengal partition and encouraged Indian-made goods. It was not the 1942 campaign.",
+      "Non-Cooperation was launched in 1920 and was withdrawn in 1922. It belongs to an earlier phase.",
+      "Quit India was endorsed by the All India Congress Committee in August 1942, demanding British withdrawal and immediate transfer of power to Indians.",
+      "Civil Disobedience began in 1930, associated with the Salt March. It was not the 1942 movement."
+    ],
+    "rationale": "A. Incorrect. The Swadeshi movement became prominent after the 1905 Bengal partition and encouraged Indian-made goods. It was not the 1942 campaign.\n\nB. Incorrect. Non-Cooperation was launched in 1920 and was withdrawn in 1922. It belongs to an earlier phase.\n\nC. Correct. Quit India was endorsed by the All India Congress Committee in August 1942, demanding British withdrawal and immediate transfer of power to Indians.\n\nD. Incorrect. Civil Disobedience began in 1930, associated with the Salt March. It was not the 1942 movement.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1) §13.10.4 printed p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Content source: NCERT, India and the Contemporary World-II, Nationalism in India, p49 https://www.ncert.nic.in/textbook/pdf/jess302.pdf#page=21. Original stem and distractors; independent review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-g03",
+    "chapterId": "ga-history",
+    "topicId": "medieval-india",
+    "objective": "Identify Guru Nanak as earliest Sikh Guru whose teachings established Sikh tradition",
+    "difficulty": "easy",
+    "text": "Which religious teacher began the Sikh tradition in Punjab and established a community of followers who became known as Sikhs?",
+    "options": [
+      "Guru Nanak",
+      "Guru Arjan",
+      "Guru Gobind Singh",
+      "Guru Hargobind"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Guru Nanak was the first Sikh Guru. His teachings emphasized devotion to one God and equality, and he organized a community of followers.",
+      "Guru Arjan was the fifth Guru and compiled the Adi Granth. The Sikh tradition had begun earlier.",
+      "Guru Gobind Singh was the tenth Sikh Guru and founded the Khalsa in 1699. He was not the first Guru.",
+      "Guru Hargobind was the sixth Guru; his leadership followed Guru Arjan."
+    ],
+    "rationale": "A. Correct. Guru Nanak was the first Sikh Guru. His teachings emphasized devotion to one God and equality, and he organized a community of followers.\n\nB. Incorrect. Guru Arjan was the fifth Guru and compiled the Adi Granth. The Sikh tradition had begun earlier.\n\nC. Incorrect. Guru Gobind Singh was the tenth Sikh Guru and founded the Khalsa in 1699. He was not the first Guru.\n\nD. Incorrect. Guru Hargobind was the sixth Guru; his leadership followed Guru Arjan.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1) §13.10.4 printed p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Content source: NCERT, Themes in Indian History II, Bhakti-Sufi Traditions p163 https://ncert.nic.in/textbook/pdf/lehs202.pdf#page=24; NCERT Grade8 Exploring Society p50 https://www.ncert.nic.in/textbook/pdf/hees102.pdf#page=30. Original stem and distractors; independent review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-g04",
+    "chapterId": "ga-polity",
+    "topicId": "fundamental-rights",
+    "objective": "Identify Article 14 protection of equality before law to persons",
+    "difficulty": "easy",
+    "text": "Article 14 of the Constitution of India principally protects which right?",
+    "options": [
+      "Freedom of religion",
+      "Equality before law and equal protection of laws",
+      "Freedom of speech",
+      "Right to education"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Freedom of conscience and religion is addressed in Article 25. It is separate from Article 14.",
+      "Article 14 guarantees equality before law and equal protection of laws to persons in India. It is a foundational equality provision.",
+      "Freedom of speech and expression for citizens is provided under Article 19(1)(a).",
+      "The right to education for the specified age group is provided under Article 21A."
+    ],
+    "rationale": "A. Incorrect. Freedom of conscience and religion is addressed in Article 25. It is separate from Article 14.\n\nB. Correct. Article 14 guarantees equality before law and equal protection of laws to persons in India. It is a foundational equality provision.\n\nC. Incorrect. Freedom of speech and expression for citizens is provided under Article 19(1)(a).\n\nD. Incorrect. The right to education for the specified age group is provided under Article 21A.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1) §13.10.4 printed p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Content source: Legislative Department Constitution of India Article14, printed p6 https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=36. Original stem and distractors; independent review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-g05",
+    "chapterId": "ga-science",
+    "topicId": "human-physiology",
+    "objective": "Identify pancreatic beta cells as insulin-secreting endocrine cells",
+    "difficulty": "easy",
+    "text": "Which organ contains the beta cells that normally produce insulin?",
+    "options": [
+      "Liver",
+      "Pancreas",
+      "Thyroid gland",
+      "Kidney"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The liver stores and releases glucose and responds to insulin. It is not the organ containing the insulin-secreting beta cells.",
+      "The pancreas contains clusters of endocrine cells called islets. Beta cells within these islets release insulin, which helps regulate blood glucose.",
+      "The thyroid releases hormones involved in metabolism, including thyroxine, not insulin.",
+      "The kidneys filter blood and help regulate fluid balance, but they do not produce insulin through pancreatic beta cells."
+    ],
+    "rationale": "A. Incorrect. The liver stores and releases glucose and responds to insulin. It is not the organ containing the insulin-secreting beta cells.\n\nB. Correct. The pancreas contains clusters of endocrine cells called islets. Beta cells within these islets release insulin, which helps regulate blood glucose.\n\nC. Incorrect. The thyroid releases hormones involved in metabolism, including thyroxine, not insulin.\n\nD. Incorrect. The kidneys filter blood and help regulate fluid balance, but they do not produce insulin through pancreatic beta cells.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1) §13.10.4 printed p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Content source: NCERT Class XI Biology Chemical Coordination and Integration §19.2.8 p245 https://ncert.nic.in/textbook/pdf/kebo119.pdf#page=7. Original stem and distractors; independent review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-g06",
+    "chapterId": "ga-science",
+    "topicId": "plant-physiology",
+    "objective": "Recognise xylem as vascular tissue transporting absorbed water and minerals",
+    "difficulty": "easy",
+    "text": "Which vascular tissue primarily carries water and dissolved mineral nutrients from a plant's roots towards its leaves?",
+    "options": [
+      "Phloem",
+      "Cambium",
+      "Epidermis",
+      "Xylem"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Phloem carries sugars and other organic products of photosynthesis between plant regions. It does not primarily carry root-absorbed water to leaves.",
+      "Cambium produces new vascular tissues during growth. It is not the main water-conducting pathway.",
+      "The epidermis covers and protects plant surfaces; it can assist absorption through root hairs but is not the long-distance conducting tissue.",
+      "Xylem vessels and tracheids form connected pathways for water and mineral nutrients absorbed by roots."
+    ],
+    "rationale": "A. Incorrect. Phloem carries sugars and other organic products of photosynthesis between plant regions. It does not primarily carry root-absorbed water to leaves.\n\nB. Incorrect. Cambium produces new vascular tissues during growth. It is not the main water-conducting pathway.\n\nC. Incorrect. The epidermis covers and protects plant surfaces; it can assist absorption through root hairs but is not the long-distance conducting tissue.\n\nD. Correct. Xylem vessels and tracheids form connected pathways for water and mineral nutrients absorbed by roots.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1) §13.10.4 printed p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Content source: NCERT Class X Science Life Processes §5.4.2 p94 https://ncert.nic.in/textbook/pdf/jesc105.pdf#page=16. Original stem and distractors; independent review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-g07",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-ph",
+    "objective": "Recognise acetic acid as principal acid in vinegar",
+    "difficulty": "easy",
+    "text": "The sour taste of ordinary vinegar is principally associated with which acid dissolved in water?",
+    "options": [
+      "Acetic acid",
+      "Oxalic acid",
+      "Citric acid",
+      "Sulphuric acid"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Vinegar is an aqueous solution containing acetic acid, also called ethanoic acid.",
+      "Oxalic acid occurs in certain foods and plants, but does not give vinegar its characteristic acidity.",
+      "Citric acid is common in citrus fruits. It is not the characteristic acid in ordinary vinegar.",
+      "Sulphuric acid is a strong mineral acid. Ordinary food vinegar contains dilute acetic acid, not sulphuric acid."
+    ],
+    "rationale": "A. Correct. Vinegar is an aqueous solution containing acetic acid, also called ethanoic acid.\n\nB. Incorrect. Oxalic acid occurs in certain foods and plants, but does not give vinegar its characteristic acidity.\n\nC. Incorrect. Citric acid is common in citrus fruits. It is not the characteristic acid in ordinary vinegar.\n\nD. Incorrect. Sulphuric acid is a strong mineral acid. Ordinary food vinegar contains dilute acetic acid, not sulphuric acid.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1) §13.10.4 printed p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Content source: NCERT Class X Science Acids Bases and Salts Table2.3 https://www.ncert.nic.in/textbook/pdf/jesc102.pdf#page=12. Original stem and distractors; independent review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-g08",
+    "chapterId": "ga-geography",
+    "topicId": "natural-heritage",
+    "objective": "Associate Gir forest in Gujarat with conservation of Asiatic lion",
+    "difficulty": "easy",
+    "text": "Which large cat is most closely associated with wildlife conservation in Gujarat's Gir forest?",
+    "options": [
+      "Snow leopard",
+      "Bengal tiger",
+      "Asiatic lion",
+      "Clouded leopard"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The snow leopard is adapted to high mountain habitats, especially Himalayan and Central Asian regions. Gir is not its characteristic habitat.",
+      "Bengal tigers are associated with tiger habitats across India, but Gir is internationally known for Asiatic lions.",
+      "Gir National Park and Sanctuary form an important habitat for Asiatic lions; Gujarat's conservation programme is especially associated with this population.",
+      "The clouded leopard occurs chiefly in forest habitats of northeastern India and Asia. It is not the signature conservation animal of Gir."
+    ],
+    "rationale": "A. Incorrect. The snow leopard is adapted to high mountain habitats, especially Himalayan and Central Asian regions. Gir is not its characteristic habitat.\n\nB. Incorrect. Bengal tigers are associated with tiger habitats across India, but Gir is internationally known for Asiatic lions.\n\nC. Correct. Gir National Park and Sanctuary form an important habitat for Asiatic lions; Gujarat's conservation programme is especially associated with this population.\n\nD. Incorrect. The clouded leopard occurs chiefly in forest habitats of northeastern India and Asia. It is not the signature conservation animal of Gir.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1) §13.10.4 printed p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Content source: Gujarat Forest Department Gir brochure p1 https://girlion.gujarat.gov.in/Documents/Uploads/NewsUpdates/Gir_Eng.pdf#page=1. Original stem and distractors; independent review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-g09",
+    "chapterId": "ga-culture",
+    "topicId": "classical-dance",
+    "objective": "Identify Manipuri classical dance tradition by Ras devotional performance",
+    "difficulty": "easy",
+    "text": "Which Indian classical dance form is closely associated with the Ras tradition depicting Radha and Krishna in Manipur?",
+    "options": [
+      "Kuchipudi",
+      "Kathakali",
+      "Bharatanatyam",
+      "Manipuri"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Kuchipudi originated in Andhra Pradesh. Though Krishna themes occur in different dance forms, the location and Ras tradition in the question point to Manipuri.",
+      "Kathakali is a dance-drama tradition of Kerala, recognized for dramatic costumes, facial expressions and character make-up.",
+      "Bharatanatyam developed in Tamil Nadu and has its own classical repertoire. The Manipur Ras tradition specifically indicates Manipuri.",
+      "Manipuri dance includes Ras performances centred on Radha and Krishna, along with other traditions such as Sankirtana."
+    ],
+    "rationale": "A. Incorrect. Kuchipudi originated in Andhra Pradesh. Though Krishna themes occur in different dance forms, the location and Ras tradition in the question point to Manipuri.\n\nB. Incorrect. Kathakali is a dance-drama tradition of Kerala, recognized for dramatic costumes, facial expressions and character make-up.\n\nC. Incorrect. Bharatanatyam developed in Tamil Nadu and has its own classical repertoire. The Manipur Ras tradition specifically indicates Manipuri.\n\nD. Correct. Manipuri dance includes Ras performances centred on Radha and Krishna, along with other traditions such as Sankirtana.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1) §13.10.4 printed p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Content source: CCRT Manipuri dance publication p4 https://ccrtindia.gov.in/wp-content/uploads/2020/09/Pub_Dance_Manipuri.pdf#page=4. Original stem and distractors; independent review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-g10",
+    "chapterId": "ga-static",
+    "topicId": "international-observances",
+    "objective": "Recognise 7 April as annual World Health Day marking WHO founding",
+    "difficulty": "easy",
+    "text": "On which date is World Health Day observed each year, marking the founding anniversary of the World Health Organization?",
+    "options": [
+      "7 March",
+      "12 May",
+      "7 April",
+      "31 May"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "7 March is not the annual date announced by WHO for World Health Day.",
+      "12 May is associated with International Nurses Day, not World Health Day.",
+      "WHO observes World Health Day on 7 April each year, the anniversary of its founding in 1948.",
+      "31 May is World No Tobacco Day. It is a different health observance."
+    ],
+    "rationale": "A. Incorrect. 7 March is not the annual date announced by WHO for World Health Day.\n\nB. Incorrect. 12 May is associated with International Nurses Day, not World Health Day.\n\nC. Correct. WHO observes World Health Day on 7 April each year, the anniversary of its founding in 1948.\n\nD. Incorrect. 31 May is World No Tobacco Day. It is a different health observance.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1) §13.10.4 printed p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Content source: WHO World Health Day official campaign https://www.who.int/india/campaigns/world-health-day; International Council of Nurses official campaign https://www.icn.ch/how-we-do-it/campaigns/international-nurses-day; WHO World No Tobacco Day https://www.who.int/campaigns/world-no-tobacco-day. Original stem and distractors; independent review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-g11",
+    "chapterId": "ga-history",
+    "topicId": "ancient-inscriptions",
+    "objective": "Interpret Ashoka edict instructing officials to tour provinces as evidence of administrative welfare oversight",
+    "difficulty": "medium",
+    "text": "An Ashokan rock edict instructs local officials to make periodic tours of their areas. The instruction connects these tours with the implementation of the ruler's policies and moral guidance. What aspect of governance does this most directly illustrate?",
+    "options": [
+      "Administrative supervision combined with concern for public welfare",
+      "A policy banning all contact between government and citizens",
+      "Military recruitment by hereditary succession",
+      "An order to transfer all agriculture to temple ownership"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The edict links officials' periodic travel and supervision with public welfare and moral guidance. It illustrates the active administrative side of Ashoka's governance.",
+      "The tours show contact between administration and communities rather than a ban on such contact.",
+      "The instruction concerns officials touring their areas, not hereditary military recruitment.",
+      "No transfer of agricultural ownership is described. This option introduces an unrelated property policy."
+    ],
+    "rationale": "A. Correct. The edict links officials' periodic travel and supervision with public welfare and moral guidance. It illustrates the active administrative side of Ashoka's governance.\n\nB. Incorrect. The tours show contact between administration and communities rather than a ban on such contact.\n\nC. Incorrect. The instruction concerns officials touring their areas, not hereditary military recruitment.\n\nD. Incorrect. No transfer of agricultural ownership is described. This option introduces an unrelated property policy.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1) §13.10.4 printed p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Content source: IGNCA Ashoka responsible and accountable governance, Major Rock Edict III https://bharatmotherofdemocracy.ignca.gov.in/contents/ashoka-responsible-and-accountable-governance/en. Original stem and distractors; independent review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-g12",
+    "chapterId": "ga-history",
+    "topicId": "medieval-india",
+    "objective": "Identify Kalhana chronicle Rajatarangini as historical account of Kashmir rulers",
+    "difficulty": "medium",
+    "text": "A researcher wants an early Sanskrit chronicle tracing the succession of kings and dynasties of Kashmir. Which work composed by Kalhana in the twelfth century is most directly relevant?",
+    "options": [
+      "Harshacharita",
+      "Rajatarangini",
+      "Ain-i-Akbari",
+      "Arthashastra"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Harshacharita is attributed to Bana and deals with King Harsha. It is not Kalhana's chronicle of Kashmir.",
+      "Rajatarangini is Kalhana's Sanskrit chronicle of Kashmir's royal dynasties, composed in the twelfth century.",
+      "Ain-i-Akbari is Abu'l Fazl's account of Akbar's empire and its administration; it belongs to the Mughal period.",
+      "The Arthashastra is a work on statecraft and administration traditionally associated with Kautilya, not Kalhana."
+    ],
+    "rationale": "A. Incorrect. Harshacharita is attributed to Bana and deals with King Harsha. It is not Kalhana's chronicle of Kashmir.\n\nB. Correct. Rajatarangini is Kalhana's Sanskrit chronicle of Kashmir's royal dynasties, composed in the twelfth century.\n\nC. Incorrect. Ain-i-Akbari is Abu'l Fazl's account of Akbar's empire and its administration; it belongs to the Mughal period.\n\nD. Incorrect. The Arthashastra is a work on statecraft and administration traditionally associated with Kautilya, not Kalhana.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1) §13.10.4 printed p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Content source: National Book Trust India, Rajatarangini official publication notice https://www.nbtindia.gov.in/enewsletters/16-30-june/rajatarangini.html; Sahitya Akademi Newsletter Nov 2026 p22 https://sahitya-akademi.gov.in/e-newsletter/November_2026_Newsletter.pdf#page=22. Original stem and distractors; independent review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-g13",
+    "chapterId": "ga-neighbours",
+    "topicId": "neighbouring-heritage",
+    "objective": "Locate ancient Sigiriya royal rock citadel in Sri Lanka",
+    "difficulty": "medium",
+    "text": "The UNESCO-listed Ancient City of Sigiriya includes the remains of a fifth-century royal citadel built around and on top of a striking rock formation. In which neighbouring country of India is this site located?",
+    "options": [
+      "Bangladesh",
+      "Bhutan",
+      "Nepal",
+      "Sri Lanka"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Bangladesh has important archaeological heritage, but UNESCO lists Sigiriya under Sri Lanka rather than Bangladesh.",
+      "Bhutan has Himalayan cultural heritage, but the ancient royal citadel described is not in Bhutan.",
+      "Nepal's World Heritage properties include religious and historic settlements; Sigiriya is not a Nepalese site.",
+      "Sigiriya is in the Matale District of Sri Lanka. It was the ancient royal capital of King Kassapa I, with palace remains and a fortified rock site."
+    ],
+    "rationale": "A. Incorrect. Bangladesh has important archaeological heritage, but UNESCO lists Sigiriya under Sri Lanka rather than Bangladesh.\n\nB. Incorrect. Bhutan has Himalayan cultural heritage, but the ancient royal citadel described is not in Bhutan.\n\nC. Incorrect. Nepal's World Heritage properties include religious and historic settlements; Sigiriya is not a Nepalese site.\n\nD. Correct. Sigiriya is in the Matale District of Sri Lanka. It was the ancient royal capital of King Kassapa I, with palace remains and a fortified rock site.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1) §13.10.4 printed p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Content source: UNESCO World Heritage Centre, Ancient City of Sigiriya (site202) https://whc.unesco.org/en/list/202; https://whc.unesco.org/document/163322#page=9. Original stem and distractors; independent review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-g14",
+    "chapterId": "ga-polity",
+    "topicId": "union-executive",
+    "objective": "Apply Article75(5) rule for Union Minister who remains outside both Houses for six consecutive months",
+    "difficulty": "medium",
+    "text": "A person is validly appointed a Union Minister while not a member of either House of Parliament. The person remains outside both Houses for six consecutive months from appointment. What follows under Article 75(5)?",
+    "options": [
+      "The person ceases to be a Minister when that six-month period expires.",
+      "The person may continue throughout the entire Lok Sabha term without becoming a member.",
+      "The person automatically becomes a nominated member of the Rajya Sabha.",
+      "The person must continue until a two-thirds vote of Parliament removes the Minister."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Article 75(5) states that a Minister outside both Houses for six consecutive months ceases to be a Minister at the expiry of that period.",
+      "The constitutional condition applies after six consecutive months, not only after an entire Lok Sabha term.",
+      "Failure to obtain parliamentary membership does not automatically confer Rajya Sabha membership.",
+      "Article 75(5) itself specifies the consequence. It does not require a two-thirds parliamentary removal vote."
+    ],
+    "rationale": "A. Correct. Article 75(5) states that a Minister outside both Houses for six consecutive months ceases to be a Minister at the expiry of that period.\n\nB. Incorrect. The constitutional condition applies after six consecutive months, not only after an entire Lok Sabha term.\n\nC. Incorrect. Failure to obtain parliamentary membership does not automatically confer Rajya Sabha membership.\n\nD. Incorrect. Article 75(5) itself specifies the consequence. It does not require a two-thirds parliamentary removal vote.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1) §13.10.4 printed p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Content source: Legislative Department Constitution of India Article75(5), printed p32 https://www.legislative.gov.in/static/uploads/2025/08/7af1daa22d65f9d04c00ae9b9aa5a799.pdf#page=116. Original stem and distractors; independent review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-g15",
+    "chapterId": "ga-polity",
+    "topicId": "fundamental-rights",
+    "objective": "Apply Article24 age threshold for factory or mine hazardous employment prohibition",
+    "difficulty": "medium",
+    "text": "A factory owner proposes to employ a 13-year-old child on a machine. Considering Article 24 of the Constitution itself, which statement is correct?",
+    "options": [
+      "Article 24 allows the employment if the child works for fewer than four hours.",
+      "Article 24 prohibits employment only below the age of ten years.",
+      "Article 24 applies only when the child has not attended school.",
+      "Article 24 prohibits employing a child below 14 years in a factory or mine."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Article 24 does not provide a short-hours exception for employing a child below fourteen in a factory.",
+      "The constitutional age threshold is below fourteen, not below ten.",
+      "School attendance does not remove the constitutional prohibition described in Article 24.",
+      "Article 24 expressly prohibits employment of children below fourteen years in factories, mines or other hazardous employment. A 13-year-old meets the age condition."
+    ],
+    "rationale": "A. Incorrect. Article 24 does not provide a short-hours exception for employing a child below fourteen in a factory.\n\nB. Incorrect. The constitutional age threshold is below fourteen, not below ten.\n\nC. Incorrect. School attendance does not remove the constitutional prohibition described in Article 24.\n\nD. Correct. Article 24 expressly prohibits employment of children below fourteen years in factories, mines or other hazardous employment. A 13-year-old meets the age condition.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1) §13.10.4 printed p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Content source: Legislative Department Constitution of India Article24 printed p14 https://www.legislative.gov.in/static/uploads/2025/07/ca7ce5c746fa7480804bbdeb6cb704f0.pdf#page=45. Original stem and distractors; independent review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-g16",
+    "chapterId": "ga-science",
+    "topicId": "cell-biology",
+    "objective": "Recognise lysosomal enzyme-based breakdown of worn-out cell components",
+    "difficulty": "medium",
+    "text": "In an animal cell, enzymes inside a membrane-bound organelle break down worn-out proteins and damaged cell components. Which organelle performs this clean-up function?",
+    "options": [
+      "Ribosome",
+      "Lysosome",
+      "Golgi apparatus",
+      "Centrosome"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Ribosomes make proteins using genetic instructions; they are not the compartment for breaking down damaged material.",
+      "Lysosomes are membrane-bound sacs containing enzymes that digest unwanted materials and worn-out cell components.",
+      "The Golgi apparatus modifies, sorts and packages molecules. It helps form lysosomes, but the lysosome contains the digestive enzymes that perform the breakdown.",
+      "The centrosome helps organize microtubules and is involved in cell division. It does not carry out this digestive role."
+    ],
+    "rationale": "A. Incorrect. Ribosomes make proteins using genetic instructions; they are not the compartment for breaking down damaged material.\n\nB. Correct. Lysosomes are membrane-bound sacs containing enzymes that digest unwanted materials and worn-out cell components.\n\nC. Incorrect. The Golgi apparatus modifies, sorts and packages molecules. It helps form lysosomes, but the lysosome contains the digestive enzymes that perform the breakdown.\n\nD. Incorrect. The centrosome helps organize microtubules and is involved in cell division. It does not carry out this digestive role.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1) §13.10.4 printed p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Content source: NCERT Grade9 Exploration Cell: The Building Block of Life, p17 https://ncert.nic.in/textbook/pdf/iesc102.pdf#page=10. Original stem and distractors; independent review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-g17",
+    "chapterId": "ga-science",
+    "topicId": "physics-electricity",
+    "objective": "Apply electric power formula with current converted from milliamperes",
+    "difficulty": "medium",
+    "text": "An indicator in a steady direct-current circuit operates at 18 V and draws 250 mA. What is its electrical power?",
+    "options": [
+      "72 W",
+      "4.5 W",
+      "0.45 W",
+      "450 W"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Dividing 18 by 0.25 gives 72, but voltage divided by current gives resistance rather than power.",
+      "Step 1: 250 mA = 250 ÷ 1,000 = 0.25 A. Step 2: Power = voltage × current. Step 3: 18 × 0.25 = 4.5 W. The unit is watts.",
+      "250 mA is 0.25 A, not 0.025 A. Dividing the current by an additional factor of ten gives this incorrect value.",
+      "This value does not follow when current is correctly converted from milliamperes to amperes."
+    ],
+    "rationale": "A. Incorrect. Dividing 18 by 0.25 gives 72, but voltage divided by current gives resistance rather than power.\n\nB. Correct. Step 1: 250 mA = 250 ÷ 1,000 = 0.25 A. Step 2: Power = voltage × current. Step 3: 18 × 0.25 = 4.5 W. The unit is watts.\n\nC. Incorrect. 250 mA is 0.25 A, not 0.025 A. Dividing the current by an additional factor of ten gives this incorrect value.\n\nD. Incorrect. This value does not follow when current is correctly converted from milliamperes to amperes.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1) §13.10.4 printed p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Content source: NCERT Class X Science Electricity §11.8 p191 https://www.ncert.nic.in/textbook/pdf/jesc111.pdf#page=21. Original stem and distractors; independent review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-g18",
+    "chapterId": "ga-geography",
+    "topicId": "physiography",
+    "objective": "Identify Aravalli Hills from older ridge location east of Thar and Mount Abu",
+    "difficulty": "medium",
+    "text": "A traveller moves east from Rajasthan's Thar Desert towards an ancient range of hills whose highest summit is near Mount Abu. Which range is being described?",
+    "options": [
+      "Satpura Range",
+      "Eastern Ghats",
+      "Aravalli Range",
+      "Pir Panjal Range"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The Satpura Range is in central India, not the Mount Abu region of Rajasthan.",
+      "The Eastern Ghats are associated with eastern peninsular India, not the desert boundary and Mount Abu.",
+      "The Aravallis are an ancient hill range in northwestern India extending through Rajasthan and nearby regions. Mount Abu lies in this range.",
+      "The Pir Panjal is part of the Himalayan system, especially Jammu and Kashmir and adjoining areas, not the range east of the Thar Desert."
+    ],
+    "rationale": "A. Incorrect. The Satpura Range is in central India, not the Mount Abu region of Rajasthan.\n\nB. Incorrect. The Eastern Ghats are associated with eastern peninsular India, not the desert boundary and Mount Abu.\n\nC. Correct. The Aravallis are an ancient hill range in northwestern India extending through Rajasthan and nearby regions. Mount Abu lies in this range.\n\nD. Incorrect. The Pir Panjal is part of the Himalayan system, especially Jammu and Kashmir and adjoining areas, not the range east of the Thar Desert.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1) §13.10.4 printed p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Content source: NCERT Grade7 Exploring Society, Geographical Diversity of India, pp14–15 https://ncert.nic.in/textbook/pdf/gees101.pdf#page=14; https://ncert.nic.in/textbook/pdf/gees101.pdf#page=15. Original stem and distractors; independent review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-g19",
+    "chapterId": "ga-geography",
+    "topicId": "indian-climate",
+    "objective": "Identify seasonal reversal of prevailing wind as defining feature of monsoon system",
+    "difficulty": "medium",
+    "text": "A climate report describes prevailing winds that blow mainly from sea towards land during one season and mainly from land towards sea during another season. Which feature of monsoon climate does this illustrate?",
+    "options": [
+      "Seasonal reversal of prevailing wind direction",
+      "A permanent wind direction throughout the year",
+      "Daily reversal of coastal breeze only",
+      "An absence of seasonal pressure differences"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Monsoon climate is defined by broad seasonal reversal in prevailing wind direction. This explains why the patterns differ between seasons.",
+      "The report describes different wind directions in different seasons, not permanent direction.",
+      "Land and sea breezes may change between day and night; the description refers to seasonal rather than daily change.",
+      "Seasonal pressure patterns help drive changes in wind direction, so the absence of seasonal pressure differences is not the feature described."
+    ],
+    "rationale": "A. Correct. Monsoon climate is defined by broad seasonal reversal in prevailing wind direction. This explains why the patterns differ between seasons.\n\nB. Incorrect. The report describes different wind directions in different seasons, not permanent direction.\n\nC. Incorrect. Land and sea breezes may change between day and night; the description refers to seasonal rather than daily change.\n\nD. Incorrect. Seasonal pressure patterns help drive changes in wind direction, so the absence of seasonal pressure differences is not the feature described.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1) §13.10.4 printed p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Content source: NCERT India Physical Environment, Climate Ch4 https://www.ncert.nic.in/textbook/pdf/kegy104.pdf#page=2. Original stem and distractors; independent review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-g20",
+    "chapterId": "ga-economy",
+    "topicId": "government-budget",
+    "objective": "Distinguish non-debt capital recovery of government lending from ongoing revenue and fresh borrowing",
+    "difficulty": "medium",
+    "text": "Which transaction represents a non-debt capital receipt in the Union government's budget?",
+    "options": [
+      "Collection of income tax",
+      "Receipt of fees for government services",
+      "Recovery of the principal of a loan previously granted by government",
+      "Issue of a new government bond"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Income tax is a tax revenue receipt. It is not the recovery of a financial asset.",
+      "Fees for government services are generally non-tax revenue receipts. They differ from capital receipts.",
+      "Recovery of the principal of a loan reduces an existing financial asset and brings money back without creating new government debt, so it is a non-debt capital receipt.",
+      "Issuing a new government bond raises funds by creating a debt liability. It is a debt-creating capital receipt."
+    ],
+    "rationale": "A. Incorrect. Income tax is a tax revenue receipt. It is not the recovery of a financial asset.\n\nB. Incorrect. Fees for government services are generally non-tax revenue receipts. They differ from capital receipts.\n\nC. Correct. Recovery of the principal of a loan reduces an existing financial asset and brings money back without creating new government debt, so it is a non-debt capital receipt.\n\nD. Incorrect. Issuing a new government bond raises funds by creating a debt liability. It is a debt-creating capital receipt.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1) §13.10.4 printed p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Content source: NCERT Introductory Macroeconomics Government Budget and the Economy pp71–72 https://ncert.nic.in/textbook/pdf/leec105.pdf#page=6; https://ncert.nic.in/textbook/pdf/leec105.pdf#page=7. Original stem and distractors; independent review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-g21",
+    "chapterId": "ga-polity",
+    "topicId": "federalism",
+    "objective": "Apply Article3 President recommendation and State views deadline without State legislative approval requirement",
+    "difficulty": "difficult",
+    "text": "A proposed Parliamentary Bill changes the boundary of an existing State. The President has referred it to that State's legislature for its views and the prescribed period has expired. The State legislature opposes the proposal. Under Article 3, which statement is correct about introducing the Bill?",
+    "options": [
+      "The State legislature's opposition permanently bars the Bill.",
+      "The Council of States must instead amend the Constitution through a unanimous vote.",
+      "A statewide referendum is constitutionally required before introduction.",
+      "The Bill may be introduced on the President's recommendation; the State's consent is not a requirement under Article 3."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Article 3 requires the affected State legislature to be given an opportunity to express its views. It does not make the legislature's approval a condition.",
+      "Article 3 provides for a Parliamentary law, not a unanimous constitutional amendment vote in the Rajya Sabha.",
+      "The provision requires referral for legislative views and the stipulated period, not a referendum.",
+      "The President's recommendation is required for introduction. For this affected State the referral and expiration of the period have occurred; Article 3 does not require agreement with the State legislature's views."
+    ],
+    "rationale": "A. Incorrect. Article 3 requires the affected State legislature to be given an opportunity to express its views. It does not make the legislature's approval a condition.\n\nB. Incorrect. Article 3 provides for a Parliamentary law, not a unanimous constitutional amendment vote in the Rajya Sabha.\n\nC. Incorrect. The provision requires referral for legislative views and the stipulated period, not a referendum.\n\nD. Correct. The President's recommendation is required for introduction. For this affected State the referral and expiration of the period have occurred; Article 3 does not require agreement with the State legislature's views.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1) §13.10.4 printed p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Content source: Legislative Department Constitution of India Article3 proviso and explanations, printed p2 https://www.legislative.gov.in/static/uploads/2025/08/c78ce4e13be9942f8011d79b6044b875.pdf#page=55. Original stem and distractors; independent review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-g22",
+    "chapterId": "ga-economy",
+    "topicId": "demand-supply",
+    "objective": "Calculate shortage at binding price ceiling using demand and supply schedule",
+    "difficulty": "difficult",
+    "text": "A competitive market has the following daily quantities: at ₹20, demand 180 and supply 100; at ₹30, demand 150 and supply 150; at ₹40, demand 110 and supply 200. Government sets a maximum legal price of ₹20. Assuming these quantities remain unchanged, what is the market imbalance at the controlled price?",
+    "options": [
+      "30-unit excess demand",
+      "80-unit excess supply",
+      "90-unit excess supply",
+      "80-unit excess demand"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "30 is the increase in demand compared with the equilibrium quantity, not the full difference between demand and supply.",
+      "The difference is 80, but supply is smaller than demand at ₹20, so the imbalance is excess demand rather than excess supply.",
+      "90 is the difference between supply and demand at ₹40, not at the controlled maximum price.",
+      "Step 1: At ₹30, demand equals supply at 150; this is the original equilibrium. Step 2: The ceiling of ₹20 is below equilibrium. Step 3: At ₹20, buyers want 180 units and sellers offer 100. Excess demand is 180 − 100 = 80 units."
+    ],
+    "rationale": "A. Incorrect. 30 is the increase in demand compared with the equilibrium quantity, not the full difference between demand and supply.\n\nB. Incorrect. The difference is 80, but supply is smaller than demand at ₹20, so the imbalance is excess demand rather than excess supply.\n\nC. Incorrect. 90 is the difference between supply and demand at ₹40, not at the controlled maximum price.\n\nD. Correct. Step 1: At ₹30, demand equals supply at 150; this is the original equilibrium. Step 2: The ceiling of ₹20 is below equilibrium. Step 3: At ₹20, buyers want 180 units and sellers offer 100. Excess demand is 180 − 100 = 80 units.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1) §13.10.4 printed p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Content source: NCERT Introductory Microeconomics, Market Equilibrium §5.2.1 p100 (official Urdu edition) https://ncert.nic.in/textbook/pdf/lume105.pdf#page=16; original hypothetical schedule. Original stem and distractors; independent review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-g23",
+    "chapterId": "ga-economy",
+    "topicId": "national-income",
+    "objective": "Compare two years' real GDP growth by adjusting nominal GDP for varying GDP deflator",
+    "difficulty": "difficult",
+    "text": "In Year 1, nominal GDP is ₹1,200 crore and the GDP deflator is 150. In Year 2, nominal GDP is ₹1,320 crore and the deflator is 165, using the same base year. What is the percentage change in real GDP from Year 1 to Year 2?",
+    "options": [
+      "10% rise",
+      "0%",
+      "10% fall",
+      "15% rise"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Nominal GDP rises by (1,320 − 1,200) ÷ 1,200 × 100 = 10%, but nominal GDP includes price changes. This is not real growth.",
+      "Step 1: Real GDP = nominal GDP ÷ deflator × 100. Year 1 = 1,200 ÷ 150 × 100 = 800 crore. Year 2 = 1,320 ÷ 165 × 100 = 800 crore. Step 2: Growth = (800 − 800) ÷ 800 × 100 = 0%. The nominal increase reflects the price index change, not higher real output.",
+      "Both calculated real GDP values are ₹800 crore, so there is no decline.",
+      "The GDP deflator increases by 15 index points from 150 to 165, not a 15% increase in real GDP. Real output is unchanged."
+    ],
+    "rationale": "A. Incorrect. Nominal GDP rises by (1,320 − 1,200) ÷ 1,200 × 100 = 10%, but nominal GDP includes price changes. This is not real growth.\n\nB. Correct. Step 1: Real GDP = nominal GDP ÷ deflator × 100. Year 1 = 1,200 ÷ 150 × 100 = 800 crore. Year 2 = 1,320 ÷ 165 × 100 = 800 crore. Step 2: Growth = (800 − 800) ÷ 800 × 100 = 0%. The nominal increase reflects the price index change, not higher real output.\n\nC. Incorrect. Both calculated real GDP values are ₹800 crore, so there is no decline.\n\nD. Incorrect. The GDP deflator increases by 15 index points from 150 to 165, not a 15% increase in real GDP. Real output is unchanged.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1) §13.10.4 printed p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Content source: NCERT Introductory Macroeconomics National Income Accounting §2.4 p29 https://ncert.nic.in/textbook/pdf/leec102.pdf#page=21; original hypothetical data. Original stem and distractors; independent review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-g24",
+    "chapterId": "ga-science",
+    "topicId": "work-energy",
+    "objective": "Balance multiple opposing torque moments about a fixed pivot",
+    "difficulty": "difficult",
+    "text": "A light horizontal beam is supported at a fixed pivot. A downward force of 60 N acts 0.30 m left of the pivot and another 20 N acts 0.60 m left. A single downward 40 N force acts on the right. At what distance from the pivot should the right-hand force act for rotational balance? Ignore beam weight.",
+    "options": [
+      "0.75 m",
+      "0.60 m",
+      "0.45 m",
+      "1.20 m"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Step 1: Moment = perpendicular force × distance. Left moments are 60 × 0.30 = 18 N m and 20 × 0.60 = 12 N m. Total = 30 N m. Step 2: For balance, 40 × distance = 30, so distance = 30 ÷ 40 = 0.75 m.",
+      "At 0.60 m the right-side moment is 40 × 0.60 = 24 N m; the full left-side moment is 30 N m.",
+      "A distance of 0.45 m gives a right-side moment of 40 × 0.45 = 18 N m. It balances only the first left-side force and ignores the second.",
+      "At 1.20 m the right-side moment is 48 N m, which is greater than the combined 30 N m on the left."
+    ],
+    "rationale": "A. Correct. Step 1: Moment = perpendicular force × distance. Left moments are 60 × 0.30 = 18 N m and 20 × 0.60 = 12 N m. Total = 30 N m. Step 2: For balance, 40 × distance = 30, so distance = 30 ÷ 40 = 0.75 m.\n\nB. Incorrect. At 0.60 m the right-side moment is 40 × 0.60 = 24 N m; the full left-side moment is 30 N m.\n\nC. Incorrect. A distance of 0.45 m gives a right-side moment of 40 × 0.45 = 18 N m. It balances only the first left-side force and ignores the second.\n\nD. Incorrect. At 1.20 m the right-side moment is 48 N m, which is greater than the combined 30 N m on the left.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1) §13.10.4 printed p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Content source: NCERT Class XI Physics rotational equilibrium/lever principle §7.8.2 Eq7.32a (official Urdu edition) https://ncert.nic.in/textbook/pdf/kuph107.pdf#page=26; original force and distance data. Original stem and distractors; independent review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-g25",
+    "chapterId": "ga-science",
+    "topicId": "physics-sound",
+    "objective": "Compare wavelength in two media at the same sound frequency",
+    "difficulty": "difficult",
+    "text": "A sound source maintains frequency 500 Hz. For this question, use sound speed 340 m/s in air and 1,500 m/s in water, and assume the frequency remains unchanged. By how much is the wavelength in water greater than that in air?",
+    "options": [
+      "0.68 m",
+      "1.50 m",
+      "2.32 m",
+      "3.00 m"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "0.68 m is the wavelength in air alone: 340 ÷ 500. It is not the requested difference.",
+      "1.50 m does not result from dividing 1,500 m/s by the stated 500 Hz frequency; the water wavelength is 3.00 m.",
+      "Step 1: Wavelength = wave speed ÷ frequency. Air: 340 ÷ 500 = 0.68 m. Water: 1,500 ÷ 500 = 3.00 m. Step 2: Difference = 3.00 − 0.68 = 2.32 m. Frequency was held constant, so faster propagation gives longer wavelength.",
+      "3.00 m is the wavelength in water alone: 1,500 ÷ 500. Subtract the air wavelength to find the difference."
+    ],
+    "rationale": "A. Incorrect. 0.68 m is the wavelength in air alone: 340 ÷ 500. It is not the requested difference.\n\nB. Incorrect. 1.50 m does not result from dividing 1,500 m/s by the stated 500 Hz frequency; the water wavelength is 3.00 m.\n\nC. Correct. Step 1: Wavelength = wave speed ÷ frequency. Air: 340 ÷ 500 = 0.68 m. Water: 1,500 ÷ 500 = 3.00 m. Step 2: Difference = 3.00 − 0.68 = 2.32 m. Frequency was held constant, so faster propagation gives longer wavelength.\n\nD. Incorrect. 3.00 m is the wavelength in water alone: 1,500 ÷ 500. Subtract the air wavelength to find the difference.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CHSL 2026 notice (7 September 2026, HQ-C1102/5/2026-C-1) §13.10.4 printed p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22. Content source: NCERT Grade9 Exploration, Sound, §10.6 Eq10.2 p196 https://www.ncert.nic.in/textbook/pdf/iesc110.pdf#page=13; original hypothetical data. Original stem and distractors; independent review passed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  }
+]
