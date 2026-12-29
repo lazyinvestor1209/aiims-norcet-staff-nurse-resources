@@ -8,6 +8,20 @@
   {id:'norcet-prelims-practice',title:'NORCET Prelims',stage:'Stage I',questions:100,minutes:90,correctMarks:1,penalty:1/3,source:AIIMS}
  ]);
  const finite=value=>Number.isFinite(value)&&value>0?value:null;
+ // Grouped profiles have no single penalty. Keep their validated window metadata
+ // together and suppress the label if manifests in one series disagree.
+ const groupedMarking=test=>Array.isArray(test.timedWindows)&&Array.isArray(test.subjectPenalties)?JSON.stringify([test.timedWindows,test.subjectPenalties]):null;
+ function groupedLabel(marking){
+  if(!marking)return null;
+  const [windows,penalties]=JSON.parse(marking);let offset=0;const labels=[];
+  for(const w of windows){
+   if(typeof w.label!=='string'||!Array.isArray(w.subjects)||!w.subjects.length)return null;
+   const values=penalties.slice(offset,offset+w.subjects.length);offset+=w.subjects.length;
+   if(values.length!==w.subjects.length||values.some(v=>!Number.isFinite(v)||v<0)||!values.every(v=>v===values[0]))return null;
+   labels.push(w.label+': '+(values[0]===0?'no penalty':'−'+formatPenalty(values[0])+' wrong'));
+  }
+  return offset===penalties.length&&labels.length?labels.join(' · '):null;
+ }
  function nursingRows(row){
   const series=row.data?.masterSeries,records=Array.isArray(series?.records)&&row.loaded?series.records:null;
   return nursingPatterns.map(pattern=>{
@@ -23,7 +37,7 @@
   for(const test of row.catalog?.mocks||[]){
    if(!test||typeof test.id!=='string'||typeof test.title!=='string')continue;
    const key=typeof test.seriesId==='string'&&test.seriesId?test.seriesId:test.id;
-   if(!groups.has(key))groups.set(key,{id:key,family:row.f.id,familyName:row.f.name,title:typeof test.seriesTitle==='string'?test.seriesTitle:test.title,stage:typeof test.stage==='string'?test.stage:'Full mock',items:new Set(),questions:finite(test.questions),minutes:finite(test.minutes),correctMarks:finite(test.correctMarks),penalty:typeof test.penalty==='number'&&test.penalty>=0?test.penalty:null,href:null});
+   if(!groups.has(key))groups.set(key,{id:key,family:row.f.id,familyName:row.f.name,title:typeof test.seriesTitle==='string'?test.seriesTitle:test.title,stage:typeof test.stage==='string'?test.stage:'Full mock',items:new Set(),questions:finite(test.questions),minutes:finite(test.minutes),correctMarks:finite(test.correctMarks),penalty:typeof test.penalty==='number'&&test.penalty>=0?test.penalty:null,groupedMarking:groupedMarking(test),href:null});
    const g=groups.get(key);g.items.add(test.id);
    // Only an explicitly provided local relative path can open a published series.
    // Never accept external, protocol-relative, javascript: or traversal URLs.
@@ -31,8 +45,9 @@
    if(typeof href==='string'&&/^\.\/[a-z0-9][a-z0-9_./?=&%-]*$/i.test(href)&&!href.includes('..')&&!href.includes('%2e')&&!href.includes('%2E'))g.href=href;
    for(const field of ['questions','minutes','correctMarks'])if(g[field]!==finite(test[field]))g[field]=null;
    if(g.penalty!==test.penalty)g.penalty=null;
+   if(g.groupedMarking!==groupedMarking(test))g.groupedMarking=null;
   }
-  return [...groups.values()].map(({items,...g})=>({...g,count:items.size,status:'available'}));
+  return [...groups.values()].map(({items,groupedMarking,...g})=>({...g,...(groupedLabel(groupedMarking)?{groupedMarking:groupedLabel(groupedMarking)}:{}),count:items.size,status:'available'}));
  }
  function plannedRows(row,tracks){
   const status=row.loaded?'upcoming':'unavailable',count=row.loaded?0:null;
@@ -87,7 +102,7 @@
    if(finite(item.minutes)!==null)facts.append(metric(String(item.minutes)+' min','duration'));
    if(finite(item.questions)!==null&&finite(item.correctMarks)!==null)facts.append(metric(String(item.questions*item.correctMarks),'max marks'));
    a.append(facts);
-   if(finite(item.correctMarks)!==null&&typeof item.penalty==='number')a.append(n('p','+'+item.correctMarks+' correct · '+(item.penalty===0?'No negative marking':'−'+formatPenalty(item.penalty)+' wrong'),'ts-marking muted'));
+   if(finite(item.correctMarks)!==null&&item.groupedMarking)a.append(n('p','+'+item.correctMarks+' correct · '+item.groupedMarking,'ts-marking muted'));else if(finite(item.correctMarks)!==null&&typeof item.penalty==='number')a.append(n('p','+'+item.correctMarks+' correct · '+(item.penalty===0?'No negative marking':'−'+formatPenalty(item.penalty)+' wrong'),'ts-marking muted'));
    const actions=n('div','','ts-actions');
    if(item.status==='available'&&item.href)actions.append(link('Open series ›',item.href,'ts-open'));
    else if(item.status==='available')actions.append(n('span','Details will be available here.','muted'));

@@ -278,8 +278,25 @@ def build(site, guides_path=None):
         need(safe_id(mock["id"]) and safe_id(mock["seriesId"]) and safe_id(mock["profileId"]),
              "Invalid published SSC mock route")
         href = workspace("../../", mocks=1, series=mock["seriesId"], mock=mock["id"])
+        if mock.get("timedWindows"):
+            labels, offset = [], 0
+            penalties = mock["subjectPenalties"]
+            for window in mock["timedWindows"]:
+                size = len(window["subjects"])
+                values = penalties[offset:offset+size]
+                offset += size
+                need(size > 0 and len(values) == size and all(isinstance(v, (int, float)) and v >= 0 for v in values),
+                     "Invalid grouped SSC marking")
+                def penalty_text(value):
+                    return "no negative marking" if value == 0 else f"−{value} incorrect"
+                text = penalty_text(values[0]) if len(set(values)) == 1 else ", ".join(f"{subject}: {penalty_text(value)}" for subject, value in zip(window["subjects"], values))
+                labels.append(f'{window["label"]}: {text}')
+            need(offset == len(penalties), "Invalid grouped SSC marking coverage")
+            marking = "; ".join(labels)
+        else:
+            marking = f'−{mock["penalty"]} incorrect'
         rows.append(f'<li class="public-study-card"><a href="{e(href)}"><strong>{e(mock["title"])}</strong><span>{mock["questions"]} questions · {mock["minutes"]} minutes · '
-                    f'+{e(mock["correctMarks"])} correct, −{e(mock["penalty"])} incorrect</span></a></li>')
+                    f'+{e(mock["correctMarks"])} correct, {e(marking)}</span></a></li>')
     mock_body = (f'<nav aria-label="Breadcrumb">{link("../", "SSC preparation")} / Mock tests</nav>'
                  f'<p>Practise using {len(mocks)} published original full mock tests containing {data["mockQuestionCount"]} questions. '
                  'Each test displays its applicable profile, duration and marking scheme. These tests are independent practice papers, not official previous-year examinations.</p>'

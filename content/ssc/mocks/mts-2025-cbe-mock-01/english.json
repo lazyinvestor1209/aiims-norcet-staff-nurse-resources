@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:mts-2025-m01-e01",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify sturdy as strong and solid in the context of an object",
+    "difficulty": "easy",
+    "text": "The worker picked a sturdy shelf for the heavy boxes. Which word is closest in meaning to sturdy here?",
+    "options": [
+      "Decorative",
+      "Weak",
+      "Strong",
+      "Expensive"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. A decorative shelf may look attractive without having great strength.\n\nB. Incorrect. Weak is the opposite of the physical strength suggested by sturdy.\n\nC. Correct. Sturdy means solid and strong enough to withstand ordinary use, fitting a shelf for heavy boxes.\n\nD. Incorrect. The sentence gives no price information; costly and sturdy are different ideas.",
+    "optionRationales": [
+      "A decorative shelf may look attractive without having great strength.",
+      "Weak is the opposite of the physical strength suggested by sturdy.",
+      "Sturdy means solid and strong enough to withstand ordinary use, fitting a shelf for heavy boxes.",
+      "The sentence gives no price information; costly and sturdy are different ideas."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-e02",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Identify stingy as unwilling to share in contrast to generous",
+    "difficulty": "easy",
+    "text": "Choose the opposite of generous when describing someone who willingly gives money to others.",
+    "options": [
+      "Helpful",
+      "Stingy",
+      "Kind",
+      "Polite"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Helpful is broadly positive and consistent with generosity.\n\nB. Correct. Stingy describes someone unwilling to give or spend, the opposite of generous in this context.\n\nC. Incorrect. Kind can be shown through generosity, so it is not the opposite.\n\nD. Incorrect. Polite describes manners, not willingness to give.",
+    "optionRationales": [
+      "Helpful is broadly positive and consistent with generosity.",
+      "Stingy describes someone unwilling to give or spend, the opposite of generous in this context.",
+      "Kind can be shown through generosity, so it is not the opposite.",
+      "Polite describes manners, not willingness to give."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-e03",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Recognise standard spelling of receipt",
+    "difficulty": "easy",
+    "text": "Which spelling correctly names the document showing that payment has been received?",
+    "options": [
+      "Receipt",
+      "Reciept",
+      "Receept",
+      "Receipte"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Receipt is the correct spelling: r-e-c-e-i-p-t, with a silent p.\n\nB. Incorrect. Reciept reverses the e and i after c.\n\nC. Incorrect. Receept replaces i with an unnecessary e.\n\nD. Incorrect. Receipte adds an incorrect extra final e.",
+    "optionRationales": [
+      "Receipt is the correct spelling: r-e-c-e-i-p-t, with a silent p.",
+      "Reciept reverses the e and i after c.",
+      "Receept replaces i with an unnecessary e.",
+      "Receipte adds an incorrect extra final e."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-e04",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Interpret once in a blue moon as occurrence very rarely",
+    "difficulty": "easy",
+    "text": "Asha visits that distant town once in a blue moon. How often does she visit?",
+    "options": [
+      "Every evening",
+      "At a fixed monthly time",
+      "Whenever it rains",
+      "Very rarely"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The expression does not describe daily travel.\n\nB. Incorrect. It refers to rarity, not a regular calendar date.\n\nC. Incorrect. The moon expression is an idiom, not a weather condition.\n\nD. Correct. Once in a blue moon means something happens very infrequently.",
+    "optionRationales": [
+      "The expression does not describe daily travel.",
+      "It refers to rarity, not a regular calendar date.",
+      "The moon expression is an idiom, not a weather condition.",
+      "Once in a blue moon means something happens very infrequently."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-e05",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Recognise an astronomer as a person who studies celestial objects scientifically",
+    "difficulty": "easy",
+    "text": "What is the usual term for a scientist who studies stars, planets and other celestial objects?",
+    "options": [
+      "Geologist",
+      "Archaeologist",
+      "Meteorologist",
+      "Astronomer"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. A geologist studies Earth materials and geological processes.\n\nB. Incorrect. An archaeologist studies past human societies through material remains.\n\nC. Incorrect. A meteorologist studies the atmosphere and weather.\n\nD. Correct. An astronomer scientifically studies celestial objects and related phenomena.",
+    "optionRationales": [
+      "A geologist studies Earth materials and geological processes.",
+      "An archaeologist studies past human societies through material remains.",
+      "A meteorologist studies the atmosphere and weather.",
+      "An astronomer scientifically studies celestial objects and related phenomena."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-e06",
+    "chapterId": "english-vocabulary",
+    "topicId": "phrasal-verbs",
+    "objective": "Interpret put off as delay a planned event",
+    "difficulty": "easy",
+    "text": "The meeting was put off until Friday because the hall was not available. What does put off mean here?",
+    "options": [
+      "Postponed",
+      "Started",
+      "Recorded",
+      "Shortened"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Put off means postpone or delay. The meeting will happen later, on Friday.\n\nB. Incorrect. Starting describes commencement, not delaying a meeting.\n\nC. Incorrect. Recording means capturing information, not changing the date.\n\nD. Incorrect. Shortening changes duration; postponing moves the event to a later time.",
+    "optionRationales": [
+      "Put off means postpone or delay. The meeting will happen later, on Friday.",
+      "Starting describes commencement, not delaying a meeting.",
+      "Recording means capturing information, not changing the date.",
+      "Shortening changes duration; postponing moves the event to a later time."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-e07",
+    "chapterId": "english-grammar",
+    "topicId": "noun-plurals",
+    "objective": "Recognise irregular plural feet of foot",
+    "difficulty": "easy",
+    "text": "Both of my ______ are wet. Choose the correct noun.",
+    "options": [
+      "Foots",
+      "Feet",
+      "Foot",
+      "Feets"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Foots is not the standard plural for human body parts.\n\nB. Correct. Feet is the irregular plural of foot; both and the verb are show that the plural is needed here.\n\nC. Incorrect. Foot is singular, which does not fit both and are.\n\nD. Incorrect. Feet already is plural; no additional -s is needed.",
+    "optionRationales": [
+      "Foots is not the standard plural for human body parts.",
+      "Feet is the irregular plural of foot; both and the verb are show that the plural is needed here.",
+      "Foot is singular, which does not fit both and are.",
+      "Feet already is plural; no additional -s is needed."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-e08",
+    "chapterId": "english-grammar",
+    "topicId": "determiners",
+    "objective": "Choose every before singular noun to refer to all individual members",
+    "difficulty": "easy",
+    "text": "Complete the sentence: ______ student in the class received a worksheet.",
+    "options": [
+      "Many",
+      "Several",
+      "Every",
+      "Both"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Many normally takes a plural count noun, such as students.\n\nB. Incorrect. Several also requires plural students.\n\nC. Correct. Every takes a singular count noun and refers to all members individually: every student.\n\nD. Incorrect. Both refers to exactly two people or things and normally takes a plural count noun.",
+    "optionRationales": [
+      "Many normally takes a plural count noun, such as students.",
+      "Several also requires plural students.",
+      "Every takes a singular count noun and refers to all members individually: every student.",
+      "Both refers to exactly two people or things and normally takes a plural count noun."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-e09",
+    "chapterId": "english-grammar",
+    "topicId": "possessives",
+    "objective": "Select their as possessive determiner preceding a plural noun",
+    "difficulty": "easy",
+    "text": "The volunteers brought ______ own bags to the camp.",
+    "options": [
+      "They",
+      "Their",
+      "Them",
+      "Theirs"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. They is a subject pronoun, not a determiner of a noun.\n\nB. Correct. Their shows that the bags belong to the volunteers and correctly comes before own bags.\n\nC. Incorrect. Them is an object pronoun, not a possessive form.\n\nD. Incorrect. Theirs can stand by itself, but cannot directly modify own bags.",
+    "optionRationales": [
+      "They is a subject pronoun, not a determiner of a noun.",
+      "Their shows that the bags belong to the volunteers and correctly comes before own bags.",
+      "Them is an object pronoun, not a possessive form.",
+      "Theirs can stand by itself, but cannot directly modify own bags."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-e10",
+    "chapterId": "english-grammar",
+    "topicId": "prepositions",
+    "objective": "Identify under as spatial preposition meaning beneath",
+    "difficulty": "easy",
+    "text": "The ball rolled ______ the bed and was no longer visible from above.",
+    "options": [
+      "Under",
+      "During",
+      "Since",
+      "Across"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Under indicates a position beneath the bed, explaining why the ball could not be seen from above.\n\nB. Incorrect. During introduces a period or event, not this spatial relationship.\n\nC. Incorrect. Since introduces a starting time or reason.\n\nD. Incorrect. Across describes movement from one side to another over a surface or area; it does not express beneath the bed.",
+    "optionRationales": [
+      "Under indicates a position beneath the bed, explaining why the ball could not be seen from above.",
+      "During introduces a period or event, not this spatial relationship.",
+      "Since introduces a starting time or reason.",
+      "Across describes movement from one side to another over a surface or area; it does not express beneath the bed."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-e11",
+    "chapterId": "english-grammar",
+    "topicId": "comparatives",
+    "objective": "Use much as an intensifier before comparative adjective",
+    "difficulty": "medium",
+    "text": "This metal box is ______ heavier than the wooden one. Choose the best standard English intensifier.",
+    "options": [
+      "Very",
+      "Too",
+      "Much",
+      "Most"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Very normally modifies the simple adjective, such as very heavy, not heavier.\n\nB. Incorrect. Too normally modifies a simple adjective to express excess; too heavier is not standard here.\n\nC. Correct. Much can modify a comparative: much heavier means heavier by a substantial amount.\n\nD. Incorrect. Most forms a superlative in certain constructions; most heavier is not correct.",
+    "optionRationales": [
+      "Very normally modifies the simple adjective, such as very heavy, not heavier.",
+      "Too normally modifies a simple adjective to express excess; too heavier is not standard here.",
+      "Much can modify a comparative: much heavier means heavier by a substantial amount.",
+      "Most forms a superlative in certain constructions; most heavier is not correct."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-e12",
+    "chapterId": "english-grammar",
+    "topicId": "tenses",
+    "objective": "Distinguish temporary action happening now from habitual action",
+    "difficulty": "medium",
+    "text": "Ravi normally walks to work, but at this moment he ______ for a bus because it is raining.",
+    "options": [
+      "Wait",
+      "Waited",
+      "Waits",
+      "Is waiting"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Wait does not agree with he in present simple and does not show the current temporary action.\n\nB. Incorrect. Waited places the action in the past, contrary to at this moment.\n\nC. Incorrect. Waits describes a habit or regular occurrence rather than the action currently in progress.\n\nD. Correct. Is waiting is present continuous: is plus verb-ing, suitable for an action happening now.",
+    "optionRationales": [
+      "Wait does not agree with he in present simple and does not show the current temporary action.",
+      "Waited places the action in the past, contrary to at this moment.",
+      "Waits describes a habit or regular occurrence rather than the action currently in progress.",
+      "Is waiting is present continuous: is plus verb-ing, suitable for an action happening now."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-e13",
+    "chapterId": "english-grammar",
+    "topicId": "voice",
+    "objective": "Convert simple-past active to passive preserving past time and object",
+    "difficulty": "medium",
+    "text": "Choose the correct passive form: The mechanic repaired the bicycle yesterday.",
+    "options": [
+      "The bicycle is repaired yesterday.",
+      "The bicycle was repaired by the mechanic yesterday.",
+      "The mechanic was repaired by the bicycle yesterday.",
+      "The bicycle has been repaired yesterday."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Is repaired is present simple passive, while yesterday fixes past time.\n\nB. Correct. The active object bicycle becomes the passive subject. Was + repaired retains the simple past, with by the mechanic preserving the agent.\n\nC. Incorrect. This wrongly swaps the roles, making the mechanic the object receiving the repair.\n\nD. Incorrect. Has been repaired is present perfect; it is not the natural construction with the definite completed time yesterday.",
+    "optionRationales": [
+      "Is repaired is present simple passive, while yesterday fixes past time.",
+      "The active object bicycle becomes the passive subject. Was + repaired retains the simple past, with by the mechanic preserving the agent.",
+      "This wrongly swaps the roles, making the mechanic the object receiving the repair.",
+      "Has been repaired is present perfect; it is not the natural construction with the definite completed time yesterday."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-e14",
+    "chapterId": "english-grammar",
+    "topicId": "reported-speech",
+    "objective": "Report a present reporting verb without unnecessary tense backshift",
+    "difficulty": "medium",
+    "text": "Meena says, 'I enjoy gardening.' What is the standard indirect form?",
+    "options": [
+      "Meena says that she enjoys gardening.",
+      "Meena says that I enjoys gardening.",
+      "Meena says that she enjoy gardening.",
+      "Meena said that she enjoyed gardening."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. With present reporting verb says, the present habit remains enjoys. I changes to she and the clause uses normal statement order.\n\nB. Incorrect. The pronoun should refer to Meena, not the reporter, and I does not take enjoys.\n\nC. Incorrect. She requires the third-person singular form enjoys in present simple.\n\nD. Incorrect. This changes says to said and shifts the habit into a past-report construction, which does not preserve the given sentence.",
+    "optionRationales": [
+      "With present reporting verb says, the present habit remains enjoys. I changes to she and the clause uses normal statement order.",
+      "The pronoun should refer to Meena, not the reporter, and I does not take enjoys.",
+      "She requires the third-person singular form enjoys in present simple.",
+      "This changes says to said and shifts the habit into a past-report construction, which does not preserve the given sentence."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-e15",
+    "chapterId": "english-grammar",
+    "topicId": "conditionals",
+    "objective": "Use present simple in if clause of realistic future conditional",
+    "difficulty": "medium",
+    "text": "Choose the standard form for a realistic future possibility: If the rain ______ before noon, we will play outside.",
+    "options": [
+      "Will stop",
+      "Stopped",
+      "Stopping",
+      "Stops"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. In a normal first conditional the if-clause uses present tense, rather than will for the future condition.\n\nB. Incorrect. Stopped would normally pair with would in an unreal or less likely conditional.\n\nC. Incorrect. Stopping alone leaves the if-clause without a finite verb.\n\nD. Correct. Stops is present simple in the if-clause; will play gives the future result.",
+    "optionRationales": [
+      "In a normal first conditional the if-clause uses present tense, rather than will for the future condition.",
+      "Stopped would normally pair with would in an unreal or less likely conditional.",
+      "Stopping alone leaves the if-clause without a finite verb.",
+      "Stops is present simple in the if-clause; will play gives the future result."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-e16",
+    "chapterId": "english-grammar",
+    "topicId": "modal-verbs",
+    "objective": "Choose may to make a conventional formal request for permission",
+    "difficulty": "medium",
+    "text": "Which sentence uses a modal verb to ask politely for permission to leave a room?",
+    "options": [
+      "I must leave the room.",
+      "You should leave the room.",
+      "May I leave the room?",
+      "I would leave the room."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Must expresses obligation; it does not ask the listener for permission.\n\nB. Incorrect. Should gives advice to another person.\n\nC. Correct. May I ...? is the conventional polite request for permission.\n\nD. Incorrect. Would describes a conditional or hypothetical action; this statement does not ask permission.",
+    "optionRationales": [
+      "Must expresses obligation; it does not ask the listener for permission.",
+      "Should gives advice to another person.",
+      "May I ...? is the conventional polite request for permission.",
+      "Would describes a conditional or hypothetical action; this statement does not ask permission."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-e17",
+    "chapterId": "english-grammar",
+    "topicId": "conjunctions",
+    "objective": "Use both with and as a correlative conjunction joining two equal items",
+    "difficulty": "medium",
+    "text": "Choose the correct completion: The workshop teaches both reading ______ writing.",
+    "options": [
+      "Or",
+      "And",
+      "But",
+      "Nor"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Or normally pairs with either to present alternatives.\n\nB. Correct. Both ... and joins two included items. Both skills are taught.\n\nC. Incorrect. But expresses contrast, which is not required by both here.\n\nD. Incorrect. Nor normally pairs with neither to exclude two alternatives.",
+    "optionRationales": [
+      "Or normally pairs with either to present alternatives.",
+      "Both ... and joins two included items. Both skills are taught.",
+      "But expresses contrast, which is not required by both here.",
+      "Nor normally pairs with neither to exclude two alternatives."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-e18",
+    "chapterId": "english-vocabulary",
+    "topicId": "confusable-words",
+    "objective": "Distinguish loose as adjective meaning not tight from lose as verb",
+    "difficulty": "medium",
+    "text": "Choose the word for a screw that is not tight: The mechanic found a ______ screw.",
+    "options": [
+      "Lose",
+      "Loss",
+      "Loose",
+      "Lost"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Lose is a verb meaning fail to keep or find something.\n\nB. Incorrect. Loss is a noun referring to deprivation or something lost.\n\nC. Correct. Loose describes something not firmly attached or tight, fitting screw here.\n\nD. Incorrect. Lost would mean missing or unable to be found; the mechanic has found it.",
+    "optionRationales": [
+      "Lose is a verb meaning fail to keep or find something.",
+      "Loss is a noun referring to deprivation or something lost.",
+      "Loose describes something not firmly attached or tight, fitting screw here.",
+      "Lost would mean missing or unable to be found; the mechanic has found it."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-e19",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Extract a specifically identified exception to total inventory from original passage",
+    "difficulty": "medium",
+    "text": "Read: 'The museum has 30 painted bowls. Four are being repaired and six are too fragile to display. The rest will be shown at the exhibition.' Which objects are unsuitable for display because of their condition rather than repair?",
+    "options": [
+      "The six fragile bowls",
+      "The four bowls being repaired",
+      "All 30 bowls",
+      "All bowls shown at the exhibition"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The passage explicitly says six are too fragile to display, distinct from the four being repaired.\n\nB. Incorrect. Four are temporarily unavailable due to repair, a separate reason.\n\nC. Incorrect. The rest are to be shown, so not all 30 are unsuitable.\n\nD. Incorrect. The displayed bowls are the ones not excluded for repair or fragility.",
+    "optionRationales": [
+      "The passage explicitly says six are too fragile to display, distinct from the four being repaired.",
+      "Four are temporarily unavailable due to repair, a separate reason.",
+      "The rest are to be shown, so not all 30 are unsuitable.",
+      "The displayed bowls are the ones not excluded for repair or fragility."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-e20",
+    "chapterId": "english-comprehension",
+    "topicId": "sentence-order",
+    "objective": "Arrange an original paragraph by prerequisite and repeated object references",
+    "difficulty": "medium",
+    "text": "Arrange the sentences in a logical order. P: The gardener noticed a dry patch near the gate. Q: She filled a watering can. R: She used the water to wet the patch. S: Finally, she returned the empty can to its hook.",
+    "options": [
+      "Q–P–S–R",
+      "R–Q–P–S",
+      "P–S–Q–R",
+      "P–Q–R–S"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This fills the can before the motivating observation and returns it before using the water.\n\nB. Incorrect. This uses water before filling the can and places the observation too late.\n\nC. Incorrect. This returns an empty can before filling and using it, conflicting with finally.\n\nD. Correct. The dry patch motivates filling the can, then the water is used, and finally the empty can is put away. The references form a coherent order.",
+    "optionRationales": [
+      "This fills the can before the motivating observation and returns it before using the water.",
+      "This uses water before filling the can and places the observation too late.",
+      "This returns an empty can before filling and using it, conflicting with finally.",
+      "The dry patch motivates filling the can, then the water is used, and finally the empty can is put away. The references form a coherent order."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-e21",
+    "chapterId": "english-grammar",
+    "topicId": "relative-pronouns",
+    "objective": "Use whom as formal object of fronted preposition in relative clause",
+    "difficulty": "difficult",
+    "text": "Choose the standard formal completion: The librarian with ______ I spoke recommended this book.",
+    "options": [
+      "Who",
+      "Whom",
+      "Which",
+      "Whose"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Who is normally the subject form. With a preposition placed directly before it, formal standard English prefers whom.\n\nB. Correct. Whom is the object form used after with for a person: with whom I spoke.\n\nC. Incorrect. Which refers to non-person antecedents in this construction.\n\nD. Incorrect. Whose expresses possession and requires an appropriate noun or possessive construction, not with whose I spoke.",
+    "optionRationales": [
+      "Who is normally the subject form. With a preposition placed directly before it, formal standard English prefers whom.",
+      "Whom is the object form used after with for a person: with whom I spoke.",
+      "Which refers to non-person antecedents in this construction.",
+      "Whose expresses possession and requires an appropriate noun or possessive construction, not with whose I spoke."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-e22",
+    "chapterId": "english-grammar",
+    "topicId": "sentence-improvement",
+    "objective": "Use statement word order in an embedded interrogative after Do you know",
+    "difficulty": "difficult",
+    "text": "Choose the standard English question.",
+    "options": [
+      "Do you know where is the bus stop?",
+      "Do you know where the bus stop be?",
+      "Do you know where does the bus stop is?",
+      "Do you know where the bus stop is?"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Where is the bus stop? is an independent direct question. Inside Do you know, the embedded question uses statement word order.\n\nB. Incorrect. Be is not the standard present-tense finite verb with the singular subject bus stop.\n\nC. Incorrect. The embedded clause does not use does-support, and does ... is is not grammatical.\n\nD. Correct. The main clause Do you know is interrogative; the subordinate clause uses where + subject the bus stop + verb is.",
+    "optionRationales": [
+      "Where is the bus stop? is an independent direct question. Inside Do you know, the embedded question uses statement word order.",
+      "Be is not the standard present-tense finite verb with the singular subject bus stop.",
+      "The embedded clause does not use does-support, and does ... is is not grammatical.",
+      "The main clause Do you know is interrogative; the subordinate clause uses where + subject the bus stop + verb is."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-e23",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify complacent as excessively satisfied despite a reason for concern",
+    "difficulty": "difficult",
+    "text": "Despite repeated warnings about the loose railing, the manager was complacent and made no repairs. What does complacent mean here?",
+    "options": [
+      "Extremely confused",
+      "Carefully watchful",
+      "Too satisfied to recognise a problem",
+      "Eager to seek improvement"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Complacent does not mean unable to understand, though it may lead to overlooking problems.\n\nB. Incorrect. Being watchful would involve paying attention to the warnings, the opposite of complacency here.\n\nC. Correct. Complacent means self-satisfied and insufficiently concerned about possible problems. Ignoring repeated warnings illustrates this attitude.\n\nD. Incorrect. Eagerness for improvement would encourage repair rather than neglect.",
+    "optionRationales": [
+      "Complacent does not mean unable to understand, though it may lead to overlooking problems.",
+      "Being watchful would involve paying attention to the warnings, the opposite of complacency here.",
+      "Complacent means self-satisfied and insufficiently concerned about possible problems. Ignoring repeated warnings illustrates this attitude.",
+      "Eagerness for improvement would encourage repair rather than neglect."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-e24",
+    "chapterId": "english-comprehension",
+    "topicId": "interpretation",
+    "objective": "Infer collective-credit purpose from a narrative's emphasis on interdependent work",
+    "difficulty": "difficult",
+    "text": "Read: 'The report named the guests who opened the building. When describing its preparation, it instead referred to the cleaners as a team. It described the windows, floors and corridors as equally important and ended by saying that no single task would have made the building ready.' Why did the writer probably refer to cleaners as a team?",
+    "options": [
+      "To emphasise collective contribution",
+      "To suggest that cleaners did no work",
+      "To criticise the guests personally",
+      "To prove that names were unknown"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. By giving equal weight to different tasks and stressing that none was enough on its own, the writer emphasises collective effort over individual credit.\n\nB. Incorrect. Describing the cleaners' completed tasks contradicts the idea that they did no work.\n\nC. Incorrect. The report named the guests; it offers no evidence of personal criticism.\n\nD. Incorrect. The passage does not say the writer lacked the cleaners' names. It suggests emphasis on shared effort rather than individual recognition.",
+    "optionRationales": [
+      "By giving equal weight to different tasks and stressing that none was enough on its own, the writer emphasises collective effort over individual credit.",
+      "Describing the cleaners' completed tasks contradicts the idea that they did no work.",
+      "The report named the guests; it offers no evidence of personal criticism.",
+      "The passage does not say the writer lacked the cleaners' names. It suggests emphasis on shared effort rather than individual recognition."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-e25",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Distinguish an ordinary estimated duration and a possible earlier finish from a firm guaranteed deadline",
+    "difficulty": "difficult",
+    "text": "Read: 'Replacing the floor usually takes three days. If the old tiles come away without damage, we may finish sooner. Please arrange furniture delivery only after receiving our completion message.' Which claim is NOT supported by the notice?",
+    "options": [
+      "A shorter duration is possible under a stated condition.",
+      "The flooring is guaranteed to be finished within three days.",
+      "The notice tells the reader to wait for a message before arranging furniture delivery.",
+      "Three days is the usual duration for the work."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The notice says the work may finish sooner if the old tiles come away without damage. A shorter duration is possible, not promised.\n\nB. Correct. Usually describes what typically happens, not a firm maximum or guarantee. May indicates possibility. The notice provides no definite deadline and asks the reader to wait for confirmation. Therefore this claim is not supported.\n\nC. Incorrect. The final sentence explicitly makes the completion message a prerequisite for arranging furniture delivery.\n\nD. Incorrect. The first sentence gives three days as the usual duration. It does not give a guaranteed deadline.",
+    "optionRationales": [
+      "The notice says the work may finish sooner if the old tiles come away without damage. A shorter duration is possible, not promised.",
+      "Usually describes what typically happens, not a firm maximum or guarantee. May indicates possibility. The notice provides no definite deadline and asks the reader to wait for confirmation. Therefore this claim is not supported.",
+      "The final sentence explicitly makes the completion message a prerequisite for arranging furniture delivery.",
+      "The first sentence gives three days as the usual duration. It does not give a guaranteed deadline."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  }
+]

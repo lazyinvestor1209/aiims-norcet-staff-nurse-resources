@@ -2431,6 +2431,105 @@ def verify_ssc_published_mock(browser):
 
 
 
+def verify_mts_grouped_mock(browser):
+    """Real published MTS pattern with two timed windows, distinct scoring and preserved history."""
+    from datetime import datetime, timezone
+    data=json.loads((site/'ssc-catalog.json').read_bytes())
+    mocks=[m for m in data['mocks'] if m['profileId']=='mts-2025-cbe']
+    assert mocks, 'Reviewed MTS grouped-session mock is required'
+    mock=next(m for m in mocks if m['id']=='mts-2025-cbe-mock-01')
+    assert mock['questions']==90 and mock['minutes']==90 and mock['penalty'] is None
+    assert mock['subjectPenalties']==[0,0,1,1]
+    rows={q['id']:q for q in data['questions']}
+    attempt_key='sarkaripe-exam:ssc:attempts:v1'
+    for width,height in [(1440,900),(390,844)]:
+        with browser.new_context(viewport={'width':width,'height':height},is_mobile=width<600,has_touch=width<600,reduced_motion='reduce',service_workers='block') as context:
+            page=context.new_page()
+            page.clock.install(time=datetime(2026,12,29,12,0,tzinfo=timezone.utc))
+            page.goto(base+'exams.html?exam=ssc&mocks=1&series=mts-2025-cbe',wait_until='domcontentloaded')
+            expect(page.locator('[data-ssc-series="mts-2025-cbe"]')).to_be_visible(timeout=30000)
+            expect(page.locator('.exam-rank-notice')).to_be_visible()
+            expect(page.locator('[data-ssc-mock]')).to_have_count(len(mocks))
+            page.evaluate("""()=>localStorage.setItem('nursing-marks-v1','[]')""")
+            nursing=page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).sort().map(k=>[k,localStorage.getItem(k)]))""")
+            def begin(mode):
+                page.locator(f'[data-ssc-mock="{mock["id"]}"]').get_by_text('Open test',exact=True).click()
+                page.get_by_role('button',name='Start test',exact=True).click()
+                dialog=page.locator('dialog.exam-instructions[open]')
+                dialog.get_by_role('button',name='Next',exact=True).click()
+                dialog.locator('input[name="exam-instructions-mode"][value="'+mode+'"]').check()
+                expect(dialog.locator('.exam-instructions-facts')).to_contain_text('Session I: 0 · Session II: −1')
+                expect(dialog).to_contain_text('90')
+                expect(dialog.locator('.exam-instructions-facts')).to_contain_text('Session I: 120 · Session II: 150' if mode=='strict' else '270 combined practice')
+                dialog.get_by_role('checkbox',name='I have read and understood the instructions.').check()
+                dialog.get_by_role('button',name='I am ready to begin',exact=True).click()
+                expect(page.locator('.ssc-mock-exam')).to_have_attribute('data-ssc-mode',mode,timeout=30000)
+                expect(page.locator('.exam-rank-notice')).to_have_count(0)
+            def select(index,correct):
+                active=page.locator('.ssc-mock-exam')
+                if int(active.get_attribute('data-ssc-question-index'))!=index:
+                    details=active.locator('.exam-simulator-palette-disclosure')
+                    if details.count() and details.get_attribute('open') is None:
+                        details.locator('summary').click()
+                    active.locator(f'[data-question-index="{index}"]').click()
+                expect(active).to_have_attribute('data-ssc-question-index',str(index))
+                q=rows[mock['questionIds'][index]]
+                expect(active.locator('.ssc-mock-stem')).to_have_text(q['text'])
+                active.locator('input[name=ssc-mock-choice]').nth(q['answer'] if correct else (q['answer']+1)%4).check()
+            def attempts():
+                return page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)
+            begin('strict')
+            expect(page.locator('.ssc-mock-header-copy')).to_contain_text('Session 1 of 2')
+            select(0,True);select(20,False)
+            locked=page.locator('.ssc-mock-exam [data-question-index="40"]')
+            if locked.count(): expect(locked).to_be_disabled()
+            started=attempts()[0]['startedAt']
+            page.clock.fast_forward(max(0,int(started+45*60000-page.evaluate('Date.now()'))+1100))
+            expect(page.locator('.ssc-mock-header-copy')).to_contain_text('Session 2 of 2',timeout=10000)
+            locked=page.locator('.ssc-mock-exam [data-question-index="20"]')
+            if locked.count(): expect(locked).to_be_disabled()
+            select(40,True);select(65,False)
+            page.once('dialog',lambda d:d.accept())
+            page.get_by_role('button',name='Submit test',exact=True).click()
+            result=page.locator('#ssc-mock-result')
+            expect(result).to_have_attribute('data-score','2',timeout=30000)
+            expect(result).to_have_attribute('data-right','2')
+            expect(result).to_contain_text('Session I · 3 / 120')
+            expect(result).to_contain_text('Session II · 2 / 150')
+            strict=attempts()[0];assert strict['profileSnapshot']['mins']==[] and len(strict['profileSnapshot']['timedWindows'])==2
+            page.reload(wait_until='domcontentloaded')
+            expect(result).to_have_attribute('data-score','2',timeout=30000)
+            assert attempts()==[strict]
+            page.goto(base+'exams.html?exam=ssc&mocks=1&series=mts-2025-cbe',wait_until='domcontentloaded')
+            begin('flexible')
+            expect(page.locator('#ssc-mock-section-timer:visible')).to_have_count(0)
+            select(89,True);select(0,True);select(20,False);select(40,False)
+            page.get_by_role('button',name='Pause timer',exact=True).click()
+            paused=next(a for a in attempts() if a['mode']=='flexible')
+            page.clock.fast_forward(60000)
+            assert next(a for a in attempts() if a['mode']=='flexible')['elapsedMs']==paused['elapsedMs']
+            page.get_by_role('button',name='Resume timer',exact=True).click()
+            page.once('dialog',lambda d:d.accept())
+            page.get_by_role('button',name='Submit test',exact=True).click()
+            expect(result).to_have_attribute('data-score','5',timeout=30000)
+            expect(result).to_contain_text('Combined practice score')
+            expect(result).to_contain_text('5 / 270')
+            assert next(a for a in attempts() if a['mode']=='strict')==strict
+            prior=attempts()
+            page.goto(base+'exams.html?exam=ssc&mocks=1&series=mts-2025-cbe',wait_until='domcontentloaded')
+            begin('strict')
+            new_attempt=next(a for a in attempts() if a['id'] not in {x['id'] for x in prior})
+            page.clock.fast_forward(max(0,int(new_attempt['startedAt']+90*60000-page.evaluate('Date.now()'))+1100))
+            expect(result).to_have_attribute('data-score','0',timeout=30000)
+            expect(result).to_have_attribute('data-blank','90')
+            finished=next(a for a in attempts() if a['id']==new_attempt['id'])
+            assert finished['result']['elapsedMs']==90*60000 and finished['result']['blank']==90
+            assert all(next(a for a in attempts() if a['id']==old['id'])==old for old in prior)
+            assert page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).sort().map(k=>[k,localStorage.getItem(k)]))""")==nursing
+            no_overflow(page)
+            print(f'MTS real grouped sessions and strict/flexible score preservation {width}x{height} passed.',flush=True)
+
+
 def verify_stable_workspace_paint(browser):
     probe = """(() => {
       const result = window.__workspacePaint = {guardSeen:false, frames:0, wrongFrames:[]};
@@ -2506,6 +2605,7 @@ try:
         verify_ssc_full_mock_fixture(browser)
         verify_ssc_v2_network_and_offline(browser)
         verify_ssc_published_mock(browser)
+        verify_mts_grouped_mock(browser)
         verify_study_backup(browser)
         desktop = browser.new_context(viewport={"width": 1440, "height": 900})
         page = desktop.new_page()

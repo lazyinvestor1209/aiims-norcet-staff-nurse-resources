@@ -1728,6 +1728,26 @@
       "path": "mocks/chsl-2026-tier1-mock-02/general-awareness.json",
       "sha256": "caa05f7a99dd47548d49c785c6998229196d86dc1f416ef51bdc219c229b41dd",
       "count": 25
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-01/quant.json",
+      "count": 20,
+      "sha256": "de5c62348be264327fde23875a4d843544c32743253c4d22a4d828592ce55234"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-01/reasoning.json",
+      "count": 20,
+      "sha256": "5922f90dbe9e53a06d36390f5e34bd98199dcd76260337e2292baa3e7c1d7ab2"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-01/general-awareness.json",
+      "count": 25,
+      "sha256": "74e49f38f6858b40df22ecb7de5f1344e7316d5d3f85a7a790008d68f6013765"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-01/english.json",
+      "count": 25,
+      "sha256": "77fc7209200d075fd66222ab5c08973e5fb845ac8544b849041e981e2288b2e8"
     }
   ],
   "mockManifests": [
@@ -1775,12 +1795,17 @@
       "path": "mocks/chsl-2026-tier1-mock-02/manifest.json",
       "sha256": "564289bd36cd054183296a7c409155d40293c4c32669d7131698d4afb9f8dfa0",
       "count": 1
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-01/manifest.json",
+      "count": 1,
+      "sha256": "12c92db9c8ad13b72b24269e7308f9d1ec17b5903e3c4ceafd350588ba6e9b6b"
     }
   ],
   "expectedCounts": {
-    "questionCount": 1140,
+    "questionCount": 1230,
     "practiceQuestionCount": 240,
-    "mockQuestionCount": 900,
-    "mockCount": 9
+    "mockQuestionCount": 990,
+    "mockCount": 10
   }
 }
