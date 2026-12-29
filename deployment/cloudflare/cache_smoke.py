@@ -53,8 +53,10 @@ def snapshot(server):
 def ready(page, selector):
     expect(page.locator(selector).first).to_be_visible(timeout=30000)
     expect(page.locator("html")).not_to_have_attribute("data-workspace-boot","pending")
-    if selector=="#progress-filter":
-        expect(page.locator(selector)).to_be_enabled(timeout=30000)
+    if selector=="#progress-filter-toggle":
+        expect(page.locator("#progress-filter")).to_be_enabled(timeout=30000)
+        expect(page.locator("#progress-list")).to_have_attribute("aria-busy","false")
+        expect(page.locator(".completion-chapter").first).to_be_visible()
     page.evaluate("()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))")
 
 def traffic(page, server, step_name, click, selector):
@@ -95,7 +97,7 @@ def check(browser,width,baseline):
           for(const [k,v] of Object.entries(seed))localStorage.setItem(k,v);return seed}""")
         def nav(title):
             return lambda:page.locator(f'.studio-nav a[title="{title}"]').click()
-        for title,selector,query in [("My Progress","#progress-filter","progress=1"),("Metrics","#metrics-totals","metrics=1"),("Library","#chapters .chapter","library=1")]:
+        for title,selector,query in [("My Progress","#progress-filter-toggle","progress=1"),("Metrics","#metrics-totals","metrics=1"),("Library","#chapters .chapter","library=1")]:
             hit,timing,ms=traffic(page,server,label+" Nursing "+title,nav(title),selector)
             assert query in page.url and "exam=ssc" not in page.url
             if baseline:
