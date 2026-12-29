@@ -718,12 +718,12 @@
     ],
     "answer": 0,
     "optionRationales": [
-      "The right triangles ACD and CBD are similar, which gives CD² = AD × DB. Substitute: CD²=9×16=144, so CD=12 cm. The whole hypotenuse AB=9+16=25 cm. Use AB as base and CD as perpendicular height: area=(1/2)×25×12=150 cm².",
+      "The right triangles ACD and CBD are similar. Their corresponding sides give CD/AD = DB/CD. Cross-multiply: CD × CD = AD × DB, or CD² = AD × DB. Substitute: CD²=9×16=144, so CD=12 cm. The whole hypotenuse AB=9+16=25 cm. Use AB as base and CD as perpendicular height: area=(1/2)×25×12=150 cm².",
       "This is base × height, omitting the triangle's factor 1/2.",
       "This is the product of AD and DB divided by two; those segments are collinear, not perpendicular legs.",
       "This would use height 10 cm. The geometric-mean altitude is 12 cm."
     ],
-    "rationale": "A. Correct. The right triangles ACD and CBD are similar, which gives CD² = AD × DB. Substitute: CD²=9×16=144, so CD=12 cm. The whole hypotenuse AB=9+16=25 cm. Use AB as base and CD as perpendicular height: area=(1/2)×25×12=150 cm².\n\nB. Incorrect. This is base × height, omitting the triangle's factor 1/2.\n\nC. Incorrect. This is the product of AD and DB divided by two; those segments are collinear, not perpendicular legs.\n\nD. Incorrect. This would use height 10 cm. The geometric-mean altitude is 12 cm.",
+    "rationale": "A. Correct. The right triangles ACD and CBD are similar. Their corresponding sides give CD/AD = DB/CD. Cross-multiply: CD × CD = AD × DB, or CD² = AD × DB. Substitute: CD²=9×16=144, so CD=12 cm. The whole hypotenuse AB=9+16=25 cm. Use AB as base and CD as perpendicular height: area=(1/2)×25×12=150 cm².\n\nB. Incorrect. This is base × height, omitting the triangle's factor 1/2.\n\nC. Incorrect. This is the product of AD and DB divided by two; those segments are collinear, not perpendicular legs.\n\nD. Incorrect. This would use height 10 cm. The geometric-mean altitude is 12 cm.",
     "reviewed": false,
     "source": {
       "kind": "original",

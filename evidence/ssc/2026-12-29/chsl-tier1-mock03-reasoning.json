@@ -261,7 +261,7 @@
     "topicId": "arrangement",
     "objective": "Identify the middle object from a stated immediate predecessor and immediate successor in a line",
     "difficulty": "easy",
-    "text": "Three files—Red, Blue and Green—are on a shelf from left to right. Blue is immediately to the right of Red, and Green is immediately to the right of Blue. Which file is in the middle?",
+    "text": "There are exactly three files, one Red, one Blue and one Green, placed on a shelf in a single row. Blue is immediately to the right of Red, and Green is immediately to the right of Blue. Which file is in the middle?",
     "options": [
       "Red",
       "Green",
