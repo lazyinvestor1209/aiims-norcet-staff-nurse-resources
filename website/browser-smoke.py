@@ -2,7 +2,7 @@
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from functools import partial
 from pathlib import Path
-import json, tempfile, re
+import json, tempfile, time, re
 from threading import Thread
 from urllib.parse import urljoin, urlencode, unquote, urlsplit, quote
 from playwright.sync_api import sync_playwright, expect
@@ -2354,9 +2354,77 @@ def verify_ssc_published_mock(browser):
             print(f"SSC four real 100-question mocks and practice banks {width}x{height}: exact published entry, options, score, reload, practice isolation and separate counts passed.",flush=True)
 
 
+def verify_stable_workspace_paint(browser):
+    probe = """(() => {
+      const result = window.__workspacePaint = {guardSeen:false, frames:0, wrongFrames:[]};
+      const visible = el => {
+        if(!el || !el.getClientRects().length) return false;
+        for(let n=el;n;n=n.parentElement){
+          const style=getComputedStyle(n);
+          if(style.visibility==='hidden'||style.display==='none'||Number(style.opacity)===0)return false;
+        }
+        return true;
+      };
+      new MutationObserver(records=>{
+        if(records.some(r=>r.attributeName==='data-workspace-boot' && r.oldValue===null))result.guardSeen=true;
+      }).observe(document,{subtree:true,attributes:true,attributeOldValue:true,attributeFilter:['data-workspace-boot']});
+      function frame(){
+        const root=document.documentElement;
+        if(document.body && [...document.styleSheets].some(s=>s.href?.includes('studio.css'))){
+          result.frames++;
+          if(root.dataset.workspaceBoot==='pending')result.guardSeen=true;
+          const wrong=Array.from(document.querySelectorAll('.topbar nav:not(.studio-nav),#exam-main > section[aria-label="Exam workspaces"]')).filter(visible);
+          if(wrong.length)result.wrongFrames.push(wrong.map(e=>e.textContent.slice(0,120)).join(' | '));
+        }
+        requestAnimationFrame(frame);
+      }
+      requestAnimationFrame(frame);
+    })()"""
+    cases=[("?exam=nursing&library=1","studio.js","#library","My Progress","#progress-page"),
+           ("exams.html?exam=ssc&library=1","exam-workspace.js","#exam-main","Metrics","#metrics")]
+    for width,height in [(1440,900),(390,844)]:
+        for route,script,initial,next_title,after in cases:
+            with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="no-preference") as ctx:
+                ctx.add_init_script(probe)
+                page=ctx.new_page()
+                def delay(request):
+                    time.sleep(.85)
+                    request.continue_()
+                page.route("**/"+script+"?*",delay)
+                def assert_paint():
+                    expect(page.locator("html")).not_to_have_attribute("data-workspace-boot","pending")
+                    page.evaluate("()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))")
+                    report=page.evaluate("window.__workspacePaint")
+                    assert report['guardSeen'] and report['frames']>0, report
+                    assert not report['wrongFrames'], f"Transient old workspace links rendered: {report}"
+                page.goto(base+route)
+                expect(page.locator(initial)).to_be_visible()
+                assert_paint()
+                page.locator('.studio-nav a[title="'+next_title+'"]').click()
+                expect(page.locator(after)).to_be_visible()
+                assert_paint()
+                page.reload()
+                expect(page.locator(after)).to_be_visible()
+                assert_paint()
+                no_overflow(page)
+    # Failed or disabled scripts must not strand users on an invisible page.
+    with browser.new_context() as ctx:
+        page=ctx.new_page()
+        page.route("**/exam-workspace.js?*",lambda request:request.abort())
+        page.goto(base+"exams.html?exam=all")
+        expect(page.locator("html")).not_to_have_attribute("data-workspace-boot","pending")
+        expect(page.locator('#exam-main > section[aria-label="Exam workspaces"]')).to_be_visible()
+    with browser.new_context(java_script_enabled=False) as ctx:
+        page=ctx.new_page()
+        page.goto(base+"exams.html?exam=all")
+        expect(page.locator('#exam-main > section[aria-label="Exam workspaces"]')).to_be_visible()
+    print("Stable workspace paint: delayed Nursing/SSC scripts, sidebar clicks, refresh, mobile/desktop, failed and disabled JavaScript passed.",flush=True)
+
+
 try:
     with sync_playwright() as p:
         browser = p.chromium.launch()
+        verify_stable_workspace_paint(browser)
         verify_exam_switcher(browser)
         verify_ssc_full_mock_fixture(browser)
         verify_ssc_v2_network_and_offline(browser)

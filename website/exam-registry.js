@@ -74,7 +74,24 @@
   if(desc&&selection.id==='ssc')desc.content=pending?'Explore upcoming SSC exam preparation on SarkariPe. SSC study resources are being prepared.':'Prepare for SSC exams on SarkariPe. Browse reviewed practice questions and currently published mock tests.';
   else if(desc&&selection.id==='all')desc.content='Prepare for NORCET, Staff Nurse and SSC with SarkariPe. Find free chapter-wise practice, mock tests, answer explanations and independent study resources.';
  }
+ // Do not paint the legacy fallback shell while the deferred workspace builds
+ // its real navigation. No-JS users keep the original crawlable HTML, and a
+ // failed script always releases the guard at DOMContentLoaded (or timeout).
+ let startupTimer=null;
+ function finishStartup(){
+  const d=global.document;
+  if(startupTimer!==null){global.clearTimeout(startupTimer);startupTimer=null;}
+  if(d?.documentElement)delete d.documentElement.dataset.workspaceBoot;
+ }
+ function holdStartup(){
+  const d=global.document;
+  if(d?.readyState!=='loading'||typeof d.addEventListener!=='function')return;
+  d.documentElement.dataset.workspaceBoot='pending';
+  d.addEventListener('DOMContentLoaded',finishStartup,{once:true});
+  startupTimer=global.setTimeout(finishStartup,8000);
+ }
  function boot(entry){
+  holdStartup();
   const url=new URL(global.location.href),selection=resolve(url,getPreference()),p=url.searchParams;
   global.document.documentElement.dataset.exam=selection.id;
   // Persist only explicit valid choices, never legacy deep links or conflict URLs.
@@ -125,5 +142,5 @@
   const header=global.document.querySelector('.topbar');
   if(header&&typeof global.MutationObserver==='function')new global.MutationObserver(fix).observe(header,{childList:true,subtree:true});
  }
- global.SarkariPeExams=Object.freeze({families,preferenceKey,family,valid,getPreference,setPreference,resolve,viewOf,href,boot,mountSwitcher,bindNursingHome});
+ global.SarkariPeExams=Object.freeze({families,preferenceKey,family,valid,getPreference,setPreference,resolve,viewOf,href,boot,finishStartup,mountSwitcher,bindNursingHome});
 })(typeof window==='undefined'?globalThis:window);

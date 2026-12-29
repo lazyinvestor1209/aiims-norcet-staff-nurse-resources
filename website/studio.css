@@ -353,14 +353,11 @@ body{background-image:none}
 @media(prefers-reduced-motion:no-preference){
  .studio-react :is(.studio-action,.reader-progress-link,.completion-chapter-actions>a,.completion-chapter-actions>button,.metric-tile>a,.chapter-links a,.quiz-option,.video-done-toggle){transition:background-color .18s ease,border-color .18s ease,box-shadow .18s ease,transform .14s ease}
  .studio-react :is(.studio-action,.reader-progress-link,.chapter-links a,.quiz-option,.video-done-toggle):active{transform:scale(.985)}
- .studio-react :is(#library,#progress-page,#metrics,#reader):not([hidden]){animation:studio-soft-in .22s ease-out}
+ /* Route changes should not fade or move the entire study pane. */
+ .studio-react :is(#library,#progress-page,#metrics,#reader):not([hidden]){animation:none}
  .studio-react :is(.chapter-card-details,.completion-category,.progress-video-folder,.progress-video-topic)[open]>:not(summary){animation:studio-soft-in .19s ease-out}
  .studio-react #reader .quiz-panel[data-view=practice] .practice-body>.question-meta{animation:studio-soft-in .18s ease-out}
  @keyframes studio-soft-in{from{opacity:.65;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
- @supports(animation-timeline:view()){
-  .studio-react :is(#library .study-area-panel,#progress-page .completion-chapter,#metrics .study-panel){animation:studio-scroll-in linear both;animation-timeline:view();animation-range:entry 0% entry 13%}
-  @keyframes studio-scroll-in{from{opacity:.8;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
- }
 }
 @media(prefers-reduced-motion:reduce){.studio-react *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 .studio-react #reader :is(.index-link-list,.index-resource-group,.study-ui) :is(a.file-card,a.recent-card,a.reader-progress-link),.studio-react #reader .index-link-list>a{text-decoration:none!important}
@@ -721,3 +718,16 @@ html.studio-react #home .hero-mock-series::before{width:23px;height:23px;justify
  html.studio-react body:not(.master-series-page) .studio-nav .nav-more>summary{min-width:0;min-height:55px;padding-inline:1px}
 }
 @media(min-width:701px){.studio-react #home .hero h1{font-size:clamp(28px,3.1vw,40px)}}
+
+/* Stable initial paint for every interactive workspace. The marker exists only
+   while JavaScript is mounting the selected route, never on public SEO pages
+   or when JavaScript is disabled. Keep the saved theme and original links. */
+html[data-workspace-boot="pending"] body > :is(.topbar,main,footer){visibility:hidden!important;pointer-events:none}
+html[data-workspace-boot="pending"] body::before{content:"";position:fixed;inset:0 0 auto;height:var(--studio-top);background:var(--paper);border-bottom:1px solid var(--line);pointer-events:none}
+@media(min-width:701px){html[data-workspace-boot="pending"] body::after{content:"";position:fixed;inset:var(--studio-top) auto 0 0;width:var(--rail);background:var(--paper);border-right:1px solid var(--line);pointer-events:none}}
+/* Browser-native same-origin paint handoff; not a client-side router. Avoid
+   a full-page opacity crossfade, and leave reduced-motion browsers untouched. */
+@media(prefers-reduced-motion:no-preference){
+ @view-transition{navigation:auto}
+ ::view-transition-group(root),::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+}
