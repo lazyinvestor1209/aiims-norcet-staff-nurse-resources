@@ -127,7 +127,7 @@ def verify_daily_preview(root,folder,ledger,bank,expected_id=None,allow_pair_slo
 class TemporaryDailyReelMedia:
     """Host only the approved current nominal Reel MP4 and cover."""
     def __init__(self,root,folder,slot):
-        if not re.fullmatch(r"reel-[0-9]{4}-[0-9]{2}-[0-9]{2}-(07|20|22)",slot):
+        if not re.fullmatch(r"reel-[0-9]{4}-[0-9]{2}-[0-9]{2}-(07|20|22|manual-nursing-[1-9][0-9]*)",slot):
             raise RuntimeError("Invalid daily Reel slot.")
         self.repo=root;self.ref="refs/heads/sarkaripe-social-media/"+slot
         if run_git(root,"ls-remote","--heads","origin",self.ref):
@@ -153,8 +153,13 @@ class TemporaryDailyReelMedia:
             run_git(self.repo,"push",f"--force-with-lease={self.ref}:{self.commit}","origin",":"+self.ref)
         elif current: print("Daily Reel media ref changed; retained for reconciliation.")
 
-def require_trigger():
-    return event_trigger(dt.datetime.now(TZ))
+def require_trigger(*,initial=True):
+    now=dt.datetime.now(TZ)
+    trigger=event_trigger(now,initial=initial)
+    if trigger.mode=="manual":
+        from manual_publish_event import manual_event,verify_live_manual
+        verify_live_manual(manual_event("nursing",now,initial=initial))
+    return trigger
 
 def paused():
     return any(os.environ.get(k,"") not in ("","true") for k in ("IG_PUBLISH_ENABLED","IG_REEL_PUBLISH_ENABLED"))
@@ -311,12 +316,16 @@ def publish_daily(root):
             folder=Path(td)
             questions,caption,hashes,metadata=prepare_reel(root,folder,state.data,bank,trigger.day,trigger.hour,gemini=True)
             verify_nursing_account(meta,user)
-            if require_trigger()!=trigger or paused():raise RuntimeError("Daily Reel authorization changed before reservation.")
+            if require_trigger(initial=False)!=trigger or paused():raise RuntimeError("Daily Reel authorization changed before reservation.")
             check_checkout(root)
             entry={"status":"reserved",**metadata,"nominal_slot":False,
                    "nominal_ist":f"{trigger.hour:02d}:00","local_date":trigger.day.isoformat(),"trigger":trigger.mode,
                    "owner_comment_id":trigger.comment_id,"github_run_id":trigger.run_id,
                    "caption":caption,"asset_sha256":hashes,"permalink_verified":False}
+            if trigger.mode=="manual":
+                entry.update(publishing_source="manual_comment",content_type=trigger.manual_command)
+                # This is intentionally not a nominal IST slot, despite reusing its renderer.
+                entry.pop("nominal_ist",None)
             state.data["slots"][trigger.slot]=entry
             if questions:
                 remember_questions(state.data,questions,bank)
@@ -333,7 +342,7 @@ def publish_daily(root):
             urls=hosted.urls();verify_public_media(urls,hashes,folder)
             container=build_reel(meta,user,urls,caption)
             verify_nursing_account(meta,user)
-            if require_trigger()!=trigger or paused():raise RuntimeError("Daily Reel authorization changed before intent.")
+            if require_trigger(initial=False)!=trigger or paused():raise RuntimeError("Daily Reel authorization changed before intent.")
             check_checkout(root)
             entry.update(status="publishing",creation_id=container)
             intent_started=True

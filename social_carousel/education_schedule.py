@@ -254,11 +254,18 @@ def paired_question_for_day(bank,ledger,day,near_duplicate,historical_stems,root
         raise RuntimeError("Morning paired fact changed or consumed; no Reel.")
     return q
 
-def prepare_education(bank,ledger,h,day,promo,near_duplicate,historical_stems,root,*,gemini=False,require_gemini=False):
+def prepare_education(bank,ledger,h,day,promo,near_duplicate,historical_stems,root,*,gemini=False,require_gemini=False,standalone=False):
     """Same five-value return contract as publisher.prepare_slot."""
     from gemini_concept import render_or_fallback
     used=_used_concepts(ledger)
-    if h==6:
+    if h==6 and standalone:
+        remaining=[l for l in (*LESSONS,*MORNING_LESSONS) if l["id"] not in used]
+        if not remaining: raise RuntimeError("No unused reviewed standalone concept.")
+        lesson=remaining[0]; _reserve_low("STANDALONE_CONCEPT",len(remaining)-1)
+        lesson,slides,origin=render_or_fallback(lesson,"concept",render_lesson,gemini=gemini,required=require_gemini)
+        cap=lesson_caption(lesson)
+        metadata={"content_mode":"concept","concept_id":lesson["id"]}
+    elif h==6:
         pairs,facts=_pair_facts(root)
         eligible=[(lesson,facts[qid]) for lesson in (*LESSONS,*MORNING_LESSONS) if lesson["id"] not in used
                   and lesson["id"] not in REVISION_EXAMPLES
