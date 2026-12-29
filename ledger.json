@@ -65,7 +65,8 @@
       "media_commit": "cae26980634b3a534842f6b82398ac35a1d85565",
       "media_id": "18149965249516290",
       "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-29-1400",
-      "permalink_verified": false,
+      "permalink": "https://www.instagram.com/p/DhhrOYJEQmi/",
+      "permalink_verified": true,
       "questions": [
         "en-vocab-23",
         "en-vocab-30",
@@ -84,7 +85,8 @@
         "Vocabulary",
         "Vocabulary"
       ],
-      "trigger": "owner_recovery"
+      "trigger": "owner_recovery",
+      "verified_at": "2026-12-29T08:43:33.011321+00:00"
     },
     "2026-12-29-cron-test-exams": {
       "creation_id": "17891028210533697",
