@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m10-e01",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify timid as showing lack of confidence or courage in a social situation",
+    "difficulty": "easy",
+    "text": "The new employee was timid and hardly spoke during the meeting, although she had useful ideas. What does timid mean?",
+    "options": [
+      "Frank and outspoken",
+      "Shy and lacking confidence",
+      "Careless",
+      "Timely"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Frank and outspoken describes someone willing to speak openly, unlike her behaviour here.",
+      "Timid describes someone who lacks courage or confidence. Her hesitation to speak supports this meaning.",
+      "Careless means not paying enough attention. The sentence gives no evidence that her work was careless.",
+      "Timely means happening at a suitable or expected time. No timing problem is mentioned."
+    ],
+    "rationale": "A. Incorrect. Frank and outspoken describes someone willing to speak openly, unlike her behaviour here.\n\nB. Correct. Timid describes someone who lacks courage or confidence. Her hesitation to speak supports this meaning.\n\nC. Incorrect. Careless means not paying enough attention. The sentence gives no evidence that her work was careless.\n\nD. Incorrect. Timely means happening at a suitable or expected time. No timing problem is mentioned.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-e02",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Recognise cautious as the contextual opposite of reckless conduct",
+    "difficulty": "easy",
+    "text": "Choose the antonym of reckless in 'a reckless decision to ignore all safety warnings'.",
+    "options": [
+      "Rash",
+      "Thoughtless",
+      "Hasty",
+      "Cautious"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Rash means acting without considering consequences, so it is close to reckless.",
+      "Thoughtless suggests insufficient consideration of consequences, not the opposite.",
+      "Hasty means done too quickly without enough thought, which is similar to reckless here.",
+      "Cautious means careful to avoid danger, the opposite of ignoring safety warnings."
+    ],
+    "rationale": "A. Incorrect. Rash means acting without considering consequences, so it is close to reckless.\n\nB. Incorrect. Thoughtless suggests insufficient consideration of consequences, not the opposite.\n\nC. Incorrect. Hasty means done too quickly without enough thought, which is similar to reckless here.\n\nD. Correct. Cautious means careful to avoid danger, the opposite of ignoring safety warnings.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-e03",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Recognise the standard spelling of committee with double m double t and double e",
+    "difficulty": "easy",
+    "text": "Select the correctly spelled word for a group appointed to perform a specific task.",
+    "options": [
+      "committee",
+      "committe",
+      "comittee",
+      "commitee"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Committee contains two m letters, two t letters and two final e letters.",
+      "Committe has only one final e. The word ends with two e letters.",
+      "Comittee incorrectly uses only one m. The standard spelling has two.",
+      "Commitee has double m but only one t. Committee requires double t."
+    ],
+    "rationale": "A. Correct. Committee contains two m letters, two t letters and two final e letters.\n\nB. Incorrect. Committe has only one final e. The word ends with two e letters.\n\nC. Incorrect. Comittee incorrectly uses only one m. The standard spelling has two.\n\nD. Incorrect. Commitee has double m but only one t. Committee requires double t.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-e04",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Interpret hit the nail on the head as identifying an issue exactly",
+    "difficulty": "easy",
+    "text": "When Leena said that unclear instructions were causing delays, her supervisor replied, 'You have hit the nail on the head.' What did the supervisor mean?",
+    "options": [
+      "Leena had damaged a wooden surface",
+      "Leena had spoken too loudly",
+      "Leena had identified the problem exactly",
+      "Leena had caused the delays deliberately"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The phrase refers figuratively to an accurate observation, not literally to carpentry.",
+      "The expression says nothing about how loudly she spoke.",
+      "The idiom means identifying something precisely. Leena correctly pinpointed the cause of the delays.",
+      "The supervisor praised the diagnosis, rather than accusing Leena of creating the problem."
+    ],
+    "rationale": "A. Incorrect. The phrase refers figuratively to an accurate observation, not literally to carpentry.\n\nB. Incorrect. The expression says nothing about how loudly she spoke.\n\nC. Correct. The idiom means identifying something precisely. Leena correctly pinpointed the cause of the delays.\n\nD. Incorrect. The supervisor praised the diagnosis, rather than accusing Leena of creating the problem.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-e05",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Identify an auditor as someone who officially examines financial records",
+    "difficulty": "easy",
+    "text": "Choose the word for a person whose work involves officially examining and checking financial accounts.",
+    "options": [
+      "Editor",
+      "Surveyor",
+      "Curator",
+      "Auditor"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "An editor checks or improves written content, not specifically financial accounts.",
+      "A surveyor measures land or assesses property and other physical conditions. That is a different role.",
+      "A curator manages collections, such as museum exhibits, rather than auditing accounts.",
+      "An auditor checks financial records to assess accuracy and compliance with relevant rules."
+    ],
+    "rationale": "A. Incorrect. An editor checks or improves written content, not specifically financial accounts.\n\nB. Incorrect. A surveyor measures land or assesses property and other physical conditions. That is a different role.\n\nC. Incorrect. A curator manages collections, such as museum exhibits, rather than auditing accounts.\n\nD. Correct. An auditor checks financial records to assess accuracy and compliance with relevant rules.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-e06",
+    "chapterId": "english-vocabulary",
+    "topicId": "phrasal-verbs",
+    "objective": "Interpret put out as extinguish a fire in a stated context",
+    "difficulty": "easy",
+    "text": "The staff used a fire extinguisher to put out a small flame. What does put out mean here?",
+    "options": [
+      "Increase",
+      "Extinguish",
+      "Postpone",
+      "Distribute"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Increase means make something greater. They aimed to stop the flame, not enlarge it.",
+      "Put out means extinguish or stop a fire from burning. The extinguisher supplies the context.",
+      "Postpone means delay an event. The staff were stopping the flame, not delaying it.",
+      "Put out can have other meanings, but distribute is not the meaning when referring to a flame."
+    ],
+    "rationale": "A. Incorrect. Increase means make something greater. They aimed to stop the flame, not enlarge it.\n\nB. Correct. Put out means extinguish or stop a fire from burning. The extinguisher supplies the context.\n\nC. Incorrect. Postpone means delay an event. The staff were stopping the flame, not delaying it.\n\nD. Incorrect. Put out can have other meanings, but distribute is not the meaning when referring to a flame.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-e07",
+    "chapterId": "english-grammar",
+    "topicId": "articles",
+    "objective": "Use the definite article in the conventional expression play the violin when describing musical ability",
+    "difficulty": "easy",
+    "text": "Choose the usual standard expression for musical ability: 'Ravi learned to play ___ violin at school.'",
+    "options": [
+      "an",
+      "some",
+      "the",
+      "a"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "An is used before a vowel sound; violin begins with a consonant sound. The conventional phrase uses the.",
+      "Some expresses an unspecified quantity. It does not complete the conventional expression with violin.",
+      "The conventional expression for playing an instrument is play the violin. It can describe a general ability, not one particular violin.",
+      "A violin can name one instrument, but play a violin is not the usual expression for a general musical ability."
+    ],
+    "rationale": "A. Incorrect. An is used before a vowel sound; violin begins with a consonant sound. The conventional phrase uses the.\n\nB. Incorrect. Some expresses an unspecified quantity. It does not complete the conventional expression with violin.\n\nC. Correct. The conventional expression for playing an instrument is play the violin. It can describe a general ability, not one particular violin.\n\nD. Incorrect. A violin can name one instrument, but play a violin is not the usual expression for a general musical ability.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-e08",
+    "chapterId": "english-grammar",
+    "topicId": "verb-patterns",
+    "objective": "Use a gerund after without to describe an action that did not accompany another action",
+    "difficulty": "easy",
+    "text": "Choose the correct form: 'The visitor left without ___ goodbye.'",
+    "options": [
+      "saying",
+      "say",
+      "said",
+      "to say"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Without is a preposition. When followed by a verb describing an omitted action, the verb takes the -ing form.",
+      "The bare verb say is not appropriate immediately after without.",
+      "Said is a past-tense form or participle. The preposition requires saying here.",
+      "A to-infinitive cannot directly follow without in this construction."
+    ],
+    "rationale": "A. Correct. Without is a preposition. When followed by a verb describing an omitted action, the verb takes the -ing form.\n\nB. Incorrect. The bare verb say is not appropriate immediately after without.\n\nC. Incorrect. Said is a past-tense form or participle. The preposition requires saying here.\n\nD. Incorrect. A to-infinitive cannot directly follow without in this construction.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-e09",
+    "chapterId": "english-grammar",
+    "topicId": "adverbs",
+    "objective": "Identify yesterday as an adverb of time specifying when an event occurred",
+    "difficulty": "easy",
+    "text": "In the sentence 'The mechanic repaired the gate yesterday', what is the grammatical function of yesterday?",
+    "options": [
+      "Conjunction",
+      "Adjective of quality",
+      "Direct object",
+      "Adverb of time"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "A conjunction joins words, phrases or clauses. Yesterday does not join anything in this sentence.",
+      "An adjective describes a noun. Yesterday does not describe the mechanic or the gate here.",
+      "The gate receives the action and is the direct object. Yesterday supplies time information.",
+      "Yesterday tells us when the gate was repaired. It modifies the repair event as an adverb of time."
+    ],
+    "rationale": "A. Incorrect. A conjunction joins words, phrases or clauses. Yesterday does not join anything in this sentence.\n\nB. Incorrect. An adjective describes a noun. Yesterday does not describe the mechanic or the gate here.\n\nC. Incorrect. The gate receives the action and is the direct object. Yesterday supplies time information.\n\nD. Correct. Yesterday tells us when the gate was repaired. It modifies the repair event as an adverb of time.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-e10",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Extract the specific replacement location named in a short notice",
+    "difficulty": "easy",
+    "text": "Read the notice: 'The science exhibition will be held in the auditorium instead of the laboratory because the latter is undergoing repairs. Visitors should enter through the north door.' Where will the exhibition take place?",
+    "options": [
+      "In the laboratory",
+      "In the repair workshop",
+      "In the auditorium",
+      "At the north door itself"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The laboratory is undergoing repairs, so it is not the current venue.",
+      "The repair work concerns the laboratory. No repair workshop is designated as the exhibition venue.",
+      "The notice explicitly replaces the laboratory with the auditorium as the exhibition venue.",
+      "The north door is the entrance, not the location where the exhibition will be held."
+    ],
+    "rationale": "A. Incorrect. The laboratory is undergoing repairs, so it is not the current venue.\n\nB. Incorrect. The repair work concerns the laboratory. No repair workshop is designated as the exhibition venue.\n\nC. Correct. The notice explicitly replaces the laboratory with the auditorium as the exhibition venue.\n\nD. Incorrect. The north door is the entrance, not the location where the exhibition will be held.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-e11",
+    "chapterId": "english-grammar",
+    "topicId": "verb-patterns",
+    "objective": "Use would rather followed by a bare infinitive to express the same subject's preference",
+    "difficulty": "medium",
+    "text": "Choose the correct form: 'I would rather ___ the report now than rush through it tomorrow.'",
+    "options": [
+      "to finish",
+      "finish",
+      "finishing",
+      "finished"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The to-infinitive to finish is not the usual grammatical complement of would rather in this same-subject construction.",
+      "Would rather expresses a preference. With the same subject performing the preferred action, it is followed by a bare infinitive: finish.",
+      "Finishing is a gerund; would rather takes the bare verb here, not an -ing form.",
+      "Finished is a past-tense form or participle. The present preference requires the base form finish."
+    ],
+    "rationale": "A. Incorrect. The to-infinitive to finish is not the usual grammatical complement of would rather in this same-subject construction.\n\nB. Correct. Would rather expresses a preference. With the same subject performing the preferred action, it is followed by a bare infinitive: finish.\n\nC. Incorrect. Finishing is a gerund; would rather takes the bare verb here, not an -ing form.\n\nD. Incorrect. Finished is a past-tense form or participle. The present preference requires the base form finish.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-e12",
+    "chapterId": "english-grammar",
+    "topicId": "subject-verb-agreement",
+    "objective": "Use singular agreement after every repeated before singular nouns joined by and",
+    "difficulty": "medium",
+    "text": "Complete the sentence using standard formal grammar: 'Every cupboard and every drawer ___ labelled with its own number.'",
+    "options": [
+      "is",
+      "were",
+      "are",
+      "have been"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Repeating every before both singular nouns treats each cupboard and drawer individually. Standard formal agreement is singular, so is labelled is appropriate.",
+      "Were is plural past tense, whereas the construction requires singular agreement.",
+      "Are is plural. The repeated every makes the singular agreement appropriate here.",
+      "Have been is plural present-perfect auxiliary agreement. A singular subject would require has been, not have been."
+    ],
+    "rationale": "A. Correct. Repeating every before both singular nouns treats each cupboard and drawer individually. Standard formal agreement is singular, so is labelled is appropriate.\n\nB. Incorrect. Were is plural past tense, whereas the construction requires singular agreement.\n\nC. Incorrect. Are is plural. The repeated every makes the singular agreement appropriate here.\n\nD. Incorrect. Have been is plural present-perfect auxiliary agreement. A singular subject would require has been, not have been.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-e13",
+    "chapterId": "english-grammar",
+    "topicId": "reported-speech",
+    "objective": "Report a direct expression of thanks as thanked with recipient and reason",
+    "difficulty": "medium",
+    "text": "Asha said to Nitin, 'Thank you for carrying my bag.' Choose the best reported version.",
+    "options": [
+      "Asha asked Nitin to thank her for carrying his bag.",
+      "Asha said thank Nitin because she carried his bag.",
+      "Asha thanked Nitin for carrying her bag.",
+      "Asha thanked Nitin to carry her bag."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Asked reverses the intended action: Asha is thanking Nitin, not requesting that he thank her.",
+      "The sentence reverses the agent and ownership, and said thank Nitin is not a grammatical report of the original words.",
+      "Thanked reports the expression of gratitude. For carrying gives the reason, and my changes to her in third-person reporting.",
+      "Thanked takes for followed by the reason in this expression, not to carry, which would imply a different construction."
+    ],
+    "rationale": "A. Incorrect. Asked reverses the intended action: Asha is thanking Nitin, not requesting that he thank her.\n\nB. Incorrect. The sentence reverses the agent and ownership, and said thank Nitin is not a grammatical report of the original words.\n\nC. Correct. Thanked reports the expression of gratitude. For carrying gives the reason, and my changes to her in third-person reporting.\n\nD. Incorrect. Thanked takes for followed by the reason in this expression, not to carry, which would imply a different construction.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-e14",
+    "chapterId": "english-grammar",
+    "topicId": "voice",
+    "objective": "Recognise why an intransitive verb without a direct object cannot be converted into ordinary passive voice",
+    "difficulty": "medium",
+    "text": "Which sentence cannot be changed into an ordinary passive construction without changing its meaning or adding new information?",
+    "options": [
+      "They delivered the parcel.",
+      "The worker repaired the switch.",
+      "Mira painted the wall.",
+      "The child slept peacefully."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The parcel is a direct object, allowing The parcel was delivered by them.",
+      "The switch is a direct object, so The switch was repaired by the worker is a valid passive.",
+      "The wall is a direct object. It can become the subject: The wall was painted by Mira.",
+      "Slept is intransitive in this sentence; peacefully is an adverb and there is no direct object to become the passive subject."
+    ],
+    "rationale": "A. Incorrect. The parcel is a direct object, allowing The parcel was delivered by them.\n\nB. Incorrect. The switch is a direct object, so The switch was repaired by the worker is a valid passive.\n\nC. Incorrect. The wall is a direct object. It can become the subject: The wall was painted by Mira.\n\nD. Correct. Slept is intransitive in this sentence; peacefully is an adverb and there is no direct object to become the passive subject.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-e15",
+    "chapterId": "english-grammar",
+    "topicId": "compound-modifiers",
+    "objective": "Hyphenate a conventional compound adjective made from an adverb and participle before a noun",
+    "difficulty": "medium",
+    "text": "Which version correctly writes the compound adjective before the noun in standard edited English?",
+    "options": [
+      "A well-known scientist spoke at the seminar.",
+      "A well, known scientist spoke at the seminar.",
+      "A well known scientist spoke at the seminar.",
+      "A well-known-scientist spoke at the seminar."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Well-known is a conventional compound adjective before scientist. The hyphen shows that well and known work together as one modifier.",
+      "The comma wrongly separates the two words forming the compound adjective.",
+      "The unhyphenated words can appear after the noun in a construction such as the scientist is well known. Before the noun, the compound is conventionally hyphenated.",
+      "The hyphen belongs between well and known, not between the compound adjective and scientist."
+    ],
+    "rationale": "A. Correct. Well-known is a conventional compound adjective before scientist. The hyphen shows that well and known work together as one modifier.\n\nB. Incorrect. The comma wrongly separates the two words forming the compound adjective.\n\nC. Incorrect. The unhyphenated words can appear after the noun in a construction such as the scientist is well known. Before the noun, the compound is conventionally hyphenated.\n\nD. Incorrect. The hyphen belongs between well and known, not between the compound adjective and scientist.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-e16",
+    "chapterId": "english-vocabulary",
+    "topicId": "confusable-words",
+    "objective": "Distinguish flout as disregard openly from flaunt as display ostentatiously",
+    "difficulty": "medium",
+    "text": "Choose the correct word: 'Drivers who deliberately ___ the parking rules may be fined.'",
+    "options": [
+      "flaunt",
+      "flout",
+      "float",
+      "flute"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Flaunt means display something conspicuously, often to show off. It does not mean disobey rules.",
+      "Flout means openly disregard or disobey a rule. The risk of a fine fits this context.",
+      "Float means remain on the surface of a liquid, drift or propose an idea. It does not mean disobey.",
+      "A flute is a musical instrument; as a verb it can refer to making flute-like sounds or grooves. Neither sense fits."
+    ],
+    "rationale": "A. Incorrect. Flaunt means display something conspicuously, often to show off. It does not mean disobey rules.\n\nB. Correct. Flout means openly disregard or disobey a rule. The risk of a fine fits this context.\n\nC. Incorrect. Float means remain on the surface of a liquid, drift or propose an idea. It does not mean disobey.\n\nD. Incorrect. A flute is a musical instrument; as a verb it can refer to making flute-like sounds or grooves. Neither sense fits.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-e17",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Interpret read between the lines as infer meaning not explicitly stated",
+    "difficulty": "medium",
+    "text": "The memo said nothing directly about cancelling the project, but its repeated references to budget cuts worried the staff. They were told to read between the lines. What did this mean?",
+    "options": [
+      "Read only the sentences printed in bold",
+      "Add missing words to the memo",
+      "Assume every statement in the memo was false",
+      "Look for an implied meaning beyond the literal words"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The instruction concerns implied meaning, not selecting bold text or any particular visual formatting.",
+      "There is no request to edit or add words. The task is to interpret the existing memo.",
+      "Inferring an implication does not require treating every explicit statement as false.",
+      "The idiom means looking beyond the literal wording to infer what may be suggested. The staff infer possible consequences from the budget references."
+    ],
+    "rationale": "A. Incorrect. The instruction concerns implied meaning, not selecting bold text or any particular visual formatting.\n\nB. Incorrect. There is no request to edit or add words. The task is to interpret the existing memo.\n\nC. Incorrect. Inferring an implication does not require treating every explicit statement as false.\n\nD. Correct. The idiom means looking beyond the literal wording to infer what may be suggested. The staff infer possible consequences from the budget references.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-e18",
+    "chapterId": "english-comprehension",
+    "topicId": "sentence-order",
+    "objective": "Sequence a conservation paragraph from identification to testing to choice and later record",
+    "difficulty": "medium",
+    "text": "Arrange the sentences into the most coherent paragraph. P: The restorer then tested a small, hidden patch of the surface. Q: A museum restorer first identified the type of paint on an old cabinet. R: Based on that test, she selected a suitable cleaning method. S: After the cleaning, she recorded the method used and the cabinet's condition.",
+    "options": [
+      "R-S-Q-P",
+      "P-Q-S-R",
+      "Q-P-R-S",
+      "S-R-P-Q"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "R refers to a test before the test has been introduced; S cannot precede the initial identification and testing.",
+      "P begins with the restorer's test before Q introduces the cabinet and the first step. S also appears before the method is chosen.",
+      "Q establishes the cabinet and the initial identification. P is introduced by then, R refers to that test, and S records what happened after cleaning.",
+      "S begins after the cleaning before any preparatory steps are described. This reverses the causal and chronological order."
+    ],
+    "rationale": "A. Incorrect. R refers to a test before the test has been introduced; S cannot precede the initial identification and testing.\n\nB. Incorrect. P begins with the restorer's test before Q introduces the cabinet and the first step. S also appears before the method is chosen.\n\nC. Correct. Q establishes the cabinet and the initial identification. P is introduced by then, R refers to that test, and S records what happened after cleaning.\n\nD. Incorrect. S begins after the cleaning before any preparatory steps are described. This reverses the causal and chronological order.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-e19",
+    "chapterId": "english-comprehension",
+    "topicId": "word-reference",
+    "objective": "Resolve the pronoun their from a governing plural antecedent in a context explicitly distinguishing two groups",
+    "difficulty": "medium",
+    "text": "Read the sentence: 'The volunteers collected the seedlings from the gardeners, who had raised them in their nursery.' Whose nursery does their refer to?",
+    "options": [
+      "The gardeners' nursery",
+      "The seedlings' nursery",
+      "A nursery belonging to an unnamed visitor",
+      "The volunteers' nursery"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Who introduces a relative clause about the gardeners. It is the gardeners who raised the seedlings in their nursery.",
+      "Seedlings are the things being raised; they are the object of raised and do not own a nursery.",
+      "No unnamed visitor is introduced. The possessive pronoun refers to one of the explicitly named groups.",
+      "The volunteers collected the seedlings, but the relative clause beginning who describes the gardeners, not the volunteers."
+    ],
+    "rationale": "A. Correct. Who introduces a relative clause about the gardeners. It is the gardeners who raised the seedlings in their nursery.\n\nB. Incorrect. Seedlings are the things being raised; they are the object of raised and do not own a nursery.\n\nC. Incorrect. No unnamed visitor is introduced. The possessive pronoun refers to one of the explicitly named groups.\n\nD. Incorrect. The volunteers collected the seedlings, but the relative clause beginning who describes the gardeners, not the volunteers.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-e20",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Use albeit to introduce a concise qualification of an otherwise positive assertion",
+    "difficulty": "medium",
+    "text": "Choose the best completion: 'The second proposal was less expensive, ___ slightly more complicated to implement.'",
+    "options": [
+      "because",
+      "albeit",
+      "therefore",
+      "unless"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Because introduces a reason. Increased complexity is a caveat, not a stated cause of the lower cost.",
+      "Albeit means although. It qualifies the advantage of lower cost by acknowledging the increased complexity.",
+      "Therefore introduces a result or consequence. The sentence does not establish that complexity results from lower cost.",
+      "Unless introduces a negative condition, usually with a clause. Here the second phrase supplies a contrast, not a condition."
+    ],
+    "rationale": "A. Incorrect. Because introduces a reason. Increased complexity is a caveat, not a stated cause of the lower cost.\n\nB. Correct. Albeit means although. It qualifies the advantage of lower cost by acknowledging the increased complexity.\n\nC. Incorrect. Therefore introduces a result or consequence. The sentence does not establish that complexity results from lower cost.\n\nD. Incorrect. Unless introduces a negative condition, usually with a clause. Here the second phrase supplies a contrast, not a condition.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-e21",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify ostensible as stated or apparent while a different underlying reason may exist",
+    "difficulty": "difficult",
+    "text": "The ostensible purpose of the meeting was to discuss office furniture, but the participants were actually deciding whether to relocate the entire office. What does ostensible mean?",
+    "options": [
+      "Secretly agreed but never mentioned",
+      "Unquestionably genuine and complete",
+      "Physically impossible",
+      "Presented as the apparent or stated purpose"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The ostensible purpose was the one presented openly, not the concealed reason.",
+      "The contrast shows that the stated purpose was not the complete underlying purpose.",
+      "The meeting and furniture discussion were possible; the word does not concern physical impossibility.",
+      "Ostensible describes what is stated or appears to be the case, often when the reality differs. The furniture discussion was the stated purpose, while relocation was the actual issue."
+    ],
+    "rationale": "A. Incorrect. The ostensible purpose was the one presented openly, not the concealed reason.\n\nB. Incorrect. The contrast shows that the stated purpose was not the complete underlying purpose.\n\nC. Incorrect. The meeting and furniture discussion were possible; the word does not concern physical impossibility.\n\nD. Correct. Ostensible describes what is stated or appears to be the case, often when the reality differs. The furniture discussion was the stated purpose, while relocation was the actual issue.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-e22",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Identify a sycophant as someone who flatters powerful people for personal advantage",
+    "difficulty": "difficult",
+    "text": "Choose the term for a person who praises a powerful superior excessively merely to gain favours.",
+    "options": [
+      "Sycophant",
+      "Benefactor",
+      "Connoisseur",
+      "Adversary"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A sycophant uses excessive or insincere praise to gain advantage from someone influential. The motive of obtaining favours is decisive.",
+      "A benefactor provides assistance or support, often money, to others. The definition concerns someone seeking favours through flattery.",
+      "A connoisseur is someone with expert appreciation or judgement, such as in art. It does not define self-serving flattery.",
+      "An adversary is an opponent. Excessive praise to gain favour does not make someone an adversary."
+    ],
+    "rationale": "A. Correct. A sycophant uses excessive or insincere praise to gain advantage from someone influential. The motive of obtaining favours is decisive.\n\nB. Incorrect. A benefactor provides assistance or support, often money, to others. The definition concerns someone seeking favours through flattery.\n\nC. Incorrect. A connoisseur is someone with expert appreciation or judgement, such as in art. It does not define self-serving flattery.\n\nD. Incorrect. An adversary is an opponent. Excessive praise to gain favour does not make someone an adversary.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-e23",
+    "chapterId": "english-grammar",
+    "topicId": "sentence-improvement",
+    "objective": "Use subject complement fronting in the such was noun that result construction",
+    "difficulty": "difficult",
+    "text": "Which sentence correctly uses the emphatic result construction with such?",
+    "options": [
+      "Such the force was of the wind that several branches broke.",
+      "Such was of the wind the force because several branches broke.",
+      "Such was the force of the wind that several branches broke.",
+      "Such the force of the wind that was several branches broke."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The position of the subject and verb is wrong for this fronted such construction. Such was must precede the subject.",
+      "The subject is incorrectly split and because changes the intended result relation into a reason.",
+      "In the emphatic construction, Such is placed first, followed by was and the subject the force of the wind. The that-clause expresses the result.",
+      "The clause lacks the required main verb in the correct position and places was inside the result clause, making the construction ungrammatical."
+    ],
+    "rationale": "A. Incorrect. The position of the subject and verb is wrong for this fronted such construction. Such was must precede the subject.\n\nB. Incorrect. The subject is incorrectly split and because changes the intended result relation into a reason.\n\nC. Correct. In the emphatic construction, Such is placed first, followed by was and the subject the force of the wind. The that-clause expresses the result.\n\nD. Incorrect. The clause lacks the required main verb in the correct position and places was inside the result clause, making the construction ungrammatical.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-e24",
+    "chapterId": "english-comprehension",
+    "topicId": "interpretation",
+    "objective": "Identify why voluntary nonrepresentative survey respondents cannot establish a conclusion about everyone",
+    "difficulty": "difficult",
+    "text": "Read the passage: 'A community centre posted an online questionnaire about an evening programme. Of the 80 people who answered, 72 said the time was convenient. The coordinator was reluctant to call this a programme-wide success: people unable to attend in the evening were also less likely to follow the centre's updates or complete the questionnaire.' Why was the coordinator reluctant?",
+    "options": [
+      "The coordinator knew that none of the 80 respondents had ever attended the centre.",
+      "The responses may underrepresent people for whom the evening time is inconvenient.",
+      "Most respondents explicitly said the evening time was inconvenient.",
+      "A questionnaire cannot contain answers about convenience under any circumstances."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The passage does not establish the attendance history of all respondents. It discusses a potential difference in response likelihood.",
+      "People who face the main difficulty being measured may be less likely to respond. The 72 positive responses establish the views of respondents but may not represent everyone affected.",
+      "Seventy-two out of 80 respondents said the time was convenient, so the majority of respondents were positive.",
+      "A questionnaire can measure reported convenience. The concern here is selection of respondents, not an absolute inability to ask about convenience."
+    ],
+    "rationale": "A. Incorrect. The passage does not establish the attendance history of all respondents. It discusses a potential difference in response likelihood.\n\nB. Correct. People who face the main difficulty being measured may be less likely to respond. The 72 positive responses establish the views of respondents but may not represent everyone affected.\n\nC. Incorrect. Seventy-two out of 80 respondents said the time was convenient, so the majority of respondents were positive.\n\nD. Incorrect. A questionnaire can measure reported convenience. The concern here is selection of respondents, not an absolute inability to ask about convenience.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  },
+  {
+    "id": "ssc:cgl-t1-m10-e25",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Use exacerbate to describe making an existing problem more severe rather than merely prolonging or solving it",
+    "difficulty": "difficult",
+    "text": "Choose the word that best completes the sentence: 'The drain was already partly blocked; pouring more refuse into it would ___ the flooding problem.'",
+    "options": [
+      "authenticate",
+      "disguise",
+      "alleviate",
+      "exacerbate"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Authenticate means prove that something is genuine. The action would not verify the flooding problem.",
+      "Disguise means conceal the true nature of something. The relevant consequence is worsened flooding, not hiding it.",
+      "Alleviate means make a problem less severe. More refuse would have the reverse effect.",
+      "Exacerbate means make a problem worse. Adding refuse to an already blocked drain would worsen flooding."
+    ],
+    "rationale": "A. Incorrect. Authenticate means prove that something is genuine. The action would not verify the flooding problem.\n\nB. Incorrect. Disguise means conceal the true nature of something. The relevant consequence is worsened flooding, not hiding it.\n\nC. Incorrect. Alleviate means make a problem less severe. More refuse would have the reverse effect.\n\nD. Correct. Exacerbate means make a problem worse. Adding refuse to an already blocked drain would worsen flooding.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Author-created original scenario and rationale; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-10"
+  }
+]
