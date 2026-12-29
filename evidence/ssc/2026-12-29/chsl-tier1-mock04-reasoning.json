@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m04-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "semantic-analogy",
+    "objective": "Relate a natural event to its characteristic sound",
+    "difficulty": "easy",
+    "text": "Thunder is related to rumble in the same way that a bee is related to which sound?",
+    "options": [
+      "Buzz",
+      "Hiss",
+      "Cluck",
+      "Neigh"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A bee produces a buzzing sound, just as thunder produces a rumbling sound.",
+      "Hissing is associated with an animal such as a snake.",
+      "A hen clucks, not a bee.",
+      "A horse neighs."
+    ],
+    "rationale": "A. Correct. A bee produces a buzzing sound, just as thunder produces a rumbling sound.\n\nB. Incorrect. Hissing is associated with an animal such as a snake.\n\nC. Incorrect. A hen clucks, not a bee.\n\nD. Incorrect. A horse neighs.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "letter-series",
+    "objective": "Read a letter series with repeated identical skips around a fixed letter",
+    "difficulty": "easy",
+    "text": "Complete A, M, C, M, E, M, __.",
+    "options": [
+      "G",
+      "F",
+      "M",
+      "H"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Positions 1, 3, 5 are A, C, E; each moves two alphabet positions. Position 7 is G. The intervening M stays fixed.",
+      "F is one position after E, but the moving letters advance two positions.",
+      "M fills the even positions only.",
+      "H skips three positions after E."
+    ],
+    "rationale": "A. Correct. Positions 1, 3, 5 are A, C, E; each moves two alphabet positions. Position 7 is G. The intervening M stays fixed.\n\nB. Incorrect. F is one position after E, but the moving letters advance two positions.\n\nC. Incorrect. M fills the even positions only.\n\nD. Incorrect. H skips three positions after E.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "objective": "Identify a word whose first and last letters are consecutive in the alphabet",
+    "difficulty": "easy",
+    "text": "Which word starts and ends with letters that are consecutive in the ordinary English alphabet?",
+    "options": [
+      "Desk",
+      "Nest",
+      "Muffin",
+      "Coat"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "D and K are seven positions apart.",
+      "N and T are six positions apart.",
+      "M and N occupy consecutive positions in the alphabet.",
+      "C and T are seventeen positions apart."
+    ],
+    "rationale": "A. Incorrect. D and K are seven positions apart.\n\nB. Incorrect. N and T are six positions apart.\n\nC. Correct. M and N occupy consecutive positions in the alphabet.\n\nD. Incorrect. C and T are seventeen positions apart.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "classification",
+    "objective": "Identify a numeric label with its middle digit equal to the larger of its two outer digits",
+    "difficulty": "easy",
+    "text": "Which three-digit code has a middle digit equal to the greater of the first and last digits?",
+    "options": [
+      "435",
+      "344",
+      "562",
+      "787"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The greater outer digit is 5, not 3.",
+      "The outer digits are 3 and 4; their greater value is 4, which is the middle digit.",
+      "The greater outer digit is 5, not 6.",
+      "Both outer digits equal 7; the middle digit is 8."
+    ],
+    "rationale": "A. Incorrect. The greater outer digit is 5, not 3.\n\nB. Correct. The outer digits are 3 and 4; their greater value is 4, which is the middle digit.\n\nC. Incorrect. The greater outer digit is 5, not 6.\n\nD. Incorrect. Both outer digits equal 7; the middle digit is 8.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "blood-relations",
+    "objective": "Infer relationship of a person's father's mother to that person",
+    "difficulty": "easy",
+    "text": "Reena's father's biological mother is Kavita. What is Kavita to Reena?",
+    "options": [
+      "Maternal grandmother",
+      "Paternal grandmother",
+      "Aunt",
+      "Sister"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "A maternal grandmother is the mother's mother.",
+      "A father's mother is a paternal grandmother.",
+      "An aunt is the sister of a parent or an uncle's spouse.",
+      "Nothing states a shared parent."
+    ],
+    "rationale": "A. Incorrect. A maternal grandmother is the mother's mother.\n\nB. Correct. A father's mother is a paternal grandmother.\n\nC. Incorrect. An aunt is the sister of a parent or an uncle's spouse.\n\nD. Incorrect. Nothing states a shared parent.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "visual-discrimination",
+    "objective": "Identify the only symbol row with equal distances between every consecutive marked position",
+    "difficulty": "easy",
+    "text": "Which row of five marked positions has equal spacing throughout?",
+    "options": [
+      "2, 5, 8, 11, 14",
+      "1, 4, 8, 11, 14",
+      "3, 6, 9, 13, 16",
+      "2, 6, 9, 12, 15"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Every difference is 3.",
+      "The gap from 4 to 8 is 4, unlike the other gaps.",
+      "The gap from 9 to 13 is 4.",
+      "The first gap is 4, then all gaps are 3."
+    ],
+    "rationale": "A. Correct. Every difference is 3.\n\nB. Incorrect. The gap from 4 to 8 is 4, unlike the other gaps.\n\nC. Incorrect. The gap from 9 to 13 is 4.\n\nD. Incorrect. The first gap is 4, then all gaps are 3.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Determine date obtained by moving backward a fixed number of days from a month-start date",
+    "difficulty": "easy",
+    "text": "What date is three days before 2 October 2026?",
+    "options": [
+      "28 September 2026",
+      "30 September 2026",
+      "29 September 2026",
+      "1 October 2026"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "That is four days before 2 October.",
+      "That is two days before 2 October.",
+      "One day before is 1 October, two is 30 September, three is 29 September.",
+      "That is one day before 2 October."
+    ],
+    "rationale": "A. Incorrect. That is four days before 2 October.\n\nB. Incorrect. That is two days before 2 October.\n\nC. Correct. One day before is 1 October, two is 30 September, three is 29 September.\n\nD. Incorrect. That is one day before 2 October.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Encode a word by keeping only its letters that occur exactly once",
+    "difficulty": "easy",
+    "text": "Under a code, letters appearing more than once in a word are deleted completely; the others remain in their original order. What is the code for BANANA?",
+    "options": [
+      "BAN",
+      "B",
+      "BNA",
+      "BA"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This keeps one copy of repeated letters, contrary to the rule.",
+      "A appears three times and N twice, so all A and N positions are removed. B occurs once and remains.",
+      "N and A must be removed completely.",
+      "A occurs three times and is not retained."
+    ],
+    "rationale": "A. Incorrect. This keeps one copy of repeated letters, contrary to the rule.\n\nB. Correct. A appears three times and N twice, so all A and N positions are removed. B occurs once and remains.\n\nC. Incorrect. N and A must be removed completely.\n\nD. Incorrect. A occurs three times and is not retained.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "spatial-orientation",
+    "objective": "Identify the perpendicular pair of standard compass headings",
+    "difficulty": "easy",
+    "text": "Which pair of compass headings makes a right angle?",
+    "options": [
+      "North and northeast",
+      "West and east",
+      "Southwest and west",
+      "Northeast and southeast"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "They differ by 45°.",
+      "They differ by 180°.",
+      "They differ by 45°.",
+      "They differ by 90° (45° and 135° measured clockwise from north)."
+    ],
+    "rationale": "A. Incorrect. They differ by 45°.\n\nB. Incorrect. They differ by 180°.\n\nC. Incorrect. They differ by 45°.\n\nD. Correct. They differ by 90° (45° and 135° measured clockwise from north).",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "visual-discrimination",
+    "objective": "Identify an exact adjacent-order pattern in a row while preserving the position of an unrelated symbol",
+    "difficulty": "easy",
+    "text": "Which row shows X immediately followed by Y, with Z before both?",
+    "options": [
+      "Z O X Y",
+      "X Y O Z",
+      "Z X O Y",
+      "Y Z O X"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Z is before X and Y, and X is directly followed by Y.",
+      "Z is after both X and Y.",
+      "An O separates X and Y.",
+      "X does not precede Y."
+    ],
+    "rationale": "A. Correct. Z is before X and Y, and X is directly followed by Y.\n\nB. Incorrect. Z is after both X and Y.\n\nC. Incorrect. An O separates X and Y.\n\nD. Incorrect. X does not precede Y.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Find a unique person at the beginning of a row from a directional chain with one flexible position",
+    "difficulty": "medium",
+    "text": "Four people P, Q, R, S stand in a row. P is somewhere before Q, R is immediately after Q, and S is somewhere before P. Who must stand first?",
+    "options": [
+      "P",
+      "Q",
+      "R",
+      "S"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "S must be before P.",
+      "P and S must both be before Q.",
+      "R must immediately follow Q.",
+      "The required order S<P<Q<R fills all four places, so S is first."
+    ],
+    "rationale": "A. Incorrect. S must be before P.\n\nB. Incorrect. P and S must both be before Q.\n\nC. Incorrect. R must immediately follow Q.\n\nD. Correct. The required order S<P<Q<R fills all four places, so S is first.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "data-sufficiency",
+    "objective": "Identify sufficient statement for deciding whether a fixed digit occurs exactly once in an unknown code",
+    "difficulty": "medium",
+    "text": "A code contains three decimal digits. Is the digit 4 present exactly once? I: Its first two digits are 4 and 4. II: The sum of its digits is odd. Which statements, considered separately, are sufficient to answer yes or no?",
+    "options": [
+      "II only",
+      "Either one alone",
+      "Neither, even together",
+      "I only"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "An odd sum does not specify whether 4 occurs exactly once.",
+      "II cannot answer without knowing whether 4 appears.",
+      "I alone answers no; treating the two statements separately is sufficient.",
+      "I proves no because 4 appears at least twice. II allows 412 (sum 7, one 4) or 111 (sum 3, no 4), so cannot answer."
+    ],
+    "rationale": "A. Incorrect. An odd sum does not specify whether 4 occurs exactly once.\n\nB. Incorrect. II cannot answer without knowing whether 4 appears.\n\nC. Incorrect. I alone answers no; treating the two statements separately is sufficient.\n\nD. Correct. I proves no because 4 appears at least twice. II allows 412 (sum 7, one 4) or 111 (sum 3, no 4), so cannot answer.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Continue a sequence by repeating the same two multiplicative factors in alternating order",
+    "difficulty": "medium",
+    "text": "Complete 2, 6, 12, 36, 72, __.",
+    "options": [
+      "216",
+      "144",
+      "108",
+      "288"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The ratios are ×3, ×2, ×3, ×2. Next multiply 72 by 3 = 216.",
+      "This repeats ×2 instead of alternating to ×3.",
+      "72×1.5 does not fit either ratio.",
+      "72×4 does not fit the pattern."
+    ],
+    "rationale": "A. Correct. The ratios are ×3, ×2, ×3, ×2. Next multiply 72 by 3 = 216.\n\nB. Incorrect. This repeats ×2 instead of alternating to ×3.\n\nC. Incorrect. 72×1.5 does not fit either ratio.\n\nD. Incorrect. 72×4 does not fit the pattern.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "clock-reasoning",
+    "objective": "Identify time at which minute hand points opposite a specified hour numeral after a stated hour",
+    "difficulty": "medium",
+    "text": "At which time from 7:00 through 7:59 does the minute hand point exactly opposite the numeral 2?",
+    "options": [
+      "7:10",
+      "7:30",
+      "7:40",
+      "7:50"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "At 10 minutes the minute hand points to numeral 2 itself.",
+      "At 30 minutes it points to numeral 6.",
+      "The numeral opposite 2 is 8. Each numeral marks five minutes; 8×5=40.",
+      "At 50 minutes it points to numeral 10."
+    ],
+    "rationale": "A. Incorrect. At 10 minutes the minute hand points to numeral 2 itself.\n\nB. Incorrect. At 30 minutes it points to numeral 6.\n\nC. Correct. The numeral opposite 2 is 8. Each numeral marks five minutes; 8×5=40.\n\nD. Incorrect. At 50 minutes it points to numeral 10.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "paper-folding",
+    "objective": "Derive a fold-line position from the original and reflected coordinate of one point on a strip",
+    "difficulty": "medium",
+    "text": "A rectangular strip lies along a number line. A straight fold perpendicular to the line moves a mark at position 2 exactly onto position 10. At what position along the number line is the crease?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "At position 4 the distances to 2 and 10 would be 2 and 6.",
+      "The crease is halfway between a point and its reflection. (2+10)/2=6, so both are four units away.",
+      "At position 8 the distances would be 6 and 2.",
+      "Both marks would be on the same side of this crease."
+    ],
+    "rationale": "A. Incorrect. At position 4 the distances to 2 and 10 would be 2 and 6.\n\nB. Correct. The crease is halfway between a point and its reflection. (2+10)/2=6, so both are four units away.\n\nC. Incorrect. At position 8 the distances would be 6 and 2.\n\nD. Incorrect. Both marks would be on the same side of this crease.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "syllogism",
+    "objective": "Recognise a valid existential conversion from a double-membership statement",
+    "difficulty": "medium",
+    "text": "Some ceramic cups are blue. Which conclusion must follow from this statement alone?",
+    "options": [
+      "Some blue objects are ceramic cups",
+      "All blue objects are ceramic cups",
+      "All ceramic cups are blue",
+      "No blue object is a ceramic cup"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "At least one object belongs to both groups. Describing the same intersection in the opposite order preserves the existence claim.",
+      "The existence of an intersection does not prove universal membership.",
+      "The claim is about some cups, not every cup.",
+      "This contradicts the given intersection."
+    ],
+    "rationale": "A. Correct. At least one object belongs to both groups. Describing the same intersection in the opposite order preserves the existence claim.\n\nB. Incorrect. The existence of an intersection does not prove universal membership.\n\nC. Incorrect. The claim is about some cups, not every cup.\n\nD. Incorrect. This contradicts the given intersection.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "decision-making",
+    "objective": "Choose eligible applicant under conditional document exception with threshold and absolute exclusion",
+    "difficulty": "medium",
+    "text": "A workshop admits applicants aged at least 18. They must bring either an ID card or a passport. Anyone already admitted to the morning batch cannot join. Which applicant qualifies?",
+    "options": [
+      "Age 17, ID card, no morning admission",
+      "Age 20, no ID card or passport, no morning admission",
+      "Age 19, passport, no morning admission",
+      "Age 22, ID card and passport, morning admitted"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The age is below 18.",
+      "No accepted identity document is supplied.",
+      "This applicant meets the age threshold and document rule, and has not joined the morning batch.",
+      "The absolute morning-batch exclusion applies despite valid documents."
+    ],
+    "rationale": "A. Incorrect. The age is below 18.\n\nB. Incorrect. No accepted identity document is supplied.\n\nC. Correct. This applicant meets the age threshold and document rule, and has not joined the morning batch.\n\nD. Incorrect. The absolute morning-batch exclusion applies despite valid documents.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "arithmetical-reasoning",
+    "objective": "Recover original integer count from a repeated every-nth label rule and final position",
+    "difficulty": "medium",
+    "text": "A clerk stamps every fourth page of a numbered notebook starting at page 4. Exactly 17 pages are stamped, and the final page is stamped. How many pages are in the notebook?",
+    "options": [
+      "64",
+      "69",
+      "72",
+      "68"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Page 64 is the 16th stamped page.",
+      "There would be 17 stamped pages but the last page would not be stamped.",
+      "Page 72 is the 18th stamped page.",
+      "The stamped pages are 4,8,...,4×17. Since the final page is stamped, its number is exactly 68."
+    ],
+    "rationale": "A. Incorrect. Page 64 is the 16th stamped page.\n\nB. Incorrect. There would be 17 stamped pages but the last page would not be stamped.\n\nC. Incorrect. Page 72 is the 18th stamped page.\n\nD. Correct. The stamped pages are 4,8,...,4×17. Since the final page is stamped, its number is exactly 68.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-completion",
+    "objective": "Complete a grid satisfying an even count of marks separately in each row and column",
+    "difficulty": "medium",
+    "text": "Every row and column in a 3×3 grid has an even number of X marks. Row 1: X O X; row 2: O X X; row 3: X X ?. Which symbol completes the unknown cell?",
+    "options": [
+      "X",
+      "Either X or O",
+      "O",
+      "Neither X nor O"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "X would make three X marks in both the row and column.",
+      "X violates both constraints.",
+      "Row 3 has two X marks already, and column 3 has two X marks above the unknown cell. O preserves even counts in both.",
+      "O satisfies both and is unique."
+    ],
+    "rationale": "A. Incorrect. X would make three X marks in both the row and column.\n\nB. Incorrect. X violates both constraints.\n\nC. Correct. Row 3 has two X marks already, and column 3 has two X marks above the unknown cell. O preserves even counts in both.\n\nD. Incorrect. O satisfies both and is unique.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "critical-thinking",
+    "objective": "Identify an assumption needed to compare before-and-after reading counts when measurement units change",
+    "difficulty": "medium",
+    "text": "A notice claims that reading increased because Monday's log shows 30 items and Friday's log shows 45 items. Monday counted completed books; Friday may count completed chapters. Which assumption is essential to justify the comparison?",
+    "options": [
+      "Friday was a working day",
+      "Every reader used an identical book cover",
+      "The two logs count the same kind of completed item",
+      "Both logs were printed in colour"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The day type does not resolve what each log counts.",
+      "Covers are unrelated to the unit of completion.",
+      "Counts of books and chapters are different measures. Comparability requires the same unit before interpreting 30 versus 45.",
+      "Printing style does not establish comparable measurements."
+    ],
+    "rationale": "A. Incorrect. The day type does not resolve what each log counts.\n\nB. Incorrect. Covers are unrelated to the unit of completion.\n\nC. Correct. Counts of books and chapters are different measures. Comparability requires the same unit before interpreting 30 versus 45.\n\nD. Incorrect. Printing style does not establish comparable measurements.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-r21",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Prove minimum number of cross-row exchanges required to equalise totals when no single pair has the necessary difference",
+    "difficulty": "difficult",
+    "text": "Row A contains tiles valued 1, 2, 5, 11 and row B contains 1, 3, 4, 5. Each operation exchanges one tile from A with one from B. What is the minimum number of operations needed to make both row sums equal?",
+    "options": [
+      "0",
+      "1",
+      "Impossible",
+      "2"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The initial sums are 19 and 13.",
+      "A single swap needs an A tile exactly three larger than a B tile, and no such pair exists.",
+      "Exchanging 2 for 1 and 5 for 3 makes both 16.",
+      "A=19 and B=13. Both must become 16. One swap would require A−B=3, but none of A's tiles exceeds any B tile by exactly 3. Two exchanges work: A's 2 and 5 for B's 1 and 3. A becomes 19−7+4=16; B becomes 13−4+7=16."
+    ],
+    "rationale": "A. Incorrect. The initial sums are 19 and 13.\n\nB. Incorrect. A single swap needs an A tile exactly three larger than a B tile, and no such pair exists.\n\nC. Incorrect. Exchanging 2 for 1 and 5 for 3 makes both 16.\n\nD. Correct. A=19 and B=13. Both must become 16. One swap would require A−B=3, but none of A's tiles exceeds any B tile by exactly 3. Two exchanges work: A's 2 and 5 for B's 1 and 3. A becomes 19−7+4=16; B becomes 13−4+7=16.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-r22",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Count placements of three different labels into five positions with two fixed prohibited end positions for one label and mandatory left-to-right precedence",
+    "difficulty": "difficult",
+    "text": "Choose three of five distinct positions numbered 1–5 for labels P,Q,R, one per position. P must be to the left of Q. R cannot occupy position 1 or 5. How many placements are possible?",
+    "options": [
+      "36",
+      "12",
+      "24",
+      "18"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This counts both P/Q orders, but only P before Q is allowed.",
+      "That counts only two choices for R instead of three.",
+      "That allows four choices for R rather than the three internal positions.",
+      "R has three choices (2,3,4). For each, select two of the remaining four positions for P,Q: C(4,2)=6, and their order is forced. Total 3×6=18."
+    ],
+    "rationale": "A. Incorrect. This counts both P/Q orders, but only P before Q is allowed.\n\nB. Incorrect. That counts only two choices for R instead of three.\n\nC. Incorrect. That allows four choices for R rather than the three internal positions.\n\nD. Correct. R has three choices (2,3,4). For each, select two of the remaining four positions for P,Q: C(4,2)=6, and their order is forced. Total 3×6=18.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-r23",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Calculate count of unit cubes sharing exactly an edge but no full face with an interior cube",
+    "difficulty": "difficult",
+    "text": "A solid 3×3×3 cube consists of 27 unit cubes. How many other unit cubes share an edge, but no complete face, with the center unit cube?",
+    "options": [
+      "12",
+      "6",
+      "8",
+      "26"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "An edge neighbor differs by one unit in exactly two of the three coordinate directions, and matches the center in the third. Choose the unchanged axis in 3 ways and signs in 4 ways: 3×4=12.",
+      "Six cubes share a full face, not just an edge.",
+      "Eight cubes share only a corner, with all three coordinates different.",
+      "This counts every other cube, including face and corner neighbors."
+    ],
+    "rationale": "A. Correct. An edge neighbor differs by one unit in exactly two of the three coordinate directions, and matches the center in the third. Choose the unchanged axis in 3 ways and signs in 4 ways: 3×4=12.\n\nB. Incorrect. Six cubes share a full face, not just an edge.\n\nC. Incorrect. Eight cubes share only a corner, with all three coordinates different.\n\nD. Incorrect. This counts every other cube, including face and corner neighbors.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-r24",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Count independent pairs of intervals on a line whose intersection has positive length",
+    "difficulty": "difficult",
+    "text": "Five reservations occupy intervals [1,4], [3,6], [6,8], [2,5], [7,9]. Endpoints touching alone are not conflicts. How many unordered pairs overlap in positive length?",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "3"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This adds the pair that touches at 6, which is excluded.",
+      "Pairs [1,4]&[3,6], [1,4]&[2,5], [3,6]&[2,5], [6,8]&[7,9] overlap in positive length. The [3,6]/[6,8] pair only touches at 6.",
+      "There are only four positive-length overlaps.",
+      "This omits one of the four overlapping pairs."
+    ],
+    "rationale": "A. Incorrect. This adds the pair that touches at 6, which is excluded.\n\nB. Correct. Pairs [1,4]&[3,6], [1,4]&[2,5], [3,6]&[2,5], [6,8]&[7,9] overlap in positive length. The [3,6]/[6,8] pair only touches at 6.\n\nC. Incorrect. There are only four positive-length overlaps.\n\nD. Incorrect. This omits one of the four overlapping pairs.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-r25",
+    "chapterId": "reasoning-logical",
+    "topicId": "inference",
+    "objective": "Count binary assignments under a fixed total by splitting into cases based on equal-state pair, exclusion pair and required inclusion pair",
+    "difficulty": "difficult",
+    "text": "Seven switches P,Q,R,S,T,U,V can each be on or off. Exactly four are on. P and Q have the same state. R and S cannot both be on. At least one of T and U is on. How many configurations satisfy all conditions?",
+    "options": [
+      "7",
+      "9",
+      "8",
+      "11"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This counts only the seven configurations with P,Q on, omitting two with both off.",
+      "Case 1: P,Q off. To obtain four on, R,S contribute exactly one (2 choices), T,U both on and V on; 2 configurations. Case 2: P,Q on. Two more are needed. With R,S off, either T,U both on and V off (1), or one of T,U on and V on (2). With exactly one of R,S on, choose that switch in 2 ways and one of T,U in 2 ways, with V off (4). Total 2+1+2+4=9.",
+      "It misses one of the three disjoint subcases with P,Q on or one of the two cases with P,Q off; full case count is 9.",
+      "This must include invalid configurations, such as R and S both on or T and U both off; the disjoint valid cases total 9."
+    ],
+    "rationale": "A. Incorrect. This counts only the seven configurations with P,Q on, omitting two with both off.\n\nB. Correct. Case 1: P,Q off. To obtain four on, R,S contribute exactly one (2 choices), T,U both on and V on; 2 configurations. Case 2: P,Q on. Two more are needed. With R,S off, either T,U both on and V off (1), or one of T,U on and V on (2). With exactly one of R,S on, choose that switch in 2 ways and one of T,U in 2 ways, with V off (4). Total 2+1+2+4=9.\n\nC. Incorrect. It misses one of the three disjoint subcases with P,Q on or one of the two cases with P,Q off; full case count is 9.\n\nD. Incorrect. This must include invalid configurations, such as R and S both on or T and U both off; the disjoint valid cases total 9.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  }
+]

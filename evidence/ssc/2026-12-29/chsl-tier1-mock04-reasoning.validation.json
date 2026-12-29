@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "status": "author-reviewed; independent peer review pending",
+  "sourceBase": "0409f523a1b4e6ba2c66c7b087d98b5a4908f013",
+  "comparisonCount": 1620,
+  "heldEvidence": [
+    "47dec2462fbe78ddf28ce28cbdec6982a673b504",
+    "0fc8589b4a5963d9287346bd3abe3137907e65f1"
+  ],
+  "questionCount": 25,
+  "difficulty": {
+    "easy": 10,
+    "medium": 10,
+    "difficult": 5
+  },
+  "keyCounts": {
+    "A": 7,
+    "B": 6,
+    "C": 6,
+    "D": 6
+  },
+  "key": "AACBBACBDADDACBACDCCDDABB",
+  "rationaleCount": 100,
+  "normalizedDuplicateCount": 0,
+  "source": "SSC CHSL 2026 notice §13.10.2 p21",
+  "sha256": "8be7247d14b1cf625d3a7b46160ded67c76d368a0e78f1e75ecaabb4807736ee",
+  "scope": "Evidence only; never active until independent peer review and release gate."
+}
