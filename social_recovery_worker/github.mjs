@@ -1,5 +1,5 @@
 import {CONTRACTS,contractPaths,contractDigest} from "./contract.mjs";
-import {REPO, REPO_ID, OWNER, OWNER_ID, ROUTES, isSha} from "./registry.mjs";
+import {REPO, REPO_ID, OWNER, OWNER_ID, ROUTES, isSha, ASSET_IDS} from "./registry.mjs";
 const API="https://api.github.com";
 const MAX_JSON=5*1024*1024;
 const object=x=>x && typeof x==="object" && !Array.isArray(x);
@@ -29,7 +29,13 @@ export class GitHub {
           ...(body===undefined?{}:{"content-type":"application/json"})},
         ...(body===undefined?{}:{body:JSON.stringify(body)})
       });
-      if (response.status!==(method==="POST"?201:200)) fail(method==="POST"?"comment-response-unconfirmed":"github-read-unavailable");
+      if (response.status!==(method==="POST"?201:200)) {
+        if(method==="POST")fail("comment-response-unconfirmed");
+        if(response.status===401)fail("github-token-invalid-or-expired");
+        if(response.status===403)fail("github-permission-or-rate-limit");
+        if(response.status===429)fail("github-rate-limited");
+        fail("github-read-unavailable");
+      }
       if(!response.body) fail("github-empty-response");
       const reader=response.body.getReader();
       const dec=new TextDecoder("utf-8",{fatal:true});
@@ -88,11 +94,11 @@ export class GitHub {
     const vars=new Map(value.variables.map(v=>[v.name,v.value]));
     if(route.account==="exams") {
       if(vars.get("EXAMS_IG_PUBLISH_ENABLED")!=="true"||vars.get("EXAMS_IG_TOKEN_SOURCE")!=="dedicated"||
-         !/^[1-9][0-9]*$/.test(vars.get("EXAMS_IG_USER_ID")??"")) fail("publisher-paused-or-unconfigured");
+         vars.get("EXAMS_IG_USER_ID")!==ASSET_IDS.exams) fail("publisher-paused-or-unconfigured");
     } else {
       if(!["","true"].includes(vars.get("IG_PUBLISH_ENABLED")??"")||
          (route.kind==="reel"&&!["","true"].includes(vars.get("IG_REEL_PUBLISH_ENABLED")??""))||
-         !/^[1-9][0-9]*$/.test(vars.get("IG_USER_ID")??"")) fail("publisher-paused-or-unconfigured");
+         vars.get("IG_USER_ID")!==ASSET_IDS.nursing) fail("publisher-paused-or-unconfigured");
     }
   }
   async ledger(branch,head) {

@@ -30,10 +30,27 @@ test("Worker configuration has one Cron, no public hostname, free SQLite object"
 });
 
 test("versioned publisher recovery contracts match exact reviewed ledger/key/write-ahead logic",async()=>{
-  assert.equal(CONTRACT_VERSION,1);
+  assert.equal(CONTRACT_VERSION,2);
   for(const [path,contract] of Object.entries(CONTRACTS)){
     const source=file(path).toString("utf8");
     assert.equal(await contractDigest(path,source),contract.digest,path+" recovery contract drift");
     assert.equal(await contractDigest(path,source+"\n\ndef unrelated_content_renderer():\n    return 'new content'\n"),contract.digest,path+" unrelated content");
+  }
+});
+
+test("identity contract pins immutable IDs, approved old/new aliases and direct verification logic",async()=>{
+  for(const [path,from,to] of [
+    ["social_carousel/nursing_brand.py",'ACCOUNT_ID = "17841425951616122"','ACCOUNT_ID = "999"'],
+    ["social_exams/branding.py",'RENAMED_ACCOUNT="justmockai.exams"','RENAMED_ACCOUNT="justmockai.nursing"'],
+    ["social_carousel/publisher.py",'name=nursing.confirmed_username(result.get("id",""),result.get("username"))','name=result.get("username")'],
+    ["social_exams/publish.py",'if str(result.get("id",""))!=user or not permitted_username(user,name):','if False:']
+  ]){
+    const source=file(path).toString("utf8");assert.ok(source.includes(from),path);
+    const changed=source.replace(from,to);
+    // A changed pinned constant throws; a method change must yield a changed digest.
+    let mismatch=false;
+    try{ mismatch=await contractDigest(path,changed)!==CONTRACTS[path].digest; }
+    catch { mismatch=true; }
+    assert.ok(mismatch,path+" unsafe identity drift must fail closed");
   }
 });
