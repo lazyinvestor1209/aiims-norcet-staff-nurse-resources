@@ -17,8 +17,8 @@ function fixture(){const requests=[],overrides=new Map;const fetchImpl=async url
  invalid(x=>{x.practiceQuestionCount++},/totals/);invalid(x=>{x.chapters.find(c=>c.practiceCount).topics[0].practiceCount++},/counts/);
  invalid(x=>{const a=x.chapters.filter(c=>c.practiceCount>0);a[1].practiceIds[0]=a[0].practiceIds[0]},/Duplicate/);
  invalid(x=>{x.mocks[0].sections.reverse()},/section/);invalid(x=>{x.mocks[0].questionIds[0]=selected.practiceIds[0]},/Duplicate/);
- const grouped=m.mocks.find(x=>x.profileId==='mts-2025-cbe');
- if(grouped){
+ const grouped=m.mocks.find(x=>x.profileId==='mts-2025-cbe');assert.ok(grouped,'Reviewed MTS profile is required');
+ {
   assert.deepEqual(grouped.sections.map(x=>[x.subject,x.count]),[['quant',20],['reasoning',20],['general-awareness',25],['english',25]]);
   const f2=fixture(),md=await f2.loader.manifest(),d2=await f2.loader.mock(md,grouped.id);
   assert.equal(f2.requests.length,5);assert.deepEqual(d2.mocks,[v1.mocks.find(x=>x.id===grouped.id)]);

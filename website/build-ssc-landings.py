@@ -279,7 +279,20 @@ def build(site, guides_path=None):
              "Invalid published SSC mock route")
         href = workspace("../../", mocks=1, series=mock["seriesId"], mock=mock["id"])
         if mock.get("timedWindows"):
-            marking = "Session I: no negative marking; Session II: −1 incorrect"
+            labels, offset = [], 0
+            penalties = mock["subjectPenalties"]
+            for window in mock["timedWindows"]:
+                size = len(window["subjects"])
+                values = penalties[offset:offset+size]
+                offset += size
+                need(size > 0 and len(values) == size and all(isinstance(v, (int, float)) and v >= 0 for v in values),
+                     "Invalid grouped SSC marking")
+                def penalty_text(value):
+                    return "no negative marking" if value == 0 else f"−{value} incorrect"
+                text = penalty_text(values[0]) if len(set(values)) == 1 else ", ".join(f"{subject}: {penalty_text(value)}" for subject, value in zip(window["subjects"], values))
+                labels.append(f'{window["label"]}: {text}')
+            need(offset == len(penalties), "Invalid grouped SSC marking coverage")
+            marking = "; ".join(labels)
         else:
             marking = f'−{mock["penalty"]} incorrect'
         rows.append(f'<li class="public-study-card"><a href="{e(href)}"><strong>{e(mock["title"])}</strong><span>{mock["questions"]} questions · {mock["minutes"]} minutes · '

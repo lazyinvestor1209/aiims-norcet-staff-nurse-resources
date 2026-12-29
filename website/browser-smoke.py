@@ -2433,10 +2433,10 @@ def verify_ssc_published_mock(browser):
 
 def verify_mts_grouped_mock(browser):
     """Real published MTS pattern with two timed windows, distinct scoring and preserved history."""
+    from datetime import datetime, timezone
     data=json.loads((site/'ssc-catalog.json').read_bytes())
     mocks=[m for m in data['mocks'] if m['profileId']=='mts-2025-cbe']
-    if not mocks:
-        return # Engine-only draft has no public test until reviewed content is integrated.
+    assert mocks, 'Reviewed MTS grouped-session mock is required'
     mock=next(m for m in mocks if m['id']=='mts-2025-cbe-mock-01')
     assert mock['questions']==90 and mock['minutes']==90 and mock['penalty'] is None
     assert mock['subjectPenalties']==[0,0,1,1]
@@ -2515,6 +2515,16 @@ def verify_mts_grouped_mock(browser):
             expect(result).to_contain_text('Combined practice score')
             expect(result).to_contain_text('5 / 270')
             assert next(a for a in attempts() if a['mode']=='strict')==strict
+            prior=attempts()
+            page.goto(base+'exams.html?exam=ssc&mocks=1&series=mts-2025-cbe',wait_until='domcontentloaded')
+            begin('strict')
+            new_attempt=next(a for a in attempts() if a['id'] not in {x['id'] for x in prior})
+            page.clock.fast_forward(max(0,int(new_attempt['startedAt']+90*60000-page.evaluate('Date.now()'))+1100))
+            expect(result).to_have_attribute('data-score','0',timeout=30000)
+            expect(result).to_have_attribute('data-blank','90')
+            finished=next(a for a in attempts() if a['id']==new_attempt['id'])
+            assert finished['result']['elapsedMs']==90*60000 and finished['result']['blank']==90
+            assert all(next(a for a in attempts() if a['id']==old['id'])==old for old in prior)
             assert page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).sort().map(k=>[k,localStorage.getItem(k)]))""")==nursing
             no_overflow(page)
             print(f'MTS real grouped sessions and strict/flexible score preservation {width}x{height} passed.',flush=True)
