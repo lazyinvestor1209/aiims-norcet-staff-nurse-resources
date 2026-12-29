@@ -10,6 +10,7 @@ import os
 from pathlib import Path
 
 import build
+from asset_fingerprints import fingerprint_assets
 
 PUBLIC_HOST = "https://www.justmockai.com"
 # Existing public HTML ownership proof issued for the earlier pages.dev URL prefix.
@@ -90,11 +91,21 @@ def add_search_console_verification(site):
         rewrite(Path(site) / name, transform)
 
 
+def finalize(site):
+    brand(site)
+    add_search_console_verification(site)
+    # Fingerprint the final served bytes, after every brand/trust/SEO rewrite.
+    assets = fingerprint_assets(site)
+    count = sum(1 for path in Path(site).rglob("*") if path.is_file())
+    if count > build.MAX_FILES:
+        raise RuntimeError("Fingerprint output exceeds Cloudflare free-plan asset limit")
+    print(f"Browser-cache ready: {len(assets)} verified static files ({sum(assets.values()):,} bytes); HTML/data stay revalidated.")
+    print("JustMockAI presentation applied; question inventory and IDs unchanged.")
+
+
 def main():
     build.main()
-    brand(build.OUTPUT)
-    add_search_console_verification(build.OUTPUT)
-    print("JustMockAI presentation applied; question inventory and IDs unchanged.")
+    finalize(build.OUTPUT)
 
 
 if __name__ == "__main__":

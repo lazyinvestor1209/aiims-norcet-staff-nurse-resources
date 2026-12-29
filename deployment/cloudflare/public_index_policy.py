@@ -79,8 +79,10 @@ def verify_header_config(headers):
         "/*", "/source-cache/*", "/study-metrics.json", "/site-catalog.json",
         *(host + "/source-cache/*" for host in PUBLIC_ORIGINS),
     }
-    if set(blocks) != expected | private:
+    if set(blocks) != expected | private | {"/_static/*"}:
         raise ValueError("Unexpected header rule outside the reviewed public inventory")
+    if blocks["/_static/*"] != ["Cache-Control: public, max-age=31536000, immutable"]:
+        raise ValueError("Fingerprint cache rule must only set immutable caching")
     for rule in ("/source-cache/*", "/study-metrics.json", "/site-catalog.json"):
         if blocks[rule] != ["Cache-Control: no-cache"]:
             raise ValueError("Missing existing cache revalidation rule")
