@@ -44,11 +44,11 @@ class TestPublisher(unittest.TestCase):
         context={"GITHUB_REF":"refs/heads/main","GITHUB_RUN_ATTEMPT":"1","GITHUB_REPOSITORY":"lazyinvestor1209/aiims-norcet-staff-nurse-resources","GITHUB_REPOSITORY_ID":"1471139370","GITHUB_EVENT_NAME":"issue_comment","IG_PUBLISH_ENABLED":"true"}
         now=dt.datetime(2026,12,29,8,0,tzinfo=TZ)
         key="manual-carousel-2026-12-29"
-        with patch.dict(os.environ,context,clear=True),patch("publisher.event_mode",return_value=("manual_once",13)):
+        with patch.dict(os.environ,context,clear=True),patch("publisher.manual_event",return_value=None),patch("publisher.event_mode",return_value=("manual_once",13)):
             self.assertEqual(authorized_carousel(now),(key,13))
-        with patch.dict(os.environ,context,clear=True),patch("publisher.event_mode",return_value=("probe",13)):
+        with patch.dict(os.environ,context,clear=True),patch("publisher.manual_event",return_value=None),patch("publisher.event_mode",return_value=("probe",13)):
             with self.assertRaises(RuntimeError): authorized_carousel(now)
-        with patch.dict(os.environ,context,clear=True),patch("publisher.event_mode",return_value=("recover",6)):
+        with patch.dict(os.environ,context,clear=True),patch("publisher.manual_event",return_value=None),patch("publisher.event_mode",return_value=("recover",6)):
             with self.assertRaises(ValueError): authorized_carousel(now)
         data=fresh_state()
         data["slots"][key]={"status":"published","media_id":"123","permalink":"https://www.instagram.com/p/preview-only/","permalink_verified":True}

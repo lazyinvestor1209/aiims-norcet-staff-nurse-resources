@@ -204,6 +204,15 @@ class DailyPublisherTests(unittest.TestCase):
         patcher=patch("daily_reel_preview.select_daily_question",return_value=self.q);self.select=patcher.start();self.addCleanup(patcher.stop)
         patcher=patch("daily_reel_preview.render_daily_reel");self.render=patcher.start();self.addCleanup(patcher.stop)
         patcher=patch.dict(os.environ,{"IG_PUBLISH_ENABLED":"true","IG_REEL_PUBLISH_ENABLED":"true"});patcher.start();self.addCleanup(patcher.stop)
+    def test_manual_edit_after_intent_leaves_ambiguous_record_and_never_publish(self):
+        trigger=Trigger(DAY,20,"manual",12345,"98766","reel-2026-12-29-manual-nursing-12345","quiz")
+        p.require_trigger.side_effect=[trigger,trigger,trigger,ValueError("edited")]
+        with self.assertRaisesRegex(ValueError,"edited"):
+            p.publish_daily(p.ROOT)
+        self.assertEqual("publishing",self.state.data["slots"][trigger.slot]["status"])
+        self.meta.publish.assert_not_called()
+        self.assertTrue(p.unresolved_publication(self.state.data))
+
     def test_account_configuration_and_identity_fail_before_render(self):
         from publisher import connected_meta
         p.connected_meta.side_effect=connected_meta

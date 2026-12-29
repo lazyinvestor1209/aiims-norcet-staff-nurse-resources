@@ -21,6 +21,8 @@ from priority import TOPICS
 from reels import timed_plan, concept_plan, encode, reel_caption, MCQ_SECONDS, CONCEPT_SECONDS
 from ai import prepare
 from render import render,caption,HANDLE
+from manual_publish_event import manual_event,verify_live_manual
+import manual_content
 
 ACCOUNT="sarkaripe.exams"
 REPOSITORY="lazyinvestor1209/aiims-norcet-staff-nurse-resources"
@@ -124,6 +126,15 @@ def authorize_owner(now):
     _,slot,hour=event_mode(now,initial=False)
     return slot,hour
 
+def authorize_manual(now,initial=False):
+    main_context("issue_comment")
+    if os.environ.get("EXAMS_IG_PUBLISH_ENABLED")!="true" or os.environ.get("EXAMS_IG_TOKEN_SOURCE")!="dedicated":
+        raise RuntimeError("Exams publishing disabled or dedicated token not selected.")
+    event=manual_event("exams",now,initial=initial)
+    if event is None:raise RuntimeError("Not an Exams manual command.")
+    verify_live_manual(event)
+    return event
+
 def current_main(root):
     sha=os.environ.get("GITHUB_SHA","")
     if (not re.fullmatch("[a-f0-9]{40}",sha) or run_git(root,"rev-parse","HEAD")!=sha
@@ -133,12 +144,32 @@ def current_main(root):
 def fresh():
     return {"version":1,"account":ACCOUNT,"slots":{},"used_ids":[],"used_stems":[]}
 
+def known_manual_failure(slot,entry):
+    # A proven pre-intent failure cannot have published. Keep the key occupied
+    # and reject all ambiguous or malformed ledger records as before.
+    comment=entry.get("comment_id")
+    command=entry.get("content_type")
+    return (entry.get("status")=="failed_before_publish"
+            and entry.get("failure_stage")=="before_publish_intent"
+            and entry.get("trigger")=="owner_manual"
+            and entry.get("publishing_source")=="owner_manual"
+            and type(comment) is int and comment>0
+            and isinstance(slot,str)
+            and re.fullmatch(r"\d{4}-\d{2}-\d{2}-manual-exams-"+str(comment),slot) is not None
+            and isinstance(command,str) and command in manual_content.KINDS
+            and entry.get("kind")==manual_content.KINDS[command]
+            and isinstance(entry.get("workflow_run"),str)
+            and re.fullmatch(r"[1-9][0-9]*",entry["workflow_run"]) is not None
+            and all(k not in entry for k in ("creation_id","media_id","permalink","verified_at"))
+            and entry.get("permalink_verified",False) is False)
+
 def validate_state(data):
     if (data.get("version")!=1 or data.get("account")!=ACCOUNT
         or not isinstance(data.get("slots"),dict) or not isinstance(data.get("used_ids"),list)
         or not isinstance(data.get("used_stems"),list)):
         raise RuntimeError("Unknown or mismatched Exams ledger.")
-    for entry in data["slots"].values():
+    for slot,entry in data["slots"].items():
+        if known_manual_failure(slot,entry):continue
         if (entry.get("status")!="published" or entry.get("permalink_verified") is not True
             or not str(entry.get("media_id","")).isdigit()
             or not re.fullmatch(r"https://(?:www\.)?instagram\.com/"+("reel" if entry.get("kind") in ("concept_reel","mcq_reel") else "p")+r"/[A-Za-z0-9_-]+/?",entry.get("permalink",""))):
@@ -175,7 +206,7 @@ class State:
 class TemporaryMedia:
     def __init__(self,root,slot,images):
         self.root=root; self.ref=MEDIA_PREFIX+slot
-        if not re.fullmatch(r"(?:\d{4}-\d{2}-\d{2}-\d{4}|2026-12-29-extra)",slot): raise RuntimeError("Invalid media slot.")
+        if not re.fullmatch(r"(?:\d{4}-\d{2}-\d{2}-\d{4}|2026-12-29-extra|\d{4}-\d{2}-\d{2}-manual-exams-[1-9][0-9]*)",slot): raise RuntimeError("Invalid media slot.")
         if run_git(root,"ls-remote","--heads","origin",self.ref):
             raise RuntimeError("Exams temporary media already exists.")
         with tempfile.TemporaryDirectory() as tmp:
@@ -199,7 +230,7 @@ class TemporaryMedia:
 class TemporaryReelMedia(TemporaryMedia):
     def __init__(self,root,slot,folder):
         self.root=root; self.ref=MEDIA_PREFIX+slot
-        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}-\d{4}",slot):raise RuntimeError("Invalid Reel slot.")
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}-(?:\d{4}|manual-exams-[1-9][0-9]*)",slot):raise RuntimeError("Invalid Reel slot.")
         if run_git(root,"ls-remote","--heads","origin",self.ref):raise RuntimeError("Exams Reel media already exists.")
         with tempfile.TemporaryDirectory() as tmp:
             path=Path(tmp)/"media"
@@ -286,35 +317,64 @@ def build(hour,date,used,prior_stems=(),require=False,preview=False,history=None
     print("Content source: "+mode,flush=True)
     return questions,images,(caption(questions,hour,date) if SLOTS[hour]=="carousel" else reel_caption(questions,SLOTS[hour])),mode
 
-def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule"):
+def build_manual(event,used,prior_stems=()):
+    command=event.command
+    originals=manual_content.select(command,event.key,used,prior_stems)
+    renderer=manual_content.renderer(command)
+    key=os.environ.get("EXAMS_GEMINI_API_KEY","")
+    enabled=os.environ.get("EXAMS_GEMINI_ENABLED","true")=="true"
+    questions,images,mode,_,_=prepare(originals,key,enabled,renderer)
+    prior=set(prior_stems)
+    if any(q.revision_of or q.fingerprint in prior for q in questions):
+        questions,images,mode=originals,renderer(originals),"reviewed_bank"
+    if any(q.revision_of or q.fingerprint in prior for q in questions):
+        raise RuntimeError("Manual Exams content must be fresh.")
+    if mode=="reviewed_bank" and any(q.id.startswith("renew-") for q in questions):
+        mode="validated_generator"
+    return questions,images,manual_content.manual_caption(questions,command),mode
+
+def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule",manual=False):
     auth=authorize_fn or authorize
-    now=dt.datetime.now(TZ); slot,hour=auth(now)
+    now=dt.datetime.now(TZ)
+    event=authorize_manual(now,initial=True) if manual else None
+    slot,hour=(event.key,None) if event else auth(now)
+    def same_authorization():
+        if event:
+            return authorize_manual(dt.datetime.now(TZ))==event
+        return auth(dt.datetime.now(TZ))==(slot,hour)
     configured_exams_user_id() # reject missing or malformed ID before Git or Meta network work
     current_main(root)
     state=State(root)
     reel_tmp=tempfile.TemporaryDirectory()
+    entry=None; reservation_saved=False; intent_started=False
     try:
-        if slot in state.data["slots"] or (slot.endswith("00") and slot[:-2]+"30" in state.data["slots"]):
+        if slot in state.data["slots"] or (not manual and slot.endswith("00") and slot[:-2]+"30" in state.data["slots"]):
             print("Exams slot already published; no duplicate."); return
         if gate is not None and not gate(state.data,now):
             print("One-time Exams launch gate not yet eligible; no publication.");return
         api=meta(); user=verify_account(api)
         print("Exact Exams account verified; no Nursing account accepted.",flush=True)
-        questions,images,cap,mode=build(hour,now.date(),state.data["used_ids"],state.data["used_stems"],history=history_dates(state.data["slots"]))
-        kind=SLOTS[hour]
+        if event:
+            questions,images,cap,mode=build_manual(event,state.data["used_ids"],state.data["used_stems"])
+            kind=manual_content.KINDS[event.command]
+        else:
+            questions,images,cap,mode=build(hour,now.date(),state.data["used_ids"],state.data["used_stems"],history=history_dates(state.data["slots"]))
+            kind=SLOTS[hour]
         if kind!="carousel":
             folder=Path(reel_tmp.name)
             hashes=encode(images,folder)
         verify_account(api,user)
-        if auth(dt.datetime.now(TZ))!=(slot,hour): raise RuntimeError("Slot window closed.")
+        if not same_authorization(): raise RuntimeError("Slot window closed.")
         if gate is not None and not gate(state.data,dt.datetime.now(TZ)):raise RuntimeError("One-time Exams launch gate closed.")
         current_main(root)
         entry={"status":"reserved","trigger":trigger,"kind":kind,"source":mode,"questions":[q.id for q in questions],"topics":[q.topic for q in questions],"topic_evidence":{q.topic:list(TOPICS[q.topic][2]) for q in questions}}
+        if event:entry.update(content_type=event.command,comment_id=event.comment_id,workflow_run=event.run_id,publishing_source="owner_manual")
         if kind!="carousel":entry["asset_sha256"]=hashes
         state.data["slots"][slot]=entry
         state.data["used_ids"].extend(q.id for q in questions)
         state.data["used_stems"].extend(q.fingerprint for q in questions)
         state.save("Reserve Exams slot "+slot)
+        reservation_saved=True
         hosted=TemporaryMedia(root,slot,images) if kind=="carousel" else TemporaryReelMedia(root,slot,folder)
         entry.update(media_ref=hosted.ref,media_commit=hosted.commit)
         state.save("Record Exams temporary media "+slot)
@@ -324,11 +384,13 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule"):
         else:
             validate_public_reel(urls,folder,hashes);container=build_reel(api,user,urls,cap)
         verify_account(api,user)
-        if auth(dt.datetime.now(TZ))!=(slot,hour): raise RuntimeError("Slot window closed.")
+        if not same_authorization(): raise RuntimeError("Slot window closed.")
         if gate is not None and not gate(state.data,dt.datetime.now(TZ)):raise RuntimeError("One-time Exams launch gate closed.")
         current_main(root)
         entry.update(status="publishing",creation_id=container)
+        intent_started=True
         state.save("Record Exams publish intent "+slot)
+        if manual and not same_authorization():raise RuntimeError("Manual authorization changed after intent.")
         mid=api.publish(user,container)
         entry.update(status="published",media_id=mid,permalink_verified=False)
         state.save("Record Exams confirmed media "+slot)
@@ -338,12 +400,18 @@ def live(root=ROOT,authorize_fn=None,gate=None,trigger="schedule"):
         print("Verified Exams publication: "+link,flush=True)
         try: hosted.remove_confirmed()
         except RuntimeError: print("Publication verified; temporary media cleanup requires review.")
+    except Exception:
+        if manual and reservation_saved and not intent_started and entry is not None:
+            entry.update(status="failed_before_publish",failure_stage="before_publish_intent")
+            try:state.save("Record known Exams manual pre-intent failure "+slot)
+            except RuntimeError:print("Manual failure status unavailable; retain reservation for reconciliation.")
+        raise
     finally:
         reel_tmp.cleanup();state.close()
 
 def main():
     ap=argparse.ArgumentParser()
-    ap.add_argument("mode",choices=["preview","verify-account","verify-gemini","publish"])
+    ap.add_argument("mode",choices=["preview","verify-account","verify-gemini","publish","manual"])
     ap.add_argument("--slot",type=int,choices=list(SLOTS),default=6)
     ap.add_argument("--output",type=Path,default=Path("exams-preview"))
     args=ap.parse_args()
@@ -368,6 +436,8 @@ def main():
         (args.output/"caption.txt").write_text(cap)
         print("Exams preview only; no Instagram access or state changes.")
         if require: print("EXAMS_GEMINI_VERIFIED: validated live content.")
+    elif args.mode=="manual":
+        live(trigger="owner_manual",manual=True)
     else:
         if os.environ.get("GITHUB_EVENT_NAME")=="issue_comment":
             mode,_,_=event_mode(dt.datetime.now(TZ),initial=False)

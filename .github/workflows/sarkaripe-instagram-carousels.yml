@@ -104,31 +104,36 @@ jobs:
           retention-days: 2
 
   recovery-gate:
-    if: github.event_name == 'issue_comment' && github.ref == 'refs/heads/main' && github.event.issue.number == 800 && github.event.issue.locked && !github.event.issue.pull_request && github.event.sender.id == 360935507 && github.event.comment.user.id == 360935507 && github.event.comment.author_association == 'OWNER'
+    if: github.event_name == 'issue_comment' && github.ref == 'refs/heads/main' && github.event.issue.number == 800 && github.event.comment.body != 'quiz' && github.event.comment.body != 'reel' && github.event.issue.locked && !github.event.issue.pull_request && github.event.sender.id == 360935507 && github.event.comment.user.id == 360935507 && github.event.comment.author_association == 'OWNER'
     runs-on: ubuntu-latest
     timeout-minutes: 2
     permissions:
       contents: read
+      issues: read
     outputs:
       mode: ${{ steps.event.outputs.mode }}
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Verify locked owner command (no credentials)
+      - name: Verify locked owner command (GitHub read-only; no Instagram credentials)
         id: event
+        env:
+          MANUAL_READ_TOKEN: ${{ github.event_name == 'issue_comment' && github.event.issue.number == 800 && (github.event.comment.body == 'mcq' || github.event.comment.body == 'concept' || github.event.comment.body == 'visual') && github.token || '' }}
         run: /usr/bin/python3 social_carousel/recovery_event.py
 
   publish:
     needs: [preview, recovery-gate]
-    if: always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'schedule' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'issue_comment' && needs.recovery-gate.result == 'success' && (needs.recovery-gate.outputs.mode == 'recover' || needs.recovery-gate.outputs.mode == 'manual_once') && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')))
+    if: always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'schedule' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'issue_comment' && needs.recovery-gate.result == 'success' && (needs.recovery-gate.outputs.mode == 'recover' || needs.recovery-gate.outputs.mode == 'manual_once' || needs.recovery-gate.outputs.mode == 'manual') && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')))
     concurrency:
       group: sarkaripe-instagram-publisher
       cancel-in-progress: false
+      queue: max
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
       contents: write
+      issues: read
     steps:
       - uses: actions/checkout@v4
         with:
@@ -137,6 +142,7 @@ jobs:
         run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape
       - name: Publish one scheduled carousel via official Instagram API
         env:
+          MANUAL_READ_TOKEN: ${{ github.event_name == 'issue_comment' && github.event.issue.number == 800 && (github.event.comment.body == 'mcq' || github.event.comment.body == 'concept' || github.event.comment.body == 'visual') && github.token || '' }}
           IG_PUBLISH_ENABLED: ${{ vars.IG_PUBLISH_ENABLED }}
           IG_API_VERSION: ${{ vars.IG_API_VERSION }}
           IG_USER_ID: ${{ vars.IG_USER_ID }}
