@@ -1,0 +1,55 @@
+{
+  "status": "Candidate only, independent review required",
+  "baseCommit": "0ed33c94331b692f80b06a01842dc01d64040973",
+  "comparedCommit": "0ed33c94331b692f80b06a01842dc01d64040973",
+  "syllabus": "SSC CHSL 2026 notice §13.10.4 printed p22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=22; official notice previously independently verified by CHSL M01 lead.",
+  "rows": 25,
+  "existing": 940,
+  "keys": "DCABBDACDCABDADBBCACDDBAC",
+  "keyCounts": [
+    6,
+    6,
+    6,
+    7
+  ],
+  "difficultyCounts": [
+    10,
+    10,
+    5
+  ],
+  "exactHits": {
+    "id": [],
+    "text": [],
+    "objective": []
+  },
+  "uniqueOptions": true,
+  "optionRationales": 100,
+  "topicAdditions": [
+    [
+      "ga-science",
+      "cell-biology"
+    ]
+  ],
+  "chapterCounts": {
+    "ga-history": 5,
+    "ga-polity": 4,
+    "ga-science": 7,
+    "ga-geography": 3,
+    "ga-culture": 1,
+    "ga-static": 1,
+    "ga-neighbours": 1,
+    "ga-economy": 3
+  },
+  "reviewedFalse": true,
+  "sourceReview": "All answer sources from official primary publications: NCERT, Legislative Department, ASI, IGNCA, NBT/Sahitya Akademi, Gujarat Forest Department, CCRT, WHO/ICN, UNESCO. Lever principle and price ceiling sources use official Urdu NCERT editions; English explanation originally authored. For numerical items scenarios and values are wholly original. No claimed previous-year question, no copied question-bank text.",
+  "semanticReview": "Distinct from active 940: Lothal dock vs Great Bath/weights; Quit India vs Swadeshi/Non-Cooperation/Chauri Chaura/Civil Disobedience; xylem water vs earlier phloem sugar; new insulin cell organ, lysosome, acetic acid, Art14, Art24, Art75(5), Art3; GDP real growth conclusion from two different deflators vs prior calculation of deflator from nominal/real values; multiple-force rotational moments vs prior translational work, sound wavelength across media vs prior echo and sound-level measures. Intra-bank distinct, no keyed options revealed by another stem; option-level rationales are learner review only. New topic ga-science/cell-biology requires integrator taxonomy addition.",
+  "concurrentComparison": {
+    "candidateBlob": "a126f05920c7c7c202ec45d962b2dbcbb187b76c",
+    "rows": 25,
+    "exactIdHits": [],
+    "exactStemHits": [],
+    "exactObjectiveHits": [],
+    "semantic": "Compared all final M07 objectives and question texts. No duplicate. Related money/polity/physics items target different governing rules: binding maximum price and excess demand vs binding minimum price and excess supply or new equilibrium after demand shift; Article75(5) six-month membership vs Article75(1A) ministry size; Article3 State views procedure vs Article356 continuance; electrical power from voltage/current vs resistance from conductor geometry."
+  },
+  "comparison": "Exact 940 active records from 40 indexed banks; all 255 GA objectives and stems individually checked. Final M07 GA candidate also compared by exact blob (25 records, total 965)."
+}
