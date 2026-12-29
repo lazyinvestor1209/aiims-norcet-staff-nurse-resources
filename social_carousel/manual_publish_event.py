@@ -1,13 +1,18 @@
 """Pure owner authorization for permanent issue-comment publishing.
 
 Only the five exact commands on the existing account-specific issues are
-recognized. No credentials, subprocesses, network calls or publication here.
+recognized. The pure event validator never uses credentials or the network.
+The live read-only check guards against edits/deletion after event delivery.
 The publisher must reserve the deterministic key atomically before posting.
 """
 import datetime as dt
 import json
+from http.client import HTTPException
 import os
 import re
+import sys
+from urllib.error import URLError
+from urllib.request import HTTPRedirectHandler, Request, build_opener
 from dataclasses import dataclass
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -127,3 +132,82 @@ def manual_event(account, now, environ=None, initial=True):
     if not manual_candidate(account, payload):
         return None
     return validate_manual(account, payload, now, env, initial)
+
+
+class _NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        # Never send the repository read token to a redirect destination.
+        return None
+
+
+_API_ROOT = "https://api.github.com/repos/" + REPOSITORY
+_MAX_RESPONSE = 262144
+
+
+def _read_manual_json(path, token):
+    request = Request(_API_ROOT + path, method="GET", headers={
+        "Accept": "application/vnd.github+json",
+        "Authorization": "Bearer " + token,
+        "X-GitHub-Api-Version": "2022-11-28",
+        "User-Agent": "SarkariPe-owner-manual-publisher",
+    })
+    try:
+        with build_opener(_NoRedirect()).open(request, timeout=10) as response:
+            if response.status != 200:
+                raise ValueError("Unexpected response status.")
+            body = response.read(_MAX_RESPONSE + 1)
+            if len(body) > _MAX_RESPONSE:
+                raise ValueError("Response too large.")
+            value = json.loads(body)
+            if not isinstance(value, dict):
+                raise ValueError("Unexpected response.")
+            return value
+    except (OSError, URLError, HTTPException, ValueError, TypeError):
+        # Do not expose raw requests, headers, response bodies or exceptions.
+        raise ValueError("Manual command live verification unavailable.") from None
+
+
+def verify_live_manual(event, environ=None):
+    """Verify the current authoritative comment and locked issue before writes.
+
+    GitHub's event payload is immutable: a later edit/delete is not reflected
+    in it. A read-only repository token is mandatory for this additional gate.
+    No token is required for ordinary schedules and legacy recovery commands.
+    """
+    env = os.environ if environ is None else environ
+    token = env.get("MANUAL_READ_TOKEN")
+    if (not isinstance(token, str) or not token or any(c.isspace() for c in token)):
+        raise ValueError("Manual command live verification requires a read token.")
+    if (not isinstance(event, ManualEvent) or event.account not in ROUTES
+            or event.command not in COMMANDS or COMMANDS[event.command] != event.kind
+            or type(event.comment_id) is not int or event.comment_id <= 0):
+        raise ValueError("Manual command live verification rejected.")
+    issue_number, _ = ROUTES[event.account]
+    comment = _read_manual_json(f"/issues/comments/{event.comment_id}", token)
+    issue = _read_manual_json(f"/issues/{issue_number}", token)
+    user = _object(comment.get("user"))
+    created = event.created_at.astimezone(dt.timezone.utc).isoformat().replace("+00:00", "Z")
+    if (comment.get("id") != event.comment_id
+            or comment.get("issue_url") != f"{_API_ROOT}/issues/{issue_number}"
+            or comment.get("body") != event.command
+            or comment.get("created_at") != created
+            or comment.get("updated_at") != created
+            or user.get("id") != OWNER_ID or user.get("login") != OWNER_LOGIN
+            or comment.get("author_association") != "OWNER"
+            or issue.get("number") != issue_number
+            or issue.get("locked") is not True or issue.get("state") != "open"
+            or "pull_request" in issue):
+        raise ValueError("Manual command was edited, deleted or no longer authorized.")
+
+
+if __name__ == "__main__":
+    if len(sys.argv) != 2 or sys.argv[1] not in ROUTES:
+        raise SystemExit("Expected a configured manual publishing account.")
+    event = manual_event(sys.argv[1], dt.datetime.now(TZ))
+    if event is not None:
+        verify_live_manual(event)
+    # Fixed enums only: issue text and token never enter shell or logs.
+    with Path(os.environ["GITHUB_OUTPUT"]).open("a", encoding="utf-8") as fh:
+        fh.write("mode=" + ("manual" if event else "not_manual") + "\n")
+        if event is not None:
+            fh.write("command=" + event.command + "\n")

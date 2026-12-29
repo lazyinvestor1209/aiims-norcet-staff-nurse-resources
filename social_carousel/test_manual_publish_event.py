@@ -3,11 +3,12 @@ import copy
 import datetime as dt
 import json
 import unittest
-from unittest.mock import mock_open, patch
+from unittest.mock import MagicMock, mock_open, patch
 
 from manual_publish_event import (
     COMMANDS, OWNER_ID, OWNER_LOGIN, REPOSITORY, REPOSITORY_ID, ROUTES,
-    manual_candidate, manual_event, validate_manual,
+    manual_candidate, manual_event, validate_manual, verify_live_manual,
+    _read_manual_json, _NoRedirect, _API_ROOT, _MAX_RESPONSE,
 )
 
 
@@ -175,6 +176,85 @@ class ManualPublishGateTests(unittest.TestCase):
         with patch("manual_publish_event.Path.open", mock_open(read_data=json.dumps(p))):
             with self.assertRaises(ValueError):
                 manual_event("nursing", NOW, e)
+
+
+    def test_live_comment_and_issue_verification_for_all_commands(self):
+        for account in ROUTES:
+            for command in COMMANDS:
+                with self.subTest(account=account, command=command):
+                    p, e = fixture(account, command)
+                    event = validate_manual(account, p, NOW, e)
+                    issue = p["issue"]
+                    comment = p["comment"]
+                    comment["issue_url"] = f"{_API_ROOT}/issues/{issue['number']}"
+                    with patch("manual_publish_event._read_manual_json", side_effect=[comment, issue]) as read:
+                        verify_live_manual(event, dict(e, MANUAL_READ_TOKEN="fake-repo-token"))
+                        self.assertEqual(read.call_count, 2)
+                        self.assertEqual(read.call_args_list[0].args,
+                                         ("/issues/comments/123456", "fake-repo-token"))
+                        self.assertEqual(read.call_args_list[1].args,
+                                         (f"/issues/{issue['number']}", "fake-repo-token"))
+
+    def test_live_read_rejects_edit_delete_and_changed_issue(self):
+        p, e = fixture("nursing", "quiz")
+        event = validate_manual("nursing", p, NOW, e)
+        issue = p["issue"]
+        comment = p["comment"]
+        comment["issue_url"] = f"{_API_ROOT}/issues/800"
+        for changed in [
+            dict(comment, updated_at="2034-07-15T18:30:05Z"),
+            dict(comment, body="reel"),
+            dict(comment, issue_url=f"{_API_ROOT}/issues/886"),
+            dict(comment, user={"id": 1, "login": "another-user"}),
+            dict(comment, id=42),
+            dict(comment, author_association="MEMBER"),
+            {},
+        ]:
+            with self.subTest(comment=changed):
+                with patch("manual_publish_event._read_manual_json", side_effect=[changed, issue]):
+                    with self.assertRaises(ValueError):
+                        verify_live_manual(event, {"MANUAL_READ_TOKEN": "fake-repo-token"})
+        for changed in [dict(issue, locked=False), dict(issue, state="closed"),
+                        dict(issue, number=886), dict(issue, pull_request={}), {}]:
+            with patch("manual_publish_event._read_manual_json", side_effect=[comment, changed]):
+                with self.assertRaises(ValueError):
+                    verify_live_manual(event, {"MANUAL_READ_TOKEN": "fake-repo-token"})
+        with patch("manual_publish_event._read_manual_json", side_effect=ValueError("Unavailable")):
+            with self.assertRaises(ValueError):
+                verify_live_manual(event, {"MANUAL_READ_TOKEN": "fake-repo-token"})
+        with patch("manual_publish_event._read_manual_json") as read:
+            for env in [{}, {"MANUAL_READ_TOKEN": ""}, {"MANUAL_READ_TOKEN": "a\nb"}]:
+                with self.assertRaises(ValueError):
+                    verify_live_manual(event, env)
+            read.assert_not_called()
+
+    def test_http_reader_fixed_host_bounded_result_and_no_redirect(self):
+        response = MagicMock()
+        response.__enter__.return_value = response
+        response.status = 200
+        response.read.return_value = b'{"id": 1}'
+        with patch("manual_publish_event.build_opener") as opener:
+            opener.return_value.open.return_value = response
+            self.assertEqual(_read_manual_json("/issues/800", "fake-repo-token"), {"id": 1})
+            self.assertIsInstance(opener.call_args.args[0], _NoRedirect)
+            self.assertIsNone(opener.call_args.args[0].redirect_request(
+                None, None, 302, "", {}, "https://example.invalid/"))
+            req = opener.return_value.open.call_args.args[0]
+            self.assertEqual(req.full_url, _API_ROOT + "/issues/800")
+            self.assertEqual(req.get_method(), "GET")
+            self.assertEqual(req.get_header("Authorization"), "Bearer fake-repo-token")
+            self.assertEqual(opener.return_value.open.call_args.kwargs["timeout"], 10)
+            response.read.assert_called_once_with(_MAX_RESPONSE + 1)
+            response.read.return_value = b"x" * (_MAX_RESPONSE + 1)
+            with self.assertRaisesRegex(ValueError, "verification unavailable"):
+                _read_manual_json("/issues/800", "fake-repo-token")
+            response.read.return_value = b"not JSON"
+            with self.assertRaisesRegex(ValueError, "verification unavailable"):
+                _read_manual_json("/issues/800", "fake-repo-token")
+            opener.return_value.open.side_effect = OSError("fake-repo-token exposed")
+            with self.assertRaises(ValueError) as err:
+                _read_manual_json("/issues/800", "fake-repo-token")
+            self.assertNotIn("fake-repo-token", str(err.exception))
 
 
 if __name__ == "__main__":
