@@ -1,0 +1,136 @@
+{
+  "candidate": "chsl-2026-tier1-mock-05/quant",
+  "reviewStatus": "author verification complete; independent review pending",
+  "baselineCount": 1910,
+  "baselineEvidence": [
+    "main 1420 exact0409f523",
+    "CPO M01 reviewed100 47dec2462",
+    "CGL M08 reviewed100 0fc8589b",
+    "CHSL M04 reviewed100 90e8314a",
+    "MTS M03 reviewed90 8cdc6f9d",
+    "CGL M09 approved100 f7326d174"
+  ],
+  "count": 25,
+  "difficulty": {
+    "easy": 10,
+    "medium": 10,
+    "difficult": 5
+  },
+  "answerDistribution": {
+    "A": 6,
+    "B": 6,
+    "C": 7,
+    "D": 6
+  },
+  "answerSequence": "CDCAABCBADDCDCBBDBBCACAAD",
+  "optionRationales": 100,
+  "arithmeticChecks": [
+    {
+      "id": "ssc:chsl-t1-m05-q01",
+      "passed": true
+    },
+    {
+      "id": "ssc:chsl-t1-m05-q02",
+      "passed": true
+    },
+    {
+      "id": "ssc:chsl-t1-m05-q03",
+      "passed": true
+    },
+    {
+      "id": "ssc:chsl-t1-m05-q04",
+      "passed": true
+    },
+    {
+      "id": "ssc:chsl-t1-m05-q05",
+      "passed": true
+    },
+    {
+      "id": "ssc:chsl-t1-m05-q06",
+      "passed": true
+    },
+    {
+      "id": "ssc:chsl-t1-m05-q07",
+      "passed": true
+    },
+    {
+      "id": "ssc:chsl-t1-m05-q08",
+      "passed": true
+    },
+    {
+      "id": "ssc:chsl-t1-m05-q09",
+      "passed": true
+    },
+    {
+      "id": "ssc:chsl-t1-m05-q10",
+      "passed": true
+    },
+    {
+      "id": "ssc:chsl-t1-m05-q11",
+      "passed": true
+    },
+    {
+      "id": "ssc:chsl-t1-m05-q12",
+      "passed": true
+    },
+    {
+      "id": "ssc:chsl-t1-m05-q13",
+      "passed": true
+    },
+    {
+      "id": "ssc:chsl-t1-m05-q14",
+      "passed": true
+    },
+    {
+      "id": "ssc:chsl-t1-m05-q15",
+      "passed": true
+    },
+    {
+      "id": "ssc:chsl-t1-m05-q16",
+      "passed": true
+    },
+    {
+      "id": "ssc:chsl-t1-m05-q17",
+      "passed": true
+    },
+    {
+      "id": "ssc:chsl-t1-m05-q18",
+      "passed": true
+    },
+    {
+      "id": "ssc:chsl-t1-m05-q19",
+      "passed": true
+    },
+    {
+      "id": "ssc:chsl-t1-m05-q20",
+      "passed": true
+    },
+    {
+      "id": "ssc:chsl-t1-m05-q21",
+      "passed": true
+    },
+    {
+      "id": "ssc:chsl-t1-m05-q22",
+      "passed": true
+    },
+    {
+      "id": "ssc:chsl-t1-m05-q23",
+      "passed": true
+    },
+    {
+      "id": "ssc:chsl-t1-m05-q24",
+      "passed": true
+    },
+    {
+      "id": "ssc:chsl-t1-m05-q25",
+      "passed": true
+    }
+  ],
+  "distinctOptions": true,
+  "normalizedDuplicateCount": 0,
+  "withinCandidateUnique": true,
+  "newTaxonomy": 0,
+  "canonicalRationales": true,
+  "source": "Official SSC CHSL 2026 notice §13.10.3 p22 verified by regional SSC mirror; all questions original and not PYQ",
+  "reviewed": false
+}
