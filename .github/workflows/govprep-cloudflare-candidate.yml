@@ -22,7 +22,7 @@ concurrency:
 jobs:
   package:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
@@ -34,7 +34,9 @@ jobs:
           node website/ssc-catalog.test.cjs
           node website/ssc-source-v2.test.cjs
       - name: Offline packaging regression
-        run: python3 deployment/cloudflare/test_build.py
+        run: |
+          python3 deployment/cloudflare/test_build.py
+          python3 deployment/cloudflare/test_asset_fingerprints.py
       - name: Build complete static candidate from exact checkout
         run: python3 deployment/cloudflare/build.py
       - name: Install Chromium for native public guide checks
@@ -43,3 +45,10 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Check native public guide layout and indexing metadata
         run: python3 deployment/cloudflare/public_study_smoke.py
+      - name: Finalize exact production-style artifact with content-addressed static assets
+        working-directory: deployment/cloudflare
+        run: python3 -c 'import build_sarkaripe as launch; launch.finalize(launch.build.OUTPUT)'
+      - name: Preserve public pages and cold mobile lab after fingerprinting
+        run: python3 deployment/cloudflare/public_study_smoke.py
+      - name: Measure real repeat-tab browser cache reuse on desktop and mobile
+        run: python3 deployment/cloudflare/cache_smoke.py

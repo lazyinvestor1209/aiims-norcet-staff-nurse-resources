@@ -1,0 +1,168 @@
+"""Content-addressed, same-origin browser assets for the Cloudflare artifact only."""
+import hashlib
+import re
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
+
+ENTRIES = ("index.html", "exams.html", "master-series.html")
+NAMESPACE = "_static"
+# Reviewed root classic scripts / stylesheets. Relative module imports and vendor
+# dependencies remain in their original directory (notably media.js/mermaid).
+ALLOWED = frozenset([
+  "ambient.css",
+  "app.js",
+  "brand.css",
+  "card-feedback.css",
+  "collection-compact.css",
+  "community-footer.css",
+  "design-system.css",
+  "exam-instructions.css",
+  "exam-instructions.js",
+  "exam-nursing-shell.js",
+  "exam-registry.js",
+  "exam-ssc-workspace.css",
+  "exam-ssc-workspace.js",
+  "exam-switcher.css",
+  "exam-workspace.js",
+  "learning-insights.css",
+  "learning-insights.js",
+  "master-entry.js",
+  "master-series.css",
+  "master-series.js",
+  "practice-compact.css",
+  "progress.js",
+  "quiz.js",
+  "routine.js",
+  "ssc-catalog.js",
+  "ssc-reader.js",
+  "ssc-source-v2.js",
+  "studio.css",
+  "studio.js",
+  "study-streak.css",
+  "study-streak.js",
+  "study-ui.js",
+  "styles.css",
+  "test-series-catalog.css",
+  "test-series-catalog.js",
+  "theme-presets.css",
+  "theme-presets.js",
+  "timing.js",
+  "titles.js",
+  "weekly-challenge.js"
+])
+UNMOVED = frozenset({"media.js"})
+REF_ATTR = re.compile(r"""(?P<name>(?<=\s)(?:src|href)\s*=\s*)(?P<quote>["'])(?P<value>[^"']*)(?P=quote)""", re.I)
+DIGEST = re.compile(r"[0-9a-f]{64}")
+JS_RELATIVE = re.compile(r"""\bimport\s*\(|\bimport\s*["']|\bfrom\s*["']\.\.?/|\bdocument\.currentScript\b|\bimport\.meta\.url\b|\bimportScripts\s*\(""")
+CSS_URL = re.compile(r"""url\(\s*["']?([^)'"]+)""",re.I)
+
+
+def verify_movable(name, raw):
+    text = raw.decode("utf-8")
+    if name.endswith(".css"):
+        if re.search(r"@import\b",text,re.I) or any(not item.strip().lower().startswith("data:") for item in CSS_URL.findall(text)):
+            raise ValueError("Review stylesheet path-relative resources before fingerprinting: " + name)
+    elif JS_RELATIVE.search(text):
+        raise ValueError("Review script path-relative dependencies before fingerprinting: " + name)
+
+
+class AssetTags(HTMLParser):
+    def __init__(self, html):
+        super().__init__(convert_charrefs=True)
+        self.html = html
+        self.lines = [0]
+        for match in re.finditer("\n", html):
+            self.lines.append(match.end())
+        self.refs = []
+        self.feed(html)
+        self.close()
+
+    def handle_startendtag(self, tag, attrs):
+        self.handle_starttag(tag, attrs)
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        attr = "src" if tag == "script" else "href" if tag == "link" and attrs.get("rel", "").lower() == "stylesheet" else None
+        if not attr or not attrs.get(attr):
+            return
+        if tag == "script" and attrs.get("type", "").lower() == "module" and Path(urlsplit(attrs[attr]).path).name in ALLOWED:
+            raise ValueError("Review module path resolution before fingerprinting: " + attrs[attr])
+        raw_tag = self.get_starttag_text()
+        matches = [m for m in REF_ATTR.finditer(raw_tag) if m["name"].split("=")[0].strip().lower() == attr]
+        if len(matches) != 1:
+            raise ValueError("Review noncanonical asset declaration: " + raw_tag)
+        ref = matches[0]
+        line, column = self.getpos()
+        offset = self.lines[line - 1] + column
+        if self.html[offset:offset+len(raw_tag)] != raw_tag:
+            raise ValueError("HTML parser source span mismatch")
+        self.refs.append((offset+ref.start("value"), offset+ref.end("value"), ref["value"]))
+
+
+def _candidate(ref, allowed):
+    url = urlsplit(ref)
+    if url.scheme or url.netloc or url.fragment:
+        return None
+    path = url.path.removeprefix("./").removeprefix("/")
+    if path.startswith(NAMESPACE + "/"):
+        parts = path.split("/")
+        if len(parts) != 3 or not DIGEST.fullmatch(parts[1]) or parts[2] not in allowed or url.query:
+            raise ValueError("Invalid generated asset URL: " + ref)
+        return parts[2]
+    if "/" in path or not path.endswith((".css", ".js")) or path in UNMOVED:
+        return None
+    if path not in allowed:
+        raise ValueError("Review new root asset before changing its caching: " + path)
+    if url.query:
+        args = parse_qs(url.query, keep_blank_values=True)
+        if set(args) != {"v"} or len(args["v"]) != 1 or not args["v"][0]:
+            raise ValueError("Unexpected asset query: " + ref)
+    return path
+
+
+def fingerprint_assets(root, allowed=ALLOWED):
+    root = Path(root)
+    planned = {}
+    rewritten = {}
+    seen = set()
+    for entry in ENTRIES:
+        html = (root / entry).read_text(encoding="utf-8")
+        replacements = []
+        for start, end, ref in AssetTags(html).refs:
+            name = _candidate(ref, allowed)
+            if name is None:
+                continue
+            source = root / name
+            if not source.is_file() or source.is_symlink():
+                raise ValueError("Missing or unsafe eligible asset: " + name)
+            raw = source.read_bytes()
+            verify_movable(name, raw)
+            digest = hashlib.sha256(raw).hexdigest()
+            relative = f"{NAMESPACE}/{digest}/{name}"
+            planned[relative] = raw
+            seen.add(name)
+            if ref.startswith("./" + NAMESPACE + "/") and ref != "./" + relative:
+                raise ValueError("Changed bytes in previously fingerprinted output; rebuild from clean package")
+            replacements.append((start,end,"./"+relative))
+        for start,end,new in reversed(replacements):
+            html = html[:start] + new + html[end:]
+        rewritten[entry] = html
+    if seen != set(allowed):
+        raise ValueError("Eligible assets differ from declared entry assets: " + str(sorted(set(allowed)-seen)))
+    # Fail closed if any unexpected file or symlink already occupies the cache namespace.
+    directory = root / NAMESPACE
+    if directory.is_symlink():
+        raise ValueError("Unsafe fingerprint namespace")
+    if directory.exists():
+        for path in directory.rglob("*"):
+            rel = path.relative_to(root).as_posix()
+            if path.is_symlink() or (path.is_file() and (rel not in planned or path.read_bytes()!=planned[rel])):
+                raise ValueError("Unexpected existing fingerprint asset: " + rel)
+    for relative, raw in sorted(planned.items()):
+        dest = root / relative
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_bytes(raw)
+    for entry, html in rewritten.items():
+        (root / entry).write_text(html, encoding="utf-8")
+    return {relative: len(raw) for relative, raw in sorted(planned.items())}
