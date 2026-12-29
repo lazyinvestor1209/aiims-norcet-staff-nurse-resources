@@ -1,0 +1,133 @@
+{
+  "status": "Independent peer review PASS; reviewed evidence only, not active or deployed",
+  "baselineCommit": "0ed33c94331b692f80b06a01842dc01d64040973",
+  "baselineActiveQuestions": 940,
+  "baselineActiveSourceBlobs": 48,
+  "officialNotice": "SSC CHSL 2026 notice 7 September 2026, HQ-C1102/5/2026-C-1 §§13.8,13.10 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf",
+  "profile": "chsl-2026-tier1",
+  "mock": "chsl-2026-tier1-mock-02",
+  "profileFacts": {
+    "questions": 100,
+    "minutes": 60,
+    "correctMarks": 2,
+    "penalty": 0.5,
+    "sectionOrder": [
+      "english",
+      "reasoning",
+      "quant",
+      "general-awareness"
+    ],
+    "sectionQuestions": [
+      25,
+      25,
+      25,
+      25
+    ],
+    "sectionMinutes": [
+      15,
+      15,
+      15,
+      15
+    ]
+  },
+  "candidateRefs": {
+    "qreCommit": "6459a242b2e36cb8c7d9ceaeaac19b6001f596ea",
+    "englishBlob": "fefa9e2e54d885f80c381c9b40e2f5d28c1bf997",
+    "quantBlob": "bed06602d7b5c5de4e5cb04da081337f2fbd075c",
+    "reasoningBlob": "a4c87d26f15bef2a1194eac48961322c78e219ee",
+    "gaCommit": "e20c2fa673d05dc4ff04fab90c7d88c57717c91e",
+    "gaBlob": "eecedf478685093d311c397cb3c9e399b7b4cf7a"
+  },
+  "crossCompared": {
+    "active": 940,
+    "cglM07": 100,
+    "cglM07QuantReasoningCommit": "24b74c3bcb402ce1483db67135a7f44ad5bccfd5",
+    "cglM07EnglishCommit": "f9d2229bb5ad6ad2a53cc645ff80965532576ce5",
+    "cglM07GABlob": "18f89fd08926d1a0eb4ab7e1b195cc54ae0ae88a",
+    "exactIdStemObjectiveRationaleCollisions": 0,
+    "semantic": "Independent peer checked closely related objectives and required corrections; M07 R05 changed separately to resolve diagonal-direction objective overlap."
+  },
+  "promotion": "Only reviewed:true and final review status suffix of source.reference changed; no question content, options, key, rationale, id, chapter/topic, or profile modifications.",
+  "reviewerCorrections": [
+    "Quant Q13 changed from coordinate midpoint to officially listed linear graph interpolation; D remains.",
+    "English E01 gender-neutral traveller rationale.",
+    "CGL M07 R05 changed separately by author."
+  ],
+  "difficulty": {
+    "easy": 40,
+    "medium": 40,
+    "difficult": 20
+  },
+  "answerDistribution": {
+    "A": 25,
+    "B": 25,
+    "C": 25,
+    "D": 25
+  },
+  "fourOptionRationales": 400,
+  "sectionKeys": [
+    {
+      "section": "english",
+      "keys": "CABBDDCAACBBCCADCADBADDBB",
+      "difficulties": {
+        "easy": 10,
+        "medium": 10,
+        "difficult": 5
+      }
+    },
+    {
+      "section": "reasoning",
+      "keys": "DABBCACADDAADBADCBDCCBABC",
+      "difficulties": {
+        "easy": 10,
+        "medium": 10,
+        "difficult": 5
+      }
+    },
+    {
+      "section": "quant",
+      "keys": "CCBCBACBBABDDACDDBDACDACA",
+      "difficulties": {
+        "easy": 10,
+        "medium": 10,
+        "difficult": 5
+      }
+    },
+    {
+      "section": "general-awareness",
+      "keys": "DCABBDACDCABDADBBCACDDBAC",
+      "difficulties": {
+        "easy": 10,
+        "medium": 10,
+        "difficult": 5
+      }
+    }
+  ],
+  "newTopics": [
+    {
+      "chapterId": "quant-mensuration",
+      "id": "circle-areas",
+      "name": "Circle Areas"
+    },
+    {
+      "chapterId": "ga-science",
+      "id": "cell-biology",
+      "name": "Cell Biology"
+    }
+  ],
+  "prospectiveStandaloneCounts": {
+    "questionCount": 1040,
+    "practiceQuestionCount": 240,
+    "mockQuestionCount": 800,
+    "mockCount": 8
+  },
+  "aggregateIntegrationNote": "Source-index here is standalone CHSL M02 on 940 baseline for evidence; aggregate M07+CHSL M02 must append both mock sets, retain prior rows and include any additional reviewed taxonomy, expected total1140/practice240/mock900/9. Do not overwrite concurrent source-index.",
+  "digests": {
+    "english.json": "27ac1b14ff4e4d40f9dd3c1e61778a2aab50acb67ac4512f3634907bbda14b81",
+    "reasoning.json": "e0a86cbc3e367072d49f36757b51d716fab52195e12ff7698582fcd43ccc8148",
+    "quant.json": "3732c4044babaac02065d0d872054331cf4f9db58a6803b55c0a853ae25af396",
+    "general-awareness.json": "caa05f7a99dd47548d49c785c6998229196d86dc1f416ef51bdc219c229b41dd",
+    "manifest.json": "564289bd36cd054183296a7c409155d40293c4c32669d7131698d4afb9f8dfa0",
+    "source-index.json": "3508bf10100177b79cd2f1509ab119ab6e02641e27808b5e318f78db662cdac2"
+  }
+}
