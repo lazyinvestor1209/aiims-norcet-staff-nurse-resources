@@ -193,3 +193,17 @@ Never print secrets or raw request/response bodies, headers, environment dumps o
 ## Expanded reviewed reserve
 
 The additive reserve adds seven morning lessons with 18 previously reviewed canonical fact alternatives plus two independently reviewed Easy anchors, seven distinct original visual lessons, and seven distinct 22:00 concept lessons. All 14 morning slots require unique explicitly Easy paired facts; 14 evening-animation, 10 visual and 10 revision packs remain finite. Ordinary 20:00 selection protects all unused future morning-pair alternatives; same-day 07:00 consumes only the exact reserved Easy pair after verified 06:00. Replenish before fewer than three unused reviewed packs remain; no generic fallback, relabeling or recycling.
+
+## Permanent viewer engagement and teaching rules
+- Keep the approved schedule, six-slide sky-blue visual identity, NORCET / Staff Nurse
+  audience labels, existing source and deduplication gates, and verified account.
+- Every carousel and Reel ends with an explicit, readable viewer response: MCQ
+  carousels ask for Q3 A/B/C/D; quizzes ask for A/B/C/D; concepts, visual lessons and
+  revisions ask viewers to comment one specific takeaway about the named topic.
+  The final promotional card/frame also keeps the free SarkariPe study CTA and brand.
+- Teach in simple English using source-reviewed clinical concepts and practical
+  examples. Retain five actual teaching cards in a 50-second concept Reel (9 seconds
+  each plus 5-second finale), and a full 15-second MCQ answer-guess countdown in the
+  approved daily quiz. Do not add filler or change the publishing timetable.
+- Keep questions and all options visibly readable on mobile, large opaque contrasting
+  panels, no overlay collisions, and never reveal an unanswered challenge early.

@@ -107,7 +107,7 @@ def _revision(lesson):
 def _revision_caption(lesson):
     return (f"🩺 Evening nursing revision | {lesson['topic']}\n\n"
             "Five key concepts with practical nursing examples and short memory cues. "
-            "Save the full lesson and use it to revise before your next practice test.\n\n"
+            f"Comment one key point about {lesson['topic']} that you will remember. Save the full lesson for revision.\n\n"
             f"Educational source: {lesson['source_name']}\n{lesson['source']}\n\n"
             "Free nursing practice: https://sarkaripe.pages.dev/ (link in bio)\n"
             "Telegram: https://t.me/sarkaripenursing\n"
@@ -206,7 +206,7 @@ def _visual_caption(lesson):
     links="\n".join([lesson["source"]]+([lesson["extra_source"]] if lesson.get("extra_source") else []))
     return (f"🩺 Nursing visual concept | {lesson['topic']}\n\n"
             "Five illustrated teaching cards with simple labels and memory cues. "
-            "Original educational schematics, not exam images or diagnostic illustrations.\n\n"
+            f"Comment which detail about {lesson['topic']} helps you remember the concept. Original educational schematics, not exam images or diagnostic illustrations.\n\n"
             f"Educational source: {lesson['source_name']}\n{links}\n\n"
             "Free nursing practice: https://sarkaripe.pages.dev/ (link in bio)\n"
             "Telegram: https://t.me/sarkaripenursing\n"
@@ -302,5 +302,5 @@ def prepare_education(bank,ledger,h,day,promo,near_duplicate,historical_stems,ro
     metadata.update({"topic":lesson["topic"],"questions":[],"stems":[],"content_generation":origin,
                      "evidence":[{"source":lesson["source_name"],"links":[lesson["source"]]+([lesson["extra_source"]] if lesson.get("extra_source") else [])}]})
     if len(slides)!=5 or promo.size!=(1080,1350): raise RuntimeError("Invalid six-slide education carousel.")
-    slides.append(promo)
+    slides.append(theme.promo_comment_prompt(promo,f"Comment one key point about {lesson['topic']}."))
     return [],slides,cap,metadata,lesson

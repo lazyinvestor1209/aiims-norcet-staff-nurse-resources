@@ -5,7 +5,7 @@ from bank import indexed_bank, original_id
 from priority import TOPICS, eligible
 from renewable import variant, TOPIC_KEYS, KEY_TOPICS
 from reels import RULES, concept_plan, timed_plan, reel_caption
-from render import render, page, promo, fit, NAVY, AMBER_DARK, MINT, GREEN, WHITE, LINE, HANDLE
+from render import mcq_carousel, page, promo, fit, calculation_panel, NAVY, AMBER_DARK, MINT, GREEN, WHITE, LINE, HANDLE
 import approved_template as t
 
 COUNTS={"mcq":3,"concept":2,"visual":2,"quiz":2,"reel":1}
@@ -54,12 +54,15 @@ def select(command,key,used,prior_stems):
             if len(distinct)==count:return distinct
     raise RuntimeError("No fresh reviewed Exams content available.")
 
-def teaching_card(number,q,heading,title,copy,tip=None):
+def teaching_card(number,q,heading,title,copy,tip=None,worked=False):
     im,d=page(number,q)
     t.tx(d,(60,331),heading,25,AMBER_DARK,True)
     fit(d,60,390,title,960,235,(53,48,43,39,36),NAVY,True,1.18)
     t.rr(d,(60,638,1020,996),22,WHITE,LINE,2)
-    fit(d,89,670,copy,902,300,(42,38,35,32,30),NAVY,False,1.24)
+    if worked and q.calculation:
+        calculation_panel(d,q,89,670,902,300,(38,35,32,30,28),NAVY)
+    else:
+        fit(d,89,670,copy,902,300,(42,38,35,32,30),NAVY,False,1.24)
     if tip:
         t.rr(d,(60,1020,1020,1193),20,MINT)
         fit(d,89,1055,tip,902,113,(32,30,28),GREEN,True,1.2)
@@ -84,21 +87,21 @@ def teaching(questions,visual=False):
     intro,rule=RULES[a.topic]
     return [teaching_card(1,a,"CONCEPT REVISION",a.topic,intro),
             diagram(a,2) if visual else teaching_card(2,a,"THE RULE","Remember this method",rule),
-            teaching_card(3,a,"WORKED EXAMPLE 01",a.stem,a.explanation,"Answer: "+a.correct),
-            teaching_card(4,b,"WORKED EXAMPLE 02",b.stem,b.explanation,"Answer: "+b.correct),
+            teaching_card(3,a,"WORKED EXAMPLE 01",a.stem,a.explanation,"Answer: "+a.correct,worked=True),
+            teaching_card(4,b,"WORKED EXAMPLE 02",b.stem,b.explanation,"Answer: "+b.correct,worked=True),
             teaching_card(5,b,"QUICK REVISION","Take this into the exam",b.tip),
-            promo()]
+            promo("Comment one rule about "+a.topic.lower()+".")]
 
 def renderer(command):
-    return {"mcq":render,"concept":teaching,"visual":lambda q:teaching(q,True),
+    return {"mcq":mcq_carousel,"concept":teaching,"visual":lambda q:teaching(q,True),
             "quiz":timed_plan,"reel":concept_plan}[command]
 
 def manual_caption(questions,command):
     if command in ("quiz","reel"):return reel_caption(questions,KINDS[command])
     topic=questions[0].topic
     lead=({"mcq":"Try questions 1 and 2 before swiping to the answers. Comment your answer to Question 3.",
-           "concept":"Read the simple concept and two worked examples. Save this for revision.",
-           "visual":"Follow the illustrated method and two worked examples. Save the visual guide for revision."}[command])
+           "concept":f"Read the simple concept and two worked examples. Comment one {topic.lower()} rule you will remember. Save this for revision.",
+           "visual":f"Follow the illustrated method and two worked examples. Comment which {topic.lower()} step you would use first."}[command])
     return (f"SSC CGL-style {topic} | Past-exam topic • Original practice\n\n"
             f"{lead} Follow {HANDLE} for daily revision. Visit sarkaripe.pages.dev.\n\n"
             "Original practice, not an official previous-year paper. Independent exam preparation.\n"
