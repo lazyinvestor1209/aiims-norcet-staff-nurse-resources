@@ -30,17 +30,46 @@
       ],
       "trigger": "launch_now",
       "verified_at": "2026-12-28T19:21:19.602378+00:00"
+    },
+    "2026-12-29-extra": {
+      "kind": "carousel",
+      "questions": [
+        "gk-history-2",
+        "gk-history-4",
+        "gk-history-6"
+      ],
+      "source": "reviewed_bank",
+      "status": "reserved",
+      "topic_evidence": {
+        "Indian history": [
+          "https://www.careerpower.in/blog/ssc-cgl-exam-analysis-9th-september-2024-shift-1",
+          "https://www.uttarmala.com/exams/ssc-cgl/analysis/",
+          "https://www.indianembassyrome.gov.in/page/know-your-india/"
+        ]
+      },
+      "topics": [
+        "Indian history",
+        "Indian history",
+        "Indian history"
+      ],
+      "trigger": "owner_extra"
     }
   },
   "used_ids": [
     "gk-geography-9",
     "gk-geography-7",
-    "gk-geography-8"
+    "gk-geography-8",
+    "gk-history-2",
+    "gk-history-4",
+    "gk-history-6"
   ],
   "used_stems": [
     "9772e7de30e7938c49c9e46fd3ec6638cf10674edd3c0ac556792d5f09abac5d",
     "130fd0b0c48f1660bcb3a235bddc1c8dd5cc3f5cb70858f574d4f6153c00cdaa",
-    "c0a3d362728180d77508a8363ab51c91122aeed84fbf7e075a68ee6d9274643d"
+    "c0a3d362728180d77508a8363ab51c91122aeed84fbf7e075a68ee6d9274643d",
+    "5e4e45e61f7ccfc4dc6848701b1a179ebe27c6fbf7ef586c60e87936406bd913",
+    "c59bc2f28d6853d9f101e24ba09ca2ff096982635da1447581a6fefb245d5686",
+    "048e599e57f7bec52bb3d1e1c41c903170d44d0584632c84f4ef7cbd806f6264"
   ],
   "version": 1
 }
