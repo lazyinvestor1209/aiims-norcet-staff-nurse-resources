@@ -482,24 +482,24 @@
   {
     "id": "ssc:cpo-2026-p1-m01-e16",
     "chapterId": "english-grammar",
-    "topicId": "quantifiers",
-    "objective": "Interpret not all as denying a universal claim without asserting complete absence",
+    "topicId": "parts-of-speech",
+    "objective": "Identify an adjective functioning as an object complement after find and distinguish it from an adverb describing the action",
     "difficulty": "medium",
-    "text": "'Not all applicants passed the first screening.' Which statement conveys the same meaning?",
+    "text": "In the sentence 'The inspector found the instructions incomplete', what is the function of the word incomplete?",
     "options": [
-      "No applicant passed the first screening.",
-      "At least one applicant did not pass the first screening.",
-      "All applicants passed the first screening.",
-      "Exactly one applicant passed the first screening."
+      "An adjective that describes the inspector",
+      "An adjective that describes the object instructions",
+      "An adverb that describes how the inspector found the instructions",
+      "A verb that expresses the inspector's action"
     ],
     "answer": 1,
     "optionRationales": [
-      "This makes a stronger claim than not all. The original allows some applicants to have passed.",
-      "Not all denies the claim that every applicant passed. Therefore at least one did not pass. It does not tell us exactly how many passed or failed.",
-      "This is the universal claim directly denied by the original sentence.",
-      "The sentence does not give an exact number of successful applicants. It establishes only that at least one did not pass."
+      "The inspector is the subject of the sentence. Incomplete does not describe the inspector; it describes the instructions.",
+      "The object of found is the instructions. Incomplete is an adjective that describes the state of that object. This is called an object complement: it adds information about the object after the verb.",
+      "An adverb would describe how the act was performed, such as carefully. Incomplete describes the instructions themselves, not the manner of finding them.",
+      "Found is the main verb and expresses the inspector's action. Incomplete is an adjective describing the object, not a verb."
     ],
-    "rationale": "A. Incorrect. This makes a stronger claim than not all. The original allows some applicants to have passed.\n\nB. Correct. Not all denies the claim that every applicant passed. Therefore at least one did not pass. It does not tell us exactly how many passed or failed.\n\nC. Incorrect. This is the universal claim directly denied by the original sentence.\n\nD. Incorrect. The sentence does not give an exact number of successful applicants. It establishes only that at least one did not pass.",
+    "rationale": "A. Incorrect. The inspector is the subject of the sentence. Incomplete does not describe the inspector; it describes the instructions.\n\nB. Correct. The object of found is the instructions. Incomplete is an adjective that describes the state of that object. This is called an object complement: it adds information about the object after the verb.\n\nC. Incorrect. An adverb would describe how the act was performed, such as carefully. Incomplete describes the instructions themselves, not the manner of finding them.\n\nD. Incorrect. Found is the main verb and expresses the inspector's action. Incomplete is an adjective describing the object, not a verb.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -773,7 +773,7 @@
     "topicId": "cloze-test",
     "objective": "Use supersede to describe a newer instruction replacing an older one prospectively",
     "difficulty": "difficult",
-    "text": "Choose the word that best completes the sentence: The revised instructions will ___ the earlier version from Monday; staff should follow the new instructions after that date.",
+    "text": "Choose the word that best completes the sentence: The revised instructions will ___ the earlier version from Monday; staff should follow the new instructions on and after that date.",
     "options": [
       "retain",
       "supersede",
