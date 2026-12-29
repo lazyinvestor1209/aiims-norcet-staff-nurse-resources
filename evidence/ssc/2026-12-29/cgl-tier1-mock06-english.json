@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m06-e01",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify frugal as avoiding unnecessary spending",
+    "difficulty": "easy",
+    "text": "The frugal traveller used the money saved by choosing an inexpensive room for her return journey. What does frugal mean?",
+    "options": [
+      "Careless with money",
+      "Unable to travel",
+      "Careful not to waste money",
+      "Eager to buy expensive goods"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Careless spending would not explain her saving money.",
+      "The traveller is already travelling; frugal does not describe ability to travel.",
+      "Frugal means careful about spending and avoiding waste. The inexpensive room helps her save money.",
+      "Buying expensive goods would usually use more money, unlike her decision to save."
+    ],
+    "rationale": "A. Incorrect. Careless spending would not explain her saving money.\n\nB. Incorrect. The traveller is already travelling; frugal does not describe ability to travel.\n\nC. Correct. Frugal means careful about spending and avoiding waste. The inexpensive room helps her save money.\n\nD. Incorrect. Buying expensive goods would usually use more money, unlike her decision to save.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; pending independent review."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-e02",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Identify excessive as contextual opposite of moderate quantity",
+    "difficulty": "easy",
+    "text": "Choose the opposite of moderate in the phrase 'a moderate amount of salt'.",
+    "options": [
+      "Excessive",
+      "Sufficient",
+      "Ordinary",
+      "Measured"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Excessive means more than is reasonable or needed. Moderate means within a reasonable limit.",
+      "Sufficient means enough for a purpose; a moderate amount might also be sufficient.",
+      "Ordinary means usual, not necessarily greater than moderate.",
+      "Measured means carefully determined, which does not tell whether the amount is high or low."
+    ],
+    "rationale": "A. Correct. Excessive means more than is reasonable or needed. Moderate means within a reasonable limit.\n\nB. Incorrect. Sufficient means enough for a purpose; a moderate amount might also be sufficient.\n\nC. Incorrect. Ordinary means usual, not necessarily greater than moderate.\n\nD. Incorrect. Measured means carefully determined, which does not tell whether the amount is high or low.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; pending independent review."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-e03",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Recognise standard spelling of accommodation",
+    "difficulty": "easy",
+    "text": "Choose the correctly spelt word for a place to stay.",
+    "options": [
+      "Accomodation",
+      "Acommodation",
+      "Accommodetion",
+      "Accommodation"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Accomodation has only one m; the standard spelling has two.",
+      "Acommodation has only one c; the standard spelling has two.",
+      "Accommodetion wrongly uses e instead of a before tion.",
+      "Accommodation is spelt with double c, double m and the ending -ation."
+    ],
+    "rationale": "A. Incorrect. Accomodation has only one m; the standard spelling has two.\n\nB. Incorrect. Acommodation has only one c; the standard spelling has two.\n\nC. Incorrect. Accommodetion wrongly uses e instead of a before tion.\n\nD. Correct. Accommodation is spelt with double c, double m and the ending -ation.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; pending independent review."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-e04",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Interpret a blessing in disguise as an apparently bad event with unexpected benefit",
+    "difficulty": "easy",
+    "text": "Missing the first bus turned out to be a blessing in disguise because the next bus took a shorter route. What does the expression mean?",
+    "options": [
+      "A secret gift given by a passenger",
+      "An apparently bad event that brings a benefit",
+      "A second problem caused by the first",
+      "A deliberate attempt to deceive"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "No physical gift was given; the expression describes an unexpected benefit.",
+      "The missed bus seemed bad at first, but the next bus brought an advantage. That is the meaning of a blessing in disguise.",
+      "The next bus improved the situation rather than creating another problem.",
+      "Disguise is figurative here; the passage describes no deliberate deception."
+    ],
+    "rationale": "A. Incorrect. No physical gift was given; the expression describes an unexpected benefit.\n\nB. Correct. The missed bus seemed bad at first, but the next bus brought an advantage. That is the meaning of a blessing in disguise.\n\nC. Incorrect. The next bus improved the situation rather than creating another problem.\n\nD. Incorrect. Disguise is figurative here; the passage describes no deliberate deception.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; pending independent review."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-e05",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Identify orphanage as a residential institution for children without parental care",
+    "difficulty": "easy",
+    "text": "Which single word traditionally means a residential home for children who have lost their parents?",
+    "options": [
+      "Dormitory",
+      "Orphanage",
+      "Nursery",
+      "Hostel"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "A dormitory is a shared sleeping room or building, regardless of the residents' family situation.",
+      "An orphanage is traditionally an institution providing residential care for children without parental care, especially children who have lost their parents.",
+      "A nursery provides space or care for young children or grows plants; it does not specifically refer to children without parents.",
+      "A hostel provides shared or inexpensive accommodation, not specifically care for children who have lost their parents."
+    ],
+    "rationale": "A. Incorrect. A dormitory is a shared sleeping room or building, regardless of the residents' family situation.\n\nB. Correct. An orphanage is traditionally an institution providing residential care for children without parental care, especially children who have lost their parents.\n\nC. Incorrect. A nursery provides space or care for young children or grows plants; it does not specifically refer to children without parents.\n\nD. Incorrect. A hostel provides shared or inexpensive accommodation, not specifically care for children who have lost their parents.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; pending independent review."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-e06",
+    "chapterId": "english-vocabulary",
+    "topicId": "phrasal-verbs",
+    "objective": "Interpret turn down as reject an offer",
+    "difficulty": "easy",
+    "text": "Dev turned down the job offer because he was unable to move to another city. What does turned down mean here?",
+    "options": [
+      "Rejected",
+      "Requested a higher salary",
+      "Accepted immediately",
+      "Read silently"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Turn down means refuse or reject something offered. Dev did not accept the job.",
+      "A person could negotiate salary, but the context gives a reason for refusing relocation, not a pay discussion.",
+      "Accepting would be the opposite of refusing the offer.",
+      "Reading is not an act of rejection and does not express Dev's decision."
+    ],
+    "rationale": "A. Correct. Turn down means refuse or reject something offered. Dev did not accept the job.\n\nB. Incorrect. A person could negotiate salary, but the context gives a reason for refusing relocation, not a pay discussion.\n\nC. Incorrect. Accepting would be the opposite of refusing the offer.\n\nD. Incorrect. Reading is not an act of rejection and does not express Dev's decision.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; pending independent review."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-e07",
+    "chapterId": "english-grammar",
+    "topicId": "articles",
+    "objective": "Select an based on initial vowel sound before an initialism",
+    "difficulty": "easy",
+    "text": "Choose the indefinite article for a newly introduced image: 'The manager showed me ___ X-ray image.'",
+    "options": [
+      "a",
+      "the",
+      "an",
+      "no article"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Use a before a consonant sound. X-ray begins with the vowel sound /e/ in 'ex'.",
+      "The is a definite article, which identifies a specific known image. The question requires an indefinite article.",
+      "An is correct because X-ray starts with a vowel sound, even though it is written with the consonant X.",
+      "A singular countable noun such as image needs an article here."
+    ],
+    "rationale": "A. Incorrect. Use a before a consonant sound. X-ray begins with the vowel sound /e/ in 'ex'.\n\nB. Incorrect. The is a definite article, which identifies a specific known image. The question requires an indefinite article.\n\nC. Correct. An is correct because X-ray starts with a vowel sound, even though it is written with the consonant X.\n\nD. Incorrect. A singular countable noun such as image needs an article here.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; pending independent review."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-e08",
+    "chapterId": "english-grammar",
+    "topicId": "pronouns",
+    "objective": "Choose object pronoun after preposition between",
+    "difficulty": "easy",
+    "text": "Complete in standard English: 'Please keep this matter between you and ___.'",
+    "options": [
+      "mine",
+      "I",
+      "my",
+      "me"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Mine is an independent possessive pronoun meaning something belonging to me, not the person as object.",
+      "I is the subject form, normally used as the doer of a verb.",
+      "My is a possessive determiner and must accompany a noun, such as my bag.",
+      "Me is the object form of I. After the preposition between, use object pronouns: between you and me."
+    ],
+    "rationale": "A. Incorrect. Mine is an independent possessive pronoun meaning something belonging to me, not the person as object.\n\nB. Incorrect. I is the subject form, normally used as the doer of a verb.\n\nC. Incorrect. My is a possessive determiner and must accompany a noun, such as my bag.\n\nD. Correct. Me is the object form of I. After the preposition between, use object pronouns: between you and me.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; pending independent review."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-e09",
+    "chapterId": "english-grammar",
+    "topicId": "prepositions",
+    "objective": "Use since before a starting point in time",
+    "difficulty": "easy",
+    "text": "Choose the correct word: 'The shop has been open ___ Monday morning.'",
+    "options": [
+      "for",
+      "at",
+      "since",
+      "during"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "For introduces a length of time, such as for three days, rather than a named starting point.",
+      "At can identify a single time, but it does not express an ongoing period from then until now.",
+      "Since marks a starting point that continues up to the present. Monday morning is that starting point.",
+      "During describes when something happens within a period, not a starting point for this continuing state."
+    ],
+    "rationale": "A. Incorrect. For introduces a length of time, such as for three days, rather than a named starting point.\n\nB. Incorrect. At can identify a single time, but it does not express an ongoing period from then until now.\n\nC. Correct. Since marks a starting point that continues up to the present. Monday morning is that starting point.\n\nD. Incorrect. During describes when something happens within a period, not a starting point for this continuing state.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; pending independent review."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-e10",
+    "chapterId": "english-grammar",
+    "topicId": "subject-verb-agreement",
+    "objective": "Use plural verb with a compound subject joined by and referring to separate persons",
+    "difficulty": "easy",
+    "text": "Complete: 'The painter and the photographer ___ working in separate rooms today.'",
+    "options": [
+      "is",
+      "are",
+      "was",
+      "has"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Is agrees with a singular subject, but two separate people are mentioned.",
+      "The painter and the photographer are two people. A plural subject takes are in the present continuous.",
+      "Was is singular and past-tense; the sentence describes their work today.",
+      "Has does not form the present continuous with working and is singular."
+    ],
+    "rationale": "A. Incorrect. Is agrees with a singular subject, but two separate people are mentioned.\n\nB. Correct. The painter and the photographer are two people. A plural subject takes are in the present continuous.\n\nC. Incorrect. Was is singular and past-tense; the sentence describes their work today.\n\nD. Incorrect. Has does not form the present continuous with working and is singular.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; pending independent review."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-e11",
+    "chapterId": "english-grammar",
+    "topicId": "voice",
+    "objective": "Convert active present perfect to passive with plural subject",
+    "difficulty": "medium",
+    "text": "Choose the passive equivalent of 'The staff have sorted the parcels.'",
+    "options": [
+      "The parcels are sorting by the staff.",
+      "The parcels were sorted by the staff.",
+      "The staff have been sorted by the parcels.",
+      "The parcels have been sorted by the staff."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Are sorting describes an ongoing active action by the parcels; it changes the voice and tense.",
+      "Were sorted is past simple passive, not present perfect passive.",
+      "The staff were the doers, not the things sorted; this choice reverses the meaning.",
+      "Make the object the subject: the parcels. Keep the present perfect with have been plus the past participle sorted."
+    ],
+    "rationale": "A. Incorrect. Are sorting describes an ongoing active action by the parcels; it changes the voice and tense.\n\nB. Incorrect. Were sorted is past simple passive, not present perfect passive.\n\nC. Incorrect. The staff were the doers, not the things sorted; this choice reverses the meaning.\n\nD. Correct. Make the object the subject: the parcels. Keep the present perfect with have been plus the past participle sorted.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; pending independent review."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-e12",
+    "chapterId": "english-grammar",
+    "topicId": "reported-speech",
+    "objective": "Report a past direct yes-no question with whether and statement word order",
+    "difficulty": "medium",
+    "text": "On Monday Asha asked Ravi, 'Did you lock the cabinet yesterday?' Choose the standard indirect report using a past reporting verb and conventional backshift.",
+    "options": [
+      "Asha asked Ravi whether he had locked the cabinet the previous day.",
+      "Asha asked Ravi whether had he locked the cabinet yesterday.",
+      "Asha asked Ravi that he locked the cabinet the previous day.",
+      "Asha asked Ravi what had he locked the previous day."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A yes-no question uses whether or if in indirect speech. The simple past backshifts to had locked, yesterday becomes the previous day, and statement word order is retained.",
+      "Indirect questions do not use had he inversion, and yesterday should shift with the specified reporting context.",
+      "That introduces a reported statement, not a yes-no question. It does not preserve the question meaning.",
+      "What asks for the identity of an object, whereas Asha asked whether a known cabinet had been locked."
+    ],
+    "rationale": "A. Correct. A yes-no question uses whether or if in indirect speech. The simple past backshifts to had locked, yesterday becomes the previous day, and statement word order is retained.\n\nB. Incorrect. Indirect questions do not use had he inversion, and yesterday should shift with the specified reporting context.\n\nC. Incorrect. That introduces a reported statement, not a yes-no question. It does not preserve the question meaning.\n\nD. Incorrect. What asks for the identity of an object, whereas Asha asked whether a known cabinet had been locked.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; pending independent review."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-e13",
+    "chapterId": "english-grammar",
+    "topicId": "conjunctions",
+    "objective": "Choose unless as a negative condition equivalent to if not",
+    "difficulty": "medium",
+    "text": "Choose the sentence with the same meaning as 'If you do not attach the receipt, your claim will be rejected.'",
+    "options": [
+      "Your claim will be rejected because you attach the receipt.",
+      "Unless you attach the receipt, your claim will be rejected.",
+      "Although you attach the receipt, your claim will be rejected.",
+      "You must attach the receipt unless your claim is rejected."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Because would assert a cause based on attaching the receipt, the opposite of the specified condition.",
+      "Unless means if not. The condition remains that not attaching the receipt will lead to rejection.",
+      "Although introduces a contrast and says the claim is rejected even with the receipt; that changes the meaning.",
+      "This choice makes rejection an exception to the requirement, rather than the result of not attaching the receipt."
+    ],
+    "rationale": "A. Incorrect. Because would assert a cause based on attaching the receipt, the opposite of the specified condition.\n\nB. Correct. Unless means if not. The condition remains that not attaching the receipt will lead to rejection.\n\nC. Incorrect. Although introduces a contrast and says the claim is rejected even with the receipt; that changes the meaning.\n\nD. Incorrect. This choice makes rejection an exception to the requirement, rather than the result of not attaching the receipt.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; pending independent review."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-e14",
+    "chapterId": "english-grammar",
+    "topicId": "quantifiers",
+    "objective": "Choose a great deal of for an uncountable abstract noun",
+    "difficulty": "medium",
+    "text": "Choose the conventional quantifier: 'The team showed ___ patience while solving the problem.'",
+    "options": [
+      "many",
+      "a large number of",
+      "a great deal of",
+      "several"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Many modifies plural countable nouns, such as many attempts. Patience is uncountable here.",
+      "A large number of describes things that can be counted, not the amount of patience.",
+      "A great deal of means a large amount of and is appropriate for the uncountable noun patience.",
+      "Several means more than two countable items, such as several problems, not an amount of patience."
+    ],
+    "rationale": "A. Incorrect. Many modifies plural countable nouns, such as many attempts. Patience is uncountable here.\n\nB. Incorrect. A large number of describes things that can be counted, not the amount of patience.\n\nC. Correct. A great deal of means a large amount of and is appropriate for the uncountable noun patience.\n\nD. Incorrect. Several means more than two countable items, such as several problems, not an amount of patience.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; pending independent review."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-e15",
+    "chapterId": "english-grammar",
+    "topicId": "sentence-improvement",
+    "objective": "Repair a dangling introductory modifier by making the actor grammatical subject",
+    "difficulty": "medium",
+    "text": "Choose the sentence in which the introductory phrase correctly refers to the person doing the action.",
+    "options": [
+      "While unpacking the tools, Ramesh found a broken handle.",
+      "While unpacking the tools, a broken handle caught his eye.",
+      "While unpacking the tools, the toolbox was heavy.",
+      "While unpacking the tools, the drawer fell to the floor."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Ramesh is the person unpacking the tools and also the subject of found. The phrase now has a clear logical actor.",
+      "The grammatical subject is a broken handle. Even though his suggests a person, the sentence does not make that person the subject of unpacking.",
+      "The toolbox did not unpack the tools; the introductory phrase has no logical subject.",
+      "The grammatical subject after the phrase is the drawer, which cannot unpack tools."
+    ],
+    "rationale": "A. Correct. Ramesh is the person unpacking the tools and also the subject of found. The phrase now has a clear logical actor.\n\nB. Incorrect. The grammatical subject is a broken handle. Even though his suggests a person, the sentence does not make that person the subject of unpacking.\n\nC. Incorrect. The toolbox did not unpack the tools; the introductory phrase has no logical subject.\n\nD. Incorrect. The grammatical subject after the phrase is the drawer, which cannot unpack tools.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; pending independent review."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-e16",
+    "chapterId": "english-comprehension",
+    "topicId": "sentence-order",
+    "objective": "Arrange a sequential instruction paragraph using referential transitions",
+    "difficulty": "medium",
+    "text": "Arrange the sentences into a coherent sequence. P: Write this figure next to the material's name in the notebook. Q: Place the empty container on the scale without any material in it. R: Pour the material into the container and wait for its weight to appear. S: With the container in place, reset the display to exclude its weight.",
+    "options": [
+      "Q-S-R-P",
+      "S-R-Q-P",
+      "Q-R-S-P",
+      "P-S-Q-R"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Q introduces the empty container; S refers to it and removes its weight from the display; R produces the measurement of the material; P refers to that figure and records it.",
+      "Resetting before introducing the container would not remove the container's weight. S also refers to a container already introduced.",
+      "Adding the material before resetting the display would make the scale exclude the material's weight as well. The measurement must follow the reset.",
+      "This figure in P needs an earlier measurement, so P cannot open the sequence."
+    ],
+    "rationale": "A. Correct. Q introduces the empty container; S refers to it and removes its weight from the display; R produces the measurement of the material; P refers to that figure and records it.\n\nB. Incorrect. Resetting before introducing the container would not remove the container's weight. S also refers to a container already introduced.\n\nC. Incorrect. Adding the material before resetting the display would make the scale exclude the material's weight as well. The measurement must follow the reset.\n\nD. Incorrect. This figure in P needs an earlier measurement, so P cannot open the sequence.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; pending independent review."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-e17",
+    "chapterId": "english-vocabulary",
+    "topicId": "confusable-words",
+    "objective": "Distinguish principal as head of school from principle as fundamental rule",
+    "difficulty": "medium",
+    "text": "Choose the correct pair: 'The school's ___ explained that fairness was an important ___ of its admission policy.'",
+    "options": [
+      "principle, principle",
+      "principal, principal",
+      "principle, principal",
+      "principal, principle"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "A principle is a belief or rule, not a person heading a school.",
+      "Principal may mean chief or main, but it is not the noun for a guiding belief in the second blank.",
+      "The words have been reversed: the head is principal, and the rule is principle.",
+      "Principal is the head of a school. Principle is a fundamental rule or belief, such as fairness."
+    ],
+    "rationale": "A. Incorrect. A principle is a belief or rule, not a person heading a school.\n\nB. Incorrect. Principal may mean chief or main, but it is not the noun for a guiding belief in the second blank.\n\nC. Incorrect. The words have been reversed: the head is principal, and the rule is principle.\n\nD. Correct. Principal is the head of a school. Principle is a fundamental rule or belief, such as fairness.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; pending independent review."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-e18",
+    "chapterId": "english-grammar",
+    "topicId": "verb-patterns",
+    "objective": "Use object plus from plus gerund after prevent",
+    "difficulty": "medium",
+    "text": "Complete: 'The locked gate prevented visitors ___ entering the restricted area.'",
+    "options": [
+      "to",
+      "from",
+      "by",
+      "for"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "A to-infinitive is used after some verbs, such as allow, but prevent uses a different construction.",
+      "Prevent someone from doing something is the standard construction. The gate stopped visitors from entering.",
+      "By describes a means or agent and does not mark the action stopped.",
+      "For can introduce a reason or purpose but does not complete prevent visitors ___ entering."
+    ],
+    "rationale": "A. Incorrect. A to-infinitive is used after some verbs, such as allow, but prevent uses a different construction.\n\nB. Correct. Prevent someone from doing something is the standard construction. The gate stopped visitors from entering.\n\nC. Incorrect. By describes a means or agent and does not mark the action stopped.\n\nD. Incorrect. For can introduce a reason or purpose but does not complete prevent visitors ___ entering.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; pending independent review."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-e19",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Detect a trade-off between capacity and convenience explicitly described in original notice",
+    "difficulty": "medium",
+    "text": "Read: 'The community centre moved its weekly sewing class from Room 2 to Room 5. Room 5 holds twice as many chairs, but it is upstairs and can be reached only by steps. The centre is arranging a separate ground-floor session for anyone unable to use the stairs.' What advantage and disadvantage prompted this arrangement?",
+    "options": [
+      "Lower fees but a later class time",
+      "More equipment but less teaching time",
+      "More seating but difficulty reaching the room for some learners",
+      "Better lighting but a smaller room"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The notice says nothing about changed fees or timing.",
+      "Neither equipment nor teaching time is discussed.",
+      "Room 5 accommodates more chairs, but stairs create an access barrier for some learners. A ground-floor session addresses that disadvantage.",
+      "Lighting is not mentioned, and Room 5 has more seating, not less."
+    ],
+    "rationale": "A. Incorrect. The notice says nothing about changed fees or timing.\n\nB. Incorrect. Neither equipment nor teaching time is discussed.\n\nC. Correct. Room 5 accommodates more chairs, but stairs create an access barrier for some learners. A ground-floor session addresses that disadvantage.\n\nD. Incorrect. Lighting is not mentioned, and Room 5 has more seating, not less.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; pending independent review."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-e20",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Choose successive to describe events following one another without interruption",
+    "difficulty": "medium",
+    "text": "Complete: 'The workshop offered three ___ sessions on Monday morning, beginning at 9, 10 and 11 o'clock with no gap between them.'",
+    "options": [
+      "preceding",
+      "simultaneous",
+      "isolated",
+      "successive"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Preceding means coming before another specified thing. No later reference event is supplied.",
+      "Simultaneous means happening at the same time, whereas these sessions start at different hours.",
+      "Isolated means separated or without connection, not one continuous ordered series.",
+      "Successive means one after another in order; the listed start times and absence of gaps support it."
+    ],
+    "rationale": "A. Incorrect. Preceding means coming before another specified thing. No later reference event is supplied.\n\nB. Incorrect. Simultaneous means happening at the same time, whereas these sessions start at different hours.\n\nC. Incorrect. Isolated means separated or without connection, not one continuous ordered series.\n\nD. Correct. Successive means one after another in order; the listed start times and absence of gaps support it.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; pending independent review."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-e21",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify recondite as requiring specialised knowledge to understand",
+    "difficulty": "difficult",
+    "text": "The beginner could follow the lecture's examples but struggled with its recondite mathematical arguments, which required years of specialised study. What does recondite mean here?",
+    "options": [
+      "Common and familiar",
+      "Difficult to understand without specialist knowledge",
+      "Unrelated to the subject",
+      "Clearly proved false"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Common and familiar ideas would be easier for the beginner; the passage points to the need for advanced knowledge.",
+      "Recondite describes something obscure or difficult to understand unless a person has special knowledge. The mathematical arguments required that preparation.",
+      "The arguments belonged to the lecture's topic; complexity does not mean they were unrelated.",
+      "The passage does not say the arguments were incorrect, only that they were difficult to understand."
+    ],
+    "rationale": "A. Incorrect. Common and familiar ideas would be easier for the beginner; the passage points to the need for advanced knowledge.\n\nB. Correct. Recondite describes something obscure or difficult to understand unless a person has special knowledge. The mathematical arguments required that preparation.\n\nC. Incorrect. The arguments belonged to the lecture's topic; complexity does not mean they were unrelated.\n\nD. Incorrect. The passage does not say the arguments were incorrect, only that they were difficult to understand.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; pending independent review."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-e22",
+    "chapterId": "english-grammar",
+    "topicId": "conditionals",
+    "objective": "Use inverted third conditional beginning had to express unreal past alternative",
+    "difficulty": "difficult",
+    "text": "Choose the sentence equivalent to 'If the supplier had packed the glass properly, it would not have broken during delivery.'",
+    "options": [
+      "Had the supplier packed the glass properly, it would not have broken during delivery.",
+      "Had packed the supplier the glass properly, it would not break.",
+      "Had the supplier packs the glass properly, it would not break.",
+      "Had the supplier pack the glass properly, it would not have been broken during delivery."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "An unreal past conditional can omit if by moving had before the subject: Had the supplier packed. The would not have broken result remains unchanged.",
+      "Inversion moves had before the subject, not packed before the subject. This choice also changes the result tense.",
+      "After inverted had plus subject, use the past participle packed, not packs. The result also needs to describe the unreal past.",
+      "Pack is a base form, not the required past participle. The construction is ungrammatical even if the later clause could be passive."
+    ],
+    "rationale": "A. Correct. An unreal past conditional can omit if by moving had before the subject: Had the supplier packed. The would not have broken result remains unchanged.\n\nB. Incorrect. Inversion moves had before the subject, not packed before the subject. This choice also changes the result tense.\n\nC. Incorrect. After inverted had plus subject, use the past participle packed, not packs. The result also needs to describe the unreal past.\n\nD. Incorrect. Pack is a base form, not the required past participle. The construction is ungrammatical even if the later clause could be passive.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; pending independent review."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-e23",
+    "chapterId": "english-grammar",
+    "topicId": "sentence-improvement",
+    "objective": "Preserve parallel grammatical forms after not only and but also",
+    "difficulty": "difficult",
+    "text": "Choose the revision that keeps the two duties grammatically parallel: 'The assistant is responsible not only for checking the forms but also to update the register.'",
+    "options": [
+      "The assistant is responsible not only to check the forms but also for updating the register.",
+      "The assistant is responsible for not only check the forms but also update the register.",
+      "The assistant is responsible not only for the checking forms but also for update the register.",
+      "The assistant is responsible not only for checking the forms but also for updating the register."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This mixes to check with for updating and does not make the paired duties parallel.",
+      "After responsible for, the actions should use -ing forms rather than bare check and update.",
+      "The expressions the checking forms and for update do not correctly form parallel action phrases here.",
+      "Both duties have the same form, for + gerund: for checking and for updating. This preserves meaning and grammatical balance."
+    ],
+    "rationale": "A. Incorrect. This mixes to check with for updating and does not make the paired duties parallel.\n\nB. Incorrect. After responsible for, the actions should use -ing forms rather than bare check and update.\n\nC. Incorrect. The expressions the checking forms and for update do not correctly form parallel action phrases here.\n\nD. Correct. Both duties have the same form, for + gerund: for checking and for updating. This preserves meaning and grammatical balance.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; pending independent review."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-e24",
+    "chapterId": "english-comprehension",
+    "topicId": "interpretation",
+    "objective": "Infer deliberate evidential distinction between reported absence and absence of observation",
+    "difficulty": "difficult",
+    "text": "Read: 'The night patrol's log for Tuesday says no animal was seen near the field. On Wednesday the supervisor discovered that one camera had been covered by a loose sheet for half the night. She kept the original observation in the log but added that the entry should not be read as proof that no animal came near the field.' What distinction is she making?",
+    "options": [
+      "Every camera recording is more reliable than a human account.",
+      "The patrol definitely saw an animal but concealed the sighting.",
+      "A failure to observe something is not proof that it did not happen.",
+      "The original entry proves the field was empty all night."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "She questions coverage in this case rather than making a general claim that cameras are better than humans.",
+      "The passage gives no evidence of a sighting or concealment; a camera was covered, not necessarily deliberately.",
+      "The obstructed camera limits observation. The log can accurately state that no animal was seen without establishing that none arrived.",
+      "This is exactly the inference she warns against: a limited observation cannot prove continuous absence."
+    ],
+    "rationale": "A. Incorrect. She questions coverage in this case rather than making a general claim that cameras are better than humans.\n\nB. Incorrect. The passage gives no evidence of a sighting or concealment; a camera was covered, not necessarily deliberately.\n\nC. Correct. The obstructed camera limits observation. The log can accurately state that no animal was seen without establishing that none arrived.\n\nD. Incorrect. This is exactly the inference she warns against: a limited observation cannot prove continuous absence.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; pending independent review."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  },
+  {
+    "id": "ssc:cgl-t1-m06-e25",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify laconic as expressing oneself with very few words",
+    "difficulty": "difficult",
+    "text": "The witness gave a laconic response: rather than describing every detail, she answered with only three words. What does laconic mean here?",
+    "options": [
+      "Factual but inaccurate",
+      "Using very few words",
+      "Full of unnecessary explanations",
+      "Difficult to hear"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Accuracy is separate from the length of a response; the passage says nothing about factual errors.",
+      "Laconic describes a person or reply that uses very few words. The three-word response illustrates this.",
+      "A reply full of explanations would be lengthy rather than laconic.",
+      "Volume is unrelated to how many words a speaker uses."
+    ],
+    "rationale": "A. Incorrect. Accuracy is separate from the length of a response; the passage says nothing about factual errors.\n\nB. Correct. Laconic describes a person or reply that uses very few words. The three-word response illustrates this.\n\nC. Incorrect. A reply full of explanations would be lengthy rather than laconic.\n\nD. Incorrect. Volume is unrelated to how many words a speaker uses.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; pending independent review."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-06"
+  }
+]

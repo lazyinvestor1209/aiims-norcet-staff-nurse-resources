@@ -1,0 +1,30 @@
+{
+  "status": "Candidate only, independent content review required",
+  "baseCommit": "65e277984925668ddd6aa4ff40c9675cceeb266a",
+  "corpus": "Exact ccf8560dfa9f3e710c0e1d1befc6b0c9cc3564aa 720 records (165 English), plus GA evidence 6d4e8e93235fdfc1b7cf67fb5723ac8bb2492389 20 records",
+  "syllabus": "SSC CGL 2026 Notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31",
+  "original": true,
+  "rows": 25,
+  "optionRationales": 100,
+  "keys": "CADBBACDCBDABCAADBCDBADCB",
+  "keyCounts": [
+    6,
+    7,
+    6,
+    6
+  ],
+  "difficultyCounts": {
+    "easy": 10,
+    "medium": 10,
+    "difficult": 5
+  },
+  "exactHits": {
+    "id": [],
+    "objective": [],
+    "text": []
+  },
+  "missingChapterTopic": [],
+  "uniqueOptions": true,
+  "reviewedFalse": true,
+  "semantic": "Author compared all 165 English objectives and stems. Replaced obdurate with recondite after identifying close semantic overlap with M03 intransigent. New sentence-order task follows practical referents and causal sequence rather than prior general-claim/proposal structures. Present perfect passive and past yes-no reported question are distinct from existing voice and warning/offer objectives. Two original passages ask trade-off and observation/absence distinction."
+}
