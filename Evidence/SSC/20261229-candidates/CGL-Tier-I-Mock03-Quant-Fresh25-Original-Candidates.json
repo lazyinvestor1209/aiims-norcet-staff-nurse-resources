@@ -1,0 +1,943 @@
+{
+  "schema": 1,
+  "exam": "ssc",
+  "publicationStatus": "evidence-only-not-active",
+  "questionCount": 25,
+  "chapters": [
+    {
+      "id": "quant-number-system",
+      "name": "Number System",
+      "subject": "quant",
+      "topics": [
+        {
+          "id": "signed-numbers",
+          "name": "Signed Numbers"
+        },
+        {
+          "id": "factors",
+          "name": "Factors"
+        }
+      ]
+    },
+    {
+      "id": "quant-algebra",
+      "name": "Algebra",
+      "subject": "quant",
+      "topics": [
+        {
+          "id": "integer-exponents",
+          "name": "Integer Exponents"
+        },
+        {
+          "id": "coordinates",
+          "name": "Coordinates"
+        },
+        {
+          "id": "sign-of-products",
+          "name": "Sign Of Products"
+        }
+      ]
+    },
+    {
+      "id": "quant-geometry",
+      "name": "Geometry",
+      "subject": "quant",
+      "topics": [
+        {
+          "id": "parallelogram-diagonals",
+          "name": "Parallelogram Diagonals"
+        },
+        {
+          "id": "circle-position",
+          "name": "Circle Position"
+        },
+        {
+          "id": "trapezium-midsegment",
+          "name": "Trapezium Midsegment"
+        },
+        {
+          "id": "triangle-medians",
+          "name": "Triangle Medians"
+        }
+      ]
+    },
+    {
+      "id": "quant-trigonometry",
+      "name": "Trigonometry",
+      "subject": "quant",
+      "topics": [
+        {
+          "id": "standard-ratios",
+          "name": "Standard Trigonometric Ratios"
+        }
+      ]
+    },
+    {
+      "id": "quant-mensuration",
+      "name": "Mensuration",
+      "subject": "quant",
+      "topics": [
+        {
+          "id": "volume-units",
+          "name": "Volume Units"
+        },
+        {
+          "id": "prisms",
+          "name": "Prisms"
+        },
+        {
+          "id": "arc-lengths",
+          "name": "Arc Lengths"
+        },
+        {
+          "id": "cones",
+          "name": "Cones"
+        }
+      ]
+    },
+    {
+      "id": "quant-data-interpretation",
+      "name": "Data Interpretation",
+      "subject": "quant",
+      "topics": [
+        {
+          "id": "bar-diagrams",
+          "name": "Bar Diagrams"
+        },
+        {
+          "id": "histograms",
+          "name": "Histograms"
+        }
+      ]
+    },
+    {
+      "id": "quant-arithmetic",
+      "name": "Arithmetic",
+      "subject": "quant",
+      "topics": [
+        {
+          "id": "percentages",
+          "name": "Percentages"
+        },
+        {
+          "id": "ratio-proportion",
+          "name": "Ratio and Proportion"
+        },
+        {
+          "id": "time-distance",
+          "name": "Time, Speed and Distance"
+        },
+        {
+          "id": "mixture-alligation",
+          "name": "Mixture and Alligation"
+        },
+        {
+          "id": "compound-interest",
+          "name": "Compound Interest"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ssc:cgl-t1-m03-q01",
+      "chapterId": "quant-number-system",
+      "topicId": "signed-numbers",
+      "objective": "Compare absolute values of signed integers",
+      "difficulty": "easy",
+      "text": "Which number has the greatest absolute value?",
+      "options": [
+        "−8",
+        "−13",
+        "11",
+        "0"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "The distance of −8 from zero is 8.",
+        "Absolute value is distance from zero. Since 13 exceeds 8, 11 and 0, −13 has the greatest absolute value.",
+        "The distance of 11 from zero is 11, less than 13.",
+        "Zero has absolute value zero."
+      ],
+      "rationale": "A. Incorrect. The distance of −8 from zero is 8.\n\nB. Correct. Absolute value is distance from zero. Since 13 exceeds 8, 11 and 0, −13 has the greatest absolute value.\n\nC. Incorrect. The distance of 11 from zero is 11, less than 13.\n\nD. Incorrect. Zero has absolute value zero.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independently content reviewed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-q02",
+      "chapterId": "quant-algebra",
+      "topicId": "integer-exponents",
+      "objective": "Apply negative exponent as reciprocal of positive power",
+      "difficulty": "easy",
+      "text": "What is 5⁻²?",
+      "options": [
+        "−25",
+        "−1/25",
+        "1/10",
+        "1/25"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "A negative exponent does not make the base or its square negative.",
+        "The reciprocal of 5² is positive, not negative.",
+        "The denominator must be 5²=25, not 5×2=10.",
+        "5⁻²=1/5²=1/25."
+      ],
+      "rationale": "A. Incorrect. A negative exponent does not make the base or its square negative.\n\nB. Incorrect. The reciprocal of 5² is positive, not negative.\n\nC. Incorrect. The denominator must be 5²=25, not 5×2=10.\n\nD. Correct. 5⁻²=1/5²=1/25.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independently content reviewed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-q03",
+      "chapterId": "quant-number-system",
+      "topicId": "factors",
+      "objective": "Identify factor of first integer but not second",
+      "difficulty": "easy",
+      "text": "Which number is a factor of 84 but not of 56?",
+      "options": [
+        "3",
+        "7",
+        "4",
+        "2"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "84÷3=28 exactly, but 56÷3 is not a whole number; 3 meets both conditions.",
+        "7 divides both 84 and 56 exactly, so it fails the second condition.",
+        "4 divides both 84 and 56 exactly, so it fails the second condition.",
+        "2 divides both even numbers exactly, so it fails the second condition."
+      ],
+      "rationale": "A. Correct. 84÷3=28 exactly, but 56÷3 is not a whole number; 3 meets both conditions.\n\nB. Incorrect. 7 divides both 84 and 56 exactly, so it fails the second condition.\n\nC. Incorrect. 4 divides both 84 and 56 exactly, so it fails the second condition.\n\nD. Incorrect. 2 divides both even numbers exactly, so it fails the second condition.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independently content reviewed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-q04",
+      "chapterId": "quant-geometry",
+      "topicId": "parallelogram-diagonals",
+      "objective": "Apply diagonal bisection in parallelogram",
+      "difficulty": "easy",
+      "text": "Diagonals AC and BD of parallelogram ABCD intersect at O. If AO=7 cm, what is AC?",
+      "options": [
+        "7 cm",
+        "3.5 cm",
+        "14 cm",
+        "21 cm"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "7 cm is half of AC, not its full length.",
+        "This halves AO again, although O already divides AC into two equal parts.",
+        "The diagonals of a parallelogram bisect each other. AO=OC=7 cm, so AC=14 cm.",
+        "There are two equal halves of AC, not three."
+      ],
+      "rationale": "A. Incorrect. 7 cm is half of AC, not its full length.\n\nB. Incorrect. This halves AO again, although O already divides AC into two equal parts.\n\nC. Correct. The diagonals of a parallelogram bisect each other. AO=OC=7 cm, so AC=14 cm.\n\nD. Incorrect. There are two equal halves of AC, not three.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independently content reviewed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-q05",
+      "chapterId": "quant-algebra",
+      "topicId": "coordinates",
+      "objective": "Find horizontal separation of two points on same horizontal line",
+      "difficulty": "easy",
+      "text": "Points P=(−4,7) and Q=(3,7) have the same y-coordinate. What is their distance?",
+      "options": [
+        "7 units",
+        "1 unit",
+        "10 units",
+        "14 units"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Only the x-coordinates differ. Distance=|3−(−4)|=7 units.",
+        "Subtracting the unsigned distances from zero overlooks that the points lie on opposite sides of the y-axis.",
+        "10 is not the horizontal difference; the y-coordinates contribute zero separation.",
+        "14 doubles the true horizontal distance of 7; the y-coordinates contribute zero separation."
+      ],
+      "rationale": "A. Correct. Only the x-coordinates differ. Distance=|3−(−4)|=7 units.\n\nB. Incorrect. Subtracting the unsigned distances from zero overlooks that the points lie on opposite sides of the y-axis.\n\nC. Incorrect. 10 is not the horizontal difference; the y-coordinates contribute zero separation.\n\nD. Incorrect. 14 doubles the true horizontal distance of 7; the y-coordinates contribute zero separation.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independently content reviewed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-q06",
+      "chapterId": "quant-trigonometry",
+      "topicId": "standard-ratios",
+      "objective": "Find cotangent from given tangent using reciprocal relation",
+      "difficulty": "easy",
+      "text": "For an acute angle θ, tan θ=4/9. What is cot θ?",
+      "options": [
+        "4/9",
+        "5/9",
+        "9/4",
+        "9/13"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "This is the given tangent, not its reciprocal.",
+        "Cotangent does not subtract the numerator from the denominator.",
+        "cot θ is the reciprocal of tan θ, so it equals 9/4.",
+        "The reciprocal is obtained by interchanging numerator and denominator, not adding them."
+      ],
+      "rationale": "A. Incorrect. This is the given tangent, not its reciprocal.\n\nB. Incorrect. Cotangent does not subtract the numerator from the denominator.\n\nC. Correct. cot θ is the reciprocal of tan θ, so it equals 9/4.\n\nD. Incorrect. The reciprocal is obtained by interchanging numerator and denominator, not adding them.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independently content reviewed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-q07",
+      "chapterId": "quant-mensuration",
+      "topicId": "volume-units",
+      "objective": "Convert cubic metres directly to litres",
+      "difficulty": "easy",
+      "text": "A container's capacity is 0.045 m³. How many litres is this?",
+      "options": [
+        "4.5 L",
+        "45 L",
+        "450 L",
+        "0.045 L"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Multiplying by 100 rather than 1,000 gives this result.",
+        "One cubic metre is 1,000 L, so 0.045×1,000=45 L.",
+        "This result is ten times too large; the conversion factor is 1,000, not 10,000.",
+        "A cubic metre and a litre are different units, so the numerical value changes."
+      ],
+      "rationale": "A. Incorrect. Multiplying by 100 rather than 1,000 gives this result.\n\nB. Correct. One cubic metre is 1,000 L, so 0.045×1,000=45 L.\n\nC. Incorrect. This result is ten times too large; the conversion factor is 1,000, not 10,000.\n\nD. Incorrect. A cubic metre and a litre are different units, so the numerical value changes.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independently content reviewed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-q08",
+      "chapterId": "quant-data-interpretation",
+      "topicId": "bar-diagrams",
+      "objective": "Read a bar chart scaled in hundreds",
+      "difficulty": "easy",
+      "text": "The vertical axis of a bar chart is labelled in hundreds of items. One bar reaches 6.5 on that scale. What is the actual item count?",
+      "options": [
+        "65",
+        "6.5",
+        "6,500",
+        "650"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "65 multiplies by ten, but each scale unit means one hundred items.",
+        "6.5 is the chart's scaled reading, not the actual count.",
+        "This multiplies by one thousand instead of one hundred.",
+        "Each scale unit represents 100 items, so 6.5×100=650 items."
+      ],
+      "rationale": "A. Incorrect. 65 multiplies by ten, but each scale unit means one hundred items.\n\nB. Incorrect. 6.5 is the chart's scaled reading, not the actual count.\n\nC. Incorrect. This multiplies by one thousand instead of one hundred.\n\nD. Correct. Each scale unit represents 100 items, so 6.5×100=650 items.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independently content reviewed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-q09",
+      "chapterId": "quant-arithmetic",
+      "topicId": "percentages",
+      "objective": "Recover tax amount from tax-inclusive bill at fixed tax rate",
+      "difficulty": "easy",
+      "text": "A bill totals ₹1,120 including tax charged at 12% of the pre-tax amount. How much tax is included?",
+      "options": [
+        "₹120",
+        "₹134.40",
+        "₹100",
+        "₹112"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "The total is 112% of the pre-tax amount, so the pre-tax amount is ₹1,000 and tax is ₹120.",
+        "This charges 12% of the tax-inclusive total rather than the pre-tax amount.",
+        "₹100 would be 10% of the pre-tax price, not 12%.",
+        "This is 10% of the inclusive total and is not the stated tax formula."
+      ],
+      "rationale": "A. Correct. The total is 112% of the pre-tax amount, so the pre-tax amount is ₹1,000 and tax is ₹120.\n\nB. Incorrect. This charges 12% of the tax-inclusive total rather than the pre-tax amount.\n\nC. Incorrect. ₹100 would be 10% of the pre-tax price, not 12%.\n\nD. Incorrect. This is 10% of the inclusive total and is not the stated tax formula.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independently content reviewed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-q10",
+      "chapterId": "quant-geometry",
+      "topicId": "circle-position",
+      "objective": "Classify point relative to circle by distance from centre",
+      "difficulty": "easy",
+      "text": "A circle has centre O and radius 9 cm. A point P is 7 cm from O. Where is P located?",
+      "options": [
+        "On the circumference",
+        "Outside the circle",
+        "Inside the circle",
+        "Exactly at O"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "A point on the circumference must be exactly 9 cm from O.",
+        "An outside point must be farther than 9 cm from O.",
+        "The distance 7 cm is less than the radius 9 cm, so P lies inside the circle.",
+        "Only a point at distance zero from O would be exactly at the centre."
+      ],
+      "rationale": "A. Incorrect. A point on the circumference must be exactly 9 cm from O.\n\nB. Incorrect. An outside point must be farther than 9 cm from O.\n\nC. Correct. The distance 7 cm is less than the radius 9 cm, so P lies inside the circle.\n\nD. Incorrect. Only a point at distance zero from O would be exactly at the centre.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independently content reviewed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-q11",
+      "chapterId": "quant-arithmetic",
+      "topicId": "ratio-proportion",
+      "objective": "Infer fixed charge from two linear tariffs with different usage and known bills",
+      "difficulty": "medium",
+      "text": "A service charges a fixed monthly fee plus the same price for every unit used. A customer using 18 units pays ₹390, while a customer using 26 units pays ₹510. With no other charges, what is the fixed monthly fee?",
+      "options": [
+        "₹15",
+        "₹105",
+        "₹270",
+        "₹120"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "₹15 is the per-unit price, not the fixed fee.",
+        "₹105 plus 18×₹15 gives ₹375, not ₹390.",
+        "₹270 is the usage charge for 18 units, not the fixed fee.",
+        "Eight additional units cost ₹120, so the unit price is ₹15. The fixed fee is ₹390−18×₹15=₹120."
+      ],
+      "rationale": "A. Incorrect. ₹15 is the per-unit price, not the fixed fee.\n\nB. Incorrect. ₹105 plus 18×₹15 gives ₹375, not ₹390.\n\nC. Incorrect. ₹270 is the usage charge for 18 units, not the fixed fee.\n\nD. Correct. Eight additional units cost ₹120, so the unit price is ₹15. The fixed fee is ₹390−18×₹15=₹120.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independently content reviewed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-q12",
+      "chapterId": "quant-arithmetic",
+      "topicId": "time-distance",
+      "objective": "Calculate count of wheel rotations for a travel distance without slipping",
+      "difficulty": "medium",
+      "text": "A wheel has radius 21 cm and rolls 396 m along a straight road without slipping. Using π=22/7, how many complete rotations does it make?",
+      "options": [
+        "150",
+        "300",
+        "600",
+        "3,000"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "150 rotations would cover half the stated distance.",
+        "One rotation covers circumference 2×22/7×21=132 cm. The journey is 39,600 cm. Dividing 39,600 by 132 gives 300 rotations.",
+        "This would count twice as many rotations, as if each covered only 66 cm.",
+        "This is ten times too large, typically from an incorrect metre-to-centimetre conversion."
+      ],
+      "rationale": "A. Incorrect. 150 rotations would cover half the stated distance.\n\nB. Correct. One rotation covers circumference 2×22/7×21=132 cm. The journey is 39,600 cm. Dividing 39,600 by 132 gives 300 rotations.\n\nC. Incorrect. This would count twice as many rotations, as if each covered only 66 cm.\n\nD. Incorrect. This is ten times too large, typically from an incorrect metre-to-centimetre conversion.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independently content reviewed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-q13",
+      "chapterId": "quant-algebra",
+      "topicId": "sign-of-products",
+      "objective": "Infer sign of product of two linear factors from a variable between their zeros",
+      "difficulty": "medium",
+      "text": "A real number x satisfies 2<x<5. Which statement must be true about (x−2)(x−5)?",
+      "options": [
+        "It is negative",
+        "It is positive",
+        "It is exactly zero",
+        "It is always equal to −6"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "The first factor is positive because x>2, and the second is negative because x<5. Their product is negative.",
+        "A positive product would need the two factors to have the same sign, which they do not here.",
+        "Neither factor is zero because x is strictly between 2 and 5.",
+        "The product varies with x; for x=3 it is −2, so it is not a fixed −6."
+      ],
+      "rationale": "A. Correct. The first factor is positive because x>2, and the second is negative because x<5. Their product is negative.\n\nB. Incorrect. A positive product would need the two factors to have the same sign, which they do not here.\n\nC. Incorrect. Neither factor is zero because x is strictly between 2 and 5.\n\nD. Incorrect. The product varies with x; for x=3 it is −2, so it is not a fixed −6.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independently content reviewed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-q14",
+      "chapterId": "quant-mensuration",
+      "topicId": "prisms",
+      "objective": "Calculate total surface area of right triangular prism from triangular perimeter and end area",
+      "difficulty": "medium",
+      "text": "A closed right triangular prism is 10 cm long. Its two end faces are right triangles with perpendicular sides 3 cm and 4 cm and hypotenuse 5 cm. What is its total surface area?",
+      "options": [
+        "120 cm²",
+        "126 cm²",
+        "132 cm²",
+        "144 cm²"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "120 cm² is the sum of the three rectangular side faces, without the triangular ends.",
+        "This adds only one triangular end of area 6 cm² to the side area.",
+        "The three rectangular faces total (3+4+5)×10=120 cm². Each end is ½×3×4=6 cm², giving 120+12=132 cm².",
+        "This adds 24 cm² for the ends; their combined area is 12 cm²."
+      ],
+      "rationale": "A. Incorrect. 120 cm² is the sum of the three rectangular side faces, without the triangular ends.\n\nB. Incorrect. This adds only one triangular end of area 6 cm² to the side area.\n\nC. Correct. The three rectangular faces total (3+4+5)×10=120 cm². Each end is ½×3×4=6 cm², giving 120+12=132 cm².\n\nD. Incorrect. This adds 24 cm² for the ends; their combined area is 12 cm².",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independently content reviewed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-q15",
+      "chapterId": "quant-mensuration",
+      "topicId": "arc-lengths",
+      "objective": "Infer central angle in different-radius circle for equal arc lengths",
+      "difficulty": "medium",
+      "text": "An arc in a circle of radius 6 cm subtends 120° at its centre. An arc of exactly the same length belongs to a circle of radius 9 cm. What angle does the second arc subtend at its centre?",
+      "options": [
+        "180°",
+        "80°",
+        "120°",
+        "60°"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "This multiplies the angle by 9/6 even though a larger radius needs a smaller central angle for the same arc length.",
+        "Arc length is proportional to radius times central angle. Thus 6×120=9×θ, giving θ=80°.",
+        "Equal central angles at unequal radii would give unequal arc lengths.",
+        "This halves 120°, but the radius increases by a factor of 1.5, not 2."
+      ],
+      "rationale": "A. Incorrect. This multiplies the angle by 9/6 even though a larger radius needs a smaller central angle for the same arc length.\n\nB. Correct. Arc length is proportional to radius times central angle. Thus 6×120=9×θ, giving θ=80°.\n\nC. Incorrect. Equal central angles at unequal radii would give unequal arc lengths.\n\nD. Incorrect. This halves 120°, but the radius increases by a factor of 1.5, not 2.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independently content reviewed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-q16",
+      "chapterId": "quant-trigonometry",
+      "topicId": "standard-ratios",
+      "objective": "Check consistency of simultaneously given sine cosine and tangent of acute angle",
+      "difficulty": "medium",
+      "text": "Which set of values could all belong to the same acute angle θ?",
+      "options": [
+        "sin θ=5/13, cos θ=12/13, tan θ=12/5",
+        "sin θ=3/5, cos θ=3/5, tan θ=1",
+        "sin θ=5/13, cos θ=8/13, tan θ=5/8",
+        "sin θ=5/13, cos θ=12/13, tan θ=5/12"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "The sine and cosine are consistent, but tangent should be sine divided by cosine, 5/12, not 12/5.",
+        "The sine and cosine must have squares summing to one; these squares sum to 18/25.",
+        "These sine and cosine squares sum to 89/169, not one.",
+        "The squares sum to (25+144)/169=1, and tangent equals (5/13)/(12/13)=5/12. All three values are consistent."
+      ],
+      "rationale": "A. Incorrect. The sine and cosine are consistent, but tangent should be sine divided by cosine, 5/12, not 12/5.\n\nB. Incorrect. The sine and cosine must have squares summing to one; these squares sum to 18/25.\n\nC. Incorrect. These sine and cosine squares sum to 89/169, not one.\n\nD. Correct. The squares sum to (25+144)/169=1, and tangent equals (5/13)/(12/13)=5/12. All three values are consistent.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independently content reviewed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-q17",
+      "chapterId": "quant-arithmetic",
+      "topicId": "ratio-proportion",
+      "objective": "Apply direct proportionality to square root when independent variable changes",
+      "difficulty": "medium",
+      "text": "A positive quantity y is directly proportional to the square root of a positive quantity x. If y=18 when x=9, what is y when x=25?",
+      "options": [
+        "50",
+        "10.8",
+        "30",
+        "150"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "This treats y as directly proportional to x itself rather than its square root.",
+        "This uses an inverse relation, but y increases as x increases here.",
+        "The square root increases from 3 to 5, so y changes by the factor 5/3. Hence y=18×5/3=30.",
+        "This uses 25 itself instead of its square root and does not preserve the given relationship."
+      ],
+      "rationale": "A. Incorrect. This treats y as directly proportional to x itself rather than its square root.\n\nB. Incorrect. This uses an inverse relation, but y increases as x increases here.\n\nC. Correct. The square root increases from 3 to 5, so y changes by the factor 5/3. Hence y=18×5/3=30.\n\nD. Incorrect. This uses 25 itself instead of its square root and does not preserve the given relationship.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independently content reviewed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-q18",
+      "chapterId": "quant-arithmetic",
+      "topicId": "mixture-alligation",
+      "objective": "Combine solvent evaporation and subsequent addition of concentrated solution",
+      "difficulty": "medium",
+      "text": "A 20 L solution contains 20% dissolved concentrate by volume. Exactly 4 L of pure water evaporates without loss of concentrate. Then 4 L of a 50% concentrate solution is added. What is the final concentrate percentage, assuming additive volumes?",
+      "options": [
+        "30%",
+        "25%",
+        "20%",
+        "35%"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Initially concentrate volume is 4 L. Evaporation removes only water, so this remains 4 L. The added solution supplies 2 L concentrate. Final volume=20 L and concentrate=6 L, or 30%.",
+        "25% is the concentration just after evaporation, 4/16, before the new solution is added.",
+        "This assumes concentration stays the same despite removing pure water and adding concentrate.",
+        "35% would require 7 L concentrate, but the total is only 6 L."
+      ],
+      "rationale": "A. Correct. Initially concentrate volume is 4 L. Evaporation removes only water, so this remains 4 L. The added solution supplies 2 L concentrate. Final volume=20 L and concentrate=6 L, or 30%.\n\nB. Incorrect. 25% is the concentration just after evaporation, 4/16, before the new solution is added.\n\nC. Incorrect. This assumes concentration stays the same despite removing pure water and adding concentrate.\n\nD. Incorrect. 35% would require 7 L concentrate, but the total is only 6 L.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independently content reviewed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-q19",
+      "chapterId": "quant-data-interpretation",
+      "topicId": "bar-diagrams",
+      "objective": "Calculate one interval output by differencing cumulative bar-chart totals",
+      "difficulty": "medium",
+      "text": "A bar chart shows the total number of units produced since a shift began. At the ends of hours 1, 2, 3 and 4 the cumulative counts are 8, 21, 39 and 50 respectively. How many units were produced during hour 3 alone?",
+      "options": [
+        "21",
+        "11",
+        "39",
+        "18"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "21 is the total production during the first two hours.",
+        "11 is the production during the fourth hour (50−39).",
+        "39 is the total production during the first three hours.",
+        "Subtract the total after two hours from the total after three hours: 39−21=18."
+      ],
+      "rationale": "A. Incorrect. 21 is the total production during the first two hours.\n\nB. Incorrect. 11 is the production during the fourth hour (50−39).\n\nC. Incorrect. 39 is the total production during the first three hours.\n\nD. Correct. Subtract the total after two hours from the total after three hours: 39−21=18.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independently content reviewed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-q20",
+      "chapterId": "quant-geometry",
+      "topicId": "trapezium-midsegment",
+      "objective": "Apply trapezium leg-midpoint segment as average of parallel sides",
+      "difficulty": "medium",
+      "text": "The parallel sides of a trapezium are 14 cm and 26 cm. A segment joins the midpoints of its two non-parallel sides. How long is that segment?",
+      "options": [
+        "12 cm",
+        "20 cm",
+        "40 cm",
+        "10 cm"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "12 cm is the difference between the parallel sides, not their mean.",
+        "The segment joining the leg midpoints is parallel to the bases and has length half their sum: (14+26)/2=20 cm.",
+        "This adds the bases without taking their average.",
+        "This divides their sum by four rather than by two."
+      ],
+      "rationale": "A. Incorrect. 12 cm is the difference between the parallel sides, not their mean.\n\nB. Correct. The segment joining the leg midpoints is parallel to the bases and has length half their sum: (14+26)/2=20 cm.\n\nC. Incorrect. This adds the bases without taking their average.\n\nD. Incorrect. This divides their sum by four rather than by two.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independently content reviewed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-q21",
+      "chapterId": "quant-arithmetic",
+      "topicId": "compound-interest",
+      "objective": "Solve for unknown compound rate in second year given first-year rate and final amount",
+      "difficulty": "difficult",
+      "text": "A deposit of ₹20,000 grows at 8% in the first year and at a different compound interest rate in the second year. Interest is added at the end of each year and no other transactions occur. At the end of the second year, it stands at ₹24,300. What was the second-year rate?",
+      "options": [
+        "12.5%",
+        "13.5%",
+        "21.5%",
+        "9%"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "First-year balance is 20,000×1.08=21,600. Second-year interest is 24,300−21,600=2,700. The rate is 2,700/21,600×100=12.5%.",
+        "This divides second-year interest by the original ₹20,000 rather than the balance at the start of the second year.",
+        "21.5% is the cumulative increase relative to the original principal, not the second-year rate.",
+        "Subtracting the first rate from an arbitrary overall rate does not compound; 9% of ₹21,600 is only ₹1,944."
+      ],
+      "rationale": "A. Correct. First-year balance is 20,000×1.08=21,600. Second-year interest is 24,300−21,600=2,700. The rate is 2,700/21,600×100=12.5%.\n\nB. Incorrect. This divides second-year interest by the original ₹20,000 rather than the balance at the start of the second year.\n\nC. Incorrect. 21.5% is the cumulative increase relative to the original principal, not the second-year rate.\n\nD. Incorrect. Subtracting the first rate from an arbitrary overall rate does not compound; 9% of ₹21,600 is only ₹1,944.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independently content reviewed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-q22",
+      "chapterId": "quant-arithmetic",
+      "topicId": "time-distance",
+      "objective": "Find simultaneous return to common starting point via lap times and total travel",
+      "difficulty": "difficult",
+      "text": "Two runners start together at the same marked point on a 240 m circular track and run in the same direction at constant speeds 6 m/s and 10 m/s. At the first positive time when both are back at the marked point simultaneously, what is the total distance they have run, added together?",
+      "options": [
+        "960 m",
+        "1,200 m",
+        "1,920 m",
+        "2,400 m"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "960 m is only 60 seconds of combined travel; neither runner is simultaneously at the common starting point then.",
+        "1,200 m is only the faster runner's travel during the required interval, not both runners' total.",
+        "Their lap times are 240/6=40 seconds and 240/10=24 seconds. The first simultaneous return is at LCM(40,24)=120 seconds. Total distance=(6+10)×120=1,920 m.",
+        "2,400 m exceeds the total for the first simultaneous return."
+      ],
+      "rationale": "A. Incorrect. 960 m is only 60 seconds of combined travel; neither runner is simultaneously at the common starting point then.\n\nB. Incorrect. 1,200 m is only the faster runner's travel during the required interval, not both runners' total.\n\nC. Correct. Their lap times are 240/6=40 seconds and 240/10=24 seconds. The first simultaneous return is at LCM(40,24)=120 seconds. Total distance=(6+10)×120=1,920 m.\n\nD. Incorrect. 2,400 m exceeds the total for the first simultaneous return.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independently content reviewed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-q23",
+      "chapterId": "quant-geometry",
+      "topicId": "triangle-medians",
+      "objective": "Apply median length theorem to non-right scalene triangle from all three side lengths",
+      "difficulty": "difficult",
+      "text": "In triangle ABC, AB=10 cm, AC=14 cm and BC=16 cm. D is the midpoint of BC. What is the length of median AD?",
+      "options": [
+        "√42 cm",
+        "√105 cm",
+        "4√21 cm",
+        "2√21 cm"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "This squares to 42, only half the required median square.",
+        "This squares to 105, not the value given by the median length relation.",
+        "This is twice the correct median length.",
+        "By the median length relation, AB²+AC²=2(AD²+BD²). Here BD=8, so 100+196=2(AD²+64). Thus AD²=84 and AD=2√21 cm."
+      ],
+      "rationale": "A. Incorrect. This squares to 42, only half the required median square.\n\nB. Incorrect. This squares to 105, not the value given by the median length relation.\n\nC. Incorrect. This is twice the correct median length.\n\nD. Correct. By the median length relation, AB²+AC²=2(AD²+BD²). Here BD=8, so 100+196=2(AD²+64). Thus AD²=84 and AD=2√21 cm.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independently content reviewed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-q24",
+      "chapterId": "quant-mensuration",
+      "topicId": "cones",
+      "objective": "Infer area of axial section of cone from slant height and radius",
+      "difficulty": "difficult",
+      "text": "A solid right circular cone has base radius 5 cm and slant height 13 cm. It is cut by a plane containing its axis. What is the area of the triangular cross-section exposed by that cut?",
+      "options": [
+        "65 cm²",
+        "60 cm²",
+        "30 cm²",
+        "130 cm²"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "65 cm² uses the slant height as the perpendicular altitude of the triangular section.",
+        "Cone height=√(13²−5²)=12 cm. The axial cross-section is a triangle with base equal to the diameter, 10 cm, and height 12 cm. Area=½×10×12=60 cm².",
+        "This uses the radius 5 cm as the triangle's base instead of the diameter.",
+        "This doubles 65 cm² and also uses the wrong height; both errors overstate the cross-section area."
+      ],
+      "rationale": "A. Incorrect. 65 cm² uses the slant height as the perpendicular altitude of the triangular section.\n\nB. Correct. Cone height=√(13²−5²)=12 cm. The axial cross-section is a triangle with base equal to the diameter, 10 cm, and height 12 cm. Area=½×10×12=60 cm².\n\nC. Incorrect. This uses the radius 5 cm as the triangle's base instead of the diameter.\n\nD. Incorrect. This doubles 65 cm² and also uses the wrong height; both errors overstate the cross-section area.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independently content reviewed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    },
+    {
+      "id": "ssc:cgl-t1-m03-q25",
+      "chapterId": "quant-data-interpretation",
+      "topicId": "histograms",
+      "objective": "Preserve total frequency when adjacent unequal-width histogram classes are merged",
+      "difficulty": "difficult",
+      "text": "A histogram has adjacent classes 0 to under 10 and 10 to under 30 with frequency densities 2 and 5 respectively. The two classes are combined into one class from 0 to under 30, preserving every observation. What should the frequency density of the combined class be?",
+      "options": [
+        "4",
+        "3.5",
+        "7",
+        "120"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "The original frequencies are 10×2=20 and 20×5=100. Their total is 120. Dividing by the merged class width of 30 gives frequency density 4.",
+        "This averages the two original densities equally, ignoring the unequal widths.",
+        "This adds the two densities, although the merged height must preserve total frequency through its area.",
+        "120 is the total frequency, not the frequency per unit of class width."
+      ],
+      "rationale": "A. Correct. The original frequencies are 10×2=20 and 20×5=100. Their total is 120. Dividing by the merged class width of 30 gives frequency density 4.\n\nB. Incorrect. This averages the two original densities equally, ignoring the unequal widths.\n\nC. Incorrect. This adds the two densities, although the merged height must preserve total frequency through its area.\n\nD. Incorrect. 120 is the total frequency, not the frequency per unit of class width.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. Syllabus scope: SSC CGL 2026 notice §13.10.3, p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independently content reviewed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-03"
+    }
+  ]
+}
