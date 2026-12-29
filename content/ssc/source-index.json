@@ -236,6 +236,10 @@
         {
           "id": "colonial-legal-reforms",
           "name": "Colonial Legal Reforms"
+        },
+        {
+          "id": "mauryan-monuments",
+          "name": "Mauryan Monuments"
         }
       ]
     },
@@ -291,6 +295,18 @@
         {
           "id": "presidential-impeachment",
           "name": "Presidential Impeachment"
+        },
+        {
+          "id": "fundamental-duties",
+          "name": "Fundamental Duties"
+        },
+        {
+          "id": "finance-commission",
+          "name": "Finance Commission"
+        },
+        {
+          "id": "presidential-ordinance",
+          "name": "Presidential Ordinance"
         }
       ]
     },
@@ -334,6 +350,14 @@
         {
           "id": "taxation",
           "name": "Taxation"
+        },
+        {
+          "id": "foreign-exchange",
+          "name": "Foreign Exchange"
+        },
+        {
+          "id": "balance-of-payments",
+          "name": "Balance Of Payments"
         }
       ]
     },
@@ -401,6 +425,18 @@
         {
           "id": "physics-momentum",
           "name": "Physics Momentum"
+        },
+        {
+          "id": "chemistry-state-changes",
+          "name": "Chemistry State Changes"
+        },
+        {
+          "id": "physics-sound",
+          "name": "Physics Sound"
+        },
+        {
+          "id": "chemistry-ph",
+          "name": "Chemistry Ph"
         }
       ]
     },
@@ -474,6 +510,10 @@
         {
           "id": "fluvial-landforms",
           "name": "Fluvial Landforms"
+        },
+        {
+          "id": "coral-reefs",
+          "name": "Coral Reefs"
         }
       ]
     },
@@ -505,6 +545,14 @@
         {
           "id": "tribal-art",
           "name": "Tribal Art"
+        },
+        {
+          "id": "traditional-theatre",
+          "name": "Traditional Theatre"
+        },
+        {
+          "id": "epic-performance",
+          "name": "Epic Performance"
         }
       ]
     },
@@ -552,6 +600,14 @@
         {
           "id": "digit-relations",
           "name": "Digit Relations"
+        },
+        {
+          "id": "signed-numbers",
+          "name": "Signed Numbers"
+        },
+        {
+          "id": "factors",
+          "name": "Factors"
         }
       ]
     },
@@ -579,6 +635,18 @@
         {
           "id": "factorisation",
           "name": "Factorisation"
+        },
+        {
+          "id": "integer-exponents",
+          "name": "Integer Exponents"
+        },
+        {
+          "id": "coordinates",
+          "name": "Coordinates"
+        },
+        {
+          "id": "sign-of-products",
+          "name": "Sign Of Products"
         }
       ]
     },
@@ -614,6 +682,22 @@
         {
           "id": "triangle-midsegments",
           "name": "Triangle Midsegments"
+        },
+        {
+          "id": "parallelogram-diagonals",
+          "name": "Parallelogram Diagonals"
+        },
+        {
+          "id": "circle-position",
+          "name": "Circle Position"
+        },
+        {
+          "id": "trapezium-midsegment",
+          "name": "Trapezium Midsegment"
+        },
+        {
+          "id": "triangle-medians",
+          "name": "Triangle Medians"
         }
       ]
     },
@@ -661,6 +745,18 @@
         {
           "id": "regular-polygons",
           "name": "Regular Polygons"
+        },
+        {
+          "id": "volume-units",
+          "name": "Volume Units"
+        },
+        {
+          "id": "prisms",
+          "name": "Prisms"
+        },
+        {
+          "id": "arc-lengths",
+          "name": "Arc Lengths"
         }
       ]
     },
@@ -818,6 +914,14 @@
         {
           "id": "punctuation",
           "name": "Punctuation"
+        },
+        {
+          "id": "parts-of-speech",
+          "name": "Parts of Speech"
+        },
+        {
+          "id": "adjectives-and-adverbs",
+          "name": "Adjectives and Adverbs"
         }
       ]
     },
@@ -963,6 +1067,26 @@
       "path": "practice/reasoning-practice-002.json",
       "count": 20,
       "sha256": "ba2738db36c4c6eec371bd30b08df1ee0ca7c11f29ca5c51eee223da075473ad"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-03/reasoning.json",
+      "count": 25,
+      "sha256": "d58f872f324eb466e92f78a7dafa9f7985746e9928018c069e2889e2011b0111"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-03/general-awareness.json",
+      "count": 25,
+      "sha256": "d44acefd416012db815330a8b04fb0e5b4e8ec5c02f409832b5c148578026002"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-03/quant.json",
+      "count": 25,
+      "sha256": "d0ba43331899f0d954ca76a136196fb72279c90780984ee50b89bea905e1c3c1"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-03/english.json",
+      "count": 25,
+      "sha256": "42e8c7045b5f6cbe928a458855f322dbe54490c0889febe333a2be0e447c576e"
     }
   ],
   "mockManifests": [
@@ -975,12 +1099,17 @@
       "path": "mocks/cgl-2026-tier1-mock-02/manifest.json",
       "count": 1,
       "sha256": "2d283e9a6f6c61106c5d36c9a1f884d5ec18929862d23db4a191aaaa80edbd89"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-03/manifest.json",
+      "count": 1,
+      "sha256": "6a6b88b85037f213c0f4467a17086229085f7b6eaff0453f209eb35945cbfcc0"
     }
   ],
   "expectedCounts": {
-    "questionCount": 340,
+    "questionCount": 440,
     "practiceQuestionCount": 140,
-    "mockQuestionCount": 200,
-    "mockCount": 2
+    "mockQuestionCount": 300,
+    "mockCount": 3
   }
 }

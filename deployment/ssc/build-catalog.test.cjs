@@ -9,6 +9,7 @@ const compile=f=>compose({read:p=>f[p],list:()=>Object.keys(f),bytes:s=>Buffer.b
 const raw=compile(files),data=JSON.parse(raw),index=JSON.parse(files['source-index.json']);
 assert.equal(compile(files),raw);assert.equal(build(root),raw);assert.equal(fs.readFileSync(path.join(root,'website','ssc-catalog.json'),'utf8'),raw);
 if(data.questionCount===340){assert.equal(sha(raw),'befb8ac8dc595b4915957a236fa57ac0d7536f7183680d46f3bc3aa2f4c0d5ad');assert.deepEqual(S.catalogCounts(data),{total:340,practice:140,mock:200,chapters:19,practiceChapters:17,mocks:2});assert.equal(index.questionBatches.length,15);}
+if(data.questionCount===440){assert.equal(sha(raw),'9038c2e08465a0e00442a4816f1fd758db2db79e943f5fb16cccaaa9e070b72b');assert.deepEqual(S.catalogCounts(data),{total:440,practice:140,mock:300,chapters:19,practiceChapters:17,mocks:3});assert.equal(index.questionBatches.length,19);assert.equal(index.mockManifests.length,3);}
 assert.ok(Object.values(files).every(s=>Buffer.byteLength(s,'utf8')<=MAX_BYTES));assert.ok(index.questionBatches.every(ref=>ref.count<=MAX_QUESTIONS));
 const broken=(fn,re)=>{const f={...files},i=JSON.parse(f['source-index.json']);fn(f,i);f['source-index.json']=json(i);assert.throws(()=>compile(f),re)};
 const replace=(f,ref,fn)=>{const a=JSON.parse(f[ref.path]);fn(a);f[ref.path]=json(a);ref.sha256=sha(f[ref.path])};
