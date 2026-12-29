@@ -642,6 +642,12 @@ def main():
         # Durable write-ahead intent is mandatory before the only media_publish call.
         entry.update(status="publishing",creation_id=container,media_ref=hosted.ref)
         state.save("Record " + slot + " publish intent")
+        if manual is not None:
+            # An edit/deletion after the durable intent must fail closed; retain the intent
+            # for reconciliation and never mark it as a safe pre-intent failure.
+            check_carousel_checkout(opts.root)
+            if authorized_carousel(dt.datetime.now(TZ),initial=False)!=(slot,h):
+                raise RuntimeError("Manual carousel authorization changed after intent.")
         media_id=meta.publish(user,container)
         entry.update(status="published",media_id=media_id)
         state.save("Record confirmed Instagram media " + slot)

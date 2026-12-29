@@ -105,6 +105,36 @@ class ManualNursing(unittest.TestCase):
                     render.assert_not_called()
                     meta.return_value.publish.assert_not_called()
 
+    def test_known_manual_reservation_keeps_other_slots_eligible(self):
+        from publisher import unresolved_publication
+        state=fresh_state()
+        manual="2031-05-02-manual-nursing-123"
+        reel="reel-2031-05-02-manual-nursing-234"
+        state["slots"][manual]={"status":"reserved"}
+        state["slots"][reel]={"status":"failed_before_publish"}
+        self.assertIsNotNone(existing_slot(state,manual))
+        self.assertIsNotNone(existing_slot(state,reel))
+        self.assertIsNone(existing_slot(state,"2031-05-02-06"))
+        self.assertIsNone(existing_slot(state,"reel-2031-05-02-20"))
+        self.assertFalse(unresolved_publication(state))
+        state["slots"][manual]["status"]="publishing"
+        self.assertTrue(unresolved_publication(state))
+
+    def test_manual_carousel_edited_after_durable_intent_never_calls_meta(self):
+        import publisher as p
+        from manual_publish_event import validate_manual
+        env=context("sarkaripe-instagram-carousels.yml")
+        manual=validate_manual("nursing",event("concept"),NOW,env)
+        selector=(manual.key,"concept")
+        state=Mock();state.data=fresh_state()
+        with patch.dict("os.environ",env,clear=True),patch.object(sys,"argv",["publisher.py"]),patch.object(p,"load_bank",return_value=[]),patch.object(p,"authorized_carousel",side_effect=[selector,selector,selector,ValueError("edited")]),patch.object(p,"manual_event",return_value=manual),patch.object(p,"connected_meta") as meta,patch.object(p,"check_carousel_checkout"),patch.object(p,"State",return_value=state),patch.object(p,"test_confirmed",return_value=True),patch.object(p,"verify_nursing_account",return_value="123"),patch.object(p,"prepare_manual_carousel",return_value=([],[],"caption",{},{})),patch.object(p,"TemporaryMedia") as hosted,patch.object(p,"validate_public_images"):
+            hosted.return_value.ref="ref";hosted.return_value.commit="abc"
+            meta.return_value.build.return_value="container"
+            with self.assertRaisesRegex(ValueError,"edited"):
+                p.main()
+            self.assertEqual("publishing",state.data["slots"][manual.key]["status"])
+            meta.return_value.publish.assert_not_called()
+
     def test_bootstrap_and_schedule_are_untouched(self):
         from publisher import CRONS
         from daily_reel_event import CRONS as REELS

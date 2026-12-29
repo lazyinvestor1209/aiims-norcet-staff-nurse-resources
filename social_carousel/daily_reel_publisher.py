@@ -347,6 +347,11 @@ def publish_daily(root):
             entry.update(status="publishing",creation_id=container)
             intent_started=True
             state.save("Record daily Reel publish intent "+trigger.slot)
+            if trigger.mode=="manual":
+                # An edit/deletion after durable intent is ambiguous for recovery; never retry.
+                check_checkout(root)
+                if require_trigger(initial=False)!=trigger or paused():
+                    raise RuntimeError("Manual Reel authorization changed after intent.")
             media_id=meta.publish(user,container)
             entry.update(status="published",media_id=media_id)
             state.save("Record confirmed daily Reel media ID "+trigger.slot)
