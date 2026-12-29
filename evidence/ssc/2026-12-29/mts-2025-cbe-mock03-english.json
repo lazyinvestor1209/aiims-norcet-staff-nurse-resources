@@ -482,23 +482,23 @@
   {
     "id": "ssc:mts-2025-m03-e16",
     "chapterId": "english-grammar",
-    "topicId": "subject-verb-agreement",
-    "objective": "Use plural agreement with compound subject introduced by both",
+    "topicId": "prepositions",
+    "objective": "Use by to introduce the latest permitted completion time for a single action rather than until for continued duration",
     "difficulty": "medium",
-    "text": "Complete: 'Both the printer and the scanner ___ working properly.'",
+    "text": "The form may be submitted at any time before or at 5 p.m., but not later. Complete: 'Please submit the form ___ 5 p.m.'",
     "options": [
-      "is",
-      "has",
-      "was",
-      "are"
+      "since",
+      "until",
+      "during",
+      "by"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. Is is singular, but both ... and explicitly identifies two separate devices.\n\nB. Incorrect. Has is singular and does not form the intended continuous verb phrase with working.\n\nC. Incorrect. Was is singular; a plural subject would need were if past time were intended.\n\nD. Correct. Both ... and joins two distinct subjects into a plural subject. The present continuous form is are working.",
+    "rationale": "A. Incorrect. Since identifies the starting point of an action or state that continues afterwards, not the latest permitted time to submit a form.\n\nB. Incorrect. Until describes an action or state continuing up to a specified time. The form submission is a single action that must happen no later than the deadline.\n\nC. Incorrect. During is followed by a period or event within which something occurs, such as during the afternoon; it does not express the latest permitted completion time.\n\nD. Correct. By 5 p.m. means no later than 5 p.m. It allows the form to be submitted earlier or exactly at the stated deadline, matching the context.",
     "optionRationales": [
-      "Is is singular, but both ... and explicitly identifies two separate devices.",
-      "Has is singular and does not form the intended continuous verb phrase with working.",
-      "Was is singular; a plural subject would need were if past time were intended.",
-      "Both ... and joins two distinct subjects into a plural subject. The present continuous form is are working."
+      "Since identifies the starting point of an action or state that continues afterwards, not the latest permitted time to submit a form.",
+      "Until describes an action or state continuing up to a specified time. The form submission is a single action that must happen no later than the deadline.",
+      "During is followed by a period or event within which something occurs, such as during the afternoon; it does not express the latest permitted completion time.",
+      "By 5 p.m. means no later than 5 p.m. It allows the form to be submitted earlier or exactly at the stated deadline, matching the context."
     ],
     "reviewed": false,
     "source": {
