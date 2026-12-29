@@ -1,0 +1,325 @@
+{
+  "schema": 1,
+  "scope": "Author evidence only; independent review required. Not part of the active catalog.",
+  "exam": "SSC CGL 2026 Tier-I",
+  "officialBlueprint": "100 questions, four 25-question sections, 15 minutes per section, +2/−0.5; SSC notice §13.10.2–4 pp30–31: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. 40/40/20 difficulty is internal calibration, not official measured distribution.",
+  "mockId": "cgl-2026-tier1-mock-06",
+  "sourceBase": "65e277984925668ddd6aa4ff40c9675cceeb266a",
+  "comparison": {
+    "active620PlusPendingM05": 720,
+    "extraGAPractice20": 20,
+    "otherM06English": 25,
+    "total765": 765,
+    "exactDuplicates": {
+      "id": [],
+      "objective": [],
+      "text": []
+    },
+    "semanticReview": "Author checked prior objectives, identified and replaced overlapping frequency-polygon boundary question, separated modular data sufficiency from quant remainder condition. Independent reviewer must assess all semantic objectives against 720+GA20+M06 English/GA."
+  },
+  "counts": {
+    "quant": 25,
+    "reasoning": 25,
+    "eachDifficulty": [
+      10,
+      10,
+      5
+    ],
+    "quantKeys": [
+      6,
+      6,
+      7,
+      6
+    ],
+    "reasoningKeys": [
+      7,
+      6,
+      6,
+      6
+    ]
+  },
+  "files": [
+    {
+      "path": "cgl-tier1-mock06-quant.json",
+      "sha256": "0456eac418e8c83f052facdf2b2c01495070f1a675abc3df86533237b6ce28d4"
+    },
+    {
+      "path": "cgl-tier1-mock06-reasoning.json",
+      "sha256": "28bfc0ba47e2b641ccf182873a025724daf7d48fa00966fe9017be5ef8305bb2"
+    }
+  ],
+  "quantAuthorRecalculation": [
+    {
+      "id": "ssc:cgl-t1-m06-q01",
+      "computed": 0,
+      "option": "0"
+    },
+    {
+      "id": "ssc:cgl-t1-m06-q02",
+      "computed": 400.00000000000006,
+      "option": "₹400"
+    },
+    {
+      "id": "ssc:cgl-t1-m06-q03",
+      "computed": 28,
+      "option": "28"
+    },
+    {
+      "id": "ssc:cgl-t1-m06-q04",
+      "computed": 5,
+      "option": "x⁵"
+    },
+    {
+      "id": "ssc:cgl-t1-m06-q05",
+      "computed": 117,
+      "option": "117°"
+    },
+    {
+      "id": "ssc:cgl-t1-m06-q06",
+      "computed": 0.9230769230769231,
+      "option": "12/13"
+    },
+    {
+      "id": "ssc:cgl-t1-m06-q07",
+      "computed": 1540,
+      "option": "1540 cm³"
+    },
+    {
+      "id": "ssc:cgl-t1-m06-q08",
+      "computed": 42,
+      "option": "42 cm"
+    },
+    {
+      "id": "ssc:cgl-t1-m06-q09",
+      "computed": 44,
+      "option": "44"
+    },
+    {
+      "id": "ssc:cgl-t1-m06-q10",
+      "computed": 52,
+      "option": "52°"
+    },
+    {
+      "id": "ssc:cgl-t1-m06-q11",
+      "computed": 120.00000000000227,
+      "option": "₹120"
+    },
+    {
+      "id": "ssc:cgl-t1-m06-q12",
+      "computed": 14.000000000000002,
+      "option": "14 days"
+    },
+    {
+      "id": "ssc:cgl-t1-m06-q13",
+      "computed": [
+        4,
+        7
+      ],
+      "option": "4 and 7"
+    },
+    {
+      "id": "ssc:cgl-t1-m06-q14",
+      "computed": 15,
+      "option": "15 cm"
+    },
+    {
+      "id": "ssc:cgl-t1-m06-q15",
+      "computed": 27,
+      "option": "27"
+    },
+    {
+      "id": "ssc:cgl-t1-m06-q16",
+      "computed": 17.569219381653053,
+      "option": "24(√3−1) m"
+    },
+    {
+      "id": "ssc:cgl-t1-m06-q17",
+      "computed": 3,
+      "option": "3"
+    },
+    {
+      "id": "ssc:cgl-t1-m06-q18",
+      "computed": 1.6666666666666667,
+      "option": "5:3"
+    },
+    {
+      "id": "ssc:cgl-t1-m06-q19",
+      "computed": 45,
+      "option": "45"
+    },
+    {
+      "id": "ssc:cgl-t1-m06-q20",
+      "computed": 23,
+      "option": "23"
+    },
+    {
+      "id": "ssc:cgl-t1-m06-q21",
+      "computed": 40000,
+      "option": "₹40,000"
+    },
+    {
+      "id": "ssc:cgl-t1-m06-q22",
+      "computed": 40,
+      "option": "40 cm"
+    },
+    {
+      "id": "ssc:cgl-t1-m06-q23",
+      "computed": 990,
+      "option": "990 cm²"
+    },
+    {
+      "id": "ssc:cgl-t1-m06-q24",
+      "computed": 168,
+      "option": "168"
+    },
+    {
+      "id": "ssc:cgl-t1-m06-q25",
+      "computed": 40,
+      "option": "40%"
+    }
+  ],
+  "reasoningAuthorChecks": {
+    "floorAssignment": [
+      4,
+      2,
+      3,
+      1
+    ],
+    "evenNumbers": [
+      "250",
+      "270",
+      "502",
+      "520",
+      "570",
+      "572",
+      "702",
+      "720",
+      "750",
+      "752"
+    ],
+    "nonadjacentMaximum": 42,
+    "integerFactorPairs": [
+      [
+        2,
+        24
+      ],
+      [
+        3,
+        16
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        6,
+        8
+      ]
+    ],
+    "oppositeHalves": 16,
+    "minimumCoinWeighings": 2,
+    "allAnswers": [
+      {
+        "id": "ssc:cgl-t1-m06-r01",
+        "answer": "Atmospheric pressure"
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r02",
+        "answer": "West"
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r03",
+        "answer": "100"
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r04",
+        "answer": "56"
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r05",
+        "answer": "26th"
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r06",
+        "answer": "2400"
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r07",
+        "answer": "BDC"
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r08",
+        "answer": "N M L"
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r09",
+        "answer": "Brother"
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r10",
+        "answer": "P>S"
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r11",
+        "answer": "Some items in the box conduct electricity."
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r12",
+        "answer": "A"
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r13",
+        "answer": "24"
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r14",
+        "answer": "12"
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r15",
+        "answer": "8:20"
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r16",
+        "answer": "37"
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r17",
+        "answer": "D"
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r18",
+        "answer": "C"
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r19",
+        "answer": "mi"
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r20",
+        "answer": "6"
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r21",
+        "answer": "10"
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r22",
+        "answer": "42"
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r23",
+        "answer": "Either statement alone is sufficient."
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r24",
+        "answer": "16"
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r25",
+        "answer": "2"
+      }
+    ]
+  },
+  "approved": false
+}
