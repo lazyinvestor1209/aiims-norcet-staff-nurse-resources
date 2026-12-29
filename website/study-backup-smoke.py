@@ -26,6 +26,12 @@ seed = """async () => {
   const start=now-45*60000-5000,done=D.makeAttempt(catalog,mts.id,start,'strict');
   D.choose(done,20,done.questionOrder[20].answer,start+1);D.choose(done,21,(done.questionOrder[21].answer+1)%4,start+2);
   D.choose(done,40,done.questionOrder[40].answer,start+45*60000);D.choose(done,41,(done.questionOrder[41].answer+1)%4,start+45*60000+1);D.finish(done,now-2000);D.save(localStorage,done);
+  const cpo=catalog.mocks.find(m=>m.id==='cpo-2026-paper1-mock-01');
+  if(!cpo)throw Error('Published CPO fixture is required for backup integration');
+  const cpoPaused=D.makeAttempt(catalog,cpo.id,now-120000,'flexible');
+  D.choose(cpoPaused,99,cpoPaused.questionOrder[99].answer,now-119999);D.pause(cpoPaused,now-119000);D.save(localStorage,cpoPaused);
+  const cpoDone=D.makeAttempt(catalog,cpo.id,now-5000,'strict');
+  D.choose(cpoDone,0,cpoDone.questionOrder[0].answer,now-4999);D.choose(cpoDone,1,(cpoDone.questionOrder[1].answer+1)%4,now-4998);D.finish(cpoDone,now-2000);D.save(localStorage,cpoDone);
   localStorage.setItem('nursing-master-series-v1:history:'+published.path,JSON.stringify([{id:'legacy-ui-summary',finishedAt:now,outcome:{score:1,total:published.scoreable,correct:1,wrong:0,skipped:published.scoreable-1}}]));
   localStorage.setItem('nursing-marks-v1',JSON.stringify([{path:p,stem:'Source mark'}]));
   localStorage.setItem('nursing-study-streak-day-v1:'+day,'1');
@@ -90,13 +96,19 @@ try:
             assert result["nursing-theme"]=="dark"
             assert "sarkaripe-theme-preset-v1" not in result
             assert len(json.loads(result["nursing-marks-v1"]))==2
-            assert dst.evaluate("SarkariPeSSCData.historyStatus(localStorage).valid")==4
+            assert dst.evaluate("SarkariPeSSCData.historyStatus(localStorage).valid")==6
             mts_rows=[a for a in json.loads(exported["sarkaripe-exam:ssc:attempts:v1"]) if a["profileId"]=="mts-2025-cbe"]
             assert len(mts_rows)==2
             paused_mts=next(a for a in mts_rows if a["mode"]=="flexible")
             done_mts=next(a for a in mts_rows if a["mode"]=="strict")
             assert paused_mts["pausedAt"] is not None and paused_mts["elapsedMs"]==1000
             assert done_mts["result"]["score"]==2 and [r["score"] for r in done_mts["result"]["sections"]]==[0,3,2,0]
+            cpo_rows=[a for a in json.loads(exported["sarkaripe-exam:ssc:attempts:v1"]) if a["profileId"]=="cpo-2026-paper1"]
+            assert len(cpo_rows)==2
+            paused_cpo=next(a for a in cpo_rows if a["mode"]=="flexible")
+            done_cpo=next(a for a in cpo_rows if a["mode"]=="strict")
+            assert paused_cpo["pausedAt"] is not None and paused_cpo["elapsedMs"]==1000
+            assert done_cpo["result"]["score"]==.75 and done_cpo["profileSnapshot"]["penalty"]==.25 and done_cpo["profileSnapshot"]["mins"]==[15,15,15,15]
             # Re-import is idempotent; no duplicate or timestamp changes.
             dst.locator("#backup-file").set_input_files(file)
             expect(dst.locator("#backup-preview")).to_be_visible()
@@ -133,17 +145,33 @@ try:
                 assert resumed_mts["pausedAt"] is None and resumed_mts["elapsedMs"]>=1000
                 for field in ("startedAt","profileSnapshot","questionOrder","answers","answerDays","lastAnswerDay"):
                     assert resumed_mts[field]==paused_mts[field]
+                cpo_url=origin+"/exams.html?exam=ssc&mocks=1&series=cpo-2026-paper1&mock=cpo-2026-paper1-mock-01&attempt="
+                dst.goto(cpo_url+done_cpo["id"])
+                expect(dst.locator("#ssc-mock-result")).to_have_attribute("data-score","0.75",timeout=30000)
+                assert dst.evaluate("id=>SarkariPeSSCData.load(localStorage).find(a=>a.id===id)",done_cpo["id"])==done_cpo
+                dst.goto(cpo_url+paused_cpo["id"])
+                expect(dst.get_by_role("button",name="Resume timer")).to_be_visible(timeout=30000)
+                assert dst.evaluate("id=>SarkariPeSSCData.load(localStorage).find(a=>a.id===id)",paused_cpo["id"])==paused_cpo
+                dst.get_by_role("button",name="Resume timer").click()
+                expect(dst.get_by_role("button",name="Pause timer")).to_be_visible(timeout=30000)
+                resumed_cpo=dst.evaluate("id=>SarkariPeSSCData.load(localStorage).find(a=>a.id===id)",paused_cpo["id"])
+                assert resumed_cpo["pausedAt"] is None and resumed_cpo["elapsedMs"]>=1000
+                for field in ("startedAt","profileSnapshot","questionOrder","answers","answerDays","lastAnswerDay"):
+                    assert resumed_cpo[field]==paused_cpo[field]
                 # A conflicting older source snapshot must not overwrite the resumed destination.
                 dst.goto(urls[1])
                 dst.wait_for_function("typeof StudyBackup!=='undefined'")
                 conflict_before=dst.evaluate("Object.fromEntries(Object.entries(localStorage))")
                 resumed_after_navigation=dst.evaluate("id=>SarkariPeSSCData.load(localStorage).find(a=>a.id===id)",resumed_mts["id"])
+                cpo_after_navigation=dst.evaluate("id=>SarkariPeSSCData.load(localStorage).find(a=>a.id===id)",resumed_cpo["id"])
                 dst.locator("#backup-file").set_input_files(file)
                 expect(dst.locator("#backup-preview")).to_be_visible()
                 expect(dst.locator("#backup-conflicts")).to_be_visible()
                 assert dst.evaluate("Object.fromEntries(Object.entries(localStorage))")==conflict_before
                 assert dst.evaluate("id=>SarkariPeSSCData.load(localStorage).find(a=>a.id===id)",resumed_mts["id"])==resumed_after_navigation
                 assert dst.evaluate("id=>SarkariPeSSCData.load(localStorage).find(a=>a.id===id)",done_mts["id"])==done_mts
+                assert dst.evaluate("id=>SarkariPeSSCData.load(localStorage).find(a=>a.id===id)",done_cpo["id"])==done_cpo
+                assert dst.evaluate("id=>SarkariPeSSCData.load(localStorage).find(a=>a.id===id)",resumed_cpo["id"])==cpo_after_navigation
                 dst.goto(origin+"/master-series.html")
                 saved_paper=next(k.split(":history:",1)[1] for k in exported if k.startswith("nursing-master-series-v1:history:"))
                 card=dst.locator(".card[data-paper]").filter(has=dst.locator(".latest-score"))

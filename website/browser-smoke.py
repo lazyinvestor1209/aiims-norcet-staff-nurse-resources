@@ -2530,6 +2530,115 @@ def verify_mts_grouped_mock(browser):
             print(f'MTS real grouped sessions and strict/flexible score preservation {width}x{height} passed.',flush=True)
 
 
+def verify_cpo_scalar_mock(browser):
+    """Real CPO 2026 Paper I: four official scalar windows and immutable learner results."""
+    from datetime import datetime, timezone
+    data=json.loads((site/'ssc-catalog.json').read_bytes())
+    cpo=[m for m in data['mocks'] if m['profileId']=='cpo-2026-paper1']
+    assert cpo, 'Reviewed CPO Paper I candidate is required'
+    mock=next(m for m in cpo if m['id']=='cpo-2026-paper1-mock-01')
+    assert (mock['questions'],mock['minutes'],mock['correctMarks'],mock['penalty'])==(100,60,1,.25)
+    assert 'timedWindows' not in mock and 'subjectPenalties' not in mock
+    rows={q['id']:q for q in data['questions']}
+    attempt_key='sarkaripe-exam:ssc:attempts:v1'
+    for width,height in [(1440,900),(390,844)]:
+        with browser.new_context(viewport={'width':width,'height':height},is_mobile=width<600,has_touch=width<600,reduced_motion='reduce',service_workers='block') as context:
+            page=context.new_page()
+            page.clock.install(time=datetime(2026,12,29,12,0,tzinfo=timezone.utc))
+            series_url=base+'exams.html?exam=ssc&mocks=1&series=cpo-2026-paper1'
+            page.goto(series_url,wait_until='domcontentloaded')
+            expect(page.locator('[data-ssc-series="cpo-2026-paper1"]')).to_be_visible(timeout=30000)
+            expect(page.locator('.exam-rank-notice')).to_be_visible()
+            expect(page.locator('[data-ssc-mock]')).to_have_count(len(cpo))
+            page.evaluate("""()=>localStorage.setItem('nursing-marks-v1','[]')""")
+            nursing=page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).sort().map(k=>[k,localStorage.getItem(k)]))""")
+            def attempts():
+                return page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)
+            def begin(mode):
+                page.locator(f'[data-ssc-mock="{mock["id"]}"]').get_by_text('Open test',exact=True).click()
+                page.get_by_role('button',name='Start test',exact=True).click()
+                dialog=page.locator('dialog.exam-instructions[open]')
+                dialog.get_by_role('button',name='Next',exact=True).click()
+                dialog.locator('input[name="exam-instructions-mode"][value="'+mode+'"]').check()
+                for label,value in [('Questions','100'),('Time limit','60 min'),('Maximum marks','100'),('Correct answer','+1'),('Incorrect answer','−0.25')]:
+                    fact=dialog.locator('.exam-instructions-facts > div').filter(has=page.get_by_text(label,exact=True))
+                    expect(fact.locator('dd')).to_have_text(value)
+                expect(dialog.locator('a[href*="Notice_of_adv_CAPF_2026.pdf"]')).to_have_count(1)
+                expect(dialog).to_contain_text('English-only, standard-time practice')
+                dialog.get_by_role('checkbox',name='I have read and understood the instructions.').check()
+                dialog.get_by_role('button',name='I am ready to begin',exact=True).click()
+                expect(page.locator('.ssc-mock-exam')).to_have_attribute('data-ssc-mode',mode,timeout=30000)
+                expect(page.locator('.exam-rank-notice')).to_have_count(0)
+            def select(index,correct):
+                active=page.locator('.ssc-mock-exam')
+                if int(active.get_attribute('data-ssc-question-index'))!=index:
+                    detail=active.locator('.exam-simulator-palette-disclosure')
+                    if detail.count() and detail.get_attribute('open') is None:
+                        detail.locator('summary').click()
+                    active.locator(f'[data-question-index="{index}"]').click()
+                expect(active).to_have_attribute('data-ssc-question-index',str(index))
+                q=rows[mock['questionIds'][index]]
+                expect(active.locator('.ssc-mock-stem')).to_have_text(q['text'])
+                active.locator('input[name=ssc-mock-choice]').nth(q['answer'] if correct else (q['answer']+1)%4).check()
+            def locked(index):
+                loc=page.locator(f'.ssc-mock-exam [data-question-index="{index}"]')
+                if loc.count():
+                    expect(loc).to_be_disabled()
+            def jump(timestamp):
+                page.clock.fast_forward(max(0,int(timestamp-page.evaluate('Date.now()'))+1100))
+            begin('strict')
+            start=attempts()[0]['startedAt']
+            expect(page.locator('#ssc-mock-section-timer')).to_be_visible()
+            expect(page.get_by_role('button',name='Pause timer',exact=True)).to_have_count(0)
+            for i in range(4):
+                if i:
+                    jump(start+i*15*60000)
+                expect(page.locator('.ssc-mock-header-copy')).to_contain_text(f'Section {i+1} of 4',timeout=10000)
+                first=25*i
+                if first:
+                    locked(first-1)
+                if i<3:
+                    locked(first+25)
+                select(first,True);select(first+1,False)
+            jump(start+60*60000)
+            result=page.locator('#ssc-mock-result')
+            expect(result).to_have_attribute('data-score','3',timeout=30000)
+            expect(result).to_have_attribute('data-right','4')
+            expect(result).to_have_attribute('data-wrong','4')
+            expect(result).to_have_attribute('data-blank','92')
+            strict=attempts()[0]
+            assert strict['result']['elapsedMs']==60*60000 and [x['score'] for x in strict['result']['sections']]==[.75,.75,.75,.75]
+            assert strict['profileSnapshot']['subjects']==['reasoning','general-awareness','quant','english']
+            assert strict['profileSnapshot']['qualifying']==[] and strict['profileSnapshot']['penalty']==.25
+            page.reload(wait_until='domcontentloaded')
+            expect(result).to_have_attribute('data-score','3',timeout=30000)
+            assert attempts()==[strict]
+            page.goto(series_url,wait_until='domcontentloaded')
+            begin('flexible')
+            expect(page.locator('#ssc-mock-section-timer:visible')).to_have_count(0)
+            select(99,True);select(0,False)
+            page.get_by_role('button',name='Pause timer',exact=True).click()
+            paused=next(a for a in attempts() if a['mode']=='flexible')
+            page.clock.fast_forward(60000)
+            assert next(a for a in attempts() if a['mode']=='flexible')['elapsedMs']==paused['elapsedMs']
+            page.get_by_role('button',name='Resume timer',exact=True).click()
+            page.once('dialog',lambda d:d.accept())
+            page.get_by_role('button',name='Submit test',exact=True).click()
+            expect(result).to_have_attribute('data-score','0.75',timeout=30000)
+            expect(result).to_have_attribute('data-blank','98')
+            prior=attempts()
+            page.goto(series_url,wait_until='domcontentloaded')
+            begin('strict')
+            blank=next(a for a in attempts() if a['id'] not in {x['id'] for x in prior})
+            jump(blank['startedAt']+60*60000)
+            expect(result).to_have_attribute('data-score','0',timeout=30000)
+            expect(result).to_have_attribute('data-blank','100')
+            assert all(next(a for a in attempts() if a['id']==old['id'])==old for old in prior)
+            assert page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).sort().map(k=>[k,localStorage.getItem(k)]))""")==nursing
+            no_overflow(page)
+            print(f'CPO real scalar profile all four boundaries, expiry, mixed answers and flexible pause {width}x{height} passed.',flush=True)
+
+
 def verify_stable_workspace_paint(browser):
     probe = """(() => {
       const result = window.__workspacePaint = {guardSeen:false, frames:0, wrongFrames:[]};
@@ -2606,6 +2715,7 @@ try:
         verify_ssc_v2_network_and_offline(browser)
         verify_ssc_published_mock(browser)
         verify_mts_grouped_mock(browser)
+        verify_cpo_scalar_mock(browser)
         verify_study_backup(browser)
         desktop = browser.new_context(viewport={"width": 1440, "height": 900})
         page = desktop.new_page()

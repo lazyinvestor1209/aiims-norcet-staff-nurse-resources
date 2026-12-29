@@ -1812,6 +1812,26 @@
       "path": "mocks/mts-2025-cbe-mock-02/english.json",
       "count": 25,
       "sha256": "8dc77ebd55541215d7af2b6b9885535699c80715754cbdcc8661bd0873b4d019"
+    },
+    {
+      "path": "mocks/cpo-2026-paper1-mock-01/reasoning.json",
+      "count": 25,
+      "sha256": "273d1034f7a52c22c196149e610d29a552fba332e95d31fc622ea3d1c26dfd59"
+    },
+    {
+      "path": "mocks/cpo-2026-paper1-mock-01/general-awareness.json",
+      "count": 25,
+      "sha256": "8200029a8660351af27c9623939b156baeb2e2a3b974994fedda2c4d2d820b43"
+    },
+    {
+      "path": "mocks/cpo-2026-paper1-mock-01/quant.json",
+      "count": 25,
+      "sha256": "bb1565dcd617475247e29c7c90e69b59f2a5dc64a6c702b137a6f193f2be9805"
+    },
+    {
+      "path": "mocks/cpo-2026-paper1-mock-01/english.json",
+      "count": 25,
+      "sha256": "9a92ffb80a76c02940b4b91098791da2c7beaffae38abe5d2b831f091d6f2ac5"
     }
   ],
   "mockManifests": [
@@ -1874,12 +1894,17 @@
       "path": "mocks/mts-2025-cbe-mock-02/manifest.json",
       "count": 1,
       "sha256": "24a3bac9e0b4ef1325c6342312bae615a48f655bd183feb44be3f85337d6f6ea"
+    },
+    {
+      "path": "mocks/cpo-2026-paper1-mock-01/manifest.json",
+      "count": 1,
+      "sha256": "1c4a3ef82f4a6495e94637a40361387ea68a00d578c133680d1bc82c09b4ea10"
     }
   ],
   "expectedCounts": {
-    "questionCount": 1420,
+    "questionCount": 1520,
     "practiceQuestionCount": 240,
-    "mockQuestionCount": 1180,
-    "mockCount": 12
+    "mockQuestionCount": 1280,
+    "mockCount": 13
   }
 }
