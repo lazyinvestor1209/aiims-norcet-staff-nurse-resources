@@ -77,22 +77,39 @@
  // Do not paint the legacy fallback shell while the deferred workspace builds
  // its real navigation. No-JS users keep the original crawlable HTML, and a
  // failed script always releases the guard at DOMContentLoaded (or timeout).
- let startupTimer=null;
+ let startupTimer=null,startupSelection=null;
  function finishStartup(){
   const d=global.document;
   if(startupTimer!==null){global.clearTimeout(startupTimer);startupTimer=null;}
   if(d?.documentElement)delete d.documentElement.dataset.workspaceBoot;
+  d?.getElementById?.('workspace-startup')?.remove();
+  startupSelection=null;
  }
- function holdStartup(){
+ function holdStartup(selection){
   const d=global.document;
   if(d?.readyState!=='loading'||typeof d.addEventListener!=='function')return;
+  startupSelection=selection;
   d.documentElement.dataset.workspaceBoot='pending';
   d.addEventListener('DOMContentLoaded',finishStartup,{once:true});
   startupTimer=global.setTimeout(finishStartup,8000);
  }
+ // Called directly after the body opens, before deferred application scripts.
+ // This is a real destination status, not the wrong legacy page or a fake card.
+ function mountStartup(){
+  const d=global.document,s=startupSelection;
+  if(!s||!d?.body||d.documentElement.dataset.workspaceBoot!=='pending'||d.getElementById('workspace-startup'))return;
+  const labels={home:'Home',library:'Library',mocks:s.id==='all'?'Test series':'Mock series',progress:'My Progress',metrics:'Metrics',saved:'Saved',resume:'Resume',reader:'Study resource'};
+  const shell=d.createElement('div');shell.id='workspace-startup';shell.className='workspace-startup';
+  const familyLabel=d.createElement('span');familyLabel.className='workspace-startup-family';familyLabel.textContent=family(s.id)?.name||'All exams';
+  const title=d.createElement('div');title.className='workspace-startup-title';title.textContent=labels[s.view]||'Home';
+  const panel=d.createElement('div');panel.className='workspace-startup-panel';panel.setAttribute('role','status');
+  const indicator=d.createElement('span');indicator.className='workspace-startup-indicator';indicator.setAttribute('aria-hidden','true');
+  const status=d.createElement('p');status.textContent='Loading '+title.textContent.toLowerCase()+'…';
+  panel.append(indicator,status);shell.append(familyLabel,title,panel);d.body.prepend(shell);
+ }
  function boot(entry){
-  holdStartup();
   const url=new URL(global.location.href),selection=resolve(url,getPreference()),p=url.searchParams;
+  holdStartup(selection);
   global.document.documentElement.dataset.exam=selection.id;
   // Persist only explicit valid choices, never legacy deep links or conflict URLs.
   if(selection.explicit)setPreference(selection.explicit);
@@ -142,5 +159,5 @@
   const header=global.document.querySelector('.topbar');
   if(header&&typeof global.MutationObserver==='function')new global.MutationObserver(fix).observe(header,{childList:true,subtree:true});
  }
- global.SarkariPeExams=Object.freeze({families,preferenceKey,family,valid,getPreference,setPreference,resolve,viewOf,href,boot,finishStartup,mountSwitcher,bindNursingHome});
+ global.SarkariPeExams=Object.freeze({families,preferenceKey,family,valid,getPreference,setPreference,resolve,viewOf,href,boot,mountStartup,finishStartup,mountSwitcher,bindNursingHome});
 })(typeof window==='undefined'?globalThis:window);
