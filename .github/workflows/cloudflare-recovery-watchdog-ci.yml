@@ -1,0 +1,25 @@
+name: Cloudflare recovery watchdog offline tests
+on:
+  pull_request:
+    paths:
+      - 'social_recovery_worker/**'
+      - '.github/workflows/cloudflare-recovery-watchdog-ci.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'social_recovery_worker/**'
+      - '.github/workflows/cloudflare-recovery-watchdog-ci.yml'
+permissions:
+  contents: read
+jobs:
+  offline-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test social_recovery_worker/*.test.mjs
