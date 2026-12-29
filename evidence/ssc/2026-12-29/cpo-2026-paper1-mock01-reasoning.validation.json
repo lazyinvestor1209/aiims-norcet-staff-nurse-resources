@@ -23,7 +23,7 @@
   ],
   "answerKey": "AABADDCCADBBADDCCABDCCBAB",
   "optionRationales": 100,
-  "sha256": "d07649abf085954a6a13df0610a9aee7c5d607b34151918e6db6aac90b8036a3",
+  "sha256": "47af92dea86e3adb37edb6a47786f6559fc65392538691d75d62345931ba9765",
   "normalization": "NFKC lowercase Unicode letters/numbers only",
   "duplicateChecks": {
     "canonical1420AndIntra25": {
@@ -35,5 +35,23 @@
     "crossCandidate": "Pending exact other CPO section artifacts; all other sections are independently authored."
   },
   "taxonomyChanges": 0,
-  "publication": "Evidence only; no catalog, runtime, or main changes."
+  "publication": "Evidence only; no catalog, runtime, or main changes.",
+  "peerCorrection": {
+    "previousEvidenceCommit": "8af076e7033a4bad9ab3e36a858180d0cc4c7439",
+    "changes": [
+      [
+        "ssc:cpo-2026-p1-m01-r08",
+        "objective"
+      ],
+      [
+        "ssc:cpo-2026-p1-m01-r19",
+        "objective"
+      ],
+      [
+        "ssc:cpo-2026-p1-m01-r22",
+        "objective"
+      ]
+    ],
+    "reviewStatus": "Requested objective metadata clarification; peer final readback pending"
+  }
 }

@@ -227,7 +227,7 @@
     "id": "ssc:cpo-2026-p1-m01-r08",
     "chapterId": "reasoning-logical",
     "topicId": "word-building",
-    "objective": "Find the letter present only in the second of two words by comparing their letter sets",
+    "objective": "Find a letter present in one specified word but absent from the other by set difference",
     "difficulty": "easy",
     "text": "Which letter occurs in MONEY but does not occur in LEMON?",
     "options": [
@@ -579,7 +579,7 @@
     "id": "ssc:cpo-2026-p1-m01-r19",
     "chapterId": "reasoning-logical",
     "topicId": "word-building",
-    "objective": "Identify a single letter whose insertion at a specified position completes a palindrome",
+    "objective": "Identify an inserted middle letter that preserves a palindrome and increases the number of distinct letters to three",
     "difficulty": "medium",
     "text": "Insert one letter between the second and third letters of the string ABBA so that the five-letter result reads the same in either direction and contains exactly three distinct letters. Which insertion is possible?",
     "options": [
@@ -675,7 +675,7 @@
     "id": "ssc:cpo-2026-p1-m01-r22",
     "chapterId": "reasoning-logical",
     "topicId": "statement-inference",
-    "objective": "Infer placement from exactly two true labels where one label describes a different item",
+    "objective": "Identify the feasible locations under exactly two true labels when the evidence does not determine a unique location",
     "difficulty": "difficult",
     "text": "Three boxes P,Q,R contain one red card in exactly one box. Labels: P says 'The card is in Q'; Q says 'The card is not in P'; R says 'The card is in R'. Exactly two labels are true. Where is the card?",
     "options": [
