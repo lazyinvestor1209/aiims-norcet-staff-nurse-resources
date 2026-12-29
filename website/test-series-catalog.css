@@ -33,3 +33,11 @@
 @media(hover:none),(pointer:coarse){.ts-card:has(.ts-open:active),.exam-workspace-page .exam-chooser-grid .exam-family-card:has(.exam-family-action:active){background:var(--ds-action-subtle,var(--accent-bg));border-color:var(--ds-action-border,var(--accent));transform:none}}
 @media(max-width:360px){.ts-family-image{width:38px;height:38px;flex-basis:38px}}
 @media(prefers-reduced-motion:reduce){.ts-card,.ts-card[data-status=available]:hover,.exam-workspace-page .exam-chooser-grid .exam-family-card,.exam-workspace-page .exam-chooser-grid .exam-family-card:hover{transition:none;transform:none}}
+
+/* SSC test discovery: fit more exam-series cards on desktop while maintaining
+ * 44px interactive targets and the existing single-column narrow layout. */
+html[data-exam=ssc] .ts-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:9px}
+html[data-exam=ssc] .ts-card{padding:11px;gap:6px}
+html[data-exam=ssc] .ts-card h2{font-size:16px}
+html[data-exam=ssc] .ts-fact{padding:6px}
+@media(max-width:500px){html[data-exam=ssc] .ts-grid{grid-template-columns:minmax(0,1fr)}}

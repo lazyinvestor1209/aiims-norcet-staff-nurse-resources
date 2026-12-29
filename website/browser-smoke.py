@@ -2,7 +2,7 @@
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from functools import partial
 from pathlib import Path
-import json, tempfile
+import json, tempfile, re
 from threading import Thread
 from urllib.parse import urljoin, urlencode, unquote, urlsplit, quote
 from playwright.sync_api import sync_playwright, expect
@@ -836,6 +836,10 @@ def verify_master_series(page, inventory):
             expect(exam.locator(".series-upcoming")).to_contain_text("More Mains mocks in preparation")
             expect(exam.locator(".series-upcoming a,.series-upcoming button")).to_have_count(0)
         assert exam.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
+        expect(card).to_have_class(re.compile("exam-series-card"))
+        expect(card.locator(".exam-series-card-title")).to_be_visible()
+        expect(card.locator(".exam-series-card-actions")).to_be_visible()
+        expect(exam.locator(".weekly-card-grid")).to_have_class(re.compile("exam-series-grid"))
         original_attempt=exam.evaluate("p=>localStorage.getItem('nursing-master-series-v1:active:'+p)",rec["path"])
         card.get_by_role("button",name="Start strict simulation").click()
         expect(exam.locator("dialog.exam-instructions")).to_be_visible()
@@ -855,6 +859,36 @@ def verify_master_series(page, inventory):
         assert exam.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
         expect(exam.locator("#exam .palette button")).to_have_count(40)
         expect(exam.locator("#exam .exam-guest")).to_contain_text("Guest")
+        expect(exam.locator("#exam .exam-guest-avatar svg")).to_be_visible()
+        expect(exam.locator("#exam.exam-simulator-shell .exam-simulator-question")).to_be_visible()
+        expect(exam.locator("#exam .exam-simulator-palette")).to_be_visible()
+        expect(exam.locator("#exam .exam-camera-note")).to_contain_text("Practice only")
+        camera=exam.locator("#exam .exam-camera-toggle")
+        if camera.count():
+            exam.evaluate("""()=>Object.defineProperty(navigator.mediaDevices,'getUserMedia',{configurable:true,value:()=>Promise.reject(new DOMException('denied','NotAllowedError'))})""")
+            camera.click()
+            expect(exam.locator("#exam .exam-camera-status")).to_contain_text("permission denied")
+            expect(exam.locator("#exam .exam-guest-avatar svg")).to_be_visible()
+        if exam.viewport_size["width"]<=600:
+            palette_toggle=exam.locator("#exam .exam-simulator-palette-disclosure > summary")
+            palette_toggle.click()
+            expect(exam.locator("#exam .palette")).to_be_hidden()
+            palette_toggle.click()
+            expect(exam.locator("#exam .palette")).to_be_visible()
+        expect(exam.locator("body")).to_have_attribute("data-mock-focus","true")
+        expect(exam.locator("body > .topbar")).to_be_hidden()
+        expect(exam.locator("body > footer")).to_be_hidden()
+        exam.get_by_role("button",name="Exit focus",exact=True).click()
+        expect(exam.locator("body")).to_have_attribute("data-mock-focus","false")
+        expect(exam.locator("body > .topbar")).to_be_visible()
+        exam.get_by_role("button",name="Enter focus",exact=True).click()
+        expect(exam.locator("body > .topbar")).to_be_hidden()
+        exam.keyboard.press("Escape")
+        expect(exam.locator("body > .topbar")).to_be_visible()
+        expect(exam.locator("#exam .question")).to_be_visible()
+        exam.get_by_role("button",name="Enter focus",exact=True).click()
+        expect(exam.locator("body > .topbar")).to_be_hidden()
+        assert exam.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
         assert exam.locator("#exam").evaluate("""e=>{const q=e.querySelector('.question').getBoundingClientRect(),p=e.querySelector('.exam-palette-sidebar').getBoundingClientRect();return innerWidth>=850?q.right<=p.left+2:p.top>=q.bottom-2}"""), "Question and palette must use the appropriate responsive layout"
         expect(exam.locator("#exam .result-card")).to_have_count(0)
         keys=exam.evaluate("""async p=>parseBank(await (await fetch('./source-cache/'+p)).text()).items.slice(0,2).map(q=>q.key)""",rec["path"])
@@ -1734,6 +1768,38 @@ def verify_ssc_full_mock_fixture(browser):
         expect(active).to_be_visible(timeout=30000)
         expect(active).to_have_attribute("data-ssc-mode",mode)
         assert only_attempt(page,mode)["startedAt"]>=ready_at,"Attempt clock started before Ready"
+        expect(active.locator(".exam-guest-avatar svg")).to_be_visible()
+        expect(active).to_have_class(re.compile("exam-simulator-shell"))
+        expect(active.locator(".exam-simulator-question")).to_be_visible()
+        expect(active.locator(".exam-simulator-palette")).to_be_visible()
+        expect(active.locator(".exam-camera-note")).to_contain_text("Practice only")
+        camera=active.locator(".exam-camera-toggle")
+        if camera.count():
+            page.evaluate("""()=>Object.defineProperty(navigator.mediaDevices,'getUserMedia',{configurable:true,value:()=>Promise.reject(new DOMException('denied','NotAllowedError'))})""")
+            camera.click()
+            expect(active.locator(".exam-camera-status")).to_contain_text("permission denied")
+            expect(active.locator(".exam-guest-avatar svg")).to_be_visible()
+        if page.viewport_size["width"]<=600:
+            palette_toggle=active.locator(".exam-simulator-palette-disclosure > summary")
+            palette_toggle.click()
+            expect(active.locator(".ssc-mock-palette")).to_be_hidden()
+            palette_toggle.click()
+            expect(active.locator(".ssc-mock-palette")).to_be_visible()
+        expect(page.locator("body")).to_have_attribute("data-mock-focus","true")
+        expect(page.locator("body > .topbar")).to_be_hidden()
+        expect(page.locator("body > footer")).to_be_hidden()
+        assert active.evaluate("""e=>{const q=e.querySelector('.ssc-mock-question-pane').getBoundingClientRect(),p=e.querySelector('.ssc-mock-palette-pane').getBoundingClientRect();return innerWidth>=850?q.right<=p.left+2:p.top>=q.bottom-2}""")
+        active.get_by_role("button",name="Exit focus",exact=True).click()
+        expect(page.locator("body")).to_have_attribute("data-mock-focus","false")
+        expect(page.locator("body > .topbar")).to_be_visible()
+        active.get_by_role("button",name="Enter focus",exact=True).click()
+        expect(page.locator("body > .topbar")).to_be_hidden()
+        page.keyboard.press("Escape")
+        expect(page.locator("body > .topbar")).to_be_visible()
+        expect(active).to_be_visible()
+        active.get_by_role("button",name="Enter focus",exact=True).click()
+        expect(page.locator("body > .topbar")).to_be_hidden()
+        no_overflow(page)
     def question(page,index):
         active=page.locator(".ssc-mock-exam")
         expect(active).to_have_attribute("data-ssc-question-index",str(index),timeout=10000)
@@ -1770,12 +1836,26 @@ def verify_ssc_full_mock_fixture(browser):
             expect(page.locator('[data-ssc-series="'+profile_id+'"]')).to_be_visible(timeout=30000)
             series_test=page.locator('[data-ssc-mock="'+mock_id+'"]')
             expect(series_test).to_be_visible()
+            expect(series_test).to_have_class(re.compile("exam-series-card"))
+            expect(series_test.locator(".exam-series-card-title")).to_be_visible()
+            expect(series_test.locator(".exam-series-card-actions")).to_be_visible()
+            expect(page.locator(".ssc-mock-series-grid")).to_have_class(re.compile("exam-series-grid"))
             series_test.get_by_text("Open test",exact=True).click()
             reader=page.locator("#ssc-mock-reader")
             expect(reader).to_be_visible(timeout=30000)
             open_preflight(page,"strict",decline=True)
             assert attempts(page)==[]
             open_preflight(page,"strict")
+            question(page,0)
+            # Simulate a bfcache return. The outer workspace must mount a new
+            # reader from the same attempt without a second active clock/listener.
+            attempt_id=only_attempt(page,"strict")["id"]
+            page.evaluate("""()=>{window.__oldSSCMockReader=document.querySelector('#ssc-mock-reader');window.dispatchEvent(new PageTransitionEvent('pagehide',{persisted:true}));window.dispatchEvent(new PageTransitionEvent('pageshow',{persisted:true}))}""")
+            expect(page.locator(".ssc-mock-exam")).to_be_visible(timeout=30000)
+            assert page.evaluate("!window.__oldSSCMockReader.isConnected")
+            assert only_attempt(page,"strict")["id"]==attempt_id
+            expect(page.locator("body")).to_have_attribute("data-mock-focus","true")
+            expect(page.locator(".exam-focus-toggle")).to_have_count(1)
             question(page,0)
             locked(page,25)
             expect(page.locator("#ssc-mock-timer")).to_be_visible()
@@ -1805,6 +1885,8 @@ def verify_ssc_full_mock_fixture(browser):
                     locked(page,(section+1)*25)
             tick_to(page,started+60*60*1000)
             expect(page.locator("#ssc-mock-result")).to_be_visible(timeout=10000)
+            expect(page.locator("body > .topbar")).to_be_visible()
+            expect(page.locator("body > footer")).to_be_visible()
             strict=only_attempt(page,"strict")
             assert strict["completedAt"] is not None
             assert {key:strict["result"][key] for key in ("right","wrong","blank","score")}=={"right":1,"wrong":1,"blank":98,"score":1.5}
