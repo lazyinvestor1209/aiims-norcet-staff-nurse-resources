@@ -61,6 +61,8 @@
     },
     "2026-12-29-1400": {
       "kind": "carousel",
+      "media_commit": "cae26980634b3a534842f6b82398ac35a1d85565",
+      "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-29-1400",
       "questions": [
         "en-vocab-23",
         "en-vocab-30",
