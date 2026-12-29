@@ -13,11 +13,11 @@
       "Chemistry"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. Geography concerns places and landscapes. Geometry is not a branch of geography.\n\nB. Correct. Botany studies plants within biology; geometry studies shapes and spatial relationships within mathematics. Both pairs connect a branch to its encompassing discipline.\n\nC. Incorrect. Physics uses geometry but the field itself is not mathematics' geometry branch.\n\nD. Incorrect. Chemistry studies substances; geometry is a branch of mathematics.",
+    "rationale": "A. Incorrect. Geography concerns places and landscapes. Geometry is not a branch of geography.\n\nB. Correct. Botany studies plants within biology; geometry studies shapes and spatial relationships within mathematics. Both pairs connect a branch to its encompassing discipline.\n\nC. Incorrect. Physics uses geometric tools, but geometry is classified as a branch of mathematics, not a subdivision of physics.\n\nD. Incorrect. Chemistry studies substances; geometry is a branch of mathematics.",
     "optionRationales": [
       "Geography concerns places and landscapes. Geometry is not a branch of geography.",
       "Botany studies plants within biology; geometry studies shapes and spatial relationships within mathematics. Both pairs connect a branch to its encompassing discipline.",
-      "Physics uses geometry but the field itself is not mathematics' geometry branch.",
+      "Physics uses geometric tools, but geometry is classified as a branch of mathematics, not a subdivision of physics.",
       "Chemistry studies substances; geometry is a branch of mathematics."
     ],
     "reviewed": false,
@@ -35,22 +35,22 @@
     "id": "ssc:cgl-t1-m10-r02",
     "chapterId": "reasoning-logical",
     "topicId": "coding",
-    "objective": "Replace each vowel independently with the next vowel from an explicitly cyclic ordered list",
+    "objective": "Encode a mixed-case letter label using a count of lowercase letters followed by a count of uppercase letters",
     "difficulty": "easy",
-    "text": "A code replaces A→E, E→I, I→O, O→U and U→A, leaving consonants unchanged. How is FUSE coded?",
+    "text": "A code for a mixed-case label consists of two digits: first count its lowercase letters, then count its uppercase letters. What is the code for aBcDEfg?",
     "options": [
-      "FASI",
-      "FESI",
-      "FASE",
-      "FUSI"
+      "43",
+      "52",
+      "70",
+      "34"
     ],
     "answer": 0,
-    "rationale": "A. Correct. F and S remain unchanged. U becomes A, and E becomes I. In the same positions the word becomes FASI.\n\nB. Incorrect. E is the replacement for A, not for U.\n\nC. Incorrect. This fails to replace the final E with I.\n\nD. Incorrect. This fails to replace U with A.",
+    "rationale": "A. Correct. Lowercase letters are a,c,f,g (four), and uppercase letters are B,D,E (three). The code counts lowercase first, then uppercase, so it is 43.\n\nB. Incorrect. This would incorrectly count five lowercase and two uppercase letters.\n\nC. Incorrect. There are seven letters in total, but only four are lowercase and three are uppercase.\n\nD. Incorrect. This reverses the required order: three uppercase then four lowercase.",
     "optionRationales": [
-      "F and S remain unchanged. U becomes A, and E becomes I. In the same positions the word becomes FASI.",
-      "E is the replacement for A, not for U.",
-      "This fails to replace the final E with I.",
-      "This fails to replace U with A."
+      "Lowercase letters are a,c,f,g (four), and uppercase letters are B,D,E (three). The code counts lowercase first, then uppercase, so it is 43.",
+      "This would incorrectly count five lowercase and two uppercase letters.",
+      "There are seven letters in total, but only four are lowercase and three are uppercase.",
+      "This reverses the required order: three uppercase then four lowercase."
     ],
     "reviewed": false,
     "source": {
@@ -226,23 +226,23 @@
   {
     "id": "ssc:cgl-t1-m10-r08",
     "chapterId": "reasoning-logical",
-    "topicId": "letter-series",
-    "objective": "Continue a sequence by successive letter steps increasing by one",
+    "topicId": "word-building",
+    "objective": "Identify the sole word whose first and third letters are identical and final letter differs",
     "difficulty": "easy",
-    "text": "Which letter comes next: A, C, F, J, O, ?",
+    "text": "Which word matches the condition that its first and third letters are identical, while its final letter is different from those letters?",
     "options": [
-      "V",
-      "U",
-      "S",
-      "T"
+      "LEVEL",
+      "PAPER",
+      "MOTOR",
+      "PUP"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. V is position 22, requiring +7.\n\nB. Correct. Alphabet positions are 1, 3, 6, 10, 15. Differences are +2, +3, +4, +5. The next difference is +6, giving position 21, U.\n\nC. Incorrect. S is position 19, requiring +4.\n\nD. Incorrect. T is position 20, a repeated +5 rather than the next +6.",
+    "rationale": "A. Incorrect. LEVEL has L at position 1 and V at position 3, which differ.\n\nB. Correct. PAPER has P in positions 1 and 3, and ends in R, different from P.\n\nC. Incorrect. MOTOR starts with M and has T at position 3, which differ.\n\nD. Incorrect. PUP has P in positions 1 and 3, but its final letter is also P.",
     "optionRationales": [
-      "V is position 22, requiring +7.",
-      "Alphabet positions are 1, 3, 6, 10, 15. Differences are +2, +3, +4, +5. The next difference is +6, giving position 21, U.",
-      "S is position 19, requiring +4.",
-      "T is position 20, a repeated +5 rather than the next +6."
+      "LEVEL has L at position 1 and V at position 3, which differ.",
+      "PAPER has P in positions 1 and 3, and ends in R, different from P.",
+      "MOTOR starts with M and has T at position 3, which differ.",
+      "PUP has P in positions 1 and 3, but its final letter is also P."
     ],
     "reviewed": false,
     "source": {
@@ -386,23 +386,23 @@
   {
     "id": "ssc:cgl-t1-m10-r13",
     "chapterId": "reasoning-logical",
-    "topicId": "syllogism",
-    "objective": "Infer universal disjointness by combining a subset and a disjoint superset",
+    "topicId": "statement-inference",
+    "objective": "Determine feasible category membership when an exclusive-or rule and an independently observed membership interact",
     "difficulty": "medium",
-    "text": "All blue badges are round. No round item is magnetic. Which conclusion must be true?",
+    "text": "Every folder in a cabinet has exactly one of two tags, Blue or Red. Folder X is known to carry Blue. Every folder with Blue is checked only on Monday; every folder with Red is checked only on Friday. Which is impossible?",
     "options": [
-      "Some blue badges are magnetic.",
-      "All magnetic items are blue badges.",
-      "No blue badge is magnetic.",
-      "All round items are blue badges."
+      "Folder X is checked on Monday.",
+      "A different folder is checked on Friday.",
+      "Folder X is checked on Friday.",
+      "A different folder carries Blue."
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. This contradicts the established disjointness.\n\nB. Incorrect. The statements do not say that magnetic items are badges, and such items cannot be blue badges.\n\nC. Correct. Blue badges are inside the round-item group, and the round-item group has no overlap with magnetic items. Therefore the subset cannot contain any magnetic item.\n\nD. Incorrect. The subset relation does not reverse: the round group may contain other items.",
+    "rationale": "A. Incorrect. This is precisely the permitted checking day for X.\n\nB. Incorrect. Other folders may carry Red and be checked Friday.\n\nC. Correct. The tags are exclusive: X has Blue and cannot have Red. Blue folders are checked only on Monday. Checking X on Friday violates the explicit rule.\n\nD. Incorrect. The exact-one restriction applies to each folder separately; another folder may also be Blue.",
     "optionRationales": [
-      "This contradicts the established disjointness.",
-      "The statements do not say that magnetic items are badges, and such items cannot be blue badges.",
-      "Blue badges are inside the round-item group, and the round-item group has no overlap with magnetic items. Therefore the subset cannot contain any magnetic item.",
-      "The subset relation does not reverse: the round group may contain other items."
+      "This is precisely the permitted checking day for X.",
+      "Other folders may carry Red and be checked Friday.",
+      "The tags are exclusive: X has Blue and cannot have Red. Blue folders are checked only on Monday. Checking X on Friday violates the explicit rule.",
+      "The exact-one restriction applies to each folder separately; another folder may also be Blue."
     ],
     "reviewed": false,
     "source": {
@@ -483,22 +483,22 @@
     "id": "ssc:cgl-t1-m10-r16",
     "chapterId": "reasoning-logical",
     "topicId": "clock-reasoning",
-    "objective": "Find the minute hand’s net sweep after repeated partial-hour intervals without including hour-hand movement",
+    "objective": "Derive minute-hand angular travel from a uniformly slow clock's displayed elapsed minutes",
     "difficulty": "medium",
-    "text": "The minute hand moves normally. Starting at 12, through what angle has it turned clockwise after 18 minutes, regardless of the hour hand?",
+    "text": "A clock loses one minute uniformly for every 30 minutes of real elapsed time. During a real 90-minute interval, through how many degrees does its minute hand move clockwise (count all turns)?",
     "options": [
+      "540°",
+      "522°",
       "18°",
-      "108°",
-      "90°",
-      "216°"
+      "432°"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. This treats minutes as degrees instead of multiplying by 6 degrees per minute.\n\nB. Correct. The minute hand makes 360° in 60 minutes, or 6° per minute. In 18 minutes it travels 18×6°=108°.\n\nC. Incorrect. 90° corresponds to 15 minutes, not 18.\n\nD. Incorrect. 216° is twice the actual sweep; only the minute hand is requested.",
+    "rationale": "A. Incorrect. 540° would be a perfectly accurate clock's 90×6° sweep; this clock is slow.\n\nB. Correct. The clock loses 90÷30=3 minutes, so displays 90−3=87 minutes of elapsed time. The minute hand travels 360° per displayed hour, or 6° per displayed minute. Total sweep=87×6=522°.\n\nC. Incorrect. 18° is only the angular difference between the correct and actual sweep, 3×6°.\n\nD. Incorrect. 432° corresponds to 72 displayed minutes, not the 87 shown.",
     "optionRationales": [
-      "This treats minutes as degrees instead of multiplying by 6 degrees per minute.",
-      "The minute hand makes 360° in 60 minutes, or 6° per minute. In 18 minutes it travels 18×6°=108°.",
-      "90° corresponds to 15 minutes, not 18.",
-      "216° is twice the actual sweep; only the minute hand is requested."
+      "540° would be a perfectly accurate clock's 90×6° sweep; this clock is slow.",
+      "The clock loses 90÷30=3 minutes, so displays 90−3=87 minutes of elapsed time. The minute hand travels 360° per displayed hour, or 6° per displayed minute. Total sweep=87×6=522°.",
+      "18° is only the angular difference between the correct and actual sweep, 3×6°.",
+      "432° corresponds to 72 displayed minutes, not the 87 shown."
     ],
     "reviewed": false,
     "source": {
@@ -578,23 +578,23 @@
   {
     "id": "ssc:cgl-t1-m10-r19",
     "chapterId": "reasoning-logical",
-    "topicId": "problem-solving",
-    "objective": "Recover an initial token count by reversing a sequence of fixed gains and losses",
+    "topicId": "arithmetical-reasoning",
+    "objective": "Reconstruct two starting stock counts after inter-container transfers from final measured totals",
     "difficulty": "medium",
-    "text": "A store begins with some tokens. It gives away 8, receives 5, then receives 2 more and finishes with 19. How many tokens existed initially?",
+    "text": "Two boxes A and B contain 50 tokens altogether. First transfer 6 tokens from A to B; then remove 4 tokens from B. The two boxes then contain equal numbers. How many tokens were initially in A?",
     "options": [
-      "18",
-      "24",
-      "26",
-      "20"
+      "23",
+      "25",
+      "21",
+      "29"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. This is what would result from subtracting 1 from 19 instead of undoing that change.\n\nB. Incorrect. This incorrectly omits or misapplies one of the receipts.\n\nC. Incorrect. This ignores the received tokens when restoring the earlier count.\n\nD. Correct. Let the initial count be n. The final count is n−8+5+2=n−1=19. Thus n=20. Check:20−8+5+2=19.",
+    "rationale": "A. Incorrect. This is the final number in each box, after both operations.\n\nB. Incorrect. 25 would be an equal split of the original total, but the original split need not be equal.\n\nC. Incorrect. 21 is B's initial count, not A's.\n\nD. Correct. After removing four tokens, the combined total is 46. Equal final counts are 23 in each box. A lost six to B and no other tokens, so its initial count was 23+6=29. Check: B began with 21; after receiving six and losing four, B has 23.",
     "optionRationales": [
-      "This is what would result from subtracting 1 from 19 instead of undoing that change.",
-      "This incorrectly omits or misapplies one of the receipts.",
-      "This ignores the received tokens when restoring the earlier count.",
-      "Let the initial count be n. The final count is n−8+5+2=n−1=19. Thus n=20. Check:20−8+5+2=19."
+      "This is the final number in each box, after both operations.",
+      "25 would be an equal split of the original total, but the original split need not be equal.",
+      "21 is B's initial count, not A's.",
+      "After removing four tokens, the combined total is 46. Equal final counts are 23 in each box. A lost six to B and no other tokens, so its initial count was 23+6=29. Check: B began with 21; after receiving six and losing four, B has 23."
     ],
     "reviewed": false,
     "source": {

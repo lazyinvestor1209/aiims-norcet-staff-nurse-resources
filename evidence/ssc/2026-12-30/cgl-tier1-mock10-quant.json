@@ -481,24 +481,24 @@
   },
   {
     "id": "ssc:cgl-t1-m10-q16",
-    "chapterId": "quant-geometry",
-    "topicId": "circle-chords",
-    "objective": "Determine smaller chord's perpendicular distance given the larger chord's midpoint distance and radius",
+    "chapterId": "quant-mensuration",
+    "topicId": "quadrilaterals",
+    "objective": "Find the perimeter of a right triangle bounded by a rhombus side and two half-diagonals from its area and one diagonal",
     "difficulty": "medium",
-    "text": "Two parallel chords of a circle have lengths 16 cm and 12 cm. The longer chord lies 6 cm from the centre. How far from the centre is the shorter chord?",
+    "text": "A rhombus has area 96 cm². One of its diagonals is 16 cm. Find the perimeter of the right triangle formed by two adjacent half-diagonals and one side of the rhombus.",
     "options": [
-      "6 cm",
-      "10 cm",
-      "4 cm",
-      "8 cm"
+      "20 cm",
+      "28 cm",
+      "32 cm",
+      "24 cm"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. Different chord lengths have different perpendicular distances from the centre.\n\nB. Incorrect. 10 cm is the radius, not the requested chord distance.\n\nC. Incorrect. Subtracting chord lengths gives 4 cm, not the perpendicular distance.\n\nD. Correct. A perpendicular from the centre bisects each chord. Radius²=8²+6²=100, so r=10. The shorter half-chord is 6. Its distance d satisfies d²=10²−6²=64, hence d=8 cm.",
+    "rationale": "A. Incorrect. 20 omits part of the perimeter or uses the wrong diagonal lengths.\n\nB. Incorrect. 28 equals the sum of whole diagonal lengths, 16+12; the triangle uses halves and a side.\n\nC. Incorrect. 32 counts too much by using a full diagonal instead of its half.\n\nD. Correct. Rhombus area=½d₁d₂, so 96=½×16×d₂ and d₂=12. The diagonals bisect at right angles; the half-lengths are 8 and 6. The rhombus side is √(8²+6²)=10. Perimeter of that right triangle=8+6+10=24 cm.",
     "optionRationales": [
-      "Different chord lengths have different perpendicular distances from the centre.",
-      "10 cm is the radius, not the requested chord distance.",
-      "Subtracting chord lengths gives 4 cm, not the perpendicular distance.",
-      "A perpendicular from the centre bisects each chord. Radius²=8²+6²=100, so r=10. The shorter half-chord is 6. Its distance d satisfies d²=10²−6²=64, hence d=8 cm."
+      "20 omits part of the perimeter or uses the wrong diagonal lengths.",
+      "28 equals the sum of whole diagonal lengths, 16+12; the triangle uses halves and a side.",
+      "32 counts too much by using a full diagonal instead of its half.",
+      "Rhombus area=½d₁d₂, so 96=½×16×d₂ and d₂=12. The diagonals bisect at right angles; the half-lengths are 8 and 6. The rhombus side is √(8²+6²)=10. Perimeter of that right triangle=8+6+10=24 cm."
     ],
     "reviewed": false,
     "source": {
@@ -641,24 +641,24 @@
   },
   {
     "id": "ssc:cgl-t1-m10-q21",
-    "chapterId": "quant-arithmetic",
-    "topicId": "compound-interest",
-    "objective": "Recover an original deposit from a withdrawal and a later compound amount with a repeated annual rate",
+    "chapterId": "quant-number-system",
+    "topicId": "repeating-decimals",
+    "objective": "Solve a linear equation with separately converted mixed and pure recurring decimal coefficients",
     "difficulty": "difficult",
-    "text": "A deposit earns 10% compound interest annually. At the end of year 1, ₹1,100 is withdrawn just after interest is added. At the end of year 2 the balance is ₹12,100. What was the original deposit?",
+    "text": "Find x satisfying (0.2777…)x − 0.3333… = 0.151515…. In the first decimal only 7 repeats; in the last decimal 15 repeats.",
     "options": [
-      "₹12,200",
-      "₹11,000",
-      "₹10,000",
-      "₹12,100"
+      "5/18",
+      "96/55",
+      "16/33",
+      "48/55"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. Starting at ₹12200 would produce 1.1(13420−1100)=₹13552, too large.\n\nB. Correct. Let initial deposit=P. After the first year and withdrawal, the balance is 1.1P−1100. The second year's closing balance is 1.1(1.1P−1100)=12100. Divide by 1.1: 1.1P−1100=11000. Add 1100: 1.1P=12100. Divide by 1.1 again: P=₹11000. Reverse one period at a time.\n\nC. Incorrect. With ₹10000, the first-year balance after withdrawal is ₹9900 and the final balance ₹10890.\n\nD. Incorrect. ₹12100 is the final amount, not the starting deposit.",
+    "rationale": "A. Incorrect. 5/18 is the coefficient multiplying x, not x itself.\n\nB. Correct. Let a=0.2777…. Then 10a=2.777… and 100a=27.777…. Subtract:90a=25, so a=5/18. The second decimal equals 1/3. Let b=0.151515…; 100b−b=15, so b=15/99=5/33. The equation becomes (5/18)x=1/3+5/33=11/33+5/33=16/33. Multiply by 18/5: x=288/165=96/55.\n\nC. Incorrect. 16/33 is the right-hand sum, before dividing by 5/18.\n\nD. Incorrect. 48/55 is half the correct result and fails substitution into the equation.",
     "optionRationales": [
-      "Starting at ₹12200 would produce 1.1(13420−1100)=₹13552, too large.",
-      "Let initial deposit=P. After the first year and withdrawal, the balance is 1.1P−1100. The second year's closing balance is 1.1(1.1P−1100)=12100. Divide by 1.1: 1.1P−1100=11000. Add 1100: 1.1P=12100. Divide by 1.1 again: P=₹11000. Reverse one period at a time.",
-      "With ₹10000, the first-year balance after withdrawal is ₹9900 and the final balance ₹10890.",
-      "₹12100 is the final amount, not the starting deposit."
+      "5/18 is the coefficient multiplying x, not x itself.",
+      "Let a=0.2777…. Then 10a=2.777… and 100a=27.777…. Subtract:90a=25, so a=5/18. The second decimal equals 1/3. Let b=0.151515…; 100b−b=15, so b=15/99=5/33. The equation becomes (5/18)x=1/3+5/33=11/33+5/33=16/33. Multiply by 18/5: x=288/165=96/55.",
+      "16/33 is the right-hand sum, before dividing by 5/18.",
+      "48/55 is half the correct result and fails substitution into the equation."
     ],
     "reviewed": false,
     "source": {
@@ -675,22 +675,22 @@
     "id": "ssc:cgl-t1-m10-q22",
     "chapterId": "quant-number-system",
     "topicId": "factors",
-    "objective": "Calculate product of distinct positive divisors by pairing complementary factors",
+    "objective": "Calculate the product of remaining positive divisors by removing two complementary factor pairs",
     "difficulty": "difficult",
-    "text": "What is the product of all positive divisors of 18?",
+    "text": "What is the product of all positive divisors of 72 except the four divisors 1, 8, 9 and 72? Express the answer as a power of 72.",
     "options": [
-      "54",
-      "324",
-      "104976",
-      "5832"
+      "72⁶",
+      "72²",
+      "72⁵",
+      "72⁴"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. Their sum is 39, and 54 is neither the product nor the sum.\n\nB. Incorrect. 18²=324 accounts for only two complementary pairs.\n\nC. Incorrect. 18⁴=104976 would require four pairs, but there are three.\n\nD. Correct. The divisors are 1, 2, 3, 6, 9 and 18. Pair complementary factors: 1×18=18, 2×9=18, and 3×6=18. Product=18³=5832.",
+    "rationale": "A. Incorrect. 72⁶ is the product of all 12 divisors before removing the specified four.\n\nB. Incorrect. This divides by four powers of 72, treating each deleted factor as though equal to 72.\n\nC. Incorrect. 72⁵ removes only one complementary pair although both pairs must be removed.\n\nD. Correct. Prime-factor form is 72=2³×3². Number of divisors=(3+1)(2+1)=12. Each complementary pair multiplies to 72, with six pairs in total because 72 is not a square. The product of all divisors is 72⁶. Removing the pairs 1×72 and 8×9 divides the product by 72², leaving 72⁴.",
     "optionRationales": [
-      "Their sum is 39, and 54 is neither the product nor the sum.",
-      "18²=324 accounts for only two complementary pairs.",
-      "18⁴=104976 would require four pairs, but there are three.",
-      "The divisors are 1, 2, 3, 6, 9 and 18. Pair complementary factors: 1×18=18, 2×9=18, and 3×6=18. Product=18³=5832."
+      "72⁶ is the product of all 12 divisors before removing the specified four.",
+      "This divides by four powers of 72, treating each deleted factor as though equal to 72.",
+      "72⁵ removes only one complementary pair although both pairs must be removed.",
+      "Prime-factor form is 72=2³×3². Number of divisors=(3+1)(2+1)=12. Each complementary pair multiplies to 72, with six pairs in total because 72 is not a square. The product of all divisors is 72⁶. Removing the pairs 1×72 and 8×9 divides the product by 72², leaving 72⁴."
     ],
     "reviewed": false,
     "source": {
@@ -706,23 +706,23 @@
   {
     "id": "ssc:cgl-t1-m10-q23",
     "chapterId": "quant-geometry",
-    "topicId": "triangle-properties",
-    "objective": "Infer the area of a triangle with all three medians through subdivision into six equal-area triangles",
+    "topicId": "circle-tangents",
+    "objective": "Calculate the area of a quadrilateral formed by two tangents and two radii using the tangent angle bisector",
     "difficulty": "difficult",
-    "text": "In triangle ABC, all three medians meet at G. One of the six small triangles formed by the medians has area 13 cm². What is the area of the triangle with vertices A, B and G?",
+    "text": "Two tangents PA and PB to a circle with centre O and radius 6 cm meet at external point P with angle APB=60°. Find the area of quadrilateral PAOB in terms of √3.",
     "options": [
-      "26 cm²",
-      "13 cm²",
-      "78 cm²",
-      "39 cm²"
+      "36√3 cm²",
+      "72√3 cm²",
+      "36 cm²",
+      "18√3 cm²"
     ],
     "answer": 0,
-    "rationale": "A. Correct. The three medians split a triangle into six equal-area triangles. The midpoint of AB divides triangle ABG into two of these smaller triangles (equal bases and common altitude). Thus area ABG=2×13=26 cm².\n\nB. Incorrect. ABG comprises two small triangles, not one.\n\nC. Incorrect. 78 cm² is the entire triangle ABC: six times 13.\n\nD. Incorrect. Three small triangles would represent half the original triangle, not ABG.",
+    "rationale": "A. Correct. Radii OA and OB are perpendicular to the tangents. The right triangles OAP and OBP are congruent (same hypotenuse OP and equal radii), so OP bisects the 60° angle at P. In triangle OAP, angle APO=30°, opposite leg OA=6 and adjacent leg PA. Tan30°=1/√3=6/PA, hence PA=6√3. Each right-triangle area=½×6×6√3=18√3. Their union PAOB has area 2×18√3=36√3 cm².\n\nB. Incorrect. 72√3 doubles the quadrilateral's correct area, counting all four legs as independent bases.\n\nC. Incorrect. 36 omits the factor √3 in the tangent length.\n\nD. Incorrect. 18√3 is the area of one of the two congruent right triangles, not the whole quadrilateral.",
     "optionRationales": [
-      "The three medians split a triangle into six equal-area triangles. The midpoint of AB divides triangle ABG into two of these smaller triangles (equal bases and common altitude). Thus area ABG=2×13=26 cm².",
-      "ABG comprises two small triangles, not one.",
-      "78 cm² is the entire triangle ABC: six times 13.",
-      "Three small triangles would represent half the original triangle, not ABG."
+      "Radii OA and OB are perpendicular to the tangents. The right triangles OAP and OBP are congruent (same hypotenuse OP and equal radii), so OP bisects the 60° angle at P. In triangle OAP, angle APO=30°, opposite leg OA=6 and adjacent leg PA. Tan30°=1/√3=6/PA, hence PA=6√3. Each right-triangle area=½×6×6√3=18√3. Their union PAOB has area 2×18√3=36√3 cm².",
+      "72√3 doubles the quadrilateral's correct area, counting all four legs as independent bases.",
+      "36 omits the factor √3 in the tangent length.",
+      "18√3 is the area of one of the two congruent right triangles, not the whole quadrilateral."
     ],
     "reviewed": false,
     "source": {
