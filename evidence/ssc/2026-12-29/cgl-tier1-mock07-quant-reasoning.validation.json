@@ -20,9 +20,9 @@
   },
   "mockId": "cgl-2026-tier1-mock-07",
   "source": "SSC CGL 2026 notice §13.10 pp30–31; 4×25/15m, +2/−0.5, 60 min. Original, not PYQ.",
-  "crossDraftCoordination": "CHSL M02 author consulted before final writing; changed Q02/Q09/Q12/Q22 and R02/R21/R24 to avoid objective overlaps. Final exact cross-draft review pending.",
+  "crossDraftCoordination": "CHSL M02 author consulted before final writing; changed Q02/Q09/Q12/Q22 and R02/R21/R24 to avoid objective overlaps. Final exact cross-draft review pending. R05 replaced after exact CHSL M02 review to remove nearby diagonal-bearing objective; answer position unchanged. Final reviewer to read exact modified r05.",
   "sourceDigests": {
     "evidence/ssc/2026-12-29/cgl-tier1-mock07-quant.json": "9e97bcb961d642fe6d11bb26e4f031a223867815e2da4ff9c5ed6ced03a57633",
-    "evidence/ssc/2026-12-29/cgl-tier1-mock07-reasoning.json": "7ed3d410da1157716c5585532f66f5d4fbc77ab34a97a1c5d89f4258e70af494"
+    "evidence/ssc/2026-12-29/cgl-tier1-mock07-reasoning.json": "2de6c6bf02d738f90daa291eb5273786c3f2b17eef503348c0985d40ca6afd6d"
   }
 }

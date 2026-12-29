@@ -131,23 +131,23 @@
     "id": "ssc:cgl-t1-m07-r05",
     "chapterId": "reasoning-logical",
     "topicId": "spatial-orientation",
-    "objective": "Infer relative bearing between two positions on perpendicular directions from the same origin",
+    "objective": "Infer shadow direction relative to facing direction from the horizontal bearing of the light source",
     "difficulty": "easy",
-    "text": "On a map with north at the top, P is directly north of the starting point and Q is directly east. In which general direction is Q from P?",
+    "text": "A person faces south on level ground. A lamp positioned above the ground to the east casts the person's shadow onto the ground. In which horizontal direction relative to the person does the shadow extend?",
     "options": [
-      "North-west",
-      "North-east",
-      "South-east",
-      "South-west"
+      "To the left",
+      "Straight ahead",
+      "To the right",
+      "Straight behind"
     ],
     "answer": 2,
     "optionRationales": [
-      "North-west is above and left.",
-      "North-east would be above and right of P; Q is below P.",
-      "Travel from P down toward the starting horizontal level and right toward Q. Down means south and right means east, so Q is south-east of P.",
-      "South-west is down and left, but Q is east."
+      "Facing south, the left-hand direction is east, toward the light rather than away.",
+      "Straight ahead is south, but the shadow extends west.",
+      "Light travels from east to west before striking the person, so the shadow extends west. The person is facing south; west is to their right.",
+      "Straight behind is north, which is not away from the eastern light."
     ],
-    "rationale": "A. Incorrect. North-west is above and left.\n\nB. Incorrect. North-east would be above and right of P; Q is below P.\n\nC. Correct. Travel from P down toward the starting horizontal level and right toward Q. Down means south and right means east, so Q is south-east of P.\n\nD. Incorrect. South-west is down and left, but Q is east.",
+    "rationale": "A. Incorrect. Facing south, the left-hand direction is east, toward the light rather than away.\n\nB. Incorrect. Straight ahead is south, but the shadow extends west.\n\nC. Correct. Light travels from east to west before striking the person, so the shadow extends west. The person is facing south; west is to their right.\n\nD. Incorrect. Straight behind is north, which is not away from the eastern light.",
     "reviewed": false,
     "source": {
       "kind": "original",
