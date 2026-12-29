@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m02-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "semantic-analogy",
+    "objective": "Identify an adult animal to its young relationship",
+    "difficulty": "easy",
+    "text": "Cow : calf :: goat : ?",
+    "options": [
+      "Cub",
+      "Foal",
+      "Lamb",
+      "Kid"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "A cub is the young of animals such as lions or bears, not a goat.",
+      "A foal is a young horse.",
+      "A lamb is a young sheep.",
+      "A calf is a young cow; a kid is a young goat. The relationship is adult animal to its young."
+    ],
+    "rationale": "A. Incorrect. A cub is the young of animals such as lions or bears, not a goat.\n\nB. Incorrect. A foal is a young horse.\n\nC. Incorrect. A lamb is a young sheep.\n\nD. Correct. A calf is a young cow; a kid is a young goat. The relationship is adult animal to its young.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "letter-series",
+    "objective": "Identify a group of three consecutive letters in ascending alphabetical order",
+    "difficulty": "easy",
+    "text": "Which group consists of three consecutive English alphabet letters in ascending order?",
+    "options": [
+      "KLM",
+      "KMO",
+      "MLK",
+      "LNO"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "K, L and M follow each other immediately in the alphabet, in ascending order.",
+      "M skips L and O skips N.",
+      "These are consecutive but in descending order.",
+      "N skips M."
+    ],
+    "rationale": "A. Correct. K, L and M follow each other immediately in the alphabet, in ascending order.\n\nB. Incorrect. M skips L and O skips N.\n\nC. Incorrect. These are consecutive but in descending order.\n\nD. Incorrect. N skips M.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Continue an affine number pattern by multiplying the previous term by two and adding one",
+    "difficulty": "easy",
+    "text": "Find the next term: 2, 5, 11, 23, ?",
+    "options": [
+      "46",
+      "47",
+      "35",
+      "48"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This doubles 23 but omits adding one.",
+      "Each term is twice the previous term plus one: 2×2+1=5, 5×2+1=11, 11×2+1=23. Next is 23×2+1=47.",
+      "This adds the last increase 12 instead of continuing the given rule.",
+      "This doubles 23 and adds two rather than one."
+    ],
+    "rationale": "A. Incorrect. This doubles 23 but omits adding one.\n\nB. Correct. Each term is twice the previous term plus one: 2×2+1=5, 5×2+1=11, 11×2+1=23. Next is 23×2+1=47.\n\nC. Incorrect. This adds the last increase 12 instead of continuing the given rule.\n\nD. Incorrect. This doubles 23 and adds two rather than one.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "visual-discrimination",
+    "objective": "Count occurrences of an exact adjacent two-symbol motif",
+    "difficulty": "easy",
+    "text": "Read ABABBAA from left to right. How many times does the adjacent pair AB occur?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This misses one of the two occurrences.",
+      "AB occurs at positions 1–2 and 3–4. Position 4–5 is BB; 5–6 is BA; 6–7 is AA. There are two AB pairs.",
+      "This counts an extra pair, such as BA, that is not AB.",
+      "There are not four separate occurrences of an A immediately followed by B."
+    ],
+    "rationale": "A. Incorrect. This misses one of the two occurrences.\n\nB. Correct. AB occurs at positions 1–2 and 3–4. Position 4–5 is BB; 5–6 is BA; 6–7 is AA. There are two AB pairs.\n\nC. Incorrect. This counts an extra pair, such as BA, that is not AB.\n\nD. Incorrect. There are not four separate occurrences of an A immediately followed by B.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "spatial-orientation",
+    "objective": "Identify a diagonal compass direction on an ordinary north-up grid",
+    "difficulty": "easy",
+    "text": "A is one square north and one square west of B on a map with north at the top. In which direction is A from B?",
+    "options": [
+      "North-east",
+      "South-west",
+      "North-west",
+      "West"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This would require moving north and east, not west.",
+      "This would require moving south, not north.",
+      "North is above B and west is to the left. Together these displacements place A in the north-west diagonal position.",
+      "This ignores the northward part of the movement."
+    ],
+    "rationale": "A. Incorrect. This would require moving north and east, not west.\n\nB. Incorrect. This would require moving south, not north.\n\nC. Correct. North is above B and west is to the left. Together these displacements place A in the north-west diagonal position.\n\nD. Incorrect. This ignores the northward part of the movement.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "blood-relations",
+    "objective": "Identify the male child of a person's sibling as that person's nephew",
+    "difficulty": "easy",
+    "text": "Mehul's sister has a son named Arjun. How is Arjun related to Mehul?",
+    "options": [
+      "Nephew",
+      "Cousin",
+      "Uncle",
+      "Brother"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Arjun is the son of Mehul's sibling. A brother's or sister's son is one's nephew.",
+      "A cousin is usually the child of one's aunt or uncle.",
+      "An uncle is a parent's brother, not a sibling's child.",
+      "A brother belongs to the same sibling generation as Mehul."
+    ],
+    "rationale": "A. Correct. Arjun is the son of Mehul's sibling. A brother's or sister's son is one's nephew.\n\nB. Incorrect. A cousin is usually the child of one's aunt or uncle.\n\nC. Incorrect. An uncle is a parent's brother, not a sibling's child.\n\nD. Incorrect. A brother belongs to the same sibling generation as Mehul.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "objective": "Select the middle word in a lexicographically ordered set by the first differing letter",
+    "difficulty": "easy",
+    "text": "Arrange these words in dictionary order: bead, beam, bear, belt. Which is third?",
+    "options": [
+      "beam",
+      "belt",
+      "bear",
+      "bead"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This is second.",
+      "This follows the bea words and is fourth.",
+      "Compare the letters from left to right. bead, beam and bear start with bea, so d<m<r. belt has bel, which follows bea. Order: bead, beam, bear, belt. Third is bear.",
+      "This is first."
+    ],
+    "rationale": "A. Incorrect. This is second.\n\nB. Incorrect. This follows the bea words and is fourth.\n\nC. Correct. Compare the letters from left to right. bead, beam and bear start with bea, so d<m<r. belt has bel, which follows bea. Order: bead, beam, bear, belt. Third is bear.\n\nD. Incorrect. This is first.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "clock-reasoning",
+    "objective": "Convert a 24-hour afternoon time to its equivalent 12-hour notation",
+    "difficulty": "easy",
+    "text": "A digital clock reads 16:25 in 24-hour notation. What is the equivalent 12-hour time?",
+    "options": [
+      "4:25 p.m.",
+      "4:25 a.m.",
+      "6:25 p.m.",
+      "12:25 p.m."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "For hours 13 to 23, subtract 12 from the hour and retain minutes. 16−12=4, so the time is 4:25 p.m.",
+      "This gives the wrong half of the day.",
+      "16−12 equals 4, not 6.",
+      "This incorrectly replaces the hour with 12."
+    ],
+    "rationale": "A. Correct. For hours 13 to 23, subtract 12 from the hour and retain minutes. 16−12=4, so the time is 4:25 p.m.\n\nB. Incorrect. This gives the wrong half of the day.\n\nC. Incorrect. 16−12 equals 4, not 6.\n\nD. Incorrect. This incorrectly replaces the hour with 12.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-classification",
+    "objective": "Recognise the number of reflection symmetry lines of a specified non-square rectangle",
+    "difficulty": "easy",
+    "text": "A rectangle is 8 cm long and 5 cm wide. How many lines of reflection symmetry does it have?",
+    "options": [
+      "0",
+      "1",
+      "4",
+      "2"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The two midlines do reflect the shape onto itself.",
+      "This omits one of the two midlines.",
+      "Four applies to a square, whose diagonals are also symmetry lines.",
+      "A non-square rectangle has symmetry across horizontal and vertical midlines. Its diagonals are not symmetry lines because the sides have unequal lengths."
+    ],
+    "rationale": "A. Incorrect. The two midlines do reflect the shape onto itself.\n\nB. Incorrect. This omits one of the two midlines.\n\nC. Incorrect. Four applies to a square, whose diagonals are also symmetry lines.\n\nD. Correct. A non-square rectangle has symmetry across horizontal and vertical midlines. Its diagonals are not symmetry lines because the sides have unequal lengths.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-completion",
+    "objective": "Determine the position of a label after a clockwise quarter-turn of a square grid",
+    "difficulty": "easy",
+    "text": "A 2×2 square grid has top row A B and bottom row C D. Rotate the whole grid 90° clockwise on the page. Which letter is now at the top right?",
+    "options": [
+      "B",
+      "C",
+      "D",
+      "A"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "B moves from top-right to bottom-right.",
+      "C moves to top-left.",
+      "D moves to bottom-left.",
+      "A clockwise quarter-turn moves the top-left cell to top-right, top-right to bottom-right, bottom-right to bottom-left and bottom-left to top-left. Rotated top row C A, bottom row D B."
+    ],
+    "rationale": "A. Incorrect. B moves from top-right to bottom-right.\n\nB. Incorrect. C moves to top-left.\n\nC. Incorrect. D moves to bottom-left.\n\nD. Correct. A clockwise quarter-turn moves the top-left cell to top-right, top-right to bottom-right, bottom-right to bottom-left and bottom-left to top-left. Rotated top row C A, bottom row D B.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Track a repeated daily duty roster when specified closed dates pause the roster",
+    "difficulty": "medium",
+    "text": "A, B, C and D take turns on duty one per working day in that order, beginning with A on calendar day 1. On calendar days 10 and 21 the office is closed, so nobody works and the rotation does not advance. All other days are working days. Who works on calendar day 39?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "By day39, exactly two calendar days were closed. Therefore day39 is duty day 39−2=37. The four-person cycle has completed 36 duty days, so the 37th starts a new cycle with A.",
+      "B is the second position in the cycle; duty day37 is first.",
+      "This is the result if the closed days are incorrectly counted as duty days, because 39 leaves remainder3.",
+      "D works on multiples of four duty days, but 37 is not a multiple of four."
+    ],
+    "rationale": "A. Correct. By day39, exactly two calendar days were closed. Therefore day39 is duty day 39−2=37. The four-person cycle has completed 36 duty days, so the 37th starts a new cycle with A.\n\nB. Incorrect. B is the second position in the cycle; duty day37 is first.\n\nC. Incorrect. This is the result if the closed days are incorrectly counted as duty days, because 39 leaves remainder3.\n\nD. Incorrect. D works on multiples of four duty days, but 37 is not a multiple of four.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "objective": "Identify a word that cannot be built using the available letter multiplicities",
+    "difficulty": "medium",
+    "text": "Letters from the word BALLOON may each be used at most as often as they occur in BALLOON. Which word cannot be formed?",
+    "options": [
+      "BANANA",
+      "LOAN",
+      "BALL",
+      "BOON"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "BALLOON has one A, one N, two L, two O and one B. BANANA needs three A letters and two N letters, which exceed the available counts.",
+      "This needs L,O,A,N once each, all available.",
+      "B,A and two L letters are available.",
+      "B, two O letters and N are available."
+    ],
+    "rationale": "A. Correct. BALLOON has one A, one N, two L, two O and one B. BANANA needs three A letters and two N letters, which exceed the available counts.\n\nB. Incorrect. This needs L,O,A,N once each, all available.\n\nC. Incorrect. B,A and two L letters are available.\n\nD. Incorrect. B, two O letters and N are available.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Apply competition ranking when tied positions consume rank slots",
+    "difficulty": "medium",
+    "text": "In a competition, higher scores rank first. Tied contestants receive the same rank, and subsequent ranks skip the positions occupied by the tie. Scores are 95,90,90,84,80. What is the rank of the contestant scoring 84?",
+    "options": [
+      "3rd",
+      "2nd",
+      "5th",
+      "4th"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This uses dense ranking, not the stated rule that rank slots are skipped.",
+      "Both 90 scorers are ahead of 84.",
+      "There are three people above 84, so 84 is fourth, not fifth.",
+      "The 95 scorer is first. The two 90 scorers share second place and occupy slots 2 and 3. The next contestant, 84, is fourth."
+    ],
+    "rationale": "A. Incorrect. This uses dense ranking, not the stated rule that rank slots are skipped.\n\nB. Incorrect. Both 90 scorers are ahead of 84.\n\nC. Incorrect. There are three people above 84, so 84 is fourth, not fifth.\n\nD. Correct. The 95 scorer is first. The two 90 scorers share second place and occupy slots 2 and 3. The next contestant, 84, is fourth.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "paper-folding",
+    "objective": "Track reflection multiplicity of a punch after two perpendicular centre folds",
+    "difficulty": "medium",
+    "text": "Fold a square paper exactly in half along its vertical midline, then fold the resulting rectangle exactly in half along its horizontal midline. Punch one hole through all layers at a point not on either fold. Unfold the paper completely. How many holes are present?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "8"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This accounts for only one fold.",
+      "The first fold produces two layers. The perpendicular second fold doubles that to four layers. A punch away from both folds passes through four distinct layer positions, so four holes appear.",
+      "Both complete half-folds double the layers; three is not possible here.",
+      "This would require three complete doubling folds, not two."
+    ],
+    "rationale": "A. Incorrect. This accounts for only one fold.\n\nB. Correct. The first fold produces two layers. The perpendicular second fold doubles that to four layers. A punch away from both folds passes through four distinct layer positions, so four holes appear.\n\nC. Incorrect. Both complete half-folds double the layers; three is not possible here.\n\nD. Incorrect. This would require three complete doubling folds, not two.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Recover two alphabet positions using their sum and specified difference",
+    "difficulty": "medium",
+    "text": "In a code, letters correspond to their usual positions A=1 to Z=26. A coded pair has position sum 30, and its second letter is four positions after its first. Which pair is it?",
+    "options": [
+      "MQ",
+      "NP",
+      "LR",
+      "MT"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Let first position be n; second=n+4. Then n+n+4=30, so 2n=26 and n=13. Second=17. Position 13 is M and 17 is Q.",
+      "N=14 and P=16 have sum 30 but difference only 2.",
+      "L=12 and R=18 have sum 30 but difference 6.",
+      "M=13 and T=20 give sum33 and difference7."
+    ],
+    "rationale": "A. Correct. Let first position be n; second=n+4. Then n+n+4=30, so 2n=26 and n=13. Second=17. Position 13 is M and 17 is Q.\n\nB. Incorrect. N=14 and P=16 have sum 30 but difference only 2.\n\nC. Incorrect. L=12 and R=18 have sum 30 but difference 6.\n\nD. Incorrect. M=13 and T=20 give sum33 and difference7.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "syllogism",
+    "objective": "Recognise that overlap through a common category does not guarantee direct overlap",
+    "difficulty": "medium",
+    "text": "Some chess players are swimmers. Some swimmers are musicians. Which statement is possible without contradicting these two facts?",
+    "options": [
+      "No swimmer is a chess player.",
+      "No musician is a swimmer.",
+      "There are no swimmers.",
+      "No chess player is a musician."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This contradicts the first statement that some chess players are swimmers.",
+      "This contradicts the second statement.",
+      "Both statements assert that at least one swimmer exists.",
+      "The two overlapping groups of swimmers may be different people: one swimmer plays chess, another plays music. No direct chess–musician overlap is required, so this is possible."
+    ],
+    "rationale": "A. Incorrect. This contradicts the first statement that some chess players are swimmers.\n\nB. Incorrect. This contradicts the second statement.\n\nC. Incorrect. Both statements assert that at least one swimmer exists.\n\nD. Correct. The two overlapping groups of swimmers may be different people: one swimmer plays chess, another plays music. No direct chess–musician overlap is required, so this is possible.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-analogy",
+    "objective": "Calculate a difference between two coded products using the number times its successor rule",
+    "difficulty": "medium",
+    "text": "A numeric code maps each positive integer n to n multiplied by its immediate successor: 2→6, 4→20, 6→42. What is the code for 7 minus the code for 4?",
+    "options": [
+      "3",
+      "56",
+      "36",
+      "42"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This subtracts the original numbers, 7−4, without encoding them.",
+      "This is only the code for 7, before subtracting code(4).",
+      "Code(7)=7×8=56. Code(4)=4×5=20. Required difference=56−20=36.",
+      "This is the code for 6, not the requested difference."
+    ],
+    "rationale": "A. Incorrect. This subtracts the original numbers, 7−4, without encoding them.\n\nB. Incorrect. This is only the code for 7, before subtracting code(4).\n\nC. Correct. Code(7)=7×8=56. Code(4)=4×5=20. Required difference=56−20=36.\n\nD. Incorrect. This is the code for 6, not the requested difference.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "decision-making",
+    "objective": "Compare weighted evaluation scores with two explicitly weighted criteria",
+    "difficulty": "medium",
+    "text": "A contest awards a final score of twice the design score plus the speed score. A scores design 8, speed 4; B scores 6,8; C scores 7,9; D scores 9,2. Which contestant has the greatest final score?",
+    "options": [
+      "A",
+      "C",
+      "B",
+      "D"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "A has final score 20, less than 23.",
+      "Compute 2×design+speed: A=16+4=20, B=12+8=20, C=14+9=23, D=18+2=20. The unique greatest total is C's 23.",
+      "B has final score 20, less than 23.",
+      "D has the highest design score alone, but its final score is 20."
+    ],
+    "rationale": "A. Incorrect. A has final score 20, less than 23.\n\nB. Correct. Compute 2×design+speed: A=16+4=20, B=12+8=20, C=14+9=23, D=18+2=20. The unique greatest total is C's 23.\n\nC. Incorrect. B has final score 20, less than 23.\n\nD. Incorrect. D has the highest design score alone, but its final score is 20.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Count shared internal unit edges across horizontal and vertical partitions of a full grid",
+    "difficulty": "medium",
+    "text": "A 3-row by 4-column rectangular grid is completely filled with unit squares. How many internal unit edges are shared by two squares? Count each shared edge once.",
+    "options": [
+      "12",
+      "14",
+      "34",
+      "17"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This is the total number of cells, not shared edges.",
+      "This is the outer perimeter 2×(3+4), not internal edges.",
+      "This counts each shared edge twice.",
+      "Horizontal neighbours within three rows: each row has 4−1=3 shared edges, total 3×3=9. Vertical neighbours: each column has 3−1=2 shared edges, total 4×2=8. Add 9+8=17."
+    ],
+    "rationale": "A. Incorrect. This is the total number of cells, not shared edges.\n\nB. Incorrect. This is the outer perimeter 2×(3+4), not internal edges.\n\nC. Incorrect. This counts each shared edge twice.\n\nD. Correct. Horizontal neighbours within three rows: each row has 4−1=3 shared edges, total 3×3=9. Vertical neighbours: each column has 3−1=2 shared edges, total 4×2=8. Add 9+8=17.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-classification",
+    "objective": "Count occurrences of a digit across numbered pages including a repeated digit in one label",
+    "difficulty": "medium",
+    "text": "Page numbers 1 to 35 are printed without leading zeros. How many times does the digit 2 appear in those labels?",
+    "options": [
+      "13",
+      "10",
+      "14",
+      "4"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This counts page 22 only once instead of counting both digits.",
+      "This counts only tens-place occurrences.",
+      "In the tens place, 20–29 contribute 10 occurrences. In the units place, 2,12,22,32 contribute four. Page 22 correctly counts twice. Total=10+4=14.",
+      "This counts only units-place occurrences."
+    ],
+    "rationale": "A. Incorrect. This counts page 22 only once instead of counting both digits.\n\nB. Incorrect. This counts only tens-place occurrences.\n\nC. Correct. In the tens place, 20–29 contribute 10 occurrences. In the units place, 2,12,22,32 contribute four. Page 22 correctly counts twice. Total=10+4=14.\n\nD. Incorrect. This counts only units-place occurrences.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-r21",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Count task execution orders under a shared prerequisite and a separate dependency",
+    "difficulty": "difficult",
+    "text": "Five tasks A, B, C, D, E must each be completed once. A must precede both B and C, B must precede D, and E must be last. How many valid orders are possible?",
+    "options": [
+      "2",
+      "6",
+      "3",
+      "12"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This omits one of the three permissible orders of B,C,D.",
+      "All 3! orders would include those with D preceding B.",
+      "E is fixed last. In the first four slots, A must precede B and C, and D follows B, so A must be first. Arrange B,C,D with B before D: B C D; B D C; C B D. There are three orders.",
+      "This incorrectly assumes A is not fixed first."
+    ],
+    "rationale": "A. Incorrect. This omits one of the three permissible orders of B,C,D.\n\nB. Incorrect. All 3! orders would include those with D preceding B.\n\nC. Correct. E is fixed last. In the first four slots, A must precede B and C, and D follows B, so A must be first. Arrange B,C,D with B before D: B C D; B D C; C B D. There are three orders.\n\nD. Incorrect. This incorrectly assumes A is not fixed first.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-r22",
+    "chapterId": "reasoning-logical",
+    "topicId": "statement-inference",
+    "objective": "Solve consistent truth-teller and liar identities from mutually dependent statements",
+    "difficulty": "difficult",
+    "text": "Three people A, B and C each always tell the truth or always lie. A says 'B always lies.' B says 'C always lies.' C says 'A and B both always lie.' Who always tells the truth?",
+    "options": [
+      "A only",
+      "B only",
+      "C only",
+      "A and B"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "If A alone were truthful, B and C would lie; B's statement that C lies would then be true, a contradiction.",
+      "A's statement means that A is truthful exactly when B lies. Therefore A and B cannot both lie, making C's statement false; C lies. B's statement that C lies is then true. A's statement about B is false. Only B is truthful.",
+      "If C alone were truthful, A and B would lie; A's statement that B lies would be true, contradicting A's status.",
+      "A cannot tell the truth if B tells the truth, because A says B always lies."
+    ],
+    "rationale": "A. Incorrect. If A alone were truthful, B and C would lie; B's statement that C lies would then be true, a contradiction.\n\nB. Correct. A's statement means that A is truthful exactly when B lies. Therefore A and B cannot both lie, making C's statement false; C lies. B's statement that C lies is then true. A's statement about B is false. Only B is truthful.\n\nC. Incorrect. If C alone were truthful, A and B would lie; A's statement that B lies would be true, contradicting A's status.\n\nD. Incorrect. A cannot tell the truth if B tells the truth, because A says B always lies.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-r23",
+    "chapterId": "reasoning-logical",
+    "topicId": "clock-reasoning",
+    "objective": "Find the exact first coincidence of analogue clock hands after a stated hour",
+    "difficulty": "difficult",
+    "text": "At how many minutes after 2:00 do the hour and minute hands of a standard clock next coincide? Assume the hands move continuously at constant speeds.",
+    "options": [
+      "120/11 minutes",
+      "10 minutes",
+      "12 minutes",
+      "60/11 minutes"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "At 2:00 the hour hand is 2×30=60° ahead. Minute hand speed=6° per minute; hour hand speed=0.5° per minute. Relative closing speed=6−0.5=5.5=11/2° per minute. Time=60÷(11/2)=120/11 minutes.",
+      "This assumes the hour hand stays at 60° instead of moving.",
+      "Relative motion covers 12×5.5=66°, exceeding the starting gap.",
+      "This divides the gap by 11 rather than by 11/2."
+    ],
+    "rationale": "A. Correct. At 2:00 the hour hand is 2×30=60° ahead. Minute hand speed=6° per minute; hour hand speed=0.5° per minute. Relative closing speed=6−0.5=5.5=11/2° per minute. Time=60÷(11/2)=120/11 minutes.\n\nB. Incorrect. This assumes the hour hand stays at 60° instead of moving.\n\nC. Incorrect. Relative motion covers 12×5.5=66°, exceeding the starting gap.\n\nD. Incorrect. This divides the gap by 11 rather than by 11/2.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-r24",
+    "chapterId": "reasoning-logical",
+    "topicId": "data-sufficiency",
+    "objective": "Recognise independently sufficient conditions for deciding an integer's parity",
+    "difficulty": "difficult",
+    "text": "Is the positive integer n even? Statement I: n+7 is odd. Statement II: n² is even. Which statement or statements are sufficient to decide?",
+    "options": [
+      "Statement I alone, but not II",
+      "Either statement alone",
+      "Statement II alone, but not I",
+      "Both together needed; neither alone sufficient"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "II also determines parity because squaring preserves parity.",
+      "I: 7 is odd; an odd result after adding an odd number requires n to be even. II: the square of an odd integer is odd, so an even square implies n is even. Each statement independently decides the answer.",
+      "I also implies n is even by the odd-plus-even rule.",
+      "Each independently implies even, so combining them is unnecessary."
+    ],
+    "rationale": "A. Incorrect. II also determines parity because squaring preserves parity.\n\nB. Correct. I: 7 is odd; an odd result after adding an odd number requires n to be even. II: the square of an odd integer is odd, so an even square implies n is even. Each statement independently decides the answer.\n\nC. Incorrect. I also implies n is even by the odd-plus-even rule.\n\nD. Incorrect. Each independently implies even, so combining them is unnecessary.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  },
+  {
+    "id": "ssc:chsl-t1-m02-r25",
+    "chapterId": "reasoning-logical",
+    "topicId": "decision-making",
+    "objective": "Maximise total benefit under a fixed budget, item-count limit and prerequisite",
+    "difficulty": "difficult",
+    "text": "A team may select at most two projects with a combined cost no more than 9 units. A costs 4 and gives benefit 6, B costs 5 and gives benefit 8, C costs 3 and gives benefit 5, D costs 6 and gives benefit 11. Project D can be selected only if C is also selected. Which pair gives the maximum permitted benefit?",
+    "options": [
+      "A and B",
+      "B and C",
+      "C and D",
+      "A and D"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This is feasible, but benefit14 is lower than16.",
+      "This is feasible, but benefit13 is lower than16.",
+      "C+D costs 3+6=9 and benefits 5+11=16, satisfying D's prerequisite. A+B costs9 and benefits14; A+C costs7 and benefits11; B+C costs8 and benefits13. A+D and B+D violate budget and prerequisite. No single allowed project exceeds16. Thus C+D is best.",
+      "Cost4+6=10 exceeds budget and C is missing, so the pair is not permitted."
+    ],
+    "rationale": "A. Incorrect. This is feasible, but benefit14 is lower than16.\n\nB. Incorrect. This is feasible, but benefit13 is lower than16.\n\nC. Correct. C+D costs 3+6=9 and benefits 5+11=16, satisfying D's prerequisite. A+B costs9 and benefits14; A+C costs7 and benefits11; B+C costs8 and benefits13. A+D and B+D violate budget and prerequisite. No single allowed project exceeds16. Thus C+D is best.\n\nD. Incorrect. Cost4+6=10 exceeds budget and C is missing, so the pair is not permitted.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-02"
+  }
+]

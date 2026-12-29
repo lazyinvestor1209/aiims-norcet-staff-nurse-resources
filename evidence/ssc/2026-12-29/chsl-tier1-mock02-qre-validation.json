@@ -1,0 +1,82 @@
+{
+  "status": "candidate; pending independent peer review",
+  "base": "0ed33c94331b692f80b06a01842dc01d64040973",
+  "activeSourceRowsCompared": 940,
+  "activeSourceBlobs": 48,
+  "heldArtifactCompared": "CGL M07 English 25 f9d2229b",
+  "crossCandidatePending": "CGL M07 Quant/Reasoning/GA and CHSL M02 GA candidate full-paper duplicate/answer-clue check pending final artifacts",
+  "profile": "chsl-2026-tier1",
+  "mock": "chsl-2026-tier1-mock-02",
+  "officialSyllabus": {
+    "quant": "§13.10.3 pp21–22",
+    "reasoning": "§13.10.2 p21",
+    "english": "§13.10.1 p21",
+    "notice": "https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf"
+  },
+  "authorChecks": [
+    "75 original question IDs and distinct learning objectives",
+    "Independent correct choice calculation by author; all option-specific rationales written in plain English",
+    "10 easy/10 medium/5 difficult per section, 4 distinct options and 4 mapped rationales",
+    "Irregular shuffled keys with no run of 3 identical positions or repeated obvious cycle",
+    "Zero exact normalized ID/stem/objective collisions against 940 active + M07 English25 and intra75",
+    "Manual same-topic objective comparison and concurrent author topic coordination; full independent cross-candidate semantic audit pending",
+    "No active catalog/website production changes"
+  ],
+  "requiredAdditiveTopics": [
+    {
+      "chapterId": "quant-mensuration",
+      "id": "circle-areas",
+      "name": "Circle Areas"
+    }
+  ],
+  "sections": [
+    {
+      "path": "evidence/ssc/2026-12-29/chsl-tier1-mock02-quant.json",
+      "questions": 25,
+      "difficulty": {
+        "easy": 10,
+        "medium": 10,
+        "difficult": 5
+      },
+      "keys": "CCBCBACBBABDDACDDBDACDACA",
+      "answerCounts": {
+        "C": 7,
+        "B": 6,
+        "A": 6,
+        "D": 6
+      }
+    },
+    {
+      "path": "evidence/ssc/2026-12-29/chsl-tier1-mock02-reasoning.json",
+      "questions": 25,
+      "difficulty": {
+        "easy": 10,
+        "medium": 10,
+        "difficult": 5
+      },
+      "keys": "DABBCACADDAADBADCBDCCBABC",
+      "answerCounts": {
+        "D": 6,
+        "A": 7,
+        "B": 6,
+        "C": 6
+      }
+    },
+    {
+      "path": "evidence/ssc/2026-12-29/chsl-tier1-mock02-english.json",
+      "questions": 25,
+      "difficulty": {
+        "easy": 10,
+        "medium": 10,
+        "difficult": 5
+      },
+      "keys": "CABBDDCAACBBCCADCADBADDBB",
+      "answerCounts": {
+        "C": 6,
+        "A": 6,
+        "B": 7,
+        "D": 6
+      }
+    }
+  ]
+}
