@@ -26,5 +26,6 @@
   "missingChapterTopic": [],
   "uniqueOptions": true,
   "reviewedFalse": true,
-  "semantic": "Author compared all 165 English objectives and stems. Replaced obdurate with recondite after identifying close semantic overlap with M03 intransigent. New sentence-order task follows practical referents and causal sequence rather than prior general-claim/proposal structures. Present perfect passive and past yes-no reported question are distinct from existing voice and warning/offer objectives. Two original passages ask trade-off and observation/absence distinction."
+  "semantic": "Author compared all 165 English objectives and stems. Replaced obdurate with recondite after identifying close semantic overlap with M03 intransigent. New sentence-order task follows practical referents and causal sequence rather than prior general-claim/proposal structures. Present perfect passive and past yes-no reported question are distinct from existing voice and warning/offer objectives. Two original passages ask trade-off and observation/absence distinction.",
+  "precisionCorrection": "Independent reviewer requested e07 objective use spoken letter name rather than initialism. Only this metadata changed; question, key and rationale unchanged. Review status remains candidate pending integration gate."
 }
