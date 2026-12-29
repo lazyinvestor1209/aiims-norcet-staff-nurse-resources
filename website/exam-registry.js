@@ -6,6 +6,8 @@
   Object.freeze({id:'nursing',name:'Nursing',subtitle:'NORCET · Staff Nurse',adapter:'legacy-nursing',available:true,metrics:'./study-metrics.json',storagePrefix:'nursing-',chapterPrefix:'Chapters/'}),
   Object.freeze({id:'ssc',name:'SSC',subtitle:'Staff Selection Commission',adapter:'manifest',available:true,manifest:'./ssc-data/v2/manifest.json',storagePrefix:'sarkaripe-exam:ssc:'})
  ]);
+ // Presentation order is independent of learner history and default selection.
+ const displayOrder=(items,idOf=item=>item.id)=>[...items].sort((a,b)=>Number(idOf(b)==='ssc')-Number(idOf(a)==='ssc'));
  const family=id=>families.find(f=>f.id===id)||null;
  const valid=id=>id==='all'||Boolean(family(id));
  const getPreference=()=>{try{const id=global.localStorage.getItem(preferenceKey);return valid(id)?id:'all'}catch{return 'all'}};
@@ -72,7 +74,7 @@
   }
   const desc=head.querySelector('meta[name="description"]');
   if(desc&&selection.id==='ssc')desc.content=pending?'Explore upcoming SSC exam preparation on JustMockAI. SSC study resources are being prepared.':'Prepare for SSC exams on JustMockAI. Browse reviewed practice questions and currently published mock tests.';
-  else if(desc&&selection.id==='all')desc.content='Prepare for NORCET, Staff Nurse and SSC with JustMockAI. Find free chapter-wise practice, mock tests, answer explanations and independent study resources.';
+  else if(desc&&selection.id==='all')desc.content='Prepare for SSC, NORCET and Staff Nurse with JustMockAI. Find free chapter-wise practice, mock tests, answer explanations and independent study resources.';
  }
  // Do not paint the legacy fallback shell while the deferred workspace builds
  // its real navigation. No-JS users keep the original crawlable HTML, and a
@@ -140,7 +142,7 @@
   if(!host||host.querySelector('.exam-switcher'))return;
   const select=global.document.createElement('select');
   select.className='exam-switcher';select.setAttribute('aria-label','Switch exam');select.title='Switch exam';
-  for(const item of [{id:'all',name:'All exams'},...families]){
+  for(const item of [{id:'all',name:'All exams'},...displayOrder(families)]){
    const option=global.document.createElement('option');option.value=item.id;option.textContent=item.name;select.append(option);
   }
   select.value=id;
@@ -159,5 +161,5 @@
   const header=global.document.querySelector('.topbar');
   if(header&&typeof global.MutationObserver==='function')new global.MutationObserver(fix).observe(header,{childList:true,subtree:true});
  }
- global.SarkariPeExams=Object.freeze({families,preferenceKey,family,valid,getPreference,setPreference,resolve,viewOf,href,boot,mountStartup,finishStartup,mountSwitcher,bindNursingHome});
+ global.SarkariPeExams=Object.freeze({families,displayOrder,preferenceKey,family,valid,getPreference,setPreference,resolve,viewOf,href,boot,mountStartup,finishStartup,mountSwitcher,bindNursingHome});
 })(typeof window==='undefined'?globalThis:window);

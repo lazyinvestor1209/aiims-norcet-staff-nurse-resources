@@ -67,7 +67,7 @@
  }
  function total(rows,field){const values=rows.map(r=>count(r[field]));return values.some(v=>v===null)?null:values.reduce((a,b)=>a+b,0)}
  function familyCards(rows){const grid=n('div','','chapter-grid exam-family-grid exam-chooser-grid');
-  for(const row of rows){
+  for(const row of E.displayOrder(rows,row=>row.f.id)){
    const {f}=row,article=card(f.name,f.subtitle,null,f.id==='nursing'?'library':'mocks'),body=n('div','','exam-family-body'),state=n('span',row.upcoming?'Coming soon':row.loaded?'Available':'Counts unavailable','study-tag exam-family-state');
    const illustration=window.SarkariPeTestCatalog?.familyIcon(document,f.id),symbol=article.querySelector('.chapter-icon');if(illustration&&symbol){symbol.classList.add('ts-chooser-illustration');symbol.replaceChildren(illustration);}
    state.dataset.examStatus=row.upcoming?'upcoming':row.loaded?'available':'unavailable';
@@ -148,7 +148,7 @@
  }
  function progress(rows){
   const grid=n('div','','chapter-grid exam-family-grid exam-progress-grid');
-  for(const row of rows){
+  for(const row of E.displayOrder(rows,row=>row.f.id)){
    const article=card(row.f.name,row.f.subtitle,null,'progress'),body=n('div','','exam-progress-card-body');
    if(row.f.adapter==='legacy-nursing'&&row.loaded){
     const summary=progressLearningSummary(row.records,loadCompletion(),loadRoutine()),percent=completionPercent(summary.checked,summary.scoreable);
@@ -249,7 +249,7 @@
   const meter=n('progress');meter.max=goal;meter.value=Math.min(daily.total,goal);meter.setAttribute('aria-label','Daily 50-question study goal');
   const progressLabel=n('div','','daily-progress-label');progressLabel.append(n('strong','Daily goal · '+goal+' MCQs'),n('span',daily.total>=goal?'Goal reached':number(goal-daily.total)+' remaining'));dailyBox.append(progressLabel,meter);
   if(daily.extra)dailyBox.append(n('small','+'+number(daily.extra)+' marked done (not answers)','muted'));
-  dailyBox.append(n('p',number(allTime)+' answers recorded across all study days','muted'),n('small','Answer totals are from Nursing; the streak includes Nursing and SSC study days.','muted'));box.append(dailyBox);
+  dailyBox.append(n('p',number(allTime)+' answers recorded across all study days','muted'),n('small','Answer totals are from Nursing; the streak includes SSC and Nursing study days.','muted'));box.append(dailyBox);
   const ssc=rows.find(r=>r.f.id==='ssc'&&r.loaded&&!r.upcoming&&r.questions>0);if(ssc&&window.SarkariPeSSCData){const D=window.SarkariPeSSCData,stats=(D.activitySummary||D.practiceSummary)(localStorage,ssc.catalog),hasMocks=ssc.catalog.mocks.length>0;box.append(n('p',number(stats.daily.solved)+' SSC questions '+(hasMocks?'studied':'practised')+' today · '+number(stats.unique)+' distinct SSC questions '+(hasMocks?'studied':'practised'),'muted exam-scope-note'))}
   const streak=renderAllStreak(rows);if(streak)box.append(streak)
   return box
@@ -261,10 +261,10 @@
   window.$=window.$||((key)=>document.getElementById(key));window.node=window.node||((tag,text,cls)=>n(tag,text,cls));
   const history=n('section','','history-panel');history.id='metrics-personal';history.setAttribute('aria-label','Personal study activity');
   const panelNode=panel('Personal study activity',history);panelNode.id='history-panel-toggle';
-  const note=n('p','Study days include Nursing and SSC. Answer totals currently come from Nursing.','exam-scope-note muted');
+  const note=n('p','Study days include SSC and Nursing. Answer totals currently come from Nursing.','exam-scope-note muted');
   surface.append(note,panelNode);
   const streak=renderAllStreak(rows,{annual:true});if(streak){streak.classList.add('metrics-streak');panelNode.before(streak)}
-  mountStudyHistory({getStats:()=>allHistoryStats(rows),additionalStorageKey:additionalStudyDayKey,studyDayNote:'Active days count distinct Nursing and SSC study dates. Manual check-ins do not add answered questions.'});
+  mountStudyHistory({getStats:()=>allHistoryStats(rows),additionalStorageKey:additionalStudyDayKey,studyDayNote:'Active days count distinct SSC and Nursing study dates. Manual check-ins do not add answered questions.'});
   const ssc=rows.find(r=>r.f.id==='ssc'&&r.loaded&&!r.upcoming&&r.questions>0);if(ssc)surface.append(panel('SSC study performance',studyPerformance([ssc])))
  }
  function homeHeading(){

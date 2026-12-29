@@ -70,7 +70,7 @@
    else if(row.loaded&&Array.isArray(row.catalog?.mocks)&&row.catalog.mocks.length)list.push(...publishedRows(row));
    else list.push(...plannedRows(row,tracks));
   }
-  const weight={available:0,upcoming:1,unavailable:2};return list.sort((a,b)=>weight[a.status]-weight[b.status]);
+  const weight={available:0,upcoming:1,unavailable:2};return list.sort((a,b)=>weight[a.status]-weight[b.status]||Number(b.family==='ssc')-Number(a.family==='ssc'));
  }
  function familyIcon(doc,id){
   if(id!=='nursing'&&id!=='ssc')return null;
@@ -87,7 +87,7 @@
   const controls=n('div','','ts-controls'),searchLabel=n('label','Search test series','ts-search-label'),search=n('input','','ts-search');
   search.type='search';search.placeholder='Search exam, stage or subject';search.autocomplete='off';searchLabel.append(search);controls.append(searchLabel);
   const tabs=n('div','','ts-filters');tabs.setAttribute('aria-label','Filter by exam');
-  let selected='all';const families=[...new Map(rows.map(x=>[x.f.id,x.f.name])).entries()];
+  let selected='all';const families=[...new Map(rows.map(x=>[x.f.id,x.f.name])).entries()].sort((a,b)=>Number(b[0]==='ssc')-Number(a[0]==='ssc'));
   if(families.length>1){for(const [id,name] of [['all','All exams'],...families]){const b=n('button',name,'ts-filter');b.type='button';b.dataset.family=id;b.setAttribute('aria-pressed',String(id===selected));b.onclick=()=>{selected=id;for(const item of tabs.children)item.setAttribute('aria-pressed',String(item.dataset.family===selected));draw()};tabs.append(b)}controls.append(tabs)}
   section.append(controls);
   const result=n('p','','ts-result muted');result.setAttribute('role','status');const grid=n('div','','ts-grid');section.append(result,grid);
