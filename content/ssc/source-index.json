@@ -514,6 +514,14 @@
         {
           "id": "agricultural-development",
           "name": "Agricultural Development"
+        },
+        {
+          "id": "human-capital",
+          "name": "Human Capital"
+        },
+        {
+          "id": "consumer-budget",
+          "name": "Consumer Budget"
         }
       ]
     },
@@ -685,6 +693,14 @@
         {
           "id": "physics-gravitation",
           "name": "Gravitation"
+        },
+        {
+          "id": "physics-motion",
+          "name": "Motion and Forces"
+        },
+        {
+          "id": "chemistry-stoichiometry",
+          "name": "Stoichiometry"
         }
       ]
     },
@@ -732,6 +748,10 @@
         {
           "id": "regional-organisations",
           "name": "Regional Organisations"
+        },
+        {
+          "id": "national-capitals",
+          "name": "National Capitals"
         }
       ]
     },
@@ -1856,6 +1876,26 @@
       "path": "mocks/cgl-2026-tier1-mock-08/english.json",
       "count": 25,
       "sha256": "42b8c6bfe4e6e177b7146de5f5c8f3753897798e39ea0c819dd905445c8a12ef"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-04/english.json",
+      "count": 25,
+      "sha256": "3e7f750b90ca5379d86c39ddfe66aa9add56b9f0dfe1dd7d83baca34bca7d29c"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-04/reasoning.json",
+      "count": 25,
+      "sha256": "4da606ccfad7da78fece53294031cef36d11d1556e447a7dd54d45dde8ca1020"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-04/quant.json",
+      "count": 25,
+      "sha256": "4b69b1bbc07899ceefb41f7ca582b1c8c7506ad88c232d605195372dbb95233c"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-04/general-awareness.json",
+      "count": 25,
+      "sha256": "6e7f27be1c68124d23bb870c750c310359f401fd155c8407bde39feeb56c6824"
     }
   ],
   "mockManifests": [
@@ -1928,12 +1968,17 @@
       "path": "mocks/cgl-2026-tier1-mock-08/manifest.json",
       "count": 1,
       "sha256": "58c8dea38424a758cd3d03b7ef687badf3c41907dce60e5158ff370d21b857dd"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-04/manifest.json",
+      "count": 1,
+      "sha256": "dd8a61b26d109fc22e7bec3feda96f19a2b60cf7c4a1eb1359284b06f7723a63"
     }
   ],
   "expectedCounts": {
-    "questionCount": 1620,
+    "questionCount": 1720,
     "practiceQuestionCount": 240,
-    "mockQuestionCount": 1380,
-    "mockCount": 14
+    "mockQuestionCount": 1480,
+    "mockCount": 15
   }
 }

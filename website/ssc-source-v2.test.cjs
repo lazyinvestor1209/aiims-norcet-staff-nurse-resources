@@ -47,6 +47,10 @@ function fixture(){const requests=[],overrides=new Map;const fetchImpl=async url
  const mf=fixture(),mm=await mf.loader.manifest(),md=await mf.loader.mock(mm,m08.id);
  assert.equal(mf.requests.length,5);assert.deepEqual(md.mocks,[v1.mocks.find(x=>x.id===m08.id)]);
  assert.deepEqual(S.makeAttempt(md,m08.id,1000,'strict').questionOrder,S.makeAttempt(v1,m08.id,1000,'strict').questionOrder);
+ const ch04=m.mocks.find(x=>x.id==='chsl-2026-tier1-mock-04');assert.ok(ch04,'Reviewed CHSL Mock 04 is required');
+ const cf=fixture(),cm=await cf.loader.manifest(),cd=await cf.loader.mock(cm,ch04.id);
+ assert.equal(cf.requests.length,5);assert.deepEqual(cd.mocks,[v1.mocks.find(x=>x.id===ch04.id)]);
+ assert.deepEqual(S.makeAttempt(cd,ch04.id,1000,'strict').questionOrder,S.makeAttempt(v1,ch04.id,1000,'strict').questionOrder);
  const last=target.sections.at(-1).path.split('/').at(-1),bytes=fs.readFileSync(path.join(dir,last));
  const bad=fixture();const badMeta=await bad.loader.manifest();const corrupt=Buffer.from(bytes);corrupt[0]^=1;bad.overrides.set(last,corrupt);await assert.rejects(()=>bad.loader.mock(badMeta,target.id),/digest mismatch/);bad.overrides.set(last,null);await assert.rejects(()=>bad.loader.mock(badMeta,target.id),/unavailable/);bad.overrides.delete(last);assert.equal((await bad.loader.mock(badMeta,target.id)).questions.length,target.questions);
  const modified=fixture(),modifiedMeta=clone(m),first=modifiedMeta.mocks[0].sections[0],old=first.path.split('/').at(-1),rows=JSON.parse(fs.readFileSync(path.join(dir,old),'utf8'));rows[0].mockId='wrong-owner';const changed=Buffer.from(JSON.stringify(rows)+'\n'),digest=SHA(changed),name=digest+'.json';first.path='./ssc-data/v2/'+name;first.sha256=digest;first.byteCount=changed.length;modified.overrides.set(name,changed);await assert.rejects(()=>modified.loader.mock(modifiedMeta,target.id),/membership mismatch/);

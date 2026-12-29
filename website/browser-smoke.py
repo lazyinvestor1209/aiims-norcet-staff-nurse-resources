@@ -2763,6 +2763,56 @@ def verify_progress_filter_loading(browser):
     print("Progress loading gate: delayed and failed inventory, disabled early controls, exact completed filter and video URL state passed at 1440/390.",flush=True)
 
 
+def verify_chsl_m04_mock(browser):
+    """Actual published CHSL Mock 04 start and immutable result, separately on desktop and phone."""
+    data=json.loads((site/'ssc-catalog.json').read_bytes())
+    mock=next(m for m in data['mocks'] if m['id']=='chsl-2026-tier1-mock-04')
+    rows={q['id']:q for q in data['questions']}
+    attempt_key='sarkaripe-exam:ssc:attempts:v1'
+    for width,height in [(1440,900),(390,844)]:
+        with browser.new_context(viewport={'width':width,'height':height},is_mobile=width<600,has_touch=width<600,reduced_motion='reduce',service_workers='block') as context:
+            page=context.new_page()
+            page.goto(base+'exams.html?exam=ssc&mocks=1&series=chsl-2026-tier1',wait_until='domcontentloaded')
+            card=page.locator('[data-ssc-mock="chsl-2026-tier1-mock-04"]')
+            expect(card).to_be_visible(timeout=30000)
+            expect(card).to_contain_text(mock['title'])
+            expect(page.locator('.exam-rank-notice')).to_be_visible()
+            page.evaluate("""()=>localStorage.setItem('nursing-marks-v1','[]')""")
+            nursing=page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).sort().map(k=>[k,localStorage.getItem(k)]))""")
+            card.get_by_text('Open test',exact=True).click()
+            page.get_by_role('button',name='Start test',exact=True).click()
+            dialog=page.locator('dialog.exam-instructions[open]')
+            dialog.get_by_role('button',name='Next',exact=True).click()
+            expect(dialog.locator('input[name="exam-instructions-mode"][value="strict"]')).to_be_checked()
+            dialog.get_by_role('checkbox',name='I have read and understood the instructions.').check()
+            dialog.get_by_role('button',name='I am ready to begin',exact=True).click()
+            active=page.locator('.ssc-mock-exam')
+            expect(active).to_have_attribute('data-ssc-mode','strict',timeout=30000)
+            expect(page.locator('.exam-rank-notice')).to_have_count(0)
+            for index,correct in [(0,True),(1,False)]:
+                q=rows[mock['questionIds'][index]]
+                expect(active.locator('.ssc-mock-stem')).to_have_text(q['text'])
+                for j,opt in enumerate(q['options']):
+                    expect(active.locator('.ssc-option-text').nth(j)).to_have_text('ABCD'[j]+'. '+opt)
+                active.locator('input[name=ssc-mock-choice]').nth(q['answer'] if correct else (q['answer']+1)%4).check()
+                if index==0: page.get_by_role('button',name='Next question',exact=True).click()
+            page.once('dialog',lambda d:d.accept())
+            page.get_by_role('button',name='Submit test',exact=True).click()
+            result=page.locator('#ssc-mock-result')
+            expect(result).to_have_attribute('data-score','1.5',timeout=30000)
+            expect(result).to_have_attribute('data-right','1')
+            expect(result).to_have_attribute('data-wrong','1')
+            expect(result).to_have_attribute('data-blank','98')
+            saved=page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)
+            assert len(saved)==1 and saved[0]['mockId']==mock['id'] and [q['id'] for q in saved[0]['questionOrder']]==mock['questionIds']
+            page.reload(wait_until='domcontentloaded')
+            expect(result).to_have_attribute('data-score','1.5',timeout=30000)
+            assert page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)==saved
+            assert page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).sort().map(k=>[k,localStorage.getItem(k)]))""")==nursing
+            no_overflow(page)
+            print(f'CHSL M04 actual start, exact options, scoring and persisted review {width}x{height} passed.',flush=True)
+
+
 def verify_stable_workspace_paint(browser):
     probe = """(() => {
       const result = window.__workspacePaint = {guardSeen:false, frames:0, wrongFrames:[]};
@@ -2842,6 +2892,7 @@ try:
         verify_mts_grouped_mock(browser)
         verify_cpo_scalar_mock(browser)
         verify_cgl_m08_mock(browser)
+        verify_chsl_m04_mock(browser)
         verify_study_backup(browser)
         desktop = browser.new_context(viewport={"width": 1440, "height": 900})
         page = desktop.new_page()
