@@ -74,42 +74,70 @@
   if(desc&&selection.id==='ssc')desc.content=pending?'Explore upcoming SSC exam preparation on JustMockAI. SSC study resources are being prepared.':'Prepare for SSC exams on JustMockAI. Browse reviewed practice questions and currently published mock tests.';
   else if(desc&&selection.id==='all')desc.content='Prepare for NORCET, Staff Nurse and SSC with JustMockAI. Find free chapter-wise practice, mock tests, answer explanations and independent study resources.';
  }
- // Do not paint the legacy fallback shell while the deferred workspace builds
- // its real navigation. No-JS users keep the original crawlable HTML, and a
- // failed script always releases the guard at DOMContentLoaded (or timeout).
- let startupTimer=null,startupSelection=null;
+ // Hold the real workspace until its initial asynchronous render is settled.
+ // One centered icon irrespective of route. Missing scripts/no-JS retain the
+ // existing crawlable/static fallback.
+ let startupTimer=null,startupActive=false,startupScriptsReady=false,startupGeneration=0,startupPending=0,startupAfter=[];
  function finishStartup(){
   const d=global.document;
+  if(!startupActive||!startupScriptsReady||startupPending!==0)return;
+  startupActive=false;
   if(startupTimer!==null){global.clearTimeout(startupTimer);startupTimer=null;}
   if(d?.documentElement)delete d.documentElement.dataset.workspaceBoot;
   d?.getElementById?.('workspace-startup')?.remove();
-  startupSelection=null;
+  const callbacks=startupAfter;startupAfter=[];
+  for(const callback of callbacks)global.requestAnimationFrame(callback);
  }
- function holdStartup(selection){
+ function holdStartup(ready=false){
   const d=global.document;
-  if(d?.readyState!=='loading'||typeof d.addEventListener!=='function')return;
-  startupSelection=selection;
+  if(!d?.documentElement||typeof d.addEventListener!=='function'||startupActive)return;
+  if(!ready&&d.readyState!=='loading')return;
+  startupActive=true;startupScriptsReady=ready;startupPending=0;startupGeneration++;
   d.documentElement.dataset.workspaceBoot='pending';
-  d.addEventListener('DOMContentLoaded',finishStartup,{once:true});
-  startupTimer=global.setTimeout(finishStartup,8000);
+  const generation=startupGeneration;
+  if(!ready)d.addEventListener('DOMContentLoaded',()=>{if(startupGeneration===generation){startupScriptsReady=true;finishStartup()}},{once:true});
+  startupTimer=global.setTimeout(()=>{if(startupActive&&startupGeneration===generation)showStartupDelay()},20000);
+  if(ready)mountStartup();
  }
- // Called directly after the body opens, before deferred application scripts.
- // This is a real destination status, not the wrong legacy page or a fake card.
+ // Register a route's initialization promise before its first await. Nested
+ // readers may add another claim; cached-page refresh may restart the loader.
+ // One release cannot reveal a sibling still loading.
+ function beginStartupWork(restart=false){
+  if(!startupActive&&restart)holdStartup(true);
+  if(!startupActive)return ()=>{};
+  startupPending++;
+  const generation=startupGeneration;
+  let released=false;
+  return ()=>{
+   if(released)return;released=true;
+   if(startupActive&&startupGeneration===generation){startupPending=Math.max(0,startupPending-1);finishStartup()}
+  };
+ }
+ function afterStartup(callback){if(typeof callback!=='function')return;if(startupActive)startupAfter.push(callback);else callback()}
+ // Called directly after the body opens, before deferred app scripts.
  function mountStartup(){
-  const d=global.document,s=startupSelection;
-  if(!s||!d?.body||d.documentElement.dataset.workspaceBoot!=='pending'||d.getElementById('workspace-startup'))return;
-  const labels={home:'Home',library:'Library',mocks:s.id==='all'?'Test series':'Mock series',progress:'My Progress',metrics:'Metrics',saved:'Saved',resume:'Resume',reader:'Study resource'};
+  const d=global.document;
+  if(!startupActive||!d?.body||d.getElementById('workspace-startup'))return;
   const shell=d.createElement('div');shell.id='workspace-startup';shell.className='workspace-startup';
-  const familyLabel=d.createElement('span');familyLabel.className='workspace-startup-family';familyLabel.textContent=family(s.id)?.name||'All exams';
-  const title=d.createElement('div');title.className='workspace-startup-title';title.textContent=labels[s.view]||'Home';
   const panel=d.createElement('div');panel.className='workspace-startup-panel';panel.setAttribute('role','status');
   const indicator=d.createElement('span');indicator.className='workspace-startup-indicator';indicator.setAttribute('aria-hidden','true');
-  const status=d.createElement('p');status.textContent='Loading '+title.textContent.toLowerCase()+'…';
-  panel.append(indicator,status);shell.append(familyLabel,title,panel);d.body.prepend(shell);
+  const status=d.createElement('span');status.className='workspace-startup-message';status.textContent='Loading study resources…';
+  panel.append(indicator,status);shell.append(panel);d.body.prepend(shell);
+ }
+ // A genuinely stalled request receives an actionable message, never an
+ // endless spinner or unfinished route. Late successful settlement still
+ // releases its original claim, without changing timers or learner records.
+ function showStartupDelay(){
+  const d=global.document;mountStartup();
+  const panel=d?.querySelector?.('#workspace-startup .workspace-startup-panel');if(!panel)return;
+  panel.setAttribute('role','alert');panel.dataset.error='true';
+  const message=d.createElement('p');message.textContent='This page is taking longer to load. Your saved progress is safe.';
+  const retry=d.createElement('button');retry.type='button';retry.className='studio-action';retry.textContent='Try again';retry.onclick=()=>global.location.reload();
+  panel.replaceChildren(message,retry);
  }
  function boot(entry){
   const url=new URL(global.location.href),selection=resolve(url,getPreference()),p=url.searchParams;
-  holdStartup(selection);
+  holdStartup();
   global.document.documentElement.dataset.exam=selection.id;
   // Persist only explicit valid choices, never legacy deep links or conflict URLs.
   if(selection.explicit)setPreference(selection.explicit);
@@ -159,5 +187,5 @@
   const header=global.document.querySelector('.topbar');
   if(header&&typeof global.MutationObserver==='function')new global.MutationObserver(fix).observe(header,{childList:true,subtree:true});
  }
- global.SarkariPeExams=Object.freeze({families,preferenceKey,family,valid,getPreference,setPreference,resolve,viewOf,href,boot,mountStartup,finishStartup,mountSwitcher,bindNursingHome});
+ global.SarkariPeExams=Object.freeze({families,preferenceKey,family,valid,getPreference,setPreference,resolve,viewOf,href,boot,mountStartup,beginStartupWork,afterStartup,finishStartup,mountSwitcher,bindNursingHome});
 })(typeof window==='undefined'?globalThis:window);

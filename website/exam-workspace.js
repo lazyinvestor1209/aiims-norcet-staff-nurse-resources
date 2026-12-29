@@ -304,6 +304,10 @@
   else if(view==='saved'||view==='resume')surface.append(panel(view==='saved'?'Saved questions':'Recent study',historyWorkspace(rows,view)));
   else if(view==='library'||view==='mocks')surface.append(panel(labels[view],manifestList(rows[0],view==='library'?'chapters':'mocks')));
  }
- try{frame();render().catch(()=>main.append(empty('Study resources could not load. Your saved progress is safe.')))}finally{E.finishStartup?.()}
- window.addEventListener('pageshow',event=>{if(event.persisted){if(id==='all'&&view==='metrics'&&document.getElementById('metrics-personal'))document.dispatchEvent(new CustomEvent('study-progress-change'));else render()}});
+ function renderReady(restart=false){
+  const release=E.beginStartupWork?.(restart);
+  return render().catch(()=>main.append(empty('Study resources could not load. Your saved progress is safe.'))).finally(()=>release?.());
+ }
+ frame();renderReady();
+ window.addEventListener('pageshow',event=>{if(event.persisted){if(id==='all'&&view==='metrics'&&document.getElementById('metrics-personal'))document.dispatchEvent(new CustomEvent('study-progress-change'));else renderReady(true)}});
 })();
