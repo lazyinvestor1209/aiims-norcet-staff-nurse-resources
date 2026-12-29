@@ -2156,6 +2156,57 @@ def verify_ssc_v2_network_and_offline(browser):
             assert page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).map(k=>[k,localStorage.getItem(k)]))""")==nursing_before
             print(f'SSC v2 {width}x{height}: metadata-only overview, selected shards, corrupt/missing failure, retry, snapshot-only offline resume/results passed.',flush=True)
 
+def verify_ssc_previous_year_sources(browser):
+    """Source-only chapter mode references public issuer links and never creates a mock/attempt."""
+    data=json.loads((site/"ssc-catalog.json").read_bytes())
+    chapter=next(c for c in data["chapters"] if any(q["chapterId"]==c["id"] and q.get("purpose","practice")=="practice" for q in data["questions"]))
+    cid=chapter["id"]
+    count=sum(q["chapterId"]==cid and q.get("purpose","practice")=="practice" for q in data["questions"])
+    exact_sources={
+        "https://ssc.gov.in/home/answer-key",
+        "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30",
+        "https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21",
+        "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21",
+        "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17"
+    }
+    for width,height in [(1440,900),(390,844),(320,800)]:
+        with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce",service_workers="block") as context:
+            page=context.new_page()
+            page.goto(base+"exams.html?exam=ssc&library=1&chapter="+cid,wait_until="domcontentloaded")
+            menu=page.locator(".ssc-chapter-modes")
+            expect(menu.get_by_role("link",name="Practice",exact=True)).to_have_attribute("aria-current","page",timeout=30000)
+            before=page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('sarkaripe-exam:ssc:')||/^nursing-(test-history|master-series|question-timing|recent)/.test(k)).sort().map(k=>[k,localStorage.getItem(k)]))""")
+            choice=menu.get_by_role("link",name="Previous-year sources",exact=True)
+            choice.focus()
+            page.keyboard.press("Enter")
+            box=page.locator("#ssc-previous-year-sources")
+            expect(box).to_be_visible(timeout=30000)
+            expect(page.locator(".ssc-chapter-modes").get_by_role("link",name="Previous-year sources",exact=True)).to_have_attribute("aria-current","page")
+            expect(box).to_contain_text("No licensed exact previous-year question items are published here yet.")
+            expect(box).to_contain_text("not previous-year questions.")
+            expect(box).to_contain_text(f"{count:,} reviewed original practice questions")
+            expect(page.locator("#ssc-question-reader")).to_have_count(0)
+            links=box.locator("a[target='_blank']").evaluate_all("(nodes)=>nodes.map(a=>({href:a.href,rel:a.rel}))")
+            assert len(links)==len(exact_sources) and {v["href"] for v in links}==exact_sources
+            assert all("noopener" in v["rel"].split() and "noreferrer" in v["rel"].split() for v in links)
+            expect(box.locator("input,form,iframe")).to_have_count(0)
+            assert page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('sarkaripe-exam:ssc:')||/^nursing-(test-history|master-series|question-timing|recent)/.test(k)).sort().map(k=>[k,localStorage.getItem(k)]))""")==before
+            no_overflow(page)
+            box.get_by_role("link",name="Practise all topics",exact=True).click()
+            expect(page.locator("#ssc-question-reader")).to_be_visible(timeout=30000)
+            expect(page.locator(".ssc-chapter-modes").get_by_role("link",name="Practice",exact=True)).to_have_attribute("aria-current","page")
+            expect(page.locator("#ssc-previous-year-sources")).to_have_count(0)
+    with browser.new_context(java_script_enabled=False,viewport={"width":390,"height":844}) as context:
+        page=context.new_page()
+        page.goto(base+"ssc/chapters/"+cid+"/",wait_until="domcontentloaded")
+        expect(page.get_by_role("heading",name="Previous-year sources & related practice")).to_be_visible()
+        expect(page.get_by_role("link",name="SSC public answer-key announcements",exact=True)).to_have_attribute("href","https://ssc.gov.in/home/answer-key")
+        expect(page.get_by_role("link",name="Previous-year sources and original related practice",exact=True)).to_have_attribute("href",re.compile(r"pyq=1"))
+        expect(page.get_by_text("No licensed exact previous-year question items are published here yet.",exact=False)).to_be_visible()
+        no_overflow(page)
+    print("SSC chapter source-only reference mode: exact official links, honest empty state, native JS-disabled guide, mobile and no attempt writes.",flush=True)
+
+
 def verify_ssc_published_mock(browser):
     """Check four actual SSC mocks in fresh local browser contexts, without interception."""
     data=json.loads((site/"ssc-catalog.json").read_bytes())
@@ -3071,6 +3122,7 @@ try:
         verify_exam_switcher(browser)
         verify_ssc_full_mock_fixture(browser)
         verify_ssc_v2_network_and_offline(browser)
+        verify_ssc_previous_year_sources(browser)
         verify_ssc_published_mock(browser)
         verify_mts_grouped_mock(browser)
         verify_cpo_scalar_mock(browser)

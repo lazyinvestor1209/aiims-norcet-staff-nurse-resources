@@ -163,3 +163,15 @@ html[data-exam=ssc] .ssc-mock-pagination button{min-height:44px;font-size:12px}
 @media(prefers-reduced-motion:no-preference){html[data-exam=ssc] .ssc-mock-number::before,html[data-exam=ssc] .ssc-mock-series-card,html[data-exam=ssc] .ssc-mock-attempt-card{transition:background-color 150ms,border-color 150ms,transform 150ms}html[data-exam=ssc] .ssc-mock-number:not(:disabled):active::before{transform:scale(.97)}}
 @media(max-width:900px){html[data-exam=ssc] .ssc-mock-layout{grid-template-columns:minmax(0,1fr)}html[data-exam=ssc] .ssc-mock-palette{max-height:250px}}
 @media(max-width:400px){html[data-exam=ssc] .ssc-mock-header,html[data-exam=ssc] .ssc-mock-question-pane,html[data-exam=ssc] .ssc-mock-palette-pane{padding:8px}html[data-exam=ssc] .ssc-mock-clocks{gap:6px}html[data-exam=ssc] .ssc-mock-clock>strong{font-size:14px;min-width:68px}html[data-exam=ssc] .ssc-mock-controls .ssc-practice-action{flex:1 0 100%}html[data-exam=ssc] .ssc-mock-review-card{padding:8px}}
+
+/* Two chapter resources, native links and honest source-only empty state. */
+html[data-exam=ssc] .ssc-workspace .ssc-chapter-modes{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+html[data-exam=ssc] .ssc-workspace .ssc-chapter-mode{display:inline-flex;align-items:center;min-height:40px;padding:6px 10px;border:1px solid var(--line);border-radius:var(--ds-radius,9px);text-decoration:none;color:var(--ds-action-ink,var(--link));font-size:13px;font-weight:650}
+html[data-exam=ssc] .ssc-workspace .ssc-chapter-mode[aria-current=page]{border-color:var(--ds-focus,var(--accent));background:var(--ds-action-subtle,var(--accent-bg))}
+html[data-exam=ssc] .ssc-workspace .ssc-chapter-mode:focus-visible{outline:2px solid var(--ds-focus,var(--accent));outline-offset:2px}
+html[data-exam=ssc] .ssc-workspace .ssc-previous-year-sources{display:grid;gap:12px;min-width:0;border:1px solid var(--line);border-radius:var(--ds-radius,9px);background:var(--paper);padding:12px}
+html[data-exam=ssc] .ssc-workspace .ssc-previous-year-sources h3,html[data-exam=ssc] .ssc-workspace .ssc-previous-year-sources h4{margin:0;font-size:16px;overflow-wrap:anywhere}
+html[data-exam=ssc] .ssc-workspace .ssc-previous-year-sources h4{font-size:14px}
+html[data-exam=ssc] .ssc-workspace .ssc-previous-year-sources p,html[data-exam=ssc] .ssc-workspace .ssc-previous-year-sources ul{margin:4px 0}
+html[data-exam=ssc] .ssc-workspace .ssc-previous-year-links,html[data-exam=ssc] .ssc-workspace .ssc-previous-year-related{min-width:0;padding-top:8px;border-top:1px solid var(--line)}
+html[data-exam=ssc] .ssc-workspace .ssc-previous-year-sources li{overflow-wrap:anywhere;margin:4px 0}

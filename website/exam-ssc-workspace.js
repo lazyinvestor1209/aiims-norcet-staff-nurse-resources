@@ -195,6 +195,9 @@
     if(chapter&&chapterCountFor(chapter)>0){
      const selection=chapter.topics.find(t=>t.id===topic);
      const header=n('div','','ssc-chapter-heading');header.append(link('← All SSC chapters',href('library'),'panel-text-link'),n('h2',chapter.name));host.append(header);
+     const sourceMode=p.getAll('pyq').length===1&&p.get('pyq')==='1';
+     host.append(chapterModes(chapter,sourceMode,selection?.id));
+     if(sourceMode){host.append(previousYearSources(chapter));return host}
      const chooser=n('details','','ssc-topic-chooser'),summary=n('summary'),current=n('span',selection?selection.name:'All topics','ssc-topic-selection');
      summary.append(n('span','Practice topics'),current);const topics=n('div','','chapter-grid exam-family-grid');
      const allCount=chapterCountFor(chapter);
@@ -218,6 +221,38 @@
    host.append(manifestList(row,kind));
    if(sourceEmpty)host.append(tracks());
    return host;
+  }
+  // Public, issuer-owned notice links only. They are references, not bank questions.
+  // No candidate response sheet, login link, paper text, date/shift claim or
+  // implied redistribution permission. Scoreable related practice reuses current IDs.
+  const previousYearIndex='https://ssc.gov.in/home/answer-key';
+  const noticeSources=Object.freeze([
+   ['CGL 2026 syllabus','https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30'],
+   ['CHSL 2026 syllabus','https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21'],
+   ['MTS 2025 notice syllabus','https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21'],
+   ['CPO 2026 syllabus','https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=17']
+  ]);
+  function chapterModes(chapter,sourceMode,topic){
+   const menu=n('nav','','ssc-chapter-modes');menu.setAttribute('aria-label','SSC chapter resources');
+   for(const [label,params,active] of [
+    ['Practice',{chapter:chapter.id,...(topic?{topic}:{})},!sourceMode],
+    ['Previous-year sources',{chapter:chapter.id,pyq:1},sourceMode]
+   ]){
+    const a=link(label,E.href('ssc','library',params),'ssc-chapter-mode');if(active)a.setAttribute('aria-current','page');menu.append(a)
+   }
+   return menu
+  }
+  function previousYearSources(chapter){
+   const box=n('section','','ssc-previous-year-sources');box.id='ssc-previous-year-sources';box.setAttribute('aria-labelledby','ssc-previous-year-heading');
+   const title=n('h3','Previous-year sources & related practice');title.id='ssc-previous-year-heading';box.append(title,
+    n('p','No licensed exact previous-year question items are published here yet. Official notices are references, not questions in this bank.','muted'),
+    n('p','SSC answer-key announcements may provide time-limited, personal-use access to papers or response sheets. Check the issuer for the relevant exam, stage and year. We do not collect candidate credentials, reproduce restricted papers or claim that archived papers are currently available.','muted'));
+   const external=(label,url)=>{const a=link(label,url,'panel-text-link');a.target='_blank';a.rel='noopener noreferrer';return a};
+   const official=n('div','','ssc-previous-year-links');official.append(n('h4','Official examination references'),external('SSC public answer-key announcements ↗',previousYearIndex));
+   const list=n('ul');for(const [label,url] of noticeSources){const li=n('li');li.append(external(label+' ↗',url));list.append(li)}official.append(list);box.append(official);
+   const related=n('div','','ssc-previous-year-related');related.append(n('h4','Original related practice'),n('p',amount(chapterCountFor(chapter))+' reviewed original practice questions in '+chapter.name+'. These are exam-aligned examples, not previous-year questions.','muted'),
+    link('Practise all topics',E.href('ssc','library',{chapter:chapter.id}),'panel-text-link'));
+   const topics=n('ul');for(const topic of chapter.topics){const count=topicCountFor(chapter,topic);if(count){const li=n('li');li.append(link(topic.name+' · '+amount(count)+' questions',E.href('ssc','library',{chapter:chapter.id,topic:topic.id}),'panel-text-link'));topics.append(li)}}related.append(topics);box.append(related);return box
   }
   function resources(){
    return stats([['Available questions',questionCount],...(counts.mock?[['Practice questions',amount(counts.practice)],['Mock questions',amount(counts.mock)],['Practice chapters',amount(counts.practiceChapters)]]:[['Chapters',chapterCount]]),['Full mocks',mockCount]]);
