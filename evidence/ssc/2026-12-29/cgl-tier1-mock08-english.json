@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m08-e01",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify versatile as able to perform several different functions in a practical context",
+    "difficulty": "easy",
+    "text": "The workshop bought a versatile tool that can cut, polish and drill. What does versatile mean here?",
+    "options": [
+      "Able to perform many different tasks",
+      "Expensive",
+      "Fragile",
+      "Rare"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Versatile describes something that can be used in several ways. The tool can cut, polish and drill rather than perform just one task.",
+      "Expensive means costing a lot of money. The sentence mentions the tool's uses, not its price.",
+      "A fragile object breaks easily. The sentence gives no evidence that the tool is easily damaged.",
+      "Rare means uncommon or hard to find. The tool's ability to perform several jobs is the relevant information."
+    ],
+    "rationale": "A. Correct. Versatile describes something that can be used in several ways. The tool can cut, polish and drill rather than perform just one task.\n\nB. Incorrect. Expensive means costing a lot of money. The sentence mentions the tool's uses, not its price.\n\nC. Incorrect. A fragile object breaks easily. The sentence gives no evidence that the tool is easily damaged.\n\nD. Incorrect. Rare means uncommon or hard to find. The tool's ability to perform several jobs is the relevant information.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-e02",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Recognise permanent as the opposite of temporary in the context of a structure",
+    "difficulty": "easy",
+    "text": "Choose the opposite of temporary in the phrase 'a temporary shelter'.",
+    "options": [
+      "Permanent",
+      "Brief",
+      "Short-term",
+      "Provisional"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Temporary means intended to last only for a limited period. Permanent means intended to remain for the long term, so it is the opposite.",
+      "Brief means lasting only a short time. It is similar to temporary.",
+      "Short-term describes something lasting for a limited period, which is close to temporary.",
+      "Provisional means arranged for the time being, often subject to later change. It does not mean permanent."
+    ],
+    "rationale": "A. Correct. Temporary means intended to last only for a limited period. Permanent means intended to remain for the long term, so it is the opposite.\n\nB. Incorrect. Brief means lasting only a short time. It is similar to temporary.\n\nC. Incorrect. Short-term describes something lasting for a limited period, which is close to temporary.\n\nD. Incorrect. Provisional means arranged for the time being, often subject to later change. It does not mean permanent.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-e03",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Recognise the standard spelling of occasion with double c and single s",
+    "difficulty": "easy",
+    "text": "Complete the sentence with the correctly spelled noun: 'The annual prize ceremony is a special ___ for the students.'",
+    "options": [
+      "ocassion",
+      "occassion",
+      "occasion",
+      "ocasion"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This uses one c and two s letters. Occasion requires two c letters and one s.",
+      "This correctly uses two c letters but wrongly doubles the s. The standard spelling has one s.",
+      "Occasion is spelled o-c-c-a-s-i-o-n. It contains two c letters near the start and only one s.",
+      "This uses only one c. The word contains two consecutive c letters."
+    ],
+    "rationale": "A. Incorrect. This uses one c and two s letters. Occasion requires two c letters and one s.\n\nB. Incorrect. This correctly uses two c letters but wrongly doubles the s. The standard spelling has one s.\n\nC. Correct. Occasion is spelled o-c-c-a-s-i-o-n. It contains two c letters near the start and only one s.\n\nD. Incorrect. This uses only one c. The word contains two consecutive c letters.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-e04",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Interpret on the same page as sharing an understanding of an issue or plan",
+    "difficulty": "easy",
+    "text": "Before beginning the project, the leader explained the plan again to make sure everyone was on the same page. What does the idiom mean?",
+    "options": [
+      "Everyone read exactly the same printed page",
+      "Everyone disagreed about the project's purpose",
+      "Everyone had finished all of the project work",
+      "Everyone had a shared understanding of the plan"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The phrase is figurative here. It refers to understanding the plan, not necessarily reading a physical page.",
+      "Disagreement is the opposite of the shared understanding expressed by on the same page.",
+      "The explanation occurs before the project begins. The idiom does not mean all work is complete.",
+      "Being on the same page means people understand or agree on the same important information. The leader wants everyone to understand the plan before starting."
+    ],
+    "rationale": "A. Incorrect. The phrase is figurative here. It refers to understanding the plan, not necessarily reading a physical page.\n\nB. Incorrect. Disagreement is the opposite of the shared understanding expressed by on the same page.\n\nC. Incorrect. The explanation occurs before the project begins. The idiom does not mean all work is complete.\n\nD. Correct. Being on the same page means people understand or agree on the same important information. The leader wants everyone to understand the plan before starting.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-e05",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Identify a biographer as someone who writes another person's life story",
+    "difficulty": "easy",
+    "text": "A writer prepares a book describing the life and achievements of another person. What is such a writer called?",
+    "options": [
+      "Autobiographer",
+      "Cartographer",
+      "Biographer",
+      "Proofreader"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "An autobiographer writes an account of their own life. Here the writer is describing someone else's life.",
+      "A cartographer makes maps. Writing a person's life story is a different activity.",
+      "A biography is an account of another person's life. A biographer is someone who writes such an account.",
+      "A proofreader checks written material for errors. The description says that the person writes the life story itself."
+    ],
+    "rationale": "A. Incorrect. An autobiographer writes an account of their own life. Here the writer is describing someone else's life.\n\nB. Incorrect. A cartographer makes maps. Writing a person's life story is a different activity.\n\nC. Correct. A biography is an account of another person's life. A biographer is someone who writes such an account.\n\nD. Incorrect. A proofreader checks written material for errors. The description says that the person writes the life story itself.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-e06",
+    "chapterId": "english-vocabulary",
+    "topicId": "phrasal-verbs",
+    "objective": "Interpret break down as cease functioning in a vehicle context",
+    "difficulty": "easy",
+    "text": "During the journey, their van broke down and had to be towed to a garage. What does broke down mean?",
+    "options": [
+      "Moved faster",
+      "Stopped functioning",
+      "Arrived early",
+      "Became larger"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Moving faster would not ordinarily require a vehicle to be towed. Broke down refers to failure, not increased speed.",
+      "When a vehicle breaks down, a mechanical or other fault prevents it from working properly. The van needed towing because it could no longer continue its journey.",
+      "Arriving early means reaching the destination before the stated time. The van was unable to continue.",
+      "The phrase does not refer to a change in size. In the context of a vehicle, it describes a failure to operate."
+    ],
+    "rationale": "A. Incorrect. Moving faster would not ordinarily require a vehicle to be towed. Broke down refers to failure, not increased speed.\n\nB. Correct. When a vehicle breaks down, a mechanical or other fault prevents it from working properly. The van needed towing because it could no longer continue its journey.\n\nC. Incorrect. Arriving early means reaching the destination before the stated time. The van was unable to continue.\n\nD. Incorrect. The phrase does not refer to a change in size. In the context of a vehicle, it describes a failure to operate.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-e07",
+    "chapterId": "english-grammar",
+    "topicId": "subject-verb-agreement",
+    "objective": "Use plural verb with a plural-only noun such as scissors when no pair-of head is present",
+    "difficulty": "easy",
+    "text": "Choose the grammatically correct completion: The scissors ___ on the desk.",
+    "options": [
+      "is",
+      "am",
+      "are",
+      "has"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Is agrees with a singular noun. A pair of scissors would take is because pair is singular, but the subject here is scissors.",
+      "Am agrees with the pronoun I, not scissors.",
+      "Scissors is a plural-only noun in standard English when it refers to the cutting instrument. Use the plural verb are: The scissors are on the desk.",
+      "Has is a singular verb and would not complete this description of location. The plural form of be is required."
+    ],
+    "rationale": "A. Incorrect. Is agrees with a singular noun. A pair of scissors would take is because pair is singular, but the subject here is scissors.\n\nB. Incorrect. Am agrees with the pronoun I, not scissors.\n\nC. Correct. Scissors is a plural-only noun in standard English when it refers to the cutting instrument. Use the plural verb are: The scissors are on the desk.\n\nD. Incorrect. Has is a singular verb and would not complete this description of location. The plural form of be is required.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-e08",
+    "chapterId": "english-grammar",
+    "topicId": "prepositions",
+    "objective": "Use with after familiar to express knowledge of a subject or procedure",
+    "difficulty": "easy",
+    "text": "The new clerk is familiar ___ the procedure for recording deliveries.",
+    "options": [
+      "of",
+      "on",
+      "by",
+      "with"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Familiar of is not the conventional construction meaning that someone knows a subject. Use familiar with.",
+      "On is used in expressions such as depend on, but not in the standard phrase familiar with.",
+      "By often indicates the person performing an action or a method. It cannot complete familiar in this meaning.",
+      "Familiar with means having knowledge or experience of something. The clerk knows the delivery procedure, so with is the correct preposition."
+    ],
+    "rationale": "A. Incorrect. Familiar of is not the conventional construction meaning that someone knows a subject. Use familiar with.\n\nB. Incorrect. On is used in expressions such as depend on, but not in the standard phrase familiar with.\n\nC. Incorrect. By often indicates the person performing an action or a method. It cannot complete familiar in this meaning.\n\nD. Correct. Familiar with means having knowledge or experience of something. The clerk knows the delivery procedure, so with is the correct preposition.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-e09",
+    "chapterId": "english-grammar",
+    "topicId": "adverbs",
+    "objective": "Place enough after an adjective when expressing adequate degree",
+    "difficulty": "easy",
+    "text": "Complete the sentence: The passage is ___ for two people to walk side by side.",
+    "options": [
+      "enough wide",
+      "wide enough",
+      "widely enough",
+      "enough widely"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Enough generally comes before a noun, as in enough space, but after an adjective. The correct order here is wide enough.",
+      "When enough modifies an adjective, it normally comes after the adjective: wide enough. The phrase means sufficiently wide for the stated purpose.",
+      "Widely is an adverb, while the linking verb is requires an adjective describing the passage's width.",
+      "This uses an adverb instead of the adjective and also places enough in the wrong position for the required expression."
+    ],
+    "rationale": "A. Incorrect. Enough generally comes before a noun, as in enough space, but after an adjective. The correct order here is wide enough.\n\nB. Correct. When enough modifies an adjective, it normally comes after the adjective: wide enough. The phrase means sufficiently wide for the stated purpose.\n\nC. Incorrect. Widely is an adverb, while the linking verb is requires an adjective describing the passage's width.\n\nD. Incorrect. This uses an adverb instead of the adjective and also places enough in the wrong position for the required expression.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-e10",
+    "chapterId": "english-grammar",
+    "topicId": "possessives-and-contractions",
+    "objective": "Distinguish the contraction who's meaning who is from possessive whose",
+    "difficulty": "easy",
+    "text": "Choose the correct form in each blank: '___ collecting the tickets? And ___ bag is on the counter?'",
+    "options": [
+      "Whose; who's",
+      "Who's; who's",
+      "Whose; whose",
+      "Who's; whose"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Whose cannot replace who is in the first question. Who's means who is or who has and cannot express ownership before bag.",
+      "The first completion is correct, but Who is bag is not grammatical. The second question requires the possessive whose.",
+      "The second completion is correct. The first question needs who is, not a possessive form.",
+      "Who's is a contraction of who is, which completes the first question: Who is collecting the tickets? Whose asks about possession, meaning whom the bag belongs to."
+    ],
+    "rationale": "A. Incorrect. Whose cannot replace who is in the first question. Who's means who is or who has and cannot express ownership before bag.\n\nB. Incorrect. The first completion is correct, but Who is bag is not grammatical. The second question requires the possessive whose.\n\nC. Incorrect. The second completion is correct. The first question needs who is, not a possessive form.\n\nD. Correct. Who's is a contraction of who is, which completes the first question: Who is collecting the tickets? Whose asks about possession, meaning whom the bag belongs to.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-e11",
+    "chapterId": "english-grammar",
+    "topicId": "voice",
+    "objective": "Convert past-continuous active into past-continuous passive preserving ongoing earlier action",
+    "difficulty": "medium",
+    "text": "Choose the passive equivalent of 'The workers were loading the crates when the supervisor arrived.'",
+    "options": [
+      "The crates were loaded by the workers when the supervisor arrived.",
+      "The crates are being loaded by the workers when the supervisor arrived.",
+      "The crates were being loaded by the workers when the supervisor arrived.",
+      "The crates were being loading by the workers when the supervisor arrived."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Were loaded is simple past passive. It does not specifically preserve the ongoing action expressed by were loading.",
+      "Are being loaded is present continuous passive. The original action was in progress in the past.",
+      "The active object crates becomes the subject of the passive. To retain the past continuous tense, use were being followed by the past participle loaded. The event when the supervisor arrived stays unchanged.",
+      "The passive requires the past participle loaded after were being, not the -ing form loading."
+    ],
+    "rationale": "A. Incorrect. Were loaded is simple past passive. It does not specifically preserve the ongoing action expressed by were loading.\n\nB. Incorrect. Are being loaded is present continuous passive. The original action was in progress in the past.\n\nC. Correct. The active object crates becomes the subject of the passive. To retain the past continuous tense, use were being followed by the past participle loaded. The event when the supervisor arrived stays unchanged.\n\nD. Incorrect. The passive requires the past participle loaded after were being, not the -ing form loading.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-e12",
+    "chapterId": "english-grammar",
+    "topicId": "reported-speech",
+    "objective": "Retain an already past-perfect verb when converting a past direct statement to conventional indirect speech",
+    "difficulty": "medium",
+    "text": "On Friday, the officer said, 'The parcel had arrived before noon.' Choose the standard indirect report using a past reporting verb.",
+    "options": [
+      "The officer said that the parcel has arrived before noon.",
+      "The officer said that the parcel had been arrive before noon.",
+      "The officer said that the parcel had arrived before noon.",
+      "The officer said that the parcel had had arrived before noon."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Has arrived is present perfect. It changes the original past-perfect time relationship.",
+      "Had been arrive is grammatically incorrect. The original active verb form had arrived requires no extra been.",
+      "The direct speech already uses the past perfect had arrived. When reported with a past reporting verb, an existing past perfect normally remains unchanged. The clause is introduced by that.",
+      "Past perfect already uses had plus the past participle arrived. Adding a second had produces a nonstandard verb phrase."
+    ],
+    "rationale": "A. Incorrect. Has arrived is present perfect. It changes the original past-perfect time relationship.\n\nB. Incorrect. Had been arrive is grammatically incorrect. The original active verb form had arrived requires no extra been.\n\nC. Correct. The direct speech already uses the past perfect had arrived. When reported with a past reporting verb, an existing past perfect normally remains unchanged. The clause is introduced by that.\n\nD. Incorrect. Past perfect already uses had plus the past participle arrived. Adding a second had produces a nonstandard verb phrase.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-e13",
+    "chapterId": "english-grammar",
+    "topicId": "verb-patterns",
+    "objective": "Distinguish regret to inform as a polite announcement of bad news now from regret informing about a past act",
+    "difficulty": "medium",
+    "text": "The examination office is about to announce that an application was unsuccessful. Complete the polite opening: 'We regret ___ you that your application was unsuccessful.'",
+    "options": [
+      "to inform",
+      "informing",
+      "inform",
+      "informed"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Regret followed by a to-infinitive, especially to inform or to say, expresses sorrow about having to give bad news now. The office is about to communicate the decision.",
+      "Regret informing would normally express regret about having informed someone earlier. Here the office is giving the news for the first time.",
+      "The bare verb inform cannot directly follow regret in this construction. Use the to-infinitive to inform.",
+      "Informed is a past form or past participle. It does not supply the required infinitive after regret."
+    ],
+    "rationale": "A. Correct. Regret followed by a to-infinitive, especially to inform or to say, expresses sorrow about having to give bad news now. The office is about to communicate the decision.\n\nB. Incorrect. Regret informing would normally express regret about having informed someone earlier. Here the office is giving the news for the first time.\n\nC. Incorrect. The bare verb inform cannot directly follow regret in this construction. Use the to-infinitive to inform.\n\nD. Incorrect. Informed is a past form or past participle. It does not supply the required infinitive after regret.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-e14",
+    "chapterId": "english-grammar",
+    "topicId": "modal-verbs",
+    "objective": "Interpret should have plus past participle as criticism of an unmet responsibility in a stated past context",
+    "difficulty": "medium",
+    "text": "A driver forgot to check the fuel level before leaving and the car ran out of fuel. A colleague says, 'You should have checked the fuel before leaving.' What does this express?",
+    "options": [
+      "The driver was forbidden to check the fuel.",
+      "The driver definitely checked the fuel.",
+      "The colleague is asking the driver to check the fuel for the first time tomorrow.",
+      "The check was advisable or expected in the past, but the driver did not do it."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Should have describes an action that was advisable or expected. It does not express a prohibition.",
+      "The context states that the check was forgotten. The sentence comments on what should have happened, not what actually happened.",
+      "The phrase should have checked refers to the earlier trip and the missed action, not a future request.",
+      "Should have followed by a past participle often expresses criticism or regret about an earlier action that ought to have been done. The context explicitly says the driver forgot the check."
+    ],
+    "rationale": "A. Incorrect. Should have describes an action that was advisable or expected. It does not express a prohibition.\n\nB. Incorrect. The context states that the check was forgotten. The sentence comments on what should have happened, not what actually happened.\n\nC. Incorrect. The phrase should have checked refers to the earlier trip and the missed action, not a future request.\n\nD. Correct. Should have followed by a past participle often expresses criticism or regret about an earlier action that ought to have been done. The context explicitly says the driver forgot the check.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-e15",
+    "chapterId": "english-grammar",
+    "topicId": "conjunctions",
+    "objective": "Use provided that to introduce an explicit condition that must be satisfied",
+    "difficulty": "medium",
+    "text": "Complete: You may use the meeting room this afternoon, ___ you return the key by five o'clock.",
+    "options": [
+      "although",
+      "because",
+      "so that",
+      "provided that"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Although introduces contrast or concession. It does not clearly make the permission depend on returning the key.",
+      "Because gives a reason. Returning the key is stated as a required condition, not as a completed event supplying a reason.",
+      "So that normally gives the purpose of an action. The permission is not given for the purpose of returning the key; returning it is a condition of the permission.",
+      "Provided that means on the condition that. Permission to use the room is granted only if the key is returned by five o'clock."
+    ],
+    "rationale": "A. Incorrect. Although introduces contrast or concession. It does not clearly make the permission depend on returning the key.\n\nB. Incorrect. Because gives a reason. Returning the key is stated as a required condition, not as a completed event supplying a reason.\n\nC. Incorrect. So that normally gives the purpose of an action. The permission is not given for the purpose of returning the key; returning it is a condition of the permission.\n\nD. Correct. Provided that means on the condition that. Permission to use the room is granted only if the key is returned by five o'clock.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-e16",
+    "chapterId": "english-grammar",
+    "topicId": "relative-clauses",
+    "objective": "Use the relative adverb when to link a time noun with the clause describing what happened then",
+    "difficulty": "medium",
+    "text": "Complete: 'I remember the afternoon ___ the first snow fell on our town.'",
+    "options": [
+      "where",
+      "when",
+      "who",
+      "whose"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Where introduces a place-related clause. The antecedent the afternoon is a time, not a place.",
+      "When introduces a relative clause referring to a time. The antecedent is the afternoon, and the clause explains what happened during that time.",
+      "Who refers to people. An afternoon is not a person.",
+      "Whose introduces a possessive relationship and normally modifies a following noun. The blank instead links a time with an event."
+    ],
+    "rationale": "A. Incorrect. Where introduces a place-related clause. The antecedent the afternoon is a time, not a place.\n\nB. Correct. When introduces a relative clause referring to a time. The antecedent is the afternoon, and the clause explains what happened during that time.\n\nC. Incorrect. Who refers to people. An afternoon is not a person.\n\nD. Incorrect. Whose introduces a possessive relationship and normally modifies a following noun. The blank instead links a time with an event.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-e17",
+    "chapterId": "english-vocabulary",
+    "topicId": "confusable-words",
+    "objective": "Distinguish elicit meaning draw out a response from illicit meaning unlawful",
+    "difficulty": "medium",
+    "text": "Choose the appropriate word: 'The interviewer's carefully worded question was intended to ___ a detailed response from the witness.'",
+    "options": [
+      "illicit",
+      "elect",
+      "erase",
+      "elicit"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Illicit is an adjective meaning unlawful or forbidden. It cannot serve as the verb meaning obtain a response.",
+      "Elect means choose someone by voting or make a formal choice. It does not describe drawing out an answer.",
+      "Erase means remove or wipe out information. The interviewer wants to obtain information, not remove it.",
+      "Elicit means draw out or obtain a response, information or reaction. The interviewer asks a question in order to get a detailed response."
+    ],
+    "rationale": "A. Incorrect. Illicit is an adjective meaning unlawful or forbidden. It cannot serve as the verb meaning obtain a response.\n\nB. Incorrect. Elect means choose someone by voting or make a formal choice. It does not describe drawing out an answer.\n\nC. Incorrect. Erase means remove or wipe out information. The interviewer wants to obtain information, not remove it.\n\nD. Correct. Elicit means draw out or obtain a response, information or reaction. The interviewer asks a question in order to get a detailed response.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-e18",
+    "chapterId": "english-grammar",
+    "topicId": "subject-verb-agreement",
+    "objective": "Use agreement with the nearer subject in a formal either-or construction with mixed number",
+    "difficulty": "medium",
+    "text": "Choose the standard formal completion: 'Either the supervisor or the two assistants ___ responsible for checking the inventory.'",
+    "options": [
+      "is",
+      "am",
+      "has",
+      "are"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Is would agree with the singular supervisor. However, the two assistants is the subject nearer the verb and is plural.",
+      "Am agrees with I, not with supervisor or assistants.",
+      "Has is a singular verb and does not complete the adjective phrase responsible for checking. A form of be is required.",
+      "When subjects of different numbers are connected by either...or, standard formal usage commonly follows the nearer subject. The nearer subject is the two assistants, which is plural, so use are."
+    ],
+    "rationale": "A. Incorrect. Is would agree with the singular supervisor. However, the two assistants is the subject nearer the verb and is plural.\n\nB. Incorrect. Am agrees with I, not with supervisor or assistants.\n\nC. Incorrect. Has is a singular verb and does not complete the adjective phrase responsible for checking. A form of be is required.\n\nD. Correct. When subjects of different numbers are connected by either...or, standard formal usage commonly follows the nearer subject. The nearer subject is the two assistants, which is plural, so use are.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-e19",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Infer why a repair workshop distinguishes normal use from breakage to encourage accurate fault reporting",
+    "difficulty": "medium",
+    "text": "Read the passage: 'Members of a neighbourhood tool library are asked to report any damage when returning equipment. The library explains that ordinary wear from normal use will not lead to a charge. However, equipment that has stopped working must be checked before it is lent again. The library wants members to describe faults promptly instead of hiding them.' Why does the library explain that normal wear will not lead to a charge?",
+    "options": [
+      "To allow faulty equipment to be lent immediately without inspection",
+      "To encourage members to hide all damage",
+      "To make members feel able to report the condition of tools honestly without fearing a charge for normal use",
+      "To announce that every kind of damage will always be free of charge"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The passage says equipment that has stopped working must be checked before it is lent again. The clarification does not remove inspection.",
+      "The stated aim is prompt, honest reporting rather than hiding faults.",
+      "The library wants prompt reports of faults so it can inspect equipment. Clarifying that ordinary wear is not charged reduces the fear that reporting normal signs of use will automatically result in a fee.",
+      "The clarification concerns ordinary wear from normal use. It does not say that all types of damage will never result in a charge."
+    ],
+    "rationale": "A. Incorrect. The passage says equipment that has stopped working must be checked before it is lent again. The clarification does not remove inspection.\n\nB. Incorrect. The stated aim is prompt, honest reporting rather than hiding faults.\n\nC. Correct. The library wants prompt reports of faults so it can inspect equipment. Clarifying that ordinary wear is not charged reduces the fear that reporting normal signs of use will automatically result in a fee.\n\nD. Incorrect. The clarification concerns ordinary wear from normal use. It does not say that all types of damage will never result in a charge.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-e20",
+    "chapterId": "english-comprehension",
+    "topicId": "sentence-order",
+    "objective": "Sequence an explanatory paragraph through two named alternatives and a synthesis that refers to both",
+    "difficulty": "medium",
+    "text": "Arrange these sentences in the most coherent order. P. The rescue centre uses two types of information to decide how a recovered animal should be released. Q. The first type is its health record, which shows whether it has recovered from injury. R. The second type is its behaviour record, which shows whether it can find food and respond to danger. S. Both types must be considered before the centre decides that a release is suitable.",
+    "options": [
+      "P-Q-R-S",
+      "Q-P-S-R",
+      "P-R-Q-S",
+      "S-Q-R-P"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "P introduces the two types. Q identifies the first type, and R then introduces the second. S refers back to both types and explains that they must be considered together.",
+      "Q introduces the first type before P establishes that two types exist. S mentions both types before R identifies the second one.",
+      "Although P introduces two types, R's 'second type' comes before Q's 'first type'. The intended ordered explanation uses first and then second.",
+      "S refers to both types before the reader knows what they are. P should introduce the topic before the explanation and conclusion."
+    ],
+    "rationale": "A. Correct. P introduces the two types. Q identifies the first type, and R then introduces the second. S refers back to both types and explains that they must be considered together.\n\nB. Incorrect. Q introduces the first type before P establishes that two types exist. S mentions both types before R identifies the second one.\n\nC. Incorrect. Although P introduces two types, R's 'second type' comes before Q's 'first type'. The intended ordered explanation uses first and then second.\n\nD. Incorrect. S refers to both types before the reader knows what they are. P should introduce the topic before the explanation and conclusion.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-e21",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify anodyne as deliberately mild and unlikely to offend or provoke disagreement",
+    "difficulty": "difficult",
+    "text": "The committee issued an anodyne statement that avoided mentioning any contentious issue or taking a strong position. What does anodyne mean here?",
+    "options": [
+      "Inoffensive and mild",
+      "Openly hostile",
+      "Highly detailed and technical",
+      "Deliberately confusing"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Anodyne can mean deliberately bland, mild or unlikely to offend. The statement avoided controversial issues and strong positions, making it inoffensive.",
+      "Open hostility would express opposition or aggression. The statement was deliberately mild and avoided controversy.",
+      "A technical statement explains specialist details. Anodyne concerns its mild, unprovocative character, not the amount of detail.",
+      "A confusing statement is difficult to understand. The passage describes a statement that avoids taking a strong position, not necessarily one that is unclear."
+    ],
+    "rationale": "A. Correct. Anodyne can mean deliberately bland, mild or unlikely to offend. The statement avoided controversial issues and strong positions, making it inoffensive.\n\nB. Incorrect. Open hostility would express opposition or aggression. The statement was deliberately mild and avoided controversy.\n\nC. Incorrect. A technical statement explains specialist details. Anodyne concerns its mild, unprovocative character, not the amount of detail.\n\nD. Incorrect. A confusing statement is difficult to understand. The passage describes a statement that avoids taking a strong position, not necessarily one that is unclear.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-e22",
+    "chapterId": "english-grammar",
+    "topicId": "relative-clauses",
+    "objective": "Expand a reduced defining relative clause expressed with a present participle into its full who-are form",
+    "difficulty": "difficult",
+    "text": "Choose the sentence that preserves the meaning of 'The candidates waiting outside may enter after ten o'clock.'",
+    "options": [
+      "The candidates who waited outside yesterday may enter after ten o'clock.",
+      "The candidates who are waiting outside may enter after ten o'clock.",
+      "All candidates may enter after ten o'clock, whether or not they are waiting outside.",
+      "The candidates who have been allowed inside may wait until ten o'clock."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This changes the ongoing waiting at the stated time to a completed action yesterday. The original does not mention yesterday.",
+      "Waiting outside is a reduced defining relative clause. It identifies the particular candidates who are in the process of waiting outside. Expanding it to who are waiting outside preserves the meaning and the condition for entry.",
+      "This removes the defining condition. The original specifically refers to candidates waiting outside.",
+      "This changes the location, the permission and the time relationship. The original permits entry after ten o'clock for those waiting outside."
+    ],
+    "rationale": "A. Incorrect. This changes the ongoing waiting at the stated time to a completed action yesterday. The original does not mention yesterday.\n\nB. Correct. Waiting outside is a reduced defining relative clause. It identifies the particular candidates who are in the process of waiting outside. Expanding it to who are waiting outside preserves the meaning and the condition for entry.\n\nC. Incorrect. This removes the defining condition. The original specifically refers to candidates waiting outside.\n\nD. Incorrect. This changes the location, the permission and the time relationship. The original permits entry after ten o'clock for those waiting outside.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-e23",
+    "chapterId": "english-grammar",
+    "topicId": "conditionals",
+    "objective": "Interpret but for plus noun phrase as a counterfactual condition meaning if it had not been for that event",
+    "difficulty": "difficult",
+    "text": "Choose the sentence that has the same meaning as 'But for the timely warning, the documents would have been damaged.'",
+    "options": [
+      "If the timely warning had not been given, the documents would have been damaged.",
+      "Because the timely warning was given, the documents were damaged.",
+      "The documents were damaged, although a timely warning had been given.",
+      "The warning will be given only if the documents are damaged."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "But for means without or if it had not been for in this context. The warning was a real event that prevented damage. The conditional describes the imagined past result if that warning had been absent.",
+      "This reverses the effect of the warning. The original says damage would have occurred without it.",
+      "This states that the damage actually happened. The original describes a hypothetical damage that the warning prevented.",
+      "This changes a completed past situation into a future condition and reverses the order of events."
+    ],
+    "rationale": "A. Correct. But for means without or if it had not been for in this context. The warning was a real event that prevented damage. The conditional describes the imagined past result if that warning had been absent.\n\nB. Incorrect. This reverses the effect of the warning. The original says damage would have occurred without it.\n\nC. Incorrect. This states that the damage actually happened. The original describes a hypothetical damage that the warning prevented.\n\nD. Incorrect. This changes a completed past situation into a future condition and reverses the order of events.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-e24",
+    "chapterId": "english-comprehension",
+    "topicId": "interpretation",
+    "objective": "Infer the deliberate purpose of retaining an untranslated culturally specific term with an explanatory note",
+    "difficulty": "difficult",
+    "text": "Read the passage: 'A translator was preparing an English version of an old collection of letters. One recurring term named a relationship that had no single English word with exactly the same meaning. Instead of using a familiar but inaccurate English expression, the translator retained the original term and added a short explanation the first time it appeared. Later occurrences used the same original term.' Why did the translator choose this method?",
+    "options": [
+      "To prevent English readers from understanding the letters",
+      "To preserve the term's specific meaning while making it understandable to English readers",
+      "To show that the relationship did not exist in the source language",
+      "To replace every word in the English translation with its original-language form"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The explanation on first use is meant to help readers. Deliberately making the letters incomprehensible would contradict that decision.",
+      "The translator could not find an exact single-word equivalent and wanted to avoid a familiar but inaccurate expression. Retaining the original term preserves its meaning, while a first-use explanation helps readers understand it.",
+      "The term repeatedly names a relationship in the original letters. The lack of an exact English equivalent does not mean the relationship did not exist.",
+      "The passage discusses one culturally specific recurring term. It does not suggest that the whole translation remained in the original language."
+    ],
+    "rationale": "A. Incorrect. The explanation on first use is meant to help readers. Deliberately making the letters incomprehensible would contradict that decision.\n\nB. Correct. The translator could not find an exact single-word equivalent and wanted to avoid a familiar but inaccurate expression. Retaining the original term preserves its meaning, while a first-use explanation helps readers understand it.\n\nC. Incorrect. The term repeatedly names a relationship in the original letters. The lack of an exact English equivalent does not mean the relationship did not exist.\n\nD. Incorrect. The passage discusses one culturally specific recurring term. It does not suggest that the whole translation remained in the original language.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-e25",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Use circumvent to describe finding an alternative way around a stated physical obstacle",
+    "difficulty": "difficult",
+    "text": "Choose the word that best completes the sentence: 'A fallen tree blocked the main road, so the delivery van used an authorised alternate route to ___ the obstruction.'",
+    "options": [
+      "create",
+      "circumvent",
+      "inspect",
+      "reinforce"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Create means bring something into existence. The fallen tree already caused the obstruction; the van is trying to avoid it.",
+      "Circumvent means find a way around an obstacle instead of confronting it directly. The van uses an alternative route to avoid the blocked part of the road.",
+      "Inspect means examine something carefully. The van uses a different route rather than examining the obstruction.",
+      "Reinforce means strengthen or make more secure. The van needs to get around the obstruction, not strengthen it."
+    ],
+    "rationale": "A. Incorrect. Create means bring something into existence. The fallen tree already caused the obstruction; the van is trying to avoid it.\n\nB. Correct. Circumvent means find a way around an obstacle instead of confronting it directly. The van uses an alternative route to avoid the blocked part of the road.\n\nC. Incorrect. Inspect means examine something carefully. The van uses a different route rather than examining the obstruction.\n\nD. Incorrect. Reinforce means strengthen or make more secure. The van needs to get around the obstruction, not strengthen it.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL 2026 Tier-I syllabus-aligned mock practice, not a previous-year question. Official SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  }
+]
