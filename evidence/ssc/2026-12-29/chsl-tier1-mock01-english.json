@@ -175,11 +175,11 @@
     "answer": 3,
     "optionRationales": [
       "Inviting more participants does not cancel a match.",
-      "No score exists if the planned match is cancelled, and announcing is not the meaning.",
+      "Announcing a score is a different action from cancelling a planned match. Call off means cancel.",
       "Starting earlier would still hold the match; call off means it will not take place as planned.",
       "Call off means cancel something that was planned. Heavy rain made holding the match unsuitable."
     ],
-    "rationale": "A. Incorrect. Inviting more participants does not cancel a match.\n\nB. Incorrect. No score exists if the planned match is cancelled, and announcing is not the meaning.\n\nC. Incorrect. Starting earlier would still hold the match; call off means it will not take place as planned.\n\nD. Correct. Call off means cancel something that was planned. Heavy rain made holding the match unsuitable.",
+    "rationale": "A. Incorrect. Inviting more participants does not cancel a match.\n\nB. Incorrect. Announcing a score is a different action from cancelling a planned match. Call off means cancel.\n\nC. Incorrect. Starting earlier would still hold the match; call off means it will not take place as planned.\n\nD. Correct. Call off means cancel something that was planned. Heavy rain made holding the match unsuitable.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -739,23 +739,23 @@
     "id": "ssc:chsl-t1-m01-e24",
     "chapterId": "english-comprehension",
     "topicId": "interpretation",
-    "objective": "Distinguish the author's immediate goal from a longer-term aspiration stated in a concessive passage",
+    "objective": "Infer the principle of measuring current learning independently of later competitive outcomes",
     "difficulty": "difficult",
-    "text": "Read: 'The coach hopes that all the players will one day compete at national level. For this month's training, however, she will assess whether each player can complete a basic drill without assistance. A medal would be welcome later, but she does not consider it a useful measure of this month's work.' What is her immediate standard of success?",
+    "text": "Read: 'The coach has designed four weeks of training to teach an unfamiliar footwork drill. A parent asks whether the team will enter a tournament at the end. The coach replies, A medal would be welcome one day. But if a player can perform this movement independently by the end of the month, I will count that as progress even if another team later plays better.' Which principle best explains the coach's judgement?",
     "options": [
-      "Reaching a national competition this month",
-      "Winning a medal before the training ends",
-      "Completing the basic drill independently",
-      "Comparing the team's results with other teams"
+      "A player's progress should be judged only through competition results.",
+      "The choice of each drill should guarantee a future award.",
+      "Assess the skill being taught directly rather than equate present learning with future competition results.",
+      "Individual improvement counts only when all team members improve by the same amount."
     ],
     "answer": 2,
     "optionRationales": [
-      "National competition is the coach's long-term hope, not her immediate assessment.",
-      "A future medal is welcome, but the passage explicitly rejects it as a measure of this month's work.",
-      "The coach will evaluate whether each player can perform the drill without help. That is the immediate standard.",
-      "The passage does not establish comparison with other teams as an assessment criterion."
+      "The coach counts independent performance of the movement as progress even if another team later plays better. Competition results are therefore not the only measure.",
+      "The coach welcomes a possible medal but makes no claim that any drill can guarantee an award.",
+      "The footwork drill is the current skill being taught. Performing it independently demonstrates learning; another team's later performance does not undo that progress. The coach separates immediate skill assessment from future competitive outcomes.",
+      "The coach speaks of a player performing the movement independently. Nothing requires every team member to improve equally before one player's progress counts."
     ],
-    "rationale": "A. Incorrect. National competition is the coach's long-term hope, not her immediate assessment.\n\nB. Incorrect. A future medal is welcome, but the passage explicitly rejects it as a measure of this month's work.\n\nC. Correct. The coach will evaluate whether each player can perform the drill without help. That is the immediate standard.\n\nD. Incorrect. The passage does not establish comparison with other teams as an assessment criterion.",
+    "rationale": "A. Incorrect. The coach counts independent performance of the movement as progress even if another team later plays better. Competition results are therefore not the only measure.\n\nB. Incorrect. The coach welcomes a possible medal but makes no claim that any drill can guarantee an award.\n\nC. Correct. The footwork drill is the current skill being taught. Performing it independently demonstrates learning; another team's later performance does not undo that progress. The coach separates immediate skill assessment from future competitive outcomes.\n\nD. Incorrect. The coach speaks of a player performing the movement independently. Nothing requires every team member to improve equally before one player's progress counts.",
     "reviewed": false,
     "source": {
       "kind": "original",

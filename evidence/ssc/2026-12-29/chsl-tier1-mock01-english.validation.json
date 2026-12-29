@@ -26,5 +26,6 @@
   "allChapterTopicsExisting": true,
   "reviewedFalse": true,
   "semantic": "All 190 English objectives/stems reviewed individually. New original vocabulary, grammar, cloze, sentence-part order and comprehension objectives. Related prior objectives target different rules (future perfect passive versus present perfect/passive reporting; direct request versus offer/warning/yes-no question; fronted not-until inversion versus inverted third conditional; general meal article versus transport construction). Replaced punctuation-focused possessive item with brake/break homophones for distinct normalized distractors. No copied passage or PYQ claim.",
-  "otherChslCandidates": "Other sections currently being authored; primary integrator must compare all combined candidates and cross-item clues before activation."
+  "otherChslCandidates": "Other sections currently being authored; primary integrator must compare all combined candidates and cross-item clues before activation.",
+  "precisionCorrections": "Peer reviewer found E06 distractor explanation overly broad about score after cancellation; corrected to distinct action. E24 passage and inference strengthened from direct recall to separating current learning assessment from future competition outcome; C key, difficult, unchanged. All other records unchanged; reviewed:false pending exact final reviewer."
 }
