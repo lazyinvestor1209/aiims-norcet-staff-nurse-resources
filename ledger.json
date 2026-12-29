@@ -33,6 +33,8 @@
     },
     "2026-12-29-extra": {
       "kind": "carousel",
+      "media_commit": "efa770f8fa7607d4f72a632eb06bc72b2c3253db",
+      "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-29-extra",
       "questions": [
         "gk-history-2",
         "gk-history-4",
