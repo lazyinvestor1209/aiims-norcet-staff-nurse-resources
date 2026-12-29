@@ -1,0 +1,69 @@
+{
+  "status": "reviewed candidate, not active or live",
+  "sourceBase": "ec17fd4d36ad841d39ee14287fd40a4073907110",
+  "review": "Independent peer review PASS Q/R library_ui, English manual_gate, GA ssc_progress_polish. Cross checked normalized IDs/stems/objectives/rationales vs active1230 plus MTS M02 full90",
+  "candidateBlobs": {
+    "english": "025f7e2a15c2abc576237f82bfce66ba2aca49a8",
+    "reasoning": "365f3e5d3b194fa0c28c7fa732be6848f6ec564b",
+    "quant": "bd4e34c76f6f0d09eeedf031f08c9b5a240f1d38",
+    "generalAwareness": "99dc0731244ddc3a5b68f77b08920e151ecdc827"
+  },
+  "promotion": "Only reviewed flag and peer review status suffix changed",
+  "officialPattern": "CHSL 2026 notice §13.8 pp16–17 and §13.10 pp21–22; 100Q/60min, four 25Q sequential windows 15m each, +2/−0.5/0",
+  "source": "https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21",
+  "keys": [
+    "CBDCCBCACDABABADDBABDDBAC",
+    "AADBCACBDDCBCAADBCAACDDBB",
+    "ABCDBDDCDBACDDACCBBACAABC",
+    "DABCDBADCBADCBDACDBACDABC"
+  ],
+  "difficulty": [
+    40,
+    40,
+    20
+  ],
+  "answerCounts": [
+    25,
+    25,
+    25,
+    25
+  ],
+  "prospectiveStandalone": {
+    "counts": {
+      "total": 1330,
+      "practice": 240,
+      "mock": 1090,
+      "chapters": 19,
+      "practiceChapters": 19,
+      "mocks": 11
+    },
+    "v1": "cfcb1d64a7c281f9d7f349f66bfead14cc9286b91fb73e4954285e0a79a3f05d",
+    "v2": "1628651e9999ab14b54b26577d452e0a4def85965fbcb52e5139e510b406fb84",
+    "manifestBytes": 74298,
+    "shards": 63,
+    "indexDigest": "1371a6eddd967fc8ca379d2652ea539dec854cc1456b7dd6c7df6f4a0f5b9436",
+    "prior1230": true,
+    "prior10": true,
+    "priorPublicShards": true,
+    "newTopics": [
+      [
+        "ga-science",
+        "chemistry-solutions",
+        "Chemistry Solutions"
+      ],
+      [
+        "ga-science",
+        "physics-gravitation",
+        "Gravitation"
+      ]
+    ],
+    "sourceDigests": {
+      "mocks/chsl-2026-tier1-mock-03/english.json": "6b15b73f0f6e1ac75ec42baa28296740e864b49df27ec0977450c65876106b96",
+      "mocks/chsl-2026-tier1-mock-03/reasoning.json": "2030f88098bc133468638c9c11a751957c8141c8207997a71385ab5f59ec474a",
+      "mocks/chsl-2026-tier1-mock-03/quant.json": "cd6c610938f167248eb8587375cd5d02a0969af0cf271f38fa1afc7ba60a62ea",
+      "mocks/chsl-2026-tier1-mock-03/general-awareness.json": "97cd625d456d125897d4d2ada3804e80d8e4e58d5a714a0ba4498ce369867766",
+      "mocks/chsl-2026-tier1-mock-03/manifest.json": "3abbb40c82ec88f5e7ccd0aaef83925394a465064d0d677827c0e20d622406e9",
+      "source-index.json": "1371a6eddd967fc8ca379d2652ea539dec854cc1456b7dd6c7df6f4a0f5b9436"
+    }
+  }
+}
