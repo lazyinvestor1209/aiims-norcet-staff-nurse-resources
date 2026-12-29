@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m03-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "semantic-analogy",
+    "objective": "Recognise raw material to manufactured product relationship",
+    "difficulty": "easy",
+    "text": "Flour is to bread as clay is to which product?",
+    "options": [
+      "Glass",
+      "Brick",
+      "Paper",
+      "Cloth"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Glass is commonly made from silica-rich materials, not clay.",
+      "Flour is a raw ingredient used to make bread; clay is a raw material used to make bricks.",
+      "Paper is commonly made from cellulose fibres rather than clay.",
+      "Cloth is made from fibres such as cotton or wool, not clay."
+    ],
+    "rationale": "A. Incorrect. Glass is commonly made from silica-rich materials, not clay.\n\nB. Correct. Flour is a raw ingredient used to make bread; clay is a raw material used to make bricks.\n\nC. Incorrect. Paper is commonly made from cellulose fibres rather than clay.\n\nD. Incorrect. Cloth is made from fibres such as cotton or wool, not clay.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed for fresh set."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-classification",
+    "objective": "Identify a two-digit number equal to the square of its digit sum",
+    "difficulty": "easy",
+    "text": "Which number equals the square of the sum of its two digits?",
+    "options": [
+      "81",
+      "64",
+      "36",
+      "49"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "8+1=9 and 9²=81, which matches the original number.",
+      "6+4=10 and 10²=100, not 64.",
+      "3+6=9 and 9²=81, not 36.",
+      "4+9=13 and 13²=169, not 49."
+    ],
+    "rationale": "A. Correct. 8+1=9 and 9²=81, which matches the original number.\n\nB. Incorrect. 6+4=10 and 10²=100, not 64.\n\nC. Incorrect. 3+6=9 and 9²=81, not 36.\n\nD. Incorrect. 4+9=13 and 13²=169, not 49.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed for fresh set."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Count inclusive dates across a month boundary",
+    "difficulty": "easy",
+    "text": "A reading camp runs every day from 29 April through 3 May, including both dates. April has 30 days. How many days does it run?",
+    "options": [
+      "4",
+      "6",
+      "3",
+      "5"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Four omits one endpoint, but both the opening and closing dates count.",
+      "Six adds an extra date beyond the stated interval.",
+      "Three counts only the May dates and omits 29 and 30 April.",
+      "There are two April dates (29 and 30) and three May dates (1, 2 and 3): five days altogether."
+    ],
+    "rationale": "A. Incorrect. Four omits one endpoint, but both the opening and closing dates count.\n\nB. Incorrect. Six adds an extra date beyond the stated interval.\n\nC. Incorrect. Three counts only the May dates and omits 29 and 30 April.\n\nD. Correct. There are two April dates (29 and 30) and three May dates (1, 2 and 3): five days altogether.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed for fresh set."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "objective": "Find a six-letter word split into two ordinary three-letter words",
+    "difficulty": "easy",
+    "text": "Which word can be split after its third letter into two ordinary independent English words?",
+    "options": [
+      "PENCIL",
+      "SILVER",
+      "SUNSET",
+      "WINDOW"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The parts are PEN and CIL. CIL is not an ordinary independent English word.",
+      "The parts SIL and VER are not two ordinary independent English words.",
+      "SUNSET splits into SUN and SET, both ordinary English words.",
+      "The parts are WIN and DOW. DOW is not an ordinary independent English word in this context."
+    ],
+    "rationale": "A. Incorrect. The parts are PEN and CIL. CIL is not an ordinary independent English word.\n\nB. Incorrect. The parts SIL and VER are not two ordinary independent English words.\n\nC. Correct. SUNSET splits into SUN and SET, both ordinary English words.\n\nD. Incorrect. The parts are WIN and DOW. DOW is not an ordinary independent English word in this context.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed for fresh set."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "indexing",
+    "objective": "Identify the omitted label in a complete consecutive integer register",
+    "difficulty": "easy",
+    "text": "A register should contain every label from R14 through R19 exactly once. It currently contains R14, R15, R17, R18 and R19. Which single label is missing?",
+    "options": [
+      "R13",
+      "R16",
+      "R20",
+      "R15"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "R13 is outside the stated range.",
+      "The consecutive labels are R14, R15, R16, R17, R18, R19. Only R16 is missing.",
+      "R20 is outside the stated range.",
+      "R15 is already in the register."
+    ],
+    "rationale": "A. Incorrect. R13 is outside the stated range.\n\nB. Correct. The consecutive labels are R14, R15, R16, R17, R18, R19. Only R16 is missing.\n\nC. Incorrect. R20 is outside the stated range.\n\nD. Incorrect. R15 is already in the register.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed for fresh set."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Identify combined planar shape formed by joining two congruent semicircles along diameters",
+    "difficulty": "easy",
+    "text": "Two identical semicircular pieces are placed flat on a table with their straight edges exactly aligned and their curved parts on opposite sides. What outline do they form together?",
+    "options": [
+      "A triangle",
+      "A semicircle",
+      "A rectangle",
+      "A circle"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The two outer boundaries are curved, not three straight sides.",
+      "A single piece is a semicircle, but two equal halves are combined.",
+      "A rectangle would have four straight edges; the joined pieces do not.",
+      "The straight diameters become the internal join. The two curved halves complete a circular outline."
+    ],
+    "rationale": "A. Incorrect. The two outer boundaries are curved, not three straight sides.\n\nB. Incorrect. A single piece is a semicircle, but two equal halves are combined.\n\nC. Incorrect. A rectangle would have four straight edges; the joined pieces do not.\n\nD. Correct. The straight diameters become the internal join. The two curved halves complete a circular outline.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed for fresh set."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "statement-inference",
+    "objective": "Identify mutually incompatible exact and minimum counts for the same collection",
+    "difficulty": "easy",
+    "text": "Which pair of statements cannot both be true about the same box of cards at the same time?",
+    "options": [
+      "It contains exactly four blue cards; it contains at least five blue cards.",
+      "It contains at least four blue cards; it contains exactly five blue cards.",
+      "It contains exactly four blue cards; it contains fewer than six blue cards.",
+      "It contains no red cards; it contains three blue cards."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Exactly four excludes five or more, so these two statements are incompatible.",
+      "A count of five satisfies both exactly five and at least four.",
+      "Four is fewer than six, so both statements can be true.",
+      "Having three blue cards is compatible with having no red cards."
+    ],
+    "rationale": "A. Correct. Exactly four excludes five or more, so these two statements are incompatible.\n\nB. Incorrect. A count of five satisfies both exactly five and at least four.\n\nC. Incorrect. Four is fewer than six, so both statements can be true.\n\nD. Incorrect. Having three blue cards is compatible with having no red cards.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed for fresh set."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "letter-series",
+    "objective": "Continue a letter series that repeats each selected alternating alphabet letter twice",
+    "difficulty": "easy",
+    "text": "Each selected letter is written twice before moving two positions forward in the alphabet. Complete: A, A, C, C, E, E, __.",
+    "options": [
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "E has already been written twice, so its pair is complete.",
+      "F is only one alphabet position after E; the stated step is two.",
+      "Two alphabet positions after E is G. It is the first letter of the next pair.",
+      "H is three positions after E, not two."
+    ],
+    "rationale": "A. Incorrect. E has already been written twice, so its pair is complete.\n\nB. Incorrect. F is only one alphabet position after E; the stated step is two.\n\nC. Correct. Two alphabet positions after E is G. It is the first letter of the next pair.\n\nD. Incorrect. H is three positions after E, not two.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed for fresh set."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-classification",
+    "objective": "Sort numbers by digit sum with a specified numeric tie-break",
+    "difficulty": "easy",
+    "text": "Arrange the numbers 16, 23, 41 and 52 in increasing order of their digit sums. When sums are equal, place the smaller number first. Which number is second?",
+    "options": [
+      "23",
+      "41",
+      "16",
+      "52"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "23 has digit sum 5 and is smaller than 41, so it is first.",
+      "23 and 41 both have digit sum 5; 41 follows 23 and comes second.",
+      "16 has digit sum 7, so it follows both numbers with sum 5.",
+      "52 has digit sum 7 and is larger than 16, so it is last."
+    ],
+    "rationale": "A. Incorrect. 23 has digit sum 5 and is smaller than 41, so it is first.\n\nB. Correct. 23 and 41 both have digit sum 5; 41 follows 23 and comes second.\n\nC. Incorrect. 16 has digit sum 7, so it follows both numbers with sum 5.\n\nD. Incorrect. 52 has digit sum 7 and is larger than 16, so it is last.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed for fresh set."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "indexing",
+    "objective": "Track the next visible even-numbered page when turning a consecutive book spread",
+    "difficulty": "easy",
+    "text": "An ordinary book displays consecutive page numbers, with even numbers on the left and odd numbers on the right. The open spread has page 37 on the right. After turning one page forward, what number is on the left?",
+    "options": [
+      "36",
+      "37",
+      "39",
+      "38"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "36 is the left page of the current spread, not the next one.",
+      "37 is the current right page and is turned over.",
+      "39 is the right page of the next spread.",
+      "The next spread shows the consecutive pages 38 and 39, with even page 38 on the left."
+    ],
+    "rationale": "A. Incorrect. 36 is the left page of the current spread, not the next one.\n\nB. Incorrect. 37 is the current right page and is turned over.\n\nC. Incorrect. 39 is the right page of the next spread.\n\nD. Correct. The next spread shows the consecutive pages 38 and 39, with even page 38 on the left.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed for fresh set."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Determine minimum votes required to guarantee a strict plurality under worst-case allocation of remaining votes",
+    "difficulty": "medium",
+    "text": "Three candidates A, B and C currently have 14, 9 and 7 votes respectively. Exactly eight valid votes remain uncounted, and each must go to one of the three candidates. What is the smallest number of those eight votes that A needs to guarantee finishing strictly ahead of both rivals, regardless of how the other remaining votes are distributed?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "If A receives two, A finishes with 16. At most six remaining votes can go to either rival, so B can reach at most 15 and C at most 13. One vote is not enough because B could receive the other seven and finish with 16 against A's 15. Thus two is the minimum.",
+      "With one vote A would have 15. B could receive the other seven and finish with 16, so a win is not guaranteed.",
+      "Three votes guarantee a win, but two already suffice: B could reach at most 15 against A's 16.",
+      "Four votes are sufficient, but they are not the smallest guaranteed requirement; two suffice."
+    ],
+    "rationale": "A. Correct. If A receives two, A finishes with 16. At most six remaining votes can go to either rival, so B can reach at most 15 and C at most 13. One vote is not enough because B could receive the other seven and finish with 16 against A's 15. Thus two is the minimum.\n\nB. Incorrect. With one vote A would have 15. B could receive the other seven and finish with 16, so a win is not guaranteed.\n\nC. Incorrect. Three votes guarantee a win, but two already suffice: B could reach at most 15 against A's 16.\n\nD. Incorrect. Four votes are sufficient, but they are not the smallest guaranteed requirement; two suffice.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed for fresh set."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-completion",
+    "objective": "Count axis-aligned rectangles from a fixed corner that contain a specified cell",
+    "difficulty": "medium",
+    "text": "A rectangular grid has 4 rows and 5 columns of unit cells, numbered from the top and left. A rectangle must have its top-left corner at the top-left corner of cell (1,1), follow grid lines and contain all of cell (2,3). How many different rectangles meet these conditions?",
+    "options": [
+      "6",
+      "9",
+      "12",
+      "20"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Six would omit some valid combinations of rectangle heights and widths.",
+      "The ending row can be 2, 3 or 4, and the ending column can be 3, 4 or 5. The choices are independent, giving 3×3=9 rectangles.",
+      "Twelve counts an additional possibility beyond the three permitted ending rows or columns.",
+      "Twenty counts all 4×5 possible ending cells without requiring the rectangle to include cell (2,3)."
+    ],
+    "rationale": "A. Incorrect. Six would omit some valid combinations of rectangle heights and widths.\n\nB. Correct. The ending row can be 2, 3 or 4, and the ending column can be 3, 4 or 5. The choices are independent, giving 3×3=9 rectangles.\n\nC. Incorrect. Twelve counts an additional possibility beyond the three permitted ending rows or columns.\n\nD. Incorrect. Twenty counts all 4×5 possible ending cells without requiring the rectangle to include cell (2,3).",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed for fresh set."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Find minimum pairwise comparisons needed to identify the greatest of distinct quantities",
+    "difficulty": "medium",
+    "text": "Five differently weighted parcels have no marked weights. A balance comparison tells which of two chosen parcels is heavier. What is the smallest number of comparisons that always identifies the heaviest parcel?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "With two comparisons, at most two parcels can have been shown lighter than another. At least three candidates may remain.",
+      "Three comparisons can eliminate at most three candidates, so two may remain possible.",
+      "Every parcel except the heaviest must lose at least one comparison, requiring four. Compare a current heaviest candidate with each remaining parcel; four comparisons also suffice.",
+      "Five comparisons can be made, but the four-comparison method already guarantees the answer."
+    ],
+    "rationale": "A. Incorrect. With two comparisons, at most two parcels can have been shown lighter than another. At least three candidates may remain.\n\nB. Incorrect. Three comparisons can eliminate at most three candidates, so two may remain possible.\n\nC. Correct. Every parcel except the heaviest must lose at least one comparison, requiring four. Compare a current heaviest candidate with each remaining parcel; four comparisons also suffice.\n\nD. Incorrect. Five comparisons can be made, but the four-comparison method already guarantees the answer.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed for fresh set."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-analogy",
+    "objective": "Map an integer to the product of its distinct prime factors rather than including repetitions",
+    "difficulty": "medium",
+    "text": "The mapping 72 → 6 uses the product of its distinct prime factors, each counted once. Using the same mapping, what is 45 → ?",
+    "options": [
+      "3",
+      "5",
+      "45",
+      "15"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "3 is one prime factor of 45, but it omits the other factor 5.",
+      "5 is one prime factor, but it omits 3.",
+      "45 includes the repeated factor 3 twice: 45=3×3×5.",
+      "The distinct prime factors of 45 are 3 and 5, and their product is 15."
+    ],
+    "rationale": "A. Incorrect. 3 is one prime factor of 45, but it omits the other factor 5.\n\nB. Incorrect. 5 is one prime factor, but it omits 3.\n\nC. Incorrect. 45 includes the repeated factor 3 twice: 45=3×3×5.\n\nD. Correct. The distinct prime factors of 45 are 3 and 5, and their product is 15.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed for fresh set."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "clock-reasoning",
+    "objective": "Calculate displayed time of a steadily gaining clock over a known elapsed interval",
+    "difficulty": "medium",
+    "text": "A clock is set correctly at 8:00 a.m. It gains exactly 5 minutes for every hour of actual time. What will it display at actual noon the same day?",
+    "options": [
+      "11:40 a.m.",
+      "12:20 p.m.",
+      "12:05 p.m.",
+      "12:00 p.m."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "11:40 would correspond to losing 20 minutes, but the clock gains time.",
+      "Four actual hours pass. The clock gains 4×5=20 minutes, so it displays 12:20 p.m.",
+      "12:05 accounts for only one hour of gain rather than four.",
+      "12:00 ignores the clock's stated gain."
+    ],
+    "rationale": "A. Incorrect. 11:40 would correspond to losing 20 minutes, but the clock gains time.\n\nB. Correct. Four actual hours pass. The clock gains 4×5=20 minutes, so it displays 12:20 p.m.\n\nC. Incorrect. 12:05 accounts for only one hour of gain rather than four.\n\nD. Incorrect. 12:00 ignores the clock's stated gain.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed for fresh set."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "symbolic-operations",
+    "objective": "Infer symbol counts from a fixed total and additive symbol values",
+    "difficulty": "medium",
+    "text": "A circle is worth 1 point, a triangle 3 points and a square 5 points. A row contains four symbols, exactly one of which is a triangle. Its total score is 14. What are its symbol counts?",
+    "options": [
+      "1 circle, 1 triangle, 2 squares",
+      "2 circles, 1 triangle, 1 square",
+      "0 circles, 1 triangle, 3 squares",
+      "1 circle, 2 triangles, 1 square"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The count is four symbols and the score is 1+3+5+5=14, with exactly one triangle.",
+      "The score would be 1+1+3+5=10, not 14.",
+      "The score would be 3+5+5+5=18, not 14.",
+      "This contains two triangles rather than one, and its score is 1+3+3+5=12."
+    ],
+    "rationale": "A. Correct. The count is four symbols and the score is 1+3+5+5=14, with exactly one triangle.\n\nB. Incorrect. The score would be 1+1+3+5=10, not 14.\n\nC. Incorrect. The score would be 3+5+5+5=18, not 14.\n\nD. Incorrect. This contains two triangles rather than one, and its score is 1+3+3+5=12.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed for fresh set."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "data-sufficiency",
+    "objective": "Determine a combined collection total from two overlapping subtotals and a known overlap",
+    "difficulty": "medium",
+    "text": "A tray contains only red, blue and green counters, and there are exactly five blue counters. Find the total number of counters. Statement I: red and blue together total 12. Statement II: blue and green together total 14. Which information is sufficient?",
+    "options": [
+      "Statement I alone",
+      "Statement II alone",
+      "Either statement alone",
+      "Both statements together, but neither alone"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "I gives red=12−5=7, but green remains unknown.",
+      "II gives green=14−5=9, but red remains unknown.",
+      "Each statement alone leaves one colour count unspecified, so neither is individually sufficient.",
+      "Together I and II give red=7, blue=5 and green=9. The unique total is 21."
+    ],
+    "rationale": "A. Incorrect. I gives red=12−5=7, but green remains unknown.\n\nB. Incorrect. II gives green=14−5=9, but red remains unknown.\n\nC. Incorrect. Each statement alone leaves one colour count unspecified, so neither is individually sufficient.\n\nD. Correct. Together I and II give red=7, blue=5 and green=9. The unique total is 21.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed for fresh set."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Count permitted pairs across two different choice groups after excluding specified combinations",
+    "difficulty": "medium",
+    "text": "A student must choose one of three art workshops A, B, C and one of four science workshops P, Q, R, S. All pairs are allowed except A with P and B with Q. How many different permitted pairs are available?",
+    "options": [
+      "7",
+      "12",
+      "10",
+      "8"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Seven merely adds the number of workshops in the two groups; it does not count pairs.",
+      "Twelve is the unrestricted number of pairs, including the two forbidden ones.",
+      "There are 3×4=12 unrestricted pairs. Removing the two specified distinct pairs leaves 10.",
+      "Eight removes four pairs from the unrestricted total, but only two pairs are forbidden."
+    ],
+    "rationale": "A. Incorrect. Seven merely adds the number of workshops in the two groups; it does not count pairs.\n\nB. Incorrect. Twelve is the unrestricted number of pairs, including the two forbidden ones.\n\nC. Correct. There are 3×4=12 unrestricted pairs. Removing the two specified distinct pairs leaves 10.\n\nD. Incorrect. Eight removes four pairs from the unrestricted total, but only two pairs are forbidden.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed for fresh set."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Decode a binary-style four-position weighted indicator by summing selected place values",
+    "difficulty": "medium",
+    "text": "A four-position code has position values 8, 4, 2 and 1 from left to right. A 1 includes its position value in the total, and a 0 excludes it. What total does the code 1011 represent?",
+    "options": [
+      "9",
+      "11",
+      "13",
+      "15"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Nine includes 8 and 1 but omits the selected value 2.",
+      "The selected values are 8, 2 and 1, giving 11.",
+      "Thirteen would include 8, 4 and 1. The 4 position is marked 0 and the 2 position is marked 1.",
+      "Fifteen includes all four values, but the second position is excluded."
+    ],
+    "rationale": "A. Incorrect. Nine includes 8 and 1 but omits the selected value 2.\n\nB. Correct. The selected values are 8, 2 and 1, giving 11.\n\nC. Incorrect. Thirteen would include 8, 4 and 1. The 4 position is marked 0 and the 2 position is marked 1.\n\nD. Incorrect. Fifteen includes all four values, but the second position is excluded.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed for fresh set."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "spatial-orientation",
+    "objective": "Track a marker around numbered cyclic positions with clockwise and anticlockwise moves",
+    "difficulty": "medium",
+    "text": "Six positions are numbered 1 through 6 in clockwise order around a circle. A marker starts at position 5. It moves eight steps clockwise, then three steps anticlockwise. A step goes to the next position, including from 6 to 1 when moving clockwise. Where does it finish?",
+    "options": [
+      "4",
+      "2",
+      "6",
+      "5"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Eight clockwise steps have the same effect as two clockwise steps, taking the marker 5→6→1. Three anticlockwise steps then give 1→6→5→4.",
+      "Two is not reached by taking the stated two movements in opposite directions.",
+      "Six is an intermediate position, not the position remaining after all eleven steps.",
+      "Five is the starting position and would require zero net displacement around the six-position circle."
+    ],
+    "rationale": "A. Correct. Eight clockwise steps have the same effect as two clockwise steps, taking the marker 5→6→1. Three anticlockwise steps then give 1→6→5→4.\n\nB. Incorrect. Two is not reached by taking the stated two movements in opposite directions.\n\nC. Incorrect. Six is an intermediate position, not the position remaining after all eleven steps.\n\nD. Incorrect. Five is the starting position and would require zero net displacement around the six-position circle.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed for fresh set."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-r21",
+    "chapterId": "reasoning-logical",
+    "topicId": "critical-thinking",
+    "objective": "Choose minimum card inspections needed to test two shape-to-parity rules for possible counterexamples",
+    "difficulty": "difficult",
+    "text": "Four cards each have a shape on one side (triangle, square or circle) and a positive whole number on the other. Their visible faces show a triangle, a circle, 8 and 7 respectively. The rules are: every triangle must have an even number, and every square must have an odd number. There is no restriction on circles. Which is the smallest set of cards that must be turned over to check whether all four cards obey both rules?",
+    "options": [
+      "Triangle and 8",
+      "Triangle and 7",
+      "Triangle, 8 and 7",
+      "All four cards"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The triangle and 8 must be checked, but 7 could conceal a triangle and violate the triangle-even rule.",
+      "The triangle and 7 must be checked, but 8 could conceal a square and violate the square-odd rule.",
+      "The triangle must be checked for an even number. The 8 must be checked because its hidden shape might be a square; the 7 must be checked because its hidden shape might be a triangle. The visible circle cannot violate either rule, so these three checks are necessary and sufficient.",
+      "The visible circle has no number restriction and does not need to be checked. Turning it over adds an unnecessary inspection."
+    ],
+    "rationale": "A. Incorrect. The triangle and 8 must be checked, but 7 could conceal a triangle and violate the triangle-even rule.\n\nB. Incorrect. The triangle and 7 must be checked, but 8 could conceal a square and violate the square-odd rule.\n\nC. Correct. The triangle must be checked for an even number. The 8 must be checked because its hidden shape might be a square; the 7 must be checked because its hidden shape might be a triangle. The visible circle cannot violate either rule, so these three checks are necessary and sufficient.\n\nD. Incorrect. The visible circle has no number restriction and does not need to be checked. Turning it over adds an unnecessary inspection.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed for fresh set."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-r22",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Count monotone grid paths excluding those through a blocked cell",
+    "difficulty": "difficult",
+    "text": "A grid has 3 rows and 4 columns. Starting in cell (1,1), a marker must reach (3,4), moving only one cell right or down at each step. Cell (2,3) is blocked. How many different valid paths are possible?",
+    "options": [
+      "10",
+      "6",
+      "5",
+      "4"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Ten counts all unrestricted paths, including those that enter the blocked cell.",
+      "Six is the number of paths through the blocked cell, not the number avoiding it.",
+      "Five is not the difference between the unrestricted total and the number of blocked paths.",
+      "There are ten unrestricted paths (choose two down steps among five). Three paths reach (2,3), and two continue from there to (3,4), so six paths are blocked. Ten minus six leaves four valid paths."
+    ],
+    "rationale": "A. Incorrect. Ten counts all unrestricted paths, including those that enter the blocked cell.\n\nB. Incorrect. Six is the number of paths through the blocked cell, not the number avoiding it.\n\nC. Incorrect. Five is not the difference between the unrestricted total and the number of blocked paths.\n\nD. Correct. There are ten unrestricted paths (choose two down steps among five). Three paths reach (2,3), and two continue from there to (3,4), so six paths are blocked. Ten minus six leaves four valid paths.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed for fresh set."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-r23",
+    "chapterId": "reasoning-logical",
+    "topicId": "decision-making",
+    "objective": "Minimise travel-pass cost by comparing consecutive-day coverage with single-day tickets",
+    "difficulty": "difficult",
+    "text": "A student must travel on days 1, 2, 4, 5 and 8 of a month. A one-day ticket costs ₹40, a pass covering three consecutive calendar days costs ₹90, and a pass covering five consecutive calendar days costs ₹120. Passes can begin on any required day, and unused days have no refund. What is the minimum total cost?",
+    "options": [
+      "₹120",
+      "₹160",
+      "₹170",
+      "₹200"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "A five-day pass costing ₹120 cannot cover both the first and last required travel dates; at least one additional ticket is needed.",
+      "A five-day pass for days 1–5 covers four travel days for ₹120, and a one-day ticket for day 8 adds ₹40. No three-day pass covers more than two required dates, so replacing such a pass with single tickets saves money. Without a five-day pass all five single tickets cost ₹200; one five-day pass and at least one extra ticket costs at least ₹160.",
+      "₹170 is more than the feasible ₹160 plan, and does not correspond to a lower-cost complete coverage plan.",
+      "₹200 covers all five required days with single tickets, but a five-day pass plus one single ticket costs less."
+    ],
+    "rationale": "A. Incorrect. A five-day pass costing ₹120 cannot cover both the first and last required travel dates; at least one additional ticket is needed.\n\nB. Correct. A five-day pass for days 1–5 covers four travel days for ₹120, and a one-day ticket for day 8 adds ₹40. No three-day pass covers more than two required dates, so replacing such a pass with single tickets saves money. Without a five-day pass all five single tickets cost ₹200; one five-day pass and at least one extra ticket costs at least ₹160.\n\nC. Incorrect. ₹170 is more than the feasible ₹160 plan, and does not correspond to a lower-cost complete coverage plan.\n\nD. Incorrect. ₹200 covers all five required days with single tickets, but a five-day pass plus one single ticket costs less.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed for fresh set."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-r24",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Count ordered arrangements with one required precedence and one adjacent two-item block",
+    "difficulty": "difficult",
+    "text": "Four different files A, B, C and D are arranged in a row. A must be somewhere before B. Files C and D must be next to each other in either order. How many different arrangements satisfy both rules?",
+    "options": [
+      "6",
+      "12",
+      "8",
+      "4"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Treat C and D as one block. The three units are A, B and the block; six unit orders are possible, and exactly three put A before B. Each permits two internal block orders, so 3×2=6.",
+      "Twelve counts both orders of A and B as well as both orders inside the block, ignoring the required precedence.",
+      "Eight does not follow from the six unit arrangements with half retained and two internal block orders.",
+      "Four omits valid placements of the block before, between or after the ordered files A and B."
+    ],
+    "rationale": "A. Correct. Treat C and D as one block. The three units are A, B and the block; six unit orders are possible, and exactly three put A before B. Each permits two internal block orders, so 3×2=6.\n\nB. Incorrect. Twelve counts both orders of A and B as well as both orders inside the block, ignoring the required precedence.\n\nC. Incorrect. Eight does not follow from the six unit arrangements with half retained and two internal block orders.\n\nD. Incorrect. Four omits valid placements of the block before, between or after the ordered files A and B.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed for fresh set."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-r25",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-completion",
+    "objective": "Infer a cell-equality invariant across multiple valid 4×4 all-different grid completions",
+    "difficulty": "difficult",
+    "text": "In a 4×4 puzzle each row, each column and each of the four 2×2 corner blocks must contain digits 1, 2, 3 and 4 exactly once. Dots are empty cells. The rows are: 1 . . 4 / . 4 . . / . . 4 . / 4 . . 1. Which two cells must contain equal digits in every valid completion?",
+    "options": [
+      "(1,2) and (3,4)",
+      "(1,3) and (3,1)",
+      "(1,2) and (3,1)",
+      "(2,4) and (4,2)"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Let row 1 be 1,x,y,4, where x and y are the two distinct digits 2 and 3. The remaining rules force row 3 to be x,1,4,y. Thus these cells contain x and y, which differ.",
+      "Row 1 column 3 is y. Row 3 column 1 is x, the other digit, so these cells differ.",
+      "The top-left block forces row 2 column 1 to be y. Column 1 therefore forces row 3 column 1 to be x. Row 1 column 2 is also x, so they are always equal.",
+      "Row 2 must be y,4,1,x, and row 4 must be 4,y,x,1. These cells contain x and y respectively, which differ."
+    ],
+    "rationale": "A. Incorrect. Let row 1 be 1,x,y,4, where x and y are the two distinct digits 2 and 3. The remaining rules force row 3 to be x,1,4,y. Thus these cells contain x and y, which differ.\n\nB. Incorrect. Row 1 column 3 is y. Row 3 column 1 is x, the other digit, so these cells differ.\n\nC. Correct. The top-left block forces row 2 column 1 to be y. Column 1 therefore forces row 3 column 1 to be x. Row 1 column 2 is also x, so they are always equal.\n\nD. Incorrect. Row 2 must be y,4,1,x, and row 4 must be 4,y,x,1. These cells contain x and y respectively, which differ.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Independent content review passed for fresh set."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  }
+]

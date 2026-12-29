@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m03-g01",
+    "chapterId": "ga-history",
+    "topicId": "national-movement",
+    "objective": "Identify Swaraj Party founding leaders",
+    "difficulty": "easy",
+    "text": "Which pair of leaders established the Swaraj Party after the suspension of the Non-Cooperation Movement?",
+    "options": [
+      "C. R. Das and Motilal Nehru",
+      "Bal Gangadhar Tilak and Annie Besant",
+      "Lala Lajpat Rai and Bhagat Singh",
+      "Mahatma Gandhi and Vallabhbhai Patel"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Das and Motilal Nehru formed the Swaraj Party to enter legislative councils and oppose colonial policies from within.",
+      "Tilak and Besant are associated with the Home Rule movement, not founding the Swaraj Party.",
+      "These leaders are not the founding pair of the Swaraj Party.",
+      "Gandhi and Patel led major nationalist campaigns but were not the founding pair of the Swaraj Party."
+    ],
+    "rationale": "A. Correct. Das and Motilal Nehru formed the Swaraj Party to enter legislative councils and oppose colonial policies from within.\n\nB. Incorrect. Tilak and Besant are associated with the Home Rule movement, not founding the Swaraj Party.\n\nC. Incorrect. These leaders are not the founding pair of the Swaraj Party.\n\nD. Incorrect. Gandhi and Patel led major nationalist campaigns but were not the founding pair of the Swaraj Party.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive question, not PYQ. Concept references: https://ncert.nic.in/textbook/pdf/jess302.pdf#page=10. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-g02",
+    "chapterId": "ga-polity",
+    "topicId": "fundamental-rights",
+    "objective": "Identify Art21A age range",
+    "difficulty": "easy",
+    "text": "What age group is explicitly covered by the right to free and compulsory education in Article 21A?",
+    "options": [
+      "3–6 years",
+      "14–18 years",
+      "6–14 years",
+      "5–18 years"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Younger children fall under a different early-childhood provision.",
+      "This older range is not the stated constitutional group.",
+      "Article 21A covers ages six through fourteen.",
+      "This broader interval is not the wording of Article 21A."
+    ],
+    "rationale": "A. Incorrect. Younger children fall under a different early-childhood provision.\n\nB. Incorrect. This older range is not the stated constitutional group.\n\nC. Correct. Article 21A covers ages six through fourteen.\n\nD. Incorrect. This broader interval is not the wording of Article 21A.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive question, not PYQ. Concept references: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=42. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-g03",
+    "chapterId": "ga-science",
+    "topicId": "plant-biology",
+    "objective": "Recognise plant meristematic tissue as source of new cells for continued growth",
+    "difficulty": "easy",
+    "text": "Which plant tissue contains actively dividing cells that enable continued growth?",
+    "options": [
+      "Mature cork",
+      "Mature sclerenchyma fibres",
+      "Mature vessel elements",
+      "Meristematic tissue"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Mature cork cells are protective and generally dead; they do not provide the actively dividing growth tissue.",
+      "Mature sclerenchyma fibres provide mechanical support and do not normally divide.",
+      "Mature vessel elements conduct water and usually lack living cell contents, so they cannot keep dividing.",
+      "Meristematic cells keep dividing to produce new plant cells. Growth continues in specific regions containing meristems."
+    ],
+    "rationale": "A. Incorrect. Mature cork cells are protective and generally dead; they do not provide the actively dividing growth tissue.\n\nB. Incorrect. Mature sclerenchyma fibres provide mechanical support and do not normally divide.\n\nC. Incorrect. Mature vessel elements conduct water and usually lack living cell contents, so they cannot keep dividing.\n\nD. Correct. Meristematic cells keep dividing to produce new plant cells. Growth continues in specific regions containing meristems.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive question, not PYQ. Concept references: https://ncert.nic.in/textbook/pdf/kebo110.pdf#page=6. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-g04",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-state-changes",
+    "objective": "Identify solid-to-vapour state change without liquid phase",
+    "difficulty": "easy",
+    "text": "A piece of solid camphor gradually disappears without forming a liquid pool. Which process explains this change?",
+    "options": [
+      "Freezing",
+      "Sublimation",
+      "Melting",
+      "Condensation"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Freezing changes a liquid into a solid.",
+      "Sublimation changes a solid directly into vapour without forming a liquid phase; camphor can undergo this process.",
+      "Melting changes a solid into liquid; the question states that no liquid forms.",
+      "Condensation changes vapour into liquid."
+    ],
+    "rationale": "A. Incorrect. Freezing changes a liquid into a solid.\n\nB. Correct. Sublimation changes a solid directly into vapour without forming a liquid phase; camphor can undergo this process.\n\nC. Incorrect. Melting changes a solid into liquid; the question states that no liquid forms.\n\nD. Incorrect. Condensation changes vapour into liquid.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive question, not PYQ. Concept references: https://ncert.nic.in/textbook/pdf/iesc105.pdf#page=13. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-g05",
+    "chapterId": "ga-geography",
+    "topicId": "coral-reefs",
+    "objective": "Recognise material forming hard coral reef skeletons",
+    "difficulty": "easy",
+    "text": "What mineral compound forms the hard skeleton deposited by reef-building coral animals?",
+    "options": [
+      "Sodium chloride",
+      "Calcium carbonate",
+      "Iron sulphide",
+      "Potassium nitrate"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Sodium chloride is a dissolved salt abundant in seawater, not the principal hard coral skeleton material.",
+      "Coral polyps deposit calcium carbonate, and these skeletons accumulate to form reefs.",
+      "Iron sulphide is a mineral compound of iron and sulphur, not the main material of coral skeletons.",
+      "Potassium nitrate is a soluble salt and is not the principal skeleton material of reef-building corals."
+    ],
+    "rationale": "A. Incorrect. Sodium chloride is a dissolved salt abundant in seawater, not the principal hard coral skeleton material.\n\nB. Correct. Coral polyps deposit calcium carbonate, and these skeletons accumulate to form reefs.\n\nC. Incorrect. Iron sulphide is a mineral compound of iron and sulphur, not the main material of coral skeletons.\n\nD. Incorrect. Potassium nitrate is a soluble salt and is not the principal skeleton material of reef-building corals.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive question, not PYQ. Concept references: https://www.ncert.nic.in/textbook/pdf/iess102.pdf#page=8. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-g06",
+    "chapterId": "ga-culture",
+    "topicId": "traditional-theatre",
+    "objective": "Identify region of Kutiyattam",
+    "difficulty": "easy",
+    "text": "Kutiyattam, a surviving Sanskrit theatrical tradition, belongs especially to which state?",
+    "options": [
+      "Kerala",
+      "Punjab",
+      "Rajasthan",
+      "Bihar"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Kutiyattam blends Sanskrit theatre and traditional performance practices of Kerala.",
+      "Punjab is not the region identified for Kutiyattam.",
+      "Rajasthan has distinct performance traditions, not this regional form.",
+      "Bihar is not the region identified for Kutiyattam."
+    ],
+    "rationale": "A. Correct. Kutiyattam blends Sanskrit theatre and traditional performance practices of Kerala.\n\nB. Incorrect. Punjab is not the region identified for Kutiyattam.\n\nC. Incorrect. Rajasthan has distinct performance traditions, not this regional form.\n\nD. Incorrect. Bihar is not the region identified for Kutiyattam.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive question, not PYQ. Concept references: https://ich.unesco.org/en/RL/kutiyattam-sanskrit-theatre-00010?RL=00010. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-g07",
+    "chapterId": "ga-culture",
+    "topicId": "epic-performance",
+    "objective": "Recognise Ramlila epic",
+    "difficulty": "easy",
+    "text": "Which epic's story is re-enacted in the traditional Ramlila performances held around Dussehra?",
+    "options": [
+      "Mahabharata",
+      "Silappadikaram",
+      "Manimekalai",
+      "Ramayana"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Mahabharata recounts the Pandava-Kaurava narrative, not Ramlila.",
+      "Silappadikaram is a Tamil epic centred on Kannagi.",
+      "Manimekalai is another Tamil epic.",
+      "Ramlila dramatizes the story of Rama from the Ramayana tradition."
+    ],
+    "rationale": "A. Incorrect. Mahabharata recounts the Pandava-Kaurava narrative, not Ramlila.\n\nB. Incorrect. Silappadikaram is a Tamil epic centred on Kannagi.\n\nC. Incorrect. Manimekalai is another Tamil epic.\n\nD. Correct. Ramlila dramatizes the story of Rama from the Ramayana tradition.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive question, not PYQ. Concept references: https://ich.unesco.org/en/RL/ramlila-the-traditional-performance-of-the-ramayana-00110 ; https://ccrtindia.gov.in/literary-arts/. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-g08",
+    "chapterId": "ga-history",
+    "topicId": "mauryan-monuments",
+    "objective": "Identify ruler commissioning Sanchi Stupa",
+    "difficulty": "easy",
+    "text": "Which Mauryan ruler commissioned the original Great Stupa at Sanchi?",
+    "options": [
+      "Harsha",
+      "Kanishka",
+      "Ashoka",
+      "Samudragupta"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Harsha ruled centuries after the Mauryas.",
+      "Kanishka belonged to the Kushan dynasty.",
+      "Ashoka commissioned the original stupa in the Mauryan era.",
+      "Samudragupta belonged to the Gupta dynasty."
+    ],
+    "rationale": "A. Incorrect. Harsha ruled centuries after the Mauryas.\n\nB. Incorrect. Kanishka belonged to the Kushan dynasty.\n\nC. Correct. Ashoka commissioned the original stupa in the Mauryan era.\n\nD. Incorrect. Samudragupta belonged to the Gupta dynasty.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive question, not PYQ. Concept references: https://ncert.nic.in/textbook/pdf/jewe208.pdf#page=11. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-g09",
+    "chapterId": "ga-history",
+    "topicId": "national-movement",
+    "objective": "Identify Congress Lahore 1929 demand",
+    "difficulty": "easy",
+    "text": "Which goal did the Indian National Congress formally adopt at its Lahore session in December 1929?",
+    "options": [
+      "Permanent dominion status",
+      "Separate electorates",
+      "Complete independence",
+      "Renewed Company rule"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Dominion status was considered inadequate by this session.",
+      "Separate electorates were a different constitutional issue.",
+      "The Lahore session formally adopted Purna Swaraj, complete independence.",
+      "Company rule had ended long before 1929."
+    ],
+    "rationale": "A. Incorrect. Dominion status was considered inadequate by this session.\n\nB. Incorrect. Separate electorates were a different constitutional issue.\n\nC. Correct. The Lahore session formally adopted Purna Swaraj, complete independence.\n\nD. Incorrect. Company rule had ended long before 1929.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive question, not PYQ. Concept references: https://ncert.nic.in/textbook/pdf/jess302.pdf#page=11. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-g10",
+    "chapterId": "ga-science",
+    "topicId": "physics-sound",
+    "objective": "Recognise decibel as the unit commonly used for sound level",
+    "difficulty": "easy",
+    "text": "A sound-level meter reads 65 dB. What does dB stand for?",
+    "options": [
+      "Degree Celsius",
+      "Dioptre",
+      "Dyne",
+      "Decibel"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Degree Celsius is used for temperature, not sound level.",
+      "Dioptre measures optical power of a lens, not sound level.",
+      "Dyne is a force unit in the CGS system, not a sound-level unit.",
+      "dB means decibel, a unit commonly used when expressing sound level."
+    ],
+    "rationale": "A. Incorrect. Degree Celsius is used for temperature, not sound level.\n\nB. Incorrect. Dioptre measures optical power of a lens, not sound level.\n\nC. Incorrect. Dyne is a force unit in the CGS system, not a sound-level unit.\n\nD. Correct. dB means decibel, a unit commonly used when expressing sound level.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive question, not PYQ. Concept references: https://ncert.nic.in/textbook/pdf/iesc110.pdf#page=16. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-g11",
+    "chapterId": "ga-history",
+    "topicId": "colonial-economy",
+    "objective": "Infer incentive under fixed revenue demand",
+    "difficulty": "medium",
+    "text": "Under the Permanent Settlement of 1793, the amount payable to the Company was fixed. If land production and the zamindar's rent collections rose while the fixed revenue stayed unchanged, who retained the extra rent, assuming no other costs changed?",
+    "options": [
+      "Zamindar",
+      "Peasants automatically",
+      "Company only",
+      "Village headman automatically"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The zamindar collected rents and retained the increase above the fixed payment.",
+      "The settlement did not automatically pass higher rent collections to the cultivator.",
+      "The Company received the fixed revenue, not the growth in rents.",
+      "Village headmen were associated with another settlement mechanism, not automatic recipients here."
+    ],
+    "rationale": "A. Correct. The zamindar collected rents and retained the increase above the fixed payment.\n\nB. Incorrect. The settlement did not automatically pass higher rent collections to the cultivator.\n\nC. Incorrect. The Company received the fixed revenue, not the growth in rents.\n\nD. Incorrect. Village headmen were associated with another settlement mechanism, not automatic recipients here.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive question, not PYQ. Concept references: https://ncert.nic.in/textbook/pdf/hess203.pdf#page=3. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-g12",
+    "chapterId": "ga-culture",
+    "topicId": "traditional-theatre",
+    "objective": "Identify Mudiyettu story tradition",
+    "difficulty": "medium",
+    "text": "A Kerala village stages a temple ritual drama representing the story of Kali and Darika. Which performance tradition is this?",
+    "options": [
+      "Yakshagana",
+      "Mudiyettu",
+      "Therukoothu",
+      "Nautanki"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Yakshagana is a distinct theatre tradition chiefly associated with Karnataka, not this Kerala ritual drama.",
+      "Mudiyettu is the community ritual drama about Kali and Darika.",
+      "Therukoothu is a traditional street theatre of Tamil Nadu, not this Kerala temple ritual.",
+      "Nautanki is a popular folk theatre tradition of northern India, not this Kerala ritual."
+    ],
+    "rationale": "A. Incorrect. Yakshagana is a distinct theatre tradition chiefly associated with Karnataka, not this Kerala ritual drama.\n\nB. Correct. Mudiyettu is the community ritual drama about Kali and Darika.\n\nC. Incorrect. Therukoothu is a traditional street theatre of Tamil Nadu, not this Kerala temple ritual.\n\nD. Incorrect. Nautanki is a popular folk theatre tradition of northern India, not this Kerala ritual.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive question, not PYQ. Concept references: https://ich.unesco.org/en/decisions/5.COM/6.17. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-g13",
+    "chapterId": "ga-polity",
+    "topicId": "fundamental-duties",
+    "objective": "Apply citizen duty Art51A(g)",
+    "difficulty": "medium",
+    "text": "A citizen group voluntarily removes litter from a lake and campaigns to protect local wildlife. Which provision most directly describes this as a Fundamental Duty of citizens?",
+    "options": [
+      "Article 48A",
+      "Article 49",
+      "Article 17",
+      "Article 51A(g)"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Article 48A is a directive addressed to the State rather than a citizen's Fundamental Duty.",
+      "Article 49 directs the State to protect nationally important monuments, not the citizens’ environmental duty.",
+      "Article 17 abolishes untouchability.",
+      "Article 51A(g) concerns citizens' responsibility toward nature and animals."
+    ],
+    "rationale": "A. Incorrect. Article 48A is a directive addressed to the State rather than a citizen's Fundamental Duty.\n\nB. Incorrect. Article 49 directs the State to protect nationally important monuments, not the citizens’ environmental duty.\n\nC. Incorrect. Article 17 abolishes untouchability.\n\nD. Correct. Article 51A(g) concerns citizens' responsibility toward nature and animals.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive question, not PYQ. Concept references: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=56 ; https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=55 ; https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=54. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-g14",
+    "chapterId": "ga-economy",
+    "topicId": "foreign-exchange",
+    "objective": "Compute effect of domestic currency depreciation on unchanged foreign-currency invoice",
+    "difficulty": "medium",
+    "text": "The exchange rate changes from ₹70 per US dollar to ₹75 per US dollar. An importer still owes exactly USD 200. Ignoring fees, by how much does the rupee payment increase?",
+    "options": [
+      "₹500",
+      "₹14,000",
+      "₹1,000",
+      "₹15,000"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "₹500 would apply the ₹5 increase to only 100 dollars, not the full invoice.",
+      "₹14,000 was the original invoice value at the old exchange rate, not the increase.",
+      "Each dollar now costs ₹5 more. For USD 200, the increase is ₹5×200=₹1,000.",
+      "₹15,000 is the revised total payment, not its increase."
+    ],
+    "rationale": "A. Incorrect. ₹500 would apply the ₹5 increase to only 100 dollars, not the full invoice.\n\nB. Incorrect. ₹14,000 was the original invoice value at the old exchange rate, not the increase.\n\nC. Correct. Each dollar now costs ₹5 more. For USD 200, the increase is ₹5×200=₹1,000.\n\nD. Incorrect. ₹15,000 is the revised total payment, not its increase.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive question, not PYQ. Concept references: https://ncert.nic.in/textbook/pdf/leec106.pdf#page=2. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-g15",
+    "chapterId": "ga-geography",
+    "topicId": "indian-climate",
+    "objective": "Identify hot dry summer wind of northern India",
+    "difficulty": "medium",
+    "text": "During a summer afternoon in the northern plains of India, a weather observer reports a strong, very hot and dry local wind. Which named wind best matches these conditions?",
+    "options": [
+      "Western disturbance",
+      "Loo",
+      "Retreating monsoon",
+      "Sea breeze"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Western disturbances are weather systems associated with winter precipitation, not this named dry summer wind.",
+      "The loo is a very hot and dry summer wind of northern India, especially during afternoons.",
+      "The retreating monsoon occurs as the monsoon withdraws, not as this hot summer local wind.",
+      "A sea breeze carries air inland from the sea and is not the characteristic hot dry inland wind described."
+    ],
+    "rationale": "A. Incorrect. Western disturbances are weather systems associated with winter precipitation, not this named dry summer wind.\n\nB. Correct. The loo is a very hot and dry summer wind of northern India, especially during afternoons.\n\nC. Incorrect. The retreating monsoon occurs as the monsoon withdraws, not as this hot summer local wind.\n\nD. Incorrect. A sea breeze carries air inland from the sea and is not the characteristic hot dry inland wind described.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive question, not PYQ. Concept references: https://ncert.nic.in/textbook/pdf/kegy104.pdf#page=9. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-g16",
+    "chapterId": "ga-science",
+    "topicId": "physics-optics",
+    "objective": "Convert signed focal length into lens power",
+    "difficulty": "medium",
+    "text": "An ideal concave lens has focal length −20 cm. What is its power?",
+    "options": [
+      "−5 D",
+      "−0.05 D",
+      "+0.2 D",
+      "+5 D"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "−20 cm is −0.20 m; power =1/(−0.20)=−5 dioptres.",
+      "The reciprocal must use metres, not centimetres.",
+      "Neither the sign nor reciprocal calculation is correct.",
+      "The sign would suit a converging lens, not the stated lens."
+    ],
+    "rationale": "A. Correct. −20 cm is −0.20 m; power =1/(−0.20)=−5 dioptres.\n\nB. Incorrect. The reciprocal must use metres, not centimetres.\n\nC. Incorrect. Neither the sign nor reciprocal calculation is correct.\n\nD. Incorrect. The sign would suit a converging lens, not the stated lens.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive question, not PYQ. Concept references: https://ncert.nic.in/textbook/pdf/jesc109.pdf#page=24 ; https://ncert.nic.in/textbook/pdf/leph201.pdf#page=16. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-g17",
+    "chapterId": "ga-economy",
+    "topicId": "public-finance",
+    "objective": "Distinguish revenue deficit from fiscal measures",
+    "difficulty": "medium",
+    "text": "A hypothetical budget has revenue receipts ₹420 crore, revenue expenditure ₹470 crore and capital expenditure ₹90 crore. What is the revenue deficit?",
+    "options": [
+      "₹90 crore",
+      "₹140 crore",
+      "₹50 crore",
+      "₹470 crore"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This is capital expenditure, not the difference.",
+      "This includes capital spending, which does not belong in revenue deficit.",
+      "Revenue deficit = revenue expenditure minus revenue receipts = 470−420.",
+      "This is revenue expenditure before deducting revenue receipts."
+    ],
+    "rationale": "A. Incorrect. This is capital expenditure, not the difference.\n\nB. Incorrect. This includes capital spending, which does not belong in revenue deficit.\n\nC. Correct. Revenue deficit = revenue expenditure minus revenue receipts = 470−420.\n\nD. Incorrect. This is revenue expenditure before deducting revenue receipts.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive question, not PYQ. Concept references: https://ncert.nic.in/textbook/pdf/leec105.pdf#page=6. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-g18",
+    "chapterId": "ga-history",
+    "topicId": "colonial-legal-reforms",
+    "objective": "Identify Rowlatt Act detention power",
+    "difficulty": "medium",
+    "text": "Why did the Rowlatt legislation of 1919 provoke opposition among Indian nationalists?",
+    "options": [
+      "It permitted detention of political prisoners without trial",
+      "It immediately abolished colonial taxation",
+      "It provided universal adult voting",
+      "It ended British administrative authority"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "It allowed detention without ordinary trial safeguards, provoking protest.",
+      "The law was a repressive measure, not abolition of tax.",
+      "It expanded coercive authority rather than universal suffrage.",
+      "British colonial authority continued."
+    ],
+    "rationale": "A. Correct. It allowed detention without ordinary trial safeguards, provoking protest.\n\nB. Incorrect. The law was a repressive measure, not abolition of tax.\n\nC. Incorrect. It expanded coercive authority rather than universal suffrage.\n\nD. Incorrect. British colonial authority continued.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive question, not PYQ. Concept references: https://ncert.nic.in/textbook/pdf/jess302.pdf#page=3. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-g19",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-ph",
+    "objective": "Infer acidic aqueous ammonium chloride solution",
+    "difficulty": "medium",
+    "text": "At room temperature a student dissolves ammonium chloride in water. Why is the resulting solution acidic?",
+    "options": [
+      "Chloride ions produce large amounts of hydroxide",
+      "The salt never dissolves into ions",
+      "Ammonium chloride is a strong base",
+      "Ammonium ions react with water and increase hydronium concentration"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Chloride is the conjugate base of a strong acid and has little basic hydrolysis.",
+      "The soluble salt dissociates into ions.",
+      "The salt is not a strong base; its ammonium ion behaves as a weak acid.",
+      "The ammonium ion transfers a proton to water, increasing hydronium and lowering pH below neutral."
+    ],
+    "rationale": "A. Incorrect. Chloride is the conjugate base of a strong acid and has little basic hydrolysis.\n\nB. Incorrect. The soluble salt dissociates into ions.\n\nC. Incorrect. The salt is not a strong base; its ammonium ion behaves as a weak acid.\n\nD. Correct. The ammonium ion transfers a proton to water, increasing hydronium and lowering pH below neutral.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive question, not PYQ. Concept references: https://ncert.nic.in/textbook/pdf/kech106.pdf#page=35. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-g20",
+    "chapterId": "ga-polity",
+    "topicId": "finance-commission",
+    "objective": "Apply ordinary Article280 schedule",
+    "difficulty": "medium",
+    "text": "Under Article 280(1), after the first Finance Commission, when is another ordinarily constituted, unless the President considers an earlier date necessary?",
+    "options": [
+      "Every two years",
+      "Every five years",
+      "Every ten years",
+      "Every three years"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Two years concerned the original constitutional deadline, not later intervals.",
+      "Article 280 calls for a commission every fifth year or earlier if required by the President.",
+      "Ten years is not the prescribed interval.",
+      "Three years is not the subsequent schedule."
+    ],
+    "rationale": "A. Incorrect. Two years concerned the original constitutional deadline, not later intervals.\n\nB. Correct. Article 280 calls for a commission every fifth year or earlier if required by the President.\n\nC. Incorrect. Ten years is not the prescribed interval.\n\nD. Incorrect. Three years is not the subsequent schedule.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive question, not PYQ. Concept references: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=193. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-g21",
+    "chapterId": "ga-economy",
+    "topicId": "national-income",
+    "objective": "Calculate total domestic value added without double-counting intermediate purchases",
+    "difficulty": "difficult",
+    "text": "In a hypothetical economy, a quarry sells stone to a tile maker for ₹45 lakh. The tile maker sells tiles to a wholesaler for ₹95 lakh, and the wholesaler sells all the tiles to households for ₹130 lakh. Assuming the quarry has no purchased intermediate goods, there are no other intermediate inputs or inventory changes, and taxes/subsidies on products are zero, how much does this chain contribute to GDP?",
+    "options": [
+      "₹270 lakh",
+      "₹130 lakh",
+      "₹85 lakh",
+      "₹140 lakh"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This sums all sales and counts the intermediate goods more than once.",
+      "The respective value additions are 45, 95−45=50 and 130−95=35; total 130.",
+      "This subtracts the quarry's 45 from the final value and misses its own contribution.",
+      "This is the first two transactions added together, not the sum of value additions."
+    ],
+    "rationale": "A. Incorrect. This sums all sales and counts the intermediate goods more than once.\n\nB. Correct. The respective value additions are 45, 95−45=50 and 130−95=35; total 130.\n\nC. Incorrect. This subtracts the quarry's 45 from the final value and misses its own contribution.\n\nD. Incorrect. This is the first two transactions added together, not the sum of value additions.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive question, not PYQ. Concept references: https://ncert.nic.in/textbook/pdf/leec102.pdf#page=15 ; https://ncert.nic.in/textbook/pdf/leec102.pdf#page=9. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-g22",
+    "chapterId": "ga-polity",
+    "topicId": "presidential-ordinance",
+    "objective": "Determine Art123 clock when Houses reassemble on different dates",
+    "difficulty": "difficult",
+    "text": "A President's ordinance is still in force when the Lok Sabha reassembles on 3 May and the Rajya Sabha on 10 May. Assuming no disapproval, replacement Act or withdrawal, from which date is the constitutional six-week expiry interval counted?",
+    "options": [
+      "3 May",
+      "Date of the next joint sitting",
+      "Date the ordinance was signed",
+      "10 May"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The earlier House's reassembly is not the applicable date when dates differ.",
+      "A joint sitting is not required to start the clock.",
+      "The default expiry is measured from reassembly rather than promulgation.",
+      "Article 123's explanation uses the later reassembly date, here 10 May."
+    ],
+    "rationale": "A. Incorrect. The earlier House's reassembly is not the applicable date when dates differ.\n\nB. Incorrect. A joint sitting is not required to start the clock.\n\nC. Incorrect. The default expiry is measured from reassembly rather than promulgation.\n\nD. Correct. Article 123's explanation uses the later reassembly date, here 10 May.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive question, not PYQ. Concept references: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=87 ; https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=88 ; https://www.legislative.gov.in/static/uploads/2025/06/a714fb6b673825b7170f2f0c979a913c.pdf#page=494. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-g23",
+    "chapterId": "ga-science",
+    "topicId": "physics-sound",
+    "objective": "Apply two-way sound travel to compute differential distance from two echoes",
+    "difficulty": "difficult",
+    "text": "A person claps once and receives two separate direct echoes from two different reflecting surfaces after 0.4 s and 0.7 s. Assume sound travels at 340 m/s and each echo returns directly from one surface. How much farther away is the farther surface?",
+    "options": [
+      "102 m",
+      "17 m",
+      "51 m",
+      "119 m"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "102 m is the extra out-and-back sound path, twice the difference of the one-way distances.",
+      "17 m corresponds to only 0.1 s of echo travel time; here the echo times differ by 0.3 s.",
+      "Distances equal speed times echo delay divided by two. Difference=340×(0.7−0.4)/2=51 m.",
+      "119 m is the farther surface's distance from the person, not the difference between surfaces."
+    ],
+    "rationale": "A. Incorrect. 102 m is the extra out-and-back sound path, twice the difference of the one-way distances.\n\nB. Incorrect. 17 m corresponds to only 0.1 s of echo travel time; here the echo times differ by 0.3 s.\n\nC. Correct. Distances equal speed times echo delay divided by two. Difference=340×(0.7−0.4)/2=51 m.\n\nD. Incorrect. 119 m is the farther surface's distance from the person, not the difference between surfaces.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive question, not PYQ. Concept references: https://ncert.nic.in/textbook/pdf/iesc110.pdf#page=18. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-g24",
+    "chapterId": "ga-polity",
+    "topicId": "federalism",
+    "objective": "Apply Article254(2) assent exception and Parliament override",
+    "difficulty": "difficult",
+    "text": "A State law on a Concurrent List matter conflicts with an earlier competent Parliamentary law. It was reserved for the President and received assent under Article 254(2). With no later overriding Parliamentary law, what is the effect of the State law?",
+    "options": [
+      "It prevails in that State, but Parliament may subsequently override it",
+      "It is automatically void even in that State",
+      "It permanently prevents Parliament from legislating on that matter",
+      "It prevails throughout India"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "This accurately states the State-specific exception and retained Parliamentary power.",
+      "Article 254(2) provides an exception after reservation and presidential assent.",
+      "Parliament retains the later power to make an overriding law.",
+      "The exception operates in that State, not nationwide."
+    ],
+    "rationale": "A. Correct. This accurately states the State-specific exception and retained Parliamentary power.\n\nB. Incorrect. Article 254(2) provides an exception after reservation and presidential assent.\n\nC. Incorrect. Parliament retains the later power to make an overriding law.\n\nD. Incorrect. The exception operates in that State, not nationwide.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive question, not PYQ. Concept references: https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=179. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:cgl-t1-m03-g25",
+    "chapterId": "ga-economy",
+    "topicId": "balance-of-payments",
+    "objective": "Compute current account including goods, services and transfers",
+    "difficulty": "difficult",
+    "text": "In a hypothetical country's accounts, goods exports total 150 units and imports 210; net services earnings are +35, net cross-border primary income −12, and net transfers +20. What is the current account balance?",
+    "options": [
+      "−60 units",
+      "+43 units",
+      "−17 units",
+      "−37 units"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This includes only trade in goods, excluding the other current-account items.",
+      "This sums the three non-goods components but ignores the goods deficit.",
+      "Goods balance −60 plus 35−12+20 = −17, a current account deficit.",
+      "This omits net transfers of 20."
+    ],
+    "rationale": "A. Incorrect. This includes only trade in goods, excluding the other current-account items.\n\nB. Incorrect. This sums the three non-goods components but ignores the goods deficit.\n\nC. Correct. Goods balance −60 plus 35−12+20 = −17, a current account deficit.\n\nD. Incorrect. This omits net transfers of 20.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive question, not PYQ. Concept references: https://ncert.nic.in/textbook/pdf/leec106.pdf#page=2 ; https://ncert.nic.in/textbook/pdf/leec106.pdf#page=6. Independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-03"
+  }
+]
