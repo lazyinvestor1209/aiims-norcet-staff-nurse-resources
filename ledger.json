@@ -94,6 +94,8 @@
         "reel.mp4": "9e2ad025dfa8c1716651dc776fb0783fe5029fb3f3e05f9cee2c58eda2886171"
       },
       "kind": "mcq_reel",
+      "media_commit": "3cca2d73fc3e6ac4cf8f6d26624daf5c38f932e0",
+      "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-29-1800",
       "questions": [
         "math-work-84",
         "math-work-55"
