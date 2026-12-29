@@ -69,7 +69,7 @@
     "topicId": "letter-series",
     "objective": "Continue a letter series taking the second letter of successive fixed-size alphabet blocks",
     "difficulty": "easy",
-    "text": "Divide the English alphabet into consecutive groups of four letters: ABCD, EFGH, IJKL, MNOP, QRST, UVWX. Select the second letter of each group. What follows B, F, J, N, R?",
+    "text": "Divide the English alphabet from A into consecutive complete groups of four letters: ABCD, EFGH, IJKL, MNOP, QRST, UVWX, ignoring the incomplete final group YZ. Select the second letter of each complete group. What follows B, F, J, N, R?",
     "options": [
       "U",
       "W",
@@ -551,19 +551,19 @@
     "difficulty": "medium",
     "text": "A buyer compares four lamps only by price (lower is better) and battery life (longer is better): A costs ₹600 and lasts 8 h; B costs ₹550 and lasts 9 h; C costs ₹550 and lasts 7 h; D costs ₹700 and lasts 9 h. Choose a lamp that costs no more than every other lamp and lasts at least as long as every other lamp.",
     "options": [
-      "B",
-      "A",
-      "C",
-      "D"
+      "Lamp B",
+      "Lamp A",
+      "Lamp C",
+      "Lamp D"
     ],
     "answer": 0,
     "optionRationales": [
-      "B costs ₹550, tied with C for the lowest price, and lasts 9 h, tied with D for the longest battery life. Compared with A, B is cheaper and lasts longer; compared with C, it lasts longer; compared with D, it is cheaper. It meets both criteria.",
+      "Lamp B costs ₹550, tied with Lamp C for the lowest price, and lasts 9 h, tied with Lamp D for longest battery life. Compared with Lamp A, B is cheaper and lasts longer; compared with C, it lasts longer; compared with D, it is cheaper. Lamp B meets both criteria.",
       "A costs more than B and lasts fewer hours.",
       "C matches B's price, but battery life 7 h is shorter than B's 9 h.",
       "D matches B's battery life, but costs more."
     ],
-    "rationale": "A. Correct. B costs ₹550, tied with C for the lowest price, and lasts 9 h, tied with D for the longest battery life. Compared with A, B is cheaper and lasts longer; compared with C, it lasts longer; compared with D, it is cheaper. It meets both criteria.\n\nB. Incorrect. A costs more than B and lasts fewer hours.\n\nC. Incorrect. C matches B's price, but battery life 7 h is shorter than B's 9 h.\n\nD. Incorrect. D matches B's battery life, but costs more.",
+    "rationale": "A. Correct. Lamp B costs ₹550, tied with Lamp C for the lowest price, and lasts 9 h, tied with Lamp D for longest battery life. Compared with Lamp A, B is cheaper and lasts longer; compared with C, it lasts longer; compared with D, it is cheaper. Lamp B meets both criteria.\n\nB. Incorrect. A costs more than B and lasts fewer hours.\n\nC. Incorrect. C matches B's price, but battery life 7 h is shorter than B's 9 h.\n\nD. Incorrect. D matches B's battery life, but costs more.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -738,24 +738,24 @@
   {
     "id": "ssc:cgl-t1-m08-r24",
     "chapterId": "reasoning-logical",
-    "topicId": "arrangement",
-    "objective": "Count permutations of five distinct objects when a specified pair has exactly two intervening positions",
+    "topicId": "problem-solving",
+    "objective": "Prove minimum count of operations to reach a target integer using only increment and doubling from a fixed starting integer",
     "difficulty": "difficult",
-    "text": "Five differently named folders A,B,C,D,E occupy five positions in a row. A and B must have exactly two folders between them. How many complete ordered arrangements are possible?",
+    "text": "Starting from the integer 3, each move either adds 1 to the current number or doubles it. What is the minimum number of moves needed to reach 31 exactly?",
     "options": [
-      "12",
-      "24",
-      "48",
-      "120"
+      "5",
+      "6",
+      "7",
+      "8"
     ],
     "answer": 1,
     "optionRationales": [
-      "This omits the two possible orders of A and B in their chosen positions.",
-      "With two intervening positions, their position numbers differ by 3. Possible position pairs are (1,4) and (2,5), two choices. A/B can occupy those positions in either order, two choices. Arrange remaining three folders in 3!=6 ways. Total=2×2×6=24.",
-      "There are only two allowable position pairs, not four; doubling 24 overcounts.",
-      "5!=120 counts all unrestricted permutations without the required separation."
+      "Five moves would require reaching 30 in four. Its preceding number would have to be 15 or 29 in at most three moves, neither of which is reachable that early.",
+      "A six-move route is 3→6→7→14→15→30→31. To see that fewer cannot work: 31 is odd, so the last move must add 1 from 30. To reach 30, the preceding number must be 29 or 15. Starting from 3, the exact reachable sets after one move are {4,6}; two moves {5,7,8,12}; three moves {6,8,9,10,13,14,16,24}; four moves (keeping only numbers ≤31) {7,9,10,11,12,14,15,16,17,18,20,25,26,28}. Thus 15 first appears after four moves, and 29 has not appeared by four moves. Reaching 30 requires at least five moves and reaching 31 requires one more. Therefore six is minimal.",
+      "Seven is not minimal because the valid six-move route 3→6→7→14→15→30→31 already succeeds.",
+      "The six-move route succeeds exactly, so eight cannot be the minimum."
     ],
-    "rationale": "A. Incorrect. This omits the two possible orders of A and B in their chosen positions.\n\nB. Correct. With two intervening positions, their position numbers differ by 3. Possible position pairs are (1,4) and (2,5), two choices. A/B can occupy those positions in either order, two choices. Arrange remaining three folders in 3!=6 ways. Total=2×2×6=24.\n\nC. Incorrect. There are only two allowable position pairs, not four; doubling 24 overcounts.\n\nD. Incorrect. 5!=120 counts all unrestricted permutations without the required separation.",
+    "rationale": "A. Incorrect. Five moves would require reaching 30 in four. Its preceding number would have to be 15 or 29 in at most three moves, neither of which is reachable that early.\n\nB. Correct. A six-move route is 3→6→7→14→15→30→31. To see that fewer cannot work: 31 is odd, so the last move must add 1 from 30. To reach 30, the preceding number must be 29 or 15. Starting from 3, the exact reachable sets after one move are {4,6}; two moves {5,7,8,12}; three moves {6,8,9,10,13,14,16,24}; four moves (keeping only numbers ≤31) {7,9,10,11,12,14,15,16,17,18,20,25,26,28}. Thus 15 first appears after four moves, and 29 has not appeared by four moves. Reaching 30 requires at least five moves and reaching 31 requires one more. Therefore six is minimal.\n\nC. Incorrect. Seven is not minimal because the valid six-move route 3→6→7→14→15→30→31 already succeeds.\n\nD. Incorrect. The six-move route succeeds exactly, so eight cannot be the minimum.",
     "reviewed": false,
     "source": {
       "kind": "original",

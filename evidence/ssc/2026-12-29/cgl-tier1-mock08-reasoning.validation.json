@@ -25,7 +25,7 @@
   ],
   "answerKey": "ACDDBBDCADACCDDABAABCABBC",
   "optionRationales": 100,
-  "sha256": "0c00147a0864aae082a91764e8272fe5ec02e7ac00c4c11b0ebfbb6823eb9541",
+  "sha256": "a9722f60c409d10a0fe9746d0d195fdbe2ba78e00d27a3df47be695fb02eb2cc",
   "normalization": "NFKC lowercase Unicode letters/numbers only",
   "duplicates": {
     "canonical1420PlusCpo100PlusIntra25": {
@@ -37,5 +37,14 @@
     "coauthors": "Pending final exact other M08 candidate artifacts; independent review required."
   },
   "taxonomyChanges": 0,
-  "publication": "Evidence only; no active catalog/runtime/main or social changes."
+  "publication": "Evidence only; no active catalog/runtime/main or social changes.",
+  "peerCorrection": {
+    "previousEvidenceCommit": "2b88a28c0dae4970f9e0099e5dc9e457bd2f2ae2",
+    "changes": [
+      "R03 clarify trailing incomplete group YZ ignored",
+      "R18 refer to named Lamp labels",
+      "R24 substitute distinct minimum increment/doubling move proof (same B key and difficult level)"
+    ],
+    "check": "All other 22 rows unchanged; all IDs/keys/difficulty unchanged; normalized zero vs1520 and exact M08 GA/Q/E candidates"
+  }
 }
