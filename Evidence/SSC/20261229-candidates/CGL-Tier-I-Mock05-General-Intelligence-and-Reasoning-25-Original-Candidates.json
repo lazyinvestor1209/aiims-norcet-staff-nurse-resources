@@ -1,0 +1,869 @@
+{
+  "schema": 1,
+  "exam": "ssc",
+  "publicationStatus": "evidence-only-not-active",
+  "questionCount": 25,
+  "chapters": [
+    {
+      "id": "reasoning-logical",
+      "name": "General Intelligence and Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        {
+          "id": "semantic-analogy",
+          "name": "Semantic Analogy"
+        },
+        {
+          "id": "figural-classification",
+          "name": "Figural classification"
+        },
+        {
+          "id": "classification",
+          "name": "Classification"
+        },
+        {
+          "id": "calendar",
+          "name": "Calendar"
+        },
+        {
+          "id": "number-classification",
+          "name": "Number Classification"
+        },
+        {
+          "id": "word-building",
+          "name": "Word Building"
+        },
+        {
+          "id": "arithmetical-reasoning",
+          "name": "Arithmetical reasoning"
+        },
+        {
+          "id": "visual-discrimination",
+          "name": "Visual discrimination"
+        },
+        {
+          "id": "arrangement",
+          "name": "Arrangement"
+        },
+        {
+          "id": "coding",
+          "name": "Coding"
+        },
+        {
+          "id": "decision-making",
+          "name": "Decision Making"
+        },
+        {
+          "id": "problem-solving",
+          "name": "Problem Solving"
+        },
+        {
+          "id": "space-visualization",
+          "name": "Space Visualization"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ssc:cgl-t1-m05-r01",
+      "chapterId": "reasoning-logical",
+      "topicId": "semantic-analogy",
+      "objective": "Match a collection name to its individual members",
+      "difficulty": "easy",
+      "text": "A bouquet consists of flowers. A deck consists of which items?",
+      "options": [
+        "Books",
+        "Cards",
+        "Keys",
+        "Coins"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "Books can form a collection or library, but they are not the usual members of a deck.",
+        "A bouquet is a collection of flowers; a deck is a collection of playing cards. The same group-to-members relationship holds.",
+        "Keys may be collected in a bunch, not a deck.",
+        "Coins may form a collection or stack, not a deck."
+      ],
+      "rationale": "A. Incorrect. Books can form a collection or library, but they are not the usual members of a deck.\n\nB. Correct. A bouquet is a collection of flowers; a deck is a collection of playing cards. The same group-to-members relationship holds.\n\nC. Incorrect. Keys may be collected in a bunch, not a deck.\n\nD. Incorrect. Coins may form a collection or stack, not a deck.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original reasoning puzzles and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-r02",
+      "chapterId": "reasoning-logical",
+      "topicId": "figural-classification",
+      "objective": "Identify a plane shape having both a straight edge and a curved boundary",
+      "difficulty": "easy",
+      "text": "Which shape has a boundary made of exactly one straight line segment and one curved part?",
+      "options": [
+        "Circle",
+        "Rectangle",
+        "Semicircle",
+        "Triangle"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "A circle has a curved boundary only, without a straight edge.",
+        "A rectangle has four straight edges and no curved boundary.",
+        "A semicircle has a straight diameter and a curved half-circle arc, so it meets both conditions.",
+        "A triangle has three straight edges and no curved boundary."
+      ],
+      "rationale": "A. Incorrect. A circle has a curved boundary only, without a straight edge.\n\nB. Incorrect. A rectangle has four straight edges and no curved boundary.\n\nC. Correct. A semicircle has a straight diameter and a curved half-circle arc, so it meets both conditions.\n\nD. Incorrect. A triangle has three straight edges and no curved boundary.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original reasoning puzzles and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-r03",
+      "chapterId": "reasoning-logical",
+      "topicId": "classification",
+      "objective": "Identify an ordered list using word length instead of alphabetical order",
+      "difficulty": "easy",
+      "text": "Arrange the words in order from shortest to longest, counting letters: rain, elephant, cat, garden. Which list is correct?",
+      "options": [
+        "cat, rain, garden, elephant",
+        "rain, cat, garden, elephant",
+        "cat, garden, rain, elephant",
+        "elephant, garden, rain, cat"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "The respective lengths are 3, 4, 6 and 8 letters, which are in increasing order.",
+        "Rain has four letters and cat has three, so the first two words are reversed.",
+        "Garden has six letters and rain four, so the middle words are reversed.",
+        "The lengths decrease from eight to three rather than increase."
+      ],
+      "rationale": "A. Correct. The respective lengths are 3, 4, 6 and 8 letters, which are in increasing order.\n\nB. Incorrect. Rain has four letters and cat has three, so the first two words are reversed.\n\nC. Incorrect. Garden has six letters and rain four, so the middle words are reversed.\n\nD. Incorrect. The lengths decrease from eight to three rather than increase.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original reasoning puzzles and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-r04",
+      "chapterId": "reasoning-logical",
+      "topicId": "calendar",
+      "objective": "Track an elapsed time across midnight with the change of calendar date",
+      "difficulty": "easy",
+      "text": "A bus leaves at 11:45 p.m. on 10 April and takes 40 minutes to reach its destination. When does it arrive?",
+      "options": [
+        "12:25 p.m. on 10 April",
+        "11:25 p.m. on 10 April",
+        "12:25 a.m. on 10 April",
+        "12:25 a.m. on 11 April"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "The trip crosses midnight, not noon; this is also the wrong date.",
+        "11:25 p.m. is earlier than departure, not 40 minutes later.",
+        "The time is right, but crossing midnight changes the date to 11 April.",
+        "Fifteen minutes reach midnight at the beginning of 11 April, and the remaining 25 minutes give 12:25 a.m. on that date."
+      ],
+      "rationale": "A. Incorrect. The trip crosses midnight, not noon; this is also the wrong date.\n\nB. Incorrect. 11:25 p.m. is earlier than departure, not 40 minutes later.\n\nC. Incorrect. The time is right, but crossing midnight changes the date to 11 April.\n\nD. Correct. Fifteen minutes reach midnight at the beginning of 11 April, and the remaining 25 minutes give 12:25 a.m. on that date.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original reasoning puzzles and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-r05",
+      "chapterId": "reasoning-logical",
+      "topicId": "number-classification",
+      "objective": "Recognise that permuting digits keeps their digit sum unchanged",
+      "difficulty": "easy",
+      "text": "The digits of 573 are rearranged, with every digit used once. Which property must remain unchanged?",
+      "options": [
+        "The number begins with an odd digit greater than 5.",
+        "The hundreds digit is 5.",
+        "The numerical value is 573.",
+        "The sum of its digits is 15."
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "A rearrangement such as 357 starts with 3, so the first digit need not be greater than 5.",
+        "The hundreds digit could become 7 or 3.",
+        "Rearranging to 735, for example, changes the numerical value.",
+        "Reordering the same digits does not change their sum, 5+7+3=15."
+      ],
+      "rationale": "A. Incorrect. A rearrangement such as 357 starts with 3, so the first digit need not be greater than 5.\n\nB. Incorrect. The hundreds digit could become 7 or 3.\n\nC. Incorrect. Rearranging to 735, for example, changes the numerical value.\n\nD. Correct. Reordering the same digits does not change their sum, 5+7+3=15.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original reasoning puzzles and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-r06",
+      "chapterId": "reasoning-logical",
+      "topicId": "word-building",
+      "objective": "Classify words whose vowels all appear before any consonant",
+      "difficulty": "easy",
+      "text": "Treat A, E, I, O and U as vowels. Which word has all its vowel letters before any consonant letters?",
+      "options": [
+        "AUDIO",
+        "OATS",
+        "IDEA",
+        "TEAM"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "AUDIO has the consonant D before the vowels I and O, so not all vowels come first.",
+        "OATS has the two vowels O and A first, followed by the consonants T and S.",
+        "IDEA has consonant D before vowels E and A.",
+        "TEAM begins with consonant T and then has vowels E and A, so it fails the rule."
+      ],
+      "rationale": "A. Incorrect. AUDIO has the consonant D before the vowels I and O, so not all vowels come first.\n\nB. Correct. OATS has the two vowels O and A first, followed by the consonants T and S.\n\nC. Incorrect. IDEA has consonant D before vowels E and A.\n\nD. Incorrect. TEAM begins with consonant T and then has vowels E and A, so it fails the rule.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original reasoning puzzles and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-r07",
+      "chapterId": "reasoning-logical",
+      "topicId": "calendar",
+      "objective": "Classify calendar dates by the fixed three-month quarter of the year",
+      "difficulty": "easy",
+      "text": "A calendar groups January–March as quarter 1, April–June as quarter 2, July–September as quarter 3 and October–December as quarter 4. Which two dates occur in the same quarter?",
+      "options": [
+        "7 April and 29 June",
+        "30 June and 1 July",
+        "4 September and 15 October",
+        "31 December and 1 January"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "April and June both fall within quarter 2.",
+        "June belongs to quarter 2 and July to quarter 3.",
+        "September is in quarter 3 and October is in quarter 4.",
+        "December is in quarter 4 and January is in quarter 1."
+      ],
+      "rationale": "A. Correct. April and June both fall within quarter 2.\n\nB. Incorrect. June belongs to quarter 2 and July to quarter 3.\n\nC. Incorrect. September is in quarter 3 and October is in quarter 4.\n\nD. Incorrect. December is in quarter 4 and January is in quarter 1.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original reasoning puzzles and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-r08",
+      "chapterId": "reasoning-logical",
+      "topicId": "arithmetical-reasoning",
+      "objective": "Identify parity of a sum from the number of odd addends",
+      "difficulty": "easy",
+      "text": "Which list has an odd total without requiring you to calculate the exact sum?",
+      "options": [
+        "4, 8, 12",
+        "3, 5, 8",
+        "2, 7, 10",
+        "5, 9, 12"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "All three values are even, so their sum is even.",
+        "Two odd numbers together give an even sum; adding 8 keeps it even.",
+        "There is exactly one odd number, 7, and two even numbers. Adding even numbers to an odd number leaves an odd total.",
+        "Two odd numbers, 5 and 9, add to an even number; adding 12 keeps it even."
+      ],
+      "rationale": "A. Incorrect. All three values are even, so their sum is even.\n\nB. Incorrect. Two odd numbers together give an even sum; adding 8 keeps it even.\n\nC. Correct. There is exactly one odd number, 7, and two even numbers. Adding even numbers to an odd number leaves an odd total.\n\nD. Incorrect. Two odd numbers, 5 and 9, add to an even number; adding 12 keeps it even.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original reasoning puzzles and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-r09",
+      "chapterId": "reasoning-logical",
+      "topicId": "visual-discrimination",
+      "objective": "Identify a standard block letter by the number of enclosed regions",
+      "difficulty": "easy",
+      "text": "In ordinary uppercase block lettering, which letter has exactly two separate enclosed regions?",
+      "options": [
+        "C",
+        "T",
+        "O",
+        "B"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "C is open on one side and has no enclosed region.",
+        "T consists of crossing or joined straight strokes with no enclosed space.",
+        "O encloses one region, not two.",
+        "B has two separate enclosed regions, one above the other."
+      ],
+      "rationale": "A. Incorrect. C is open on one side and has no enclosed region.\n\nB. Incorrect. T consists of crossing or joined straight strokes with no enclosed space.\n\nC. Incorrect. O encloses one region, not two.\n\nD. Correct. B has two separate enclosed regions, one above the other.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original reasoning puzzles and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-r10",
+      "chapterId": "reasoning-logical",
+      "topicId": "classification",
+      "objective": "Apply a strict open numerical interval with inclusive exclusion at both endpoints",
+      "difficulty": "easy",
+      "text": "A label number is accepted only if it is greater than 20 and less than 30. Which label is accepted?",
+      "options": [
+        "20",
+        "26",
+        "30",
+        "32"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "20 is the lower boundary itself, not greater than 20.",
+        "26 lies strictly between 20 and 30, satisfying both rules.",
+        "30 equals the upper boundary and is not less than 30.",
+        "32 is greater than the permitted upper boundary."
+      ],
+      "rationale": "A. Incorrect. 20 is the lower boundary itself, not greater than 20.\n\nB. Correct. 26 lies strictly between 20 and 30, satisfying both rules.\n\nC. Incorrect. 30 equals the upper boundary and is not less than 30.\n\nD. Incorrect. 32 is greater than the permitted upper boundary.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original reasoning puzzles and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-r11",
+      "chapterId": "reasoning-logical",
+      "topicId": "arrangement",
+      "objective": "Count interleavings of two ordered lists while preserving internal relative order",
+      "difficulty": "medium",
+      "text": "Two red cards R1, R2 must appear in that order. Three blue cards B1, B2, B3 must also appear in that order. All five cards are placed in a single row, with no other restrictions. How many different rows are possible?",
+      "options": [
+        "10",
+        "6",
+        "20",
+        "120"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Choose any two of the five positions for the red cards: 5×4÷2=10 choices. The order of the red and blue cards is then fixed.",
+        "Six is not the number of ways to choose two red positions out of five.",
+        "Twenty counts each pair of red positions twice, although the red order is fixed.",
+        "120 is 5!, the number of unrestricted arrangements of five distinct cards. Here the two internal orders cannot change."
+      ],
+      "rationale": "A. Correct. Choose any two of the five positions for the red cards: 5×4÷2=10 choices. The order of the red and blue cards is then fixed.\n\nB. Incorrect. Six is not the number of ways to choose two red positions out of five.\n\nC. Incorrect. Twenty counts each pair of red positions twice, although the red order is fixed.\n\nD. Incorrect. 120 is 5!, the number of unrestricted arrangements of five distinct cards. Here the two internal orders cannot change.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original reasoning puzzles and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-r12",
+      "chapterId": "reasoning-logical",
+      "topicId": "coding",
+      "objective": "Decode a chain of signed alphabet-position changes from a known starting letter",
+      "difficulty": "medium",
+      "text": "A code gives the first letter and then the signed changes in alphabet position between successive letters. For example, BAT is recorded as B, −1, +19. Decode the record D, +3, −5, +2.",
+      "options": [
+        "DHCF",
+        "GDBD",
+        "DGBD",
+        "DGBE"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "D to H is a change of +4, not the specified +3.",
+        "The initial letter must be D, not G.",
+        "D is position 4. Adding 3 gives G (7), subtracting 5 gives B (2), and adding 2 gives D (4). The decoded string is D G B D.",
+        "The final step from B to E would be +3, not +2."
+      ],
+      "rationale": "A. Incorrect. D to H is a change of +4, not the specified +3.\n\nB. Incorrect. The initial letter must be D, not G.\n\nC. Correct. D is position 4. Adding 3 gives G (7), subtracting 5 gives B (2), and adding 2 gives D (4). The decoded string is D G B D.\n\nD. Incorrect. The final step from B to E would be +3, not +2.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original reasoning puzzles and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-r13",
+      "chapterId": "reasoning-logical",
+      "topicId": "decision-making",
+      "objective": "Choose the entry with greatest median score rather than greatest sum under a declared judging rule",
+      "difficulty": "medium",
+      "text": "Three judges independently score each of three entries. P receives 6, 10, 6; Q receives 7, 7, 7; R receives 8, 5, 5. The competition ranks entries by the middle score after sorting their three scores. Which entry ranks first?",
+      "options": [
+        "P",
+        "Q",
+        "R",
+        "P and Q tie"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "P's three scores sum to 22, but the middle score after sorting 6, 6, 10 is 6.",
+        "The median scores are P=6, Q=7, R=5. Q has the highest median, 7.",
+        "R has a highest individual score of 8 but its sorted scores are 5, 5, 8, giving median 5.",
+        "P's median is 6, whereas Q's median is 7, so they do not tie."
+      ],
+      "rationale": "A. Incorrect. P's three scores sum to 22, but the middle score after sorting 6, 6, 10 is 6.\n\nB. Correct. The median scores are P=6, Q=7, R=5. Q has the highest median, 7.\n\nC. Incorrect. R has a highest individual score of 8 but its sorted scores are 5, 5, 8, giving median 5.\n\nD. Incorrect. P's median is 6, whereas Q's median is 7, so they do not tie.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original reasoning puzzles and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-r14",
+      "chapterId": "reasoning-logical",
+      "topicId": "coding",
+      "objective": "Recognise a prefix collision that prevents immediate identification of a variable-length codeword",
+      "difficulty": "medium",
+      "text": "A symbol code assigns A=01, B=011, C=10 and D=11. A prefix collision means that one complete codeword occurs at the beginning of a longer codeword. Which pair has such a collision?",
+      "options": [
+        "B and D",
+        "C and D",
+        "A and C",
+        "A and B"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "The code 11 does not begin the longer code 011.",
+        "Both 10 and 11 have the same length and are different, so neither begins the other.",
+        "01 and 10 have the same length and differ at the first position.",
+        "A has code 01 and B has code 011. The first two digits of B's code are 01, creating a prefix collision."
+      ],
+      "rationale": "A. Incorrect. The code 11 does not begin the longer code 011.\n\nB. Incorrect. Both 10 and 11 have the same length and are different, so neither begins the other.\n\nC. Incorrect. 01 and 10 have the same length and differ at the first position.\n\nD. Correct. A has code 01 and B has code 011. The first two digits of B's code are 01, creating a prefix collision.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original reasoning puzzles and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-r15",
+      "chapterId": "reasoning-logical",
+      "topicId": "word-building",
+      "objective": "Delete earlier occurrences of repeated letters while preserving order of last occurrences",
+      "difficulty": "medium",
+      "text": "A machine edits a word by retaining only the last occurrence of each distinct letter, then reading the retained letters in their original order. What is its output for BANANA?",
+      "options": [
+        "BAN",
+        "BANA",
+        "BNA",
+        "ANB"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "BAN keeps the distinct letters in their first-occurrence order, not the last-occurrence order required.",
+        "BANA still contains A twice, contrary to the rule.",
+        "The last B is at position 1, the last N at position 5 and the last A at position 6. Reading these positions in order gives BNA.",
+        "B occurs first and must remain first, so ANB cannot result."
+      ],
+      "rationale": "A. Incorrect. BAN keeps the distinct letters in their first-occurrence order, not the last-occurrence order required.\n\nB. Incorrect. BANA still contains A twice, contrary to the rule.\n\nC. Correct. The last B is at position 1, the last N at position 5 and the last A at position 6. Reading these positions in order gives BNA.\n\nD. Incorrect. B occurs first and must remain first, so ANB cannot result.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original reasoning puzzles and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-r16",
+      "chapterId": "reasoning-logical",
+      "topicId": "arithmetical-reasoning",
+      "objective": "Compute finish time of a task from active work duration excluding a scheduled pause",
+      "difficulty": "medium",
+      "text": "A worker starts a task at 10:20 a.m. The task requires exactly two hours of active work. Work stops for a break from 11:00 a.m. to 11:30 a.m. and then resumes. When is the task finished?",
+      "options": [
+        "12:20 p.m.",
+        "12:50 p.m.",
+        "12:30 p.m.",
+        "1:20 p.m."
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "12:20 would be two hours after the start if there were no break.",
+        "From 10:20 to 11:00 gives 40 minutes of work. The remaining 80 minutes start at 11:30 and end at 12:50.",
+        "This finish time allows only 100 minutes of active work (40 before and 60 after the break).",
+        "This is 30 minutes later than required; it would provide 150 active minutes."
+      ],
+      "rationale": "A. Incorrect. 12:20 would be two hours after the start if there were no break.\n\nB. Correct. From 10:20 to 11:00 gives 40 minutes of work. The remaining 80 minutes start at 11:30 and end at 12:50.\n\nC. Incorrect. This finish time allows only 100 minutes of active work (40 before and 60 after the break).\n\nD. Incorrect. This is 30 minutes later than required; it would provide 150 active minutes.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original reasoning puzzles and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-r17",
+      "chapterId": "reasoning-logical",
+      "topicId": "problem-solving",
+      "objective": "Recover total number of undirected connections from listed endpoint connection counts",
+      "difficulty": "medium",
+      "text": "Five towns are linked by roads. Each road connects two different towns, and no two roads join the same pair. The numbers of roads touching the five towns are 2, 3, 1, 2 and 4. How many roads are there altogether?",
+      "options": [
+        "6",
+        "12",
+        "10",
+        "5"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "The endpoint counts total 12. Each road is counted at both of its endpoints, so the number of distinct roads is 12÷2=6.",
+        "12 counts every road twice, once at each town it touches.",
+        "10 is the largest possible number of distinct roads among five towns, not the number established by the given counts.",
+        "Five is the number of towns, not the number of roads."
+      ],
+      "rationale": "A. Correct. The endpoint counts total 12. Each road is counted at both of its endpoints, so the number of distinct roads is 12÷2=6.\n\nB. Incorrect. 12 counts every road twice, once at each town it touches.\n\nC. Incorrect. 10 is the largest possible number of distinct roads among five towns, not the number established by the given counts.\n\nD. Incorrect. Five is the number of towns, not the number of roads.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original reasoning puzzles and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-r18",
+      "chapterId": "reasoning-logical",
+      "topicId": "problem-solving",
+      "objective": "Select two groups of covered requirements whose union covers all requirements with no overlap",
+      "difficulty": "medium",
+      "text": "A team needs each of four tasks P, Q, R and S handled exactly once. Four workers offer the following bundles, and each selected worker must complete their whole bundle: A covers P and Q; B covers Q and R; C covers P and R; D covers R and S. Which two workers together cover all four tasks exactly once?",
+      "options": [
+        "B and C",
+        "A and B",
+        "C and D",
+        "A and D"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "B and C both cover R and neither covers S.",
+        "A and B both cover Q and leave S uncovered.",
+        "C and D both cover R and leave Q uncovered.",
+        "A covers P and Q, while D covers R and S. Each task appears exactly once."
+      ],
+      "rationale": "A. Incorrect. B and C both cover R and neither covers S.\n\nB. Incorrect. A and B both cover Q and leave S uncovered.\n\nC. Incorrect. C and D both cover R and leave Q uncovered.\n\nD. Correct. A covers P and Q, while D covers R and S. Each task appears exactly once.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original reasoning puzzles and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-r19",
+      "chapterId": "reasoning-logical",
+      "topicId": "calendar",
+      "objective": "Find the weekdays occurring five times in a 30-day month from its first weekday",
+      "difficulty": "medium",
+      "text": "A month of 30 days begins on a Friday. Which two weekdays occur five times during that month?",
+      "options": [
+        "Sunday and Monday",
+        "Thursday and Friday",
+        "Friday and Saturday",
+        "Saturday and Sunday"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Sunday and Monday occur once in each of the four complete weeks, with no extra occurrence.",
+        "Friday has an extra occurrence, but Thursday is the last day of each complete week and occurs only four times.",
+        "Twenty-eight days make four complete weeks. Days 29 and 30 are Friday and Saturday, giving those weekdays five occurrences.",
+        "Saturday has a fifth occurrence, but Sunday occurs four times."
+      ],
+      "rationale": "A. Incorrect. Sunday and Monday occur once in each of the four complete weeks, with no extra occurrence.\n\nB. Incorrect. Friday has an extra occurrence, but Thursday is the last day of each complete week and occurs only four times.\n\nC. Correct. Twenty-eight days make four complete weeks. Days 29 and 30 are Friday and Saturday, giving those weekdays five occurrences.\n\nD. Incorrect. Saturday has a fifth occurrence, but Sunday occurs four times.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original reasoning puzzles and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-r20",
+      "chapterId": "reasoning-logical",
+      "topicId": "space-visualization",
+      "objective": "Match a fixed pattern of pin spacing to slots using translation without rotation",
+      "difficulty": "medium",
+      "text": "A strip has usable slots at positions 2, 4 and 7, with positions numbered left to right at equal intervals. A movable piece has three pins in a straight row. The whole piece can slide left or right without rotating, and every pin must fit a usable slot at the same time. Which starting pin positions allow the piece to fit?",
+      "options": [
+        "1, 3, 5",
+        "1, 3, 6",
+        "2, 5, 7",
+        "3, 6, 8"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "The gaps between these pins are 2 and 2. Sliding does not change those gaps, whereas the slot gaps are 2 and 3.",
+        "These pins have gaps 2 and 3, matching the slots. Sliding one position to the right maps 1, 3, 6 onto 2, 4, 7.",
+        "The gaps are 3 and 2, in the wrong order. Sliding cannot reverse them.",
+        "These pins also have gaps 3 and 2, which do not match the required left-to-right spacing."
+      ],
+      "rationale": "A. Incorrect. The gaps between these pins are 2 and 2. Sliding does not change those gaps, whereas the slot gaps are 2 and 3.\n\nB. Correct. These pins have gaps 2 and 3, matching the slots. Sliding one position to the right maps 1, 3, 6 onto 2, 4, 7.\n\nC. Incorrect. The gaps are 3 and 2, in the wrong order. Sliding cannot reverse them.\n\nD. Incorrect. These pins also have gaps 3 and 2, which do not match the required left-to-right spacing.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original reasoning puzzles and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-r21",
+      "chapterId": "reasoning-logical",
+      "topicId": "arithmetical-reasoning",
+      "objective": "Infer numbers of draws and decisive games from total league points",
+      "difficulty": "difficult",
+      "text": "Four teams play each other exactly once. A win gives the winner 3 points and the loser 0; a draw gives each team 1 point. After all games, the sum of all four teams' points is 16. No points are added or deducted for any other reason. How many games were drawn, and how many had a winner?",
+      "options": [
+        "2 drawn, 4 had a winner",
+        "4 drawn, 2 had a winner",
+        "3 drawn, 3 had a winner",
+        "1 drawn, 5 had a winner"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "Four teams play 4×3÷2=6 games. Six decisive games would award 18 points. Each draw awards only two points instead of three, reducing the total by one. The actual total is 16, so two games were drawn and four had winners.",
+        "Four draws and two decisive games award 4×2+2×3=14 points, not 16.",
+        "Three draws and three decisive games award 3×2+3×3=15 points.",
+        "One draw and five decisive games award 1×2+5×3=17 points."
+      ],
+      "rationale": "A. Correct. Four teams play 4×3÷2=6 games. Six decisive games would award 18 points. Each draw awards only two points instead of three, reducing the total by one. The actual total is 16, so two games were drawn and four had winners.\n\nB. Incorrect. Four draws and two decisive games award 4×2+2×3=14 points, not 16.\n\nC. Incorrect. Three draws and three decisive games award 3×2+3×3=15 points.\n\nD. Incorrect. One draw and five decisive games award 1×2+5×3=17 points.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original reasoning puzzles and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-r22",
+      "chapterId": "reasoning-logical",
+      "topicId": "arrangement",
+      "objective": "Count complete assignments of four distinct items in which each item avoids its original owner",
+      "difficulty": "difficult",
+      "text": "Four students A, B, C and D each bring one labelled card. The cards are distributed so each student receives exactly one card and no student receives their own card. How many different distributions are possible?",
+      "options": [
+        "6",
+        "12",
+        "8",
+        "9"
+      ],
+      "answer": 3,
+      "optionRationales": [
+        "Six counts only the arrangements forming one cycle of four students. The three arrangements made of two independent exchanges must also be counted.",
+        "Twelve is too many: there are six one-cycle arrangements and three arrangements with two exchanges.",
+        "Eight omits one of the valid assignments. The two exhaustive patterns contain six and three arrangements respectively.",
+        "A distribution without anyone receiving their own card consists either of one four-person cycle (3!=6 arrangements) or two independent two-person exchanges (three ways to pair four students). Total: 6+3=9."
+      ],
+      "rationale": "A. Incorrect. Six counts only the arrangements forming one cycle of four students. The three arrangements made of two independent exchanges must also be counted.\n\nB. Incorrect. Twelve is too many: there are six one-cycle arrangements and three arrangements with two exchanges.\n\nC. Incorrect. Eight omits one of the valid assignments. The two exhaustive patterns contain six and three arrangements respectively.\n\nD. Correct. A distribution without anyone receiving their own card consists either of one four-person cycle (3!=6 arrangements) or two independent two-person exchanges (three ways to pair four students). Total: 6+3=9.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original reasoning puzzles and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-r23",
+      "chapterId": "reasoning-logical",
+      "topicId": "arithmetical-reasoning",
+      "objective": "Solve a three-letter addition puzzle through place-value constraints with repeated output digits",
+      "difficulty": "difficult",
+      "text": "In the addition puzzle AB + BA = CBC, each different letter represents a different nonzero decimal digit. AB and BA are two-digit numbers and CBC is a three-digit number. What is the two-digit number AB?",
+      "options": [
+        "92",
+        "83",
+        "74",
+        "89"
+      ],
+      "answer": 0,
+      "optionRationales": [
+        "The sum of two two-digit numbers cannot exceed 198, so the hundreds digit C is 1. The equation becomes 11(A+B)=101+10B, or 11A+B=101. With nonzero digits this gives A=9 and B=2. Indeed, 92+29=121, which is CBC with C=1 and B=2.",
+        "83+38=121, but the middle digit is 2 rather than B=3, so the required CBC pattern fails.",
+        "74+47=121, but the middle digit is 2 rather than B=4.",
+        "89+98=187. The first and last digits do not match, and the result is not of the required CBC form."
+      ],
+      "rationale": "A. Correct. The sum of two two-digit numbers cannot exceed 198, so the hundreds digit C is 1. The equation becomes 11(A+B)=101+10B, or 11A+B=101. With nonzero digits this gives A=9 and B=2. Indeed, 92+29=121, which is CBC with C=1 and B=2.\n\nB. Incorrect. 83+38=121, but the middle digit is 2 rather than B=3, so the required CBC pattern fails.\n\nC. Incorrect. 74+47=121, but the middle digit is 2 rather than B=4.\n\nD. Incorrect. 89+98=187. The first and last digits do not match, and the result is not of the required CBC form.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original reasoning puzzles and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-r24",
+      "chapterId": "reasoning-logical",
+      "topicId": "space-visualization",
+      "objective": "Enumerate coverings of a two-row rectangle by dominoes without overlap",
+      "difficulty": "difficult",
+      "text": "A rectangle has two rows and four columns of unit cells. Identical dominoes each cover exactly two neighbouring cells sharing an edge. Dominoes can be placed horizontally or vertically, without overlap or gaps. How many different complete coverings of this fixed grid are possible?",
+      "options": [
+        "4",
+        "6",
+        "5",
+        "8"
+      ],
+      "answer": 2,
+      "optionRationales": [
+        "Four misses one of the allowed patterns of vertical dominoes and paired horizontal dominoes.",
+        "Six overcounts; a horizontal domino at the left edge forces another horizontal domino in the other row at that edge.",
+        "From the left edge, a vertical domino uses one column, or a pair of horizontal dominoes uses two columns. The four columns can therefore be split into widths 1+1+1+1, 2+1+1, 1+2+1, 1+1+2 or 2+2, giving five coverings.",
+        "Eight exceeds the five possible width sequences; the choice of a horizontal domino also fixes its partner in the other row."
+      ],
+      "rationale": "A. Incorrect. Four misses one of the allowed patterns of vertical dominoes and paired horizontal dominoes.\n\nB. Incorrect. Six overcounts; a horizontal domino at the left edge forces another horizontal domino in the other row at that edge.\n\nC. Correct. From the left edge, a vertical domino uses one column, or a pair of horizontal dominoes uses two columns. The four columns can therefore be split into widths 1+1+1+1, 2+1+1, 1+2+1, 1+1+2 or 2+2, giving five coverings.\n\nD. Incorrect. Eight exceeds the five possible width sequences; the choice of a horizontal domino also fixes its partner in the other row.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original reasoning puzzles and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    },
+    {
+      "id": "ssc:cgl-t1-m05-r25",
+      "chapterId": "reasoning-logical",
+      "topicId": "problem-solving",
+      "objective": "Minimise total length of a closed tour visiting three other places exactly once",
+      "difficulty": "difficult",
+      "text": "Four places O, A, B and C are joined in both directions, with distances O–A=3, O–B=6, O–C=4, A–B=5, A–C=7 and B–C=2. A traveller starts at O, visits A, B and C exactly once each, and returns to O. What is the shortest possible total distance?",
+      "options": [
+        "17",
+        "14",
+        "18",
+        "20"
+      ],
+      "answer": 1,
+      "optionRationales": [
+        "17 is not one of the possible closed-tour lengths. The route O–A–B–C–O already gives a smaller total of 14.",
+        "There are three different tour lengths up to reversing the route: O–A–B–C–O gives 3+5+2+4=14; O–A–C–B–O gives 3+7+2+6=18; O–B–A–C–O gives 6+5+7+4=22. The minimum is 14.",
+        "18 is the length of O–A–C–B–O, but O–A–B–C–O is shorter.",
+        "20 is not the minimum; a complete tour of length 14 is available."
+      ],
+      "rationale": "A. Incorrect. 17 is not one of the possible closed-tour lengths. The route O–A–B–C–O already gives a smaller total of 14.\n\nB. Correct. There are three different tour lengths up to reversing the route: O–A–B–C–O gives 3+5+2+4=14; O–A–C–B–O gives 3+7+2+6=18; O–B–A–C–O gives 6+5+7+4=22. The minimum is 14.\n\nC. Incorrect. 18 is the length of O–A–C–B–O, but O–A–B–C–O is shorter.\n\nD. Incorrect. 20 is not the minimum; a complete tour of length 14 is available.",
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original reasoning puzzles and options; independent content review passed; publication pending."
+      },
+      "examProfiles": [
+        "cgl-2026-tier1"
+      ],
+      "purpose": "mock",
+      "mockId": "cgl-2026-tier1-mock-05"
+    }
+  ]
+}
