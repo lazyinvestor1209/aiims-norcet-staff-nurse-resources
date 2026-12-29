@@ -1,0 +1,225 @@
+{
+  "status": "Independent content review PASS, evidence-only; active integration/CI pending.",
+  "profile": {
+    "id": "cgl-2026-tier1",
+    "notice": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=25",
+    "subjects": [
+      "reasoning",
+      "general-awareness",
+      "quant",
+      "english"
+    ],
+    "counts": [
+      25,
+      25,
+      25,
+      25
+    ],
+    "mins": [
+      15,
+      15,
+      15,
+      15
+    ],
+    "mark": 2,
+    "penalty": 0.5,
+    "qualifying": [],
+    "questions": 100,
+    "minutes": 60
+  },
+  "counts": {
+    "questions": 100,
+    "easy": 40,
+    "medium": 40,
+    "difficult": 20,
+    "answerKeys": {
+      "A": 25,
+      "B": 25,
+      "C": 25,
+      "D": 25
+    },
+    "optionRationales": 400
+  },
+  "priorLiveCorpus": {
+    "main": "0ed33c94331b692f80b06a01842dc01d64040973",
+    "questionCount": 940
+  },
+  "crossCandidate": {
+    "exam": "CHSL M02",
+    "count": 100,
+    "exactRefs": {
+      "quantReasoningEnglish": "6459a242b2e36cb8c7d9ceaeaac19b6001f596ea",
+      "generalAwareness": "e20c2fa673d05dc4ff04fab90c7d88c57717c91e"
+    }
+  },
+  "exactDuplicateComparison": {
+    "fields": [
+      "id",
+      "stem",
+      "objective",
+      "rationale"
+    ],
+    "prior940": 0,
+    "concurrent100": 0,
+    "within100": 0
+  },
+  "semanticReview": "Q/R independent author review checked existing topic objectives; M07 r05 replaced to avoid near diagonal-bearing CHSL R05; new shadow-relative-bearing objective independently reviewed. CGL price floor vs CHSL price ceiling, distinct inference. GA Article75 cap vs CHSL minister tenure, distinct fact.",
+  "reviewEvidence": {
+    "quant": {
+      "commit": "ed88698e9f824d037963ff7b6b0cb7f20f00c724",
+      "blob": "306492d2eb457553801a9d8c170f38b4ebeb1dd2",
+      "result": "All 25 keys and 100 rationales independently solved PASS"
+    },
+    "reasoning": {
+      "commit": "24b74c3bcb402ce1483db67135a7f44ad5bccfd5",
+      "blob": "9da834f7864fb9f5585aee23a0688fe1d5c08e33",
+      "result": "All 25 originally peer PASS; final exact revised r05 independently recalculated C/right PASS"
+    },
+    "english": {
+      "commit": "f9d2229bb5ad6ad2a53cc645ff80965532576ce5",
+      "blob": "8a0df5e732b609d2985209e858e42562c5bd62fe",
+      "result": "Two independent content reviewers PASS exact, all 25 keys and 100 rationales"
+    },
+    "generalAwareness": {
+      "blob": "18f89fd08926d1a0eb4ab7e1b195cc54ae0ae88a",
+      "result": "Two reviewers PASS; BWF exact World Mixed Team event/page1, Kodagu source corroboration, g24 wrong-option units precision. All 25 facts/keys/rationales correct."
+    }
+  },
+  "metadataChangesOnly": [
+    "reviewed=true",
+    "reference review-status pending→passed; no question, answer, options, rationale, topic IDs or source citations changed"
+  ],
+  "newTopicPairs": [
+    "ga-history/ancient-education",
+    "ga-science/cell-physiology",
+    "ga-geography/glacial-landforms"
+  ],
+  "answerSequences": {
+    "quant": "BAADBADACCDBDDBCBCACACCDB",
+    "reasoning": "CADACCDDBDDBCCBBADBAACAAB",
+    "general-awareness": "BDACDBCDABDCBADACBDCADBAC",
+    "english": "BDACBBDACDACBDCABDACDBCAB"
+  },
+  "topicMap": {
+    "quant": [
+      "quant-arithmetic/percentages",
+      "quant-number-system/decimal-place-value",
+      "quant-algebra/integer-exponents",
+      "quant-geometry/line-angles",
+      "quant-mensuration/triangle-areas",
+      "quant-trigonometry/standard-ratios",
+      "quant-arithmetic/averages",
+      "quant-number-system/fractions",
+      "quant-data-interpretation/bar-diagrams",
+      "quant-arithmetic/simple-interest",
+      "quant-arithmetic/ratio-proportion",
+      "quant-mensuration/regular-polygons",
+      "quant-geometry/circle-chords",
+      "quant-algebra/factorisation",
+      "quant-arithmetic/profit-loss",
+      "quant-trigonometry/trigonometric-expressions",
+      "quant-number-system/divisibility",
+      "quant-data-interpretation/pie-charts",
+      "quant-arithmetic/time-work",
+      "quant-geometry/triangle-properties",
+      "quant-mensuration/composite-surfaces"
+    ],
+    "reasoning": [
+      "reasoning-logical/semantic-analogy",
+      "reasoning-logical/number-series",
+      "reasoning-logical/classification",
+      "reasoning-logical/letter-series",
+      "reasoning-logical/spatial-orientation",
+      "reasoning-logical/arithmetical-reasoning",
+      "reasoning-logical/word-building",
+      "reasoning-logical/visual-discrimination",
+      "reasoning-logical/calendar",
+      "reasoning-logical/number-classification",
+      "reasoning-logical/coding",
+      "reasoning-logical/syllogism",
+      "reasoning-logical/arrangement",
+      "reasoning-logical/clock-reasoning",
+      "reasoning-logical/problem-solving",
+      "reasoning-logical/number-analogy",
+      "reasoning-logical/critical-thinking",
+      "reasoning-logical/space-visualization",
+      "reasoning-logical/data-sufficiency",
+      "reasoning-logical/figural-completion"
+    ],
+    "general-awareness": [
+      "ga-polity/fundamental-rights",
+      "ga-history/ancient-education",
+      "ga-science/physics-optics",
+      "ga-geography/himalayan-landforms",
+      "ga-culture/traditional-painting",
+      "ga-static/sports",
+      "ga-science/human-physiology",
+      "ga-science/chemical-reactions",
+      "ga-history/modern-india",
+      "ga-geography/indian-rivers",
+      "ga-polity/parliamentary-composition",
+      "ga-polity/legislative-procedure",
+      "ga-history/colonial-constitutional-reforms",
+      "ga-science/chemistry-ph",
+      "ga-science/physics-electricity",
+      "ga-science/cell-physiology",
+      "ga-economy/demand-supply",
+      "ga-geography/glacial-landforms",
+      "ga-culture/traditional-theatre",
+      "ga-polity/emergency-provisions",
+      "ga-polity/union-executive",
+      "ga-science/work-energy"
+    ],
+    "english": [
+      "english-vocabulary/synonyms",
+      "english-vocabulary/antonyms",
+      "english-vocabulary/spelling",
+      "english-vocabulary/idioms",
+      "english-vocabulary/one-word-substitution",
+      "english-vocabulary/phrasal-verbs",
+      "english-grammar/pronouns",
+      "english-grammar/noun-plurals",
+      "english-grammar/prepositions",
+      "english-grammar/question-tags",
+      "english-grammar/voice",
+      "english-grammar/reported-speech",
+      "english-grammar/subject-verb-agreement",
+      "english-grammar/verb-patterns",
+      "english-grammar/tenses",
+      "english-grammar/conditionals",
+      "english-vocabulary/confusable-words",
+      "english-grammar/comparatives",
+      "english-comprehension/sentence-order",
+      "english-comprehension/reading-comprehension",
+      "english-comprehension/interpretation",
+      "english-comprehension/cloze-test"
+    ]
+  },
+  "sourceIndexWarning": "Prospective index built from exact released940. Recompose from current main before any integration, especially if CHSL M02 merged. Candidate not published.",
+  "composerResult": {
+    "oldV1": "a4b8baa8624c4b0486b0ecc670d8714aaf040eee7993562cdfdaf588616c2e5c",
+    "oldV2": "2f5d08ec8a5c7617013e342a19e3a2dc489fa379bc42d2e7d7b5f9b84ff2059a",
+    "newV1": "a681db5d4f7146364c372dd17f460f2986b6f44122d5cf9331dce0dc2a28562c",
+    "newV2": "e68e26d4d9dfeebe3f8f904358531eba0c811bed570e86c062601baba687d600",
+    "manifestBytes": 63576,
+    "shards": 51,
+    "counts": {
+      "questionCount": 1040,
+      "practiceQuestionCount": 240,
+      "mockQuestionCount": 800,
+      "mockCount": 8
+    },
+    "prior940Exact": true,
+    "priorSevenManifestsExact": true,
+    "priorSevenPublicMockShardsExact": true,
+    "priorPracticeShardsExact": true,
+    "sourceDigests": {
+      "mocks/cgl-2026-tier1-mock-07/reasoning.json": "5bf6a8efcf332151dfc3444877bbfba30bf37a7187a1a2fee61c3ac73ae8a401",
+      "mocks/cgl-2026-tier1-mock-07/general-awareness.json": "a184b104b1f769a85cc5df096a748b6fb9b0794c567c54d0ace0edef513e015a",
+      "mocks/cgl-2026-tier1-mock-07/quant.json": "4621298612984ca99d303427ace4ed0779995a3d692d6657ca543b129d5392f9",
+      "mocks/cgl-2026-tier1-mock-07/english.json": "7be4eb77572e831fc9fdf11a49e205ccc2620b14c216296353844c5540494fc5",
+      "mocks/cgl-2026-tier1-mock-07/manifest.json": "c7ff652a29de82ae37df042fe6afa55d5db959a2a79c9ac812a69767f5b628db",
+      "source-index.json": "5552294e2e04ffbc64cccec8e4f527b5bc0d7a0ce19723096129254fc7c13d43"
+    }
+  }
+}
