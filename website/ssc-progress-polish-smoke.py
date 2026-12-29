@@ -24,6 +24,22 @@ def route(**params):
 def no_overflow(page):
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"), page.url
 
+def rank_notice(page):
+    notice=page.locator(".exam-rank-notice")
+    expect(notice).to_have_count(1,timeout=30000)
+    expect(notice).to_be_visible()
+    expect(notice.locator(".exam-rank-label")).to_have_text("All India Rank · Coming soon")
+    expect(notice.locator(".exam-rank-copy")).to_have_text("National ranks and leaderboards are not available yet.")
+    expect(notice.locator("a,button,input,[tabindex]")).to_have_count(0)
+    box=notice.evaluate("""e=>{
+      const r=e.getBoundingClientRect(),label=e.querySelector('.exam-rank-label'),copy=e.querySelector('.exam-rank-copy'),a=label.getBoundingClientRect(),b=copy.getBoundingClientRect(),s=getComputedStyle(e);
+      return {fit:r.left>=-2&&r.right<=innerWidth+2&&a.left>=r.left&&a.right<=r.right&&b.left>=r.left&&b.right<=r.right,
+              ink:s.color,paper:s.backgroundColor,label:getComputedStyle(label).color,labelBg:getComputedStyle(label).backgroundColor};
+    }""")
+    assert box["fit"] and box["ink"]!=box["paper"] and box["label"]!=box["labelBg"],(page.url,box)
+    no_overflow(page)
+    return notice
+
 def header(page, title, kicker_visible):
     box = page.locator(".ssc-workspace .exam-page-heading")
     expect(box).to_have_count(1)
@@ -128,6 +144,7 @@ try:
                 assert abs(geometry["left"]-gutter)<=2,(width,gutter,geometry)
                 compact_stats(series.locator(".exam-overview-stats"),width,{"Published full mocks":str(len(mocks)),"Tests attempted":"2","Strict best score":"-1.5","Flexible best score":"—"})
                 expect(series).to_contain_text("100 questions · 60 minutes · +2 correct / −0.5 incorrect")
+                rank_notice(page)
                 actions=page.locator(".exam-series-grid .exam-series-card-actions").get_by_role("link",name="Open test",exact=True)
                 expect(actions).to_have_count(len(mocks))
                 for action in actions.all():
@@ -137,6 +154,7 @@ try:
                     page.evaluate("p=>SarkariPeThemes.set(p)",preset)
                     shared_action(actions.first)
                     shared_action(series.get_by_role("link",name="← All SSC test series",exact=True))
+                    rank_notice(page)
                     no_overflow(page)
                 # Keyboard focus and the actual Open test route. Do not start a test.
                 actions.first.focus()
@@ -151,8 +169,18 @@ try:
                 expect(page.locator("#ssc-mock-reader")).to_be_visible(timeout=30000)
                 expect(page.locator(".ssc-mock-landing-heading")).to_be_visible(timeout=30000)
                 expect(page.locator(".ssc-mock-exam:visible")).to_have_count(0)
+                expect(page.locator(".exam-rank-notice")).to_have_count(0)
                 assert state_snapshot(page)==snapshot,"SSC or Nursing learner history mutated during read-only navigation"
                 no_overflow(page)
+                # Every catalog reuses the same, informational notice and does not duplicate it.
+                origin=base.split('/exams.html?',1)[0]
+                for url in (route(mocks=1),origin+'/exams.html?exam=all&mocks=1',origin+'/master-series.html'):
+                    page.goto(url,wait_until='domcontentloaded')
+                    rank_notice(page)
+                    for preset in ('system','sky','mint','sand','midnight','forest'):
+                        page.evaluate('p=>SarkariPeThemes.set(p)',preset)
+                        rank_notice(page)
+                assert state_snapshot(page)==snapshot,'Catalog-only rank notice changed learner history'
                 print(f"SSC progress/header/series shared controls: {width}px, inventory and synthetic study/score/attempt state preserved",flush=True)
         browser.close()
 finally:

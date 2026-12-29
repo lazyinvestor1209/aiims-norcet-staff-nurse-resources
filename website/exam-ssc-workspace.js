@@ -174,7 +174,7 @@
    top.classList.add('exam-page-heading','ssc-mock-series-heading');
    const saved=attempts(route.series),historyStatus=savedHistoryStatus(),best=mode=>{const scores=saved.filter(a=>a.completedAt!==null&&(a.mode||'strict')===mode&&Number.isFinite(a.result?.score)).map(a=>a.result.score);return scores.length?String(Math.max(...scores)):'—'};
    top.append(stats([['Published full mocks',number(tests.length)],[historyStatus.unreadable>0?'Readable attempts':'Tests attempted',historyStatus.parseError?'Unavailable':number(saved.length)],['Strict best score',historyStatus.parseError?'Unavailable':best('strict')],['Flexible best score',historyStatus.parseError?'Unavailable':best('flexible')]]));
-   host.append(top);
+   host.append(top);const rank=root.SarkariPeExamInstructions?.rankNotice?.();if(rank)host.append(rank);
    const shared=root.SarkariPeExamInstructions,grid=shared?.seriesGrid?.('ssc-mock-series-grid')||n('div','','ssc-mock-series-grid');
    for(const m of tests){
     const meta=m.questions+' questions · '+m.minutes+' min · '+(m.questions*m.correctMarks)+' marks';
@@ -244,7 +244,7 @@
    if(route.mockId){const reader=n('div');reader.id='ssc-mock-reader';surface.append(reader);const back=route.seriesMocks.length?E.href('ssc','mocks',{series:route.series}):href('mocks');const options={seriesId:route.series,seriesHref:back,attemptId:route.attemptId};if(route.attemptId)root.SarkariPeSSCReader.mountMock(reader,null,route.mockId,storage,options);else mountVerified(reader,()=>row.loader.mock(row.catalog,route.mockId),data=>root.SarkariPeSSCReader.mountMock(reader,data,route.mockId,storage,options))}
    else surface.append(mockSeries());
   }else if(view==='mocks'){
-   surface.append(heading('SSC full mock series','Practise complete SSC exams when the first tests become available.'),sectionPanel('Mock test history',history('resume')));
+   surface.append(heading('SSC full mock series','Practise complete SSC exams when the first tests become available.'));const rank=root.SarkariPeExamInstructions?.rankNotice?.();if(rank)surface.append(rank);surface.append(sectionPanel('Mock test history',history('resume')));
   }else if(view==='progress'){
    surface.append(heading('My progress','Track SSC study completion, not test scores.'),sectionPanel('Progress overview',progressOverview()),sectionPanel('Daily study streak',dailyStreak()));
   }else if(view==='metrics'){
