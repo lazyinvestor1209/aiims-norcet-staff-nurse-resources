@@ -94,22 +94,22 @@
   function card(item){
    const a=n('article','','ts-card');a.dataset.seriesId=item.id;a.dataset.status=item.status;
    const top=n('div','','ts-card-top'),identity=n('div','','ts-family-identity'),illustration=familyIcon(doc,item.family),badge=n('span',item.familyName,'ts-family'),state=n('span',item.status==='available'?'Free · Available':item.status==='upcoming'?'Coming soon':'Counts unavailable','ts-state');if(illustration)identity.append(illustration);identity.append(badge);top.append(identity,state);
-   const title=n('h2',item.title),stage=n('span',item.stage,'ts-stage');a.append(top,title,stage);
+   const title=n('h2',item.title),stage=n('span',item.stage,'ts-stage');title.id='ts-series-title-'+item.id;a.append(top,title);if(item.stage&&!item.title.toLowerCase().includes(item.stage.toLowerCase()))a.append(stage);
    if(item.description&&item.description!==item.title)a.append(n('p',item.description,'ts-description muted'));
    const facts=n('div','','ts-facts'),metric=(value,label)=>{const box=n('div','','ts-fact');box.append(n('strong',value),n('span',label));return box};
-   facts.append(metric(item.count===null?'—':String(item.count),item.count===1?'published test':'published tests'));
-   if(finite(item.questions)!==null)facts.append(metric(String(item.questions),'questions/test'));
-   if(finite(item.minutes)!==null)facts.append(metric(String(item.minutes)+' min','duration'));
-   if(finite(item.questions)!==null&&finite(item.correctMarks)!==null)facts.append(metric(String(item.questions*item.correctMarks),'max marks'));
+   facts.append(metric(item.count===null?'—':String(item.count),item.count===1?'Published Test':'Published Tests'));
+   if(finite(item.questions)!==null)facts.append(metric(String(item.questions),'Questions / Test'));
+   if(finite(item.minutes)!==null)facts.append(metric(String(item.minutes)+' min','Time'));
+   if(finite(item.questions)!==null&&finite(item.correctMarks)!==null)facts.append(metric(String(item.questions*item.correctMarks),'Max Marks'));
    a.append(facts);
    if(finite(item.correctMarks)!==null&&item.groupedMarking)a.append(n('p','+'+item.correctMarks+' correct · '+item.groupedMarking,'ts-marking muted'));else if(finite(item.correctMarks)!==null&&typeof item.penalty==='number')a.append(n('p','+'+item.correctMarks+' correct · '+(item.penalty===0?'No negative marking':'−'+formatPenalty(item.penalty)+' wrong'),'ts-marking muted'));
    const actions=n('div','','ts-actions');
-   if(item.status==='available'&&item.href)actions.append(link('Open series ›',item.href,'ts-open'));
+   let open=null;if(item.status==='available'&&item.href){open=link('Open Series ›',item.href,'ts-open');open.setAttribute('aria-describedby',title.id);actions.append(open)}
    else if(item.status==='available')actions.append(n('span','Details will be available here.','muted'));
    else if(item.status==='upcoming')actions.append(n('span','Tests not published yet.','muted'));
    else actions.append(n('span','Try again later.','muted'));
    if(item.source){const source=link('Official pattern',item.source,'ts-source');source.target='_blank';source.rel='noopener noreferrer';actions.append(source)}
-   a.append(actions);return a;
+   a.append(actions);if(open)root.SarkariPeExamInstructions?.linkCard?.(a,open);return a;
   }
   function draw(){
    const term=search.value.trim().toLowerCase();

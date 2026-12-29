@@ -143,9 +143,9 @@ try:
                 series,geometry=header(page,mocks[0]["seriesTitle"],kicker_visible)
                 assert abs(geometry["left"]-gutter)<=2,(width,gutter,geometry)
                 compact_stats(series.locator(".exam-overview-stats"),width,{"Published full mocks":str(len(mocks)),"Tests attempted":"2","Strict best score":"-1.5","Flexible best score":"—"})
-                expect(series).to_contain_text("100 questions · 60 minutes · +2 correct / −0.5 incorrect")
+                expect(series).to_contain_text("100 questions · 60 min · +2 correct / −0.5 incorrect")
                 rank_notice(page)
-                actions=page.locator(".exam-series-grid .exam-series-card-actions").get_by_role("link",name="Open test",exact=True)
+                actions=page.locator(".exam-series-grid .exam-series-card-actions").get_by_role("link",name="Open Mock Test",exact=True)
                 expect(actions).to_have_count(len(mocks))
                 for action in actions.all():
                     visual=shared_action(action)
@@ -156,7 +156,7 @@ try:
                     shared_action(series.get_by_role("link",name="← All SSC test series",exact=True))
                     rank_notice(page)
                     no_overflow(page)
-                # Keyboard focus and the actual Open test route. Do not start a test.
+                # Keyboard focus and the actual Open Mock Test route. Do not start a test.
                 actions.first.focus()
                 page.keyboard.press("Tab")
                 page.keyboard.press("Shift+Tab")
@@ -164,14 +164,54 @@ try:
                 assert actions.first.evaluate("a=>parseFloat(getComputedStyle(a).outlineWidth)>=2")
                 target=actions.first.get_attribute("href")
                 assert "mock=" in target and f"series={series_id}" in target
-                if width<600: actions.first.tap()
-                else: actions.first.click()
+                assert actions.first.get_attribute("aria-describedby")
+                page.keyboard.press("Enter")
+                expect(page.locator("#ssc-mock-reader")).to_be_visible(timeout=30000)
+                expect(page.locator(".ssc-mock-landing-heading")).to_be_visible(timeout=30000)
+                assert state_snapshot(page)==snapshot
+                visit(page,route(mocks=1,series=series_id),mocks[0]["seriesTitle"])
+                card=page.locator(".ssc-mock-series-card").first
+                expect(card).to_have_class(re.compile("exam-clickable-card"))
+                expect(card.locator("a")).to_have_count(1)
+                expect(card.locator("[tabindex],button")).to_have_count(0)
+                assert card.locator("a").get_attribute("href")==target
+                if width<600: card.locator("h2").tap()
+                else: card.locator("h2").click()
                 expect(page.locator("#ssc-mock-reader")).to_be_visible(timeout=30000)
                 expect(page.locator(".ssc-mock-landing-heading")).to_be_visible(timeout=30000)
                 expect(page.locator(".ssc-mock-exam:visible")).to_have_count(0)
                 expect(page.locator(".exam-rank-notice")).to_have_count(0)
                 assert state_snapshot(page)==snapshot,"SSC or Nursing learner history mutated during read-only navigation"
                 no_overflow(page)
+                # Card background and original anchor lead to the same published series.
+                page.goto(route(mocks=1),wait_until="domcontentloaded")
+                cgl=page.locator(".ts-card[data-series-id='"+series_id+"']")
+                expect(cgl).to_have_class(re.compile("exam-clickable-card"),timeout=30000)
+                primary=cgl.get_by_role("link",name="Open Series ›",exact=True)
+                expect(primary).to_be_visible()
+                assert primary.get_attribute("aria-describedby")
+                target=primary.get_attribute("href")
+                assert "series="+series_id in target
+                if width<600: cgl.locator("h2").tap()
+                else: cgl.locator("h2").click()
+                expect(page.locator(".ssc-mock-series")).to_be_visible(timeout=30000)
+                assert "series="+series_id in page.url and state_snapshot(page)==snapshot
+                # Secondary official-source link retains its own action, not the card's primary navigation.
+                origin=base.split('/exams.html?',1)[0]
+                page.goto(origin+'/exams.html?exam=all&mocks=1',wait_until="domcontentloaded")
+                nursing=page.locator(".ts-card[data-series-id=norcet-mains-practice]")
+                expect(nursing).to_have_class(re.compile("exam-clickable-card"),timeout=30000)
+                # Cancel the official external navigation in a test-only listener, and ensure it never invokes the primary.
+                nursing.evaluate("""e=>{window.__primaryHits=0;e.querySelector('.ts-open').addEventListener('click',()=>window.__primaryHits++);e.querySelector('.ts-source').addEventListener('click',event=>event.preventDefault())}""")
+                if width<600: nursing.locator(".ts-source").tap()
+                else: nursing.locator(".ts-source").click()
+                assert page.evaluate("window.__primaryHits")==0 and "exam=all" in page.url
+                # Verify an independent native control without canceling its default event.
+                nursing.evaluate("""e=>{const b=document.createElement("button");b.type="button";b.textContent="Synthetic fixture";e.append(b);b.click();b.remove()}""")
+                assert page.evaluate("window.__primaryHits")==0 and "exam=all" in page.url
+                # Text selection in a card is not a request to navigate.
+                nursing.evaluate("""e=>{const h=e.querySelector("h2"),range=document.createRange();range.selectNodeContents(h);const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);h.click();selection.removeAllRanges()}""")
+                assert page.evaluate("window.__primaryHits")==0 and "exam=all" in page.url
                 # Every catalog reuses the same, informational notice and does not duplicate it.
                 origin=base.split('/exams.html?',1)[0]
                 for url in (route(mocks=1),origin+'/exams.html?exam=all&mocks=1',origin+'/master-series.html'):
