@@ -208,6 +208,18 @@ class ReelWriteAheadTests(unittest.TestCase):
         self.assertNotIn("failed_before_publish",[x["slots"][SLOT]["status"] for x in self.state.saved])
         self.meta.publish.assert_not_called();self.hosted.remove_confirmed.assert_not_called()
 
+    def test_wrong_account_before_renderer_and_changed_account_before_intent(self):
+        self.meta.verify.side_effect=RuntimeError("Token is not for Nursing account")
+        with self.assertRaises(RuntimeError): p.publish_once(p.ROOT)
+        self.render.assert_not_called()
+        self.assertNotIn(SLOT,self.state.data["slots"])
+        self.meta.publish.assert_not_called()
+        self.meta.verify.side_effect=["9","9",RuntimeError("username changed mid-run")]
+        with self.assertRaises(RuntimeError): p.publish_once(p.ROOT)
+        self.assertEqual(self.state.data["slots"][SLOT]["status"],"failed_before_publish")
+        self.meta.publish.assert_not_called()
+        self.assertNotIn("publishing",[x["slots"][SLOT]["status"] for x in self.state.saved])
+
     def test_pause_and_ambiguous_daily_slot_stop_before_renderer(self):
         with patch.dict(os.environ,{"IG_PUBLISH_ENABLED":"false"}): p.publish_once(p.ROOT)
         self.render.assert_not_called()
