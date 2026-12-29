@@ -17,7 +17,8 @@ profile('cgl-2026-tier1',CGL+'#page=25',['reasoning','general-awareness','quant'
 profile('chsl-2026-tier1',CHSL+'#page=16',['english','reasoning','quant','general-awareness'],[25,25,25,25],[15,15,15,15],2,.5),
 profile('cgl-2026-tier2-paper1-session1',CGL+'#page=26',['quant','reasoning','english','general-awareness','computer'],[30,30,45,25,20],[30,30,40,20,15],3,1,['computer']),
 profile('chsl-2026-tier2-session1',CHSL+'#page=17',['quant','reasoning','english','general-awareness','computer'],[30,30,40,20,15],[30,30,40,20,15],3,1,['computer']),
-groupedProfile('mts-2025-cbe',MTS+'#page=19',['quant','reasoning','general-awareness','english'],[20,20,25,25],3,[0,0,1,1],['quant','reasoning'],[{id:'session-i',label:'Session I',subjects:['quant','reasoning'],minutes:45},{id:'session-ii',label:'Session II',subjects:['general-awareness','english'],minutes:45}])
+groupedProfile('mts-2025-cbe',MTS+'#page=19',['quant','reasoning','general-awareness','english'],[20,20,25,25],3,[0,0,1,1],['quant','reasoning'],[{id:'session-i',label:'Session I',subjects:['quant','reasoning'],minutes:45},{id:'session-ii',label:'Session II',subjects:['general-awareness','english'],minutes:45}]),
+profile('cpo-2026-paper1','https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16',['reasoning','general-awareness','quant','english'],[25,25,25,25],[15,15,15,15],1,.25)
 ]);
 const byId=(items,id)=>items.find(x=>x.id===id);
 const windows=p=>p.timedWindows||p.subjects.map((id,i)=>({id,label:id,subjects:[id],minutes:p.mins[i]}));

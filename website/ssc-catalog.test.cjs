@@ -3,8 +3,8 @@ const S=require('./ssc-catalog.js');
 const empty={schema:1,exam:'ssc',chapters:[],questions:[],mocks:[],questionCount:0};
 assert.equal(S.validate(empty).questionCount,0);
 const reviewed=S.validate(require('./ssc-catalog.json'));
-assert.deepEqual(S.catalogCounts(reviewed),{total:1420,practice:240,mock:1180,chapters:19,practiceChapters:19,mocks:12});
-assert.equal(reviewed.questionCount,1420);assert.equal(reviewed.practiceQuestionCount,240);assert.equal(reviewed.mockQuestionCount,1180);
+assert.deepEqual(S.catalogCounts(reviewed),{total:1520,practice:240,mock:1280,chapters:19,practiceChapters:19,mocks:13});
+assert.equal(reviewed.questionCount,1520);assert.equal(reviewed.practiceQuestionCount,240);assert.equal(reviewed.mockQuestionCount,1280);
 assert.equal(reviewed.mocks[0].id,'cgl-2026-tier1-mock-01');assert.equal(reviewed.mocks[0].version,1);
 const p01Ids=Array.from({length:20},(_,i)=>'ssc:arith-p01-'+String(i+1).padStart(3,'0'));
 const p02Ids=[1,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21].map(i=>'ssc:arith-p02-'+String(i).padStart(3,'0'));
@@ -55,8 +55,8 @@ for(const rows of [additions.slice(0,20),additions.slice(20),latest.slice(0,20),
  assert.deepEqual([0,1,2,3].map(answer=>rows.filter(q=>q.answer===answer).length),[5,5,5,5]);
  assert.ok(rows.every(q=>q.reviewed===true&&q.purpose==='practice'&&q.mockId===undefined&&q.source.kind==='original'&&!/pending|synthetic|test only/i.test(q.source.reference)&&q.optionRationales.length===4&&q.rationale===q.optionRationales.map((r,i)=>'ABCD'[i]+'. '+(i===q.answer?'Correct.':'Incorrect.')+' '+r).join('\n\n')));
 }
-assert.equal(new Set(reviewed.questions.map(q=>q.objective.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,''))).size,1420);
-assert.equal(new Set(reviewed.questions.map(q=>q.text.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,''))).size,1420);
+assert.equal(new Set(reviewed.questions.map(q=>q.objective.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,''))).size,1520);
+assert.equal(new Set(reviewed.questions.map(q=>q.text.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,''))).size,1520);
 assert.deepEqual(S.practiceQuestions(reviewed).filter(q=>q.chapterId==='quant-arithmetic'&&q.topicId==='time-distance').length,11);
 assert.equal(S.practiceQuestions(reviewed).filter(q=>q.chapterId==='quant-arithmetic').length,40);
 assert.equal(S.practiceQuestions(reviewed).filter(q=>q.chapterId==='reasoning-logical').length,40);
@@ -162,6 +162,13 @@ assert.equal(require('node:crypto').createHash('sha256').update(manifestText.sli
 const mts02ManifestBoundary=manifestText.indexOf('\n    {\n      "id": "mts-2025-cbe-mock-02"');
 assert.ok(mts02ManifestBoundary>chsl03ManifestBoundary&&manifestText[mts02ManifestBoundary-1]===',');
 assert.equal(require('node:crypto').createHash('sha256').update(manifestText.slice(mocksStart,mts02ManifestBoundary-1)).digest('hex'),'fbbb8735a697e96584a8e60910a965ca54e4b48290977ab4614e3a4ad803d33d');
+// Preserve the exact pre-CPO 1,420-question payload and 12 manifests.
+const cpo01QuestionBoundary=manifestText.indexOf('\n    {\n      "id": "ssc:cpo-2026-p1-m01-r01"');
+assert.ok(cpo01QuestionBoundary>mts02QuestionBoundary&&manifestText[cpo01QuestionBoundary-1]===',');
+assert.equal(require('node:crypto').createHash('sha256').update(manifestText.slice(originalStart,cpo01QuestionBoundary-1)).digest('hex'),'225642562e3256a164d1dbe2a2036ccdf21729e2b54489c2ad45725a0c43db82');
+const cpo01ManifestBoundary=manifestText.indexOf('\n    {\n      "id": "cpo-2026-paper1-mock-01"');
+assert.ok(cpo01ManifestBoundary>mts02ManifestBoundary&&manifestText[cpo01ManifestBoundary-1]===',');
+assert.equal(require('node:crypto').createHash('sha256').update(manifestText.slice(mocksStart,cpo01ManifestBoundary-1)).digest('hex'),'fedc44d8364d45f990f48c2db25f3d796de462a4e01e772c3c31dd47d5f36e7a');
 const expectedKey='ADBCBADCACBDABCDABDCADBCA'+'DBACCADBCABDCABDACDBCADBA'+'CADBBDACDABCADBCCBADBACDA'+'DACBBDCADBCAADCBDACBACBDA';
 assert.equal(reviewed.mocks[0].questionIds.length,100);
 const publishedMockQuestions=reviewed.questions.filter(q=>q.purpose==='mock'&&q.mockId===reviewed.mocks[0].id);
@@ -180,7 +187,7 @@ assert.equal(mock02.id,'cgl-2026-tier1-mock-02');assert.equal(mock02.version,1);
 for(const key of ['profileId','seriesId','seriesTitle','stage','questions','minutes','correctMarks','penalty','seriesHref'])assert.equal(mock02[key],reviewed.mocks[0][key]);
 assert.deepEqual(mock02.questionIds,mock02Ids);assert.deepEqual(mock02Qs.map(q=>q.id),mock02Ids);
 assert.ok(mock02Qs.every(q=>q.reviewed===true&&q.purpose==='mock'&&q.mockId===mock02.id&&q.source.kind==='original'&&!/pending|synthetic|test only/i.test(q.source.reference)&&JSON.stringify(q.examProfiles)==='["cgl-2026-tier1"]'));
-assert.equal(new Set(reviewed.questions.map(q=>q.id)).size,1420);
+assert.equal(new Set(reviewed.questions.map(q=>q.id)).size,1520);
 assert.equal(new Set([...reviewed.mocks[0].questionIds,...mock02.questionIds]).size,200);
 assert.equal(S.practiceQuestions(reviewed).some(q=>mock02.questionIds.includes(q.id)),false);
 for(let i=0;i<4;i++){const rows=mock02Qs.slice(i*25,i*25+25);assert.equal(rows.map(q=>'ABCD'[q.answer]).join(''),mock02Keys[i]);assert.deepEqual(['easy','medium','difficult'].map(level=>rows.filter(q=>q.difficulty===level).length),[10,10,5]);}
@@ -196,7 +203,7 @@ assert.equal(mock03.id,'cgl-2026-tier1-mock-03');assert.equal(mock03.version,1);
 for(const k of ['profileId','seriesId','seriesTitle','stage','questions','minutes','correctMarks','penalty','seriesHref'])assert.equal(mock03[k],reviewed.mocks[0][k]);
 assert.deepEqual(mock03.questionIds,mock03Ids);assert.deepEqual(mock03Qs.map(q=>q.id),mock03Ids);
 assert.ok(mock03Qs.every(q=>q.reviewed===true&&q.purpose==='mock'&&q.mockId===mock03.id&&q.source.kind==='original'&&!/pending|synthetic|test only/i.test(q.source.reference)&&JSON.stringify(q.examProfiles)==='["cgl-2026-tier1"]'));
-assert.equal(new Set(reviewed.mocks.flatMap(m=>m.questionIds)).size,1180);
+assert.equal(new Set(reviewed.mocks.flatMap(m=>m.questionIds)).size,1280);
 assert.equal(S.practiceQuestions(reviewed).some(q=>mock03.questionIds.includes(q.id)),false);
 for(let i=0;i<4;i++){const rows=mock03Qs.slice(i*25,i*25+25);assert.equal(rows.map(q=>'ABCD'[q.answer]).join(''),mock03Keys[i]);assert.deepEqual(['easy','medium','difficult'].map(level=>rows.filter(q=>q.difficulty===level).length),[10,10,5]);}
 assert.deepEqual([0,1,2,3].map(a=>mock03Qs.filter(q=>q.answer===a).length),[25,25,25,25]);
@@ -305,6 +312,35 @@ for(const [mock,rows,ids,keys,sizes,keyCounts] of [[chsl03,chsl03Rows,chsl03Ids,
  if(mock===mts02){assert.equal(S.canUse(strict,20,1002),true);assert.equal(S.canUse(strict,40,1002),false);S.choose(strict,40,strict.questionOrder[40].answer,1000+45*60000);S.choose(strict,41,(strict.questionOrder[41].answer+1)%4,1001+45*60000);assert.equal(S.finish(strict,1002+45*60000).score,2);assert.equal(S.finish(flex,1003).score,6);}
  else{assert.equal(S.canUse(strict,25,1002),false);assert.equal(S.finish(strict,1003).score,1.5);assert.equal(S.finish(flex,1003).score,4);}
 }
+// Independently peer-reviewed CPO 2026 Paper I scalar profile and exact authored 100.
+const cpo01=reviewed.mocks[12],cpoRows=reviewed.questions.slice(1420,1520),cpoProfile=S.profiles.find(p=>p.id==='cpo-2026-paper1');
+assert.deepEqual(cpoProfile,{id:'cpo-2026-paper1',notice:'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=16',subjects:['reasoning','general-awareness','quant','english'],counts:[25,25,25,25],mins:[15,15,15,15],mark:1,penalty:.25,qualifying:[],questions:100,minutes:60});
+assert.deepEqual([cpo01.id,cpo01.version,cpo01.profileId,cpo01.seriesId,cpo01.questions,cpo01.minutes,cpo01.correctMarks,cpo01.penalty],['cpo-2026-paper1-mock-01',1,'cpo-2026-paper1','cpo-2026-paper1',100,60,1,.25]);
+assert.equal(cpo01.timedWindows,undefined);assert.equal(cpo01.subjectPenalties,undefined);
+assert.equal(cpo01.seriesHref,'./exams.html?exam=ssc&mocks=1&series=cpo-2026-paper1');
+const cpoIds=['r','g','q','e'].flatMap(prefix=>Array.from({length:25},(_,i)=>'ssc:cpo-2026-p1-m01-'+prefix+String(i+1).padStart(2,'0')));
+assert.deepEqual(cpo01.questionIds,cpoIds);assert.deepEqual(cpoRows.map(q=>q.id),cpoIds);
+const cpoKeys=["AABADDCCADBBADDCCABDCCBAB","CBDAADCBDBACDACBDACDBADCB","CADBCDABCABDCADBCDACBADBC","DAADBBDACCABBCDBBDAACCDCB"];
+for(let i=0;i<4;i++){const rows=cpoRows.slice(i*25,(i+1)*25);assert.equal(rows.map(q=>'ABCD'[q.answer]).join(''),cpoKeys[i]);assert.deepEqual(['easy','medium','difficult'].map(k=>rows.filter(q=>q.difficulty===k).length),[10,10,5]);assert.ok(rows.every(q=>q.reviewed===true&&q.purpose==='mock'&&q.mockId===cpo01.id&&q.source.kind==='original'&&!/pending|synthetic|test only/i.test(q.source.reference)&&JSON.stringify(q.examProfiles)==='["cpo-2026-paper1"]'));}
+assert.deepEqual([0,1,2,3].map(k=>cpoRows.filter(q=>q.answer===k).length),[25,25,25,25]);
+assert.equal(S.practiceQuestions(reviewed).some(q=>cpoIds.includes(q.id)),false);
+{
+ const t=1000,strict=S.makeAttempt(reviewed,cpo01.id,t,'strict');assert.deepEqual(strict.profileSnapshot,cpoProfile);
+ assert.throws(()=>S.pause(strict,t),/only in flexible/);
+ for(let section=0;section<4;section++){
+  const start=t+section*15*60000,w=S.attemptWindow(strict,start),first=section*25,last=first+25;
+  assert.deepEqual([w.section,w.first,w.last,w.sectionRemainingMs],[section,first,last,15*60000]);
+  assert.equal(S.canUse(strict,first,start),true);assert.equal(S.canUse(strict,last-1,start),true);assert.equal(S.canUse(strict,first-1,start),false);assert.equal(S.canUse(strict,last,start),false);
+  S.choose(strict,first,strict.questionOrder[first].answer,start+1);S.choose(strict,first+1,(strict.questionOrder[first+1].answer+1)%4,start+2);
+ }
+ const expiry=S.attemptWindow(strict,t+60*60000);assert.equal(expiry.expired,true);assert.equal(S.canUse(strict,99,t+60*60000),false);
+ const sr=S.finish(strict,t+60*60000);assert.deepEqual([sr.score,sr.right,sr.wrong,sr.blank,sr.elapsedMs],[3,4,4,92,3600000]);assert.deepEqual(sr.sections.map(r=>r.score),[.75,.75,.75,.75]);assert.deepEqual(sr.qualifying,[]);
+ const blank=S.makeAttempt(reviewed,cpo01.id,t);assert.deepEqual([S.finish(blank,t+60*60000).score,blank.result.blank],[0,100]);
+ const flexible=S.makeAttempt(reviewed,cpo01.id,t,'flexible');S.choose(flexible,99,flexible.questionOrder[99].answer,t+1);S.choose(flexible,0,(flexible.questionOrder[0].answer+1)%4,t+2);S.pause(flexible,t+1000);
+ assert.equal(S.attemptWindow(flexible,t+200000).elapsedMs,1000);assert.equal(S.canUse(flexible,99,t+200000),false);S.resume(flexible,t+200000);assert.equal(S.canUse(flexible,99,t+200001),true);
+ assert.deepEqual([S.finish(flexible,t+200002).score,flexible.result.right,flexible.result.wrong,flexible.result.blank],[.75,1,1,98]);
+ const invalid=structuredClone(reviewed);invalid.mocks[12].penalty=.5;assert.throws(()=>S.validate(invalid),/pattern/);invalid.mocks[12].penalty=.25;invalid.mocks[12].timedWindows=[];assert.throws(()=>S.validate(invalid),/pattern/);
+}
 for(const q of reviewed.questions){assert.equal(q.optionRationales.length,4);assert.equal(q.optionRationales.every(x=>typeof x==='string'&&x.trim().length>0),true);assert.equal(q.rationale.includes(String.fromCharCode(65+q.answer)+'. Correct.'),true)}
 for(const p of S.profiles){
  const chapters=p.subjects.map(id=>({id,name:id,subject:id,topics:[{id:'fixture',name:'Test fixture'}]}));
@@ -345,7 +381,7 @@ for(const p of S.profiles){
  const bad=structuredClone(d);bad.questions[1].text=bad.questions[0].text;assert.throws(()=>S.validate(bad),/duplicate/);bad.questions[1].text='Unique';bad.questions[1].reviewed=false;assert.throws(()=>S.validate(bad),/Unreviewed/);
 }
 const q={id:'ssc:actual-fixture',chapterId:'a',topicId:'b',reviewed:true,answer:0};let kv=new Map,storage={getItem:k=>kv.get(k)||null,setItem:(k,v)=>kv.set(k,v)};const date=new Date(2026,11,28,12);S.recordPractice(storage,q,1,date);S.recordPractice(storage,q,0,date);assert.equal(S.practiceSummary(storage,{questions:[q]},date).unique,1);assert.equal(S.practiceSummary(storage,{questions:[q]},date).daily.correct,1);assert.equal(kv.get('sarkaripe-exam:ssc:study-day-v1:2026-12-28'),'1');assert.equal([...kv.keys()].every(k=>k.startsWith('sarkaripe-exam:ssc:')),true);
-console.log('SSC first real catalog, five official profiles, unique reviewed questions, difficulty/section gates, scoring, snapshot and namespace passed');
+console.log('SSC first real catalog, six official profiles, unique reviewed questions, difficulty/section gates, scoring, snapshot and namespace passed');
 
 // Isolated mixed inventory: retain the twenty original practice objects unchanged.
 const real=structuredClone(reviewed),p=S.profiles[0],id='fixture-cgl';
@@ -555,7 +591,7 @@ assert.equal(S.finish(legacy).score,2);assert.equal(legacy.result.elapsedMs,5000
  assert.equal(S.activitySummary(storage,reviewed,day).daily.solved,16);
 }
 // No attempt or synthetic fixture is added to the real catalog.
-assert.equal(require('./ssc-catalog.json').questionCount,1420);assert.equal(require('./ssc-catalog.json').mocks.length,12);assert.equal(require('./ssc-catalog.json').mocks[0].id,'cgl-2026-tier1-mock-01');assert.equal(require('./ssc-catalog.json').questions.some(q=>q.id.startsWith('ssc:synthetic-')),false);
+assert.equal(require('./ssc-catalog.json').questionCount,1520);assert.equal(require('./ssc-catalog.json').mocks.length,13);assert.equal(require('./ssc-catalog.json').mocks[0].id,'cgl-2026-tier1-mock-01');assert.equal(require('./ssc-catalog.json').questions.some(q=>q.id.startsWith('ssc:synthetic-')),false);
 console.log('SSC mixed catalog, exclusive membership, per-section mix, strict/flexible clocks, immutable results, legacy history and deduplicated activity passed');
 
 // Two-tab revision conflicts, malformed history retention, legacy compatibility.

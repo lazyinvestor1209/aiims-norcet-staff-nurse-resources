@@ -35,6 +35,14 @@ function fixture(){const requests=[],overrides=new Map;const fetchImpl=async url
   assert.deepEqual(S.makeAttempt(data,target.id,1000,'strict').questionOrder,S.makeAttempt(v1,target.id,1000,'strict').questionOrder);
  }
  invalid(x=>{x.mocks[0].subjectPenalties=[.5,.5,.5,.5]},/profile/);
+ const cpo=m.mocks.find(x=>x.id==='cpo-2026-paper1-mock-01');assert.ok(cpo,'Reviewed CPO Paper I is required');
+ assert.deepEqual(cpo.sections.map(x=>[x.subject,x.count]),[['reasoning',25],['general-awareness',25],['quant',25],['english',25]]);
+ const cp=fixture(),cpMeta=await cp.loader.manifest(),cpData=await cp.loader.mock(cpMeta,cpo.id);
+ assert.equal(cp.requests.length,5);assert.deepEqual(cpData.mocks,[v1.mocks.find(x=>x.id===cpo.id)]);
+ assert.deepEqual(S.makeAttempt(cpData,cpo.id,1000,'strict').questionOrder,S.makeAttempt(v1,cpo.id,1000,'strict').questionOrder);
+ invalid(x=>{x.mocks.find(y=>y.id===cpo.id).penalty=.5},/profile/);
+ invalid(x=>{x.mocks.find(y=>y.id===cpo.id).timedWindows=[]},/profile/);
+ invalid(x=>{x.mocks.find(y=>y.id===cpo.id).sections.reverse()},/section/);
  const last=target.sections.at(-1).path.split('/').at(-1),bytes=fs.readFileSync(path.join(dir,last));
  const bad=fixture();const badMeta=await bad.loader.manifest();const corrupt=Buffer.from(bytes);corrupt[0]^=1;bad.overrides.set(last,corrupt);await assert.rejects(()=>bad.loader.mock(badMeta,target.id),/digest mismatch/);bad.overrides.set(last,null);await assert.rejects(()=>bad.loader.mock(badMeta,target.id),/unavailable/);bad.overrides.delete(last);assert.equal((await bad.loader.mock(badMeta,target.id)).questions.length,target.questions);
  const modified=fixture(),modifiedMeta=clone(m),first=modifiedMeta.mocks[0].sections[0],old=first.path.split('/').at(-1),rows=JSON.parse(fs.readFileSync(path.join(dir,old),'utf8'));rows[0].mockId='wrong-owner';const changed=Buffer.from(JSON.stringify(rows)+'\n'),digest=SHA(changed),name=digest+'.json';first.path='./ssc-data/v2/'+name;first.sha256=digest;first.byteCount=changed.length;modified.overrides.set(name,changed);await assert.rejects(()=>modified.loader.mock(modifiedMeta,target.id),/membership mismatch/);

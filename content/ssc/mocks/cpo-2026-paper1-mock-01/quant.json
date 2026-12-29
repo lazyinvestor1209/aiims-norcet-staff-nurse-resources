@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cpo-2026-p1-m01-q01",
+    "chapterId": "quant-number-system",
+    "topicId": "divisibility",
+    "objective": "Identify an integer divisible by three using digit sum",
+    "difficulty": "easy",
+    "text": "Which number is divisible by 3?",
+    "options": [
+      "4,127",
+      "5,218",
+      "6,417",
+      "8,506"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Digit sum=4+1+2+7=14. Since 14 is not divisible by 3, 4,127 is not divisible by 3.\n\nB. Incorrect. Digit sum=5+2+1+8=16. It is not a multiple of 3.\n\nC. Correct. Add the digits: 6+4+1+7=18. As 18=3×6, the original number is divisible by 3. This digit-sum test avoids long division.\n\nD. Incorrect. Digit sum=8+5+0+6=19. It is not divisible by 3, so neither is 8,506.",
+    "optionRationales": [
+      "Digit sum=4+1+2+7=14. Since 14 is not divisible by 3, 4,127 is not divisible by 3.",
+      "Digit sum=5+2+1+8=16. It is not a multiple of 3.",
+      "Add the digits: 6+4+1+7=18. As 18=3×6, the original number is divisible by 3. This digit-sum test avoids long division.",
+      "Digit sum=8+5+0+6=19. It is not divisible by 3, so neither is 8,506."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Staff Selection Commission SI in Delhi Police and CAPFs Notice 10 September 2026 §12.9.1.3 p18, Quantitative Aptitude: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18; official SSC MPR mirror https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario and school-level mathematical solution, independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-q02",
+    "chapterId": "quant-number-system",
+    "topicId": "factors",
+    "objective": "Recover greatest prime factor of a composite integer from prime factorisation",
+    "difficulty": "easy",
+    "text": "What is the greatest prime factor of 154?",
+    "options": [
+      "11",
+      "7",
+      "22",
+      "14"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Factor 154=2×77=2×7×11. All three factors are prime, and the largest is 11.\n\nB. Incorrect. 7 is prime and divides 154, but 11 is a larger prime factor.\n\nC. Incorrect. 22 divides 154, but 22=2×11 and is not prime.\n\nD. Incorrect. 14 divides 154, but 14=2×7 is composite, not prime.",
+    "optionRationales": [
+      "Factor 154=2×77=2×7×11. All three factors are prime, and the largest is 11.",
+      "7 is prime and divides 154, but 11 is a larger prime factor.",
+      "22 divides 154, but 22=2×11 and is not prime.",
+      "14 divides 154, but 14=2×7 is composite, not prime."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Staff Selection Commission SI in Delhi Police and CAPFs Notice 10 September 2026 §12.9.1.3 p18, Quantitative Aptitude: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18; official SSC MPR mirror https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario and school-level mathematical solution, independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-q03",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Simplify ratio of lengths expressed in metres and centimetres after unit conversion",
+    "difficulty": "easy",
+    "text": "Express 45 cm : 1.5 m in simplest form.",
+    "options": [
+      "30:1",
+      "45:1.5",
+      "9:2",
+      "3:10"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 30:1 results from dividing 45 by 1.5 while ignoring the different measurement units.\n\nB. Incorrect. Both quantities must first use the same unit. The written ratio also is not simplified.\n\nC. Incorrect. 9:2 is not equivalent to the same-unit ratio 45:150.\n\nD. Correct. Convert 1.5 m=1.5×100=150 cm. The ratio is 45:150. Divide both by their common factor 15 to get 3:10.",
+    "optionRationales": [
+      "30:1 results from dividing 45 by 1.5 while ignoring the different measurement units.",
+      "Both quantities must first use the same unit. The written ratio also is not simplified.",
+      "9:2 is not equivalent to the same-unit ratio 45:150.",
+      "Convert 1.5 m=1.5×100=150 cm. The ratio is 45:150. Divide both by their common factor 15 to get 3:10."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Staff Selection Commission SI in Delhi Police and CAPFs Notice 10 September 2026 §12.9.1.3 p18, Quantitative Aptitude: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18; official SSC MPR mirror https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario and school-level mathematical solution, independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-q04",
+    "chapterId": "quant-mensuration",
+    "topicId": "circle-areas",
+    "objective": "Compute circle area directly from radius using specified pi approximation",
+    "difficulty": "easy",
+    "text": "A circular mat has radius 14 cm. Using π=22/7, what is its area?",
+    "options": [
+      "88 cm²",
+      "616 cm²",
+      "196 cm²",
+      "1,232 cm²"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 88 is calculated by circumference formula 2πr=2×(22/7)×14=88 cm, not circle area.\n\nB. Correct. Area=πr²=(22/7)×14×14. Simplify one 14÷7=2, giving 22×2×14=616 cm².\n\nC. Incorrect. 196 is r²=14² only. Circle area requires multiplication by π.\n\nD. Incorrect. 1,232 is twice the correct area; the area formula is πr², not 2πr².",
+    "optionRationales": [
+      "88 is calculated by circumference formula 2πr=2×(22/7)×14=88 cm, not circle area.",
+      "Area=πr²=(22/7)×14×14. Simplify one 14÷7=2, giving 22×2×14=616 cm².",
+      "196 is r²=14² only. Circle area requires multiplication by π.",
+      "1,232 is twice the correct area; the area formula is πr², not 2πr²."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Staff Selection Commission SI in Delhi Police and CAPFs Notice 10 September 2026 §12.9.1.3 p18, Quantitative Aptitude: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18; official SSC MPR mirror https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario and school-level mathematical solution, independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-q05",
+    "chapterId": "quant-mensuration",
+    "topicId": "regular-polygons",
+    "objective": "Count diagonals from one chosen vertex of a regular polygon excluding adjacent vertices",
+    "difficulty": "easy",
+    "text": "From one chosen vertex of a regular octagon, how many diagonals can be drawn to the other vertices?",
+    "options": [
+      "7",
+      "8",
+      "5",
+      "20"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. There are seven other vertices, but two adjacent vertices form sides, not diagonals.\n\nB. Incorrect. Eight is the total number of vertices, not the number of diagonals from one vertex.\n\nC. Correct. An octagon has 8 vertices. Exclude the chosen vertex and its two neighbours: 8−3=5 diagonals. The general shortcut is n−3 for any one vertex of an n-sided polygon.\n\nD. Incorrect. 20 is the total number of diagonals across all octagon vertices, 8×5÷2. This question fixes only one vertex.",
+    "optionRationales": [
+      "There are seven other vertices, but two adjacent vertices form sides, not diagonals.",
+      "Eight is the total number of vertices, not the number of diagonals from one vertex.",
+      "An octagon has 8 vertices. Exclude the chosen vertex and its two neighbours: 8−3=5 diagonals. The general shortcut is n−3 for any one vertex of an n-sided polygon.",
+      "20 is the total number of diagonals across all octagon vertices, 8×5÷2. This question fixes only one vertex."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Staff Selection Commission SI in Delhi Police and CAPFs Notice 10 September 2026 §12.9.1.3 p18, Quantitative Aptitude: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18; official SSC MPR mirror https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario and school-level mathematical solution, independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-q06",
+    "chapterId": "quant-trigonometry",
+    "topicId": "standard-ratios",
+    "objective": "Recall sine of thirty degrees from an equilateral triangle divided in half",
+    "difficulty": "easy",
+    "text": "What is the exact value of sin 30°?",
+    "options": [
+      "√3/2",
+      "1",
+      "1/√3",
+      "1/2"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. √3/2 is cos 30°, also sin 60°, not sin 30°.\n\nB. Incorrect. 1 is sin 90°, at a right angle.\n\nC. Incorrect. 1/√3 is tan 30°, a different trigonometric ratio.\n\nD. Correct. In a 30°–60°–90° triangle the side opposite 30° is half the hypotenuse. Since sin θ=opposite/hypotenuse, sin 30°=1/2.",
+    "optionRationales": [
+      "√3/2 is cos 30°, also sin 60°, not sin 30°.",
+      "1 is sin 90°, at a right angle.",
+      "1/√3 is tan 30°, a different trigonometric ratio.",
+      "In a 30°–60°–90° triangle the side opposite 30° is half the hypotenuse. Since sin θ=opposite/hypotenuse, sin 30°=1/2."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Staff Selection Commission SI in Delhi Police and CAPFs Notice 10 September 2026 §12.9.1.3 p18, Quantitative Aptitude: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18; official SSC MPR mirror https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario and school-level mathematical solution, independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-q07",
+    "chapterId": "quant-algebra",
+    "topicId": "monomials",
+    "objective": "Multiply two monomials by multiplying coefficients and adding matching variable exponents",
+    "difficulty": "easy",
+    "text": "Simplify (3x²y)(4xy³).",
+    "options": [
+      "12x³y⁴",
+      "7x³y⁴",
+      "12x²y³",
+      "12x³y³"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Multiply coefficients: 3×4=12. Add the powers of the same base: x²×x=x³ and y×y³=y⁴. Therefore the product is 12x³y⁴.\n\nB. Incorrect. 7 comes from adding the coefficients 3+4 instead of multiplying them.\n\nC. Incorrect. This multiplies coefficients but fails to include the extra x and y powers from each factor.\n\nD. Incorrect. The total y exponent is 1+3=4, not 3.",
+    "optionRationales": [
+      "Multiply coefficients: 3×4=12. Add the powers of the same base: x²×x=x³ and y×y³=y⁴. Therefore the product is 12x³y⁴.",
+      "7 comes from adding the coefficients 3+4 instead of multiplying them.",
+      "This multiplies coefficients but fails to include the extra x and y powers from each factor.",
+      "The total y exponent is 1+3=4, not 3."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Staff Selection Commission SI in Delhi Police and CAPFs Notice 10 September 2026 §12.9.1.3 p18, Quantitative Aptitude: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18; official SSC MPR mirror https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario and school-level mathematical solution, independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-q08",
+    "chapterId": "quant-mensuration",
+    "topicId": "cuboids",
+    "objective": "Calculate a cube's volume as the third power of its edge length",
+    "difficulty": "easy",
+    "text": "Find the volume of a cube with edge 7 cm.",
+    "options": [
+      "49 cm³",
+      "343 cm³",
+      "294 cm³",
+      "21 cm³"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 49 is 7², the area of one square face, not volume.\n\nB. Correct. Volume=length×breadth×height. For a cube all three equal 7 cm: 7×7×7=343 cm³.\n\nC. Incorrect. 294 is the total surface area 6×7², measured in cm², rather than volume.\n\nD. Incorrect. 21 is the sum 7+7+7 for three edges, not the enclosed cubic measure.",
+    "optionRationales": [
+      "49 is 7², the area of one square face, not volume.",
+      "Volume=length×breadth×height. For a cube all three equal 7 cm: 7×7×7=343 cm³.",
+      "294 is the total surface area 6×7², measured in cm², rather than volume.",
+      "21 is the sum 7+7+7 for three edges, not the enclosed cubic measure."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Staff Selection Commission SI in Delhi Police and CAPFs Notice 10 September 2026 §12.9.1.3 p18, Quantitative Aptitude: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18; official SSC MPR mirror https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario and school-level mathematical solution, independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-q09",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "bar-diagrams",
+    "objective": "Locate first decrease between consecutive category bars ordered in time",
+    "difficulty": "easy",
+    "text": "A bar diagram has these daily parcel counts in order: Monday 14, Tuesday 17, Wednesday 19, Thursday 16, Friday 20. On which day did the first decrease compared with the immediately previous day occur?",
+    "options": [
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Tuesday has 17 parcels, higher than Monday's 14, so it increased.\n\nB. Incorrect. Wednesday has 19 parcels compared with Tuesday's 17, so it also increased.\n\nC. Correct. Compare consecutive bars: 14→17 rises, 17→19 rises, 19→16 falls by 3. The first decrease is therefore on Thursday.\n\nD. Incorrect. Friday rises from Thursday's 16 to 20; the first decline was already on Thursday.",
+    "optionRationales": [
+      "Tuesday has 17 parcels, higher than Monday's 14, so it increased.",
+      "Wednesday has 19 parcels compared with Tuesday's 17, so it also increased.",
+      "Compare consecutive bars: 14→17 rises, 17→19 rises, 19→16 falls by 3. The first decrease is therefore on Thursday.",
+      "Friday rises from Thursday's 16 to 20; the first decline was already on Thursday."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Staff Selection Commission SI in Delhi Police and CAPFs Notice 10 September 2026 §12.9.1.3 p18, Quantitative Aptitude: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18; official SSC MPR mirror https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario and school-level mathematical solution, independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-q10",
+    "chapterId": "quant-arithmetic",
+    "topicId": "profit-loss",
+    "objective": "Calculate total monetary profit by subtracting total purchase cost from total unit-sale revenue",
+    "difficulty": "easy",
+    "text": "A retailer buys 12 notebooks together for ₹360 and sells all 12 at ₹36 each. What is the total profit?",
+    "options": [
+      "₹72",
+      "₹6",
+      "₹432",
+      "₹360"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Total selling price=12×₹36=₹432. Profit=total selling price−total cost price=432−360=₹72. As a check, cost per notebook=360÷12=₹30 and profit per notebook=36−30=₹6; multiply by 12 to get ₹72.\n\nB. Incorrect. ₹6 is profit per notebook, not profit on the entire group.\n\nC. Incorrect. ₹432 is total sales revenue before deducting cost.\n\nD. Incorrect. ₹360 is the original cost of all notebooks, not the profit.",
+    "optionRationales": [
+      "Total selling price=12×₹36=₹432. Profit=total selling price−total cost price=432−360=₹72. As a check, cost per notebook=360÷12=₹30 and profit per notebook=36−30=₹6; multiply by 12 to get ₹72.",
+      "₹6 is profit per notebook, not profit on the entire group.",
+      "₹432 is total sales revenue before deducting cost.",
+      "₹360 is the original cost of all notebooks, not the profit."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Staff Selection Commission SI in Delhi Police and CAPFs Notice 10 September 2026 §12.9.1.3 p18, Quantitative Aptitude: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18; official SSC MPR mirror https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario and school-level mathematical solution, independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "compound-interest",
+    "objective": "Calculate difference between compound and simple interest over three years at the same annual rate",
+    "difficulty": "medium",
+    "text": "On ₹5,000 at 10% per year for three years, what is the difference between compound interest compounded annually and simple interest?",
+    "options": [
+      "₹1,500",
+      "₹155",
+      "₹1,655",
+      "₹50"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Simple interest=PRT/100=5,000×10×3÷100=₹1,500. This is not the difference.\n\nB. Correct. Simple interest=₹1,500. Compound amount=5,000(1+10/100)³=5,000×1.1×1.1×1.1=₹6,655. Compound interest=6,655−5,000=₹1,655. Difference=1,655−1,500=₹155.\n\nC. Incorrect. ₹1,655 is the compound interest alone. Subtract the simple interest to find the requested comparison.\n\nD. Incorrect. ₹50 is the two-year CI−SI difference, 5,000×(0.1)². The question specifies three years.",
+    "optionRationales": [
+      "Simple interest=PRT/100=5,000×10×3÷100=₹1,500. This is not the difference.",
+      "Simple interest=₹1,500. Compound amount=5,000(1+10/100)³=5,000×1.1×1.1×1.1=₹6,655. Compound interest=6,655−5,000=₹1,655. Difference=1,655−1,500=₹155.",
+      "₹1,655 is the compound interest alone. Subtract the simple interest to find the requested comparison.",
+      "₹50 is the two-year CI−SI difference, 5,000×(0.1)². The question specifies three years."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Staff Selection Commission SI in Delhi Police and CAPFs Notice 10 September 2026 §12.9.1.3 p18, Quantitative Aptitude: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18; official SSC MPR mirror https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario and school-level mathematical solution, independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-q12",
+    "chapterId": "quant-arithmetic",
+    "topicId": "averages",
+    "objective": "Recover value of a replacement observation from the change in mean and removed observation",
+    "difficulty": "medium",
+    "text": "The mean of eight measurements was 22. One reading of 14 was replaced with a new reading, bringing the mean to 24. What is the new reading?",
+    "options": [
+      "16",
+      "26",
+      "24",
+      "30"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 16 is the increase in the total: eight readings each contribute an average increase of 2. It is not the replacement's full value.\n\nB. Incorrect. 26 would increase the sum by only 12 after removing 14, giving average 23.5.\n\nC. Incorrect. 24 is the new mean of the set, not necessarily a reading.\n\nD. Correct. Original sum=8×22=176. New sum=8×24=192. Increase=192−176=16. Replace the old 14 by 14+16=30. Shortcut: replacement change=count×mean change.",
+    "optionRationales": [
+      "16 is the increase in the total: eight readings each contribute an average increase of 2. It is not the replacement's full value.",
+      "26 would increase the sum by only 12 after removing 14, giving average 23.5.",
+      "24 is the new mean of the set, not necessarily a reading.",
+      "Original sum=8×22=176. New sum=8×24=192. Increase=192−176=16. Replace the old 14 by 14+16=30. Shortcut: replacement change=count×mean change."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Staff Selection Commission SI in Delhi Police and CAPFs Notice 10 September 2026 §12.9.1.3 p18, Quantitative Aptitude: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18; official SSC MPR mirror https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario and school-level mathematical solution, independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-q13",
+    "chapterId": "quant-arithmetic",
+    "topicId": "time-distance",
+    "objective": "Calculate round-trip travel time upstream and downstream from still-water and current speeds",
+    "difficulty": "medium",
+    "text": "A boat's speed in still water is 15 km/h, and the stream speed is 3 km/h. It travels 36 km downstream and returns the same 36 km upstream without any stop. How long does the trip take?",
+    "options": [
+      "4 hours",
+      "6 hours",
+      "5 hours",
+      "4.8 hours"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 4 hours uses the downstream speed 18 km/h for the entire 72 km and ignores the slower return.\n\nB. Incorrect. 6 hours uses the upstream speed 12 km/h for both legs, ignoring the faster outgoing leg.\n\nC. Correct. Downstream speed=15+3=18 km/h, giving 36÷18=2 hours. Upstream speed=15−3=12 km/h, giving 36÷12=3 hours. Total time=2+3=5 hours.\n\nD. Incorrect. 4.8 hours divides 72 by the still-water speed 15. The two actual leg speeds are different and must be applied separately.",
+    "optionRationales": [
+      "4 hours uses the downstream speed 18 km/h for the entire 72 km and ignores the slower return.",
+      "6 hours uses the upstream speed 12 km/h for both legs, ignoring the faster outgoing leg.",
+      "Downstream speed=15+3=18 km/h, giving 36÷18=2 hours. Upstream speed=15−3=12 km/h, giving 36÷12=3 hours. Total time=2+3=5 hours.",
+      "4.8 hours divides 72 by the still-water speed 15. The two actual leg speeds are different and must be applied separately."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Staff Selection Commission SI in Delhi Police and CAPFs Notice 10 September 2026 §12.9.1.3 p18, Quantitative Aptitude: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18; official SSC MPR mirror https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario and school-level mathematical solution, independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-q14",
+    "chapterId": "quant-arithmetic",
+    "topicId": "pipes-cisterns",
+    "objective": "Compute combined emptying time of two outlets from their individual draining durations",
+    "difficulty": "medium",
+    "text": "One outlet empties a full tank in 12 hours; a second outlet empties it in 18 hours. Assume both drain at constant rates, no water enters, and both run from the start. How long until the full tank is empty?",
+    "options": [
+      "7 hours 12 minutes",
+      "15 hours",
+      "6 hours",
+      "36 hours"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Rates are 1/12 and 1/18 tank per hour. Their sum=3/36+2/36=5/36. Time=1÷(5/36)=36/5=7.2 hours. The 0.2 hour is 0.2×60=12 minutes, so 7 hours 12 minutes.\n\nB. Incorrect. 15 hours is the arithmetic average of the single-outlet times. Rates, not durations, add.\n\nC. Incorrect. 6 hours would require a combined rate of 1/6 tank per hour. Actual rate 5/36≈0.139 is smaller.\n\nD. Incorrect. 36 is a convenient common denominator used in adding the rates, but total time is 36÷5 hours.",
+    "optionRationales": [
+      "Rates are 1/12 and 1/18 tank per hour. Their sum=3/36+2/36=5/36. Time=1÷(5/36)=36/5=7.2 hours. The 0.2 hour is 0.2×60=12 minutes, so 7 hours 12 minutes.",
+      "15 hours is the arithmetic average of the single-outlet times. Rates, not durations, add.",
+      "6 hours would require a combined rate of 1/6 tank per hour. Actual rate 5/36≈0.139 is smaller.",
+      "36 is a convenient common denominator used in adding the rates, but total time is 36÷5 hours."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Staff Selection Commission SI in Delhi Police and CAPFs Notice 10 September 2026 §12.9.1.3 p18, Quantitative Aptitude: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18; official SSC MPR mirror https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario and school-level mathematical solution, independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-q15",
+    "chapterId": "quant-mensuration",
+    "topicId": "regular-polygons",
+    "objective": "Find minor central angle separating nonadjacent vertices of a regular polygon by counting side intervals",
+    "difficulty": "medium",
+    "text": "A regular decagon is inscribed in a circle. Along the shorter arc, vertices P and Q are separated by exactly three sides of the decagon. What is the smaller angle POQ at centre O?",
+    "options": [
+      "36°",
+      "72°",
+      "144°",
+      "108°"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 36° is the central angle between consecutive vertices: 360°÷10.\n\nB. Incorrect. 72° spans two sides, not the stated three sides.\n\nC. Incorrect. 144° spans four adjoining sides.\n\nD. Correct. One side subtends 360°÷10=36° at the centre. Three consecutive side intervals along the shorter arc give 3×36°=108°. It is less than 180°, so this is the smaller angle.",
+    "optionRationales": [
+      "36° is the central angle between consecutive vertices: 360°÷10.",
+      "72° spans two sides, not the stated three sides.",
+      "144° spans four adjoining sides.",
+      "One side subtends 360°÷10=36° at the centre. Three consecutive side intervals along the shorter arc give 3×36°=108°. It is less than 180°, so this is the smaller angle."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Staff Selection Commission SI in Delhi Police and CAPFs Notice 10 September 2026 §12.9.1.3 p18, Quantitative Aptitude: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18; official SSC MPR mirror https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario and school-level mathematical solution, independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-q16",
+    "chapterId": "quant-geometry",
+    "topicId": "triangle-properties",
+    "objective": "Use angle in a semicircle and an adjacent exterior angle to recover another inscribed triangle angle",
+    "difficulty": "medium",
+    "text": "A, B and C are distinct points on a circle with AB as a diameter. Side CB is extended past B to D, so C, B and D are collinear. The exterior angle ABD is 124°. What is angle BAC?",
+    "options": [
+      "56°",
+      "34°",
+      "90°",
+      "124°"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 56° is the interior angle ABC because 180°−124°=56°. The question asks angle BAC.\n\nB. Correct. Because AB is a diameter, angle ACB in the semicircle is 90°. Since CB is extended past B, angles ABC and ABD form a linear pair, so angle ABC=180°−124°=56°. The triangle's angles sum to 180°. Therefore angle BAC=180°−90°−56°=34°.\n\nC. Incorrect. 90° is the angle ACB subtended by diameter AB, not the angle at A.\n\nD. Incorrect. 124° is the stated exterior angle ABD. It is adjacent to the interior angle ABC, not equal to angle BAC.",
+    "optionRationales": [
+      "56° is the interior angle ABC because 180°−124°=56°. The question asks angle BAC.",
+      "Because AB is a diameter, angle ACB in the semicircle is 90°. Since CB is extended past B, angles ABC and ABD form a linear pair, so angle ABC=180°−124°=56°. The triangle's angles sum to 180°. Therefore angle BAC=180°−90°−56°=34°.",
+      "90° is the angle ACB subtended by diameter AB, not the angle at A.",
+      "124° is the stated exterior angle ABD. It is adjacent to the interior angle ABC, not equal to angle BAC."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Staff Selection Commission SI in Delhi Police and CAPFs Notice 10 September 2026 §12.9.1.3 p18, Quantitative Aptitude: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18; official SSC MPR mirror https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario and school-level mathematical solution, independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-q17",
+    "chapterId": "quant-mensuration",
+    "topicId": "cones",
+    "objective": "Calculate total surface area of a right circular cone by first finding slant height",
+    "difficulty": "medium",
+    "text": "A closed solid right circular cone has base radius 5 cm and perpendicular height 12 cm. What is its total surface area including its circular base?",
+    "options": [
+      "65π cm²",
+      "60π cm²",
+      "90π cm²",
+      "85π cm²"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 65π=πrℓ=π×5×13 is only the curved area; the base must also be included.\n\nB. Incorrect. 60π uses vertical height 12 in πrh. Curved surface area requires slant height 13, and total area includes the base.\n\nC. Correct. Slant height ℓ=√(r²+h²)=√(25+144)=13 cm. Curved area=πrℓ=65π. Base area=πr²=25π. Total=65π+25π=90π cm².\n\nD. Incorrect. 85π uses curved area π×5×12=60π and adds 25π for the base. The vertical height must first be converted to slant height.",
+    "optionRationales": [
+      "65π=πrℓ=π×5×13 is only the curved area; the base must also be included.",
+      "60π uses vertical height 12 in πrh. Curved surface area requires slant height 13, and total area includes the base.",
+      "Slant height ℓ=√(r²+h²)=√(25+144)=13 cm. Curved area=πrℓ=65π. Base area=πr²=25π. Total=65π+25π=90π cm².",
+      "85π uses curved area π×5×12=60π and adds 25π for the base. The vertical height must first be converted to slant height."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Staff Selection Commission SI in Delhi Police and CAPFs Notice 10 September 2026 §12.9.1.3 p18, Quantitative Aptitude: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18; official SSC MPR mirror https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario and school-level mathematical solution, independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-q18",
+    "chapterId": "quant-trigonometry",
+    "topicId": "trigonometric-expressions",
+    "objective": "Evaluate a mixed expression containing squares of standard-angle sine and cosine divided by tangent",
+    "difficulty": "medium",
+    "text": "Evaluate (sin²45° + cos²60°) / tan45°.",
+    "options": [
+      "1/4",
+      "1/2",
+      "1",
+      "3/4"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 1/4 is cos²60° alone. Include sin²45° as well.\n\nB. Incorrect. 1/2 is sin²45° alone; it omits cos²60°.\n\nC. Incorrect. 1 could result from incorrectly treating both squared terms as complementary sine-cosine of the same angle. They use different angles.\n\nD. Correct. sin45°=1/√2, so sin²45°=1/2. cos60°=1/2, so cos²60°=1/4. tan45°=1. Thus (1/2+1/4)÷1=3/4.",
+    "optionRationales": [
+      "1/4 is cos²60° alone. Include sin²45° as well.",
+      "1/2 is sin²45° alone; it omits cos²60°.",
+      "1 could result from incorrectly treating both squared terms as complementary sine-cosine of the same angle. They use different angles.",
+      "sin45°=1/√2, so sin²45°=1/2. cos60°=1/2, so cos²60°=1/4. tan45°=1. Thus (1/2+1/4)÷1=3/4."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Staff Selection Commission SI in Delhi Police and CAPFs Notice 10 September 2026 §12.9.1.3 p18, Quantitative Aptitude: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18; official SSC MPR mirror https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario and school-level mathematical solution, independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-q19",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "bar-diagrams",
+    "objective": "Recompute one category's percentage share using a subtotal that excludes an explicitly specified bar",
+    "difficulty": "medium",
+    "text": "A bar diagram shows library book loans: Branch P 18, Q 30, R 27 and S 15. If Branch S is excluded from the analysis, what percentage of the remaining loans belongs to Q?",
+    "options": [
+      "40%",
+      "33⅓%",
+      "50%",
+      "30%"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. After exclusion, total=18+30+27=75. Q's share=30/75×100=2/5×100=40%. The denominator must be the selected subtotal.\n\nB. Incorrect. 33⅓% uses the full total 18+30+27+15=90. Branch S is meant to be excluded.\n\nC. Incorrect. 50% would require a remaining total of 60, but it is 75.\n\nD. Incorrect. 30 is the raw count of Q loans. Divide by the remaining total before expressing that count as a percentage.",
+    "optionRationales": [
+      "After exclusion, total=18+30+27=75. Q's share=30/75×100=2/5×100=40%. The denominator must be the selected subtotal.",
+      "33⅓% uses the full total 18+30+27+15=90. Branch S is meant to be excluded.",
+      "50% would require a remaining total of 60, but it is 75.",
+      "30 is the raw count of Q loans. Divide by the remaining total before expressing that count as a percentage."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Staff Selection Commission SI in Delhi Police and CAPFs Notice 10 September 2026 §12.9.1.3 p18, Quantitative Aptitude: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18; official SSC MPR mirror https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario and school-level mathematical solution, independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-q20",
+    "chapterId": "quant-algebra",
+    "topicId": "algebraic-identities",
+    "objective": "Recover sum of squares of two numbers from their known sum and difference",
+    "difficulty": "medium",
+    "text": "If a+b=14 and a−b=6, what is a²+b²?",
+    "options": [
+      "232",
+      "80",
+      "116",
+      "100"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 232 equals (a+b)²+(a−b)²=196+36. This is twice a²+b², so it must be divided by 2.\n\nB. Incorrect. 80 equals 2ab, since a=(14+6)/2=10 and b=(14−6)/2=4. The question asks the sum of their squares.\n\nC. Correct. Use (a+b)²+(a−b)²=2(a²+b²). Substitute 14²+6²=196+36=232. Divide by 2: 116. Check: a=10, b=4, so 100+16=116.\n\nD. Incorrect. 100 is a² alone for a=10; the square of b=4 must also be added.",
+    "optionRationales": [
+      "232 equals (a+b)²+(a−b)²=196+36. This is twice a²+b², so it must be divided by 2.",
+      "80 equals 2ab, since a=(14+6)/2=10 and b=(14−6)/2=4. The question asks the sum of their squares.",
+      "Use (a+b)²+(a−b)²=2(a²+b²). Substitute 14²+6²=196+36=232. Divide by 2: 116. Check: a=10, b=4, so 100+16=116.",
+      "100 is a² alone for a=10; the square of b=4 must also be added."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Staff Selection Commission SI in Delhi Police and CAPFs Notice 10 September 2026 §12.9.1.3 p18, Quantitative Aptitude: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18; official SSC MPR mirror https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario and school-level mathematical solution, independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-q21",
+    "chapterId": "quant-geometry",
+    "topicId": "similar-triangles",
+    "objective": "Infer combined area of two similar triangles from perimeter ratio and difference of areas",
+    "difficulty": "difficult",
+    "text": "The perimeters of two similar triangles are in ratio 3:4. The larger triangle has 84 cm² more area than the smaller. What is the sum of their areas?",
+    "options": [
+      "196 cm²",
+      "300 cm²",
+      "192 cm²",
+      "108 cm²"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. If the total were 196 and the area difference were 84, the two areas would be (196−84)÷2=56 and (196+84)÷2=140. Their ratio 56:140=2:5 does not match the required squared perimeter ratio 9:16.\n\nB. Correct. Corresponding lengths and perimeters have the same ratio 3:4. Area ratio=3²:4²=9:16. Let areas be 9k and 16k. Difference=7k=84, so k=12. Sum=25k=300 cm².\n\nC. Incorrect. 192=16×12 is the larger triangle's area only; add the smaller area 108.\n\nD. Incorrect. 108=9×12 is the smaller area only; add the larger area 192.",
+    "optionRationales": [
+      "If the total were 196 and the area difference were 84, the two areas would be (196−84)÷2=56 and (196+84)÷2=140. Their ratio 56:140=2:5 does not match the required squared perimeter ratio 9:16.",
+      "Corresponding lengths and perimeters have the same ratio 3:4. Area ratio=3²:4²=9:16. Let areas be 9k and 16k. Difference=7k=84, so k=12. Sum=25k=300 cm².",
+      "192=16×12 is the larger triangle's area only; add the smaller area 108.",
+      "108=9×12 is the smaller area only; add the larger area 192."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Staff Selection Commission SI in Delhi Police and CAPFs Notice 10 September 2026 §12.9.1.3 p18, Quantitative Aptitude: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18; official SSC MPR mirror https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario and school-level mathematical solution, independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-q22",
+    "chapterId": "quant-mensuration",
+    "topicId": "composite-surfaces",
+    "objective": "Calculate total exposed area of a solid cube after a square tunnel passes entirely through opposite faces",
+    "difficulty": "difficult",
+    "text": "A cube of side 12 cm has a straight square tunnel of side 4 cm cut through its centre from one face to the opposite face. The tunnel walls are perpendicular to these faces. What is the total exposed surface area, including inside the tunnel?",
+    "options": [
+      "1,024 cm²",
+      "864 cm²",
+      "832 cm²",
+      "1,056 cm²"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Original area=6×12²=864 cm². Two openings remove 2×4²=32 cm². The tunnel adds four rectangular walls, each 4×12=48 cm², totaling 192 cm². Final area=864−32+192=1,024 cm².\n\nB. Incorrect. 864 cm² is the original exterior area, ignoring both openings and new internal walls.\n\nC. Incorrect. 832=864−32 is the remaining outer surface only; the four inner walls also must be counted.\n\nD. Incorrect. 1,056=864+192 adds the internal walls but fails to subtract the two square openings.",
+    "optionRationales": [
+      "Original area=6×12²=864 cm². Two openings remove 2×4²=32 cm². The tunnel adds four rectangular walls, each 4×12=48 cm², totaling 192 cm². Final area=864−32+192=1,024 cm².",
+      "864 cm² is the original exterior area, ignoring both openings and new internal walls.",
+      "832=864−32 is the remaining outer surface only; the four inner walls also must be counted.",
+      "1,056=864+192 adds the internal walls but fails to subtract the two square openings."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Staff Selection Commission SI in Delhi Police and CAPFs Notice 10 September 2026 §12.9.1.3 p18, Quantitative Aptitude: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18; official SSC MPR mirror https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario and school-level mathematical solution, independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-q23",
+    "chapterId": "quant-trigonometry",
+    "topicId": "heights-distances",
+    "objective": "Find tower height from two elevation angles observed at ground points on opposite sides and their total separation",
+    "difficulty": "difficult",
+    "text": "Two points on level ground lie on opposite sides of a vertical tower's base along the same straight line. Their separation is 80 m. From ground level the tower's top has angles of elevation 30° and 60° respectively. Find the height of the tower.",
+    "options": [
+      "40√3 m",
+      "20 m",
+      "40 m",
+      "20√3 m"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 40√3 would give horizontal distances 120 m and 40 m, totaling 160 m. The stated separation is 80 m.\n\nB. Incorrect. 20 m would give distances 20√3 and 20/√3, totaling 80/√3 m rather than 80 m.\n\nC. Incorrect. 40 m would give distances 40√3 and 40/√3, totaling 160/√3 m rather than 80 m.\n\nD. Correct. Let height be h and distances from base x and y. tan30°=h/x=1/√3, so x=h√3. tan60°=h/y=√3, so y=h/√3. Since the points lie on opposite sides, x+y=80. Thus h(√3+1/√3)=h(4/√3)=80, giving h=80√3/4=20√3 m. Check: x=60, y=20.",
+    "optionRationales": [
+      "40√3 would give horizontal distances 120 m and 40 m, totaling 160 m. The stated separation is 80 m.",
+      "20 m would give distances 20√3 and 20/√3, totaling 80/√3 m rather than 80 m.",
+      "40 m would give distances 40√3 and 40/√3, totaling 160/√3 m rather than 80 m.",
+      "Let height be h and distances from base x and y. tan30°=h/x=1/√3, so x=h√3. tan60°=h/y=√3, so y=h/√3. Since the points lie on opposite sides, x+y=80. Thus h(√3+1/√3)=h(4/√3)=80, giving h=80√3/4=20√3 m. Check: x=60, y=20."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Staff Selection Commission SI in Delhi Police and CAPFs Notice 10 September 2026 §12.9.1.3 p18, Quantitative Aptitude: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18; official SSC MPR mirror https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario and school-level mathematical solution, independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-q24",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "pie-charts",
+    "objective": "Recover transfer count between two pie-chart categories needed to reach a specified new category ratio",
+    "difficulty": "difficult",
+    "text": "A pie chart represents 720 club members. Category A covers 150°, B covers 90°, and C covers 120°. Members move from A to B only; the total does not change. How many members must move so that the new ratio B:A is 3:2?",
+    "options": [
+      "120",
+      "108",
+      "60",
+      "180"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. If 120 move, A becomes 180 and B becomes 300. Their ratio B:A=300:180=5:3, not 3:2.\n\nB. Correct. Each degree represents 720÷360=2 members. Initially A=150×2=300, B=90×2=180. If x moves, B=180+x, A=300−x. Solve (180+x)/(300−x)=3/2: 360+2x=900−3x, 5x=540, x=108. Then B=288, A=192, and 288:192=3:2.\n\nC. Incorrect. 60 would make A and B equal at 240 each; the target ratio requires B to be larger.\n\nD. Incorrect. 180 transferred would make A=120 and B=360, giving ratio 3:1, too large.",
+    "optionRationales": [
+      "If 120 move, A becomes 180 and B becomes 300. Their ratio B:A=300:180=5:3, not 3:2.",
+      "Each degree represents 720÷360=2 members. Initially A=150×2=300, B=90×2=180. If x moves, B=180+x, A=300−x. Solve (180+x)/(300−x)=3/2: 360+2x=900−3x, 5x=540, x=108. Then B=288, A=192, and 288:192=3:2.",
+      "60 would make A and B equal at 240 each; the target ratio requires B to be larger.",
+      "180 transferred would make A=120 and B=360, giving ratio 3:1, too large."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Staff Selection Commission SI in Delhi Police and CAPFs Notice 10 September 2026 §12.9.1.3 p18, Quantitative Aptitude: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18; official SSC MPR mirror https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario and school-level mathematical solution, independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  },
+  {
+    "id": "ssc:cpo-2026-p1-m01-q25",
+    "chapterId": "quant-arithmetic",
+    "topicId": "partnership",
+    "objective": "Infer duration of initial investment before a capital change from known profit-sharing ratio",
+    "difficulty": "difficult",
+    "text": "Partner A invests ₹24,000 for all 12 months of a business year. Partner B invests ₹18,000 initially and increases the total investment to ₹30,000 after some whole months, retaining it for the remainder of the year. Profit is divided only in proportion to capital multiplied by time. If A:B profit share is 8:7, after how many months did B increase the investment?",
+    "options": [
+      "3 months",
+      "6 months",
+      "9 months",
+      "10 months"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 3 months at ₹18,000 and 9 at ₹30,000 give B a capital-time total of ₹324,000-months. This produces a ratio 288:324=8:9, not 8:7.\n\nB. Incorrect. 6 months at each amount gives B ₹288,000-months, equal to A. The ratio would be 1:1.\n\nC. Correct. A's capital-time=24,000×12=288,000. Ratio A:B=8:7 implies B=288,000×7/8=252,000. If B invests ₹18,000 for x months and ₹30,000 for 12−x months, 18,000x+30,000(12−x)=252,000. Simplify: 360,000−12,000x=252,000; 12,000x=108,000; x=9. Check B=18,000×9+30,000×3=252,000.\n\nD. Incorrect. 10 months initially and 2 months at the new capital give B=180,000+60,000=240,000. The ratio would be 288:240=6:5, not 8:7.",
+    "optionRationales": [
+      "3 months at ₹18,000 and 9 at ₹30,000 give B a capital-time total of ₹324,000-months. This produces a ratio 288:324=8:9, not 8:7.",
+      "6 months at each amount gives B ₹288,000-months, equal to A. The ratio would be 1:1.",
+      "A's capital-time=24,000×12=288,000. Ratio A:B=8:7 implies B=288,000×7/8=252,000. If B invests ₹18,000 for x months and ₹30,000 for 12−x months, 18,000x+30,000(12−x)=252,000. Simplify: 360,000−12,000x=252,000; 12,000x=108,000; x=9. Check B=18,000×9+30,000×3=252,000.",
+      "10 months initially and 2 months at the new capital give B=180,000+60,000=240,000. The ratio would be 288:240=6:5, not 8:7."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CPO 2026 Paper-I mock-exclusive practice, not a previous-year question. Staff Selection Commission SI in Delhi Police and CAPFs Notice 10 September 2026 §12.9.1.3 p18, Quantitative Aptitude: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_CAPF_2026.pdf#page=18; official SSC MPR mirror https://www.sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_capf_2026_10092026.pdf#page=18. Original author-verified scenario and school-level mathematical solution, independent peer review completed."
+    },
+    "examProfiles": [
+      "cpo-2026-paper1"
+    ],
+    "purpose": "mock",
+    "mockId": "cpo-2026-paper1-mock-01"
+  }
+]
