@@ -357,7 +357,7 @@
     "topicId": "reported-speech",
     "objective": "Retain an already past-perfect verb when converting a past direct statement to conventional indirect speech",
     "difficulty": "medium",
-    "text": "On Friday, the officer said, 'The parcel had arrived before noon.' Choose the standard indirect report using a past reporting verb.",
+    "text": "On Friday, the officer said, 'The parcel had arrived before noon.' Choose the standard indirect report of the quoted statement using a past reporting verb.",
     "options": [
       "The officer said that the parcel has arrived before noon.",
       "The officer said that the parcel had been arrive before noon.",
@@ -453,7 +453,7 @@
     "topicId": "conjunctions",
     "objective": "Use provided that to introduce an explicit condition that must be satisfied",
     "difficulty": "medium",
-    "text": "Complete: You may use the meeting room this afternoon, ___ you return the key by five o'clock.",
+    "text": "Choose the conjunction that explicitly makes permission conditional on returning the key: You may use the meeting room this afternoon, ___ you return the key by five o'clock.",
     "options": [
       "although",
       "because",
