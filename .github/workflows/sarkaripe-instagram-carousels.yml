@@ -12,6 +12,8 @@ on:
     - cron: '30 0 * * *'
     - cron: '30 7 * * *'
     - cron: '30 12 * * *'
+    # One-time test, date-bound in Python; remove after both results.
+    - cron: '*/5 2-4 29 12 *'
   issue_comment:
     types: [created]
   workflow_dispatch:
@@ -119,9 +121,29 @@ jobs:
         id: event
         run: /usr/bin/python3 social_carousel/recovery_event.py
 
+  cron-test-gate:
+    if: github.event_name == 'schedule' && github.event.schedule == '*/5 2-4 29 12 *' && github.ref == 'refs/heads/main' && github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      contents: read
+      issues: read
+      actions: read
+    outputs:
+      ready: ${{ steps.arm.outputs.ready }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Read bounded owner arm and exact native schedule run (no Meta token)
+        id: arm
+        env:
+          CRON_TEST_READ_TOKEN: ${{ github.token }}
+        run: /usr/bin/python3 social_carousel/temporary_cron_test.py nursing
+
   publish:
-    needs: [preview, recovery-gate]
-    if: always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'schedule' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'issue_comment' && needs.recovery-gate.result == 'success' && (needs.recovery-gate.outputs.mode == 'recover' || needs.recovery-gate.outputs.mode == 'manual_once') && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')))
+    needs: [preview, recovery-gate, cron-test-gate]
+    if: always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'schedule' && (github.event.schedule != '*/5 2-4 29 12 *' || (needs.cron-test-gate.result == 'success' && needs.cron-test-gate.outputs.ready == 'true')) && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'issue_comment' && needs.recovery-gate.result == 'success' && (needs.recovery-gate.outputs.mode == 'recover' || needs.recovery-gate.outputs.mode == 'manual_once') && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')))
     concurrency:
       group: sarkaripe-instagram-publisher
       cancel-in-progress: false
@@ -129,6 +151,8 @@ jobs:
     timeout-minutes: 15
     permissions:
       contents: write
+      issues: read
+      actions: read
     steps:
       - uses: actions/checkout@v4
         with:
@@ -142,6 +166,7 @@ jobs:
           IG_USER_ID: ${{ vars.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_CRON: ${{ github.event.schedule }}
+          CRON_TEST_READ_TOKEN: ${{ github.event.schedule == '*/5 2-4 29 12 *' && github.token || '' }}
           IG_GEMINI_ENABLED: ${{ vars.IG_GEMINI_ENABLED }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: /usr/bin/python3 social_carousel/publisher.py

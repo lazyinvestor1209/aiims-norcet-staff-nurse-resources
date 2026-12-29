@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - 'social_exams/**'
+      - 'social_carousel/*cron_test.py'
       - '.github/workflows/sarkaripe-exams-instagram.yml'
   push:
     branches: [main]
@@ -15,6 +16,8 @@ on:
     - cron: '30 4 * * *'
     - cron: '30 8 * * *'
     - cron: '30 12 * * *'
+    # One-time test, date-bound in Python; remove after both results.
+    - cron: '*/5 2-4 29 12 *'
   issue_comment:
     types: [created]
   workflow_dispatch:
@@ -45,7 +48,9 @@ jobs:
       - name: Install free rendering dependencies
         run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil fonts-inter inkscape ffmpeg
       - name: Run account-isolation, fallback and rendering tests
-        run: /usr/bin/python3 -m unittest discover -s social_exams -p 'test_*.py' -v
+        run: |
+          /usr/bin/python3 -m unittest discover -s social_exams -p 'test_*.py' -v
+          /usr/bin/python3 -m unittest discover -s social_carousel -p 'test_temporary_cron_test.py' -v
       - name: Render original practice preview
         env:
           EXAMS_PREVIEW_SLOT: ${{ inputs.slot || '6' }}
@@ -118,10 +123,30 @@ jobs:
         id: event
         run: /usr/bin/python3 social_exams/exams_recovery_event.py
 
+  cron-test-gate:
+    if: github.event_name == 'schedule' && github.event.schedule == '*/5 2-4 29 12 *' && github.ref == 'refs/heads/main' && github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      contents: read
+      issues: read
+      actions: read
+    outputs:
+      ready: ${{ steps.arm.outputs.ready }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Read bounded owner arm and exact native schedule run (no Meta token)
+        id: arm
+        env:
+          CRON_TEST_READ_TOKEN: ${{ github.token }}
+        run: /usr/bin/python3 social_carousel/temporary_cron_test.py exams
+
   publish:
-    needs: [owner-gate]
+    needs: [owner-gate, cron-test-gate]
     # Fail CLOSED until the dedicated token and opt-in are configured.
-    if: always() && !cancelled() && github.ref == 'refs/heads/main' && github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && vars.EXAMS_IG_PUBLISH_ENABLED == 'true' && vars.EXAMS_IG_TOKEN_SOURCE == 'dedicated' && (github.event_name == 'schedule' || (github.event_name == 'issue_comment' && needs.owner-gate.result == 'success' && (needs.owner-gate.outputs.mode == 'recover' || needs.owner-gate.outputs.mode == 'extra')))
+    if: always() && !cancelled() && github.ref == 'refs/heads/main' && github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && vars.EXAMS_IG_PUBLISH_ENABLED == 'true' && vars.EXAMS_IG_TOKEN_SOURCE == 'dedicated' && ((github.event_name == 'schedule' && (github.event.schedule != '*/5 2-4 29 12 *' || (needs.cron-test-gate.result == 'success' && needs.cron-test-gate.outputs.ready == 'true'))) || (github.event_name == 'issue_comment' && needs.owner-gate.result == 'success' && (needs.owner-gate.outputs.mode == 'recover' || needs.owner-gate.outputs.mode == 'extra')))
     runs-on: ubuntu-latest
     timeout-minutes: 20
     concurrency:
@@ -129,6 +154,8 @@ jobs:
       cancel-in-progress: false
     permissions:
       contents: write
+      issues: read
+      actions: read
     steps:
       - uses: actions/checkout@v4
         with:
@@ -143,6 +170,7 @@ jobs:
           EXAMS_IG_API_VERSION: ${{ vars.EXAMS_IG_API_VERSION || vars.IG_API_VERSION }}
           EXAMS_IG_USER_ID: ${{ vars.EXAMS_IG_USER_ID }}
           EXAMS_IG_CRON: ${{ github.event.schedule }}
+          CRON_TEST_READ_TOKEN: ${{ github.event.schedule == '*/5 2-4 29 12 *' && github.token || '' }}
           EXAMS_GEMINI_ENABLED: ${{ vars.EXAMS_GEMINI_ENABLED || 'true' }}
           EXAMS_GEMINI_API_KEY: ${{ secrets.EXAMS_GEMINI_API_KEY }}
         run: /usr/bin/python3 social_exams/publish.py publish

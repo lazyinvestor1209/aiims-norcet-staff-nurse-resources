@@ -310,7 +310,15 @@ class ExamsTests(unittest.TestCase):
         self.assertIn("issue_comment:",wf)
         self.assertIn("github.event.issue.number == 886",wf)
         self.assertIn("needs.owner-gate.result == 'success'",wf)
-        self.assertIn("needs: [owner-gate]",wf)
+        self.assertIn("needs: [owner-gate, cron-test-gate]",wf)
+        cron="*/5 2-4 29 12 *"
+        self.assertIn("github.event_name == 'schedule' && github.event.schedule == '"+cron+"'",wf)
+        self.assertIn("github.event.schedule != '"+cron+"' || (needs.cron-test-gate.result == 'success' && needs.cron-test-gate.outputs.ready == 'true')",wf)
+        publish_if=next(line.strip() for line in wf.split("  publish:\n",1)[1].splitlines() if line.strip().startswith("if:"))
+        self.assertIn("github.event_name == 'schedule'",publish_if)
+        self.assertIn("github.event_name == 'issue_comment' && needs.owner-gate.result == 'success'",publish_if)
+        for denied in ("workflow_dispatch","pull_request","push"):
+            self.assertNotIn(denied,publish_if)
         self.assertNotIn("pull_request_target:",wf)
         self.assertNotIn("secrets.IG_ACCESS_TOKEN",wf) # exact selected secret through indexed access
         self.assertEqual(wf.count("secrets.EXAMS_GEMINI_API_KEY"),2)
