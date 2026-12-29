@@ -227,23 +227,23 @@
     "id": "ssc:chsl-t1-m03-e08",
     "chapterId": "english-grammar",
     "topicId": "comparatives",
-    "objective": "Form the comparative of heavy by changing terminal consonant plus y to ier",
+    "objective": "Form the comparative of busy by changing terminal consonant plus y to ier",
     "difficulty": "easy",
-    "text": "This box weighs more than that one. Complete: This box is ___ than that one.",
+    "text": "Traffic is greater on the main road than on the side road. Complete: The main road is ___ than the side road.",
     "options": [
-      "heavier",
-      "heavyer",
-      "heaviest",
-      "heavies"
+      "busier",
+      "busyer",
+      "busiest",
+      "busies"
     ],
     "answer": 0,
     "optionRationales": [
-      "Heavy ends with a consonant followed by y. For the comparative, change y to i and add er: heavy becomes heavier. The word than introduces the comparison.",
-      "This adds er without changing y to i. The standard comparative spelling is heavier.",
-      "Heaviest is the superlative, used to describe the highest weight within a group. The sentence compares two boxes.",
-      "Heavies is not the comparative adjective. The required suffix is ier after changing the y."
+      "Busy ends with a consonant followed by y. For the comparative, change y to i and add er: busy becomes busier. The word than introduces the comparison.",
+      "This adds er without changing y to i. The standard comparative spelling is busier.",
+      "Busiest is the superlative, describing the greatest level of activity within a group. The sentence compares two roads.",
+      "Busies is not the comparative adjective; it is a verb form meaning keeps someone occupied. The comparative of busy is busier."
     ],
-    "rationale": "A. Correct. Heavy ends with a consonant followed by y. For the comparative, change y to i and add er: heavy becomes heavier. The word than introduces the comparison.\n\nB. Incorrect. This adds er without changing y to i. The standard comparative spelling is heavier.\n\nC. Incorrect. Heaviest is the superlative, used to describe the highest weight within a group. The sentence compares two boxes.\n\nD. Incorrect. Heavies is not the comparative adjective. The required suffix is ier after changing the y.",
+    "rationale": "A. Correct. Busy ends with a consonant followed by y. For the comparative, change y to i and add er: busy becomes busier. The word than introduces the comparison.\n\nB. Incorrect. This adds er without changing y to i. The standard comparative spelling is busier.\n\nC. Incorrect. Busiest is the superlative, describing the greatest level of activity within a group. The sentence compares two roads.\n\nD. Incorrect. Busies is not the comparative adjective; it is a verb form meaning keeps someone occupied. The comparative of busy is busier.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -707,7 +707,7 @@
     "id": "ssc:chsl-t1-m03-e23",
     "chapterId": "english-grammar",
     "topicId": "verb-forms",
-    "objective": "Use perfect passive infinitive after seem to express an earlier completed action received by the subject",
+    "objective": "Use perfect passive infinitive after appear to express an earlier completed action received by the subject",
     "difficulty": "difficult",
     "text": "A clerk examines a file today and finds that a signature was added yesterday. Complete: 'The document appears ___ before the office closed yesterday.'",
     "options": [
@@ -750,12 +750,12 @@
     ],
     "answer": 0,
     "optionRationales": [
-      "The trial changes the order of observation and reading, not the information supplied. More visitors mention details after observing first, suggesting that early labels may guide which details they notice.",
+      "The trial changes the order of observation and reading, not the information supplied. Many visitors described previously unmentioned details after observing first. This suggests that early labels may guide which details visitors notice, although the trial does not prove the cause.",
       "The passage explicitly says labels were retained. It provides no evidence for removing them.",
       "The paintings did not change; only the viewing routine changed. The reported differences are in what visitors noticed.",
       "Visitors still read the labels after observing. The trial delays the description rather than preventing access to it."
     ],
-    "rationale": "A. Correct. The trial changes the order of observation and reading, not the information supplied. More visitors mention details after observing first, suggesting that early labels may guide which details they notice.\n\nB. Incorrect. The passage explicitly says labels were retained. It provides no evidence for removing them.\n\nC. Incorrect. The paintings did not change; only the viewing routine changed. The reported differences are in what visitors noticed.\n\nD. Incorrect. Visitors still read the labels after observing. The trial delays the description rather than preventing access to it.",
+    "rationale": "A. Correct. The trial changes the order of observation and reading, not the information supplied. Many visitors described previously unmentioned details after observing first. This suggests that early labels may guide which details visitors notice, although the trial does not prove the cause.\n\nB. Incorrect. The passage explicitly says labels were retained. It provides no evidence for removing them.\n\nC. Incorrect. The paintings did not change; only the viewing routine changed. The reported differences are in what visitors noticed.\n\nD. Incorrect. Visitors still read the labels after observing. The trial delays the description rather than preventing access to it.",
     "reviewed": false,
     "source": {
       "kind": "original",
