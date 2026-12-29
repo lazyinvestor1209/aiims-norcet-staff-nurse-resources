@@ -67,7 +67,7 @@
     "id": "ssc:chsl-t1-m06-r03",
     "chapterId": "reasoning-logical",
     "topicId": "letter-series",
-    "objective": "Continue an alphabetical string whose letters alternate between two fixed three-letter groups in order",
+    "objective": "Continue two interleaved consecutive alphabet sequences with a fixed separation between paired positions",
     "difficulty": "easy",
     "text": "Find the next letter: M, S, N, T, O, U, P, ?",
     "options": [
@@ -483,22 +483,22 @@
     "id": "ssc:chsl-t1-m06-r16",
     "chapterId": "reasoning-logical",
     "topicId": "clock-reasoning",
-    "objective": "Recover an original clock time from a known display that is uniformly slow by a fixed offset",
+    "objective": "Infer actual clock time after a fixed offset changes due to a later explicit adjustment",
     "difficulty": "medium",
-    "text": "A clock is exactly 12 minutes slow. It displays 8:53 a.m. What is the actual time?",
+    "text": "At 8:00 a.m. a clock is set correctly but runs 4 minutes fast for every 60 real minutes, uniformly. At actual 10:30 a.m. someone mistakenly moves its display another 5 minutes forward. What time does the clock then show?",
     "options": [
-      "8:41 a.m.",
-      "9:00 a.m.",
-      "8:65 a.m.",
-      "9:05 a.m."
+      "10:40 a.m.",
+      "10:35 a.m.",
+      "10:15 a.m.",
+      "10:45 a.m."
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. This subtracts 12 minutes, which would apply to a fast clock.\n\nB. Incorrect. Adding only seven minutes reaches 9:00, but five more are required.\n\nC. Incorrect. Minutes beyond 59 must be carried into the next hour.\n\nD. Correct. A slow clock is behind actual time, so add 12 minutes. 8:53+7 minutes reaches 9:00; adding the remaining 5 reaches 9:05.",
+    "rationale": "A. Incorrect. This is the reading before the extra 5-minute adjustment.\n\nB. Incorrect. This adds only the manual 5 minutes, ignoring the clock's accumulated gain.\n\nC. Incorrect. This subtracts the gain and adjustment, but both move the displayed clock ahead.\n\nD. Correct. Elapsed real time is 2 hours 30 minutes=2.5 hours. The clock gains 4×2.5=10 minutes, so before adjustment it shows 10:40. Moving the displayed time forward another 5 gives 10:45 a.m.",
     "optionRationales": [
-      "This subtracts 12 minutes, which would apply to a fast clock.",
-      "Adding only seven minutes reaches 9:00, but five more are required.",
-      "Minutes beyond 59 must be carried into the next hour.",
-      "A slow clock is behind actual time, so add 12 minutes. 8:53+7 minutes reaches 9:00; adding the remaining 5 reaches 9:05."
+      "This is the reading before the extra 5-minute adjustment.",
+      "This adds only the manual 5 minutes, ignoring the clock's accumulated gain.",
+      "This subtracts the gain and adjustment, but both move the displayed clock ahead.",
+      "Elapsed real time is 2 hours 30 minutes=2.5 hours. The clock gains 4×2.5=10 minutes, so before adjustment it shows 10:40. Moving the displayed time forward another 5 gives 10:45 a.m."
     ],
     "reviewed": false,
     "source": {
@@ -578,23 +578,23 @@
   {
     "id": "ssc:chsl-t1-m06-r19",
     "chapterId": "reasoning-logical",
-    "topicId": "arithmetical-reasoning",
-    "objective": "Calculate the number of marks on a grid after replacing one whole marked row with alternating states",
+    "topicId": "problem-solving",
+    "objective": "Count legal labels obtained by changing exactly one position while preserving distinct letters and digits",
     "difficulty": "medium",
-    "text": "A 3×5 grid initially has every cell marked. In the middle row only, leave columns 1,3,5 marked and erase columns 2,4. How many marks remain?",
+    "text": "An initial code is AB12. A valid code has two different letters chosen from A,B,C,D followed by two different digits chosen from 0,1,2,3. How many other valid codes can be made by changing exactly one position of AB12?",
     "options": [
-      "15",
-      "10",
-      "13",
-      "3"
+      "12",
+      "4",
+      "8",
+      "16"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. 15 ignores the erased marks.\n\nB. Incorrect. 10 counts only the two untouched rows and excludes three remaining middle-row marks.\n\nC. Correct. The original grid has 3×5=15 marks. Two marks in the middle row are erased, leaving 15−2=13.\n\nD. Incorrect. 3 counts only the middle row, not the complete grid.",
+    "rationale": "A. Incorrect. 12 allows three new characters per position without excluding the character in its paired position.\n\nB. Incorrect. 4 counts the changed positions but not their two legal replacement possibilities.\n\nC. Correct. Changing the first letter A allows C or D (not A, and not B because letters must differ). Changing B similarly allows C or D. For the first digit 1 the options are 0 or 3 (not 1 or 2), and changing the final digit 2 allows 0 or 3. Each of four positions has two distinct replacement choices. Exactly one position changes, so add 2+2+2+2=8.\n\nD. Incorrect. 16 does not count exactly-one changes; multiplying choices across positions would change more than one position.",
     "optionRationales": [
-      "15 ignores the erased marks.",
-      "10 counts only the two untouched rows and excludes three remaining middle-row marks.",
-      "The original grid has 3×5=15 marks. Two marks in the middle row are erased, leaving 15−2=13.",
-      "3 counts only the middle row, not the complete grid."
+      "12 allows three new characters per position without excluding the character in its paired position.",
+      "4 counts the changed positions but not their two legal replacement possibilities.",
+      "Changing the first letter A allows C or D (not A, and not B because letters must differ). Changing B similarly allows C or D. For the first digit 1 the options are 0 or 3 (not 1 or 2), and changing the final digit 2 allows 0 or 3. Each of four positions has two distinct replacement choices. Exactly one position changes, so add 2+2+2+2=8.",
+      "16 does not count exactly-one changes; multiplying choices across positions would change more than one position."
     ],
     "reviewed": false,
     "source": {
