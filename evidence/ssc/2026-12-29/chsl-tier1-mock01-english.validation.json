@@ -1,0 +1,30 @@
+{
+  "status": "Candidate only, independent review required",
+  "baseCommit": "51b4349504c3cf8c16d27da34cee215f38970986",
+  "comparison": "Exact 720 CGL+practice candidate ccf8560dfa9f3e710c0e1d1befc6b0c9cc3564aa, exact GA20 candidate 6d4e8e93235fdfc1b7cf67fb5723ac8bb2492389, exact CGL M06 reviewed100 commit 51bc285fda0281254cd364caafade029b60581fa; total 840 records including 190 English",
+  "syllabus": "Official SSC CHSL 2026 notice dated 7 September 2026 HQ-C1102/5/2026-C-1, §13.10.1 printed p21, https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Tier I 25 English questions, section timer 15 minutes per §13.8 printed p16–17 verified official MPR and Southern Region. No Tier-II profile claimed.",
+  "rows": 25,
+  "keys": "BBDACDACAABCCDBDBBADCABCD",
+  "keyCounts": [
+    6,
+    7,
+    6,
+    6
+  ],
+  "difficultyCounts": {
+    "easy": 10,
+    "medium": 10,
+    "difficult": 5
+  },
+  "optionRationales": 100,
+  "exactHits": {
+    "id": [],
+    "objective": [],
+    "text": []
+  },
+  "uniqueOptions": true,
+  "allChapterTopicsExisting": true,
+  "reviewedFalse": true,
+  "semantic": "All 190 English objectives/stems reviewed individually. New original vocabulary, grammar, cloze, sentence-part order and comprehension objectives. Related prior objectives target different rules (future perfect passive versus present perfect/passive reporting; direct request versus offer/warning/yes-no question; fronted not-until inversion versus inverted third conditional; general meal article versus transport construction). Replaced punctuation-focused possessive item with brake/break homophones for distinct normalized distractors. No copied passage or PYQ claim.",
+  "otherChslCandidates": "Other sections currently being authored; primary integrator must compare all combined candidates and cross-item clues before activation."
+}
