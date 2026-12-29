@@ -256,6 +256,30 @@
         {
           "id": "ancient-religions",
           "name": "Ancient Religions"
+        },
+        {
+          "id": "ancient-inscriptions",
+          "name": "Ancient Inscriptions"
+        },
+        {
+          "id": "intellectual-institutions",
+          "name": "Intellectual Institutions"
+        },
+        {
+          "id": "colonial-education",
+          "name": "Colonial Education"
+        },
+        {
+          "id": "modern-india",
+          "name": "Modern India"
+        },
+        {
+          "id": "ancient-education",
+          "name": "Ancient Education"
+        },
+        {
+          "id": "mauryan-administration",
+          "name": "Mauryan Administration"
         }
       ]
     },
@@ -359,6 +383,22 @@
         {
           "id": "state-legislatures",
           "name": "State Legislatures"
+        },
+        {
+          "id": "official-language",
+          "name": "Official Language"
+        },
+        {
+          "id": "constitutional-offices",
+          "name": "Constitutional Offices"
+        },
+        {
+          "id": "rights",
+          "name": "Constitutional Rights and Remedies"
+        },
+        {
+          "id": "legislature",
+          "name": "Legislative Procedures"
         }
       ]
     },
@@ -414,6 +454,74 @@
         {
           "id": "economic-institutions",
           "name": "Economic Institutions"
+        },
+        {
+          "id": "price-indices",
+          "name": "Price Indices"
+        },
+        {
+          "id": "consumption-saving",
+          "name": "Consumption Saving"
+        },
+        {
+          "id": "international-trade",
+          "name": "International Trade"
+        },
+        {
+          "id": "market-structure",
+          "name": "Market Structures"
+        },
+        {
+          "id": "banking",
+          "name": "Banking Operations"
+        },
+        {
+          "id": "demand",
+          "name": "Demand and Elasticity"
+        },
+        {
+          "id": "macroeconomics",
+          "name": "Macroeconomic Equilibrium"
+        },
+        {
+          "id": "production-costs",
+          "name": "Production and Costs"
+        },
+        {
+          "id": "economic-sectors",
+          "name": "Economic Sectors"
+        },
+        {
+          "id": "public-private-sectors",
+          "name": "Public and Private Sectors"
+        },
+        {
+          "id": "stock-flow",
+          "name": "Stocks and Flows"
+        },
+        {
+          "id": "gdp-welfare",
+          "name": "GDP and Welfare"
+        },
+        {
+          "id": "demand-supply",
+          "name": "Demand and Supply"
+        },
+        {
+          "id": "capital-formation",
+          "name": "Capital Formation"
+        },
+        {
+          "id": "agricultural-development",
+          "name": "Agricultural Development"
+        },
+        {
+          "id": "human-capital",
+          "name": "Human Capital"
+        },
+        {
+          "id": "consumer-budget",
+          "name": "Consumer Budget"
         }
       ]
     },
@@ -509,6 +617,90 @@
         {
           "id": "physics-buoyancy",
           "name": "Physics Buoyancy"
+        },
+        {
+          "id": "chemical-elements",
+          "name": "Chemical Elements"
+        },
+        {
+          "id": "human-respiration",
+          "name": "Human Respiration"
+        },
+        {
+          "id": "work-energy",
+          "name": "Work Energy"
+        },
+        {
+          "id": "human-digestion",
+          "name": "Human Digestion"
+        },
+        {
+          "id": "mixture-separation",
+          "name": "Mixture Separation"
+        },
+        {
+          "id": "thermal-physics",
+          "name": "Thermal Physics"
+        },
+        {
+          "id": "electricity-transformers",
+          "name": "Electricity Transformers"
+        },
+        {
+          "id": "atomic-structure",
+          "name": "Atomic Structure"
+        },
+        {
+          "id": "plant-physiology",
+          "name": "Plant Physiology"
+        },
+        {
+          "id": "human-physiology",
+          "name": "Human Physiology"
+        },
+        {
+          "id": "genetics",
+          "name": "Mendelian Genetics"
+        },
+        {
+          "id": "electricity",
+          "name": "Electrical Circuits and Heating"
+        },
+        {
+          "id": "ecology",
+          "name": "Ecology and Energy Flow"
+        },
+        {
+          "id": "chemistry-metal-properties",
+          "name": "Metals and Their Properties"
+        },
+        {
+          "id": "physics-pressure",
+          "name": "Pressure"
+        },
+        {
+          "id": "cell-physiology",
+          "name": "Cell Physiology"
+        },
+        {
+          "id": "cell-biology",
+          "name": "Cell Biology"
+        },
+        {
+          "id": "chemistry-solutions",
+          "name": "Chemistry Solutions"
+        },
+        {
+          "id": "physics-gravitation",
+          "name": "Gravitation"
+        },
+        {
+          "id": "physics-motion",
+          "name": "Motion and Forces"
+        },
+        {
+          "id": "chemistry-stoichiometry",
+          "name": "Stoichiometry"
         }
       ]
     },
@@ -552,6 +744,14 @@
         {
           "id": "historical-bilateral-treaties",
           "name": "Historical Bilateral Treaties"
+        },
+        {
+          "id": "regional-organisations",
+          "name": "Regional Organisations"
+        },
+        {
+          "id": "national-capitals",
+          "name": "National Capitals"
         }
       ]
     },
@@ -583,6 +783,10 @@
         {
           "id": "national-institutions",
           "name": "National Institutions"
+        },
+        {
+          "id": "international-observances",
+          "name": "International Observances"
         }
       ]
     },
@@ -642,6 +846,58 @@
         {
           "id": "coastal-landforms",
           "name": "Coastal Landforms"
+        },
+        {
+          "id": "indian-rivers",
+          "name": "Indian Rivers"
+        },
+        {
+          "id": "desert-landforms",
+          "name": "Desert Landforms"
+        },
+        {
+          "id": "river-systems",
+          "name": "Indian River Systems"
+        },
+        {
+          "id": "physiography",
+          "name": "Indian Physiography"
+        },
+        {
+          "id": "natural-heritage",
+          "name": "Natural Heritage"
+        },
+        {
+          "id": "india-location",
+          "name": "India: Location"
+        },
+        {
+          "id": "peninsular-plateau",
+          "name": "Peninsular Plateau"
+        },
+        {
+          "id": "longitude-time",
+          "name": "Longitude and Time"
+        },
+        {
+          "id": "physical-divisions",
+          "name": "Physical Divisions"
+        },
+        {
+          "id": "glacial-landforms",
+          "name": "Glacial Landforms"
+        },
+        {
+          "id": "agricultural-seasons",
+          "name": "Agricultural Seasons"
+        },
+        {
+          "id": "population",
+          "name": "Population"
+        },
+        {
+          "id": "map-scale",
+          "name": "Map Scale and Area"
         }
       ]
     },
@@ -709,6 +965,22 @@
         {
           "id": "devotional-music",
           "name": "Devotional Music"
+        },
+        {
+          "id": "traditional-painting",
+          "name": "Traditional Painting"
+        },
+        {
+          "id": "classical-music",
+          "name": "Classical Music"
+        },
+        {
+          "id": "architecture",
+          "name": "Historic Architecture"
+        },
+        {
+          "id": "intangible-heritage",
+          "name": "Intangible Cultural Heritage"
         }
       ]
     },
@@ -776,6 +1048,10 @@
         {
           "id": "remainders",
           "name": "Remainders"
+        },
+        {
+          "id": "constrained-divisors",
+          "name": "Constrained Divisors"
         }
       ]
     },
@@ -977,6 +1253,14 @@
         {
           "id": "composite-surfaces",
           "name": "Composite Surfaces"
+        },
+        {
+          "id": "circle-segments",
+          "name": "Circle Segments"
+        },
+        {
+          "id": "circle-areas",
+          "name": "Circle Areas"
         }
       ]
     },
@@ -1387,6 +1671,231 @@
       "path": "practice/ga-polity-artculture-p01.json",
       "count": 20,
       "sha256": "7f2cd95d5935b2b2c0876193b763a5c6bb7b58a5488474935bcee289cef97304"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-05/reasoning.json",
+      "count": 25,
+      "sha256": "4920539f247b3a9e6220eb2ca49339393473bf6350fba678b3c543cb9d8027fb"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-05/general-awareness.json",
+      "count": 25,
+      "sha256": "25f2b4a3ff400b783bcd17212376906956c891de4d8af53e92bea7c8458e29cf"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-05/quant.json",
+      "count": 25,
+      "sha256": "525c3390c21e5d7ec8c59965e9c1a725d07b351329979be8fbd2121abbb72ab0"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-05/english.json",
+      "count": 25,
+      "sha256": "2c761743738aaf32fb9c0e53d06ff560db7731acb5e043015276eda02d753f3b"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-06/reasoning.json",
+      "count": 25,
+      "sha256": "ae3d480f814ee3406dc53810572dae7bef564386c012c79c7daa47f39fdc2652"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-06/general-awareness.json",
+      "count": 25,
+      "sha256": "68a1699458db1f48b8c8b207e7653a54f339f48eb6182173306d50948da8b4ce"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-06/quant.json",
+      "count": 25,
+      "sha256": "23f349bbbb527c02610e01a4fd412b74999b97e4bed59fe672f338e590e9d786"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-06/english.json",
+      "count": 25,
+      "sha256": "a21b7663c4e75ed2f0b3e46e3bd196e547b84442b3d22646a22ae20f03fb6624"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-01/english.json",
+      "sha256": "0b397f786b43d4f756823b71877b108bd82645c70c67ad07129294eb1bbd172e",
+      "count": 25
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-01/reasoning.json",
+      "sha256": "6b355db3c9f2bff4be2adffab814c98247d2246b2bfb25d87d98aeb050494646",
+      "count": 25
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-01/quant.json",
+      "sha256": "a665829d2de283206fc310ae0b95a9f4404d90bd772c0279a4bffe102b7aa692",
+      "count": 25
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-01/general-awareness.json",
+      "sha256": "0ed6100bb62585be4a24fa920676ea5dff6cac130873029fe68a7ad75ef370e8",
+      "count": 25
+    },
+    {
+      "path": "practice/ga-economy-geography-p01.json",
+      "count": 20,
+      "sha256": "fbfa16a51eaebaf8d59f2b13b20eaf24cd0aa0f872141da47e848a47423ce229"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-07/reasoning.json",
+      "sha256": "5bf6a8efcf332151dfc3444877bbfba30bf37a7187a1a2fee61c3ac73ae8a401",
+      "count": 25
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-07/general-awareness.json",
+      "sha256": "a184b104b1f769a85cc5df096a748b6fb9b0794c567c54d0ace0edef513e015a",
+      "count": 25
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-07/quant.json",
+      "sha256": "4621298612984ca99d303427ace4ed0779995a3d692d6657ca543b129d5392f9",
+      "count": 25
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-07/english.json",
+      "sha256": "7be4eb77572e831fc9fdf11a49e205ccc2620b14c216296353844c5540494fc5",
+      "count": 25
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-02/english.json",
+      "sha256": "27ac1b14ff4e4d40f9dd3c1e61778a2aab50acb67ac4512f3634907bbda14b81",
+      "count": 25
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-02/reasoning.json",
+      "sha256": "e0a86cbc3e367072d49f36757b51d716fab52195e12ff7698582fcd43ccc8148",
+      "count": 25
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-02/quant.json",
+      "sha256": "3732c4044babaac02065d0d872054331cf4f9db58a6803b55c0a853ae25af396",
+      "count": 25
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-02/general-awareness.json",
+      "sha256": "caa05f7a99dd47548d49c785c6998229196d86dc1f416ef51bdc219c229b41dd",
+      "count": 25
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-01/quant.json",
+      "count": 20,
+      "sha256": "de5c62348be264327fde23875a4d843544c32743253c4d22a4d828592ce55234"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-01/reasoning.json",
+      "count": 20,
+      "sha256": "5922f90dbe9e53a06d36390f5e34bd98199dcd76260337e2292baa3e7c1d7ab2"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-01/general-awareness.json",
+      "count": 25,
+      "sha256": "74e49f38f6858b40df22ecb7de5f1344e7316d5d3f85a7a790008d68f6013765"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-01/english.json",
+      "count": 25,
+      "sha256": "77fc7209200d075fd66222ab5c08973e5fb845ac8544b849041e981e2288b2e8"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-03/english.json",
+      "count": 25,
+      "sha256": "6b15b73f0f6e1ac75ec42baa28296740e864b49df27ec0977450c65876106b96"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-03/reasoning.json",
+      "count": 25,
+      "sha256": "2030f88098bc133468638c9c11a751957c8141c8207997a71385ab5f59ec474a"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-03/quant.json",
+      "count": 25,
+      "sha256": "cd6c610938f167248eb8587375cd5d02a0969af0cf271f38fa1afc7ba60a62ea"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-03/general-awareness.json",
+      "count": 25,
+      "sha256": "97cd625d456d125897d4d2ada3804e80d8e4e58d5a714a0ba4498ce369867766"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-02/quant.json",
+      "count": 20,
+      "sha256": "d90ed447d5d95d811bdbf1cee1cc1046f55d48136039bf8204fd645443d667cc"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-02/reasoning.json",
+      "count": 20,
+      "sha256": "ce56165bb11bcf48c20f92b22036be67ff299cbd40e36c33a66436c256f75d84"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-02/general-awareness.json",
+      "count": 25,
+      "sha256": "c56bac55c8acbf02cd9691fd69602ac7b91f14ac31af41ef592cf5f98c71c6b7"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-02/english.json",
+      "count": 25,
+      "sha256": "8dc77ebd55541215d7af2b6b9885535699c80715754cbdcc8661bd0873b4d019"
+    },
+    {
+      "path": "mocks/cpo-2026-paper1-mock-01/reasoning.json",
+      "count": 25,
+      "sha256": "273d1034f7a52c22c196149e610d29a552fba332e95d31fc622ea3d1c26dfd59"
+    },
+    {
+      "path": "mocks/cpo-2026-paper1-mock-01/general-awareness.json",
+      "count": 25,
+      "sha256": "8200029a8660351af27c9623939b156baeb2e2a3b974994fedda2c4d2d820b43"
+    },
+    {
+      "path": "mocks/cpo-2026-paper1-mock-01/quant.json",
+      "count": 25,
+      "sha256": "bb1565dcd617475247e29c7c90e69b59f2a5dc64a6c702b137a6f193f2be9805"
+    },
+    {
+      "path": "mocks/cpo-2026-paper1-mock-01/english.json",
+      "count": 25,
+      "sha256": "9a92ffb80a76c02940b4b91098791da2c7beaffae38abe5d2b831f091d6f2ac5"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-08/reasoning.json",
+      "count": 25,
+      "sha256": "01147d43c42b5eea88cfeaa0a1c0de095e00e0c0ce57ee7a00a63f40c5acc6c8"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-08/general-awareness.json",
+      "count": 25,
+      "sha256": "bd14ceb35e7c94d838b4b62e88615f163d000142b917ae420f206dac415f45b8"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-08/quant.json",
+      "count": 25,
+      "sha256": "c9131d0450a8ec090c01aa196c812286c247ddd120d81e0ecf1f8f7ab195e807"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-08/english.json",
+      "count": 25,
+      "sha256": "42b8c6bfe4e6e177b7146de5f5c8f3753897798e39ea0c819dd905445c8a12ef"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-04/english.json",
+      "count": 25,
+      "sha256": "3e7f750b90ca5379d86c39ddfe66aa9add56b9f0dfe1dd7d83baca34bca7d29c"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-04/reasoning.json",
+      "count": 25,
+      "sha256": "4da606ccfad7da78fece53294031cef36d11d1556e447a7dd54d45dde8ca1020"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-04/quant.json",
+      "count": 25,
+      "sha256": "4b69b1bbc07899ceefb41f7ca582b1c8c7506ad88c232d605195372dbb95233c"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-04/general-awareness.json",
+      "count": 25,
+      "sha256": "6e7f27be1c68124d23bb870c750c310359f401fd155c8407bde39feeb56c6824"
     }
   ],
   "mockManifests": [
@@ -1409,12 +1918,67 @@
       "path": "mocks/cgl-2026-tier1-mock-04/manifest.json",
       "count": 1,
       "sha256": "7d9ad8ccbc4884ca7cb27b3efb9b829064bc27a2704b70ae51cdf64264634003"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-05/manifest.json",
+      "count": 1,
+      "sha256": "4da4768b703416b9065229b855b90aa94ba1b4c826a469056924922df0272095"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-06/manifest.json",
+      "count": 1,
+      "sha256": "36da688401ed65c91995597e5b4435bba2c5aac732064bbc8b25d2459eb97823"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-01/manifest.json",
+      "sha256": "0fe15b3d4c0f9e4677dd038ea4c50c8cedd8fb08da466875804e71ebf10f9202",
+      "count": 1
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-07/manifest.json",
+      "sha256": "c7ff652a29de82ae37df042fe6afa55d5db959a2a79c9ac812a69767f5b628db",
+      "count": 1
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-02/manifest.json",
+      "sha256": "564289bd36cd054183296a7c409155d40293c4c32669d7131698d4afb9f8dfa0",
+      "count": 1
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-01/manifest.json",
+      "count": 1,
+      "sha256": "12c92db9c8ad13b72b24269e7308f9d1ec17b5903e3c4ceafd350588ba6e9b6b"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-03/manifest.json",
+      "count": 1,
+      "sha256": "3abbb40c82ec88f5e7ccd0aaef83925394a465064d0d677827c0e20d622406e9"
+    },
+    {
+      "path": "mocks/mts-2025-cbe-mock-02/manifest.json",
+      "count": 1,
+      "sha256": "24a3bac9e0b4ef1325c6342312bae615a48f655bd183feb44be3f85337d6f6ea"
+    },
+    {
+      "path": "mocks/cpo-2026-paper1-mock-01/manifest.json",
+      "count": 1,
+      "sha256": "1c4a3ef82f4a6495e94637a40361387ea68a00d578c133680d1bc82c09b4ea10"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-08/manifest.json",
+      "count": 1,
+      "sha256": "58c8dea38424a758cd3d03b7ef687badf3c41907dce60e5158ff370d21b857dd"
+    },
+    {
+      "path": "mocks/chsl-2026-tier1-mock-04/manifest.json",
+      "count": 1,
+      "sha256": "dd8a61b26d109fc22e7bec3feda96f19a2b60cf7c4a1eb1359284b06f7723a63"
     }
   ],
   "expectedCounts": {
-    "questionCount": 620,
-    "practiceQuestionCount": 220,
-    "mockQuestionCount": 400,
-    "mockCount": 4
+    "questionCount": 1720,
+    "practiceQuestionCount": 240,
+    "mockQuestionCount": 1480,
+    "mockCount": 15
   }
 }

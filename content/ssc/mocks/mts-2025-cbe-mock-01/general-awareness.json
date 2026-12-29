@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:mts-2025-m01-g01",
+    "chapterId": "ga-science",
+    "topicId": "biomolecules",
+    "objective": "Recognise vitamin C deficiency as the cause of scurvy",
+    "difficulty": "easy",
+    "text": "A person has scurvy due to long-term shortage of which vitamin?",
+    "options": [
+      "Vitamin A",
+      "Vitamin D",
+      "Vitamin B1",
+      "Vitamin C"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Vitamin A deficiency can affect normal vision, especially in dim light.\n\nB. Incorrect. Vitamin D supports bone mineralisation; its deficiency can cause rickets in children.\n\nC. Incorrect. Vitamin B1 deficiency is associated with beriberi, not scurvy.\n\nD. Correct. Vitamin C helps make normal connective tissue, including collagen. Prolonged deficiency leads to scurvy, often with bleeding gums.",
+    "optionRationales": [
+      "Vitamin A deficiency can affect normal vision, especially in dim light.",
+      "Vitamin D supports bone mineralisation; its deficiency can cause rickets in children.",
+      "Vitamin B1 deficiency is associated with beriberi, not scurvy.",
+      "Vitamin C helps make normal connective tissue, including collagen. Prolonged deficiency leads to scurvy, often with bleeding gums."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. NCERT Chemistry Part II, Table 10.3 https://ncert.nic.in/textbook/pdf/lech205.pdf#page=16. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-g02",
+    "chapterId": "ga-polity",
+    "topicId": "fundamental-rights",
+    "objective": "Identify freedom of conscience and religion as protected under Article 25",
+    "difficulty": "easy",
+    "text": "Which Article of India's Constitution protects freedom of conscience and the freedom to profess, practise and propagate religion, subject to constitutional limitations?",
+    "options": [
+      "Article 25",
+      "Article 32",
+      "Article 49",
+      "Article 52"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Article 25 deals with these religious freedoms, subject to public order, morality, health and other relevant constitutional provisions.\n\nB. Incorrect. Article 32 concerns remedies for enforcing fundamental rights.\n\nC. Incorrect. Article 49 concerns protection of monuments and objects of national importance.\n\nD. Incorrect. Article 52 establishes the office of President.",
+    "optionRationales": [
+      "Article 25 deals with these religious freedoms, subject to public order, morality, health and other relevant constitutional provisions.",
+      "Article 32 concerns remedies for enforcing fundamental rights.",
+      "Article 49 concerns protection of monuments and objects of national importance.",
+      "Article 52 establishes the office of President."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Constitution Part III Art25 https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-g03",
+    "chapterId": "ga-history",
+    "topicId": "national-movement",
+    "objective": "Identify Bombay as the location of the first Indian National Congress session",
+    "difficulty": "easy",
+    "text": "In which city was the first session of the Indian National Congress held in 1885?",
+    "options": [
+      "Calcutta",
+      "Madras",
+      "Bombay",
+      "Surat"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Calcutta hosted later Congress sessions, but not the first.\n\nB. Incorrect. Madras hosted a later session in 1887.\n\nC. Correct. The first session took place in Bombay, now Mumbai, at Gokuldas Tejpal Sanskrit College.\n\nD. Incorrect. Surat is associated with a later Congress session in 1907.",
+    "optionRationales": [
+      "Calcutta hosted later Congress sessions, but not the first.",
+      "Madras hosted a later session in 1887.",
+      "The first session took place in Bombay, now Mumbai, at Gokuldas Tejpal Sanskrit College.",
+      "Surat is associated with a later Congress session in 1907."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. INC historical record, founding years https://inc.in/brief-history-of-congress/1885-1895 ; https://inc.in/inc-sessions. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-g04",
+    "chapterId": "ga-static",
+    "topicId": "national-symbols",
+    "objective": "Identify Bankim Chandra Chatterjee as author of the original words of Vande Mataram",
+    "difficulty": "easy",
+    "text": "Who wrote the original words of India's national song, Vande Mataram?",
+    "options": [
+      "Rabindranath Tagore",
+      "Bankim Chandra Chatterjee",
+      "Subramania Bharati",
+      "Sarojini Naidu"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Tagore set Vande Mataram to music and wrote Jana Gana Mana, the national anthem. He did not write the original words of Vande Mataram.\n\nB. Correct. Bankim Chandra Chatterjee (also spelled Chattopadhyay) wrote the original words of Vande Mataram, later included in his novel Anandamath.\n\nC. Incorrect. Bharati was an important Tamil poet, but was not the original author of Vande Mataram.\n\nD. Incorrect. Naidu was a poet and freedom movement leader, not the author of the national song's original words.",
+    "optionRationales": [
+      "Tagore set Vande Mataram to music and wrote Jana Gana Mana, the national anthem. He did not write the original words of Vande Mataram.",
+      "Bankim Chandra Chatterjee (also spelled Chattopadhyay) wrote the original words of Vande Mataram, later included in his novel Anandamath.",
+      "Bharati was an important Tamil poet, but was not the original author of Vande Mataram.",
+      "Naidu was a poet and freedom movement leader, not the author of the national song's original words."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Press Information Bureau, 150 Years of Vande Mataram, 6 November 2025 https://www.pib.gov.in/PressReleasePage.aspx?PRID=2186984&lang=2&reg=48. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-g05",
+    "chapterId": "ga-science",
+    "topicId": "human-physiology",
+    "objective": "Identify haemoglobin as the pigment responsible for red blood colour",
+    "difficulty": "easy",
+    "text": "Which substance gives human red blood cells their characteristic red colour?",
+    "options": [
+      "Haemoglobin",
+      "Keratin",
+      "Melanin",
+      "Chlorophyll"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Haemoglobin is an iron-containing protein in red blood cells. It helps carry oxygen and gives the cells their red colour.\n\nB. Incorrect. Keratin is a structural protein found in hair, nails and skin.\n\nC. Incorrect. Melanin is a pigment contributing to skin and hair colour.\n\nD. Incorrect. Chlorophyll is a light-absorbing pigment in plants, not the red blood cell pigment.",
+    "optionRationales": [
+      "Haemoglobin is an iron-containing protein in red blood cells. It helps carry oxygen and gives the cells their red colour.",
+      "Keratin is a structural protein found in hair, nails and skin.",
+      "Melanin is a pigment contributing to skin and hair colour.",
+      "Chlorophyll is a light-absorbing pigment in plants, not the red blood cell pigment."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. NCERT Transportation in Animals and Plants https://www.ncert.nic.in/textbook/pdf/gesc107.pdf#page=2. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-g06",
+    "chapterId": "ga-geography",
+    "topicId": "atmospheric-processes",
+    "objective": "Recognise stratosphere as the main location of the protective ozone layer",
+    "difficulty": "easy",
+    "text": "The ozone layer that absorbs much of the Sun's harmful ultraviolet radiation lies mainly in which atmospheric layer?",
+    "options": [
+      "Troposphere",
+      "Mesosphere",
+      "Thermosphere",
+      "Stratosphere"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The troposphere is the lowest atmospheric layer, where most weather occurs; it is not the main protective ozone layer.\n\nB. Incorrect. The mesosphere lies above the stratosphere.\n\nC. Incorrect. The thermosphere lies much higher and is not home to most atmospheric ozone.\n\nD. Correct. About nine-tenths of atmospheric ozone is in the stratosphere. It absorbs harmful ultraviolet radiation.",
+    "optionRationales": [
+      "The troposphere is the lowest atmospheric layer, where most weather occurs; it is not the main protective ozone layer.",
+      "The mesosphere lies above the stratosphere.",
+      "The thermosphere lies much higher and is not home to most atmospheric ozone.",
+      "About nine-tenths of atmospheric ozone is in the stratosphere. It absorbs harmful ultraviolet radiation."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. NOAA Scientific Assessment of Ozone Depletion 2022 https://csl.noaa.gov/assessments/ozone/2022/twentyquestions/. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-g07",
+    "chapterId": "ga-neighbours",
+    "topicId": "currencies",
+    "objective": "Identify Nepalese rupee as Nepal's own currency",
+    "difficulty": "easy",
+    "text": "What is the name of Nepal's national currency?",
+    "options": [
+      "Taka",
+      "Nepalese rupee",
+      "Kyat",
+      "Ngultrum"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Taka is Bangladesh's currency.\n\nB. Correct. The Nepalese rupee is Nepal's own currency, issued under Nepal's monetary system.\n\nC. Incorrect. Kyat is Myanmar's currency.\n\nD. Incorrect. Ngultrum is Bhutan's currency.",
+    "optionRationales": [
+      "Taka is Bangladesh's currency.",
+      "The Nepalese rupee is Nepal's own currency, issued under Nepal's monetary system.",
+      "Kyat is Myanmar's currency.",
+      "Ngultrum is Bhutan's currency."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Nepal Rastra Bank, Report 2025 https://www.nrb.org.np/contents/uploads/2026/03/Report_2025-BOK-KPP-Nepal.pdf#page=38. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-g08",
+    "chapterId": "ga-geography",
+    "topicId": "indian-rivers",
+    "objective": "Associate the Bhakra Dam with the Satluj river",
+    "difficulty": "easy",
+    "text": "Bhakra Dam is built on which river?",
+    "options": [
+      "Beas",
+      "Ravi",
+      "Satluj (Sutlej)",
+      "Chenab"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Pong Dam is located on the Beas, distinct from Bhakra.\n\nB. Incorrect. Ravi is an eastern river in the Indus system but is not the river dammed at Bhakra.\n\nC. Correct. Bhakra Dam holds water from the Satluj, also spelled Sutlej, as part of the Bhakra-Nangal project.\n\nD. Incorrect. Chenab is another Indus-system river, not the river at Bhakra.",
+    "optionRationales": [
+      "Pong Dam is located on the Beas, distinct from Bhakra.",
+      "Ravi is an eastern river in the Indus system but is not the river dammed at Bhakra.",
+      "Bhakra Dam holds water from the Satluj, also spelled Sutlej, as part of the Bhakra-Nangal project.",
+      "Chenab is another Indus-system river, not the river at Bhakra."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Bhakra Beas Management Board project history https://bbmb.gov.in/bhakra-project.htm ; functional dams https://bbmb.gov.in/writereaddata/Portal/GeneralDocument/459_1_Parliament_Questions_with_Replies_related_to_Technical_Section_2023-24.pdf#page=9. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-g09",
+    "chapterId": "ga-science",
+    "topicId": "human-digestion",
+    "objective": "Identify liver as the largest gland of the human body",
+    "difficulty": "easy",
+    "text": "Which is the largest gland in the human body?",
+    "options": [
+      "Liver",
+      "Thyroid",
+      "Pituitary",
+      "Pancreas"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The liver is the largest gland. It is an abdominal organ which, among many other functions, produces bile.\n\nB. Incorrect. The thyroid is an endocrine gland in the neck, much smaller than the liver.\n\nC. Incorrect. The pituitary is a small endocrine gland at the base of the brain.\n\nD. Incorrect. The pancreas secretes digestive juices and hormones but is smaller than the liver.",
+    "optionRationales": [
+      "The liver is the largest gland. It is an abdominal organ which, among many other functions, produces bile.",
+      "The thyroid is an endocrine gland in the neck, much smaller than the liver.",
+      "The pituitary is a small endocrine gland at the base of the brain.",
+      "The pancreas secretes digestive juices and hormones but is smaller than the liver."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. NCERT Nutrition in Animals https://www.ncert.nic.in/textbook/pdf/gesc102.pdf#page=6. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-g10",
+    "chapterId": "ga-culture",
+    "topicId": "classical-dance",
+    "objective": "Associate Bharatanatyam classical dance tradition with Tamil Nadu",
+    "difficulty": "easy",
+    "text": "Which classical dance form developed especially in the Tamil Nadu region?",
+    "options": [
+      "Kathak",
+      "Odissi",
+      "Sattriya",
+      "Bharatanatyam"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Kathak developed in northern India.\n\nB. Incorrect. Odissi is associated with Odisha.\n\nC. Incorrect. Sattriya is a classical tradition associated with Assam.\n\nD. Correct. Bharatanatyam developed particularly in southern Tamil Nadu, with a long history of expressive movement and music.",
+    "optionRationales": [
+      "Kathak developed in northern India.",
+      "Odissi is associated with Odisha.",
+      "Sattriya is a classical tradition associated with Assam.",
+      "Bharatanatyam developed particularly in southern Tamil Nadu, with a long history of expressive movement and music."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. CCRT Cultural Resources audio-visual catalogue, Bharatanatyam https://ccrtindia.gov.in/publication-and-audio-visual-productions/audio-visual-catalogue/. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-g11",
+    "chapterId": "ga-polity",
+    "topicId": "constitutional-offices",
+    "objective": "Identify India's first Vice-President before his later presidential tenure",
+    "difficulty": "medium",
+    "text": "Which scholar served as India's first Vice-President before later becoming President?",
+    "options": [
+      "Rajendra Prasad",
+      "S. Radhakrishnan",
+      "Zakir Husain",
+      "V. V. Giri"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Rajendra Prasad became the first President, not the first Vice-President.\n\nB. Correct. S. Radhakrishnan was Vice-President from 1952 to 1962 and then President; he was the first holder of the earlier office.\n\nC. Incorrect. Zakir Husain held the vice-presidency later, after Radhakrishnan.\n\nD. Incorrect. V. V. Giri was also a later Vice-President and President.",
+    "optionRationales": [
+      "Rajendra Prasad became the first President, not the first Vice-President.",
+      "S. Radhakrishnan was Vice-President from 1952 to 1962 and then President; he was the first holder of the earlier office.",
+      "Zakir Husain held the vice-presidency later, after Radhakrishnan.",
+      "V. V. Giri was also a later Vice-President and President."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Vice-President of India former office-holders https://vicepresidentofindia.nic.in/former-vice-Presidents/ ; profile https://vicepresidentofindia.nic.in/former-head/dr-sarvepalli-radhakrishnan/. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-g12",
+    "chapterId": "ga-history",
+    "topicId": "company-expansion",
+    "objective": "Identify the Nawab of Bengal defeated at Plassey",
+    "difficulty": "medium",
+    "text": "Which Nawab of Bengal was defeated by the East India Company's forces at Plassey in 1757?",
+    "options": [
+      "Murshid Quli Khan",
+      "Alivardi Khan",
+      "Siraj-ud-Daulah",
+      "Mir Qasim"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Murshid Quli Khan was an earlier Nawab of Bengal.\n\nB. Incorrect. Alivardi Khan preceded Siraj-ud-Daulah as Nawab.\n\nC. Correct. Siraj-ud-Daulah was the reigning Nawab at Plassey; the Company's victory led to increased political control in Bengal.\n\nD. Incorrect. Mir Qasim became Nawab after the events at Plassey.",
+    "optionRationales": [
+      "Murshid Quli Khan was an earlier Nawab of Bengal.",
+      "Alivardi Khan preceded Siraj-ud-Daulah as Nawab.",
+      "Siraj-ud-Daulah was the reigning Nawab at Plassey; the Company's victory led to increased political control in Bengal.",
+      "Mir Qasim became Nawab after the events at Plassey."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. NCERT From Trade to Territory https://www.ncert.nic.in/textbook/pdf/hess202.pdf#page=5. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-g13",
+    "chapterId": "ga-science",
+    "topicId": "ecology",
+    "objective": "Explain the role of decomposers in returning nutrients from dead organisms",
+    "difficulty": "medium",
+    "text": "A fallen branch gradually breaks down because fungi and bacteria feed on the dead material. Which ecological role are they performing?",
+    "options": [
+      "Decomposition",
+      "Pollination",
+      "Photosynthesis",
+      "Predation"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Decomposers convert dead organic matter into simpler materials, helping return nutrients to ecosystems.\n\nB. Incorrect. Pollination is the transfer of pollen, not the breakdown of dead material.\n\nC. Incorrect. Photosynthesis uses light to form sugars in photosynthetic organisms.\n\nD. Incorrect. Predation is one organism consuming another as prey, not the described recycling of dead matter.",
+    "optionRationales": [
+      "Decomposers convert dead organic matter into simpler materials, helping return nutrients to ecosystems.",
+      "Pollination is the transfer of pollen, not the breakdown of dead material.",
+      "Photosynthesis uses light to form sugars in photosynthetic organisms.",
+      "Predation is one organism consuming another as prey, not the described recycling of dead matter."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. NCERT Class 10 Our Environment, ecosystem roles https://ncert.gov.in/textbook/pdf/jesc113.pdf#page=2. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-g14",
+    "chapterId": "ga-science",
+    "topicId": "atomic-structure",
+    "objective": "Infer concentrated atomic nucleus from large Rutherford scattering deflections",
+    "difficulty": "medium",
+    "text": "In Rutherford's scattering experiment, a very small fraction of positively charged particles were strongly deflected by thin metal foil. What did this support?",
+    "options": [
+      "Positive charge spread evenly through the whole atom",
+      "Atoms contain no charged material",
+      "Atoms are solid and have no internal space",
+      "Positive charge concentrated in a tiny central region"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. A diffuse positive charge would not readily cause rare large deflections.\n\nB. Incorrect. The strong deflection of charged particles is evidence of an interaction with charged material.\n\nC. Incorrect. Most particles passed through, which does not fit a solid, space-filling atomic model.\n\nD. Correct. Rare large deflections indicate a small, concentrated positive nucleus; most of the atom is relatively empty.",
+    "optionRationales": [
+      "A diffuse positive charge would not readily cause rare large deflections.",
+      "The strong deflection of charged particles is evidence of an interaction with charged material.",
+      "Most particles passed through, which does not fit a solid, space-filling atomic model.",
+      "Rare large deflections indicate a small, concentrated positive nucleus; most of the atom is relatively empty."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. NCERT Journey Inside the Atom https://ncert.nic.in/textbook/pdf/iesc108.pdf#page=8 ; https://www.ncert.nic.in/textbook/pdf/leph204.pdf#page=4. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-g15",
+    "chapterId": "ga-geography",
+    "topicId": "indian-soils",
+    "objective": "Infer contour-aligned cultivation slows downhill runoff and soil erosion",
+    "difficulty": "medium",
+    "text": "A farmer on a sloping field makes rows roughly along lines of equal height, rather than directly downhill. Why does this help protect soil?",
+    "options": [
+      "It makes rainwater run faster downhill.",
+      "It slows runoff and reduces the washing away of topsoil.",
+      "It increases the slope of the land.",
+      "It removes all minerals from the topsoil."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Faster downhill flow would tend to increase erosion rather than control it.\n\nB. Correct. Contour cultivation interrupts direct downhill flow. Water moves more slowly, so less topsoil is washed away.\n\nC. Incorrect. Changing row direction does not increase the physical slope.\n\nD. Incorrect. Removing minerals is not the purpose of soil conservation.",
+    "optionRationales": [
+      "Faster downhill flow would tend to increase erosion rather than control it.",
+      "Contour cultivation interrupts direct downhill flow. Water moves more slowly, so less topsoil is washed away.",
+      "Changing row direction does not increase the physical slope.",
+      "Removing minerals is not the purpose of soil conservation."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. NCERT Resources and Development, soil erosion and conservation https://www.ncert.nic.in/textbook/pdf/jess101.pdf#page=10. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-g16",
+    "chapterId": "ga-polity",
+    "topicId": "directive-principles",
+    "objective": "Distinguish Article 48A environmental protection duty directed at the State",
+    "difficulty": "medium",
+    "text": "Which Directive Principle specifically asks the State to protect and improve the environment and safeguard forests and wildlife?",
+    "options": [
+      "Article 48A",
+      "Article 44",
+      "Article 39A",
+      "Article 45"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Article 48A explicitly concerns environmental protection and the safeguarding of forests and wildlife.\n\nB. Incorrect. Article 44 concerns endeavouring to secure a uniform civil code.\n\nC. Incorrect. Article 39A concerns equal justice and free legal aid.\n\nD. Incorrect. Article 45 concerns early childhood care and education.",
+    "optionRationales": [
+      "Article 48A explicitly concerns environmental protection and the safeguarding of forests and wildlife.",
+      "Article 44 concerns endeavouring to secure a uniform civil code.",
+      "Article 39A concerns equal justice and free legal aid.",
+      "Article 45 concerns early childhood care and education."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Constitution Part IV Art48A https://www.legislative.gov.in/static/uploads/2025/08/c78ce4e13be9942f8011d79b6044b875.pdf#page=91. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-g17",
+    "chapterId": "ga-polity",
+    "topicId": "fundamental-rights",
+    "objective": "Identify Article 21 as the guarantee of life and personal liberty according to law",
+    "difficulty": "medium",
+    "text": "Which constitutional Article protects a person's life and personal liberty against deprivation except under procedure established by law?",
+    "options": [
+      "Article 16",
+      "Article 19",
+      "Article 21",
+      "Article 30"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Article 16 concerns equality of opportunity in public employment.\n\nB. Incorrect. Article 19 provides specified freedoms of citizens, including speech and movement.\n\nC. Correct. Article 21 contains the protection of life and personal liberty. It is expressed in terms of any person, not only citizens.\n\nD. Incorrect. Article 30 concerns minorities' rights to establish and administer educational institutions.",
+    "optionRationales": [
+      "Article 16 concerns equality of opportunity in public employment.",
+      "Article 19 provides specified freedoms of citizens, including speech and movement.",
+      "Article 21 contains the protection of life and personal liberty. It is expressed in terms of any person, not only citizens.",
+      "Article 30 concerns minorities' rights to establish and administer educational institutions."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Constitution Part III Art21 https://www.legislative.gov.in/static/uploads/2025/08/c78ce4e13be9942f8011d79b6044b875.pdf#page=69. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-g18",
+    "chapterId": "ga-economy",
+    "topicId": "price-indices",
+    "objective": "Calculate annual inflation from CPI index change relative to previous-year CPI",
+    "difficulty": "medium",
+    "text": "A hypothetical consumer price index was 120 in a month last year and 126 in the same month this year. What is the year-on-year percentage increase?",
+    "options": [
+      "6%",
+      "5%",
+      "4.76%",
+      "20%"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The index rose by 6 points; that is not automatically a 6 percent increase.\n\nB. Correct. Increase = 126−120 = 6. Divide by the earlier CPI and multiply by 100: 6÷120×100=5%.\n\nC. Incorrect. 4.76% uses the later index as denominator. Year-on-year growth uses the earlier index.\n\nD. Incorrect. 20% is the difference between 120 and base index 100, not the stated annual change.",
+    "optionRationales": [
+      "The index rose by 6 points; that is not automatically a 6 percent increase.",
+      "Increase = 126−120 = 6. Divide by the earlier CPI and multiply by 100: 6÷120×100=5%.",
+      "4.76% uses the later index as denominator. Year-on-year growth uses the earlier index.",
+      "20% is the difference between 120 and base index 100, not the stated annual change."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. MOSPI CPI description and inflation methodology https://mospi.gov.in/sites/default/files/CPI_for_sankhyiki.pdf#page=2 ; https://mospi.gov.in/faq. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-g19",
+    "chapterId": "ga-economy",
+    "topicId": "gdp-welfare",
+    "objective": "Compare per capita income when economies have different population sizes",
+    "difficulty": "medium",
+    "text": "Region P has total annual income of ₹48 crore and 12,000 residents. Region Q has ₹60 crore and 20,000 residents. Which has the greater annual income per resident?",
+    "options": [
+      "Q, because its total income is larger",
+      "Both have the same income per resident",
+      "Q, at ₹40,000 per resident",
+      "P, at ₹40,000 per resident"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. A bigger total income can be spread among more people; it does not imply higher income per person.\n\nB. Incorrect. P and Q have different income-to-population ratios.\n\nC. Incorrect. Q's ₹60 crore = ₹600,000,000. Dividing by 20,000 gives ₹30,000, not ₹40,000.\n\nD. Correct. P's ₹48 crore = ₹480,000,000; divide by 12,000 = ₹40,000. Q has ₹30,000, so P is greater.",
+    "optionRationales": [
+      "A bigger total income can be spread among more people; it does not imply higher income per person.",
+      "P and Q have different income-to-population ratios.",
+      "Q's ₹60 crore = ₹600,000,000. Dividing by 20,000 gives ₹30,000, not ₹40,000.",
+      "P's ₹48 crore = ₹480,000,000; divide by 12,000 = ₹40,000. Q has ₹30,000, so P is greater."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. NCERT Understanding Economic Development, Development https://www.ncert.nic.in/textbook/pdf/jess201.pdf#page=7. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-g20",
+    "chapterId": "ga-economy",
+    "topicId": "economic-institutions",
+    "objective": "Recognise public distribution system as a channel for access to subsidised food grains",
+    "difficulty": "medium",
+    "text": "A family receives specified affordable food grains through a government-authorised fair-price shop under a food-security programme. Which mechanism does this illustrate?",
+    "options": [
+      "Stock exchange",
+      "Export subsidy",
+      "Public Distribution System",
+      "Commercial insurance"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. A stock exchange is a market for securities, not a food distribution channel.\n\nB. Incorrect. An export subsidy relates to goods sold abroad, rather than household food distribution.\n\nC. Correct. The Public Distribution System uses licensed fair-price (ration) shops to distribute specified food items to eligible households.\n\nD. Incorrect. Commercial insurance provides financial protection against specified risks; it is not a ration-distribution mechanism.",
+    "optionRationales": [
+      "A stock exchange is a market for securities, not a food distribution channel.",
+      "An export subsidy relates to goods sold abroad, rather than household food distribution.",
+      "The Public Distribution System uses licensed fair-price (ration) shops to distribute specified food items to eligible households.",
+      "Commercial insurance provides financial protection against specified risks; it is not a ration-distribution mechanism."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. NCERT Food Security in India https://www.ncert.nic.in/textbook/pdf/iess204.pdf#page=7. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-g21",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-corrosion",
+    "objective": "Infer rusting requires both air and moisture from controlled school experiment",
+    "difficulty": "difficult",
+    "text": "Three clean iron nails are kept for the same period: I in dry air, II in boiled water protected from air by an oil layer, III in ordinary water exposed to air. Under these ideal conditions, which nail should show ordinary rust most readily?",
+    "options": [
+      "I only, because air alone is enough",
+      "II only, because water alone is enough",
+      "III, because both moisture and oxygen are available",
+      "All three equally"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Dry air lacks the moisture required for ordinary rust formation.\n\nB. Incorrect. Boiling reduces dissolved oxygen, and the oil layer limits oxygen entering; water alone does not support the same rusting conditions.\n\nC. Correct. The third nail has moisture and oxygen together, allowing rust to develop readily. Comparison of the three isolates the roles of both factors.\n\nD. Incorrect. The conditions differ in moisture and oxygen availability, so equal rusting is not expected.",
+    "optionRationales": [
+      "Dry air lacks the moisture required for ordinary rust formation.",
+      "Boiling reduces dissolved oxygen, and the oil layer limits oxygen entering; water alone does not support the same rusting conditions.",
+      "The third nail has moisture and oxygen together, allowing rust to develop readily. Comparison of the three isolates the roles of both factors.",
+      "The conditions differ in moisture and oxygen availability, so equal rusting is not expected."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. NCERT Curiosity, rusting investigation https://www.ncert.nic.in/textbook/pdf/gecu104.pdf#page=10. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-g22",
+    "chapterId": "ga-science",
+    "topicId": "physics-thermal",
+    "objective": "Compare heat transfer across vacuum and solid contact using material-dependent modes",
+    "difficulty": "difficult",
+    "text": "Two warm objects have equal initial temperatures. Object X directly touches a cooler metal plate; object Y faces an identical cooler plate across an evacuated gap without touching it. Which statement correctly compares the permitted modes of heat transfer directly between each object and its plate?",
+    "options": [
+      "X can transfer heat by conduction; across Y's gap thermal radiation can still transfer heat.",
+      "X needs convection through empty space; Y can conduct through the vacuum.",
+      "Both X and Y can transfer heat only by conduction.",
+      "Neither can transfer heat because the plates are cooler."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Direct metal contact allows conduction from X to the cooler plate. Across Y's empty gap there is no matter for conduction or convection, but thermal radiation can carry energy by electromagnetic waves.\n\nB. Incorrect. Convection requires movement of a fluid. A vacuum has no material pathway for conduction either.\n\nC. Incorrect. Conduction is possible in X's contact, but cannot cross the evacuated gap between Y and its plate; radiation remains possible.\n\nD. Incorrect. Energy transfer from hotter objects to cooler plates is physically possible. The difference in temperature drives it rather than preventing it.",
+    "optionRationales": [
+      "Direct metal contact allows conduction from X to the cooler plate. Across Y's empty gap there is no matter for conduction or convection, but thermal radiation can carry energy by electromagnetic waves.",
+      "Convection requires movement of a fluid. A vacuum has no material pathway for conduction either.",
+      "Conduction is possible in X's contact, but cannot cross the evacuated gap between Y and its plate; radiation remains possible.",
+      "Energy transfer from hotter objects to cooler plates is physically possible. The difference in temperature drives it rather than preventing it."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. NCERT Class 7 Science, Heat, conduction/convection/radiation https://ncert.nic.in/textbook/pdf/gesc103.pdf#page=9 ; https://www.ncert.nic.in/textbook/pdf/gecu107.pdf#page=14. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-g23",
+    "chapterId": "ga-science",
+    "topicId": "chemical-reactions",
+    "objective": "Balance coefficients in iron oxidation equation while preserving element atom counts",
+    "difficulty": "difficult",
+    "text": "An equation is written Fe + O₂ → Fe₂O₃. Which set of whole-number coefficients (Fe, O₂, Fe₂O₃) balances both elements using the smallest positive integers?",
+    "options": [
+      "2, 1, 1",
+      "2, 3, 2",
+      "3, 2, 1",
+      "4, 3, 2"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Iron atoms are 2 on both sides, but oxygen atoms would be 2 on the left and 3 on the right.\n\nB. Incorrect. Oxygen atoms are 6 on each side, but iron atoms are 2 left and 4 right.\n\nC. Incorrect. Iron counts are 3 left and 2 right; oxygen counts are 4 left and 3 right.\n\nD. Correct. With 4Fe + 3O₂ → 2Fe₂O₃, each side has 4 iron and 6 oxygen atoms. No common factor remains, so coefficients are the smallest integers.",
+    "optionRationales": [
+      "Iron atoms are 2 on both sides, but oxygen atoms would be 2 on the left and 3 on the right.",
+      "Oxygen atoms are 6 on each side, but iron atoms are 2 left and 4 right.",
+      "Iron counts are 3 left and 2 right; oxygen counts are 4 left and 3 right.",
+      "With 4Fe + 3O₂ → 2Fe₂O₃, each side has 4 iron and 6 oxygen atoms. No common factor remains, so coefficients are the smallest integers."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. NCERT Chemistry basic concept, balanced chemical equations https://ncert.nic.in/textbook/pdf/kech101.pdf#page=21. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-g24",
+    "chapterId": "ga-science",
+    "topicId": "physics-pressure",
+    "objective": "Compare hydrostatic gauge pressure difference between two depths using supplied fluid density",
+    "difficulty": "difficult",
+    "text": "Water density is 1,000 kg/m³ and g=10 m/s². Two measurement points are 0.5 m and 2 m beneath the same still water surface. By how much does water pressure at the deeper point exceed pressure at the shallower point? Use the supplied relation: pressure difference = density × g × difference in depth.",
+    "options": [
+      "5,000 Pa",
+      "15,000 Pa",
+      "20,000 Pa",
+      "25,000 Pa"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 5,000 Pa is the gauge pressure at the shallow point, not the difference.\n\nB. Correct. Depth difference=2−0.5=1.5 m. Use ΔP=ρgΔh: 1,000×10×1.5=15,000 Pa. The shared surface pressure cancels.\n\nC. Incorrect. 20,000 Pa is the gauge pressure at the deep point; it includes the pressure attributable to the first 0.5 m.\n\nD. Incorrect. 25,000 Pa adds the two gauge pressures; the question asks their difference.",
+    "optionRationales": [
+      "5,000 Pa is the gauge pressure at the shallow point, not the difference.",
+      "Depth difference=2−0.5=1.5 m. Use ΔP=ρgΔh: 1,000×10×1.5=15,000 Pa. The shared surface pressure cancels.",
+      "20,000 Pa is the gauge pressure at the deep point; it includes the pressure attributable to the first 0.5 m.",
+      "25,000 Pa adds the two gauge pressures; the question asks their difference."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. OpenStax University Physics, 14.1 Fluids Density and Pressure https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  },
+  {
+    "id": "ssc:mts-2025-m01-g25",
+    "chapterId": "ga-geography",
+    "topicId": "physiography",
+    "objective": "Compare steepness from equal contour elevation rises over measured horizontal runs",
+    "difficulty": "difficult",
+    "text": "A contour map shows path X climbing from 100 m to 160 m in a horizontal distance of 300 m; path Y also rises from 100 m to 160 m but over 600 m. Which has the greater average slope? Use average slope = elevation rise ÷ horizontal run.",
+    "options": [
+      "X, with rise/run 0.2",
+      "Y, with rise/run 0.2",
+      "Both, because they rise by 60 m",
+      "Y, because its horizontal distance is longer"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. For X, rise=60 m and run=300 m, so average slope=60÷300=0.2. For Y, 60÷600=0.1. X is steeper.\n\nB. Incorrect. Y's ratio is 0.1, not 0.2.\n\nC. Incorrect. Equal elevation gains do not mean equal slopes when horizontal distances differ.\n\nD. Incorrect. A longer horizontal distance for the same rise reduces the average slope.",
+    "optionRationales": [
+      "For X, rise=60 m and run=300 m, so average slope=60÷300=0.2. For Y, 60÷600=0.1. X is steeper.",
+      "Y's ratio is 0.1, not 0.2.",
+      "Equal elevation gains do not mean equal slopes when horizontal distances differ.",
+      "A longer horizontal distance for the same rise reduces the average slope."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.3, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. USGS topographic map interpretation https://www.usgs.gov/faqs/what-a-topographic-map. Author source/solution check complete; independent peer review completed."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-01"
+  }
+]

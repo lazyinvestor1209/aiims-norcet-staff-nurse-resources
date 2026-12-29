@@ -266,6 +266,12 @@ class SscLandingTest(unittest.TestCase):
                     for option in q["options"] + q["optionRationales"]:
                         self.assertIn(option, unescape(html))
             self.assertEqual(first["ssc/mock-tests/index.html"].decode().count("mocks=1&amp;series="), len(mocks))
+            mts_mocks = [m for m in mocks if m["profileId"] == "mts-2025-cbe"]
+            self.assertTrue(mts_mocks, "Reviewed MTS grouped-session candidate is required")
+            mock_html = first["ssc/mock-tests/index.html"].decode()
+            self.assertIn("Session I: no negative marking; Session II: −1 incorrect", mock_html)
+            self.assertNotIn("−None incorrect", mock_html)
+            self.assertNotIn("−null incorrect", mock_html)
             # Decoration checks the exact production URLs without requiring
             # copies of the other site's public pages in this isolated fixture.
             namespace = "{http://www.sitemaps.org/schemas/sitemap/0.9}"

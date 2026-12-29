@@ -1,0 +1,188 @@
+"""Focused SSC workspace layout and shared action regression, using only local synthetic learner state."""
+from datetime import datetime, timezone
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from threading import Thread
+import json
+import re
+from urllib.parse import urlencode
+from playwright.sync_api import sync_playwright, expect
+
+site = Path(__file__).resolve().parent
+manifest = json.loads((site / "ssc-data/v2/manifest.json").read_bytes())
+series_id = "cgl-2026-tier1"
+mocks = [m for m in manifest["mocks"] if m["seriesId"] == series_id]
+assert mocks, "A reviewed CGL series is required"
+server = ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, directory=str(site)))
+Thread(target=server.serve_forever, daemon=True).start()
+base = f"http://127.0.0.1:{server.server_port}/exams.html?"
+
+def route(**params):
+    return base + urlencode({"exam": "ssc", **params})
+
+def no_overflow(page):
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"), page.url
+
+def rank_notice(page):
+    notice=page.locator(".exam-rank-notice")
+    expect(notice).to_have_count(1,timeout=30000)
+    expect(notice).to_be_visible()
+    expect(notice.locator(".exam-rank-label")).to_have_text("All India Rank · Coming soon")
+    expect(notice.locator(".exam-rank-copy")).to_have_text("National ranks and leaderboards are not available yet.")
+    expect(notice.locator("a,button,input,[tabindex]")).to_have_count(0)
+    box=notice.evaluate("""e=>{
+      const r=e.getBoundingClientRect(),label=e.querySelector('.exam-rank-label'),copy=e.querySelector('.exam-rank-copy'),a=label.getBoundingClientRect(),b=copy.getBoundingClientRect(),s=getComputedStyle(e);
+      return {fit:r.left>=-2&&r.right<=innerWidth+2&&a.left>=r.left&&a.right<=r.right&&b.left>=r.left&&b.right<=r.right,
+              ink:s.color,paper:s.backgroundColor,label:getComputedStyle(label).color,labelBg:getComputedStyle(label).backgroundColor};
+    }""")
+    assert box["fit"] and box["ink"]!=box["paper"] and box["label"]!=box["labelBg"],(page.url,box)
+    no_overflow(page)
+    return notice
+
+def header(page, title, kicker_visible):
+    box = page.locator(".ssc-workspace .exam-page-heading")
+    expect(box).to_have_count(1)
+    expect(box.get_by_role("heading", name=title, exact=True)).to_be_visible()
+    result = box.evaluate("""e=>{
+      const h=e.querySelector('h1'),k=e.querySelector('.kicker'),r=e.getBoundingClientRect(),p=h.getBoundingClientRect(),a=k.getBoundingClientRect();
+      return {left:p.left-r.left,kicker:a.left-r.left,kickerVisible:getComputedStyle(k).display!=='none'&&a.width>0&&a.height>0,padding:parseFloat(getComputedStyle(e).paddingLeft)}
+    }""")
+    assert result["left"] >= 8 and result["padding"] >= 8, (page.url,result)
+    assert result["kickerVisible"] == kicker_visible, (page.url,result,kicker_visible)
+    if kicker_visible: assert result["kicker"] >= 8 and abs(result["left"]-result["kicker"]) <= 2, (page.url,result)
+    return box, result
+
+def stat_values(box):
+    return box.locator(".stat").evaluate_all("rows=>Object.fromEntries(rows.map(r=>[r.querySelector('span').textContent,r.querySelector('strong').textContent]))")
+
+def compact_stats(box, width, expected):
+    expect(box.locator(".stat")).to_have_count(len(expected))
+    assert stat_values(box) == expected, stat_values(box)
+    result = box.evaluate("""e=>{
+      const cells=[...e.children].map(x=>x.getBoundingClientRect());
+      return {height:e.getBoundingClientRect().height,rows:new Set(cells.map(x=>Math.round(x.top))).size,
+        widest:Math.max(...cells.map(x=>x.height)),fit:cells.every(x=>x.width>=0&&x.right<=e.getBoundingClientRect().right+2)}
+    }""")
+    assert result["fit"] and result["widest"] <= 80, (width,result)
+    assert result["rows"] == (1 if width>700 else (len(expected)+1)//2), (width,result)
+    assert result["height"] <= (88 if width>700 else ((len(expected)+1)//2)*86), (width,result)
+
+def action_visual(action):
+    return action.evaluate("""a=>{
+      const c=getComputedStyle(a),face=getComputedStyle(a,'::before'),rect=a.getBoundingClientRect();
+      const probe=document.createElement('span');probe.style.backgroundColor='var(--ds-action)';probe.style.color='var(--ds-on-action)';a.append(probe);
+      const colors=getComputedStyle(probe),result={height:rect.height,width:rect.width,face:face.backgroundColor,expected:colors.backgroundColor,color:c.color,expectedText:colors.color,font:c.fontSize,weight:c.fontWeight,position:c.position};
+      probe.remove();return result
+    }""")
+
+def shared_action(action):
+    expect(action).to_be_visible()
+    measured=action_visual(action)
+    assert measured["height"]>=44 and measured["width"]>=44, measured
+    assert measured["position"]=="relative" and measured["face"]==measured["expected"] and measured["color"]==measured["expectedText"], measured
+    assert measured["font"]=="12px", measured
+    return measured
+
+def state_snapshot(page):
+    return page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('sarkaripe-exam:ssc:')||/^nursing-(routine|marks|recent|completion|study-streak)/.test(k)).sort().map(k=>[k,localStorage.getItem(k)]))""")
+
+def seed(page):
+    return page.evaluate("""async()=>{
+      const D=SarkariPeSSCData,L=SarkariPeSSCSourceV2.browserLoader(),M=await L.manifest(),mock=M.mocks.find(m=>m.seriesId==='cgl-2026-tier1');
+      const practiceChapter=M.chapters.find(c=>c.practiceCount>=2),practice=await L.practice(M,practiceChapter.id),items=D.practiceQuestions(practice);
+      D.recordPractice(localStorage,items[0],items[0].answer);D.recordPractice(localStorage,items[1],(items[1].answer+1)%4);
+      const data=await L.mock(M,mock.id),now=Date.now(),a=D.makeAttempt(data,mock.id,now-30000,'strict');
+      for(let i=0;i<3;i++)D.choose(a,i,(a.questionOrder[i].answer+1)%4,now-20000);
+      D.finish(a,now-10000);D.save(localStorage,a);
+      const b=D.makeAttempt(data,mock.id,now-5000,'flexible');
+      D.choose(b,3,b.questionOrder[3].answer,now-3000);D.choose(b,4,b.questionOrder[4].answer,now-2000);D.save(localStorage,b);
+      localStorage.setItem('nursing-routine-v1','{"days":{},"banks":{},"outcomes":{}}');
+      const counts=D.catalogCounts(M),activity=D.activitySummary(localStorage,M),progress=D.practiceSummary(localStorage,M);
+      return {counts,activity:activity.daily.solved,unique:progress.unique,score:a.result.score}
+    }""")
+
+def visit(page, url, title):
+    page.goto(url,wait_until="domcontentloaded")
+    expect(page.locator(".ssc-workspace")).to_be_visible(timeout=30000)
+    expect(page.get_by_role("heading",name=title,exact=True)).to_be_visible(timeout=30000)
+    no_overflow(page)
+
+try:
+    with sync_playwright() as p:
+        browser=p.chromium.launch()
+        for width,height in [(1440,900),(390,844),(320,720)]:
+            with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce",service_workers="block",timezone_id="Asia/Kolkata") as ctx:
+                page=ctx.new_page()
+                page.clock.install(time=datetime(2026,12,29,12,0,tzinfo=timezone.utc))
+                visit(page,route(library=1),"Chapters")
+                library=page.locator(".exam-library-heading")
+                gutter=library.evaluate("e=>e.querySelector('h1').getBoundingClientRect().left-e.getBoundingClientRect().left")
+                kicker_visible=library.locator(".kicker").is_visible()
+                assert gutter >= 8, (width,gutter)
+                expected=seed(page)
+                assert expected["activity"]==7 and expected["unique"]==2 and expected["score"]==-1.5, expected
+                snapshot=state_snapshot(page)
+                visit(page,route(progress=1),"My progress")
+                progress,geometry=header(page,"My progress",kicker_visible)
+                assert abs(geometry["left"]-gutter)<=2,(width,gutter,geometry)
+                counts=expected["counts"]
+                overview=page.evaluate("c=>Object.fromEntries([['Available questions',c.total],['Practice questions',c.practice],['Mock questions',c.mock],['Practice chapters',c.practiceChapters],['Full mocks',c.mocks]].map(([label,value])=>[label,value.toLocaleString('en-IN')]))",counts)
+                compact_stats(page.locator(".ssc-progress-overview .exam-overview-stats"),width,overview)
+                expect(page.locator(".ssc-progress-overview > strong")).to_have_text(f"{int(100*2/counts['practice']+.5)}% completed · 2 reviewed questions practised")
+                expect(page.get_by_text("7 answers recorded today.",exact=True)).to_be_visible()
+                expect(page.get_by_text("Study recorded today.",exact=True)).to_be_visible()
+                library_action=shared_action(progress.get_by_role("link",name="Library",exact=True))
+                for query,title in [({"metrics":1},"Study metrics"),({"saved":1},"Saved questions"),({"resume":1},"Resume study")]:
+                    visit(page,route(**query),title)
+                    top,g=header(page,title,kicker_visible)
+                    assert abs(g["left"]-gutter)<=2,(width,title,g)
+                    shared_action(top.get_by_role("link",name="Library",exact=True))
+                    no_overflow(page)
+                visit(page,route(mocks=1,series=series_id),mocks[0]["seriesTitle"])
+                series,geometry=header(page,mocks[0]["seriesTitle"],kicker_visible)
+                assert abs(geometry["left"]-gutter)<=2,(width,gutter,geometry)
+                compact_stats(series.locator(".exam-overview-stats"),width,{"Published full mocks":str(len(mocks)),"Tests attempted":"2","Strict best score":"-1.5","Flexible best score":"—"})
+                expect(series).to_contain_text("100 questions · 60 minutes · +2 correct / −0.5 incorrect")
+                rank_notice(page)
+                actions=page.locator(".exam-series-grid .exam-series-card-actions").get_by_role("link",name="Open test",exact=True)
+                expect(actions).to_have_count(len(mocks))
+                for action in actions.all():
+                    visual=shared_action(action)
+                    assert visual["font"]==library_action["font"] and visual["weight"]==library_action["weight"],visual
+                for preset in ("system","sky","mint","sand","midnight","forest"):
+                    page.evaluate("p=>SarkariPeThemes.set(p)",preset)
+                    shared_action(actions.first)
+                    shared_action(series.get_by_role("link",name="← All SSC test series",exact=True))
+                    rank_notice(page)
+                    no_overflow(page)
+                # Keyboard focus and the actual Open test route. Do not start a test.
+                actions.first.focus()
+                page.keyboard.press("Tab")
+                page.keyboard.press("Shift+Tab")
+                expect(actions.first).to_be_focused()
+                assert actions.first.evaluate("a=>parseFloat(getComputedStyle(a).outlineWidth)>=2")
+                target=actions.first.get_attribute("href")
+                assert "mock=" in target and f"series={series_id}" in target
+                if width<600: actions.first.tap()
+                else: actions.first.click()
+                expect(page.locator("#ssc-mock-reader")).to_be_visible(timeout=30000)
+                expect(page.locator(".ssc-mock-landing-heading")).to_be_visible(timeout=30000)
+                expect(page.locator(".ssc-mock-exam:visible")).to_have_count(0)
+                expect(page.locator(".exam-rank-notice")).to_have_count(0)
+                assert state_snapshot(page)==snapshot,"SSC or Nursing learner history mutated during read-only navigation"
+                no_overflow(page)
+                # Every catalog reuses the same, informational notice and does not duplicate it.
+                origin=base.split('/exams.html?',1)[0]
+                for url in (route(mocks=1),origin+'/exams.html?exam=all&mocks=1',origin+'/master-series.html'):
+                    page.goto(url,wait_until='domcontentloaded')
+                    rank_notice(page)
+                    for preset in ('system','sky','mint','sand','midnight','forest'):
+                        page.evaluate('p=>SarkariPeThemes.set(p)',preset)
+                        rank_notice(page)
+                assert state_snapshot(page)==snapshot,'Catalog-only rank notice changed learner history'
+                print(f"SSC progress/header/series shared controls: {width}px, inventory and synthetic study/score/attempt state preserved",flush=True)
+        browser.close()
+finally:
+    server.shutdown()
+    server.server_close()

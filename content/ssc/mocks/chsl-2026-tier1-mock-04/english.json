@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m04-e01",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify candid as frank and truthful in an opinion-giving context",
+    "difficulty": "easy",
+    "text": "The supervisor gave a candid assessment, openly describing both the project's strengths and its mistakes. What does candid mean here?",
+    "options": [
+      "Carefully concealed",
+      "Frank and honest",
+      "Entirely imaginary",
+      "Extremely brief"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Concealed means hidden. A candid assessment openly expresses the speaker's judgement.",
+      "Candid means speaking openly and honestly without hiding one's real opinion. The supervisor described both strengths and mistakes instead of giving only praise.",
+      "Imaginary means invented or not real. The sentence concerns the honesty of an assessment, not whether the project exists.",
+      "A brief assessment contains few words. Candid describes how openly the opinion is given, regardless of its length."
+    ],
+    "rationale": "A. Incorrect. Concealed means hidden. A candid assessment openly expresses the speaker's judgement.\n\nB. Correct. Candid means speaking openly and honestly without hiding one's real opinion. The supervisor described both strengths and mistakes instead of giving only praise.\n\nC. Incorrect. Imaginary means invented or not real. The sentence concerns the honesty of an assessment, not whether the project exists.\n\nD. Incorrect. A brief assessment contains few words. Candid describes how openly the opinion is given, regardless of its length.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-e02",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Recognise barren as the contextual opposite of fertile soil",
+    "difficulty": "easy",
+    "text": "Choose the opposite of fertile in the phrase 'fertile soil suitable for growing crops'.",
+    "options": [
+      "Productive",
+      "Rich",
+      "Cultivable",
+      "Barren"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Productive soil supports crop growth and is similar in meaning to fertile.",
+      "Rich soil typically contains useful nutrients for plants, which is close to the stated sense of fertile.",
+      "Cultivable means suitable for cultivation. It is not the opposite of fertile in the stated agricultural context.",
+      "Fertile soil can support good plant growth. Barren soil produces little or no vegetation, which is the opposite meaning in this context."
+    ],
+    "rationale": "A. Incorrect. Productive soil supports crop growth and is similar in meaning to fertile.\n\nB. Incorrect. Rich soil typically contains useful nutrients for plants, which is close to the stated sense of fertile.\n\nC. Incorrect. Cultivable means suitable for cultivation. It is not the opposite of fertile in the stated agricultural context.\n\nD. Correct. Fertile soil can support good plant growth. Barren soil produces little or no vegetation, which is the opposite meaning in this context.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-e03",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Recognise the standard spelling of restaurant",
+    "difficulty": "easy",
+    "text": "Complete with the correctly spelled noun: 'They had dinner at a small ___ near the station.'",
+    "options": [
+      "restuarant",
+      "restarant",
+      "restaurrant",
+      "restaurant"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This reverses the order of the a and u in the middle. The correct sequence is 'au'.",
+      "This omits the u from the middle sequence. The correct word contains 'au'.",
+      "This wrongly doubles the internal r. The correct spelling has a single r after 'au'.",
+      "Restaurant is spelled r-e-s-t-a-u-r-a-n-t. Notice the middle sequence 'au' followed by r, and the ending 'ant'."
+    ],
+    "rationale": "A. Incorrect. This reverses the order of the a and u in the middle. The correct sequence is 'au'.\n\nB. Incorrect. This omits the u from the middle sequence. The correct word contains 'au'.\n\nC. Incorrect. This wrongly doubles the internal r. The correct spelling has a single r after 'au'.\n\nD. Correct. Restaurant is spelled r-e-s-t-a-u-r-a-n-t. Notice the middle sequence 'au' followed by r, and the ending 'ant'.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-e04",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Interpret the ball is in your court as responsibility for taking the next action",
+    "difficulty": "easy",
+    "text": "Maya sent her colleague all the requested documents and said, 'The ball is in your court now.' What does she mean?",
+    "options": [
+      "It is now the colleague's responsibility to take the next action.",
+      "The colleague has lost every chance to reply.",
+      "Maya has decided to complete the colleague's task herself.",
+      "They must begin playing a sport before continuing."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The ball is in your court is a figurative expression meaning that it is another person's turn or responsibility to act. Maya has completed her part and the next action belongs to the colleague.",
+      "The phrase does not mean that the opportunity to act has disappeared. It means the colleague now has the opportunity or responsibility to act.",
+      "Maya has passed responsibility for the next step to her colleague. The phrase does not mean she will do that step herself.",
+      "The sports imagery is figurative in this workplace context. It refers to the next decision or action, not an actual game."
+    ],
+    "rationale": "A. Correct. The ball is in your court is a figurative expression meaning that it is another person's turn or responsibility to act. Maya has completed her part and the next action belongs to the colleague.\n\nB. Incorrect. The phrase does not mean that the opportunity to act has disappeared. It means the colleague now has the opportunity or responsibility to act.\n\nC. Incorrect. Maya has passed responsibility for the next step to her colleague. The phrase does not mean she will do that step herself.\n\nD. Incorrect. The sports imagery is figurative in this workplace context. It refers to the next decision or action, not an actual game.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-e05",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Identify a linguist as a specialist who studies language scientifically",
+    "difficulty": "easy",
+    "text": "A specialist who scientifically studies human language and its structure is called a:",
+    "options": [
+      "Geologist",
+      "Linguist",
+      "Meteorologist",
+      "Physiologist"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "A geologist studies the Earth, rocks and geological processes. This is unrelated to language structure.",
+      "A linguist studies language, including how sounds, words and grammatical structures are organised. The description is about the scientific study of language.",
+      "A meteorologist studies weather and the atmosphere. The description concerns human language, not weather.",
+      "A physiologist studies how living organisms and their organs function. The specialist described studies language itself."
+    ],
+    "rationale": "A. Incorrect. A geologist studies the Earth, rocks and geological processes. This is unrelated to language structure.\n\nB. Correct. A linguist studies language, including how sounds, words and grammatical structures are organised. The description is about the scientific study of language.\n\nC. Incorrect. A meteorologist studies weather and the atmosphere. The description concerns human language, not weather.\n\nD. Incorrect. A physiologist studies how living organisms and their organs function. The specialist described studies language itself.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-e06",
+    "chapterId": "english-vocabulary",
+    "topicId": "phrasal-verbs",
+    "objective": "Interpret sort out as resolve a practical problem",
+    "difficulty": "easy",
+    "text": "The administrator promised to sort out the problem with the duplicate identity cards. What does sort out mean here?",
+    "options": [
+      "Create",
+      "Conceal",
+      "Resolve",
+      "Postpone indefinitely"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Create means bring something into existence. The problem already exists and the administrator wants to resolve it.",
+      "Conceal means hide something. The sentence describes dealing with the problem, not hiding it.",
+      "Sort out can mean deal with a problem and put it right. The administrator intends to resolve the issue involving duplicate identity cards.",
+      "Postponing indefinitely means leaving a task for an unknown future time. Sort out expresses an intention to deal with and resolve it."
+    ],
+    "rationale": "A. Incorrect. Create means bring something into existence. The problem already exists and the administrator wants to resolve it.\n\nB. Incorrect. Conceal means hide something. The sentence describes dealing with the problem, not hiding it.\n\nC. Correct. Sort out can mean deal with a problem and put it right. The administrator intends to resolve the issue involving duplicate identity cards.\n\nD. Incorrect. Postponing indefinitely means leaving a task for an unknown future time. Sort out expresses an intention to deal with and resolve it.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-e07",
+    "chapterId": "english-grammar",
+    "topicId": "noun-plurals",
+    "objective": "Recognise men as the irregular plural of man",
+    "difficulty": "easy",
+    "text": "One man entered the hall first; three other ___ followed him. Choose the correct plural.",
+    "options": [
+      "mans",
+      "man",
+      "mens",
+      "men"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The standard plural of man in this context is not formed by adding s.",
+      "Man is the singular form. The phrase three other requires a plural noun.",
+      "Men is already plural. Adding an extra s is not the correct standard plural form.",
+      "Man has the irregular plural men, formed by changing the vowel rather than adding s. Because there are three other people, use the plural men."
+    ],
+    "rationale": "A. Incorrect. The standard plural of man in this context is not formed by adding s.\n\nB. Incorrect. Man is the singular form. The phrase three other requires a plural noun.\n\nC. Incorrect. Men is already plural. Adding an extra s is not the correct standard plural form.\n\nD. Correct. Man has the irregular plural men, formed by changing the vowel rather than adding s. Because there are three other people, use the plural men.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-e08",
+    "chapterId": "english-grammar",
+    "topicId": "prepositions",
+    "objective": "Use to for the recipient of gratitude and for for the reason after grateful",
+    "difficulty": "easy",
+    "text": "Complete: 'The students were grateful ___ their instructor ___ the extra guidance.'",
+    "options": [
+      "for; to",
+      "to; for",
+      "with; of",
+      "by; on"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This reverses the usual relationships. The instructor is the person receiving gratitude, while the guidance is its reason.",
+      "Grateful to identifies the person towards whom someone feels gratitude. Grateful for identifies the reason or thing for which they are thankful. The students are grateful to their instructor for the guidance.",
+      "Neither grateful with the instructor nor grateful of the guidance is the standard construction in this meaning.",
+      "By and on do not form the conventional expressions for the recipient and reason of gratitude. Use grateful to someone for something."
+    ],
+    "rationale": "A. Incorrect. This reverses the usual relationships. The instructor is the person receiving gratitude, while the guidance is its reason.\n\nB. Correct. Grateful to identifies the person towards whom someone feels gratitude. Grateful for identifies the reason or thing for which they are thankful. The students are grateful to their instructor for the guidance.\n\nC. Incorrect. Neither grateful with the instructor nor grateful of the guidance is the standard construction in this meaning.\n\nD. Incorrect. By and on do not form the conventional expressions for the recipient and reason of gratitude. Use grateful to someone for something.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-e09",
+    "chapterId": "english-grammar",
+    "topicId": "sentence-types",
+    "objective": "Identify a direct interrogative sentence that asks for information rather than stating, commanding or exclaiming",
+    "difficulty": "easy",
+    "text": "Which sentence directly asks for information?",
+    "options": [
+      "When does the next bus leave?",
+      "The next bus leaves at noon.",
+      "Wait beside the entrance.",
+      "What a long journey that was!"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "An interrogative sentence asks a question. This sentence uses the question word when and asks directly for the departure time of the next bus.",
+      "This is a declarative sentence that states information. It does not ask a question.",
+      "This is an imperative sentence giving an instruction, with the addressee understood.",
+      "This is an exclamatory sentence expressing a strong feeling. Although it begins with what, it does not ask for information."
+    ],
+    "rationale": "A. Correct. An interrogative sentence asks a question. This sentence uses the question word when and asks directly for the departure time of the next bus.\n\nB. Incorrect. This is a declarative sentence that states information. It does not ask a question.\n\nC. Incorrect. This is an imperative sentence giving an instruction, with the addressee understood.\n\nD. Incorrect. This is an exclamatory sentence expressing a strong feeling. Although it begins with what, it does not ask for information.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-e10",
+    "chapterId": "english-grammar",
+    "topicId": "adverbs",
+    "objective": "Identify twice as an adverb expressing the exact number of occurrences of an action",
+    "difficulty": "easy",
+    "text": "In the sentence 'The clerk checked the list twice', what does twice indicate?",
+    "options": [
+      "The kind of list that the clerk used",
+      "The person who performed the check",
+      "The location of the list",
+      "The number of times the clerk checked the list"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The kind of list would be described by an adjective or noun phrase. Twice says how often it was checked.",
+      "The subject the clerk identifies the person. Twice gives the number of occurrences of the action.",
+      "A location would normally be expressed by a phrase such as on the desk. Twice indicates frequency rather than place.",
+      "Twice means two times. It is an adverb specifying how often the action of checking was performed."
+    ],
+    "rationale": "A. Incorrect. The kind of list would be described by an adjective or noun phrase. Twice says how often it was checked.\n\nB. Incorrect. The subject the clerk identifies the person. Twice gives the number of occurrences of the action.\n\nC. Incorrect. A location would normally be expressed by a phrase such as on the desk. Twice indicates frequency rather than place.\n\nD. Correct. Twice means two times. It is an adverb specifying how often the action of checking was performed.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-e11",
+    "chapterId": "english-grammar",
+    "topicId": "voice",
+    "objective": "Convert past-perfect active into past-perfect passive using had been and the past participle",
+    "difficulty": "medium",
+    "text": "Choose the passive equivalent of 'The team had completed the report before the meeting started.'",
+    "options": [
+      "The report has been completed by the team before the meeting started.",
+      "The report was completing by the team before the meeting started.",
+      "The report had completed by the team before the meeting started.",
+      "The report had been completed by the team before the meeting started."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Has been completed is present perfect passive. The original uses the past perfect to relate an earlier action to a past event.",
+      "Was completing is past continuous active and incorrectly makes the report perform the action.",
+      "Had completed is past perfect active. The required passive form includes been after had.",
+      "The object the report becomes the passive subject. Retain the past perfect had, add been, and use the past participle completed. The earlier completion before the meeting is preserved."
+    ],
+    "rationale": "A. Incorrect. Has been completed is present perfect passive. The original uses the past perfect to relate an earlier action to a past event.\n\nB. Incorrect. Was completing is past continuous active and incorrectly makes the report perform the action.\n\nC. Incorrect. Had completed is past perfect active. The required passive form includes been after had.\n\nD. Correct. The object the report becomes the passive subject. Retain the past perfect had, add been, and use the past participle completed. The earlier completion before the meeting is preserved.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-e12",
+    "chapterId": "english-grammar",
+    "topicId": "reported-speech",
+    "objective": "Report explicit advice using advised plus object and positive to-infinitive",
+    "difficulty": "medium",
+    "text": "A coach said to a runner, 'You should warm up before the race.' Choose the indirect report that explicitly uses the verb advised to preserve the advice.",
+    "options": [
+      "The coach advised the runner to warm up before the race.",
+      "The coach advised that the runner warmed up before the race.",
+      "The coach advised the runner warming up before the race.",
+      "The coach advised the runner not to warm up before the race."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The words you should express advice in this context. Advise followed by an object and a to-infinitive reports the advice clearly: advised the runner to warm up.",
+      "This uses a past verb as if the runner had warmed up. The direct speech recommends an action, and the requested advised plus object construction is advised the runner to warm up.",
+      "With advise followed by a person as its object, the standard structure for the recommended action is to plus the base verb. Warming up does not fit here.",
+      "This reverses the advice. The coach recommended warming up, not avoiding it."
+    ],
+    "rationale": "A. Correct. The words you should express advice in this context. Advise followed by an object and a to-infinitive reports the advice clearly: advised the runner to warm up.\n\nB. Incorrect. This uses a past verb as if the runner had warmed up. The direct speech recommends an action, and the requested advised plus object construction is advised the runner to warm up.\n\nC. Incorrect. With advise followed by a person as its object, the standard structure for the recommended action is to plus the base verb. Warming up does not fit here.\n\nD. Incorrect. This reverses the advice. The coach recommended warming up, not avoiding it.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-e13",
+    "chapterId": "english-grammar",
+    "topicId": "verb-patterns",
+    "objective": "Distinguish try doing as testing an alternative method from try to do as attempting a possibly difficult action",
+    "difficulty": "medium",
+    "text": "A lock will not open with its usual key. A colleague suggests testing a spare key as a possible solution rather than merely attempting a difficult action. Choose the form that specifically expresses testing a method: 'Try ___ the spare key.'",
+    "options": [
+      "using",
+      "to use",
+      "used",
+      "use"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Try followed by an -ing form can mean test a method to see if it solves a problem. The colleague specifically suggests experimenting with the spare key, so try using conveys that meaning.",
+      "Try to use focuses on making an attempt to perform the action, rather than specifically testing it as a possible method. The question asks for the latter meaning, expressed by try using.",
+      "A past tense or past participle cannot directly follow try to express the proposed action in this construction.",
+      "The bare form use cannot directly follow try here. The intended sense of testing a method is expressed by the -ing form using."
+    ],
+    "rationale": "A. Correct. Try followed by an -ing form can mean test a method to see if it solves a problem. The colleague specifically suggests experimenting with the spare key, so try using conveys that meaning.\n\nB. Incorrect. Try to use focuses on making an attempt to perform the action, rather than specifically testing it as a possible method. The question asks for the latter meaning, expressed by try using.\n\nC. Incorrect. A past tense or past participle cannot directly follow try to express the proposed action in this construction.\n\nD. Incorrect. The bare form use cannot directly follow try here. The intended sense of testing a method is expressed by the -ing form using.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-e14",
+    "chapterId": "english-grammar",
+    "topicId": "modal-verbs",
+    "objective": "Interpret may have plus past participle as an uncertain possibility about an earlier action",
+    "difficulty": "medium",
+    "text": "The receptionist cannot find the envelope. She says, 'The delivery worker may have left it at the other entrance.' What does may have left indicate?",
+    "options": [
+      "The receptionist knows for certain where the worker left the envelope.",
+      "It is possible that the worker left it there, but the receptionist is not certain.",
+      "The worker is forbidden from leaving an envelope there.",
+      "The worker will definitely deliver the envelope to that entrance tomorrow."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "May have indicates a possibility, not certainty. Her inability to find the envelope provides the context for uncertainty.",
+      "May have plus a past participle can express uncertainty about a past event. The receptionist considers a possible location for the envelope without claiming that it is definitely there.",
+      "The phrase describes a possible past action, not a rule or prohibition.",
+      "The sentence uses may have left to consider a past event. It neither predicts a future delivery nor expresses certainty."
+    ],
+    "rationale": "A. Incorrect. May have indicates a possibility, not certainty. Her inability to find the envelope provides the context for uncertainty.\n\nB. Correct. May have plus a past participle can express uncertainty about a past event. The receptionist considers a possible location for the envelope without claiming that it is definitely there.\n\nC. Incorrect. The phrase describes a possible past action, not a rule or prohibition.\n\nD. Incorrect. The sentence uses may have left to consider a past event. It neither predicts a future delivery nor expresses certainty.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-e15",
+    "chapterId": "english-grammar",
+    "topicId": "conjunctions",
+    "objective": "Use so that to introduce an explicit purpose for a preceding action",
+    "difficulty": "medium",
+    "text": "Choose the conjunction that explicitly states the purpose of speaking softly: 'The nurse spoke softly ___ the sleeping child would not wake up.'",
+    "options": [
+      "although",
+      "because",
+      "so that",
+      "unless"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Although introduces contrast. It does not explicitly express prevention of waking as the nurse's purpose.",
+      "Because introduces a reason treated as given. The sentence asks for a conjunction expressing the intended result of the nurse's action.",
+      "So that introduces the intended purpose of an action. The nurse spoke softly with the aim of preventing the child from waking.",
+      "Unless expresses a negative condition meaning if not. It does not introduce the purpose of speaking softly."
+    ],
+    "rationale": "A. Incorrect. Although introduces contrast. It does not explicitly express prevention of waking as the nurse's purpose.\n\nB. Incorrect. Because introduces a reason treated as given. The sentence asks for a conjunction expressing the intended result of the nurse's action.\n\nC. Correct. So that introduces the intended purpose of an action. The nurse spoke softly with the aim of preventing the child from waking.\n\nD. Incorrect. Unless expresses a negative condition meaning if not. It does not introduce the purpose of speaking softly.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-e16",
+    "chapterId": "english-grammar",
+    "topicId": "relative-clauses",
+    "objective": "Identify which in a sentential relative clause as referring to an entire preceding event",
+    "difficulty": "medium",
+    "text": "Read: 'At noon the power supply failed, which stopped every electric fan in the room.' What does which refer to in this sentence?",
+    "options": [
+      "Noon alone, without the power failure",
+      "The fact that the power supply failed at noon",
+      "The room in which the fans stood",
+      "An unnamed person who turned off each fan"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Noon identifies the time of the event. The time itself did not stop the fans; the failure of the electricity supply did.",
+      "The comma introduces a non-defining relative clause. Which refers to the whole preceding event—the power failure at noon. The failure is what stopped the electric fans.",
+      "The room is mentioned only within the relative clause and cannot be the preceding event detected by which.",
+      "No such person or action is stated. Which refers to the preceding event of the power failure."
+    ],
+    "rationale": "A. Incorrect. Noon identifies the time of the event. The time itself did not stop the fans; the failure of the electricity supply did.\n\nB. Correct. The comma introduces a non-defining relative clause. Which refers to the whole preceding event—the power failure at noon. The failure is what stopped the electric fans.\n\nC. Incorrect. The room is mentioned only within the relative clause and cannot be the preceding event detected by which.\n\nD. Incorrect. No such person or action is stated. Which refers to the preceding event of the power failure.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-e17",
+    "chapterId": "english-vocabulary",
+    "topicId": "confusable-words",
+    "objective": "Distinguish accept as agree to receive from except as exclude",
+    "difficulty": "medium",
+    "text": "Choose the missing word meaning agree to receive: 'The office will ___ applications from all eligible candidates until the closing date.'",
+    "options": [
+      "except",
+      "expect",
+      "exempt",
+      "accept"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Except normally means exclude or leave out. It does not mean agree to receive applications.",
+      "Expect means regard something as likely to happen. The sentence describes the office receiving applications under its stated policy.",
+      "Exempt means release someone from an obligation or rule. The sentence concerns receiving applications, not granting exemptions.",
+      "Accept means agree to receive or consider something. The office will receive applications from eligible candidates until the stated date."
+    ],
+    "rationale": "A. Incorrect. Except normally means exclude or leave out. It does not mean agree to receive applications.\n\nB. Incorrect. Expect means regard something as likely to happen. The sentence describes the office receiving applications under its stated policy.\n\nC. Incorrect. Exempt means release someone from an obligation or rule. The sentence concerns receiving applications, not granting exemptions.\n\nD. Correct. Accept means agree to receive or consider something. The office will receive applications from eligible candidates until the stated date.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-e18",
+    "chapterId": "english-grammar",
+    "topicId": "subject-verb-agreement",
+    "objective": "Use singular verb when a compound description connected by and refers to one expressly identified person",
+    "difficulty": "medium",
+    "text": "Choose the correct completion: 'The singer and dancer, Ms Sen, ___ performing the opening act.' The two roles belong to Ms Sen alone.",
+    "options": [
+      "are",
+      "am",
+      "is",
+      "have"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Are would agree with two separate people. The question explicitly says that the two roles belong to Ms Sen alone.",
+      "Am is used with I. The subject is one person referred to in the third person.",
+      "Although singer and dancer are joined by and, both titles describe the same person, Ms Sen. Since the subject refers to a single performer, use singular is.",
+      "Have is not a complete present-continuous auxiliary before performing. The singular form of be, is, is required."
+    ],
+    "rationale": "A. Incorrect. Are would agree with two separate people. The question explicitly says that the two roles belong to Ms Sen alone.\n\nB. Incorrect. Am is used with I. The subject is one person referred to in the third person.\n\nC. Correct. Although singer and dancer are joined by and, both titles describe the same person, Ms Sen. Since the subject refers to a single performer, use singular is.\n\nD. Incorrect. Have is not a complete present-continuous auxiliary before performing. The singular form of be, is, is required.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-e19",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Infer the accessibility purpose of combining written signage with visual symbols in a multilingual public setting",
+    "difficulty": "medium",
+    "text": "Read the passage: 'A community centre is visited by people who speak several different languages. It has kept the written directions to its rooms but added a simple picture alongside each sign. For example, a book symbol identifies the reading room and a cup identifies the refreshment area. Visitors can use either the words or the pictures to find their way.' Why did the centre add pictures without removing the words?",
+    "options": [
+      "To require every visitor to memorise the written directions before entering.",
+      "To replace all written information with symbols only.",
+      "To provide another way for visitors to understand the directions, even if they cannot easily read the written language.",
+      "To prevent visitors from entering the reading and refreshment rooms."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The passage says visitors can use either words or pictures. It does not impose a memorisation requirement.",
+      "The centre explicitly kept the written directions. The pictures were added alongside them, not used as a replacement.",
+      "The centre serves visitors who speak different languages. The icons communicate the purpose of rooms visually, while the written signs remain useful to those who understand them. The combined signs offer two ways to find directions.",
+      "The symbols help people identify and reach these rooms. Their stated purpose is guidance, not restricting access."
+    ],
+    "rationale": "A. Incorrect. The passage says visitors can use either words or pictures. It does not impose a memorisation requirement.\n\nB. Incorrect. The centre explicitly kept the written directions. The pictures were added alongside them, not used as a replacement.\n\nC. Correct. The centre serves visitors who speak different languages. The icons communicate the purpose of rooms visually, while the written signs remain useful to those who understand them. The combined signs offer two ways to find directions.\n\nD. Incorrect. The symbols help people identify and reach these rooms. Their stated purpose is guidance, not restricting access.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-e20",
+    "chapterId": "english-grammar",
+    "topicId": "adverbs",
+    "objective": "Position the adverb of frequency usually after the main verb be in a neutral affirmative statement",
+    "difficulty": "medium",
+    "text": "Choose the most natural standard neutral word order for the meaning that a receptionist is normally present at the desk.",
+    "options": [
+      "The receptionist is usually at the desk.",
+      "The receptionist is at usually the desk.",
+      "The receptionist usually at the desk is.",
+      "The usually receptionist is at the desk."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Adverbs of frequency such as usually generally follow the main verb be in a neutral affirmative statement: is usually. This construction clearly expresses the normal situation.",
+      "Usually cannot be placed between the preposition at and the noun phrase the desk in this sentence.",
+      "This omits the normal position of the finite verb after the subject and uses an unnatural word order for a neutral statement.",
+      "Usually is an adverb expressing frequency. It does not directly modify the noun receptionist in this construction."
+    ],
+    "rationale": "A. Correct. Adverbs of frequency such as usually generally follow the main verb be in a neutral affirmative statement: is usually. This construction clearly expresses the normal situation.\n\nB. Incorrect. Usually cannot be placed between the preposition at and the noun phrase the desk in this sentence.\n\nC. Incorrect. This omits the normal position of the finite verb after the subject and uses an unnatural word order for a neutral statement.\n\nD. Incorrect. Usually is an adverb expressing frequency. It does not directly modify the noun receptionist in this construction.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-e21",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify quixotic as idealistic but unrealistic or impractical in a planned endeavour",
+    "difficulty": "difficult",
+    "text": "Calling the proposal quixotic, the chair explained that its admirable goals ignored the limited time and money actually available. What does quixotic mean here?",
+    "options": [
+      "Carefully planned and easily achievable",
+      "Dishonest and deliberately fraudulent",
+      "Unimportant because it has no purpose",
+      "Noble or idealistic but impractical"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The chair specifically points out that the proposal overlooks practical limits. This is the opposite of a realistic, well-planned proposal.",
+      "Quixotic does not necessarily imply dishonesty. It describes impractical idealism; the stated goals are admirable.",
+      "The proposal has an admirable purpose. Its problem is unrealistic expectations, not the absence of a goal.",
+      "Quixotic commonly describes an idealistic plan lacking practical realism. The goals may be admirable, but the proposal ignores available resources, matching this meaning."
+    ],
+    "rationale": "A. Incorrect. The chair specifically points out that the proposal overlooks practical limits. This is the opposite of a realistic, well-planned proposal.\n\nB. Incorrect. Quixotic does not necessarily imply dishonesty. It describes impractical idealism; the stated goals are admirable.\n\nC. Incorrect. The proposal has an admirable purpose. Its problem is unrealistic expectations, not the absence of a goal.\n\nD. Correct. Quixotic commonly describes an idealistic plan lacking practical realism. The goals may be admirable, but the proposal ignores available resources, matching this meaning.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-e22",
+    "chapterId": "english-grammar",
+    "topicId": "conditionals",
+    "objective": "Interpret formal conditional inversion with should and subject as equivalent to an uncertain future if-clause",
+    "difficulty": "difficult",
+    "text": "Choose the equivalent meaning of 'Should the weather improve, the outdoor match will resume.'",
+    "options": [
+      "The weather ought to improve because the match must resume.",
+      "If the weather improves, the outdoor match will resume.",
+      "The outdoor match resumed although the weather had not improved.",
+      "The outdoor match will resume regardless of whether the weather improves."
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Here should is part of a conditional construction, not a statement of duty or advice. The sentence does not say that weather has an obligation to improve.",
+      "Formal conditional inversion can begin with should followed by the subject and base verb, omitting if. It means if the weather happens to improve. The match's resumption depends on that uncertain future condition.",
+      "This changes the sentence into a completed past event and removes the conditional relationship.",
+      "The original makes resumption dependent on an improvement in the weather. Regardless of whether removes that condition."
+    ],
+    "rationale": "A. Incorrect. Here should is part of a conditional construction, not a statement of duty or advice. The sentence does not say that weather has an obligation to improve.\n\nB. Correct. Formal conditional inversion can begin with should followed by the subject and base verb, omitting if. It means if the weather happens to improve. The match's resumption depends on that uncertain future condition.\n\nC. Incorrect. This changes the sentence into a completed past event and removes the conditional relationship.\n\nD. Incorrect. The original makes resumption dependent on an improvement in the weather. Regardless of whether removes that condition.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-e23",
+    "chapterId": "english-grammar",
+    "topicId": "verb-forms",
+    "objective": "Interpret a perfect active participial clause as a completed action by the same subject before a later action",
+    "difficulty": "difficult",
+    "text": "Choose the sentence that preserves the meaning of 'Having locked the storeroom, the caretaker went home.'",
+    "options": [
+      "The caretaker went home before locking the storeroom.",
+      "The storeroom went home after the caretaker locked it.",
+      "After the caretaker had locked the storeroom, the caretaker went home.",
+      "The caretaker went home while someone else was locking the storeroom."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This reverses the order. Having locked indicates that the locking was complete before the caretaker went home.",
+      "This makes the storeroom the subject of went home. The caretaker performs both actions in the original sentence.",
+      "Having locked is the perfect active participial form. It describes an earlier completed action performed by the same subject, the caretaker. The later action is going home.",
+      "This changes the actor and makes the two actions simultaneous. The original describes the caretaker completing the locking first."
+    ],
+    "rationale": "A. Incorrect. This reverses the order. Having locked indicates that the locking was complete before the caretaker went home.\n\nB. Incorrect. This makes the storeroom the subject of went home. The caretaker performs both actions in the original sentence.\n\nC. Correct. Having locked is the perfect active participial form. It describes an earlier completed action performed by the same subject, the caretaker. The later action is going home.\n\nD. Incorrect. This changes the actor and makes the two actions simultaneous. The original describes the caretaker completing the locking first.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-e24",
+    "chapterId": "english-comprehension",
+    "topicId": "interpretation",
+    "objective": "Infer how an immediate revelation would weaken suspense created by delayed disclosure of an ordinary cause",
+    "difficulty": "difficult",
+    "text": "Read the passage: 'At midnight, Anil heard a sharp tapping sound outside his room. It stopped whenever he opened the door, then began again when he closed it. He slowly approached the window and discovered that a loose branch was striking the glass as the wind blew.' Which revision would most directly remove the suspense created by the writer's order of information, without changing what happened?",
+    "options": [
+      "State at the start that a loose branch was causing the sound, then describe Anil's investigation.",
+      "Add a description of the darkness outside without identifying what caused the tapping.",
+      "Describe the sound as sharp and irregular rather than simply sharp.",
+      "Explain that Anil moved carefully towards the window before he discovered the branch."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The original first introduces an unexplained sound, so readers share Anil's uncertainty. If the cause is stated at the start, readers already know the answer throughout his investigation. The events stay the same, but the mystery and suspense created by delayed disclosure are removed.",
+      "This could heighten the uncertain atmosphere. It preserves the delayed explanation of the noise rather than removing the suspense.",
+      "Adding a detail about the sound does not reveal its source. Readers remain uncertain until the branch is identified.",
+      "This adds to the investigation but still reveals the ordinary cause only later. The original suspense-producing order of information is retained."
+    ],
+    "rationale": "A. Correct. The original first introduces an unexplained sound, so readers share Anil's uncertainty. If the cause is stated at the start, readers already know the answer throughout his investigation. The events stay the same, but the mystery and suspense created by delayed disclosure are removed.\n\nB. Incorrect. This could heighten the uncertain atmosphere. It preserves the delayed explanation of the noise rather than removing the suspense.\n\nC. Incorrect. Adding a detail about the sound does not reveal its source. Readers remain uncertain until the branch is identified.\n\nD. Incorrect. This adds to the investigation but still reveals the ordinary cause only later. The original suspense-producing order of information is retained.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  },
+  {
+    "id": "ssc:chsl-t1-m04-e25",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Use conflate to describe mistakenly treating two distinct ideas as if they were the same",
+    "difficulty": "difficult",
+    "text": "Choose the word that best completes the sentence: 'The report must not ___ the number of applications received with the number of applicants selected; the two figures measure different things.'",
+    "options": [
+      "distinguish",
+      "enumerate",
+      "conflate",
+      "verify"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Distinguish means recognise a difference between things. The report should distinguish the two figures, not avoid doing so.",
+      "Enumerate means list things one by one. The sentence warns against confusing two measures, not against listing them.",
+      "Conflate means combine or confuse distinct things as though they were one. Applications received and applicants selected are different measures, so treating the figures as interchangeable would be a mistake.",
+      "Verify means check that information is correct. Checking both figures would support accurate reporting; the warning is against treating them as the same measure."
+    ],
+    "rationale": "A. Incorrect. Distinguish means recognise a difference between things. The report should distinguish the two figures, not avoid doing so.\n\nB. Incorrect. Enumerate means list things one by one. The sentence warns against confusing two measures, not against listing them.\n\nC. Correct. Conflate means combine or confuse distinct things as though they were one. Applications received and applicants selected are different measures, so treating the figures as interchangeable would be a mistake.\n\nD. Incorrect. Verify means check that information is correct. Checking both figures would support accurate reporting; the warning is against treating them as the same measure.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL Tier-I syllabus-aligned mock practice, not a previous-year question. SSC CHSL 2026 notice §13.10.1 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original author-verified scenario; independent peer review completed."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-04"
+  }
+]

@@ -30,6 +30,13 @@
   const actions=node('div',undefined,(actionsClass+' exam-series-card-actions').trim());
   return {card,actions};
  }
+ // Shared, informational catalog-only status. No rank, percentile, backend,
+ // interaction, account or estimate is provided by this announcement.
+ function rankNotice(){
+  const note=node('aside',undefined,'exam-rank-notice');note.setAttribute('aria-label','All India Rank availability');
+  note.append(node('strong','All India Rank · Coming soon','exam-rank-label'),node('p','National ranks and leaderboards are not available yet.','exam-rank-copy'));
+  return note;
+ }
  function seriesGrid(className=''){return node('div',undefined,(className+' exam-series-grid').trim())}
  function paletteDisclosure(label,className=''){const details=node('details',undefined,(className+' exam-simulator-palette-disclosure').trim());details.open=true;details.append(node('summary',label));return details}
  // Decorate the existing engine-owned nodes; no moving or serializing learner
@@ -64,7 +71,7 @@
     if(config.modeOptions){const modes=node('fieldset',undefined,'exam-instructions-modes');modes.append(node('legend','Test mode'));for(const [key,mode] of Object.entries(config.modeOptions)){const label=node('label'),input=node('input');input.type='radio';input.name='exam-instructions-mode';input.value=key;input.checked=key===chosen;input.addEventListener('change',()=>{chosen=key;render();panel.querySelector('input[name=exam-instructions-mode]:checked')?.focus()});label.append(input,node('span',mode.modeLabel));modes.append(label)}panel.append(modes)}
     const facts=node('dl',undefined,'exam-instructions-facts');
     const fact=(label,value)=>{const cell=node('div');cell.append(node('dt',label),node('dd',value));facts.append(cell)};
-    fact('Questions',String(current.questions));fact('Time limit',current.minutes+' min');fact('Maximum marks',String(current.questions*current.correctMarks));fact('Correct answer','+'+marks(current.correctMarks));fact('Incorrect answer',current.penalty>0?'−'+marks(current.penalty):'0');fact('Unanswered','0');
+    fact('Questions',String(current.questions));fact('Time limit',current.minutes+' min');fact('Maximum marks',current.maximumMarksLabel||String(current.questions*current.correctMarks));fact('Correct answer','+'+marks(current.correctMarks));fact('Incorrect answer',current.penaltyLabel||(current.penalty>0?'−'+marks(current.penalty):'0'));fact('Unanswered','0');
     panel.append(facts);
     if(current.sections)panel.append(node('p',current.sections+' sections × '+current.sectionQuestions+' questions'+(current.flexible?' · one overall timer':' · '+current.sectionMinutes+' minutes per section'),'exam-instructions-format'));
     const rules=node('section',undefined,'exam-instructions-rules');rules.append(node('h3','Timing and navigation'));const list=node('ul');for(const rule of current.rules||[])list.append(node('li',rule));rules.append(list);panel.append(rules);
@@ -181,5 +188,5 @@
  document.addEventListener('fullscreenchange',syncControls);
  document.addEventListener('visibilitychange',()=>{if(document.hidden)stopCamera()});
  window.addEventListener('pagehide',event=>{if(event?.persisted){stopCamera();exitFullscreen()}else endSession()});
- window.SarkariPeExamInstructions=Object.freeze({open,masterRules,chapterRules,guest,beginSession,endSession,focusControls,stopCamera,seriesCard,seriesGrid,paletteDisclosure,decorateSimulator,SSC_CGL_TIER1});
+ window.SarkariPeExamInstructions=Object.freeze({open,masterRules,chapterRules,guest,beginSession,endSession,focusControls,stopCamera,seriesCard,seriesGrid,rankNotice,paletteDisclosure,decorateSimulator,SSC_CGL_TIER1});
 })();

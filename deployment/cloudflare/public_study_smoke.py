@@ -1,5 +1,7 @@
 """Inspect native public study pages in the packaged candidate (no deployment)."""
 from functools import partial
+import gzip
+import io
 import json
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -15,6 +17,27 @@ ORIGIN = "https://sarkaripe.pages.dev"
 class QuietHandler(SimpleHTTPRequestHandler):
     def log_message(self, *args):
         pass
+
+    def send_head(self):
+        # Model compressed delivery separately from the original worst-case
+        # uncompressed fixture. Production Cloudflare negotiates br;
+        # gzip is a reproducible local compression proxy.
+        path = Path(self.translate_path(self.path))
+        if path.is_dir():
+            path = path / "index.html"
+        if (self.headers.get("X-SarkariPe-Lab-Encoding") == "gzip"
+                and "gzip" in self.headers.get("Accept-Encoding", "")
+                and path.is_file()
+                and path.suffix.lower() in (".html", ".css", ".js", ".json", ".svg", ".xml", ".md", ".txt")):
+            body = gzip.compress(path.read_bytes(), compresslevel=6, mtime=0)
+            self.send_response(200)
+            self.send_header("Content-Type", self.guess_type(str(path)))
+            self.send_header("Content-Encoding", "gzip")
+            self.send_header("Vary", "Accept-Encoding")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            return io.BytesIO(body)
+        return super().send_head()
 
 
 def check_page(page, width, route, canonical):
@@ -62,24 +85,36 @@ def check_page(page, width, route, canonical):
 def check_mobile_lab(browser, base):
     # Cold mobile lab observations, not Google field Core Web Vitals or a
     # claim about actual 4G connections. Capture measured values from Chromium.
-    for target, canonical in (
+    routes = (
         ("/nursing/nursing-foundations/", ORIGIN + "/nursing/nursing-foundations/"),
         ("/ssc/", ORIGIN + "/ssc/"),
         ("/index.html?exam=nursing", ORIGIN + "/?exam=nursing"),
         ("/exams.html?exam=all", ORIGIN + "/exams?exam=all"),
+    )
+    # Retain raw baseline and measure compressed delivery separately.
+    for encoding, (target, canonical) in (
+        [("identity", route) for route in routes[2:]]
+        + [("gzip", route) for route in routes]
     ):
-        context = browser.new_context(viewport={"width":360, "height":800}, is_mobile=True, has_touch=True)
+        context = browser.new_context(viewport={"width":360, "height":800}, is_mobile=True, has_touch=True,
+                                      extra_http_headers={"X-SarkariPe-Lab-Encoding":encoding})
         context.route("**/*", lambda route: route.continue_() if route.request.url.startswith(base) else route.abort())
         page = context.new_page()
         errors = []
         page.on("pageerror", lambda error: errors.append(str(error)))
+        console_errors = []
+        page.on("console", lambda message: console_errors.append(
+            {"text":message.text,"url":message.location.get("url","")}) if message.type == "error" else None)
         page.add_init_script("""(() => {
-          window.__lab = {cls:0,lcp:null};
+          window.__lab = {cls:0,lcp:null,element:null};
           new PerformanceObserver(list => {
             for (const e of list.getEntries()) if (!e.hadRecentInput) window.__lab.cls += e.value;
           }).observe({type:'layout-shift',buffered:true});
           new PerformanceObserver(list => {
-            for (const e of list.getEntries()) window.__lab.lcp = e.startTime;
+            for (const e of list.getEntries()) {
+              window.__lab.lcp = e.startTime;
+              window.__lab.element = e.element ? {tag:e.element.tagName,id:e.element.id,classes:e.element.className?.toString().slice(0,150)} : null;
+            }
           }).observe({type:'largest-contentful-paint',buffered:true});
         })()""")
         cdp = context.new_cdp_session(page)
@@ -96,9 +131,21 @@ def check_mobile_lab(browser, base):
         assert page.locator("link[rel=canonical]").get_attribute("href") == canonical, target
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"), target
         page.wait_for_timeout(1000)
-        measured = page.evaluate("""() => ({...window.__lab, load:performance.getEntriesByType('navigation')[0].loadEventEnd})""")
-        print("360px simulated 4G lab", target, json.dumps(measured), flush=True)
-        assert not errors, (target, errors)
+        measured = page.evaluate("""() => {
+          const nav=performance.getEntriesByType('navigation')[0];
+          const entries=[nav,...performance.getEntriesByType('resource')];
+          return {...window.__lab,load:nav.loadEventEnd,encodedBytes:entries.reduce((n,e)=>n+e.encodedBodySize,0),
+            decodedBytes:entries.reduce((n,e)=>n+e.decodedBodySize,0),
+            largestResources:entries.filter(e=>e.encodedBodySize>0).sort((a,b)=>b.encodedBodySize-a.encodedBodySize).slice(0,5).map(e=>({path:new URL(e.name).pathname,bytes:e.encodedBodySize,end:Math.round(e.responseEnd)}))};
+        }""")
+        measured["lcpBand"] = ("good" if measured["lcp"] <= 2500 else
+                               "needs improvement" if measured["lcp"] <= 4000 else "poor") if measured["lcp"] is not None else "unmeasured"
+        # External requests are deliberately aborted by the offline fixture.
+        local_console = [e for e in console_errors if e["url"].startswith(base) or
+                         (not e["url"] and "ERR_FAILED" not in e["text"])]
+        print("360px simulated 4G lab", encoding, target, json.dumps(measured), flush=True)
+        assert measured["lcp"] is not None, (target, measured)
+        assert not errors and not local_console, (target, errors, local_console)
         assert measured["cls"] <= 0.1, (target, measured)
         context.close()
 

@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m07-e01",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify resilient as able to recover after difficulty",
+    "difficulty": "easy",
+    "text": "Despite several setbacks, the resilient team recovered quickly and finished its project. Choose the meaning of resilient.",
+    "options": [
+      "Likely to avoid every difficulty",
+      "Able to recover after difficulty",
+      "Unable to accept advice",
+      "Unwilling to complete a task"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Avoiding difficulties means not encountering them. The team experienced setbacks, so the sentence describes recovery rather than avoidance.",
+      "Resilient describes someone or something that can recover after trouble or stress. The team faced setbacks but recovered and completed the project.",
+      "Refusing advice is not the meaning of resilient. Nothing in the sentence describes how the team responded to advice.",
+      "Unwillingness suggests reluctance to finish. The team actually completed its project, demonstrating recovery and continued effort."
+    ],
+    "rationale": "A. Incorrect. Avoiding difficulties means not encountering them. The team experienced setbacks, so the sentence describes recovery rather than avoidance.\n\nB. Correct. Resilient describes someone or something that can recover after trouble or stress. The team faced setbacks but recovered and completed the project.\n\nC. Incorrect. Refusing advice is not the meaning of resilient. Nothing in the sentence describes how the team responded to advice.\n\nD. Incorrect. Unwillingness suggests reluctance to finish. The team actually completed its project, demonstrating recovery and continued effort.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-e02",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Recognise opaque as the opposite of transparent material",
+    "difficulty": "easy",
+    "text": "Which word is the opposite of transparent when it describes a material through which objects can be seen clearly?",
+    "options": [
+      "Colourless",
+      "Polished",
+      "Fragile",
+      "Opaque"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Colourless means without colour. A colourless material may still be transparent, so it is not the opposite.",
+      "Polished describes a smooth, shiny surface. It does not determine whether light passes through a material.",
+      "Fragile means easily broken. Both transparent and opaque materials can be fragile.",
+      "Opaque means that light does not pass through the material, so objects behind it cannot be seen through it. It is the opposite of transparent in this physical sense."
+    ],
+    "rationale": "A. Incorrect. Colourless means without colour. A colourless material may still be transparent, so it is not the opposite.\n\nB. Incorrect. Polished describes a smooth, shiny surface. It does not determine whether light passes through a material.\n\nC. Incorrect. Fragile means easily broken. Both transparent and opaque materials can be fragile.\n\nD. Correct. Opaque means that light does not pass through the material, so objects behind it cannot be seen through it. It is the opposite of transparent in this physical sense.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-e03",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Recognise standard spelling of maintenance",
+    "difficulty": "easy",
+    "text": "Choose the correctly spelt word meaning the work of keeping equipment in good condition.",
+    "options": [
+      "Maintenance",
+      "Maintainance",
+      "Maintenence",
+      "Maintanance"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Maintenance is the standard spelling: main-ten-ance. It refers to work that keeps something in good working condition.",
+      "Maintainance incorrectly retains the vowel pattern of maintain before the noun ending. The standard noun is maintenance, not maintainance.",
+      "Maintenence incorrectly uses -ence in the ending. The accepted spelling ends in -ance.",
+      "Maintanance changes the middle syllable from -ten- to -tan-. The correct spelling is maintenance."
+    ],
+    "rationale": "A. Correct. Maintenance is the standard spelling: main-ten-ance. It refers to work that keeps something in good working condition.\n\nB. Incorrect. Maintainance incorrectly retains the vowel pattern of maintain before the noun ending. The standard noun is maintenance, not maintainance.\n\nC. Incorrect. Maintenence incorrectly uses -ence in the ending. The accepted spelling ends in -ance.\n\nD. Incorrect. Maintanance changes the middle syllable from -ten- to -tan-. The correct spelling is maintenance.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-e04",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Interpret cost an arm and a leg as being very expensive",
+    "difficulty": "easy",
+    "text": "Ravi was surprised that repairing his old watch would cost an arm and a leg. What does the expression mean?",
+    "options": [
+      "Require an unusual physical effort",
+      "Take a very long time to complete",
+      "Be extremely expensive",
+      "Cause an injury during the repair"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The expression is figurative and refers to high expense, not how physically difficult the repair is.",
+      "A repair may take time, but the idiom specifically describes cost. No literal duration is given.",
+      "Cost an arm and a leg means to cost a great deal of money. Ravi was surprised by the high repair expense.",
+      "The expression does not mean that anyone will lose a limb or be injured. It exaggerates the amount of money required."
+    ],
+    "rationale": "A. Incorrect. The expression is figurative and refers to high expense, not how physically difficult the repair is.\n\nB. Incorrect. A repair may take time, but the idiom specifically describes cost. No literal duration is given.\n\nC. Correct. Cost an arm and a leg means to cost a great deal of money. Ravi was surprised by the high repair expense.\n\nD. Incorrect. The expression does not mean that anyone will lose a limb or be injured. It exaggerates the amount of money required.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-e05",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Identify lexicographer as a person who compiles dictionaries",
+    "difficulty": "easy",
+    "text": "Choose the word for a person who writes or compiles dictionaries.",
+    "options": [
+      "Calligrapher",
+      "Lexicographer",
+      "Cartographer",
+      "Biographer"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "A calligrapher produces decorative or careful handwriting. This work concerns the visual form of writing, not dictionary compilation.",
+      "A lexicographer collects, studies and defines words for dictionaries. That is the occupation described.",
+      "A cartographer makes maps. Although cartographers compile information, they do not specialise in writing dictionaries.",
+      "A biographer writes accounts of people's lives. A biography is different from a dictionary of words and meanings."
+    ],
+    "rationale": "A. Incorrect. A calligrapher produces decorative or careful handwriting. This work concerns the visual form of writing, not dictionary compilation.\n\nB. Correct. A lexicographer collects, studies and defines words for dictionaries. That is the occupation described.\n\nC. Incorrect. A cartographer makes maps. Although cartographers compile information, they do not specialise in writing dictionaries.\n\nD. Incorrect. A biographer writes accounts of people's lives. A biography is different from a dictionary of words and meanings.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-e06",
+    "chapterId": "english-vocabulary",
+    "topicId": "phrasal-verbs",
+    "objective": "Interpret run into as encountering someone unexpectedly",
+    "difficulty": "easy",
+    "text": "While buying vegetables, I ran into my former neighbour whom I had not seen for years. What does ran into mean here?",
+    "options": [
+      "Ran a race against",
+      "Met unexpectedly",
+      "Argued angrily with",
+      "Followed deliberately"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Nothing in the sentence describes a competition or running race; the speaker was shopping.",
+      "Run into someone means meet them by chance, without planning the meeting. This fits the unexpected encounter at the market.",
+      "The phrasal verb does not mean to argue. The sentence gives no evidence of disagreement.",
+      "Following someone deliberately is intentional. Running into the neighbour describes a chance meeting."
+    ],
+    "rationale": "A. Incorrect. Nothing in the sentence describes a competition or running race; the speaker was shopping.\n\nB. Correct. Run into someone means meet them by chance, without planning the meeting. This fits the unexpected encounter at the market.\n\nC. Incorrect. The phrasal verb does not mean to argue. The sentence gives no evidence of disagreement.\n\nD. Incorrect. Following someone deliberately is intentional. Running into the neighbour describes a chance meeting.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-e07",
+    "chapterId": "english-grammar",
+    "topicId": "pronouns",
+    "objective": "Distinguish emphatic myself from reflexive myself receiving an action",
+    "difficulty": "easy",
+    "text": "In the sentence 'I myself checked every receipt', what is the function of myself?",
+    "options": [
+      "It is the object receiving the action checked.",
+      "It replaces the plural pronoun we.",
+      "It indicates that the speaker checked their own body.",
+      "It emphasises that the speaker personally did the checking."
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Every receipt is the object of checked. Myself is not receiving the action in this sentence.",
+      "Myself refers to the singular subject I, not to a group of people represented by we.",
+      "Reflexive myself can receive an action in sentences such as 'I hurt myself,' but here the receipts receive the action.",
+      "Myself is used emphatically after I to stress that the speaker personally checked the receipts rather than delegating the work."
+    ],
+    "rationale": "A. Incorrect. Every receipt is the object of checked. Myself is not receiving the action in this sentence.\n\nB. Incorrect. Myself refers to the singular subject I, not to a group of people represented by we.\n\nC. Incorrect. Reflexive myself can receive an action in sentences such as 'I hurt myself,' but here the receipts receive the action.\n\nD. Correct. Myself is used emphatically after I to stress that the speaker personally checked the receipts rather than delegating the work.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-e08",
+    "chapterId": "english-grammar",
+    "topicId": "noun-plurals",
+    "objective": "Recognise the irregular plural crises of crisis",
+    "difficulty": "easy",
+    "text": "Complete the sentence with the correct plural of crisis: 'The relief centre prepared for several possible ___ this year.'",
+    "options": [
+      "Crises",
+      "Crisises",
+      "Crisis",
+      "Crisies"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Crises is the accepted plural of crisis; the ending -is changes to -es. Several requires a plural noun here.",
+      "Crisises wrongly adds a regular -es ending to the full singular word. The standard plural is irregular.",
+      "Crisis is singular. It cannot follow several when referring to more than one possible emergency.",
+      "Crisies is not the recognised spelling. The correct plural is crises, with the ending -ses."
+    ],
+    "rationale": "A. Correct. Crises is the accepted plural of crisis; the ending -is changes to -es. Several requires a plural noun here.\n\nB. Incorrect. Crisises wrongly adds a regular -es ending to the full singular word. The standard plural is irregular.\n\nC. Incorrect. Crisis is singular. It cannot follow several when referring to more than one possible emergency.\n\nD. Incorrect. Crisies is not the recognised spelling. The correct plural is crises, with the ending -ses.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-e09",
+    "chapterId": "english-grammar",
+    "topicId": "prepositions",
+    "objective": "Choose of after accused when introducing an alleged act",
+    "difficulty": "easy",
+    "text": "Choose the missing preposition: 'The contractor was accused ___ using poor-quality material.'",
+    "options": [
+      "For",
+      "With",
+      "Of",
+      "At"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Accused for is not the usual standard construction when specifying an alleged offence. One may apologise for an action, but accused takes of in this construction.",
+      "With commonly follows charged in 'charged with an offence'. Accused is followed by of when naming the alleged act.",
+      "Accused of is the conventional construction. Of introduces the act that the contractor was alleged to have committed.",
+      "At normally indicates a place, target or point in time. It is not the preposition required by accused in this sentence."
+    ],
+    "rationale": "A. Incorrect. Accused for is not the usual standard construction when specifying an alleged offence. One may apologise for an action, but accused takes of in this construction.\n\nB. Incorrect. With commonly follows charged in 'charged with an offence'. Accused is followed by of when naming the alleged act.\n\nC. Correct. Accused of is the conventional construction. Of introduces the act that the contractor was alleged to have committed.\n\nD. Incorrect. At normally indicates a place, target or point in time. It is not the preposition required by accused in this sentence.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-e10",
+    "chapterId": "english-grammar",
+    "topicId": "question-tags",
+    "objective": "Choose positive do-support tag after negative simple-present statement",
+    "difficulty": "easy",
+    "text": "Choose the correct question tag: 'She does not own a bicycle, ___?'",
+    "options": [
+      "Doesn't she",
+      "Is she",
+      "Do she",
+      "Does she"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The main clause is already negative. A conventional confirmation-seeking tag after a negative statement is affirmative, not negative.",
+      "The main clause uses does with the lexical verb own, not the verb is. The tag must use the corresponding auxiliary does.",
+      "Do does not agree with the third-person singular subject she in this simple-present construction.",
+      "Does she is the affirmative question tag matching the negative main clause does not own and the third-person singular subject she."
+    ],
+    "rationale": "A. Incorrect. The main clause is already negative. A conventional confirmation-seeking tag after a negative statement is affirmative, not negative.\n\nB. Incorrect. The main clause uses does with the lexical verb own, not the verb is. The tag must use the corresponding auxiliary does.\n\nC. Incorrect. Do does not agree with the third-person singular subject she in this simple-present construction.\n\nD. Correct. Does she is the affirmative question tag matching the negative main clause does not own and the third-person singular subject she.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-e11",
+    "chapterId": "english-grammar",
+    "topicId": "voice",
+    "objective": "Convert a ditransitive active sentence to passive with recipient as grammatical subject",
+    "difficulty": "medium",
+    "text": "Change 'The librarian lent Meera a map' into the passive voice, making Meera the grammatical subject.",
+    "options": [
+      "Meera was lent a map by the librarian.",
+      "A map was lent to Meera by the librarian.",
+      "Meera had lent a map to the librarian.",
+      "Meera is lent a map by the librarian."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The recipient Meera becomes the subject. Was lent uses the past simple passive, preserves the map as the thing lent, and identifies the original agent in the by-phrase.",
+      "This is a valid passive construction, but its subject is a map, not Meera. It does not meet the instruction about the recipient becoming subject.",
+      "This changes Meera into the person doing the lending and changes the tense to the past perfect. The original meaning is not preserved.",
+      "This is a present simple passive. The original action lent occurred in the past, so was lent is required to retain the tense."
+    ],
+    "rationale": "A. Correct. The recipient Meera becomes the subject. Was lent uses the past simple passive, preserves the map as the thing lent, and identifies the original agent in the by-phrase.\n\nB. Incorrect. This is a valid passive construction, but its subject is a map, not Meera. It does not meet the instruction about the recipient becoming subject.\n\nC. Incorrect. This changes Meera into the person doing the lending and changes the tense to the past perfect. The original meaning is not preserved.\n\nD. Incorrect. This is a present simple passive. The original action lent occurred in the past, so was lent is required to retain the tense.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-e12",
+    "chapterId": "english-grammar",
+    "topicId": "reported-speech",
+    "objective": "Report an exclamatory how-clause with past backshift and preserved emotional force",
+    "difficulty": "medium",
+    "text": "Choose the best reported-speech version of 'How cold the room is!' she exclaimed.",
+    "options": [
+      "She asked how cold was the room.",
+      "She exclaimed how cold is the room.",
+      "She exclaimed that the room was very cold.",
+      "She exclaimed that the room will be cold."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Asked changes the exclamation into a question. The original speaker expressed a strong reaction, not a request for information.",
+      "The direct-speech word order and present tense is have wrongly been retained. Reported speech normally uses statement word order and backshift after a past reporting verb.",
+      "Exclaimed preserves the strong emotional reaction. The that-clause has ordinary statement order and the present is becomes past was, while very conveys the force of how cold.",
+      "Will be introduces a future prediction. The original exclamation concerned how cold the room was at the time of speaking."
+    ],
+    "rationale": "A. Incorrect. Asked changes the exclamation into a question. The original speaker expressed a strong reaction, not a request for information.\n\nB. Incorrect. The direct-speech word order and present tense is have wrongly been retained. Reported speech normally uses statement word order and backshift after a past reporting verb.\n\nC. Correct. Exclaimed preserves the strong emotional reaction. The that-clause has ordinary statement order and the present is becomes past was, while very conveys the force of how cold.\n\nD. Incorrect. Will be introduces a future prediction. The original exclamation concerned how cold the room was at the time of speaking.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-e13",
+    "chapterId": "english-grammar",
+    "topicId": "subject-verb-agreement",
+    "objective": "Use singular agreement with the number of plus plural noun",
+    "difficulty": "medium",
+    "text": "Choose the correct verb: 'The number of empty seats ___ fallen since the morning.'",
+    "options": [
+      "Have",
+      "Has",
+      "Are",
+      "Were"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Have agrees with a plural subject. Here the head noun is the singular number, so the plural noun seats inside the of-phrase does not determine the verb.",
+      "The subject is the number of empty seats, meaning one total. The singular auxiliary has correctly forms the present perfect has fallen.",
+      "Are is a plural present form of be and does not form the required active present perfect with fallen.",
+      "Were is a plural past form of be. It neither agrees with the singular head noun nor forms the present perfect needed here."
+    ],
+    "rationale": "A. Incorrect. Have agrees with a plural subject. Here the head noun is the singular number, so the plural noun seats inside the of-phrase does not determine the verb.\n\nB. Correct. The subject is the number of empty seats, meaning one total. The singular auxiliary has correctly forms the present perfect has fallen.\n\nC. Incorrect. Are is a plural present form of be and does not form the required active present perfect with fallen.\n\nD. Incorrect. Were is a plural past form of be. It neither agrees with the singular head noun nor forms the present perfect needed here.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-e14",
+    "chapterId": "english-grammar",
+    "topicId": "verb-patterns",
+    "objective": "Distinguish remember to do a future task from remember doing a past action",
+    "difficulty": "medium",
+    "text": "Complete the reminder about a task that must still be done: 'Remember ___ the tap before you leave the workshop.'",
+    "options": [
+      "Turning off",
+      "Turn off",
+      "To turning off",
+      "To turn off"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Remember turning off means recall the experience of having turned the tap off earlier. The instruction is about doing the action before leaving, not recalling a completed event.",
+      "After remember, a bare infinitive turn off without to is not the standard construction in this reminder.",
+      "The infinitive marker to must be followed by the base verb turn, not the -ing form turning, in remember to do something.",
+      "Remember to turn off means do not forget to perform a task. It correctly refers to an action that still needs to be completed before departure."
+    ],
+    "rationale": "A. Incorrect. Remember turning off means recall the experience of having turned the tap off earlier. The instruction is about doing the action before leaving, not recalling a completed event.\n\nB. Incorrect. After remember, a bare infinitive turn off without to is not the standard construction in this reminder.\n\nC. Incorrect. The infinitive marker to must be followed by the base verb turn, not the -ing form turning, in remember to do something.\n\nD. Correct. Remember to turn off means do not forget to perform a task. It correctly refers to an action that still needs to be completed before departure.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-e15",
+    "chapterId": "english-grammar",
+    "topicId": "tenses",
+    "objective": "Recognise past perfect for an action completed before a stated past event",
+    "difficulty": "medium",
+    "text": "Choose the past perfect form to show that the caretaker completed the sweeping before Nila reached the hall: 'When Nila reached the hall, the caretaker ___ it.'",
+    "options": [
+      "Sweeps",
+      "Was sweeping",
+      "Had swept",
+      "Will sweep"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Sweeps is simple present, used for a current habit or general situation. It does not place the sweeping before Nila's past arrival.",
+      "Was sweeping is past continuous. It suggests the caretaker was still sweeping around the time of arrival, rather than having completed the task before it.",
+      "Had swept is past perfect: had plus the past participle swept. It places the completed sweeping before the second past event, Nila's arrival.",
+      "Will sweep refers to a future event. It cannot express an action completed before the past arrival."
+    ],
+    "rationale": "A. Incorrect. Sweeps is simple present, used for a current habit or general situation. It does not place the sweeping before Nila's past arrival.\n\nB. Incorrect. Was sweeping is past continuous. It suggests the caretaker was still sweeping around the time of arrival, rather than having completed the task before it.\n\nC. Correct. Had swept is past perfect: had plus the past participle swept. It places the completed sweeping before the second past event, Nila's arrival.\n\nD. Incorrect. Will sweep refers to a future event. It cannot express an action completed before the past arrival.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-e16",
+    "chapterId": "english-grammar",
+    "topicId": "conditionals",
+    "objective": "Interpret were to in a conditional clause as a hypothetical future possibility",
+    "difficulty": "medium",
+    "text": "Read: 'If the bridge were to close tomorrow, the buses would use the eastern road.' What does the sentence express?",
+    "options": [
+      "A hypothetical future closure and its likely consequence",
+      "A confirmed announcement that the bridge is closed today",
+      "A completed diversion that took place yesterday",
+      "An instruction forbidding buses from using the eastern road"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Were to close presents a possible future event as hypothetical rather than certain. Would use states what would happen in that situation.",
+      "The sentence is conditional and refers to tomorrow. It does not claim that the bridge is already closed.",
+      "The time tomorrow and the conditional construction do not describe a diversion that has already happened.",
+      "The sentence says buses would use the eastern road if the bridge closed. It does not prohibit using it."
+    ],
+    "rationale": "A. Correct. Were to close presents a possible future event as hypothetical rather than certain. Would use states what would happen in that situation.\n\nB. Incorrect. The sentence is conditional and refers to tomorrow. It does not claim that the bridge is already closed.\n\nC. Incorrect. The time tomorrow and the conditional construction do not describe a diversion that has already happened.\n\nD. Incorrect. The sentence says buses would use the eastern road if the bridge closed. It does not prohibit using it.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-e17",
+    "chapterId": "english-vocabulary",
+    "topicId": "confusable-words",
+    "objective": "Distinguish allusion as an indirect reference from illusion as a mistaken perception",
+    "difficulty": "medium",
+    "text": "Choose the correct word: 'The poet made an indirect reference to an old folktale; the ___ was understood only by readers who knew the story.'",
+    "options": [
+      "Illusion",
+      "Allusion",
+      "Elusion",
+      "Collision"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "An illusion is a false or misleading perception, such as something that appears real but is not. The poet is making a reference, not creating a false perception.",
+      "An allusion is an indirect reference to a person, story, event or other work. A reader who knows the folktale can recognise the reference in the poem.",
+      "Elusion refers to escaping or evading something. It does not mean an indirect reference in a piece of writing.",
+      "A collision is a clash or impact between things. The sentence concerns a literary reference, not an impact or conflict."
+    ],
+    "rationale": "A. Incorrect. An illusion is a false or misleading perception, such as something that appears real but is not. The poet is making a reference, not creating a false perception.\n\nB. Correct. An allusion is an indirect reference to a person, story, event or other work. A reader who knows the folktale can recognise the reference in the poem.\n\nC. Incorrect. Elusion refers to escaping or evading something. It does not mean an indirect reference in a piece of writing.\n\nD. Incorrect. A collision is a clash or impact between things. The sentence concerns a literary reference, not an impact or conflict.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-e18",
+    "chapterId": "english-grammar",
+    "topicId": "comparatives",
+    "objective": "Complete a correlative comparative with the more and the sooner",
+    "difficulty": "medium",
+    "text": "Choose the expression that completes the conventional paired comparative: 'The more frequently we check the readings, ___ we can catch a fault.'",
+    "options": [
+      "Soonest",
+      "As soon",
+      "Sooner than",
+      "The sooner"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Soonest is a superlative and lacks the second the required by this paired comparative construction.",
+      "As soon normally introduces a time relationship, often as part of as soon as. It is not the comparative pattern expressing two connected changes.",
+      "Sooner than introduces a comparison with another time or event; this sentence needs a second comparative clause linked to the more.",
+      "The sooner completes the pattern the more ... the sooner. It shows that increasing the frequency of checks can increase how early a fault is detected."
+    ],
+    "rationale": "A. Incorrect. Soonest is a superlative and lacks the second the required by this paired comparative construction.\n\nB. Incorrect. As soon normally introduces a time relationship, often as part of as soon as. It is not the comparative pattern expressing two connected changes.\n\nC. Incorrect. Sooner than introduces a comparison with another time or event; this sentence needs a second comparative clause linked to the more.\n\nD. Correct. The sooner completes the pattern the more ... the sooner. It shows that increasing the frequency of checks can increase how early a fault is detected.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-e19",
+    "chapterId": "english-comprehension",
+    "topicId": "sentence-order",
+    "objective": "Use those labels, the photographs and that procedure to arrange a maintenance narrative with clear antecedents",
+    "difficulty": "medium",
+    "text": "Arrange the four sentences to form a coherent short passage. P. The mechanic labelled the three loose parts. Q. She photographed those labels next to their original positions before removing the parts. R. During reassembly, the photographs showed where each part belonged. S. That procedure reduced the risk of mixing up similar pieces.",
+    "options": [
+      "P Q R S",
+      "Q P S R",
+      "P S Q R",
+      "R P Q S"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "P establishes the labels; Q refers to those labels and creates the photographs; R uses those photographs during reassembly; S sums up the benefit of the procedure. Every reference has an antecedent.",
+      "Q begins with those labels before P has introduced any labels. Placing S before R also announces the benefit before the reassembly step has been explained.",
+      "Although P correctly introduces the labels, S refers to that procedure before Q and R describe it. The summary belongs after those details.",
+      "R starts with photographs that have not yet been introduced and describes reassembly before the earlier labelling and photographing steps. The sequence is therefore incoherent."
+    ],
+    "rationale": "A. Correct. P establishes the labels; Q refers to those labels and creates the photographs; R uses those photographs during reassembly; S sums up the benefit of the procedure. Every reference has an antecedent.\n\nB. Incorrect. Q begins with those labels before P has introduced any labels. Placing S before R also announces the benefit before the reassembly step has been explained.\n\nC. Incorrect. Although P correctly introduces the labels, S refers to that procedure before Q and R describe it. The summary belongs after those details.\n\nD. Incorrect. R starts with photographs that have not yet been introduced and describes reassembly before the earlier labelling and photographing steps. The sequence is therefore incoherent.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-e20",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Infer why an unusually high completion time makes the reported average unrepresentative of most tasks",
+    "difficulty": "medium",
+    "text": "Read the passage: 'During a workshop trial, five workers finished the same task in 8, 8, 9, 9 and 36 minutes. The report gave an average of 14 minutes. A supervisor noted that the longest task was delayed by a stalled machine, while the other four tasks took less than 10 minutes.' Why did the supervisor mention the stalled machine?",
+    "options": [
+      "To claim all five recorded times were inaccurate",
+      "To suggest that the average was calculated incorrectly",
+      "To explain why the average may overstate the time most tasks took",
+      "To prove that every machine in the workshop was faulty"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The supervisor accepts the recorded times and explains one of them. The passage does not claim that all observations were inaccurate.",
+      "The five times total 70 minutes, and 70 divided by 5 is 14. The average was calculated correctly; the warning concerns how representative it is.",
+      "Four out of five tasks took less than 10 minutes, while the unusually long stalled-machine task raised the average to 14. The supervisor is explaining why the reported average can be higher than the time most workers actually needed.",
+      "Only one stalled machine is mentioned. Nothing indicates that every machine was defective."
+    ],
+    "rationale": "A. Incorrect. The supervisor accepts the recorded times and explains one of them. The passage does not claim that all observations were inaccurate.\n\nB. Incorrect. The five times total 70 minutes, and 70 divided by 5 is 14. The average was calculated correctly; the warning concerns how representative it is.\n\nC. Correct. Four out of five tasks took less than 10 minutes, while the unusually long stalled-machine task raised the average to 14. The supervisor is explaining why the reported average can be higher than the time most workers actually needed.\n\nD. Incorrect. Only one stalled machine is mentioned. Nothing indicates that every machine was defective.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-e21",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify impecunious as having little or no money",
+    "difficulty": "difficult",
+    "text": "The impecunious musician could not afford a new instrument, even though she practised diligently. What does impecunious mean?",
+    "options": [
+      "Lacking musical skill",
+      "Treating other people disrespectfully",
+      "Being unwilling to practise",
+      "Having little or no money"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "The inability to buy an instrument does not show that she lacks skill. Impecunious describes financial means, not talent.",
+      "Disrespectful describes the way someone treats others. The sentence provides no evidence of such behaviour.",
+      "The musician practised diligently, so the sentence directly contradicts an unwillingness to practise. Impecunious concerns money, not work habits.",
+      "Impecunious means having little or no money. Her inability to afford a new instrument gives the contextual clue."
+    ],
+    "rationale": "A. Incorrect. The inability to buy an instrument does not show that she lacks skill. Impecunious describes financial means, not talent.\n\nB. Incorrect. Disrespectful describes the way someone treats others. The sentence provides no evidence of such behaviour.\n\nC. Incorrect. The musician practised diligently, so the sentence directly contradicts an unwillingness to practise. Impecunious concerns money, not work habits.\n\nD. Correct. Impecunious means having little or no money. Her inability to afford a new instrument gives the contextual clue.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-e22",
+    "chapterId": "english-grammar",
+    "topicId": "tenses",
+    "objective": "Use if only plus past perfect to express regret about an unreal past action",
+    "difficulty": "difficult",
+    "text": "The disk has already failed, and I regret not making a backup earlier. Choose the correct completion: 'If only I ___ a backup before the disk failed!'",
+    "options": [
+      "Have made",
+      "Had made",
+      "Will make",
+      "Am making"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Have made is the present perfect. It describes a past action connected to the present, but does not express the unreal past action required by this regret construction.",
+      "Had made is past perfect. If only plus past perfect expresses regret about a past event that did not occur. The speaker wishes a backup had been made before the failure.",
+      "Will make concerns the future. Making a backup later cannot change the fact that no backup existed before the disk failed.",
+      "Am making is present continuous. It describes an ongoing action now, not the missed past action the speaker regrets."
+    ],
+    "rationale": "A. Incorrect. Have made is the present perfect. It describes a past action connected to the present, but does not express the unreal past action required by this regret construction.\n\nB. Correct. Had made is past perfect. If only plus past perfect expresses regret about a past event that did not occur. The speaker wishes a backup had been made before the failure.\n\nC. Incorrect. Will make concerns the future. Making a backup later cannot change the fact that no backup existed before the disk failed.\n\nD. Incorrect. Am making is present continuous. It describes an ongoing action now, not the missed past action the speaker regrets.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-e23",
+    "chapterId": "english-grammar",
+    "topicId": "comparatives",
+    "objective": "Distinguish comparison of two objects of one person's admiration from comparison of two people performing that action",
+    "difficulty": "difficult",
+    "text": "Which sentence most precisely preserves this meaning: 'Asha admires Neeraj more than she admires Kavita'?",
+    "options": [
+      "Asha admires Neeraj more than Kavita does.",
+      "Asha admires Kavita more than she does Neeraj.",
+      "Asha admires Neeraj more than she does Kavita.",
+      "Kavita admires Neeraj more than Asha does."
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Kavita does substitutes for Kavita admires Neeraj. This compares how much Asha and Kavita admire the same person, rather than comparing Asha's admiration for two people.",
+      "This reverses the original relationship by stating that Asha admires Kavita more than Neeraj.",
+      "She does Kavita is an elliptical form of she admires Kavita in this comparative clause. The explicit subject she preserves Asha as the person doing both acts of admiring, so the two objects of her admiration are compared in the same order.",
+      "This makes Kavita and Asha the two people whose admiration for Neeraj is compared. It changes the original comparison and the identity of the person with greater admiration."
+    ],
+    "rationale": "A. Incorrect. Kavita does substitutes for Kavita admires Neeraj. This compares how much Asha and Kavita admire the same person, rather than comparing Asha's admiration for two people.\n\nB. Incorrect. This reverses the original relationship by stating that Asha admires Kavita more than Neeraj.\n\nC. Correct. She does Kavita is an elliptical form of she admires Kavita in this comparative clause. The explicit subject she preserves Asha as the person doing both acts of admiring, so the two objects of her admiration are compared in the same order.\n\nD. Incorrect. This makes Kavita and Asha the two people whose admiration for Neeraj is compared. It changes the original comparison and the identity of the person with greater admiration.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-e24",
+    "chapterId": "english-comprehension",
+    "topicId": "interpretation",
+    "objective": "Distinguish an easy-to-count reporting indicator from the underlying programme goal",
+    "difficulty": "difficult",
+    "text": "Read the passage: 'A library counted stamped reading slips to estimate how much its new programme was expanding access to books. When volunteers started recording slips more carefully, the stamp count rose. Yet the number of people borrowing books stayed the same. The coordinator said, “The stamp is a signal, not the destination.”' What does the coordinator imply?",
+    "options": [
+      "A higher count of recorded slips alone does not demonstrate improved access to books.",
+      "The library must stop collecting all information because data can never be useful.",
+      "Every borrower should be required to submit exactly one slip before reading.",
+      "The volunteers deliberately falsified their records to deceive the coordinator."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The underlying goal is expanding access to books. More careful recording can raise the measured indicator without changing the number of borrowers. The coordinator distinguishes the measurement from the goal.",
+      "Calling the stamp a signal acknowledges that it can still provide information. The coordinator cautions against treating it as the final objective, not against gathering any data.",
+      "The coordinator discusses evaluation of the programme, not a new rule requiring individuals to submit a fixed number of slips.",
+      "The passage states that volunteers recorded slips more carefully, not that they invented false ones. The limitation concerns what the count measures, not deliberate dishonesty."
+    ],
+    "rationale": "A. Correct. The underlying goal is expanding access to books. More careful recording can raise the measured indicator without changing the number of borrowers. The coordinator distinguishes the measurement from the goal.\n\nB. Incorrect. Calling the stamp a signal acknowledges that it can still provide information. The coordinator cautions against treating it as the final objective, not against gathering any data.\n\nC. Incorrect. The coordinator discusses evaluation of the programme, not a new rule requiring individuals to submit a fixed number of slips.\n\nD. Incorrect. The passage states that volunteers recorded slips more carefully, not that they invented false ones. The limitation concerns what the count measures, not deliberate dishonesty.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-e25",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Use juxtapose to describe placing two items side by side for comparison",
+    "difficulty": "difficult",
+    "text": "Complete the passage with the best word: 'To show how the same lane had changed, the curator decided to ___ a drawing made before the road was widened with a recent photograph, placing them side by side.'",
+    "options": [
+      "Eradicate",
+      "Juxtapose",
+      "Transpose",
+      "Imitate"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Eradicate means remove completely or destroy. The curator intends to display both items, not remove either of them.",
+      "Juxtapose means place two or more things side by side, often so viewers can compare or contrast them. Displaying the old drawing beside the recent photograph shows the changes.",
+      "Transpose means swap the position or order of things, or transfer something to another form. The passage describes displaying two different items beside each other, not exchanging their positions.",
+      "Imitate means copy or reproduce the behaviour or appearance of something. The curator wants to compare two existing images rather than create a copy."
+    ],
+    "rationale": "A. Incorrect. Eradicate means remove completely or destroy. The curator intends to display both items, not remove either of them.\n\nB. Correct. Juxtapose means place two or more things side by side, often so viewers can compare or contrast them. Displaying the old drawing beside the recent photograph shows the changes.\n\nC. Incorrect. Transpose means swap the position or order of things, or transfer something to another form. The passage describes displaying two different items beside each other, not exchanging their positions.\n\nD. Incorrect. Imitate means copy or reproduce the behaviour or appearance of something. The curator wants to compare two existing images rather than create a copy.",
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.4 p31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=31. Original stems, passages, options and explanations; independent content review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  }
+]

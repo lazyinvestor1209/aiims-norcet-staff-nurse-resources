@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m07-g01",
+    "chapterId": "ga-polity",
+    "topicId": "fundamental-rights",
+    "objective": "Identify Article29(1) protection of a distinct cultural identity",
+    "difficulty": "easy",
+    "text": "Which constitutional provision protects a group of Indian citizens who want to conserve their own distinct script or cultural tradition?",
+    "options": [
+      "Article 19(1)(g)",
+      "Article 29(1)",
+      "Article 40",
+      "Article 51A(k)"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Article 19(1)(g) concerns a citizen's freedom to practise a profession or carry on an occupation, trade or business. It is not the specific protection for a group's culture.\n\nB. Correct. Article 29(1) gives a section of citizens the right to preserve its distinct language, script or culture. The protection is not restricted to a particular religion.\n\nC. Incorrect. Article 40 is a Directive Principle about organising village panchayats. It does not provide the cultural right described in the question.\n\nD. Incorrect. Article 51A(k) places an education-related duty on parents or guardians. It does not establish the right to maintain a distinct script.",
+    "optionRationales": [
+      "Article 19(1)(g) concerns a citizen's freedom to practise a profession or carry on an occupation, trade or business. It is not the specific protection for a group's culture.",
+      "Article 29(1) gives a section of citizens the right to preserve its distinct language, script or culture. The protection is not restricted to a particular religion.",
+      "Article 40 is a Directive Principle about organising village panchayats. It does not provide the cultural right described in the question.",
+      "Article 51A(k) places an education-related duty on parents or guardians. It does not establish the right to maintain a distinct script."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department, Constitution of India as on 10 September 2026, Articles 19(1)(g), 29(1), 40 and 51A(k): https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=46. Author source and solution check complete; independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-g02",
+    "chapterId": "ga-history",
+    "topicId": "ancient-education",
+    "objective": "Locate archaeological remains of Nalanda Mahavihara in Bihar",
+    "difficulty": "easy",
+    "text": "A school is planning a visit to the excavated Buddhist learning centre of Nalanda Mahavihara. Which state should the school travel to?",
+    "options": [
+      "Odisha",
+      "Uttar Pradesh",
+      "Madhya Pradesh",
+      "Bihar"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Odisha contains important Buddhist archaeological sites, but the ruins of Nalanda are not in that state.\n\nB. Incorrect. Uttar Pradesh has major ancient Buddhist sites, including Sarnath. Nalanda Mahavihara is farther east in Bihar.\n\nC. Incorrect. Madhya Pradesh is home to important ancient Buddhist monuments, including Sanchi. Nalanda is in Bihar.\n\nD. Correct. Nalanda Mahavihara is an archaeological site in Bihar. Its surviving structures include monasteries and temples associated with an ancient centre of scholarship.",
+    "optionRationales": [
+      "Odisha contains important Buddhist archaeological sites, but the ruins of Nalanda are not in that state.",
+      "Uttar Pradesh has major ancient Buddhist sites, including Sarnath. Nalanda Mahavihara is farther east in Bihar.",
+      "Madhya Pradesh is home to important ancient Buddhist monuments, including Sanchi. Nalanda is in Bihar.",
+      "Nalanda Mahavihara is an archaeological site in Bihar. Its surviving structures include monasteries and temples associated with an ancient centre of scholarship."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. UNESCO World Heritage Centre, Archaeological Site of Nalanda Mahavihara at Nalanda, Bihar: https://whc.unesco.org/en/list/1502/. Author source and solution check complete; independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-g03",
+    "chapterId": "ga-science",
+    "topicId": "physics-optics",
+    "objective": "Identify a diverging spectacle lens to correct simple myopia",
+    "difficulty": "easy",
+    "text": "In simple myopia, distant objects look blurred because their light focuses in front of the retina. Which type of spectacle lens is normally used to correct this optical defect?",
+    "options": [
+      "Concave lens",
+      "Convex lens",
+      "Plane glass of zero optical power",
+      "Two plane mirrors"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. A concave lens spreads incoming light rays slightly before they reach the eye. With the appropriate negative lens power, the eye can focus distant rays on the retina.\n\nB. Incorrect. A convex lens brings parallel rays together. In simple myopia the rays are already brought together too soon, so adding positive power is not the standard correction.\n\nC. Incorrect. Ordinary plane glass with zero optical power does not provide the required divergence of the rays and therefore cannot correct simple myopia.\n\nD. Incorrect. Plane mirrors redirect light by reflection. They do not supply the diverging optical power needed in ordinary corrective spectacles.",
+    "optionRationales": [
+      "A concave lens spreads incoming light rays slightly before they reach the eye. With the appropriate negative lens power, the eye can focus distant rays on the retina.",
+      "A convex lens brings parallel rays together. In simple myopia the rays are already brought together too soon, so adding positive power is not the standard correction.",
+      "Ordinary plane glass with zero optical power does not provide the required divergence of the rays and therefore cannot correct simple myopia.",
+      "Plane mirrors redirect light by reflection. They do not supply the diverging optical power needed in ordinary corrective spectacles."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Vision Technician Class XI, myopia and hypermetropia, Fig. 3.5: https://ncert.nic.in/vocational/pdf/kevt103.pdf#page=8. Author source and solution check complete; independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-g04",
+    "chapterId": "ga-geography",
+    "topicId": "himalayan-landforms",
+    "objective": "Recognise Himadri as highest Himalayan range",
+    "difficulty": "easy",
+    "text": "Which of the main parallel Himalayan ranges is called Himadri and contains many of the system's highest peaks?",
+    "options": [
+      "Shiwalik",
+      "Himachal or Lesser Himalaya",
+      "Greater Himalaya",
+      "Purvachal"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The Shiwalik is the outer, lower Himalayan range. It lies south of the higher mountain belts.\n\nB. Incorrect. The Lesser Himalaya lies south of the Greater Himalaya and has lower average elevation; it is also called Himachal.\n\nC. Correct. The Greater Himalaya is known as Himadri, the northernmost of the principal parallel belts. It includes many high peaks and glaciers.\n\nD. Incorrect. Purvachal describes the hills of north-eastern India where the Himalayan system bends southwards. It is not the Greater Himalayan belt.",
+    "optionRationales": [
+      "The Shiwalik is the outer, lower Himalayan range. It lies south of the higher mountain belts.",
+      "The Lesser Himalaya lies south of the Greater Himalaya and has lower average elevation; it is also called Himachal.",
+      "The Greater Himalaya is known as Himadri, the northernmost of the principal parallel belts. It includes many high peaks and glaciers.",
+      "Purvachal describes the hills of north-eastern India where the Himalayan system bends southwards. It is not the Greater Himalayan belt."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Contemporary India I, Physical Features of India, Himalayan ranges: https://www.ncert.nic.in/textbook/pdf/iess102.pdf#page=1. Author source and solution check complete; independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-g05",
+    "chapterId": "ga-culture",
+    "topicId": "traditional-painting",
+    "objective": "Identify Ajanta caves by Buddhist mural heritage",
+    "difficulty": "easy",
+    "text": "Which archaeological site is especially known for Buddhist rock-cut monasteries and ancient wall paintings in Maharashtra?",
+    "options": [
+      "Brihadisvara Temple",
+      "Rani ki Vav",
+      "Konark Sun Temple",
+      "Ajanta Caves"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Brihadisvara is a major Chola temple at Thanjavur, Tamil Nadu. It is not the Buddhist cave complex described here.\n\nB. Incorrect. Rani ki Vav in Gujarat is a historic stepwell, an example of ornamented water architecture rather than a Buddhist mural cave complex.\n\nC. Incorrect. Konark in Odisha is known for its monumental temple dedicated to the Sun. It is not an ancient cave monastery in Maharashtra.\n\nD. Correct. The Ajanta caves contain Buddhist worship halls and monastic spaces carved into rock. Their surviving wall paintings are an important part of Indian art history.",
+    "optionRationales": [
+      "Brihadisvara is a major Chola temple at Thanjavur, Tamil Nadu. It is not the Buddhist cave complex described here.",
+      "Rani ki Vav in Gujarat is a historic stepwell, an example of ornamented water architecture rather than a Buddhist mural cave complex.",
+      "Konark in Odisha is known for its monumental temple dedicated to the Sun. It is not an ancient cave monastery in Maharashtra.",
+      "The Ajanta caves contain Buddhist worship halls and monastic spaces carved into rock. Their surviving wall paintings are an important part of Indian art history."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. UNESCO World Heritage Centre, Ajanta Caves, site description: https://whc.unesco.org/en/list/242/. Author source and solution check complete; independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-g06",
+    "chapterId": "ga-static",
+    "topicId": "sports",
+    "objective": "Recognise the Sudirman Cup as the World Mixed Team Championship trophy",
+    "difficulty": "easy",
+    "text": "Which trophy is awarded to the winner of the World Mixed Team Championship organised by the Badminton World Federation?",
+    "options": [
+      "Thomas Cup",
+      "Sudirman Cup",
+      "Uber Cup",
+      "Suhandinata Cup"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The Thomas Cup is the trophy for the world men's team championship, rather than the mixed team competition.\n\nB. Correct. The Sudirman Cup is awarded for the world mixed-team event. Teams field both men and women across the badminton disciplines.\n\nC. Incorrect. The Uber Cup is the trophy for the world women's team championship, not the mixed-team event.\n\nD. Incorrect. The Suhandinata Cup is associated with the world junior team championship. The question is about the World Mixed Team Championship.",
+    "optionRationales": [
+      "The Thomas Cup is the trophy for the world men's team championship, rather than the mixed team competition.",
+      "The Sudirman Cup is awarded for the world mixed-team event. Teams field both men and women across the badminton disciplines.",
+      "The Uber Cup is the trophy for the world women's team championship, not the mixed-team event.",
+      "The Suhandinata Cup is associated with the world junior team championship. The question is about the World Mixed Team Championship."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. BWF Statutes Section 5.2.1 Major Events Tournament Regulations, §1.3 Winners: https://system.bwfbadminton.com/documents/folder_1_81/folder_1_82/New-Regulations-2018/5.2.1%20Major%20Events%20Tournament%20Regulations%20Table.pdf#page=1. Author source and solution check complete; independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-g07",
+    "chapterId": "ga-science",
+    "topicId": "human-physiology",
+    "objective": "Identify pulmonary veins as returning oxygenated blood from lungs to heart",
+    "difficulty": "easy",
+    "text": "After blood receives oxygen in the lungs, which blood vessels carry it back to the heart?",
+    "options": [
+      "Pulmonary arteries",
+      "Venae cavae",
+      "Pulmonary veins",
+      "Aorta"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Pulmonary arteries carry blood away from the right side of the heart towards the lungs. In normal adult circulation this blood is relatively low in oxygen.\n\nB. Incorrect. The superior and inferior vena cava return blood from the body to the right atrium. They do not bring newly oxygenated blood from the lungs.\n\nC. Correct. Pulmonary veins return oxygenated blood from the lungs to the left atrium. Blood then enters the left ventricle for circulation to the rest of the body.\n\nD. Incorrect. The aorta carries oxygen-rich blood out of the left ventricle to the body. It does not connect the lungs to the left atrium.",
+    "optionRationales": [
+      "Pulmonary arteries carry blood away from the right side of the heart towards the lungs. In normal adult circulation this blood is relatively low in oxygen.",
+      "The superior and inferior vena cava return blood from the body to the right atrium. They do not bring newly oxygenated blood from the lungs.",
+      "Pulmonary veins return oxygenated blood from the lungs to the left atrium. Blood then enters the left ventricle for circulation to the rest of the body.",
+      "The aorta carries oxygen-rich blood out of the left ventricle to the body. It does not connect the lungs to the left atrium."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Health and Physical Education Class X, double circulation pathway: https://ncert.nic.in/textbook/pdf/jehp102.pdf#page=6. Author source and solution check complete; independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-g08",
+    "chapterId": "ga-science",
+    "topicId": "chemical-reactions",
+    "objective": "Recognise magnesium oxide formed by reaction of magnesium and oxygen",
+    "difficulty": "easy",
+    "text": "In the usual school-level reaction of magnesium metal with oxygen, which compound is the product?",
+    "options": [
+      "Magnesium chloride",
+      "Magnesium carbonate",
+      "Magnesium sulphate",
+      "Magnesium oxide"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Magnesium chloride contains chlorine. No source of chlorine is present in the stated reaction of magnesium and oxygen.\n\nB. Incorrect. Magnesium carbonate contains carbon as well as oxygen. The reactants given do not supply carbon.\n\nC. Incorrect. Magnesium sulphate contains sulphur, which is absent from the reactants specified here.\n\nD. Correct. Magnesium reacts with oxygen to form magnesium oxide, MgO. The balanced equation is 2Mg + O₂ → 2MgO.",
+    "optionRationales": [
+      "Magnesium chloride contains chlorine. No source of chlorine is present in the stated reaction of magnesium and oxygen.",
+      "Magnesium carbonate contains carbon as well as oxygen. The reactants given do not supply carbon.",
+      "Magnesium sulphate contains sulphur, which is absent from the reactants specified here.",
+      "Magnesium reacts with oxygen to form magnesium oxide, MgO. The balanced equation is 2Mg + O₂ → 2MgO."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Science, Physical and Chemical Changes, magnesium and oxygen product: https://ncert.nic.in/textbook/pdf/gesc105.pdf#page=3. Author source and solution check complete; independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-g09",
+    "chapterId": "ga-history",
+    "topicId": "modern-india",
+    "objective": "Identify Nana Saheb as prominent leader of the revolt at Kanpur",
+    "difficulty": "easy",
+    "text": "In studying the Revolt of 1857, which prominent leader should be associated with Kanpur?",
+    "options": [
+      "Nana Saheb",
+      "Rani Lakshmibai",
+      "Kunwar Singh",
+      "Begum Hazrat Mahal"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Nana Saheb, connected with the former Maratha Peshwa's family, was a prominent leader of the uprising in and around Kanpur.\n\nB. Incorrect. Rani Lakshmibai led resistance associated with Jhansi. She is not the primary leader associated with Kanpur in this event.\n\nC. Incorrect. Kunwar Singh led resistance in Bihar, particularly the Jagdishpur and Arrah region. His main centre was not Kanpur.\n\nD. Incorrect. Begum Hazrat Mahal was a prominent leader in Awadh, especially Lucknow. She is not the leader asked for at Kanpur.",
+    "optionRationales": [
+      "Nana Saheb, connected with the former Maratha Peshwa's family, was a prominent leader of the uprising in and around Kanpur.",
+      "Rani Lakshmibai led resistance associated with Jhansi. She is not the primary leader associated with Kanpur in this event.",
+      "Kunwar Singh led resistance in Bihar, particularly the Jagdishpur and Arrah region. His main centre was not Kanpur.",
+      "Begum Hazrat Mahal was a prominent leader in Awadh, especially Lucknow. She is not the leader asked for at Kanpur."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Exploring Society: India and Beyond Grade 8, 1857 leaders: https://www.ncert.nic.in/textbook/pdf/hees104.pdf#page=28; NCERT Creating Effective Inclusive Upper Primary Classrooms, rebellion spreads: https://www.ncert.nic.in/pdf/publication/otherpublications/tiicsnups101.pdf#page=126. Author source and solution check complete; independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-g10",
+    "chapterId": "ga-geography",
+    "topicId": "indian-rivers",
+    "objective": "Identify Kaveri source in Brahmagiri range at Talakaveri",
+    "difficulty": "easy",
+    "text": "The Kaveri River begins at Talakaveri in which hill range?",
+    "options": [
+      "Aravalli Hills",
+      "Brahmagiri Hills",
+      "Rajmahal Hills",
+      "Nilgiri Hills"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The Aravalli range lies mainly in western and north-western India. It does not contain Talakaveri.\n\nB. Correct. The Kaveri begins at Talakaveri in the Brahmagiri part of the Western Ghats, in Karnataka's Kodagu district.\n\nC. Incorrect. The Rajmahal Hills lie in eastern India in Jharkhand. The Kaveri's source is in Karnataka, not the Rajmahal region.\n\nD. Incorrect. The Nilgiris form a southern upland area where the Eastern and Western Ghats meet. Although the Kaveri basin includes southern uplands, its named headwater is at Brahmagiri.",
+    "optionRationales": [
+      "The Aravalli range lies mainly in western and north-western India. It does not contain Talakaveri.",
+      "The Kaveri begins at Talakaveri in the Brahmagiri part of the Western Ghats, in Karnataka's Kodagu district.",
+      "The Rajmahal Hills lie in eastern India in Jharkhand. The Kaveri's source is in Karnataka, not the Rajmahal region.",
+      "The Nilgiris form a southern upland area where the Eastern and Western Ghats meet. Although the Kaveri basin includes southern uplands, its named headwater is at Brahmagiri."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Central Water Commission, Cauvery Water Year Book 2016–17, river origin: https://cwc.gov.in/sites/default/files/admin/6A_C%26SRO_Coimbatore_Cauvery_WYB_2016-17.pdf#page=7; Kodagu District administration, Talacauvery: https://kodagu.nic.in/en/tourist-place/talacauvery/. Author source and solution check complete; independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-g11",
+    "chapterId": "ga-polity",
+    "topicId": "parliamentary-composition",
+    "objective": "Apply Article80(4) electorate and electoral method for State representatives",
+    "difficulty": "medium",
+    "text": "A State needs to fill elected seats allotted to it in the Rajya Sabha. Which electoral arrangement is specified by Article 80(4) of the Constitution?",
+    "options": [
+      "Voters of the State directly elect members using first-past-the-post voting.",
+      "The Governor appoints members after consulting the Chief Minister.",
+      "All elected members of the Lok Sabha vote in a joint national election.",
+      "Elected members of the State Legislative Assembly vote using proportional representation by the single transferable vote."
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Unlike a Lok Sabha general election, State representatives in the Rajya Sabha are not chosen by a direct vote of the State's general electorate.\n\nB. Incorrect. The Governor does not appoint the State's elected Rajya Sabha representatives. This is a legislative election, not a nominated appointment.\n\nC. Incorrect. Lok Sabha members do not elect State representatives for the Rajya Sabha. The Constitution assigns this role to the elected State Assembly members.\n\nD. Correct. Article 80(4) prescribes an indirect election by the State's elected MLAs. The proportional representation and single transferable vote method allows preferences to be transferred under the election rules.",
+    "optionRationales": [
+      "Unlike a Lok Sabha general election, State representatives in the Rajya Sabha are not chosen by a direct vote of the State's general electorate.",
+      "The Governor does not appoint the State's elected Rajya Sabha representatives. This is a legislative election, not a nominated appointment.",
+      "Lok Sabha members do not elect State representatives for the Rajya Sabha. The Constitution assigns this role to the elected State Assembly members.",
+      "Article 80(4) prescribes an indirect election by the State's elected MLAs. The proportional representation and single transferable vote method allows preferences to be transferred under the election rules."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department, Constitution of India as on 10 September 2026, Article 80(4): https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=68. Author source and solution check complete; independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-g12",
+    "chapterId": "ga-polity",
+    "topicId": "legislative-procedure",
+    "objective": "Distinguish Money Bill subject under Article110 from penalty and fee exclusions",
+    "difficulty": "medium",
+    "text": "Each proposed Union Bill below deals only with the stated matter. Which one necessarily falls within the subject matter of a Money Bill under Article 110(1)?",
+    "options": [
+      "Setting penalties for littering",
+      "Collecting fees for issuing a professional licence",
+      "Changing a Union tax levy",
+      "Allowing a local body to levy a tax for local purposes"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Fines and other monetary penalties alone do not make a Bill a Money Bill. Article 110(2) specifically prevents that classification on this basis.\n\nB. Incorrect. Licence fees alone are excluded by Article 110(2). Charging a fee for a licence does not itself turn a Bill into a Money Bill.\n\nC. Correct. A Bill confined to altering a Union tax deals with a matter directly enumerated in Article 110(1)(a). This fits the stipulated subject-matter rule.\n\nD. Incorrect. A tax imposed by a local authority for local purposes is another express exclusion when that is the Bill's only basis under Article 110(2).",
+    "optionRationales": [
+      "Fines and other monetary penalties alone do not make a Bill a Money Bill. Article 110(2) specifically prevents that classification on this basis.",
+      "Licence fees alone are excluded by Article 110(2). Charging a fee for a licence does not itself turn a Bill into a Money Bill.",
+      "A Bill confined to altering a Union tax deals with a matter directly enumerated in Article 110(1)(a). This fits the stipulated subject-matter rule.",
+      "A tax imposed by a local authority for local purposes is another express exclusion when that is the Bill's only basis under Article 110(2)."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department, Constitution of India as on 10 September 2026, Article 110(1)–(2): https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=81. Author source and solution check complete; independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-g13",
+    "chapterId": "ga-history",
+    "topicId": "colonial-constitutional-reforms",
+    "objective": "Identify the Cabinet Mission's proposed limited Union subjects",
+    "difficulty": "medium",
+    "text": "The Cabinet Mission's May 1946 plan envisaged a limited all-India Union while provinces retained many powers. Which set of subjects was proposed for the Union to handle?",
+    "options": [
+      "Education, land revenue and agriculture",
+      "Foreign affairs, defence and communications",
+      "Policing, public health and irrigation",
+      "Trade within districts, municipal services and forests"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The Mission did not make this group of education, land revenue and agriculture the compulsory core responsibilities of the proposed Union.\n\nB. Correct. The Mission proposed three principal Union responsibilities: foreign affairs, defence and communications. The Union would also have powers to raise the finances needed for these responsibilities.\n\nC. Incorrect. The plan contemplated extensive provincial powers. It did not make policing, health and irrigation the three compulsory Union subjects.\n\nD. Incorrect. Municipal services, forests and trade within districts were not the three subjects singled out in the Mission's proposal for the all-India Union.",
+    "optionRationales": [
+      "The Mission did not make this group of education, land revenue and agriculture the compulsory core responsibilities of the proposed Union.",
+      "The Mission proposed three principal Union responsibilities: foreign affairs, defence and communications. The Union would also have powers to raise the finances needed for these responsibilities.",
+      "The plan contemplated extensive provincial powers. It did not make policing, health and irrigation the three compulsory Union subjects.",
+      "Municipal services, forests and trade within districts were not the three subjects singled out in the Mission's proposal for the all-India Union."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Government of India Commission on Centre-State Relations, report Vol. I, §3.2.16 Cabinet Mission proposals: https://interstatecouncil.gov.in/wp-content/uploads/2015/06/volume1.pdf#page=75. Author source and solution check complete; independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-g14",
+    "chapterId": "ga-history",
+    "topicId": "colonial-constitutional-reforms",
+    "objective": "Recognise Secretary of State for India as minister responsible after 1858 Company rule transfer",
+    "difficulty": "medium",
+    "text": "Following the British legislative change of 1858, which office in Britain assumed the central administrative responsibility previously exercised through the East India Company's directors?",
+    "options": [
+      "Secretary of State for India, assisted by a council",
+      "President of the Indian National Congress",
+      "Chairman of the East India Company's Court of Directors",
+      "Chief Justice of the Federal Court of India"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The Government of India Act 1858 shifted Company administration to the Crown. The Secretary of State for India, supported by a council, became the central responsible minister in Britain.\n\nB. Incorrect. The Congress was founded later as a political organisation. Its president did not administer India on the British government's behalf in 1858.\n\nC. Incorrect. The Company directors lost their governing powers under the 1858 change. It would be wrong to assume their chairman continued to exercise the transferred authority.\n\nD. Incorrect. The Federal Court came from a much later constitutional arrangement. A judge did not take over the Company's executive administration in 1858.",
+    "optionRationales": [
+      "The Government of India Act 1858 shifted Company administration to the Crown. The Secretary of State for India, supported by a council, became the central responsible minister in Britain.",
+      "The Congress was founded later as a political organisation. Its president did not administer India on the British government's behalf in 1858.",
+      "The Company directors lost their governing powers under the 1858 change. It would be wrong to assume their chairman continued to exercise the transferred authority.",
+      "The Federal Court came from a much later constitutional arrangement. A judge did not take over the Company's executive administration in 1858."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. UK Parliament, East India Company and Raj 1785–1858, governance transfer: https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/east-india-company-and-raj-1785-1858/; Government of India Act 1858: https://www.legislation.gov.uk/ukpga/Vict/21-22/106/pdfs/ukpga_18580106_en.pdf. Author source and solution check complete; independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-g15",
+    "chapterId": "ga-science",
+    "topicId": "chemistry-ph",
+    "objective": "Compare hydrogen ion concentrations using logarithmic pH differences",
+    "difficulty": "medium",
+    "text": "Two dilute aqueous solutions X and Y have pH values 3 and 5, respectively. Approximately how many times is the hydrogen ion concentration in X compared with that in Y?",
+    "options": [
+      "One-hundredth as much",
+      "Twice as much",
+      "Ten times as much",
+      "One hundred times as much"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This reverses the ratio. A lower pH represents a higher, rather than a lower, hydrogen ion concentration.\n\nB. Incorrect. The difference in pH is two units, but pH is a logarithmic measure. Subtracting two pH values does not give a twofold concentration ratio.\n\nC. Incorrect. A factor of 10 corresponds to a difference of one unit in pH. There is a difference of two units here.\n\nD. Correct. For dilute solutions, [H⁺] is approximately 10 raised to minus the pH in mol/L. X is about 10⁻³ and Y about 10⁻⁵. Their ratio is 10⁻³ ÷ 10⁻⁵ = 10² = 100. Each pH unit means a tenfold change.",
+    "optionRationales": [
+      "This reverses the ratio. A lower pH represents a higher, rather than a lower, hydrogen ion concentration.",
+      "The difference in pH is two units, but pH is a logarithmic measure. Subtracting two pH values does not give a twofold concentration ratio.",
+      "A factor of 10 corresponds to a difference of one unit in pH. There is a difference of two units here.",
+      "For dilute solutions, [H⁺] is approximately 10 raised to minus the pH in mol/L. X is about 10⁻³ and Y about 10⁻⁵. Their ratio is 10⁻³ ÷ 10⁻⁵ = 10² = 100. Each pH unit means a tenfold change."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Chemistry Class XI, Equilibrium, pH definition and concentration ratio: https://ncert.nic.in/textbook/pdf/kech106.pdf#page=27. Author source and solution check complete; independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-g16",
+    "chapterId": "ga-science",
+    "topicId": "physics-electricity",
+    "objective": "Apply conductor resistance dependence on length and cross-sectional area",
+    "difficulty": "medium",
+    "text": "Wire X has resistance 12 Ω. Wire Y is of the same material at the same temperature, is three times as long as X and has twice its cross-sectional area. What is Y's resistance?",
+    "options": [
+      "18 Ω",
+      "8 Ω",
+      "24 Ω",
+      "72 Ω"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Use R = ρL/A, where ρ is resistivity. Since the material and temperature are unchanged, ρ is constant. RY/RX = 3/2, so RY = 12 × 3/2 = 18 Ω.\n\nB. Incorrect. 8 Ω comes from using 2/3 rather than 3/2. Increasing the length raises resistance and increasing the area lowers it.\n\nC. Incorrect. 24 Ω treats the change as a doubling of resistance. Both the tripled length and doubled area must be included, giving a factor of 1.5.\n\nD. Incorrect. 72 Ω incorrectly multiplies both factors. Area is in the denominator of the resistance formula, not the numerator.",
+    "optionRationales": [
+      "Use R = ρL/A, where ρ is resistivity. Since the material and temperature are unchanged, ρ is constant. RY/RX = 3/2, so RY = 12 × 3/2 = 18 Ω.",
+      "8 Ω comes from using 2/3 rather than 3/2. Increasing the length raises resistance and increasing the area lowers it.",
+      "24 Ω treats the change as a doubling of resistance. Both the tripled length and doubled area must be included, giving a factor of 1.5.",
+      "72 Ω incorrectly multiplies both factors. Area is in the denominator of the resistance formula, not the numerator."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Physics Class XII, Current Electricity, R = ρL/A: https://www.ncert.nic.in/textbook/pdf/leph103.pdf#page=23. Author source and solution check complete; independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-g17",
+    "chapterId": "ga-science",
+    "topicId": "cell-physiology",
+    "objective": "Explain plasmolysis of a plant cell in a concentrated external solution",
+    "difficulty": "medium",
+    "text": "A living plant epidermal cell in a highly concentrated sugar solution develops a visible gap between its wall and its shrunken cell contents. What explains this observation?",
+    "options": [
+      "The cell wall dissolves because sugar enters it.",
+      "The nucleus divides and the new cells move apart.",
+      "Water leaves the cell by osmosis, causing the contents to shrink away from the cell wall.",
+      "Water enters the cell by osmosis, increasing the pressure against the wall."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The cell wall remains present during plasmolysis. The visible space results from shrinking cell contents, not dissolution of the rigid wall.\n\nB. Incorrect. Cell division would involve duplication and separation of cells or nuclei. It does not explain the single cell losing volume in concentrated sugar solution.\n\nC. Correct. The outside solution has a higher solute concentration, so net water movement is out of the cell through its selectively permeable membrane. The protoplast shrinks away from the wall; this is called plasmolysis.\n\nD. Incorrect. Water entering a plant cell tends to make it swollen and firm. The stated observation is the opposite: water has moved out and the contents have contracted.",
+    "optionRationales": [
+      "The cell wall remains present during plasmolysis. The visible space results from shrinking cell contents, not dissolution of the rigid wall.",
+      "Cell division would involve duplication and separation of cells or nuclei. It does not explain the single cell losing volume in concentrated sugar solution.",
+      "The outside solution has a higher solute concentration, so net water movement is out of the cell through its selectively permeable membrane. The protoplast shrinks away from the wall; this is called plasmolysis.",
+      "Water entering a plant cell tends to make it swollen and firm. The stated observation is the opposite: water has moved out and the contents have contracted."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Class XI Biology laboratory manual, Exercise 16 plasmolysis: https://www.ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classXI/biology/kelm312.pdf#page=3. Author source and solution check complete; independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-g18",
+    "chapterId": "ga-economy",
+    "topicId": "demand-supply",
+    "objective": "Predict excess supply created by a binding minimum price",
+    "difficulty": "medium",
+    "text": "A competitive crop market would clear at ₹40 per kg. A rule then prevents sale below ₹50 per kg. Assuming the usual downward-sloping demand and upward-sloping supply curves and no government purchases, what is the expected direct result at ₹50?",
+    "options": [
+      "Demand exceeds supply",
+      "Supply exceeds demand",
+      "The market automatically clears at ₹40 legally",
+      "The demand and supply curves must switch their slopes"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Excess demand is associated with a price below the market-clearing level. The imposed minimum here is above that level.\n\nB. Correct. The higher minimum price encourages producers to offer more than at ₹40 and discourages buyers from purchasing as much. Quantity supplied exceeds quantity demanded, creating a surplus.\n\nC. Incorrect. The rule prevents legal sales at ₹40. That price would have cleared the unrestricted market, but it is below the mandatory floor.\n\nD. Incorrect. A direct price control changes the price at which the market can operate. The assumed slopes of demand and supply do not need to reverse.",
+    "optionRationales": [
+      "Excess demand is associated with a price below the market-clearing level. The imposed minimum here is above that level.",
+      "The higher minimum price encourages producers to offer more than at ₹40 and discourages buyers from purchasing as much. Quantity supplied exceeds quantity demanded, creating a surplus.",
+      "The rule prevents legal sales at ₹40. That price would have cleared the unrestricted market, but it is below the mandatory floor.",
+      "A direct price control changes the price at which the market can operate. The assumed slopes of demand and supply do not need to reverse."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. OpenStax Principles of Economics 3e, price floor and excess supply diagram §3.4: https://assets.openstax.org/oscms-prodcms/media/documents/principles-economics-3e_-_WEB.pdf#page=90. Author source and solution check complete; independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-g19",
+    "chapterId": "ga-geography",
+    "topicId": "glacial-landforms",
+    "objective": "Identify a cirque by erosional hollow at head of glacial valley",
+    "difficulty": "medium",
+    "text": "A geomorphologist finds a rounded, steep-sided hollow near the upper end of a former mountain glacier. What is this glacier-eroded landform called?",
+    "options": [
+      "Drumlin",
+      "Terminal moraine",
+      "Esker",
+      "Cirque"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. A drumlin is an elongated mound shaped beneath flowing glacier ice. It is not a hollow eroded at the head of a mountain valley.\n\nB. Incorrect. A terminal moraine is a ridge of debris deposited near a glacier's former outer limit. The question describes an erosion feature, not a debris ridge.\n\nC. Incorrect. An esker is a long ridge of sand and gravel deposited by water flowing in or beneath ice. It is not a steep-sided glacial hollow.\n\nD. Correct. A cirque is scooped out by the erosion of ice high in a mountain valley. After the ice retreats, the depression can hold a small lake.",
+    "optionRationales": [
+      "A drumlin is an elongated mound shaped beneath flowing glacier ice. It is not a hollow eroded at the head of a mountain valley.",
+      "A terminal moraine is a ridge of debris deposited near a glacier's former outer limit. The question describes an erosion feature, not a debris ridge.",
+      "An esker is a long ridge of sand and gravel deposited by water flowing in or beneath ice. It is not a steep-sided glacial hollow.",
+      "A cirque is scooped out by the erosion of ice high in a mountain valley. After the ice retreats, the depression can hold a small lake."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. US National Park Service, Cirques: https://www.nps.gov/articles/cirques.htm; Glacial landforms and depositional features: https://www.nps.gov/subjects/geology/glacial-landforms.htm. Author source and solution check complete; independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-g20",
+    "chapterId": "ga-culture",
+    "topicId": "traditional-theatre",
+    "objective": "Identify Uttarakhand's Ramman ritual theatre from Saloor-Dungra tradition",
+    "difficulty": "medium",
+    "text": "A cultural researcher records the yearly Ramman festival, a blend of theatre, sacred rituals, music and masked performances observed by the Garhwal villages Saloor and Dungra. In which state is this tradition based?",
+    "options": [
+      "Gujarat",
+      "Assam",
+      "Uttarakhand",
+      "Tamil Nadu"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Gujarat has its own rich festival and performance traditions. Ramman of Saloor-Dungra, however, is a Garhwal Himalayan tradition.\n\nB. Incorrect. Assam is notable for Bihu and several other performing traditions. The specified Ramman festival is not an Assamese event.\n\nC. Correct. Saloor-Dungra are in Uttarakhand's Garhwal region. Their Ramman festival honours the village's local deity and combines ritual and performance traditions.\n\nD. Incorrect. Tamil Nadu has many distinctive forms of ritual theatre and dance. Ramman as described is from Garhwal in Uttarakhand, not Tamil Nadu.",
+    "optionRationales": [
+      "Gujarat has its own rich festival and performance traditions. Ramman of Saloor-Dungra, however, is a Garhwal Himalayan tradition.",
+      "Assam is notable for Bihu and several other performing traditions. The specified Ramman festival is not an Assamese event.",
+      "Saloor-Dungra are in Uttarakhand's Garhwal region. Their Ramman festival honours the village's local deity and combines ritual and performance traditions.",
+      "Tamil Nadu has many distinctive forms of ritual theatre and dance. Ramman as described is from Garhwal in Uttarakhand, not Tamil Nadu."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. UNESCO Intangible Cultural Heritage, Ramman: https://ich.unesco.org/en/RL/ramman-religious-festival-and-ritual-theatre-of-the-garhwal-himalayas-india-00281. Author source and solution check complete; independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-g21",
+    "chapterId": "ga-polity",
+    "topicId": "emergency-provisions",
+    "objective": "Apply the two independent necessary conditions for Article356 continuance beyond one year",
+    "difficulty": "difficult",
+    "text": "For a new Article 356 proclamation in a State, both Houses have approved President's Rule and it is now proposed to extend it beyond one year from its original issue date. Assume ordinary constitutional rules and approval by both Houses. Which additional combination is necessary under Article 356(5)?",
+    "options": [
+      "A national emergency covers all India or the relevant State area at the time of the resolution, and the Election Commission certifies that State Assembly elections cannot readily be held for the proposed period.",
+      "A certificate from the Governor alone that elections are difficult.",
+      "Only a national emergency affecting the State; no election certification is necessary.",
+      "Only an Election Commission certificate; an emergency affecting the relevant area is never needed."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Article 356(5) requires both extra safeguards together. The emergency must be operating throughout India or across all or part of the affected State when the resolution is passed. The Election Commission must also certify that election difficulties make the extension necessary for the specified period.\n\nB. Incorrect. A Governor's report can be relevant to the initial proclamation. It cannot replace the two conditions specified for extension beyond one year.\n\nC. Incorrect. The emergency condition alone is not sufficient. The Election Commission must additionally certify the necessity of continuing President's Rule due to difficulty holding the State Assembly election.\n\nD. Incorrect. The Election Commission certificate alone cannot satisfy Article 356(5). The applicable emergency condition must also be met when the resolution is passed.",
+    "optionRationales": [
+      "Article 356(5) requires both extra safeguards together. The emergency must be operating throughout India or across all or part of the affected State when the resolution is passed. The Election Commission must also certify that election difficulties make the extension necessary for the specified period.",
+      "A Governor's report can be relevant to the initial proclamation. It cannot replace the two conditions specified for extension beyond one year.",
+      "The emergency condition alone is not sufficient. The Election Commission must additionally certify the necessity of continuing President's Rule due to difficulty holding the State Assembly election.",
+      "The Election Commission certificate alone cannot satisfy Article 356(5). The applicable emergency condition must also be met when the resolution is passed."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department, Constitution of India as on 10 September 2026, Article 356(5): https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=245. Author source and solution check complete; independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-g22",
+    "chapterId": "ga-polity",
+    "topicId": "union-executive",
+    "objective": "Calculate the Union Council of Ministers cap including Prime Minister under Article75(1A)",
+    "difficulty": "difficult",
+    "text": "Assume the Lok Sabha has a total membership of 543 for this question. The Union Council of Ministers currently consists of the Prime Minister and 76 other ministers. Under Article 75(1A), what is the maximum number of additional ministers that can be appointed without changing this membership?",
+    "options": [
+      "5",
+      "6",
+      "3",
+      "4"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Adding five would make the total 82, because the current total is 77. This exceeds 15% of 543, which is 81.45.\n\nB. Incorrect. Six appointments would give 83 ministers. Article 75(1A) does not permit a total above the limit calculated from Lok Sabha membership.\n\nC. Incorrect. Three additional ministers would make the total 80, which is within the ceiling; however, the question asks for the maximum permissible addition.\n\nD. Correct. First calculate 543 × 15/100 = 81.45; an integer total cannot exceed this, so at most 81 ministers are permitted. The Prime Minister counts, giving a current total of 1 + 76 = 77. The number of vacancies within the cap is 81 − 77 = 4.",
+    "optionRationales": [
+      "Adding five would make the total 82, because the current total is 77. This exceeds 15% of 543, which is 81.45.",
+      "Six appointments would give 83 ministers. Article 75(1A) does not permit a total above the limit calculated from Lok Sabha membership.",
+      "Three additional ministers would make the total 80, which is within the ceiling; however, the question asks for the maximum permissible addition.",
+      "First calculate 543 × 15/100 = 81.45; an integer total cannot exceed this, so at most 81 ministers are permitted. The Prime Minister counts, giving a current total of 1 + 76 = 77. The number of vacancies within the cap is 81 − 77 = 4."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Legislative Department, Constitution of India as on 10 September 2026, Article 75(1A): https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=65. Author source and solution check complete; independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-g23",
+    "chapterId": "ga-economy",
+    "topicId": "demand-supply",
+    "objective": "Compute new competitive equilibrium from a demand shift and supply function",
+    "difficulty": "difficult",
+    "text": "For a hypothetical competitive market, price P is in rupees and quantity is in units. Initially demand is Qd = 110 − 2P and supply is Qs = 20 + P. Demand then increases to Qd = 140 − 2P, with supply unchanged. By how much do the equilibrium price and equilibrium quantity rise?",
+    "options": [
+      "₹15 and 15 units",
+      "₹10 and 10 units",
+      "₹30 and 30 units",
+      "₹10 and 20 units"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. A rise of 15 divides the demand intercept change by the demand slope alone. Equilibrium uses both demand and supply: their slope magnitudes add to 3.\n\nB. Correct. Old equilibrium: 110 − 2P = 20 + P, so 90 = 3P and P = ₹30, Q = 50. New equilibrium: 140 − 2P = 20 + P, so 120 = 3P and P = ₹40, Q = 60. Both price and quantity therefore rise by 10.\n\nC. Incorrect. The intercept increases by 30, but this is not the equilibrium price or quantity change. Price adjusts until the quantity consumers seek equals what suppliers offer.\n\nD. Incorrect. The price rise of ₹10 is correct, but supply has slope 1. With supply unchanged, a ₹10 rise in price raises equilibrium quantity by 10 units, not 20.",
+    "optionRationales": [
+      "A rise of 15 divides the demand intercept change by the demand slope alone. Equilibrium uses both demand and supply: their slope magnitudes add to 3.",
+      "Old equilibrium: 110 − 2P = 20 + P, so 90 = 3P and P = ₹30, Q = 50. New equilibrium: 140 − 2P = 20 + P, so 120 = 3P and P = ₹40, Q = 60. Both price and quantity therefore rise by 10.",
+      "The intercept increases by 30, but this is not the equilibrium price or quantity change. Price adjusts until the quantity consumers seek equals what suppliers offer.",
+      "The price rise of ₹10 is correct, but supply has slope 1. With supply unchanged, a ₹10 rise in price raises equilibrium quantity by 10 units, not 20."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. OpenStax Principles of Economics 3e, changes in equilibrium price and quantity: https://openstax.org/books/principles-economics-3e/pages/3-3-changes-in-equilibrium-price-and-quantity-the-four-step-process. Author source and solution check complete; independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-g24",
+    "chapterId": "ga-science",
+    "topicId": "work-energy",
+    "objective": "Derive stopping distance under constant opposing force using kinetic energy",
+    "difficulty": "difficult",
+    "text": "A 200 kg electric test cart moving on a horizontal track is brought to rest by a constant total opposing force of 500 N. Ignore other changes in stored energy. What stopping distance is required if its initial speed is 15 m/s?",
+    "options": [
+      "45 m",
+      "6 m",
+      "90 m",
+      "22.5 m"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. First calculate kinetic energy, KE = ½mv² = ½ × 200 × 15² = 22,500 J. The opposing force removes this energy, so Fd = KE. Therefore d = 22,500 ÷ 500 = 45 m.\n\nB. Incorrect. 6 is the stopping time in seconds, not the distance. The deceleration magnitude is a = F/m = 500 ÷ 200 = 2.5 m/s², so stopping time = 15 ÷ 2.5 = 6 s. Distance requires the work-energy calculation.\n\nC. Incorrect. 90 m would result from using mv² rather than ½mv². The factor one-half is required in kinetic energy.\n\nD. Incorrect. 22.5 m would mean the stated force removes only 11,250 J. That is half of the initial kinetic energy, so the cart would not yet have stopped.",
+    "optionRationales": [
+      "First calculate kinetic energy, KE = ½mv² = ½ × 200 × 15² = 22,500 J. The opposing force removes this energy, so Fd = KE. Therefore d = 22,500 ÷ 500 = 45 m.",
+      "6 is the stopping time in seconds, not the distance. The deceleration magnitude is a = F/m = 500 ÷ 200 = 2.5 m/s², so stopping time = 15 ÷ 2.5 = 6 s. Distance requires the work-energy calculation.",
+      "90 m would result from using mv² rather than ½mv². The factor one-half is required in kinetic energy.",
+      "22.5 m would mean the stated force removes only 11,250 J. That is half of the initial kinetic energy, so the cart would not yet have stopped."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. OpenStax University Physics Vol. 1, work-energy theorem and stopping work relation: https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem. Author source and solution check complete; independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  },
+  {
+    "id": "ssc:cgl-t1-m07-g25",
+    "chapterId": "ga-science",
+    "topicId": "chemical-reactions",
+    "objective": "Calculate product mass from purity and fractional conversion using balanced stoichiometry",
+    "difficulty": "difficult",
+    "text": "A 250 g sample of limestone is 80% calcium carbonate (CaCO₃) by mass; the impurity produces no gas. If 75% of that calcium carbonate decomposes according to CaCO₃ → CaO + CO₂, what mass of CO₂ forms? Use molar masses CaCO₃ = 100 g/mol and CO₂ = 44 g/mol.",
+    "options": [
+      "110 g",
+      "88 g",
+      "66 g",
+      "82.5 g"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 110 g assumes the entire 250 g sample is pure calcium carbonate and fully decomposes: 250 × 44/100 = 110. Both purity and conversion must be included.\n\nB. Incorrect. 88 g includes the purity correction: 250 × 0.80 × 44/100 = 88, but assumes all of that calcium carbonate decomposes. Only 75% reacts.\n\nC. Correct. The sample contains 250 × 0.80 = 200 g CaCO₃. Of this, 200 × 0.75 = 150 g reacts. That is 150/100 = 1.5 mol. The balanced equation produces one mole of CO₂ per mole of CaCO₃, so CO₂ mass = 1.5 × 44 = 66 g.\n\nD. Incorrect. 82.5 g applies 75% conversion to the whole 250 g sample, ignoring that 20% is inert impurity. The correct starting reactive mass is 200 g.",
+    "optionRationales": [
+      "110 g assumes the entire 250 g sample is pure calcium carbonate and fully decomposes: 250 × 44/100 = 110. Both purity and conversion must be included.",
+      "88 g includes the purity correction: 250 × 0.80 × 44/100 = 88, but assumes all of that calcium carbonate decomposes. Only 75% reacts.",
+      "The sample contains 250 × 0.80 = 200 g CaCO₃. Of this, 200 × 0.75 = 150 g reacts. That is 150/100 = 1.5 mol. The balanced equation produces one mole of CO₂ per mole of CaCO₃, so CO₂ mass = 1.5 × 44 = 66 g.",
+      "82.5 g applies 75% conversion to the whole 250 g sample, ignoring that 20% is inert impurity. The correct starting reactive mass is 200 g."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original mock-exclusive, not PYQ. SSC CGL 2026 notice §13.10.2 pp30–31 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Chemistry Class XI, Some Basic Concepts of Chemistry, stoichiometry and balanced coefficient ratios: https://ncert.nic.in/textbook/pdf/kech101.pdf#page=20; OpenStax Chemistry, calcium carbonate decomposition equation: https://openstax.org/books/chemistry/pages/4-exercises. Author source and solution check complete; independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-07"
+  }
+]

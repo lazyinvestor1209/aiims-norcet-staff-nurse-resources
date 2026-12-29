@@ -1,0 +1,622 @@
+[
+  {
+    "id": "ssc:ga-econ-geo-p01-001",
+    "chapterId": "ga-economy",
+    "topicId": "economic-sectors",
+    "objective": "Distinguish manufacturing from extraction and services",
+    "difficulty": "easy",
+    "text": "A workshop buys raw clay and fires it into roof tiles for sale. Which economic sector describes the workshop's main activity?",
+    "options": [
+      "Primary",
+      "Secondary",
+      "Tertiary",
+      "Quaternary (knowledge services)"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Primary activities obtain resources directly from nature. The workshop processes clay that it buys, rather than extracting it.\n\nB. Correct. The workshop makes a new manufactured product from raw material. Manufacturing is classified as secondary activity.\n\nC. Incorrect. Tertiary activity provides services such as transport or retail. Making roof tiles is a production activity rather than a service.\n\nD. Incorrect. Quaternary activities are specialised knowledge and information services, such as research. Producing physical roof tiles is manufacturing, not providing that kind of service.",
+    "optionRationales": [
+      "Primary activities obtain resources directly from nature. The workshop processes clay that it buys, rather than extracting it.",
+      "The workshop makes a new manufactured product from raw material. Manufacturing is classified as secondary activity.",
+      "Tertiary activity provides services such as transport or retail. Making roof tiles is a production activity rather than a service.",
+      "Quaternary activities are specialised knowledge and information services, such as research. Producing physical roof tiles is manufacturing, not providing that kind of service."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original practice (not PYQ). SSC CGL 2026 notice §13.10.2 pp30–31: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Understanding Economic Development, Ch 2 p20 (classification by activity): https://www.ncert.nic.in/textbook/pdf/jess202.pdf#page=3. NCERT Class XII geography syllabus, Unit III, p105 (knowledge-based activities): https://ncert.nic.in/pdf/syllabus/08HGPES%20%28XI-XII%29.pdf#page=13. Independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-econ-geo-p01-002",
+    "chapterId": "ga-economy",
+    "topicId": "public-private-sectors",
+    "objective": "Recognise public sector using government ownership",
+    "difficulty": "easy",
+    "text": "A bus transport enterprise is wholly owned and operated by a state government. When classified by ownership, in which sector does it belong?",
+    "options": [
+      "Private sector",
+      "Household sector",
+      "Agricultural sector",
+      "Public sector"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Private enterprises are owned by private people or firms, unlike the government-owned enterprise here.\n\nB. Incorrect. Household is an institutional category for individuals and families, not the ownership category of this enterprise.\n\nC. Incorrect. Agriculture describes an activity, not government ownership. Transport belongs to the service sector by activity.\n\nD. Correct. The government is the owner and operator, which makes this a public-sector enterprise. The fact that it provides a service is a separate activity classification.",
+    "optionRationales": [
+      "Private enterprises are owned by private people or firms, unlike the government-owned enterprise here.",
+      "Household is an institutional category for individuals and families, not the ownership category of this enterprise.",
+      "Agriculture describes an activity, not government ownership. Transport belongs to the service sector by activity.",
+      "The government is the owner and operator, which makes this a public-sector enterprise. The fact that it provides a service is a separate activity classification."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original practice (not PYQ). SSC CGL 2026 notice §13.10.2 pp30–31: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Understanding Economic Development, Ch 2 p33 (public/private ownership): https://www.ncert.nic.in/textbook/pdf/jess202.pdf#page=16. Independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-econ-geo-p01-003",
+    "chapterId": "ga-economy",
+    "topicId": "stock-flow",
+    "objective": "Identify a stock quantity at a single moment",
+    "difficulty": "easy",
+    "text": "Which of the following economic measurements is a stock rather than a flow?",
+    "options": [
+      "Number of delivery vehicles owned by a company on 31 March",
+      "Total salaries paid in April",
+      "Goods produced during a year",
+      "Revenue earned in one month"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. This counts existing vehicles on one particular date. A stock is measured at a point in time.\n\nB. Incorrect. Salary payments accumulate over April, so the measurement requires a time interval and is a flow.\n\nC. Incorrect. Production is measured during a stated period. It is a flow rather than an amount existing on one date.\n\nD. Incorrect. Monthly revenue measures income over a period, so it is a flow. Remember: a stock has a date; a flow has a duration.",
+    "optionRationales": [
+      "This counts existing vehicles on one particular date. A stock is measured at a point in time.",
+      "Salary payments accumulate over April, so the measurement requires a time interval and is a flow.",
+      "Production is measured during a stated period. It is a flow rather than an amount existing on one date.",
+      "Monthly revenue measures income over a period, so it is a flow. Remember: a stock has a date; a flow has a duration."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original practice (not PYQ). SSC CGL 2026 notice §13.10.2 pp30–31: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Introductory Macroeconomics, Ch 2 p12 (stock, flow and net investment): https://ncert.nic.in/textbook/pdf/leec102.pdf#page=4. Independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-econ-geo-p01-004",
+    "chapterId": "ga-economy",
+    "topicId": "taxation",
+    "objective": "Identify a direct tax on earned income",
+    "difficulty": "easy",
+    "text": "Which of these is conventionally classified as a direct tax in India?",
+    "options": [
+      "Customs duty on imported merchandise",
+      "Goods and Services Tax on a purchase",
+      "Personal income tax",
+      "Excise duty on specified manufactured goods"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Customs duties are levied on goods entering or leaving a country. They are indirect taxes on goods rather than an assessment of personal income.\n\nB. Incorrect. GST is levied on supplies of goods or services. It belongs to the indirect-tax category.\n\nC. Correct. Personal income tax is charged on the taxable income of a person. It is classified as a direct tax because the legal liability is directly assessed on the income earner.\n\nD. Incorrect. Excise duty is a tax on specified goods rather than a tax directly assessed on a person's earned income. It is an indirect tax.",
+    "optionRationales": [
+      "Customs duties are levied on goods entering or leaving a country. They are indirect taxes on goods rather than an assessment of personal income.",
+      "GST is levied on supplies of goods or services. It belongs to the indirect-tax category.",
+      "Personal income tax is charged on the taxable income of a person. It is classified as a direct tax because the legal liability is directly assessed on the income earner.",
+      "Excise duty is a tax on specified goods rather than a tax directly assessed on a person's earned income. It is an indirect tax."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original practice (not PYQ). SSC CGL 2026 notice §13.10.2 pp30–31: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Introductory Macroeconomics, Ch 5 p68 (direct and indirect taxes): https://ncert.nic.in/textbook/pdf/leec105.pdf#page=3. Independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-econ-geo-p01-005",
+    "chapterId": "ga-economy",
+    "topicId": "employment",
+    "objective": "Distinguish regular formal employment from informal employment",
+    "difficulty": "medium",
+    "text": "A worker is employed directly by a government-registered private factory under regular written terms, with fixed working hours and paid leave. Which statement best describes her employment in the usual textbook classification?",
+    "options": [
+      "It is unorganised because the factory is privately owned.",
+      "It is primary-sector employment because products are made from resources.",
+      "It is disguised unemployment because there are many co-workers.",
+      "It is organised-sector employment because the terms and workplace are formal."
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. A privately owned enterprise can be organised or unorganised. The ownership category does not by itself decide the employment arrangement.\n\nB. Incorrect. Making products in a factory normally belongs to secondary activity. The question asks about employment arrangements rather than activity classification.\n\nC. Incorrect. Disguised unemployment would require evidence that removing some workers does not reduce output. The scenario gives no such evidence.\n\nD. Correct. Regular terms, a registered workplace and formal conditions match the organised-sector characteristics. Do not confuse the public/private distinction with the organised/unorganised distinction.",
+    "optionRationales": [
+      "A privately owned enterprise can be organised or unorganised. The ownership category does not by itself decide the employment arrangement.",
+      "Making products in a factory normally belongs to secondary activity. The question asks about employment arrangements rather than activity classification.",
+      "Disguised unemployment would require evidence that removing some workers does not reduce output. The scenario gives no such evidence.",
+      "Regular terms, a registered workplace and formal conditions match the organised-sector characteristics. Do not confuse the public/private distinction with the organised/unorganised distinction."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original practice (not PYQ). SSC CGL 2026 notice §13.10.2 pp30–31: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Understanding Economic Development, Ch 2 pp30–31 (organised/unorganised sector): https://www.ncert.nic.in/textbook/pdf/jess202.pdf#page=13. Independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-econ-geo-p01-006",
+    "chapterId": "ga-economy",
+    "topicId": "gdp-welfare",
+    "objective": "Identify uncompensated beneficial spillover as positive externality",
+    "difficulty": "medium",
+    "text": "An orchard owner keeps bees to produce honey. Without charging nearby vegetable farmers, the bees also pollinate their crops and increase their harvest. Which economic concept describes the unpaid benefit received by these neighbours?",
+    "options": [
+      "A tax liability",
+      "A positive externality",
+      "A negative externality",
+      "A reduction in capital stock"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The neighbouring farmers are not paying a tax. The scenario describes a benefit arising from another producer's activity.\n\nB. Correct. A third party receives an extra benefit without paying the person whose activity caused it. This is a positive externality: a beneficial spillover not directly priced in a transaction.\n\nC. Incorrect. A negative externality is an uncompensated harm, such as unwanted noise imposed on neighbours. Here the spillover helps the farmers.\n\nD. Incorrect. No loss of existing equipment or other capital is described. The benefit comes from pollination.",
+    "optionRationales": [
+      "The neighbouring farmers are not paying a tax. The scenario describes a benefit arising from another producer's activity.",
+      "A third party receives an extra benefit without paying the person whose activity caused it. This is a positive externality: a beneficial spillover not directly priced in a transaction.",
+      "A negative externality is an uncompensated harm, such as unwanted noise imposed on neighbours. Here the spillover helps the farmers.",
+      "No loss of existing equipment or other capital is described. The benefit comes from pollination."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original practice (not PYQ). SSC CGL 2026 notice §13.10.2 pp30–31: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Introductory Macroeconomics, Ch 2 p31, §2.5 externalities: https://ncert.nic.in/textbook/pdf/leec102.pdf#page=23. Independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-econ-geo-p01-007",
+    "chapterId": "ga-economy",
+    "topicId": "demand-supply",
+    "objective": "Predict demand shift when complementary product becomes dearer",
+    "difficulty": "medium",
+    "text": "Home printers and their specific ink cartridges are complementary goods because buyers use them together. If cartridge prices rise, while printer prices, incomes and preferences stay fixed, what is the usual expected change in demand for those printers?",
+    "options": [
+      "The printer demand curve shifts right.",
+      "There is a movement along the printer demand curve caused by a fall in printer prices.",
+      "The printer demand curve shifts left.",
+      "The supply curve for cartridges must shift right."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. More expensive ink raises the cost of using a printer. For complementary products, this usually weakens demand, so a rightward shift is the wrong direction.\n\nB. Incorrect. A movement along a demand curve would follow a change in that good's own price. The printer price is unchanged in the question.\n\nC. Correct. At each unchanged printer price, fewer printers are likely to be wanted because their required ink has become more expensive. Demand therefore shifts left. Remember: a related good's price can shift the curve, not just move along it.\n\nD. Incorrect. The stated change is in the cartridge price. It does not establish that cartridge supply increased, and it does not answer the question about printer demand.",
+    "optionRationales": [
+      "More expensive ink raises the cost of using a printer. For complementary products, this usually weakens demand, so a rightward shift is the wrong direction.",
+      "A movement along a demand curve would follow a change in that good's own price. The printer price is unchanged in the question.",
+      "At each unchanged printer price, fewer printers are likely to be wanted because their required ink has become more expensive. Demand therefore shifts left. Remember: a related good's price can shift the curve, not just move along it.",
+      "The stated change is in the cartridge price. It does not establish that cartridge supply increased, and it does not answer the question about printer demand."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original practice (not PYQ). SSC CGL 2026 notice §13.10.2 pp30–31: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Introductory Microeconomics, Ch 2 p25, §§2.4.4–2.4.5 (complements/curve shifts): https://www.ncert.nic.in/textbook/pdf/leec202.pdf#page=18. Independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-econ-geo-p01-008",
+    "chapterId": "ga-economy",
+    "topicId": "capital-formation",
+    "objective": "Calculate net investment after capital wear",
+    "difficulty": "medium",
+    "text": "During one year, a factory adds new production equipment worth ₹48 lakh, measured as gross investment. Its existing productive capital experiences ₹13 lakh of depreciation in the same year. What is its net investment for that year, assuming no other capital changes?",
+    "options": [
+      "₹35 lakh",
+      "₹61 lakh",
+      "₹48 lakh",
+      "₹13 lakh"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Net investment = gross investment − depreciation. First take the new capital amount of ₹48 lakh. Subtract ₹13 lakh for capital worn out: 48 − 13 = 35. The factory's net addition is ₹35 lakh. Think of net as what remains after replacing wear.\n\nB. Incorrect. ₹61 lakh comes from adding 48 and 13. Depreciation is a loss of capital value, so it must be subtracted rather than added.\n\nC. Incorrect. ₹48 lakh is the gross investment. It ignores the ₹13 lakh used up through capital wear.\n\nD. Incorrect. ₹13 lakh is depreciation alone, not the amount remaining after depreciation has been deducted.",
+    "optionRationales": [
+      "Net investment = gross investment − depreciation. First take the new capital amount of ₹48 lakh. Subtract ₹13 lakh for capital worn out: 48 − 13 = 35. The factory's net addition is ₹35 lakh. Think of net as what remains after replacing wear.",
+      "₹61 lakh comes from adding 48 and 13. Depreciation is a loss of capital value, so it must be subtracted rather than added.",
+      "₹48 lakh is the gross investment. It ignores the ₹13 lakh used up through capital wear.",
+      "₹13 lakh is depreciation alone, not the amount remaining after depreciation has been deducted."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original practice (not PYQ). SSC CGL 2026 notice §13.10.2 pp30–31: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Introductory Macroeconomics, Ch 2 p12 (stock, flow and net investment): https://ncert.nic.in/textbook/pdf/leec102.pdf#page=4. Independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-econ-geo-p01-009",
+    "chapterId": "ga-economy",
+    "topicId": "price-indices",
+    "objective": "Compute GDP deflator from two-good current and base price basket",
+    "difficulty": "difficult",
+    "text": "An imaginary economy produces only 200 chairs and 100 lamps this year. Their current prices are ₹45 and ₹30, respectively; their base-year prices are ₹40 and ₹20. With no other output, calculate this year's GDP deflator on a base-100 scale.",
+    "options": [
+      "83.33",
+      "120",
+      "20",
+      "125"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 83.33 approximately equals 10,000 ÷ 12,000 × 100. That reverses the ratio by putting real GDP over nominal GDP.\n\nB. Correct. Step 1: Nominal GDP = 200 × 45 + 100 × 30 = 9,000 + 3,000 = ₹12,000. Step 2: Real GDP uses the same current quantities at base prices: 200 × 40 + 100 × 20 = 8,000 + 2,000 = ₹10,000. Step 3: GDP deflator = nominal GDP ÷ real GDP × 100 = 12,000 ÷ 10,000 × 100 = 120. Shortcut: divide current-price output value by base-price output value for the same quantities.\n\nC. Incorrect. 20 is the rise of 20 index points above the base index of 100. The question asks for the complete index, so the answer is 100 + 20 = 120.\n\nD. Incorrect. 125 does not follow from the correct two weighted output totals. Do not average the two individual price changes; the deflator uses total current and constant-price GDP.",
+    "optionRationales": [
+      "83.33 approximately equals 10,000 ÷ 12,000 × 100. That reverses the ratio by putting real GDP over nominal GDP.",
+      "Step 1: Nominal GDP = 200 × 45 + 100 × 30 = 9,000 + 3,000 = ₹12,000. Step 2: Real GDP uses the same current quantities at base prices: 200 × 40 + 100 × 20 = 8,000 + 2,000 = ₹10,000. Step 3: GDP deflator = nominal GDP ÷ real GDP × 100 = 12,000 ÷ 10,000 × 100 = 120. Shortcut: divide current-price output value by base-price output value for the same quantities.",
+      "20 is the rise of 20 index points above the base index of 100. The question asks for the complete index, so the answer is 100 + 20 = 120.",
+      "125 does not follow from the correct two weighted output totals. Do not average the two individual price changes; the deflator uses total current and constant-price GDP."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original practice (not PYQ). SSC CGL 2026 notice §13.10.2 pp30–31: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Introductory Macroeconomics, Ch 2 p29, §2.4 (GDP deflator): https://ncert.nic.in/textbook/pdf/leec102.pdf#page=21. Independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-econ-geo-p01-010",
+    "chapterId": "ga-economy",
+    "topicId": "national-income",
+    "objective": "Derive national income from GNP market prices using depreciation and net indirect taxes",
+    "difficulty": "difficult",
+    "text": "In a hypothetical textbook economy, gross national product at market prices is ₹1,500 crore. Depreciation is ₹120 crore, indirect taxes are ₹160 crore and subsidies on products are ₹40 crore. Using the textbook factor-cost convention, what is net national product at factor cost?",
+    "options": [
+      "₹1,380 crore",
+      "₹1,220 crore",
+      "₹1,500 crore",
+      "₹1,260 crore"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. ₹1,380 crore is GNP minus depreciation only. It is net national product at market prices, before the tax-and-subsidy adjustment.\n\nB. Incorrect. ₹1,220 crore is obtained by subtracting both depreciation and the full indirect-tax amount, but failing to add the subsidies.\n\nC. Incorrect. ₹1,500 crore is the given gross market-price amount. It does not account for capital wear or net indirect taxes.\n\nD. Correct. Step 1: NNP at market prices = GNP at market prices − depreciation = 1,500 − 120 = ₹1,380 crore. Step 2: Net indirect taxes = 160 − 40 = ₹120 crore. Step 3: NNP at factor cost = 1,380 − 120 = ₹1,260 crore. A useful order is gross-to-net first, then market-price-to-factor-cost.",
+    "optionRationales": [
+      "₹1,380 crore is GNP minus depreciation only. It is net national product at market prices, before the tax-and-subsidy adjustment.",
+      "₹1,220 crore is obtained by subtracting both depreciation and the full indirect-tax amount, but failing to add the subsidies.",
+      "₹1,500 crore is the given gross market-price amount. It does not account for capital wear or net indirect taxes.",
+      "Step 1: NNP at market prices = GNP at market prices − depreciation = 1,500 − 120 = ₹1,380 crore. Step 2: Net indirect taxes = 160 − 40 = ₹120 crore. Step 3: NNP at factor cost = 1,380 − 120 = ₹1,260 crore. A useful order is gross-to-net first, then market-price-to-factor-cost."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original practice (not PYQ). SSC CGL 2026 notice §13.10.2 pp30–31: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Introductory Macroeconomics, Ch 2 p25, §2.3 (net national product at factor cost): https://ncert.nic.in/textbook/pdf/leec102.pdf#page=17. Independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-econ-geo-p01-011",
+    "chapterId": "ga-geography",
+    "topicId": "india-location",
+    "objective": "Identify the longitude defining Indian standard time",
+    "difficulty": "easy",
+    "text": "Which longitude is used as the standard meridian for Indian Standard Time?",
+    "options": [
+      "75° E",
+      "90° E",
+      "82°30′ E",
+      "82°30′ W"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 75° E is a longitude in the eastern hemisphere, but it is not the longitude selected as India's standard meridian.\n\nB. Incorrect. 90° E lies farther east than the standard meridian. Its local solar time is ahead of time at 82°30′ E.\n\nC. Correct. India uses 82 degrees and 30 minutes east longitude as its standard meridian. This gives a common clock time across the country.\n\nD. Incorrect. West longitude is on the other side of Greenwich. India lies east of Greenwich, and the chosen meridian is east rather than west.",
+    "optionRationales": [
+      "75° E is a longitude in the eastern hemisphere, but it is not the longitude selected as India's standard meridian.",
+      "90° E lies farther east than the standard meridian. Its local solar time is ahead of time at 82°30′ E.",
+      "India uses 82 degrees and 30 minutes east longitude as its standard meridian. This gives a common clock time across the country.",
+      "West longitude is on the other side of Greenwich. India lies east of Greenwich, and the chosen meridian is east rather than west."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original practice (not PYQ). SSC CGL 2026 notice §13.10.2 pp30–31: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Contemporary India-I, Ch 1 p2 (standard meridian): https://ncert.nic.in/textbook/pdf/iess101.pdf#page=2. Independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-econ-geo-p01-012",
+    "chapterId": "ga-geography",
+    "topicId": "indian-soils",
+    "objective": "Recognise regur soil from clay-rich Deccan basalt origin",
+    "difficulty": "easy",
+    "text": "A farmer in the basaltic part of the Deccan finds dark soil that holds water well and develops deep cracks when dry. Which soil type is most consistent with these features?",
+    "options": [
+      "Black (regur) soil",
+      "Arid desert soil",
+      "Mountain forest soil",
+      "Red sandy soil"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Black soil is associated with Deccan volcanic rock and contains fine clay. It stores moisture and contracts as it dries, producing cracks.\n\nB. Incorrect. Desert soil is typically sandy or coarse and generally retains less water. The described clay-rich dark material is not the usual desert soil.\n\nC. Incorrect. Mountain soils vary with altitude and slopes. They are not the characteristic dark clayey soil developed in the basaltic Deccan region.\n\nD. Incorrect. Red soils obtain their colour from iron compounds. The dark, shrink-and-crack clay soil described here is characteristic of black soil.",
+    "optionRationales": [
+      "Black soil is associated with Deccan volcanic rock and contains fine clay. It stores moisture and contracts as it dries, producing cracks.",
+      "Desert soil is typically sandy or coarse and generally retains less water. The described clay-rich dark material is not the usual desert soil.",
+      "Mountain soils vary with altitude and slopes. They are not the characteristic dark clayey soil developed in the basaltic Deccan region.",
+      "Red soils obtain their colour from iron compounds. The dark, shrink-and-crack clay soil described here is characteristic of black soil."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original practice (not PYQ). SSC CGL 2026 notice §13.10.2 pp30–31: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Resources and Development, Ch 1, printed p7 (clay-rich black soil, basalt origin and moisture retention): https://www.ncert.nic.in/textbook/pdf/jess101.pdf#page=7; printed p9 (deep cracks in hot weather): https://www.ncert.nic.in/textbook/pdf/jess101.pdf#page=9. Independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-econ-geo-p01-013",
+    "chapterId": "ga-geography",
+    "topicId": "indian-rivers",
+    "objective": "Locate Godavari headwaters at Trimbakeshwar",
+    "difficulty": "easy",
+    "text": "The Godavari River begins near Trimbakeshwar. In which Indian state is this source area?",
+    "options": [
+      "Odisha",
+      "Maharashtra",
+      "Tamil Nadu",
+      "Punjab"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Odisha lies on the eastern coast and is associated with rivers such as the Mahanadi. The Godavari has its source in the Western Ghats farther west.\n\nB. Correct. Trimbakeshwar is in the Western Ghats in Maharashtra. From there the Godavari flows across peninsular India toward the Bay of Bengal.\n\nC. Incorrect. Tamil Nadu contains the lower course and delta of the Kaveri, among other rivers. It is not the location of the Godavari source.\n\nD. Incorrect. Punjab is in northwestern India and is linked with the Indus river system. The Godavari is a peninsular river beginning in Maharashtra.",
+    "optionRationales": [
+      "Odisha lies on the eastern coast and is associated with rivers such as the Mahanadi. The Godavari has its source in the Western Ghats farther west.",
+      "Trimbakeshwar is in the Western Ghats in Maharashtra. From there the Godavari flows across peninsular India toward the Bay of Bengal.",
+      "Tamil Nadu contains the lower course and delta of the Kaveri, among other rivers. It is not the location of the Godavari source.",
+      "Punjab is in northwestern India and is linked with the Indus river system. The Godavari is a peninsular river beginning in Maharashtra."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original practice (not PYQ). SSC CGL 2026 notice §13.10.2 pp30–31: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Journey of a River, Ch 2 p1 (Godavari source): https://ncert.nic.in/textbook/pdf/eeev102.pdf#page=1. Independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-econ-geo-p01-014",
+    "chapterId": "ga-geography",
+    "topicId": "himalayan-landforms",
+    "objective": "Identify intermontane Himalayan longitudinal valley called a dun",
+    "difficulty": "easy",
+    "text": "Dehra Dun is an example of which geographical feature in the Himalayan region?",
+    "options": [
+      "A coastal lagoon",
+      "A high volcanic cone",
+      "A desert sand sea",
+      "A longitudinal valley between the Lesser Himalaya and Shiwalik ranges"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. A coastal lagoon is a water body near the sea separated partly from open water. Dehra Dun is an inland Himalayan valley.\n\nB. Incorrect. A volcanic cone is a raised landform built around a volcanic vent. Dehra Dun is a valley, not a volcanic peak.\n\nC. Incorrect. A desert sand sea is a broad area of dunes in an arid region. Dehra Dun lies in the Himalayan foothill region.\n\nD. Correct. A dun is an elongated valley between the Lesser Himalaya and Shiwalik belt. Dehra Dun is a familiar example.",
+    "optionRationales": [
+      "A coastal lagoon is a water body near the sea separated partly from open water. Dehra Dun is an inland Himalayan valley.",
+      "A volcanic cone is a raised landform built around a volcanic vent. Dehra Dun is a valley, not a volcanic peak.",
+      "A desert sand sea is a broad area of dunes in an arid region. Dehra Dun lies in the Himalayan foothill region.",
+      "A dun is an elongated valley between the Lesser Himalaya and Shiwalik belt. Dehra Dun is a familiar example."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original practice (not PYQ). SSC CGL 2026 notice §13.10.2 pp30–31: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Contemporary India-I, Ch 2 p10 (Himalayan duns and Purvachal): https://www.ncert.nic.in/textbook/pdf/iess102.pdf#page=4. Independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-econ-geo-p01-015",
+    "chapterId": "ga-geography",
+    "topicId": "indian-climate",
+    "objective": "Infer orographic rainfall on windward Western Ghats",
+    "difficulty": "medium",
+    "text": "During the southwest monsoon, moist Arabian Sea air meets the Western Ghats and rises up their western slopes. Why is the coast-facing slope generally wetter than the sheltered inland slope?",
+    "options": [
+      "Rising moist air cools and condenses on the windward slope.",
+      "Air becomes warmer as it rises and therefore produces heavy rain.",
+      "The inland slope always receives direct sea winds first.",
+      "Rain occurs mainly because the mountains are made from volcanic rock."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The mountain barrier forces moisture-bearing air upward. Cooling during ascent allows water vapour to condense and rain on the windward slope. Air descending on the sheltered side can become warmer and drier.\n\nB. Incorrect. Ascending air usually expands and cools rather than directly warming. Cooling encourages condensation.\n\nC. Incorrect. The western slope faces the incoming sea winds in the scenario; the inland slope is sheltered behind the barrier.\n\nD. Incorrect. Rock type alone does not explain the rainfall contrast. Rising moist airflow over the mountain barrier is the relevant process.",
+    "optionRationales": [
+      "The mountain barrier forces moisture-bearing air upward. Cooling during ascent allows water vapour to condense and rain on the windward slope. Air descending on the sheltered side can become warmer and drier.",
+      "Ascending air usually expands and cools rather than directly warming. Cooling encourages condensation.",
+      "The western slope faces the incoming sea winds in the scenario; the inland slope is sheltered behind the barrier.",
+      "Rock type alone does not explain the rainfall contrast. Rising moist airflow over the mountain barrier is the relevant process."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original practice (not PYQ). SSC CGL 2026 notice §13.10.2 pp30–31: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Contemporary India-I, Ch 2 p12 (Peninsular Plateau and Ghats): https://www.ncert.nic.in/textbook/pdf/iess102.pdf#page=6. NCERT geography teacher development guide p106, Fig 4 explains orographic ascent, cooling and condensation: https://ncert.nic.in/dess/pdf/ITPD%20Final%20june%2014.pdf#page=110. Independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-econ-geo-p01-016",
+    "chapterId": "ga-geography",
+    "topicId": "indian-soils",
+    "objective": "Distinguish renewed new river alluvium from old alluvium",
+    "difficulty": "medium",
+    "text": "A village cultivates a low floodplain where river floods frequently leave fresh fine sediment. Which term best describes this relatively new alluvial deposit?",
+    "options": [
+      "Bhangar",
+      "Regur",
+      "Khadar",
+      "Laterite"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Bhangar refers to older alluvial deposits, generally on comparatively older and higher surfaces. The village receives fresh deposits.\n\nB. Incorrect. Regur is black soil associated with the basaltic Deccan. It is not the name for newly deposited floodplain sediment.\n\nC. Correct. Khadar is the younger alluvium laid down on active floodplains. Fresh periodic deposits can renew the supply of fine sediment and nutrients.\n\nD. Incorrect. Laterite develops under strong weathering and leaching in suitable wet climates. It does not mean young floodplain alluvium.",
+    "optionRationales": [
+      "Bhangar refers to older alluvial deposits, generally on comparatively older and higher surfaces. The village receives fresh deposits.",
+      "Regur is black soil associated with the basaltic Deccan. It is not the name for newly deposited floodplain sediment.",
+      "Khadar is the younger alluvium laid down on active floodplains. Fresh periodic deposits can renew the supply of fine sediment and nutrients.",
+      "Laterite develops under strong weathering and leaching in suitable wet climates. It does not mean young floodplain alluvium."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original practice (not PYQ). SSC CGL 2026 notice §13.10.2 pp30–31: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Resources and Development, Ch 1 p7 (old and new alluvium): https://www.ncert.nic.in/textbook/pdf/jess101.pdf#page=7. NCERT Contemporary India-I Ch 2 pp11–12 also describes renewed floodplain deposits: https://www.ncert.nic.in/textbook/pdf/iess102.pdf#page=6. Independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-econ-geo-p01-017",
+    "chapterId": "ga-geography",
+    "topicId": "himalayan-landforms",
+    "objective": "Recognise Patkai-Naga-Manipur-Mizo as components of Purvachal",
+    "difficulty": "medium",
+    "text": "A field guide groups the Patkai, Naga, Manipur and Mizo hills together along India's northeastern hill belt. Which broad landform division is the guide describing?",
+    "options": [
+      "The western coastal plains",
+      "The Central Highlands",
+      "The Indo-Gangetic alluvial plains",
+      "Purvachal (Eastern Hills)"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Western coastal plains are narrow areas along the Arabian Sea coast, far from the northeastern ranges.\n\nB. Incorrect. The Central Highlands are part of the peninsular uplands north of the Deccan. These listed hill ranges belong to the northeastern mountain system.\n\nC. Incorrect. The Indo-Gangetic plains are broad river deposits south of the Himalayas, not this group of parallel eastern hill ranges.\n\nD. Correct. Purvachal refers to the eastern hill system where the Himalayan ranges bend southwards near northeastern India. Patkai, Naga, Manipur and Mizo hills are among its constituent ranges.",
+    "optionRationales": [
+      "Western coastal plains are narrow areas along the Arabian Sea coast, far from the northeastern ranges.",
+      "The Central Highlands are part of the peninsular uplands north of the Deccan. These listed hill ranges belong to the northeastern mountain system.",
+      "The Indo-Gangetic plains are broad river deposits south of the Himalayas, not this group of parallel eastern hill ranges.",
+      "Purvachal refers to the eastern hill system where the Himalayan ranges bend southwards near northeastern India. Patkai, Naga, Manipur and Mizo hills are among its constituent ranges."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original practice (not PYQ). SSC CGL 2026 notice §13.10.2 pp30–31: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Contemporary India-I, Ch 2 p10 (Himalayan duns and Purvachal): https://www.ncert.nic.in/textbook/pdf/iess102.pdf#page=4. Independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-econ-geo-p01-018",
+    "chapterId": "ga-geography",
+    "topicId": "peninsular-plateau",
+    "objective": "Order Meghalaya hill ranges from west to east",
+    "difficulty": "medium",
+    "text": "A mapmaker lists three Meghalaya hill ranges in west-to-east order. Which sequence should appear on that map?",
+    "options": [
+      "Jaintia → Khasi → Garo",
+      "Garo → Khasi → Jaintia",
+      "Khasi → Garo → Jaintia",
+      "Garo → Jaintia → Khasi"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This gives the opposite, east-to-west ordering.\n\nB. Correct. Garo lies in the west, Khasi in the central part and Jaintia toward the east. A useful memory cue is G–K–J as you move east.\n\nC. Incorrect. This places Khasi before Garo even though Garo is the westernmost of the three.\n\nD. Incorrect. The sequence starts correctly with Garo, but Jaintia lies to the east of Khasi, not between Garo and Khasi.",
+    "optionRationales": [
+      "This gives the opposite, east-to-west ordering.",
+      "Garo lies in the west, Khasi in the central part and Jaintia toward the east. A useful memory cue is G–K–J as you move east.",
+      "This places Khasi before Garo even though Garo is the westernmost of the three.",
+      "The sequence starts correctly with Garo, but Jaintia lies to the east of Khasi, not between Garo and Khasi."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original practice (not PYQ). SSC CGL 2026 notice §13.10.2 pp30–31: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Contemporary India-I, Ch 2 p12 (Peninsular Plateau and Ghats): https://www.ncert.nic.in/textbook/pdf/iess102.pdf#page=6. Independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-econ-geo-p01-019",
+    "chapterId": "ga-geography",
+    "topicId": "longitude-time",
+    "objective": "Calculate local mean solar time crossing midnight using longitude difference",
+    "difficulty": "difficult",
+    "text": "At longitude 75° E, the local mean solar time is 11:20 p.m. on Monday. At that same moment, what is the local mean solar time at longitude 92°30′ E? Ignore differences due to political time zones and daylight-saving rules.",
+    "options": [
+      "10:10 p.m. Monday",
+      "12:10 a.m. Tuesday",
+      "12:30 a.m. Tuesday",
+      "11:50 p.m. Monday"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 10:10 p.m. is 70 minutes earlier. The second location is farther east, so its local solar time is later, not earlier.\n\nB. Incorrect. 12:10 a.m. is only 50 minutes later than 11:20 p.m. The longitude difference produces 70 minutes, not 50.\n\nC. Correct. Step 1: 92°30′ E = 92.5° E, so the difference is 92.5 − 75 = 17.5°. Step 2: Earth turns 360° in 24 hours, or 1° in 4 minutes. Thus 17.5 × 4 = 70 minutes = 1 hour 10 minutes. Step 3: The eastern location is ahead. Add 70 minutes to 11:20 p.m.; 40 minutes reach midnight and 30 more give 12:30 a.m. Tuesday.\n\nD. Incorrect. 11:50 p.m. is only 30 minutes later. It does not apply the full 17.5-degree difference. Remember east increases local solar time and west decreases it.",
+    "optionRationales": [
+      "10:10 p.m. is 70 minutes earlier. The second location is farther east, so its local solar time is later, not earlier.",
+      "12:10 a.m. is only 50 minutes later than 11:20 p.m. The longitude difference produces 70 minutes, not 50.",
+      "Step 1: 92°30′ E = 92.5° E, so the difference is 92.5 − 75 = 17.5°. Step 2: Earth turns 360° in 24 hours, or 1° in 4 minutes. Thus 17.5 × 4 = 70 minutes = 1 hour 10 minutes. Step 3: The eastern location is ahead. Add 70 minutes to 11:20 p.m.; 40 minutes reach midnight and 30 more give 12:30 a.m. Tuesday.",
+      "11:50 p.m. is only 30 minutes later. It does not apply the full 17.5-degree difference. Remember east increases local solar time and west decreases it."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original practice (not PYQ). SSC CGL 2026 notice §13.10.2 pp30–31: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT Practical Work in Geography-I, chapter on latitude, longitude and time (Hindi edition), p28 (4 minutes per degree; east ahead): https://ncert.nic.in/textbook/pdf/khgy303.pdf#page=5. Independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  },
+  {
+    "id": "ssc:ga-econ-geo-p01-020",
+    "chapterId": "ga-geography",
+    "topicId": "physical-divisions",
+    "objective": "Evaluate integrated geological, drainage and physiographic statements for India's major divisions",
+    "difficulty": "difficult",
+    "text": "Consider four statements about Indian physiography: I. The Peninsular Plateau is largely an ancient crystalline block with many broad river valleys. II. The Himalayan mountain system is geologically younger, with rivers that cut steep valleys and gorges. III. The major east-flowing peninsular rivers generally form deltas on the Arabian Sea coast. IV. The Indo-Ganga-Brahmaputra Plain consists substantially of sediments deposited in a former geological depression. Which statements are correct?",
+    "options": [
+      "I, II and IV only",
+      "II and III only",
+      "I and III only",
+      "I, II, III and IV"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. I is correct because the peninsular block is old and relatively stable; II is correct because young tectonic Himalayas have fast-flowing rivers and deeply cut valleys; IV is correct because the great northern plain developed as sediments accumulated in a former depression. III is incorrect: major east-flowing rivers such as the Godavari and Krishna form deltas on the Bay of Bengal, not the Arabian Sea. Thus I, II and IV are the complete correct set.\n\nB. Incorrect. II is true, but III is false because east-flowing peninsular rivers generally reach the Bay of Bengal. This choice also leaves out the correct geological statements I and IV.\n\nC. Incorrect. I is correct, but III gives the wrong sea. II and IV are also supported by the geological and geomorphological evidence.\n\nD. Incorrect. This incorrectly includes III, which reverses the east-coast river destination. The other three statements are correct.",
+    "optionRationales": [
+      "I is correct because the peninsular block is old and relatively stable; II is correct because young tectonic Himalayas have fast-flowing rivers and deeply cut valleys; IV is correct because the great northern plain developed as sediments accumulated in a former depression. III is incorrect: major east-flowing rivers such as the Godavari and Krishna form deltas on the Bay of Bengal, not the Arabian Sea. Thus I, II and IV are the complete correct set.",
+      "II is true, but III is false because east-flowing peninsular rivers generally reach the Bay of Bengal. This choice also leaves out the correct geological statements I and IV.",
+      "I is correct, but III gives the wrong sea. II and IV are also supported by the geological and geomorphological evidence.",
+      "This incorrectly includes III, which reverses the east-coast river destination. The other three statements are correct."
+    ],
+    "reviewed": true,
+    "source": {
+      "kind": "original",
+      "reference": "Original practice (not PYQ). SSC CGL 2026 notice §13.10.2 pp30–31: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT India Physical Environment, Ch 2, printed pp8–9 (PDF pp2–3, geological and physiographic contrasts, river valleys and northern plains): https://ncert.nic.in/textbook/pdf/kegy102.pdf#page=2; https://ncert.nic.in/textbook/pdf/kegy102.pdf#page=3. Also NCERT Contemporary India-I, Ch 2 printed p12 (PDF p6, ancient crystalline plateau and broad shallow valleys): https://www.ncert.nic.in/textbook/pdf/iess102.pdf#page=6. Independent review passed."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "practice"
+  }
+]

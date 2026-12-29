@@ -17,6 +17,40 @@ function fixture(){const requests=[],overrides=new Map;const fetchImpl=async url
  invalid(x=>{x.practiceQuestionCount++},/totals/);invalid(x=>{x.chapters.find(c=>c.practiceCount).topics[0].practiceCount++},/counts/);
  invalid(x=>{const a=x.chapters.filter(c=>c.practiceCount>0);a[1].practiceIds[0]=a[0].practiceIds[0]},/Duplicate/);
  invalid(x=>{x.mocks[0].sections.reverse()},/section/);invalid(x=>{x.mocks[0].questionIds[0]=selected.practiceIds[0]},/Duplicate/);
+ const grouped=m.mocks.find(x=>x.id==='mts-2025-cbe-mock-01');assert.ok(grouped,'Reviewed MTS profile is required');
+ {
+  assert.deepEqual(grouped.sections.map(x=>[x.subject,x.count]),[['quant',20],['reasoning',20],['general-awareness',25],['english',25]]);
+  const f2=fixture(),md=await f2.loader.manifest(),d2=await f2.loader.mock(md,grouped.id);
+  assert.equal(f2.requests.length,5);assert.deepEqual(d2.mocks,[v1.mocks.find(x=>x.id===grouped.id)]);
+  assert.deepEqual(S.makeAttempt(d2,grouped.id,1000,'strict').questionOrder,S.makeAttempt(v1,grouped.id,1000,'strict').questionOrder);
+  invalid(x=>{x.mocks.find(z=>z.id===grouped.id).penalty=1},/profile/);
+  invalid(x=>{x.mocks.find(z=>z.id===grouped.id).subjectPenalties[0]=1},/profile/);
+  invalid(x=>{x.mocks.find(z=>z.id===grouped.id).timedWindows[0].minutes=30},/profile/);
+  invalid(x=>{x.mocks.find(z=>z.id===grouped.id).timedWindows[0].subjects.reverse()},/profile/);
+ }
+ const secondMTS=m.mocks.find(x=>x.id==='mts-2025-cbe-mock-02'),thirdCHSL=m.mocks.find(x=>x.id==='chsl-2026-tier1-mock-03');assert.ok(secondMTS&&thirdCHSL,'Both newly reviewed profiles must be published in candidate');
+ for(const target of [secondMTS,thirdCHSL]){
+  const next=fixture(),meta=await next.loader.manifest(),data=await next.loader.mock(meta,target.id);
+  assert.equal(next.requests.length,1+target.sections.length);assert.deepEqual(data.mocks,[v1.mocks.find(x=>x.id===target.id)]);
+  assert.deepEqual(S.makeAttempt(data,target.id,1000,'strict').questionOrder,S.makeAttempt(v1,target.id,1000,'strict').questionOrder);
+ }
+ invalid(x=>{x.mocks[0].subjectPenalties=[.5,.5,.5,.5]},/profile/);
+ const cpo=m.mocks.find(x=>x.id==='cpo-2026-paper1-mock-01');assert.ok(cpo,'Reviewed CPO Paper I is required');
+ assert.deepEqual(cpo.sections.map(x=>[x.subject,x.count]),[['reasoning',25],['general-awareness',25],['quant',25],['english',25]]);
+ const cp=fixture(),cpMeta=await cp.loader.manifest(),cpData=await cp.loader.mock(cpMeta,cpo.id);
+ assert.equal(cp.requests.length,5);assert.deepEqual(cpData.mocks,[v1.mocks.find(x=>x.id===cpo.id)]);
+ assert.deepEqual(S.makeAttempt(cpData,cpo.id,1000,'strict').questionOrder,S.makeAttempt(v1,cpo.id,1000,'strict').questionOrder);
+ invalid(x=>{x.mocks.find(y=>y.id===cpo.id).penalty=.5},/profile/);
+ invalid(x=>{x.mocks.find(y=>y.id===cpo.id).timedWindows=[]},/profile/);
+ invalid(x=>{x.mocks.find(y=>y.id===cpo.id).sections.reverse()},/section/);
+ const m08=m.mocks.find(x=>x.id==='cgl-2026-tier1-mock-08');assert.ok(m08,'Reviewed CGL Mock 08 is required');
+ const mf=fixture(),mm=await mf.loader.manifest(),md=await mf.loader.mock(mm,m08.id);
+ assert.equal(mf.requests.length,5);assert.deepEqual(md.mocks,[v1.mocks.find(x=>x.id===m08.id)]);
+ assert.deepEqual(S.makeAttempt(md,m08.id,1000,'strict').questionOrder,S.makeAttempt(v1,m08.id,1000,'strict').questionOrder);
+ const ch04=m.mocks.find(x=>x.id==='chsl-2026-tier1-mock-04');assert.ok(ch04,'Reviewed CHSL Mock 04 is required');
+ const cf=fixture(),cm=await cf.loader.manifest(),cd=await cf.loader.mock(cm,ch04.id);
+ assert.equal(cf.requests.length,5);assert.deepEqual(cd.mocks,[v1.mocks.find(x=>x.id===ch04.id)]);
+ assert.deepEqual(S.makeAttempt(cd,ch04.id,1000,'strict').questionOrder,S.makeAttempt(v1,ch04.id,1000,'strict').questionOrder);
  const last=target.sections.at(-1).path.split('/').at(-1),bytes=fs.readFileSync(path.join(dir,last));
  const bad=fixture();const badMeta=await bad.loader.manifest();const corrupt=Buffer.from(bytes);corrupt[0]^=1;bad.overrides.set(last,corrupt);await assert.rejects(()=>bad.loader.mock(badMeta,target.id),/digest mismatch/);bad.overrides.set(last,null);await assert.rejects(()=>bad.loader.mock(badMeta,target.id),/unavailable/);bad.overrides.delete(last);assert.equal((await bad.loader.mock(badMeta,target.id)).questions.length,target.questions);
  const modified=fixture(),modifiedMeta=clone(m),first=modifiedMeta.mocks[0].sections[0],old=first.path.split('/').at(-1),rows=JSON.parse(fs.readFileSync(path.join(dir,old),'utf8'));rows[0].mockId='wrong-owner';const changed=Buffer.from(JSON.stringify(rows)+'\n'),digest=SHA(changed),name=digest+'.json';first.path='./ssc-data/v2/'+name;first.sha256=digest;first.byteCount=changed.length;modified.overrides.set(name,changed);await assert.rejects(()=>modified.loader.mock(modifiedMeta,target.id),/membership mismatch/);

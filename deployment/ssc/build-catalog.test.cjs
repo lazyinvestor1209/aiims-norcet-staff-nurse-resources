@@ -13,6 +13,14 @@ if(data.questionCount===440){assert.equal(sha(raw),'9038c2e08465a0e00442a4816f1f
 if(data.questionCount===480){assert.equal(sha(raw),'99cfadd738f0f12507cedfd3f6870733e389146fe4a4bd4f814eea91e2c9d4ae');assert.deepEqual(S.catalogCounts(data),{total:480,practice:180,mock:300,chapters:19,practiceChapters:19,mocks:3});assert.equal(index.questionBatches.length,21);assert.equal(index.mockManifests.length,3);}
 if(data.questionCount===580){assert.equal(sha(raw),'e1942c938a1d16026aa49c5b5593cda6b293520cea9b83659810c91c0c3d4e69');assert.deepEqual(S.catalogCounts(data),{total:580,practice:180,mock:400,chapters:19,practiceChapters:19,mocks:4});assert.equal(index.questionBatches.length,25);assert.equal(index.mockManifests.length,4);}
 if(data.questionCount===620){assert.equal(sha(raw),'dd02e6ae0ae32f781ed2d174117f9122a4e3fef14eaa39db2349ff1913e427ce');assert.deepEqual(S.catalogCounts(data),{total:620,practice:220,mock:400,chapters:19,practiceChapters:19,mocks:4});assert.equal(index.questionBatches.length,27);assert.equal(index.mockManifests.length,4);}
+if(data.questionCount===720){assert.equal(sha(raw),'ace1fac4c3e3c2fc2fb238bde9d54da9b2ee140b25601abec839c20664a7a565');assert.deepEqual(S.catalogCounts(data),{total:720,practice:220,mock:500,chapters:19,practiceChapters:19,mocks:5});assert.equal(index.questionBatches.length,31);assert.equal(index.mockManifests.length,5);}
+if(data.questionCount===940){assert.equal(sha(raw),'a4b8baa8624c4b0486b0ecc670d8714aaf040eee7993562cdfdaf588616c2e5c');assert.deepEqual(S.catalogCounts(data),{total:940,practice:240,mock:700,chapters:19,practiceChapters:19,mocks:7});assert.equal(index.questionBatches.length,40);assert.equal(index.mockManifests.length,7);}
+if(data.questionCount===1140){assert.equal(sha(raw),'81a58fc3fc646b311ff5e02acde6160c79e72bdfb635a391420535fbc5153d57');assert.deepEqual(S.catalogCounts(data),{total:1140,practice:240,mock:900,chapters:19,practiceChapters:19,mocks:9});assert.equal(index.questionBatches.length,48);assert.equal(index.mockManifests.length,9);}
+if(data.questionCount===1230){assert.equal(sha(raw),'4d7f858ddef8ea2e3e70818ea0e173a6bb82584ead97fc829cfaa684c8cf877d');assert.deepEqual(S.catalogCounts(data),{total:1230,practice:240,mock:990,chapters:19,practiceChapters:19,mocks:10});assert.equal(index.questionBatches.length,52);assert.equal(index.mockManifests.length,10);}
+if(data.questionCount===1420){assert.equal(sha(raw),'3bee816101ed89f6fde51a666ebf3e2a06e8e81e690b556afd4aef8066ca9e74');assert.deepEqual(S.catalogCounts(data),{total:1420,practice:240,mock:1180,chapters:19,practiceChapters:19,mocks:12});assert.equal(index.questionBatches.length,60);assert.equal(index.mockManifests.length,12);}
+if(data.questionCount===1520){assert.equal(sha(raw),'f8dba26ccf5d8223d48c71e71355855de54187173a084ac37d600f51a2c46c8a');assert.deepEqual(S.catalogCounts(data),{total:1520,practice:240,mock:1280,chapters:19,practiceChapters:19,mocks:13});assert.equal(index.questionBatches.length,64);assert.equal(index.mockManifests.length,13);}
+if(data.questionCount===1620){assert.equal(sha(raw),'4dee688a89319d0ae90ab347ed1e8d66c1ec2118532a219e661eb030c12fdf8a');assert.deepEqual(S.catalogCounts(data),{total:1620,practice:240,mock:1380,chapters:19,practiceChapters:19,mocks:14});assert.equal(index.questionBatches.length,68);assert.equal(index.mockManifests.length,14);}
+if(data.questionCount===1720){assert.equal(sha(raw),'8e8056bc0fa8ef00b1125ffc6eed6f7beed619f696b90ff069e5432fed229bdf');assert.deepEqual(S.catalogCounts(data),{total:1720,practice:240,mock:1480,chapters:19,practiceChapters:19,mocks:15});assert.equal(index.questionBatches.length,72);assert.equal(index.mockManifests.length,15);}
 // Explicit explanation-only revision: keep the original practice identity, answer keys,
 // exam/source metadata and distractors pinned, without rewriting saved mock snapshots.
 const revisedArithmetic=JSON.parse(files['practice/arith-p02.json']);
@@ -104,7 +112,27 @@ if(data.questionCount===620){
  assert.equal(sha(bundle.manifest),'4b6ed8b60b192df83bb7c5cc86b756a39ffef39dbc0ccd1d4a745f1e71187c2f');
  assert.equal(bundle.files.size,35);
 }
-// Actual filesystem checks in an isolated temporary root: idempotence, stale cleanup,
+if(data.questionCount===720){
+ assert.equal(publicOpts.bytes(bundle.manifest),50491);
+ assert.equal(sha(bundle.manifest),'f0fe651f9cf6ba1e813486f5aba1d4bd834051042906b5a6ab69052b504600ee');
+ assert.equal(bundle.files.size,39);
+}
+if(data.questionCount===940){
+ assert.equal(publicOpts.bytes(bundle.manifest),60026);
+ assert.equal(sha(bundle.manifest),'2f5d08ec8a5c7617013e342a19e3a2dc489fa379bc42d2e7d7b5f9b84ff2059a');
+ assert.equal(bundle.files.size,47);
+}
+if(data.questionCount===1140){
+ assert.equal(publicOpts.bytes(bundle.manifest),67143);
+ assert.equal(sha(bundle.manifest),'03c0c7cbff294e3a5e8463a7b6d3bb470143c8b4d70330a83f512c928904ffec');
+ assert.equal(bundle.files.size,55);
+}
+if(data.questionCount===1230){assert.equal(publicOpts.bytes(bundle.manifest),70719);assert.equal(sha(bundle.manifest),'ff90f1ad95f57a781f62ccf27e35afbd285c2713acc119984ec0051d5eeae5d9');assert.equal(bundle.files.size,59);}
+if(data.questionCount===1420){assert.equal(publicOpts.bytes(bundle.manifest),78178);assert.equal(sha(bundle.manifest),'d0c0bf0f24db63554f32d78bee554cee04817eceab0a561fbea9cb9fb41228f8');assert.equal(bundle.files.size,67);}
+if(data.questionCount===1520){assert.equal(publicOpts.bytes(bundle.manifest),82024);assert.equal(sha(bundle.manifest),'cabd6d2ad80f0605dc05ff557d389b113f792d30fc816ed93c3ce9a970f0884e');assert.equal(bundle.files.size,71);}
+if(data.questionCount===1620){assert.equal(publicOpts.bytes(bundle.manifest),85417);assert.equal(sha(bundle.manifest),'fd65a2a2930f0fd65c706b47db1b122e8b1b2e6adb2bb2bc030b5061cebd4be1');assert.equal(bundle.files.size,75);}
+if(data.questionCount===1720){assert.equal(publicOpts.bytes(bundle.manifest),89198);assert.equal(sha(bundle.manifest),'9d90d6a12af7d0d35814f4113c4489d3992e9cdb8f503bbd1814c6ac1c4f763e');assert.equal(bundle.files.size,79);}
+ // Actual filesystem checks in an isolated temporary root: idempotence, stale cleanup,
 // immutable hash mismatch, and unrecognised/symlink output refusal.
 const temporary=fs.mkdtempSync(path.join(require('node:os').tmpdir(),'ssc-public-test-'));
 try{

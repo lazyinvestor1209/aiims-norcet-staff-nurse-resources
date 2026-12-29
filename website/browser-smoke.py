@@ -886,6 +886,8 @@ def verify_master_series(page, inventory):
         exam.keyboard.press("Escape")
         expect(exam.locator("body > .topbar")).to_be_visible()
         expect(exam.locator("#exam .question")).to_be_visible()
+        expect(exam.locator("#exam .exam-rank-notice")).to_have_count(0)
+        expect(exam.locator(".exam-rank-notice:visible")).to_have_count(0)
         exam.get_by_role("button",name="Enter focus",exact=True).click()
         expect(exam.locator("body > .topbar")).to_be_hidden()
         assert exam.evaluate("document.documentElement.scrollWidth<=window.innerWidth+2")
@@ -1449,6 +1451,8 @@ def verify_exam_switcher(browser):
     expected_chapter_ids={c['id'] for c in practice_chapters}
     expected_study_areas=len({c['subject'] for c in practice_chapters})
     assert expected_chapter_ids and expected_study_areas
+    expected_ssc_series=len({m['seriesId'] for m in manifest['mocks']})
+    assert expected_ssc_series and manifest['questionCount']==manifest['practiceQuestionCount']+manifest['mockQuestionCount']
     for width,height in [(1440,900),(390,844),(320,720)]:
         with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce") as context:
             page=context.new_page()
@@ -1479,7 +1483,7 @@ def verify_exam_switcher(browser):
             page.wait_for_function("""()=>[...document.querySelectorAll('.exam-chooser-grid img.ts-family-image')].every(img=>img.complete&&img.naturalWidth>0&&img.alt==='')""")
             expect(page.get_by_text("Questions solved today",exact=True)).to_be_visible()
             expect(page.get_by_text("Daily study streak",exact=True)).to_be_visible()
-            expect(page.locator(".exam-family-count[data-family=ssc]")).to_have_text("620 questions")
+            expect(page.locator(".exam-family-count[data-family=ssc]")).to_have_text(f"{manifest['questionCount']:,} questions")
             # Cross-exam discovery uses real active records and remains read-only.
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Test series",exact=True).click()
             expect(page.get_by_role("heading",name="Test series",exact=True)).to_be_visible(timeout=30000)
@@ -1493,12 +1497,12 @@ def verify_exam_switcher(browser):
             expect(page.locator(".ts-card[data-status=upcoming] .ts-open")).to_have_count(0)
             expect(page.locator(".ts-card[data-status=upcoming]")).to_have_count(0)
             expected_series=page.evaluate("""async()=>{const data=await (await fetch(\'./study-metrics.json\')).json();return new Set(data.masterSeries.records.map(r=>r.profile)).size}""")
-            expect(page.locator(".ts-result")).to_have_text(str(expected_series+1)+" available series")
+            expect(page.locator(".ts-result")).to_have_text(str(expected_series+expected_ssc_series)+" available series")
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2"),"Test-series catalog overflow"
             if width<600: assert mains.locator(".ts-open").bounding_box()["height"]>=44,"Catalog CTA target too small"
             page.get_by_role("button",name="SSC",exact=True).click()
             expect(page.locator(".ts-card[data-series-id=norcet-mains-practice]")).to_have_count(0)
-            expect(page.locator(".ts-result")).to_have_text("1 available series")
+            expect(page.locator(".ts-result")).to_have_text(f"{expected_ssc_series} available series")
             cgl=page.locator(".ts-card[data-series-id=cgl-2026-tier1]")
             expect(cgl).to_be_visible()
             expect(cgl).to_contain_text("SSC CGL Tier I")
@@ -1512,7 +1516,7 @@ def verify_exam_switcher(browser):
             expect(page.locator(".ts-card")).to_have_count(0)
             expect(page.get_by_text("No published series match this search.",exact=True)).to_be_visible()
             page.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Home",exact=True).click()
-            expect(page.locator(".exam-family-count[data-family=ssc]")).to_have_text("620 questions",timeout=30000)
+            expect(page.locator(".exam-family-count[data-family=ssc]")).to_have_text(f"{manifest['questionCount']:,} questions",timeout=30000)
             fixture=page.evaluate("""p=>{const saved=JSON.stringify([{path:p,stem:'Existing saved question fixture'}]), recent=JSON.stringify([{path:p}]);localStorage.setItem('nursing-marks-v1',saved);localStorage.setItem('nursing-recent-v1',recent);localStorage.setItem('nursing-completion-v1','{}');const day=localDay(),routine=JSON.stringify({days:{[day]:{[p]:['fixture-one','fixture-two']}},banks:{},outcomes:{[day]:{[p]:{'fixture-one':'correct','fixture-two':'incorrect'}}}});localStorage.setItem('nursing-routine-v1',routine);return {saved,recent,routine}}""",sample)
             page.reload(wait_until="domcontentloaded")
             expect(page.get_by_text("Existing saved question fixture",exact=True)).to_be_visible(timeout=30000)
@@ -1524,9 +1528,9 @@ def verify_exam_switcher(browser):
             expect(page.get_by_role("heading",name="SSC Preparation")).to_be_visible()
             expect(page.get_by_text("Existing saved question fixture",exact=True)).to_have_count(0)
             expect(page.locator("#daily-study .daily-total strong")).to_have_text("0 MCQs")
-            expect(page.locator(".hero-mock-series")).to_contain_text("4 published tests")
-            expect(page.locator(".ssc-hero-description")).to_contain_text("220 original practice questions")
-            expect(page.locator(".ssc-hero-description")).to_contain_text("400 additional mock questions")
+            expect(page.locator(".hero-mock-series")).to_contain_text(f"{len(manifest['mocks'])} published tests")
+            expect(page.locator(".ssc-hero-description")).to_contain_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",manifest['practiceQuestionCount'])+" original practice questions")
+            expect(page.locator(".ssc-hero-description")).to_contain_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",manifest['mockQuestionCount'])+" additional mock questions")
             expect(page.locator(".ssc-hero-description")).to_contain_text("Full mock tests are available.")
             # The SSC mock card must sit below the title with a normal-width text column.
             geometry=page.evaluate("""()=>{const hero=document.querySelector('.ssc-hero'),heading=hero.querySelector('h1'),mock=hero.querySelector('.hero-mock-series'),copy=mock.querySelector('.ssc-mock-copy'),arrow=mock.querySelector('.ssc-mock-arrow'),side=hero.querySelector('.studio-hero-side'),r=e=>{const b=e.getBoundingClientRect();return {x:b.x,y:b.y,w:b.width,h:b.height,right:b.right,bottom:b.bottom}};return {heading:r(heading),hero:r(hero),mock:r(mock),copy:r(copy),arrow:r(arrow),side:r(side),children:mock.children.length,columns:getComputedStyle(mock).gridTemplateColumns}}""")
@@ -1668,8 +1672,11 @@ def verify_ssc_full_mock_fixture(browser):
     catalog_path=site/"ssc-catalog.json"
     live_bytes=catalog_path.read_bytes()
     live=json.loads(live_bytes)
-    assert live["questionCount"]==len(live["questions"])==620 and len(live["mocks"])==4
-    assert live["practiceQuestionCount"]==220 and live["mockQuestionCount"]==400
+    live_manifest=json.loads((site/'ssc-data/v2/manifest.json').read_bytes())
+    assert live["questionCount"]==len(live["questions"])==live_manifest["questionCount"]
+    assert live["practiceQuestionCount"]==live_manifest["practiceQuestionCount"] and live["mockQuestionCount"]==live_manifest["mockQuestionCount"]
+    assert len(live["mocks"])==len(live_manifest["mocks"]) and len(live["mocks"])>=4
+    assert live["questionCount"]==live["practiceQuestionCount"]+live["mockQuestionCount"]
     assert live["mocks"][0]["id"]=="cgl-2026-tier1-mock-01"
     payload=json.loads(live_bytes)
     # Retain only a copy of the original P01 practice objects in this isolated fixture.
@@ -2029,12 +2036,12 @@ def verify_ssc_v2_network_and_offline(browser):
                 elif 'mocks=1' in query:
                     expect(page.locator('.ts-result')).to_contain_text('available series',timeout=30000)
                 elif query == 'exam=ssc':
-                    expect(page.locator('#exam-main')).to_contain_text(str(manifest['practiceQuestionCount'])+' original practice questions available.',timeout=30000)
-                    expect(page.locator('#exam-main')).to_contain_text(str(manifest['mockQuestionCount'])+' additional mock questions.',timeout=30000)
+                    expect(page.locator('#exam-main')).to_contain_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",manifest['practiceQuestionCount'])+' original practice questions available.',timeout=30000)
+                    expect(page.locator('#exam-main')).to_contain_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",manifest['mockQuestionCount'])+' additional mock questions.',timeout=30000)
                 elif 'exam=ssc' in query:
-                    expect(page.locator('#exam-main')).to_contain_text(str(manifest['questionCount']),timeout=30000)
+                    expect(page.locator('#exam-main')).to_contain_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",manifest['questionCount']),timeout=30000)
                 else:
-                    expect(page.locator('.exam-family-count[data-family="ssc"]')).to_contain_text(str(manifest['questionCount']),timeout=30000)
+                    expect(page.locator('.exam-family-count[data-family="ssc"]')).to_contain_text(page.evaluate("(n)=>n.toLocaleString('en-IN')",manifest['questionCount']),timeout=30000)
                 assert requested(urls)==['manifest.json'],(query,requested(urls))
                 assert not any('ssc-catalog.json' in url for url in urls)
             urls.clear()
@@ -2088,9 +2095,15 @@ def verify_ssc_v2_network_and_offline(browser):
 def verify_ssc_published_mock(browser):
     """Check four actual SSC mocks in fresh local browser contexts, without interception."""
     data=json.loads((site/"ssc-catalog.json").read_bytes())
-    assert data["questionCount"]==620 and data["practiceQuestionCount"]==220 and data["mockQuestionCount"]==400
-    assert len(data["mocks"])==4
-    mock,mock02,mock03,mock04=data["mocks"]
+    manifest=json.loads((site/'ssc-data/v2/manifest.json').read_bytes())
+    assert data["questionCount"]==len(data["questions"])==manifest["questionCount"]
+    assert data["practiceQuestionCount"]==manifest["practiceQuestionCount"] and data["mockQuestionCount"]==manifest["mockQuestionCount"]
+    assert data["questionCount"]==data["practiceQuestionCount"]+data["mockQuestionCount"]
+    assert len(data["mocks"])==len(manifest["mocks"]) and len(data["mocks"])>=4
+    assert len({qid for m in data["mocks"] for qid in m["questionIds"]})==data["mockQuestionCount"]
+    mock,mock02,mock03,mock04=data["mocks"][:4]
+    ssc_series={m["seriesId"] for m in data["mocks"]}
+    cgl_mocks=[m for m in data["mocks"] if m["seriesId"]=="cgl-2026-tier1"]
     assert mock["id"]=="cgl-2026-tier1-mock-01" and len(mock["questionIds"])==100
     assert mock02["id"]=="cgl-2026-tier1-mock-02" and len(mock02["questionIds"])==100
     assert mock03["id"]=="cgl-2026-tier1-mock-03" and len(mock03["questionIds"])==100
@@ -2110,11 +2123,19 @@ def verify_ssc_published_mock(browser):
             expect(series).to_be_visible(timeout=30000)
             expect(series).to_contain_text("100")
             expect(series).to_contain_text("60 min")
-            expect(page.locator(".ts-result")).to_have_text("1 available series")
+            expect(page.locator(".ts-result")).to_have_text(f"{len(ssc_series)} available series")
+            for series_id in ssc_series:
+                representative=next(m for m in data["mocks"] if m["seriesId"]==series_id)
+                published_series=page.locator(f'.ts-card[data-series-id="{series_id}"]')
+                expect(published_series).to_be_visible()
+                expect(published_series).to_contain_text(representative["seriesTitle"])
+                expect(published_series.get_by_role("link",name="Open series ›",exact=True)).to_have_attribute("href",representative["seriesHref"])
             nursing=page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).sort().map(k=>[k,localStorage.getItem(k)]))""")
             series.get_by_role("link",name="Open series ›",exact=True).click()
             expect(page.locator('[data-ssc-series="cgl-2026-tier1"]')).to_be_visible(timeout=30000)
-            expect(page.locator("[data-ssc-mock]")).to_have_count(4)
+            expect(page.locator("[data-ssc-mock]")).to_have_count(len(cgl_mocks))
+            for published in cgl_mocks:
+                expect(page.locator(f'[data-ssc-mock="{published["id"]}"]')).to_contain_text(published["title"])
             expect(page.locator('[data-ssc-mock="cgl-2026-tier1-mock-04"]')).to_contain_text(mock04["title"])
             expect(page.locator('[data-ssc-mock="cgl-2026-tier1-mock-03"]')).to_contain_text(mock03["title"])
             expect(page.locator('[data-ssc-mock="cgl-2026-tier1-mock-02"]')).to_contain_text(mock02["title"])
@@ -2133,6 +2154,7 @@ def verify_ssc_published_mock(browser):
             ready_button.click()
             active=page.locator(".ssc-mock-exam")
             expect(active).to_have_attribute("data-ssc-mode","strict",timeout=30000)
+            expect(page.locator(".exam-rank-notice")).to_have_count(0)
             expect(active.locator(".ssc-mock-stem")).to_have_text(first["text"])
             for i,opt in enumerate(first["options"]):
                 expect(active.locator(".ssc-option-text").nth(i)).to_have_text("ABCD"[i]+". "+opt)
@@ -2318,9 +2340,9 @@ def verify_ssc_published_mock(browser):
                 ("english-comprehension",None,"ssc:english-p01-008",14),
                 ("ga-history",None,"ssc:ga-p01-001",4),
                 ("ga-polity",None,"ssc:ga-p01-006",13),
-                ("ga-economy",None,"ssc:ga-p01-007",4),
+                ("ga-economy",None,"ssc:ga-p01-007",sum(q.get("purpose","practice")=="practice" and q["chapterId"]=="ga-economy" for q in data["questions"])),
                 ("ga-science",None,"ssc:ga-p01-004",4),
-                ("ga-geography",None,"ssc:ga-p01-005",3),
+                ("ga-geography",None,"ssc:ga-p01-005",sum(q.get("purpose","practice")=="practice" and q["chapterId"]=="ga-geography" for q in data["questions"])),
                 ("ga-culture",None,"ssc:ga-p01-003",12),
                 ("ga-neighbours",None,"ssc:ga-neighbours-p01-001",10),
                 ("ga-static",None,"ssc:ga-static-p01-001",10),
@@ -2352,6 +2374,443 @@ def verify_ssc_published_mock(browser):
             assert page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).sort().map(k=>[k,localStorage.getItem(k)]))""")==nursing
             no_overflow(page)
             print(f"SSC four real 100-question mocks and practice banks {width}x{height}: exact published entry, options, score, reload, practice isolation and separate counts passed.",flush=True)
+            # The separately published CHSL series uses its own profile and exact section order.
+            chsl_mocks=[m for m in data["mocks"] if m["seriesId"]=="chsl-2026-tier1"]
+            if chsl_mocks:
+                chsl=next(m for m in chsl_mocks if m["id"]=="chsl-2026-tier1-mock-01")
+                assert chsl["profileId"]=="chsl-2026-tier1"
+                previous=page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)
+                practice_before=page.evaluate("()=>localStorage.getItem('sarkaripe-exam:ssc:practice:v1')")
+                page.goto(base+"exams.html?exam=ssc&mocks=1&series=chsl-2026-tier1",wait_until="domcontentloaded")
+                expect(page.locator('[data-ssc-series="chsl-2026-tier1"]')).to_be_visible(timeout=30000)
+                expect(page.locator("[data-ssc-mock]")).to_have_count(len(chsl_mocks))
+                expect(page.locator('[data-ssc-mock="cgl-2026-tier1-mock-01"]')).to_have_count(0)
+                card=page.locator(f'[data-ssc-mock="{chsl["id"]}"]')
+                expect(card).to_contain_text(chsl["title"])
+                card.get_by_text("Open test",exact=True).click()
+                expect(page.locator("#ssc-mock-reader")).to_be_visible(timeout=30000)
+                page.get_by_role("button",name="Start test",exact=True).click()
+                dialog=page.locator("dialog.exam-instructions[open]")
+                expect(dialog.get_by_role("heading",name="General instructions",exact=True)).to_be_visible()
+                dialog.get_by_role("button",name="Next",exact=True).click()
+                expect(dialog.locator('input[name="exam-instructions-mode"][value="strict"]')).to_be_checked()
+                dialog.get_by_role("checkbox",name="I have read and understood the instructions.").check()
+                dialog.get_by_role("button",name="I am ready to begin",exact=True).click()
+                active=page.locator(".ssc-mock-exam")
+                expect(active).to_have_attribute("data-ssc-mode","strict",timeout=30000)
+                item=by_id[chsl["questionIds"][0]]
+                assert item["id"]=="ssc:chsl-t1-m01-e01"
+                expect(active.locator(".ssc-mock-stem")).to_have_text(item["text"])
+                for option_index,option in enumerate(item["options"]):
+                    expect(active.locator(".ssc-option-text").nth(option_index)).to_have_text("ABCD"[option_index]+". "+option)
+                expect(active).not_to_contain_text(item["optionRationales"][item["answer"]])
+                active.locator("input[name=ssc-mock-choice]").nth(item["answer"]).check()
+                page.once("dialog",lambda d:d.accept())
+                page.get_by_role("button",name="Submit test",exact=True).click()
+                result=page.locator("#ssc-mock-result")
+                expect(result).to_have_attribute("data-score","2",timeout=30000)
+                expect(result).to_have_attribute("data-right","1")
+                expect(result).to_have_attribute("data-blank","99")
+                after=page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)
+                assert len(after)==len(previous)+1
+                after_by_id={a["id"]:a for a in after}
+                assert all(after_by_id[a["id"]]==a for a in previous),"CHSL changed existing CGL history"
+                fresh=next(a for a in after if a["id"] not in {x["id"] for x in previous})
+                assert fresh["mockId"]==chsl["id"] and fresh["profileId"]=="chsl-2026-tier1"
+                assert [q["id"] for q in fresh["questionOrder"]]==chsl["questionIds"]
+                assert fresh["profileSnapshot"]["subjects"]==["english","reasoning","quant","general-awareness"]
+                assert fresh["profileSnapshot"]["counts"]==[25,25,25,25] and fresh["profileSnapshot"]["mins"]==[15,15,15,15]
+                assert [fresh["profileSnapshot"]["mark"],fresh["profileSnapshot"]["penalty"]]==[2,.5]
+                page.reload(wait_until="domcontentloaded")
+                expect(result).to_have_attribute("data-score","2",timeout=30000)
+                assert page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)==after
+                assert page.evaluate("()=>localStorage.getItem('sarkaripe-exam:ssc:practice:v1')")==practice_before
+                assert page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).sort().map(k=>[k,localStorage.getItem(k)]))""")==nursing
+                no_overflow(page)
+                print(f"CHSL visible independent series, English-first snapshot, score and preserved CGL/Nursing/practice state {width}x{height} passed.",flush=True)
+
+
+
+def verify_mts_grouped_mock(browser):
+    """Real published MTS pattern with two timed windows, distinct scoring and preserved history."""
+    from datetime import datetime, timezone
+    data=json.loads((site/'ssc-catalog.json').read_bytes())
+    mocks=[m for m in data['mocks'] if m['profileId']=='mts-2025-cbe']
+    assert mocks, 'Reviewed MTS grouped-session mock is required'
+    mock=next(m for m in mocks if m['id']=='mts-2025-cbe-mock-01')
+    assert mock['questions']==90 and mock['minutes']==90 and mock['penalty'] is None
+    assert mock['subjectPenalties']==[0,0,1,1]
+    rows={q['id']:q for q in data['questions']}
+    attempt_key='sarkaripe-exam:ssc:attempts:v1'
+    for width,height in [(1440,900),(390,844)]:
+        with browser.new_context(viewport={'width':width,'height':height},is_mobile=width<600,has_touch=width<600,reduced_motion='reduce',service_workers='block') as context:
+            page=context.new_page()
+            page.clock.install(time=datetime(2026,12,29,12,0,tzinfo=timezone.utc))
+            page.goto(base+'exams.html?exam=ssc&mocks=1&series=mts-2025-cbe',wait_until='domcontentloaded')
+            expect(page.locator('[data-ssc-series="mts-2025-cbe"]')).to_be_visible(timeout=30000)
+            expect(page.locator('.exam-rank-notice')).to_be_visible()
+            expect(page.locator('[data-ssc-mock]')).to_have_count(len(mocks))
+            page.evaluate("""()=>localStorage.setItem('nursing-marks-v1','[]')""")
+            nursing=page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).sort().map(k=>[k,localStorage.getItem(k)]))""")
+            def begin(mode):
+                page.locator(f'[data-ssc-mock="{mock["id"]}"]').get_by_text('Open test',exact=True).click()
+                page.get_by_role('button',name='Start test',exact=True).click()
+                dialog=page.locator('dialog.exam-instructions[open]')
+                dialog.get_by_role('button',name='Next',exact=True).click()
+                dialog.locator('input[name="exam-instructions-mode"][value="'+mode+'"]').check()
+                expect(dialog.locator('.exam-instructions-facts')).to_contain_text('Session I: 0 · Session II: −1')
+                expect(dialog).to_contain_text('90')
+                expect(dialog.locator('.exam-instructions-facts')).to_contain_text('Session I: 120 · Session II: 150' if mode=='strict' else '270 combined practice')
+                dialog.get_by_role('checkbox',name='I have read and understood the instructions.').check()
+                dialog.get_by_role('button',name='I am ready to begin',exact=True).click()
+                expect(page.locator('.ssc-mock-exam')).to_have_attribute('data-ssc-mode',mode,timeout=30000)
+                expect(page.locator('.exam-rank-notice')).to_have_count(0)
+            def select(index,correct):
+                active=page.locator('.ssc-mock-exam')
+                if int(active.get_attribute('data-ssc-question-index'))!=index:
+                    details=active.locator('.exam-simulator-palette-disclosure')
+                    if details.count() and details.get_attribute('open') is None:
+                        details.locator('summary').click()
+                    active.locator(f'[data-question-index="{index}"]').click()
+                expect(active).to_have_attribute('data-ssc-question-index',str(index))
+                q=rows[mock['questionIds'][index]]
+                expect(active.locator('.ssc-mock-stem')).to_have_text(q['text'])
+                active.locator('input[name=ssc-mock-choice]').nth(q['answer'] if correct else (q['answer']+1)%4).check()
+            def attempts():
+                return page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)
+            begin('strict')
+            expect(page.locator('.ssc-mock-header-copy')).to_contain_text('Session 1 of 2')
+            select(0,True);select(20,False)
+            locked=page.locator('.ssc-mock-exam [data-question-index="40"]')
+            if locked.count(): expect(locked).to_be_disabled()
+            started=attempts()[0]['startedAt']
+            page.clock.fast_forward(max(0,int(started+45*60000-page.evaluate('Date.now()'))+1100))
+            expect(page.locator('.ssc-mock-header-copy')).to_contain_text('Session 2 of 2',timeout=10000)
+            locked=page.locator('.ssc-mock-exam [data-question-index="20"]')
+            if locked.count(): expect(locked).to_be_disabled()
+            select(40,True);select(65,False)
+            page.once('dialog',lambda d:d.accept())
+            page.get_by_role('button',name='Submit test',exact=True).click()
+            result=page.locator('#ssc-mock-result')
+            expect(result).to_have_attribute('data-score','2',timeout=30000)
+            expect(result).to_have_attribute('data-right','2')
+            expect(result).to_contain_text('Session I · 3 / 120')
+            expect(result).to_contain_text('Session II · 2 / 150')
+            strict=attempts()[0];assert strict['profileSnapshot']['mins']==[] and len(strict['profileSnapshot']['timedWindows'])==2
+            page.reload(wait_until='domcontentloaded')
+            expect(result).to_have_attribute('data-score','2',timeout=30000)
+            assert attempts()==[strict]
+            page.goto(base+'exams.html?exam=ssc&mocks=1&series=mts-2025-cbe',wait_until='domcontentloaded')
+            begin('flexible')
+            expect(page.locator('#ssc-mock-section-timer:visible')).to_have_count(0)
+            select(89,True);select(0,True);select(20,False);select(40,False)
+            page.get_by_role('button',name='Pause timer',exact=True).click()
+            paused=next(a for a in attempts() if a['mode']=='flexible')
+            page.clock.fast_forward(60000)
+            assert next(a for a in attempts() if a['mode']=='flexible')['elapsedMs']==paused['elapsedMs']
+            page.get_by_role('button',name='Resume timer',exact=True).click()
+            page.once('dialog',lambda d:d.accept())
+            page.get_by_role('button',name='Submit test',exact=True).click()
+            expect(result).to_have_attribute('data-score','5',timeout=30000)
+            expect(result).to_contain_text('Combined practice score')
+            expect(result).to_contain_text('5 / 270')
+            assert next(a for a in attempts() if a['mode']=='strict')==strict
+            prior=attempts()
+            page.goto(base+'exams.html?exam=ssc&mocks=1&series=mts-2025-cbe',wait_until='domcontentloaded')
+            begin('strict')
+            new_attempt=next(a for a in attempts() if a['id'] not in {x['id'] for x in prior})
+            page.clock.fast_forward(max(0,int(new_attempt['startedAt']+90*60000-page.evaluate('Date.now()'))+1100))
+            expect(result).to_have_attribute('data-score','0',timeout=30000)
+            expect(result).to_have_attribute('data-blank','90')
+            finished=next(a for a in attempts() if a['id']==new_attempt['id'])
+            assert finished['result']['elapsedMs']==90*60000 and finished['result']['blank']==90
+            assert all(next(a for a in attempts() if a['id']==old['id'])==old for old in prior)
+            assert page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).sort().map(k=>[k,localStorage.getItem(k)]))""")==nursing
+            no_overflow(page)
+            print(f'MTS real grouped sessions and strict/flexible score preservation {width}x{height} passed.',flush=True)
+
+
+def verify_cpo_scalar_mock(browser):
+    """Real CPO 2026 Paper I: four official scalar windows and immutable learner results."""
+    from datetime import datetime, timezone
+    data=json.loads((site/'ssc-catalog.json').read_bytes())
+    cpo=[m for m in data['mocks'] if m['profileId']=='cpo-2026-paper1']
+    assert cpo, 'Reviewed CPO Paper I candidate is required'
+    mock=next(m for m in cpo if m['id']=='cpo-2026-paper1-mock-01')
+    assert (mock['questions'],mock['minutes'],mock['correctMarks'],mock['penalty'])==(100,60,1,.25)
+    assert 'timedWindows' not in mock and 'subjectPenalties' not in mock
+    rows={q['id']:q for q in data['questions']}
+    attempt_key='sarkaripe-exam:ssc:attempts:v1'
+    for width,height in [(1440,900),(390,844)]:
+        with browser.new_context(viewport={'width':width,'height':height},is_mobile=width<600,has_touch=width<600,reduced_motion='reduce',service_workers='block') as context:
+            page=context.new_page()
+            page.clock.install(time=datetime(2026,12,29,12,0,tzinfo=timezone.utc))
+            series_url=base+'exams.html?exam=ssc&mocks=1&series=cpo-2026-paper1'
+            page.goto(series_url,wait_until='domcontentloaded')
+            expect(page.locator('[data-ssc-series="cpo-2026-paper1"]')).to_be_visible(timeout=30000)
+            expect(page.locator('.exam-rank-notice')).to_be_visible()
+            expect(page.locator('[data-ssc-mock]')).to_have_count(len(cpo))
+            page.evaluate("""()=>localStorage.setItem('nursing-marks-v1','[]')""")
+            nursing=page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).sort().map(k=>[k,localStorage.getItem(k)]))""")
+            def attempts():
+                return page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)
+            def begin(mode):
+                page.locator(f'[data-ssc-mock="{mock["id"]}"]').get_by_text('Open test',exact=True).click()
+                page.get_by_role('button',name='Start test',exact=True).click()
+                dialog=page.locator('dialog.exam-instructions[open]')
+                dialog.get_by_role('button',name='Next',exact=True).click()
+                dialog.locator('input[name="exam-instructions-mode"][value="'+mode+'"]').check()
+                for label,value in [('Questions','100'),('Time limit','60 min'),('Maximum marks','100'),('Correct answer','+1'),('Incorrect answer','−0.25')]:
+                    fact=dialog.locator('.exam-instructions-facts > div').filter(has=page.get_by_text(label,exact=True))
+                    expect(fact.locator('dd')).to_have_text(value)
+                expect(dialog.locator('a[href*="Notice_of_adv_CAPF_2026.pdf"]')).to_have_count(1)
+                expect(dialog).to_contain_text('English-only, standard-time practice')
+                dialog.get_by_role('checkbox',name='I have read and understood the instructions.').check()
+                dialog.get_by_role('button',name='I am ready to begin',exact=True).click()
+                expect(page.locator('.ssc-mock-exam')).to_have_attribute('data-ssc-mode',mode,timeout=30000)
+                expect(page.locator('.exam-rank-notice')).to_have_count(0)
+            def select(index,correct):
+                active=page.locator('.ssc-mock-exam')
+                if int(active.get_attribute('data-ssc-question-index'))!=index:
+                    detail=active.locator('.exam-simulator-palette-disclosure')
+                    if detail.count() and detail.get_attribute('open') is None:
+                        detail.locator('summary').click()
+                    active.locator(f'[data-question-index="{index}"]').click()
+                expect(active).to_have_attribute('data-ssc-question-index',str(index))
+                q=rows[mock['questionIds'][index]]
+                expect(active.locator('.ssc-mock-stem')).to_have_text(q['text'])
+                active.locator('input[name=ssc-mock-choice]').nth(q['answer'] if correct else (q['answer']+1)%4).check()
+            def locked(index):
+                loc=page.locator(f'.ssc-mock-exam [data-question-index="{index}"]')
+                if loc.count():
+                    expect(loc).to_be_disabled()
+            def jump(timestamp):
+                page.clock.fast_forward(max(0,int(timestamp-page.evaluate('Date.now()'))+1100))
+            begin('strict')
+            start=attempts()[0]['startedAt']
+            expect(page.locator('#ssc-mock-section-timer')).to_be_visible()
+            expect(page.get_by_role('button',name='Pause timer',exact=True)).to_have_count(0)
+            for i in range(4):
+                if i:
+                    jump(start+i*15*60000)
+                expect(page.locator('.ssc-mock-header-copy')).to_contain_text(f'Section {i+1} of 4',timeout=10000)
+                first=25*i
+                if first:
+                    locked(first-1)
+                if i<3:
+                    locked(first+25)
+                select(first,True);select(first+1,False)
+            jump(start+60*60000)
+            result=page.locator('#ssc-mock-result')
+            expect(result).to_have_attribute('data-score','3',timeout=30000)
+            expect(result).to_have_attribute('data-right','4')
+            expect(result).to_have_attribute('data-wrong','4')
+            expect(result).to_have_attribute('data-blank','92')
+            strict=attempts()[0]
+            assert strict['result']['elapsedMs']==60*60000 and [x['score'] for x in strict['result']['sections']]==[.75,.75,.75,.75]
+            assert strict['profileSnapshot']['subjects']==['reasoning','general-awareness','quant','english']
+            assert strict['profileSnapshot']['qualifying']==[] and strict['profileSnapshot']['penalty']==.25
+            page.reload(wait_until='domcontentloaded')
+            expect(result).to_have_attribute('data-score','3',timeout=30000)
+            assert attempts()==[strict]
+            page.goto(series_url,wait_until='domcontentloaded')
+            begin('flexible')
+            expect(page.locator('#ssc-mock-section-timer:visible')).to_have_count(0)
+            select(99,True);select(0,False)
+            page.get_by_role('button',name='Pause timer',exact=True).click()
+            paused=next(a for a in attempts() if a['mode']=='flexible')
+            page.clock.fast_forward(60000)
+            assert next(a for a in attempts() if a['mode']=='flexible')['elapsedMs']==paused['elapsedMs']
+            page.get_by_role('button',name='Resume timer',exact=True).click()
+            page.once('dialog',lambda d:d.accept())
+            page.get_by_role('button',name='Submit test',exact=True).click()
+            expect(result).to_have_attribute('data-score','0.75',timeout=30000)
+            expect(result).to_have_attribute('data-blank','98')
+            prior=attempts()
+            page.goto(series_url,wait_until='domcontentloaded')
+            begin('strict')
+            blank=next(a for a in attempts() if a['id'] not in {x['id'] for x in prior})
+            jump(blank['startedAt']+60*60000)
+            expect(result).to_have_attribute('data-score','0',timeout=30000)
+            expect(result).to_have_attribute('data-blank','100')
+            assert all(next(a for a in attempts() if a['id']==old['id'])==old for old in prior)
+            assert page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).sort().map(k=>[k,localStorage.getItem(k)]))""")==nursing
+            no_overflow(page)
+            print(f'CPO real scalar profile all four boundaries, expiry, mixed answers and flexible pause {width}x{height} passed.',flush=True)
+
+
+def verify_cgl_m08_mock(browser):
+    """Actual published Mock 08 start and immutable result, separately on desktop and phone."""
+    data=json.loads((site/'ssc-catalog.json').read_bytes())
+    mock=next(m for m in data['mocks'] if m['id']=='cgl-2026-tier1-mock-08')
+    rows={q['id']:q for q in data['questions']}
+    attempt_key='sarkaripe-exam:ssc:attempts:v1'
+    for width,height in [(1440,900),(390,844)]:
+        with browser.new_context(viewport={'width':width,'height':height},is_mobile=width<600,has_touch=width<600,reduced_motion='reduce',service_workers='block') as context:
+            page=context.new_page()
+            page.goto(base+'exams.html?exam=ssc&mocks=1&series=cgl-2026-tier1',wait_until='domcontentloaded')
+            card=page.locator('[data-ssc-mock="cgl-2026-tier1-mock-08"]')
+            expect(card).to_be_visible(timeout=30000)
+            expect(card).to_contain_text(mock['title'])
+            expect(page.locator('.exam-rank-notice')).to_be_visible()
+            page.evaluate("""()=>localStorage.setItem('nursing-marks-v1','[]')""")
+            nursing=page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).sort().map(k=>[k,localStorage.getItem(k)]))""")
+            card.get_by_text('Open test',exact=True).click()
+            page.get_by_role('button',name='Start test',exact=True).click()
+            dialog=page.locator('dialog.exam-instructions[open]')
+            dialog.get_by_role('button',name='Next',exact=True).click()
+            expect(dialog.locator('input[name="exam-instructions-mode"][value="strict"]')).to_be_checked()
+            dialog.get_by_role('checkbox',name='I have read and understood the instructions.').check()
+            dialog.get_by_role('button',name='I am ready to begin',exact=True).click()
+            active=page.locator('.ssc-mock-exam')
+            expect(active).to_have_attribute('data-ssc-mode','strict',timeout=30000)
+            expect(page.locator('.exam-rank-notice')).to_have_count(0)
+            for index,correct in [(0,True),(1,False)]:
+                q=rows[mock['questionIds'][index]]
+                expect(active.locator('.ssc-mock-stem')).to_have_text(q['text'])
+                for j,opt in enumerate(q['options']):
+                    expect(active.locator('.ssc-option-text').nth(j)).to_have_text('ABCD'[j]+'. '+opt)
+                active.locator('input[name=ssc-mock-choice]').nth(q['answer'] if correct else (q['answer']+1)%4).check()
+                if index==0: page.get_by_role('button',name='Next question',exact=True).click()
+            page.once('dialog',lambda d:d.accept())
+            page.get_by_role('button',name='Submit test',exact=True).click()
+            result=page.locator('#ssc-mock-result')
+            expect(result).to_have_attribute('data-score','1.5',timeout=30000)
+            expect(result).to_have_attribute('data-right','1')
+            expect(result).to_have_attribute('data-wrong','1')
+            expect(result).to_have_attribute('data-blank','98')
+            saved=page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)
+            assert len(saved)==1 and saved[0]['mockId']==mock['id'] and [q['id'] for q in saved[0]['questionOrder']]==mock['questionIds']
+            page.reload(wait_until='domcontentloaded')
+            expect(result).to_have_attribute('data-score','1.5',timeout=30000)
+            assert page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)==saved
+            assert page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).sort().map(k=>[k,localStorage.getItem(k)]))""")==nursing
+            no_overflow(page)
+            print(f'CGL M08 actual start, exact options, scoring and persisted review {width}x{height} passed.',flush=True)
+
+
+def verify_progress_filter_loading(browser):
+    # Hold the inventory fetch explicitly. No timing/sleep assumptions or shared learner state.
+    gate = """(() => {
+      const original=window.fetch.bind(window);
+      let release;
+      const hold=new Promise(resolve=>release=resolve);
+      window.__releaseProgressMetrics=()=>release();
+      window.fetch=(input,init)=>{
+        const path=new URL(typeof input==='string'?input:input.url||String(input),location.href).pathname;
+        if(path.endsWith('/study-metrics.json')){
+          window.__progressMetricsHeld=true;
+          return hold.then(()=>original(input,init));
+        }
+        return original(input,init);
+      };
+    })()"""
+    sample="Chapters/Respiratory-System/MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md"
+    for width,height in [(1440,900),(390,844)]:
+        with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="reduce") as ctx:
+            ctx.add_init_script(gate)
+            page=ctx.new_page()
+            page.goto(base+"?progress=1&chapter=Respiratory-System",wait_until="domcontentloaded")
+            page.wait_for_function("window.__progressMetricsHeld===true")
+            expect(page.locator("#progress-page")).to_be_visible()
+            expect(page.locator("#progress-list")).to_have_attribute("aria-busy","true")
+            expect(page.locator("#progress-status")).to_have_text("Loading study checklist…")
+            for control in ("#progress-filter-toggle","#progress-chapter","#progress-kind","#progress-search","#progress-filter","#clear-progress","#reset-progress"):
+                expect(page.locator(control)).to_be_disabled()
+            # A disabled native click cannot open the panel or drop a user selection during boot.
+            page.locator("#progress-filter-toggle").evaluate("(e)=>e.click()")
+            expect(page.locator("#progress-filter-toggle")).to_have_attribute("aria-expanded","false")
+            expect(page.locator("#progress-filter-panel")).not_to_have_attribute("open","")
+            page.evaluate("window.__releaseProgressMetrics()")
+            expect(page.locator("#progress-list")).to_have_attribute("aria-busy","false",timeout=30000)
+            expect(page.locator("#progress-filter-toggle")).to_be_enabled()
+            expect(page.locator("#progress-chapter")).to_have_value("Respiratory-System")
+            expect(page.locator(".completion-chapter")).to_have_count(1)
+            # A single genuine checked resource in this isolated test context.
+            expand_folders(page,"progress","mcq")
+            bank=page.locator(".completion-resource input[data-progress-path="+json.dumps(sample)+"]")
+            expect(bank).to_be_visible()
+            bank.check()
+            expect(bank).to_be_checked()
+            page.locator("#progress-filter-toggle").click()
+            page.locator("#progress-filter").select_option("done")
+            expect(page.locator("#progress-filter")).to_have_value("done")
+            expand_folders(page,"progress","mcq")
+            expect(page.locator("#progress-filter")).to_have_value("done")
+            expect(page.locator(".completion-resource")).to_have_count(1)
+            expect(page.locator(".completion-resource input[data-progress-path]")).to_have_attribute("data-progress-path",sample)
+            no_overflow(page)
+            # URL-backed video filters share initialization; preserve their requested state.
+            page.goto(base+"?progress=1&chapter=Respiratory-System&kind=videos&videoStatus=pending",wait_until="domcontentloaded")
+            page.wait_for_function("window.__progressMetricsHeld===true")
+            expect(page.locator("#progress-filter")).to_be_disabled()
+            page.evaluate("window.__releaseProgressMetrics()")
+            expect(page.locator("#progress-list")).to_have_attribute("aria-busy","false",timeout=30000)
+            expect(page.locator("#progress-kind")).to_have_value("videos")
+            expect(page.locator("#progress-filter")).to_have_value("pending")
+            expect(page.locator("#progress-chapter")).to_have_value("Respiratory-System")
+            no_overflow(page)
+            # Failed inventory must leave controls inert and reveal a truthful status.
+            page.route("**/study-metrics.json*",lambda route:route.abort())
+            page.goto(base+"?progress=1&chapter=Respiratory-System",wait_until="domcontentloaded")
+            page.wait_for_function("window.__progressMetricsHeld===true")
+            page.evaluate("window.__releaseProgressMetrics()")
+            expect(page.locator("#progress-list")).to_have_attribute("aria-busy","false",timeout=30000)
+            expect(page.locator("#progress-status")).to_have_text("Study inventory unavailable. Your saved progress is unchanged.")
+            expect(page.locator("#progress-filter-toggle")).to_be_disabled()
+            expect(page.locator("#reset-progress")).to_be_disabled()
+            expect(page.locator(".completion-resource")).to_have_count(0)
+    print("Progress loading gate: delayed and failed inventory, disabled early controls, exact completed filter and video URL state passed at 1440/390.",flush=True)
+
+
+def verify_chsl_m04_mock(browser):
+    """Actual published CHSL Mock 04 start and immutable result, separately on desktop and phone."""
+    data=json.loads((site/'ssc-catalog.json').read_bytes())
+    mock=next(m for m in data['mocks'] if m['id']=='chsl-2026-tier1-mock-04')
+    rows={q['id']:q for q in data['questions']}
+    attempt_key='sarkaripe-exam:ssc:attempts:v1'
+    for width,height in [(1440,900),(390,844)]:
+        with browser.new_context(viewport={'width':width,'height':height},is_mobile=width<600,has_touch=width<600,reduced_motion='reduce',service_workers='block') as context:
+            page=context.new_page()
+            page.goto(base+'exams.html?exam=ssc&mocks=1&series=chsl-2026-tier1',wait_until='domcontentloaded')
+            card=page.locator('[data-ssc-mock="chsl-2026-tier1-mock-04"]')
+            expect(card).to_be_visible(timeout=30000)
+            expect(card).to_contain_text(mock['title'])
+            expect(page.locator('.exam-rank-notice')).to_be_visible()
+            page.evaluate("""()=>localStorage.setItem('nursing-marks-v1','[]')""")
+            nursing=page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).sort().map(k=>[k,localStorage.getItem(k)]))""")
+            card.get_by_text('Open test',exact=True).click()
+            page.get_by_role('button',name='Start test',exact=True).click()
+            dialog=page.locator('dialog.exam-instructions[open]')
+            dialog.get_by_role('button',name='Next',exact=True).click()
+            expect(dialog.locator('input[name="exam-instructions-mode"][value="strict"]')).to_be_checked()
+            dialog.get_by_role('checkbox',name='I have read and understood the instructions.').check()
+            dialog.get_by_role('button',name='I am ready to begin',exact=True).click()
+            active=page.locator('.ssc-mock-exam')
+            expect(active).to_have_attribute('data-ssc-mode','strict',timeout=30000)
+            expect(page.locator('.exam-rank-notice')).to_have_count(0)
+            for index,correct in [(0,True),(1,False)]:
+                q=rows[mock['questionIds'][index]]
+                expect(active.locator('.ssc-mock-stem')).to_have_text(q['text'])
+                for j,opt in enumerate(q['options']):
+                    expect(active.locator('.ssc-option-text').nth(j)).to_have_text('ABCD'[j]+'. '+opt)
+                active.locator('input[name=ssc-mock-choice]').nth(q['answer'] if correct else (q['answer']+1)%4).check()
+                if index==0: page.get_by_role('button',name='Next question',exact=True).click()
+            page.once('dialog',lambda d:d.accept())
+            page.get_by_role('button',name='Submit test',exact=True).click()
+            result=page.locator('#ssc-mock-result')
+            expect(result).to_have_attribute('data-score','1.5',timeout=30000)
+            expect(result).to_have_attribute('data-right','1')
+            expect(result).to_have_attribute('data-wrong','1')
+            expect(result).to_have_attribute('data-blank','98')
+            saved=page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)
+            assert len(saved)==1 and saved[0]['mockId']==mock['id'] and [q['id'] for q in saved[0]['questionOrder']]==mock['questionIds']
+            page.reload(wait_until='domcontentloaded')
+            expect(result).to_have_attribute('data-score','1.5',timeout=30000)
+            assert page.evaluate("k=>JSON.parse(localStorage.getItem(k)||'[]')",attempt_key)==saved
+            assert page.evaluate("""()=>Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('nursing-')).sort().map(k=>[k,localStorage.getItem(k)]))""")==nursing
+            no_overflow(page)
+            print(f'CHSL M04 actual start, exact options, scoring and persisted review {width}x{height} passed.',flush=True)
 
 
 def verify_stable_workspace_paint(browser):
@@ -2425,10 +2884,15 @@ try:
     with sync_playwright() as p:
         browser = p.chromium.launch()
         verify_stable_workspace_paint(browser)
+        verify_progress_filter_loading(browser)
         verify_exam_switcher(browser)
         verify_ssc_full_mock_fixture(browser)
         verify_ssc_v2_network_and_offline(browser)
         verify_ssc_published_mock(browser)
+        verify_mts_grouped_mock(browser)
+        verify_cpo_scalar_mock(browser)
+        verify_cgl_m08_mock(browser)
+        verify_chsl_m04_mock(browser)
         verify_study_backup(browser)
         desktop = browser.new_context(viewport={"width": 1440, "height": 900})
         page = desktop.new_page()

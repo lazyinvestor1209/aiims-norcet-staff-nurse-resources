@@ -100,6 +100,10 @@ html body[data-mock-session=active][data-mock-focus=true] .exam-header{top:0}
 
 /* Shared exam card contract. The surrounding catalog owns filters, profiles,
  * featured tests and history; these components are also usable in static HTML. */
+/* Catalog-only status, shared by every exam family. Not a button or link. */
+.exam-rank-notice{display:flex;flex-wrap:wrap;align-items:center;gap:5px 10px;box-sizing:border-box;min-width:0;max-width:100%;margin:0 0 10px;padding:7px 10px;border:1px solid var(--line);border-radius:var(--panel-radius,12px);background:var(--paper);color:var(--ink)}
+.exam-rank-label{display:inline-flex;align-items:center;min-width:0;max-width:100%;padding:4px 7px;border-radius:7px;background:var(--ds-action-subtle,var(--accent-bg));color:var(--ink);font:700 12px/1.35 var(--ui-font,system-ui,sans-serif);overflow-wrap:anywhere}
+.exam-rank-notice .exam-rank-copy{min-width:0;margin:0;color:var(--ink);font:400 12px/1.4 var(--ui-font,system-ui,sans-serif);overflow-wrap:anywhere}
 .exam-series-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:9px;align-items:start;min-width:0}
 .exam-series-card{display:grid;gap:7px;min-width:0;padding:11px;border:1px solid var(--line);border-radius:var(--panel-radius,12px);background:color-mix(in srgb,var(--paper) 86%,var(--ds-action-subtle,var(--accent-bg)));color:var(--ink);box-shadow:0 1px 5px color-mix(in srgb,var(--ink) 6%,transparent)}
 html.studio-react body:is(.master-series-page,.exam-workspace-page) .exam-series-grid>.exam-series-card{display:grid;grid-template-columns:minmax(0,1fr);gap:7px;align-items:start;padding:11px;background:color-mix(in srgb,var(--paper) 86%,var(--ds-action-subtle));border:1px solid var(--line);border-radius:var(--panel-radius,12px)}
