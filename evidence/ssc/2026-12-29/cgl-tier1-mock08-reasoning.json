@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:cgl-t1-m08-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "semantic-analogy",
+    "objective": "Match a process of restoring a damaged object to the corresponding process for a different object",
+    "difficulty": "easy",
+    "text": "A mechanic repairs a damaged bicycle. Which action has the same restoration relationship to a torn piece of cloth?",
+    "options": [
+      "Mending the cloth",
+      "Measuring the cloth",
+      "Buying new cloth",
+      "Folding the cloth"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Repairing restores a damaged bicycle to usable condition; mending restores torn cloth. Both actions address an existing fault.",
+      "Measuring determines its dimensions but does not repair the tear.",
+      "Buying replaces rather than restores the damaged item.",
+      "Folding changes its shape or arrangement but leaves the tear unrepaired."
+    ],
+    "rationale": "A. Correct. Repairing restores a damaged bicycle to usable condition; mending restores torn cloth. Both actions address an existing fault.\n\nB. Incorrect. Measuring determines its dimensions but does not repair the tear.\n\nC. Incorrect. Buying replaces rather than restores the damaged item.\n\nD. Incorrect. Folding changes its shape or arrangement but leaves the tear unrepaired.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Continue a sequence alternating squaring the current term and adding one",
+    "difficulty": "easy",
+    "text": "Find the next term: 2, 4, 5, 25, 26, ?",
+    "options": [
+      "27",
+      "625",
+      "676",
+      "52"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This adds one again, whereas the operations alternate.",
+      "625=25², but the term to square is 26.",
+      "The rule alternates squaring and adding 1: 2²=4; 4+1=5; 5²=25; 25+1=26. The next action is squaring: 26²=676.",
+      "This doubles 26, not squares it."
+    ],
+    "rationale": "A. Incorrect. This adds one again, whereas the operations alternate.\n\nB. Incorrect. 625=25², but the term to square is 26.\n\nC. Correct. The rule alternates squaring and adding 1: 2²=4; 4+1=5; 5²=25; 25+1=26. The next action is squaring: 26²=676.\n\nD. Incorrect. This doubles 26, not squares it.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "letter-series",
+    "objective": "Continue a letter series taking the second letter of successive fixed-size alphabet blocks",
+    "difficulty": "easy",
+    "text": "Divide the English alphabet into consecutive groups of four letters: ABCD, EFGH, IJKL, MNOP, QRST, UVWX. Select the second letter of each group. What follows B, F, J, N, R?",
+    "options": [
+      "U",
+      "W",
+      "T",
+      "V"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "U is the first letter of UVWX, not the second.",
+      "W is the third letter of UVWX.",
+      "T is the fourth letter of the preceding group QRST.",
+      "The next group is UVWX and its second letter is V. Equivalently the selected letters advance four alphabet positions each time: B(2), F(6), J(10), N(14), R(18), V(22)."
+    ],
+    "rationale": "A. Incorrect. U is the first letter of UVWX, not the second.\n\nB. Incorrect. W is the third letter of UVWX.\n\nC. Incorrect. T is the fourth letter of the preceding group QRST.\n\nD. Correct. The next group is UVWX and its second letter is V. Equivalently the selected letters advance four alphabet positions each time: B(2), F(6), J(10), N(14), R(18), V(22).",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Encode a word with two statistics in order: number of distinct consonants and total number of consonant positions",
+    "difficulty": "easy",
+    "text": "A code writes first the number of distinct consonant letters in a word, then the total number of consonant positions. For example, LEVEL is coded 23 because L,V are two distinct consonants and L,V,L occupy three positions. How is SUCCESS coded?",
+    "options": [
+      "35",
+      "57",
+      "52",
+      "25"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This overcounts distinct consonants; S and C are the only consonant letters present.",
+      "Five is the consonant-position count and seven is total letter count, not the required pair.",
+      "This reverses the two required counts.",
+      "SUCCESS is S,U,C,C,E,S,S. Consonant positions are S,C,C,S,S, five in total. Distinct consonants are S and C, only two, so the code is 25."
+    ],
+    "rationale": "A. Incorrect. This overcounts distinct consonants; S and C are the only consonant letters present.\n\nB. Incorrect. Five is the consonant-position count and seven is total letter count, not the required pair.\n\nC. Incorrect. This reverses the two required counts.\n\nD. Correct. SUCCESS is S,U,C,C,E,S,S. Consonant positions are S,C,C,S,S, five in total. Distinct consonants are S and C, only two, so the code is 25.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-classification",
+    "objective": "Identify a non-rectangular non-rhombus parallelogram by its half-turn symmetry without mirror symmetry",
+    "difficulty": "easy",
+    "text": "Which described plane figure has rotational symmetry under a 180° turn but no line of reflection symmetry?",
+    "options": [
+      "A square",
+      "A parallelogram with unequal adjacent sides and no right angle",
+      "A non-square rectangle",
+      "An isosceles triangle with unequal base and sides"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "A square has 180° rotational symmetry but also four reflection axes.",
+      "A general oblique parallelogram maps to itself under a 180° rotation about its diagonal intersection. Unequal adjacent sides exclude a rhombus, and no right angle excludes a rectangle; it has no reflection axis.",
+      "A rectangle turns 180° onto itself, but has two reflection axes.",
+      "Such a triangle has one reflection axis and does not map onto itself under a half-turn."
+    ],
+    "rationale": "A. Incorrect. A square has 180° rotational symmetry but also four reflection axes.\n\nB. Correct. A general oblique parallelogram maps to itself under a 180° rotation about its diagonal intersection. Unequal adjacent sides exclude a rhombus, and no right angle excludes a rectangle; it has no reflection axis.\n\nC. Incorrect. A rectangle turns 180° onto itself, but has two reflection axes.\n\nD. Incorrect. Such a triangle has one reflection axis and does not map onto itself under a half-turn.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "blood-relations",
+    "objective": "Identify a stepchild relationship explicitly arising from a spouse's child from a previous marriage",
+    "difficulty": "easy",
+    "text": "A woman marries a man who has a daughter from an earlier marriage. The woman is not the child's biological or adoptive mother. What is the daughter's relationship to the woman?",
+    "options": [
+      "Biological daughter",
+      "Stepdaughter",
+      "Sister-in-law",
+      "Granddaughter"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The scenario explicitly rules out biological motherhood.",
+      "The daughter is the woman's spouse's child from an earlier marriage. With neither biological nor adoptive motherhood, the stated relationship is stepdaughter.",
+      "A sister-in-law is ordinarily connected through a sibling or spouse's sibling, not a spouse's child.",
+      "A granddaughter is a child's daughter, one further generation down; this child is the spouse's daughter."
+    ],
+    "rationale": "A. Incorrect. The scenario explicitly rules out biological motherhood.\n\nB. Correct. The daughter is the woman's spouse's child from an earlier marriage. With neither biological nor adoptive motherhood, the stated relationship is stepdaughter.\n\nC. Incorrect. A sister-in-law is ordinarily connected through a sibling or spouse's sibling, not a spouse's child.\n\nD. Incorrect. A granddaughter is a child's daughter, one further generation down; this child is the spouse's daughter.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Count the number of complete calendar months in an interval beginning and ending on stated month boundaries",
+    "difficulty": "easy",
+    "text": "A library's temporary timetable applies from the start of 1 February through the end of 30 June of the same year. How many complete calendar months does it cover?",
+    "options": [
+      "4",
+      "6",
+      "30",
+      "5"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Subtracting month numbers 6−2=4 counts gaps between month starts, not inclusive complete months.",
+      "January is not part of the stated interval, so six would overcount.",
+      "Thirty is the number of days in June, not the number of months.",
+      "The interval includes February, March, April, May and June in full. Counting these named months gives five."
+    ],
+    "rationale": "A. Incorrect. Subtracting month numbers 6−2=4 counts gaps between month starts, not inclusive complete months.\n\nB. Incorrect. January is not part of the stated interval, so six would overcount.\n\nC. Incorrect. Thirty is the number of days in June, not the number of months.\n\nD. Correct. The interval includes February, March, April, May and June in full. Counting these named months gives five.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "address-matching",
+    "objective": "Recognise two alphanumeric IDs that are identical under an explicitly case-insensitive but position-sensitive rule",
+    "difficulty": "easy",
+    "text": "A register treats uppercase and lowercase letters as the same but requires digits and each character's position to match exactly. Which pair is considered the same ID?",
+    "options": [
+      "Ab7c2 – aB2C7",
+      "Ab7c2 – aC7B2",
+      "Ab7c2 – aB7C2",
+      "Ab7c2 – aB7C3"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Digits 7 and 2 exchange positions; those positions must match exactly.",
+      "The letters in positions 2 and 4 are exchanged, not merely changed in case.",
+      "Ignoring letter case, both become AB7C2. All five positions and both digits match.",
+      "The last digit differs (2 versus 3)."
+    ],
+    "rationale": "A. Incorrect. Digits 7 and 2 exchange positions; those positions must match exactly.\n\nB. Incorrect. The letters in positions 2 and 4 are exchanged, not merely changed in case.\n\nC. Correct. Ignoring letter case, both become AB7C2. All five positions and both digits match.\n\nD. Incorrect. The last digit differs (2 versus 3).",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "social-intelligence",
+    "objective": "Recognise a constructive self-regulation response before reacting to an upsetting ambiguous message",
+    "difficulty": "easy",
+    "text": "A colleague sends a brief message that appears critical, but its meaning is unclear. You feel annoyed. Which response best shows emotional self-management?",
+    "options": [
+      "Pause, then ask calmly what the colleague meant before responding to the issue.",
+      "Reply immediately with a sharper criticism.",
+      "Assume the colleague intended to insult you and complain publicly.",
+      "Forward the message widely without any explanation."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A pause helps regulate your reaction, and asking for clarification avoids treating an uncertain interpretation as fact.",
+      "This may escalate the exchange while you are upset and before its meaning is clear.",
+      "This treats an unconfirmed interpretation as certain and could create unnecessary conflict.",
+      "This does not clarify the meaning or constructively manage your response."
+    ],
+    "rationale": "A. Correct. A pause helps regulate your reaction, and asking for clarification avoids treating an uncertain interpretation as fact.\n\nB. Incorrect. This may escalate the exchange while you are upset and before its meaning is clear.\n\nC. Incorrect. This treats an unconfirmed interpretation as certain and could create unnecessary conflict.\n\nD. Incorrect. This does not clarify the meaning or constructively manage your response.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-classification",
+    "objective": "Identify a nonzero multi-digit integer whose digit product is zero because one digit is zero",
+    "difficulty": "easy",
+    "text": "Which nonzero number has a product of its individual digits equal to zero?",
+    "options": [
+      "111",
+      "2151",
+      "324",
+      "507"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "1×1×1=1, not zero.",
+      "2×1×5×1=10, not zero; none of its digits is zero.",
+      "3×2×4=24, not zero.",
+      "Its digit product is 5×0×7=0, even though the whole number 507 is not zero."
+    ],
+    "rationale": "A. Incorrect. 1×1×1=1, not zero.\n\nB. Incorrect. 2×1×5×1=10, not zero; none of its digits is zero.\n\nC. Incorrect. 3×2×4=24, not zero.\n\nD. Correct. Its digit product is 5×0×7=0, even though the whole number 507 is not zero.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Decode a position-dependent alternating Caesar shift with wraparound at the alphabet boundary",
+    "difficulty": "medium",
+    "text": "A four-letter word is encoded by advancing its first and third letters by one alphabet place, and its second and fourth letters by two places. Z is followed by A. If the encoded word is XCYA, what was the original word?",
+    "options": [
+      "WAXY",
+      "WBXZ",
+      "YDZB",
+      "WBYX"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Reverse the shifts position by position: X−1=W, C−2=A, Y−1=X, A−2=Y (wrap backward through Z). The original is WAXY. Check W→X, A→C, X→Y, Y→A.",
+      "This shifts each letter back by just one place. Positions 2 and 4 require reversing two steps.",
+      "This advances instead of reversing and uses the wrong shift for the even positions.",
+      "The second letter must be A and third must be X; applying the stated reverse shifts position by position excludes this."
+    ],
+    "rationale": "A. Correct. Reverse the shifts position by position: X−1=W, C−2=A, Y−1=X, A−2=Y (wrap backward through Z). The original is WAXY. Check W→X, A→C, X→Y, Y→A.\n\nB. Incorrect. This shifts each letter back by just one place. Positions 2 and 4 require reversing two steps.\n\nC. Incorrect. This advances instead of reversing and uses the wrong shift for the even positions.\n\nD. Incorrect. The second letter must be A and third must be X; applying the stated reverse shifts position by position excludes this.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "spatial-orientation",
+    "objective": "Determine the final direction of a fixed signpost relative to a moving observer after changing sides along a straight line",
+    "difficulty": "medium",
+    "text": "A marker stands between two points P and Q on an east-west straight line. P is 6 m west of the marker and Q is 4 m east of it. An observer walks from P through the marker to Q, then walks back 2 m west. In which direction and at what distance is the marker from the observer?",
+    "options": [
+      "2 m east",
+      "4 m west",
+      "2 m west",
+      "6 m east"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "The final observer position is east of the marker, so the marker lies west, not east.",
+      "That is the marker's distance from Q before the final 2 m movement.",
+      "Using the marker as coordinate 0, P=−6 and Q=+4. From Q move 2 m west to +2. The marker is at 0, which is 2 m west of +2.",
+      "That is the marker's position relative to original P, not the final position."
+    ],
+    "rationale": "A. Incorrect. The final observer position is east of the marker, so the marker lies west, not east.\n\nB. Incorrect. That is the marker's distance from Q before the final 2 m movement.\n\nC. Correct. Using the marker as coordinate 0, P=−6 and Q=+4. From Q move 2 m west to +2. The marker is at 0, which is 2 m west of +2.\n\nD. Incorrect. That is the marker's position relative to original P, not the final position.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "symbolic-operations",
+    "objective": "Evaluate an expression where alternating positions carry prescribed alternating plus/minus signs independent of integer value",
+    "difficulty": "medium",
+    "text": "Under a rule, calculate a four-number code by adding numbers at positions 1 and 3 and subtracting numbers at positions 2 and 4, without rearranging them. What code does 14, 5, 11, 8 give?",
+    "options": [
+      "38",
+      "2",
+      "12",
+      "−12"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "14+5+11+8=38 ignores the subtraction rule.",
+      "This is not the alternating-sign sum; the positive total 25 minus negative total 13 is 12.",
+      "Apply position signs: 14−5+11−8=9+11−8=20−8=12.",
+      "This reverses the signs at all four positions; the first position must be added."
+    ],
+    "rationale": "A. Incorrect. 14+5+11+8=38 ignores the subtraction rule.\n\nB. Incorrect. This is not the alternating-sign sum; the positive total 25 minus negative total 13 is 12.\n\nC. Correct. Apply position signs: 14−5+11−8=9+11−8=20−8=12.\n\nD. Incorrect. This reverses the signs at all four positions; the first position must be added.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "statement-inference",
+    "objective": "Interpret an all-except constraint with two explicitly disjoint named exceptions to recover the total satisfying both properties",
+    "difficulty": "medium",
+    "text": "A box contains 12 tokens. All except 2 are circular. All except 3 are red. The 2 noncircular tokens are all red. How many tokens are both circular and red?",
+    "options": [
+      "9",
+      "10",
+      "5",
+      "7"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This counts every red token, including the two that are noncircular.",
+      "This counts every circular token, including the three nonred ones.",
+      "Five is the combined number of exclusions (2+3), not the count satisfying both.",
+      "The box has 12−3=9 red tokens. Of these, exactly 2 are noncircular. Hence 9−2=7 are red and circular. Equivalently, 3 nonred and 2 noncircular are disjoint exclusions from 12."
+    ],
+    "rationale": "A. Incorrect. This counts every red token, including the two that are noncircular.\n\nB. Incorrect. This counts every circular token, including the three nonred ones.\n\nC. Incorrect. Five is the combined number of exclusions (2+3), not the count satisfying both.\n\nD. Correct. The box has 12−3=9 red tokens. Of these, exactly 2 are noncircular. Hence 9−2=7 are red and circular. Equivalently, 3 nonred and 2 noncircular are disjoint exclusions from 12.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "venn",
+    "objective": "Determine the number belonging to exactly two of three groups when inclusive pair overlaps and the triple overlap are given",
+    "difficulty": "medium",
+    "text": "In a survey, 16 people belong to groups A and B, 12 to B and C, and 10 to A and C. These counts include the 6 people who belong to all three. How many belong to exactly two groups?",
+    "options": [
+      "32",
+      "38",
+      "26",
+      "20"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Subtracting 6 once leaves triple members counted twice; subtract all three appearances.",
+      "This counts triple members three times as well as exactly-two members once.",
+      "Subtracting twice (12) leaves one appearance of each triple member; they must be completely excluded.",
+      "The pair totals add to 16+12+10=38. Each of the 6 triple-group people is counted in all three pair totals, so subtract 3×6=18. Exactly two=38−18=20."
+    ],
+    "rationale": "A. Incorrect. Subtracting 6 once leaves triple members counted twice; subtract all three appearances.\n\nB. Incorrect. This counts triple members three times as well as exactly-two members once.\n\nC. Incorrect. Subtracting twice (12) leaves one appearance of each triple member; they must be completely excluded.\n\nD. Correct. The pair totals add to 16+12+10=38. Each of the 6 triple-group people is counted in all three pair totals, so subtract 3×6=18. Exactly two=38−18=20.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "paper-folding",
+    "objective": "Determine how many parts a straight cut separates after a rectangular sheet is folded once and unfolded",
+    "difficulty": "medium",
+    "text": "A rectangular sheet is folded exactly in half along its vertical centre line. A straight cut is made through both layers from the folded rectangle's top edge to its bottom edge, parallel to and strictly between the fold and the free side edge. After unfolding the resulting pieces into their original positions, how many separate pieces of the original sheet result?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The through-cut creates two distinct parallel cuts in the original unfolded rectangle, one on each side of the centre fold. Each runs top to bottom. Two parallel full-length cuts divide a rectangle into three strips.",
+      "This counts only one cut line; the second layer creates a second cut mirrored across the fold.",
+      "Two parallel cuts divide a rectangle into three strips, not four.",
+      "A cut across the full height separates the sheet, so it cannot remain one piece."
+    ],
+    "rationale": "A. Correct. The through-cut creates two distinct parallel cuts in the original unfolded rectangle, one on each side of the centre fold. Each runs top to bottom. Two parallel full-length cuts divide a rectangle into three strips.\n\nB. Incorrect. This counts only one cut line; the second layer creates a second cut mirrored across the fold.\n\nC. Incorrect. Two parallel cuts divide a rectangle into three strips, not four.\n\nD. Incorrect. A cut across the full height separates the sheet, so it cannot remain one piece.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Track the position of a fixed item after two specified position exchanges where the second uses the updated list",
+    "difficulty": "medium",
+    "text": "Five boxes start left to right in the order K,L,M,N,P. First exchange the boxes in positions 2 and 5. Then exchange those currently in positions 1 and 2. In which position is L at the end?",
+    "options": [
+      "2",
+      "5",
+      "1",
+      "4"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This is L's original position; after the first exchange it moved to 5.",
+      "Initial K,L,M,N,P. First swap positions 2 and 5: K,P,M,N,L. Second swaps current positions 1 and 2: P,K,M,N,L. L remains at position 5.",
+      "The second exchange places P in position 1, not L.",
+      "N stays at position 4; L is not there."
+    ],
+    "rationale": "A. Incorrect. This is L's original position; after the first exchange it moved to 5.\n\nB. Correct. Initial K,L,M,N,P. First swap positions 2 and 5: K,P,M,N,L. Second swaps current positions 1 and 2: P,K,M,N,L. L remains at position 5.\n\nC. Incorrect. The second exchange places P in position 1, not L.\n\nD. Incorrect. N stays at position 4; L is not there.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "decision-making",
+    "objective": "Identify an option that weakly dominates every alternative on two monotonic criteria with at least one strict improvement per comparison",
+    "difficulty": "medium",
+    "text": "A buyer compares four lamps only by price (lower is better) and battery life (longer is better): A costs ₹600 and lasts 8 h; B costs ₹550 and lasts 9 h; C costs ₹550 and lasts 7 h; D costs ₹700 and lasts 9 h. Choose a lamp that costs no more than every other lamp and lasts at least as long as every other lamp.",
+    "options": [
+      "B",
+      "A",
+      "C",
+      "D"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "B costs ₹550, tied with C for the lowest price, and lasts 9 h, tied with D for the longest battery life. Compared with A, B is cheaper and lasts longer; compared with C, it lasts longer; compared with D, it is cheaper. It meets both criteria.",
+      "A costs more than B and lasts fewer hours.",
+      "C matches B's price, but battery life 7 h is shorter than B's 9 h.",
+      "D matches B's battery life, but costs more."
+    ],
+    "rationale": "A. Correct. B costs ₹550, tied with C for the lowest price, and lasts 9 h, tied with D for the longest battery life. Compared with A, B is cheaper and lasts longer; compared with C, it lasts longer; compared with D, it is cheaper. It meets both criteria.\n\nB. Incorrect. A costs more than B and lasts fewer hours.\n\nC. Incorrect. C matches B's price, but battery life 7 h is shorter than B's 9 h.\n\nD. Incorrect. D matches B's battery life, but costs more.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "critical-thinking",
+    "objective": "Choose a calibration check against a known reference to distinguish an instrument error from an actual measured difference",
+    "difficulty": "medium",
+    "text": "A technician suspects a weighing scale gives a systematic error because recorded weights look unusual. Which first check directly tests the scale's accuracy?",
+    "options": [
+      "Place an independently verified standard mass on the scale and compare the reading with that mass.",
+      "Weigh only objects whose true masses are unknown.",
+      "Ask whether the scale looks new.",
+      "Change all recorded weights until they look typical."
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A reference mass has a known value, so any consistent discrepancy indicates the instrument may be inaccurate. This tests the scale directly rather than assuming the objects caused unusual readings.",
+      "Without a known reference, unusual readings could reflect real object masses or scale error.",
+      "Appearance does not establish measurement accuracy.",
+      "Changing results without checking a reference does not test or correct the instrument reliably."
+    ],
+    "rationale": "A. Correct. A reference mass has a known value, so any consistent discrepancy indicates the instrument may be inaccurate. This tests the scale directly rather than assuming the objects caused unusual readings.\n\nB. Incorrect. Without a known reference, unusual readings could reflect real object masses or scale error.\n\nC. Incorrect. Appearance does not establish measurement accuracy.\n\nD. Incorrect. Changing results without checking a reference does not test or correct the instrument reliably.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "objective": "Construct a code from the initial letters of the words that have an odd number of letters",
+    "difficulty": "medium",
+    "text": "Under a rule, retain only words with an odd number of letters, then write their first letters in the original order. Apply it to 'Wind carries fresh seeds beyond hills'. What code results?",
+    "options": [
+      "WCBH",
+      "CFSH",
+      "CFHS",
+      "WB"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "The rule excludes Wind (4 letters) and beyond (6 letters); this option includes them.",
+      "Word lengths: Wind=4, carries=7, fresh=5, seeds=5, beyond=6, hills=5. Keep odd-length carries, fresh, seeds, hills. Their initials in order are C,F,S,H, giving CFSH.",
+      "The selected initials are correct letters but the final two are reversed: seeds precedes hills.",
+      "This uses only the first letters of the even-length words, the opposite selection rule."
+    ],
+    "rationale": "A. Incorrect. The rule excludes Wind (4 letters) and beyond (6 letters); this option includes them.\n\nB. Correct. Word lengths: Wind=4, carries=7, fresh=5, seeds=5, beyond=6, hills=5. Keep odd-length carries, fresh, seeds, hills. Their initials in order are C,F,S,H, giving CFSH.\n\nC. Incorrect. The selected initials are correct letters but the final two are reversed: seeds precedes hills.\n\nD. Incorrect. This uses only the first letters of the even-length words, the opposite selection rule.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-r21",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-classification",
+    "objective": "Count three-digit codes with repetition permitted and a fixed digit sum under stated bounds",
+    "difficulty": "difficult",
+    "text": "A three-digit code uses digits 1, 2 or 3 only; repetition is allowed. The sum of the three digits must be 6. How many different ordered codes satisfy the condition?",
+    "options": [
+      "6",
+      "8",
+      "7",
+      "27"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Six counts the permutations of 1,2,3 but excludes 222, which is permitted.",
+      "There is no eighth code: only the two digit multisets 1,2,3 and 2,2,2 sum to six.",
+      "Possible unordered patterns: 1+2+3=6, giving 3!=6 different orders; 2+2+2=6, giving one code. The other digit-count patterns sum to a different number. Total=6+1=7.",
+      "3³=27 counts all possible three-digit codes, not just those with sum 6."
+    ],
+    "rationale": "A. Incorrect. Six counts the permutations of 1,2,3 but excludes 222, which is permitted.\n\nB. Incorrect. There is no eighth code: only the two digit multisets 1,2,3 and 2,2,2 sum to six.\n\nC. Correct. Possible unordered patterns: 1+2+3=6, giving 3!=6 different orders; 2+2+2=6, giving one code. The other digit-count patterns sum to a different number. Total=6+1=7.\n\nD. Incorrect. 3³=27 counts all possible three-digit codes, not just those with sum 6.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-r22",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Count monotone grid routes with exactly two direction changes by splitting the moves into positive-length runs",
+    "difficulty": "difficult",
+    "text": "From A to B, a path must make exactly three right moves R and two up moves U on a grid. It may use any order, but must change direction exactly twice. How many distinct move sequences are possible?",
+    "options": [
+      "3",
+      "2",
+      "10",
+      "4"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Exactly two changes mean three nonempty runs, either R-U-R or U-R-U. R-U-R splits three Rs into positive lengths 1+2 or 2+1; the two Us are one run: 2 routes. U-R-U splits the two Us as 1+1; the three Rs are one run: 1 route. Total=3.",
+      "This counts only the R-U-R pattern and omits U-R-U.",
+      "10=5 choose 2 counts every move order, not just two direction changes.",
+      "The U runs can split only 1+1; there is no additional fourth route."
+    ],
+    "rationale": "A. Correct. Exactly two changes mean three nonempty runs, either R-U-R or U-R-U. R-U-R splits three Rs into positive lengths 1+2 or 2+1; the two Us are one run: 2 routes. U-R-U splits the two Us as 1+1; the three Rs are one run: 1 route. Total=3.\n\nB. Incorrect. This counts only the R-U-R pattern and omits U-R-U.\n\nC. Incorrect. 10=5 choose 2 counts every move order, not just two direction changes.\n\nD. Incorrect. The U runs can split only 1+1; there is no additional fourth route.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-r23",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Find the minimum number of links needed to connect several initially disconnected internally connected groups",
+    "difficulty": "difficult",
+    "text": "A network consists of four separate groups of computers. Each group is already internally connected; there are no connections between groups. A new cable joins a computer from one group to a computer from another group. What is the minimum number of new cables needed to connect the whole network?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Two cables reduce four components by at most two, leaving at least two disconnected components.",
+      "Initially there are four connected components. Each added cable can reduce that count by at most one. Three cables are necessary to reduce 4 to 1, and three suffice by connecting the four groups in a chain.",
+      "Four can connect the groups but three already suffice; four is not minimal.",
+      "Six is the number of direct inter-group pairs among four groups; direct connections between every pair are unnecessary for overall connectivity."
+    ],
+    "rationale": "A. Incorrect. Two cables reduce four components by at most two, leaving at least two disconnected components.\n\nB. Correct. Initially there are four connected components. Each added cable can reduce that count by at most one. Three cables are necessary to reduce 4 to 1, and three suffice by connecting the four groups in a chain.\n\nC. Incorrect. Four can connect the groups but three already suffice; four is not minimal.\n\nD. Incorrect. Six is the number of direct inter-group pairs among four groups; direct connections between every pair are unnecessary for overall connectivity.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-r24",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Count permutations of five distinct objects when a specified pair has exactly two intervening positions",
+    "difficulty": "difficult",
+    "text": "Five differently named folders A,B,C,D,E occupy five positions in a row. A and B must have exactly two folders between them. How many complete ordered arrangements are possible?",
+    "options": [
+      "12",
+      "24",
+      "48",
+      "120"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This omits the two possible orders of A and B in their chosen positions.",
+      "With two intervening positions, their position numbers differ by 3. Possible position pairs are (1,4) and (2,5), two choices. A/B can occupy those positions in either order, two choices. Arrange remaining three folders in 3!=6 ways. Total=2×2×6=24.",
+      "There are only two allowable position pairs, not four; doubling 24 overcounts.",
+      "5!=120 counts all unrestricted permutations without the required separation."
+    ],
+    "rationale": "A. Incorrect. This omits the two possible orders of A and B in their chosen positions.\n\nB. Correct. With two intervening positions, their position numbers differ by 3. Possible position pairs are (1,4) and (2,5), two choices. A/B can occupy those positions in either order, two choices. Arrange remaining three folders in 3!=6 ways. Total=2×2×6=24.\n\nC. Incorrect. There are only two allowable position pairs, not four; doubling 24 overcounts.\n\nD. Incorrect. 5!=120 counts all unrestricted permutations without the required separation.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  },
+  {
+    "id": "ssc:cgl-t1-m08-r25",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Determine the final remaining label in a cyclic fixed-skip elimination process using restart-at-next-position rule",
+    "difficulty": "difficult",
+    "text": "Eight cards numbered 1–8 stand in a clockwise circle. Start counting at card 1 as count 1. Eliminate the card reached at count 3, resume counting at the next remaining card as count 1, and repeat until one remains. Which card remains?",
+    "options": [
+      "4",
+      "8",
+      "7",
+      "5"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Card 4 is the seventh and final eliminated card, not the survivor.",
+      "Card 8 is eliminated at the sixth removal.",
+      "Trace each third count: remove 3 (counts 1,2,3), then 6 (4,5,6), then 1 (7,8,1), then 5 (2,4,5), then 2 (7,8,2), then 8 (4,7,8), then 4 (4,7,4). Only 7 remains.",
+      "Card 5 is eliminated at the fourth removal."
+    ],
+    "rationale": "A. Incorrect. Card 4 is the seventh and final eliminated card, not the survivor.\n\nB. Incorrect. Card 8 is eliminated at the sixth removal.\n\nC. Correct. Trace each third count: remove 3 (counts 1,2,3), then 6 (4,5,6), then 1 (7,8,1), then 5 (2,4,5), then 2 (7,8,2), then 8 (4,7,8), then 4 (4,7,4). Only 7 remains.\n\nD. Incorrect. Card 5 is eliminated at the fourth removal.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CGL Tier I 2026-pattern syllabus-aligned mock practice, not a previous-year question. SSC CGL 2026 notice §13.10.1 p30 https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. Original author-verified scenario; independent peer review pending."
+    },
+    "examProfiles": [
+      "cgl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "cgl-2026-tier1-mock-08"
+  }
+]
