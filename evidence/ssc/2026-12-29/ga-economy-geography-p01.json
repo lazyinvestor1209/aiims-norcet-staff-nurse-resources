@@ -261,11 +261,11 @@
       "125"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. 83.33 approximately equals 10,000 ÷ 12,000 × 100. That reverses the ratio by putting real GDP over nominal GDP.\n\nB. Correct. Step 1: Nominal GDP = 200 × 45 + 100 × 30 = 9,000 + 3,000 = ₹12,000. Step 2: Real GDP uses the same current quantities at base prices: 200 × 40 + 100 × 20 = 8,000 + 2,000 = ₹10,000. Step 3: GDP deflator = nominal GDP ÷ real GDP × 100 = 12,000 ÷ 10,000 × 100 = 120. Shortcut: divide current-price output value by base-price output value for the same quantities.\n\nC. Incorrect. 20 is the percentage-point increase above the base index of 100. The question asks for the complete index, so the answer is 100 + 20 = 120.\n\nD. Incorrect. 125 does not follow from the correct two weighted output totals. Do not average the two individual price changes; the deflator uses total current and constant-price GDP.",
+    "rationale": "A. Incorrect. 83.33 approximately equals 10,000 ÷ 12,000 × 100. That reverses the ratio by putting real GDP over nominal GDP.\n\nB. Correct. Step 1: Nominal GDP = 200 × 45 + 100 × 30 = 9,000 + 3,000 = ₹12,000. Step 2: Real GDP uses the same current quantities at base prices: 200 × 40 + 100 × 20 = 8,000 + 2,000 = ₹10,000. Step 3: GDP deflator = nominal GDP ÷ real GDP × 100 = 12,000 ÷ 10,000 × 100 = 120. Shortcut: divide current-price output value by base-price output value for the same quantities.\n\nC. Incorrect. 20 is the rise of 20 index points above the base index of 100. The question asks for the complete index, so the answer is 100 + 20 = 120.\n\nD. Incorrect. 125 does not follow from the correct two weighted output totals. Do not average the two individual price changes; the deflator uses total current and constant-price GDP.",
     "optionRationales": [
       "83.33 approximately equals 10,000 ÷ 12,000 × 100. That reverses the ratio by putting real GDP over nominal GDP.",
       "Step 1: Nominal GDP = 200 × 45 + 100 × 30 = 9,000 + 3,000 = ₹12,000. Step 2: Real GDP uses the same current quantities at base prices: 200 × 40 + 100 × 20 = 8,000 + 2,000 = ₹10,000. Step 3: GDP deflator = nominal GDP ÷ real GDP × 100 = 12,000 ÷ 10,000 × 100 = 120. Shortcut: divide current-price output value by base-price output value for the same quantities.",
-      "20 is the percentage-point increase above the base index of 100. The question asks for the complete index, so the answer is 100 + 20 = 120.",
+      "20 is the rise of 20 index points above the base index of 100. The question asks for the complete index, so the answer is 100 + 20 = 120.",
       "125 does not follow from the correct two weighted output totals. Do not average the two individual price changes; the deflator uses total current and constant-price GDP."
     ],
     "reviewed": false,
@@ -612,7 +612,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original practice (not PYQ). SSC CGL 2026 notice §13.10.2 pp30–31: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT India Physical Environment, Ch 2, printed pp8–9 (PDF pp2–3, geological and physiographic contrasts, river valleys and northern plains): https://ncert.nic.in/textbook/pdf/kegy102.pdf#page=2; https://ncert.nic.in/textbook/pdf/kegy102.pdf#page=3. Candidate pending independent review."
+      "reference": "Original practice (not PYQ). SSC CGL 2026 notice §13.10.2 pp30–31: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=30. NCERT India Physical Environment, Ch 2, printed pp8–9 (PDF pp2–3, geological and physiographic contrasts, river valleys and northern plains): https://ncert.nic.in/textbook/pdf/kegy102.pdf#page=2; https://ncert.nic.in/textbook/pdf/kegy102.pdf#page=3. Also NCERT Contemporary India-I, Ch 2 printed p12 (PDF p6, ancient crystalline plateau and broad shallow valleys): https://www.ncert.nic.in/textbook/pdf/iess102.pdf#page=6. Candidate pending independent review."
     },
     "examProfiles": [
       "cgl-2026-tier1"

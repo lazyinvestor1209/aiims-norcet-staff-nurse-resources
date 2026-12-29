@@ -30,7 +30,8 @@
       "q10": 1260,
       "q19Minutes": 70,
       "q19LocalTimeMinutes": 30
-    }
+    },
+    "precisionCorrection": "Q9 distractor C now says 20 index points above base 100 (not percentage-point increase); both rationale representations updated, all keys and stems retained."
   },
   "topicAdditions": [
     {
@@ -98,7 +99,7 @@
     "himal": "NCERT Contemporary India-I, Ch 2 p10 (Himalayan duns and Purvachal): https://www.ncert.nic.in/textbook/pdf/iess102.pdf#page=4",
     "plateau": "NCERT Contemporary India-I, Ch 2 p12 (Peninsular Plateau and Ghats): https://www.ncert.nic.in/textbook/pdf/iess102.pdf#page=6",
     "time": "NCERT Practical Work in Geography-I, chapter on latitude, longitude and time (Hindi edition), p28 (4 minutes per degree; east ahead): https://ncert.nic.in/textbook/pdf/khgy303.pdf#page=5",
-    "geol": "NCERT India Physical Environment, Ch 2 printed pp8–9 (PDF pp2–3, Himalayan and Peninsular landforms, geological contrast and northern plain): https://ncert.nic.in/textbook/pdf/kegy102.pdf#page=2; https://ncert.nic.in/textbook/pdf/kegy102.pdf#page=3"
+    "geol": "NCERT India Physical Environment, Ch 2 printed pp8–9 (PDF pp2–3, Himalayan and Peninsular landforms, geological contrast and northern plain): https://ncert.nic.in/textbook/pdf/kegy102.pdf#page=2; https://ncert.nic.in/textbook/pdf/kegy102.pdf#page=3; NCERT Contemporary India-I Ch 2 printed p12 (PDF p6) broad and shallow Peninsular Plateau valleys: https://www.ncert.nic.in/textbook/pdf/iess102.pdf#page=6"
   },
   "semanticReview": "Author checked all current and M05 GA learning objectives and nearest lexical matches. Adjacent concepts retained only where the target skill differs, e.g. prior GNP from foreign income vs NNP at factor cost; Narmada mouth vs Godavari headwater; prior elapsed time across midnight vs longitude-derived local solar time. Independent reviewer still required."
 }
