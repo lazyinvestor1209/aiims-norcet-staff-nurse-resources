@@ -1,0 +1,39 @@
+{
+  "status": "Peer-reviewed evidence only; not active; depends on CHSL M04 integration before this source-index can be used.",
+  "activeBase": "076eaca9ab52660e5dc07559b6b38d65511e8666",
+  "prospectiveBaseline": "CHSL M04 reviewed 90e8314a82ca4067734f06c4b569c5c9a0bf54ce and #920 exact e1161485d5fd05eed2a8d745a369944e69c4cc80",
+  "officialNotice": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=19",
+  "officialScope": "2025 pattern only. Sessions I and II 45 min each; Session I 20+20 +3/0; Session II 25+25 +3/-1. No claim of a verified 2026 notice or prior-year questions.",
+  "reviewedCandidateBlobs": {
+    "quant": "9cdb8037726fe396cc4582b5ae470170c724d13d",
+    "reasoning": "2520e5d845b79736f2b7ce2a43d0a03bbfe2ef48",
+    "general-awareness": "e7848f8f9f53f4c5041ffd4873c8a1fc1e72d97d",
+    "english": "55b53ee49d2289baabf48ae94d4dc6488c720d06"
+  },
+  "peerReview": "All four final candidates independently approved; only reviewed=true and source review status changed. Cross-candidate no duplicate normalized id/stem/objective/rationale in 1810. All 360 option explanations, 36E/36M/18D and A23/B23/C22/D22. Added ga-geography/earthquakes; relies on held CHSL M04 topics already integrated into prospective source-index.",
+  "build": {
+    "counts": {
+      "total": 1810,
+      "practice": 240,
+      "mock": 1570,
+      "chapters": 19,
+      "practiceChapters": 19,
+      "mocks": 16
+    },
+    "v1": "7873bb8b739f99e700c583520a2b426bc517bc897abbb6644fdaa7c1dc600898",
+    "prior1720": true,
+    "prior15": true,
+    "sourceDigests": {
+      "mocks/mts-2025-cbe-mock-03/quant.json": "a9c5935119060562ff1147e82b004ce1fe761203c7bc27e94918c0a07920151a",
+      "mocks/mts-2025-cbe-mock-03/reasoning.json": "8b7b858cb418549d5367cafaeef50f7a7c683b58a04e25f8a89148875648c6ae",
+      "mocks/mts-2025-cbe-mock-03/general-awareness.json": "8cd1866b56a597bdc92072562ec20d76038a55223173b32c099a6bcb99268607",
+      "mocks/mts-2025-cbe-mock-03/english.json": "0e4f377e99f16d6760e2d77bb0e197b0c86a0929adcddd432c7775b10c57fdb9",
+      "mocks/mts-2025-cbe-mock-03/manifest.json": "1bc3e975eec50949de8ca61f030c9685f795fc8d2ce081ee3aa6cf3382990027",
+      "source-index.json": "c6d26500730dc744b44c80d041521b36e66474e7a7c3c43e9918859454e7c1f9"
+    },
+    "v2": "dbfe2287977bfeb5ef6a2225b76401f8525c18cfbed1cb39d251adadcc5265c1",
+    "manifestBytes": 92834,
+    "shards": 83,
+    "priorPublicShards": true
+  }
+}
