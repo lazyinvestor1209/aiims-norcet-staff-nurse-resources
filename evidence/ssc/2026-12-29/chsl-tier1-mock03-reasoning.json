@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m03-r01",
+    "chapterId": "reasoning-logical",
+    "topicId": "semantic-analogy",
+    "objective": "Match the person who creates an original work to the type of work created",
+    "difficulty": "easy",
+    "text": "Architect : Building plan :: Composer : ?",
+    "options": [
+      "Musical composition",
+      "Musical instrument",
+      "Audience",
+      "Concert hall"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "An architect designs a building plan. A composer creates a musical composition. The relationship is creator to the designed or composed work.",
+      "A composer may use an instrument, but the instrument is not the work they compose.",
+      "The audience receives or listens to a work; it is not the created work.",
+      "A concert hall is a venue where music can be performed, not the composed work."
+    ],
+    "rationale": "A. Correct. An architect designs a building plan. A composer creates a musical composition. The relationship is creator to the designed or composed work.\n\nB. Incorrect. A composer may use an instrument, but the instrument is not the work they compose.\n\nC. Incorrect. The audience receives or listens to a work; it is not the created work.\n\nD. Incorrect. A concert hall is a venue where music can be performed, not the composed work.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-r02",
+    "chapterId": "reasoning-logical",
+    "topicId": "classification",
+    "objective": "Identify a word whose letters strictly alternate between vowels and consonants",
+    "difficulty": "easy",
+    "text": "Which word has letters that strictly alternate between consonants and vowels from beginning to end? Treat A, E, I, O and U as vowels.",
+    "options": [
+      "TIGER",
+      "TRAIN",
+      "STONE",
+      "BREAD"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "T-I-G-E-R follows consonant, vowel, consonant, vowel, consonant. No adjacent letters are both vowels or both consonants.",
+      "T and R are adjacent consonants; A and I are adjacent vowels.",
+      "S and T are adjacent consonants, so alternation fails at the beginning.",
+      "B and R are adjacent consonants, and E and A are adjacent vowels."
+    ],
+    "rationale": "A. Correct. T-I-G-E-R follows consonant, vowel, consonant, vowel, consonant. No adjacent letters are both vowels or both consonants.\n\nB. Incorrect. T and R are adjacent consonants; A and I are adjacent vowels.\n\nC. Incorrect. S and T are adjacent consonants, so alternation fails at the beginning.\n\nD. Incorrect. B and R are adjacent consonants, and E and A are adjacent vowels.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-r03",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-series",
+    "objective": "Continue a numerical series whose consecutive increments are consecutive prime numbers beginning at two",
+    "difficulty": "easy",
+    "text": "Find the next term: 4, 6, 9, 14, 21, ?",
+    "options": [
+      "30",
+      "28",
+      "34",
+      "32"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This adds 9, which is not prime.",
+      "This repeats the previous increment 7 instead of using the next prime.",
+      "This adds 13, skipping the prime 11.",
+      "The consecutive differences are 2, 3, 5 and 7: the first four prime numbers. The next prime is 11. Add it to 21: 21+11=32."
+    ],
+    "rationale": "A. Incorrect. This adds 9, which is not prime.\n\nB. Incorrect. This repeats the previous increment 7 instead of using the next prime.\n\nC. Incorrect. This adds 13, skipping the prime 11.\n\nD. Correct. The consecutive differences are 2, 3, 5 and 7: the first four prime numbers. The next prime is 11. Add it to 21: 21+11=32.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-r04",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Encode a word by moving its first letter to the final position while preserving all other letter order",
+    "difficulty": "easy",
+    "text": "In a code, TABLE becomes ABLET and CHAIR becomes HAIRC. How is BRICK coded?",
+    "options": [
+      "KBRIC",
+      "RICKB",
+      "KCIRB",
+      "RIBCK"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This moves the last letter to the beginning instead.",
+      "The first letter moves to the end, while all other letters keep their order. BRICK begins with B; the remainder is RICK. The coded word is RICKB.",
+      "This reverses the entire word.",
+      "This changes the order of the remaining letters, contrary to the rule."
+    ],
+    "rationale": "A. Incorrect. This moves the last letter to the beginning instead.\n\nB. Correct. The first letter moves to the end, while all other letters keep their order. BRICK begins with B; the remainder is RICK. The coded word is RICKB.\n\nC. Incorrect. This reverses the entire word.\n\nD. Incorrect. This changes the order of the remaining letters, contrary to the rule.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-r05",
+    "chapterId": "reasoning-logical",
+    "topicId": "calendar",
+    "objective": "Find the ordinal day number of a date in a given non-leap year",
+    "difficulty": "easy",
+    "text": "In an ordinary non-leap year, what is the day number of 3 March if 1 January is day 1?",
+    "options": [
+      "61",
+      "63",
+      "62",
+      "60"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This counts only up to 2 March in a non-leap year.",
+      "This would be correct in a leap year with a 29-day February.",
+      "January has 31 days and February has 28. The first two months therefore contain 31+28=59 days. Add the three days of March: 59+3=62.",
+      "This is the day number of 1 March, not 3 March."
+    ],
+    "rationale": "A. Incorrect. This counts only up to 2 March in a non-leap year.\n\nB. Incorrect. This would be correct in a leap year with a 29-day February.\n\nC. Correct. January has 31 days and February has 28. The first two months therefore contain 31+28=59 days. Add the three days of March: 59+3=62.\n\nD. Incorrect. This is the day number of 1 March, not 3 March.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-r06",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-classification",
+    "objective": "Recognise a closed polygon from a text description contrasting equal straight sides with open or curved figures",
+    "difficulty": "easy",
+    "text": "Which description represents a closed polygon with exactly five straight sides, all of equal length?",
+    "options": [
+      "A regular pentagon",
+      "A regular hexagon",
+      "An open chain of five equal line segments",
+      "A five-lobed curved outline"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "A pentagon has five straight sides joining end to end to enclose a region. A regular pentagon also has equal sides and equal angles.",
+      "A hexagon has six straight sides, not five.",
+      "This has five straight segments but does not close to form a polygon.",
+      "A polygon has straight sides, so the curved edges do not meet the requirement."
+    ],
+    "rationale": "A. Correct. A pentagon has five straight sides joining end to end to enclose a region. A regular pentagon also has equal sides and equal angles.\n\nB. Incorrect. A hexagon has six straight sides, not five.\n\nC. Incorrect. This has five straight segments but does not close to form a polygon.\n\nD. Incorrect. A polygon has straight sides, so the curved edges do not meet the requirement.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-r07",
+    "chapterId": "reasoning-logical",
+    "topicId": "blood-relations",
+    "objective": "Identify an in-law relation through a person's married daughter",
+    "difficulty": "easy",
+    "text": "Nisha says, 'Ravi is the husband of my daughter.' How is Ravi related to Nisha?",
+    "options": [
+      "Brother-in-law",
+      "Father-in-law",
+      "Son-in-law",
+      "Nephew"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "A brother-in-law would be connected through a sibling or a spouse's sibling, not through one's daughter.",
+      "A father-in-law is the father of a spouse; Ravi is the daughter's husband.",
+      "The husband of a person's daughter is that person's son-in-law. Ravi is married to Nisha's daughter, so he is Nisha's son-in-law.",
+      "A nephew is a sibling's son (or a corresponding relation through marriage), not a daughter's husband."
+    ],
+    "rationale": "A. Incorrect. A brother-in-law would be connected through a sibling or a spouse's sibling, not through one's daughter.\n\nB. Incorrect. A father-in-law is the father of a spouse; Ravi is the daughter's husband.\n\nC. Correct. The husband of a person's daughter is that person's son-in-law. Ravi is married to Nisha's daughter, so he is Nisha's son-in-law.\n\nD. Incorrect. A nephew is a sibling's son (or a corresponding relation through marriage), not a daughter's husband.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-r08",
+    "chapterId": "reasoning-logical",
+    "topicId": "word-building",
+    "objective": "Choose a word that bridges two given words using a last-letter to first-letter chain rule",
+    "difficulty": "easy",
+    "text": "Form a three-word chain in which each word ends with the letter that begins the next word. The first word is LAMP and the last word is DOOR. Which word can be in the middle?",
+    "options": [
+      "PINE",
+      "POND",
+      "ROAD",
+      "DESK"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "It begins with P, but ends in E, whereas DOOR starts with D.",
+      "LAMP ends in P. POND starts with P and ends with D. DOOR begins with D. Both links meet the rule.",
+      "It ends with D but starts with R, not the P at the end of LAMP.",
+      "It starts with D and ends with K, matching neither required connection."
+    ],
+    "rationale": "A. Incorrect. It begins with P, but ends in E, whereas DOOR starts with D.\n\nB. Correct. LAMP ends in P. POND starts with P and ends with D. DOOR begins with D. Both links meet the rule.\n\nC. Incorrect. It ends with D but starts with R, not the P at the end of LAMP.\n\nD. Incorrect. It starts with D and ends with K, matching neither required connection.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-r09",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Identify the middle object from a stated immediate predecessor and immediate successor in a line",
+    "difficulty": "easy",
+    "text": "Three files—Red, Blue and Green—are on a shelf from left to right. Blue is immediately to the right of Red, and Green is immediately to the right of Blue. Which file is in the middle?",
+    "options": [
+      "Red",
+      "Green",
+      "Cannot be determined",
+      "Blue"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Red is immediately to Blue's left and is therefore the first file.",
+      "Green is immediately to Blue's right and is the last file.",
+      "Both immediate-position clues together fix all three positions uniquely.",
+      "Red is directly followed by Blue. Blue is directly followed by Green. The only order is Red, Blue, Green, so Blue is the middle file."
+    ],
+    "rationale": "A. Incorrect. Red is immediately to Blue's left and is therefore the first file.\n\nB. Incorrect. Green is immediately to Blue's right and is the last file.\n\nC. Incorrect. Both immediate-position clues together fix all three positions uniquely.\n\nD. Correct. Red is directly followed by Blue. Blue is directly followed by Green. The only order is Red, Blue, Green, so Blue is the middle file.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-r10",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-classification",
+    "objective": "Identify a number that is both a perfect square and a perfect cube",
+    "difficulty": "easy",
+    "text": "Which number is both a perfect square and a perfect cube?",
+    "options": [
+      "36",
+      "125",
+      "72",
+      "64"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "36=6², but 3³=27 and 4³=64, so 36 is not a perfect cube.",
+      "125=5³, but it lies between 11²=121 and 12²=144, so it is not a perfect square.",
+      "72 lies between 8²=64 and 9²=81, and between 4³=64 and 5³=125. It satisfies neither rule.",
+      "A perfect square is an integer multiplied by itself; a perfect cube is an integer multiplied three times. 64=8² and also 64=4³, so it satisfies both rules."
+    ],
+    "rationale": "A. Incorrect. 36=6², but 3³=27 and 4³=64, so 36 is not a perfect cube.\n\nB. Incorrect. 125=5³, but it lies between 11²=121 and 12²=144, so it is not a perfect square.\n\nC. Incorrect. 72 lies between 8²=64 and 9²=81, and between 4³=64 and 5³=125. It satisfies neither rule.\n\nD. Correct. A perfect square is an integer multiplied by itself; a perfect cube is an integer multiplied three times. 64=8² and also 64=4³, so it satisfies both rules.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-r11",
+    "chapterId": "reasoning-logical",
+    "topicId": "paper-folding",
+    "objective": "Recognise that a punch exactly on the crease of a single folded sheet coincides with its reflected position",
+    "difficulty": "medium",
+    "text": "A square paper is folded once exactly along its vertical centre line. One punch is made with its centre precisely on the folded crease. Assume an ideal point punch. After opening the paper, how many distinct punch centres appear?",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Two distinct reflected centres would appear if the point were away from the crease. Here they coincide.",
+      "One fold creates at most two reflected positions for a point, and this point is on the fixed crease.",
+      "A fold reflects one half of the sheet across the crease. Every point on the crease maps to itself under this reflection. Since the punch centre lies exactly on the crease, its reflected centre coincides with the first, giving one distinct centre.",
+      "Four positions can arise from two independent folds, not from this single fold with a point on the crease."
+    ],
+    "rationale": "A. Incorrect. Two distinct reflected centres would appear if the point were away from the crease. Here they coincide.\n\nB. Incorrect. One fold creates at most two reflected positions for a point, and this point is on the fixed crease.\n\nC. Correct. A fold reflects one half of the sheet across the crease. Every point on the crease maps to itself under this reflection. Since the punch centre lies exactly on the crease, its reflected centre coincides with the first, giving one distinct centre.\n\nD. Incorrect. Four positions can arise from two independent folds, not from this single fold with a point on the crease.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-r12",
+    "chapterId": "reasoning-logical",
+    "topicId": "statement-inference",
+    "objective": "Determine the minimum distinct witnesses required by existential statements with mutually exclusive properties",
+    "difficulty": "medium",
+    "text": "Some runners at a sports event are students. Some runners at the same event are not students. Assuming no runner can simultaneously be both a student and not a student, what is the least possible number of runners at the event?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "Cannot be determined"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "One runner could not satisfy both mutually exclusive properties.",
+      "The first statement requires at least one runner who is a student. The second requires at least one runner who is not a student. The two witnesses cannot be the same person. One runner of each kind satisfies both statements, so the minimum is exactly 2.",
+      "Three runners could satisfy the statements, but two already suffice, so three is not the minimum.",
+      "The exact total cannot be determined, but the minimum is fixed by the two distinct required witnesses."
+    ],
+    "rationale": "A. Incorrect. One runner could not satisfy both mutually exclusive properties.\n\nB. Correct. The first statement requires at least one runner who is a student. The second requires at least one runner who is not a student. The two witnesses cannot be the same person. One runner of each kind satisfies both statements, so the minimum is exactly 2.\n\nC. Incorrect. Three runners could satisfy the statements, but two already suffice, so three is not the minimum.\n\nD. Incorrect. The exact total cannot be determined, but the minimum is fixed by the two distinct required witnesses.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-r13",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Count arrangements of repeated identical symbols with one designated symbol fixed in the centre",
+    "difficulty": "medium",
+    "text": "How many distinct arrangements of the five letters A, A, B, B, C have C in the middle position?",
+    "options": [
+      "24",
+      "12",
+      "6",
+      "30"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This is 4!, treating the two A's as different and the two B's as different.",
+      "This divides 4! by only 2!, correcting for one repeated pair but not both.",
+      "Fix C in position 3. The other four positions contain two identical A's and two identical B's. Choose any 2 of the 4 positions for A; the remainder are B. Number = 4×3/(2×1) = 6.",
+      "This is 5!/(2!×2!) for all arrangements without fixing C in the middle."
+    ],
+    "rationale": "A. Incorrect. This is 4!, treating the two A's as different and the two B's as different.\n\nB. Incorrect. This divides 4! by only 2!, correcting for one repeated pair but not both.\n\nC. Correct. Fix C in position 3. The other four positions contain two identical A's and two identical B's. Choose any 2 of the 4 positions for A; the remainder are B. Number = 4×3/(2×1) = 6.\n\nD. Incorrect. This is 5!/(2!×2!) for all arrangements without fixing C in the middle.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-r14",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-analogy",
+    "objective": "Compare the outputs of two pairs under a rule multiplying the smaller input by the sum of both inputs",
+    "difficulty": "medium",
+    "text": "A machine transforms each pair by multiplying the smaller input by the sum of both inputs: (3,5) → 24 and (2,7) → 18. How much greater is the output for (7,12) than the output for (18,5)?",
+    "options": [
+      "18",
+      "4",
+      "42",
+      "−18"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "For (7,12), the smaller input is 7 and the sum is 19, so output=7×19=133. For (18,5), the smaller input is 5 and the sum is 23, so output=5×23=115. Difference=133−115=18.",
+      "This is the difference between the input sums 23 and 19, not between the machine outputs.",
+      "This adds the input sums 19+23, but the machine outputs must first be calculated and then subtracted.",
+      "Subtracting 133 from 115 reverses the requested comparison."
+    ],
+    "rationale": "A. Correct. For (7,12), the smaller input is 7 and the sum is 19, so output=7×19=133. For (18,5), the smaller input is 5 and the sum is 23, so output=5×23=115. Difference=133−115=18.\n\nB. Incorrect. This is the difference between the input sums 23 and 19, not between the machine outputs.\n\nC. Incorrect. This adds the input sums 19+23, but the machine outputs must first be calculated and then subtracted.\n\nD. Incorrect. Subtracting 133 from 115 reverses the requested comparison.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-r15",
+    "chapterId": "reasoning-logical",
+    "topicId": "visual-discrimination",
+    "objective": "Count coloured cells on a checkerboard after removing one full specified column",
+    "difficulty": "medium",
+    "text": "A 5×5 checkerboard has its top-left cell black. Colours alternate along every row and column. The entire middle column (column 3) is removed. How many black cells remain?",
+    "options": [
+      "10",
+      "13",
+      "8",
+      "12"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Rows 1, 3 and 5 contain 3 black cells each; rows 2 and 4 contain 2 each. Total black cells = 3×3+2×2=13. Column 3 has black cells in rows 1, 3 and 5, so removes three. Black cells remaining =13−3=10.",
+      "This is the original black-cell count, before removing the column.",
+      "This subtracts all five cells of column 3 from the number of black cells, although two of those cells are white.",
+      "Twelve is the original white-cell count in a 25-cell board beginning with black."
+    ],
+    "rationale": "A. Correct. Rows 1, 3 and 5 contain 3 black cells each; rows 2 and 4 contain 2 each. Total black cells = 3×3+2×2=13. Column 3 has black cells in rows 1, 3 and 5, so removes three. Black cells remaining =13−3=10.\n\nB. Incorrect. This is the original black-cell count, before removing the column.\n\nC. Incorrect. This subtracts all five cells of column 3 from the number of black cells, although two of those cells are white.\n\nD. Incorrect. Twelve is the original white-cell count in a 25-cell board beginning with black.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-r16",
+    "chapterId": "reasoning-logical",
+    "topicId": "clock-reasoning",
+    "objective": "Calculate the angular distance moved by the hour hand over a specified non-integer number of hours",
+    "difficulty": "medium",
+    "text": "How many degrees does the hour hand of a normal clock move between 2:00 p.m. and 4:40 p.m.?",
+    "options": [
+      "60°",
+      "120°",
+      "160°",
+      "80°"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This counts only the two complete hours and omits 40 minutes.",
+      "This equals four hours of hour-hand motion, not 2 hours 40 minutes.",
+      "This assumes the hour hand moves 1° per minute; it actually moves 0.5°.",
+      "The hour hand moves 360° in 12 hours, or 30° per hour. The elapsed time is 2 hours 40 minutes = 160 minutes. The hour hand moves 30/60=0.5° per minute. Total movement =160×0.5=80°."
+    ],
+    "rationale": "A. Incorrect. This counts only the two complete hours and omits 40 minutes.\n\nB. Incorrect. This equals four hours of hour-hand motion, not 2 hours 40 minutes.\n\nC. Incorrect. This assumes the hour hand moves 1° per minute; it actually moves 0.5°.\n\nD. Correct. The hour hand moves 360° in 12 hours, or 30° per hour. The elapsed time is 2 hours 40 minutes = 160 minutes. The hour hand moves 30/60=0.5° per minute. Total movement =160×0.5=80°.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-r17",
+    "chapterId": "reasoning-logical",
+    "topicId": "number-classification",
+    "objective": "Identify a pair whose product is divisible by a composite divisor even though neither individual factor is divisible by it",
+    "difficulty": "medium",
+    "text": "Which pair has a product divisible by 12, but neither of its individual numbers is divisible by 12?",
+    "options": [
+      "(4, 10)",
+      "(6, 14)",
+      "(3, 14)",
+      "(12, 5)"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Their product is 40, which lies between 3×12=36 and 4×12=48, so it is not divisible by 12.",
+      "The product is 6×14=84, and 84÷12=7 exactly. Neither 6 nor 14 is a multiple of 12. Together their factorisations 6=2×3 and 14=2×7 supply the required 2×2×3 factors.",
+      "The product is 42, which is not divisible by 12 (42=12×3+6).",
+      "The product 60 is divisible by 12, but the first number 12 itself is divisible by 12, violating the second condition."
+    ],
+    "rationale": "A. Incorrect. Their product is 40, which lies between 3×12=36 and 4×12=48, so it is not divisible by 12.\n\nB. Correct. The product is 6×14=84, and 84÷12=7 exactly. Neither 6 nor 14 is a multiple of 12. Together their factorisations 6=2×3 and 14=2×7 supply the required 2×2×3 factors.\n\nC. Incorrect. The product is 42, which is not divisible by 12 (42=12×3+6).\n\nD. Incorrect. The product 60 is divisible by 12, but the first number 12 itself is divisible by 12, violating the second condition.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-r18",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Rearrange a sequence by sorting odd-indexed entries separately from even-indexed entries while preserving their position groups",
+    "difficulty": "medium",
+    "text": "For the sequence D, C, A, B, F, E, first sort letters originally in odd-numbered positions alphabetically into those positions. Then sort the letters originally in even positions alphabetically into their positions. What is the resulting sequence?",
+    "options": [
+      "A, B, C, D, E, F",
+      "A, D, F, B, C, E",
+      "A, B, D, C, F, E",
+      "B, A, C, D, E, F"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This sorts all six letters together, ignoring the position-group rule.",
+      "This places all sorted odd-group letters first, rather than putting them back in positions 1, 3 and 5.",
+      "Odd positions 1, 3, 5 contain D, A, F; sort them A, D, F. Even positions 2, 4, 6 contain C, B, E; sort them B, C, E. Interleave into the original groups: A, B, D, C, F, E.",
+      "This places the even-position group into odd positions and vice versa."
+    ],
+    "rationale": "A. Incorrect. This sorts all six letters together, ignoring the position-group rule.\n\nB. Incorrect. This places all sorted odd-group letters first, rather than putting them back in positions 1, 3 and 5.\n\nC. Correct. Odd positions 1, 3, 5 contain D, A, F; sort them A, D, F. Even positions 2, 4, 6 contain C, B, E; sort them B, C, E. Interleave into the original groups: A, B, D, C, F, E.\n\nD. Incorrect. This places the even-position group into odd positions and vice versa.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-r19",
+    "chapterId": "reasoning-logical",
+    "topicId": "figural-completion",
+    "objective": "Infer a missing middle entry from the rule that adjacent sums in a row are constant",
+    "difficulty": "medium",
+    "text": "A five-cell row reads 4, 9, ?, 9, 4. Each adjacent pair must add to the same number. What number fills the middle cell?",
+    "options": [
+      "4",
+      "9",
+      "5",
+      "13"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The first two cells add to 4+9=13. The second and third must also add to 13, so 9+?=13 and ?=4. The next pair 4+9 and the final pair 9+4 both give 13.",
+      "The pair 9+9 sums to 18, not 13.",
+      "The pair 9+5 sums to 14, not 13.",
+      "Thirteen is the required adjacent-pair total. Placing 13 in the centre produces 9+13=22."
+    ],
+    "rationale": "A. Correct. The first two cells add to 4+9=13. The second and third must also add to 13, so 9+?=13 and ?=4. The next pair 4+9 and the final pair 9+4 both give 13.\n\nB. Incorrect. The pair 9+9 sums to 18, not 13.\n\nC. Incorrect. The pair 9+5 sums to 14, not 13.\n\nD. Incorrect. Thirteen is the required adjacent-pair total. Placing 13 in the centre produces 9+13=22.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-r20",
+    "chapterId": "reasoning-logical",
+    "topicId": "coding",
+    "objective": "Invert a sequential adjacent-sum code from the retained first value by recovering each next value from the preceding original value",
+    "difficulty": "medium",
+    "text": "A code stores the first number of a list unchanged. Every later code entry equals the sum of that original number and the original number immediately before it. The code is 5, 9, 7, 11. What was the original list?",
+    "options": [
+      "5, 4, 3, 8",
+      "5, 4, −2, 4",
+      "5, 9, 7, 11",
+      "5, 4, 7, 11"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The first original number is 5. The second code entry is 9, so the second original number=9−5=4. Third code entry 7 gives third original=7−4=3. Fourth code entry 11 gives fourth original=11−3=8. Check: 5, 5+4=9, 4+3=7, 3+8=11.",
+      "This subtracts adjacent code values (9−5, 7−9, 11−7), rather than subtracting the previously recovered original value.",
+      "This leaves the encoded list unchanged; its second original-pair sum would be 5+9=14, not 9.",
+      "The first recovered value 4 is correct, but later entries still need decoding. The sum 4+7=11 would not match the third code entry 7."
+    ],
+    "rationale": "A. Correct. The first original number is 5. The second code entry is 9, so the second original number=9−5=4. Third code entry 7 gives third original=7−4=3. Fourth code entry 11 gives fourth original=11−3=8. Check: 5, 5+4=9, 4+3=7, 3+8=11.\n\nB. Incorrect. This subtracts adjacent code values (9−5, 7−9, 11−7), rather than subtracting the previously recovered original value.\n\nC. Incorrect. This leaves the encoded list unchanged; its second original-pair sum would be 5+9=14, not 9.\n\nD. Incorrect. The first recovered value 4 is correct, but later entries still need decoding. The sum 4+7=11 would not match the third code entry 7.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-r21",
+    "chapterId": "reasoning-logical",
+    "topicId": "space-visualization",
+    "objective": "Count grid routes with exactly one diagonal move and otherwise prescribed monotone horizontal and vertical steps",
+    "difficulty": "difficult",
+    "text": "A marker starts at (0,0) and must reach (3,2). It may move right by 1, up by 1, or diagonally up-right by 1 in both coordinates. It must use exactly one diagonal move. How many distinct move sequences reach the target?",
+    "options": [
+      "24",
+      "10",
+      "12",
+      "6"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This counts both identical right moves as distinguishable, doubling the distinct sequences.",
+      "This is 5!/(3!×2!) for routes using only three right and two up moves, with no diagonal.",
+      "The single diagonal uses one right and one up unit. Remaining moves: 2 right, 1 up. Together with the diagonal there are 4 total moves. Right moves are identical, while the up and diagonal moves are distinct. Arrange 2 identical R, 1 U, 1 D: 4! / 2! = 24/2=12.",
+      "This treats the up and diagonal moves as identical too; they are different moves and must be distinguished."
+    ],
+    "rationale": "A. Incorrect. This counts both identical right moves as distinguishable, doubling the distinct sequences.\n\nB. Incorrect. This is 5!/(3!×2!) for routes using only three right and two up moves, with no diagonal.\n\nC. Correct. The single diagonal uses one right and one up unit. Remaining moves: 2 right, 1 up. Together with the diagonal there are 4 total moves. Right moves are identical, while the up and diagonal moves are distinct. Arrange 2 identical R, 1 U, 1 D: 4! / 2! = 24/2=12.\n\nD. Incorrect. This treats the up and diagonal moves as identical too; they are different moves and must be distinguished.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-r22",
+    "chapterId": "reasoning-logical",
+    "topicId": "arrangement",
+    "objective": "Count circular seating arrangements with a specified pair occupying diametrically opposite seats",
+    "difficulty": "difficult",
+    "text": "Six distinct people sit around a round table. Rotations are considered identical, but mirror-image orders are different. A and B must sit opposite each other. How many arrangements are possible?",
+    "options": [
+      "120",
+      "48",
+      "12",
+      "24"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Five factorial counts unrestricted seating after fixing A; it does not enforce B opposite A.",
+      "This doubles the 24 arrangements, incorrectly allowing two positions for B although only one seat is opposite A.",
+      "This divides by two as if reflections were identical, but the question explicitly treats them as different.",
+      "Fix A in one seat to remove equivalent rotations. The opposite seat is fixed for B. The four remaining distinct people can occupy the four other seats in 4! = 4×3×2×1=24 ways. Reflection is not identified, so no division by two is needed."
+    ],
+    "rationale": "A. Incorrect. Five factorial counts unrestricted seating after fixing A; it does not enforce B opposite A.\n\nB. Incorrect. This doubles the 24 arrangements, incorrectly allowing two positions for B although only one seat is opposite A.\n\nC. Incorrect. This divides by two as if reflections were identical, but the question explicitly treats them as different.\n\nD. Correct. Fix A in one seat to remove equivalent rotations. The opposite seat is fixed for B. The four remaining distinct people can occupy the four other seats in 4! = 4×3×2×1=24 ways. Reflection is not identified, so no division by two is needed.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-r23",
+    "chapterId": "reasoning-logical",
+    "topicId": "statement-inference",
+    "objective": "Solve three Boolean conditions using an exclusive choice and a biconditional without assuming unspecified converses",
+    "difficulty": "difficult",
+    "text": "Three switches P, Q and R are either ON or OFF. Exactly one of P and R is ON. Q is ON if and only if R is ON. If Q is OFF then P is OFF. Which assignment satisfies all conditions?",
+    "options": [
+      "P ON, Q OFF, R OFF",
+      "P ON, Q ON, R ON",
+      "P OFF, Q OFF, R ON",
+      "P OFF, Q ON, R ON"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Exactly-one and Q↔R hold, but Q OFF requires P OFF, which this assignment violates.",
+      "P and R are both ON, violating exactly one.",
+      "R ON requires Q ON by the if-and-only-if condition, so this assignment fails.",
+      "Suppose R is OFF. Then Q is OFF by the biconditional, so P must be OFF. This contradicts exactly one of P and R being ON. Thus R is ON, Q is ON, and P is OFF to satisfy exactly-one. The final implication does not require anything when Q is ON."
+    ],
+    "rationale": "A. Incorrect. Exactly-one and Q↔R hold, but Q OFF requires P OFF, which this assignment violates.\n\nB. Incorrect. P and R are both ON, violating exactly one.\n\nC. Incorrect. R ON requires Q ON by the if-and-only-if condition, so this assignment fails.\n\nD. Correct. Suppose R is OFF. Then Q is OFF by the biconditional, so P must be OFF. This contradicts exactly one of P and R being ON. Thus R is ON, Q is ON, and P is OFF to satisfy exactly-one. The final implication does not require anything when Q is ON.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-r24",
+    "chapterId": "reasoning-logical",
+    "topicId": "data-sufficiency",
+    "objective": "Determine which combination of inequality bounds guarantees a strict comparison when either bound alone is insufficient",
+    "difficulty": "difficult",
+    "text": "Question: Is positive integer X greater than positive integer Y? Statement I: X is at least 12. Statement II: Y is at most 10. Which statements are sufficient to answer the question definitely?",
+    "options": [
+      "Statement I alone",
+      "Both statements together, but neither alone",
+      "Statement II alone",
+      "Neither even together"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Y is unrestricted under I; Y could be larger than X.",
+      "Statement I alone allows X=12,Y=5 (yes) or X=12,Y=20 (no), so insufficient. Statement II alone allows X=12,Y=10 (yes) or X=1,Y=10 (no), so insufficient. Together X≥12 and Y≤10, so X>Y in every allowed case. Both are jointly sufficient.",
+      "X is unrestricted under II; X could be smaller than Y.",
+      "The lower bound 12 on X exceeds the upper bound 10 on Y, making the comparison certain."
+    ],
+    "rationale": "A. Incorrect. Y is unrestricted under I; Y could be larger than X.\n\nB. Correct. Statement I alone allows X=12,Y=5 (yes) or X=12,Y=20 (no), so insufficient. Statement II alone allows X=12,Y=10 (yes) or X=1,Y=10 (no), so insufficient. Together X≥12 and Y≤10, so X>Y in every allowed case. Both are jointly sufficient.\n\nC. Incorrect. X is unrestricted under II; X could be smaller than Y.\n\nD. Incorrect. The lower bound 12 on X exceeds the upper bound 10 on Y, making the comparison certain.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-r25",
+    "chapterId": "reasoning-logical",
+    "topicId": "problem-solving",
+    "objective": "Determine the exact minimum comparison count to find both maximum and minimum among eight distinct values using pair grouping",
+    "difficulty": "difficult",
+    "text": "Eight distinct numbers must be compared only in pairs; a comparison tells which of the two is greater. What is the minimum number of comparisons sufficient in the worst case to identify both the greatest and the smallest?",
+    "options": [
+      "7",
+      "10",
+      "11",
+      "14"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Seven comparisons suffice to find only the greatest (or only the smallest), not both in the worst case.",
+      "First compare four disjoint pairs (4 comparisons). Greatest must be among the four winners and smallest among the four losers. Find greatest winner with 3 more comparisons, smallest loser with 3 more. Total=4+3+3=10. For the worst-case lower bound, a number must lose at least once to be ruled out as greatest and win at least once to be ruled out as smallest. That needs 7 losses and 7 wins as new elimination credits. An adversary can keep previous winners above previous losers; except when both compared values have never been compared, it can choose a consistent outcome giving at most one new credit. At most four comparisons can involve two previously untouched numbers and give two credits each. Thus at least 14−4=10 comparisons are necessary in the worst case.",
+      "Ten suffice by comparing disjoint pairs first, then tournament selection among winners and losers.",
+      "This finds maximum and minimum independently in 7+7 comparisons; sharing initial pair comparisons saves four."
+    ],
+    "rationale": "A. Incorrect. Seven comparisons suffice to find only the greatest (or only the smallest), not both in the worst case.\n\nB. Correct. First compare four disjoint pairs (4 comparisons). Greatest must be among the four winners and smallest among the four losers. Find greatest winner with 3 more comparisons, smallest loser with 3 more. Total=4+3+3=10. For the worst-case lower bound, a number must lose at least once to be ruled out as greatest and win at least once to be ruled out as smallest. That needs 7 losses and 7 wins as new elimination credits. An adversary can keep previous winners above previous losers; except when both compared values have never been compared, it can choose a consistent outcome giving at most one new credit. At most four comparisons can involve two previously untouched numbers and give two credits each. Thus at least 14−4=10 comparisons are necessary in the worst case.\n\nC. Incorrect. Ten suffice by comparing disjoint pairs first, then tournament selection among winners and losers.\n\nD. Incorrect. This finds maximum and minimum independently in 7+7 comparisons; sharing initial pair comparisons saves four.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.2 p21 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  }
+]

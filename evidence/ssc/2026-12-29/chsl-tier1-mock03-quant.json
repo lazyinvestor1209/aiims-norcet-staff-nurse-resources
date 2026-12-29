@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:chsl-t1-m03-q01",
+    "chapterId": "quant-number-system",
+    "topicId": "decimal-place-value",
+    "objective": "Compare the numerical values of the same digit at two different decimal positions",
+    "difficulty": "easy",
+    "text": "The two digits 6 in 6.06 represent different values. How many times is the value of the first 6 the value of the last 6?",
+    "options": [
+      "100",
+      "10",
+      "1",
+      "1,000"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The first 6 is in the ones place, so its value is 6. The last 6 is in the hundredths place, so its value is 0.06. Required ratio = 6 ÷ 0.06 = 600 ÷ 6 = 100 times.",
+      "This would compare ones with tenths; the second 6 is in hundredths.",
+      "The digit is the same, but the position changes its value.",
+      "A thousandfold ratio would compare ones with thousandths, not hundredths."
+    ],
+    "rationale": "A. Correct. The first 6 is in the ones place, so its value is 6. The last 6 is in the hundredths place, so its value is 0.06. Required ratio = 6 ÷ 0.06 = 600 ÷ 6 = 100 times.\n\nB. Incorrect. This would compare ones with tenths; the second 6 is in hundredths.\n\nC. Incorrect. The digit is the same, but the position changes its value.\n\nD. Incorrect. A thousandfold ratio would compare ones with thousandths, not hundredths.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-q02",
+    "chapterId": "quant-number-system",
+    "topicId": "whole-number-computation",
+    "objective": "Find the units digit of a product by multiplying only the units digits",
+    "difficulty": "easy",
+    "text": "What is the units digit of 27 × 34 × 16?",
+    "options": [
+      "6",
+      "8",
+      "4",
+      "2"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Six is the units digit of just the last factor, not the product.",
+      "Only the units digits affect a product's units place. Multiply 7 × 4 × 6 = 28 × 6 = 168. The units digit of 168 is 8.",
+      "Four is the units digit of the middle factor. All three units digits must be multiplied.",
+      "No step yields a units digit of 2: 7×4=28 has units digit 8, and 8×6=48 again has units digit 8."
+    ],
+    "rationale": "A. Incorrect. Six is the units digit of just the last factor, not the product.\n\nB. Correct. Only the units digits affect a product's units place. Multiply 7 × 4 × 6 = 28 × 6 = 168. The units digit of 168 is 8.\n\nC. Incorrect. Four is the units digit of the middle factor. All three units digits must be multiplied.\n\nD. Incorrect. No step yields a units digit of 2: 7×4=28 has units digit 8, and 8×6=48 again has units digit 8.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-q03",
+    "chapterId": "quant-number-system",
+    "topicId": "signed-numbers",
+    "objective": "Evaluate a subtraction of the absolute values of two negative integers",
+    "difficulty": "easy",
+    "text": "Find |−9| − |−4|.",
+    "options": [
+      "−5",
+      "13",
+      "5",
+      "−13"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This is the result of subtracting the original signed integers: −9 − (−4), not their absolute values.",
+      "This adds 9 and 4 instead of subtracting.",
+      "Absolute value is the non-negative distance from zero. |−9| = 9 and |−4| = 4. So 9 − 4 = 5.",
+      "Both absolute values are non-negative, and the required subtraction is 9 − 4."
+    ],
+    "rationale": "A. Incorrect. This is the result of subtracting the original signed integers: −9 − (−4), not their absolute values.\n\nB. Incorrect. This adds 9 and 4 instead of subtracting.\n\nC. Correct. Absolute value is the non-negative distance from zero. |−9| = 9 and |−4| = 4. So 9 − 4 = 5.\n\nD. Incorrect. Both absolute values are non-negative, and the required subtraction is 9 − 4.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-q04",
+    "chapterId": "quant-algebra",
+    "topicId": "polynomial-terms",
+    "objective": "Identify the degree of a polynomial from the maximum total exponent of its terms",
+    "difficulty": "easy",
+    "text": "What is the total degree of the polynomial 3x²y³ + 2xy + 7?",
+    "options": [
+      "3",
+      "7",
+      "2",
+      "5"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Three is the exponent of y in one term, not the degree of that term.",
+      "Seven is a constant coefficient, not an exponent.",
+      "Two is the degree of the xy term, but another term has degree 5.",
+      "The degree of x²y³ is 2 + 3 = 5. The degree of xy is 1 + 1 = 2; the constant has degree 0. A polynomial's total degree is the largest term degree, so it is 5."
+    ],
+    "rationale": "A. Incorrect. Three is the exponent of y in one term, not the degree of that term.\n\nB. Incorrect. Seven is a constant coefficient, not an exponent.\n\nC. Incorrect. Two is the degree of the xy term, but another term has degree 5.\n\nD. Correct. The degree of x²y³ is 2 + 3 = 5. The degree of xy is 1 + 1 = 2; the constant has degree 0. A polynomial's total degree is the largest term degree, so it is 5.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-q05",
+    "chapterId": "quant-number-system",
+    "topicId": "fractions",
+    "objective": "Add proper fractions with unlike denominators by converting both to equivalent fractions",
+    "difficulty": "easy",
+    "text": "What is 2/5 + 1/6?",
+    "options": [
+      "3/11",
+      "17/30",
+      "3/30",
+      "7/30"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Adding both numerators and denominators is not the rule for fraction addition.",
+      "The least common denominator of 5 and 6 is 30. Multiply 2/5 by 6/6 to get 12/30, and 1/6 by 5/5 to get 5/30. Add the numerators: (12 + 5)/30 = 17/30.",
+      "This uses the correct common denominator but fails to scale the numerators.",
+      "This is 12/30 − 5/30, not their sum."
+    ],
+    "rationale": "A. Incorrect. Adding both numerators and denominators is not the rule for fraction addition.\n\nB. Correct. The least common denominator of 5 and 6 is 30. Multiply 2/5 by 6/6 to get 12/30, and 1/6 by 5/5 to get 5/30. Add the numerators: (12 + 5)/30 = 17/30.\n\nC. Incorrect. This uses the correct common denominator but fails to scale the numerators.\n\nD. Incorrect. This is 12/30 − 5/30, not their sum.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-q06",
+    "chapterId": "quant-algebra",
+    "topicId": "integer-exponents",
+    "objective": "Apply the power-of-a-power rule to a positive integer exponent",
+    "difficulty": "easy",
+    "text": "Which power of 2 equals (2³)⁴?",
+    "options": [
+      "2⁷",
+      "2⁴",
+      "2⁸¹",
+      "2¹²"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Adding 3 and 4 would be appropriate for 2³ × 2⁴, not for raising a power to another power.",
+      "This ignores the inner exponent 3.",
+      "This uses 3⁴ as the exponent, whereas the two exponents must be multiplied.",
+      "The rule is (aᵐ)ⁿ = aᵐⁿ. Here multiply the exponents: 3 × 4 = 12. So (2³)⁴ = 2¹²."
+    ],
+    "rationale": "A. Incorrect. Adding 3 and 4 would be appropriate for 2³ × 2⁴, not for raising a power to another power.\n\nB. Incorrect. This ignores the inner exponent 3.\n\nC. Incorrect. This uses 3⁴ as the exponent, whereas the two exponents must be multiplied.\n\nD. Correct. The rule is (aᵐ)ⁿ = aᵐⁿ. Here multiply the exponents: 3 × 4 = 12. So (2³)⁴ = 2¹².",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-q07",
+    "chapterId": "quant-geometry",
+    "topicId": "circle-chords",
+    "objective": "Apply the supplementary opposite-angle property of a cyclic quadrilateral",
+    "difficulty": "easy",
+    "text": "ABCD is a cyclic quadrilateral (all four vertices are on one circle). Angle ABC is 112°. What is the opposite angle ADC?",
+    "options": [
+      "112°",
+      "78°",
+      "248°",
+      "68°"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Opposite angles of a cyclic quadrilateral are supplementary, not generally equal.",
+      "112° + 78° = 190°, which is not the required sum.",
+      "360° − 112° is not the opposite interior angle; the opposite pair sums to 180°.",
+      "Opposite interior angles of a cyclic quadrilateral add to 180°. Therefore angle ADC = 180° − 112° = 68°."
+    ],
+    "rationale": "A. Incorrect. Opposite angles of a cyclic quadrilateral are supplementary, not generally equal.\n\nB. Incorrect. 112° + 78° = 190°, which is not the required sum.\n\nC. Incorrect. 360° − 112° is not the opposite interior angle; the opposite pair sums to 180°.\n\nD. Correct. Opposite interior angles of a cyclic quadrilateral add to 180°. Therefore angle ADC = 180° − 112° = 68°.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-q08",
+    "chapterId": "quant-mensuration",
+    "topicId": "regular-polygons",
+    "objective": "Calculate the exterior turning angle for a regular polygon from one full revolution",
+    "difficulty": "easy",
+    "text": "A regular octagon has eight sides. What is each exterior turning angle when walking once around its boundary?",
+    "options": [
+      "135°",
+      "60°",
+      "45°",
+      "90°"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This is the interior angle, 180° − 45°, not the exterior turn.",
+      "A regular hexagon with six sides has exterior angle 60°.",
+      "A full turn around a convex polygon totals 360°. All eight turns of a regular octagon are equal. Exterior angle = 360° ÷ 8 = 45°.",
+      "A square with four sides has exterior angle 90°."
+    ],
+    "rationale": "A. Incorrect. This is the interior angle, 180° − 45°, not the exterior turn.\n\nB. Incorrect. A regular hexagon with six sides has exterior angle 60°.\n\nC. Correct. A full turn around a convex polygon totals 360°. All eight turns of a regular octagon are equal. Exterior angle = 360° ÷ 8 = 45°.\n\nD. Incorrect. A square with four sides has exterior angle 90°.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-q09",
+    "chapterId": "quant-trigonometry",
+    "topicId": "standard-identities",
+    "objective": "Use the tangent-secant Pythagorean identity to determine the square of secant",
+    "difficulty": "easy",
+    "text": "For an acute angle θ, tan θ = 2. What is sec² θ?",
+    "options": [
+      "4",
+      "3",
+      "√5",
+      "5"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "Four is tan² θ; the identity also requires adding 1.",
+      "Adding 1 directly to tan θ gives 3, but the tangent must first be squared.",
+      "This is sec θ for an acute angle, not sec² θ.",
+      "The identity is sec² θ = 1 + tan² θ. Substitute tan θ = 2: sec² θ = 1 + 2² = 1 + 4 = 5."
+    ],
+    "rationale": "A. Incorrect. Four is tan² θ; the identity also requires adding 1.\n\nB. Incorrect. Adding 1 directly to tan θ gives 3, but the tangent must first be squared.\n\nC. Incorrect. This is sec θ for an acute angle, not sec² θ.\n\nD. Correct. The identity is sec² θ = 1 + tan² θ. Substitute tan θ = 2: sec² θ = 1 + 2² = 1 + 4 = 5.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-q10",
+    "chapterId": "quant-trigonometry",
+    "topicId": "angle-measurement",
+    "objective": "Convert a stated fractional full revolution to degrees",
+    "difficulty": "easy",
+    "text": "A wheel turns three quarters of a complete revolution. Through how many degrees does it turn?",
+    "options": [
+      "90°",
+      "270°",
+      "180°",
+      "300°"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This is one quarter of a revolution, not three quarters.",
+      "One complete revolution equals 360°. Three quarters of a revolution is (3/4) × 360° = 3 × 90° = 270°.",
+      "This is half a revolution.",
+      "This is five sixths of a revolution, because 300/360 = 5/6."
+    ],
+    "rationale": "A. Incorrect. This is one quarter of a revolution, not three quarters.\n\nB. Correct. One complete revolution equals 360°. Three quarters of a revolution is (3/4) × 360° = 3 × 90° = 270°.\n\nC. Incorrect. This is half a revolution.\n\nD. Incorrect. This is five sixths of a revolution, because 300/360 = 5/6.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-q11",
+    "chapterId": "quant-arithmetic",
+    "topicId": "ratio-proportion",
+    "objective": "Apply the square of a linear drawing scale to recover the real area",
+    "difficulty": "medium",
+    "text": "A plan uses a scale of 1 cm = 4 m. A rectangular room occupies 6 cm² on the plan. What is its real floor area?",
+    "options": [
+      "96 m²",
+      "24 m²",
+      "36 m²",
+      "16 m²"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Area scales by the square of a linear factor. Each 1 cm × 1 cm square represents 4 m × 4 m = 16 m². Real area = 6 × 16 = 96 m².",
+      "This multiplies the area by only the linear factor 4, instead of 4².",
+      "Squaring the plan area 6 does not apply the drawing scale.",
+      "This is the real area of just 1 cm² on the plan; the plan area is 6 cm²."
+    ],
+    "rationale": "A. Correct. Area scales by the square of a linear factor. Each 1 cm × 1 cm square represents 4 m × 4 m = 16 m². Real area = 6 × 16 = 96 m².\n\nB. Incorrect. This multiplies the area by only the linear factor 4, instead of 4².\n\nC. Incorrect. Squaring the plan area 6 does not apply the drawing scale.\n\nD. Incorrect. This is the real area of just 1 cm² on the plan; the plan area is 6 cm².",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-q12",
+    "chapterId": "quant-arithmetic",
+    "topicId": "percentages",
+    "objective": "Calculate net percentage change after different successive increases and decreases",
+    "difficulty": "medium",
+    "text": "A monthly charge rises by 25% and then falls by 12% of its new value. What is the overall percentage change from its original value?",
+    "options": [
+      "13% increase",
+      "12% decrease",
+      "10% increase",
+      "15% increase"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Subtracting 12 from 25 ignores that the two percentages have different bases.",
+      "The last percentage change alone does not describe the change from the original value.",
+      "Use an original charge of ₹100. After a 25% rise: 100 + 25 = ₹125. The new decrease is 12% of 125 = 125 × 12/100 = ₹15. Final charge = 125 − 15 = ₹110. Increase = (110 − 100)/100 × 100 = 10%.",
+      "₹15 is the amount of decrease from ₹125, not the final increase from ₹100."
+    ],
+    "rationale": "A. Incorrect. Subtracting 12 from 25 ignores that the two percentages have different bases.\n\nB. Incorrect. The last percentage change alone does not describe the change from the original value.\n\nC. Correct. Use an original charge of ₹100. After a 25% rise: 100 + 25 = ₹125. The new decrease is 12% of 125 = 125 × 12/100 = ₹15. Final charge = 125 − 15 = ₹110. Increase = (110 − 100)/100 × 100 = 10%.\n\nD. Incorrect. ₹15 is the amount of decrease from ₹125, not the final increase from ₹100.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-q13",
+    "chapterId": "quant-arithmetic",
+    "topicId": "averages",
+    "objective": "Find a combined arithmetic mean from two groups with different sizes and means",
+    "difficulty": "medium",
+    "text": "A class of 12 students has mean score 40. Another class of 18 students has mean score 55. What is the combined mean?",
+    "options": [
+      "47.5",
+      "45",
+      "55",
+      "49"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This is the unweighted average of 40 and 55. The classes have unequal sizes.",
+      "A mean of 45 would require a total of 45 × 30 = 1,350, not 1,470.",
+      "This is only the second class's mean; combining the lower-scoring class reduces it.",
+      "Use total score = number × mean. First class total = 12 × 40 = 480. Second class total = 18 × 55 = 990. Combined total = 1,470; combined number = 12 + 18 = 30. Mean = 1,470 ÷ 30 = 49."
+    ],
+    "rationale": "A. Incorrect. This is the unweighted average of 40 and 55. The classes have unequal sizes.\n\nB. Incorrect. A mean of 45 would require a total of 45 × 30 = 1,350, not 1,470.\n\nC. Incorrect. This is only the second class's mean; combining the lower-scoring class reduces it.\n\nD. Correct. Use total score = number × mean. First class total = 12 × 40 = 480. Second class total = 18 × 55 = 990. Combined total = 1,470; combined number = 12 + 18 = 30. Mean = 1,470 ÷ 30 = 49.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-q14",
+    "chapterId": "quant-arithmetic",
+    "topicId": "mixture-alligation",
+    "objective": "Recognise that withdrawing a homogeneous sample without replacement preserves concentration",
+    "difficulty": "medium",
+    "text": "A 20-litre well-mixed solution contains 30% juice and 70% water by volume. Five litres of the solution are removed. No liquid is added. What percentage of the remaining solution is juice?",
+    "options": [
+      "40%",
+      "22.5%",
+      "25%",
+      "30%"
+    ],
+    "answer": 3,
+    "optionRationales": [
+      "This divides the original 6 L juice by the remaining 15 L, wrongly assuming only water was removed.",
+      "This divides remaining juice 4.5 L by the original 20 L instead of the remaining 15 L.",
+      "Five litres is 25% of the initial solution, but the removed fraction is not the final concentration.",
+      "Initially juice = 20 × 0.30 = 6 L. The removed 5 L contains 5 × 0.30 = 1.5 L juice. Remaining juice = 6 − 1.5 = 4.5 L; remaining solution = 20 − 5 = 15 L. Juice percentage = (4.5 ÷ 15) × 100 = 30%. A well-mixed withdrawal removes every component in the same proportion."
+    ],
+    "rationale": "A. Incorrect. This divides the original 6 L juice by the remaining 15 L, wrongly assuming only water was removed.\n\nB. Incorrect. This divides remaining juice 4.5 L by the original 20 L instead of the remaining 15 L.\n\nC. Incorrect. Five litres is 25% of the initial solution, but the removed fraction is not the final concentration.\n\nD. Correct. Initially juice = 20 × 0.30 = 6 L. The removed 5 L contains 5 × 0.30 = 1.5 L juice. Remaining juice = 6 − 1.5 = 4.5 L; remaining solution = 20 − 5 = 15 L. Juice percentage = (4.5 ÷ 15) × 100 = 30%. A well-mixed withdrawal removes every component in the same proportion.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-q15",
+    "chapterId": "quant-arithmetic",
+    "topicId": "simple-interest",
+    "objective": "Infer the ratio of principals for equal simple interest at different rate-time products",
+    "difficulty": "medium",
+    "text": "Two sums earn equal simple interest. The first is invested at 5% per year for 4 years, and the second at 8% per year for 3 years. What is the ratio of the first principal to the second?",
+    "options": [
+      "6 : 5",
+      "5 : 6",
+      "5 : 8",
+      "4 : 3"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Simple interest = P × R × T / 100. Equal interest implies P₁ × 5 × 4 = P₂ × 8 × 3. Thus 20P₁ = 24P₂. Divide by 20P₂: P₁/P₂ = 24/20 = 6/5.",
+      "This reverses the ratio. The first rate-time product is smaller, so the first principal must be larger.",
+      "This compares annual rates but ignores the different periods and equal-interest condition.",
+      "This compares durations only, not the products of rate and time."
+    ],
+    "rationale": "A. Correct. Simple interest = P × R × T / 100. Equal interest implies P₁ × 5 × 4 = P₂ × 8 × 3. Thus 20P₁ = 24P₂. Divide by 20P₂: P₁/P₂ = 24/20 = 6/5.\n\nB. Incorrect. This reverses the ratio. The first rate-time product is smaller, so the first principal must be larger.\n\nC. Incorrect. This compares annual rates but ignores the different periods and equal-interest condition.\n\nD. Incorrect. This compares durations only, not the products of rate and time.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-q16",
+    "chapterId": "quant-geometry",
+    "topicId": "similar-triangles",
+    "objective": "Subtract the area of a smaller similar triangle cut by a parallel segment to find the remaining trapezium",
+    "difficulty": "medium",
+    "text": "Triangle ABC has area 72 cm². Points D and E lie on AB and AC, with DE parallel to BC and AD = AB/3. What is the area of quadrilateral DBCE?",
+    "options": [
+      "48 cm²",
+      "8 cm²",
+      "64 cm²",
+      "24 cm²"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This subtracts one third of 72, incorrectly using the linear ratio for area.",
+      "Eight is the area of small triangle ADE, not the quadrilateral.",
+      "Triangles ADE and ABC are similar because DE is parallel to BC. The side ratio is 1:3, so their area ratio is 1²:3² = 1:9. Area ADE = 72 ÷ 9 = 8 cm². The remaining quadrilateral has area 72 − 8 = 64 cm².",
+      "This is one third of the large triangle area; areas of similar triangles depend on squared side ratios."
+    ],
+    "rationale": "A. Incorrect. This subtracts one third of 72, incorrectly using the linear ratio for area.\n\nB. Incorrect. Eight is the area of small triangle ADE, not the quadrilateral.\n\nC. Correct. Triangles ADE and ABC are similar because DE is parallel to BC. The side ratio is 1:3, so their area ratio is 1²:3² = 1:9. Area ADE = 72 ÷ 9 = 8 cm². The remaining quadrilateral has area 72 − 8 = 64 cm².\n\nD. Incorrect. This is one third of the large triangle area; areas of similar triangles depend on squared side ratios.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-q17",
+    "chapterId": "quant-mensuration",
+    "topicId": "circle-areas",
+    "objective": "Calculate the area of a circular sector from its central angle as a fraction of the full circle",
+    "difficulty": "medium",
+    "text": "A circle has radius 14 cm. Find the area of a sector subtending 135° at the centre. Use π = 22/7.",
+    "options": [
+      "308 cm²",
+      "154 cm²",
+      "231 cm²",
+      "616 cm²"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "This is half of 616; a 135° sector is smaller than a 180° semicircle.",
+      "This is one quarter of the area, for a 90° sector.",
+      "Sector area = (central angle/360°) × πr². Substitute: (135/360) × (22/7) × 14² = (3/8) × (22/7) × 196. Full circle area = 22 × 28 = 616 cm². Sector area = 616 × 3/8 = 77 × 3 = 231 cm².",
+      "This is the area of the entire circle."
+    ],
+    "rationale": "A. Incorrect. This is half of 616; a 135° sector is smaller than a 180° semicircle.\n\nB. Incorrect. This is one quarter of the area, for a 90° sector.\n\nC. Correct. Sector area = (central angle/360°) × πr². Substitute: (135/360) × (22/7) × 14² = (3/8) × (22/7) × 196. Full circle area = 22 × 28 = 616 cm². Sector area = 616 × 3/8 = 77 × 3 = 231 cm².\n\nD. Incorrect. This is the area of the entire circle.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-q18",
+    "chapterId": "quant-mensuration",
+    "topicId": "spheres",
+    "objective": "Calculate the total surface area of a solid hemisphere including its flat circular face",
+    "difficulty": "medium",
+    "text": "A solid hemisphere of radius 7 cm is to be painted on every surface, including its flat circular base. What area is painted? Use π = 22/7.",
+    "options": [
+      "308 cm²",
+      "462 cm²",
+      "154 cm²",
+      "616 cm²"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This is only the curved area 2πr², so it excludes the base.",
+      "Curved area of a hemisphere is 2πr²; the base area is πr². Total area = 3πr² = 3 × 22/7 × 7² = 3 × 22 × 7 = 462 cm².",
+      "This is the flat base area alone.",
+      "This is the surface area of a full sphere 4πr², not a hemisphere including its base."
+    ],
+    "rationale": "A. Incorrect. This is only the curved area 2πr², so it excludes the base.\n\nB. Correct. Curved area of a hemisphere is 2πr²; the base area is πr². Total area = 3πr² = 3 × 22/7 × 7² = 3 × 22 × 7 = 462 cm².\n\nC. Incorrect. This is the flat base area alone.\n\nD. Incorrect. This is the surface area of a full sphere 4πr², not a hemisphere including its base.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-q19",
+    "chapterId": "quant-algebra",
+    "topicId": "linear-equations",
+    "objective": "Solve two linear purchase equations by subtraction to infer the difference in unit prices",
+    "difficulty": "medium",
+    "text": "Two pens and three notebooks cost ₹93. Three pens and two notebooks cost ₹82. How much more does one notebook cost than one pen?",
+    "options": [
+      "₹12",
+      "₹11",
+      "₹23",
+      "₹35"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "Twelve is the pen price, not the difference.",
+      "Let p be the pen price and n the notebook price. Equations: 2p+3n=93 and 3p+2n=82. Subtract the second from the first: (2p−3p)+(3n−2n)=93−82. Hence −p+n=11, so n−p=₹11. As a check, adding equations gives 5(p+n)=175, so p+n=35; n=23 and p=12.",
+      "Twenty-three is the notebook price, not how much more it costs.",
+      "This is the sum of both unit prices, not their difference."
+    ],
+    "rationale": "A. Incorrect. Twelve is the pen price, not the difference.\n\nB. Correct. Let p be the pen price and n the notebook price. Equations: 2p+3n=93 and 3p+2n=82. Subtract the second from the first: (2p−3p)+(3n−2n)=93−82. Hence −p+n=11, so n−p=₹11. As a check, adding equations gives 5(p+n)=175, so p+n=35; n=23 and p=12.\n\nC. Incorrect. Twenty-three is the notebook price, not how much more it costs.\n\nD. Incorrect. This is the sum of both unit prices, not their difference.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-q20",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "histograms",
+    "objective": "Choose the most concentrated class from unequal-width histogram frequency densities rather than raw class counts",
+    "difficulty": "medium",
+    "text": "For a histogram of unequal class widths, the grouped intervals and frequencies are [0,10): 20; [10,30): 30; [30,35): 15; [35,45): 18. Which interval has the tallest bar when height is frequency density?",
+    "options": [
+      "[30,35)",
+      "[0,10)",
+      "[10,30)",
+      "[35,45)"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Frequency density = frequency ÷ class width. The four widths are 10, 20, 5 and 10. Densities are 20/10=2, 30/20=1.5, 15/5=3 and 18/10=1.8. The largest density is 3, so [30,35) has the tallest bar.",
+      "Its density is 20/10=2, which is below 3.",
+      "It has the largest raw frequency, but density is 30/20=1.5 because its class is wider.",
+      "Its density is 18/10=1.8, less than 3."
+    ],
+    "rationale": "A. Correct. Frequency density = frequency ÷ class width. The four widths are 10, 20, 5 and 10. Densities are 20/10=2, 30/20=1.5, 15/5=3 and 18/10=1.8. The largest density is 3, so [30,35) has the tallest bar.\n\nB. Incorrect. Its density is 20/10=2, which is below 3.\n\nC. Incorrect. It has the largest raw frequency, but density is 30/20=1.5 because its class is wider.\n\nD. Incorrect. Its density is 18/10=1.8, less than 3.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-q21",
+    "chapterId": "quant-arithmetic",
+    "topicId": "pipes-cisterns",
+    "objective": "Find the final completion time of a tank with delayed inflow and simultaneous drainage followed by valve closure",
+    "difficulty": "difficult",
+    "text": "An empty tank has inlet A that fills it in 12 hours and inlet B that fills it in 18 hours. Drain C empties a full tank in 36 hours. A starts alone. After 3 hours, B and C are opened together. After 6 hours from the start, C is shut while A and B stay open. How many hours from the start will the tank be full?",
+    "options": [
+      "8 hours",
+      "9.75 hours",
+      "9 hours",
+      "10 hours"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "After 6 hours, 15 units remain. Two hours at 5 units/hour adds only 10 units.",
+      "If the drain remained open, the remaining 15 units would take 15/4=3.75 hours; adding 6 gives 9.75. But C is closed at hour 6, so that calculation uses the wrong final rate.",
+      "Take tank capacity as 36 units. A fills 36/12=3 units/hour, B fills 36/18=2, C drains 36/36=1. First 3 hours: 3×3=9 units. Next 3 hours with all open: (3+2−1)×3=12 units. Filled at 6 hours: 9+12=21 units. Remaining = 36−21=15 units. With A and B only, rate=5 units/hour, so time=15/5=3 more hours. Total=6+3=9 hours.",
+      "This assumes a slower final rate: A and B together fill the remaining 15 units in 3 hours, not 4."
+    ],
+    "rationale": "A. Incorrect. After 6 hours, 15 units remain. Two hours at 5 units/hour adds only 10 units.\n\nB. Incorrect. If the drain remained open, the remaining 15 units would take 15/4=3.75 hours; adding 6 gives 9.75. But C is closed at hour 6, so that calculation uses the wrong final rate.\n\nC. Correct. Take tank capacity as 36 units. A fills 36/12=3 units/hour, B fills 36/18=2, C drains 36/36=1. First 3 hours: 3×3=9 units. Next 3 hours with all open: (3+2−1)×3=12 units. Filled at 6 hours: 9+12=21 units. Remaining = 36−21=15 units. With A and B only, rate=5 units/hour, so time=15/5=3 more hours. Total=6+3=9 hours.\n\nD. Incorrect. This assumes a slower final rate: A and B together fill the remaining 15 units in 3 hours, not 4.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-q22",
+    "chapterId": "quant-arithmetic",
+    "topicId": "partnership",
+    "objective": "Deduct a working partner's fixed management allowance before distributing the residual profit by capital-time weights",
+    "difficulty": "difficult",
+    "text": "A invests ₹12,000 for 12 months; B invests ₹18,000 for 8 months. Total profit is ₹30,000. A is first paid a fixed management allowance of ₹6,000. The remaining profit is divided in proportion to capital × months. What total amount does A receive?",
+    "options": [
+      "₹18,000",
+      "₹15,000",
+      "₹12,000",
+      "₹21,000"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "Capital-time weights: A = 12,000×12=144,000; B=18,000×8=144,000, so equal residual shares. Residual profit = 30,000−6,000=24,000. Each receives 24,000/2=12,000. A also gets the allowance, so 12,000+6,000=₹18,000.",
+      "This divides the entire profit equally and ignores the agreed allowance.",
+      "This is A's share of the residual profit only, excluding the allowance.",
+      "This adds the allowance to half of the full ₹30,000 without deducting it first, over-allocating the total profit."
+    ],
+    "rationale": "A. Correct. Capital-time weights: A = 12,000×12=144,000; B=18,000×8=144,000, so equal residual shares. Residual profit = 30,000−6,000=24,000. Each receives 24,000/2=12,000. A also gets the allowance, so 12,000+6,000=₹18,000.\n\nB. Incorrect. This divides the entire profit equally and ignores the agreed allowance.\n\nC. Incorrect. This is A's share of the residual profit only, excluding the allowance.\n\nD. Incorrect. This adds the allowance to half of the full ₹30,000 without deducting it first, over-allocating the total profit.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-q23",
+    "chapterId": "quant-geometry",
+    "topicId": "similar-triangles",
+    "objective": "Apply similarity of the two right triangles formed by an altitude to the hypotenuse to recover the original triangle area",
+    "difficulty": "difficult",
+    "text": "In right triangle ABC, angle C is 90°. The perpendicular from C to hypotenuse AB meets AB at D. AD = 9 cm, DB = 16 cm. Find the area of ABC.",
+    "options": [
+      "150 cm²",
+      "300 cm²",
+      "72 cm²",
+      "125 cm²"
+    ],
+    "answer": 0,
+    "optionRationales": [
+      "The right triangles ACD and CBD are similar, which gives CD² = AD × DB. Substitute: CD²=9×16=144, so CD=12 cm. The whole hypotenuse AB=9+16=25 cm. Use AB as base and CD as perpendicular height: area=(1/2)×25×12=150 cm².",
+      "This is base × height, omitting the triangle's factor 1/2.",
+      "This is the product of AD and DB divided by two; those segments are collinear, not perpendicular legs.",
+      "This would use height 10 cm. The geometric-mean altitude is 12 cm."
+    ],
+    "rationale": "A. Correct. The right triangles ACD and CBD are similar, which gives CD² = AD × DB. Substitute: CD²=9×16=144, so CD=12 cm. The whole hypotenuse AB=9+16=25 cm. Use AB as base and CD as perpendicular height: area=(1/2)×25×12=150 cm².\n\nB. Incorrect. This is base × height, omitting the triangle's factor 1/2.\n\nC. Incorrect. This is the product of AD and DB divided by two; those segments are collinear, not perpendicular legs.\n\nD. Incorrect. This would use height 10 cm. The geometric-mean altitude is 12 cm.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-q24",
+    "chapterId": "quant-trigonometry",
+    "topicId": "trigonometric-expressions",
+    "objective": "Recover the product of sine and cosine using the sum of tangent and cotangent",
+    "difficulty": "difficult",
+    "text": "For an acute angle θ, tan θ + cot θ = 5/2. Find sin θ cos θ.",
+    "options": [
+      "5/2",
+      "2/5",
+      "1/5",
+      "4/25"
+    ],
+    "answer": 1,
+    "optionRationales": [
+      "This is the sum of tangent and cotangent, which is the reciprocal of the required product.",
+      "Use tan θ=sin θ/cos θ and cot θ=cos θ/sin θ. Their sum is (sin²θ+cos²θ)/(sinθ cosθ). The numerator is 1, so 1/(sinθ cosθ)=5/2. Take reciprocals: sinθ cosθ=2/5. An acute angle has positive sine and cosine, so this is valid.",
+      "This divides 1 by 5 and misses the numerator 2 upon inversion.",
+      "This is (2/5)², the square of the required product."
+    ],
+    "rationale": "A. Incorrect. This is the sum of tangent and cotangent, which is the reciprocal of the required product.\n\nB. Correct. Use tan θ=sin θ/cos θ and cot θ=cos θ/sin θ. Their sum is (sin²θ+cos²θ)/(sinθ cosθ). The numerator is 1, so 1/(sinθ cosθ)=5/2. Take reciprocals: sinθ cosθ=2/5. An acute angle has positive sine and cosine, so this is valid.\n\nC. Incorrect. This divides 1 by 5 and misses the numerator 2 upon inversion.\n\nD. Incorrect. This is (2/5)², the square of the required product.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  },
+  {
+    "id": "ssc:chsl-t1-m03-q25",
+    "chapterId": "quant-data-interpretation",
+    "topicId": "histograms",
+    "objective": "Infer an unknown class width from frequency density and a total histogram count, then recover its upper boundary",
+    "difficulty": "difficult",
+    "text": "A histogram has intervals [0,10), [10,25) and [25,x), where x>25. Their frequency densities are respectively 2, 3 and 5. The total frequency is 100. What is x?",
+    "options": [
+      "35",
+      "7",
+      "32",
+      "30"
+    ],
+    "answer": 2,
+    "optionRationales": [
+      "Thirty-five is the last class frequency; the requested quantity is its upper boundary.",
+      "Seven is the width of the final interval, not the upper endpoint.",
+      "Frequency = class width × frequency density. First class frequency = 10×2=20. Second class width=25−10=15, frequency=15×3=45. Remaining frequency=100−20−45=35. Third width=35÷5=7. Its lower boundary is 25, so x=25+7=32.",
+      "This adds density 5 to 25 instead of calculating the width from the remaining frequency."
+    ],
+    "rationale": "A. Incorrect. Thirty-five is the last class frequency; the requested quantity is its upper boundary.\n\nB. Incorrect. Seven is the width of the final interval, not the upper endpoint.\n\nC. Correct. Frequency = class width × frequency density. First class frequency = 10×2=20. Second class width=25−10=15, frequency=15×3=45. Remaining frequency=100−20−45=35. Third width=35÷5=7. Its lower boundary is 25, so x=25+7=32.\n\nD. Incorrect. This adds density 5 to 25 instead of calculating the width from the remaining frequency.",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC CHSL 2026 Tier I syllabus-aligned mock practice, not a previous-year question. Official notice §13.10.3 pp21–22 https://sscmpr.gov.in/newlook/downloads/noticeboard/Notice_of_adv_chsl_2026_07092026.pdf#page=21. Original scenario with author-verified solution; independent peer review pending."
+    },
+    "examProfiles": [
+      "chsl-2026-tier1"
+    ],
+    "purpose": "mock",
+    "mockId": "chsl-2026-tier1-mock-03"
+  }
+]
