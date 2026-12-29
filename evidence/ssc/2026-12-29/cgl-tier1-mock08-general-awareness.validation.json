@@ -1,0 +1,38 @@
+{
+  "status": "AUTHOR_CHECK_PASS_PEER_REVIEW_PENDING",
+  "profile": "cgl-2026-tier1",
+  "mockId": "cgl-2026-tier1-mock-08",
+  "questionCount": 25,
+  "optionRationales": 100,
+  "difficulty": {
+    "easy": 10,
+    "medium": 10,
+    "difficult": 5
+  },
+  "answerDistribution": {
+    "A": 6,
+    "B": 7,
+    "C": 6,
+    "D": 6
+  },
+  "answerKey": "BDACBADCBDABCDABDCBACDBAC",
+  "baseCommit": "0409f523a1b4e6ba2c66c7b087d98b5a4908f013",
+  "comparison": {
+    "activeCatalog": 1420,
+    "cpoM01Reviewed": "47dec2462fbe78ddf28ce28cbdec6982a673b504",
+    "cpoCandidateQuestions": 100,
+    "totalCompared": 1520,
+    "normalizedDuplicateMatches": 0,
+    "semanticReview": "Reviewed all prior 405 GA objectives and cross-domain objectives. G25 area-scale with squared distance and hectare conversion distinct from MTS M01 quant q11 linear distance-scale. G13 Article93 deputy speaker vacancy separate from G21 Article96 exceptional Speaker removal proceedings and other previous parliamentary questions. G16 coil turns distinct from Fleming left-hand rule and transformer ratios. G22 M1/M3 monetary aggregate calculation distinct from earlier deposit multiplier and demand deposit definition. No equivalent objectives identified."
+  },
+  "newTaxonomy": [
+    {
+      "chapterId": "ga-geography",
+      "topicId": "map-scale",
+      "label": "Map Scale and Measurement"
+    }
+  ],
+  "sourceNotes": "Official SSC CGL 2026 notice §13.10.2 p30–31 and item-specific authoritative government/academic source locators checked from official pages or indexed official PDF excerpts. All stems, choices and rationales original; no PYQ claims. Hard calculations self-checked (G22 1320/1720, G23 3.24MJ, G24 108 kPa, G25 150 hectares).",
+  "independentReview": "pending",
+  "catalogMutation": false
+}
