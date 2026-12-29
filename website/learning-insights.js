@@ -156,7 +156,11 @@ function mountLearningInsights(){
  for(const ev of ['study-progress-change','study-history-change','study-question-timing-change'])document.addEventListener(ev,refresh);
  window.addEventListener('focus',refresh);window.addEventListener('storage',refresh);
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
- render();Promise.resolve(getMetrics()).then(v=>{metrics=v||{};render()}).catch(()=>{body.replaceChildren(node('p','Chapter data could not load. Your saved records are safe.','muted'));historyBody.replaceChildren(node('p','Mock history could not load. Your saved records are safe.','muted'))});
+ render();
+ // These closed disclosures require exact question keys. Start the full
+ // fetch only after the real Home workspace is ready, not during boot.
+ const hydrate=()=>Promise.resolve(getMetrics()).then(v=>{metrics=v||{};render()}).catch(()=>{body.replaceChildren(node('p','Chapter data could not load. Your saved records are safe.','muted'));historyBody.replaceChildren(node('p','Mock history could not load. Your saved records are safe.','muted'))});
+ if(window.SarkariPeExams?.afterStartup)window.SarkariPeExams.afterStartup(hydrate);else hydrate();
 }
 if(typeof module!=='undefined')module.exports=LearningInsights;
 else document.addEventListener('DOMContentLoaded',mountLearningInsights,{once:true});

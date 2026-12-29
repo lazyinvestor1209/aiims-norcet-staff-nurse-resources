@@ -29,6 +29,7 @@ class PackagingTest(unittest.TestCase):
                 p.parent.mkdir(parents=True, exist_ok=True)
                 p.write_text(json.dumps({"sourceCommit": "candidate"}) if
                              p.suffix == ".json" else "exact source", encoding="utf-8")
+            (site / "study-home-metrics.json").write_text(json.dumps({"sourceCommit": "candidate", "homeSummary": True}),encoding="utf-8")
             (site / "quiz.js").write_text("runtime")
             (site / "quiz.test.cjs").write_text("test code")
             (site / "build-site-data.py").write_text("build code")
@@ -57,6 +58,7 @@ class PackagingTest(unittest.TestCase):
             self.assertIn("frame-ancestors 'none'; object-src 'none'; base-uri 'self'", headers)
             self.assertIn("X-Frame-Options: DENY", headers)
             self.assertIn("camera=(self), fullscreen=(self), microphone=(), geolocation=()", headers)
+            self.assertIn("/study-home-metrics.json\n  Cache-Control: no-cache", headers)
             missing = (output / "404.html").read_text(encoding="utf-8")
             self.assertIn('name="robots" content="noindex, follow"', missing)
             for route in ('/exams?exam=all', '/exams?exam=ssc', '/?exam=nursing', '/contact'):
@@ -100,9 +102,19 @@ class PackagingTest(unittest.TestCase):
                 self.assertFalse((output / name).exists())
             with self.assertRaisesRegex(RuntimeError, "does not match"):
                 package(site, output, "different")
+            summary_path=site / "study-home-metrics.json"
+            original=summary_path.read_bytes()
+            summary_path.write_text(json.dumps({"sourceCommit":"candidate","homeSummary":True,"totals":{"mcq":999}}),encoding="utf-8")
+            with self.assertRaisesRegex(RuntimeError, "Home inventory does not match"):
+                package(site, output, "candidate")
+            summary_path.write_bytes(original)
             (site / REQUIRED[-1]).unlink()
             with self.assertRaisesRegex(RuntimeError, "Missing required"):
                 package(site, output, "candidate")
+
+    def test_home_runtime_fallback_and_request_coalescing(self):
+        source = Path(__file__).resolve().parents[2] / "website" / "home-metrics.test.cjs"
+        subprocess.run(["node", str(source)], check=True)
 
 
 class PublicIndexPolicyTest(unittest.TestCase):
@@ -182,6 +194,7 @@ class StartupPackagingTest(unittest.TestCase):
                 p.parent.mkdir(parents=True, exist_ok=True)
                 p.write_text(json.dumps({"sourceCommit": "candidate"}) if
                              p.suffix == ".json" else "source fixture", encoding="utf-8")
+            (site / "study-home-metrics.json").write_text(json.dumps({"sourceCommit": "candidate", "homeSummary": True}),encoding="utf-8")
             for name in set(entries + HTML_FILES + assets) - {"404.html"}:
                 (site/name).write_bytes((source/name).read_bytes())
             package(site, output, "candidate")

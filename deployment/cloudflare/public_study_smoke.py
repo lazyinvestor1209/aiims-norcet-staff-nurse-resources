@@ -87,6 +87,67 @@ def check_page(page, width, route, canonical):
             assert card.evaluate("(el)=>getComputedStyle(el).transform") != "none", route
 
 
+def check_fresh_home_inventory(browser, base):
+    """Prove the new Home startup does not require the full question inventory."""
+    full = json.loads((ROOT/"study-metrics.json").read_text())
+    summary = json.loads((ROOT/"study-home-metrics.json").read_text())
+    assert summary["sourceCommit"] == full["sourceCommit"]
+    assert summary["totals"] == full["totals"] and summary["missionGoal"] == full["missionGoal"]
+    assert summary["homeSummary"] is True
+    assert len(gzip.compress((ROOT/"study-home-metrics.json").read_bytes())) < len(gzip.compress((ROOT/"study-metrics.json").read_bytes())) / 3
+    for target, selector in (("/index.html?exam=nursing", "#daily-study .daily-progress-label"),
+                             ("/exams.html?exam=all", "#home .exam-family-grid")):
+        with browser.new_context(viewport={"width":360,"height":800}) as context:
+            context.route("**/*", lambda r:r.continue_() if r.request.url.startswith(base) else r.abort())
+            context.add_init_script("""(()=>{
+              const original=window.fetch.bind(window);let release;const hold=new Promise(r=>release=r);
+              window.__inventoryRequests=[];window.__releaseFullInventory=release;
+              window.fetch=(input,init)=>{
+                const path=new URL(typeof input==='string'?input:input.url||String(input),location.href).pathname;
+                if(/study-(?:home-)?metrics[.]json$|site-catalog[.]json$/.test(path))
+                  window.__inventoryRequests.push({path,boot:document.documentElement.dataset.workspaceBoot||null});
+                if(path.endsWith('/study-metrics.json'))return hold.then(()=>original(input,init));
+                return original(input,init);
+              };
+            })()""")
+            page=context.new_page()
+            page.goto(base+target,wait_until="domcontentloaded")
+            page.locator(selector).first.wait_for(state="visible",timeout=30000)
+            assert not page.locator("#workspace-startup").count(),target
+            requested=page.evaluate("window.__inventoryRequests")
+            assert sum(row["path"].endswith("/study-home-metrics.json") for row in requested)==1,requested
+            assert not any(row["path"].endswith("/study-metrics.json") and row["boot"] for row in requested),requested
+            assert not any(row["path"].endswith("/site-catalog.json") for row in requested),requested
+            if "exam=nursing" in target:
+                expected=sum(full["totals"][k] for k in ("mcq","mock","pyq","imported","embedded"))
+                assert int(page.locator("#mcq-total").text_content().replace(",",""))==expected
+                page.evaluate("window.__releaseFullInventory()")
+                page.locator("#chapter-insights-panel summary").first.click()
+                page.locator("#chapter-insights-panel .learning-actions > a").first.wait_for(state="visible",timeout=30000)
+            else:
+                assert page.locator('.exam-family-count[data-family="nursing"]').text_content().replace(",","")==str(full["missionGoal"]["distinctParserKeys"])+" questions"
+                page.evaluate("window.__releaseFullInventory()")
+    # Failed lightweight artifact must retain the previous full path.
+    with browser.new_context(viewport={"width":360,"height":800}) as context:
+        context.route("**/*", lambda r:r.continue_() if r.request.url.startswith(base) and not r.request.url.endswith("/study-home-metrics.json") else r.abort())
+        page=context.new_page()
+        page.goto(base+"/index.html?exam=nursing",wait_until="domcontentloaded")
+        page.locator("#daily-study .daily-progress-label").wait_for(state="visible",timeout=30000)
+        assert page.evaluate("studyInventory?.homeSummary!==true && !!studyInventory?.chapters?.length")
+    # Real inventory keys must still drive returning learner revision.
+    record=next(r for c in full["chapters"] for r in c["records"] if r["scoreable"]>5 and r["category"]=="mcq")
+    saved={"goal":50,"days":{},"outcomes":{},"banks":{record["path"]:{"questions":{record["questionKeys"][0]:{"right":False,"due":"2020-01-01"}},"total":record["scoreable"],"last":"2020-01-01"}}}
+    with browser.new_context(viewport={"width":360,"height":800}) as context:
+        context.route("**/*", lambda r:r.continue_() if r.request.url.startswith(base) else r.abort())
+        context.add_init_script("localStorage.setItem('nursing-routine-v1',"+json.dumps(json.dumps(saved))+");")
+        page=context.new_page()
+        page.goto(base+"/index.html?exam=nursing",wait_until="domcontentloaded")
+        page.locator("#daily-study [data-action-kind=mistakes]").wait_for(state="visible",timeout=30000)
+        assert page.evaluate("studyInventory?.homeSummary!==true && !!studyInventory?.chapters?.length")
+        assert page.evaluate("performance.getEntriesByType('resource').every(e=>!e.name.endsWith('/study-home-metrics.json'))")
+    print("Fresh Home inventory: exact counts, no blocking full/catalog request, full challenge, summary failure and returning-learner revision passed.",flush=True)
+
+
 def check_mobile_lab(browser, base):
     # Cold mobile lab observations, not Google field Core Web Vitals or a
     # claim about actual 4G connections. Capture measured values from Chromium.
@@ -207,6 +268,7 @@ def main():
                     assert link.get_attribute("href") == href and link.bounding_box()["height"] >= 44
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
                 context.close()
+            check_fresh_home_inventory(browser, base)
             check_mobile_lab(browser, base)
             browser.close()
     finally:
