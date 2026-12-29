@@ -63,14 +63,16 @@
       "creation_id": "17891068164533697",
       "kind": "carousel",
       "media_commit": "cae26980634b3a534842f6b82398ac35a1d85565",
+      "media_id": "18149965249516290",
       "media_ref": "refs/heads/sarkaripe-exams-social-media/2026-12-29-1400",
+      "permalink_verified": false,
       "questions": [
         "en-vocab-23",
         "en-vocab-30",
         "en-vocab-20"
       ],
       "source": "gemini",
-      "status": "publishing",
+      "status": "published",
       "topic_evidence": {
         "Vocabulary": [
           "https://cdn.testbook.com/1771253443352-SSC%20CGL%202024%20Tier-I%20Official%20Paper%20%28Held%20On%2013%20Sept%202024%20Shift%202%29%20English.pdf/1771253445.pdf",
