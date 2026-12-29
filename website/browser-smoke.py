@@ -2815,7 +2815,7 @@ def verify_chsl_m04_mock(browser):
 
 def verify_stable_workspace_paint(browser):
     probe = """(() => {
-      const result = window.__workspacePaint = {guardSeen:false, frames:0, wrongFrames:[]};
+      const result = window.__workspacePaint = {guardSeen:false, frames:0, wrongFrames:[], loadingFrames:0, loadingLabels:[], firstLoading:null, lastLoading:null, firstReady:null};
       const visible = el => {
         if(!el || !el.getClientRects().length) return false;
         for(let n=el;n;n=n.parentElement){
@@ -2831,7 +2831,17 @@ def verify_stable_workspace_paint(browser):
         const root=document.documentElement;
         if(document.body && [...document.styleSheets].some(s=>s.href?.includes('studio.css'))){
           result.frames++;
-          if(root.dataset.workspaceBoot==='pending')result.guardSeen=true;
+          if(root.dataset.workspaceBoot==='pending'){
+            result.guardSeen=true;
+            const shell=document.getElementById('workspace-startup'),panel=shell?.querySelector('[role="status"]');
+            if(visible(panel)){
+              result.loadingFrames++;
+              if(result.firstLoading===null)result.firstLoading=performance.now();
+              result.lastLoading=performance.now();
+              const label=[shell.querySelector('.workspace-startup-family')?.textContent,shell.querySelector('.workspace-startup-title')?.textContent,panel.textContent,getComputedStyle(shell).backgroundColor];
+              if(!result.loadingLabels.some(x=>JSON.stringify(x)===JSON.stringify(label)))result.loadingLabels.push(label);
+            }
+          }else if(result.guardSeen&&result.firstReady===null)result.firstReady=performance.now();
           const wrong=Array.from(document.querySelectorAll('.topbar nav:not(.studio-nav),#exam-main > section[aria-label="Exam workspaces"]')).filter(visible);
           if(wrong.length)result.wrongFrames.push(wrong.map(e=>e.textContent.slice(0,120)).join(' | '));
         }
@@ -2840,31 +2850,46 @@ def verify_stable_workspace_paint(browser):
       requestAnimationFrame(frame);
     })()"""
     cases=[("?exam=nursing&library=1","studio.js","#library","My Progress","#progress-page"),
-           ("exams.html?exam=ssc&library=1","exam-workspace.js","#exam-main","Metrics","#metrics")]
+           ("exams.html?exam=ssc&library=1","exam-workspace.js","#exam-main","Metrics","#metrics"),
+           ("exams.html?exam=all","exam-workspace.js","#exam-main","My Progress","#progress-page"),
+           ("master-series.html","exam-nursing-shell.js","#main","Library","#library")]
     for width,height in [(1440,900),(390,844)]:
         for route,script,initial,next_title,after in cases:
             with browser.new_context(viewport={"width":width,"height":height},is_mobile=width<600,has_touch=width<600,reduced_motion="no-preference") as ctx:
                 ctx.add_init_script(probe)
+                preset='midnight' if width<600 else 'mint'
+                ctx.add_init_script(f"localStorage.setItem('sarkaripe-theme-preset-v1', '{preset}')")
                 page=ctx.new_page()
                 def delay(request):
                     time.sleep(.85)
                     request.continue_()
                 page.route("**/"+script+"?*",delay)
-                def assert_paint():
+                def assert_paint(family,title):
                     expect(page.locator("html")).not_to_have_attribute("data-workspace-boot","pending")
                     page.evaluate("()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))")
                     report=page.evaluate("window.__workspacePaint")
                     assert report['guardSeen'] and report['frames']>0, report
                     assert not report['wrongFrames'], f"Transient old workspace links rendered: {report}"
+                    assert report['loadingFrames']>0 and report['firstLoading']<report['firstReady'], report
+                    assert report['lastLoading']-report['firstLoading']>=250, report
+                    backgrounds=page.evaluate("()=>({preset:document.documentElement.dataset.themePreset})")
+                    assert backgrounds['preset']==preset and report['loadingLabels']==[[family,title,'Loading '+title.lower()+'…','rgb(17, 27, 45)' if preset=='midnight' else 'rgb(239, 247, 243)']],report
+                    expect(page.locator('#workspace-startup')).to_have_count(0)
+                    print(f"Workspace startup {family}/{title} {width}px {preset}: visible at {report['firstLoading']:.0f}ms, mounted at {report['firstReady']:.0f}ms under delayed script.",flush=True)
                 page.goto(base+route)
                 expect(page.locator(initial)).to_be_visible()
-                assert_paint()
+                family='SSC' if 'exam=ssc' in route else 'All exams' if 'exam=all' in route else 'Nursing'
+                initial_title='Mock series' if 'master-series' in route else 'Home' if 'exam=all' in route else 'Library'
+                assert_paint(family,initial_title)
+                if 'master-series' in route:
+                    # Different script on its Nursing Library destination; delay both.
+                    page.route("**/studio.js?*",delay)
                 page.locator('.studio-nav a[title="'+next_title+'"]').click()
                 expect(page.locator(after)).to_be_visible()
-                assert_paint()
+                assert_paint(family,next_title)
                 page.reload()
                 expect(page.locator(after)).to_be_visible()
-                assert_paint()
+                assert_paint(family,next_title)
                 no_overflow(page)
     # Failed or disabled scripts must not strand users on an invisible page.
     with browser.new_context() as ctx:
@@ -2872,12 +2897,13 @@ def verify_stable_workspace_paint(browser):
         page.route("**/exam-workspace.js?*",lambda request:request.abort())
         page.goto(base+"exams.html?exam=all")
         expect(page.locator("html")).not_to_have_attribute("data-workspace-boot","pending")
+        expect(page.locator('#workspace-startup')).to_have_count(0)
         expect(page.locator('#exam-main > section[aria-label="Exam workspaces"]')).to_be_visible()
     with browser.new_context(java_script_enabled=False) as ctx:
         page=ctx.new_page()
         page.goto(base+"exams.html?exam=all")
         expect(page.locator('#exam-main > section[aria-label="Exam workspaces"]')).to_be_visible()
-    print("Stable workspace paint: delayed Nursing/SSC scripts, sidebar clicks, refresh, mobile/desktop, failed and disabled JavaScript passed.",flush=True)
+    print("Stable workspace paint: delayed Nursing/SSC scripts, sidebar clicks, refresh, mobile/desktop, actual loading frames, dark/mint themes, all-exams/master-series and failed/disabled JavaScript passed.",flush=True)
 
 
 try:
