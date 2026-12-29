@@ -9,13 +9,15 @@
     "active620PlusPendingM05": 720,
     "extraGAPractice20": 20,
     "otherM06English": 25,
-    "total765": 765,
     "exactDuplicates": {
       "id": [],
+      "text": [],
       "objective": [],
-      "text": []
+      "rationale": []
     },
-    "semanticReview": "Author checked prior objectives, identified and replaced overlapping frequency-polygon boundary question, separated modular data sufficiency from quant remainder condition. Independent reviewer must assess all semantic objectives against 720+GA20+M06 English/GA."
+    "semanticReview": "Author checked prior objectives, identified and replaced overlapping frequency-polygon boundary question, separated modular data sufficiency from quant remainder condition. Independent reviewer must assess all semantic objectives against 720+GA20+M06 English/GA. Reviewer flagged r18 similarity with M01 decision filter+minimise; replaced with distinct minimax worst-case criterion.",
+    "otherM06GA": 25,
+    "total790": 790
   },
   "counts": {
     "quant": 25,
@@ -41,11 +43,11 @@
   "files": [
     {
       "path": "cgl-tier1-mock06-quant.json",
-      "sha256": "0456eac418e8c83f052facdf2b2c01495070f1a675abc3df86533237b6ce28d4"
+      "sha256": "ee83eb0fc68d4b29d449068754d555c3154def3b49d7bfcb82517e8105acf16e"
     },
     {
       "path": "cgl-tier1-mock06-reasoning.json",
-      "sha256": "28bfc0ba47e2b641ccf182873a025724daf7d48fa00966fe9017be5ef8305bb2"
+      "sha256": "93e832667360776dc191262ddddca41c99721e7c5286b9a849afce32292db701"
     }
   ],
   "quantAuthorRecalculation": [
@@ -319,7 +321,69 @@
         "id": "ssc:cgl-t1-m06-r25",
         "answer": "2"
       }
+    ],
+    "minimaxWorstCases": [
+      42,
+      36,
+      33,
+      40
     ]
   },
-  "approved": false
+  "approved": false,
+  "peerCorrection": {
+    "priorCommit": "b0485a3f42ad3c55c1a29604e0ad0aa68b858e4e",
+    "changedFields": [
+      {
+        "id": "ssc:cgl-t1-m06-q07",
+        "keys": [
+          "optionRationales",
+          "rationale",
+          "source"
+        ]
+      },
+      {
+        "id": "ssc:cgl-t1-m06-q10",
+        "keys": [
+          "optionRationales",
+          "rationale",
+          "source"
+        ]
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r07",
+        "keys": [
+          "optionRationales",
+          "rationale",
+          "source"
+        ]
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r08",
+        "keys": [
+          "text",
+          "source"
+        ]
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r15",
+        "keys": [
+          "text",
+          "source"
+        ]
+      },
+      {
+        "id": "ssc:cgl-t1-m06-r18",
+        "keys": [
+          "objective",
+          "text",
+          "optionRationales",
+          "rationale",
+          "source"
+        ]
+      }
+    ],
+    "correctedAllSources": true,
+    "keysIdsDifficultyPreserved": true,
+    "reviewPending": true
+  }
 }
