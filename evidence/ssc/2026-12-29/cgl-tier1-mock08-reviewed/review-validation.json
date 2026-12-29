@@ -1,0 +1,67 @@
+{
+  "status": "Reviewed evidence-only, not active/live. Prospective composition assumes independently reviewed CPO P1 M01 is merged first; no active content/profile files touched.",
+  "sourceBase": "0409f523a1b4e6ba2c66c7b087d98b5a4908f013",
+  "heldCpoEvidence": "47dec2462fbe78ddf28ce28cbdec6982a673b504",
+  "heldCpoDraft": "dfcb505cbeacff7818f9930f109428cbeaf4eeb9",
+  "review": "Independent exact PASS Reasoning library_ui, GA manual_gate, Quant mock_ui, English ssc_progress_polish. All final reviewed, source facts and scope checked; cross 1520 + all100 normalized and semantic close matches clear.",
+  "candidateBlobs": {
+    "reasoning": "88510adb083e1ef7183618d5ec336c0be456d407",
+    "generalAwareness": "202dd746bf8c6e8e44662c648821cabfc8517b04",
+    "quant": "c00542181c2f60037731d4545e2e99315ba4420b",
+    "english": "4fb8dba1620c44608b29261a77a37a58840b803e"
+  },
+  "promotion": "Only reviewed flag and peer review status suffix changed; learner content immutable",
+  "officialPattern": "CGL 2026 Tier I 100 questions, 60 minutes, 4×25/15m, +2/−0.5/0. Original practice, not PYQ.",
+  "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=25",
+  "keys": [
+    "ACDDBBDCADACCDDABAABCABBC",
+    "BDACBADCBDABCDABDCBACDBAC",
+    "ADDCBACACDBCCBDCADBDBACBA",
+    "AACDCBCDBDCCADDBDDCAABABB"
+  ],
+  "difficulty": [
+    40,
+    40,
+    20
+  ],
+  "answerCounts": [
+    25,
+    25,
+    25,
+    25
+  ],
+  "prospective": {
+    "counts": {
+      "total": 1620,
+      "practice": 240,
+      "mock": 1380,
+      "chapters": 19,
+      "practiceChapters": 19,
+      "mocks": 14
+    },
+    "v1": "4dee688a89319d0ae90ab347ed1e8d66c1ec2118532a219e661eb030c12fdf8a",
+    "v2": "fd65a2a2930f0fd65c706b47db1b122e8b1b2e6adb2bb2bc030b5061cebd4be1",
+    "manifestBytes": 85417,
+    "shards": 75,
+    "indexDigest": "dfe66ba66e9675a3b8ca60d7dc6cc81c1678623488e16eddce1fcb4a85bb6719",
+    "prior1520": true,
+    "prior13": true,
+    "priorMockMeta": true,
+    "priorPublicShards": true,
+    "newTopics": [
+      [
+        "ga-geography",
+        "map-scale",
+        "Map Scale and Area"
+      ]
+    ],
+    "sourceDigests": {
+      "mocks/cgl-2026-tier1-mock-08/reasoning.json": "01147d43c42b5eea88cfeaa0a1c0de095e00e0c0ce57ee7a00a63f40c5acc6c8",
+      "mocks/cgl-2026-tier1-mock-08/general-awareness.json": "bd14ceb35e7c94d838b4b62e88615f163d000142b917ae420f206dac415f45b8",
+      "mocks/cgl-2026-tier1-mock-08/quant.json": "c9131d0450a8ec090c01aa196c812286c247ddd120d81e0ecf1f8f7ab195e807",
+      "mocks/cgl-2026-tier1-mock-08/english.json": "42b8c6bfe4e6e177b7146de5f5c8f3753897798e39ea0c819dd905445c8a12ef",
+      "mocks/cgl-2026-tier1-mock-08/manifest.json": "58c8dea38424a758cd3d03b7ef687badf3c41907dce60e5158ff370d21b857dd",
+      "source-index.json": "dfe66ba66e9675a3b8ca60d7dc6cc81c1678623488e16eddce1fcb4a85bb6719"
+    }
+  }
+}
