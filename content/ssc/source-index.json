@@ -874,6 +874,10 @@
         {
           "id": "population",
           "name": "Population"
+        },
+        {
+          "id": "map-scale",
+          "name": "Map Scale and Area"
         }
       ]
     },
@@ -1832,6 +1836,26 @@
       "path": "mocks/cpo-2026-paper1-mock-01/english.json",
       "count": 25,
       "sha256": "9a92ffb80a76c02940b4b91098791da2c7beaffae38abe5d2b831f091d6f2ac5"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-08/reasoning.json",
+      "count": 25,
+      "sha256": "01147d43c42b5eea88cfeaa0a1c0de095e00e0c0ce57ee7a00a63f40c5acc6c8"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-08/general-awareness.json",
+      "count": 25,
+      "sha256": "bd14ceb35e7c94d838b4b62e88615f163d000142b917ae420f206dac415f45b8"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-08/quant.json",
+      "count": 25,
+      "sha256": "c9131d0450a8ec090c01aa196c812286c247ddd120d81e0ecf1f8f7ab195e807"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-08/english.json",
+      "count": 25,
+      "sha256": "42b8c6bfe4e6e177b7146de5f5c8f3753897798e39ea0c819dd905445c8a12ef"
     }
   ],
   "mockManifests": [
@@ -1899,12 +1923,17 @@
       "path": "mocks/cpo-2026-paper1-mock-01/manifest.json",
       "count": 1,
       "sha256": "1c4a3ef82f4a6495e94637a40361387ea68a00d578c133680d1bc82c09b4ea10"
+    },
+    {
+      "path": "mocks/cgl-2026-tier1-mock-08/manifest.json",
+      "count": 1,
+      "sha256": "58c8dea38424a758cd3d03b7ef687badf3c41907dce60e5158ff370d21b857dd"
     }
   ],
   "expectedCounts": {
-    "questionCount": 1520,
+    "questionCount": 1620,
     "practiceQuestionCount": 240,
-    "mockQuestionCount": 1280,
-    "mockCount": 13
+    "mockQuestionCount": 1380,
+    "mockCount": 14
   }
 }

@@ -19,6 +19,7 @@ if(data.questionCount===1140){assert.equal(sha(raw),'81a58fc3fc646b311ff5e02acde
 if(data.questionCount===1230){assert.equal(sha(raw),'4d7f858ddef8ea2e3e70818ea0e173a6bb82584ead97fc829cfaa684c8cf877d');assert.deepEqual(S.catalogCounts(data),{total:1230,practice:240,mock:990,chapters:19,practiceChapters:19,mocks:10});assert.equal(index.questionBatches.length,52);assert.equal(index.mockManifests.length,10);}
 if(data.questionCount===1420){assert.equal(sha(raw),'3bee816101ed89f6fde51a666ebf3e2a06e8e81e690b556afd4aef8066ca9e74');assert.deepEqual(S.catalogCounts(data),{total:1420,practice:240,mock:1180,chapters:19,practiceChapters:19,mocks:12});assert.equal(index.questionBatches.length,60);assert.equal(index.mockManifests.length,12);}
 if(data.questionCount===1520){assert.equal(sha(raw),'f8dba26ccf5d8223d48c71e71355855de54187173a084ac37d600f51a2c46c8a');assert.deepEqual(S.catalogCounts(data),{total:1520,practice:240,mock:1280,chapters:19,practiceChapters:19,mocks:13});assert.equal(index.questionBatches.length,64);assert.equal(index.mockManifests.length,13);}
+if(data.questionCount===1620){assert.equal(sha(raw),'4dee688a89319d0ae90ab347ed1e8d66c1ec2118532a219e661eb030c12fdf8a');assert.deepEqual(S.catalogCounts(data),{total:1620,practice:240,mock:1380,chapters:19,practiceChapters:19,mocks:14});assert.equal(index.questionBatches.length,68);assert.equal(index.mockManifests.length,14);}
 // Explicit explanation-only revision: keep the original practice identity, answer keys,
 // exam/source metadata and distractors pinned, without rewriting saved mock snapshots.
 const revisedArithmetic=JSON.parse(files['practice/arith-p02.json']);
@@ -128,6 +129,7 @@ if(data.questionCount===1140){
 if(data.questionCount===1230){assert.equal(publicOpts.bytes(bundle.manifest),70719);assert.equal(sha(bundle.manifest),'ff90f1ad95f57a781f62ccf27e35afbd285c2713acc119984ec0051d5eeae5d9');assert.equal(bundle.files.size,59);}
 if(data.questionCount===1420){assert.equal(publicOpts.bytes(bundle.manifest),78178);assert.equal(sha(bundle.manifest),'d0c0bf0f24db63554f32d78bee554cee04817eceab0a561fbea9cb9fb41228f8');assert.equal(bundle.files.size,67);}
 if(data.questionCount===1520){assert.equal(publicOpts.bytes(bundle.manifest),82024);assert.equal(sha(bundle.manifest),'cabd6d2ad80f0605dc05ff557d389b113f792d30fc816ed93c3ce9a970f0884e');assert.equal(bundle.files.size,71);}
+if(data.questionCount===1620){assert.equal(publicOpts.bytes(bundle.manifest),85417);assert.equal(sha(bundle.manifest),'fd65a2a2930f0fd65c706b47db1b122e8b1b2e6adb2bb2bc030b5061cebd4be1');assert.equal(bundle.files.size,75);}
  // Actual filesystem checks in an isolated temporary root: idempotence, stale cleanup,
 // immutable hash mismatch, and unrecognised/symlink output refusal.
 const temporary=fs.mkdtempSync(path.join(require('node:os').tmpdir(),'ssc-public-test-'));
