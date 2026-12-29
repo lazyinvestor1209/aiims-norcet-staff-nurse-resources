@@ -31,6 +31,29 @@
       "trigger": "launch_now",
       "verified_at": "2026-12-28T19:21:19.602378+00:00"
     },
+    "2026-12-29-cron-test-exams": {
+      "github_run_id": "52443842675",
+      "kind": "carousel",
+      "questions": [
+        "reason-analogy-20",
+        "reason-analogy-89",
+        "reason-analogy-29"
+      ],
+      "source": "reviewed_bank",
+      "status": "reserved",
+      "topic_evidence": {
+        "Number analogy": [
+          "https://www.practicemock.com/pricing/marketing/files/pdf/ssc-cgl-pyq-2024-tier---1-%2813-09-2024%29-shift-1.pdf",
+          "https://www.uttarmala.com/exams/ssc-cgl/analysis/"
+        ]
+      },
+      "topics": [
+        "Number analogy",
+        "Number analogy",
+        "Number analogy"
+      ],
+      "trigger": "extra_cron_recovery"
+    },
     "2026-12-29-extra": {
       "creation_id": "17891015022533697",
       "kind": "carousel",
@@ -68,7 +91,10 @@
     "gk-geography-8",
     "gk-history-2",
     "gk-history-4",
-    "gk-history-6"
+    "gk-history-6",
+    "reason-analogy-20",
+    "reason-analogy-89",
+    "reason-analogy-29"
   ],
   "used_stems": [
     "9772e7de30e7938c49c9e46fd3ec6638cf10674edd3c0ac556792d5f09abac5d",
@@ -76,7 +102,10 @@
     "c0a3d362728180d77508a8363ab51c91122aeed84fbf7e075a68ee6d9274643d",
     "5e4e45e61f7ccfc4dc6848701b1a179ebe27c6fbf7ef586c60e87936406bd913",
     "c59bc2f28d6853d9f101e24ba09ca2ff096982635da1447581a6fefb245d5686",
-    "048e599e57f7bec52bb3d1e1c41c903170d44d0584632c84f4ef7cbd806f6264"
+    "048e599e57f7bec52bb3d1e1c41c903170d44d0584632c84f4ef7cbd806f6264",
+    "515b64f223b5cc3ed1d24a586cf991b7a4050a2eca9845e53dd2ef420d40e02d",
+    "9c78180bcdc88ac7c01fb072b7913a9be265545e0207af85657e23850afff634",
+    "328911f7935ef731a56e58903152d46844a9a3f6bf58d60ad7c2743fae6c8ab7"
   ],
   "version": 1
 }
