@@ -1,0 +1,30 @@
+'use strict';
+const assert=require('node:assert/strict');
+const {destination}=require('./domain-migration.js');
+const move=href=>destination({href});
+assert.equal(move('https://sarkaripe.pages.dev/'),'https://www.justmockai.com/');
+assert.equal(move('https://sarkaripe.pages.dev/exams?exam=ssc&library=1&chapter=quant-arithmetic&topic=percentages#exam-main'),'https://www.justmockai.com/exams?exam=ssc&library=1&chapter=quant-arithmetic&topic=percentages#exam-main');
+assert.equal(move('https://sarkaripe.pages.dev/?exam=nursing&doc=Chapters%2FNursing-Foundations%2FREADME.md'),'https://www.justmockai.com/?exam=nursing&doc=Chapters%2FNursing-Foundations%2FREADME.md');
+assert.equal(move('https://sarkaripe.pages.dev/exams?exam=ssc&mocks=1&series=cgl-2026-tier1&mock=cgl-2026-tier1-mock-01&attempt=private&access_token=private&session=private#access_token=private'),'https://www.justmockai.com/exams?exam=ssc&mocks=1&series=cgl-2026-tier1&mock=cgl-2026-tier1-mock-01');
+assert.equal(move('https://sarkaripe.pages.dev//elsewhere.example/?exam=ssc&exam=nursing&library=bad&chapter=https%3A%2F%2Fevil.example'),'https://www.justmockai.com/');
+assert.equal(move('https://sarkaripe.pages.dev/?doc=Chapters%2F..%2Fprivate&redirect=https%3A%2F%2Fevil.example'),'https://www.justmockai.com/');
+assert.equal(move('https://sarkaripe.pages.dev/source-cache/Chapters/secret.md?exam=ssc#main'),'https://www.justmockai.com/');
+assert.equal(move('https://sarkaripe.pages.dev/ssc/chapters/private-token/?exam=ssc'),'https://www.justmockai.com/');
+assert.equal(move('https://sarkaripe.pages.dev/nursing/private-token?questionKey=abc123'),'https://www.justmockai.com/');
+assert.equal(move('https://sarkaripe.pages.dev/exams?exam=ssc&chapter=quant-arithmetic&topic=private&series=secret&mock=secret&question=abc&questionKey=secret&view=private#private'),'https://www.justmockai.com/exams?exam=ssc&chapter=quant-arithmetic');
+assert.equal(move('https://sarkaripe.pages.dev/?exam=nursing&doc=Chapters%2FNursing-Foundations%2Fsecret-token.md#main'),'https://www.justmockai.com/?exam=nursing#main');
+assert.equal(move('https://sarkaripe.pages.dev/nursing/nursing-foundations/?exam=ssc&token=private#private'),'https://www.justmockai.com/nursing/nursing-foundations/');
+assert.equal(move('https://sarkaripe.pages.dev/ssc/chapters/quant-arithmetic/index.html'),'https://www.justmockai.com/ssc/chapters/quant-arithmetic/index.html');
+assert.equal(move('https://sarkaripe.pages.dev/study-backup.html?token=secret'),'https://www.justmockai.com/study-backup.html');
+assert.equal(move('https://sarkaripe.pages.dev/exams?exam=ssc&mocks=1&series=cgl-2026-tier1&mock=cgl-2026-tier1-mock-07'),'https://www.justmockai.com/exams?exam=ssc&mocks=1&series=cgl-2026-tier1&mock=cgl-2026-tier1-mock-07');
+assert.equal(move('https://sarkaripe.pages.dev/exams?exam=ssc&mocks=1&series=chsl-2026-tier1&mock=chsl-2026-tier1-mock-02'),'https://www.justmockai.com/exams?exam=ssc&mocks=1&series=chsl-2026-tier1&mock=chsl-2026-tier1-mock-02');
+assert.equal(move('https://sarkaripe.pages.dev/exams?exam=ssc&mocks=1&series=cgl-2026-tier1&mock=chsl-2026-tier1-mock-02'),'https://www.justmockai.com/exams?exam=ssc&mocks=1&series=cgl-2026-tier1');
+assert.equal(move('https://sarkaripe.pages.dev/exams?exam=ssc&mocks=1&series=cgl-2026-tier1&mock=cgl-2026-tier1-mock-99'),'https://www.justmockai.com/exams?exam=ssc&mocks=1&series=cgl-2026-tier1');
+for(const [chapter,topic] of [['ga-history','ancient-education'],['ga-science','cell-physiology'],['ga-science','cell-biology'],['ga-geography','glacial-landforms'],['quant-mensuration','circle-areas']]){
+  const path='/exams?exam=ssc&library=1&chapter='+chapter+'&topic='+topic;
+  assert.equal(move('https://sarkaripe.pages.dev'+path),'https://www.justmockai.com'+path);
+}
+assert.equal(move('https://sarkaripe.pages.dev/exams?exam=ssc&library=1&chapter=ga-history&topic=cell-biology'),'https://www.justmockai.com/exams?exam=ssc&library=1&chapter=ga-history');
+assert.equal(move('https://sarkaripe.pages.dev/disclaimer'), 'https://www.justmockai.com/disclaimer');
+assert.equal(move('https://sarkaripe.pages.dev/exams?exam=ssc&mocks=1&series=mts-2025-cbe&mock=mts-2025-cbe-mock-02'), 'https://www.justmockai.com/exams?exam=ssc&mocks=1&series=mts-2025-cbe&mock=mts-2025-cbe-mock-02');
+console.log('Domain migration exact route and destination value allowlists passed.');

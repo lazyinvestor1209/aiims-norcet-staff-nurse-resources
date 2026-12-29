@@ -40,6 +40,7 @@ jobs:
           for test in media titles progress routine quiz study-routes ssc-catalog ssc-source-v2 exam-focus study-backup; do
             node "website/$test.test.cjs"
           done
+          node website/domain-migration.test.cjs
           python -m py_compile website/browser-smoke.py
       - name: Verify locked Studio build matches committed bundle
         id: studio-build
@@ -62,6 +63,8 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Build candidate catalog and metrics
         run: python website/build-site-data.py
+      - name: Legacy domain migration notice isolation
+        run: python website/domain-migration-smoke.py
       - name: JustMockAI branding across generated public pages and responsive themes
         run: python website/brand-smoke.py
       - name: SSC shared progress, series and button layout at desktop and phone widths

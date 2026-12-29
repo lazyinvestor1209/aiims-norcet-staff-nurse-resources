@@ -126,7 +126,10 @@ class PageParser(HTMLParser):
         self.canonicals = []
         self.descriptions = []
         self.links = []
-        self.scripts = 0
+        self.scripts = []
+        self.in_script = False
+        self.script_inline = False
+        self.script_ends = 0
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -141,7 +144,27 @@ class PageParser(HTMLParser):
         elif tag == "a":
             self.links.append(a.get("href"))
         elif tag == "script":
-            self.scripts += 1
+            self.scripts.append(self.get_starttag_text())
+            self.in_script = True
+
+    def handle_data(self, data):
+        if self.in_script and data:
+            self.script_inline = True
+
+    def handle_endtag(self, tag):
+        if tag == "script":
+            self.script_ends += 1
+            self.in_script = False
+
+    def has_only_migration_script(self, html, prefix):
+        # Native content must work without JavaScript. Allow only the exact
+        # empty deferred, same-site migration enhancement and reject all
+        # other scripts (including inline code, duplicate/extra attributes).
+        src = prefix + "domain-migration.js?v=1"
+        opening = '<script defer src="' + src + '">'
+        expected = opening + "</script>"
+        return (self.scripts == [opening] and self.script_ends == 1
+                and not self.script_inline and html.count(expected) == 1)
 
 
 def render_page(prefix, route, title, description, heading, body, footer):
@@ -154,7 +177,7 @@ def render_page(prefix, route, title, description, heading, body, footer):
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(description)}"><link rel="canonical" href="{e(canonical)}">
 <link rel="icon" href="{prefix}favicon.svg?v=3-justmockai"><link rel="stylesheet" href="{prefix}studio.css?v=3-studio-compact-justmockai"><link rel="stylesheet" href="{prefix}community-footer.css?v=1-justmockai"><link rel="stylesheet" href="{prefix}public-study.css?v=1">
-<link rel="stylesheet" href="{prefix}brand.css?v=2-violet-justmockai"></head><body class="policy-page public-study-page"><header class="policy-header"><div><a class="policy-brand" href="{prefix}ssc/"><img src="{prefix}favicon.svg?v=3-justmockai" width="32" height="32" alt=""><span>JustMock<span class="brand-accent">AI</span></span><span class="policy-brand-context">SSC</span></a><a class="policy-navlink" href="{prefix}exams.html?exam=ssc">SSC workspace</a></div></header>
+<link rel="stylesheet" href="{prefix}brand.css?v=2-violet-justmockai"><link rel="stylesheet" href="{prefix}domain-migration.css?v=1"><script defer src="{prefix}domain-migration.js?v=1"></script></head><body class="policy-page public-study-page"><header class="policy-header"><div><a class="policy-brand" href="{prefix}ssc/"><img src="{prefix}favicon.svg?v=3-justmockai" width="32" height="32" alt=""><span>JustMock<span class="brand-accent">AI</span></span><span class="policy-brand-context">SSC</span></a><a class="policy-navlink" href="{prefix}exams.html?exam=ssc">SSC workspace</a></div></header>
 <main class="policy-main"><article class="policy-article"><h1>{e(heading)}</h1>{body}
 <p>Independent educational study resource, not the Staff Selection Commission or an official examination service. {link(prefix+"editorial.html", "Editorial policy")} · {link(prefix+"contact.html", "Report a question or correction")} · {link("https://ssc.gov.in/", "Official SSC portal")}.</p></article></main>{footer}</body></html>
 """
@@ -162,7 +185,7 @@ def render_page(prefix, route, title, description, heading, body, footer):
     parser.feed(html)
     need(parser.headings == parser.titles == 1 and parser.canonicals == [canonical]
          and parser.descriptions == [description] and 130 <= len(description) <= 160
-         and parser.scripts == 0, "Invalid public page metadata: " + route)
+         and parser.has_only_migration_script(html, prefix), "Invalid public page metadata: " + route)
     for href in parser.links:
         parsed = urlsplit(href)
         need(not parsed.scheme or (parsed.scheme == "https" and bool(parsed.netloc)), "Unsafe generated link")

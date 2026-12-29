@@ -80,7 +80,10 @@ class OverviewParser(HTMLParser):
         self.canonicals = []
         self.headings = 0
         self.description = []
-        self.scripts = 0
+        self.scripts = []
+        self.in_script = False
+        self.script_inline = False
+        self.script_ends = 0
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -93,7 +96,27 @@ class OverviewParser(HTMLParser):
         elif tag == "meta" and a.get("name") == "description":
             self.description.append(a.get("content"))
         elif tag == "script":
-            self.scripts += 1
+            self.scripts.append(self.get_starttag_text())
+            self.in_script = True
+
+    def handle_data(self, data):
+        if self.in_script and data:
+            self.script_inline = True
+
+    def handle_endtag(self, tag):
+        if tag == "script":
+            self.script_ends += 1
+            self.in_script = False
+
+    def has_only_migration_script(self, html, prefix):
+        # Native content must work without JavaScript. Allow only the exact
+        # empty deferred, same-site migration enhancement and reject all
+        # other scripts (including inline code, duplicate/extra attributes).
+        src = prefix + "domain-migration.js?v=1"
+        opening = '<script defer src="' + src + '">'
+        expected = opening + "</script>"
+        return (self.scripts == [opening] and self.script_ends == 1
+                and not self.script_inline and html.count(expected) == 1)
 
 
 def build(site):
@@ -214,7 +237,7 @@ def build(site):
 <title>{e(name)} | Nursing MCQs &amp; Revision | JustMockAI</title>
 <meta name="description" content="{e(description)}"><link rel="canonical" href="{e(canonical)}">
 <link rel="icon" href="../../favicon.svg?v=3-justmockai"><link rel="stylesheet" href="../../studio.css?v=3-studio-compact-justmockai"><link rel="stylesheet" href="../../community-footer.css?v=1-justmockai"><link rel="stylesheet" href="../../public-study.css?v=1">
-<link rel="stylesheet" href="../../brand.css?v=2-violet-justmockai"></head><body class="policy-page public-study-page"><header class="policy-header"><div><a class="policy-brand" href="../../?exam=nursing"><img src="../../favicon.svg?v=3-justmockai" width="32" height="32" alt=""><span>JustMock<span class="brand-accent">AI</span></span><span class="policy-brand-context">Nursing</span></a><a class="policy-navlink" href="../../study-directory.html">Chapter directory</a></div></header>
+<link rel="stylesheet" href="../../brand.css?v=2-violet-justmockai"><link rel="stylesheet" href="../../domain-migration.css?v=1"><script defer src="../../domain-migration.js?v=1"></script></head><body class="policy-page public-study-page"><header class="policy-header"><div><a class="policy-brand" href="../../?exam=nursing"><img src="../../favicon.svg?v=3-justmockai" width="32" height="32" alt=""><span>JustMock<span class="brand-accent">AI</span></span><span class="policy-brand-context">Nursing</span></a><a class="policy-navlink" href="../../study-directory.html">Chapter directory</a></div></header>
 <main class="policy-main"><article class="policy-article">
 <nav aria-label="Breadcrumb"><a href="../../?exam=nursing">Nursing</a> / <a href="../../study-directory.html">Chapter directory</a> / {e(name)}</nav>
 <h1>{e(name)}</h1><p>{e(intro)}</p>
@@ -227,7 +250,7 @@ def build(site):
 """
             p = OverviewParser()
             p.feed(html)
-            if p.headings != 1 or p.canonicals != [canonical] or canonical in canonical_seen or p.description != [description] or p.scripts:
+            if p.headings != 1 or p.canonicals != [canonical] or canonical in canonical_seen or p.description != [description] or not p.has_only_migration_script(html, '../../'):
                 raise ValueError("Invalid static HTML landing metadata: " + ident)
             canonical_seen.add(canonical)
             for href in p.links:
@@ -264,9 +287,9 @@ def build(site):
         records.append(f'<li class="public-study-card"><a href="{e(href)}"><strong>{e(row["title"])}</strong><span>{row["slots"]} questions · {profile["minutes"]} minutes</span></a></li>')
     canonical=ORIGIN+"/norcet/mock-tests/"
     assert canonical in locations
-    mock_page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Free NORCET mock tests | JustMockAI</title><meta name="description" content="Free full-syllabus NORCET practice with timed exams, negative marking, answer explanations and saved results."><link rel="canonical" href="{canonical}"><link rel="icon" href="../../favicon.svg?v=3-justmockai"><link rel="stylesheet" href="../../studio.css?v=3-studio-compact-justmockai"><link rel="stylesheet" href="../../community-footer.css?v=1-justmockai"><link rel="stylesheet" href="../../public-study.css?v=1"><link rel="stylesheet" href="../../brand.css?v=2-violet-justmockai"></head><body class="policy-page public-study-page"><header class="policy-header"><div><a class="policy-brand" href="../../?exam=nursing"><img src="../../favicon.svg?v=3-justmockai" width="32" height="32" alt=""><span>JustMock<span class="brand-accent">AI</span></span><span class="policy-brand-context">Nursing</span></a><a class="policy-navlink" href="../../study-directory.html">Chapter directory</a></div></header><main class="policy-main"><article class="policy-article"><h1>Free NORCET mock tests</h1><p>Prepare for nursing recruitment using independent, original full-syllabus practice. There are {len(active)} available full mock tests with {series["slots"]:,} question slots. No account or subscription is required.</p><h2>Available full tests</h2><ul class="public-study-grid">{"".join(records)}</ul><h2>Practise with the exam pattern</h2><p>Choose a test and read its instructions before starting. The strict timed mode uses section limits, question navigation, negative marking and saved results. Review mistakes and explanations after submission. The practice format is independent, not an official examination.</p><p><a href="../../master-series.html">Open the timed mock workspace</a> · <a href="../../study-directory.html">Revise chapter-wise questions</a></p><p>Check the applicable official AIIMS exam notice for eligibility and current examination rules. <a href="https://www.aiimsexams.ac.in/">AIIMS examination portal</a> · <a href="../../editorial.html">Editorial policy</a> · <a href="../../contact.html">Report a correction</a></p></article></main>{footer}</body></html>"""
+    mock_page=f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Free NORCET mock tests | JustMockAI</title><meta name="description" content="Free full-syllabus NORCET practice with timed exams, negative marking, answer explanations and saved results."><link rel="canonical" href="{canonical}"><link rel="icon" href="../../favicon.svg?v=3-justmockai"><link rel="stylesheet" href="../../studio.css?v=3-studio-compact-justmockai"><link rel="stylesheet" href="../../community-footer.css?v=1-justmockai"><link rel="stylesheet" href="../../public-study.css?v=1"><link rel="stylesheet" href="../../brand.css?v=2-violet-justmockai"><link rel="stylesheet" href="../../domain-migration.css?v=1"><script defer src="../../domain-migration.js?v=1"></script></head><body class="policy-page public-study-page"><header class="policy-header"><div><a class="policy-brand" href="../../?exam=nursing"><img src="../../favicon.svg?v=3-justmockai" width="32" height="32" alt=""><span>JustMock<span class="brand-accent">AI</span></span><span class="policy-brand-context">Nursing</span></a><a class="policy-navlink" href="../../study-directory.html">Chapter directory</a></div></header><main class="policy-main"><article class="policy-article"><h1>Free NORCET mock tests</h1><p>Prepare for nursing recruitment using independent, original full-syllabus practice. There are {len(active)} available full mock tests with {series["slots"]:,} question slots. No account or subscription is required.</p><h2>Available full tests</h2><ul class="public-study-grid">{"".join(records)}</ul><h2>Practise with the exam pattern</h2><p>Choose a test and read its instructions before starting. The strict timed mode uses section limits, question navigation, negative marking and saved results. Review mistakes and explanations after submission. The practice format is independent, not an official examination.</p><p><a href="../../master-series.html">Open the timed mock workspace</a> · <a href="../../study-directory.html">Revise chapter-wise questions</a></p><p>Check the applicable official AIIMS exam notice for eligibility and current examination rules. <a href="https://www.aiimsexams.ac.in/">AIIMS examination portal</a> · <a href="../../editorial.html">Editorial policy</a> · <a href="../../contact.html">Report a correction</a></p></article></main>{footer}</body></html>"""
     parsed=OverviewParser();parsed.feed(mock_page)
-    assert parsed.headings==1 and parsed.canonicals==[canonical] and not parsed.scripts
+    assert parsed.headings==1 and parsed.canonicals==[canonical] and parsed.has_only_migration_script(mock_page, '../../')
     native=site/"norcet"/"mock-tests";native.mkdir(parents=True,exist_ok=True)
     (native/"index.html").write_text(mock_page,encoding="utf-8")
     print(f"STATIC CHAPTER LANDINGS: {len(ids)} distinct native HTML pages; {len(examples)} source-checked excerpts; {len(active)} active native mock links", flush=True)

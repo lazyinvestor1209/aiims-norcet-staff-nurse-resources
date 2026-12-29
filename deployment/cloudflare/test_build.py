@@ -349,6 +349,37 @@ for (const serving of [origin,'https://justmockai.com','https://sarkaripe.pages.
 
 
 
+class NativeMigrationScriptTest(unittest.TestCase):
+    def test_only_exact_empty_deferred_migration_enhancement(self):
+        root = Path(__file__).resolve().parents[2]
+        for name, parser_type, prefix in (
+            ("build-chapter-landings.py", "OverviewParser", "../../"),
+            ("build-ssc-landings.py", "PageParser", "../"),
+        ):
+            with self.subTest(generator=name):
+                spec = importlib.util.spec_from_file_location("migration_" + parser_type, root/"website"/name)
+                builder = importlib.util.module_from_spec(spec)
+                spec.loader.exec_module(builder)
+                src = prefix + "domain-migration.js?v=1"
+                exact = '<script defer src="' + src + '"></script>'
+                cases = [
+                    (exact, True),
+                    ("", False),
+                    (exact + exact, False),
+                    (exact + '<script>alert(1)</script>', False),
+                    ('<script defer src="' + src + '">bad()</script><!--' + exact + '-->', False),
+                    ('<script defer src="' + src + '" /><!--' + exact + '-->', False),
+                    ('<script defer src="' + src + '">alert(1)</script>', False),
+                    ('<script defer src="' + src + '" async></script>', False),
+                    ('<script defer src="https://other.example/domain-migration.js?v=1"></script>', False),
+                    ('<script src="' + src + '"></script>', False),
+                ]
+                for html, allowed in cases:
+                    p = getattr(builder, parser_type)()
+                    p.feed(html)
+                    self.assertEqual(p.has_only_migration_script(html,prefix), allowed, html)
+
+
 class SscLandingTest(unittest.TestCase):
     def test_reviewed_examples_inventory_metadata_and_idempotence(self):
         root = Path(__file__).resolve().parents[2]

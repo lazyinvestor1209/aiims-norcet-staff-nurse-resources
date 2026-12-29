@@ -1,0 +1,61 @@
+/* Non-sticky domain notice: safe above workspace content, not above fixed rails. */
+body > #domain-migration-notice {
+  box-sizing:border-box;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:center;
+  gap:2px 14px;
+  padding:6px 12px;
+  margin:0;
+  min-width:0;
+  background:#8b1d2b;
+  color:#fff;
+  border-bottom:1px solid #681320;
+  font:600 13px/1.4 var(--ui-font,system-ui,sans-serif);
+  overflow-wrap:anywhere;
+}
+html.studio-react body > #domain-migration-notice {
+  margin-inline-start:var(--effective-rail,0px);
+}
+#domain-migration-notice > p {
+  margin:0;
+  color:inherit;
+  flex:0 1 auto;
+  min-width:0;
+}
+#domain-migration-notice .domain-migration-actions {
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:2px 14px;
+  min-width:0;
+}
+#domain-migration-notice .domain-migration-actions > a {
+  display:inline-flex;
+  align-items:center;
+  color:#fff;
+  font:inherit;
+  text-decoration:underline;
+  text-underline-offset:3px;
+  min-height:32px;
+}
+#domain-migration-notice .domain-migration-actions > a:focus-visible {
+  outline:2px solid #fff;
+  outline-offset:2px;
+  border-radius:3px;
+}
+@media(max-width:700px) {
+  html.studio-react body > #domain-migration-notice {margin-inline-start:0}
+  body > #domain-migration-notice {justify-content:start;gap:0 12px;padding:8px 12px}
+  #domain-migration-notice .domain-migration-actions > a {min-height:44px}
+}
+/* Exam session, including unfocused/paused active mock; no distraction or shift. */
+body[data-mock-session="active"] > #domain-migration-notice,
+body[data-mock-focus="true"] > #domain-migration-notice,
+body.focus-study > #domain-migration-notice,
+body:has(#reader:not([hidden]) :is(.quiz-panel,#practice)[data-view="practice"]) > #domain-migration-notice,
+body:has(#exam-main #ssc-question-reader.ssc-practice-reader:not([hidden]) .ssc-practice-options) > #domain-migration-notice,
+body:has(#weekly-exam:not([hidden])) > #domain-migration-notice {
+  display:none !important;
+}
