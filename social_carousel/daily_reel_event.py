@@ -13,11 +13,13 @@ OWNER_ID=360935507
 OWNER_LOGIN="lazyinvestor1209"
 ISSUE=820
 WORKFLOW_REF=REPOSITORY+"/.github/workflows/sarkaripe-instagram-daily-reels.yml@refs/heads/main"
-CRONS={"30 1 * * *":7,"30 14 * * *":20,"30 16 * * *":22}
+CRONS={"30 0 * * *":6,"30 12 * * *":18,"30 16 * * *":22}
 HOURS=tuple(CRONS.values())
-FIRST_DAY=dt.date(2026,12,28)
+FIRST_DAY=dt.date(2026,12,29)
+# New plan starts with the first upcoming Reel slot; never backfill the past morning.
+FIRST_HOUR=18
 TZ=ZoneInfo("Asia/Kolkata")
-WINDOW_SECONDS={7:45*60,20:90*60,22:90*60}
+WINDOW_SECONDS={6:45*60,18:90*60,22:90*60}
 
 @dataclass(frozen=True)
 class Trigger:
@@ -54,6 +56,7 @@ def validate(payload,now,environ):
         hour=CRONS.get(payload.get("schedule"))
         if hour is None or ("repository" in payload and not repo_ok(payload["repository"])):
             raise ValueError("Unexpected daily Reel cron or repository.")
+        if day==FIRST_DAY and hour<FIRST_HOUR: raise ValueError("Daily Reel before plan cutover.")
         if not 0<=(local-dt.datetime.combine(day,dt.time(hour),tzinfo=TZ)).total_seconds()<=WINDOW_SECONDS[hour]:
             raise ValueError("Daily Reel outside the current nominal delivery window.")
         return Trigger(day,hour,"schedule",None,run_id)
@@ -68,9 +71,10 @@ def validate(payload,now,environ):
             or comment["id"]<=0):
         raise ValueError("Daily Reel recovery owner authorization rejected.")
     body=comment.get("body")
-    match=re.fullmatch(r"reel-recover ([0-9]{4}-[0-9]{2}-[0-9]{2}) (07|20|22)",body) if isinstance(body,str) else None
+    match=re.fullmatch(r"reel-recover ([0-9]{4}-[0-9]{2}-[0-9]{2}) (06|18|22)",body) if isinstance(body,str) else None
     if not match or match[1]!=day.isoformat(): raise ValueError("Daily Reel recovery command rejected.")
     hour=int(match[2])
+    if day==FIRST_DAY and hour<FIRST_HOUR: raise ValueError("Daily Reel before plan cutover.")
     if not 0<=(local-dt.datetime.combine(day,dt.time(hour),tzinfo=TZ)).total_seconds()<=WINDOW_SECONDS[hour]:
         raise ValueError("Daily Reel outside the current nominal delivery window.")
     created=comment.get("created_at")
@@ -81,7 +85,8 @@ def validate(payload,now,environ):
         age=(now-timestamp).total_seconds()
     except (TypeError,ValueError):
         raise ValueError("Daily Reel recovery timestamp rejected.") from None
-    if not 0<=age<=600: raise ValueError("Daily Reel recovery comment expired.")
+    if not 0<=age<=600 or timestamp.astimezone(TZ)<dt.datetime.combine(day,dt.time(hour),tzinfo=TZ):
+        raise ValueError("Daily Reel recovery comment outside nominal window.")
     return Trigger(day,hour,"recover",comment["id"],run_id)
 
 def event_trigger(now,environ=None):

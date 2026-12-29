@@ -8,15 +8,12 @@ from fact_bank import REL as FACTS, SOURCES as FACT_SOURCES
 from verified_pyq import ROWS as VERIFIED_ROWS
 from publisher import historical_stems, near_duplicate, fresh_state
 import reel_preview as design
-from paired_topics import reserved_pair_ids, reserved_pair_hashes, reserved_pair_stems
 
 ROOT=Path(__file__).resolve().parents[1]
 W,H,FPS,SECONDS=1080,1920,30,27
 QUESTION_SECONDS=15
 AUDIO_RATE=48000
 AUDIO_DESCRIPTION="Original programmed soft tonal mallet/piano harmony, crisp accelerating ticks, short bright reveal/outro; no sampled music, noise or rain"
-PREVIEW_FIRST="fact:neuro-cns"
-FIRST_DATE=dt.date(2026,12,29)
 NAVY,BLUE,DEEP,BG,WHITE,MUTED,BORDER,GREEN,MINT=(design.NAVY,design.BLUE,design.DEEP,design.BG,design.WHITE,design.MUTED,design.BORDER,design.GREEN,design.MINT)
 tx,tw,wrap,text_block,rr=(design.tx,design.tw,design.wrap,design.text_block,design.rr)
 
@@ -70,13 +67,11 @@ def candidates(root,ledger,base=None,allow_reserved_id=None):
     history=historical_stems(ledger,bank)
     history.update(normalized_stem(row["stem"]) for row in VERIFIED_ROWS)
     ids=set(ledger.get("used_ids",[])); hashes=set(ledger.get("used_stems",[]))
-    if allow_reserved_id is None:
-        from paired_topics import future_pair_ids
-        ids.update(future_pair_ids(ledger))
-    # Allow only the specifically requested same-day reservation; all published
-    # IDs remain in used_ids and can never be made eligible by the override.
+    # Historical paired reservations remain held; the new plan never creates
+    # future pair holds or allows an old reservation to be bypassed.
+    if allow_reserved_id is not None: raise ValueError("Historical paired reservation override retired.")
     for entry in ledger.get("slots",{}).values():
-        if entry.get("paired_question_id") and entry["paired_question_id"] != allow_reserved_id:
+        if entry.get("paired_question_id"):
             ids.add(entry["paired_question_id"])
             if entry.get("paired_stem_hash"): hashes.add(entry["paired_stem_hash"])
             if entry.get("paired_stem_text"): history.add(entry["paired_stem_text"])
@@ -98,22 +93,23 @@ def candidates(root,ledger,base=None,allow_reserved_id=None):
             continue
         yield q
 
-def select_daily_question(root,ledger,day,preferred_id=None):
+def select_daily_question(root,ledger,day,preferred_id=None,*,hour=6):
     root=Path(root); day=day if isinstance(day,dt.date) else dt.date.fromisoformat(str(day))
     eligible=list(candidates(root,ledger))
     if not eligible:
         print("DAILY_REEL_RESERVE_LOW: 0 eligible reviewed Easy facts; no publication.",flush=True)
         raise RuntimeError("No unused reviewed Easy fact fits the Reel.")
-    if preferred_id or day==FIRST_DATE:
-        target=preferred_id or PREVIEW_FIRST
+    if hour not in (6,18,22): raise ValueError("Unknown timed MCQ Reel slot.")
+    if preferred_id:
+        target=preferred_id
         match=next((q for q in eligible if q.id==target),None)
         if match:return match
         if preferred_id: raise RuntimeError("Requested preview fact is unavailable or already used.")
     # Rotate among subjects; only explicitly reviewed Easy questions are eligible.
     subjects=sorted({q.subject for q in eligible})
-    start=day.toordinal()%len(subjects); rotation=subjects[start:]+subjects[:start]
+    start=(day.toordinal()*3+(6,18,22).index(hour))%len(subjects); rotation=subjects[start:]+subjects[:start]
     return min(eligible,key=lambda q:(rotation.index(q.subject),
-        hashlib.sha256((day.isoformat()+"|"+q.id).encode()).hexdigest()))
+        hashlib.sha256((day.isoformat()+f"|{hour:02d}|"+q.id).encode()).hexdigest()))
 
 def evidence_for(root,q):
     return {"id":q.id,"stem":q.stem,"stem_hash":q.stem_hash,"source":q.path,"path":q.path,
@@ -198,11 +194,11 @@ def synth_audio(path):
         wav.setnchannels(1);wav.setsampwidth(2);wav.setframerate(AUDIO_RATE);wav.writeframes(out.tobytes())
 
 
-def render_daily_reel(output,root=ROOT,ledger=None,day=None,question=None,draft=None):
+def render_daily_reel(output,root=ROOT,ledger=None,day=None,question=None,draft=None,*,hour=6):
     root=Path(root);ledger=fresh_state() if ledger is None else ledger
     day=dt.date.today() if day is None else day
-    if question is None: q=select_daily_question(root,ledger,day)
-    else: q=next((c for c in candidates(root,ledger,allow_reserved_id=question.id) if c==question),None)
+    if question is None: q=select_daily_question(root,ledger,day,hour=hour)
+    else: q=next((c for c in candidates(root,ledger) if c==question),None)
     if q is None: raise RuntimeError("Selected question is not currently eligible.")
     anchor=q
     if draft is not None:
