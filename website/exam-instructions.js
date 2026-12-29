@@ -5,15 +5,16 @@
  const SSC_CGL_TIER1=Object.freeze({id:'ssc-cgl-2026-tier1',questions:100,minutes:60,sections:4,sectionQuestions:25,sectionMinutes:15,correctMarks:2,penalty:.5,subjects:Object.freeze(['General Intelligence and Reasoning','General Awareness','Quantitative Aptitude','English Comprehension']),notice:'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=25',noticeLabel:'SSC CGL 2026 notice, section 13.8',available:false});
  function marks(n){return Math.abs(n-1/3)<1e-9?'⅓':String(n)}
  function masterRules(p,mode){
-  const flexible=mode==='flexible',norcet=/^norcet-/.test(p.id||'');
+  const flexible=mode==='flexible',norcet=['norcet-prelims-practice','norcet-mains-practice'].includes(p.id);
   const stage=p.id==='norcet-mains-practice'?'NORCET Mains · Stage II':p.id==='norcet-prelims-practice'?'NORCET Preliminary · Stage I':'Full mock test';
+  const officialRules=norcet?[p.id==='norcet-prelims-practice'?'The official Preliminary stage is qualifying only: 80 nursing and 20 general knowledge/aptitude questions.':'The official Mains stage contains nursing-only questions, focused on clinical scenarios and skills.',p.questions+' questions in '+p.minutes+' minutes; '+p.sections+' sections of '+p.sectionQuestions+' questions, '+p.sectionMinutes+' minutes each. Correct answers earn +1; wrong answers reduce the score by ⅓.','Official sections open in sequence and lock permanently when their time expires. The official exam submits automatically.']:[];
   const rules=[
    flexible?'Move between all questions and sections in either direction until the overall timer runs out. This mode is flexible practice, not the official sectional exam.':'You may navigate and change answers within the currently active section. Its time window runs in full; the next section opens automatically and earlier sections cannot be reopened.',
    'Choose one answer per question. You may clear it or mark the question for review. The question navigator indicates answered and marked questions.',
    'Saving and leaving does not pause the clock. Resume the same saved attempt from the mock series.',
    'Submit when you are ready, or the test submits automatically when the overall time ends. Answers and explanations appear after submission.'
   ];
-  return {modeLabel:flexible?'Flexible practice':'Strict exam simulation',stage,questions:p.questions,minutes:p.minutes,correctMarks:p.correctMarks??1,penalty:p.penalty,sections:p.sections,sectionQuestions:p.sectionQuestions,sectionMinutes:p.sectionMinutes,flexible,rules,notice:norcet?NORCET_NOTICE+(p.id==='norcet-mains-practice'?'#page=11':'#page=10'):null,noticeLabel:norcet?'AIIMS NORCET-11 Notice 103/2026 · exam pattern':null,disclaimer:'Independent exam-style practice by JustMockAI, not an official exam or official rank result.'};
+  return {modeLabel:flexible?'Flexible practice':'Strict exam simulation',stage,questions:p.questions,minutes:p.minutes,correctMarks:p.correctMarks??1,penalty:p.penalty,sections:p.sections,sectionQuestions:p.sectionQuestions,sectionMinutes:p.sectionMinutes,flexible,rules,officialRules,notice:norcet?NORCET_NOTICE+(p.id==='norcet-mains-practice'?'#page=11':'#page=10'):null,noticeLabel:norcet?'AIIMS NORCET-11 Notice 103/2026 · exam pattern':null,disclaimer:'Independent exam-style practice by JustMockAI, not an official exam or official rank result.'};
  }
  function chapterRules(questions,minutes,penalty){
   return {modeLabel:'Timed chapter practice',questions,minutes,correctMarks:1,penalty,flexible:true,rules:['All questions in this bank are available. Navigate freely, skip questions and change answers before you submit.','Choose one answer per question. You may clear it or bookmark a question for later revision.','Saving and exiting keeps your attempt, but the timer continues.','Submit manually or let the timer end; the test then shows your score, answers and explanations.'],disclaimer:'This is a timed practice bank with your selected duration and marking settings, not an official exam simulation.'};
@@ -79,8 +80,9 @@
    let h;
    if(page===1){
     h=heading('General instructions','Read these before you start. The timer has not started.');
+    if(config.preview)panel.append(node('p',config.preview,'exam-instructions-preview'));
     const rules=node('section',undefined,'exam-instructions-rules');rules.append(node('h3','How to answer'));
-    const list=node('ol');const steps=['Choose one option for each question. Your selection is saved automatically; use Clear answer if you change your mind.','Use Previous, Next or the question navigator to revisit questions permitted by your chosen mode.','Leave questions unanswered if you are unsure. You can review before submitting.',config.master?'Use Mark for review to flag a question. You can remove the mark at any time while the question is available.':'Use the bookmark icon to save a question for later revision.'];
+    const list=node('ol');const steps=['Choose one option for each question. Your selection is saved automatically; use Clear answer if you change your mind.','Use Previous Question, Next Question or the question navigator to revisit questions permitted by your chosen mode.','Leave questions unanswered if you are unsure. You can review before submitting.',config.master?'Use Mark for Review to flag a question. You can remove the mark at any time while the question is available.':'Use the bookmark icon to save a question for later revision.'];
     for(const s of steps)list.append(node('li',s));rules.append(list);panel.append(rules);
     const palette=node('section',undefined,'exam-instructions-rules');palette.append(node('h3','Question navigator'));
     const legend=node('ul',undefined,'exam-instructions-legend');const examples=[['1','unanswered','Unanswered'],['2','answered','Answered'],...(config.master?[['3','review','Marked for review']]:[]),['4','current','Current question']];
@@ -95,8 +97,9 @@
     fact('Questions',String(current.questions));fact('Time limit',current.minutes+' min');fact('Maximum marks',current.maximumMarksLabel||String(current.questions*current.correctMarks));fact('Correct answer','+'+marks(current.correctMarks));fact('Incorrect answer',current.penaltyLabel||(current.penalty>0?'−'+marks(current.penalty):'0'));fact('Unanswered','0');
     panel.append(facts);
     if(current.sections)panel.append(node('p',current.sections+' sections × '+current.sectionQuestions+' questions'+(current.flexible?' · one overall timer':' · '+current.sectionMinutes+' minutes per section'),'exam-instructions-format'));
-    const rules=node('section',undefined,'exam-instructions-rules');rules.append(node('h3','Timing and navigation'));const list=node('ul');for(const rule of current.rules||[])list.append(node('li',rule));rules.append(list);panel.append(rules);
-    if(current.notice){const ref=node('a',current.noticeLabel||'Official exam notice');ref.href=current.notice;ref.target='_blank';ref.rel='noopener noreferrer';panel.append(ref)}
+    if(current.officialRules?.length){const official=node('section',undefined,'exam-instructions-rules');official.append(node('h3','Official Exam Pattern'));const list=node('ul');for(const rule of current.officialRules)list.append(node('li',rule));official.append(list);if(current.notice){const ref=node('a',current.noticeLabel||'Official exam notice');ref.href=current.notice;ref.target='_blank';ref.rel='noopener noreferrer';official.append(ref)}panel.append(official)}
+    const rules=node('section',undefined,'exam-instructions-rules');rules.append(node('h3','Practice Simulator Rules'));const list=node('ul');for(const rule of current.rules||[])list.append(node('li',rule));rules.append(list);panel.append(rules);
+    if(current.notice&&!current.officialRules?.length){const ref=node('a',current.noticeLabel||'Official exam notice');ref.href=current.notice;ref.target='_blank';ref.rel='noopener noreferrer';panel.append(ref)}
     const saved=typeof config.savedNotice==='function'?config.savedNotice(chosen):config.savedNotice;
     if(saved)panel.append(node('p',saved,'exam-instructions-saved'));
     panel.append(node('p',current.disclaimer,'exam-instructions-disclaimer'));
@@ -110,6 +113,33 @@
   dialog.addEventListener('close',()=>{dialog.remove();if(!started&&trigger?.isConnected)trigger.focus({preventScroll:true})},{once:true});
   dialog.showModal();render();
  }
+ // Shared centered action dialogue, native modal focus trap but no browser
+ // confirm/alert. Each action belongs to the calling workspace; its timer
+ // continues independently. Dismissing on expiry/navigation resolves false.
+ let actionDialog=null;
+ function dismissAction(owner){
+  const pending=actionDialog;
+  if(pending?.dialog.open&&pending.owner===owner)pending.dialog.close('cancel');
+ }
+ function actionPrompt({owner,title,message,confirmLabel='Confirm',cancelLabel='Cancel',completion=false}={}){
+  if(!owner||!title||!message||actionDialog?.dialog.open||document.querySelector('dialog.exam-instructions[open]'))return Promise.resolve(false);
+  return new Promise(resolve=>{
+   const trigger=document.activeElement,dialog=node('dialog',undefined,'exam-action-dialog'),panel=node('div',undefined,'exam-action-panel');
+   const state={owner,dialog};actionDialog=state;dialog.setAttribute('aria-labelledby','exam-action-title');dialog.setAttribute('aria-describedby','exam-action-message');
+   if(completion){const mark=node('span','✓','exam-completion-symbol');mark.setAttribute('aria-hidden','true');panel.append(mark)}
+   const heading=node('h2',title,'exam-action-title');heading.id='exam-action-title';heading.tabIndex=-1;
+   const copy=node('p',message,'exam-action-message');copy.id='exam-action-message';panel.append(heading,copy);
+   const actions=node('div',undefined,'exam-action-buttons');
+   function makeButton(label,value,primary=false){const b=node('button',label,primary?'exam-action-primary':'exam-action-secondary');b.type='button';b.addEventListener('click',()=>dialog.close(value));return b}
+   const no=completion?null:makeButton(cancelLabel,'cancel'),yes=makeButton(confirmLabel,'ok',true);
+   if(no)actions.append(no);actions.append(yes);panel.append(actions);dialog.append(panel);document.body.append(dialog);
+   dialog.addEventListener('cancel',event=>{event.preventDefault();dialog.close(completion?'ok':'cancel')});
+   dialog.addEventListener('close',()=>{const accepted=dialog.returnValue==='ok';dialog.remove();if(actionDialog===state)actionDialog=null;if(!accepted&&trigger?.isConnected)trigger.focus({preventScroll:true});resolve(accepted)},{once:true});
+   try{dialog.showModal();(no||yes).focus()}catch{dialog.remove();if(actionDialog===state)actionDialog=null;resolve(false)}
+  });
+ }
+ function confirmAction(config){return actionPrompt(config)}
+ function completedAction({owner,message='Your test has ended. View your results and answer explanations.'}={}){return actionPrompt({owner,title:'Test Completed',message,confirmLabel:'OK',completion:true})}
  // One session owns the preview. No audio, recording, upload, storage or recognition.
  let session=null;
  function stopCamera(){
@@ -117,7 +147,7 @@
   const state=session;state.cameraVersion++;
   if(state.stream){state.stream.getTracks().forEach(track=>track.stop());state.stream=null}
   if(state.video){state.video.srcObject=null;state.video.hidden=true}
-  if(state.cameraButton){state.cameraButton.disabled=false;state.cameraButton.textContent='Enable camera preview'}
+  if(state.cameraButton){state.cameraButton.disabled=false;state.cameraButton.textContent='Enable Camera Preview'}
   if(state.cameraStatus)state.cameraStatus.textContent='Camera preview off.';
  }
  function beginSession(){
@@ -128,8 +158,8 @@
  function syncControls(){
   if(!session)return;
   const active=document.body.dataset.mockFocus==='true';
-  if(session.focusButton){session.focusButton.textContent=active?'Exit focus':'Enter focus';session.focusButton.setAttribute('aria-pressed',String(active))}
-  if(session.fullButton){session.fullButton.textContent=document.fullscreenElement?'Exit fullscreen':'Fullscreen';session.fullButton.disabled=session.fullscreenPending}
+  if(session.focusButton){session.focusButton.textContent=active?'Exit Focus':'Enter Focus';session.focusButton.setAttribute('aria-pressed',String(active))}
+  if(session.fullButton){session.fullButton.textContent=document.fullscreenElement?'Exit Full Screen':'Full Screen';session.fullButton.disabled=session.fullscreenPending}
  }
  function exitFullscreen(){
   if(!session)return;session.fullscreenVersion++;const owned=session.fullscreenOwned;session.fullscreenOwned=false;if(owned&&document.fullscreenElement){try{Promise.resolve(document.exitFullscreen()).catch(()=>{})}catch{}}
@@ -154,7 +184,7 @@
   });
   session.focusButton=focus;box.append(focus);
   if(document.fullscreenEnabled&&document.documentElement.requestFullscreen){
-   const full=node('button','Fullscreen','exam-fullscreen-toggle');full.type='button';
+   const full=node('button','Full Screen','exam-fullscreen-toggle');full.type='button';
    full.addEventListener('click',async()=>{
     if(!session||session.fullscreenPending)return;const state=session,request=++state.fullscreenVersion;state.fullscreenPending=true;syncControls();
     try{
@@ -183,7 +213,7 @@
   }
   const state=session;state.guestBox=box;
   const video=node('video',undefined,'exam-camera-preview');video.autoplay=true;video.muted=true;video.playsInline=true;video.hidden=true;video.setAttribute('aria-label','Your local optional camera preview');state.video=video;
-  const controls=node('div',undefined,'exam-camera-controls'),camera=node('button','Enable camera preview','exam-camera-toggle');camera.type='button';state.cameraButton=camera;
+  const controls=node('div',undefined,'exam-camera-controls'),camera=node('button','Enable Camera Preview','exam-camera-toggle');camera.type='button';state.cameraButton=camera;
   const note=node('small','Practice only. Optional local preview; camera is off unless enabled. Nothing is recorded or uploaded.','exam-camera-note');
   const status=node('small',undefined,'exam-camera-status');status.setAttribute('role','status');state.cameraStatus=status;
   camera.addEventListener('click',async()=>{
@@ -194,7 +224,7 @@
    try{
     stream=await navigator.mediaDevices.getUserMedia({video:true,audio:false});
     if(session!==state||request!==state.cameraVersion||!box.isConnected||document.hidden){stream.getTracks().forEach(track=>track.stop());return}
-    state.stream=stream;video.srcObject=stream;video.hidden=false;camera.textContent='Disable camera preview';status.textContent='Camera preview on.';
+    state.stream=stream;video.srcObject=stream;video.hidden=false;camera.textContent='Disable Camera Preview';status.textContent='Camera preview on.';
    }catch{
     if(session===state&&request===state.cameraVersion){stopCamera();status.textContent='Camera unavailable or permission denied. You can continue the test.'}
    }finally{if(session===state&&request===state.cameraVersion)camera.disabled=false}
@@ -208,6 +238,6 @@
  });
  document.addEventListener('fullscreenchange',syncControls);
  document.addEventListener('visibilitychange',()=>{if(document.hidden)stopCamera()});
- window.addEventListener('pagehide',event=>{if(event?.persisted){stopCamera();exitFullscreen()}else endSession()});
- window.SarkariPeExamInstructions=Object.freeze({open,masterRules,chapterRules,guest,beginSession,endSession,focusControls,stopCamera,seriesCard,seriesGrid,linkCard,rankNotice,paletteDisclosure,decorateSimulator,SSC_CGL_TIER1});
+ window.addEventListener('pagehide',event=>{if(actionDialog?.dialog.open)dismissAction(actionDialog.owner);if(event?.persisted){stopCamera();exitFullscreen()}else endSession()});
+ window.SarkariPeExamInstructions=Object.freeze({open,confirmAction,completedAction,dismissAction,masterRules,chapterRules,guest,beginSession,endSession,focusControls,stopCamera,seriesCard,seriesGrid,linkCard,rankNotice,paletteDisclosure,decorateSimulator,SSC_CGL_TIER1});
 })();

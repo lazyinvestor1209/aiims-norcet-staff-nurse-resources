@@ -807,7 +807,7 @@ def verify_master_series(page, inventory):
         expect(weekly.locator(".card[data-paper]")).to_have_count(1)
         expect(exam.get_by_role("heading",name="Past mocks")).to_be_visible()
         assert exam.locator("#catalog .card[data-paper]").evaluate_all("els=>new Set(els.map(e=>e.dataset.paper)).size===els.length")
-        start=card.get_by_role("button",name="Start new test")
+        start=card.get_by_role("button",name="Open Mock Test")
         assert start.bounding_box()["height"]>=44 and start.bounding_box()["width"]<180
         assert start.evaluate("e=>{const s=getComputedStyle(e,'::before');return [s.top,s.bottom]}")==["6px","6px"]
         assert start.evaluate("e=>getComputedStyle(e).backgroundColor==='rgba(0, 0, 0, 0)'"), "Full hit area must stay transparent"
@@ -815,9 +815,9 @@ def verify_master_series(page, inventory):
         if THEME_PRESETS_EXPECTED:
             picker=verify_native_theme_picker(exam,"#theme-slot select","button#theme")
             verify_picker_palette(exam,picker,"sky","light","#edf6ff","#1766b0")
-            assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")=="rgb(23, 102, 176)"
+            assert card.get_by_role("button",name="Open Mock Test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")=="rgb(23, 102, 176)"
             verify_picker_palette(exam,picker,"midnight","dark","#111b2d","#a7ceff")
-            assert card.get_by_role("button",name="Start new test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")=="rgb(167, 206, 255)"
+            assert card.get_by_role("button",name="Open Mock Test").evaluate("e=>getComputedStyle(e,\'::before\').backgroundColor")=="rgb(167, 206, 255)"
             select_theme(exam,picker,"sky")
             exam.reload(wait_until="domcontentloaded")
             expect(card).to_be_visible(timeout=30000)
