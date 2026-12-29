@@ -3,7 +3,7 @@
     "id": "ssc:chsl-t1-m04-r01",
     "chapterId": "reasoning-logical",
     "topicId": "semantic-analogy",
-    "objective": "Relate a natural event to its characteristic sound",
+    "objective": "Match a natural phenomenon or creature to its characteristic sound",
     "difficulty": "easy",
     "text": "Thunder is related to rumble in the same way that a bee is related to which sound?",
     "options": [
@@ -131,23 +131,23 @@
     "id": "ssc:chsl-t1-m04-r05",
     "chapterId": "reasoning-logical",
     "topicId": "blood-relations",
-    "objective": "Infer relationship of a person's father's mother to that person",
+    "objective": "Identify a person's spouse's biological mother as an in-law rather than a biological parent",
     "difficulty": "easy",
-    "text": "Reena's father's biological mother is Kavita. What is Kavita to Reena?",
+    "text": "Asha is married to Nitin. Kamla is Nitin's biological mother and has no parental relationship to Asha other than through that marriage. What is Kamla to Asha?",
     "options": [
-      "Maternal grandmother",
-      "Paternal grandmother",
-      "Aunt",
-      "Sister"
+      "Stepmother",
+      "Mother-in-law",
+      "Grandmother",
+      "Sister-in-law"
     ],
     "answer": 1,
     "optionRationales": [
-      "A maternal grandmother is the mother's mother.",
-      "A father's mother is a paternal grandmother.",
-      "An aunt is the sister of a parent or an uncle's spouse.",
-      "Nothing states a shared parent."
+      "A stepmother is a parent's spouse who is not one's biological mother.",
+      "The mother of one's spouse is one's mother-in-law.",
+      "A grandmother is a parent's mother, not a spouse's mother.",
+      "A sister-in-law is a spouse's sister or a sibling's spouse, not the spouse's mother."
     ],
-    "rationale": "A. Incorrect. A maternal grandmother is the mother's mother.\n\nB. Correct. A father's mother is a paternal grandmother.\n\nC. Incorrect. An aunt is the sister of a parent or an uncle's spouse.\n\nD. Incorrect. Nothing states a shared parent.",
+    "rationale": "A. Incorrect. A stepmother is a parent's spouse who is not one's biological mother.\n\nB. Correct. The mother of one's spouse is one's mother-in-law.\n\nC. Incorrect. A grandmother is a parent's mother, not a spouse's mother.\n\nD. Incorrect. A sister-in-law is a spouse's sister or a sibling's spouse, not the spouse's mother.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -291,7 +291,7 @@
     "id": "ssc:chsl-t1-m04-r10",
     "chapterId": "reasoning-logical",
     "topicId": "visual-discrimination",
-    "objective": "Identify an exact adjacent-order pattern in a row while preserving the position of an unrelated symbol",
+    "objective": "Identify a row satisfying a specified preceding-symbol and adjacency rule",
     "difficulty": "easy",
     "text": "Which row shows X immediately followed by Y, with Z before both?",
     "options": [
@@ -387,23 +387,23 @@
     "id": "ssc:chsl-t1-m04-r13",
     "chapterId": "reasoning-logical",
     "topicId": "number-series",
-    "objective": "Continue a sequence by repeating the same two multiplicative factors in alternating order",
+    "objective": "Continue a string of number labels formed by concatenating a positive integer and its square",
     "difficulty": "medium",
-    "text": "Complete 2, 6, 12, 36, 72, __.",
+    "text": "A number code series starts 11, 24, 39, 416, 525. Each term is formed by writing the term's position number, then a value determined by that number, with no separator. What is the sixth term?",
     "options": [
-      "216",
-      "144",
-      "108",
-      "288"
+      "636",
+      "630",
+      "625",
+      "726"
     ],
     "answer": 0,
     "optionRationales": [
-      "The ratios are ×3, ×2, ×3, ×2. Next multiply 72 by 3 = 216.",
-      "This repeats ×2 instead of alternating to ×3.",
-      "72×1.5 does not fit either ratio.",
-      "72×4 does not fit the pattern."
+      "The appended value is the square of the position: 1|1, 2|4, 3|9, 4|16, 5|25. For position 6, 6²=36; writing 6 followed by 36 gives 636.",
+      "This appends 30, not the square of 6.",
+      "This appends 25, the previous position's square.",
+      "The position is 6, not 7; the suffix must be 36."
     ],
-    "rationale": "A. Correct. The ratios are ×3, ×2, ×3, ×2. Next multiply 72 by 3 = 216.\n\nB. Incorrect. This repeats ×2 instead of alternating to ×3.\n\nC. Incorrect. 72×1.5 does not fit either ratio.\n\nD. Incorrect. 72×4 does not fit the pattern.",
+    "rationale": "A. Correct. The appended value is the square of the position: 1|1, 2|4, 3|9, 4|16, 5|25. For position 6, 6²=36; writing 6 followed by 36 gives 636.\n\nB. Incorrect. This appends 30, not the square of 6.\n\nC. Incorrect. This appends 25, the previous position's square.\n\nD. Incorrect. The position is 6, not 7; the suffix must be 36.",
     "reviewed": false,
     "source": {
       "kind": "original",
@@ -515,7 +515,7 @@
     "id": "ssc:chsl-t1-m04-r17",
     "chapterId": "reasoning-logical",
     "topicId": "decision-making",
-    "objective": "Choose eligible applicant under conditional document exception with threshold and absolute exclusion",
+    "objective": "Choose eligible applicant meeting an age threshold, either valid document and an absolute exclusion",
     "difficulty": "medium",
     "text": "A workshop admits applicants aged at least 18. They must bring either an ID card or a passport. Anyone already admitted to the morning batch cannot join. Which applicant qualifies?",
     "options": [
