@@ -59,6 +59,28 @@
       "trigger": "owner_recovery",
       "verified_at": "2026-12-29T05:35:47.846174+00:00"
     },
+    "2026-12-29-1400": {
+      "kind": "carousel",
+      "questions": [
+        "en-vocab-23",
+        "en-vocab-30",
+        "en-vocab-20"
+      ],
+      "source": "gemini",
+      "status": "reserved",
+      "topic_evidence": {
+        "Vocabulary": [
+          "https://cdn.testbook.com/1771253443352-SSC%20CGL%202024%20Tier-I%20Official%20Paper%20%28Held%20On%2013%20Sept%202024%20Shift%202%29%20English.pdf/1771253445.pdf",
+          "https://www.uttarmala.com/exams/ssc-cgl/analysis/"
+        ]
+      },
+      "topics": [
+        "Vocabulary",
+        "Vocabulary",
+        "Vocabulary"
+      ],
+      "trigger": "owner_recovery"
+    },
     "2026-12-29-cron-test-exams": {
       "creation_id": "17891028210533697",
       "github_run_id": "52443842675",
@@ -130,7 +152,10 @@
     "reason-analogy-20",
     "reason-analogy-89",
     "reason-analogy-29",
-    "math-percent-84"
+    "math-percent-84",
+    "en-vocab-23",
+    "en-vocab-30",
+    "en-vocab-20"
   ],
   "used_stems": [
     "9772e7de30e7938c49c9e46fd3ec6638cf10674edd3c0ac556792d5f09abac5d",
@@ -142,7 +167,10 @@
     "515b64f223b5cc3ed1d24a586cf991b7a4050a2eca9845e53dd2ef420d40e02d",
     "9c78180bcdc88ac7c01fb072b7913a9be265545e0207af85657e23850afff634",
     "328911f7935ef731a56e58903152d46844a9a3f6bf58d60ad7c2743fae6c8ab7",
-    "2930e94a8ad57eb07d46dfb7d546819a914d9e709422c37db39c6d2105f4a6ae"
+    "2930e94a8ad57eb07d46dfb7d546819a914d9e709422c37db39c6d2105f4a6ae",
+    "4d367fa77ee083757887b1060dcb743ff74987dfc381ca3b9507253e2786c168",
+    "62771408f8395846b43f64b0d6b6b393b1c11436a0075212aca52eae1fd320c3",
+    "cb6d2517d5efd30ce85d02df4d30892b430ae1fdf5b32b9238a23449ae5c5fd5"
   ],
   "version": 1
 }
