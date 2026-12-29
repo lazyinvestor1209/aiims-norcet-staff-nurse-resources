@@ -16,7 +16,7 @@
  function icon(kind){const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('width','19');svg.setAttribute('height','19');svg.setAttribute('fill','none');svg.setAttribute('stroke','currentColor');svg.setAttribute('stroke-width','1.8');svg.setAttribute('stroke-linecap','round');svg.setAttribute('stroke-linejoin','round');svg.setAttribute('aria-hidden','true');if(kind==='more'){for(const cx of [12,19,5]){const circle=document.createElementNS(svg.namespaceURI,'circle');circle.setAttribute('cx',cx);circle.setAttribute('cy','12');circle.setAttribute('r','1');svg.append(circle)}return svg}for(const d of glyphs[kind]||glyphs.library){const path=document.createElementNS(svg.namespaceURI,'path');path.setAttribute('d',d);svg.append(path)}return svg}
  function link(text,url,cls=''){const a=n('a',text,cls);a.href=url;return a}
  function label(value){const span=n('span',value,'study-tag');span.dataset.kind='theory';return span}
- function heading(title,detail,{kicker=selected?selected.name.toUpperCase():'SARKARIPE EXAMS',action=null}={}){const h=n('div','','section-heading personal-heading'),copy=n('div');copy.append(n('p',kicker,'kicker'),n('h1',title));if(detail)copy.append(n('p',detail));h.append(copy);if(action)h.append(action);return h}
+ function heading(title,detail,{kicker=selected?selected.name.toUpperCase():'JUSTMOCKAI EXAMS',action=null}={}){const h=n('div','','section-heading personal-heading'),copy=n('div');copy.append(n('p',kicker,'kicker'),n('h1',title));if(detail)copy.append(n('p',detail));h.append(copy);if(action)h.append(action);return h}
  function card(title,detail,url=null,kind='library',{familyCard=true}={}){const article=n('article','',familyCard?'chapter-card exam-family-card':'chapter-card'),body=n(url?'a':'div','','chapter');if(url)body.href=url;const symbol=n('span','','chapter-icon');symbol.append(icon(kind));const copy=n('div');copy.append(n('strong',title),n('small',detail));body.append(symbol,copy);if(url)body.append(n('span','›','chapter-arrow'));article.append(body);return article}
  // Shared collapsible chapter deck; callers supply reviewed chapter links/counts only.
  function studyArea(title,chapters,{gridClass='',open=true}={}){
@@ -32,7 +32,7 @@
  function frame(){
   document.getElementById('exam-brand-context').textContent=selected?selected.name.toUpperCase():'EXAMS';
   document.getElementById('exam-brand-home').href=E.href(id);
-  document.title=id==='all'&&view==='home'?'SarkariPe Exams | Free Government Exam Practice':(view==='home'?(selected?selected.name+' preparation':'SarkariPe Exams'):labels[view]+' · '+(selected?selected.name:'All exams'))+' | SarkariPe';
+  document.title=id==='all'&&view==='home'?'JustMockAI Exams | Free Government Exam Practice':(view==='home'?(selected?selected.name+' preparation':'JustMockAI Exams'):labels[view]+' · '+(selected?selected.name:'All exams'))+' | JustMockAI';
   routeTitle.textContent=labels[view]||'Home';
   const wide=matchMedia('(min-width:701px)'),navLink=key=>{const a=link('',E.href(id,key));a.title=labels[key];if(view===key)a.setAttribute('aria-current','page');a.append(icon(key),n('span',labels[key]));return a};
   const drawNav=()=>{
@@ -269,7 +269,7 @@
  }
  function homeHeading(){
   const hero=n('div','','hero exam-family-hero'),copy=n('div','','hero-copy');
-  copy.append(n('p',id==='all'?'SARKARIPE EXAMS':selected.name.toUpperCase(),'eyebrow'),n('h1',id==='all'?'Choose your exam':selected.name+' preparation'),n('p',id==='all'?'Choose a workspace and pick up where you left off.':selected.subtitle+' · Study resources coming soon.'));
+  copy.append(n('p',id==='all'?'JUSTMOCKAI EXAMS':selected.name.toUpperCase(),'eyebrow'),n('h1',id==='all'?'Choose your exam':selected.name+' preparation'),n('p',id==='all'?'Choose a workspace and pick up where you left off.':selected.subtitle+' · Study resources coming soon.'));
   hero.append(copy);return hero
  }
  async function render(){

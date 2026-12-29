@@ -421,7 +421,7 @@ async function showProgress(){
  // The shell may paint before the asynchronous inventory arrives. Do not accept
  // filter/reset interactions until the matching controls, handlers and rows exist.
  controls.forEach(control=>control.disabled=true);list.setAttribute('aria-busy','true');
- $('home').hidden=true;$('reader').hidden=true;$('metrics').hidden=true;page.hidden=false;document.title='My progress | SarkariPe Nursing';
+ $('home').hidden=true;$('reader').hidden=true;$('metrics').hidden=true;page.hidden=false;document.title='My progress | JustMockAI Nursing';
  try{
  const [data,catalog]=await Promise.all([getMetrics(),getCatalog()]);
  if(load!==progressPageLoad||!page.isConnected||page.hidden)return;

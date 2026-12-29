@@ -1,0 +1,12 @@
+/* JustMockAI's brand accent is independent of the exam's action palette.
+   Keep the historic CSS/JS/storage identifiers stable for existing users. */
+:root{--justmock-brand-accent:#1b609e}
+:root[data-theme="dark"]{--justmock-brand-accent:#91d4ff}
+@media(prefers-color-scheme:dark){:root.weekly-brand-page:not([data-theme]){--justmock-brand-accent:#91d4ff}}
+.utility-brand{display:inline-flex;align-items:center;gap:7px;color:var(--ink,#163b66);font-weight:750;line-height:1.2;letter-spacing:-.035em;text-decoration:none;white-space:nowrap;margin:0}
+.utility-brand img{display:block;width:32px;height:32px;flex:none}
+.utility-brand .brand-accent{color:var(--justmock-brand-accent);display:inline-block;margin-inline-start:.06em}
+.utility-brand small{display:block;font-size:9px;font-weight:600;letter-spacing:.06em;margin-top:2px}
+.utility-brand:focus-visible{outline:2px solid var(--justmock-brand-accent);outline-offset:3px}
+.footer-wordmark .brand-accent{display:inline-block;margin-inline-start:.06em}
+:root[data-theme="dark"] .utility-brand{color:var(--ink,#eff5ff)}

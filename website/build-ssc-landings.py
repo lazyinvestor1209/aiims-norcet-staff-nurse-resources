@@ -41,9 +41,9 @@ SOURCE_LABELS = {
     "ccrtindia.gov.in": "Centre for Cultural Resources and Training",
 }
 HOME_DESCRIPTION = ("Prepare for SSC exams with free reviewed chapter-wise practice, step-by-step explanations, "
-                    "published mock tests and clear study guides on independent SarkariPe.")
+                    "published mock tests and study guides on independent JustMockAI.")
 MOCK_DESCRIPTION = ("Browse published SSC mock tests with current question counts, durations, scoring rules "
-                    "and links to the timed practice workspace on independent SarkariPe.")
+                    "and links to the timed practice workspace on independent JustMockAI.")
 
 
 def e(value):
@@ -72,7 +72,7 @@ def link(href, text):
 
 
 def metadata(name, guide):
-    title = f"{name} | SSC Practice MCQs & Revision | SarkariPe"
+    title = f"{name} | SSC Practice MCQs & Revision | JustMockAI"
     description = guide["description"]
     need(isinstance(description, str) and 130 <= len(description) <= 160,
          "Static chapter description needs editorial review: " + name)
@@ -153,8 +153,8 @@ def render_page(prefix, route, title, description, heading, body, footer):
     html = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(description)}"><link rel="canonical" href="{e(canonical)}">
-<link rel="icon" href="{prefix}favicon.svg?v=2-sarkaripe"><link rel="stylesheet" href="{prefix}studio.css?v=3-studio-compact"><link rel="stylesheet" href="{prefix}community-footer.css?v=1"><link rel="stylesheet" href="{prefix}public-study.css?v=1">
-</head><body class="policy-page public-study-page"><header class="policy-header"><div><a class="policy-brand" href="{prefix}ssc/"><img src="{prefix}favicon.svg?v=2-sarkaripe" width="32" height="32" alt=""><span>Sarkari<span class="brand-accent">Pe</span></span><span class="policy-brand-context">SSC</span></a><a class="policy-navlink" href="{prefix}exams.html?exam=ssc">SSC workspace</a></div></header>
+<link rel="icon" href="{prefix}favicon.svg?v=3-justmockai"><link rel="stylesheet" href="{prefix}studio.css?v=3-studio-compact-justmockai"><link rel="stylesheet" href="{prefix}community-footer.css?v=1-justmockai"><link rel="stylesheet" href="{prefix}public-study.css?v=1">
+<link rel="stylesheet" href="{prefix}brand.css?v=1-justmockai"></head><body class="policy-page public-study-page"><header class="policy-header"><div><a class="policy-brand" href="{prefix}ssc/"><img src="{prefix}favicon.svg?v=3-justmockai" width="32" height="32" alt=""><span>JustMock<span class="brand-accent">AI</span></span><span class="policy-brand-context">SSC</span></a><a class="policy-navlink" href="{prefix}exams.html?exam=ssc">SSC workspace</a></div></header>
 <main class="policy-main"><article class="policy-article"><h1>{e(heading)}</h1>{body}
 <p>Independent educational study resource, not the Staff Selection Commission or an official examination service. {link(prefix+"editorial.html", "Editorial policy")} · {link(prefix+"contact.html", "Report a question or correction")} · {link("https://ssc.gov.in/", "Official SSC portal")}.</p></article></main>{footer}</body></html>
 """
@@ -224,7 +224,7 @@ def build(site, guides_path=None):
             'Try the original sample, read all the option explanations, and repeat a similar question in the practice library. '
             'Use full mock tests when ready to practise multiple sections together. Review the official exam notice for current eligibility, syllabus and exam rules.</p>'
             f'<p>{link("../exams.html?exam=all", "Browse other exams")} · {link("../study-directory.html", "Nursing chapter guides")}</p>')
-    pages["index.html"] = render_page("../", "/ssc/", "Free SSC preparation | Practice MCQs & Mock Tests | SarkariPe",
+    pages["index.html"] = render_page("../", "/ssc/", "Free SSC preparation | Practice MCQs & Mock Tests | JustMockAI",
                                       HOME_DESCRIPTION, "SSC preparation", home, footer)
 
     titles = set()
@@ -306,7 +306,7 @@ def build(site, guides_path=None):
                  'Strict mode follows the listed sectional timing rules; flexible practice allows you to practise at your own pace. '
                  'Check your score, answer explanations and mistakes after submitting a test, then revise the weaker topics separately.</p>'
                  f'<p>{link(workspace("../../", mocks=1), "Open the mock test workspace")} · {link("../", "Revise SSC chapter practice")}</p>')
-    pages["mock-tests/index.html"] = render_page("../../", "/ssc/mock-tests/", "Free SSC Mock Tests | SarkariPe",
+    pages["mock-tests/index.html"] = render_page("../../", "/ssc/mock-tests/", "Free SSC Mock Tests | JustMockAI",
                                                  MOCK_DESCRIPTION, "Free SSC mock tests", mock_body, footer)
     need(len(pages) == len(paths) and len(sample_seen) == 3 * len(ids), "Incomplete SSC static inventory")
     # Verify every generated internal link against an exact landing or existing

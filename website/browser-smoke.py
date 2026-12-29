@@ -283,7 +283,7 @@ def verify_compact_challenges(page):
     expect(page.locator("#home .hero-exam-category")).not_to_contain_text("HPRCA")
     brand=page.locator(".topbar .brand")
     assert brand.evaluate("e=>parseFloat(getComputedStyle(e).fontSize)") >= (18 if page.viewport_size["width"]>700 else 15)
-    assert brand.locator(".brand-accent").evaluate("e=>getComputedStyle(e).color===getComputedStyle(document.querySelector('#home .hero-actions .cta'),'::before').backgroundColor")
+    assert brand.locator(".brand-accent").evaluate("e=>getComputedStyle(e).color===(document.documentElement.dataset.theme==='dark'?'rgb(145, 212, 255)':'rgb(27, 96, 158)')")
     primary=page.locator("#home .hero-actions .cta")
     assert primary.evaluate("e=>{const s=getComputedStyle(e,'::before');return e.getBoundingClientRect().height>=44&&getComputedStyle(e).backgroundColor==='rgba(0, 0, 0, 0)'&&s.top==='6px'&&s.bottom==='6px'}")
     daily=page.locator("#daily-study")
@@ -750,7 +750,7 @@ def verify_master_series(page, inventory):
         card=exam.locator("[data-paper]").filter(has_text=rec["title"])
         expect(card).to_be_visible(timeout=30000)
         expect(exam.locator(".master-topbar .brand img")).to_be_visible()
-        expect(exam.locator(".master-topbar .brand img")).to_have_attribute("src","./favicon.svg?v=2-sarkaripe")
+        expect(exam.locator(".master-topbar .brand img")).to_have_attribute("src","./favicon.svg?v=3-justmockai")
         nav=exam.locator(".master-topbar .studio-nav")
         expect(nav).to_be_visible()
         if exam.viewport_size["width"]>=701:
@@ -2992,7 +2992,7 @@ try:
         expect(page.locator("#nav-more")).to_have_count(0)
         expect(page.locator(".hero-mock-series")).to_have_attribute("href","./master-series.html")
         expect(page.locator(".hero-mock-series")).to_be_visible()
-        expect(page.locator(".topbar .brand-mark img")).to_have_attribute("src","./favicon.svg?v=2-sarkaripe")
+        expect(page.locator(".topbar .brand-mark img")).to_have_attribute("src","./favicon.svg?v=3-justmockai")
         expect(page.locator("footer a[href*=study-backup]")).to_have_count(0)
         assert page.locator(".hero-mock-series").bounding_box()["height"] >= 44
         expect(page.locator("#home > a[href*=master-series]")).to_have_count(0)
@@ -3038,7 +3038,7 @@ try:
         expect(page.locator(".studio-search-box > svg")).to_have_count(0)
         expect(page.locator(".studio-search-box input")).to_be_focused()
         assert page.locator(".studio-search-box button").bounding_box()["height"]>=44
-        assert page.locator(".topbar .brand .brand-accent").evaluate("e=>parseFloat(getComputedStyle(e).marginInlineStart)>0 && e.textContent==='Pe'")
+        assert page.locator(".topbar .brand .brand-accent").evaluate("e=>parseFloat(getComputedStyle(e).marginInlineStart)>0 && e.textContent==='AI'")
         page.locator(".studio-search-box input").fill("respiratory")
         expect(page.locator(".studio-search-results a[href='./?doc=Chapters%2FRespiratory-System%2FREADME.md']")).to_be_visible()
         expect(page.locator(".studio-search-results a[href='./?doc=Chapters%2FRespiratory-System%2FMCQs%2F']")).to_be_visible()

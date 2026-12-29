@@ -1,4 +1,6 @@
-# Nursing Study Hub — premium study workspace
+# JustMockAI — study workspace
+
+**Brand presentation contract:** use the exact name JustMockAI and the shared open-book/check icon. Accent AI in the common sky-blue brand token, with contrast in light and dark themes. Keep the actual deployed origin, external community handles, legacy JS globals, local-storage keys, backup schema and published question IDs unchanged by display-only branding. The native public generators and SEO metadata must stay consistent with the interactive workspace.
 
 Live website: https://priyankaverma12-rn12.github.io/aiims-norcet-staff-nurse-resources/
 

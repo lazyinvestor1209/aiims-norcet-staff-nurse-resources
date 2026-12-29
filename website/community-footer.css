@@ -4,7 +4,7 @@ footer.sarkaripe-footer {
   gap:4px 16px; border-top:1px solid var(--border,rgba(15,23,42,.12)); font-size:12px;
 }
 footer.sarkaripe-footer .footer-brand-line { line-height:1.5; }
-footer.sarkaripe-footer .footer-wordmark .brand-accent { color:var(--ds-action,var(--sarkaripe-brand-blue,#635bff)); }
+footer.sarkaripe-footer .footer-wordmark .brand-accent { color:var(--justmock-brand-accent,#1b609e); }
 footer.sarkaripe-footer .site-policy-links, .site-community-links { display:flex; flex-wrap:wrap; align-items:center; gap:0 14px; }
 footer.sarkaripe-footer a, .site-community-links a, #home .home-community-links a {
   display:inline-flex; align-items:center; gap:5px; min-height:44px; text-decoration:none;

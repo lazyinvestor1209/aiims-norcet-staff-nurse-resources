@@ -45,7 +45,7 @@ function Shell(){
  useLayoutEffect(()=>{const d=dialog.current;if(open&&!d.open)d.showModal();else if(!open&&d.open)d.close()},[open]);
  return <MotionConfig reducedMotion="user">
   <div className="topbar-inner studio-topbar-inner">
-   <a className="brand studio-brand" href="./"><span className="brand-mark"><img src="./favicon.svg?v=2-sarkaripe" alt="" width={36} height={36}/></span><span>Sarkari<span className="brand-accent">Pe</span><small>NURSING</small></span></a>
+   <a className="brand studio-brand" href="./"><span className="brand-mark"><img src="./favicon.svg?v=3-justmockai" alt="" width={36} height={36}/></span><span>JustMock<span className="brand-accent">AI</span><small>NURSING</small></span></a>
    <button className="studio-rail-toggle" type="button" aria-label={collapsed?'Expand navigation':'Collapse navigation'} aria-pressed={collapsed} onClick={toggleRail}>{collapsed?<PanelLeftOpen size={20}/>:<PanelLeftClose size={20}/>}</button>
    <div className="studio-route-title">{current}</div>
    <button ref={trigger} className="studio-find" type="button" onClick={show} aria-label="Find study destination"><Search size={18} aria-hidden="true"/><span>Find anything</span><kbd>Ctrl K</kbd></button>

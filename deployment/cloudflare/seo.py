@@ -1,4 +1,4 @@
-"""Decorate only sitemap-listed public HTML in the SarkariPe launch artifact.
+"""Decorate only sitemap-listed public HTML in the JustMockAI launch artifact.
 
 Single source of truth: existing exact public URL list. Never change private
 query routing, preview HTTP protection, study content or learner storage.
@@ -12,22 +12,22 @@ from urllib.parse import urlsplit
 from xml.etree import ElementTree as ET
 
 ORIGIN = "https://sarkaripe.pages.dev"
-SHARE = ORIGIN + "/seo-share.png"
+SHARE = ORIGIN + "/seo-share.png?v=2-justmockai"
 HUBS = {
-    "/exams?exam=all": ("exams.html", "SarkariPe Exams | Free Government Exam Practice",
-        "Prepare for NORCET, Staff Nurse and SSC with SarkariPe. Find free chapter-wise practice, mock tests, answer explanations and independent study resources."),
-    "/?exam=nursing": ("index.html", "SarkariPe Nursing | NORCET & Staff Nurse Practice",
+    "/exams?exam=all": ("exams.html", "JustMockAI Exams | Free Government Exam Practice",
+        "Prepare for NORCET, Staff Nurse and SSC with JustMockAI. Find free chapter-wise practice, mock tests, answer explanations and independent study resources."),
+    "/?exam=nursing": ("index.html", "JustMockAI Nursing | NORCET & Staff Nurse Practice",
         "Prepare for NORCET and Staff Nurse exams with free chapter-wise nursing revision, MCQs, mock tests, previous-year practice and answer explanations."),
 }
 DESCRIPTIONS = {
-    "/disclaimer": "Read SarkariPe's independent exam preparation disclaimer, limitations of practice material, official exam verification guidance and correction process.",
-    "/about": "Learn about SarkariPe, an independent study platform offering free NORCET, Staff Nurse and SSC preparation, practice questions and revision tools.",
-    "/editorial": "Read how SarkariPe labels original and previous-year practice, checks educational sources, handles clinical information and welcomes corrections.",
-    "/privacy": "Understand how SarkariPe stores study progress on your device, handles contact requests, uses hosting services and describes your privacy choices.",
-    "/terms": "Read SarkariPe's terms for free educational practice, responsible use of study resources, independent exam preparation and browser-stored progress.",
-    "/contact": "Contact SarkariPe for study resource feedback, question corrections or technical problems. Find the project's official support and community links.",
-    "/study-directory": "Browse SarkariPe's nursing chapter directory for NORCET and Staff Nurse preparation, including chapter study guides, revision topics and question banks.",
-    "/norcet/mock-tests/": "Practise free full-syllabus NORCET mock tests with timed sections, negative marking, answer explanations and saved results on independent SarkariPe.",
+    "/disclaimer": "Read JustMockAI's independent exam preparation disclaimer, limitations of practice material, official exam verification guidance and correction process.",
+    "/about": "Learn about JustMockAI, an independent study platform offering free NORCET, Staff Nurse and SSC preparation, practice questions and revision tools.",
+    "/editorial": "Read how JustMockAI labels original and previous-year practice, checks educational sources, handles clinical information and welcomes corrections.",
+    "/privacy": "Understand how JustMockAI stores study progress on your device, handles contact requests, uses hosting services and describes your privacy choices.",
+    "/terms": "Read JustMockAI's terms for free educational practice, responsible use of study resources, independent exam preparation and browser-stored progress.",
+    "/contact": "Contact JustMockAI for study resource feedback, question corrections or technical problems. Find the project's official support and community links.",
+    "/study-directory": "Browse JustMockAI's nursing chapter directory for NORCET and Staff Nurse preparation, including chapter study guides, revision topics and question banks.",
+    "/norcet/mock-tests/": "Practise free full-syllabus NORCET mock tests with timed sections, negative marking, answer explanations and saved results on independent JustMockAI.",
 }
 
 
@@ -90,9 +90,9 @@ def route_file(site, url):
 
 def schema_for(key, title, url, description, heading):
     org = {"@type": "Organization", "@id": ORIGIN + "/#organization",
-           "name": "SarkariPe", "url": ORIGIN + "/exams?exam=all"}
+           "name": "JustMockAI", "url": ORIGIN + "/exams?exam=all"}
     website = {"@type": "WebSite", "@id": ORIGIN + "/#website",
-               "name": "SarkariPe", "url": ORIGIN + "/exams?exam=all",
+               "name": "JustMockAI", "url": ORIGIN + "/exams?exam=all",
                "publisher": {"@id": org["@id"]}}
     page = {"@type": "CollectionPage" if key in HUBS or key == "/study-directory" or key.startswith(("/nursing/", "/norcet/", "/ssc/")) else "WebPage",
             "@id": url + "#webpage", "url": url, "name": title,
@@ -159,8 +159,8 @@ def add_seo_metadata(site):
         original, count = re.subn(r'<meta name="description" content="[^"]*">', lambda _: f'<meta name="description" content="{escape(description, quote=True)}">', original, count=1)
         if count != 1:
             raise ValueError("Missing expected description: " + url)
-        for attr, fields in (("property", {"og:type":"website", "og:site_name":"SarkariPe", "og:title":title, "og:description":description, "og:url":url, "og:image":SHARE, "og:image:width":"1200", "og:image:height":"630", "og:image:alt":"SarkariPe free exam preparation"}),
-                             ("name", {"twitter:card":"summary_large_image", "twitter:title":title, "twitter:description":description, "twitter:image":SHARE, "twitter:image:alt":"SarkariPe free exam preparation"})):
+        for attr, fields in (("property", {"og:type":"website", "og:site_name":"JustMockAI", "og:title":title, "og:description":description, "og:url":url, "og:image":SHARE, "og:image:width":"1200", "og:image:height":"630", "og:image:alt":"JustMockAI free exam preparation"}),
+                             ("name", {"twitter:card":"summary_large_image", "twitter:title":title, "twitter:description":description, "twitter:image":SHARE, "twitter:image:alt":"JustMockAI free exam preparation"})):
             for name, value in fields.items():
                 if name in head.meta:
                     raise ValueError("Unexpected existing social metadata: " + name)
