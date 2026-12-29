@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ssc:mts-2025-m03-e01",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify eager as keenly wanting to do something in context",
+    "difficulty": "easy",
+    "text": "The volunteers were eager to begin the project. Which word is closest in meaning to eager?",
+    "options": [
+      "Unwilling",
+      "Enthusiastic",
+      "Exhausted",
+      "Confused"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Unwilling means not wanting to do something, which is the opposite of the volunteers' desire.\n\nB. Correct. Eager means strongly wanting or looking forward to doing something. Enthusiastic describes the volunteers' positive readiness to begin.\n\nC. Incorrect. Exhausted means extremely tired and does not express wanting to begin.\n\nD. Incorrect. Confused means uncertain about what something means or what to do, not excited to begin.",
+    "optionRationales": [
+      "Unwilling means not wanting to do something, which is the opposite of the volunteers' desire.",
+      "Eager means strongly wanting or looking forward to doing something. Enthusiastic describes the volunteers' positive readiness to begin.",
+      "Exhausted means extremely tired and does not express wanting to begin.",
+      "Confused means uncertain about what something means or what to do, not excited to begin."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-e02",
+    "chapterId": "english-vocabulary",
+    "topicId": "antonyms",
+    "objective": "Recognise shallow as the opposite of deep for water",
+    "difficulty": "easy",
+    "text": "Which word is opposite in meaning to 'shallow' in 'The children played near the shallow end of the pool'?",
+    "options": [
+      "Narrow",
+      "Smooth",
+      "Deep",
+      "Clean"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Narrow describes width, not the depth of water.\n\nB. Incorrect. Smooth describes surface texture and does not specify water depth.\n\nC. Correct. Shallow means having little depth; deep means extending a large distance below the surface.\n\nD. Incorrect. Clean describes the absence of dirt; even deep water can be clean.",
+    "optionRationales": [
+      "Narrow describes width, not the depth of water.",
+      "Smooth describes surface texture and does not specify water depth.",
+      "Shallow means having little depth; deep means extending a large distance below the surface.",
+      "Clean describes the absence of dirt; even deep water can be clean."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-e03",
+    "chapterId": "english-vocabulary",
+    "topicId": "spelling",
+    "objective": "Recognise standard spelling of environment",
+    "difficulty": "easy",
+    "text": "Complete the sentence with the correctly spelled noun: 'Planting trees helps protect the ___.'",
+    "options": [
+      "Environment",
+      "Enviroment",
+      "Envirnoment",
+      "Environmant"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Environment is the standard spelling: e-n-v-i-r-o-n-m-e-n-t. Remember the base word environ and the suffix ment.\n\nB. Incorrect. Enviroment omits the n immediately before m in the standard spelling.\n\nC. Incorrect. Envirnoment places n before o rather than after o in the middle of the word.\n\nD. Incorrect. Environmant changes the e in the suffix ment to an a.",
+    "optionRationales": [
+      "Environment is the standard spelling: e-n-v-i-r-o-n-m-e-n-t. Remember the base word environ and the suffix ment.",
+      "Enviroment omits the n immediately before m in the standard spelling.",
+      "Envirnoment places n before o rather than after o in the middle of the word.",
+      "Environmant changes the e in the suffix ment to an a."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-e04",
+    "chapterId": "english-vocabulary",
+    "topicId": "idioms",
+    "objective": "Interpret under the weather as feeling unwell",
+    "difficulty": "easy",
+    "text": "What does 'under the weather' mean in 'I feel under the weather today'?",
+    "options": [
+      "Standing outside",
+      "Very excited",
+      "Watching the clouds",
+      "Feeling unwell"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Standing outside is a literal location and not the meaning of this fixed expression.\n\nB. Incorrect. Very excited describes a positive feeling, unlike the idiom's illness-related meaning.\n\nC. Incorrect. Watching the clouds concerns actual weather, which the expression is not describing.\n\nD. Correct. Under the weather is an idiom meaning slightly ill or not feeling well. The speaker is describing their health.",
+    "optionRationales": [
+      "Standing outside is a literal location and not the meaning of this fixed expression.",
+      "Very excited describes a positive feeling, unlike the idiom's illness-related meaning.",
+      "Watching the clouds concerns actual weather, which the expression is not describing.",
+      "Under the weather is an idiom meaning slightly ill or not feeling well. The speaker is describing their health."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-e05",
+    "chapterId": "english-vocabulary",
+    "topicId": "one-word-substitution",
+    "objective": "Identify an optician as a professional who supplies or fits spectacles",
+    "difficulty": "easy",
+    "text": "Which term describes a person whose work includes fitting and supplying spectacles?",
+    "options": [
+      "Optician",
+      "Carpenter",
+      "Publisher",
+      "Surveyor"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. An optician fits and supplies spectacles made to the required prescription; the description matches that work.\n\nB. Incorrect. A carpenter makes and repairs wooden objects, rather than fitting glasses.\n\nC. Incorrect. A publisher prepares and distributes books or other publications.\n\nD. Incorrect. A surveyor measures land, buildings or other property and does not supply spectacles in that role.",
+    "optionRationales": [
+      "An optician fits and supplies spectacles made to the required prescription; the description matches that work.",
+      "A carpenter makes and repairs wooden objects, rather than fitting glasses.",
+      "A publisher prepares and distributes books or other publications.",
+      "A surveyor measures land, buildings or other property and does not supply spectacles in that role."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-e06",
+    "chapterId": "english-vocabulary",
+    "topicId": "phrasal-verbs",
+    "objective": "Interpret take off as become airborne for an aircraft",
+    "difficulty": "easy",
+    "text": "In 'The aircraft will take off at noon', what does 'take off' mean?",
+    "options": [
+      "Land",
+      "Refuel",
+      "Leave the ground",
+      "Change colour"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Land means return to the ground, whereas the aircraft is about to leave it.\n\nB. Incorrect. Refuel means fill the aircraft with fuel and does not mean beginning flight.\n\nC. Correct. For an aircraft, take off means rise from the ground and begin flying. Noon is the planned departure time.\n\nD. Incorrect. Changing colour has no connection with the aircraft's departure.",
+    "optionRationales": [
+      "Land means return to the ground, whereas the aircraft is about to leave it.",
+      "Refuel means fill the aircraft with fuel and does not mean beginning flight.",
+      "For an aircraft, take off means rise from the ground and begin flying. Noon is the planned departure time.",
+      "Changing colour has no connection with the aircraft's departure."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-e07",
+    "chapterId": "english-grammar",
+    "topicId": "noun-plurals",
+    "objective": "Recognise the irregular plural teeth of tooth",
+    "difficulty": "easy",
+    "text": "Choose the correct plural of 'tooth'.",
+    "options": [
+      "Tooths",
+      "Teeth",
+      "Teeths",
+      "Toothes"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Tooths incorrectly adds s to a singular noun whose standard plural changes its vowel.\n\nB. Correct. Teeth is the irregular plural of tooth: one tooth, several teeth.\n\nC. Incorrect. Teeths adds an unnecessary s to teeth, which is already plural.\n\nD. Incorrect. Toothes incorrectly adds es without making the required vowel change.",
+    "optionRationales": [
+      "Tooths incorrectly adds s to a singular noun whose standard plural changes its vowel.",
+      "Teeth is the irregular plural of tooth: one tooth, several teeth.",
+      "Teeths adds an unnecessary s to teeth, which is already plural.",
+      "Toothes incorrectly adds es without making the required vowel change."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-e08",
+    "chapterId": "english-grammar",
+    "topicId": "articles",
+    "objective": "Choose a before university because its initial written vowel represents a consonant sound",
+    "difficulty": "easy",
+    "text": "She attends one of several universities in the city, but the listener does not know which one. Complete: 'She studies at ___ university near her home.'",
+    "options": [
+      "an",
+      "the",
+      "no article",
+      "a"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Although university starts with the letter u, it begins with a /y/ consonant sound, so an is not used here.\n\nB. Incorrect. The would indicate a specific university that the listener can identify, but the context explicitly says the listener does not know which one.\n\nC. Incorrect. A singular countable noun such as university needs a determiner in this construction.\n\nD. Correct. Use a before a consonant sound. University begins with a sound like the y in yes, so a university is correct.",
+    "optionRationales": [
+      "Although university starts with the letter u, it begins with a /y/ consonant sound, so an is not used here.",
+      "The would indicate a specific university that the listener can identify, but the context explicitly says the listener does not know which one.",
+      "A singular countable noun such as university needs a determiner in this construction.",
+      "Use a before a consonant sound. University begins with a sound like the y in yes, so a university is correct."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-e09",
+    "chapterId": "english-grammar",
+    "topicId": "prepositions",
+    "objective": "Use across to describe movement from one side of a surface to another",
+    "difficulty": "easy",
+    "text": "Choose the preposition meaning from one side to the other: 'We walked ___ the bridge.'",
+    "options": [
+      "across",
+      "under",
+      "inside",
+      "behind"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Across means from one side to the other. Walking across a bridge means travelling along it to the opposite end.\n\nB. Incorrect. Under describes movement or position below the bridge, not along its crossing surface.\n\nC. Incorrect. Inside means within an enclosed space and does not express the requested crossing from side to side.\n\nD. Incorrect. Behind describes position at the back of something, not movement across it.",
+    "optionRationales": [
+      "Across means from one side to the other. Walking across a bridge means travelling along it to the opposite end.",
+      "Under describes movement or position below the bridge, not along its crossing surface.",
+      "Inside means within an enclosed space and does not express the requested crossing from side to side.",
+      "Behind describes position at the back of something, not movement across it."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-e10",
+    "chapterId": "english-grammar",
+    "topicId": "parts-of-speech",
+    "objective": "Identify a proper noun as the specific name of a place",
+    "difficulty": "easy",
+    "text": "Which word in 'Ravi visited Jaipur on Tuesday' is the proper noun naming a city?",
+    "options": [
+      "visited",
+      "Jaipur",
+      "on",
+      "Tuesday"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Visited is the verb telling what Ravi did, not a city name.\n\nB. Correct. Jaipur is the specific name of a city, so it is a proper noun and begins with a capital letter.\n\nC. Incorrect. On is a preposition connecting the event to the day.\n\nD. Incorrect. Tuesday is a proper noun naming a day of the week, not a city.",
+    "optionRationales": [
+      "Visited is the verb telling what Ravi did, not a city name.",
+      "Jaipur is the specific name of a city, so it is a proper noun and begins with a capital letter.",
+      "On is a preposition connecting the event to the day.",
+      "Tuesday is a proper noun naming a day of the week, not a city."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-e11",
+    "chapterId": "english-grammar",
+    "topicId": "voice",
+    "objective": "Convert active imperative into passive let construction preserving requested action",
+    "difficulty": "medium",
+    "text": "Select the passive imperative corresponding to 'Close the window.'",
+    "options": [
+      "The window closes.",
+      "The window has closed.",
+      "Let the window be closed.",
+      "The window is closing."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The window closes describes what the window does or normally does, and does not preserve the command.\n\nB. Incorrect. The window has closed describes a completed action rather than giving an instruction.\n\nC. Correct. Let + object + be + past participle is a conventional passive imperative. Let the window be closed preserves the instruction while focusing on the window.\n\nD. Incorrect. The window is closing describes an action in progress and does not tell anyone to close it.",
+    "optionRationales": [
+      "The window closes describes what the window does or normally does, and does not preserve the command.",
+      "The window has closed describes a completed action rather than giving an instruction.",
+      "Let + object + be + past participle is a conventional passive imperative. Let the window be closed preserves the instruction while focusing on the window.",
+      "The window is closing describes an action in progress and does not tell anyone to close it."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-e12",
+    "chapterId": "english-grammar",
+    "topicId": "reported-speech",
+    "objective": "Report a direct first-person promise with promised plus positive to-infinitive",
+    "difficulty": "medium",
+    "text": "Asha said to her brother, 'I promise I will return the book tomorrow.' Which report correctly describes her promise?",
+    "options": [
+      "Asha asked her brother to return the book the following day.",
+      "Asha promised to return the book the following day.",
+      "Asha promised her brother had returned the book.",
+      "Asha ordered her brother to return the book tomorrow."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. This changes a promise about Asha's own future action into a request for her brother to act.\n\nB. Correct. Promised + to-infinitive expresses the action undertaken by the speaker. The following day refers to tomorrow from the original speaking time.\n\nC. Incorrect. Had returned describes an earlier completed action, not Asha's commitment to return the book later.\n\nD. Incorrect. This incorrectly transfers responsibility to the brother and turns Asha's promise into an order.",
+    "optionRationales": [
+      "This changes a promise about Asha's own future action into a request for her brother to act.",
+      "Promised + to-infinitive expresses the action undertaken by the speaker. The following day refers to tomorrow from the original speaking time.",
+      "Had returned describes an earlier completed action, not Asha's commitment to return the book later.",
+      "This incorrectly transfers responsibility to the brother and turns Asha's promise into an order."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-e13",
+    "chapterId": "english-grammar",
+    "topicId": "verb-patterns",
+    "objective": "Use gerund after keep on for repeated or continuing action",
+    "difficulty": "medium",
+    "text": "Complete: 'The child kept on ___ until the puzzle was complete.'",
+    "options": [
+      "to try",
+      "tries",
+      "try",
+      "trying"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Keep on is normally followed by an -ing form when an activity continues; to try does not fit this pattern.\n\nB. Incorrect. Tries is a finite present-tense verb and cannot follow kept on in this construction.\n\nC. Incorrect. The bare infinitive try is not the standard complement of kept on.\n\nD. Correct. Keep on + verb-ing expresses continuing an action. Kept on trying means the child continued trying until the puzzle was complete.",
+    "optionRationales": [
+      "Keep on is normally followed by an -ing form when an activity continues; to try does not fit this pattern.",
+      "Tries is a finite present-tense verb and cannot follow kept on in this construction.",
+      "The bare infinitive try is not the standard complement of kept on.",
+      "Keep on + verb-ing expresses continuing an action. Kept on trying means the child continued trying until the puzzle was complete."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-e14",
+    "chapterId": "english-grammar",
+    "topicId": "modal-verbs",
+    "objective": "Distinguish need to express necessity from ability in explicit context",
+    "difficulty": "medium",
+    "text": "The safety rule says everyone is required to wear gloves. Choose the sentence that expresses this requirement rather than ability, permission or advice.",
+    "options": [
+      "Everyone needs to wear gloves.",
+      "Everyone can wear gloves.",
+      "Everyone may wear gloves.",
+      "Everyone could wear gloves."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Needs to expresses necessity. It matches the stated rule that wearing gloves is required.\n\nB. Incorrect. Can here indicates ability or possibility and does not itself impose a requirement.\n\nC. Incorrect. May generally grants permission in this context; permission is not the same as obligation.\n\nD. Incorrect. Could describes possibility or ability in this sentence, not an existing requirement.",
+    "optionRationales": [
+      "Needs to expresses necessity. It matches the stated rule that wearing gloves is required.",
+      "Can here indicates ability or possibility and does not itself impose a requirement.",
+      "May generally grants permission in this context; permission is not the same as obligation.",
+      "Could describes possibility or ability in this sentence, not an existing requirement."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-e15",
+    "chapterId": "english-grammar",
+    "topicId": "conjunctions",
+    "objective": "Use even if to state that an outcome is unchanged in a possible circumstance",
+    "difficulty": "medium",
+    "text": "Choose the expression that means the walk will happen whether or not it rains: 'We will go for the walk ___ it rains.'",
+    "options": [
+      "as soon as",
+      "even if",
+      "because",
+      "so that"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. As soon as would make rain the time that triggers the walk, not a circumstance that cannot prevent it.\n\nB. Correct. Even if means that the stated outcome will still happen in the possible circumstance named. They intend to go despite possible rain.\n\nC. Incorrect. Because would make rain the reason for going, rather than an obstacle that makes no difference.\n\nD. Incorrect. So that introduces purpose or intended result; the walkers are not going in order to make it rain.",
+    "optionRationales": [
+      "As soon as would make rain the time that triggers the walk, not a circumstance that cannot prevent it.",
+      "Even if means that the stated outcome will still happen in the possible circumstance named. They intend to go despite possible rain.",
+      "Because would make rain the reason for going, rather than an obstacle that makes no difference.",
+      "So that introduces purpose or intended result; the walkers are not going in order to make it rain."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-e16",
+    "chapterId": "english-grammar",
+    "topicId": "subject-verb-agreement",
+    "objective": "Use plural agreement with compound subject introduced by both",
+    "difficulty": "medium",
+    "text": "Complete: 'Both the printer and the scanner ___ working properly.'",
+    "options": [
+      "is",
+      "has",
+      "was",
+      "are"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Is is singular, but both ... and explicitly identifies two separate devices.\n\nB. Incorrect. Has is singular and does not form the intended continuous verb phrase with working.\n\nC. Incorrect. Was is singular; a plural subject would need were if past time were intended.\n\nD. Correct. Both ... and joins two distinct subjects into a plural subject. The present continuous form is are working.",
+    "optionRationales": [
+      "Is is singular, but both ... and explicitly identifies two separate devices.",
+      "Has is singular and does not form the intended continuous verb phrase with working.",
+      "Was is singular; a plural subject would need were if past time were intended.",
+      "Both ... and joins two distinct subjects into a plural subject. The present continuous form is are working."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-e17",
+    "chapterId": "english-vocabulary",
+    "topicId": "confusable-words",
+    "objective": "Distinguish aisle as passage between rows from isle as island",
+    "difficulty": "medium",
+    "text": "Choose the correct word: 'The passenger walked down the ___ between the two rows of seats.'",
+    "options": [
+      "isle",
+      "ile",
+      "I'll",
+      "aisle"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Isle is another word for an island and does not mean the passage between rows of seats.\n\nB. Incorrect. Ile is not the standard English spelling of the word needed here.\n\nC. Incorrect. I'll is the contraction of I will and is not a noun naming a passage.\n\nD. Correct. Aisle means an open passage between rows of seats or shelves. The passenger is walking through such a passage.",
+    "optionRationales": [
+      "Isle is another word for an island and does not mean the passage between rows of seats.",
+      "Ile is not the standard English spelling of the word needed here.",
+      "I'll is the contraction of I will and is not a noun naming a passage.",
+      "Aisle means an open passage between rows of seats or shelves. The passenger is walking through such a passage."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-e18",
+    "chapterId": "english-grammar",
+    "topicId": "comparatives",
+    "objective": "Form superlative of good with best for comparison among a group",
+    "difficulty": "medium",
+    "text": "Complete: 'Of the five sketches, this one is the ___, in my opinion.'",
+    "options": [
+      "better",
+      "goodest",
+      "best",
+      "more good"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Better compares two things, whereas the speaker is selecting the top sketch from five.\n\nB. Incorrect. Goodest is not the standard superlative of the irregular adjective good.\n\nC. Correct. Good has irregular forms good, better and best. Best expresses the highest quality among the five sketches.\n\nD. Incorrect. More good is not the normal comparative form of good and does not express the highest degree.",
+    "optionRationales": [
+      "Better compares two things, whereas the speaker is selecting the top sketch from five.",
+      "Goodest is not the standard superlative of the irregular adjective good.",
+      "Good has irregular forms good, better and best. Best expresses the highest quality among the five sketches.",
+      "More good is not the normal comparative form of good and does not express the highest degree."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-e19",
+    "chapterId": "english-comprehension",
+    "topicId": "reading-comprehension",
+    "objective": "Infer why a public notice specifies a backup paper process when a digital service fails",
+    "difficulty": "medium",
+    "text": "A booking centre normally accepts requests through a website. It keeps a paper request form at the counter for use when the website is temporarily unavailable. Staff enter requests from those forms once the website returns. Why does the centre retain the paper form?",
+    "options": [
+      "To continue accepting requests during interruptions",
+      "To remove the website permanently",
+      "To require two requests from each visitor",
+      "To stop taking requests when the website fails"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The form provides a substitute method during a temporary outage. Requests can still be collected and entered later, so service continues.\n\nB. Incorrect. The website remains the normal method and the forms are entered there once it returns, so permanent removal is not intended.\n\nC. Incorrect. The passage describes a fallback method, not submitting every request through both channels.\n\nD. Incorrect. Stopping requests is the problem the paper form helps avoid. The centre continues accepting paper requests during the outage.",
+    "optionRationales": [
+      "The form provides a substitute method during a temporary outage. Requests can still be collected and entered later, so service continues.",
+      "The website remains the normal method and the forms are entered there once it returns, so permanent removal is not intended.",
+      "The passage describes a fallback method, not submitting every request through both channels.",
+      "Stopping requests is the problem the paper form helps avoid. The centre continues accepting paper requests during the outage."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-e20",
+    "chapterId": "english-grammar",
+    "topicId": "determiners",
+    "objective": "Choose another to request one additional countable item",
+    "difficulty": "medium",
+    "text": "Complete: 'I have finished this sheet of paper. Could I have ___ sheet, please?' The speaker wants one more sheet.",
+    "options": [
+      "other",
+      "others",
+      "another",
+      "the others"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Other often introduces plural nouns or follows a determiner with a singular noun. Other sheet alone is not the standard expression here.\n\nB. Incorrect. Others stands alone as a plural pronoun, so it cannot directly modify the singular noun sheet.\n\nC. Correct. Another means one more or an additional one. Another sheet is the natural request for a single additional sheet.\n\nD. Incorrect. The others refers to the remaining members of a known group and does not modify sheet as a singular determiner.",
+    "optionRationales": [
+      "Other often introduces plural nouns or follows a determiner with a singular noun. Other sheet alone is not the standard expression here.",
+      "Others stands alone as a plural pronoun, so it cannot directly modify the singular noun sheet.",
+      "Another means one more or an additional one. Another sheet is the natural request for a single additional sheet.",
+      "The others refers to the remaining members of a known group and does not modify sheet as a singular determiner."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-e21",
+    "chapterId": "english-vocabulary",
+    "topicId": "synonyms",
+    "objective": "Identify inadvertent as unintended or accidental in a context of error",
+    "difficulty": "difficult",
+    "text": "The clerk's inadvertent omission of a page was corrected as soon as it was noticed. What does inadvertent mean?",
+    "options": [
+      "Deliberate",
+      "Unintentional",
+      "Frequent",
+      "Irreversible"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Deliberate means done intentionally, the opposite of inadvertent.\n\nB. Correct. Inadvertent means not done on purpose, often because of an oversight. The missing page was an unintentional error.\n\nC. Incorrect. Frequent tells how often something happens, not whether it is intended.\n\nD. Incorrect. Irreversible means unable to be undone; the omission was corrected, so this is not the right meaning.",
+    "optionRationales": [
+      "Deliberate means done intentionally, the opposite of inadvertent.",
+      "Inadvertent means not done on purpose, often because of an oversight. The missing page was an unintentional error.",
+      "Frequent tells how often something happens, not whether it is intended.",
+      "Irreversible means unable to be undone; the omission was corrected, so this is not the right meaning."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-e22",
+    "chapterId": "english-grammar",
+    "topicId": "conditionals",
+    "objective": "Recognise zero conditional expressing a general operating rule rather than a specific future prediction",
+    "difficulty": "difficult",
+    "text": "Which sentence uses a zero conditional to state a general operating rule rather than a single future possibility, an imaginary present situation or a past regret?",
+    "options": [
+      "If the supervisor arrives tonight, we will activate the lock.",
+      "If I were stronger, I would lift the cabinet.",
+      "If we had remembered the code, we would have opened the door.",
+      "If a valid code is entered, the electronic lock opens."
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This is a first conditional describing a possible future event tonight and what action will follow.\n\nB. Incorrect. This is a second conditional describing an imagined present condition and its result.\n\nC. Incorrect. This is a third conditional imagining a different past and its unrealised result.\n\nD. Correct. A zero conditional uses present forms in both clauses to express a general relationship. Entering a valid code is presented as the rule that opens the lock.",
+    "optionRationales": [
+      "This is a first conditional describing a possible future event tonight and what action will follow.",
+      "This is a second conditional describing an imagined present condition and its result.",
+      "This is a third conditional imagining a different past and its unrealised result.",
+      "A zero conditional uses present forms in both clauses to express a general relationship. Entering a valid code is presented as the rule that opens the lock."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-e23",
+    "chapterId": "english-grammar",
+    "topicId": "verb-forms",
+    "objective": "Use the past participle after get to describe an accidental passive event",
+    "difficulty": "difficult",
+    "text": "Complete with a passive construction that clearly describes an accidental event: 'During the move, the glass accidentally got ___.'",
+    "options": [
+      "break",
+      "broken",
+      "breaking",
+      "broke"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Break is the base verb. Get used as a passive auxiliary requires the past participle, not the base form.\n\nB. Correct. Got broken is a get-passive: the glass received the action and did not perform it. Broken is the past participle of break.\n\nC. Incorrect. Breaking is the present participle and would suggest the glass began to break, not the intended completed passive event.\n\nD. Incorrect. Broke is the simple past form, but a get-passive uses the past participle broken.",
+    "optionRationales": [
+      "Break is the base verb. Get used as a passive auxiliary requires the past participle, not the base form.",
+      "Got broken is a get-passive: the glass received the action and did not perform it. Broken is the past participle of break.",
+      "Breaking is the present participle and would suggest the glass began to break, not the intended completed passive event.",
+      "Broke is the simple past form, but a get-passive uses the past participle broken."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-e24",
+    "chapterId": "english-comprehension",
+    "topicId": "interpretation",
+    "objective": "Infer why a short report distinguishes a count of visits from a count of separate visitors",
+    "difficulty": "difficult",
+    "text": "A museum reports 600 visits in a month. It adds that a person who entered on three different days was included three times. It has not counted the number of distinct people. Which conclusion is justified?",
+    "options": [
+      "Exactly 600 separate people visited.",
+      "No visitor returned more than once.",
+      "The total number of distinct people may be smaller than 600.",
+      "The museum had fewer than 600 entries in total."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The report counts visits, not distinct visitors. People who return can contribute more than one entry.\n\nB. Incorrect. The museum explicitly explains how repeated visits are counted, so the data cannot establish that nobody returned.\n\nC. Correct. Distinct people are counted at most once each, while visits may count repeat visitors more than once. Thus the number of distinct people can be smaller than 600.\n\nD. Incorrect. The reported total is 600 visits; the difference concerns people versus entries, not an error in the visit count.",
+    "optionRationales": [
+      "The report counts visits, not distinct visitors. People who return can contribute more than one entry.",
+      "The museum explicitly explains how repeated visits are counted, so the data cannot establish that nobody returned.",
+      "Distinct people are counted at most once each, while visits may count repeat visitors more than once. Thus the number of distinct people can be smaller than 600.",
+      "The reported total is 600 visits; the difference concerns people versus entries, not an error in the visit count."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  },
+  {
+    "id": "ssc:mts-2025-m03-e25",
+    "chapterId": "english-comprehension",
+    "topicId": "cloze-test",
+    "objective": "Use arbitrary to describe a decision made without a consistent criterion",
+    "difficulty": "difficult",
+    "text": "Choose the word best completing the sentence: 'The organiser was unable to give a rule or reason for selecting one application and rejecting an identical one. The selection appeared ___.'",
+    "options": [
+      "arbitrary",
+      "transparent",
+      "systematic",
+      "unanimous"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Arbitrary means based on personal choice or chance rather than a consistent rule or reason. Treating identical applications differently without a reason fits this meaning.\n\nB. Incorrect. Transparent describes a process whose rules and reasons are openly clear. No rule or reason was supplied here.\n\nC. Incorrect. Systematic describes a process following an organised method or consistent rules. The unexplained difference suggests the opposite.\n\nD. Incorrect. Unanimous means everyone involved agrees. The sentence does not give any information about how many people agreed.",
+    "optionRationales": [
+      "Arbitrary means based on personal choice or chance rather than a consistent rule or reason. Treating identical applications differently without a reason fits this meaning.",
+      "Transparent describes a process whose rules and reasons are openly clear. No rule or reason was supplied here.",
+      "Systematic describes a process following an organised method or consistent rules. The unexplained difference suggests the opposite.",
+      "Unanimous means everyone involved agrees. The sentence does not give any information about how many people agreed."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Original SSC MTS 2025 pattern Session II mock-exclusive practice, not a previous-year question. SSC 2025 MTS/Havaldar notice §14.6.4, p21, syllabus: https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf#page=21. Original English scenario and answer explanation. Author source/solution check complete; independent peer review pending."
+    },
+    "examProfiles": [
+      "mts-2025-cbe"
+    ],
+    "purpose": "mock",
+    "mockId": "mts-2025-cbe-mock-03"
+  }
+]
